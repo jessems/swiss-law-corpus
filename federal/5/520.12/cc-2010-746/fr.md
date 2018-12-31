@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Ordonnance du 18 août 2010 sur l'alerte, l'alarme et le réseau radio national de sécurité (Ordonnance sur l'alarme et le réseau radio de sécurité, OAlRRS)"
 short: "OAIRRS"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20170301-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’alerte, l’alarme et le réseau radio national de sécurité
 (Ordonnance sur l’alarme et le réseau radio de sécurité, OAlRRS)1
-du 18 août 2010 (Etat le 1er mars 2017)
+du 18 août 2010 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
@@ -179,8 +179,11 @@ en cas de conflit armé, par les organes civils de conduite compétents.
 
 3 S’il se produit, en un laps de temps de moins d’une heure, une fuite de substances
 
-radioactives d’une installation nucléaire qui exige des mesures préventives de protection pour la population résidant dans la zone 1 à proximité de l’installation (accident soudain), l’exploitant de ladite installation donne les ordres d’alarme et de
-diffusion de consignes de comportement et en informe sans délai les organes compétents de la Confédération et des cantons.
+radioactives d’une installation nucléaire qui exige des mesures préventives de protection pour la population résidant dans la zone de protection d’urgence 1 à proximité de l’installation (accident soudain), l’exploitant de ladite installation donne les
+ordres d’alarme et de diffusion de consignes de comportement et en informe sans
+délai les organes compétents de la Confédération et des cantons. Si la CENAL est
+déjà active, elle donne directement d’éventuels ordres d’alarme de la population
+avec des injonctions de mesures de protection.5
 Art. 6
 
 Information en cas d’alarme
@@ -208,6 +211,17 @@ Identification
 Les avertissements et consignes de comportement officiels doivent revêtir une forme
 qui permet de les identifier comme tels.
 
+5
+
+Nouvelle teneur selon le ch. II 1 de l’annexe 5 à l’O du 14 nov. 2018 sur la protection
+d’urgence, en vigueur depuis le 1er janv. 2019 (RO 2018 4953).
+
+3
+
+520.12
+
+Protection de la population et protection civile
+
 Section 3
 Dispositions particulières pour les alertes en cas de danger naturel
 Art. 9
@@ -221,11 +235,6 @@ a.
 
 événements météorologiques dangereux: Office fédéral de météorologie et
 de climatologie (MétéoSuisse);
-3
-
-520.12
-
-Protection de la population et protection civile
 
 b.
 
@@ -281,24 +290,20 @@ Niveau 1 aucun danger ou faible danger
 Niveau 2 danger limité
 Niveau 3 danger marqué
 Niveau 4 danger fort
-Niveau 5 danger très fort 5
+
+4
+
+O sur l’alarme et le réseau radio de sécurité
+
+520.12
+
+Niveau 5 danger très fort 6
 2 Pour les dangers naturels qui relèvent de leur compétence, les organes spécialisés
 
 définissent en accord avec les organes compétents des cantons les critères qui doivent être remplis pour atteindre un niveau de danger déterminé. Ils tiennent particulièrement compte de l’intensité de l’événement naturel.
 3 Le SSS utilise pour ses avis de séisme une échelle de dangers analogue, fondée sur
 
 l’intensité du tremblement de terre survenu.
-
-5
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-
-O sur l’alarme et le réseau radio de sécurité
-
-520.12
 
 Section 4
 Dispositions particulières concernant les dangers provenant
@@ -343,7 +348,7 @@ a.
 
 à l’organe compétent du canton où est situé l’ouvrage;
 
-b.6
+b.7
 
 …
 
@@ -353,7 +358,22 @@ c.
 
 3 L’organe compétent du canton où est situé l’ouvrage et l’Office fédéral de l’éner-
 
-gie préviennent sans délai la CENAL.7
+gie préviennent sans délai la CENAL.8
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Abrogée par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+
+5
+
+520.12
+
+Protection de la population et protection civile
 
 Section 5
 
@@ -368,19 +388,6 @@ Alarme générale
 correspondant. Celui-ci consiste en un son oscillant continu entre les deux fréquences suivantes:
 400 Hz
 250 Hz
-6
-7
-
-Abrogée par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4475).
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-
-5
-
-520.12
-
-Protection de la population et protection civile
-
 2 Lorsqu’elle est diffusée par des sirènes fixes, l’alarme générale dure une minute.
 
 Elle est répétée une fois dans les cinq minutes qui suivent.
@@ -424,15 +431,17 @@ Confédération
 
 sports édicte des prescriptions sur le comportement que la population doit adopter en
 cas d’alarme, en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
-2 Il édicte des dispositions concernant l’exécution des tests de sirènes et de système.8
-3 L’Office fédéral de la protection de la population (OFPP) s’acquitte des tâches
-
-suivantes:
-
-8
 
 6
 
+O sur l’alarme et le réseau radio de sécurité
+
+520.12
+
+2 Il édicte des dispositions concernant l’exécution des tests de sirènes et de système.9
+3 L’Office fédéral de la protection de la population (OFPP) s’acquitte des tâches
+
+suivantes:
 a.
 
 il fixe les exigences relatives aux systèmes techniques de transmission de
@@ -445,17 +454,10 @@ il veille à l’entretien et à la disponibilité opérationnelle permanente de
 composants centraux des systèmes techniques de transmission de l’alarme à
 la population;
 
-Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-
-O sur l’alarme et le réseau radio de sécurité
-
 c.
 
-520.12
-
 il procède à l’homologation des sirènes et définit les moyens utilisés pour
-diffuser l’alerte et les consignes de comportement.9
+diffuser l’alerte et les consignes de comportement.10
 
 Art. 17
 
@@ -470,28 +472,55 @@ les systèmes techniques destinés à alerter les autorités;
 
 b.
 
-les sirènes.10
+les sirènes.11
 
 2bis Ils veillent à l’entretien et, par des contrôles périodiques, à la disponibilité opérationnelle permanente des systèmes techniques destinés à alerter les autorités, des
 composants décentralisés des systèmes techniques de transmission de l’alarme à la
-population et des sirènes.11
+population et des sirènes.12
 2ter Ils mettent à disposition les systèmes externes de production d’électricité de
 
-secours nécessaires et se chargent de leur entretien.12
+secours nécessaires et se chargent de leur entretien.13
 3 Ils définissent les mesures à prendre pour que l’alerte soit transmise à temps aux
 
 autorités et l’alarme à la population.
 4 Ils doivent en tout temps être en mesure de recevoir des annonces et des mandats et
 
 de les transmettre aux organes compétents.
-5 Ils garantissent que les sirènes situées dans les zones 1 et 2 à proximité des installa-
+5 Ils garantissent que les sirènes situées dans les zones de protection d’urgence 1 et 2
 
-tions nucléaires puissent être déclenchées à distance et en bloc et, dans la zone 2, par
-secteur à partir d’une commande centrale.
+à proximité des installations nucléaires peuvent être déclenchées à distance et en
+bloc et, dans la zone de protection d’urgence 2, par secteur à partir d’une commande
+centrale.14
+9
+10
+11
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Nouvelle teneur selon le ch. II 1 de l’annexe 5 à l’O du 14 nov. 2018 sur la protection
+d’urgence, en vigueur depuis le 1er janv. 2019 (RO 2018 4953).
+
+7
+
+520.12
+
+Protection de la population et protection civile
+
 6 Ils informent à titre préventif la population résidant dans la zone d’inondation
 
 (zone rapprochée et zone éloignée) d’ouvrages d’accumulation sur le comportement
-à adopter en cas de danger, au moyen d’aide-mémoire et de feuilles d’information.13
+à adopter en cas de danger, au moyen d’aide-mémoire et de feuilles d’information.15
 7 Ils règlent l’affectation de personnel d’alarme au renfort des exploitants d’ouvrages
 
 d’accumulation.
@@ -505,29 +534,6 @@ Communes
 2 Elles veillent à la disponibilité opérationnelle permanente et à l’entretien de leurs
 
 moyens d’alarme.
-9
-10
-11
-12
-13
-
-Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Nouvelle teneur selon l’art. 20 ch. 2 de l’O du 20 oct. 2010 sur la protection d’urgence, en
-vigueur depuis le 1er janv. 2011 (RO 2010 5191).
-
-7
-
-520.12
-
-Protection de la population et protection civile
-
 Art. 19
 
 Exploitants d’installations nucléaires
@@ -554,7 +560,7 @@ Exploitants d’ouvrages d’accumulation
 
 1 Les exploitants d’ouvrages d’accumulation fixent dans un règlement d’urgence,
 
-notamment:14
+notamment:16
 a.
 
 les critères techniques de déclenchement de l’alerte et de l’alarme;
@@ -570,13 +576,33 @@ les canaux de communication avec les organes externes.
 2 Le règlement d’urgence est soumis à l’approbation de l’Office fédéral de l’énergie.
 3 Les exploitants d’ouvrages d’accumulation veillent à l’entretien et à la disponibi-
 
-lité opérationnelle permanente des composants décentralisés du dispositif d’alarmeeau.15
+lité opérationnelle permanente des composants décentralisés du dispositif d’alarmeeau.17
 4 Ils
 
 mettent à disposition les systèmes externes de production d’électricité de
-secours nécessaires et se chargent de leur entretien.16
+secours nécessaires et se chargent de leur entretien.18
 
-Section 6a17 Réseau radio de sécurité
+15
+16
+17
+18
+
+8
+
+Nouvelle teneur selon l’art. 20 ch. 2 de l’O du 20 oct. 2010 sur la protection d’urgence, en
+vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+
+O sur l’alarme et le réseau radio de sécurité
+
+520.12
+
+Section 6a19 Réseau radio de sécurité
 Art. 20a
 1 La Confédération et les cantons montent et exploitent un réseau radio de sécurité
 permettant une collaboration intercantonale et transversale entre toutes les autorités
@@ -587,28 +613,8 @@ en collaboration avec les autorités et organisations chargées du sauvetage et 
 sécurité fédérales et cantonales. Font partie de ses tâches:
 a.
 
-14
-15
-16
-17
-
-8
-
 l’élaboration de directives techniques concernant l’utilisation du réseau radio
 de sécurité;
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Introduite par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-
-O sur l’alarme et le réseau radio de sécurité
-
-520.12
 
 b.
 
@@ -662,6 +668,9 @@ m. la garantie de l’alimentation de secours en électricité.
 3 Les cantons sont compétents en ce qui concerne les composants cantonaux du
 
 réseau radio de sécurité. Font partie de leurs tâches:
+
+19
+
 a.
 
 la planification, l’acquisition, la réalisation, l’exploitation et l’entretien des
@@ -672,6 +681,15 @@ b.
 
 la migration des réseaux partiels vers la nouvelle technologie IP, y compris
 l’exploitation en parallèle;
+
+Introduite par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+
+9
+
+520.12
+
+Protection de la population et protection civile
 
 c.
 
@@ -694,20 +712,14 @@ g.
 
 la garantie de l’alimentation de secours en électricité.
 
-9
-
-520.12
-
-Protection de la population et protection civile
-
 Section 7
 
 Prise en charge des coûts
 
-Art. 2118
+Art. 2120
 
 Prise en charge des coûts liés aux systèmes techniques
-de transmission de l’alarme à la population19
+de transmission de l’alarme à la population21
 
 1 La Confédération prend à sa charge:
 
@@ -736,11 +748,27 @@ la population visés à l’al. 2 et du dispositif d’alarme-eau visé à l’a
 montants et les facture aux cantons. Ces montants peuvent être définis de manière
 forfaitaire. Ils sont adaptés régulièrement, notamment à l’indice suisse des prix à la
 consommation ou en fonction de nouvelles exigences techniques.
-Art. 21a20
+Art. 21a22
 
 Prise en charge des coûts liés au réseau radio de sécurité
 
 1 La Confédération prend à sa charge:
+20
+21
+22
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4475).
+Introduit par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+Introduit par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+
+O sur l’alarme et le réseau radio de sécurité
+
+520.12
 
 a.
 
@@ -763,22 +791,6 @@ d.
 les frais de mise à disposition des terminaux de la protection civile.
 
 2 Les cantons prennent à leur charge:
-18
-19
-20
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4475).
-Introduit par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-Introduit par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-
-O sur l’alarme et le réseau radio de sécurité
-
-520.12
 
 a.
 
@@ -805,7 +817,7 @@ sécurité à l’échelon cantonal.
 l’utilisation en commun des émetteurs des exploitants de réseaux partiels concernés.
 4 Les exploitants d’infrastructures critiques assument les frais liés à leurs terminaux.
 
-Section 821
+Section 823
 
 Restrictions à la propriété et responsabilité
 
@@ -820,7 +832,20 @@ qui est aménagée sur un terrain privé, la responsabilité en incombe à qui e
 d’entretenir ladite installation. Les propriétaires répondent du dommage qu’ils
 causent intentionnellement ou par négligence grave.
 3 Les restrictions à la propriété et la responsabilité en rapport avec les infrastructures
-du réseau radio de sécurité sont régies par la loi du 30 avril 1997 sur les télécommunications22.
+du réseau radio de sécurité sont régies par la loi du 30 avril 1997 sur les télécommunications24.
+
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 605).
+RS 784.10
+
+11
+
+520.12
+
+Protection de la population et protection civile
 
 Section 9
 
@@ -830,33 +855,17 @@ Art. 23
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 5 décembre 2003 sur l’alarme23 est abrogée.
-2 …24
+1 L’ordonnance du 5 décembre 2003 sur l’alarme25 est abrogée.
+2 …26
 
-21
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 605).
-RS 784.10
-[RO 2003 5165, 2008 5747 annexe ch. 10].
-La mod. peut être consultée au RO 2010 5179.
-
-11
-
-520.12
 Art. 24
-
-Protection de la population et protection civile
 
 Disposition transitoire
 
 Les tâches dévolues à la CENAL en vertu de l’art. 9, al. 3, 2e phrase, sont remplies
 par MétéoSuisse jusqu’à ce que la CENAL soit en mesure de les remplir mais au
 plus tard jusqu’au 31 décembre 2011.
-Art. 24a25
+Art. 24a27
 
 Dispositions transitoires relatives à la modification du
 15 février 2017
@@ -876,8 +885,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
 25
+26
+27
 
 12
 
+[RO 2003 5165, 2008 5747 annexe ch. 10].
+La mod. peut être consultée au RO 2010 5179.
 Introduit par le ch. I de l’O du 15 fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 605).
