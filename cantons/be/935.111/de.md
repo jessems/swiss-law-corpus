@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/99807/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.111
 
 Gastgewerbeverordnung (GGV)
-vom 13.04.1994 (Stand 01.07.2009)
+vom 13.04.1994 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9, 47 und 55 des Gastgewerbegesetzes vom 11. November
@@ -26,12 +26,64 @@ beschliesst:
 Art. 1
 Gewerbsmässigkeit
 1
-Eine Tätigkeit gilt als gewerbsmässig, wenn dadurch ein Haupt- oder Nebeneinkommen erzielt oder eine andere gewerbliche Tätigkeit gefördert werden
-soll.
+Als gewerbsmässig gelten *
+a*
+
+Tätigkeiten, mit denen ein Haupt- oder Nebeneinkommen erzielt werden
+soll,
+b * Tätigkeiten, mit denen eine andere gewerbliche Tätigkeit gefördert werden
+soll,
+c * Betriebe und Veranstaltungen, die von ihrer Grösse, Ausgestaltung und
+Nutzung einem Gastgewerbebetrieb oder einer Festwirtschaft nahekommen,
+d * Veranstaltungen von gemeinnützigen Organisationen, die nicht unter Artikel 1a fallen.
+2
+…*
+Art. 1a *
+Nicht gewerbsmässige Veranstaltungen
+1
+Veranstaltungen, deren Erlös einer gemeinnützigen Organisation zugute
+kommt und deren Mitarbeiterinnen und Mitarbeiter höchstens eine geringfügige
+Umtriebsentschädigung erhalten, gelten nicht als gewerbsmässig, wenn sie
+a
+b
+
+1)
+
+alkoholfrei durchgeführt werden oder
+einen begrenzten Teilnehmerkreis unter sich bekannter Personen haben
+wie Veranstaltungen in einer Strasse oder in einer Wohnsiedlung.
+
+BSG 935.11
+* Änderungstabellen am Schluss des Erlasses
+94-38
+
+935.111
+
 2
 
-Ebenfalls als gewerbsmässig gelten Betriebe und Veranstaltungen, die von ihrer Grösse, Ausgestaltung und Nutzung einem Gastgewerbebetrieb oder einer
-Festwirtschaft nahekommen.
+2
+
+Werden alkoholische Getränke ausgeschenkt und ist der Teilnehmerkreis
+nicht begrenzt, gelten Veranstaltungen im Sinne von Absatz 1 ebenfalls als
+nicht gewerbsmässig, wenn
+a
+b
+c
+d
+e
+f
+g
+
+sie spätestens um 0.30 Uhr enden,
+sie nicht im Wald oder in Waldnähe stattfinden,
+höchstens Hintergrundmusik bis 22.00 Uhr abgespielt wird,
+nicht mehr als 100 Aussensitzplätze, in feuerpolizeilich für die entsprechende Belegung abgenommenen Räumen nicht mehr als 250 Sitzplätze
+angeboten werden,
+keine verkehrslenkenden Massnahmen erforderlich sind,
+keine provisorischen Parkplätze erstellt werden müssen und
+nur einfache Speisen wie an einem Grillstand zubereitet und abgegeben
+werden.
+
 Art. 2
 Abgrenzung vom Gastgewerbe
 1
@@ -50,16 +102,6 @@ c
 Speisen und Getränken an Vernissagen, Ausstellungen, Geschäftseröffnungen und dergleichen.
 3
 Für Werbewirtschaften mit verlängerten Öffnungszeiten ist eine Einzelbewilligung erforderlich.
-1)
-
-BSG 935.11
-* Änderungstabellen am Schluss des Erlasses
-94-38
-
-935.111
-
-2
-
 Art. 3
 Betriebliche Einheit
 1
@@ -69,10 +111,16 @@ Grundstücke umfasst.
 
 Werden auf einem Grundstück mehrere, von einander unabhängige Betriebe
 geführt, ist für jeden eine eigene Betriebsbewilligung erforderlich.
+
+3
+
+935.111
+
 Art. 4
 Öffentlichkeit
 1
-Ein Betrieb gilt als öffentlich, wenn er durch Anschriften, Werbung oder ähnliches nach aussen als Gastgewerbebetrieb in Erscheinung tritt.
+Betriebe oder Veranstaltungen gelten als öffentlich, wenn sie durch Anschriften, Werbung, Auftritte in elektronischen Medien oder Ähnliches nach aussen
+als Gastgewerbebetrieb oder -veranstaltung in Erscheinung treten. *
 Art. 5
 Lokale für nicht öffentliche Veranstaltungen
 1
@@ -107,15 +155,6 @@ bargeldlose Bezahlung der Konsumation oder
 persönliche Ausweise, Badges und dergleichen.
 3
 Für gastgewerbliche Leistungen ausserhalb des Aufgabenbereichs eines Personalrestaurants ist die entsprechende Bewilligung gemäss dieser Gesetzgebung erforderlich.
-
-1)
-
-BSG 935.11
-
-3
-
-935.111
-
 Art. 8 *
 Lokale von Vereinen
 1
@@ -123,10 +162,19 @@ Die Einschränkungen gemäss Artikel 3 Absatz 1 Buchstabe g GGG für Lokale
 von Vereinen sind:
 a
 
+1)
+
 Der Betrieb des Vereinslokals darf nicht den Hauptzweck des Vereins darstellen.
+BSG 935.11
+
+935.111
+
+4
+
 b
-Der Verein muss das Lokal selber auf eigene Rechnung führen.
 c
+
+Der Verein muss das Lokal selber auf eigene Rechnung führen.
 Der Umsatz darf 50'000 Franken und die Lokalmiete 18'000 Franken je
 Jahr nicht übersteigen.
 d
@@ -159,17 +207,19 @@ Berghütten
 1
 Berghütten sind Unterkünfte des Schweizer Alpen-Clubs und anderer Organisationen mit ähnlicher Zielsetzung, welche im Gebirge abseits von Strassen
 und Verkehrsmitteln, ausserhalb von Ortschaften gelegen sind.
-
-935.111
-
-4
-
+Art. 10a * Privatzimmer, Ferienwohnungen und -häuser
+1
+Zu Privatzimmern, Ferienwohnungen und -häusern gehören auch Bed-andBreakfast-Betriebe, sofern sie nicht mehr als zehn Betten aufweisen.
 Art. 11
 Ferien- und Erholungsheime
 1
 Ferien- und Erholungsheime sind Beherbergungsbetriebe der öffentlichen
 Hand oder privater Vereine, Genossenschaften und Stiftungen, die von aussen
 nicht als Gastgewerbebetriebe erkennbar sind und in der Regel nur vorangemeldeten Gruppen offen stehen.
+
+5
+
+935.111
 
 3 Laser und Lichteffekte, Verstärkeranlagen *
 Art. 12 *
@@ -203,8 +253,36 @@ Art. 17 *
 
 …
 
-4 Überzeit
+3a Betriebliche Anforderungen *
+Art. 17a *
+1
+Die Bewilligungsbehörde schreibt in ihrer Bewilligung gemäss Artikel 7 Absatz
+1 Buchstabe a GGG die Verwendung von gegen Pfand abgegebenem Mehrweggeschirr vor, für das eine den hygienischen Anforderungen entsprechende
+Abwaschstation vorhanden sein muss.
+2
+
+Auf die Anordnung gemäss Absatz 1 wird verzichtet, wenn
+
+a
+
+Mehrweggeschirr am Ort der Veranstaltung mit verhältnismässigem Aufwand nicht bereitgestellt werden kann oder
+b
+eine hinsichtlich Umweltbelastung gleichwertige Lösung vorliegt.
+3
+Falls Mehrweggeschirr am Veranstaltungsort nicht mit verhältnismässigem
+Aufwand bereitgestellt werden kann, müssen geeignete Massnahmen zur Vermeidung oder Verminderung des Abfalls getroffen werden.
+4
+
+Strengere Vorschriften der Gemeinden bleiben vorbehalten.
+
+935.111
+
+6
+
+4 Überzeit und Freinächte *
 Art. 18
+
+Frei wählbare Verlängerungen der Überzeit im Durchschreibeverfahren *
 1
 Die Bewilligungen für frei wählbare Verlängerungen müssen spätestens zur
 Polizeistunde ausgefüllt sein.
@@ -212,76 +290,188 @@ Polizeistunde ausgefüllt sein.
 
 Sie sind am folgenden Tag der Bewilligungsbehörde oder einer anderen, von
 dieser bezeichneten Stelle einzusenden.
+Art. 18a *
 
-5
+Frei wählbare Verlängerungen der Überzeit im elektronischen Verfahren
+1
+Steht ein elektronisches System zur Verfügung, ist in erster Linie dieses für
+die frei wählbaren Verlängerungen zu nutzen.
+2
+
+Das elektronische Formular muss spätestens zur Polizeistunde ausgefüllt und
+freigegeben sein.
+3
+
+Die gastgewerberechtlichen Bewilligungs- und Aufsichtsbehörden sowie die
+Kantonspolizei können in einem elektronischen Abrufverfahren auf das System
+zugreifen.
+Art. 18b * Zuständigkeit zur Bewilligung von Freinächten
+1
+Das Amt für Berner Wirtschaft (beco) bewilligt kantonale Freinächte aufgrund
+von Ereignissen, die mehr als einen Verwaltungskreis betreffen.
+2
+
+Die Regierungsstatthalterin oder der Regierungsstatthalter bewilligt regionale
+Freinächte aufgrund von Ereignissen, die das Gebiet mehrerer Gemeinden ihres oder seines Verwaltungskreises betreffen.
+3
+
+Die Gemeinde bewilligt lokale Freinächte, die nur ihr Gebiet betreffen.
+
+5 Anforderungen an die verantwortliche Person gemäss Artikel 19
+ff. GGG *
+Art. 18c * Zivilrechtliche Berechtigung
+1
+Als zivilrechtlich berechtigt gelten
+a
+b
+c
+
+Eigentümerinnen und Eigentümer, sofern sie den Betrieb nicht vermietet
+haben,
+Mieterinnen und Mieter oder Pächterinnen und Pächter,
+Personen, die zumindest zu einem Drittel an der entsprechenden
+Betriebsgesellschaft beteiligt sind,
+
+7
 
 935.111
 
-5 Fähigkeitsausweis
-Art. 19
-Ausnahmen
+d
+
+Personen, die einen Arbeitsvertrag mit dem Betrieb abgeschlossen haben
+und über ein umfassendes Weisungsrecht zur Betriebsführung verfügen.
+2
+Die Bewilligungsbehörde überprüft die zivilrechtliche Berechtigung in der Regel anhand der Unterschrift der Eigentümerin oder des Eigentümers auf dem
+Gesuchsformular.
+3
+
+Liegt die Unterschrift nicht vor, ist die zivilrechtliche Berechtigung mit anderen
+Unterlagen nachzuweisen.
+Art. 18d * Persönliche Leitung
 1
-Ein gastgewerblicher Fähigkeitsausweis oder eine andere anerkannte Ausbildung ist insbesondere nicht erforderlich für
+Die persönliche Leitung setzt voraus, dass die verantwortliche Person
+a
+b
+c
+
+regelmässig im Betrieb anwesend ist,
+Einblick in alle Belange der Betriebsführung nimmt,
+aufgrund einer schriftlich erteilten Befugnis die erforderlichen Weisungen
+erteilt und überwacht.
+2
+Die Bewilligungsbehörde oder die Gemeinde können die Bekanntgabe einer
+einheitlichen Telefonnummer verlangen, unter der jederzeit eine zuständige
+Person erreicht werden kann.
+Art. 18e * Mehrere Betriebe
+1
+Eine verantwortliche Person kann mehr als einen Betrieb führen, sofern sie
 a
 b
 
-öffentliche Gastgewerbebetriebe von Spitälern, Alters- und Pflegeheimen,
-dem Gesetz unterstellte Begegnungsstätten, die mit ehrenamtlich tätigen
-Mitarbeiterinnen und Mitarbeitern geführt werden,
+die zivilrechtliche Berechtigung nachweist,
+mehrmals pro Woche zu im Voraus bestimmten Zeiten in ihren Betrieben
+anwesend ist,
 c
-öffentliche Gastgewerbebetriebe mit nicht mehr als 30 Sitzplätzen und einem einfachen Speiseangebot,
-d
-öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
+mit einer geeigneten Organisation dafür sorgt, dass die Angestellten über
+die für ihre Aufgaben erforderlichen Qualifikationen verfügen.
+2
+Die Höchstzahl der gleichzeitig geführten Betriebe hängt insbesondere von ihrer räumlichen Distanz, den Betriebsarten und den fachlichen Qualifikationen
+der verantwortlichen Person ab.
+3
+
+Die Bewilligungsbehörde kann zum Nachweis der geeigneten Organisation
+ein Betriebskonzept mit Stellenbeschrieben verlangen.
+Art. 18f * Sprache
+1
+Spricht oder versteht die verantwortliche Person nur ungenügend Deutsch
+oder Französisch, ist sie bei allen Kontakten mit Behörden dafür besorgt, dass
+eine geeignete Person zur Übersetzung anwesend ist.
+
+935.111
+
+8
+
+Art. 18g * Fähigkeitsausweis 1. Grundsatz
+1
+Unter Vorbehalt von Artikel 19 ist für die Leitung eines Betriebs ein gastge werblicher Fähigkeitsausweis gemäss Absatz 2 erforderlich.
+2
+
+Den gastgewerblichen Fähigkeitsausweis erhält, wer durch Bestehen der Prüfungen zu den beiden folgenden Grundseminaren von GastroBern dessen Diplom erlangt:
+a
+b
+
+Modul «Lebensmittelrecht / Hygiene»,
+Modul «Recht».
+3
+Der Prüfung gleichgestellt ist die Dispensation durch den Berufsverband,
+wenn die erforderlichen Kenntnisse anderweitig erworben worden sind.
+Art. 19
+2. Ausnahmen *
+1
+Ein gastgewerblicher Fähigkeitsausweis oder eine andere anerkannte Ausbildung ist nicht erforderlich für *
+a*
+b*
+
+öffentliche Gastgewerbebetriebe von Spitälern, Alters- und Pflegeheimen,
+dem GGG unterstellte Begegnungsstätten, die mit ehrenamtlich tätigen
+Mitarbeiterinnen und Mitarbeitern geführt werden,
+c* …
+d * öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
 Speiseangebot,
-e
-öffentliche Gastgewerbebetriebe ohne eigene Küche, die nur an Veranstaltungen geöffnet sind,
-f
-Betriebe, die nicht mehr als 100 Tage im Jahr geöffnet sind,
-g
-nicht öffentliche Gastgewerbebetriebe mit nicht mehr als 100 Sitzplätzen
-ohne eigene Küche,
-h
-Betriebe, für die der Fähigkeitsausweis III als genügend anerkannt worden ist und
+e* …
+f* …
+g* …
+h* …
 i
 Betriebe mit Betriebsbewilligung E.
 2
-Für die Anzahl Sitzplätze werden die Sitzplätze innen und aussen getrennt
-gezählt, massgebend ist die grössere Zahl. *
+…*
+3
+
+Die Bewilligungsbehörde kann in besonderen Fällen ganz oder teilweise
+auf das Erfordernis des Fähigkeitsausweises verzichten, beispielsweise wenn
+ein Betrieb *
+a
+b
+c
+
+keine Speisen abgibt,
+keine Angestellten beschäftigt,
+arbeitsteilig organisiert ist und für die einzelnen Bereiche über entsprechend qualifiziertes Personal verfügt.
+4
+Sie kann zum Nachweis der geeigneten Organisation ein Betriebskonzept mit
+Stellenbeschrieben verlangen. *
+
+9
+
+935.111
+
 Art. 20
 Anerkennung
 1
-Das Amt für Berner Wirtschaft (beco) anerkennt Abschlüsse bernischer
-Berufsverbände als bernische Fähigkeitsausweise, wenn *
+Das beco anerkennt Abschlüsse bernischer Berufsverbände als bernische Fähigkeitsausweise, wenn *
 die Voraussetzungen von Artikel 20 GGG1) erfüllt sind;
-Kurse und Prüfung nicht gewinnorientiert durchgeführt werden;
+…
 der Kursbesuch nicht Voraussetzung für die Zulassung zur Prüfung ist
 und
 d
 eine unabhängige Kommission die Prüfungen durchführt und auswertet.
 2
-Die Verbände können die anerkannten Ausweise mit dem Hinweis «vom
-Kanton Bern als gastgewerblicher Fähigkeitsausweis anerkannt» versehen.
-a
-b
-c
+Die Verbände können die anerkannten Ausweise mit dem Kantonswappen
+und dem Hinweis «vom Kanton Bern als gastgewerblicher Fähigkeitsausweis
+anerkannt» versehen. *
+a*
+b*
+c*
 
 3
 
-1)
-
 …*
-
-BSG 935.11
-
-935.111
-
-6
 
 4
 
 Das beco stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach
-dem Abkommen zwischen der Schweiz und der Europäischen Gemeinschaft
-vom 21. Juni 1999 über die Freizügigkeit erforderlich sind. *
+dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit 2) erforderlich sind. *
 
 5a Schutz vor Passivrauchen *
 Art. 20a * Öffentlich zugängliche Innenräume
@@ -307,6 +497,16 @@ Fumoirs sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinric
 
 Der Hauptausschankraum eines Betriebs (Gaststube) darf nicht als Fumoir
 genutzt werden.
+1)
+2)
+
+BSG 935.11
+SR 0.142.112.681
+
+935.111
+
+10
+
 3
 
 Im Fumoir dürfen keine Leistungen angeboten werden, die im übrigen Betrieb
@@ -331,11 +531,6 @@ Ein Fumoir darf eine Bodenfläche von höchstens 60 m2 aufweisen.
 3
 
 Die Fläche der Fumoirs eines Betriebs darf höchstens einen Drittel der Bodenfläche aller Ausschankräume betragen.
-
-7
-
-935.111
-
 Art. 20d * Zutritt zu Fumoirs
 1
 Der Zutritt zu Fumoirs ist Personen unter 18 Jahren verboten.
@@ -359,12 +554,18 @@ GGG fallen
 a
 b
 c
-d
 
 Degustationen,
 die Gratisabgabe an Vernissagen, Geschäftseröffnungen und dergleichen,
 die Bewirtung von Verwandten und Bekannten, die persönlich eingeladen
 worden sind,
+
+11
+
+935.111
+
+d
+
 der Einschluss von Getränken in ein Gesamtangebot, sofern der Getränkeanteil im Verhältnis zum Gesamtangebot untergeordnet ist.
 
 Art. 22 *
@@ -387,28 +588,28 @@ Gesuche
 Gesuche sind bei der zuständigen Gemeindebehörde einzureichen.
 2
 
-a
-b
-c
-
 Dem Gesuch um Übernahme eines bestehenden Betriebs sind beizulegen
+
+a*
+b*
+c*
+d*
+
 die bisherige Betriebsbewilligung,
-eine Kopie des gastgewerblichen Fähigkeitsausweises und
-ein Auszug aus dem Strafregister.
-
-935.111
+eine Kopie des gastgewerblichen Fähigkeitsausweises,
+ein Auszug aus dem Strafregister,
+eine Kopie des Arbeitsvertrags, wenn der Betrieb im Angestelltenverhältnis geführt werden soll,
+e * der Nachweis der zivilrechtlichen Berechtigung, wenn die Eigentümerin
+oder der Eigentümer das Gesuchsformular nicht unterzeichnet hat.
 3
-
-8
-
 Dem Gesuch um Eröffnung eines neuen Betriebs sind beizulegen
+a*
 
-a
+ein Betriebskonzept mit Hinweis auf einen allfälligen Alkoholausschank
+und ein allfälliges Musikkonzept,
 b
-c
-
-ein Betriebskonzept mit Hinweis auf einen allfälligen Alkoholausschank,
 die gewünschten Betriebszeiten,
+c
 eine Liste aller Ausschankräume und Bewirtungsmöglichkeiten im Freien
 mit der Grundfläche in Quadratmetern und der Anzahl Sitzplätze,
 d
@@ -418,7 +619,13 @@ Grundriss- und Schnittpläne sowie
 f
 ein Situationsplan.
 4
-Dem Gesuch für eine Einzelbewilligung ist ein Jugendschutzkonzept beizulegen. *
+Dem Gesuch für eine Einzelbewilligung ist ein Jugendschutzkonzept und das
+allfällige Musikkonzept beizulegen. *
+
+935.111
+
+12
+
 5
 
 Auf Aufforderung der Gemeinde oder des Regierungsstatthalteramts sind insbesondere nachzureichen: *
@@ -455,14 +662,6 @@ Art. 28 *
 
 …
 
-1)
-
-Entspricht dem bisherigen Absatz 3
-
-9
-
-935.111
-
 8 Übergangs- und Schlussbestimmungen
 Art. 29
 Überzeitbewilligungen
@@ -481,7 +680,14 @@ Jahresbewilligung der Regierungsstatthalterin oder des Regierungsstatthalters
 werden die Abgaben ab 1. Juli 1994 nach neuem Recht bezogen.
 3
 
+1)
+
 Bereits früher bezahlte Abgaben werden angerechnet.
+Entspricht dem bisherigen Absatz 3
+
+13
+
+935.111
 
 Art. 31
 Aufhebung von Erlassen
@@ -506,6 +712,11 @@ Art. T1-1 *
 Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1 Buchstabe g GGG bis zum 31. Dezember 2008
 bei der Bewilligungsbehörde melden.
 
+T2 Übergangsbestimmung der Änderung vom 19.09.2018 *
+Art. T2-1 *
+1
+Artikel 18f ist ab dem 1. Juli 2019 anwendbar.
+
 Bern, 13. April 1994
 
 Im Namen des Regierungsrates
@@ -514,7 +725,7 @@ Der Staatsschreiber: Nuspliger
 
 935.111
 
-10
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -552,6 +763,14 @@ Beschluss
 01.04.2009
 01.04.2009
 01.04.2009
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 
 Inkrafttreten
 01.07.1994
@@ -588,6 +807,14 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -624,6 +851,14 @@ Art. 25 Abs. 4
 Art. 25 Abs. 5
 Art. 26 Abs. 3
 Art. 28
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, d
+Art. 1 Abs. 2
+Art. 1a
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -660,6 +895,14 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
 
 BAG-Fundstelle
 94-38
@@ -696,16 +939,250 @@ BAG-Fundstelle
 09-44
 09-44
 09-44
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
 
-11
+15
+Beschluss
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 
 935.111
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 10a
+Titel 3a
+Art. 17a
+Titel 4
+Art. 18
+Art. 18a
+Art. 18b
+Titel 5
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 18f
+Art. 18g
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 19 Abs. 1, g
+Art. 19 Abs. 1, h
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 1, c
+Art. 20 Abs. 2
+Art. 20 Abs. 4
+Art. 25 Abs. 2, a
+Art. 25 Abs. 2, b
+Art. 25 Abs. 2, c
+Art. 25 Abs. 2, d
+Art. 25 Abs. 2, e
+Art. 25 Abs. 3, a
+Art. 25 Abs. 4
+Titel T2
+Art. T2-1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+
+935.111
+
+16
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, d
+Art. 1 Abs. 2
+Art. 1a
 Art. 2 Abs. 2, b
+Art. 4 Abs. 1
 Art. 8
+Art. 10a
 Titel 3
 Art. 12
 Art. 13
@@ -714,9 +1191,219 @@ Art. 15
 Art. 15 Abs. 3
 Art. 16
 Art. 17
+Titel 3a
+Art. 17a
+Titel 4
+Art. 18
+Art. 18a
+Art. 18b
+Titel 5
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 18f
+Art. 18g
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 19 Abs. 1, g
+Art. 19 Abs. 1, h
+
+Beschluss
+13.04.1994
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+09.04.2008
+19.09.2018
+09.04.2008
+19.09.2018
+09.04.2008
+09.04.2008
+09.04.2008
+19.05.1999
+09.04.2008
+19.05.1999
+09.04.2008
+19.05.1999
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+
+Inkrafttreten
+01.07.1994
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2008
+01.01.2019
+01.07.2008
+01.01.2019
+01.07.2008
+01.07.2008
+01.07.2008
+01.08.1999
+01.07.2008
+01.08.1999
+01.07.2008
+01.08.1999
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+94-38
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+08-42
+18-066
+08-42
+18-066
+08-42
+08-42
+08-42
+99-52
+08-42
+99-52
+08-42
+99-52
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
+
+17
+Element
 Art. 19 Abs. 2
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 1, c
+Art. 20 Abs. 2
 Art. 20 Abs. 3
+Art. 20 Abs. 4
 Art. 20 Abs. 4
 Art. 20 Abs. 4
 Titel 5a
@@ -730,6 +1417,13 @@ Art. 21
 Art. 22
 Art. 23
 Art. 24
+Art. 25 Abs. 2, a
+Art. 25 Abs. 2, b
+Art. 25 Abs. 2, c
+Art. 25 Abs. 2, d
+Art. 25 Abs. 2, e
+Art. 25 Abs. 3, a
+Art. 25 Abs. 4
 Art. 25 Abs. 4
 Art. 25 Abs. 5
 Art. 26 Abs. 3
@@ -737,24 +1431,25 @@ Art. 27
 Art. 28
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
+935.111
 Beschluss
-13.04.1994
-09.04.2008
-09.04.2008
-09.04.2008
-09.04.2008
-09.04.2008
-19.05.1999
-09.04.2008
-19.05.1999
-09.04.2008
-19.05.1999
 20.03.2002
+19.09.2018
+19.09.2018
+19.09.2018
 26.02.2003
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 09.04.2008
 20.03.2002
 26.02.2003
+19.09.2018
 01.04.2009
 01.04.2009
 01.04.2009
@@ -766,31 +1461,38 @@ Beschluss
 09.04.2008
 09.04.2008
 09.04.2008
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
+19.09.2018
 01.04.2009
+19.09.2018
 01.04.2009
 01.04.2009
 20.03.2002
 01.04.2009
 09.04.2008
 09.04.2008
+19.09.2018
+19.09.2018
 
 Inkrafttreten
-01.07.1994
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.08.1999
-01.07.2008
-01.08.1999
-01.07.2008
-01.08.1999
 01.06.2002
+01.01.2019
+01.01.2019
+01.01.2019
 01.05.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2008
 01.06.2002
 01.05.2003
+01.01.2019
 01.07.2009
 01.07.2009
 01.07.2009
@@ -802,30 +1504,37 @@ Inkrafttreten
 01.07.2008
 01.07.2008
 01.07.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2009
+01.01.2019
 01.07.2009
 01.07.2009
 01.06.2002
 01.07.2009
 01.07.2008
 01.07.2008
+01.01.2019
+01.01.2019
 
 Änderung
-Erstfassung
-geändert
-geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
 eingefügt
-aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -838,31 +1547,38 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-94-38
-08-42
-08-42
-08-42
-08-42
-08-42
-99-52
-08-42
-99-52
-08-42
-99-52
 02-24
+18-066
+18-066
+18-066
 03-31
+18-066
+18-066
+18-066
+18-066
+18-066
 08-42
 02-24
 03-31
+18-066
 09-44
 09-44
 09-44
@@ -874,10 +1590,19 @@ BAG-Fundstelle
 08-42
 08-42
 08-42
+18-066
+18-066
+18-066
+18-066
+18-066
+18-066
 09-44
+18-066
 09-44
 09-44
 02-24
 09-44
 08-42
 08-42
+18-066
+18-066
