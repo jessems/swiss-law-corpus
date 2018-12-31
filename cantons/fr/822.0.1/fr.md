@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/5773/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/6790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'hôpital fribourgeois
 
 (LHFR)
 
-du 27.06.2006 (version entrée en vigueur le 01.07.2015)
+du 27.06.2006 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -111,19 +111,35 @@ Décrète:
 
 ###### Art. 10 Conseil d'administration – Composition
 
-<sup>1</sup> Le conseil d'administration se compose de neuf membres.
+<sup>1</sup> Le conseil d'administration se compose de sept membres.
 
 <sup>2</sup> Les membres du conseil d'administration sont choisis en fonction de leurs compétences et de leur expérience dans les domaines de la santé ou de la gestion.
 
-<sup>3</sup> Le conseil d'administration compte parmi ses membres le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge du domaine de la santé ainsi que trois membres du Grand Conseil.
+<sup>3</sup> Le conseil d'administration compte parmi ses membres un conseiller d'Etat ou une conseillère d'Etat.
 
 ###### Art. 11 Conseil d'administration – Nomination, durée du mandat et rétribution
 
-<sup>1</sup> Le Grand Conseil nomme en son sein trois membres du conseil d'administration, les autres membres étant nommés par le Conseil d'Etat.
+<sup>1</sup> Trois membres sont nommés par le Grand Conseil, trois par le Conseil d'Etat et un par le conseil d'administration lui-même. Les membres nommés par le Conseil d'Etat et le Grand Conseil le sont sur la proposition du comité de sélection régi par les articles 11a et 11b de la présente loi.
 
-<sup>2</sup> Le président ou la présidente du conseil d'administration est nommé-e par le Conseil d'Etat, sur la proposition du conseil d'administration.
+<sup>2</sup> Le conseil d'administration se constitue lui-même.
 
 <sup>3</sup> La loi réglant la durée des fonctions publiques accessoires est applicable à la durée du mandat et à la rééligibilité des membres; la rétribution de ces derniers est fixée par le Conseil d'Etat.
+
+###### Art. 11a Conseil d'administration – Comité de sélection
+
+<sup>1</sup> Il est institué un comité de sélection chargé de proposer au Grand Conseil et au Conseil d'Etat des candidatures aux postes de membres du conseil d'administration. Ce comité est composé de sept membres, soit cinq membres du Grand Conseil et deux membres du Conseil d'Etat, dont le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge de la santé. Le président ou la présidente du conseil d'administration de l'établissement ou, à défaut, un autre membre de ce conseil participe au comité de sélection avec voix consultative.
+
+<sup>2</sup> Le comité de sélection est présidé par un membre du Conseil d'Etat. Pour le surplus, l'organisation et le fonctionnement du comité de sélection sont régis par la réglementation sur l'organisation et le fonctionnement des commissions de l'Etat.
+
+<sup>3</sup> Les cinq membres représentant le Grand Conseil sont nommés par le Bureau du Grand Conseil. Ils sont rémunérés conformément à la réglementation concernant la rémunération des membres des commissions de l'Etat.
+
+###### Art. 11b Conseil d'administration – Procédure de sélection
+
+<sup>1</sup> En cas de vacance d'un poste et lors du renouvellement général des membres du conseil d'administration, le comité de sélection examine les candidatures en se fondant sur les compétences professionnelles et l'expérience des candidats et candidates.
+
+<sup>2</sup> Il transmet à l'autorité de nomination sa proposition, comprenant le nombre de candidats et candidates correspondant aux postes vacants.
+
+<sup>3</sup> En cas de rejet de la proposition par l'autorité de nomination, le comité de sélection propose à cette autorité un nouveau candidat ou une nouvelle candidate remplissant les exigences requises.
 
 ###### Art. 12 Conseil d'administration – Attributions
 
@@ -156,15 +172,15 @@ Décrète:
 
 <sup>4</sup> Les décisions sont prises à la majorité des voix présentes. En cas d'égalité, le président ou la présidente départage les voix.
 
-###### Art. 14 Conseil d'administration – Participation aux séances
+###### Art. 14 Conseil d'administration – Participation avec voix consultative
 
 <sup>1</sup> Des personnes représentant la direction et le personnel de l'HFR participent aux séances du conseil d'administration avec voix consultative.
 
 <sup>2</sup> La délégation comprend:
 
 - a) le directeur ou la directrice général-e;
-- b) deux personnes représentant les médecins;
-- c) deux personnes représentant le personnel.
+- b) une personne représentant les médecins;
+- c) une personne représentant le personnel.
 
 <sup>3</sup> Le conseil d'administration définit, en accord avec les collèges des médecins et les organisations constituées du personnel, le mode d'élection des personnes représentant les médecins et le personnel et la durée de leur mandat.
 
@@ -304,7 +320,7 @@ Décrète:
 
 ###### Art. 41 Principes
 
-<sup>1</sup> La responsabilité de l'HFR pour le préjudice que ses employé-e-s causent d'une manière illicite à autrui dans l'exercice de leurs fonction ainsi que la responsabilité de l'employé-e pour le dommage causé à son employeur en violant ses devoirs professionnels sont régies par la loi sur la responsabilité civile des collectivités publiques et de leurs agents.
+<sup>1</sup> La responsabilité de l'HFR pour le préjudice que ses employé-e-s causent d'une manière illicite à autrui dans l'exercice de leurs fonctions ainsi que la responsabilité de l'employé-e pour le dommage causé à son employeur en violant ses devoirs professionnels sont régies par la loi sur la responsabilité civile des collectivités publiques et de leurs agents.
 
 ###### Art. 42 Assurance
 
@@ -508,6 +524,15 @@ Décrète:
 | 10.10.2013 | Art. 49 | modifié | 01.01.2014 | 2013_093 |
 | 10.10.2013 | Art. 53 | abrogé | 01.01.2014 | 2013_093 |
 | 19.12.2014 | Art. 61 | modifié | 01.07.2015 | 2014_103 |
+| 09.11.2018 | Art. 10 al. 1 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 10 al. 3 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 al. 1 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 al. 2 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11a | introduit | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11b | introduit | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 | titre modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 al. 2, b) | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 al. 2, c) | modifié | 01.01.2019 | 2018_105 |
 
 # Tableau des modifications – Par article
 
@@ -522,9 +547,18 @@ Décrète:
 | Art. 5 | modifié | 10.10.2013 | 01.01.2014 | 2013_093 |
 | Art. 10 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 10 | modifié | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 10 al. 1 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 10 al. 3 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 11 | modifié | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 11 al. 1 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11 al. 2 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11a | introduit | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11b | introduit | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 12 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 12 | modifié | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 14 | titre modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 14 al. 2, b) | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 14 al. 2, c) | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 26 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 27-33 | abrogé | 04.11.2011 | 01.01.2012 | 2011_122 |
