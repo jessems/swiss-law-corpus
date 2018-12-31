@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.41"
 title: "Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/181.41-044.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/181.41-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23206"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,10 +20,10 @@ Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfar
 
 Die an diesem Konkordat beteiligten, dem Schweizerischen Evangelischen Kirchenbund (SEK) angehörenden evangelisch-reformierten Landeskirchen (Konkordatskirchen) bekräftigen mit dieser Vereinbarung ihr Bestreben,
 
-- a) eine gleichwertige Ausbildung der Pfarrerinnen und Pfarrer in den schweizerischen evangelischen Kirchen zu fördern,
-- b) ein den Bedürfnissen entsprechendes Angebot für die kirchliche Ausbildung sicherzustellen,
-- c) die Voraussetzungen für die Zulassung in den Kirchendienst einheitlich zu regeln,
-- d) die Grundlagen für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren zu schaffen.
+- a. eine gleichwertige Ausbildung der Pfarrerinnen und Pfarrer in den schweizerischen evangelischen Kirchen zu fördern,
+- b. ein den Bedürfnissen entsprechendes Angebot für die kirchliche Ausbildung sicherzustellen,
+- c. die Voraussetzungen für die Zulassung in den Kirchendienst einheitlich zu regeln,
+- d. die Grundlagen für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren zu schaffen.
 
 ###### Art. 2
 
@@ -35,220 +35,264 @@ Die Konkordatskirchen verpflichten sich, den gemäss den Grundsätzen dieses Kon
 
 Organe des Konkordats sind:
 
-- a) die Konkordatskonferenz,
-- b) das Büro der Konkordatskonferenz,
-- c) die ständigen Kommissionen der Konkordatskonferenz,
-- d) die nichtständigen Kommissionen der Konkordatskonferenz.
+- a. die Konkordatskonferenz,
+- b. das Büro der Konkordatskonferenz,
+- c. die ständigen Kommissionen der Konkordatskonferenz,
+- d. die nichtständigen Kommissionen der Konkordatskonferenz.
 
 ###### Art. 4
 
-Die Konkordatskonferenz ist die oberste Konkordatsbehörde. Sie setzt sich zusammen aus je einer bevollmächtigten Vertretung der Kirchen- bzw. Synodalräte der Konkordatskirchen. Die Ernennung und Entschädigung der Vertretung ist Sache der Konkordatskirchen.
+<sup>1</sup> Die Konkordatskonferenz ist die oberste Konkordatsbehörde. Sie setzt sich zusammen aus je einer bevollmächtigten Vertretung der Kirchen- bzw. Synodalräte der Konkordatskirchen. Die Ernennung und Entschädigung der Vertretung ist Sache der Konkordatskirchen.
 
-Die Präsidentin/der Präsident des Kirchenrates der Evangelisch-reformierten Landeskirche des Kantons Zürich führt den Vorsitz. Im Übrigen konstituiert sich die Konkordatskonferenz selber. Sie verfügt über ein Sekretariat.
+<sup>2</sup> Die Präsidentin / der Präsident des Kirchenrates der Evangelisch-reformierten Landeskirche des Kantons Zürich führt den Vorsitz. Im Übrigen konstituiert sich die Konkordatskonferenz selber. Sie verfügt über ein Sekretariat.
 
-###### Art. 5
+###### Art. 5[^2]
 
 Der Konkordatskonferenz obliegen folgende Aufgaben:
 
-- a) Beschlussfassung über die teilweise oder vollständige Änderung des Konkordats zuhanden der Konkordatskirchen,
-- b) Erlass einer Ausbildungsordnung,
-- c) Erlass einer Prüfungsordnung[^2],
-- d) Erlass einer Ordnung für die Entwicklungsorientierte Eignungsabklärung,
-- e) Erlass einer Finanzordnung,
-- f) Erlass einer Rekursverordnung[^3],
-- g) Erlass einer Geschäftsordnung der Konkordatskonferenz und des Büros der Konkordatskonferenz,
-- h) Erlass des Reglements betreffend die Arbeitsstelle für die kirchliche Ausbildung,
-- i) Erlass weiterer Verordnungen und Reglemente, die für den Vollzug des Konkordats erforderlich sind,
-- j) Wahl der/des ersten und zweiten Vizepräsidentin/Vizepräsidenten,
-- k) Wahl der Mitglieder der Ausbildungskommission,
-- l) Wahl der Mitglieder der Prüfungskommission,
-- m) Wahl der Mitglieder der Kommission zur Entwicklungsorientierten Eignungsabklärung,
-- n) Wahl der Mitglieder der Rekurskommission,
-- o) Einsetzung von nichtständigen Kommissionen und Wahl ihrer Mitglieder,
-- p) Festsetzung des Budgets,
-- q) Abnahme der Jahresrechnung,
-- r) Wahrnehmung von Aufgaben und Beschlussfassung über Fragen, die nicht in die Zuständigkeit eines anderen Konkordatsorgans fallen.
+- a. Beschlussfassung über die teilweise oder vollständige Änderung des Konkordats zuhanden der Konkordatskirchen,
+- b. Erlass einer Ausbildungsordnung,
+- c. Erlass einer Rekursverordnung,
+- d. Erlass einer Geschäftsordnung der Konkordatskonferenz, des Büros der Konkordatskonferenz sowie der Arbeitsstelle für die kirchliche Ausbildung,
+- e. Erlass weiterer Verordnungen und Reglemente, die für den Vollzug des Konkordats erforderlich sind,
+- f. Wahl der/des ersten und zweiten Vizepräsidentin/Vizepräsidenten,
+- g. Wahl der Mitglieder der Ausbildungskommission,
+- h. Wahl der Mitglieder der Prüfungskommission,
+- i. Wahl der Mitglieder der Kommission für die Kirchliche Eignungsklärung,
+- j. Wahl der Mitglieder der Rekurskommission,
+- k. Einsetzung von nichtständigen Kommissionen und Wahl ihrer Mitglieder,
+- l. Festsetzung des Budgets,
+- m. Abnahme der Jahresrechnung,
+- n. Wahrnehmung von Aufgaben und Beschlussfassung über Fragen, die nicht in die Zuständigkeit eines anderen Konkordatsorgans fallen.
 
 ###### Art. 6
 
-Das Büro der Konkordatskonferenz setzt sich aus der Präsidentin/dem Präsidenten sowie der/dem ersten und zweiten Vizepräsidentin/Vizepräsidenten der Konkordatskonferenz zusammen. Die Sekretärin/der Sekretär der Konkordatskonferenz nimmt mit beratender Stimme an den Sitzungen teil. Die Amtsdauer der/des ersten und zweiten Vizepräsidentin/Vizepräsidenten beträgt vier Jahre.
+Das Büro der Konkordatskonferenz setzt sich aus der Präsidentin / dem Präsidenten sowie der/dem ersten und zweiten Vizepräsidentin/Vizepräsidenten der Konkordatskonferenz zusammen. Die Sekretärin/der Sekretär der Konkordatskonferenz nimmt mit beratender Stimme an den Sitzungen teil. Die Amtsdauer der/des ersten und zweiten Vizepräsidentin/Vizepräsidenten beträgt vier Jahre.
 
 ###### Art. 7
 
 Dem Büro der Konkordatskonferenz obliegen folgende Aufgaben:
 
-- a) Vorbereitung der Geschäfte der Konkordatskonferenz,
-- b) Antragstellung an die Konkordatskonferenz und Vollzug ihrer Beschlüsse,
-- c) Anstellung und Führung des/der Beauftragten der Arbeitsstelle für die kirchliche Ausbildung,
-- d) Anstellung der/des Sekretärin/Sekretärs der Konkordatskonferenz,
-- e) weitere Aufgaben, die ihm von der Konkordatskonferenz übertragen werden.
+- a. Vorbereitung der Geschäfte der Konkordatskonferenz,
+- b. Antragstellung an die Konkordatskonferenz und Vollzug ihrer Beschlüsse,
+- c. Anstellung und Führung des/der Beauftragten der Arbeitsstelle für die kirchliche Ausbildung,
+- d. Anstellung der/des Sekretärin/Sekretärs der Konkordatskonferenz,
+- e. weitere Aufgaben, die ihm von der Konkordatskonferenz übertragen werden.
 
 ###### Art. 8
 
-Die ständigen Kommissionen der Konkordatskonferenz sind
+<sup>1</sup> Die ständigen Kommissionen der Konkordatskonferenz sind
 
-- a) die Ausbildungskommission,
-- b) die Prüfungskommission,
-- c) die Kommission zur Entwicklungsorientierten Eignungsabklärung,
-- d) die Rekurskommission. Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre. Die Entschädigung der Kommissionsmitglieder geht zu Lasten der Konkordatsrechnung.
+- a. die Ausbildungskommission,
+- b. die Prüfungskommission,
+- c. [^2] die Kommission für die Kirchliche Eignungsklärung,
+- d. die Rekurskommission.
 
-###### Art. 9
+<sup>2</sup> Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre. Die Entschädigung der Kommissionsmitglieder geht zulasten der Konkordatsrechnung.
 
-Die Ausbildungskommission setzt sich aus fünf gewählten Mitgliedern und je einem Vertreter der theologischen Fakultäten der Universitäten Basel und Zürich zusammen. Eine Vertreterin/ein Vertreter der Beauftragten der Arbeitsstelle für die kirchliche Ausbildung nimmt an den Sitzungen mit beratender Stimme und Antragsrecht teil.
+###### Art. 9[^2]
 
-Organisation und Verfahren der Ausbildungskommission regelt die Ausbildungsordnung.
+<sup>1</sup> Die Ausbildungskommission setzt sich aus fünf gewählten Mitgliedern und je einem Vertreter der theologischen Fakultäten der Universitäten Basel und Zürich zusammen. Eine Vertretung der Arbeitsstelle für die kirchliche Ausbildung nimmt an den Sitzungen mit beratender Stimme und Antragsrecht teil.
 
-Der Ausbildungskommission obliegen folgende Aufgaben:
+<sup>2</sup> Organisation und Verfahren der Ausbildungskommission regelt die Ausbildungsordnung.
 
-- a) Erlass der notwendigen Regelungen im Rahmen der Ausbildungsordnung,
-- b) Weiterentwicklung und laufende Anpassung der Ausbildung an die Bedürfnisse der kirchlichen Arbeit und diesbezügliche Antragstellung an die Konkordatskonferenz,
-- c) Sicherstellung des Zusammenwirkens aller in die kirchliche Ausbildung einbezogenen Institutionen und Stellen,
-- d) generelle Feststellung der Anerkennung von theologischen Ausbildungen und Abschlüssen, die an anderen Hochschulen als an den theologischen Fakultäten der Universitäten Basel und Zürich erworben wurden.
+<sup>3</sup> Der Ausbildungskommission obliegen:
+
+- a. Erlass der notwendigen Regelungen im Rahmen der Ausbildungsordnung,
+- b. Weiterentwicklung und laufende Anpassung der Ausbildung an die Bedürfnisse der kirchlichen Arbeit und diesbezügliche Antragstellung an die Konkordatskonferenz,
+- c. Sicherstellung des Zusammenwirkens aller in die kirchliche Ausbildung einbezogenen Institutionen und Stellen,
+- d. generelle Feststellung der Anerkennung von theologischen Ausbildungen und Abschlüssen, die an anderen Hochschulen als an den theologischen Fakultäten der Universitäten Basel und Zürich erworben wurden,
+- e. Erfüllung weiterer durch die Ausbildungsordnung oder die Konkordatskonferenz zugewiesener Aufgaben.
 
 ###### Art. 10
 
-Die Prüfungskommission setzt sich aus zwölf Mitgliedern zusammen.
+<sup>1</sup> Die Prüfungskommission setzt sich aus zwölf Mitgliedern zusammen.
 
-Die Prüfungsordnung regelt Organisation und Verfahren der Prüfungskommission sowie der kirchlichen Prüfungen.
+<sup>2</sup> Die Ausbildungsordnung regelt Organisation und Verfahren der Prüfungskommission sowie der kirchlichen Prüfungen.[^2]
 
-Der Prüfungskommission obliegt die Überprüfung der Voraussetzungen für die Zulassung zu den kirchlichen Prüfungen und Durchführung derselben, einschliesslich der Anordnung ergänzender Studienleistungen.
+<sup>3</sup> Der Prüfungskommission obliegt die Überprüfung der Voraussetzungen für die Zulassung zu den kirchlichen Prüfungen und Durchführung derselben, einschliesslich der Anordnung ergänzender Studienleistungen.
 
-###### Art. 11
+###### Art. 11[^2]
 
-Die Kommission zur Entwicklungsorientierten Eignungsabklärung setzt sich aus zwölf Mitgliedern zusammen.
+<sup>1</sup> Die Kommission für die Kirchliche Eignungsklärung setzt sich aus fünf Mitgliedern zusammen.
 
-Die Ordnung für die Entwicklungsorientierte Eignungsabklärung regelt Organisation und Verfahren der Kommission zur Entwicklungsorientierten Eignungsabklärung.
+<sup>2</sup> Die Ausbildungsordnung regelt Organisation und Verfahren der Kommission für die Kirchliche Eignungsklärung sowie die Kirchliche Eignungsklärung.
 
-Der Kommission zur Entwicklungsorientierten Eignungsabklärung obliegen folgende Aufgaben:
-
-- a) Durchführung der Explorationen der Anwärterinnen und Anwärter für das Pfarramt,
-- b) Abgabe der Eignungsempfehlung für die praktische Prüfung zuhanden der zuständigen Konkordatskirche.
+<sup>3</sup> Der Kommission für die Kirchliche Eignungsklärung obliegt der Entscheid über die erfolgreiche Absolvierung der Kirchlichen Eignungsklärung vor dem Eintritt ins Lernvikariat und vor dessen Abschluss.
 
 ###### Art. 12
 
-Die Rekurskommission setzt sich aus fünf Mitgliedern zusammen. Sie entscheidet Rekurse in Dreierbesetzung.
+<sup>1</sup> Die Rekurskommission setzt sich aus fünf Mitgliedern zusammen. Sie entscheidet Rekurse in Dreierbesetzung.
 
-Die Rekursverordnung regelt Organisation und Verfahren der Rekurskommission.
+<sup>2</sup> Die Rekursverordnung regelt Organisation und Verfahren der Rekurskommission.
 
 # III. Arbeitsstelle für die kirchliche Ausbildung
 
 ###### Art. 13
 
-Die Konkordatskirchen errichten eine Arbeitsstelle für die kirchliche Ausbildung.
+<sup>1</sup> Die Konkordatskirchen errichten eine Arbeitsstelle für die kirchliche Ausbildung.
 
-Die Arbeitsstelle für die kirchliche Ausbildung führt während des Studiums in Ergänzung zum akademischen Lehrangebot und insbesondere unmittelbar vor dem Eintritt in den Kirchendienst berufsqualifizierende Ausbildungsveranstaltungen für Anwärterinnen und Anwärter auf das Pfarramt durch und sorgt für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren.
+<sup>2</sup> Die Arbeitsstelle für die kirchliche Ausbildung führt während des Theologiestudiums in Ergänzung zum akademischen Lehrangebot und insbesondere vor dem Eintritt in den Kirchendienst berufsqualifizierende Ausbildungsveranstaltungen für Anwärterinnen und Anwärter für das Pfarramt durch und sorgt für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren.[^2]
 
 ###### Art. 14
 
-Die Arbeitsstelle für die kirchliche Ausbildung ist insbesondere zuständig für:
+<sup>1</sup> Die Arbeitsstelle für die kirchliche Ausbildung ist insbesondere zuständig für:
 
-- a) Organisation, Durchführung und Auswertung aller kirchlichen Ausbildungsangebote des Konkordats im Rahmen der Ausbildungsordnung, insbesondere für das pfarramtliche Praktikum (Lernvikariat),
-- b) Begleitung der Anwärterinnen und Anwärter für das Pfarramt während des Lernvikariates,
-- c) Sicherstellung eines Angebots für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren. Das Reglement betreffend die Arbeitsstelle für die kirchliche Ausbildung regelt insbesondere die rechtliche Stellung und die Aufgaben der Beauftragten der Arbeitsstelle für die kirchliche Ausbildung.
+- a. Organisation, Durchführung und Auswertung aller kirchlichen Ausbildungsangebote des Konkordats im Rahmen der Ausbildungsordnung, insbesondere für das pfarramtliche Praktikum (Lernvikariat),
+- b. Begleitung der Anwärterinnen und Anwärter für das Pfarramt während des Lernvikariates,
+- c. Sicherstellung eines Angebots für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren.
+
+<sup>2</sup> Die Geschäftsordnung regelt insbesondere die rechtliche Stellung und die Aufgaben der Beauftragten der Arbeitsstelle für die kirchliche Ausbildung.[^2]
 
 ###### Art. 15
 
-Die Personalkosten für die Beauftragten der Arbeitsstelle für die kirchliche Ausbildung und ihrer Sekretariate sowie die Kosten von Infrastruktur und Sachaufwand gehen zu Lasten der Konkordatsrechnung.
+Die Personalkosten für die Beauftragten der Arbeitsstelle für die kirchliche Ausbildung und ihrer Sekretariate sowie die Kosten von Infrastruktur und Sachaufwand gehen zulasten der Konkordatsrechnung.
 
 # IV. Kirchliche Ausbildung
 
 ###### Art. 16
 
-Die kirchliche Ausbildung leitet Theologiestudierende an, die erworbenen wissenschaftlichen Kenntnisse und die praktischen Erfahrungen so miteinander zu verbinden, dass sie für die Übernahme eines kirchlichen Dienstes in einer Konkordatskirche befähigt sind.
+<sup>1</sup> Die kirchliche Ausbildung leitet Theologiestudierende an, die erworbenen wissenschaftlichen Kenntnisse und die praktischen Erfahrungen so miteinander zu verbinden, dass sie für die Übernahme eines kirchlichen Dienstes in einer Konkordatskirche befähigt sind.
 
-Die kirchliche Ausbildung umfasst:
+<sup>2</sup> Die kirchliche Ausbildung umfasst:
 
-- a) Begleitende Praktika oder Lehrgänge in kirchlichen Handlungsfeldern während des Studiums und kirchliche Prüfungen,
-- b) ein Lernvikariat in einer Kirchgemeinde einschliesslich der Ausbildungsveranstaltungen und der praktischen Prüfung gemäss Ausbildungsordnung,
-- c) Ausbildungsveranstaltungen für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren. Die Ausbildungsordnung regelt die Zulassung zur kirchlichen Ausbildung sowie die Inhalte, Ziele, Aufgaben und Rahmenbedingungen der kirchlichen Ausbildung.
+- a. Begleitende Praktika oder Lehrgänge in kirchlichen Handlungsfeldern während des Studiums und kirchliche Prüfungen,
+- b. ein Lernvikariat in einer Kirchgemeinde einschliesslich der Ausbildungsveranstaltungen und der praktischen Prüfung gemäss Ausbildungsordnung,
+- c. Ausbildungsveranstaltungen für eine die Amtseinführung begleitende Weiterbildung in den ersten Amtsjahren.
 
-###### Art. 17
+<sup>3</sup> Die Ausbildungsordnung regelt die Zulassung zur kirchlichen Ausbildung sowie die Inhalte, Ziele, Aufgaben und Rahmenbedingungen der kirchlichen Ausbildung.
 
-Die Anmeldung zum Lernvikariat erfolgt über die Konkordatskirche, welcher die Bewerberin/der Bewerber angehört. Zulassungsvoraussetzungen sind:
+###### Art. 17[^2]
 
-- a) Empfehlung einer Konkordatskirche,
-- b) Handlungsfähigkeit und Vorliegen der notwendigen persönlichen Voraussetzungen,
-- c) Abschluss eines Grund- und Hauptstudiums in evangelischer Theologie an den theologischen Fakultäten der Universitäten Basel oder Zürich oder an einer anderen Hochschule, deren Studienordnung von der Ausbildungskommission als gleichwertig anerkannt ist,
-- d) erfolgreiche Absolvierung der während des Studiums vorgesehenen kirchlichen Ausbildungsveranstaltungen,
-- e) Nachweis der vorgeschriebenen Explorationen durch die Kommission zur Entwicklungsorientierten Eignungsabklärung.
+<sup>1</sup> Die Anmeldung zum Lernvikariat erfolgt über die Konkordatskirche, welcher die Anwärterin oder der Anwärter für das Pfarramt angehört. Zulassungsvoraussetzungen sind:
 
-###### Art. 18
+- a. Empfehlung einer Konkordatskirche,
+- b. Handlungsfähigkeit und Vorliegen der notwendigen persönlichen Voraussetzungen,
+- c. Abschluss eines theologischen Masterstudiums an den theologischen Fakultäten der Universitäten Basel oder Zürich oder eines Masterstudiums in Theologie, das von der Ausbildungskommission als gleichwertig anerkannt ist,
+- d. erfolgreiche Absolvierung der während des Studiums vorgesehenen kirchlichen Ausbildungsveranstaltungen,
+- e. Nachweis der erfolgreichen Absolvierung der Kirchlichen Eignungsklärung,
+- f. nicht älter als 58 Jahre im Zeitpunkt des Eintritts in das Lernvikariat.
 
-Für die Zulassung zur praktischen Prüfung sind über die in Art. 17 aufgeführten Voraussetzungen hinaus erforderlich:
+<sup>2</sup> Die Konkordatskirchen teilen rechtskräftige Entscheide über die Nichtgewährung der Empfehlung gemäss Abs. 1 lit. a dem Präsidium der Konkordatskonferenz zuhanden der übrigen Konkordatskirchen mit. Diese sind berechtigt, einen solchen Entscheid in ihrem Bereich in gleicher Weise gelten zu lassen.
 
-- a) Empfehlung durch die Kommission zur Entwicklungsorientierten Eignungsabklärung auf Grund der Exploration während des Lernvikariates,
-- b) Absolvierung des Lernvikariates und Erreichen der damit verbundenen Ausbildungsziele. Die praktische Prüfung findet vor Abschluss des Lernvikariates statt.
+<sup>3</sup> Übernimmt die empfehlende Konkordatskirche die gesamten anfallenden Kosten des Lernvikariats und der Weiterbildung in den ersten Amtsjahren, so werden auch Anwärterinnen und Anwärter für das Pfarramt zugelassen, die im Zeitpunkt des Eintritts ins Lernvikariat das 58. Altersjahr erfüllt haben.
 
-# V. Erteilung der Wahlfähigkeit
+###### Art. 18[^2]
+
+<sup>1</sup> Die praktische Prüfung umfasst die von der Ausbildungsordnung festgelegten Kompetenznachweise.
+
+<sup>2</sup> Das Lernvikariat gilt als bestanden, sobald
+
+- a. die praktische Prüfung durch Erfüllung der von der Ausbildungsordnung festgelegten Kompetenznachweise bestanden ist,
+- b. die in der Ausbildungsordnung geforderte Kurs- und Praxiszeit absolviert ist und
+- c. eine Schlussqualifikation im Rahmen der Kirchlichen Eignungsklärung erfolgreich absolviert ist.
+
+<sup>3</sup> Die praktische Prüfung und die Schlussqualifikation gemäss Abs. 2 finden vor Abschluss des Lernvikariats statt.
+
+# V. Wahlfähigkeit[^2]
 
 ###### Art. 19
 
 Die Konkordatskonferenz stellt nach dem Bestehen der praktischen Prüfung das Wahlfähigkeitszeugnis aus. Die zuständige Konkordatskirche nimmt gestützt auf das Wahlfähigkeitszeugnis die Ordination vor.
 
+###### Art. 19a[^3]
+
+<sup>1</sup> Inhaberinnen und Inhaber des Wahlfähigkeitszeugnisses, die aus einer Mitgliedkirche des Schweizerischen Evangelischen Kirchenbundes oder aus einer evangelischen Kirche im Ausland, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirche (WRK) ist, austreten oder ausgeschlossen werden, verlieren das Wahlfähigkeitszeugnis.
+
+<sup>2</sup> Die Konkordatskonferenz kann auf Antrag einer Konkordatskirche Inhaberinnen und Inhabern des Wahlfähigkeitszeugnisses dieses entziehen, wenn
+
+- a. sie handlungsunfähig geworden sind,
+- b. sie ihre Pflichten in der pfarramtlichen Tätigkeit wiederholt oder schwer vernachlässigt haben,
+- c. ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheits- oder Geldstrafe infolge eines Verbrechens oder Vergehens,
+- d. sie aus anderen Gründen nicht mehr über die notwendigen persönlichen Voraussetzungen für eine Tätigkeit im Kirchendienst verfügen.
+
 # VI. Zulassung zum Kirchendienst
 
 ###### Art. 20
 
-Wer auf Grund eines von der Konkordatskonferenz ausgestellten Wahlfähigkeitszeugnisses ordiniert worden ist, ist in allen Konkordatskirchen zum kirchlichen Dienst zugelassen. Vorbehalten bleiben die nach dem Recht der einzelnen Konkordatskirchen notwendigen persönlichen Voraussetzungen der Wählbarkeit.
+Wer aufgrund eines von der Konkordatskonferenz ausgestellten Wahlfähigkeitszeugnisses ordiniert worden ist, ist in allen Konkordatskirchen zum kirchlichen Dienst zugelassen. Vorbehalten bleiben die nach dem Recht der einzelnen Konkordatskirchen notwendigen persönlichen Voraussetzungen der Wählbarkeit.
 
 ###### Art. 21
 
-Die Konkordatskirchen teilen rechtskräftige Entscheide gegenüber Inhaberinnen und Inhabern von Wahlfähigkeitszeugnissen über den Entzug oder Verlust der Wählbarkeit sowie über Rehabilitationen unverzüglich dem Präsidium der Konkordatskonferenz und den übrigen Konkordatskirchen mit.
+<sup>1</sup> Die Konkordatskirchen teilen rechtskräftige Entscheide gegenüber Inhaberinnen und Inhabern von Wahlfähigkeitszeugnissen über den Entzug oder Verlust der Wählbarkeit sowie über Rehabilitationen unverzüglich dem Präsidium der Konkordatskonferenz zuhanden der übrigen Konkordatskirchen mit.[^2]
 
-Die Konkordatskirchen sind berechtigt, rechtskräftige Entscheide über Entzug oder Verlust der Wählbarkeit sowie über Rehabilitationen in ihrem Bereich in gleicher Weise gelten zu lassen.
+<sup>2</sup> Die Konkordatskirchen sind berechtigt, rechtskräftige Entscheide über Entzug oder Verlust der Wählbarkeit sowie über Rehabilitationen in ihrem Bereich in gleicher Weise gelten zu lassen.
 
 ###### Art. 22
 
 Die einzelnen Konkordatskirchen sind berechtigt, neben den Inhaberinnen und Inhabern eines durch die Konkordatskonferenz ausgestellten Wahlfähigkeitszeugnisses auch andere Pfarrerinnen und Pfarrer in ihren Kirchendienst zuzulassen. Diesen kommt die Wahlfähigkeit nur für das Gebiet der entsprechenden Konkordatskirche zu.
 
-# VII. Rechtspflege
+# VII. Informationsaustausch[^3]
 
-###### Art. 23
+###### Art. 22a[^3]
 
-Gegen Entscheide des Büros der Konkordatskonferenz, der Ausbildungskommission, der Prüfungskommission und der Kommission zur Entwicklungsorientierten Eignungsabklärung im Rahmen von Prüfungs- und Zulassungsverfahren kann bei der Rekurskommission Rekurs erhoben werden. Der Entscheid der Rekurskommission ist endgültig.
+<sup>1</sup> Jede Konkordatskirche ist berechtigt, im Einzelfall im Rahmen eines formellen Berichtes bei einer anderen Konkordatskirche Informationen betreffend die Eignung einer Person für den Kirchendienst einzuholen, wenn
 
-# VIII. Finanzierung
+- a. diese Person um eine Empfehlung gemäss Art. 17 lit. a ersucht,
+- b. diese Person sich um eine Pfarrstelle in der anfragenden Konkordatskirche bewirbt,
+- c. gegenüber dieser Person im Rahmen eines rechtsstaatlichen Verfahrens der Entzug des Wahlfähigkeitszeugnisses oder der Wählbarkeit in Aussicht genommen wird.
 
-###### Art. 24
+<sup>2</sup> Das Einholen von Informationen gemäss Abs. 1 ist der Person vorgängig anzuzeigen.
 
-Die Aufwendungen für die kirchliche Ausbildung gemäss Konkordat und die Tätigkeit der Konkordatsorgane werden von den Konkordatskirchen anteilmässig getragen.
+<sup>3</sup> Die gemäss Abs. 1 angefragte Konkordatskirche gibt die bei ihr vorhandenen Informationen, insbesondere von Personendaten und besonderen Personendaten, betreffend die Eignung einer Person für den Kirchendienst bekannt. Sie wahrt bei der Bekanntgabe die schutzwürdigen Interessen der betreffenden Person und Dritter sowie die kirchlichen und öffentlichen Interessen.
 
-Die Finanzordnung bestimmt die gemeinsam zu finanzierenden Aufwendungen des Konkordats und regelt den Verteilschlüssel, die Rechnungstellung, die Rechnungsführung und deren Überprüfung.
+# VIII.[^2] Rechtspflege
 
-# IX. Beitritt und Austritt
+###### Art. 23[^2]
+
+Gegen Entscheide des Büros der Konkordatskonferenz, der Ausbildungskommission, der Kommission für die Kirchliche Eignungsklärung und der Prüfungskommission im Rahmen von Prüfungs- und Zulassungsverfahren kann bei der Rekurskommission Rekurs erhoben werden. Der Entscheid der Rekurskommission ist endgültig.
+
+# IX.[^2] Finanzierung
+
+###### Art. 24[^2]
+
+<sup>1</sup> Die Aufwendungen für die kirchliche Ausbildung gemäss Konkordat und die Tätigkeit der Konkordatsorgane werden von den Konkordatskirchen anteilmässig getragen.
+
+<sup>2</sup> Die Geschäftsordnung bestimmt die gemeinsam zu finanzierenden Aufwendungen des Konkordats und regelt den Verteilschlüssel, die Rechnungstellung, die Rechnungsführung und deren Überprüfung.
+
+# X.[^2] Beitritt und Austritt
 
 ###### Art. 25
 
-Das Konkordat steht allen Mitgliedkirchen des SEK offen. Mit dem Beitritt erklären sie ihr Einverständnis mit den aus dem Konkordat sich ergebenden Verpflichtungen.
+<sup>1</sup> Das Konkordat steht allen Mitgliedkirchen des SEK offen. Mit dem Beitritt erklären sie ihr Einverständnis mit den aus dem Konkordat sich ergebenden Verpflichtungen.
 
-Der Austritt aus dem Konkordat ist jederzeit unter Einhaltung einer einjährigen Kündigungsfrist auf das Ende eines Kalenderjahres möglich.
+<sup>2</sup> Der Austritt aus dem Konkordat ist jederzeit unter Einhaltung einer einjährigen Kündigungsfrist auf das Ende eines Kalenderjahres möglich.
 
-Beitritts- und Austrittserklärungen sind an das Präsidium der Konkordatskonferenz zu richten.
+<sup>3</sup> Beitritts- und Austrittserklärungen sind an das Präsidium der Konkordatskonferenz zu richten.
 
-# X. Revision
+# XI.[^2] Revision
 
 ###### Art. 26
 
 Die teilweise oder vollständige Änderung des Konkordats bedarf eines Beschlusses der Konkordatskonferenz gemäss Art. 5 lit. a sowie der Zustimmung der Mehrheit der Konkordatskirchen durch rechtskräftigen Beschluss ihrer zuständigen Organe.
 
-# XI. Schluss- und Übergangsbestimmungen
+# XII.[^2] Schluss- und Übergangsbestimmungen
 
 ###### Art. 27
 
-Dieses Konkordat ersetzt das Konkordat betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom 6. März 1967 mit den seitherigen Änderungen. Es tritt am 1. Januar 2004 in Kraft, sofern zu diesem Zeitpunkt mindestens fünf Mitgliedkirchen des SEK durch rechtskräftigen Beschluss ihrer zuständigen Organe ihren Beitritt erklärt haben.
+<sup>1</sup> Dieses Konkordat ersetzt das Konkordat betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom 6. März 1967 mit den seitherigen Änderungen. Es tritt am 1. Januar 2004 in Kraft, sofern zu diesem Zeitpunkt mindestens fünf Mitgliedkirchen des SEK durch rechtskräftigen Beschluss ihrer zuständigen Organe ihren Beitritt erklärt haben.
 
-Das Konkordat fällt dahin, wenn ihm infolge von Austritten weniger als fünf Konkordatskirchen angehören.
+<sup>2</sup> Das Konkordat fällt dahin, wenn ihm infolge von Austritten weniger als fünf Konkordatskirchen angehören.
 
 ###### Art. 28
 
-Bis zum Inkrafttreten der Ausführungserlasse gemäss Art. 5 lit. b–f sind folgende Vorschriften anwendbar:
+<sup>1</sup> Bis zum Inkrafttreten der Ausführungserlasse gemäss Art. 5 lit. b–f sind folgende Vorschriften anwendbar:
 
-- a) Ausbildungsordnung für das Pfarramt vom 27. November 1981,
-- b) Reglement für die Kommission zur Entwicklungsorientierten Eignungsabklärung (KEA) vom 2. Dezember 1998,
-- c) Ausführungsbestimmungen zum Reglement für die Kommission zur Entwicklungsorientierten Eignungsabklärung (KEA) vom 2. Dezember 1998,
-- d) Verordnung über Zulässigkeit und Verfahren von Rekursen gegen Konkordatsprüfungen und Entscheide der Kommission zur Entwicklungsorientierten Eignungsabklärung vom 26. September 1979 (mit Änderungen vom 22. November 1999),
-- e) Vereinbarung betreffend die Finanzierung der kirchlichen Ausbildung vom 3. Juli 1998. Für die Zulassung zur praktischen Prüfung sowie für ihre Organisation und Durchführung gelten bis Mitte 2005 sinngemäss die massgebenden Bestimmungen des Konkordates betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom 6. März 1967 und der Prüfungsordnung der Theologischen Konkordatsprüfungsbehörde vom 23. September 1998. Die Konkordatskonferenz setzt zu diesem Zweck eine ausserordentliche Prüfungskommission ein.
+- a. Ausbildungsordnung für das Pfarramt vom 27. November 1981,
+- b. Reglement für die Kommission zur Entwicklungsorientierten Eignungsabklärung (KEA) vom 2. Dezember 1998,
+- c. Ausführungsbestimmungen zum Reglement für die Kommission zur Entwicklungsorientierten Eignungsabklärung (KEA) vom 2. Dezember 1998,
+- d. Verordnung über Zulässigkeit und Verfahren von Rekursen gegen Konkordatsprüfungen und Entscheide der Kommission zur Entwicklungsorientierten Eignungsabklärung vom 26. September 1979 (mit Änderungen vom 22. November 1999),
+- e. Vereinbarung betreffend die Finanzierung der kirchlichen Ausbildung vom 3. Juli 1998.
+
+<sup>2</sup> Für die Zulassung zur praktischen Prüfung sowie für ihre Organisation und Durchführung gelten bis Mitte 2005 sinngemäss die massgebenden Bestimmungen des Konkordates betreffend gegenseitige Zulassung evangelisch-reformierter Pfarrer in den Kirchendienst vom 6. März 1967 und der Prüfungsordnung der Theologischen Konkordatsprüfungsbehörde vom 23. September 1998. Die Konkordatskonferenz setzt zu diesem Zweck eine ausserordentliche Prüfungskommission ein.
+
+# Übergangsbestimmungen zur Änderung vom 26. Februar 2018
+
+(OS 73, 365)
+
+- I. Für Anwärterinnen und Anwärter für das Pfarramt, die sich vor dem 1. Januar 2017 im Rahmen der Entwicklungsorientierten Eignungsabklärung eine Exploration unterzogen und sich seither nicht der Kirchlichen Eignungsklärung unterstellt haben, erfolgt die Kirchliche Eignungsklärung unverändert in der Form der Entwicklungsorientierten Eignungsabklärung. Für diese Fälle bleiben Art. 5 lit. d und m, 8 Abs. 1 lit. c, 11, 17 lit. e, 18 Abs. 1 lit. a und 23 des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst in der Fassung vom 28. November 2002 anwendbar.
+- II. Die Änderung vom 26. Februar 2018 des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst tritt am 1. Januar 2019 in Kraft.
 
 [^1]: OS 59, 4.
-[^2]: 181.415.
-[^3]: 181.416.
+[^2]: Fassung gemäss B vom 26. Februar 2018 (OS 73, 365; ABl 2018-07-13). In Kraft seit 1. Januar 2019.
+[^3]: Eingefügt durch B vom 26. Februar 2018 (OS 73, 365; ABl 2018-07-13). In Kraft seit 1. Januar 2019.
