@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/35afb318-8132-47f0-ab9d-fc9fdfa2887f/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e6c5262d-e68a-44a5-a5ed-ec43ae0360f4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "portal-html"
 ---
@@ -866,19 +866,33 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 <sup>1</sup> Le département a qualité de partie dans la procédure pénale, au sens de l'article 104, alinéa 2 du Code de procédure pénale[^106] . Il dispose des mêmes droits que la partie plaignante.
 
-###### Art. 59 Recours[^107]
+###### Art. 58b Émoluments[^107]
 
-<sup>1</sup> La loi sur la procédure administrative[^108] est applicable aux recours contre les décisions du département.
+<sup>1</sup> Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente loi.
+
+<sup>2</sup> L'émolument est calculé en fonction de l'importance du travail accompli.
+
+<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
+
+<sup>4</sup> Le montant des frais extraordinaires, tels que notamment frais de recherche, d'expertise, d'enquête ou de publication, est perçu en sus.
+
+<sup>5</sup> En règle générale, les émoluments et les frais sont supportés par le requérant.
+
+<sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
+
+###### Art. 59 Recours[^108]
+
+<sup>1</sup> La loi sur la procédure administrative[^109] est applicable aux recours contre les décisions du département.
 
 <sup>2</sup> …
 
 # Titre VI Dispositions transitoires et finales
 
-###### Art. 60 Dispositions transitoires[^109]
+###### Art. 60 Dispositions transitoires[^110]
 
 <sup>1</sup> Les directeurs d'établissement socio-éducatif en fonction disposent d'un délai de trois mois, dès l'entrée en vigueur de la présente loi, pour solliciter une autorisation de diriger.
 
-###### Art. 60a Dispositions transitoires de la loi du 5 mars 2013[^110]
+###### Art. 60a Dispositions transitoires de la loi du 5 mars 2013[^111]
 
 <sup>1</sup> Les procédures liées au financement des établissements socio-éducatifs (art. 42 et suivants) sont applicables dès l'entrée en vigueur de la loi, mais au plus tard le 01.01.2014.
 
@@ -994,14 +1008,15 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 [^104]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 58; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
 [^105]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 58a; entrée en vigueur au 01.05.2013)
 [^106]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^107]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^108]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^109]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 60; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. 1; entrée en vigueur au 01.05.2013)
-[^110]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 60a; entrée en vigueur au 01.05.2013)
-[^111]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-[^112]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^113]: Code civil suisse du 10 décembre 1907, RS 210
-[^114]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^115]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
-[^116]: Voir l'organigramme de l'Etat de Vaud
-[^117]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^107]: Historique: Modif. 11 du 11.12.2018 (Introduction Art. 58b; entrée en vigueur au 01.01.2019)
+[^108]: Historique: Modif. 2 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^109]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^110]: Historique: Modif. 4 du 17.03.2009 (Modification Art. 60; entrée en vigueur au 01.10.2009) / Modif. 7 du 05.03.2013 (Modification Al. 1; entrée en vigueur au 01.05.2013)
+[^111]: Historique: Modif. 7 du 05.03.2013 (Introduction Art. 60a; entrée en vigueur au 01.05.2013)
+[^112]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+[^113]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^114]: Code civil suisse du 10 décembre 1907, RS 210
+[^115]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^116]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
+[^117]: Voir l'organigramme de l'Etat de Vaud
+[^118]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
