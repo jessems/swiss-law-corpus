@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/73881/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/73883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -314,37 +314,54 @@ Kern- oder Altstadtzone, ist kein Nachweis zu erbringen.
 orte abzuklären.
 2 Eine Standortevaluation entfällt, wenn ein bestehender Standort
 genutzt werden kann.
-§ 20quater 8)
+§ 20quater 11)
 1
-Thermische Solaranlagen sind gemäss Baugesetz bewilligungs- Technische
-Normen
-frei, wenn sie nach der Norm EN 12975 geprüft sind.
-Solaranlagen
+Meldungen von baubewilligungsfreien Solaranlagen haben mit Meldung
+Solaranlagen 11)
+dem im Internet aufgeschalteten Meldeformular zu erfolgen.
 2
-Photovoltaikanlagen sind gemäss Baugesetz bewilligungsfrei,
+Das Formular ist im Doppel 30 Tage vor Baubeginn der kommunalen Baubehörde einzureichen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2019
 
 7
 
 700.101
 
 Verordnung zum Baugesetz (BauV)
-wenn sie nach den Normen IEC 61215, IEC 61646 oder IEC 61730
-geprüft sind.
+3
+Beizulegen ist mindestens ein Situationsplan im Doppel mit der
+eingezeichneten Solaranlage.
+4
+Für die Meldungen von baubewilligungsfreien Solaranlagen werden keine Gebühren erhoben.
 
-Rebhütten und
-andere
-Kleinbauten 7)
+Baubewilligungsfreie
+Vorhaben
+
+§ 20quinquies 12)
+In reinen, nicht überlagerten Wohnzonen und in Arbeitszonen
+(Gewerbe- und Industriezonen) sind bewilligungsfrei
+a) Kleinstbauten bis 8 m3
+b) Unterhalts-, Instandstellungs- und Reparaturarbeiten
+c) bauliche Massnahmen im Innern
+d) Gartenmöblierung und Kinderspielgeräte
+
+E. Zuständigkeiten 12)
+
+Zuständigkeit
+für Rebhütten
+und andere
+Kleinbauten 11)
 
 Aufsichtsbehörde gemäss
 Zweitwohnungsgesetz
 
+8
+
 § 21 7)
-1
-Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der
+1 Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der
 Bauzonen und ausserhalb des Waldes wie erdverlegte Leitungen,
 Kleinantennenanlagen und dergleichen.
 2 Als Rebhütten gelten eingeschossige Bauten mit einer Grundfläche von höchstens 12 m2 und einem gedeckten Vorplatz von
@@ -363,99 +380,108 @@ Das Planungs- und Naturschutzamt ist Aufsichtsbehörde gemäss
 Art. 15 des Bundesgesetzes über Zweitwohnungen vom 20. März
 2015 (Zweitwohnungsgesetz).
 
-E. Übertragung von Bewilligungskompetenzen 7)
-
-Bauvorhaben
-gemäss Art. 57
-BauG 7)
-1. Umfang der
-Übertragung
-
-§ 22 5)
-1
-Das Planungs- und Naturschutzamt ist zuständig für die Erteilung
-von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art.
-57 Abs. 1 BauG.
-3
-Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1
-BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der
-Umweltverträglichkeitsprüfung unterliegt.
-
-2. Gesuch
-
-§ 23
-1 Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und
-
-8
-
 Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Baugesetz (BauV)
 
 700.101
 
+§ 22 5)
+Das Planungs- und Naturschutzamt ist zuständig für die Erteilung Zuständigkeit
+von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art. gemäss Art. 57
+BauG 11)
+57 Abs. 1 BauG.
+3
+Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1
+BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der
+Umweltverträglichkeitsprüfung unterliegt.
+1
+
+§ 22bis 12)
+1 Das Baudepartement ist zuständiges Departement im Sinne von
+Zuständigkeit
+Art. 5 Abs. 1 und Art. 7 Abs. 2 des Mehrwertausgleichsgesetzes gemäss Mehrwertausgleichs(MAG).
+gesetz (MAG)
+2 Das Planungs- und Naturschutzamt ist zuständig für die Verfügung der Mehrwertabgabe (Art. 5 Abs. 1 MAG) und für den Eintrag
+des Pfandrechts im Grundbuch (Art. 7 Abs. 2 MAG).
+
+F.
+
+Übertragung von Bewilligungskompetenzen 12)
+
+§ 23
+1 Der Gemeinderat hat das Gesuch um Übertragung der ZustänGesuch 11)
+digkeit für die Bewilligung von industriellen, gewerblichen und
 landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung oder Einstellhallen für Motorfahrzeuge,
 Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben beschränktes
 Gesuch ist nicht zulässig. 10)
-2 Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
+2
+Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
 a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der
 Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss
 Art. 66 BauG;
 b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals, unter Beilage der Pflichtenhefte und allfälliger Leistungsaufträge;
 c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art.
 82 BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle.
-3 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. 10)
-§ 24
-Der Antrag des Baudepartementes an den Regierungsrat enthält 3. Antrag
-eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
-Durchführung der Bewilligungsverfahren nötigen Bedingungen und
-Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene Regelung über die Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
-§ 25
-Beschlüsse des Regierungsrates über die Erweiterung der Baube- 4. Veröffentdes
-willigungskompetenz von Gemeinden werden im Amtsblatt veröf- lichung
-Beschlusses
-fentlicht und in die kantonale Gesetzessammlung aufgenommen.
-§ 26
-Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5. Aufsicht
-über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
-Art. 57 Abs. 1 lit. c - f BauG.
-2 Das Baudepartement ordnet die zur Beseitigung von allfälligen
-Mängeln nötigen Massnahmen an.
 3
-Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
-Mängel innert der angesetzten Frist zu beheben, beantragt das
-Baudepartement dem Regierungsrat den Entzug der übertragenen
-Bewilligungskompetenz.
-1
+Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat Antrag. 10)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2019
 
 9
 
 700.101
 
-Verordnung zum Baugesetz (BauV)
+Antrag
 
-6. Rückgabe der
-Bewilligungskompetenz
+11)
+
+Veröffentlichung des
+Beschlusses 11)
+
+Aufsicht
+
+11)
+
+Rückgabe der
+Bewilligungskompetenz 11)
+
+Verordnung zum Baugesetz (BauV)
+§ 24
+Der Antrag des Baudepartementes an den Regierungsrat enthält
+eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
+Durchführung der Bewilligungsverfahren nötigen Bedingungen und
+Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene Regelung über die Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
+§ 25
+Beschlüsse des Regierungsrates über die Erweiterung der Baubewilligungskompetenz von Gemeinden werden im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung aufgenommen.
+§ 26
+Der Gemeinderat erstattet dem Baudepartement jährlich Bericht
+über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
+Art. 57 Abs. 1 lit. c - f BauG.
+2 Das Baudepartement ordnet die zur Beseitigung von allfälligen
+Mängeln nötigen Massnahmen an.
+3 Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
+Mängel innert der angesetzten Frist zu beheben, beantragt das
+Baudepartement dem Regierungsrat den Entzug der übertragenen
+Bewilligungskompetenz.
+1
 
 § 27 10)
 Die übertragene Bewilligungskompetenz kann unter Einhaltung einer zweijährigen Anzeigefrist an das Baudepartement zurückgegeben werden.
 
-F.
+G. Schlussbestimmungen 11)
 
 I. Aufhebung
 bisherigen
 Rechts
 
-II. Inkrafttreten
-
-Schlussbestimmungen 8)
+10
 
 § 28
-1 Die folgenden Erlasse werden aufgehoben:
+1
+Die folgenden Erlasse werden aufgehoben:
 a) die Verordnung betreffend die Erschliessung von Grundstücken
 für die Überbauung (Erschliessungsverordnung) vom 6. April
 1971;
@@ -464,14 +490,23 @@ b) die Verordnung zum Bundesgesetz über die Raumplanung vom
 1982
 c) die Verordnung betreffend den Bau von Rebhütten ausserhalb
 der Bauzonen vom 14. Mai 1974;
+Schaffhauser Rechtsbuch 1997
+
+Verordnung zum Baugesetz (BauV)
+
+700.101
+
 d) der Beschluss des Regierungsrates über die Zuständigkeit für
 die Bewilligung von Garagen vom 23. November 1982;
 e) der Beschluss des Regierungsrates über die Zuständigkeit für
 die Bewilligung von Bauvorhaben gemäss Art. 61 Abs. 1 des
 Baugesetzes vom 15. November 1983.
 § 29
-1 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+II. Inkrafttreten
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+
 Fussnoten:
 1) Amtsblatt 1998, S. 1811.
 3) Fassung gemäss RRB vom 19. Februar 2008, in Kraft getreten am
@@ -485,23 +520,18 @@ März 2008 (Amtsblatt 2008, S. 245).
 am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
 8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1817).
-
-10
-
-Schaffhauser Rechtsbuch 1997
-
-Verordnung zum Baugesetz (BauV)
-
-700.101
-
 9) Eingefügt durch RRB vom 15. Dezember 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1979).
 10) Fassung gemäss RRB vom 27. September 2016, in Kraft getreten
 am 1. Oktober 2016 (Amtsblatt 2016, S. 1519).
+11) Fassung gemäss RRB vom 11. Dezember 2018, in Kraft getreten
+am 1. Januar 2019 (Amtsblatt 2018, S. 2123).
+12) Eingefügt durch RRB vom 11. Dezember 2018, in Kraft getreten am
+1. Januar 2019 (Amtsblatt 2018, S. 2123).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2019
 
 11
 
@@ -645,7 +675,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2016
+1/2019
 
 27
 
