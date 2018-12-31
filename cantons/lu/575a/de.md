@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2018-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3251/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.04.2018)
+vom 20.05.2014 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>2</sup> Für die Erstausbildung auf der Tertiärstufe beträgt der Stipendienanteil bis zu einem Fehlbetrag von 16 000 Franken mindestens zwei Drittel.
 
-<sup>3</sup> Für vorbereitende und ergänzende Bildungsangebote richtet sich die Form der Gewährung der Ausbildungsbeiträge nach der angestrebten Ausbildung.
+<sup>3</sup> Für vorbereitende und ergänzende Bildungsangebote richtet sich die Form der Gewährung der Ausbildungsbeiträge nach der Zuordnung dieser Angebote entweder zur Sekundarstufe II oder zur Tertiärstufe. \*
 
 ## 3.2 Private Ausbildungsdarlehen
 
@@ -276,7 +276,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist der Dienststelle Berufs und Weiterbildung zusammen mit den verlangten Unterlagen auf einem amtlichen Formular einzureichen. Für Ausbildungen auf der Tertiärstufe und Weiterbildungen hat das Gesuch zusätzlich einen Laufbahnentwurf zu enthalten.
 
-<sup>2</sup> Das Gesuch ist spätestens drei Monate nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung notwendig. \*
+<sup>2</sup> Das Gesuch ist für jedes Ausbildungsjahr spätestens drei Monate nach dessen Beginn einzureichen. \*
 
 ###### § 30 Persönliches Gespräch
 
@@ -284,7 +284,7 @@ beschliesst:
 
 ###### § 31 Beitragsgewährung und Beitragsauszahlung
 
-<sup>1</sup> Bei Erstausbildungen werden nur für das laufende Ausbildungsjahr Ausbildungsbeiträge gewährt. Bei allen übrigen Ausbildungen und bei Weiterbildungen wird der Ausbildungsbeitrag für die gesamte Dauer gewährt.
+<sup>1</sup> Ausbildungsbeiträge werden nur für das laufende Ausbildungsjahr gewährt. \*
 
 <sup>2</sup> Wird das Gesuch verspätet eingereicht, werden für das laufende Ausbildungsjahr keine Ausbildungsbeiträge gewährt.
 
@@ -407,6 +407,7 @@ G 2014 227
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.05.2014 | 19.05.2014 | Erstfassung | G 2014 227 |
+| § 7 Abs. 3 | 13.11.2018 | 01.01.2019 | geändert | G 2018-069 |
 | § 17 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | G 2016-71 |
 | § 17 Abs. 2 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 17 Abs. 2 | 13.03.2018 | 01.04.2018 | geändert | G 2018-022 |
@@ -418,6 +419,8 @@ G 2014 227
 | § 26 Abs. 1 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 27 Abs. 1 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 29 Abs. 2 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
+| § 29 Abs. 2 | 13.11.2018 | 01.01.2019 | geändert | G 2018-069 |
+| § 31 Abs. 1 | 13.11.2018 | 01.01.2019 | geändert | G 2018-069 |
 | § 32a | 20.12.2016 | 01.01.2017 | eingefügt | G 2016-71 |
 | § 32a | 13.03.2018 | 01.04.2018 | aufgehoben | G 2018-022 |
 | § 32b | 27.06.2017 | 01.07.2017 | eingefügt | K 2017 1877 \| G 2017-078 |
@@ -447,6 +450,9 @@ G 2014 227
 | 13.03.2018 | 01.04.2018 | § 17 Abs. 2 | geändert | G 2018-022 |
 | 13.03.2018 | 01.04.2018 | § 17 Abs. 3 | geändert | G 2018-022 |
 | 13.03.2018 | 01.04.2018 | § 32a | aufgehoben | G 2018-022 |
+| 13.11.2018 | 01.01.2019 | § 7 Abs. 3 | geändert | G 2018-069 |
+| 13.11.2018 | 01.01.2019 | § 29 Abs. 2 | geändert | G 2018-069 |
+| 13.11.2018 | 01.01.2019 | § 31 Abs. 1 | geändert | G 2018-069 |
 
 [^1]: SRL Nr. 575 (G 2014 217)
 [^2]: G 2003 46 (SRL Nr. 575a)
