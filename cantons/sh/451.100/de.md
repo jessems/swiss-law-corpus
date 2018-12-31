@@ -3,356 +3,323 @@ jurisdiction: "SH"
 number: "451.100"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Schaffhausen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73458/de"
+version: "2019-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/451.100/versions/1632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14534"
-format: "pdf"
+format: "lexwork"
 ---
 
 451.100
 
-Gesetz
-über den Natur- und Heimatschutz
-im Kanton Schaffhausen
-vom 12. Februar 1968
+Gesetz<br>über den Natur- und Heimatschutz im Kanton Schaffhausen
 
-Der Grosse Rat des Kantons Schaffhausen
-beschliesst als Gesetz:
+Vom 12.02.1968 (Stand 01.01.2019)
 
-I.
+Der Grosse Rat des Kantons Schaffhausen,
 
-Allgemeines
+beschliesst:
 
-Art. 1 1)
-1
-Schützenswerte Landschaften, Erholungsräume und Ortsbilder, Grundsatz
-geschichtliche Stätten sowie Natur- und Kulturdenkmäler sind zu
-schützen und, wo das allgemeine Interesse überwiegt, ungeschmälert zu erhalten. Soweit möglich, sind sie der Allgemeinheit zugänglich zu machen.
-2
-Die natürlichen Gleichgewichte dürfen nicht wesentlich beeinträchtigt werden.
-3
-Freilebende Tiere und wildwachsende Pflanzen sind zu schonen
-und vor der Ausrottung zu bewahren.
-Art. 1a 2)
-Zur Erhaltung der natürlichen Flusslandschaft am Rhein wenden Schutz des
-sich die Staatsorgane namentlich gegen die künstliche Abflussre- Rheins
-gulierung, die Hochrheinschiffahrt und die Ableitung von Wasser in
-andere hydrologische Einzugsgebiete, sofern sie nicht der Trinkwasserversorgung dient.
-Art. 2
-Massnahmen, welche die Behörden im Interesse des Natur- und Massnahmen
-Heimatschutzes treffen, dürfen in die Eigentumsrechte nicht stärker
-eingreifen, als zur Erreichung des angestrebten Zieles notwendig
-ist.
-Amtsblatt 1968, S. 1154; Rechtsbuch 1964, Nr. 251.
-Schaffhauser Rechtsbuch 1997
+# 1 Allgemeines
 
-1/2008
+###### Art. 1 \* Grundsatz
 
-1
+<sup>1</sup> Schützenswerte Landschaften, Erholungsräume und Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler sind zu schützen und, wo das allgemeine Interesse überwiegt, ungeschmälert zu erhalten. Soweit möglich, sind sie der Allgemeinheit zugänglich zu machen.
 
-451.100
+<sup>2</sup> Die natürlichen Gleichgewichte dürfen nicht wesentlich beeinträchtigt werden.
 
-Entschädigung
+<sup>3</sup> Freilebende Tiere und wildwachsende Pflanzen sind zu schonen und vor der Ausrottung zu bewahren.
 
-Enteignung
+###### Art. 1a \* Schutz des Rheins
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
+<sup>1</sup> Zur Erhaltung der natürlichen Flusslandschaft am Rhein wenden sich die Staatsorgane namentlich gegen die künstliche Abflussregulierung, die Hochrheinschiffahrt und die Ableitung von Wasser in andere hydrologische Einzugsgebiete, sofern sie nicht der Trinkwasserversorgung dient.
 
-Art. 3
-Beschränkungen des Eigentums begründen einen Anspruch auf
-Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommen.
-Art. 4
-Führen die üblichen Massnahmen im Interesse des Natur- und
-Heimatschutzes zu keinem Erfolg, so kann der Regierungsrat im
-Sinne von Art. 2 des Enteignungsgesetzes vom 21. Dezember
-1964 3) die Enteignung des zu schützenden Objektes beschliessen.
+###### Art. 2 Massnahmen
 
-II.
+<sup>1</sup> Massnahmen, welche die Behörden im Interesse des Natur- und Heimatschutzes treffen, dürfen in die Eigentumsrechte nicht stärker eingreifen, als zur Erreichung des angestrebten Zieles notwendig ist.
 
-Naturschutzverordnung
+###### Art. 3 Entschädigung
 
-Aufgaben der
-Gemeinden
+<sup>1</sup> Beschränkungen des Eigentums begründen einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommen.
 
-Aufgaben des
-Kantons
+###### Art. 4 Enteignung
 
-Massnahmen
+<sup>1</sup> Führen die üblichen Massnahmen im Interesse des Natur- und Heimatschutzes zu keinem Erfolg, so kann der Regierungsrat im Sinne von Art. 2 des Enteignungsgesetzes vom 21. Dezember 1964[^1] die Enteignung des zu schützenden Objektes beschliessen.
 
-Art. 5
-Zum Schutze der freilebenden Tiere und der wildwachsenden
-Pflanzen erlässt der Regierungsrat eine Naturschutzverordnung 4).
-Art. 6 5)
-1
-Die Gemeinden erstellen und führen ein Inventar der Schutzzonen
-und Schutzobjekte.
-2
-Das Inventar und seine Änderung bedürfen der Zustimmung der
-Stimmberechtigten oder eines von ihnen bestimmten Organs sowie
-der Genehmigung des Regierungsrates.
-3
-Der Regierungsrat ist befugt, Fristen anzusetzen. Vernachlässigt
-eine Gemeinde ihre Inventarisierungspflicht, hat der Regierungsrat
-das Inventar auf ihre Kosten aufzustellen.
-Art. 6a 6)
-Der Regierungsrat nimmt besonders schutzwürdige Zonen und
-Einzelobjekte, namentlich diejenigen von nationaler Bedeutung, in
-ein kantonales Inventar auf.
+# 2 Massnahmen
 
-Art. 6b 6)
-Rechtsmittel der 1 Soweit gegen Verfügungen oder Erlasse des Kantons oder der
-privaten
-Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht
-Organisationen
-auch ideellen Vereinigungen zu, die sich statutengemäss hauptsächlich dem Natur- oder Heimatschutz widmen, gesamtschweizerisch oder auf dem ganzen Kantonsgebiet tätig sind und seit mindestens 5 Jahren bestehen.
+###### Art. 5 Naturschutzverordnung
 
-2
+<sup>1</sup> Zum Schutze der freilebenden Tiere und der wildwachsenden Pflanzen erlässt der Regierungsrat eine Naturschutzverordnung[^2].
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 5a \* Massnahmen: Arten
 
-451.100
+<sup>1</sup> Der Natur- und Heimatschutz wird durch folgende Massnahmen grundeigentümerverbindlich sichergestellt:
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
+- a) Massnahmen des Planungsrechts gemäss Baugesetz
+- b) Schutzzonen im Sinne von Art. 7, 7a und 7b
+- c) Verfügungen im Sinne von Art. 8, 8a und 8b
+- d) öffentlich-rechtliche Verträge
 
-2
-Unter den gleichen Voraussetzungen steht das Beschwerderecht
-regionalen und lokalen Organisationen zu gegen Verfügungen und
-Erlasse, die ihr Tätigkeitsgebiet betreffen.
+###### Art. 6 \*
 
-Art. 7 5)
-1
-Als Schutzzonen sind in der Regel mehrere Grundstücke umfas- Schutzzonen
-sende, bauliche oder natürliche Gesamterscheinungen auszu- 1. Inhalt
-scheiden, deren Schutzwürdigkeit sich weniger aus dem Wert ihrer
-Bestandteile an sich, als besonders aus deren Zusammenwirken zu
-einem charakteristischen Ganzen ergibt.
-2
-Darunter fallen namentlich Landschaften, Erholungsräume, Flussufer, Naturreservate, wichtige Lebensräume für Tiere und Pflanzen,
-wertvolle Ortsbilder und dergleichen.
-3
-Für Schutzzonen sind die erforderlichen Schutzziele in Form von
-Rechtssätzen festzulegen.
+<sup>1</sup> Die Gemeinden erstellen und führen unter Berücksichtigung der Vorgabe von Bund und Kanton Inventare der Schutzzonen und Schutzobjekte gemäss Art. 5a (Denkmalschutzinventar und Naturschutzinventar). Die Inventare und ihre Änderung bedürfen der Genehmigung des Regierungsrates[^3].
 
-Art. 7a 6)
-1
-Für den Erlass von Bestimmungen über die Schutzzonen durch 2. Verfahren
-die Gemeinden gelten die Vorschriften des Baugesetzes über den
-Erlass von Quartierplänen. 7)
-2
-Für den Erlass von Bestimmungen über die Schutzzonen durch
-den Regierungsrat sind diese Vorschriften mit Ausnahme der Bestimmung über das Genehmigungsverfahren sinngemäss anwendbar.
-3
-Im übrigen gelten die Vorschriften des Gesetzes über den
-Rechtsschutz in Verwaltungssachen 8).
-Art. 7b 6)
-1
-Sämtliche Massnahmen, die den Zustand einer Schutzzone dau- 3. Wirkung
-ernd verändern, bedürfen der Bewilligung des Gemeinderates. Dieser holt die Stellungnahme des Baudepartementes 9) ein und stellt
-ihm eine Kopie seines Entscheides zu.
-2
-Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den für die betreffende Schutzzone festgelegten Schutzzielen
-nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
-3
-Gegen Entscheide der Gemeinderäte können sowohl die Betroffenen als auch das Baudepartement 9) nach den Bestimmungen
-des Gesetzes über den Rechtsschutz in Verwaltungssachen 8) Rekurs an den Regierungsrat erheben.
+<sup>2</sup> Soweit die Gemeinden den Denkmalschutz im Sinne von Art. 5a nicht direkt grundeigentümerverbindlich sicherstellen, erstellen und führen sie unter Berücksichtigung der Vorgabe von Bund und Kanton ein behördenverbindliches Verzeichnis der schützenswerten Zonen und Objekte. Das Verzeichnis und seine Änderungen werden vom Gemeinderat beschlossen und in geeigneter Form publiziert. Sie bedürfen der Genehmigung des Regierungsrates und sind den betroffenen Grundeigentümern mitzuteilen.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Die Gemeinden setzen das Verzeichnis durch Massnahmen im Sinne von Art. 5a grundeigentümerverbindlich um. Gestützt darauf erfolgte Aufnahmen von Schutzzonen oder Schutzobjekten in das Denkmalschutzinventar erfordern keine Genehmigung des Regierungsrates.
 
-1/2008
+<sup>4</sup> Jeder Grundeigentümer ist jederzeit berechtigt, von der zuständigen Behörde einen Entscheid über die Schutzwürdigkeit seines Grundstücks und über den Umfang allfälliger Schutzmassnahmen zu verlangen, wenn er ein aktuelles Interesse glaubhaft macht.
 
-3
+<sup>5</sup> Eine Schutzmassnahme im Sinne von Art. 5a ist spätestens zu treffen, wenn aufgrund eines Bauvorhabens oder anderer geplanter Massnahmen das Schutzziel eines gemäss Abs. 2 verzeichneten Objekts oder einer verzeichneten Zone beeinträchtigt werden könnte. Von einer Schutzmassnahme ist abzusehen, wenn überwiegende private oder öffentliche Interessen gegen eine solche sprechen.
 
-451.100
+###### Art. 6a \* Aufgaben des Kantons
 
-Schutzobjekte
-1. Inhalt
+<sup>1</sup> Der Regierungsrat nimmt besonders schützenswerte Zonen und Objekte, namentlich diejenigen von nationaler und regionaler Bedeutung, in kantonale Inventare auf (Denkmalschutzinventar und Naturschutzinventar).
 
-2. Verfahren
+###### Art. 6b \* Rechtsmittel der privaten Organisationen
 
-3. Wirkung
+<sup>1</sup> Soweit gegen Verfügungen oder Erlasse des Kantons oder der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch ideellen Vereinigungen zu, die sich statutengemäss hauptsächlich dem Natur- oder Heimatschutz widmen, gesamtschweizerisch oder auf dem ganzen Kantonsgebiet tätig sind und seit mindestens 5 Jahren bestehen.
 
-Anmerkung im
-Grundbuch
+<sup>2</sup> Unter den gleichen Voraussetzungen steht das Beschwerderecht regionalen und lokalen Organisationen zu gegen Verfügungen und Erlasse, die ihr Tätigkeitsgebiet betreffen.
 
-4
+###### Art. 7 \* Schutzzonen: Inhalt
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
-Art. 8 5)
-1
-Als Schutzobjekte sind Gegenstände zu bezeichnen, deren
-Schutzwürdigkeit sich aus ihrer Bedeutung als wertvolles Einzelobjekt ergibt.
-2
-Darunter fallen namentlich geologische Naturdenkmäler, stehende
-Gewässer und Wasserläufe, einzelne Bäume und Baumbestände,
-Hecken, Kleinbiotope und Aussichtspunkte sowie Baudenkmäler,
-einzelne Gebäudeteile, archäologische Fundstätten und dergleichen.
-3
-Die Schutzziele für die einzelnen Schutzobjekte sind in den Inventaren zu beschreiben.
-Art. 8a 10)
-1
-Die Bezeichnung der Schutzobjekte erfolgt durch Verfügung.
-2
-Gegen die Bezeichnung eines Schutzobjektes durch die Gemeinden steht den Betroffenen das Recht des Rekurses an den Regierungsrat offen.
-3
-Gegen die Bezeichnung eines Schutzobjektes durch den Regierungsrat steht den Betroffenen die Verwaltungsgerichtsbeschwerde
-an das Obergericht offen.
-Art. 8b 10)
-1
-Sämtliche Massnahmen, die den Zustand eines Schutzobjektes
-dauernd verändern, bedürfen der Bewilligung des Baudepartementes 9).
-2
-Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den für das betreffende Schutzobjekt festgelegten Schutzzielen nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
-3
-Gegen Entscheide des Baudepartementes 9) können die Betroffenen nach den Bestimmungen des Gesetzes über den Rechtsschutz
-in Verwaltungssachen 11) Rekurs an den Regierungsrat erheben.
-Art. 9 12)
-Schutzzonen und Schutzobjekte sind mit den für sie geltenden
-Schutzzielen als öffentlich-rechtliche Eigentumsbeschränkungen im
-Sinne von Art. 962 des Schweizerischen Zivilgesetzbuches im
-Grundbuch anzumerken.
+<sup>1</sup> Als Schutzzonen sind in der Regel mehrere Grundstücke umfassende, bauliche oder natürliche Gesamterscheinungen auszuscheiden, deren Schutzwürdigkeit sich weniger aus dem Wert ihrer Bestandteile an sich, als besonders aus deren Zusammenwirken zu einem charakteristischen Ganzen ergibt.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Darunter fallen namentlich Landschaften, Erholungsräume, Flussufer, Naturreservate, wichtige Lebensräume für Tiere und Pflanzen, wertvolle Ortsbilder und dergleichen.
 
-451.100
+<sup>3</sup> Für Schutzzonen sind die erforderlichen Schutzziele in Form von Rechtssätzen festzulegen.
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
+###### Art. 7a \* Schutzzonen: Verfahren
 
-III. Finanzierung
-5)
+<sup>1</sup> Für den Erlass von Bestimmungen über die Schutzzonen durch die Gemeinden gelten die Vorschriften des Baugesetzes über den Erlass von Quartierplänen[^4].
 
-Art. 10
-1
-Entschädigungen, die infolge der Aufnahme von Grundstücken Leistungen der
-und Schutzobjekten in ein Gemeindeinventar geleistet werden Gemeinden;
-Beiträge
-müssen, sind von den Gemeinden zu bezahlen.
-des Kantons
-2
-Der Kanton entrichtet in der Regel an die Leistungen der Gemeinden Beiträge.
-3
-Die Höhe der Beiträge richtet sich nach der Bedeutung der
-Schutzzonen und Schutzobjekte sowie nach der Finanzkraft der
-Gemeinden.
-Art. 11 5)
-1
-Entschädigungen die infolge der Aufnahme von Grundstücken Leistungen
-und Schutzobjekten in das kantonale Inventar geleistet werden des Kantons
-müssen, sind vom Kanton zu bezahlen.
-2
-Der Kanton entrichtet gestützt auf Programm- beziehungsweise
-Leistungsvereinbarungen mit dem Bund Naturschutz- und Denkmalpflegebeiträge. Der Regierungsrat ist zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen
-im Sinne von Art. 13 und Art. 18d des Bundesgesetzes über den
-Natur- und Heimatschutz (NHG) vom 1. Juli 1966. 16)
-Art. 12
-1
-Der Kanton äufnet einen Natur- und Heimatschutzfonds zur Fi- Natur- und
-Heimatschutznanzierung von: 5)
-fonds
-a) Beiträgen an die Gemeinden gemäss Art. 10 Abs. 2;
-b) Entschädigungen, die vom Kanton gemäss Art. 11 geleistet
-werden müssen;
-c) anderen Massnahmen im Interesse des Natur- und Heimatschutzes.
-2
-Dem Fonds wird jährlich ein Betrag von bis zu 800 000 Fr. zugewiesen. Das Fondsvermögen ist marktkonform zu verzinsen. 13)
-3
-Der Regierungsrat verfügt über die Mittel des Fonds. 5)
+<sup>2</sup> Für den Erlass von Bestimmungen über die Schutzzonen durch den Regierungsrat sind diese Vorschriften mit Ausnahme der Bestimmung über das Genehmigungsverfahren sinngemäss anwendbar.
 
-IV. Vollzug
-Art. 13
-Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
+<sup>3</sup> Im Übrigen gelten die Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^5].
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 7b \* Wirkung
 
-Vollzug
+<sup>1</sup> Massnahmen, die den Zustand einer Schutzzone dauernd verändern, bedürfen der Bewilligung des Gemeinderates. Dieser holt bei Schutzzonen nationaler oder regionaler Bedeutung eine Stellungnahme der kantonalen Fachstelle ein. Bei Schutzzonen lokaler Bedeutung kann die Stellungnahme einer kantonalen, kommunalen oder privaten Fachstelle eingeholt werden.
 
-1/2008
+<sup>2</sup> Bei Massnahmen von untergeordneter Bedeutung kann auf die Stellungnahme einer Fachstelle verzichtet werden. Der Regierungsrat bestimmt diese Massnahmen.
 
-5
+<sup>3</sup> Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den für die betreffende Schutzzone festgelegten Schutzzielen nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
 
-451.100
+<sup>4</sup> Gegen den Entscheid des Gemeinderates können die Betroffenen nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen Rekurs an den Regierungsrat erheben. Die Bewilligung wird dem Baudepartement zugestellt, welches dagegen innert 30 Tagen beim Regierungsrat Rekurs erheben kann.
 
-Natur- und
-Heimatschutzkommission
+###### Art. 8 \* Schutzobjekte: Inhalt
 
-Inkrafttreten
+<sup>1</sup> Als Schutzobjekte sind Gegenstände zu bezeichnen, deren Schutzwürdigkeit sich aus ihrer Bedeutung als wertvolles Einzelobjekt ergibt.
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
-Art. 14 5)
-1
-Zur fachlichen Beratung von Fragen des Natur- und Heimatschutzes bestellt der Regierungsrat eine siebengliedrige Natur- und
-Heimatschutzkommission.
-2
-Der Natur- und Heimatschutzkommission sind insbesondere zur
-Stellungnahme zu unterbreiten:
-a) Vorhaben im Bereich der im kantonalen Inventar aufgeführten
-Schutzzonen und Schutzobjekte, sofern ihre Auswirkungen die
-angestrebten Schutzziele erheblich beeinträchtigen; 15)
-b) kantonale Richtpläne;
-c) Bauordnungen und Zonenpläne;
-d) Inventare gemäss Art. 6 und 6a;
-e) die generellen Meliorationsprojekte;
-f) die Ausführungsbestimmungen zu diesem Gesetz;
-g) die Verwendung des Natur- und Heimatschutzfonds;
-h) Programm- beziehungsweise Leistungsvereinbarungen mit dem
-Bund. 16)
-Art. 15
-1
-Dieses Gesetz tritt nach Annahme durch das Volk in Kraft 14) und
-ist in die kantonale Gesetzessammlung aufzunehmen.
-2
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 29.
-April 1963 über die Finanzierung von Massnahmen im Interesse
-des Natur- und Heimatschutzes aufgehoben.
+<sup>2</sup> Darunter fallen namentlich geologische Naturdenkmäler, stehende Gewässer und Wasserläufe, einzelne Bäume und Baumbestände, Hecken, Kleinbiotope und Aussichtspunkte sowie Baudenkmäler, einzelne Gebäudeteile, archäologische Fundstätten und dergleichen.
 
-Fussnoten:
-1) Fassung gemäss G vom 6. Dezember 1976, in Kraft getreten am 15.
-März 1977 (Amtsblatt 1977, S. 565).
-2) Eingefügt durch G vom 6. Dezember 1976, in Kraft getreten am 15.
-Mai 1977 (Amtsblatt 1977, S. 565).
-3) SHR 711.100.
-4) SHR 451.101.
-5) Fassung gemäss G vom 29. November 1982, in Kraft getreten am 1.
-April 1983 (Amtsblatt 1983, S. 251).
-6) Eingefügt durch G vom 29. November 1982, in Kraft getreten am 1.
-April 1983 (Amtsblatt 1983, S. 251).
-7) SHR 700.100.
-8) SHR 172.200
-9) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 1043).
+<sup>3</sup> Die Schutzziele für die einzelnen Schutzobjekte sind in öffentlich-rechtlichen Verträgen, in Einzelverfügungen, in den Inventaren oder den Bauordnungen zu beschreiben. \*
 
-6
+###### Art. 8a \* Schutzobjekte: Verfahren
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Der grundeigentümerverbindliche Schutz der schützenswerten Objekte erfolgt nach Anhörung der Eigentümerinnen und Eigentümer entweder durch öffentlich-rechtlichen Vertrag, Einzelverfügung oder im Rahmen der Nutzungsplanung durch Erlass von Schutzbestimmungen und Nennung der Schutzobjekte in der Bauordnung. \*
 
-451.100
+<sup>2</sup> Gegen die Bezeichnung eines Schutzobjektes durch die Gemeinden steht den Betroffenen das Recht des Rekurses an den Regierungsrat offen.
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
+<sup>3</sup> Gegen die Bezeichnung eines Schutzobjektes durch den Regierungsrat steht den Betroffenen die Verwaltungsgerichtsbeschwerde an das Obergericht offen.
 
-10) Eingefügt durch G vom 29. November 1982, in Kraft getreten am 1.
-April 1983 (Amtsblatt 1983, S. 251). Art. 9 vom Bundesrat genehmigt
-am 22. September 1983.
-11) SHR 172.200.
-12) Fassung gemäss G vom 29. November 1982, in Kraft getreten am 1.
-April 1983 (Amtsblatt 1983, S. 251). Art. 9 vom Bundesrat genehmigt
-am 22. September 1983.
-13) Fassung gemäss G vom 28. November 1988, in Kraft getreten am 1.
-Juli 1989 (Amtsblatt 1989, S. 627).
-14) In Kraft getreten am 8. September 1968 (Amtsblatt 1968, S. 1154).
-15) Fassung gemäss G vom 21. August 2000, in Kraft getreten am 1.
-Januar 2001 (Amtsblatt 2000, S. 1152, 1788).
-16) Eingefügt durch G vom 4. Juni 2007, in Kraft getreten am 1. Januar
-2008 (Amtsblatt 2007, S. 817, S. 1800).
+###### Art. 8b \* Schutzobjekte: Wirkung
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Massnahmen, die den Zustand eines Schutzobjektes von nationaler oder regionaler Bedeutung dauernd verändern, bedürfen der Bewilligung des Baudepartementes.
 
-1/2008
+<sup>2</sup> Massnahmen, die den Zustand eines Schutzobjektes von lokaler Bedeutung dauernd verändern, bedürfen der Bewilligung des Gemeinderates. Dieser kann die Stellungnahme einer kantonalen, kommunalen oder privaten Fachstelle einholen.
 
-7
+<sup>3</sup> Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den für das betreffende Schutzobjekt festgelegten Schutzzielen nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
 
-451.100
+<sup>4</sup> Gegen Entscheide des Baudepartementes und des Gemeinderates können die Betroffenen nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen Rekurs an den Regierungsrat erheben. In Fällen von Art. 8b Abs. 2 wird die Bewilligung dem Baudepartement zugestellt, welches dagegen innert 30 Tagen beim Regierungsrat Rekurs erheben kann.
 
-8
+###### Art. 9 \* Anmerkung im Grundbuch
 
-G über den Natur- und Heimatschutz im Kanton Schaffhausen
+<sup>1</sup> Schutzzonen und Schutzobjekte sind mit den für sie geltenden Schutzzielen als öffentlich-rechtliche Eigentumsbeschränkungen im Sinne von Art. 962 des Schweizerischen Zivilgesetzbuches im Grundbuch anzumerken.
 
-Schaffhauser Rechtsbuch 1997
+# 3 Finanzierung
+
+###### Art. 10 \* Leistungen der Gemeinden; Beiträge des Kantons
+
+<sup>1</sup> Entschädigungen, die infolge der Aufnahme von Grundstücken und Schutzobjekten in ein Gemeindeinventar geleistet werden müssen, sind von den Gemeinden zu bezahlen.
+
+<sup>2</sup> Der Kanton entrichtet in der Regel an die Leistungen der Gemeinden Beiträge.
+
+<sup>3</sup> Die Höhe der Beiträge richtet sich nach der Bedeutung der Schutzzonen und Schutzobjekte sowie nach der Finanzkraft der Gemeinden.
+
+###### Art. 10a \* Übertragung von Aufgaben
+
+<sup>1</sup> Die Gemeinden können ihre Aufgaben im Bereich des Natur- und Heimatschutzes der kantonalen Fachstelle gegen Entschädigung übertragen.
+
+<sup>2</sup> Entschädigungspflichtig sind auch Stellungnahmen, welche die Gemeinden im Rahmen von Art. 7b Abs. 1 und Art. 8b Abs. 2 bei Schutzzonen und Schutzobjekten von lokaler Bedeutung bei der kantonalen Fachstelle einholen.
+
+###### Art. 11 \* Leistungen des Kantons
+
+<sup>1</sup> Entschädigungen die infolge der Aufnahme von Grundstücken und Schutzobjekten in das kantonale Inventar geleistet werden müssen, sind vom Kanton zu bezahlen.
+
+<sup>2</sup> Der Kanton entrichtet gestützt auf Programm- beziehungsweise Leistungsvereinbarungen mit dem Bund Naturschutz- und Denkmalpflegebeiträge. Der Regierungsrat ist zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen im Sinne von Art. 13 und Art. 18d des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966. \*
+
+###### Art. 11a \* Massnahmen des Heimatschutzes
+
+<sup>1</sup> Der Kanton kann Beiträge ausrichten an:
+
+- a) die anrechenbaren Kosten der Erhaltung, Instandstellung und Pflege von schützenswerten Ortsbildern, Gebäudegruppen und Einzelbauten sowie deren Ausstattung und Umgebung
+- b) die Erforschung und Dokumentation schützenswerter Ortsbilder, Bauten und deren Umgebung sowie beweglicher Kulturgüter von besonderem historischem oder wissenschaftlichem Wert
+- c) den Erwerb von schützenswerten Bauten durch Stiftungen oder öffentlich-rechtliche Körperschaften
+- d) andere vom Bund mit Beiträgen unterstützte Massnahmen
+
+<sup>2</sup> Die Höhe der Beiträge des Kantons gemäss Abs. 1 lit. a liegt zwischen 15 Prozent und 35 Prozent der anrechenbaren Kosten. Die Standortgemeinde ist verpflichtet, ebenfalls Beiträge auszurichten. Die Höhe des Gemeindebeitrages beträgt in der Regel zwei Drittel des Beitrags des Kantons.
+
+<sup>3</sup> Beiträge gemäss Abs. 1 lit. a richten sich nach der Bedeutung des Objekts, nach dem Erhaltungszustand der denkmalwürdigen Substanz sowie nach der Qualität der Renovation und des Substanzerhalts. Die Leistung von Beiträgen gemäss lit. a setzt eine Schutzvereinbarung bzw. eine Unterschutzstellung voraus. Der Regierungsrat regelt, in welchen Fällen ausnahmsweise auf das Erfordernis einer Schutzvereinbarung bzw. Unterschutzstellung verzichtet werden kann.
+
+<sup>4</sup> Auf Beiträge besteht kein Anspruch. Sie werden im Rahmen der bewilligten Kredite gewährt. Beiträge können mit Auflagen und Bedingungen verbunden werden.
+
+###### Art. 11b \* Massnahmen des Natur- und Landschaftsschutzes
+
+<sup>1</sup> Der Kanton kann Beiträge ausrichten an:
+
+- a) die anrechenbaren Kosten der Aufwertung und Wiederherstellung von schützenswerten Landschaften, Lebensräumen und Naturobjekten von kommunaler Bedeutung
+- b) andere vom Bund mit Beiträgen unterstützte Massnahmen von kommunaler Bedeutung
+
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach dem Anteil des Bundes, der Bedeutung des Objektes sowie der Wirksamkeit der Massnahme und beträgt insgesamt höchstens 50 Prozent der anrechenbaren Kosten.
+
+<sup>3</sup> Auf Beiträge besteht kein Anspruch. Sie werden im Rahmen der bewilligten Kredite gewährt. Beiträge können mit Auflagen und Bedingungen verbunden werden.
+
+<sup>4</sup> Der Kanton übernimmt die Kosten für:
+
+- a) den fachgerechten Unterhalt der schützenswerten Landschaften, Lebensräume und Naturobjekte von nationaler und regionaler Bedeutung
+- b) die Kosten für ökologische Mehrleistungen in der Landwirtschaft, welche nicht durch Direktzahlungen gestützt auf die eidgenössische und kantonale Landwirtschaftsgesetzgebung abgegolten werden
+- c) den Erwerb von Grundstücken und dinglichen Rechten zur Sicherstellung von schutzwürdigen Lebensräumen von nationaler und regionaler Bedeutung
+- d) Massnahmen zur Förderung national prioritärer Arten
+- e) die Erarbeitung von ökologischen Projekten, Schutzplänen und Studien von nationaler und regionaler Bedeutung
+- f) Erfolgskontrollen bei Projekten von nationaler und regionaler Bedeutung
+- g) andere vom Bund mit Beiträgen unterstützte Natur- und Landschaftsschutzmassnahmen von nationalem oder kantonalem Interesse
+
+###### Art. 12 Natur- und Heimatschutzfonds
+
+<sup>1</sup> Der Kanton äufnet einen Natur- und Heimatschutzfonds zur Finanzierung von: \*
+
+- a) Beiträgen an die Gemeinden gemäss Art. 10 Abs. 2
+- b) Entschädigungen, die vom Kanton gemäss Art. 11 geleistet werden müssen
+- c) \* Beiträgen gemäss Art. 11a und 11b Abs. 1 und 2
+- d) \* Massnahmen und Projekten gemäss Art. 11b Abs 4
+- e) \* anderen Massnahmen im Interesse des Natur- und Heimatschutzes
+
+<sup>2</sup> Dem Fonds wird jährlich ein Betrag von bis zu Fr. 800'000.00 zugewiesen. Das Fondsvermögen ist marktkonform zu verzinsen. \*
+
+<sup>3</sup> Der Regierungsrat verfügt über die Mittel des Fonds. \*
+
+# 4 Vollzug
+
+###### Art. 13 Vollzug
+
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
+
+###### Art. 14 \* Natur- und Heimatschutzkommission
+
+<sup>1</sup> Zur fachlichen Beratung von Fragen des Natur- und Heimatschutzes bestellt der Regierungsrat eine siebengliedrige Natur- und Heimatschutzkommission.
+
+<sup>2</sup> Der Natur- und Heimatschutzkommission sind insbesondere zur Stellungnahme zu unterbreiten:
+
+- a) \* Vorhaben im Bereich der im kantonalen Inventar aufgeführten Schutzzonen und Schutzobjekte, sofern ihre Auswirkungen die angestrebten Schutzziele erheblich beeinträchtigen
+- b) kantonale Richtpläne
+- c) Bauordnungen und Zonenpläne
+- d) Inventare gemäss Art. 6 und 6a
+- e) die generellen Meliorationsprojekte
+- f) die Ausführungsbestimmungen zu diesem Gesetz
+- g) die Verwendung des Natur- und Heimatschutzfonds
+- h) \* Programm- beziehungsweise Leistungsvereinbarungen mit dem Bund
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk in Kraft[^6] und ist in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 29. April 1963 über die Finanzierung von Massnahmen im Interesse des Natur- und Heimatschutzes aufgehoben.
+
+Abl. 1968, S. 1154
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.02.1968 | 08.09.1968 | Erlass | Erstfassung | Abl. 1968, S. 1154 |
+| 06.12.1976 | 15.03.1977 | Art. 1 | totalrevidiert | Abl. 1977, S. 565 |
+| 06.12.1976 | 15.05.1977 | Art. 1a | eingefügt | Abl. 1977, S. 565 |
+| 29.11.1982 | 01.04.1983 | Art. 6a | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 6b | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 7 | totalrevidiert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 7a | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 7b | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 8 | totalrevidiert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 8a | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 8b | eingefügt | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 9 | totalrevidiert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 10 | totalrevidiert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 11 | totalrevidiert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 12 Abs. 1 | geändert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 12 Abs. 3 | geändert | Abl. 1983, S. 251 |
+| 29.11.1982 | 01.04.1983 | Art. 14 | totalrevidiert | Abl. 1983, S. 251 |
+| 28.11.1988 | 01.07.1989 | Art. 12 Abs. 2 | geändert | Abl. 1989, S. 627 |
+| 21.08.2000 | 01.01.2001 | Art. 14 Abs. 2, a) | geändert | Abl. 2000, S. 1152, 1788 |
+| 04.06.2007 | 01.01.2008 | Art. 11 Abs. 2 | eingefügt | Abl. 2007, S. 817, S. 1800 |
+| 04.06.2007 | 01.01.2008 | Art. 14 Abs. 2, h) | eingefügt | Abl. 2007, S. 817, S. 1800 |
+| 18.09.2017 | 01.01.2019 | Art. 5a | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 6 | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 6a | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 7b | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 8 Abs. 3 | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 8a Abs. 1 | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 8b | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 10a | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 11a | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 11b | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 12 Abs. 1, c) | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 12 Abs. 1, d) | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| 18.09.2017 | 01.01.2019 | Art. 12 Abs. 1, e) | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.02.1968 | 08.09.1968 | Erstfassung | Abl. 1968, S. 1154 |
+| Art. 1 | 06.12.1976 | 15.03.1977 | totalrevidiert | Abl. 1977, S. 565 |
+| Art. 1a | 06.12.1976 | 15.05.1977 | eingefügt | Abl. 1977, S. 565 |
+| Art. 5a | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 6 | 18.09.2017 | 01.01.2019 | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 6a | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 6a | 18.09.2017 | 01.01.2019 | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 6b | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 7 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 7a | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 7b | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 7b | 18.09.2017 | 01.01.2019 | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 8 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 8 Abs. 3 | 18.09.2017 | 01.01.2019 | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 8a | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 8a Abs. 1 | 18.09.2017 | 01.01.2019 | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 8b | 29.11.1982 | 01.04.1983 | eingefügt | Abl. 1983, S. 251 |
+| Art. 8b | 18.09.2017 | 01.01.2019 | totalrevidiert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 9 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 10 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 10a | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 11 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 11 Abs. 2 | 04.06.2007 | 01.01.2008 | eingefügt | Abl. 2007, S. 817, S. 1800 |
+| Art. 11a | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 11b | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 12 Abs. 1 | 29.11.1982 | 01.04.1983 | geändert | Abl. 1983, S. 251 |
+| Art. 12 Abs. 1, c) | 18.09.2017 | 01.01.2019 | geändert | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 12 Abs. 1, d) | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 12 Abs. 1, e) | 18.09.2017 | 01.01.2019 | eingefügt | Abl. 2017, S. 1523, 2018, S. 2128 |
+| Art. 12 Abs. 2 | 28.11.1988 | 01.07.1989 | geändert | Abl. 1989, S. 627 |
+| Art. 12 Abs. 3 | 29.11.1982 | 01.04.1983 | geändert | Abl. 1983, S. 251 |
+| Art. 14 | 29.11.1982 | 01.04.1983 | totalrevidiert | Abl. 1983, S. 251 |
+| Art. 14 Abs. 2, a) | 21.08.2000 | 01.01.2001 | geändert | Abl. 2000, S. 1152, 1788 |
+| Art. 14 Abs. 2, h) | 04.06.2007 | 01.01.2008 | eingefügt | Abl. 2007, S. 817, S. 1800 |
+
+[^1]: SHR 711.100.
+[^2]: SHR 451.101.
+[^3]: Die Gemeinden haben bis 31. Dezember 2020 ein Inventar der Schutzzonen und Schutzobjekte oder ein Verzeichnis der schützenswerten Zonen und Objekte im Sinne von Art. 6 zu erstellen und dem Regierungsrat zur Genehmigung einzureichen. Vernachlässigt eine Gemeinde ihre Inventarisierungspflicht, hat der Regierungsrat das Inventar auf ihre Kosten aufzustellen.
+[^4]: SHR 700.100.
+[^5]: SHR 172.200.
+[^6]: In Kraft getreten am 8. September 1968 (Amtsblatt 1968, S. 1154).
