@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "725.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/76572/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/76574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15324"
 format: "pdf"
 ---
 
 725.11
 Strassengesetz
-Vom 24. September 2000 (Stand 1. Januar 2008)
+Vom 24. September 2000 (Stand 1. Januar 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 120 der Verfassung des Kantons Solothurn vom 8. Juni
@@ -47,7 +47,8 @@ Der Regierungsrat kann eine Organisation, die mit den zuständigen Bundesstellen
 gründen oder sich an einer solchen Organisation beteiligen.
 4
 Der Regierungsrat ist ermächtigt, alle dazu nötigen Massnahmen zu beschliessen. Er ist insbesondere ermächtigt, Vereinbarungen mit anderen
-Kantonen abzuschliessen. Die dazu erforderlichen Mittel sind dem Strassenbaufonds zu entnehmen.
+Kantonen abzuschliessen. Die dazu erforderlichen Mittel sind dem
+Strassenbaufonds zu entnehmen.
 1)
 
 BGS 111.1.
@@ -71,7 +72,8 @@ Ortsverbindungsstrassen.
 2
 …*
 3
-Jede Einwohnergemeinde wird zumindest von einer Kantonsstrasse erschlossen.
+Jede Einwohnergemeinde wird zumindest von einer Kantonsstrasse
+erschlossen.
 § 4
 Gemeindestrassen
 1
@@ -115,8 +117,7 @@ Die Planung der Strassen erfolgt aufgrund der Bestimmungen des Planungs- und Bau
 2
 Der Strassenraum ist entsprechend seiner Funktion unter Berücksichtigung der Verkehrs- und Siedlungsplanung, des Landschafts- und Ortsbildes
 sowie des Natur- und Umweltschutzes so zu planen und zu gestalten, dass
-dieser einerseits den Anforderungen der Verkehrstechnik und Verkehrssicherheit genügt und andererseits dem Charakter von Siedlung und
-Landschaft entspricht.
+dieser einerseits den Anforderungen der Verkehrstechnik und Verkehrssicherheit genügt und andererseits dem Charakter von Siedlung und Landschaft entspricht.
 § 8
 Kantonsstrassen
 1
@@ -133,7 +134,8 @@ Baupreisindexes um jeweils 5% der Teuerung angepasst.
 § 9
 Gemeindestrassen
 1
-Über Neubau und Änderung von Gemeindestrassen beschliesst die Einwohnergemeinde.
+Über Neubau und Änderung von Gemeindestrassen beschliesst die
+Einwohnergemeinde.
 § 10
 Radwege
 1
@@ -153,7 +155,8 @@ Der Bau öffentlicher Abstellplätze für Motorfahrzeuge und Fahrräder ist
 Sache der Gemeinde.
 3
 Rad- und Fusswege im Sinne von § 10 erstellt der Kanton. Die Anlagen
-gehen mit ihrer Vollendung auf Beschluss des Regierungsrates in das Eigentum der Gemeinde über.
+gehen mit ihrer Vollendung auf Beschluss des Regierungsrates in das
+Eigentum der Gemeinde über.
 
 1)
 
@@ -167,7 +170,9 @@ Beleuchtung u.a.
 1
 Die Beleuchtung von Kantonsstrassen ist innerorts Sache der Gemeinde.
 2
-Im übrigen ist die Beleuchtung, Signalisierung und Markierung von Strassen sowie das Einrichten von Anlagen zur Verkehrsregelung Sache des jeweiligen Gemeinwesens.
+Im übrigen ist die Beleuchtung, Signalisierung und Markierung von
+Strassen sowie das Einrichten von Anlagen zur Verkehrsregelung Sache des
+jeweiligen Gemeinwesens.
 § 13
 Landerwerb
 1
@@ -207,7 +212,8 @@ gebührenpflichtig.
 Grundsatz
 1
 Die Strassen sind nach wirtschaftlichen und ökologischen Gesichtspunkten
-so zu unterhalten, dass die Verkehrssicherheit sowie ein zuverlässiger Betrieb, namentlich auch des öffentlichen Verkehrs, gewährleistet ist.
+so zu unterhalten, dass die Verkehrssicherheit sowie ein zuverlässiger
+Betrieb, namentlich auch des öffentlichen Verkehrs, gewährleistet ist.
 
 1)
 
@@ -244,9 +250,9 @@ geregelt werden.
 § 21
 Winterdienst
 1
-Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und personellen Mittel, soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen
-Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar
-erhalten.
+Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und personellen Mittel, soweit es
+wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt,
+gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
 2
 Der Winterdienst obliegt:
 a)
@@ -276,27 +282,27 @@ trägt das für die Arbeit zuständige Gemeinwesen.
 Beiträge der Gemeinden
 1
 Die Gemeinden beteiligen sich an den Kosten für Planung, Projektierung
-und Bau von Kantonsstrassen und Radwegen, die auf ihrem Gemeindegebiet liegen, mit einem Beitrag von 5-50%. Das Gleiche gilt für die Kosten
-bei Schallschutzmassnahmen an bestehenden Gebäuden.
+und Bau von Kantonsstrassen und Radwegen auf ihrem Gemeindegebiet
+mit einem Beitrag von 5-50%, sofern mit dem Projekt Verkehrsbeziehungen neu geschaffen oder wesentlich verändert werden.*
 2
 Die Höhe des Beitrags richtet sich nach einem durch Verordnung des Regierungsrates festgesetzten Schlüssel, der die Funktion der Strasse, das Interesse der Gemeinde und deren Einwohnerzahl berücksichtigt.
 3
 Bei ausserordentlich hohen Kosten für Kunstbauten wie Hangsicherungen, Brücken, Unterführungen u.a. kann der Regierungsrat den Beitragssatz der Gemeinde für diese Aufwendungen maximal auf die Hälfte reduzieren.
 4
-Verlangt die Gemeinde ausserordentliche bauliche oder gestalterische
-Massnahmen, welche über die Anforderungen von § 7 Absatz 2 des Gesetzes hinausgehen und welche vorab in ihrem Interesse liegen, so kann der
-Regierungsrat den Beitragssatz angemessen erhöhen.
+…*
 5
 Der Regierungsrat kann ausnahmsweise auch dann eine vom Schlüssel
-nach Absatz 2 abweichende Kostenbeteiligung festsetzen, wenn ein Sonderbauwerk auf dem Gebiet mehrerer Gemeinden liegt und die Anwendung des Schlüssels zu offensichtlich stossenden Ergebnissen führt.
+nach Absatz 2 abweichende Kostenbeteiligung festsetzen, wenn ein
+Sonderbauwerk auf dem Gebiet mehrerer Gemeinden liegt und die Anwendung des Schlüssels zu offensichtlich stossenden Ergebnissen führt.
 6
 Der Kanton erhebt, unter Vorbehalt von § 14, keine Erschliessungsbeiträge von Privaten.
 § 24
 Finanzierung
 1
 Der Kanton finanziert seine Strassenbau und -unterhaltskosten in erster
-Linie aus den Steuern und Gebühren für Motorfahrzeuge, und im Weiteren mit den Beiträgen des Bundes aus dem Treibstoffzoll und dem Ertrag
-der leistungsabhängigen Schwerverkehrsabgabe.
+Linie aus den Steuern und Gebühren für Motorfahrzeuge, und im Weiteren
+mit den Beiträgen des Bundes aus dem Treibstoffzoll und dem Ertrag der
+leistungsabhängigen Schwerverkehrsabgabe.
 2
 Der Kantonsrat entscheidet im Rahmen des Budgets über die Zuteilung
 der Bundesmittel in den Strassenbaufonds.
@@ -314,6 +320,10 @@ Der Gemeingebrauch kann im öffentlichen Interesse allgemein verbindlichen Einsc
 Gesteigerter Gemeingebrauch
 1
 Jede über den Gemeingebrauch hinausgehende Benutzung einer öffentlichen Strasse ist nur mit Bewilligung und gegen Gebühr zulässig.
+2
+Die Bewilligung erteilt bei Kantonsstrassen das Bau-Departement, bei
+Gemeindestrassen der Gemeinderat, soweit die Gemeinde nichts anderes
+bestimmt.
 1)
 
 6
@@ -321,13 +331,11 @@ Jede über den Gemeingebrauch hinausgehende Benutzung einer öffentlichen Strass
 BGS 711.1.
 
 725.11
-Die Bewilligung erteilt bei Kantonsstrassen das Bau-Departement, bei Gemeindestrassen der Gemeinderat, soweit die Gemeinde nichts anderes bestimmt.
 3
+
 Die Durchführung von Kundgebungen und Versammlungen auf öffentlichen Strassen ist gebührenfrei. Das Sammeln von Unterschriften für Initiativen, Referenden und Petitionen ohne spezielle Einrichtungen ist bewilligungs- und gebührenfrei.
 4
 Vorbehalten bleiben verkehrspolizeiliche Vorschriften.
-2
-
 § 27
 Zutrittsbeschränkung
 1
@@ -356,7 +364,8 @@ Verschmutzung, Abnutzung
 1
 Werden öffentliche Strassen oder ihre Nebenanlagen über das übliche
 Mass verschmutzt, so hat sie der Verursacher oder die Verursacherin sofort
-zu reinigen. Kommen diese der Verpflichtung nicht nach, so kann das Gemeinwesen die Ersatzvornahme zulasten der Pflichtigen anordnen.
+zu reinigen. Kommen diese der Verpflichtung nicht nach, so kann das
+Gemeinwesen die Ersatzvornahme zulasten der Pflichtigen anordnen.
 2
 Wird eine öffentliche Strasse beschädigt oder durch aussergewöhnlich
 starken und einseitigen Gebrauch abgenützt, so hat der Verursacher oder
@@ -423,38 +432,49 @@ Gemäss RRB Nr. 2034 vom 22. Oktober 2002 wird § 23 und § 33 Absatz 1 definiti
 auf den 1. Januar 2003 in Kraft gesetzt.
 
 725.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 28.08.2007
 29.08.2007
 29.08.2007
+12.12.2018
+12.12.2018
 
 Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2019
+01.01.2019
 
 Element
 § 3 Abs. 2
 § 2 Abs. 2
 § 2bis
+§ 23 Abs. 1
+§ 23 Abs. 4
 
 Änderung
 aufgehoben
 geändert
 eingefügt
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2018, 33
+GS 2018, 33
 
 9
 
 725.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 2 Abs. 2
 § 2bis
 § 3 Abs. 2
+§ 23 Abs. 1
+§ 23 Abs. 4
 
 10
 
@@ -462,16 +482,23 @@ Beschluss
 29.08.2007
 29.08.2007
 28.08.2007
+12.12.2018
+12.12.2018
 
 Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2019
+01.01.2019
 
 Änderung
 geändert
 eingefügt
 aufgehoben
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2018, 33
+GS 2018, 33
