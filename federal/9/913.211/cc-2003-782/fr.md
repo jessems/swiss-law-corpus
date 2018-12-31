@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordonnance de l'OFAG du 26 novembre 2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (OIMAS)"
 short: "OIMAS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’accompagnement social dans l’agriculture
 913.211
 
 (OIMAS)
-du 26 novembre 2003 (Etat le 1er janvier 2018)
+du 26 novembre 2003 (Etat le 1er janvier 2019)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 3, al. 3, 3a, al. 2, 10, al. 1, 16a, al. 3, 18, al. 3, 19, al. 4 et 8, 19e, al. 3,
@@ -139,23 +139,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 oct. 2017, en vigueur 
 Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
 O de l’OFAG
 
-Art. 67
-
 913.211
 
-Aide à l’investissement maximale pour les bâtiments d’exploitation
-
-1 La contribution maximale allouée par exploitation pour des bâtiments d’exploi-
-
-tation est fixée dans l’annexe 4, ch. III .
-2 Les crédits d’investissement ne peuvent dépasser les montants fixés à l’art. 47,
-
-al. 1, OAS.
-3 Lors de la construction en commun de bâtiments (communautés d’exploitation,
-
-communautés partielles d’exploitation ou communautés similaires), la somme des
-contributions maximales selon les al. 1 et 2 par exploitation impliquée est déterminante, le nombre d’UGB pris en compte et l’aide à l’investissement maximale étant
-calculés au prorata de la participation de chaque exploitation.
+Art. 67
 Art. 7
 
 Bâtiments d’exploitation communautaires
@@ -194,26 +180,7 @@ associés restants.10
 requise:
 a.
 
-7
-8
-9
-10
-
 si la surface restante est plus grande que celle prise en compte dans le programme déterminant de répartition des volumes;
-
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 4531).
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
-
-3
-
-913.211
-
-Améliorations structurelles dans l’agriculture
 
 b.
 
@@ -224,13 +191,40 @@ c.
 
 si les aides à l’investissement sont remboursées proportionnellement.
 
-3 Si des aides à l’investissement plus élevées ont été allouées en vertu de l’art. 6,
+2bis Lors de la construction en commun de bâtiments, le forfait de base maximal visé
 
-al. 2, et si l’aide par exploitation visée à l’art. 6, al. 1 a été dépassée, les aides à
-l’investissement doivent être remboursées proportionnellement en cas de sortie
-anticipée d’un associé.11
+à l’art. 19, al. 2, OAS par exploitation impliquée est déterminant, le nombre d’unités
+de gros bétail (UGB) pris en compte et l’aide à l’investissement maximale étant
+calculés au prorata de la participation de chaque exploitation.11
 
-Section 3a12 Initiatives collectives de producteurs
+7
+8
+9
+10
+11
+
+Abrogé par le ch. I de l’O de l’OFAG du 31 oct. 2018, avec effet au 1er janv. 2019
+(RO 2018 4417).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4531).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6201).
+Introduit par le ch. I de l’O de l’OFAG du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4417).
+
+3
+
+913.211
+
+Améliorations structurelles dans l’agriculture
+
+3 Si le soutien par exploitation visé à l’art. 19, al. 2, OAS a été dépassé, l’aide à
+
+l’investissement doit être remboursée proportionnellement en cas de sortie anticipée
+d’un associé.12
+
+Section 3a13 Initiatives collectives de producteurs
 Art. 7a
 
 Octroi des contributions
@@ -280,13 +274,13 @@ d’acompte et de versement final.
 l’allocation de la contribution. Elle doit comprendre un rapport sur la réalisation des
 objectifs.
 
-11
 12
+13
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4417).
 Introduite par le ch. I de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3919).
 
@@ -382,14 +376,14 @@ Art. 12
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFAG du 7 décembre 1998 sur l’échelonnement des taux forfaitaires de l’aide à l’investissement13 est abrogée.
+L’ordonnance de l’OFAG du 7 décembre 1998 sur l’échelonnement des taux forfaitaires de l’aide à l’investissement14 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-13
+14
 
 6
 
@@ -400,12 +394,12 @@ O de l’OFAG
 
 913.211
 
-Annexe 114
+Annexe 115
 (art. 1)
 
 Calcul des unités de main d’œuvre standard
 1. Les facteurs mentionnés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la
-terminologie agricole15 sont déterminants pour fixer la taille de l’entreprise selon les
+terminologie agricole16 sont déterminants pour fixer la taille de l’entreprise selon les
 unités de main-d’œuvre standard.
 2. En complément du ch. 1, les facteurs suivants s’appliquent:
 a.
@@ -502,8 +496,8 @@ installations est imputable.
 correspond à la surface de la couche (surface du substrat, surface de production) ou
 pour la production au moyen de blocs, de cylindres ou de bacs tridimensionnels, à la
 surface au sol de ces équipements, espaces intermédiaires inclus (sans les couloirs de
-14
 15
+16
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis
 le 1er janv. 2016 (RO 2015 4531).
@@ -724,7 +718,7 @@ Points
 
 Améliorations structurelles dans l’agriculture
 
-Annexe 316
+Annexe 317
 (art. 3)
 
 Frais donnant droit aux contributions pour la remise en état
@@ -776,7 +770,7 @@ non disponibles à proximité du chemin.
 Le degré de difficulté technique est réputé élevé si au moins trois des critères
 ci-après sont remplis:
 
-16
+17
 
 10
 
@@ -807,13 +801,13 @@ disponibles uniquement en dehors de la région, d’où frais de transport
 Nouvelle teneur selon le ch. II de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6201).
 
+913.211
+
 Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
 O de l’OFAG
 
-913.211
-
-Annexe 417
-(art. 5 et 6, al. 1)
+Annexe 418
+(art. 5)
 
 Échelonnement des taux forfaitaires applicables aux aides
 à l’investissement et aux contributions pour les mesures
@@ -863,22 +857,22 @@ Forfaits en francs
 270 000
 
 Les UMOS sont calculées conformément à l’art. 3 de l’ordonnance du 7 décembre
-1998 sur la terminologie agricole18 et selon l’annexe 1.
+1998 sur la terminologie agricole19 et selon l’annexe 1.
 Une aide initiale inférieure à 1,0 UMOS n’est octroyée que dans les régions visées à
 l’art. 3a, al. 1, OAS.
 Lorsqu’une exploitation participant à une communauté d’exploitation ou à une
 communauté partielle d’exploitation reconnue est reprise, l’aide initiale est calculée
 au prorata de la participation de l’exploitation à la communauté.
 
-17
-
 18
 
+19
+
 Nouvelle teneur selon le ch. II de l’O de l’OFAG du 14 nov. 2007 (RO 2007 6201). Mise
-à jour selon le ch. I al. 2 de l’O de l’OFAG du 25 mai 2011 (RO 2011 2391), le ch. II
-al. 2 des O de l’OFAG du 23 oct. 2013 (RO 2013 3919), du 28 oct. 2015 (RO 2015 4531)
-et le ch. II de l’O de l’OFAG du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6411).
+à jour selon le ch. I al. 2 de l’O de l’OFAG du 25 mai 2011 (RO 2011 2391), le ch. II al. 2
+des O de l’OFAG du 23 oct. 2013 (RO 2013 3919), du 28 oct. 2015 (RO 2015 4531), le
+ch. II des O de l’OFAG du 18 oct. 2017 (RO 2017 6411) et du 31 oct. 2018, en vigueur
+depuis le 1er janv. 2019 (RO 2018 4417).
 RS 910.91
 
 11
@@ -909,56 +903,26 @@ alloué (solde du montant au titre d’une rénovation antérieure et nouveau cr
 d’investissement) ne peut dépasser le forfait maximal par exploitation figurant dans
 le tableau.
 
-III. Aides à l’investissement accordées pour les bâtiments
-d’exploitation destinés aux animaux consommant des fourrages
-grossiers
+III. Aides à l’investissement accordées pour les bâtiments d’exploitation
+destinés aux animaux consommant des fourrages grossiers
 1. Contributions
-Élément
+Élément (construction et transformation)
 
 Contribution fédérale en francs par unité
 Unité
 
+Montant fixe
+
 Zone des collines et Zones de montagne
 zone de montagne I II à IV
 
-Contribution maximale par exploitation pour la construction et la transformation
-de bâtiments d’exploitation:
-Montant forfaitaire maximum
-sans étable SST
-
-Exploitation
-
-118 500
-
-172 500
-
-Montant forfaitaire maximum
-avec étable SST
-
-Exploitation
-
-133 500
-
-192 500
-
-Construction et transformation, par élément:
-Étable
-
-Montant fixe
+cas
 
 7 500
 
 10 000
 
-Étable sans SST
-
-UGB
-
-1 250
-
-2 000
-
-Étable avec SST
+Étable
 
 UGB
 
@@ -966,7 +930,7 @@ UGB
 
 2 400
 
-Grange à foin et silos
+Grange à foin et silo
 
 m3
 
@@ -999,59 +963,25 @@ O de l’OFAG
 
 2. Crédits d’investissements
 Elément
+(construction et transformation)
 
 Unité
 
-Crédit d’investissement en francs
+Crédit d’investissements en francs
 Zone de plaine
 
 Zone des collines et Zones de montagne
 zone de montagne I II à IV
 
-Crédit d’investissement maximum par exploitation et par UGB pour la construction
-et la transformation de bâtiments d’exploitation:
-Bâtiment avec étable
-sans SST
-
-UGB
-
-8 000
-
-5 000
-
-5 000
-
-Bâtiment avec étable
-avec SST
-
-UGB
-
-9 000
-
-5 660
-
-5 660
-
-Construction et transformation de bâtiments d’exploitation, par élément:
-Étable sans SST
-
-UGB
-
-5 000
-
-3 300
-
-3 300
-
-Étable avec SST
+Étable
 
 UGB
 
 6 000
 
-3 960
+4 000
 
-3 960
+4 000
 
 Grange à foin et silo
 
@@ -1087,8 +1017,8 @@ m2
 d’investissements
 a.
 
-S’agissant de la construction d’éléments ou de transformations, la somme
-des montants partiels ne peut dépasser le montant maximum pour un bâtiment d’exploitation par exploitation.
+La somme des éléments ne peut dépasser le montant maximum pour un bâtiment d’exploitation par exploitation et par UGB selon les art. 19, al. 2, et
+46, al. 2, let. a, OAS.
 
 b.
 
@@ -1115,12 +1045,6 @@ Les clapiers sont soutenus avec les mêmes taux que ceux qui sont appliqués
 aux bâtiments d’économie destinés aux animaux de rente consommant des
 fourrages grossiers.
 
-13
-
-913.211
-
-Améliorations structurelles dans l’agriculture
-
 IV. Aides à l’investissement accordées pour les bâtiments alpestres
 Élément, partie de bâtiment, unité
 
@@ -1143,12 +1067,17 @@ jusqu’à 59 UGB (animaux traits)
 66 000
 
 Chalet d’alpage (habitation); dès 60 UGB
-(animaux traits)
 
 38 000
 
 96 000
+13
 
+913.211
+
+Améliorations structurelles dans l’agriculture
+
+(animaux traits)
 Locaux et installations destinés à la fabrication et
 au stockage de fromage, par UGB (animaux traits)
 
@@ -1231,22 +1160,6 @@ UGB
 
 3200
 
-14
-
-913.211
-
-Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
-O de l’OFAG
-
-Espèce
-
-Unité
-
-Crédit d’investissement Crédit d’investissement,
-par unité en francs
-y compris supplément SST,
-par unité en francs
-
 Poules pondeuses
 
 UGB
@@ -1263,6 +1176,13 @@ UGB
 4800
 
 5700
+
+14
+
+913.211
+
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 VI. Contributions pour des mesures de construction et des installations
 contribuant à la réalisation des objectifs relevant de la protection de
@@ -1305,7 +1225,7 @@ avantageuse économiquement.
 
 Améliorations structurelles dans l’agriculture
 
-Annexe 519
+Annexe 520
 (art. 8)
 
 Remboursement en cas d’aliénation avec profit
@@ -1351,7 +1271,7 @@ de la fortune épurée selon l’art. 7 OAS)
 Pour une entreprise agricole entière, il faut compter deux fois et demie la valeur de
 rendement.
 
-19
+20
 
 16
 
