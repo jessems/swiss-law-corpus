@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2215"
 title: "VERORDNUNG über die steueramtliche Schätzung der Grundstücke"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88263/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/88268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17875"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 3.2215
 VERORDNUNG
 über die steueramtliche Schätzung der Grundstücke
-(Schätzungsverordnung [SchäV])
-(vom 9. April 2003 1 ; Stand am 1. Januar 2011)
+(Schätzungsverordnung; SchäV)
+(vom 9. April 20031; Stand am 1. Januar 2018)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 64 Absatz 2 des Gesetzes vom 26. September 2010
-über die direkten Steuern im Kanton Uri (StG) 2 , 3
+über die direkten Steuern im Kanton Uri (StG)2,3
 beschliesst:
 1. Abschnitt:
 
@@ -30,11 +30,10 @@ Neuschätzung
 1 Der Landrat beschliesst die allgemeine Neuschätzung der Grundstücke,
 
 der Regierungsrat jene der im Wert veränderten Gebiete.
-Neuschätzungen sind von Amtes wegen durchzuführen. Artikel 5
+
+2 Die Neuschätzungen sind von Amtes wegen durchzuführen. Artikel 5
+
 bleibt vorbehalten.
-
-2 Die
-
 Artikel 2
 
 Zwischenschätzungen
@@ -48,25 +47,25 @@ Gebäulichkeiten abgebrochen werden oder wenn andere Gründe im
 Einzelfall zu einer wesentlichen Wertveränderung beitragen;
 b) bei wesentlichen Änderungen der Benützungsart;
 c) bei wesentlicher Änderung der Beschaffenheit des Grundstücks.
-2 Zwischenschätzungen werden von Amtes wegen oder dann vorgenommen, wenn der Grundeigentümer oder die Grundeigentümerin das verlangt.
-3 Stellt die Gemeinde am Ort der gelegenen Sache einen Sachverhalt fest,
-der zu einer Zwischenschätzung führt, teilt sie das dem zuständigen Amt 4
-mit.
-___________
-1
+2 Zwischenschätzungen werden von Amtes wegen oder dann vorge-
 
+nommen, wenn der Grundeigentümer oder die Grundeigentümerin das
+verlangt.
 AB vom 25. April 2003
 RB 3.2211
-3
 Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
-4
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+1
 2
+3
 
 1
 
 3.2215
+3 Stellt die Gemeinde am Ort der gelegenen Sache einen Sachverhalt fest,
+
+der zu einer Zwischenschätzung führt, teilt sie das dem zuständigen Amt 4
+mit.
 Artikel 3
 
 Berichtigung des Schätzungswertes
@@ -87,20 +86,33 @@ c) die Bergwerke;
 d) die Miteigentumsanteile an Grundstücken;
 e) die Dauerbauten auf fremdem Boden.
 2 Zu den Grundstücken gehören auch Zugehör und Nutzungsrechte.
+
 Artikel 5
 
 Beantragte Schätzung
 
 Nur auf Antrag einer Behörde, des Grundeigentümers oder der Grundeigentümerin werden geschätzt:
 a) unproduktiver Boden;
-b) Grundstücke des Bundes, des Kantons, der Gemeinden sowie der Korporationen Uri und Ursern und deren Korporationsbürgergemeinden, die
-unmittelbar öffentlichen Zwecken dienen, wie Verwaltungsgebäude,
+b) Grundstücke des Bundes, des Kantons, der Gemeinden sowie der
+Korporationen Uri und Ursern und deren Korporationsbürgergemeinden,
+die unmittelbar öffentlichen Zwecken dienen, wie Verwaltungsgebäude,
 Schulhäuser, öffentliche Strassen, Brücken, Wege und Plätze;
-c) Grundstücke, die ausschliesslich kirchlichen Zwecken dienen, wie Kirchen, Kapellen, Klostergebäude und Friedhöfe;
+c) Grundstücke, die ausschliesslich kirchlichen Zwecken dienen, wie
+Kirchen, Kapellen, Klostergebäude und Friedhöfe;
 d) Grundstücke und Anlagen juristischer Personen;
 e) Bauten und Anlagen, die ganz oder überwiegend dem Bau und Betrieb
-der Eisenbahn dienen, gemäss Eisenbahngesetz 5 );
+der Eisenbahn dienen, gemäss Eisenbahngesetz5);
 f) militärische Anlagen.
+
+4
+5
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+SR 742.101
+
+2
+
+3.2215
 Artikel 6
 
 Rechte und Lasten
@@ -114,53 +126,41 @@ Massgeblicher Zeitpunkt
 1 Für die Ermittlung des Schätzungswertes sind die Grundstückverhältnisse
 
 im Zeitpunkt der Schätzung massgebend.
-___________
-5
 
-SR 742.101
-
-2
-
-3.2215
 2 Bei Neuschätzungen nach Artikel 1 bestimmt der Regierungsrat, wann die
 
 neuen Schätzungswerte in Kraft treten.
-3 Zwischenschätzungen gelten, sobald die Schätzungsverfügung rechtskräf-
 
-tig ist.
+3 Zwischenschätzungen gelten, sobald die Schätzungsverfügung rechts-
+
+kräftig ist.
+
 2. Abschnitt:
 
 Organe
 
-Artikel 8 6
+Artikel 86
 Artikel 9
 
 Zuständiges Amt
 
-1 Das zuständige Amt 7 führt die Schätzungen durch und erlässt die Schät-
+1 Das zuständige Amt7 führt die Schätzungen durch und erlässt die Schät-
 
 zungsverfügungen.
-2 Das für den Forst zuständige Amt 8 führt die Schätzungen bei Privatwaldungen durch. Es übergibt die Schätzungsresultate dem zuständigen Amt 9 ,
-das die Schätzungsverfügung erlässt.
-3 Im Rahmen der bewilligten Kredite stellt der Regierungsrat dem zuständigen Amt 10 die notwendigen Schätzer und Schätzerinnen zur Verfügung.
+
+2 Das für den Forst zuständige Amt8 führt die Schätzungen bei Privat-
+
+waldungen durch. Es übergibt die Schätzungsresultate dem zuständigen
+Amt9, das die Schätzungsverfügung erlässt.
+3 Im Rahmen der bewilligten Kredite stellt der Regierungsrat dem zustän-
+
+digen Amt10 die notwendigen Schätzer und Schätzerinnen zur Verfügung.
 Artikel 10
 
 Vertretung der Gemeinden
 
-Der Gemeinderat am Ort der gelegenen Sache wählt einen Gemeindevertreter oder eine Gemeindevertreterin und einen Ersatz. Sie sind die Kontaktpersonen zum Grundeigentümer oder zur Grundeigentümerin und dienen den Schätzern und Schätzerinnen als Auskunftsperson.
-Artikel 11
-
-Aufsicht
-
-Die zuständige Direktion 11 beaufsichtigt die Durchführung der Schätzungen.
-Artikel 12
-
-Ausstand und Geheimhaltungspflicht
-
-1 Die Schätzungsorgane unterstehen dem Gesetz über den Ausstand 12 .
-
-___________
-6
+Der Gemeinderat am Ort der gelegenen Sache wählt einen Gemeindevertreter oder eine Gemeindevertreterin und einen Ersatz. Sie sind die Kontaktpersonen zum Grundeigentümer oder zur Grundeigentümerin und dienen
+den Schätzern und Schätzerinnen als Auskunftsperson.
 
 Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
@@ -172,24 +172,31 @@ Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 10
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-11
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-12
-RB 2.2321
+6
 
 3
 
 3.2215
-2 Sie wahren das Amtsgeheimnis. Artikel 177 StG ist anwendbar. 13
+Artikel 11
+
+Aufsicht
+
+Die zuständige Direktion11 beaufsichtigt die Durchführung der Schätzungen.
+Artikel 12
+
+Ausstand und Geheimhaltungspflicht
+
+1 Die Schätzungsorgane unterstehen dem Gesetz über den Ausstand 12.
+2 Sie wahren das Amtsgeheimnis. Artikel 177 StG ist anwendbar.13
 
 Artikel 13
 
 Amtshilfe
 
 Die Verwaltungen des Kantons und der Einwohnergemeinden haben dem
-zuständigen Amt 14 alle Unterlagen unentgeltlich zur Verfügung zu stellen,
+zuständigen Amt14 alle Unterlagen unentgeltlich zur Verfügung zu stellen,
 die für die Schätzungen benötigt werden. Die Amtshilfe nach Artikel 178 StG
-ist zu gewähren. 15
+ist zu gewähren.15
 3. Abschnitt:
 
 Bewertungsgrundsätze
@@ -213,6 +220,25 @@ Verkehrswert
 Der Wert von Grundstücken und Gebäulichkeiten, die sich in gleicher oder
 ähnlicher Lage befinden und gleich oder ähnlich beschaffen sind, richtet
 sich nach dem durchschnittlichen Verkaufspreis. Artikel 66 des Bundesgesetzes über das bäuerliche Bodenrecht 16 ist zu beachten.
+
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 2.2321
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+14
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+15
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+16
+SR 211.412.11
+11
+12
+13
+
+4
+
+3.2215
 2. Unterabschnitt:
 
 Artikel 16
@@ -223,28 +249,10 @@ Grundstücke
 Nicht überbaute Grundstücke
 
 Nicht überbaute Grundstücke, die nicht unter den Geltungsbereich des
-Bundesgesetzes über das bäuerliche Bodenrecht 17 fallen, sind – ungeachtet
+Bundesgesetzes über das bäuerliche Bodenrecht17 fallen, sind – ungeachtet
 einer allfälligen landwirtschaftlichen Nutzung – nach ihrem Verkehrswert zu
 schätzen. Der Verkehrswert wird nach dem absoluten Landwert gemäss
 Artikel 20 Absatz 2 ermittelt.
-___________
-13
-
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-14
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-15
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-16
-SR 211.412.11
-17
-SR 211.412.11
-
-4
-
-3.2215
 Artikel 17
 
 Überbaute Grundstücke
@@ -277,26 +285,38 @@ d) Landwert
 1 Der Landwert innerhalb der Bauzone wird nach dem absoluten Landwert
 
 ermittelt. Ausserhalb der Bauzone ist er nach dem relativen Landwert (Lageklassenmethode) zu schätzen.
+
+17
+
+SR 211.412.11
+
+5
+
+3.2215
 2 Der absolute Landwert richtet sich nach den Landwerten für erschlossene
+
 Grundstücke an ähnlichen Lagen, unter Berücksichtigung der möglichen
 baulichen und wirtschaftlichen Nutzung. Er wird ermittelt durch Gleichsetzung mit dem Kaufpreis oder durch Preisvergleiche.
+
 3 Der relative Landwert ist der Wert, der in Relation zur bestehenden oder
+
 möglichen Nutzung festgelegt wird. Er wird aufgrund eines Lageklassenschlüssels ermittelt.
-4 Können Grundstückteile ohne Nachteil für die bestehenden Gebäulichkeiten für andere Zwecke abgetrennt werden, sind sie gesondert zu berücksichtigen.
+4 Können Grundstückteile ohne Nachteil für die bestehenden Gebäulich-
+
+keiten für andere Zwecke abgetrennt werden, sind sie gesondert zu berücksichtigen.
 Artikel 21
 
 e) Ertragswert
 
 1 Als Ertragswert gilt in der Regel der kapitalisierte Mietwert. Der Kapitalisie-
 
-rungssatz richtet sich nach dem durchschnittlichen Zinssatz der ersten Hypothek der Urner Kantonalbank über eine längere Zeitperiode und nach den
-Bewirtschaftungskosten.
-5
+rungssatz richtet sich nach dem durchschnittlichen Zinssatz der ersten
+Hypothek der Urner Kantonalbank über eine längere Zeitperiode und nach
+den Bewirtschaftungskosten.
+2 Die zuständige Direktion18 legt den Basiszinssatz für die Schätzungspe-
 
-3.2215
-2 Die zuständige Direktion 18 legt den Basiszinssatz für die Schätzungsperi-
+riode fest.
 
-ode fest.
 Artikel 22
 
 f) Mietwert
@@ -305,7 +325,9 @@ f) Mietwert
 
 Zeitpunkt der Schätzung für die mietweise Benützung von Grundstücken
 oder baulichen Anlagen normalerweise erzielbar ist.
+
 2 Zum Mietwert gehören auch die Nutzungen des Grundstückes, die dem
+
 Eigenbedarf des Grundeigentümers oder der Grundeigentümerin dienen.
 Artikel 23
 
@@ -314,17 +336,25 @@ g) Eigenmietwert
 1 Als massgebender Eigenmietwert gilt der Mietwert des Grundstückes, der
 
 im Zeitpunkt der Schätzung marktmässig erzielbar ist.
-Mietwert wird nach vergleichbaren Marktmieten oder, falls keine
+
+2 Dieser Mietwert wird nach vergleichbaren Marktmieten oder, falls keine
+
 Vergleiche vorliegen, aufgrund des ortsüblichen Mietzinsniveaus berechnet,
 das der Regierungsrat gestützt auf eine repräsentative Erhebung feststellt.
-
-2 Dieser
-
 Artikel 24
 
 Weisungen
 
-Die zuständige Direktion 19 erlässt dazu die erforderlichen Weisungen.
+Die zuständige Direktion19 erlässt dazu die erforderlichen Weisungen.
+18
+19
+
+6
+
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+
+3.2215
 4. Abschnitt:
 
 Verfahren
@@ -333,38 +363,29 @@ Artikel 25
 
 Schätzung
 
-1 Im Auftrag des zuständigen Amtes 20 nimmt der Schätzer oder die Schät-
+1 Im Auftrag des zuständigen Amtes20 nimmt der Schätzer oder die Schät-
 
 zerin die Schätzung vor. Er oder sie kann bei Bedarf den Gemeindevertreter
 oder die Gemeindevertreterin beiziehen.
-2 In besonderen Fällen, namentlich bei schwierigen Bewertungen, gemischten Betrieben und dergleichen, kann er oder sie weitere Fachleute beiziehen.
+2 In besonderen Fällen, namentlich bei schwierigen Bewertungen,
+
+gemischten Betrieben und dergleichen, kann er oder sie weitere Fachleute
+beiziehen.
 Artikel 26
 
 Augenschein
 
-1 Neu- und Zwischenschätzungen erfolgen in der Regel aufgrund einer Be-
+1 Neu- und Zwischenschätzungen erfolgen in der Regel aufgrund einer
 
-sichtigung der Liegenschaft.
-2 Das zuständige Amt 21 informiert den Grundeigentümer oder die Grundei-
+Besichtigung der Liegenschaft.
+
+2 Das zuständige Amt21 informiert den Grundeigentümer oder die Grundei-
 
 gentümerin über den Zeitpunkt der Schätzung.
-___________
-18
 
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-20
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-21
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-19
+3 Der Grundeigentümer oder die Grundeigentümerin ist gehalten, die
 
-6
-
-3.2215
-3 Der Grundeigentümer oder die Grundeigentümerin ist gehalten, die Be-
-
-sichtigung des Schätzungsobjektes zu ermöglichen. Er oder sie hat alle
+Besichtigung des Schätzungsobjektes zu ermöglichen. Er oder sie hat alle
 Auskünfte zu erteilen und alle Unterlagen zur Verfügung zu stellen, die für
 die Schätzung notwendig sind.
 Artikel 27
@@ -376,44 +397,48 @@ Artikel 28
 
 Eröffnung
 
-Das zuständige Amt 22 erlässt die Schätzungsverfügung. Es eröffnet sie den
+Das zuständige Amt22 erlässt die Schätzungsverfügung. Es eröffnet sie den
 betroffenen Grundeigentümern und Grundeigentümerinnen mit einer
 Rechtsmittelbelehrung.
-Artikel 29 23
+Artikel 2923
 
 Einsprache
 
 1 Gegen die Schätzungsverfügung kann innert 30 Tagen nach Zustellung
 
-bei der kantonalen Steuerkommission schriftlich Einsprache erhoben werden.
+bei der kantonalen Steuerkommission schriftlich Einsprache erhoben
+werden.
+
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+22
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+23
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+20
+21
+
+7
+
+3.2215
 2 Das Verfahren richtet sich nach Artikel 199 StG.
+
 5. Abschnitt:
 
 Schätzungskosten
 
 Artikel 30
-1 Grundsätzlich tragen der Kanton und die Gemeinde am Ort der gelegenen
+1 Der Regierungsrat regelt die Entschädigung und Kostenbeteiligung der
 
-Sache die Kosten für die Durchführung der Schätzungen je hälftig.
+Gemeinden in einem Reglement. Er berücksichtigt dabei die Aufgabenteilung zwischen dem Kanton und den Gemeinden.24
 2 Wer Schätzungen nach Artikel 5 beantragt, trägt die Kosten dafür.
-3 Wer während der allgemeinen Neuschätzung der Grundstücke Schätzun-
+3 Wer während der allgemeinen Neuschätzung der Grundstücke Schät-
 
-gen ausserhalb der ordentlichen Reihenfolge in einem beschleunigten Verfahren beantragt, hat einen Teil dieser Schätzungskosten zu übernehmen.
-4 Die zuständige Direktion 24 regelt den Vollzug.
+zungen ausserhalb der ordentlichen Reihenfolge in einem beschleunigten
+Verfahren beantragt, hat einen Teil dieser Schätzungskosten zu übernehmen.
+4 Die zuständige Direktion25 regelt den Vollzug.
 
-___________
-22
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-24
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-23
-
-7
-
-3.2215
 6. Abschnitt:
 
 Schlussbestimmungen
@@ -422,32 +447,38 @@ Artikel 31
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Dezember 1976 über die steueramtliche Schätzung der Grundstücke 25 wird aufgehoben.
+Die Verordnung vom 15. Dezember 1976 über die steueramtliche Schätzung der Grundstücke26 wird aufgehoben.
 Artikel 32
 
 Übergangsbestimmung
 
 Für Zwischenschätzungen nach Artikel 2 gilt bis zur nächsten allgemeinen
-Neuschätzung die Verordnung vom 15. Dezember 1976 26 .
+Neuschätzung die Verordnung vom 15. Dezember 197627.
 Artikel 33
 
 Inkrafttreten
 
 1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 27 .
+2 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 28.
 
 Im Namen des Landrates
+
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2018
+(AB vom 1. Juni 2018).
+25
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+26
+RB 3.2215
+27
+RB 3.2215
+28
+Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 29. August 2003).
+24
+
+8
+
+3.2215
 Der Präsident: Felix Muheim
 Der Kanzleidirektor: Dr. Peter Huber
 
-___________
-25
-
-RB 3.2215
-RB 3.2215
-27
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003
-(AB vom 29. August 2003).
-26
-
-8
+9
