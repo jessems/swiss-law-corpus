@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.715"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/104758/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20073"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Direktionssekretariat
-Vom 9. Dezember 2011 (Stand 1. Januar 2018)
+Vom 9. Dezember 2011 (Stand 1. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -31,8 +31,10 @@ verfügt:
 Ziff. 1
 1
 Folgende der Direktion des Innern zustehenden Befugnisse werden an das
-Direktionssekretariat der Direktion des Innern (§ 2 Abs. 1 der Verordnung
-über die Ämterzuteilung vom 9. Dezember 19985)) delegiert: *
+Direktionssekretariat der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 der Ver­
+ordnung betreffend die Organisation und die Zuständigkeiten der Staatsver­
+waltung des Kantons Zug (Organisationsverordnung, OV) vom 2. Oktober
+20185)) delegiert: *
 a) In Verwaltungs­ und Verwaltungsbeschwerdeverfahren die verfah­
 rensleitenden Verfügungen, Zwischenentscheide über die Gewährung
 der unentgeltlichen Rechtspflege und des unentgeltlichen Rechtsbei­
@@ -159,8 +161,10 @@ Inkrafttreten
 01.09.2013
 
 28.11.2017
+02.10.2018
 
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -178,6 +182,8 @@ Ziff. 1 Abs.
 Ziff. 1 Abs.
 1, h)
 Ingress
+Ziff. 1 Abs.
+1
 
 Änderung
 Erstfassung
@@ -210,8 +216,10 @@ eingefügt
 GS 2013/050
 
 geändert
+geändert
 
 GS 2017/076
+GS 2018/060
 
 153.715
 
@@ -220,6 +228,7 @@ Element
 Erlass
 Ingress
 Ingress
+Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1, c)
 Ziff. 1 Abs. 1, d)
@@ -232,6 +241,7 @@ Beschluss
 19.08.2013
 28.11.2017
 19.08.2013
+02.10.2018
 19.08.2013
 19.08.2013
 19.08.2013
@@ -243,6 +253,7 @@ Inkrafttreten
 01.09.2013
 01.01.2018
 01.09.2013
+01.01.2019
 01.09.2013
 01.09.2013
 01.09.2013
@@ -251,6 +262,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -265,6 +277,7 @@ GS 31, 341
 GS 2013/050
 GS 2017/076
 GS 2013/050
+GS 2018/060
 GS 2013/050
 GS 2013/050
 GS 2013/050
