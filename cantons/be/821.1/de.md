@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.1"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104651/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20060"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 821.1
 
 Kantonale Gewässerschutzverordnung (KGV)
-vom 24.03.1999 (Stand 01.01.2009)
+vom 24.03.1999 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 45 des Bundesgesetzes vom 24. Januar 1991 über den
@@ -858,10 +858,7 @@ deren Erhebung gilt Artikel 33.
 
 4 Abwasserfonds *
 4.1 Abwasserabgabe *
-Art. 36a *
-
-Abwasserabgabe
-a Entsorgung in ausserkantonalen Anlagen
+Art. 36a * Entsorgung in ausserkantonalen Anlagen *
 1
 Wird Abwasser in ausserkantonalen Abwasserreinigungsanlagen gereinigt,
 können die Gemeinden mit den Anlagenbetreibern vereinbaren, dass diese die
@@ -878,7 +875,22 @@ Die Vereinbarungen sind dem AWA zur Genehmigung einzureichen. *
 
 Bei Abwasserreinigungsanlagen mit Anschlüssen von ausserkantonalen
 Gemeinden wird eine Abgabereduktion gemäss Kostenverteiler (Art. 15) vorgenommen.
-Art. 36b * b Ermittlung von Restverschmutzung und Abwassermenge
+Art. 36a1 * Höhe der Abwasserabgabe
+1
+Die Abwasserabgabe beträgt
+a
+b
+c
+d
+e
+
+3 Rappen pro Kubikmeter gereinigtes Abwasser,
+40 Rappen pro Kilogramm chemischer Sauerstoffbedarf im Auslauf,
+2.40 Franken pro Kilogramm Ammoniumstickstoff im Auslauf,
+60 Rappen pro Kilogramm Nitratstickstoff im Auslauf,
+18 Franken pro Kilogramm Gesamtphosphor im Auslauf.
+
+Art. 36b * Ermittlung von Restverschmutzung und Abwassermenge *
 1
 Die Abgabepflichtigen ermitteln Restverschmutzung und Menge des gereinigten Abwassers.
 2
@@ -902,31 +914,28 @@ für deren Schätzung nötigen Daten mit. *
 5
 
 Das AWA kann Kontrollmessungen durchführen und die durch die Abgabepflichtigen mitgeteilten Messwerte korrigieren. *
-Art. 36c * c Bezug
+Art. 36c * Bezug *
 1
 Das AWA stellt die Abgabe jährlich auf Grund der ermittelten oder geschätzten
 Restverschmutzung und Abwassermenge des Vorjahres in Rechnung. Die Abgabe wird in zwei Raten erhoben. *
-2
-
-Die Abgabepflichtigen stellen dem AWA alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben erforderlich sind. Das
-AWA ist berechtigt, Kontrollen durchzuführen. *
 
 821.1
 
 18
 
-Art. 36d * d Rückerstattung
+2
+
+Die Abgabepflichtigen stellen dem AWA alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben erforderlich sind. Das
+AWA ist berechtigt, Kontrollen durchzuführen. *
+Art. 36d * Rückerstattung *
 1
-Betrieben, deren Belastung durch die Abwasser- und Abfallabgabe zusammen im Jahr mehr als 600 Franken pro Beschäftigten beträgt, können auf Gesuch hin bis zu 90 Prozent der diesen Betrag übersteigenden Kosten rückerstattet werden.
+Betrieben, deren Belastung durch die Abwasser- und Abfallabgabe zusammen im Jahr mehr als 600 Franken pro Beschäftigten beträgt, können auf Ge such hin bis zu 90 Prozent der diesen Betrag übersteigenden Kosten rückerstattet werden.
 2
 
 Das Gesuch wird vom AWA behandelt. *
 
 4.2 Fondsbeiträge *
-Art. 36e *
-
-Fondsbeitrag
-a Gesuch
+Art. 36e * Gesuch *
 1
 Die Beitragsgesuche haben alle für die Überprüfung der Beitragsberechtigung
 erforderlichen Angaben und Unterlagen zu enthalten.
@@ -934,7 +943,7 @@ erforderlichen Angaben und Unterlagen zu enthalten.
 
 Beitragsgesuche für umfangreiche Vorhaben können etappenweise behandelt
 werden.
-Art. 36f * b Aufgaben des AWA *
+Art. 36f * Aufgaben des AWA *
 1
 Das AWA hat insbesondere folgende Aufgaben und Befugnisse: *
 a
@@ -954,23 +963,23 @@ Erlass von Verfügungen zur Gesuchsabweisung,
 Erstellung einer Prioritätenliste, wenn die Gesuche die Fondsmittel übersteigen,
 Führung des Abwasserfonds.
 
-Art. 36g * c Werterhaltungskosten und Einwohnerwerte
+Art. 36g * Werterhaltungskosten und Einwohnerwerte *
 1
 Die Werterhaltungskosten entsprechen den Einlagen in die Spezialfinanzierung Werterhaltung (Art. 32 Abs. 2).
-2
-
-Die Einwohnerwerte entsprechen der mittleren Belastung der Abwasserreinigungsanlagen, gemessen am chemischen Sauerstoffbedarf (CSB). Die Aufteilung der Einwohnerwerte auf die Gemeinden erfolgt gemäss Kostenverteiler
-(Art. 15). *
 
 19
 
 821.1
 
+2
+
+Die Einwohnerwerte entsprechen der mittleren Belastung der Abwasserreinigungsanlagen, gemessen am chemischen Sauerstoffbedarf (CSB). Die Aufteilung der Einwohnerwerte auf die Gemeinden erfolgt gemäss Kostenverteiler
+(Art. 15). *
 3
 
 Bei Abwasserreinigungsanlagen, die nicht über die nötigen Daten verfügen,
 werden die Einwohnerwerte auf Grund der Anzahl Einwohner und des Wasserverbrauchs grösserer Betriebe im Kanalisationsbereich geschätzt.
-Art. 36h * d Auszahlung
+Art. 36h * Auszahlung *
 1
 Die Beiträge werden nach Massgabe der vorhandenen Fondsmittel und entsprechend dem Baufortschritt in angemessenen Abschlagszahlungen ausbezahlt.
 2
@@ -980,7 +989,7 @@ Das AWA belegt die Abschlagszahlungen mit einem angemessenen Rückbehalt, der in
 
 Die Schlusszahlung erfolgt auf Grund der genehmigten Schlussabrechnung.
 Für teuerungsbedingte Mehrkosten wird der Beitrag ohne Nachsubventionsgesuch ausbezahlt, sofern sie ausgewiesen werden.
-Art. 36i * e Verfall
+Art. 36i * Verfall *
 1
 Beitragszusicherungen verfallen, sofern mit den Arbeiten nicht innerhalb von
 drei Jahren seit der Zusicherung begonnen wird.
@@ -1005,7 +1014,6 @@ durch und besorgt zweckdienliche Dokumente. *
 
 Es stellt das Ergebnis auf der Karte gemäss Absatz 1 dar, die periodisch zu
 überarbeiten und neuen Erkenntnissen anzupassen ist.
-
 1)
 
 SR 814.201
@@ -1335,8 +1343,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 
@@ -1528,8 +1536,8 @@ Art. 24
 Art. 24
 
 Änderung
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1571,8 +1579,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 08-95
@@ -1644,6 +1652,16 @@ Beschluss
 29.10.2008
 29.10.2008
 29.10.2008
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 821.1
 Inkrafttreten
@@ -1668,6 +1686,16 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 27 Abs. 1
@@ -1691,6 +1719,16 @@ Art. 39 Abs. 3
 Art. 42 Abs. 2
 Art. 43 Abs. 2
 Art. 44 Abs. 4
+Art. 36a
+Art. 36a1
+Art. 36b
+Art. 36c
+Art. 36d
+Art. 36e
+Art. 36f
+Art. 36g
+Art. 36h
+Art. 36i
 
 Änderung
 geändert
@@ -1714,6 +1752,16 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
 
 BAG-Fundstelle
 08-125
@@ -1737,6 +1785,16 @@ BAG-Fundstelle
 08-125
 08-125
 08-125
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
 
 821.1
 
@@ -1898,8 +1956,8 @@ geändert
 geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1998,18 +2056,18 @@ Art. 32 Abs. 5
 Titel 4
 Titel 4.1
 Art. 36a
+Art. 36a
 Art. 36a Abs. 2
+Art. 36a1
+Art. 36b
 Art. 36b
 Art. 36b Abs. 3, b
 Art. 36b Abs. 4
 Art. 36b Abs. 5
 Art. 36c
+Art. 36c
 Art. 36c Abs. 1
 Art. 36c Abs. 2
-Art. 36d
-Art. 36d Abs. 2
-Titel 4.2
-Art. 36e
 
 821.1
 Beschluss
@@ -2046,18 +2104,18 @@ Beschluss
 22.08.2001
 22.08.2001
 22.08.2001
+01.05.2019
+29.10.2008
+01.05.2019
+22.08.2001
+01.05.2019
+29.10.2008
+29.10.2008
 29.10.2008
 22.08.2001
+01.05.2019
 29.10.2008
 29.10.2008
-29.10.2008
-22.08.2001
-29.10.2008
-29.10.2008
-22.08.2001
-29.10.2008
-22.08.2001
-22.08.2001
 
 Inkrafttreten
 01.01.2009
@@ -2093,18 +2151,18 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
+01.01.2019
+01.01.2009
+01.01.2019
+01.01.2002
+01.01.2019
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2002
+01.01.2019
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2002
-01.01.2009
-01.01.2009
-01.01.2002
-01.01.2009
-01.01.2002
-01.01.2002
 
 Änderung
 geändert
@@ -2140,18 +2198,18 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
+Titel geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 08-125
@@ -2187,28 +2245,38 @@ BAG-Fundstelle
 01-60
 01-60
 01-60
+19-028
+08-125
+19-028
+01-60
+19-028
+08-125
+08-125
 08-125
 01-60
+19-028
 08-125
 08-125
-08-125
-01-60
-08-125
-08-125
-01-60
-08-125
-01-60
-01-60
 
 821.1
 Element
+Art. 36d
+Art. 36d
+Art. 36d Abs. 2
+Titel 4.2
+Art. 36e
+Art. 36e
+Art. 36f
 Art. 36f
 Art. 36f
 Art. 36f Abs. 1
 Art. 36g
+Art. 36g
 Art. 36g Abs. 2
 Art. 36h
+Art. 36h
 Art. 36h Abs. 2
+Art. 36i
 Art. 36i
 Art. 37 Abs. 2
 Art. 37 Abs. 2
@@ -2227,13 +2295,23 @@ Art. 45
 28
 Beschluss
 22.08.2001
-29.10.2008
+01.05.2019
 29.10.2008
 22.08.2001
+22.08.2001
+01.05.2019
+22.08.2001
+29.10.2008
+01.05.2019
+29.10.2008
+22.08.2001
+01.05.2019
 27.08.2008
 22.08.2001
+01.05.2019
 29.10.2008
 22.08.2001
+01.05.2019
 26.10.2005
 29.10.2008
 26.10.2005
@@ -2250,13 +2328,23 @@ Beschluss
 
 Inkrafttreten
 01.01.2002
-01.01.2009
+01.01.2019
 01.01.2009
 01.01.2002
+01.01.2002
+01.01.2019
+01.01.2002
+01.01.2009
+01.01.2019
+01.01.2009
+01.01.2002
+01.01.2019
 01.11.2008
 01.01.2002
+01.01.2019
 01.01.2009
 01.01.2002
+01.01.2019
 01.01.2006
 01.01.2009
 01.01.2006
@@ -2276,10 +2364,20 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
 geändert
 eingefügt
+Titel geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -2296,13 +2394,23 @@ aufgehoben
 
 BAG-Fundstelle
 01-60
-08-125
+19-028
 08-125
 01-60
+01-60
+19-028
+01-60
+08-125
+19-028
+08-125
+01-60
+19-028
 08-95
 01-60
+19-028
 08-125
 01-60
+19-028
 05-129
 08-125
 05-129
