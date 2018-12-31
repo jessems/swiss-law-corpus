@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.101"
 title: "Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule"
 lang: "de"
-version: "2013-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.101/versions/1769/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.101/versions/2565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19078"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Aufnahme und Grundausbildung an der Pädagogischen Hochschul
 
 (VOPH)
 
-vom 14.08.2002 (Stand 01.09.2013)
+vom 14.08.2002 (Stand 01.09.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -85,6 +85,8 @@ verordnet:
 <sup>4</sup> Die Aufnahmebewerbung kann zwei Mal eingereicht werden, es sei denn ein Bewerber musste den Eintritt in die PH kraft Artikel 5 der vorliegenden Verordnung ausschieben. \*
 
 <sup>5</sup> Die PH gibt jährlich einen Bewerberleitfaden heraus. \*
+
+<sup>6</sup> Der Bewerber, der an der PH-VS oder an einem anderen anerkannten EDK-Institut für Lehrpersonenausbildung definitiv nicht bestanden hat, kann nach einer Karenzzeit von 2 Jahren zur Ausbildung zugelassen werden. Die PH-VS erlässt Richtlinien, die die spezifischen Zulassungsbedingungen sowie die Modalitäten für die Wiederaufnahme des Studiums dieser Kandidaten regeln. \*
 
 ###### Art. 8 Zulassung zur zweisprachigen Ausbildung
 
@@ -265,7 +267,7 @@ verordnet:
 
 <sup>2</sup> Jedes Element der Abschlussprüfung kann nur einmal wiederholt werden. Ein zweiter Misserfolg hat den Ausschluss zur Folge.
 
-<sup>3</sup> Im Falle eines zweiten Misserfolgs kann das Departement - falls das Abschlusspraktikum mit einem "erworben" im Sinne von Artikel 17 Absatz 3 abgeschlossen wurde - auf Antrag der betroffenen Person dieser eine temporäre und auf Teilzeitbeschäftigung beschränkte Lehrermächtigung erteilen, die innerhalb des Kantons gilt. Diese Ermächtigung wird an Bedingungen geknüpft; namentlich muss eine Spezialausbildung absolviert werden. Das Departement legt die einzelnen Elemente des Verfahrens in Weisungen fest und kann die Zulassung beschränken. \*
+<sup>3</sup> … \*
 
 ###### Art. 24 Kommission der Prüfungsexperten
 
@@ -473,6 +475,8 @@ CSW BO/Abl. 35/2002
 | 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, e) | eingefügt | BO/Abl. 35/2013 |
 | 14.08.2013 | 01.09.2013 | Art. 22a Abs. 2 | geändert | BO/Abl. 35/2013 |
 | 14.08.2013 | 01.09.2013 | Art. 23 Abs. 3 | eingefügt | BO/Abl. 35/2013 |
+| 02.10.2019 | 01.09.2019 | Art. 7 Abs. 6 | eingefügt | RO/AGS 2019-084 |
+| 02.10.2019 | 01.09.2019 | Art. 23 Abs. 3 | aufgehoben | RO/AGS 2019-084 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -493,6 +497,7 @@ CSW BO/Abl. 35/2002
 | Art. 7 Abs. 3 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
 | Art. 7 Abs. 4 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
 | Art. 7 Abs. 5 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 7 Abs. 6 | 02.10.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-084 |
 | Art. 8 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
 | Art. 8 Abs. 2 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
 | Art. 9 Abs. 1, a) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
@@ -544,6 +549,7 @@ CSW BO/Abl. 35/2002
 | Art. 22a Abs. 1, e) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
 | Art. 22a Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
 | Art. 23 Abs. 3 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 23 Abs. 3 | 02.10.2019 | 01.09.2019 | aufgehoben | RO/AGS 2019-084 |
 | Art. 24 Abs. 1, a) | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
 | Art. 27 Abs. 1 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
 | Art. 27 Abs. 1, a) | 28.04.2004 | 01.09.2003 | aufgehoben | BO/Abl. 19/2004 |

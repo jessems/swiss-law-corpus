@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.101"
 title: "Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule"
 lang: "fr"
-version: "2013-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.101/versions/1769/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.101/versions/2565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19078"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l'admission et la formation initiale à la Haute école
 
 (OHEP)
 
-du 14.08.2002 (état 01.09.2013)
+du 14.08.2002 (état 01.09.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -85,6 +85,8 @@ ordonne:
 <sup>4</sup> La candidature à l'admission peut être présentée deux fois à l'exception des candidats ayant dû reporter leur entrée à la HEP en vertu de l'article 5 de la présente ordonnance. \*
 
 <sup>5</sup> La HEP édite chaque année un guide du candidat. \*
+
+<sup>6</sup> Le candidat à l’admission ayant subi un échec définitif à la HEP-VS ou dans une autre institution de formation d’enseignant reconnue CDIP peut être admis en formation après un délai de carence de 2 ans. La HEP-VS édicte des directives qui règlent les conditions particulières d’admission ainsi que les modalités de reprise des études de ces candidats. \*
 
 ###### Art. 8 Accès à la formation bilingue
 
@@ -265,7 +267,7 @@ ordonne:
 
 <sup>2</sup> Chacun des éléments de l'examen final ne peut être répété qu'une fois. Un deuxième échec est éliminatoire.
 
-<sup>3</sup> En cas de deuxième échec, si le dernier stage sur le terrain a été crédité d'une évaluation "acquis" au sens de l'article 17 alinéa 3, le Département peut, sur demande de la personne concernée, lui octroyer une autorisation cantonale temporaire d'enseigner à temps partiel. Cette autorisation est assortie de conditions, notamment le suivi d'une formation spécifique. Le Département définit les éléments de la procédure par voie de directives et peut en limiter l'accès. Il se réserve le droit de facturer les prestations réalisées. \*
+<sup>3</sup> … \*
 
 ###### Art. 24 Commissions d'experts aux examens
 
@@ -473,6 +475,8 @@ RCV BO/Abl. 35/2002
 | 14.08.2013 | 01.09.2013 | Art. 22a al. 1, e) | introduit | BO/Abl. 35/2013 |
 | 14.08.2013 | 01.09.2013 | Art. 22a al. 2 | modifié | BO/Abl. 35/2013 |
 | 14.08.2013 | 01.09.2013 | Art. 23 al. 3 | introduit | BO/Abl. 35/2013 |
+| 02.10.2019 | 01.09.2019 | Art. 7 al. 6 | introduit | RO/AGS 2019-084 |
+| 02.10.2019 | 01.09.2019 | Art. 23 al. 3 | abrogé | RO/AGS 2019-084 |
 
 # Tableau des modifications par disposition
 
@@ -493,6 +497,7 @@ RCV BO/Abl. 35/2002
 | Art. 7 al. 3 | 14.08.2013 | 01.09.2013 | modifié | BO/Abl. 35/2013 |
 | Art. 7 al. 4 | 14.08.2013 | 01.09.2013 | introduit | BO/Abl. 35/2013 |
 | Art. 7 al. 5 | 14.08.2013 | 01.09.2013 | introduit | BO/Abl. 35/2013 |
+| Art. 7 al. 6 | 02.10.2019 | 01.09.2019 | introduit | RO/AGS 2019-084 |
 | Art. 8 al. 1 | 14.08.2013 | 01.09.2013 | modifié | BO/Abl. 35/2013 |
 | Art. 8 al. 2 | 14.08.2013 | 01.09.2013 | introduit | BO/Abl. 35/2013 |
 | Art. 9 al. 1, a) | 14.08.2013 | 01.09.2013 | modifié | BO/Abl. 35/2013 |
@@ -544,6 +549,7 @@ RCV BO/Abl. 35/2002
 | Art. 22a al. 1, e) | 14.08.2013 | 01.09.2013 | introduit | BO/Abl. 35/2013 |
 | Art. 22a al. 2 | 14.08.2013 | 01.09.2013 | modifié | BO/Abl. 35/2013 |
 | Art. 23 al. 3 | 14.08.2013 | 01.09.2013 | introduit | BO/Abl. 35/2013 |
+| Art. 23 al. 3 | 02.10.2019 | 01.09.2019 | abrogé | RO/AGS 2019-084 |
 | Art. 24 al. 1, a) | 28.04.2004 | 01.09.2003 | modifié | BO/Abl. 19/2004 |
 | Art. 27 al. 1 | 28.04.2004 | 01.09.2003 | modifié | BO/Abl. 19/2004 |
 | Art. 27 al. 1, a) | 28.04.2004 | 01.09.2003 | abrogé | BO/Abl. 19/2004 |
