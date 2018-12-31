@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.112"
 title: "Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons"
 lang: "de"
-version: "2014-09-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1137/show_as_json"
+version: "2019-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons
 
-vom 21.11.2000 (Stand 16.09.2014)
+vom 21.11.2000 (Stand 01.01.2019)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Den Reinigungsdienst der Objekte, mit Ausnahme des Gymnasiums, des Spitals und Pflegeheims Appenzell, der Bürgerheime, des Asylzentrums Mettlen sowie der Schutzräume, regelt unter Vorbehalt bestehender Verträge das Bau- und Umweltdepartement.
+<sup>1</sup> Den Reinigungsdienst der Objekte, mit Ausnahme des Gymnasiums, des Gesundheitszentrums, des Altersheims Torfnest, des Asylzentrums Mettlen sowie der Schutzräume, regelt unter Vorbehalt bestehender Verträge das Bau- und Umweltdepartement. \*
 
 ###### Art. 7
 
@@ -73,6 +73,7 @@ cGS -
 | 21.11.2000 | 01.01.2001 | Erlass | Erstfassung | - |
 | 01.07.2003 | 01.07.2003 | Ingress | geändert | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+| 18.12.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | -- |
 
 # Änderungstabelle – Nach Artikel
 
@@ -81,3 +82,4 @@ cGS -
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | - |
 | Ingress | 01.07.2003 | 01.07.2003 | geändert | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 6 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | -- |
