@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/97623/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/97625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la promotion de la culture
 (LPrC)
-du 15.11.1996 (état 01.07.2018)
+du 15.11.1996 (état 01.01.2019)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 et 42 de la Constitution cantonale;
@@ -28,9 +28,13 @@ La présente loi a pour but de promouvoir une culture vivante et diversifiée,
 facteur de développement individuel et collectif.
 1
 
-Elle a pour objet la promotion de la culture dans les domaines de la création, de l'animation, de la diffusion, de la formation culturelle ainsi que de la
-protection et de la mise en valeur des biens culturels par l'Etat et les com munes.
 2
+
+Elle a pour objet la promotion de la culture dans les domaines suivants: *
+
+a) * la création, la diffusion, la médiation, la participation et la formation
+culturelles;
+b) * la sauvegarde, l'étude et la transmission du patrimoine culturel mobilier, documentaire, immatériel et linguistique.
 
 1 Dispositions générales
 Art. 2
@@ -54,8 +58,8 @@ L'Etat contribue à la promotion de la culture, particulièrement dans le domain
 1
 
 440.1
-Il contribue également à la protection du patrimoine culturel et à la
-connaissance de celui-ci par un large public.
+Il contribue également à la sauvegarde, à l’étude et à la transmission du
+patrimoine culturel et à la connaissance de celui-ci par le public. *
 2
 
 3
@@ -111,8 +115,8 @@ Lors de la réalisation de projets d'importance régionale, elles recherchent
 entre elles une étroite coopération.
 2
 
-Elles veillent à la protection de leur patrimoine culturel et assument en
-particulier le rôle que leur confie la législation spéciale.
+Elles veillent à la sauvegarde et à la promotion du patrimoine culturel et
+assument en particulier le rôle que leur confie la législation spéciale. *
 3
 
 2
@@ -326,24 +330,174 @@ culture;
 toute question culturelle de portée générale dont le Conseil d'Etat ou
 le département le saisissent.
 
-3 Protection et mise en valeur des biens culturels
+3 Sauvegarde du patrimoine culturel *
 Art. 19
 
-Biens culturels et vestiges archéologiques
+Patrimoine culturel mobilier, documentaire, immatériel et linguistique *
 
-Les biens culturels dignes de protection et les vestiges archéologiques
-doivent faire l'objet de protection par d'autres dispositions légales.
+Le patrimoine culturel mobilier est constitué des objets ou groupes d'objets mobiliers qui présentent notamment un intérêt archéologique, historique, géologique, biologique, esthétique, scientifique, technique, ethnologique, anthropologique, artistique ou éducatif, à titre religieux ou profane,
+en tant qu'héritage du passé ou témoins du monde actuel. *
 1
+
+Le patrimoine culturel documentaire est constitué des informations se rapportant à l’histoire du Valais et de sa population quels qu’en soient la date
+et le support: parchemin, papier, audiovisuel, numérique ou autres. *
+2
+
+6
+
+440.1
+Le patrimoine culturel immatériel est constitué des pratiques, représenta tions, expressions, connaissances et savoir-faire - ainsi que les instruments, objets, artefacts et espaces culturels qui leur sont associés - que
+les communautés, les groupes et, le cas échéant, les individus reconnaissent comme faisant partie de leur patrimoine culturel depuis plusieurs
+générations. *
+3
+
+Le patrimoine culturel linguistique est constitué des langues et dialectes
+historiquement pratiqués sur le territoire du Valais. *
+4
 
 Art. 20
 
-Etude et mise en valeur
+Patrimoine culturel d’intérêt cantonal *
 
-Par l'activité de ses institutions culturelles, l'Etat contribue à l'étude et à la
-mise en valeur des biens culturels dignes de protection.
+Des éléments du patrimoine culturel mobilier, documentaire, immatériel et
+linguistique (ci-après: éléments du patrimoine culturel) qui ont un lien significatif avec le canton du Valais et représentent un intérêt important pour lui
+peuvent être reconnus d’intérêt cantonal. *
 1
 
-6
+Sont considérés d’intérêt cantonal, les éléments du patrimoine culturel reconnus comme tels par la Commission cantonale du patrimoine culturel instituée par l’article 20d (ci-après: Commission) ainsi que l’ensemble des éléments constitutifs des collections des institutions culturelles de l’Etat, à l’exception des documents détenus par la Médiathèque Valais aux seules fins
+d’information et de formation de la population. *
+2
+
+Lorsqu’ils sont reconnus d’intérêt cantonal et propriété de l’Etat, les éléments du patrimoine culturel sont en principe inaliénables. *
+3
+
+L'Etat contribue en priorité à la sauvegarde du patrimoine culturel d’intérêt
+cantonal, les communes à celui d’intérêt local. *
+4
+
+Demeurent réservées les dispositions de la législation fédérale concernant
+des éléments du patrimoine culturel d’intérêt fédéral. *
+5
+
+Art. 20a * Soutien de l'Etat
+Après consultation de la Commission, l'Etat peut apporter un soutien financier ou son patronage pour contribuer à la sauvegarde, à l’étude et à la
+transmission d’un élément du patrimoine culturel d’intérêt cantonal.
+1
+
+Ce soutien ou ce patronage est attribué au détenteur du bien concerné
+sous réserve qu’il s'engage à en préserver l'intégrité et qu’il accorde à l'Etat
+un droit de préemption dans l’éventualité d’un dessaisissement volontaire.
+2
+
+7
+
+440.1
+Après consultation et sur préavis de la Commission, l’Etat peut apporter
+un soutien financier ou son patronage à:
+3
+
+a)
+
+b)
+
+des institutions ou des réseaux d’institutions patrimoniales détentrices
+d’éléments du patrimoine culturel d’intérêt cantonal pour leurs travaux
+d'inventaire, de conservation, d'étude et de transmission lorsqu’ils répondent aux normes professionnelles en usage;
+des personnes morales s’engageant pour la sauvegarde et l’accessibilité d’éléments significatifs du patrimoine culturel d’intérêt cantonal.
+
+Pour assurer le financement des soutiens prévus au présent article, il est
+institué un fonds cantonal pour le patrimoine culturel géré par le département. Le fonds est alimenté par:
+4
+
+a)
+b)
+c)
+
+un crédit inscrit au budget de l’Etat;
+des dons ou des legs;
+toute autre attribution décidée par le Conseil d’Etat.
+
+Art. 20b * Droit de préemption
+L’Etat peut exercer un droit de préemption sur les éléments du patrimoine
+culturel d’intérêt cantonal. Il prend sa décision sur proposition de la Commission ou sur demande d’une institution culturelle de l’Etat.
+1
+
+Art. 20c * Mise en œuvre
+En matière de patrimoine culturel, l’Etat agit prioritairement par l’intermédiaire des institutions culturelles de l’Etat prévues aux articles 21 à 36.
+1
+
+2
+
+Le service en charge de la culture a pour missions générales:
+
+a)
+b)
+c)
+d)
+
+e)
+
+8
+
+d’assurer le fonctionnement et la collaboration des institutions culturelles de l’Etat;
+d’assurer le recensement et la documentation des éléments du patrimoine culturel d’intérêt cantonal et de veiller à leur sauvegarde;
+de conseiller et soutenir, à des fins de sauvegarde, les détenteurs
+d’éléments du patrimoine culturel;
+de contribuer au développement des savoirs sur le patrimoine culturel
+par des travaux de recherche ainsi que par la diffusion de leurs résultats;
+de contribuer à la sensibilisation, à l’information et à la formation du
+public.
+
+440.1
+Il collabore avec les services en charge de la législation traitant respectivement de la protection de la nature et des sites et de celle des biens culturels en cas de conflit armé, de catastrophe et de situation d’urgence.
+3
+
+Il veille et contribue à la collaboration et à la mise en réseau des institutions concernées par le patrimoine culturel mobilier, documentaire, immatériel et linguistique et de celles-ci avec les institutions en charge du patrimoine bâti et enfoui.
+4
+
+Art. 20d * Commission cantonale du patrimoine culturel
+La Commission cantonale du patrimoine culturel est un organe consultatif
+rattaché administrativement au département et qui a pour tâche de
+conseiller le Conseil d’Etat et le département en matière de sauvegarde,
+d’étude et de transmission du patrimoine culturel.
+1
+
+Elle est composée de représentants de l'Etat et d'experts. Les institutions
+culturelles de l’Etat et les services mentionnés à l’article 20c alinéa 3 y sont
+représentés.
+2
+
+Un règlement fixe la procédure de nomination des membres de la commission et son fonctionnement.
+3
+
+Art. 20e * Système d’information du patrimoine culturel
+Le service en charge de la culture établit un recensement du patrimoine
+culturel d’intérêt cantonal.
+1
+
+Les résultats du recensement sont répertoriés dans le cadre du système
+d’information du patrimoine culturel (ci-après: système d’information). Ils
+font l'objet, à intervalles réguliers, de travaux scientifiques et de communications à l’attention du public. Les conditions de consultation du système
+d’information par le public sont régies par le règlement.
+2
+
+Le département peut conduire lui-même ces travaux ou soutenir ceux de
+tiers sous réserve que ceux-ci garantissent la rigueur scientifique requise
+ainsi que l’intégration de leurs résultats dans le système d’information.
+3
+
+Le référencement d’un élément du patrimoine culturel dans le système
+d’information n’implique aucune obligation pour le détenteur à l’égard de
+l’Etat, ni de ce dernier à l’égard du détenteur.
+4
+
+Le service en charge de la culture et les services mentionnés à l’article
+20c alinéa 3 collaborent dans l’établissement, la gestion et l’exploitation du
+système d’information notamment dans le but d’y intégrer l’ensemble des
+éléments concernant le patrimoine culturel.
+5
+
+9
 
 440.1
 4 Institutions culturelles de l'Etat
@@ -401,7 +555,7 @@ Elles offrent aux personnes en formation, aux membres du corps enseignant de tou
 d'information et de recherche.
 4
 
-7
+10
 
 440.1
 Elles offrent au public toutes les informations en leur possession en utilisant les moyens de communication les mieux adaptés et les plus modernes
@@ -458,7 +612,7 @@ Il peut restreindre ces opérations ou les interdire pour des motifs liés à la
 protection du patrimoine culturel, à la protection de la personnalité, à la volonté de déposants ou à la gestion de l'institution.
 2
 
-8
+11
 
 440.1
 Art. 28
@@ -492,8 +646,6 @@ L'archivage sert à assurer la sécurité du droit ainsi qu'une gestion administ
 Art. 30
 1
 
-b) Buts
-
 Les Archives ont pour buts de:
 
 a)
@@ -503,6 +655,10 @@ c)
 
 d)
 e)
+
+12
+
+b) Buts
 
 rassembler, conserver, inventorier et rendre accessibles au public les
 documents d'archives appartenant à l'Etat, à ses institutions, à leur
@@ -515,8 +671,6 @@ publique en matière d'archivage;
 exercer la surveillance des archives des communes et des bourgeoisies;
 prendre en charge des archives et documents provenant de personnes de droit privé ou public et qui revêtent une importance régionale ou cantonale et conclure des contrats réglant la reprise de tels
 fonds d'archives;
-
-9
 
 440.1
 f)
@@ -548,6 +702,8 @@ rend accessibles les sources d'information utiles aux activités du public et en
 Art. 33
 1
 
+b) Buts
+
 La Bibliothèque a pour buts de:
 
 a)
@@ -559,10 +715,6 @@ d)
 e)
 f)
 g)
-
-10
-
-b) Buts
 
 rassembler, acquérir, répertorier, conserver, mettre en valeur et
 rendre accessibles les documents imprimés et audiovisuels, notamment les photographies, documents cinématographiques et enregistrements sonores, ainsi que les informations fixées sur d'autres supports, concernant le Valais;
@@ -577,6 +729,8 @@ de coopération entre bibliothèques au niveau national et international;
 favoriser le développement et la coordination de la lecture publique
 dans le canton;
 assurer la coordination des bibliothèques, des centres de documentation et des fonds iconographiques relevant de l'Etat.
+
+13
 
 440.1
 Art. 34
@@ -605,8 +759,6 @@ Le Conseil d'Etat règle l'organisation et le fonctionnement de chaque musée ca
 Art. 36
 1
 
-b) Buts
-
 Les Musées cantonaux ont pour buts de:
 
 a)
@@ -616,6 +768,10 @@ b)
 c)
 
 d)
+
+14
+
+b) Buts
 
 rassembler, acquérir, inventorier, conserver et rendre accessibles au
 public des collections de biens culturels, en particulier ceux qui appartiennent au patrimoine valaisan;
@@ -628,8 +784,6 @@ veiller à leur sécurité, à leur entretien et le cas échéant à leur restau
 favoriser la coopération entre les musées du canton ou d'autres institutions remplissant des buts analogues, notamment en matière de
 conservation et de mise en valeur des biens culturels dont ils ont la
 charge.
-
-11
 
 440.1
 4.4 Ecoles de musique *
@@ -673,7 +827,7 @@ La participation financière de l'Etat s'élève à 40 pour cent des frais pris 
 compte au sens de l'alinéa 4 ci-après.
 2
 
-12
+15
 
 440.1
 Les communes contribuent volontairement selon un taux convenu avec
@@ -710,17 +864,17 @@ L'Etat, en concertation avec les communes, encourage les écoles de mu sique à 
 Art. 37
 1
 
-Abrogations
-
 La présente loi abroge:
 
 a)
 b)
+16
+
+Abrogations
 
 les articles 29 et 121 de la loi sur l'instruction publique du 4 juillet
 1962;
 toutes les autres dispositions contraires.
-13
 
 440.1
 Art. 38
@@ -733,9 +887,9 @@ les dispositions nécessaires; il fixe la date de son entrée en vigueur.
 
 2
 
-14
-
 La présente loi est soumise au référendum facultatif.
+
+17
 
 440.1
 
@@ -822,6 +976,134 @@ Art. 36e
 
 introduit
 
+15.06.2018
+
+01.01.2019
+
+Art. 1 al. 2
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 1 al. 2, a)
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 1 al. 2, b)
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 3 al. 2
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 6 al. 3
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Titre 3
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 19
+
+titre modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 19 al. 1
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 19 al. 2
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 19 al. 3
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 19 al. 4
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20
+
+titre modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 20 al. 1
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 20 al. 2
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20 al. 3
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20 al. 4
+
+introduit
+
 RO/AGS 1997 f 43, 336
 | d 46, 345
 BO/Abl. 51/2010
@@ -840,8 +1122,114 @@ BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
 
-15
+18
+
+440.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+15.06.2018
+
+Entrée en
+vigueur
+01.01.2019
+
+Art. 20 al. 5
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20a
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20b
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20c
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20d
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 20e
+
+introduit
+
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+
+19
 
 440.1
 
@@ -862,15 +1250,275 @@ Modification
 
 Source publication
 
-01.01.2011
-01.01.2018
+01.01.2019
 
 première
 version
+modifié
+
+01.01.2019
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 3 al. 2
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 6 al. 3
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 14 al. 1, b)
+Art. 14 al. 1, b)
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+Titre 3
+
+15.06.2018
+
+01.01.2019
+
 abrogé
 remis en
 vigueur
+modifié
+
+Art. 19
+
+15.06.2018
+
+01.01.2019
+
+titre modifié
+
+Art. 19 al. 1
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 19 al. 2
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 19 al. 3
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 19 al. 4
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20
+
+15.06.2018
+
+01.01.2019
+
+titre modifié
+
+Art. 20 al. 1
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 20 al. 2
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20 al. 3
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20 al. 4
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20 al. 5
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20a
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20b
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20c
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20d
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 20e
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 31
+
+09.10.2008
+
+01.01.2011
+
 abrogé
+
+RO/AGS 1997 f 43, 336
+| d 46, 345
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+RO/AGS 2019-006,
+2019-007
+BO/Abl. 51/2010
+
+Art. 1 al. 2
+
+15.06.2018
+
+Art. 1 al. 2, a)
+
+15.06.2018
+
+Art. 1 al. 2, b)
+
+20
+
+440.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+10.11.2016
+
+Entrée en
+vigueur
+01.01.2018
+
+Titre 4.4
+Art. 36a
+
 introduit
 
 10.11.2016
@@ -911,12 +1559,6 @@ Art. 36e
 
 introduit
 
-RO/AGS 1997 f 43, 336
-| d 46, 345
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 51/2010
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
@@ -930,21 +1572,4 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 34/2017
 
-Art. 14 al. 1, b)
-Art. 14 al. 1, b)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-Art. 31
-Titre 4.4
-
-09.10.2008
-10.11.2016
-
-Art. 36a
-
-16
+21
