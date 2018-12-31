@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/55579/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ zum Gesetz über die Organisation der Gerichte und
 Behörden in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justizverordnung, JusV)
-vom 26. März 2013 (Stand 1. Januar 2016)
+vom 26. März 2013 (Stand 1. Januar 2019)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1,
@@ -95,8 +95,7 @@ koordiniert mit den zuständigen Dienststellen die Benützung von Räumen, die
 baulichen Massnahmen sowie die Beschaffung und Reparatur von Material,
 l.
 kann in ihrem Zuständigkeitsbereich mit der Dienststelle Personal direkt zusammenarbeiten,
-m.
-kann mit anderen Behörden Absprachen über die Zusammenarbeit oder über Verfahrensabläufe treffen,
+m. kann mit anderen Behörden Absprachen über die Zusammenarbeit oder über Verfahrensabläufe treffen,
 n.
 orientiert das Kantonsgericht über Absprachen mit anderen Behörden.
 1
@@ -125,7 +124,7 @@ das Zwangsmassnahmengericht,
 f.
 die Schlichtungsbehörde Arbeit,
 g. * die Schlichtungsbehörde Gleichstellung,
-h. * die Schätzungskommission gemäss Enteignungsgesetz 5.
+h. * die Schätzungskommission gemäss Enteignungsgesetz5.
 1
 
 1.1.2.2 Organe
@@ -1009,8 +1008,7 @@ des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das
 Kantonsgericht eine abweichende Regelung gestatten.
 5
 
-Diese Regelung gilt nicht für das Arbeitsgericht, das Zwangsmassnahmengericht und
-die Schätzungskommission gemäss Enteignungsgesetz. *
+Diese Regelung gilt nicht für das Arbeitsgericht, das Kriminalgericht, das Zwangsmassnahmengericht und die Schätzungskommission gemäss Enteignungsgesetz. *
 
 § 61
 
@@ -1025,8 +1023,8 @@ Die Summe der Stellenprozente ist die Obergrenze, welche für die Wahl in ordent
 Richterfunktionen zu beachten ist.
 3
 
-Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 50 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die
-Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden.
+Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 200 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die
+Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden. *
 
 7
 
@@ -1346,7 +1344,7 @@ b.
 c.
 4 Richterinnen und Richtern.
 2
-Die Summe der Stellenprozente beträgt 500.
+Die Summe der Stellenprozente beträgt 550. *
 1
 
 § 79
@@ -1387,7 +1385,7 @@ Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
 3
 
-Die Summe der Stellenprozente beträgt 480. *
+Die Summe der Stellenprozente beträgt 430. *
 
 22
 
@@ -1412,14 +1410,12 @@ Die Friedensrichterinnen und -richter vertreten sich gegenseitig.
 
 Pensen
 Das Pensum des Friedensrichters oder der Friedensrichterin beträgt
-a.
-im Kreis Luzern 80 Stellenprozente,
+a. * im Kreis Luzern 70 Stellenprozente,
 b.
 im Kreis Kriens 50 Stellenprozente,
 c.
 im Kreis Hochdorf 50 Stellenprozente,
-d.
-im Kreis Willisau 60 Stellenprozente.
+d. * im Kreis Willisau 70 Stellenprozente.
 1
 
 § 85
@@ -1985,7 +1981,7 @@ Verfahren rechtskräftig abgeschlossen hat.
 
 Begriff
 Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)17, Artikel 14 Ziffer 1 des Internationalen Pakts über
-bürgerliche und politische Rechte vom 18. September 1992 (IPBPR) 18, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
+bürgerliche und politische Rechte vom 18. September 1992 (IPBPR)18, Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom
 18. April 1999 (BV)19 sowie auf eidgenössisches oder kantonales Verfahrensrecht eine
 mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit
 diesen Bestimmungen ausgeschlossen wird.
@@ -2191,15 +2187,15 @@ a. Verfahren nach ZPO
 Als Urteil bezeichnet werden die materiellen Endentscheide
 a.
 im ordentlichen Verfahren,
-b.
-im vereinfachten Verfahren,
 
 Nr. 262
 
 35
 
+b.
 c.
 
+im vereinfachten Verfahren,
 im Scheidungsverfahren (inkl. Abänderungs-, Eheungültigkeits- und Ehetrennungsverfahren),
 d.
 im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft,
@@ -2269,6 +2265,8 @@ Ingress
 § 3 Abs. 1, g.
 § 3 Abs. 1, h.
 § 60 Abs. 5
+§ 60 Abs. 5
+§ 61 Abs. 3
 § 69 Abs. 2bis
 § 73 Abs. 2
 § 73 Abs. 3
@@ -2279,7 +2277,11 @@ Ingress
 § 75 Abs. 2
 § 76 Abs. 1, c.
 § 76 Abs. 2
+§ 78 Abs. 2
 § 81 Abs. 3
+§ 81 Abs. 3
+§ 84 Abs. 1, a.
+§ 84 Abs. 1, d.
 
 Beschlussdatum
 26.03.2013
@@ -2287,6 +2289,8 @@ Beschlussdatum
 12.10.2015
 12.10.2015
 12.10.2015
+06.12.2017
+06.12.2017
 12.10.2015
 04.09.2013
 12.10.2015
@@ -2297,7 +2301,11 @@ Beschlussdatum
 04.09.2013
 04.09.2013
 04.09.2013
+06.12.2017
 04.09.2013
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.06.2013
@@ -2305,6 +2313,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
 01.01.2016
 01.01.2015
 01.01.2016
@@ -2315,7 +2325,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2019
 01.01.2015
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
@@ -2323,10 +2337,16 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2341,6 +2361,8 @@ G 2015 245
 G 2015 245
 G 2015 245
 G 2015 245
+G 2018-027
+G 2018-027
 G 2015 245
 G 2013 441
 G 2015 245
@@ -2351,7 +2373,11 @@ G 2013 441
 G 2013 441
 G 2013 441
 G 2013 441
+G 2018-027
 G 2013 441
+G 2018-027
+G 2018-024
+G 2018-024
 
 Nr. 262
 
@@ -2375,6 +2401,12 @@ Beschlussdatum
 12.10.2015
 12.10.2015
 12.10.2015
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 Inkrafttreten
 01.06.2013
@@ -2393,6 +2425,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -2411,6 +2449,12 @@ Ingress
 § 69 Abs. 2bis
 § 73 Abs. 3
 § 73 Abs. 4
+§ 60 Abs. 5
+§ 61 Abs. 3
+§ 78 Abs. 2
+§ 81 Abs. 3
+§ 84 Abs. 1, a.
+§ 84 Abs. 1, d.
 
 Änderung
 Erstfassung
@@ -2429,6 +2473,12 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 65
@@ -2447,3 +2497,9 @@ G 2015 245
 G 2015 245
 G 2015 245
 G 2015 245
+G 2018-027
+G 2018-027
+G 2018-027
+G 2018-027
+G 2018-024
+G 2018-024
