@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/62756/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 545a
 Studien- und Prüfungsordnung
 der Wirtschaftswissenschaftlichen Fakultät der
 Universität Luzern
-vom 24. Januar 2018 (Stand 1. August 2018)
+vom 24. Januar 2018 (Stand 1. Januar 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -211,8 +211,8 @@ Vollzeitstudium) sind mindestens 90 Credits zu erwerben.
 
 2
 
-Der Masterstudiengang gliedert sich in einen Pflichtteil (Grundlagen) im Gesamtumfang von 24 Credits, eine Vertiefungsrichtung inklusive Masterarbeit (54 Credits) sowie
-einen Wahlbereich im Umfang von 12 Credits.
+Der Masterstudiengang gliedert sich in einen Pflichtteil (Grundlagen) im Gesamtumfang von 24 Credits, einen Wahlpflichtbereich oder eine Spezialisierung (36 Credits),
+einen Wahlbereich (12 Credits) sowie eine Masterarbeit (18 Credits). *
 
 § 14
 
@@ -226,32 +226,35 @@ Nr. 545a
 
 2
 
-Die Fakultät bietet Vertiefungsrichtungen in den Bereichen «Politische Ökonomie»
-(«Political Economics»), «Unternehmerisches Management» («Entrepreneurial Management») sowie «Gesundheitsökonomie und Gesundheitsmanagement» («Health Economics and Management») an.
+Innerhalb des Wahlpflichtbereichs sind Lehrveranstaltungen des gesamten Masterangebots der Fakultät wählbar. *
 3
 
-Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der
-Universität Luzern erworben werden.
+Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen drei Spezialisierungen zur Verfügung: «Politische Ökonomie» («Political Economics»), «Marktorientiertes Management» («Market-oriented Management») sowie «Gesundheitsökonomie
+und -management» («Health Economics and Management»). *
 4
 
-Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in einer Wegleitung geregelt.
+Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der
+Universität Luzern erworben werden. *
 5
 
-Bis zum Abschluss des Bachelorstudiums können maximal 30 Credits aus dem Masterstudium erworben werden.
+Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in einer Wegleitung geregelt. *
+6
+
+Bis zum Abschluss des Bachelorstudiums an der Universität Luzern können maximal
+36 Credits aus dem Masterstudium erworben werden. *
 
 6 Bachelorarbeit und Masterarbeit
 § 15
 
 Voraussetzungen
 Voraussetzung zur Zulassung zu einer Bachelorarbeit ist die erfolgreiche Absolvierung
-der Orientierungsstufe sowie von mindestens 60 Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5,0
-oder einer Note von mindestens 5,5 bei der Semesterarbeit.
+der Orientierungsstufe sowie von mindestens 45 Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5,0
+oder einer Note von mindestens 5,5 bei der Semesterarbeit. *
 1
 
 2
 
-Voraussetzung zur Zulassung zur Masterarbeit ist die erfolgreiche Absolvierung von
-mindestens 30 Credits im Masterstudium.
+…*
 
 § 16
 
@@ -316,8 +319,7 @@ a.
 Vorlesung (3 Credits),
 b.
 Vorlesung mit Übung (6 Credits),
-c.
-Seminarveranstaltungen (3-4 Credits).
+c. * Seminarveranstaltungen (3-4,5 Credits).
 3
 Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits, die Masterarbeit 18 Credits.
 1
@@ -325,14 +327,15 @@ Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10
 § 22
 
 Extracurriculare Leistungen
-Im Wahlbereich des Bachelor- und des Masterstudiums sind studentische Leistungen,
-die ausserhalb des Curriculums erbracht werden, bis zu einem Gesamtumfang von jeweils 6 Credits anrechenbar.
+Im Wahlbereich und im Wahlpflichtbereich des Bachelor- und des Masterstudiums sind
+studentische Leistungen, die ausserhalb des Curriculums erbracht werden, bis zu einem
+Gesamtumfang von 9 Credits anrechenbar. *
 1
 
 2
 
-Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten oder in der studentischen Selbstverwaltung sowie qualifizierte Praktika. Details
-zu den Voraussetzungen und zur Anrechnung sind in einer Wegleitung geregelt.
+Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten sowie qualifizierte Praktika und höhere militärische Kaderausbildungen. Details
+zu den Voraussetzungen, maximalen Credits und zur Anrechnung sind in einer Wegleitung geregelt. *
 
 Nr. 545a
 
@@ -413,8 +416,8 @@ Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei
 Anrechnung berücksichtigt.
 7
 
-Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb nicht
-mehr als acht Jahre zurückliegt.
+Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum
+Zeitpunkt der Anrechnung nicht mehr als acht Jahre zurückliegt. *
 
 8
 
@@ -447,7 +450,7 @@ Prüfungen können schriftlich und/oder mündlich erfolgen.
 4
 
 Prüfungsart und Prüfungsdauer werden von den Dozierenden festgelegt und jeweils im
-Vorlesungsverzeichnis bekanntgegeben.
+Prüfungsplan bekanntgegeben. *
 
 § 28
 1
@@ -490,7 +493,7 @@ Nr. 545a
 § 31
 
 Anmeldung zu Studienleistungen und Prüfungen, Rückzug
-Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch innerhalb einer zuvor kommunizierten Anmeldefrist. Eine An- oder Abmeldung ist nach Ablauf dieser Frist nicht mehr möglich. Detailregelungen können in einer Wegleitung umschrieben werden.
+Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch innerhalb einer zuvor kommunizierten Anmeldefrist. Eine An- oder Abmeldung ist nach Ablauf dieser Frist nicht mehr möglich. Detailregelungen sind in einer Wegleitung umschrieben. *
 1
 
 § 32
@@ -498,8 +501,7 @@ Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch 
 Verzicht auf Prüfungsantritt und Prüfungsabbruch
 Tritt die Kandidatin bzw. der Kandidat die Prüfung ohne triftigen Grund nicht an, so
 gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe
-sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details können in einer Wegleitung geregelt
-werden.
+sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details sind in einer Wegleitung geregelt. *
 1
 
 § 33
@@ -543,16 +545,16 @@ andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
 b.
 mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung der
 Prüfung zu unterstützen,
+c.
+die Ruhe im Raum absichtlich zu stören,
 1
 
 10
 
 Nr. 545a
 
-c.
 d.
 
-die Ruhe im Raum absichtlich zu stören,
 weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist.
 2
 Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur
@@ -590,7 +592,7 @@ Grad entzogen werden.
 § 39
 
 Abschluss des Studiums
-Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden hat.
+Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden und mit einer Gesamtnote von mindestens 4,0 abgeschlossen hat. *
 1
 
 2
@@ -690,19 +692,14 @@ Gesuch hin ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
 
 Rechtsmittel
 Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann
-nach den Bestimmungen des Universitätsgesetzes 6 und des Gesetzes über die Verwaltungsrechtspflege beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde 7 geführt werden.
+nach den Bestimmungen des Universitätsgesetzes6 und des Gesetzes über die Verwaltungsrechtspflege beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde 7 geführt werden.
 1
 
 2
 
 Die Beschwerdefrist beträgt 30 Tage.
 
-§ 48
-
-Übergangsbestimmung
-Vor dem 1. August 2018 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät vom 29. Juni
-2016 weitergeführt und beendet.
-1
+§ 48 *
 
 5
 6
@@ -712,6 +709,8 @@ SRL Nr. 544
 SRL Nr. 539
 SRL Nr. 40
 
+…
+
 Nr. 545a
 
 13
@@ -719,18 +718,103 @@ Nr. 545a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 13 Abs. 2
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 14 Abs. 5
+§ 14 Abs. 6
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 21 Abs. 2, c.
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 25 Abs. 7
+§ 27 Abs. 4
+§ 31 Abs. 1
+§ 32 Abs. 1
+§ 39 Abs. 1
+§ 48
 
 Beschlussdatum
 24.01.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.08.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2018-011
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
 
 14
 
@@ -739,15 +823,100 @@ Nr. 545a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.01.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.08.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+§ 13 Abs. 2
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 14 Abs. 5
+§ 14 Abs. 6
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 21 Abs. 2, c.
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 25 Abs. 7
+§ 27 Abs. 4
+§ 31 Abs. 1
+§ 32 Abs. 1
+§ 39 Abs. 1
+§ 48
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2018-011
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
+G 2018-106
