@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-10-01"
-source: "https://zh.odat.ch/cc/182.10-103.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/182.10-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -254,7 +254,7 @@ Die Synode ist zuständig für:
 - a. Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11 und 12,
 - b. Geschäftsordnung der Synode,
 - c. Reglement über die Rekurskommission,
-- d. Reglement über den Finanzhaushalt und den Finanzausgleich der Körperschaft,
+- d. [^7] Finanzordnung[^8],
 - e. Reglement über Baukostenbeiträge an die Kirchgemeinden,
 - f. Reglement über die Entschädigung der Organe,
 - g. Anstellungsordnung für die Angestellten der Kirchgemeinden und der Körperschaft,
@@ -263,7 +263,7 @@ Die Synode ist zuständig für:
 
 <sup>3</sup> Folgende allgemeine Verwaltungshandlungen:
 
-- a. [^7] Zusammenstellung, Bekanntmachung und Erwahrung von Wahl und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
+- a. [^9] Zusammenstellung, Bekanntmachung und Erwahrung von Wahl und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
 - b. Aufsicht über den Synodalrat,
 - c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
 - d. Festsetzung der Beitragssätze für die finanziellen Leistungen der Kirchgemeinden an die Zentralkasse,
@@ -386,7 +386,7 @@ Dem Synodalrat kommen zu:
 - i. Anstellung der Generalsekretärin oder des Generalsekretärs,
 - j. Wahl von Kommissionen, die nicht von der Synode gewählt werden,
 - k. Aufsicht über die Dienststellen der Körperschaft und Erlass einer Dienststellenordnung,
-- l. Vollzug des Finanzausgleichs gemäss Finanzreglement,
+- l. [^7] Vollzug des Finanzausgleichs gemäss Finanzordnung[^8],
 - m. Entscheide über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
 - n. Oberaufsicht über die Kirchgemeinden und Zweckverbände,
 - o. Entscheide über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
@@ -417,7 +417,7 @@ Dem Synodalrat kommen zu:
 
 # V. Die Rekurskommission
 
-###### Art. 43[^7] Bestand
+###### Art. 43[^9] Bestand
 
 <sup>1</sup> Die Rekurskommission ist die Judikative der Körperschaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
@@ -431,7 +431,7 @@ Dem Synodalrat kommen zu:
 
 ###### Art. 45 Unvereinbarkeit
 
-<sup>1</sup> Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.[^7]
+<sup>1</sup> Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.[^9]
 
 <sup>2</sup> Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR[^5] als subsidiäres Recht gemäss Art. 6 angewendet.
 
@@ -439,9 +439,9 @@ Dem Synodalrat kommen zu:
 
 <sup>1</sup> Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe nach § 18 Abs. 1 des Kirchengesetzes[^3] bei Anordnungen, welche sich allein unmittelbar auf kantonales Recht stützen.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> ...[^10]
 
-###### Art. 47[^7] Rekurse
+###### Art. 47[^9] Rekurse
 
 Mit Rekurs können angefochten werden:
 
@@ -458,15 +458,15 @@ Mit Rekurs können angefochten werden:
 
 ###### Art. 48 Rekursverfahren
 
-<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^9] als subsidiäres Recht gemäss Art. 6 Anwendung.[^7]
+<sup>1</sup> Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^11] als subsidiäres Recht gemäss Art. 6 Anwendung.[^9]
 
-<sup>2</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt in gleicher Weise der vierte Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes[^9].
+<sup>2</sup> Für die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission gilt in gleicher Weise der vierte Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes[^11].
 
 ###### Art. 49 Besondere Ausstands-bestimmung
 
 Ein Mitglied der Rekurskommission hat in Angelegenheiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes in den Ausstand zu treten.
 
-###### Art. 50[^8]
+###### Art. 50[^10]
 
 ###### Art. 51 Berichterstattung
 
@@ -494,11 +494,11 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 <sup>3</sup> Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde, welche das 18. Altersjahr zurückgelegt haben und im Besitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
 
-<sup>4</sup> Wo die Kirchgemeindeordnung und das Kirchgemeindereglement[^10] keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.[^7]
+<sup>4</sup> Wo die Kirchgemeindeordnung und das Kirchgemeindereglement[^12] keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.[^9]
 
 ###### Art. 55 Organisation
 
-<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung und des Kirchgemeindereglements[^10] in einer Kirchgemeindeordnung.[^7]
+<sup>1</sup> Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes[^3], der Kirchenordnung und des Kirchgemeindereglements[^12] in einer Kirchgemeindeordnung.[^9]
 
 <sup>2</sup> Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 
@@ -550,11 +550,11 @@ Die Rekurskommission gibt sich eine Geschäftsordnung und bestellt ihr Sekretari
 
 ###### Art. 61 Zusammenarbeit unter den Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^7]
+<sup>1</sup> Die Kirchgemeinden können sich zu Zweckverbänden zusammenschliessen.[^9]
 
 <sup>2</sup> Sie können auch vertraglich eine Zusammenarbeit vereinbaren, namentlich für die Organisation von Seelsorgeräumen und für die Seelsorge Anderssprachiger.
 
-###### Art. 62[^7] Aufsicht
+###### Art. 62[^9] Aufsicht
 
 Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtskommission über Kirchgemeinden und Zweckverbände sowie der Oberaufsicht des Synodalrates.
 
@@ -574,9 +574,9 @@ Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtsk
 
 <sup>2</sup> Die Beitragsberechnung erfolgt aufgrund der von der Synode festgesetzten Beitragssätze und der eingegangenen Kirchensteuern.
 
-###### Art. 65 Beiträge des Staates
+###### Art. 65[^7] Beiträge des Staates
 
-Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und dem Finanzreglement.
+Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sich nach den gesetzlichen Bestimmungen und der Finanzordnung[^8].
 
 ###### Art. 66 Finanzausgleich
 
@@ -590,7 +590,7 @@ Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sic
 
 <sup>1</sup> Zur Ermittlung der Zentralkassenbeiträge und Finanzausgleichsleistungen stellen die Kirchgemeinden der Körperschaft die erforderlichen Finanzdaten zur Verfügung.
 
-<sup>2</sup> Erfolgt die Datenübergabe nicht innert der im Finanzreglement festgelegten Frist, setzt der Synodalrat den Beitrag fest.
+<sup>2</sup> Erfolgt die Datenübergabe nicht innert der in der Finanzordnung[^8] festgelegten Frist, setzt der Synodalrat den Beitrag fest.[^7]
 
 ###### Art. 68 Baukostenbeiträge
 
@@ -602,11 +602,11 @@ Die Verwendung von Kostenbeiträgen des Staates an die Körperschaft richtet sic
 
 <sup>1</sup> An Ausgaben, welche die Finanzkraft einer Kirchgemeinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
 
-<sup>2</sup> Das Finanzreglement regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.
+<sup>2</sup> Die Finanzordnung[^8] regelt die Einzelheiten für die Ausrichtung von Beiträgen für Sonderaufwendungen.[^7]
 
-###### Art. 70 Kürzung von Finanzausgleichsbeiträgen
+###### Art. 70[^7] Kürzung von Finanzausgleichsbeiträgen
 
-Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen des Finanzreglements kürzen.
+Der Synodalrat kann Beiträge der Kirchgemeinden aus dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen der Finanzordnung[^8] kürzen.
 
 ###### Art. 71 Rekurs
 
@@ -616,21 +616,32 @@ Entscheide des Synodalrates über finanzielle Leistungen der Körperschaft oder 
 
 Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
 
-###### Art. 72a[^11] Prüfung der Zentralkasse
+###### Art. 72a[^13] Prüfung der Zentralkasse
 
 <sup>1</sup> Die Finanzkontrolle des Kantons Zürich prüft die Zentralkasse und erstattet darüber dem Synodalrat und der Synode schriftlich Bericht.
 
 <sup>2</sup> Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
 
-###### Art. 73 Finanzreglement
+###### Art. 73[^7] Finanzordnung
 
-Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung sowie die Ausgestaltung des Finanzausgleichs zwischen den Kirchgemeinden.
+<sup>1</sup> Die Finanzordnung[^8] regelt für die Römisch-katholische Körperschaft des Kantons Zürich (Körperschaft)
+
+- a. den Finanzhaushalt und die Rechnungslegung,
+- b. die Führung der Zentralkasse,
+- c. das Ausgabenrecht.
+
+<sup>2</sup> Ausserdem regelt die Finanzordnung für die Körperschaft und die Kirchgemeinden
+
+- a. die Beiträge der Kirchgemeinden an die Zentralkasse und deren Verwendung,
+- b. die Ausgestaltung des Programms über die Tätigkeiten von gesamtgesellschaftlicher Bedeutung,
+- c. die Konkretisierung der negativen Zweckbindung der Steuern der juristischen Personen,
+- d. den Finanzausgleich zwischen den Kirchgemeinden.
 
 # VIII. Übergangs- und Schlussbestimmungen
 
 ###### Art. 74 Inkrafttreten
 
-<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^12] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^13].
+<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^14] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^15].
 
 <sup>2</sup> Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
@@ -648,8 +659,8 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^14]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
-| Bauma<sup>[^15]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^16]</sup><sup>[^17]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Ossingen, Stammheim, Trüllikon, Truttikon |
+| Bauma<sup>[^18]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -657,18 +668,18 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Dietikon | Dietikon |
 | Dübendorf | Dübendorf, Fällanden, Schwerzenbach |
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
-| Elgg | Elgg, Hagenbuch, Hofstetten |
+| Elgg<sup>[^19]</sup> | Elgg, Hagenbuch |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^16]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^20]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
-| Hirzel-Schönenberg-Hütten<sup>[^17]</sup> | Horgen (Gemeindeteil Hirzel), Schönenberg, Hütten |
+| Hirzel-Schönenberg-Hütten<sup>[^21]</sup><sup>[^22]</sup> | Horgen (Gemeindeteil Hirzel), Wädenswil (Gemeindeteile Schönenberg und Hütten) |
 
-| Hombrechtikon<sup>[^18]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
+| Hombrechtikon<sup>[^23]</sup> | Bubikon (Gemeindeteil Wolfhausen), Grüningen, Hombrechtikon |
 |---|---|
-| Horgen<sup>[^17]</sup> | Horgen (ohne Gemeindeteil Hirzel) |
-| Illnau-Effretikon<sup>[^19]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Horgen<sup>[^21]</sup> | Horgen (ohne Gemeindeteil Hirzel) |
+| Illnau-Effretikon<sup>[^24]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
 | Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
@@ -683,11 +694,11 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^20]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^25]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
-| Rüti<sup>[^18]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
+| Rüti<sup>[^23]</sup> | Bubikon (Gemeindeteil Bubikon), Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^21]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Petrus Embrachertal<sup>[^26]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -695,13 +706,13 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Urdorf | Urdorf |
 |---|---|
 | Uster | Greifensee, Uster, Volketswil |
-| Wädenswil | Wädenswil |
+| Wädenswil<sup>[^22]</sup> | Wädenswil (ohne Gemeindeteile Schönenberg und Hütten) |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell<sup>[^19]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^22]</sup> | Zollikon, Zumikon |
+| Zell<sup>[^24]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^27]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
@@ -715,10 +726,10 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Zürich-Witikon | Zürich (Quartier Witikon) |
 | Zürich-Maria-Hilf | Zürich (Quartier Leimbach) |
 | Zürich-Maria Lourdes | Zürich (Hauptteil des Quartiers Seebach) |
-| Zürich-St. Anton | Zürich (Quartier Hirslanden sowie Hauptteil des Quartiers Hottingen) |
 
-| Zürich-St. Felix und Regula | Zürich (äusserer Teil des Quartiers Aussersihl) |
+| Zürich-St. Anton | Zürich (Quartier Hirslanden sowie Hauptteil des Quartiers Hottingen) |
 |---|---|
+| Zürich-St. Felix und Regula | Zürich (äusserer Teil des Quartiers Aussersihl) |
 | Zürich-St. Franziskus | Zürich (Quartier Wollishofen) |
 | Zürich-St. Gallus | Zürich (Quartier Schwamendingen) |
 | Zürich-St. Josef | Zürich (Industriequartier) |
@@ -734,20 +745,24 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^4]: LS 101.
 [^5]: LS 161.
 [^6]: Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^7]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^8]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
-[^9]: LS 175.2.
-[^10]: LS 182.60.
-[^11]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
-[^12]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^13]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^14]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
-[^15]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^16]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^17]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
-[^18]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
-[^19]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
-[^20]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^21]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^22]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
-[^23]: LS 182.25.
+[^7]: Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
+[^8]: LS 182.25.
+[^9]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^10]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^11]: LS 175.2.
+[^12]: LS 182.60.
+[^13]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+[^14]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^15]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^16]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^17]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^18]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^20]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^21]: Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft seit 1. Oktober 2018.
+[^22]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^23]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft seit 1. Januar 2017.
+[^24]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^25]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^26]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^27]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
