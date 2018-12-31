@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/118309/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der christkatholischen Kirchgemeinden des
 Kantons Bern
-vom 06.06.2012 (Stand 01.01.2018)
+vom 06.06.2012 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -84,8 +84,10 @@ Kirchgemeinden
 Art. A1-1 Kirchgemeinde Bern
 1
 Die Verwaltungskreise Bern-Mittelland (ohne die Gemeinden Brenzikofen,
-Herbligen, Jaberg, Kiesen, Kirchdorf, Linden, Meikirch, Noflen, Oberdiessbach,
-Oppligen und Wichtrach), Oberaargau, Emmental sowie die Einwohnergemeinde Bangerten (Verwaltungskreis Seeland). *
+Herbligen, Jaberg, Kiesen, die Ortschaften Kirchdorf und Noflen der
+Einwohnergemeinde Kirchdorf, Linden, Meikirch, Oberdiessbach, Oppligen und
+Wichtrach), Oberaargau, Emmental sowie die Einwohnergemeinde Bangerten
+(Verwaltungskreis Seeland). *
 Art. A1-2 Kirchgemeinde Biel
 1
 Die Verwaltungskreise Biel und Seeland (ohne Bangerten), vom Verwaltungskreis Berner Jura die Gemeinden La Neuveville, Nods und Plateau de Diesse
@@ -126,6 +128,7 @@ Beschluss
 06.11.2013
 06.11.2013
 22.11.2017
+28.11.2018
 
 Inkrafttreten
 06.06.2012
@@ -134,6 +137,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -142,9 +146,11 @@ Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -158,6 +164,7 @@ BAG-Fundstelle
 13-97
 13-97
 17-062
+18-100
 
 5
 
@@ -167,6 +174,7 @@ BAG-Fundstelle
 Element
 Erlass
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
@@ -175,6 +183,7 @@ Art. A1-4 Abs. 1
 Beschluss
 06.06.2012
 06.11.2013
+28.11.2018
 06.11.2013
 06.11.2013
 06.11.2013
@@ -183,6 +192,7 @@ Beschluss
 Inkrafttreten
 06.06.2012
 01.01.2014
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -195,10 +205,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 12-90
 13-97
+18-100
 13-97
 13-97
 13-97
