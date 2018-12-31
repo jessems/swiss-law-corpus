@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/61138/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/61140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. Februar 2018)
+vom 15. Dezember 1998 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -664,30 +664,23 @@ führt den Kataster für umweltgefährdende Stoffe (Risikokataster).
 
 2
 
-In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, die Dienststelle Wirtschaft und Arbeit 17 sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und
-Energie.
+In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und Energie. *
 
 § 39
 1
 
-17
-
 Meldestelle
 Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-
-Nr. 701
-
-13
 
 § 40
 
 Aufgebot und Koordination der Dienste für den Katastrophenschutz
 Die Einsatzzentrale bietet die Dienste gemäss den Alarmplänen auf, die Einsatzleitzentrale ergreift die nötigen Sofortmassnahmen und koordiniert den Einsatz.
 1
+
+Nr. 701
+
+13
 
 § 41
 
@@ -702,7 +695,7 @@ Gefahrengutbeauftragtenverordnung
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht im Bereich der
 Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher
 Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom
-15. Juni 200118.
+15. Juni 200117.
 1
 
 8.2 ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr) *
@@ -722,7 +715,7 @@ Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 
 Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
-Das Justiz- und Sicherheitsdepartement 19 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
+Das Justiz- und Sicherheitsdepartement 18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
 4
 
 § 43
@@ -737,10 +730,12 @@ unterstellt. *
 
 Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss. *
 3
+
+17
 18
-19
 
 Der Regierungsrat legt die Entschädigung im Einzelfall fest.
+
 SR 741.622
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
@@ -830,7 +825,7 @@ Regel innert einem Monat. *
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10
 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30
 Arbeitstagen mit Entscheid zu erledigen.
-Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 20
+Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 19
 genannten Fristen.
 2
 
@@ -847,7 +842,7 @@ Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organi
 
 Übergangsbestimmung
 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September
-198921 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
+198920 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
 von Ausrüstungen für die Ölwehr weiterverwendet.
 1
 
@@ -858,13 +853,13 @@ Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbl
 § 51
 1
 
+19
 20
 21
-22
 
 Aufhebung eines Erlasses
 
-Die Umweltschutzverordnung vom 29. September 198922 wird aufgehoben.
+Die Umweltschutzverordnung vom 29. September 198921 wird aufgehoben.
 SRL Nr. 736
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
@@ -876,11 +871,11 @@ Nr. 701
 § 52
 1
 
-23
+22
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft 23. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1999 in Kraft 22. Sie ist zu veröffentlichen.
 
 Vom Bund genehmigt am 24. Februar 1999.
 
@@ -918,6 +913,7 @@ Erlass
 § 35 Abs. 2
 § 36 Abs. 3
 § 37 Abs. 2
+§ 38 Abs. 2
 § 41a
 Titel 8.2
 § 42 Abs. 1
@@ -965,6 +961,7 @@ Beschlussdatum
 29.01.2016
 29.01.2016
 09.01.2018
+20.11.2018
 28.01.2003
 09.01.2018
 09.01.2018
@@ -1012,6 +1009,7 @@ Inkrafttreten
 01.03.2016
 01.03.2016
 01.02.2018
+01.01.2019
 01.02.2003
 01.02.2018
 01.02.2018
@@ -1068,6 +1066,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1106,6 +1105,7 @@ G 2016 3
 G 2016 3
 G 2016 3
 G 2018-006
+G 2018-077
 G 2003 8
 G 2018-006
 G 2018-006
@@ -1175,6 +1175,7 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 09.01.2018
+20.11.2018
 
 Inkrafttreten
 01.01.1999
@@ -1222,6 +1223,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.01.2019
 
 Element
 Erlass
@@ -1269,6 +1271,7 @@ Titel 8.2
 § 44 Abs. 1
 § 46 Abs. 1
 § 46 Abs. 4
+§ 38 Abs. 2
 
 Änderung
 Erstfassung
@@ -1316,6 +1319,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 1998 553
@@ -1363,6 +1367,7 @@ G 2018-006
 G 2018-006
 G 2018-006
 G 2018-006
+G 2018-077
 
 Nr. 701-A1
 
