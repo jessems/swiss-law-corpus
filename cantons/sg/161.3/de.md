@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.3"
 title: "Gesetz über die disziplinarische Verantwortlichkeit der Behördemitglieder, Beamten und öffentlichen Angestellten"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.3/versions/2220/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.3/versions/2466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14459"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die disziplinarische Verantwortlichkeit der Behördemitglieder, 
 
 (DG)
 
-vom 28.03.1974 (Stand 01.06.2017)
+vom 28.03.1974 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -46,9 +46,9 @@ erlässt als Gesetz:[^2]
 
 <sup>2</sup> Abweichende Vorschriften kantonaler Verordnungen sind zulässig, soweit ein eidgenössischer Erlass oder ein kantonales Gesetz die Regelung der disziplinarischen Verantwortlichkeit auf den Verordnungsweg verweist.
 
-<sup>3</sup> Den kantonalen Gesetzen sind die allgemeinverbindlichen Grossratsbeschlüsse und die vom Kantonsrat abgeschlossenen rechtsetzenden Staatsverträge gleichgestellt.[^5]
+<sup>3</sup> Den kantonalen Gesetzen gleichgestellt sind zwischenstaatliche Vereinbarungen mit Gesetzesrang.\*
 
-<sup>4</sup> Der katholische und der evangelische Konfessionsteil können im Rahmen ihrer Autonomie[^6] abweichende Vorschriften[^7] erlassen.
+<sup>4</sup> Die als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften können im Rahmen ihrer Autonomie[^5] abweichende Vorschriften erlassen.\*
 
 # (2.) II. Disziplinarfehler und Disziplinarmassnahmen
 
@@ -97,7 +97,7 @@ erlässt als Gesetz:[^2]
 
 <sup>2</sup> Die Verfolgung des Disziplinarverfahrens verjährt trotz der Unterbrechung vier Jahre nach der Begehung.
 
-<sup>3</sup> Wird ein Strafverfahren eingeleitet, so gelten die strafrechtlichen Verjährungsfristen[^8], wenn sie länger sind.
+<sup>3</sup> Wird ein Strafverfahren eingeleitet, so gelten die strafrechtlichen Verjährungsfristen[^6], wenn sie länger sind.
 
 ###### Art. 10 b) der Vollstreckung
 
@@ -124,7 +124,7 @@ erlässt als Gesetz:[^2]
 - c) das Kantonsgericht für die vom Volk, Kantonsrat, Kantonsgericht oder von einem Kreisgericht gewählten Mitglieder der Gerichte und anderer Justizbehörden. Es entscheidet eine Disziplinarkammer von fünf Mitgliedern;
 - d)\* das Verwaltungsgericht für die Mitglieder der Verwaltungsrekurskommission;
 - e) die Anklagekammer für die Erste Staatsanwältin oder den Ersten Staatsanwalt, die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte sowie die Leitende Jugendanwältin oder den Leitenden Jugendanwalt;
-- f) die Arbeitgeberin oder der Arbeitgeber nach Art. 9 des Personalgesetzes vom 25. Januar 2011[^9] in den übrigen Fällen.
+- f) die Arbeitgeberin oder der Arbeitgeber nach Art. 9 des Personalgesetzes vom 25. Januar 2011[^7] in den übrigen Fällen.
 
 ###### Art. 13\* Disziplinarkommission a) des Kantonsrates
 
@@ -170,7 +170,7 @@ erlässt als Gesetz:[^2]
 
 ###### Art. 20 Aussetzung der Disziplinarmassnahmen
 
-<sup>1</sup> Wird im Lauf eines Disziplinarverfahrens wegen des gleichen Tatbestandes gegen den Betroffenen ein Strafverfahren eröffnet,[^10] so können die Disziplinaruntersuchung und die Verfügung einer Disziplinarmassnahme ausgesetzt werden.
+<sup>1</sup> Wird im Lauf eines Disziplinarverfahrens wegen des gleichen Tatbestandes gegen den Betroffenen ein Strafverfahren eröffnet,[^8] so können die Disziplinaruntersuchung und die Verfügung einer Disziplinarmassnahme ausgesetzt werden.
 
 ###### Art. 21 Vorsorgliche Disziplinarmassnahme
 
@@ -186,27 +186,27 @@ erlässt als Gesetz:[^2]
 
 ###### Art. 24 Ergänzendes Recht
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, wird das Gesetz über die Verwaltungsrechtspflege[^11] sachgemäss angewendet.
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, wird das Gesetz über die Verwaltungsrechtspflege[^9] sachgemäss angewendet.
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 25 [^12]
+###### Art. 25 [^10]
 
-###### Art. 26 [^13]
+###### Art. 26 [^11]
 
-###### Art. 27 [^14]
+###### Art. 27 [^12]
 
-###### Art. 28 [^15]
+###### Art. 28 [^13]
 
-###### Art. 29 [^16]
+###### Art. 29 [^14]
 
-###### Art. 30 [^17]
+###### Art. 30 [^15]
 
-###### Art. 31 Aufhebung bisherigen Rechts[^18]
+###### Art. 31 Aufhebung bisherigen Rechts[^16]
 
 ###### Art. 32 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^19]
+<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^17]
 
 nGS 16–53
 
@@ -219,6 +219,8 @@ nGS 16–53
 | Art. 1 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 2 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 3 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 3, Abs. 3 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 3, Abs. 4 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 12 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 12, Abs. 2, a) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 12, Abs. 2, d) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -241,23 +243,23 @@ nGS 16–53
 | 24.04.2012 | 01.01.2013 | Art. 1 | geändert | 47–149 |
 | 31.01.2017 | 01.06.2017 | Art. 12, Abs. 2, a) | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 12, Abs. 2, d) | geändert | 2017-032 |
+| 14.08.2018 | 01.01.2019 | Art. 3, Abs. 3 | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 3, Abs. 4 | geändert | 2018-062 |
 
 [^1]: ABl 1972, 1396.
 [^2]: nGS 9, 569; nGS 16–53. Vom Grossen Rat erlassen am 13. Februar 1974; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. März 1974; in Vollzug ab 1. Mai 1974.
 [^3]: sGS 143.1.
 [^4]: Art. 51 bis 53 des Erziehungsgesetzes, sGS 211.1 (in Revision); Art. 17 Abs. 2 PG, sGS 451.1; Art. 53FSG, sGS 871.1.
-[^5]: Abs. 3 ist insofern überholt, als die Erlassform des allgemein verbindlichen Grossratsbeschlusses seit Vollzugsbeginn der Kantonsverfassung vom 10. Juni 2001 (sGS 111.1) seit 1. Januar 2003 nicht mehr besteht. Rechtsetzende Staatsverträge werden heute als zwischenstaatliche Vereinbarungen mit Verfassungs- oder Gesetzesrang bezeichnet. Die Zuständigkeit zum Abschluss liegt bei der Regierung; dem Kantonsrat obliegt die Genehmigung.
-[^6]: Art. 110KV, sGS 111.1.
-[^7]: Art. 146 ff. der Kirchenordnung der evangelisch-reformierten Kirche des Kantons St.Gallen, sGS 175.11.
-[^8]: Art. 97 ff. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^9]: sGS 143.1.
-[^10]: Art. 10 Abs. 2, Art. 19 Abs. 2 und Art. 53 StP, sGS 962.1.
-[^11]: sGS 951.1.
+[^5]: Art. 110 KV, sGS 111.1.
+[^6]: Art. 97 ff. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+[^7]: sGS 143.1.
+[^8]: Art. 10 Abs. 2, Art. 19 Abs. 2 und Art. 53 StP, sGS 962.1.
+[^9]: sGS 951.1.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^18]: Überholt durch Übertretungsstrafgesetz vom 13. Dezember 1984, sGS 921.1.
-[^19]: In Vollzug ab 1. Mai 1974, ABl 1974, 432.
+[^16]: Überholt durch Übertretungsstrafgesetz vom 13. Dezember 1984, sGS 921.1.
+[^17]: In Vollzug ab 1. Mai 1974, ABl 1974, 432.
