@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20180701-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 2006 (Stato 1° luglio 2018)
+del 6 ottobre 2006 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale1;
@@ -266,33 +266,26 @@ Spese riconosciute
 1 Per le persone che non vivono durevolmente o per un lungo periodo in un istituto o
 
 in un ospedale (persone che vivono a casa), le spese riconosciute sono le seguenti:
-a.17 importo destinato alla copertura del fabbisogno generale vitale, per anno:
+
 16
-17
 
 4
 
 RS 832.10
-Nuovi importi giusta l’art. 1 dell’O 15 del 15 ott. 2014, sull’adeguamento delle
-prestazioni complementari all’AVS/AI, in vigore dal 1° gen. 2015 (RU 2014 3341).
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
-1.
-2.
-3.
-
-b.
-
 831.30
 
-19 290 franchi per le persone sole,
-28 935 franchi per i coniugi,
-10 080 franchi per gli orfani che hanno diritto a una rendita e per i figli
+a.17 importo destinato alla copertura del fabbisogno generale vitale, per anno:
+1. 19 450 franchi per le persone sole,
+2. 29 175 franchi per i coniugi,
+3. 10 170 franchi per gli orfani che hanno diritto a una rendita e per i figli
 che danno diritto a una rendita per figli dell’AVS o dell’AI; per i due
 primi figli si prende in considerazione la totalità dell’importo determinante, per altri due figli due terzi ciascuno e per ogni altro figlio un
 terzo;
+b.
 
 la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di
 quello passivo; l’importo massimo annuo riconosciuto è il seguente:
@@ -314,6 +307,7 @@ un importo per le spese personali, stabilito dal Cantone.
 
 3 Per tutte le persone sono inoltre riconosciute le spese seguenti:
 
+17
 18
 
 a.
@@ -337,10 +331,8 @@ importo forfettario annuo per l’assicurazione obbligatoria delle cure medicosa
 o regionale per l’assicurazione obbligatoria delle cure medico-sanitarie
 (compresa la copertura infortuni);
 
-e.
-
-pensioni alimentari versate in virtù del diritto di famiglia.
-
+Nuovi importi giusta l’art. 1 dell’O 19 del 21 set. 2018 sull’adeguamento delle prestazioni
+complementari all’AVS/AI, in vigore dal 1° gen. 2019 (RU 2018 3535).
 Nuovo testo giusta il n. I 2 della LF del 13 giu. 2008 concernente il nuovo ordinamento
 del finanziamento delle cure, in vigore dal 1° gen. 2011 (RU 2009 3517 6847 n. I;
 FF 2005 1839).
@@ -348,9 +340,13 @@ FF 2005 1839).
 5
 
 831.30
-Art. 11
+e.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+pensioni alimentari versate in virtù del diritto di famiglia.
+
+Art. 11
 
 Redditi computabili
 
@@ -397,6 +393,13 @@ le pensioni alimentari previste dal diritto di famiglia.
 1bis In deroga al capoverso 1 lettera c va preso in considerazione solo il valore
 
 dell’immobile eccedente 300 000 franchi se:
+
+19
+
+20
+
+6
+
 a.
 
 una coppia possiede un immobile che serve quale abitazione ad almeno un
@@ -406,16 +409,6 @@ b.
 
 un persona è beneficiaria di un assegno per grandi invalidi dell’AVS/AI,
 dell’assicurazione infortuni o dell’assicurazione militare e abita in un immobile di sua proprietà o del suo coniuge.20
-
-2 Per le persone che vivono in un istituto o in un ospedale, i Cantoni possono fissare
-
-l’importo della sostanza derogando al capoverso 1 lettera c. Possono tuttavia aumentarlo di un quinto al massimo.
-
-19
-
-20
-
-6
 
 Nuovo testo giusta il n. I 2 della LF del 13 giu. 2008 concernente il nuovo ordinamento
 del finanziamento delle cure, in vigore dal 1° gen. 2011 (RU 2009 3517 6847 n. I;
@@ -429,6 +422,9 @@ vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
+2 Per le persone che vivono in un istituto o in un ospedale, i Cantoni possono fissare
+
+l’importo della sostanza derogando al capoverso 1 lettera c. Possono tuttavia aumentarlo di un quinto al massimo.
 3 Non sono computati:
 
 a.
@@ -451,10 +447,7 @@ e.
 
 le borse di studio e altri aiuti all’istruzione;
 
-f.22
-
-i contributi per l’assistenza versati dall’AVS o dall’AI.
-
+f.22 i contributi per l’assistenza versati dall’AVS o dall’AI.
 4 Il Consiglio federale determina i casi in cui gli assegni per grandi invalidi delle
 
 assicurazioni sociali sono computati come redditi.
@@ -487,19 +480,15 @@ lettera b numero 1 e alle spese riconosciute secondo l’articolo 10 capoverso 3
 siano coperti dai redditi computabili; non sono considerati i redditi che non sono
 direttamente legati al soggiorno nell’istituto o nell’ospedale. Il resto è assunto dai
 Cantoni.
-3 I sussidi della Confederazione sono finanziati mediante le risorse generali, per
-quanto non possano essere prelevati dalla riserva prevista dall’articolo 111 LAVS24.
 
 21
 22
 23
-24
 
 RS 210
 Introdotta dal n. 5 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 RS 830.1
-RS 831.10
 
 7
 
@@ -507,6 +496,8 @@ RS 831.10
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+3 I sussidi della Confederazione sono finanziati mediante le risorse generali, per
+quanto non possano essere prelevati dalla riserva prevista dall’articolo 111 LAVS24.
 4 Il Consiglio federale può emanare disposizioni per semplificare la determinazione
 
 della quota federale; ne disciplina la procedura di versamento.
@@ -556,46 +547,37 @@ prestazioni economica e appropriata.
 
 plementare annua, i Cantoni possono fissare importi massimi. Questi ultimi non
 possono tuttavia essere inferiori ai seguenti importi annui:
-a.
-
-b.
-
-per le persone che vivono a casa
+a. per le persone che vivono a casa
 1. persone sole, persone vedove, coniugi di persone
 che vivono in un istituto o in un ospedale
-2. coppie sposate
-3. orfani di padre e di madre
-
 25 000 franchi
+2. coppie sposate
 50 000 franchi
+3. orfani di padre e di madre
 10 000 franchi
-
-per le persone che vivono in un istituto o in un ospedale
-
+b. per le persone che vivono in un istituto o in un ospedale
 6 000 franchi
-
 4 Per le persone che vivono a casa e hanno diritto a un assegno per grandi invalidi
 
 dell’AI o dell’assicurazione contro gli infortuni, l’importo minimo secondo il capoverso 3 lettera a numero 1 è aumentato a 90 000 franchi in caso di grande invalidità
 di grado elevato, per quanto le spese per le cure e l’assistenza non siano coperte
 dall’assegno per grandi invalidi e dal contributo per l’assistenza dell’AVS o
-dell’AI.26 Il Consiglio federale disciplina l’aumento corrispondente per le persone
-con una grande invalidità di grado medio e quello dell’importo per coniugi.
 
+24
 25
-26
 
 8
 
+RS 831.10
 RS 832.10
-Nuovo testo giusta il n. 5 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo
-pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
+dell’AI.26 Il Consiglio federale disciplina l’aumento corrispondente per le persone
+con una grande invalidità di grado medio e quello dell’importo per coniugi.
 5 L’importo è aumentato secondo il capoverso 4 anche in caso di riscossione di un
 
 assegno per grandi invalidi dell’AVS se l’assicurato percepiva in precedenza un
@@ -654,12 +636,11 @@ federale aumenta gli importi massimi dei sussidi di cui al capoverso 1.
 
 sulla ripartizione dei sussidi fra gli organi centrali e quelli cantonali o regionali delle
 istituzioni di utilità pubblica.
-4 I sussidi alle Fondazioni svizzere Pro Senectute e Pro Juventute sono prelevati
-
-dalle risorse finanziarie dell’AVS; il sussidio all’Associazione Pro Infirmis è prelevato dalle risorse finanziarie dell’AI.
-
+26
 27
 
+Nuovo testo giusta il n. 5 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo
+pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 RS 831.10
 
 9
@@ -668,6 +649,9 @@ RS 831.10
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+4 I sussidi alle Fondazioni svizzere Pro Senectute e Pro Juventute sono prelevati
+
+dalle risorse finanziarie dell’AVS; il sussidio all’Associazione Pro Infirmis è prelevato dalle risorse finanziarie dell’AI.
 Art. 18
 
 Utilizzazione
@@ -723,16 +707,6 @@ Art. 20
 Sicurezza delle prestazioni
 
 Le prestazioni secondo la presente legge non sono soggette a esecuzione forzata.
-Art. 21
-
-Organizzazione e procedura
-
-1 La determinazione e il versamento della prestazione complementare competono al
-
-Cantone di domicilio del beneficiario. Il soggiorno in un istituto, in un ospedale o in
-un altro stabilimento e il collocamento in una famiglia, a fini assistenziali, di una
-persona maggiorenne o interdetta disposto dall’autorità o deciso in ambito tutorio,
-non fondano una nuova competenza.
 
 28
 
@@ -743,8 +717,18 @@ RS 831.10
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
+Art. 21
+
 831.30
 
+Organizzazione e procedura
+
+1 La determinazione e il versamento della prestazione complementare competono al
+
+Cantone di domicilio del beneficiario. Il soggiorno in un istituto, in un ospedale o in
+un altro stabilimento e il collocamento in una famiglia, a fini assistenziali, di una
+persona maggiorenne o interdetta disposto dall’autorità o deciso in ambito tutorio,
+non fondano una nuova competenza.
 2 I Cantoni designano gli organi incaricati di ricevere le domande e di determinare e
 
 versare le prestazioni complementari. Essi possono affidare questi compiti alle casse
@@ -785,16 +769,6 @@ cantonale idoneo.
 4 L’Ufficio federale delle assicurazioni sociali è autorizzato a eseguire se necessario
 revisioni complementari o a farle eseguire da altri uffici.
 
-Art. 24
-
-Ripartizione delle spese amministrative
-
-1 Le spese amministrative per la determinazione e il versamento delle prestazioni
-
-complementari annue sono ripartite tra la Confederazione e i Cantoni in proporzione
-alle loro quote di partecipazione alle spese per le prestazioni complementari secondo
-l’articolo 13 capoversi 1 e 2.
-
 29
 30
 31
@@ -807,9 +781,17 @@ RS 831.10
 11
 
 831.30
+Art. 24
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+Ripartizione delle spese amministrative
+
+1 Le spese amministrative per la determinazione e il versamento delle prestazioni
+
+complementari annue sono ripartite tra la Confederazione e i Cantoni in proporzione
+alle loro quote di partecipazione alle spese per le prestazioni complementari secondo
+l’articolo 13 capoversi 1 e 2.
 2 Il Consiglio federale disciplina i dettagli della determinazione e la procedura. Può
 
 fissare importi forfettari.
@@ -828,20 +810,12 @@ Art. 26a36
 
 Comunicazione di dati alle autorità di migrazione
 
-Ai fini dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 della legge federale del 16 dicembre 200537 sugli stranieri
-e in deroga all’articolo 33 LPGA38, il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1
-lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
-Art. 26b39
-
-Registro delle prestazioni complementari
-
-L’Ufficio centrale di compensazione tiene un registro dei beneficiari di prestazioni
-complementari.
-Art. 27
-
-Effetto sospensivo
-
-L’articolo 97 LAVS40 sulla revoca dell’effetto sospensivo si applica per analogia.
+Ai fini della verifica delle condizioni per il ricongiungimento familiare e dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il
+versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3
+lettera dter della legge federale del 16 dicembre 200537 sugli stranieri e la loro integrazione e in deroga all’articolo 33 LPGA38, il versamento a cittadini stranieri di una
+prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono
+rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1 lettera b, comunicano alle autorità competenti in materia di migrazione i casi
+di rimborsi di una certa entità.
 
 32
 33
@@ -852,8 +826,6 @@ L’articolo 97 LAVS40 sulla revoca dell’effetto sospensivo si applica per ana
 
 37
 38
-39
-40
 
 12
 
@@ -864,20 +836,29 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 831.10
 RS 830.1
 Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2016 (Regolazione dell’immigrazione e
-miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1°
-lug. 2018 (RU 2018 733; FF 2016 2621).
+miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733;
+FF 2016 2621). Nuovo testo giusta il n. III 2 della LF del 16 dic. 2016 (Integrazione), in
+vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045 2016 2471).
 RS 142.20
 RS 830.1
-Originario art. 26a. Introdotto dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
-dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-RS 831.10
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
-Art. 28
+Art. 26b39
 
 831.30
+
+Registro delle prestazioni complementari
+
+L’Ufficio centrale di compensazione tiene un registro dei beneficiari di prestazioni
+complementari.
+Art. 27
+
+Effetto sospensivo
+
+L’articolo 97 LAVS40 sulla revoca dell’effetto sospensivo si applica per analogia.
+Art. 28
 
 Vigilanza della Confederazione
 
@@ -912,6 +893,12 @@ Disposizioni penali
 
 sia dato un crimine o un delitto per cui il Codice penale42 commina una pena più
 grave, chiunque:
+
+39
+40
+41
+42
+
 a.
 
 mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene
@@ -923,7 +910,18 @@ b.
 mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene
 illecitamente un sussidio in virtù della presente legge;
 
+Originario art. 26a. Introdotto dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
+dell’esecuzione) (RU 2011 4745; FF 2011 497).
+RS 831.10
+RS 830.1
+RS 311.0
+
+13
+
+831.30
 c.
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 viola l’obbligo del segreto oppure, nell’applicazione della presente legge,
 abusa della sua posizione ufficiale o professionale, a danno di terzi o a suo
@@ -933,23 +931,6 @@ d.43 non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 
 LPGA44).
 2 È punito con la multa fino a 5000 franchi, sempre che non sia data una fattispecie
 descritta nel capoverso 1, chiunque:
-
-41
-42
-43
-44
-
-RS 830.1
-RS 311.0
-Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129;
-FF 2005 3989).
-RS 830.1
-
-13
-
-831.30
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 a.
 
@@ -972,6 +953,18 @@ di queste persone, in merito alle prestazioni che rientrano nel campo d’applic
 della presente legge, si applicano i seguenti atti normativi nella versione vincolante
 per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 199947 tra la
 Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+
+43
+44
+45
+46
+
+47
+48
+49
+
+14
+
 a.
 
 regolamento (CE) n. 883/200448;
@@ -980,30 +973,9 @@ b.
 
 regolamento (CE) n. 987/200949;
 
-c.
-
-regolamento (CEE) n. 1408/7150;
-
-d.
-
-regolamento (CEE) n. 574/7251.
-
-2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
-
-sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
-45
-46
-
-47
-48
-49
-
-50
-
-51
-
-14
-
+Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129;
+FF 2005 3989).
+RS 830.1
 RS 831.10
 Nuovo testo giusta il n. 3 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia
 dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017
@@ -1014,20 +986,23 @@ Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 apri
 Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004
 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
-familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
-sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
-Convenzione AELS riveduta.
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
-di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
-si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
+c.
+
+regolamento (CEE) n. 1408/7150;
+
+d.
+
+regolamento (CEE) n. 574/7251.
+
 831.30
 
+2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
+
+sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
 Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
 o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
 Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
@@ -1058,6 +1033,28 @@ Convenzione AELS.
 membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
 delle persone.
 
+50
+
+51
+
+52
+
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
+Convenzione AELS riveduta.
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
+di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
+si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+RS 0.632.31
+
+15
+
+831.30
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 Capitolo 6: Disposizioni finali
 Art. 33
 
@@ -1074,21 +1071,7 @@ prestazioni complementarinella versione in vigore il 31 dicembre dell’anno pre
 ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
 per una durata massima di tre anni a contare dall’entrata in vigore della presente
 legge.
-
-52
-53
-54
-
-RS 0.632.31
-[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
-RU 2007 5779
-
-15
-
-831.30
 Art. 35
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Diritto previgente: abrogazione
 
@@ -1099,6 +1082,8 @@ Disposizione transitoria della modifica del 19 marzo 201057
 I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
 vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal58.
 
+53
+54
 55
 
 56
@@ -1107,6 +1092,8 @@ vigore della modifica del sistema di riduzione dei premi di cui all’articolo 6
 
 16
 
+[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
+RU 2007 5779
 [RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
