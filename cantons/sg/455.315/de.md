@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83167/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/83169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Sport-Toto-Fonds
-vom 8. April 2008 (Stand 1. Januar 2014)
+vom 8. April 2008 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,22 +33,17 @@ Zweck
 
 Der Kanton St.Gallen führt einen Sport-Toto-Fonds:
 a) zur Förderung des Sports im Kanton St.Gallen;
-b) zur Unterstützung des Breiten- und Leistungssports in den Verbänden und
+b)* zur Unterstützung des Breiten- und Leistungssports in den Verbänden und
 deren Vereinen sowie der in diesen geleisteten ehrenamtlichen Tätigkeit.
+Sportvereinigungen, für die der entsprechende nationale Sportverband eine
+Aktiengesellschaft als Rechtsform vorschreibt, werden wie Vereine behandelt,
+soweit die Unterstützung den Nachwuchs betrifft.
 1
 
 Der Fonds dient der Förderung des Sports als einem gemeinnützigen Zweck nach
 dem Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom
-8. Juni 19233 und nach der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944.4
+8. Juni 19233 und nach der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944. 4
 2
-
-Art. 2
-
-Äufnung
-
-Dem Fonds werden 20 Prozent der Erträge aus den Lotterien und Wetten nach
-der Vereinbarung gutgeschrieben.
-1
 
 1
 2
@@ -65,6 +60,14 @@ gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944, sGS 455
 nGS 43–152
 
 455.315
+Art. 2
+
+Äufnung
+
+Dem Fonds werden 20 Prozent der Erträge aus den Lotterien und Wetten nach
+der Vereinbarung gutgeschrieben.
+1
+
 2
 
 Der Fondsbestand wird vom Kanton St.Gallen verzinst.
@@ -111,6 +114,13 @@ e) vorwiegend gesellschaftliche Anlässe;
 f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
 1
 
+5
+
+2
+
+Art. 26 der Vereinbarung.
+
+455.315
 Art. 5
 
 Eigenleistung
@@ -119,26 +129,19 @@ Beiträge werden geleistet, wenn der Verband oder der Verein eine angemessene
 Eigenleistung erbringt.
 1
 
-5
-
-2
-
-Art. 26 der Vereinbarung.
-
-455.315
 Art. 6
 
 Aussetzung und Rückforderung
 
 Beitragsleistungen werden ausgesetzt, wenn:
-a) die Voraussetzungen nach Art. 3 bis 5 dieses Erlasses, insbesondere die direkte
-Verwendung für den Sport, nicht mehr erfüllt sind;
+a) die Voraussetzungen nach Art. 3 bis 5 dieses Erlasses, insbesondere die direkte Verwendung für den Sport, nicht mehr erfüllt sind;
 b) Bedingungen oder Auflagen nicht erfüllt werden;
 c) unwahre oder irreführende Angaben zur Leistung führten;
 d) ein Missbrauch vorliegt.
 1
 
-Beiträge, die unter einer der Voraussetzungen nach Abs. 1 dieser Bestimmung geleistet wurden, werden zurückgefordert.
+Beiträge, die unter einer der Voraussetzungen nach Abs. 1 dieser Bestimmung
+geleistet wurden, werden zurückgefordert.
 2
 
 III. Organisation und Verfahren
@@ -171,19 +174,15 @@ schliessen für die Erfüllung der Aufgabe der Sport-Toto-Kommission eine Leistu
 a) das Verfahren zur Prüfung der Gesuche, zur Antragstellung an das Bildungsdepartement und zum Vollzug der Beitragsleistungen;
 b) eine Ermächtigung, Beiträge zu leisten;
 c) das Verfahren zur Ablehnung eines Gesuches sowie zur Aussetzung von Beitragsleistungen und zur Rückforderung von geleisteten Beiträgen;
-d) Kontrolle und Berichterstattung6 über die Verwendung der Beiträge und die
-Veröffentlichung der Berichterstattung;
-e) Bekanntgabe und Darstellung der Beiträge als Mittel des Kantons St.Gallen;
-f) die Verwendung von Fonds-Mitteln als Entschädigung für den Verwaltungsaufwand.
 2
-
-6
-
-Vgl. Art. 28 der Vereinbarung.
 
 3
 
 455.315
+d) Kontrolle und Berichterstattung6 über die Verwendung der Beiträge und die
+Veröffentlichung der Berichterstattung;
+e) Bekanntgabe und Darstellung der Beiträge als Mittel des Kantons St.Gallen;
+f) die Verwendung von Fonds-Mitteln als Entschädigung für den Verwaltungsaufwand.
 Die Statuten der Interessengemeinschaft St.Galler Sportverbände bedürfen der
 Genehmigung des Bildungsdepartements.
 3
@@ -225,23 +224,24 @@ b) das Bildungsdepartement direkt einen Beitrag von höchstens Fr. 10 000.– zu
 
 2
 
-Art. 3 bis 6 und Art. 10 dieses Erlasses werden sachgemäss angewendet.
-
-Regierung oder Bildungsdepartement können die Sport-Toto-Kommission zur
-Stellungnahme einladen oder die Gesuchstellerin oder den Gesuchsteller auf das
-Verfahren nach Art. 9 und 10 dieses Erlasses verweisen.
-3
-
+6
 7
 8
 
 4
 
+Art. 3 bis 6 und Art. 10 dieses Erlasses werden sachgemäss angewendet.
+
+Vgl. Art. 28 der Vereinbarung.
 Art. 25 der Vereinbarung.
 sGS 951.1, abgekürzt VRP. Gegen Verfügungen des Bildungsdepartementes kann nach Art.
 59bis VRP Beschwerde beim Verwaltungsgericht erhoben werden.
 
 455.315
+Regierung oder Bildungsdepartement können die Sport-Toto-Kommission zur
+Stellungnahme einladen oder die Gesuchstellerin oder den Gesuchsteller auf das
+Verfahren nach Art. 9 und 10 dieses Erlasses verweisen.
+3
 
 IV. Schlussbestimmung
 Art. 12
@@ -260,6 +260,7 @@ Dieser Erlass wird ab 1. Januar 2009 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1, b)
 Art. 3, Abs. 2, cbis)
 Art. 3, Abs. 2, cter)
 Art. 4, Abs. 1, d)
@@ -267,6 +268,7 @@ Art. 4, Abs. 1, dbis)
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 eingefügt
 geändert
@@ -274,6 +276,7 @@ eingefügt
 
 nGS-Fundstelle
 43–152
+2019-012
 2014-018
 2014-018
 2014-018
@@ -281,6 +284,7 @@ nGS-Fundstelle
 
 Erlassdatum
 08.04.2008
+16.10.2018
 05.11.2013
 05.11.2013
 05.11.2013
@@ -288,6 +292,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2009
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -299,6 +304,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 43–152
@@ -306,6 +312,7 @@ nGS-Fundstelle
 2014-018
 2014-018
 2014-018
+2019-012
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -314,6 +321,7 @@ Erlassdatum
 05.11.2013
 05.11.2013
 05.11.2013
+16.10.2018
 
 6
 
@@ -323,6 +331,7 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2019
 
 Bestimmung
 Erlass
@@ -330,3 +339,4 @@ Art. 3, Abs. 2, cbis)
 Art. 3, Abs. 2, cter)
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, dbis)
+Art. 1, Abs. 1, b)
