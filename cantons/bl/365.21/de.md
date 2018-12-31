@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "365.21"
 title: "Verordnung über die Handschin-Stiftung"
 lang: "de"
-version: "1999-09-07"
-source: "https://www.lexfind.ch/tolv/9470/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/248530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2644"
 format: "pdf"
 ---
@@ -15,16 +15,14 @@ format: "pdf"
 
 Verordnung
 über die Handschin-Stiftung
-Vom 9. März 1993 (Stand 7. September 1999)
-
+Vom 9. März 1993 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft erlässt für das von Heinrich
 Handschin durch Testament vom 20. Oktober 1892 dem Kanton vermachte
 Stiftungsvermögen folgende Verordnung:
 § 1
 Zweck
 1
-Die Handschin-Stiftung soll jungen Kantonsangehörigen in bescheidenen finanziellen Verhältnissen mit überdurchschnittlicher Begabung und besonderem
-Einsatz ermöglichen:
+Die Handschin-Stiftung soll jungen Kantonsangehörigen in bescheidenen finanziellen Verhältnissen mit überdurchschnittlicher Begabung und besonderem Einsatz ermöglichen:
 a.
 einen ihren Fähigkeiten entsprechenden Bildungsgang zu verfolgen oder
 b.
@@ -49,9 +47,8 @@ Die Kommission entscheidet endgültig über die Bewilligungen von Stipendien
 und Beiträgen. Sie kann zur Behandlung von Gesuchen Expertinnen und Experten beiziehen.
 4
 Bei der Festsetzung von Stipendien oder Förderungsbeiträgen berücksichtigt
-die Kommission neben Begabung und Einsatz der Bewerberinnen und Bewerber auch die finanzielle Gesamtsituation, insbesondere Einkommen und Vermögen der Bewerberin oder des Bewerbers oder der Eltern, Alter, Wohnort und
-Ausbildungsort, Schulkosten und bisherige Tätigkeit.
-
+die Kommission neben Begabung und Einsatz der Bewerberinnen und Bewerber auch die finanzielle Gesamtsituation, insbesondere Einkommen und Vermögen der Bewerberin oder des Bewerbers oder der Eltern, Alter, Wohnort
+und Ausbildungsort, Schulkosten und bisherige Tätigkeit.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.190
@@ -61,9 +58,11 @@ GS 31.190
 365.21
 
 § 4*
-Vermögensanlage
+Vermögensanlage und Rechnungslegung *
 1
 Über die Anlage des Stiftungsvermögens entscheidet die Verwaltungskommission.
+2
+Die Jahresrechnung besteht aus Bilanz und Erfolgsrechnung. Es gelten sinngemäss die Rechnungslegungsgrundsätze nach kantonalem Finanzhaushaltsrecht. *
 § 5
 Kontrollstelle
 1
@@ -73,7 +72,7 @@ zu Handen des Regierungsrates Bericht.
 § 6
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 24. November 18941) für die Verwaltung der HandschinStiftung und das Reglement vom 5. Juli 1942 2) über die Bewilligung von Stipendien und Beiträgen aus der Handschin-Stiftung werden aufgehoben.
+Das Reglement vom 24. November 1894 1) für die Verwaltung der HandschinStiftung und das Reglement vom 5. Juli 1942 2) über die Bewilligung von Stipendien und Beiträgen aus der Handschin-Stiftung werden aufgehoben.
 § 7
 Inkrafttreten
 1
@@ -121,6 +120,26 @@ totalrevidiert
 
 GS 33.772
 
+22.01.2019
+
+01.01.2019
+
+§4
+
+Titel geändert
+
+GS 2019.003
+
+22.01.2019
+
+01.01.2019
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2019.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.190
@@ -159,6 +178,26 @@ GS 31.190
 totalrevidiert
 
 GS 33.772
+
+§4
+
+22.01.2019
+
+01.01.2019
+
+Titel geändert
+
+GS 2019.003
+
+§ 4 Abs. 2
+
+22.01.2019
+
+01.01.2019
+
+eingefügt
+
+GS 2019.003
 
 * Änderungstabellen am Schluss des Erlasses
 
