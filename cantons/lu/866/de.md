@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58308/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/58310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsgesetz)
-vom 24. Januar 1995 (Stand 1. Januar 2016)
+vom 24. Januar 1995 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994 1,
@@ -68,20 +68,21 @@ e.
 
 § 3
 
-Aufgaben der Ausgleichskasse
-Die Ausgleichskasse Luzern führt das Gesetz als übertragene Aufgabe nach Artikel 63
-Absatz 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 2 durch.
-Der Kanton vergütet ihr die daraus entstehenden Verwaltungskosten. Die Gemeinden
-tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 10 Absatz 3 sinngemäss. *
+Aufgaben des Sozialversicherungszentrums *
+Das Sozialversicherungszentrum des Kantons Luzern führt das Gesetz als übertragene
+Aufgabe nach § 2 Absatz 3 des Gesetzes über das Sozialversicherungszentrum vom
+10. September 20182 durch. Der Kanton vergütet ihm die daraus entstehenden Verwaltungskosten. Die Gemeinden tragen 50 Prozent dieser Kosten. Für die Ermittlung des
+Anteils der einzelnen Gemeinden gilt § 10 Absatz 3 sinngemäss. *
 1
 
 2
 
-Die Ausgleichskasse nimmt alle Aufgaben wahr, die der Bund dem Kanton im Zusammenhang mit der Durchführung der individuellen Prämienverbilligung sowie mit der
-Überwachung des bundesrechtlichen Obligatoriums für die Krankenversicherung überträgt.
+Das Sozialversicherungszentrum nimmt alle Aufgaben wahr, die der Bund dem Kanton
+im Zusammenhang mit der Durchführung der individuellen Prämienverbilligung sowie
+mit der Überwachung des bundesrechtlichen Obligatoriums für die Krankenversicherung überträgt. *
 3
 
-Aufgabe der Ausgleichskasse ist es insbesondere, *
+Aufgabe des Sozialversicherungszentrums ist es insbesondere, *
 a.
 die Gesuche um Prämienverbilligung entgegenzunehmen,
 b.
@@ -105,7 +106,8 @@ zuzuweisen.
 § 4
 
 Aufgaben der AHV-Zweigstellen
-Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben aus diesem Gesetz unter Aufsicht und nach Weisung der Ausgleichskasse wahr. Die Einwohnergemeinden tragen die damit verbundenen Verwaltungskosten.
+Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben aus diesem Gesetz unter Aufsicht und nach Weisung des Sozialversicherungszentrums wahr.
+Die Einwohnergemeinden tragen die damit verbundenen Verwaltungskosten. *
 1
 
 2
@@ -115,22 +117,20 @@ a.
 die Bevölkerung angemessen zu informieren und allgemeine Auskünfte im Einzelfall zu erteilen,
 b. * bei der Kontrolle des bundesrechtlichen Versicherungsobligatoriums mitzuwirken,
 c. * …
+d.
+weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
 2
 3
 
-SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 880
 SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 866
+3
 
 3
 
-d.
-weitere Aufgaben nach Weisung der Ausgleichskasse zu erfüllen.
-3
-Die Aufsichtskommission für die Ausgleichskasse kann in begründeten Fällen bewilligen, dass Gemeinden die Aufgaben der AHV-Zweigstelle an eine Gemeindestelle für
-Krankenversicherung übertragen, wenn die Aufsichts- und Weisungsrechte der Ausgleichskasse sowie die ordnungsgemässe Durchführung des Gesetzes gewährleistet sind.
-Organe der Sozialhilfe dürfen nicht herangezogen werden.
+…*
 
 2 Prämienverbilligung und obligatorische
 Krankenversicherung
@@ -181,7 +181,8 @@ vom 22. November 19994 verminderten steuerbaren Einkünfte. Hinzuzuzählen sind
 a.
 die Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der Beiträge
 von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von § 40 Absatz
-1d des Steuergesetzes, soweit sie einen durch Verordnung festzusetzenden Pauschalbetrag übersteigen,
+1d des Steuergesetzes, soweit sie einen durch Verordnung festzusetzenden
+Pauschalbetrag übersteigen,
 b.
 Beiträge an anerkannte Formen der Selbstvorsorge gemäss § 40 Absatz 1e des
 Steuergesetzes,
@@ -259,8 +260,8 @@ und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer 
 
 Änderung der Verhältnisse
 Haben sich die persönlichen, die familiären oder die wirtschaftlichen Verhältnisse seit
-dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich
-geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes wegen angepasst.
+dem 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, wesentlich geändert, wird die Prämienverbilligung auf begründetes Gesuch oder allenfalls von Amtes
+wegen angepasst.
 1
 
 2
@@ -289,8 +290,7 @@ Einwohnerkontrollen die Erfassung der nach Bundesrecht obligatorisch zu versiche
 
 2
 
-Die Ausgleichskasse kann mit Krankenversicherern besondere Vereinbarungen treffen,
-um eine einfache Kontrolle zu gewährleisten.
+Das Sozialversicherungszentrum kann mit Krankenversicherern besondere Vereinbarungen treffen, um eine einfache Kontrolle zu gewährleisten. *
 3
 
 Die Bestimmungen dieses Gesetzes über Aufsicht, Durchführung und Verfahren sind
@@ -309,22 +309,22 @@ Das Gesundheits- und Sozialdepartement 7 macht die Bundesbeiträge geltend.
 
 3
 
-Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der mittleren
-Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern 8. *
+Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der ständigen
+Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern. *
 
 3 Verfahren
 § 10a *
 
 Grundsatz
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren bei Gesuchen
-um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 9.
+um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 8.
 1
 
 § 11
 
 Information
-Die Ausgleichskasse und die AHV-Zweigstellen sorgen zusammen mit den Krankenversicherern für eine angemessene Information der Bevölkerung über die Möglichkeit
-der Prämienverbilligung.
+Das Sozialversicherungszentrum und die AHV-Zweigstellen sorgen zusammen mit den
+Krankenversicherern für eine angemessene Information der Bevölkerung über die Möglichkeit der Prämienverbilligung. *
 1
 
 2
@@ -333,14 +333,10 @@ der Prämienverbilligung.
 
 8
 
-9
-
 ... *
 
 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem
 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheitsund Sozialdepartement» ersetzt.
-Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
-vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
 SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 866
@@ -350,8 +346,7 @@ Nr. 866
 § 12 *
 
 Anmeldung und Mitwirkungspflicht
-Personen, die Anspruch auf Prämienverbilligung erheben, haben bei der Ausgleichskasse das Anmeldeformular einzureichen sowie die Auskünfte oder Ermächtigungen
-nach § 13 Absatz 1 zu erteilen.
+Personen, die Anspruch auf Prämienverbilligung erheben, haben beim Sozialversicherungszentrum das Anmeldeformular einzureichen sowie die Auskünfte oder Ermächtigungen nach § 13 Absatz 1 zu erteilen. *
 1
 
 2
@@ -376,7 +371,7 @@ mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Ausk
 Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Krankenversicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, sind verpflichtet, den zuständigen Organen kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
 3
 
-Die Krankenversicherer haben der Ausgleichskasse folgende Daten mitzuteilen: *
+Die Krankenversicherer haben dem Sozialversicherungszentrum folgende Daten mitzuteilen: *
 a.
 die bundesrechtlich vorgeschriebenen Daten,
 b.
@@ -390,13 +385,14 @@ den Allgemeinen Teil des Sozialversicherungsrechts ist anwendbar. *
 § 14 *
 
 Prüfung und Ergänzung der Anmeldung
-Die Ausgleichskasse prüft die Anmeldungen auf Vollständigkeit. Sie kontrolliert und
-ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten von der kantonalen
-Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 10 und von der
-Steuerdatenbank gemäss § 135 des Steuergesetzes beschaffen.
+Das Sozialversicherungszentrum prüft die Anmeldungen auf Vollständigkeit. Es
+kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs
+notwendigen Steuerdaten ein. Zu diesem Zweck kann es die erforderlichen Daten von
+der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 9
+und von der Steuerdatenbank gemäss § 135 des Steuergesetzes beschaffen. *
 1
 
-10
+9
 
 SRL Nr. 25
 
@@ -407,8 +403,7 @@ Nr. 866
 § 15
 
 Ergänzende Abklärungen
-Die Ausgleichskasse veranlasst die im Einzelfall nötigen zusätzlichen Abklärungen. Sie
-setzt eine angemessene Nachfrist. *
+Das Sozialversicherungszentrum veranlasst die im Einzelfall nötigen zusätzlichen Abklärungen. Es setzt eine angemessene Nachfrist. *
 1
 
 2
@@ -418,7 +413,8 @@ oder Ermächtigungen nach § 13 Absatz 1 nicht fristgemäss erteilt, ist der Ans
 Prämienverbilligung verwirkt.
 3
 
-Die Ausgleichskasse hat die Nachfrist durch Verfügung festzusetzen und dabei ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen.
+Das Sozialversicherungszentrum hat die Nachfrist durch Verfügung festzusetzen und
+dabei ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen. *
 
 § 16 *
 
@@ -427,20 +423,21 @@ Die Ausgleichskasse hat die Nachfrist durch Verfügung festzusetzen und dabei au
 § 17 *
 
 Entscheid und Meldungen
-Die Ausgleichskasse entscheidet über den Anspruch auf Prämienverbilligung mit Verfügung. Wird ein Gesuch gutgeheissen, teilt sie den anspruchsberechtigten Personen die
-Höhe der Prämienverbilligung mit.
+Das Sozialversicherungszentrum entscheidet über den Anspruch auf Prämienverbilligung mit Verfügung. Wird ein Gesuch gutgeheissen, teilt es den anspruchsberechtigten
+Personen die Höhe der Prämienverbilligung mit. *
 1
 
 2
 
-Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des
-Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die
-für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. In den Fällen von § 8
-Absatz 3 geht eine Kopie der Meldung an die zuständige Gemeinde. *
+Es meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch
+auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung
+bundesrechtlich vorgeschriebenen Daten. In den Fällen von § 8 Absatz 3 geht eine Kopie
+der Meldung an die zuständige Gemeinde. *
 3
 
-Der Krankenversicherer teilt der Ausgleichskasse innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person zuordnen
-kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerhalb einer vom Regierungsrat festzusetzenden Frist meldet der Krankenversicherer der Ausgleichskasse zudem wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person.
+Der Krankenversicherer teilt dem Sozialversicherungszentrum innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person
+zuordnen kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerhalb einer vom Regierungsrat festzusetzenden Frist meldet der Krankenversicherer
+dem Sozialversicherungszentrum zudem wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person. *
 
 § 18 *
 
@@ -454,7 +451,8 @@ kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerh
 
 Auszahlung und Verzinsung
 Ist gegen die Verfügung gemäss § 17 Absatz 1 keine Einsprache erhoben worden oder
-ist eine Verfügung in Rechtskraft erwachsen, veranlasst die Ausgleichskasse die Auszahlung der Prämienverbilligung an den jeweiligen Krankenversicherer.
+ist eine Verfügung in Rechtskraft erwachsen, veranlasst das Sozialversicherungszentrum
+die Auszahlung der Prämienverbilligung an den jeweiligen Krankenversicherer. *
 1
 
 2
@@ -470,23 +468,25 @@ Nr. 866
 
 4
 
-Die Krankenversicherer legen der Ausgleichskasse die Jahresrechnung über die erhaltenen Zahlungen für die Prämienverbilligung bis zu einem durch den Regierungsrat zu
-bestimmenden Termin vor. Der Inhalt der Jahresrechnung richtet sich nach dem Bundesrecht.
+Die Krankenversicherer legen dem Sozialversicherungszentrum die Jahresrechnung
+über die erhaltenen Zahlungen für die Prämienverbilligung bis zu einem durch den Regierungsrat zu bestimmenden Termin vor. Der Inhalt der Jahresrechnung richtet sich
+nach dem Bundesrecht. *
 5
 
-Die Ausgleichskasse hat den jeweiligen Krankenversicherern periodisch Zusammenstellungen der bei ihnen versicherten Personen zu liefern, die Prämienverbilligung erhalten haben. Die Zusammenstellungen haben die Daten gemäss § 13 Absatz 3a zu enthalten.
+Das Sozialversicherungszentrum hat den jeweiligen Krankenversicherern periodisch
+Zusammenstellungen der bei ihnen versicherten Personen zu liefern, die Prämienverbilligung erhalten haben. Die Zusammenstellungen haben die Daten gemäss § 13 Absatz 3a
+zu enthalten. *
 
 § 21
 
 Rückerstattung
-Leistungen aufgrund dieses Gesetzes, die zu Unrecht ausgerichtet wurden, sind durch
-die Ausgleichskasse vom Krankenversicherer zurückzufordern, dem sie ausbezahlt wurden. *
+Das Sozialversicherungszentrum hat Leistungen aufgrund dieses Gesetzes, die zu Unrecht ausgerichtet wurden, von dem Krankenversicherer zurückzufordern, dem sie ausbezahlt wurden. *
 1
 
 2
 
 Der Rückforderungsanspruch verjährt innert eines Jahres nach dem Zeitpunkt, in dem
-die Ausgleichskasse vom Sachverhalt Kenntnis erhielt.
+das Sozialversicherungszentrum vom Sachverhalt Kenntnis erhielt. *
 3
 
 Der Rückforderungsanspruch verwirkt in der Regel fünf Jahre nach der Auszahlung.
@@ -503,7 +503,7 @@ Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts.
 § 23
 
 Strafbestimmungen
-Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch 11 vorliegt,
+Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch 10 vorliegt,
 wird bestraft, wer *
 a.
 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht,
@@ -516,7 +516,7 @@ Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen
 Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht.
 1
 
-11
+10
 
 SR 311.0
 
@@ -535,7 +535,7 @@ sich der Auskunftspflicht nach § 13 entzieht.
 
 § 24
 
-Änderung eines Erlasses12
+Änderung eines Erlasses11
 
 § 25
 
@@ -570,14 +570,14 @@ Kantonsgericht hängig sind, sind nach bisherigem Verfahrensrecht zu erledigen.
 
 Inkrafttreten
 Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in
-Kraft13. Es unterliegt dem fakultativen Referendum14.
+Kraft12. Es unterliegt dem fakultativen Referendum13.
 1
+
+11
 
 12
 
 13
-
-14
 
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
@@ -597,10 +597,16 @@ Erlass
 § 2 Abs. 2, a.
 § 2 Abs. 2, b.
 § 2 Abs. 2, c.
+§3
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
 § 3 Abs. 3
+§ 3 Abs. 3
+§ 4 Abs. 1
 § 4 Abs. 2, b.
 § 4 Abs. 2, c.
+§ 4 Abs. 3
 § 5 Abs. 3
 §6
 §7
@@ -609,22 +615,38 @@ Erlass
 § 8 Abs. 3
 § 8a
 § 8a Abs. 2
+§ 9 Abs. 2
 § 10 Abs. 1
 § 10 Abs. 3
+§ 10 Abs. 3
 § 10a
+§ 11 Abs. 1
 § 11 Abs. 2
 § 12
+§ 12 Abs. 1
+§ 13 Abs. 3
 § 13 Abs. 3
 § 13 Abs. 4
 § 14
+§ 14 Abs. 1
 § 15 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 3
 § 16
 § 17
+§ 17 Abs. 1
 § 17 Abs. 2
+§ 17 Abs. 2
+§ 17 Abs. 3
 § 18
 § 19
 § 20
+§ 20 Abs. 1
+§ 20 Abs. 4
+§ 20 Abs. 5
 § 21 Abs. 1
+§ 21 Abs. 1
+§ 21 Abs. 2
 § 22
 § 23 Abs. 1
 § 23 Abs. 2
@@ -635,10 +657,16 @@ Beschlussdatum
 28.01.2013
 28.01.2013
 28.01.2013
+10.09.2018
 11.03.2013
+10.09.2018
+10.09.2018
+28.01.2013
+10.09.2018
+10.09.2018
 28.01.2013
 28.01.2013
-28.01.2013
+10.09.2018
 28.01.2013
 28.01.2013
 28.01.2013
@@ -647,22 +675,38 @@ Beschlussdatum
 16.03.2015
 19.06.2006
 28.01.2013
+10.09.2018
 10.09.2007
 16.09.1996
+10.09.2018
+28.01.2013
+10.09.2018
 28.01.2013
 28.01.2013
+10.09.2018
+28.01.2013
+10.09.2018
 28.01.2013
 28.01.2013
+10.09.2018
+28.01.2013
+10.09.2018
+10.09.2018
 28.01.2013
 28.01.2013
-28.01.2013
-28.01.2013
-28.01.2013
+10.09.2018
 16.03.2015
+10.09.2018
+10.09.2018
 28.01.2013
 28.01.2013
 28.01.2013
+10.09.2018
+10.09.2018
+10.09.2018
 28.01.2013
+10.09.2018
+10.09.2018
 28.01.2013
 11.09.2006
 11.09.2006
@@ -673,10 +717,16 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.07.2013
+01.01.2019
 01.01.2014
+01.01.2019
+01.01.2019
+01.07.2013
+01.01.2019
+01.01.2019
 01.07.2013
 01.07.2013
-01.07.2013
+01.01.2019
 01.07.2013
 01.07.2013
 01.07.2013
@@ -685,22 +735,38 @@ Inkrafttreten
 01.01.2016
 01.01.2007
 01.07.2013
+01.01.2019
 01.01.2008
 01.01.1997
+01.01.2019
+01.07.2013
+01.01.2019
 01.07.2013
 01.07.2013
+01.01.2019
+01.07.2013
+01.01.2019
 01.07.2013
 01.07.2013
+01.01.2019
+01.07.2013
+01.01.2019
+01.01.2019
 01.07.2013
 01.07.2013
-01.07.2013
-01.07.2013
-01.07.2013
+01.01.2019
 01.01.2016
+01.01.2019
+01.01.2019
 01.07.2013
 01.07.2013
 01.07.2013
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2013
+01.01.2019
+01.01.2019
 01.07.2013
 01.01.2007
 01.01.2007
@@ -711,9 +777,15 @@ Erstfassung
 geändert
 geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -724,19 +796,35 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-geändert
-aufgehoben
-geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -749,10 +837,16 @@ K 1995 217 | G 1995 72
 G 2013 149
 G 2013 149
 G 2013 149
+G 2018-066
 G 2013 229
+G 2018-066
+G 2018-066
+G 2013 149
+G 2018-066
+G 2018-066
 G 2013 149
 G 2013 149
-G 2013 149
+G 2018-066
 G 2013 149
 G 2013 149
 G 2013 149
@@ -761,22 +855,38 @@ G 2013 149
 G 2015 253
 G 2006 201
 G 2013 149
+G 2018-066
 G 2007 342
 G 1996 267
+G 2018-066
+G 2013 149
+G 2018-066
 G 2013 149
 G 2013 149
+G 2018-066
+G 2013 149
+G 2018-066
 G 2013 149
 G 2013 149
+G 2018-066
+G 2013 149
+G 2018-066
+G 2018-066
 G 2013 149
 G 2013 149
-G 2013 149
-G 2013 149
-G 2013 149
+G 2018-066
 G 2015 253
+G 2018-066
+G 2018-066
 G 2013 149
 G 2013 149
 G 2013 149
+G 2018-066
+G 2018-066
+G 2018-066
 G 2013 149
+G 2018-066
+G 2018-066
 G 2013 149
 G 2006 277
 G 2006 277
@@ -824,6 +934,28 @@ Beschlussdatum
 11.03.2013
 16.03.2015
 16.03.2015
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 
 Inkrafttreten
 01.04.1995
@@ -862,6 +994,28 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -900,6 +1054,28 @@ Erlass
 § 3 Abs. 1
 § 8 Abs. 3
 § 17 Abs. 2
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 4 Abs. 1
+§ 4 Abs. 3
+§ 9 Abs. 2
+§ 10 Abs. 3
+§ 11 Abs. 1
+§ 12 Abs. 1
+§ 13 Abs. 3
+§ 14 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 20 Abs. 1
+§ 20 Abs. 4
+§ 20 Abs. 5
+§ 21 Abs. 1
+§ 21 Abs. 2
 
 Änderung
 Erstfassung
@@ -935,6 +1111,28 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -976,3 +1174,25 @@ G 2013 149
 G 2013 229
 G 2015 253
 G 2015 253
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
