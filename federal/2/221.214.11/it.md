@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC)"
 short: "OLCC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul credito al consumo
 221.214.11
 
 (OLCC)
-del 6 novembre (Stato 1° gennaio 2018)
+del 6 novembre (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del
@@ -56,12 +56,11 @@ RS 221.214.1
 Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016
 (RU 2016 273).
 3
-Il tasso d’interesse massimo ammonta, dal 1° gen. 2018 al 31 dic. 2018 al 10 per cento
+Il tasso d’interesse massimo ammonta, dal 1° gen. 2019 al 31 dic. 2019 al 10 per cento
 per i crediti in contanti, il contratto di credito per il finanzimento dell’acquisto di beni o
 servizi e il contratto di leasing e al 12 per cento per il credito sotto forma di anticipo su
 conto corrente o su conto connesso a carte di credito o carte-cliente con opzione di credito
-(art. 1 dell’O del DFGP del 29 nov. 2017 sul tasso d’interesse massimo per i crediti al
-consumo; RU 2017 7317).
+(art. 1 dell’O del DFGP del 7 nov. 2018 sul tasso d’interesse massimo per i crediti al consumo; RU 2018 4581).
 
 1
 
@@ -352,19 +351,13 @@ Dati personali
 
 I.
 
-C1
+IKO
 
 C2
 
 b
 
-b
-
 a
-
-b
-b
-b
 
 b
 b
@@ -378,19 +371,9 @@ b
 b
 b
 
-b
-b
-b
-
 a
 a
 a
-
-b
-b
-b
-b
-b
 
 b
 b
@@ -408,13 +391,19 @@ Crediti in contanti, contratti di pagamento rateale e
 facilitazioni finanziarie analoghe
 
 1. Dopo la conclusione del contratto:
+b
 – Dati essenziali del consumatore
-– Forma di credito: crediti in contanti, contratti di
-pagamento rateale, facilitazioni finanziarie analoghe
+– Forma di credito: crediti in contanti, contratti di pagamenb
+to rateale, facilitazioni finanziarie analoghe
+b
 – Inizio del contratto
+b
 – Numero di rate
-– Importo lordo del credito, compresi gli interessi e le spese pattuite contrattualmente
+– Importo lordo del credito, compresi gli interessi e le speb
+se pattuite contrattualmente
+b
 – Scadenza del contratto (se pattuita contrattualmente)
+b
 – Ammontare delle rate (se pattuito contrattualmente)
 2. In caso di mora:
 – Dati essenziali del consumatore
@@ -425,7 +414,13 @@ pagamento rateale, facilitazioni finanziarie analoghe
 
 6
 
-IKO
+C1
+
+b
+b
+b
+b
+b
 
 221.214.11
 
@@ -447,11 +442,6 @@ b
 b
 b
 
-b
-b
-b
-b
-
 a
 a
 a
@@ -460,13 +450,8 @@ a
 b
 b
 
-b
-b
-
 a
 a
-
-b
 
 b
 
@@ -539,15 +524,21 @@ a
 Contratti di leasing
 
 1. Dopo la conclusione del contratto:
+b
 – Dati essenziali del consumatore
+b
 – Forma di credito: leasing
+b
 – Inizio del contratto
+b
 – Numero di rate
 – Ammontare totale del leasing (calcolato in funzione della
+b
 durata del contratto convenuta, senza valore residuo)
+b
 – Scadenza del contratto
-– Ammontare delle rate mensili del leasing (senza eventuali importi versati al momento della conclusione del
-contratto)
+– Ammontare delle rate mensili del leasing (senza eventuali importi versati al momento della conclusione del contratb
+to)
 2. In caso di mora:
 – Dati essenziali del consumatore
 – Inizio del contratto
@@ -567,7 +558,6 @@ opzione di credito
 – Importo non rimborsato (saldo)
 – Data (giorno determinante) della notifica ulteriore
 IV. Crediti sotto forma di anticipo su conto corrente
-
 1. Prima notifica:
 b
 – Dati essenziali del consumatore
