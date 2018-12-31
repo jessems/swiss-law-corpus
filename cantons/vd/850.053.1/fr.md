@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/135949/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/135950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2017 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
 
 RÈGLEMENT
 850.053.1
@@ -675,7 +675,7 @@ et les prestations cantonales de la rente-pont (BLV 850.053)
 
 Art. 33
 
-Frais de maladie et d'invalidité (art. 15, al. 2 loi) 2, 4
+Frais de maladie et d'invalidité (art. 15, al. 2 loi) 2, 4, 5
 
 1 Les frais de maladie et d'invalidité suivants sont remboursés dans la mesure où ils ne
 
@@ -684,16 +684,18 @@ a.
 
 les frais de traitements dentaire et orthodontique. Les frais de traitement
 dentaire sont soumis à une procédure d'estimation et de remboursement fixée
-par le département. Le remboursement des frais de traitement dentaire (y
-compris les frais de prothèses dentaires) peut être soumis à l'acceptation
-préalable d'une estimation d'honoraires par le médecin-conseil de
-l'Administration cantonale. Les frais de traitement orthodontique sont
-remboursés exclusivement pour des personnes mineures et sur la base de
-l'acceptation préalable d'une estimation d'honoraires par le médecin-dentiste
-conseil ; exceptionnellement, des traitements commencés sans présentation
-d'une estimation d'honoraires préalable peuvent faire l'objet d'une prise en
-charge partielle ou totale sous réserve d'une acceptation du traitement effectué
-et de la facture par le médecin-dentiste conseil ;
+par le département, sur la base d'une convention conclue entre ce dernier et les
+médecins-dentistes du canton de Vaud; en l'absence de convention, le Conseil
+d'Etat fixe les modalités de remboursement par voie d'arrêté. Le remboursement
+des frais de traitement dentaire (y compris les frais de prothèses dentaires) peut
+être soumis à l'acceptation préalable d'une estimation d'honoraires par le
+médecin-conseil de l'Administration cantonale. Les frais de traitement
+orthodontique sont remboursés exclusivement pour des personnes mineures et
+sur la base de l'acceptation préalable d'une estimation d'honoraires par le
+médecin-dentiste conseil ; exceptionnellement, des traitements commencés
+sans présentation d'une estimation d'honoraires préalable peuvent faire l'objet
+d'une prise en charge partielle ou totale sous réserve d'une acceptation du
+traitement effectué et de la facture par le médecin-dentiste conseil.
 
 b.
 
@@ -733,6 +735,7 @@ qu'il s'agisse de modèles simples et adéquats, ainsi que leur réparation ;
 
 2 Modifié par le Règlement du 03.07.2013 entré en vigueur le 01.08.2013
 4 Modifié par le Règlement du 05.04.2017 entré en vigueur le 01.06.2017
+5 Modifié par le Règlement du 27.03.2019 entré en vigueur le 01.01.2019
 
 12
 
