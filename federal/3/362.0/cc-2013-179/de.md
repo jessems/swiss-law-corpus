@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20170901-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Informationssystems (N-SIS) und das SIRENE-Büro
 362.0
 
 (N-SIS-Verordnung)
-vom 8. März 2013 (Stand am 1. September 2017)
+vom 8. März 2013 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 355e des Strafgesetzbuches1 und
@@ -184,7 +184,7 @@ das Geschäfts- und Aktenverwaltungssystem des SIRENE-Büros;
 
 d.5
 
-das Passagier-Informationssystem (API-System) nach Artikel 104a des Ausländergesetzes vom 16. Dezember 20056 (AuG).
+das Passagier-Informationssystem (API-System) nach Artikel 104a des Ausländer- und Integrationsgesetzes vom 16. Dezember 20056 (AIG)7.
 
 6 Das Bearbeitungsreglement nach Artikel 3 Absatz 2 legt fest:
 
@@ -210,22 +210,23 @@ tisiertes Geschäftsvorgangsbewältigungssystem geführt. Es dokumentiert die T�
 lungen, die im Zusammenhang mit einer Ausschreibung stehen, insbesondere solche, die per Telefon, E-Mail, Brief und Fax an das SIRENE-Büro gerichtet sind oder
 von ihm ausgehen. Im System können die im Strafregister-Informationssystem
 (VOSTRA) einsehbaren Daten (Art. 21 Abs. 5 der VOSTRA-Verordnung vom
-29. September 20067) gespeichert werden.8
-3 Die im System bearbeiteten Daten können nach Ausschreibungen, Personen oder
+29. September 20068) gespeichert werden.9
 
-Sachen erschlossen werden. Die Daten können mit dem N-SIS, dem RIPOL und
-dem ZEMIS verknüpft werden.
-4 Fedpol erlässt ein Bearbeitungsreglement über das System.
 4
 5
 6
 7
+
 8
+9
 
 SR 142.51
 Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3035).
 SR 142.20
+Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im
+ganzen Text vorgenommen.
 SR 331
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
@@ -235,10 +236,15 @@ Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Lan
 
 Polizeikoordination und Dienstleistungen
 
+3 Die im System bearbeiteten Daten können nach Ausschreibungen, Personen oder
+
+Sachen erschlossen werden. Die Daten können mit dem N-SIS, dem RIPOL und
+dem ZEMIS verknüpft werden.
+4 Fedpol erlässt ein Bearbeitungsreglement über das System.
 5 Der Umfang der Zugriffs- und Bearbeitungsrechte der Mitarbeiterinnen und Mit-
 
 arbeiter von fedpol, des Bundesamtes für Justiz (BJ) und des Staatssekretariates für
-Migration (SEM)9 hinsichtlich der Daten des Geschäfts- und Aktenverwaltungssystems des SIRENE-Büros ist in Anhang 2 festgelegt.
+Migration (SEM)10 hinsichtlich der Daten des Geschäfts- und Aktenverwaltungssystems des SIRENE-Büros ist in Anhang 2 festgelegt.
 
 3. Kapitel: Berechtigungen der Behörden im N-SIS
 Art. 6
@@ -256,7 +262,7 @@ b.
 die kantonalen Justizbehörden, Erbschaftsbehörden und Vormundschaftsbehörden, soweit sie Aufgaben nach Artikel 16 Absatz 2 Buchstaben c und d
 BPI wahrnehmen;
 
-c.10 die für den Vollzug der Landesverweisung zuständigen Behörden, soweit sie
+c.11 die für den Vollzug der Landesverweisung zuständigen Behörden, soweit sie
 Aufgaben nach Artikel 16 Absatz 2 Buchstabe b BPI wahrnehmen.
 Art. 7
 
@@ -267,25 +273,22 @@ Zugriffsberechtigte Behörden
 Absatz 2 BPI im Abrufverfahren Zugriff auf Daten im SIS:
 a.
 
-9
-
 10
+
 11
 12
+13
 
 4
 
 bei fedpol:
-1.11 der Rechtsdienst: zum Erlass von Entfernungs- und Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz
-nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AuG12,
+1.12 der Rechtsdienst: zum Erlass von Entfernungs- und Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz
+nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AIG13,
 2. die für das RIPOL zuständigen Dienststellen: zur Kontrolle und Freigabe von Personen- und Sachausschreibungen,
 3. die Dienststellen, die für den Interpol-Schriftverkehr zuständig sind,
 sowie die Einsatzzentrale und das SIRENE-Büro: zur Wahrnehmung
-ihrer Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches sowie zur Kontrolle und Freigabe
-von Personenausschreibungen,
-4. die Bundeskriminalpolizei,
-5. die Sektion Ausweisschriften und Nachforschungen nach vermissten
-Personen: für Nachforschungen im Zusammenhang mit dem Aufenthalt
+ihrer Aufgaben im Bereich des interkantonalen und internationalen po-
+
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -296,11 +299,19 @@ SR 142.20
 
 N-SIS-Verordnung
 
+4.
+5.
+
 6.
 7.
 
 362.0
 
+lizeilichen Nachrichtenaustausches sowie zur Kontrolle und Freigabe
+von Personenausschreibungen,
+die Bundeskriminalpolizei,
+die Sektion Ausweisschriften und Nachforschungen nach vermissten
+Personen: für Nachforschungen im Zusammenhang mit dem Aufenthalt
 von Personen sowie der Bearbeitung von Meldungen über gestohlene,
 sonst abhanden gekommene oder ungültig gemachte Ausweise,
 die für die Führung des automatisierten Fingerabdruckidentifikationssystems (AFIS) zuständige Dienststelle: zur Bearbeitung erkennungsdienstlicher Daten,
@@ -315,36 +326,35 @@ c.
 
 im BJ:
 1. der Direktionsbereich Internationale Rechtshilfe: im Zusammenhang
-mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 198113,
+mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 198114,
 2. die Zentralbehörde zur Behandlung internationaler Kindesentführungen: im Zusammenhang mit ihren Aufgaben nach dem Übereinkommen
-vom 25. Oktober 198014 über die zivilrechtlichen Aspekte internationaler Kindesentführung;
+vom 25. Oktober 198015 über die zivilrechtlichen Aspekte internationaler Kindesentführung;
 
-d.15 die kantonalen Polizei- und Justizbehörden sowie die zum Vollzug der Landesverweisung zuständigen Behörden;
+d.16 die kantonalen Polizei- und Justizbehörden sowie die zum Vollzug der Landesverweisung zuständigen Behörden;
 e.
 
 in der Eidgenössischen Zollverwaltung:
 1. das Grenzwachtkorps,
-2. die Sektionen Zollfahndung der Zollkreisdirektionen und die Abteilung
-Strafsachen der Oberzolldirektion: im Rahmen ihrer Aufgaben der Vorermittlung, Untersuchung, Strafverfolgung und Strafvollstreckung sowie der internationalen Amts- und Rechtshilfe,
+2.17 die Hauptabteilung Zollfahndung: im Rahmen ihrer Aufgaben der Vorermittlung, Untersuchung, Strafverfolgung und Strafvollstreckung sowie der internationalen Amts- und Rechtshilfe,
 3. die Zollstellen:
 – das Zollinspektorat: zur Überwachung und Kontrolle des Personen- und des Warenverkehrs,
 – alle anderen Zollstellen: zur Überwachung und Kontrolle des Warenverkehrs;
 
-f.16 der Direktionsbereich Zuwanderung und Integration im SEM:
-1.17 für die Prüfung eines Visumsgesuchs, die Erteilung eines Aufenthaltstitels, die Anordnung und Überprüfung von Einreise- und Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS,
+f.18 der Direktionsbereich Zuwanderung und Integration im SEM:
 
-13
 14
 15
 16
 17
+18
 
 SR 351.1
 SR 0.211.230.02
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4615).
 Fassung gemäss Anhang Ziff. 2 der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 3035).
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
 5
 
@@ -352,24 +362,22 @@ Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Lan
 
 Polizeikoordination und Dienstleistungen
 
-2.
-
-g.
-
-für den systematischen Abgleich von Daten des API-Systems mit Daten
+1.19 für die Prüfung eines Visumsgesuchs, die Erteilung eines Aufenthaltstitels, die Anordnung und Überprüfung von Einreise- und Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen sowie für die Kontrolle und Freigabe solcher Ausschreibungen im SIS,
+2. für den systematischen Abgleich von Daten des API-Systems mit Daten
 des SIS zur Verbesserung der Grenzkontrollen und zur wirksamen Bekämpfung der rechtswidrigen Einreisen in den Schengen-Raum und der
 rechtswidrigen Durchreisen durch die internationalen Transitzonen der
 Flughäfen;
+g.
 
 die schweizerischen Vertretungen im Ausland: zur Prüfung eines Visumsgesuchs;
 
-h.18 die für den Vollzug des Nachrichtendienstgesetzes vom 25. September
-201519 (NDG) zuständigen Einheiten des Nachrichtendienstes des Bundes:
+h.20 die für den Vollzug des Nachrichtendienstgesetzes vom 25. September
+201521 (NDG) zuständigen Einheiten des Nachrichtendienstes des Bundes:
 zur Feststellung des Aufenthaltsorts von Personen und des Standorts von
 Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle
 von Personen und Fahrzeugen nach Massgabe ihrer Aufgaben im Rahmen
 des NDG;
-i.20 die kantonalen Migrationsbehörden: für die Prüfung eines Visumsgesuchs,
+i.22 die kantonalen Migrationsbehörden: für die Prüfung eines Visumsgesuchs,
 die Erteilung eines Aufenthaltstitels sowie zur Überprüfung von Einreiseund Aufenthaltsverweigerungen gegenüber Drittstaatsangehörigen im SIS;
 j.
 
@@ -386,27 +394,21 @@ Organisation
 
 1 Fedpol
 
-führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.21
+führt das schweizerische SIRENE-Büro. Es kann organisatorisch-technische Weisungen erlassen, welche die Aufgaben des SIRENE-Büros konkretisieren.23
 
 2 Das SIRENE-Büro ist Anlauf- und Verbindungsstelle für:
 
 a.
-
-die verschiedenen Behörden der Schweiz;
-
-b.
-
-die SIRENE-Büros und weitere für die SIS-Zusammenarbeit zuständige Behörden der Schengen-Staaten.
-
-3 Es stellt einen 24-Stunden-Bereitschaftsdienst sicher.
-
-18
 19
 20
 21
+22
+23
 
 6
 
+die verschiedenen Behörden der Schweiz;
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Fassung gemäss Anhang 4 Ziff. II 8 der Nachrichtendienstverordnung vom
 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 SR 121
@@ -416,9 +418,15 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016
 
 N-SIS-Verordnung
 
-Art. 9
+b.
 
 362.0
+
+die SIRENE-Büros und weitere für die SIS-Zusammenarbeit zuständige Behörden der Schengen-Staaten.
+
+3 Es stellt einen 24-Stunden-Bereitschaftsdienst sicher.
+
+Art. 9
 
 Aufgaben
 
@@ -533,7 +541,7 @@ e.
 
 die zu ergreifende Massnahme;
 
-f.22
+f.24
 
 Fingerabdrücke und Personenbilder, sofern vorhanden.
 
@@ -541,7 +549,7 @@ Fingerabdrücke und Personenbilder, sofern vorhanden.
 
 verweigerung sind zusätzlich die zugrunde liegende Verfügung oder das zugrunde
 liegende Urteil zu erfassen sowie eine Bezugnahme auf die Entscheidung, die der
-Ausschreibung zugrunde liegt.23
+Ausschreibung zugrunde liegt.25
 Art. 12
 
 Personenausschreibungen über andere Fahndungskanäle
@@ -560,8 +568,8 @@ Person oder einer Person oder Sache zwecks verdeckter Registrierung oder gezielt
 Kontrolle, wenn die Ausschreibung nicht vereinbar ist mit:
 a.
 
-22
-23
+24
+25
 
 8
 
@@ -619,10 +627,10 @@ Austausch von Zusatzinformationen
 
 1 Das SIRENE-Büro tauscht im Einklang mit den Bestimmungen des SIRENE-
 
-Handbuchs24 in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden Zusatzinformationen aus, die im Zusammenhang mit der
+Handbuchs26 in den folgenden Fällen mit anderen SIRENE-Büros und den zuständigen Schweizer Behörden Zusatzinformationen aus, die im Zusammenhang mit der
 Ausschreibung erforderlich sind:
 
-24
+26
 
 a.
 
@@ -685,8 +693,8 @@ Personenausschreibungen
 
 1 Die Behörden erfassen die Personenausschreibung im RIPOL oder im ZEMIS und
 
-übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.25
-2 …26
+übermitteln dem SIRENE-Büro alle relevanten Zusatzinformationen.27
+2 …28
 3 In
 
 dringenden Fällen richten sich die Behörden nach Absatz 1 direkt an das
@@ -708,15 +716,12 @@ RIPOL Sachfahndung und ungeklärte Straftaten die Daten frei, und die Ausschreib
 3 Sachausschreibungen werden durch das RIPOL automatisch im SIS ausgeschrie-
 
 ben, wenn sie über eines der folgenden Informationssysteme erfasst wurden:
-a.
 
-25
-26
+27
+28
 
 10
 
-über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS) nach
-Artikel 104a des Strassenverkehrsgesetzes vom 19. Dezember 195827;
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Aufgehoben durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, mit Wirkung seit 1. März 2017 (AS 2017 563).
 
@@ -724,14 +729,15 @@ N-SIS-Verordnung
 
 362.0
 
+a.29 über das Informationssystem Verkehrszulassung (IVZ) nach den Artikeln 89a–89h des Strassenverkehrsgesetzes vom 19. Dezember 195830;
 b.
 
 über das Informationssystem Ausweisschriften (ISA) nach Artikel 11 des
-Ausweisgesetzes vom 22. Juni 200128;
+Ausweisgesetzes vom 22. Juni 200131;
 
 c.
 
-über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AuG29.
+über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AIG32.
 
 Art. 18
 
@@ -763,10 +769,10 @@ mit den zu treffenden Massnahmen.
 Auslieferung ausgeschriebene Person angehalten wird.
 4 Es informiert unverzüglich den Rechtsdienst fedpol, wenn eine Person angehalten
 
-wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AuG30 zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.31
+wird, die nach Artikel 67 Absatz 4 oder 68 Absatz 3 AIG33 zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist.34
 5 Es informiert unverzüglich die zuständige Vollzugsbehörde, wenn eine Person
 
-angehalten wird, die zur Landesverweisung ausgeschrieben ist.32
+angehalten wird, die zur Landesverweisung ausgeschrieben ist.35
 Art. 19
 
 Verfahren bei einem Treffer im Ausland
@@ -779,18 +785,15 @@ spricht mit ihr die zu treffenden Massnahmen ab.
 
 informationen an und übermittelt diese an das SIRENE-Büro des Schengen-Staates,
 in dem der Treffer erfolgt ist.
-3 Bei
-
-einer Ausschreibung zur Einreise- und Aufenthaltsverweigerung kann die
-Kontaktnahme nach Absatz 1 unterbleiben, wenn die in einer Ausschreibung vorgesehene Massnahme ergriffen wurde.
-
-27
-28
 29
 30
 31
 32
+33
+34
+35
 
+Fassung gemäss Anhang 4 Ziff. II 3 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 SR 741.01
 SR 143.1
 SR 142.20
@@ -804,11 +807,16 @@ Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der La
 
 Polizeikoordination und Dienstleistungen
 
+3 Bei
+
+einer Ausschreibung zur Einreise- und Aufenthaltsverweigerung kann die
+Kontaktnahme nach Absatz 1 unterbleiben, wenn die in einer Ausschreibung vorgesehene Massnahme ergriffen wurde.
+
 6. Kapitel: Ausschreibungskategorien
 1. Abschnitt:
 Ausschreibungen von Drittstaatsangehörigen
 zur Einreise- und Aufenthaltsverweigerung
-Art. 2033
+Art. 2036
 
 Voraussetzung
 
@@ -821,18 +829,18 @@ Ausschreibungsverfahren
 
 1 Das SEM erfasst die Ausschreibungen von Drittstaatsangehörigen zur Einreise-
 
-und Aufenthaltsverweigerung im ZEMIS.34
+und Aufenthaltsverweigerung im ZEMIS.37
 1bis Die für den Vollzug der Landesverweisung zuständigen Behörden stellen die
 
-Ausschreibung der betroffenen Person im RIPOL sicher.35
+Ausschreibung der betroffenen Person im RIPOL sicher.38
 2 Für die vom Rechtsdienst fedpol nach den Artikeln 67 Absatz 4 und 68 Absatz 3
 
-AuG36 verfügten Einreiseverbote richtet sich das Ausschreibungsverfahren nach
+AIG39 verfügten Einreiseverbote richtet sich das Ausschreibungsverfahren nach
 Artikel 16 Absatz 1.
 3 Das SEM, der Rechtsdienst fedpol und die für den Vollzug der Landesverweisung
 
 zuständigen Behörden stellen sicher, dass das SIRENE-Büro zum Zweck des Austauschs von Zusatzinformationen die erforderlichen Informationen zu ihren Entscheiden unverzüglich, spätestens aber zwölf Stunden nach Eingang der Anfrage,
-erhält.37
+erhält.40
 Art. 22
 
 Massnahmen
@@ -840,18 +848,12 @@ Massnahmen
 1 Im Trefferfall an der Grenze wird die Einreise verweigert, sofern nicht das Verfah-
 
 ren nach Absatz 3 zur Anwendung gelangt.
-2 Im Trefferfall im Inland bestimmen die für den Vollzug des AuG38 oder der Lan-
 
-desverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall
-nach den anwendbaren Rechtsgrundlagen, sofern nicht das Verfahren nach Absatz 3
-zur Anwendung gelangt.39
-33
-34
-35
 36
 37
 38
 39
+40
 
 12
 
@@ -860,21 +862,24 @@ Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Lan
 Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 SR 142.20
 Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-SR 142.20
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
 N-SIS-Verordnung
 
 362.0
 
+2 Im Trefferfall im Inland bestimmen die für den Vollzug des AIG41 oder der Lan-
+
+desverweisung zuständigen Behörden die zu ergreifende Massnahme im Einzelfall
+nach den anwendbaren Rechtsgrundlagen, sofern nicht das Verfahren nach Absatz 3
+zur Anwendung gelangt.42
 3 Sind Drittstaatsangehörige ausgeschrieben, die in Anwendung des Abkommens
 
-vom 21. Juni 199940 zwischen der Schweizerischen Eidgenossenschaft einerseits
+vom 21. Juni 199943 zwischen der Schweizerischen Eidgenossenschaft einerseits
 und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die
-Freizügigkeit oder des Übereinkommens vom 4. Januar 196041 zur Errichtung der
+Freizügigkeit oder des Übereinkommens vom 4. Januar 196044 zur Errichtung der
 Europäischen Freihandelsassoziation Freizügigkeit geniessen, so konsultiert das
 SIRENE-Büro den ausschreibenden Schengen-Staat, um den schweizerischen Behörden unverzüglich die Gründe, die zu einer Ausschreibung geführt haben, mitzuteilen.
-Art. 22a42
+Art. 22a45
 
 Aufgaben der für den Vollzug der Ausschreibungen zuständigen
 Behörden
@@ -909,6 +914,24 @@ lien im System vor.
 lich der Verfügungen und Urteile, die der Ausschreibung zugrunde liegen, im System vor.
 5 Sie stellen ihre Erreichbarkeit sicher.
 
+41
+42
+43
+44
+45
+
+SR 142.20
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 0.142.112.681
+SR 0.632.31
+Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+13
+
+362.0
+
+Polizeikoordination und Dienstleistungen
+
 2. Abschnitt:
 Ausschreibungen von Personen zur Festnahme zum Zweck
 der Auslieferung
@@ -920,21 +943,7 @@ Die Ausschreibung von Personen zur Festnahme zum Zweck der Auslieferung kann
 nur erfolgen:
 a.
 
-40
-41
-42
-
 auf Anordnung des BJ; und
-
-SR 0.142.112.681
-SR 0.632.31
-Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-13
-
-362.0
-
-Polizeikoordination und Dienstleistungen
 
 b.
 
@@ -984,12 +993,16 @@ Zusatzinformationen
 1 Das SIRENE-Büro informiert sämtliche Schengen-Staaten im Wege des Austau-
 
 sches von Zusatzinformationen automatisch über neue Ausschreibungen von Personen zur Festnahme zum Zweck der Auslieferung.
-2 Das SIRENE-Büro übermittelt an alle Schengen-Staaten gleichzeitig mit der Frei-
-
-gabe der Ausschreibung die folgenden Zusatzinformationen:
 
 14
 
+N-SIS-Verordnung
+
+362.0
+
+2 Das SIRENE-Büro übermittelt an alle Schengen-Staaten gleichzeitig mit der Frei-
+
+gabe der Ausschreibung die folgenden Zusatzinformationen:
 a.
 
 die um Festnahme ersuchende Behörde;
@@ -1012,11 +1025,7 @@ e.
 
 soweit möglich die Folgen der Straftat;
 
-N-SIS-Verordnung
-
 f.
-
-362.0
 
 alle sonstigen Informationen nach Anhang 4, die für die Vollstreckung der
 Ausschreibung erforderlich oder von Nutzen sind.
@@ -1067,6 +1076,13 @@ Massnahmen
 1 Das SIRENE-Büro teilt dem ausschreibenden Schengen-Staat den Aufenthaltsort
 
 der Person mit. Bei volljährigen Vermissten bedarf die Mitteilung des Aufenthaltsortes der Zustimmung der betroffenen Person.
+
+15
+
+362.0
+
+Polizeikoordination und Dienstleistungen
+
 2 Verweigert eine volljährige vermisste Person die Zustimmung zur Mitteilung des
 
 Aufenthaltsortes, so teilt das SIRENE-Büro dem ausschreibenden Schengen-Staat
@@ -1080,13 +1096,6 @@ um Löschung der entsprechenden Ausschreibung.
 sam genommen und an der Weiterreise gehindert werden, wenn die Voraussetzungen für eine zwangsweise Unterbringung gemäss der schweizerischen Gesetzgebung
 erfüllt sind. Die Erfüllung der Voraussetzungen ist in jedem Einzelfall konkret zu
 prüfen.
-
-15
-
-362.0
-
-Polizeikoordination und Dienstleistungen
-
 5 Sind die Voraussetzungen für eine zwangsweise Unterbringung nicht erfüllt, so
 
 dürfen minderjährige Vermisste in Gewahrsam genommen und an der Weiterreise
@@ -1126,6 +1135,12 @@ Massnahme
 Das SIRENE-Büro teilt dem ausschreibenden Schengen-Staat den Wohnsitz oder
 Aufenthaltsort der Person mit.
 
+16
+
+N-SIS-Verordnung
+
+362.0
+
 5. Abschnitt:
 Personen- und Sachausschreibungen zum Zweck der verdeckten
 Registrierung oder der gezielten Kontrolle
@@ -1143,14 +1158,8 @@ zur Strafverfolgung, zur Abwehr von Gefahren für die öffentliche Sicherheit od
 zur Wahrung der inneren oder äusseren Sicherheit der Schweiz vorsehen und wenn:
 a.
 
-16
-
 tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person eine
 schwere Straftat plant oder begeht;
-
-N-SIS-Verordnung
-
-362.0
 
 b.
 
@@ -1176,7 +1185,7 @@ Straftaten oder zu erheblichen Gefahren nach Absatz 2 bestehen.
 
 5 Als schwere Straftaten im Sinne der Absätze 2 und 4 gelten die Straftaten nach
 
-Artikel 286 Absatz 2 der Strafprozessordnung43.
+Artikel 286 Absatz 2 der Strafprozessordnung46.
 Art. 34
 
 Massnahmen
@@ -1184,6 +1193,9 @@ Massnahmen
 1 Die zuständigen Behörden können folgende Informationen, die sie anlässlich von
 
 polizeilichen Überprüfungen erhoben haben, über das SIRENE-Büro an den ausschreibenden Schengen-Staat übermitteln lassen:
+
+46
+
 a.
 
 Ort, Zeit und Anlass der Kontrolle;
@@ -1196,6 +1208,14 @@ c.
 
 Begleitpersonen oder Insassen des Fahrzeugs, Wasserfahrzeugs oder Luftfahrzeugs, bei denen begründeterweise davon ausgegangen werden kann,
 dass sie mit der betreffenden Person in Verbindung stehen;
+
+SR 312.0
+
+17
+
+362.0
+
+Polizeikoordination und Dienstleistungen
 
 d.
 
@@ -1217,16 +1237,6 @@ strierungen oder gezielte Kontrollen vornehmen kann.
 
 tionen im Sinne einer verdeckten Registrierung zu übermitteln, sofern die Behörde
 verdeckte Registrierungen vornehmen darf.
-
-43
-
-SR 312.0
-
-17
-
-362.0
-
-Polizeikoordination und Dienstleistungen
 
 6. Abschnitt:
 Sachausschreibungen zur Sicherstellung oder Beweissicherung
@@ -1280,6 +1290,12 @@ Bei einem Treffer stimmt das SIRENE-Büro die erforderlichen Massnahmen mit
 dem SIRENE-Büro des ausschreibenden Schengen-Staates ab. Zu diesem Zweck
 können auch Personendaten übermittelt werden.
 
+18
+
+N-SIS-Verordnung
+
+362.0
+
 7. Kapitel: Datenbearbeitung, Datensicherheit und Aufsicht
 1. Abschnitt: Datenbearbeitung und -aufbewahrung
 Art. 37
@@ -1293,14 +1309,7 @@ geändert, ergänzt, berichtigt, aktualisiert oder gelöscht werden.
 
 Büro nach Artikel 9 Buchstabe m und Ergänzungen von Ausschreibungen in Fällen
 des Missbrauchs der Identität einer Person nach Artikel 9 Buchstabe n.
-
-18
-
-N-SIS-Verordnung
-
 Art. 38
-
-362.0
 
 Bearbeitung zu anderen Zwecken
 
@@ -1325,7 +1334,7 @@ zur Verhütung einer schweren Straftat.
 
 3 Als schwere Straftaten im Sinne von Absatz 2 Buchstabe c gelten die Straftaten
 
-nach Artikel 286 Absatz 2 der Strafprozessordnung44.
+nach Artikel 286 Absatz 2 der Strafprozessordnung47.
 Art. 39
 
 Qualität der Daten
@@ -1341,8 +1350,20 @@ wurden, so ist dies dem SIRENE-Büro unverzüglich mitzuteilen; die diesbezügli
 oder eine unrechtmässige Bearbeitung erfolgte, so informiert das SIRENE-Büro
 unverzüglich die für die Ausschreibung zuständige Behörde. Diese nimmt die erforderlichen Anpassungen im ZEMIS oder im RIPOL vor. Bei einer eingehenden
 Ausschreibung leitet das SIRENE-Büro dem ausschreibenden Schengen-Staat die
-Information innerhalb von zehn Tagen weiter.45
+Information innerhalb von zehn Tagen weiter.48
+
+47
+48
+
+SR 312.0
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+19
+
+362.0
 Art. 40
+
+Polizeikoordination und Dienstleistungen
 
 Unterscheidung von Personen mit ähnlichen Merkmalen
 
@@ -1357,19 +1378,6 @@ Person tatsächlich um die bereits ausgeschriebene handelt, so wendet das SIRENE
 
 nen handelt, so müssen der neuen Ausschreibung die erforderlichen Informationen
 zur Verhinderung einer falschen Identifizierung hinzugefügt werden.
-
-44
-45
-
-SR 312.0
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-19
-
-362.0
-
-Polizeikoordination und Dienstleistungen
-
 Art. 41
 
 Mehrfachausschreibungen
@@ -1380,7 +1388,7 @@ Ausschreibung sein.
 2 Wird bei der Ausschreibung einer Person oder Sache festgestellt, dass diese bereits
 
 Gegenstand einer ausgehenden Ausschreibung ist, so ermittelt das SIRENE-Büro
-den Vorrang der Ausschreibungen anhand des SIRENE-Handbuchs46 und nach
+den Vorrang der Ausschreibungen anhand des SIRENE-Handbuchs49 und nach
 Rücksprache mit den ausschreibenden Behörden.
 3 Wird bei der Ausschreibung einer Person festgestellt, dass diese bereits Gegen-
 
@@ -1405,8 +1413,18 @@ Genehmigung vorliegt.
 Zwecken verwendet werden:
 a.
 
+49
+
+20
+
 um die Unterscheidung zwischen der Person, deren Identität missbraucht
 wurde, und der tatsächlich ausgeschriebenen Person zu ermöglichen;
+
+Siehe Fussnote zu Art. 8 Abs. 1.
+
+362.0
+
+N-SIS-Verordnung
 
 b.
 
@@ -1417,11 +1435,6 @@ wurde.
 3 Zu Personen, deren Identität missbraucht wurde, dürfen ausschliesslich die folgen-
 
 den Personendaten erfasst und bearbeitet werden:
-
-46
-
-20
-
 a.
 
 Nachnamen und Vornamen, Geburtsnamen und frühere Namen sowie Aliasnamen;
@@ -1450,12 +1463,6 @@ g.
 
 Staatsangehörigkeiten;
 
-Siehe Fussnote zu Art. 8 Abs. 1.
-
-362.0
-
-N-SIS-Verordnung
-
 h.
 
 Nummern und Ausstellungsdaten von Ausweisen.
@@ -1483,7 +1490,7 @@ einem Jahr automatisch gelöscht.
 
 hörden und, für Ausschreibungen von Drittstaatsangehörigen zur Einreise- und
 Aufenthaltsverweigerung, das SEM werden mit einem Vorlauf von vier Monaten
-automatisch auf die im System programmierte Löschung hingewiesen.47
+automatisch auf die im System programmierte Löschung hingewiesen.50
 4 Das SIRENE-Büro prüft in Absprache mit der im RIPOL ausschreibenden Behör-
 
 de die Erforderlichkeit einer Verlängerung, bevor die Ausschreibung automatisch
@@ -1492,6 +1499,16 @@ gelöscht wird.
 
 lich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
 6 Im Fall einer Verlängerung gelten die Absätze 1–3 entsprechend.
+
+50
+
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+21
+
+362.0
+
+Polizeikoordination und Dienstleistungen
 
 Art. 44
 
@@ -1510,16 +1527,6 @@ werden spätestens nach zehn Jahren automatisch gelöscht.
 
 lich ist. Voraussetzung dafür ist eine individuelle Bewertung; diese ist zu protokollieren.
 5 Im Fall einer Verlängerung gelten die Absätze 1–3 entsprechend.
-
-47
-
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-21
-
-362.0
-
-Polizeikoordination und Dienstleistungen
 
 Art. 45
 
@@ -1560,9 +1567,20 @@ Datenaustausch mit Europol und Eurojust
 den Artikeln 23, 32 und 34 in das SIS eingegebenen Daten. Die Bearbeitung der
 durch die Abfrage im SIS eingeholten Informationen unterliegt der Zustimmung der
 ausschreibenden Behörde. Die Bearbeitung muss nach Massgabe des Abkommens
-vom 24. September 200448 zwischen der Schweizerischen Eidgenossenschaft und
+vom 24. September 200451 zwischen der Schweizerischen Eidgenossenschaft und
 dem Europäischen Polizeiamt erfolgen. Europol kann die Schweiz um weitere
 Informationen ersuchen, sofern die Ausschreibung von der Schweiz ausgeht.
+
+51
+
+22
+
+SR 0.362.2
+
+N-SIS-Verordnung
+
+362.0
+
 2 Die
 
 nationalen Mitglieder von Eurojust und die sie unterstützenden Personen
@@ -1583,16 +1601,6 @@ Archivierung
 
 Löschung bestimmten Daten und die dazugehörigen Unterlagen zur Archivierung
 an:
-48
-
-22
-
-SR 0.362.2
-
-N-SIS-Verordnung
-
-362.0
-
 a.
 
 Daten zu ausgehenden Ausschreibungen;
@@ -1633,8 +1641,18 @@ Ausschreibungen, deren Erfassungsdauer verlängert worden ist.
 SIRENE-Büro die für die Erstellung der Statistiken benötigten Daten.
 3 Im
 
-Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen49
+Rahmen der Meldepflichten nach den Schengen-Assoziierungsabkommen52
 können die Statistiken den Organen der EU bekannt gegeben werden.
+
+52
+
+Diese Abk. sind in Anhang 1 aufgeführt.
+
+23
+
+362.0
+
+Polizeikoordination und Dienstleistungen
 
 2. Abschnitt: Rechte der Betroffenen
 Art. 50
@@ -1663,17 +1681,6 @@ Behörden.
 seit Eingang ihres Gesuchs zu informieren. Kann die Auskunft nicht innert dieser
 Frist erfolgen, so ist die Person darüber in Kenntnis zu setzen. Die Auskunft hat
 jedoch spätestens 60 Tage nach Stellung des Auskunftsgesuchs zu erfolgen.
-
-49
-
-Diese Abk. sind in Anhang 1 aufgeführt.
-
-23
-
-362.0
-
-Polizeikoordination und Dienstleistungen
-
 5 Stellt eine Person ein Gesuch um Berichtigung oder Löschung, so ist sie spätestens
 
 drei Monate nach Eingang ihres Gesuchs über die getroffenen Massnahmen zu
@@ -1681,13 +1688,18 @@ informieren.
 Art. 51
 
 Recht auf Information bei der Auferlegung einer Einreise- und
-Aufenthaltsverweigerung50
+Aufenthaltsverweigerung53
 
 1 Drittstaatsangehörige,
 
 die Gegenstand einer Ausschreibung zur Einreise- und
-Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 8 des Bundesgesetzes vom 19. Juni 199251 über den Datenschutz (DSG) genannten Informationen.
+Aufenthaltsverweigerung sind, erhalten von Amtes wegen die in Artikel 8 des Bundesgesetzes vom 19. Juni 199254 über den Datenschutz (DSG) genannten Informationen.
 2 Die Auskunftserteilung nach Absatz 1 kann unterbleiben, wenn:
+
+53
+54
+
+24
 
 a.
 
@@ -1704,12 +1716,19 @@ c.
 
 eine Einschränkung des Rechts auf Information nach Artikel 9 DSG vorgesehen ist.
 
+Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 235.1
+
+N-SIS-Verordnung
+
 Art. 52
+
+362.0
 
 Schadenersatz
 
 Die Haftung für Schäden im Zusammenhang mit dem Betrieb des SIS richtet sich
-nach den Artikeln 19a–19c des Verantwortlichkeitsgesetzes vom 14. März 195852.
+nach den Artikeln 19a–19c des Verantwortlichkeitsgesetzes vom 14. März 195855.
 
 3. Abschnitt:
 Datensicherheit, Datenschutzberatung und Aufsicht über
@@ -1720,36 +1739,18 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach:
 
-50
-51
-52
-53
-54
-
-24
-
 a.
 
-der Verordnung vom 14. Juni 199353 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 199356 zum Bundesgesetz über den Datenschutz;
 
 b.
 
-der Bundesinformatikverordnung vom 9. Dezember 201154;
+der Bundesinformatikverordnung vom 9. Dezember 201157;
 
 c.
 
 den Weisungen des Informatikrates Bund vom 27. September 2004 über die
 Informatiksicherheit in der Bundesverwaltung.
-
-Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-SR 235.1
-SR 170.32
-SR 235.11
-SR 172.010.58
-
-N-SIS-Verordnung
-
-362.0
 
 2 Fedpol legt im Bearbeitungsreglement nach Artikel 3 Absatz 2 die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und
 regelt die automatische Protokollierung der Datenbearbeitung und der Dateneinsicht.
@@ -1792,7 +1793,21 @@ Aufsicht über die Bearbeitung von Daten
 
 1 Die kantonalen Datenschutzbehörden und der Eidgenössische Datenschutz- und
 
-Öffentlichkeitsbeauftragte (EDÖB) arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten aktiv zusammen und sorgen für eine koordinierte Aufsicht über die Bearbeitung von Personendaten.
+Öffentlichkeitsbeauftragte (EDÖB) arbeiten im Rahmen ihrer jeweiligen Zustän55
+56
+57
+
+SR 170.32
+SR 235.11
+SR 172.010.58
+
+25
+
+362.0
+
+Polizeikoordination und Dienstleistungen
+
+digkeiten aktiv zusammen und sorgen für eine koordinierte Aufsicht über die Bearbeitung von Personendaten.
 2 Der EDÖB übt insbesondere die Aufsicht über die Bearbeitung personenbezogener
 
 SIS-Daten aus. Er koordiniert die Aufsichtstätigkeit mit den kantonalen Datenschutzbehörden.
@@ -1811,24 +1826,18 @@ Art. 57
 
 Aufhebung bisherigen Rechts
 
-Die N-SIS-Verordnung vom 7. Mai 200855 wird aufgehoben.
-
-55
-
-[AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18]
-
-25
-
-362.0
+Die N-SIS-Verordnung vom 7. Mai 200858 wird aufgehoben.
 Art. 58
-
-Polizeikoordination und Dienstleistungen
 
 Inkrafttreten
 
 Diese Verordnung tritt am 9. April 2013 in Kraft.
 
+58
+
 26
+
+[AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18]
 
 N-SIS-Verordnung
 
@@ -1850,28 +1859,28 @@ e.
 
 f.
 
-56
-57
-58
 59
 60
 61
+62
+63
+64
 
-Abkommen vom 26. Oktober 200456 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200459 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
-Abkommen vom 26. Oktober 200457 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200460 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-Vereinbarung vom 22. September 201158 zwischen der Europäischen Union
+Vereinbarung vom 22. September 201161 zwischen der Europäischen Union
 sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
 Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
 dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-Übereinkommen vom 17. Dezember 200459 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200462 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-Abkommen vom 28. April 200560 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200563 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-Protokoll vom 28. Februar 200861 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 200864 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands.
@@ -1961,7 +1970,7 @@ B
 
 N-SIS-Verordnung
 
-Anhang 362
+Anhang 365
 (Art. 7 Abs. 2 und 11 Abs. 1)
 
 1
@@ -1996,7 +2005,7 @@ BJ II
 SEM I
 SEM II
 
-62
+65
 
 29
 
@@ -2017,13 +2026,20 @@ Absatz 1 Buchstabe f Ziffer 1
 Im Staatsekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7
 Absatz 1 Buchstabe f Ziffer 2
 
-Bereinigt gemäss Anhang Ziff. 2 der V vom 2. Sept. 2015 (AS 2015 3035) und gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Bereinigt gemäss Anhang Ziff. 2 der V vom 2. Sept. 2015 (AS 2015 3035), gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563) und gemäss Ziff. II der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4615).
 
 362.0
 
 Polizeikoordination und Dienstleistungen
 
-A
+Grenzwachtkorps
+In der Eidgenössischen Zollverwaltung: Hauptabteilung Zollfahndung
+In der Eidgenössischen Zollverwaltung: die Zollstellen
+Innerhalb der Zollstellen: Zollinspektorat Schweizer Flughäfen (BE, BS, ZH)
+Strafverfolgungs-, Gerichts- und Strafvollstreckungsbehörden der Kantone
+Fremdenpolizei, Migrationsamt, regionale und kommunale Ausländerbehörden
+Strassenverkehrsämter
+Schweizerische Vertretungen im Ausland
 
 B
 (A)
@@ -2114,14 +2130,14 @@ A
 
 OAS
 
-b. Personen zur Festnahme zum Zweck
-der Auslieferung
+A
 
 B
 
 SVA
 
-A
+b. Personen zur Festnahme zum Zweck
+der Auslieferung
 
 FREPO
 
@@ -2129,33 +2145,31 @@ A
 
 KAPO
 
-B
+A
 
 EZV III
 
-A
+B
 
 EZV II
-
-NDB
 
 A
 
 EZV I
 
-fedpol VII*
+NDB
 
 A
 
 GWK
 
-fedpol VI
+fedpol VII*
 
 A
 
 SEM II
 
-fedpol V
+fedpol VI
 
 A
 
@@ -2163,12 +2177,18 @@ Ausland
 
 SEM I
 
+fedpol V
+
+A
+
+BJ II
+
 fedpol IV
 
 a. Drittstaatsangehörige zur Einreise- und
 Aufenthaltsverweigerung
 
-BJ II
+BJ I
 
 fedpol III
 
@@ -2182,8 +2202,10 @@ fedpol I
 
 Datenfeldnamen
 
-BJ I
+BA
 
+GWK
+EZV I
 EZV II
 EZV III
 KAPO
@@ -2191,22 +2213,9 @@ FREPO
 SVA
 OAS
 
-Grenzwachtkorps
-In der Eidgenössischen Zollverwaltung: die Sektion Zollfahndung der Zollkreisdirektionen und die Abteilung Strafsachen
-der Oberzolldirektion
-In der Eidgenössischen Zollverwaltung: die Zollstellen
-Innerhalb der Zollstellen: Zollinspektorat Schweizer Flughäfen (BE, BS, ZH)
-Strafverfolgungs-, Gerichts- und Strafvollstreckungsbehörden der Kantone
-Fremdenpolizei, Migrationsamt, regionale und kommunale Ausländerbehörden
-Strassenverkehrsämter
-Schweizerische Vertretungen im Ausland
-
-BA
-
-GWK
-EZV I
-
 1. Personenausschreibungen
+
+2. Sachausschreibungen
 
 30
 
@@ -2296,6 +2305,8 @@ A
 
 N-SIS-Verordnung
 
+31
+
 EZV III
 
 KAPO
@@ -2304,76 +2315,9 @@ A
 
 A
 
-B
-
-OAS
-
-EZV II
-
 A
-
-Ausland
-
-SVA
-
-EZV I
-
-A
-
-FREPO
-
-GWK
-
-A
-
-SEM II
-
-BA
-
-A
-
-SEM I
-
-NDB
-
-A
-
-BJ II
-
-fedpol VII*
 
 B
-
-BJ I
-
-fedpol VI
-
-fedpol V
-
-A
-
-fedpol IV
-
-A
-
-fedpol III
-
-Kantone
-
-fedpol II*
-
-Bund
-
-fedpol I
-
-Datenfeldnamen
-
-2. Sachausschreibungen
-a. Motorfahrzeug mit Hubraum > 50 cm3
-
-31
-
-A
 
 A
 
@@ -2593,8 +2537,6 @@ A
 
 A
 
-A
-
 B
 
 j. Blankodokument
@@ -2687,6 +2629,7 @@ A
 B
 
 A
+A
 
 m. Motorfahrzeug-Kennzeichen
 
@@ -2700,7 +2643,7 @@ B
 
 A
 
-A
+n. Banknote
 
 A
 
@@ -2715,48 +2658,6 @@ A
 A
 
 A
-
-362.0
-
-Polizeikoordination und Dienstleistungen
-
-32
-
-EZV III
-
-KAPO
-
-o. Wertpapiere und Zahlungsmittel
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-p. Sachen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle
-
-A
-
-A
-
-A
-
-B
 
 A
 
@@ -2777,14 +2678,14 @@ A
 A
 
 A
+
+B
 
 OAS
 
 EZV II
 
-B
-
-Ausland
+A
 
 SVA
 
@@ -2804,7 +2705,113 @@ A
 
 SEM I
 
+B
+
+BJ II
+
+BA
+
 A
+
+BJ I
+
+NDB
+
+A
+
+fedpol V
+
+A
+
+fedpol IV
+
+a. Motorfahrzeug mit Hubraum > 50 cm3
+
+fedpol III
+
+fedpol VII*
+
+Ausland
+
+fedpol VI
+
+Kantone
+
+fedpol II*
+
+Bund
+
+fedpol I
+
+Datenfeldnamen
+
+362.0
+
+Polizeikoordination und Dienstleistungen
+
+32
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+FREPO
+
+A
+
+OAS
+
+A
+
+A
+
+Ausland
+
+SVA
+
+A
+
+KAPO
+
+A
+
+EZV III
+
+A
+
+EZV II
+
+B
+
+EZV I
+
+A
+
+GWK
+
+A
+
+SEM II
+
+A
+
+SEM I
+
+p. Sachen zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle
 
 BJ II
 
@@ -2830,7 +2837,7 @@ A
 
 fedpol IV
 
-n. Banknote
+o. Wertpapiere und Zahlungsmittel
 
 fedpol III
 
@@ -2939,7 +2946,7 @@ Kategorie
 Marke
 Modell
 Kaliber
-RFID-set-ID63
+RFID-set-ID66
 RFID-tag-Nummer
 
 2.2.3 Ausweis
@@ -2953,7 +2960,7 @@ Namen
 Vornamen
 Geburtsdatum
 Geschlecht
-63
+66
 
 34
 
