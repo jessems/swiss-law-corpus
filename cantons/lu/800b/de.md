@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3217/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2018)
+vom 22.11.2011 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>1</sup> Zu den sozialpsychiatrischen Leistungen im Sinne von § 6d Absatz 2 des Spitalgesetzes gehören insbesondere die Beratung von Patientinnen und Patienten und Angehörigen sowie die Unterstützung bei der Arbeits- und Wohnungssuche oder bei der Geltendmachung von sozialversicherungsrechtlichen Ansprüchen. Diese Leistungen müssen im Zusammenhang mit einer Behandlung in einem Ambulatorium oder einer Tagesklinik erbracht werden.
 
-<sup>2</sup> Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend ist die mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^8] jenes Jahres, für das die Beteiligung zu leisten ist.
+<sup>2</sup> Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend für den jährlichen Gesamtbetrag der Gemeindebeteiligung ist jeweils die mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^8] im vorangehenden Jahr. \*
 
 # 3 Kantonale Spitäler
 
@@ -177,6 +177,7 @@ G 2011 340
 | Ingress | 09.01.2018 | 01.01.2018 | geändert | G 2018-007 |
 | Titel 2.3 | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 12a | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
+| § 12a Abs. 2 | 06.11.2018 | 01.01.2019 | geändert | G 2018-065 |
 | § 15 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
 | § 15 Abs. 1, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 | § 15 Abs. 1, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
@@ -202,6 +203,7 @@ G 2011 340
 | 09.01.2018 | 01.01.2018 | Ingress | geändert | G 2018-007 |
 | 09.01.2018 | 01.01.2018 | Titel 2.3 | eingefügt | G 2018-007 |
 | 09.01.2018 | 01.01.2018 | § 12a | eingefügt | G 2018-007 |
+| 06.11.2018 | 01.01.2019 | § 12a Abs. 2 | geändert | G 2018-065 |
 
 [^1]: SRL Nr. 800a
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
