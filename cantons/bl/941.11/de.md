@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17910/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/17912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2018)
+Vom 20. März 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -37,8 +37,7 @@ d.
 Personalien und Strafregisterauszug der für die Leitung der Institution
 verantwortlichen Person;
 e.
-Personalien, Qualifikation und Strafregisterauszug der für die Pflege
-fachlich verantwortlichen Person sowie deren Stellvertretung;
+Personalien, Qualifikation und Strafregisterauszug der für die Pflege fachlich verantwortlichen Person sowie deren Stellvertretung;
 f.
 Stellenplan inklusive Angaben zu Stellenprozenten und Qualifikation des
 Personals;
@@ -74,7 +73,7 @@ Bewilligungsgesuch für ambulante Einrichtungen
 1
 Das Gesuch um Erteilung einer Betriebsbewilligung für eine Organisation der
 spitalexternen Krankenpflege (Spitex) oder einer intermediären Einrichtung
-nach dem Altersbetreuungs-und Pflegegesetz 1) muss folgende Angaben und
+nach dem Altersbetreuungs-und Pflegegesetz 2) muss folgende Angaben und
 Unterlagen enthalten:
 a.
 Angaben über die Rechtsform der Organisation sowie gegebenenfalls
@@ -86,8 +85,7 @@ Betreuungs- und Pflegekonzept;
 d.
 Personalien und aktueller Strafregisterauszug der für die Leitung der Institution verantwortlichen Person;
 e.
-Personalien, Qualifikation und Strafregisterauszug der für die Pflege
-fachlich verantwortlichen Person sowie deren Stellvertretung;
+Personalien, Qualifikation und Strafregisterauszug der für die Pflege fachlich verantwortlichen Person sowie deren Stellvertretung;
 f.
 Stellenplan inklusive Angaben zu Stellenprozenten und Qualifikationen
 des Personals;
@@ -114,11 +112,8 @@ weitere Unterlagen einzufordern, eine Inspektion durchzuführen oder externe
 Fachexpertinnen und -experten beizuziehen.
 3
 Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung vorliegt.
-§ 4
 
-Pflegefachverantwortliche Person
-
-1) GS 2018.005, SGS 941
+2) GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -128,27 +123,26 @@ GS 2018.020
 
 941.11
 
+§ 4
+Pflegefachverantwortliche Person
 1
-
 Die für die Pflege fachverantwortliche Person sowie deren Stellvertretung
 muss die fachlichen Voraussetzungen für eine Berufsausübung in eigener
 fachlicher Verantwortung als Pflegefachfrau oder Pflegefachmann erfüllen, vertrauenswürdig sein sowie psychisch und physisch Gewähr für eine einwandfreie Berufsausübung bieten.
 2
 Die für die Pflege fachverantwortliche Person sowie deren Stellvertretung
 müssen gesamthaft über so viele Stellenprozente verfügen, dass die fachliche
-Abdeckung über die gesamthafte Betriebszeit gesichert ist. Bei stationären
-Einrichtungen sind mindestens 150 Stellenprozente, bei ambulanten und intermediären Einrichtungen mindestens 80 Stellenprozente erforderlich. In begründeten Fällen, insbesondere bei kleineren Institutionen, kann die Direktion Ausnahmen bewilligen.
+Abdeckung über die gesamthafte Betriebszeit gesichert ist. Bei stationären Einrichtungen sind mindestens 150 Stellenprozente, bei ambulanten und intermediären Einrichtungen mindestens 80 Stellenprozente erforderlich. In begründeten Fällen, insbesondere bei kleineren Institutionen, kann die Direktion Ausnahmen bewilligen.
 § 5
 Pflegepersonal
 1
-Der Stellenplan und die Einsatzplanung für das Pflege- und Betreuungspersonal müssen in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf das Leistungsangebot der Institution abgestimmt sein. Dabei gelten
-folgende Mindestvoraussetzungen:
+Der Stellenplan und die Einsatzplanung für das Pflege- und Betreuungspersonal müssen in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf das Leistungsangebot der Institution abgestimmt sein. Dabei gelten folgende Mindestvoraussetzungen:
 a.
 Mindestens 40% des Pflege- und Betreuungspersonals müssen über
 einen entsprechenden Berufsabschluss mit Eidgenössischem Fähigkeitszeugnis oder höher verfügen (Fachpersonal).
 b.
-Alle Mitarbeitenden müssen mindestens über einen Grundkurs Pflegehilfe SRK verfügen oder diesen innerhalb 1 Jahres nach Arbeitsaufnahme
-absolviert haben.
+Alle Mitarbeitenden müssen mindestens über einen Grundkurs Pflegehilfe
+SRK verfügen oder diesen innerhalb 1 Jahres nach Arbeitsaufnahme absolviert haben.
 c.
 Ausländische Abschlüsse müssen eidgenössisch anerkannt sein.
 d.
@@ -158,6 +152,15 @@ Alle Mitarbeitenden müssen über gute mündliche und schriftliche
 Deutschkenntnisse (Niveau B1) verfügen oder bereit sein, diese zu erwerben
 f.
 Die Anwesenheit von genügend Fachpersonal muss während den gesamten Betriebszeiten gewährleistet sein.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+4
+
+941.11
+
 § 6
 Qualitätssicherung
 1
@@ -168,21 +171,9 @@ Qualitätskontrollen durchführen lassen:
 a.
 Qualivista beziehungsweise die anwendbaren Teile davon für stationäre
 und intermediäre Leistungsgerbringer;
-1) GS 2018.005, SGS 941
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-4
-
-941.11
-
 b.
-
 Qualitätsmanual des Spitex-Verbandes für ambulante und intermediäre
 Leistungserbringer.
-
 § 7
 Pharmazeutische Versorgung
 1
@@ -204,7 +195,7 @@ der Bewilligung vor oder passt diese, soweit erforderlich, an.
 Datenlieferung
 1
 Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der Direktion
-jährlich unmittelbar nach Beschlussfassung durch das zuständige Organ, spätestens aber bis Ende Mai, den Geschäftsbericht in elektronischer Form einzureichen. Dieser umfasst insbesondere:
+jährlich unmittelbar nach Beschlussfassung durch das zuständige Organ, spätestens aber bis Ende Juni, den Geschäftsbericht in elektronischer Form einzureichen. Dieser umfasst insbesondere: *
 a.
 die Jahresrechnung, bestehend aus Bilanz, Erfolgsrechnung und Anhang;
 b.
@@ -213,10 +204,8 @@ den Jahresbericht.
 Die ambulanten Leistungserbringer (Spitex-Organisationen und Pflegefachpersonen mit Berufsausübungsbewilligung) sind verpflichtet, jährlich bis Ende
 Mai die Kosten- und Leistungsdaten in vorgegebener Form an die Direktion
 einzureichen.
-§ 10
-Statistiken
-1
-Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständigen Behörde jährlich bis zum vorgegebenen Termin die Daten der für sie zutreffenden Statistiken des Bundes in der geforderten Form einzureichen.
+
+1) GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -226,13 +215,30 @@ GS 2018.020
 
 941.11
 
+§ 10
+Statistiken
+1
+Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständigen Behörde jährlich bis zum vorgegebenen Termin die Daten der für sie zutreffenden Statistiken des Bundes in der geforderten Form einzureichen.
+§ 10a * Kostenrechnung und Leistungsstatistik
+1
+Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung und die
+Leistungsstatistik
+gemäss
+den
+Ziff. 7–10
+und
+12
+der
+Erfassungsmethodik der Fachgruppe Monitoring vom Dezember 20181).
+2
+Sie lassen sich die Einhaltung der Erfassungsmethodik durch die Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung
+abgeschlossen haben, ein.
 § 11
 Verspätete oder unvollständige Einreichung
 1
 Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig
-eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für
-Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 20151)
-über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich erheben.
+eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 20152) über die
+Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich erheben.
 
 3 Beiträge an Projekte für betreutes Wohnen und integrierte Versorgung
 § 12
@@ -247,14 +253,27 @@ als Anschubfinanzierung, sofern die Folgefinanzierung gesichert erscheint;
 b.
 zur befristeten Mitfinanzierung eines Pilotprojekts.
 3
-Die Höhe der Beiträge bemisst sich an den Projektkosten, dem Eigenfinan zierungsgrad und der Beteiligung Dritter (Sponsoren, Gemeinwesen etc.).
+Die Höhe der Beiträge bemisst sich an den Projektkosten, dem Eigenfinanzierungsgrad und der Beteiligung Dritter (Sponsoren, Gemeinwesen etc.).
 4
 Es besteht kein Rechtsanspruch auf Beiträge.
 § 13
 Gesuch
 1
 Beitragsgesuche sind der Direktion einzureichen.
+1) https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/
+alter/pflegefinanzierung/pflegefinanzierung-dateien/2018_12_Erfassungsmethodik-APH_definitiv.pdf
+2) GS 2015.088, SGS 143.51
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+6
+
+941.11
+
 2
+
 Das Gesuch muss alle zur Beurteilung notwendigen Unterlagen enthalten,
 insbesondere:
 a.
@@ -274,18 +293,8 @@ und Vertretern des Kantons und der Gemeinden.
 § 15
 Verfahren
 1
-Die Direktion kann Gesuche, die vollständig sind und den Anforderungen entsprechen, der Fachkommission zur fachlichen Beurteilung vorlegen.
-1) GS 2015.088, SGS 143.51
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-941.11
-
-6
+Die Direktion kann Gesuche, die vollständig sind und den Anforderungen ent sprechen, der Fachkommission zur fachlichen Beurteilung vorlegen.
 2
-
 Der Entscheid erfolgt durch die Direktion unter Berücksichtigung der zur Verfügung stehenden finanziellen Mittel.
 
 4 Stationäre Angebote
@@ -308,7 +317,15 @@ ein Konkursverfahren mangels Aktiven eingestellt wurde oder
 d.
 die fehlenden finanziellen Mittel anderweitig nachgewiesen sind.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.020
+
+941.11
+
+7
 5 Schlussbestimmungen
+
 § 18
 Übergangsbestimmung betreffend Betriebsbewilligungen
 1
@@ -320,36 +337,28 @@ Betriebsbewilligung einzuholen.
 § 19
 Übergangsbestimmung betreffend Investitionsbeiträge
 1
-Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investiti onsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes 3)
+Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes 3)
 gelten die §§ 3-9 der Verordnung vom 5. Dezember 2006 4) zum Gesetz über
 die Betreuung und Pflege im Alter in der Fassung vom 1. Januar 2017.
+2
+Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
+§§ 17-21 des Gesetzes vom 20. Oktober 20055) über die Betreuung und Pflege
+im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes 6) mitfinanziert
+worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
+
 1)
 2)
 3)
 4)
+5)
+6)
 
 GS 2018.005, SGS 941
 GS 2018.005, SGS 941
 GS 2018.005, SGS 941
 GS 35.1064, SGS 941.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.020
-
-7
-
-941.11
-
-2
-
-Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
-§§ 17-21 des Gesetzes vom 20. Oktober 20051) über die Betreuung und Pflege
-im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes 2) mitfinanziert
-worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
-
-1) GS 35.0828
-2) GS 2018.005, SGS 941
+GS 35.0828
+GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -380,6 +389,26 @@ Erstfassung
 
 GS 2018.020
 
+06.02.2019
+
+01.01.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.007
+
+06.02.2019
+
+01.01.2019
+
+§ 10a
+
+eingefügt
+
+GS 2019.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -408,6 +437,26 @@ Erlass
 Erstfassung
 
 GS 2018.020
+
+§ 9 Abs. 1
+
+06.02.2019
+
+01.01.2019
+
+geändert
+
+GS 2019.007
+
+§ 10a
+
+06.02.2019
+
+01.01.2019
+
+eingefügt
+
+GS 2019.007
 
 * Änderungstabellen am Schluss des Erlasses
 
