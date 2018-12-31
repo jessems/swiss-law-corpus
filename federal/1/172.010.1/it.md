@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° novembre 2018)
+del 25 novembre 1998 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47, 57c capoverso 2 e 57g capoverso 1 della legge del
@@ -843,7 +843,7 @@ e.
 titolo;
 
 f.41 relazioni d’interesse;
-g.42 Cantone secondo l’indirizzo di corrispondenza.
+
 39
 40
 41
@@ -860,6 +860,7 @@ Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+g.42 Cantone secondo l’indirizzo di corrispondenza.
 3 ...43
 4 I dati possono essere consultati in linea dalla nomina a membro sino alle dimissioni
 della persona interessata.
@@ -917,7 +918,6 @@ categoria S2: le commissioni la cui attività richiede elevate conoscenze specia
 c.
 
 categoria S1: le commissioni la cui attività richiede elevate conoscenze specialistiche generali e che hanno compiti consultivi.
-
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4813).
 Abrogato dal n. I dell’O del 9 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4813).
 Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
@@ -2327,7 +2327,6 @@ Incaricato federale della protezione dei dati e della trasparenza
 (IFPDT)
 Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT)
 2.2 Enti, istituti e fondazioni autonomi sul piano giuridico:
-Nessuno
 
 100
 
@@ -2347,13 +2346,16 @@ dalla correzione del 28 dic. 2012 (RU 2012 7499), dalla correzione del 15 gen. 2
 4043), dal n. II 1 dell’all. 2 all’O del 29 mar. 2017 sulle strutture dell’esercito (RU 2017
 2307) e dal n. 2 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
 informative (RU 2017 4231), dal n. II 2 dell’all. 2 all’O del 15 set. 2017 sull’alcol (RU
-2017 5161) e dal n. 1 dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU
-2017 6607).
+2017 5161), dal n. 1 dell’all. all’O del 15 nov. 2017 (RU 2017 6607), dal n. II 1 dell’all. 6
+all’O del 21 set. 2018 sui medicamenti (RU 2018 3577), dal n. II dell’O del 7 nov. 2018
+(RU 2018 4573) e dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018
+4737).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+Nessuno
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
@@ -2398,7 +2400,6 @@ Direcziun dals affars europeics (DAE)
 Direction des ressources (DR)
 Direzione delle risorse (DR)
 Direcziun da resursas (DR)
-
 35
 
 172.010.1
@@ -2484,10 +2485,14 @@ Museum naziunal svizzer (MNS)
 Pro Helvetia
 Pro Helvetia
 Pro Helvetia
-2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic, Institut suisse des produits thérapeutiques
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Swissmedic, Institut svizzer per products terapeutics
+2.2.3 Schweizerisches Heilmittelinstitut (Swissmedic)
+Institut suisse des produits thérapeutiques (Swissmedic)
+Istituto svizzero per gli agenti terapeutici (Swissmedic)
+Institut svizzer per products terapeutics (Swissmedic)
+2.2.4 Compenswiss (Ausgleichsfonds AHV/IV/EO)
+compenswiss (Fonds de compensation AVS/AI/APG)
+compenswiss (Fondi di compensazione AVS/AI/IPG)
+Compenswiss …
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
@@ -2742,13 +2747,13 @@ Organizzazione del Governo e dell’Amministrazione. O
 Confederazione:
 Nessuna
 
-VI. Eidgenössisches Departement für Wirtschaft, Bildung und Forschung
-(WBF)
-Département fédéral de l'économie, de la formation et de la recherche
-(DEFR)
-Dipartimento federale dell’economia, della formazione e della ricerca
-(DEFR)
-Departament federal d'economia, furmaziun e retschertga (DEFR)
+VI. Eidgenössisches Departement für Wirtschaft,
+Bildung und Forschung (WBF)
+Département fédéral de l’économie, de la formation et
+de la recherche (DEFR)
+Dipartimento federale dell’economia, della formazione e
+della ricerca (DEFR)
+Departament federal d’economia, furmaziun e retschertga (DEFR)
 1.
 
 Unità amministrative dell’Amministrazione federale centrale:
@@ -2793,6 +2798,10 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
+1.9 Bundesamt für Zivildienst (ZIVI)
+Office fédéral du service civil (CIVI)
+Ufficio federale del servizio civile (CIVI)
+Uffizi federal dal servetsch civil (CIVI)
 2.
 
 Unità amministrative dell’Amministrazione federale
@@ -2819,11 +2828,6 @@ Assurance suisse contre les risques à l’exportation
 Assicurazione svizzera contro i rischi delle esportazioni
 (ASRE)
 Assicuranza svizra cunter las ristgas da l’export (ASRE)
-2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
-(EHB)
-Institut fédéral des hautes études en formation professionnelle (IFFP)
-Istituto universitario federale per la formazione professionale (IUFFP)
-Institut federal da scola auta per la furmaziun professiunala (IFFP)
 
 44
 
@@ -2831,6 +2835,11 @@ Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+2.2.4 Eidgenössisches Hochschulinstitut für Berufsbildung
+(EHB)
+Institut fédéral des hautes études en formation professionnelle (IFFP)
+Istituto universitario federale per la formazione professionale (IUFFP)
+Institut federal da scola auta per la furmaziun professiunala (IFFP)
 2.2.5 Eidgenössische Technische Hochschule Zürich (ETHZ)
 Ecole polytechnique fédérale de Zürich (EPFZ)
 Politecnico federale di Zurigo (PFZ)
@@ -2866,12 +2875,6 @@ Istituto federale per l’approvvigionamento, la depurazione
 e la protezione delle acque (EAWAG)
 Institut federal per provediment, serenaziun e protecziun
 da las auas (EAWAG)
-2.2.11 Schweizerische Agentur für Innovationsförderung (Innosuisse)
-Agence suisse pour l’encouragement de l’innovation
-(Innosuisse)
-Agenzia svizzera per la promozione dell’innovazione
-(Innosuisse)
-Agentura svizra per la promoziun da l’innovaziun (Innosuisse)
 
 45
 
@@ -2879,6 +2882,12 @@ Agentura svizra per la promoziun da l’innovaziun (Innosuisse)
 
 Consiglio federale e Amministrazione federale
 
+2.2.11 Schweizerische Agentur für Innovationsförderung (Innosuisse)
+Agence suisse pour l’encouragement de l’innovation
+(Innosuisse)
+Agenzia svizzera per la promozione dell’innovazione
+(Innosuisse)
+Agentura svizra per la promoziun da l’innovaziun (Innosuisse)
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 2.3.1 Swiss Investment Funds for Emerging Markets
@@ -2913,6 +2922,13 @@ Uffizi federal da traffic (UFT)
 Office fédéral de l’aviation civile (OFAC)
 Ufficio federale dell’aviazione civile (UFAC)
 Uffizi federal d’aviatica civila (UFAC)
+
+46
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 1.4 Bundesamt für Energie (BFE)
 Office fédéral de l’énergie (OFEN)
 Ufficio federale dell’energia (UFE)
@@ -2921,13 +2937,6 @@ Uffizi federal d’energia (UFE)
 Office fédéral des routes (OFROU)
 Ufficio federale delle strade (USTRA)
 Uffizi federal da vias (UVIAS)
-
-46
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 1.6 Bundesamt für Kommunikation (BAKOM)
 Office fédéral de la communication (OFCOM)
 Ufficio federale delle comunicazioni (UFCOM)
@@ -3031,7 +3040,8 @@ del 12 nov. 2014 (promozione e coordinamento del settore universitario svizzero)
 2014 4137), dall’art. 24 cpv. 2 dell’O del 28 nov. 2014 sulle scuole svizzere all’estero
 (RU 2014 4605), dal n. II dell’O del 5 dic. 2014 (RU 2014 4445), dal n. I dell’O del
 1° lug. 2015 (RU 2015 2239), dal n. II dell’O del 9 dic. 2016 (RU 2016 4813), dal n. 1
-dell’all. all’O del 15 nov. 2017 (RU 2017 6607) e dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3475).
+dell’all. all’O del 15 nov. 2017 (RU 2017 6607), dal n. I dell’O del 21 set. 2018 (RU 2018
+3475) e dal n. II dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3843).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -3095,7 +3105,6 @@ Commissione federale del Parco nazionale
 
 DDPS
 
-Commissione federale di vigilanza sull’istruzione aeronautica preparatoria
 Commissione federale degli ingegneri geometri
 
 49

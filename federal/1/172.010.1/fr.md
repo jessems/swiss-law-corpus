@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20181101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er novembre 2018)
+du 25 novembre 1998 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47, 57c, al. 2, et 57g, al. 1, de la loi du 21 mars 1997
@@ -2432,7 +2432,6 @@ Incaricato federale della protezione dei dati e della trasparenza
 Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT)
 2.2 Corporations, établissements et fondations devenus juridiquement
 autonomes:
-Aucun
 
 100
 
@@ -2449,7 +2448,10 @@ du 15 juin 2012 (Réorganisation des départements) (RO 2012 3631), les errata d
 (RO 2015 423), le ch. I de l’O du 7 oct. 2015 (RO 2015 4053), le ch. 2 de l’annexe à
 l’O du 16 août 2017 (RO 2017 4231), le ch. II 1 de l’annexe 2 de l’O du 29 mars 2017 sur
 les structures de l’armée (RO 2017 2307), le ch. II 2 de l’annexe 2 à l’O du 15 sept. 2017
-sur l’alcool (RO 2017 5161) et le ch. 1 de l’annexe à l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+sur l’alcool (RO 2017 5161), le ch. 1 de l’annexe à l’O du 15 nov. 2017 (RO 2017 6607),
+le ch. II 1 de l’annexe 6 à l’O du 21 sept. 2018 (RO 2018 3577), le ch. II de l’O du
+7 nov. 2018 (RO 2018 4573) et le ch. I de l’O du 30 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4737).
 
 35
 
@@ -2457,6 +2459,7 @@ sur l’alcool (RO 2017 5161) et le ch. 1 de l’annexe à l’O du 15 nov. 2017
 
 Conseil fédéral et administration fédérale
 
+Aucun
 2.3 Sociétés anonymes dans lesquelles la Confédération détient une
 participation majoritaire:
 Aucune
@@ -2586,10 +2589,14 @@ Museum naziunal svizzer (MNS)
 Pro Helvetia
 Pro Helvetia
 Pro Helvetia
-2.2.3 Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic, Institut suisse des produits thérapeutiques
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Swissmedic, Institut svizzer per products terapeutics
+2.2.3 Schweizerisches Heilmittelinstitut (Swissmedic)
+Institut suisse des produits thérapeutiques (Swissmedic)
+Istituto svizzero per gli agenti terapeutici (Swissmedic)
+Institut svizzer per products terapeutics (Swissmedic)
+2.2.4 Compenswiss (Ausgleichsfonds AHV/IV/EO)
+compenswiss (Fonds de compensation AVS/AI/APG)
+Compenswiss (Fondi di compensazione AVS/AI/IPG)
+Compenswiss …
 2.3 Sociétés anonymes dans lesquelles la Confédération détient
 une participation majoritaire:
 Aucune
@@ -2899,6 +2906,10 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
+1.9 Bundesamt für Zivildienst (ZIVI)
+Office fédéral du service civil (CIVI)
+Ufficio federale del servizio civile (CIVI)
+Uffizi federal dal servetsch civil (CIVI)
 2. Unités de l’administration fédérale décentralisée:
 2.1 Unités administratives sans personnalité juridique devenues
 autonomes sur le plan organisationnel:
@@ -3109,6 +3120,32 @@ l’assurance-chômage
 Conseil de l’organisation du territoire
 Conseil suisse de la science (CSS)
 
+101
+
+Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. I 2 al. 2
+de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour selon le ch. I de l’O du 21 nov. 2012 (RO 2012 6959), le ch. I de l’O du 30 nov. 2012
+(RO 2012 6961), la correction du 5 fév. 2013 (RO 2013 425), l’art. 12 de l’annexe à l’O
+du 1er mai 2013 sur l’organisation du Point de contact national pour les Principes directeurs de l’OCDE à l’intention des entreprises multinationales et sur sa commission consultative (RO 2013 1313), l’art. 16 ch. 1 de l’O du 26 juin 2013 sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie (RO 2013
+2109), le ch. I de l’O du 23 oct. 2013 (RO 2013 3697), l’art. 62 al. 2 ch. 1 de l’O du 29
+nov. 2013 sur l’encouragement de la recherche et de l’innovation (RO 2013 4593),
+le ch. 1 de l’annexe à l’O du 12 nov. 2014 (Encouragement et coordination des hautes
+écoles; RO 2014 4137), le ch. II de l’O du 5 déc. 2014 (RO 2014 4445), l’art. 24 al. 2 de
+l’O du 28 nov. 2014 sur les écoles suisses à l’étranger (RO 2014 4605), le ch. II de l’O du
+9 déc. 2016 (RO 2016 4813), le ch. 1 de l’annexe à l’O du 15 nov. 2017 (RO 2017 6607),
+le ch. I de l’O du 21 sept. 2018 (RO 2018 3475) et le ch. II de l’O du 17 oct. 2018, en
+vigueur depuis le 1er janv. 2019 (RO 2018 3843).
+
+49
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
+Département
+compétent
+
+Commission
+
 DETEC
 
 Commission fédérale d’experts pour la sécurité biologique
@@ -3121,31 +3158,6 @@ Commission fédérale pour la recherche énergétique
 Commission fédérale de l’hygiène de l’air
 Commission fédérale pour la lutte contre le bruit
 Plate-forme nationale «Dangers naturels»
-
-101
-
-Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. I 2 al. 2
-de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour selon le ch. I de l’O du 21 nov. 2012 (RO 2012 6959), le ch. I de l’O du 30 nov. 2012
-(RO 2012 6961), la correction du 5 fév. 2013 (RO 2013 425), l’art. 12 de l’annexe à l’O
-du 1er mai 2013 sur l’organisation du Point de contact national pour les Principes directeurs de l’OCDE à l’intention des entreprises multinationales et sur sa commission consultative (RO 2013 1313), l’art. 16 ch. 1 de l’O du 26 juin 2013 sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie (RO 2013
-2109), le ch. I de l’O du 23 oct. 2013 (RO 2013 3697), l’art. 62 al. 2 ch. 1 de l’O du 29
-nov. 2013 sur l’encouragement de la recherche et de l’innovation (RO 2013 4593),
-le ch. 1 de l’annexe à l’O du 12 nov. 2014 (Encouragement et coordination des hautes
-écoles; RO 2014 4137), le ch. II de l’O du 5 déc. 2014 (RO 2014 4445), l’art. 24 al. 2 de
-l’O du 28 nov. 2014 sur les écoles suisses à l’étranger (RO 2014 4605), le ch. II de l’O du
-9 déc. 2016 (RO 2016 4813), le ch. 1 de l’annexe à l’O du 15 nov. 2017 (RO 2017 6607)
-et le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018 (RO 2018 3475).
-
-49
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
-Département
-compétent
-
-Commission
 
 DFF
 
@@ -3181,8 +3193,6 @@ Commission
 
 DDPS
 
-Commission fédérale de surveillance de l’instruction aéronautique
-préparatoire
 Commission fédérale des ingénieurs géomètres
 
 DETEC
@@ -3192,6 +3202,17 @@ Commission fédérale du Parc national
 DFAE
 
 Commission d’indemnités étrangères
+
+50
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
+Département
+compétent
+
+Commission
 
 DFI
 
@@ -3208,13 +3229,7 @@ Commission d’examen de médecine humaine
 Commission d’examen de médecine vétérinaire
 Commission d’examen de pharmacie
 
-50
-
-Organisation du gouvernement et de l’administration. O
-
 1.3
-
-172.010.1
 
 Type S1; indemnité journalière: 300 francs
 
@@ -3249,6 +3264,16 @@ Commission fédérale du logement
 Commission fédérale du travail
 Commission fédérale pour les affaires spatiales
 Commission fédérale pour les responsables de la formation
+51
+
+172.010.1
+
+Département compétent
+
+Conseil fédéral et administration fédérale
+
+Commission
+
 professionnelle
 Commission fédérale tripartite pour les affaires de l’OIT
 Commission tripartite fédérale pour les mesures d’accompagnement à la libre circulation des personnes
@@ -3259,7 +3284,6 @@ travail
 Commission fédérale consultative du Point de contact national
 pour les Principes directeurs de l’OCDE à l’intention des
 entreprises multinationales
-
 DETEC
 
 Commission d’experts pour la taxe d’incitation sur les COV
@@ -3270,15 +3294,6 @@ DFAE
 
 Commission consultative de la coopération internationale
 Commission suisse pour l’UNESCO
-51
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
-Département compétent
-
-Commission
 
 DFF
 
@@ -3308,6 +3323,17 @@ Commission fédérale des analyses, moyens et appareils
 Commission fédérale des beaux-arts
 Commission fédérale des médicaments
 Commission fédérale des prestations générales et des principes
+
+52
+
+172.010.1
+
+Organisation du gouvernement et de l’administration. O
+
+Département compétent
+
+Commission
+
 Commission fédérale du cinéma
 Commission fédérale du design
 Commission fédérale pour l’enfance et la jeunesse
@@ -3323,18 +3349,9 @@ Commission fédérale pour les vaccinations
 Commission pour la diffusion de la formation suisse à l’étranger
 Commission fédérale pour la préparation et la gestion en cas de
 pandémie
-
-52
-
-172.010.1
-
-Organisation du gouvernement et de l’administration. O
-
-Département compétent
-
-Commission
-
 DFJP
+
+2.
 
 Commission chargée d’examiner les demandes de subventions
 pour des projets pilotes
@@ -3342,8 +3359,6 @@ Commission fédérale d’experts en matière de registre de
 commerce
 Commission fédérale en matière de poursuite et de faillite
 Commission fédérale des migrations102
-
-2.
 
 Commissions extraparlementaires de suivi du marché: types
 de commission, montant de l’indemnité et département
@@ -3401,6 +3416,32 @@ M2/A
 180 000
 
 150 000
+
+102
+
+La désignation de la commission a été adaptée en application de l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
+
+53
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
+Département Commission extraparlementaire
+compétent
+
+Type
+
+Président
+(100 %)
+en francs
+
+Vice-président Membre
+(100 %)
+(100 %)
+en francs
+en francs
 
 DETEC
 
@@ -3491,22 +3532,22 @@ M1
 
 120 000
 
-102
+54
 
-La désignation de la commission a été adaptée en application de l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
-
-53
+Organisation du gouvernement et de l’administration. O
 
 172.010.1
-
-Conseil fédéral et administration fédérale
-
 Annexe 3103
 
 103
 
-54
-
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Abrogée par le ch. II al. 2 de l’O du
 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
+
+55
+
+172.010.1
+
+56
+
+Conseil fédéral et administration fédérale
