@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/4998/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/5840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausarbeitung der Erlasse
 
 (AER)
 
-vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2011)
+vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -52,6 +52,8 @@ beschliesst:
 - e) die fachliche Begleitung bei der Beschlussfassung;
 - f) die Bereinigung der Texte.
 
+<sup>2</sup> Die Texte werden spätestens dann in der Datenbank der freiburgischen Gesetzgebung erfasst, wenn sie in die Vernehmlassung gegeben werden.
+
 ## 1.2 Verteilung der Zuständigkeiten
 
 ###### Art. 3 Staatsrat
@@ -61,6 +63,8 @@ beschliesst:
 ###### Art. 4 Direktionen
 
 <sup>1</sup> Die Direktionen arbeiten in ihren Zuständigkeitsbereichen die Gesetzgebung aus und treffen die dafür nötigen organisatorischen Vorkehrungen.
+
+<sup>1a</sup> Sie erfassen ihre Gesetzgebungsdaten in den verschiedenen Etappen der Ausarbeitung in der dafür vorgesehenen Informatikanwendung.
 
 <sup>2</sup> Sie sorgen dafür, dass die Gesetzgebung, die sie anzuwenden haben, aktuell bleibt, insbesondere indem sie die Entwicklung des übergeordneten Rechts verfolgen und die nötigen Ausführungsbestimmungen beantragen.
 
@@ -72,7 +76,8 @@ beschliesst:
 
 - a) Sie achtet bei der Erfüllung ihrer Aufgaben darauf, dass die Direktionen ihren Verpflichtungen nachkommen.
 - b) Sie erstellt die Darstellungsmuster für die Texte im Bereich der Rechtsetzung sowie die entsprechenden Richtlinien.
-- c) Sie betreibt ein gemeinsames System für die Verwaltung der Rechtsetzungsvorhaben und erteilt den Direktionen die entsprechenden Weisungen.
+- c) Sie stellt den Direktionen und dem Sekretariat des Grossen Rates eine Informatikanwendung, in der die verschiedenen Etappen des Gesetzgebungsverfahrens festgelegt werden, mit der die Daten bis zur Veröffentlichung verwaltet werden können und mit der, soweit möglich, der Austausch mit den Systemen der computerunterstützten Übersetzung sichergestellt werden kann, zur Verfügung.
+- c1) Sie organisiert den Datenaustausch zwischen dieser Informatikanwendung und der Anwendung zur elektronischen Verwaltung der Geschäfte des Staatsrats und des Grossen Rates.
 - d) …
 - e) Sie kontrolliert die sprachliche Korrektheit der Entwürfe, die ihr im Hinblick auf die Beschlussfassung durch den Staatsrat oder die amtliche Veröffentlichung zugestellt werden.
 
@@ -87,6 +92,22 @@ beschliesst:
 - e) Es erlässt gesetzestechnische Richtlinien.
 
 <sup>2</sup> Es erfüllt ferner die Aufgaben, die ihm die Spezialgesetzgebung, insbesondere im Bereich der amtlichen Publikationen, überträgt, und diejenigen, die sich aus seiner Stellung als zentraler Dienst ergeben.
+
+## 1.2a Form der Erlasse
+
+###### Art. 6a Erlasse des Grossen Rates
+
+<sup>1</sup> Die Form der Erlasse des Grossen Rates wird in der Kantonsverfassung und in den Artikeln 87 und 88 des Grossratsgesetzes vom 6. September 2006 festgelegt.
+
+###### Art. 6b Erlasse der Verwaltungsbehörden
+
+<sup>1</sup> Erlasse des Staatsrats, der Direktionen und der übrigen Verwaltungsbehörden haben die Form der Verordnung.
+
+<sup>2</sup> Erlasse des Staatsrats können jedoch die Form des Reglements haben, insbesondere wenn die Ausführungsbestimmungen eines Gesetzes darin zusammengefasst werden.
+
+###### Art. 6c Erlasse der Gerichtsbehörden
+
+<sup>1</sup> Die Erlasse der Gerichtsbehörden haben in der Regel die Form des Reglements.
 
 ## 1.3 Information
 
@@ -209,7 +230,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktionen sorgen für die Bereinigung der Texte, die vom Staatsrat verabschiedet worden sind. Punktuelle Änderungen, die der Staatsrat beschlossen hat, werden jedoch von der Staatskanzlei eingefügt; diese übermittelt der federführenden Direktion eine elektronische Kopie des geänderten Textes.
 
-<sup>2</sup> Bei Erlassen des Grossen Rates ist dessen Sekretariat für die Bereinigung der Texte zuständig.
+<sup>2</sup> Bei Erlassen des Grossen Rates ist dessen Sekretariat für die Bereinigung der Texte zuständig. Soweit möglich fügt dieses die entsprechenden Daten direkt in die Informatikanwendung nach Artikel 5 Abs. 1 Bst. c ein.
 
 <sup>3</sup> Die Berichtigung offensichtlicher Versehen oder anderer Fehler (Art. 22 und 23 VEG) bleibt vorbehalten.
 
@@ -249,7 +270,7 @@ beschliesst:
 
 ###### Art. 25 Vernehmlassungsunterlagen
 
-<sup>1</sup> Die Vernehmlassungsunterlagen werden in beiden Amtssprachen in Papierform und in elektronischer Form erstellt.
+<sup>1</sup> Die Vernehmlassungsunterlagen werden in beiden Amtssprachen erstellt.
 
 <sup>2</sup> Sie umfassen in der Regel:
 
@@ -258,7 +279,7 @@ beschliesst:
 - c) einen erläuternden Bericht;
 - d) das Verzeichnis der Adressaten.
 
-<sup>3</sup> Sind die Unterlagen umfangreich, so kann die Direktion die Zahl der verteilten Exemplare begrenzen oder gewisse Dokumente nur in elektronischer Form zugänglich machen.
+<sup>3</sup> Das Vernehmlassungsverfahren wird so weit wie möglich auf elektronischem Weg durchgeführt. Den Vernehmlassungsadressaten werden die Dokumente auf Verlangen aber in gedruckter Form zugeschickt.
 
 ###### Art. 26 Ankündigung
 
@@ -268,7 +289,7 @@ beschliesst:
 
 ###### Art. 27 Form der Stellungnahmen
 
-<sup>1</sup> Die Stellungnahmen werden schriftlich und unterzeichnet eingereicht; wenn möglich werden sie zusätzlich in elektronischer Form eingereicht.
+<sup>1</sup> Soweit möglich werden die Stellungnahmen in elektronischer Form verschickt.
 
 <sup>2</sup> Die Kantonsverwaltung reicht ihre Stellungnahmen in der Regel nur auf elektronischem Weg ein. Die Direktionen halten zudem die Vorschriften von Artikel 33 Abs. 3 ein.
 
@@ -326,7 +347,7 @@ beschliesst:
 
 <sup>1</sup> Die Vernehmlassungsfrist beträgt in der Regel vier Wochen. Im Übrigen gilt Artikel 28 sinngemäss.
 
-<sup>2</sup> Die Vernehmlassungsunterlagen bestimmen sich nach Artikel 25 Abs. 2. Das Vernehmlassungsverfahren wird so weit wie möglich auf elektronischem Weg durchgeführt.
+<sup>2</sup> Die Vernehmlassungsunterlagen bestimmen sich nach Artikel 25 Abs. 2. Das Vernehmlassungsverfahren wird nur auf elektronischem Weg durchgeführt.
 
 <sup>3</sup> Die Direktionen geben die Verwaltungseinheiten und Institutionen an, die sie für die Abfassung ihrer Stellungnahme konsultiert haben.
 
@@ -337,6 +358,8 @@ beschliesst:
 ###### Art. 34
 
 <sup>1</sup> Entwürfe zu Erlassen, die nach der Gesetzgebung über die Veröffentlichung der Erlasse amtlich veröffentlicht werden müssen oder können, werden der Staatskanzlei und den betreffenden zentralen Diensten früh genug vor der Verabschiedung unterbreitet, um die Anwendung der Artikel 15 und 16 sicherzustellen.
+
+<sup>2</sup> Für das Erfassen der Texte in der Datenbank der freiburgischen Gesetzgebung ist die Direktion, der die fragliche Behörde unterstellt ist, zuständig.
 
 # 5 Schlussbestimmungen
 
@@ -367,9 +390,9 @@ beschliesst:
 
 ###### Art. 39 Übergangsrecht
 
-<sup>1</sup> Die Staatskanzlei und die Direktionen verfügen über eine Frist von einem Jahr, um die Regeln über die Ankündigung und die Öffentlichkeit der externen Vernehmlassungsverfahren (Art. 26 Abs. 1 und 30) umzusetzen.
+<sup>1</sup> Während einer Übergangsperiode nach dem Inkrafttreten der Änderung vom 27. November 2018 dieses Reglements stellt die Staatskanzlei die Übernahme der Texte in die Informatikanwendung nach Artikel 5 Abs. 1 Bst. c und wenn nötig den Datenaustausch zwischen dieser Anwendung und der Anwendung zur elektronischen Verwaltung der Geschäfte des Staatsrats und des Grossen Rates sicher.
 
-<sup>2</sup> Im Übrigen sind die Regeln über das Vernehmlassungsverfahren nur für die Vernehmlassungen verbindlich, deren Eröffnung nach Inkrafttreten dieses Reglements beschlossen worden ist.
+<sup>2</sup> …
 
 ###### Art. 40 Inkrafttreten
 
@@ -388,15 +411,47 @@ beschliesst:
 | 14.12.2010 | Art. 6 | geändert | 01.01.2011 | 2010_138 |
 | 14.12.2010 | Art. 30 | geändert | 01.01.2011 | 2010_144 |
 | 14.12.2010 | Art. 32 | geändert | 01.01.2011 | 2010_144 |
+| 27.11.2018 | Art. 2 Abs. 2 | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 4 Abs. 1a | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 5 Abs. 1, c) | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 5 Abs. 1, c1) | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Abschnitt 1.2a | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6a | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6b | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6c | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 21 Abs. 2 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 25 Abs. 1 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 25 Abs. 3 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 27 Abs. 1 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 33 Abs. 2 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 34 Abs. 2 | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 39 Abs. 1 | geändert | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 39 Abs. 2 | aufgehoben | 01.01.2019 | 2018_110 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.05.2005 | 01.01.2006 | 2005_053 |
+| Art. 2 Abs. 2 | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4 Abs. 1a | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 5 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 5 Abs. 1, c) | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 5 Abs. 1, c1) | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Abschnitt 1.2a | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6a | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6b | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6c | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 21 Abs. 2 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 25 Abs. 1 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 25 Abs. 3 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 26 | geändert | 16.06.2008 | 01.07.2008 | 2008_062 |
+| Art. 27 Abs. 1 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 28 | geändert | 16.06.2008 | 01.07.2008 | 2008_062 |
 | Art. 30 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 32 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 33 Abs. 2 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 34 Abs. 2 | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 39 Abs. 1 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 39 Abs. 2 | aufgehoben | 27.11.2018 | 01.01.2019 | 2018_110 |

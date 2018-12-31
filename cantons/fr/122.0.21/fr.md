@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/4998/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/5840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'élaboration des actes législatifs
 
 (REAL)
 
-du 24.05.2005 (version entrée en vigueur le 01.01.2011)
+du 24.05.2005 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -52,6 +52,8 @@ Arrête:
 - e) l'accompagnement technique durant la procédure d'adoption;
 - f) la mise au point des textes.
 
+<sup>2</sup> Les textes sont saisis dans la Banque de données de la législation fribourgeoise au plus tard lors de leur mise en consultation.
+
 ## 1.2 Répartition des compétences
 
 ###### Art. 3 Conseil d'Etat
@@ -61,6 +63,8 @@ Arrête:
 ###### Art. 4 Directions
 
 <sup>1</sup> Les Directions assument l'élaboration de la législation dans les domaines relevant de leurs attributions et prennent les mesures d'organisation nécessaires à cet effet.
+
+<sup>1a</sup> Elles saisissent leurs données législatives dans l'application informatique prévue à cet effet aux différentes étapes de leur élaboration.
 
 <sup>2</sup> Elles veillent à l'actualité de la législation qu'elles sont chargées d'appliquer, notamment en suivant l'évolution du droit supérieur et en proposant les dispositions d'application nécessaires.
 
@@ -72,7 +76,8 @@ Arrête:
 
 - a) elle veille, à l'occasion de l'exécution des opérations qui lui incombent, au respect par les Directions de leurs obligations;
 - b) elle établit les modèles de présentation des textes dans le domaine législatif ainsi que les directives y relatives;
-- c) elle gère un système commun de suivi des processus législatifs et donne aux Directions les instructions qui s'y rapportent;
+- c) elle met à la disposition des Directions et du Secrétariat du Grand Conseil une application informatique permettant de gérer le processus d'élaboration des actes, les données relatives à ces derniers et, dans la mesure du possible, les échanges avec les systèmes de traduction assistée par ordinateur;
+- c1) elle organise les échanges de données entre cette application informatique et l'application de gestion informatisée des affaires du Conseil d'Etat et du Grand Conseil;
 - d) …
 - e) elle vérifie la correction linguistique des projets qui lui sont transmis en vue d'adoption par le Conseil d'Etat ou de publication officielle.
 
@@ -87,6 +92,22 @@ Arrête:
 - e) il édicte des directives de technique législative.
 
 <sup>2</sup> Il exerce en outre les attributions que lui octroie la législation spéciale, notamment dans le domaine des publications officielles, et celles qui résultent de son statut de service central.
+
+## 1.2a Forme des actes législatifs
+
+###### Art. 6a Actes du Grand Conseil
+
+<sup>1</sup> La forme des actes du Grand Conseil est fixée par la Constitution cantonale et par les articles 87 et 88 de la loi du 6 septembre 2006 sur le Grand Conseil.
+
+###### Art. 6b Actes des autorités administratives
+
+<sup>1</sup> Les actes législatifs du Conseil d'Etat, des Directions et des autres autorités administratives revêtent la forme d'une ordonnance.
+
+<sup>2</sup> Les actes du Conseil d'Etat peuvent toutefois revêtir la forme d'un règlement, notamment lorsqu'ils groupent les dispositions d'exécution d'une loi.
+
+###### Art. 6c Actes des autorités judiciaires
+
+<sup>1</sup> Les actes législatifs des autorités judiciaires revêtent, en principe, la forme d'un règlement.
 
 ## 1.3 Information
 
@@ -209,7 +230,7 @@ Arrête:
 
 <sup>1</sup> Les Directions assurent la mise au point des textes adoptés par le Conseil d'Etat. Toutefois, l'insertion de modifications ponctuelles décidées par le Conseil d'Etat est faite par la Chancellerie d'Etat; cette dernière remet à la Direction une copie électronique du texte modifié.
 
-<sup>2</sup> La mise au point du texte des actes adoptés par le Grand Conseil relève de son secrétariat.
+<sup>2</sup> La mise au point du texte des actes adoptés par le Grand Conseil relève de son secrétariat. Dans la mesure du possible, celui-ci introduit les données y relatives directement dans l'application informatique mentionnée à l'article 5 al. 1 let. c.
 
 <sup>3</sup> La rectification d'incorrections manifestes ou d'autres erreurs (art. 22 et 23 LPAL) est réservée.
 
@@ -249,7 +270,7 @@ Arrête:
 
 ###### Art. 25 Dossier de consultation
 
-<sup>1</sup> Le dossier de consultation est établi dans les deux langues officielles, sous forme imprimée et sous forme électronique.
+<sup>1</sup> Le dossier de consultation est établi dans les deux langues officielles.
 
 <sup>2</sup> Il comprend d'ordinaire:
 
@@ -258,7 +279,7 @@ Arrête:
 - c) un rapport explicatif;
 - d) la liste des destinataires.
 
-<sup>3</sup> Si le dossier est volumineux, la Direction peut limiter le nombre d'exemplaires distribués ou ne diffuser certains documents que sous forme électronique.
+<sup>3</sup> La consultation a lieu, autant que possible, par voie électronique. Les documents sont toutefois envoyés sous forme imprimée aux destinataires qui le demandent.
 
 ###### Art. 26 Annonce
 
@@ -268,7 +289,7 @@ Arrête:
 
 ###### Art. 27 Forme des réponses
 
-<sup>1</sup> Les réponses sont fournies sous forme imprimée et signées; elles sont, si possible, également fournies sous forme électronique.
+<sup>1</sup> Dans la mesure du possible, les réponses sont envoyées sous forme électronique.
 
 <sup>2</sup> L'administration cantonale fournit d'ordinaire ses réponses uniquement par voie électronique. Les Directions se conforment en outre aux exigences de l'article 33 al. 3.
 
@@ -326,7 +347,7 @@ Arrête:
 
 <sup>1</sup> La durée de la consultation est, d'ordinaire, de quatre semaines. Au surplus, l'article 28 est applicable par analogie.
 
-<sup>2</sup> Le dossier de consultation est constitué conformément à l'article 25 al. 2. La consultation a lieu, autant que possible, par voie électronique.
+<sup>2</sup> Le dossier de consultation est constitué conformément à l'article 25 al. 2. La consultation a lieu uniquement par voie électronique.
 
 <sup>3</sup> Les Directions fournissent la liste des unités ou organismes dont elles ont pris l'avis pour rédiger leur réponse.
 
@@ -337,6 +358,8 @@ Arrête:
 ###### Art. 34
 
 <sup>1</sup> Les projets d'actes qui doivent ou peuvent faire l'objet d'une publication officielle conformément à la législation sur la publication des actes législatifs sont soumis à la Chancellerie d'Etat et aux services centraux concernés suffisamment tôt avant leur adoption pour assurer l'application des articles 15 et 16.
+
+<sup>2</sup> La saisie des textes dans la Banque des données de la législation fribourgeoise incombe à la Direction dont relève l'autorité en question.
 
 # 5 Dispositions finales
 
@@ -367,9 +390,9 @@ Arrête:
 
 ###### Art. 39 Droit transitoire
 
-<sup>1</sup> La Chancellerie d'Etat et les Directions disposent d'un délai d'une année pour mettre en œuvre les règles concernant l'annonce et la publicité des consultations externes (art. 26 al. 1 et 30).
+<sup>1</sup> Pendant la période de transition qui suit l'entrée en vigueur de la modification du 27 novembre 2018 du présent règlement, la Chancellerie d'Etat assure la reprise des textes dans l'application informatique mentionnée à l'article 5 al. 1 let. c et, au besoin, les échanges de données entre cette application et l'application de gestion informatisée des affaires du Conseil d'Etat et du Grand Conseil.
 
-<sup>2</sup> Au surplus, les règles relatives à la consultation ne sont obligatoires que pour les procédures de consultation dont l'ouverture a été décidée après l'entrée en vigueur du présent règlement.
+<sup>2</sup> …
 
 ###### Art. 40 Entrée en vigueur
 
@@ -388,15 +411,47 @@ Arrête:
 | 14.12.2010 | Art. 6 | modifié | 01.01.2011 | 2010_138 |
 | 14.12.2010 | Art. 30 | modifié | 01.01.2011 | 2010_144 |
 | 14.12.2010 | Art. 32 | modifié | 01.01.2011 | 2010_144 |
+| 27.11.2018 | Art. 2 al. 2 | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 4 al. 1a | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 5 al. 1, c) | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 5 al. 1, c1) | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Section 1.2a | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6a | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6b | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 6c | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 21 al. 2 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 25 al. 1 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 25 al. 3 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 27 al. 1 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 33 al. 2 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 34 al. 2 | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 39 al. 1 | modifié | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 39 al. 2 | abrogé | 01.01.2019 | 2018_110 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.05.2005 | 01.01.2006 | 2005_053 |
+| Art. 2 al. 2 | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4 al. 1a | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 5 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 5 al. 1, c) | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 5 al. 1, c1) | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Section 1.2a | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6a | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 6c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 21 al. 2 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 25 al. 1 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 25 al. 3 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 26 | modifié | 16.06.2008 | 01.07.2008 | 2008_062 |
+| Art. 27 al. 1 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 28 | modifié | 16.06.2008 | 01.07.2008 | 2008_062 |
 | Art. 30 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 32 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 33 al. 2 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 34 al. 2 | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 39 al. 1 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 39 al. 2 | abrogé | 27.11.2018 | 01.01.2019 | 2018_110 |
