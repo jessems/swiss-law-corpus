@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/118400/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses catholiques romaines du
 canton de Berne
-du 06.06.2012 (état au 01.01.2018)
+du 06.06.2012 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -148,18 +148,21 @@ Büetigen, de Bühl, de Büren an der Aare, la localité de Busswil (BE)
 de la commune municipale de Lyss, les communes de Diessbach bei
 Büren, de Dotzigen, d'Epsach, d'Erlach, de Finsterhennen, de Gals,
 de Gampelen, de Grossaffoltern, de Hagneck, de Hermrigen, d'Ins,
-de Jens, de Kallnach, de Kappelen, de Leuzigen, de Lüscherz, de
-Lyss, de Meienried, de Merzligen, de Müntschemier, d'Oberwil bei
-Büren, de Radelfingen, de Rüti bei Büren, de Schüpfen, de Seedorf
-(BE), de Siselen, de Studen, de Täuffelen, de Treiten, de Tschugg,
-de Vinelz, de Walperswil, de Wengi et de Worben,
-b
-les communes de l'arrondissement administratif de Biel/Bienne d'Aegerten, de Mörigen, de Scheuren et de Schwadernau.
+de Jens, de Kallnach (sans la localité de Golaten), de Kappelen, de
+Leuzigen, de Lüscherz, de Lyss, de Meienried, de Merzligen, de
+Müntschemier, d'Oberwil bei Büren, de Radelfingen, de Rüti bei Büren, de Schüpfen, de Seedorf (BE), de Siselen, de Studen, de Täuffelen, de Treiten, de Tschugg, de Vinelz, de Walperswil, de Wengi et
+de Worben,
 
 411.31
-Art. A1-4
 
 4
+
+b
+
+les communes de l'arrondissement administratif de Biel/Bienne d'Aegerten, de Mörigen, de Scheuren et de Schwadernau.
+
+Art. A1-4
+
 Région administrative de l'Emmental et de la Haute-Argovie, Arrondissement administratif de la Haute-Argovie
 
 1
@@ -239,10 +242,8 @@ Berne–Neuchâtel, de la limite communale à l'ouest, longeant la ligne
 de chemin de fer vers l'est jusqu'au passage sous voies de la Bümplizstrasse (à l'est de la gare Berne-Bümpliz-nord), le long de la
 Bümplizstrasse (y compris les numéros pairs et impairs) jusqu'à la
 Murtenstrasse, le long de celle-ci jusqu'au croisement de la Stöckackerstrasse;
-b
-également les communes de Ferenbalm, de Frauenkappelen, de
-Golaten, de Gurbrü, de Mühleberg, de Wileroltigen et de Wohlen,
-sans les localités d'Uettligen et d'Oberdettigen.
+b * également les communes de Ferenbalm, de Frauenkappelen, la localité de Golaten de la commune de Kallnach, les communes de
+Gurbrü, de Mühleberg, de Wileroltigen et de Wohlen, sans les localités d'Uettligen et d'Oberdettigen.
 14.5 Kirchgemeinde Bruderklaus, Bern (paroisse St-Nicolas): Elle comprend
 a
 la partie de la ville située sur la rive droite de l'Aar, sans les territoires
@@ -442,6 +443,14 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
 Elément
 
 Modification
@@ -479,6 +488,10 @@ Art. A1-6 al. 1,
 Art. A1-6 al. 2, 15.
 Art. A1-7 al. 1,
 17., b
+Art. A1-3 al. 1, 9.,
+a
+Art. A1-6 al. 1,
+14.4, b
 
 première version
 modifié
@@ -542,6 +555,14 @@ modifié
 17-062
 17-062
 
+modifié
+
+18-100
+
+modifié
+
+18-100
+
 11
 
 411.31
@@ -573,10 +594,14 @@ Art. A1-2 al. 1, 7.,
 b
 Art. A1-3 al. 1, 9.,
 a
+Art. A1-3 al. 1, 9.,
+a
 Art. A1-5 al. 1,
 12., a
 Art. A1-5 al. 1,
 12., b
+Art. A1-6 al. 1,
+14.4, b
 Art. A1-6 al. 1,
 14.8, a
 Art. A1-6 al. 1,
@@ -616,6 +641,14 @@ modifié
 
 13-97
 
+28.11.2018
+
+01.01.2019
+
+modifié
+
+18-100
+
 28.10.2015
 
 01.01.2016
@@ -631,6 +664,14 @@ modifié
 modifié
 
 13-97
+
+28.11.2018
+
+01.01.2019
+
+modifié
+
+18-100
 
 13.11.2013
 
