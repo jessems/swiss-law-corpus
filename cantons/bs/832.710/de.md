@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4531/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Mai 2018)
+Vom 12. Dezember 1989 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ## (I.)VIII. Beträge für den allgemeinen Lebensbedarf für kantonale Beihilfe an zu Hause Wohnende \*
 
-###### § 12 \*
+###### § 12
 
 <sup>1</sup> Die Beträge für den allgemeinen Lebensbedarf für die kantonale Beihilfe an zu Hause Wohnende gemäss § 18 EG/ELG belaufen sich auf:
 
@@ -107,7 +107,7 @@ beschliesst:
   -  1. und 2. Kind je
   -  3. und 4. Kind je
   -  5. und weitere Kinder je
-- c) Waisen
+- c) \* Waisen
 
 ## (I.)IX. Pflegebeihilfe
 
@@ -231,7 +231,6 @@ KB 30.12.1989
 | 09.12.2008 | 01.01.2009 | § 7 Abs. 2 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 15 Abs. 2 | eingefügt | - |
 | 20.12.2011 | 01.01.2012 | Titel (I.)VIII. | eingefügt | - |
-| 09.12.2014 | 01.01.2015 | § 12 | totalrevidiert | - |
 | 29.11.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | KB 29.12.2016 |
 | 27.06.2017 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 13.09.2017 |
 | 27.06.2017 | 01.07.2017 | § 8 Abs. 1 | geändert | KB 13.09.2017 |
@@ -248,6 +247,15 @@ KB 30.12.1989
 | 24.04.2018 | 01.05.2018 | § 16 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 17 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 19 | aufgehoben | KB 07.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), aa) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ab) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ac) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ad) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), ba) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bb) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bc) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bd) | geändert | KB 24.11.2018 |
+| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. c) | geändert | KB 24.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -281,7 +289,15 @@ KB 30.12.1989
 | § 10 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
-| § 12 | 09.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 12 Abs. 1, lit. a), aa) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. a), ab) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. a), ac) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. a), ad) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. b), ba) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. b), bb) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. b), bc) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. b), bd) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. c) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
 | § 13 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
