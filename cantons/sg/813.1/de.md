@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.1"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/72173/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/72178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14277"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 813.1
 
 Finanzausgleichsgesetz
-vom 23. September 2007 (Stand 1. Januar 2018)
+vom 23. September 2007 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 24. und 31. Oktober 20061 Kenntnis genommen und
@@ -55,7 +55,9 @@ Kanton und Gemeinden sowie auf andere Änderungen finanzrelevanter Rahmenbedingu
 
 ABl 2006, 3121 ff.
 sGS 111.1.
-Abgekürzt FAG. Vom Kantonsrat erlassen am 24. April 2007, in der Volksabstimmung angenommen und rechtsgültig geworden am 23. September 2007; in Vollzug ab 1. Januar 2008.
+Abgekürzt FAG. Vom Kantonsrat erlassen am 24. April 2007, in der Volksabstimmung
+angenommen und rechtsgültig geworden am 23. September 2007; in Vollzug ab 1. Januar
+2008.
 
 nGS 43–38
 
@@ -121,7 +123,7 @@ der zweijährige Mittelwert.*
 813.1
 Art. 8
 
-Technische Steuerkraf
+Technische Steuerkraft
 
 Der kantonale Durchschnitt der technischen Steuerkraft entspricht dem standardisierten Ertrag, den die Gemeinden insgesamt aus der Einkommens- und Vermögenssteuer, der Quellensteuer, der Gewinn- und Kapitalsteuer, der Grundsteuer,
 der Handänderungssteuer sowie der Grundstückgewinnsteuer je Einwohnerin und
@@ -203,7 +205,7 @@ Art. 14
 b) gewichtete Strassenlänge
 
 Für die Berechnung der gewichteten Strassenlänge sind massgebend:
-a) Strassenklasse nach dem Strassengesetz vom 12. Juni 1988;4
+a) Strassenklasse nach dem Strassengesetz vom 12. Juni 1988; 4
 b) Länge und Höhenlage der Gemeindestrassen;
 c) Länge und Höhenlage der Wege erster Klasse und der Gehwege;
 d) Länge der Kantonsstrassen zweiter Klasse innerhalb der Bauzonen.
@@ -228,22 +230,21 @@ Art. 17*
 
 e) Kürzung
 
-Der Ausgleichsbeitrag wird nach der Regel in Anhang 5 zu diesem Erlass gekürzt.*
+Der Ausgleichsbeitrag wird nach der Regel in Anhang 5 zu diesem Erlass ge kürzt.*
 1
+
+2
 
 4
 5
 
 4
 
+…*
 sGS 732.1.
 sGS 732.1.
 
 813.1
-2
-
-…*
-
 1bis. Soziodemographischer Sonderlastenausgleich*
 Art. 17a*
 
@@ -282,7 +283,11 @@ kantonalen Durchschnitt je Einwohnerin und Einwohner für:
 2.* die Unterbringung bei Pflegeeltern mit einer Bewilligung zur Familienpflege nach Art. 4 der eidgenössischen Verordnung über die Aufnahme
 von Pflegekindern vom 19. Oktober 19778;
 3.* die sozialpädagogische Familienbegleitung im Rahmen der betreuenden
-Sozialhilfe zur Vermeidung von Fremdplatzierungen von Kindern und Jugendlichen;
+Sozialhilfe zur Vermeidung von Fremdplatzierungen von Kindern und
+Jugendlichen;
+b)* …
+c)* der Einwohnerzahl der jeweiligen Gemeinde;
+d)* dem Beitragssatz.
 1
 
 6
@@ -296,9 +301,6 @@ SR 211.222.338.
 5
 
 813.1
-b)* …
-c)* der Einwohnerzahl der jeweiligen Gemeinde;
-d)* dem Beitragssatz.
 Der Beitragssatz beträgt bei einer überdurchschnittlichen Belastung 60 Prozent.*
 1bis
 
@@ -350,13 +352,13 @@ a)* dem Nettoaufwand der jeweiligen Gemeinde für die stationäre Pflege je
 Einwohnerin und Einwohner;
 b)* dem Nettoaufwand für die stationäre Pflege je Einwohnerin und Einwohner
 im kantonalen Durchschnitt;
+c)* der Einwohnerzahl der jeweiligen Gemeinde;
+d)* dem Beitragssatz.
 1
 
 6
 
 813.1
-c)* der Einwohnerzahl der jeweiligen Gemeinde;
-d)* dem Beitragssatz.
 Der Beitragssatz beträgt:*
 a) bei einer überdurchschnittlichen Belastung 60 Prozent;
 b) bei einer unterdurchschnittlichen Belastung 20 Prozent.
@@ -418,14 +420,14 @@ von:*
 a)* der Einwohnerzahl der jeweiligen Gemeinde;
 b)* der gewichteten Zahl der Schülerinnen und Schüler in der Volksschule mit
 Wohnsitz in der jeweiligen Gemeinde;
+c)* dem kantonalen Durchschnitt der Kosten je Schülerin und Schüler in der
+Volksschule;
+d)* dem Beitragssatz.
 1
 
 7
 
 813.1
-c)* dem kantonalen Durchschnitt der Kosten je Schülerin und Schüler in der
-Volksschule;
-d)* dem Beitragssatz.
 Für die Gewichtung der Zahl der Schülerinnen und Schüler in der Volksschule
 sind massgebend:*
 a) der Anteil der 5- bis 14-jährigen Angehörigen nicht deutschsprachiger Staaten
@@ -434,8 +436,7 @@ b) der Anteil der Arbeitslosen an der 15- bis 64-jährigen ständigen Wohnbevöl
 c) der Anteil der 5- bis 14-jährigen Empfängerinnen und Empfänger finanzieller
 Sozialhilfe an der Bevölkerungsgruppe der 5- bis 14-Jährigen;
 d) der Anteil der steuerpflichtigen Haushalte mit unter 15-jährigen Kindern, die
-über ein steuerbares Einkommen unterhalb des ersten Quartils der kantonalen
-Einkommensverteilung verfügen, an der Gesamtzahl der steuerpflichtigen
+über ein steuerbares Einkommen unterhalb des ersten Quartils der kantonalen Einkommensverteilung verfügen, an der Gesamtzahl der steuerpflichtigen
 Haushalte mit unter 15-jährigen Kindern.
 2
 
@@ -577,8 +578,7 @@ Die interkommunale Zusammenarbeit erfolgt freiwillig.
 
 Wenn eine gebotene Zusammenarbeit zwischen Gemeinden unterbleibt, können
 Finanzausgleichsbeiträge und andere Leistungen des Kantons an die betroffenen
-Gemeinden gekürzt werden. Massgebend für die Beitragskürzung sind insbesondere die durch eine unterbliebene Zusammenarbeit bedingten Mehraufwendungen
-dieser und der anderen Gemeinden.
+Gemeinden gekürzt werden. Massgebend für die Beitragskürzung sind insbesondere die durch eine unterbliebene Zusammenarbeit bedingten Mehraufwendungen dieser und der anderen Gemeinden.
 2
 
 Art. 30d*
@@ -600,8 +600,9 @@ Art. 30e*
 
 b) Verpflichtung
 
-Die Regierung kann eine Gemeinde oder mehrere Gemeinden zur Abgeltung besonderer Vorteile verpflichten, wenn eine Gemeinde oder mehrere Gemeinden, die
-im Rahmen einer interkommunalen Zusammenarbeit mit Vorteilsabgeltung Leistungen erbringen, dies beantragen.
+Die Regierung kann eine Gemeinde oder mehrere Gemeinden zur Abgeltung besonderer Vorteile verpflichten, wenn eine Gemeinde oder mehrere Gemeinden,
+die im Rahmen einer interkommunalen Zusammenarbeit mit Vorteilsabgeltung
+Leistungen erbringen, dies beantragen.
 1
 
 Die allenfalls zu verpflichtenden Gemeinden werden vor dem Entscheid angehört.
@@ -716,7 +717,7 @@ Art. 45
 
 b) Besondere Anforderungen
 
-Übersteigt die Gesamtssteuerbelastung einer oder mehrerer Gemeinden den
+Übersteigt die Gesamtsteuerbelastung einer oder mehrerer Gemeinden den
 kantonalen Durchschnitt der Gesamtsteuerbelastung um mehr als 6 Prozent, zeigt
 der Wirksamkeitsbericht zusätzlich auf:
 a) welches die Gründe für die hohen Steuerfüsse in den betreffenden Gemeinden
@@ -769,8 +770,8 @@ Art. 49
 Übergangsausgleich
 a) Grundsatz
 
-Der Übergangsausgleich stellt sicher, dass der II. Nachtrag zum Finanzausgleichsgesetz vom 28. Januar 201410 und der III. Nachtrag zum Finanzausgleichsgesetz
-vom 31. Januar 201711 keine übermässige Erhöhungen des Steuerfusses in Gemeinden mit besonders hoher Steuerbelastung bewirken.*
+Der Übergangsausgleich stellt sicher, dass der II. Nachtrag zum Finanzausgleichsgesetz vom 28. Januar 201410 und der III. Nachtrag zum Finanzausgleichsgesetz vom 31. Januar 201711 keine übermässige Erhöhungen des Steuerfusses in
+Gemeinden mit besonders hoher Steuerbelastung bewirken.*
 1
 
 Er ersetzt den Übergangsausgleich nach Art. 49 bis 53 des Finanzausgleichsgesetzes vom 23. September 200712 in der Fassung vor Erlass des III. Nachtrags zum Finanzausgleichsgesetz vom 31. Januar 201713.*
@@ -785,8 +786,8 @@ Art. 50
 b) Anspruch*
 
 Anspruch auf einen Ausgleichsbeitrag aus dem Übergangsausgleich haben
-Gemeinden, die ohne Ausgleichsbeitrag zur Erfüllung ihrer ordentlichen Aufgaben
-einen Steuerfuss erheben müssten, der den Übergangsausgleichssteuerfuss übersteigt.*
+Gemeinden, die ohne Ausgleichsbeitrag zur Erfüllung ihrer ordentlichen Aufgaben einen Steuerfuss erheben müssten, der den Übergangsausgleichssteuerfuss
+übersteigt.*
 1
 
 2
@@ -843,9 +844,8 @@ Art. 53
 
 2. Bemessung*
 
-Der Ausgleichsbeitrag entspricht der Differenz zwischen den mit der Einkommens- und Vermögenssteuer zu finanzierenden Ausgaben, die zur Erfüllung der
-ordentlichen Aufgaben notwendig sind, und dem Steuerertrag bei Anwendung des
-Übergangsausgleichssteuerfusses.*
+Der Ausgleichsbeitrag entspricht der Differenz zwischen dem mit der Einkommens- und Vermögenssteuer zu finanzierenden Aufwand der ersten Stufe der Erfolgsrechnung, der zur Erfüllung der ordentlichen Aufgaben notwendig ist, und
+dem Steuerertrag bei Anwendung des Übergangsausgleichssteuerfusses.*
 1
 
 Er entspricht ab dem Jahr 2020 höchstens dem Durchschnitt der Übergangsausgleichsbeiträge, die in den vorausgehenden drei Jahren ausgerichtet worden sind.*
@@ -875,23 +875,25 @@ Art. 58
 
 17
 
+Art. 59
+
+18
+
 14
 15
 16
 17
+18
 
 14
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 813.1
-Art. 59
-
-18
-
 Art. 60
 
 19
@@ -928,9 +930,9 @@ Art. 64a*
 
 c) des III. Nachtrags vom 31. Januar 201722
 
-Während drei Jahren nach Vollzugsbeginn dieses Nachtrags steht den Gemeinden
-weiterhin der partielle Steuerfussausgleich nach Art. 31 bis 33 und Art. 35 bis 40
-sowie Anhang 4 des Finanzausgleichgesetzes vom 23. September 200723 in der Fassung vor Vollzugsbeginn dieses Nachtrags zur Verfügung.
+Während drei Jahren nach Vollzugsbeginn dieses Nachtrags steht den Gemeinden weiterhin der partielle Steuerfussausgleich nach Art. 31 bis 33 und Art. 35 bis
+40 sowie Anhang 4 des Finanzausgleichgesetzes vom 23. September 200723 in der
+Fassung vor Vollzugsbeginn dieses Nachtrags zur Verfügung.
 1
 
 Abweichend von Art. 35 Abs. 1 und Anhang 4 des Finanzausgleichgesetzes vom
@@ -940,9 +942,9 @@ Vermögenssteuer zu finanzierenden Ausgaben aus, welche die Gemeinde über der
 Ausgleichsgrenze tätigt:
 a) im ersten Jahr 40 Prozent;
 b) im zweiten Jahr 30 Prozent;
+c) im dritten Jahr 15 Prozent.
 2
 
-18
 19
 20
 21
@@ -950,7 +952,6 @@ b) im zweiten Jahr 30 Prozent;
 23
 24
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 37–72 (sGS 813.1).
@@ -961,10 +962,6 @@ sGS 813.1.
 15
 
 813.1
-c)
-
-im dritten Jahr 15 Prozent.
-
 Art. 65
 1
 
@@ -978,6 +975,18 @@ Vollzug
 Referendum
 
 Dieser Erlass untersteht dem obligatorischen Finanzreferendum. 25
+
+Art. 67*
+
+Übergangsbestimmungen des Nachtrags zum Gemeindegesetz vom 28.
+Juni 2016
+
+Gemeinden mit zusätzlichem Ausgleich wird ein Zehntel der Höhe der Aufwertungsreserve Verwaltungsvermögen zum Zeitpunkt ihrer Bildung vom Ausgleichsbeitrag abgezogen.
+1
+
+Diese Bestimmung gilt während zehn Jahren ab Vollzugsbeginn des Nachtrags
+zum Gemeindegesetz vom 28. Juni 2016 und wird sachgemäss auf die auf dem Gebiet der politischen Gemeinde bestehenden Schulgemeinden angewendet.
+2
 
 25
 
@@ -1027,6 +1036,7 @@ Art. 17c, Abs. 1, a), 3.
 Art. 17c, Abs. 1, b)
 Art. 17c, Abs. 1, c)
 Art. 17c, Abs. 1, d)
+Art. 17c, Abs. 1bis
 
 Änderungstyp
 Grunderlass
@@ -1066,6 +1076,7 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -1172,6 +1183,7 @@ Vollzugsbeginn
 2017-020
 2017-020
 2017-020
+2017-020
 
 31.01.2017
 31.01.2017
@@ -1181,7 +1193,9 @@ Vollzugsbeginn
 31.01.2017
 31.01.2017
 31.01.2017
+31.01.2017
 
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1195,7 +1209,6 @@ Vollzugsbeginn
 
 813.1
 Bestimmung
-Art. 17c, Abs. 1bis
 Art. 17c, Abs. 2
 Art. 17d
 Art. 17d
@@ -1236,11 +1249,11 @@ Art. 19, Abs. 1, a)
 Art. 19, Abs. 1, b)
 Art. 19, Abs. 1, b)
 Art. 19a
+Art. 19b
 
 18
 
 Änderungstyp
-eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -1280,10 +1293,10 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
-2017-020
 2017-020
 2014-037
 2017-020
@@ -1292,14 +1305,12 @@ nGS-Fundstelle
 
 Erlassdatum
 31.01.2017
-31.01.2017
 28.01.2014
 31.01.2017
 28.01.2014
 31.01.2017
 
 Vollzugsbeginn
-01.01.2017
 01.01.2017
 01.01.2014
 01.01.2017
@@ -1376,6 +1387,7 @@ Vollzugsbeginn
 2014-037
 2017-020
 2017-020
+2017-020
 
 31.01.2017
 31.01.2017
@@ -1396,6 +1408,7 @@ Vollzugsbeginn
 28.01.2014
 31.01.2017
 31.01.2017
+31.01.2017
 
 01.01.2017
 01.01.2017
@@ -1414,12 +1427,12 @@ Vollzugsbeginn
 01.01.2014
 01.01.2017
 01.01.2014
+01.01.2017
 01.01.2017
 01.01.2017
 
 813.1
 Bestimmung
-Art. 19b
 Art. 20
 Art. 20
 Art. 20, Abs. 1
@@ -1458,9 +1471,10 @@ Art. 23, Abs. 2
 Art. 24, Abs. 1, b)
 Art. 25, Abs. 1
 Art. 25, Abs. 2
+Art. 25, Abs. 2, a)
+Art. 25, Abs. 2, b)
 
 Änderungstyp
-eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 geändert
@@ -1499,14 +1513,13 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
-2017-020
 2014-037
 
 Erlassdatum Vollzugsbeginn
-31.01.2017
-01.01.2017
 28.01.2014
 01.01.2014
 
@@ -1596,6 +1609,8 @@ Erlassdatum Vollzugsbeginn
 2014-037
 2017-020
 2017-020
+2017-020
+2017-020
 
 28.01.2014
 31.01.2017
@@ -1614,6 +1629,8 @@ Erlassdatum Vollzugsbeginn
 28.01.2014
 31.01.2017
 31.01.2017
+31.01.2017
+31.01.2017
 
 01.01.2014
 01.01.2017
@@ -1630,6 +1647,8 @@ Erlassdatum Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 
@@ -1637,8 +1656,6 @@ Erlassdatum Vollzugsbeginn
 
 813.1
 Bestimmung
-Art. 25, Abs. 2, a)
-Art. 25, Abs. 2, b)
 Art. 25, Abs. 3
 Art. 28
 Art. 29
@@ -1678,12 +1695,12 @@ Art. 50, Abs. 1
 Art. 50, Abs. 2
 Art. 51
 Art. 51, Abs. 1
+Art. 51, Abs. 2
+Art. 51, Abs. 2
 
 20
 
 Änderungstyp
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1723,10 +1740,10 @@ geändert
 aufgehoben
 Artikeltitel geändert
 geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
-2017-020
-2017-020
 2017-020
 2014-037
 2014-037
@@ -1765,8 +1782,6 @@ nGS-Fundstelle
 
 Erlassdatum
 31.01.2017
-31.01.2017
-31.01.2017
 28.01.2014
 28.01.2014
 28.01.2014
@@ -1804,8 +1819,6 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2017
-01.01.2017
-01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1854,15 +1867,19 @@ Vollzugsbeginn
 01.01.2014
 
 2014-037
+2014-037
+2017-020
 
 28.01.2014
+28.01.2014
+31.01.2017
 
 01.01.2014
+01.01.2014
+01.01.2017
 
 813.1
 Bestimmung
-Art. 51, Abs. 2
-Art. 51, Abs. 2
 Art. 52
 Art. 52, Abs. 1
 Art. 52, Abs. 2
@@ -1872,17 +1889,17 @@ Art. 52, Abs. 2, c)
 Art. 52, Abs. 3
 Art. 53
 Art. 53, Abs. 1
+Art. 53, Abs. 1
 Art. 53, Abs. 2
 Art. 53, Abs. 2
 Art. 53, Abs. 3
 Art. 54
 Art. 64a
+Art. 67
 Anhang 1 - 5
 Anhang 1 - 5
 
 Änderungstyp
-geändert
-aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -1894,25 +1911,19 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 Name und Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
 2014-037
-2017-020
-2014-037
 
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 28.01.2014
-31.01.2017
-28.01.2014
-
-Vollzugsbeginn
-01.01.2014
-01.01.2017
 01.01.2014
 
 2014-037
@@ -1940,27 +1951,33 @@ Vollzugsbeginn
 01.01.2014
 
 2014-037
+2018-099
 2014-037
 2017-020
 2014-037
 2014-037
 2017-020
+2018-099
 2014-037
 
 28.01.2014
+28.06.2016
 28.01.2014
 31.01.2017
 28.01.2014
 28.01.2014
 31.01.2017
+28.06.2016
 28.01.2014
 
 01.01.2014
+01.01.2019
 01.01.2014
 01.01.2017
 01.01.2014
 01.01.2014
 01.01.2017
+01.01.2019
 01.01.2014
 
 2017-020
@@ -1968,44 +1985,6 @@ Vollzugsbeginn
 31.01.2017
 
 01.01.2017
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-43–38
-48–75
-48–75
-48–75
-48–75
-48–75
-48–75
-48–75
-48–75
-48–75
-48–75
-2014-037
-2014-037
-2014-037
-2014-037
-2014-037
-2014-037
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2020,6 +1999,7 @@ Erlassdatum
 29.01.2013
 29.01.2013
 29.01.2013
+28.01.2014
 28.01.2014
 28.01.2014
 28.01.2014
@@ -2045,6 +2025,7 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
 
 Bestimmung
 Erlass
@@ -2064,12 +2045,52 @@ Art. 17b
 Art. 17c
 Art. 17d
 Art. 17e
+Art. 17f
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+43–38
+48–75
+48–75
+48–75
+48–75
+48–75
+48–75
+48–75
+48–75
+48–75
+48–75
+2014-037
+2014-037
+2014-037
+2014-037
+2014-037
+2014-037
+2014-037
 
 21
 
 813.1
 Erlassdatum
-28.01.2014
 28.01.2014
 28.01.2014
 28.01.2014
@@ -2086,10 +2107,8 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Bestimmung
-Art. 17f
 Art. 17g
 Art. 17h
 Art. 17i
@@ -2190,7 +2209,11 @@ Art. 52
 28.01.2014
 28.01.2014
 28.01.2014
+28.01.2014
+28.01.2014
 
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2202,6 +2225,8 @@ Art. 52, Abs. 2
 Art. 52, Abs. 2, a)
 Art. 52, Abs. 2, b)
 Art. 52, Abs. 2, c)
+Art. 52, Abs. 3
+Art. 53
 
 22
 
@@ -2209,7 +2234,6 @@ Art. 52, Abs. 2, c)
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2245,9 +2269,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+Artikeltitel geändert
 
 nGS-Fundstelle
-2014-037
 2014-037
 2014-037
 2014-037
@@ -2286,36 +2311,33 @@ nGS-Fundstelle
 2014-037
 2014-037
 2014-037
+2014-037
+2014-037
 
 813.1
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+
+Vollzugsbeginn
 01.01.2014
-28.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 
 Bestimmung
-Art. 52, Abs. 3
-Art. 53
-
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
 Art. 53, Abs. 1
 Art. 53, Abs. 2
 Art. 53, Abs. 3
 Art. 54
 Anhang 1 - 5
 
+28.06.2016
+28.06.2016
 31.01.2017
 31.01.2017
 31.01.2017
@@ -2338,6 +2360,8 @@ Anhang 1 - 5
 31.01.2017
 31.01.2017
 
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2360,6 +2384,8 @@ Anhang 1 - 5
 01.01.2017
 01.01.2017
 
+Art. 53, Abs. 1
+Art. 67
 Art. 3, Abs. 1, bbis)
 Art. 3, Abs. 1, c)
 Art. 7, Abs. 1, d)
@@ -2393,7 +2419,9 @@ Art. 17c
 31.01.2017
 31.01.2017
 31.01.2017
+31.01.2017
 
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2417,15 +2445,22 @@ Art. 17c, Abs. 1, d)
 Art. 17c, Abs. 1bis
 Art. 17c, Abs. 2
 Art. 17d
+Art. 17e
+
+31.01.2017
+
+01.01.2017
+
+Art. 17e, Abs. 1
 
 Änderungstyp
-aufgehoben
-Artikeltitel geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 Name und Inhalt geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -2458,6 +2493,8 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 2014-037
@@ -2465,8 +2502,10 @@ nGS-Fundstelle
 2014-037
 2014-037
 2014-037
-2014-037
-2014-037
+2018-099
+2018-099
+2017-020
+2017-020
 2017-020
 2017-020
 2017-020
@@ -2503,14 +2542,7 @@ nGS-Fundstelle
 23
 
 813.1
-Erlassdatum Vollzugsbeginn
-31.01.2017
-01.01.2017
-
-Bestimmung
-Art. 17e
-
-31.01.2017
+Erlassdatum
 31.01.2017
 31.01.2017
 31.01.2017
@@ -2524,7 +2556,7 @@ Art. 17e
 31.01.2017
 31.01.2017
 
-01.01.2017
+Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2538,7 +2570,7 @@ Art. 17e
 01.01.2017
 01.01.2017
 
-Art. 17e, Abs. 1
+Bestimmung
 Art. 17e, Abs. 1, a)
 Art. 17e, Abs. 1, a), 1.
 Art. 17e, Abs. 1, a), 2.
@@ -2631,16 +2663,26 @@ Art. 20, Abs. 3
 Art. 20a
 
 31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
 
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 
 Art. 20a, Abs. 1
+Art. 20a, Abs. 1, a)
+Art. 20a, Abs. 1, b)
+Art. 20a, Abs. 1, c)
+Art. 20a, Abs. 1, d)
 
 24
 
 Änderungstyp
-Artikeltitel geändert
-geändert
 geändert
 eingefügt
 eingefügt
@@ -2678,6 +2720,10 @@ eingefügt
 eingefügt
 Artikeltitel geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2017-020
@@ -2719,69 +2765,55 @@ nGS-Fundstelle
 2017-020
 2017-020
 2017-020
+2017-020
+2017-020
 
 813.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-
-Vollzugsbeginn
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Bestimmung
-Art. 20a, Abs. 1, a)
-Art. 20a, Abs. 1, b)
-Art. 20a, Abs. 1, c)
-Art. 20a, Abs. 1, d)
 Art. 20a, Abs. 2
+31.01.2017
+01.01.2017
 Art. 21
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+25.04.2017
 
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2818,6 +2850,7 @@ Art. 21
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Art. 21, Abs. 1
 Art. 21, Abs. 1, a)
@@ -2855,12 +2888,9 @@ Art. 51, Abs. 2
 Art. 53, Abs. 2
 Art. 64a
 Anhang 1 - 5
+Art. 17e, Abs. 1, a), 2.
 
 Änderungstyp
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 Artikeltitel geändert
 geändert
@@ -2899,68 +2929,50 @@ aufgehoben
 geändert
 eingefügt
 Inhalt geändert
-
-nGS-Fundstelle
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-2017-020
-
-25
-
-813.1
-Erlassdatum Vollzugsbeginn
-25.04.2017
-01.01.2018
-
-26
-
-Bestimmung
-Art. 17e, Abs. 1, a), 2.
-
-Änderungstyp
 geändert
 
 nGS-Fundstelle
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
+2017-020
 2017-064
+
+25
 
 813.1
 Anhang 1: Berechnung des Ressourcenausgleichs 1
