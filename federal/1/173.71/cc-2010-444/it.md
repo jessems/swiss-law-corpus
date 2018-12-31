@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 173.71
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
-del 19 marzo 2010 (Stato 1° gennaio 2017)
+del 19 marzo 2010 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 capoverso 1, 173 capoverso 2 e 191a capoversi 1 e 3
@@ -604,8 +604,9 @@ una o più corti penali;
 
 b.
 
-una o più corti dei reclami penali.
+una o più corti dei reclami penali;
 
+c.10 una corte d’appello.
 Art. 34
 
 Vigilanza
@@ -631,7 +632,7 @@ federale, sempre che il Ministero pubblico della Confederazione non ne abbia def
 
 corti penali giudicano inoltre le cause penali che il Consiglio federale ha
 deferito al Tribunale penale federale in applicazione della legge federale del
-22 marzo 197410 sul diritto penale amministrativo.
+22 marzo 197411 sul diritto penale amministrativo.
 
 Art. 36
 
@@ -640,11 +641,16 @@ Composizione
 1 Le corti penali giudicano nella composizione di tre giudici.
 2 Il presidente della corte giudica quale giudice unico nei casi di cui all’articolo 19
 
-capoverso 2 CPP11. Può delegare questo compito a un altro giudice.
+capoverso 2 CPP12. Può delegare questo compito a un altro giudice.
 
 10
-11
 
+11
+12
+
+Introdotta dal n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al
+Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121,
+2016 5587).
 RS 313.0
 RS 312.0
 
@@ -661,38 +667,26 @@ Competenze
 
 1 Le corti dei reclami penali del Tribunale penale federale giudicano i casi in cui il
 
-CPP12 dichiara competente la giurisdizione di reclamo o il Tribunale penale federale.
+CPP13 dichiara competente la giurisdizione di reclamo o il Tribunale penale federale.
 2 Le corti dei reclami penali giudicano inoltre:
-
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-10
 
 a.
 
 i reclami in materia di assistenza giudiziaria internazionale conformemente:
-1. alla legge federale del 20 marzo 198113 sull’assistenza internazionale in
+1. alla legge federale del 20 marzo 198114 sull’assistenza internazionale in
 materia penale,
-2. alla legge federale del 21 dicembre 199514 concernente la cooperazione
+2. alla legge federale del 21 dicembre 199515 concernente la cooperazione
 con i tribunali internazionali incaricati del perseguimento penale delle
 violazioni gravi del diritto internazionale umanitario,
-3. alla legge federale del 22 giugno 200115 sulla cooperazione con la
+3. alla legge federale del 22 giugno 200116 sulla cooperazione con la
 Corte penale internazionale,
-4. alla legge federale del 3 ottobre 197516 relativa al trattato conchiuso
+4. alla legge federale del 3 ottobre 197517 relativa al trattato conchiuso
 con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
 penale;
 
 b.
 
-i reclami loro sottoposti in virtù della legge federale del 22 marzo 197417 sul
+i reclami loro sottoposti in virtù della legge federale del 22 marzo 197418 sul
 diritto penale amministrativo;
 
 c.
@@ -707,16 +701,28 @@ i conflitti di competenza tra la giurisdizione militare e quella ordinaria;
 e.
 
 le contestazioni loro sottoposte per decisione in virtù della legge federale del
-21 marzo 199718 sulle misure per la salvaguardia della sicurezza interna;
+21 marzo 199719 sulle misure per la salvaguardia della sicurezza interna;
 
 f.
 
 le contestazioni loro sottoposte per decisione in virtù della legge federale del
-7 ottobre 199419 sugli Uffici centrali di polizia giudiziaria della Confederazione;
+7 ottobre 199420 sugli Uffici centrali di polizia giudiziaria della Confederazione;
 
-g.
+g.21 i conflitti di competenza secondo la legge federale del 29 settembre 201722
+sui giochi in denaro.
 
-i conflitti di competenza secondo la legge federale dell’8 giugno 192320 concernente le lotterie e le scommesse professionalmente organizzate.
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+
+10
 
 RS 312.0
 RS 351.1
@@ -726,6 +732,8 @@ RS 351.93
 RS 313.0
 RS 120
 RS 360
+Nuovo testo giusta il n. II 1 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in
+vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 RS 935.51
 
 L sull’organizzazione delle autorità penali
@@ -739,64 +747,61 @@ Composizione
 Le corti dei reclami penali giudicano nella composizione di tre giudici, salvo che la
 presente legge attribuisca tale competenza a chi dirige il procedimento.
 
+Sezione 3a:23 Corte d’appello
+Art. 38a
+
+Competenze
+
+La Corte d’appello giudica gli appelli e le domande di revisione.
+Art. 38b
+
+Composizione
+
+La Corte d’appello giudica nella composizione di tre giudici, salvo che la presente
+legge attribuisca tale competenza a chi dirige il procedimento.
+Art. 38c
+
+Impossibilità di deliberare validamente a causa delle ricusazioni
+
+Se il numero dei giudici della Corte d’appello dei quali è domandata la ricusazione è
+tale da rendere impossibile una deliberazione valida, il presidente del Tribunale
+penale federale designa per sorteggio, tra i presidenti dei tribunali superiori dei
+Cantoni non interessati nella causa, i giudici straordinari non di carriera necessari
+per decidere sulla ricusazione e, all’occorrenza, giudicare la causa.
+
 Sezione 4: Diritto procedurale applicabile
 Art. 39
 
 Principio
 
-1 La procedura dinanzi alle corti del Tribunale penale federale è retta dal CPP21 e
+1 La procedura dinanzi alle corti del Tribunale penale federale è retta dal CPP24 e
 
 dalla presente legge.
 2 Sono fatti salvi i casi secondo:
 
+23
+
+24
+25
+26
+
 a.
 
 gli articoli 35 capoverso 2 e 37 capoverso 2 lettera b; tali casi sono retti dalla
-legge federale del 22 marzo 197422 sul diritto penale amministrativo;
+legge federale del 22 marzo 197425 sul diritto penale amministrativo;
 
 b.
 
 l’articolo 37 capoverso 2 lettera a; tali casi sono retti dalla legge federale del
-20 dicembre 196823 sulla procedura amministrativa e dalle disposizioni dei
+20 dicembre 196826 sulla procedura amministrativa e dalle disposizioni dei
 pertinenti atti normativi in materia di assistenza giudiziaria;
 
-c.
-
-l’articolo 37 capoverso 2 lettera c; tali casi sono retti dalla legge del
-24 marzo 200024 sul personale federale e dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa;
-
-d.
-
-l’articolo 37 capoverso 2 lettere e–g; tali casi sono retti dalla legge federale
-del 20 dicembre 1968 sulla procedura amministrativa.25
-
-Art. 40
-
-Revisione, interpretazione e rettifica di decisioni delle corti
-dei reclami penali
-
-1 Gli articoli 121–129 della legge del 17 giugno 200526 sul Tribunale federale si
-
-applicano per analogia alla revisione, all’interpretazione e alla rettifica delle decisioni delle corti dei reclami penali di cui all’articolo 3727 capoverso 2.
-2 I motivi che l’istante avrebbe potuto invocare in un ricorso contro la decisione
-
-della Corte dei reclami penali non sono proponibili come motivi di revisione.
-
-21
-22
-23
-24
-25
-26
-27
-
+Introdotta dal n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al
+Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121,
+2016 5587).
 RS 312.0
 RS 313.0
 RS 172.021
-RS 172.220.1
-Rettificato dalla CdR dekl’AF (art. 58 cpv. 1 LParl; RS 171.10).
-RS 173.110
-Rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 11
 
@@ -804,15 +809,40 @@ Rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 Autorità giudiziarie federali
 
+c.
+
+l’articolo 37 capoverso 2 lettera c; tali casi sono retti dalla legge del
+24 marzo 200027 sul personale federale e dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa;
+
+d.
+
+l’articolo 37 capoverso 2 lettere e–g; tali casi sono retti dalla legge federale
+del 20 dicembre 1968 sulla procedura amministrativa.28
+
+Art. 40
+
+Revisione, interpretazione e rettifica di decisioni delle corti
+dei reclami penali
+
+1 Gli articoli 121–129 della legge del 17 giugno 200529 sul Tribunale federale si
+
+applicano per analogia alla revisione, all’interpretazione e alla rettifica delle decisioni delle corti dei reclami penali di cui all’articolo 3730 capoverso 2.
+2 I motivi che l’istante avrebbe potuto invocare in un ricorso contro la decisione
+
+della Corte dei reclami penali non sono proponibili come motivi di revisione.
+
 Sezione 5: Giudici
 Art. 41
 
 Composizione del Tribunale
 
 1 Il Tribunale penale federale si compone di 15–35 giudici ordinari.
-2 L’effettivo è integrato con giudici non di carriera; il loro numero è al massimo pari
+2 L’effettivo delle corti penali e delle corti dei reclami penali è integrato con giudici
 
-alla metà di quello dei giudici ordinari.
+non di carriera; il loro numero è al massimo pari alla metà di quello dei giudici
+ordinari di tali corti.31
+2bis L’effettivo della Corte d’appello è integrato con al massimo dieci giudici non di
+carriera.32
 3 L’Assemblea federale stabilisce il numero dei giudici in un’ordinanza.
 
 Art. 42
@@ -820,9 +850,40 @@ Art. 42
 Elezione
 
 1 I giudici sono eletti dall’Assemblea federale.
+1bis I giudici della Corte d’appello sono eletti specificamente per tale corte.33
 2 È eleggibile chiunque abbia diritto di voto in materia federale.
 
+27
+28
+29
+30
+31
+
+32
+
+33
+
+12
+
+RS 172.220.1
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+RS 173.110
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
+Introdotto dal n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al
+Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121,
+2016 5587).
+Introdotto dal n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in seno al
+Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013 6121,
+2016 5587).
+
+L sull’organizzazione delle autorità penali
+
 Art. 43
+
+173.71
 
 Incompatibilità personale
 
@@ -869,14 +930,7 @@ titoli o decorazioni conferiti da autorità estere.
 
 Cantone né altre attività lucrative. Non possono neppure essere membri della direzione, dell’amministrazione, dell’ufficio di vigilanza o dell’ufficio di revisione di
 un’impresa commerciale.
-
-12
-
-L sull’organizzazione delle autorità penali
-
 Art. 45
-
-173.71
 
 Altre attività
 
@@ -898,6 +952,13 @@ del Tribunale deve tuttavia rimanere complessivamente immutata.
 3 L’Assemblea federale disciplina mediante ordinanza il rapporto di lavoro e la
 
 retribuzione dei giudici.
+
+13
+
+173.71
+
+Autorità giudiziarie federali
+
 Art. 47
 
 Giuramento e promessa solenne
@@ -912,7 +973,7 @@ Art. 48
 Durata della carica
 
 1 I giudici stanno in carica sei anni.
-2 I giudici che compiono 68 anni lasciano la carica alla fine dell’anno civile.28
+2 I giudici che compiono 68 anni lasciano la carica alla fine dell’anno civile.34
 3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
 Art. 49
@@ -929,21 +990,7 @@ b.
 
 ha durevolmente perso la capacità di esercitare il suo ufficio.
 
-Art. 5029
-
-28
-29
-
-Nuovo testo giusta il n. I 3 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei
-giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
-Abrogato dal n. 6 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
-dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
-
-13
-
-173.71
-
-Autorità giudiziarie federali
+Art. 5035
 
 Sezione 6: Organizzazione e amministrazione
 Art. 51
@@ -973,6 +1020,20 @@ ma una volta sola.
 3 Il presidente presiede la Corte plenaria e la Commissione amministrativa. Rappre-
 
 senta il Tribunale verso l’esterno.
+34
+35
+
+14
+
+Nuovo testo giusta il n. I 3 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei
+giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
+Abrogato dal n. 6 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+L sull’organizzazione delle autorità penali
+
+173.71
+
 4 In caso di impedimento, il presidente è rappresentato dal vicepresidente o, se anche
 
 questi è impedito, dal giudice con la maggiore anzianità di servizio; se vi sono più
@@ -984,13 +1045,8 @@ Corte plenaria
 1 La Corte plenaria si compone dei giudici ordinari.
 2 Alla Corte plenaria competono:
 
-a.30 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
+a.36 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
 spese procedurali e le indennità di cui all’articolo 73;
-
-30
-
-14
-
 b.
 
 la proposta all’Assemblea federale per la nomina del presidente e del vicepresidente;
@@ -1004,27 +1060,16 @@ d.
 
 l’adozione del rapporto di gestione destinato all’Assemblea federale;
 
-e.
-
-la costituzione delle corti e la nomina dei loro presidenti su proposta della
-Commissione amministrativa;
-
-f.
-
-l’assegnazione dei giudici non di carriera alle corti su proposta della Commissione amministrativa;
-
+e.37 la costituzione delle corti penali e delle corti dei reclami penali, nonché la
+nomina dei presidenti e vicepresidenti delle corti, su proposta della Commissione amministrativa;
+f.38 l’assegnazione dei giudici non di carriera alle corti penali e alle corti dei
+reclami penali su proposta della Commissione amministrativa;
 g.
 
 l’assunzione del segretario generale e del suo sostituto su proposta della
 Commissione amministrativa;
 
-Rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-L sull’organizzazione delle autorità penali
-
 h.
-
-173.71
 
 l’emissione di pareri sui progetti di atti normativi sottoposti a procedura di
 consultazione;
@@ -1043,6 +1088,26 @@ circolazione degli atti partecipano almeno due terzi dei giudici.
 4 Hanno diritto di voto anche i giudici che esercitano la loro funzione a tempo par-
 
 ziale.
+
+36
+37
+
+38
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
+
+15
+
+173.71
+
+Autorità giudiziarie federali
+
 Art. 54
 
 Commissione amministrativa
@@ -1088,7 +1153,10 @@ d.
 
 approntare sufficienti servizi scientifici e amministrativi;
 
-e.31 garantire un’adeguata formazione continua del personale;
+e.39
+
+garantire un’adeguata formazione continua del personale;
+
 f.
 
 autorizzare i giudici ordinari a svolgere attività al di fuori del Tribunale;
@@ -1101,35 +1169,48 @@ Art. 55
 
 Costituzione delle corti
 
-1 La Corte plenaria costituisce le sue corti per due anni. Ne rende pubblica la com-
+1 La Corte plenaria costituisce le corti penali e le corti dei reclami penali per due
 
-posizione.
+anni. Rende pubblica la composizione di tutte le corti.40
 2 Per costituire le corti tiene adeguatamente conto delle lingue ufficiali.
-31
+3 Ciascun giudice delle corti penali e delle corti dei reclami penali può essere tenuto
+
+a prestare il proprio concorso in una di queste corti diversa dalla sua. Se necessario, i
+giudici delle corti dei reclami penali prestano il proprio concorso nella Corte d’appello; sono fatti salvi gli articoli 21 capoverso 2 e 56 lettera b CPP41.42
+
+39
+40
+
+41
+42
+
+16
 
 Nuovo testo giusta il n. 7 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
 vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
+RS 312.0
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
 
-15
+L sull’organizzazione delle autorità penali
+
+Art. 5643
 
 173.71
 
-Autorità giudiziarie federali
-
-3 Ciascun giudice è tenuto a prestare il proprio concorso in una corte diversa dalla
-
-sua.
-Art. 56
-
 Presidenza delle corti
 
-1 I presidenti delle corti sono eletti dalla Corte plenaria per due anni; sono rieleggi-
+1 I presidenti e i vicepresidenti delle corti sono eletti dalla Corte plenaria per due
 
-bili due volte.
-2 In caso di impedimento, il presidente di una corte è rappresentato dal giudice della
+anni; sono rieleggibili due volte.
+2 In caso di impedimento, il presidente di una corte è rappresentato dal vicepresiden-
 
-corte con la maggiore anzianità di servizio; se vi sono più giudici con la stessa
-anzianità di servizio, dal più anziano tra di loro.
+te o, se anche questi è impedito, dal giudice con la maggiore anzianità di servizio; se
+vi sono più giudici con la stessa anzianità di servizio, dal più anziano tra di loro.
 Art. 57
 
 Votazione
@@ -1177,13 +1258,18 @@ Il segretario generale dirige l’amministrazione del Tribunale, compresi i serv
 scientifici. Dirige inoltre il segretariato della Corte plenaria e della Commissione
 amministrativa.
 
-16
+43
 
-L sull’organizzazione delle autorità penali
+Nuovo testo giusta il n. I della LF del 17 mar. 2017 (Istituzione di una corte d’appello in
+seno al Tribunale penale federale), in vigore dal 1° gen. 2019 (RU 2017 5769; FF 2013
+6121, 2016 5587).
 
-Art. 62
+17
 
 173.71
+Art. 62
+
+Autorità giudiziarie federali
 
 Infrastruttura
 
@@ -1196,7 +1282,7 @@ servizi nell’ambito della logistica.
 3 Il Tribunale penale federale conclude una convenzione con il Consiglio federale
 
 per definire i dettagli della collaborazione tra il Tribunale penale federale e il DFF.
-Art. 62a32
+Art. 62a44
 
 Protezione dei dati derivanti dall’utilizzazione
 dell’infrastruttura elettronica
@@ -1204,7 +1290,7 @@ dell’infrastruttura elettronica
 1 Per
 
 l’utilizzazione dell’infrastruttura elettronica del Tribunale penale federale,
-nell’ambito della sua attività amministrativa si applicano per analogia gli articoli 57i–57q della legge del 21 marzo 199733 sull’organizzazione del Governo e
+nell’ambito della sua attività amministrativa si applicano per analogia gli articoli 57i–57q della legge del 21 marzo 199745 sull’organizzazione del Governo e
 dell’Amministrazione.
 
 2 Il Tribunale penale federale emana le disposizioni d’esecuzione necessarie.
@@ -1225,7 +1311,7 @@ Art. 64
 
 Principio della trasparenza
 
-1 La legge del 17 dicembre 200434 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 200446 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
@@ -1233,10 +1319,12 @@ nale penale federale laddove esso svolga compiti amministrativi.
 mediazione secondo gli articoli 13–15 della legge del 17 dicembre 2004 sulla trasparenza. In tal caso, sulla domanda di accedere ai documenti ufficiali si pronuncia con
 decisione ricorribile.
 
-32
+44
 
-33
-34
+45
+46
+
+18
 
 Introdotto dal n. II 3 della LF del 1° ott. 2010 (Protezione dei dati derivanti
 dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
@@ -1244,11 +1332,9 @@ FF 2009 7407).
 RS 172.010
 RS 152.3
 
-17
+L sull’organizzazione delle autorità penali
 
 173.71
-
-Autorità giudiziarie federali
 
 Capitolo 2: Giudici cantonali dei provvedimenti coercitivi
 Art. 65
@@ -1256,7 +1342,7 @@ Art. 65
 
 o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
 sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
-all’articolo 18 capoverso 1 CPP35.
+all’articolo 18 capoverso 1 CPP47.
 2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
 
 svolge il procedimento.
@@ -1301,15 +1387,15 @@ Diritti e obblighi di comunicazione
 cantonali in merito ai loro procedimenti penali, nella misura in cui queste necessitino
 assolutamente di tali informazioni per adempiere i loro compiti legali.
 
-35
-
-18
+47
 
 RS 312.0
 
-L sull’organizzazione delle autorità penali
+19
 
 173.71
+
+Autorità giudiziarie federali
 
 2 Sono fatti salvi i diritti e gli obblighi di comunicazione derivanti da altre leggi
 
@@ -1373,6 +1459,9 @@ dell’onere della cancelleria.
 3 Gli emolumenti variano da un minimo di 200 franchi fino a un massimo di 100 000
 
 franchi per ognuna delle seguenti procedure:
+
+20
+
 a.
 
 procedura preliminare;
@@ -1385,13 +1474,11 @@ c.
 
 procedura di ricorso.
 
-19
-
-173.71
-
-Autorità giudiziarie federali
+L sull’organizzazione delle autorità penali
 
 Art. 74
+
+173.71
 
 Esecuzione da parte dei Cantoni
 
@@ -1426,7 +1513,7 @@ g.
 
 cauzioni preventive;
 
-gbis.36 espulsioni;
+gbis.48 espulsioni;
 h.
 
 interdizioni dell’esercizio di una professione;
@@ -1437,7 +1524,7 @@ divieti di condurre.
 
 2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
 
-degli articoli 31–36 CPP37, il Cantone cui compete l’esecuzione.
+degli articoli 31–36 CPP49, il Cantone cui compete l’esecuzione.
 3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
 4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
 
@@ -1463,11 +1550,9 @@ Decisioni successive
 
 Le decisioni successive che non competono al giudice spettano:
 
-36
+48
 
-37
-
-20
+49
 
 a.
 
@@ -1483,9 +1568,11 @@ Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ot
 (RU 2016 2329; FF 2013 5163).
 RS 312.0
 
-L sull’organizzazione delle autorità penali
+21
 
 173.71
+
+Autorità giudiziarie federali
 
 Titolo quinto: Disposizioni finali
 Art. 77
@@ -1503,9 +1590,9 @@ nominati dal Consiglio federale conformemente al diritto anteriore è retta dal 
 anteriore.
 2 Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la colla-
 
-borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200738 tra il Tribunale federale e il Consiglio federale sulla
+borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200750 tra il Tribunale federale e il Consiglio federale sulla
 collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
-capoverso 3 della legge del 17 giugno 200539 sul Tribunale federale.
+capoverso 3 della legge del 17 giugno 200551 sul Tribunale federale.
 Art. 79
 
 Referendum ed entrata in vigore
@@ -1513,22 +1600,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata en vigore: 1° gennaio 201140
+Data dell’entrata en vigore: 1° gennaio 201152
 
-38
-39
-40
+50
+51
+52
+
+22
 
 FF 2007 4827
 RS 173.110
 DCF del 31 mar. 2010
 
-21
+L sull’organizzazione delle autorità penali
 
 173.71
-
-Autorità giudiziarie federali
-
 Allegato
 (art. 77)
 
@@ -1537,24 +1623,30 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge del 4 ottobre 200241 sul Tribunale penale federale;
+legge del 4 ottobre 200253 sul Tribunale penale federale;
 
 2.
 
-legge federale del 21 giugno 200242 sulle sedi del Tribunale penale federale
+legge federale del 21 giugno 200254 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…43
+…55
 
-41
-42
-43
-
-22
+53
+54
+55
 
 [RU 2003 2133 2131 art. 3 3543 all. n. II 4 lett. c, 2006 1205 all. n. 4 2197 all. n. 14 4213
 n. I 2, 2010 1881 all. 1 n. II 4]
 [RU 2003 2163, 2005 4603 art. 5 n. 2]
 Le mod. possono essere consultate alla RU 2010 3267.
+
+23
+
+173.71
+
+24
+
+Autorità giudiziarie federali
