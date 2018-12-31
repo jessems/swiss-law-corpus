@@ -1,124 +1,146 @@
 ---
 jurisdiction: "LU"
 number: "541f"
-title: "Reglement über den Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral an der Theologischen Fakultät der Universität Luzern"
+title: "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Partnerschafts-, Ehe- und Familienpastoral» an der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2009-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541f/versions/2154/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541f/versions/3375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9877"
 format: "lexwork"
 ---
 
 541f
 
-Reglement<br>über den Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral an der Theologischen Fakultät der Universität Luzern
+Reglement<br>über den Zertifikatslehrgang (Certificate of Advanced Studies) «Partnerschafts-, Ehe- und Familienpastoral» an der Theologischen Fakultät der Universität Luzern
 
-vom 07.12.2005 (Stand 01.01.2009)
+vom 19.12.2018 (Stand 01.01.2019)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1f des Universitätsgesetzes vom 17. Januar 2000[^1],
-
-auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
 
 beschliesst:
 
-# 1 Allgemeine Bestimmungen
+# 1 Allgemeines
 
-###### § 1 Grundsatz
+###### § 1 Zweck
 
-<sup>1</sup> Der Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral setzt sich zum Ziel, Seelsorgende zu befähigen, die unterschiedliche soziale und religiöse Beziehungsgestaltung in Partnerschaft, Ehe und Familie zu einem Orientierungspunkt pastoralen Handelns zu machen. Durch die interdisziplinäre Verbindung von (Pastoral-)Theologie mit aktuellen Erkenntnissen der Sozial- und Humanwissenschaften erweitert und vertieft die Weiterbildung die berufliche Handlungskompetenz von Seelsorgenden.
+<sup>1</sup> Der Zertifikatslehrgang (CAS) «Partnerschafts-, Ehe- und Familienpastoral» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Theologischen Fakultät.
 
-<sup>2</sup> Die erfolgreichen Absolventinnen und Absolventen des Zertifikatslehrgangs Partnerschafts-, Ehe- und Familienpastoral erhalten ein Zertifikat der Theologischen Fakultät der Universität Luzern.
+<sup>2</sup> Der Lehrgang richtet sich an Theologinnen und Theologen sowie weitere kirchliche Mitarbeitende mit Hochschulabschluss, die mit Blick auf das Arbeitsfeld Beziehungs-, Ehe- und Familienpastoral aufbauende und spezialisierende Fach- und Vermittlungskompetenzen erwerben möchten.
 
-###### § 2 Organisation und Durchführung
+###### § 2 Gegenstand
 
-<sup>1</sup> Der Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral wird durch das Institut für kirchliche Weiterbildung (IFOK) an der Theologischen Fakultät der Universität Luzern finanziell selbsttragend organisiert und durchgeführt.
+<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikates.
 
-<sup>2</sup> Die Leitungsverantwortung nimmt der/die von der Fakultätsversammlung als Vertretung der Theologischen Fakultät in den IFOK-Institutsbeirat bestimmte Professor/Professorin in Abstimmung mit dem Leiter/der Leiterin des IFOK wahr.
+<sup>2</sup> Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für das Weiterbildungsangebot der Universität Luzern[^2].
 
-<sup>3</sup> Die Rechnungsführung erfolgt über die Zentralen Dienste der Universität Luzern.
+###### § 3 Organisation und Leitung
 
-<sup>4</sup> Zur Durchführung können Partnerschaften mit anderen Institutionen aus Lehre und Forschung sowie dem entsprechenden Berufs- und Praxisfeld eingegangen werden.
+<sup>1</sup> Der Lehrgang «Partnerschafts-, Ehe- und Familienpastoral» wird von der Theologischen Fakultät der Universität Luzern in Kooperation mit dem Theologisch-pastoralen Bildungsinstitut der deutschschweizerischen Bistümer (TBI) durchgeführt.
 
-###### § 3 Umfang und Struktur des Zertifikatslehrgangs
+<sup>2</sup> Die wissenschaftliche Gesamtleitung des Lehrgangs liegt bei der Inhaberin oder dem Inhaber der Professur für Religionspädagogik.
 
-<sup>1</sup> Der Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral wird berufsbegleitend durchgeführt und umfasst mindestens 156 Kontaktstunden, die modular absolviert werden, sowie eine praxisbegleitende Supervision.
+<sup>3</sup> Organisatorische Einzelheiten der Kooperation werden in einem Zusammenarbeitsvertrag geregelt.
 
-<sup>2</sup> Der Zertifikatslehrgang folgt einem von der Fakultätsversammlung genehmigten Ausbildungskonzept und wird dem Universitätsrat zur Kenntnis gebracht.
+# 2 Zulassung
 
-###### § 4 Zulassung
+###### § 4 Zugangsberechtigung
 
-<sup>1</sup> In den Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral kann aufgenommen werden, wer über einen Masterabschluss einer Universität oder Fachhochschule verfügt. Zulassungen «sur dossier» sind möglich bei einem gleichwertigen Abschluss oder einem Bachelorabschluss plus relevanter Berufserfahrung.
+<sup>1</sup> Zum Lehrgang wird zugelassen, wer über ein abgeschlossenes Studium auf Bachelorstufe in römisch-katholischer, evangelisch-reformierter oder christkatholischer Theologie bzw. über das Diplom oder den Bachelor in Religionspädagogik RPI verfügt.
 
-<sup>2</sup> Die Kursleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines Aufnahmegesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Zulassung.
+<sup>2</sup> Interessierte ohne Bachelorabschluss können bei gleichwertiger Qualifikation «sur dossier» zugelassen werden. Der Entscheid über die Zulassung sowie über allfällige Auflagen und Bedingungen obliegt der Studienleitung.
 
-# 2 Zertifikat
+###### § 5 Anmeldung
 
-###### § 5 Zertifikatsvoraussetzungen
+<sup>1</sup> Der Anmeldung sind folgende Unterlagen beizulegen:
 
-<sup>1</sup> Voraussetzungen für die Erlangung des Zertifikates sind
+- a. Anmeldeformular mit tabellarischem Lebenslauf, Motivationsschreiben und Auskunft über die Möglichkeit, innerhalb des Arbeitsfelds ein Projekt im Rahmen der Beziehungs-, Ehe- und Familienpastoral realisieren zu können,
+- b. Kopie der Urkunde des Studienabschlusses gemäss § 4 Absatz 1,
+- c. allenfalls Nachweis der gleichwertigen Qualifikation gemäss § 4 Absatz 2.
 
-- a. die regelmässige Teilnahme gemäss § 6
-- b. die angenommene Projektarbeit gemäss § 7.
+###### § 6 Entscheid über die Zulassung
 
-###### § 6 Studienbesuch
+<sup>1</sup> Über die Aufnahme in den Lehrgang entscheidet die Studienleitung. Ein Anspruch auf Zulassung besteht nicht.
 
-<sup>1</sup> Die regelmässige Teilnahme am Zertifikatslehrgang ist erfüllt, wenn mindestens 90 Prozent der Kursmodule inklusive Supervision besucht werden.
+<sup>2</sup> Alle weiteren Modalitäten der Teilnahme am Studiengang werden in einer Weiterbildungsvereinbarung schriftlich festgelegt.
 
-###### § 7 Projektarbeit
+###### § 7 Rückzug der Anmeldung und vorzeitige Beendigung
 
-<sup>1</sup> Der für den Zertifikatslehrgang essentielle Transfer von Theorieelementen in die Praxis wird vertieft, indem die Teilnehmenden eigenständig ein Projekt innerhalb ihres konkreten Arbeitsfeldes konzipieren, durchführen und evaluieren.
+<sup>1</sup> Der Rückzug der Anmeldung zum Lehrgang und dessen vorzeitige Beendigung sind der Studienleitung schriftlich mitzuteilen.
 
-<sup>2</sup> Als evaluierbare Studienleistung weist eine wissenschaftlich fundierte Projektdokumentation die Befähigung zur reflektierten Integration des Gelernten in die eigene seelsorgerliche Praxis nach.
+<sup>2</sup> Wer den Studiengang vorzeitig abbricht oder die Anmeldung nach Erhalt der Aufnahmebestätigung zurückzieht, hat die gesamten Kosten des Lehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
 
-<sup>3</sup> Die Kursleitung entscheidet über die Annahme oder Nichtannahme der Projektarbeit.
+# 3 Lehrgang
 
-###### § 8 Zertifikat
+###### § 8 Aufbau des Lehrgangs
 
-<sup>1</sup> Das Zertifikat wird von der Kursleitung ausgestellt und zusätzlich von der Dekanin oder dem Dekan der Theologischen Fakultät der Universität Luzern unterzeichnet.
+<sup>1</sup> Der Lehrgang beinhaltet die Teilnahme an 5 Kursmodulen mit entsprechendem Selbststudium und die Projektpräsentations- und Auswertungsveranstaltung.
 
-<sup>2</sup> Es enthält die Bezeichnung «Zertifikatslehrgang Partnerschafts-, Ehe- und Familienpastoral» sowie detaillierte Angaben über die Ausbildungsthemen und die Ausbildungsdauer.
+<sup>2</sup> Für den erfolgreichen Abschluss des CAS ist in den Kursmodulen eine Präsenz von mindestens 90 Prozent erforderlich.
 
-###### § 9 Wiederholung
+<sup>3</sup> Kann jemand in begründeten Fällen die erforderlichen Präsenzveranstaltungen nicht besuchen, wird mit der Studienleitung vereinbart, welche alternative Lernleistung dennoch zur Zertifizierung führen kann.
 
-<sup>1</sup> Mit «nicht genügend» bewertete Projektarbeiten können einmal überarbeitet werden.
+###### § 9 Projektarbeit
 
-<sup>2</sup> Die aus der Wiederholung entstehenden Kosten gehen zulasten der Teilnehmerin oder des Teilnehmers.
+<sup>1</sup> Die Zertifikatsarbeit ist eine Projektarbeit, die einen kriterienbasierten Transfer der im CAS behandelten Theorie in die eigene seelsorgerliche Praxis im Rahmen der Beziehungs-, Ehe- und Familienpastoral nachweist.
 
-# 3 Schlussbestimmungen
+<sup>2</sup> Die Studienleitung entscheidet über das Bestehen oder Nichtbestehen; falls die Anforderungen nicht erfüllt sind, kann die Projektdokumentation einmal überarbeitet werden.
 
-###### § 10 Kosten
+<sup>3</sup> Wer die Projektarbeit endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über den Besuch der Kurseinheiten.
 
-<sup>1</sup> Das Schulgeld und die Zertifikatsgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^2].
+<sup>4</sup> Unkorrektheiten werden gemäss § 13 des Rahmenreglements für das Weiterbildungsangebot der Universität Luzern[^3] geahndet.
 
-###### § 11 Rechtsmittel
+###### § 10 Kreditpunktesystem
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Universitätsgesetzes[^3] (§ 34) und des Gesetzes über die Verwaltungsrechtspflege[^4] schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Der Studiengang ist mit insgesamt 12 Kreditpunkten (ECTS) versehen.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage. \*
+<sup>2</sup> Der Leistungsnachweis wird fortlaufend durch die Arbeit am eigenen Projekt erbracht; durch die angenommene Projektarbeit werden 12 Kreditpunkte erworben.
 
-###### § 12 Inkrafttreten
+###### § 11 Zertifikat
 
-<sup>1</sup> Das Reglement tritt am 1. Januar 2006 in Kraft. Es ist zu veröffentlichen.
+<sup>1</sup> Voraussetzungen für die Erlangung des Zertifikats sind
 
-G 2006 20
+- a. die regelmässige Teilnahme gemäss § 8,
+- b. die angenommene Projektarbeit gemäss § 9.
+
+<sup>2</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das Zertifikat «Certificate of Advanced Studies in Partnerschafts-, Ehe- und Familienpastoral der Universität Luzern» sowie ein Diploma Supplement, das detaillierte Angaben über Ausbildungsthemen und -dauer sowie die erbrachten Studienleistungen mit entsprechenden ECTS ausweist.
+
+<sup>3</sup> Das Zertifikat wird von der Studienleitung ausgestellt und zusätzlich von der wissenschaftlichen Leitung und der Dekanin oder dem Dekan der Theologischen Fakultät der Universität Luzern unterzeichnet.
+
+###### § 12 Qualitätssichernde Massnahmen
+
+<sup>1</sup> Neben der Kontrolle des gesamten Lehrgangs durch die Studienleitung wird die Qualität durch regemässige Evaluationen gesichert.
+
+# 4 Kosten
+
+###### § 13 Höhe
+
+<sup>1</sup> Die Kursgelder decken die Kosten für den Besuch der Kursmodule und der Projektpräsentations- und Auswertungsveranstaltung, die Bewertung der Leistungsnachweise sowie der Kursunterlagen.
+
+# 5 Schlussbestimmungen
+
+###### § 14 Verwaltungsbeschwerde
+
+<sup>1</sup> Gegen Entscheide der Studienleitung kann bei der Dekanin oder beim Dekan der Theologischen Fakultät Einsprache erhoben werden. Gegen Verfügungen des Dekanats kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^4] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+
+G 2018-104
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 07.12.2005 | 01.01.2006 | Erstfassung | G 2006 20 |
-| § 11 Abs. 2 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
+| Erlass | 19.12.2018 | 01.01.2019 | Erstfassung | G 2018-104 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 07.12.2005 | 01.01.2006 | Erlass | Erstfassung | G 2006 20 |
-| 29.04.2009 | 01.01.2009 | § 11 Abs. 2 | geändert | G 2009 154 |
+| 19.12.2018 | 01.01.2019 | Erlass | Erstfassung | G 2018-104 |
 
 [^1]: SRL Nr. 539
-[^2]: SRL Nr. 544
-[^3]: SRL Nr. 539
+[^2]: SRL Nr. 539i
+[^3]: SRL Nr. 539i
 [^4]: SRL Nr. 40
