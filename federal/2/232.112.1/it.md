@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordinanza del 2 settembre 2015 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA)"
 short: "OIPSDA"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per le derrate alimentari
 232.112.1
 
 (OIPSDA)
-del 2 settembre 2015 (Stato 1° gennaio 2018)
+del 2 settembre 2015 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48 capoverso 4, 48b capoversi 1, 4 e 50 della legge del
@@ -89,13 +89,11 @@ Calcolo della quota minima necessaria
 
 1 Il calcolo della quota minima necessaria avviene sulla base della ricetta.
 2 Le specifiche determinanti per il calcolo di cui all’articolo 48b capoverso 3 LPM
-
 sono fissate nell’allegato 1 e nell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) secondo gli articoli 8 e 9 capoverso 1.
 3 Se la ricetta contiene acqua, questa è esclusa dal calcolo. L’acqua può essere
 
 considerata nel calcolo se, per una bevanda, è una componente essenziale e non è
 utilizzata per diluirla.
-
 4 Singoli prodotti naturali e le materie prime che ne derivano, nonché microrganismi,
 
 additivi e coadiuvanti tecnologici giusta l’articolo 2 capoverso 1 lettere k, l e n
@@ -120,7 +118,6 @@ Adempimento della quota minima necessaria
 1 L’adempimento della quota minima necessaria per una determinata materia prima
 
 può essere stabilito in base ai flussi di merci medi di un anno civile.
-
 2 Se i prodotti semilavorati considerati nel calcolo della quota minima necessaria
 
 come singola materia prima soddisfano le condizioni per l’utilizzo di indicazioni di
@@ -165,8 +162,10 @@ Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
 232.112.1
 
 2 Se una derrata alimentare è composta da più prodotti naturali, si applicano le
+
 percentuali di cui all’articolo 48b capoverso 2 LPM.
 3 Per le derrate alimentari costituite esclusivamente da prodotti naturali importati e
+
 dalle materie prime che ne derivano non possono essere utilizzate indicazioni di
 provenienza svizzere.
 4 Per il cioccolato costituito esclusivamente da prodotti naturali che non possono
@@ -216,8 +215,8 @@ naturali
 di tre anni civili consecutivi. Il grado di autoapprovvigionamento dei singoli prodotti
 naturali è riportato nell’allegato 1.
 2 Per grado di autoapprovvigionamento s’intende la quota della produzione indigena
-rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte.
 
+rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte.
 4
 
 RS 817.02
@@ -231,8 +230,8 @@ Proprietà industriale
 Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti
 d’esportazione.
 3 La variazione delle scorte si ottiene sottraendo dall’inventario di fine anno quello
-
 di inizio anno.
+
 Art. 8
 
 Prodotti naturali temporaneamente non disponibili
@@ -252,12 +251,10 @@ d’utilizzo
 lettera a LPM prodotti naturali che non possono essere ottenuti in Svizzera secondo i
 requisiti tecnici necessari per un determinato scopo d’utilizzo. Può farlo soltanto per
 un periodo limitato. Definisce questi prodotti naturali in un’ordinanza dipartimentale.
-2 Le
+2 Le richieste possono essere inoltrate da organizzazioni dell’agricoltura e della
 
-richieste possono essere inoltrate da organizzazioni dell’agricoltura e della
 filiera alimentare rappresentative del prodotto naturale o delle derrate alimentari che
 ne derivano. Le organizzazioni devono prima consultare altre organizzazioni interessate dalla richiesta.
-
 3 La richiesta deve contenere in particolare:
 
 a.
@@ -318,11 +315,10 @@ Cereali
 
 Prodotto naturale
 
-Non disponibile
-(art. 6)
-
+Non
 Grado di
-autoapprovvigionamento
+disponibile autoapprov(art. 6)
+vigionamento
 in % (art. 7)
 
 Avena
@@ -338,7 +334,7 @@ wild rice)
 
 <5
 <5
-59,4
+61,2
 <5
 
 Patate, altre radici
@@ -348,20 +344,17 @@ Patate
 Radici di cicoria
 Radici e tuberi, altri
 
-71,7
+70,6
 <5
 <5
 
 Zucchero e miele
 
-Barbabietole
-da zucchero
+Barbabietole da zucchero
 Canna da zucchero
 Glucosio
 Miele
 Saccarosio
-
-60,2
 
 Leguminose, essiccate
 
@@ -371,55 +364,55 @@ Frutta a guscio
 
 6
 
-Frutta a guscio,
-non tropicale
-
-<5
-<5
-70,4
-53,3
-5,9
-
-x
-<5
-27,6
-58,1
-
 Carrube
 Ceci
-x
 Lenticchie
-Leguminose, essiccate, altre
-
-<5
+Leguminose, essiccate,
+altre
+Frutta a guscio,
+non tropicale
 
 Castagne
 Noci
 Nocciole
 
 <5
-16,0
+<5
+85,2
+49,8
+14,8
+
+56,2
+x
+<5
+31,7
+54,3
+<5
+x
+<5
+<5
+<5
+15,1
 <5
 
-<5
-<5
-
-Nuovo testo giusta il n. I dell’O del DEFR del 13 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6551).
+Nuovo testo giusta il n. I dell’O del DEFR del 7 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4315).
 
 Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
 
-232.112.1
-
 Gruppo
 
-Grado di
-autoapprovvigionamento
-in % (art. 7)
+232.112.1
 
 Sottogruppo
 
 Prodotto naturale
+
+Non
+Grado di
+disponibile autoapprov(art. 6)
+vigionamento
+in % (art. 7)
 
 Frutta a guscio,
 tropicale
@@ -430,8 +423,14 @@ Noci del Brasile
 Noci di cola
 Noci macadamia
 Pistacchi
-Frutta a guscio, altra Frutta a guscio, altra
-Semi oleosi
+Frutta a guscio, altra
+
+x
+x
+x
+x
+x
+x
 
 Arachidi
 Cuori di palma
@@ -450,8 +449,16 @@ Semi di sesamo
 Soia
 Semi oleosi, altri
 
-Ortaggi, funghi incl. Ortaggi a radice
-e a tubero
+x
+x
+x
+
+Frutta a guscio,
+altra
+Semi oleosi
+
+Ortaggi, funghi incl. Ortaggi a radice e
+a tubero
 
 Agliacee
 
@@ -466,56 +473,42 @@ Ravanelli
 Scorzonera
 Sedano rapa
 Ortaggi a radice, altri
-(come prezzemolo
-tuberoso)
+(come prezzemolo tuberoso)
 Aglio
 Cipolle
 Porro
 Agliacee, altre
 Broccoli
-Cavolfiore
 
-Non disponibile
-(art. 6)
+<5
 
+<5
+<5
+83,8
 x
+7,5
 x
-x
-x
-x
+12,3
+10,7
 x
 <5
 x
-x
-x
+10,4
 <5
+95,4
+98,1
+43,1
+66,5
+96,9
+88,2
+78,8
+100
+67,1
 <5
-86,0
-x
-6,2
-x
-<5
-<5
-x
-<5
-x
-10,3
-<5
-90,6
-91,0
-42,1
-66,7
-96,6
-87,2
-82,2
-99,5
-72,1
-<5
-70,9
-76,9
-39,2
-31,5
-47,1
+67,8
+76,7
+36,5
+31,7
 
 7
 
@@ -527,11 +520,26 @@ Proprietà industriale
 
 Sottogruppo
 
+Insalate
+
+Altri ortaggi a
+foglia e a coste
+
+Ortaggi a frutto
+
+Leguminose
+
+8
+
 Prodotto naturale
 
-Non disponibile
-(art. 6)
+Non
+Grado di
+disponibile autoapprov(art. 6)
+vigionamento
+in % (art. 7)
 
+Cavolfiore
 Cavolini di Bruxelles
 Cavolo bianco
 Cavolo cinese
@@ -541,9 +549,8 @@ Cavolo riccio
 Cavolo rosso
 Verza
 Cavoli, altri
-Insalate
-Atreplici (bietoloni rossi
-o dei giardini)
+Atreplici (bietoloni rossi o
+dei giardini)
 Cicoria
 Cicoria bianca
 Indivia
@@ -554,19 +561,15 @@ Trevisana
 Valerianella
 Insalate, altre
 Asparagi
-Altri ortaggi a
-foglia e a coste
 Bietole
 Rabarbaro
 Sedano coste
 Spinaci
 Ortaggi a foglia e a coste,
-altri (come crescione,
-prezzemolo, carciofi,
-tarassaco, erbe aromatiche)
+altri (come crescione, prezzemolo, carciofi, tarassaco,
+erbe aromatiche)
 Angurie
 x
-Ortaggi a frutto
 Cetrioli
 Melanzane
 Meloni
@@ -574,136 +577,66 @@ Peperoni
 Pomodori
 Zucca
 Zucchine
-Leguminose
 Fagioli
 Piselli
 Taccole
-Granoturco verdura Granoturco dolce
 
-8
-
-Grado di
-autoapprovvigionamento
-in % (art. 7)
-
-27,4
-93,1
+47,5
+26,8
+94,6
 93,2
-38,0
-53,6
-76,7
-93,9
-98,2
+40,1
+54,7
+71,8
+97,2
+96,1
 <5
 <5
-60,4
-78,3
+59,8
+77,1
 47,8
-71,1
-55,3
-80,5
-38,9
-95,0
+72,6
+56,1
+80,0
+39,9
+93,6
 100
-6,0
-72,0
-79,0
-60,1
-92,3
-41,7
+5,9
+69,9
+78,4
+59,1
+92,1
+44,1
 
-35,9
-36,0
+36,3
+35,3
 <5
 <5
-30,0
-56,6
-34,5
-56,9
-46,4
-5,5
-6,0
+29,4
+65,6
+34,6
+57,6
+49,3
+5,1
 
 Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
 
-232.112.1
-
 Gruppo
-
-Grado di
-autoapprovvigionamento
-in % (art. 7)
 
 Sottogruppo
 
 Prodotto naturale
 
+232.112.1
+
+Non
+Grado di
+disponibile autoapprov(art. 6)
+vigionamento
+in % (art. 7)
+
+Granoturco verdura
 Funghi
-
-Prataioli
-Funghi, altri
-Ortaggi, altri
-
-50,2
-<5
-<5
-
-Cotogne
-Mele da sidro
-Mele per la distillazione
-Mele, altre
-Pere da sidro
-Pere per la distillazione
-Pere, altre
-Albicocche
-Ciliegie da tavola
-Ciliegie per la distillazione
-Ciliegie, altre (come
-conserve di ciliegie)
-Pesche
-Prugne e susine da tavola
-Prugne e susine per la
-distillazione
-Fragole
-Lamponi
-Mirtilli
-More
-Ribes a grappoli
-Ribes nero
-Uva spina
-Altre bacche (come bacche
-di sambuco, cinorrodonte,
-more-lamponi, more
-di gelso) nonché kiwi
-Uva da tavola
-Uva per vino bianco
-Uva per vino rosso
-Uva, altra
-Banane
-x
-Banane da cuocere
-x
-Agrumi
-x
-Frutta e bacche, tropicali x
-e subtropicali
-
-55,5
-93,3
-81,0
-90,6
-88,9
-99,9
-61,3
-35,5
-53,7
-52,7
-39,4
-
-Altra frutta
-
-<5
-
 Altri ortaggi
 Frutta
 
@@ -720,55 +653,105 @@ Agrumi
 Frutta e bacche,
 tropicali e
 subtropicali
-Altra frutta
 
-Non disponibile
-(art. 6)
-
-<5
-26,0
-65,3
-34,7
-44,6
-7,0
-78,1
-86,9
-90,7
-87,0
-<5
+Granoturco dolce
+Prataioli
+Funghi, altri
+Ortaggi, altri
 
 <5
-64,5
-47,0
+50,1
+<5
+<5
+
+Cotogne
+Mele da sidro
+Mele per la distillazione
+Mele, altre
+Pere da sidro
+Pere per la distillazione
+Pere, altre
+Albicocche
+Ciliegie da tavola
+Ciliegie per la distillazione
+Ciliegie, altre (come conserve di ciliegie)
+Pesche
+Prugne e susine da tavola
+Prugne e susine per la
+distillazione
+Fragole
+Lamponi
+Mirtilli
+More
+Ribes a grappoli
+Ribes nero
+Uva spina
+Altre bacche (come bacche
+di sambuco, cinorrodonte,
+more-lamponi, more di
+gelso) nonché kiwi
+Uva da tavola
+Uva per vino bianco
+Uva per vino rosso
+Uva, altra
+Banane
+x
+Banane da cuocere
+x
+Agrumi
+x
+Frutta e bacche, tropicali e x
+subtropicali
+
+49,4
+74,6
+82,2
+84,0
+86,0
+100
+51,9
+29,4
+42,5
+56,8
+30,9
+<5
+21,8
+59,8
+31,1
+43,3
+5,3
+74,1
+86,8
+91,2
+87,6
+<5
+
+<5
+64,9
+45,2
 <5
 
 9
 
 232.112.1
 
-Proprietà industriale
-
 Gruppo
+
+Stimolanti
+
+Proprietà industriale
 
 Sottogruppo
 
 Prodotto naturale
 
-Non disponibile
-(art. 6)
+Altra frutta
 
-Stimolanti
+Altra frutta
 
 Caffè
 Cacao
 Tè
-
-x
-x
-x
-x
-
-Stimolanti, altri
 
 Caffè
 Cacao
@@ -777,7 +760,37 @@ Tè nero
 Erbe da tisana
 Stimolanti, altri
 
+Stimolanti, altri
 Spezie
+
+Spezie
+
+Animali
+
+Pollame
+
+Conigli
+Selvaggina
+Animali,
+pesci escl., altri
+Uova
+
+Pesci e animali
+Acquatici
+
+Non
+Grado di
+disponibile autoapprov(art. 6)
+vigionamento
+in % (art. 7)
+
+<5
+x
+x
+x
+x
+<5
+<5
 
 Spezie
 
@@ -792,67 +805,48 @@ Vitelli
 Galline da ingrasso e
 ovaiole
 Tacchini
-Pollame, altro (come
-anatre, oche, galline
-faraone)
+Pollame, altro (come anatre, oche, galline faraone)
 Conigli
 Selvaggina
 Animali, pesci escl., altri
 
 71,0
-62,4
-9,6
+63,6
+9,4
 36,2
-80,6
-97,2
-55,3
+79,9
+96,9
+56,2
 
 Uova di gallina (uova
 di Gallus domesticus)
 Uova, altre (come di
-struzzo, quaglia, anatra)
+struzzo, di quaglia,
+d’anatra)
 
-54,8
-
-Spezie
-Animali
-
-Pollame
-
-Conigli
-Selvaggina
-Animali, pesci
-escl., altri
-Uova
-
-Grado di
-autoapprovvigionamento
-in % (art. 7)
-
-<5
-<5
-
-11,8
-<5
-49,1
-29,2
-<5
-
-91,1
-
-Pesci e animali
-Acquatici
+56,2
 
 Pesci d’acqua dolce
 Pesci e animali acquatici,
 altri
+
+12,9
+<5
+45,8
+28,2
+<5
+
+81,1
+
+17,4
+x
 
 Latte
 
 Latte di vacca, di capra,
 di pecora, di bufala
 
-89,8
+88,8
 
 Altro
 
@@ -865,6 +859,3 @@ Sale (escl. sale marino)
 100
 
 10
-
-17,3
-x
