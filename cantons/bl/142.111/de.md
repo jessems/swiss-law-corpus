@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/17944/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/17947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4184"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Finanz- und
 Kirchendirektion
-Vom 1. Februar 2018 (Stand 1. Oktober 2018)
+Vom 1. Februar 2018 (Stand 1. Januar 2019)
 
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
@@ -78,19 +78,18 @@ Zuständigkeit innerhalb der Steuerverwaltung
 1
 Der Leiter oder die Leiterin des Bereichs Logistik und Projekte der Steuerverwaltung ist zuständig für die Bewilligung von einmaligen Ausgaben bis
 CHF 50‘000 für die Beschaffung von Steuerformularen und der damit zusammenhängenden graphischen Dienstleistungen.
-§ 4
-Zuständigkeit innerhalb der Zentralen Informatik
-1
-Die Geschäftsleitungsmitglieder sowie die Abteilungsleiter oder Abteilungsleiterinnen der Zentralen Informatik sind zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 20‘000 für die Beschaffung von Informatikmitteln.
-§ 5
-Zuständigkeit innerhalb des Personalamts
-1
-Die Fachbereichsleitungsmitglieder, die Teamleitungen sowie die Leitung Seminarmanagement des Personalamtes sind in ihrem Verantwortungsbereich
-zuständig für die Bewilligung von einmaligen sowie wiederkehrenden Ausgaben bis CHF 20‘000.
+§ 4*
+
+…
+
+§ 5*
+
+…
+
 § 6
 Unzulässige Weiterdelegation
 1
-Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1-5 ist unzulässig.
+Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1-3 ist unzulässig. *
 § 7
 Aufbewahrung und Nachweisbarkeit
 1
@@ -153,6 +152,36 @@ geändert
 
 GS 2018.071
 
+21.12.2018
+
+01.01.2019
+
+§4
+
+aufgehoben
+
+GS 2019.010
+
+21.12.2018
+
+01.01.2019
+
+§5
+
+aufgehoben
+
+GS 2019.010
+
+21.12.2018
+
+01.01.2019
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2019.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.014
@@ -191,6 +220,36 @@ GS 2018.014
 geändert
 
 GS 2018.071
+
+§4
+
+21.12.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2019.010
+
+§5
+
+21.12.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2019.010
+
+§ 6 Abs. 1
+
+21.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2019.010
 
 § 7 Abs. 1
 
