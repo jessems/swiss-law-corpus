@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/2552/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.313/versions/2673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Vergütungs-, Ausgleichs- und Verzugszinsen
 
 (Zinsverordnung)
 
-Vom 06.11.2013 (Stand 01.01.2018)
+Vom 06.11.2013 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -61,7 +61,7 @@ Grünenfelder
 
 # Anhänge
 
-- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/18043)
+- [Anhang 1: Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/21087)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -72,6 +72,7 @@ Grünenfelder
 | 04.11.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | 2015/6-22 |
 | 19.10.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | 2016/7-23 |
 | 25.10.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | 2017/9-23 |
+| 31.10.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | 2018/7-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -82,5 +83,6 @@ Grünenfelder
 | Anhang 1 | 04.11.2015 | 01.01.2016 | Inhalt geändert | 2015/6-22 |
 | Anhang 1 | 19.10.2016 | 01.01.2017 | Inhalt geändert | 2016/7-23 |
 | Anhang 1 | 25.10.2017 | 01.01.2018 | Inhalt geändert | 2017/9-23 |
+| Anhang 1 | 31.10.2018 | 01.01.2019 | Inhalt geändert | 2018/7-14 |
 
 [^1]: SAR 651.100
