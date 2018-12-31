@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.1"
 title: "Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.1/versions/1897/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.1/versions/2506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15005"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Niederlassung und Aufenthalt
 
 (NAG)
 
-vom 29.01.2013 (Stand 01.01.2013)
+vom 29.01.2013 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -145,11 +145,16 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Kanton betreibt für die Abfrage von Einwohnerdaten eine Datenplattform.
 
-<sup>2</sup> Die politische Gemeinde stellt dem Kanton unentgeltlich die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^10] im Einwohnerregister erfassten Daten zur Verfügung.
+<sup>2</sup> Die politische Gemeinde stellt dem Kanton unentgeltlich die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister im Einwohnerregister erfassten Daten sowie die Daten nach Art. 26a Abs. 1 des Einführungsgesetzes zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012[^10] zur Verfügung.\*
+
+<sup>3</sup> Der Kanton stellt auf der Datenplattform folgende Daten zur Verfügung: \*
+
+- a) die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister im Einwohnerregister erfassten Daten;
+- b) Daten nach Art. 26a Abs. 1 des Einführungsgesetzes zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012[^11].
 
 ###### Art. 16 Abrufverfahren
 
-<sup>1</sup> Öffentliche Organe können die Daten abrufen[^11], wenn sie:
+<sup>1</sup> Öffentliche Organe können die Daten abrufen[^12], wenn sie:
 
 - a) diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen und
 - b) durch Verordnung der Regierung dazu ermächtigt sind.
@@ -208,7 +213,7 @@ als Gesetz:[^5]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Niederlassung der Schweizer vom 5. April 1979[^12] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Niederlassung der Schweizer vom 5. April 1979[^13] wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmung
 
@@ -227,12 +232,16 @@ nGS 48–63
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 48–63 | 29.01.2013 | 01.01.2013 |
+| Art. 15, Abs. 2 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 15, Abs. 3 | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 29.01.2013 | 01.01.2013 | Erlass | Grunderlass | 48–63 |
+| 20.11.2018 | 01.01.2019 | Art. 15, Abs. 2 | geändert | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 15, Abs. 3 | eingefügt | 2019-003 |
 
 [^1]: ABl 2012, 1355 ff.
 [^2]: sGS 111.1.
@@ -243,6 +252,7 @@ nGS 48–63
 [^7]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
 [^8]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
 [^9]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
-[^10]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
-[^11]: Art. 15 des Datenschutzgesetzes vom 20. Januar 2009, sGS 142.1.
-[^12]: nGS 14–84 (sGS 453.1).
+[^10]: sGS 912.5.
+[^11]: sGS 912.5.
+[^12]: Art. 15 des Datenschutzgesetzes vom 20. Januar 2009, sGS 142.1.
+[^13]: nGS 14–84 (sGS 453.1).
