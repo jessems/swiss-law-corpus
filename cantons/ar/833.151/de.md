@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1211/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflegefinanzierung
 
 (PFV)
 
-vom 20.12.2016 (Stand 01.01.2018)
+vom 20.12.2016 (Stand 01.01.2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -44,17 +44,17 @@ verordnet:
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag |
 |---|---|---|
 | 1 | bis 20 | 13.60 \* |
-| 2 | 21 - 40 | 35.80 \* |
-| 3 | 41 - 60 | 58.00 \* |
-| 4 | 61 - 80 | 81.20 \* |
-| 5 | 81 - 100 | 103.40 \* |
-| 6 | 101 - 120 | 125.60 \* |
-| 7 | 121 - 140 | 147.80 \* |
-| 8 | 141 - 160 | 170.00 \* |
-| 9 | 161 - 180 | 193.20 \* |
-| 10 | 181 - 200 | 215.40 \* |
-| 11 | 201 - 220 | 237.60 \* |
-| 12 | mehr als 220 | 259.80 \* |
+| 2 | 21 - 40 | 37.20 \* |
+| 3 | 41 - 60 | 61.60 \* |
+| 4 | 61 - 80 | 86.00 \* |
+| 5 | 81 - 100 | 110.40 \* |
+| 6 | 101 - 120 | 134.80 \* |
+| 7 | 121 - 140 | 159.20 \* |
+| 8 | 141 - 160 | 183.60 \* |
+| 9 | 161 - 180 | 208.00 \* |
+| 10 | 181 - 200 | 232.40 \* |
+| 11 | 201 - 220 | 256.80 \* |
+| 12 | mehr als 220 | 281.20 \* |
 
 ###### Art. 4 Spezialisierter Leistungsauftrag
 
@@ -62,18 +62,18 @@ verordnet:
 
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag |
 |---|---|---|
-| 1 | bis 20 | 14.25 \* |
-| 2 | 21 - 40 | 37.55 \* |
-| 3 | 41 - 60 | 60.85 \* |
-| 4 | 61 - 80 | 85.20 \* |
-| 5 | 81 - 100 | 108.50 \* |
-| 6 | 101 - 120 | 131.80 \* |
-| 7 | 121 - 140 | 155.10 \* |
-| 8 | 141 - 160 | 178.40 \* |
-| 9 | 161 - 180 | 202.75 \* |
-| 10 | 181 - 200 | 226.05 \* |
-| 11 | 201 - 220 | 249.35 \* |
-| 12 | mehr als 220 | 272.65 \* |
+| 1 | bis 20 | 14.30 \* |
+| 2 | 21 - 40 | 39.10 \* |
+| 3 | 41 - 60 | 64.70 \* |
+| 4 | 61 - 80 | 90.30 \* |
+| 5 | 81 - 100 | 115.90 \* |
+| 6 | 101 - 120 | 141.50 \* |
+| 7 | 121 - 140 | 167.20 \* |
+| 8 | 141 - 160 | 192.80 \* |
+| 9 | 161 - 180 | 218.40 \* |
+| 10 | 181 - 200 | 244.00 \* |
+| 11 | 201 - 220 | 269.60 \* |
+| 12 | mehr als 220 | 295.30 \* |
 
 ###### Art. 5 Ermittlung des Pflegebedarfs
 
@@ -146,6 +146,10 @@ verordnet:
 | Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 93.70 |
 | Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 86.40 |
 | Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 74.60 |
+
+###### Art. 12a \* Mittel und Gegenstände
+
+<sup>1</sup> Ungedeckte Kosten für Mittel und Gegenstände, die Teil der Pflegeleistung bilden, gehen zu Lasten der Gemeinde. Das Amt für Soziales kann Weisungen für eine einheitliche Vergütung erlassen.
 
 ###### Art. 13 Ermittlung des Pflegebedarfs
 
@@ -265,6 +269,30 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | 09.01.2018 | 01.01.2018 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 1351 / 2018, S. 40 |
 | 09.01.2018 | 01.01.2018 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1351 / 2018, S. 40 |
 | 09.01.2018 | 01.01.2018 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1351 / 2018, S. 40 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
+| 27.11.2018 | 01.01.2019 | Art. 12a | eingefügt | 1370 / 2018, S. 1623 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -273,28 +301,52 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | Erlass | 20.12.2016 | 01.01.2017 | Erstfassung | 1330 / 2016, S. 1710 |
 | Art. 3 Abs. 1, Tabelle, "1" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "2" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "3" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "4" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "5" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "6" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "7" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "8" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "9" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "10" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "11" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 3 Abs. 1, Tabelle, "12" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "1" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "2" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "3" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "4" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "5" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "6" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "7" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "8" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "9" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "10" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
+| Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 12a | 27.11.2018 | 01.01.2019 | eingefügt | 1370 / 2018, S. 1623 |
 
 [^1]: PFG (bGS 833.15)
 [^2]: bGS 811.1
