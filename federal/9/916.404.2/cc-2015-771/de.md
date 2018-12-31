@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20190101-de-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 28. Oktober 2015 (Stand am 1. Januar 2018)
+vom 28. Oktober 2015 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -84,7 +84,6 @@ Aufhebung und Änderung anderer Erlasse
 1 Die Verordnung vom 16. Juni 20065 über die Gebühren für den Tierverkehr wird
 
 aufgehoben.
-
 2 …6
 
 Art. 8
@@ -124,32 +123,32 @@ Ohrmarken mit einer Lieferfrist von drei Wochen, pro Stück:
 
 für Tiere der Rindergattung, Büffel und Bisons (Doppelohrmarke)
 
-4.75
+3.60
 
 1.1.2
 
 für Tiere der Schaf- und der Ziegengattung
 
-–.57
+–.45
 
 1.1.3
 
 für Tiere der Schweinegattung
 
-–.33
+–.25
 
 1.1.4
 
 für in Gehege gehaltenes Wild der Ordnung Paarhufer
 
-–.33
+–.25
 
 1.2
 
 Ersatz von Ohrmarken mit einer Lieferfrist von fünf Arbeitstagen für Tiere der Rinder-, Schaf- und Ziegengattung,
 für Büffel und Bisons, pro Stück
 
-2.40
+1.80
 
 1.3
 
@@ -167,26 +166,27 @@ Porto
 
 Zuschlag für die Zustellung innerhalb von 24 Stunden
 
-1.50
-nach Posttarif
-7.50
-
 2
 
 Registrierung von Equiden
 
 2.1
 
-Registrierung eines Equiden bei der Meldung der Geburt oder der erstmaligen Einfuhr
+Registrierung eines Equiden bei der Meldung der Geburt oder
+der erstmaligen Einfuhr
 
-38.—
+28.50
 
 2.2
 
 Nachregistrierung eines Equiden, der vor dem 1. Januar 2011
 geboren oder erstmalig eingeführt worden ist
 
-57.—
+43.—
+
+1.50
+nach Posttarif
+7.50
 
 3
 
@@ -200,22 +200,23 @@ bei Tieren der Rindergattung, Büffeln und Bisons
 
 bei Tieren der Schweinegattung
 
-–.10
+–.07
 
 3.3
 
 bei Equiden
 
-4.75
+3.60
 
 Meldung eines geschlachteten Tiers:
 
 7
 
-4.75
+3.60
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6153).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017 (AS 2017 6153). Bereinigt gemäss
+Anhang der V vom 31. Okt. 2018 (AS 2018 4275) und Ziff. I der V vom 30. Nov. 2018,
+in Kraft seit 1. Jan. 2019 (AS 2018 4697).
 
 3
 
@@ -279,8 +280,8 @@ Bei Equiden:
 
 4.3.1
 
-fehlende Meldung nach Artikel 8 Absätze 2–5 der
-TVD-Verordnung
+fehlende Meldung nach Artikel 8 Absätze 1 Buchstabe c, 2,
+4 Buchstabe c und 5 Buchstaben d und e der TVD-Verordnung
 
 5.—
 
