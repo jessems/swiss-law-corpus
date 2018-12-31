@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.102"
 title: "Règlement concernant le service de ramonage"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53232/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/53233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10012"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le service de ramonage (RSR)
 
 Etat au
 er
-1 août 2013
+1 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
@@ -207,14 +207,15 @@ cuisinière à gaz) est réglé comme suit:
 1. Installations à combustibles liquides (avec ou sans brûleur):
 a) à évaporation d'huile .................................................... 2 fois par an
 b) à air pulsé > 70 kW ...................................................... 2 fois par an
-c) à air pulsé 70 kW ...................................................... 1 fois par an
+c) à air pulsé  70 kW ...................................................... 1 fois par an
 2. Installations de chauffage à combustibles solides:
 a) à tirage naturel ............................................................. 2 fois par an
 b) avec régulation des gaz de combustion ....................... 2 fois par an
 c) d'appoint (cheminée de salon, fourneaux-cheminées,
 foispulsé
-par an70 kW
+par an
 etc.)............................................................................... à1air
+ 70 kW
 ou, en cas d'exploitation purement occasionnelle,
 d'entente avec le propriétaire du bâtiment, son
 représentant ou l'exploitant. A défaut d'entente et sur
@@ -460,7 +461,7 @@ RLN XV 462; FO 1994 N° 5
 ANNEXE
 
 Tarif cantonal pour le service de ramonage21)
-Valable dès le 1er septembre 2009
+Valable dès le 1er janvier 2019
 
 Notice explicative
 A) Salaire horaire de l'exécutant
@@ -475,10 +476,10 @@ Ouvrier ramoneur
 Apprenti 1ère année
 Apprenti 2e et 3e année
 
-MR ................................................. 75.10
-OR ................................................. 70.55
-AP1ère ............................................ 19.20
-AP2e/AP3e ..................................... 28.45
+MR ................................................. 81.10
+OR ................................................. 76.20
+AP1ère ............................................ 20.75
+AP2e/AP3e ..................................... 30.70
 
 B) Intervention d'urgence / Heures supplémentaires
 – Dimanche et jour férié ................................................ supplément 100%
@@ -489,7 +490,7 @@ C) Le prix des travaux de ramonage se détermine
 a) soit par le temps imparti (TIM), indifféremment que le travail soit
 effectué par le maître ramoneur (MR), l'ouvrier ramoneur (OR), ou par
 l'apprenti (AP) quant à la durée, mais calculé comme suit:
-(2x Fr. 70.55) + (1x Fr. 75.10) = Fr. 72.06/heure
+(2x Fr. 76.20) + (1x Fr. 81.10) = Fr. 77.83/heure
 3
 L'AP1ère ou l'AP2e ne travaille jamais sans OR ou MR;
 b) soit par le temps effectif (TEF), calculé en référence au salaire de
@@ -497,14 +498,16 @@ l’exécutant, à savoir l’OR ou le MR;
 c) par une taxe de base unique (TB) forfaitaire de 17 minutes, perçue en
 sus du TIM, du TEF ou des prix fixes pour les chauffages centraux
 jusqu'à 600 kW), et calculée en référence au TIM, soit:
-Fr. 72.06 x 17' = Fr. 20.40
+Fr. 77.83 x 17' = Fr. 22.05
 60'
 d) les chauffages centraux indiquent des prix fixes selon la puissance en
 kW, et ce jusqu'à 1000 kW.
 
 21)
 
-Teneur selon A du 25 janvier 2005 (FO 2005 N° 8) et A du 12 août 2009 (FO 2009 N° 33)
+Teneur selon A du 25 janvier 2005 (FO 2005 N° 8), A du 12 août 2009 (FO 2009 N° 33) et A
+er
+du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1 janvier 2019
 
 7
 
@@ -543,7 +546,7 @@ Pour les immeubles avec chauffages individuels pouvant être nettoyés
 en une seule opération, la taxe de base s'élève à 5 minutes par
 appartement, mais au moins à 17 minutes par immeuble.
 Une indemnité égale à une TB et demie peut être facturée, si le
-ramonage ordinaire annoncé réglementairement 3 jours ouvrables à
+ramonage ordinaire annoncé réglementairement 10 jours ouvrables à
 l'avance n'a pu être exécuté.
 Pour les travaux extra-périodiques et ceux effectués à l'extérieur de
 l'arrondissement attribué, la TB peut être augmentée en
@@ -606,45 +609,50 @@ jusqu'à
 900 kW
 1000 kW
 
-que
+ que
 
 1000 kW
 
 Prix fixe en Fr.
-(25.800) .............................................. 60.05
-(34.400) .............................................. 72.05
-(43.000) .............................................. 78.05
-(51.600) .............................................. 84.05
-(60.200) .............................................. 90.10
-(68.800) .............................................. 96.10
-(77.400) ............................................ 102.10
-(86.000) ............................................ 108.10
-(129.000) ............................................ 132.10
-(172.000) ............................................ 150.10
-(215.000) ............................................ 168.15
-(258.000) ............................................ 186.15
-(301.000) ............................................ 204.20
-(344.000) ............................................ 216.20
-(387.000) ............................................ 228.20
-(430.000) ............................................ 240.20
-(516.000) ............................................ 252.25
-(602.000) ............................................ 264.25
-(688.000) ............................................ 276.25
-(774.000) ............................................ 288.25
-(860.000) ............................................ 300.25
+(25.800) .............................................. 64.85
+(34.400) .............................................. 77.80
+(43.000) .............................................. 84.30
+(51.600) .............................................. 90.75
+(60.200) .............................................. 97.30
+(68.800) ............................................ 103.80
+(77.400) ............................................ 110.25
+(86.000) ............................................ 116.75
+(129.000) ............................................ 142.65
+(172.000) ............................................ 162.10
+(215.000) ............................................ 181.60
+(258.000) ............................................ 201.05
+(301.000) ............................................ 220.55
+(344.000) ............................................ 233.50
+(387.000) ............................................ 246.45
+(430.000) ............................................ 259.40
+(516.000) ............................................ 272.45
+(602.000) ............................................ 285.40
+(688.000) ............................................ 298.35
+(774.000) ............................................ 311.30
+(860.000) ............................................ 324.25
 (dès 860.001)
+
+
 
 TEF
 
-Majoration pour dispositifs auxiliaires (chicanes et éléments d'aide à la
+Majoration pour dispositifs auxiliaires, pour autant que le temps
+correspondant au forfait soit dépassé (chicanes et éléments d'aide à la
 combustion, carrosseries spéciales et entraves anormales au service de
 nettoyage):
 – jusqu'à 5
-inclus dans le prix fixe
+ inclus dans le prix fixe
 – à partir de 6
-+ 1/10 du prix fixe ou du TEF si la puissance est
+ + 1/10 du prix fixe ou du TEF si la puissance est
 supérieure à 1000 kW.
 Nettoyage des installations de filtrage:
+
+
 
 TEF
 
@@ -662,17 +670,17 @@ carneau supplémentaire
 chacun représentant 1 carneau)
 Majoration pour four à rôtir
 
-45' TIM
-55' TIM
+45' TIM 
+55' TIM 
 
-54.05
-66.05
+58.35
+71.35
 
-4' TIM
-4' TIM
+4' TIM 
+4' TIM 
 
-4.80
-4.80
+5.20
+5.20
 
 3. Fourneaux, fourneaux à banc, fourneaux portatifs, fourneaux en
 faïence, fourneaux de bain, fours et installations similaires
@@ -684,15 +692,15 @@ carneau supplémentaire
 chacun représentant 1 carneau)
 Majoration par chapiteau
 
-12' TIM
+12' TIM 
 
-14.40
+15.55
 
-4' TIM
-6' TIM
+4' TIM 
+6' TIM 
 
-4.80
-7.20
+5.20
+7.80
 
 4. Cuisinière à trous
 Fr.
@@ -704,15 +712,15 @@ les plaques de cuisson)
 Majoration pour chauffe-eau et
 bouilleur intégrés
 
-10' TIM
-4' TIM
+10' TIM 
+4' TIM 
 
-12.00
-4.80
+12.95
+5.20
 
-4' TIM
+4' TIM 
 
-4.80
+5.20
 
 5. Cuisinières à plaques
 Fr.
@@ -724,19 +732,19 @@ Majoration pour chauffe-eau et bouilleur
 intégrés
 Majoration pour four à rôtir
 
-18' TIM
+18' TIM 
 
-21.60
+23.35
 
-4' TIM
+4' TIM 
 
-4.80
+5.20
 
-4' TIM
-4' TIM
+4' TIM 
+4' TIM 
 
-4.80
-4.80
+5.20
+5.20
 
 6. Fourneaux à mazout
 Fr.
@@ -748,20 +756,22 @@ Pulseur d'air nécessaire à la combustion
 
 10
 
-20' TIM
-25' TIM
+20' TIM 
+25' TIM 
 
-24.00
-30.00
+25.95
+32.40
 
-5' TIM
-10' TIM
+5' TIM 
+10' TIM 
 
-6.00
-12.00
+6.50
+12.95
 
 861.102
 7. Cheminées de salon, fumoirs, chambresfumoirs et installations similaires
+
+
 
 TEF
 
@@ -775,23 +785,28 @@ nettoyage du conduit de fumée et des tuyaux de raccordement excédant 3
 m de longueur sont facturés séparément.
 8.1. Conduits de fumée
 Fr.
-Dès 3.01 m de longueur
+16' TIM 
 
-Temps moyen
+20.75
 
-16' TIM
-
-19.20
-
-8.2. Conduits de fumées pénétrables
 Conduits de fumée dans lesquels le ramoneur
 doit pénétrer pour procéder au nettoyage
+
+
 
 TEF
 
 8.3. Brûlage
 
+
+
 TEF
+
+Dès 3.01 m de longueur
+
+Temps moyen
+
+8.2. Conduits de fumées pénétrables
 
 8.4. Tuyaux de raccordement
 Fr.
@@ -800,38 +815,43 @@ Fr.
 8,01 m de longueur et plus
 (pour le calcul, deux coudes constituent 1 m)
 
-6' TIM
-10' TIM
+6' TIM 
+10' TIM 
+
 
-7.20
-12.00
-TEF
-
-Installations et conduits de fumée; contrôle par brossage
-
+7.80
+12.95
 TEF
 
 9. Installations de chauffage à gaz
+
 
-10. Installations industrielles
+TEF
+
 Installations dans des exploitations artisanales, industrielles
 et similaires qui ne servent pas au chauffage de locaux
+
 
 TEF
+
+
+
+TEF
+
+Installations et conduits de fumée; contrôle par brossage
+10. Installations industrielles
 
 11. Travaux de contrôle
-
-TEF
 
 12. Taxe de base y.c. contrôle des cheminées sans ramonage
 Fr.
 En sus du TIM, du TEF et des prix fixes
 
-17' TIM
+17' TIM 
 
-20.40
+22.05
 
-13. Nettoyage avec des produits alcalins
+13. Nettoyage par voie humide
 Les coûts supplémentaires ne doivent pas excéder 50% des coûts du
 nettoyage mécanique, sans compter la taxe de base. Dans ces coûts sont
 compris le temps de travail supplémentaire, le matériel et les frais
