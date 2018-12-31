@@ -5,727 +5,386 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG)"
 short: "OHG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-232-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2008-232-20190101-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Hilfe an Opfer von Straftaten
-
 312.5
+
+Bundesgesetz *<br>*über die Hilfe an Opfer von Straftaten
 
 (Opferhilfegesetz, OHG)
-vom 23. März 2007 (Stand am 1. Januar 2011)
+
+vom 23. März 2007 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 123 und 124 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 9. November 20052,
+
+gestützt auf die Artikel 123 und 124 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 9. November 2005[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Grundsätze
+###### Art. 1 Grundsätze
 
-1 Jede Person, die durch eine Straftat in ihrer körperlichen, psychischen oder sexu-
+<sup>1</sup> Jede Person, die durch eine Straftat in ihrer körperlichen, psychischen oder sexuellen Integrität unmittelbar beeinträchtigt worden ist (Opfer), hat Anspruch auf Unterstützung nach diesem Gesetz (Opferhilfe).
 
-ellen Integrität unmittelbar beeinträchtigt worden ist (Opfer), hat Anspruch auf
-Unterstützung nach diesem Gesetz (Opferhilfe).
-2 Anspruch auf Opferhilfe haben auch der Ehegatte oder die Ehegattin des Opfers,
+<sup>2</sup> Anspruch auf Opferhilfe haben auch der Ehegatte oder die Ehegattin des Opfers, seine Kinder und Eltern sowie andere Personen, die ihm in ähnlicher Weise nahestehen (Angehörige).
 
-seine Kinder und Eltern sowie andere Personen, die ihm in ähnlicher Weise nahestehen (Angehörige).
-3 Der Anspruch besteht unabhängig davon, ob der Täter oder die Täterin:
+<sup>3</sup>
 
-a.
+Der Anspruch besteht unabhängig davon, ob der Täter oder die Täterin:
 
-ermittelt worden ist;
+- a. ermittelt worden ist;
+- b. sich schuldhaft verhalten hat;
+- c. vorsätzlich oder fahrlässig gehandelt hat.
 
-b.
-
-sich schuldhaft verhalten hat;
-
-c.
-
-vorsätzlich oder fahrlässig gehandelt hat.
-
-Art. 2
-
-Formen der Opferhilfe
+###### Art. 2 Formen der Opferhilfe
 
 Die Opferhilfe umfasst:
-a.
 
-Beratung und Soforthilfe;
+- a. Beratung und Soforthilfe;
+- b. längerfristige Hilfe der Beratungsstellen;
+- c. Kostenbeiträge für längerfristige Hilfe Dritter;
+- d. Entschädigung;
+- e. Genugtuung;
+- f. Befreiung von Verfahrenskosten;
+- g. …[^3]
 
-b.
+###### Art. 3 Örtlicher Geltungsbereich
 
-längerfristige Hilfe der Beratungsstellen;
+<sup>1</sup> Opferhilfe wird gewährt, wenn die Straftat in der Schweiz begangen worden ist.
 
-c.
+<sup>2</sup> Ist die Straftat im Ausland begangen worden, so werden die Leistungen der Beratungsstellen unter den in diesem Gesetz genannten besonderen Bedingungen gewährt (Art. 17); Entschädigungen und Genugtuungen werden keine gewährt.
 
-Kostenbeiträge für längerfristige Hilfe Dritter;
+###### Art. 4 Subsidiarität der Opferhilfe
 
-d.
+<sup>1</sup> Leistungen der Opferhilfe werden nur endgültig gewährt, wenn der Täter oder die Täterin oder eine andere verpflichtete Person oder Institution keine oder keine genügende Leistung erbringt.
 
-Entschädigung;
+<sup>2</sup> Wer Kostenbeiträge für die längerfristige Hilfe Dritter, eine Entschädigung oder eine Genugtuung beansprucht, muss glaubhaft machen, dass die Voraussetzungen nach Absatz 1 erfüllt sind, es sei denn, es sei ihm oder ihr angesichts der besonderen Umstände nicht zumutbar, sich um Leistungen Dritter zu bemühen.
 
-e.
-
-Genugtuung;
-
-AS 2008 1607
-1
-SR 101
-2
-BBl 2005 7165
-
-1
-
-312.5
-
-Strafprozessrecht
-
-f.
-
-Befreiung von Verfahrenskosten;
-
-g.
-
-…3
-
-Art. 3
-
-Örtlicher Geltungsbereich
-
-1 Opferhilfe wird gewährt, wenn die Straftat in der Schweiz begangen worden ist.
-2 Ist die Straftat im Ausland begangen worden, so werden die Leistungen der Bera-
-
-tungsstellen unter den in diesem Gesetz genannten besonderen Bedingungen
-gewährt (Art. 17); Entschädigungen und Genugtuungen werden keine gewährt.
-Art. 4
-
-Subsidiarität der Opferhilfe
-
-1 Leistungen der Opferhilfe werden nur endgültig gewährt, wenn der Täter oder die
-
-Täterin oder eine andere verpflichtete Person oder Institution keine oder keine
-genügende Leistung erbringt.
-2 Wer Kostenbeiträge für die längerfristige Hilfe Dritter, eine Entschädigung oder
-
-eine Genugtuung beansprucht, muss glaubhaft machen, dass die Voraussetzungen
-nach Absatz 1 erfüllt sind, es sei denn, es sei ihm oder ihr angesichts der besonderen
-Umstände nicht zumutbar, sich um Leistungen Dritter zu bemühen.
-Art. 5
-
-Unentgeltliche Leistungen
+###### Art. 5 Unentgeltliche Leistungen
 
 Die Beratung, die Soforthilfe und die von den Beratungsstellen erbrachte längerfristige Hilfe sind für das Opfer und seine Angehörigen unentgeltlich.
-Art. 6
 
-Berücksichtigung der Einnahmen bei den übrigen Leistungen
+###### Art. 6 Berücksichtigung der Einnahmen bei den übrigen Leistungen
 
-1 Anspruch auf Kostenbeiträge für längerfristige Hilfe Dritter und auf Entschädigung
+<sup>1</sup> Anspruch auf Kostenbeiträge für längerfristige Hilfe Dritter und auf Entschädigung besteht nur, wenn die anrechenbaren Einnahmen des Opfers oder seiner Angehörigen das Vierfache des massgebenden Betrags für den allgemeinen Lebensbedarf nach Artikel 10 Absatz 1 Buchstabe a des Bundesgesetzes vom 6. Oktober 2006[^4] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) nicht übersteigen.[^5]
 
-besteht nur, wenn die anrechenbaren Einnahmen des Opfers oder seiner Angehörigen das Vierfache des massgebenden Betrags für den allgemeinen Lebensbedarf
-nach Artikel 10 Absatz 1 Buchstabe a des Bundesgesetzes vom 6. Oktober 20064
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(ELG) nicht übersteigen.5
-2 Die anrechenbaren Einnahmen der anspruchsberechtigten Person berechnen sich
+<sup>2</sup> Die anrechenbaren Einnahmen der anspruchsberechtigten Person berechnen sich nach Artikel 11 ELG; massgeblich sind die voraussichtlichen Einnahmen nach der Straftat.[^6]
 
-nach Artikel 11 ELG; massgeblich sind die voraussichtlichen Einnahmen nach der
-Straftat.6
-3 Die Genugtuung wird unabhängig von den Einnahmen der anspruchsberechtigten
+<sup>3</sup> Die Genugtuung wird unabhängig von den Einnahmen der anspruchsberechtigten Person ausgerichtet.
 
-Person ausgerichtet.
+###### Art. 7 Übergang von Ansprüchen auf den Kanton
 
-3
-4
-5
-6
+<sup>1</sup> Hat ein Kanton gestützt auf dieses Gesetz Opferhilfe geleistet, so gehen die Ansprüche für Leistungen gleicher Art, die dem Opfer oder dessen Angehörigen auf Grund der Straftat zustehen, im Umfang der kantonalen Leistungen von der anspruchsberechtigten Person auf den Kanton über.
 
-2
+<sup>2</sup> Diese Ansprüche haben Vorrang vor den verbleibenden Ansprüchen der anspruchsberechtigten Person sowie der Rückgriffsansprüche Dritter.
 
-Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 831.30
-Siehe Art. 49 (Koordination mit dem ELG)
-Siehe Art. 49 (Koordination mit dem ELG)
+<sup>3</sup> Der Kanton verzichtet darauf, seinen Anspruch gegenüber dem Täter oder der Täterin geltend zu machen, wenn dadurch schützenswerte Interessen des Opfers oder seiner Angehörigen oder die Wiedereingliederung des Täters oder der Täterin gefährdet würden.
 
-312.5
+###### Art. 8[^7] Information über die Opferhilfe und Meldung
 
-Opferhilfegesetz
+<sup>1</sup> Die Strafverfolgungsbehörden informieren das Opfer über die Opferhilfe und leiten unter bestimmten Voraussetzungen Name und Adresse an eine Beratungsstelle weiter. Die entsprechenden Pflichten richten sich nach der einschlägigen Verfahrensordnung.
 
-Art. 7
+<sup>2</sup> Eine in der Schweiz wohnhafte Person, die im Ausland Opfer einer Straftat geworden ist, kann sich an eine schweizerische Vertretung oder an die mit dem schweizerischen konsularischen Schutz betraute Stelle wenden. Diese Stellen informieren das Opfer über die Opferhilfe in der Schweiz. Sie melden Name und Adresse des Opfers einer Beratungsstelle, sofern dieses damit einverstanden ist.
 
-Übergang von Ansprüchen auf den Kanton
+<sup>3</sup> Die Absätze 1 und 2 finden auf Angehörige des Opfers sinngemäss Anwendung.
 
-1 Hat
+# 2. Kapitel: Leistungen der Beratungsstellen
 
-ein Kanton gestützt auf dieses Gesetz Opferhilfe geleistet, so gehen die
-Ansprüche für Leistungen gleicher Art, die dem Opfer oder dessen Angehörigen auf
-Grund der Straftat zustehen, im Umfang der kantonalen Leistungen von der
-anspruchsberechtigten Person auf den Kanton über.
+## 1. Abschnitt: Beratungsstellen
 
-2 Diese
+###### Art. 9 Angebot
 
-Ansprüche haben Vorrang vor den verbleibenden Ansprüchen der
-anspruchsberechtigten Person sowie der Rückgriffsansprüche Dritter.
+<sup>1</sup> Die Kantone sorgen dafür, dass fachlich selbstständige öffentliche oder private Beratungsstellen zur Verfügung stehen. Dabei tragen sie den besonderen Bedürfnissen verschiedener Opferkategorien Rechnung.
 
-3 Der Kanton verzichtet darauf, seinen Anspruch gegenüber dem Täter oder der
+<sup>2</sup> Sie können gemeinsame Beratungsstellen betreiben.
 
-Täterin geltend zu machen, wenn dadurch schützenswerte Interessen des Opfers oder
-seiner Angehörigen oder die Wiedereingliederung des Täters oder der Täterin
-gefährdet würden.
-Art. 87
+###### Art. 10 Akteneinsicht
 
-Information über die Opferhilfe und Meldung
+<sup>1</sup> Die Beratungsstellen können Einsicht nehmen in Akten von Strafverfolgungsbehörden und Gerichten aus Verfahren, an denen das Opfer oder seine Angehörigen teilnehmen, sofern diese ihre Zustimmung erteilt haben.
 
-1 Die Strafverfolgungsbehörden informieren das Opfer über die Opferhilfe und leiten
+<sup>2</sup> Das Akteneinsichtsrecht darf den Beratungsstellen nur so weit verweigert werden, als dies gemäss massgebendem Prozessrecht auch gegenüber der geschädigten Person zulässig wäre.
 
-unter bestimmten Voraussetzungen Name und Adresse an eine Beratungsstelle
-weiter. Die entsprechenden Pflichten richten sich nach der einschlägigen Verfahrensordnung.
-2 Eine in der Schweiz wohnhafte Person, die im Ausland Opfer einer Straftat gewor-
+###### Art. 11 Schweigepflicht
 
-den ist, kann sich an eine schweizerische Vertretung oder an die mit dem schweizerischen konsularischen Schutz betraute Stelle wenden. Diese Stellen informieren das
-Opfer über die Opferhilfe in der Schweiz. Sie melden Name und Adresse des Opfers
-einer Beratungsstelle, sofern dieses damit einverstanden ist.
-3 Die Absätze 1 und 2 finden auf Angehörige des Opfers sinngemäss Anwendung.
+<sup>1</sup> Personen, die für eine Beratungsstelle arbeiten, haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Die Schweigepflicht gilt auch nach Beendigung dieser Mitarbeit. Vorbehalten bleiben die Zeugnispflichten nach der Strafprozessordnung[^8].[^9]
 
-2. Kapitel: Leistungen der Beratungsstellen
-1. Abschnitt: Beratungsstellen
-Art. 9
+<sup>2</sup> Die Schweigepflicht ist aufgehoben, wenn die beratene Person damit einverstanden ist.
 
-Angebot
+<sup>3</sup> Ist die körperliche, psychische oder sexuelle Integrität einer minderjährigen Person oder einer Person unter umfassender Beistandschaft ernsthaft gefährdet, so kann die Beratungsstelle die Kindes- und Erwachsenenschutzbehörde informieren oder bei der Strafverfolgungsbehörde Anzeige erstatten.[^10]
 
-1 Die Kantone sorgen dafür, dass fachlich selbstständige öffentliche oder private
+<sup>4</sup> Wer die Schweigepflicht verletzt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
-Beratungsstellen zur Verfügung stehen. Dabei tragen sie den besonderen Bedürfnissen verschiedener Opferkategorien Rechnung.
-2 Sie können gemeinsame Beratungsstellen betreiben.
+## 2. Abschnitt: Hilfe der Beratungsstellen und Kostenbeiträge
 
-Art. 10
+###### Art. 12 Beratung
 
-Akteneinsicht
+<sup>1</sup> Die Beratungsstellen beraten das Opfer und seine Angehörigen und unterstützen sie bei der Wahrnehmung ihrer Rechte.
 
-1 Die
+<sup>2</sup> Erhalten die Beratungsstellen eine Meldung nach Artikel 8 Absatz 2 oder 3, so nehmen sie mit dem Opfer oder seinen Angehörigen Kontakt auf.
 
-Beratungsstellen können Einsicht nehmen in Akten von Strafverfolgungsbehörden und Gerichten aus Verfahren, an denen das Opfer oder seine Angehörigen
-teilnehmen, sofern diese ihre Zustimmung erteilt haben.
+###### Art. 13 Soforthilfe und längerfristige Hilfe
 
-7
+<sup>1</sup> Die Beratungsstellen leisten dem Opfer und seinen Angehörigen sofort Hilfe für die dringendsten Bedürfnisse, die als Folge der Straftat entstehen (Soforthilfe).
 
-Fassung gemäss Anhang Ziff. II 8 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+<sup>2</sup> Sie leisten dem Opfer und dessen Angehörigen soweit nötig zusätzliche Hilfe, bis sich der gesundheitliche Zustand der betroffenen Person stabilisiert hat und bis die übrigen Folgen der Straftat möglichst beseitigt oder ausgeglichen sind (längerfristige Hilfe).
 
-3
+<sup>3</sup> Die Beratungsstellen können die Soforthilfe und die längerfristige Hilfe durch Dritte erbringen lassen.
 
-312.5
+###### Art. 14 Umfang der Leistungen
 
-Strafprozessrecht
+<sup>1</sup> Die Leistungen umfassen die angemessene medizinische, psychologische, soziale, materielle und juristische Hilfe in der Schweiz, die als Folge der Straftat notwendig geworden ist. Die Beratungsstellen besorgen dem Opfer oder seinen Angehörigen bei Bedarf eine Notunterkunft.
 
-2 Das Akteneinsichtsrecht darf den Beratungsstellen nur so weit verweigert werden,
+<sup>2</sup> Eine Person mit Wohnsitz im Ausland, die in der Schweiz Opfer einer Straftat wurde, hat zudem Anspruch auf Kostenbeiträge an die Heilungskosten am Wohnsitz.
 
-als dies gemäss massgebendem Prozessrecht auch gegenüber der geschädigten
-Person zulässig wäre.
-Art. 11
+###### Art. 15 Zugang zu den Beratungsstellen
 
-Schweigepflicht
+<sup>1</sup> Die Kantone sorgen dafür, dass das Opfer und seine Angehörigen innert angemessener Frist Soforthilfe erhalten können.
 
-1 Personen, die für eine Beratungsstelle arbeiten, haben über ihre Wahrnehmungen
+<sup>2</sup> Die Leistungen der Beratungsstellen können unabhängig vom Zeitpunkt der Begehung der Straftat in Anspruch genommen werden.
 
-gegenüber Behörden und Privaten zu schweigen. Die Schweigepflicht gilt auch nach
-Beendigung dieser Mitarbeit. Vorbehalten bleiben die Zeugnispflichten nach der
-Strafprozessordnung vom 5. Oktober 20078.9
-2 Die Schweigepflicht ist aufgehoben, wenn die beratene Person damit einverstanden
+<sup>3</sup> Das Opfer und seine Angehörigen können sich an eine Beratungsstelle ihrer Wahl wenden.
 
-ist.
-3 Ist die körperliche, psychische oder sexuelle Integrität eines minderjährigen Opfers
-
-oder einer anderen unmündigen Person ernsthaft gefährdet, so kann die Beratungsstelle die Vormundschaftsbehörde informieren oder bei der Strafverfolgungsbehörde
-Anzeige erstatten.
-4 Wer die Schweigepflicht verletzt, wird mit Freiheitsstrafe bis zu drei Jahren oder
-
-mit Geldstrafe bestraft.
-
-2. Abschnitt: Hilfe der Beratungsstellen und Kostenbeiträge
-Art. 12
-
-Beratung
-
-1 Die Beratungsstellen beraten das Opfer und seine Angehörigen und unterstützen
-
-sie bei der Wahrnehmung ihrer Rechte.
-2 Erhalten die Beratungsstellen eine Meldung nach Artikel 8 Absatz 2 oder 3, so
-
-nehmen sie mit dem Opfer oder seinen Angehörigen Kontakt auf.
-Art. 13
-
-Soforthilfe und längerfristige Hilfe
-
-1 Die Beratungsstellen leisten dem Opfer und seinen Angehörigen sofort Hilfe für
-
-die dringendsten Bedürfnisse, die als Folge der Straftat entstehen (Soforthilfe).
-2 Sie leisten dem Opfer und dessen Angehörigen soweit nötig zusätzliche Hilfe, bis
-
-sich der gesundheitliche Zustand der betroffenen Person stabilisiert hat und bis die
-übrigen Folgen der Straftat möglichst beseitigt oder ausgeglichen sind (längerfristige
-Hilfe).
-3 Die Beratungsstellen können die Soforthilfe und die längerfristige Hilfe durch
-
-Dritte erbringen lassen.
-
-8
-9
-
-4
-
-SR 312.0
-Fassung zweiter und dritter Satz gemäss Anhang 1 Ziff. II 10 der Strafprozessordnung
-vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-312.5
-
-Opferhilfegesetz
-
-Art. 14
-
-Umfang der Leistungen
-
-1 Die Leistungen umfassen die angemessene medizinische, psychologische, soziale,
-
-materielle und juristische Hilfe in der Schweiz, die als Folge der Straftat notwendig
-geworden ist. Die Beratungsstellen besorgen dem Opfer oder seinen Angehörigen
-bei Bedarf eine Notunterkunft.
-2 Eine Person mit Wohnsitz im Ausland, die in der Schweiz Opfer einer Straftat
-
-wurde, hat zudem Anspruch auf Kostenbeiträge an die Heilungskosten am Wohnsitz.
-Art. 15
-
-Zugang zu den Beratungsstellen
-
-1 Die Kantone sorgen dafür, dass das Opfer und seine Angehörigen innert angemes-
-
-sener Frist Soforthilfe erhalten können.
-2 Die Leistungen der Beratungsstellen können unabhängig vom Zeitpunkt der Bege-
-
-hung der Straftat in Anspruch genommen werden.
-3 Das Opfer und seine Angehörigen können sich an eine Beratungsstelle ihrer Wahl
-
-wenden.
-Art. 1610
-
-Kostenbeiträge für längerfristige Hilfe Dritter
+###### Art. 16[^11] Kostenbeiträge für längerfristige Hilfe Dritter
 
 Die Kosten für längerfristige Hilfe Dritter werden wie folgt gedeckt:
-a.
 
-ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den doppelten massgebenden
-Betrag für den allgemeinen Lebensbedarf nicht übersteigen;
+- a. ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den doppelten massgebenden Betrag für den allgemeinen Lebensbedarf nicht übersteigen;
+- b. anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem doppelten und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.
 
-b.
+## 3. Abschnitt: Straftat im Ausland
 
-anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem doppelten
-und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.
+###### Art. 17
 
-3. Abschnitt: Straftat im Ausland
-Art. 17
-1 Bei einer Straftat im Ausland haben Anspruch auf Hilfe nach diesem Kapitel:
+<sup>1</sup>
 
-a.
+Bei einer Straftat im Ausland haben Anspruch auf Hilfe nach diesem Kapitel:
 
-das Opfer, wenn es im Zeitpunkt der Straftat und im Zeitpunkt der Gesuchstellung Wohnsitz in der Schweiz hatte;
+- a. das Opfer, wenn es im Zeitpunkt der Straftat und im Zeitpunkt der Gesuchstellung Wohnsitz in der Schweiz hatte;
+- b. die Angehörigen des Opfers, wenn sowohl sie als auch das Opfer im Zeitpunkt der Straftat und im Zeitpunkt der Gesuchstellung Wohnsitz in der Schweiz hatten.
 
-b.
+<sup>2</sup> Hilfe wird nur geleistet, wenn der Staat, in dem die Straftat begangen wurde, keine oder keine genügenden Leistungen erbringt.
 
-die Angehörigen des Opfers, wenn sowohl sie als auch das Opfer im Zeitpunkt der Straftat und im Zeitpunkt der Gesuchstellung Wohnsitz in der
-Schweiz hatten.
+## 4. Abschnitt: Kostenverteilung zwischen den Kantonen
 
-2 Hilfe wird nur geleistet, wenn der Staat, in dem die Straftat begangen wurde, keine
+###### Art. 18
 
-oder keine genügenden Leistungen erbringt.
-10
+<sup>1</sup> Ein Kanton, der Leistungen nach diesem Kapitel zu Gunsten von Personen mit Wohnsitz in einem anderen Kanton erbringt, erhält von diesem eine Abgeltung.
 
-Siehe Art. 49 (Koordination mit dem ELG)
+<sup>2</sup> Sofern diese Abgeltungen nicht im Rahmen einer interkantonalen Regelung erfolgen, gelten folgende Grundsätze: Der Wohnsitzkanton leistet Pauschalbeiträge an den leistungserbringenden Kanton. Berechnungsbasis ist der gesamte Aufwand der Kantone für die Leistungen nach diesem Kapitel im Verhältnis zur Zahl der Personen, die diese Opferhilfeleistungen erhalten haben.
 
-5
+# 3. Kapitel: Entschädigung und Genugtuung durch den Kanton
 
-312.5
+## 1. Abschnitt: Entschädigung
 
-Strafprozessrecht
+###### Art. 19 Anspruch
 
-4. Abschnitt: Kostenverteilung zwischen den Kantonen
-Art. 18
-1 Ein Kanton, der Leistungen nach diesem Kapitel zu Gunsten von Personen mit
+<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Entschädigung für den erlittenen Schaden infolge Beeinträchtigung oder Tod des Opfers.
 
-Wohnsitz in einem anderen Kanton erbringt, erhält von diesem eine Abgeltung.
-2 Sofern diese Abgeltungen nicht im Rahmen einer interkantonalen Regelung erfol-
+<sup>2</sup> Der Schaden wird nach den Artikeln 45 (Schadenersatz bei Tötung) und 46 (Schadenersatz bei Körperverletzung) des Obligationenrechts[^12] festgelegt. Vorbehalten bleiben die Absätze 3 und 4.
 
-gen, gelten folgende Grundsätze: Der Wohnsitzkanton leistet Pauschalbeiträge an
-den leistungserbringenden Kanton. Berechnungsbasis ist der gesamte Aufwand der
-Kantone für die Leistungen nach diesem Kapitel im Verhältnis zur Zahl der Personen, die diese Opferhilfeleistungen erhalten haben.
+<sup>3</sup> Nicht berücksichtigt werden Sachschaden sowie Schaden, welcher Leistungen der Soforthilfe oder der längerfristigen Hilfe nach Artikel 13 auslösen kann.
 
-3. Kapitel: Entschädigung und Genugtuung durch den Kanton
-1. Abschnitt: Entschädigung
-Art. 19
+<sup>4</sup> Haushaltschaden und Betreuungsschaden werden nur berücksichtigt, wenn sie zu zusätzlichen Kosten oder zur Reduktion der Erwerbstätigkeit führen.
 
-Anspruch
+###### Art. 20 Festsetzung
 
-1 Das Opfer und seine Angehörigen haben Anspruch auf eine Entschädigung für den
+<sup>1</sup> Leistungen, welche die gesuchstellende Person von Dritten als Schadenersatz erhalten hat, werden für die Berechnung der Entschädigung auf den Schaden angerechnet.
 
-erlittenen Schaden infolge Beeinträchtigung oder Tod des Opfers.
-2 Der Schaden wird nach den Artikeln 45 (Schadenersatz bei Tötung) und 46 (Scha-
+<sup>2</sup>
 
-denersatz bei Körperverletzung) des Obligationenrechts11 festgelegt. Vorbehalten
-bleiben die Absätze 3 und 4.
-3 Nicht berücksichtigt werden Sachschaden sowie Schaden, welcher Leistungen der
+Die Entschädigung deckt den Schaden:
 
-Soforthilfe oder der längerfristigen Hilfe nach Artikel 13 auslösen kann.
-4 Haushaltschaden und Betreuungsschaden werden nur berücksichtigt, wenn sie zu
+- a. ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den massgebenden Betrag für den allgemeinen Lebensbedarf nicht übersteigen;
+- b. anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem einfachen und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.[^13]
 
-zusätzlichen Kosten oder zur Reduktion der Erwerbstätigkeit führen.
-Art. 20
+<sup>3</sup> Die Entschädigung beträgt höchstens 120 000 Franken; keine Entschädigung wird ausgerichtet, wenn sie weniger als 500 Franken betragen würde.
 
-Festsetzung
+<sup>4</sup> Die Entschädigung kann in mehreren Teilzahlungen ausgerichtet werden.
 
-1 Leistungen,
-
-welche die gesuchstellende Person von Dritten als Schadenersatz
-erhalten hat, werden für die Berechnung der Entschädigung auf den Schaden angerechnet.
-
-2 Die Entschädigung deckt den Schaden:
-
-11
-12
-
-6
-
-a.
-
-ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den massgebenden Betrag für den
-allgemeinen Lebensbedarf nicht übersteigen;
-
-b.
-
-anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem einfachen
-und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.12
-
-SR 220
-Siehe Art. 49 (Koordination mit dem ELG)
-
-312.5
-
-Opferhilfegesetz
-
-3 Die Entschädigung beträgt höchstens 120 000 Franken; keine Entschädigung wird
-
-ausgerichtet, wenn sie weniger als 500 Franken betragen würde.
-4 Die Entschädigung kann in mehreren Teilzahlungen ausgerichtet werden.
-
-Art. 21
-
-Vorschuss
+###### Art. 21 Vorschuss
 
 Die zuständige kantonale Behörde gewährt einen Vorschuss, wenn:
-a.
 
-die anspruchsberechtigte Person sofortige finanzielle Hilfe benötigt; und
+- a. die anspruchsberechtigte Person sofortige finanzielle Hilfe benötigt; und
+- b. die Folgen der Straftat kurzfristig nicht mit hinreichender Sicherheit festzustellen sind.
 
-b.
+## 2. Abschnitt: Genugtuung
 
-die Folgen der Straftat kurzfristig nicht mit hinreichender Sicherheit festzustellen sind.
+###### Art. 22 Anspruch
 
-2. Abschnitt: Genugtuung
-Art. 22
+<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^14] sind sinngemäss anwendbar.
 
-Anspruch
+<sup>2</sup> Der Anspruch auf Genugtuung ist nicht vererblich.
 
-1 Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die
+###### Art. 23 Festsetzung
 
-Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts13 sind sinngemäss anwendbar.
-2 Der Anspruch auf Genugtuung ist nicht vererblich.
+<sup>1</sup> Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
 
-Art. 23
+<sup>2</sup>
 
-Festsetzung
+Sie beträgt höchstens:
 
-1 Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
-2 Sie beträgt höchstens:
+- a. 70 000 Franken für das Opfer;
+- b. 35 000 Franken für Angehörige.
 
-a.
+<sup>3</sup> Genugtuungsleistungen Dritter werden abgezogen.
 
-70 000 Franken für das Opfer;
+## 3. Abschnitt: Gemeinsame Bestimmungen
 
-b.
+###### Art. 24 Gesuch
 
-35 000 Franken für Angehörige.
+Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen oder einen Vorschuss auf Entschädigung erhalten will, muss bei der zuständigen kantonalen Behörde ein Gesuch stellen.
 
-3 Genugtuungsleistungen Dritter werden abgezogen.
+###### Art. 25 Fristen
 
-3. Abschnitt: Gemeinsame Bestimmungen
-Art. 24
+<sup>1</sup> Das Opfer und seine Angehörigen müssen das Gesuch um Entschädigung und Genugtuung innert fünf Jahren nach der Straftat oder nach Kenntnis der Straftat einreichen; andernfalls verwirken die Ansprüche.
 
-Gesuch
+<sup>2</sup>
 
-Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen oder einen
-Vorschuss auf Entschädigung erhalten will, muss bei der zuständigen kantonalen
-Behörde ein Gesuch stellen.
-Art. 25
+Das Opfer kann bis zum vollendeten 25. Lebensjahr ein Gesuch stellen:
 
-Fristen
+- a. bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches[^15] und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 1927[^16];
+- b. bei versuchtem Mord an einem Kind unter 16 Jahren.
 
-1 Das Opfer und seine Angehörigen müssen das Gesuch um Entschädigung und
+<sup>3</sup> Haben das Opfer oder seine Angehörigen in einem Strafverfahren vor Ablauf der Fristen nach Absatz 1 oder 2 Zivilansprüche geltend gemacht, so können sie innert einem Jahr ab endgültigem Entscheid über die Zivilansprüche oder die Einstellung des Strafverfahrens ein Gesuch um Entschädigung und Genugtuung stellen.
 
-Genugtuung innert fünf Jahren nach der Straftat oder nach Kenntnis der Straftat
-einreichen; andernfalls verwirken die Ansprüche.
-13
+###### Art. 26 Zuständiger Kanton
 
-SR 220
+<sup>1</sup> Zuständig ist der Kanton, in welchem die Straftat begangen worden ist.
 
-7
+<sup>2</sup>
 
-312.5
+Ist die Straftat an mehreren Orten ausgeführt worden oder ist der Erfolg an mehreren Orten eingetreten, so ist zuständig:
 
-Strafprozessrecht
+- a. der Kanton, in dem die Strafuntersuchung zuerst angehoben wurde;
+- b. falls keine Strafuntersuchung angehoben wurde: der Wohnsitzkanton der anspruchsberechtigten Person;
+- c. falls keine Strafuntersuchung angehoben wurde und die anspruchsberechtigte Person über keinen Wohnsitz in der Schweiz verfügt: der Kanton, in dem das erste Gesuch um Entschädigung oder Genugtuung gestellt wurde.
 
-2 Das Opfer kann bis zum vollendeten 25. Lebensjahr ein Gesuch stellen:
+###### Art. 27 Herabsetzung oder Ausschluss der Entschädigung<br>und der Genugtuung
 
-a.
+<sup>1</sup> Die Entschädigung und die Genugtuung des Opfers können herabgesetzt oder ausgeschlossen werden, wenn das Opfer zur Entstehung oder zur Verschlimmerung der Beeinträchtigung beigetragen hat*.*
 
-bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches14 und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 192715;
+<sup>2</sup> Die Entschädigung und die Genugtuung von Angehörigen des Opfers können herabgesetzt oder ausgeschlossen werden, wenn diese oder das Opfer zur Entstehung oder zur Verschlimmerung der Beeinträchtigung beigetragen haben.
 
-b.
+<sup>3</sup> Die Genugtuung kann herabgesetzt werden, wenn die anspruchsberechtigte Person Wohnsitz im Ausland hat und die Höhe der Genugtuung auf Grund der Lebenshaltungskosten am Wohnsitz unverhältnismässig wäre.
 
-bei versuchtem Mord an einem Kind unter 16 Jahren.
-
-3 Haben das Opfer oder seine Angehörigen in einem Strafverfahren vor Ablauf der
-
-Fristen nach Absatz 1 oder 2 Zivilansprüche geltend gemacht, so können sie innert
-einem Jahr ab endgültigem Entscheid über die Zivilansprüche oder die Einstellung
-des Strafverfahrens ein Gesuch um Entschädigung und Genugtuung stellen.
-Art. 26
-
-Zuständiger Kanton
-
-1 Zuständig ist der Kanton, in welchem die Straftat begangen worden ist.
-2 Ist die Straftat an mehreren Orten ausgeführt worden oder ist der Erfolg an mehre-
-
-ren Orten eingetreten, so ist zuständig:
-a.
-
-der Kanton, in dem die Strafuntersuchung zuerst angehoben wurde;
-
-b.
-
-falls keine Strafuntersuchung angehoben wurde: der Wohnsitzkanton der anspruchsberechtigten Person;
-
-c.
-
-falls keine Strafuntersuchung angehoben wurde und die anspruchsberechtigte Person über keinen Wohnsitz in der Schweiz verfügt: der Kanton, in
-dem das erste Gesuch um Entschädigung oder Genugtuung gestellt wurde.
-
-Art. 27
-
-Herabsetzung oder Ausschluss der Entschädigung
-und der Genugtuung
-
-1 Die
-
-Entschädigung und die Genugtuung des Opfers können herabgesetzt oder
-ausgeschlossen werden, wenn das Opfer zur Entstehung oder zur Verschlimmerung
-der Beeinträchtigung beigetragen hat.
-
-2 Die
-
-Entschädigung und die Genugtuung von Angehörigen des Opfers können
-herabgesetzt oder ausgeschlossen werden, wenn diese oder das Opfer zur Entstehung
-oder zur Verschlimmerung der Beeinträchtigung beigetragen haben.
-
-3 Die Genugtuung kann herabgesetzt werden, wenn die anspruchsberechtigte Person
-
-Wohnsitz im Ausland hat und die Höhe der Genugtuung auf Grund der Lebenshaltungskosten am Wohnsitz unverhältnismässig wäre.
-Art. 28
-
-Zinsen
+###### Art. 28 Zinsen
 
 Für die Entschädigung und die Genugtuung werden keine Zinsen geschuldet.
 
-14
-15
+###### Art. 29 Verfahren
 
-8
+<sup>1</sup> Die Kantone sehen ein einfaches und rasches Verfahren vor. Ein Gesuch um Vorschuss auf Entschädigung wird auf Grund einer summarischen Prüfung des Entschädigungsgesuchs beurteilt.
 
-SR 311.0
-SR 321.0
+<sup>2</sup> Die zuständige kantonale Behörde stellt den Sachverhalt von Amtes wegen fest.
 
-312.5
+<sup>3</sup> Die Kantone bestimmen eine einzige, von der Verwaltung unabhängige Beschwerdeinstanz; diese hat freie Überprüfungsbefugnis.
 
-Opferhilfegesetz
+# 4. Kapitel: Befreiung von Verfahrenskosten
 
-Art. 29
+###### Art. 30
 
-Verfahren
+<sup>1</sup> Für ihre Verfahren betreffend die Gewährung von Beratung, Soforthilfe, längerfristiger Hilfe, Entschädigung sowie Genugtuung, erheben die Verwaltungs- und Gerichtsbehörden vom Opfer und seinen Angehörigen keine Kosten.
 
-1 Die Kantone sehen ein einfaches und rasches Verfahren vor. Ein Gesuch um Vor-
+<sup>2</sup> Vorbehalten bleibt die Kostenauflage bei mutwilliger Prozessführung.
 
-schuss auf Entschädigung wird auf Grund einer summarischen Prüfung des Entschädigungsgesuchs beurteilt.
-2 Die zuständige kantonale Behörde stellt den Sachverhalt von Amtes wegen fest.
-3 Die Kantone bestimmen eine einzige, von der Verwaltung unabhängige Beschwer-
+<sup>3</sup> Das Opfer und seine Angehörigen müssen die Kosten für einen unentgeltlichen Rechtsbeistand nicht zurückerstatten.
 
-deinstanz; diese hat freie Überprüfungsbefugnis.
+# 5. Kapitel: Finanzielle Leistungen und Aufgaben des Bundes
 
-4. Kapitel: Befreiung von Verfahrenskosten
-Art. 30
-1 Für ihre Verfahren betreffend die Gewährung von Beratung, Soforthilfe, länger-
+###### Art. 31 Ausbildung
 
-fristiger Hilfe, Entschädigung sowie Genugtuung, erheben die Verwaltungs- und
-Gerichtsbehörden vom Opfer und seinen Angehörigen keine Kosten.
-2 Vorbehalten bleibt die Kostenauflage bei mutwilliger Prozessführung.
-3 Das Opfer und seine Angehörigen müssen die Kosten für einen unentgeltlichen
+<sup>1</sup> Der Bund gewährt Finanzhilfen zur Förderung der Fachausbildung des Personals der Beratungsstellen und der mit der Opferhilfe Betrauten.
 
-Rechtsbeistand nicht zurückerstatten.
+<sup>2</sup> Er trägt den besonderen Bedürfnissen bestimmter Opferkategorien Rechnung, insbesondere den Bedürfnissen minderjähriger Opfer von Straftaten gegen die sexuelle Integrität.
 
-5. Kapitel: Finanzielle Leistungen und Aufgaben des Bundes
-Art. 31
+###### Art. 32 Ausserordentliche Ereignisse
 
-Ausbildung
+<sup>1</sup> Erwachsen einem Kanton infolge ausserordentlicher Ereignisse besonders hohe Aufwendungen, so kann der Bund ihm Abgeltungen gewähren.
 
-1 Der Bund gewährt Finanzhilfen zur Förderung der Fachausbildung des Personals
+<sup>2</sup> Im Falle ausserordentlicher Ereignisse koordiniert der Bund in Zusammenarbeit mit den Kantonen soweit nötig die Tätigkeit der Beratungsstellen und der zuständigen kantonalen Behörden.
 
-der Beratungsstellen und der mit der Opferhilfe Betrauten.
-2 Er
-
-trägt den besonderen Bedürfnissen bestimmter Opferkategorien Rechnung,
-insbesondere den Bedürfnissen minderjähriger Opfer von Straftaten gegen die sexuelle Integrität.
-Art. 32
-
-Ausserordentliche Ereignisse
-
-1 Erwachsen einem Kanton infolge ausserordentlicher Ereignisse besonders hohe
-
-Aufwendungen, so kann der Bund ihm Abgeltungen gewähren.
-2 Im Falle ausserordentlicher Ereignisse koordiniert der Bund in Zusammenarbeit
-
-mit den Kantonen soweit nötig die Tätigkeit der Beratungsstellen und der zuständigen kantonalen Behörden.
-Art. 33
-
-Evaluation
+###### Art. 33 Evaluation
 
 Der Bundesrat sorgt dafür, dass Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit der Massnahmen nach diesem Gesetz periodisch überprüft werden.
 
-9
+# 6. Kapitel: …
 
-312.5
+###### Art. 34–44[^17]
 
-Strafprozessrecht
+# 7. Kapitel: Schlussbestimmungen
 
-6. Kapitel: …
-Art. 34–4416
+###### Art. 45 Rechtsetzungsbefugnisse des Bundesrates
 
-7. Kapitel: Schlussbestimmungen
-Art. 45
+<sup>1</sup> Der Bundesrat passt die Höchst- und Mindestbeträge nach Artikel 20 Absatz 3 periodisch der Teuerung an; er kann die Höchstbeträge nach Artikel 23 Absatz 2 der Teuerung anpassen.
 
-Rechtsetzungsbefugnisse des Bundesrates
+<sup>2</sup> Er erlässt Vorschriften für die Berechnung der kantonalen Pauschalbeiträge nach Artikel 18 Absatz 2 und über die dazu nötigen statistischen Erhebungen.
 
-1 Der Bundesrat passt die Höchst- und Mindestbeträge nach Artikel 20 Absatz 3
+<sup>3</sup> Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung im ELG[^18] abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
 
-periodisch der Teuerung an; er kann die Höchstbeträge nach Artikel 23 Absatz 2 der
-Teuerung anpassen.
-2 Er erlässt Vorschriften für die Berechnung der kantonalen Pauschalbeiträge nach
+###### Art. 46 Aufhebung bisherigen Rechts
 
-Artikel 18 Absatz 2 und über die dazu nötigen statistischen Erhebungen.
-3 Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe
+Das Opferhilfegesetz vom 4. Oktober 1991[^19] wird aufgehoben.
 
-Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung
-im ELG17 abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
-Art. 46
-
-Aufhebung bisherigen Rechts
-
-Das Opferhilfegesetz vom 4. Oktober 199118 wird aufgehoben.
-Art. 47
-
-Änderung bisherigen Rechts
+###### Art. 47 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 48
 
-Übergangsbestimmungen
+###### Art. 48 Übergangsbestimmungen
 
 Das bisherige Recht gilt für:
 
-16
-17
-18
+- a. Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die vor Inkrafttreten dieses Gesetzes verübt worden sind; für Ansprüche aus Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieses Gesetzes verübt worden sind, gelten die Fristen nach Artikel 25;
+- b. hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden.
 
-10
+###### Art. 49 Koordination des vorliegenden Gesetzes (neues OHG) mit dem Bundesgesetz vom 6. Oktober 2006[^20] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
 
-a.
+Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:*[^21]*
 
-Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die vor
-Inkrafttreten dieses Gesetzes verübt worden sind; für Ansprüche aus Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieses Gesetzes
-verübt worden sind, gelten die Fristen nach Artikel 25;
-
-b.
-
-hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieses
-Gesetzes eingereicht wurden.
-
-Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 831.30
-[AS 1992 2465, 1997 2952 Ziff. III, 2002 2997, 2005 5685 Anhang Ziff. 20]
-
-312.5
-
-Opferhilfegesetz
-
-Art. 49
-
-Koordination des vorliegenden Gesetzes (neues OHG) mit dem
-Bundesgesetz vom 6. Oktober 200619 über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
-
-Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt,
-lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des
-später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:20
-Art. 6 Abs. 1 und 2
 …
-Art. 16
-…
-Art. 20 Abs. 2
-…
-Art. 50
 
-Referendum und Inkrafttreten
+###### Art. 50 Referendum und Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Datum des Inkrafttretens: 1. Januar 200921
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-19
-20
-21
-
-SR 831.30
-Das ELG trat am 1. Jan. 2008 in Kraft.
-BRB vom 27. Febr. 2008
-
-11
-
-312.5
-
-Strafprozessrecht
+Datum des Inkrafttretens: 1. Januar 2009[^22]
 
 Anhang
+
 (Art. 47)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…22
 
-22
+…[^23]
 
-12
-
-Die Änderungen können unter AS 2008 1607 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2005 7165
+[^3]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^4]: SR 831.30
+[^5]: Siehe Art. 49 (Koordination mit dem ELG)
+[^6]: Siehe Art. 49 (Koordination mit dem ELG)
+[^7]: Fassung gemäss Anhang Ziff. II 8 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^8]: SR 312.0
+[^9]: Fassung zweiter und dritter Satz gemäss Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^10]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^11]: Siehe Art. 49 (Koordination mit dem ELG)
+[^12]: SR 220
+[^13]: Siehe Art. 49 (Koordination mit dem ELG)
+[^14]: SR 220
+[^15]: SR 311.0
+[^16]: SR 321.0
+[^17]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^18]: SR 831.30
+[^19]: [AS 1992 2465, 1997 2952 Ziff. III, 2002 2997, 2005 5685 Anhang Ziff. 20]
+[^20]: SR 831.30
+[^21]: Das ELG trat am 1. Jan. 2008 in Kraft.
+[^22]: BRB vom 27. Febr. 2008
+[^23]: Die Änderungen können unter AS 2008 1607 konsultiert werden.
