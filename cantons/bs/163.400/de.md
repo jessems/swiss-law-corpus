@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.400"
 title: "Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.400/versions/3235/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.400/versions/4614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt
 
-Vom 13. Januar 2009 (Stand 1. Januar 2011)
+Vom 13. Januar 2009 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,15 +27,15 @@ beschliesst:
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die aufgrund ihrer Aufgaben von ihrem Arbeitgeber verpflegt werden, haben dafür einen Pauschalbeitrag zu leisten, der mit dem Lohn verrechnet wird.
 
-<sup>2</sup> Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag CHF 20.90 (je CHF 8.10 für Mittagessen und Nachtessen, CHF 4.70 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen. \*
+<sup>2</sup> Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag Fr. 21.05 (je Fr. 8.15 für Mittagessen und Nachtessen, Fr. 4.75 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen. \*
 
-<sup>3</sup> Für Angehörige von Mitarbeiterinnen und Mitarbeitern, die verpflegt werden und das 20. Altersjahr noch nicht vollendet haben, betragen die Pauschalbeiträge pro Tag: \*
+<sup>3</sup> Für Angehörige von Mitarbeiterinnen und Mitarbeitern, die verpflegt werden und das 20. Altersjahr noch nicht vollendet haben, betragen die Pauschalbeiträge pro Tag:
 
-| Kinder bis zum 7. Altersjahr | 30% | CHF 6.25 |
+| Kinder bis zum 7. Altersjahr | 30% | Fr. 6.30 \* |
 |---|---|---|
-| Kinder zwischen 7 und 13 Jahren | 50 % | CHF 10.40 |
-| Kinder zwischen 14 und 16 Jahren | 70% | CHF 14.65 |
-| Kinder zwischen17 und 20 Jahren | 90% | CHF 18.85 |
+| Kinder zwischen 7 und 13 Jahren | 50 % | Fr. 10.50 \* |
+| Kinder zwischen 14 und 16 Jahren | 70% | Fr. 14.75 \* |
+| Kinder zwischen 17 und 20 Jahren \* | 90% | Fr. 19.00 \* |
 
 <sup>4</sup> Für Familien mit mehr als einem minderjährigen oder sich in Ausbildung befindenden Kind wird auf den Gesamtbetrag der Kostabzüge folgende Reduktion gewährt:
 
@@ -57,9 +57,9 @@ Bei 4 und mehr Kindern 30%
 
 # II. Schlussbestimmungen
 
-###### § 4 \*
+###### § 4
 
-<sup>1</sup> Die Anpassung der in dieser Verordnung genannten Ansätze erfolgt nach den Bestimmungen von § 22 des Lohngesetzes. Sämtliche Ansätze basieren auf dem Basler Index der Konsumentenpreise vom November 2010 mit 104,4 Punkten und verstehen sich inklusive Mehrwertsteuer von 8,0%.
+<sup>1</sup> Die Anpassung der in dieser Verordnung genannten Ansätze erfolgt nach den Bestimmungen von § 22 des Lohngesetzes. Sämtliche Ansätze verstehen sich inklusive Mehrwertsteuer von 7,7%. \*
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2009 wirksam.[^2] Auf den gleichen Zeitpunkt wird die Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt vom 23. Oktober 2007 aufgehoben.
 
@@ -70,18 +70,26 @@ KB 17.01.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.01.2009 | 01.01.2009 | Erlass | Erstfassung | KB 17.01.2009 |
-| 14.12.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | - |
-| 14.12.2010 | 01.01.2011 | § 1 Abs. 3 | geändert | - |
-| 14.12.2010 | 01.01.2011 | § 4 | totalrevidiert | - |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 2 | geändert | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | geändert | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | geändert | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | geändert | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" | umbenannt | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | geändert | KB 22.12.2018 |
+| 18.12.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | KB 22.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.01.2009 | 01.01.2009 | Erstfassung | KB 17.01.2009 |
-| § 1 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | - |
-| § 1 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | - |
-| § 4 | 14.12.2010 | 01.01.2011 | totalrevidiert | - |
+| § 1 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
+| § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" | 18.12.2018 | 01.01.2019 | umbenannt | KB 22.12.2018 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
+| § 4 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 
 [^1]: SG 164.100.
 [^2]: Publiziert am 17. 1. 2009.
