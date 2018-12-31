@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127305/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und
 Kirchendirektion (Organisationsverordnung JGK; OrV JGK)
-vom 18.10.1995 (Stand 01.01.2018)
+vom 18.10.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 29 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -469,7 +469,9 @@ e*
 f
 g
 h
-i
+i*
+
+k*
 
 …
 …
@@ -484,7 +486,8 @@ besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreff
 vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistungen zur AHV und
 zur IV sowie der landwirtschaftlichen Familienzulagen, soweit die Aufgaben nicht durch die Gesetzgebung der Ausgleichskasse des Kantons Bern
 oder der IV-Stelle des Kantons Bern übertragen worden sind, und stellt
-die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen.5)
+die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen;5)
+führt das Lastenausgleichsverfahren zwischen den Familienausgleichskassen durch.
 
 5 Personal
 Art. 17
@@ -494,8 +497,6 @@ a
 b*
 c
 d
-e*
-f*
 1)
 2)
 3)
@@ -506,8 +507,6 @@ eine Generalsekretärin oder einen Generalsekretär,
 zwei stellvertretende Generalsekretärinnen oder stellvertretende Generalsekretäre,
 eine Beauftragte oder einen Beauftragten für kirchliche Angelegenheiten,
 fünf Amtsvorsteherinnen oder Amtsvorsteher,
-…
-…
 
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
@@ -519,8 +518,12 @@ Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 
 10
 
+e*
+f*
 g
 
+…
+…
 eine Direktorin oder einen Direktor der Kantonalen Beobachtungsstation
 Bolligen.
 1a
@@ -867,12 +870,21 @@ Anhang 1
 
 13.12.2017
 13.12.2017
+14.11.2018
+14.11.2018
+14.11.2018
 
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 13 Abs. 1, k
 Art. 13 Abs. 1, q
+Art. 16 Abs. 1
+Art. 16 Abs. 1, i
+Art. 16 Abs. 1, k
 
 Änderung
 aufgehoben
@@ -906,6 +918,9 @@ Name und Inhalt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 12-97
@@ -938,6 +953,9 @@ BAG-Fundstelle
 17-053
 17-069
 17-069
+18-081
+18-081
+18-081
 
 13
 
@@ -1186,10 +1204,13 @@ Art. 14 Abs. 1, k
 Art. 15
 Art. 16
 Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 16 Abs. 1, a
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Art. 16 Abs. 1, e
+Art. 16 Abs. 1, i
+Art. 16 Abs. 1, k
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, e
 Art. 17 Abs. 1, f
@@ -1219,10 +1240,13 @@ Beschluss
 19.02.2014
 26.10.2011
 26.10.2011
+14.11.2018
 26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
+14.11.2018
+14.11.2018
 19.02.2014
 22.10.2008
 19.02.2014
@@ -1251,10 +1275,13 @@ Inkrafttreten
 01.03.2014
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.03.2014
 01.01.2009
 01.03.2014
@@ -1283,10 +1310,13 @@ eingefügt
 aufgehoben
 Titel geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1316,10 +1346,13 @@ BAG-Fundstelle
 14-28
 11-129
 11-129
+18-081
 11-129
 11-129
 11-129
 11-129
+18-081
+18-081
 14-28
 08-119
 14-28
