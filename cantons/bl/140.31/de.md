@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/2022/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/2326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Mitberichtsverfahren und das Vernehmlassungsverfahren
 
-Vom 16.05.2006 (Stand 01.01.2018)
+Vom 16.05.2006 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:
   -  Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen Abschluss oder bei wesentlichen Abweichungen ein Mitbericht einzuholen.
 - c. für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates;
 - d. für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung);
-- e. für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion;
+- e. \* für alle Geschäfte, inklusive für solche für die Vernehmlassung oder die Anhörung, welche finanzielle Folgen auslösen können, sowie für Planungsberichte (finanzhaushaltsrechtliche Prüfung): bei der Finanz- und Kirchendirektion;
 - f. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion;
 - g. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion;
 - g<sup>bis</sup> \* für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion;
@@ -173,12 +173,14 @@ GS 35.0929
 | 14.11.2017 | 01.01.2018 | § 4a Abs. 4 | geändert | GS 2017.064 |
 | 14.11.2017 | 01.01.2018 | § 4a Abs. 5 | geändert | GS 2017.064 |
 | 14.11.2017 | 01.01.2018 | § 5 Abs. 2, Bst. c. | geändert | GS 2017.064 |
+| 18.12.2018 | 01.01.2019 | § 2 Abs. 1, Bst. e. | geändert | GS 2018.084 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.05.2006 | 01.07.2006 | Erstfassung | GS 35.0929 |
+| § 2 Abs. 1, Bst. e. | 18.12.2018 | 01.01.2019 | geändert | GS 2018.084 |
 | § 2 Abs. 1, Bst. g<sup>bis</sup> | 26.09.2006 | 01.10.2006 | eingefügt | GS 35.1000 |
 | § 2 Abs. 1, Bst. g.<sup>ter</sup> | 24.05.2016 | 01.06.2016 | eingefügt | GS 2016.013 |
 | § 3 Abs. 3 | 24.09.2013 | 01.11.2013 | geändert | GS 38.260 |
