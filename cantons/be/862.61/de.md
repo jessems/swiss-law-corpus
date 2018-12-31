@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/101866/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die kantonalen pädagogischen und sozialpädagogischen
 Institutionen der Gesundheits- und Fürsorgedirektion * (PSIV)
-vom 08.02.2006 (Stand 01.08.2013)
+vom 08.02.2006 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 des Volksschulgesetzes vom 19. März 1992 1) und Artikel
@@ -90,10 +90,10 @@ Die Institutionen stehen unter der Oberaufsicht des Alters- und Behindertenamts.
 Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor
 a*
 
-stellt dem Regierungsrat Antrag auf Begründung des Anstellungsverhältnisses der Vorsteherinnen und Vorsteher,
+stellt dem Regierungsrat Antrag auf Begründung des Anstellungsverhältnisses der Gesamtleiterinnen und Gesamtleiter,
 b
 ernennt die Mitglieder der Heimkommissionen,
-c * genehmigt auf Antrag der Heimkommission das Organisations- und Geschäftsreglement, das Organigramm, das Leitbild und das Konzept der Institution, das Reglement der Heimkommission sowie die Stellenbeschreibung der Vorsteherin oder des Vorstehers der Institution,
+c * genehmigt auf Antrag der Heimkommission das Organisations- und Geschäftsreglement, das Organigramm, das Leitbild und das Konzept der Institution, das Reglement der Heimkommission sowie die Stellenbeschreibung der Gesamtleiterin oder des Gesamtleiters der Institution,
 d
 genehmigt den Budgetvorschlag und die Jahresrechnung,
 e * steuert das Leistungsangebot im Rahmen der Leistungsvereinbarung zwischen den Institutionen und der Gesundheits- und Fürsorgedirektorin oder
@@ -112,7 +112,7 @@ Grundsatz
 Für jede Institution besteht eine Heimkommission von fünf bis neun Mitgliedern. *
 2
 
-Sie ist vorgesetzte Behörde der Vorsteherin oder des Vorstehers der Institution und besitzt gegenüber der Gesundheits- und Fürsorgedirektion ein Antragsrecht. *
+Sie ist vorgesetzte Behörde der Gesamtleiterin oder des Gesamtleiters der Institution und besitzt gegenüber der Gesundheits- und Fürsorgedirektion ein Antragsrecht. *
 3
 
 Die Mitglieder der Kommission haben das Recht, Einsicht in die zur Wahrnehmung ihrer Aufgaben benötigten Akten zu nehmen, und sie haben Zutritt zu
@@ -135,9 +135,9 @@ b
 c
 d
 e*
+
 f*
 g*
-h*
 
 erarbeitet das Kommissionsreglement und stellt der Gesundheits- und
 Fürsorgedirektion Antrag auf dessen Genehmigung,
@@ -145,30 +145,27 @@ genehmigt zuhanden der Gesundheits- und Fürsorgedirektorin oder des
 Gesundheits- und Fürsorgedirektors das Organisations- und Geschäftsreglement, das Organigramm, das Leitbild und das Konzept der Institution,
 genehmigt zuhanden der Gesundheits- und Fürsorgedirektion den Budgetvorschlag,
 nimmt Kenntnis von der Jahresrechnung,
-erarbeitet die Stellenbeschreibung der Vorsteherin oder des Vorstehers
-der Institution und stellt der Gesundheits- und Fürsorgedirektorin oder
-dem Gesundheits- und Fürsorgedirektor Antrag auf deren Genehmigung,
+erarbeitet die Stellenbeschreibung der Gesamtleiterin oder des Gesamtleiters der Institution und stellt der Gesundheits- und Fürsorgedirektorin
+oder dem Gesundheits- und Fürsorgedirektor Antrag auf deren Genehmigung,
 unterbreitet der Gesundheits- und Fürsorgedirektorin oder dem Gesundheits- und Fürsorgedirektor einen Zweiervorschlag für die Anstellung der
-Vorsteherinnen und Vorsteher mit ihrer Stellungnahme,
-ernennt die Stellvertreterin oder den Stellvertreter der Vorsteherin oder
-des Vorstehers auf deren oder dessen Antrag hin,
-unterstützt und berät die Vorsteherin oder den Vorsteher der Institution in
-Fragen, welche die Leitung der Institution, den pädagogischen Auftrag
-und die Administration betreffen und nimmt zuhanden der Gesundheitsund Fürsorgedirektion Stellung zu Geschäften aus diesen Bereichen,
+Gesamtleiterinnen und Gesamtleiter mit ihrer Stellungnahme,
+ernennt die Stellvertreterin oder den Stellvertreter der Gesamtleiterin oder
+des Gesamtleiters auf deren oder dessen Antrag hin,
 
 862.61
 
 4
 
-i*
-j
-k*
+h*
 
-qualifiziert periodisch die Vorsteherin oder den Vorsteher der Institution,
+unterstützt und berät die Gesamtleiterin oder den Gesamtleiter der Institution in Fragen, welche die Leitung der Institution, den pädagogischen Auftrag und die Administration betreffen und nimmt zuhanden der Gesundheits- und Fürsorgedirektion Stellung zu Geschäften aus diesen Bereichen,
+i * qualifiziert periodisch die Gesamtleiterin oder den Gesamtleiter der Institution,
+j
 vermittelt bei Konflikten,
-vertritt die Institution nach aussen, soweit diese Aufgabe nicht der Vorsteherin oder dem Vorsteher der Institution delegiert wird oder in den Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion fällt,
-l * erarbeitet und unterzeichnet gemeinsam mit der Vorsteherin oder dem
-Vorsteher der Institution die Leistungsvereinbarung zwischen der Institution und der Gesundheits- und Fürsorgedirektorin oder dem Gesundheitsund Fürsorgedirektor.
+k * vertritt die Institution nach aussen, soweit diese Aufgabe nicht der Gesamtleiterin oder dem Gesamtleiter der Institution delegiert wird oder in
+den Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion fällt,
+l * erarbeitet und unterzeichnet gemeinsam mit der Gesamtleiterin oder dem
+Gesamtleiter der Institution die Leistungsvereinbarung zwischen der Institution und der Gesundheits- und Fürsorgedirektorin oder dem Gesundheits- und Fürsorgedirektor.
 3
 Die Heimkommission stellt Antrag an die Gesundheits- und Fürsorgedirektion
 für die Bereitstellung und die Sanierung von Bauten und Anlagen.
@@ -188,6 +185,14 @@ Entschädigung
 1
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
 
+1)
+
+BSG 152.221.256
+
+5
+
+862.61
+
 2.3 Schulinspektorat
 Art. 9 *
 Schulaufsicht und Schulunterricht
@@ -195,44 +200,35 @@ Schulaufsicht und Schulunterricht
 Die Schulaufsicht richtet sich sinngemäss nach den Bestimmungen der Verordnung vom 8. Mai 2013 über die sonderpädagogischen Massnahmen (Sonderpädagogikverordnung, SPMV)2).
 2
 
-1)
-2)
-
 Für den Sonderschulunterricht gelten die Bestimmungen der SPMV.
-
-BSG 152.221.256
-BSG 432.281
-
-5
-
-862.61
 
 3 Organisation
 3.1 Leitung
 Art. 10
 Leitung und Stellvertretung
 1
-Die Institutionen werden von einer Vorsteherin oder einem Vorsteher geleitet. *
+Die Institutionen werden von einer Gesamtleiterin oder einem Gesamtleiter
+geleitet. *
 2
 
 Sie oder er wird vom Regierungsrat ernannt.
 
 3
 
-Die Stellvertretung der Vorsteherin oder des Vorstehers wird im Organisations- und Geschäftsreglement geregelt. *
+Die Stellvertretung der Gesamtleiterin oder des Gesamtleiters wird im Organisations- und Geschäftsreglement geregelt. *
 Art. 11
 Aufgaben
 1
-Die Vorsteherin oder der Vorsteher der Institution ist für die operative Führung
-der Institution verantwortlich. *
+Die Gesamtleiterin oder der Gesamtleiter der Institution ist für die operative
+Führung der Institution verantwortlich. *
 2
 
 Gemeinsam mit der Heimkommission erarbeitet sie oder er die Leistungsvereinbarung zwischen der Institution und der Gesundheits- und Fürsorgedirektorin oder dem Gesundheits- und Fürsorgedirektor und unterzeichnet diese
 gemeinsam mit der Präsidentin oder dem Präsidenten der Heimkommission. *
 3
 
-Die Vorsteherin oder der Vorsteher der Institution erarbeitet zuhanden der
-Heimkommission *
+Die Gesamtleiterin oder der Gesamtleiter der Institution erarbeitet zuhanden
+der Heimkommission *
 a
 b
 
@@ -244,6 +240,14 @@ Art. 12
 Aufgenommene Kinder und Jugendliche
 1
 Die Leistungen der Institutionen orientieren sich am Wohl und an den Bedürfnissen der aufgenommenen Kinder und Jugendlichen. *
+2)
+
+BSG 432.281
+
+862.61
+
+6
+
 2
 
 Die Rechte und Pflichten der Kinder und Jugendlichen sowie deren Eltern und
@@ -255,11 +259,6 @@ Art. 13
 Personal
 1
 Die Rechte und Pflichten des Personals richten sich nach der kantonalen Personalgesetzgebung.
-
-862.61
-
-6
-
 2
 
 Bezüglich Besoldung und Lehrerauftrag ist die Lehrerschaft den Bestimmungen der Lehreranstellungsgesetzgebung unterstellt.
@@ -268,8 +267,8 @@ Bezüglich Besoldung und Lehrerauftrag ist die Lehrerschaft den Bestimmungen der
 Art. 14
 Beschwerde, Verfahren
 1
-Verfügungen der Vorsteherin oder des Vorstehers einer Institution können mit
-Beschwerde bei der Gesundheits- und Fürsorgedirektion angefochten werden. *
+Verfügungen der Gesamtleiterin oder des Gesamtleiters einer Institution können mit Beschwerde bei der Gesundheits- und Fürsorgedirektion angefochten
+werden. *
 2
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23.
@@ -295,19 +294,21 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2006 in Kraft.
 
-Bern, 8. Februar 2006
-
 1)
 
 BSG 155.21
 
+7
+Bern, 8. Februar 2006
+
+862.61
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-7
-
 862.61
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -343,6 +344,16 @@ Beschluss
 01.06.2011
 01.06.2011
 08.05.2013
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 Inkrafttreten
 01.04.2006
@@ -377,6 +388,16 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.08.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -411,9 +432,29 @@ Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 14 Abs. 1
 Art. 9
+Art. 4 Abs. 2, a
+Art. 4 Abs. 2, c
+Art. 5 Abs. 2
+Art. 6 Abs. 2, e
+Art. 6 Abs. 2, f
+Art. 6 Abs. 2, g
+Art. 6 Abs. 2, h
+Art. 6 Abs. 2, i
+Art. 6 Abs. 2, k
+Art. 6 Abs. 2, l
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -479,10 +520,57 @@ BAG-Fundstelle
 11-57
 11-57
 13-42
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+
+9
+Beschluss
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+
+862.61
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 3
+Art. 14 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-073
+18-073
+18-073
+18-073
+18-073
 
 862.61
 
-8
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -495,29 +583,39 @@ Art. 2 Abs. 3
 Art. 3
 Art. 4 Abs. 1
 Art. 4 Abs. 2, a
+Art. 4 Abs. 2, a
+Art. 4 Abs. 2, c
 Art. 4 Abs. 2, c
 Art. 4 Abs. 2, e
 Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 6 Abs. 2, e
+Art. 6 Abs. 2, e
+Art. 6 Abs. 2, f
 Art. 6 Abs. 2, f
 Art. 6 Abs. 2, g
+Art. 6 Abs. 2, g
+Art. 6 Abs. 2, h
 Art. 6 Abs. 2, h
 Art. 6 Abs. 2, i
+Art. 6 Abs. 2, i
 Art. 6 Abs. 2, k
+Art. 6 Abs. 2, k
+Art. 6 Abs. 2, l
 Art. 6 Abs. 2, l
 Art. 9
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 3
+Art. 10 Abs. 3
+Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 14 Abs. 1
-Art. 14 Abs. 1
+Art. 11 Abs. 3
 
 Beschluss
 08.02.2006
@@ -529,29 +627,39 @@ Beschluss
 01.06.2011
 01.06.2011
 01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
-01.06.2011
+24.10.2018
 08.05.2013
 01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-29.10.2008
-01.06.2011
+24.10.2018
 
 Inkrafttreten
 01.04.2006
@@ -563,32 +671,52 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
+01.01.2019
 01.07.2011
+01.01.2019
 01.07.2011
+01.01.2019
 01.07.2011
+01.01.2019
 01.07.2011
+01.01.2019
 01.07.2011
+01.01.2019
 01.07.2011
-01.07.2011
+01.01.2019
 01.08.2013
 01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2009
-01.07.2011
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -631,26 +759,73 @@ BAG-Fundstelle
 11-57
 11-57
 11-57
+18-073
+11-57
+18-073
 11-57
 11-57
 11-57
 11-57
+18-073
 11-57
 11-57
+18-073
 11-57
+18-073
 11-57
+18-073
 11-57
+18-073
 11-57
+18-073
 11-57
+18-073
 11-57
-11-57
+18-073
 13-42
 11-57
+18-073
+11-57
+18-073
+11-57
+18-073
 11-57
 11-57
-11-57
-11-57
+18-073
+
+11
+Element
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+
+862.61
+Beschluss
+01.06.2011
+01.06.2011
+29.10.2008
+01.06.2011
+24.10.2018
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.01.2009
+01.07.2011
+01.01.2019
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 11-57
 11-57
 08-122
 11-57
+18-073
