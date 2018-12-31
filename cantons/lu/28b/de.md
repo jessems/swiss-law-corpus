@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28b"
 title: "Statistikverordnung"
 lang: "de"
-version: "2015-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/28b/versions/2687/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28b/versions/3344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11645"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statistikverordnung
 
-vom 11.12.2007 (Stand 01.02.2015)
+vom 11.12.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -69,13 +69,7 @@ beschliesst:
 
 <sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Aufgaben- und Finanzplan des Kantons aufgenommen. \*
 
-###### § 6 Jährliche Aktualisierung des Mehrjahresprogramms
-
-<sup>1</sup> Die zentrale Statistikstelle ist jährlich über den Stand der Realisierung der geplanten statistischen Tätigkeiten zu informieren.
-
-<sup>2</sup> Wird eine neue statistische Tätigkeit, eine grundlegende Änderung oder die Aufhebung einer bestehenden statistischen Tätigkeit geplant, so ist die zentrale Statistikstelle umgehend zu orientieren.
-
-<sup>3</sup> Die zentrale Statistikstelle berichtet dem Regierungsrat jährlich im ersten Quartal über den Stand der Realisierung des Mehrjahresprogramms und unterbreitet ihm allfällige Änderungen zum Beschluss.
+###### § 6 \* …
 
 ###### § 7 Qualitätssicherung
 
@@ -145,6 +139,7 @@ G 2007 488
 | § 2 Abs. 1, f. | 20.10.2009 | 01.01.2010 | eingefügt | G 2009 309 |
 | § 5 Abs. 3 | 20.01.2015 | 01.02.2015 | geändert | G 2015 43 |
 | § 5 Abs. 5 | 20.01.2015 | 01.02.2015 | geändert | G 2015 43 |
+| § 6 | 27.11.2018 | 01.01.2019 | aufgehoben | G 2018-098 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -154,6 +149,7 @@ G 2007 488
 | 20.10.2009 | 01.01.2010 | § 2 Abs. 1, f. | eingefügt | G 2009 309 |
 | 20.01.2015 | 01.02.2015 | § 5 Abs. 3 | geändert | G 2015 43 |
 | 20.01.2015 | 01.02.2015 | § 5 Abs. 5 | geändert | G 2015 43 |
+| 27.11.2018 | 01.01.2019 | § 6 | aufgehoben | G 2018-098 |
 
 [^1]: SRL Nr. 28a
 [^2]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
