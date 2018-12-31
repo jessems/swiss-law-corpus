@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/2136/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge \*
 
-Vom 18.02.2015 (Stand 01.01.2018)
+Vom 18.02.2015 (Stand 01.01.2019)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>4</sup> Der lndex der Versicherungswerte für das Jahr 2018 beträgt 137 Punkte. \*
 
-<sup>5</sup> Der Index der Prämien der Grundstückversicherung für das Jahr 2018 beträgt 137 Punkte. \*
+<sup>5</sup> Der lndex der Versicherungswerte für das Jahr 2019 beträgt 137 Punkte. \*
 
 # 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag) je CHF 1'000 Versicherungswert \*
 
@@ -91,11 +91,11 @@ beschliesst:
 
 ###### § 6 Grundstückversicherung
 
-<sup>1<sup>bis</sup></sup> Der Index der Prämien für das Jahr 2018 beträgt 137 Punkte. \*
+<sup>1<sup>bis</sup></sup> Der Index der Prämien für das Jahr 2019 beträgt 137 Punkte. \*
 
 <sup>1</sup> Die Prämien der Grundstückversicherung betragen:
 
-- a. \* Grundtaxe pro Grundstück (für Eigentümer mit mehreren Grundstücken werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere Grundstücke können die Grundtaxen in Form eines Rabattes teilweise oder ganz erlassen werden)
+- a. \* Grundtaxe pro Grundstück (für Eigentümer mit mehreren Grundstücken werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere Grundstücke werden die Grundtaxen in Form eines Rabattes erlassen)
 - b. \* Flächenbeitrag pro angebrochenen 10 Aren und pro Grundstück
 
 ###### § 7 Gebäude-Wasserschadenversicherung
@@ -149,6 +149,9 @@ GS 2015.020
 | 20.09.2017 | 01.01.2018 | § 7 Abs. 1 | aufgehoben | GS 2017.090 |
 | 20.09.2017 | 01.01.2018 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.090 |
 | 20.09.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017.090 |
+| 19.09.2018 | 01.01.2019 | § 1 Abs. 5 | geändert | GS 2018.086 |
+| 19.09.2018 | 01.01.2019 | § 6 Abs. 1<sup>bis</sup> | geändert | GS 2018.086 |
+| 19.09.2018 | 01.01.2019 | § 6 Abs. 1, Bst. a. | geändert | GS 2018.086 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -160,12 +163,15 @@ GS 2015.020
 | § 1 Abs. 3 | 14.09.2016 | 01.01.2017 | eingefügt | GS 2016.088 |
 | § 1 Abs. 4 | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
 | § 1 Abs. 5 | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| § 1 Abs. 5 | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | Titel 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 2 | 20.09.2017 | 01.01.2018 | Titel geändert | GS 2017.090 |
 | § 2 Abs. 2 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 3 Abs. 3 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 6 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| § 6 Abs. 1<sup>bis</sup> | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | § 6 Abs. 1, Bst. a. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 6 Abs. 1, Bst. a. | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | § 6 Abs. 1, Bst. b. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 7 Abs. 1 | 20.09.2017 | 01.01.2018 | aufgehoben | GS 2017.090 |
 | § 7 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
