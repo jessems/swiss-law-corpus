@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "625.12"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/76735/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/246000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15374"
 format: "pdf"
 ---
 
 625.12
 Fischereiverordnung (FiVO)
-Vom 25. August 2008 (Stand 1. Januar 2014)
+Vom 25. August 2008 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf das Fischereigesetz vom 12. März 2008 1)
+gestützt auf das Fischereigesetz vom 12. März 20081)
 beschliesst:
 
 1. Fischereiregal
@@ -157,8 +157,8 @@ d)* in der Lützel, im Bereich des Areals der "Schloss- und Beschlägefabrik MSL
 In Fischmigrationshilfen (Fischpässe, Umgehungsgerinne) ist das Fangen
 von Fischen und anderen Wassertieren verboten.
 3
-Vom 1. November bis 31. März ist die Fischerei in der Aare vom Schützenhaus Feldbrunnen bis zum Stauwehr des Kraftwerkes Flumenthal nur vom
-Ufer aus erlaubt.
+Vom 1. November bis 30. April ist die Fischerei in der Aare vom Schützenhaus Feldbrunnen bis zum Stauwehr des Kraftwerkes Flumenthal nur vom
+Ufer aus erlaubt.*
 4
 Der Regierungsrat kann in Naturreservaten die Fischerei einschränken
 oder verbieten, wenn andere überwiegende Interessen dies rechtfertigen.
@@ -307,7 +307,8 @@ elektrischen Strom zu verwenden;
 b)
 Waffen, Harpunen, Netze, Reusen, Fischgabeln, Schlingen oder chemische Lockmittel zu verwenden;
 c)
-den Durchzug der Fische durch Anbringen von Gittern oder auf andere Weise zu erschweren oder zu verhindern;
+den Durchzug der Fische durch Anbringen von Gittern oder auf
+andere Weise zu erschweren oder zu verhindern;
 d)
 die Abflussverhältnisse von Gewässern zu verändern;
 e)
@@ -475,6 +476,7 @@ Beschluss
 05.11.2012
 05.11.2012
 05.11.2012
+11.12.2017
 
 8
 
@@ -486,6 +488,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2019
 
 Element
 § 10 Abs. 1, d)
@@ -495,6 +498,7 @@ Element
 § 4 Abs. 7
 § 5 Abs. 3
 § 16 Abs. 2
+§ 10 Abs. 3
 
 Änderung
 eingefügt
@@ -504,6 +508,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 2012, 72
@@ -511,6 +516,7 @@ GS 2012, 72
 GS 2012, 72
 GS 2012, 72
 GS 2012, 72
+GS 2017, 53
 
 625.12
 * Änderungstabelle - Nach Artikel
@@ -520,6 +526,7 @@ Element
 § 4 Abs. 7
 § 5 Abs. 3
 § 10 Abs. 1, d)
+§ 10 Abs. 3
 § 12 Abs. 4
 § 16 Abs. 2
 
@@ -529,6 +536,7 @@ Beschluss
 05.11.2012
 05.11.2012
 26.10.1009
+11.12.2017
 26.10.1009
 05.11.2012
 
@@ -538,6 +546,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.02.2010
+01.01.2019
 01.02.2010
 01.01.2014
 
@@ -547,6 +556,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 
@@ -555,6 +565,7 @@ GS 2012, 72
 GS 2012, 72
 GS 2012, 72
 GS 2012, 72
+GS 2017, 53
 GS 2012, 72
 
 9
