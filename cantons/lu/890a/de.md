@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/3178/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/3372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2018)
+vom 05.11.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,18 +25,18 @@ beschliesst:
 
 # 1 Vollzug der Arbeitslosenversicherung
 
-###### § 1 Dienststelle Wirtschaft und Arbeit \*
+###### § 1 Geschäftsfeld Wirtschaft und Arbeit \*
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^2] (AVIG) und die zuständige Dienststelle gemäss dem Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^3]. \*
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums ist die kantonale Amtsstelle im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^2]. \*
 
-<sup>2</sup> Neben der Erfüllung der ihr durch das Bundesgesetz übertragenen Aufgaben ist die Dienststelle Wirtschaft und Arbeit zuständig für \*
+<sup>2</sup> Neben der Erfüllung der ihm durch das Bundesgesetz übertragenen Aufgaben ist das Geschäftsfeld Wirtschaft und Arbeit zuständig für \*
 
 - a. die Aufsicht über die Gemeindearbeitsämter,
 - b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den regionalen Arbeitsvermittlungszentren,
-- c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^4],
+- c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^3],
 - d. \* die Koordination der Tätigkeiten der tripartiten Kommission.
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit[^5] informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+<sup>3</sup> Das Geschäftsfeld Wirtschaft und Arbeit informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung. \*
 
 ###### § 2 Arbeitsvermittlungsregionen
 
@@ -50,9 +50,9 @@ beschliesst:
 
 ###### § 3 Regionale Arbeitsvermittlungszentren
 
-<sup>1</sup> Die regionalen Arbeitsvermittlungszentren sind Abteilungen der Dienststelle Wirtschaft und Arbeit.
+<sup>1</sup> Die regionalen Arbeitsvermittlungszentren sind dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums angegliedert. \*
 
-<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen der Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG: \*
+<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen des Geschäftsfeldes Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG: \*
 
 - a. Sie stellen die Versicherten in der Anspruchsberechtigung ein,
   -  wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 Abs. 1c AVIG),
@@ -60,11 +60,11 @@ beschliesst:
 - b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
 - c. Sie entscheiden über Gesuche
   -  für den Besuch eines Kurses (Art. 60 Abs. 2 AVIG),
-  -  für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung der Dienststelle Wirtschaft und Arbeit,
+  -  für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung des Geschäftsfeldes Wirtschaft und Arbeit,
   -  um Einarbeitungs- und Ausbildungszuschüsse (Art. 67 Abs. 1 AVIG),
   -  um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
   -  um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
-- d. \* Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983[^6] [AVIV]).
+- d. \* Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983[^4] [AVIV]).
 - e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 
 ###### § 4 Arbeitsämter der Gemeinden
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### § 6a \* Überweisung der Beiträge
 
-<sup>1</sup> Die Ausgleichskasse Luzern überweist der Dienststelle Wirtschaft und Arbeit die eingegangenen Beiträge jeweils bis spätestens am 30. Juni.
+<sup>1</sup> Die Ausgleichskasse Luzern überweist dem Sozialversicherungszentrum die eingegangenen Beiträge jeweils bis spätestens am 30. Juni. \*
 
 ###### § 6b \* Entschädigung
 
@@ -93,11 +93,11 @@ beschliesst:
 
 ###### § 7 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^5] wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt vorbehältlich der Genehmigung des Bundes[^8] am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt vorbehältlich der Genehmigung des Bundes[^6] am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
 
 G 2002 548
 
@@ -108,20 +108,28 @@ G 2002 548
 | Erlass | 05.11.2002 | 01.12.2002 | Erstfassung | G 2002 548 |
 | Ingress | 23.09.2014 | 01.01.2015 | geändert | G 2014 354 |
 | § 1 | 23.03.2004 | 01.04.2004 | Titel geändert | G 2004 250 |
+| § 1 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-091 |
 | § 1 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
+| § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 1 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
+| § 1 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 1 Abs. 2, d. | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
+| § 1 Abs. 3 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 2 Abs. 1, a. | 20.10.2009 | 01.01.2010 | geändert | G 2009 319 |
 | § 2 Abs. 1, b. | 20.10.2009 | 01.01.2010 | geändert | G 2009 319 |
 | § 2 Abs. 1, c. | 16.03.2007 | 01.04.2007 | geändert | G 2007 40 |
 | § 2 Abs. 1, d. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 | § 2 Abs. 1, e. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 3 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 3 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
+| § 3 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
+| § 3 Abs. 2, c., 2. | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 3 Abs. 2, d. | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
 | Titel 2 | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 | § 6 | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 | § 6 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | G 2017-102 |
 | § 6a | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
+| § 6a Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-091 |
 | § 6b | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -146,12 +154,18 @@ G 2002 548
 | 23.09.2014 | 01.01.2015 | § 6a | eingefügt | G 2014 354 |
 | 23.09.2014 | 01.01.2015 | § 6b | eingefügt | G 2014 354 |
 | 14.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | G 2017-102 |
+| 20.11.2018 | 01.01.2019 | § 1 | Titel geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 3 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 2 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 2, c., 2. | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 6a Abs. 1 | geändert | G 2018-091 |
 
 [^1]: SRL Nr. 890
 [^2]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 890
-[^4]: SR 220
-[^5]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung «Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-[^6]: SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^7]: G 1996 157 (SRL Nr. 890a)
-[^8]: Vom Bund genehmigt am 26. November 2002.
+[^3]: SR 220
+[^4]: SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^5]: G 1996 157 (SRL Nr. 890a)
+[^6]: Vom Bund genehmigt am 26. November 2002.
