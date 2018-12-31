@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.21"
 title: "Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes"
 lang: "de"
-version: "2010-01-23"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.21/versions/740/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.21/versions/1888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20889"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes
 
-Vom 16. März 1999 (Stand 23. Januar 2010)
+Vom 16. März 1999 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^1] sowie auf die Verordnung über die Ämterzuteilung vom 9. Dezember 1998[^2],
+gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 1998[^1] sowie auf die Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug (Organisationsverordnung, OV) vom 2. Oktober 2018[^2], \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Kommissionen, andere Organisationseinheiten (ohne Ämter) und Sachbereiche wechselten per 1. Januar 1999 die Direktion:
 
-- 1. \* Aufsichtskommission über das Grundbuch- und Vermessungsamt: von der bisherigen Justiz- und Polizeidirektion zur Direktion des Innern
+- 1. \* …
 - 2. Kommission für die Prüfung der Gemeindeschreiber und deren Stellvertreter im Beurkundungsrecht: von der bisherigen Justiz- und Polizeidirektion zur Direktion des Innern
 - 3. Jagdkommission: von der bisherigen Forstdirektion zur Direktion des Innern
 - 4. Prüfungskommission für Jäger: von der bisherigen Forstdirektion zur Direktion des Innern
@@ -54,13 +54,17 @@ GS 26, 331
 | 16.03.1999 | 01.01.1999 | Erlass | Erstfassung | GS 26, 331 |
 | 29.08.2006 | 01.01.2007 | § 1 Abs. 1, 1. | geändert | GS 28, 771 |
 | 19.01.2010 | 23.01.2010 | § 1 Abs. 1, 15. | eingefügt | GS 30, 411 |
+| 02.10.2018 | 01.01.2019 | Ingress | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 1 Abs. 1, 1. | aufgehoben | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.03.1999 | 01.01.1999 | Erstfassung | GS 26, 331 |
+| Ingress | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 1 Abs. 1, 1. | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 1 Abs. 1, 1. | 02.10.2018 | 01.01.2019 | aufgehoben | GS 2018/060 |
 | § 1 Abs. 1, 15. | 19.01.2010 | 23.01.2010 | eingefügt | GS 30, 411 |
 
 [^1]: BGS 153.1
