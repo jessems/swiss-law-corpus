@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123482/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/123483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
 Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 1
 
@@ -135,7 +135,7 @@ beamten angemessen vertreten sind.
 2 Die Prüfungskommission entscheidet über die Zulassung zur
 Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
 
@@ -229,7 +229,7 @@ c.14 die Organisation und Geschäftsführung der Betreibungsämter.
 § 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuld- Aufhebung bisherigen Rechts
 betreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 5
 
@@ -299,7 +299,12 @@ Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 20 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 21 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
 Horgen auf 1. Januar 2018 aus der Liste entfernt.
-1. 1. 18 - 99
+22 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt.
+23 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+1. 1. 19 - 103
 
 7
 
@@ -322,10 +327,10 @@ Bezirk Affoltern
 – Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 – Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden,
 Mettmenstetten und Rifferswil
-Bezirk Horgen21
+Bezirk Horgen21, 23
 – Adliswil, Langnau a. A.
 – Horgen, Oberrieden
-– Hütten, Richterswil, Schönenberg, Wädenswil
+– Richterswil, Wädenswil
 – Kilchberg, Rüschlikon, Thalwil
 Bezirk Meilen
 – Erlenbach, Herrliberg, Meilen
@@ -362,8 +367,8 @@ Schlatt, Wiesendangen
 – Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie
 die Gemeinde Brütten
 – Turbenthal, Zell
-Bezirk Andelfingen
-– Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Oberstammheim, Ossingen, Thalheim a. d. Th., Truttikon, Unterstammheim, Volken, Waltalingen
+Bezirk Andelfingen22
+– Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 – Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen,
 Marthalen, Rheinau, Trüllikon
 Bezirk Bülach
@@ -375,7 +380,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 9
 
