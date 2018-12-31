@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/181009/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -2577,10 +2577,10 @@ für Provisionen und Vermittlungsgebühren in üblicher Höhe;
 b) nachgewiesene Ausgaben, die zur Wertvermehrung beigetragen haben, insbesondere für Neu- und Umbauten, Meliorationen und andere dauernde Verbesserungen des Grundstückes,
 nach Abzug allfälliger Versicherungsleistungen und Beiträge
 von Bund, Kanton oder Gemeinde;
-c) Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Kanalisations- oder Perimeterbeiträge.
+c) Der geleistete Mehrwertausgleich für Planungsvorteile und
+Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Kanalisations- oder Perimeterbeiträge. 43)
 2 Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen. Wird als Erwerbspreis der vor zehn Jahren geltende Steuerwert herangezogen, sind nur die Aufwendungen der letzten zehn Jahre anrechenbar.
-3
-Bei parzellenweiser Veräusserung sind nur Aufwendungen anrechenbar, soweit sie die veräusserte Parzelle betreffen; unausscheidbare Aufwendungen sind anteilsmässig anrechenbar.
+3 Bei parzellenweiser Veräusserung sind nur Aufwendungen anrechenbar, soweit sie die veräusserte Parzelle betreffen; unausscheidbare Aufwendungen sind anteilsmässig anrechenbar.
 4 Nicht anrechenbar sind:
 a) Aufwendungen, die bei der Einkommens- oder Gewinnsteuer
 als Abzüge oder als Aufwand berücksichtigt worden sind oder
@@ -2589,16 +2589,16 @@ b) der Wert eigener Arbeit, der nicht als Einkommen oder Ertrag
 während einer ganzen Steuerperiode in der Schweiz versteuert
 worden ist oder wird.
 Art. 119
-1
-Als erster Tag der Besitzesdauer gilt der Tag nach dem Datum Berechnung der
+1 Als erster Tag der Besitzesdauer gilt der Tag nach dem Datum Berechnung der
 des Grundbucheintrages. Als letzter Tag der Besitzesdauer gilt das Besitzesdauer
 Datum des Grundbucheintrages.
-2 Fehlt es an einer öffentlichen Beurkundung, ist der Zeitpunkt des
+2
+Fehlt es an einer öffentlichen Beurkundung, ist der Zeitpunkt des
 Übergangs der Verfügungsgewalt sinngemäss nach Abs. 1 festzulegen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2019
 
 59
 
@@ -4449,7 +4449,7 @@ S. 210).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2019
 
 99
 
@@ -4459,6 +4459,8 @@ Gesetz über die direkten Steuern
 
 42) Eingefügt durch G vom 26. Oktober 2015, in Kraft getreten am
 1. Januar 2017 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
+43) Fassung gemäss G vom 2. Juli 2018, in Kraft getreten am 1. Januar
+2019 (Amtsblatt 2018, S. 1147, S. 2126).
 
 100
 
