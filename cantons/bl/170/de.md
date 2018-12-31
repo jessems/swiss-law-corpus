@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/11630/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/11632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichte *
 (Gerichtsorganisationsgesetz, GOG)
-Vom 22. Februar 2001 (Stand 1. April 2018)
+Vom 22. Februar 2001 (Stand 1. Januar 2019)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Gerichte
@@ -71,9 +71,8 @@ GS 34.0161
 
 Allgemeine Organisation, Zahl der Gerichtsmitglieder, Zuständigkeit *
 1
-Jedes Gericht besteht aus dem Präsidium oder mehreren Präsidien sowie mit
-Ausnahme des Zwangsmassnahmengerichts aus dem Vizepräsidium oder
-mehreren Vizepräsidien und aus den Richterinnen und Richtern. *
+Die Gerichte bestehen aus Präsidien, Vizepräsidien und aus Richterinnen
+und Richtern. *
 1 bis
 In Einzelfällen kann das Gerichtspräsidium einem Mitglied des Gerichts mit
 seinem Einverständnis präsidiale Funktionen übertragen. *
@@ -82,9 +81,22 @@ Jedem Gericht ist eine Gerichtskanzlei beigegeben.
 3
 Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und
 deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter
-fest. Im Übrigen konstituieren sich die Gerichte selbst. Vorbehalten bleiben die
-Bestimmungen des Dekrets über die Organisation und die Spruchkörper der
-Gerichte. *
+fest. Im Übrigen konstituiert sich das jeweilige Gesamtgericht selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die
+Spruchkörper der Gerichte. *
+§ 4a *
+Befristete Stellvertretung bei Verhinderung
+1
+Die Stellvertretung der Präsidien erfolgt in erster Linie durch die Präsidien
+und Vizepräsidien desselben Gerichts. Vorbehalten bleiben § 4 Abs. 1bis und
+§ 17 Abs. 3.
+2
+Ist bei längerfristiger Verhinderung eines erstinstanzlichen Präsidiums die
+Stellvertretung nach Absatz 1 nicht möglich, kann die Geschäftsleitung mit deren Einverständnis Präsidien oder Vizepräsidien anderer Gerichte für eine
+Dauer von bis zu 6 Monaten als befristete Stellvertretung einsetzen.
+3
+Sofern beim Landrat ein Antrag auf Wahl eines ausserordentlichen Präsidiums gemäss § 5 gestellt worden ist, kann ein Einsatz gemäss Absatz 2 durch
+die Geschäftsleitung maximal bis zum Amtsantritt des durch den Landrat
+gewählten ausserordentlichen Präsidiums verlängert werden.
 § 5
 Ausserordentliche Mitglieder der Gerichte
 1
@@ -101,7 +113,16 @@ a.
 die Protokollführung über die Verhandlungen des Gerichts;
 b.
 die Motivierung und Ausfertigung der Urteile und Beschlüsse des Gerichts.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+3
+
+170
+
 2
+
 Die Gerichtsschreiberinnen und Gerichtsschreiber haben beratende Stimme
 und können Anträge stellen.
 3
@@ -114,14 +135,6 @@ Zuständigkeit
 1
 Die örtliche und die sachliche Zuständigkeit der Gerichte bestimmen sich
 nach den Prozessordnungen und nach den anderen Gesetzen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-3
-
-170
-
 1.3 Kantonsgericht, Gerichtsleitung *
 § 8
 Stellung
@@ -139,7 +152,7 @@ die Präsidien gliedern.
 2
 Die Fünferkammern tagen mit dem Präsidium und 4 Richterinnen oder Richtern, die Dreierkammern mit dem Präsidium und 2 Richterinnen oder Richtern.
 3
-Die Abteilungen ergänzen sich aus den Richterinnen und Richtern der ande ren Abteilungen und aus den Präsidien und Vizepräsidien der erstinstanzlichen
+Die Abteilungen ergänzen sich aus den Richterinnen und Richtern der anderen Abteilungen und aus den Präsidien und Vizepräsidien der erstinstanzlichen
 Gerichte. Vorbehalten bleibt § 34.
 4
 Der Landrat regelt das Weitere.
@@ -152,25 +165,22 @@ Die Gerichtskonferenz und die Geschäftsleitung entscheiden mit der Mehrheit
 der Stimmenden. Bei Stimmengleichheit gibt das Präsidium des Kantonsgerichts den Stichentscheid.
 3
 Das Präsidium des Kantonsgerichts vertritt die Gerichtskonferenz sowie die
-Geschäftsleitung nach aussen und leitet deren Sitzungen. Im Falle der Verhinderung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist,
+Geschäftsleitung nach aussen und leitet deren Sitzungen. Im Falle der Verhin derung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist,
 durch ein anderes Mitglied der Geschäftsleitung vertreten.
 4
-Der Landrat wählt aus der Mitte der Abteilungspräsidien für die Dauer einer
-Amtsperiode das Präsidium und das Vizepräsidium des Kantonsgerichts.
-5
-Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter und die nebenamtlichen Richterinnen und
-Richter der erstinstanzlichen Gerichte wählen ihre Vertretung in die Gerichtskonferenz bzw. in die Geschäftsleitung aus ihrer Mitte für die Dauer einer
-Amtsperiode mit der Mehrheit der Stimmenden.
-6
-Die Abteilungspräsidien wählen für die Dauer einer Amtsperiode aus ihrer Mit te ihre Vertretung in die Geschäftsleitung und die 2 Ersatzmitglieder mit Ausnahme des Kantonsgerichtspräsidiums und des Kantonsgerichtsvizepräsidiums.
-
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
 
-4
-
 170
+
+4
+5
+6
+
+…*
+…*
 
 § 11 *
 Gerichtskonferenz
@@ -195,9 +205,10 @@ Geschäftsleitung
 Die Geschäftsleitung besteht aus einem Präsidium aus jeder Abteilung des
 Kantonsgerichts, sowie einem Mitglied und einem Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
 2
-Die Geschäftsleitung übt die Aufsicht über die erstinstanzlichen Gerichte aus
-und vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr
-nach aussen.
+Die Geschäftsleitung vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen. *
+2bis
+Die Geschäftsleitung übt in Beachtung der richterlichen Unabhängigkeit die
+Aufsicht über die erstinstanzlichen Gerichte aus. Die Vertretung der erstinstanzlichen Präsidien tritt hierbei in den Ausstand. Die anderen Abteilungspräsidien können beigezogen werden. *
 3
 Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr: *
 a.
@@ -206,17 +217,13 @@ b.
 sie reiht nach vorgängiger Anhörung die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan und die Modellumschreibungen in
 eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe
 zu;
-c. * sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrates und des Landrates und erstellt die Stellenpläne;
+*
+c.
+sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrates und des Landrates und erstellt die Stellenpläne;
 d.
-sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte in nerhalb der Gerichte;
+sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte;
 e.
 sie bereitet die Geschäfte der Gerichtskonferenz vor;
-f.
-sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss
-§ 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996 1) über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor;
-
-1) GS 32.581, SGS 112
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -224,14 +231,18 @@ GS 34.0161
 170
 
 5
-g. *
+f.
 
-sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstinstanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich
+sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss
+§ 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996 1) über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor;
+g. * sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstin stanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich
 ein erstinstanzliches Gericht auf kein solches einigt;
 h. * sie verabschiedet jährlich den Bericht der Gerichte zuhanden des Landrates;
 i. * sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf
 deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz;
-j. * sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges
+*
+j.
+sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges
 Controlling.
 4
 Sie hört vorgängig die betroffenen Gerichte an.
@@ -241,10 +252,9 @@ Die Geschäftsleitung kann den Gerichten in administrativen Belangen verbindlich
 Gerichtsverwaltung
 1
 Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung
-und eine Erste Gerichtsschreiberin oder ein Erster Gerichtsschreiber unterstellt.
+unterstellt. *
 2
-Diese nehmen mit beratender Stimme und Antragsrecht in der Regel an den
-Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
+Diese bzw. dieser nimmt mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil. *
 3
 Die Gerichtsverwaltung:
 a.
@@ -253,8 +263,7 @@ vor und amtet als deren Sekretariat;
 b.
 erledigt die weiteren ihr von der Gerichtskonferenz und der Geschäftsleitung zugewiesenen Aufgaben.
 4
-Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber bereitet die juristischen Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und
-verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an den Landrat.
+…*
 § 14 *
 
 …
@@ -262,6 +271,8 @@ verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an
 § 15 *
 
 …
+
+1) GS 32.581, SGS 112
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -339,6 +350,7 @@ Waldenburg, umfassend die Gemeinden Arboldswil, Bennwil, Bretzwil,
 Diegten, Eptingen, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg.
 
 14
+
 15
 
 § 19
@@ -349,7 +361,8 @@ Für jeden Friedensrichterkreis werden 2 Friedensrichterinnen oder Friedensricht
 Die Friedensrichterinnen und Friedensrichter haben ihren Sitz am Wohnsitz,
 sofern die Geschäftsleitung des Kantonsgerichts nicht etwas anderes bestimmt.
 3
-Die Geschäftsleitung des Kantonsgerichts bezeichnet für jeden Friedensrichterkreis eine geschäftsführende Friedensrichterin oder einen geschäftsführenden Friedensrichter. Sie oder er ist für den ordentlichen Gang der Geschäfte innerhalb des Friedensrichterkreises verantwortlich.
+Die Geschäftsleitung des Kantonsgerichts bezeichnet für jeden Friedensrichterkreis eine geschäftsführende Friedensrichterin oder einen geschäftsführenden Friedensrichter. Sie oder er ist für den ordentlichen Gang der Geschäfte
+innerhalb des Friedensrichterkreises verantwortlich.
 1.6 Strafgericht
 § 20 *
 Organisation und Zusammensetzung
@@ -384,7 +397,7 @@ Organisation und Zusammensetzung
 1
 Das Zwangsmassnahmengericht besteht aus einem Präsidium.
 2
-Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmen gerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung1) im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
+Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmengerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung 1) im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
 3
 Die Präsidien sowie die Vizepräsidien des Strafgerichts können das Präsidium des Zwangsmassnahmengerichts vertreten. *
 1.9 Steuer- und Enteignungsgericht
@@ -399,7 +412,7 @@ dem Enteignungsgericht.
 2
 Jede Abteilung behandelt ihre Fälle selbständig.
 3
-Für das Verfahren des Steuer- und Enteignungsgerichts gelten die Bestimmungen des Steuer- und Finanzgesetzes vom 7. Februar 19742) beziehungsweise des Gesetzes vom 19. Juni 19503) über die Enteignung.
+…*
 4
 Die Abteilungen des Steuer- und Enteignungsgerichts ergänzen sich aus den
 Richterinnen und Richtern der anderen Abteilung.
@@ -407,8 +420,8 @@ Richterinnen und Richtern der anderen Abteilung.
 § 23
 Vollzug neuer Bundesgesetze
 1
-Der Landrat ist zuständig, die für den Vollzug neuer Bundesgesetze notwendigen richterlichen Behörden des Kantons zu bezeichnen und das Verfahren zu
-regeln.
+Der Landrat ist zuständig, die für den Vollzug neuer Bundesgesetze notwendigen richterlichen Behörden des Kantons zu bezeichnen und das Verfahren
+zu regeln.
 1.11 Justizverwaltung
 § 24
 Inhalt
@@ -418,9 +431,12 @@ a.
 die Anstellung der Mitarbeiterinnen und Mitarbeiter des Gerichts;
 b.
 die Geschäfts- und Personalführung innerhalb des Gerichts;
+c.
+die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die
+Zuweisung der Geschäfte;
+d. * die Erstellung des Aufgaben- und Finanzplanes und der Jahresrechnung
+des Gerichts;
 1) SR 312.0
-2) GS 25.427, SGS 331
-3) GS 20.169, SGS 410
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -429,12 +445,7 @@ GS 34.0161
 170
 
 9
-c.
 
-die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die
-Zuweisung der Geschäfte;
-d. * die Erstellung des Aufgaben- und Finanzplanes und der Jahresrechnung
-des Gerichts;
 e.
 die Aufgaben der Gerichtskanzlei.
 2
@@ -486,6 +497,10 @@ der Gerichte stellen.
 
 …
 
+§ 29 *
+
+…
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -493,10 +508,6 @@ GS 34.0161
 170
 
 10
-§ 29 *
-
-…
-
 § 30 *
 
 …
@@ -513,35 +524,34 @@ b.
 die Friedensrichterinnen und Friedensrichter.
 2
 Der Landrat wählt:
-a.
-das Präsidium und das Vizepräsidium des Kantonsgerichts;
-b.
-die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder
+a. * die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder
 des Kantonsgerichts;
-c. * die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und
+b. * aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das
+Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
+*
+c.
+die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und
 Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
 d.
 die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien
 und die ausserordentlichen Mitglieder der Gerichte;
-*
-e.
-auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes
+e. * auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes
 über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
 3
 ... *
 4
 Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer
 einer Amtsperiode. *
-§ 32 *
-Zuständigkeit für Anstellungen
+5
+Der Landrat regelt das Nähere über die Wahlen durch den Landrat. *
+§ 31a * Gerichtsinterne Besetzung der Organe
 1
-Die Geschäftsleitung stellt an: *
-a. * die Leiterin oder den Leiter der Gerichtsverwaltung und die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber;
-b.
-die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
-c.
-die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag
-des betroffenen Gerichts.
+Die Gerichte bestellen die Organe der Gerichtsleitung, soweit nicht der Landrat zuständig ist.
+2
+Die Präsidien jeder Abteilung des Kantonsgerichts delegieren ihre Vertretung
+in die Geschäftsleitung, sofern die betreffende Abteilung nicht bereits vertreten
+ist.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -550,10 +560,40 @@ GS 34.0161
 
 170
 
+3
+
+Bei Uneinigkeit in einer Abteilung wählen die Abteilungspräsidien des
+Kantonsgerichts mit der Mehrheit der Stimmenden die Vertreterin oder den
+Vertreter dieser Abteilung in der Geschäftsleitung.
+4
+Die Präsidien der erstinstanzlichen Gerichte wählen aus ihrer Mitte mit der
+Mehrheit der Stimmenden ihre Vertretung in der Geschäftsleitung sowie ein
+Ersatzmitglied.
+5
+Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter sowie die nebenamtlichen Richterinnen und
+Richter der erstinstanzlichen Gerichte wählen jeweils aus ihrer Mitte mit der
+Mehrheit der Stimmenden ihre Vertretungen in der Gerichtskonferenz.
+6
+Bei Stimmengleichheit anlässlich einer gerichtsinternen Wahl in ein Organ der
+Gerichtsleitung entscheidet das Los.
+7
+Die gerichtsinterne Bestellung der Organe der Gerichtsleitung erfolgt für die
+Dauer der Amtsperiode. Vorbehalten bleibt ein zwischenzeitlich die Zusammensetzung des Organs verändernder Wahlakt des Landrats.
+8
+Die Gerichte ordnen das Nähere reglementarisch.
+§ 32 *
+Zuständigkeit für Anstellungen
+1
+Die Geschäftsleitung stellt an: *
+a. * die Leiterin oder den Leiter der Gerichtsverwaltung;
+b.
+die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
+c.
+die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag
+des betroffenen Gerichts.
+2
 Die Geschäftsleitung des Kantonsgerichts kann die Zuständigkeit zur Anstellung der in Absatz 1 Buchstaben b-c genannten Personen auf das betreffende
 Gericht übertragen.
-2
-
 § 33
 Wahl- und Anstellungsvoraussetzungen
 1
@@ -564,11 +604,29 @@ Eine abgeschlossene rechtswissenschaftliche Ausbildung müssen besitzen: *
 a. * die Präsidien und die Vizepräsidien der Gerichte;
 b.
 die Gerichtsschreiberinnen und Gerichtsschreiber;
-c. * die Jugendanwältinnen und Jugendanwälte
+c. * …
+3
+Fachrichterinnen und Fachrichter der Abteilung Steuergericht des Steuer- und
+Enteignungsgerichts verfügen über Kenntnisse als Steuerexperten, Treuhänder, Wirtschaftsprüfer oder Experten in Rechnungslegung und Controlling. *
+4
+Fachrichterinnen und Fachrichter der Abteilung Enteignungsgericht des
+Steuer- und Enteignungsgerichts verfügen über baufachliche Kenntnisse. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+12
+
+170
+
+5
+
+Das Dekret legt die Zahl der Fachrichterinnen und Fachrichter des Steuerund Enteignungsgerichts fest. *
 § 34
 Unvereinbarkeit
 1
-... *
+*
+...
 2
 Die Mitglieder des Steuergerichts dürfen nicht gleichzeitig dem Landrat, dem
 Regierungsrat, einer Abteilung des Kantonsgerichts, die Verfassungs- und Verwaltungssachen zu beurteilen hat, oder einem Gemeinderat angehören oder
@@ -599,16 +657,7 @@ b.
 die Mitgliedschaft in den Leitungs- und Aufsichtsgremien wirtschaftlicher
 Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und
 öffentlichen Rechts;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-12
-
-170
-
 c.
-
 die Mitgliedschaft in den leitenden Gremien wirtschaftlicher, beruflicher
 und politischer Organisationen;
 d.
@@ -620,6 +669,14 @@ Das Gericht erstellt ein Register über die Angaben der Richterinnen und Richter
 öffentlich.
 4
 Die Offenlegungspflicht gilt nicht für die Friedensrichterinnen und Friedensrichter.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+13
+
+170
+
 3.2 Ausstand
 § 36 *
 Ausschlussgründe
@@ -652,30 +709,34 @@ f. * wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im
 Kindes- und Erwachsenenschutz oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 2
 Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozessordnung1).
-1) SR 312.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-13
-
-170
-
-Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung1). *
 3
-
+Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
 § 37
 Ablehnungsgründe
 1
 Die in § 36 genannten Personen können von einer Partei abgelehnt werden
 oder selber den Ausstand verlangen:
 a. * in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre Lebenspartnerin oder ihr Lebenspartner sind;
+
+1) SR 312.0
+2) SR 272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+14
+
+170
+
 b.
+
 wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein
 Pflicht- oder Abhängigkeitsverhältnis besteht;
-c.
 wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
+
+c.
+
 § 38
 Entscheid über den Ausstand
 1
@@ -683,9 +744,7 @@ Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund
 geltend gemacht, entscheidet:
 a.
 der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
-bis *
-a.
-sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
+a.bis * sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
 1.
 bei erstinstanzlichen Gerichten der in der Hauptsache zuständige
 Spruchkörper der jeweiligen Abteilung des Kantonsgerichts;
@@ -700,24 +759,14 @@ Hauptsache zuständige Spruchkörper.
 b.
 das Vizepräsidium über den Ausstand des Präsidiums als Einzelrichterin
 oder Einzelrichter;
-c. * ...
+*
+c.
+...
 d. * das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über den Ausstand von Friedensrichterinnen und Friedensrichtern;
 e. * ...
-
-1) SR 272
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-14
-
-170
-
+2
 Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung 1). Zuständig für
 die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. *
-2
-
 § 39
 Ersetzung eines Gerichts infolge Ausstands
 1
@@ -726,7 +775,18 @@ Befinden sich sämtliche Friedensrichterinnen oder Friedensrichter eines Frieden
 Befindet sich die Mehrzahl der Mitglieder eines Zivilkreisgerichts im Ausstand,
 erklärt die Geschäftsleitung des Kantonsgerichts das andere Zivilkreisgericht
 für zuständig. *
+1) SR 272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+15
+
+170
+
 3
+
 Reichen zur vollständigen Besetzung des Strafgerichts, des Jugendgerichts
 oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die
 Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren
@@ -759,20 +819,8 @@ in anderen Verfahren, wenn es in privatem oder öffentlichem Interesse
 geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das
 Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium
 beziehungsweise das Gericht kann die Medien unter Erteilung von Auflagen zulassen.
-
-1) SR 272
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-15
-
-170
-
-Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung2) massgeblich. *
 3
-
+Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung1) massgeblich. *
 § 41
 Öffentlichkeit der Urteilsberatungen, Ausnahmen
 1
@@ -787,7 +835,19 @@ In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatung
 Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt:
 a.
 in Strafsachen;
-b. * auf dem Gebiet der fürsorgerischen Unterbringung, in Sachen Nachbetreuung und ambulante Massnahmen sowie Massnahmen des Kindesund Erwachsenenschutzes;
+1) SR 312.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+16
+
+170
+
+b. *
+
+auf dem Gebiet der fürsorgerischen Unterbringung, in Sachen Nachbetreuung und ambulante Massnahmen sowie Massnahmen des Kindesund Erwachsenenschutzes;
 c.
 in Sozialversicherungssachen nach Massgabe des Bundesrechts.
 4
@@ -813,19 +873,7 @@ Weise ungebührlich verhalten. In schweren Fällen und im Wiederholungsfall
 können sie den Verantwortlichen:
 a.
 das Wort entziehen, oder
-
-2) SR 312.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-16
-
-170
-
 b.
-
 sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
 3
 Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu CHF 1'000
@@ -837,6 +885,18 @@ Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, ge
 über das verschuldete Fernbleiben von der Hauptverhandlung. *
 6
 Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
+
+1) SR 312.0
+2) SR 272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+17
+
+170
+
 § 44
 Zurückweisung von Eingaben
 1
@@ -854,27 +914,16 @@ Fristenlauf
 1
 Bei der Berechnung von Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt.
 2
-Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feierta ge im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der
+Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feiertage im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der
 kantonalen Verwaltung ganztägig geschlossen sind.
 3
-Die Frist ist eingehalten, wenn die Handlung während ihres Laufes vorgenom men wird. Schriftliche Eingaben und Geldsendungen müssen spätestens am
+Die Frist ist eingehalten, wenn die Handlung während ihres Laufes vorgenommen wird. Schriftliche Eingaben und Geldsendungen müssen spätestens am
 letzten Tag der Frist bei der Bestimmungsstelle eingetroffen oder für sie der
 schweizerischen Post übergeben sein.
 4
 Bei schriftlichen Eingaben und Geldsendungen, die innert Frist erfolgen, aber
-an eine nicht zuständige basellandschaftliche Gerichts- oder Verwaltungsbehörde gerichtet sind, gilt die Frist als eingehalten. Die Weiterleitung an die zuständige Behörde erfolgt unverzüglich und von Amtes wegen.
-1) SR 312.0
-2) SR 272
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-17
+an eine nicht zuständige basellandschaftliche Gerichts- oder Verwaltungsbehörde gerichtet sind, gilt die Frist als eingehalten. Die Weiterleitung an die zu ständige Behörde erfolgt unverzüglich und von Amtes wegen.
 3.7 Gerichtsentscheid, Urteilsbegründung
-
 § 47
 Spruchzahl
 1
@@ -885,6 +934,14 @@ In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil
 auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist.
 3
 An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+18
 § 48
 
 Äusserungs- und Stimmpflicht, Reihenfolge der Wortmeldungen
@@ -914,14 +971,6 @@ schriftlich zu begründen sind.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-18
-
-170
-
 3.9 Gebühren und Entschädigungen, Kostenrechnungen,
 Nachzahlungspflicht *
 § 52
@@ -944,7 +993,16 @@ d.
 Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
 4
 Das Kantonsgericht erlässt einen Gebührentarif.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+19
+
+170
+
 5
+
 Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
 § 53
 Kostenrechnungen abgeschlossener Verfahren
@@ -967,18 +1025,7 @@ unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt hatte.
 Wenn die unentgeltliche Rechtspflege oder die amtliche Verteidigung auch für
 das gerichtliche Beschwerde- oder Berufungsverfahren bewilligt wurde, entscheidet das Präsidium der zuständigen Abteilung des Kantonsgerichts über
 die Nachzahlungsforderung in allen Instanzen.
-
-1) SR 281.1
-2) SR 281.22
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-19
-
+5
 Wurde im Strafverfahren für das Untersuchungsverfahren die amtliche Verteidigung bzw. die unentgeltliche Rechtspflege bewilligt, entscheidet das Präsidium des verfahrensabschliessenden Gerichts über die Nachzahlungsforderung
 aus der Untersuchung und den gerichtlichen Instanzen.
 6
@@ -991,7 +1038,17 @@ der amtlichen Verteidigung gegeben sind.
 Die Gerichtsverwaltung trifft die Abklärungen betreffend Nachzahlungen. Sie
 erhält Auskünfte aus den Steuerakten, sofern ein berechtigtes Interesse vorliegt, und kann die benötigten Daten mittels eines Abrufverfahrens beziehen.
 Der Regierungsrat regelt die Einzelheiten.
-5
+
+1) SR 281.1
+2) SR 281.22
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+20
+
+170
 
 4 Aufhebung und Änderung bisherigen Rechts
 § 54
@@ -1011,80 +1068,37 @@ Gesetz betreffend Änderungen in der Organisation des Obergerichts und
 der Aufsicht über Schuldbetreibung und Konkurs: Das Gesetz vom 28.
 Juni 18974) betreffend Änderungen in der Organisation des Obergerichts
 und der Aufsicht über Schuldbetreibung und Konkurs.
-
-1)
-2)
-3)
-4)
-
-GS 18.672, SGS 170
-GS 18.700, SGS 170.1
-GS 24.610, SGS 170.2
-GS 14.388, SGS 171
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-20
-
-170
-
 § 55
 Änderung bisherigen Rechts
 1
 Es werden geändert:
 1.
 Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
-vom 27. November 19971) zum Gleichstellungsgesetz (EG GlG) wird wie
-folgt geändert: ...2)
+vom 27. November 19975) zum Gleichstellungsgesetz (EG GlG) wird wie
+folgt geändert: ...6)
 2.
 Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
-Das Kantonale Gesetz vom 20. Mai 1996 3) über die Zwangsmassnahmen
-im Ausländerrecht vom wird wie folgt geändert: ... 4)
+Das Kantonale Gesetz vom 20. Mai 19967) über die Zwangsmassnahmen
+im Ausländerrecht vom wird wie folgt geändert: ...8)
 3.
-Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981 5)
-über die politischen Rechte wird wie folgt geändert: ... 6)
+Gesetz über die politischen Rechte: Das Gesetz vom 7. September
+19819) über die politischen Rechte wird wie folgt geändert: ... 10)
 4.
-Landratsgesetz: Das Gesetz vom 21. November 1994 7) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie
-folgt geändert: ...8)
-5.
-Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
-6.
-Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
-198311) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 12)
-7.
-Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 14)
-8.
-Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 15) über den
-Ombudsman wird wie folgt geändert: ... 16)
-9.
-Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom
-13. Juni 198817) wird wie folgt geändert: ... 18)
-10. Gemeindegesetz: Das Gesetz vom 28. Mai 1970 19) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...20)
+Landratsgesetz: Das Gesetz vom 21. November 1994 11) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie
+folgt geändert: ...12)
 
-1) GS 33.0091, SGS 108
-2) GS 34.179
-3) GS 32.581, SGS 112
-4) GS 34.179
-5) GS 27.820, SGS 120
-6) GS 34.181
-7) GS 32.58, SGS 131
-8) GS 34.181
-9) GS 28.436, SGS 140
-10) GS 34.183
-11) GS 28.448, SGS 140.1
-12) GS 34.183
-13) GS 32.1008, SGS 150
-14) GS 34.183
-15) GS 29.704, SGS 160
-16) GS 34.185
-17) GS 29.677, SGS 175
-18) GS 34.186
-19) GS 24.293, SGS 180
-20) GS 34.186
+1) GS 18.672, SGS 170
+2) GS 18.700, SGS 170.1
+3) GS 24.610, SGS 170.2
+4) GS 14.388, SGS 171
+5) GS 33.0091, SGS 108
+6) GS 34.179
+7) GS 32.581, SGS 112
+8) GS 34.179
+9) GS 27.820, SGS 120
+10) GS 34.181
+11) GS 32.58, SGS 131
+12) GS 34.181
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1094,64 +1108,68 @@ GS 34.0161
 
 170
 
-11.
+5.
 
-Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911 1) über die
-Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ... 2)
-Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 19813) über die Einführung des Obligationenrechts (EG OR) wird wie
-folgt geändert: 4)
-Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 5) wird wie
-folgt geändert: ...6)
-Zivilprozessordnung: Das Gesetz vom 21. September 1961 7) betreffend
-die Zivilprozessordnung (ZPO) wird wie folgt geändert: 8)
+Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 1) über die
+Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 2)
+Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
+19833) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 4)
+Personalgesetz: Das Gesetz vom 25. September 1997 5) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...6)
+Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 7) über den
+Ombudsman wird wie folgt geändert: ...8)
+Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom
+13. Juni 19889) wird wie folgt geändert: ...10)
+Gemeindegesetz: Das Gesetz vom 28. Mai 1970 11) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...12)
+Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911 13) über die
+Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ... 14)
+Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 198115) über die Einführung des Obligationenrechts (EG OR) wird wie
+folgt geändert: 16)
+Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 17) wird
+wie folgt geändert: ...18)
+Zivilprozessordnung: Das Gesetz vom 21. September 1961 19) betreffend
+die Zivilprozessordnung (ZPO) wird wie folgt geändert: 20)
 Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 9)
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 21)
 über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 10)
-Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996 11)
-betreffend die Einführung des Bundesgesetzes über Schuldbetreibung
-und Konkurs (EG SchKG) wird wie folgt geändert: ... 12)
-Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 194113)
-betreffend die Einführung des Schweizerischen Strafgesetzbuches wird
-wie folgt geändert: ...14)
-Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember
-198015) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 16)
-Strafprozessordnung: Das Gesetz vom 3. Juni 1999 17) betreffend die
-Strafprozessordnung (StPO) wird wie folgt geändert: ... 18)
-Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 198219) über internationale Rechtshilfe in Strafsachen
-wird wie folgt geändert: ... 20)
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 22)
 
+6.
+7.
+
+8.
+9.
+10.
+
+11.
 12.
+
 13.
 14.
 15.
 
-16.
-17.
-18.
-19.
-20.
-
-1) GS 16.104, SGS 211
-2) GS 34.187
-3) GS 28.87, SGS 212
-4) GS 34.188
-5) GS 33.98, SGS 217
-6) GS 34.188
-7) GS 22.34, SGS 221
-8) GS 34.189
-9) GS 32.210, SGS 223
-10) GS 34.193
-11) GS 32.753, SGS 233
-12) GS 34.193
-13) GS 18.592, SGS 241
-14) GS 34.194
-15) GS 27.672, SGS 242
-16) GS 34. 195
-17) GS 33.825, SGS 251
-18) GS 34.197
-19) GS 28.73, SGS 261.1
-20) GS 34.202
+1) GS 28.436, SGS 140
+2) GS 34.183
+3) GS 28.448, SGS 140.1
+4) GS 34.183
+5) GS 32.1008, SGS 150
+6) GS 34.183
+7) GS 29.704, SGS 160
+8) GS 34.185
+9) GS 29.677, SGS 175
+10) GS 34.186
+11) GS 24.293, SGS 180
+12) GS 34.186
+13) GS 16.104, SGS 211
+14) GS 34.187
+15) GS 28.87, SGS 212
+16) GS 34.188
+17) GS 33.98, SGS 217
+18) GS 34.188
+19) GS 22.34, SGS 221
+20) GS 34.189
+21) GS 32.210, SGS 223
+22) GS 34.193
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1161,64 +1179,64 @@ GS 34.0161
 
 170
 
-21.
+16.
 
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 1) über
-die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 2)
-Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987 3)
-wird wie folgt geändert: ... 4)
-Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974 5) über die
-Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ... 6)
-Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 19747) wird wie folgt geändert: ... 8)
+Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996 1)
+betreffend die Einführung des Bundesgesetzes über Schuldbetreibung
+und Konkurs (EG SchKG) wird wie folgt geändert: ... 2)
+Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 19413)
+betreffend die Einführung des Schweizerischen Strafgesetzbuches wird
+wie folgt geändert: ...4)
+Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember
+19805) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 6)
+Strafprozessordnung: Das Gesetz vom 3. Juni 1999 7) betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ... 8)
+Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 19829) über internationale Rechtshilfe in Strafsachen
+wird wie folgt geändert: ...10)
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 11)
+über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 12)
+Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987 13)
+wird wie folgt geändert: ...14)
+Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974 15) über die
+Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...16)
+Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 197417) wird wie folgt geändert: ...18)
 Dekret zum Bundesgesetz über die Verrechnungssteuer: Das Dekret vom
-13. März 19679) zum Bundesgesetz über die Verrechnungssteuer vom 13.
-Oktober 1965 wird wie folgt geändert: ... 10)
-Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 11) über die
-Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ... 12)
-Raumplanungs- und Baugesetz: Das Raumplanungs- und Baugesetz
-(RBG) vom 8. Januar 199813) wird wie folgt geändert: ... 14)
-Enteignungsgesetz: Das Gesetz vom 19. Juni 1950 15) über die Enteignung wird wie folgt geändert: ... 16)
-Gesetz über den Wasserbau und die Nutzung der Gewässer: Das Gesetz
-vom 2. September 197417) über den Wasserbau und die Nutzung der
-Gewässer wird wie folgt geändert: ... 18)
-Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959 19) über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken
-(Wirtschaftsgesetz) wird wie folgt geändert: ... 20)
-Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959 21) zum
-Wirtschaftsgesetz wird wie folgt geändert: ... 22)
+13. März 196719) zum Bundesgesetz über die Verrechnungssteuer vom
+13. Oktober 1965 wird wie folgt geändert: ... 20)
+
+17.
+
+18.
+19.
+20.
+
+21.
 
 22.
 23.
+
 24.
 25.
-26.
-27.
-28.
-29.
-30.
-31.
 
-1) GS 31.847, SGS 271
-2) GS 34.203
-3) GS 29.492, SGS 310
-4) GS 34.205
-5) GS 25.427, SGS 331
-6) GS 34.205
-7) GS 25.541, SGS 331.1
-8) GS 34.207
-9) GS 23.391, SGS 336.3
-10) GS 34.207
-11) GS 27.690, SGS 350
-12) GS 34.208
-13) GS 33.0289, SGS 400
-14) GS 34.208
-15) GS 20.169, SGS 410
-16) GS 34.208
-17) GS 25.653, SGS 445
-18) GS 34.211
-19) GS 21.425, SGS 540
-20) GS 34.211
-21) GS 21.454, SGS 540.1
-22) GS 34.211
+1) GS 32.753, SGS 233
+2) GS 34.193
+3) GS 18.592, SGS 241
+4) GS 34.194
+5) GS 27.672, SGS 242
+6) GS 34. 195
+7) GS 33.825, SGS 251
+8) GS 34.197
+9) GS 28.73, SGS 261.1
+10) GS 34.202
+11) GS 31.847, SGS 271
+12) GS 34.203
+13) GS 29.492, SGS 310
+14) GS 34.205
+15) GS 25.427, SGS 331
+16) GS 34.205
+17) GS 25.541, SGS 331.1
+18) GS 34.207
+19) GS 23.391, SGS 336.3
+20) GS 34.207
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1228,33 +1246,90 @@ GS 34.0161
 
 170
 
-32.
+26.
 
-Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 1) über die
-Berufsbildung wird wie folgt geändert: ... 2)
-Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996 3) wird
-wie folgt geändert: ...4)
-Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November
-19915) über den Natur- und Landschaftsschutz wird wie folgt geändert: ... 6)
-Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992 7) über
-den Denkmal- und Heimatschutz wird wie folgt geändert: ... 8)
-Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 19949) zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird
-wie folgt geändert: ...10)
-Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 197311) zur AHV und IV wird wie folgt geändert: ... 12)
-Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 199913) über
-die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie
-folgt geändert: ...14)
-Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978 15) wird
+Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 1) über die
+Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...2)
+Raumplanungs- und Baugesetz: Das Raumplanungs- und Baugesetz
+(RBG) vom 8. Januar 19983) wird wie folgt geändert: ...4)
+Enteignungsgesetz: Das Gesetz vom 19. Juni 1950 5) über die Enteignung
+wird wie folgt geändert: ...6)
+Gesetz über den Wasserbau und die Nutzung der Gewässer: Das Gesetz
+vom 2. September 19747) über den Wasserbau und die Nutzung der
+Gewässer wird wie folgt geändert: ... 8)
+Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959 9) über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken
+(Wirtschaftsgesetz) wird wie folgt geändert: ... 10)
+Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959 11) zum
+Wirtschaftsgesetz wird wie folgt geändert: ... 12)
+Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 13) über die
+Berufsbildung wird wie folgt geändert: ...14)
+Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996 15) wird
 wie folgt geändert: ...16)
-Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 17) wird wie folgt geändert: ...18)
+Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November
+199117) über den Natur- und Landschaftsschutz wird wie folgt
+geändert: ...18)
+Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992 19) über
+den Denkmal- und Heimatschutz wird wie folgt geändert: ... 20)
+Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 199421) zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird
+wie folgt geändert: ...22)
 
+27.
+28.
+29.
+
+30.
+
+31.
+32.
 33.
 34.
+
 35.
 36.
 
+1) GS 27.690, SGS 350
+2) GS 34.208
+3) GS 33.0289, SGS 400
+4) GS 34.208
+5) GS 20.169, SGS 410
+6) GS 34.208
+7) GS 25.653, SGS 445
+8) GS 34.211
+9) GS 21.425, SGS 540
+10) GS 34.211
+11) GS 21.454, SGS 540.1
+12) GS 34.211
+13) GS 29.124, SGS 681
+14) GS 34.211
+15) GS 32.778, SGS 700
+16) GS 34.211
+17) GS 31.59, SGS 790
+18) GS 34.212
+19) GS 31.132, SGS 791
+20) GS 34.212
+21) GS 31.882, SGS 831
+22) GS 34.212
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+24
+
+170
+
 37.
+
+Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 19731) zur AHV und IV wird wie folgt geändert: ... 2)
+Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 19993) über
+die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie
+folgt geändert: ...4)
+Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978 5) wird
+wie folgt geändert: ...6)
+Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 7) wird wie folgt geändert: ...8)
+
 38.
+
 39.
 40.
 
@@ -1264,39 +1339,30 @@ Ausführende Bestimmungen
 1
 Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz im
 Dekret.
-
-1) GS 29.124, SGS 681
-2) GS 34.211
-3) GS 32.778, SGS 700
-4) GS 34.211
-5) GS 31.59, SGS 790
-6) GS 34.212
-7) GS 31.132, SGS 791
-8) GS 34.212
-9) GS 31.882, SGS 831
-10) GS 34.212
-11) GS 25.130, SGS 833
-12) GS 34.213
-13) GS 33.790, SGS 837
-14) GS 34.213
-15) GS 26.806, SGS 838
-16) GS 34.213
-17) GS 26.187, SGS 930
-18) GS 34.214
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-24
 § 57
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 17).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 9).
 
-17) Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+GS 25.130, SGS 833
+GS 34.213
+GS 33.790, SGS 837
+GS 34.213
+GS 26.806, SGS 838
+GS 34.213
+GS 26.187, SGS 930
+GS 34.214
+Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2361,6 +2427,196 @@ Inhalt geändert
 
 GS 2017.063
 
+17.05.2018
+
+01.01.2019
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 4a
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 10 Abs. 4
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 10 Abs. 5
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 10 Abs. 6
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 12 Abs. 2
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 12 Abs. 2bis
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 13 Abs. 4
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 22 Abs. 3
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 31 Abs. 2, lit. a.
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 31 Abs. 2, lit. b.
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 31 Abs. 5
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 31a
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 32 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 33 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 33 Abs. 3
+
+eingefügt
+
+GS 2018.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -2368,6 +2624,53 @@ GS 34.0161
 170
 
 28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+17.05.2018
+
+01.01.2019
+
+§ 33 Abs. 4
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 33 Abs. 5
+
+eingefügt
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.069
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+29
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2460,6 +2763,16 @@ geändert
 
 GS 37.98
 
+§ 4 Abs. 1
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
 § 4 Abs. 1 bis
 
 21.06.2012
@@ -2489,6 +2802,26 @@ GS 38.37
 geändert
 
 GS 37.1049
+
+§ 4 Abs. 3
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 4a
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
 
 Titel 1.3
 
@@ -2540,6 +2873,36 @@ totalrevidiert
 
 GS 37.1049
 
+§ 10 Abs. 4
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 10 Abs. 5
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 10 Abs. 6
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
 § 11
 
 21.06.2012
@@ -2559,6 +2922,26 @@ GS 37.1049
 totalrevidiert
 
 GS 37.1049
+
+§ 12 Abs. 2
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 12 Abs. 2bis
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
 
 § 12 Abs. 3
 
@@ -2630,6 +3013,36 @@ totalrevidiert
 
 GS 37.1049
 
+§ 13 Abs. 1
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 13 Abs. 2
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 13 Abs. 4
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
 § 14
 
 21.06.2012
@@ -2649,6 +3062,23 @@ GS 37.1049
 aufgehoben
 
 GS 37.1049
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Titel 1.4
 
@@ -2760,23 +3190,6 @@ totalrevidiert
 
 GS 37.98
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 21 Abs. 3
 
 16.01.2014
@@ -2786,6 +3199,16 @@ Publiziert mit
 eingefügt
 
 GS 2014.045
+
+§ 22 Abs. 3
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
 
 § 24 Abs. 1, lit. d.
 
@@ -2967,6 +3390,26 @@ geändert
 
 GS 38.37
 
+§ 31 Abs. 2, lit. a.
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 31 Abs. 2, lit. b.
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
 § 31 Abs. 2, lit. c.
 
 12.03.2009
@@ -3007,6 +3450,26 @@ geändert
 
 GS 38.37
 
+§ 31 Abs. 5
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
+
+§ 31a
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
+
 § 32
 
 12.03.2009
@@ -3027,6 +3490,23 @@ geändert
 
 GS 37.1049
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32 Abs. 1, lit. a.
 
 21.06.2012
@@ -3036,6 +3516,16 @@ GS 37.1049
 geändert
 
 GS 37.1049
+
+§ 32 Abs. 1, lit. a.
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
 
 § 33 Abs. 2
 
@@ -3066,6 +3556,46 @@ GS 38.37
 eingefügt
 
 GS 37.266
+
+§ 33 Abs. 2, lit. c.
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 33 Abs. 3
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
+
+§ 33 Abs. 4
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
+
+§ 33 Abs. 5
+
+17.05.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.069
 
 § 34 Abs. 1
 
@@ -3186,23 +3716,6 @@ GS 37.98
 geändert
 
 GS 37.259
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 38 Abs. 1, lit. e.
 
@@ -3404,6 +3917,23 @@ Name und Inhalt geändert
 
 GS 2014.045
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 03.12.2015
@@ -3423,6 +3953,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2017.063
+
+Anhang 1
+
+17.05.2018
+
+01.01.2019
+
+Inhalt geändert
+
+GS 2018.069
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3459,6 +3999,23 @@ In Kraft seit
 
 Bemerkungen
 
+17.05.2018
+
+2018.069
+
+01.01.2019
+01.04.2019
+
+LRV 2017-115
+
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
+
 03.12.2015
 
 2016.031
@@ -3475,14 +4032,6 @@ LRV 2015-382
 
 LRV 2012-227
 
-21.06.2012
-
-37.1049
-
-01.01.2013
-
-LRV 2012-014
-
 22.03.2012
 
 38.37
@@ -3490,6 +4039,14 @@ LRV 2012-014
 01.04.2014
 
 wg. Entlastungspaket
+
+21.06.2012
+
+37.1049
+
+01.01.2013
+
+LRV 2012-014
 
 08.03.2012
 
