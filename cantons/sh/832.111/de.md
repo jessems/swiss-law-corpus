@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/71189/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/71192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -508,7 +508,7 @@ Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlu
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 11
 
@@ -519,7 +519,7 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2018 38)
+Jahre 2019 38)
 1.
 
 Berechnungsgrundlagen, ordentliches
@@ -527,22 +527,22 @@ Verfahren
 
 1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1992 und älter
-Fr. 4‘702
-b) Personen der Jahrgänge 1993 - 1999
-Fr. 3’870
-c) Kinder (Jahrgänge 2000 und jünger)
-Fr. 1'102
+a) Personen der Jahrgänge 1993 und älter
+Fr. 4'865
+b) Personen der Jahrgänge 1994 - 2000
+Fr. 3'366
+c) Kinder (Jahrgänge 2001 und jünger)
+Fr. 1'132
 2 Für Personen mit Wohnsitz in der Prämienregion 2
 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1992 und älter
-Fr. 4'355
-b) Personen der Jahrgänge 1993 - 1999
-Fr. 3‘564
-c) Kinder (Jahrgänge 2000 und jünger)
-Fr. 1'010
+a) Personen der Jahrgänge 1993 und älter
+Fr. 4'519
+b) Personen der Jahrgänge 1994 - 2000
+Fr. 3'069
+c) Kinder (Jahrgänge 2001 und jünger)
+Fr. 1'040
 3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2018 verfügbar
+§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2019 verfügbar
 sind.
 
 2.
@@ -553,28 +553,28 @@ Antragsformulare sind durch die AHV-Ausgleichskasse in der
 Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
 des Dekrets über den Vollzug des Krankenversicherungsgesetzes
 die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1992 und älter
-Fr. 30'680
-b) Alleinstehende Jahrgang 1993 bis 1997
-Fr. 25'130
+a) Alleinstehende Jahrgang 1993 und älter
+Fr. 31’760
+b) Alleinstehende Jahrgang 1994 bis 1998
+Fr. 21’770
 c) Verheiratete (gemeinsam besteuert)
-Fr. 62'020
-d) Zuschlag pro Kind Jahrgang 2000 und jünger
-Fr. 7'350
-e) Zuschlag pro Kind Jahrgang 1998 / 1999
-Fr. 25'800
+Fr. 64’200
+d) Zuschlag pro Kind Jahrgang 2001 und jünger
+Fr. 7’540
+e) Zuschlag pro Kind Jahrgang 1999 / 2000
+Fr. 22’440
 2
 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1992 und älter
-Fr. 28'360
-b) Alleinstehende Jahrgang 1993 bis 1997
-Fr. 23'090
+a) Alleinstehende Jahrgang 1993 und älter
+Fr. 29’460
+b) Alleinstehende Jahrgang 1994 bis 1998
+Fr. 19’790
 c) Verheiratete (gemeinsam besteuert)
-Fr. 57'400
-d) Zuschlag pro Kind Jahrgang 2000 und jünger
-Fr. 6'730
-e) Zuschlag pro Kind Jahrgang 1998 / 1999
-Fr. 23'760
+Fr. 59’580
+d) Zuschlag pro Kind Jahrgang 2001 und jünger
+Fr. 6’930
+e) Zuschlag pro Kind Jahrgang 1999 / 2000
+Fr. 20’460
 1
 
 12
@@ -590,10 +590,10 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2018;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2018;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2019;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2019;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2018.
+15. Juni 2019.
 Fussnoten:
 1) SHR 832.110.
 3) SR 832.10.
@@ -632,7 +632,7 @@ am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 13
 
@@ -652,8 +652,8 @@ am 1. Juni 2012 (Amtsblatt 2012, S. 745).
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten
-am 1. Januar 2018 (Amtsblatt 2017, S. 1817).
+38) Fassung gemäss RRB vom 6. November 2018, in Kraft getreten am
+1. Januar 2019 (Amtsblatt 2018, S. 1867).
 
 14
 
