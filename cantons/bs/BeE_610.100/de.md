@@ -1,33 +1,33 @@
 ---
 jurisdiction: "BS"
 number: "BeE 610.100"
-title: "Finanzreglement über das Rechnungswesen der Einwohnergemeinde Bettingen."
+title: "Finanzreglement über das Rechnungswesen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/22261/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/240874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5080"
 format: "pdf"
 ---
 
-Finanzreglement
-
 BeE 610.100
 
-Finanzreglement über das Rechnungswesen der
-Einwohnergemeinde Bettingen.
-Vom 20. November 2001 (Stand 1. Januar 2002)
-Der Gemeinderat Bettingen
-beschliesst, gestützt auf § 32 der Gemeindeordnung der
-Einwohnergemeinde Bettingen vom 12. November 1985 1), folgendes
-Finanzreglement:
+Finanzreglement
 
-A. Geltungsbereich und Grundsätze
+Finanzreglement über das Rechnungswesen der Einwohnergemeinde
+Bettingen
+(Finanzreglement)
+Vom 12. November 2018 (Stand 1. Januar 2019)
+Der Gemeinderat Bettingen,
+gestützt auf § 30 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1),
+beschliesst:
+
+1. Geltungsbereich und Grundsätze
 § 1
 
 Geltungsbereich
 
-Dieses Reglement gilt für das Rechnungswesen der Einwohnergemeinde Bettingen; insbesondere richten sich Voranschlag (Budget)
-und Jahresrechnung nach diesen Bestimmungen.
+Dieses Reglement gilt für das Rechnungswesen der Einwohnergemeinde Bettingen; insbesondere
+richten sich Budget und Jahresrechnung nach diesen Bestimmungen.
 2
 Vorbehalten bleiben übergeordnete gesetzliche Regelungen.
 1
@@ -36,467 +36,855 @@ Vorbehalten bleiben übergeordnete gesetzliche Regelungen.
 
 Grundsätze der Haushaltsführung
 
-Bei der Haushaltsführung sind die Grundsätze einer gesunden Finanzverwaltung zu beachten. Dazu gehören in erster Linie die Sparsamkeit, die Wirtschaftlichkeit und die Vermeidung bzw. Beseitigung
-einer Überschuldung der Gemeinde.
+Die Haushaltführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Notwendigkeit, Tragbarkeit und Dringlichkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung, der Vorteilsabgeltung und der ordnungsgemässen Rechnungslegung.
 1
 
 § 3
 
 Grundsätze der Rechnungsführung
 
-Die Rechnungsführung hat eine klare, vollständige und wahrheitsgetreue Übersicht über die Haushaltsführung, das Vermögen und die
-Schulden zu vermitteln. Dabei gelten die Grundsätze der Vollständigkeit, der Einheit, der Bruttodarstellung und der Spezifikation.
+Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung enthält alle erfassungspflichtigen Sachverhalte.
+2
+In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
+3
+Die Buchhaltung ist aktuell zu halten.
+4
+Die Vorgänge werden chronologisch verbucht.
+5
+Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden gekennzeichnet.
+6
+Jede Buchung erfordert einen gültigen Beleg, aus dem der Sachverhalt hervorgeht.
 1
 
-B. Aufbau des Rechnungswesens
-B.I. Allgemeines
 § 4
 
-Aufbau
+Grundsätze der Rechnungslegung
 
-Es werden Voranschlag (Budget), Vermögensrechnung (Bilanz) und
-Verwaltungsrechnung geführt.
-2
-Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden
-Rechnung und der Investitionsrechnung.
 1
 
+a)
+b)
+c)
+
+d)
+e)
+f)
+g)
 1)
 
-BeE 111.100.
+Jährlichkeit: Budget und Jahresrechnung werden für ein Kalenderjahr erstellt.
+Spezifikation: Die Rechnung ist nach dem Kontenrahmen aufgebaut.
+Bruttodarstellung: Aufwände und Erträge, Aktiven und Passiven sowie Investitionsausgaben und Investitionseinnahmen werden getrennt voneinander und ohne Verrechnung ausgewiesen.
+Periodenabgrenzung: Alle Aufwände und Erträge werden in derjenigen Periode erfasst, in
+der sie verursacht werden. Die Bilanz wird als Stichtagsrechnung geführt.
+Wesentlichkeit: Informationen, die für eine rasche und umfassende Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden offen gelegt.
+Verständlichkeit: Die Informationen werden klar und verständlich vermittelt.
+Richtigkeit: Die Informationen werden sachlich richtig dargestellt.
+
+BeE 111.100
 
 1
 
 BeE 610.100
+
+Finanzreglement
+
+h)
+i)
+j)
+k)
+l)
+
 § 5
-
-Bettingen: Einwohnergemeinde
-
-Kontenrahmen mit Kontierungsanleitung
-
-Für das Rechnungswesen gilt der vom Gemeinderat beschlossene
-Kontenrahmen.
-2
-Spezialfinanzierungen wie die Gemeinschafts-Antennen-Anlage
-(GAA) sind in einer eigenen Funktion zu führen.
 1
 
-B.II. Vermögensrechnung (Bilanz)
+Wirtschaftliche Betrachtungsweise: Die Rechnungslegung wird durch den wirtschaftlichen Gehalt bestimmt.
+Neutralität: Die Informationen werden wertfrei dargestellt.
+Vollständigkeit: Alle wichtigen Informationen werden berücksichtigt.
+Rechtzeitigkeit: Die Buchhaltung und der Geldverkehr werden zeitnah geführt. Die Vorgänge werden chronologisch festgehalten.
+Nachprüfbarkeit: Die Vorgänge werden klar und verständlich erfasst. Korrekturen werden
+gekennzeichnet und Buchungen durch Belege nachgewiesen.
+Aufbewahrungsfristen
+
+Die Dokumente der Rechnungslegung sind wie folgt aufzubewahren:
+a)
+das Budget und die Jahresrechnung dauernd;
+b)
+die Kontenblätter während 20 Jahren;
+c)
+die Belege während 10 Jahren.
+
 § 6
 
-Begriff
+Internes Kontrollsystem (IKS)
 
-Die Vermögensrechnung enthält in zusammenfassender und methodischer Weise die verschiedenen Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+Die Gemeindeverwaltung sorgt in ihrem Verantwortungsbereich für ein dokumentiertes internes
+Kontrollsystem um:
+a)
+die Einhaltung der relevanten Gesetze und Normen sicherzustellen;
+b)
+das Vermögen der Gemeinde zu schützen;
+c)
+die zweckmässige Verwendung der Mittel sicherzustellen;
+d)
+Fehler und Unregelmässigkeiten bei der Rechnungsführung zu verhindern oder aufzudecken;
+e)
+die ordnungsgemässe Rechnungslegung und die verlässliche Berichterstattung zu
+gewährleisten.
 1
 
+2
+
+Der Gemeinderat legt die Grundsätze für ein zweckmässiges internes Kontrollsystem fest.
+
+2. Aufbau des Rechnungswesens
+2.1 Allgemeines
 § 7
 
-Finanzvermögen
+Gliederung der Rechnungslegung
 
-Das Finanzvermögen besteht aus den Vermögenswerten, die ohne
-Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 1
+
+Die Jahresrechnung umfasst:
+a)
+die Erfolgsrechnung;
+b)
+die Investitionsrechnung;
+c)
+die Geldflussrechnung;
+d)
+die Bilanz;
+e)
+den Eigenkapitalnachweis;
+f)
+den Anhang.
+
+2
+
+Der Kontenrahmen umfasst die funktionale Gliederung, Artengliederung sowie die Bilanzkonti.
 
 § 8
 
-Verwaltungsvermögen
+Kontenrahmen und Finanzhandbuch
 
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Es sind dies insbesondere die Investitionen in Sachgütern und die Investitionsbeiträge.
+Für das Rechnungswesen gilt der Kontenrahmen HRM2 sowie das vom Gemeinderat beschlossene
+Finanzhandbuch.
 1
 
+2
+
+BeE 610.100
+
+Finanzreglement
+
+2.2 Bilanz
 § 9
 
-Eventualverpflichtungen
+Bilanz
 
-Eventualverpflichtungen (treuhänderische Landkäufe, Bürgschaften
-usw.) sind in einem Zusatz zur Vermögensrechnung aufzuführen.
+Die Bilanz enthält auf der Aktivseite das Umlauf- und das Anlagevermögen, auf der Passivseite das
+Fremd- und Eigenkapital.
+2
+Das Umlaufvermögen umfasst das kurzfristig realisierbare Finanzvermögen. Das Anlagevermögen
+ist in das nicht kurzfristig realisierbare Finanzvermögen und das Verwaltungsvermögen gegliedert.
+3
+Das Verwaltungsvermögen besteht aus jenen Vermögenswerten, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen. Sie können nicht ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung
+veräussert werden.
+4
+Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
+5
+Vermögenswerte des Verwaltungsvermögens, die zur Erfüllung öffentlicher Aufgaben dauernd nicht
+mehr benötigt werden, sind in das Finanzvermögen zu übertragen.
 1
 
 § 10
 
-Bewertungsgrundsätze
+Rückstellungen
 
-Die Aktiven dürfen höchstens zu ihrem Beschaffungs- oder Herstellungswert, unter Abzug der Abschreibungen, bilanziert werden.
-2
-Bei Übertragungen vom Finanz-ins Verwaltungsvermögen darf der
-Verkehrswert nicht überstiegen werden.
-3
-Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht
-mehr benötigt werden, sind zum Restbuchwert ins Finanzvermögen
-zu übertragen.
+Rückstellungen werden ungeachtet der Höhe bilanziert, sofern im Zeitpunkt der Bilanzierung ein vergangenes Ereignis zu einer gegenwärtigen Verpflichtung führt, ein Mittelabfluss wahrscheinlich ist
+und dieser zulässig bemessen werden kann.
 1
 
-B.III. Laufende Rechnung
 § 11
 
-Aufbau und Grundsatz
+Rechnungsabgrenzung
 
-Die Laufende Rechnung enthält den Aufwand und den Ertrag einer
-Rechnungsperiode.
+Aufwände und Erträge sowie Investitionsausgaben und -einnahmen sind in der Erfolgs- bzw. in der
+Investitionsrechnung zum Zeitpunkt des Leistungsbezugs bzw. der Leistungserbringung zu erfassen.
 2
-Sie muss in der Regel ausgeglichen sein.
+Die Steuererträge sind in ihrer mutmasslichen Höhe zu erfassen (Steuerabgrenzungsprinzip).
 1
-
-2
-
-Finanzreglement
 
 § 12
-
-BeE 610.100
-
-Abschreibungen vom Finanzvermögen
-
-Beim Finanzvermögen sind die Abschreibungen freigestellt. Es sind
-jedoch die allgemein gültigen, betriebswirtschaftlichen Grundsätze zu
-beachten, nach denen eine Überbewertung von Aktiven nicht zulässig
-ist.
 1
 
+Eigenkapitalnachweis
+
+Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals auf.
+
+2.3 Bilanzierung und Bewertung
 § 13
 
-Abschreibungen vom Verwaltungsvermögen
+Bilanzierungsgrundsätze
 
-Beim Verwaltungsvermögen erfolgt die Abschreibung vom jeweiligen Restbuchwert per 1. Januar.
-2
-Die Abschreibung beginnt spätestens im Jahr nach der Inbetriebnahme des Objektes. Sie beträgt für alle Sachgüter und für die lnvestitionsbeiträge insgesamt mindestens 10%. In besonderen Fällen kann
-der Gemeinderat Ausnahmen gestatten.
-3
-Zusätzliche Abschreibungen sind separat auszuweisen.
 1
+
+Vermögensteile werden aktiviert, wenn:
+a)
+sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder ihre Nutzung zur Erfüllung öffentlicher Aufgaben vorgesehen ist und
+b)
+ihr Wert zuverlässig ermittelt werden kann.
+
+2
+
+Verpflichtungen werden passiviert, wenn
+a)
+ihr Ursprung in einem Ereignis der Vergangenheit liegt;
+b)
+ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich ist und
+c)
+dessen Höhe zuverlässig ermittelt werden kann.
 
 § 14
 
-Abschreibung des Bilanzfehlbetrages
+Bewertungsgrundsätze
 
-Der Bilanzfehlbetrag ist innerhalb weniger Jahre abzuschreiben (in
-der Regel innerhalb von 5 Jahren).
+Positionen des Finanzvermögens werden zum Verkehrswert bilanziert.
+Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich Abschreibungen
+oder, wenn tiefer liegend zum Verkehrswert bilanziert.
 1
+2
 
 § 15
 
-Interne Verrechnungen
+Abschreibungen und Wertminderungen
 
-Die internen Verrechnungen sind Gutschriften bzw. Belastungen
-zwischen und innerhalb den in der Verwaltungsrechnung brutto erfassten Verwaltungsabteilungen.
-1
-
-B.IV. Investitionsrechnung
-§ 16
-
-Begriff und Inhalt
-
-Die Investitionsrechnung enthält die Finanzvorfälle, die das Verwaltungsvermögen verändern. Die Nutzungsdauer der eigenen oder subventionierten Vermögenswerte muss mehrere Jahre betragen. Investitionsaufwendungen unter Fr. 40'000.- können nach den Weisungen
-des Gemeinderates direkt der Laufenden Rechnung belastet werden.
-Die Investitionsausgaben umfassen namentlich die Eigeninvestitionen
-für Sachgüter einschliesslich der Übertragungen vom Finanz- ins Verwaltungsvermögen und der Eigenleistungen sowie die Investitionsbeiträge und die Darlehen und Beteiligungen.
+Die Entwertung des Verwaltungsvermögens durch Nutzung wird durch planmässige Abschreibung
+über die angenommene Nutzungsdauer berücksichtigt.
 2
-Die Investitionseinnahmen umfassen namentlich die Übertragungen
-vom Verwaltungs- ins Finanzvermögen, die eingehenden lnvestitionsbeiträge (einschliesslich der Vorteilsbeiträge) und die Rückzahlungen
-von Darlehen.
+Die angenommenen Nutzungsdauern und die Abschreibungsmethoden werden periodisch überprüft.
 1
-
-§ 17
-1
-
-Abschluss
-
-Die Investitionsrechnung wird über drei Stufen abgeschlossen.
 
 3
 
 BeE 610.100
 
-Bettingen: Einwohnergemeinde
+Finanzreglement
 
-Die erste Stufe zeigt die Zu- oder Abnahme der Nettoinvestition, die
-zweite den Finanzierungsfehlbetrag oder -überschuss und die dritte
-die Kapitalveränderung.
+Ist auf der Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren
+bilanzierter Wert berichtigt.
+4
+Die Abschreibungssätze richten sich nach dem Anhang.
+3
+
+2.4 Anhang
+§ 16
+1
+
+Der Jahresrechnung sind als Anhang beizulegen:
+a)
+der Eigenkapitalnachweis;
+b)
+der Auszug aus der Anlagenbuchhaltung des Verwaltungsvermögens;
+c)
+die Auflistung der Anlagen des Finanzvermögens;
+d)
+die Auflistung der kurz- und langfristigen Finanzverbindlichkeiten;
+e)
+die Auflistung der Rückstellungen;
+f)
+die Auflistung der Eventualverpflichtungen und -guthaben;
+g)
+die Auflistung der privatrechtlichen Zweckbindungen;
+h)
+die Auflistung der Investitionen ins Verwaltungsvermögen;
+i)
+die Auflistung der Investitionen ins Finanzvermögen;
+j)
+die Auflistung der Finanzkennzahlen;
+k)
+die Auflistung der Gemeindebeteiligungen;
+l)
+die Auflistung der interkommunalen Zusammenarbeit;
+m)
+die Erläuterungen zu den angewandten Rechnungslegungsgrundsätzen;
+n)
+die Erläuterungen des Gemeinderates zur Erfolgsrechnung, Investitionsrechnung, Bilanz
+und Geldflussrechnung;
+o)
+weitere Angaben, die für die Beurteilung der Finanz-, Vermögens- und Ertragslage sowie
+der Risikosituation wichtig sind.
+
+2.5 Erfolgsrechnung
+§ 17
+
+Erfolgsrechnung
+
+Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres. Der Saldo verändert das Eigenkapital.
 2
+Die Erfolgsrechnung gliedert sich in das Ergebnis aus betrieblicher Tätigkeit und das Finanzergebnis.
+3
+Sie muss in der Regel ausgeglichen sein.
+1
 
-C. Kreditarten
-C.I. Voranschlagskredite
 § 18
 
-Begriff und Inhalt
+Abtragung des Bilanzfehlbetrages
 
-Ein Voranschlagskredit ist eine Ermächtigung an die Gemeindebehörde, die Verwaltungsrechnung für den bezeichneten Zweck bis zum
-festgelegten Betrag zu belasten.
+Ein Bilanzfehlbetrag ist unter Berücksichtigung des Ergebnisses des Folgejahres längstens innert 4
+Jahren zu jährlich mindestens 25% durch Ertragsüberschüsse abzutragen.
 1
 
 § 19
 
-Nachtragskredit
+Interne Verrechnung
 
-Es wird auf § 57 2) der Gemeindeordnung der Einwohnergemeinde
-Bettingen vom 12. November 1985 verwiesen.
+Interne Verrechnungen sind erfolgswirksame Gutschriften und Belastungen zwischen Dienststellen.
+Sie sind nur dann vorzunehmen, wenn sie für die Rechnungsstellung gegenüber Dritten, für die Ver gleichbarkeit von Rechnungen oder als Anreiz für eine kostenbewusste Aufgabenerfüllung erforderlich sind.
 1
 
 § 20
-
-Nicht beanspruchte Voranschlagskredite
-
-Voranschlagskredite der Laufenden Rechnung verfallen mit dem
-Ablauf des Rechnungsjahres.
-2
-Kreditübertragungen sind unzulässig, sofern noch keine Verpflichtungen eingegangen worden sind.
 1
 
-C.II. Verpflichtungskredite
-§ 21
+Verzinsung interner Schulden
 
-Begriff und Inhalt
-
-Sollen zur Ausführung eines bestimmten Vorhabens über das laufende Voranschlagsjahr hinaus wirkende finanzielle Verpflichtungen
-eingegangen werden, so ist ein Verpflichtungskredit einzuholen.
-2
-Der Verpflichtungskredit setzt den Höchstbetrag (Kostendach) fest,
-bis zu welchem die zuständige Behörde ermächtigt ist, für das bestimmte Vorhaben finanzielle Verpflichtungen einzugehen.
-3
-Bei der Beantragung eines Verpflichtungskredites sind die eingehenden Beiträge von Dritten bekanntzugeben.
-4
-Die voraussichtlichen jährlich fälligen Teilbeträge sind in den Voranschlag aufzunehmen. Es kann daraus keine Pflicht bezüglich der
-Einhaltung des vorgesehenen Betrages abgeleitet werden.
-1
-
-2)
+Schulden eines Rechnungskreises an einen anderen sind angemessen zu verzinsen.
 
 4
-
-§ 19: § 57 der Gemeindeordnung in der Fassung vom 11. 12. 2001, wirksam
-seit 1. 1. 2002.
-
-Finanzreglement
-
-§ 22
 
 BeE 610.100
 
-Zusatzkredite
+Finanzreglement
 
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass
-der bewilligte Verpflichtungskredit nicht ausreicht, so muss ohne Verzug ein Zusatzkredit angefordert werden.
+2.6 Investitionsrechnung
+§ 21
+Die Investitionsrechnung enthält jene Ausgaben und Einnahmen eines Rechnungsjahres, die Vermögenswerte über Fr. 40'000.- des Verwaltungsvermögens mit mehrjähriger Nutzung schaffen.
 2
-Es dürfen keine Verpflichtungen eingegangen werden, die nicht
-durch den ursprünglichen oder den um einen Zusatzkredit erhöhten
-Verpflichtungskredit gedeckt sind.
+Die Investitionsrechnung weist die Brutto- und Nettoinvestition aus.
 1
 
+2.7 Geldflussrechnung
+§ 22
+1
+2
+
+Die Geldflussrechnung informiert über die Herkunft und die Verwendung der Geldmittel.
+Sie ist gegliedert in:
+a)
+die betriebliche Tätigkeit;
+b)
+die Investitionstätigkeit;
+c)
+die Finanzierungstätigkeit.
+
+2.8 Zweckfinanzierung
 § 23
 
-Verpflichtungskontrolle
+Spezialfinanzierung
 
-Über die Verpflichtungskredite ist eine Kontrolle zu führen, aus der
-die bereits eingegangenen und die zur Vollendung des Vorhabens
-voraussichtlich noch erforderlichen Verpflichtungen hervorgehen.
+Spezialfinanzierungen sind zweckgebundene, ausschliesslich gebührengetragene Finanzierungen
+spezifischer Aufgaben.
+2
+Die Gemeinde führt als Spezialfinanzierung:
+a)
+die Abwasserbeseitigung;
+b)
+das Kommunikationsnetz.
 1
+
+Die Spezialfinanzierungen müssen auf die Dauer ausgeglichen sein. Bilanzfehlbeträge sind gemäss
+§ 18 abzutragen. Die übrigen Bestimmungen dieses Reglements gelten sinngemäss.
+3
 
 § 24
-
-Abrechnung
-
-Der Verpflichtungskredit ist unverzüglich nach Abschluss des Vorhabens abzurechnen.
 1
+2
 
-D. Haushaltsvollzug
-D.I. Voranschlag (Budget)
+Fonds
+
+Fonds sind zweckgebundene Mittel von Dritten und sind gesondert auszuweisen.
+Als Fonds wird geführt:
+a)
+Ertrag aus Mehrwertabgaben.
+
+Die Gemeinde kann durch Reglement weitere Fonds vorsehen. Deren mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
+3
+
 § 25
 
-Inhalt des Voranschlages
+Privatrechtliche Zweckbindungen
 
-Der Voranschlag umfasst die Laufende Rechnung und die Investitionsrechnung. Er ist nach dem Kontenrahmen zu gliedern.
+Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds zugewiesen werden
+können, sind besonders auszuweisen.
 1
 
 § 26
 
-Gesunde Finanzverwaltung
+Vorfinanzierung
 
-Mit den Grundsätzen einer gesunden Finanzverwaltung sind insbesondere nicht vereinbar:
-a)
-ein Aufwandüberschuss der Laufenden Rechnung, der die
-Höhe der Abschreibungen übersteigt;
-b)
-ein Aufwandüberschuss der Laufenden Rechnung, wenn bereits ein Bilanzfehlbetrag vorhanden ist;
-c)
-ein Aufwandüberschuss der Laufenden Rechnung, wenn die
-Nettozinslast in der Einwohnerrechnung mehr als 10% des
-Gesamtertrages ausmacht.
+Vorfinanzierungen sind zweckgebundene Mittel für besonders bezeichnete Investitionsvorhaben, die
+noch nicht beschlossen oder noch nicht abgeschlossen sind.
+2
+Sie werden in der Jahresrechnung bestimmt und sind nur zulässig, wenn diese einen Ertragsüberschuss aufweist.
+3
+Wird das Investitionsvorhaben beschlossen, ist die Vorfinanzierung während der Nutzungsdauer der
+Anlage linear aufzulösen.
+4
+Wird das Investitionsvorhaben nicht innert der 4 folgenden Rechnungsjahre seit der letztmaligen Einlage in die Vorfinanzierung beschlossen, ist diese aufzulösen. Die Auflösung erfolgt zugunsten der Erfolgsrechnung.
 1
-
-§ 27
-
-Entwurf des Voranschlages
-
-Für die Vorlage des Voranschlages (Budgets) gilt § 55 3) der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November
-1985.
-1
-
-3)
-
-§ 27: § 55 der Gemeindeordnung in der Fassung vom 11. 12. 2001, wirksam
-seit 1. 1. 2002.
 
 5
 
 BeE 610.100
 
-Bettingen: Einwohnergemeinde
-
-Unterlässt es die Gemeindeversammlung trotz rechtzeitiger Vorlage
-des Entwurfes, bis zum 31. Dezember den Voranschlag zu beschliessen, so ist die zuständige Behörde ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben vorzunehmen.
-2
-
-D.II. Jahresrechnung
-§ 28
-
-Aufbau und Fristen
-
-Die Verwaltungsrechnung hat den gleichen Aufbau wie der Voranschlag (Budget) und ist den gleichen Grundsätzen unterstellt.
-2
-Sie ist durch die Vermögensrechnung (Bilanz) zu vervollständigen.
-Bei der Rechnungsablage sind überdies die folgenden Verzeichnisse
-zu erstellen:
-a)
-Anlagen des Finanzvermögens;
-b)
-Verwaltungsvermögen mit Ausnahme der Strassen, Anlagen
-und Werkleitungen;
-c)
-Mittel- und langfristige Schulden;
-d)
-Verpflichtungskredite.
-3
-Für die Vorlage der Jahresrechnung gilt § 59 4) der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985.
-1
-
-D.III. Verwaltung der Gelder
-§ 29
-
-Grundsatz
-
-Die für den Zahlungsbedarf nicht benötigten Gelder sind zu marktgemässen Bedingungen sicher und zinstragend anzulegen.
-1
-
-E. Organe, deren Aufgaben und Kompetenzen
-E.I. Gemeindebehörde
-§ 30
-
-Aufsicht
-
-Die zuständige Gemeindebehörde übt die unmittelbare Aufsicht
-über das Rechnungswesen aus.
-1
-
-4)
-
-6
-
-§ 28: § 59 der Gemeindeordnung in der Fassung vom 11. 12. 2001, wirksam
-seit1. 1. 2002.
-
 Finanzreglement
 
-BeE 610.100
+2.9 Aufgaben- und Finanzplan
+§ 27
+1
+2
 
-E.II. Rechnungsführung
+3
+
+Aufgaben und Finanzplan
+
+Die Einwohnergemeinde gibt sich jährlich einen Aufgaben- und Finanzplan.
+Der Aufgaben- und Finanzplan wird vom Gemeinderat erstellt und:
+a)
+beschreibt für die nächsten 5 Jahre die voraussichtliche Entwicklung der Gemeindeaufgaben mit ihren Auswirkungen auf den Finanzbedarf;
+b)
+zeigt die Massnahmen zur Beibehaltung oder Erreichung eines auf die Dauer ausgeglichenen Finanzhaushalts auf.
+Er ist zusammen mit dem Budget der Gemeindeversammlung zur Kenntnisnahme vorzulegen.
+
+3. Kreditarten
+3.1 Budgetkredite
+§ 28
+
+Begriff und Inhalt
+
+Ein Budgetkredit ist eine Ermächtigung an die Gemeindebehörde, die Jahresrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten.
+2
+Die Aggregationsebene für Budgetkredite ist die Stufe Dienststelle.
+1
+
+§ 29
+1
+
+Es wird auf § 45 der Gemeindeordnung der Einwohnergemeinde Bettingen verwiesen.
+
+§ 30
+1
+2
+
+Nachtragskredit
+
+Nicht beanspruchte Budgetkredite
+
+Budgetkredite der Erfolgsrechnung verfallen mit dem Ablauf des Rechnungsjahres.
+Kreditübertragungen sind unzulässig.
+
+3.2 Verpflichtungskredite
 § 31
 
-Aufgaben
+Begriff und Inhalt
 
-Die Finanzverwaltung erfolgt nach den bestehenden Vorschriften
-und nach den Anweisungen der zuständigen Gemeindebehörde.
+Sollen zur Ausführung eines bestimmten Vorhabens über das laufende Budgetjahr hinaus wirkende
+finanzielle Verpflichtungen eingegangen werden, so ist ein Verpflichtungskredit einzuholen.
 2
-Dazu gehören namentlich:
-a)
-die Vorbereitung des Voranschlages (Budgets), der Nachtragskredite und der Jahresrechnung;
-b)
-die Führung der Buchhaltung und der Kasse, soweit nicht
-andere Stellen damit beauftragt sind;
-c)
-die Beschaffung kurzfristiger Mittel zur Erhaltung der steten
-Zahlungsbereitschaft;
-d)
-die Vorbereitung der Aufnahme langfristiger Mittel.
+Der Verpflichtungskredit setzt den Höchstbetrag (Kostendach) fest, bis zu welchem die zuständige
+Behörde ermächtigt ist, für das bestimmte Vorhaben finanzielle Verpflichtungen einzugehen.
+3
+Bei der Beantragung eines Verpflichtungskredites sind die eingehenden Beiträge von Dritten bekanntzugeben.
+4
+Die voraussichtlichen jährlich fälligen Teilbeträge sind in das Budget aufzunehmen. Es kann daraus
+keine Pflicht bezüglich der Einhaltung des vorgesehenen Betrages abgeleitet werden.
 1
 
 § 32
 
-Amtsübergabe
+Zusatzkredite
 
-Wechselt die Person des Rechnungsführers oder der Rechnungsführerin, so sind dem Nachfolger oder der Nachfolgerin unter Aufsicht
-des Gemeinderates oder der Rechnungsprüfungskommission alle Unterlagen betreffend die Haushaltsführung zu übergeben. Dabei ist ein
-von mindestens zwei Mitwirkenden zu unterzeichnendes Protokoll
-aufzunehmen.
-1
-
-E.III. Rechnungsprüfungskommission
-§ 33
-
-Zuständigkeit
-
-Die Kontrolle der Rechnungsprüfungskommission erstreckt sich auf
-die Haushaltsführung
-a)
-der Einwohnergemeinde;
-b)
-der Sonderrechnungen;
-c)
-der öffentlich-rechtlichen Körperschaften oder Genossenschaften, welche Gemeindeaufgaben erfüllen.
+Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht, so muss ohne Verzug ein Zusatzkredit angefordert werden.
 2
-Die Rechnungsprüfungskommission kann ein im Revisionswesen tätiges Unternehmen mit einzelnen Prüfungsarbeiten beauftragen.
-3
-Der Gemeinderat kann zur Begutachtung besonderer Fragen auch
-andere Kommissionen einsetzen.
-4
-Im Übrigen gilt § 41 5) der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985.
+Es dürfen keine Verpflichtungen eingegangen werden, die nicht durch den ursprünglichen oder den
+um einen Zusatzkredit erhöhten Verpflichtungskredit gedeckt sind.
 1
 
+§ 33
+1
+
+Abrechnung
+
+Der Verpflichtungskredit ist unverzüglich nach Abschluss des Vorhabens abzurechnen.
+
+6
+
+BeE 610.100
+
+Finanzreglement
+
+4. Budget
 § 34
 
-Umfang der Kontrolltätigkeit
+Inhalt des Budgets
 
-Die Rechnungsprüfungskommission übt ihre Kontrolltätigkeit gemäss den in diesem Reglement erwähnten Weisungen und nach den
-allgemein anerkannten Revisionsgrundsätzen aus.
+Das Budget ist die Zusammenstellung der Beträge, die im folgenden Jahr voraussichtlich ausgegeben
+oder voraussichtlich eingenommen werden.
+2
+Das Budget ist die Rechtsgrundlage, aufgeführte ungebundene Ausgaben für den bezeichneten
+Zweck zu tätigen.
+3
+Die Rechtsgrundlage gemäss Abs. 2 besteht während des Rechnungsjahres. Vorbehalten bleibt Abs.
+4.
+4
+Die Rechtsgrundlage gemäss Abs. 2 besteht für Investitionen unterhalb der Sondervorlagenlimite
+während zweier Jahre. Die ungetätigten Ausgabenbeträge sind in den folgenden Budgets einzustellen
+und gelten als ungebundene Ausgaben.
 1
 
-5)
+§ 35
+1
 
-) § 33: § 41 der Gemeindeordnung in der Fassung vom 11. 12. 2001, wirksam
-seit 1. 1. 2002.
+Umfang
+
+Das Budget enthält:
+a)
+die Ergebnisübersicht;
+b)
+den Zusammenzug der Erfolgsrechnung nach Funktionen;
+c)
+den Zusammenzug der Erfolgsrechnung nach Arten;
+d)
+die funktional gegliederte Detailerfolgsrechnung;
+e)
+den Zusammenzug der Investitionsrechnung nach Funktionen;
+f)
+den Zusammenzug der Investitionsrechnung nach Arten;
+g)
+die funktional gegliederte Detailinvestitionsrechnung;
+h)
+die Auflistung der Investitionen ins Verwaltungsvermögen;
+i)
+die Auflistung der Investitionen ins Finanzvermögen;
+j)
+die Erläuterungen des Gemeinderats.
+
+Jeder Betrag gemäss Abs. 1 ist mit den entsprechenden Beträgen des Budgets des Vorjahres und der
+letzten Jahresrechnung zu ergänzen.
+3
+Dem Budget ist die Auflistung der Finanzkennzahlen beizulegen.
+2
+
+§ 36
+1
+
+Gesunde Finanzverwaltung
+
+Mit den Grundsätzen einer gesunden Finanzverwaltung sind insbesondere nicht vereinbar:
+a)
+ein Aufwandüberschuss der Erfolgsrechnung, der die Höhe der Abschreibungen übersteigt;
+b)
+ein Aufwandüberschuss der Erfolgsrechnung, wenn bereits ein Bilanzfehlbetrag vorhanden ist;
+c)
+ein Aufwandüberschuss der Erfolgsrechnung, wenn die Nettozinslast in der Einwohnerrechnung mehr als 10% des Gesamtertrages ausmacht.
+
+§ 37
+
+Entwurf des Budgets
+
+Für die Vorlage des Budgets gilt § 43 der Gemeindeordnung der Einwohnergemeinde Bettingen.
+Unterlässt es die Gemeindeversammlung trotz rechtzeitiger Vorlage des Entwurfes, bis zum 31. De zember das Budget zu beschliessen, so ist die zuständige Behörde ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben vorzunehmen.
+1
+2
+
+5. Jahresrechnung
+§ 38
+
+Aufbau und Fristen
+
+Die Jahresrechnung ist die Zusammenstellung der Beträge, die im vergangenen Jahr ausgegeben oder
+eingenommen worden sind, sowie die Aktiven und die Passiven zu Jahresbeginn und zu Jahresende.
+1
 
 7
 
 BeE 610.100
-§ 35
 
-Bettingen: Einwohnergemeinde
-
-Beanstandungen, rechtliches Gehör
-
-Sind Beanstandungen von erheblicher Bedeutung anzubringen, so
-informiert die Rechnungsprüfungskommission die zuständige
-Gemeindebehörde. Diese hat vor der Ausarbeitung der Berichterstattung an die Gemeindeversammlung Gelegenheit zur Stellungnahme.
+Finanzreglement
 2
-Wird eine strafbare Handlung entdeckt, so ist dies sofort dem
-Gemeinderat zu melden, welcher für die gebotenen Massnahmen zu
-sorgen hat.
+
+Sie enthält:
+a)
+die Ergebnisübersicht;
+b)
+die Geldflussrechnung;
+c)
+den Zusammenzug der Erfolgsrechnung nach Funktionen;
+d)
+den Zusammenzug der Erfolgsrechnung nach Arten;
+e)
+die funktional gegliederte Detailerfolgsrechnung;
+f)
+den Zusammenzug der Investitionsrechnung nach Funktionen;
+g)
+den Zusammenzug der Investitionsrechnung nach Arten;
+h)
+die funktional gegliederte Detailinvestitionsrechnung;
+i)
+den Zusammenzug der Bilanz;
+j)
+die Detaildarstellung der Bilanz;
+k)
+den Eigenkapital-Nachweis;
+l)
+den Anhang.
+
+Jeder Betrag gemäss Abs. 2 Buchstaben a und c bis h ist mit den entsprechenden Beträgen des Budgets sowie der letzten Jahresrechnung zu ergänzen.
+3
+
+§ 39
+
+Vorlage
+
+Für die Vorlage der Jahresrechnung gilt § 47 der Gemeindeordnung der Einwohnergemeinde Bettingen.
 1
 
-F. Verschiedene Bestimmungen
-§ 36
-
-Verzinsung interner Schulden
-
-Schulden eines Rechnungskreises an einen anderen sind angemessen
-zu verzinsen.
+6. Zuständigkeiten
+6.1 Gemeindebehörde
+§ 40
 1
 
-G. Schlussbestimmungen
-§ 37
+Aufsicht
+
+Die zuständige Gemeindebehörde übt die unmittelbare Aufsicht über das Rechnungswesen aus.
+
+6.2 Finanzverwaltung
+§ 41
+
+Aufgabe
+
+Die Finanzverwaltung erfolgt nach den bestehenden Vorschriften und nach Anweisungen der zuständigen Gemeindebehörde.
+2
+Dazu gehören namentlich:
+a)
+die Vorbereitung des Budgets, der Nachtragskredite und der Jahresrechnung;
+b)
+die Führung der Buchhaltung und der Kasse, soweit nicht andere Stellen damit beauftragt
+sind;
+c)
+die Beschaffung kurzfristiger Mittel zur Erhaltung der steten Zahlungsbereitschaft;
+d)
+die Vorbereitung der Aufnahme langfristiger Mittel;
+e)
+die Führung des IKS.
+1
+
+§ 42
+
+Verwaltung der Gelder
+
+Die für den Zahlungsbedarf nicht benötigten Gelder sind zu marktgemässen Bedingungen sicher und
+zinstragend anzulegen.
+1
+
+6.3 Rechnungsprüfungskommission
+§ 43
+1
+
+Zuständigkeit
+
+Die Kontrolle der Rechnungsprüfungskommission erstreckt sich auf die Haushaltsführung:
+a)
+der Einwohnergemeinde;
+8
+
+BeE 610.100
+
+Finanzreglement
+
+b)
+
+der Sonderrechnungen.
+
+Die Rechnungsprüfungskommission kann ein im Revisionswesen tätiges Unternehmen mit der Revision der Gemeinderechnung oder mit einzelnen Prüfungsarbeiten beauftragen.
+3
+Der Gemeinderat kann zur Begutachtung besonderer Fragen auch andere Kommissionen einsetzen.
+4
+Im Übrigen gilt § 34 der Gemeindeordnung der Einwohnergemeinde Bettingen.
+2
+
+§ 44
+
+Umfang der Kontrolltätigkeit
+
+Die Rechnungsprüfungskommission übt ihre Kontrolltätigkeit gemäss den in diesem Reglement erwähnten Weisungen und nach den allgemein anerkannten Revisionsgrundsätzen aus.
+1
+
+§ 45
+
+Anzeige
+
+Stellt die Rechnungsprüfungskommission bei ihrer Tätigkeit eine möglicherweise strafbare Handlung
+fest, reicht sie nach Anhörung des Gemeinderates Strafanzeige ein.
+1
+
+7. Schlussbestimmungen
+§ 46
+1
+
+Umsetzung des neuen Rechts
+
+Auf den 1. Januar 2019 hin:
+a)
+sind die bisherigen, freiwilligen Spezialfinanzierungen und Fonds, für die keine Reglementsgrundlage besteht, aufzulösen und in der Eröffnungsbilanz 2019 mit dem Bilanzüberschuss zu verrechnen;
+b)
+sind die Sach- und Finanzanlagen des Finanzvermögens sowie die Rückstellungen nach
+den neuen Bewertungsgrundsätzen zu bewerten. Der daraus resultierende Bewertungsgewinn ist in der Eröffnungsbilanz 2019 mit dem Bilanzüberschuss zu verrechnen;
+c)
+sind die Sachanlagen, die immateriellen Anlagen sowie die Investitionsbeiträge des Verwaltungsvermögens im Rahmen eines Restatements neu zu bewerten. Der daraus resultierende Bewertungsgewinn ist in der Eröffnungsbilanz 2019 mit dem Bilanzüberschuss zu
+verrechnen.
+
+In der Jahresrechnung 2019 sind die Bilanzbereinigungen aufgrund der Neubewertung der Sach- und
+Finanzanlagen des Finanzvermögens, des Restatements des Verwaltungsvermögens sowie der Rückstellungen mittels der Schlussbilanz 2018 nach den alten Bewertungsgrundsätzen und die Eröffnungsbilanz 2019 nach den neuen Bewertungsgrundsätzen im Anhang im Detail aufzuführen.
+2
+
+Schlussbestimmung:
+Dieses Reglement ist zu publizieren; es tritt am 1. Januar 2019 in Kraft. Auf den gleichen Zeitpunkt
+wird das Finanzreglement über das Rechnungswesen der Einwohnergemeinde Bettingen vom 20. November 2001 aufgehoben.
+
+9
+
+BeE 610.100
+
+Finanzreglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
-Dieses Reglement ist zu publizieren; es wird am 1. Januar 2002 wirksam.
-1
+Element
 
-8
+Änderung
+
+Fundstelle
+
+12.11.2018
+
+01.01.2019
+
+Erlass
+
+Erstfassung
+
+KB 17.11.2018
+
+10
+
+BeE 610.100
+
+Finanzreglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.11.2018
+
+01.01.2019
+
+Erstfassung
+
+KB 17.11.2018
+
+11
+
+Anhang BeE 610.100
+
+Finanzreglement
+
+Anhang
+Kategorisierte Nutzungsdauer
+
+1. Tabelle
+Anlagekategorie
+
+Nutzungsdauer
+
+Abschreibungssatz
+
+Grund und Boden; vorbehalten dritte Zeile
+
+unbegrenzt
+
+0%
+
+Wald
+
+50 Jahre
+
+2%
+
+Strassen, Gewässerverbauungen und Friedhöfe;
+je inklusive Grund und Boden
+
+40 Jahre
+
+2.5 %
+
+Übrige Tiefbauten
+
+40 Jahre
+
+2.5 %
+
+Hochbauten
+
+30 Jahre
+
+3.33 %
+
+Kanalisation
+
+50 Jahre
+
+2%
+
+Technikanlagen
+
+15 Jahre
+
+6.67 %
+
+Allgemeine Mobilien: Fahrzeuge, Einrichtungen,
+Maschinen
+
+10 Jahre
+
+10 %
+
+Hard- und Software sowie allgemeine immaterielle Werte
+
+5 Jahre
+
+20 %
+
+Planwerke
+
+15 Jahre
+
+6.67 %
+
+2. Investitionsbeiträge
+Investitionsbeiträge sind nach demjenigen Satz abzuschreiben, der für die Anlage gilt, für die sie ausgerichtet werden.
+
+1
