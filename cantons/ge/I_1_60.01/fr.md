@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2018-09-13"
-source: "https://www.lexfind.ch/tolv/177643/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/177644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -26,11 +26,11 @@ Titre I Autorités
 Art. 1 (11) Autorités compétentes
 Autorité d'application
 
-1 L'autorité compétente en matière de tourisme est le département de la sécurité (21) (ci-après : département).
+1 L'autorité compétente en matière de tourisme est le département de la sécurité (22) (ci-après : département).
 Autorité de perception
 
-2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances et des ressources humaines (20), soit pour lui
-l'administration fiscale cantonale (art. 8 et 25(20) de la loi).
+2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances et des ressources humaines (21), soit pour lui
+l'administration fiscale cantonale (art. 8 et 25(21) de la loi).
 Art. 2 (11)
 
 Titre II Organismes en charge du tourisme
@@ -78,29 +78,29 @@ Art. 10(11) Taxe par nuitée
 transport conformément à l'article 8 de la loi, sont les suivants :
 a) établissement 5 étoiles
 
-4,75 F
+4,75 fr.
 
 b) établissement 4 étoiles
 
-4,00 F
+4,00 fr.
 
 c) établissement 3 étoiles et relais
 
-3,30 F
+3,30 fr.
 
 d) établissement 2 étoiles
 
-2,80 F
+2,80 fr.
 
 e) établissement 1 étoile et assimilés
 
-2,50 F
+2,50 fr.
 
 f) camping et auberge de jeunesse
 
-1,65 F(14)
+1,65 fr.(14)
 
-2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 F par personne.
+2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 francs par personne.
 
 Titre IV Taxe de promotion du tourisme(11)
 
@@ -147,259 +147,262 @@ l’article 27.
 2 Les activités économiques suivantes sont taxées lorsqu’elles sont localisées dans le secteur A : (11)
 1° Tabacs, kiosques, papeteries, journaux et livres
 
-200 F
+200 fr.
 
 2° Magasins de vins
 
-200 F
+200 fr.
 
 3° Edition de livres, journaux et périodiques
 
-200 F
+200 fr.
 
 4° Articles de sport (détail)
 
-200 F
+200 fr.
 
 5° Magasins d'alimentation (épiceries, boucheries, etc.)
 
-200 F
+200 fr.
 
 6° Fleuristes
 
-200 F
+200 fr.
 
 7° Salons de coiffure et instituts de beauté
 
-200 F
+200 fr.
 
 8° Pharmacies
 
-200 F
+200 fr.
 
 9° Buvettes d’événements
 
-400 F (18)
+400 fr.(18)
 
 10° Horlogerie, bijouterie (simple) et bijoux fantaisie
 
-400 F
+400 fr.
 
 11° Instituts d'éducation physique, saunas et spas
 
-400 F
+400 fr.
 
 12° Musique (disques)
 
-400 F
+400 fr.
 
 13° Habillement, chaussures et maroquinerie
 
-400 F
+400 fr.
 
 14° Opticiens
 
-400 F
+400 fr.
 
 15° Jouets
 
-400 F
+400 fr.
 
 16° Cinémas (sauf complexes multi-salles)
 
-400 F
+400 fr.
 
 17° Agences de voyage
 
-600 F
+600 fr.
 
 18° Armureries
 
-750 F
+750 fr.
 
 19° Marchands de cigares
 
-750 F
+750 fr.
 
 20° Chocolateries et confiseries
 
-750 F
+750 fr.
 
 21° Coutelleries, ménage, arts de la table, broderies
 
-750 F
+750 fr.
 
 22° Pharmacies-parfumeries
 
-750 F
+750 fr.
 
 23° Supermarchés et hypermarchés
 
-750 F
+750 fr.
 
 24° Téléphones (fixes, mobiles)
 
-750 F
+750 fr.
 
 25° Magasins de fourrures
 
-750 F
+750 fr.
 
 26° Parfumeries
 
-1 000 F
+1 000 fr.
 
 27° Appareils audiovisuels et photographie
 
-1 000 F
+1 000 fr.
 
 28° Horlogerie, bijouterie et orfèvrerie, de luxe
 
-3 000 F
+3 000 fr.
 
 29° Habillement, chaussures et maroquinerie, de luxe (grandes marques)
 
-3 000 F
+3 000 fr.
 
 3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
 30° Eventaires et forains
 
-100 F
+100 fr.
 
 31° Cirques
 
-100 F
+100 fr.
 
 32° Brocanteurs, articles de bazar et puciers
 
-200 F
+200 fr.
 
 33° Taxis (indépendants)
 
-200 F
+200 fr.
 
 34° Location de véhicules (avec ou sans chauffeur)
 
-200 F
+200 fr.
 
 35° Louages de bateaux, d'embarcations de loisir et de cycles
 
-200 F
+200 fr.
 
 36° Musées privés
 
-200 F
+200 fr.
 
 37° Galeries de tableaux, antiquaires et objets d'art
 
-400 F
+400 fr.
 
 38° Organisation de spectacles, manifestations et concerts
 
-400 F
+400 fr.
 
 39° Stations-service (sans magasins)
 
-400 F
+400 fr.
 
 40° Campings et auberges de jeunesse
 
-400 F
+400 fr.
 
 41° Taxis (garages, sociétés)
 
-500 F
+500 fr.
 
 42° Agences de voyage (tourisme réceptif uniquement)
 
-600 F
+600 fr.
 
 43° Cinémas (complexes multi-salles)
 
-750 F
+750 fr.
 
 44° Stations-service (avec magasins)
 
-750 F
+750 fr.
 
 45° Gestion de fortune
 
-1 000 F
+1 000 fr.
 
 46° Opérations de change
 
-1 000 F
+1 000 fr.
 
-47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme 1 000 F
+47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme
+
+1 000 fr.
+
 48° Cabarets et dancings
 
-1 500 F
+1 500 fr.
 
 49° Tour-opérateurs et organisation d'excursions
 
-1 500 F
+1 500 fr.
 
 50° Magasins de souvenirs et touristiques
 
-1 500 F
+1 500 fr.
 
 51° Cliniques privées
 
-2 000 F
+2 000 fr.
 
 52° Sociétés de location de véhicules et autocaristes
 
-2 000 F
+2 000 fr.
 
 53° Exploitation de parkings
 
-2 000 F
+2 000 fr.
 
-54° Organisation d’expositions, congrès et salons
+54° Exploitation d'un centre d'expositions et/ou de congrès
 
-2 000 F
+2 000 fr. (20)
 
 55° Transport aérien et compagnies aériennes
 
-2 000 F
+2 000 fr.
 
 56° Banques
 
-2 000 F
+2 000 fr.
 
 57° Magasins situés dans les hôtels
 
-2 000 F
+2 000 fr.
 
 58° Sociétés de ventes aux enchères (courtage)
 
-2 000 F
+2 000 fr.
 
 59° Agences de protection
 
-2 000 F
+2 000 fr.
 
 60° Agences d'accompagnement
 
-2 000 F
+2 000 fr.
 
 61° Grands magasins
 
-3 000 F
+3 000 fr.
 
 62° Casinos et salons de jeux
 
-3 000 F
+3 000 fr.
 
 63° Centres commerciaux
 
-3 000 F
+3 000 fr.
 
 4 Les activités économiques exercées à l'intérieur des centres commerciaux sont soumises aux taxes prévues aux alinéas 2 et 3, quelle que soit leur localisation. (11)
 Art. 26A(11) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint (18)
 Les établissements publics (cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint) sont taxés de la manière suivante : (18)
-a) Zone A 750 F
-b) Zone B 400 F
+a) Zone A 750 fr.
+b) Zone B 400 fr.
 
 Art. 27(11) Coefficients de pondération
 Taille de l’entreprise ou de la succursale
@@ -438,21 +441,12 @@ Art. 27A(11) Etablissements d'hébergement
 2 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation est fixée comme suit :
 a) 1 étoile :
 
-20 F
+20 fr.
 
-b) 2 étoiles :
-
-40 F
-
-c) 3 étoiles :
-
-60 F
-
-d) 4 étoiles :
-
-80 F
-
-e) 5 étoiles : 130 F
+b) 2 étoiles : 40 fr.
+c) 3 étoiles : 60 fr.
+d) 4 étoiles : 80 fr.
+e) 5 étoiles : 130 fr.
 
 Art. 27B(11) Activités conjointes
 Lorsque plusieurs activités économiques sont pratiquées conjointement, le montant de la taxe la plus élevée est retenu.
@@ -538,6 +532,7 @@ Modifications du 24 juillet 2013
 
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand
 Conseil et du Conseil d’Etat.
+
 ANNEXES
 Plan secteur A aéroport
 Plan secteur A centre-ville
@@ -600,9 +595,11 @@ a. : 5A, 6, chap. II du titre II
 28.10.2015
 19. n. : 29/6; n.t. : 9/2, 29/1, 29/2, 29/3, 29/4
 18.11.2015
-20. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
+20. n.t. : 26/3 54°
+30.05.2018
+21. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 04.09.2018
-21. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13.09.2018
 
 18.06.1994
@@ -629,5 +626,6 @@ Modifications :
 15.05.2014
 01.01.2016
 01.01.2016
+01.01.2019
 04.09.2018
 13.09.2018
