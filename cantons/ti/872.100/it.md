@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull’assistenza e cura a domicilio"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/122323/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122326/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
@@ -109,7 +109,8 @@ d) riconosce gli enti e le prestazioni ai sensi della presente legge e stipula o
 convenzioni;
 e) decide, in caso di divergenze tra i Comuni, la forma istituzionale del SACD d’interesse
 pubblico;
-f) concede contributi per le spese d’esercizio e quelle di cui all’art. 43 della presente legge;2
+f) concede contributi per le spese d’esercizio e quelle di cui agli art. 43 e 43a della presente
+legge;2
 g) concede gli aiuti diretti previsti dagli art. 5 e 44 della presente legge;
 h) può promuovere, finanziare e partecipare alla gestione di servizi e programmi di assistenza e
 cura a domicilio sperimentali;
@@ -131,35 +132,28 @@ dell’assistenza e cura a domicilio.
 Sezione II
 Comuni
 A. Comuni
-Art. 10
+Art. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+Lett. modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 219; precedente modifica: BU
+2014, 14.
+
 1
 2
 
 2
 
-I Comuni:
-
-Art. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
-Lett. modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
-
 872.100
-a)
-b)
-c)
-d)
-e)
-
-partecipano all’elaborazione della pianificazione dell’assistenza e cura a domicilio al fine di
+Art. 10
+I Comuni:
+a) partecipano all’elaborazione della pianificazione dell’assistenza e cura a domicilio al fine di
 adattarla alla realtà locale;
-all’interno del proprio comprensorio garantiscono l’offerta delle prestazioni di assistenza e
+b) all’interno del proprio comprensorio garantiscono l’offerta delle prestazioni di assistenza e
 cura a domicilio e dei servizi d’appoggio secondo una delle forme istituzionali previste dalla
 presente legge;
-possono definire eventuali progetti specifici o supplementari per il proprio comprensorio, il cui
+c) possono definire eventuali progetti specifici o supplementari per il proprio comprensorio, il cui
 finanziamento avviene in modo distinto;
-partecipano alla copertura del fabbisogno finanziario dei SACD e dei servizi d’appoggio nei
+d) partecipano alla copertura del fabbisogno finanziario dei SACD e dei servizi d’appoggio nei
 limiti previsti dalla presente legge.
-partecipano alla copertura dei costi degli aiuti diretti nei limiti previsti dalla presente legge.3
-
+e) partecipano alla copertura dei costi degli aiuti diretti nei limiti previsti dalla presente legge.3
 B. Commissione consultiva dei Comuni
 Art. 10a4 Al fine di garantire il coinvolgimento dei rappresentanti dei Comuni nell’applicazione
 della presente legge il Consiglio di Stato nomina una Commissione consultiva dei Comuni e ne
@@ -207,8 +201,6 @@ Ogni SACD d’interesse pubblico può essere organizzato nella forma:
 dell’associazione ai sensi degli art. 60 e seguenti del Codice civile svizzero;
 –
 della convenzione tra un Comune che gestisce direttamente un SACD e altri Comuni;
-–
-del consorzio di Comuni.
 3
 4
 
@@ -217,6 +209,9 @@ Art. introdotto dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 136.
 3
 
 872.100
+–
+
+del consorzio di Comuni.
 
 D. Requisiti per le associazioni
 1L’associazione
@@ -280,11 +275,11 @@ Art. 22
 operatore/trice appartenente ad ognuna delle seguenti categorie professionali:
 –
 infermiere/a;
-–
-operatore sociosanitario o aiuto familiare;
 4
 
 872.100
+–
+operatore sociosanitario o aiuto familiare;
 –
 ausiliario/a dell’assistenza a domicilio.
 2Ogni unità operativa è diretta da un/a capo-équipe che vigila affinché gli interventi dei vari
@@ -343,16 +338,20 @@ B. Prestazioni finanziate
 1I SACD d’interesse pubblico percepiscono contributi per tutte le prestazioni di
 Art. 28
 assistenza e cura a domicilio elencate all’art. 3 cpv. 2 della presente legge.
-2Gli altri percepiscono contributi unicamente per le prestazioni di cure definite all’art. 3 cpv. 2 lett.
-a della presente legge.
+
 5
 
 872.100
+2Gli altri percepiscono contributi unicamente per le prestazioni di cure definite all’art. 3 cpv. 2 lett.
+
+a della presente legge.
 3I servizi d’appoggio riconosciuti percepiscono contributi per tutte le prestazioni di supporto di cui
 
 all’art. 4 della presente legge.
-4Il Consiglio di Stato stabilisce i requisiti e i criteri determinanti per la commisurazione del
+Consiglio di Stato stabilisce i requisiti e i criteri determinanti per la commisurazione del
 contributo.
+4Il
+
 C. Requisiti per il finanziamento
 1Un contributo è concesso unicamente se le seguenti condizioni sono cumulativamente
 Art. 29
@@ -406,11 +405,11 @@ Per la costruzione, la ricostruzione, l’ampliamento, la ristrutturazione e l�
 locali necessari per l’offerta delle prestazioni di cui agli art. 3 e 4 il Cantone concede un contributo
 fino ad un massimo del 70% delle spese riconosciute e documentabili.
 Capitolo terzo
-Spese d’esercizio e di acquisto di attrezzature
-Sezione I
 6
 
 872.100
+Spese d’esercizio e di acquisto di attrezzature
+Sezione I
 SACD
 A. Principio
 1Il finanziamento del fabbisogno dei SACD è assicurato da tutte le entrate d’esercizio e
@@ -467,11 +466,11 @@ legge e coerenti con gli indirizzi della pianificazione cantonale è assicurato 
 d’esercizio e dal contributo fisso composto dalla partecipazione del Cantone da una parte e da
 quella dei Comuni dall’altra.
 2Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-B. Determinazione e ripartizione
 
 7
 
 872.100
+B. Determinazione e ripartizione
 1Alla determinazione del contributo fisso e alla ripartizione dello stesso tra Cantone e
 Art. 42
 Comuni si applicano per analogia gli art. 38 e 39 della presente legge.
@@ -481,7 +480,6 @@ a) i contributi corrisposti dagli utenti secondo l’art. 31 della presente legg
 b) eventuali finanziamenti federali;
 c) i costi funzionali al perseguimento degli scopi previsti dalle disposizioni della presente legge e
 del suo regolamento d’applicazione, secondo criteri ritenuti dall’autorità competente.
-
 Capitolo quarto
 Finanziamenti particolari
 Finanziamenti particolari
@@ -496,6 +494,15 @@ quanto previsto all’art. 21 cpv. 2 della presente legge.
 preventivo dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese
 preventivate.
 4Il Consiglio di Stato stabilisce i requisiti necessari per l’ottenimento del finanziamento e la
+procedura da seguire.
+Familiari curanti
+Art. 43a5 1Il Cantone può finanziare progetti e attività promossi da enti che non perseguono
+scopo di lucro destinati a sostenere l’attività dei familiari curanti dell’utente e a valorizzare il loro
+ruolo.
+2Il finanziamento viene erogato nella forma del contributo fisso e stabilito annualmente a
+preventivo dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese
+preventivate.
+3Il Consiglio di Stato stabilisce i requisiti necessari per l’ottenimento del finanziamento e la
 procedura da seguire.
 Capitolo quinto
 Aiuti diretti
@@ -512,12 +519,22 @@ architettoniche ammonta al massimo al 75% delle spese riconosciute e documentabi
 nonché la restituzione dell’aiuto diretto; definisce inoltre i criteri per la valutazione del grado di
 dipendenza.
 5I Comuni si assumono complessivamente i quattro quinti degli aiuti diretti, ripartiti nella misura
-corrispondente alla popolazione residente permanente comunale.5
-6Il quinto rimanente viene assunto dal Cantone.6
+corrispondente alla popolazione residente permanente comunale.6
+6Il quinto rimanente viene assunto dal Cantone.7
 TITOLO IV
 Rimedi di diritto
+
+Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 219.
+Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
+7 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
+5
+6
+
+8
+
+872.100
 A. In ambito di riconoscimento
-Art. 457 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
+Art. 458 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
 d’appoggio è data facoltà di ricorso al Tribunale cantonale amministrativo secondo quanto previsto
 dalla legge sulla procedura amministrativa del 24 settembre 2013.
 B. In ambito di finanziamento
@@ -525,23 +542,11 @@ B. In ambito di finanziamento
 Art. 46
 che ha emesso la decisione nel termine di 30 giorni; il reclamo deve essere presentato per iscritto
 e motivato. La procedura di reclamo è gratuita.
-
-Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-7 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
-5
-6
-
-8
-
-872.100
-2Contro
-
-le decisioni su reclamo è dato ricorso al Consiglio di Stato, le cui decisioni sono
+2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
-amministrativa del 24 settembre 2013.8
+amministrativa del 24 settembre 2013.9
 C. In ambito di prestazioni
-Art. 479 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
+Art. 4710 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
 domicilio finanziate ai sensi della presente legge è dato ricorso al Dipartimento.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
@@ -561,12 +566,13 @@ C. Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 50
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore.10
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.11
 Pubblicata nel BU 2011, 60.
 
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
-10 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
+10 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+11 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
 8
 9
 
