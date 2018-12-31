@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.211"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/84192/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17048"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 73 Abs. 1 des Bundesgesetzes über die Verrechnungssteuer
-vom 13. Oktober 1965 (VStG) 2 und § 231 des Steuergesetzes vom 9. Februar
-2000 (StG), 3
+vom 13. Oktober 1965 (VStG)2 und § 231 des Steuergesetzes vom 9. Februar
+2000 (StG),3
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -32,6 +33,7 @@ Verweis auf das kantonale Recht
 
 Soweit Organisation und Verfahren nicht bundesrechtlich geregelt sind, finden
 die Vorschriften des kantonalen Rechts sinngemäss Anwendung.
+
 II. Behörden
 §3
 
@@ -39,16 +41,14 @@ Aufsichtsbehörde
 
 Das Finanzdepartement überwacht als kantonale Aufsichtsbehörde den Vollzug
 des Verrechnungssteuergesetzes, soweit er dem Kanton übertragen ist.
-§4
+§44
 
 Kantonales Verrechnungssteueramt
 
 Kantonales Verrechnungssteueramt ist die kantonale Steuerverwaltung.
 Ihr kommen alle Aufgaben und Befugnisse zu, welche durch das Bundesrecht
 dem Kanton zugewiesen sind.
-3
-Die kantonale Steuerverwaltung kann den Gemeinden vorbereitende Arbeiten
-übertragen.
+
 1
 2
 
@@ -62,30 +62,22 @@ Der Vorsteher der kantonalen Steuerverwaltung entscheidet über Einsprachen.
 Rekurskommission
 
 Rekurskommission ist das kantonale Verwaltungsgericht.
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
 171.211
 III. Rückerstattungsverfahren
-§7
+§75
 
 Antrag auf Rückerstattung im ordentlichen Veranlagungsverfahren
 
 Der Rückerstattungsantrag ist unter Verwendung des amtlichen Formulars zusammen mit der Steuererklärung für die Einkommens- und Vermögenssteuern
 einzureichen.
-§8
-
-Antrag auf Rückerstattung bei Lotteriegewinnen
-
+2
 Anträge auf Rückerstattung der Verrechnungssteuer auf Lotteriegewinnen
 können frühestens im ordentlichen Veranlagungsverfahren gestellt werden.
-2
-Aus anderen Kantonen während der Steuerperiode neu zugezogene Personen,
-welche die Rückerstattung der Verrechnungssteuer auf Lotteriegewinnen beantragen, haben einen Nachweis des Verrechnungssteueramtes ihres früheren
-Steuerdomizils beizubringen, dass der Anspruch nicht bereits durch Rückerstattung befriedigt worden ist.
-1
-
+§86
 §9
 
 Antrag auf vorzeitige Rückerstattung
@@ -97,7 +89,7 @@ Dem Antrag sind die Ausweise über die zu Lasten der antragstellenden Person
 abgezogenen und bezahlten Verrechnungssteuern beizulegen.
 1
 
-§ 10 4
+§ 10 7
 § 11
 
 Rückerstattungsentscheid
@@ -109,21 +101,22 @@ eröffnet.
 Ausnahmsweise kann die Eröffnung in einem besonderen Entscheid erfolgen.
 1
 
-§ 12
+§ 12 8
 
 Rückerstattungsart
 
-Die Rückerstattung erfolgt in der Regel mittels Bank- oder Postüberweisung.
-Die kantonale Steuerverwaltung kann die Verrechnung mit den kantonalen
-Steuern oder mit der direkten Bundessteuer anordnen.
-
-1
+Die Rückerstattung erfolgt in der Regel durch Verrechnung mit den kantonalen
+Steuern oder mit der direkten Bundessteuer.
 2
+Die kantonale Steuerverwaltung kann stattdessen die Rückerstattung mittels
+Bank- oder Postüberweisung vornehmen.
+1
 
 IV. Abrechnung mit dem Bund
-§ 13
+§ 13 9
 Die kantonale Steuerverwaltung stellt der Eidgenössischen Steuerverwaltung
-monatlich Rechnung über die vorgenommenen Rückerstattungen.
+periodisch Rechnung über die Rückerstattungen.
+
 2
 
 171.211
@@ -143,39 +136,51 @@ VI. Schlussbestimmungen
 
 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 5 rückwirkend auf den 1. Januar 2001 in Kraft. 6 Sie gilt für die ab diesem Zeitpunkt
+Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund10 rückwirkend auf den 1. Januar 2001 in Kraft.11 Sie gilt für die ab diesem Zeitpunkt
 fälligen steuerbaren Einkünfte und ersetzt die kantonale Vollziehungsverordnung
-zum Bundesgesetz über die Verrechnungssteuer vom 3. Oktober 1966. 7
-§ 16
+zum Bundesgesetz über die Verrechnungssteuer vom 3. Oktober 1966.12
+§ 16 13
 
-Übergangsbestimmung
+Übergangsbestimmung zur Teilrevision 201814
 
-Der Rückerstattungsanspruch für Fälligkeiten bis 31. Dezember 2000 wird nach
-bisherigem Recht festgesetzt, wobei in Bezug auf die Fälligkeitsjahre 1999 und
-2000 nur bei Abweichung von den Selbstangaben eine förmliche Verfügung ergeht.
+Die Bestimmung betreffend Rückerstattungsart (§ 12) findet erstmals auf Rückerstattungen ab dem 1. Januar 2019 Anwendung.
 § 17
 
 Veröffentlichung
 
 Diese Verordnung wird nach Genehmigung durch den Bund im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
 1
 
-GS 20-93 mit Änderung vom 29. November 2005 (GS 21-44).
+GS 20-93 mit Änderungen vom 29. November 2005 (GS 21-44) und vom 25. September 2018
+(GS 25-36).
+2
 SR 642.21.
 3
 SRSZ 172.200.
 4
-Aufgehoben am 29. November 2005.
+Abs. 3 aufgehoben am 25. September 2018.
 5
+Abs. 2 neu eingefügt am 25. September 2018.
+6
+Aufgehoben am 25. September 2018.
+7
+Aufgehoben am 29. November 2005.
+8
+Fassung vom 25. September 2018.
+9
+Fassung vom 25. September 2018.
+10
 Vom Eidg. Finanzdepartement am 25. April 2001 genehmigt; Änderung vom 29. November
 2005 wurde vom Eidg. Finanzdepartement am 20. Dezember 2005 genehmigt.
-6
-Änderung vom 29. November 2005 ist am 1. Januar 2006 (Abl 2005 1970) in Kraft getreten.
-7
+11
+Änderungen vom 29. November 2005 sind am 1. Januar 2006 (Abl 2005 1970) und vom 25.
+September 2018 am 1. Januar 2019 (Abl 2018 2709) in Kraft getreten.
+12
 GS 15-286.
-2
-
-SRSZ 1.1.2015
+13
+Überschrift und Abs. 1 in der Fassung vom 25. September 2018.
+14
+Änderungen vom 25. September 2018 wurden vom Eidg. Finanzdepartement am 26. November 2018 genehmigt.
+SRSZ 1.2.2019
 
 3
