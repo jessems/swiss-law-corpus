@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/85109/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/85111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2017)
+vom 8. Dezember 2015 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -69,9 +69,9 @@ Art. 3
 
 b) Ausnahme
 
-Die politische Gemeinde, die einen erheblichen Ortsverkehr aufweist, vertritt ihre
-Anliegen direkt gegenüber dem Kanton. Als erheblicher Ortsverkehr gelten die in
-Anhang 1 zu diesem Erlass aufgeführten Gesamtsysteme Stadt-/Ortsbus.
+Die politische Gemeinde, die einen erheblichen Ortsverkehr aufweist, vertritt
+ihre Anliegen direkt gegenüber dem Kanton. Als erheblicher Ortsverkehr gelten
+die in Anhang 1 zu diesem Erlass aufgeführten Gesamtsysteme Stadt-/Ortsbus.
 1
 
 Der Kanton kann Planungsaufgaben im Bereich des öffentlichen Personenverkehrs durch Vereinbarung auf die politische Gemeinde mit erheblichem Ortsverkehr übertragen.
@@ -96,11 +96,17 @@ Beiträge nach Art. 6 bis 8 des Gesetzes über den öffentlichen Verkehr vom
 Art. 5
 
 Regionaler Bushof
-a) Begrif
+a) Begriff
 
 Als regionaler Bushof gilt ein Knotenpunkt, an dem mindestens drei abgeltungsberechtigte Buslinien aufeinandertreffen und an dem die Buslinien untereinander
 oder zu weiteren Linien des öffentlichen Verkehrs Anschlüsse herstellen.
 1
+
+Als abgeltungsberechtigte Buslinien gelten auch Buslinien des Regional- oder
+Ortsverkehrs, die von einem Nachbarkanton oder vom benachbarten Ausland finanziell unterstützt werden. Die finanzielle Unterstützung muss gleichwertig zur
+Abgeltung nach dem Gesetz über den öffentlichen Verkehr vom 17. November
+20155 sein.*
+2
 
 Art. 6
 
@@ -111,53 +117,56 @@ a) Fr. 300 000.– je Standplatz;
 b) Fr. 300 000.– für die Überdachung eines Standplatzes.
 1
 
-Der Beitrag in Höhe von höchstens 50 Prozent der anrechenbaren Kosten 5 wird
+Der Beitrag in Höhe von höchstens 50 Prozent der anrechenbaren Kosten 6 wird
 als Pauschalbeitrag gewährt.
 2
+
+4
+5
+6
+
+2
+
+sGS 710.5.
+sGS 710.5.
+Art. 9 Abs. 2 des Gesetzes über den öffentlichen Verkehr vom 17. November 2015, sGS
+710.5.
+
+710.51
 
 2. Betrieb
 Art. 7
 1
 
-4
-5
-
-2
-
-(3.2.)
-
 Abgeltungsberechtigte Linien
 
 Die abgeltungsberechtigten Linien sind in Anhang 1 dieses Erlasses bezeichnet.
-sGS 710.5.
-Art. 9 Abs. 2 des Gesetzes über den öffentlichen Verkehr vom 17. November 2015, sGS 710.5.
 
-710.51
 Art. 8
 1
+
+(3.2.)
 
 Wirtschaftlichkeit und Nachfrage
 a) Bemessung
 
 Die Wirtschaftlichkeit einer Linie bemisst sich nach ihrem Kostendeckungsgrad.
 
-Die Nachfrage auf einer Linie bemisst sich nach der Anzahl Einsteigerinnen und
-Einsteiger je produktivem Kilometer.
+Die Nachfrage auf einer Linie bemisst sich nach der Linienbelastung. Linienbelastung ist die Anzahl Personenkilometer je produktiven Kilometer einer Linie.*
 2
 
 Art. 9
 
-b) Begrife
+b) Begriffe
 
-Die Begriffe «Kostendeckungsgrad», «Einsteigerinnen und Einsteiger» sowie
-«produktiver Kilometer» richten sich nach den Richtlinien des Bundesamtes für
-Verkehr zum Kennzahlensystem nach Art. 20 der eidgenössischen Verordnung
-über die Abgeltung des regionalen Personenverkehrs vom 11. November 20096.
+Die Begriffe «Kostendeckungsgrad», «Personenkilometer» sowie «produktiver
+Kilometer» richten sich nach den Richtlinien des Bundesamtes für Verkehr zum
+Kennzahlensystem nach Art. 20 der eidgenössischen Verordnung über die Abgeltung des regionalen Personenverkehrs vom 11. November 20097.*
 1
 
 Beiträge der politischen Gemeinden, die den gesetzlich vorgeschriebenen
 Gemeindeanteil nach Art. 32 des Gesetzes über den öffentlichen Verkehr vom
-17. November 20157 übersteigen, und Beiträge Dritter an eine abgeltungsberechtigte Linie gelten für die Berechnung des Kostendeckungsgrads als Erlös.
+17. November 20158 übersteigen, und Beiträge Dritter an eine abgeltungsberechtigte Linie gelten für die Berechnung des Kostendeckungsgrads als Erlös.
 2
 
 Art. 10
@@ -177,6 +186,15 @@ Ein Angebot wird nur bestellt, wenn es die Mindestvorgaben erfüllt. Massgebend
 sind der Kostendeckungsgrad und die Nachfrage, die der Offerte des Transportunternehmens zugrunde liegen.
 1
 
+7
+8
+
+SR 745.16.
+sGS 710.5.
+
+3
+
+710.51
 Art. 12
 
 2. Ausnahmen
@@ -188,15 +206,6 @@ b) es eine Linie betrifft, die Teil eines Gesamtsystems nach Anhang 1 dieses Erl
 Linie des Gesamtsystems mit der höchsten Angebotsstufe erfüllt.
 1
 
-6
-7
-
-SR 745.16.
-sGS 710.5.
-
-3
-
-710.51
 Art. 13
 
 3. Anpassung
@@ -222,9 +231,18 @@ c) Zielvorgaben
 Die Transportunternehmen bemühen sich, die Zielvorgaben auf allen abgeltungsberechtigten Linien zu erfüllen.
 1
 
-Der Kanton leistet Abgeltungen für Angebotsausbauten ausschliesslich für Linien,
-welche die Zielvorgaben erfüllen.
+Der Kanton leistet ordentliche Abgeltungen für Angebotsausbauten ausschliesslich für Linien, welche die Zielvorgaben erfüllen.*
 2
+
+Erfüllt eine Linie die Zielvorgaben nicht, können für Angebotsausbauten ausnahmsweise ordentliche Abgeltungen geleistet werden, wenn die Angebotsausbauten:*
+a) aufgrund einer Fahrplanänderung des Fernverkehrs erfolgen und
+b) notwendig sind, um eine deutliche Verschlechterung der Umsteigezeiten zu
+verhindern.
+3
+
+4
+
+710.51
 
 IV. Beteiligung der politischen Gemeinden an den Beiträgen
 Art. 15
@@ -253,9 +271,6 @@ Die Erschliessung der politischen Gemeinde bemisst sich nach der Zahl aller
 gewichteten, fahrplanmässigen Abfahrten ab Haltestellen auf dem Gemeindegebiet. Vorbehalten ist Art. 18 dieses Erlasses.
 1
 
-4
-
-710.51
 Massgebend sind die Abfahrten gemäss dem offiziellen Kursbuch während eines
 Fahrplanjahrs. Ist eine Linie nicht im Kursbuch enthalten, richtet sich die Zahl der
 Abfahrten nach dem Fahrplan des Transportunternehmens.
@@ -267,6 +282,9 @@ Abfahrten wird für das zweite Jahr neu erhoben, wenn sich das Angebot erheblich
 verändert hat und wenigstens 15 politische Gemeinden bis spätestens 1. März des
 zweiten Jahres die Neuerhebung verlangen.
 3
+
+Beim Verteilschlüssel für die ordentlichen Abgeltungen wird die Zahl der fahrplanmässigen Abfahrten aus Versuchsbetrieben nicht berücksichtigt.*
+4
 
 Art. 17
 
@@ -280,6 +298,9 @@ d) Buslinien in Gesamtsystemen Stadt-/Ortsbus mit dem Faktor 1,5;
 e) übrige Buslinien mit dem Faktor 1.
 1
 
+5
+
+710.51
 Art. 18
 
 3. Abweichung vom Territorialitätsprinzip
@@ -297,7 +318,7 @@ Art. 19
 
 c) Einwohnerzahl
 
-Als Einwohnerzahl gilt die ständige Bevölkerung nach der eidgenössischen Statistik des jährlichen Bevölkerungsstands.8
+Als Einwohnerzahl gilt die ständige Bevölkerung nach der eidgenössischen Statistik des jährlichen Bevölkerungsstands. 9
 1
 
 Art. 20
@@ -312,14 +333,8 @@ Die betroffenen politischen Gemeinden vereinbaren die Aufteilung ihres Anteils
 am Beitrag des Dritten.
 2
 
-8
-
-Anhang 1 Ziff. 99 der eidgV über die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni 1993, SR 431.012.1.
-
-5
-
-710.51
-Kommt keine Einigung zustande, wird der gesamte Beitrag des Dritten zu 50 Pro zent an die Anteile aller Gemeinden angerechnet.
+Kommt keine Einigung zustande, wird der gesamte Beitrag des Dritten zu 50
+Prozent an die Anteile aller Gemeinden angerechnet.
 3
 
 V. Schlussbestimmungen
@@ -333,65 +348,149 @@ Die bei Vollzugsbeginn dieses Erlasses hängigen Beitragsgesuche werden nach
 neuem Recht erledigt.
 1
 
+9
+
 6
+
+Anhang 1 Ziff. 99 der eidgV über die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni 1993, SR 431.012.1.
 
 710.51
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 5, Abs. 2
+Art. 8, Abs. 2
+Art. 9, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 16, Abs. 4
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 3
 
 Änderungstyp
 Grunderlass
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
 2016-016
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
 2017-009
+2018-071
+2018-071
 2017-009
 
 Erlassdatum
 08.12.2015
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 15.11.2016
+21.08.2018
+21.08.2018
 15.11.2016
 
 Vollzugsbeginn
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2017
+01.01.2019
+01.01.2019
 01.01.2017
 
 Änderungstyp
 Grunderlass
 Inhalt geändert
 Inhalt geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
 2017-009
 2017-009
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
+2018-071
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 08.12.2015
 15.11.2016
 15.11.2016
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 
 Vollzugsbeginn
 01.01.2016
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Bestimmung
 Erlass
 Anhang 1
 Anhang 3
+Art. 5, Abs. 2
+Art. 8, Abs. 2
+Art. 9, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 16, Abs. 4
+Anhang 1
+Anhang 2
 
 7
 
-710.51
+710.51
 Anhang 1
 
 Abgeltungsberechtigte Linien
@@ -400,50 +499,48 @@ Linie Nr.
 
 Linie/Strecke
 
-670
+670/600
+Rapperswil–Pfäffikon SZ–(Einsiedeln)–Arth-Goldau–Luzern
 720
+Zürich–Thalwil–Ziegelbrücke
 730
-735
-740
-835
-841
-845
-850
-852
-853
-854
-855
-856
-857
-858
-859
-870
-880
-882
-900
-
-Rapperswil–Pfäffikon SZ–(Einsiedeln–)Arth-Goldau
-Zürich–Thalwil–Ziegelbrücke/Zug
 Zürich–Meilen–Rapperswil
-Rapperswil–Ziegelbrücke
+735/736
+Rapperswil–Ziegelbrücke–Linthal
+740
 Zürich–Uster–Wetzikon–Rapperswil–Pfäffikon SZ
+835
 Weinfelden–Wil
+841
 Frauenfeld–Wil
-Romanshorn–Rorschach
+840/845	(Zürich–Winterthur–Frauenfeld–)Weinfelden–Romanshorn–
+Rorschach
+850
 (Zürich–)Winterthur–Wil–St.Gallen
+852
 Weinfelden–St.Gallen
+853
 Wil–Nesslau-Neu St.Johann
+854
 Gossau–Herisau–Appenzell–Wasserauen
+855
 St.Gallen–Gais–Appenzell
+856
 Gais–Altstätten Stadt
+857
 Rorschach–Heiden
+858
 Rheineck–Walzenhausen
+859
 St.Gallen–Speicher–Trogen
-Romanshorn–St.Gallen–Wattwil–Rapperswil
+820/870	(Schaffhausen–)Kreuzlingen–Romanshorn–St.Gallen–Wattwil–
+Rapperswil
+880
 St.Gallen–Rorschach–Buchs–Sargans–Chur
-St.Margrethen–Bregenz–Lindau
-(Zürich–)Ziegelbrücke–Sargans–Chur
-
+881
+St.Margrethen–Bregenz
+900
+Zürich–Ziegelbrücke–Sargans–Chur
 B Buslinien
 Linie Nr.
 
@@ -454,116 +551,124 @@ Linie/Strecke
 72.524
 80.120
 80.121
-80.132/133
+80.132
 80.151
 80.152
 80.154
 80.155
-80.156
-80.158
 
 Rapperswil–Rüti ZH–Wald ZH–Goldingen–Atzmännig
 Uznach–Sieben–Wangen–Reichenburg
 Ziegelbrücke–Buttikon–Galgenen–Pfäffikon SZ
 Engelburg–St.Gallen–Eggersriet–Heiden
 Engelburg–St.Gallen–Rehetobel–Heiden
-Waldkirch–Hohfirst/Bernhardzell–Engelburg–Abtwil
-Gossau–St.Gallen Arena–St.Gallen Bahnhof
+Waldkirch–Hohfirst–Engelburg–Abtwil
+Gossau–St.Gallen Arena–Bahnhof–Spisertor
 Gossau–Herisau
-St.Pelagiberg–Waldkirch–Arnegg(–Gossau)
+Engelburg–Bernhardzell–Waldkirch–Arnegg
 Gossau Bahnhof–Walter Zoo
-Gossau–Andwil
-Herisau–St.Gallen Arena–Abtwil
-
-710.51
-Linie Nr.
-
-Linie/Strecke
-
-80.159
-Gossau–Arnegg–Andwil
-80.180
-Herisau–Hundwil–Stein–St.Gallen
-80.182
-Herisau–Waldstatt–Schönengrund–Brunnadern
-80.183	Herisau–Schwellbrunn–Schönengrund–St.Peterzell–Hemberg–
-Wattwil (Abendangebot)
-80.184
-Degersheim–Dicken–St.Peterzell
-80.185
-St.Peterzell–Hemberg
-80.200–202 St.Gallen–(Wittenbach–)Arbon
-80.205
-Häggenschwil-Winden–Lömmenschwil–Wittenbach
-80.206
-Bernhardzell–Wittenbach
-80.210/211 St.Gallen–(Mörschwil–)Tübach–Steinach–Horn
-80.222
-Heiden–Rheineck
-80.223
-Heiden–Walzenhausen–Rheineck (Abendangebot)
-80.224/225 Heiden–Zelg/Lachen–Walzenhausen–St.Margrethen
-80.226/227 Heiden–Heerbrugg/Altstätten
-80.240/241 Rorschach/Rorschacherberg–Goldach–St.Gallen
-80.242
-Rheineck–Rorschach–Goldach–Untereggen–St.Gallen
-80.300
-Altstätten–Buchs
-80.301
-Heerbrugg–Marbach–Altstätten
-80.302
-Heerbrugg–Berneck
-80.303
-Heerbrugg–Diepoldsau–Hohenems
-80.304
-Heerbrugg–St.Margrethen–Rheineck
-80.305
-Rheineck–Altenrhein–Rorschach
-80.331
-Altstätten–Eichberg
-80.332
-Altstätten–Kriessern–Oberriet–Kobelwald
-80.333
-Altstätten–Landmark–St.Anton
-80.334
-…1
-80.351
-Heerbrugg–Widnau–Lustenau–Dornbirn
-80.400
-Buchs–Sevelen–Sargans
-80.401
-Grabs–Buchs–Räfis
-80.410
-Buchs–Grabs–Gams
-80.411
-Gams–Sennwald–Bendern
-80.412
-Grabs–Grabserberg(–Voralp)
-80.420
-Trübbach–Oberschan(–Gonzen Palfris)–Weite
-80.429/430
-Sargans–Wangs–Vilters
-80.431
-Sargans–Mels
-80.432
-Mels–Weisstannen
-80.433
-Sargans–Mels–Plons-Ragnatsch
-80.440
-Flums–Flumserberg Portels–Flums
-80.441
-Sargans–Flums–Flumserberg Tannenbodenalp
-80.442
-Walenstadt–Flums
-1
-
-Aufgehoben durch Nachtrag vom 15. November 2016, nGS 2017-009.
 
 710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.158
+80.159
+80.180
+80.182
+80.183
+80.184
+80.185
+80.186
+80.200
+80.201
+80.202
+80.205
+80.210
+80.211
+80.222
+80.223
+80.224
+80.225
+80.226
+80.227
+80.240
+80.241
+80.242
+80.300
+80.301
+80.302
+80.303
+80.304
+80.305
+80.331
+80.332
+80.333
+80.351
+80.400
+80.401
+80.410
+80.411
+80.412
+80.420
+80.429/430
+80.431
+80.432
+80.433
+
+Herisau–St.Gallen Arena–Abtwil
+Gossau–Arnegg–Andwil–Mettendorf
+Herisau–Hundwil–Stein AR–St.Gallen
+Herisau–Waldstatt–Schönengrund–Brunnadern
+Herisau–Schwellbrunn–Schönengrund (Abendangebot)
+Degersheim–Dicken–St.Peterzell
+St.Peterzell–Hemberg
+Wattwil–Hemberg–St.Peterzell–Brunnadern (Abendangebot)
+St.Gallen–Wittenbach–Arbon
+St.Gallen–Arbon (Schnellkurse)
+St.Gallen–Wittenbach–Arbon (Nachtangebot)
+Häggenschwil-Winden–Lömmenschwil–Wittenbach
+St.Gallen–Mörschwil–Tübach–Obersteinach–Steinach
+St.Gallen–Mörschwil–Fahrn–Tübach–Horn–Steinach
+Heiden–Rheineck
+Heiden–Walzenhausen–Rheineck (Abendangebot)
+Heiden–Zelg–Walzenhausen–St.Margrethen
+Heiden–Lachen–Walzenhausen–St.Margrethen
+Heiden–Heerbrugg
+Heiden–Altstätten
+Rorschach–Goldach–St.Gallen
+Rorschacherberg–Goldach–St.Gallen
+Rheineck–Rorschach–Goldach–Untereggen–St.Gallen
+Altstätten–Buchs
+Heerbrugg–Marbach–Altstätten
+Heerbrugg–Berneck
+Heerbrugg–Diepoldsau–Hohenems
+Heerbrugg–St.Margrethen–Rheineck
+Rheineck–Altenrhein–Rorschach
+Altstätten–Eichberg
+Altstätten–Kriessern–Oberriet–Kobelwald
+Altstätten–Landmark–St.Anton
+Heerbrugg–Widnau–Lustenau–Dornbirn
+Buchs–Sevelen–Sargans
+Grabs–Buchs–Räfis
+Buchs–Grabs–Gams
+Sennwald–Gams–Bendern
+Grabs–Grabserberg–Voralp
+Trübbach–Oberschan–Gonzen Palfris–Weite
+Sargans–Wangs–Vilters–Sargans
+Sargans–Mels
+Mels–Weisstannen
+Sargans–Mels–Plons–Ragnatsch
+
+710.51
+Linie Nr.
+
+Linie/Strecke
+
+80.440
+80.441
+80.442
 80.443
 80.444
 80.451
@@ -571,18 +676,19 @@ Linie/Strecke
 80.453
 80.454
 80.456
-80.4602
+80.460
+80.621
 80.622
-80.6233
+80.623
 80.628
 80.630
 80.631
 80.632
 80.633
-80.634
 80.635
 80.650
 80.722
+80.724
 80.725
 80.726
 80.727
@@ -597,22 +703,25 @@ Linie/Strecke
 80.738
 80.740
 80.741
-80.745
 80.750
 80.751
 80.761
-80.765/766
-80.767/768
-80.770
+80.765
+80.766
+80.767
 
+Flums–Flumserberg Portels–Flums
+Sargans–Flums–Flumserberg Tannenbodenalp
+Walenstadt–Flums
 Walenstadt–Walenstadtberg
 Walenstadt–Unterterzen–Murg
 Bad Ragaz–Vättis–Gigerwald
-Bad Ragaz–Valens–Vasön–Mapragg
+Bad Ragaz–Valens
 Bad Ragaz–Altes Bad Pfäfers
 Pfäfers–St.Margrethenberg
-Bad Ragaz–Pizolbahn
+Bad Ragaz Bidems–Bahnhof–Pizolbahn
 Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
+Rapperswil–Buech Industrie
 Rapperswil–Eschenbach–Wattwil
 Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
 Gommiswald–Gebertingen–Ricken
@@ -620,58 +729,55 @@ Benken–Uznach–Eschenbach–Goldingen–Atzmännig
 Kaltbrunn–Uznach–Neuhaus–Eschenbach–Rüti ZH
 Uznach–Gommiswald–Ricken
 Uznach–Ernetschwil–Gommiswald–Rieden
-Uznach–Gommiswald–Ricken (Abendangebot)
 Benken–Kaltbrunn–Schänis–Ziegelbrücke
 Ziegelbrücke–Weesen–Amden
 Wil–Rossrüti–Wuppenau–Hosenruck
+Wil–Züberwangen–Zuzwil–Niederbüren
 Wil–Zuzwil–Niederhelfenschwil
-Wil–Zuzwil–Henau–Uzwil
-Wil–Zuzwil–Oberbüren–Gossau
-Uzwil–Oberbüren–Niederhelfenschwil
+Wil–Zuzwil–Henau–Uzwil Bahnhof–Waldhof
+Zuzwil–Oberbüren–Gossau
+Uzwil–Oberbüren–Zuckenriet
 Wil–Schwarzenbach–Henau–Uzwil
 Wil–Jonschwil–Uzwil
 Wil–Kirchberg–Gähwil
 Wil–Littenheid
 Wil–Sirnach–Dussnang–Fischingen
-Wil–Sirnach–Eschlikon
-Nachtbus Wil–Oberbüren–Uzwil
-Nachtbus Wil–Jonschwil–Uzwil
+Wil–Sirnach–Eschlikon–Balterswil–Bichelsee
+Wil–Oberbüren–Uzwil (Nachtangebot)
+Wil–Jonschwil–Uzwil (Nachtangebot)
 Uzwil–Oberbüren–Niederbüren–Bischofszell
-Uzwil–Oberuzwil-Bichwil-Flawil
-Ortsbus Uzwil
-Ortsbus Flawil
-Degersheim–Flawil
+Uzwil Gaswerk–Bahnhof–Oberuzwil–Bichwil–Flawil
+Flawil Bahnhof–Flawa
+Degersheim–Flawil Bahnhof–Burgau
 Bazenheid–Kirchberg–Dietschwil
-Bütschwil–Mosnang–Libingen/Mühlrüti
-Bütschwil–Ganterschwil–Lütisburg–Rindal–Flawil
-Lichtensteig–Wattwil–Ebnat-Kappel
+Bütschwil–Mosnang–Libingen
+Bütschwil–Mosnang–Mühlrüti(–Hulftegg)
+Ganterschwil–Lütisburg–Rindal–Flawil
 
-2
-3
-
-Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
-Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
-
-710.51
+710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.768
+80.770
 80.771
 80.772
 80.780
 80.790
 80.792
 80.942
-80.N14
-80.N25
+80.N1
+80.N2
 90.022
 
+Bütschwil–Ganterschwil–Lütisburg
+Lichtensteig–Wattwil–Ebnat-Kappel
 Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
 Krinau–Lichtensteig–Dietfurt
 Wattwil–Hemberg
-(Wattwil–)Nesslau–Alt St.Johann–Wildhaus–Buchs
-Schwägalp–Nesslau
+Wattwil–Nesslau–Alt St.Johann–Wildhaus–Buchs
+Schwägalp–Ennetbühl–Nesslau
 Amriswil–Muolen
 St.Gallen–Obersteinach (Nachtangebot)
 St.Gallen–Abtwil/St.Josefen (Nachtangebot)
@@ -702,44 +808,31 @@ Linie Nr.
 Linie/Strecke
 
 80.001
-80.002
-80.003
-80.004
-80.005
-80.006
-80.007
-80.008
-80.009
-80.0106
-80.011
-80.012
-80.203
-
 St.Gallen Winkeln–Bahnhof–Stephanshorn
-St.Gallen Bach St.Georgen–Bahnhof–Hinterberg
-St.Gallen Bahnhof–Olma–Heiligkreuz
+80.002
 St.Gallen Wolfganghof–Bahnhof–Neudorf–Guggeien
-St.Gallen Rotmonten–Universität–Bahnhof–Riethüsli
-St.Gallen Bahnhof–Schoren–Hölzli
-St.Gallen Neudorf–Bahnhof–Abtwil
-St.Gallen Bach St.Georgen–Bahnhof–Stocken
-St.Gallen Bahnhof Nord–Rotmonten–Neudorf–Gallusmarkt
-St.Gallen Oberhofstetten–Bahnhof–Abacus-Platz
-St.Gallen Bahnhof–Mörschwil
-…7
-St.Gallen Bahnhof–Kronbühl–Wittenbach
+80.003	Abtwil St.Josefen–Säntispark–St.Gallen Bahnhof–Olma Messen–
+Heiligkreuz
+80.004	Abtwil Säntispark–St.Gallen Bahnhof–Heiligkreuzstrasse–
+Wittenbach
+80.005
+St.Gallen Riethüsli–Bahnhof–Universität–Rotmonten
+80.006	St.Gallen Bach St.Georgen–Bahnhof–Olma Messen–Bachstrasse–
+Heiligkreuz
+80.007
+St.Gallen Hinterberg–Bahnhof–Achslen–Neudorf
+80.008
+St.Gallen Stocken–Bahnhof–Achslen–Neudorf
+80.009
+St.Gallen Hölzli–Bahnhof–Rotmonten–Schuppis Nord
+80.010
+St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
+80.011
+St.Gallen Bahnhof–Abacus-Platz
+80.012
+Abtwil Zentrumspark–St.Gallen Spisegg–Bahnhof
 
-4
-5
-6
-7
-
-Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
-Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
-Geändert durch Nachtrag vom 15. November 2016, nGS 2017-009.
-Aufgehoben durch Nachtrag vom 15. November 2016, nGS 2017-009.
-
-710.51
+710.51
 Wil
 Linie Nr.
 
@@ -754,7 +847,7 @@ Linie/Strecke
 
 Wil Bahnhof–Neulanden
 Wilen bei Wil–Wil Bahnhof–Neugruben
-Reuttistrasse–Wil Bahnhof–Oelberg
+Wil Reuttistrasse–Bahnhof–Oelberg
 Wil Bahnhof–Wilerwald
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
@@ -773,7 +866,7 @@ Linie/Strecke
 Rapperswil Bahnhof Süd–Südquartier–Jona Bahnhof
 Rapperswil Cityplatz–Sonnenhof–Südquartier–Jona Bahnhof
 Rapperswil Bahnhof–Hanfländer–Vogelau–Tägernau Rank
-Rapperswil Bahnhof–Kempraten–Wohnheim Balm–Jona Bahnhof
+Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
 Rapperswil Bahnhof–Jona Kreuz–Hummelberg
 
 Rorschach / Goldach / Rorschacherberg
@@ -781,71 +874,91 @@ Linie Nr.
 
 Linie/Strecke
 
-80.251	Goldach Post–Goldach Sternen–Rorschach Signalstrasse–
+80.251	Goldach Post–Klosterstrasse–Rorschach Signalstrasse–
 Hauptbahnhof Süd–Rorschacherberg Wilen
-80.252
-Goldach Post–Sonnenhof MZH–Rorschach Signalstrasse
+80.252	Goldach Post–Rorschacherberg Sonnenhof MZH–
+Rorschach Signalstrasse
 80.253	Goldach Post–Sonnenhalde–Rorschach Signalstrasse–
-Rorschacherberg Post–Rorschacherberg Wilen
+Rorschacherberg Gemeindehaus– Wilen
 
-710.51
+710.51
 Anhang 2
 
 Mindestmass an Wirtschaftlichkeit und Nachfrage
 1. Angebotsstufen
-Angebotsstufe 1: 	Grundversorgung bis 14 Kurspaare pro Tag sowie Bedarfsund Nachtangebote
+Angebotsstufe 1: 	Grundversorgung bis 14 Kurspaare pro Tag sowie Bedarfsund Nachtangebote;
 Angebotsstufe 2: 	15 bis 29 Kurspaare pro Tag (Stundentakt) sowie separat
-offerierte Verdichtungsleistungen zu Hauptverkehrszeiten
-Angebotsstufe 3: 30 bis 59 Kurspaare pro Tag (Halbstundentakt)
-Angebotsstufe 4: 60 bis 89 Kurspaare pro Tag (Viertelstundentakt)
+offerierte Verdichtungsleistungen zu Hauptverkehrszeiten;
+Angebotsstufe 3: 30 bis 59 Kurspaare pro Tag (Halbstundentakt);
+Angebotsstufe 4: 60 bis 89 Kurspaare pro Tag (Viertelstundentakt);
 Angebotsstufe 5: 	90 und mehr Kurspaare pro Tag (Kursfolgezeit 10 Minuten
-oder weniger)
+oder weniger).
 Die Angebotsstufe einer Linie richtet sich nach der Fahrplandichte, die der Offerte
 des Transportunternehmens zugrunde liegt.
 2. Mindestvorgaben
+Verkehrsmittel
+
+Bahn
+
+Bus, Schiff und
+Seilbahn
+
 Angebotsstufe
-Bus und Schiff
-
-Mindestvorgabe
-
-Bahn (inkl. Seilbahn)
-
-Kostendeckungsgrad
-
-Nachfrage*
 
 5
 4
 3
 2
 1
+5
+4
+3
+2
+1
+
+Mindestvorgabe
+Kostendeckungsgrad
+
+Linienbelastung
 
 45 %
 40 %
 35 %
 30 %
 25 %
+40 %
+35 %
+30 %
+25 %
 20 %
 
-5,0
-3,0
-2,0
-1,2
-0,8
-0,4
+18
+12
+9
+6
+3
+6
+4
+3
+2
+1
+
+710.51
+3. Zielvorgaben
+Verkehrsmittel
+
+Bahn
+
+Bus, Schiff und
+Seilbahn
+
+Angebotsstufe
 
 5
 4
 3
 2
 1
-
-* Anzahl Einsteiger je produktivem Kilometer
-
-3. Zielvorgaben
-Angebotsstufe
-Bus und Schiff
-
 5
 4
 3
@@ -853,34 +966,31 @@ Bus und Schiff
 1
 
 Zielvorgabe
-
-Bahn (inkl. Seilbahn)
-
 Kostendeckungsgrad
 
-Nachfrage*
-
-5
-4
-3
-2
-1
+Linienbelastung
 
 55 %
 50 %
 45 %
 40 %
 35 %
+50 %
+45 %
+40 %
+35 %
 30 %
 
-7,0
-5,0
-3,0
-2,0
-1,2
-0,8
-
-* Anzahl Einsteiger je produktivem Kilometer
+30
+24
+15
+12
+9
+10
+8
+5
+4
+3
 
 710.51
 Anhang 3
