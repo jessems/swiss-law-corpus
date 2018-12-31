@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.9.7"
 title: "RÈGLEMENT sur le dépôt de la déclaration d'impôt des personnes physiques et des personnes morales, en particulier par voie électronique"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/106fcfd0-ed31-4d08-a32b-95abaf46462c/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/72e6f130-fb31-4f13-95d3-1f096d518408/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24276"
 format: "portal-html"
 ---
@@ -41,7 +41,7 @@ arrête
 
 <sup>2</sup> A réception de la déclaration d'impôt par voie électronique, l'autorité fiscale fait parvenir au contribuable par le même canal un récapitulatif des éléments reçus et, à sa demande, par courrier dans les 10 jours.
 
-<sup>3</sup> Faute de contestation ou de dépôt d'une nouvelle déclaration d'impôt dans les 30 jours, la déclaration d'impôt est réputée valablement déposée.
+<sup>3</sup> Faute de contestation ou de dépôt d'une nouvelle déclaration d'impôt dans les 10 jours, la déclaration d'impôt est réputée valablement déposée.
 
 ###### Art. 4 Délai
 
