@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.710
 
 (VMSV)
-vom 11. Februar 2004 (Stand am 1. Januar 2018)
+vom 11. Februar 2004 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 8, 30 Absätze 4 und 5, 43, 55, 57 und 106 des
@@ -822,13 +822,12 @@ bei Vorliegen der Führerausweiskategorie B auch die Verantwortlichen für Verke
 
 4. Abschnitt:
 Erteilung der militärischen Fahrberechtigung und Nachkontrollen
-Art. 32
+Art. 3249
 
 Zuständigkeit
 
-Das SVSAA erteilt die militärische Fahrberechtigung und trägt sie im zivilen
-Fahrberechtigungsregister ein. Es verfügt allfällige militärische Auflagen und
-Beschränkungen.
+Das SVSAA erteilt die militärische Fahrberechtigung und übermittelt dem Informationssystem Verkehrszulassung die Daten. Es verfügt allfällige militärische
+Auflagen und Beschränkungen.
 Art. 33
 
 Gültigkeit; Eintragung
@@ -843,13 +842,11 @@ Militärische Fahrberechtigung auf Probe
 
 die militärische Fahrberechtigung mit gleicher Befristung wie im zivilen Recht
 erteilt.
-2 Die Verlängerung der Probezeit des zivilen Führerausweises auf Probe gilt auch
-
-für die militärische Fahrberechtigung.
 45
 46
 47
 48
+49
 
 SR 741.51
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
@@ -858,6 +855,7 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
+Fassung gemäss Anhang 4 Ziff. II 5 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 
 11
 
@@ -865,6 +863,9 @@ Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 
 Militärische Organisation und Verwaltung
 
+2 Die Verlängerung der Probezeit des zivilen Führerausweises auf Probe gilt auch
+
+für die militärische Fahrberechtigung.
 3 Absatz 2 findet keine Anwendung bei Wegfall der Voraussetzungen zur Ertei-
 
 lung der militärischen Fahrberechtigung oder bei Widerhandlungen, die zu deren
@@ -879,7 +880,7 @@ gorie 930 werden gemäss den zivilen Vorschriften durch die zuständige zivile
 Behörde zur vertrauensärztlichen Kontrolluntersuchung aufgeboten. Unterstehen
 sie nicht oder nicht mehr der zivilen Kontrolluntersuchungspflicht, so werden sie
 durch das SVSAA alle fünf Jahre bis zur Entlassung aus der Militärdienstpflicht
-zur Kontrolluntersuchung durch den Truppenarzt aufgeboten.49
+zur Kontrolluntersuchung durch den Truppenarzt aufgeboten.50
 2 Inhaber und Inhaberinnen einer militärischen Fahrberechtigung der Hauptkate-
 
 gorien 950 und 960 werden durch das SVSAA alle fünf Jahre bis zur Entlassung
@@ -888,10 +889,10 @@ aufgeboten.
 3 Nicht
 
 militärdienstpflichtige Inhaber und Inhaberinnen einer militärischen
-Fahrberechtigung, die im Rahmen von ausserdienstlichen militärischen Tätigkeiten schwere Motorwagen lenken, müssen sich einer verkehrsmedizinischen Kontrolluntersuchung gemäss den Intervallen nach Artikel 27 Absatz 1 VZV50 unterziehen.51
+Fahrberechtigung, die im Rahmen von ausserdienstlichen militärischen Tätigkeiten schwere Motorwagen lenken, müssen sich einer verkehrsmedizinischen Kontrolluntersuchung gemäss den Intervallen nach Artikel 27 Absatz 1 VZV51 unterziehen.52
 4 Das SVSAA erlässt im Einvernehmen mit dem LVb Log Weisungen über die
 
-Kontrolluntersuchung nach Absatz 3, insbesondere über die ärztliche Zuständigkeit.52
+Kontrolluntersuchung nach Absatz 3, insbesondere über die ärztliche Zuständigkeit.53
 Art. 36
 
 Repetitorium
@@ -900,16 +901,16 @@ Repetitorium
 
 rinnen aller Kategorien eine funktionsbezogene Repetitionsausbildung zu absolvieren. Diese beinhaltet neben der Übernahme des Fahrzeuges eine theoretische
 und praktische Ausbildung und Angewöhnung.
-2 Der LVb Log erlässt die dafür notwendigen Vorgaben und Anforderungen.53
+2 Der LVb Log erlässt die dafür notwendigen Vorgaben und Anforderungen.54
 3 Die Truppenkommandanten und Truppenkommandantinnen sind für die Durch-
 
 führung verantwortlich.
 
-49
 50
 51
 52
 53
+54
 
 12
 
@@ -937,7 +938,7 @@ Entzug des zivilen Führerausweises
 1 Wem der zivile Führerausweis entzogen ist, darf auch im Militärdienst keine
 
 Motorfahrzeuge führen. Lenker und Lenkerinnen müssen dem Truppenkommandanten oder der Truppenkommandantin den Entzug unverzüglich melden, wenn
-dieser in eine Dienstleistung fällt.54
+dieser in eine Dienstleistung fällt.55
 2 Tritt im Militärdienst ein Grund für den möglichen Entzug des zivilen Führe-
 
 rausweises ein, so verständigt entweder der Truppenkommandant oder die Truppenkommandantin die militärischen Polizeiorgane oder die Organe der Militärjustiz das SVSAA.
@@ -960,22 +961,22 @@ b.
 
 er oder sie den Anforderungen als militärischer Fahrzeugführer oder Fahrzeugführerin nicht mehr genügt;
 
-c.55 er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
+c.56 er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
 d.
 
 er oder sie die Anforderungen und Voraussetzungen zur Erteilung des zivilen Führerausweises oder der militärischen Fahrberechtigung nicht mehr
 erfüllt;
 
-e.56 er oder sie den medizinischen Anforderungen nicht mehr genügt.
-2 Die militärische Fahrberechtigung wird für alle Kategorien entzogen.57
+e.57 er oder sie den medizinischen Anforderungen nicht mehr genügt.
+2 Die militärische Fahrberechtigung wird für alle Kategorien entzogen.58
 3 Gegen den Entzug der militärischen Fahrberechtigung kann Dienstbeschwerde
 
 geführt werden.
 
-54
 55
 56
 57
+58
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1001,7 +1002,7 @@ Art. 39
 Grundsatz
 
 Das SVSAA kann in begründeten Einzelfällen mit Zustimmung des ASTRA für
-Militärfahrzeuge Ausnahmen von der VTS58 sowie von den Vorschriften über
+Militärfahrzeuge Ausnahmen von der VTS59 sowie von den Vorschriften über
 Masse und Gewichte der Fahrzeuge und deren Ladung anordnen.
 Art. 40
 
@@ -1009,7 +1010,7 @@ Raupenfahrzeuge
 
 1 Raupenfahrzeuge benötigen kein Datenaufzeichnungsgerät und keinen Fahrt-
 
-schreiber.59
+schreiber.60
 2 Die periodische Prüfungspflicht der Raupenfahrzeuge entfällt; an ihre Stelle
 
 treten die regelmässigen technischen Kontrollen im Rahmen der Instandhaltung.
@@ -1026,21 +1027,21 @@ Typengenehmigung des Fahrzeuges gelten, finden auch auf später erstmals in
 Verkehr gesetzte Militärfahrzeuge desselben Typs Anwendung.
 
 1bis Bei schweren Motorwagen, insbesondere bei Lastwagen, können zusätzliche
-Sitzeinrichtungen im Laderaum bewilligt werden.60
-2 Die Vorschriften des ADR61 sowie der SDR62, die den Bau und die Ausrüstung
+Sitzeinrichtungen im Laderaum bewilligt werden.61
+2 Die Vorschriften des ADR62 sowie der SDR63, die den Bau und die Ausrüstung
 
 von Fahrzeugen betreffen, gelten nicht für Militärfahrzeuge für den Stückgutverkehr, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden und deren Verwendungszweck in den Geltungsbereich der Anhänge 1 und 2 dieser Verordnung fällt.
 Sie sind jedoch anwendbar für Fahrzeuge mit festverbundenen Tanks (Tankfahrzeuge), Aufsetztanks, Tankcontainern, Tankwechselaufbauten (Tankwechselbehältern) oder ortsbeweglichen Tanks sowie für Batterie-Fahrzeuge und Fahrzeuge
-mit Gascontainern mit mehreren Elementen (MEGC). Ausnahmen sind im Anhang 1 aufgeführt.63
+mit Gascontainern mit mehreren Elementen (MEGC). Ausnahmen sind im Anhang 1 aufgeführt.64
 3 Gepanzerte Rad- und Raupenfahrzeuge, die über eine Bordfeuerlöschanlage oder
 
 über einen Feuerlöscher von mindestens 2 Kilogramm verfügen, sind von der
-58
 59
 60
 61
 62
 63
+64
 
 14
 
@@ -1058,9 +1059,9 @@ Militärischer Strassenverkehr. V
 
 510.710
 
-Pflicht zur Ausrüstung mit Feuerlöscher nach Artikel 114 Absatz 2 VTS64 befreit.65
+Pflicht zur Ausrüstung mit Feuerlöscher nach Artikel 114 Absatz 2 VTS65 befreit.66
 3bis Gepanzerte Radfahrzeuge sind für die Rauch-, Abgas- und Verdampfungsmessung den Raupenfahrzeugen gleichgestellt. Andere Militärfahrzeuge müssen
-die Vorschriften über Rauch-, Abgas- und Verdampfungsmessung so weit erfüllen, als ihr Einsatz dies zulässt.66
+die Vorschriften über Rauch-, Abgas- und Verdampfungsmessung so weit erfüllen, als ihr Einsatz dies zulässt.67
 4 Die periodischen Prüfungsintervalle von Militärfahrzeugen werden durch das
 
 SVSAA festgelegt.
@@ -1082,7 +1083,7 @@ bei Benützung durch die Truppe mit den Kennzeichen des Verbandes zu beschriften
 2 Die
 
 Abgabe von Militärfahrzeugen an Dritte richtet sich nach Artikel 8
-VFBF67.68
+VFBF68.69
 Art. 44
 
 Requisitionsfahrzeuge
@@ -1098,11 +1099,11 @@ zur Militärkontrollschildnummer.
 
 Kennzeichen des Verbandes zu beschriften.
 
-64
 65
 66
 67
 68
+69
 
 SR 741.41
 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
@@ -1140,7 +1141,7 @@ Fahrzeugausweis eintragen.
 fest und dauernd am Militärfahrzeug angebracht sind.
 
 3. Abschnitt: Verwendung der Fahrzeuge
-Art. 46a69
+Art. 46a70
 
 Verwendung der Militärfahrzeuge
 
@@ -1164,39 +1165,35 @@ b.
 als Besucher oder Besucherin bei militärischen Übungen, Besuchstagen,
 Fahnen- oder Standartenübergaben, Beförderungsfeiern oder ausserdienstlichen militärischen Veranstaltungen transportiert werden müssen;
 
-c.70 an organisierten militärischen Führung teilnehmen oder im Rahmen von
+c.71 an organisierten militärischen Führung teilnehmen oder im Rahmen von
 bewilligten Truppeneinsätzen nach der Verordnung vom 21. August
-201371 über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten
+201372 über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten
 mit militärischen Mitteln transportiert werden müssen;
+d.
 
-69
 70
 71
 72
 
 16
 
-d.
-
 aus anderen dienstlichen oder militärischen Gründen mitfahren müssen;
-
-e.
-
-in Notfällen oder zur Hilfeleistung mitgeführt werden.72
 
 Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 Fassung gemäss Ziff. II der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016
 (AS 2016 393).
 SR 513.74
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1801).
 
 Militärischer Strassenverkehr. V
 
+e.
+
 510.710
 
-3 …73
+in Notfällen oder zur Hilfeleistung mitgeführt werden.73
+
+3 …74
 
 Art. 48
 
@@ -1211,7 +1208,7 @@ Dienstliche Verwendung ziviler Fahrzeuge
 1 In besonderen Fällen kann die vorübergehende dienstliche Verwendung ziviler
 
 Personenwagen bewilligt werden. Für diese gelten im Übrigen die Artikel 144 ff.
-VVA74.
+VVA75.
 2 Die Verwendungsbeschränkungen für zivile Arbeitsfahrzeuge und zivile land-
 
 wirtschaftliche Fahrzeuge gelten nicht, wenn die Fahrzeuge von der Truppe eingesetzt werden.
@@ -1228,28 +1225,27 @@ genügend Lüftung zu sorgen.
 
 2 Der Personentransport auf Ladebrücken von Militärfahrzeugen mit Hebebühnen
 
-oder Wechselabrollaufbauten ist verboten.75
+oder Wechselabrollaufbauten ist verboten.76
 3 Mitfahrende dürfen nicht durch mitgeführte Gegenstände oder Stoffe gefährdet
 
 werden.
-4 …76
+4 …77
 5 Das Mitführen von Personen auf dem Oberbau gepanzerter Rad- und Raupen-
 
 fahrzeuge ist verboten. Auf den übrigen Ausnahme- und Arbeitsfahrzeugen dürfen
 sich Mitfahrende nötigenfalls während der Fahrt ausserhalb der Führerkabine
 aufhalten. Sie müssen sich genügend festhalten können.
-6 …77
-7 Angehörige der Armee dürfen zum Abrollen und Einziehen von Feuerwehr-
-
-schläuchen auf dem Fahrzeug auch stehend mitfahren, sofern sie sich festhalten
-können und nicht schneller als 30 km/h gefahren wird.
+6 …78
 
 73
 74
 75
 76
 77
+78
 
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1801).
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
 SR 510.301
@@ -1266,12 +1262,16 @@ Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 
 Militärische Organisation und Verwaltung
 
+7 Angehörige der Armee dürfen zum Abrollen und Einziehen von Feuerwehr-
+
+schläuchen auf dem Fahrzeug auch stehend mitfahren, sofern sie sich festhalten
+können und nicht schneller als 30 km/h gefahren wird.
 8 Auf
 
 Fahrzeugen, die mit aufgesetzter Schutzmaske, geschlossenen Luken,
 Nachtsichtgeräten oder Restlichtverstärkern geführt werden, dürfen Angehörige
 der Armee nur mitfahren, wenn die Sicherheitsmassnahmen nach Artikel 69
-ergriffen worden sind.78
+ergriffen worden sind.79
 
 Art. 51
 
@@ -1323,10 +1323,9 @@ Auffahren verhindert.
 Langlaufspur mitziehen.
 3 Die Skifahrer oder Skifahrerinnen müssen sich am Zugseil so festhalten, dass sie
 
-sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.79
-
-78
+sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.80
 79
+80
 
 18
 
@@ -1348,7 +1347,7 @@ Bewilligungspflicht
 
 sowie Ausnahmetransporte ausserhalb von Kasernenarealen, Übungsplätzen und
 dergleichen sind ohne Bewilligung gestattet, wenn folgende Masse und Gewichte
-nicht überschritten werden:80
+nicht überschritten werden:81
 a.
 
 eine Länge von 30 m;
@@ -1370,11 +1369,11 @@ e.
 
 eine Höhe von 4 m;
 
-f.81
+f.82
 
 ein Betriebsgewicht von 44 t;
 
-g.82 eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen
+g.83 eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen
 und von 30 t bei Dreifachachsen.
 2 Werden die Masse und Gewichte nach Absatz 1 überschritten, ist eine Bewilli-
 
@@ -1411,9 +1410,9 @@ Fahrten mit Raupenfahrzeugen
 Fahrten mit Raupenfahrzeugen der Hauptkategorie 950 ausserhalb von
 Kasernenarealen, Arealen der Logistikbetriebe der Armee und Übungsplätzen ist
 
-80
 81
 82
+83
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1430,10 +1429,10 @@ Militärische Organisation und Verwaltung
 
 grundsätzlich eine Bewilligung der Militärpolizei erforderlich. Diese hört die
 zuständigen zivilen Behörden an und verfügt die notwendigen Auflagen und
-Sicherheitsmassnahmen.83
+Sicherheitsmassnahmen.84
 2 Ohne Bewilligung dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
-a.84 Bergepanzer zur Hilfeleistung;
+a.85 Bergepanzer zur Hilfeleistung;
 b.
 
 Schützenpanzer der Baureihe M 113;
@@ -1470,15 +1469,15 @@ Anhalten.
 5 Bei Fahrten auf öffentlichen Strassen ist an der Spitze der Kolonne oder des
 
 einzelnen Raupenfahrzeugs ein Begleitfahrzeug mit eingeschaltetem gelbem
-Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.85
+Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.86
 6 Ohne Begleitfahrzeuge dürfen ausser auf Autostrassen und Autobahnen verkeh-
 
 ren:
 
-83
 84
 85
 86
+87
 
 20
 
@@ -1488,7 +1487,7 @@ Schützenpanzer der Baureihe M 113;
 
 b.
 
-Raupentransportwagen M 548.86
+Raupentransportwagen M 548.87
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1514,17 +1513,17 @@ dieser Verordnung.
 2 Das VBS kann die Anhänge 1 und 2 dieser Verordnung mit Zustimmung des
 
 UVEK ändern.
-Art. 5987
+Art. 5988
 
-Ausbildung88
+Ausbildung89
 
 1 Wer Gefahrgut transportiert, muss eine entsprechende Ausbildung absolviert
 
 haben.
 2 Das SVSAA definiert die Ausbildungs- und Prüfungsvorgaben in Anlehnung an
 
-die Vorschriften des ADR89.
-3 …90
+die Vorschriften des ADR90.
+3 …91
 
 6. Kapitel: Regeln für den Fahrverkehr
 1. Abschnitt: Fahrfähigkeit
@@ -1538,21 +1537,21 @@ Tätigkeiten führt, ist dafür verantwortlich, dass er oder sie fahrfähig ist.
 sie muss der vorgesetzten Person die Umstände melden, die ihm oder ihr das
 Fahren erschweren oder verunmöglichen. Die Fahrunfähigkeit gilt in jedem Fall
 als erwiesen, wenn er oder sie gegen die Vorgaben in den Artikeln 60–63
-verstösst.91
+verstösst.92
 2 Grundsätzlich überwachen die Vorgesetzten die Fahrfähigkeit der Fahrzeugfüh-
 
 rer und Fahrzeugführerinnen.
 3 Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruf-
 
 lichen Tätigkeit Militärfahrzeuge führen, unterstehen bezüglich Fahrfähigkeit der
-zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.92
+zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.93
 
-87
 88
 89
 90
 91
 92
+93
 
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
@@ -1569,7 +1568,7 @@ Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 21
 
 510.710
-Art. 6193
+Art. 6194
 
 Militärische Organisation und Verwaltung
 
@@ -1578,14 +1577,14 @@ Ruhe- und Lenkzeit
 1 Wer ein Motorfahrzeug im Militärdienst führt, muss zu jedem Zeitpunkt dieser
 
 Tätigkeit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende
-Ruhezeit von sechs Stunden eingehalten haben.94
+Ruhezeit von sechs Stunden eingehalten haben.95
 2 Bei Übungen kann die Ruhezeit aufgeteilt werden. In diesem Fall muss sie
 
 mindestens 8 Stunden dauern. Möglich ist eine Aufteilung in Blöcke von einmal 4
 und zweimal 2 Stunden, einmal 5 und einmal 3 Stunden oder zweimal 4 Stunden.
 3 Als Ruhezeit gilt:
 
-a.95 die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen
+a.96 die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen
 Verrichtungen ist und Gelegenheit zum Schlafen hat;
 b.
 
@@ -1595,53 +1594,52 @@ der allgemeine Urlaub (ohne Hin- und Rückweg).
 5 Die reine Lenkzeit darf innerhalb von 24 Stunden 10 Stunden nicht überschrei-
 
 ten.
-Art. 6296
+Art. 6297
 
 Einsatzzeitkontrolle
 
 Wer ein Motorfahrzeug im Militärdienst führt, muss eine Einsatzzeitkontrolle
 über die der Fahrt vorangegangenen 24 Stunden führen und diese stets auf sich
 tragen.
-Art. 6397
+Art. 6398
 
 Alkohol- und Betäubungsmittelkonsum
 
 1 Wer weiss oder nach den Umständen wissen kann, dass er oder sie im Militär-
 
 dienst oder für die ausserdienstlichen militärischen Tätigkeiten ein Motorfahrzeug
-führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.98
+führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.99
 2 Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Atemalkohol-
 
 konzentration von 0,05 mg/l oder mehr oder eine Blutalkoholkonzentration von
 0,10 Promille oder mehr aufweist oder eine Alkoholmenge im Körper hat, die zu
-einer solchen Blutalkoholkonzentration führt.99
+einer solchen Blutalkoholkonzentration führt.100
 3 Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn Betäubungsmittel
 
 konsumiert wurden.
-93
 94
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5653).
 95
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4423).
 96
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1801).
 97
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4423).
 98
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5653).
 99
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1801).
+100 Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016
+(AS 2015 2585).
 
 22
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5653).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4423).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1801).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4423).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5653).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1801).
-Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016
-(AS 2015 2585).
 
 Militärischer Strassenverkehr. V
 
@@ -1651,7 +1649,7 @@ Militärischer Strassenverkehr. V
 
 beeinträchtigen können, muss der Fahrzeugführer oder die Fahrzeugführerin dies
 dem Truppenarzt oder der Truppenärztin unverzüglich melden und den Vorgesetzten oder die Vorgesetzte über eine Einschränkung der Fahrfähigkeit informieren. In diesem Fall darf er oder sie als Fahrer oder Fahrerin nicht eingesetzt werden.
-Art. 63a100
+Art. 63a101
 
 Verfahren
 
@@ -1660,10 +1658,10 @@ Verfahren
 digen militärischen Behörden die Vorgaben der zivilen Strassenverkehrsgesetzgebung.
 2 Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 11 der Strassen-
 
-verkehrskontrollverordnung vom 28. März 2007101 durchgeführt, gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden
+verkehrskontrollverordnung vom 28. März 2007102 durchgeführt, gilt die Missachtung des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden
 Atemalkoholmessungen einer Atemalkoholkonzentration von 0,05 oder mehr,
 aber weniger als 0,40 mg/l entspricht und der Fahrzeugführer oder die Fahrzeugführerin diesen Wert unterschriftlich anerkennt.
-Art. 63b und 63c102
+Art. 63b und 63c103
 
 2. Abschnitt: Verkehrsregeln
 Art. 64
@@ -1677,7 +1675,7 @@ diese Verordnung keine Ausnahmen oder Ergänzungen vorsieht.
 
 werden, wenn militärische Bedürfnisse es erfordern und die nötigen Sicherheitsmassnahmen sowie Vorkehrungen im Interesse des übrigen Verkehrs getroffen
 worden sind. Dies ist jedoch ausgeschlossen auf Autostrassen und Autobahnen.
-Art. 65103
+Art. 65104
 
 Höchstgeschwindigkeiten
 
@@ -1685,14 +1683,14 @@ Höchstgeschwindigkeiten
 
 und Fahrzeugkombinationen beschränken. Es trägt die Beschränkung im Fahrzeugausweis als Auflage ein.
 
-100
+101
 
 Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss
 Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-101 SR 741.013
-102 Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Aufgehoben durch
+102 SR 741.013
+103 Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Aufgehoben durch
 Ziff. II der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2016 (AS 2015 2585).
-103 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+104 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 23
@@ -1731,7 +1729,7 @@ sich innerhalb einer Stunde folgen und zusammen mehr als 30 Motorwagen umfassen;
 b.
 
 gepanzerte Radfahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte,
-welche die Masse und Gewichte nach Artikel 54 überschreiten.104
+welche die Masse und Gewichte nach Artikel 54 überschreiten.105
 
 2 Gefechtsübungen,
 
@@ -1757,13 +1755,13 @@ Art. 68
 
 Beleuchtung
 
-1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.105
+1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.106
 
-104
+105
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-105 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+106 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 24
@@ -1774,7 +1772,7 @@ Militärischer Strassenverkehr. V
 
 2 Militärfahrzeuge dürfen ohne Licht nur dort fahren, wo kein ziviler Verkehr
 
-zugelassen ist und die erforderlichen Sicherheitsvorkehrungen getroffen sind.106
+zugelassen ist und die erforderlichen Sicherheitsvorkehrungen getroffen sind.107
 Art. 69
 
 Fahren mit Schutzmaske, geschlossenen Luken,
@@ -1784,7 +1782,7 @@ Das Fahren mit aufgesetzter Schutzmaske, geschlossenen Luken, Fahrernachtsichtge
 Signalisation und Plantons sicherzustellen, dass keine zivilen Fahrzeuge oder
 Personen Zutritt haben. Für in die Übung einbezogene Truppen zu Fuss sind
 entsprechende Sperrzonen auszuscheiden, sofern sie selber über keine Restlichtverstärkbrillen verfügen.
-Art. 70107
+Art. 70108
 
 Sicherheitsgurten
 
@@ -1793,8 +1791,8 @@ Sicherheitsgurten
 tragen.
 2 Von dieser Pflicht ausgenommen sind der Kommandant und der Rückwärts-
 
-beobachter von Fahrzeugen der Fahrberechtigungskategorien 950 und 960.108
-Art. 70a109
+beobachter von Fahrzeugen der Fahrberechtigungskategorien 950 und 960.109
+Art. 70a110
 
 Helm und Schutzausrüstung
 
@@ -1822,15 +1820,15 @@ Kennzeichnung von Fussgängern
 zu Fuss auf öffentlichen Strassen bewegen, und wenn es die Sichtverhältnisse
 (namentlich bei Nebel) erfordern, die Leuchtgamasche zu tragen.
 
-106
+107
 
 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4423).
-107 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+108 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-108 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+109 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4423).
-109 Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+110 Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 25
@@ -1932,7 +1930,7 @@ Meldungen
 
 Die Polizeiorgane melden Widerhandlungen gegen Strassenverkehrsvorschriften
 von militärischen Strassenbenützern dem Kommandanten oder der Kommandantin der Fehlbaren.
-Art. 78110
+Art. 78111
 
 Feststellung der Fahrunfähigkeit; Blut-, Urinproben und
 andere Vortests
@@ -1950,7 +1948,7 @@ Vortests erfolgt ausschliesslich durch einen Truppen- oder Zivilarzt oder eine
 Truppen- oder Zivilärztin. Dieser oder diese sorgt dafür, dass die Probe einem
 vom ASTRA anerkannten Institut zur Analyse zugestellt wird.
 
-110
+111
 
 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4423).
@@ -1966,19 +1964,19 @@ Militärische Organisation und Verwaltung
 Sicherstellen von Beweismitteln; Beizug von Polizei und Militärjustiz
 Art. 79
 
-Datenaufzeichnungsgerät; Fahrtschreiber111
+Datenaufzeichnungsgerät; Fahrtschreiber112
 
 1 Bei
 
 jedem meldepflichtigen Verkehrsunfall muss, falls vorhanden, vor der
 Fahrzeugbergung oder -verschiebung der Datenträger oder das Einlageblatt des
-Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.112
+Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.113
 
-2 Für die Auswertung sind diese unverzüglich an die Militärpolizei zu senden.113
+2 Für die Auswertung sind diese unverzüglich an die Militärpolizei zu senden.114
 3 Die Truppe ist verantwortlich, dass vor der Weiterverwendung des Fahrzeuges,
 
 spätestens jedoch nach 48 Stunden, ein neuer Datenträger eingebaut wird.
-Art. 80114
+Art. 80115
 
 Beizug des militärischen Untersuchungsrichters
 oder der militärischen Untersuchungsrichterin und der Polizei
@@ -2008,17 +2006,17 @@ c.
 
 der Sachverhalt unklar oder bestritten ist.
 
-2. Abschnitt:115 Schadenregulierung
+2. Abschnitt:116 Schadenregulierung
 Art. 81
 1 Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewil-
 
 ligten dienstlichen Verwendung von Privatfahrzeugen erfolgt die Schadenregulierung vorgängig über die private Motorfahrzeugversicherung.
 
-111
 112
 113
 114
 115
+116
 
 28
 
@@ -2052,7 +2050,7 @@ Art. 82
 Aufgehoben
 
 3. Abschnitt: Meldewesen und Instandsetzung
-Art. 83116
+Art. 83117
 
 Unfall- und Schadenmeldungen
 
@@ -2105,7 +2103,7 @@ an die Militärversicherung, wenn Angehörige der Armee verletzt oder getötet w
 oder die Fahrzeugführerin zudem die eigene Motorfahrzeugversicherung zu
 informieren.
 
-116
+117
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -2116,7 +2114,7 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 
 Militärische Organisation und Verwaltung
 
-Art. 84117
+Art. 84118
 Art. 85
 
 Schwere Unfälle; Benachrichtigung der Angehörigen
@@ -2131,8 +2129,8 @@ Formular umgehend zu bestätigen.
 
 unverzügliche Benachrichtigung der Angehörigen von verletzten oder getöteten
 Militärpersonen verantwortlich.
-Art. 86118
-Art. 87119
+Art. 86119
+Art. 87120
 
 Instandsetzung
 
@@ -2141,7 +2139,7 @@ von 14 Tagen repariert werden. Vorbehalten bleiben anderslautende Weisungen
 der Untersuchungsorgane, des SVSAA oder des Schadenzentrums VBS.
 
 9. Kapitel: Schlussbestimmungen
-Art. 88120
+Art. 88121
 
 Vollzug, Durchführung dieser Verordnung
 
@@ -2156,18 +2154,14 @@ Art. 89
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 1994121 über den militärischen Strassenverkehr
+Die Verordnung vom 17. August 1994122 über den militärischen Strassenverkehr
 (VMSV) wird aufgehoben.
-Art. 90
 
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-117
 118
 119
 120
 121
+122
 
 30
 
@@ -2183,15 +2177,20 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 
 Militärischer Strassenverkehr. V
 
+Art. 90
+
 510.710
 
-…122
+Änderung bisherigen Rechts
+
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…123
 Art. 91
 
 Übergangsbestimmungen
 
 1 Der militärische eosinrote Führerausweis behält seine Gültigkeit.
-2–4 …123
+2–4 …124
 5 Vor dem 1. Januar 1995 im Verkehr gesetzte Militäranhänger werden nicht mit
 einem Unterlegkeil ausgerüstet.
 6 Militärfahrzeuge, die vor dem 1. Juli 1983 erstmals zum Verkehr zugelassen
@@ -2203,7 +2202,7 @@ Zulassungen behalten ihre Gültigkeit.
 nicht mitgeführt werden, sofern die zulässigen Zugfahrzeuge und die erlaubte
 Höchstgeschwindigkeit auf einer Tafel am Anhänger vermerkt sind. Der Ausweis
 wird bei der Abgabestelle des Anhängers hinterlegt.
-Art. 91a124
+Art. 91a125
 
 Übergangsbestimmungen zur Änderung vom 12. November 2008
 
@@ -2216,46 +2215,38 @@ Datenaufzeichnungsgerät oder Fahrtschreiber auszurüsten.
 2 Militärfahrzeuge, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden, benöti-
 
 gen für Gefahrguttransporte im Stückgutverkehr keine Zulassungsbescheinigung
-gemäss ADR125.
-3 …126
+gemäss ADR126.
+3 …127
 4 Personenwagen 8 Plätze PUCH/MBG sowie Militärfahrzeuge der Klasse N2, die
 
 vor dem 1. März 2006 in Verkehr gesetzt wurden und mit quer zur Fahrtrichtung
 angeordneten Sitzbänken ausgerüstet sind, müssen nicht mit Beckengurten nachgerüstet werden.
-Art. 91b127
 
-Übergangsbestimmung zur Änderung vom 27. Mai 2015
-
-Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit
-Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger
-9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportan-
-
-122
 123
 124
-125
-126
-127
 
 Die Änderungen können unter AS 2004 945 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5653).
-Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+125 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-SR 0.741.621
-Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
-(AS 2015 1695).
-Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
+126 SR 0.741.621
+127 Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
 (AS 2015 1695).
 
 31
 
 510.710
+Art. 91b128
 
 Militärische Organisation und Verwaltung
 
-hänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR128 verwendet werden.
-Art. 91c129
+Übergangsbestimmung zur Änderung vom 27. Mai 2015
+
+Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit
+Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger
+9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR129 verwendet werden.
+Art. 91c130
 
 Übergangsbestimmung zur Änderung vom 16. November 2016
 
@@ -2272,19 +2263,20 @@ Inkrafttreten
 Diese Verordnung tritt am 1. März 2004 in Kraft.
 
 128
-129
+
+Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1695).
+129 SR 0.741.621
+130 Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4423).
 
 32
-
-SR 0.741.621
-Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4423).
 
 510.710
 
 Militärischer Strassenverkehr. V
 
-Anhang 1130
+Anhang 1131
 (Art. 41 Abs. 2 und 58)
 
 Vorschriften für die Beförderung gefährlicher Güter
@@ -2292,13 +2284,13 @@ Teil 1 Allgemeine Vorschriften
 1100 Geltungsbereich und Anwendbarkeit
 1101
 
-Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November 2002131
+Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November 2002132
 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
 
 1102
 
 Die Anhänge 1 und 2 der vorliegenden Verordnung gelten für:
-a. die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR132 als Absenderin, Beförderin, Empfängerin, Verladerin,
+a. die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR133 als Absenderin, Beförderin, Empfängerin, Verladerin,
 Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
 b. militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruflichen Tätigkeit gefährliche Güter mit Militärfahrzeugen befördern;
 c. ziviles Personal der Gruppe Verteidigung, das in Erfüllung seiner Aufgaben gefährliche Güter mit Bundesfahrzeugen befördert.
@@ -2311,12 +2303,12 @@ b. für Beförderungen durch zivile Leistungserbringer;
 c. im Rahmen ausserdienstlicher Tätigkeiten;
 d. wenn gefährliche Güter befördert werden, die in Anhang 2 nicht aufgeführt sind;
 
-130
+131
 
 Fassung gemäss Ziff. II der V vom 14. Juni 2013 (AS 2013 1801). Bereinigt gemäss Ziff. II Abs. 1 der V vom 27. Mai 2015 (AS 2015 1695), vom
 16. Nov. 2016 (AS 2016 4423) und Anhang 11 Ziff. 2 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-131 SR 741.621
-132 SR 0.741.621
+132 SR 741.621
+133 SR 0.741.621
 
 33
 
@@ -2327,7 +2319,7 @@ e.
 510.710
 
 für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im
-Sinne der Verordnung vom 22. Juni 2005133 über den Verkehr mit Abfällen.
+Sinne der Verordnung vom 22. Juni 2005134 über den Verkehr mit Abfällen.
 
 1104
 
@@ -2357,7 +2349,7 @@ d. Beförderungen von gefährlichen Gütern, mit denen die Fahrzeugbesatzung und
 
 1300 Freistellungen in Zusammenhang mit der Beförderung von Gasen
 1301
-133
+134
 
 34
 
@@ -2437,7 +2429,7 @@ d. Teil 10, Tabelle 10B.
 1701
 
 Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2
-Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979134; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen verkehren.
+Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979135; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen verkehren.
 
 1702
 
@@ -2453,7 +2445,7 @@ kann das SVSAA in besonderen Härtefällen und im Einvernehmen mit den zuständi
 Beförderung gefährlicher Güter erteilen. Dabei können besondere betriebliche Massnahmen angeordnet werden (u.a. Durchfahrt während
 bestimmten Uhrzeiten, Durchfahrt in Konvois mit Begleitfahrzeugen oder Verwendung besonderer Warnvorrichtungen).
 
-134
+135
 
 36
 
@@ -2467,7 +2459,7 @@ Militärischer Strassenverkehr. V
 1801
 
 Armeematerial mit radioaktiven Stoffen, das gemäss SDR/ADR als freigestelltes Versandstück befördert werden kann, und Gegenstände,
-die nach Artikel 15 der Strahlenschutzverordnung vom 26. April 2017135 vom Bundesamt für Gesundheit (BAG) zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
+die nach Artikel 15 der Strahlenschutzverordnung vom 26. April 2017136 vom Bundesamt für Gesundheit (BAG) zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
 
 1802
 
@@ -2503,7 +2495,7 @@ oder Mobile
 Teil 2 Klassifizierung
 2100
 
-135
+136
 
 37
 
@@ -2632,7 +2624,7 @@ sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann m
 
 Militärischer Strassenverkehr. V
 
-schliessungsverordnung vom 31. Oktober 2012136 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der SDR und vom ADR
+schliessungsverordnung vom 31. Oktober 2012137 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der SDR und vom ADR
 bewilligen.
 
 Teil 7 Vorschriften für die Beförderung, die Be- und Entladung und die Handhabung
@@ -2739,7 +2731,7 @@ B
 
 S
 
-136
+137
 
 Material
 
@@ -3301,7 +3293,7 @@ E
 
 Militärische Organisation und Verwaltung
 
-Anhang 2137
+Anhang 2138
 (Art. 58)
 
 Liste der zugelassenen Güter und Mengen
@@ -3311,11 +3303,6 @@ Zeichenerklärung:
  Bahntransport verboten
 Gefahrgutdaten
 ALN
-
-UN-Nr. Name und Beschreibung
-
-Klasse Klassifi- Gefahrzierungs- zettel
-code
 
 Freigrenzenberechnung
 
@@ -3335,11 +3322,35 @@ Fahrverbot
 beschränkungs- bei geschützcode
 ten Gewässern
 
+(6)
+
+(7)
+
 (8)
 
 (9)
 
 (10)
+
+1.4
+1.4
+1.4
+1.4
+1.4
+1
+1
+1
+1
+
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+unbegrenzt
+20
+20
+20
+20
 
 50
 50
@@ -3366,6 +3377,11 @@ B1000C
 B1000C
 B1000C
 
+UN-Nr. Name und Beschreibung
+
+Klasse Klassifi- Gefahrzierungs- zettel
+code
+
 (1)
 
 (2)
@@ -3375,10 +3391,6 @@ B1000C
 (4)
 
 (5)
-
-(6)
-
-(7)
 
 590-0440
 590-0501
@@ -3430,27 +3442,7 @@ SORT ZIV SPRST
 1.2C
 1.1C
 
-1.4
-1.4
-1.4
-1.4
-1.4
-1
-1
-1
-1
-
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-unbegrenzt
-20
-20
-20
-20
-
-137
+138
 
 52
 
@@ -9807,6 +9799,13 @@ ten Gewässern
 
 2.2
 
+1009
+1011
+1013
+1030
+1044
+1046
+
 2
 2
 2
@@ -9869,8 +9868,8 @@ ten Gewässern
 1000
 1
 Liter
-1000
 1
+1000
 Liter
 1000 kg 1
 333 kg 3
@@ -9880,22 +9879,15 @@ Liter
 1
 1000
 Liter
-333 Liter3
+333 Liter 3
 1
 1000
 Liter
 1000 kg 1
-
-(2)
-
-1009
-1011
-1013
-1030
-1044
-1046
 
 77
+
+(2)
 
 (3)
 
@@ -10009,6 +10001,15 @@ F1
 3
 3
 
+1000 kg 1
+333 Liter 3
+20 Liter 50
+333 Liter 3
+1000
+1
+Liter
+333 Liter 3
+
 3
 
 F1
@@ -10109,18 +10110,29 @@ KEROSIN
 
 (8)
 
+1
+1000
+Liter
+333 Liter 3
+1
+1000
+Liter
+333 Liter 3
+333 Liter 3
+333 Liter 3
+333 Liter 3
+1
+1000
+Liter
+333 Liter 3
+333 Liter 3
+333 Liter 3
+
+(9)
+
 (10)
 
 (11)
-
-1000 kg 1
-333 Liter3
-20 Liter 50
-333 Liter3
-1000
-1
-Liter
-333 Liter3
 
 C/E
 D/E
@@ -10136,22 +10148,6 @@ D/E
 D/E
 
 0 Liter
-
-1000
-1
-Liter
-333 Liter3
-1000
-1
-Liter
-333 Liter3
-333 Liter3
-333 Liter3
-333 Liter3
-1000
-1
-Liter
-333 Liter3
 
 D/E
 
@@ -10184,11 +10180,6 @@ E
 
 0 Liter
 0 Liter
-
-333 Liter3
-333 Liter3
-
-(9)
 
 510.710
 
@@ -10339,27 +10330,27 @@ F1
 4.1
 
 20 Liter 50
-333 Liter3
-1000
+333 Liter 3
 1
-Liter
 1000
-1
-Liter
-333 Liter3
-1000
-1
-Liter
-333 Liter3
-1000
-1
-Liter
-333 Liter3
-1000
-1
 Liter
 1
 1000
+Liter
+333 Liter 3
+1
+1000
+Liter
+333 Liter 3
+1
+1000
+Liter
+333 Liter 3
+1
+1000
+Liter
+1000
+1
 Liter
 1
 1000
@@ -10583,19 +10574,19 @@ C5
 
 Nicht
 anwendbar
-333 Liter3
-1000
+333 Liter 3
 1
+1000
 Liter
-333 Liter3
+333 Liter 3
 
 B/E
 
-1
 1000
+1
 Liter
-333 Liter3
-333 Liter3
+333 Liter 3
+333 Liter 3
 1000
 1
 Liter
@@ -10603,12 +10594,12 @@ Liter
 1000
 Liter
 333 kg 3
-333 Liter3
+333 Liter 3
 1000
 1
 Liter
 333 kg 3
-333 Liter3
+333 Liter 3
 
 E
 
@@ -10781,13 +10772,13 @@ F1
 2.2
 + 6.1
 
-333 Liter3
-1000
+333 Liter 3
 1
+1000
 Liter
-333 Liter3
+333 Liter 3
 20 Liter 50
-333 Liter3
+333 Liter 3
 1000
 1
 Liter
@@ -10995,7 +10986,7 @@ R 12B1)
 
 2.1
 
-333 Liter3
+333 Liter 3
 1000
 1
 Liter
@@ -11007,7 +10998,7 @@ B/D
 
 2.1
 
-333 Liter3
+333 Liter 3
 
 B/D
 
@@ -11188,13 +11179,13 @@ getränkt
 (11)
 
 333 kg 3
-1000
-1
-Liter
 1
 1000
 Liter
-333 Liter3
+1000
+1
+Liter
+333 Liter 3
 
 B/D
 D/E
@@ -11209,16 +11200,16 @@ E
 
 0 Liter
 
-333 Liter3
+333 Liter 3
 
 D
 
 20 Liter 50
-333 Liter3
+333 Liter 3
 1000 kg 1
 1000 kg 1
-1000
 1
+1000
 Liter
 333 kg 3
 
@@ -11226,11 +11217,6 @@ B
 E
 C/E
 E
-E
-E
-
-1
-
 E
 
 1000
@@ -11241,12 +11227,17 @@ Liter
 
 (8)
 
+1
+
 (9)
 
 0 Liter
 0 Liter
 
 0 Liter
+
+E
+E
 
 0 Liter
 
@@ -11346,7 +11337,7 @@ II
 
 (11)
 
-333 Liter3
+333 Liter 3
 
 D/E
 
@@ -11358,7 +11349,7 @@ E
 
 8
 
-333 Liter3
+333 Liter 3
 
 E
 
@@ -11374,10 +11365,10 @@ C1
 
 8
 
-333 Liter3
+333 Liter 3
 unbegrenzt
 unbegrenzt
-333 Liter3
+333 Liter 3
 
 E
 E
@@ -11516,8 +11507,8 @@ II
 3090 LITHIUM-METALL-BATTERIEN (einschliesslich Batterien aus
 9
 Lithiumlegierungen)
-3091 LITHIUM-METALL-BATTERIEN IN AUSRÜSTUNGEN oder
 9
+3091 LITHIUM-METALL-BATTERIEN IN AUSRÜSTUNGEN oder
 LITHIUM-METALL-BATTERIEN, MIT AUSRÜSTUNGEN
 VERPACKT (einschliesslich Batterien aus Lithiumlegierungen)
 3109 ORGANISCHES PEROXID TYP F, FLÜSSIG
@@ -11566,10 +11557,10 @@ P1
 2A
 M11
 
+5.2
+333 Liter 3
 D
 0 Liter
-5.2
-333 Liter3
 2.2
 1000 kg 1
 C/E
