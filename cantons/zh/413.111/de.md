@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/130296/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/130298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 1
 
@@ -128,7 +128,7 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 3
 
@@ -204,7 +204,7 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 5
 
@@ -246,10 +246,10 @@ In Kraft seit 1. März 2011.
 Kraft seit 1. Januar 2012.
 17 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
-18 Fassung gemäss RRB vom 1. November 2017 (OS 73, 24; ABl 2017-11-10). In
-Kraft seit 1. Januar 2018.
-19 Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In
+18 Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In
 Kraft seit 1. August 2018.
+19 Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 10; ABl 2018-10-26). In
+Kraft seit 1. Januar 2019.
 2
 
 6
@@ -280,12 +280,12 @@ der Berufsschulen
 3. Fachlehrerdiplom der Universität Zürich
 Klasse 20 a. an Mittelschulen
 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
-2.19 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
+2.18 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
 Fach oder mit Fachhochschulabschluss für die
 Oberstufe oder mit gleichwertiger Ausbildung im
 zu unterrichtenden Fach
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 7
 
@@ -360,7 +360,7 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 9
 
@@ -368,7 +368,7 @@ III.11
 
 Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
-B. Lohnskala (§ 6)18
+B. Lohnskala (§ 6)19
 Lohnstufen
 
 Klasse
@@ -391,388 +391,388 @@ Klasse
 
 27
 
-128 495
+129 780
 
-137 086
+138 457
 
-146 464
+147 929
 
-156 660
+158 227
 
-167 726
+169 403
 
-179 695
+181 492
 
 26
 
-127 227
+128 499
 
-135 733
+137 090
 
-145 017
+146 467
 
-155 115
+156 666
 
-166 070
+167 731
 
-177 923
+179 702
 
 25
 
-125 958
+127 218
 
-134 380
+135 724
 
-143 572
+145 008
 
-153 570
+155 106
 
-164 414
+166 058
 
-176 151
+177 913
 
 24
 
-124 690
+125 937
 
-133 029
+134 359
 
-142 127
+143 548
 
-152 024
+153 544
 
-162 759
+164 387
 
-174 377
+176 121
+
+23
+
+124 657
+
+132 994
+
+142 087
+
+151 984
+
+162 715
+
+174 328
+
+22
+
+123 378
+
+131 627
+
+140 628
+
+150 421
+
+161 043
+
+172 538
+
+21
+
+122 095
+
+130 261
+
+139 170
+
+148 859
+
+159 373
+
+170 747
+
+20
+
+120 815
+
+128 894
+
+137 709
+
+147 297
+
+157 700
+
+168 954
+
+19
+
+119 536
+
+127 526
+
+136 248
+
+145 734
+
+156 028
+
+167 162
+
+18
+
+118 256
+
+126 160
+
+134 789
+
+144 174
+
+154 357
+
+165 374
+
+17
+
+116 973
+
+124 797
+
+133 328
+
+142 612
+
+152 685
+
+163 584
+
+16
+
+115 692
+
+123 429
+
+131 869
+
+141 052
+
+151 013
+
+161 792
+
+15
+
+114 412
+
+122 062
+
+130 407
+
+139 490
+
+149 342
+
+160 000
+
+14
+
+113 533
+
+120 696
+
+128 949
+
+137 929
+
+147 670
+
+158 209
+
+13
+
+112 654
+
+119 328
+
+127 490
+
+136 368
+
+145 999
+
+156 421
+
+12
+
+111 377
+
+117 963
+
+126 031
+
+134 807
+
+144 326
+
+154 628
+
+11
+
+110 096
+
+116 596
+
+124 570
+
+133 245
+
+142 653
+
+152 836
+
+10
+
+107 107
+
+114 216
+
+121 163
+
+129 601
+
+138 754
+
+148 657
+
+09
+
+104 118
+
+111 026
+
+117 756
+
+125 956
+
+134 851
+
+144 476
+
+08
+
+101 128
+
+107 839
+
+114 350
+
+122 313
+
+130 953
+
+140 298
+
+07
+
+98 142
+
+104 648
+
+111 751
+
+118 671
+
+127 053
+
+136 122
+
+06
+
+95 959
+
+101 461
+
+108 346
+
+115 028
+
+123 151
+
+131 942
+
+05
+
+92 974
+
+98 275
+
+104 938
+
+112 191
+
+119 250
+
+127 760
+
+04
+
+89 982
+
+95 890
+
+101 533
+
+108 546
+
+115 351
+
+123 582
+
+Minimum
+
+03
+
+86 995
+
+92 702
+
+98 127
+
+104 906
+
+112 254
+
+119 403
+
+Anlaufstufen
+
+02
+
+84 006
+
+89 512
+
+95 526
+
+101 260
+
+108 356
+
+115 226
+
+01
+
+81 016
+
+86 327
+
+92 120
+
+97 615
+
+104 454
+
+111 851
 
 2. Maximum
 
 1. Maximum
-
-23
-
-123 423
-
-131 677
-
-140 680
-
-150 479
-
-161 104
-
-172 602
-
-22
-
-122 156
-
-130 324
-
-139 236
-
-148 932
-
-159 449
-
-170 830
-
-21
-
-120 886
-
-128 971
-
-137 792
-
-147 385
-
-157 795
-
-169 056
-
-20
-
-119 619
-
-127 618
-
-136 346
-
-145 839
-
-156 139
-
-167 281
-
-19
-
-118 352
-
-126 263
-
-134 899
-
-144 291
-
-154 483
-
-165 507
-
-18
-
-117 085
-
-124 911
-
-133 454
-
-142 747
-
-152 829
-
-163 737
-
-17
-
-115 815
-
-123 561
-
-132 008
-
-141 200
-
-151 173
-
-161 964
-
-16
-
-114 547
-
-122 207
-
-130 563
-
-139 655
-
-149 518
-
-160 190
-
-15
-
-113 279
-
-120 853
-
-129 116
-
-138 109
-
-147 863
-
-158 416
-
-14
-
-112 409
-
-119 501
-
-127 672
-
-136 563
-
-146 208
-
-156 643
-
-13
-
-111 539
-
-118 147
-
-126 228
-
-135 018
-
-144 553
-
-154 872
-
-12
-
-110 274
-
-116 795
-
-124 783
-
-133 472
-
-142 897
-
-153 097
-
-11
-
-109 006
-
-115 442
-
-123 337
-
-131 926
-
-141 241
-
-151 323
-
-10
-
-106 047
-
-113 085
-
-119 963
-
-128 318
-
-137 380
-
-147 185
-
-9
-
-103 087
-
-109 927
-
-116 590
-
-124 709
-
-133 516
-
-143 046
-
-8
-
-100 127
-
-106 771
-
-113 218
-
-121 102
-
-129 656
-
-138 909
-
-7
-
-97 170
-
-103 612
-
-110 645
-
-117 496
-
-125 795
-
-134 774
-
-6
-
-95 009
-
-100 456
-
-107 273
-
-113 889
-
-121 932
-
-130 636
-
-5
-
-92 053
-
-97 302
-
-103 899
-
-111 080
-
-118 069
-
-126 495
-
-4
-
-89 091
-
-94 941
-
-100 528
-
-107 471
-
-114 209
-
-122 358
-
-Minimum
-
-3
-
-86 134
-
-91 784
-
-97 155
-
-103 867
-
-111 143
-
-118 221
-
-Anlaufstufen
-
-2
-
-83 174
-
-88 626
-
-94 580
-
-100 257
-
-107 283
-
-114 085
-
-1
-
-80 214
-
-85 472
-
-91 208
-
-96 649
-
-103 420
-
-110 744
 
 10
