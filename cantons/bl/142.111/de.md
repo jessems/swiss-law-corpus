@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2018-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.111/versions/2298/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.111/versions/3371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4184"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion
 
-Vom 01.02.2018 (Stand 01.10.2018)
+Vom 01.02.2018 (Stand 01.01.2019)
 
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
 
-gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November 2017[^1] (Vo FHG),
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November 2017[^1] (Vo FHG),
 
 beschliesst:
 
@@ -25,13 +25,13 @@ beschliesst:
 
 <sup>1</sup> Der Vorsteher oder die Vorsteherin der Finanz- und Kirchendirektion ist zuständig für die Bewilligung:
 
-- a. von einmaligen Ausgaben von mehr als CHF 100‘000 bis CHF 300‘000,
-- b. von wiederkehrenden Ausgaben von mehr als CHF 50‘000 bis CHF 100‘000 pro Jahr.
+- a. von einmaligen Ausgaben von mehr als CHF 100‘000.– bis CHF 300‘000.–;
+- b. von wiederkehrenden Ausgaben von mehr als CHF 50‘000.– bis CHF 100‘000.– pro Jahr.
 
 <sup>2</sup> Der Generalsekretär oder die Generalsekretärin, die Dienststellenleitenden sowie die Leitung der Fachstelle für Gleichstellung von Frau und Mann sind zuständig für die Bewilligung: \*
 
-- a. von einmaligen Ausgaben bis CHF 100'000,
-- b. von wiederkehrenden Ausgaben bis CHF 50'000 pro Jahr.
+- a. von einmaligen Ausgaben bis CHF 100'000.–;
+- b. von wiederkehrenden Ausgaben bis CHF 50'000.– pro Jahr.
 
 ###### § 2 Besondere Zuständigkeiten (§§ 39 Abs. 1 und 41 Abs. 1 Bst. a Vo FHG)
 
@@ -47,19 +47,15 @@ beschliesst:
 
 ###### § 3 Zuständigkeit innerhalb der Steuerverwaltung
 
-<sup>1</sup> Der Leiter oder die Leiterin des Bereichs Logistik und Projekte der Steuerverwaltung ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 50‘000 für die Beschaffung von Steuerformularen und der damit zusammenhängenden graphischen Dienstleistungen.
+<sup>1</sup> Der Leiter oder die Leiterin des Bereichs Logistik und Projekte der Steuerverwaltung ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 50‘000.– für die Beschaffung von Steuerformularen und der damit zusammenhängenden graphischen Dienstleistungen.
 
-###### § 4 Zuständigkeit innerhalb der Zentralen Informatik
+###### § 4 \* …
 
-<sup>1</sup> Die Geschäftsleitungsmitglieder sowie die Abteilungsleiter oder Abteilungsleiterinnen der Zentralen Informatik sind zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 20‘000 für die Beschaffung von Informatikmitteln.
-
-###### § 5 Zuständigkeit innerhalb des Personalamts
-
-<sup>1</sup> Die Fachbereichsleitungsmitglieder, die Teamleitungen sowie die Leitung Seminarmanagement des Personalamtes sind in ihrem Verantwortungsbereich zuständig für die Bewilligung von einmaligen sowie wiederkehrenden Ausgaben bis CHF 20‘000.
+###### § 5 \* …
 
 ###### § 6 Unzulässige Weiterdelegation
 
-<sup>1</sup> Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1-5 ist unzulässig.
+<sup>1</sup> Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1–3 ist unzulässig. \*
 
 ###### § 7 Aufbewahrung und Nachweisbarkeit
 
@@ -82,6 +78,9 @@ GS 2018.014
 | 01.02.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.014 |
 | 06.09.2018 | 01.10.2018 | § 1 Abs. 2 | geändert | GS 2018.071 |
 | 06.09.2018 | 01.10.2018 | § 7 Abs. 1 | geändert | GS 2018.071 |
+| 21.12.2018 | 01.01.2019 | § 4 | aufgehoben | GS 2019.010 |
+| 21.12.2018 | 01.01.2019 | § 5 | aufgehoben | GS 2019.010 |
+| 21.12.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | GS 2019.010 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -89,7 +88,10 @@ GS 2018.014
 |---|---|---|---|---|
 | Erlass | 01.02.2018 | 01.01.2018 | Erstfassung | GS 2018.014 |
 | § 1 Abs. 2 | 06.09.2018 | 01.10.2018 | geändert | GS 2018.071 |
+| § 4 | 21.12.2018 | 01.01.2019 | aufgehoben | GS 2019.010 |
+| § 5 | 21.12.2018 | 01.01.2019 | aufgehoben | GS 2019.010 |
+| § 6 Abs. 1 | 21.12.2018 | 01.01.2019 | geändert | GS 2019.010 |
 | § 7 Abs. 1 | 06.09.2018 | 01.10.2018 | geändert | GS 2018.071 |
 
-[^1]: GS 2017.064, SGS 310.11
-[^2]: GS 20.131, SGS 191
+[^1]: SGS 310.11
+[^2]: SGS 191
