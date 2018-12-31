@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/84865/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ a) Schadenersatz
 
 Das Gemeinwesen haftet für den Schaden, den ein Funktionär in Ausübung
 hoheitlicher Verrichtungen einem Dritten widerrechtlich zufügt.
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
@@ -73,12 +73,12 @@ Voraussetzungen der Art. 47 und 49 OR gegeben sind.
 
 c) Beschränkung der Haftung
 
-1
 Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren abgeändert,
 so haftet das Gemeinwesen nur, wenn ein Funktionär der Vorinstanz vorsätzlich
 oder grobfahrlässig gehandelt hat.
 2
 Für Schaden aus unrichtiger Auskunft eines Funktionärs haftet das Gemeinwesen nur bei Vorsatz oder grober Fahrlässigkeit des Funktionärs.
+1
 
 §6
 
@@ -91,6 +91,12 @@ Haftung des Gemeinwesens für rechtmässige Schädigungen
 
 Fügt ein Funktionär durch rechtmässiges Verhalten einem Dritten Schaden zu,
 so haftet das Gemeinwesen nur, wenn das Gesetz dies vorsieht.
+§ 7a 4
+
+Haftung des Gemeinwesens bei gemeinsamer Aufgabenerfüllung
+
+Erfüllen mehrere Gemeinwesen eine Aufgabe gemeinsam, haften diese dem
+Geschädigten solidarisch.
 §8
 
 Haftung des Funktionärs
@@ -105,15 +111,15 @@ b) Rückgriff
 Hat das Gemeinwesen dem Dritten den Schaden ersetzt oder ihm Genugtuung
 geleistet, so kann es auf den Funktionär Rückgriff nehmen, wenn dieser den
 Schaden vorsätzlich oder grobfahrlässig in Verletzung seiner Dienst- oder Amtspflicht verursacht hat.
-§ 10
+§ 10 5
 
-Haftung Mehrerer
+c) Haftung Mehrerer
 
-1
 Haben mehrere Funktionäre den Schaden verursacht, so haften sie gegenüber
 dem Gemeinwesen (§§ 8 und 9) anteilsmässig nach der Grösse ihres Verschuldens.
 2
 Haben mehrere Funktionäre den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch.
+1
 
 2
 
@@ -143,7 +149,7 @@ Für die Haftung des Gemeinwesens sind die Vorschriften der Art. 42, 44 Abs. 1,
 45, 46, 52 Abs. 1 und 2 und 53 OR, für die Haftung des Funktionärs gegenüber
 dem Gemeinwesen zudem auch die Bestimmungen der Art. 43, 44 Abs. 2 und
 54 Abs. 2 OR subsidiär als öffentliches Recht anwendbar.
-§ 13 4
+§ 13 6
 
 Verfahren
 a) Geltendmachung
@@ -156,7 +162,7 @@ Personen des kantonalen öffentlichen Rechts durch den Regierungsrat;
 c) gegen andere Funktionäre des Bezirks durch den Bezirksrat, der Gemeinde
 durch den Gemeinderat, der übrigen juristischen Personen des kantonalen
 öffentlichen Rechts durch das Verwaltungsorgan der Körperschaft oder Anstalt.
-§ 14 5
+§ 14 7
 
 b) Sachliche Zuständigkeit
 
@@ -166,20 +172,21 @@ Verwaltungsgericht.
 Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
 1
 
-§ 15 6
-§ 16 7
+§ 15 8
+§ 16 9
+
+SRSZ 1.2.2019
 
 c) Prüfungsbefugnis
-
-Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf in
-einem Verantwortlichkeitsverfahren nicht überprüft werden.
-SRSZ 1.2.2018
 
 3
 
 140.100
+Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf in
+einem Verantwortlichkeitsverfahren nicht überprüft werden.
+
 III. Strafrechtliche Verantwortlichkeit
-§ 17 8
+§ 17 10
 
 Verweis auf andere Erlasse
 
@@ -190,7 +197,7 @@ Vorbehalten bleibt § 104 des Justizgesetzes.
 1
 
 IV. Disziplinarische Verantwortlichkeit
-§ 18 9
+§ 18 11
 
 Grundsatz
 
@@ -229,33 +236,32 @@ a) Verweis;
 b) Busse bis Fr. 200.--;
 c) Versetzung in eine andere Gehaltsklasse oder Zuweisung einer andern Tätigkeit;
 d) Einstellung oder Kürzung der Besoldungserhöhung;
-e) vorübergehende Einstellung im Amt mit Entzug der Besoldung.
-2
-Hat sich der Funktionär schwerwiegender oder wiederholter Amts- oder Dienstpflichtverletzungen schuldig gemacht, so kann er fristlos entlassen werden.
-1
 
-§ 21
 1
 
 4
 
+140.100
+e) vorübergehende Einstellung im Amt mit Entzug der Besoldung.
+2
+Hat sich der Funktionär schwerwiegender oder wiederholter Amts- oder Dienstpflichtverletzungen schuldig gemacht, so kann er fristlos entlassen werden.
+§ 21
+
 Verfahren
 
 Vor der Anordnung einer Disziplinarmassnahme ist der Beschuldigte anzuhören.
-
-140.100
 Die Disziplinarverfügung ist dem Fehlbaren schriftlich zu eröffnen. Er kann
 dagegen Beschwerde nach Massgabe des Verwaltungsrechtspflegegesetzes führen.
+1
 2
 
 V. Schlussbestimmungen
-
 § 22
 
 Abänderungen des früheren Rechts
 
 Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
-1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch: 10
+1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch: 12
 
 § 37 Abs. 2
 Für Schaden, der durch den Zivilstandsbeamten rechtswidrig verursacht wird,
@@ -270,19 +276,19 @@ Gemeinde und erst nach dieser der Kanton.
 Für Schaden, der von Mitgliedern des Regierungsrates rechtswidrig verursacht
 wird, haftet der Kanton.
 Die §§ 234-239 werden aufgehoben.
-2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz: 11
+2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz: 13
 
 Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 1
 Die zuständige Behörde kann Parteien und ihren Vertretern einen Verweis erteilen oder ihnen gegenüber eine Ordnungsbusse von Fr. 20.- bis Fr. 200.- ausfällen, wenn sie sich im Verfahren unanständig benehmen oder mutwillig das Verfahren einleiten.
 2
 Ordnungsstrafen können durch Beschwerde angefochten werden.
-3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch: 12
+3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch: 14
 
 § 49
 Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB
 vorliegt, mit Haft oder Busse bestraft.
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 5
 
@@ -292,29 +298,30 @@ SRSZ 1.2.2018
 Aufhebung früheren Rechts
 
 Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung
-der Behörden und das Dienstverhältnis des Staatspersonals 13 werden aufgehoben.
+der Behörden und das Dienstverhältnis des Staatspersonals15 werden aufgehoben.
 § 24
 
 Genehmigung
 
-§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung. 14
-§ 25 15
+§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.16
+§ 25 17
 
 Referendum, Publikation, Inkrafttreten
 
+1
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 16
-1
-
+des Inkrafttretens. 18
 1
 
 GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a), vom
 18. November 2009 (Justizverordnung, GS 22-82l), vom 17. Dezember 2013 (RRB Anpassung an
-neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9d).
+neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9d) und vom 14.
+März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS
+25-25b).
 2
 Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI
 1970 486).
@@ -322,35 +329,63 @@ Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (
 Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 22. März
 2000.
 4
-Buchstabe a in der Fassung vom 6. Juni 1974.
+Neu eingefügt am 14. März 2018.
 5
 
-Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
-Aufgehoben am 25. Oktober 2017.
+Überschrift in der Fassung vom 14. März 2018.
+
+6
+
+Buchstabe a in der Fassung vom 6. Juni 1974.
+
 7
-Überschrift in der Fassung vom 25. Oktober 2017.
+
+Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
+
 8
-Abs. 1 und 2 in der Fassung vom 18. November 2009.
+
+Aufgehoben am 25. Oktober 2017.
+
 9
-Abs. 1 in der Fassung vom 22. März 2000.
+
+Überschrift in der Fassung vom 25. Oktober 2017.
+
 10
-GS 7-16.
 11
-GS 13-422.
+
+Abs. 1 und 2 in der Fassung vom 18. November 2009.
+Abs. 1 in der Fassung vom 22. März 2000.
+
 12
-GS 12-204.
+
+GS 7-16.
+
 13
-GS 15-737.
+
+GS 13-422.
+
 14
-Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+
+GS 12-204.
+
 15
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 17. Dezember 2013.
+
+GS 15-737.
+
 16
+
+Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+
+17
+
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 17. Dezember 2013.
+
+18
+
 Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am
 am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24.
 Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011
-(Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25.
-Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
-6
-
+(Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25.
+Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2019
+(Abl 2018 2836) in Kraft getreten.
 6
