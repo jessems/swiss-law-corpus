@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.713"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Grundbuch und Geoinformation"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/119402/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/119404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21642"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Kanton Zug
 
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
-Grundbuch­ und Vermessungsamt
-Vom 21. Dezember 2017 (Stand 1. Januar 2018)
+Amt für Grundbuch und Geoinformation *
+Vom 21. Dezember 2017 (Stand 1. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -28,9 +28,11 @@ vom 3. Oktober 19953),
 verfügt:
 Ziff. 1
 1
-Folgende der Direktion des Innern zustehende Befugnis wird an das
-Grundbuch­ und Vermessungsamt (§ 2 Abs. 1 der Verordnung über die Äm­
-terzuteilung vom 9. Dezember 1998)4)delegiert:
+Folgende der Direktion des Innern zustehende Befugnis wird an das Amt
+für Grundbuch und Geoinformation (AGG) (§ 3 Abs. 1 Ziff. 2 der Verord­
+nung betreffend die Organisation und die Zuständigkeiten der Staatsverwal­
+tung des Kantons Zug (Organisationsverordnung, OV) vom 2. Oktober
+2018)4)delegiert: *
 a) die Zuständigkeit als verantwortliche Stelle für den Kataster im Sinne
 von § 17 Abs. 2 der Verordnung über den Kataster der öffentlich­
 rechtlichen Eigentumsbeschränkungen (ÖREBKV) vom 2. September
@@ -60,9 +62,9 @@ GS 2018/001
 2
 
 Folgende der Direktion des Innern zustehende Befugnis wird an die
-Grundbuchverwalterin bzw. den Grundbuchverwalter, Grundbuch­ und Ver­
-messungsamt (§ 6 Abs. 2 des Gesetzes über die Organisation der Staatsver­
-waltung vom 29 Oktober 1998)1) delegiert:
+Grundbuchverwalterin bzw. den Grundbuchverwalter, Amt für Grundbuch
+und Geoinformation (AGG) (§ 6 Abs. 2 des Gesetzes über die Organisation
+der Staatsverwaltung vom 29 Oktober 1998)1) delegiert: *
 a) die Gewährung des erweiterten Zugangs zu den Daten des Haupt­
 buchs, des Tagebuchs und der Hilfsregister gemäss Art. 28 Abs. 1
 lit. a. der Grundbuchverordnung vom 23. September 20112) i.V.m.
@@ -84,18 +86,39 @@ BGS 215.313
 Änderungstabelle ­ Nach Beschluss
 Beschluss
 21.12.2017
+02.10.2018
+02.10.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
+
+02.10.2018
+
+01.01.2019
 
 Element
 Erlass
+Erlasstitel
+Ziff. 1 Abs.
+1
+Ziff. 1 Abs.
+2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/001
+GS 2018/060
+GS 2018/060
+
+geändert
+
+GS 2018/060
 
 3
 
@@ -104,17 +127,32 @@ GS 2018/001
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ziff. 1 Abs. 1
+Ziff. 1 Abs. 2
 
 4
 
 Beschluss
 21.12.2017
+02.10.2018
+02.10.2018
+02.10.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/001
+GS 2018/060
+GS 2018/060
+GS 2018/060
