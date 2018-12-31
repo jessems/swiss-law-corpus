@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2018-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2648/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.11.2018)
+Vom 10.04.2013 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -31,6 +31,7 @@ beschliesst:
 
 - a) die Genehmigung der Gemeindeordnungen,
 - b) die Genehmigung der Satzungen und der Auflösung von Gemeindeverbänden mit Zustimmung des Fachdepartements sowie die Kenntnisnahme des nachträglichen oder teilweisen Beitritts einer Gemeinde zu einem Gemeindeverband,
+- b<sup>bis</sup>) \* die Genehmigung des Erlasses beziehungsweise der Änderung der Anstaltsordnungen von selbstständigen öffentlich-rechtlichen Gemeindeanstalten,
 - c) die Genehmigung und die Inkraftsetzung der Grundbücher,
 - d) die Herabsetzung und den Erlass von Grundbuchabgaben,
 - e) \* …
@@ -53,6 +54,7 @@ beschliesst:
 - b) die Vertretung des Kantons in der Gesellschafterversammlung des Zentrums für Demokratie Aarau (ZDA), bezüglich der Abnahme der Jahresrechnung des ZDA im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 - c) die Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 - d) die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
+- d<sup>bis</sup>) \* die Vertretung des Kantons an der Genossenschafter-Versammlung der Swisslos Interkantonale Landeslotterie Genossenschaft
 - e) den Entscheid über die Ausleihe des Silberschatzes aus dem Römermuseum an Dritte unter Vorbehalt von § 33 Abs. 1 der Verordnung zum Kulturgesetz (VKG) vom 4. November 2009[^3] sowie den Entscheid über die Anfertigung von Repliken einzelner Teile des Silberschatzes zu Verkaufszwecken,
 - f) die Erteilung von Ausnahmebewilligungen gemäss § 22 Abs. 2 des Schulgesetzes vom 17. März 1981[^4],
 - g) \* …
@@ -241,14 +243,18 @@ Grünenfelder
 | 17.01.2018 | 01.03.2018 | § 12 Abs. 1, lit. g) | geändert | 2018/1-11 |
 | 17.01.2018 | 01.03.2018 | § 12 Abs. 1, lit. h) | eingefügt | 2018/1-11 |
 | 29.08.2018 | 01.11.2018 | § 5 Abs. 1, lit. h) | geändert | 2018/6-06 |
+| 05.09.2018 | 01.01.2019 | § 1 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2018/6-08 |
+| 11.11.2020 | 01.01.2019 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2020/15-24 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.04.2013 | 01.08.2013 | Erstfassung | 2013/3-19 |
+| § 1 Abs. 1, lit. b<sup>bis</sup>) | 05.09.2018 | 01.01.2019 | eingefügt | 2018/6-08 |
 | § 1 Abs. 1, lit. e) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
+| § 2 Abs. 1, lit. d<sup>bis</sup>) | 11.11.2020 | 01.01.2019 | eingefügt | 2020/15-24 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 2 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 5 Abs. 1, lit. h) | 29.08.2018 | 01.11.2018 | geändert | 2018/6-06 |
