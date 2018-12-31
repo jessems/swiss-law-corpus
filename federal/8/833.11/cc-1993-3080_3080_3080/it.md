@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2018)
+del 10 novembre 1993 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -260,9 +260,6 @@ b.
 
 corsi, esercizi, esami e gare nazionali, regionali, cantonali e locali delle associazioni, delle società e delle organizzazioni militari;
 
-c.
-
-gare militari internazionali o sportive militari in Svizzera o all’estero;
 Introdotta dal n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3861).
 Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro, in vigore dal 1° gen. 2004
 (RU 2003 5119).
@@ -273,9 +270,14 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 3
 
 833.11
-d.
 
 Assicurazione militare
+
+c.
+
+gare militari internazionali o sportive militari in Svizzera o all’estero;
+
+d.
 
 interventi di società militari nel servizio in caso di catastrofi.
 
@@ -640,7 +642,7 @@ giornaliera e in caso di rendita di invalidità
 1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
 verso 4 della legge necessario per determinare l’indennità giornaliera e, secondo
-l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 152 276 franchi.54
+l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 154 256 franchi.54
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -676,8 +678,8 @@ Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicuraz
 in vigore dal 1° gen. 1996 (RU 1995 3867).
 Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
-Nuovo testo giusta l’art. 5 dell’O AM del 9 nov. 2016 concernente l’adeguamento, in
-vigore dal 1° gen. 2017 (RU 2016 4417).
+Nuovo testo giusta l’art. 5 dell’O AM del 31 ott. 2018 concernente l’adeguamento, in
+vigore dal 1° gen. 2019 (RU 2018 4147).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
@@ -966,7 +968,7 @@ Art. 28a
 
 Premio per prestazioni in caso di malattia
 
-1 Il premio mensile per le prestazioni in caso di malattia ammonta a 340 franchi.
+1 Il premio mensile per le prestazioni in caso di malattia ammonta a 346 franchi.74
 2 Per gli assicurati a titolo professionale, il cui stipendio rientra in una delle seguenti
 
 fasce, il premio è ridotto come segue:
@@ -988,7 +990,7 @@ o inferiore all’importo massimo previsto nella classe di stipendio 16: del
 
 3 Determinante per la riduzione è lo stipendio di cui all’articolo 36 dell’ordinanza
 
-del 3 luglio 200174 sul personale federale (OPers) comprese le indennità di funzione,
+del 3 luglio 200175 sul personale federale (OPers) comprese le indennità di funzione,
 le indennità speciali e le indennità in funzione del mercato del lavoro di cui agli
 articoli 46, 48 e 50 OPers.
 4 La parte dei premi relativa al rischio di malattia degli assicurati a titolo professio-
@@ -1001,6 +1003,7 @@ pieno.
 72
 73
 74
+75
 
 14
 
@@ -1011,11 +1014,13 @@ Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6345).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4145).
 RS 172.220.111.3
 
 Assicurazione militare. O
 
-Art. 28b
+Art. 28b76
 
 833.11
 
@@ -1023,7 +1028,7 @@ Premio per prestazioni in caso di infortunio per gli assicurati
 dell’assicurazione di base facoltativa
 
 Per gli assicurati dell’assicurazione di base facoltativa (assicurati a titolo facoltativo), il supplemento al premio per le prestazioni in caso di malattia previsto per le
-prestazioni in caso di infortunio ammonta a 24 franchi al mese.
+prestazioni in caso di infortunio ammonta a 30 franchi al mese.
 Art. 28c
 
 Riscossione dei premi per gli assicurati a titolo professionale
@@ -1049,6 +1054,9 @@ contro gli infortuni (INSAI) sottoporre annualmente all’Ufficio federale della
 pubblica (UFSP) entro la fine di luglio una proposta per gli adeguamenti dei premi
 per l’anno seguente. La base della proposta è costituita da un riepilogo commentato
 concernente:
+
+76
+
 a.
 
 i costi determinanti di cui all’articolo 66b capoverso 1 della legge per le malattie degli assicurati a titolo professionale e degli assicurati a titolo facoltativo;
@@ -1079,17 +1087,18 @@ f.
 
 il numero di assicurati che ottiene una riduzione dei premi nonché la somma
 delle riduzioni dei premi accordate;
-
-g.
-
-il numero di assicurati a titolo professionale e il numero di assicurati a titolo
-facoltativo.
+Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4145).
 
 15
 
 833.11
+g.
 
 Assicurazione militare
+
+il numero di assicurati a titolo professionale e il numero di assicurati a titolo
+facoltativo.
 
 2 I dati di cui al capoverso 1 sono forniti separatamente in base alla situazione effet-
 
@@ -1112,7 +1121,7 @@ l’adeguamento del supplemento di cui all’articolo 28b, per adempiere le pres
 di cui all’articolo 28a e del supplemento di cui all’articolo 28b per l’anno successivo.
 
 Sezione 3: Rapporti con terzi
-Art. 2975
+Art. 2977
 
 Coordinamento in generale
 
@@ -1131,28 +1140,25 @@ In caso di modificazione della composizione del concorso delle prestazioni in se
 soppressione di rendite suppletive, oppure in caso di modificazione degli elementi
 materiali della decisione di sovraindennizzo, il calcolo delle riduzioni che serve da
 base per la concessione di indennità giornaliere o di una rendita deve essere adeguato.
-Art. 31
 
-Coordinamento con l’assicurazione contro gli infortuni
-
-1 È tenuto direttamente alle prestazioni, secondo l’articolo 76 della legge, l’assicu-
-
-ratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.76
-
-75
-76
+77
 
 16
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4393).
 
 Assicurazione militare. O
 
+Art. 31
+
 833.11
 
+Coordinamento con l’assicurazione contro gli infortuni
+
+1 È tenuto direttamente alle prestazioni, secondo l’articolo 76 della legge, l’assicu-
+
+ratore che deve accordare prestazioni a causa dell’effettivo aggravamento dell’affezione.78
 2 Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione,
 
 l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
@@ -1174,9 +1180,9 @@ al momento del nuovo infortunio è tenuto a versare prestazioni solo per le cons
 tuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica
 all’assicurazione militare l’ammontare della propria rendita o della rendita suppletiva. Ambedue gli assicuratori determinano la loro rendita secondo le rispettive
 disposizioni legali in vigore.
-6 …77
+6 …79
 
-Art. 3278
+Art. 3280
 
 Computo di prestazioni dell’AVS, dell’AI e dell’assicurazione
 contro gli infortuni
@@ -1186,28 +1192,18 @@ contro gli infortuni
 caso di concorso di prestazioni dell’assicurazione militare con quelle
 dell’assicurazione per la vecchiaia e i superstiti, dell’assicurazione per l’invalidità e
 dell’assicurazione contro gli infortuni, fatti salvi i capoversi 2 e 3 sono computate
-integralmente:79
-a.80 le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che
-concorrono con le rendite dell’assicurazione militare; le rendite vedovili e
-per orfani sono cumulate;
+integralmente:81
 
-77
 78
 79
 80
+81
 
-b.
-
-le indennità di rincaro;
-
-c.
-
-i redditi di un’attività lucrativa che il beneficiario di una rendita dell’assicurazione militare e dell’assicurazione per l’invalidità o dell’assicurazione
+Nuovo testo giusta il n. 3 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4393).
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3883).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3883).
 
@@ -1217,8 +1213,19 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 
 Assicurazione militare
 
+a.82 le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che
+concorrono con le rendite dell’assicurazione militare; le rendite vedovili e
+per orfani sono cumulate;
+b.
+
+le indennità di rincaro;
+
+c.
+
+i redditi di un’attività lucrativa che il beneficiario di una rendita dell’assicurazione militare e dell’assicurazione per l’invalidità o dell’assicurazione
 contro gli infortuni riscuote o potrebbe ancora riscuotere in virtù della sua
 capacità parziale di guadagno.
+
 2 È determinante, per il calcolo della riduzione della rendita, il guadagno annuo su
 
 cui si fonda la rendita dell’assicurazione militare o su cui si fonderebbe ove non
@@ -1228,8 +1235,8 @@ legge. Questo limite di riduzione sottostà agli adeguamenti giusta l’articolo
 
 all’indennità giornaliera.
 
-Sezione 4: Procedura amministrativa e contenzioso81
-Art. 32a82
+Sezione 4: Procedura amministrativa e contenzioso83
+Art. 32a84
 
 Preavviso
 
@@ -1240,7 +1247,7 @@ Art. 33
 
 Patrocinio gratuito nella procedura amministrativa
 
-1 Il diritto al patrocinio gratuito sussiste se sono adempiute le seguenti condizioni:83
+1 Il diritto al patrocinio gratuito sussiste se sono adempiute le seguenti condizioni:85
 
 a.
 
@@ -1258,7 +1265,28 @@ concernere questioni di diritto o di fatto difficili.
 1bis Se
 
 l’assicurazione militare emana un preavviso ai sensi dell’articolo 32a, il
-diritto al patrocinio gratuito sussiste a partire dalla notificazione del preavviso.84
+diritto al patrocinio gratuito sussiste a partire dalla notificazione del preavviso.86
+
+82
+83
+84
+85
+86
+
+18
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3883).
+Originario avanti art. 33. Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal
+1° lug. 2005 (RU 2005 2885).
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3937).
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+
+Assicurazione militare. O
+
+833.11
 
 2 L’assicurazione
 
@@ -1269,40 +1297,19 @@ mediante decisione incidentale.
 
 non ne fa uso, l’assicurazione militare attribuisce il mandato a un avvocato di sua
 scelta.
-4 ...85
+4 ...87
 
-81
-82
-83
-84
-85
-
-18
-
-Originario avanti art. 33. Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal
-1° lug. 2005 (RU 2005 2885).
-Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3937).
-Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-Abrogato dal n. 3 dell’all. all’O del 9 nov. 2016, con effetto dal 1° gen. 2017
-(RU 2016 4393).
-
-Assicurazione militare. O
-
-Art. 3486
-
-833.11
+Art. 3488
 
 Ricorso interposto dall’UFSP
 
 1 I tribunali arbitrali cantonali di cui all’articolo 27 della legge e i tribunali canto-
 
 nali delle assicurazioni di cui all’articolo 57 LPGA comunicano le loro decisioni
-all’UFSP.87
+all’UFSP.89
 2 L’UFSP è legittimato a impugnare tali decisioni davanti al Tribunale federale.
 
-Sezione 4a:88 Comunicazione di dati
+Sezione 4a:90 Comunicazione di dati
 Art. 34a
 
 Spese di comunicazione e di pubblicazione dei dati
@@ -1311,33 +1318,27 @@ Spese di comunicazione e di pubblicazione dei dati
 
 se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
 particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 196989 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 196991 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 95a capoverso 4 della legge è riscosso un
 emolumento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato se l’assoggettato è indigente o per
 
 altri motivi giustificati.
-Art. 34b90
-Art. 3591
-
-Sezione 5:92 Gestione dell’assicurazione militare93
-Art. 35a94
-1 L’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) gestisce
-
-l’assicurazione militare come assicurazione sociale specifica conformemente
-all’accordo concluso tra l’INSAI e la Confederazione.
-86
+Art. 34b92
+Art. 3593
 
 87
 88
+
 89
 90
 91
 92
 93
-94
 
+Abrogato dal n. 3 dell’all. all’O del 9 nov. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4393).
 Originario art. 35. Nuovo testo giusta il n. II 99 dell’O dell’8 nov. 2006 concernente
 l’adeguamento di ordinanze del Consiglio federale alla revisione totale
 dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
@@ -1347,52 +1348,65 @@ Introdotta dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2
 RS 172.041.0
 Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
 Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
-Introdotto dal n. I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
-Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2885).
-Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
-(RU 2005 2885).
 
 19
 
 833.11
-2 Nell’ambito
 
 Assicurazione militare
+
+Sezione 5:94 Gestione dell’assicurazione militare95
+Art. 35a96
+1 L’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) gestisce
+
+l’assicurazione militare come assicurazione sociale specifica conformemente
+all’accordo concluso tra l’INSAI e la Confederazione.
+2 Nell’ambito
 
 dell’accordo l’INSAI stabilisce l’organizzazione e lo statuto del
 
 personale.
 3 In caso di richieste di risarcimento per affezioni di civili che, secondo la legge
 
-militare del 3 febbraio 199595, sono a carico della Confederazione, l’assicurazione
+militare del 3 febbraio 199597, sono a carico della Confederazione, l’assicurazione
 militare chiarisce i fatti per il Centro danni del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport e, eventualmente, effettua una valutazione medica.
-Art. 35b96
+Art. 35b98
 
-Sezione 6:97 Disposizioni finali
+Sezione 6:99 Disposizioni finali
 Art. 36
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 20 marzo 196498 sull’assicurazione militare e il decreto federale
-dell’8 maggio 196899 che mette i civili al beneficio dell’assicurazione militare sono
+L’ordinanza del 20 marzo 1964100 sull’assicurazione militare e il decreto federale
+dell’8 maggio 1968101 che mette i civili al beneficio dell’assicurazione militare sono
 abrogati.
-Art. 37100
-Art. 38101
+Art. 37102
+Art. 38103
 Art. 39
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
+94
 95
 96
 97
 98
 99
 100
+101
+102
+103
 
+20
+
+Introdotto dal n. I dell’O del 6 giu. 1994, in vigore dal 1° lug. 1994 (RU 1994 1400).
+Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
+Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
+(RU 2005 2885).
 RS 510.10
 Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
 Originaria Sez. 5.
@@ -1400,6 +1414,4 @@ Originaria Sez. 5.
 [RU 1968 622, 1979 14]
 Abrogato dal n. IV 54 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-101 Abrogato dal n. I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
-
-20
+Abrogato dal n. I dell’O del 19 nov. 1997, con effetto dal 1° gen. 1998 (RU 1997 2751).
