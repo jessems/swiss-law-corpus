@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.111"
 title: "Gebührenordnung für die Schifffahrt"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/81600/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16553"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Gebührenordnung für die Schifffahrt
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 2 Abs. 2 Bst. f des Einführungsgesetzes zum Bundesgesetz über
-die Binnenschifffahrt vom 25. Oktober 1979, 2
+die Binnenschifffahrt vom 25. Oktober 1979,2
 
 beschliesst:
 §13
@@ -29,18 +29,18 @@ Für die Tätigkeiten des Verkehrsamts werden folgende Gebühren erhoben:
 a) Gebühren für die Schiffsprüfung
 Fr.
 Schiffe ohne Maschinenantrieb (Ruderboote und dergleichen)
-40.Segelschiffe bis
+40.-Segelschiffe bis
 6 m Länge
-40.bis
+40.-bis
 7 m Länge
-65.bis
+65.-bis
 8 m Länge
-80.bis
+80.-bis
 9 m Länge
-110.bis
+110.-bis
 10 m Länge
-130.über 10 m Länge
-140.Zuschlag
+130.-über 10 m Länge
+140.-Zuschlag
 
 für Segelschiffe mit Aussenbordmotor
 für Segelschiffe mit Innenbordmotor
@@ -61,7 +61,7 @@ bis
 
 Aussenbord
 Fr.
-50.65.95.130.140.-
+50.-65.-95.-130.-140.--
 
 Güterschiffe ohne Maschinenantrieb
 Güterschiffe mit Maschinenantrieb
@@ -70,25 +70,31 @@ bis
 bis
 500 Tonnen
 über 500 Tonnen
+
+15.30.Innenbord
+Fr.
+80.-95.-130.-150.-180.-80.-170.-220.-260.--
+
 Schiffe zum Schleppdienst für Spezialzwecke
 schwimmende Geräte
 Nachkontrolle beanstandeter Schiffe
 Abnahme zusätzlicher Motoren
 Zuschlag für die erstmalige Zulassung nicht typengeprüfter
 Schiffe ohne oder mit Maschinenantrieb
-SRSZ 1.2.2016
 
-15.30.Innenbord
-Fr.
-80.95.130.150.180.80.-
+120.-80.-60.-20.--
 
-170.220.260.120.80.60.20.50.1
-
-784.111
 Zuschlag für die Durchführung einer Geräuschmessung
 
-100.-
+100.--
 
+SRSZ 1.2.2019
+
+50.--
+
+1
+
+784.111
 b)
 
 Gebühren für Schiffsführerprüfungen
@@ -96,43 +102,40 @@ Theorieprüfung
 praktische Prüfung Kategorie A, D
 Kategorie B, C, E
 
-Fr.
-40.120.360.-
-
 c)
 
 Ausstellgebühren
+Fr.
 Ausfertigung von Ausweisen
-Ausstellung von Ausweisen infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von
+50.-Ausstellung von Ausweisen infolge Verlust, Namensände30.-rung, Versicherungswechsel, Eintrag oder Aufhebung von
 Auflagen oder technischen Daten, Ablauf der Gültigkeitsdauer
 Erteilung von Wasserungsbewilligungen
-Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton
-Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber
-Verfügungen (Fahrzeugausweis- und/oder Schilderentzug)
-Erteilung Einzugsauftrag von Ausweis und/oder Schildern
+40.-Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton
+30.-Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber
+30.-Verfügungen (Schiffsausweis- und/oder Schilderentzug)
+120.-Erteilung Einzugsauftrag von Ausweis und/oder Schildern
 an die Polizei
-Administrativmassnahmen (Entzüge, Verweigerungen,
+120.-Administrativmassnahmen (Entzüge, Verweigerungen,
 Aberkennungen, Fahrverbote, Verwarnungen, Aufhebungen
 usw.)
-besondere Bewilligungen
-
-Fr.
-50.30.-
+50.-- bis 750.-besondere Bewilligungen
+15.-- bis 300.--
 
 §24
 
-50.30.30.80.120.50.- bis 750.15.- bis 300.-
+Fr.
+40.-120.-360.--
 
 Besondere Untersuchungen
 
 Für Begutachtungen, Teilprüfungen und spezielle Prüfungen, die in § 1 nicht
-erfasst sind, wird eine Gebühr von Fr. 60.- je angebrochene halbe Stunde Arbeits-, Reise- und Wartezeit, zuzüglich Reisespesen, erhoben.
+erfasst sind, wird eine Gebühr von Fr. 60.-- je angebrochene halbe Stunde Arbeits-, Reise- und Wartezeit, zuzüglich Reisespesen, erhoben.
 §35
 
 Gebühren für weitere Verrichtungen
 
-Für weitere Verrichtungen des Verkehrsamts gemäss § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt 6 können Gebühren bis zu Fr.
-2 000.- erhoben werden.
+Für weitere Verrichtungen des Verkehrsamts gemäss § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt6 können Gebühren bis zu Fr.
+2 000.-- erhoben werden.
 §4
 
 Ermässigung
@@ -144,11 +147,12 @@ Schiffe vor, so wird die Gebühr vom zweiten Schiff an um einen Viertel ermässi
 Verspätung oder Nichterscheinen zur Prüfung
 
 Schiffshalter und Prüfungskandidaten haben die volle Prüfungsgebühr zu entrichten, wenn sie:
+
 2
 
 784.111
-a) sich nicht spätestens drei Wochen vor dem angesetzten Prüfungstermin beim
-Schiffsinspektorat abmelden bzw. diesen Termin verschieben;
+a) sich nicht spätestens drei Wochen vor dem angesetzten Prüfungstermin bei
+der Schiffskontrolle abmelden bzw. diesen Termin verschieben;
 b) unentschuldigt fernbleiben.
 §68
 
@@ -167,8 +171,8 @@ Für die zweite Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
 
 Inkrafttreten
 
-Diese Verordnung tritt mit der Veröffentlichung in Kraft. 9 Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom
-28. April 1980. 10
+Diese Verordnung tritt mit der Veröffentlichung in Kraft.9 Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom
+28. April 1980.10
 2
 Die Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
@@ -177,32 +181,39 @@ aufgenommen.
 1
 
 GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110), vom 17.
-Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 23. Juni 2015
-(GS 24-37).
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015
+(GS 24-37) und vom 4. Dezember 2018 (GS 25-39).
 2
 SRSZ 784.210.
 3
-Bst. a und b in der Fassung vom 17. Dezember 2013; Bst. c in der Fassung vom 23. Juni 2015.
-4
 
+Bst. a und b in der Fassung vom 17. Dezember 2013; Bst. c in der Fassung vom 23. Juni 2015,
+Bst. c Al. 3 und 6 in der Fassung vom 4. Dezember 2018.
+4
 Fassung vom 19. Dezember 2006.
+5
+
 Fassung vom 17. Dezember 2013.
+
 6
+
 SRSZ 784.210.
+
 7
-Fassung vom 23. Juni 2015.
+
+Einleitungssatz, Bst. b in der Fassung vom 23. Juni 2015, Bst. a in der Fassung vom 4. Dezember 2018.
 8
 Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 in der Fassung vom 23. Juni 2015.
 9
 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 am 1. Januar 1995 (Abl
 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember
 2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301), vom
-17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 23. Juni 2015 am 1. Juli
-2015 (Abl 2015 1433) in Kraft getreten.
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015
+(Abl 2015 1433) und vom 4. Dezember 2018 am 1. Januar 2019 (Abl 2018 2772) in Kraft
+getreten.
 10
 GS 17-219.
-5
 
-SRSZ 1.2.2016
+SRSZ 1.2.2019
 
 3
