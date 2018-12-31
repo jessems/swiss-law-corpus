@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/413.1/versions/26/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/413.1/versions/2453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15162"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zur Bundesgesetzgebung über den Zivilschutz
 
-vom 20.06.1996 (Stand 29.06.2004)
+vom 20.06.1996 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -31,20 +31,45 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Zivilschutz obliegt der politischen Gemeinde, soweit keine abweichenden Vorschriften bestehen.
 
-###### Art. 1<sup>bis</sup>\* Zusammenarbeit a) gemeinsame Organisation
+###### Art. 1<sup>bis</sup>\* Zusammenarbeit in regionalen Zivilschutzorganisationen\*
 
-<sup>1</sup> Die politischen Gemeinden errichten im Interesse einer wirksamen Aufgabenerfüllung und eines wirtschaftlichen Mitteleinsatzes gemeinsame Zivilschutzorganisationen.
+<sup>1</sup> Die politischen Gemeinden erfüllen ihre Aufgaben gemeinsam in höchstens acht regionalen Zivilschutzorganisationen.\*
 
-<sup>2</sup> Sie berücksichtigen dabei:
+<sup>2</sup> Die Regierung legt das Gebiet der regionalen Zivilschutzorganisationen und deren Bestände unter Berücksichtigung der wahrscheinlichsten Gefährdungen in Absprache mit den politischen Gemeinden fest.\*
 
-- a) die hauptsächlichen Gefahren und Risiken in der Region;
-- b) den Bestand an Schutzdienstpflichtigen.
+- a)\* …
+- b)\* …
 
-<sup>3</sup> Sie legen durch Vereinbarung Organisation, Aufgaben und Finanzierung der gemeinsamen Zivilschutzorganisation fest.
+<sup>3</sup> Die politischen Gemeinden legen durch Vereinbarung Organisation, Aufgaben und Finanzierung der jeweiligen regionalen Zivilschutzorganisation fest.\*
+
+###### Art. 1<sup>ter</sup>\* Kanton
+
+<sup>1</sup> Der Kanton unterhält eine Kantonale Formation für Spezialaufgaben. Dazu gehören insbesondere:
+
+- a) Tierseuchenbekämpfung;
+- b) Führungsunterstützung des Kantonalen Führungsstabs;
+- c) Kulturgüterschutz;
+- d) periodische Schutzraumkontrolle.
+
+<sup>2</sup> Der Kanton definiert den Grundauftrag der regionalen Zivilschutzorganisationen. Darin legt er insbesondere fest:
+
+- a) Leistungsspektrum und Kernaufgaben;
+- b) Nothilfe;
+- c) Marschbereitschaftszeit;
+- d) Geräte und Fahrzeuge;
+- e) Alarmierung.
+
+<sup>3</sup> Der Kanton überprüft die Erfüllung des Grundauftrags durch die einzelnen regionalen Zivilschutzorganisationen.
+
+###### Art. 1<sup>quater</sup>\* Kantonaler Steuerungsausschuss
+
+<sup>1</sup> Das zuständige Departement bestellt einen Kantonalen Steuerungsausschuss. Die politischen Gemeinden sind mit einem politischen Vertreter je Zivilschutzregion vertreten. Der Leiter des Amtes für Militär und Zivilschutz steht dem Kantonalen Steuerungsausschuss vor.
+
+<sup>2</sup> Der Kantonale Steuerungsausschuss wirkt insbesondere an der Erarbeitung der Strategie des Zivilschutzes sowie an der Weiterentwicklung und Umsetzung mit.
 
 ###### Art. 2\* Ausbildung a) Durchführung
 
-<sup>1</sup> Die politische Gemeinde führt Wiederholungskurse durch.
+<sup>1</sup> Die regionale Zivilschutzorganisation führt Wiederholungskurse durch.\*
 
 <sup>2</sup> Der Kanton führt die Grund- und Zusatzausbildung sowie die Kaderausbildung und die Weiterbildungskurse durch.[^4]
 
@@ -79,9 +104,9 @@ als Gesetz:[^3]
 
 ###### Art. 6<sup>bis</sup>\* Aufgebot a) politische Gemeinde
 
-<sup>1</sup> Die politische Gemeinde erlässt Aufgebote zur Katastrophen- und Nothilfe, für Instandstellungsarbeiten sowie Einsätze zugunsten der Gemeinschaft auf dem Gemeindegebiet sowie in Nachbargemeinden der Zivilschutzorganisation.
+<sup>1</sup> Die politischen Gemeinden regeln die Zuständigkeit für Aufgebote zur Katastrophenhilfe, für Instandstellungsarbeiten sowie Einsätze zugunsten der Gemeinschaft auf dem Gebiet der regionalen Zivilschutzorganisation in der Vereinbarung nach Art. 1bis Abs. 3 dieses Erlasses.\*
 
-<sup>2</sup> Sie kann Schutzdienstpflichtige und Laien für die Unterstützung des Pflege- und Betreuungspersonals in Heimen einsetzen.
+<sup>2</sup> Wer für die Aufgebote nach Abs. 1 dieser Bestimmung zuständig ist, kann Schutzdienstpflichtige und Dritte für Pflege- und Betreuungsaufgaben einsetzen.\*
 
 ###### Art. 7\* b) Kanton
 
@@ -95,9 +120,9 @@ als Gesetz:[^3]
 
 ###### Art. 7<sup>bis</sup>\* Nothilfeeinsatz
 
-<sup>1</sup> Das zuständige Departement kann mit der politischen Gemeinde Leistungsvereinbarungen über den Nothilfeeinsatz ausserhalb des Gebietes ihrer Zivilschutzorganisation und deren Nachbargemeinden abschliessen.
+<sup>1</sup> Jede regionale Zivilschutzorganisation ist verpflichtet, ausserhalb ihres Gebietes Nothilfe zu leisten.\*
 
-<sup>2</sup> Der Kanton trägt die Kosten des Einsatzes.
+<sup>2</sup> …\*
 
 ###### Art. 8\* Informationspflicht
 
@@ -114,19 +139,22 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die politische Gemeinde trägt die Kosten, soweit keine abweichenden Vorschriften bestehen.
 
-###### Art. 9\* Kanton a) Ausbildung und Einsatz
+###### Art. 9\* Kanton a) Grundsatz\*
 
 <sup>1</sup> Der Kanton trägt die Kosten:
 
 - a) der von ihm oder in seinem Auftrag durchgeführten Ausbildung;
 - b) der aufgrund eines von ihm erlassenen Aufgebotes geleisteten Katastrophen- und Nothilfe;
-- c) des Einsatzes von Schutzdienstpflichtigen in der kantonalen Zivilschutzverwaltung.[^6]
+- c)\* des Einsatzes von Schutzdienstpflichtigen in der kantonalen Zivilschutzverwaltung;[^6]
+- d)\* der Kantonalen Formation;
+- e)\* der Überprüfung der Erfüllung des Grundauftrags;
+- f)\* der Nothilfeeinsätze.
 
 ###### Art. 9<sup>bis</sup>\* b) Instandstellungsarbeiten
 
 <sup>1</sup> Der Kanton trägt die Kosten der aufgrund eines von ihm erlassenen Aufgebotes geleisteten Instandstellungsarbeiten.
 
-<sup>2</sup> Werden Instandstellungsarbeiten im Rahmen von Wiederholungskursen geleistet, trägt der Kanton die aus dem Einsatz ausserhalb der regionalen Zivilschutzorganisation und ihrer Nachbargemeinden entstehenden Mehrkosten.
+<sup>2</sup> …\*
 
 ###### Art. 9<sup>ter</sup>\* c) Kulturgüterschutz
 
@@ -174,16 +202,35 @@ nGS 40–13
 | Erlass | Grunderlass | 40–13 | 20.06.1996 | 01.01.1997 |
 | Ingress | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 1<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 1<sup>bis</sup> | Artikeltitel geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>bis</sup>, Abs. 1 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>bis</sup>, Abs. 2 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>bis</sup>, Abs. 2, a) | aufgehoben | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>bis</sup>, Abs. 2, b) | aufgehoben | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>ter</sup> | eingefügt | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 1<sup>quater</sup> | eingefügt | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 2 | geändert | 39–117 | 26.06.2004 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 4 | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 6<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 6<sup>bis</sup>, Abs. 1 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 6<sup>bis</sup>, Abs. 2 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 7 | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 7<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 7<sup>bis</sup>, Abs. 1 | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 7<sup>bis</sup>, Abs. 2 | aufgehoben | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 8 | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
 | Gliederungstitel 2. | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 8<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 9 | geändert | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 9 | Artikeltitel geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 9, Abs. 1, c) | geändert | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 9, Abs. 1, d) | eingefügt | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 9, Abs. 1, e) | eingefügt | 2018-067 | 09.08.2016 | 01.01.2019 |
+| Art. 9, Abs. 1, f) | eingefügt | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 9<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 9<sup>bis</sup>, Abs. 2 | aufgehoben | 2018-067 | 09.08.2016 | 01.01.2019 |
 | Art. 9<sup>ter</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 9<sup>quater</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 10 | aufgehoben | 39–117 | 29.06.2004 | *keine Angabe* |
@@ -210,6 +257,25 @@ nGS 40–13
 | 29.06.2004 | *keine Angabe* | Art. 9<sup>quater</sup> | eingefügt | 39–117 |
 | 29.06.2004 | *keine Angabe* | Art. 10 | aufgehoben | 39–117 |
 | 29.06.2004 | *keine Angabe* | Art. 11 | geändert | 39–117 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup> | Artikeltitel geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup>, Abs. 1 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup>, Abs. 2 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup>, Abs. 2, a) | aufgehoben | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup>, Abs. 2, b) | aufgehoben | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>ter</sup> | eingefügt | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 1<sup>quater</sup> | eingefügt | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 2, Abs. 1 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 6<sup>bis</sup>, Abs. 1 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 6<sup>bis</sup>, Abs. 2 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 7<sup>bis</sup>, Abs. 1 | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 7<sup>bis</sup>, Abs. 2 | aufgehoben | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9 | Artikeltitel geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9, Abs. 1, c) | geändert | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9, Abs. 1, d) | eingefügt | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9, Abs. 1, e) | eingefügt | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9, Abs. 1, f) | eingefügt | 2018-067 |
+| 09.08.2016 | 01.01.2019 | Art. 9<sup>bis</sup>, Abs. 2 | aufgehoben | 2018-067 |
 
 [^1]: ABl 1996, 217.
 [^2]: BG über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002, SR 520.1.
