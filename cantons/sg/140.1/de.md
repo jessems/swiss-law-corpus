@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2370/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.06.2017)
+vom 16.06.1994 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -68,7 +68,7 @@ als Gesetz:[^4]
 
 ###### Art. 5\* Regierung a) Vorlagen
 
-<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat von sich aus oder in dessen Auftrag Berichte, Anträge und Entwürfe. Aus der Begründung von Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen ersichtlich.
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat von sich aus oder in dessen Auftrag Berichte, Anträge und Entwürfe. Aus der Begründung von Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen sowie die beabsichtigten Wirkungen ersichtlich.\*
 
 <sup>2</sup> Die Regierung berichtet dem Kantonsrat jährlich über den Stand:
 
@@ -87,6 +87,10 @@ als Gesetz:[^4]
 - d) bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler Beteiligung.
 
 <sup>3</sup> Der Kantonsrat nimmt vom Geschäftsbericht Kenntnis.
+
+###### Art. 5b\* c) Berichterstattung über zwischenstaatliche Vereinbarungen
+
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat jährlich einen Bericht über die geltenden und den Stand der geplanten zwischenstaatlichen Vereinbarungen, die Verfassungs- oder Gesetzesrang haben oder im Bereich der zwischenstaatlichen Beziehungen von allgemeinem Interesse sind.
 
 ###### Art. 6\* …
 
@@ -264,6 +268,15 @@ als Gesetz:[^4]
 
 <sup>3</sup> Departemente und Staatskanzlei berichten der Regierung über die Ergebnisse.
 
+###### Art. 16j\* Regulierungscontrolling
+
+<sup>1</sup> Die Regierung überprüft für Gesetze und zwischenstaatliche Vereinbarungen mit Gesetzesrang sowie zugehörige Verordnungen periodisch und gestützt auf ein Prüfprogramm Notwendigkeit, verfassungskonforme Umsetzung der Aufgabenzuteilung an Kanton und Gemeinden sowie Wirksamkeit, Wirtschaftlichkeit und Nachhaltigkeit (Regulierungscontrolling).
+
+<sup>2</sup> Sie unterbreitet dem Kantonsrat wenigstens einmal je Amtsdauer:
+
+- a) das Prüfprogramm des Regulierungscontrollings zur Beschlussfassung;
+- b) einen Bericht über die Ergebnisse des Regulierungscontrollings und die eingeleiteten Massnahmen.
+
 ###### Art. 17\* Zusammenwirken mit dem Bund
 
 <sup>1</sup> Die Regierung vertritt den Kanton gegenüber dem Bund, soweit nicht der Kantonsrat ausschliesslich zuständig ist.
@@ -430,10 +443,12 @@ als Gesetz:[^4]
 - a) erarbeitet nach Weisung der Regierung die Grundlagen für die Schwerpunktplanung und deren Umsetzung;
 - a<sup>bis</sup>)\* koordiniert die Überarbeitung der Departementsstrategien;
 - b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
+- b<sup>bis</sup>)\* koordiniert die Durchführung des Regulierungscontrollings;
 - c) beantragt der Regierung Wirksamkeitsüberprüfungen, stellt deren Durchführung sicher und berichtet über die Ergebnisse;
 - d) führt zuhanden der Regierung eine Übersicht über:
   -  die gutgeheissenen parlamentarischen Vorstösse;
   -  die Aufträge des Kantonsrates aus Vorlagen und Berichten;
+  -  die geltenden und den Stand der geplanten zwischenstaatlichen Vereinbarungen, die Verfassungs- oder Gesetzesrang haben oder im Bereich der zwischenstaatlichen Beziehungen von allgemeinem Interesse sind;
 - e) berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 
 ###### Art. 41\* …
@@ -950,7 +965,9 @@ nGS 29–68
 | Art. 3a | eingefügt | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 4 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 5 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2018-059 | 14.08.2018 | 01.01.2019 |
 | Art. 5a | geändert | 47–79 | 26.06.2012 | *keine Angabe* |
+| Art. 5b | eingefügt | 2018-058 | 14.08.2018 | 01.01.2019 |
 | Art. 6 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 6 | aufgehoben | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 6a | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
@@ -1000,6 +1017,7 @@ nGS 29–68
 | Art. 16g | aufgehoben | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16h | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16i | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16j | eingefügt | 2018-059 | 14.08.2018 | 01.01.2019 |
 | Art. 17 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 18 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 20 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
@@ -1024,6 +1042,8 @@ nGS 29–68
 | Art. 39 | aufgehoben | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 40 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
 | Art. 40, Abs. 2, a<sup>bis</sup>) | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 40, Abs. 2, b<sup>bis</sup>) | eingefügt | 2018-059 | 14.08.2018 | 01.01.2019 |
+| Art. 40, Abs. 2, d), 3. | eingefügt | 2018-058 | 14.08.2018 | 01.01.2019 |
 | Art. 41 | aufgehoben | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 42 | aufgehoben | 43–108 | 10.06.2008 | *keine Angabe* |
 | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
@@ -1313,6 +1333,11 @@ nGS 29–68
 | 28.06.2016 | 01.01.2017 | Art. 30, Abs. 3 | aufgehoben | 2016-099 |
 | 28.06.2016 | 01.01.2017 | Art. 30, Abs. 4 | eingefügt | 2016-099 |
 | 31.01.2017 | 01.06.2017 | Art. 25, Abs. 1 | geändert | 2017-032 |
+| 14.08.2018 | 01.01.2019 | Art. 5, Abs. 1 | geändert | 2018-059 |
+| 14.08.2018 | 01.01.2019 | Art. 5b | eingefügt | 2018-058 |
+| 14.08.2018 | 01.01.2019 | Art. 16j | eingefügt | 2018-059 |
+| 14.08.2018 | 01.01.2019 | Art. 40, Abs. 2, b<sup>bis</sup>) | eingefügt | 2018-059 |
+| 14.08.2018 | 01.01.2019 | Art. 40, Abs. 2, d), 3. | eingefügt | 2018-058 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
