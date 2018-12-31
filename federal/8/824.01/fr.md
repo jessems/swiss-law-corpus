@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordonnance du 11 septembre 1996 sur le service civil (OSCi)"
 short: "OSCi"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20180501-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.01
 
 (OSCi1)
-du 11 septembre 1996 (Etat le 1er mai 2018)
+du 11 septembre 1996 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 79, al. 1, de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)2,
@@ -37,19 +37,16 @@ Art. 1
 Autorités compétentes
 (art. 6 et 63 LSC)
 
-1 L’organe
+1 L’organe d’exécution de la Confédération pour le service civil est l’Office fédéral
 
-d’exécution de la Confédération pour le service civil est l’organe
-d’exécution du service civil, rattaché au Secrétariat général du Département fédéral
-de l’économie, de la formation et de la recherche (DEFR)8 (organe d’exécution).9
-
+du service civil (CIVI)8, rattaché au Département fédéral de l’économie, de la formation et de la recherche (DEFR).9
 2 …10
 
 Art. 211
 
 Structure
 
-L’organe d’exécution se compose d’un organe central et de centres régionaux.
+Le CIVI se compose d’un organe central et de centres régionaux.
 RO 1996 2685
 1
 RO 1996 2974
@@ -67,9 +64,9 @@ RS 851.1
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2687).
 8
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de
+l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été
+tenu compte de cette mod. dans tout le texte.
 9
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3083).
@@ -100,9 +97,9 @@ Reconnaissance d’institutions en qualité d’établissement
 d’affectation
 (art. 3, 6 et 43, al. 2, LSC)
 
-1 L’organe d’exécution ne reconnaît en qualité d’établissement d’affectation que les
+1 Le CIVI ne reconnaît en qualité d’établissement d’affectation que les institutions
 
-institutions ayant un siège en Suisse.
+ayant un siège en Suisse.
 2 La reconnaissance en qualité d’établissement d’affectation est notamment exclue
 
 pour:
@@ -192,7 +189,7 @@ rétablissement après de tels événements;
 bbis.21 …
 c.
 
-lors d’affectations auprès de l’organe d’exécution.
+lors d’affectations auprès du CIVI.
 
 Art. 4a22
 
@@ -289,25 +286,13 @@ doivent être reconnues selon les règles fixées à l’art. 29a OTerm et compt
 pâquiers normaux au moins. Cette taille ne doit pas nécessairement être atteinte pour
 les projets visés à l’art. 6, al. 1, let. c.27
 
-Art. 628
-
-Projets et programmes
-(art. 4, al. 2 et 2bis, LSC)
-
-1 L’organe d’exécution affecte les personnes astreintes:
-
-a.
-
 23
 24
 25
 26
 27
-28
 
 4
-
-dans des exploitations agricoles, dans le cadre de projets ou programmes:
 
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
@@ -316,28 +301,31 @@ RS 913.1
 RS 910.91
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6687).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
 
 824.01
 
 Service civil. O
 
-1.
-2.
-3.
-4.
-5.
-b.
+Art. 628
 
-pour l’aménagement et l’entretien de surfaces de promotion de la biodiversité donnant droit à des contributions au sens de l’art. 55 OPD29,
-pour l’exploitation de surfaces en pente et en forte pente au sens des
+Projets et programmes
+(art. 4, al. 2 et 2bis, LSC)
+
+1 Le CIVI affecte les personnes astreintes:
+
+a.
+
+dans des exploitations agricoles, dans le cadre de projets ou programmes:
+1. pour l’aménagement et l’entretien de surfaces de promotion de la biodiversité donnant droit à des contributions au sens de l’art. 55 OPD29,
+2. pour l’exploitation de surfaces en pente et en forte pente au sens des
 art. 43 et 44 OPD,
-pour des travaux de protection et d’entretien de pâturages et de surfaces
+3. pour des travaux de protection et d’entretien de pâturages et de surfaces
 relevant de la protection de la nature au sens de l’art. 29 OPD,
-pour la lutte contre les plantes posant des problèmes au sens de
+4. pour la lutte contre les plantes posant des problèmes au sens de
 l’art. 32, al. 1, OPD,
-pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD;
+5. pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD;
+
+b.
 
 dans des exploitations agricoles qui mènent à bien des projets ou programmes visés à la let. a, pour des travaux dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt»;
 
@@ -355,19 +343,37 @@ rages communautaires ou d’estivage que pendant la période d’estivage, ainsi
 14 jours qui précèdent cette période et les 14 jours qui la suivent. Par période
 d’estivage, on entend la période pendant laquelle ces exploitations accueillent le
 bétail estivé.33
+
+28
+29
+30
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+RS 910.13
+Nouvelle teneur selon le ch. II de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+RS 913.1
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+
+5
+
+824.01
+
+Travail d’intérêt général
+
 Art. 734
 
 Collaboration à la production agricole et sylvicole
 (art. 4, al. 2 et 2bis, LSC)
 
 1 La collaboration de la personne en service à la production agricole est admise:
-
-29
-30
-31
-32
-33
-34
 
 a.
 
@@ -377,30 +383,9 @@ b.
 
 dans le cadre des projets et des programmes d’amélioration des conditions
 de vie ou de production:
-
-RS 910.13
-Nouvelle teneur selon le ch. II de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-RS 913.1
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-
-5
-
-824.01
-
-Travail d’intérêt général
-
-1.
-2.
-
-lorsque la personne astreinte a été convoquée d’office selon l’art. 31a,
+1. lorsque la personne astreinte a été convoquée d’office selon l’art. 31a,
 al. 4,
-pour faire face à une surcharge temporaire de l’exploitation ou à la suite
+2. pour faire face à une surcharge temporaire de l’exploitation ou à la suite
 d’une interruption momentanée des travaux pour cause d’intempéries;35
 
 2 La collaboration de la personne en service à la production sylvicole est admise
@@ -422,6 +407,26 @@ des travaux de débardage, d’abattage ou de débitage nécessitant une tronço
 
 contrôle ses capacités et supervise ses activités lors de la phase d’initiation.37
 
+34
+35
+36
+37
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+Nouvelle teneur selon le ch. 8 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+824.01
+
+Service civil. O
+
 Section 338
 Programmes prioritaires, affectations spéciales et affectations en cas de
 catastrophe et de situation d’urgence39
@@ -430,40 +435,13 @@ Art. 8
 Critères de la concentration des affectations
 (art. 4 et 7a LSC)
 
-L’organe d’exécution détermine où doivent se concentrer les efforts du service civil
-ainsi que les thèmes, les catégories d’établissements d’affectation et les cahiers des
-charges où les personnes en service seront actives en priorité, selon les critères qui
-suivent:
+Le CIVI détermine où doivent se concentrer les efforts du service civil ainsi que les
+thèmes, les catégories d’établissements d’affectation et les cahiers des charges où les
+personnes en service seront actives en priorité, selon les critères qui suivent:
 a.40 des organes fédéraux ou cantonaux spécialisés ou des associations économiques confirment la nécessité d’agir et le manque de ressources;
 b.
 
-35
-36
-37
-38
-39
-40
-
-6
-
 l’utilité des affectations est mesurable et le but à atteindre contrôlable;
-
-Nouvelle teneur selon le ch. 8 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
-directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
-
-824.01
-
-Service civil. O
 
 c.
 
@@ -481,7 +459,7 @@ Programmes prioritaires
 
 1 Si, dans le cadre de l’art. 8, un engagement du service civil de plusieurs années est
 
-utile ou nécessaire, l’organe d’exécution organise alors des programmes prioritaires.
+utile ou nécessaire, le CIVI organise alors des programmes prioritaires.
 2 Il convoque à des programmes prioritaires les personnes astreintes, qui doivent
 
 accomplir une affectation longue conformément à l’art. 37, al. 5. Il peut restreindre
@@ -498,13 +476,30 @@ Affectations spéciales
 
 1 Si, dans le cadre de l’art. 8, un important engagement en personnel du service civil
 
-est requis pendant une période limitée, l’organe d’exécution organise des affectations spéciales.
+est requis pendant une période limitée, le CIVI organise des affectations spéciales.
 2 Les affectations spéciales sont des programmes prioritaires particuliers. Elles ser-
 
 vent notamment au soutien de manifestations qui sont importantes pour la Confédération ainsi qu’à remettre en état ou à reconstruire des ouvrages détruits ou gravement endommagés par des évènements.
-3 L’organe d’exécution peut restreindre la recherche des possibilités d’affectation
+38
+39
+40
 
-(art. 31a) et convoquer la personne astreinte à des affectations spéciales.
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+
+7
+
+824.01
+
+Travail d’intérêt général
+
+3 Le CIVI peut restreindre la recherche des possibilités d’affectation (art. 31a) et
+
+convoquer la personne astreinte à des affectations spéciales.
 4 Il peut convoquer à des affectations spéciales notamment les personnes astreintes:
 
 a.
@@ -526,21 +521,9 @@ Affectations à la prévention et à la maîtrise de catastrophes et de
 situations d’urgence et au rétablissement après de tels événements
 (art. 4, al. 1, let. h, et 7a, LSC)
 
-1 L’organe d’exécution établit en accord avec les organes de conduite concernés et
+1 Le CIVI établit en accord avec les organes de conduite concernés et les services
 
-les services fédéraux compétents:
-
-41
-
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-7
-
-824.01
-
-Travail d’intérêt général
-
+fédéraux compétents:
 a.
 
 les convocations à des affectations visant à assurer la maîtrise de catastrophes et de situations d’urgence et le rétablissement après de tels événements;
@@ -564,12 +547,12 @@ un commandement militaire le droit de donner des instructions à la personne en
 service pour une durée déterminée, à un endroit et dans un domaine prédéfinis.
 Art. 8d
 
-L’organe d’exécution, établissement d’affectation
+Le CIVI, établissement d’affectation
 (art. 7a, 49 et 50 LSC)
 
-1 L’organe d’exécution peut prendre en charge les droits et les obligations d’un éta-
+1 Le CIVI peut prendre en charge les droits et les obligations d’un établissement
 
-blissement d’affectation:
+d’affectation:
 a.
 
 en cas d’affectations spéciales qui sont urgentes ou lorsqu’aucune institution
@@ -577,6 +560,20 @@ apte à assumer le rôle de l’établissement d’affectation n’est disponibl
 
 b.42 en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de
 situations d’urgence ou en cas d’affectations au rétablissement d’une durée
+41
+42
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+
+824.01
+
+Service civil. O
+
 de 33 jours au plus qui ne peuvent être effectuées dans un établissement
 d’affectation reconnu;
 c.43 en cas d’affectation d’office selon l’art. 31a, al. 4, exécutée dans le cadre
@@ -586,32 +583,14 @@ situation d’urgence est survenue.44
 2 Il peut transférer le droit de donner des instructions et les obligations visées à
 
 l’art. 29 LSC aux tiers qu’il relaie en vertu de l’al. 1.
-
-42
-43
-44
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-Introduite par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-824.01
-
-Service civil. O
-
 Art. 8e
 
 Prise en charge des frais par la Confédération
 (art. 7a, al. 3, et 50 LSC)
 
-1 L’organe d’exécution facture les frais supplémentaires engendrés par les affecta-
+1 Le CIVI facture les frais supplémentaires engendrés par les affectations visées à
 
-tions visées à l’art. 8d aux bénéficiaires de ces affectations.
+l’art. 8d aux bénéficiaires de ces affectations.
 2 Il peut s’abstenir de facturer les frais en partie ou en totalité. Il considère alors:
 
 a.
@@ -641,23 +620,41 @@ les prestations fournies par les bénéficiaires aux personnes en service.
 Section 4
 
 Influence sur le marché du travail
+
 (art. 6, al. 2, et 41, al. 2, LSC)45
 
 Art. 946
-1 L’organe d’exécution fixe dans la décision de reconnaissance l’effectif maximal de
+1 Le CIVI fixe dans la décision de reconnaissance l’effectif maximal de personnes
 
-personnes en service, qui peuvent travailler simultanément dans l’établissement
-d’affectation ou dans l’un de ses secteurs, conformément à l’annexe 1.
+en service, qui peuvent travailler simultanément dans l’établissement d’affectation
+ou dans l’un de ses secteurs, conformément à l’annexe 1.
+
+43
+44
+45
+46
+
+Introduite par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3113).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+9
+
+824.01
+
+Travail d’intérêt général
+
 2 Il n’applique pas l’annexe 1 lorsque l’établissement d’affectation réalise un projet
 
 spécialement créé pour l’affectation des personnes en service, qu’il exerce une activité dans un domaine dans lequel il n’existait jusque-là aucun emploi, qu’il utilisait
 pour cette activité jusque-là uniquement des volontaires ou lorsque les affectations
 ont lieu à l’étranger.
 3 Il peut déroger à l’annexe 1:47
-
-45
-46
-47
 
 a.
 
@@ -666,19 +663,6 @@ en cas de programmes prioritaires;
 b.
 
 en cas d’affectations spéciales;
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 3113).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-9
-
-824.01
-
-Travail d’intérêt général
 
 c.48 en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de
 situations d’urgence ou en cas d’affectations au rétablissement;
@@ -693,43 +677,24 @@ service.52
 5 Pour les affectations en groupe particulières dans des exploitations de pâturages
 
 communautaires ou d’estivage, l’effectif maximal des personnes en service fixé à
-l’annexe 1, ch. 2, let. b, peut être augmenté en vertu de l’annexe 1, ch. 3. L’organe
-d’exécution tient compte de la capacité de l’établissement d’affectation à fournir à
-toutes les personnes accomplissant leur service en même temps un encadrement
-adéquat, un logement acceptable et suffisamment de travail correspondant au cahier
-des charges. Le nombre de jours de service attribués à l’établissement d’affectation
-sans autorisation d’effectif supérieur s’applique également aux affectations en
-groupe.53
+l’annexe 1, ch. 2, let. b, peut être augmenté en vertu de l’annexe 1, ch. 3. Le CIVI
+tient compte de la capacité de l’établissement d’affectation à fournir à toutes les
+personnes accomplissant leur service en même temps un encadrement adéquat, un
+logement acceptable et suffisamment de travail correspondant au cahier des charges.
+Le nombre de jours de service attribués à l’établissement d’affectation sans autorisation d’effectif supérieur s’applique également aux affectations en groupe.53
 
-Section 5
-
-Service civil accompli à l’étranger
-
-Art. 1054
-
-Capacités et aptitude
-(art. 7, al. 4, et 19, al. 2 et 8, LSC)
-
-1 L’organe d’exécution ne convoque à des affectations à l’étranger que les personnes
-
-astreintes qui ont achevé une formation professionnelle, ont suivi au moins deux
-années d’études ou disposent d’une expérience professionnelle qualifiée de plusieurs
-années dans le domaine de l’activité prévue.
-2 Les personnes astreintes qui souhaitent accomplir une affectation à l’étranger dans
-le domaine d’activité «coopération au développement et aide humanitaire» doivent
-accomplir une période d’affectation à l’essai ou se soumettre au préalable à un test
-d’aptitude.
-
+47
 48
 49
 50
 51
 52
 53
-54
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6687).
 Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
@@ -741,12 +706,29 @@ Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 
 (RO 2008 4877).
 Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6687).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
 
 824.01
 
 Service civil. O
+
+Section 5
+
+Service civil accompli à l’étranger
+
+Art. 1054
+
+Capacités et aptitude
+(art. 7, al. 4, et 19, al. 2 et 8, LSC)
+
+1 Le CIVI ne convoque à des affectations à l’étranger que les personnes astreintes
+
+qui ont achevé une formation professionnelle, ont suivi au moins deux années
+d’études ou disposent d’une expérience professionnelle qualifiée de plusieurs années
+dans le domaine de l’activité prévue.
+2 Les personnes astreintes qui souhaitent accomplir une affectation à l’étranger dans
+le domaine d’activité «coopération au développement et aide humanitaire» doivent
+accomplir une période d’affectation à l’essai ou se soumettre au préalable à un test
+d’aptitude.
 
 Art. 1155
 
@@ -781,12 +763,16 @@ e.
 
 elle est à même de garantir la sécurité des personnes en service.
 
-2 L’organe d’exécution est conseillé par des organes officiels suisses pour l’examen
+2 Le CIVI est conseillé par des organes officiels suisses pour l’examen des de-
 
-des demandes de reconnaissance. Il peut faire appel à d’autres institutions spécialisées.
+mandes de reconnaissance. Il peut faire appel à d’autres institutions spécialisées.
 3 Les affectations à l’étranger dans les domaines d’activité visés à l’art. 4, al. 1, LSC
 
 sont aussi envisageables dans les cas suivants:
+
+54
+55
+
 a.
 
 participation à des projets sociaux et accompagnement de camps et de
@@ -799,6 +785,16 @@ participation à la protection de l’environnement transfrontalière;
 c.
 
 brefs séjours à l’étranger dans le cadre de projets.
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+11
+
+824.01
+
+Travail d’intérêt général
 
 4 …56
 5 Aucune institution liée en tant que partenaire de programme à des structures pré-
@@ -813,22 +809,6 @@ Obligations de l’établissement d’affectation
 
 voyage nécessaires à l’affectation à l’étranger en collaboration avec elle.
 2 Il prend en charge:
-
-55
-56
-57
-
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-11
-
-824.01
-
-Travail d’intérêt général
 
 a.
 
@@ -851,34 +831,46 @@ sécurité sur le lieu de l’affectation, oralement ou dans le cadre d’une fo
 
 b.
 
-en veillant à ce qu’elle respecte toutes les prescriptions de l’organe d’exécution et en faisant des contrôles réguliers;
+en veillant à ce qu’elle respecte toutes les prescriptions du CIVI et en faisant
+des contrôles réguliers;
 
 c.
 
 en donnant si nécessaire lui-même des prescriptions en matière de sécurité.
 
-4 Il respecte les conditions fixées par l’organe d’exécution en vue de garantir la
+4 Il respecte les conditions fixées par le CIVI en vue de garantir la sécurité; en situa-
 
-sécurité; en situation de crise, notamment en cas d’évacuation, il suit les recommandations du Département fédéral des affaires étrangères (DFAE) en matière de sécurité et respecte les consignes de la représentation suisse compétente.
+tion de crise, notamment en cas d’évacuation, il suit les recommandations du Département fédéral des affaires étrangères (DFAE) en matière de sécurité et respecte les
+consignes de la représentation suisse compétente.
 5 Dans les cas suivants, il informe sans délai les services mentionnés ci-après:
+
+56
+57
+
+12
 
 a.
 
 en cas d’accident ou de maladie au sens de l’art. 12a, al. 6, si la personne en
-service n’est plus apte à le faire elle-même: l’assurance militaire et l’organe
-d’exécution;
+service n’est plus apte à le faire elle-même: l’assurance militaire et le CIVI;
 
 b.
 
 en cas de décès, de danger pour la vie ou l’intégrité corporelle de la personne
 en service ou de mise en détention de cette dernière: la représentation suisse
-compétente, le service d’assistance téléphonique du DFAE et l’organe
-d’exécution;
+compétente, le service d’assistance téléphonique du DFAE et le CIVI;
 
 c.
 
-en cas de dégradation de la situation en matière de sécurité: l’organe
-d’exécution.
+en cas de dégradation de la situation en matière de sécurité: le CIVI.
+
+Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+824.01
+
+Service civil. O
 
 Art. 12a58
 
@@ -901,32 +893,18 @@ le déplacement ne peut être raisonnablement exigé.
 3 Au cours de son affectation à l’étranger, la personne en service n’est pas autorisée
 
 à répandre des courants de pensée religieuse ou idéologique ou à prendre part à des
-58
-
-12
-
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-824.01
-
-Service civil. O
-
 travaux visant à répandre de tels courants de pensée, ni pendant son temps de travail
 ni pendant son temps libre.
-4 Elle
-
-respecte les conditions fixées par l’organe d’exécution et l’établissement
-d’affectation, notamment en matière de sécurité, aussi bien pendant son temps de
-travail que pendant son temps libre.
-
+4 Elle respecte les conditions fixées par le CIVI et l’établissement d’affectation,
+notamment en matière de sécurité, aussi bien pendant son temps de travail que
+pendant son temps libre.
 5 En situation de crise, notamment en cas d’évacuation, elle suit les recommanda-
 
 tions du DFAE en matière de sécurité et respecte les consignes de la représentation
 suisse compétente.
-6 En cas de maladie ou d’accident, elle informe sans délai l’organe d’exécution et
+6 En cas de maladie ou d’accident, elle informe sans délai le CIVI et l’assurance
 
-l’assurance militaire:
+militaire:
 a.
 
 lorsque son état requiert un traitement médical de longue durée;
@@ -935,23 +913,36 @@ b.
 
 lorsqu’il faut déterminer si elle doit être rapatriée.
 
-7 Elle informe l’organe d’exécution sur son affectation selon les modalités prévues
+7 Elle informe le CIVI sur son affectation selon les modalités prévues par ce dernier.
 
-par ce dernier.
 Art. 12b59
 
 Evaluation de la situation en matière de sécurité
 (art. 7, al. 4, let. b et c, LSC)
 
-1 L’organe d’exécution collecte des informations pertinentes en vue d’évaluer la
+1 Le CIVI collecte des informations pertinentes en vue d’évaluer la situation en
 
-situation en matière de sécurité. Il prend en compte l’évaluation des organes officiels
-suisses qualifiés.
+matière de sécurité. Il prend en compte l’évaluation des organes officiels suisses
+qualifiés.
 2 Il renonce à établir la convocation ou interrompt l’affectation si l’évaluation de la
 
 situation en matière de sécurité révèle une menace imminente pour la sécurité de la
 personne astreinte ou une grave menace pour son intégrité.
+
+58
+59
+
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+13
+
+824.01
 Art. 1360
+
+Travail d’intérêt général
 
 Fin de l’affectation à l’étranger
 (art. 7, al. 3, LSC)
@@ -964,22 +955,9 @@ Art. 14
 Prise en compte
 (art. 7, al. 3, et 24 LSC)
 
-L’organe d’exécution prend en compte les périodes d’affectation effectuées à
-l’étranger au titre de l’accomplissement du service civil ordinaire de la même manière que celles qui sont accomplies en Suisse.
-
-59
-60
-
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-13
-
-824.01
-
-Travail d’intérêt général
+Le CIVI prend en compte les périodes d’affectation effectuées à l’étranger au titre de
+l’accomplissement du service civil ordinaire de la même manière que celles qui sont
+accomplies en Suisse.
 
 Chapitre 3
 
@@ -992,9 +970,8 @@ Prolongation du service civil et report de la libération
 
 1 Une personne astreinte voulant être affectée à l’étranger après la limite d’âge ne
 
-peut conclure de convention avec l’organe d’exécution en vertu de l’art. 11, al. 2bis,
-LSC que si elle a accompli au moins 145 jours de service dans l’armée ou le service
-civil.63
+peut conclure de convention avec le CIVI en vertu de l’art. 11, al. 2bis, LSC que si
+elle a accompli au moins 145 jours de service dans l’armée ou le service civil.63
 2 Elle peut retirer son consentement à accomplir son affectation à l’étranger, mais
 
 non son consentement à un report de sa libération du service civil.64
@@ -1006,38 +983,20 @@ jours supplémentaires de service civil conformément à l’art. 8, al. 2, LSC.
 tion et établissant de manière crédible que le fait d’être contrainte d’effectuer le
 solde de ses jours de service la mettrait elle-même, ses proches ou son employeur
 dans une situation extrêmement difficile, peut, en vertu de l’art. 11, al. 2bis, LSC,
-conclure avec l’organe d’exécution une convention portant sur la libération du
-service civil. Elle ne peut résilier la convention.65
-4 L’autorité d’exécution libère du service civil une personne astreinte aux termes de
+conclure avec le CIVI une convention portant sur la libération du service civil. Elle
+ne peut résilier la convention.65
 
-l’al. 1 au plus tard à la fin de l’année où elle atteint l’âge de 49 ans.66
-Art. 1667
-
-Libération et exclusion
-(art. 11 et 12 LSC)
-
-1 L’organe
-
-d’exécution décide de la libération du service civil des personnes
-astreintes, de leur exclusion du service civil et de l’interdiction d’accomplir des
-périodes de service.
-
-2 La libération et l’exclusion du service civil sont définitives.
-3 Les personnes astreintes qui avaient été incorporées comme militaires en service
-
-long à l’armée sont libérées du service civil à la fin de l’année où elles auraient été
-
+60
 61
 62
 63
 64
 65
 
-66
-67
-
 14
 
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
@@ -1048,20 +1007,31 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 (RO 2016 1897).
 Introduit par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Nouvelle teneur selon le
 ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
 
 824.01
 
 Service civil. O
 
+4 Le CIVI libère du service civil une personne astreinte aux termes de l’al. 1 au plus
+
+tard à la fin de l’année où elle atteint l’âge de 49 ans.66
+Art. 1667
+
+Libération et exclusion
+(art. 11 et 12 LSC)
+
+1 Le CIVI décide de la libération du service civil des personnes astreintes, de leur
+
+exclusion du service civil et de l’interdiction d’accomplir des périodes de service.
+2 La libération et l’exclusion du service civil sont définitives.
+3 Les personnes astreintes qui avaient été incorporées comme militaires en service
+
+long à l’armée sont libérées du service civil à la fin de l’année où elles auraient été
 libérées conformément à la législation militaire si elles n’avaient pas accompli leur
 service militaire en tant que militaires en service long.68
 4 Pour décider de l’exclusion du service civil ou de l’interdiction d’accomplir des
 
-périodes de service, l’organe d’exécution prend en compte notamment:
+périodes de service, le CIVI prend en compte notamment:
 a.
 
 les actes commis par la personne astreinte ou ceux qui lui sont reprochés;
@@ -1093,10 +1063,17 @@ Art. 1870
 Incapacité de travail et atteinte à la santé
 (art. 11, al. 3, let. a et b, et 33 LSC)
 
-1 L’organe d’exécution peut faire examiner la personne astreinte par un médecin-
+1 Le CIVI peut faire examiner la personne astreinte par un médecin-conseil lors-
 
-conseil lorsqu’elle a déposé une demande de libération avant terme motivée accompagnée des annexes nécessaires ou sur convocation d’office.
+qu’elle a déposé une demande de libération avant terme motivée accompagnée des
+annexes nécessaires ou sur convocation d’office.
 2 Le médecin-conseil détermine lors de l’examen:
+
+66
+67
+68
+69
+70
 
 a.
 
@@ -1106,27 +1083,10 @@ b.
 
 le degré de l’atteinte à la santé;
 
-c.
-
-si les possibilités d’affectation proposées par l’organe d’exécution sont compatibles avec l’atteinte à la santé invoquée.
-
-3 Il présente les mesures qu’il estime nécessaires.
-4 Si le médecin-conseil n’est pas en mesure de faire une évaluation définitive sur la
-
-base des examens qu’il a menés ou sur la base du dossier, l’organe d’exécution
-demande les examens supplémentaires nécessaires.
-5 Si le médecin-conseil est en mesure de procéder à l’évaluation visée à l’al. 2, let. a,
-
-sur la base du dossier, il n’est pas tenu d’examiner personnellement la personne
-astreinte.
-6 Le médecin-conseil peut être un médecin du service compétent du Service sanitaire
-
-de l’armée.
-
-68
-69
-70
-
+Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
 Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
 miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004, avec effet au
@@ -1137,18 +1097,34 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 15
 
 824.01
+c.
 
 Travail d’intérêt général
 
+si les possibilités d’affectation proposées par le CIVI sont compatibles avec
+l’atteinte à la santé invoquée.
+
+3 Il présente les mesures qu’il estime nécessaires.
+4 Si le médecin-conseil n’est pas en mesure de faire une évaluation définitive sur la
+
+base des examens qu’il a menés ou sur la base du dossier, le CIVI demande les
+examens supplémentaires nécessaires.
+5 Si le médecin-conseil est en mesure de procéder à l’évaluation visée à l’al. 2, let. a,
+
+sur la base du dossier, il n’est pas tenu d’examiner personnellement la personne
+astreinte.
+6 Le médecin-conseil peut être un médecin du service compétent du Service sanitaire
+
+de l’armée.
 7 Toute personne astreinte qui a été reconnue invalide à un taux d’invalidité d’au
 
 moins 70 % par les autorités compétentes est réputée présenter une incapacité de
-travail durable. Dans ce cas, l’organe d’exécution ne fait pas appel à un médecinconseil.
-8 L’organe d’exécution peut déclarer qu’une personne astreinte est en incapacité de
+travail durable. Dans ce cas, le CIVI ne fait pas appel à un médecin-conseil.
+8 Le CIVI peut déclarer qu’une personne astreinte est en incapacité de travail du-
 
-travail durable lorsqu’elle souffre d’une maladie grave évoluant par poussées ou
-survenant périodiquement, provoquant du même coup des périodes d’incapacité de
-travail. Il est tenu à cet effet de faire appel à un médecin-conseil.
+rable lorsqu’elle souffre d’une maladie grave évoluant par poussées ou survenant
+périodiquement, provoquant du même coup des périodes d’incapacité de travail. Il
+est tenu à cet effet de faire appel à un médecin-conseil.
 Art. 19
 
 Réincorporation dans l’armée
@@ -1164,36 +1140,22 @@ b.
 
 lorsque la décision d’admission au service civil a été révoquée.
 
-2 La demande de réincorporation est adressée à l’organe d’exécution.72
-3 L’organe d’exécution transmet les pièces utiles du dossier au commandement de
+2 La demande de réincorporation est adressée au CIVI.72
+3 Le CIVI transmet les pièces utiles du dossier au commandement de l’Instruction
 
-l’Instruction (cdmt Instr). Celui-ci statue sur la réincorporation dans l’armée.73
-4 Le cdmt Instr communique sa décision à l’organe d’exécution.74
-5 Lorsque
+(cdmt Instr). Celui-ci statue sur la réincorporation dans l’armée.73
+4 Le cdmt Instr communique sa décision au CIVI.74
+5 Lorsque la demande de réincorporation dans l’armée est déposée auprès du CIVI
 
-la demande de réincorporation dans l’armée est déposée auprès de
-l’organe d’exécution par une personne qui avait été astreinte à un travail d’intérêt
-public et exclue de l’armée, l’organe d’exécution transmet les pièces utiles du dossier à l’Office de l’auditeur en chef.75
-
-Chapitre 4
-
-Exemption du service
-
-Art. 2076
-
-Droit applicable
-(art. 13 LSC)
-
-L’organe d’exécution applique les art. 25 à 31 de l’ordonnance du 22 novembre
-2017 sur les obligations militaires (OMi)77, sous réserve des exceptions suivantes:
+par une personne qui avait été astreinte à un travail d’intérêt public et exclue de
+l’armée, le CIVI transmet les pièces utiles du dossier à l’Office de l’auditeur en
+chef.75
 
 71
 72
 73
 74
 75
-76
-77
 
 16
 
@@ -1207,23 +1169,31 @@ Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur l
 miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
-Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-RS 512.21
 
 824.01
 
 Service civil. O
 
+Chapitre 4
+
+Exemption du service
+
+Art. 2076
+
+Droit applicable
+(art. 13 LSC)
+
+Le CIVI applique les art. 25 à 31 de l’ordonnance du 22 novembre 2017 sur les
+obligations militaires (OMi)77, sous réserve des exceptions suivantes:
 a.
 
-les compétences du cdmt Instr prévues à l’art. 26 OMi sont assumées par
-l’organe d’exécution en ce qui concerne l’exemption du service civil;
+les compétences du cdmt Instr prévues à l’art. 26 OMi sont assumées par le
+CIVI en ce qui concerne l’exemption du service civil;
 
 b.
 
-dans les cas prévus par l’art. 27, let. d, ch. 1, OMi, l’organe d’exécution tient
-compte du nombre de personnes déjà exemptées du service militaire.
+dans les cas prévus par l’art. 27, let. d, ch. 1, OMi, le CIVI tient compte du
+nombre de personnes déjà exemptées du service militaire.
 
 Art. 2178
 
@@ -1257,25 +1227,17 @@ Dépôt de la demande
 
 Le requérant dépose sa demande d’admission au service civil par voie électronique
 ou au moyen du formulaire officiel.
-Art. 24
-
-Effet du dépôt d’une demande
-(art. 17, al. 1 et 2, LSC)
-
-1 Le dépôt de la demande d’admission au service civil libère le requérant du tir
-
-obligatoire tant que cette demande n’a pas fait l’objet d’une décision entrée en force.
-2 Les personnes suivantes qui déposent une demande d’admission au service civil
-
-avant d’entrer en service n’ont pas l’obligation d’entrer en service:
-a.
+76
+77
 78
 79
 80
 81
 82
 
-les Suisses de l’étranger convoqués au service actif;
+Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+RS 512.21
 Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
 miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 RS 510.10
@@ -1289,14 +1251,30 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 17
 
 824.01
-b.
 
 Travail d’intérêt général
+
+Art. 24
+
+Effet du dépôt d’une demande
+(art. 17, al. 1 et 2, LSC)
+
+1 Le dépôt de la demande d’admission au service civil libère le requérant du tir
+
+obligatoire tant que cette demande n’a pas fait l’objet d’une décision entrée en force.
+2 Les personnes suivantes qui déposent une demande d’admission au service civil
+
+avant d’entrer en service n’ont pas l’obligation d’entrer en service:
+a.
+
+les Suisses de l’étranger convoqués au service actif;
+
+b.
 
 les personnes dont la demande d’effectuer un service militaire sans arme a
 été rejetée moins de trois mois avant la prochaine période de service militaire;
 
-c.83 les personnes visées à l’art. 12, al. 1, let. c, OMi84, qui ont été recrutées immédiatement avant l’école de recrues.
+c.83 les personnes visées à l’art. 12, al. 3, OMi84, qui ont été recrutées immédiatement avant l’école de recrues.
 3 Le requérant qui dépose une demande d’admission au service civil au plus tard
 
 deux mois avant l’école de recrues n’a pas l’obligation d’entrer au service:
@@ -1318,10 +1296,10 @@ Traitement de la demande
 1 Le requérant peut prendre part à la journée d’introduction visée à l’art. 17a LSC à
 
 condition d’avoir déposé une demande complète d’admission au service civil.
-2 L’organe d’exécution lui indique dans quel délai il doit s’inscrire à une journée
+2 Le CIVI lui indique dans quel délai il doit s’inscrire à une journée d’introduction.
 
-d’introduction. Les demandes de personnes qui n’ont pas participé à la journée
-d’introduction dans un délai de trois mois sont classées.
+Les demandes de personnes qui n’ont pas participé à la journée d’introduction dans
+un délai de trois mois sont classées.
 3 Le commandement militaire compétent peut rejeter la demande de congé en vue de
 
 la participation du requérant à la journée d’introduction si la durée de la période de
@@ -1330,40 +1308,38 @@ service militaire en cours n’excède pas quatre semaines.
 
 électronique ou sur papier deux semaines au plus tard après avoir pris part à
 l’intégralité de la journée d’introduction.
-Art. 26a88
-
-Journée d’introduction organisée par l’organe d’exécution
-(art. 17a LSC)
-
-1 Au cours de la journée d’introduction, l’organe d’exécution informe les requérants
-
-des modalités de l’admission, de leurs droits et obligations et de l’exécution du
-service civil.
 
 83
+
 84
 85
 86
 87
-88
 
 18
 
-Introduite par le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations miltaires,
-en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+Introduite par le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations miltaires
+(RO 2017 7405). Nouvelle teneur selon le ch. III de l’O du 21 nov. 2018, en vigueur
+depuis le 1er janv. 2019 (RO 2018 4925).
 RS 512.21
 Introduit par le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations miltaires,
 en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
 
 824.01
 
 Service civil. O
 
+Art. 26a88
+
+Journée d’introduction organisée par le CIVI
+(art. 17a LSC)
+
+1 Au cours de la journée d’introduction, le CIVI informe les requérants des modali-
+
+tés de l’admission, de leurs droits et obligations et de l’exécution du service civil.
 2 Il peut leur donner d’autres informations en lien étroit avec le service civil si
 
 l’exécution du service civil le requiert.
@@ -1388,10 +1364,9 @@ Art. 27
 Calcul de la durée du service civil ordinaire
 (art. 8, al. 1, LSC)
 
-1 Pour calculer la durée du service civil ordinaire, l’organe d’exécution reprend les
-
-données du système d’information du personnel de l’armée sur la durée totale des
-services d’instruction non effectués au sens de la législation militaire.
+1 Pour calculer la durée du service civil ordinaire, le CIVI reprend les données du
+système d’information du personnel de l’armée sur la durée totale des services
+d’instruction non effectués au sens de la législation militaire.
 2 …90
 3 Il tient compte des modifications de la durée totale des services d’instruction
 prévue par la législation militaire.
@@ -1423,17 +1398,12 @@ de 250 jours de service militaire ou davantage accomplis: 1,1
 moins la moitié de leur service pratique pour l’obtention de leur grade, la durée de
 service civil équivaut à 1,2 fois la durée totale des services d’instruction qui n’ont
 pas encore été accomplis.
-6 A partir de cinq dixièmes de jour, la durée est arrondie à l’entier supérieur.
-
-Art. 28
-
-Décision
-(art. 18 LSC)
-
-L’organe d’exécution peut signer ses décisions par signature électronique.
+88
 89
 90
 
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
 Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
@@ -1443,6 +1413,15 @@ Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO
 824.01
 
 Travail d’intérêt général
+
+6 A partir de cinq dixièmes de jour, la durée est arrondie à l’entier supérieur.
+
+Art. 28
+
+Décision
+(art. 18 LSC)
+
+Le CIVI peut signer ses décisions par signature électronique.
 
 Chapitre 6
 Section 191
@@ -1467,11 +1446,10 @@ Affectation à un service de piquet
 
 1 Est réputé affectation à un service de piquet l’engagement d’un groupe de piquet
 
-de l’organe d’exécution.
-2 L’organe
+du CIVI.
+2 Le CIVI peut mettre en place des groupes de piquet en cas d’engagement deman-
 
-d’exécution peut mettre en place des groupes de piquet en cas
-d’engagement demandant une réaction rapide et un état de préparation élevée.
+dant une réaction rapide et un état de préparation élevée.
 3 A cet effet, il sélectionne les personnes astreintes qui sont prêtes et qui peuvent
 
 répondre à une convocation dans les plus brefs délais et il les forme à ces affectations.
@@ -1512,8 +1490,8 @@ Art. 3194
 Données sur la personne astreinte
 (art. 19 et 80, al. 1bis let. c, LSC)95
 
-L’organe d’exécution peut recueillir auprès de la personne astreinte des données
-supplémentaires, notamment sur:
+Le CIVI peut recueillir auprès de la personne astreinte des données supplémentaires,
+notamment sur:
 a.
 
 ses aptitudes et ses goûts;
@@ -1542,18 +1520,17 @@ Recherche de possibilités d’affectation
 1 La personne astreinte cherche des établissements d'affectation et convient avec eux
 
 de ses périodes d'affectation. Les art. 8a, al. 2, 8b, al. 3, et 8c, al. 2, sont réservés.97
-2 L’organe d’exécution lui fournit les informations dont elle a besoin pour cette
+2 Le CIVI lui fournit les informations dont elle a besoin pour cette recherche et
 
-recherche et l’assiste à sa demande.98
+l’assiste à sa demande.98
 3 …99
-4 Si
-
-les résultats de la recherche ne permettent pas d’établir une convocation,
-l’organe d’exécution fixe lui-même dans une convocation où et quand auront lieu
-des périodes d’affectation (convocation d’office). Il prend alors en considération
-l’aptitude de la personne astreinte et les intérêts d’un bon déroulement de l’exécution du service civil. Il convient des périodes d’affectation avec les établissements
-d’affectation envisagés. Il peut déroger aux art. 38, al. 3, et 39a si aucun établissement d’affectation n’est disponible.100
-
+4 Si les résultats de la recherche ne permettent pas d’établir une convocation, le CIVI
+fixe lui-même dans une convocation où et quand auront lieu des périodes
+d’affectation (convocation d’office). Il prend alors en considération l’aptitude de la
+personne astreinte et les intérêts d’un bon déroulement de l’exécution du service
+civil. Il convient des périodes d’affectation avec les établissements d’affectation
+envisagés. Il peut déroger aux art. 38, al. 3, et 39a si aucun établissement
+d’affectation n’est disponible.100
 5 …101
 93
 94
@@ -1592,7 +1569,7 @@ Collaboration avec l’établissement d’affectation
 
 1 Si la personne astreinte est convoquée à un entretien auprès de l’établissement
 
-d’affectation, ce dernier en communique le résultat à l’organe d’exécution.
+d’affectation, ce dernier en communique le résultat au CIVI.
 2 L’établissement d’affectation peut refuser une personne astreinte qui n’est pas apte
 
 à l’affectation envisagée.
@@ -1601,15 +1578,17 @@ Art. 32a103
 Examen du comportement antérieur
 (art. 19, al. 3, let. b, LSC)
 
-L’organe d’exécution vérifie notamment que le comportement de la personne astreinte n’a pas provoqué l’interruption de ses affectations et si des mesures disciplinaires ont été prises à son encontre.
+Le CIVI vérifie notamment que le comportement de la personne astreinte n’a pas
+provoqué l’interruption de ses affectations et si des mesures disciplinaires ont été
+prises à son encontre.
 Art. 33104
 
 Période d’affectation à l’essai
 (art. 7, al. 4, let. a, et 19 LSC)
 
-1 L’organe d’exécution peut autoriser une période d’affectation à l’essai de cinq
+1 Le CIVI peut autoriser une période d’affectation à l’essai de cinq jours au plus
 
-jours au plus dans les cas suivants:
+dans les cas suivants:
 a.
 
 l’entretien auprès de l’établissement d’affectation ne suffit pas à déterminer
@@ -1639,9 +1618,9 @@ Art. 34105
 Test d’aptitude
 (art. 7, al. 4, let. a, LSC)
 
-1 L’organe d’exécution peut autoriser un test d’aptitude de deux jours au plus en vue
+1 Le CIVI peut autoriser un test d’aptitude de deux jours au plus en vue d’évaluer
 
-d’évaluer l’aptitude de la personne astreinte à une affectation à l’étranger.
+l’aptitude de la personne astreinte à une affectation à l’étranger.
 2 Il le refuse dans les cas suivants:
 
 102
@@ -1686,7 +1665,7 @@ Principes
 
 effectué la totalité des jours de service civil ordinaire ordonnés en vertu de l’art. 8
 LSC avant d’être libérée du service civil.107
-2 L’organe d’exécution convoque la personne astreinte de manière appropriée.
+2 Le CIVI convoque la personne astreinte de manière appropriée.
 3 Il la convoque pour que l’affectation commence en règle générale un lundi et se
 
 termine un vendredi.
@@ -1755,12 +1734,12 @@ qu’elle l’effectue en une ou en deux fois.
 
 5 La personne astreinte accomplit son affectation longue de préférence dans le cadre
 
-d’un programme prioritaire, à l’étranger ou auprès de l’organe d’exécution.115
+d’un programme prioritaire, à l’étranger ou auprès du CIVI.115
 5bis …116
 6 Si elle accomplit son affectation longue dans le domaine d’activité «protection de
-la nature et de l’environnement, entretien du paysage et forêt» ou «agriculture»,
-l’organe d’exécution peut autoriser un changement d’établissement d’affectation
-pour autant que l’affectation soit saisonnière ou le volume de travail limité.117
+la nature et de l’environnement, entretien du paysage et forêt» ou «agriculture», le
+CIVI peut autoriser un changement d’établissement d’affectation pour autant que
+l’affectation soit saisonnière ou le volume de travail limité.117
 7 …118
 
 Art. 38119
@@ -1847,7 +1826,7 @@ Début de la première période d’affectation
 (art. 21 LSC)
 
 La personne astreinte commence sa première période d’affectation après le délai fixé
-à l’art. 21 LSC si l’organe d’exécution:
+à l’art. 21 LSC si le CIVI:
 a.126 …
 b.
 
@@ -1929,36 +1908,37 @@ Art. 40129
 Convocation
 (art. 22, al. 1 et 3, LSC)
 
-1 La
+1 La convocation est notifiée par écrit. Le CIVI peut l’assortir d’exigences.
+2 La convocation à un entretien auprès de l’établissement d’affectation ou du CIVI
+peut être faite oralement. À la demande de la personne astreinte, le CIVI confirme la
+convocation par écrit.
+3 Le CIVI fait parvenir la convocation à un cours de formation, à une affectation à
 
-convocation est notifiée par écrit. L’organe d’exécution peut l’assortir
-d’exigences.
-
-2 La
-
-convocation à un entretien auprès de l’établissement d’affectation ou de
-l’organe d’exécution peut être faite oralement. À la demande de la personne
-astreinte, l’organe d’exécution confirme la convocation par écrit.
-
-3 L’organe d’exécution fait parvenir la convocation à un cours de formation, à une
-
-affectation à l’essai ou à un test d’aptitude au plus tard 30 jours à l’avance. Pour les
-cours d’une durée supérieure à 5 jours, le délai de convocation est de 60 jours.
+l’essai ou à un test d’aptitude au plus tard 30 jours à l’avance. Pour les cours d’une
+durée supérieure à 5 jours, le délai de convocation est de 60 jours.
 4 Le délai de convocation est de 10 jours pour les entretiens auprès de l’établisse-
 
-ment d’affectation ou de l’organe d’exécution, les visites médicales et les examens
-médicaux en vue d’une affectation à l’étranger.
-5 L’organe
+ment d’affectation ou du CIVI, les visites médicales et les examens médicaux en vue
+d’une affectation à l’étranger.
+5 Le CIVI ne convoque pas une personne astreinte à une période d’affectation qui a
 
-d’exécution ne convoque pas une personne astreinte à une période
-d’affectation qui a lieu dans les trois mois qui précèdent un examen important.
+lieu dans les trois mois qui précèdent un examen important.
+Art. 40a130
 
-128
+Convocation à des affectations spéciales et à des affectations liées
+aux catastrophes et aux situations d’urgence
+(art. 7a, 21, al. 2, et 22, al. 3, LSC)
+
+1 Le CIVI peut convoquer la personne astreinte à des affectations spéciales, à des
+
+affectations à la maîtrise de catastrophes et de situations d’urgence et à des affecta128
 
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
 129 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
+130 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
+de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 
 26
 
@@ -1966,21 +1946,9 @@ Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1e
 
 Service civil. O
 
-Art. 40a130
-
-Convocation à des affectations spéciales et à des affectations liées
-aux catastrophes et aux situations d’urgence
-(art. 7a, 21, al. 2, et 22, al. 3, LSC)
-
-1 L’organe
-
-d’exécution peut convoquer la personne astreinte à des affectations
-spéciales, à des affectations à la maîtrise de catastrophes et de situations d’urgence
-et à des affectations au rétablissement dès que la décision d’admission au service
-civil est entrée en force. Il en va de même pour les affectations à la prévention de
-catastrophes et de situations d’urgence, pour autant que les mesures prévues se
-rapportent à un événement imminent.
-
+tions au rétablissement dès que la décision d’admission au service civil est entrée en
+force. Il en va de même pour les affectations à la prévention de catastrophes et de
+situations d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.
 2 La convocation à des affectations spéciales et à des affectations à la maîtrise de
 
 catastrophes et de situations d’urgence et au rétablissement doit avoir lieu dans les
@@ -2012,11 +1980,13 @@ Art. 40b131
 Décision de transfert
 (art. 7a, 21 et 22, al. 3, LSC)
 
-1 L’organe d’exécution peut révoquer une convocation à une affectation avant le
+1 Le
 
-début de l’affectation ou interrompre une affectation en cours et convoquer, par
-décision de transfert, la personne concernée à une affectation spéciale, à une affectation à la maîtrise de catastrophes et de situations d’urgence ou à une affectation au
-rétablissement.
+CIVI peut révoquer une convocation à une affectation avant le début de
+l’affectation ou interrompre une affectation en cours et convoquer, par décision de
+transfert, la personne concernée à une affectation spéciale, à une affectation à la
+maîtrise de catastrophes et de situations d’urgence ou à une affectation au rétablissement.
+
 2 L’al. 1 s’applique par analogie aux affectations à la prévention de catastrophes et
 
 de situations d’urgence, pour autant que les mesures prévues se rapportent à un
@@ -2025,12 +1995,20 @@ de situations d’urgence, pour autant que les mesures prévues se rapportent à
 
 situations d’urgence et au rétablissement doivent être notifiées dans les six mois
 suivant l’événement.
+4 Le CIVI notifie la décision de transfert à une affectation dont la durée n’excède pas
 
-130
+26 jours au plus tard 7 jours avant le début de l’affectation; ce délai est de 14 jours
+pour les affectations d’une durée supérieure.
+5 Il peut convoquer la personne astreinte à une date différente de celle arrêtée initia-
+
+lement et pour une autre durée.
+6 Dans les cas particulièrement urgents, il donne la priorité aux transferts plutôt
+
+qu’aux convocations au sens de l’art. 40a.
+
+131
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
-de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-131 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 
 27
@@ -2039,16 +2017,6 @@ de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 
 Travail d’intérêt général
 
-4 L’organe d’exécution notifie la décision de transfert à une affectation dont la durée
-
-n’excède pas 26 jours au plus tard 7 jours avant le début de l’affectation; ce délai est
-de 14 jours pour les affectations d’une durée supérieure.
-5 Il peut convoquer la personne astreinte à une date différente de celle arrêtée initia-
-
-lement et pour une autre durée.
-6 Dans les cas particulièrement urgents, il donne la priorité aux transferts plutôt
-
-qu’aux convocations au sens de l’art. 40a.
 7 Il détermine avant la fin de la période d’affectation qui suit le transfert, en accord
 
 avec la personne astreinte et l’établissement d’affectation initial, si l’affectation
@@ -2062,17 +2030,15 @@ Absence de convocation
 (art. 22, al. 2, LSC)
 
 La personne astreinte qui n’a pas reçu de convocation quatorze jours avant le début
-de la période d’affectation planifiée en informe immédiatement l’organe d’exécution.
+de la période d’affectation planifiée en informe immédiatement le CIVI.
 Art. 42133
 
 Carte de légitimation du service civil
 (art. 22, al. 1, LSC)
 
-1 Avant
+1 Avant chaque période d’affectation, le CIVI établit une carte de légitimation du
 
-chaque période d’affectation, l’organe d’exécution établit une carte de
-légitimation du service civil à l’intention de la personne astreinte.134
-
+service civil à l’intention de la personne astreinte.134
 2 Il règle l’utilisation, la mise à jour et le renvoi de la carte de légitimation du service
 
 civil, ainsi que les conséquences en cas de perte.
@@ -2083,10 +2049,27 @@ Interruption de la période d’affectation
 (art. 23, al. 1, LSC)
 
 Art. 43
-1 L’organe d’exécution examine l’interruption d’une période d’affectation d’office
+1 Le CIVI examine l’interruption d’une période d’affectation d’office ou sur de-
 
-ou sur demande écrite de la personne en service ou de l’établissement d’affectation.135
+mande écrite de la personne en service ou de l’établissement d’affectation.135
+2 Il peut décider d’interrompre la période d’affectation en cours pour transférer la
+
+personne en service dans une des affectations suivantes:
+
 132
+
+a.
+
+affectation spéciale;
+
+b.
+
+affectation à un service de piquet;
+
+c.
+
+affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence et au
+rétablissement;
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
@@ -2103,40 +2086,23 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1e
 
 Service civil. O
 
-2 Il peut décider d’interrompre la période d’affectation en cours pour transférer la
-
-personne en service dans une des affectations suivantes:
-a.
-
-affectation spéciale;
-
-b.
-
-affectation à un service de piquet;
-
-c.
-
-affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence et au
-rétablissement;
-
 d.
 
 affectation à la prévention d’une catastrophe ou d’une situation d’urgence,
 pour autant que les mesures prévues se rapportent à un événement imminent.136
 
-3 En cas d’interruption de la période d’affectation, l’organe d’exécution statue sur la
+3 En cas d’interruption de la période d’affectation, le CIVI statue sur la date à la-
 
-date à laquelle elle prend effet. Il peut décider que l’interruption prendra effet au
-moment où la personne en service ou l’établissement d’affectation est tombé en
-demeure.
+quelle elle prend effet. Il peut décider que l’interruption prendra effet au moment où
+la personne en service ou l’établissement d’affectation est tombé en demeure.
 3bis En cas d’affectation à l’étranger, la date du retour en Suisse est déterminante. Si
-la personne astreinte ne suit pas l’ordre de retour en Suisse signifié par l’organe
-d’exécution ou la représentation suisse compétente, la date déterminante est celle à
-laquelle le retour a été ordonné.137
-4 Si l’interruption n’est pas imputable à une faute de la personne en service, l’organe
+la personne astreinte ne suit pas l’ordre de retour en Suisse signifié par le CIVI ou la
+représentation suisse compétente, la date déterminante est celle à laquelle le retour a
+été ordonné.137
+4 Si l’interruption n’est pas imputable à une faute de la personne en service, le CIVI
 
-d’exécution lui procure immédiatement une nouvelle affectation, à moins qu’il ait
-interrompu une période d’affectation à l’essai.138
+lui procure immédiatement une nouvelle affectation, à moins qu’il ait interrompu
+une période d’affectation à l’essai.138
 4bis En cas d’interruption d’une affectation longue ou d’une partie de celle-ci, la
 personne astreinte accomplit le solde de ses jours d’affectation dans les deux années
 civiles au cours desquelles l’affectation longue doit être accomplie.139
@@ -2157,11 +2123,19 @@ Dépôt de la demande
 1 Une demande de report de service doit être déposée lorsqu’une obligation légale ou
 
 une convocation ne peut être exécutée.141
+2 La personne astreinte et l’établissement d’affectation déposent leur demande de
+
+report de service par écrit au CIVI.
+3 Les demandes doivent être motivées et contenir les moyens de preuve nécessaires,
+
+et mentionner à quel moment la période d’affectation en question sera exécutée.
+
 136
 137
 138
 139
 140
+141
 
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
@@ -2173,6 +2147,8 @@ Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur 
 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
 
 29
 
@@ -2180,12 +2156,6 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1e
 
 Travail d’intérêt général
 
-2 La personne astreinte et l’établissement d’affectation déposent leur demande de
-
-report de service par écrit à l’organe d’exécution.
-3 Les demandes doivent être motivées et contenir les moyens de preuve nécessaires,
-
-et mentionner à quel moment la période d’affectation en question sera exécutée.
 Art. 45142
 
 Effets de la demande
@@ -2198,9 +2168,9 @@ Art. 46
 Motifs
 (art. 24 LSC)
 
-1 L’organe d’exécution peut ordonner d’office un report de service, notamment dans
+1 Le CIVI peut ordonner d’office un report de service, notamment dans les cas
 
-les cas suivants:
+suivants:
 a.
 
 la période d’affectation prévue se révèle inexécutable ou la convocation ne
@@ -2237,16 +2207,22 @@ c.
 perdrait son emploi en cas de rejet de la demande;
 
 cbis.145 ...
-141
+d.
+
+n’est provisoirement pas en mesure d’accomplir la période d’affectation prévue pour des raisons de santé; le CIVI peut en l’occurrence ordonner un
+examen par un médecin-conseil;
+
+e.146 rend crédible que le rejet de la demande la mettrait elle-même, ses proches
+ou son employeur dans une situation extrêmement difficile.
 142
 143
 144
 145
 
+146
+
 30
 
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
@@ -2256,18 +2232,14 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 Introduite par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Abrogée par le ch. II 7 de
 l’annexe 7 à l’O du 22 nov. 2017 sur les obligations miltaires, avec effet au 1er janv. 2018
 (RO 2017 7405).
+Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 824.01
 
 Service civil. O
 
-d.
-
-n’est provisoirement pas en mesure d’accomplir la période d’affectation prévue pour des raisons de santé; l’organe d’exécution peut en l’occurrence ordonner un examen par un médecin-conseil;
-
-e.146 rend crédible que le rejet de la demande la mettrait elle-même, ses proches
-ou son employeur dans une situation extrêmement difficile.
-4 L’organe d’exécution refuse de reporter le service:
+4 Le CIVI refuse de reporter le service:
 
 a.
 
@@ -2290,12 +2262,11 @@ Affectations à l’étranger planifiées
 
 1 Si une personne astreinte doit achever une formation technique avant son affecta-
 
-tion à l’étranger, l’organe d’exécution peut approuver d’office une demande de
-report de sa part. Le report de service est possible jusqu’à six ans avant la libération
-du service civil.
-2 La personne astreinte qui souhaite obtenir un report de service adresse à l’organe
+tion à l’étranger, le CIVI peut approuver d’office une demande de report de sa part.
+Le report de service est possible jusqu’à six ans avant la libération du service civil.
+2 La personne astreinte qui souhaite obtenir un report de service adresse au CIVI une
 
-d’exécution une demande écrite à laquelle elle joint les documents suivants:
+demande écrite à laquelle elle joint les documents suivants:
 a.
 
 une déclaration d’intention confirmée par l’établissement d’affectation selon
@@ -2310,18 +2281,24 @@ manière définitive.
 
 3 Si les conditions du report de service d’office attestées par documents visés à
 
-l’al. 2 ne sont plus réunies, l’organe d’exécution révoque le report de service et la
-personne astreinte s’acquitte de son obligation d’accomplir des périodes de service
-civil conformément aux règles fixées à l’art. 39a.
+l’al. 2 ne sont plus réunies, le CIVI révoque le report de service et la personne astreinte s’acquitte de son obligation d’accomplir des périodes de service civil conformément aux règles fixées à l’art. 39a.
+Art. 47151
 
-146
+Conséquences de la décision
+(art. 24 LSC)
+
+1 En accédant à la demande de la personne astreinte, le CIVI annule la convocation
+
+qu’il lui a notifiée. La personne astreinte lui renvoie la convocation et les annexes.
+2 Il peut joindre une nouvelle convocation à la décision accordant le report. Il n’est
+
+pas lié par le délai prévu à l’art. 22 LSC.
 147
 148
 149
 150
+151
 
-Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
@@ -2329,23 +2306,15 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1
 Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 31
 
 824.01
-Art. 47151
 
 Travail d’intérêt général
 
-Conséquences de la décision
-(art. 24 LSC)
-
-1 En accédant à la demande de la personne astreinte, l’organe d’exécution annule la
-
-convocation qu’il lui a notifiée. La personne astreinte lui renvoie la convocation et
-les annexes.
-2 Il peut joindre une nouvelle convocation à la décision accordant le report. Il n’est
-pas lié par le délai prévu à l’art. 22 LSC.
 3 Dans la décision accordant le report, il détermine également le moment où l’affectation reportée doit être remplacée. Il prend en considération d’éventuelles années de
 réserve.152
 4 La personne astreinte, l’établissement d’affectation et des tiers ne peuvent faire
@@ -2370,23 +2339,29 @@ auprès d’un employeur non établi en Suisse et que son contrat de travail ne 
 pas de clause de valeur au moins équivalente à celle figurant aux art. 324a et 324b
 du code des obligations153 relative au maintien du versement du salaire si le travailleur est empêché de travailler en raison de l’accomplissement d’une obligation
 légale.154
-2 Avant son départ, elle présente à l’organe d’exécution, en temps utile et par écrit,
+2 Avant son départ, elle présente au CIVI, en temps utile et par écrit, sa demande de
 
-sa demande de congé à l’étranger. L’organe d’exécution peut exiger des documents
-supplémentaires.155
+congé à l’étranger. Le CIVI peut exiger des documents supplémentaires.155
 3 Le service civil accompli à l’étranger (art. 7 LSC) ne nécessite pas un congé au
 
 sens de l’al. 1.
-151
+4 La personne astreinte qui vit à l’étranger dans une région frontalière, mais qui tra-
+
+vaille en Suisse ou y suit une formation, n’a pas besoin d’un congé à l’étranger. Elle
+indiquera son lieu de travail ou de formation en Suisse, ainsi que tout changement y
+relatif, au CIVI. Elle déposera une demande de congé à l’étranger si elle met fin à
+son travail ou à sa formation en Suisse.156
+5 La personne astreinte qui s’est rendue à l’étranger sans congé et veut y rester plus
+
+de douze mois dépose auprès du CIVI une demande en vue de l’approbation rétroactive du congé à l’étranger. Jusqu’à la notification de l’autorisation, le congé demandé rétroactivement n’est pas considéré comme accordé.
 152
 153
 154
 155
+156
 
 32
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
 miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 RS 220
@@ -2394,21 +2369,13 @@ Introduit par le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les oblig
 en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 824.01
 
 Service civil. O
 
-4 La personne astreinte qui vit à l’étranger dans une région frontalière, mais qui tra-
-
-vaille en Suisse ou y suit une formation, n’a pas besoin d’un congé à l’étranger. Elle
-indiquera son lieu de travail ou de formation en Suisse, ainsi que tout changement y
-relatif, à l’organe d’exécution. Elle déposera une demande de congé à l’étranger si
-elle met fin à son travail ou à sa formation en Suisse.156
-5 La personne astreinte qui s’est rendue à l’étranger sans congé et veut y rester plus
-
-de douze mois dépose auprès de l’organe d’exécution une demande en vue de l’approbation rétroactive du congé à l’étranger. Jusqu’à la notification de l’autorisation,
-le congé demandé rétroactivement n’est pas considéré comme accordé.
 Art. 49
 
 Autorisation
@@ -2421,10 +2388,10 @@ l’obligation de servir (LTEO)157.158
 2 En règle générale, une personne astreinte convoquée à une période d’affectation ne
 
 se verra accorder le congé à l’étranger que lorsqu’elle aura accompli son affectation
-ou lorsque l’organe d’exécution aura approuvé sa demande de report de service.159
-3 L’organe d’exécution peut limiter la durée de l’autorisation de congé à l’étranger et
+ou lorsque le CIVI aura approuvé sa demande de report de service.159
+3 Le CIVI peut limiter la durée de l’autorisation de congé à l’étranger et joindre à
 
-joindre à l’approbation du congé une convocation pour la prochaine période d’affectation.
+l’approbation du congé une convocation pour la prochaine période d’affectation.
 4 Aucune autorisation de congé à l’étranger n’est accordée à la personne astreinte
 
 contre laquelle une procédure pénale a été ouverte pour infraction aux art. 72 à 76
@@ -2434,18 +2401,32 @@ LSC ou qui n’a pas encore exécuté la peine prononcée en vertu de ces dispos
 pagnies suisses de transport sur le Rhin que lorsqu’ils auront accompli du service
 civil pendant une durée équivalant à 1,5 fois celle de l’école de recrues qu’ils auraient dû effectuer. L’accomplissement partiel de l’école de recrues sera pris en
 compte.
-6 L’organe d’exécution informe la personne concernée de ses obligations liées à un
+6 Le CIVI informe la personne concernée de ses obligations liées à un congé à
 
-congé à l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du canton de domicile compétentes en matière de taxe d’exemption de l’obligation de servir.160
+l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du
+canton de domicile compétentes en matière de taxe d’exemption de l’obligation de
+servir.160
+Art. 50
 
-156
+Obligation de s’annoncer
+(art. 32 LSC)161
+
+1 La personne astreinte avise le CIVI lorsqu’elle renonce à son congé à l’étranger ou
+
+le reporte. Le CIVI annule le congé à l’étranger lorsqu’il ne débute pas dans les deux
+mois qui suivent le début du congé autorisé.162
+2 La personne astreinte qui est en congé à l’étranger indique au CIVI une adresse de
+
+notification en Suisse.163
+
 157
 158
 159
 160
+161
+162
+163
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 RS 661
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
@@ -2453,36 +2434,31 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1e
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 
 33
 
 824.01
-Art. 50
 
 Travail d’intérêt général
 
-Obligation de s’annoncer
-(art. 32 LSC)161
-
-1 La personne astreinte avise l’organe d’exécution lorsqu’elle renonce à son congé à
-
-l’étranger ou le reporte. L’organe d’exécution annule le congé à l’étranger lorsqu’il
-ne débute pas dans les deux mois qui suivent le début du congé autorisé.162
-2 La personne astreinte qui est en congé à l’étranger indique à l’organe d’exécution
-
-une adresse de notification en Suisse.163
 Art. 51
 
 Retour en Suisse
 (art. 24 LSC)
 
-1 La personne astreinte avise l’organe d’exécution de sa prise de domicile en Suisse
+1 La personne astreinte avise le CIVI de sa prise de domicile en Suisse dans les
 
-dans les quatorze jours.164
-2 L’organe d’exécution annule le congé à l’étranger. Il en avise, si nécessaire, les
+quatorze jours.164
+2 Le CIVI annule le congé à l’étranger. Il en avise, si nécessaire, les autorités compé-
 
-autorités compétentes en matière de taxe d’exemption du canton du dernier domicile
-de la personne astreinte.165
+tentes en matière de taxe d’exemption du canton du dernier domicile de la personne
+astreinte.165
 3 A son retour, la personne astreinte accomplit la totalité du service civil ordinaire
 
 non effectué. Lorsque le congé à l’étranger a duré plus de six ans, le total de la durée
@@ -2492,10 +2468,10 @@ congé à l’étranger.
 
 rement en Suisse n’a pas l’obligation de s’annoncer et son autorisation de congé à
 l’étranger n’est pas annulée si la durée de son séjour en Suisse ne dépasse pas trois
-mois. Lorsque cela se justifie, l’organe d’exécution peut prolonger ce délai jusqu’à
-six mois à la demande de la personne concernée. Il communique la prolongation aux
-autorités compétentes en matière de taxe d’exemption du dernier canton de domicile
-de la personne astreinte.166
+mois. Lorsque cela se justifie, le CIVI peut prolonger ce délai jusqu’à six mois à la
+demande de la personne concernée. Il communique la prolongation aux autorités
+compétentes en matière de taxe d’exemption du dernier canton de domicile de la
+personne astreinte.166
 
 Section 8
 
@@ -2505,43 +2481,33 @@ Art. 52
 1 La personne astreinte vivant à l’étranger au bénéfice d’une autorisation de congé
 
 n’accomplit pas de service civil ordinaire en Suisse.
-161
-162
-163
-164
-165
-166
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-824.01
-
-Service civil. O
-
 2 Sont toutefois tenues d’accomplir leur service civil ordinaire les personnes astrein-
 
 tes qui:
+
+164
+
 a.
 
 vivent à l’étranger dans les régions frontalières mais travaillent en Suisse
-(art. 48, al. 4) ou
+(art. 48, al. 4), ou
 
 b.
 
 vivent à l’étranger sans l’autorisation de congé requise (art. 48, al. 5).
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+165 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+166 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+34
+
+824.01
+
+Service civil. O
 
 Section 9
 
@@ -2585,18 +2551,34 @@ j.
 
 les jours de vacances au sens de l’art. 72;
 
+k.172 la participation à des examens médicaux en vue d’une affectation à
+l’étranger au sens de l’art. 76b, al. 1, let. a;
+l.173 la participation à un test d’aptitude.174
+
 167
 168
+169
+170
+171
+172
+173
+174
 
 Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
-169 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
-170 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
-171 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 35
 
@@ -2604,66 +2586,37 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 
 Travail d’intérêt général
 
-k.172 la participation à des examens médicaux en vue d’une affectation à
-l’étranger au sens de l’art. 76b, al. 1, let. a;
-l.173 la participation à un test d’aptitude.174
-2 L’organe d’exécution ne prend en compte que les prestations qui sont accomplies
+2 Le CIVI ne prend en compte que les prestations qui sont accomplies dans le cadre
 
-dans le cadre d’une période d’affectation à laquelle la personne en service a été convoquée.
+d’une période d’affectation à laquelle la personne en service a été convoquée.
 3 Pour les périodes d’affectation d’une durée totale de moins de 26 jours ou dont le
 
-solde est de moins de 26 jours, l’organe d’exécution prend en compte au maximum
-le nombre de jours chômés fixés à l’annexe 2, ch. 1, que la période d’affectation
-compte des jours fériés ou non.175
+solde est de moins de 26 jours, le CIVI prend en compte au maximum le nombre de
+jours chômés fixés à l’annexe 2, ch. 1, que la période d’affectation compte des jours
+fériés ou non.175
 4 La prise en compte des jours de service s’effectue par jours entiers.
 5 La participation de la personne en service, sur convocation, à un cours d’initiation
 
 en prévision d’une période d’affectation peut avoir lieu par heures, en dehors des
 heures de cours et en dehors d’une période d’affectation du service civil; dans ce
-cas, l’organe d’exécution prend en compte, au titre de l’accomplissement du service
-civil, un jour de service pour huit heures de cours suivies.176
+cas, le CIVI prend en compte, au titre de l’accomplissement du service civil, un jour
+de service pour huit heures de cours suivies.176
 Art. 54
 
 Jours d’absence pour cause de maladie ou d’accident pris en compte
 (art. 24 LSC)
 
-1 Pour trente jours d’affectation, l’organe d’exécution prend en compte au titre de
+1 Pour
 
+trente jours d’affectation, le CIVI prend en compte au titre de
 l’accomplissement du service civil six jours au plus d’absence pour cause de maladie ou d’accident.
-2 Pour les périodes d’affectation plus courtes et les portions de 30 jours, l’organe
+2 Pour les périodes d’affectation plus courtes et les portions de 30 jours, le CIVI
 
-d’exécution prend en compte au maximum le nombre de jours d’absence prévu à
-l’annexe 2, ch. 2.177
+prend en compte au maximum le nombre de jours d’absence prévu à l’annexe 2, ch.
+2.177
 3 Les jours pendant lesquels la personne en service n’est que partiellement capable
 
 de travailler ne valent pas comme jours d’absence.
-
-172
-173
-174
-175
-176
-177
-
-36
-
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-824.01
-
-Service civil. O
-
 Art. 55
 
 Excédent de jours d’absence ou de vacances
@@ -2673,10 +2626,27 @@ Excédent de jours d’absence ou de vacances
 
 maladie ou d’accident et de jours de vacances qui correspond à la durée planifiée de
 sa période d’affectation.
-2 Lorsque l’organe d’exécution interrompt la période d’affectation de manière antici-
+2 Lorsque le CIVI interrompt la période d’affectation de manière anticipée, il ne
 
-pée, il ne prend en compte au titre de l’accomplissement du service civil que le nombre de jours d’absence et de jours de vacances qui sont dus selon la durée de la
-prestation effectivement accomplie.
+prend en compte au titre de l’accomplissement du service civil que le nombre de
+jours d’absence et de jours de vacances qui sont dus selon la durée de la prestation
+effectivement accomplie.
+
+175
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+176 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+177 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+36
+
+824.01
+
+Service civil. O
+
 Art. 56
 
 Jours de service non pris en compte
@@ -2688,7 +2658,7 @@ a.178 …
 b.179 les entretiens individuels auprès d’établissements d’affectation potentiels;
 c.
 
-les entretiens auprès de l’organe d’exécution;
+les entretiens auprès du CIVI;
 
 d.180 les jours de travail et les jours de cours d’introduction pendant lesquels la
 personne en service a congé;
@@ -2717,36 +2687,43 @@ la participation à des actes d’instruction en rapport avec une procédure dis
 
 l.
 
-les visites médicales ayant lieu sur convocation de l’organe d’exécution en
-dehors d’une période d’affectation;
-
-178
-179
-
-Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-180 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-181 Abrogée par le ch. I de l’O du 28 sept. 1998, avec effet au 1er nov. 1998 (RO 1998 2519).
-182 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-37
-
-824.01
-
-Travail d’intérêt général
+les visites médicales ayant lieu sur convocation du CIVI en dehors d’une période d’affectation;
 
 m.183 les rendez-vous nécessaires pour les mesures préventives visées à
 l’art. 76b, al. 1, let. b;
 n.184 la journée d’introduction.
 2 Si la personne en service est momentanément incapable de travailler pour cause de
 
-maladie ou d’accident pendant un congé, l’organe d’exécution prend en compte les
-jours d’incapacité de travail dans le cadre des jours d’absence au sens de l’art. 54, au
-titre de l’accomplissement du service civil.
+maladie ou d’accident pendant un congé, le CIVI prend en compte les jours
+d’incapacité de travail dans le cadre des jours d’absence au sens de l’art. 54, au titre
+de l’accomplissement du service civil.
+178
+179
+180
+181
+182
+183
+184
+
+Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Abrogée par le ch. I de l’O du 28 sept. 1998, avec effet au 1er nov. 1998 (RO 1998 2519).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+37
+
+824.01
 Art. 56a185
+
+Travail d’intérêt général
 
 Vacances annuelles
 (art. 24 LSC)
@@ -2759,9 +2736,9 @@ Art. 57
 Communication des jours pris en compte
 (art. 24 LSC)
 
-L’organe d’exécution communique à la personne en service et à l’établissement
-d’affectation les jours qu’il n’a pas pris en compte. Dans les trente jours, la personne
-en service peut exiger une décision susceptible de recours.
+Le CIVI communique à la personne en service et à l’établissement d’affectation les
+jours qu’il n’a pas pris en compte. Dans les trente jours, la personne en service peut
+exiger une décision susceptible de recours.
 
 Section 10
 
@@ -2780,34 +2757,9 @@ Art. 59
 Conseil
 (art. 26, al. 1, LSC; art. 13 LAS)187
 
-1 Au besoin, l’organe d’exécution adresse la personne astreinte ayant besoin d’aide
+1 Au besoin, le CIVI adresse la personne astreinte ayant besoin d’aide aux organes
 
-aux organes spécialisés publics ou privés.188
-183
-184
-185
-186
-187
-188
-
-38
-
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
-ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-824.01
-
-Service civil. O
-
+spécialisés publics ou privés.188
 2 A sa demande, il conseille la personne astreinte pour les questions juridiques qui se
 
 posent en relation avec l’exécution du service civil.
@@ -2818,6 +2770,31 @@ l’assistance sociale d’une personne en service qui accomplit son affectation
 son canton de domicile, lorsque la visite à l’autorité d’aide sociale impliquerait que
 la personne en service soit absente plus d’un jour de travail de l’établissement
 d’affectation.190
+
+185
+186
+187
+188
+189
+190
+
+38
+
+Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
+ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+
+824.01
+
+Service civil. O
+
 Art. 59a191
 Art. 60192
 Art. 60a193
@@ -2848,29 +2825,6 @@ le plus équitablement possible entre les membres du groupe.
 d’affectation tient compte de la charge additionnelle résultant de l’accomplissement
 des tâches supplémentaires.
 
-189
-190
-191
-192
-193
-194
-
-Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O
-du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-Abrogé par le ch. I de l’O du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3083).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-39
-
-824.01
-
-Travail d’intérêt général
-
 Section 2
 
 Droits envers l’établissement d’affectation
@@ -2883,7 +2837,22 @@ Prise en considération d’obligations religieuses
 Lorsqu’il fixe le temps de travail et de repos, l’établissement d’affectation tient
 compte des obligations religieuses de la personne en service, dans la même mesure
 que pour ses employés.
+
+191
+
+Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O
+du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+192 Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+193 Abrogé par le ch. I de l’O du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3083).
+194 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+39
+
+824.01
 Art. 64
+
+Travail d’intérêt général
 
 Compensation des heures supplémentaires
 (art. 28, al. 4, LSC)
@@ -2915,22 +2884,6 @@ Logement
 Si l’établissement d’affectation n’est pas en mesure de loger la personne en service,
 il lui propose un logement externe acceptable et prend en charge les coûts effectifs
 documentés.
-
-195
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-196 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-197 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-40
-
-824.01
-
-Service civil. O
-
 Art. 67198
 
 Indemnité pour les frais de déplacement
@@ -2945,6 +2898,24 @@ des transports publics, sur la base de l’offre la moins chère.
 
 alors que l’établissement d’affectation lui a proposé un logement acceptable plus
 proche du lieu de l’affectation. L’établissement d’affectation rembourse à la personne en service les frais effectifs documentés du trajet quotidien aller et retour entre
+
+195
+
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+196 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+197 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+198 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+40
+
+824.01
+
+Service civil. O
+
 le logement privé et le lieu de l’affectation lorsque le logement proposé se situe
 nettement plus loin que le logement privé.
 3 Si la personne en service utilise un abonnement, l’établissement d’affectation lui
@@ -2967,8 +2938,7 @@ Frais en relation avec le service civil accompli à l’étranger
 
 Dans le cadre des affectations à l’étranger, l’établissement d’affectation prend en
 charge les frais qui sont nécessaires en rapport avec l’accomplissement des tâches et
-qu’il fournit aussi usuellement à ses propres employés. L’organe d’exécution règle
-les détails.
+qu’il fournit aussi usuellement à ses propres employés. Le CIVI règle les détails.
 Art. 69
 
 Exclusion d’autres prestations
@@ -2980,22 +2950,6 @@ visant à étendre ou réduire les prestations prévues par l’art. 29 LSC est 
 2 L’établissement d’affectation ne fournit de prestations en espèces dépassant le
 
 cadre de l’art. 29 LSC ni à la personne en service ni à ses proches, à moins qu’il ne
-
-198
-
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-199 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-200 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-
-41
-
-824.01
-
-Travail d’intérêt général
-
 s’agisse de prestations en espèces remplaçant des prestations en nature qui n’ont pas
 été touchées (art. 65, al. 2).201
 3 La personne en service rembourse à l’établissement d’affectation les prestations
@@ -3005,9 +2959,25 @@ code des obligations (CO)202.
 4 Les prestations pécuniaires que la personne en service a versées à l’établissement
 d’affectation à titre de don ou à titre analogue pendant la durée de son affectation
 doivent lui être remboursées intégralement. Toute promesse de don ou d’action
+
+199
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+200 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+201 Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
+(RO 1998 2519).
+202 RS 220
+
+41
+
+824.01
+
+Travail d’intérêt général
+
 analogue faite par la personne en service à l’établissement d’affectation dans le
 cadre du plan d’affectation ou pendant la durée de son affectation est nulle.203
-
 Art. 70
 
 Congé
@@ -3016,7 +2986,7 @@ a. Procédure
 
 1 Le congé est accordé à la demande de la personne en service par l’établissement
 
-d’affectation ou par l’organe d’exécution dans la convocation.
+d’affectation ou par le CIVI dans la convocation.
 2 La personne en service dépose sa demande de congé par écrit et y joint les moyens
 
 de preuve éventuels.
@@ -3026,7 +2996,7 @@ de preuve éventuels.
 ce congé disparaît.206
 5 L’établissement d’affectation joint la demande de congé acceptée à l’annonce des
 
-jours de service destinée à l’organe d’exécution.207
+jours de service destinée au CIVI.207
 Art. 71
 
 b. Directives pour la décision
@@ -3035,18 +3005,6 @@ b. Directives pour la décision
 1 L’établissement d’affectation accorde à la personne en service trois jours de congé
 
 au plus dans les cas suivants:
-
-201
-202
-203
-204
-205
-206
-207
-208
-
-42
-
 a.
 
 en cas de décès ou de maladie grave d’un parent proche;
@@ -3054,25 +3012,6 @@ en cas de décès ou de maladie grave d’un parent proche;
 b.
 
 lorsqu’elle se marie;
-
-Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
-(RO 1998 2519).
-RS 220
-Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
-(RO 1998 2519).
-Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
-(RO 1998 2519).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-824.01
-
-Service civil. O
 
 c.
 
@@ -3084,8 +3023,38 @@ d.209 pour passer un examen de formation professionnelle qui ne peut être repor
 a.210 …
 b.
 
+203
+204
+205
+206
+207
+208
+209
+210
+
+42
+
 s’inscrire dans une école ou y recevoir une information préalable lorsque la
 présence de la personne en service est absolument nécessaire;
+
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
+(RO 1998 2519).
+Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
+(RO 1998 2519).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+
+824.01
+
+Service civil. O
 
 c.
 
@@ -3101,13 +3070,15 @@ pour les démarches urgentes que la personne en service ne peut effectuer ni
 pendant son temps libre ni dans le cadre de l’horaire libre;
 
 b.211 pour d’autres motifs importants au cas où le refus de sa demande serait insupportable pour la personne en service ou pour son employeur.
-4 Si l’établissement d’affectation veut accorder un congé plus long, il demande à
-l’organe d’exécution de lui en déléguer la compétence.212
+4 Si l’établissement d’affectation veut accorder un congé plus long, il demande au
+
+CIVI de lui en déléguer la compétence.212
 5 Lorsque son exploitation le permet, l’établissement d’affectation peut accorder à la
 
 personne en service un congé pour la formation professionnelle ou continue à la
 condition qu’elle rattrape l’absence qui dépasse deux heures par semaine. Il doit
-toutefois demander l’avis de l’organe d’exécution lorsque la formation professionnelle ou continue est régulière.
+toutefois demander l’avis du CIVI lorsque la formation professionnelle ou continue
+est régulière.
 Art. 72
 
 Jours de vacances
@@ -3119,18 +3090,23 @@ en service a droit à 8 jours de vacances pour les 180 premiers jours, puis à 2
 par période de 30 jours d’affectation supplémentaires.214
 2 …215
 3 Les jours de vacances qui ne sont pas pris sont perdus sans indemnité.
+4 Si la période d’affectation ininterrompue a lieu dans plusieurs établissements
+d’affectation, la personne en service répartit ses jours de vacances en proportion du
+temps qu’elle a passé dans chacun d’eux.216
+5 Si une personne astreinte veut prolonger une affectation de moins de 180 jours de
 
-209
-210
+façon à avoir droit à des jours de vacances et si elle veut simultanément changer
+d’établissement d’affectation, le CIVI lui accorde la prolongation seulement si les
+établissements d’affectation s’accordent sur la répartition des jours de vacances.217
+
 211
 212
 213
 214
 215
+216
+217
 
-Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
@@ -3140,6 +3116,10 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 43
 
@@ -3147,14 +3127,6 @@ Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 
 
 Travail d’intérêt général
 
-4 Si la période d’affectation ininterrompue a lieu dans plusieurs établissements
-d’affectation, la personne en service répartit ses jours de vacances en proportion du
-temps qu’elle a passé dans chacun d’eux.216
-5 Si une personne astreinte veut prolonger une affectation de moins de 180 jours de
-
-façon à avoir droit à des jours de vacances et si elle veut simultanément changer
-d’établissement d’affectation, l’organe d’exécution lui accorde la prolongation seulement si les établissements d’affectation s’accordent sur la répartition des jours de
-vacances.217
 Art. 73
 
 Vacances annuelles
@@ -3174,7 +3146,7 @@ Art. 75220
 Obligation de s’annoncer a. contrôle des données221
 (art. 32 LSC)
 
-1 La personne astreinte communique sans délai à l’organe d’exécution, notamment:
+1 La personne astreinte communique sans délai au CIVI, notamment:
 
 a.
 
@@ -3190,22 +3162,30 @@ sa profession et ses changements d’activité professionnelle;
 
 d.222 ….
 2 …223
+3 Les personnes astreintes qui ne sont pas atteignables à l’adresse annoncée pendant
 
-216
-217
+plus de six mois communiquent au CIVI une adresse en Suisse à laquelle seront
+envoyées les notifications.
+4 Le CIVI peut prendre les mesures nécessaires pour découvrir le lieu de domicile et
+
+de résidence d’une personne astreinte.
+5 Il communique toute modification des données d’identité au cdmt Instr.224
+6 Les al. 1, let. a et b, 3 et 4 sont applicables par analogie aux personnes qui ont été
+
+exclues du service civil en vertu de l’art. 12 LSC jusqu’à la fin de l’année au cours
+de laquelle elles sont libérées du service civil.225
+
 218
 219
 220
 221
 222
 223
+224
+225
 
 44
 
-Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 Abrogés par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
 Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
@@ -3214,32 +3194,24 @@ Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1e
 (RO 2008 4877).
 Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
 Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
+miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 
 824.01
 
 Service civil. O
 
-3 Les personnes astreintes qui ne sont pas atteignables à l’adresse annoncée pendant
-
-plus de six mois communiquent à l’organe d’exécution une adresse en Suisse à
-laquelle seront envoyées les notifications.
-4 L’organe d’exécution peut prendre les mesures nécessaires pour découvrir le lieu
-
-de domicile et de résidence d’une personne astreinte.
-5 Il communique toute modification des données d’identité au cdmt Instr.224
-6 Les al. 1, let. a et b, 3 et 4 sont applicables par analogie aux personnes qui ont été
-
-exclues du service civil en vertu de l’art. 12 LSC jusqu’à la fin de l’année au cours
-de laquelle elles sont libérées du service civil.225
 Art. 76
 
 b. incapacité de travail
 (art. 32 LSC)
 
-1 La personne astreinte communique sans délai à l’organe d’exécution son impossi-
+1 La personne astreinte communique sans délai au CIVI son impossibilité d’obéir à
 
-bilité d’obéir à une convocation pour raisons de santé. Elle joint à sa communication
-un certificat médical.
+une convocation pour raisons de santé. Elle joint à sa communication un certificat
+médical.
 2 La personne en service annonce sans délai à l’établissement d’affectation toute
 
 atteinte à sa capacité de travail pour cause de maladie ou d’accident.226
@@ -3248,47 +3220,20 @@ atteinte à sa capacité de travail pour cause de maladie ou d’accident.226
 dans les trois jours. Le choix du médecin est libre. Si l’affectation dure plus d’un
 jour, la personne en service ne doit présenter un certificat médical que si l’atteinte à
 sa capacité de travail dure plus d’un jour.227
-4 L’établissement d’affectation avise immédiatement l’organe d’exécution lorsque la
+4 L’établissement d’affectation avise immédiatement le CIVI lorsque la durée pro-
 
-durée probable de l’incapacité de travail dépasse cinq jours.228
+bable de l’incapacité de travail dépasse cinq jours.228
 5 Il joint le certificat médical à la prochaine annonce des jours de service qu’il com-
 
-munique à l’organe d’exécution.
+munique au CIVI.
 Art. 76a229
 
 c. atteinte à la santé de la personne en service
 (art. 32 LSC)
 
-Au début de chaque période d’affectation, la personne en service annonce à l’organe
-d’exécution toute atteinte à sa santé ou à sa capacité de travail. Elle joint à cette
-annonce un certificat médical.
-
-224
-225
-226
-227
-228
-229
-
-Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-Nouvelle teneur selon le ch. II 7 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4877).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
-ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-
-45
-
-824.01
-
-Travail d’intérêt général
-
+Au début de chaque période d’affectation, la personne en service annonce au CIVI
+toute atteinte à sa santé ou à sa capacité de travail. Elle joint à cette annonce un
+certificat médical.
 Art. 76b230
 
 Mesures médicales avant les affectations à l’étranger
@@ -3307,9 +3252,33 @@ b.
 applique les mesures préventives prescrites par le service spécialisé, telles
 que la vaccination et la prise de médicaments.
 
-2 L’organe d’exécution détermine le service spécialisé chargé de l’examen et de la
+2 Le CIVI détermine le service spécialisé chargé de l’examen et de la prescription
 
-prescription des mesures préventives.
+des mesures préventives.
+
+226
+227
+228
+229
+230
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le
+ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+45
+
+824.01
+
+Travail d’intérêt général
+
 3 Il peut également ordonner les mesures visées à l’al. 1 pour les personnes astreintes
 
 qui souhaitent accomplir une affectation à l’étranger dans un autre domaine
@@ -3319,9 +3288,10 @@ Art. 77231
 Obligation de fournir des renseignements
 (art. 32 LSC)
 
-La personne astreinte collabore à l’établissement des statistiques par l’organe d’exécution, ainsi qu’aux mesures de contrôle des résultats. Les personnes qui ont déposé
-une demande d’admission sont aussi soumises à cette obligation dans le cadre de la
-journée d’introduction.
+La personne astreinte collabore à l’établissement des statistiques par le CIVI, ainsi
+qu’aux mesures de contrôle des résultats. Les personnes qui ont déposé une demande
+d’admission sont aussi soumises à cette obligation dans le cadre de la journée
+d’introduction.
 
 Section 4232 Initiation et formation233
 Art. 77a234
@@ -3334,32 +3304,6 @@ L’établissement d’affectation transmet, sur la base d’un programme d’in
 les connaissances pratiques et les capacités dont la personne en service a besoin pour
 effectuer correctement et de manière rentable les activités mentionnées dans la
 convocation, sans causer de dommages.
-
-230
-231
-232
-233
-234
-235
-
-46
-
-Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-824.01
-
-Service civil. O
-
 Art. 79
 
 Frais d’initiation à la charge de l’établissement d’affectation
@@ -3372,22 +3316,54 @@ la personne en service dont il va disposer.237
 
 mais au maximum 833 francs par personne astreinte, si l’établissement d’affectation
 n’est pas en mesure de transmettre lui-même les connaissances spécifiques nécessaires.238
+231
+232
+233
+234
+235
+236
+237
+238
+
+46
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+824.01
+
+Service civil. O
+
 3 L’établissement d’affectation qui souhaite obtenir une aide de la Confédération
 
-doit déposer une demande motivée auprès de l’organe d’exécution suffisamment tôt
-avant l’établissement de la convocation. Si la demande ne parvient à l’organe
-d’exécution qu’après le début de l’initiation sans justification particulière, la Confédération ne prend pas en charge les frais d’initiation qui ont déjà été engagés.239
-4 L’organe d’exécution peut assortir de charges et de conditions la décision de pren-
+doit déposer une demande motivée auprès du CIVI suffisamment tôt avant
+l’établissement de la convocation. Si la demande ne parvient au CIVI qu’après le
+début de l’initiation sans justification particulière, la Confédération ne prend pas en
+charge les frais d’initiation qui ont déjà été engagés.239
+4 Le CIVI peut assortir de charges et de conditions la décision de prendre en charge
 
-dre en charge les frais.
+les frais.
 Art. 80240
 
-Cours de formation organisés par l’organe d’exécution
+Cours de formation organisés par le CIVI
 (art. 36, al. 2, let. a, et 3, et 37, al. 1, LSC)
 
-1 L’organe d’exécution organise des cours de formation spécifiques à une affectation
+1 Le CIVI organise des cours de formation spécifiques à une affectation sur les
 
-sur les thèmes suivants:
+thèmes suivants:
 a.
 
 communication et accompagnement;
@@ -3428,30 +3404,8 @@ sécurité lors d’affectations à l’étranger.
 
 a.
 
-236
-237
-238
-239
-240
-
 s’ils sont de meilleure qualité ou moins coûteux que l’initiation assurée par
 les établissements d’affectation;
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-47
-
-824.01
-
-Travail d’intérêt général
 
 b.
 
@@ -3466,10 +3420,23 @@ pour la maîtrise de catastrophes et de situations d’urgence et le rétablisse
 
 appel à du personnel externe qualifié.
 4 Il assure un système complet de gestion de la qualité de la formation.
-5 Les cours de formation de l’organe d’exécution ne dispensent pas l’établissement
+5 Les cours de formation du CIVI ne dispensent pas l’établissement d’affectation
 
-d’affectation d’initier la personne en service conformément à l’art. 78.
+d’initier la personne en service conformément à l’art. 78.
 6 La Confédération verse jusqu’à 3000 francs par participant et par cours.
+
+239
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+240 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+47
+
+824.01
+
+Travail d’intérêt général
 
 Art. 81241
 
@@ -3479,9 +3446,9 @@ Participation aux cours
 1 Quiconque accomplit un service civil suit les cours de formation inscrits dans les
 
 cahiers des charges lorsque les conditions de l’art. 81a sont remplies.
-2 L’organe d’exécution peut dispenser la personne astreinte des cours de formation
+2 Le CIVI peut dispenser la personne astreinte des cours de formation dans les cas
 
-dans les cas suivants:
+suivants:
 a.
 
 la personne astreinte en a fait la demande et peut justifier d’une formation
@@ -3505,9 +3472,6 @@ subséquentes
 1 Quiconque accomplit une affectation d’une durée de 54 jours au moins dans les
 
 soins ou l’accompagnement suit les cours suivants:
-
-241
-
 a.
 
 avant ou au début de l’affectation, le cours de cinq jours mentionné à
@@ -3518,17 +3482,6 @@ b.
 pendant les quatre premières semaines de l’affectation, un cours de cinq
 jours sur l’un des thèmes mentionnés à l’art. 80, al. 1, let. b à f, déterminé en
 fonction du cahier des charges.
-
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-242 Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le
-ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-
-48
-
-824.01
-
-Service civil. O
 
 2 Si l’affectation dure 180 jours au moins, la personne en service suit au surplus un
 
@@ -3541,13 +3494,26 @@ tard deux mois avant la fin de l’affectation.
 domaine d’activité «protection de la nature et de l’environnement, entretien du
 paysage et forêt» suit le cours de cinq jours visé à l’art. 80, al. 1, let. g, pendant les
 quatre premières semaines de l’affectation.
-4 Si l’organe d’exécution ne peut pas proposer suffisamment de places de cours
+4 Si le CIVI ne peut pas proposer suffisamment de places de cours pendant la pé-
 
-pendant la période optimale, les personnes en service peuvent aussi suivre le cours
-plus tôt ou plus tard.
+riode optimale, les personnes en service peuvent aussi suivre le cours plus tôt ou
+plus tard.
 5 L’utilisation d’une tronçonneuse n’est autorisée qu’à condition d’avoir suivi le
 
 cours de deux jours visé à l’art. 80, al. 1, let. h.
+241
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+242 Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le
+ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+
+48
+
+824.01
+
+Service civil. O
+
 6 Quiconque
 
 souhaite accomplir une affectation à l’étranger dans le domaine
@@ -3555,9 +3521,9 @@ d’activité «coopération au développement et aide humanitaire» suit au pr�
 cours d’une durée de deux à cinq jours visé à l’art. 80, al. 1, let. i, pour autant que la
 situation en matière de sécurité sur le lieu de l’affectation l’exige.
 
-7 L’organe d’exécution peut autoriser les personnes en service à suivre la formation
+7 Le CIVI peut autoriser les personnes en service à suivre la formation d’auxiliaire
 
-d’auxiliaire de santé de la Croix-Rouge suisse dans les cas suivants:
+de santé de la Croix-Rouge suisse dans les cas suivants:
 a.
 
 l’établissement d’affectation le souhaite expressément et l’affectation dure
@@ -3570,30 +3536,16 @@ Art. 82244
 Frais de conception des programmes
 (art. 37, al. 2, let. a, LSC)
 
-1 Lorsque l’organe d’exécution déclare qu’un programme de cours élaboré par un
+1 Lorsque le CIVI déclare qu’un programme de cours élaboré par un établissement
 
-établissement d’affectation ou par un tiers pour d’autres cours de formation que ceux
-proposés par l’organe d’exécution fait référence, la Confédération peut prendre en
-charge jusqu’à 75 % des frais des travaux de conception du programme qui ont été
-effectués sans mandat de l’organe d’exécution.
-2 L’organe d’exécution peut donner lui-même des mandats de concevoir des pro-
+d’affectation ou par un tiers pour d’autres cours de formation que ceux proposés par
+le CIVI fait référence, la Confédération peut prendre en charge jusqu’à 75 % des
+frais des travaux de conception du programme qui ont été effectués sans mandat du
+CIVI.
+2 Le CIVI peut donner lui-même des mandats de concevoir des programmes de
 
-grammes de cours qui serviront de base aux cours d’initiation dispensés par les
-établissements d’affectation ou aux cours de formation spécifiques à une affectation.
-La Confédération prend les frais en charge.
-
-243
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-244 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-49
-
-824.01
-
-Travail d’intérêt général
+cours qui serviront de base aux cours d’initiation dispensés par les établissements
+d’affectation ou aux cours de formation spécifiques à une affectation. La Confédération prend les frais en charge.
 
 Section 5
 
@@ -3612,10 +3564,27 @@ elle emprunte les transports publics.245
 3 La personne en service qui n’utilise pas son logement privé durant la période
 
 d’affectation a en outre droit à un voyage hebdomadaire gratuit avec les transports
-publics du lieu de son affectation au lieu de son domicile ou de résidence et retour.247
-4 L’organe d’exécution fixe le nombre des voyages au sens de l’al. 3 en rapport avec
 
-la durée de la période d’affectation.248
+243
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+244 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+245 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+246 Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+
+49
+
+824.01
+
+Travail d’intérêt général
+
+publics du lieu de son affectation au lieu de son domicile ou de résidence et retour.247
+4 Le CIVI fixe le nombre des voyages au sens de l’al. 3 en rapport avec la durée de
+
+la période d’affectation.248
 5 Sur demande, la personne en service reçoit les titres de transport nécessaires.249
 
 Art. 84250
@@ -3623,10 +3592,9 @@ Art. 84250
 Annonce et décompte
 (art. 39 LSC)
 
-1 L’organe d’exécution relève périodiquement auprès des personnes en service les
+1 Le CIVI relève périodiquement auprès des personnes en service les informations
 
-informations concernant les voyages qu’elles ont effectués en application de
-l’art. 83.
+concernant les voyages qu’elles ont effectués en application de l’art. 83.
 2 La Confédération rembourse le montant de ces voyages aux entreprises de trans-
 
 ports publics. Un tarif réduit est appliqué.
@@ -3637,20 +3605,28 @@ Voyages à tarif réduit
 
 Pendant son affectation, la personne en service munie de sa carte de légitimation du
 service civil voyage avec les transports publics à un tarif réduit.
+Art. 86
 
-245
-246
+Frais de transport des bagages
+(art. 39 LSC)
+
+1 La personne astreinte paie les frais de transport des bagages au début et à la fin de
+
+la période d’affectation.
+2 Le CIVI rembourse à la personne astreinte, sur présentation des quittances, les frais
+
+de transport des bagages par les entreprises de transports publics si ces transports
+étaient nécessaires. Il ne prend pas en charge les frais de déménagement.252
+
 247
 248
 249
 250
 251
+252
 
 50
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
@@ -3661,23 +3637,12 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1e
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4877).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 824.01
 
 Service civil. O
-
-Art. 86
-
-Frais de transport des bagages
-(art. 39 LSC)
-
-1 La personne astreinte paie les frais de transport des bagages au début et à la fin de
-
-la période d’affectation.
-2 L’organe d’exécution rembourse à la personne astreinte, sur présentation des quit-
-
-tances, les frais de transport des bagages par les entreprises de transports publics si
-ces transports étaient nécessaires. Il ne prend pas en charge les frais de déménagement.252
 
 Section 6253 Equipement à titre d’identification
 Art. 86a254
@@ -3685,49 +3650,33 @@ Art. 86a254
 Identification des personnes astreintes au service civil
 (art. 40a LSC)
 
-1 L’organe
+1 Le CIVI détermine quels effets d’équipement peuvent être remis gratuitement en
 
-d’exécution détermine quels effets d’équipement peuvent être remis
-gratuitement en propriété aux personnes en service à titre d’identification.
-
+propriété aux personnes en service à titre d’identification.
 2 Le volume des effets d’équipement remis à titre gratuit dépend du nombre de jours
 
 de service civil qui doivent encore être accomplis.
 3 D’autres effets d’équipement supplémentaires peuvent être remis aux personnes
 
 astreintes moyennant un émolument.
-4 L’organe d’exécution édicte des instructions pour l’utilisation et le traitement des
+4 Le
 
-effets d’équipement.
+CIVI édicte des instructions pour l’utilisation et le traitement des effets
+d’équipement.
 Art. 86b
 
 Identification des établissements d’affectation et des
 affectations de groupe
 (art. 15a LSC)
 
-1 L’organe d’exécution peut soutenir les institutions qui souhaitent afficher leur
+1 Le CIVI peut soutenir les institutions qui souhaitent afficher leur reconnaissance en
 
-reconnaissance en tant qu’établissement d’affectation en mettant à leur disposition
-des supports écrits appropriés.
+tant qu’établissement d’affectation en mettant à leur disposition des supports écrits
+appropriés.
 2 Il
 
 veille à ce que les affectations de groupe puissent être identifiées en tant
 qu’affectations de service civil.
-
-252
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-253 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-254 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-
-51
-
-824.01
-
-Travail d’intérêt général
 
 Chapitre 8
 Procédure de reconnaissance des établissements d’affectation255
@@ -3744,6 +3693,24 @@ prévues aux art. 2 à 6 LSC.
 elle démontre au surplus que les cahiers des charges des personnes en service ne
 contiennent que des tâches correspondant aux domaines d’activité visés à l’art. 4,
 al. 1, LSC (art. 42, al. 2bis, LSC).
+
+253
+
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+254 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+255 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+256 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+
+51
+
+824.01
+
+Travail d’intérêt général
+
 3 Elle joint à sa demande les documents suivants:
 
 a.
@@ -3764,8 +3731,8 @@ les cahiers des charges des personnes en service;
 
 e.
 
-l’attestation de son utilité publique; l’organe d’exécution peut libérer de
-cette obligation les institutions de droit public.
+l’attestation de son utilité publique; le CIVI peut libérer de cette obligation
+les institutions de droit public.
 
 4 Les
 
@@ -3800,19 +3767,6 @@ des autorités locales ou de l’organe de direction compétent. L’attestation
 particulier des indications sur l’événement et sur la coordination des affectations du
 service civil avec les autres forces d’intervention, ainsi qu’une estimation de
 l’ampleur de la tâche.
-255
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-256 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-
-52
-
-824.01
-
-Service civil. O
-
 7 L’al. 6 s’applique également lors d’affectations à la prévention de catastrophes et
 
 de situations d’urgence, pour autant que les mesures prévues se rapportent à un
@@ -3830,7 +3784,7 @@ les affectations qui requièrent une bonne réputation des personnes astreintes;
 
 c.
 
-les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par l’organe d’exécution;
+les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par le CIVI;
 
 d.
 
@@ -3841,10 +3795,17 @@ des charges.
 
 cahier des charges peut contenir des tâches qui ne correspondent pas aux domaines
 d’activité visés à l’art. 4, al. 1, LSC.
+52
+
+824.01
+
+Service civil. O
+
 10 L’institution requérante exprime sa volonté de respecter, en sa qualité d’établissement d’affectation, les droits et obligations définis par la LSC et ses ordonnances
 d’exécution.
-11 L’organe d’exécution peut exiger d’autres documents ou renseignements.
-12 Les personnes compétentes de l’organe d’exécution peuvent visiter les établissements d’affectation.
+11 Le CIVI peut exiger d’autres documents ou renseignements.
+12 Les personnes compétentes du CIVI peuvent visiter les établissements
+d’affectation.
 
 Art. 87a257
 
@@ -3865,27 +3826,12 @@ Art. 88259
 Rejet de la demande de reconnaissance lorsque la demande est suffisante
 (art. 42, al. 3, let. a, LSC)
 
-1 L’organe d’exécution évalue la demande en possibilités d’affectations dans chacun
+1 Le CIVI évalue la demande en possibilités d’affectations dans chacun des secteurs
 
-des secteurs économiques de la région couverte par un centre régional.
+économiques de la région couverte par un centre régional.
 2 Pour l’évaluation de la demande, il se fonde sur l’occupation des postes dont le
 
 cahier des charges est similaire dans un établissement d’affectation comparable.
-257
-
-Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-258 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-259 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-53
-
-824.01
-
-Travail d’intérêt général
-
 3 S’il met en place un programme prioritaire, il peut déroger à l’al. 2.
 
 Art. 89260
@@ -3896,6 +3842,13 @@ Reconnaissance
 1 La décision de reconnaissance comporte notamment:
 
 a.261 les cahiers des charges mentionnant les exigences requises pour le poste;
+
+257
+258
+259
+260
+261
+
 b.
 
 le nombre des places de travail autorisées par cahier des charges;
@@ -3910,14 +3863,31 @@ d.
 une information concernant l’obligation de payer des contributions et sur
 leur montant;
 
+Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+
+53
+
+824.01
 e.
+
+Travail d’intérêt général
 
 la description du poste de la personne habilitée à donner des instructions à la
 personne en service.
 
-2 L’organe d’exécution limite la durée de validité de la décision de reconnaissance
+2 Le CIVI limite la durée de validité de la décision de reconnaissance lorsqu’elle
 
-lorsqu’elle porte sur une affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence ou au rétablissement.262
+porte sur une affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence
+ou au rétablissement.262
 2bis Il limite également la durée de validité de la décision de reconnaissance lorsqu’elle porte sur une affectation à la prévention d’une catastrophe ou d’une situation
 d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.263
 3 Dans la décision de reconnaissance d’un établissement d’affectation, il peut envi-
@@ -3934,22 +3904,30 @@ Reconnaissance d’une institution de la Confédération
 
 1 La reconnaissance d’une institution de la Confédération en qualité d’établissement
 
-d’affectation résulte d’un accord écrit avec l’organe d’exécution.
+d’affectation résulte d’un accord écrit avec le CIVI.
 2 Elle peut être modifiée ou révoquée par accord réciproque.
 
-260
-261
+Art. 91266
+
+Examen de la décision de reconnaissance
+(art. 42 LSC)267
+
+1 Le CIVI peut en tout temps vérifier si la décision de reconnaissance répond aux
+
+conditions légales.
+2 Il peut réclamer des documents et des renseignements à l’établissement d’affec-
+
+tation.
+
 262
 263
 264
 265
+266
+267
 
 54
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
@@ -3958,31 +3936,24 @@ Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er
 (RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
 
 824.01
 
 Service civil. O
 
-Art. 91266
-
-Examen de la décision de reconnaissance
-(art. 42 LSC)267
-
-1 L’organe d’exécution peut en tout temps vérifier si la décision de reconnaissance
-
-répond aux conditions légales.
-2 Il peut réclamer des documents et des renseignements à l’établissement d’affec-
-
-tation.
 Art. 92268
 
 Modification et révocation de la décision de reconnaissance
 (art. 23, al. 1, et 42, LSC)269
 
-1 L’organe d’exécution peut modifier la décision de reconnaissance si l’établisse-
+1 Le CIVI peut modifier la décision de reconnaissance si l’établissement en fait la
 
-ment en fait la demande, lorsque les résultats d’une inspection l’exigent ou qu’un
-cahier des charges ne correspond plus au besoin.
+demande, lorsque les résultats d’une inspection l’exigent ou qu’un cahier des
+charges ne correspond plus au besoin.
 2 Il modifie la décision de reconnaissance si son examen, prévu par l’art. 91, l’exige
 
 ou si le cercle des établissements d’affectation qui ont l’obligation de payer une
@@ -4003,23 +3974,28 @@ c.
 
 ne garantit plus, pour d’autres motifs, l’exécution normale du service civil.272
 
-4bis Si l’organe d’exécution est informé de circonstances qui pourraient entraîner la
-révocation de la reconnaissance, il peut révoquer les convocations à des affectations
-déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.273
+4bis Si le CIVI est informé de circonstances qui pourraient entraîner la révocation de
+la reconnaissance, il peut révoquer les convocations à des affectations déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.273
+4ter Le CIVI procure immédiatement une nouvelle affectation à la personne astreinte
+au service civil concernée par une révocation de la convocation.274
+5 La révocation sera prononcée au moment où toutes les périodes d’affectation en
 
-266
-267
+cours prennent fin.
+6 Le CIVI peut demander des renseignements complémentaires aux autorités canto-
+
+nales de l’emploi et à d’autres institutions spécialisées.
+7 Une institution dont la décision de reconnaissance a été révoquée sur la base de
+
+l’al. 4, let. b ou c, peut présenter une nouvelle demande de reconnaissance en tant
+
 268
 269
 270
 271
 272
 273
+274
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
@@ -4032,6 +4008,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1e
 (RO 2007 3461).
 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
 
 55
 
@@ -4039,20 +4017,6 @@ Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 
 
 Travail d’intérêt général
 
-4ter L’organe
-
-d’exécution procure immédiatement une nouvelle affectation à la
-personne astreinte au service civil concernée par une révocation de la convocation.274
-
-5 La révocation sera prononcée au moment où toutes les périodes d’affectation en
-
-cours prennent fin.
-6 L’organe d’exécution peut demander des renseignements complémentaires aux
-
-autorités cantonales de l’emploi et à d’autres institutions spécialisées.
-7 Une institution dont la décision de reconnaissance a été révoquée sur la base de
-
-l’al. 4, let. b ou c, peut présenter une nouvelle demande de reconnaissance en tant
 qu’établissement d’affectation au plus tôt cinq ans après l’entrée en force de la
 décision de révocation.275
 
@@ -4067,8 +4031,9 @@ Art. 93276
 Inspections; contacts
 (art. 44 LSC)277
 
-1 L’organe d’exécution effectue des inspections dans l’établissement d’affectation; il
-peut en charger des tiers spécialisés.278
+1 Le CIVI effectue des inspections dans l’établissement d’affectation; il peut en
+
+charger des tiers spécialisés.278
 2 Il communique les résultats aux parties en présence dans la mesure où elles sont
 
 concernées.
@@ -4079,40 +4044,12 @@ Art. 94
 Obligation de renseigner; annonce des jours de service effectués
 (art. 45 LSC)
 
-1 A la demande de l’organe d’exécution, l’établissement d’affectation lui fournit tous
+1 A la demande du CIVI, l’établissement d’affectation lui fournit tous les rensei-
 
-les renseignements utiles en relation avec le service civil et lui remet les documents
-nécessaires. Il lui notifie sans délai tous les événements particuliers importants.
+gnements utiles en relation avec le service civil et lui remet les documents nécessaires. Il lui notifie sans délai tous les événements particuliers importants.
+2 Il remet au CIVI l’annonce des jours de service effectués le mois précédent dans
 
-274
-275
-276
-277
-278
-279
-
-56
-
-Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
-Introduit par le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
-(RO 2011 151).
-
-824.01
-
-Service civil. O
-
-2 Il remet à l’organe d’exécution l’annonce des jours de service effectués le mois
-
-précédent dans les cinq jours qui suivent la fin d’une période de décompte.280
+les cinq jours qui suivent la fin d’une période de décompte.280
 Art. 95281
 
 Montant des contributions de l’établissement d’affectation
@@ -4126,14 +4063,44 @@ progressif fixé à l’annexe 2a. Son calcul se fonde sur le taux journalier de
 
 d’affectation ne paie qu’une demi-contribution pendant les
 26 premiers jours d’affectation.
+
+275
+276
+277
+278
+279
+280
+281
+
+56
+
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+Introduit par le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 151).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+
+824.01
+
+Service civil. O
+
 Art. 96282
 
 Non-prélèvement des contributions
 (art. 46, al. 1bis, 2 et 3, LSC)
 
-1 L’organe d’exécution peut renoncer à prélever les contributions, en totalité ou en
+1 Le CIVI peut renoncer à prélever les contributions, en totalité ou en partie, dans les
 
-partie, dans les cas suivants:
+cas suivants:
 a.
 
 l’offre de places d’affectation autorisées dans un domaine d’activité couvre,
@@ -4147,39 +4114,24 @@ dépasse pas 25 000 francs par an;
 c.
 
 la personne en service a été convoquée d’office (art. 31a, al. 4), parce qu’elle
-n’a pas fait le nécessaire pour conclure une convention d’affectation;
-l’organe d’exécution doit être parvenu à la conclusion, sur la base du comportement antérieur de la personne en service, que celle-ci a besoin d’une
-supervision spéciale et que la charge supplémentaire qui en découle est particulièrement lourde pour l’établissement d’affectation;
+n’a pas fait le nécessaire pour conclure une convention d’affectation; le CIVI
+doit être parvenu à la conclusion, sur la base du comportement antérieur de
+la personne en service, que celle-ci a besoin d’une supervision spéciale et
+que la charge supplémentaire qui en découle est particulièrement lourde pour
+l’établissement d’affectation;
 
 d.
 
 la personne en service convoquée est atteinte dans sa santé, pour autant que:
-1. un entretien auprès de l’organe d’exécution ait eu lieu au préalable, et
-2. l’organe d’exécution soit parvenu à la conclusion, après discussion avec
+1. un entretien auprès du CIVI ait eu lieu au préalable, et
+2. le CIVI soit parvenu à la conclusion, après discussion avec
 l’établissement d’affectation, que la personne en service a besoin d’un
 encadrement spécial et que la charge supplémentaire qui en découle est
 particulièrement lourde pour l’établissement d’affectation;
 
 e.283 l’affectation concernée est une affectation à la prévention ou à la maîtrise
 d’une catastrophe ou d’une situation d’urgence ou une affectation au rétablissement.
-2 L’organe d’exécution prélève néanmoins les contributions dans les cas suivants:
-
-280
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-281 Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-282 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-283 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6687).
-
-57
-
-824.01
-
-Travail d’intérêt général
+2 Le CIVI prélève néanmoins les contributions dans les cas suivants:
 
 a.
 
@@ -4191,26 +4143,40 @@ b.
 
 l’établissement d’affectation est une exploitation de pâturages communautaires ou d’estivage qui comporte plusieurs exploitants privés indépendants.
 
-3 L’organe d’exécution détermine le revenu au sens des al. 1, let. b, et 2, let. a, de la
+3 Le CIVI détermine le revenu au sens des al. 1, let. b, et 2, let. a, de la manière
 
-manière suivante: revenu imposable calculé selon la loi fédérale du 14 décembre
-1990 sur l’impôt fédéral direct284, déduction faite de 50 000 francs pour les exploitants mariés, majoré d’un montant de 500 francs pour chaque tranche de 10 000
-francs de fortune imposable selon la dernière taxation fiscale entrée en force. Sont
-déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet d’une
-taxation définitive entrée en force au plus tard au moment du dépôt de la demande.
-Si ces dernières remontent à plus de quatre ans, le calcul se fonde sur la taxation
-provisoire. L’organe d’exécution vérifie l’assujettissement à la contribution lorsque
-la taxation est entrée en force.
+suivante: revenu imposable calculé selon la loi fédérale du 14 décembre 1990 sur
+l’impôt fédéral direct284, déduction faite de 50 000 francs pour les exploitants mariés, majoré d’un montant de 500 francs pour chaque tranche de 10 000 francs de
+fortune imposable selon la dernière taxation fiscale entrée en force. Sont déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet d’une taxation
+définitive entrée en force au plus tard au moment du dépôt de la demande. Si ces
+dernières remontent à plus de quatre ans, le calcul se fonde sur la taxation provi-
+
+282
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+283 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6687).
+284 RS 642.11
+
+57
+
+824.01
+
+Travail d’intérêt général
+
+soire. Le CIVI vérifie l’assujettissement à la contribution lorsque la taxation est
+entrée en force.
 Art. 97
 
 Aide financière en faveur des établissements d’affectation
 (art. 47 LSC)
 
-1 L’organe d’exécution peut octroyer une aide financière lorsque l’établissement
+1 Le CIVI peut octroyer une aide financière lorsque l’établissement d’affectation,
 
-d’affectation, malgré des efforts d’économies attestés, ne peut assurer le financement complet d’un projet dont la réalisation revêt un intérêt particulier pour l’organe
-d’exécution et qui serait compromis sans aide financière. Une aide financière ne peut
-être accordée que pour les projets suivants:
+malgré des efforts d’économies attestés, ne peut assurer le financement complet d’un
+projet dont la réalisation revêt un intérêt particulier pour le CIVI et qui serait compromis sans aide financière. Une aide financière ne peut être accordée que pour les
+projets suivants:
 a.
 
 projets comprenant des travaux concrets dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt»;
@@ -4219,9 +4185,9 @@ b.
 
 projets relevant du domaine d’activité «conservation des biens culturels».285
 
-2 L’établissement d’affectation présente à l’organe d’exécution en temps utile, avant
+2 L’établissement d’affectation présente au CIVI en temps utile, avant le début du
 
-le début du projet, une demande comportant notamment les indications suivantes:286
+projet, une demande comportant notamment les indications suivantes:286
 a.
 
 une description complète du projet;
@@ -4238,27 +4204,10 @@ d.287 la preuve que toutes les autres sources de financement ont été envisagé
 épuisées;
 e.288 un plan financier complet informant également sur les besoins financiers qui
 restent à couvrir.
-284
-285
+3 Le CIVI soumet la demande à l’examen du service compétent de la Confédération
 
-RS 642.11
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-286 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1897).
-287 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-
-58
-
-824.01
-
-Service civil. O
-
-3 L’organe d’exécution soumet la demande à l’examen du service compétent de la
-
-Confédération ou du canton concerné. Ce service évalue, à l’intention de l’organe
-d’exécution, la nécessité, l’opportunité et la rentabilité du projet proposé.
+ou du canton concerné. Ce service évalue, à l’intention du CIVI, la nécessité,
+l’opportunité et la rentabilité du projet proposé.
 4 Par son aide financière, la Confédération contribue à assurer le financement suffi-
 
 sant du projet. Cette aide est accordée au maximum jusqu’à concurrence du montant
@@ -4267,23 +4216,40 @@ des frais causés par la participation de personnes en service au projet.
 
 approuvé, au moyen d’un forfait par jour de service avec un plafonnement des coûts.
 L’aide financière ne peut pas dépasser la moitié des coûts budgétés du projet pris en
+
+285
+
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+286 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1897).
+287 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+288 Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+58
+
+824.01
+
+Service civil. O
+
 compte. Les coûts du projet survenus avant le dépôt de la demande ne sont pas pris
 en compte.289
 6 Le paiement s’effectue sur la base des jours de service accomplis.290
-7 L’établissement
+7 L’établissement d’affectation établit régulièrement à l’intention du CIVI un rapport
 
-d’affectation établit régulièrement à l’intention de l’organe
-d’exécution un rapport sur le déroulement du projet. Une fois le projet terminé, il lui
-présente un rapport final et un décompte final.291
+sur le déroulement du projet. Une fois le projet terminé, il lui présente un rapport
+final et un décompte final.291
 Art. 97a292
 
 Matériel remis en prêt à des établissements d’affectation pour
 leur identification
 (art. 40a LSC)
 
-1 L’organe d’exécution peut remettre des tableaux signalétiques en prêt à tous les
+1 Le CIVI peut remettre des tableaux signalétiques en prêt à tous les établissements
 
-établissements d’affectation.
+d’affectation.
 2 Il peut remettre le matériel de prêt suivant aux établissements d’affectation à titre
 
 d’identification lorsqu’il s’agit d’affectations de groupe:
@@ -4305,31 +4271,8 @@ mation spécifiques que doivent comporter les tableaux signalétiques et les col
 d’information.
 4 Le matériel remis en prêt demeure propriété de la Confédération. Les établisse-
 
-ments d’affectation veillent à leur entretien. En cas de besoin, l’organe d’exécution
-peut fournir du matériel de remplacement.
-288
-289
-290
-291
-292
-
-Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
-de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016.
-Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1101).
-
-59
-
-824.01
-
-Travail d’intérêt général
-
+ments d’affectation veillent à leur entretien. En cas de besoin, le CIVI peut fournir
+du matériel de remplacement.
 5 Les établissements d’affectation mettent à disposition des personnes en service des
 
 vêtements de pluie en prêt et les reprennent à la fin de l’affectation.
@@ -4337,10 +4280,25 @@ vêtements de pluie en prêt et les reprennent à la fin de l’affectation.
 
 matériel en prêt que pour accomplir des activités dans le cadre du service civil; il
 leur est interdit de le vendre ou de le mettre en gage.
-7 L’organe d’exécution édicte des instructions relatives à la restitution du matériel de
+7 Le CIVI édicte des instructions relatives à la restitution du matériel de prêt.
 
-prêt.
+289
+
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+290 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+291 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I
+de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016.
+292 Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1101).
+
+59
+
+824.01
 Art. 98293
+
+Travail d’intérêt général
 
 Institutions de la Confédération en qualité d’établissements
 d’affectation
@@ -4349,10 +4307,9 @@ d’affectation
 1 L’art. 47 LSC n’est pas applicable à l’établissement d’affectation qui est une insti-
 
 tution de la Confédération.
-2 L’organe
+2 Le CIVI peut faire des recommandations à un tel établissement d’affectation et en
 
-d’exécution peut faire des recommandations à un tel établissement
-d’affectation et en informer l’autorité supérieure de ce dernier.
+informer l’autorité supérieure de ce dernier.
 
 Section 2
 
@@ -4381,26 +4338,36 @@ l’encontre de la personne en service.296
 5 Il informe la personne en service sur la mesure dans laquelle les tiers peuvent faire
 
 usage du droit de donner des instructions qui leur a été délégué.297
+6 Les tiers bénéficiant de la délégation du droit de donner des instructions ne sont
+
+pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.298
+
 293
+294
+295
+296
+297
+298
+
+60
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
-294 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
-295 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
-296 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
-
-60
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
 
 824.01
 
 Service civil. O
 
-6 Les tiers bénéficiant de la délégation du droit de donner des instructions ne sont
-
-pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.298
 Art. 99a299
 
 Droit de donner des instructions lors d’affectations en groupe
@@ -4418,13 +4385,11 @@ Transfert des droits et des obligations
 (art. 50, al. 1, LSC)300
 
 1 L’établissement d’affectation qui entend transférer ses droits et ses obligations à
-d’autres institutions adresse à l’organe d’exécution, pour chaque institution concernée, une demande remplissant les conditions de l’art. 87, al. 2, 4 et 6.301
-1bis L’organe d’exécution peut soumettre la demande pour avis aux services canto-
-
-naux de l’emploi et à d’autres institutions spécialisées.302
-2 L’organe d’exécution statue sur la demande dans le cadre de la procédure de recon-
-
-naissance, dans la convocation ou par une décision particulière.
+d’autres institutions adresse au CIVI, pour chaque institution concernée, une demande remplissant les conditions de l’art. 87, al. 2, 4 et 6.301
+1bis Le CIVI peut soumettre la demande pour avis aux services cantonaux de
+l’emploi et à d’autres institutions spécialisées.302
+2 Le CIVI statue sur la demande dans le cadre de la procédure de reconnaissance,
+dans la convocation ou par une décision particulière.
 3 Il communique sa décision:
 
 a.
@@ -4437,17 +4402,19 @@ aux institutions intéressées;
 
 c.303 aux institutions visées à l’al. 1bis lorsqu’elles ont donné leur avis;
 d.304 …
-4 L’approbation par l’organe d’exécution ne constitue pas une reconnaissance des
+4 L’approbation par le CIVI ne constitue pas une reconnaissance des institutions
 
-institutions bénéficiaires.
+bénéficiaires.
 5 L’établissement
 
-d’affectation reste l’interlocuteur de l’organe d’exécution. Il
-répond de l’observation des droits et obligations par les institutions bénéficiaires
-ainsi que de leurs actes et omissions à l’égard de la personne en service.
+d’affectation reste l’interlocuteur du CIVI. Il répond de
+l’observation des droits et obligations par les institutions bénéficiaires ainsi que de
+leurs actes et omissions à l’égard de la personne en service.
 
-297
-298
+6 Les institutions bénéficiant du transfert des droits et obligations ne sont pas autori-
+
+sées à les déléguer à d’autres institutions.
+
 299
 300
 301
@@ -4455,10 +4422,6 @@ ainsi que de leurs actes et omissions à l’égard de la personne en service.
 303
 304
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
@@ -4476,10 +4439,6 @@ Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO
 
 Travail d’intérêt général
 
-6 Les institutions bénéficiant du transfert des droits et obligations ne sont pas autori-
-
-sées à les déléguer à d’autres institutions.
-
 Chapitre 10
 Dispositions sur la responsabilité civile et dispositions pénales
 Art. 101
@@ -4487,7 +4446,7 @@ Art. 101
 Demande
 (art. 58 LSC)
 
-Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la responsabilité civile présente sa demande à l’organe d’exécution.
+Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la responsabilité civile présente sa demande au CIVI.
 Art. 102
 
 Fraude pour esquiver le service civil
@@ -4495,8 +4454,8 @@ Fraude pour esquiver le service civil
 
 1 Quiconque, dans le dessein de se soustraire ou de soustraire un tiers, de façon
 
-permanente ou provisoire, au service civil, use de moyens destinés à tromper
-l’organe d’exécution ou d’autres autorités, est puni de l’amende.305
+permanente ou provisoire, au service civil, use de moyens destinés à tromper le CIVI
+ou d’autres autorités, est puni de l’amende.305
 2 L’infraction est punie disciplinairement si elle est de peu de gravité.306
 
 Chapitre 11 …
@@ -4508,9 +4467,7 @@ Art. 109
 Moyens auxiliaires
 (art. 79 LSC)
 
-1 L’organe d’exécution met à disposition les formules nécessaires à l’exécution du
-
-service civil.
+1 Le CIVI met à disposition les formules nécessaires à l’exécution du service civil.
 2 Il peut signer ses décisions par des moyens mécaniques.
 
 305
@@ -4529,16 +4486,16 @@ Service civil. O
 
 Art. 110308
 
-Fichier de l’organe d’exécution destiné à l’évaluation des journées
-d’introduction, des cours de formation et des périodes d’affectation
+Fichier du CIVI destiné à l’évaluation des journées d’introduction,
+des cours de formation et des périodes d’affectation
 (art. 32, 36, al. 3, et 45, let. c, LSC)
 
-1 L’organe d’exécution tient un fichier destiné à l’évaluation des journées d’intro-
+1 Le CIVI un fichier destiné à l’évaluation des journées d’introduction, des cours de
 
-duction, des cours de formation et des périodes d’affectation.
+formation et des périodes d’affectation.
 2 Ce fichier contient des données, collectées au moyen d’un questionnaire élaboré
-pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:
 
+pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:
 a.
 
 les personnes demandant à être admises au service civil et les personnes
@@ -4567,7 +4524,7 @@ des indications et appréciations sur l’établissement d’affectation et les 
 
 c.
 
-des indications et appréciations sur les prestations de l’organe d’exécution;
+des indications et appréciations sur les prestations du CIVI;
 
 d.
 
@@ -4587,21 +4544,27 @@ nom, adresse et numéro de système de l’établissement d’affectation;
 
 b.
 
-unité de l’organe d’exécution chargée du suivi de la personne astreinte au
-service civil.
+unité du CIVI chargée du suivi de la personne astreinte au service civil.
 
 5 Les questionnaires remplis par les enseignants après les cours de formation con-
 
 tiennent leurs noms et prénoms.
 Art. 110a309
 
-Banque de données de l’organe d’exécution pour la gestion
-des partenariats
+Banque de données du CIVI pour la gestion des partenariats
 (art. 15a et 79 LSC)
 
-1 L’organe d’exécution tient une banque de données contenant des informations sur
+1 Le CIVI tient une banque de données contenant des informations sur des per-
 
-des personnes, des institutions, des associations et des autorités:
+sonnes, des institutions, des associations et des autorités:
+a.
+
+qui entretiennent avec le CIVI des rapports régis par le droit administratif;
+
+b.
+
+qui s’intéressent aux activités du service civil.
+
 308
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
@@ -4614,15 +4577,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1e
 824.01
 
 Travail d’intérêt général
-
-a.
-
-qui entretiennent avec l’organe d’exécution des rapports régis par le droit
-administratif;
-
-b.
-
-qui s’intéressent aux activités du service civil.
 
 2 Les données personnelles suivantes y sont saisies:
 
@@ -4690,7 +4644,7 @@ indications sur les échanges qui ont eu lieu;
 
 q.
 
-personne ou unité assurant la liaison au sein de l’organe d’exécution.
+personne ou unité assurant la liaison au sein du CIVI.
 
 3 Les données personnelles sont conservées dans la banque de données pendant cinq
 
@@ -4703,8 +4657,8 @@ Compétence de procéder à des essais
 
 1 Le DEFR peut, sans que la présente ordonnance soit modifiée au préalable, donner
 
-la compétence à l’organe d’exécution de tester dans l’exécution du service civil les
-modifications suivantes:
+la compétence au CIVI de tester dans l’exécution du service civil les modifications
+suivantes:
 a.
 
 extension du champ d’application des périodes d’affectation à l’essai
@@ -4712,19 +4666,21 @@ extension du champ d’application des périodes d’affectation à l’essai
 
 b.310 prolongation ou réduction de la durée minimale des périodes d’affectation
 (art. 37 et 38);
+c.311 élargissement des possibilités d’accomplir des périodes d’affectation de
+moins de 26 jours (art. 38);
 310
-
-64
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
+311 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5215).
+
+64
 
 824.01
 
 Service civil. O
 
-c.311 élargissement des possibilités d’accomplir des périodes d’affectation de
-moins de 26 jours (art. 38);
 d.312 possibilité de partager différemment l’affectation longue (art. 37);
 e.313 extension du catalogue des motifs de congé et de la durée du congé (art. 71);
 f.314 expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
@@ -4737,9 +4693,9 @@ Art. 111b317
 Emoluments pour les convocations d’office
 (art. 46a LOGA)
 
-1 L’organe d’exécution perçoit des émoluments pour l’établissement d’une convoca-
+1 Le CIVI perçoit des émoluments pour l’établissement d’une convocation d’office
 
-tion d’office (art. 31a, al. 4).
+(art. 31a, al. 4).
 2 Les émoluments sont calculés en fonction du temps consacré, mais n’excèdent pas
 
 540 francs. Le tarif horaire est de 90 francs.318
@@ -4751,7 +4707,6 @@ Applicabilité de l’ordonnance générale sur les émoluments
 L’ordonnance générale du 8 septembre 2004 sur les émoluments320 s’applique, sauf
 disposition particulière de la présente ordonnance.
 
-311
 312
 313
 314
@@ -4762,8 +4717,6 @@ disposition particulière de la présente ordonnance.
 319
 320
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004
@@ -4814,10 +4767,9 @@ Art. 115324
 
 Dispositions transitoires relatives à la modification du 6 mars 2009
 
-1 Les
+1 Les établissements d’affectation reconnus avant le 1er avril 2009 signalent au CIVI
 
-établissements d’affectation reconnus avant le 1er avril 2009 signalent à
-l’organe d’exécution jusqu’au 30 juin 2010:
+jusqu’au 30 juin 2010:
 a.
 
 les affectations requérant des exigences particulières quant aux bonnes
@@ -4825,7 +4777,7 @@ mœurs des personnes en service;
 
 b.
 
-les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par l’organe d’exécution.
+les exigences particulières, spécifiées dans le cahier des charges de la personne en service, qui doivent être vérifiées par le CIVI.
 
 2 Si, dans la décision de reconnaissance d’un établissement d’affectation, la caté-
 
@@ -4864,12 +4816,12 @@ reconnaissances d’établissements d’affectation dans le domaine d’activit�
 «agriculture» restent valables jusqu’à l’échéance du délai fixé dans la décision de
 reconnaissance.
 
-3 L’organe d’exécution vérifie dans les trois ans suivant l’entrée en vigueur de la
+3 Le CIVI vérifie dans les trois ans suivant l’entrée en vigueur de la modification du
 
-modification du 3 juin 2016 si les établissements d’affectation proposant des affectations à l’étranger dans le domaine d’activité «coopération au développement et aide
-humanitaire» remplissent les conditions de la reconnaissance fixées à l’art. 11. Il
-peut adapter ou révoquer la décision de reconnaissance selon les résultats de cette
-vérification.
+3 juin 2016 si les établissements d’affectation proposant des affectations à l’étranger
+dans le domaine d’activité «coopération au développement et aide humanitaire»
+remplissent les conditions de la reconnaissance fixées à l’art. 11. Il peut adapter ou
+révoquer la décision de reconnaissance selon les résultats de cette vérification.
 4 L’art. 26 de l’ancien droit s’applique aux personnes qui ont déposé une demande
 
 d’admission au service civil avant l’entrée en vigueur de la modification du 3 juin
@@ -4899,6 +4851,10 @@ Dispositions transitoires de la modification du 22 novembre 2017
 Les personnes admises au service civil avant l’entrée en vigueur de la modification
 du 22 novembre 2017 sont soumises aux règles ci-après régissant la succession des
 affectations:
+a.
+
+la personne astreinte effectue chaque année des affectations de service civil
+d’une durée de 26 jours au moins à partir de l’année de ses 27 ans, et ceci,
 
 325
 326
@@ -4913,16 +4869,9 @@ miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 
 824.01
 
-68
-
 Travail d’intérêt général
 
-a.
-
-la personne astreinte effectue chaque année des affectations de service civil
-d’une durée de 26 jours au moins à partir de l’année de ses 27 ans, et ceci,
 jusqu’à ce que la durée totale de son service civil, conformément aux dispositions de l’art. 8 LSC, soit effectuée;
-
 b.
 
 la personne astreinte qui n’a pas accompli l’école de recrues termine son
@@ -4962,14 +4911,33 @@ la personne astreinte peut anticiper d’une année l’obligation annuelle
 d’accomplir des affectations définie à la let. a ou rattraper l’affectation manquée dans un délai d’un an si elle a passé une convention d’affectation d’une
 durée appropriée avec un établissement idoine; il n’est pas possible de rattraper une affectation durant l’année de libération du service civil.
 
+Art. 118a328
+
+Dispositions transitoires relatives à la modification du 20 juin 2018
+
+1 Si la catégorie dont relève un établissement d’affectation en vertu de l’annexe 2a
+
+doit être fixée à nouveau en raison de la modification du 20 juin 2018,
+l’établissement s’acquitte de la contribution fixée sur la base de l’ancienne catégorie
+jusqu’à l’entrée en force de la décision de reconnaissance modifiée.
+2 Les tarifs fixés à l’annexe 2a de l’ancien droit sont applicables aux affectations
+faisant l’objet d’une convention conclue avant l’entrée en vigueur de la modification.
+
+328
+
+68
+
+Introduit par le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 2563).
+
 824.01
 
 Service civil. O
 
-Art. 118bis 328
-Art. 118ter 329
-Art. 118quater 330
-Art. 118quinquies 331
+Art. 118bis 329
+Art. 118ter 330
+Art. 118quater 331
+Art. 118quinquies 332
 
 Chapitre 14 Entrée en vigueur
 (art. 84 LSC)
@@ -4979,16 +4947,16 @@ Art. 119
 2 L’appendice 3, ch. 5, entre en vigueur le 1er janvier 1997 et s’applique pour la
 première fois à l’année d’exemption de 1997.
 
-328
+329
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. IV 41 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
-329 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du
+330 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du
 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-330 Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O
+331 Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O
 du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-331 Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du
+332 Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du
 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
 
 69
@@ -4997,7 +4965,7 @@ du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
 
 Travail d’intérêt général
 
-Annexe 1332
+Annexe 1333
 (art. 9, al. 1 et 3)
 
 Effectif maximal des personnes en service
@@ -5134,7 +5102,7 @@ des personnes accomplissant leur service en même temps est fixé par secteur de
 l’établissement d’affectation. Les règles valables pour l’ensemble de l’établissement
 d’affectation s’appliquent.
 
-332
+333
 
 70
 
@@ -5153,12 +5121,11 @@ Effectif maximal des
 personnes en service
 
 1
-
 b. Exploitations de pâturages communautaires et d’estivage
 
 Nombre de pâquiers
 normaux (art. 39, al. 2,
-OPD333)
+OPD334)
 
 Effectif maximal des
 personnes en service
@@ -5186,7 +5153,7 @@ pâturages communautaires ou d’estivage se calcule comme suit: nombre de jours
 service autorisés en vertu de l’art. 6, al. 2, divisé par 26 jours de service (arrondi au
 chiffre entier le plus proche).
 
-333
+334
 
 RS 910.13
 
@@ -5196,7 +5163,7 @@ RS 910.13
 
 Travail d’intérêt général
 
-Annexe 2334
+Annexe 2335
 (art. 53, al. 3, et 54, al. 2)
 
 Jours chômés (art. 53, al. 3) et jours d’absence pour cause de
@@ -5205,7 +5172,7 @@ maladie ou d’accident (art. 54, al. 2) pris en compte
 
 2.
 
-334
+335
 
 72
 
@@ -5291,14 +5258,12 @@ Anciennement app.2. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 déc. 2
 
 Service civil. O
 
-Annexe 2a335
+Annexe 2a336
 (art. 95, al. 1)
 
 Montant des contributions en fonction du salaire brut
 1. Tarif de base
-Catégorie
-
-Salaire brut mensuel comparable en francs*
+Catégorie Salaire brut mensuel comparable en francs*
 
 Contribution en %
 
@@ -5317,63 +5282,64 @@ Contribution en %
 12
 13
 
-0 à 2849.–
-2850.– à 3424.–
-3425.– à 3991.–
-3992.– à 4579.–
-4580.– à 5152.–
-5153.– à 5715.–
-5716.– à 6285.–
-6286.– à 6860.–
-6861.– à 7439.–
-7440.– à 8015.–
-8016.– à 8579.–
-8580.– à 9155.–
-9156.– et plus
+0 à 2874.–
+2875.– à 3449.–
+3450.– à 4024.–
+4025.– à 4599.–
+4600.– à 5174.–
+5175.– à 5749.–
+5750.– à 6324.–
+6325.– à 6899.–
+6900.– à 7474.–
+7475.– à 8049.–
+8050.– à 8624.–
+8625.– à 9199.–
+9200.– et plus
 
-12
-12
-13
-15
-17
-19
-21
-23
-25
-25
-25
+12,42
+12,43
+13,49
+15,52
+17,62
+19,67
+21,77
+23,83
+25,89
+25,86
+25,91
 
 Contribution
 journalière en
 francs**
 
-Exonéré de la
+exonéré de la
 contribution
-9.20
-11.40
-13.70
-17.30
-22.90
-29.20
-36.20
-44.00
-52.60
-62.00
-66.80
-71.50
-76.30
+9,50
+11,90
+14,30
+18,10
+23,80
+30,40
+37,70
+45,90
+54,80
+64,50
+69,40
+74,50
+79,40
 
 * Salaire brut usuel du lieu et de la profession que l’établissement
-d’affectation devrait verser à un employé pour une activité identique
-** La contribution par jour de service (contribution journalière) se calcule
-comme suit: salaire brut comparable par mois, multiplié par le pourcentage de la contribution, divisé par 30 jours. Une contribution journalière
-uniforme, calculée sur la base du salaire le plus bas de la catégorie,
-s’applique à l’intérieur d’une même catégorie.
+d’affectation devrait verser à un employé pour une activité identique.
+** La contribution par jour de service (contribution journalière) se
+calcule comme suit: salaire brut comparable par mois, multiplié par le
+pourcentage de la contribution, divisé par 30 jours. Une contribution
+journalière uniforme, calculée sur la base du salaire le plus bas de la
+catégorie, s’applique à l’intérieur d’une même catégorie.
 
 2. Suppléments
 Les montants suivants s’ajoutent à la contribution journalière par jour de service:
 
-335
+336
 
 a.
 
@@ -5387,8 +5353,9 @@ b.
 c.
 
 3 fr. 90 lorsqu’il ne fournit que le logement.
+
 Introduit par le ch. III de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le
-ch. II de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+ch. II de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2563).
 
 73
 
@@ -5396,17 +5363,17 @@ ch. II de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 189
 
 Travail d’intérêt général
 
-Annexe 3336
+Annexe 3337
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 1er juillet 1992 sur l’astreinte au travail pour les
-objecteurs de conscience (OAST)337 est abrogée.
+objecteurs de conscience (OAST)338 est abrogée.
 2. à 9. Les ordonnances ci-dessous sont modifiées comme il suit:
-…338
+…339
 
-336
 337
 338
+339
 
 74
 
