@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "613.1"
 title: "Gesetz über den Finanzausgleich der Politischen Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/613.1/versions/874/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/613.1/versions/2177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17999"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über den Finanzausgleich der Politischen Gemeinden
 
-vom 11.09.2002 (Stand 01.01.2014)
+(FAG)
+
+vom 11.09.2002 (Stand 01.01.2019)
 
 # 1. Zweck und Gegenstand
 
@@ -21,15 +23,15 @@ vom 11.09.2002 (Stand 01.01.2014)
 
 <sup>1</sup> Der Finanzausgleich mildert die Unterschiede in der finanziellen Leistungsfähigkeit und in der Belastung der Politischen Gemeinden. Den Politischen Gemeinden wird ein Minimum an frei verfügbaren Mitteln gewährt.
 
-###### § 2 Ressourcen-, Lasten- und Verzichtsausgleich \*
+###### § 2 Ressourcen- und Lastenausgleich \*
 
 <sup>1</sup> Der Finanzausgleich der Politischen Gemeinden umfasst:
 
 - 1. einen Ressourcenausgleich bestehend aus einer Mindestausstattung und einer horizontalen Abschöpfung;
 - 2. einen Lastenausgleich bestehend aus einem strukturellen Ausgleich und einem Ausgleich für Sozialhilfekosten.
-- 3. \* einen Ausgleich für Gemeinden, die auf Siedlungsgebiet (Bau- und Richtplangebiet) verzichten.
+- 3. \* …
 
-<sup>2</sup> Für den Ressourcenausgleich, den Lastenausgleich und den Verzichtsausgleich stehen die horizontale Abschöpfung bei den Gemeinden gemäss § 5 sowie ein Beitrag des Kantons, der sich in einer Bandbreite von 2 bis 4 Prozent des Steuerertrages zu 100 Prozent des Vorjahres zu bewegen hat, zur Verfügung. \*
+<sup>2</sup> Für den Ressourcenausgleich und den Lastenausgleich stehen die horizontale Abschöpfung bei den Gemeinden gemäss § 5 sowie ein Beitrag des Kantons, der sich in einer Bandbreite von 2 bis 4 Prozent des Steuerertrages zu 100 Prozent des Vorjahres zu bewegen hat, zur Verfügung. \*
 
 ###### § 3 Sonderbeiträge
 
@@ -45,13 +47,15 @@ vom 11.09.2002 (Stand 01.01.2014)
 
 ###### § 5 \* Horizontale Abschöpfung
 
-<sup>1</sup> Politische Gemeinden, deren Steuerkraft pro Einwohner über dem kantonalen Durchschnitt liegt, leisten einen Beitrag im Ausmass von 12 bis 18 Prozent dieser Überschreitung multipliziert mit der Anzahl Einwohner. \*
+<sup>1</sup> Politische Gemeinden, deren Steuerkraft pro Einwohner über dem kantonalen Durchschnitt liegt, leisten einen Beitrag im Ausmass von 12 bis 30 Prozent dieser Überschreitung multipliziert mit der Anzahl Einwohner. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 6 \* Zentrumsgemeinden
 
-<sup>1</sup> Den kantonalen Zentren gemäss kantonalem Richtplan wird bei der Berechnung der Mindestausstattung die Steuerkraft pro Einwohner um 8 Prozent und bei der Berechnung der horizontalen Abschöpfung um 12 Prozent der durchschnittlichen kantonalen Steuerkraft reduziert. Die Abgeltung für die Zentrumsfunktion beträgt mindestens 30 Franken pro Einwohner. \*
+<sup>1</sup> Den kantonalen und regionalen Zentren gemäss kantonalem Richtplan wird bei der Berechnung der Mindestausstattung und der horizontalen Abschöpfung die Steuerkraft pro Einwohner reduziert. \*
+
+<sup>2</sup> Die Reduktion gemäss Abs. 1 beträgt für kantonale Zentren 12 Prozent und für regionale Zentren 6 Prozent der durchschnittlichen kantonalen Steuerkraft. Insgesamt darf die dadurch erhöhte Mindestausstattung pro Gemeinde Fr. 150 bis Fr. 200 pro Einwohner nicht übersteigen. Der Regierungsrat legt den genauen Wert fest. \*
 
 ###### § 7 Steuerkraft
 
@@ -83,7 +87,7 @@ vom 11.09.2002 (Stand 01.01.2014)
 
 ###### § 11 \* Mindestleistungen
 
-<sup>1</sup> Auszahlungen an Politische Gemeinden und Beitragsleistungen an den Kanton gemäss diesem Gesetz erfolgen nur, wenn sie mindestens Fr. 1 000.– betragen.
+<sup>1</sup> Auszahlungen an Politische Gemeinden und Beitragsleistungen an den Kanton gemäss diesem Gesetz erfolgen nur, wenn sie mindestens Fr. 1'000 betragen.
 
 ###### § 12 Kontrolle
 
@@ -99,7 +103,7 @@ vom 11.09.2002 (Stand 01.01.2014)
 
 ###### § 14 \* Übergangsregelung
 
-<sup>1</sup> Die mit der Gesetzesänderung vom 29. Mai 2013 verbundenen Erhöhungen und Reduktionen werden im ersten Jahr zu einem Viertel, im zweiten Jahr zur Hälfte, im dritten Jahr zu drei Vierteln und ab dem vierten Jahr nach Inkraftsetzung vollständig umgesetzt.
+<sup>1</sup> Die mit dieser Gesetzesänderung verbundene Erhöhung der horizontalen Abschöpfung gemäss § 5 wird den betroffenen Gemeinden im ersten Jahr nach Inkraftsetzung zu einem Viertel, im zweiten Jahr zur Hälfte und im dritten Jahr zu drei Vierteln in Rechnung gestellt. \*
 
 ###### § 15 Aufhebung bisherigen Rechtes
 
@@ -117,18 +121,25 @@ vom 11.09.2002 (Stand 01.01.2014)
 |---|---|---|---|---|
 | Erlass | 11.09.2002 | 01.01.2003 | Erstfassung | 37/2002 |
 | § 2 | 29.05.2013 | 01.01.2014 | Titel geändert | 23/2013 |
+| § 2 | 05.12.2018 | 01.01.2019 | Titel geändert | 50/2018 |
 | § 2 Abs. 1, 3. | 29.05.2013 | 01.01.2014 | eingefügt | 23/2013 |
+| § 2 Abs. 1, 3. | 05.12.2018 | 01.01.2019 | aufgehoben | 50/2018 |
 | § 2 Abs. 2 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
+| § 2 Abs. 2 | 05.12.2018 | 01.01.2019 | geändert | 50/2018 |
 | § 4 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
 | § 4 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 5 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
 | § 5 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
+| § 5 Abs. 1 | 05.12.2018 | 01.01.2019 | geändert | 50/2018 |
 | § 6 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
 | § 6 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
+| § 6 Abs. 1 | 05.12.2018 | 01.01.2019 | geändert | 50/2018 |
+| § 6 Abs. 2 | 05.12.2018 | 01.01.2019 | eingefügt | 50/2018 |
 | § 8 Abs. 3 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
 | § 9 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 11 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 14 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
 | § 14 | 29.05.2013 | 01.01.2014 | geändert | 23/2013 |
+| § 14 Abs. 1 | 05.12.2018 | 01.01.2019 | geändert | 50/2018 |
 
 [^1]: In Kraft gesetzt auf den 1. Januar 2003.
