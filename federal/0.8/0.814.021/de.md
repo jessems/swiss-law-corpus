@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage)"
 lang: "de"
-version: "2018-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20181001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20181001-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Dezember 1988
 In Kraft getreten für die Schweiz am 1. Januar 1989
 
-(Stand am 1. Oktober 2018)
+(Stand am 1. Januar 2019)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Wiener Übereinkommens zum Schutz der Ozonschicht3,
@@ -43,9 +43,9 @@ wirtschaftliche Erwägungen sowie die Entwicklungsbedürfnisse der Entwicklungsl
 AS 1989 477; BBl 1988 II 941
 1
 Die Änd. vom 29. Juni 1990 (SR 0.814.021.1; AS 1993 1078), 25. Nov. 1992
-(SR 0.814.021.2; AS 2002 2793), 17. Sept. 1997 (SR 0.814.021.3; AS 2003 3288) und
-3. Dez. 1999 (SR 0.814.021.4; AS 2003 3294), sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre
-eigenen Geltungsbereiche.
+(SR 0.814.021.2; AS 2002 2793), 17. Sept. 1997 (SR 0.814.021.3; AS 2003 3288)
+3. Dez. 1999 (SR 0.814.021.4; AS 2003 3294) und 15. Okt. 2016 (SR 0.814.021.5;
+AS 2018 5421), sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
 2
 AS 1989 476
 3
@@ -104,11 +104,8 @@ bedeutet «Sekretariat» das Sekretariat des Übereinkommens;
 
 4.8
 
-bedeutet «geregelter Stoff» einen in Anlage A, Anlage B, Anlage C oder Anlage E zu dem Protokoll aufgeführten Stoff, gleichviel ob er allein oder in
-einem Gemisch vorkommt. Der Ausdruck umfasst die Isomere eines solchen
-Stoffes, sofern in der betreffenden Anlage nichts anderes bestimmt ist, nicht
-jedoch einen geregelten Stoff oder ein Gemisch, soweit sie in einem hergestellten Erzeugnis mit Ausnahme von Behältern für den Transport oder die
-Lagerung dieser Stoffe enthalten sind;
+bedeutet «geregelter Stoff» einen in Anlage A, Anlage B, Anlage C, Anlage E oder Anlage F zu dem Protokoll aufgeführten Stoff, gleichviel ob er allein oder in einem Gemisch vorkommt. Der Ausdruck umfasst die Isomere
+eines solchen Stoffes, sofern in der betreffenden Anlage nichts anderes bestimmt ist, nicht jedoch einen geregelten Stoff oder ein Gemisch, soweit sie
 
 Fassung gemäss Art. 1 Bst. A der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
@@ -119,13 +116,16 @@ Fassung gemäss Art. 1 Bst. A der Änd. vom 29. Juni 1990, von der BVers genehmi
 SR 0.814.02
 Fassung gemäss Art. 1 Bst. B der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. A der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 und in
-Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 541).
+Bst. A der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
+(AS 2002 2793 2792; BBl 1996 I 541) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft
+getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
+in einem hergestellten Erzeugnis mit Ausnahme von Behältern für den
+Transport oder die Lagerung dieser Stoffe enthalten sind;
 5.9 bedeutet «Produktion» die Menge der erzeugten geregelten Stoffe abzüglich
 der Menge, die durch von den Vertragsparteien zu genehmigende Verfahren
 vernichtet worden ist, und abzüglich der Menge, die zur Gänze als Ausgangsmaterial zur Herstellung anderer Chemikalien verwendet worden ist.
@@ -152,19 +152,15 @@ Regelungsmassnahmen
 
 1.–4. …11
 5. Jede Vertragspartei kann für einen oder mehrere Regelungszeiträume einen
-beliebigen Teil des in den Artikeln 2A bis 2F und in Artikel 2H festgelegten berechneten Umfangs ihrer Produktion auf eine andere Vertragspartei übertragen, sofern
-der gesamte berechnete Umfang der zusammengefassten Produktion der betreffenden Vertragsparteien für jede Gruppe geregelter Stoffe die in den genannten Artikeln
-für diese Gruppe festgelegten Produktionsgrenzen nicht übersteigt. Eine solche
-Übertragung der Produktion wird dem Sekretariat von jeder der betroffenen Vertragsparteien unter Angabe der Bedingungen der Übertragung und des Zeitraums,
-für den sie gelten soll, notifiziert.12
+beliebigen Teil des in den Artikeln 2A bis 2F und in den Artikeln 2H und 2J festgelegten berechneten Umfangs ihrer Produktion auf eine andere Vertragspartei übertragen, sofern der gesamte berechnete Umfang der zusammengefassten Produktion
+der betreffenden Vertragsparteien für jede Gruppe geregelter Stoffe die in den genannten Artikeln für diese Gruppe festgelegten Produktionsgrenzen nicht übersteigt.
+Eine solche Übertragung der Produktion wird dem Sekretariat von jeder der
 
 9
 
 10
 
 11
-
-12
 
 Fassung gemäss Art. 1 Bst. B der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
@@ -176,12 +172,6 @@ Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 
 Aufgehoben durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und mit Wirkung für die Schweiz seit 7. März 1991 (AS 1992 2228 2227;
 BBl 1991 IV 229).
-Fassung gemäss Art. 1 Bst. C der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. C der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
-(AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. A der Änd. vom
-3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die
-Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
 
 3
 
@@ -189,6 +179,8 @@ Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
 
 Schutz des ökologischen Gleichgewichts
 
+betroffenen Vertragsparteien unter Angabe der Bedingungen der Übertragung und
+des Zeitraums, für den sie gelten soll, notifiziert.12
 5bis. Jede nicht von Artikel 5 Absatz 1 erfasste Vertragspartei kann für einen oder
 mehrere Regelungszeiträume einen beliebigen Teil des in Artikel 2F festgelegten
 berechneten Umfangs ihres Verbrauchs auf eine andere derartige Vertragspartei
@@ -210,8 +202,9 @@ Produktion nach Absatz 6 wird dem Sekretariat spätestens zum Zeitpunkt der Übe
 8. a)15 Vertragsparteien, die Mitgliedstaaten einer Organisation der regionalen
 Wirtschaftsintegration im Sinne des Artikels 1 Absatz 6 des Übereinkommens sind, können vereinbaren, dass sie ihre Verpflichtungen bezüglich des
 Verbrauchs aufgrund dieses Artikels und der Artikel 2A bis 2H gemeinsam
-erfüllen werden; jedoch darf der gesamte berechnete Umfang ihres zusammengefassten Verbrauchs den in diesem Artikel und den Artikeln 2A bis 2I
-vorgeschriebenen Umfang nicht übersteigen;
+erfüllen werden; jedoch darf der gesamte berechnete Umfang ihres zusam-
+
+12
 
 13
 
@@ -221,6 +214,31 @@ vorgeschriebenen Umfang nicht übersteigen;
 
 4
 
+Fassung gemäss Art. 1 Bst. C der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
+Bst. C der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
+(AS 2002 2793 2792; BBl 1996 I 541), Art. 1 Bst. A der Änd. vom 3. Dez. 1999, von der
+BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der
+Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am 1. Jan. 2019
+(AS 2018 5421).
+Eingefügt durch Art. 1 Bst. D der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
+2792; BBl 1996 I 541).
+Bereinigt gemäss Art. 1 Bst. D der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+Bereinigt gemäss Art. 1 Bst. B der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
+mengefassten Verbrauchs den in diesem Artikel und den Artikeln 2A bis 2J
+vorgeschriebenen Umfang nicht übersteigen; eine solche Vereinbarung kann
+auf die Verpflichtungen bezüglich des Verbrauchs oder der Produktion aufgrund des Artikels 2J ausgedehnt werden; jedoch darf der gesamte berechnete Umfang des zusammengefassten Verbrauchs oder der zusammengefassten
+Produktion der betreffenden Vertragsparteien den in Artikel 2J vorgeschriebenen Umfang nicht übersteigen;
 b)
 
 die Vertragsparteien einer solchen Vereinbarung unterrichten das Sekretariat
@@ -229,30 +247,17 @@ vor dem Tag der Verminderung des Verbrauchs, die Gegenstand der Vereinbarung ist
 c)
 
 eine solche Vereinbarung tritt nur in Kraft, wenn alle Mitgliedstaaten der
-Organisation der regionalen Wirtschaftsintegration und die betreffende Or-
-
-Eingefügt durch Art. 1 Bst. D der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-Bereinigt gemäss Art. 1 Bst. D der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-Bereinigt gemäss Art. 1 Bst. B der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-0.814.021
-
-ganisation Vertragsparteien des Protokolls sind und dem Sekretariat die Art
+Organisation der regionalen Wirtschaftsintegration und die betreffende Organisation Vertragsparteien des Protokolls sind und dem Sekretariat die Art
 der Durchführung notifiziert haben.
+
 9. a)
 
 Auf der Grundlage der Bewertungen nach Artikel 6 können die Vertragsparteien beschliessen:
 i)16 ob Anpassungen der Ozonabbaupotentiale in Anlage A, Anlage B, Anlage C und/oder Anlage E vorgenommen werden sollen, und wenn ja,
-welche; und
-ii)17 ob weitere Anpassungen und Verminderungen der Produktion oder des
+welche;
+ii)17 ob Anpassungen der globalen Treibhauspotentiale in Gruppe I der Anlage A, Anlage C und Anlage F vorgenommen werden sollen, und wenn
+ja, welche; und
+iii)18 ob weitere Anpassungen und Verminderungen der Produktion oder des
 Verbrauchs der geregelten Stoffe vorgenommen werden sollen, und
 wenn ja, welcher Rahmen, welche Höhe und welcher Zeitplan für solche Anpassungen und Verminderungen gelten sollen;
 
@@ -260,10 +265,36 @@ b)
 
 Vorschläge zu solchen Anpassungen werden den Vertragsparteien mindestens sechs Monate vor der Tagung der Vertragsparteien, auf der sie zur Beschlussfassung vorgeschlagen werden, vom Sekretariat übermittelt;
 
-c)18 bei solchen Beschlüssen bemühen sich die Vertragsparteien nach Kräften um
+c)19 bei solchen Beschlüssen bemühen sich die Vertragsparteien nach Kräften um
 eine Einigung durch Konsens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so werden als letztes Mittel solche
-Beschlüsse mit einer Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien angenommen, die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und abstimmenden Vertragsparteien und eine Mehrheit der nicht in jenem Artikel bezeichneten anwesenden und
-abstimmenden Vertragsparteien vertritt;
+Beschlüsse mit einer Zweidrittelmehrheit der anwesenden und abstimmen-
+
+16
+
+17
+18
+
+19
+
+Bereinigt gemäss Art. 1 Bst. F der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und Art. 1 der Änd. vom
+15. Okt. 2016, in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
+Ursprünglich: Ziff. ii. Bereinigt gemäss Art. 1 Bst. G der Änd. vom 29. Juni 1990,
+von der BVers genehmigt am 3. Juni 1992 und in Kraft getreten für die Schweiz am
+15. Dez. 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229).
+Bereinigt gemäss Art. 1 Bst. H der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+
+5
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
+den Vertragsparteien angenommen, die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und abstimmenden Vertragsparteien und eine Mehrheit der nicht in jenem Artikel bezeichneten anwesenden und abstimmenden Vertragsparteien vertritt;
 d)
 
 die Beschlüsse, die für alle Vertragsparteien bindend sind, werden umgehend vom Depositar den Vertragsparteien mitgeteilt. Sofern in den Beschlüssen nichts anderes vorgesehen ist, treten sie nach Ablauf von sechs
@@ -274,37 +305,16 @@ in Kraft.
 können die Vertragsparteien beschliessen:
 i)
 
-16
-
-17
-
-18
-
 ob irgendwelche Stoffe und gegebenenfalls welche Stoffe in eine Anlage des
 Protokolls aufgenommen oder in einer Anlage gestrichen werden sollen;
 
-Bereinigt gemäss Art. 1 Bst. F der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-Bereinigt gemäss Art. 1 Bst. G der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-Bereinigt gemäss Art. 1 Bst. H der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-
-5
-
-0.814.021
 ii)
 
-Schutz des ökologischen Gleichgewichts
+welches Verfahren, welcher Rahmen und welcher Zeitplan für Regelungsmassnahmen für diese Stoffe gelten sollen.20
 
-welches Verfahren, welcher Rahmen und welcher Zeitplan für Regelungsmassnahmen für diese Stoffe gelten sollen.19
-
-11. Ungeachtet der Bestimmungen dieses Artikels und der Artikel 2A bis 2I kann
-jede Vertragspartei strengere Massnahmen als in diesem Artikel und den Artikeln 2A bis 2I vorgeschrieben treffen.20
-Art. 2A21
+11. Ungeachtet der Bestimmungen dieses Artikels und der Artikel 2A bis 2J kann
+jede Vertragspartei strengere Massnahmen als in diesem Artikel und den Artikeln 2A bis 2J vorgeschrieben treffen.21
+Art. 2A22
 
 FCKW
 
@@ -316,19 +326,7 @@ mehrere dieser Stoffe herstellt, dafür, dass der berechnete Umfang ihrer Produk
 der Stoffe denjenigen von 1986 nicht übersteigt; jedoch kann dieser Umfang gegenüber demjenigen von 1986 um höchstens 10 Prozent zugenommen haben. Eine solche Zunahme ist nur zur Befriedigung der grundlegenden nationalen Bedürfnisse der
 in Artikel 5 bezeichneten Vertragsparteien und zum Zweck der industriellen Rationalisierung zwischen den Vertragsparteien zulässig.
 2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums vom 1. Juli 1991 bis
-zum 31. Dezember 1992 der berechnete Umfang ihres Verbrauchs und ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A 150 v. H. desjenigen von
-1986 nicht übersteigt; mit Wirkung vom 1. Januar 1993 läuft der Regelungszeitraum
-von zwölf Monaten für diese geregelten Stoffe vom 1. Januar bis zum 31. Dezember
-jedes Jahres.
-3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A
-jährlich 25 v. H. desjenigen von 1986 nicht übersteigt. Jede Vertragspartei, die einen
-oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass
-der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen
-von 1986 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
-1986 übersteigen.22
-19
+zum 31. Dezember 1992 der berechnete Umfang ihres Verbrauchs und ihrer Pro-
 
 20
 
@@ -342,18 +340,28 @@ Bereinigt gemäss Art. 1 Bst. I der Änd. vom 29. Juni 1990, von der BVers geneh
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
 1992 2227; BBl 1991 IV 229).
 Bereinigt gemäss Art. 1 Bst. B der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
 Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am 3.
 Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
 BBl 1991 IV 229).
-Fassung gemäss der Anpassung vom 25. Nov. 1992, in Kraft getreten für die Schweiz am
-22. Sept. 1993 (AS 1994 797).
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
+duktion der geregelten Stoffe in Gruppe I der Anlage A 150 v. H. desjenigen von
+1986 nicht übersteigt; mit Wirkung vom 1. Januar 1993 läuft der Regelungszeitraum
+von zwölf Monaten für diese geregelten Stoffe vom 1. Januar bis zum 31. Dezember
+jedes Jahres.
+3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A
+jährlich 25 v. H. desjenigen von 1986 nicht übersteigt. Jede Vertragspartei, die einen
+oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass
+der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen
+von 1986 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
+1986 übersteigen.23
 4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A
@@ -364,41 +372,27 @@ jedoch der berechnete Umfang ihrer Produktion diese Grenze um eine Menge überst
 I der Anlage A für grundlegende nationale Bedürfnisse während des Zeitraums von
 1995 bis einschliesslich 1997 entspricht. Dieser Absatz findet Anwendung, soweit
 nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen
-einvernehmlich als wesentlich erachtet werden.23
+einvernehmlich als wesentlich erachtet werden.24
 5. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2003 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
 für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
 Vertragsparteien achtzig v.H. des Jahresdurchschnitts ihrer Produktion dieser Stoffe
-für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nichtübersteigt.24
+für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nichtübersteigt.25
 6. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2005 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
-für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
-Vertragsparteien fünfzig v.H. des Jahresdurchschnitts ihrer Produktion dieser Stoffe
-für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nicht übersteigt.25
-7. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 2007 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
-für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
-Vertragsparteien fünfzehn v.H. des Jahresdurchschnitts ihrer Produktion dieser
-Stoffe für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis
-einschliesslich 1997 nicht übersteigt.26
-
 23
-
 24
-25
-26
 
+25
+
+Fassung gemäss der Anpassung vom 25. Nov. 1992, in Kraft getreten für die Schweiz am
+22. Sept. 1993 (AS 1994 797).
 Fassung gemäss Ziff. I Bst. A der Anpassung vom 25. Nov. 1992 (AS 1994 797). Bereinigt gemäss den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
 28. Juli 2000 (AS 2013 1283).
 Fassung gemäss den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz
 am 28. Juli 2000 (AS 2013 1283).
-Fassung gemäss den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz
-am 28. Juli 2000 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
 
 7
 
@@ -406,15 +400,25 @@ Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Sc
 
 Schutz des ökologischen Gleichgewichts
 
+für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
+Vertragsparteien fünfzig v.H. des Jahresdurchschnitts ihrer Produktion dieser Stoffe
+für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nicht übersteigt.26
+7. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2007 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
+für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
+Vertragsparteien fünfzehn v.H. des Jahresdurchschnitts ihrer Produktion dieser
+Stoffe für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis
+einschliesslich 1997 nicht übersteigt.27
 8. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2010 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
 für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
-Vertragsparteien Null nicht übersteigt.27
+Vertragsparteien Null nicht übersteigt.28
 9. Zur Berechnung der grundlegen den nationalen Bedürfnisse nach den Absätzen 4
 bis 8 umfasst die Berechnung des Jahresdurchschnitts der Produktion einer Vertragspartei auch die Produktionsberechtigungen, die sie nach Artikel 2 Absatz 5
-übertragen hat, und schliesst die Produktionsberechtigungen aus, die sie nach Artikel 2 Absatz 5 erworben hat.28
-Art. 2B29
+übertragen hat, und schliesst die Produktionsberechtigungen aus, die sie nach Artikel 2 Absatz 5 erworben hat.29
+Art. 2B30
 
 Halone
 
@@ -426,6 +430,31 @@ mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, das
 berechnete Umfang ihrer Produktion dieser Stoffe jährlich denjenigen von 1986
 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in
 Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1986 übersteigen.
+
+26
+27
+28
+29
+30
+
+8
+
+Fassung gemäss den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz
+am 28. Juli 2000 (AS 2013 1283).
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
+BBl 1991 IV 229).
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
 2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe II der Anlage A Null nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser
@@ -436,61 +465,32 @@ ihrer Produktion der geregelten Stoffe in Gruppe II der Anlage A für grundlegen
 nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997
 entspricht. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur
-
-27
-28
-29
-
-8
-
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am 3.
-Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
-BBl 1991 IV 229).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-0.814.021
-
 Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich
-erachtet werden.30
+erachtet werden.31
 3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2005 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe II der Anlage
 A für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
 Vertragsparteien fünfzig v.H. des Jahresdurchschnitts ihrer Produktion dieser Stoffe
-für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nicht über steigt.31
+für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1997 nicht über steigt.32
 4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2010 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe II der Anlage
 A für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
-Vertragsparteien Null nicht übersteigt.32
-Art. 2C33
+Vertragsparteien Null nicht übersteigt.33
+Art. 2C34
 
 Sonstige vollständig halogenierte FCKW
 
 1. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B jährlich 80 v. H. desjenigen von 1989 nicht
 übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt
-während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion
-dieser Stoffe jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese
-Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
-2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B
-jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen
-oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass
-der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen
-von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der be-
-
-30
 
 31
+
 32
 33
+34
 
 Fassung gemäss der Anpassung vom 25. Nov. 1992 (AS 1994 797). Bereinigt gemäss den
 Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am 28. Juli 2000
@@ -509,7 +509,16 @@ Eingefügt durch Art. 1 Bst. K der Änd. vom 29. Juni 1990, von der BVers genehm
 
 Schutz des ökologischen Gleichgewichts
 
-rechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
+während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion
+dieser Stoffe jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese
+Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
+2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B
+jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen
+oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass
+der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen
+von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
 1989 übersteigen.
 3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
@@ -524,29 +533,18 @@ nationale Bedürfnisse während des Zeitraums von 1998 bis einschliesslich 2000
 entspricht. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur
 Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich
-erachtet werden.34
+erachtet werden.35
 4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2007 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage B
 für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
 Vertragsparteien fünfzehn v.H. des Jahresdurchschnitts ihrer Produktion dieser
 Stoffe für grundlegende nationale Bedürfnisse während des Zeitraums von 1998 bis
-einschliesslich 2000 nicht übersteigt.35
+einschliesslich 2000 nicht übersteigt.36
 5. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2010 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage B
-für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
-Vertragsparteien Null nicht übersteigt.36
-Art. 2D37
-
-Tetrachlorkohlenstoff
-
-1. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 1995 beginnt, der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe II der Anlage B jährlich 15 v. H. desjenigen von 1989 nicht
-34
 35
 36
-37
 
 10
 
@@ -554,16 +552,20 @@ Bereinigt gemäss den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die S
 am 28. Juli 2000 (AS 2013 1283).
 Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
 28. Juli 2000 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
-Eingefügt durch Art. 1 Bst. L der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss den Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993
-(AS 1994 797).
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
+berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage B
+für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten
+Vertragsparteien Null nicht übersteigt.37
+Art. 2D38
+
+Tetrachlorkohlenstoff
+
+1. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 1995 beginnt, der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe II der Anlage B jährlich 15 v. H. desjenigen von 1989 nicht
 übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während desselben
 Zeitraums dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich 15 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu
 10 v. H. desjenigen von 1989 übersteigen.
@@ -576,13 +578,33 @@ Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch
 berechnete Umfang ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von
 1989 übersteigen. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der
 zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
-Art. 2E38
+Art. 2E39
 
 1, 1, 1-Trichlorethan (Methylchloroform)
 
 1. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe III der Anlage B jährlich denjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich
 denjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch
+37
+38
+
+39
+
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Eingefügt durch Art. 1 Bst. L der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss den Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993
+(AS 1994 797).
+Eingefügt durch Art. 1 Bst. M der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss den Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993
+(AS 1994 797).
+
+11
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
 der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen
 von 1989 übersteigen.
 2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
@@ -594,18 +616,6 @@ Umfang ihrer Produktion dieses Stoffes jährlich 50 v. H. desjenigen von 1989 ni
 ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
 3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
-38
-
-Eingefügt durch Art. 1 Bst. M der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss den Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993
-(AS 1994 797).
-
-11
-
-0.814.021
-
-Schutz des ökologischen Gleichgewichts
-
 berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe III der Anlage B Null nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt
 während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion
 dieses Stoffes Null nicht übersteigt. Zur Befriedigung der grundlegenden nationalen
@@ -613,7 +623,7 @@ Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch
 berechnete Umfang ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von
 1989 übersteigen. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der
 zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
-Art. 2F39
+Art. 2F40
 
 Teilhalogenierte Fluorchlorkohlenwasserstoffe
 
@@ -621,7 +631,7 @@ Teilhalogenierte Fluorchlorkohlenwasserstoffe
 der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
 jährlich die Summe aus:
-a)40 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in
+a)41 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in
 Gruppe I der Anlage A von 1989; und
 b)
 
@@ -633,24 +643,9 @@ nicht übersteigt.
 dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2004 beginnt, und
 in jedem Zwölfmonatszeitraum danach, der berechnete Umfang ihrer Produktion der
 geregelten Stoffe in Gruppe I der Anlage C jährlich im Durchschnitt:
-a)
-
-die Summe aus dem berechneten Umfang ihres Verbrauchs der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A von
-1989; sowie
-
-b)
-
-die Summe aus dem berechneten Umfang ihrer Produktion der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A von
-1989 nicht übersteigt.
-
-Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer
-Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produk-
-
-39
-
 40
+
+41
 
 12
 
@@ -664,11 +659,24 @@ Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
-tion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.41
+a)
+
+die Summe aus dem berechneten Umfang ihres Verbrauchs der geregelten
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A von
+1989; sowie
+
+b)
+
+die Summe aus dem berechneten Umfang ihrer Produktion der geregelten
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A von
+1989 nicht übersteigt.
+
+Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer
+Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.42
 3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2004 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
-jährlich 65 v.H. der in Absatz 1 genannten Summe nicht übersteigt.42
+jährlich 65 v.H. der in Absatz 1 genannten Summe nicht übersteigt.43
 4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2010 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
@@ -676,24 +684,14 @@ jährlich 25 v. H. der in Absatz 1 genannten Summe nicht übersteigt. Jede Vertr
 Gruppe I der Anlage C jährlich 25 v. H. des in Absatz 2 genannten berechneten
 Umfangs nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. des in Absatz 2
 genannten berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I
-der Anlage C übersteigen.43
+der Anlage C übersteigen.44
 5. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2015 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
 jährlich 10 v. H. der in Absatz 1 genannten Summe nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der geregelten Stoffe in
 Gruppe I der Anlage C jährlich 10 v. H. des in Absatz 2 genannten berechneten
-Umfangs nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. des in Absatz 2
-genannten berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I
-der Anlage C übersteigen.44
-6. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 2020 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
-Null nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe
-herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang
-ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C Null nicht übersteigt. Jedoch kann:
-41
+Umfangs nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der be42
 
-42
 43
 44
 
@@ -703,8 +701,6 @@ BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die Schweiz am
 Ursprünglich: Abs. 2.
 Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
-Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
-am 14. Mai 2008 (AS 2013 1287).
 
 13
 
@@ -712,6 +708,15 @@ am 14. Mai 2008 (AS 2013 1287).
 
 Schutz des ökologischen Gleichgewichts
 
+rechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. des in Absatz 2
+genannten berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I
+der Anlage C übersteigen.45
+6. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2020 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
+Null nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe
+herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang
+ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C Null nicht übersteigt. Jedoch kann:
 a)
 
 jede Vertragspartei diese Verbrauchsgrenze in jedem derartigen Zeitraum
@@ -725,9 +730,15 @@ b)
 jede Vertragspartei diese Produktionsgrenze in jedem derartigen Zeitraum
 von zwölf Monaten, der vor dem 1. Januar 2030 endet, um bis zu 0,5 v. H.
 des in Absatz 2 genannten Durchschnitts überschreiten, mit der Massgabe,
-dass diese Produktion auf die Wartung von am 1. Januar 2020 bereits in Betrieb befindlichen Kälte- und Klimaanlagen zu beschränken ist.45
+dass diese Produktion auf die Wartung von am 1. Januar 2020 bereits in Betrieb befindlichen Kälte- und Klimaanlagen zu beschränken ist.46
 
 7. Vom 1. Januar 1996 an wird sich jede Vertragspartei bemühen, dafür zu sorgen:
+
+45
+46
+
+14
+
 a)
 
 dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C auf diejenigen Anwendungen beschränkt wird, für die andere umweltverträglichere alternative Stoffe oder Verfahren nicht vorhanden sind;
@@ -743,7 +754,16 @@ dass die geregelten Stoffe in Gruppe I der Anlage C im Hinblick auf ihre
 Verwendung so ausgewählt werden, dass sie nicht nur anderen Umwelt-, Sicherheits- und Wirtschaftsbelangen gerecht werden, sondern auch möglichst
 wenig zum Abbau der Ozonschicht beitragen.
 
-Art. 2G46
+Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
+am 14. Mai 2008 (AS 2013 1287).
+Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
+am 14. Mai 2008 (AS 2013 1287).
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+Art. 2G47
+
+0.814.021
 
 Teilhalogenierte Fluorbromkohlenwasserstoffe
 
@@ -754,23 +774,7 @@ derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der Sto
 Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
 der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als
 wesentlich erachtet werden.
-
-45
-46
-
-14
-
-Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
-am 14. Mai 2008 (AS 2013 1287).
-Eingefügt durch Art. 1 Bst. H der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-Art. 2H47
-
-0.814.021
+Art. 2H48
 
 Methylbromid
 
@@ -791,29 +795,24 @@ berechnete Umfang ihrer Produktion des Stoffes jährlich fünfundsiebzig v. H. d
 berechneten Umfangs ihrer Produktion von 1991 nicht übersteigt. Zur Befriedigung
 der grundlegenden nationalen Bedürfnisse der in Absatz 1 Artikel 5 bezeichneten
 Vertragsparteien darf jedoch der berechnete Umfang ihrer Produktion diese Grenze
-um bis zu zehn v. H. des berechneten Umfangs ihrer Produktion von 1991 übersteigen.48
+um bis zu zehn v. H. des berechneten Umfangs ihrer Produktion von 1991 übersteigen.49
 3. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2001 beginnt, und im Zwölfmonatszeitraum danach der berechnete
 Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich fünfzig v. H.
-des berechneten Umfangs ihres Verbrauchs von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt, sorgt für dieselben Zeiträume dafür, dass der
-berechnete Umfang ihrer Produktion des Stoffes jährlich fünfzig v. H. des berechneten Umfangs ihrer Produktion von 1991 nicht übersteigt. Zur Befriedigung der
-grundlegenden nationalen Bedürfnisse der in Absatz 1 Artikel 5 bezeichneten Vertragsparteien darf jedoch der berechnete Umfang ihrer Produktion diese Grenze um
-bis zu zehn v. H. des berechneten Umfangs ihrer Produktion von 1991 übersteigen.49
-4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 2003 beginnt, und im Zwölfmonatszeitraum danach der berechnete
-Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich dreissig v. H.
-des berechneten Umfangs ihres Verbrauchs von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt, sorgt für dieselben Zeiträume dafür, dass der
-berechnete Umfang ihrer Produktion des Stoffes jährlich dreissig v. H. des berechneten Umfangs ihrer Produktion von 1991 nicht übersteigt. Zur Befriedigung der
+des berechneten Umfangs ihres Verbrauchs von 1991 nicht übersteigt. Jede Ver-
+
 47
 
 48
+
 49
 
+Eingefügt durch Art. 1 Bst. H der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
+2792; BBl 1996 I 541).
 Eingefügt durch Art. 1 Bst. I der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541). Fassung gemäss den Anpassungen
 vom 7. Dez. 1995, in Kraft getreten für die Schweiz am 1. Jan. 1997 (AS 2013 1275).
-Fassung gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
-am 5. Juni 1998 (AS 2013 1279).
 Fassung gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
 am 5. Juni 1998 (AS 2013 1279).
 
@@ -823,8 +822,17 @@ am 5. Juni 1998 (AS 2013 1279).
 
 Schutz des ökologischen Gleichgewichts
 
+tragspartei, die den Stoff herstellt, sorgt für dieselben Zeiträume dafür, dass der
+berechnete Umfang ihrer Produktion des Stoffes jährlich fünfzig v. H. des berechneten Umfangs ihrer Produktion von 1991 nicht übersteigt. Zur Befriedigung der
 grundlegenden nationalen Bedürfnisse der in Absatz 1 Artikel 5 bezeichneten Vertragsparteien darf jedoch der berechnete Umfang ihrer Produktion diese Grenze um
 bis zu zehn v. H. des berechneten Umfangs ihrer Produktion von 1991 übersteigen.50
+4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2003 beginnt, und im Zwölfmonatszeitraum danach der berechnete
+Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich dreissig v. H.
+des berechneten Umfangs ihres Verbrauchs von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt, sorgt für dieselben Zeiträume dafür, dass der
+berechnete Umfang ihrer Produktion des Stoffes jährlich dreissig v. H. des berechneten Umfangs ihrer Produktion von 1991 nicht übersteigt. Zur Befriedigung der
+grundlegenden nationalen Bedürfnisse der in Absatz 1 Artikel 5 bezeichneten Vertragsparteien darf jedoch der berechnete Umfang ihrer Produktion diese Grenze um
+bis zu zehn v. H. des berechneten Umfangs ihrer Produktion von 1991 übersteigen.51
 5. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 2005 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs geregelten Stoffes in Anlage E null nicht
@@ -837,42 +845,37 @@ Jahresdurchschnitt ihrer Produktion des geregelten Stoffes in Anlage E für grun
 1998 entspricht. Dieser Absatz findet Anwendung, ausser in dem Fall, dass die
 Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu
 erlauben, der zur Befriedigung von Zwecken notwendig ist, die sie einvernehmlich
-als wesentlich erachten.51
+als wesentlich erachten.52
 5bis. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2005 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihrer Produktion des geregelten Stoffes in Anlage E für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien
-achtzig v.H. des Jahresdurchschnitts ihrer Produktion dieses Stoffes für grundlegende nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1998
-nicht übersteigt.52
-5ter. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2015 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihrer Produktion des geregelten Stoffes in Anlage E für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien
-Null nicht übersteigt.53
-6. Der berechnete Umfang des Verbrauchs und der Produktion nach diesem Artikel
-schliessen nicht die Mengen ein, die von der Vertragspartei unter Quarantäneanwendung und vor der Verschiffung verwendet wurden.54
+achtzig v.H. des Jahresdurchschnitts ihrer Produktion dieses Stoffes für grundlegen-
 
 50
 51
-
 52
-53
-54
 
 16
 
 Fassung gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
 am 5. Juni 1998 (AS 2013 1279).
+Fassung gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
+am 5. Juni 1998 (AS 2013 1279).
 Eingefügt durch die Anpassungen vom 17. Sept. 1997 (AS 2013 1279). Bereinigt gemäss
 den Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am 28. Juli 2000
 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
-Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
-28. Juli 2000 (AS 2013 1283).
-Ursprünglich Abs. 5.
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Art. 2I55
-
 0.814.021
+
+de nationale Bedürfnisse während des Zeitraums von 1995 bis einschliesslich 1998
+nicht übersteigt.53
+5ter. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2015 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihrer Produktion des geregelten Stoffes in Anlage E für grundlegende nationale Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien
+Null nicht übersteigt.54
+6. Der berechnete Umfang des Verbrauchs und der Produktion nach diesem Artikel
+schliessen nicht die Mengen ein, die von der Vertragspartei unter Quarantäneanwendung und vor der Verschiffung verwendet wurden.55
+Art. 2I56
 
 Bromchlormethan
 
@@ -880,18 +883,178 @@ Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten
 am 1. Januar 2002 beginnt, und in jedem Zwölfmonatszeitraum danach, der berechnete Umfang ihres Verbrauchs und ihrer Produktion des geregelten Stoffes in Gruppe III der Anlage C Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit
 nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen
 einvernehmlich als wesentlich erachtet werden.
+Art. 2J57
+
+Teilfluorierte Kohlenwasserstoffe
+
+1. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2019 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Anlage F, ausgedrückt
+in CO2-Äquivalent, den für die jeweilige Spanne von Jahren in den Buchstaben a
+bis e festgelegten Prozentsatz des Jahresdurchschnitts des berechneten Umfangs
+ihres Verbrauchs der geregelten Stoffe der Anlage F für die Jahre 2011, 2012 und
+2013 zuzüglich 15 Prozent des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Gruppe I der Anlage C gemäss Artikel 2F Absatz 1, ausgedrückt in
+CO2-Äquivalent, nicht übersteigt:
+
+53
+54
+55
+56
+
+57
+
+a)
+
+2019 bis 2023: 90 Prozent;
+
+b)
+
+2024 bis 2028: 60 Prozent;
+
+c)
+
+2029 bis 2033: 30 Prozent;
+
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Eingefügt durch die Anpassungen vom 3. Dez. 1999, in Kraft getreten für die Schweiz am
+28. Juli 2000 (AS 2013 1283).
+Ursprünglich Abs. 5.
+Eingefügt durch Art. 1 Bst. D der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
+3287; BBl 2002 947).
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
+
+17
+
+0.814.021
+d)
+
+2034 bis 2035: 20 Prozent;
+
+e)
+
+2036 und danach: 15 Prozent.
+
+Schutz des ökologischen Gleichgewichts
+
+2. Ungeachtet des Absatzes 1 können die Vertragsparteien beschliessen, dass eine
+Vertragspartei dafür sorgen muss, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2020 beginnt, und in jedem Zwölfmonatszeitraum danach der
+berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Anlage F, ausgedrückt
+in CO2-Äquivalent, den für die jeweilige Spanne von Jahren in den Buchstaben a
+bis e festgelegten Prozentsatz des Jahresdurchschnitts des berechneten Umfangs
+ihres Verbrauchs der geregelten Stoffe der Anlage F für die Jahre 2011, 2012 und
+2013 zuzüglich 25 Prozent des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Gruppe I der Anlage C gemäss Artikel 2F Absatz 1, ausgedrückt in
+CO2-Äquivalent, nicht übersteigt:
+a)
+
+2020 bis 2024: 95 Prozent;
+
+b)
+
+2025 bis 2028: 65 Prozent;
+
+c)
+
+2029 bis 2033: 30 Prozent;
+
+d)
+
+2034 bis 2035: 20 Prozent;
+
+e)
+
+2036 und danach: 15 Prozent.
+
+3. Jede Vertragspartei, welche die geregelten Stoffe der Anlage F produziert, sorgt
+dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2019
+beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihrer
+Produktion der geregelten Stoffe in Anlage F, ausgedrückt in CO2-Äquivalent, den
+für die jeweilige Spanne von Jahren in den Buchstaben a bis e festgelegten Prozentsatz des Jahresdurchschnitts des berechneten Umfangs ihrer Produktion der geregelten Stoffe der Anlage F für die Jahre 2011, 2012 und 2013 zuzüglich 15 Prozent des
+berechneten Umfangs ihrer Produktion der geregelten Stoffe der Gruppe I der Anlage C gemäss Artikel 2F Absatz 2, ausgedrückt in CO2-Äquivalent, nicht übersteigt:
+a)
+
+2019 bis 2023: 90 Prozent;
+
+b)
+
+2024 bis 2028: 60 Prozent;
+
+c)
+
+2029 bis 2033: 30 Prozent;
+
+d)
+
+2034 bis 2035: 20 Prozent;
+
+e)
+
+2036 und danach: 15 Prozent.
+
+4. Ungeachtet des Absatzes 3 können die Vertragsparteien beschliessen, dass eine
+Vertragspartei, welche die geregelten Stoffe in Anlage F herstellt, dafür sorgen
+muss, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2020
+beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihrer
+Produktion der geregelten Stoffe in Anlage F, ausgedrückt in CO2-Äquivalent, den
+für die jeweilige Spanne von Jahren in den Buchstaben a bis e festgelegten Prozentsatz des Jahresdurchschnitts des berechneten Umfangs ihrer Produktion der geregelten Stoffe der Anlage F für die Jahre 2011, 2012 und 2013 zuzüglich 25 Prozent des
+berechneten Umfangs ihrer Produktion der geregelten Stoffe der Gruppe I der Anlage C gemäss Artikel 2F Absatz 2, ausgedrückt in CO2-Äquivalent, nicht übersteigt:
+
+18
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+a)
+
+2020 bis 2024: 95 Prozent;
+
+b)
+
+2025 bis 2028: 65 Prozent;
+
+c)
+
+2029 bis 2033: 30 Prozent;
+
+d)
+
+2034 bis 2035: 20 Prozent;
+
+e)
+
+2036 und danach: 15 Prozent.
+
+0.814.021
+
+5. Die Absätze 1 bis 4 finden Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur
+Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als ausgenommene Zwecke erachtet werden.
+6. Jede Vertragspartei, die Stoffe der Gruppe I der Anlage C oder der Anlage F
+herstellt, sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am
+1. Januar 2020 beginnt, und in jedem Zwölfmonatszeitraum danach ihre Emissionen
+der Stoffe der Gruppe II der Anlage F, die in jeder Produktionsanlage erzeugt werden, die Stoffe der Gruppe I der Anlage C oder Stoffe der Anlage F herstellt, innerhalb desselben Zwölfmonatszeitraums durch von den Vertragsparteien genehmigte
+Technologie so weit wie möglich vernichtet werden.
+7. Jede Vertragspartei sorgt dafür, dass die Vernichtung von Stoffen der Gruppe II
+der Anlage F, die von Anlagen erzeugt werden, die Stoffe der Gruppe I der Anlage
+C oder Stoffe der Anlage F herstellen, ausschliesslich durch von den Vertragsparteien genehmigte Technologien vernichtet werden.
 Art. 3
 
 Berechnung der Grundlagen für Regelungen
 
-Für die Zwecke der Artikel 2, 2A bis 2I und 5 bestimmt jede Vertragspartei für jede
-Gruppe von Stoffen in Anlage A, Anlage B, Anlage C oder Anlage E den berechneten Umfang:56
+1. Für die Zwecke der Artikel 2, 2A bis 2J und 5 bestimmt jede Vertragspartei für
+jede Gruppe von Stoffen in Anlage A, Anlage B, Anlage C, Anlage E oder Anlage F
+den berechneten Umfang:58
+
+58
+59
+
 a)
 
 ihrer Produktion durch;
-i)57 Multiplikation der jährlichen Produktion jedes geregelten Stoffes mit
+i)59 Multiplikation der jährlichen Produktion jedes geregelten Stoffes mit
 dem in Anlage A, Anlage B, Anlage C oder Anlage E für diesen Stoff
-festgelegten Ozonabbaupotential, und
+festgelegten Ozonabbaupotential, sofern in Absatz 2 nichts anderes bestimmt ist, und
 ii) Addition der Ergebnisse für jede Gruppe;
 
 b)
@@ -903,68 +1066,43 @@ c)
 
 ihres Verbrauchs durch Addition des berechneten Umfangs ihrer Produktion
 und ihrer Einfuhren und Subtraktion des berechneten Umfangs ihrer Ausfuhren, bestimmt nach den Buchstaben a und b. Vom 1. Januar 1993 an werden
-jedoch Ausfuhren geregelter Stoffe an Nichtvertragsparteien bei der Berechnung des Umfangs des Verbrauchs der ausführenden Vertragspartei nicht
-abgezogen.
 
-Art. 4
-
-Regelung des Handels mit Nichtvertragsparteien
-
-1. Mit Wirkung vom 1. Januar 1990 verbietet jede Vertragspartei die Einfuhr der
-geregelten Stoffe in Anlage A aus jedem Staat, der nicht Vertragspartei des Protokolls ist.58
-55
-
-56
-
-57
-
-58
-
-Eingefügt durch Art. 1 Bst. D der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
+Fassung gemäss Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
 Bereinigt gemäss Art. 1 Bst. J der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. E der Änd.
-vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die
-Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-Bereinigt gemäss Art. 1 Bst. J der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
+11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und Art. 1 der Änd. vom 15. Okt.
+2016, in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421)..
 
-17
+19
 
 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
+jedoch Ausfuhren geregelter Stoffe an Nichtvertragsparteien bei der Berechnung des Umfangs des Verbrauchs der ausführenden Vertragspartei nicht
+abgezogen;
+d)60 ihrer Emissionen der Stoffe der Gruppe II der Anlage F, die in jeder Anlage
+erzeugt werden, die Stoffe der Gruppe I der Anlage C oder Stoffe der Anlage
+F herstellt, unter anderem unter Einbeziehung der durch Leckagen an Ausrüstungen, durch industrielle Abluftöffnungen und durch Geräte zur Vernichtung der Stoffe emittierten Mengen, aber unter Ausschluss der zur Verwendung, Vernichtung oder Lagerung aufgefangenen Mengen.
+2. Bei der Berechnung des in CO2-Äquivalent ausgedrückten Umfangs der Produktion, des Verbrauchs, der Einfuhren, Ausfuhren und Emissionen der Stoffe der
+Anlage F und der Gruppe I der Anlage C für die Zwecke des Artikels 2J, des Artikels 2 Absatz 5 und des Artikels 3 Absatz 1 Buchstabe d verwendet jede Vertragspartei die in Gruppe I der Anlage A, in Anlage C und in Anlage F aufgeführten
+globalen Treibhauspotentiale dieser Stoffe.61
+Art. 4
+
+Regelung des Handels mit Nichtvertragsparteien
+
+1. Mit Wirkung vom 1. Januar 1990 verbietet jede Vertragspartei die Einfuhr der
+geregelten Stoffe in Anlage A aus jedem Staat, der nicht Vertragspartei des Protokolls ist.62
 1bis. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr der geregelten Stoffe in Anlage B aus jedem Staat, der nicht
-Vertragspartei des Protokolls ist.59
+Vertragspartei des Protokolls ist.63
 1ter. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr aller geregelten Stoffe in Gruppe II der Anlage C aus jedem
-Staat, der nicht Vertragspartei des Protokolls ist.60
+Staat, der nicht Vertragspartei des Protokolls ist.64
 1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
 Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der
-nicht Vertragspartei des Protokolls ist.61
-1quinquies. Mit Wirkung vom 1. Januar 2004 verbietet jede Vertragspartei die Einfuhr
-der geregelten Stoffe in Gruppe I der Anlage C aus jedem Staat, der nicht Vertragspartei des Protokolls ist.62
-1sexies. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
-Vertragspartei die Einfuhr des geregelten Stoffes in Gruppe III der Anlage C aus
-jedem Staat, der nicht Vertragspartei des Protokolls ist.63
-2. Mit Wirkung vom 1. Januar 1993 verbietet jede Vertragspartei die Ausfuhr aller
-geregelten Stoffe in Anlage A in jeden Staat, der nicht Vertragspartei des Protokolls
-ist.64
-2bis. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
-Vertragspartei die Ausfuhr aller geregelten Stoffe in Anlage B in jeden Staat, der
 nicht Vertragspartei des Protokolls ist.65
 
-59
-
 60
-
 61
-
 62
 
 63
@@ -973,8 +1111,15 @@ nicht Vertragspartei des Protokolls ist.65
 
 65
 
-18
+20
 
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
+Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
 Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
 1992 2227; BBl 1991 IV 229).
@@ -984,45 +1129,29 @@ Eingefügt durch Art. 1 Bst. K der Änd. vom 25. Nov. 1992, von der BVers genehm
 Eingefügt durch Art. 1 Bst. A der Änd. vom 17. Sept. 1997, von der BVers genehmigt am
 6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3288
 3287; BBl 2002 947).
-Eingefügt durch Art. 1 Bst. F der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-Eingefügt durch Art. 1 Bst. F der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
+1quinquies. Mit Wirkung vom 1. Januar 2004 verbietet jede Vertragspartei die Einfuhr
+der geregelten Stoffe in Gruppe I der Anlage C aus jedem Staat, der nicht Vertragspartei des Protokolls ist.66
+1sexies. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
+Vertragspartei die Einfuhr des geregelten Stoffes in Gruppe III der Anlage C aus
+jedem Staat, der nicht Vertragspartei des Protokolls ist.67
+2. Mit Wirkung vom 1. Januar 1993 verbietet jede Vertragspartei die Ausfuhr aller
+geregelten Stoffe in Anlage A in jeden Staat, der nicht Vertragspartei des Protokolls
+ist.68
+2bis. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
+Vertragspartei die Ausfuhr aller geregelten Stoffe in Anlage B in jeden Staat, der
+nicht Vertragspartei des Protokolls ist.69
 2ter. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
 Vertragspartei die Ausfuhr aller geregelten Stoffe in Gruppe II der Anlage C in
-jeden Staat, der nicht Vertragspartei des Protokolls ist.66
+jeden Staat, der nicht Vertragspartei des Protokolls ist.70
 2quater. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
 Vertragspartei die Ausfuhr des geregelten Stoffes in Anlage E in jeden Staat, der
-nicht Vertragspartei des Protokolls ist.67
-2quinquies. Mit Wirkung vom 1. Januar 2004 verbietet jede Vertragspartei die Ausfuhr der geregelten Stoffe in Gruppe I der Anlage C in jeden Staat, der nicht Vertragspartei des Protokolls ist.68
-2sexies. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
-Vertragspartei die Ausfuhr des geregelten Stoffes in Gruppe III der Anlage C in
-jeden Staat, der nicht Vertragspartei des Protokolls ist.69
-3. Bis zum 1. Januar 1992 erarbeiten die Vertragsparteien nach den in Artikel 10
-des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Anlage A enthalten. Vertragsparteien, die gegen
-die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus
-Staaten, die nicht Vertragsparteien des Protokolls sind.70
-3bis. Innerhalb von drei Jahren nach Inkrafttreten dieses Absatzes erarbeiten die
-Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Anlage B
-enthalten. Vertragsparteien, die gegen die Anlage nicht Einspruch nach diesen
-Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der
-Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des
-Protokolls sind.71
-3ter. Innerhalb von drei Jahren nach Inkrafttreten dieses Absatzes erarbeiten die
-Vertragsparteien nach den in Artikel 10 des Übereinkommens72 vorgesehenen
+nicht Vertragspartei des Protokolls ist.71
+2quinquies. Mit Wirkung vom 1. Januar 2004 verbietet jede Vertragspartei die Ausfuhr der geregelten Stoffe in Gruppe I der Anlage C in jeden Staat, der nicht Vertragspartei des Protokolls ist.72
 
 66
 
@@ -1038,6 +1167,18 @@ Vertragsparteien nach den in Artikel 10 des Übereinkommens72 vorgesehenen
 
 72
 
+Eingefügt durch Art. 1 Bst. F der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
+3287; BBl 2002 947).
+Eingefügt durch Art. 1 Bst. F der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
+3287; BBl 2002 947).
+Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
 Eingefügt durch Art. 1 Bst. L der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
 11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
 2792; BBl 1996 I 541).
@@ -1047,6 +1188,47 @@ Eingefügt durch Art. 1 Bst. B der Änd. vom 17. Sept. 1997, von der BVers geneh
 Eingefügt durch Art. 1 Bst. G der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
 6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
 3287; BBl 2002 947).
+
+21
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
+2sexies. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
+Vertragspartei die Ausfuhr des geregelten Stoffes in Gruppe III der Anlage C in
+jeden Staat, der nicht Vertragspartei des Protokolls ist.73
+3. Bis zum 1. Januar 1992 erarbeiten die Vertragsparteien nach den in Artikel 10
+des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Anlage A enthalten. Vertragsparteien, die gegen
+die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus
+Staaten, die nicht Vertragsparteien des Protokolls sind.74
+3bis. Innerhalb von drei Jahren nach Inkrafttreten dieses Absatzes erarbeiten die
+Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Anlage B
+enthalten. Vertragsparteien, die gegen die Anlage nicht Einspruch nach diesen
+Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der
+Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des
+Protokolls sind.75
+3ter. Innerhalb von drei Jahren nach Inkrafttreten dieses Absatzes erarbeiten die
+Vertragsparteien nach den in Artikel 10 des Übereinkommens76 vorgesehenen
+Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Gruppe
+II der Anlage C enthalten. Vertragsparteien, die gegen die Anlage nicht Einspruch
+nach diesen Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.77
+4. Bis zum 1. Januar 1994 befinden die Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die mit geregelten Stoffen in Anlage A
+hergestellt werden, jedoch keine geregelten Stoffe in Anlage A enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind, zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien
+nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die gegen die Anlage nicht
+Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken
+
+73
+
+74
+
+75
+
+76
+77
+
+22
+
 Eingefügt durch Art. 1 Bst. G der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
 6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
 3287; BBl 2002 947).
@@ -1057,22 +1239,16 @@ Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehm
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
 1992 2227; BBl 1991 IV 229).
 SR 0.814.02
+Eingefügt durch Art. 1 Bst. M der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
+2792; BBl 1996 I 541).
 
-19
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
-Schutz des ökologischen Gleichgewichts
-
-Verfahren in einer Anlage eine Liste der Erzeugnisse, die geregelte Stoffe in Gruppe
-II der Anlage C enthalten. Vertragsparteien, die gegen die Anlage nicht Einspruch
-nach diesen Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.73
-4. Bis zum 1. Januar 1994 befinden die Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die mit geregelten Stoffen in Anlage A
-hergestellt werden, jedoch keine geregelten Stoffe in Anlage A enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind, zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien
-nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die gegen die Anlage nicht
-Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken
 innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse
-aus Staaten, die nicht Vertragsparteien des Protokolls sind.74
+aus Staaten, die nicht Vertragsparteien des Protokolls sind.78
 4bis. Innerhalb von fünf Jahren nach Inkrafttreten dieses Absatzes befinden die
 Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die
 mit geregelten Stoffen in Anlage B hergestellt werden, jedoch keine geregelten
@@ -1081,7 +1257,7 @@ sind, zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden w
 erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien,
 die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
 Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls
-sind.75
+sind.79
 4ter. Innerhalb von fünf Jahren nach Inkrafttreten dieses Absatzes befinden die
 Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die
 mit geregelten Stoffen in Gruppe II der Anlage C hergestellt werden, jedoch keine
@@ -1089,53 +1265,13 @@ solchen Stoffe enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls
 zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird,
 erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien,
 die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
-
-73
-
-74
-
-75
-
-20
-
-Eingefügt durch Art. 1 Bst. M der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-0.814.021
-
 Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls
-sind.76
+sind.80
 5. Jede Vertragspartei wird nach besten Kräften bestrebt sein, der Ausfuhr von
 Technologie zur Herstellung und Verwendung geregelter Stoffe in den Anlagen A,
-B, C und E in Staaten, die nicht Vertragsparteien des Protokolls sind, entgegenzuwirken.77
+B, C und E in Staaten, die nicht Vertragsparteien des Protokolls sind, entgegenzuwirken.81
 6. Jede Vertragspartei sieht davon ab, neue Subventionen, Hilfen, Kredite, Garantien oder Versicherungsprogramme für die Ausfuhr von Erzeugnissen, Ausrüstung,
 Anlagen oder Technologie, welche die Herstellung geregelter Stoffe in den Anlagen
-A, B, C und E erleichtern, in Staaten zur Verfügung zu stellen, die nicht Vertragsparteien des Protokolls sind.78
-7. Die Absätze 5 und 6 gelten nicht für Erzeugnisse, Ausrüstung, Anlagen oder
-Technologie, welche die Einkapselung, Rückgewinnung, Verwertung oder Vernichtung geregelter Stoffe in den Anlagen A, B, C und E verbessern, die Entwicklung
-alternativer Stoffe fördern oder sonst zur Verminderung der Emissionen geregelter
-Stoffe beitragen.79
-8. Ungeachtet der Bestimmungen dieses Artikels können die in den Absätzen 1 bis
-4ter bezeichneten Einfuhren aus jedem Staat, der nicht Vertragspartei des Protokolls
-ist, und die in den Absätzen 1 bis 4ter bezeichneten Ausfuhren in jeden Staat, der
-nicht Vertragspartei des Protokolls ist, erlaubt werden, wenn eine Tagung der Vertragsparteien feststellt, dass der betreffende Staat den Artikel 2, die Artikel 2A bis 2I
-und den vorliegenden Artikel voll einhält und diesbezügliche Daten nach Artikel 7
-vorgelegt hat.80
-9. Im Sinne dieses Artikels umfasst der Begriff «Staat, der nicht Vertragspartei des
-Protokolls ist» im Hinblick auf einen bestimmten geregelten Stoff einen Staat oder
-
-76
-
-77
 
 78
 
@@ -1143,40 +1279,86 @@ Protokolls ist» im Hinblick auf einen bestimmten geregelten Stoff einen Staat o
 
 80
 
+81
+
+Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
 Eingefügt durch Art. 1 Bst. N der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
 11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
 2792; BBl 1996 I 541).
 Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in
-Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-Bereinigt gemäss Art. 1 Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-Bereinigt gemäss Art. 1 Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. P der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
-(AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. I der Änd. vom
-3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die
-Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
+Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002
+(AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
 
-21
+23
 
 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
+A, B, C und E erleichtern, in Staaten zur Verfügung zu stellen, die nicht Vertragsparteien des Protokolls sind.82
+7. Die Absätze 5 und 6 gelten nicht für Erzeugnisse, Ausrüstung, Anlagen oder
+Technologie, welche die Einkapselung, Rückgewinnung, Verwertung oder Vernichtung geregelter Stoffe in den Anlagen A, B, C und E verbessern, die Entwicklung
+alternativer Stoffe fördern oder sonst zur Verminderung der Emissionen geregelter
+Stoffe beitragen.83
+8. Ungeachtet der Bestimmungen dieses Artikels können die in den Absätzen 1 bis
+4ter bezeichneten Einfuhren aus jedem Staat, der nicht Vertragspartei des Protokolls
+ist, und die in den Absätzen 1 bis 4ter bezeichneten Ausfuhren in jeden Staat, der
+nicht Vertragspartei des Protokolls ist, erlaubt werden, wenn eine Tagung der Vertragsparteien feststellt, dass der betreffende Staat den Artikel 2, die Artikel 2A bis 2I
+und den vorliegenden Artikel voll einhält und diesbezügliche Daten nach Artikel 7
+vorgelegt hat.84
+9. Im Sinne dieses Artikels umfasst der Begriff «Staat, der nicht Vertragspartei des
+Protokolls ist» im Hinblick auf einen bestimmten geregelten Stoff einen Staat oder
 eine Organisation der regionalen Wirtschaftsintegration, die nicht zugestimmt haben,
-durch die Regelungsmassnahmen für diesen Stoff gebunden zu sein.81
+durch die Regelungsmassnahmen für diesen Stoff gebunden zu sein.85
 10. Bis zum 1. Januar 1996 prüfen die Vertragsparteien, ob sie dieses Protokoll
 ändern sollen, um die in diesem Artikel genannten Massnahmen auf den Handel mit
 geregelten Stoffen in Gruppe I der Anlage C und in Anlage E mit Staaten, die nicht
-Vertragsparteien des Protokolls sind, auszudehnen.82
-Art. 4A83
+Vertragsparteien des Protokolls sind, auszudehnen.86
+
+82
+
+83
+
+84
+
+85
+
+86
+
+24
+
+Bereinigt gemäss Art. 1 Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+Bereinigt gemäss Art. 1 Bst. H der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+Fassung gemäss Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
+Bst. P der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
+(AS 2002 2793 2792; BBl 1996 I 541), Art. 1 Bst. I der Änd. vom 3. Dez. 1999, von der
+BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der
+Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am 1. Jan. 2019
+(AS 2018 5421).
+Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+Eingefügt durch Art. 1 Bst. Q der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
+2792; BBl 1996 I 541).
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
 Regelung des Handels mit den Vertragsparteien
+Art. 4A87
 1. Ist eine Vertragspartei, obwohl sie alle durchführbaren Schritte zur Erfüllung
 ihrer Verpflichtung aus dem Protokoll unternommen hat, nach Ablauf der für sie
 geltenden Auslauffrist für einen geregelten Stoff nicht in der Lage, die Produktion
@@ -1186,7 +1368,7 @@ einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und zu
 Vernichtung geschieht.
 2. Absatz 1 dieses Artikels gilt unbeschadet der Wirkungsweise des Artikels 11 des
 Übereinkommens und des nach Artikel 8 des Protokolls entwickelten Nichteinhaltungsverfahrens.
-Art. 4B84
+Art. 4B88
 
 Lizenzerteilung
 
@@ -1197,41 +1379,41 @@ Stoffen der Anlagen A–E ein und setzt es um.
 bezeichneten Vertragsparteien, die sich nicht in der Lage sieht, ein System zur
 Lizenzerteilung für die Einfuhr und Ausfuhr von geregelten Stoffen der Anlagen C
 und E einzurichten und umzusetzen, solche Massnahmen bis 1. Januar 2005 beziehungsweise 1. Januar 2002 hinausschieben.
+2bis. Jede Vertragspartei richtet bis zum 1. Januar 2019 oder innerhalb von drei
+Monaten ab dem Zeitpunkt, zu dem dieser Absatz für sie in Kraft tritt, je nachdem,
+welcher Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und
+Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten Stoffen in Anlage F ein und setzt es um. Jede der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien, die sich nicht in der Lage sieht, ein solches System bis
+zum 1. Januar 2019 einzurichten und umzusetzen, kann solche Massnahmen bis zum
+1. Januar 2021 hinausschieben.89
+3. Innerhalb von drei Monaten ab dem Zeitpunkt der Einführung ihres Systems zur
+Lizenzerteilung berichtet jede Vertragspartei dem Sekretariat über die Einrichtung
+und die Wirkungsweise des Systems.
 
-81
+87
 
-82
+88
 
-83
+89
 
-84
-
-22
-
-Eingefügt durch Art. 1 Bst. O der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-Eingefügt durch Art. 1 Bst. Q der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
 Eingefügt durch Art. 1 Bst. E der Änd. vom 17. Sept. 1997, von der BVers genehmigt am
 6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3288
 3287; BBl 2002 947).
 Eingefügt durch Art. 1 Bst. F der Änd. vom 17. Sept. 1997, von der BVers genehmigt am
 6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3288
 3287; BBl 2002 947).
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
 
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+25
 
 0.814.021
 
-3. Innerhalb von drei Monaten ab dem Zeitpunkt der Einführung ihres Systems zur
-Lizenzerteilung berichtet jede Vertragspartei dem Sekretariat über die Einrichtung
-und die Wirkungsweise des Systems.
+Schutz des ökologischen Gleichgewichts
+
 4. Das Sekretariat erstellt in regelmässigen Abständen eine Liste der Vertragsparteien, die ihm über ihre Systeme zur Lizenzerteilung berichtet haben, und übermittelt
 sie allen Vertragsparteien; das Sekretariat übersendet diese Angaben an den Durchführungsausschuss zur Prüfung und zur Abgabe geeigneter Empfehlungen an die
 Vertragsparteien.
-Art. 585
+Art. 590
 
 Besondere Lage der Entwicklungsländer
 
@@ -1241,14 +1423,18 @@ um ihre grundlegenden nationalen Bedürfnisse zu decken; jedoch findet jede weit
 Änderung der Anpassungen oder der Änderung, die auf der zweiten Tagung der
 Vertragsparteien am 29. Juni 1990 in London angenommen wurden, auf die in
 diesem Absatz bezeichneten Vertragsparteien Anwendung, nachdem die in Absatz 8
-vorgesehene Überprüfung stattgefunden hat, und gründet sich auf die Schlussfolgerungen dieser Überprüfung.86
+vorgesehene Überprüfung stattgefunden hat, und gründet sich auf die Schlussfolgerungen dieser Überprüfung.91
 1bis. Unter Berücksichtigung der Überprüfung nach Absatz 8 des vorliegenden
 Artikels, der Bewertungen nach Artikel 6 und aller anderen zweckdienlichen Informationen beschliessen die Vertragsparteien bis zum 1. Januar 1996 nach dem in
 Artikel 2 Absatz 9 dargelegten Verfahren:
 
-85
+90
 
-86
+91
+
+92
+
+26
 
 a)
 
@@ -1262,7 +1448,7 @@ in Bezug auf Artikel 2G, die Auslauffrist für die Produktion und den Verbrauch 
 
 c)
 
-in Bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die Regelungszeitpläne für die Produktion und den Verbrauch des geregelten Stof-
+in Bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die Regelungszeitpläne für die Produktion und den Verbrauch des geregelten Stoffes in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden.92
 
 Fassung gemäss Art. 1 Bst. P der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
@@ -1270,75 +1456,78 @@ Fassung gemäss Art. 1 Bst. P der Änd. vom 29. Juni 1990, von der BVers genehmi
 Bereinigt gemäss Art. 1 Bst. R der Änd. vom 25. Nov. 1992, von der BVers genehmigt
 am 11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
 2792; BBl 1996 I 541).
-
-23
-
-0.814.021
-
-Schutz des ökologischen Gleichgewichts
-
-fes in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden.87
-2. Eine in Absatz 1 bezeichnete Vertragspartei darf jedoch weder einen jährlichen
-berechneten Umfang des Verbrauchs der geregelten Stoffe in Anlage A von 0,3 kg
-pro Kopf noch einen jährlichen berechneten Umfang des Verbrauchs der geregelten
-Stoffe in Anlage B von 0,2 kg pro Kopf überschreiten.
-3. Bei der Durchführung der in den Artikeln 2A bis 2E festgelegten Regelungsmassnahmen hat jede in Absatz 1 bezeichnete Vertragspartei das Recht:
-a)88 für geregelte Stoffe nach Anlage A entweder den Durchschnitt des jährlichen
-berechneten Umfangs ihres Verbrauchs von 1995 bis 1997 oder einen berechneten Umfang des Verbrauchs von 0,3 kg pro Kopf als Grundlage für
-die Feststellung der Einhaltung der Regelungsmassnahmen zu benutzen,
-wenn dieser Wert niedriger ist, was den Verbrauch anbelangt;
-b)89 für geregelte Stoffe nach Anlage B den Durchschnitt des jährlichen berechneten Umfangs ihres Verbrauchs von 1998 bis 2000 oder einen berechneten
-Umfang des Verbrauchs von 0,2 kg pro Kopf als Grundlage für die Feststellung der Einhaltung der Regelungsmassnahmen zu benutzen, wenn dieser
-Wert niedriger ist, was den Verbrauch anbelangt;
-c)90 Für geregelte Stoffe unter Anlage A entweder den Durchschnitt ihres jährlichen berechneten Umfangs der Produktion für den Zeitraum von 1995 bis
-1997 oder einen berechneten Umfang der Produktion von 0,3 Kilogramm
-pro Kopf als Grundlage zur Bestimmung der Einhaltung der die Produktion
-betreffenden Regelungsmassnahmen, wenn dieser Wert niedriger ist;
-d)91 Für geregelte Stoffe unter Anhang B entweder den Durchschnitt ihres jährlichen berechneten Umfangs der Produktion für den Zeitraum von 1998 bis
-2000 oder einen berechneten Umfang der Produktion von 0,2 Kilogramm
-pro Kopf als Grundlage zur Bestimmung der Einhaltung der die Produktion
-betreffenden Regelungsmassnahmen, wenn dieser Wert geringer ist
-4. Sieht sich eine in Absatz 1 bezeichnete Vertragspartei zu irgendeiner Zeit, bevor
-die in den Artikeln 2A bis 2I bezeichneten Verpflichtungen hinsichtlich der Regelungsmassnahmen auf sie Anwendung finden, nicht in der Lage, eine ausreichende
-Versorgung mit geregelten Stoffen zu erlangen, so kann sie dies dem Sekretariat
-notifizieren. Das Sekretariat übermittelt eine Kopie dieser Notifikation umgehend
-87
-
-88
-89
-90
-91
-
-24
-
 Eingefügt durch Art. 1 Bst. S der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
 11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
 2792; BBl 1996 I 541).
-Bereinigt gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
-am 5. Juni 1998 (AS 2013 1279).
-Bereinigt gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
-am 5. Juni 1998 (AS 2013 1279).
-Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
-am 5. Juni 1998 (AS 2013 1279).
-Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
-am 5. Juni 1998 (AS 2013 1279).
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
+2. Eine in Absatz 1 bezeichnete Vertragspartei darf jedoch weder einen jährlichen
+berechneten Umfang des Verbrauchs der geregelten Stoffe in Anlage A von 0,3 kg
+pro Kopf noch einen jährlichen berechneten Umfang des Verbrauchs der geregelten
+Stoffe in Anlage B von 0,2 kg pro Kopf überschreiten.
+3. Bei der Durchführung der in den Artikeln 2A bis 2E festgelegten Regelungsmassnahmen hat jede in Absatz 1 bezeichnete Vertragspartei das Recht:
+a)93 für geregelte Stoffe nach Anlage A entweder den Durchschnitt des jährlichen
+berechneten Umfangs ihres Verbrauchs von 1995 bis 1997 oder einen berechneten Umfang des Verbrauchs von 0,3 kg pro Kopf als Grundlage für
+die Feststellung der Einhaltung der Regelungsmassnahmen zu benutzen,
+wenn dieser Wert niedriger ist, was den Verbrauch anbelangt;
+b)94 für geregelte Stoffe nach Anlage B den Durchschnitt des jährlichen berechneten Umfangs ihres Verbrauchs von 1998 bis 2000 oder einen berechneten
+Umfang des Verbrauchs von 0,2 kg pro Kopf als Grundlage für die Feststellung der Einhaltung der Regelungsmassnahmen zu benutzen, wenn dieser
+Wert niedriger ist, was den Verbrauch anbelangt;
+c)95 Für geregelte Stoffe unter Anlage A entweder den Durchschnitt ihres jährlichen berechneten Umfangs der Produktion für den Zeitraum von 1995 bis
+1997 oder einen berechneten Umfang der Produktion von 0,3 Kilogramm
+pro Kopf als Grundlage zur Bestimmung der Einhaltung der die Produktion
+betreffenden Regelungsmassnahmen, wenn dieser Wert niedriger ist;
+d)96 Für geregelte Stoffe unter Anhang B entweder den Durchschnitt ihres jährlichen berechneten Umfangs der Produktion für den Zeitraum von 1998 bis
+2000 oder einen berechneten Umfang der Produktion von 0,2 Kilogramm
+pro Kopf als Grundlage zur Bestimmung der Einhaltung der die Produktion
+betreffenden Regelungsmassnahmen, wenn dieser Wert geringer ist
+4. Sieht sich eine in Absatz 1 bezeichnete Vertragspartei zu irgendeiner Zeit, bevor
+die in den Artikeln 2A bis 2J bezeichneten Verpflichtungen hinsichtlich der Regelungsmassnahmen auf sie Anwendung finden, nicht in der Lage, eine ausreichende
+Versorgung mit geregelten Stoffen zu erlangen, so kann sie dies dem Sekretariat
+notifizieren. Das Sekretariat übermittelt eine Kopie dieser Notifikation umgehend
 den Vertragsparteien; diese beraten die Angelegenheit auf ihrer nächsten Tagung
-und beschliessen angemessene Massnahmen.92
+und beschliessen angemessene Massnahmen.97
+
+93
+94
+95
+96
+97
+
+Bereinigt gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
+am 5. Juni 1998 (AS 2013 1279).
+Bereinigt gemäss den Anpassungen vom 17. Sept. 1997, in Kraft getreten für die Schweiz
+am 5. Juni 1998 (AS 2013 1279).
+Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
+am 5. Juni 1998 (AS 2013 1279).
+Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
+am 5. Juni 1998 (AS 2013 1279).
+Bereinigt gemäss Art. 1 Bst. J der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+
+27
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
 5. Die Entwicklung der Fähigkeit der in Absatz 1 bezeichneten Vertragsparteien zur
-Erfüllung ihrer Verpflichtungen, die in den Artikeln 2A bis 2E und Artikel 2I bezeichneten Regelungsmassnahmen und alle in den Artikeln 2F bis 2H bezeichneten
-Regelungsmassnahmen, die nach Absatz 1bis des vorliegenden Artikels beschlossen
-werden, einzuhalten, und die Umsetzung dieser Massnahmen durch diese Vertragsparteien sind abhängig von der wirksamen Durchführung der in Artikel 10 vorgesehenen finanziellen Zusammenarbeit und der in Artikel 10 A vorgesehenen Weitergabe von Technologie.93
+Erfüllung ihrer Verpflichtungen, die in den Artikeln 2A bis 2E und den Artikeln 2I
+und 2J bezeichneten Regelungsmassnahmen und alle in den Artikeln 2F bis 2H
+bezeichneten Regelungsmassnahmen, die nach Absatz 1bis des vorliegenden Artikels
+beschlossen werden, einzuhalten, und die Umsetzung dieser Massnahmen durch
+diese Vertragsparteien sind abhängig von der wirksamen Durchführung der in Artikel 10 vorgesehenen finanziellen Zusammenarbeit und der in Artikel 10 A vorgesehenen Weitergabe von Technologie.98
 6. Jede in Absatz 1 bezeichnete Vertragspartei kann dem Sekretariat jederzeit
 schriftlich notifizieren, dass sie, obwohl sie alle durchführbaren Schritte unternommen hat, aufgrund der unzureichenden Durchführung der Artikel 10 und 10 A
-nicht in der Lage ist, einzelne oder alle in den Artikeln 2A bis 2E und Artikel 2I
-genannten Verpflichtungen oder einzelne oder alle in den Artikeln 2F bis 2H genannten Verpflichtungen, die nach Absatz 1bis des vorliegenden Artikels beschlossen
-werden, zu erfüllen. Das Sekretariat übermittelt eine Kopie der Notifikation umgehend den Vertragsparteien; diese beraten die Angelegenheiten auf ihrer nächsten
-Tagung unter gebührender Berücksichtigung des Absatzes 5 und beschliessen angemessene Massnahmen.94
+nicht in der Lage ist, einzelne oder alle in den Artikeln 2A bis 2E und den Artikeln
+2I und 2J genannten Verpflichtungen oder einzelne oder alle in den Artikeln 2F bis
+2H genannten Verpflichtungen, die nach Absatz 1bis des vorliegenden Artikels
+beschlossen werden, zu erfüllen. Das Sekretariat übermittelt eine Kopie der Notifikation umgehend den Vertragsparteien; diese beraten die Angelegenheiten auf ihrer
+nächsten Tagung unter gebührender Berücksichtigung des Absatzes 5 und beschliessen angemessene Massnahmen.99
 7. In der Zeit zwischen der Notifikation und der Tagung der Vertragsparteien, auf
 der die in Absatz 6 bezeichneten angemessenen Massnahmen beschlossen werden
 sollen, oder während eines weiteren Zeitraums, wenn die Tagung der Vertragsparteien dies beschliesst, werden die in Artikel 8 bezeichneten Verfahren bei Nichteinhaltung gegen die notifizierende Vertragspartei nicht angewendet.
@@ -1349,34 +1538,30 @@ den für diese Vertragsparteien geltenden Zeitplan für die Regelungsmassnahmen.
 obigem Absatz 8 Bezug genommen wird:
 a)
 
-92
+98
 
-93
+99
 
-94
+28
 
 Eine Vertragspartei, welche von Absatz 1 dieses Artikels erfasst ist, ist, um
-ihre grundlegenden nationalen Bedürfnisse zu decken, in Bezug auf die ge-
+ihre grundlegenden nationalen Bedürfnisse zu decken, in Bezug auf die geregelten Stoffe in Anlage A berechtigt, die Einhaltung der Regelungsmassnahmen, welche vom 2. Treffen der Vertragsparteien in London am 29. Juni
 
-Bereinigt gemäss Art. 1 Bst. J der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
 Bereinigt gemäss Art. 1 Bst. U der Änd. vom 25. Nov. 1992, von der BVers genehmigt
 am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. K der
-Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten
-für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
+Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
 Bereinigt gemäss Art. 1 Bst. V der Änd. vom 25. Nov. 1992, von der BVers genehmigt
 am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. K der
-Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten
-für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
+Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
 
-25
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
-Schutz des ökologischen Gleichgewichts
-
-regelten Stoffe in Anlage A berechtigt, die Einhaltung der Regelungsmassnahmen, welche vom 2. Treffen der Vertragsparteien in London am 29. Juni
 1990 angenommen wurden, um zehn Jahre zu verschieben; Verweise des
 Protokolls auf Artikel 2A und 2B sind in diesem Sinne zu lesen.
 b)
@@ -1384,10 +1569,10 @@ b)
 Eine Vertragspartei, welche von Absatz 1 dieses Artikels erfasst ist, ist, um
 ihre grundlegenden nationalen Bedürfnisse zu decken, in Bezug auf die geregelten Stoffe in Anlage B berechtigt, die Einhaltung der Regelungsmassnahmen, welche vom 2. Treffen der Vertragsparteien in London am 29. Juni
 1990 angenommen wurden, um zehn Jahre zu verschieben; Verweise des
-Protokolls auf Artikel 2C bis 2E sind in diesem Sinne zu lesen.95
+Protokolls auf Artikel 2C bis 2E sind in diesem Sinne zu lesen.100
 
 8ter. In Übereinstimmung mit obigem Absatz 1bis:
-a)96 Jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
+a)101 Jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
 Zeitraums von zwölf Monaten, der am 1. Januar 2013 beginnt, und in jedem
 Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der
 geregelten Stoffe in Gruppe I der Anlage C jährlich den Durchschnitt des berechneten Umfangs ihres Verbrauchs in den Jahren 2009 und 2010 nicht
@@ -1397,50 +1582,47 @@ und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihrer
 Produktion der geregelten Stoffe in Gruppe I der Anlage C jährlich den
 Durchschnitt des berechneten Umfangs ihrer Produktion in den Jahren 2009
 und 2010 nicht übersteigt;
-b)97 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
+b)102 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
 Zeitraums von zwölf Monaten, der am 1. Januar 2015 beginnt, und in jedem
 Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der
 geregelten Stoffe in Gruppe I der Anlage C jährlich 90 v. H. des Durchschnitts des berechneten Umfangs ihres Verbrauchs in den Jahren 2009 und
 2010 nicht übersteigt. Jede derartige Vertragspartei, die einen oder mehrere
 dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C jährlich 90 v. H. des Durchschnitts des berechneten Umfangs ihrer
 Produktion in den Jahren 2009 und 2010 nicht übersteigt;
-c)98 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
+c)103 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
 Zeitraums von zwölf Monaten, der am 1. Januar 2020 beginnt, und in jedem
 Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der
-geregelten Stoffe in Gruppe I der Anlage C jährlich 65 v. H. des Durch-
+geregelten Stoffe in Gruppe I der Anlage C jährlich 65 v. H. des Durchschnitts des berechneten Umfangs ihres Verbrauchs in den Jahren 2009 und
+2010 nicht übersteigt. Jede derartige Vertragspartei, die einen oder mehrere
 
-95
-96
-97
-98
-
-26
+100
 
 Eingefügt durch die Anpassungen vom 7. Dez. 1995, in Kraft getreten für die Schweiz am
 5. Aug. 1996 (AS 2013 1275).
 Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
-Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
+102 Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
-Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
+103 Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
+101
 
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+29
 
 0.814.021
 
-schnitts des berechneten Umfangs ihres Verbrauchs in den Jahren 2009 und
-2010 nicht übersteigt. Jede derartige Vertragspartei, die einen oder mehrere
+Schutz des ökologischen Gleichgewichts
+
 dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C jährlich 65 v. H. des Durchschnitts des berechneten Umfangs ihrer
 Produktion in den Jahren 2009 und 2010 nicht übersteigt;
-d)99 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
+d)104 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
 Zeitraums von zwölf Monaten, der am 1. Januar 2025 beginnt, und in jedem
 Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der
 geregelten Stoffe in Gruppe I der Anlage C jährlich 32,5 v. H. des Durchschnitts des berechneten Umfangs ihres Verbrauchs in den Jahren 2009 und
 2010 nicht übersteigt. Jede derartige Vertragspartei, die einen oder mehrere
 dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C jährlich 32,5 v. H. des Durchschnitts des berechneten Umfangs ihrer
 Produktion in den Jahren 2009 und 2010 nicht übersteigt;
-e)100 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
+e)105 jede in Absatz 1 bezeichnete Vertragspartei sorgt dafür, dass während des
 Zeitraums von zwölf Monaten, der am 1. Januar 2030 beginnt, und in jedem
 Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der
 geregelten Stoffe in Gruppe I der Anlage C Null nicht übersteigt. Jede derartige Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C Null nicht übersteigt.
@@ -1458,74 +1640,147 @@ des Durchschnitts des berechneten Umfangs ihrer Produktion in den
 Jahren 2009 und 2010 nicht übersteigt und mit der Massgabe, dass diese Produktion auf die Wartung von am 1. Januar 2030 bereits in Betrieb
 befindlichen Kälte- und Klimaanlagen zu beschränken ist.
 
-99
-100
+104
+105
+
+30
 
 Fassung gemäss den Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
 Eingefügt durch die Anpassungen vom 21. Sept. 2007, in Kraft getreten für die Schweiz
 am 14. Mai 2008 (AS 2013 1287).
 
-27
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
-Schutz des ökologischen Gleichgewichts
-
-f)101 jede Vertragspartei, die von Absatz 1 dieses Artikels erfasst ist, hält die Regelungsmassnahmen des Artikels 2G ein;
-g)102 in Bezug auf die geregelten Stoffe, die in Anlage E enthalten sind:
+f)106 jede Vertragspartei, die von Absatz 1 dieses Artikels erfasst ist, hält die Regelungsmassnahmen des Artikels 2G ein;
+g)107 in Bezug auf die geregelten Stoffe, die in Anlage E enthalten sind:
 i) ab 1. Januar 2002 hält jede Vertragspartei, die von Absatz 1 dieses Artikels erfasst ist, die Regelungsmassnahmen, die in Artikel 2H Absatz 1
 enthalten sind, ein und verwendet als Grundlage der Einhaltung dieser
 Regelungsmassnahmen den Durchschnitt ihres jährlich berechneten
 Umfangs des Verbrauchs und der Produktion des Zeitraums von 1995
 bis einschliesslich 1998,
-ii)103 jede in Absatz 1 dieses Artikels bezeichnete Vertragspartei sorgt dafür,
+ii)108 jede in Absatz 1 dieses Artikels bezeichnete Vertragspartei sorgt dafür,
 dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2005
 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete
 Umfang ihres Verbrauchs und ihrer Produktion des geregelten Stoffes
 in Anlage E jährlich achtzig v. H. des Durchschnitts des jährlichen berechneten Umfangs ihres Verbrauchs und ihrer Produktion nicht übersteigt, beziehungsweise für den Zeitraum von 1995 bis 1998,
-iii)104 jede in Absatz 1 dieses Artikels bezeichnete Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar
+iii)109 jede in Absatz 1 dieses Artikels bezeichnete Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar
 2015 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs und ihrer Produktion des geregelten Stoffes in Anlage E null nicht übersteigt. Dieser Absatz findet Anwendung,
 ausser in dem Fall, dass die Vertragsparteien beschliessen, den Umfang
 der Produktion oder des Verbrauchs zu erlauben, der zur Befriedigung
 von Zwecken notwendig ist, die sie einvernehmlich als wesentlich erachte,
-iv)105 der berechnete Umfang des Verbrauchs und der Produktion gemäss
-diesem Absatz beinhaltet nicht die Mengen, die von den Vertragsparteien für Quarantäneanwendung und vor Verschiffung verwendet werden.106
-9. Die Beschlüsse der Vertragsparteien nach den Absätzen 4, 6 und 7 werden nach
-demselben Verfahren gefasst, das für die Beschlussfassung nach Artikel 10 gilt.
+iv)110 der berechnete Umfang des Verbrauchs und der Produktion gemäss
+diesem Absatz beinhaltet nicht die Mengen, die von den Vertragsparteien für Quarantäneanwendung und vor Verschiffung verwendet werden.111
+8quater.112
+a)
 
-101
-102
-103
+106
+107
+108
+109
+110
+111
+112
+
+Jede in Absatz 1 bezeichnete Vertragspartei ist vorbehaltlich von nach Artikel 2 Absatz 9 vorgenommenen Anpassungen der Regelungsmassnahmen in
+Artikel 2J berechtigt, die Einhaltung der Regelungsmassnahmen nach Arti-
 
 Ursprünglich: Bst. c
 Ursprünglich: Bst. d
 Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
 am 5. Juni 1998 (AS 2013 1279).
-104 Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
+Eingefügt durch die Anpassungen vom 7. Sept. 1997, in Kraft getreten für die Schweiz
 am 5. Juni 1998 (AS 2013 1279).
-105 Ursprünglich: Ziff. ii.
-106 Eingefügt durch die Anpassungen vom 7. Dez. 1995, in Kraft getreten für die Schweiz am
+Ursprünglich: Ziff. ii.
+Eingefügt durch die Anpassungen vom 7. Dez. 1995, in Kraft getreten für die Schweiz am
 5. Aug. 1996 (AS 2013 1275).
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
 
-28
+31
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
+kel 2J Absatz 1 Buchstaben a bis e und Artikel 2J Absatz 3 Buchstaben a
+bis e zu verschieben und diese Massnahmen wie folgt zu ändern:
+i) 2024 bis 2028: 100 Prozent,
+ii) 2029 bis 2034: 90 Prozent,
+iii) 2035 bis 2039: 70 Prozent,
+iv) 2040 bis 2044: 50 Prozent,
+v) 2045 und danach: 20 Prozent;
+
+32
+
+b)
+
+Ungeachtet des Buchstabens a können die Vertragsparteien beschliessen,
+dass eine in Absatz 1 bezeichnete Vertragspartei vorbehaltlich von nach Artikel 2 Absatz 9 vorgenommenen Anpassungen der Regelungsmassnahmen
+in Artikel 2J berechtigt ist, die Einhaltung der Regelungsmassnahmen nach
+Artikel 2J Absatz 1 Buchstaben a bis e und Artikel 2J Absatz 3 Buchstaben a
+bis e zu verschieben und diese Massnahmen wie folgt zu ändern:
+i) 2028 bis 2031: 100 Prozent,
+ii) 2032 bis 2036: 90 Prozent,
+iii) 2037 bis 2041: 80 Prozent,
+iv) 2042 bis 2046: 70 Prozent,
+iv) 2047 und danach: 15 Prozent;
+
+c)
+
+Zur Berechnung ihres Basisverbrauchs nach Artikel 2J ist jede in Absatz 1
+bezeichnete Vertragspartei berechtigt, den Durchschnittswert des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Anlage F für die
+Jahre 2020, 2021 und 2022 zuzüglich 65 Prozent ihres Basisverbrauchs der
+geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8ter zu verwenden;
+
+d)
+
+Ungeachtet des Buchstabens c können die Vertragsparteien beschliessen,
+dass eine in Absatz 1 bezeichnete Vertragspartei zur Berechnung ihres Basisverbrauchs nach Artikel 2J berechtigt ist, den Durchschnittswert des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Anlage F für
+die Jahre 2024, 2025 und 2026 zuzüglich 65 Prozent ihres Basisverbrauchs
+der geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8ter zu verwenden;
+
+e)
+
+Zur Berechnung ihrer Basisproduktion nach Artikel 2J ist jede in Absatz 1
+bezeichnete Vertragspartei, welche die geregelten Stoffe in Anlage F herstellt, berechtigt, den Durchschnittswert des berechneten Umfangs ihrer Produktion der geregelten Stoffe der Anlage F für die Jahre 2020, 2021 und
+2022 zuzüglich 65 Prozent ihrer Basisproduktion der geregelten Stoffe der
+Gruppe I der Anlage C gemäss Absatz 8ter zu verwenden;
+
+f)
+
+Ungeachtet des Buchstabens e können die Vertragsparteien beschliessen,
+dass eine in Absatz 1 bezeichnete Vertragspartei, welche die geregelten Stoffe in Anlage F herstellt, zur Berechnung ihrer Basisproduktion nach Artikel 2J berechtigt ist, den Durchschnittswert des berechneten Umfangs ihrer
+Produktion der geregelten Stoffe der Anlage F für die Jahre 2024, 2025 und
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Art. 6107
-
 0.814.021
+
+2026 zuzüglich 65 Prozent ihrer Basisproduktion der geregelten Stoffe der
+Gruppe I der Anlage C gemäss Absatz 8ter zu verwenden;
+g)
+
+Die Buchstaben a bis f finden auf den berechneten Umfang der Produktion
+und des Verbrauchs Anwendung, soweit keine Ausnahmeregelung für hohe
+Umgebungstemperaturen aufgrund von durch die Vertragsparteien beschlossenen Kriterien gilt.
+
+9. Die Beschlüsse der Vertragsparteien nach den Absätzen 4, 6 und 7 werden nach
+demselben Verfahren gefasst, das für die Beschlussfassung nach Artikel 10 gilt.
+Art. 6113
 
 Bewertung und Überprüfung der Regelungsmassnahmen
 
 Erstmalig 1990 und danach mindestens alle vier Jahre bewerten die Vertragsparteien
-die in Artikel 2 und den Artikeln 2A bis 2I vorgesehenen Regelungsmassnahmen auf
+die in Artikel 2 und den Artikeln 2A bis 2J vorgesehenen Regelungsmassnahmen auf
 der Grundlage verfügbarer wissenschaftlicher, umweltbezogener, technischer und
 wirtschaftlicher Informationen. Mindestens ein Jahr vor jeder Bewertung berufen die
 Vertragsparteien geeignete Gruppen von Sachverständigen ein, die auf den genannten Gebieten fachlich befähigt sind, und bestimmen die Zusammensetzung und die
 Aufgaben dieser Gruppen. Innerhalb eines Jahres nach der Einberufung teilen die
 Gruppen den Vertragsparteien über das Sekretariat ihre Schlussfolgerungen mit.
-Art. 7108
+Art. 7114
 
 Datenberichterstattung
 
@@ -1534,7 +1789,9 @@ dem Tag, an dem sie Vertragspartei wird, statistische Daten über ihre Produktio
 ihre Einfuhren und ihre Ausfuhren jedes der geregelten Stoffe in Anlage A für das
 Jahr 1986 oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.
 2. Jede Vertragspartei übermittelt dem Sekretariat spätestens drei Monate nach dem
-Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsweise E festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten Stoffe:
+Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen C, E beziehungsweise F festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische
+Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten
+Stoffe:
 –
 
 in Anlage B und in den Gruppen I und II der Anlage C für das Jahr 1989;
@@ -1543,10 +1800,31 @@ in Anlage B und in den Gruppen I und II der Anlage C für das Jahr 1989;
 
 in Anlage E für das Jahr 1991;
 
-oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.109
+113
+
+Bereinigt gemäss Art. 1 Bst. W der Änd. vom 25. Nov. 1992, von der BVers genehmigt
+am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541), Art. 1 Bst. M der Änd. vom
+3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
+114 Fassung gemäss Art. 1 Bst. R der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+
+33
+
+0.814.021
+–
+
+Schutz des ökologischen Gleichgewichts
+
+in Anlage F für die Jahre 2011 bis 2013, wobei die in Artikel 5 Absatz 1 bezeichneten Vertragsparteien diese Daten für die Jahre 2020 bis 2022 übermitteln, die in Artikel 5 Absatz 1 bezeichneten Vertragsparteien, für die Artikel 5 Absatz 8quater Buchstaben d und f gelten, jedoch für die Jahre 2024 bis
+2026,
+
+oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.115
 3. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre
 jährliche Produktion (im Sinne des Artikels 1 Nummer 5) jedes der in den Anlagen
-A, B, C und E geregelten Stoffe sowie gesondert für jeden Stoff über:
+A, B, C, E und F geregelten Stoffe sowie gesondert für jeden Stoff über:
 –
 
 Mengen, die als Ausgangsmaterial zur Herstellung anderer Stoffe verwendet
@@ -1560,41 +1838,48 @@ Mengen, die durch von den Vertragsparteien genehmigte Verfahren vernichtet wurde
 
 Einfuhren aus sowie Ausfuhren nach Vertragsparteien und Nichtvertragsparteien;
 
-107
-
-Bereinigt gemäss Art. 1 Bst. W der Änd. vom 25. Nov. 1992, von der BVers genehmigt
-am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. M der
-Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten
-für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-108 Fassung gemäss Art. 1 Bst. R der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-109 Fassung gemäss Art. 1 Bst. X der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. N der Änd.
-vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die
-Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-
-29
-
-0.814.021
-
-Schutz des ökologischen Gleichgewichts
-
-für das Jahr, in dem die Bestimmungen betreffend die Stoffe in den Anlagen A, B, C
-beziehungsweise E für diese Vertragspartei in Kraft getreten sind, sowie für jedes
-darauf folgende Jahr. Die Daten werden spätestens neun Monate nach Ablauf des
-Jahres übermittelt, auf das sie sich beziehen. Jede Vertragspartei übermittelt dem
+für das Jahr, in dem die Bestimmungen betreffend die Stoffe in den Anlagen A, B,
+C, E beziehungsweise F für diese Vertragspartei in Kraft getreten sind, sowie für
+jedes darauf folgende Jahr. Die Daten werden spätestens neun Monate nach Ablauf
+des Jahres übermittelt, auf das sie sich beziehen. Jede Vertragspartei übermittelt dem
 Sekretariat statistische Daten über die jährlich anfallende Menge des in Anlage E
-geregelten Stoffes, die in Quarantänefällen und vor dem Versand verwendet wird.110
+geregelten Stoffes, die in Quarantänefällen und vor dem Versand verwendet wird.116
 3bis. Jede Vertragspartei übermittelt dem Sekretariat gesonderte statistische Daten
 über ihre jährlichen Einfuhren und Ausfuhren jedes der in Gruppe II der Anlage A
 und in Gruppe I der Anlage C aufgeführten geregelten Stoffe, die wiederverwertet
-worden sind.111
+worden sind.117
+3ter. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre
+jährlichen Emissionen der geregelten Stoffe der Gruppe II der Anlage F pro Anlage
+nach Artikel 3 Absatz 1 Buchstabe d.118
+
+115
+
+Fassung gemäss Art. 1 Bst. X der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541). Bereinigt gemäss Art. 1 Bst. N der
+Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
+116 Fassung gemäss Art. 1 Bst. X der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541). Bereinigt gemäss Art. 1 Bst. O der
+Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
+117 Eingefügt durch Art. 1 Bst. Y der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
+11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
+2792; BBl 1996 I 541).
+118 Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421)
+
+34
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
 4. Für die in Artikel 2 Absatz 8 Buchstabe a bezeichneten Vertragsparteien sind die
 Erfordernisse der Absätze 1, 2, 3 und 3bis des vorliegenden Artikels im Hinblick auf
-statistische Daten über Einfuhren und Ausfuhren erfüllt, wenn die betreffende Organisation der regionalen Wirtschaftsintegration Daten über Einfuhren und Ausfuhren
-zwischen der Organisation und Staaten, die nicht Mitglieder dieser Organisation
-sind, zur Verfügung stellt.112
+statistische Daten über Produktion, Einfuhren und Ausfuhren erfüllt, wenn die
+betreffende Organisation der regionalen Wirtschaftsintegration Daten über Produktion, Einfuhren und Ausfuhren zwischen der Organisation und Staaten, die nicht Mitglieder dieser Organisation sind, zur Verfügung stellt.119
 Art. 8
 
 Nichteinhaltung
@@ -1610,27 +1895,7 @@ und Informationsaustausch
 1. Die Vertragsparteien arbeiten im Einklang mit ihren innerstaatlichen Gesetzen,
 sonstigen Vorschriften und Gepflogenheiten und unter Berücksichtigung insbesondere der Bedürfnisse der Entwicklungsländer zusammen, um unmittelbar oder über
 zuständige internationale Stellen Forschung, Entwicklung und Informationsaustausch in folgenden Bereichen zu fördern:
-
-110
-
-Fassung gemäss Art. 1 Bst. X der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541). Bereinigt gemäss Art. 1 Bst. O der
-Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten
-für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-111 Eingefügt durch Art. 1 Bst. Y der Änd. vom 25. Nov. 1992, von der BVers genehmigt am
-11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-112 Bereinigt gemäss Art. 1 Bst. Z der Änd. vom 25. Nov. 1992, von der BVers genehmigt
-am 11. Juni 1996 und in Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793
-2792; BBl 1996 I 541).
-
-30
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-0.814.021
-
-a)113 geeignetste Technologien zur Verbesserung der Einkapselung, Rückgewinnung, Verwertung oder Vernichtung von geregelten Stoffen oder zur sonstigen Verminderung der Emissionen solcher Stoffe;
+a)120 geeignetste Technologien zur Verbesserung der Einkapselung, Rückgewinnung, Verwertung oder Vernichtung von geregelten Stoffen oder zur sonstigen Verminderung der Emissionen solcher Stoffe;
 b)
 
 mögliche Alternativen für geregelte Stoffe, für Erzeugnisse, die solche Stoffe enthalten, und für Erzeugnisse, die mit solchen Stoffen hergestellt werden;
@@ -1645,45 +1910,47 @@ Ozonschicht führender Stoffe auf die Umwelt.
 3. Innerhalb von zwei Jahren nach Inkrafttreten dieses Protokolls und danach alle
 zwei Jahre legt jede Vertragspartei dem Sekretariat eine Zusammenfassung der nach
 diesem Artikel durchgeführten Tätigkeiten vor.
-Art. 10114
+
+119
+
+Bereinigt gemäss Art. 1 Bst. Z der Änd. vom 25. Nov. 1992, von der BVers genehmigt
+am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und Art. 1 der Änd. vom 15. Okt.
+2016, in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+120 Fassung gemäss Art. 1 Bst. S der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
+Bst. AA der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 und in
+Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 541).
+
+35
+
+0.814.021
+Art. 10121
+
+Schutz des ökologischen Gleichgewichts
 
 Finanzierungsmechanismus
 
 1. Die Vertragsparteien legen einen Mechanismus fest mit dem Ziel, den in Artikel
 5 Absatz 1 bezeichneten Vertragsparteien finanzielle und technische Zusammenarbeit einschliesslich der Weitergabe von Technologien zur Verfügung zu stellen, um
-ihnen die Einhaltung der in den Artikeln 2A bis 2E und Artikel 2I festgelegten
-Regelungsmassnahmen sowie aller in den Artikeln 2F bis 2H festgelegten Regelungsmassnahmen, die nach Artikel 5 Absatz 1bis beschlossen worden sind, zu
-ermöglichen. Der Mechanismus, der durch Beiträge gespeist wird, die zusätzlich zu
-anderen finanziellen Zuwendungen an die in dem genannten Absatz bezeichneten
+ihnen die Einhaltung der in den Artikeln 2A bis 2E und in den Artikeln 2I und 2J
+festgelegten Regelungsmassnahmen sowie aller in den Artikeln 2F bis 2H festgelegten Regelungsmassnahmen, die nach Artikel 5 Absatz 1bis beschlossen worden sind,
+zu ermöglichen. Der Mechanismus, der durch Beiträge gespeist wird, die zusätzlich
+zu anderen finanziellen Zuwendungen an die in dem genannten Absatz bezeichneten
 Vertragsparteien geleistet werden, dient zur Deckung aller vereinbarten Mehrkosten
 dieser Vertragsparteien, um ihnen die Einhaltung der Regelungsmassnahmen des
 Protokolls zu ermöglichen.
 Eine als Anhaltspunkt dienende Liste der Kategorien von Mehrkosten wird von der
-Tagung der Vertragsparteien beschlossen.115
+Tagung der Vertragsparteien beschlossen.
+Entscheidet sich eine in Artikel 5 Absatz 1 bezeichnete Vertragspartei, Mittel aus
+einem anderen Finanzierungsmechanismus in Anspruch zu nehmen, die einen Teil
+ihrer vereinbarten Mehrkosten decken könnten, so wird dieser Teil nicht durch den
+Finanzierungsmechanismus nach Artikel 10 gedeckt.122
 2. Der nach Absatz 1 festgelegte Mechanismus umfasst einen Multilateralen Fonds.
 Er kann auch andere Arten der multilateralen, regionalen und bilateralen Zusammenarbeit einschliessen.
-
-113
-
-Fassung gemäss Art. 1 Bst. S der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. AA der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 und in
-Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 541).
-114 Fassung gemäss Art. 1 Bst. T der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-115 Bereinigt gemäss Art. 1 Bst. BB der Änd. vom 25. Nov. 1992, von der BVers genehmigt
-am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. P der
-Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten
-für die Schweiz am 26. Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
-
-31
-
-0.814.021
-
-Schutz des ökologischen Gleichgewichts
-
 3. Der Multilaterale Fonds hat die Aufgabe:
+
+121
+
 a)
 
 die vereinbarten Mehrkosten durch Zuschüsse beziehungsweise Darlehen zu
@@ -1696,13 +1963,28 @@ i) den in Artikel 5 Absatz 1 bezeichneten Vertragsparteien durch landesspezifisc
 zu ermitteln,
 ii) die technische Zusammenarbeit zu erleichtern, um diesen ermittelten
 Bedürfnissen gerecht zu werden,
+
+Fassung gemäss Art. 1 Bst. T der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+122 Bereinigt gemäss Art. 1 Bst. BB der Änd. vom 25. Nov. 1992, von der BVers genehmigt
+am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541) und gemäss Art. 1 Bst. P der
+Änd. vom 3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
+
+36
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
 iii) nach Artikel 9 Informationen und einschlägige Materialien zu verteilen,
 Arbeits- und Schulungsseminare sowie sonstige verwandte Tätigkeiten
 zugunsten der Vertragsparteien, die Entwicklungsländer sind, durchzuführen, und
 iv) sonstige multilaterale, regionale und bilaterale Zusammenarbeit für
 Vertragsparteien, die Entwicklungsländer sind, zu erleichtern und zu
 überwachen;
-
 c)
 
 die Sekretariatsdienste des Multilateralen Fonds und damit verbundene begleitende Kosten zu finanzieren.
@@ -1725,12 +2007,6 @@ Beitragsschlüssels der Vereinten Nationen finanziert. Andere Vertragsparteien
 werden zur Beitragsleistung ermutigt. Bilaterale und in durch Beschluss der Vertragsparteien vereinbarten besonderen Fällen regionale Zusammenarbeit können bis
 zu einem Prozentsatz und nach Kriterien, die durch Beschluss der Vertragsparteien
 festzulegen sind, als Beitrag zum Multilateralen Fonds angesehen werden, vorausgesetzt, dass zumindest folgende Bedingungen erfüllt sind:
-32
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-0.814.021
-
 a)
 
 Die Zusammenarbeit dient ausschliesslich der Erfüllung der Bestimmungen
@@ -1747,6 +2023,13 @@ sie deckt die vereinbarten Mehrkosten.
 7. Die Vertragsparteien beschliessen den Programmhaushalt des Multilateralen
 Fonds für jede Rechnungsperiode und den Beitragsanteil der einzelnen Vertragsparteien zu diesem Haushalt.
 8. Die Mittel des Multilateralen Fonds werden in Zusammenarbeit mit der begünstigten Vertragspartei vergeben.
+
+37
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
 9. Beschlüsse der Vertragsparteien nach diesem Artikel werden, wenn möglich,
 durch Konsens gefasst. Sind alle Bemühungen um einen Konsens erschöpft und wird
 keine Einigung erzielt, so werden die Beschlüsse mit einer Zweidrittelmehrheit der
@@ -1756,7 +2039,7 @@ und eine Mehrheit der nicht in jenem Absatz bezeichneten anwesenden und abstimme
 10. Der in diesem Artikel vorgesehene Finanzierungsmechanismus lässt künftige
 Regelungen, die möglicherweise im Hinblick auf andere Umweltfragen entwickelt
 werden, unberührt.
-Art. 10A116
+Art. 10A123
 
 Weitergabe von Technologie
 
@@ -1779,25 +2062,25 @@ Tagungen der Vertragsparteien
 Sekretariat beruft die erste Tagung der Vertragsparteien spätestens ein Jahr nach
 Inkrafttreten dieses Protokolls in Verbindung mit einer Tagung der Konferenz der
 Vertragsparteien des Übereinkommens ein, wenn eine Tagung der Konferenz innerhalb dieses Zeitraums geplant ist.
-
-116
-
-Eingefügt durch Art. 1 Bst. U der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-
-33
-
-0.814.021
-
-Schutz des ökologischen Gleichgewichts
-
 2. Spätere ordentliche Tagungen der Vertragsparteien finden, wenn die Vertragsparteien nichts anderes beschliessen, in Verbindung mit Tagungen der Konferenz
 der Vertragsparteien des Übereinkommens statt. Ausserordentliche Tagungen der
 Vertragsparteien finden zu jeder anderen Zeit statt, wenn es die Tagung der Vertragsparteien für notwendig erachtet oder eine Vertragspartei schriftlich beantragt,
 sofern dieser Antrag innerhalb von sechs Monaten nach seiner Übermittlung durch
 das Sekretariat von mindestens einem Drittel der Vertragsparteien unterstützt
 wird.
+
+123
+
+38
+
+Eingefügt durch Art. 1 Bst. U der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+0.814.021
+
 3. Auf ihrer ersten Tagung nehmen die Vertragsparteien folgende Aufgaben wahr:
 a)
 
@@ -1849,12 +2132,7 @@ f)
 
 sie überprüfen die vom Sekretariat nach Artikel 12 Buchstabe c ausgearbeiteten Berichte;
 
-g)117 sie bewerten nach Artikel 6 die Regelungsmassnahmen;
-
-117
-
-34
-
+g)124 sie bewerten nach Artikel 6 die Regelungsmassnahmen;
 h)
 
 sie beraten und beschliessen nach Bedarf Änderungsvorschläge zu dem Protokoll oder einer Anlage oder Vorschläge für neue Anlagen;
@@ -1863,16 +2141,7 @@ i)
 
 sie beraten und beschliessen den Haushalt für die Durchführung des Protokolls;
 
-Fassung gemäss Art. 1 Bst. V der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
-Bst. CC der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 und in
-Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 541).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
 j)
-
-0.814.021
 
 sie beraten und ergreifen weitere Massnahmen, die zur Erreichung der Zwecke des Protokolls erforderlich sind.
 
@@ -1881,6 +2150,19 @@ können auf den Tagungen der Vertragsparteien als Beobachter vertreten sein. Jed
 Stelle, national oder international, staatlich oder nichtstaatlich, die auf Gebieten im
 Zusammenhang mit dem Schutz der Ozonschicht fachlich befähigt ist und dem
 Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der Vertragsparteien als
+124
+
+Fassung gemäss Art. 1 Bst. V der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Bereinigt gemäss Art. 1
+Bst. CC der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 und in
+Kraft getreten für die Schweiz am 15. Dez. 1996 (AS 2002 2793 2792; BBl 1996 I 541).
+
+39
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
 Beobachter vertreten zu sein, kann zugelassen werden, sofern nicht mindestens ein
 Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme
 von Beobachtern unterliegen der von den Vertragsparteien beschlossenen Geschäftsordnung.
@@ -1931,13 +2213,7 @@ derjenigen für die Arbeit des Sekretariats im Zusammenhang mit dem Protokoll
 stammen ausschliesslich aus Beiträgen der Vertragsparteien.
 2. Auf ihrer ersten Tagung beschliessen die Vertragsparteien durch Konsens die
 Finanzordnung für die Durchführung des Protokolls.
-
-35
-
-0.814.021
 Art. 14
-
-Schutz des ökologischen Gleichgewichts
 
 Verhältnis dieses Protokolls zum Übereinkommen
 
@@ -1950,7 +2226,13 @@ Unterzeichnung
 Dieses Protokoll liegt für Staaten und für Organisationen der regionalen Wirtschaftsintegration am 16. September 1987 in Montreal, vom 17. September 1987 bis
 zum 16. Januar 1988 in Ottawa und vom 17. Januar 1988 bis zum 15. September
 1988 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
+40
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
 Art. 16
+
+0.814.021
 
 Inkrafttreten
 
@@ -1965,13 +2247,13 @@ zu dem die Bedingungen erfüllt worden sind.
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 3. Nach Inkrafttreten des Protokolls wird ein Staat oder eine Organisation der regionalen Wirtschaftsintegration am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde Vertragspartei des Protokolls.
-Art. 17118
+Art. 17125
 
 Vertragsparteien, die nach dem Inkrafttreten beitreten
 
 Vorbehaltlich des Artikels 5 erfüllt jeder Staat oder jede Organisation der regionalen
 Wirtschaftsintegration, die nach Inkrafttreten dieses Protokolls beitreten, sofort
-sämtliche in den Artikeln 2, 2A bis 2I und 4 vorgesehenen Verpflichtungen, die zu
+sämtliche in den Artikeln 2, 2A bis 2J und 4 vorgesehenen Verpflichtungen, die zu
 dem betreffenden Zeitpunkt für die Staaten und Organisationen der regionalen
 Wirtschaftsintegration gelten, die an dem Tag Vertragsparteien wurden, an dem das
 Protokoll in Kraft trat.
@@ -1980,20 +2262,7 @@ Art. 18
 Vorbehalte
 
 Vorbehalte zu diesem Protokoll sind nicht zulässig.
-
-118
-
-36
-
-Bereinigt gemäss Art. 1 Bst. Q der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
-6. Juni 2002 und in Kraft getreten für die Schweiz am 26. Nov. 2002 (AS 2003 3294
-3287; BBl 2002 947).
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-Art. 19119
-
-0.814.021
+Art. 19126
 
 Rücktritt
 
@@ -2001,7 +2270,22 @@ Jede Vertragspartei kann jederzeit nach Ablauf von vier Jahren nach dem Zeitpunk
 zu dem sie die in Artikel 2A Absatz 1 vorgesehenen Verpflichtungen übernommen
 hat, durch eine an den Depositar gerichtete schriftliche Notifikation von dem Protokoll zurücktreten. Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang
 der Notifikation beim Depositar oder zu einem gegebenenfalls in der Rücktrittsnotifikation genannten späteren Zeitpunkt wirksam.
+
+125
+
+Bereinigt gemäss Art. 1 Bst. Q der Änd. vom 3. Dez. 1999, von der BVers genehmigt am
+6. Juni 2002 (AS 2003 3294 3287; BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016,
+in Kraft getreten für die Schweiz am 1. Jan. 2019 (AS 2018 5421).
+126 Fassung gemäss Art. 1 Bst. X der Änd. vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
+1992 2227; BBl 1991 IV 229).
+
+41
+
+0.814.021
 Art. 20
+
+Schutz des ökologischen Gleichgewichts
 
 Verbindliche Wortlaute
 
@@ -2011,19 +2295,13 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Proto
 Geschehen zu Montreal am 16. September 1987.
 (Es folgen die Unterschriften)
 
-119
-
-Fassung gemäss Art. 1 Bst. X der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
-1992 2227; BBl 1991 IV 229).
-
-37
+42
 
 0.814.021
 
-Schutz des ökologischen Gleichgewichts
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Anlage A120
+Anlage A127
 
 Geregelte Stoffe
 Gruppe
@@ -2032,52 +2310,65 @@ Stoff
 
 Gruppe I
 
-CCl3F
-CCl2F2
-C2Cl3F3
-C2Cl2F4
-C2ClF5
+CFCl3
+CF2Cl2
+C2F3Cl3
+C2F4Cl2
+C2F5Cl
+
+Gruppe II
+
 CBrCIF2
 CBrF3
 C2Br2F4
 
-Gruppe II
-
 Ozonabbaupotential*
 
-(R 11)
-(R 12)
-(R 113)
-(R 114)
-(R 115)
-(Halon 1211)
-(Halon 1301)
-(Halon 2402)
+globales Treibhauspotential über einen
+Zeitraum von
+100 Jahren
+
+(FCKW-11)
+(FCKW-12)
+(FCKW-113)
+(FCKW-114)
+(FCKW-115)
 
 1,0
 1,0
 0,8
 1,0
 0,6
+
+4750
+10900
+6130
+10000
+7370
+
+(Halon 1211)
+(Halon 1301)
+(Halon 2402)
+
 3,0
 10,0
 6,0
 
-*
+* Diese Ozonabbaupotentiale sind Schätzungen aufgrund vorhandener Kenntnisse, sie werden regelmässig überprüft und revidiert.
 
-Diese Ozonabbaupotentiale sind Schätzungen aufgrund vorhandener Kenntnisse,
-sie werden regelmässig überprüft und revidiert.
+127
 
-120
+Bereinigt gemäss der am 5. Mai 1989 in Kraft getretenen Ergänzung (AS 1989 2131) und
+Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am 1. Jan. 2019
+(AS 2018 5421).
 
-Bereinigt gemäss der am 5. Mai 1989 in Kraft getretenen Ergänzung (AS 1989 2131).
-
-38
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+43
 
 0.814.021
-Anlage B121
+
+Schutz des ökologischen Gleichgewichts
+
+Anlage B128
 
 Geregelte Stoffe
 Gruppe
@@ -2138,55 +2429,31 @@ C2H3Cl3*
 
 * Diese Formel bezieht sich nicht auf 1,1,2-Trichlorethan.
 
-121
+128
+
+44
 
 Eingefügt durch Art. 1 Bst. Y der Änd. vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 15. Dez. 1992 (AS 1993 1078,
 1992 2227; BBl 1991 IV 229).
 
-39
-
 0.814.021
 
-Schutz des ökologischen Gleichgewichts
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Anlage C122
+Anlage C129
 
 Geregelte Stoffe
 Gruppe
 
 Stoff
 
-Anzahl der Isomere
+Anzahl der Ozonabbaupotential*
+Isomere
 
-Ozonabbaupotential*
-
-(R 21)**
-(R 22)**
-(R 31)
-(R 121)
-(R 122)
-(R 123)
-(R 123)**
-(R 124)
-(R 124)**
-(R 131)
-(R 132)
-(R 133)
-(R 141)
-(R 141b)**
-(R 142)
-(R 142b)**
-(R 151)
-(R 221)
-(R 222)
-(R 223)
-(R 224)
-(R 225)
-(R 225ca)**
-(R 225cb)**
-(R 226)
-(R 231)
+globales Treibhauspotential über einen
+Zeitraum von 100
+Jahren***
 
 1
 1
@@ -2214,6 +2481,72 @@ Ozonabbaupotential*
 –
 5
 9
+16
+18
+16
+
+151
+1810
+
+Gruppe I
+CHFCl2
+(HFCKW-21)**
+CHF2Cl
+(HFCKW-22)**
+CH2FCl
+(HFCKW-31)
+C2HFCl4
+(HFCKW-121)
+C2HF2Cl3
+(HFCKW-122)
+C2HF3Cl2
+(HFCKW-123)
+CHCl2CF3
+(HFCKW-123)**
+(HFCKW-124)
+C2HF4Cl
+CHFClCF3
+(HFCKW-124)**
+C2H2FCl3
+(HFCKW-131)
+(HFCKW-132)
+C2H2F2Cl2
+C2H2F3Cl
+(HFCKW-133)
+C2H3FCl2
+(HFCKW-141)
+(HFCKW-141b)**
+CH3CFCl2
+C2H3F2Cl
+(HFCKW-142)
+CH3CF2Cl
+(HFCKW-142b)**
+C2H4FCl
+(HCFC-151)
+C3HFCl6
+(HFCKW-221)
+C3HF2Cl5
+(HFCKW-222)
+C3HF3Cl4
+(HFCKW-223)
+C3HF4Cl3
+(HFCKW-224)
+C3HF5Cl2
+(HFCKW-225)
+CF3CF2CHCl2
+(HFCKW-225ca)**
+CF2ClCF2CHClF (HFCKW-225cb)**
+C3HF6Cl
+(HFCKW-226)
+C3H2FCl5
+(HFCKW-231)
+C3H2F2Cl4
+(HFCKW-232)
+C3H2F3Cl3
+(HFCKW-233)
+C3H2F4Cl2
+(HFCKW-234)
+129
 
 0,04
 0,055
@@ -2241,78 +2574,40 @@ Ozonabbaupotential*
 0,033
 0,02 –0,10
 0,05 –0,09
+0,008–0,10
+0,007–0,23
+0,01 –0,28
 
-Gruppe I
-CHFCl2
-CHF2Cl
-CH2FCl
-C2HFCl4
-C2HF2Cl3
-C2HF3Cl2
-CHCl2CF3
-C2HF4Cl
-CHFClCF3
-C2H2FCl3
-C2H2F2Cl2
-C2H2F3Cl
-C2H3FCl2
-CH3CFCl2
-C2H3F2Cl
-CH3CF2Cl
-C2H4FCl
-C3HFCl6
-C3HF2Cl5
-C3HF3Cl4
-C3HF4Cl3
-C3HF5Cl2
-CF3CF2CHCl2
-CF2ClCF2CHClF
-C3HF6Cl
-C3H2FCl5
+77
+609
 
-* Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
-Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
-Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
-Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem
-höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
+725
+2310
+
 122
-
-40
+595
 
 Eingefügt durch Art. 1 Bst. Y der Änd. vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss Art. 1 Bst.
-EE der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996 (AS 2002
-2793 2792; BBl 1996 I 541). Bereinigt gemäss Art. 1 Bst. R der Änd. vom 3. Dez. 1999,
-von der BVers genehmigt am 6. Juni 2002 und in Kraft getreten für die Schweiz am 26.
-Nov. 2002 (AS 2003 3294 3287; BBl 2002 947).
+3. Juni 1992 (AS 1993 1078, 1992 2227; BBl 1991 IV 229). Fassung gemäss Art. 1
+Bst. EE der Änd. vom 25. Nov. 1992, von der BVers genehmigt am 11. Juni 1996
+(AS 2002 2793 2792; BBl 1996 I 541). Bereinigt gemäss Art. 1 Bst. R der Änd. vom
+3. Dez. 1999, von der BVers genehmigt am 6. Juni 2002 (AS 2003 3294 3287;
+BBl 2002 947) und Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz
+am 1. Jan. 2019 (AS 2018 5421).
 
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
-
-Gruppe
-
-Stoff
-
-Anzahl der Isomere
+45
 
 0.814.021
 
-Ozonabbaupotential*
+Schutz des ökologischen Gleichgewichts
 
-Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
-** Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die für
-die Zwecke des Protokolls verwendet werden sollen.
 Gruppe
 
 Stoff
 
-Anzahl der Isomere
+Anzahl der Ozonabbaupotential*
+Isomere
 
-Ozonabbaupotential*
-
-C3H2F2Cl4
-C3H2F3Cl3
-C3H2F4Cl2
 C3H2F5Cl
 C3H3FCl4
 C3H3F2Cl3
@@ -2325,24 +2620,18 @@ C3H5FCl2
 C3H5F2Cl
 C3H6FCl
 
-(R 232)
-(R 233)
-(R 234)
-(R 235)
-(R 241)
-(R 242)
-(R 243)
-(R 244)
-(R 251)
-(R 252)
-(R 253)
-(R 261)
-(R 262)
-(R 271)
+(HFCKW-235)
+(HFCKW-241)
+(HFCKW-242)
+(HFCKW-243)
+(HFCKW-244)
+(HFCKW-251)
+(HFCKW-252)
+(HFCKW-253)
+(HFCKW-261)
+(HFCKW-262)
+(HFCKW-271)
 
-16
-18
-16
 9
 12
 18
@@ -2355,9 +2644,10 @@ C3H6FCl
 9
 5
 
-0,008–0,10
-0,007–0,23
-0,01 –0,28
+globales Treibhauspotential über einen
+Zeitraum von 100
+Jahren***
+
 0,03 –0,52
 0,004–0,09
 0,005–0,13
@@ -2369,6 +2659,26 @@ C3H6FCl
 0,002–0,02
 0,002–0,02
 0,001–0,03
+
+*
+
+Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
+Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von Isomeren. Der
+obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem höchsten
+Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des
+Isomers mit dem geringsten Ozonabbaupotential.
+** Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
+für die Zwecke des Protokolls zu verwenden sind.
+*** Für Stoffe, für die kein globales Treibhauspotential angegeben ist, gilt der Standardwert
+«0», bis ein Wert für ein globales Treibhauspotential im Wege des Verfahrens nach Artikel 2 Absatz 9 Buchstabe a Ziffer ii aufgenommen wird.
+Gruppe
+
+Stoff
+
+Anzahl der Isomere
+
+Ozonabbaupotential*
 
 1
 1
@@ -2386,11 +2696,6 @@ C3H6FCl
 5
 9
 12
-12
-9
-5
-9
-16
 
 1,00
 0,74
@@ -2408,11 +2713,6 @@ C3H6FCl
 0,3 –1,5
 0,2 –1,9
 0,3 –1,8
-0,5 –2,2
-0,9 –2,0
-0,7 –3,3
-0,1 –1,9
-0,2 –2,1
 
 Gruppe II
 CHFBr2
@@ -2431,32 +2731,43 @@ C2H4FBr
 C3HFBr6
 C3HF2Br5
 C3HF3Br4
+46
+
+(R 22B1)
+
+0.814.021
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+
+Gruppe
+
+Stoff
+
 C3HF4Br3
 C3HF5Br2
 C3HF6Br
 C3H2FBr5
 C3H2F2Br4
 
-(R 22B1)
-
-* Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
-Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
-
-41
-
-0.814.021
-
-Gruppe
-
-Schutz des ökologischen Gleichgewichts
-
-Stoff
-
 Anzahl der Isomere
 
 Ozonabbaupotential*
 
+12
+9
+5
+9
+16
+
+0,5 –2,2
+0,9 –2,0
+0,7 –3,3
+0,1 –1,9
+0,2 –2,1
+
+* Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
+Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
 Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
 Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem
 höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
@@ -2528,16 +2839,20 @@ Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe vo
 höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
 Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 
-42
-
-Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
+47
 
 0.814.021
-Anlage D123
 
-Liste der Erzeugnisse124, die in Anlage A aufgeführte geregelte
+Schutz des ökologischen Gleichgewichts
+
+Anlage D130
+
+Liste der Erzeugnisse131, die in Anlage A aufgeführte geregelte
 Stoffe enthalten
 Erzeugnisse
+
+130
+
 1.
 
 Klimageräte für Personen- und Lastkraftwagen (in das Fahrzeug eingebaut
@@ -2545,7 +2860,7 @@ oder nicht).
 
 2.
 
-Private und gewerbliche Kühl- und Klimaanlagen/Wärmepumpen125, z. B.:
+Private und gewerbliche Kühl- und Klimaanlagen/Wärmepumpen132, z. B.:
 Kühlgeräte
 Gefriergeräte
 Entfeuchter
@@ -2570,24 +2885,22 @@ Dämmplatten, Paneele und Rohrverkleidungen.
 
 Vorpolymere.
 
-123
-
 Eingefügt durch die Änd. vom 21. Juni 1991, in Kraft getreten für die Schweiz seit
 27. Mai 1993 (AS 1993 1736).
 Ausser wenn sie als persönliche Habe oder unter ähnlichen nichtgewerblichen
 Umständen befördert werden, unter denen sie üblicherweise von Zollförmlichkeiten
 befreit sind.
-125 Wenn sie in Anlage A aufgeführte geregelte Stoffe als Kältemittel und/oder im
+132 Wenn sie in Anlage A aufgeführte geregelte Stoffe als Kältemittel und/oder im
 Dämmmaterial für das Erzeugnis enthalten.
-124
+131
 
-43
+48
+
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
+Anlage E133
 
-Schutz des ökologischen Gleichgewichts
-
-Anlage E126
 Geregelte Stoffe
 Stoff
 
@@ -2600,19 +2913,102 @@ Methylbromid
 Gruppe I
 CH3Br
 
-126
-
-44
+133
 
 Eingefügt durch Art. 1 Bst. EE der Änd. vom 25. Nov. 1992, von der BVers genehmigt
 am 11. Juni 1996 (AS 2002 2793 2792; BBl 1996 I 541). Bereinigt gemäss der Änd. vom
 7. Dez. 1995, in Kraft getreten für die Schweiz am 1. Jan. 1997 (AS 2013 1275).
 
+49
+
+0.814.021
+
+Schutz des ökologischen Gleichgewichts
+
+Anlage F134
+
+Geregelte Stoffe
+Gruppe
+
+Stoff
+
+globales Treibhauspotential über
+einen Zeitraum von 100 Jahren***
+
+Gruppe I
+CHF2CHF2
+CH2FCF3
+CH2FCHF2
+CHF2CH2CF3
+CF3CH2CF2CH3
+CF3CHFCF3
+CH2FCF2CF3
+CHF2CHFCF3
+CF3CH2CF3
+CH2FCF2CHF2
+CF3CHFCHFCF2CF3
+CH2F2
+CHF2CF3
+CH3CF3
+CH3F
+CH2FCH2F
+CH3CHF2
+
+HFKW-134
+HFKW-134a
+HFKW-143
+HFKW-245fa
+HFKW-365mfc
+HFKW-227ea
+HFKW-236cb
+HFKW-236ea
+HFKW-236fa
+HFKW-245ca
+HFKW-43-10mee
+HFKW-32
+HFKW-125
+HFKW-143a
+HFKW-41
+HFKW-152
+HFKW-152a
+
+1100
+1430
+353
+1030
+794
+3220
+1340
+1370
+9810
+693
+1640
+675
+3500
+4470
+92
+53
+124
+
+HFKW-23
+
+14800
+
+Gruppe II
+CHF3
+
+134
+
+50
+
+Eingefügt durch Art. 1 der Änd. vom 15. Okt. 2016, in Kraft getreten für die Schweiz am
+1. Jan. 2019 (AS 2018 5421).
+
 0.814.021
 
 Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Geltungsbereich am 1. Oktober 2018127
+Geltungsbereich am 1. Oktober 2018135
 Vertragsstaaten
 
 Ratifikation
@@ -2792,13 +3188,13 @@ Côte d’Ivoire
 4. Juli
 1993
 
-127
+135
 
 AS 1989 477, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
 2009 2555, 2012 1277 und 2018 3437. Eine aktualisierte Fassung des Geltungsbereiches
 findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-45
+51
 
 0.814.021
 
@@ -3014,7 +3410,7 @@ Katar
 21. April
 1996
 
-46
+52
 
 0.814.021
 
@@ -3229,7 +3625,7 @@ Neuseeland c
 1994
 1. Januar
 1989
-47
+53
 
 0.814.021
 
@@ -3442,7 +3838,7 @@ Sri Lanka
 15. März
 1990
 
-48
+54
 
 1993
 1989
@@ -3653,7 +4049,7 @@ Kaimaninseln
 1989
 1989
 1989
-49
+55
 
 0.814.021
 
@@ -3728,4 +4124,4 @@ seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 c Das Protokoll findet keine Anwendung auf die Cook Inseln und Niue.
 d Für das Königreich in Europa.
 
-50
+56
