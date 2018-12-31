@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/128530/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.12.2018)
+du 20.06.1995 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -264,7 +264,7 @@ si l’intérêt du canton le requiert. Le Conseil-exécutif rend compte de ces 
 Dans les six derniers mois de leur mandat, les membres du Conseil-exécutif
 peuvent, avec l’approbation du Conseil-exécutif, exercer une autre activité annexe pour autant qu’aucun intérêt public prépondérant ne s’y oppose. Le
 Conseil-exécutif communique les activités annexes approuvées à la Commission de gestion, les publie dans la Feuille officielle cantonale et en rend compte
-dans le rapport de gestion.
+dans le rapport de gestion. *
 4
 
 Toutes les rémunérations obtenues dans l’exercice de tels mandats reviennent au canton. *
@@ -981,7 +981,7 @@ communes suivantes: *
 1.
 
 District germanophone d'Aarberg, ayant pour chef-lieu Aarberg:
-a) Commune municipale d'Aarberg, Commune municipale de Bargen
+a) * Commune municipale d'Aarberg, Commune municipale de Bargen
 (BE), Commune municipale de Grossaffoltern, Commune municipale
 de Kallnach, Commune municipale de Kappelen, Commune municipale de Lyss, Commune municipale de Meikirch, Commune municipale de Radelfingen, Commune municipale de Rapperswil (BE),
 Commune municipale de Schüpfen, Commune municipale de Seedorf (BE).
@@ -997,7 +997,7 @@ Commune municipale de Schüpfen, Commune municipale de Seedorf (BE).
 20
 
 District germanophone d'Aarwangen, ayant pour chef-lieu Aarwangen:
-a) Commune municipale d'Aarwangen, Commune municipale d'Auswil,
+a) * Commune municipale d'Aarwangen, Commune municipale d'Auswil,
 Commune municipale de Bannwil, Commune municipale de Bleienbach, Commune municipale de Busswil bei Melchnau, Commune
 municipale de Gondiswil, Commune municipale de Langenthal,
 Commune municipale de Lotzwil, Commune municipale de Madiswil,
@@ -1012,9 +1012,9 @@ Commune municipale de Bremgarten bei Bern, Commune municipale d'Ittigen, Commune
 municipale d'Oberbalm, Commune municipale d'Ostermundigen,
 Commune municipale de Stettlen, Commune municipale de Vechigen, Commune municipale de Wohlen bei Bern, Commune municipale de Zollikofen.
 District bilingue de Bienne, ayant pour chef-lieu Biel/Bienne:
-a) Commune municipale de Biel/Bienne, Commune municipale d'Evilard.
+a) * Commune municipale de Biel/Bienne, Commune municipale d'Evilard.
 District germanophone de Büren, ayant pour chef-lieu Büren:
-a) Commune municipale d'Arch, Commune municipale de Büetigen,
+a) * Commune municipale d'Arch, Commune municipale de Büetigen,
 Commune municipale de Büren an der Aare, Commune municipale
 de Diessbach bei Büren, Commune municipale de Dotzigen, Commune municipale de Lengnau (BE), Commune municipale de Leuzigen, Commune municipale de Meienried, Commune municipale de
 Meinisberg, Commune municipale d'Oberwil bei Büren, Commune
@@ -1036,7 +1036,7 @@ de Koppigen, Commune municipale de Krauchtal, Commune municipale de Lyssach, Com
 municipale d'Oberburg, Commune municipale de Rüdtligen–Alchenflüh, Commune municipale de Rumendingen, Commune municipale
 de Rüti bei Lyssach, Commune municipale de Willadingen, Commune municipale de Wynigen.
 District francophone de Courtelary, ayant pour chef-lieu Courtelary:
-a) Commune municipale de Corgémont, Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de
+a) * Commune municipale de Corgémont, Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de
 Courtelary, Commune municipale de La Ferrière, Commune municipale de Mont-Tramelan, Commune municipale d'Orvin, Commune
 municipale de Péry-La Heutte, Commune municipale de Renan (BE),
 Commune municipale de Romont (BE), Commune municipale de
@@ -1068,11 +1068,11 @@ Mattstetten, Commune municipale de Moosseedorf, Commune municipale de Münchenbu
 Commune municipale de Zielebach, Commune municipale de Zuzwil
 (BE).
 10. District germanophone de Frutigen, ayant pour chef-lieu Frutigen:
-a) Commune municipale d'Adelboden, Commune mixte d'Aeschi bei
+a) * Commune municipale d'Adelboden, Commune mixte d'Aeschi bei
 Spiez, Commune municipale de Frutigen, Commune municipale de
 Kandergrund, Commune municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale de Reichenbach im Kandertal.
 11. District germanophone d'Interlaken, ayant pour chef-lieu Interlaken:
-a) Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de
+a) * Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de
 Brienzwiler, Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de Gündlischwand, Commune municipale de Habkern, Commune municipale de Hofstetten bei Brienz, Commune municipale d'Interlaken, Commune mixte d'Iseltwald, Commune municipale de Lauterbrunnen, Commune municipale de Leissigen, Commune mixte de Lütschental, Commune municipale de Matten bei Interlaken, Commune municipale de Niederried bei Interlaken, Commune mixte d'Oberried am Brienzersee, Commune municipale de
 Ringgenberg (BE), Commune municipale de Saxeten, Commune
 municipale de Schwanden bei Brienz, Commune municipale d'Unterseen, Commune municipale de Wilderswil.
@@ -1095,25 +1095,24 @@ Commune municipale d'Oberthal, Commune municipale d'Oppligen,
 Commune municipale de Rubigen, Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de
 Worb, Commune municipale de Zäziwil.
 13. District germanophone de Laupen, ayant pour chef-lieu Laupen:
-a) Commune municipale de Clavaleyres, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Golaten, Commune municipale de Gurbrü, Commune
-municipale de Kriechenwil, Commune municipale de Laupen, Commune municipale de Mühleberg, Commune municipale de Münchenwiler, Commune municipale de Neuenegg, Commune municipale de
-Wileroltigen.
+a) * Commune municipale de Clavaleyres, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Gurbrü, Commune municipale de Kriechenwil, Commune
+municipale de Laupen, Commune municipale de Mühleberg, Commune municipale de Münchenwiler, Commune municipale de Neuenegg, Commune municipale de Wileroltigen.
 14. District francophone de Moutier, ayant pour chef-lieu Moutier:
 a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Court, Commune mixte de Crémines, Commune mixte d'Eschert, Commune municipale de Grandval, Commune mixte de Loveresse, Commune municipale de Moutier, Commune municipale de Perrefitte, Commune
 municipale de Petit-Val, Commune municipale de Rebévelier, Commune municipale de Reconvilier, Commune mixte de Roches (BE),
 Commune municipale de Saicourt, Commune mixte de Saules (BE),
 Commune municipale de Schelten, Commune municipale de Seehof,
 Commune municipale de Sorvilier, Commune municipale de Tavannes, Commune mixte de Valbirse.
+15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
+a) * Commune municipale de La Neuveville, Commune mixte de Nods,
+Commune mixte de Plateau de Diesse.
 
 152.01
 
 24
 
-15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
-a) Commune municipale de La Neuveville, Commune mixte de Nods,
-Commune mixte de Plateau de Diesse.
 16. District germanophone de Nidau, ayant pour chef-lieu Nidau:
-a) Commune municipale d'Aegerten, Commune municipale de Bellmund, Commune municipale de Brügg, Commune municipale de
+a) * Commune municipale d'Aegerten, Commune municipale de Bellmund, Commune municipale de Brügg, Commune municipale de
 Bühl, Commune municipale d'Epsach, Commune municipale de Hagneck, Commune municipale de Hermrigen, Commune municipale
 de Jens, Commune municipale d'Ipsach, Commune municipale de
 Ligerz, Commune municipale de Merzligen, Commune municipale de
@@ -1123,26 +1122,26 @@ Safnern, Commune municipale de Scheuren, Commune municipale
 de Schwadernau, Commune municipale de Studen, Commune municipale de Sutz–Lattrigen, Commune municipale de Täuffelen, Commune municipale de Twann-Tüscherz, Commune municipale de Walperswil, Commune municipale de Worben.
 b) Il comprend en outre les eaux du lac de Bienne de la frontière neuchâteloise jusqu'à la limite des districts de Bienne et de Nidau.
 17. District germanophone du Bas-Simmental, ayant pour chef-lieu Wimmis:
-a) Commune municipale de Därstetten, Commune mixte de Diemtigen,
+a) * Commune municipale de Därstetten, Commune mixte de Diemtigen,
 Commune municipale d'Erlenbach im Simmental, Commune municipale d'Oberwil im Simmental, Commune municipale de Reutigen,
 Commune municipale de Spiez, Commune municipale de Wimmis.
 18. District germanophone d'Oberhasli, ayant pour chef-lieu Meiringen:
-a) Commune municipale de Guttannen, Commune municipale de Hasliberg, Commune municipale d'Innertkirchen, Commune municipale
+a) * Commune municipale de Guttannen, Commune municipale de Hasliberg, Commune municipale d'Innertkirchen, Commune municipale
 de Meiringen, Commune mixte de Schattenhalb.
 19. District germanophone du Haut-Simmental, ayant pour chef-lieu Blankenburg:
-a) Commune municipale de Boltigen, Commune municipale de Lenk,
+a) * Commune municipale de Boltigen, Commune municipale de Lenk,
 Commune municipale de St. Stephan, Commune municipale de
 Zweisimmen.
 20. District germanophone de Gessenay, ayant pour chef-lieu Saanen:
 a) Commune municipale de Gsteig, Commune municipale de Lauenen,
 Commune municipale de Saanen.
+21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
+a) * Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
 
 25
 
 152.01
 
-21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
-a) Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
 22. District germanophone de Seftigen, ayant pour chef-lieu Belp:
 a) * Commune municipale de Belp, Commune municipale de Burgistein,
 Commune municipale de Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de
@@ -1155,13 +1154,8 @@ a) Commune municipale d'Eggiwil, Commune municipale de Langnau
 im Emmental, Commune municipale de Lauperswil, Commune municipale de Rüthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Schangnau, Commune municipale
 de Signau, Commune municipale de Trub, Commune municipale de
 Trubschachen.
-
-152.01
-
-26
-
 24. District germanophone de Thoune, ayant pour chef-lieu Thun:
-a) Commune municipale d'Amsoldingen, Commune municipale de Blumenstein, Commune municipale de Buchholterberg, Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de Heiligenschwendi, Commune municipale de Heimberg, Commune municipale de
+a) * Commune municipale d'Amsoldingen, Commune municipale de Blumenstein, Commune municipale de Buchholterberg, Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de Heiligenschwendi, Commune municipale de Heimberg, Commune municipale de
 Hilterfingen, Commune municipale de Homberg, Commune municipale de Horrenbach–Buchen, Commune municipale d'Oberhofen am
 Thunersee, Commune municipale d'Oberlangenegg, Commune municipale de Pohlern, Commune municipale de Schwendibach, Commune municipale de Sigriswil, Commune municipale de Steffisburg,
 Commune municipale de Stocken-Höfen, Commune municipale de
@@ -1171,14 +1165,14 @@ municipale d'Uetendorf, Commune municipale d'Unterlangenegg,
 Commune municipale de Wachseldorn, Commune municipale de
 Zwieselberg.
 b) Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
-25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
-a) Commune municipale d'Affoltern im Emmental, Commune municipale de Dürrenroth, Commune municipale d'Eriswil, Commune municipale de Huttwil, Commune municipale de Lützelflüh, Commune
-municipale de Rüegsau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale de Walterswil (BE), Commune municipale de Wyssachen.
-
-27
 
 152.01
 
+26
+
+25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
+a) Commune municipale d'Affoltern im Emmental, Commune municipale de Dürrenroth, Commune municipale d'Eriswil, Commune municipale de Huttwil, Commune municipale de Lützelflüh, Commune
+municipale de Rüegsau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale de Walterswil (BE), Commune municipale de Wyssachen.
 26. District germanophone de Wangen, ayant pour chef-lieu Wangen:
 a) * Commune municipale d'Attiswil, Commune municipale de Berken,
 Commune municipale de Bettenhausen, Commune municipale de
@@ -1189,9 +1183,9 @@ de Rumisberg, Commune municipale de Seeberg, Commune municipale de Thörigen, Co
 Commune municipale de Walliswil bei Wangen, Commune municipale de Wangen an der Aare, Commune municipale de Wangenried,
 Commune municipale de Wiedlisbach, Commune mixte de Wolfisberg.
 
-152.01
+27
 
-28
+152.01
 
 A2 Annexe 2 à l'article 39a *
 Art. A2-1 *
@@ -1216,14 +1210,13 @@ Sorvilier, Commune municipale de Tavannes, Commune municipale
 de Tramelan, Commune mixte de Valbirse, Commune municipale de
 Villeret.
 
-29
-
 152.01
-
 2.
 
+28
+
 Région administrative bilingue du Seeland
-a) Arrondissement administratif de Biel/Bienne: Commune municipale
+a) * Arrondissement administratif de Biel/Bienne: Commune municipale
 d'Aegerten, Commune municipale de Bellmund, Commune municipale de Biel/Bienne, Commune municipale de Brügg, Commune municipale d'Ipsach, Commune municipale de Lengnau (BE), Commune
 municipale d'Evilard, Commune municipale de Ligerz, Commune
 municipale de Meinisberg, Commune municipale de Mörigen, Commune municipale de Nidau, Commune municipale d'Orpund, Commune municipale de Pieterlen, Commune municipale de Port, Commune municipale de Safnern, Commune municipale de Scheuren,
@@ -1244,13 +1237,13 @@ Commune municipale de Rüti bei Büren, Commune municipale de
 Schüpfen, Commune municipale de Seedorf (BE), Commune municipale de Siselen, Commune municipale de Studen, Commune municipale de Täuffelen, Commune mixte de Treiten, Commune municipale
 de Tschugg, Commune mixte de Vinelz, Commune municipale de
 Walperswil, Commune municipale de Wengi, Commune municipale
-de Worben. Il comprend en outre les eaux du lac de Bienne jusqu'à
-la frontière cantonale Berne-Neuchâtel.
+de Worben.
+
+29
 
 152.01
-3.
 
-30
+3.
 
 Région administrative germanophone de l'Emmental et de la Haute-Argovie
 a) * Arrondissement administratif de la Haute-Argovie: Commune municipale d'Aarwangen, Commune municipale d'Attiswil, Commune municipale d'Auswil, Commune municipale de Bannwil, Commune municipale de Berken, Commune municipale de Bettenhausen, Commune
@@ -1270,9 +1263,10 @@ Commune municipale de Walliswil bei Wangen, Commune municipale de Walterswil (BE
 Aare, Commune municipale de Wangenried, Commune municipale
 de Wiedlisbach, Commune mixte de Wolfisberg, Commune municipale de Wynau, Commune municipale de Wyssachen.
 
-31
-
 152.01
+
+30
+
 b) * Arrondissement administratif de l'Emmental: Commune municipale
 d'Aefligen, Commune municipale d'Affoltern im Emmental, Commune
 municipale d'Alchenstorf, Commune municipale de Bätterkinden,
@@ -1285,47 +1279,46 @@ Commune municipale de Signau, Commune municipale de Sumiswald, Commune municipal
 de Trub, Commune municipale de Trubschachen, Commune municipale d'Utzenstorf, Commune municipale de Willadingen, Commune
 municipale de Wynigen, Commune municipale de Wiler bei Utzenstorf, Commune municipale de Zielebach.
 
-152.01
-4.
+31
 
-32
+152.01
+
+4.
 
 Région administrative germanophone de Berne-Mittelland et arrondissement administratif de Berne-Mittelland
 
-33
-
 152.01
+
+32
+
 a) * Commune municipale d'Allmendingen, Commune municipale d'Arni,
 Commune municipale de Bäriswil, Commune municipale de Belp,
 Commune municipale de Bern, Commune municipale de Biglen,
 Commune municipale de Bolligen, Commune municipale de Bowil,
 Commune municipale de Bremgarten bei Bern, Commune municipale de Brenzikofen, Commune municipale de Clavaleyres, Commune municipale de Diemerswil, Commune municipale de Deisswil
-bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gerzensee, Commune municipale de Golaten, Commune
-municipale de Grosshöchstetten, Commune municipale de Guggisberg, Commune municipale de Gurbrü, Commune municipale de
-Häutligen, Commune municipale de Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de
-Jaberg, Commune municipale de Jegenstorf, Commune municipale
-de Kaufdorf, Commune municipale de Kehrsatz, Commune municipale de Kiesen, Commune municipale de Kirchdorf (BE), Commune
-municipale de Kirchenthurnen, Commune municipale de Kirchlindach, Commune municipale de Konolfingen, Commune municipale
-de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune municipale de Laupen, Commune municipale de Linden, Commune municipale de Lohnstorf, Commune
-municipale de Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel, Commune municipale de Moosseedorf,
-Commune municipale de Mühleberg, Commune municipale de Mühlethurnen, Commune municipale de Münchenbuchsee, Commune
-municipale de Münchenwiler, Commune municipale de Münsingen,
-Commune municipale de Muri bei Bern, Commune municipale de
-Neuenegg, Commune municipale de Niederhünigen, Commune municipale de Niedermuhlern, Commune municipale d'Oberbalm, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune municipale d'Oberthal, Commune municipale d'Oppligen, Commune municipale d'Ostermundigen, Commune municipale de Riggisberg, Commune municipale de Rubigen, Commune
-municipale de Rüeggisberg, Commune municipale de Rümligen,
-Commune municipale de Rüschegg, Commune municipale de Stettlen, Commune municipale de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen, Commune mu-
+bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gerzensee, Commune municipale de Grosshöchstetten,
+Commune municipale de Guggisberg, Commune municipale de Gurbrü, Commune municipale de Häutligen, Commune municipale de
+Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de Jaberg, Commune municipale de Jegenstorf, Commune municipale de Kaufdorf, Commune municipale
+de Kehrsatz, Commune municipale de Kiesen, Commune municipale
+de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de Kirchlindach, Commune municipale de Konolfingen, Commune municipale de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune municipale
+de Laupen, Commune municipale de Linden, Commune municipale
+de Lohnstorf, Commune municipale de Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel, Commune municipale de Moosseedorf, Commune municipale de Mühleberg, Commune municipale de Mühlethurnen, Commune municipale de Münchenbuchsee, Commune municipale de Münchenwiler, Commune
+municipale de Münsingen, Commune municipale de Muri bei Bern,
+Commune municipale de Neuenegg, Commune municipale de Niederhünigen, Commune municipale de Niedermuhlern, Commune
+municipale d'Oberbalm, Commune municipale d'Oberdiessbach,
+Commune municipale d'Oberhünigen, Commune municipale d'Oberthal, Commune municipale d'Oppligen, Commune municipale d'Ostermundigen, Commune municipale de Riggisberg, Commune municipale de Rubigen, Commune municipale de Rüeggisberg, Commune municipale de Rümligen, Commune municipale de Rüschegg,
+Commune municipale de Stettlen, Commune municipale de Toffen,
+Commune municipale d'Urtenen-Schönbühl, Commune municipale
+de Vechigen, Commune municipale de Schwarzenburg, [Teneur du
 
-152.01
+33
 
 5.
 
-34
-
-nicipale de Schwarzenburg, [Teneur du 19. 10. 2010] Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de Wiggiswil,
-Commune municipale de Wileroltigen, Commune municipale de
-Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen, Commune municipale de Zuzwil (BE).
+152.01
+19. 10. 2010] Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de Wiggiswil, Commune municipale de Wileroltigen, Commune municipale de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen, Commune municipale de Zuzwil (BE).
 Région administrative germanophone de l'Oberland
-a) Arrondissement administratif de Thoune: Commune municipale
+a) * Arrondissement administratif de Thoune: Commune municipale
 d'Amsoldingen, Commune municipale de Blumenstein, Commune
 municipale de Buchholterberg, Commune municipale de Burgistein,
 Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de
@@ -1338,24 +1331,21 @@ de Schwendibach, Commune municipale de Seftigen, Commune
 municipale de Sigriswil, Commune municipale de Steffisburg, Commune municipale de Stocken-Höfen, Commune municipale de Teuffenthal (BE), Commune municipale de Thierachern, Commune municipale de Thun, Commune municipale d'Uebeschi, Commune municipale d'Uetendorf, Commune municipale d'Unterlangenegg, Commune municipale d'Uttigen, Commune municipale de Wachseldorn,
 Commune municipale de Wattenwil, Commune municipale de Zwieselberg. Il comprend en outre les eaux du lac de Thoune touchant
 aux communes riveraines.
-b) Arrondissement administratif du Haut-Simmental et de Gessenay:
+b) * Arrondissement administratif du Haut-Simmental et de Gessenay:
 Commune municipale de Boltigen, Commune municipale de Gsteig,
 Commune municipale de Lauenen, Commune municipale de Lenk,
 Commune municipale de Saanen, Commune municipale de St. Stephan, Commune municipale de Zweisimmen.
 
-35
-
 152.01
-c)
 
-d)
+34
 
-Arrondissement administratif de Frutigen et du Bas-Simmental: Commune municipale d'Adelboden, Commune mixte d'Aeschi bei Spiez,
+c) * Arrondissement administratif de Frutigen et du Bas-Simmental: Commune municipale d'Adelboden, Commune mixte d'Aeschi bei Spiez,
 Commune municipale de Därstetten, Commune mixte de Diemtigen,
 Commune municipale d'Erlenbach im Simmental, Commune municipale de Frutigen, Commune municipale de Kandergrund, Commune
 municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale d'Oberwil im Simmental, Commune municipale de
 Reichenbach im Kandertal, Commune municipale de Spiez, Commune municipale de Wimmis.
-Arrondissement administratif d'Interlaken-Oberhasli: Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de Brienzwiler,
+d) * Arrondissement administratif d'Interlaken-Oberhasli: Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de Brienzwiler,
 Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de
 Gündlischwand, Commune municipale de Guttannen, Commune municipale de Habkern, Commune municipale de Hasliberg, Commune
 municipale de Hofstetten bei Brienz, Commune municipale d'Interlaken, Commune municipale d'Innertkirchen, Commune mixte d'Iseltwald, Commune municipale de Lauterbrunnen, Commune municipale de Leissigen, Commune mixte de Lütschental, Commune municipale de Matten bei Interlaken, Commune municipale de Meiringen,
@@ -1373,15 +1363,39 @@ le chancelier: Nuspliger
 ACE n° 3233 du 29 novembre 1995:
 entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en vigueur que le 1er janvier 1997.
 
-152.01
+35
 
-36
+152.01
 
 Tableau des modifications par date de décision
 Décision
 20.06.1995
+19.02.1997
+
+Entrée en vigueur
+01.01.1996
+01.07.1996
+
 01.12.1999
 01.12.1999
+30.01.2001
+
+01.01.2001
+01.01.2001
+01.10.2001
+
+30.01.2001
+
+01.10.2001
+
+30.01.2001
+
+01.10.2001
+
+12.12.2001
+
+25.02.2002
+
 26.03.2002
 26.03.2002
 26.03.2002
@@ -1392,10 +1406,206 @@ Décision
 26.03.2002
 26.03.2002
 26.03.2002
+17.02.2003
+
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.05.2003
+
+17.02.2003
+
+01.05.2003
+
+17.02.2003
+
+01.05.2003
+
 14.04.2003
+26.06.2003
+26.06.2003
+26.11.2003
+
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+26.11.2003
+
+01.01.2004
+
+26.11.2003
+
+01.01.2004
+
 19.04.2004
 19.04.2004
 24.06.2004
+
+01.01.2005
+01.01.2005
+01.01.2005
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. A1-1 al. 1,
+14., a)
+Titre 2a
+Art. 40a
+Art. A1-1 al. 1,
+11., a)
+Art. A1-1 al. 1,
+19., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1, 9.,
+a)
+Art. 2a
+Art. 22
+Art. 24
+Art. 44
+Titre 3.4
+Art. 48a
+Art. 48b
+Art. 48c
+Art. 50 al. 1, g
+Art. 50 al. 1, h
+Art. A1-1 al. 1,
+10., a)
+Art. A1-1 al. 1,
+18., a)
+Art. A1-1 al. 1,
+26., a)
+Art. 32
+Art. 28
+Art. 28
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+21., a)
+Art. A1-1 al. 1,
+22., a)
+Art. 31
+Art. 33
+Art. 5 al. 4
+
+première version
+modifié
+
+95-116
+97-27
+
+introduit
+introduit
+modifié
+
+00-29
+00-29
+01-54
+
+modifié
+
+01-54
+
+modifié
+
+01-54
+
+modifié
+
+02-5
+
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-32
+
+modifié
+
+03-32
+
+modifié
+
+03-32
+
+modifié
+modifié
+modifié
+modifié
+
+03-121
+03-111
+03-112
+03-116
+
+modifié
+
+03-116
+
+modifié
+
+03-116
+
+modifié
+modifié
+modifié
+
+04-72
+04-72
+04-100
+
+152.01
+Décision
+
+36
+
+25.11.2004
+
+Entrée en vigueur
+01.01.2005
+
+15.12.2004
+
+01.01.2005
+
+17.05.2005
+
+01.08.2005
+
+05.06.2005
+14.06.2005
 08.09.2005
 28.03.2006
 28.03.2006
@@ -1407,38 +1617,11 @@ Décision
 28.03.2006
 28.03.2006
 28.03.2006
-28.11.2006
-07.04.2009
-07.04.2009
-07.04.2009
-11.06.2009
-11.06.2009
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-25.03.2013
-18.11.2013
-18.11.2013
+28.03.2006
+08.08.2006
 
-Entrée en vigueur
-01.01.1996
-01.01.2001
-01.01.2001
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2004
-01.01.2005
-01.01.2005
-01.01.2005
+01.01.2006
+01.01.2006
 01.01.2007
 01.01.2010
 01.01.2010
@@ -1450,19 +1633,52 @@ Entrée en vigueur
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2007
+
+08.08.2006
+
+01.01.2007
+
+28.11.2006
+16.10.2007
+
 01.01.2008
-01.11.2009
-01.11.2009
-01.11.2009
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.07.2014
-01.07.2014
+01.01.2008
+
+16.10.2007
+
+01.01.2009
+
+16.10.2007
+
+01.01.2009
+
+31.03.2008
+29.04.2008
+
+01.12.2008
+01.01.2009
+
+29.04.2008
+
+01.01.2009
+
+29.04.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2010
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
 
 Elément
 
@@ -1470,23 +1686,14 @@ Modification
 
 Référence ROB
 
-Texte législatif
-Titre 2a
-Art. 40a
-Art. 2a
-Art. 22
-Art. 24
-Art. 44
-Titre 3.4
-Art. 48a
-Art. 48b
-Art. 48c
-Art. 50 al. 1, g
-Art. 50 al. 1, h
-Art. 32
-Art. 31
-Art. 33
-Art. 5 al. 4
+Art. A1-1 al. 1,
+21., a)
+Art. A1-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1,
+14., a)
+Art. 28
+Art. 27
 Art. 46 al. 1, c
 Art. 20 al. 1
 Titre 2.3
@@ -1498,79 +1705,62 @@ Art. 39a
 Art. 39b
 Art. 40
 Art. 40 al. 1
+Titre A2
+Art. A1-1 al. 1, 2.,
+a)
+Art. A1-1 al. 1,
+24., a)
 Art. 21a
-Art. 17
-Art. 17a
-Art. 24 al. 3
-Art. 39a al. 2
-Art. 50 al. 1, f
-Art. 38 al. 4
-Art. 38 al. 5
-Art. 39a al. 5
-Art. 39a al. 6
-Art. 28
+Art. A1-1 al. 1,
+26., a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
 Art. 29
-Art. 34 al. 1
+Art. A1-1 al. 1,
+26., a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A1-1 al. 1,
+12., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1,
+22., a)
 
-première version
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
 modifié
 
-95-116
-00-29
-00-29
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-121
-04-72
-04-72
-04-100
+04-101
+
+modifié
+
+05-26
+
+modifié
+
+05-62
+
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+
+05-106
+05-142
 06-39
 08-134
 08-134
@@ -1582,109 +1772,150 @@ modifié
 08-134
 08-134
 08-134
+08-134
+06-98
+
+modifié
+
+06-99
+
+introduit
+modifié
+
 07-88
-09-98
-09-98
-09-98
-09-147 | 10-44
-09-147 | 10-44
-12-83
-12-83
-12-83
-12-83
-14-80
-14-44
-14-44
+07-139
+
+modifié
+
+07-139
+
+modifié
+
+07-139
+
+modifié
+modifié
+
+08-102
+08-59
+
+modifié
+
+08-59
+
+modifié
+
+08-59
+
+modifié
+
+08-104
+
+modifié
+
+08-104
+
+modifié
+
+08-105
 
 37
 Décision
 
 152.01
 
-19.03.2014
-19.03.2014
-12.11.2014
-12.11.2014
-12.11.2014
-12.11.2014
-08.06.2015
-08.06.2015
-28.10.2015
-28.10.2015
+05.08.2008
 
 Entrée en vigueur
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+05.08.2008
 
-01.01.2016
+01.01.2009
 
-28.10.2015
+24.02.2009
 
-01.01.2016
+01.01.2010
 
-18.01.2016
-18.01.2016
-18.01.2016
-18.01.2016
-16.11.2016
+24.02.2009
 
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2010
 
-16.11.2016
+07.04.2009
+07.04.2009
+07.04.2009
+11.06.2009
+11.06.2009
+11.08.2009
 
-01.01.2017
+01.11.2009
+01.11.2009
+01.11.2009
+01.01.2011
+01.01.2011
+01.01.2010
 
-22.11.2017
-22.11.2017
+11.08.2009
 
-01.01.2018
-01.01.2018
+01.01.2010
 
-22.11.2017
+11.08.2009
 
-01.01.2018
+01.01.2010
 
-22.11.2017
+02.09.2009
+13.10.2009
 
-01.01.2018
+01.01.2010
+01.01.2010
 
-23.01.2018
+13.10.2009
 
-01.12.2018
+01.01.2010
+
+13.10.2009
+
+01.01.2010
+
+27.04.2010
+
+01.01.2011
+
+27.04.2010
+
+01.01.2011
+
+27.04.2010
+
+01.01.2011
+
+10.08.2010
+
+01.01.2011
+
+10.08.2010
+
+01.01.2011
 
 Elément
 
@@ -1692,6 +1923,503 @@ Modification
 
 Référence ROB
 
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+b)
+Art. A2-1 al. 1, 5.,
+c)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. 17
+Art. 17a
+Art. 24 al. 3
+Art. 39a al. 2
+Art. 50 al. 1, f
+Art. A1-1 al. 1,
+16., a)
+Art. A2-1 al. 1, 2.,
+a)
+Art. A2-1 al. 1, 2.,
+b)
+Art. 28
+Art. A1-1 al. 1, 2.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A1-1 al. 1, 2.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A1-1 al. 1,
+26., a)
+Art. A2-1 al. 1, 3.,
+a)
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+08-105
+
+modifié
+
+09-27
+
+modifié
+
+09-27
+
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+
+09-98
+09-98
+09-98
+09-147 | 10-44
+09-147 | 10-44
+09-79
+
+modifié
+
+09-79
+
+modifié
+
+09-79
+
+modifié
+modifié
+
+10-43
+09-107
+
+modifié
+
+09-107
+
+modifié
+
+09-107
+
+modifié
+
+10-42
+
+modifié
+
+10-42
+
+modifié
+
+10-42
+
+modifié
+
+10-110
+
+modifié
+
+10-110
+
+152.01
+Décision
+
+38
+
+10.08.2010
+
+Entrée en vigueur
+01.01.2011
+
+19.10.2010
+
+01.01.2011
+
+19.10.2010
+
+01.01.2011
+
+25.11.2010
+
+01.01.2011
+
+25.11.2010
+
+01.01.2011
+
+14.12.2011
+
+01.01.2012
+
+14.12.2011
+
+01.01.2012
+
+01.02.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+07.11.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+25.03.2013
+04.06.2013
+06.11.2013
+
+01.01.2015
+01.06.2014
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1, 3.,
+b)
+Art. A1-1 al. 1,
+21., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 2.,
+b)
+Art. A1-1 al. 1,
+22., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. 29
+Art. 38 al. 4
+Art. 38 al. 5
+Art. 39a al. 5
+Art. 39a al. 6
+Art. A1-1 al. 1, 1.,
+a)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1,
+12., a)
+Art. A2-1 al. 1, 2.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. 28
+Art. 17 al. 3
+Art. A1-1 al. 1, 7.,
+a)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+15., a)
+Art. A1-1 al. 1,
+17., a)
+Art. A1-1 al. 1,
+18., a)
+Art. A1-1 al. 1,
+22., a)
+
+modifié
+
+10-110
+
+modifié
+
+10-111
+
+modifié
+
+10-111
+
+modifié
+
+10-112
+
+modifié
+
+10-112
+
+modifié
+
+12-7
+
+modifié
+
+12-7
+
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+
+12-47
+12-83
+12-83
+12-83
+12-83
+12-103
+
+modifié
+
+12-103
+
+modifié
+
+12-103
+
+modifié
+
+12-103
+
+modifié
+
+12-103
+
+modifié
+modifié
+modifié
+
+14-80
+13-86
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+39
+Décision
+
+152.01
+
+06.11.2013
+
+Entrée en vigueur
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+13.11.2013
+
+01.01.2014
+
+13.11.2013
+
+01.01.2014
+
+18.11.2013
+18.11.2013
+19.03.2014
+19.03.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+08.06.2015
+08.06.2015
+28.10.2015
+28.10.2015
+
+01.07.2014
+01.07.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+18.01.2016
+18.01.2016
+18.01.2016
+18.01.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+24., a)
+Art. A2-1 al. 1, 1.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. 29
+Art. 34 al. 1
 Art. 27
 Art. 30
 Titre A1
@@ -1721,18 +2449,34 @@ Art. 16
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 17 al. 4
-Art. A1-1 al. 1,
-12., a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A1-1 al. 1, 12.
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-22., a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. 30 al. 1
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-100
+
+modifié
+
+13-100
 
 modifié
 modifié
@@ -1744,7 +2488,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
+14-44
+14-44
 14-81
 14-81
 14-110
@@ -1788,12 +2536,75 @@ titre modifié
 modifié
 abrogé
 modifié
-modifié
 
 16-048
 16-048
 16-048
 16-048
+
+152.01
+Décision
+
+40
+
+16.11.2016
+
+Entrée en vigueur
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+22.11.2017
+22.11.2017
+
+01.01.2018
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+23.01.2018
+28.11.2018
+
+01.12.2018
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+12., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1, 12.
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. 30 al. 1
+Art. A1-1 al. 1,
+13., a)
+Art. A2-1 al. 1, 4.,
+a)
+
+modifié
+
 16-081
 
 modifié
@@ -1814,13 +2625,19 @@ modifié
 
 17-062
 
+modifié
 modifié
 
 18-074
+18-100
+
+modifié
+
+18-100
+
+41
 
 152.01
-
-38
 
 Tableau des modifications par disposition
 Elément
@@ -1834,6 +2651,7 @@ Art. 16
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 17
+Art. 17 al. 3
 Art. 17 al. 4
 Art. 17a
 Art. 20 al. 1
@@ -1842,7 +2660,14 @@ Art. 22
 Art. 24
 Art. 24 al. 3
 Art. 27
+Art. 27
 Art. 28
+Art. 28
+Art. 28
+Art. 28
+Art. 28
+Art. 29
+Art. 29
 Art. 29
 Art. 30
 Art. 30 al. 1
@@ -1860,14 +2685,6 @@ Art. 38 al. 5
 Art. 39
 Titre 2.4
 Art. 39a
-Art. 39a al. 2
-Art. 39a al. 5
-Art. 39a al. 6
-Art. 39b
-Art. 40
-Art. 40 al. 1
-Titre 2a
-Art. 40a
 
 20.06.1995
 26.03.2002
@@ -1876,6 +2693,7 @@ Art. 40a
 18.01.2016
 18.01.2016
 07.04.2009
+04.06.2013
 18.01.2016
 07.04.2009
 28.03.2006
@@ -1883,8 +2701,15 @@ Art. 40a
 26.03.2002
 26.03.2002
 07.04.2009
+14.06.2005
 19.03.2014
+26.06.2003
+26.06.2003
+05.06.2005
+02.09.2009
 25.03.2013
+31.03.2008
+01.02.2012
 18.11.2013
 19.03.2014
 23.01.2018
@@ -1902,14 +2727,6 @@ Art. 40a
 28.03.2006
 28.03.2006
 28.03.2006
-11.06.2009
-23.09.2012
-23.09.2012
-28.03.2006
-28.03.2006
-28.03.2006
-01.12.1999
-01.12.1999
 
 Entrée en vigueur
 01.01.1996
@@ -1919,6 +2736,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.11.2009
+01.06.2014
 01.01.2017
 01.11.2009
 01.01.2010
@@ -1926,8 +2744,15 @@ Entrée en vigueur
 01.01.2005
 01.01.2005
 01.11.2009
+01.01.2006
 01.01.2015
+01.01.2004
+01.01.2004
+01.01.2006
+01.01.2010
 01.01.2015
+01.12.2008
+01.01.2013
 01.07.2014
 01.01.2015
 01.12.2018
@@ -1945,14 +2770,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2010
 01.01.2009
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2001
-01.01.2001
 
 Modification
 
@@ -1966,37 +2783,37 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 introduit
 modifié
 introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
 abrogé
 abrogé
-introduit
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
 introduit
 introduit
 
@@ -2007,6 +2824,7 @@ introduit
 16-048
 16-048
 09-98
+13-86
 16-048
 09-98
 08-134
@@ -2014,8 +2832,15 @@ introduit
 03-115
 03-115
 09-98
+05-142
 14-81
+03-111
+03-112
+05-106
+10-43
 14-80
+08-102
+12-47
 14-44
 14-81
 18-074
@@ -2033,18 +2858,10 @@ introduit
 08-134
 08-134
 08-134
-09-147 | 10-44
-12-83
-12-83
-08-134
-08-134
-08-134
-00-29
-00-29
-
-39
 
 152.01
+
+42
 
 Elément
 
@@ -2054,6 +2871,14 @@ Modification
 
 Référence ROB
 
+11.06.2009
+23.09.2012
+23.09.2012
+28.03.2006
+28.03.2006
+28.03.2006
+01.12.1999
+01.12.1999
 26.03.2002
 08.09.2005
 26.03.2002
@@ -2066,9 +2891,17 @@ Référence ROB
 12.11.2014
 12.11.2014
 28.10.2015
-28.10.2015
+07.11.2012
 
 Entrée en vigueur
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2001
+01.01.2001
 01.01.2005
 01.01.2007
 01.01.2005
@@ -2081,8 +2914,16 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2016
-01.01.2016
+01.01.2013
 
+Art. 39a al. 2
+Art. 39a al. 5
+Art. 39a al. 6
+Art. 39b
+Art. 40
+Art. 40 al. 1
+Titre 2a
+Art. 40a
 Art. 44
 Art. 46 al. 1, c
 Titre 3.4
@@ -2095,36 +2936,39 @@ Art. 50 al. 1, h
 Titre A1
 Art. A1-1
 Art. A1-1 al. 1
+Art. A1-1 al. 1, 1.,
+a)
+Art. A1-1 al. 1, 2.,
+a)
+Art. A1-1 al. 1, 2.,
+a)
+Art. A1-1 al. 1, 2.,
+a)
+Art. A1-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1, 5.,
+a)
 Art. A1-1 al. 1, 6.,
+a)
+Art. A1-1 al. 1, 7.,
 a)
 Art. A1-1 al. 1, 9.,
 a)
-Art. A1-1 al. 1, 12.
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-14., a)
-Art. A1-1 al. 1,
-22., a)
-Art. A1-1 al. 1,
-26., a)
-Titre A2
-Art. A2-1
-Art. A2-1 al. 1, 1.,
+Art. A1-1 al. 1, 9.,
 a)
-Art. A2-1 al. 1, 2.,
-b)
-Art. A2-1 al. 1, 3.,
+Art. A1-1 al. 1, 9.,
 a)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
+Art. A1-1 al. 1, 9.,
 a)
 
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 introduit
@@ -2139,6 +2983,14 @@ modifié
 modifié
 modifié
 
+09-147 | 10-44
+12-83
+12-83
+08-134
+08-134
+08-134
+00-29
+00-29
 03-115
 06-39
 03-115
@@ -2151,7 +3003,47 @@ modifié
 14-110
 14-110
 15-88
-15-88
+12-103
+
+08.08.2006
+
+01.01.2007
+
+modifié
+
+06-98
+
+13.10.2009
+
+01.01.2010
+
+modifié
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+modifié
+
+10-42
+
+15.12.2004
+
+01.01.2005
+
+modifié
+
+05-26
+
+25.11.2010
+
+01.01.2011
+
+modifié
+
+10-112
 
 28.10.2015
 
@@ -2161,16 +3053,179 @@ modifié
 
 15-88
 
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+12.12.2001
+
+25.02.2002
+
+modifié
+
+02-5
+
+24.02.2009
+
+01.01.2010
+
+modifié
+
+09-27
+
+07.11.2012
+
+01.01.2013
+
+modifié
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+43
+
+152.01
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+13.11.2013
+
+Entrée en vigueur
+01.01.2014
+
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1, 9.,
+a)
+Art. A1-1 al. 1,
+10., a)
+Art. A1-1 al. 1,
+11., a)
+Art. A1-1 al. 1, 12.
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+13., a)
+Art. A1-1 al. 1,
+14., a)
+Art. A1-1 al. 1,
+14., a)
+Art. A1-1 al. 1,
+14., a)
+Art. A1-1 al. 1,
+15., a)
+Art. A1-1 al. 1,
+16., a)
+Art. A1-1 al. 1,
+17., a)
+Art. A1-1 al. 1,
+18., a)
+Art. A1-1 al. 1,
+18., a)
+Art. A1-1 al. 1,
+19., a)
+Art. A1-1 al. 1,
+21., a)
+Art. A1-1 al. 1,
+21., a)
+
+modifié
+
+13-100
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+17.02.2003
+
+01.05.2003
+
+modifié
+
+03-32
+
+30.01.2001
+
+01.10.2001
+
+modifié
+
+01-54
+
 22.11.2017
-16.11.2016
+26.11.2003
 
 01.01.2018
-01.01.2017
+01.01.2004
 
 modifié
 modifié
 
 17-062
+03-116
+
+05.08.2008
+
+01.01.2010
+
+modifié
+
+08-104
+
+07.11.2012
+
+01.01.2013
+
+modifié
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+16.11.2016
+
+01.01.2017
+
+modifié
+
 16-081
 
 22.11.2017
@@ -2181,6 +3236,30 @@ modifié
 
 17-062
 
+28.11.2018
+
+01.01.2019
+
+modifié
+
+18-100
+
+19.02.1997
+
+01.07.1996
+
+modifié
+
+97-27
+
+17.05.2005
+
+01.08.2005
+
+modifié
+
+05-62
+
 28.10.2015
 
 01.01.2016
@@ -2188,6 +3267,177 @@ modifié
 modifié
 
 15-88
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+11.08.2009
+
+01.01.2010
+
+modifié
+
+09-79
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+17.02.2003
+
+01.05.2003
+
+modifié
+
+03-32
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+30.01.2001
+
+01.10.2001
+
+modifié
+
+01-54
+
+26.11.2003
+
+01.01.2004
+
+modifié
+
+03-116
+
+25.11.2004
+
+01.01.2005
+
+modifié
+
+04-101
+
+152.01
+
+44
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+19.10.2010
+
+Entrée en vigueur
+01.01.2011
+
+Art. A1-1 al. 1,
+21., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+24., a)
+Art. A1-1 al. 1,
+24., a)
+Art. A1-1 al. 1,
+26., a)
+Art. A1-1 al. 1,
+26., a)
+Art. A1-1 al. 1,
+26., a)
+Art. A1-1 al. 1,
+26., a)
+Art. A1-1 al. 1,
+26., a)
+Titre A2
+Titre A2
+Art. A2-1
+Art. A2-1 al. 1, 1.,
+a)
+Art. A2-1 al. 1, 1.,
+a)
+Art. A2-1 al. 1, 2.,
+a)
+Art. A2-1 al. 1, 2.,
+b)
+Art. A2-1 al. 1, 2.,
+b)
+Art. A2-1 al. 1, 2.,
+b)
+Art. A2-1 al. 1, 2.,
+b)
+
+modifié
+
+10-111
+
+30.01.2001
+
+01.10.2001
+
+modifié
+
+01-54
+
+26.11.2003
+
+01.01.2004
+
+modifié
+
+03-116
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+14.12.2011
+
+01.01.2012
+
+modifié
+
+12-7
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
 
 22.11.2017
 
@@ -2197,6 +3447,54 @@ modifié
 
 17-062
 
+08.08.2006
+
+01.01.2007
+
+modifié
+
+06-99
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+17.02.2003
+
+01.05.2003
+
+modifié
+
+03-32
+
+16.10.2007
+
+01.01.2008
+
+modifié
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+modifié
+
+08-59
+
+10.08.2010
+
+01.01.2011
+
+modifié
+
+10-110
+
 28.10.2015
 
 01.01.2016
@@ -2205,21 +3503,25 @@ modifié
 
 15-88
 
+28.03.2006
 12.11.2014
 12.11.2014
-28.10.2015
+06.11.2013
 
+01.01.2010
 01.01.2015
 01.01.2015
-01.01.2016
+01.01.2014
 
+introduit
 modifié
 modifié
 modifié
 
+08-134
 14-110
 14-110
-15-88
+13-97
 
 28.10.2015
 
@@ -2229,6 +3531,38 @@ modifié
 
 15-88
 
+11.08.2009
+
+01.01.2010
+
+modifié
+
+09-79
+
+11.08.2009
+
+01.01.2010
+
+modifié
+
+09-79
+
+25.11.2010
+
+01.01.2011
+
+modifié
+
+10-112
+
+07.11.2012
+
+01.01.2013
+
+modifié
+
+12-103
+
 28.10.2015
 
 01.01.2016
@@ -2237,6 +3571,114 @@ modifié
 
 15-88
 
+45
+
+152.01
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+16.10.2007
+
+Entrée en vigueur
+01.01.2009
+
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+
+modifié
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+modifié
+
+08-59
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+13.10.2009
+
+01.01.2010
+
+modifié
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+modifié
+
+10-42
+
+10.08.2010
+
+01.01.2011
+
+modifié
+
+10-110
+
 28.10.2015
 
 01.01.2016
@@ -2244,6 +3686,126 @@ modifié
 modifié
 
 15-88
+
+16.10.2007
+
+01.01.2009
+
+modifié
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+modifié
+
+08-59
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+13.10.2009
+
+01.01.2010
+
+modifié
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+modifié
+
+10-42
+
+10.08.2010
+
+01.01.2011
+
+modifié
+
+10-110
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-104
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+24.02.2009
+
+01.01.2010
+
+modifié
+
+09-27
+
+19.10.2010
+
+01.01.2011
+
+modifié
+
+10-111
+
+14.12.2011
+
+01.01.2012
+
+modifié
+
+12-7
+
+07.11.2012
+
+01.01.2013
+
+modifié
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+13.11.2013
+
+01.01.2014
+
+modifié
+
+13-100
 
 16.11.2016
 
@@ -2253,10 +3815,96 @@ modifié
 
 16-081
 
+152.01
+
+46
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 22.11.2017
 
+Entrée en vigueur
 01.01.2018
+
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+b)
+Art. A2-1 al. 1, 5.,
+c)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A2-1 al. 1, 5.,
+d)
 
 modifié
 
 17-062
+
+28.11.2018
+
+01.01.2019
+
+modifié
+
+18-100
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+modifié
+
+08-105
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97

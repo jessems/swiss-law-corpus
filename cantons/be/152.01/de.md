@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/128530/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.12.2018)
+vom 20.06.1995 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -259,7 +259,7 @@ angehören, wenn es im Interesse des Kantons nötig ist. Der Regierungsrat infor
 In den letzten sechs Monaten vor dem Ausscheiden aus dem Amt dürfen Mitglieder des Regierungsrates mit Genehmigung des Regierungsrates eine
 andere Nebenbeschäftigung ausüben, sofern keine überwiegenden öffentlichen Interessen entgegenstehen. Die genehmigten Nebenbeschäftigungen
 werden der Geschäftsprüfungskommission mitgeteilt, im Amtsblatt publiziert
-und im Geschäftsbericht ausgewiesen.
+und im Geschäftsbericht ausgewiesen. *
 4
 
 Sämtliche Entschädigungen aus solcher Tätigkeit stehen dem Kanton zu. *
@@ -940,7 +940,7 @@ Die in Artikel 38 umschriebenen Amtsbezirke umfassen folgende Gemeinden: *
 1.
 
 Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
-a) Einwohnergemeinde Aarberg, Einwohnergemeinde Bargen (BE),
+a) * Einwohnergemeinde Aarberg, Einwohnergemeinde Bargen (BE),
 Einwohnergemeinde Grossaffoltern, Einwohnergemeinde Kallnach,
 Einwohnergemeinde
 Kappelen,
@@ -956,7 +956,7 @@ Einwohnergemeinde Rapperswil (BE), Einwohnergemeinde Schüpfen, Einwohnergemeind
 2.
 
 Deutschsprachiger Amtsbezirk Aarwangen mit Hauptort Aarwangen:
-a) Einwohnergemeinde Aarwangen, Einwohnergemeinde Auswil,
+a) * Einwohnergemeinde Aarwangen, Einwohnergemeinde Auswil,
 Einwohnergemeinde Bannwil, Einwohnergemeinde Bleienbach,
 Einwohnergemeinde Busswil bei Melchnau, Einwohnergemeinde
 Gondiswil, Einwohnergemeinde Langenthal, Einwohnergemeinde
@@ -980,9 +980,9 @@ Einwohnergemeinde Ostermundigen, Einwohnergemeinde Stettlen,
 Einwohnergemeinde Vechigen, Einwohnergemeinde Wohlen bei
 Bern, Einwohnergemeinde Zollikofen.
 Zweisprachiger Amtsbezirk Biel mit Hauptort Biel/Bienne:
-a) Einwohnergemeinde Biel/Bienne, Einwohnergemeinde Leubringen.
+a) * Einwohnergemeinde Biel/Bienne, Einwohnergemeinde Leubringen.
 Deutschsprachiger Amtsbezirk Büren mit Hauptort Büren:
-a) Einwohnergemeinde
+a) * Einwohnergemeinde
 Arch,
 Einwohnergemeinde
 Büetigen,
@@ -1018,7 +1018,7 @@ Einwohnergemeinde Kernenried, Einwohnergemeinde Kirchberg
 Einwohnergemeinde Oberburg, Einwohnergemeinde RüdtligenAlchenflüh, Einwohnergemeinde Rumendingen, Einwohnergemeinde
 Rüti bei Lyssach, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen.
 Französischsprachiger Amtsbezirk Courtelary mit Hauptort Courtelary:
-a) Einwohnergemeinde Corgémont, Einwohnergemeinde Cormoret,
+a) * Einwohnergemeinde Corgémont, Einwohnergemeinde Cormoret,
 Einwohnergemeinde Cortébert, Einwohnergemeinde Courtelary,
 Einwohnergemeinde La Ferrière, Einwohnergemeinde Mont-Tramelan, Einwohnergemeinde Orvin, Einwohnergemeinde Péry-La Heutte,
 Einwohnergemeinde Renan (BE), Einwohnergemeinde Romont (BE),
@@ -1054,10 +1054,10 @@ Utzenstorf,
 Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wiler bei Utzenstorf, Einwohnergemeinde Zielebach, Einwohnergemeinde Zuzwil
 (BE).
 10. Deutschsprachiger Amtsbezirk Frutigen mit Hauptort Frutigen:
-a) Einwohnergemeinde Adelboden, Gemischte Gemeinde Aeschi bei
+a) * Einwohnergemeinde Adelboden, Gemischte Gemeinde Aeschi bei
 Spiez, Einwohnergemeinde Frutigen, Einwohnergemeinde Kandergrund, Einwohnergemeinde Kandersteg, Einwohnergemeinde Krattigen, Einwohnergemeinde Reichenbach im Kandertal.
 11. Deutschsprachiger Amtsbezirk Interlaken mit Hauptort Interlaken:
-a) Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen,
+a) * Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen,
 Einwohnergemeinde Brienz (BE), Gemischte Gemeinde Brienzwiler,
 Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald,
 Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
@@ -1093,12 +1093,11 @@ Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
 Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Worb,
 Einwohnergemeinde Zäziwil.
 13. Deutschsprachiger Amtsbezirk Laupen mit Hauptort Laupen:
-a) Einwohnergemeinde Clavaleyres, Einwohnergemeinde Ferenbalm,
-Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Golaten,
-Einwohnergemeinde Gurbrü, Einwohnergemeinde Kriechenwil,
-Einwohnergemeinde Laupen, Einwohnergemeinde Mühleberg,
-Einwohnergemeinde Münchenwiler, Einwohnergemeinde Neuenegg,
-Einwohnergemeinde Wileroltigen.
+a) * Einwohnergemeinde Clavaleyres, Einwohnergemeinde Ferenbalm,
+Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Gurbrü,
+Einwohnergemeinde Kriechenwil, Einwohnergemeinde Laupen,
+Einwohnergemeinde Mühleberg, Einwohnergemeinde Münchenwiler,
+Einwohnergemeinde Neuenegg, Einwohnergemeinde Wileroltigen.
 14. Französischsprachiger Amtsbezirk Moutier mit Hauptort Moutier:
 a) * Gemischte Gemeinde Belprahon, Gemischte Gemeinde Champoz,
 Gemischte Gemeinde Corcelles (BE), Einwohnergemeinde Court,
@@ -1114,14 +1113,14 @@ Einwohnergemeinde Reconvilier, Gemischte Gemeinde Roches
 (BE), Einwohnergemeinde Schelten, Einwohnergemeinde Seehof,
 Einwohnergemeinde Sorvilier, Einwohnergemeinde Tavannes, Gemischte Gemeinde Valbirse.
 15. Französischsprachiger Amtsbezirk La Neuveville mit Hauptort La Neuveville:
-a) Einwohnergemeinde La Neuveville, Gemischte Gemeinde Nods, Gemischte Gemeinde Plateau de Diesse.
+a) * Einwohnergemeinde La Neuveville, Gemischte Gemeinde Nods, Gemischte Gemeinde Plateau de Diesse.
 
 23
 
 152.01
 
 16. Deutschsprachiger Amtsbezirk Nidau mit Hauptort Nidau:
-a) Einwohnergemeinde Aegerten, Einwohnergemeinde Bellmund,
+a) * Einwohnergemeinde Aegerten, Einwohnergemeinde Bellmund,
 Einwohnergemeinde Brügg, Einwohnergemeinde Bühl, Einwohnergemeinde Epsach, Einwohnergemeinde Hagneck, Einwohnergemeinde Hermrigen, Einwohnergemeinde Jens, Einwohnergemeinde
 Ipsach, Einwohnergemeinde Ligerz, Einwohnergemeinde Merzligen,
 Einwohnergemeinde
@@ -1135,15 +1134,15 @@ Walperswil,
 Einwohnergemeinde Worben.
 b) Dazu kommt das Gebiet des Bielersees zwischen der Kantonsgrenze Bern–Neuenburg und der Amtsgrenze Biel-Nidau.
 17. Deutschsprachiger Amtsbezirk Niedersimmental mit Hauptort Wimmis:
-a) Einwohnergemeinde Därstetten, Gemischte Gemeinde Diemtigen,
+a) * Einwohnergemeinde Därstetten, Gemischte Gemeinde Diemtigen,
 Einwohnergemeinde Erlenbach im Simmental, Einwohnergemeinde
 Oberwil im Simmental, Einwohnergemeinde Reutigen, Einwohnergemeinde Spiez, Einwohnergemeinde Wimmis.
 18. Deutschsprachiger Amtsbezirk Oberhasli mit Hauptort Meiringen:
-a) Einwohnergemeinde Guttannen, Einwohnergemeinde Hasliberg,
+a) * Einwohnergemeinde Guttannen, Einwohnergemeinde Hasliberg,
 Einwohnergemeinde Innertkirchen, Einwohnergemeinde Meiringen,
 Gemischte Gemeinde Schattenhalb.
 19. Deutschsprachiger Amtsbezirk Obersimmental mit Hauptort Blankenburg:
-a) Einwohnergemeinde
+a) * Einwohnergemeinde
 Boltigen,
 Einwohnergemeinde
 Lenk,
@@ -1155,7 +1154,7 @@ Einwohnergemeinde
 Lauenen,
 Einwohnergemeinde Saanen.
 21. Deutschsprachiger Amtsbezirk Schwarzenburg mit Hauptort Schwarzenburg:
-a) Einwohnergemeinde Guggisberg, Gemischte Gemeinde Rüschegg,
+a) * Einwohnergemeinde Guggisberg, Gemischte Gemeinde Rüschegg,
 Einwohnergemeinde Schwarzenburg.
 
 152.01
@@ -1179,7 +1178,7 @@ Einwohnergemeinde Wald (BE), Einwohnergemeinde Wattenwil,
 23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
 a) Einwohnergemeinde Eggiwil, Einwohnergemeinde Langnau im Emmental, Einwohnergemeinde Lauperswil, Einwohnergemeinde Röthenbach im Emmental, Einwohnergemeinde Rüderswil, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen.
 24. Deutschsprachiger Amtsbezirk Thun mit Hauptort Thun:
-a) Einwohnergemeinde Amsoldingen, Einwohnergemeinde Blumenstein, Einwohnergemeinde Buchholterberg, Einwohnergemeinde
+a) * Einwohnergemeinde Amsoldingen, Einwohnergemeinde Blumenstein, Einwohnergemeinde Buchholterberg, Einwohnergemeinde
 Eriz, Einwohnergemeinde Fahrni, Einwohnergemeinde Forst-Längenbühl, Einwohnergemeinde Heiligenschwendi, Einwohnergemeinde Heimberg, Einwohnergemeinde Hilterfingen, Einwohnergemeinde
 Homberg, Einwohnergemeinde Horrenbach-Buchen, Einwohnergemeinde Oberhofen am Thunersee, Einwohnergemeinde Oberlangenegg, Einwohnergemeinde Pohlern, Einwohnergemeinde Schwendibach, Einwohnergemeinde Sigriswil, Einwohnergemeinde Steffisburg, Einwohnergemeinde Stocken-Höfen Einwohnergemeinde Teuffenthal (BE), Einwohnergemeinde Thierachern, Einwohnergemeinde
 Thun, Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf, Einwohnergemeinde Unterlangenegg, Einwohnergemeinde
@@ -1243,7 +1242,7 @@ Einwohnergemeinde Villeret.
 2.
 
 Zweisprachige Verwaltungsregion Seeland
-a) Verwaltungskreis Biel/Bienne: Einwohnergemeinde Aegerten,
+a) * Verwaltungskreis Biel/Bienne: Einwohnergemeinde Aegerten,
 Einwohnergemeinde Bellmund, Einwohnergemeinde Biel/Bienne,
 Einwohnergemeinde Brügg, Einwohnergemeinde Ipsach, Einwohnergemeinde Lengnau (BE), Einwohnergemeinde Leubringen,
 Einwohnergemeinde Ligerz, Einwohnergemeinde Meinisberg,
@@ -1339,28 +1338,34 @@ a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohner
 Einwohnergemeinde Belp, Einwohnergemeinde Bern, Einwohnergemeinde Biglen, Einwohnergemeinde Bolligen, Einwohnergemeinde
 Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Clavaleyres, Einwohnergemeinde Diemerswil, Einwohnergemeinde Deisswil bei Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde
 Freimettigen, Einwohnergemeinde Gerzensee, Einwohnergemeinde
-Golaten, Einwohnergemeinde Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde
-Häutligen, Einwohnergemeinde Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen, Einwohnergemeinde Jaberg,
-Einwohnergemeinde Jegenstorf, Einwohnergemeinde Kaufdorf,
+Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde Häutligen, Einwohnergemeinde
+Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen,
+Einwohnergemeinde Jaberg, Einwohnergemeinde Jegenstorf,
+Einwohnergemeinde Kaufdorf, Einwohnergemeinde Kehrsatz,
+Einwohnergemeinde Kiesen, Einwohnergemeinde Kirchdorf (BE),
+Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen, Einwohnergemeinde Köniz,
+Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil,
 Einwohnergemeinde
-Kehrsatz,
+Laupen,
 Einwohnergemeinde
-Kiesen,
-Einwohnergemeinde Kirchdorf (BE), Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde
-Konolfingen, Einwohnergemeinde Köniz, Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil, Einwohnergemeinde Laupen, Einwohnergemeinde Linden, Einwohnergemeinde Lohnstorf,
-Einwohnergemeinde Mattstetten, Einwohnergemeinde Meikirch,
-Einwohnergemeinde Mirchel, Einwohnergemeinde Moosseedorf,
-Einwohnergemeinde Mühleberg, Einwohnergemeinde Mühlethurnen,
-Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde
-Muri bei Bern, Einwohnergemeinde Neuenegg, Einwohnergemeinde
-Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
-Oppligen,
+Linden,
+Einwohnergemeinde Lohnstorf, Einwohnergemeinde Mattstetten,
 Einwohnergemeinde
-Ostermundigen,
-Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen,
-Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen,
-Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen,
-Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Woh-
+Meikirch,
+Einwohnergemeinde
+Mirchel,
+Einwohnergemeinde Moosseedorf, Einwohnergemeinde Mühleberg,
+Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde
+Münsingen, Einwohnergemeinde Muri bei Bern, Einwohnergemeinde
+Neuenegg, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde
+Oberdiessbach,
+Einwohnergemeinde
+Oberhünigen,
+Einwohnergemeinde Oberthal, Einwohnergemeinde Oppligen,
+Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen, Einwohnergemeinde Toffen,
+Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde
+Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde
+Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemein-
 
 152.01
 
@@ -1368,10 +1373,9 @@ Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemein
 
 32
 
-len bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
-(BE).
+de Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil (BE).
 Deutschsprachige Verwaltungsregion Oberland:
-a) Verwaltungskreis
+a) * Verwaltungskreis
 Thun:
 Einwohnergemeinde
 Amsoldingen,
@@ -1392,9 +1396,9 @@ Einwohnergemeinde Uebeschi, Einwohnergemeinde Uetendorf,
 Einwohnergemeinde Unterlangenegg, Einwohnergemeinde Uttigen,
 Einwohnergemeinde Wachseldorn, Einwohnergemeinde Wattenwil,
 Einwohnergemeinde Zwieselberg. Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden Gemeinden.
-b) Verwaltungskreis Obersimmental-Saanen: Einwohnergemeinde Boltigen, Einwohnergemeinde Gsteig, Einwohnergemeinde Lauenen,
+b) * Verwaltungskreis Obersimmental-Saanen: Einwohnergemeinde Boltigen, Einwohnergemeinde Gsteig, Einwohnergemeinde Lauenen,
 Einwohnergemeinde Lenk, Einwohnergemeinde Saanen, Einwohnergemeinde St. Stephan, Einwohnergemeinde Zweisimmen.
-c) Verwaltungskreis Frutigen-Niedersimmental: Einwohnergemeinde
+c) * Verwaltungskreis Frutigen-Niedersimmental: Einwohnergemeinde
 Adelboden, Gemischte Gemeinde Aeschi bei Spiez, Einwohnergemeinde Därstetten, Gemischte Gemeinde Diemtigen, Einwohnergemeinde Erlenbach im Simmental, Einwohnergemeinde Frutigen,
 Einwohnergemeinde Kandergrund, Einwohnergemeinde Kandersteg,
 Einwohnergemeinde Krattigen, Einwohnergemeinde Oberwil im Simmental, Einwohnergemeinde Reichenbach im Kandertal, Einwohnergemeinde Spiez, Einwohnergemeinde Wimmis.
@@ -1402,9 +1406,7 @@ Einwohnergemeinde Krattigen, Einwohnergemeinde Oberwil im Simmental, Einwohnerge
 33
 
 152.01
-d)
-
-Verwaltungskreis Interlaken-Oberhasli: Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen, Einwohnergemeinde Brienz
+d) * Verwaltungskreis Interlaken-Oberhasli: Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen, Einwohnergemeinde Brienz
 (BE), Gemischte Gemeinde Brienzwiler, Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald, Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde
 Guttannen, Einwohnergemeinde Habkern, Einwohnergemeinde Hasliberg, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Einwohnergemeinde Innertkirchen, Gemischte
 Gemeinde
@@ -1436,8 +1438,32 @@ Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf d
 Änderungstabelle - nach Beschluss
 Beschluss
 20.06.1995
+19.02.1997
+
+Inkrafttreten
+01.01.1996
+01.07.1996
+
 01.12.1999
 01.12.1999
+30.01.2001
+
+01.01.2001
+01.01.2001
+01.10.2001
+
+30.01.2001
+
+01.10.2001
+
+30.01.2001
+
+01.10.2001
+
+12.12.2001
+
+25.02.2002
+
 26.03.2002
 26.03.2002
 26.03.2002
@@ -1448,10 +1474,203 @@ Beschluss
 26.03.2002
 26.03.2002
 26.03.2002
+17.02.2003
+
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.05.2003
+
+17.02.2003
+
+01.05.2003
+
+17.02.2003
+
+01.05.2003
+
 14.04.2003
+26.06.2003
+26.06.2003
+26.11.2003
+
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+26.11.2003
+
+01.01.2004
+
+26.11.2003
+
+01.01.2004
+
 19.04.2004
 19.04.2004
 24.06.2004
+
+01.01.2005
+01.01.2005
+01.01.2005
+
+Element
+Erlass
+Art. A1-1 Abs. 1,
+14., a)
+Titel 2a
+Art. 40a
+Art. A1-1 Abs. 1,
+11., a)
+Art. A1-1 Abs. 1,
+19., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+9., a)
+Art. 2a
+Art. 22
+Art. 24
+Art. 44
+Titel 3.4
+Art. 48a
+Art. 48b
+Art. 48c
+Art. 50 Abs. 1, g
+Art. 50 Abs. 1, h
+Art. A1-1 Abs. 1,
+10., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. 32
+Art. 28
+Art. 28
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. 31
+Art. 33
+Art. 5 Abs. 4
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+95-116
+97-27
+
+eingefügt
+eingefügt
+geändert
+
+00-29
+00-29
+01-54
+
+geändert
+
+01-54
+
+geändert
+
+01-54
+
+geändert
+
+02-5
+
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-115
+03-32
+
+geändert
+
+03-32
+
+geändert
+
+03-32
+
+geändert
+geändert
+geändert
+geändert
+
+03-121
+03-111
+03-112
+03-116
+
+geändert
+
+03-116
+
+geändert
+
+03-116
+
+geändert
+geändert
+geändert
+
+04-72
+04-72
+04-100
+
+35
+
+152.01
+
+Beschluss
+25.11.2004
+
+Inkrafttreten
+01.01.2005
+
+15.12.2004
+
+01.01.2005
+
+17.05.2005
+
+01.08.2005
+
+05.06.2005
+14.06.2005
 08.09.2005
 28.03.2006
 28.03.2006
@@ -1463,39 +1682,11 @@ Beschluss
 28.03.2006
 28.03.2006
 28.03.2006
-28.11.2006
-07.04.2009
-07.04.2009
-07.04.2009
-11.06.2009
-11.06.2009
-23.09.2012
-23.09.2012
-23.09.2012
-23.09.2012
-25.03.2013
-18.11.2013
-18.11.2013
-19.03.2014
+28.03.2006
+08.08.2006
 
-Inkrafttreten
-01.01.1996
-01.01.2001
-01.01.2001
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2004
-01.01.2005
-01.01.2005
-01.01.2005
+01.01.2006
+01.01.2006
 01.01.2007
 01.01.2010
 01.01.2010
@@ -1507,39 +1698,66 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2007
+
+08.08.2006
+
+01.01.2007
+
+28.11.2006
+16.10.2007
+
 01.01.2008
-01.11.2009
-01.11.2009
-01.11.2009
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.07.2014
-01.07.2014
-01.01.2015
+01.01.2008
+
+16.10.2007
+
+01.01.2009
+
+16.10.2007
+
+01.01.2009
+
+31.03.2008
+29.04.2008
+
+01.12.2008
+01.01.2009
+
+29.04.2008
+
+01.01.2009
+
+29.04.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2010
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
 
 Element
-Erlass
-Titel 2a
-Art. 40a
-Art. 2a
-Art. 22
-Art. 24
-Art. 44
-Titel 3.4
-Art. 48a
-Art. 48b
-Art. 48c
-Art. 50 Abs. 1, g
-Art. 50 Abs. 1, h
-Art. 32
-Art. 31
-Art. 33
-Art. 5 Abs. 4
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. 28
+Art. 27
 Art. 46 Abs. 1, c
 Art. 20 Abs. 1
 Titel 2.3
@@ -1551,83 +1769,66 @@ Art. 39a
 Art. 39b
 Art. 40
 Art. 40 Abs. 1
+Titel A2
+Art. A1-1 Abs. 1,
+2., a)
+Art. A1-1 Abs. 1,
+24., a)
 Art. 21a
-Art. 17
-Art. 17a
-Art. 24 Abs. 3
-Art. 39a Abs. 2
-Art. 50 Abs. 1, f
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 39a Abs. 5
-Art. 39a Abs. 6
-Art. 28
+Art. A1-1 Abs. 1,
+26., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
 Art. 29
-Art. 34 Abs. 1
-Art. 27
+Art. A1-1 Abs. 1,
+26., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A2-1 Abs. 1,
+3., a)
 
 Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
-95-116
-00-29
-00-29
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-115
-03-121
-04-72
-04-72
-04-100
+04-101
+
+geändert
+
+05-26
+
+geändert
+
+05-62
+
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+05-106
+05-142
 06-39
 08-134
 08-134
@@ -1639,26 +1840,565 @@ BAG-Fundstelle
 08-134
 08-134
 08-134
-07-88
-09-98
-09-98
-09-98
-09-147 | 10-44
-09-147 | 10-44
-12-83
-12-83
-12-83
-12-83
-14-80
-14-44
-14-44
-14-81
+08-134
+06-98
 
-35
+geändert
+
+06-99
+
+eingefügt
+geändert
+
+07-88
+07-139
+
+geändert
+
+07-139
+
+geändert
+
+07-139
+
+geändert
+geändert
+
+08-102
+08-59
+
+geändert
+
+08-59
+
+geändert
+
+08-59
+
+geändert
+
+08-104
+
+geändert
+
+08-104
+
+geändert
+
+08-105
+
+geändert
+
+08-105
+
+152.01
+
+36
+
+Beschluss
+05.08.2008
+
+Inkrafttreten
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+05.08.2008
+
+01.01.2009
+
+24.02.2009
+
+01.01.2010
+
+24.02.2009
+
+01.01.2010
+
+07.04.2009
+07.04.2009
+07.04.2009
+11.06.2009
+11.06.2009
+11.08.2009
+
+01.11.2009
+01.11.2009
+01.11.2009
+01.01.2011
+01.01.2011
+01.01.2010
+
+11.08.2009
+
+01.01.2010
+
+11.08.2009
+
+01.01.2010
+
+02.09.2009
+13.10.2009
+
+01.01.2010
+01.01.2010
+
+13.10.2009
+
+01.01.2010
+
+13.10.2009
+
+01.01.2010
+
+27.04.2010
+
+01.01.2011
+
+27.04.2010
+
+01.01.2011
+
+27.04.2010
+
+01.01.2011
+
+10.08.2010
+
+01.01.2011
+
+10.08.2010
+
+01.01.2011
+
+10.08.2010
+
+01.01.2011
+
+Element
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., b)
+Art. A2-1 Abs. 1,
+5., c)
+Art. A2-1 Abs. 1,
+5., d)
+Art. A1-1 Abs. 1,
+9., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. 17
+Art. 17a
+Art. 24 Abs. 3
+Art. 39a Abs. 2
+Art. 50 Abs. 1, f
+Art. A1-1 Abs. 1,
+16., a)
+Art. A2-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. 28
+Art. A1-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A1-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+
+Änderung
+geändert
+
+BAG-Fundstelle
+08-105
+
+geändert
+
+08-105
+
+geändert
+
+08-105
+
+geändert
+
+08-105
+
+geändert
+
+08-105
+
+geändert
+
+08-105
+
+geändert
+
+09-27
+
+geändert
+
+09-27
+
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+
+09-98
+09-98
+09-98
+09-147 | 10-44
+09-147 | 10-44
+09-79
+
+geändert
+
+09-79
+
+geändert
+
+09-79
+
+geändert
+geändert
+
+10-43
+09-107
+
+geändert
+
+09-107
+
+geändert
+
+09-107
+
+geändert
+
+10-42
+
+geändert
+
+10-42
+
+geändert
+
+10-42
+
+geändert
+
+10-110
+
+geändert
+
+10-110
+
+geändert
+
+10-110
+
+37
 
 152.01
 
 Beschluss
+19.10.2010
+
+Inkrafttreten
+01.01.2011
+
+19.10.2010
+
+01.01.2011
+
+25.11.2010
+
+01.01.2011
+
+25.11.2010
+
+01.01.2011
+
+14.12.2011
+
+01.01.2012
+
+14.12.2011
+
+01.01.2012
+
+01.02.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+07.11.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+07.11.2012
+
+01.01.2013
+
+25.03.2013
+04.06.2013
+06.11.2013
+
+01.01.2015
+01.06.2014
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+Element
+Art. A1-1 Abs. 1,
+21., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. 29
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 39a Abs. 5
+Art. 39a Abs. 6
+Art. A1-1 Abs. 1,
+1., a)
+Art. A1-1 Abs. 1,
+9., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+4., a)
+Art. 28
+Art. 17 Abs. 3
+Art. A1-1 Abs. 1,
+7., a)
+Art. A1-1 Abs. 1,
+9., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+15., a)
+Art. A1-1 Abs. 1,
+17., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+24., a)
+
+Änderung
+geändert
+
+BAG-Fundstelle
+10-111
+
+geändert
+
+10-111
+
+geändert
+
+10-112
+
+geändert
+
+10-112
+
+geändert
+
+12-7
+
+geändert
+
+12-7
+
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+12-47
+12-83
+12-83
+12-83
+12-83
+12-103
+
+geändert
+
+12-103
+
+geändert
+
+12-103
+
+geändert
+
+12-103
+
+geändert
+
+12-103
+
+geändert
+geändert
+geändert
+
+14-80
+13-86
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+152.01
+
+38
+
+Beschluss
+06.11.2013
+
+Inkrafttreten
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+06.11.2013
+
+01.01.2014
+
+13.11.2013
+
+01.01.2014
+
+13.11.2013
+
+01.01.2014
+
+18.11.2013
+18.11.2013
+19.03.2014
 19.03.2014
 12.11.2014
 12.11.2014
@@ -1669,7 +2409,9 @@ Beschluss
 28.10.2015
 28.10.2015
 
-Inkrafttreten
+01.07.2014
+01.07.2014
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1719,32 +2461,23 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-
-16.11.2016
-
-01.01.2017
-
-22.11.2017
-
-01.01.2018
-
-22.11.2017
-
-01.01.2018
-
-22.11.2017
-
-01.01.2018
-
-22.11.2017
-
-01.01.2018
-
-23.01.2018
-
-01.12.2018
 
 Element
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., d)
+Art. A1-1 Abs. 1,
+9., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. 29
+Art. 34 Abs. 1
+Art. 27
 Art. 30
 Titel A1
 Art. A1-1
@@ -1775,20 +2508,37 @@ Art. 16 Abs. 2
 Art. 17 Abs. 4
 Art. A1-1 Abs. 1,
 12., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A1-1 Abs. 1,
-12.
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. 30 Abs. 1
 
 Änderung
 geändert
+
+BAG-Fundstelle
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-97
+
+geändert
+
+13-100
+
+geändert
+
+13-100
+
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1798,7 +2548,9 @@ geändert
 geändert
 geändert
 
-BAG-Fundstelle
+14-44
+14-44
+14-81
 14-81
 14-110
 14-110
@@ -1849,8 +2601,63 @@ geändert
 16-048
 16-081
 
+39
+
+152.01
+
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+23.01.2018
+28.11.2018
+
+01.12.2018
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+Element
+Art. A2-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+12.
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. 30 Abs. 1
+Art. A1-1 Abs. 1,
+13., a)
+Art. A2-1 Abs. 1,
+4., a)
+
+Änderung
 geändert
 
+BAG-Fundstelle
 16-081
 
 geändert
@@ -1870,12 +2677,18 @@ geändert
 17-062
 
 geändert
+geändert
 
 18-074
+18-100
+
+geändert
+
+18-100
 
 152.01
 
-36
+40
 
 Änderungstabelle - nach Artikel
 Element
@@ -1886,6 +2699,7 @@ Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 17
+Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17a
 Art. 20 Abs. 1
@@ -1894,7 +2708,14 @@ Art. 22
 Art. 24
 Art. 24 Abs. 3
 Art. 27
+Art. 27
 Art. 28
+Art. 28
+Art. 28
+Art. 28
+Art. 28
+Art. 29
+Art. 29
 Art. 29
 Art. 30
 Art. 30 Abs. 1
@@ -1913,14 +2734,6 @@ Art. 39
 Titel 2.4
 Art. 39a
 Art. 39a Abs. 2
-Art. 39a Abs. 5
-Art. 39a Abs. 6
-Art. 39b
-Art. 40
-Art. 40 Abs. 1
-Titel 2a
-Art. 40a
-Art. 44
 
 Beschluss
 20.06.1995
@@ -1930,6 +2743,7 @@ Beschluss
 18.01.2016
 18.01.2016
 07.04.2009
+04.06.2013
 18.01.2016
 07.04.2009
 28.03.2006
@@ -1937,8 +2751,15 @@ Beschluss
 26.03.2002
 26.03.2002
 07.04.2009
+14.06.2005
 19.03.2014
+26.06.2003
+26.06.2003
+05.06.2005
+02.09.2009
 25.03.2013
+31.03.2008
+01.02.2012
 18.11.2013
 19.03.2014
 23.01.2018
@@ -1957,14 +2778,6 @@ Beschluss
 28.03.2006
 28.03.2006
 11.06.2009
-23.09.2012
-23.09.2012
-28.03.2006
-28.03.2006
-28.03.2006
-01.12.1999
-01.12.1999
-26.03.2002
 
 Inkrafttreten
 01.01.1996
@@ -1974,6 +2787,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.11.2009
+01.06.2014
 01.01.2017
 01.11.2009
 01.01.2010
@@ -1981,8 +2795,15 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.11.2009
+01.01.2006
 01.01.2015
+01.01.2004
+01.01.2004
+01.01.2006
+01.01.2010
 01.01.2015
+01.12.2008
+01.01.2013
 01.07.2014
 01.01.2015
 01.12.2018
@@ -2001,14 +2822,6 @@ Inkrafttreten
 01.01.2010
 01.01.2009
 01.01.2011
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2001
-01.01.2001
-01.01.2005
 
 Änderung
 Erstfassung
@@ -2019,37 +2832,37 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
@@ -2062,6 +2875,7 @@ BAG-Fundstelle
 16-048
 16-048
 09-98
+13-86
 16-048
 09-98
 08-134
@@ -2069,8 +2883,15 @@ BAG-Fundstelle
 03-115
 03-115
 09-98
+05-142
 14-81
+03-111
+03-112
+05-106
+10-43
 14-80
+08-102
+12-47
 14-44
 14-81
 18-074
@@ -2089,17 +2910,17 @@ BAG-Fundstelle
 08-134
 08-134
 09-147 | 10-44
-12-83
-12-83
-08-134
-08-134
-08-134
-00-29
-00-29
-03-115
 
-37
+41
 Element
+Art. 39a Abs. 5
+Art. 39a Abs. 6
+Art. 39b
+Art. 40
+Art. 40 Abs. 1
+Titel 2a
+Art. 40a
+Art. 44
 Art. 46 Abs. 1, c
 Titel 3.4
 Art. 48a
@@ -2112,38 +2933,42 @@ Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
+1., a)
+Art. A1-1 Abs. 1,
+2., a)
+Art. A1-1 Abs. 1,
+2., a)
+Art. A1-1 Abs. 1,
+2., a)
+Art. A1-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+5., a)
+Art. A1-1 Abs. 1,
 6., a)
+Art. A1-1 Abs. 1,
+7., a)
 Art. A1-1 Abs. 1,
 9., a)
 Art. A1-1 Abs. 1,
-12.
+9., a)
 Art. A1-1 Abs. 1,
-12., a)
+9., a)
 Art. A1-1 Abs. 1,
-12., a)
+9., a)
 Art. A1-1 Abs. 1,
-14., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-26., a)
-Titel A2
-Art. A2-1
-Art. A2-1 Abs. 1,
-1., a)
-Art. A2-1 Abs. 1,
-2., b)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., b)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
+9., a)
 
 152.01
 Beschluss
+23.09.2012
+23.09.2012
+28.03.2006
+28.03.2006
+28.03.2006
+01.12.1999
+01.12.1999
+26.03.2002
 08.09.2005
 26.03.2002
 26.03.2002
@@ -2155,9 +2980,17 @@ Beschluss
 12.11.2014
 12.11.2014
 28.10.2015
-28.10.2015
+07.11.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2001
+01.01.2001
+01.01.2005
 01.01.2007
 01.01.2005
 01.01.2005
@@ -2169,9 +3002,17 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2016
-01.01.2016
+01.01.2013
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2186,6 +3027,14 @@ geändert
 geändert
 
 BAG-Fundstelle
+12-83
+12-83
+08-134
+08-134
+08-134
+00-29
+00-29
+03-115
 06-39
 03-115
 03-115
@@ -2197,7 +3046,47 @@ BAG-Fundstelle
 14-110
 14-110
 15-88
-15-88
+12-103
+
+08.08.2006
+
+01.01.2007
+
+geändert
+
+06-98
+
+13.10.2009
+
+01.01.2010
+
+geändert
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+geändert
+
+10-42
+
+15.12.2004
+
+01.01.2005
+
+geändert
+
+05-26
+
+25.11.2010
+
+01.01.2011
+
+geändert
+
+10-112
 
 28.10.2015
 
@@ -2207,6 +3096,132 @@ geändert
 
 15-88
 
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+12.12.2001
+
+25.02.2002
+
+geändert
+
+02-5
+
+24.02.2009
+
+01.01.2010
+
+geändert
+
+09-27
+
+07.11.2012
+
+01.01.2013
+
+geändert
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+13.11.2013
+
+01.01.2014
+
+geändert
+
+13-100
+
+152.01
+Element
+Art. A1-1 Abs. 1,
+9., a)
+Art. A1-1 Abs. 1,
+10., a)
+Art. A1-1 Abs. 1,
+11., a)
+Art. A1-1 Abs. 1,
+12.
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+13., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+14., a)
+Art. A1-1 Abs. 1,
+15., a)
+Art. A1-1 Abs. 1,
+16., a)
+Art. A1-1 Abs. 1,
+17., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+18., a)
+Art. A1-1 Abs. 1,
+19., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+21., a)
+Art. A1-1 Abs. 1,
+21., a)
+
+42
+Beschluss
+28.10.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+geändert
+
+BAG-Fundstelle
+15-88
+
+17.02.2003
+
+01.05.2003
+
+geändert
+
+03-32
+
+30.01.2001
+
+01.10.2001
+
+geändert
+
+01-54
+
 22.11.2017
 
 01.01.2018
@@ -2214,6 +3229,38 @@ geändert
 geändert
 
 17-062
+
+26.11.2003
+
+01.01.2004
+
+geändert
+
+03-116
+
+05.08.2008
+
+01.01.2010
+
+geändert
+
+08-104
+
+07.11.2012
+
+01.01.2013
+
+geändert
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
 
 16.11.2016
 
@@ -2231,6 +3278,30 @@ geändert
 
 17-062
 
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
+19.02.1997
+
+01.07.1996
+
+geändert
+
+97-27
+
+17.05.2005
+
+01.08.2005
+
+geändert
+
+05-62
+
 28.10.2015
 
 01.01.2016
@@ -2238,6 +3309,173 @@ geändert
 geändert
 
 15-88
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+11.08.2009
+
+01.01.2010
+
+geändert
+
+09-79
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+17.02.2003
+
+01.05.2003
+
+geändert
+
+03-32
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+30.01.2001
+
+01.10.2001
+
+geändert
+
+01-54
+
+26.11.2003
+
+01.01.2004
+
+geändert
+
+03-116
+
+25.11.2004
+
+01.01.2005
+
+geändert
+
+04-101
+
+19.10.2010
+
+01.01.2011
+
+geändert
+
+10-111
+
+43
+Element
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+24., a)
+Art. A1-1 Abs. 1,
+24., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Art. A1-1 Abs. 1,
+26., a)
+Titel A2
+Titel A2
+Art. A2-1
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+1., a)
+Art. A2-1 Abs. 1,
+2., a)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+2., b)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+
+152.01
+Beschluss
+30.01.2001
+
+Inkrafttreten
+01.10.2001
+
+Änderung
+geändert
+
+BAG-Fundstelle
+01-54
+
+26.11.2003
+
+01.01.2004
+
+geändert
+
+03-116
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+14.12.2011
+
+01.01.2012
+
+geändert
+
+12-7
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
 
 22.11.2017
 
@@ -2247,6 +3485,54 @@ geändert
 
 17-062
 
+08.08.2006
+
+01.01.2007
+
+geändert
+
+06-99
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+17.02.2003
+
+01.05.2003
+
+geändert
+
+03-32
+
+16.10.2007
+
+01.01.2008
+
+geändert
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+geändert
+
+08-59
+
+10.08.2010
+
+01.01.2011
+
+geändert
+
+10-110
+
 28.10.2015
 
 01.01.2016
@@ -2255,21 +3541,25 @@ geändert
 
 15-88
 
+28.03.2006
 12.11.2014
 12.11.2014
-28.10.2015
+06.11.2013
 
+01.01.2010
 01.01.2015
 01.01.2015
-01.01.2016
+01.01.2014
 
+eingefügt
 geändert
 geändert
 geändert
 
+08-134
 14-110
 14-110
-15-88
+13-97
 
 28.10.2015
 
@@ -2279,6 +3569,38 @@ geändert
 
 15-88
 
+11.08.2009
+
+01.01.2010
+
+geändert
+
+09-79
+
+11.08.2009
+
+01.01.2010
+
+geändert
+
+09-79
+
+25.11.2010
+
+01.01.2011
+
+geändert
+
+10-112
+
+07.11.2012
+
+01.01.2013
+
+geändert
+
+12-103
+
 28.10.2015
 
 01.01.2016
@@ -2287,6 +3609,108 @@ geändert
 
 15-88
 
+16.10.2007
+
+01.01.2009
+
+geändert
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+geändert
+
+08-59
+
+152.01
+Element
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+3., b)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+
+44
+Beschluss
+05.08.2008
+
+Inkrafttreten
+01.01.2009
+
+Änderung
+geändert
+
+BAG-Fundstelle
+08-105
+
+13.10.2009
+
+01.01.2010
+
+geändert
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+geändert
+
+10-42
+
+10.08.2010
+
+01.01.2011
+
+geändert
+
+10-110
+
 28.10.2015
 
 01.01.2016
@@ -2294,6 +3718,126 @@ geändert
 geändert
 
 15-88
+
+16.10.2007
+
+01.01.2009
+
+geändert
+
+07-139
+
+29.04.2008
+
+01.01.2009
+
+geändert
+
+08-59
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+13.10.2009
+
+01.01.2010
+
+geändert
+
+09-107
+
+27.04.2010
+
+01.01.2011
+
+geändert
+
+10-42
+
+10.08.2010
+
+01.01.2011
+
+geändert
+
+10-110
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-104
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+24.02.2009
+
+01.01.2010
+
+geändert
+
+09-27
+
+19.10.2010
+
+01.01.2011
+
+geändert
+
+10-111
+
+14.12.2011
+
+01.01.2012
+
+geändert
+
+12-7
+
+07.11.2012
+
+01.01.2013
+
+geändert
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+13.11.2013
+
+01.01.2014
+
+geändert
+
+13-100
 
 16.11.2016
 
@@ -2310,3 +3854,79 @@ geändert
 geändert
 
 17-062
+
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
+45
+Element
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., a)
+Art. A2-1 Abs. 1,
+5., b)
+Art. A2-1 Abs. 1,
+5., c)
+Art. A2-1 Abs. 1,
+5., d)
+Art. A2-1 Abs. 1,
+5., d)
+
+152.01
+Beschluss
+05.08.2008
+
+Inkrafttreten
+01.01.2009
+
+Änderung
+geändert
+
+BAG-Fundstelle
+08-105
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
+08-105
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
