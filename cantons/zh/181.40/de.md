@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.40"
 title: "Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/133743/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23858"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ und Pfarrer in Institutionen gelten für Pfarrerinnen und Pfarrer in und Pfarrer
 Pfarrämtern mit gemischter Trägerschaft und in Pfarrämtern der Ge- in Institutionen
 samtkirchlichen Dienste sinngemäss, sofern diese Verordnung nichts
 anderes bestimmt.
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 1
 
@@ -122,7 +122,7 @@ verbänden und der Kirchenrat sorgen gegenüber Pfarrerinnen, Pfarrern und Anges
 § 13. Der Kirchenrat legt für die kirchlichen Berufe Aufgaben Aufgaben und
 Anforderungen
 und Anforderungen fest.
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 3
 
@@ -211,7 +211,7 @@ zulässig. Es ist während dieser Dauer zweimal verlängerbar. Wird es
 mehr als zweimal oder über die Höchstdauer hinaus verlängert, so hat
 es die Wirkungen eines unbefristeten Anstellungsverhältnisses. Vorbehalten bleiben besondere Bestimmungen über die Anstellungsdauer
 und die Kündigungsfristen für Anstellungsverhältnisse mit Ausbildungscharakter oder mit aus anderen Gründen zeitlich begrenzten Aufgaben.
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 5
 
@@ -317,7 +317,7 @@ c. im Übrigen auf das Ende eines Monats.
 Kündigung geben. Sie teilt die Kündigung versehen mit einer Begrün- und Inhalt
 dung und einer Rechtsmittelbelehrung schriftlich mit.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 7
 
@@ -418,7 +418,7 @@ wird, so ist das Arbeitsverhältnis aufgrund der Invaliderklärung durch
 die zuständige Einrichtung der beruflichen Vorsorge je nach dem Grad
 der Invalidität ganz oder teilweise aufzulösen.13
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 9
 
@@ -509,7 +509,7 @@ licher Anordnung fest.
 a. bis zum 50. Altersjahr einen bis sechs Monatslöhne,
 b. ab dem 51. Altersjahr zwei bis zwölf Monatslöhne.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 11
 
@@ -587,7 +587,7 @@ des Rechtsweges als notwendig erweist,
 c. diese Betroffene eines Deliktes, von Diskriminierung oder von
 sexueller Belästigung am Arbeitsplatz sind.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 13
 
@@ -681,7 +681,7 @@ Freiwilligentätigkeit. Sie kann überdies der Situation auf dem Arbeitsmarkt Re
 3 Die Anstellungsinstanz kann den Lohn und weitere Vergütungen
 jederzeit unter Beachtung der Kündigungsfristen gemäss § 29 ändern.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 15
 
@@ -780,7 +780,7 @@ Art. 122 der Kirchenordnung5 der Wohnsitzpflicht unterliegen, in der und Pfarrer
 Kirchgemeinde im Pfarrhaus oder in der Pfarrwohnung, so wird dies
 auf angemessene Weise berücksichtigt. Der Kirchenrat regelt die Einzelheiten.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 17
 
@@ -866,7 +866,7 @@ Abs. 1 festgelegten Ansätze.
 § 77. Der Kirchenrat regelt in der Vollzugsverordnung6 den Ersatz Sachschaden
 von Sachschaden, den Pfarrerinnen, Pfarrer und Angestellte im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes erleiden.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 19
 
@@ -957,7 +957,7 @@ E. Pflichten
 mässig, achten die Würde und die Rechte der Mitglieder der Landeskirche und anderer Personen, führen die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft und wirtschaftlich aus und
 wahren die Interessen der Landeskirche in guten Treuen.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 21
 
@@ -1047,7 +1047,7 @@ in der Vollzugsverordnung.13
 vertrauensärztlichen Untersuchung zu unterziehen. Der Kirchenrat Untersuchung
 regelt die Einzelheiten in der Vollzugsverordnung6.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 23
 
@@ -1121,7 +1121,7 @@ und die zugehörigen Vollzugsbestimmungen.
 2 Soweit bisherige Arbeitsverhältnisse mit dem neuen Recht nicht
 übereinstimmen, gehen dessen Bestimmungen vor. Vorbehalten bleiben §§ 107–111.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 25
 
@@ -1200,9 +1200,11 @@ Kraft seit 1. April 2014.
 seit 1. September 2016 (ABl 2016-06-10).
 15 Fassung gemäss B vom 5. April 2016 (OS 71, 269; ABl 2016-04-22). In Kraft
 seit 1. September 2016 (ABl 2016-06-10).
+16 Fassung gemäss B vom 28. November 2018 (OS 74, 12). In Kraft seit 1. Januar
+2019.
 2
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 27
 
@@ -1211,7 +1213,7 @@ seit 1. September 2016 (ABl 2016-06-10).
 Personalverordnung der Evangelisch-reformierten Landeskirche
 
 Anhang: Beträge des Minimums sowie der Maxima
-der Lohnklassen
+der Lohnklassen16
 Lohnklasse
 
 Minimum
@@ -1252,92 +1254,92 @@ Bereich
 20
 21
 
-50 208
-51 781
-53 613
-55 714
-58 106
-60 820
-63 871
-67 284
-71 082
-75 289
-79 927
-85 024
-90 601
-95 903
-102 528
-109 711
-116 698
-125 089
-134 126
-143 834
-154 246
+50 610
+52 195
+54 042
+56 160
+58 571
+61 307
+64 382
+67 822
+71 651
+75 891
+80 566
+85 704
+91 326
+96 670
+103 348
+110 589
+117 632
+126 090
+135 199
+144 985
+155 480
 
-58 643
-60 480
-62 620
-65 074
-67 868
-71 038
-74 601
-78 588
-83 024
-87 938
-93 355
-99 308
-105 822
-112 015
-119 753
-128 142
-136 303
-146 104
-156 659
-167 998
-180 159
+59 719
+61 591
+63 769
+66 269
+69 114
+72 342
+75 971
+80 030
+84 548
+89 552
+95 069
+101 131
+107 764
+114 071
+121 951
+130 495
+138 806
+148 786
+159 535
+171 082
+183 466
 
-64 668
-66 694
-69 054
-71 760
-74 841
-78 336
-82 266
-86 662
-91 554
-96 972
-102 946
-109 511
-116 694
-123 523
-132 056
-141 308
-150 307
-161 115
-172 754
-185 258
-198 669
+65 792
+67 854
+70 255
+73 007
+76 142
+79 699
+83 696
+88 169
+93 164
+98 659
+104 736
+111 415
+118 723
+125 671
+134 352
+143 765
+152 921
+163 917
+175 759
+188 480
+202 124
 
-70 693
-72 908
-75 487
-78 445
-81 813
-85 635
-89 930
-94 736
-100 083
-106 007
-112 537
-119 714
-127 566
-135 031
-144 359
-154 473
-164 311
-176 125
-188 849
-202 518
-217 178
+71 259
+73 491
+76 091
+79 073
+82 468
+86 320
+90 649
+95 494
+100 884
+106 855
+113 437
+120 672
+128 587
+136 111
+145 514
+155 709
+165 625
+177 534
+190 360
+204 138
+218 915
 
 28
