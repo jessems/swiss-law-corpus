@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/48322/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/48327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EGzStPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2017)
+Vom 16. Juni 2010 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Graubünden1),
-gestützt auf Art. 31 der Kantonsverfassung 2),
+gestützt auf Art. 31 der Kantonsverfassung2),
 nach Einsichtnahme in die Botschaft der Regierung vom 23. März 20103),
 beschliesst:
 
@@ -59,7 +59,7 @@ Art. 2
 Kantonale Straftatbestände
 1. Allgemein
 1
-Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches 2) sinngemäss Anwendung.
+Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches2) sinngemäss Anwendung.
 2
 Sofern nicht ausdrücklich oder nach dem Sinn der Vorschrift nur die vorsätzliche
 Begehung mit Strafe bedroht ist, ist auch die fahrlässige Begehung strafbar.
@@ -74,11 +74,11 @@ Art. 4
 Kommunale Straftatbestände
 1
 Die Zuständigkeit der Gemeinden zum Erlass von Strafbestimmungen richtet sich
-nach dem kantonalen Gemeindegesetz 5).
+nach dem kantonalen Gemeindegesetz5).
 2
 Das Verfahren zur Verfolgung und Beurteilung von Straftaten nach kommunalem
 Recht richtet sich nach dem Verwaltungsrechtspflegegesetz 6), soweit sie nicht von
-Jugendlichen im Sinn des Jugendstrafgesetzes 7) verübt worden sind oder besondere
+Jugendlichen im Sinn des Jugendstrafgesetzes7) verübt worden sind oder besondere
 Verfahrensvorschriften bestehen. Das Verfahren gegen Jugendliche richtet sich nach
 der Jugendstrafprozessordnung8).
 3
@@ -87,7 +87,7 @@ Art. 5
 Verfahrenssprache
 1
 Die Verfahrenssprachen der Strafbehörden im Kanton Graubünden richten sich
-nach dem kantonalen Sprachengesetz 9).
+nach dem kantonalen Sprachengesetz9).
 
 2)
 3)
@@ -265,7 +265,7 @@ Erlass von nachträglichen und selbstständigen Entscheiden.
 Art. 15
 Sachbearbeiterinnen und Sachbearbeiter
 1
-Die Sachbearbeiterinnen und Sachbearbeiter können im Auftrag einer Staatsanwältin oder eines Staatsanwalts beziehungsweise einer Jugendanwältin oder eines Ju gendanwalts Verfahrensbeteiligte vorladen und Einvernahmen durchführen.
+Die Sachbearbeiterinnen und Sachbearbeiter können im Auftrag einer Staatsanwältin oder eines Staatsanwalts beziehungsweise einer Jugendanwältin oder eines Jugendanwalts Verfahrensbeteiligte vorladen und Einvernahmen durchführen.
 2
 In der Strafuntersuchung wegen Übertretungen können sie unter der Leitung einer
 Staatsanwältin oder eines Staatsanwalts Strafbefehle erlassen.
@@ -279,7 +279,7 @@ Jugendanwaltschaft
 Die Jugendanwaltschaft ist für die Strafverfolgung von Jugendlichen im ganzen
 Kanton zuständig.
 2
-Sie ist Untersuchungsbehörde im Sinne der Jugendstrafprozessordnung 1), entscheidet im Strafbefehlsverfahren, erhebt Anklage vor den Jugendgerichten und ist verantwortlich für den Vollzug der Sanktionen.
+Sie ist Untersuchungsbehörde im Sinne der Jugendstrafprozessordnung1), entscheidet im Strafbefehlsverfahren, erhebt Anklage vor den Jugendgerichten und ist verantwortlich für den Vollzug der Sanktionen.
 3
 Die Bestimmungen über die Leitenden Staatsanwältinnen und Staatsanwälte sowie
 über die Staatsanwältinnen und Staatsanwälte gelten sinngemäss für die Jugendanwaltschaft.
@@ -344,7 +344,7 @@ Das Regionalgericht amtet als Jugendgericht. *
 Art. 21
 Zwangsmassnahmengericht
 1
-Die Einzelrichterin oder der Einzelrichter des kantonalen Zwangsmassnahmenge richts amtet als Zwangsmassnahmengericht in Straf- und Jugendstrafsachen.
+Die Einzelrichterin oder der Einzelrichter des kantonalen Zwangsmassnahmengerichts amtet als Zwangsmassnahmengericht in Straf- und Jugendstrafsachen.
 2
 Sie oder er ist zuständig für den Schutz des Berufsgeheimnisses bei der Überwachung des Post- und Fernmeldeverkehrs.
 Art. 22
@@ -408,6 +408,19 @@ hat sie in ihrem Zuständigkeitsbereich die Beweise zu erheben und zu sichern, b
 denen Gefahr in Verzug ist. Die Behörde kann von der Staatsanwaltschaft zur Klärung des Sachverhalts beigezogen werden.
 3
 Das für den Vollzug von Strafen und Massnahmen zuständige Amt kann seine Anträge für nachträgliche Entscheide selber vor Gericht vertreten.
+Art. 28a *
+Mitteilung von Strafentscheiden an andere Behörden
+1
+Die Strafbehörden informieren andere Behörden über Strafverfahren und verfahrensabschliessende Entscheide, soweit diese zur Erfüllung ihrer gesetzlichen Aufgaben auf die Information angewiesen sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der betroffenen Personen überwiegt.
+2
+Mitteilungsrechte und -pflichten nach besonderen Bestimmungen bleiben vorbehalten.
+1)
+
+8
+
+SR 312.0
+
+350.100
 Art. 29
 Meldung von Strafverfahren und Urteilen an Behörden
 1
@@ -419,15 +432,7 @@ a)
 die Behörde diese Angabe für die Erfüllung einer gesetzlichen Aufgabe benötigt oder
 b)
 von einer unmittelbaren Gefährdung auszugehen ist.
-1)
-
-8
-
-SR 312.0
-
-350.100
 3
-
 Die Regierung regelt die Einzelheiten in einer Verordnung 1).
 
 4.3. BESONDERE BESTIMMUNGEN
@@ -437,7 +442,7 @@ Ausnahmen vom Verfolgungszwang
 Die Mitglieder des Grossen Rates und der Regierung sowie des Kantons- und des
 Verwaltungsgerichts sind für ihre Äusserungen im Grossen Rat oder in dessen Kommissionen strafrechtlich nicht verfolgbar.
 2
-Die Mitglieder der Regierung sowie die Richterinnen und Richter und die Aktua rinnen und Aktuare des Kantons- und des Verwaltungsgerichts können wegen im
+Die Mitglieder der Regierung sowie die Richterinnen und Richter und die Aktuarinnen und Aktuare des Kantons- und des Verwaltungsgerichts können wegen im
 Amt begangener Verbrechen und Vergehen nur mit Ermächtigung der für die Justiz
 zuständigen Kommission des Grossen Rates strafrechtlich verfolgt werden.
 Art. 31
@@ -461,12 +466,6 @@ Feststellung der Fahrunfähigkeit
 1
 Die Feststellung der Fahrunfähigkeit im Strassenverkehr richtet sich nach dem
 Bundesrecht.
-2
-Die Polizei ist zuständig für die Durchführung von Vortests und Atem-Alkoholproben sowie die Anordnung von Blut- und Urinuntersuchungen.
-3
-Verweigert die betroffene Person die Durchführung des Vortests oder der AtemAlkoholprobe, die Blut- oder Urinuntersuchung oder die ärztliche Untersuchung,
-entscheidet die Staatsanwaltschaft über die zwangsweise Durchsetzung.
-
 1)
 2)
 
@@ -476,10 +475,16 @@ SR 935.61
 9
 
 350.100
+2
+
+Die Polizei ist zuständig für die Durchführung von Vortests und Atem-Alkoholproben sowie die Anordnung von Blut- und Urinuntersuchungen.
+3
+Verweigert die betroffene Person die Durchführung des Vortests oder der AtemAlkoholprobe, die Blut- oder Urinuntersuchung oder die ärztliche Untersuchung,
+entscheidet die Staatsanwaltschaft über die zwangsweise Durchsetzung.
 Art. 34
 Amtliche Sachverständige
 1
-Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessord nung1) gelten insbesondere:
+Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessordnung1) gelten insbesondere:
 a) * die Amtsärztinnen und -ärzte;
 b)
 der forensische Dienst der Psychiatrischen Dienste Graubünden;
@@ -511,30 +516,24 @@ Die Akteneinsicht wird gewährt, wenn ein schutzwürdiges Interesse geltend gema
 4
 Entscheide über die Akteneinsicht können schriftlich innert 30 Tagen mit Beschwerde bei der Aufsichtsbehörde angefochten werden.
 
-4.4. VERFAHRENSKOSTEN UND RECHNUNGSWESEN
-Art. 37
-Verfahrenskosten
-1
-Die Tragung der Verfahrenskosten richtet sich nach der Strafprozessordnung 4) und
-der Jugendstrafprozessordnung5).
-
 1)
 2)
 3)
-4)
-5)
 
 10
 
 SR 312.0
 BR 350.110
 BR 180.500
-SR 312.0
-SR 312.1
 
 350.100
+4.4. VERFAHRENSKOSTEN UND RECHNUNGSWESEN
+Art. 37
+Verfahrenskosten
+1
+Die Tragung der Verfahrenskosten richtet sich nach der Strafprozessordnung 1) und
+der Jugendstrafprozessordnung2).
 2
-
 Die Gebühren bemessen sich nach dem Aufwand und den wirtschaftlichen Verhältnissen der kostenpflichtigen Person.
 3
 Die Gebühr beträgt höchstens 20 000 Franken. In Verfahren, die einen besonders
@@ -542,9 +541,9 @@ grossen Aufwand verursachen, erhöht sich der Gebührenrahmen auf 100 000 Franke
 4
 Die Höhe der Gebühr wird durch Verordnung geregelt durch:
 a)
-die Regierung für Verfahren vor Verwaltungsbehörden und der Staatsanwaltschaft1);
+die Regierung für Verfahren vor Verwaltungsbehörden und der Staatsanwaltschaft3);
 b)
-das Kantonsgericht für gerichtliche Verfahren 2).
+das Kantonsgericht für gerichtliche Verfahren4).
 Art. 38
 Besondere Kostenregelungen
 1
@@ -569,30 +568,29 @@ Verwendung der Geldstrafen und Bussen
 1
 Die Verwendung der Geldstrafen und Bussen richtet sich nach den Bestimmungen
 über die Gerichtsorganisation und den Justizvollzug.
-Art. 41
-Entschädigungen
-1
-Die Entschädigung der amtlichen Verteidigung sowie der unentgeltlichen Rechtspflege richten sich nach der Strafprozessordnung3) und der Anwaltsgesetzgebung4).
 
 1)
 2)
 3)
 4)
 
+SR 312.0
+SR 312.1
 BR 350.110
 BR 350.210
-SR 312.0
-BR 310.100 und BR 310.250
 
 11
 
 350.100
+Art. 41
+Entschädigungen
+1
+Die Entschädigung der amtlichen Verteidigung sowie der unentgeltlichen Rechtspflege richten sich nach der Strafprozessordnung1) und der Anwaltsgesetzgebung2).
 2
-
 Die Entschädigung von Zeuginnen und Zeugen für den Erwerbsausfall beträgt
 höchstens 500 Franken pro Tag. Die Entschädigung der Spesen erfolgt höchstens zu
 den für die Angestellten des Kantons geltenden Ansätzen. Die Regierung regelt die
-Einzelheiten in einer Verordnung1).
+Einzelheiten in einer Verordnung3).
 
 5. Strafverfahren vor Verwaltungsbehörden
 5.1. ALLGEMEINE BESTIMMUNGEN
@@ -602,44 +600,48 @@ Kantonale Verwaltungsbehörden
 Überträgt ein Gesetz die Verfolgung und Beurteilung von Übertretungen nach
 kantonalem oder Bundesrecht einer kantonalen Verwaltungsbehörde, liegt die Zuständigkeit ohne eine besondere Zuweisung beim sachlich zuständigen Amt.
 2
-Das Verfahren richtet sich nach der Strafprozessordnung 2) und diesem Gesetz. Besondere Verfahrensvorschriften bleiben vorbehalten.
+Das Verfahren richtet sich nach der Strafprozessordnung 4) und diesem Gesetz. Besondere Verfahrensvorschriften bleiben vorbehalten.
 Art. 43
 Kantonspolizei
 1
 Der Kantonspolizei obliegen:
 a)
 die Mitwirkung als kantonale Amtsperson bei Hausdurchsuchungen nach dem
-Verwaltungsstrafrecht des Bundes3);
+Verwaltungsstrafrecht des Bundes5);
 b)
 die ersten Massnahmen bei Flugunfällen.
 2
-Die Aufgaben der Kantonspolizei im Bereich des bundesrechtlichen Ordnungsbussenverfahrens richten sich nach der kantonalen Gesetzgebung über das Strassenverkehrsrecht4).
+Die Aufgaben der Kantonspolizei im Bereich des bundesrechtlichen Ordnungsbussenverfahrens richten sich nach der kantonalen Gesetzgebung über das Strassenverkehrsrecht6).
 Art. 44
 Gemeinden
 1
 Die Verfolgung und Beurteilung von Übertretungen nach kantonalem oder nach
 Bundesrecht obliegt den Gemeinden, wenn ein Gesetz dies ausdrücklich vorsieht.
-2
-Ist die Gemeinde zur Verfolgung und Beurteilung von kantonalrechtlichen Übertretungen zuständig, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz5). Besondere Verfahrensvorschriften bleiben vorbehalten.
-3
-Bei der Verfolgung und Beurteilung von bundesrechtlichen Übertretungen ist die
-Gemeinde einzig für das Ordnungsbussenverfahren zuständig.
 
 1)
 2)
 3)
 4)
 5)
+6)
 
 12
 
+SR 312.0
+BR 310.100 und BR 310.250
 BR 350.110
 SR 312.0
 SR 313.0
 BR 870.100 und 870.110
-BR 370.100
 
 350.100
+2
+
+Ist die Gemeinde zur Verfolgung und Beurteilung von kantonalrechtlichen Übertretungen zuständig, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz7). Besondere Verfahrensvorschriften bleiben vorbehalten.
+3
+Bei der Verfolgung und Beurteilung von bundesrechtlichen Übertretungen ist die
+Gemeinde einzig für das Ordnungsbussenverfahren zuständig.
+
 5.2. ORDNUNGSBUSSENVERFAHREN NACH KANTONALEM
 RECHT
 Art. 45
@@ -675,7 +677,15 @@ Erfüllt eine Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbus
 auferlegt.
 3
 Lehnt die Person eine von mehreren ihr vorgeworfenen Übertretungen ab, oder
-übersteigt die Gesamtbusse den Betrag von 1000 Franken, so werden alle Übertre tungen im ordentlichen Verfahren beurteilt.
+übersteigt die Gesamtbusse den Betrag von 1000 Franken, so werden alle Übertretungen im ordentlichen Verfahren beurteilt.
+
+7)
+
+BR 370.100
+
+13
+
+350.100
 Art. 47
 Bussenliste und zuständige Organe
 1
@@ -690,12 +700,8 @@ wird die Busse unter Vorbehalt von Artikel 49 rechtskräftig.
 2
 Wird die Busse nicht sofort bezahlt, haben Personen ohne Wohnsitz in der Schweiz
 den Betrag zu hinterlegen oder eine andere angemessene Sicherheit zu leisten.
-13
-
-350.100
 3
-
-Wird die Busse nicht innert Frist bezahlt, wird das ordentliche Verfahren eingelei tet.
+Wird die Busse nicht innert Frist bezahlt, wird das ordentliche Verfahren eingeleitet.
 Art. 49
 Ordnungsbusse und ordentliches Verfahren
 1
@@ -726,7 +732,12 @@ die zuständige Vollzugsbehörde etwas anderes verfügt.
 2
 Ist das Gesuch nicht offensichtlich unzulässig oder unbegründet, führt das Departement die notwendigen Erhebungen durch. Es holt die Stellungnahme des urteilenden
 Gerichts und der mit dem Strafvollzug betrauten Organe ein.
+
+14
+
+350.100
 3
+
 Der Entscheid des Grossen Rates beziehungsweise der Regierung wird der gesuchstellenden Person, dem urteilenden Gericht und der Vollzugsbehörde mit kurzer
 schriftlicher Begründung mitgeteilt.
 Art. 52
@@ -734,9 +745,6 @@ Kosten
 1
 Auf die Tragung und Bemessung der Kosten finden die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege sinngemäss Anwendung.
 
-14
-
-350.100
 7. Schlussbestimmungen
 Art. 53
 Aufhebung von Erlassen
@@ -747,7 +755,7 @@ Gesetz über die Strafrechtspflege vom 8. Juni 19581);
 b)
 Beitritt vom 9. Juni 1996 zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19922).
 2
-Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Strafprozessordnung3) beziehungsweise der Jugendstrafprozessordnung 4) sowie dieses
+Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz aufgehoben werden, finden die entsprechenden Bestimmungen der Schweizerischen Strafprozessordnung3) beziehungsweise der Jugendstrafprozessordnung4) sowie dieses
 Gesetzes Anwendung.
 Art. 54
 Änderung bisherigen Rechts
@@ -765,12 +773,6 @@ Vor dem Inkrafttreten dieses Gesetzes begangene, noch nicht richterlich beurteil
 Widerhandlungen gegen Strafbestimmungen des Gesetzes über die Strafrechtspflege
 vom 8. Juni 1958 werden nach den Bestimmungen des Anhanges zu diesem Gesetz
 beurteilt.
-Art. 56
-Referendum und Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum 8).
-2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 9).
 
 1)
 2)
@@ -779,8 +781,6 @@ Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 9).
 5)
 6)
 7)
-8)
-9)
 
 AGS 1958, 141; BR 350.000
 AGS 1996, 3627, BR 350.035
@@ -789,10 +789,24 @@ SR 312.1
 Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2402 ff.
 BR 110.100
 SR 312.0
-Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
-Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetz.
 
 15
+
+350.100
+Art. 56
+Referendum und Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum 1).
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2).
+
+1)
+2)
+
+16
+
+Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
+Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetz.
 
 350.100
 
@@ -804,8 +818,7 @@ Beschluss
 02.02.2016
 02.02.2016
 02.02.2016
-
-16
+31.08.2018
 
 Inkrafttreten
 01.01.2011
@@ -814,6 +827,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
 
 Element
 Erlass
@@ -822,6 +836,7 @@ Art. 34 Abs. 1, a)
 Art. 19 Abs. 1
 Art. 19 Abs. 3
 Art. 20 Abs. 1
+Art. 28a
 
 Änderung
 Erstfassung
@@ -830,12 +845,16 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-005
 2016-001
 2016-001
 2016-001
+2018-023
+
+17
 
 350.100
 
@@ -846,7 +865,10 @@ Art. 19 Abs. 1
 Art. 19 Abs. 3
 Art. 20 Abs. 1
 Art. 27
+Art. 28a
 Art. 34 Abs. 1, a)
+
+18
 
 Beschluss
 16.06.2010
@@ -854,6 +876,7 @@ Beschluss
 02.02.2016
 02.02.2016
 07.12.2011
+31.08.2018
 13.01.2015
 
 Inkrafttreten
@@ -862,6 +885,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2013
+01.01.2019
 01.01.2016
 
 Änderung
@@ -870,12 +894,12 @@ geändert
 geändert
 geändert
 totalrevidiert
+eingefügt
 geändert
 
 AGS Fundstelle
 2016-001
 2016-001
 2016-001
+2018-023
 2015-005
-
-17

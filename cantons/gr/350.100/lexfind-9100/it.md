@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/48322/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/48327/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale
 penale svizzero (LACPP)
-del 16 giugno 2010 (stato 1 gennaio 2017)
+del 16 giugno 2010 (stato 1 gennaio 2019)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2),
 visto il messaggio del Governo del 23 marzo 20103),
 decide:
@@ -25,7 +25,7 @@ Art. 1
 Oggetto
 1
 La presente legge contiene le disposizioni esecutive cantonali relative al Codice di
-diritto processuale penale svizzero 4) e alla legge federale di diritto processuale penale minorile5).
+diritto processuale penale svizzero4) e alla legge federale di diritto processuale penale minorile5).
 2
 Essa disciplina la posizione, l'organizzazione e le competenze delle autorità d'azione penale, la procedura per la grazia, nonché le disposizioni generali del diritto penale cantonale.
 3
@@ -58,7 +58,7 @@ Art. 2
 Fattispecie penali cantonali:
 1. In generale
 1
-Ai reati punibili secondo il diritto cantonale si applicano per analogia le disposizioni generali del Codice penale svizzero 1).
+Ai reati punibili secondo il diritto cantonale si applicano per analogia le disposizioni generali del Codice penale svizzero1).
 2
 Qualora, esplicitamente o secondo il senso della prescrizione, la comminatoria di
 pena non valga unicamente per l'atto intenzionale, è punibile anche l'atto commesso
@@ -67,7 +67,7 @@ Art. 3
 2. Procedura
 1
 Il perseguimento e il giudizio di reati secondo il diritto cantonale si conformano al
-Codice di procedura penale2) o al diritto processuale penale minorile 3).
+Codice di procedura penale2) o al diritto processuale penale minorile3).
 2
 Sono fatte salve le norme procedurali speciali.
 Art. 4
@@ -87,7 +87,7 @@ Art. 5
 Lingua processuale
 1
 Le lingue processuali delle autorità penali nel Cantone dei Grigioni si conformano
-alla legge sulle lingue del Cantone dei Grigioni 8).
+alla legge sulle lingue del Cantone dei Grigioni8).
 
 1)
 2)
@@ -391,17 +391,32 @@ Art. 27 *
 Diritto di querela delle autorità
 1
 Anche i curatori, nonché le autorità di protezione dei minori e degli adulti o di assistenza sociale competenti per l'assistenza alle persone aventi diritto al mantenimento
-sono autorizzati a presentare una querela contro la trascuranza dell'obbligo di mante nimento.
+sono autorizzati a presentare una querela contro la trascuranza dell'obbligo di mantenimento.
 Art. 28
 Diritti e doveri di cooperazione delle autorità
 1
 Le autorità e i tribunali sono tenuti a garantire alle autorità penali, indipendentemente da eventuali obblighi di segretezza, la presa in visione degli atti e a consegnare loro gli atti, qualora ciò sia necessario per una procedura penale.
 2
-Se un'autorità amministrativa sporge denuncia o presenta una querela, nella sua
-sfera di competenza deve raccogliere e assicurare le prove, se esiste un pericolo imminente. L'autorità può essere consultata da parte della Procura pubblica per chiarire
-la fattispecie.
+Se un'autorità amministrativa sporge denuncia o presenta una querela, nella sua sfera di competenza deve raccogliere e assicurare le prove, se esiste un pericolo imminente. L'autorità può essere consultata da parte della Procura pubblica per chiarire la
+fattispecie.
 3
 L'ufficio competente per l'esecuzione di pene e misure può rappresentare autonomamente dinanzi al tribunale le proprie richieste di decisioni successive.
+Art. 28a *
+Comunicazione di decisioni penali ad altre autorità
+1
+Le autorità penali informano altre autorità riguardo a procedimenti penali e a decisioni finali, per quanto queste necessitino dell'informazione per adempiere ai propri
+compiti previsti dalla legge e l'interesse pubblico all'informazione prevalga rispetto
+ai diritti della personalità delle persone interessate.
+2
+Sono fatti salvi diritti e obblighi di comunicazione secondo disposizioni particolari.
+
+1)
+
+8
+
+RS 312.0
+
+350.100
 Art. 29
 Notifica di procedure penali e di sentenze alle autorità
 1
@@ -413,16 +428,8 @@ l'autorità necessita di questa indicazione per l'adempimento di un compito giur
 b)
 si deve presumere un pericolo imminente.
 3
-Il Governo disciplina i dettagli in un'ordinanza 2).
-1)
-2)
+Il Governo disciplina i dettagli in un'ordinanza1).
 
-8
-
-RS 312.0
-CSC 350.110
-
-350.100
 4.3. DISPOSIZIONI PARTICOLARI
 Art. 30
 Eccezioni all'obbligo di procedere
@@ -437,7 +444,7 @@ Art. 31
 Eccezioni al patrocinio obbligatorio
 1
 In singoli casi, su domanda motivata e con l'approvazione della persona che determina il corso della procedura, il patrocinio da parte di una persona avente l'esercizio
-dei diritti civili che non è iscritta nel registro degli avvocati o che non gode della libera circolazione secondo la LLCA 1) è possibile:
+dei diritti civili che non è iscritta nel registro degli avvocati o che non gode della libera circolazione secondo la LLCA2) è possibile:
 a)
 per difendere l'imputato nella procedura penale in seguito a contravvenzione;
 b)
@@ -454,7 +461,17 @@ Accertamenti dell'inabilità alla guida
 1
 L'accertamento dell'inabilità alla guida nel traffico stradale si conforma al diritto
 federale.
+1)
+2)
+
+CSC 350.110
+RS 935.61
+
+9
+
+350.100
 2
+
 La polizia è competente per lo svolgimento di analisi preliminari, analisi dell'alito e
 per ordinare esami del sangue e delle urine.
 3
@@ -465,28 +482,18 @@ Art. 34
 Esperti ufficiali
 1
 Sono considerati in modo particolare esperti ufficiali o incaricati permanentemente
-ai sensi del Codice di procedura penale2).
+ai sensi del Codice di procedura penale1).
 a) * i medici delegati;
 b)
 il Servizio medico-legale dei Servizi psichiatrici dei Grigioni;
 c)
 l'istituto di medicina legale designato dal Governo;
-1)
-2)
-
-RS 935.61
-RS 312.0
-
-9
-
-350.100
 d)
-
 l'istituzione di psichiatria dei bambini e degli adolescenti e di protezione
 dell'infanzia designata dal Governo.
 2
 Il Governo può designare ulteriori esperti ufficiali o incaricati permanentemente e
-disciplina i rispettivi settori specifici in un'ordinanza 1).
+disciplina i rispettivi settori specifici in un'ordinanza 2).
 3
 Laddove il diritto federale prevede lo svolgimento di una perquisizione o di una visita di persone da parte di un medico, le autorità penali possono ricorrere a tutti i medici attivi nel Cantone.
 Art. 35
@@ -494,7 +501,7 @@ Comunicazione ufficiale
 1
 L'autorità competente nella causa ordina la comunicazione ufficiale.
 2
-La pubblicazione si conforma alle disposizioni concernenti il Foglio ufficiale cantonale2).
+La pubblicazione si conforma alle disposizioni concernenti il Foglio ufficiale cantonale3).
 Art. 36
 Conservazione e consultazione degli atti
 1
@@ -510,38 +517,34 @@ degno di tutela.
 Decisioni concernenti la consultazione degli atti possono essere impugnate entro
 30 giorni per iscritto con ricorso all'autorità di vigilanza.
 
+1)
+2)
+3)
+
+10
+
+RS 312.0
+CSC 350.110
+CSC 180.500
+
+350.100
 4.4. SPESE DI PROCEDURA E CONTABILITÀ
 Art. 37
 Spese di procedura
 1
-L'assunzione delle spese di procedura si conforma al Codice di procedura penale 3) e
-alla legge di diritto processuale penale minorile 4).
+L'assunzione delle spese di procedura si conforma al Codice di procedura penale 1) e
+alla legge di diritto processuale penale minorile 2).
 2
 Le tariffe si calcolano in base alle spese generate e alle condizioni economiche della persona tenuta a pagare le spese.
 3
 La tariffa ammonta al massimo a 20 000 franchi. In procedure che causano spese
 particolarmente elevate il limite delle tariffe sale a 100 000 franchi. In caso di rinuncia a una sentenza interamente motivata, la tariffa viene adeguatamente ridotta.
-
-1)
-2)
-3)
-4)
-
-10
-
-CSC 350.110
-CSC 180.500
-RS 312.0
-RS 312.1
-
-350.100
 4
-
 L'ammontare della tariffa viene disciplinato con ordinanza dal:
 a)
-Governo per procedure davanti ad autorità amministrative e alla Procura pubblica1);
+Governo per procedure davanti ad autorità amministrative e alla Procura pubblica3);
 b)
-Tribunale cantonale per procedure giudiziarie 2).
+Tribunale cantonale per procedure giudiziarie4).
 Art. 38
 Regolamentazioni particolari delle spese
 1
@@ -566,38 +569,37 @@ Utilizzazione del denaro proveniente da pene pecuniarie e da multe
 1
 L'utilizzazione del denaro proveniente da pene pecuniarie e da multe si conforma
 alle disposizioni sull'organizzazione e sull'esecuzione giudiziaria.
-Art. 41
-Indennità
-1
-L'indennità della difesa d'ufficio e del gratuito patrocinio si conforma al Codice di
-procedura penale3) e alla legislazione sugli avvocati 4).
-2
-L'indennità per perdita di guadagno di testimoni ammonta al massimo a 500 franchi al giorno. Le spese vengono indennizzate al massimo con gli importi validi per
-gli impiegati cantonali. Il Governo disciplina i dettagli in un'ordinanza 5).
 
 1)
 2)
 3)
 4)
-5)
 
+RS 312.0
+RS 312.1
 CSC 350.110
 CSC 350.210
-RS 312.0
-CSC 310.100 e CSC 310.250
-CSC 350.110
 
 11
 
 350.100
+Art. 41
+Indennità
+1
+L'indennità della difesa d'ufficio e del gratuito patrocinio si conforma al Codice di
+procedura penale1) e alla legislazione sugli avvocati2).
+2
+L'indennità per perdita di guadagno di testimoni ammonta al massimo a 500 franchi al giorno. Le spese vengono indennizzate al massimo con gli importi validi per
+gli impiegati cantonali. Il Governo disciplina i dettagli in un'ordinanza 3).
+
 5. Procedure penali davanti ad autorità amministrative
 5.1. DISPOSIZIONI GENERALI
 Art. 42
 Autorità amministrative cantonali
 1
-Se una legge affida il perseguimento e il giudizio di contravvenzioni secondo il di ritto cantonale o federale a un'autorità amministrativa cantonale, la competenza spetta all'ufficio competente in materia, senza un'attribuzione particolare.
+Se una legge affida il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o federale a un'autorità amministrativa cantonale, la competenza spetta all'ufficio competente in materia, senza un'attribuzione particolare.
 2
-La procedura si conforma al Codice di procedura penale 1) e alla presente legge.
+La procedura si conforma al Codice di procedura penale 4) e alla presente legge.
 Sono fatte salve particolari prescrizioni procedurali.
 Art. 43
 Polizia cantonale
@@ -605,36 +607,43 @@ Polizia cantonale
 Alla Polizia cantonale competono:
 a)
 la cooperazione nelle perquisizioni domiciliari quale funzionario pubblico
-cantonale secondo il diritto penale amministrativo federale 2);
+cantonale secondo il diritto penale amministrativo federale 5);
 b)
 l'adozione di misure immediate in caso di incidenti aerei.
 2
 I compiti della Polizia cantonale nell'ambito della procedura di multa disciplinare
-di diritto federale si orientano alla legislazione cantonale sul diritto in materia di circolazione stradale3).
+di diritto federale si orientano alla legislazione cantonale sul diritto in materia di circolazione stradale6).
 Art. 44
 Comuni
 1
 Il perseguimento e il giudizio di contravvenzioni secondo il diritto cantonale o fe derale spetta ai comuni, se ciò è espressamente previsto da una legge.
 2
 Qualora la competenza per il perseguimento e il giudizio di contravvenzioni al di ritto cantonale spetti al comune, la procedura si conforma alla legge sulla giustizia
-amministrativa4). Sono fatte salve particolari prescrizioni procedurali.
-3
-Nel perseguimento e nel giudizio di contravvenzioni al diritto federale, il comune è
-competente unicamente per la procedura di multa disciplinare.
-
+amministrativa7). Sono fatte salve particolari prescrizioni procedurali.
 1)
 2)
 3)
 4)
+5)
+6)
+7)
 
 12
 
+RS 312.0
+CSC 310.100 e CSC 310.250
+CSC 350.110
 RS 312.0
 RS 313.0
 CSC 870.100 e 870.110
 CSC 370.100
 
 350.100
+3
+
+Nel perseguimento e nel giudizio di contravvenzioni al diritto federale, il comune è
+competente unicamente per la procedura di multa disciplinare.
+
 5.2. PROCEDURA DI MULTA DISCIPLINARE SECONDO IL
 DIRITTO CANTONALE
 Art. 45
@@ -675,7 +684,11 @@ Elenco delle multe e organi competenti
 1
 Il Governo disciplina i dettagli in un'ordinanza. In particolare allestisce l'elenco
 delle contravvenzioni che possono essere punite con multe disciplinari, determina
-l'importo delle multe e definisce gli organi di Polizia o di vigilanza oppure le autorità amministrative autorizzate a riscuotere multe disciplinari.
+l'importo delle multe e definisce gli organi di Polizia o di vigilanza oppure le autori tà amministrative autorizzate a riscuotere multe disciplinari.
+
+13
+
+350.100
 Art. 48
 Pagamento e passaggio in giudicato
 1
@@ -683,13 +696,8 @@ La multa può essere pagata subito o entro 30 giorni. Con il pagamento la multa
 passa in giudicato, fatto salvo l'articolo 49.
 2
 Se la multa non viene pagata subito, le persone domiciliate all'estero devono depositare l'importo o fornire un'altra garanzia adeguata.
-13
-
-350.100
 3
-
 Se la multa non viene pagata entro il termine, viene avviata la procedura ordinaria.
-
 Art. 49
 Multa disciplinare e procedura ordinaria
 1
@@ -702,7 +710,7 @@ e applica la procedura ordinaria.
 Art. 50
 Principio
 1
-Con la grazia le pene passate in giudicato possono essere condonate completamen te o parzialmente oppure commutate in pene più lievi, se esistono circostanze straordinarie che nel caso concreto fanno apparire l'esecuzione della pena come una misura iniqua e ingiustificata.
+Con la grazia le pene passate in giudicato possono essere condonate completamente o parzialmente oppure commutate in pene più lievi, se esistono circostanze straordinarie che nel caso concreto fanno apparire l'esecuzione della pena come una misura iniqua e ingiustificata.
 2
 In merito alle domande di grazia decide in modo definitivo:
 a)
@@ -793,6 +801,7 @@ Decisione
 02.02.2016
 02.02.2016
 02.02.2016
+31.08.2018
 
 16
 
@@ -803,6 +812,7 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
 
 Elemento
 atto normativo
@@ -811,6 +821,7 @@ Art. 34 cpv. 1, a)
 Art. 19 cpv. 1
 Art. 19 cpv. 3
 Art. 20 cpv. 1
+Art. 28a
 
 Cambiamento
 prima versione
@@ -819,12 +830,14 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2015-005
 2016-001
 2016-001
 2016-001
+2018-023
 
 350.100
 
@@ -835,6 +848,7 @@ Art. 19 cpv. 1
 Art. 19 cpv. 3
 Art. 20 cpv. 1
 Art. 27
+Art. 28a
 Art. 34 cpv. 1, a)
 
 Decisione
@@ -843,6 +857,7 @@ Decisione
 02.02.2016
 02.02.2016
 07.12.2011
+31.08.2018
 13.01.2015
 
 Entrata in vigore
@@ -851,6 +866,7 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2013
+01.01.2019
 01.01.2016
 
 Cambiamento
@@ -859,12 +875,14 @@ modifica
 modifica
 modifica
 revisione totale
+introduzione
 modifica
 
 Rimando AGS
 2016-001
 2016-001
 2016-001
+2018-023
 2015-005
 
 17
