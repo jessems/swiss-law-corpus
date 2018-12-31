@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/5773/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/6790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das freiburger spital
 
 (HFRG)
 
-vom 27.06.2006 (Fassung in Kraft getreten am 01.07.2015)
+vom 27.06.2006 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -111,19 +111,35 @@ beschliesst:
 
 ###### Art. 10 Verwaltungsrat – Zusammensetzung
 
-<sup>1</sup> Der Verwaltungsrat besteht aus neun Mitgliedern.
+<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern.
 
 <sup>2</sup> Diese werden nach ihren Kompetenzen und Erfahrungen im Gesundheits- oder Managementbereich gewählt.
 
-<sup>3</sup> Zu den Mitgliedern zählen die Vorsteherin oder der Vorsteher der für das Gesundheitswesen zuständigen Direktion des Staatsrats und drei Mitglieder des Grossen Rates.
+<sup>3</sup> Zu den Verwaltungsratsmitgliedern zählt ein Mitglied des Staatsrats.
 
 ###### Art. 11 Verwaltungsrat – Ernennung, Dauer des Mandats und Entschädigung
 
-<sup>1</sup> Der Grosse Rat ernennt aus seiner Mitte drei Mitglieder des Verwaltungsrats; die übrigen Mitglieder werden vom Staatsrat ernannt.
+<sup>1</sup> Drei Mitglieder werden vom Grossen Rat, drei vom Staatsrat und eines vom Verwaltungsrat selbst ernannt. Der Staatsrat und der Grosse Rat ernennen ihre Mitglieder auf Vorschlag des Wahlausschusses nach den Artikeln 11a und 11b dieses Gesetzes.
 
-<sup>2</sup> Die Präsidentin oder der Präsident des Verwaltungsrats wird vom Staatsrat auf Antrag des Verwaltungsrats ernannt.
+<sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
 
 <sup>3</sup> Die Dauer des Mandats und die Wiederwählbarkeit richten sich nach dem Gesetz betreffend die Dauer der öffentlichen Nebenämter; die Entschädigung der Verwaltungsratsmitglieder wird vom Staatsrat festgesetzt.
+
+###### Art. 11a Verwaltungsrat – Wahlausschuss
+
+<sup>1</sup> Es wird ein Wahlausschuss eingesetzt, der die Aufgabe hat, dem Grossen Rat und dem Staatsrat Kandidatinnen und Kandidaten für den Verwaltungsrat vorzuschlagen. Dem Wahlausschuss gehören sieben Mitglieder an, und zwar fünf Mitglieder des Grossen Rates und zwei Mitglieder des Staatsrats, worunter die Vorsteherin oder der Vorsteher der für das Gesundheitswesen zuständigen Direktion des Staatsrats. Die Präsidentin oder der Präsident des Verwaltungsrats der Einrichtung oder, in deren oder dessen Abwesenheit, ein anderes Mitglied des Verwaltungsrats gehört dem Wahlausschuss mit beratender Stimme an.
+
+<sup>2</sup> Den Vorsitz des Wahlausschusses hat ein Mitglied des Staatsrats. Im Übrigen richten sich die Organisation und die Arbeitsweise des Wahlausschusses nach den Regeln über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+
+<sup>3</sup> Die fünf Mitglieder, die den Grossen Rat vertreten, werden vom Büro des Grossen Rates ernannt. Ihre Vergütungen richten sich nach den Regeln über die Entschädigung der Mitglieder der Kommissionen des Staates.
+
+###### Art. 11b Verwaltungsrat – Wahlverfahren
+
+<sup>1</sup> Bei einer Vakanz im Verwaltungsrat oder einer Gesamterneuerung des Verwaltungsrats prüft der Wahlausschuss die Kandidaturen auf die Fachkenntnisse und die Erfahrung der Kandidatinnen und Kandidaten.
+
+<sup>2</sup> Er übermittelt der Ernennungsbehörde seinen Vorschlag mit je einer Kandidatin oder einem Kandidaten pro Vakanz.
+
+<sup>3</sup> Lehnt die Ernennungsbehörde den unterbreiteten Vorschlag ab, so schlägt ihr der Wahlausschuss eine neue Kandidatin oder einen neuen Kandidaten vor, die oder der die Anforderungen erfüllt.
 
 ###### Art. 12 Verwaltungsrat – Befugnisse
 
@@ -156,15 +172,15 @@ beschliesst:
 
 <sup>4</sup> Die Beschlüsse werden mit der Mehrheit der anwesenden Stimmen gefasst. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 
-###### Art. 14 Verwaltungsrat – Teilnahme an den Sitzungen
+###### Art. 14 Verwaltungsrat – Teilnahme mit beratender Stimme
 
 <sup>1</sup> Vertreterinnen oder Vertreter der Direktion und des Personals des HFR nehmen mit beratender Stimme an den Sitzungen des Verwaltungsrats teil.
 
 <sup>2</sup> Die Delegation umfasst:
 
 - a) die Generaldirektorin oder den Generaldirektor;
-- b) zwei Personen als Vertretung der Ärzteschaft;
-- c) zwei Personen als Vertretung des Personals.
+- b) eine Person als Vertretung der Ärzteschaft;
+- c) eine Person als Vertretung des Personals.
 
 <sup>3</sup> Der Verwaltungsrat bestimmt in Absprache mit den Ärztekollegien und den vom Personal gebildeten Organisationen die Art und Weise, nach der die Personen für die Vertretung der Ärzteschaft und des Personals gewählt werden, und die Dauer ihres Mandats.
 
@@ -508,6 +524,15 @@ beschliesst:
 | 10.10.2013 | Art. 49 | geändert | 01.01.2014 | 2013_093 |
 | 10.10.2013 | Art. 53 | aufgehoben | 01.01.2014 | 2013_093 |
 | 19.12.2014 | Art. 61 | geändert | 01.07.2015 | 2014_103 |
+| 09.11.2018 | Art. 10 Abs. 1 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 10 Abs. 3 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 Abs. 1 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 Abs. 2 | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11a | eingefügt | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11b | eingefügt | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 | Titel geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 Abs. 2, b) | geändert | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 14 Abs. 2, c) | geändert | 01.01.2019 | 2018_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -522,9 +547,18 @@ beschliesst:
 | Art. 5 | geändert | 10.10.2013 | 01.01.2014 | 2013_093 |
 | Art. 10 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 10 | geändert | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 10 Abs. 1 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 10 Abs. 3 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 11 | geändert | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 11 Abs. 1 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11 Abs. 2 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11a | eingefügt | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11b | eingefügt | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 12 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 12 | geändert | 09.10.2013 | 01.03.2014 | 2013_106 |
+| Art. 14 | Titel geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 14 Abs. 2, b) | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 14 Abs. 2, c) | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 26 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 27-33 | aufgehoben | 04.11.2011 | 01.01.2012 | 2011_122 |
