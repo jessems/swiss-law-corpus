@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/20510/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/20512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
 
 114.1.11
 Règlement sur le droit de cité fribourgeois (RDCF)
-du 19.03.2018 (version entrée en vigueur le 01.01.2018)
+du 19.03.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 2014 sur la nationalité suisse (LN);
@@ -238,6 +238,12 @@ f)
 
 Zurich.
 
+Art. 11a
+
+Conventions intercommunales de réciprocité sur les conditions
+de résidence (art. 10 al. 2 LDCF)
+1
+L'autorité communale compétente pour conclure une convention de réciprocité au sens de l'article 10 al. 2 LDCF est le conseil communal.
 Art. 12
 
 Acquisition du droit de cité (art. 17 et 41ss LDCF) par une personne étrangère au canton
@@ -268,19 +274,19 @@ le cas échéant, l'extrait du casier judiciaire ou d'un document équivalent é
 k) le curriculum vitæ;
 l)
 d'autres documents le cas échéant.
-2
-Le dossier de demande de naturalisation transmis à la commune pour la
-procédure d'octroi du droit de cité communal à une personne confédérée
-comprend les pièces suivantes:
-a) la formule de demande de naturalisation;
-b) la copie du passeport ou de la carte d'identité;
 
 6
 
 114.1.11
 
 Droit de cité fribourgeois – R
+2
 
+Le dossier de demande de naturalisation transmis à la commune pour la
+procédure d'octroi du droit de cité communal à une personne confédérée
+comprend les pièces suivantes:
+a) la formule de demande de naturalisation;
+b) la copie du passeport ou de la carte d'identité;
 c) l'avis de taxation ou une attestation fiscale;
 d) l'extrait de l'office des poursuites;
 e) le curriculum vitæ.
@@ -317,19 +323,19 @@ Emoluments de naturalisation (art. 27 LDCF)
 1
 Les émoluments de la procédure cantonale de naturalisation figurent dans
 le tableau annexé au présent règlement.
-2
-Au moment du dépôt de la demande de naturalisation, une avance de frais
-est requise. En cas de retrait, de renvoi ou de rejet, l'émolument reste dû
-pour les étapes de la procédure effectuées.
-3
-Le Service peut librement renoncer à percevoir des émoluments ou en réduire le montant, notamment pour des motifs d'indigence.
 7
 
 114.1.11
 
 Droit de cité fribourgeois – R
-4
+2
 
+Au moment du dépôt de la demande de naturalisation, une avance de frais
+est requise. En cas de retrait, de renvoi ou de rejet, l'émolument reste dû
+pour les étapes de la procédure effectuées.
+3
+Le Service peut librement renoncer à percevoir des émoluments ou en réduire le montant, notamment pour des motifs d'indigence.
+4
 Les communes peuvent prélever des émoluments selon un tarif arrêté dans
 un règlement communal de portée générale. Dans ce cadre, elles respectent
 les principes de l'équivalence et de la couverture des frais.
@@ -370,29 +376,24 @@ i)
 le droit de cité communal et la date de son octroi;
 j)
 le numéro AVS;
-k) les émoluments administratifs.
-4
-Le projet de décret comprend pour chaque personne les indications suivantes:
-a) l'identité;
-b) la nationalité;
+
 8
 
 114.1.11
 
 Droit de cité fribourgeois – R
 
-c)
-d)
-e)
+k) les émoluments administratifs.
+4
+Le projet de décret comprend pour chaque personne les indications suivantes:
+a) l'identité;
+b) la nationalité;
+c) le domicile;
+d) la date et le lieu de naissance;
+e) l'état civil;
 f)
-g)
-
-le domicile;
-la date et le lieu de naissance;
-l'état civil;
 le droit de cité communal;
-les personnes comprises dans le dossier de naturalisation.
-
+g) les personnes comprises dans le dossier de naturalisation.
 Art. 19
 Acte de naturalisation (art. 25 LDCF)
 1
@@ -422,17 +423,17 @@ Libération du droit de cité fribourgeois (art. 37 LDCF)
 1
 La personne requérant sa libération du droit de cité fribourgeois introduit
 en principe sa déclaration de renonciation au moyen de la formule officielle.
-2
-Un acte d'état civil attestant de ses origines fribourgeoise et confédérée est
-joint à la déclaration de renonciation, pour toutes les personnes comprises
-dans la requête.
 
 9
 
 114.1.11
 
 Droit de cité fribourgeois – R
+2
 
+Un acte d'état civil attestant de ses origines fribourgeoise et confédérée est
+joint à la déclaration de renonciation, pour toutes les personnes comprises
+dans la requête.
 Art. 22
 Libération du droit de cité communal (art. 46ss LDCF)
 1
@@ -546,45 +547,54 @@ et avis de droit: Fr. 150/heure
 114.1.11
 
 Droit de cité fribourgeois – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 19.03.2018
+10.12.2018
 
 Acte
+Art. 11a
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 01.01.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
 2018_018
+2018_114
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 11a
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 19.03.2018
+10.12.2018
 
 13
 
 2018_018
+2018_114

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/20510/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/20512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
 
 114.1.11
 Reglement über das freiburgische Bürgerrecht (BRR)
-vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG);
@@ -254,6 +254,11 @@ d) Genf
 e) Jura
 f)
 Zürich.
+Art. 11a
+
+Interkommunale Gegenseitigkeitsvereinbarungen für die Anforderungen an den Wohnsitz (Art. 10 Abs. 2 BRG)
+1
+Die zuständige Gemeindebehörde für den Abschluss von Gegenseitigkeitsvereinbarungen nach Artikel 10 Abs. 2 BRG ist der Gemeinderat.
 Art. 12
 
 Erwerb des Bürgerrechts (Art. 17 und 41 ff. BRG) durch Personen ohne freiburgisches Bürgerrecht
@@ -272,23 +277,24 @@ die die internationalen Kriterien der «Association of Language Testers
 in Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6 Abs. 1
 BüV oder eine Bescheinigung eines Analphabetismus oder Illettrismus
 im Sinne von Artikel 6 dieses Reglements;
-e) eine Kopie des Erhebungsberichts mit Polizeifiche und allfälligen Beilagen;
-f)
-eine Wohnsitzbestätigung der Gemeinde und eine Bescheinigung der
-zuständigen Migrationsbehörden über ihre Aufenthalte in der Schweiz;
-g) einen Betreibungsregisterauszug;
+
 6
 
 114.1.11
 
 Freiburgisches Bürgerrecht – R
 
-h)
-i)
-j)
+e)
 
-die Veranlagungsanzeige oder eine Steuerbescheinigung;
+eine Kopie des Erhebungsberichts mit Polizeifiche und allfälligen Beilagen;
+f)
+eine Wohnsitzbestätigung der Gemeinde und eine Bescheinigung der
+zuständigen Migrationsbehörden über ihre Aufenthalte in der Schweiz;
+g) einen Betreibungsregisterauszug;
+h) die Veranlagungsanzeige oder eine Steuerbescheinigung;
+i)
 eine Kopie des Zivilstandsauszugs;
+j)
 gegebenenfalls einen Auszug aus dem Strafregister oder aus einem
 gleichwertigen Dokument der zuständigen Behörden des Herkunftslands der Bewerberin oder des Bewerbers;
 k) den Lebenslauf;
@@ -317,6 +323,13 @@ Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts
 an eine bereits in einer Freiburger Gemeinde heimatberechtigte Person wird
 dem Amt zugestellt; dieses nimmt im informatisierten Zivilstandsregister
 die nötigen Nachführungen vor.
+
+7
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 Art. 14
 
 Überweisung des Dossiers an den Staatsrat (Art. 19 Abs. 1
@@ -327,13 +340,6 @@ Personalien der Bewerberin oder des Bewerbers.
 2
 Die Bewerberin oder der Bewerber kann zur Mitwirkung aufgefordert werden. Zudem muss sie oder er die zuständige Behörde über alle Änderungen
 ihrer oder seiner persönlichen Situation in Kenntnis setzen.
-
-7
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
-
 Art. 15
 
 Anhörung durch die Einbürgerungskommission des Grossen Rates (Art. 20 Abs. 1 und 42 Abs. 4 BRG)
@@ -366,6 +372,12 @@ Das Amt organisiert die offiziellen Empfänge. Insbesondere sorgt es dafür,
 dass sie regelmässig in verschiedenen Regionen des Kantons stattfinden.
 4
 Neue Bürgerinnen und Bürger sind verpflichtet, am Empfang teilzuneh men.
+8
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 Art. 18
 
 Überweisung der Einbürgerungsdossiers an den Staatsrat (Art.
@@ -375,14 +387,7 @@ Das Amt übermittelt die Einbürgerungsdossiers durch die Direktion dem
 Staatsrat. Gleichzeitig übermittelt es einen Dekretsentwurf und ein Einbürgerungsblatt.
 2
 Im Dekretsentwurf wird die Erteilung oder die Ablehnung des Bürgerrechts empfohlen.
-
-8
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
 3
-
 Das Einbürgerungsblatt der Bewerberin oder des Bewerbers enthält folgende Angaben:
 a) ihre oder seine Personalien und die Personalien des Vaters und der
 Mutter;
@@ -409,6 +414,13 @@ e) den Zivilstand;
 f)
 das Gemeindebürgerrecht;
 g) die Namen der in das Einbürgerungsgesuch einbezogenen Personen.
+
+9
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 Art. 19
 Einbürgerungsdokument (Art. 25 BRG)
 1
@@ -419,13 +431,6 @@ Es enthält die im Einbürgerungsdekret aufgeführten Angaben.
 Es wird jeder Person, die das schweizerische und das freiburgische Bürgerrecht erworben hat, beim offiziellen Empfang überreicht. Personen, die aus
 wichtigen Gründen an der Teilnahme am offiziellen Empfang verhindert
 sind, erhalten es gemäss den vom Amt festgelegten Modalitäten beim Amt.
-
-9
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
-
 Art. 20
 
 Wiederaufnahme von Schweizerinnen und Schweizern in das
@@ -455,6 +460,13 @@ entlassen werden möchte, reicht die Verzichtserklärung grundsätzlich auf
 dem entsprechenden amtlichen Formular ein.
 2
 Der Verzichtserklärung muss ein Familienausweis oder ein Personenstandsausweis beigelegt werden.
+
+10
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
+
 Art. 23
 Mitteilungen
 1
@@ -464,14 +476,7 @@ a) dem Amt für Bevölkerungsschutz und Militär;
 b) dem Amt für Bevölkerung und Migration;
 c) der Wohnsitzgemeinde;
 d) den zuständigen Zivilstandsbehörden.
-
-10
-
-114.1.11
-
-Freiburgisches Bürgerrecht – R
 2
-
 Die Entscheide der Gemeindebehörde über die Aufnahme in das Gemein debürgerrecht oder die Entlassung aus dem Gemeindebürgerrecht werden
 dem Amt mitgeteilt; dieses nimmt im informatisierten Zivilstandsregister
 die nötigen Nachführungen vor.
@@ -505,19 +510,6 @@ Schweizerinnen und Schweizern
 Einreichung des Gesuchs, Vorprüfung und Erstellung des Dossiers: Fr. 100–250
 2.
 Unzulässigkeitsentscheid: Fr. 50
-3.
-Nichteintretensentscheid: Fr. 80–150
-4.
-Erstellung des Erhebungsberichts: Fr. 150–250
-5.
-Zusätzliche Erhebung: Fr. 50–200
-6.
-Überprüfung der Zivilstandsangaben: Fr. 50–150
-7.
-Überweisung des Dossiers an die Gemeinde: Fr. 50–100
-8.
-Stellungnahme des Kantons und Überweisung des Dossiers an
-das Staatssekretariat für Migration: Fr. 100–200
 
 11
 
@@ -525,7 +517,12 @@ das Staatssekretariat für Migration: Fr. 100–200
 
 Freiburgisches Bürgerrecht – R
 
-9.
+3.
+4.
+5.
+6.
+7.
+8.
 
 b)
 c)
@@ -533,6 +530,14 @@ d)
 e)
 f)
 
+Nichteintretensentscheid: Fr. 80–150
+Erstellung des Erhebungsberichts: Fr. 150–250
+Zusätzliche Erhebung: Fr. 50–200
+Überprüfung der Zivilstandsangaben: Fr. 50–150
+Überweisung des Dossiers an die Gemeinde: Fr. 50–100
+Stellungnahme des Kantons und Überweisung des Dossiers an
+das Staatssekretariat für Migration: Fr. 100–200
+9.
 Dekretsentwurf und damit verbundene Arbeiten, Erstellung des
 Dossiers für die Überweisung an den Staatsrat und an die Einbürgerungskommission des Grossen Rates: Fr. 50
 10. Prüfung des Dossiers und Anhörung durch die Einbürgerungskommission des Grossen Rates: Fr. 100–200
@@ -556,9 +561,6 @@ Ausfertigung von beglaubigten Abschriften und von Auszügen
 aus dem Protokoll: Fr. 3–5
 3.
 Fotokopie, pro A4-Seite: Fr. 0.50
-4.
-Massnahmen des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen zugunsten von Privaten und
-Rechtsgutachten: Fr. 150/Stunde
 
 12
 
@@ -566,32 +568,52 @@ Rechtsgutachten: Fr. 150/Stunde
 
 Freiburgisches Bürgerrecht – R
 
+4.
+
+Massnahmen des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen zugunsten von Privaten und
+Rechtsgutachten: Fr. 150/Stunde
+
+13
+
+114.1.11
+
+Freiburgisches Bürgerrecht – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 19.03.2018
+10.12.2018
 
 Berührtes Element
 Erlass
+Art. 11a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2018_018
+01.01.2019
+2018_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 11a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 19.03.2018
+10.12.2018
 
-13
+14
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2018_018
+01.01.2019
+2018_114
