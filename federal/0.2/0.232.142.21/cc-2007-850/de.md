@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung)"
 short: "AO EPÜ 2000"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20180401-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ zum Europäischen Patentübereinkommen
 Angenommen vom Verwaltungsrat am 7. Dezember 2006
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 1. April 2018)
+(Stand am 1. Januar 2019)
 
 Erster Teil
 Ausführungsvorschriften zum Ersten Teil des Übereinkommens
@@ -3850,8 +3850,20 @@ Regel 154
 
 Änderungen in der Liste der Vertreter
 
-(1) Die Eintragung des zugelassenen Vertreters in der Liste der zugelassenen Vertreter wird gelöscht, wenn der zugelassene Vertreter dies beantragt oder trotz wiederholter Mahnung den Jahresbeitrag an das Institut bis Ende September des Jahres,
-für das der Beitrag fällig ist, nicht entrichtet hat.
+(1) Die Eintragung des zugelassenen Vertreters in der Liste der zugelassenen Vertreter wird gelöscht, wenn der zugelassene Vertreter dies beantragt oder trotz einer
+Mahnung den fälligen Jahresbeitrag an das Institut nicht innerhalb von fünf Monaten
+ab:
+a)
+
+dem 1. Januar für Mitglieder, die an diesem Tag in der Liste eingetragen
+sind; oder
+
+b)
+
+dem Tag der Eintragung für Mitglieder, die nach dem 1. Januar des Jahres,
+für das der Beitrag fällig ist, in die Liste eingetragen worden sind;
+
+entrichtet hat.69
 (2) Unbeschadet der nach Artikel 134a Absatz 1 c) getroffenen Disziplinarmassnahmen wird die Eintragung eines zugelassenen Vertreters von Amts wegen nur
 gelöscht:
 a)
@@ -3870,6 +3882,22 @@ wenn er seinen Geschäftssitz oder Arbeitsplatz nicht mehr in einem Vertragsstaa
 eingetragene Person, deren Eintragung gelöscht worden ist, wird auf Antrag wieder
 in die Liste eingetragen, wenn die Voraussetzungen für die Löschung entfallen sind.
 
+68
+
+69
+
+Fassung gemäss Art. 1 Ziff. 15 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008,
+in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss
+dieses Textes.
+Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 7. Juni 2018, in Kraft
+seit 1. Jan. 2019 (AS 2019 345).
+
+71
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
 Achter Teil
 Ausführungsvorschriften zum achten Teil des Übereinkommens
 Regel 155
@@ -3878,18 +3906,6 @@ Einreichung und Übermittlung des Umwandlungsantrags
 
 (1) Der Umwandlungsantrag nach Artikel 135 Absatz 1 a) oder b) ist innerhalb von
 drei Monaten nach der Zurücknahme der europäischen Patentanmeldung oder der
-68
-
-Fassung gemäss Art. 1 Ziff. 15 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008,
-in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss
-dieses Textes.
-
-71
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
 Mitteilung, dass die Anmeldung als zurückgenommen gilt, oder der Entscheidung
 über die Zurückweisung der Anmeldung oder den Widerruf des europäischen Patents einzureichen. Wird der Antrag nicht rechtzeitig eingereicht, so erlischt die in
 Artikel 66 vorgesehene Wirkung der europäischen Patentanmeldung.
@@ -3914,20 +3930,14 @@ Regel 157
 
 Das Europäische Patentamt als Anmeldeamt
 
-(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT69 zuständig,
+(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT70 zuständig,
 wenn der Anmelder Staatsangehöriger eines Vertragsstaats dieses Übereinkommens
 und des PCT ist oder dort seinen Wohnsitz oder Sitz hat. Wählt der Anmelder das
 Europäische Patentamt als Anmeldeamt, so ist die internationale Anmeldung unbeschadet des Absatzes 3 unmittelbar beim Europäischen Patentamt einzureichen.
 Artikel 75 Absatz 2 ist entsprechend anzuwenden.
 (2) Wird das Europäische Patentamt als Anmeldeamt nach dem PCT tätig, so ist die
 internationale Anmeldung in deutscher, englischer oder französischer Sprache einzureichen. Der Präsident des Europäischen Patentamts kann bestimmen, dass die
-internationale Anmeldung und dazugehörige Unterlagen in mehreren Stücken einzureichen sind.
-(3) Wird eine internationale Anmeldung bei einer Behörde eines Vertragsstaats zur
-Weiterleitung an das Europäische Patentamt als Anmeldeamt eingereicht, so hat der
-Vertragsstaat dafür zu sorgen, dass die Anmeldung beim Europäischen Patentamt
-spätestens zwei Wochen vor Ablauf des 13. Monats nach ihrer Einreichung oder,
-wenn eine Priorität in Anspruch genommen wird, nach dem Prioritätstag eingeht.
-69
+70
 
 72
 
@@ -3937,6 +3947,12 @@ Europäisches Patentübereinkommen. AO
 
 0.232.142.21
 
+internationale Anmeldung und dazugehörige Unterlagen in mehreren Stücken einzureichen sind.
+(3) Wird eine internationale Anmeldung bei einer Behörde eines Vertragsstaats zur
+Weiterleitung an das Europäische Patentamt als Anmeldeamt eingereicht, so hat der
+Vertragsstaat dafür zu sorgen, dass die Anmeldung beim Europäischen Patentamt
+spätestens zwei Wochen vor Ablauf des 13. Monats nach ihrer Einreichung oder,
+wenn eine Priorität in Anspruch genommen wird, nach dem Prioritätstag eingeht.
 (4) Für die internationale Anmeldung ist die Übermittlungsgebühr innerhalb eines
 Monats nach Einreichung der Anmeldung zu entrichten.
 Regel 158
@@ -3953,7 +3969,7 @@ eine internationale vorläufige Prüfung durchzuführen ist, eine zusätzliche G
 für diese Prüfung zu entrichten.
 (3) Ist eine zusätzliche Gebühr unter Widerspruch entrichtet worden, so nimmt das
 Europäische Patentamt die Prüfung des Widerspruchs nach Regel 40.2 c)–e) oder
-Regel 68.3 c)–e) PCT70 vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des
+Regel 68.3 c)–e) PCT71 vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des
 Europäischen Patentamts.
 Regel 159
 
@@ -3964,6 +3980,9 @@ Amt - Erfordernisse für den Eintritt in die europäische Phase
 von einunddreissig Monaten nach dem Anmeldetag oder, wenn eine Priorität in
 Anspruch genommen worden ist, nach dem Prioritätstag die folgenden Handlungen
 vorzunehmen:
+
+71
+
 a)
 
 die gegebenenfalls nach Artikel 153 Absatz 4 erforderliche Übersetzung der
@@ -3977,12 +3996,16 @@ c)
 
 die Anmeldegebühr nach Artikel 78 Absatz 2 zu entrichten;
 
-d)71 die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1
+SR 0.232.141.1
+
+73
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
+d)72 die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1
 früher abläuft;
-
-70
-71
-
 e)
 
 die Recherchengebühr zu entrichten, wenn ein ergänzender europäischer Recherchenbericht erstellt werden muss;
@@ -3997,24 +4020,14 @@ g)
 die Jahresgebühr für das dritte Jahr nach Artikel 86 Absatz 1 zu entrichten,
 wenn diese Gebühr nach Regel 51 Absatz 1 früher fällig wird;
 
-SR 0.232.141.1
-Fassung gemäss Art. 1 Ziff. 18 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008,
-in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss
-dieses Textes.
-
-73
-
-0.232.142.21
 h)
-
-Gewerblicher Rechtsschutz
 
 gegebenenfalls die Ausstellungsbescheinigung nach Artikel 55 Absatz 2 und
 Regel 25 einzureichen.
 
 (2) Für Entscheidungen des Europäischen Patentamts nach Artikel 25 Absatz 2 a)
 PCT sind die Prüfungsabteilungen zuständig.
-Regel 16072
+Regel 16073
 
 Folgen der Nichterfüllung bestimmter Erfordernisse
 
@@ -4023,7 +4036,7 @@ so gilt die europäische Patentanmeldung als zurückgenommen.
 (2) Stellt das Europäische Patentamt fest, dass die Anmeldung nach Absatz 1 als
 zurückgenommen gilt, so teilt es dies dem Anmelder mit. Regel 112 Absatz 2 ist
 entsprechend anzuwenden.
-Regel 16173
+Regel 16174
 
 Änderung der Anmeldung
 
@@ -4034,18 +4047,17 @@ so gibt es dem Anmelder Gelegenheit, zum schriftlichen Bescheid der Internationa
 nach der entsprechenden Mitteilung die im schriftlichen Bescheid oder im internationalen vorläufigen Prüfungsbericht festgestellten Mängel zu beseitigen und die
 Beschreibung, die Patentansprüche und die Zeichnungen zu ändern. Hat das Europäische Patentamt einen ergänzenden internationalen Recherchenbericht erstellt, ergeht
 die Aufforderung gemäss erstem Satz in Bezug auf die Erläuterungen nach Massgabe der Regel 45bis.7 e) PCT. Wenn der Anmelder einer Aufforderung nach erstem
-oder zweitem Satz weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
-(2) Erstellt das Europäische Patentamt einen ergänzenden europäischen Recherchenbericht zu einer Euro-PCT-Anmeldung, so kann die Anmeldung innerhalb von
-sechs Monaten nach einer entsprechenden Mitteilung an den Anmelder einmal
-geändert werden. Die geänderte Anmeldung wird der ergänzenden europäischen
-Recherche zugrunde gelegt.
-
 72
 
 73
 
 74
 
+74
+
+Fassung gemäss Art. 1 Ziff. 18 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008,
+in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss
+dieses Textes.
 Fassung gemäss Art. 1 Ziff. 19 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008,
 in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss
 dieses Textes.
@@ -4055,9 +4067,14 @@ dieses Textes.
 
 Europäisches Patentübereinkommen. AO
 
-Regel 16274
-
 0.232.142.21
+
+oder zweitem Satz weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
+(2) Erstellt das Europäische Patentamt einen ergänzenden europäischen Recherchenbericht zu einer Euro-PCT-Anmeldung, so kann die Anmeldung innerhalb von
+sechs Monaten nach einer entsprechenden Mitteilung an den Anmelder einmal
+geändert werden. Die geänderte Anmeldung wird der ergänzenden europäischen
+Recherche zugrunde gelegt.
+Regel 16275
 
 Gebührenpflichtige Patentansprüche
 
@@ -4066,7 +4083,7 @@ zugrunde zu legen sind, mehr als fünfzehn Ansprüche, so sind für den sechzehn
 Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.
 (2) Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch
 innerhalb der Frist nach Regel 161 Absatz 1 bzw. Absatz 2 entrichtet werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche berechnet und sind
-innerhalb dieser Frist zu entrichten.75
+innerhalb dieser Frist zu entrichten.76
 (3) Anspruchsgebühren, die innerhalb der Frist nach Absatz 1 entrichtet werden und
 die nach Absatz 2 zweiter Satz fälligen Gebühren übersteigen, werden zurückerstattet.
 (4) Wird eine Anspruchsgebühr nicht rechtzeitig entrichtet, so gilt dies als Verzicht
@@ -4082,18 +4099,12 @@ Frist nach Regel 159 Absatz 1 mitgeteilt worden, so fordert das Europäische Pat
 Aktenzeichen der früheren Anmeldung oder deren Abschrift nach Regel 52 Absatz 1
 und Regel 53 nicht innerhalb der Frist nach Regel 159 Absatz 1 eingereicht worden,
 so fordert das Europäische Patentamt den Anmelder auf, das Aktenzeichen oder die
-Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.76
-(3) Liegt dem Europäischen Patentamt bei Ablauf der in Regel 159 Absatz 1 genannten Frist ein dem Standard der Verwaltungsvorschriften zum PCT entsprechendes Sequenzprotokoll nicht vor, so wird der Anmelder aufgefordert, innerhalb
-von zwei Monaten ein Sequenzprotokoll einzureichen, das den vom Präsidenten des
-Europäischen Patentamts erlassenen Vorschriften entspricht. Regel 30 Absätze 2
-und 3 ist entsprechend anzuwenden.
-(4) Liegt bei Ablauf der in Regel 159 Absatz 1 genannten Frist die Anschrift, die
-Staatsangehörigkeit oder der Wohnsitz bzw. Sitz eines Anmelders nicht vor, so
-74
-
+Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.77
 75
 
 76
+
+77
 
 Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010,
 in Kraft seit 1. Mai 2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss
@@ -4110,6 +4121,12 @@ dieses Textes.
 
 Gewerblicher Rechtsschutz
 
+(3) Liegt dem Europäischen Patentamt bei Ablauf der in Regel 159 Absatz 1 genannten Frist ein dem Standard der Verwaltungsvorschriften zum PCT entsprechendes Sequenzprotokoll nicht vor, so wird der Anmelder aufgefordert, innerhalb
+von zwei Monaten ein Sequenzprotokoll einzureichen, das den vom Präsidenten des
+Europäischen Patentamts erlassenen Vorschriften entspricht. Regel 30 Absätze 2
+und 3 ist entsprechend anzuwenden.
+(4) Liegt bei Ablauf der in Regel 159 Absatz 1 genannten Frist die Anschrift, die
+Staatsangehörigkeit oder der Wohnsitz bzw. Sitz eines Anmelders nicht vor, so
 fordert das Europäische Patentamt den Anmelder auf, diese Angaben innerhalb von
 zwei Monaten nachzureichen.
 (5) Sind bei Ablauf der in Regel 159 Absatz 1 genannten Frist die Erfordernisse des
@@ -4118,7 +4135,7 @@ Artikels 133 Absatz 2 nicht erfüllt, so fordert das Europäische Patentamt den 
 beseitigt, so wird die europäische Patentanmeldung zurückgewiesen. Wird der in
 Absatz 2 genannte Mangel nicht rechtzeitig beseitigt, so geht das Prioritätsrecht für
 die Anmeldung verloren.
-Regel 16477
+Regel 16478
 
 Einheitlichkeit der Erfindung und weitere Recherchen
 
@@ -4147,9 +4164,17 @@ im Sinne des Artikels 82 beansprucht wird, zu der das Europäische Patentamt in
 seiner Eigenschaft als Internationale Recherchenbehörde oder als für die ergänzende
 internationale Recherche bestimmte Behörde keine Recherche durchgeführt hat, so:
 
-77
+78
 
 76
+
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013,
+in Kraft seit 1. Nov. 2014 (AS 2014 3275). Siehe auch die UeB dieser Änd. am Schluss
+dieses Textes.
+
+Europäisches Patentübereinkommen. AO
+
+0.232.142.21
 
 a)
 
@@ -4162,20 +4187,9 @@ b)
 – einer Mitteilung nach Artikel 94 Absatz 3 und Regel 71 Absätze 1
 und 2, in der dem Anmelder die Möglichkeit gegeben wird, zu diesen
 Ergebnissen Stellung zu nehmen und die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern, oder
-
-Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013,
-in Kraft seit 1. Nov. 2014 (AS 2014 3275). Siehe auch die UeB dieser Änd. am Schluss
-dieses Textes.
-
-Europäisches Patentübereinkommen. AO
-
-–
-
-0.232.142.21
-
-einer Mitteilung nach Regel 71 Absatz 3;
-
+– einer Mitteilung nach Regel 71 Absatz 3;
 und
+
 c)
 
 fordert sie gegebenenfalls den Anmelder in der Mitteilung nach Buchstabe b
@@ -4205,7 +4219,7 @@ und die Anmeldegebühr nach Regel 159 Absatz 1 c) entrichtet worden ist.
 
 Gewerblicher Rechtsschutz
 
-Übergangsbestimmungen der Änderung vom 21. Oktober 200878
+Übergangsbestimmungen der Änderung vom 21. Oktober 200879
 (1) Die mit Artikel 1 Nummern 5–8, 10–17 und 20 dieses Beschlusses neu gefassten
 Bestimmungen der Ausführungsordnung treten am 1. April 2009 in Kraft.
 (2) Die mit Artikel 1 Nummern 1–4, 9, 18 und 19 dieses Beschlusses neu gefassten
@@ -4214,7 +4228,7 @@ für europäische Patentanmeldungen, die ab diesem Zeitpunkt eingereicht werden,
 sowie für internationale Anmeldungen, die ab diesem Zeitpunkt in die regionale
 Phase eintreten.
 
-Übergangsbestimmungen der Änderung vom 25. März 200979
+Übergangsbestimmungen der Änderung vom 25. März 200980
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. April
 2010 in Kraft.
 (2) Die neue Regel 62a, die durch Artikel 1 Nummer 2 dieses Beschlusses geänderte Regel 63, die neue Regel 70a und die durch Artikel 1 Nummer 7 dieses Beschlusses geänderte Regel 137 gelten für europäische Patentanmeldungen, zu denen der
@@ -4224,22 +4238,22 @@ ab dem 1. April 2010 erstellt wird.
 europäische Patentanmeldungen, zu denen vor dem 1. April 2010 keine Mitteilung
 nach der geltenden Regel 161 ergangen ist.
 
-Übergangsbestimmungen der Änderung vom 25. März 200980
+Übergangsbestimmungen der Änderung vom 25. März 200981
 (1) Dieser Beschluss tritt am 1. April 2010 in Kraft.
 (2) Regel 36 Absätze (1) und (2) in der durch diesen Beschluss geänderten Fassung
 sind auf Teilanmeldungen anzuwenden, die ab diesem Datum eingereicht werden.
 
-Übergangsbestimmungen der Änderung vom 28. Oktober 200981
+Übergangsbestimmungen der Änderung vom 28. Oktober 200982
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. Januar
 2011 in Kraft.
 (2) Die durch Artikel 1 Absatz 1 dieses Beschlusses geänderte Regel 141 sowie die
 neue durch diesen Beschluss eingeführte Regel 70b gelten für europäische Patentanmeldungen und internationale Anmeldungen, die ab diesem Datum eingereicht
 werden.
 
-78
 79
 80
 81
+82
 
 78
 
@@ -4252,39 +4266,39 @@ Europäisches Patentübereinkommen. AO
 
 0.232.142.21
 
-Übergangsbestimmungen der Änderung vom 26. Oktober 201082
+Übergangsbestimmungen der Änderung vom 26. Oktober 201083
 (1) Dieser Beschluss tritt am 26. Oktober 2010 in Kraft.
 (2) Unbeschadet des Artikels 3 des Beschlusses CA/D 2/09 des Verwaltungsrats gilt
 die mit Artikel 1 dieses Beschlusses neu gefasste Regel 36 Absatz 1 für ab dem
 1. April 2010 eingereichte Teilanmeldungen.
 
-Übergangsbestimmungen der Änderung vom 26. Oktober 201083
+Übergangsbestimmungen der Änderung vom 26. Oktober 201084
 (1) Dieser Beschluss tritt am 1. Mai 2011 in Kraft.
 (2) Die mit Artikel 1 dieses Beschlusses neu gefassten Regeln 161 und 162 EPÜ
 gelten für Euro-PCT-Anmeldungen, für die bis 1. Mai 2011 keine Mitteilung nach
 den geltenden Regeln 161 und 162 EPÜ ergangen ist.
 
-Übergangsbestimmungen der Änderung vom 26. Oktober 201084
+Übergangsbestimmungen der Änderung vom 26. Oktober 201085
 (1) Die in Artikel 1 dieses Beschlusses genannten Bestimmungen treten am 1. April
 2012 in Kraft.
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 71 EPÜ und neu eingefügte Regel 71a EPÜ gelten für europäische Patentanmeldungen, für die bis zum
 Tag des Inkrafttretens dieser Bestimmungen keine Mitteilung nach der bisherigen
 Regel 71 Absatz (3) EPÜ versandt wurde.
 
-Übergangsbestimmungen der Änderung vom 27. Juni 201285
+Übergangsbestimmungen der Änderung vom 27. Juni 201286
 (1) Dieser Beschluss tritt am 1. April 2013 in Kraft.
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 53 EPÜ gilt für europäische und Euro-PCT-Anmeldungen sowie europäische Patente, für die bei Inkrafttreten der geänderten Vorschrift noch keine Aufforderung nach Regel 53 (3) EPÜ
 ergangen ist.
 
-Übergangsbestimmungen der Änderung vom 16. Oktober 201386
+Übergangsbestimmungen der Änderung vom 16. Oktober 201387
 (1) Dieser Beschluss tritt am 1. April 2014 in Kraft.
 (2) Er gilt für Teilanmeldungen, die ab diesem Datum eingereicht werden.
 
-82
 83
 84
 85
 86
+87
 
 AS 2010 5923 Art. 2
 AS 2011 1513 Art. 2
@@ -4298,7 +4312,7 @@ AS 2014 2403 Art. 2
 
 Gewerblicher Rechtsschutz
 
-Übergangsbestimmungen der Änderung vom 13. Dezember 201387
+Übergangsbestimmungen der Änderung vom 13. Dezember 201388
 (1) Regel 6 EPÜ und Artikel 14 (1) der Gebührenordnung in der gemäss Artikel 1
 und Artikel 2 dieses Beschlusses geänderten Fassung gelten für europäische Patentanmeldungen, die ab dem 1. April 2014 eingereicht werden, sowie für internationale
 Anmeldungen, die ab diesem Zeitpunkt in die europäische Phase eintreten.
@@ -4307,12 +4321,12 @@ und Artikel 2 dieses Beschlusses geänderten Fassung gelten für Einsprüche und
 Beschwerden, die ab dem 1. April 2014 eingelegt werden, sowie für Überprüfungsanträge und Anträge auf Beschränkung oder Widerruf, die ab diesem Zeitpunkt
 gestellt werden.
 
-Übergangsbestimmungen der Änderung vom 13. Dezember 201388
+Übergangsbestimmungen der Änderung vom 13. Dezember 201389
 (1) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 103 EPÜ tritt am
 1. April 2014 in Kraft.
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 103 EPÜ gilt für Beschwerden, die beim Inkrafttreten des Beschlusses anhängig sind, und für Beschwerden, die nach diesem Zeitpunkt eingelegt werden.
 
-Übergangsbestimmungen der Änderung vom 16. Oktober 201389
+Übergangsbestimmungen der Änderung vom 16. Oktober 201390
 (1) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 164 (1) EPÜ gilt für
 alle Anmeldungen, für die der ergänzende europäische Recherchenbericht nach
 Artikel 153 (7) EPÜ bei ihrem Inkrafttreten nicht erstellt worden ist.
@@ -4321,15 +4335,15 @@ alle Anmeldungen, für die die erste Mitteilung nach Artikel 94 (3) EPÜ und Reg
 71 (1) und (2) EPÜ bzw. gegebenenfalls Regel 71 (3) EPÜ bei ihrem Inkrafttreten
 nicht erstellt worden ist.
 
-Übergangsbestimmungen der Änderung vom 14. Oktober 201590
+Übergangsbestimmungen der Änderung vom 14. Oktober 201591
 Die in Artikel 1 dieses Beschlusses enthaltene Bestimmung gilt für alle europäischen
 Patente, für die in der mündlichen Verhandlung am oder nach dem Tag ihres Inkrafttretens eine Entscheidung nach Artikel 106 Absatz 2 oder Artikel 111 Absatz 2 EPÜ
 erlassen wird.
 
-87
 88
 89
 90
+91
 
 80
 
@@ -4342,35 +4356,35 @@ Europäisches Patentübereinkommen. AO
 
 0.232.142.21
 
-Übergangsbestimmungen der Änderung vom 14. Oktober 201591
+Übergangsbestimmungen der Änderung vom 14. Oktober 201592
 Die in Artikel 1 dieses Beschlusses genannten Vorschriften gelten für alle europäischen Patentanmeldungen und Patente mit der Massgabe, dass die in Regel 147 (3)
 EPÜ vorgesehene 5-jährige Aufbewahrungsdauer unabhängig davon, wann eine
 Unterlage in die elektronische Akte aufgenommen wurde, nicht vor dem 31. Dezember 2018 endet.
 
-Übergangsbestimmungen der Änderung vom 14. Dezember 201692
+Übergangsbestimmungen der Änderung vom 14. Dezember 201693
 Die neu gefasste Regel 162 (2) EPÜ ist auf alle Euro-PCT-Anmeldungen anzuwenden, für die bei Inkrafttreten die Mitteilung nach den Regeln 161 und 162 EPÜ noch
 nicht ergangen ist.
 
-Übergangsbestimmungen der Änderung vom 28. Juni 201793
+Übergangsbestimmungen der Änderung vom 28. Juni 201794
 Die neu gefassten Regeln 32 und 33 EPÜ gelten für europäische Patentanmeldungen, die beim Inkrafttreten des Beschlusses anhängig sind, und für europäische
 Patentanmeldungen, die nach diesem Zeitpunkt eingereicht werden.
 
-Übergangsbestimmungen der Änderung vom 29. Juni 201794
+Übergangsbestimmungen der Änderung vom 29. Juni 201795
 Die neu gefassten Regeln 27 und 28 EPÜ sind anzuwenden auf ab diesem Datum
 eingereichte europäische Patentanmeldungen sowie auf zu diesem Zeitpunkt anhängige europäische Patentanmeldungen und europäische Patente.
 
-Übergangsbestimmungen der Änderung vom 5. Oktober 201795
+Übergangsbestimmungen der Änderung vom 5. Oktober 201796
 Die mit diesem Beschluss neu gefasste Regel 51 Absatz 1 EPÜ ist auf alle Anmeldungen anzuwenden, bei denen die Jahresgebühr ab dem 1. April 2018 entrichtet
 wird.
 
-Geltungsbereich der Ausführungsordnung96
+Geltungsbereich der Ausführungsordnung97
 
-91
 92
 93
 94
 95
 96
+97
 
 AS 2017 2097 Art. 2 Abs. 2
 AS 2017 7199 Art. 3

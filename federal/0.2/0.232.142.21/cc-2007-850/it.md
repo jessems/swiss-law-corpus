@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Regolamento di esecuzione del 7 dicembre 2006 della Convenzione sul brevetto europeo (RE CBE 2000) (con R sulle tasse)"
 short: "RE CBE 2000"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20180401-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ della Convenzione sul brevetto europeo
 Approvato dal Consiglio d’amministrazione il 7 dicembre 2006
 Entrato in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 1° aprile 2018)
+(Stato 1° gennaio 2019)
 
 Parte prima:
 Disposizioni di applicazione della parte prima della Convenzione
@@ -719,7 +719,7 @@ natura;
 
 Proprietà industriale
 
-b) 14 impregiudicata la regola 28 paragrafo 2, piante o animali, se l’eseguibilità
+b)14 impregiudicata la regola 28 paragrafo 2, piante o animali, se l’eseguibilità
 dell’invenzione non è tecnicamente limitata a una determinata varietà vegetale o razza animale;
 c)
 
@@ -985,7 +985,7 @@ Regola 36
 Domande divisionali europee
 
 (1) Il richiedente può depositare una domanda divisionale relativa a una domanda
-anteriore di brevetto europeo ancora pendente. 19
+anteriore di brevetto europeo ancora pendente.19
 (2) Una domanda divisionale deve essere redatta nella lingua della procedura della
 domanda anteriore. Può essere depositata nella lingua della domanda anteriore se
 quest’ultima non è stata redatta in una lingua ufficiale dell’Ufficio europeo dei
@@ -3934,8 +3934,17 @@ Modifica della lista dei mandatari abilitati
 
 (1) Ogni mandatario abilitato viene radiato dalla lista dei mandatari abilitati a sua
 richiesta oppure se, malgrado ripetuti richiami, non ha pagato la sua quota annuale
-all’Istituto dei mandatari abilitati presso l’Ufficio europeo dei brevetti prima della
-fine del mese di settembre dell’anno per il quale la quota era dovuta.
+all’Istituto dei mandatari abilitati presso l’Ufficio europeo dei brevetti entro cinque
+mesi a decorrere:
+a)
+
+dal 1° gennaio, per i membri che sono iscritti nella lista a quella data; o
+
+b)
+
+dal giorno dell’iscrizione, per i membri che sono stati iscritti nella lista dopo
+il 1° gennaio dell’anno per il quale è dovuta la quota.68
+
 (2) Fatti salvi i provvedimenti disciplinari presi in applicazione dell’articolo 134a
 paragrafo 1 lettera c), ogni mandatario abilitato può essere radiato d’ufficio soltanto:
 a)
@@ -3972,17 +3981,23 @@ la domanda di brevetto europeo cessa di produrre gli effetti di cui all’artico
 della proprietà industriale degli Stati contraenti ivi designati, il servizio centrale
 competente o l’Ufficio europeo dei brevetti allega alla richiesta una copia degli
 inserti relativi alla domanda di brevetto europeo o al brevetto europeo.
-(3) L’articolo 135 paragrafo 4 è applicabile quando la richiesta di trasformazione di
-cui all’articolo 135 paragrafi 1 lettera a) e 2 non viene trasmessa entro il termine di
-20 mesi a decorrere dalla data di deposito o, se è stata rivendicata una priorità, a
-decorrere dalla data di priorità.
+
+68
+
+Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione
+del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2019 345).
 
 69
 
 0.232.142.21
-Regola 156
 
 Proprietà industriale
+
+(3) L’articolo 135 paragrafo 4 è applicabile quando la richiesta di trasformazione di
+cui all’articolo 135 paragrafi 1 lettera a) e 2 non viene trasmessa entro il termine di
+20 mesi a decorrere dalla data di deposito o, se è stata rivendicata una priorità, a
+decorrere dalla data di priorità.
+Regola 156
 
 Informazione del pubblico in caso di trasformazione
 
@@ -3998,7 +4013,7 @@ Regola 157
 
 L’Ufficio europeo dei brevetti come Ufficio ricevente
 
-(1) L’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del PCT68, se
+(1) L’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del PCT69, se
 il richiedente è cittadino di uno Stato contraente della presente Convenzione e del
 PCT oppure vi ha il domicilio o la sede. Se il richiedente sceglie l’Ufficio europeo
 dei brevetti come Ufficio ricevente, la domanda internazionale deve essere presentata direttamente presso l’Ufficio europeo dei brevetti, ferme restando le disposizioni
@@ -4014,7 +4029,18 @@ settimane prima della scadenza del tredicesimo mese dal suo deposito oppure, se 
 priorità è rivendicata, dalla data di priorità.
 (4) Il deposito della domanda internazionale comporta il pagamento della tassa di
 trasmissione entro un mese a contare dal deposito della domanda
+
+69
+
+70
+
+RS 0.232.141.1
+
+Conv. sul brevetto europeo. RE
+
 Regola 158
+
+0.232.142.21
 
 L’Ufficio europeo dei brevetti come amministrazione incaricata
 della ricerca internazionale o dell’esame preliminare internazionale
@@ -4025,20 +4051,9 @@ una tassa di ricerca internazionale addizionale.
 (2) Nel caso di cui all’articolo 34 paragrafo 3 lettera a) PCT, per ognuna delle altre
 invenzioni che deve formare oggetto di esame preliminare internazionale deve
 essere pagata una tassa d’esame addizionale.
-
-68
-
-70
-
-RS 0.232.141.1
-
-Conv. sul brevetto europeo. RE
-
-0.232.142.21
-
 (3) Quando è stata pagata con riserva una tassa addizionale, l’Ufficio europeo dei
 brevetti esamina la riserva ai sensi della regola 40.2 lettere c)-e) o della regola 68.3
-lettere c)-e) PCT69, salvo il pagamento della tassa di riserva prescritta. Ulteriori
+lettere c)-e) PCT70, salvo il pagamento della tassa di riserva prescritta. Ulteriori
 modalità della procedura sono stabilite dal Presidente dell’Ufficio europeo dei
 brevetti.
 Regola 159
@@ -4063,7 +4078,11 @@ c)
 
 paga la tassa di deposito di cui all’articolo 78 paragrafo 2;
 
-d)70 paga la tassa di designazione se è già trascorso il termine di cui alla regola 39 paragrafo 1;
+d)71 paga la tassa di designazione se è già trascorso il termine di cui alla regola 39 paragrafo 1;
+
+70
+71
+
 e)
 
 paga la tassa di ricerca se deve essere redatto un rapporto complementare di
@@ -4083,20 +4102,8 @@ h)
 presenta, se del caso, l’attestato di esposizione previsto nell’articolo 55
 paragrafo 2 e nella regola 25.
 
-(2) Per le decisioni dell’Ufficio europeo dei brevetti di cui all’articolo 25 paragrafo 2 lettera a) PCT sono competenti le divisioni di esame.
-Regola 16071 Conseguenze in caso di inadempimento di talune esigenze
-(1) Se la traduzione della domanda internazionale non è stata presentata o la richiesta d’esame non è stata formulata in tempo utile, o se la tassa di deposito o di ricerca
-
-69
-70
-
-71
-
 RS 0.232.141.1
 Nuovo testo giusta l’art. 1 n. 18 della Dec. del Consiglio d’amministrazione del 21 ott.
-2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod.
-alla fine del presente testo.
-Nuovo testo giusta l’art. 1 n. 19 della Dec. del Consiglio d’amministrazione del 21 ott.
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod.
 alla fine del presente testo.
 
@@ -4106,10 +4113,13 @@ alla fine del presente testo.
 
 Proprietà industriale
 
+(2) Per le decisioni dell’Ufficio europeo dei brevetti di cui all’articolo 25 paragrafo 2 lettera a) PCT sono competenti le divisioni di esame.
+Regola 16072 Conseguenze in caso di inadempimento di talune esigenze
+(1) Se la traduzione della domanda internazionale non è stata presentata o la richiesta d’esame non è stata formulata in tempo utile, o se la tassa di deposito o di ricerca
 o di designazione non è stata pagata in tempo utile, la domanda di brevetto europeo
 è considerata ritirata.
 (2) Se l’Ufficio europeo dei brevetti constata che la domanda di brevetto è considerata ritirata secondo il paragrafo 1, lo notifica al richiedente. La regola 112 paragrafo 2 è applicabile di conseguenza.
-Regola 16172 Modifica della domanda
+Regola 16173 Modifica della domanda
 (1) Se ha funto da amministrazione incaricata della ricerca internazionale e, se è
 stata presentata una domanda ai sensi dell’articolo 31 PCT, anche da amministrazione incaricata dell’esame preliminare internazionale per una domanda euro-PCT,
 l’Ufficio europeo dei brevetti dà la possibilità al richiedente di prendere posizione in
@@ -4127,22 +4137,21 @@ ritirata.
 europea relativo a una domanda euro-PTC, la domanda può essere modificata una
 sola volta entro un termine di sei mesi dalla relativa notificazione al richiedente. La
 domanda modificata serve come base per la ricerca europea complementare.
-Regola 16273 Rivendicazioni soggette a tassa
+Regola 16274 Rivendicazioni soggette a tassa
 (1) Se i documenti della domanda sui quali si fonda la procedura di concessione
 europea contengono più di quindici rivendicazioni, per la sedicesima rivendicazione
 e per ogni rivendicazione ulteriore devono essere versate tasse di rivendicazione
-conformemente al regolamento relativo alle tasse entro il termine previsto dalla
-regola 159 paragrafo 1.
-(2) Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono
-essere ancora validamente pagate entro il termine di cui alla regola 161 paragrafo 1
-o paragrafo 2. Se entro tale termine supplementare vengono presentate rivendicazio-
-
 72
 
 73
 
+74
+
 72
 
+Nuovo testo giusta l’art. 1 n. 19 della Dec. del Consiglio d’amministrazione del 21 ott.
+2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod.
+alla fine del presente testo.
 Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott.
 2010, in vigore dal 1° mag. 2011 (RU 2011 1513). Vedi anche le disp. trans. di detta mod.
 alla fine del presente testo.
@@ -4154,8 +4163,12 @@ Conv. sul brevetto europeo. RE
 
 0.232.142.21
 
-ni modificate, le tasse di rivendicazione sono calcolate in base alle rivendicazioni
-modificate e devono essere pagate entro lo stesso termine.74
+conformemente al regolamento relativo alle tasse entro il termine previsto dalla
+regola 159 paragrafo 1.
+(2) Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono
+essere ancora validamente pagate entro il termine di cui alla regola 161 paragrafo 1
+o paragrafo 2. Se entro tale termine supplementare vengono presentate rivendicazioni modificate, le tasse di rivendicazione sono calcolate in base alle rivendicazioni
+modificate e devono essere pagate entro lo stesso termine.75
 (3) Le tasse di rivendicazione pagate entro il termine di cui al paragrafo 1 che
 superano le tasse esigibili di cui al paragrafo 2 secondo periodo vengono rimborsate.
 (4) Nel caso in cui una tassa di rivendicazione non venga pagata in tempo utile, si
@@ -4172,7 +4185,7 @@ informazioni entro un termine di due mesi.
 deposito o la copia della domanda anteriore previsti nella regola 52 paragrafo 1 e
 nella regola 53 non siano ancora stati presentati allo scadere del termine applicabile
 fissato nella regola 159 paragrafo 1, l’Ufficio europeo dei brevetti invita il richiedente a presentare il numero di deposito o la copia entro un termine di due mesi. Sono
-applicabili le disposizioni della regola 53 paragrafo 2.75
+applicabili le disposizioni della regola 53 paragrafo 2.76
 (3) Qualora allo scadere del termine di cui alla regola 159 paragrafo 1 non sia
 pervenuto all’Ufficio europeo dei brevetti un elenco della sequenza conforme allo
 standard delle istruzioni amministrative del PCT, il richiedente è sollecitato a depositare entro un termine di due mesi un elenco della sequenza redatto conformemente
@@ -4186,14 +4199,9 @@ entro un termine di due mesi.
 soddisfatte le esigenze dell’articolo 133 paragrafo 2, l’Ufficio europeo dei brevetti
 invita il richiedente a designare un mandatario abilitato entro un termine di due
 mesi.
-(6) Se il richiedente non rimedia alle irregolarità di cui ai paragrafi 1, 4 e 5 entro i
-termini stabiliti, la domanda di brevetto europeo viene respinta. Se il richiedente non
-rimedia all’irregolarità di cui al paragrafo 2 in tempo utile, il diritto di priorità per la
-domanda si estingue.
-
-74
-
 75
+
+76
 
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic.
 2016, in vigore dal 1° gen. 2017 (RU 2017 7199). Vedi anche le disp. trans. di detta mod.
@@ -4207,7 +4215,11 @@ Nuovo testo giusta l’art. 1 n. 20 della Dec. del Consiglio d’amministrazione
 
 Proprietà industriale
 
-Regola 16476 Unità dell’invenzione e ricerche supplementari
+(6) Se il richiedente non rimedia alle irregolarità di cui ai paragrafi 1, 4 e 5 entro i
+termini stabiliti, la domanda di brevetto europeo viene respinta. Se il richiedente non
+rimedia all’irregolarità di cui al paragrafo 2 in tempo utile, il diritto di priorità per la
+domanda si estingue.
+Regola 16477 Unità dell’invenzione e ricerche supplementari
 (1) L’Ufficio europeo dei brevetti, qualora stimi che i documenti della domanda sui
 quali si fonda la ricerca europea complementare non soddisfano l’esigenza concernente l’unità dell’invenzione:
 a)
@@ -4249,16 +4261,14 @@ e
 
 c)
 
+77
+
+74
+
 nella notificazione emessa in virtù della lettera b) invita, eventualmente, il
 richiedente a limitare la domanda a un’invenzione, o a più invenzioni ai
 sensi dell’articolo 82, per cui l’Ufficio europeo dei brevetti ha redatto un
-rapporto di ricerca in veste di amministrazione incaricata della ricerca internazionale o di amministrazione designata per la ricerca internazionale supplementare, o per cui è stata effettuata una ricerca conformemente alla procedura di cui alla lettera a).
-
-(3) Le regole 62a e 63 si applicano per analogia alla procedura di cui al paragrafo 2 a).
-
-76
-
-74
+rapporto di ricerca in veste di amministrazione incaricata della ricerca internazionale o di amministrazione designata per la ricerca internazionale sup-
 
 Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 16 ott.
 2013, in vigore dal 1° nov. 2014 (RU 2014 3275). Vedi anche le disp. trans. di detta mod.
@@ -4268,6 +4278,8 @@ Conv. sul brevetto europeo. RE
 
 0.232.142.21
 
+plementare, o per cui è stata effettuata una ricerca conformemente alla procedura di cui alla lettera a).
+(3) Le regole 62a e 63 si applicano per analogia alla procedura di cui al paragrafo 2 a).
 (4) Le regole 62 e 70 paragrafo 2, non si applicano ai risultati delle ricerche effettuate in virtù del paragrafo 2.
 (5) Le tasse pagate in virtù del paragrafo 1 o 2 sono rimborsate su richiesta del
 richiedente e se la divisione di esame constata che la notificazione emessa ai sensi
@@ -4281,7 +4293,7 @@ Una domanda euro-PCT è considerata compresa nello stato della tecnica ai sensi
 dell’articolo 54 paragrafo 3 se sono adempiute le condizioni previste all’articolo 153
 ai paragrafi 3 o 4 ed è stata pagata la tassa di deposito di cui alla regola 159 paragrafo 1 lettera c).
 
-Disposizioni transitorie della modifica del 21 ottobre 200877
+Disposizioni transitorie della modifica del 21 ottobre 200878
 (1) Le disposizioni del regolamento di esecuzione modificate all’articolo 1, numeri
 da 5 a 8, da 10 a 17 e 20 della presente decisione entrano in vigore il 1° aprile 2009.
 (2) Le disposizioni del regolamento di esecuzione modificate all’articolo 1, numeri
@@ -4290,7 +4302,7 @@ valgono per le domande di brevetto europeo presentate a decorrere da tale data,
 nonché per le domande internazionali che entrano nella fase regionale a decorrere da
 tale data.
 
-Disposizioni transitorie della modifica del 25 marzo 200978
+Disposizioni transitorie della modifica del 25 marzo 200979
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il
 1° aprile 2010.
 (2) La nuova regola 62a, la regola 63 come modificata dall’articolo 1 punto 2 della
@@ -4301,15 +4313,11 @@ ricerca europea è redatto a decorrere dal 1° aprile 2010.
 applicabile alle domande di brevetto europeo per cui non è stata emessa alcuna
 notificazione prima del 1° aprile 2010 ai sensi della vigente regola 161.
 
-Disposizioni transitorie della modifica del 25 marzo 200979
-(1) La presente decisione entra in vigore il 1° aprile 2010.
-77
 78
 79
 
 RU 2009 2539 art. 2
 RU 2010 83 art. 2
-RU 2010 471 art. 2
 
 75
 
@@ -4317,42 +4325,45 @@ RU 2010 471 art. 2
 
 Proprietà industriale
 
+Disposizioni transitorie della modifica del 25 marzo 200980
+(1) La presente decisione entra in vigore il 1° aprile 2010.
 (2) La regola 36 paragrafi 1 e 2, come modificata dalla presente decisione, è applicabile alle domande divisionali presentate a decorrere da tale data.
 
-Disposizioni transitorie della modifica del 28 ottobre 200980
+Disposizioni transitorie della modifica del 28 ottobre 200981
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il
 1° gennaio 2011.
 (2) La regola 141 come modificata dall’articolo 1 paragrafo 1 e la nuova regola 70b
 sono applicabili alle domande di brevetto europeo e alle domande internazionali
 presentate a decorrere da tale data.
 
-Disposizioni transitorie della modifica del 26 ottobre 201081
+Disposizioni transitorie della modifica del 26 ottobre 201082
 (1) La presente decisione entra in vigore il 26 ottobre 2010.
 (2) Senza pregiudizio dell’articolo 3 della decisione CA/D 2/09 del Consiglio
 d’amministrazione, la regola 36 paragrafo 1, modificata all’articolo 1 della presente
 decisione, vale per le domande divisionali presentate a decorrere dal 1° aprile 2010.
 
-Disposizioni transitorie della modifica del 26 ottobre 201082
+Disposizioni transitorie della modifica del 26 ottobre 201083
 (1) La presente decisione entra in vigore il 1° maggio 2011.
 (2) Le nuove regole 161 e 162 CBE come modificate dall’articolo 1 della presente
 decisione si applicano alle domande di brevetto euro-PCT per le quali, al 1° maggio
 2011, non è stata emessa alcuna notificazione ai sensi delle vigenti regole 161 e 162
 CBE.
 
-Disposizioni transitorie della modifica del 26 ottobre 201083
+Disposizioni transitorie della modifica del 26 ottobre 201084
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il
 1° aprile 2012.
 (2) La nuova regola 71 CBE come modificata dall’articolo 1 della presente decisione e la nuova regola 71a CBE introdotta dall’articolo 1 della presente decisione si
 applicano alle domande di brevetto europeo per le quali non è stata emessa alcuna
 notificazione prima dell’entrata in vigore di tali disposizioni ai sensi della precedente regola 71 paragrafo 3 CBE.
-
 80
 81
 82
 83
+84
 
 76
 
+RU 2010 471 art. 2
 RU 2010 4443 art. 2
 RU 2010 6541 art. 2
 RU 2011 1513 art. 2
@@ -4362,17 +4373,17 @@ Conv. sul brevetto europeo. RE
 
 0.232.142.21
 
-Disposizioni transitorie della modifica del 27 giugno 201284
+Disposizioni transitorie della modifica del 27 giugno 201285
 (1) La presente decisione entra in vigore il 1° aprile 2013.
 (2) La nuova regola 53 CBE come modificata dall’articolo 1 della presente decisione si applica alle domande di brevetto europeo e alle domande euro-PCT, nonché
 ai brevetti europei per i quali non è ancora stato emesso alcun invito ai sensi della
 regola 53 (3) CBE prima dell’entrata in vigore di tale disposizione.
 
-Disposizioni transitorie della modifica del 16 ottobre 201385
+Disposizioni transitorie della modifica del 16 ottobre 201386
 (1) La presente decisione entra in vigore il 1° aprile 2014.
 (2) È applicabile alle domande divisionali presentate a decorrere da tale data.
 
-Disposizioni transitorie della modifica del 13 dicembre 201386
+Disposizioni transitorie della modifica del 13 dicembre 201387
 (1) La regola 6 CBE e l’articolo 14 (1) del regolamento sulle tasse, come modificati
 in virtù dell’articolo 1 e dell’articolo 2 della presente decisione, sono applicabili alle
 domande di brevetto europeo presentate a decorrere dal 1° aprile 2014, nonché alle
@@ -4381,23 +4392,23 @@ domande internazionali che entrano nella fase europea a decorrere da tale data.
 in virtù dell’articolo 1 e dell’articolo 2 della presente decisione, sono applicabili alle
 opposizioni o ai ricorsi interposti a decorrere dal 1° aprile 2014, nonché alle richieste di revisione, di limitazione o di revoca presentate a decorrere da tale data.
 
-Disposizioni transitorie della modifica del 13 dicembre 201387
+Disposizioni transitorie della modifica del 13 dicembre 201388
 (1) La regola 103 CBE come modificata dall’articolo 1 della presente decisione
 entra in vigore il 1° aprile 2014.
 (2) La regola 103 CBE come modificata dall’articolo 1 della presente decisione si
 applica ai ricorsi pendenti alla data di entrata in vigore della decisione e ai ricorsi
 presentati dopo tale data.
 
-Disposizioni transitorie della modifica del 16 ottobre 201388
+Disposizioni transitorie della modifica del 16 ottobre 201389
 (1) La regola 164 (1) CBE come modificata dall’articolo 1 della presente decisione
 si applica a tutte le notificazioni per le quali non è stato redatto il rapporto complementare di ricerca europea di cui all’articolo 153 (7) CBE al momento della sua
 entrata in vigore.
 
-84
 85
 86
 87
 88
+89
 
 RU 2013 929 art. 2
 RU 2014 2403 art. 2
@@ -4415,38 +4426,38 @@ Proprietà industriale
 domande per le quali non è stata emessa la prima notificazione secondo l’articolo 94 (3) CBE e la regola 71 (1) e (2) CBE o eventualmente la regola 71 (3) CBE
 al momento della sua entrata in vigore.
 
-Disposizioni transitorie della modifica del 14 ottobre 201589
+Disposizioni transitorie della modifica del 14 ottobre 201590
 La disposizione di cui all’articolo 1 della presente decisione si applica a tutti i brevetti europei per i quali, il giorno dell’entrata in vigore di tale disposizione o dopo
 tale data, nell’ambito della procedura orale è presa una decisione secondo l’articolo
 106 paragrafo 2 o secondo l’articolo 111 paragrafo 2 CBE.
 
-Disposizioni transitorie della modifica del 14 ottobre 201590
+Disposizioni transitorie della modifica del 14 ottobre 201591
 Le disposizioni di cui all’articolo 1 della presente decisione si applicano a tutte le
 domande di brevetto europeo e a tutti i brevetti europei, purché il periodo di conservazione di cinque anni previsto alla regola 147(3) CBE non scada prima del
 31 dicembre 2018, a prescindere dalla data in cui il documento è stato assunto
 nell’inserto elettronico.
 
-Disposizioni transitorie della modifica del 14 dicembre 201691
+Disposizioni transitorie della modifica del 14 dicembre 201692
 La regola 162 (2) CBE nel nuovo tenore modificato dall'articolo 1 si applica a tutte
 le domande di brevetto euro-PCT per cui alla data di entrata in vigore non è stata
 emessa alcuna notificazione secondo le regole 161 e 162.
 
-Disposizioni transitorie della modifica del 28 giugno 201792
+Disposizioni transitorie della modifica del 28 giugno 201793
 Le regole 32 e 33 CBE nel nuovo tenore modificato dall’articolo 1 della presente
 decisione si applicano alle domande di brevetto europeo pendenti alla data di entrata
 in vigore della presente decisione e alle domande di brevetto europeo depositate
 dopo questa data.
 
-Disposizioni transitorie della modifica del 29 giugno 201793
+Disposizioni transitorie della modifica del 29 giugno 201794
 Le regole 27 e 28 CBE nel nuovo tenore secondo gli articoli 1 e 2 della presente
 decisione si applicano alle domande di brevetto europeo depositate a partire da
 questa data come anche ai brevetti europei e alle domande di brevetto europeo
 pendenti a questa data.
-89
 90
 91
 92
 93
+94
 
 78
 
@@ -4460,12 +4471,12 @@ Conv. sul brevetto europeo. RE
 
 0.232.142.21
 
-Disposizioni transitorie della modifica del 5 ottobre 2017 94
+Disposizioni transitorie della modifica del 5 ottobre 2017 95
 La regola 51 (1) CBE come modificata dall'articolo 1 della presente decisione si
 applica a tutte le domande per cui la tassa annuale è pagata a partire dal 1° aprile
 2018.
 
-94
+95
 
 RU 2018 2763 art. 3
 
@@ -4475,9 +4486,9 @@ RU 2018 2763 art. 3
 
 Proprietà industriale
 
-Campo d’applicazione del Regolamento d’esecuzione95
+Campo d’applicazione del Regolamento d’esecuzione96
 
-95
+96
 
 80
 
