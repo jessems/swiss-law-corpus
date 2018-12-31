@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’encouragement du sport et de l’activité physique
 (Ordonnance sur l’encouragement du sport, OESp)
-du 23 mai 2012 (Etat le 1er janvier 2018)
+du 23 mai 2012 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 juin 2011 sur l’encouragement du sport (LESp)1,
@@ -848,13 +848,7 @@ ESA.
 
 être reconnu moniteur ou expert ESA. La reconnaissance est décernée par l’OFSPO,
 sur la proposition de l’organisateur de la formation des cadres. Dans des cas justifiés, l’OFSPO peut s’écarter de la proposition.
-Art. 34
 
-Formation des cadres
-
-1 Le DDPS règle l’admission à la formation des cadres et la formation continue
-
-nécessaire pour conserver et recouvrer le certificat obtenu.27
 26
 
 12
@@ -864,8 +858,15 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1
 
 O sur l’encouragement du sport
 
+Art. 34
+
 415.01
 
+Formation des cadres
+
+1 Le DDPS règle l’admission à la formation des cadres et la formation continue
+
+nécessaire pour conserver et recouvrer le certificat obtenu.27
 2 Il fixe la durée et les contenus de la formation et de la formation continue.
 
 Art. 35
@@ -915,14 +916,8 @@ Suppression et retrait de reconnaissances
 
 civile suivant son obtention ou suivant la dernière formation continue réussie; la
 reconnaissance est supprimée si l’obligation de formation continue n’est pas remplie.
-2 Le certificat peut être recouvré si un cours de formation continue est suivi avec
-
-succès.28
 27
-28
 
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 3701).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 3701).
 
@@ -932,6 +927,9 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1
 
 Sport et activité physique
 
+2 Le certificat peut être recouvré si un cours de formation continue est suivi avec
+
+succès.28
 3 L’OFSPO retire la reconnaissance d’un cadre ESA dans les cas suivants:
 
 a.
@@ -981,6 +979,12 @@ b.
 à encourager le sport populaire;
 
 bbis.29 à élaborer des programmes d’encouragement du sport d’élite et de la relève;
+
+28
+29
+
+14
+
 c.
 
 à soutenir le sport d’élite et la relève dans le sport de compétition;
@@ -990,18 +994,18 @@ d.
 à satisfaire aux obligations relevant de l’éthique et de la sécurité dans le
 sport.
 
-4 L’OFSPO peut fournir directement aux fédérations sportives nationales les presta-
-
-tions qui leur sont destinées; il peut conclure des contrats de prestations avec elles.
-
-29
-
-14
-
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 3701).
 Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6589).
 
 O sur l’encouragement du sport
+
+415.01
+
+4 L’OFSPO peut fournir directement aux fédérations sportives nationales les presta-
+
+tions qui leur sont destinées; il peut conclure des contrats de prestations avec elles.
 
 Chapitre 5
 
@@ -1010,8 +1014,6 @@ Installations sportives
 Art. 42
 
 Conception des installations sportives d’importance nationale
-
-415.01
 
 1 L’OFSPO actualise la Conception des installations sportives d’importance natio-
 
@@ -1077,17 +1079,15 @@ l’installation satisfait aux conditions mentionnées à l’art. 43;
 b.
 
 sa construction et son exploitation à long terme sont financièrement assurées;
-
-c.
-
-son utilisation à long terme est garantie contractuellement par au moins une
-fédération sportive nationale.
-
 15
 
 415.01
+c.
 
 Sport et activité physique
+
+son utilisation à long terme est garantie contractuellement par au moins une
+fédération sportive nationale.
 
 4 Le DDPS détermine le montant des coûts considérés;il peut fixer d’autres condi-
 
@@ -1142,7 +1142,6 @@ secondaire I dont la fréquentation est rendue obligatoire par la législation c
 2 Sont réputées écoles du degré secondaire II les écoles du degré secondaire supé-
 
 rieur, notamment les gymnases et les écoles de maturité spécialisée.
-
 16
 
 O sur l’encouragement du sport
@@ -1693,8 +1692,10 @@ des congrès de sport internationaux.
 Sport et activité physique
 
 Titre 4
+Chapitre 1
 
-Dopage
+Ethique et sécurité35
+Dopage36
 
 Art. 73
 
@@ -1755,26 +1756,32 @@ fin de la compétition, pendant le temps nécessaire à l’exécution des contr
 
 a.
 
+35
+36
+
+24
+
 par la fédération faîtière du sport suisse et par les fédérations qui lui sont
 affiliées ainsi que par leurs sous-fédérations et associations;
 
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent,
+en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
+vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+
+O sur l’encouragement du sport
+
 b.
-
-en vertu des dispositions d’une fédération internationale ou nationale.
-
 Art. 76
 
+415.01
+
+en vertu des dispositions d’une fédération internationale ou nationale.
 Exigences auxquelles doivent répondre les contrôles antidopage
 
 1 L’agence nationale de lutte contre le dopage établit chaque année une planification
 
 des tests. Elle y fixe:
-24
-
-O sur l’encouragement du sport
-
-415.01
-
 a.
 
 le nombre de contrôles à effectuer;
@@ -1838,6 +1845,12 @@ poursuite pénale
 
 d’infraction à l’art. 22 LESp transmettent à l’agence nationale de lutte contre le
 dopage les informations suivantes:
+25
+
+415.01
+
+Sport et activité physique
+
 a.
 
 l’identité (nom, prénom, adresse, date de naissance, nationalité) de la personne inculpée;
@@ -1845,12 +1858,6 @@ l’identité (nom, prénom, adresse, date de naissance, nationalité) de la per
 b.
 
 le sport et la discipline;
-
-25
-
-415.01
-
-Sport et activité physique
 
 c.
 
@@ -1895,6 +1902,54 @@ b.
 
 elles ne compromettent pas l’instruction pénale.
 
+Chapitre 237 Manipulation de compétitions sportives
+Art. 78a
+1 L’OFSPO participe à la coordination des mesures de lutte contre la manipulation
+
+de compétitions sportives.
+2 Il adopte les mesures nécessaires dans son domaine de compétence, notamment en
+
+matière de formation, de prévention et de conseil.
+3 Il subordonne les aides financières aux organisations sportives à l’adoption par
+
+celles-ci, dans leur domaine de compétence et en fonction des risques, de règles et
+de procédures visant à lutter contre la manipulation de compétitions sportives. Les
+organisations sportives doivent en particulier:
+a.
+
+37
+
+26
+
+interdire à leurs membres:
+1. de participer à des paris sportifs ayant pour objet les compétitions
+qu’elles organisent,
+
+Introduit par le ch. II 1 de l’annexe 2 à l’O du 7 nov. 2018 sur les jeux d’argent, en
+vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+
+O sur l’encouragement du sport
+
+2.
+
+415.01
+
+de tirer profit d’informations privilégiées et de diffuser de telles informations;
+
+b.
+
+sensibiliser leurs membres au risque de manipulation des compétitions par la
+formation, le conseil, la mise à disposition de documents et l’information;
+
+c.
+
+veiller à ce que les juges et les arbitres qui interviennent dans une compétition soient nommés le plus tardivement possible.
+
+4 L’OFSPO peut supprimer ou réduire les aides financières octroyées aux organisa-
+
+tions sportives qui violent leurs obligations d’informer au sens de l’art. 64, al. 2, de
+la loi du 29 septembre 2017 sur les jeux d’argent38.
+
 Titre 5
 
 Exécution
@@ -1903,29 +1958,18 @@ Art. 79
 
 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions35 sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions39 sont applicables.
 Art. 80
 
 Emoluments et prix pour les prestations de l’OFSPO
 
-1 …36
+1 …40
 2 Des émoluments permettant de couvrir les frais doivent être perçus pour les filières
 postgrades visées à l’art. 63.
 3 L’OFSPO publie une liste de prix pour les prestations commerciales courantes.
 4 Il est habilité à ne pas fournir de nouvelles prestations en cas de retard de paiement
 
 des émoluments.
-
-35
-36
-
-26
-
-RS 616.1
-Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du
-sport, avec effet au 1er janv. 2018 (RO 2017 6601).
-
-O sur l’encouragement du sport
 
 Titre 6
 
@@ -1935,33 +1979,50 @@ Art. 81
 
 Abrogation du droit en vigueur
 
-415.01
-
 Sont abrogées:
 1.
 
-l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports37;
+38
+39
+40
+41
+
+l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports41;
+
+RS 935.51
+RS 616.1
+Abrogé par l’art. 10 de l’O du 15 nov. 2017 sur les émoluments de l’Office fédéral du
+sport, avec effet au 1er janv. 2018 (RO 2017 6601).
+[RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
+2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3,
+2011 5227 ch. I 4.2]
+
+27
+
+415.01
+
+Sport et activité physique
 
 2.
 
 l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des
-sports dans les écoles professionnelles38;
+sports dans les écoles professionnelles42;
 
 3.
 
 l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation
-physique dans les universités39;
+physique dans les universités43;
 
 4.
 
 l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter
-lors des contrôles antidopage40.
+lors des contrôles antidopage44.
 
 Art. 82
 
 Modification du droit en vigueur
 
-…41
+…45
 Art. 83
 
 Dispositions transitoires
@@ -1974,29 +2035,35 @@ droit.
 2 Les offres J+S du GU 7 ayant déjà débuté lors de l’entrée en vigueur de la présente
 
 ordonnance sont réalisées en vertu des nouvelles dispositions. L’OFSPO peut conclure avec les organisateurs des conventions portant sur un soutien forfaitaire. Ces
-conventions sont valables au plus tard jusqu’au 30 septembre 201442.
+conventions sont valables au plus tard jusqu’au 30 septembre 201446.
 3 Le plan d’études cadre au sens de l’art. 53 doit être établi dans les 2 ans suivant
 
 l’entrée en vigueur de la présente ordonnance. Les plans d’études pour le sport
 doivent être établis dans les 2 ans suivant l’entrée en vigueur du plan d’études cadre.
-Art. 83a43
+Art. 83a47
 
 Disposition transitoire relative à la modification du 20 août 2014
 
 Les conventions visées à l’art. 83, al. 2, sont valables au plus tard jusqu’au
 31 décembre 2015.
-37
+Art. 83b48
 
-38
-39
-40
-41
+Disposition transitoire relative à la modification
+du 11 septembre 2015
+
+Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus
+tard.
+
 42
 43
+44
+45
+46
+47
+48
 
-[RO 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
-2002 723 annexe 2 ch. 2 4003, 2004 4593, 2005 257, 2006 4705, 2007 4297 5823 ch. 3,
-2011 5227 ch. I 4.2]
+28
+
 [RO 1976 1403, 1998 1822 art. 24 al. 1 let. e]
 [RO 1987 1464, 1996 2243 ch I 22 3021]
 [RO 2001 2971, 2007 1469 annexe 4 ch. 6]
@@ -2004,35 +2071,25 @@ Les mod. peuvent être consultées au RO 2012 3967
 Voir aussi l’art. 83a.
 Introduit par le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er oct. 2014
 (RO 2014 2841).
-
-27
-
-415.01
-Art. 83b44
-
-Sport et activité physique
-
-Disposition transitoire relative à la modification
-du 11 septembre 2015
-
-Les conventions visées à l’art. 83, al. 2, ont effet jusqu’au 31 décembre 2019 au plus
-tard.
-Art. 84
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2012.
-
-44
-
-28
-
 Introduit par le ch. I de l’O du 11 sept. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 3701).
 
 O sur l’encouragement du sport
 
+Art. 84
+
 415.01
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 2012.
+
+29
+
+415.01
+
+Sport et activité physique
+
 Annexe
 (art. 74)
 
@@ -2051,7 +2108,7 @@ a. Stéroïdes anabolisants exogènes
 boldione (androsta-1,4-diène-3,17-dione), calustérone, clostébol, danazol (17ethynyl-17-hydroxyandrost-4-eno[2,3-d]isoxazole), déhydrochlorméthyltestostérone (4-chloro-17-hydroxy-17-methylandrosta-1,4-diène-3-one), désoxyméthyltestostérone (17-methyl-5-androst-2-en-17-ol), drostanolone, éthylestrénol (19-nor-17-pregn-4-en-17-ol), fluoxymestérone, formébolone, furazabol
 (17-hydroxy-17-methyl-5-androstano[2,3-c]-furazan),
 gestrinone,
-4hydroxytestostérone (4,17-dihydroxy-androst-4-en-3-one), mestanolone, mestérolone, méténolone, méthandiénone (17-hydroxy-17-methylandrosta-1,4-diène3-one), méthandriol, méthastérone (2α,17-dimethyl-5-androstane-3-one-17ol), méthyldiénolone (17-hydroxy-17-methylestra-4,9-diène-3-one), méthyl-1testostérone (17-hydroxy-17-methyl-5-androst-1-en-3-one), méthylnortestostérone (17-hydroxy-17-methylestr-4-en-3-one), méthyltestostérone, métribolone (méthyltriénolone 17 -hydroxy-17-methylestra-4,9,11-triène-3-one), mibolérone, nandrolone, 19-norandrostènedione (estr-4-ène-3,17-dione), norbolétone,
+4hydroxytestostérone (4,17-dihydroxy-androst-4-en-3-one), mestanolone, mestérolone, méténolone, méthandiénone (17-hydroxy-17-methylandrosta-1,4-diène3-one), méthandriol, méthastérone (2,17-dimethyl-5-androstane-3-one-17ol), méthyldiénolone (17-hydroxy-17-methylestra-4,9-diène-3-one), méthyl-1testostérone (17-hydroxy-17-methyl-5-androst-1-en-3-one), méthylnortestostérone (17-hydroxy-17-methylestr-4-en-3-one), méthyltestostérone, métribolone (méthyltriénolone 17-hydroxy-17-methylestra-4,9,11-triène-3-one), mibolérone, nandrolone, 19-norandrostènedione (estr-4-ène-3,17-dione), norbolétone,
 norclostébol, noréthandrolone, oxabolone, oxandrolone, oxymestérone, oxymétholone, prostanozol (17-hydroxy-5-androstano[3,2-c]pyrazole), quinbolone,
 stanozolol, stenbolone, 1-testostérone (17-hydroxy-5-androst-1-ène-3-one),
 tétrahydrogestrinone (18a-homo-pregna-4,9,11-triène-17-ol-3-one), trenbolone
@@ -2061,11 +2118,11 @@ c. Autres agents anabolisants
 clenbutérol; modulateurs sélectifs des récepteurs aux androgènes (SARM); tibolone;
 zéranol; zilpatérol.
 
-29
+30
+
+O sur l’encouragement du sport
 
 415.01
-
-Sport et activité physique
 
 3. Agents stimulants de l’érythropoïèse
 Les substances suivantes, de même que leurs facteurs de libération:
@@ -2108,11 +2165,11 @@ clomifène, cyclofénil, fulvestrant
 11. Inhibiteurs de la myostatine
 stamulumab
 
-30
-
-O sur l’encouragement du sport
+31
 
 415.01
+
+Sport et activité physique
 
 12. Modulateurs hormonaux
 agonistes du récepteur activé par les proliférateurs des péroxysomes  (PPARδ)
@@ -2134,10 +2191,4 @@ validité des échantillons recueillis lors de contrôles du dopage.
 3. Dopage génétique
 Le transfert d’acides nucléiques ou de séquences d’acides nucléiques et/ou l’utilisation de cellules normales ou génétiquement modifiées.
 
-31
-
-415.01
-
 32
-
-Sport et activité physique
