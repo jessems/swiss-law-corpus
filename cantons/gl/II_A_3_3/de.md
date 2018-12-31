@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/37808/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/37809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2016)
+Vom 21. März 2006 (Stand 1. Januar 2019)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -136,7 +136,7 @@ Beschwerden gegen kantonale Entscheide dem Regierungsmitglied,
 welchem die Stellvertretung in der Leitung des für den betroffenen
 Fachbereich zuständigen Departements obliegt; diese Zuweisung erfolgt auch, wenn in derselben Sache ein kantonaler und ein kommunaler Entscheid angefochten sind.
 2
-Die Instruktion der Beschwerdeverfahren wird in der Regel unter der Lei tung des antragstellenden Regierungsmitglieds durch den Rechtsdienst der
+Die Instruktion der Beschwerdeverfahren wird in der Regel unter der Leitung des antragstellenden Regierungsmitglieds durch den Rechtsdienst der
 Staatskanzlei wahrgenommen. Der Regierungsrat kann Ausnahmen beschliessen.
 3
 Ist ein Entscheid der Staatskanzlei angefochten, erfolgt die Instruktion
@@ -472,8 +472,7 @@ kann von sich aus dem Regierungsrat Vorschläge unterbreiten.
 2
 Sie steht unter der Leitung des Ratsschreibers oder der Ratsschreiberin.
 3
-Zu den Sitzungen werden neben den Departementssekretären und
--sekretärinnen nach Bedarf auch andere Personen eingeladen.
+Zu den Sitzungen werden neben den Departementssekretären und -sekretärinnen nach Bedarf auch andere Personen eingeladen.
 
 3. Planung und Überprüfung der Zielerreichung
 Art. 31
@@ -515,7 +514,7 @@ Die Verwaltungseinheiten führen den Nachweis über ihre Geschäftstätigkeit au
 hierzu in Absprache mit dem Landesarchiv und der Fachstelle Informatik
 Weisungen erlassen.
 2
-Die Aufbewahrung und Archivierung der Akten richten sich nach der Archivgesetzgebung1).
+Die Aufbewahrung und Archivierung der Akten richten sich nach der Ar chivgesetzgebung1).
 
 4. Information und Kommunikation
 Art. 34
@@ -894,6 +893,10 @@ Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
 15
 
 II A/3/3
+d.
+
+e. *
+
 Hauptabteilung Gesundheit
 0.1. Gesundheitspolizei
 0.2. Gesundheitsversorgung
@@ -901,8 +904,7 @@ Hauptabteilung Gesundheit
 0.4. * ……
 0.5. Lebensmittelkontrolle
 0.6. * Kantonstierärztlicher Dienst
-e. * ……
-d.
+……
 
 Art. A2-3 * Departement Bildung und Kultur
 1
@@ -1087,6 +1089,7 @@ Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
 a.
 Departementssekretariat
 0.1. Beschwerdewesen
+0.2. * Zivilstandsinspektorat
 b.
 Hauptabteilung Kantonspolizei
 1.
@@ -1114,8 +1117,8 @@ Abteilung Migration und Passbüro
 Strassenverkehrs- und Schifffahrtsamt
 4.
 Betreibungs- und Konkursamt
-5.
-Zivilstandsamt und Zivilstands- und Bürgerrechtsdienst (Zivilstandsinspektorat)
+5. * Zivilstands- und Bürgerrechtsdienst
+5.1. * Zivilstandsamt
 e.
 Hauptabteilung
 Staatsund
@@ -1489,13 +1492,12 @@ SBE 2014 22
 
 01.09.2014
 
-Art. A2-1 Abs. 1, a.,
+Art. A2-1 Abs. 1, a., 0.10.
 
 geändert
 
 SBE 2014 22
 
-0.10.
 22.04.2014
 
 01.09.2014
@@ -1516,6 +1518,16 @@ geändert
 
 SBE 2014 22
 
+22.04.2014
+
+01.09.2014
+
+Art. A2-2 Abs. 1, c., 5.
+
+geändert
+
+SBE 2014 22
+
 20
 
 II A/3/3
@@ -1528,16 +1540,6 @@ Element
 Änderung
 
 SBE Fundstelle
-
-22.04.2014
-
-01.09.2014
-
-Art. A2-2 Abs. 1, c., 5.
-
-geändert
-
-SBE 2014 22
 
 22.04.2014
 
@@ -1708,6 +1710,36 @@ Art. A2-3 Abs. 1, b., 0.5.
 eingefügt
 
 SBE 2015 25
+
+18.12.2018
+
+01.01.2019
+
+Art. A2-6 Abs. 1, a., 0.2.
+
+eingefügt
+
+SBE 2018 51
+
+18.12.2018
+
+01.01.2019
+
+Art. A2-6 Abs. 1, d., 5.
+
+geändert
+
+SBE 2018 51
+
+18.12.2018
+
+01.01.2019
+
+Art. A2-6 Abs. 1, d., 5.1.
+
+eingefügt
+
+SBE 2018 51
 
 21
 
@@ -1894,7 +1926,7 @@ geändert
 
 SBE XII/1 8
 
-Art. A2-1 Abs. 1, a.,
+Art. A2-1 Abs. 1, a., 0.10.
 
 22.04.2014
 
@@ -2084,7 +2116,15 @@ totalrevidiert
 
 SBE 2013 01
 
-0.10.
+Art. A2-4 Abs. 1, b., 0.3.
+
+11.03.2014
+
+01.04.2014
+
+aufgehoben
+
+SBE 2014 08
 
 22
 
@@ -2098,16 +2138,6 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
-
-Art. A2-4 Abs. 1, b., 0.3.
-
-11.03.2014
-
-01.04.2014
-
-aufgehoben
-
-SBE 2014 08
 
 Art. A2-4 Abs. 1, c., 2.3.
 
@@ -2258,6 +2288,36 @@ Art. A2-6
 totalrevidiert
 
 SBE 2013 01
+
+Art. A2-6 Abs. 1, a., 0.2.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 51
+
+Art. A2-6 Abs. 1, d., 5.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 51
+
+Art. A2-6 Abs. 1, d., 5.1.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 51
 
 Art. A2-6 Abs. 1, f., 0.3.
 
