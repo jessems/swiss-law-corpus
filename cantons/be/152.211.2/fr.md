@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei"
 lang: "fr"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/133609/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23823"
 format: "pdf"
 ---
@@ -15,23 +15,19 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la délégation de compétences de la Chancellerie d’Etat (ODDél CHA)
-du 24.04.2014 (état au 01.06.2016)
+du 24.04.2014 (état au 01.01.2019)
 
 La Chancellerie d'Etat du canton de Berne,
 vu l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
 (LPers)1), l’article 14, alinéa 1, lettre b de l’ordonnance du 18 mai 2005 sur le
-personnel (OPers)2), l’article 78, alinéa 2 de la loi du 26 mars 2002 sur le
-pilotage des finances et des prestations (LFP)3) et l’article 153, alinéa 1 de
-l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des
-prestations (OFP)4),
+personnel (OPers)2), l’article 78, alinéa 2 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) 3) et l’article 153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations
+(OFP)4),
 arrête:
 
 1 Objet
 Art. 1
 1
-La présente ordonnance règle la délégation de compétences de la
-Chancellerie d’Etat en matière de personnel et d’autorisation de dépenses aux
-unités administratives qui lui sont subordonnées.
+La présente ordonnance règle la délégation de compétences de la Chancellerie d’Etat en matière de personnel et d’autorisation de dépenses aux unités administratives qui lui sont subordonnées.
 2
 
 Les dépenses entrant dans le champ d’application de l’ordonnance du 24
@@ -67,17 +63,16 @@ RSB 621.11
 2
 
 Art. 3
-2. Secrétariat d'état-major, offices et Service du personnel *
+2. Offices et Service du personnel *
 1
-Les vice-chanceliers et vice-chancelières, le chef ou la cheffe du Secrétariat
-d'état-major, les chefs et cheffes d’office ainsi que le chef ou la cheffe du
-Service du personnel engagent leurs collaborateurs et collaboratrices sous
-réserve de l’alinéa 2. *
+Les vice-chanceliers et vice-chancelières, les chefs et cheffes d’office ainsi
+que le chef ou la cheffe du Service du personnel engagent leurs collaborateurs
+et collaboratrices sous réserve de l’alinéa 2. *
 2
 
 L’engagement des personnes suivantes nécessite l’approbation préalable du
 chancelier ou de la chancelière:
-a * chef suppléant ou cheffe suppléante du Secrétariat d'état-major,
+a* …
 b
 suppléants et suppléantes des chefs et cheffes d’office,
 c
@@ -88,11 +83,9 @@ au chancelier ou à la chancelière.
 Art. 4
 Autorisations et instructions en droit du personnel
 1
-La compétence d’accorder les autorisations et de donner les instructions
-relevant du droit du personnel au sens de l’OPers revient, sous réserve de
-l’alinéa 2, aux vice-chanceliers et vice-chancelières, au chef ou à la cheffe du
-Secrétariat d'état-major, au chef ou à la cheffe d’office ainsi qu'au chef ou à la
-cheffe du Service du personnel. *
+La compétence d’accorder les autorisations et de donner les instructions relevant du droit du personnel au sens de l’OPers revient, sous réserve de l’alinéa
+2, aux vice-chanceliers et vice-chancelières, au chef ou à la cheffe d’office ainsi
+qu'au chef ou à la cheffe du Service du personnel. *
 2
 
 a
@@ -112,8 +105,7 @@ décide de relever ou d’abaisser le solde annuel d’heures de travail (art.
 Art. 5 *
 Chancelier ou chancelière
 1
-Le chancelier ou la chancelière autorise les dépenses suivantes, sous
-réserve des compétences énoncées aux articles 6 et 7:
+Le chancelier ou la chancelière autorise les dépenses suivantes, sous réserve des compétences énoncées aux articles 6 et 7:
 a
 b
 c
@@ -144,16 +136,13 @@ dépenses liées uniques: jusqu'à 100 000 francs,
 dépenses liées périodiques: jusqu'à 100 000 francs.
 
 Art. 7
-
-Chef ou cheffe du Secrétariat d'état-major, chefs et cheffes
-d’office *
+Chefs et cheffes d’office *
 1
-Le chef ou la cheffe du Secrétariat d'état-major et les chefs et cheffes d’office
-autorisent les dépenses suivantes: *
+Les chefs et cheffes d’office autorisent les dépenses suivantes: *
 a
 b
 c
-d
+d*
 
 dépenses nouvelles uniques: jusqu’à 50 000 francs,
 dépenses nouvelles périodiques: jusqu’à 25 000 francs,
@@ -193,9 +182,15 @@ Décision
 13.04.2016
 13.04.2016
 13.04.2016
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2014
 01.01.2015
 01.01.2015
@@ -205,6 +200,13 @@ vigueur
 01.06.2016
 01.06.2016
 01.06.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -221,6 +223,13 @@ Art. 3 al. 2, a
 Art. 4 al. 1
 Art. 7
 Art. 7 al. 1
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2, a
+Art. 4 al. 1
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, d
 
 première version
 modifié
@@ -230,6 +239,13 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
 modifié
 
 14-43
@@ -241,6 +257,13 @@ modifié
 16-031
 16-031
 16-031
+18-070
+18-070
+18-070
+18-070
+18-070
+18-070
+18-070
 
 5
 
@@ -253,35 +276,55 @@ Décision
 
 Texte législatif
 Art. 3
+Art. 3
+Art. 3 al. 1
 Art. 3 al. 1
 Art. 3 al. 2, a
+Art. 3 al. 2, a
+Art. 4 al. 1
 Art. 4 al. 1
 Art. 5
 Art. 6 al. 1
 Art. 7
+Art. 7
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 7 al. 1, d
 
 24.04.2014
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.11.2014
 13.11.2014
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
+16.10.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2014
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.01.2015
 01.01.2015
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
+01.01.2019
 
 Modification
 
@@ -289,20 +332,34 @@ Référence ROB
 
 première version
 titre modifié
+titre modifié
 modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 titre modifié
+titre modifié
+modifié
+modifié
 modifié
 
 14-43
 16-031
+18-070
 16-031
+18-070
 16-031
+18-070
 16-031
+18-070
 14-112
 14-112
 16-031
+18-070
 16-031
+18-070
+18-070
