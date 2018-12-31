@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Ordinanza del 4 dicembre 2009 sul Servizio informazioni dell'esercito (O-SIEs)"
 short: "O-SIEs"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20170901-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-851-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Servizio informazioni dell’esercito
 510.291
 
 (O-SIEs)
-del 4 dicembre 2009 (Stato 1° settembre 2017)
+del 4 dicembre 2009 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 della legge militare del 3 febbraio 19951 (LM),
@@ -58,21 +58,24 @@ Il Servizio informazioni dell’esercito comprende tutte le frazioni di stato ma
 le truppe dell’esercito che adempiono compiti informativi.
 
 Sezione 2: Compiti e competenze del SIEs
-Art. 3
+Art. 32
 1 Il SIEs ha i compiti e le competenze seguenti:
 
 a.
 
-raccoglie informazioni concernenti l’estero rilevanti per l’esercito secondo
+acquisisce informazioni concernenti l’estero rilevanti per l’esercito secondo
 l’articolo 99 capoverso 1 LM e le valuta;
 
 b.
 
-appoggia i comandi militari in occasione della pianificazione e della condotta di impieghi fornendo informazioni sulla minaccia e sull’ambiente;
+analizza il contesto strategico-militare;
 
 RU 2009 7081
 1
 RS 510.10
+2
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4619).
 
 1
 
@@ -82,19 +85,26 @@ Organizzazione e amministrazione militare
 
 c.
 
-provvede a monitorare l’evoluzione delle forze armate estere e di organizzazioni comparabili e a dedurne conoscenze per lo sviluppo ulteriore e l’istruzione dell’esercito nonché per la gestione della prontezza di base;
+appoggia i comandi militari in occasione della pianificazione e della condotta di impieghi fornendo informazioni sulla minaccia e sull’ambiente;
 
 d.
 
-svolge le sue attività in stretta collaborazione con servizi della Confederazione e dei Cantoni, all’attenzione del comando dell’esercito, delle truppe
-nonché delle autorità e degli organi di comando responsabili nazionali, cantonali e, se del caso, multinazionali;
+provvede a monitorare l’evoluzione delle forze armate estere e di organizzazioni comparabili e a dedurne conoscenze per l’ulteriore sviluppo e l’istruzione dell’esercito nonché per la gestione della prontezza;
 
 e.
 
-sviluppa la dottrina dell’esercito in materia di servizio informazioni e la
-attua. Partecipa allo sviluppo di nuovi sistemi informativi per l’esercito.
+sviluppa la dottrina dell’esercito in materia di servizio informazioni e dirige
+la sua implementazione;
 
-2 Il SIEs informa annualmente il capo dell’esercito sulla propria attività.
+f.
+
+partecipa allo sviluppo di nuovi sistemi informativi per l’esercito.
+
+2 Svolge le sue attività all’attenzione del Comando dell’esercito, delle truppe nonché
+
+delle autorità e degli organi di comando responsabili nazionali, cantonali e, se del
+caso, multinazionali.
+3 Il SIEs informa a scadenze regolari il capo dell’esercito sulla propria attività..
 
 Sezione 3: Collaborazione
 Art. 4
@@ -109,13 +119,9 @@ Confederazione
 
 1 Il SIEs collabora strettamente con il Servizio delle attività informative della Confe-
 
-derazione (SIC) in particolare negli ambiti tematici comuni secondo la legge federale del 25 settembre 20152 sulle attività informative e l’articolo 99 capoverso 1 LM.3
+derazione (SIC) in particolare negli ambiti tematici comuni secondo la legge federale del 25 settembre 20153 sulle attività informative e l’articolo 99 capoverso 1 LM.4
 Il SIEs e il SIC curano uno scambio regolare di informazioni e si sostengono reciprocamente nell’adempimento dei loro compiti.
-2 SIEs e SIC gestiscono un centro di situazione comune per la rappresentazione e la
-
-valutazione della situazione rilevante in materia di sicurezza. Il SIC assume la direzione organizzativa del centro di situazione. Di principio, il SIEs e il SIC lavorano in
-locali separati. Per l’esecuzione di un mandato nella sfera di competenza di entrambi
-i servizi è possibile rinunciare a tale separazione fisica.
+2 ...5
 3 La ricerca, la valutazione e la diffusione di informazioni rilevanti per l’esercito
 rientra nella sfera di responsabilità del SIEs.
 4 Il SIEs mette tempestivamente a disposizione del SIC informazioni rilevanti in
@@ -125,43 +131,44 @@ materia di politica di sicurezza.
 rete informativa integrata; questa è diretta dal SIC.
 6 In servizio attivo, le competenze del SIEs sono disciplinate dal Consiglio federale.
 
-2
 3
+4
+5
 
 2
 
 RS 121
 Nuovo testo giusta il n. II 10 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in
 vigore dal 1° set. 2017 (RU 2017 4151).
+Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4619).
 
 Servizio informazioni dell'esercito. O
 
-Art. 6
+Art. 66
 
 510.291
 
 Collaborazione con servizi esteri
 
-1 L’avvio di contatti regolari con servizi informazioni esteri necessita del consenso
+1 Per adempiere i suoi compiti legali, il SIEs può collaborare a livello bilaterale o
 
-del Consiglio federale.
-2 Per il coordinamento dei contatti con servizi informazioni esteri, il SIEs definisce
+multilaterale con autorità e organi di comando esteri.
+2 Contatti regolari del SIEs con autorità e organi di comando esteri necessitano di
 
-con il SIC una politica comune in materia di servizi partner e allestisce una pianificazione dei contatti.4
-3 I contatti con i servizi partner sono di principio gestiti congiuntamente dal SIC e
+un’autorizzazione annuale del Consiglio federale.
+3 Per coordinare i contatti con autorità e organi di comando esteri il SIEs definisce
 
-dal SIEs. Il direttore del SIC può autorizzare eccezioni, in particolare per contatti del
-SIEs con servizi informazioni e organi esteri organizzati esclusivamente in modo
-militare.
-4 Nel quadro di impieghi all’estero in servizio di promovimento della pace e in
+con il SIC una politica comune in materia di servizi partner e allestisce una pianificazione dei contatti.
+4 Il SIEs è competente per i contatti con autorità e organi di comando esteri che
 
-servizi d’appoggio, gli organi della truppa addetti alle attività informative collaborano con i loro partner sul posto secondo le istruzioni tecniche del SIEs.
-5 I collegamenti necessari per le comunicazioni con i servizi informazioni esteri sono
-di principio garantiti dal SIC. Il direttore del SIC può autorizzare eccezioni, in
-particolare per l’allacciamento del SIEs a sistemi militari d’informazione e di comunicazione multinazionali o su richiesta del servizio partner estero interessato.
-6 Il SIEs può scambiare informazioni nella misura in cui lo consentono le leggi o i
+svolgono compiti informativi militari.
+5 Nel quadro di impieghi all’estero in servizio di promovimento della pace e in
 
-trattati internazionali.
+servizio d’appoggio, gli organi della truppa incaricati delle attività informative
+operano sul posto secondo le istruzioni tecniche del SIEs.
+6 Il SIEs e il SIC possono mettere reciprocamente a disposizione collegamenti per le
+
+comunicazioni con autorità e organi di comando esteri.
 
 Sezione 4: Ricerca di informazioni
 Art. 7
@@ -188,16 +195,7 @@ profili della personalità
 Il SIEs può trattare i dati personali necessari in vista di un impiego dell’esercito,
 compresi i dati personali degni di particolare protezione e i profili della personalità:
 
-4
-
-Nuovo testo giusta il n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle
-attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
-
-3
-
-510.291
-
-Organizzazione e amministrazione militare
+6
 
 a.
 
@@ -209,7 +207,15 @@ b.
 per verificare gli accessi alle informazioni necessari per lo svolgimento dei
 compiti;
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4619).
+
+3
+
+510.291
 c.
+
+Organizzazione e amministrazione militare
 
 in occasione di avvenimenti all’estero rilevanti per la Svizzera dal punto di
 vista della politica di sicurezza.
@@ -222,7 +228,7 @@ Deroga alla pubblicazione delle collezioni di dati
 
 collezioni di dati allestite nel quadro della ricerca di informazioni giusta
 l’articolo 99 capoverso 2 LM non sono elencate nel registro delle collezioni di dati
-ai sensi dell’articolo 11a della legge federale del 19 giugno 19925 sulla protezione
+ai sensi dell’articolo 11a della legge federale del 19 giugno 19927 sulla protezione
 dei dati qualora ciò dovesse pregiudicare la ricerca di informazioni.
 
 2 Il SIEs informa in maniera generale l’Incaricato federale della protezione dei dati e
@@ -256,31 +262,39 @@ Art. 11
 caso a una ponderazione tra gli interessi delle fonti da proteggere e quelli dell’organo che richiede le informazioni.
 2 Sono fonti informative in particolare:
 
-5
-
-4
-
 a.
 
-le persone che comunicano al SIEs informazioni rilevanti in materia di protezione dello Stato o informazioni sensibili di altro genere;
+le persone che comunicano al SIEs informazioni sensibili;
 
 b.
 
-gli organi di sicurezza svizzeri ed esteri con i quali il SIEs collabora; e
-
-RS 235.1
-
-Servizio informazioni dell'esercito. O
+gli organi di sicurezza svizzeri ed esteri con i quali il SIEs collabora;
 
 c.
 
-510.291
+l’esplorazione radio;
 
-l’esplorazione radio.
+d.
+
+l’imagery intelligence (IMINT).8
 
 3 In occasione della ponderazione di cui al capoverso 1 devono essere osservati i
 
 principi seguenti:
+
+7
+8
+
+4
+
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4619).
+
+Servizio informazioni dell'esercito. O
+
+510.291
+
 a.
 
 l’identità delle persone la cui integrità fisica o psichica, oppure quella dei
@@ -293,12 +307,10 @@ l’identità degli organi di sicurezza esteri è tenuta segreta, salvo che:
 1. l’organo di sicurezza estero acconsenta alla comunicazione, oppure
 2. la comunicazione non pregiudichi il proseguimento della collaborazione con l’organo di sicurezza estero;
 
-c.
-
-per quanto concerne l’esplorazione radio, tutte le informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi sono tenute segrete,
-salvo che la loro comunicazione non pregiudichi l’adempimento del compito
-da parte del SIEs.
-
+c.9 per quanto concerne l’esplorazione radio e l’imagery intelligence, tutte le
+informazioni sull’infrastruttura, i mezzi tecnici impiegati e i metodi operativi
+sono tenute segrete, salvo che la loro comunicazione non pregiudichi
+l’adempimento del compito da parte del SIEs.
 4 Se il SIEs rifiuta la comunicazione, il DDPS emana una decisione impugnabile. Le
 
 controversie tra autorità sono risolte in via amichevole.
@@ -314,8 +326,8 @@ Principi
 1 Il SIEs assicura esso stesso un controllo della legalità del proprio operato.
 2 La vigilanza sul SIEs in virtù dell’articolo 99 capoverso 5 LM incombe all’Auto-
 
-rità di vigilanza indipendente sulle attività informative.6
-Art. 13 a 157
+rità di vigilanza indipendente sulle attività informative.10
+Art. 13 a 1511
 
 Sezione 8: Archiviazione
 Art. 16
@@ -325,13 +337,20 @@ Obbligo di archiviazione
 1 Il SIEs offre all’Archivio federale, per l’archiviazione, i dati non più necessari o
 
 destinati alla distruzione.
+2 ...12
 
-6
-7
+9
+10
+11
+12
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4619).
 Nuovo testo giusta il n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle
 attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
 Abrogati dal n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
+informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+Abrogato dal n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
 informative, con effetto dal 1° set. 2017 (RU 2017 4231).
 
 5
@@ -340,7 +359,6 @@ informative, con effetto dal 1° set. 2017 (RU 2017 4231).
 
 Organizzazione e amministrazione militare
 
-2 ...8
 3 Distrugge i dati considerati senza valore archivistico dall’Archivio federale. Sono
 
 fatte salve altre disposizioni legali in materia di distruzione di dati.
@@ -370,9 +388,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-8
-
 6
-
-Abrogato dal n. 4 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
-informative, con effetto dal 1° set. 2017 (RU 2017 4231).
