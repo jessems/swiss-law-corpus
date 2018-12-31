@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2018-12-08"
-source: "https://www.lexfind.ch/tolv/176024/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/176025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -405,7 +405,8 @@ s) l’accord à donner lors d’une autorisation pour un projet de construction
 habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988; (39)
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 u) la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
-v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
+v) les traitements, les indemnités alloués aux conseillers administratifs, maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de
+présence et indemnités alloués aux conseillers municipaux;(53)
 w) le statut du personnel communal et l’échelle des traitements et des salaires;
 x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif
 ou le maire de préaviser sur ces demandes;(10)
@@ -433,7 +434,7 @@ chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 199
 2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs
 localisés.(30)
 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
-a) les nominations des chefs de corps de sapeurs-pompiers volontaires; (54)
+a) les nominations des chefs de corps de sapeurs-pompiers volontaires; (55)
 b) la nomination des inspecteurs de bétail. (25)
 Art. 31 Ouverture de crédits extraordinaires
 Lorsque le conseil municipal prend des décisions qui impliquent des charges financières et que ces dernières ne sont pas couvertes par des crédits budgétaires, il doit ouvrir
@@ -482,8 +483,8 @@ validité de l’initiative.(44)
 contre la décision sur la validité de l’initiative. (40)
 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le
 cas échéant, être approuvé lors de la même séance.(40)
-4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40)
 
+4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40)
 5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
 Art. 36D(5) Acceptation
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se
@@ -553,6 +554,17 @@ Art. 47 Incompatibilités
 2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont propriétaires ou dans laquelle ils exercent une influence sensible, ni
 fournisseurs de la commune ou chargés de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent.(40)
 3 Un employé de l’administration communale ne peut revêtir la charge de conseiller administratif, de maire ou d’adjoint, sauf si le statut du personnel n’en dispose autrement.
+Art. 47A(53) Traitement et indemnités alloués aux magistrats communaux
+1 Le Conseil d’Etat fixe par voie réglementaire les bases de calcul du montant minimal impératif du traitement et des indemnités alloués aux magistrats communaux en distinguant :
+a) les maires des communes de moins de 3 000 habitants;
+b) les adjoints;
+c) les conseillers administratifs;
+d) les conseillers administratifs des communes de plus de 50 000 habitants;
+e) les conseillers administratifs de la Ville de Genève.
+2 Il édicte les règles impératives minimales relatives à :
+
+a) l’affiliation à un système de prévoyance professionnelle;
+b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse ou d’accident.
 
 Chapitre II Attributions
 Art. 48 Compétences du conseil administratif, du maire et des adjoints
@@ -563,7 +575,6 @@ b) de soumettre au conseil municipal les projets de délibération;
 c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant la délibération;
 d) de présenter au conseil municipal 2 semaines au moins avant la délibération, les comptes annuels de la commune dans leur intégralité; (49)
 e) de présenter au conseil municipal un rapport administratif annuel;
-
 f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition
 légale expresse; (12)
 g) d’exécuter les délibérations du conseil municipal;
@@ -591,7 +602,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité(53).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité(54).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -638,6 +649,7 @@ Art. 58 Adhésion
 La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
 Art. 59 Retrait
 La commune qui entend se retirer du groupement doit faire approuver sa décision par le conseil municipal.
+
 Art. 60 Dissolution
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
 2 La liquidation est faite par les organes du groupement.
@@ -648,7 +660,6 @@ Art. 61(46) Définition
 plusieurs politiques publiques déterminées ou de mettre en commun des moyens relevant de leurs compétences.
 2 Le nombre de communes pouvant former une communauté est illimité.
 3 Ne peuvent être membres d'une même communauté que des communes formant une région géographique bien délimitée et limitrophes.
-
 4 Vu sa situation exceptionnelle, la commune de Céligny peut demander à faire partie de la communauté de communes la plus proche.
 5 Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres formes de collaboration restant possible.
 Art. 62(46) Constitution et adhésion
@@ -718,6 +729,7 @@ Les dispositions comptables et sur le contrôle de la présente loi et de son r�
 Art. 73(46) Incompatibilités
 Les dispositions de l’article 47 sont applicables par analogie aux membres du conseil et du bureau.
 Art. 74(46) Retrait d'une commune
+
 1 La commune qui entend se retirer de la communauté doit faire approuver sa décision par une délibération du conseil municipal, prise à la majorité absolue des membres présents.
 2 Elle doit respecter les modalités prévues sur ce point dans les statuts.
 3 Elle reste responsable de sa part aux engagements pris par la communauté, dans la mesure prévue par les statuts.
@@ -727,7 +739,6 @@ délibérations, soumises au référendum, doivent également être approuvées 
 2 La dissolution peut être prononcée d'autorité par le Conseil d'Etat, notamment si la communauté ne remplit plus les buts ou les conditions prévus par la loi et les statuts.
 3 La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités prévues à cet effet dans les statuts.
 Art. 76(46) Responsabilité civile
-
 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable à la communauté.
 
 Chapitre III(46) Association des communes genevoises
@@ -794,6 +805,7 @@ Art. 88(46) Transmission des délibérations
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
+
 b) en violation des lois et règlements en vigueur.
 Art. 90(46) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
@@ -806,7 +818,6 @@ f) les projets de construction, de transformation ou de démolition d’immeuble
 g) l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
 h) la garantie financière accordée à des entreprises privées;
 i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :
-
 1° 50 000 francs dans les communes jusqu’à 3 000 habitants,
 2° 300 000 francs dans les communes de plus de 3 000 habitants,
 3° 1 000 000 de francs en Ville de Genève;
@@ -877,6 +888,7 @@ f) pour infraction grave aux lois et règlements.
 
 Titre VI Recours
 Art. 100 (49) Délibérations
+
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
@@ -887,7 +899,6 @@ personnel de l’administration cantonale, du pouvoir judiciaire et des établis
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
 Titre VII(49) Finances communales
-
 Chapitre I(49) Principes généraux
 Art. 102 (49) Buts
 Le présent chapitre doit permettre aux entités relevant de son champ d'application :
@@ -954,10 +965,10 @@ Art. 108 (49) Présentation des comptes annuels
 2 Le Conseil d'Etat fixe par voie réglementaire les éléments devant se trouver dans les comptes annuels, les règles sur la tenue des comptes, les règles d'amortissement et
 d'évaluation des biens et les indicateurs financiers.
 Art. 109 (49) Informations des départements
-Le département des finances et des ressources humaines (53), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et
+Le département des finances et des ressources humaines (54), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et
 financière nécessaires au bouclement des comptes.
-Art. 110 (49) Comptes tenus par le département des finances et des ressources humaines (53)
-1 Le département des finances et des ressources humaines (53) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de
+Art. 110 (49) Comptes tenus par le département des finances et des ressources humaines (54)
+1 Le département des finances et des ressources humaines (54) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de
 Genève.
 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 Art. 111 (49) Transmission au département
@@ -965,6 +976,7 @@ Art. 111 (49) Transmission au département
 2 Un exemplaire des comptes annuels, approuvé par le Conseil d'Etat ou le département, est remis à la commune pour être conservé dans ses archives.
 
 Chapitre III(49) Budget, crédits budgétaires et plan d'investissement
+
 Art. 112 (49) Présentation du budget
 1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget.
 2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits budgétaires et du plan d’investissement.
@@ -975,7 +987,6 @@ Art. 113 (49) Approbation du budget
 d'Etat fixe par voie réglementaire les règles d'application.
 4 Dans les communes de plus de 50 000 habitants, le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du
 Conseil d’Etat le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive
-
 voter un ou plusieurs douzièmes provisionnels.
 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
@@ -997,9 +1008,9 @@ jours qui suivent la notification de l’arrêté et doit être porté à l’or
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
 Art. 117 (49) Informations aux communes
-1 Le département des finances et des ressources humaines (53) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
+1 Le département des finances et des ressources humaines (54) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
 l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
-2 Le département et le département des finances et des ressources humaines (53) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+2 Le département et le département des finances et des ressources humaines (54) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 Art. 118 (49) Evaluation des recettes fiscales
 1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
 2 Aux fins de l’élaboration du budget, l’évaluation des recettes fiscales est du ressort exclusif du conseil administratif ou du maire et de ses adjoints.
@@ -1043,6 +1054,7 @@ b) la base légale repose sur le droit de rang supérieur, mais que celui-ci lai
 4 Les fonds formés par des legs ou donations de tiers avec conditions desdits tiers sont rattachés au capital de tiers.
 
 Chapitre VII(49) Disposition sur le contrôle et système de contrôle interne
+
 Art. 125 (49) Définition
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne, adopté par leur organe
 exécutif, adapté à leurs missions et à leur structure, sous réserve des dispositions particulières qui leur sont applicables.
@@ -1054,7 +1066,6 @@ c) gérer les risques découlant de l'activité de l'entité.
 escomptés.
 Art. 126 (49) Organe de révision
 1 Les comptes de la Ville de Genève sont vérifiés par son service du contrôle financier, qui doit avoir obtenu la reconnaissance « MCH2 ».
-
 2 Les comptes des autres communes doivent être contrôlés par une entreprise de révision agréée en tant qu’expert-réviseur conformément à l’article 4 de la loi fédérale sur l’agrément
 et la surveillance des réviseurs, du 16 décembre 2005, et ayant obtenu la reconnaissance « MCH2 ».
 3 L'entreprise de révision doit être indépendante au sens des normes et pratiques en vigueur.
@@ -1230,7 +1241,9 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 23.09.2016 19.11.2016
 52. n. : 30/4, 30/5, 33/3, 110/3
 17.03.2017 13.05.2017
-53. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2)
+53. n. : 47A; n.t. : 30/1v
+25.01.2018 01.01.2019
+54. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2)
 04.09.2018 04.09.2018
-54. n.t. : 30A/3a
+55. n.t. : 30A/3a
 12.10.2018 08.12.2018
