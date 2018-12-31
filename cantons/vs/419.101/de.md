@@ -3,1515 +3,555 @@ jurisdiction: "VS"
 number: "419.101"
 title: "Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/96917/de"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.101/versions/2565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19078"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.101
 
-Verordnung
-über Aufnahme und Grundausbildung an der
-Pädagogischen Hochschule
+Verordnung<br>über Aufnahme und Grundausbildung an der Pädagogischen Hochschule
+
 (VOPH)
-vom 14.08.2002 (Stand 01.09.2013)
+
+vom 14.08.2002 (Stand 01.09.2019)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 13 der Kantonsverfassung;
-eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen das Gesetz über die Höhere Pädagogische Lehranstalt vom 4.
-Oktober 1996;
+
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+
+eingesehen das Gesetz über die Höhere Pädagogische Lehranstalt vom 4. Oktober 1996;
+
 auf Antrag des Departements für Erziehung, Kultur und Sport,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Anwendungsbereich
+###### Art. 1 Anwendungsbereich
 
-Mit dieser Verordnung werden Aufnahme und Grundausbildung an der
-Pädagogischen Hochschule (PH) für angehende Lehrkräfte des Kindergartens und der Primarschule geregelt.
-1
+<sup>1</sup> Mit dieser Verordnung werden Aufnahme und Grundausbildung an der Pädagogischen Hochschule (PH) für angehende Lehrkräfte des Kindergartens und der Primarschule geregelt.
 
-Art. 2
+###### Art. 2 Ausbildungsdauer
 
-Ausbildungsdauer
+<sup>1</sup> Die Ausbildung wird in der Schule (an der PH) und in Form von Praktika im berufspraktischen Kontext (nachfolgend: Praktika) erteilt. Sie erstreckt sich in der Regel über sechs Semester, wovon zwei in der anderen Sprachregion des Kantons zu absolvieren sind. Die Bestimmungen betreffend die zweisprachige Ausbildung bleiben vorbehalten. \*
 
-Die Ausbildung wird in der Schule (an der PH) und in Form von Praktika
-im berufspraktischen Kontext (nachfolgend: Praktika) erteilt. Sie erstreckt
-sich in der Regel über sechs Semester, wovon zwei in der anderen Sprachregion des Kantons zu absolvieren sind. Die Bestimmungen betreffend die
-zweisprachige Ausbildung bleiben vorbehalten. *
-1
+<sup>2</sup> Die Studiendauer zur Erlangung eines Diploms darf zehn Semester nicht übersteigen. Ausnahmefälle bleiben vorbehalten. \*
 
-Die Studiendauer zur Erlangung eines Diploms darf zehn Semester nicht
-übersteigen. Ausnahmefälle bleiben vorbehalten. *
-2
+<sup>3</sup> Eine Beurlaubung von maximal 4 Semestern, während der ein Studierender nicht mehr an der PH eingeschrieben ist, können von der Direktion genehmigt werden. \*
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Unterrichtssprache
 
-1
+<sup>1</sup> Der Unterricht an der PH wird grundsätzlich in St-Maurice in Französisch und in Brig in Deutsch erteilt. \*
 
-419.101
-Eine Beurlaubung von maximal 4 Semestern, während der ein Studierender nicht mehr an der PH eingeschrieben ist, können von der Direktion genehmigt werden. *
-3
+###### Art. 4 \* Sprachausbildung beziehungsweise zweisprachige Ausbildung
 
-Art. 3
+<sup>1</sup> Die PH richtet besonderes Augenmerk auf die sprachlichen Kompetenzen ihrer Studierenden.
 
-Unterrichtssprache
+<sup>2</sup> Die PH kann eine zweisprachige Ausbildung anbieten; das auf Grund dieser Ausbildung verliehene Diplom enthält einen entsprechenden Vermerk.
 
-Der Unterricht an der PH wird grundsätzlich in St-Maurice in Französisch
-und in Brig in Deutsch erteilt. *
-1
+<sup>3</sup> Die PH erstellt Richtlinien für die sprachliche Ausbildung und die zweisprachige Ausbildung. Diese Richtlinien werden vom Departement genehmigt.
 
-Art. 4 *
+###### Art. 5 Ausschieben des Studienbeginns
 
-Sprachausbildung beziehungsweise zweisprachige Ausbildung
+<sup>1</sup> Wenn die Anzahl der zur Ausbildung Zugelassenen die verfügbaren Ausbildungsplätze übersteigt, insbesondere im Hinblick auf die Praktikumsplätze, kann die PH den Studienbeginn eines Teils der zugelassenen Kandidaten um ein Jahr ausschieben. \*
 
-Die PH richtet besonderes Augenmerk auf die sprachlichen Kompetenzen
-ihrer Studierenden.
-1
+<sup>2</sup> Die Aufnahmekommission legt Auswahlkriterien fest, wie insbesondere abgeschlossene Ausbildungsjahre auf dem Gebiet des Unterrichtswesens oder in verwandten Bereichen und/oder Erfahrungen im Erziehungsbereich, insbesondere in der Kinderbetreuung. \*
 
-Die PH kann eine zweisprachige Ausbildung anbieten; das auf Grund dieser Ausbildung verliehene Diplom enthält einen entsprechenden Vermerk.
-2
+<sup>3</sup> Die Bewerber, deren Ausbildungsbeginn ausgeschoben wurde, haben für das nächste Ausbildungsjahr Vorrang, sofern sie ihre Anmeldung schriftlich binnen der gesetzten Fristen aufrechterhalten. \*
 
-Die PH erstellt Richtlinien für die sprachliche Ausbildung und die zweisprachige Ausbildung. Diese Richtlinien werden vom Departement genehmigt.
-3
+###### Art. 6 Qualitätssicherung
 
-Art. 5
+<sup>1</sup> Die Direktion der PH führt ein Qualitätssicherungssystem.
 
-Ausschieben des Studienbeginns
+# 2 Zulassung zur Ausbildung
 
-Wenn die Anzahl der zur Ausbildung Zugelassenen die verfügbaren Ausbildungsplätze übersteigt, insbesondere im Hinblick auf die Praktikumsplätze, kann die PH den Studienbeginn eines Teils der zugelassenen Kandidaten um ein Jahr ausschieben. *
-1
+###### Art. 7 Bedingungen
 
-Die Aufnahmekommission legt Auswahlkriterien fest, wie insbesondere abgeschlossene Ausbildungsjahre auf dem Gebiet des Unterrichtswesens
-oder in verwandten Bereichen und/oder Erfahrungen im Erziehungsbereich,
-insbesondere in der Kinderbetreuung. *
-2
+<sup>1</sup> Der Bewerber meldet sich entsprechend den durch die PH erlassenen Fristen und Modalitäten an.
 
-Die Bewerber, deren Ausbildungsbeginn ausgeschoben wurde, haben für
-das nächste Ausbildungsjahr Vorrang, sofern sie ihre Anmeldung schriftlich
-binnen der gesetzten Fristen aufrechterhalten. *
-3
+<sup>2</sup> Die Zulassung zur Ausbildung ist abhängig:
 
-Art. 6
-1
+- a) von den erforderlichen Titeln oder anerkannten Äquivalenzen;
+- b) \* von der Analyse des Bewerbungsdossiers, dessen Kriterien im Bewerberleitfaden definiert sind;
+- c) \* vom Strafregisterauszug;
+- d) \* von einem eventuellen Aufnahmegespräch.
 
-2
+<sup>3</sup> Bei der Einreichung des Anmeldeantrags wird eine Anmeldegebühr, deren Betrag vom Staatsrat festgelegt wird, erhoben. \*
 
-Qualitätssicherung
+<sup>4</sup> Die Aufnahmebewerbung kann zwei Mal eingereicht werden, es sei denn ein Bewerber musste den Eintritt in die PH kraft Artikel 5 der vorliegenden Verordnung ausschieben. \*
 
-Die Direktion der PH führt ein Qualitätssicherungssystem.
+<sup>5</sup> Die PH gibt jährlich einen Bewerberleitfaden heraus. \*
 
-419.101
-2 Zulassung zur Ausbildung
-Art. 7
+<sup>6</sup> Der Bewerber, der an der PH-VS oder an einem anderen anerkannten EDK-Institut für Lehrpersonenausbildung definitiv nicht bestanden hat, kann nach einer Karenzzeit von 2 Jahren zur Ausbildung zugelassen werden. Die PH-VS erlässt Richtlinien, die die spezifischen Zulassungsbedingungen sowie die Modalitäten für die Wiederaufnahme des Studiums dieser Kandidaten regeln. \*
 
-Bedingungen
+###### Art. 8 Zulassung zur zweisprachigen Ausbildung
 
-Der Bewerber meldet sich entsprechend den durch die PH erlassenen
-Fristen und Modalitäten an.
-1
+<sup>1</sup> Die Zulassung zur zweisprachigen Ausbildung ist von den Resultaten eines Tests zur Ermittlung des Kenntnisstands in Sprache 1 und 2 abhängig. \*
 
-2
+<sup>2</sup> Die Direktion validiert den Einschreibungsstandort der Bewerber zur zweisprachigen Ausbildung, wobei die Abschlussprüfung in der zweiten Sprache stattfinden muss. \*
 
-Die Zulassung zur Ausbildung ist abhängig:
+###### Art. 9 Erworbene Titel
 
-a)
-von den erforderlichen Titeln oder anerkannten Äquivalenzen;
-b) * von der Analyse des Bewerbungsdossiers, dessen Kriterien im Bewerberleitfaden definiert sind;
-c) * vom Strafregisterauszug;
-d) * von einem eventuellen Aufnahmegespräch.
-Bei der Einreichung des Anmeldeantrags wird eine Anmeldegebühr, deren
-Betrag vom Staatsrat festgelegt wird, erhoben. *
-3
+<sup>1</sup> Die nach Artikel 7 erworbenen Titel sind:
 
-Die Aufnahmebewerbung kann zwei Mal eingereicht werden, es sei denn
-ein Bewerber musste den Eintritt in die PH kraft Artikel 5 der vorliegenden
-Verordnung ausschieben. *
-4
+- a) \* ein vom Bund anerkannter kantonaler oder eidgenössischer gymnasialer Maturitätsausweis oder ein vom Kanton Wallis oder der Konferenz der kantonalen Erziehungsdirektoren (EDK) als gleichwertig anerkannter Titel;
+- b) \* ein von der EDK anerkanntes Lehrdiplom;
+- c) \* ein Titel einer universitären Hochschule oder Fachhochschule;
+- d) \* eine Fachmaturität mit Spezialisierung Pädagogik, die vom Kanton Wallis erteilt oder von der EDK anerkannt ist;
+- e) \* eine Berufsmaturität mit bestandener Prüfung gemäss dem Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011;
+- f) \* ein ausländisches Zeugnis über eine allgemeinbildende Ausbildung der Sekundarstufe II, das an den schweizerischen Universitäten auf der Grundlage der jährlichen Bewertung ausländischer Vorbildungsnachweise der Rektorenkonferenz der Schweizer Universitäten (CRUS) und den Empfehlungen der CRUS für die Bewertung ausländischer Reifezeugnisse als zulässig anerkannt wird vom 7. September 2007;
+- g) \* eine vom Bund anerkannte Berufsmaturität;
+- h) \* ein nach einer anerkannten und mindestens dreijährigen Berufsausbildung erlangtes Diplom, gefolgt von einer beruflichen Tätigkeit von mindestens drei Jahren (Anstellungsgrad: 300%) ab der Erteilung des Titels.
 
-5
+<sup>2</sup> Die Inhaber eines der unter Buchstaben g) und h) des Absatzes 1 genannten Titel müssen zudem eine Aufnahmeprüfung bestehen, mit der überprüft werden soll, dass das allgemeinbildende Wissensniveau demjenigen entspricht, das im Rahmen der Fachmaturität, Spezialisierung Pädagogik, erworben wird. \*
 
-Die PH gibt jährlich einen Bewerberleitfaden heraus. *
+<sup>3</sup> Die Inhaber eines der Titel gemäss Buchstaben c und f des Absatzes 1 können einer Prüfung unterzogen werden, mit der überprüft werden soll, dass der Kenntnisstand in den zu unterrichtenden Fächern gleichwertig ist wie derjenige, der im Rahmen der Fachmaturität mit Spezialisierung Pädagogik erworben wird. \*
 
-Art. 8
+###### Art. 10 Aufnahmekommission
 
-Zulassung zur zweisprachigen Ausbildung
+<sup>1</sup> Der Staatsrat ernennt eine fünf Mitglieder umfassende Aufnahmekommission. Die Direktion der PH und das Departement sind darin vertreten. \*
 
-Die Zulassung zur zweisprachigen Ausbildung ist von den Resultaten eines Tests zur Ermittlung des Kenntnisstands in Sprache 1 und 2 abhängig. *
-1
+<sup>2</sup> Die Aufnahmekommission entscheidet unter Berücksichtigung der in Artikel 7 und 9 vorgesehenen Elemente über die Zulassung zur Ausbildung. \*
 
-Die Direktion validiert den Einschreibungsstandort der Bewerber zur zweisprachigen Ausbildung, wobei die Abschlussprüfung in der zweiten Sprache
-stattfinden muss. *
-2
+# 3 Probezeit \*
 
-Art. 9
-1
+###### Art. 11 \* Ablauf
 
-Erworbene Titel
+<sup>1</sup> Nach der Aufnahme gilt für die Bewerber eine Probezeit, die sich bis zum Ende des ersten Semesters läuft. \*
 
-Die nach Artikel 7 erworbenen Titel sind:
+<sup>2</sup> Die Probezeit dient zur Bewertung der Bewerber betreffend:
 
-a) * ein vom Bund anerkannter kantonaler oder eidgenössischer gymnasialer Maturitätsausweis oder ein vom Kanton Wallis oder der Konferenz der kantonalen Erziehungsdirektoren (EDK) als gleichwertig anerkannter Titel;
-b) * ein von der EDK anerkanntes Lehrdiplom;
-c) * ein Titel einer universitären Hochschule oder Fachhochschule;
-3
+- a) ihre Kompetenzen, die Vorbedingungen für die berufliche Ausbildung sind, wie von der PH auf der Grundlage der berufsethischen Kodizes für Lehrpersonen definiert;
+- b) ihre physische und psychische Eignung;
+- c) ihre Motivation für das Unterrichten;
+- d) ihre Fähigkeiten in der Unterrichtssprache und der Sprache 2.
 
-419.101
-d) * eine Fachmaturität mit Spezialisierung Pädagogik, die vom Kanton
-Wallis erteilt oder von der EDK anerkannt ist;
-e) * eine Berufsmaturität mit bestandener Prüfung gemäss dem Reglement der EDK über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011;
-f) * ein ausländisches Zeugnis über eine allgemeinbildende Ausbildung
-der Sekundarstufe II, das an den schweizerischen Universitäten auf
-der Grundlage der jährlichen Bewertung ausländischer Vorbildungsnachweise der Rektorenkonferenz der Schweizer Universitäten
-(CRUS) und den Empfehlungen der CRUS für die Bewertung ausländischer Reifezeugnisse als zulässig anerkannt wird vom 7. September 2007;
-g) * eine vom Bund anerkannte Berufsmaturität;
-h) * ein nach einer anerkannten und mindestens dreijährigen Berufsausbildung erlangtes Diplom, gefolgt von einer beruflichen Tätigkeit von
-mindestens drei Jahren (Anstellungsgrad: 300%) ab der Erteilung des
-Titels.
-Die Inhaber eines der unter Buchstaben g) und h) des Absatzes 1 genannten Titel müssen zudem eine Aufnahmeprüfung bestehen, mit der
-überprüft werden soll, dass das allgemeinbildende Wissensniveau demjenigen entspricht, das im Rahmen der Fachmaturität, Spezialisierung Pädagogik, erworben wird. *
-2
+<sup>3</sup> Die PH legt Richtlinien für die Probezeit fest. Diese werden vom Departement genehmigt.
 
-Die Inhaber eines der Titel gemäss Buchstaben c und f des Absatzes 1
-können einer Prüfung unterzogen werden, mit der überprüft werden soll,
-dass der Kenntnisstand in den zu unterrichtenden Fächern gleichwertig ist
-wie derjenige, der im Rahmen der Fachmaturität mit Spezialisierung Pädagogik erworben wird. *
-3
+###### Art. 12 \* …
 
-Art. 10
+# 4 Organisation der Ausbildung und Studienplan
 
-Aufnahmekommission
+###### Art. 13 Schuljahr
 
-Der Staatsrat ernennt eine fünf Mitglieder umfassende Aufnahmekommission. Die Direktion der PH und das Departement sind darin vertreten. *
-1
+<sup>1</sup> Das Ausbildungsprogramm umfasst zwei Semester, die dem universitären akademischen Kalender entsprechen. \*
 
-Die Aufnahmekommission entscheidet unter Berücksichtigung der in Artikel 7 und 9 vorgesehenen Elemente über die Zulassung zur Ausbildung. *
-2
+<sup>2</sup> Die Direktion der PH legt das Beginn- und Enddatum der Kurse im Einklang mit den Empfehlungen der interkantonalen Instanzen fest. \*
 
-4
+###### Art. 14 Ausbildungsbereiche
 
-419.101
-3 Probezeit *
-Art. 11 *
+<sup>1</sup> Das Unterrichtsprogramm, das in berufstheoretischer und praktischer Ausbildung aufgegliedert ist, umfasst folgende Bereiche:
 
-Ablauf
+- a) pädagogische, psychologische und soziologische Ausbildung;
+- b) Ausbildung in allgemeiner Didaktik und in Fachdidaktik;
+- c) fachwissenschaftliche Ausbildung;
+- d) Ausbildung in den musischen und kulturellen Fächern;
+- e) Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften.
 
-Nach der Aufnahme gilt für die Bewerber eine Probezeit, die sich bis zum
-Ende des ersten Semesters läuft. *
-1
+###### Art. 15 Ausbildungsarten
 
-2
+<sup>1</sup> Die Ausbildung verknüpft Theorie und Praxis sowie Lehre und Forschung. \*
 
-Die Probezeit dient zur Bewertung der Bewerber betreffend:
+<sup>2</sup> Die Ausbildung umfasst:
 
-a)
+- a) \* einen an der Schule zu erwerbenden Teil;
+- b) \* einen in Form von Praktika zu absolvierenden berufspraktischen Teil.
 
-b)
-c)
-d)
+<sup>3</sup> Die Anzahl der ECTS-Kreditpunkte entspricht den Normen gemäss dem Anerkennungsreglement der EDK. \*
 
-ihre Kompetenzen, die Vorbedingungen für die berufliche Ausbildung
-sind, wie von der PH auf der Grundlage der berufsethischen Kodizes
-für Lehrpersonen definiert;
-ihre physische und psychische Eignung;
-ihre Motivation für das Unterrichten;
-ihre Fähigkeiten in der Unterrichtssprache und der Sprache 2.
+<sup>4</sup> Die zweisprachige Ausbildung erfolgt zur Hälfte in der zweiten Sprache.
 
-Die PH legt Richtlinien für die Probezeit fest. Diese werden vom Departement genehmigt.
-3
+###### Art. 16 \* Praktika im berufspraktischen Kontext \*
 
-Art. 12 *
+<sup>1</sup> Die Organisation der Praktika im berufspraktischen Kontext (nachfolgend: Praktika) obliegt der PH, die spezifische Richtlinien hierzu erlässt. \*
 
-…
+<sup>2</sup> Die PH definiert die Ziele eines jeden Praktikums.
 
-4 Organisation der Ausbildung und Studienplan
-Art. 13
+<sup>3</sup> Sie erfolgen an/in verschiedenen Schulen und Schulklassen unter Betreuung einer zu diesem Zweck geschulten Lehrperson. \*
 
-Schuljahr
+<sup>4</sup> Während dieser Praktika wird der Auszubildende entsprechend den Weisungen und unter der Verantwortung der PH betreut und begleitet.
 
-Das Ausbildungsprogramm umfasst zwei Semester, die dem universitären
-akademischen Kalender entsprechen. *
-1
+###### Art. 17 \* Kreditierung/Lernnachweise für die Kurse und Praktika
 
-Die Direktion der PH legt das Beginn- und Enddatum der Kurse im Einklang mit den Empfehlungen der interkantonalen Instanzen fest. *
-2
+<sup>1</sup> Jeder Kurs und jedes Praktikum werden durch Kreditpunkte validiert.
 
-Art. 14
+<sup>2</sup> Der Kreditpunkt ist die Einheit, mit welcher das Arbeitsvolumen angegeben wird, das insbesondere durch die Teilnahme am Unterricht und den Praktika sowie die zugehörigen Aufgaben anfällt.
 
-Ausbildungsbereiche
+<sup>3</sup> Die Kurse werden im Einklang mit der ECTS-Norm kreditiert, das heisst von A bis F, wobei F für ungenügend steht.
 
-Das Unterrichtsprogramm, das in berufstheoretischer und praktischer
-Ausbildung aufgegliedert ist, umfasst folgende Bereiche:
-1
+<sup>4</sup> Die ECTS-Evaluierung für die Praktika lautet: erworben oder nicht erworben.
 
-a)
-b)
-c)
-d)
+###### Art. 18 Bewertung während des Studiums
 
-pädagogische, psychologische und soziologische Ausbildung;
-Ausbildung in allgemeiner Didaktik und in Fachdidaktik;
-fachwissenschaftliche Ausbildung;
-Ausbildung in den musischen und kulturellen Fächern;
+<sup>1</sup> Die Studierenden müssen während ihrer Ausbildung laufend Wissensnachweise (zu unterrichtendes, wissenschaftliches, fachliches und berufliches Wissen) sowie Nachweise über ihre sozialen und beruflichen Kompetenzen erbringen. \*
 
-5
+<sup>2</sup> Die Bewertungsmodalitäten für Kurse und Praktika unterliegen spezifischen Richtlinien, die von der PH erlassen werden. \*
 
-419.101
-e)
+<sup>3</sup> Um die Kreditpunkte eines Kurses oder eines Praktikums zu erhalten, müssen die Studierenden in der von der PH vorgesehenen Zeitspanne eine Mindestbewertung (E oder erhalten) erlangen. \*
 
-Einführung in die Forschungsarbeit auf dem Gebiet der Human- und
-Erziehungswissenschaften.
+<sup>4</sup> Studierende, welche die im vorangehenden Absatz festgelegten Bedingungen nicht erfüllen, sind befugt, ihre Arbeiten für den betreffenden Kurs oder das betreffende Praktikum ein zweites und letztes Mal zur Bewertung vorzulegen. In diesem Fall werden die Modalitäten und Fristen für eine neue Vorlage von der bei der PH für die Ausbildung beziehungsweise das Praktikum verantwortlichen Lehrperson festgelegt und der Direktion der PH mitgeteilt. \*
 
-Art. 15
+<sup>5</sup> Die Direktion der PH ist verantwortlich für die Verwaltung der Bewertungen. \*
 
-Ausbildungsarten
+<sup>6</sup> Im Falle eines Betrugs oder Betrugsversuchs und im Falle von Plagiat erhält der Studierende die Bewertung F in der Wertung für den Kurs oder das Praktikum. \*
 
-Die Ausbildung verknüpft Theorie und Praxis sowie Lehre und Forschung. *
-1
+###### Art. 19 Wahl des Abschlussvermerks
 
-2
+<sup>1</sup> Am Ende des ersten Semesters treffen die Studenten eine Vorwahl für die Optionen nach dem dritten Semester. Sie wählen zwischen ''Basisstufe'' (1. KG bis 2. Prim.) oder ''Primarstufe'' (3. bis 6. Prim.).
 
-Die Ausbildung umfasst:
+<sup>2</sup> Die definitive Wahl des Abschlusses erfolgt am Ende des zweiten Ausbildungssemesters.
 
-a) * einen an der Schule zu erwerbenden Teil;
-b) * einen in Form von Praktika zu absolvierenden berufspraktischen Teil.
-Die Anzahl der ECTS-Kreditpunkte entspricht den Normen gemäss dem
-Anerkennungsreglement der EDK. *
-3
+###### Art. 20 Diplomschlussarbeit
 
-4
+<sup>1</sup> Die PH legt die Modalitäten zur Einreichung der Diplomschlussarbeit fest.
 
-Die zweisprachige Ausbildung erfolgt zur Hälfte in der zweiten Sprache.
+<sup>2</sup> Im Rahmen des Kurses für die Begleitung der Diplomarbeit schlägt der Student das Thema der Diplomarbeit vor. \*
 
-Art. 16 *
+<sup>3</sup> Ein vom Studenten vorgeschlagener Betreuer begleitet die Vorbereitungs- und Durchführungsarbeiten der Diplomarbeit. \*
 
-Praktika im berufspraktischen Kontext *
+<sup>4</sup> … \*
 
-Die Organisation der Praktika im berufspraktischen Kontext (nachfolgend:
-Praktika) obliegt der PH, die spezifische Richtlinien hierzu erlässt. *
-1
+<sup>5</sup> Im Allgemeinen gründet die Schlussarbeit auf der Unterrichtserfahrung des Studenten. Er muss im ausgewählten Bereich die theoretischen Ansätze mit dem Klassenalltag konfrontieren.
 
-2
+###### Art. 21 \* Rahmenstudienplan
 
-Die PH definiert die Ziele eines jeden Praktikums.
+<sup>1</sup> Der Staatsrat definiert in einem Reglement den Rahmenstudienplan, der insbesondere festlegt:
 
-Sie erfolgen an/in verschiedenen Schulen und Schulklassen unter Betreuung einer zu diesem Zweck geschulten Lehrperson. *
-3
+- a) das Unterrichtsprogramm;
+- b) die unterrichtsspezifischen Berufsfelder;
+- c) die Organisation der Pflichtkurse, der Wahlkurse und der freiwilligen Kurse sowie der Praktika;
+- d) die Fristen betreffend die Hauptetappen zur Ausarbeitung der Diplomschlussarbeit;
+- e) die Kurse und Praktika pro Semester und die jeweilige Anzahl ECTS-Kreditpunkte.
 
-Während dieser Praktika wird der Auszubildende entsprechend den Weisungen und unter der Verantwortung der PH betreut und begleitet.
-4
+<sup>2</sup> …
 
-Art. 17 *
-1
+<sup>3</sup> …
 
-Kreditierung/Lernnachweise für die Kurse und Praktika
+<sup>4</sup> …
 
-Jeder Kurs und jedes Praktikum werden durch Kreditpunkte validiert.
+# 5 Schlussevaluation
 
-Der Kreditpunkt ist die Einheit, mit welcher das Arbeitsvolumen angegeben wird, das insbesondere durch die Teilnahme am Unterricht und den
-Praktika sowie die zugehörigen Aufgaben anfällt.
-2
+###### Art. 22 \* Abschlussprüfung - Bedingungen für das Bestehen der Prüfung
 
-Die Kurse werden im Einklang mit der ECTS-Norm kreditiert, das heisst
-von A bis F, wobei F für ungenügend steht.
-3
+<sup>1</sup> Die Abschlussprüfung umfasst folgende Elemente:
 
-Die ECTS-Evaluierung für die Praktika lautet: erworben oder nicht erworben.
-4
+- a) Annahme der Diplomschlussarbeit;
+- b) Bewertung des praktischen Unterrichts;
+- c) Kritische Präsentation des persönlichen Dossiers (Portfolio).
 
-6
+<sup>2</sup> Die Abschlussprüfung ist bestanden, wenn der Kandidat in allen unter Absatz 1 erwähnten Elementen mindestens die Bewertung genügend (E) erhalten hat.
 
-419.101
-Art. 18
+<sup>3</sup> Die Abschlussprüfung zur Erlangung des zweisprachigen Diploms erfolgt in der zweiten Sprache.
 
-Bewertung während des Studiums
+<sup>4</sup> Im Fall von Betrug oder Betrugsversuchen und im Fall von Plagiat erhält der Studierende die Bewertung F in der Wertung des Elements der betreffenden Abschlussprüfung. \*
 
-Die Studierenden müssen während ihrer Ausbildung laufend Wissensnachweise (zu unterrichtendes, wissenschaftliches, fachliches und berufliches Wissen) sowie Nachweise über ihre sozialen und beruflichen Kompetenzen erbringen. *
-1
+###### Art. 22a \* Zulassung zur Abschlussprüfung
 
-Die Bewertungsmodalitäten für Kurse und Praktika unterliegen spezifischen Richtlinien, die von der PH erlassen werden. *
-2
+<sup>1</sup> Um sich zur Abschlussprüfung zu stellen:
 
-Um die Kreditpunkte eines Kurses oder eines Praktikums zu erhalten,
-müssen die Studierenden in der von der PH vorgesehenen Zeitspanne eine
-Mindestbewertung (E oder erhalten) erlangen. *
-3
+- a) \* muss der Studierende sich binnen der von der PH festgelegten Fristen für die Prüfungsperiode zur Prüfung angemeldet haben;
+- b) \* muss der Studierende seine Diplomschlussarbeit binnen der von der PH festgelegten Fristen eingereicht haben;
+- c) \* muss die Diplomschlussarbeit vom verantwortlichen Betreuer gutgeheissen worden sein (formale Kriterien);
+- d) \* muss der Studierende alle im Studienplan vorgesehenen Kreditpunkte für die ersten fünf Semester vor Beginn von Semester 6 erreicht haben;
+- e) \* Falls Buchstaben c oder d des vorliegenden Artikels nicht erfüllt sind, wird der Studierende automatisch von der Abschlussprüfungsperiode abgemeldet. Diese Abmeldung wird nicht als Durchfallen erachtet.
 
-Studierende, welche die im vorangehenden Absatz festgelegten Bedingungen nicht erfüllen, sind befugt, ihre Arbeiten für den betreffenden Kurs
-oder das betreffende Praktikum ein zweites und letztes Mal zur Bewertung
-vorzulegen. In diesem Fall werden die Modalitäten und Fristen für eine
-neue Vorlage von der bei der PH für die Ausbildung beziehungsweise das
-Praktikum verantwortlichen Lehrperson festgelegt und der Direktion der PH
-mitgeteilt. *
-4
+<sup>2</sup> Wenn ein Studierender seine Diplomschlussarbeit nicht binnen der festgelegten Fristen nach einer Abmeldung von der Prüfungsperiode einreicht, erhält er ein F für seine Diplomschlussarbeit und wird vom Abschlussprüfungsverfahren abgemeldet. \*
 
-Die Direktion der PH ist verantwortlich für die Verwaltung der Bewertun gen. *
-5
+###### Art. 23 Wiederholen der Abschlussprüfung
 
-Im Falle eines Betrugs oder Betrugsversuchs und im Falle von Plagiat erhält der Studierende die Bewertung F in der Wertung für den Kurs oder das
-Praktikum. *
-6
+<sup>1</sup> Bei ungenügender Bewertung eines oder mehrerer Elemente der Abschlussprüfung (Art. 22 Abs. 2 Bst. a, b, c) ist die Prüfung spätestens vor Ende des nächsten Semesters zu wiederholen.
 
-Art. 19
+<sup>2</sup> Jedes Element der Abschlussprüfung kann nur einmal wiederholt werden. Ein zweiter Misserfolg hat den Ausschluss zur Folge.
 
-Wahl des Abschlussvermerks
+<sup>3</sup> … \*
 
-Am Ende des ersten Semesters treffen die Studenten eine Vorwahl für die
-Optionen nach dem dritten Semester. Sie wählen zwischen ''Basisstufe'' (1.
-KG bis 2. Prim.) oder ''Primarstufe'' (3. bis 6. Prim.).
-1
+###### Art. 24 Kommission der Prüfungsexperten
 
-Die definitive Wahl des Abschlusses erfolgt am Ende des zweiten Ausbildungssemesters.
-2
+<sup>1</sup> Die Kommissionen der Prüfungsexperten für die Bewertung des praktischen Unterrichts und der kritischen Präsentation des Portfolios sind zusammengesetzt aus:
 
-Art. 20
-1
+- a) \* einer Lehrperson der PH;
+- b) einem durch das Departement bestimmten Mitglied;
+- c) einer durch die PH bestimmten Praktikumslehrperson.
 
-Diplomschlussarbeit
+<sup>2</sup> Für die Bewertung der Diplomschlussarbeit setzen sich die Expertenkommissionen zusammen aus:
 
-Die PH legt die Modalitäten zur Einreichung der Diplomschlussarbeit fest.
+- a) dem verantwortlichen Betreuer für die Diplomschlussarbeiten;
+- b) einem von der PH bezeichneten Lektor;
+- c) einem externen, von der PH bezeichneten und vom Departement anerkannten Experten.
 
-Im Rahmen des Kurses für die Begleitung der Diplomarbeit schlägt der
-Student das Thema der Diplomarbeit vor. *
-2
+###### Art. 25 Anwesenheit Dritter bei den Prüfungen
 
-Ein vom Studenten vorgeschlagener Betreuer begleitet die Vorbereitungsund Durchführungsarbeiten der Diplomarbeit. *
-3
+<sup>1</sup> Neben den Mitgliedern der Expertenkommission können an den Prüfungen ein Mitglied der Schulleitung der PH, ein Vertreter des Departement und ein/oder Vertreter der EDK teilnehmen.
 
-7
+###### Art. 26 Prüfungskommission
 
-419.101
-4
+<sup>1</sup> Der Staatsrat ernennt die Mitglieder der Prüfungskommission; sie setzt sich wie folgt zusammen:
 
-…*
+- a) ein Vertreter der Schulleitung der PH;
+- b) ein Vertreter des Departement;
+- c) eine Praktikumslehrperson;
+- d) ein Vertreter einer anderen PH;
+- e) ein Schuldirektor einer obligatorischen Schule.
 
-Im Allgemeinen gründet die Schlussarbeit auf der Unterrichtserfahrung
-des Studenten. Er muss im ausgewählten Bereich die theoretischen Ansätze mit dem Klassenalltag konfrontieren.
-5
+<sup>2</sup> Der Kommission obliegt namentlich die Behandlung aller Aufgaben im Zusammenhang mit der Schlussprüfung. Sie wacht vor allem über die Anwendung eines einheitlichen Bewertungsverfahrens und den regulären Ablauf der Prüfungen.
 
-Art. 21 *
+<sup>3</sup> Sie allein ist befugt, nach Anhörung der betroffenen Expertenkommission, eine Bewertung abzuändern.
 
-Rahmenstudienplan
+# 6 Diplome
 
-Der Staatsrat definiert in einem Reglement den Rahmenstudienplan, der
-insbesondere festlegt:
-1
+###### Art. 27 Verliehene Diplome
 
-a)
-b)
-c)
-d)
-e)
-2
+<sup>1</sup> Ein Unterrichtsdiplom, entsprechend den Bestimmungen der EDK, wird dem Studierenden nach Bestehen der Abschlussprüfung vom Departement verliehen. Das Diplom trägt den Titel ''Lehrdiplom für die Vorschulstufe und die Primarstufe'' und ist gültig für das Unterrichten auf der Kindergarten- und Primarstufe (1. KG bis 6. Prim). \*
 
-…
+- a) \* …
+- b) \* …
 
-3
+<sup>2</sup> Der Vermerk ''zweisprachig'' wird denjenigen Studenten im Diplom angefügt, welche die in Artikel 22 vorgesehenen Bedingungen erfüllen. Ist lediglich die Zweisprachigkeit nicht ausreichend, wird im verliehenen Diplom der vorerwähnte Vermerk nicht angebracht.
 
-…
+###### Art. 28 \* …
 
-4
+# 7 Studenten
 
-…
+###### Art. 29 Mentor
 
-das Unterrichtsprogramm;
-die unterrichtsspezifischen Berufsfelder;
-die Organisation der Pflichtkurse, der Wahlkurse und der freiwilligen
-Kurse sowie der Praktika;
-die Fristen betreffend die Hauptetappen zur Ausarbeitung der Diplomschlussarbeit;
-die Kurse und Praktika pro Semester und die jeweilige Anzahl ECTSKreditpunkte.
+<sup>1</sup> Ab Beginn der Ausbildung wird der Student von einem Mentor betreut und begleitet; er unterstützt und berät ihn während der gesamten Ausbildungszeit.
 
-5 Schlussevaluation
-Art. 22 *
-1
+<sup>2</sup> Der Mentor jedes Studenten wird von der Schulleitung der PH zugeteilt.
 
-Abschlussprüfung - Bedingungen für das Bestehen der Prüfung
+###### Art. 30 Persönliches Dossier/Portfolio
 
-Die Abschlussprüfung umfasst folgende Elemente:
+<sup>1</sup> Die PH übergibt zu Beginn der Ausbildung jedem Studenten ein ihn über die gesamte Ausbildungszeit begleitendes Portfolio. Dieses Dokument gibt Auskunft über die während der Ausbildung erarbeiteten und entwickelten Fähigkeiten und Kompetenzen sowie über die erzielte Bewertung für jedes Lernmodul.
 
-a)
-b)
-c)
+<sup>2</sup> Das Portfolio bestätigt, dass der Student im Verlauf seines Studiums die gesamten erforderlichen Kreditpunkte und Bewertungen erhalten hat.
 
-Annahme der Diplomschlussarbeit;
-Bewertung des praktischen Unterrichts;
-Kritische Präsentation des persönlichen Dossiers (Portfolio).
+<sup>3</sup> Über die Grundausbildung hinaus kann das Portfolio namentlich im Rahmen der Zusatzaus- und Weiterbildung als Nachweisdokument für später erworbene Kompetenzen dienen.
 
-Die Abschlussprüfung ist bestanden, wenn der Kandidat in allen unter Absatz 1 erwähnten Elementen mindestens die Bewertung genügend (E) erhalten hat.
-2
+###### Art. 31 Verpflichtungen
 
-Die Abschlussprüfung zur Erlangung des zweisprachigen Diploms erfolgt
-in der zweiten Sprache.
-3
+<sup>1</sup> Der an die PH aufgenommene Student verpflichtet sich, die Reglemente und internen Weisungen der Schule zu respektieren.
 
-8
+<sup>2</sup> Die Möglichkeiten des Ferienbezugs ausserhalb des Schulplanes und die Sanktionen gegen Fehlverhalten werden im Reglement festgelegt. Diese Sanktionen können bis zum Ausschluss von der Schule führen.
 
-419.101
-Im Fall von Betrug oder Betrugsversuchen und im Fall von Plagiat erhält
-der Studierende die Bewertung F in der Wertung des Elements der betreffenden Abschlussprüfung. *
-4
+###### Art. 32 Präsenz
 
-Art. 22a * Zulassung zur Abschlussprüfung
-1
+<sup>1</sup> Die Anwesenheit zu dem vom Studienplan vorgesehenem Unterricht und den Praktika ist obligatorisch.
 
-Um sich zur Abschlussprüfung zu stellen:
+<sup>2</sup> Studenten, die auf Grund eines Dossiers die im Rahmen des Moduls vermittelten und als gleichwertig anerkannten Kenntnisse oder Fähigkeiten nachweisen, können von der Schulleitung der PH vom entsprechenden Lehrgang befreit werden.
 
-a) * muss der Studierende sich binnen der von der PH festgelegten Fristen für die Prüfungsperiode zur Prüfung angemeldet haben;
-b) * muss der Studierende seine Diplomschlussarbeit binnen der von der
-PH festgelegten Fristen eingereicht haben;
-c) * muss die Diplomschlussarbeit vom verantwortlichen Betreuer gutgeheissen worden sein (formale Kriterien);
-d) * muss der Studierende alle im Studienplan vorgesehenen Kreditpunkte
-für die ersten fünf Semester vor Beginn von Semester 6 erreicht haben;
-e) * Falls Buchstaben c oder d des vorliegenden Artikels nicht erfüllt sind,
-wird der Studierende automatisch von der Abschlussprüfungsperiode
-abgemeldet. Diese Abmeldung wird nicht als Durchfallen erachtet.
-Wenn ein Studierender seine Diplomschlussarbeit nicht binnen der festgelegten Fristen nach einer Abmeldung von der Prüfungsperiode einreicht, erhält er ein F für seine Diplomschlussarbeit und wird vom Abschlussprüfungsverfahren abgemeldet. *
-2
+# 8 Praktikumslehrpersonen
 
-Art. 23
+###### Art. 33 Ausbildung
 
-Wiederholen der Abschlussprüfung
+<sup>1</sup> Die PH stellt regelmässig den Bedarf an Praktikumslehrpersonen fest. Sie bestimmt die Anzahl der Zugelassenen sowie den Zeitpunkt der Ausbildung.
 
-Bei ungenügender Bewertung eines oder mehrerer Elemente der Abschlussprüfung (Art. 22 Abs. 2 Bst. a, b, c) ist die Prüfung spätestens vor
-Ende des nächsten Semesters zu wiederholen.
-1
+<sup>2</sup> Die PH erteilt die für den Auftrag der Praktikumslehrperson notwendige Aus- und Weiterbildung. Über allfällige Äquivalenzen befindet die Schulleitung auf Grund der jeweils vorgelegten Unterlagen.
 
-Jedes Element der Abschlussprüfung kann nur einmal wiederholt werden.
-Ein zweiter Misserfolg hat den Ausschluss zur Folge.
-2
+<sup>3</sup> Am Ende der Grundausbildung wird denjenigen, die den gestellten Anforderungen genügen, eine entsprechende Bestätigung ausgestellt.
 
-Im Falle eines zweiten Misserfolgs kann das Departement - falls das Abschlusspraktikum mit einem "erworben" im Sinne von Artikel 17 Absatz 3
-abgeschlossen wurde - auf Antrag der betroffenen Person dieser eine temporäre und auf Teilzeitbeschäftigung beschränkte Lehrermächtigung erteilen, die innerhalb des Kantons gilt. Diese Ermächtigung wird an Bedingungen geknüpft; namentlich muss eine Spezialausbildung absolviert werden.
-Das Departement legt die einzelnen Elemente des Verfahrens in Weisungen fest und kann die Zulassung beschränken. *
-3
+<sup>4</sup> Ein Zertifikat als Praktikumslehrperson wird nach drei Jahren Erfahrung jenen Personen ausgestellt, die das gesamte Fortbildungsprogramm für Praktikumslehrpersonen absolviert und den Abschlusstest bestanden haben.
 
-9
+###### Art. 34 Zulassung
 
-419.101
-Art. 24
+<sup>1</sup> Als Praktikumslehrperson zugelassen werden können Lehrkräfte, die:
 
-Kommission der Prüfungsexperten
+- a) Inhaber eines offiziellen Unterrichtstitels sind;
+- b) mindestens über eine 3-jährige Berufserfahrung verfügen;
+- c) regelmässige Fort- und Weiterbildung betrieben haben.
 
-Die Kommissionen der Prüfungsexperten für die Bewertung des praktischen Unterrichts und der kritischen Präsentation des Portfolios sind zusammengesetzt aus:
-1
+<sup>2</sup> Zusätzlich muss die Zustimmung der Wahlbehörde sowohl für die Ausbildung wie für die Aufnahme der Praktikanten vorliegen.
 
-a) * einer Lehrperson der PH;
-b)
-einem durch das Departement bestimmten Mitglied;
-c)
-einer durch die PH bestimmten Praktikumslehrperson.
-Für die Bewertung der Diplomschlussarbeit setzen sich die Expertenkom missionen zusammen aus:
-2
+###### Art. 35 Auftrag
 
-a)
-b)
-c)
+<sup>1</sup> Die Praktikumslehrpersonen sind Beauftragte der PH. Ihren Ausbildungs- (Praktika) und Evaluationsauftrag (Probezeit) erfüllen sie im Einklang mit den durch die PH festgelegten Zielsetzungen und in Partnerschaft mit ihr und ihren Vertretern für die Praktika.
 
-dem verantwortlichen Betreuer für die Diplomschlussarbeiten;
-einem von der PH bezeichneten Lektor;
-einem externen, von der PH bezeichneten und vom Departement anerkannten Experten.
+<sup>2</sup> Am Ende jedes Praktikums erstellt die Praktikumslehrperson der PH einen Bericht.
 
-Art. 25
+<sup>3</sup> Über ihren Evaluations- und Bildungsauftrag hinaus können Praktikumslehrpersonen als Prüfungsexperten beigezogen werden.
 
-Anwesenheit Dritter bei den Prüfungen
+###### Art. 36 Unterrichtskosten
 
-Neben den Mitgliedern der Expertenkommission können an den Prüfungen ein Mitglied der Schulleitung der PH, ein Vertreter des Departement
-und ein/oder Vertreter der EDK teilnehmen.
-1
+<sup>1</sup> Die Kosten des durch die PH erteilten Unterrichts für die Praktikumslehrpersonen gehen zu Lasten des Kantons. Gleiches gilt für die erforderlichen Stellvertretungen.
 
-Art. 26
+<sup>2</sup> Die Praktikumslehrperson ist während drei Jahren in der Regel für sieben Wochen pro Schuljahr gehalten, Praktikanten anzunehmen. Erfüllt sie diese Verpflichtung nicht vollständig, hat sie sich nachträglich nach Anteil der Nichterfüllung an den Ausbildungskosten zu beteiligen. Besondere Fälle bleiben vorbehalten.
 
-Prüfungskommission
+###### Art. 37 Vertrag
 
-Der Staatsrat ernennt die Mitglieder der Prüfungskommission; sie setzt
-sich wie folgt zusammen:
-1
+<sup>1</sup> Jedes Praktikum bildet Gegenstand eines Vertrages zwischen PH und der betroffenen Praktikumslehrperson. Die Entlohnung erfolgt entsprechend dem vom Staatsrat festgelegten Tarif.
 
-a)
-b)
-c)
-d)
-e)
+# 9 Schlussbestimmungen
 
-ein Vertreter der Schulleitung der PH;
-ein Vertreter des Departement;
-eine Praktikumslehrperson;
-ein Vertreter einer anderen PH;
-ein Schuldirektor einer obligatorischen Schule.
+###### Art. 38 Übernahme von Auslagen
 
-Der Kommission obliegt namentlich die Behandlung aller Aufgaben im Zusammenhang mit der Schlussprüfung. Sie wacht vor allem über die Anwendung eines einheitlichen Bewertungsverfahrens und den regulären Ablauf
-der Prüfungen.
-2
+<sup>1</sup> Die Auslagen der Vertreter der PH für den Besuch der Praktikanten werden durch den Staat entsprechend den Bestimmungen über Spesenentschädigung übernommen.
 
-Sie allein ist befugt, nach Anhörung der betroffenen Expertenkommission,
-eine Bewertung abzuändern.
-3
+###### Art. 39 Streitigkeiten
 
-10
+<sup>1</sup> Streitigkeiten, die in Anwendung dieser Verordnung entstehen können, werden vom Staatsrat entschieden.
 
-419.101
-6 Diplome
-Art. 27
+<sup>2</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Verliehene Diplome
+###### Art. 40 Inkrafttreten
 
-Ein Unterrichtsdiplom, entsprechend den Bestimmungen der EDK, wird
-dem Studierenden nach Bestehen der Abschlussprüfung vom Departement
-verliehen. Das Diplom trägt den Titel ''Lehrdiplom für die Vorschulstufe und
-die Primarstufe'' und ist gültig für das Unterrichten auf der Kindergartenund Primarstufe (1. KG bis 6. Prim). *
-1
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht, um rückwirkend auf den 24. September 2001 in Kraft zu treten.
 
-a) * …
-b) * …
-Der Vermerk ''zweisprachig'' wird denjenigen Studenten im Diplom angefügt, welche die in Artikel 22 vorgesehenen Bedingungen erfüllen. Ist lediglich die Zweisprachigkeit nicht ausreichend, wird im verliehenen Diplom der
-vorerwähnte Vermerk nicht angebracht.
-2
+CSW BO/Abl. 35/2002
 
-Art. 28 *
+# Änderungstabelle - Nach Beschluss
 
-…
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.08.2002 | 24.09.2001 | Erlass | Erstfassung | BO/Abl. 35/2002 |
+| 28.04.2004 | 01.09.2003 | Art. 11 Abs. 1 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 16 | Titel geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 16 Abs. 1 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 16 Abs. 3 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 18 Abs. 3 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 18 Abs. 4 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 20 Abs. 2 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 20 Abs. 3 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 20 Abs. 4 | aufgehoben | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 22 | totalrevidiert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 22a | eingefügt | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 24 Abs. 1, a) | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 27 Abs. 1 | geändert | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 27 Abs. 1, a) | aufgehoben | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 27 Abs. 1, b) | aufgehoben | BO/Abl. 19/2004 |
+| 28.04.2004 | 01.09.2003 | Art. 28 | aufgehoben | BO/Abl. 19/2004 |
+| 14.08.2013 | 01.09.2013 | Art. 2 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 2 Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 2 Abs. 3 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 3 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 4 | totalrevidiert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 5 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 5 Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 5 Abs. 3 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 2, b) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 2, c) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 2, d) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 3 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 4 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 7 Abs. 5 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 8 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 8 Abs. 2 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, a) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, b) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, c) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, d) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, e) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, f) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, g) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 1, h) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 9 Abs. 3 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 10 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 10 Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Titel 3 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 11 | totalrevidiert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 12 | aufgehoben | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 13 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 13 Abs. 2 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 15 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 15 Abs. 2, a) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 15 Abs. 2, b) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 15 Abs. 3 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 16 | totalrevidiert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 17 | totalrevidiert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 1 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 3 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 4 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 5 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 18 Abs. 6 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 21 | totalrevidiert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22 Abs. 4 | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, a) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, b) | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, c) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, d) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 1, e) | eingefügt | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 22a Abs. 2 | geändert | BO/Abl. 35/2013 |
+| 14.08.2013 | 01.09.2013 | Art. 23 Abs. 3 | eingefügt | BO/Abl. 35/2013 |
+| 02.10.2019 | 01.09.2019 | Art. 7 Abs. 6 | eingefügt | RO/AGS 2019-084 |
+| 02.10.2019 | 01.09.2019 | Art. 23 Abs. 3 | aufgehoben | RO/AGS 2019-084 |
 
-7 Studenten
-Art. 29
+# Änderungstabelle - Nach Artikel
 
-Mentor
-
-Ab Beginn der Ausbildung wird der Student von einem Mentor betreut und
-begleitet; er unterstützt und berät ihn während der gesamten Ausbildungszeit.
-1
-
-2
-
-Der Mentor jedes Studenten wird von der Schulleitung der PH zugeteilt.
-
-Art. 30
-
-Persönliches Dossier/Portfolio
-
-Die PH übergibt zu Beginn der Ausbildung jedem Studenten ein ihn über
-die gesamte Ausbildungszeit begleitendes Portfolio. Dieses Dokument gibt
-Auskunft über die während der Ausbildung erarbeiteten und entwickelten
-Fähigkeiten und Kompetenzen sowie über die erzielte Bewertung für jedes
-Lernmodul.
-1
-
-Das Portfolio bestätigt, dass der Student im Verlauf seines Studiums die
-gesamten erforderlichen Kreditpunkte und Bewertungen erhalten hat.
-2
-
-11
-
-419.101
-Über die Grundausbildung hinaus kann das Portfolio namentlich im Rahmen der Zusatzaus- und Weiterbildung als Nachweisdokument für später
-erworbene Kompetenzen dienen.
-3
-
-Art. 31
-
-Verpflichtungen
-
-Der an die PH aufgenommene Student verpflichtet sich, die Reglemente
-und internen Weisungen der Schule zu respektieren.
-1
-
-Die Möglichkeiten des Ferienbezugs ausserhalb des Schulplanes und die
-Sanktionen gegen Fehlverhalten werden im Reglement festgelegt. Diese
-Sanktionen können bis zum Ausschluss von der Schule führen.
-2
-
-Art. 32
-
-Präsenz
-
-Die Anwesenheit zu dem vom Studienplan vorgesehenem Unterricht und
-den Praktika ist obligatorisch.
-1
-
-Studenten, die auf Grund eines Dossiers die im Rahmen des Moduls vermittelten und als gleichwertig anerkannten Kenntnisse oder Fähigkeiten
-nachweisen, können von der Schulleitung der PH vom entsprechenden
-Lehrgang befreit werden.
-2
-
-8 Praktikumslehrpersonen
-Art. 33
-
-Ausbildung
-
-Die PH stellt regelmässig den Bedarf an Praktikumslehrpersonen fest. Sie
-bestimmt die Anzahl der Zugelassenen sowie den Zeitpunkt der Ausbildung.
-1
-
-Die PH erteilt die für den Auftrag der Praktikumslehrperson notwendige
-Aus- und Weiterbildung. Über allfällige Äquivalenzen befindet die Schulleitung auf Grund der jeweils vorgelegten Unterlagen.
-2
-
-Am Ende der Grundausbildung wird denjenigen, die den gestellten Anforderungen genügen, eine entsprechende Bestätigung ausgestellt.
-3
-
-Ein Zertifikat als Praktikumslehrperson wird nach drei Jahren Erfahrung
-jenen Personen ausgestellt, die das gesamte Fortbildungsprogramm für
-Praktikumslehrpersonen absolviert und den Abschlusstest bestanden haben.
-4
-
-12
-
-419.101
-Art. 34
-1
-
-Zulassung
-
-Als Praktikumslehrperson zugelassen werden können Lehrkräfte, die:
-
-a)
-b)
-c)
-
-Inhaber eines offiziellen Unterrichtstitels sind;
-mindestens über eine 3-jährige Berufserfahrung verfügen;
-regelmässige Fort- und Weiterbildung betrieben haben.
-
-Zusätzlich muss die Zustimmung der Wahlbehörde sowohl für die Ausbildung wie für die Aufnahme der Praktikanten vorliegen.
-2
-
-Art. 35
-
-Auftrag
-
-Die Praktikumslehrpersonen sind Beauftragte der PH. Ihren Ausbildungs(Praktika) und Evaluationsauftrag (Probezeit) erfüllen sie im Einklang mit
-den durch die PH festgelegten Zielsetzungen und in Partnerschaft mit ihr
-und ihren Vertretern für die Praktika.
-1
-
-Am Ende jedes Praktikums erstellt die Praktikumslehrperson der PH einen
-Bericht.
-2
-
-Über ihren Evaluations- und Bildungsauftrag hinaus können Praktikumslehrpersonen als Prüfungsexperten beigezogen werden.
-3
-
-Art. 36
-
-Unterrichtskosten
-
-Die Kosten des durch die PH erteilten Unterrichts für die Praktikumslehrpersonen gehen zu Lasten des Kantons. Gleiches gilt für die erforderlichen
-Stellvertretungen.
-1
-
-Die Praktikumslehrperson ist während drei Jahren in der Regel für sieben
-Wochen pro Schuljahr gehalten, Praktikanten anzunehmen. Erfüllt sie diese
-Verpflichtung nicht vollständig, hat sie sich nachträglich nach Anteil der
-Nichterfüllung an den Ausbildungskosten zu beteiligen. Besondere Fälle
-bleiben vorbehalten.
-2
-
-Art. 37
-
-Vertrag
-
-Jedes Praktikum bildet Gegenstand eines Vertrages zwischen PH und der
-betroffenen Praktikumslehrperson. Die Entlohnung erfolgt entsprechend
-dem vom Staatsrat festgelegten Tarif.
-1
-
-13
-
-419.101
-9 Schlussbestimmungen
-Art. 38
-
-Übernahme von Auslagen
-
-Die Auslagen der Vertreter der PH für den Besuch der Praktikanten werden durch den Staat entsprechend den Bestimmungen über Spesenentschädigung übernommen.
-1
-
-Art. 39
-
-Streitigkeiten
-
-Streitigkeiten, die in Anwendung dieser Verordnung entstehen können,
-werden vom Staatsrat entschieden.
-1
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-2
-
-Art. 40
-
-Inkrafttreten
-
-Diese Verordnung wird im Amtsblatt veröffentlicht, um rückwirkend auf
-den 24. September 2001 in Kraft zu treten.
-1
-
-14
-
-419.101
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.08.2002
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-
-Inkrafttreten
-24.09.2001
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-
-Element
-Erlass
-Art. 11 Abs. 1
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 3
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 4
-Art. 22
-Art. 22a
-Art. 24 Abs. 1, a)
-Art. 27 Abs. 1
-Art. 27 Abs. 1, a)
-Art. 27 Abs. 1, b)
-Art. 28
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3 Abs. 1
-Art. 4
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 7 Abs. 2, b)
-Art. 7 Abs. 2, c)
-Art. 7 Abs. 2, d)
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 9 Abs. 1, a)
-Art. 9 Abs. 1, b)
-Art. 9 Abs. 1, c)
-Art. 9 Abs. 1, d)
-Art. 9 Abs. 1, e)
-Art. 9 Abs. 1, f)
-Art. 9 Abs. 1, g)
-Art. 9 Abs. 1, h)
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Titel 3
-Art. 11
-Art. 12
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 15 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-eingefügt
-geändert
-
-Quelle Publikation
-BO/Abl. 35/2002
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-
-15
-
-419.101
-Beschluss
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-
-16
-
-Inkrafttreten
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-
-Element
-Art. 15 Abs. 2, a)
-Art. 15 Abs. 2, b)
-Art. 15 Abs. 3
-Art. 16
-Art. 17
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-Art. 18 Abs. 6
-Art. 21
-Art. 22 Abs. 4
-Art. 22a Abs. 1, a)
-Art. 22a Abs. 1, b)
-Art. 22a Abs. 1, c)
-Art. 22a Abs. 1, d)
-Art. 22a Abs. 1, e)
-Art. 22a Abs. 2
-Art. 23 Abs. 3
-
-Änderung
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-
-419.101
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3 Abs. 1
-Art. 4
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 7 Abs. 2, b)
-Art. 7 Abs. 2, c)
-Art. 7 Abs. 2, d)
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 9 Abs. 1, a)
-Art. 9 Abs. 1, b)
-Art. 9 Abs. 1, c)
-Art. 9 Abs. 1, d)
-Art. 9 Abs. 1, e)
-Art. 9 Abs. 1, f)
-Art. 9 Abs. 1, g)
-Art. 9 Abs. 1, h)
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Titel 3
-Art. 11
-Art. 11 Abs. 1
-Art. 12
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 15 Abs. 1
-Art. 15 Abs. 2, a)
-Art. 15 Abs. 2, b)
-Art. 15 Abs. 3
-Art. 16
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 3
-Art. 17
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-
-Beschluss
-14.08.2002
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-28.04.2004
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-28.04.2004
-14.08.2013
-28.04.2004
-28.04.2004
-14.08.2013
-14.08.2013
-14.08.2013
-28.04.2004
-14.08.2013
-28.04.2004
-14.08.2013
-14.08.2013
-
-Inkrafttreten
-24.09.2001
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2003
-01.09.2003
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 35/2002
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-
-17
-
-419.101
-Element
-Art. 18 Abs. 6
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 4
-Art. 21
-Art. 22
-Art. 22 Abs. 4
-Art. 22a
-Art. 22a Abs. 1, a)
-Art. 22a Abs. 1, b)
-Art. 22a Abs. 1, c)
-Art. 22a Abs. 1, d)
-Art. 22a Abs. 1, e)
-Art. 22a Abs. 2
-Art. 23 Abs. 3
-Art. 24 Abs. 1, a)
-Art. 27 Abs. 1
-Art. 27 Abs. 1, a)
-Art. 27 Abs. 1, b)
-Art. 28
-
-18
-
-Beschluss
-14.08.2013
-28.04.2004
-28.04.2004
-28.04.2004
-14.08.2013
-28.04.2004
-14.08.2013
-28.04.2004
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-14.08.2013
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-28.04.2004
-
-Inkrafttreten
-01.09.2013
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2003
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-
-Änderung
-eingefügt
-geändert
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 35/2013
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
-BO/Abl. 19/2004
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.08.2002 | 24.09.2001 | Erstfassung | BO/Abl. 35/2002 |
+| Art. 2 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 2 Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 2 Abs. 3 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 3 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 4 | 14.08.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 35/2013 |
+| Art. 5 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 5 Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 5 Abs. 3 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 7 Abs. 2, b) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 7 Abs. 2, c) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 7 Abs. 2, d) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 7 Abs. 3 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 7 Abs. 4 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 7 Abs. 5 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 7 Abs. 6 | 02.10.2019 | 01.09.2019 | eingefügt | RO/AGS 2019-084 |
+| Art. 8 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 8 Abs. 2 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, a) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, b) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, c) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, d) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, e) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, f) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, g) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 1, h) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 9 Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 9 Abs. 3 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 10 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 10 Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Titel 3 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 11 | 14.08.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 35/2013 |
+| Art. 11 Abs. 1 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 12 | 14.08.2013 | 01.09.2013 | aufgehoben | BO/Abl. 35/2013 |
+| Art. 13 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 13 Abs. 2 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 15 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 15 Abs. 2, a) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 15 Abs. 2, b) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 15 Abs. 3 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 16 | 28.04.2004 | 01.09.2003 | Titel geändert | BO/Abl. 19/2004 |
+| Art. 16 | 14.08.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 35/2013 |
+| Art. 16 Abs. 1 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 16 Abs. 3 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 17 | 14.08.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 35/2013 |
+| Art. 18 Abs. 1 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 18 Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 18 Abs. 3 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 18 Abs. 3 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 18 Abs. 4 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 18 Abs. 4 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 18 Abs. 5 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 18 Abs. 6 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 20 Abs. 2 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 20 Abs. 3 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 20 Abs. 4 | 28.04.2004 | 01.09.2003 | aufgehoben | BO/Abl. 19/2004 |
+| Art. 21 | 14.08.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 35/2013 |
+| Art. 22 | 28.04.2004 | 01.09.2003 | totalrevidiert | BO/Abl. 19/2004 |
+| Art. 22 Abs. 4 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 22a | 28.04.2004 | 01.09.2003 | eingefügt | BO/Abl. 19/2004 |
+| Art. 22a Abs. 1, a) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 22a Abs. 1, b) | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 22a Abs. 1, c) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 22a Abs. 1, d) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 22a Abs. 1, e) | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 22a Abs. 2 | 14.08.2013 | 01.09.2013 | geändert | BO/Abl. 35/2013 |
+| Art. 23 Abs. 3 | 14.08.2013 | 01.09.2013 | eingefügt | BO/Abl. 35/2013 |
+| Art. 23 Abs. 3 | 02.10.2019 | 01.09.2019 | aufgehoben | RO/AGS 2019-084 |
+| Art. 24 Abs. 1, a) | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 27 Abs. 1 | 28.04.2004 | 01.09.2003 | geändert | BO/Abl. 19/2004 |
+| Art. 27 Abs. 1, a) | 28.04.2004 | 01.09.2003 | aufgehoben | BO/Abl. 19/2004 |
+| Art. 27 Abs. 1, b) | 28.04.2004 | 01.09.2003 | aufgehoben | BO/Abl. 19/2004 |
+| Art. 28 | 28.04.2004 | 01.09.2003 | aufgehoben | BO/Abl. 19/2004 |
