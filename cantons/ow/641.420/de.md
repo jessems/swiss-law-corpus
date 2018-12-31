@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/69325/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/69326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 641.420
 Ausführungsbestimmungen
 über die Steuerveranlagung *
-vom 20. November 2012 (Stand 1. Januar 2018)
+vom 20. November 2012 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 19941) und Artikel 37 der Vollziehungsverordnung zum Steuergesetz
 (VV zum StG) vom 18. November 19942),
 beschliesst:
-1. Steuerperiode 2017 *
-1.1. Steuererklärung 2017 *
+1. Steuerperiode 2018 *
+1.1. Steuererklärung 2018 *
 Art. 1
 
 Formulare
@@ -38,8 +38,8 @@ Zustellung
 1
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2018 eine Mitteilung zuzustellen, dass die
-Steuererklärung 2017 einzureichen ist. Wer die Mitteilung bis Ende Februar 2018 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
+Personen bis Ende Februar 2019 eine Mitteilung zuzustellen, dass die
+Steuererklärung 2018 einzureichen ist. Wer die Mitteilung bis Ende Februar 2019 nicht erhält, ist trotzdem verpflichtet, die Steuererklärung fristgerecht bei der kantonalen Steuerverwaltung einzureichen. *
 2
 
 Steuerpflichtige können bei der Steuerverwaltung eine Steuererklärung
@@ -61,7 +61,7 @@ Einreichung
 1
 
 Die steuerpflichtigen natürlichen Personen haben die Steuererklärung
-2017 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
+2018 innert 60 Tagen nach Empfang der Mitteilung vollständig und wahrheitsgetreu ausgefüllt und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
 nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen. *
 2
@@ -74,12 +74,12 @@ Wegleitung und Auskünfte
 
 1
 
-Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2017. *
+Die kantonale Steuerverwaltung erlässt die Wegleitung über das Ausfüllen der Steuererklärung 2018. *
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-2. Steuerperiode 2018 *
+2. Steuerperiode 2019 *
 2.1. Hauptveranlagung
 Art. 5
 
@@ -87,9 +87,9 @@ Steuerperiode
 
 1
 
-Im Jahr 2018 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Im Jahr 2019 erfolgt für die steuerpflichtigen natürlichen und juristischen
 Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer
-2018 und für die direkte Bundessteuer 2018. *
+2019 und für die direkte Bundessteuer 2019. *
 2.2. Berechnungsgrundlagen
 Art. 6
 1
@@ -97,7 +97,7 @@ Art. 6
 Einkommen
 a. Allgemeines
 
-Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2018 massgebend. Zum steuerbaren
+Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2019 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. *
 
 2
@@ -121,7 +121,7 @@ Art. 8
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2018 massgebend. *
+Für das Vermögen ist der Stand am 31. Dezember 2019 massgebend. *
 
 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 Art. 9
@@ -144,7 +144,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist
-im Kalenderjahr 2018 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
+im Kalenderjahr 2019 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
 Art. 11
 
 Ausgleichszins
@@ -167,8 +167,8 @@ Natürliche Personen
 
 1
 
-Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2017 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
-Gemeindesteuern 2018 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
+Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit dem Einreichen des Wertschriftenverzeichnisses. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2018 eingereicht, so wird er in der Regel mit den zu entrichtenden Kantons- und
+Gemeindesteuern 2019 verrechnet. Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
 Art. 13
 
 Juristische Personen
@@ -183,7 +183,7 @@ Art. 14
 Geltungsdauer *
 
 Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für
-die Perioden 2017 und 2018. *
+die Perioden 2018 und 2019. *
 
 4
 
@@ -200,7 +200,9 @@ geändert durch:
 - Nachtrag vom 22. November 2016, in Kraft seit 1. Januar 2017 (OGS
 2016, 72),
 - Nachtrag vom 5. Dezember 2017, in Kraft seit. 1. Januar 2018 (OGS
-2017, 59)
+2017, 59),
+- Nachtrag vom 20. November 2018, in Kraft seit 1. Januar 2019 (OGS
+2018, 41)
 
 5
 
@@ -465,6 +467,8 @@ Fundstelle
 05.12.2017
 05.12.2017
 05.12.2017
+20.11.2018
+20.11.2018
 
 01.01.2016
 01.01.2016
@@ -505,6 +509,8 @@ Fundstelle
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
 
 Art. 6 Abs. 1
 Art. 8 Abs. 1
@@ -545,6 +551,8 @@ Art. 8 Abs. 1
 Art. 10 Abs. 1
 Art. 12 Abs. 1
 Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
 
 geändert
 geändert
@@ -585,6 +593,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 OGS 2015, 58
 OGS 2015, 58
@@ -625,8 +635,78 @@ OGS 2017, 59
 OGS 2017, 59
 OGS 2017, 59
 OGS 2017, 59
-
+OGS 2018, 41
+OGS 2018, 41
 7
+
+641.420
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+OGS 2018, 41
+
+8
 
 641.420
 
@@ -648,6 +728,8 @@ Titel 1.
 Titel 1.
 Titel 1.
 Titel 1.
+Titel 1.
+Titel 1.1.
 Titel 1.1.
 Titel 1.1.
 Titel 1.1.
@@ -658,6 +740,7 @@ Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -669,16 +752,13 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
-Titel 2.
+Art. 4 Abs. 1
 
 20.11.2012
 15.10.2013
@@ -687,6 +767,13 @@ Titel 2.
 03.11.2015
 22.11.2016
 05.12.2017
+20.11.2018
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
 15.10.2013
 04.11.2014
 03.11.2015
@@ -697,27 +784,20 @@ Titel 2.
 03.11.2015
 22.11.2016
 05.12.2017
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
+20.11.2018
 05.12.2017
 15.10.2013
 04.11.2014
 03.11.2015
 22.11.2016
 05.12.2017
+20.11.2018
 15.10.2013
 04.11.2014
 03.11.2015
 22.11.2016
 05.12.2017
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
+20.11.2018
 
 01.01.2013
 01.01.2014
@@ -726,6 +806,13 @@ Titel 2.
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
 01.01.2014
 01.01.2015
 01.01.2016
@@ -736,29 +823,24 @@ Titel 2.
 01.01.2016
 01.01.2017
 01.01.2018
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
+01.01.2019
 01.01.2018
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
+01.01.2019
 
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -780,10 +862,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -804,6 +884,13 @@ OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
+OGS 2018, 41
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
@@ -814,29 +901,21 @@ OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
+OGS 2018, 41
 OGS 2017, 59
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
+OGS 2018, 41
 OGS 2013, 46
 OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-
-8
+OGS 2018, 41
+9
 
 641.420
 
@@ -850,11 +929,19 @@ Inkrafttreten
 
 Fundstelle
 
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
+Titel 2.
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
@@ -868,7 +955,9 @@ Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -881,6 +970,190 @@ Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
+
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+22.11.2016
+22.11.2016
+22.11.2016
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+22.11.2016
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+05.12.2017
+20.11.2018
+03.11.2015
+22.11.2016
+03.11.2015
+15.10.2013
+04.11.2014
+03.11.2015
+22.11.2016
+
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2016, 72
+OGS 2016, 72
+OGS 2016, 72
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2016, 72
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+OGS 2017, 59
+OGS 2018, 41
+OGS 2015, 58
+OGS 2016, 72
+OGS 2015, 58
+OGS 2013, 46
+OGS 2014, 48
+OGS 2015, 58
+OGS 2016, 72
+
+10
+
+641.420
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Titel 3.
 Art. 14
@@ -889,39 +1162,10 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
 05.12.2017
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-22.11.2016
-22.11.2016
-22.11.2016
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-22.11.2016
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
-03.11.2015
-22.11.2016
-03.11.2015
-15.10.2013
-04.11.2014
-03.11.2015
-22.11.2016
-05.12.2017
+20.11.2018
 15.10.2013
 15.10.2013
 15.10.2013
@@ -929,39 +1173,10 @@ Art. 14 Abs. 1
 03.11.2015
 22.11.2016
 05.12.2017
+20.11.2018
 
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
 01.01.2018
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2017
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -969,37 +1184,8 @@ Art. 14 Abs. 1
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1009,39 +1195,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
 OGS 2017, 59
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2016, 72
-OGS 2016, 72
-OGS 2016, 72
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2016, 72
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
-OGS 2015, 58
-OGS 2016, 72
-OGS 2015, 58
-OGS 2013, 46
-OGS 2014, 48
-OGS 2015, 58
-OGS 2016, 72
-OGS 2017, 59
+OGS 2018, 41
 OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
@@ -1049,5 +1206,6 @@ OGS 2014, 48
 OGS 2015, 58
 OGS 2016, 72
 OGS 2017, 59
+OGS 2018, 41
 
-9
+11
