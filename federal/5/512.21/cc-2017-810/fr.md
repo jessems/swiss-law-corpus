@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)"
 short: "OMi"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les obligations militaires
 512.21
 
 (OMi)
-du 22 novembre 2017 (Etat le 1er janvier 2018)
+du 22 novembre 2017 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 3 février 1995 sur l’armée (LAAM)1,
@@ -504,41 +504,34 @@ si possible, de la situation du conscrit en matière de formation.
 
 de légitimation pour qu’ils puissent se rendre à la séance d’information gratuitement
 en transports publics.
-Art. 12
+Art. 127
 
-Date et durée du recrutement
-(art. 9, al. 2 et 4, et 41, al. 3, LAAM)
+Moment et durée du recrutement
+(art. 9 et 41, al. 3, LAAM)
 
-1 Les conscrits sont convoqués au recrutement:
+1 Les conscrits sont convoqués au recrutement au plus tard dans l’année où ils attei-
 
-a.
+gnent l’âge de 24 ans. Ceux qui n’ont pas été convoqués au recrutement avant la fin
+de l’année où ils atteignent l’âge de 21 ans reçoivent chaque année une lettre du
+commandant d’arrondissement concernant le début de l’école de recrues.
+2 A leur demande, le cdmt Instr peut prévoir un recrutement ultérieur pour les
 
-en général, au plus tôt douze mois et au plus tard trois mois avant le début de
-l’école de recrues;
-
-b.
-
-au plus tard dans l’année où ils atteignent l’âge de 24 ans;
-
-c.
-
-pour les Suisses de l’étranger, les Suissesses et sur demande dans des cas
-exceptionnels: juste avant le début de l’école de recrues.
-
-2 Les conscrits qui n’ont pas été convoqués au recrutement avant la fin de l’année où
-
-ils atteignent l’âge de 21 ans reçoivent chaque année une lettre du commandant
-d’arrondissement concernant le début de l’école de recrues.
-3 Le recrutement dure au maximum 3 jours. Si aucune décision quant à l’aptitude du
-conscrit ne peut être prise dans ce délai, les conscrits concernés sont convoqués à un
-recrutement complémentaire.
-4 Le recrutement peut être prolongé de 2 jours au maximum pour des examens
-
-d’aptitude.
+Suissesses et les Suisses qui n’ont pas été convoqués au recrutement jusque à la fin
+de l’année au cours de laquelle ils ont atteint l’âge de 24 ans ou qui n’ont pas fait
+l’objet d’une décision définitive quant à leur aptitude dans ce délai, pour autant que
+les conditions de l’art. 9, al. 3, LAAM soient remplies et que le besoin de l’armée
+soit avéré. La demande ne peut être déposée qu’une seule fois.
+3 Le recrutement a lieu au plus tôt douze mois et au plus tard trois mois avant le
+début de l’école de recrues. Le cdmt Instr peut, à la demande d’un conscrit et dans
+des cas dûment motivés, autoriser un recrutement immédiatement avant le début de
+l’école de recrues.
 
 6
+7
 
 RS 120.4
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4925).
 
 7
 
@@ -546,6 +539,11 @@ RS 120.4
 
 Instruction militaire
 
+4 Le recrutement dure au maximum trois jours. Si aucune décision quant à l’aptitude
+
+du conscrit ne peut être prise dans ce délai, les conscrits concernés sont convoqués à
+un recrutement complémentaire. Le recrutement peut être prolongé de deux jours au
+maximum pour des examens d’aptitude.
 Art. 13
 
 Objet du recrutement
@@ -620,22 +618,17 @@ le potentiel de cadre en vue d’une affectation en tant que sous-officier.
 2 L’appréciation de l’état de santé et du psychisme est réglée par l’ordonnance du
 
 24 novembre 2004 concernant l’appréciation médicale de l’aptitude au service
-militaire et de l’aptitude à faire du service militaire7 et par l’ordonnance du
-5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de
-protection civile et de l’aptitude à faire du service de protection civile8.
-7
-8
 
 8
-
-RS 511.12
-RS 520.15
 
 Obligations militaires. O
 
-Art. 15
-
 512.21
+
+militaire et de l’aptitude à faire du service militaire8 et par l’ordonnance du
+5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de
+protection civile et de l’aptitude à faire du service de protection civile9.
+Art. 15
 
 Aptitude à faire du service
 (art. 10, al. 1, let b, LAAM)
@@ -693,6 +686,7 @@ possibilités d’affectation sont discutées à cette occasion.
 
 de recrutement de l’armée si elle:
 
+8
 9
 
 a.
@@ -704,10 +698,9 @@ b.
 
 doit avoir passé avec succès un contrôle de sécurité relatif aux personnes,
 mais qu’aucune décision n’a encore été rendue conformément à l’art. 22,
-al. 1, let. a, OCSP9, ou que l’information prévue à l’art. 23, al. 3, OCSP n’a
-pas encore été communiquée.
 
-RS 120.4
+RS 511.12
+RS 520.15
 
 9
 
@@ -715,6 +708,8 @@ RS 120.4
 
 Instruction militaire
 
+al. 1, let. a, OCSP10, ou que l’information prévue à l’art. 23, al. 3, OCSP n’a
+pas encore été communiquée.
 Art. 17
 
 Date de l’affectation et du début de l’instruction
@@ -780,6 +775,14 @@ Les obligations militaires pour militaires en service long s’éteignent:
 
 10
 
+10
+
+RS 120.4
+
+Obligations militaires. O
+
+512.21
+
 a.
 
 pour les soldats, les appointés, les sergents et les sergents-chefs, à la fin de la
@@ -792,11 +795,7 @@ d’incorporation une fois la durée totale des services d’instruction accompl
 et au plus tôt à la fin de l’année au cours de laquelle ils atteignent l’âge de
 31 ans;
 
-Obligations militaires. O
-
 c.
-
-512.21
 
 pour les officiers subalternes, après quatre ans d’incorporation une fois la
 durée totale des services d’instruction accomplie et au plus tard à la fin de
@@ -822,7 +821,7 @@ la personne concernée remplit les conditions suivantes:
 lorsqu’elle a effectué au minimum 120 jours de service d’instruction
 conformément à l’art. 47, al. 3,
 2. elle a passé l’examen d’aptitude médicale à la fonction,
-3. une décision exécutoire a été rendue sur la base de l’OCSP10, si nécessaire, et l’autorité décisionnelle a délivré une autorisation,
+3. une décision exécutoire a été rendue sur la base de l’OCSP11, si nécessaire, et l’autorité décisionnelle a délivré une autorisation,
 4. l’employeur a donné son accord.
 
 2 Le cdmt Instr statue sur les demandes.
@@ -852,7 +851,15 @@ trois mois au plus tard avant le prochain service militaire.
 
 3 Le requérant:
 
-10
+11
+
+RS 120.4
+
+11
+
+512.21
+
+Instruction militaire
 
 a.
 
@@ -868,23 +875,10 @@ armé, et
 c.
 
 joint à sa demande les documents suivants:
-RS 120.4
-
-11
-
-512.21
-
-Instruction militaire
-
-1.
-2.
-3.
-4.
-
-un curriculum vitae complet,
-un extrait récent du casier judiciaire,
-le livret de service,
-des attestations émanant de représentants des autorités étatiques ou
+1. un curriculum vitae complet,
+2. un extrait récent du casier judiciaire,
+3. le livret de service,
+4. des attestations émanant de représentants des autorités étatiques ou
 ecclésiastiques, de communautés religieuses, ou d’autres personnes
 connaissant personnellement le requérant et confirmant le bien-fondé de
 sa demande.
@@ -1034,10 +1028,10 @@ Santé publique
 
 1 Sont réputées infrastructures médicales de la santé publique les institutions men-
 
-tionnées dans l’art. 39, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurancemaladie (LAMal)11 et les institutions du service de transfusion sanguine de la CroixRouge suisse.
+tionnées dans l’art. 39, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurancemaladie (LAMal)12 et les institutions du service de transfusion sanguine de la CroixRouge suisse.
 2 Sont réputés personnel indispensable pour assurer l’exploitation de ces institutions:
 
-11
+12
 
 14
 
@@ -1079,7 +1073,7 @@ sapeurs-pompiers et des services d’intervention:
 a.
 
 les membres des services de sauvetage qui, conformément à l’art. 56 de
-l’ordonnance du 27 juin 1995 sur l’assurance maladie12, exercent une fonction au sens de l’art. 28 en tant qu’ambulanciers titulaires d’un diplôme
+l’ordonnance du 27 juin 1995 sur l’assurance maladie13, exercent une fonction au sens de l’art. 28 en tant qu’ambulanciers titulaires d’un diplôme
 reconnu par la Confédération;
 
 b.
@@ -1118,7 +1112,7 @@ trolleybus, d’autobus et de navigation concessionnaires de la Confédération
 et ceux des entreprises de chemins de fer qui assurent régulièrement le
 transport de marchandises sur la base d’une autorisation d’accès au réseau
 suisse conformément à l’art. 8c, al. 1, de la loi fédérale du 20 décembre 1957
-sur les chemins de fer13 dont le travail est indispensable pour l’accomplissement des missions des entreprises de transport concessionnaires; le trafic
+sur les chemins de fer14 dont le travail est indispensable pour l’accomplissement des missions des entreprises de transport concessionnaires; le trafic
 d’excursion n’est pas pris en compte dans l’évaluation des prestations;
 
 c.
@@ -1130,8 +1124,8 @@ l’exploitation des services de la navigation aérienne.
 
 fédéral de l’environnement, des transports, de l’énergie et de la communication
 (DETEC), le Département fédéral de l’intérieur et La Poste suisse.
-12
 13
+14
 
 RS 832.102
 RS 742.101
@@ -1150,7 +1144,7 @@ Service de la navigation aérienne
 
 réputés services civils de la navigation aérienne les mandataires visés à
 l’art. 2, al. 2, de l’ordonnance du 18 décembre 1995 sur le service de la navigation
-aérienne14.
+aérienne15.
 
 2 Sont réputés personnel indispensable de ces services les employés du:
 
@@ -1225,7 +1219,7 @@ Service militaire en cas de situation personnelle particulière
 1 Les militaires dont la situation personnelle est particulière ont besoin de l’autorisa-
 
 tion du cdmt Instr pour accomplir leur service militaire après le recrutement.
-14
+15
 
 16
 
@@ -1415,8 +1409,8 @@ personnel
 (art. 25, al. 1, let. a, et 112 LAAM)
 
 L’obligation de conserver l’équipement personnel en lieu sûr et de le maintenir en
-bon état est régie par le règlement de service de l’armée suisse du 22 juin 199415 et
-par l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires16.
+bon état est régie par le règlement de service de l’armée suisse du 22 juin 199416 et
+par l’ordonnance du 5 décembre 2003 sur l’équipement personnel des militaires17.
 Art. 41
 
 Obligation de s’annoncer
@@ -1451,8 +1445,8 @@ de s’annoncer prévue par l’art. 27, al. 1 et 1bis, LAAM.
 taire s’annoncent au commandant d’arrondissement compétent pour leur lieu de
 travail.
 
-15
 16
+17
 
 RS 510.107.0
 RS 514.10
@@ -1477,7 +1471,7 @@ de congé à l’étranger auprès du commandant d’arrondissement.
 sonnes astreintes au service militaire qui sont enregistrées en Suisse conformément
 au droit civil, mais dont le lieu de travail effectif se trouve à l’étranger auprès d’un
 employeur qui n’est pas établi en Suisse et dont le contrat de travail ne prévoit pas
-de clause au moins équivalente à celle des art. 324a et 324b du code des obligations17 relative au maintien du versement du salaire si le travailleur est empêché de
+de clause au moins équivalente à celle des art. 324a et 324b du code des obligations18 relative au maintien du versement du salaire si le travailleur est empêché de
 travailler en raison de l’accomplissement d’une obligation légale.
 3 La demande de congé à l’étranger est déposée par écrit auprès du commandant
 
@@ -1507,8 +1501,8 @@ ce jusqu’au moment de la décision accordant le congé.
 un service d’instruction à accomplir que lorsqu’ils ont accompli le service en question.
 3 Il n’est pas accordé si le requérant:
 
-17
 18
+19
 
 20
 
@@ -1521,7 +1515,7 @@ b.
 
 fait l’objet d’une enquête militaire pour infraction au devoir de servir ou
 qu’il n’a pas encore exécuté une peine ferme prononcée à son égard en vertu
-du code pénal militaire du 13 juin 192718;
+du code pénal militaire du 13 juin 192719;
 
 c.
 
@@ -1552,7 +1546,7 @@ Art. 45
 Tir obligatoire
 (art. 25, al. 1, let. c, et 63 LAAM)
 
-Le tir obligatoire est régi par l’ordonnance du 5 décembre 2003 sur le tir19.
+Le tir obligatoire est régi par l’ordonnance du 5 décembre 2003 sur le tir20.
 
 Chapitre 3
 Section 1
@@ -1573,7 +1567,7 @@ Durée totale des services d’instruction
 
 1 Le nombre des jours de service d’instruction à accomplir s’élève à:
 
-19
+20
 
 a.
 
@@ -1861,7 +1855,7 @@ mesures ordinaires;
 b.
 
 pour participer à des concours ou des cours au sens de l’ordonnance du
-29 octobre 2003 concernant le sport militaire20;
+29 octobre 2003 concernant le sport militaire21;
 
 c.
 
@@ -1871,7 +1865,7 @@ pour participer à des cours du Centre de compétences pour la médecine militai
 
 a.
 
-20
+21
 
 le requérant a accompli la durée totale des services d’instruction au sens des
 art. 47, 109 ou 111 ou a effectué ou effectuera le cours de répétition annuel,
@@ -1895,17 +1889,26 @@ Section 4
 
 Instruction de base
 
-Art. 56
+Art. 5622
 
-Durée de l’instruction de base et accomplissement ultérieur
-(art. 49, al. 3 et 4, LAAM)
+Début et durée de l’école de recrues
+(art. 41, al. 3, et 49 LAAM)
 
-1 La durée des écoles de recrues est réglée à l’annexe 2.
-2 Les soldats aspirants médecins militaires, pharmaciens, dentistes ou vétérinaires
+1 L’école de recrues commence au plus tôt trois mois et au plus tard douze mois
+
+après le recrutement. Le cdmt Instr peut exceptionnellement prolonger ce délai si les
+besoins de l’armée l’exigent.
+2 Les recrues recrutées conformément à l’art. 12, al. 2, commencent leur école de
+
+recrues dès que possible, mais au plus tard douze mois après le recrutement. Si elles
+n’ont pas achevé leur école de recrues jusqu’à la fin de l’année suivant l’année de
+leur recrutement, elles sont libérées de leurs obligations militaires.
+3 Les soldats aspirants médecins militaires, pharmaciens, dentistes ou vétérinaires
 
 qui ne réussissent pas la formation des cadres pour devenir lieutenants accomplissent
-le solde de l’instruction de base s’élevant à six semaines, même après qu’ils ont
-atteint l’âge de 25 ans.
+le solde de l’école de recrues s’élevant à six semaines, même après leur 25e anniversaire.
+4 La durée des écoles de recrues est réglée à l’annexe 2.
+
 Art. 57
 
 Accomplissement et achèvement de l’instruction de base
@@ -1924,6 +1927,17 @@ atteint au moins le niveau «suffisant».
 
 dans les meilleurs délais pour accomplir les jours restants.
 
+22
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4925).
+
+Obligations militaires. O
+
+512.21
+
 Section 5
 Services d’instruction des formations et services particuliers des cadres
 Art. 58
@@ -1932,8 +1946,6 @@ Cours préparatoires de cadres et cours de répétition
 (art. 41, al. 2, et 51, al. 3 et 4, LAAM)
 
 1 Chaque année, les militaires ci-après accomplissent les services suivants:
-
-26
 
 a.
 
@@ -1945,10 +1957,6 @@ b.
 les sous-officiers supérieurs et les officiers incorporés dans des états-majors
 des Grandes Unités et des corps de troupe accomplissent un cours préparatoire de cadres de 7 jours au maximum et un cours de répétition de
 4 semaines au maximum;
-
-Obligations militaires. O
-
-512.21
 
 c.
 
@@ -2012,6 +2020,12 @@ d.
 
 des travaux de libération.
 
+27
+
+512.21
+
+Instruction militaire
+
 Art. 60
 
 Services accomplis hors des formations d’incorporation
@@ -2048,15 +2062,11 @@ selon le besoin;
 g.
 
 l’examen médical en vue d’une réévaluation de l’aptitude: 1 jour;
-27
 
-512.21
 h.
 
-Instruction militaire
-
 l’examen des aptitudes médico-aéronautiques conformément à l’art. 7, al. 2,
-de l’ordonnance du 19 novembre 2003 sur le service de vol militaire21 afin
+de l’ordonnance du 19 novembre 2003 sur le service de vol militaire23 afin
 que l’Institut de médecine aéronautique détermine les aptitudes physiques:
 1 jour.
 
@@ -2092,6 +2102,16 @@ une fois pour la partie théorique du cours de reconversion pour drones,
 2 Les officiers spécialistes nouvellement nommés peuvent être introduits dans leur
 
 fonction lors d’un cours d’introduction ou d’un service pratique de 5 jours au maximum.
+23
+
+28
+
+RS 512.271
+
+Obligations militaires. O
+
+512.21
+
 3 Les futurs sous-officiers de carrière et officiers de carrière peuvent être convoqués
 
 à des examens d’aptitude (sélections) pour un total de 4 jours de service d’instruction au maximum.
@@ -2104,11 +2124,6 @@ Nombre de jours de service d’instruction en l’espace de deux ans
 
 vent être convoqués à des services d’instruction des formations et à des services
 particuliers pour les cadres comme suit:
-
-21
-
-28
-
 a.
 
 militaires de la troupe et sous-officiers: 60 jours au maximum;
@@ -2121,12 +2136,6 @@ c.
 
 sous-officiers supérieurs et officiers subalternes des états-majors, capitaines
 et officiers supérieurs: 75 jours au maximum.
-
-RS 512.271
-
-Obligations militaires. O
-
-512.21
 
 2 Les services d’instruction volontaires et les instructions axées sur l’engagement
 
@@ -2157,6 +2166,12 @@ b.
 
 pour des raisons personnelles impératives, à un moment ultérieur sans interruption, pour autant que le besoin de l’armée soit avéré.
 
+29
+
+512.21
+
+Instruction militaire
+
 Section 7
 Instruction des sous-officiers, des sous-officiers supérieurs
 et des officiers
@@ -2177,13 +2192,6 @@ au fractionnement l’emporte sur l’intérêt public à ce qu’il soit accomp
 
 accompli au moins 80 % du service lors de la libération et dont la qualification
 atteint au moins le niveau «suffisant».
-
-29
-
-512.21
-
-Instruction militaire
-
 4 Les militaires qui n’ont pas achevé le service d’instruction des cadres sont convo-
 
 qués dans les meilleurs délais pour accomplir les jours restants conformément à
@@ -2214,6 +2222,12 @@ suivant l’approbation de la proposition.
 
 accomplissent les services d’instruction correspondant à leur grade actuel.
 
+30
+
+Obligations militaires. O
+
+512.21
+
 Section 8
 Service accompli dans des écoles et des cours ainsi que
 dans l’administration militaire
@@ -2240,9 +2254,6 @@ militaire et ses exploitations.
 3 Concernant les conditions devant être réunies pour convoquer des militaires à un
 
 service dans l’administration militaire, est réputée:
-
-30
-
 a.
 
 surcharge extraordinaire: une surcharge non planifiable ou une surcharge
@@ -2253,14 +2264,7 @@ b.
 
 connaissance spécialisée: toute connaissance militaire, technique ou scientifique:
 1. qui n’est requise que pour une courte durée ne justifiant pas l’engagement d’une personne à temps plein ou à temps partiel, ou
-
-Obligations militaires. O
-
-2.
-
-512.21
-
-qui est nécessaire pour la participation à un projet classifié dans le
+2. qui est nécessaire pour la participation à un projet classifié dans le
 domaine de la sécurité intérieure ou extérieure impliquant l’accès à des
 informations, des matériaux ou des installations classifiés.
 
@@ -2301,8 +2305,12 @@ e.
 les services effectués sur une période prolongée, l’un à la suite de l’autre, au
 même poste et dans le même but, indépendamment du fait que le même ou
 plusieurs militaires ont été convoqués à cet effet;
+31
 
+512.21
 f.
+
+Instruction militaire
 
 les services visant uniquement à empêcher que le militaire concerné
 devienne chômeur ou à réduire la durée de son chômage.
@@ -2325,12 +2333,6 @@ Exécution
 Le Groupement Défense veille à l’exécution et édicte les directives s’appliquant aux
 services au sein de l’administration militaire et de ses exploitations ainsi que dans
 les écoles et les cours, y compris les dispositions administratives.
-
-31
-
-512.21
-
-Instruction militaire
 
 Section 9
 Engagement de militaires dans le cadre du Réseau national de sécurité
@@ -2363,6 +2365,10 @@ l’exige, notamment:
 
 32
 
+Obligations militaires. O
+
+512.21
+
 a.
 
 lorsqu’un acte punissable relevant de la juridiction militaire ou civile est fortement soupçonné et que la présence des suspects à la troupe n’est plus tolérable;
@@ -2390,8 +2396,6 @@ lorsque l’on constate que la personne en service d’instruction des cadres
 n’est pas apte à revêtir un grade supérieur ou à assumer la nouvelle fonction
 et que la proposition est retirée.
 
-Obligations militaires. O
-
 Chapitre 4
 Section 1
 
@@ -2401,10 +2405,8 @@ Promotion et incorporation dans une fonction
 Art. 71
 
 Principes
-
-512.21
-
 (art. 15, 55, al. 3, 94, al. 1, let. c, et 103, al. 1, LAAM)
+
 1 Il n’existe aucun droit à une promotion à un grade particulier ou à une incorpora-
 
 tion dans une certaine fonction.
@@ -2442,8 +2444,11 @@ de six cours de répétition.
 2 Pour une incorporation dans une fonction particulière ou pour une promotion à un
 
 grade supérieur, les conditions suivantes doivent être remplies:
+33
 
-22
+512.21
+
+Instruction militaire
 
 a.
 
@@ -2460,16 +2465,8 @@ leurs subordonnés;
 
 c.
 
-une décision exécutoire nécessaire au sens de l’OCSP22 a été rendue et
+une décision exécutoire nécessaire au sens de l’OCSP24 a été rendue et
 l’autorité décisionnelle a donné son autorisation.
-
-RS 120.4
-
-33
-
-512.21
-
-Instruction militaire
 
 3 Les connaissances du militaire acquises au civil et dans l’armée sont prises en
 
@@ -2509,6 +2506,10 @@ Proposition
 
 1 Une proposition peut être délivrée et approuvée uniquement lorsque:
 
+24
+
+34
+
 a.
 
 le besoin de l’armée est prouvé;
@@ -2525,6 +2526,12 @@ d.
 
 les autres conditions pour assumer une fonction, suivre un perfectionnement
 ou recevoir une promotion sont remplies.
+
+RS 120.4
+
+Obligations militaires. O
+
+512.21
 
 2 L’approbation d’une proposition ne donne aucun droit à assumer une fonction, à
 
@@ -2544,13 +2551,7 @@ nécessaire jusqu’au grade de colonel à la personne qui, à l’étranger et 
 la Confédération:
 a.
 
-34
-
 exerce une fonction en rapport avec les affaires militaires de la Confédération;
-
-Obligations militaires. O
-
-512.21
 
 b.
 
@@ -2595,7 +2596,13 @@ remplacée.
 3 Il ne donne droit ni à une attribution définitive de la fonction ni à une proposition
 
 de perfectionnement ou de promotion pour exercer une fonction similaire.
+
+35
+
+512.21
 Art. 78
+
+Instruction militaire
 
 Attribution d’une fonction de cadre par intérim
 (art. 103, al. 1, LAAM)
@@ -2619,13 +2626,6 @@ Promotion en cas de situation personnelle particulière
 
 sens de l’art. 33, al. 2, peuvent seulement être promus lorsque le cdmt Instr accorde
 l’autorisation d’accomplir du service militaire.
-
-35
-
-512.21
-
-Instruction militaire
-
 2 Ils peuvent être promus rétroactivement à la date prévue initialement:
 
 a.
@@ -2668,17 +2668,24 @@ soldats, appointés, sous-officiers et sous-officiers supérieurs peuvent être
 nommés officiers spécialistes si:
 a.
 
-sur la base de leur activité professionnelle ou de leur expérience pratique, de
-leur formation achevée au civil ou de leurs qualifications civiles, ils disposent des connaissances spécialisées et techniques nécessaires pour exercer la
-fonction d’officier prévue;
+36
 
+sur la base de leur activité professionnelle ou de leur expérience pratique, de
+leur formation achevée au civil ou de leurs qualifications civiles, ils dispo-
+
+Obligations militaires. O
+
+512.21
+
+sent des connaissances spécialisées et techniques nécessaires pour exercer la
+fonction d’officier prévue;
 b.
 
 ils sont médicalement aptes à exercer cette fonction;
 
 c.
 
-une décision exécutoire nécessaire au sens de l’OCSP23 a été rendue et
+une décision exécutoire nécessaire au sens de l’OCSP25 a été rendue et
 l’autorité décisionnelle a donné son autorisation, et que
 
 d.
@@ -2694,17 +2701,6 @@ officier spécialiste.
 5 Le commandant compétent pour l’attribution d’une fonction d’officier et le mili-
 
 taire concerné présentent ensemble au cdmt Instr la demande de nomination au
-
-23
-
-36
-
-RS 120.4
-
-Obligations militaires. O
-
-512.21
-
 grade d’officier spécialiste. Celui-ci statue sur la demande et, le cas échéant, procède
 à la nomination.
 Art. 81
@@ -2752,6 +2748,16 @@ de la fonction.
 gation de ces obligations dans le grade d’origine conformément à l’art. 13, al. 1,
 LAAM ou à l’art. 19 de la présente ordonnance est réservée.
 
+25
+
+RS 120.4
+
+37
+
+512.21
+
+Instruction militaire
+
 Chapitre 5
 Section 1
 
@@ -2777,20 +2783,14 @@ exceptionnellement par convocation personnelle.
 
 planification de leurs activités civiles. Elle sert également à informer les employeurs
 sur les absences des employés en raison du service militaire.
-
-37
-
-512.21
 Art. 84
-
-Instruction militaire
 
 Mise sur pied publique de l’armée
 (art. 132, let. e, et 144, al. 1, LAAM)
 
 1 Le Groupement Défense établit la mise sur pied militaire au plus tard à la fin de
 
-mois de septembre de chaque année, par une publication sur Internet24. L’information est en outre affichée dans toutes les communes politiques.
+mois de septembre de chaque année, par une publication sur Internet26. L’information est en outre affichée dans toutes les communes politiques.
 2 La mise sur pied comprend les dates des services d’instruction de l’année suivante.
 
 Font exception les services d’instruction qui ne sont pas publiés pour des raisons de
@@ -2819,6 +2819,17 @@ Avis de service
 1 Tous les militaires reçoivent un avis de service 21 semaines avant le début d’un
 
 service de plus de 2 jours par voie postale ou électronique.
+
+26
+
+38
+
+www.vtg.admin.ch > Mon service militaire > Dates de convocation
+
+Obligations militaires. O
+
+512.21
+
 2 Si la mise sur pied publique ou la convocation personnelle est adaptée après
 
 l’envoi de l’avis de service, les informations données sur l’adaptation font office
@@ -2838,16 +2849,6 @@ début du service.
 
 deux semaines avant le début du service en informent immédiatement le commandant de leur formation d’incorporation ou l’organe qui leur a annoncé le service.
 4 Sont compétents pour l’établissement d’ordres de marche personnels concernant:
-
-24
-
-38
-
-www.vtg.admin.ch > Mon service militaire > Dates de convocation
-
-Obligations militaires. O
-
-512.21
 
 a.
 
@@ -2899,6 +2900,11 @@ a.
 
 pour répondre au besoin en spécialistes conformément à l’art. 50 LAAM et
 en cadres dans les services d’instruction des formations;
+39
+
+512.21
+
+Instruction militaire
 
 b.
 
@@ -2923,13 +2929,6 @@ avant le début du service à l’autorité militaire conformément à l’annex
 la date du service n’est pas fixée au plus tard 14 semaines avant son début, la
 demande est envoyée dans un délai de 14 jours suivant la prise de connaissance de la
 date de début du service.
-
-39
-
-512.21
-
-Instruction militaire
-
 3 La demande contient:
 
 a.
@@ -2980,7 +2979,13 @@ pour effectuer un service.
 
 3 Les demandes déposées hors du délai visé à l’art. 90, al. 2, ne peuvent être acceptées que pour des motifs personnels postérieurs.
 
+40
+
+Obligations militaires. O
+
 Art. 92
+
+512.21
 
 Accomplissement du cours de répétition supplémentaire
 (art. 51, al. 1, et 144, al. 1, LAAM)
@@ -2999,10 +3004,6 @@ Exécution
 
 Le Groupement Défense édicte des directives sur la procédure et garantit une pratique de décision uniforme.
 
-40
-
-Obligations militaires. O
-
 Chapitre 6
 
 Libération de l’armée et des obligations militaires
@@ -3010,10 +3011,8 @@ Libération de l’armée et des obligations militaires
 Art. 94
 
 Moment, motifs de libération et traitement administratif
-
-512.21
-
 (art. 49, al. 2, 54a, al. 4, et 122 LAAM)
+
 1 La libération de l’armée ou des obligations militaires a lieu à la fin de l’année où
 
 l’événement déterminant survient.
@@ -3047,29 +3046,26 @@ Désignation des grades après la libération des obligations militaires
 porter leur dernier grade avec la mention «libéré du service» ou «lib».
 2 Font exception:
 
-25
-26
-
 a.
+
+27
 
 les militaires interdits de convocation au service militaire ou exclus de
 l’armée conformément à la LAAM ou au code pénal militaire du 13 juin
-192725;
-
-b.
-
-les militaires de carrière dont les rapports de travail auprès du DDPS ont été
-résiliés suite à une faute de l’employé en vertu de l’art. 10, al. 3 ou 4, de la
-loi du 24 mars 2000 sur le personnel de la Confédération26.
+192727;
 
 RS 321.0
-RS 172.220.1
 
 41
 
 512.21
+b.
 
 Instruction militaire
+
+les militaires de carrière dont les rapports de travail auprès du DDPS ont été
+résiliés suite à une faute de l’employé en vertu de l’art. 10, al. 3 ou 4, de la
+loi du 24 mars 2000 sur le personnel de la Confédération28.
 
 Chapitre 7
 Section 1
@@ -3127,8 +3123,18 @@ un questionnaire médical pour le recrutement.
 tives compétentes de la Confédération:
 a.
 
+28
+
+42
+
 le contenu détaillé des renseignements qui sont donnés lors de l’information
 préalable et les moyens de communication adaptés;
+
+RS 172.220.1
+
+512.21
+
+Obligations militaires. O
 
 b.
 
@@ -3138,13 +3144,6 @@ séance d’information, dont le temps nécessaire, et les données à recueilli
 4 Dans les limites imposées par ces dispositions, les cantons sont libres d’organiser
 
 la séance d’information à leur convenance.
-
-42
-
-512.21
-
-Obligations militaires. O
-
 Art. 98
 
 Compétences pour le recrutement et les centres de recrutement
@@ -3159,17 +3158,18 @@ Emplacement
 
 Langue
 
+Zone d’apport (selon la langue maternelle)
+
 Monteceneri (TI)
 
 Italien
 
-Lausanne (VD)
+Tous les italophones
+
 Français
+Lausanne (VD)
 (jusqu’au 31 décembre 2018)
 
-Zone d’apport (selon la langue maternelle)
-
-Tous les italophones
 Tous les francophones
 
 Payerne (VD)
@@ -3221,6 +3221,13 @@ un service militaire sans arme
 1 Chaque centre de recrutement dispose d’une autorité chargée de statuer sur les
 
 demandes d’admission au service militaire sans arme. Cette autorité est composée:
+
+43
+
+512.21
+
+Instruction militaire
+
 a.
 
 du commandant du centre de recrutement ou de son suppléant;
@@ -3234,12 +3241,6 @@ c.
 d’un médecin.
 
 2 La personne visée à l’al. 1, let. a assure la présidence de l’autorité.
-
-43
-
-512.21
-
-Instruction militaire
 
 Art. 100
 
@@ -3304,6 +3305,10 @@ b.
 
 la tenue des données de contrôle visées à la let. a pour les conscrits;
 
+Obligations militaires. O
+
+512.21
+
 c.
 
 la tenue des données de contrôle visées à la let. a pour les personnes astreintes au service militaire, pour autant que cette compétence ne relève pas
@@ -3313,10 +3318,6 @@ d.
 
 l’établissement et la remise, avant le recrutement, du livret de service à la
 personne astreinte;
-
-Obligations militaires. O
-
-512.21
 
 e.
 
@@ -3386,19 +3387,18 @@ peuvent, sur demande motivée, déléguer des tâches concernant la tenue du
 contrôle pour les détachements d’exploitation et d’appui à l’engagement aux
 organes auxquels les détachements d’exploitation sont affectés ou subordonnés pour le service.
 
-Art. 104
-
-Commandants des formations
-
-Les commandants contrôlent, lors de chaque service de leur formation, si les données que leur remet le service responsable de la tenue du contrôle correspondent aux
-données des personnes entrées au service; ils communiquent les éventuelles différences au service responsable de la tenue du contrôle pour mise à jour.
-
 45
 
 512.21
 
 Instruction militaire
 
+Art. 104
+
+Commandants des formations
+
+Les commandants contrôlent, lors de chaque service de leur formation, si les données que leur remet le service responsable de la tenue du contrôle correspondent aux
+données des personnes entrées au service; ils communiquent les éventuelles différences au service responsable de la tenue du contrôle pour mise à jour.
 Art. 105
 
 Commandement de l’Instruction
@@ -3465,9 +3465,15 @@ les autres services d’instruction axés sur la profession du personnel militai
 
 a.
 
+46
+
 la réduction ou la prolongation des services d’instruction en cas de force majeure;
 
+Obligations militaires. O
+
 b.
+
+512.21
 
 l’accomplissement d’autres services de durée égale ou inférieure en cas de
 besoins particuliers de l’instruction.
@@ -3477,13 +3483,7 @@ besoins particuliers de l’instruction.
 autonome des traités internationaux pour mettre en œuvre les accords-cadres existants relevant du domaine de la collaboration militaire en matière d’instruction,
 conformément à l’art. 48a LAAM.
 
-46
-
-Obligations militaires. O
-
 Section 2
-
-512.21
 
 Abrogation et modification d’autres actes
 
@@ -3544,6 +3544,11 @@ pour les sergents-majors: 450 jours;
 g.
 
 pour les sergents-majors chefs et les fourriers: 500 jours;
+47
+
+512.21
+
+Instruction militaire
 
 h.
 
@@ -3565,13 +3570,6 @@ pour les officiers subalternes: 600 jours.
 
 profession accomplissent la durée totale des services d’instruction selon le grade de
 leur fonction de milice conformément à l’al. 1.
-
-47
-
-512.21
-
-Instruction militaire
-
 3 Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel
 
 avant le 1er janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.
@@ -3624,7 +3622,14 @@ règle ne s’applique pas aux militaires en service long.
 2 Le 8 janvier 2018, les aspirants entrent au service pour la dernière semaine de
 
 l’école de sous-officiers.
+
+48
+
+Obligations militaires. O
+
 Art. 113
+
+512.21
 
 Services d’instruction de base et des cadres
 
@@ -3640,12 +3645,6 @@ obtenir ladite promotion ou exercer ladite fonction à partir du 1er janvier 201
 3 Les militaires qui ont accompli seulement une partie d’un service d’instruction de
 
 base ou qui ne l’ont pas achevé jusqu’au 31 décembre 2017 effectuent les services
-48
-
-Obligations militaires. O
-
-512.21
-
 d’instruction de base et des cadres à partir du 1er janvier 2018 conformément à
 l’annexe 2. Ils sont convoqués pour accomplir les jours d’instruction restants dans
 les meilleurs délais.
@@ -3686,6 +3685,12 @@ Grades multiples
 Les officiers qui ont été incorporés avant le 31 décembre 2017 dans une fonction
 pour laquelle les tableaux des effectifs réglementaires prévoient plusieurs grades
 peuvent, si le besoin de l’armée est avéré, continuer à exercer leur fonction jusqu’au
+49
+
+512.21
+
+Instruction militaire
+
 31 décembre 2022 au plus tard, même si le nouveau droit prévoit un autre grade
 pour cette fonction.
 Art. 117
@@ -3701,12 +3706,6 @@ au 31 décembre 2017 accomplissent l’école de recrues jusqu’au 31 décembre
 2 Les militaires de la troupe et les sous-officiers qui n’ont pas encore accompli la
 
 durée totale des services d’instruction au 31 décembre 2017 restent astreints au
-49
-
-512.21
-
-Instruction militaire
-
 service militaire jusqu’à la fin de la douzième année civile après leur promotion au
 grade de soldat.
 3 Ils peuvent demander par écrit à être convoqués à des cours de répétition et à des
@@ -3820,26 +3819,38 @@ Légende:
 
 Instruction militaire
 
-Annexe 2
-(art. 56, al. 1, 64, al. 1, 65, al. 1 et 2, 72, al. 2, let. b, ch. 1, et 113, al. 2)
+Annexe 229
+(art. 56, al. 4, 64, al. 1, 65, al. 1 et 2, 72, al. 2, let. b, ch. 1, et 113, al. 2)
 
 Durée des écoles de recrues et durée maximale de l’instruction des cadres et des services d’instruction (jours)
 
 1.1
 2.0
 
+29
+
+52
+
+Sdt
+Sdt
+App
+
 App
 Sgt
 
-2.1
-
-Sgt
-
-2.2
-
-Sgt
-
-Sgt chef Directeur tambours
+Toutes les fonctions, sauf exception
+Spécialiste de montagne
+Grenadier et éclaireur parachutiste
+Soldat sanitaire aspirant médecin
+Soldat d’hôpital aspirant médecin
+Soldat sanitaire aspirant médecin
+(vétérinaire)
+Toutes les fonctions
+Chef de groupe
+Chef de groupe spécialiste de montagne
+Chef de groupe grenadier
+Chef de groupe éclaireur parachutiste
+Chef de cuisine
 
 3
 3
@@ -3873,28 +3884,6 @@ techniques pour
 spécialistes visés
 à l'art. 50 LAAM)
 
-Toutes les fonctions, sauf exception
-Spécialiste de montagne
-Grenadier et éclaireur parachutiste
-Soldat sanitaire aspirant médecin
-Soldat d’hôpital aspirant médecin
-Soldat sanitaire aspirant médecin
-(vétérinaire)
-
-Toutes les fonctions
-Chef de groupe
-Chef de groupe spécialiste de montagne
-Chef de groupe grenadier
-Chef de groupe éclaireur parachutiste
-Chef de cuisine
-Sgt chef Remplaçant du chef de section
-
-52
-
-Sdt
-Sdt
-App
-
 Recrutement
 
 Grade visé
@@ -3920,6 +3909,8 @@ de son instruction de base (124 jours).
 
 Une fois le grade de soldat obtenu, le militaire ne doit plus accomplir aucun service d’instruction des cadres.
 
+Mise à jour selon le ch. II de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
+
 27
 
 12–131*
@@ -3927,29 +3918,18 @@ Une fois le grade de soldat obtenu, le militaire ne doit plus accomplir aucun se
 40
 
 47–124*
-
 40
-Une fois le grade de sergent obtenu, le militaire ne doit plus accomplir aucun service
-d’instruction des cadres.
-Accomplissement d’un stage de formation technique pour sof tambours de 12 jours
 
 33–131*
 
-512.21
-
-Obligations militaires. O
-
 3.0
+
 3.1
 3.2
-3.3
-3.4
 
-3.5
-3.6
+3.3
 
 53
-
 Sgt
 Sgt chef
 Sgt
@@ -3958,48 +3938,84 @@ Sgtm
 Sgtm
 Four
 Sgtm chef
-Sgtm
 Four
 Sgtm chef
+
 Adj sof
-Adj EM
-Adj maj
+Fonction
 
 Sgtm
-Four
-Sgtm chef
-Adj sof
-Adj EM
-
-Adj maj
-Adj chef
-
 12–26*
+
 Fourrier
 Sergent-major d’unité
+0–131*
+
+40
+0–131*
+26
+26
 
 Stage de formation d'étatmajor II / 1re partie
+
+Sgt chef Directeur tambours
+Cours de cadres et
+service pratique dans
+une école de recrues
+
+Stage de formation
+de chefs de cuisine
+
+Ecole de sousofficiers
+
+Ecole de recrues
+(y compris les cours
+techniques pour
+spécialistes visés
+à l'art. 50 LAAM)
+
+Instruction de base
 
 Stage de formation
 technique B
 
+Sgt
+
 Service pratique dans
 un SIF
+
+2.2
 
 Stage de formation
 de commandement
 corps de troupe
 
+Sgt chef Remplaçant du chef de section
+
 Stage de formation
 technique logistique
+
+Sgt
 
 Cours de cadres et service
 pratique dans une école de
 recrues
 
-Stage de formation de sousofficiers supérieurs
+2.1
+Examen d'aptitude
 
-Services d’instruction des cadres
+Recrutement
+
+Grade visé
+
+Grade actuel
+
+Carrière (instruction
+de base et des cadres)
+
+Fonction
+
+Stage de formation de sousofficiers supérieurs
 
 Stage de formation
 technique
@@ -4010,16 +4026,96 @@ Grade actuel
 
 Carrière de cadres
 
+Obligations militaires. O
+
+512.21
+
+Services d’instruction des cadres
+
+Une fois le grade de sergent obtenu, le militaire ne doit plus accomplir aucun service
+d’instruction des cadres.
+Accomplissement d’un stage de formation technique pour sof tambours de 12 jours
+
+Services d’instruction des cadres
+
+4.0
+
+54
+Sof
+Sof sup
+Lt
+Chef de section
+Chef de section grenadier
+Chef de section éclaireur parachutiste
+Quartier-maître
+103
+75
+26
+
+103
+131
+124
+131
+
+Stage de formation d'état-major II
+
+Service pratique dans un SIF
+
+Stage de formation technique
+
+33
+
+Stage de formation de commandement corps de troupe
+
+Adj EM
+
+CC et service pratique dans une ER
+
+Stage de formation technique
+
+Stage de formation
+de commandement unité
+
+CC et service pratique dans une ER,
+une région ou un domaine
+des Affaires sanitaires
+
+CC méd vét 1
+CC méd vét 2
+
 Fonction
 
-0–131*
-40
+CC médecine
 
-0–131*
-26
+Adj maj
+Adj chef
 
-26
-33
+Cours spécial pour grenadiers et
+éclaireurs parachutistes
+
+Sgtm
+Four
+Sgtm chef
+Adj sof
+Adj EM
+Adj maj
+
+Ecole d'officiers
+
+3.5
+3.6
+
+Grade visé
+
+3.4
+
+Grade actuel
+
+Carrière de cadres
+
+Instruction militaire
+
+512.21
 
 12
 
@@ -4028,43 +4124,46 @@ Fonction
 Une fois le grade d’adjudant-major obtenu, le militaire ne doit plus accomplir aucun service d’instruction
 des cadres.
 
-4.0
+Service d’instruction des cadres
 
-4.1
+512.21
 
-54
-Sof
-Sof sup
-
-Lt
-Lt
+Obligations militaires. O
 
 Sdt
 
+4.1
+
+Lt
+
 Plt
-Chef de section
-103
-131
-75
-26
-124
-Chef de section grenadier
-Chef de section éclaireur parachutiste
-Quartier-maître
-103
-131
+
+5.0
+
+Lt
+Plt
+
+Cap
+
+55
+
 Médecin militaire
-54
-82
 Pharmacien
 Dentiste
-54
-164
 Médecin vétérinaire
-54/54 124
 Toutes les fonctions
-Une fois le grade de lieutenant obtenu, le militaire ne doit plus accomplir aucun service
-d’instruction des cadres.
+Commandant d’unité
+Opérateur de bord
+Pilote
+Pilote de drones
+Opérateur de drones
+Aide de commandement corps de
+troupe
+Aide de commandement Grande
+Unité
+Quartier-maître
+
+54
 
 Stage de formation d'état-major II
 
@@ -4090,10 +4189,10 @@ CC méd vét 2
 
 CC médecine
 
-Fonction
-
 Cours spécial pour grenadiers et
 éclaireurs parachutistes
+
+Service d’instruction des cadres
 
 Ecole d'officiers
 
@@ -4103,46 +4202,51 @@ Grade actuel
 
 Carrière de cadres
 
-Instruction militaire
+Fonction
 
-512.21
+82
 
-Service d’instruction des cadres
+54
 
-5.0
-
-55
-Lt
-Plt
-Cap
-26
-26
-5–26*
+164
+54/54 124
+Une fois le grade de lieutenant obtenu, le militaire ne doit plus accomplir aucun service
+d’instruction des cadres.
+26 5–26*
 131
-
 26
+12
+26
+
 19
 
 12
-12–33*
-12
-
-5
+12–33* 0–19* 12–16*
 
 0–21
+
+19–31*
 12
+
+12
+
+56
+Service pratique dans un SIF
+
+12–33*
+5
+12
+
 12
 12
 
 Stage de formation d'état-major II
 
-Service pratique dans un SIF
-
 Stage de formation technique
 
-Stage de formation de commandement corps de troupe
-
 CC et service pratique dans une ER
+
+Stage de formation technique
 
 Stage de formation
 de commandement unité
@@ -4154,18 +4258,8 @@ des Affaires sanitaires
 CC méd vét 1
 CC méd vét 2
 
-Stage de formation technique
+Stage de formation de commandement corps de troupe
 
-Commandant d’unité
-Opérateur de bord
-Pilote
-Pilote de drones
-Opérateur de drones
-Aide de commandement corps de
-troupe
-Aide de commandement Grande
-Unité
-Quartier-maître
 Médecin de bataillon
 Médecin de groupe
 Chef Médecine
@@ -4186,22 +4280,15 @@ Grade actuel
 
 Carrière de cadres
 
-Obligations militaires. O
+Instruction militaire
 
 512.21
 
 Service d’instruction des cadres
 
-12
-
-12
-
-12–33* 0–19* 12–16*
-19–31*
-
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Aide de commandement Grande Unité
 Quartier-maître
@@ -4213,7 +4300,7 @@ l’armée
 Vétérinaire chef Animaux de l’armée
 Chef du Service vétérinaire
 
-56
+57
 
 12–33*
 
@@ -4297,9 +4384,9 @@ accomplir aucun service d’instruction des cadres.
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
-57
+58
 
 Service pratique dans un SIF
 
@@ -4354,7 +4441,7 @@ Une fois le grade de major obtenu, le militaire ne doit plus accomplir aucun ser
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Lt col
 
@@ -4403,7 +4490,7 @@ capitaine
 Recr
 Cap
 
-58
+59
 
 5
 
@@ -4469,7 +4556,7 @@ sous-officier supérieur
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 Annexe 3
 (art. 71, al. 2, et 78, al. 1)
@@ -4501,7 +4588,7 @@ chef de section
 
 X
 
-59
+60
 
 Toutes les fonctions
 Toutes les fonctions
@@ -4582,6 +4669,7 @@ Promotion au plus tôt:
 mil SL
 
 512.21
+
 Octroi de la proposition1
 
 3.1 Sgt
@@ -4603,8 +4691,8 @@ d’unité
 
 X
 
-3.3 Sgtm
 Adj sof
+3.3 Sgtm
 Four
 Sgtm chef
 Adj EM
@@ -4618,7 +4706,7 @@ X
 
 3.6 Adj maj
 
-60
+61
 
 Adj chef
 
@@ -4735,12 +4823,11 @@ Grade visé
 Carrière (instruction de base
 et des cadres)
 
-Instruction militaire
+Obligations militaires. O
 
 CdA
 
 512.21
-
 Octroi de la proposition1
 
 Chef de section
@@ -4760,7 +4847,7 @@ Quartier-maître
 5.0 Lt
 Plt
 
-61
+62
 
 Cap
 
@@ -4810,7 +4897,7 @@ Grade actuel
 Carrière (instruction de base
 et des cadres)
 
-Obligations militaires. O
+Instruction militaire
 
 34
 
@@ -4883,7 +4970,7 @@ mil SL
 
 6.1 Maj
 
-62
+63
 
 Octroi de la proposition1
 
@@ -4964,7 +5051,7 @@ Grade actuel
 Carrière (instruction de base
 et des cadres)
 
-Instruction militaire
+Obligations militaires. O
 
 44
 
@@ -5018,7 +5105,7 @@ pendant au moins 8 ans
 
 6.2 Lt col
 
-63
+64
 
 Octroi de la proposition1
 
@@ -5075,13 +5162,13 @@ Grade actuel
 Carrière (instruction de base
 et des cadres)
 
-Obligations militaires. O
+Instruction militaire
 
 42
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Octroi de la proposition1
 
@@ -5107,7 +5194,7 @@ Officiers généraux
 (brigadier, divisionnaire, commandant de
 corps)
 
-64
+65
 
 Approbation par le chef du DDPS
 
@@ -5166,7 +5253,7 @@ moins 8 ans
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 Légende:
 1
@@ -5186,7 +5273,7 @@ App
 Cap
 CdA
 
-65
+66
 
 adjudant-chef
 adjudant d’état-major
@@ -5253,7 +5340,7 @@ sous-officier supérieur
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Annexe 4
 (art. 71, al. 2, 72, al. 2, let. b, ch. 1, et 76, al. 3)
@@ -5261,7 +5348,7 @@ Annexe 4
 Dispositions dérogatoires concernant l’instruction des cadres et les promotions
 Officiers de carrière (of carr), à l’exception des membres du service de vol militaire
 
-66
+67
 
 E2
 
@@ -5339,9 +5426,9 @@ issus de l’Ecole militaire).
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
-67
+68
 
 SP 1 of carr
 
@@ -5404,7 +5491,7 @@ Fonction
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Lt col EMG
 
@@ -5423,7 +5510,7 @@ Brigadier
 Divisionnaire
 Commandant de corps
 
-68
+69
 
 Services d'instruction des cadres
 à l'issue de la carrière
@@ -5495,11 +5582,11 @@ la prise de fonction et la promotion.
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 E2
 
-69
+70
 
 28
 
@@ -5612,7 +5699,7 @@ Le SP 3 sof carr peut être accompli après la prise de fonction et la promotion
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 3.
 3.1
@@ -5639,7 +5726,7 @@ Adj sof
 
 Adj EM
 
-70
+71
 
 Cours de spécialistes pour le grade
 visé
@@ -5707,7 +5794,7 @@ formations (12 jours)
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 4.0
 
@@ -5721,7 +5808,7 @@ Plt
 
 Cap
 
-71
+72
 
 Cours de spécialistes pour le grade
 visé
@@ -5778,7 +5865,7 @@ service pratique durant une école de recrues
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 3.2
 
@@ -5798,7 +5885,7 @@ Lt
 
 Cap
 
-72
+73
 
 Promotion dérogeant à l’annexe 3
 
@@ -5879,7 +5966,7 @@ technique logistique (26 jours)
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 3.3
 
@@ -5935,7 +6022,7 @@ X
 
 Cap
 
-73
+74
 
 X
 
@@ -5964,7 +6051,7 @@ PM pendant 2 ans au moins
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 3.4
 
@@ -5997,7 +6084,7 @@ X
 
 Cap
 
-74
+75
 
 CC et service pratique
 dans le domaine
@@ -6033,7 +6120,7 @@ au moins
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 3.5
 
@@ -6062,7 +6149,7 @@ Adj sof
 
 X
 
-75
+76
 
 Promotion dérogeant à l’annexe 3
 
@@ -6079,7 +6166,7 @@ au moins
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 3.6
 
@@ -6093,7 +6180,7 @@ Lt
 
 Cap
 
-76
+77
 
 Remarque
 CC et service pratique durant
@@ -6130,7 +6217,7 @@ Remarque
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 Légende:
 X
@@ -6145,7 +6232,7 @@ Cap
 Col
 EMG
 
-77
+78
 
 Stages de formation professionnelle accomplis dans le cadre des rapports de travail non imputés
 sur la durée totale des services d’instruction.
@@ -6199,10 +6286,9 @@ sergent-major chef
 sous-officier de carrière
 stage de perfectionnement
 
+Obligations militaires. O
+
 512.21
-
-Instruction militaire
-
 Annexe 5
 (art. 81, al. 1)
 
@@ -6279,11 +6365,11 @@ et la conduite de moyens aériens;
 exercent une fonction civile au sein des Forces aériennes et effectuent des
 tâches essentielles pour l’engagement indépendamment de la situation;
 
-78
-
-Obligations militaires. O
+79
 
 512.21
+
+Instruction militaire
 
 6.
 
@@ -6321,11 +6407,11 @@ hygiène des denrées alimentaires,
 
 soins des chiens.
 
-79
+80
 
 512.21
 
-Instruction militaire
+Obligations militaires. O
 
 Annexe 6
 (art. 90, al. 2, et 91, al. 1)
@@ -6396,11 +6482,11 @@ Chef de l’armée (la Commission des
 carrières de la Défense décide de la
 participation)
 
-80
+81
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
 Genre de service
 
@@ -6434,7 +6520,7 @@ de capitaine
 – Capitaine ou officier supérieur
 – Officier spécialiste ou spécialiste
 
-81
+82
 
 Commandement de l’Instruction
 Commandement de
@@ -6442,10 +6528,9 @@ l’Instruction pvh
 
 Commandement de l’Instruction
 
+Obligations militaires. O
+
 512.21
-
-Instruction militaire
-
 Annexe 7
 (art. 107)
 
@@ -6454,44 +6539,42 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 10 avril 2002 sur le recrutement27;
+l’ordonnance du 10 avril 2002 sur le recrutement30;
 
 2.
 
-l’ordonnance du DDPS du 16 avril 2002 sur le recrutement28;
+l’ordonnance du DDPS du 16 avril 2002 sur le recrutement31;
 
 3.
 
 l’ordonnance du 24 septembre 2004 concernant les obligations militaires des
-Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux29;
+Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux32;
 
 4.
 
-l’ordonnance du 10 décembre 2004 sur les contrôles militaires30;
+l’ordonnance du 10 décembre 2004 sur les contrôles militaires33;
 
 5.
 
-l’ordonnance du 19 novembre 2003 concernant les obligations militaires31;
+l’ordonnance du 19 novembre 2003 concernant les obligations militaires34;
 
 6.
 
-l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires32.
+l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires35.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…33
+…36
 
-27
-
-28
-29
 30
-31
 
+31
 32
 33
+34
 
-82
+35
+36
 
 [RO 2002 723, 2003 4599 art. 9 ch. 1 5179 art. 24, 2004 4357 art. 7 4955 annexe 3 5299
 art. 44, 2005 5099 ch. III 2, 2006 4705 ch. II 35, 2007 389 ch. II, 2009 6667 annexe 36
@@ -6505,3 +6588,11 @@ annexe 36 ch. 5, 2010 5971 ch. I 9]
 3037, 2014 2849, 2017 487 ch. I 3]
 [RO 2013 3023]
 Les mod. peuvent être consultées au RO 2017 7405.
+
+83
+
+512.21
+
+84
+
+Instruction militaire
