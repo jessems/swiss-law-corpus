@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2016-05-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/290/versions/2810/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/290/versions/3325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EGSchKG)
 
-vom 22.10.1996 (Stand 01.05.2016)
+vom 22.10.1996 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -66,6 +66,10 @@ beschliesst:
 ###### § 7 Depositenanstalten
 
 <sup>1</sup> Depositenanstalten im Sinn der Artikel 9 und 24 SchKG sind alle Bankinstitute, die dem Bundesgesetz über die Banken und Sparkassen vom 8. November 1934[^5] unterstellt sind.
+
+###### § 7a \* Verbote der gewerbsmässigen Vertretung
+
+<sup>1</sup> Die untere Aufsichtsbehörde ist zuständig für Verbote der gewerbsmässigen Vertretung gemäss Artikel 27 Absatz 1 SchKG.
 
 ## 1.3 Übernahme von Sachwaltermandaten
 
@@ -256,6 +260,7 @@ K 1996 2897 | G 1997 12
 | § 3 Abs. 1 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 4 Abs. 1 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 5 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 7a | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-063 |
 | § 8 Abs. 1 | 25.01.2016 | 01.05.2016 | geändert | G 2016 67 |
 | § 8 Abs. 2 | 25.01.2016 | 01.05.2016 | geändert | G 2016 67 |
 | § 8 Abs. 3 | 25.01.2016 | 01.05.2016 | eingefügt | G 2016 67 |
@@ -301,6 +306,7 @@ K 1996 2897 | G 1997 12
 | 25.01.2016 | 01.05.2016 | § 8 Abs. 2 | geändert | G 2016 67 |
 | 25.01.2016 | 01.05.2016 | § 8 Abs. 3 | eingefügt | G 2016 67 |
 | 25.01.2016 | 01.05.2016 | § 23 Abs. 2 | geändert | G 2016 67 |
+| 10.09.2018 | 01.01.2019 | § 7a | eingefügt | G 2018-063 |
 
 [^1]: SR 281.1
 [^2]: GR 1996 550
