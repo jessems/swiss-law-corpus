@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/102385/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.12.2018)
+vom 24.10.2001 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -888,25 +888,25 @@ b
 bei Pflegestufe 2:
 CHF 0.00
 c * bei Pflegestufe 3:
-CHF 5.15
+CHF 6.70
 d * bei Pflegestufe 4:
-CHF 17.65
+CHF 19.80
 e * bei Pflegestufe 5:
-CHF 30.15
+CHF 32.90
 f * bei Pflegestufe 6:
-CHF 42.65
+CHF 46.05
 g * bei Pflegestufe 7:
-CHF 55.15
+CHF 59.15
 h * bei Pflegestufe 8:
-CHF 67.65
+CHF 72.25
 i * bei Pflegestufe 9:
-CHF 80.15
+CHF 85.35
 k * bei Pflegestufe 10:
-CHF 92.65
+CHF 98.50
 l * bei Pflegestufe 11:
-CHF 105.15
+CHF 111.60
 m * bei Pflegestufe 12:
-CHF 117.70
+CHF 124.70
 2
 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat
 ausweisen:
@@ -919,14 +919,15 @@ das Total der Pflegekosten der entsprechenden Pflegestufe,
 den Finanzierungsanteil der Krankenversicherer,
 den Finanzierungsanteil des Kantons,
 den Finanzierungsanteil der Leistungsempfängerin oder des Leistungsempfängers, unterteilt in Anteil Pflege und Anteil Hotellerie.
-
+3
+Werden ausserkantonale Leistungen der stationären Pflege in Anspruch genommen, vergütet das ALBA die Pflegekosten nach Artikel 25a Absatz 5 des
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 1). *
 Art. 25b *
 
 2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
 1
 Die Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
-an den Pflegekosten entspricht maximal der nach Artikel 25a Absatz 5 des
-Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 1) zulässigen Beteiligung.
+an den Pflegekosten entspricht maximal der nach Artikel 25a Absatz 5 KVG zulässigen Beteiligung. *
 
 1)
 
@@ -947,19 +948,21 @@ Leistungsempfängern gedeckten Pflegekosten der Leistungsempfängerinnen
 und Leistungsempfänger mit Wohnsitz im Kanton Bern.
 2
 
+Diese betragen für
+
 a
 b
 c
 
-Diese betragen für
 Abklärung und Beratung:
+CHF 15.95 pro Stunde
 Behandlungspflege:
+CHF 15.95 pro Stunde
 Grundpflege:
-
 CHF 15.95 pro Stunde
-CHF 15.95 pro Stunde
-CHF 15.95 pro Stunde
-
+3
+Werden ausserkantonale Leistungen der ambulanten Pflege in Anspruch genommen, vergütet das ALBA die Pflegekosten nach Artikel 25a Absatz 5
+KVG. *
 Art. 25d *
 
 2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
@@ -999,13 +1002,9 @@ der ihr gemäss Artikel 152 der Verordnung vom 3. Dezember 2003 über die
 Steuerung von Finanzen und Leistungen (FLV 1)) übertragenen Ausgabenbefugnisse. *
 3
 
-Sie bewilligt die Betriebsbeiträge des Kantons. *
-
-4
-
-Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen Gemeindeorgan bewilligt. *
-
 1)
+
+Sie bewilligt die Betriebsbeiträge des Kantons. *
 
 BSG 621.1
 
@@ -1013,6 +1012,9 @@ BSG 621.1
 
 860.111
 
+4
+
+Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen Gemeindeorgan bewilligt. *
 Art. 27
 Festsetzung der Beiträge
 1
@@ -1374,7 +1376,7 @@ erfüllt.
 
 Art. 34d * Pauschale für die wirtschaftliche Hilfe
 1
-Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2303 Franken. *
+Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2319 Franken. *
 2
 
 Als Fall wirtschaftlicher Hilfe gilt eine Unterstützungseinheit, der im Laufe des
@@ -1401,7 +1403,7 @@ verheiratete oder in eingetragener Partnerschaft lebende Paare mit minderjährig
 Stationär untergebrachte Personen bilden eine eigene Unterstützungseinheit.
 Art. 34e * Pauschale für die präventive Beratung
 1
-Die Pauschale pro Fall präventiver Beratung beträgt 1151 Franken. *
+Die Pauschale pro Fall präventiver Beratung beträgt 1159 Franken. *
 2
 
 Als Fall präventiver Beratung gilt die Unterstützung einer hilfesuchenden Person bzw. einer Unterstützungseinheit bei mindestens einer Problemlage, wenn
@@ -1422,7 +1424,7 @@ die präventive Beratung beträgt 25 Prozent der Anzahl Pauschalen für die
 wirtschaftliche Hilfe.
 Art. 34f * Pauschale für das Inkasso von Unterhaltsbeiträgen
 1
-Die Pauschale pro Inkassofall beträgt 372 Franken. *
+Die Pauschale pro Inkassofall beträgt 375 Franken. *
 2
 
 Als Inkassofall gilt die Tätigkeit gestützt auf Artikel 1 oder 1a des Gesetzes
@@ -1433,7 +1435,7 @@ Auch als Inkassofall gelten Verlustscheinverwaltungsdossiers, wenn der
 Arbeitsaufwand im Laufe des Kalenderjahres mindestens drei Stunden beträgt.
 Art. 34g * Pauschale für die Bevorschussung von Unterhaltsbeiträgen
 1
-Die Pauschale pro Bevorschussungsfall beträgt 485 Franken. *
+Die Pauschale pro Bevorschussungsfall beträgt 488 Franken. *
 1)
 
 BSG 213.22
@@ -1905,8 +1907,8 @@ Art. 21 Abs. 1
 Änderung
 Erstfassung
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2389,8 +2391,8 @@ eingefügt
 Titel geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 Titel geändert
 geändert
 eingefügt
@@ -4124,8 +4126,105 @@ BAG-Fundstelle
 18-060
 
 860.111
+Beschluss
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+08.02.2019
+08.02.2019
+08.02.2019
+08.02.2019
 
 44
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, m
+Art. 25a Abs. 3
+Art. 25b Abs. 1
+Art. 25c Abs. 3
+Art. 34d Abs. 1
+Art. 34e Abs. 1
+Art. 34f Abs. 1
+Art. 34g Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+18-080
+19-006
+19-006
+19-006
+19-006
+
+45
+
+860.111
 
 Änderungstabelle - nach Artikel
 Element
@@ -4348,7 +4447,7 @@ BAG-Fundstelle
 11-132
 14-107
 
-45
+860.111
 Element
 Art. 4 Abs. 2
 Art. 5
@@ -4396,7 +4495,7 @@ Art. 8a Abs. 1
 Art. 8a Abs. 2
 Art. 8a Abs. 2
 
-860.111
+46
 Beschluss
 02.11.2011
 02.11.2011
@@ -4493,8 +4592,8 @@ Inkrafttreten
 
 Änderung
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4585,7 +4684,7 @@ BAG-Fundstelle
 07-26
 10-100
 
-860.111
+47
 Element
 Art. 8a Abs. 2
 Art. 8a Abs. 2
@@ -4633,7 +4732,7 @@ Art. 8h Abs. 1, b
 Art. 8h Abs. 2
 Art. 8h Abs. 3
 
-46
+860.111
 Beschluss
 04.12.2013
 27.04.2016
@@ -4822,7 +4921,7 @@ BAG-Fundstelle
 11-132
 11-132
 
-47
+860.111
 Element
 Art. 8i
 Art. 8k
@@ -4867,10 +4966,10 @@ Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
-Art. 25a Abs. 1, d
+Art. 25a Abs. 1, c
 Art. 25a Abs. 1, d
 
-860.111
+48
 Beschluss
 23.10.2013
 23.10.2013
@@ -4915,8 +5014,8 @@ Beschluss
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
-04.12.2013
 
 Inkrafttreten
 01.01.2014
@@ -4962,8 +5061,8 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
-01.01.2014
 
 Änderung
 eingefügt
@@ -5056,15 +5155,18 @@ BAG-Fundstelle
 15-79
 16-065
 17-068
+18-080
 13-44
-14-10
 
-860.111
+49
 Element
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
@@ -5077,6 +5179,8 @@ Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
@@ -5089,6 +5193,8 @@ Art. 25a Abs. 1, h
 Art. 25a Abs. 1, h
 Art. 25a Abs. 1, h
 Art. 25a Abs. 1, h
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
@@ -5099,108 +5205,101 @@ Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
 
-48
+860.111
 Beschluss
+04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
+14.11.2018
 29.05.2013
 04.12.2013
 17.09.2014
 16.09.2015
-19.10.2016
-13.12.2017
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
 
 Inkrafttreten
+01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
-01.01.2017
-01.01.2018
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
 
 Änderung
 geändert
@@ -5250,54 +5349,63 @@ geändert
 geändert
 
 BAG-Fundstelle
+14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
 16-065
 17-068
+18-080
 13-44
 14-10
 14-85
 15-79
-16-065
-17-068
-13-44
-14-10
-14-85
-15-79
-16-065
 
-49
+860.111
 Element
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
@@ -5305,8 +5413,12 @@ Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 3
 Art. 25b
+Art. 25b Abs. 1
 Art. 25c
+Art. 25c Abs. 3
 Art. 25d
 Art. 25d Abs. 1
 Art. 25d Abs. 2
@@ -5330,6 +5442,198 @@ Art. 31g
 Art. 31h
 Art. 31i
 Art. 31i Abs. 4
+
+50
+Beschluss
+19.10.2016
+13.12.2017
+14.11.2018
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
+14.11.2018
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
+14.11.2018
+14.11.2018
+02.11.2011
+14.11.2018
+02.11.2011
+14.11.2018
+02.11.2011
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+29.10.2014
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+29.10.2014
+
+Inkrafttreten
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2012
+01.01.2019
+01.04.2012
+01.01.2019
+01.04.2012
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.04.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+16-065
+17-068
+18-080
+13-44
+14-10
+14-85
+15-79
+16-065
+17-068
+18-080
+13-44
+14-10
+14-85
+15-79
+16-065
+17-068
+18-080
+18-080
+11-132
+18-080
+11-132 | 12-9
+18-080
+11-132 | 12-9
+17-071
+17-071
+17-071
+17-071
+17-071
+17-071
+05-110
+05-110
+05-110
+05-110
+13-91
+13-91
+13-91
+13-91
+13-91
+13-91
+14-107
+13-91
+13-91
+13-91
+13-91
+14-107
+
+51
+Element
 Art. 32 Abs. 3
 Art. 32 Abs. 3
 Art. 32 Abs. 4
@@ -5343,198 +5647,6 @@ Art. 32a Abs. 5
 Art. 32b
 Art. 32c
 Titel 4.2.1
-
-860.111
-Beschluss
-13.12.2017
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
-13.12.2017
-02.11.2011
-02.11.2011
-02.11.2011
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-29.10.2014
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-29.10.2014
-23.10.2013
-22.08.2018
-02.11.2011
-20.06.2018
-02.11.2011
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-02.11.2011
-02.11.2011
-19.10.2016
-
-Inkrafttreten
-01.01.2018
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2012
-01.04.2012
-01.04.2012
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.04.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2014
-01.12.2018
-01.01.2012
-01.08.2018
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2012
-01.01.2012
-01.01.2017
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-17-068
-13-44
-14-10
-14-85
-15-79
-16-065
-17-068
-11-132
-11-132 | 12-9
-11-132 | 12-9
-17-071
-17-071
-17-071
-17-071
-17-071
-17-071
-05-110
-05-110
-05-110
-05-110
-13-91
-13-91
-13-91
-13-91
-13-91
-13-91
-14-107
-13-91
-13-91
-13-91
-13-91
-14-107
-13-92
-18-060
-11-132
-18-050
-11-132
-16-063
-16-063
-16-063
-16-063
-16-063
-11-132
-11-132
-16-063
-
-860.111
-Element
 Art. 33
 Art. 33 Abs. 2, a
 Art. 33 Abs. 2, b
@@ -5567,22 +5679,22 @@ Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
 
-50
+860.111
 Beschluss
+23.10.2013
+22.08.2018
+02.11.2011
+20.06.2018
+02.11.2011
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+02.11.2011
+02.11.2011
+19.10.2016
 19.10.2016
 20.10.2004
 20.10.2004
@@ -5615,21 +5727,21 @@ Beschluss
 02.11.2011
 27.03.2012
 02.04.2013
-04.12.2013
-02.04.2013
-06.03.2014
-04.05.2015
-25.01.2016
-02.04.2013
-06.03.2014
-04.05.2015
-25.01.2016
-21.09.2005
-02.11.2011
-02.04.2013
-04.12.2013
 
 Inkrafttreten
+01.01.2014
+01.12.2018
+01.01.2012
+01.08.2018
+01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2012
+01.01.2012
+01.01.2017
 01.01.2017
 01.01.2005
 01.01.2005
@@ -5662,21 +5774,21 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2013
-01.01.2015
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2015
 
 Änderung
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -5702,19 +5814,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -5724,6 +5823,19 @@ geändert
 geändert
 
 BAG-Fundstelle
+13-92
+18-060
+11-132
+18-050
+11-132
+16-063
+16-063
+16-063
+16-063
+16-063
+11-132
+11-132
+16-063
 16-063
 04-82
 04-82
@@ -5756,22 +5868,22 @@ BAG-Fundstelle
 11-132
 12-31
 13-35
-14-10
-13-35
-14-34
-15-40
-16-009
-13-35
-14-34
-15-40
-16-009
-05-110
-11-132
-13-35
-14-10
 
-51
+860.111
 Element
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
@@ -5792,34 +5904,34 @@ Art. 34b
 Art. 34c
 Art. 34d
 Art. 34d Abs. 1
+Art. 34d Abs. 1
 Art. 34e
+Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34f
 Art. 34f Abs. 1
+Art. 34f Abs. 1
 Art. 34g
+Art. 34g Abs. 1
 Art. 34g Abs. 1
 Art. 36
 Art. 36
-Art. 36 Abs. 1
-Art. 36 Abs. 1
-Art. 36 Abs. 1
-Art. 36a
-Art. 36a
-Art. 36a Abs. 1
-Art. 36a Abs. 2
-Art. 36b
-Art. 37
-Art. 37
-Art. 37
-Art. 38
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 1
-Art. 38 Abs. 2
 
-860.111
+52
 Beschluss
+04.12.2013
+02.04.2013
+06.03.2014
+04.05.2015
+25.01.2016
+02.04.2013
+06.03.2014
+04.05.2015
+25.01.2016
+21.09.2005
+02.11.2011
+02.04.2013
+04.12.2013
 06.03.2014
 04.05.2015
 25.01.2016
@@ -5840,33 +5952,33 @@ Beschluss
 19.10.2016
 19.10.2016
 09.02.2018
+08.02.2019
 19.10.2016
 09.02.2018
+08.02.2019
 19.10.2016
 09.02.2018
+08.02.2019
 19.10.2016
 09.02.2018
+08.02.2019
 27.10.2010
 02.11.2011
-02.11.2011
-04.12.2013
-19.10.2016
-02.11.2011
-19.10.2016
-23.10.2013
-23.10.2013
-19.10.2016
-02.11.2011
-02.11.2011
-19.10.2016
-19.10.2016
-20.10.2004
-02.11.2011
-19.09.2012
-04.12.2013
-20.10.2004
 
 Inkrafttreten
+01.01.2015
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2006
+01.01.2013
+01.01.2013
+01.01.2015
 01.01.2014
 01.01.2015
 01.01.2016
@@ -5887,34 +5999,34 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2011
 01.01.2013
-01.01.2013
-01.01.2014
-01.01.2017
-01.01.2013
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2017
-01.01.2005
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2005
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5934,33 +6046,33 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+14-10
+13-35
+14-34
+15-40
+16-009
+13-35
+14-34
+15-40
+16-009
+05-110
+11-132
+13-35
+14-10
 14-34
 15-40
 16-009
@@ -5981,34 +6093,38 @@ BAG-Fundstelle
 16-063
 16-063
 18-016
+19-006
 16-063
 18-016
+19-006
 16-063
 18-016
+19-006
 16-063
 18-016
+19-006
 10-100
 11-132
-11-132
-14-10
-16-063
-11-132
-16-063
-13-92
-13-92
-16-063
-11-132
-11-132
-16-063
-16-063
-04-82
-11-132
-12-78
-14-10
-04-82
 
-860.111
+53
 Element
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36a
+Art. 36a
+Art. 36a Abs. 1
+Art. 36a Abs. 2
+Art. 36b
+Art. 37
+Art. 37
+Art. 37
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
 Art. 38 Abs. 2
 Art. 38 Abs. 2
 Art. 38 Abs. 3
@@ -6037,26 +6153,26 @@ Art. 40
 Art. 40 Abs. 2
 Art. 40a
 Art. 40a
-Art. 40a Abs. 4
-Titel 4.2.5
-Art. 41
-Art. 41
-Art. 41 Abs. 3
-Art. 41a
-Art. 41a
-Art. 41a Abs. 1
-Art. 41a Abs. 1
-Art. 41a Abs. 1
-Titel 4.2.6
-Titel 4.2.6
-Art. 41b
-Art. 41b
-Art. 41b
-Art. 41b
-Art. 41b Abs. 1, c
 
-52
+860.111
 Beschluss
+02.11.2011
+04.12.2013
+19.10.2016
+02.11.2011
+19.10.2016
+23.10.2013
+23.10.2013
+19.10.2016
+02.11.2011
+02.11.2011
+19.10.2016
+19.10.2016
+20.10.2004
+02.11.2011
+19.09.2012
+04.12.2013
+20.10.2004
 02.11.2011
 04.12.2013
 20.10.2004
@@ -6085,25 +6201,25 @@ Beschluss
 19.09.2012
 02.11.2011
 19.10.2016
-19.09.2012
-19.10.2016
-20.10.2004
-19.10.2016
-20.10.2004
-20.10.2004
-19.10.2016
-19.09.2012
-23.10.2013
-22.08.2018
-19.10.2016
-20.06.2018
-02.11.2011
-30.10.2013
-19.10.2016
-20.06.2018
-23.10.2013
 
 Inkrafttreten
+01.01.2013
+01.01.2014
+01.01.2017
+01.01.2013
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2005
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2005
 01.01.2013
 01.01.2014
 01.01.2005
@@ -6132,72 +6248,72 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2017
-01.01.2013
-01.01.2017
-01.01.2005
-01.01.2017
-01.01.2005
-01.01.2005
-01.01.2017
-01.01.2013
-01.01.2014
-01.12.2018
-01.01.2017
-01.08.2018
-01.01.2012
-01.01.2014
-01.01.2017
-01.08.2018
-01.01.2014
 
 Änderung
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
 eingefügt
 aufgehoben
 geändert
 geändert
-geändert
 eingefügt
 geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
 Titel geändert
 aufgehoben
+aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
+11-132
+14-10
+16-063
+11-132
+16-063
+13-92
+13-92
+16-063
+11-132
+11-132
+16-063
+16-063
+04-82
+11-132
+12-78
+14-10
+04-82
 11-132
 14-10
 04-82
@@ -6226,26 +6342,26 @@ BAG-Fundstelle
 12-78
 11-132
 16-063
-12-78
-16-063
-04-82
-16-063
-04-82
-04-82
-16-063
-12-78
-13-92
-18-060
-16-063
-18-050
-11-132
-13-92
-16-063
-18-050
-13-92
 
-53
+860.111
 Element
+Art. 40a Abs. 4
+Titel 4.2.5
+Art. 41
+Art. 41
+Art. 41 Abs. 3
+Art. 41a
+Art. 41a
+Art. 41a Abs. 1
+Art. 41a Abs. 1
+Art. 41a Abs. 1
+Titel 4.2.6
+Titel 4.2.6
+Art. 41b
+Art. 41b
+Art. 41b
+Art. 41b
+Art. 41b Abs. 1, c
 Art. 41b Abs. 1, d
 Art. 41b Abs. 2, c
 Art. 41b Abs. 2, d
@@ -6274,26 +6390,26 @@ Art. T3-1
 Titel T4
 Art. T4-1
 Titel T5
-Art. T5-1
-Titel T6
-Art. T6-1
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 3
-Anhang 4
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 6
-Anhang 6
 
-860.111
+54
 Beschluss
+19.09.2012
+19.10.2016
+20.10.2004
+19.10.2016
+20.10.2004
+20.10.2004
+19.10.2016
+19.09.2012
+23.10.2013
+22.08.2018
+19.10.2016
+20.06.2018
+02.11.2011
+30.10.2013
+19.10.2016
+20.06.2018
+23.10.2013
 23.10.2013
 23.10.2013
 23.10.2013
@@ -6322,25 +6438,25 @@ Beschluss
 23.10.2013
 23.10.2013
 27.04.2016
-27.04.2016
-19.10.2016
-19.10.2016
-02.11.2011
-13.12.2017
-02.11.2011
-23.10.2013
-16.09.2015
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-20.06.2018
 
 Inkrafttreten
+01.01.2013
+01.01.2017
+01.01.2005
+01.01.2017
+01.01.2005
+01.01.2005
+01.01.2017
+01.01.2013
+01.01.2014
+01.12.2018
+01.01.2017
+01.08.2018
+01.01.2012
+01.01.2014
+01.01.2017
+01.08.2018
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -6369,25 +6485,25 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.05.2016
-01.05.2016
-01.01.2017
-01.01.2017
-01.01.2012
-01.04.2018
-01.01.2012
-01.01.2014
-01.12.2015
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.08.2018
 
 Änderung
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 eingefügt
@@ -6416,25 +6532,25 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
 
 BAG-Fundstelle
+12-78
+16-063
+04-82
+16-063
+04-82
+04-82
+16-063
+12-78
+13-92
+18-060
+16-063
+18-050
+11-132
+13-92
+16-063
+18-050
+13-92
 13-92
 13-92
 13-92
@@ -6463,6 +6579,86 @@ BAG-Fundstelle
 13-91
 13-91
 16-036
+
+55
+Element
+Art. T5-1
+Titel T6
+Art. T6-1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 6
+Anhang 6
+
+860.111
+Beschluss
+27.04.2016
+19.10.2016
+19.10.2016
+02.11.2011
+13.12.2017
+02.11.2011
+23.10.2013
+16.09.2015
+09.11.2016
+23.10.2013
+09.11.2016
+23.10.2013
+09.11.2016
+23.10.2013
+09.11.2016
+23.10.2013
+20.06.2018
+
+Inkrafttreten
+01.05.2016
+01.01.2017
+01.01.2017
+01.01.2012
+01.04.2018
+01.01.2012
+01.01.2014
+01.12.2015
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.08.2018
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+
+BAG-Fundstelle
 16-036
 16-063
 16-063
@@ -6480,10 +6676,6 @@ BAG-Fundstelle
 16-077
 13-92
 18-050
-
-860.111
-
-54
 
 1
 
