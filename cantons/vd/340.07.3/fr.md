@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.07.3"
 title: "RÈGLEMENT sur le statut des personnes détenues placées dans un établissement de détention pour mineurs"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad3e84a6-2c42-41c8-86d1-21de7332b1cb/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.07.3?id=fe6d4c9c-5b8a-4026-8f74-bdcfc08432bc"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24321"
 format: "portal-html"
 ---
@@ -237,7 +237,7 @@ arrête
 - b. de leurs pièces d'uniforme et
 - c. du matériel qui leur a été remis ou mis à leur disposition.
 
-<sup>2</sup> En cas de détérioration ou de destruction volontaire, le coût de la réparation ou du remplacement peut être mis à la charge de l'auteur du dommage et prélevé sur son compte disponible. Les sanctions disciplinaires et les poursuites pénales demeurent réservées.
+<sup>2</sup> En cas de dégâts, causés intentionnellement ou par négligence, le coût de la réparation ou du remplacement est mis à la charge de l'auteur du dommage et prélevé sur son compte disponible ou réservé, au besoin sans son accord. Les sanctions disciplinaires et les poursuites pénales demeurent réservées.
 
 ## Section III Règles de vie
 
@@ -347,23 +347,21 @@ arrête
 
 <sup>5</sup> Avec l'autorisation de la direction de l'établissement, les personnes détenues peuvent recevoir des journaux, des revues ou des livres dont le montant de l'abonnement ou le coût d'achat est pris en charge par un tiers.
 
-###### Art. 42 Radio - CD[^5]
+###### Art. 42 Radio-télévision-multimédia en cellule[^5]
 
-<sup>1</sup> Les personnes détenues peuvent écouter la radio dans leur cellule. Le volume d'écoute est adapté aux circonstances, notamment l'environnement et l'heure d'écoute.
+<sup>1</sup> Les personnes détenues peuvent disposer, aux conditions fixées par l'établissement, dans leur cellule d'une radio, d'une télévision ou d'un appareil multimédia. Le volume sonore de ces dispositifs est adapté aux circonstances, notamment l'environnement et l'heure d'utilisation.
 
-<sup>2</sup> Seul le matériel radiophonique fourni par l'établissement est autorisé en cellule.
+<sup>2</sup> Seul le matériel radio, télévisuel ou multimédia fourni par l'établissement ou validé par la direction de l'établissement est autorisé en cellule.
 
-###### Art. 43 Télévision[^6]
+###### Art. 43 Radio-télévision-multimédia communautaire[^6]
 
-<sup>1</sup> Les téléviseurs ne sont pas autorisés en cellule.
+<sup>1</sup> ...
 
-<sup>2</sup> Les personnes détenues qui souhaitent faire usage du téléviseur mis à leur disposition dans les différents lieux communs des divisions respectent les modalités prévues par la direction de l'établissement.
+<sup>2</sup> Les personnes détenues qui souhaitent faire usage de radios, de téléviseurs ou de matériel multimédia mis à leur disposition dans les différents lieux communs de l'établissement respectent les modalités prévues par la direction de l'établissement.
 
-###### Art. 44 Consoles de jeux, lecteurs DVD[^7]
+###### Art. 44 ...[^7]
 
-<sup>1</sup> Les consoles de jeux et les lecteurs DVD ne sont pas autorisés en cellule.
-
-<sup>2</sup> Les personnes détenues qui souhaitent faire usage des consoles de jeux et des lecteurs DVD mis à leur disposition dans les différents lieux communs des divisions respectent les modalités prévues par la direction de l'établissement.
+...
 
 ###### Art. 45 Ordinateurs et Internet
 
