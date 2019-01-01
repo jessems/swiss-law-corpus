@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2017-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20170914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20170914-de-pdf-a.pdf"
+version: "2019-01-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20190102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20190102-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -29,7 +29,7 @@ In Kraft getreten am 16. Oktober 1995
 Änderungen angenommen am 25. September 2015
 In Kraft getreten am 14. September 2017
 
-(Stand am 14. September 2017)
+(Stand am 2. Januar 2019)
 
 Präambel
 Die Vertragsparteien
@@ -829,8 +829,7 @@ genehmigt wurde, muss so hergestellt sein, dass es (er) mit dem genehmigten Typ 
 
 Die Genehmigungsbehörde einer Vertragspartei, die eine Typengenehmigung nach einer dem Übereinkommen von 1958 angeschlossenen UNRegelung erteilt, überprüft, ob geeignete Vorkehrungen getroffen wurden
 und schriftlich dokumentierte Prüfverfahren vorhanden sind, die für jede
-Genehmigung mit dem Hersteller abzustimmen sind, nach denen in festglegten Abständen die Prüfungen oder entsprechenden Kontrollen durchgeführt werden können, die erforderlich sind, um eine kontinuierliche
-Übereinstimmung mit dem genehmigten Typ zu gewährleisten, und die gegebenenfalls in der genannten UN-Regelung festgelegt sind.
+Genehmigung mit dem Hersteller abzustimmen sind, nach denen in festglegten Abständen die Prüfungen oder entsprechenden Kontrollen durchgeführt werden können, die erforderlich sind, um eine kontinuierliche Übereinstimmung mit dem genehmigten Typ zu gewährleisten, und die gegebenenfalls in der genannten UN-Regelung festgelegt sind.
 
 2.3
 
@@ -898,8 +897,7 @@ in den Abschnitten 1 und 2 (Anfangsbewertung und Vorkehrungen für die
 qualifiziert oder anerkannt sind) durchgeführten Überwachungstätigkeiten
 müssen als Erfüllung der Anforderungen nach Absatz 3.1.1 bezüglich der bei
 der Anfangsbewertung eingeführten Verfahren akzeptiert werden.
-3.1.1.2 Bei der Häufigkeit der (anderen als den in Absatz 3.1.1.1 genannten) Überprüfungen durch die Genehmigungsbehörde ist sicherzustellen, dass die
-entsprechenden, gemäss den Abschnitten 1 und 2 dieses Anhangs durchgeführten, Überprüfungen in Zeitintervallen gemäss einer Risikobewertungsmethode wiederholt werden, die der internationalen Norm ISO 31000:2009
+3.1.1.2 Bei der Häufigkeit der (anderen als den in Absatz 3.1.1.1 genannten) Überprüfungen durch die Genehmigungsbehörde ist sicherzustellen, dass die entsprechenden, gemäss den Abschnitten 1 und 2 dieses Anhangs durchgeführten, Überprüfungen in Zeitintervallen gemäss einer Risikobewertungsmethode wiederholt werden, die der internationalen Norm ISO 31000:2009
 Risikomanagement – Grundsätze und Leitlinien entspricht, wobei die Überprüfungen in jedem Fall mindestens alle drei Jahre zu wiederholen sind. Diese Methode hat den Nichtübereinstimmungsmitteilungen von Vertragsparteien nach Artikel 4 des Übereinkommens von 1958 besonders Rechnung zu
 tragen.
 3.2
@@ -1526,8 +1524,8 @@ Genehmigung erteilt. In diesem Fall wird nach Anhang 4 des Übereinkommens von 1
 
 Die Genehmigungsbehörde stellt sicher, dass die Genehmigungsunterlagen
 Folgendes umfassen:
-(a) eine Aufstellung der Worst-Case-Auswahl und die Begründung für
-diese Auswahl, wobei auch vom Hersteller bereitgestellte Informationen einfliessen können;
+(a) eine Aufstellung der Worst-Case-Auswahl und die Begründung für diese Auswahl, wobei auch vom Hersteller bereitgestellte Informationen
+einfliessen können;
 (b) eine Aufstellung sämtlicher wesentlicher technischer Interpretationen,
 die angestellt wurden, der verschiedenen angewandten Prüfungsmethoden oder der neu eingeführten Technologien;
 (c) einen Prüfungsbericht des technischen Diensts mit den nach Massgabe
@@ -1576,9 +1574,7 @@ Hersteller entsprechend.
 2.5
 
 Bei erfolgten Veränderungen der in den Informationsunterlagen und Prüfungsberichten festgehaltenen Einzelmerkmale des Typs, die nach Ansicht
-der Vertragspartei voraussichtlich keine nennenswerten Negativauswirkungen auf die Umwelt- und/oder Funktionssicherheit haben, wird unter der
-Voraussetzung, dass der Typ in jedem Fall weiterhin den Vorschriften der
-betreffenden UN-Regelungen entspricht, die Änderung der UN-Typengenehmigung als «Revision» bezeichnet.
+der Vertragspartei voraussichtlich keine nennenswerten Negativauswirkungen auf die Umwelt- und/oder Funktionssicherheit haben, wird unter der Voraussetzung, dass der Typ in jedem Fall weiterhin den Vorschriften der betreffenden UN-Regelungen entspricht, die Änderung der UN-Typengenehmigung als «Revision» bezeichnet.
 In diesem Fall gibt die Vertragspartei soweit erforderlich korrigierte Seiten
 der Informationsunterlagen und Prüfungsberichte heraus, aus denen die Art
 der Änderung und das Datum der Neuausgabe klar hervorgehen. Eine konsolidierte, aktualisierte Fassung der Informationsunterlagen und Prüfungsberichte mit einer ausführlichen Beschreibung der Änderungen erfüllt diese
@@ -2310,6 +2306,10 @@ verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung 
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
 Reglemente6
 
+Reglement Nr. 0 zum Übereinkommen
+Einheitliche Vorschriften hinsichtlich die Internationale GesamtfahrzeugTypengenehmigung
+Angewendet durch die Schweiz seit dem 19. Juli 2018
+
 Reglement Nr. 1 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer
 mit Glühlampen der Kategorie R2 für asymmetrisches Abblendlicht und/oder
@@ -2326,11 +2326,6 @@ für das hintere Kontrollschild von Motorfahrzeugen (ohne Motorräder) und
 ihren Anhängern
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 5 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der «Sealed Beam»Scheinwerfer (SB-Scheinwerfer) für europäisches Abblendlicht und/oder
-Fernlicht für Motorfahrzeuge
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
 6
 
 Text und Geltungsbereich der Reglemente werden in der AS nicht veröffentlicht. Der
@@ -2339,13 +2334,18 @@ der Vereinten Nationen eingesehen werden:
 www.unece.org/trans/main/wp29/wp29regs.html
 Der Geltungsbereich ist auf der Internetseite der Vereinten Nationen einsehbar:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(AS 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793).
+(AS 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793, 2019 477).
 
 49
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 5 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der «Sealed Beam»Scheinwerfer (SB-Scheinwerfer) für europäisches Abblendlicht und/oder
+Fernlicht für Motorfahrzeuge
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 6 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Richtungsblinker
@@ -2373,11 +2373,6 @@ hinsichtlich des Schutzes des Fahrzeugführers vor der Lenkanlage bei
 Unfallstössen
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 13 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Fahrzeuge der Kategorien
-M, N und O hinsichtlich der Bremsen
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
 50
 
 0.741.411
@@ -2385,6 +2380,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 13 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Fahrzeuge der Kategorien
+M, N und O hinsichtlich der Bremsen
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 13-H zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Personenwagen hinsichtlich
@@ -2411,17 +2411,17 @@ Einheitliche Vorschriften für die Genehmigung der vorderen
 Nebelscheinwerfer für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 20 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Scheinwerfer
-mit Halogenlampen H4 für asymmetrisches Abblendlicht und/oder Fernlicht
-für Motorfahrzeuge
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
 51
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 20 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Scheinwerfer
+mit Halogenlampen H4 für asymmetrisches Abblendlicht und/oder Fernlicht
+für Motorfahrzeuge
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 21 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge
@@ -2450,11 +2450,6 @@ luftverunreinigender Stoffe aus dem Motor;
 IV. die Messung der Leistung von Motoren mit Selbstzündung (Dieselmotoren)
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 25 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der in Fahrzeugsitze
-einbezogenen und nicht einbezogenen Kopfstützen
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
 52
 
 0.741.411
@@ -2462,6 +2457,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 25 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der in Fahrzeugsitze
+einbezogenen und nicht einbezogenen Kopfstützen
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 27 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Warndreiecke
@@ -2486,17 +2486,17 @@ Einheitliche Vorschriften für die Genehmigung der «Sealed-Beam»- HalogenSchei
 und/oder Fernlicht für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 32 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge
-hinsichtlich des Verhaltens der Struktur des angestossenen Fahrzeugs bei
-einem Heckaufprall
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
 53
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 32 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge
+hinsichtlich des Verhaltens der Struktur des angestossenen Fahrzeugs bei
+einem Heckaufprall
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 33 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge
@@ -2525,12 +2525,6 @@ Selbstzündung (Dieselmotoren) und der mit einem Motor mit Selbstzündung
 ausgerüsteten Fahrzeuge hinsichtlich der Emission von Schadstoffen
 aus dem Motor
 Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-Reglement Nr. 50 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Stand-, Schluss-,
-Bremsleuchten, Richtungsblinker und Beleuchtungseinrichtungen für das
-hintere Kontrollschild für Motorräder und diesen gleichgestellte Fahrzeuge
-Angewendet durch die Schweiz seit dem 2. Februar 1996
 54
 
 0.741.411
@@ -2538,6 +2532,12 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 50 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Stand-, Schluss-,
+Bremsleuchten, Richtungsblinker und Beleuchtungseinrichtungen für das
+hintere Kontrollschild für Motorräder und diesen gleichgestellte Fahrzeuge
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 51 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
@@ -2561,18 +2561,17 @@ Reglement Nr. 57 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorräder und ihnen gleichgestellte Fahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 58 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der:
-I. Einrichtungen für den hinteren Unterfahrschutz;
-II. Fahrzeuge hinsichtlich des Anbaus von Einrichtungen eines genehmigten
-Typs für den hinteren Unterfahrschutz;
-
 55
 
 0.741.411
 
 Strassenverkehr
 
+Reglement Nr. 58 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der:
+I. Einrichtungen für den hinteren Unterfahrschutz;
+II. Fahrzeuge hinsichtlich des Anbaus von Einrichtungen eines genehmigten
+Typs für den hinteren Unterfahrschutz;
 III. Fahrzeuge hinsichtlich ihres hinteren Unterfahrschutzes
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
@@ -2600,11 +2599,6 @@ Angewendet durch die Schweiz seit dem 2. Februar 1996
 Reglement Nr. 72 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer mit Halogenlampen HS1 für asymmetrisches Abblendlicht und Fernlicht für Motorräder
 Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-Reglement Nr. 73 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Lastwagen, Anhängern
-und Sattelanhängern hinsichtlich ihres Seitenschutzes
-Angewendet durch die Schweiz seit dem 2. Februar 1996
 56
 
 0.741.411
@@ -2612,6 +2606,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 73 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Lastwagen, Anhängern
+und Sattelanhängern hinsichtlich ihres Seitenschutzes
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 76 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer für
@@ -2636,15 +2635,16 @@ Reglement Nr. 82 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorfahrräder mit Halogenlampen HS2
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 83 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der
-Emission von Schadstoffen aus dem Motor entsprechend den Treibstofferfordernissen des Motors
-Angewendet durch die Schweiz seit dem 2. Februar 1996
 57
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 83 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der
+Emission von Schadstoffen aus dem Motor entsprechend den Treibstofferfordernissen des Motors
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 84 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen,
@@ -2673,10 +2673,6 @@ Einheitliche Vorschriften für die Genehmigung der Seitenmarkierungsleuchten
 für Motorfahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 98 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-Scheinwerfer mit Gasentladungs-Lichtquellen
-Angewendet durch die Schweiz seit dem 12. Februar 2011
-
 58
 
 0.741.411
@@ -2684,6 +2680,10 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 98 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Motorfahrzeug-Scheinwerfer mit Gasentladungs-Lichtquellen
+Angewendet durch die Schweiz seit dem 12. Februar 2011
 
 Reglement Nr. 99 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Gasentladungs-Lichtquellen für genehmigte Gasentladungs-Leuchteinheiten von Motorfahrzeugen
@@ -2707,15 +2707,15 @@ II. von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer
 Kurzkupplungseinrichtung
 Angewendet durch die Schweiz seit dem 13. Dezember 1996
 
-Reglement Nr. 103 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Austauschkatalysatoren
-Angewendet durch die Schweiz seit dem 23. Februar 1997
-
 59
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 103 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Austauschkatalysatoren
+Angewendet durch die Schweiz seit dem 23. Februar 1997
 
 Reglement Nr. 104 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung retroreflektierender
@@ -2742,11 +2742,6 @@ Einheitliche Vorschriften für die Genehmigung der Herstellung
 runderneuerter Luftreifen für Motorfahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 23. Juni 1998
 
-Reglement Nr. 109 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Herstellung
-runderneuerter Luftreifen für Nutzfahrzeuge und ihre Anhänger
-Angewendet durch die Schweiz seit dem 23. Juni 1998
-
 60
 
 0.741.411
@@ -2754,6 +2749,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 109 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Herstellung
+runderneuerter Luftreifen für Nutzfahrzeuge und ihre Anhänger
+Angewendet durch die Schweiz seit dem 23. Juni 1998
 
 Reglement Nr. 110 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der:
@@ -2779,18 +2779,17 @@ Einheitliche Vorschriften für die Genehmigung von MotorfahrzeugScheinwerfern f�
 ausgerüstet mit Glühlampen
 Angewendet durch die Schweiz seit dem 21. September 2001
 
-Reglement Nr. 114 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung:
-I. eines airbag-Moduls für ein Ersatz-Airbag-System;
-II. eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines
-Airbag-Moduls;
-
 61
 
 0.741.411
 
 Strassenverkehr
 
+Reglement Nr. 114 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung:
+I. eines airbag-Moduls für ein Ersatz-Airbag-System;
+II. eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines
+Airbag-Moduls;
 III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad
 eingebaut ist
 Angewendet durch die Schweiz seit dem 1. Februar 2003
@@ -2816,11 +2815,6 @@ Einheitliche Vorschriften über das Brennverhalten von Materialien
 der Innenausstattung von Motorfahrzeugen bestimmter Klassen
 Angewendet durch die Schweiz seit dem 6. April 2005
 
-Reglement Nr. 119 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Abbiegescheinwerfern
-für Motorfahrzeuge
-Angewendet durch die Schweiz seit dem 6. April 2005
-
 62
 
 0.741.411
@@ -2828,6 +2822,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 119 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Abbiegescheinwerfern
+für Motorfahrzeuge
+Angewendet durch die Schweiz seit dem 6. April 2005
 
 Reglement Nr. 120 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren
@@ -2852,16 +2851,16 @@ Einheitliche Vorschriften für die Genehmigung von adaptiven
 Frontbeleuchtungssystemen (AFS) für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 2007
 
-Reglement Nr. 124 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Rädern für Personenwagen
-und ihre Anhänger
-Angewendet durch die Schweiz seit dem 2. Februar 2007
-
 63
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 124 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Rädern für Personenwagen
+und ihre Anhänger
+Angewendet durch die Schweiz seit dem 2. Februar 2007
 
 Reglement Nr. 125 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
@@ -2890,11 +2889,6 @@ Einheitliche Vorschriften für die Genehmigung von weiterentwickelten
 Kinder-Rückhaltesystemen (ECRS)
 Angewendet durch die Schweiz seit dem 9. Juli 2013
 
-Reglement Nr. 130 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
-hinsichtlich ihres Spurhaltewarnsystems (LDWS)
-Angewendet durch die Schweiz seit dem 9. Juli 2013
-
 64
 
 0.741.411
@@ -2902,6 +2896,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 130 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
+hinsichtlich ihres Spurhaltewarnsystems (LDWS)
+Angewendet durch die Schweiz seit dem 9. Juli 2013
 
 Reglement Nr. 131 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
@@ -2926,16 +2925,16 @@ Bauteile hinsichtlich den Sicherheitsvorschriften für wasserstoffbetriebene
 Fahrzeuge
 Angewendet durch die Schweiz seit dem 15. Juni 2015
 
-Reglement Nr. 135 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
-ihres Verhaltens bei Seitenaufprall-Tests gegen einen Pfahl
-Angewendet durch die Schweiz seit dem 15. Juni 2015
-
 65
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 135 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
+ihres Verhaltens bei Seitenaufprall-Tests gegen einen Pfahl
+Angewendet durch die Schweiz seit dem 15. Juni 2015
 
 Reglement Nr. 136 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klasse L
@@ -2959,11 +2958,6 @@ Reglement Nr. 140 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Personenwagen hinsichtlich der elektronischen Fahrdynamik-Regelsysteme (ESC)
 Angewendet durch die Schweiz seit dem 22. Januar 2017
 
-Reglement Nr. 141 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
-ihrem Reifendruck-Überwachungssystem
-Angewendet durch die Schweiz seit dem 22. Januar 2017
-
 66
 
 0.741.411
@@ -2971,6 +2965,11 @@ Annahme harmonisierter technischer Regelungen für Radfahrzeuge,
 Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür
 verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von
 Genehmigungen, die nach diesen Regelungen erteilt wurden. Übereink. der Vereinten Nationen
+
+Reglement Nr. 141 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
+ihrem Reifendruck-Überwachungssystem
+Angewendet durch die Schweiz seit dem 22. Januar 2017
 
 Reglement Nr. 142 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Personenwagen hinsichtlich der Montage von Reifen
@@ -2982,10 +2981,29 @@ für Dual-Fuel-Motoren von schweren Motorfahrzeugen, bestimmt zum Einbau
 in deren Dieselmotoren und schwere Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 19. Juni 2017
 
+Reglement Nr. 144 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Unfall-Notrufsystemen
+(AECS)
+Angewendet durch die Schweiz seit dem 19. Juli 2018
+
+Reglement Nr. 145 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von ISOFIX-Verankerungssystemen, obere ISOFIX-Verankerungspunkte und i-Size-Sitzpositionen
+Angewendet durch die Schweiz seit dem 19. Juli 2018
+
+Reglement Nr. 146 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer
+Bauteile hinsichtlich deren Sicherheit, für wasserstoffbetriebene Fahrzeuge der
+Klassen L1, L2, L3, L4 und L5
+Angewendet durch die Schweiz seit dem 2. Januar 2019
+
 67
 
 0.741.411
 
-68
-
 Strassenverkehr
+
+Reglement Nr. 147 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von mechanischen Verbindungseinrichtungen für landwirtschaftliche Fahrzeugkombinationen
+Angewendet durch die Schweiz seit dem 2. Januar 2019
+
+68
