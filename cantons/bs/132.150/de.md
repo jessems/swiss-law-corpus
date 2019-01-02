@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.150"
 title: "Verordnung über den Testbetrieb für die elektronische Stimmabgabe"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/3735/show_as_json"
+version: "2019-01-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/4588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4697"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Testbetrieb für die elektronische Stimmabgabe [^1] \*
 
-Vom 26. Mai 2009 (Stand 1. März 2016)
+Vom 26. Mai 2009 (Stand 3. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,19 +43,15 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Wahlen und Abstimmungen des Präsidialdepartements organisiert die elektronische Stimmabgabe.
 
-###### § 4 Beherbergender Kanton
+###### § 4 Vote électronique-System \*
 
-<sup>1</sup> Der Kanton Genf beherbergt die Stimmberechtigten des Kantons Basel-Stadt auf seinem Vote électronique-System. \*
+<sup>1</sup> Zwecks Durchführung der elektronischen Stimmabgabe schliesst der Kanton Basel-Stadt einen Dienstleistungsvertrag mit einer Anbieterin oder einem Anbieter ab, die beziehungsweise der über ein nach bundesrechtlichen Vorschriften zertifiziertes Vote électronique-System verfügt. \*
 
-<sup>2</sup> Der beherbergende Kanton kontrolliert bei der Stimmabgabe die Stimmberechtigung aufgrund der von der organisierenden Behörde zur Verfügung gestellten Daten aus dem Stimmregister.
+<sup>2</sup> … \*
 
-<sup>3</sup> Eine Übereinkunft zwischen dem Kanton Genf, dem Kanton Basel-Stadt und dem Bund regelt die Einzelheiten, insbesondere die Einhaltung der Bestimmungen zu den Versuchen mit elektronischer Stimmabgabe in der Verordnung des Bundes über die politischen Rechte vom 24. Mai 1978 (Art. 27a – 27q) sowie die Zuständigkeiten, Aufgaben und Verantwortlichkeiten.
+<sup>3</sup> … \*
 
-###### § 5 Stimmregisterdaten
-
-<sup>1</sup> Die organisierende Behörde liefert die Stimmregisterdaten über gesicherte Dienste an den beherbergenden Kanton.
-
-<sup>2</sup> Der beherbergende Kanton versieht die Daten mit den für die elektronische Stimmabgabe notwendigen Informationen und retourniert diese ebenfalls über gesicherte Dienste.
+###### § 5 \* …
 
 # II. Abstimmungs- und Wahlunterlagen \*
 
@@ -81,6 +77,14 @@ beschliesst:
 
 <sup>3</sup> Der Stimmrechtsausweis kann zusätzliche Sicherheitselemente beinhalten.
 
+###### § 8a \* Wahlkomitee
+
+<sup>1</sup> Das Wahlkomitee besteht aus den Beauftragten des Regierungsrates für Wahlen und Abstimmungen und aus Mitarbeitenden der Staatskanzlei. Es hat folgende Aufgaben:
+
+- a) Verschlüsselung und Bereitstellung der elektronischen Urne
+- b) Abgabe der Kontrollstimmen
+- c) Entschlüsselung der Urne und Überprüfung der Kontrollstimmen am Abstimmungssonntag.
+
 ###### § 9 Öffnung und Schliessung der elektronischen Urne
 
 <sup>1</sup> Die elektronische Urne wird am viertletzten Montag, 12.00 Uhr, vor dem Abstimmungs- oder Wahlsonntag geöffnet und am Samstag vor dem Abstimmungs- oder Wahlsonntag um 12.00 Uhr geschlossen. \*
@@ -105,15 +109,9 @@ beschliesst:
 
 <sup>3</sup> Die im Vote électronique-System zuerst registrierte Stimmabgabe wird für gültig erklärt. Alle später registrierten Stimmabgaben der gleichen Person bleiben unberücksichtigt.
 
-###### § 13 Prüfung des Vote électronique-Systems
+###### § 13 \* …
 
-<sup>1</sup> Der beherbergende Kanton prüft das Vote électronique-System regelmässig, insbesondere auf dessen Verfügbarkeit, Funktionalität und Sicherheit.
-
-<sup>2</sup> Hat die organisierende Behörde begründete Zweifel an der Sicherheit des Vote électronique-Systems, veranlasst sie zusätzliche Prüfungen.
-
-###### § 14 \* Lieferschein
-
-<sup>1</sup> Die organisierende Behörde erstellt einen Lieferschein zur Protokollierung der Datenübermittlungen.
+###### § 14 \* …
 
 ###### § 15 Schlussprotokoll
 
@@ -146,14 +144,10 @@ KB 20.06.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.05.2009 | 21.06.2009 | Erlass | Erstfassung | KB 20.06.2009 |
-| 01.03.2011 | 15.03.2011 | § 1 Abs. 2 | geändert | - |
 | 01.03.2011 | 15.03.2011 | Titel II. | geändert | - |
-| 01.03.2011 | 15.03.2011 | § 6 Abs. 1 | geändert | - |
 | 01.03.2011 | 15.03.2011 | § 16 Abs. 1 | geändert | - |
 | 26.11.2013 | 01.01.2014 | § 1 Abs. 1 | geändert | - |
-| 26.11.2013 | 01.01.2014 | § 2 Abs. 1 | geändert | - |
 | 26.11.2013 | 01.01.2014 | § 9 Abs. 1 | geändert | - |
-| 26.11.2013 | 01.01.2014 | § 14 | totalrevidiert | - |
 | 23.02.2016 | 01.03.2016 | Erlasstitel | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 1 Abs. 2 | aufgehoben | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 1 Abs. 3 | eingefügt | KB 27.02.2016 |
@@ -161,13 +155,20 @@ KB 20.06.2009
 | 23.02.2016 | 01.03.2016 | § 2 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 2 Abs. 2 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 2 Abs. 3 | eingefügt | KB 27.02.2016 |
-| 23.02.2016 | 01.03.2016 | § 4 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 6 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 7 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 8 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 8 Abs. 2 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 10 Abs. 1 | geändert | KB 27.02.2016 |
 | 23.02.2016 | 01.03.2016 | § 15 Abs. 1 | geändert | KB 27.02.2016 |
+| 04.12.2018 | 03.01.2019 | § 4 | Titel geändert | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 1 | geändert | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 2 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 3 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 5 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 8a | eingefügt | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 13 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 14 | aufgehoben | KB 29.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -176,24 +177,27 @@ KB 20.06.2009
 | Erlass | 26.05.2009 | 21.06.2009 | Erstfassung | KB 20.06.2009 |
 | Erlasstitel | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 1 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
-| § 1 Abs. 2 | 01.03.2011 | 15.03.2011 | geändert | - |
 | § 1 Abs. 2 | 23.02.2016 | 01.03.2016 | aufgehoben | KB 27.02.2016 |
 | § 1 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
 | § 2 | 23.02.2016 | 01.03.2016 | Titel geändert | KB 27.02.2016 |
-| § 2 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
 | § 2 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 2 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 2 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
-| § 4 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 4 | 04.12.2018 | 03.01.2019 | Titel geändert | KB 29.12.2018 |
+| § 4 Abs. 1 | 04.12.2018 | 03.01.2019 | geändert | KB 29.12.2018 |
+| § 4 Abs. 2 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 4 Abs. 3 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 5 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | Titel II. | 01.03.2011 | 15.03.2011 | geändert | - |
-| § 6 Abs. 1 | 01.03.2011 | 15.03.2011 | geändert | - |
 | § 6 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 7 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 8 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 8 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8a | 04.12.2018 | 03.01.2019 | eingefügt | KB 29.12.2018 |
 | § 9 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
 | § 10 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
-| § 14 | 26.11.2013 | 01.01.2014 | totalrevidiert | - |
+| § 13 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 14 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | § 15 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 16 Abs. 1 | 01.03.2011 | 15.03.2011 | geändert | - |
 
