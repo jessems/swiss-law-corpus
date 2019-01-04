@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "153.718"
-title: "Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Amt für Grundbuch und Geoinformation"
+title: "Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung der Veröffentlichung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.718/versions/1892/show_as_json"
+version: "2019-01-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.718/versions/1920/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21497"
 format: "lexwork"
 ---
 
 153.718
 
-Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Amt für Grundbuch und Geoinformation \*
+Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung der Veröffentlichung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt \*
 
-Vom 19. Dezember 2012 (Stand 1. Januar 2019)
+Vom 19. Dezember 2012 (Stand 5. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -40,6 +40,7 @@ GS 2013/003
 | 28.11.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017/076 |
 | 02.10.2018 | 01.01.2019 | Erlasstitel | geändert | GS 2018/060 |
 | 02.10.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | GS 2018/060 |
+| 14.12.2018 | 05.01.2019 | Erlasstitel | geändert | GS 2019/004 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -47,6 +48,7 @@ GS 2013/003
 |---|---|---|---|---|
 | Erlass | 19.12.2012 | 01.01.2013 | Erstfassung | GS 2013/003 |
 | Erlasstitel | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| Erlasstitel | 14.12.2018 | 05.01.2019 | geändert | GS 2019/004 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | § 1 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | § 1 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
