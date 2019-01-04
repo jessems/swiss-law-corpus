@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "153.719"
-title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- Erwachsenenschutz"
+title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.719/versions/1761/show_as_json"
+version: "2019-01-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.719/versions/1921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21513"
 format: "lexwork"
 ---
 
 153.719
 
-Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- Erwachsenenschutz
+Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- und Erwachsenenschutz \*
 
-Vom 24. Januar 2013 (Stand 1. Januar 2018)
+Vom 24. Januar 2013 (Stand 5. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -44,12 +44,14 @@ GS 2013/006
 |---|---|---|---|---|
 | 24.01.2013 | 01.01.2013 | Erlass | Erstfassung | GS 2013/006 |
 | 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
+| 14.12.2018 | 05.01.2019 | Erlasstitel | geändert | GS 2019/005 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.01.2013 | 01.01.2013 | Erstfassung | GS 2013/006 |
+| Erlasstitel | 14.12.2018 | 05.01.2019 | geändert | GS 2019/005 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 
 [^1]: BGS 153.1
