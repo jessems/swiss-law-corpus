@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "153.719.1"
-title: "Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes"
+title: "Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes an einzelne Mitarbeitende"
 lang: "de"
-version: "2015-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.719.1/versions/1436/show_as_json"
+version: "2019-01-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.719.1/versions/1922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21550"
 format: "lexwork"
 ---
 
 153.719.1
 
-Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes
+Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes an einzelne Mitarbeitende \*
 
-Vom 11. September 2013 (Stand 1. Mai 2015)
+Vom 11. September 2013 (Stand 5. Januar 2019)
 
 Die Kindes- und Erwachsenenschutzbehörde,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### § 1
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter der Unterstützenden Dienste des Amtes für Kindes- und Erwachsenenschutz sowie Juristinnen und Juristen mit besonderen Aufgaben der Kindes- und Erwachsenenschutzbehörde werden ermächtigt, den von Massnahmen des Kindes- und Erwachsenenschutzes betroffenen Personen das rechtliche Gehör zu gewähren. \*
+<sup>1</sup> Juristinnen und Juristen der Unterstützenden Dienste des Amtes für Kindes- und Erwachsenenschutz sowie Mitarbeitende mit besonderen Aufgaben der Kindes- und Erwachsenenschutzbehörde werden ermächtigt, den von Massnahmen des Kindes- und Erwachsenenschutzes betroffenen Personen das rechtliche Gehör zu gewähren. \*
 
 ###### § 2
 
@@ -38,14 +38,18 @@ GS 2013/057
 | 11.09.2013 | 01.06.2013 | Erlass | Erstfassung | GS 2013/057 |
 | 11.06.2015 | 01.05.2015 | Ingress | geändert | GS 2015/021 |
 | 11.06.2015 | 01.05.2015 | § 1 Abs. 1 | geändert | GS 2015/021 |
+| 14.12.2018 | 05.01.2019 | Erlasstitel | geändert | GS 2019/006 |
+| 14.12.2018 | 05.01.2019 | § 1 Abs. 1 | geändert | GS 2019/006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.09.2013 | 01.06.2013 | Erstfassung | GS 2013/057 |
+| Erlasstitel | 14.12.2018 | 05.01.2019 | geändert | GS 2019/006 |
 | Ingress | 11.06.2015 | 01.05.2015 | geändert | GS 2015/021 |
 | § 1 Abs. 1 | 11.06.2015 | 01.05.2015 | geändert | GS 2015/021 |
+| § 1 Abs. 1 | 14.12.2018 | 05.01.2019 | geändert | GS 2019/006 |
 
 [^1]: BGS 211.1
 [^2]: SR 210
