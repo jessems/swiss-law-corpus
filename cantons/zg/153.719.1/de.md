@@ -1,106 +1,55 @@
 ---
 jurisdiction: "ZG"
 number: "153.719.1"
-title: "Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes"
+title: "Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes an einzelne Mitarbeitende"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/118850/de"
+version: "2019-01-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.719.1/versions/1922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21550"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 153.719.1
 
-Verfügung über die Delegation von Anhörungen im
-Rahmen der Gewährung des rechtlichen Gehörs betreffend
-Massnahmen des Kindes­ und Erwachsenenschutzes
-Vom 11. September 2013 (Stand 1. Mai 2015)
+Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes an einzelne Mitarbeitende \*
 
-Die Kindes­ und Erwachsenenschutzbehörde,
-gestützt auf § 42 Abs. 1 des Gesetzes betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August
-1911 (EG ZGB)1) i.V.m. Art. 447 des Schweizerischen Zivilgesetzbuches
-vom 10. Dezember 1907 (ZGB)2), *
+Vom 11. September 2013 (Stand 5. Januar 2019)
+
+Die Kindes- und Erwachsenenschutzbehörde,
+
+gestützt auf § 42 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^1] i.V.m. Art. 447 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^2], \*
+
 verfügt:
-§ 1
-1
-Mitarbeiterinnen und Mitarbeiter der Unterstützenden Dienste des Amtes
-für Kindes­ und Erwachsenenschutz sowie Juristinnen und Juristen mit be­
-sonderen Aufgaben der Kindes­ und Erwachsenenschutzbehörde werden er­
-mächtigt, den von Massnahmen des Kindes­ und Erwachsenenschutzes
-betroffenen Personen das rechtliche Gehör zu gewähren. *
-§ 2
-1
-Diese Verfügung tritt rückwirkend am 1. Juni 2013 in Kraft.
 
-1)
-2)
+###### § 1
 
-BGS 211.1
-SR 210
+<sup>1</sup> Juristinnen und Juristen der Unterstützenden Dienste des Amtes für Kindes- und Erwachsenenschutz sowie Mitarbeitende mit besonderen Aufgaben der Kindes- und Erwachsenenschutzbehörde werden ermächtigt, den von Massnahmen des Kindes- und Erwachsenenschutzes betroffenen Personen das rechtliche Gehör zu gewähren. \*
+
+###### § 2
+
+<sup>1</sup> Diese Verfügung tritt rückwirkend am 1. Juni 2013 in Kraft.
 
 GS 2013/057
 
-1
+# Änderungstabelle - Nach Beschluss
 
-153.719.1
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 11.09.2013 | 01.06.2013 | Erlass | Erstfassung | GS 2013/057 |
+| 11.06.2015 | 01.05.2015 | Ingress | geändert | GS 2015/021 |
+| 11.06.2015 | 01.05.2015 | § 1 Abs. 1 | geändert | GS 2015/021 |
+| 14.12.2018 | 05.01.2019 | Erlasstitel | geändert | GS 2019/006 |
+| 14.12.2018 | 05.01.2019 | § 1 Abs. 1 | geändert | GS 2019/006 |
 
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-11.09.2013
-11.06.2015
-11.06.2015
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.09.2013 | 01.06.2013 | Erstfassung | GS 2013/057 |
+| Erlasstitel | 14.12.2018 | 05.01.2019 | geändert | GS 2019/006 |
+| Ingress | 11.06.2015 | 01.05.2015 | geändert | GS 2015/021 |
+| § 1 Abs. 1 | 11.06.2015 | 01.05.2015 | geändert | GS 2015/021 |
+| § 1 Abs. 1 | 14.12.2018 | 05.01.2019 | geändert | GS 2019/006 |
 
-Inkrafttreten
-01.06.2013
-01.05.2015
-01.05.2015
-
-Element
-Erlass
-Ingress
-§ 1 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 2013/057
-GS 2015/021
-GS 2015/021
-
-153.719.1
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Ingress
-§ 1 Abs. 1
-
-Beschluss
-11.09.2013
-11.06.2015
-11.06.2015
-
-Inkrafttreten
-01.06.2013
-01.05.2015
-01.05.2015
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-GS Fundstelle
-GS 2013/057
-GS 2015/021
-GS 2015/021
-
-3
+[^1]: BGS 211.1
+[^2]: SR 210
