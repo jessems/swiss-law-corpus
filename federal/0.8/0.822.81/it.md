@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2018-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20180529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20180529-it-pdf-a.pdf"
+version: "2019-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20101
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 29 maggio 2018)
+(Stato 8 gennaio 2019)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -4294,9 +4294,15 @@ delle navi in mare e nei porti del 1996, e di successive versioni, come pure di 
 norme di direttive collegate dell’OIL e di altre norme, linee guida e raccolte delle
 pratiche internazionali relative alla protezione della sicurezza e della salute sul
 lavoro, inclusi i livelli di esposizione che essi possano identificare.
+Dovrebbero inoltre tenere conto della versione più recente del documento Guidance
+on eliminating shipboard harassment and bullying (direttive per l’eliminazione di
+molestie e maltrattamenti a bordo delle navi) pubblicato congiuntamente dall’International Chamber of Shipping e dalla Federazione internazionale dei lavoratori dei
+trasporti.40
 2. L’autorità competente dovrebbe garantire che le linee guida nazionali relative alla
 gestione della sicurezza e della salute sul lavoro trattino in particolare i seguenti
 punti:
+
+40
 
 74
 
@@ -4326,6 +4332,12 @@ f)
 
 gli effetti delle vibrazioni ai quali sono sottoposti i marittimi nei posti di
 lavoro e negli alloggi a bordo della nave;
+Paragrafo introdotto dal n. I degli emendamenti adottati dalla Commissione speciale
+tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 g)
 
@@ -4344,10 +4356,6 @@ equipaggiamento di carico e scarico;
 j)
 
 prevenzione e estinzione degli gli incendi;
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
 
 k)
 
@@ -4394,18 +4402,30 @@ risposta alle emergenze ed agli incidenti;
 
 b)
 
-effetti della dipendenza dalla droga e dall’alcool; e
+effetti della dipendenza dalla droga e dall’alcool;
 
 c)
 
-protezione e prevenzione dall’HIV/AIDS.
+protezione e prevenzione dall’HIV/AIDS; e
 
+d)41 molestie e maltrattamenti.
 Linea guida B4.3.2
 
 Esposizione al rumore
 
 1. L’autorità competente, insieme agli enti internazionali competenti e ai rappresentanti delle organizzazioni degli armatori e dei marittimi interessate, tenendo conto,
 ove appropriato, delle relative norme internazionali, dovrebbe esaminare continuamente la questione del rumore a bordo delle navi con l’obiettivo di migliorare la
+41
+
+Introdotta dal n. I degli emendamenti adottati dalla Commissione speciale tripartita il
+10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+
+75
+
+0.822.81
+
+Tutela dei lavoratori
+
 tutela dei marittimi, per quanto possibile, dagli effetti nocivo dell’esposizione al
 rumore.
 2. L’esame di cui al paragrafo 1 della presente Linea guida dovrebbe tenere conto
@@ -4417,12 +4437,6 @@ a)
 
 informazione dei marittimi in merito ai pericoli che un’esposizione prolungata a elevati livelli di rumore comporta per l’udito e la salute ed istruzione
 all’uso adeguato di dispositivi ed equipaggiamento di protezione dal rumore;
-
-75
-
-0.822.81
-
-Tutela dei lavoratori
 
 b)
 
@@ -4468,25 +4482,20 @@ Obblighi degli armatori
 1. Qualsiasi obbligo dell’armatore di fornire equipaggiamento protettivo o altri
 dispositivi per prevenire gli infortuni dovrebbe, in generale, essere accompagnato da
 norme concernenti l’obbligo per i marittimi di usare tali dispositivi e di osservare le
-misure previste per la prevenzione degli incidenti e la tutela della salute che li
-riguardano.
-2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla
-Guardia delle Macchine40 del 1963 (n. 119), e delle corrispondenti norme della
-Raccomandazione sulla Guardia alle Macchine del 1963 (n. 118) che dispongono
-l’obbligo per il datore di lavoro di garantire che il macchinario in funzione sia
-fornito di dispositivi di protezione e che sia proibito il suo uso senza tali adeguati
-dispositivi, mentre sussiste un obbligo del lavoratore di non utilizzare il macchinario
-
-40
-
 76
-
-RS 0.822.721.9
 
 0.822.81
 
 Lavoro marittimo. Conv. 2006
 
+misure previste per la prevenzione degli incidenti e la tutela della salute che li
+riguardano.
+2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla
+Guardia delle Macchine42 del 1963 (n. 119), e delle corrispondenti norme della
+Raccomandazione sulla Guardia alle Macchine del 1963 (n. 118) che dispongono
+l’obbligo per il datore di lavoro di garantire che il macchinario in funzione sia
+fornito di dispositivi di protezione e che sia proibito il suo uso senza tali adeguati
+dispositivi, mentre sussiste un obbligo del lavoratore di non utilizzare il macchinario
 se i dispositivi di protezione previsti di cui è fornito non sono collocati nel posto
 giusto, e di non rendere inefficaci tali dispositivi.
 Linea guida B4.3.5
@@ -4511,6 +4520,9 @@ circostanze di tutti gli incidenti sul lavoro e di tutti infortuni e le malattie
 ogni altro caso specificato dalle leggi e dai regolamenti nazionali.
 2. Dovrebbe essere preso in considerazione di includere quanto segue come materia
 di indagine:
+
+42
+
 a)
 
 l’ambiente di lavoro, come le superfici di lavoro, la disposizione dei macchinari, i mezzi di accesso, l’illuminazione ed i metodi di lavoro;
@@ -4532,12 +4544,20 @@ conseguenza dell’incremento del carico di lavoro;
 e)
 
 i problemi e le conseguenze derivanti dagli effetti dei progressi tecnici, come
-pure della loro influenza sulla composizione degli equipaggi; e
+pure della loro influenza sulla composizione degli equipaggi;
 
+RS 0.822.721.9
+
+77
+
+0.822.81
 f)
 
-i problemi derivanti da ogni incapacità umana.
+Tutela dei lavoratori
 
+i problemi derivanti da ogni incapacità umana; e
+
+g)43 i problemi derivanti da molestie e maltrattamenti.
 Linea guida B4.3.7
 
 Programmi nazionali di tutela e prevenzione
@@ -4547,13 +4567,6 @@ della tutela della sicurezza e della salute professionale e della prevenzione de
 incidenti sul lavoro, degli infortuni e delle malattie professionali che sono dovuti a
 rischi propri dell’arruolamento marittimo, dovrebbero essere intraprese ricerche
 sulle tendenze generali e sui rischi palesati dalle statistiche.
-
-77
-
-0.822.81
-
-Tutela dei lavoratori
-
 2. La realizzazione dei programmi di tutela e di prevenzione per la promozione
 della sicurezza e della salute sul lavoro dovrebbe essere organizzata in modo che
 l’autorità competente, gli armatori ed i marittimi o i loro rappresentanti e gli altri
@@ -4574,6 +4587,11 @@ Contenuto dei programmi di tutela e prevenzione
 1. Dovrebbe essere preso in considerazione di includere quanto segue tra le funzioni
 attribuite alle commissioni e degli altri organismi di cui al paragrafo 2 della Linea
 guida B4.3.7:
+
+43
+
+78
+
 a)
 
 l’elaborazione di linee guida e politiche nazionali relative ai sistemi di
@@ -4595,6 +4613,13 @@ la distribuzione di documentazioni e la diffusione di informazioni relative
 alla tutela della sicurezza e della salute sul lavoro ed alla prevenzione degli
 incidenti, in modo che pervengano ai marittimi a bordo della nave.
 
+Introdotta dal n. I degli emendamenti adottati dalla Commissione speciale tripartita il
+10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 2. Provvedimenti o raccomandazioni adottati dalle competenti autorità o dagli
 organismi nazionali o dalle organizzazioni internazionali interessati dovrebbero
 essere presi in considerazione per la preparazione dei testi relativi alle misure di
@@ -4604,13 +4629,6 @@ e della salute sul lavoro e di prevenzione degli incidenti, ogni Stato Membro
 dovrebbe aver il dovuto riguardo per ogni raccolta di raccomandazioni pratiche
 concernente la sicurezza e la salute dei marittimi che possa essere stata pubblicata
 dall’OIL.
-
-78
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
 Linea guida B4.3.9
 
 Formazione relativa alla tutela della sicurezza e
@@ -4655,7 +4673,13 @@ lavoro, che possa essere applicabile all’impiego dei marittimi. Siffatti regol
 dovrebbero inoltre specificare le misure atte a minimizzare i rischi professionali ai
 quali sono esposti i giovani marittimi nello svolgimento delle loro mansioni.
 2. Eccetto quando un giovane marittimo sia riconosciuto dall’autorità competente
-pienamente qualificato per una specifica mansione, i regolamenti dovrebbero stabilire restrizioni per i giovani marittimi che intraprendono, senza sorveglianza ed
+pienamente qualificato per una specifica mansione, i regolamenti dovrebbero stabi79
+
+0.822.81
+
+Tutela dei lavoratori
+
+lire restrizioni per i giovani marittimi che intraprendono, senza sorveglianza ed
 istruzione appropriate, certi tipi di lavoro che presentino un particolare rischio di
 incidenti o di effetti pregiudizievoli sulla loro salute o sul loro sviluppo fisico,
 oppure richiedano un particolare grado di maturità, esperienza o perizia. Nel determinare i tipi di lavoro che sono limitati dai regolamenti, l’autorità competente
@@ -4671,12 +4695,6 @@ il lavoro all’interno di caldaie, cisterne e compartimenti stagni;
 c)
 
 l’esposizione a rumori o vibrazioni che raggiungono livelli nocivi;
-
-79
-
-0.822.81
-
-Tutela dei lavoratori
 
 d)
 
@@ -4736,13 +4754,6 @@ Cooperazione internazionale
 altre organizzazioni internazionali, dovrebbero tentare, in cooperazione gli uni con
 gli altri, di attuare l’uniformità di azione più ampia possibile mirante alla protezione
 della sicurezza e della salute sul lavoro e della prevenzione degli incidenti.
-2. Nell’elaborare i programmi per la promozione della tutela della sicurezza e della
-salute sul lavoro e della prevenzione degli infortuni sul lavoro conformemente alle
-disposizioni della Norma A4.3, ogni Stato Membro dovrebbe tenere debitamente in
-conto le raccolte di raccomandazioni pratiche pertinenti pubblicate dall’OIL, come
-pure delle norme stabilite dalle organizzazioni internazionali.
-3. Gli Stati Membri dovrebbero inoltre dare importanza alla necessità di una cooperazione internazionale in previsione della promozione continua di attività relative
-alla tutela della sicurezza ed della salute sul lavoro ed alla prevenzione degli infortuni sul lavoro. Tale cooperazione potrebbe rivestire le seguenti forme:
 
 80
 
@@ -4750,6 +4761,13 @@ Lavoro marittimo. Conv. 2006
 
 0.822.81
 
+2. Nell’elaborare i programmi per la promozione della tutela della sicurezza e della
+salute sul lavoro e della prevenzione degli infortuni sul lavoro conformemente alle
+disposizioni della Norma A4.3, ogni Stato Membro dovrebbe tenere debitamente in
+conto le raccolte di raccomandazioni pratiche pertinenti pubblicate dall’OIL, come
+pure delle norme stabilite dalle organizzazioni internazionali.
+3. Gli Stati Membri dovrebbero inoltre dare importanza alla necessità di una cooperazione internazionale in previsione della promozione continua di attività relative
+alla tutela della sicurezza ed della salute sul lavoro ed alla prevenzione degli infortuni sul lavoro. Tale cooperazione potrebbe rivestire le seguenti forme:
 a)
 
 accordi bilaterali o multilaterali per raggiungere l’uniformità delle norme e
@@ -4802,6 +4820,12 @@ Accesso ai servizi di assistenza sociale posti a terra
 
 1. Ogni Stato Membro deve esigere, nel caso in cui esistano servizi di assistenza
 sociale nel suo territorio, che essi siano utilizzabili da tutti i marittimi, indipendentemente dalla loro nazionalità, dalla loro razza, dal loro colore, dal loro sesso, dalla
+81
+
+0.822.81
+
+Tutela dei lavoratori
+
 loro religione, dalle loro opinioni politiche o origine sociale e indipendentemente
 dallo Stato di bandiera della nave a bordo della quale essi siano arruolati o ingaggiati
 o lavorino.
@@ -4809,12 +4833,6 @@ o lavorino.
 in appropriati porti del Paese e determinare, previa consultazione con le organizzazioni degli armatori e dei marittimi interessate, quali porti debbano essere considerati appropriati.
 3. Ogni Stato Membro deve favorire l’istituzione di commissioni per lo stato di
 benessere a bordo, che devono regolarmente rivedere gli impianti ed i servizi di
-81
-
-0.822.81
-
-Tutela dei lavoratori
-
 assistenza sociale per garantire che essi siano adeguati alla luce dei cambiamenti
 nelle necessità dei marittimi, risultanti dal progresso tecnico, operativo e dagli altri
 sviluppi nel settore dell’industria marittima.
@@ -4845,6 +4863,9 @@ giornali e attrezzatura sportiva, per l’uso dei marittimi, tanto a bordo delle
 in centri di assistenza sociale a terra.
 4. Gli Stati Membri dovrebbero cooperare fra di loro nella promozione del benessere dei marittimi, a mare ed in porto. Tale cooperazione dovrebbe includere le
 seguenti misure:
+
+82
+
 a)
 
 consultazioni con le autorità competenti volte a facilitare ed a migliorare gli
@@ -4865,6 +4886,10 @@ d)
 l’organizzazione di seminari internazionali sulla questione del benessere dei
 marittimi in mare e nei porti.
 
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 Linea guida B4.4.2
 
 Servizi di assistenza sociale nei porti
@@ -4873,13 +4898,7 @@ Servizi di assistenza sociale nei porti
 2. Le strutture ed i servizi di assistenza sociale dovrebbero essere forniti, conformemente alle condizioni e alla pratica nazionali, da uno o più delle seguenti istituzioni:
 a)
 
-82
-
 le autorità pubbliche;
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
 
 b)
 
@@ -4928,6 +4947,13 @@ arruolati o ingaggiati o lavorano. Senza che sia in qualsiasi modo violato quest
 principio, può essere necessario, in alcuni porti, fornire diversi tipi di strutture di
 livelli comparabili ma adattati ai costumi ed alle necessità di differenti gruppi di
 marittimi.
+
+83
+
+0.822.81
+
+Tutela dei lavoratori
+
 8. Dovrebbero essere adottate disposizioni per garantire, nella misura in cui ciò sia
 necessario, che persone tecnicamente competenti siano impiegate, in aggiunta a
 eventuali lavoratori volontari, a tempo pieno nella gestione delle strutture e dei
@@ -4939,13 +4965,6 @@ Comitati di assistenza sociale
 1. Dovrebbero essere istituite nei porti commissioni di assistenza sociale, a livello
 regionale e nazionale, secondo il caso, incaricate, in particolare, delle seguenti
 funzioni:
-
-83
-
-0.822.81
-
-Tutela dei lavoratori
-
 a)
 
 tenere sotto esame l’adeguatezza delle esistenti strutture di assistenza sociale
@@ -4996,6 +5015,13 @@ assistenza sociale, le strutture ricreative e educative ed i luoghi di preghiera
 come le strutture specificatamente destinate a loro.
 2. Adeguati mezzi di trasporto a prezzi modici dovrebbero essere disponibili in
 qualsiasi momento ragionevole, quando ciò è necessario, per mettere il marittimo
+
+84
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 nelle condizioni di raggiungere le zone urbane da luoghi di facile accesso vicini al
 porto.
 3. Le autorità competenti dovrebbero adottare tutte le misure necessarie per fare
@@ -5004,13 +5030,6 @@ speciale la cui infrazione potrebbe mettere in pericolo la loro libertà.
 4. Le autorità competenti dovrebbero dotare le aree portuali e le strade di accesso ai
 porti di adeguata illuminazione e segnaletica stradale e di regolari sorveglianze per
 garantire la protezione dei marittimi.
-
-84
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
 Linea guida B4.4.6
 
 Marittimi in un porto straniero
@@ -5055,18 +5074,18 @@ maggiormente favorevoli previste al paragrafo 8 dell’articolo 19 della Costitu
 dell’OIL.
 2. Ogni Stato Membro si impegna ad adottare provvedimenti, in funzione della sua
 situazione nazionale, a titolo individuale come nell’ambito della cooperazione
+85
+
+0.822.81
+
+Tutela dei lavoratori
+
 internazionale, per ottenere progressivamente una tutela completa della sicurezza
 sociale dei marittimi.
 3. Ogni Stato Membro deve garantire che i marittimi soggetti alla sua legislazione
 in materia di sicurezza sociale e, nella misura prevista dalla sua legislazione nazionale, le persone a loro carico, abbiano diritto ad una tutela della sicurezza sociale
 non meno favorevole di quella di cui godono i lavoratori impiegati a terra.
-
-85
-
-0.822.81
 Norma A4.5
-
-Tutela dei lavoratori
 
 Sicurezza sociale
 
@@ -5099,13 +5118,6 @@ conformemente alle leggi ed alla pratica nazionali, in assenza di un’adeguata 
 7. La tutela di cui al paragrafo 1 del Regolamento 4.5 può, secondo il caso, essere
 prevista da leggi e regolamenti, da sistemi privati, da accordi della contrattazione
 collettiva o da una loro combinazione.
-8. Nei limiti di conformità con le loro leggi e la pratica nazionali, gli Stati Membri
-devono cooperare, mediante accordi bilaterali o multilaterali o altre intese, per
-garantire il mantenimento dei diritti relativi alla sicurezza sociale, previsti mediante
-sistemi contributivi o non contributivi, acquisiti o in corso di acquisizione, da parte
-di tutti i marittimi, indipendentemente dal loro luogo di residenza.
-9. Ogni Stato Membro deve definire equi ed efficaci procedure per la risoluzione
-delle controversie.
 
 86
 
@@ -5113,6 +5125,13 @@ delle controversie.
 
 Lavoro marittimo. Conv. 2006
 
+8. Nei limiti di conformità con le loro leggi e la pratica nazionali, gli Stati Membri
+devono cooperare, mediante accordi bilaterali o multilaterali o altre intese, per
+garantire il mantenimento dei diritti relativi alla sicurezza sociale, previsti mediante
+sistemi contributivi o non contributivi, acquisiti o in corso di acquisizione, da parte
+di tutti i marittimi, indipendentemente dal loro luogo di residenza.
+9. Ogni Stato Membro deve definire equi ed efficaci procedure per la risoluzione
+delle controversie.
 10. Ogni Stato Membro, all’atto della ratifica, deve specificare i rami per i quali la
 tutela è garantita, conformemente al paragrafo 2 della presente Norma. Quando
 provvede alla tutela della sicurezza sociale in merito ad uno o più degli altri settori
@@ -5144,6 +5163,13 @@ sociale prevista dalla presente Convenzione, come applicabile, e dovrebbe rivede
 periodicamente i rami della tutela della sicurezza sociale di cui al paragrafo 1 della
 Norma A4.5, allo scopo di individuare ogni ulteriore ramo che sia a vantaggio dei
 marittimi interessati.
+
+87
+
+0.822.81
+
+Tutela dei lavoratori
+
 6. Il contratto di arruolamento dei marittimi dovrebbe indicare le modalità con i
 quali l’armatore offrirà ai marittimi protezione nei diversi rami della sicurezza
 sociale, come ogni altra relativa informazione di cui dispone l’armatore, come le
@@ -5152,13 +5178,6 @@ possono essere imposti, conformemente alle prescrizioni stabilite da specifici e
 autorizzati, secondo gli schemi dei regimi nazionali di sicurezza sociale applicabili.
 7. Lo Stato Membro, di cui la nave batte bandiera, nell’esercizio effettivo della sua
 giurisdizione in materia sociale, dovrebbe assicurarsi che gli obblighi degli armatori
-
-87
-
-0.822.81
-
-Tutela dei lavoratori
-
 in materia di tutela della sicurezza sociale siano osservati, in particolare per ciò che
 riguarda il versamento dei contributi agli enti di sicurezza sociale.
 
@@ -5189,19 +5208,19 @@ Principi generali
 secondo questa Convenzione per quanto riguarda le navi battenti la sua bandiera.
 2. Ogni Stato Membro dovrà stabilire un sistema efficace per la verifica e la certificazione delle condizioni del lavoro marittimo, conformemente ai Regolamenti 5.1.3
 e 5.1.4, garantendo che le condizioni di lavoro e di vita dei marittimi sulle navi
+88
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 battenti la sua bandiera soddisfino e continuino a soddisfare le Norme previste dalla
 presente Convenzione.
 3. Nell’istituire un efficace sistema di verifica e certificazione delle condizioni del
 lavoro marittimo, uno Stato Membro può, dove opportuno, autorizzare le istituzioni
 pubbliche od altre organizzazioni, incluse quelle di un altro Stato Membro, se
 quest’ultimo vi acconsente, le quali sono riconosciute come competenti ed indipendenti ad effettuare ispezioni o rilasciare certificati oppure fare entrambe le cose. In
-tutti i casi, gli Stati Membri devono rimanere direttamente responsabili dell’ispe88
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
-zione e della certificazione delle condizioni di lavoro e di vita dei marittimi interessati sulle navi battenti la sua bandiera.
+tutti i casi, gli Stati Membri devono rimanere direttamente responsabili dell’ispezione e della certificazione delle condizioni di lavoro e di vita dei marittimi interessati sulle navi battenti la sua bandiera.
 4. Il certificato di lavoro marittimo, integrato di una dichiarazione di conformità del
 lavoro marittimo, deve attestare, fino a prova contraria, che la nave è stata debitamente ispezionata dallo Stato Membro di cui batte la bandiera e che le prescrizioni
 della presente Convenzione relativi alle condizioni di lavoro e di vita dei marittimi
@@ -5238,17 +5257,18 @@ Autorizzazione delle organizzazioni riconosciute
 1. Le istituzioni pubbliche e le altre organizzazioni previste nel paragrafo 3 del
 Regolamento 5.11 («organizzazioni riconosciute») dovranno essere riconosciute
 dall’autorità competente quali conformi alle prescrizioni previste dal Codice in
+89
+
+0.822.81
+
+Tutela dei lavoratori
+
 merito alla loro competenza ed indipendenza. Le funzioni di ispezione e di certificazione che le organizzazioni possono essere autorizzate a svolgere devono realizzarsi
 nell’ambito delle attività che sono espressamente menzionate nel Codice come
 effettuate dall’autorità competente o dalle organizzazioni riconosciute.
 2. I rapporti previsti nel paragrafo 5 del Regolamento 5.1.1 dovranno contenere
 informazioni riguardanti qualunque organizzazione riconosciuta, la portata dell’autorizzazione rilasciata e le disposizioni adottate dallo Stato Membro per garantire che le attività autorizzate siano effettuate compiutamente ed efficacemente.
-89
-
-0.822.81
 Norma A5.1.2
-
-Tutela dei lavoratori
 
 Autorizzazione delle organizzazioni riconosciute
 
@@ -5299,7 +5319,15 @@ loro operato.
 
 4. Ogni Stato Membro deve fornire all’Ufficio Internazionale del Lavoro una elenco
 attuale di ogni organizzazione riconosciuta che ha autorizzato ad agire a suo nome e
-deve mantenere aggiornata questa elenco. Questa elenco dovrà specificare le funzioni che le organizzazioni riconosciute sono state autorizzate a svolgere. L’Ufficio
+deve mantenere aggiornata questa elenco. Questa elenco dovrà specificare le fun-
+
+90
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
+zioni che le organizzazioni riconosciute sono state autorizzate a svolgere. L’Ufficio
 deve rendere la lista a disposizione del pubblico.
 Linea guida B5.1.2
 
@@ -5310,12 +5338,6 @@ e la capacità necessarie a garantire, sul piano tecnico ed amministrativo ed in
 prescritti.
 2. Nella valutazione dell’idoneità di un organizzazione, l’autorità competente
 dovrebbe determinare se quest’ultima:
-90
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
 a)
 
 dispone di personale adeguato sul piano tecnico, di gestione e di assistenza;
@@ -5375,7 +5397,13 @@ conformemente alle norme applicabili nelle ambiti relativi a questi servizi.
 6. Nell’elaborare le procedure di controllo previste al paragrafo 3 b) della Norma A5.1.2, ogni Stato Membro dovrebbe tener conto delle Linee guida per
 l’autorizzazione delle Organizzazioni che agiscono per conto dell’Amministrazione,
 adottate nell’ambito dell’IMO.
+
+91
+
+0.822.81
 Regolamento 5.1.3
+
+Tutela dei lavoratori
 
 Certificato di lavoro marittimo e dichiarazione di
 conformità del lavoro marittimo
@@ -5389,12 +5417,6 @@ b)
 
 tonnellaggio lordo uguale o superiore a 500, battenti la bandiera di uno Stato
 Membro e operanti a partire da un porto, o fra porti, di un altro Paese.
-
-91
-
-0.822.81
-
-Tutela dei lavoratori
 
 Ai fini del presente Regolamento, «viaggio internazionale» designa un viaggio da un
 Paese ad un porto al di fuori di questo Paese.
@@ -5430,6 +5452,12 @@ lavoro marittimo
 1. Il certificato di lavoro marittimo deve essere rilasciato alla nave dall’autorità
 competente o da una organizzazione riconosciuta debitamente autorizzata a questo
 scopo, per una durata che non deve eccedere cinque anni. Un elenco delle punti, che
+92
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 devono essere ispezionati e giudicate conformi alle leggi ed ai regolamenti nazionali
 oppure alle altre disposizioni che integrano le disposizioni della presente Convenzione concernenti le condizioni di lavoro e di vita dei marittimi a bordo delle navi
 prima che un certificato di lavoro marittimo possa essere rilasciato, è istituito
@@ -5438,12 +5466,6 @@ nell’Allegato A5-I.
 ispezione intermedia da parte dell’autorità competente oppure dall’organizzazione
 riconosciuta debitamente autorizzata a questo scopo, che ha per oggetto di verificare
 se le prescrizioni nazionali che riguardano l’applicazione della presente convenzione
-92
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
 siano sempre rispettate. La data anniversario si intende del giorno e del mese di ogni
 anno che corrispondono alla data di scadenza del certificato di lavoro marittimo. Se
 è effettuata soltanto una delle ispezioni intermedie ed il periodo di validità del certificato di lavoro marittimo è di cinque anni, tale ispezione deve aver luogo fra il
@@ -5455,11 +5477,23 @@ essere vistato in seguito ad una favorevole ispezione intermedia.
 fini di un rinnovo ha avuto luogo nei tre mesi che precedono la scadenza del certificato in corso, il nuovo certificato di lavoro marittimo deve essere valido a partire
 dalla data in cui l’ispettorato in questione è stato effettuato, per un periodo non
 eccedente cinque anni dalla data di scadenza dell’attuale certificato di lavoro marittimo.
-4. Quando l’ispettorato effettuato ai fini di un rinnovo è completato più di tre mesi
+Quando l’ispettorato effettuato ai fini di un rinnovo è completato più di tre mesi
 prima della data di scadenza del certificato in corso, il nuovo certificato di lavoro
 marittimo deve essere valido per un periodo non eccedente cinque anni dalla data in
-cui l’ispettorato in questione ha avuto luogo.
+cui l’ispettorato in questione ha avuto luogo.44
+4. Nonostante il paragrafo 1 della presente Norma, quando da un’ispezione effettuata ai fini del rinnovo di un certificato di lavoro marittimo prima della sua scadenza
+emerge che la nave continua a essere conforme alla legislazione nazionale o alle
+altre misure che attuano le prescrizioni della presente Convenzione, ma un nuovo
+certificato non può essere consegnato e messo a disposizione a bordo immediatamente, l’autorità competente o l’organismo riconosciuto debitamente abilitato a tale
+scopo può prorogare e vistare il certificato per una durata che non superi i cinque
+mesi dalla data di scadenza del certificato in corso. Il nuovo certificato è valido per
+un periodo non eccedente i cinque anni a partire dalla data di cui al paragrafo 3 della
+presente Norma.45
 5. Un certificato di lavoro marittimo può essere rilasciato provvisoriamente:
+
+44
+45
+
 a)
 
 alle navi nuove, alla consegna;
@@ -5468,7 +5502,15 @@ b)
 
 quando una nave cambia bandiera; oppure
 
+Originario paragrafo 4.
+Nuovo testo giusta il n. II degli emendamenti adottati dalla Commissione speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
+
+93
+
+0.822.81
 c)
+
+Tutela dei lavoratori
 
 quando un armatore si assume la responsabilità per l’attività operativa di una
 nave che è nuova per questo armatore.
@@ -5503,13 +5545,7 @@ del lavoro marittimo.
 
 8. Una ispezione completa, in conformità con il paragrafo 1 della presente Norma,
 deve essere effettuata anteriormente alla scadenza del certificato provvisorio, per
-permettere il rilascio del certificato di lavoro marittimo a periodo di validità ordina93
-
-0.822.81
-
-Tutela dei lavoratori
-
-ria. Nessun ulteriore certificato provvisorio può essere rilasciato dopo quello iniziale
+permettere il rilascio del certificato di lavoro marittimo a periodo di validità ordinaria. Nessun ulteriore certificato provvisorio può essere rilasciato dopo quello iniziale
 di sei mesi previsto nel paragrafo 6 della presente Norma. L’emissione di una
 dichiarazione di conformità del lavoro marittimo non dev’essere richiesta durante il
 periodo di validità del certificato provvisorio.
@@ -5518,6 +5554,9 @@ la dichiarazione di conformità del lavoro marittimo devono essere redatti nella
 corrispondente ai modelli specificati nell’Allegato A5-II.
 10. La dichiarazione di conformità del lavoro marittimo deve essere allegata al
 certificato di lavoro marittimo. Essa deve comprendere due parti:
+
+94
+
 a)
 
 la Parte I deve essere redatta dall’autorità competente, che: i) deve identificare l’elenco delle punti che devono essere ispezionate in conformità al
@@ -5531,8 +5570,12 @@ deroga assegnata dall’autorità competente ai sensi del Titolo 3.
 b)
 
 La Parte II deve essere redatta dall’armatore e certificata dall’autorità competente. Essa deve enunciare le misure adottate per garantire la conformità
-continua con le prescrizioni nazionali fra le due ispezioni e le misure proposte per garantire un miglioramento continuo.
 
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
+continua con le prescrizioni nazionali fra le due ispezioni e le misure proposte per garantire un miglioramento continuo.
 L’autorità competente o l’organizzazione riconosciuta debitamente autorizzata a
 questo scopo deve certificare la Parte II e deve emettere la dichiarazione di conformità del lavoro marittimo.
 11. I risultati di tutte le ispezioni o delle altre verifiche effettuate ulteriormente in
@@ -5551,13 +5594,6 @@ Una copia di questi documenti deve essere messa a disposizione, su richiesta, de
 marittimi, degli ispettori dello Stato di bandiera, dei funzionari autorizzati dello
 Stato del porto o dei rappresentanti degli armatori e dei marittimi conformemente
 alle leggi e ai regolamenti nazionali.
-
-94
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
 13. L’obbligo relativo alla produzione di una versione in inglese, citata ai paragrafi 11 e 12 della presente Norma, non si applica ad una nave non impiegata in un
 viaggio internazionale.
 14. Ogni certificato rilasciato secondo i paragrafi 1 o 5 della presente Norma deve
@@ -5591,6 +5627,12 @@ prescrizioni della presente Norma.
 16. Un certificato di lavoro marittimo deve essere revocato dall’autorità competente
 oppure dall’organizzazione riconosciuta debitamente autorizzata a questo scopo
 dallo Stato di bandiera se vi è evidenza che la nave interessata non sia conforme alle
+95
+
+0.822.81
+
+Tutela dei lavoratori
+
 prescrizioni della presente Convenzione e nessuna necessaria misura correttiva è
 stata adottata.
 17. Quando un certificato di lavoro marittimo dovrebbe essere revocato in conformità con il par. 16 della presente Norma, l’autorità competente o l’organizzazione
@@ -5614,12 +5656,6 @@ disposizioni in questione dovrebbero essere chiaramente indicate.
 2. Le misure indicate nella Parte II della dichiarazione di conformità del lavoro
 marittimo dovrebbero indicare, in particolare, le circostanze in merito alle quali è
 stata verificata una continua conformità con prescrizioni nazionali particolari, le
-95
-
-0.822.81
-
-Tutela dei lavoratori
-
 persone responsabili della verifica, i registri che devono essere tenuti come anche le
 procedure che sono state seguite quando è rilevato un difetto di conformità. La Parte
 II si può presentare sotto forme diverse. Essa potrebbe fare riferimento ad un’altra
@@ -5640,7 +5676,13 @@ verificare che le prescrizioni siano state attuate in modo adeguato.
 5. Un esempio del genere di informazioni che potrebbe essere contenuta in una
 dichiarazione di conformità del lavoro marittimo è fornito nell’Allegato B5-I.
 6. Qualora una nave cambi bandiera come nel caso indicato al paragrafo 14 c) della
-Norma A5.1.3 ed entrambi gli Stati interessati abbiano ratificato la presente Convenzione, lo Stato Membro di cui la nave era stata precedentemente autorizzata a
+Norma A5.1.3 ed entrambi gli Stati interessati abbiano ratificato la presente Con96
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
+venzione, lo Stato Membro di cui la nave era stata precedentemente autorizzata a
 battere bandiera dovrebbe, appena possibile, trasmettere all’autorità competente
 degli altri Stati Membri copie dei certificati di lavoro marittimo e della dichiarazione
 di conformità del lavoro marittimo conservati a bordo della nave prima del cambio
@@ -5663,12 +5705,6 @@ Ispezione ed applicazione
 marittimi a bordo delle navi battenti la sua bandiera, per verificare, in particolare,
 che le misure relative alle condizioni di lavoro e di vita come enunciate nella dichiarazione di conformità del lavoro marittimo, qualora applicabile, siano state seguite e
 che le prescrizioni della presente Convenzione siano rispettate.
-96
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
 2. L’autorità competente deve designare un numero sufficiente di ispettori qualificati per assumersi le responsabilità che gli spettano in applicazione del paragrafo 1
 della presente Norma. Nel caso in cui le organizzazioni riconosciute siano state
 autorizzate ad effettuare le ispezioni, lo Stato Membro deve esigere che il personale
@@ -5688,6 +5724,12 @@ deficienze nella applicazione delle misure enunciate nella dichiarazione di conf
 merito e garantire che vengano adottate misure volte a rimediare alle deficienze
 riscontrate.
 6. Devono essere emanati ed applicati efficacemente da ogni Stato Membro regolamenti adeguati in merito alla garanzia che gli ispettori godano di uno condizione
+97
+
+0.822.81
+
+Tutela dei lavoratori
+
 giuridica e di condizioni di servizio tali da assicurare la loro indipendenza rispetto a
 qualsiasi cambiamento governativo e ad ogni indebita influenza esterna.
 7. Gli ispettori, che hanno ricevuto istruzioni chiare quanto ai compiti da svolgere e
@@ -5715,12 +5757,6 @@ essere soggetta ad ogni diritto di ricorso dinanzi all’autorità giudiziaria o
 raccomandare procedimenti nel caso in cui non ci sia un’infrazione manifesta alle
 prescrizioni della presente Convenzione che metta in pericolo la sicurezza, la salute
 o la salvaguardia dei marittimi interessati e quando non esistano precedenti di infrazioni simili.
-97
-
-0.822.81
-
-Tutela dei lavoratori
-
 10. Gli ispettori devono tenere riservata la fonte di ogni rimostranza oppure reclamo
 che adduca l’esistenza di un pericolo o di un carenza in relazione alle condizioni di
 lavoro e di vita dei marittimi, oppure di una violazione delle leggi e dei regolamenti,
@@ -5748,6 +5784,12 @@ pubblicata nella tabella degli annunci della nave per l’informazione dei marit
 su richiesta, inviata ai loro rappresentanti.
 13. L’autorità competente di ogni Stato Membro deve tenere registri delle ispezioni
 delle condizioni dei marittimi a bordo delle navi battenti la bandiera di tale Stato
+98
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 Membro. Deve pubblicare una relazione annuale sulle attività ispettive entro un
 termine ragionevole, che non deve eccedere sei masi, dopo la fine dell’anno.
 14. Nel caso di un’indagine in seguito ad un incidente c.d. grave, la relazione deve
@@ -5767,13 +5809,6 @@ Ispezione ed applicazione
 
 1. L’autorità competente e qualsiasi altro servizio o autorità responsabile del tutto o
 parzialmente dell’ispezione delle condizioni di lavoro e di vita dei marittimi dovrebbe disporre delle risorse necessarie per assolvere alle loro funzioni. In particolare:
-
-98
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
 a)
 
 ogni Stato Membro dovrebbe adottare le misure necessarie in modo che gli
@@ -5804,6 +5839,11 @@ richiedere un’ispezione quando lo ritengano necessario; e
 b)
 
 il fornire agli armatori, ai marittimi ed alle organizzazioni interessate informazioni e consigli tecnici sugli strumenti più efficaci a dare effetto alle prescrizioni della presente Convenzione e determinare un continuo miglioramento delle condizioni dei marittimi a bordo delle navi.
+99
+
+0.822.81
+
+Tutela dei lavoratori
 
 4. Gli ispettori dovrebbero essere ampiamente qualificati ed in numero sufficiente
 ad assicurare l’effettivo assolvimento dei loro compiti, con dovuto riguardo ai
@@ -5831,13 +5871,6 @@ marittimo. Essi dovrebbero avere un’adeguata conoscenza delle condizioni di la
 e di vita dei marittimi e della lingua inglese.
 6. Dovrebbero essere adottate misure per garantire agli ispettori un appropriato
 perfezionamento della formazione professionale durante il loro impiego.
-
-99
-
-0.822.81
-
-Tutela dei lavoratori
-
 7. Ogni ispettore dovrebbe avere una conoscenza chiara delle condizioni nelle quali
 occorra procedere ad un’ispezione, dello scopo dell’ispezione da effettuare nelle
 diverse circostanze considerate e del metodo generale d’ispezione.
@@ -5875,6 +5908,12 @@ f)
 a seguito di un’ispezione, portare immediatamente all’attenzione dell’armatore, del gestore della nave o del capitano le deficienze che possono arrecare
 pregiudizio alla salute ed alla sicurezza di coloro che sono a bordo;
 
+100
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 g)
 
 allertare l’autorità competente e, eventualmente, l’organizzazione riconosciuta in merito ad ogni difetto o abuso non specificatamente considerato
@@ -5900,12 +5939,6 @@ durante l’anno;
 b)
 
 informazioni dettagliate sull’organizzazione del sistema di ispezione,
-
-100
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
 
 c)
 
@@ -5947,6 +5980,12 @@ Procedure di reclamo a bordo
 1. Senza pregiudizio di qualsiasi più ampia prospettiva che possa essere offerta
 dalle leggi o dai regolamenti nazionali o dai contratti collettivi, i marittimi possono
 ricorrere alle procedure a bordo per presentare reclami relativi ad ogni questione che
+101
+
+0.822.81
+
+Tutela dei lavoratori
+
 è da loro ritenuta costituire una violazione delle prescrizioni della presente Convenzione, inclusi i diritti dei marittimi.
 2. Ogni Stato Membro deve garantire che, nelle sue leggi o regolamenti, adeguate
 procedure di reclamo a bordo siano in grado di soddisfare le prescrizioni del Regolamento 5.1.5. Tali procedure devono fare in modo che la controversia all’origine
@@ -5962,12 +6001,6 @@ manifestamente abusivo o calunnioso.
 devono essere forniti di un documento che descriva le procedure di reclamo a bordo
 in vigore sulla nave. Questo deve includere in particolare le coordinate su come
 prendere contatto con dell’autorità competente nello Stato di bandiera e, se differente, nella nazione di residenza dei marittimi, come pure il nome della persona o delle
-101
-
-0.822.81
-
-Tutela dei lavoratori
-
 persone a bordo della nave che possano, in via riservata, fornire ai marittimi un
 parere imparziale sul loro reclamo ed altrimenti assisterle nelle procedure di reclamo
 da loro utilizzabili a bordo della nave.
@@ -5998,8 +6031,14 @@ ad ogni riunione od udienza riguardante la questione oggetto del reclamo.
 1 della presente Linea guida dovrebbero come minimo includere i seguenti punti:
 a)
 
+102
+
 i reclami dovrebbero essere sottoposti al capo del reparto del marittimo che
 presenta reclamo o al suo ufficiale superiore;
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 b)
 
@@ -6031,12 +6070,6 @@ g)
 in tutti i casi, i marittimi dovrebbero avere il diritto di presentare i loro
 reclami direttamente al capitano ed all’armatore come pure alle autorità
 competenti.
-
-102
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
 
 Regolamento 5.1.6
 
@@ -6071,6 +6104,12 @@ Ispezioni nei porti
 1. Ogni nave straniera, che faccia scalo, nel corso della regolare rotta della sua
 attività commerciale o per ragioni operative, in un porto di uno Stato Membro, può
 essere soggetta ad ispezione, conformemente al paragrafo 4 dell’articolo V, allo
+103
+
+0.822.81
+
+Tutela dei lavoratori
+
 scopo di verificare la conformità con le prescrizioni della presente Convenzione,
 inclusi i diritti dei marittimi, relativi alle condizioni di lavoro e di vita dei marittimi
 a bordo della nave.
@@ -6086,12 +6125,6 @@ se gli aspetti ispezionati siano conformi ai relativi prescrizioni enunciate neg
 dipenda dallo Stato del porto e contribuire a garantire che le condizioni di lavoro e di
 vita dei marittimi che fanno scalo in un porto dello Stato Membro interessato siano
 conformi alle prescrizioni della presente Convenzione, inclusi i diritti dei marittimi.
-103
-
-0.822.81
-
-Tutela dei lavoratori
-
 5. Le informazioni relative al sistema previsto al paragrafo 4 del presente Regolamento, incluso il metodo impiegato per valutare la sua efficacia, devono apparire
 nelle relazioni degli Stati Membri all’Ufficio Internazionale del Lavoro secondo
 l’articolo 22 della Costituzione dell’OIL.
@@ -6126,6 +6159,12 @@ a bordo della nave non sono conformi alle prescrizioni della presente Convenzion
 
 un’ispezione più dettagliata deve essere effettuata per accertare le condizioni di
 lavoro e di vita a bordo della nave. Tale ispezione deve in ogni caso essere effettuata
+104
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 quando le condizioni di lavoro e di vita ritenute o dichiarate non essere conformi
 potrebbero costituire un rischio reale per la sicurezza, la salute o la salvaguardia dei
 marittimi, oppure quando il funzionario autorizzato ha ragione di ritenere che qualsiasi difetto costituisce una violazione grave delle prescrizioni della presente Convenzione, compresi i diritti dei marittimi.
@@ -6142,12 +6181,6 @@ della nave, incluso l’aspetto dei rischi per la sicurezza e la salute dei mari
 bordo della nave.
 4. Nel caso in cui, in seguito ad una più dettagliata ispezione, le condizioni di lavoro
 e di vita a bordo della nave sono giudicate non conformi alle prescrizioni della
-104
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
 presente Convenzione, il funzionario autorizzato deve segnalare immediatamente
 all’attenzione del capitano della nave i difetti constatati e le misure necessarie per
 porre loro rimedio. Nel caso in cui il funzionario autorizzato consideri che gli inadempimenti constatati sono importanti, o se quest’inadempimenti hanno una relazione con una reclamo depositato ai sensi del paragrafo 3 della presente Norma, il
@@ -6177,8 +6210,12 @@ a)
 
 le condizioni a bordo presentano un chiaro rischio per la sicurezza, la salute
 e la salvaguardia dei marittimi; oppure
+105
 
+0.822.81
 b)
+
+Tutela dei lavoratori
 
 la non conformità costituisce una grave e ripetuta violazione delle prescrizioni della presente Convenzione, inclusi i diritti dei marittimi;
 
@@ -6197,12 +6234,6 @@ orientamenti, del tipo indicato nella Parte B del Codice, concernente la natura 
 circostanze che giustificano il fermo della nave ai sensi del paragrafo 6 della presente Norma.
 8. Ogni Stato Membro, nell’esercizio delle sue responsabilità ai sensi della presente
 Norma, deve fare tutto il possibile per evitare che una nave sia ingiustamente fermata o ritardata. Se si stabilisce che una nave sia stata ingiustamente fermata o ritardata
-105
-
-0.822.81
-
-Tutela dei lavoratori
-
 deve essere versato un indennizzo per ogni perdita o pregiudizio subito. L’onere
 della prova deve gravare, in ogni caso, su chi ha promosso il reclamo.
 Linea guida B5.2.1
@@ -6226,6 +6257,13 @@ inadempimenti differenti constatato durante una ispezione particolare: ad esempi
 potrebbero occorrere molti casi di mancanze relative agli alloggi, o al vitto ed al
 servizio di catering, che non minacciano la sicurezza e la salute, prima che possano
 essere considerati costituire una grave violazione.
+
+106
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 3. Gli Stati Membri dovrebbero, per quanto possibile, cooperare l’uno con l’altro
 per l’adozione di linee guida, concordate internazionalmente, relative alle politiche
 d’ispezione, in particolare per quanto riguarda le circostanze che autorizzano il
@@ -6249,12 +6287,6 @@ autorizzato deve intraprendere un’indagine iniziale.
 2. Quando appropriato, considerata la natura del reclamo, l’indagine iniziale deve
 includere un esame di quale procedura di reclamo a bordo prevista dal Regolamento
 5.1.5 sia stata intrapresa. I funzionari autorizzati possono inoltre condurre un’ispezione maggiormente dettagliata conformemente alla Norma A 5.2.1.
-106
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
 3. I funzionari autorizzati devono, quando appropriato, cercare di promuovere la
 soluzione del reclamo a bordo della nave.
 4. Nel caso in cui l’indagine o l’ispezione condotta ai sensi della presente Norma
@@ -6274,6 +6306,13 @@ comunicazioni sono previste affinché, sulla base di un intervento appropriato e
 rapido, un registro di queste informazioni sia tenuto e trasmesso all’attenzione delle
 parti, incluse le organizzazioni degli armatori e dei marittimi che potrebbero essere
 interessate alla utilizzazione delle procedure di ricorso pertinenti.
+
+107
+
+0.822.81
+
+Tutela dei lavoratori
+
 7. Provvedimenti adeguati devono essere adottati per salvaguardare la riservatezza
 dei reclami presentati dai marittimi.
 Linea guida B5.2.2
@@ -6295,13 +6334,6 @@ ricorrere di qualsiasi procedura disponibile. Ci dovrebbero essere delle buone
 ragioni per giustificare l’esame di un reclamo prima che siano state analizzate le
 procedure di reclamo a bordo della nave. Queste dovrebbero includere l’inadeguatezza, oppure l’indebito ritardo delle procedure interne oppure il timore del
 querelante di subire rappresaglie per aver presentato un reclamo.
-
-107
-
-0.822.81
-
-Tutela dei lavoratori
-
 4. In ogni indagine relativa ad un reclamo, il funzionario autorizzato dovrebbe dare
 al capitano, all’armatore ed ogni altra persona coinvolta nel reclamo la possibilità di
 far conoscere i loro punti di vista.
@@ -6324,6 +6356,12 @@ ed al collocamento dei marittimi come anche alla tutela in materia di sicurezza
 sociale dei marittimi che sono suoi cittadini, o residenti, o altrimenti domiciliati sul
 suo territorio, nella misura in cui tale responsabilità sia prevista nella presente Convenzione.
 2. Prescrizioni dettagliate per l’esecuzione del paragrafo 1 del presente Regolamento sono previste nel Codice.
+108
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
+
 3. Ogni Stato Membro deve istituire un sistema efficace d’ispezione e sorveglianza
 per dare esecuzione alle sue responsabilità ai sensi della presente Convenzione per la
 fornitura di manodopera.
@@ -6346,21 +6384,18 @@ degli Stati Membri ed i servizi che forniscono il servizio di un marittimo per u
 armatore, dovunque localizzati, dovrebbero essere obbligati ad impegnarsi ad garantire il rispetto da parte degli armatori delle condizioni dei contratti di arruolamento
 dei marittimi conclusi con i marittimi.
 
-108
-
-Lavoro marittimo. Conv. 2006
+109
 
 0.822.81
 
-Allegato A2-I41
+Tutela dei lavoratori
+
+Allegato A2-I46
 
 Prove di garanzia finanziaria a norma del Regolamento 2.5
 paragrafo 2
 Il certificato o altra prova documentale di cui alla Norma A2.5.2 paragrafo 7 deve
 contenere le seguenti informazioni:
-
-41
-
 a)
 
 nome della nave;
@@ -6398,20 +6433,24 @@ i)
 
 un attestato del fornitore della garanzia finanziaria che certifichi che la garanzia finanziaria è conforme alle prescrizioni della Norma A2.5.2.
 
+46
+
+110
+
 Introdotto dal n. II C dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
-109
+Lavoro marittimo. Conv. 2006
 
 0.822.81
-
-Tutela dei lavoratori
-
-Allegato A4-I42
+Allegato A4-I47
 
 Prove di garanzia finanziaria a norma del Regolamento 4.2
 Il certificato o altra prova documentale di garanzia finanziaria prescritti dalla Norma
 A4.2.1 paragrafo 14 devono includere le seguenti informazioni:
+
+47
+
 a)
 
 nome della nave;
@@ -6450,17 +6489,16 @@ i)
 un attestato del fornitore della garanzia finanziaria che certifichi che la
 garanzia finanziaria è conforme alle prescrizioni della Norma A4.2.1.
 
-42
-
-110
-
 Introdotto dal n. II C dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
-Lavoro marittimo. Conv. 2006
+111
 
 0.822.81
-Allegato B4-I43
+
+Tutela dei lavoratori
+
+Allegato B4-I48
 
 Moduli di ricevuta e di liberatoria di cui alla Linea guida B4.2.2
 Nave (nome, porto di immatricolazione e numero IMO) .............................................
@@ -6484,18 +6522,18 @@ Fornitore della garanzia finanziaria ...........................................
 Firma ..............................................................................................................................
 * ...................................................................................... Cancellare la dicitura inutile.
 
-43
+48
+
+112
 
 Introdotto dal n. II C dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
-111
+Lavoro marittimo. Conv. 2006
 
 0.822.81
+Allegato A5-149
 
-Tutela dei lavoratori
-
-Allegato A5-144
 Le condizioni di lavoro e di vita dei marittimi che devono essere esaminate ed
 approvate dallo Stato di bandiera prima del rilascio di attestati di una nave conformemente alla Norma A5.1.3, paragrafo 1, sono:
 Età minima
@@ -6515,18 +6553,18 @@ Pagamento dei salari
 Garanzia finanziaria per il rimpatrio
 Garanzia finanziaria relativa alla responsabilità dell’armatore
 
-44
-
-112
+49
 
 Aggiornato dal n. II D dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
+113
+
 0.822.81
 
-Lavoro marittimo. Conv. 2006
+Tutela dei lavoratori
 
-Allegato A5-II45
+Allegato A5-II50
 Certificato di lavoro marittimo
 (Note: Questo Certificato deve avere allegata una Dichiarazione di conformità
 del lavoro marittimo)
@@ -6535,7 +6573,7 @@ della Convenzione sul lavoro marittimo, 2006 (cui si fa riferimento a seguire
 come «la Convenzione») sotto l’autorità del Governo di:
 .......................................................................................................................................
 (completa designazione dello Stato del quale la nave autorizzata a battere bandiera)
-da ..................................................................................................................................
+da ...................................................................................................................................
 (completa designazione e indirizzo dell’autorità competente o dell’organismo
 riconosciuto debitamente autorizzato conformemente alle disposizioni
 della Convenzione)
@@ -6544,20 +6582,24 @@ Nome della nave ................................................................
 Numeri o lettere distintivi .............................................................................................
 Porto di iscrizione .........................................................................................................
 Data di iscrizione ..........................................................................................................
-Totale lordo del tonnellaggio46 .....................................................................................
-Numero IMO ................................................................................................................
+Totale lordo del tonnellaggio51 .....................................................................................
+Numero IMO .................................................................................................................
 Tipo di nave ..................................................................................................................
-Nome e indirizzo dell’armatore47
+Nome e indirizzo dell’armatore52
 .......................................................................................................................................
 .......................................................................................................................................
 
-45
-46
+50
 
-47
+51
+
+52
+
+114
 
 Aggiornato dal n. II D dagli emendamenti adottati dalla Commissione speciale tripartita
-l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
+l’11 apr. 2014 (RU 2017 3663) e dal n. II degli emendamenti adottati dalla Commissione
+speciale tripartita il 10 feb. 2016, in vigore dall’8 gen. 2019 (RU 2018 5435).
 Per le navi coperte dallo schema provvisorio di misurazione di tonnellaggio adottato
 dall’IMO, il totale lordo del tonnellaggio è quello che viene incluso nella rubrica
 OSSERVAZIONI del Certificato Internazionale di Tonnellaggio (1969). V. art. II (1) c)
@@ -6568,11 +6610,9 @@ abbia acconsentito a farsi carico dei doveri e delle responsabilità imposte agl
 conformità della Conv., noncurante dell’ipotesi che qualunque altra organizzazione o persona fisica compia alcuni dei doveri o delle responsabilità per conto dell’armatore. V. art.
 II (1) j) della Conv.
 
-113
-
 0.822.81
 
-Tutela dei lavoratori
+Lavoro marittimo. Conv. 2006
 
 Quanto specificato vuole attestare:
 1.
@@ -6618,53 +6658,69 @@ scopo di verificare che la nave abbia continuato ad essere conforme alle prescri
 nazionali che adempiono alla Convenzione, come richiesto dalle Norme A1.3,
 paragrafo 3, della Convenzione (nuova immatricolazione o sostanziale cambiamento
 di alloggio) o per altri motivi.
-114
-
-0.822.81
-
-Lavoro marittimo. Conv. 2006
-
-Ispezione aggiuntiva:
-
-Firmato ..................................................................
-
-(se richiesta)
-
-(firma del funzionario autorizzato)
-................................................................................
-Luogo ....................................................................
-Data .......................................................................
-(Sigillo o timbro dell’autorità, se appropriato)
-
-Ispezione aggiuntiva:
-
-Firmato ..................................................................
-
-(se richiesta)
-
-(firma del funzionario autorizzato)
-................................................................................
-Luogo ....................................................................
-Data .......................................................................
-(Sigillo o timbro dell’autorità, se appropriato)
-
-Ispezione aggiuntiva:
-
-Firmato ..................................................................
-
-(se richiesta)
-
-(firma del funzionario autorizzato)
-................................................................................
-Luogo ....................................................................
-Data .......................................................................
-(Sigillo o timbro dell’autorità, se appropriato)
-
 115
 
 0.822.81
 
 Tutela dei lavoratori
+
+Ispezione aggiuntiva:
+
+Firmato ..................................................................
+
+(se richiesta)
+
+(firma del funzionario autorizzato)
+................................................................................
+Luogo ....................................................................
+Data .......................................................................
+(Sigillo o timbro dell’autorità, se appropriato)
+
+Ispezione aggiuntiva:
+
+Firmato ..................................................................
+
+(se richiesta)
+
+(firma del funzionario autorizzato)
+................................................................................
+Luogo ....................................................................
+Data .......................................................................
+(Sigillo o timbro dell’autorità, se appropriato)
+
+Ispezione aggiuntiva:
+
+Firmato ..................................................................
+
+(se richiesta)
+
+(firma del funzionario autorizzato)
+................................................................................
+Luogo ....................................................................
+Data .......................................................................
+(Sigillo o timbro dell’autorità, se appropriato)
+
+Proroga del certificato dopo l’ispezione effettuata ai fini del suo rinnovo
+(se necessario)
+Si certifica che a seguito dell’ispezione effettuata ai fini del rinnovo la nave continua
+a essere conforme alla legislazione nazionale o alle altre misure che attuano le
+prescrizioni della presente Convenzione. Di conseguenza la validità del presente
+certificato è prorogata conformemente alle disposizioni del paragrafo 4 della Norma
+A5.1.3 fino al ………………… (non oltre cinque mesi dalla data di scadenza del
+certificato in corso) in attesa della consegna e della messa a disposizione a bordo del
+nuovo certificato.
+Data dell’ispezione ai fini del rinnovo sulla base della quale è stabilita la proroga:
+.......................................................................................................................................
+Firmato:..........................................................................................................................
+(Firma del funzionario autorizzato)
+Luogo: ............................................................................................................................
+Data: ...............................................................................................................................
+(Sigillo o timbro dell’autorità competente, come appropriato)
+116
+
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 Convenzione sul lavoro marittimo, 2006
 Dichiarazione di conformità del lavoro marittimo – Parte I
@@ -6707,7 +6763,7 @@ e)
 le prescrizioni relative ad una categoria specifica di nave conformi alla legislazione nazionale sono inoltre menzionate sotto la rubrica corrispondente.
 
 1. Età minima (Regolamento 1.1) ...............................................................................
-2. Certificato medico (Regolamento 1.2) ....................................................................
+2. Certificato medico (Regolamento 1.2) ...................................................................
 3. Qualifiche dei marittimi (Regolamento 1.3) ...........................................................
 4. Contratto d’impiego dei marittimi (Regolamento 2.1) ...........................................
 5. Utilizzo di qualsiasi servizio autorizzato, certificato o regolato di reclutamento e
@@ -6715,27 +6771,27 @@ collocamento privato (Regolamento 1.4) .........................................
 6. Ore di lavoro e ore di riposo (Regolamento 2.3) ....................................................
 7. Livelli di organico della nave (Regolamento 2.7) ..................................................
 8. Alloggi (Regolamento 3.1) .....................................................................................
-9. Servizi ricreativi a bordo (Regolamento 3.1) ..........................................................
+9. Servizi ricreativi a bordo (Regolamento 3.1) .........................................................
 
-116
+117
 
 0.822.81
 
-Lavoro marittimo. Conv. 2006
+Tutela dei lavoratori
 
 10. Vitto e mensa (Regolamento 3.2) ...........................................................................
 11. Salute, sicurezza e prevenzione degli infortuni (Regolamento 4.3) .......................
-12. Assistenza medica a bordo (Regolamento 4.1) ......................................................
+12. Assistenza medica a bordo (Regolamento 4.1) .......................................................
 13. Procedure per i reclami a bordo (Regolamento 5.1.5) ............................................
 14. Pagamento dei salari (Regolamento 2.2) ................................................................
-15. Garanzia finanziaria per il rimpatrio (Regolamento 2.5) .......................................
+15. Garanzia finanziaria per il rimpatrio (Regolamento 2.5) ........................................
 16. Garanzia finanziaria relativa alla responsabilità dell’armatore (Regolamento 4.2)
 .......................................................................................................................................
 Nome: .....................................................................
 Titolo: .....................................................................
-Firma: .....................................................................
-Luogo: ....................................................................
-Data: .......................................................................
+Firma: ......................................................................
+Luogo: .....................................................................
+Data: ........................................................................
 (Sigillo o timbro dell’autorità, come appropriato)
 Disposizioni sostanzialmente equivalenti
 (Nota: Si cancelli l’affermazione che non sia applicabile)
@@ -6747,16 +6803,16 @@ indicate (inserire la descrizione se appropriato):
 Nessuna equivalenza è stata concessa.
 Nome: .....................................................................
 Titolo: .....................................................................
-Firma: .....................................................................
-Luogo: ....................................................................
-Data: .......................................................................
+Firma: ......................................................................
+Luogo: .....................................................................
+Data: ........................................................................
 (Sigillo o timbro dell’autorità, come appropriato)
 
-117
+118
 
 0.822.81
 
-Tutela dei lavoratori
+Lavoro marittimo. Conv. 2006
 
 Dispense conformi al Titolo 3
 (Nota: Si cancelli l’affermazione che non sia applicabile)
@@ -6767,16 +6823,16 @@ Convenzione sono indicate a seguire:
 Nessuna dispensa è stata concessa.
 Nome: .....................................................................
 Titolo: .....................................................................
-Firma: ......................................................................
-Luogo: .....................................................................
-Data: ........................................................................
+Firma: .....................................................................
+Luogo: ....................................................................
+Data: .......................................................................
 (Sigillo o timbro dell’autorità, come appropriato)
 
-118
-
-Lavoro marittimo. Conv. 2006
+119
 
 0.822.81
+
+Tutela dei lavoratori
 
 Dichiarazione di conformità del lavoro marittimo – Parte II
 Misure adottate per assicurare il perdurare della conformità tra le ispezioni
@@ -6817,11 +6873,11 @@ autorizzato, certificato e regolato (Regolamento 1.4) ..........................
 15. Garanzia finanziaria per il rimpatrio (Regolamento 2.5) ............................. 
 ...........................................................................................................................
 
-119
+120
 
 0.822.81
 
-Tutela dei lavoratori
+Lavoro marittimo. Conv. 2006
 
 16. Garanzia finanziaria relativa alla responsabilità dell’armatore (Regolamento 4.2) ..................................................................................................... 
 ...........................................................................................................................
@@ -6837,12 +6893,10 @@ Nome del firmatario autorizzato: ............................
 Titolo: .....................................................................
 Firma del firmatario autorizzato: ............................
 .................................................................................
-Data: ........................................................................
-(Sigillo o timbro dell’armatore48)
+Data: .......................................................................
+(Sigillo o timbro dell’armatore53)
 
-48
-
-120
+53
 
 Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona,
 quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la
@@ -6850,9 +6904,11 @@ responsabilità della gestione della nave del proprietario e che, nell’assumer
 adempiano ad alcuni dei doveri o responsabilità a carico dell’amatore. Si veda l’art. II(1)
 j) di questa Conv.
 
+121
+
 0.822.81
 
-Lavoro marittimo. Conv. 2006
+Tutela dei lavoratori
 
 La misure di cui sopra sono state riesaminate da (inserire il nome dell’autorità
 competente o dell’organismo debitamente riconosciuto) e, a seguito dell’ispezione
@@ -6863,9 +6919,9 @@ Titolo: .....................................................................
 Recapito/Indirizzo: .................................................
 .................................................................................
 .................................................................................
-Firma: .....................................................................
+Firma: ......................................................................
 Luogo/Località: ......................................................
-Data: .......................................................................
+Data: ........................................................................
 (Sigillo o timbro dell’autorità, come appropriato)
 Certificato provvisorio di lavoro marittimo
 Emanato conformemente alle disposizioni dell’articolo V e del Titolo 5
@@ -6883,22 +6939,22 @@ Nome della nave: ...............................................................
 Numeri o lettere distintivi: ...........................................................................................
 Porto di registrazione: ...................................................................................................
 Data di registrazione: .....................................................................................................
-Tonnellaggio lordo49: ....................................................................................................
+Tonnellaggio lordo54:.....................................................................................................
 
-49
+54
+
+122
 
 Per le navi coperte da uno schema temporaneo di misurazione del tonnellaggio adottato
 dall’IMO, il tonnellaggio lordo è quello che è incluso nella colonna delle
 
-121
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-Tutela dei lavoratori
-
 Numero/Codice IMO: ....................................................................................................
 Tipo di nave: ................................................................................................................
-Nome e recapito dell’armatore50....................................................................................
+Nome e recapito dell’armatore55 ...................................................................................
 .......................................................................................................................................
 La presente sta a certificare, ai fini del paragrafo 7 della Norma A5.1.3 della Convenzione, che:
 a)
@@ -6930,9 +6986,7 @@ Emanato a ..................................................... il .............
 Firma dell’ufficiale debitamente autorizzato ad emanare il certificato temporaneo.................................................................................................................................
 (Sigillo o timbro dell’autorità emanante, come appropriato)
 
-50
-
-122
+55
 
 OSSERVAZIONI del Certificato Internazionale di Tonnellaggio del 1969. Si veda
 l’art. II(1) c) della Conv.
@@ -6941,11 +6995,13 @@ quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia as
 responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda l’art.
 II (1) j) della presente Conv.
 
-Lavoro marittimo. Conv. 2006
+123
 
 0.822.81
-Allegato A5-III51
 
+Tutela dei lavoratori
+
+Allegato A5-III56
 Gli elementi generali che sono soggetti ad ispezione dettagliata da parte di un ufficiale autorizzato dello Stato del porto che effettua l’ispezione di conformità con la
 Norma A5.2.1 sono i seguenti:
 Età minima
@@ -6965,16 +7021,16 @@ Pagamento dei salari
 Garanzia finanziaria per il rimpatrio
 Garanzia finanziaria relativa alla responsabilità dell’armatore
 
-51
+56
+
+124
 
 Aggiornato dal n. II D dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
-123
-
 0.822.81
 
-Tutela dei lavoratori
+Lavoro marittimo. Conv. 2006
 
 Allegato B5-I – Esempio di una dichiarazione nazionale
 Si veda la Linea guida B5.1.3, al paragrafo 5
@@ -7029,11 +7085,11 @@ Le età minime sono quelle enunciate nella presente Convenzione.
 Il termine «notte» indica il lasso di tempo che va dalle 9 p.m. alle 6 a.m. a meno che
 il Ministero dei Trasporti Marittimi («Ministero») non disponga un periodo differente.
 
-124
-
-Lavoro marittimo. Conv. 2006
+125
 
 0.822.81
+
+Tutela dei lavoratori
 
 L’Allegato A elenca esempi di lavori pericolosi vietati alle persone minori di
 18 anni sono elencati nell’allegato A. Nel caso di navi da carico, nessuna persona
@@ -7051,11 +7107,11 @@ nella Linea guida B1.2.1
 .......................................................................................................................................
 .......................................................................................................................................
 
-125
+126
+
+Lavoro marittimo. Conv. 2006
 
 0.822.81
-
-Tutela dei lavoratori
 
 Dichiarazione di conformità del lavoro marittimo – Parte II
 Misure adottate al fine di garantire la perdurante conformità
@@ -7085,13 +7141,13 @@ competente consulta il medico curante del marittimo o qualsiasi altro esperto qu
 ed il numero di telefono dello specialista e la data della consultazione.
 .......................................................................................................................................
 
-126
+127
 
 0.822.81
 
-Lavoro marittimo. Conv. 2006
+Tutela dei lavoratori
 
-Campo d’applicazione il 29 maggio 201852
+Campo d’applicazione il 29 maggio 201857
 Stati partecipanti
 
 Ratifica
@@ -7178,7 +7234,9 @@ Iran
 12 giugno
 11 giugno
 
-52
+57
+
+128
 
 Entrata in vigore
 
@@ -7264,6 +7322,10 @@ Entrata in vigore
 12 giugno
 11 giugno
 
+RU 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 e 2018 2417.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 2017
 2017
 2013
@@ -7305,15 +7367,9 @@ Entrata in vigore
 2018
 2015
 
-RU 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 e 2018 2417.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-127
-
 0.822.81
 
-Tutela dei lavoratori
+Lavoro marittimo. Conv. 2006
 
 Stati partecipanti
 
@@ -7410,8 +7466,6 @@ Sudafrica
 4 febbraio
 12 gennaio
 20 giugno
-
-128
 
 Entrata in vigore
 
@@ -7553,9 +7607,11 @@ Entrata in vigore
 2018
 2014
 
+129
+
 0.822.81
 
-Lavoro marittimo. Conv. 2006
+Tutela dei lavoratori
 
 Stati partecipanti
 
@@ -7580,6 +7636,10 @@ Vietnam
 8 maggio
 
 a
+
+La Conv. non si applica a Tokelau.
+
+130
 
 Entrata in vigore
 
@@ -7609,13 +7669,3 @@ Entrata in vigore
 2013
 2014
 2014
-
-La Conv. non si applica a Tokelau.
-
-129
-
-0.822.81
-
-130
-
-Tutela dei lavoratori
