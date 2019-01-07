@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2018-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20180529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20180529-de-pdf-a.pdf"
+version: "2019-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 29. Mai 2018)
+(Stand am 8. Januar 2019)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -4029,7 +4029,8 @@ Bestimmungen über Arbeitsunfälle und Berufskrankheiten
 1. Die nach der Norm A4.3 zu erlassenden Bestimmungen sollten der Richtliniensammlung Die Unfallverhütung an Bord von Schiffen auf See und im Hafen, 1996,
 in der jeweils neuesten Fassung und anderen IAO- sowie sonstigen internationalen
 Normen, Leitlinien und Richtliniensammlungen über Arbeitssicherheit und Gesundheitsschutz, einschliesslich der gegebenenfalls angegebenen Expositionsgrenzwerte,
-Rechnung tragen.
+Rechnung tragen. Ferner sollte die neueste Fassung der gemeinsam von der Internationalen Schifffahrtskammer und der Internationalen Transportarbeiter-Föderation
+veröffentlichten Guidance on eliminating shipboard harassment and bullying berücksichtigt werden.40
 2. Die zuständige Stelle sollte sicherstellen, dass die innerstaatlichen Leitlinien für
 das Arbeitsschutzmanagement sich insbesondere auf Folgendes beziehen:
 a)
@@ -4084,6 +4085,9 @@ l)
 gefährliche Ladung und Ballast;
 
 m) persönliche Schutzausrüstung für Seeleute;
+
+40
+
 n)
 
 Arbeiten in geschlossenen Räumen;
@@ -4103,17 +4107,19 @@ HIV/Aids-Schutz und -Prävention;
 r)
 
 Gegenmassnahmen bei Notfällen und Unfällen.
+Satz eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom
+10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
 
-3. Die Bewertung der Gefahren und die Verringerung der Exposition, auf die sich
-Absatz 2 dieser Leitlinie bezieht, sollten die Auswirkungen auf die körperliche
-Gesundheit, einschliesslich Handhabung von Lasten, Lärm und Vibrationen berücksichtigen, sowie die chemischen und biologischen Auswirkungen, die mentalen
-Auswirkungen, die körperlichen und mentalen Auswirkungen der Ermüdung auf die
 75
 
 0.822.81
 
 Arbeitnehmerschutz
 
+3. Die Bewertung der Gefahren und die Verringerung der Exposition, auf die sich
+Absatz 2 dieser Leitlinie bezieht, sollten die Auswirkungen auf die körperliche
+Gesundheit, einschliesslich Handhabung von Lasten, Lärm und Vibrationen berücksichtigen, sowie die chemischen und biologischen Auswirkungen, die mentalen
+Auswirkungen, die körperlichen und mentalen Auswirkungen der Ermüdung auf die
 Gesundheit bei der Arbeit und Berufsunfälle. Die notwendigen Massnahmen sollten
 den Grundsatz der Prävention gebührend berücksichtigen, gemäss dem, unter anderem, die Bekämpfung der Gefahren an der Quelle, die Anpassung der Arbeit an den
 Einzelnen, insbesondere im Hinblick auf die Gestaltung des Arbeitsplatzes, und die
@@ -4132,8 +4138,9 @@ die Auswirkungen von Drogen- und Alkoholabhängigkeit;
 
 c)
 
-HIV/Aids-Schutz und -Prävention.
+HIV/Aids-Schutz und -Prävention;
 
+d)41 Belästigung und Mobbing.
 Leitlinie B4.3.2
 
 Exposition gegenüber Lärm
@@ -4145,6 +4152,11 @@ mit dem Ziel, den Schutz der Seeleute, soweit dies praktisch durchführbar ist, 
 den schädlichen Auswirkungen einer Exposition gegenüber Lärm zu verbessern.
 2. Die in Absatz 1 dieser Leitlinie genannte Prüfung sollte sich auf die Auswirkungen übermässigen Lärms auf das Hörvermögen, die Gesundheit und das Wohlbefinden der Seeleute beziehen sowie auf Massnahmen, die vorgeschrieben oder empfohlen werden sollten, um den Lärm an Bord von Schiffen zum Schutz der Seeleute
 zu verringern. Die zu erwägenden Massnahmen sollten Folgendes einschliessen:
+
+41
+
+76
+
 a)
 
 Informieren der Seeleute über die Gefahren für das Hörvermögen und die
@@ -4161,7 +4173,14 @@ Bewertung von Risiken und Verringerung der Exposition gegenüber Lärm in
 allen Unterkünften und Freizeit- und Verpflegungseinrichtungen sowie in
 Maschinenräumen und anderen Räumen, in denen sich Maschinen befinden.
 
+Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom
+10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+
+Seearbeitsübereinkommen, 2006
+
 Leitlinie B4.3.3
+
+0.822.81
 
 Exposition gegenüber Vibrationen
 
@@ -4171,12 +4190,6 @@ einschlägiger internationaler Normen fortlaufend das Problem der Vibrationen an
 Bord von Schiffen prüfen, mit dem Ziel, den Schutz der Seeleute vor den schädlichen Auswirkungen von Vibrationen, soweit dies praktisch durchführbar ist, zu
 verbessern.
 2. Die in Absatz 1 dieser Leitlinie genannte Prüfung sollte sich auf die Auswirkungen einer Exposition gegenüber übermässigen Vibrationen auf die Gesundheit und
-76
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 das Wohlbefinden der Seeleute beziehen sowie auf Massnahmen, die vorgeschrieben
 oder empfohlen werden sollten, um zum Schutz der Seeleute die Vibrationen an
 Bord von Schiffen zu verringern. Die zu erwägenden Massnahmen sollten Folgendes
@@ -4207,14 +4220,24 @@ anderen der Unfallverhütung dienenden Mitteln sollte im Allgemeinen mit Anweisu
 sich an die einschlägigen Unfallverhütungs- und Gesundheitsschutzmassnahmen zu
 halten.
 2. Ferner sollten die Artikel 7 und 11 des Übereinkommens (Nr. 119) über den
-Maschinenschutz40, 1963, und die entsprechenden Bestimmungen der Empfehlung
+Maschinenschutz42, 1963, und die entsprechenden Bestimmungen der Empfehlung
 (Nr. 118) betreffend den Maschinenschutz, 1963, berücksichtigt werden; danach
 obliegt dem Arbeitgeber die Verpflichtung zur Durchführung der Bestimmung, dass
 nur Maschinen mit geeigneten Schutzvorrichtungen verwendet werden dürfen und
 dass ihre Verwendung ohne geeignete Schutzvorrichtungen zu verhindern ist, während der Arbeitnehmer keine Maschine verwenden darf, deren Schutzvorrichtungen
 nicht ordnungsgemäss angebracht sind, und Schutzvorrichtungen nicht unwirksam
 machen darf.
+
+42
+
+SR 0.822.721.9
+
+77
+
+0.822.81
 Leitlinie B4.3.5
+
+Arbeitnehmerschutz
 
 Meldung und Erhebung von Statistiken
 
@@ -4224,17 +4247,6 @@ auf Schiffsunfälle beschränkt bleiben.
 2. Die in Absatz 1 dieser Leitlinie genannten Statistiken sollten Aufschluss geben
 über die Zahl, die Art, die Ursachen und die Folgen von Arbeitsunfällen und Berufskrankheiten, gegebenenfalls mit klarer Angabe des Unfallorts auf dem Schiff, der
 Art des Unfalls und ob sich der Unfall auf See oder im Hafen ereignet hat.
-
-40
-
-SR 0.822.721.9
-
-77
-
-0.822.81
-
-Arbeitnehmerschutz
-
 3. Jedes Mitglied sollte jedes von der Internationalen Arbeitsorganisation gegebenenfalls eingeführte internationale System oder Modell für die Aufzeichnung von
 Unfällen von Seeleuten gebührend berücksichtigen.
 Leitlinie B4.3.6
@@ -4268,8 +4280,9 @@ Probleme und Auswirkungen der technischen Entwicklung und deren Einfluss auf die
 
 f)
 
-Probleme, die sich infolge menschlichen Versagens ergeben.
+Probleme, die sich infolge menschlichen Versagens ergeben;
 
+g)43 Probleme, die sich aus Belästigung und Mobbing ergeben.
 Leitlinie B4.3.7
 
 Innerstaatliche Schutz- und Verhütungsprogramme
@@ -4277,6 +4290,17 @@ Innerstaatliche Schutz- und Verhütungsprogramme
 1. Um eine solide Grundlage für Massnahmen zur Förderung des Arbeitsschutzes
 und der Verhütung von Unfällen und Erkrankungen zu schaffen, die auf die besonderen Berufsrisiken der seemännischen Arbeit zurückzuführen sind, sollten Forschungen über die allgemeinen Unfalltendenzen und die anhand der Statistiken
 erkennbaren Risiken durchgeführt werden.
+43
+
+78
+
+Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom
+10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 2. Die Durchführung von Schutz- und Verhütungsprogrammen zur Förderung des
 Arbeitsschutzes sollte so organisiert werden, dass die zuständige Stelle, die Reeder
 und die Seeleute oder deren Vertreter sowie andere geeignete Stellen aktiv daran
@@ -4290,14 +4314,7 @@ sind.
 3. Wo solche Aktivitäten auf Unternehmensebene durchgeführt werden, sollte
 erwogen werden, dass Seeleute aus den Sicherheitsausschüssen an Bord der Schiffe
 des betreffenden Reeders vertreten sind.
-
-78
-
-Seearbeitsübereinkommen, 2006
-
 Leitlinie B4.3.8
-
-0.822.81
 
 Inhalt der Schutz- und Verhütungsprogramme
 
@@ -4338,6 +4355,13 @@ sowie Unfallverhütung
 und Ausrüstung der Schiffe und der Veränderungen hinsichtlich Schiffsbesetzung,
 Staatsangehörigkeit, Sprache und Organisation der Arbeit an Bord regelmässig
 überprüft und auf den neuesten Stand gebracht werden.
+
+79
+
+0.822.81
+
+Arbeitnehmerschutz
+
 2. Es sollte eine fortlaufende Aufklärung über den Arbeitsschutz und die Unfallverhütung stattfinden. Diese Aufklärung könnte sich folgender Mittel bedienen:
 a)
 
@@ -4357,12 +4381,6 @@ d)
 besondere Kampagnen unter Verwendung verschiedener Informationsmedien zur Unterweisung der Seeleute, einschliesslich Kampagnen über sichere
 Arbeitspraktiken.
 
-79
-
-0.822.81
-
-Arbeitnehmerschutz
-
 3. Bei der in Absatz 2 dieser Leitlinie erwähnten Aufklärung sollten die unterschiedlichen Nationalitäten, Sprachen und Kulturen der Seeleute an Bord berücksichtigt werden.
 Leitlinie B4.3.10 Sicherheits- und Gesundheitsausbildung junger Seeleute
 1. Sicherheits- und Gesundheitsvorschriften sollten sich auf alle allgemeinen Bestimmungen über ärztliche Untersuchungen vor Aufnahme der Beschäftigung und
@@ -4377,6 +4395,9 @@ von Reife, Erfahrung oder Befähigung voraussetzen, es sei denn, dass die zustä
 Stelle ihnen uneingeschränkt die Befähigung für die betreffende Arbeit zuerkannt
 hat. Bei der Bestimmung der Arbeiten, die durch Vorschriften eingeschränkt werden
 sollten, könnte die zuständige Stelle insbesondere Folgendes berücksichtigen:
+
+80
+
 a)
 
 das Heben, Bewegen oder Tragen schwerer Lasten oder Gegenstände;
@@ -4407,6 +4428,10 @@ g)
 
 Arbeiten in der Höhe oder auf Deck bei schwerem Wetter;
 
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 h)
 
 Dienst als Wachgänger während der Nacht;
@@ -4432,13 +4457,7 @@ sie.
 
 3. Von der zuständigen Stelle oder durch geeignete Verfahren sollten praktische
 Massnahmen getroffen werden, um jungen Seeleuten Informationen über die Verhütung von Unfällen und den Schutz ihrer Gesundheit bei der Arbeit an Bord
-von Schiffen zu vermitteln. Zu diesen Massnahmen könnten eine geeignete Unter80
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
-weisung in Seemannsschulen, eigens für Jugendliche bestimmte offizielle Unfallverhütungskampagnen und berufliche Unterweisung und Beaufsichtigung junger
+von Schiffen zu vermitteln. Zu diesen Massnahmen könnten eine geeignete Unterweisung in Seemannsschulen, eigens für Jugendliche bestimmte offizielle Unfallverhütungskampagnen und berufliche Unterweisung und Beaufsichtigung junger
 Seeleute gehören.
 4. Die Bildung und Ausbildung junger Seeleute sowohl an Land als auch an Bord
 sollte Aufklärung über die schädlichen Auswirkungen des Missbrauchs von Alkohol
@@ -4469,6 +4488,11 @@ Gefahren und über Mittel zur Förderung von Arbeitssicherheit und Gesundheitssc
 c)
 
 Unterstützung bei der Erprobung von Ausrüstungen und bei der Aufsicht gemäss den innerstaatlichen Vorschriften des Flaggenstaates;
+81
+
+0.822.81
+
+Arbeitnehmerschutz
 
 d)
 
@@ -4483,12 +4507,7 @@ f)
 gemeinsame Einrichtungen für die Ausbildung von Seeleuten in Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung und in sicheren
 Arbeitspraktiken oder gegenseitige Unterstützung bei dieser Ausbildung.
 
-81
-
-0.822.81
 Regel 4.4
-
-Arbeitnehmerschutz
 
 Zugang zu Sozialeinrichtungen an Land
 
@@ -4527,11 +4546,17 @@ Verantwortlichkeiten der Mitglieder
 1. Jedes Mitglied sollte:
 a)
 
+82
+
 Massnahmen treffen, um sicherzustellen, dass den Seeleuten in bezeichneten
 Anlaufhäfen geeignete Sozialeinrichtungen und -dienste zur Verfügung stehen und dass den Seeleuten ein angemessener Schutz bei der Ausübung ihres
 Berufs gewährleistet wird;
 
+Seearbeitsübereinkommen, 2006
+
 b)
+
+0.822.81
 
 bei der Durchführung dieser Massnahmen sollten die Mitglieder die speziellen Bedürfnisse der Seeleute in Bezug auf ihre Sicherheit, Gesundheit und
 Freizeitgestaltung, vor allem, wenn sie sich im Ausland aufhalten und wenn
@@ -4542,12 +4567,6 @@ sollten die Beteiligung der in Betracht kommenden repräsentativen Verbände der
 Seeleute und der Reeder einschliessen.
 3. Jedes Mitglied sollte Massnahmen treffen, um den freien und zügigen Umlauf
 von Freizeitmaterial, wie Filmen, Büchern, Zeitungen und Sportgeräten, für Seeleute
-82
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 an Bord und in Sozialzentren an Land, zwischen Schiffen, Ausgabezentralen und
 Sozialeinrichtungen zu fördern.
 4. Die Mitglieder sollten bei der Förderung der sozialen Betreuung der Seeleute auf
@@ -4605,8 +4624,12 @@ Sporteinrichtungen und andere Einrichtungen im Freien, auch für Wettbewerbe;
 c)
 
 Bildungseinrichtungen;
+83
 
+0.822.81
 d)
+
+Arbeitnehmerschutz
 
 gegebenenfalls Einrichtungen für die Religionsausübung und für persönlichen Rat.
 
@@ -4616,12 +4639,6 @@ gemacht werden.
 5. Müssen für zahlreiche Seeleute verschiedener Staatsangehörigkeit Einrichtungen
 wie Hotels, Klubs und Sportanlagen in einem bestimmten Hafen bereitgestellt werden, so sollten die zuständigen Stellen oder Organe der Herkunftsländer der Seeleute
 und der Flaggenstaaten sowie die betreffenden internationalen Vereinigungen mit
-83
-
-0.822.81
-
-Arbeitnehmerschutz
-
 den zuständigen Stellen oder Organen des Landes, in dem der Hafen liegt, und
 untereinander beratend zusammenarbeiten, um ihre Mittel zusammenzulegen und
 unnötige Duplikationen zu vermeiden.
@@ -4655,6 +4672,13 @@ die für die Bereitstellung von Sozialeinrichtungen Verantwortlichen zu unterst�
 2. Den Sozialbeiräten sollten Vertreter der Verbände der Reeder und der Seeleute,
 der zuständigen Stellen und gegebenenfalls von freiwilligen Organisationen und
 Organen der sozialen Betreuung angehören.
+
+84
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 3. Soweit angebracht, sollten die Konsuln der Seeschifffahrtsstaaten und die örtlichen Vertreter ausländischer Sozialorganisationen gemäss den innerstaatlichen
 Rechtsvorschriften mit den in den Häfen tätigen, den regionalen und den staatlichen
 Sozialbeiräten zusammenarbeiten.
@@ -4666,11 +4690,8 @@ Finanzierung der Sozialeinrichtungen
 finanzielle Unterstützung für Sozialeinrichtungen in Häfen aus einer oder mehreren
 der folgenden Quellen bereitgestellt werden:
 a)
-84
 
 Zuschüsse aus öffentlichen Mitteln;
-
-Seearbeitsübereinkommen, 2006
 
 b)
 
@@ -4683,8 +4704,6 @@ freiwillige Beiträge der Reeder, der Seeleute oder ihrer Verbände;
 d)
 
 freiwillige Beiträge aus anderen Quellen.
-
-0.822.81
 
 2. Soweit Steuern, Abgaben und Sonderbeiträge für die soziale Betreuung erhoben
 werden, sollten sie nur für die vorgesehenen Zwecke verwendet werden.
@@ -4721,6 +4740,12 @@ nationalen Behörden.
 2. Seeleute, die in einem ausländischen Hafen festgenommen werden, sollten unverzüglich nach den Grundsätzen eines ordnungsgemässen Verfahrens und unter
 angemessenem konsularischem Schutz behandelt werden.
 3. Wenn Seeleute aus irgendeinem Grund im Hoheitsgebiet eines Mitglieds festgenommen werden, sollte die zuständige Stelle auf ihr Verlangen hin den Flaggenstaat und den Staat, dessen Staatsangehörigkeit die Seeleute besitzen, unverzüglich
+85
+
+0.822.81
+
+Arbeitnehmerschutz
+
 unterrichten. Die zuständige Stelle sollte die Seeleute unverzüglich über ihr Recht
 unterrichten, ein solches Verlangen zu äussern. Der Staat, dessen Staatsangehörigkeit die Seeleute besitzen, sollte unverzüglich die Angehörigen der Seeleute benachrichtigen. Die zuständige Stelle sollte es Konsularbeamten dieser Staaten gestatten,
 die Seeleute unverzüglich aufzusuchen und sie danach, solange sie inhaftiert sind,
@@ -4728,12 +4753,6 @@ regelmässig zu besuchen.
 4. Jedes Mitglied sollte, sofern erforderlich, Massnahmen treffen, um sicherzustellen, dass Seeleute vor Überfällen und anderen ungesetzlichen Handlungen geschützt
 sind, während sich die Schiffe in seinen Hoheitsgewässern und insbesondere im
 Hafenzufahrtsbereich befinden.
-85
-
-0.822.81
-
-Arbeitnehmerschutz
-
 5. Die Verantwortlichen in den Häfen und an Bord sollten sich bemühen, nach der
 Ankunft des Schiffes im Hafen den Seeleuten so rasch wie möglich Landgang zu
 ermöglichen.
@@ -4764,6 +4783,12 @@ nach anderen Titeln dieses Übereinkommens ergänzen.
 2. Jedes Mitglied hat zum Zeitpunkt der Ratifizierung in Übereinstimmung mit der
 Regel 4.5 Absatz 1 mindestens für drei der neun in Absatz 1 dieser Norm genannten
 Zweige der Sozialen Sicherheit Schutz zu gewähren.
+86
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 3. Jedes Mitglied hat gemäss seinen innerstaatlichen Umständen Schritte zu unternehmen, um den ergänzenden Schutz der Sozialen Sicherheit im Sinne des Absatzes
 1 dieser Norm für alle Seeleute bereitzustellen, die ihren gewöhnlichen Aufenthalt in
 seinem Hoheitsgebiet haben. Dieser Verantwortlichkeit könnte zum Beispiel durch
@@ -4773,12 +4798,6 @@ sein als derjenige, der für die in seinem Hoheitsgebiet wohnenden Arbeitnehmer 
 Land besteht.
 4. Unbeschadet der in Absatz 3 dieser Norm zugewiesenen Verantwortlichkeiten
 können die Mitglieder durch bi- und multilaterale Übereinkünfte und durch im
-86
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 Rahmen von Organisationen für regionale Wirtschaftsintegration angenommene
 Vorschriften andere Regeln für die für Seeleute massgebliche Gesetzgebung der
 Sozialen Sicherheit festlegen.
@@ -4803,7 +4822,13 @@ Verzeichnis dieser Informationen zu führen, das allen interessierten Parteien z
 haben auch Informationen über die nach der Regel 4.5 Absatz 2 unternommenen
 Schritte zur Ausweitung des Schutzes auf andere Zweige der Sozialen Sicherheit zu
 enthalten.
+
+87
+
+0.822.81
 Leitlinie B4.5
+
+Arbeitnehmerschutz
 
 Soziale Sicherheit
 
@@ -4814,13 +4839,6 @@ Krankengeld und Leistungen bei Arbeitsunfällen und Berufskrankheiten einschlies
 andere wirksame Mittel erbracht werden, wobei die Bestimmungen in anwendbaren
 Gesamtarbeitsverträgen zu berücksichtigen sind. Wo solche Massnahmen getroffen
 werden, sollten die Seeleute, die unter solche Massnahmen fallen, über die Mittel
-
-87
-
-0.822.81
-
-Arbeitnehmerschutz
-
 informiert werden, mit deren Hilfe die Leistungen der verschiedenen Zweige der
 Sozialen Sicherheit gewährt werden.
 3. Soweit Seeleute mehr als einer nationalen Gesetzgebung über Soziale Sicherheit
@@ -4841,6 +4859,12 @@ Ausübung seiner Hoheitsgewalt über soziale Angelegenheiten vergewissern, dass
 der Reeder seinen Verpflichtungen im Zusammenhang mit dem Sozialschutz nachkommt, einschliesslich der Zahlung der vorgeschriebenen Beiträge an die Systeme
 der Sozialen Sicherheit.
 
+88
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 Titel 5
 Erfüllung und Durchsetzung
 1. Die Regeln in diesem Titel bestimmen die Verantwortung jedes Mitglieds dafür,
@@ -4851,13 +4875,6 @@ durch im Wesentlichen gleichwertige Regelungen gestatten, gelten nicht für Teil
 des Codes in diesem Titel.
 3. Gemäss Absatz 2 von Artikel VI hat jedes Mitglied seine Verantwortlichkeiten
 aufgrund der Regeln in der in den entsprechenden Normen von Teil A des Codes
-
-88
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 dargelegten Weise zu erfüllen, wobei die entsprechenden Leitlinien in Teil B des
 Codes gebührend zu berücksichtigen sind.
 4. Die Bestimmungen dieses Titels sind unter Berücksichtigung der Tatsache
@@ -4887,6 +4904,12 @@ anerkennt, zur Durchführung von Überprüfungen oder zur Ausstellung von Zeugni
 Seeleute auf Schiffen unter seiner Flagge in vollem Umfang verantwortlich bleiben.
 4. Ein Seearbeitszeugnis, das durch eine Seearbeits-Konformitätserklärung ergänzt
 wird, ist Anscheinsbeweis dafür, dass das Schiff von dem Mitglied, dessen Flagge es
+89
+
+0.822.81
+
+Arbeitnehmerschutz
+
 führt, ordnungsgemäss überprüft worden ist und dass die Anforderungen dieses
 Übereinkommens hinsichtlich der Arbeits- und Lebensbedingungen der Seeleute in
 dem zertifizierten Umfang erfüllt worden sind.
@@ -4899,13 +4922,6 @@ Norm A5.1.1
 Allgemeine Grundsätze
 
 1. Jedes Mitglied hat klare Ziele und Normen für die Verwaltung seiner Überprüfungs- und Zertifizierungssysteme sowie angemessene Gesamtverfahren für seine
-
-89
-
-0.822.81
-
-Arbeitnehmerschutz
-
 Beurteilung des Ausmasses aufzustellen, in dem diese Ziele und Normen erreicht
 werden.
 2. Jedes Mitglied hat alle Schiffe unter seiner Flagge dazu zu verpflichten, ein
@@ -4937,7 +4953,14 @@ jede anerkannte Organisation, den Umfang der erteilten Ermächtigungen und die
 von dem Mitglied getroffenen Vorkehrungen zu enthalten, um sicherzustellen, dass
 die Tätigkeiten, zu denen sie ermächtigt sind, vollständig und wirksam durchgeführt
 werden.
+
+90
+
+Seearbeitsübereinkommen, 2006
+
 Norm A5.1.2
+
+0.822.81
 
 Ermächtigung anerkannter Organisationen
 
@@ -4946,14 +4969,8 @@ zu überprüfen und festzustellen, ob die Organisation nachgewiesen hat, dass si
 Durchführung der Tätigkeiten, auf die sich die Ermächtigung erstreckt, im erforderlichen Umfang:
 a)
 
-90
-
 den erforderlichen Sachverstand in den einschlägigen Aspekten dieses Übereinkommens und ausreichende Kenntnisse des Schiffsbetriebs besitzt, einschliesslich der Mindestanforderungen für die Arbeit von Seeleuten
 auf Schiffen, Beschäftigungsbedingungen, Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich Bedienung, Unfallverhütung, Gesundheitsschutz, medizinische Betreuung, soziale Betreuung und Soziale Sicherheit;
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
 
 b)
 
@@ -4997,6 +5014,11 @@ feststellen, ob die Organisation:
 a)
 
 über ausreichendes Fach-, Führungs- und Unterstützungspersonal verfügt;
+91
+
+0.822.81
+
+Arbeitnehmerschutz
 
 b)
 
@@ -5016,12 +5038,6 @@ Ermächtigung anerkennt, eine schriftliche Vereinbarung abschliessen. Die Verein
 a)
 
 Geltungsbereich;
-
-91
-
-0.822.81
-
-Arbeitnehmerschutz
 
 b)
 
@@ -5065,6 +5081,9 @@ Regel 5.1.3
 Seearbeitszeugnis und Seearbeits-Konformitätserklärung
 
 1. Diese Regel gilt für alle Schiffe:
+
+92
+
 a)
 
 mit einer Bruttoraumzahl von 500 oder mehr, die für internationale Fahrten
@@ -5076,6 +5095,10 @@ mit einer Bruttoraumzahl von 500 oder mehr, die die Flagge eines Mitglieds
 führen und Fahrten von einem Hafen oder zwischen Häfen in einem anderen
 Land durchführen.
 
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 Im Sinne dieser Regel bedeutet der Ausdruck «internationale Fahrt» eine Fahrt von
 einem Land zu einem Hafen ausserhalb dieses Landes.
 2. Diese Regel gilt auch für jedes Schiff unter der Flagge eines Mitglieds, das nicht
@@ -5084,13 +5107,6 @@ Mitglied beantragt.
 3. Jedes Mitglied hat Schiffe unter seiner Flagge dazu zu verpflichten, ein Seearbeitszeugnis mitzuführen und auf neuestem Stand zu halten, in dem bescheinigt
 wird, dass die Arbeits- und Lebensbedingungen der Seeleute auf dem Schiff, einschliesslich der Massnahmen für die fortlaufende Erfüllung der Anforderungen, die
 in die in Absatz 4 dieser Regel genannte Seearbeits-Konformitätserklärung aufzunehmen sind, überprüft worden sind und den Anforderungen der innerstaatlichen
-
-92
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 Rechtsvorschriften oder sonstigen Massnahmen zur Durchführung dieses Übereinkommens genügen.
 4. Jedes Mitglied hat Schiffe unter seiner Flagge dazu zu verpflichten, eine Seearbeits-Konformitätserklärung mitzuführen und auf neuestem Stand zu halten, in der
 die innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens in
@@ -5118,25 +5134,31 @@ Massnahmen zur Erfüllung der Anforderungen dieses Übereinkommens in Bezug
 auf die Arbeits- und Lebensbedingungen der Seeleute auf Schiffen nachweislich
 entsprechen müssen, bevor ein Seearbeitszeugnis ausgestellt werden kann, ist in
 Anhang A5-I enthalten.
-2. Die Gültigkeit des Seearbeitszeugnisses muss Gegenstand einer Zwischenüberprüfung durch die zuständige Stelle oder durch eine hierzu ordnungsgemäss ermächtigte anerkannte Organisation sein, um die fortlaufende Erfüllung der innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens sicherzustellen. Falls nur eine Zwischenüberprüfung durchgeführt wird und die Gültigkeitsdauer
-des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und
-Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen.
-Umfang und Tiefe der Zwischenüberprüfung haben denen einer Überprüfung für die
-Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen.
-3. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten vor dem Verfall des
-bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der
-
+2. Die Gültigkeit des Seearbeitszeugnisses muss Gegenstand einer Zwischenüberprüfung durch die zuständige Stelle oder durch eine hierzu ordnungsgemäss ermächtigte anerkannte Organisation sein, um die fortlaufende Erfüllung der innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens
+sicherzustellen. Falls nur eine Zwischenüberprüfung durchgeführt wird und die
 93
 
 0.822.81
 
 Arbeitnehmerschutz
 
-Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab dem Tag des
-Verfalls des bestehenden Zeugnisses.
-4. Wird die Erneuerungsüberprüfung mehr als drei Monate vor dem Ablaufdatum
-des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von höchstens fünf Jahren ab dem Tag des Abschlusses
-der Erneuerungsüberprüfung.
+Gültigkeitsdauer des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten
+und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen. Umfang und Tiefe der Zwischenüberprüfung haben denen
+einer Überprüfung für die Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis
+ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten
+vor dem Verfall des bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt
+das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab
+dem Tag des Verfalls des bestehenden Zeugnisses. Wird die Erneuerungsüberprüfung mehr als drei Monate vor dem Ablaufdatum des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von
+höchstens fünf Jahren ab dem Tag des Abschlusses der Erneuerungsüberprüfung.44
+4. Wird nach Abschluss einer Erneuerungsüberprüfung vor dem Ablauf eines Seearbeitszeugnisses festgestellt, dass das Schiff weiterhin den innerstaatlichen Rechtsvorschriften und sonstigen Massnahmen zur Erfüllung der Anforderungen dieses
+Übereinkommens entspricht, und kann ein neues Zeugnis diesem Schiff nicht sofort
+ausgestellt und an Bord verfügbar gemacht werden, so kann die zuständige Stelle
+oder die hierzu ordnungsgemäss ermächtigte anerkannte Organisation ungeachtet
+Absatz 1 dieser Norm die Gültigkeit des Zeugnisses um einen weiteren Zeitraum
+von höchstens fünf Monaten ab dem Tag des Ablaufs des bestehenden Zeugnisses
+verlängern und dies auf dem Zeugnis entsprechend vermerken. Das neue Zeugnis
+gilt für einen Zeitraum von höchstens fünf Jahren ab dem in Absatz 3 dieser Norm
+vorgesehenen Tag.45
 5. Ein Seearbeitszeugnis kann vorläufig ausgestellt werden:
 a)
 
@@ -5156,10 +5178,23 @@ von höchstens sechs Monaten ausgestellt werden.
 7. Ein vorläufiges Seearbeitszeugnis darf nur ausgestellt werden, nachdem nachgeprüft worden ist, dass:
 a)
 
+44
+45
+
+94
+
 das Schiff, soweit es angemessen und praktisch möglich ist, in Bezug auf die
 in Anhang A5-I aufgeführten Angelegenheiten überprüft worden ist, unter
 Berücksichtigung einer Nachprüfung der Punkte in Buchstabe b), c) und d)
 dieses Absatzes;
+
+Letzter Satz ursprünglich Abs. 4.
+Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom
+10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
 
 b)
 
@@ -5186,20 +5221,14 @@ enthaltenen Mustern entspricht.
 Sie hat zwei Teile zu umfassen:
 a)
 
-94
-
 Teil I ist von der zuständigen Stelle auszufertigen, die: i) die Angelegenheiten zu benennen hat, die gemäss Absatz 1 dieser Norm überprüft werden
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 müssen; ii) die innerstaatlichen Anforderungen zu benennen hat, mit denen
 die einschlägigen Bestimmungen dieses Übereinkommens umgesetzt werden, indem auf die entsprechenden innerstaatlichen Rechtsvorschriften verwiesen wird und, soweit erforderlich, kurze Informationen über den wesentlichen Inhalt der innerstaatlichen Anforderungen gegeben werden; iii) auf
 Bestimmungen der innerstaatlichen Gesetzgebung zu bestimmten Arten von
 Schiffen zu verweisen hat; iv) alle im Wesentlichen gleichwertigen Regelungen anzugeben hat, die gemäss Artikel VI Absatz 3 angenommen worden
 sind; und v) alle von der zuständigen Stelle aufgrund des Titels 3 gewährten
 Ausnahmen klar anzugeben hat;
+
 b)
 
 Teil II ist vom Reeder auszufertigen und hat die Massnahmen, die getroffen
@@ -5212,6 +5241,12 @@ Organisation hat Teil II zu beglaubigen und hat die Seearbeits-Konformitätserkl
 11. Die Ergebnisse aller nachfolgenden Überprüfungen oder sonstigen Nachprüfungen, die hinsichtlich des betreffenden Schiffes durchgeführt werden, und alle erheblichen Mängel, die im Verlauf einer solchen Überprüfung festgestellt werden, sind
 aufzuzeichnen, unter Angabe des Zeitpunkts, zu dem die Mängel nachweislich
 abgestellt worden sind. Dieses Verzeichnis ist zusammen mit einer Übersetzung in
+95
+
+0.822.81
+
+Arbeitnehmerschutz
+
 die englische Sprache, soweit es nicht auf Englisch abgefasst worden ist, gemäss den
 innerstaatlichen Rechtsvorschriften in die Seearbeits-Konformitätserklärung einzutragen oder dieser beizufügen oder in anderer Weise den Seeleuten, den Inspektoren
 des Flaggenstaats, den ermächtigten Bediensteten in den Hafenstaaten und den
@@ -5230,12 +5265,7 @@ a)
 
 wenn die einschlägigen Überprüfungen nicht innerhalb der in Absatz 2 dieser Norm vorgeschriebenen Fristen abgeschlossen werden;
 
-95
-
-0.822.81
 b)
-
-Arbeitnehmerschutz
 
 wenn das Zeugnis nicht mit einem Bestätigungsvermerk gemäss Absatz 2
 dieser Norm versehen ist;
@@ -5268,7 +5298,13 @@ Leitlinie B5.1.3
 Seearbeitszeugnis und Seearbeits-Konformitätserklärung
 
 1. Die Aufstellung der innerstaatlichen Anforderungen in Teil I der SeearbeitsKonformitätserklärung sollte Verweise auf die gesetzlichen Bestimmungen über die
-Arbeits- und Lebensbedingungen in jeder der in Anhang A5-I aufgeführten Angelegenheiten enthalten oder von ihnen begleitet sein. Wenn die innerstaatliche Gesetzgebung genau die im Übereinkommen aufgeführten Anforderungen wiedergibt, kann
+Arbeits- und Lebensbedingungen in jeder der in Anhang A5-I aufgeführten Angele96
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
+genheiten enthalten oder von ihnen begleitet sein. Wenn die innerstaatliche Gesetzgebung genau die im Übereinkommen aufgeführten Anforderungen wiedergibt, kann
 ein Verweis ausreichend sein. Wird eine Bestimmung des Übereinkommens durch
 die in Artikel VI Absatz 3 vorgesehene wesentliche Gleichwertigkeit umgesetzt,
 sollte diese Bestimmung genannt und eine kurze Erläuterung hinzugefügt werden.
@@ -5284,13 +5320,6 @@ beziehen, beispielsweise auf vom Internationalen Sicherheitsmanagement-Code
 (ISM-Code) vorgeschriebene Unterlagen oder die durch die Regel 5 des Kapitels
 XI-1 des SOLAS-Übereinkommens vorgeschriebenen Informationen über den
 Lückenlosen Stammdatennachweis des Schiffes.
-
-96
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 3. Die Massnahmen zur Gewährleistung der fortlaufenden Erfüllung der Vorschriften sollten allgemeine internationale Anforderungen an den Reeder und den Kapitän
 umfassen, sich über die neuesten technologischen Fortschritte und wissenschaftlichen Erkenntnisse hinsichtlich der Arbeitsplatzgestaltung auf dem Laufenden zu
 halten, wobei die der Arbeit der Seeleute eigenen Gefahren zu berücksichtigen sind,
@@ -5310,7 +5339,13 @@ Regel 5.1.4
 
 Überprüfung und Durchsetzung
 
-1. Jedes Mitglied hat durch ein wirksames und koordiniertes System von regelmässigen Überprüfungen, Überwachungs- und sonstigen Kontrollmassnahmen nachzuprüfen, dass Schiffe unter seiner Flagge die Anforderungen dieses Übereinkommens,
+1. Jedes Mitglied hat durch ein wirksames und koordiniertes System von regelmässigen Überprüfungen, Überwachungs- und sonstigen Kontrollmassnahmen nachzu97
+
+0.822.81
+
+Arbeitnehmerschutz
+
+prüfen, dass Schiffe unter seiner Flagge die Anforderungen dieses Übereinkommens,
 wie es in den innerstaatlichen Rechtsvorschriften durchgeführt wird, erfüllen.
 2. Die detaillierten Anforderungen in Bezug auf das in Absatz 1 dieser Regel genannte Überprüfungs- und Durchsetzungssystem sind in Teil A des Codes dargelegt.
 Norm A5.1.4
@@ -5329,12 +5364,6 @@ durchführt, zur Wahrnehmung dieser Aufgaben befähigt ist, und hat es mit den
 erforderlichen rechtlichen Vollmachten zur Erfüllung seiner Aufgaben auszustatten.
 3. Es sind angemessene Vorkehrungen zu treffen, um sicherzustellen, dass die
 Inspektoren über die Ausbildung, die Befähigung, die Kompetenzen, die Befugnisse,
-97
-
-0.822.81
-
-Arbeitnehmerschutz
-
 den Status und die Unabhängigkeit verfügen, die erforderlich oder wünschenswert
 sind, um die Nachprüfung durchzuführen und die in Absatz 1 dieser Norm genannte
 Erfüllung der Anforderungen sicherzustellen.
@@ -5351,6 +5380,9 @@ von Veränderungen in der Regierung und von unzulässigen äusseren Einflüssen
 unabhängig sind.
 7. Die mit klaren Richtlinien hinsichtlich der wahrzunehmenden Aufgaben und mit
 den erforderlichen Ausweisen versehenen Inspektoren müssen befugt sein:
+
+98
+
 a)
 
 an Bord eines Schiffes unter der Flagge des Mitglieds zu gehen;
@@ -5360,7 +5392,11 @@ b)
 alle ihnen notwendig erscheinenden Prüfungen, Untersuchungen oder Erhebungen vorzunehmen, um sich von der genauen Einhaltung der Normen zu
 überzeugen;
 
+Seearbeitsübereinkommen, 2006
+
 c)
+
+0.822.81
 
 die Abstellung von Mängeln zu verlangen und, falls sie Grund zu der Annahme haben, dass Mängel eine schwerwiegende Verletzung der Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute)
 oder eine schwerwiegende Gefahr für die Sicherheit, die Gesundheit oder
@@ -5377,12 +5413,6 @@ Mangel im Zusammenhang mit den Arbeits- und Lebensbedingungen der Seeleute
 oder ein Verstoss gegen die Rechtsvorschriften behauptet wird, vertraulich zu behandeln und dürfen gegenüber dem Reeder, dem Vertreter des Reeders oder dem
 Betreiber des Schiffes keine Andeutung machen, dass eine Überprüfung infolge
 einer solchen Beschwerde vorgenommen worden ist.
-98
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 11. Den Inspektoren sind keine Aufgaben zu übertragen, die wegen ihrer Zahl oder
 Art eine wirksame Überprüfung beeinträchtigen oder in irgendeiner Weise ihr Ansehen oder ihre Unparteilichkeit in ihren Beziehungen zu den Reedern, den Seeleuten
 oder anderen Beteiligten gefährden könnten. Insbesondere dürfen die Inspektoren:
@@ -5406,6 +5436,12 @@ veröffentlichen.
 14. Im Fall einer Untersuchung nach einem grösseren Vorfall ist der Bericht der
 zuständigen Stelle so bald wie möglich vorzulegen, spätestens aber einen Monat
 nach Abschluss der Untersuchung.
+99
+
+0.822.81
+
+Arbeitnehmerschutz
+
 15. Wenn gemäss dieser Norm eine Überprüfung durchgeführt wird oder Massnahmen getroffen werden, sind alle angemessenen Anstrengungen zu unternehmen, um
 zu vermeiden, dass ein Schiff über Gebühr festgehalten oder seine Weiterfahrt über
 Gebühr verzögert wird.
@@ -5426,13 +5462,8 @@ Mittel verfügen. Insbesondere:
 a)
 
 sollte jedes Mitglied die erforderlichen Massnahmen treffen, damit entsprechend befähigte technische Sachverständige und Fachleute bei Bedarf zur
-99
-
-0.822.81
-
-Arbeitnehmerschutz
-
 Unterstützung der Inspektoren bei ihrer Tätigkeit herangezogen werden können;
+
 b)
 
 sollten den Inspektoren günstig gelegene Räumlichkeiten sowie Ausrüstungen und Beförderungsmittel zur Verfügung gestellt werden, die für die wirksame Erfüllung ihrer Aufgaben angemessen sind.
@@ -5453,6 +5484,12 @@ b)
 den Reedern und den Seeleuten sowie den in Betracht kommenden Verbänden technische Informationen und Ratschläge über die wirksamsten Mittel
 zur Erfüllung der Anforderungen dieses Übereinkommens und zur Herbeiführung einer fortlaufenden Verbesserung der Bedingungen der Seeleute an
 Bord zur Verfügung stellen.
+
+100
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
 
 4. Die Inspektoren sollten voll ausgebildet sein und ihre Zahl sollte ausreichen, um
 die wirksame Ausführung ihrer Aufgaben zu gewährleisten, unter angemessener
@@ -5478,12 +5515,6 @@ Kenntnisse der Arbeits- und Lebensbedingungen der Seeleute sowie der englischen
 Sprache verfügen.
 6. Es sollten Massnahmen getroffen werden, um den Inspektoren während ihrer
 Beschäftigung eine angemessene Weiterbildung zu gewährleisten.
-100
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 7. Alle Inspektoren sollten eine klare Vorstellung von den Umständen, unter denen
 eine Überprüfung durchgeführt werden sollte, vom Umfang der unter den verschiedenen genannten Umständen durchzuführenden Überprüfung und von der allgemeinen Überprüfungsmethode haben.
 8. Die mit den erforderlichen Ausweisen gemäss dem innerstaatlichen Recht versehenen Inspektoren sollten mindestens befugt sein:
@@ -5506,6 +5537,12 @@ d)
 
 den Aushang der gemäss den innerstaatlichen Rechtsvorschriften zur Durchführung dieses Übereinkommens vorgeschriebenen Bekanntmachungen
 durchzusetzen;
+
+101
+
+0.822.81
+
+Arbeitnehmerschutz
 
 e)
 
@@ -5534,13 +5571,6 @@ Rechtsvorschriften vorschreiben.
 9. Wenn eine in Absatz 8 Buchstabe e) dieser Leitlinie genannte Probe entnommen
 oder mitgenommen wird, sollten der Reeder oder der Reedervertreter und gegebenenfalls die Seeleute verständigt werden oder bei der Entnahme oder Mitnahme der
 Probe anwesend sein. Die Menge der Probe sollte von dem Inspektor ordnungsgemäss aufgezeichnet werden.
-
-101
-
-0.822.81
-
-Arbeitnehmerschutz
-
 10. Der von der zuständigen Stelle jedes Mitglieds veröffentlichte Jahresbericht
 über Schiffe unter seiner Flagge sollte Folgendes enthalten:
 a)
@@ -5580,6 +5610,13 @@ Beschwerdeverfahren an Bord
 1. Jedes Mitglied hat vorzuschreiben, dass Schiffe unter seiner Flagge über Verfahren an Bord für eine gerechte, wirksame und zügige Behandlung von Beschwerden
 von Seeleuten wegen behaupteter Verstösse gegen die Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute) verfügen.
 2. Jedes Mitglied hat jede Art von Schikanierung von Seeleuten wegen der Einreichung einer Beschwerde zu untersagen und zu bestrafen.
+
+102
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 3. Die Bestimmungen dieser Regel und die dazugehörigen Abschnitte des Codes
 berühren nicht das Recht der Seeleute, eine Entschädigung durch das von ihnen als
 geeignet erachtete Rechtsmittel zu verlangen.
@@ -5600,13 +5637,7 @@ notwendig erachten, bei geeigneten externen Stellen zu beschweren.
 3. Die Beschwerdeverfahren an Bord haben das Recht der Seeleute, sich während
 des Beschwerdeverfahrens begleiten oder vertreten zu lassen, sowie Vorkehrungen
 gegen die Schikanierung von Seeleuten wegen der Einreichung einer Beschwerde zu
-umfassen. Der Ausdruck «Schikanierung» bezeichnet alle nachteiligen Massnah102
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
-men, die von irgendeiner Person in Bezug auf Seeleute wegen der Einreichung einer
+umfassen. Der Ausdruck «Schikanierung» bezeichnet alle nachteiligen Massnahmen, die von irgendeiner Person in Bezug auf Seeleute wegen der Einreichung einer
 Beschwerde getroffen werden, der nicht eine offensichtlich missbräuchliche oder
 bösartige Absicht zugrunde liegt.
 4. Zusätzlich zu einer Kopie ihres Beschäftigungsvertrags ist allen Seeleuten eine
@@ -5632,7 +5663,12 @@ die Beschwerde einzureichen ist, oder sogar den Kapitän des Schiffes. In allen 
 beim Kapitän zu beschweren oder sich mit ihrer Beschwerde an eine externe
 Stelle zu wenden;
 
+103
+
+0.822.81
 b)
+
+Arbeitnehmerschutz
 
 um dazu beizutragen, die Schikanierung von Seeleuten zu vermeiden, die
 Beschwerden über unter dieses Übereinkommen fallende Angelegenheiten
@@ -5658,12 +5694,6 @@ c)
 kann der Leiter des Dienstzweigs oder der vorgesetzte Offizier die Beschwerde nicht zur Zufriedenheit der Seeleute beilegen, können Letztere sie
 an den Kapitän weiterleiten, der die Angelegenheit persönlich behandeln
 sollte;
-
-103
-
-0.822.81
-
-Arbeitnehmerschutz
 
 d)
 
@@ -5693,7 +5723,14 @@ Seeunfälle
 Schiffe unter seiner Flagge beteiligt waren. Der abschliessende Untersuchungsbericht ist normalerweise zu veröffentlichen.
 2. Die Mitglieder haben zusammenzuarbeiten, um die Untersuchung der in Absatz 1
 dieser Regel genannten schweren Seeunfälle zu erleichtern.
+
+104
+
+Seearbeitsübereinkommen, 2006
+
 Norm A5.1.6
+
+0.822.81
 
 Seeunfälle
 
@@ -5719,12 +5756,6 @@ Regel 5.2.1
 auf die Arbeits- und Lebensbedingungen auf dem Schiff sein.
 2. Jedes Mitglied hat das Seearbeitszeugnis und die Seearbeits-Konformitätserklärung anzuerkennen, die nach Regel 5.1.3 als Anscheinsbeweis für die Erfüllung der
 Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute)
-104
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 vorgeschrieben sind. Infolgedessen ist die Überprüfung in seinen Häfen, ausser in
 den im Code angegebenen Umständen, auf eine Prüfung des Zeugnisses und der
 Erklärung zu beschränken.
@@ -5739,7 +5770,13 @@ der Rechte der Seeleute) genügen.
 5. Informationen über das in Absatz 4 dieser Regel genannte System, einschliesslich
 der zur Beurteilung seiner Wirksamkeit angewendeten Methode, sind in die Berichte
 des Mitglieds gemäss Artikel 22 der Verfassung aufzunehmen.
+
+105
+
+0.822.81
 Norm A5.2.1
+
+Arbeitnehmerschutz
 
 Überprüfungen im Hafen
 
@@ -5769,12 +5806,6 @@ Arbeits- und Lebensbedingungen an Bord des Schiffes zu erhalten. Eine solche
 mangelhafter Arbeits- und Lebensbedingungen eine eindeutige Gefahr für die Sicherheit, die Gesundheit oder den Schutz der Seeleute darstellen könnte oder wenn
 der ermächtigte Bedienstete Grund zu der Annahme hat, dass etwaige Mängel eine
 schwerwiegende Verletzung der Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute) darstellen.
-105
-
-0.822.81
-
-Arbeitnehmerschutz
-
 2. Wird eine genauere Überprüfung auf einem ausländischen Schiff im Hafen eines
 Mitglieds von ermächtigten Bediensteten unter den in Absatz 1 Buchstabe a), b)
 oder c) dieser Norm dargelegten Umständen durchgeführt, hat sie sich im Prinzip
@@ -5789,6 +5820,12 @@ entsprechen, hat der ermächtigte Bedienstete die Mängel unverzüglich dem Kapi
 des Schiffes zur Kenntnis zu bringen, unter Angabe der erforderlichen Fristen zu
 ihrer Behebung. Falls diese Mängel von dem ermächtigten Bediensteten als schwerwiegend angesehen werden oder falls sie sich auf eine Beschwerde nach Absatz 3
 dieser Norm beziehen, hat der ermächtigte Bedienstete die Mängel den in Frage
+106
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 kommenden Seeleute- und Reederverbänden in dem Mitglied, in dem die Überprüfung durchgeführt wird, zur Kenntnis zu bringen, und er kann:
 a)
 
@@ -5818,12 +5855,6 @@ darstellt;
 
 hat der ermächtigte Bedienstete Massnahmen zu treffen, um ein Auslaufen des
 Schiffes so lange zu verhindern, bis Nichterfüllungen gemäss Buchstabe a) oder b)
-106
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 dieses Absatzes abgestellt worden sind oder bis der ermächtigte Bedienstete einen
 Aktionsplan zur Beseitigung solcher Nichterfüllungen gebilligt hat und er überzeugt
 ist, dass der Plan zügig durchgeführt wird. Wird das Schiff am Auslaufen gehindert,
@@ -5841,7 +5872,12 @@ Schiff über Gebühr festgehalten oder seine Weiterfahrt über Gebühr verzöger
 Wenn festgestellt wird, dass ein Schiff über Gebühr festgehalten oder seine Weiterfahrt über Gebühr verzögert wird, ist eine Entschädigung für den erlittenen Schaden
 oder Ausfall zu zahlen. Die Beweislast hat in jedem Fall bei dem Beschwerdeführer
 zu liegen.
+107
+
+0.822.81
 Leitlinie B5.2.1
+
+Arbeitnehmerschutz
 
 Überprüfungen im Hafen
 
@@ -5865,12 +5901,6 @@ Zusammenhang mit der Unterkunft oder der Verpflegung einschliesslich Bedienung
 ernste Verletzung angesehen werden sollten.
 3. Die Mitglieder sollten bei der Annahme international vereinbarter Leitlinien über
 die Grundsätze der Überprüfungspolitik soweit wie möglich zusammenarbeiten,
-107
-
-0.822.81
-
-Arbeitnehmerschutz
-
 insbesondere hinsichtlich der Umstände, die das Festhalten eines Schiffes rechtfertigen.
 Regel 5.2.2
 
@@ -5891,6 +5921,12 @@ an Land
 können bei einem ermächtigten Bediensteten in dem Hafen eingereicht werden, den
 das Schiff der Seeleute angelaufen hat. In solchen Fällen hat der ermächtigte Bedienstete eine erste Untersuchung durchzuführen.
 2. Wo es in Anbetracht der Art der Beschwerde sinnvoll ist, hat die Erstuntersuchung eine Prüfung der Frage zu umfassen, ob die in der Regel 5.1.5 vorgesehenen
+108
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+
 Beschwerdeverfahren an Bord in Betracht gezogen worden sind. Der ermächtigte
 Bedienstete kann auch gemäss der Norm A5.2.1 eine genauere Überprüfung durchführen.
 3. Der ermächtigte Bedienstete hat sich, wo es sinnvoll ist, darum zu bemühen, eine
@@ -5909,13 +5945,6 @@ der vorgeschriebenen Frist erhaltene Antwort beigefügt sein. Die in Frage komme
 Statistiken und Informationen über Beschwerden zu übermitteln, die beigelegt
 worden sind. Diese beiden Mitteilungen erfolgen, damit auf der Grundlage von
 angemessenen und zweckdienlichen Massnahmen ein Verzeichnis dieser Informationen angelegt und es Parteien, darunter Verbänden der Reeder und der Seeleute,
-
-108
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-
 zur Kenntnis gebracht wird, die möglicherweise ein Interesse daran haben, entsprechende Einspruchsverfahren anzuwenden.
 7. Es sind geeignete Massnahmen zu treffen, um die Vertraulichkeit der von Seeleuten eingereichten Beschwerden zu gewährleisten.
 Leitlinie B5.2.2
@@ -5931,7 +5960,13 @@ einer genaueren Überprüfung gemäss der Norm A5.2.1 in Erwägung gezogen werde
 Beschwerde vorgenommen werden. Wurde ein solches Verfahren nicht in Betracht
 gezogen, sollte der ermächtige Bedienstete anregen, dass der Beschwerdeführer von
 solchen vorhandenen Verfahren Gebrauch macht. Für die Behandlung einer Beschwerde vor Erwägung etwaiger Beschwerdeverfahren an Bord sollte es gute
-Gründe geben. Dazu gehören beispielsweise die Unzulänglichkeit oder ungebührliche Verzögerung der internen Verfahren oder die Furcht des Beschwerdeführers
+Gründe geben. Dazu gehören beispielsweise die Unzulänglichkeit oder ungebühr109
+
+0.822.81
+
+Arbeitnehmerschutz
+
+liche Verzögerung der internen Verfahren oder die Furcht des Beschwerdeführers
 vor Vergeltungsmassnahmen wegen der Einreichung einer Beschwerde.
 4. Bei der Untersuchung einer Beschwerde sollte der ermächtigte Bedienstete dem
 Kapitän, dem Reeder und jeder anderen in der Beschwerde kritisierten Person ausreichend Gelegenheit geben, ihre Auffassungen darzulegen.
@@ -5948,12 +5983,6 @@ den sozialen Schutz seiner Seeleute nachkommt
 1. Unbeschadet des Grundsatzes der Verantwortung eines Mitglieds für die Arbeitsund Lebensbedingungen der Seeleute auf Schiffen unter seiner Flagge ist das Mitglied auch dafür verantwortlich, die Erfüllung der Anforderungen dieses Übereinkommens für die Anwerbung und Arbeitsvermittlung von Seeleuten sowie für den
 sozialen Schutz der Seeleute sicherzustellen, die seine Staatsangehörigen sind oder
 in seinem Gebiet wohnen oder sonst wie ansässig sind, soweit eine solche Verantwortung in diesem Übereinkommen vorgesehen ist.
-109
-
-0.822.81
-
-Arbeitnehmerschutz
-
 2. Genaue Anforderungen für die Durchführung von Absatz 1 dieser Regel sind im
 Code enthalten.
 3. Jedes Mitglied hat ein wirksames Überprüfungs- und Überwachungssystem zur
@@ -5976,21 +6005,25 @@ von Arbeitskräften
 
 1. Private Anwerbungs- und Arbeitsvermittlungsdienste für Seeleute, die im Gebiet
 eines Mitglieds bestehen und Seeleute an Reeder vermitteln, wo immer sie ihren Sitz
-haben, sollten dazu verpflichtet werden sicherzustellen, dass die Reeder die Bedingungen ihrer mit den Seeleuten geschlossenen Beschäftigungsverträge ordnungsgemäss erfüllen.
-
 110
 
 Seearbeitsübereinkommen, 2006
 
 0.822.81
-Anhang A2-I41
+
+haben, sollten dazu verpflichtet werden sicherzustellen, dass die Reeder die Bedingungen ihrer mit den Seeleuten geschlossenen Beschäftigungsverträge ordnungsgemäss erfüllen.
+
+111
+
+0.822.81
+
+Arbeitnehmerschutz
+
+Anhang A2-I46
 
 Nachweis der finanziellen Sicherheit gemäss Regel 2.5 Absatz 2
 Das Zertifikat oder ein anderer Nachweis gemäss der Norm A2.5.2 Absatz 7 hat
 folgende Angaben zu enthalten:
-
-41
-
 a)
 
 Name des Schiffs;
@@ -6029,20 +6062,24 @@ i)
 eine Bescheinigung des Anbieters der finanziellen Sicherheit, der zufolge
 die finanzielle Sicherheit den Anforderungen der Norm A2.5.2 genügt.
 
+46
+
+112
+
 Eingefügt durch Ziff. I C der Änderungen des Dreigliedrigen Sonderausschusses vom
 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 
-111
+Seearbeitsübereinkommen, 2006
 
 0.822.81
-
-Arbeitnehmerschutz
-
-Anhang A4-I42
+Anhang A4-I47
 
 Nachweis der finanziellen Sicherheit gemäss Regel 4.2
 Das Zertifikat oder ein anderer Nachweis der finanziellen Sicherheit gemäss der
 Norm A4.2.1 Absatz 14 hat folgende Angaben zu enthalten:
+
+47
+
 a)
 
 Name des Schiffs;
@@ -6081,44 +6118,6 @@ i)
 eine Bescheinigung des Anbieters der finanziellen Sicherheit, der zufolge
 die finanzielle Sicherheit den Anforderungen der Norm A4.2.1 genügt.
 
-42
-
-112
-
-Eingefügt durch Ziff. II C der Änderungen des Dreigliedrigen Sonderausschusses vom
-11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-
-Seearbeitsübereinkommen, 2006
-
-0.822.81
-Anhang B4-I43
-
-Muster - Eingangs- und Freigabeformular
-gemäss der Leitlinie B4.2.2
-Schiff (Name, Heimathafen und IMO-Nummer) .........................................................
-Vorfall (Datum und Ort) ...............................................................................................
-Seemann/gesetzlicher Erbe und/oder Angehöriger ......................................................
-Reeder ...........................................................................................................................
-Ich [Seemann] [gesetzlicher Erbe und/oder Angehöriger des Seemanns]* bestätige
-hiermit den Erhalt eines Betrages von [Währung und Höhe des Betrags] zur Erfüllung der Pflicht des Reeders zur Zahlung einer vertraglichen Entschädigung für
-Körperverletzungen und/oder Tod gemäss den Bedingungen [meiner Beschäftigung]
-[der Beschäftigung des Seemanns]* und entbinde hiermit den Reeder von seinen
-Verpflichtungen aufgrund der genannten Bedingungen.
-Die Zahlung erfolgt ohne Anerkennung jeglicher Rechtspflicht und wird unbeschadet [meines Recht] [des Rechts des gesetzlichen Erben des Seemanns und/oder
-seiner Angehörigen]* angenommen, Ansprüche wegen Fahrlässigkeit, einer unerlaubten Handlung oder Versetzung gesetzlicher Pflichten rechtlich geltend zu machen oder andere verfügbare und sich aus dem oben genannten Vorfall ergebende
-Rechtsbehelfe einzulegen.
-Datum ...........................................................................................................................
-Seemann/gesetzlicher Erbe und/oder Angehöriger ......................................................
-Unterschrift ...................................................................................................................
-Empfangsbestätigung:
-Reeder/Vertreter des Reeders .......................................................................................
-Unterschrift ...................................................................................................................
-Anbieter der finanziellen Sicherheit .............................................................................
-Unterschrift ...................................................................................................................
-* Nichtzutreffendes streichen
-
-43
-
 Eingefügt durch Ziff. II C der Änderungen des Dreigliedrigen Sonderausschusses vom
 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 
@@ -6128,7 +6127,44 @@ Eingefügt durch Ziff. II C der Änderungen des Dreigliedrigen Sonderausschusses
 
 Arbeitnehmerschutz
 
-Anhang A5-I44
+Anhang B4-I48
+
+Muster - Eingangs- und Freigabeformular
+gemäss der Leitlinie B4.2.2
+Schiff (Name, Heimathafen und IMO-Nummer) .........................................................
+Vorfall (Datum und Ort) ...............................................................................................
+Seemann/gesetzlicher Erbe und/oder Angehöriger .......................................................
+Reeder ...........................................................................................................................
+Ich [Seemann] [gesetzlicher Erbe und/oder Angehöriger des Seemanns]* bestätige
+hiermit den Erhalt eines Betrages von [Währung und Höhe des Betrags] zur Erfüllung der Pflicht des Reeders zur Zahlung einer vertraglichen Entschädigung für
+Körperverletzungen und/oder Tod gemäss den Bedingungen [meiner Beschäftigung]
+[der Beschäftigung des Seemanns]* und entbinde hiermit den Reeder von seinen
+Verpflichtungen aufgrund der genannten Bedingungen.
+Die Zahlung erfolgt ohne Anerkennung jeglicher Rechtspflicht und wird unbeschadet [meines Recht] [des Rechts des gesetzlichen Erben des Seemanns und/oder
+seiner Angehörigen]* angenommen, Ansprüche wegen Fahrlässigkeit, einer unerlaubten Handlung oder Versetzung gesetzlicher Pflichten rechtlich geltend zu machen oder andere verfügbare und sich aus dem oben genannten Vorfall ergebende
+Rechtsbehelfe einzulegen.
+Datum ............................................................................................................................
+Seemann/gesetzlicher Erbe und/oder Angehöriger .......................................................
+Unterschrift ...................................................................................................................
+Empfangsbestätigung:
+Reeder/Vertreter des Reeders .......................................................................................
+Unterschrift ...................................................................................................................
+Anbieter der finanziellen Sicherheit .............................................................................
+Unterschrift ...................................................................................................................
+* Nichtzutreffendes streichen
+
+48
+
+114
+
+Eingefügt durch Ziff. II C der Änderungen des Dreigliedrigen Sonderausschusses vom
+11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+
+Seearbeitsübereinkommen, 2006
+
+0.822.81
+Anhang A5-I49
+
 Die Arbeits- und Lebensbedingungen der Seeleute, die vom Flaggenstaat überprüft
 und genehmigt werden müssen, bevor ein Schiff in Übereinstimmung mit der Norm
 A5.1.3 Absatz 1 zertifiziert wird:
@@ -6150,17 +6186,17 @@ Zahlung der Heuern
 Finanzielle Sicherheit für die Heimschaffung
 Finanzielle Sicherheit im Zusammenhang mit den Verpflichtungen des Reeders
 
-44
-
-114
+49
 
 Bereinigt gemäss Ziff. I D und II D der Änderungen der Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 
+115
+
 0.822.81
 
-Seearbeitsübereinkommen, 2006
+Arbeitnehmerschutz
 
-Anhang A5-II45
+Anhang A5-II50
 Seearbeitszeugnis
 (Anmerkung: Diesem Zeugnis muss eine Seearbeits-Konformitätserklärung
 beigefügt sein)
@@ -6175,20 +6211,24 @@ Angaben zum Schiff
 Name des Schiffes ........................................................................................................
 Unterscheidungssignal ..................................................................................................
 Heimathafen ..................................................................................................................
-Datum der Registrierung ..............................................................................................
-Bruttoraumzahl46 ..........................................................................................................
+Datum der Registrierung ...............................................................................................
+Bruttoraumzahl51 ..........................................................................................................
 IMO-Nummer ...............................................................................................................
 Schiffstyp ......................................................................................................................
-Name und Anschrift des Reeders47
+Name und Anschrift des Reeders52
 .......................................................................................................................................
 .......................................................................................................................................
+50
 
-45
-46
+51
 
-47
+52
 
-Bereinigt gemäss Ziff. I D und II D der Änderungen der Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+116
+
+Bereinigt gemäss Ziff. I D und II D der Änderungen der Dreigliedrigen Sonderausschusses vom 11. Juni 2014 (AS 2017 3663) und Ziff. II der Änderungen des Dreigliedrigen
+Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019
+(AS 2018 5435).
 Für Schiffe, die dem von der Internationalen Seeschifffahrts-Organisation angenommenen
 vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige,
 die im Internationalen Schiffsmessbrief (1969) in der Spalte BEMERKUNGEN
@@ -6201,11 +6241,9 @@ gemäss diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere
 Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des
 Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
 
-115
-
 0.822.81
 
-Arbeitnehmerschutz
+Seearbeitsübereinkommen, 2006
 
 Hiermit wird bescheinigt:
 1.
@@ -6246,49 +6284,70 @@ Datum ....................................................................
 Weitere Vermerke (falls erforderlich)
 Hiermit wird bescheinigt, dass das Schiff zwecks Nachprüfung, dass es die innerstaatlichen Vorschriften zur Durchführung des Übereinkommens weiterhin erfüllte,
 wie durch die Norm A3.1 Absatz 3 des Übereinkommens (erneute Eintragung im
-Schiffsregister oder wesentliche Veränderungen der Unterkünfte) vorgeschrieben,
-oder aus anderen Gründen Gegenstand einer zusätzlichen Überprüfung war.
-116
+
+117
 
 0.822.81
 
+Arbeitnehmerschutz
+
+Schiffsregister oder wesentliche Veränderungen der Unterkünfte) vorgeschrieben,
+oder aus anderen Gründen Gegenstand einer zusätzlichen Überprüfung war.
+Zusätzliche Überprüfung:
+
+Unterzeichnet .......................................................
+
+(falls erforderlich)
+
+(Unterschrift des ermächtigten Bediensteten)
+................................................................................
+Ort .........................................................................
+Datum ....................................................................
+(Siegel bzw. Stempel der Behörde)
+
+Zusätzliche Überprüfung:
+(falls erforderlich)
+
+Unterzeichnet .......................................................
+(Unterschrift des ermächtigten Bediensteten)
+................................................................................
+Ort .........................................................................
+Datum ....................................................................
+(Siegel bzw. Stempel der Behörde)
+
+Zusätzliche Überprüfung:
+
+Unterzeichnet .......................................................
+
+(falls erforderlich)
+
+(Unterschrift des ermächtigten Bediensteten)
+................................................................................
+Ort .........................................................................
+Datum ....................................................................
+(Siegel bzw. Stempel der Behörde)
+
+118
+
 Seearbeitsübereinkommen, 2006
 
-Zusätzliche Überprüfung:
+0.822.81
 
-Unterzeichnet .......................................................
-
-(falls erforderlich)
-
+Verlängerung nach Erneuerungsüberprüfung (falls erforderlich)
+Hiermit wird bescheinigt, dass eine Erneuerungsüberprüfung ergeben hat, dass das
+Schiff weiterhin die innerstaatlichen Rechtsvorschriften und sonstigen Massnahmen
+zur Umsetzung der Anforderungen dieses Übereinkommens erfüllt, und dass das
+vorliegende Zeugnis hiermit nach Absatz 4 der Norm A5.1.3 bis ……………
+(höchstens fünf Monate nach dem Tag des Ablaufs des bestehenden Zeugnisses)
+verlängert wird, damit das neue Zeugnis ausgestellt und an Bord des Schiffes verfügbar gemacht werden kann.
+Die Erneuerungsüberprüfung, auf der diese Verlängerung beruht, wurde abgeschlossen am: ...........................................................................................................................
+Unterzeichnet: ................................................................................................................
 (Unterschrift des ermächtigten Bediensteten)
-................................................................................
-Ort .........................................................................
-Datum ....................................................................
+Ort: .................................................................................................................................
+Datum: ...........................................................................................................................
 (Siegel bzw. Stempel der Behörde)
 
-Zusätzliche Überprüfung:
-(falls erforderlich)
-
-Unterzeichnet .......................................................
-(Unterschrift des ermächtigten Bediensteten)
-................................................................................
-Ort .........................................................................
-Datum ....................................................................
-(Siegel bzw. Stempel der Behörde)
-
-Zusätzliche Überprüfung:
-
-Unterzeichnet .......................................................
-
-(falls erforderlich)
-
-(Unterschrift des ermächtigten Bediensteten)
-................................................................................
-Ort .........................................................................
-Datum ....................................................................
-(Siegel bzw. Stempel der Behörde)
-
-117
+119
 
 0.822.81
 
@@ -6343,13 +6402,13 @@ privaten Anwerbungs- und Arbeitsvermittlungsdienstes (Regel 1.4.) ..............
 7. Besatzungsstärke des Schiffes (Regel 2.7) .............................................................
 8. Unterkünfte (Regel 3.1) ..........................................................................................
 9. Freizeiteinrichtungen an Bord (Regel 3.1) .............................................................
-10. Verpflegung einschliesslich Bedienung (Regel 3.2) ...............................................
-118
+120
 
 0.822.81
 
 Seearbeitsübereinkommen, 2006
 
+10. Verpflegung einschliesslich Bedienung (Regel 3.2) ..............................................
 11. Gesundheit und Sicherheit und Unfallverhütung (Regel 4.3) ................................
 12. Medizinische Betreuung an Bord (Regel 4.1) ........................................................
 13. Beschwerdeverfahren an Bord (Regel 5.1.5) ..........................................................
@@ -6376,7 +6435,7 @@ Ort: ..........................................................................
 Datum: ....................................................................
 (Siegel bzw. Stempel der Stelle)
 
-119
+121
 
 0.822.81
 
@@ -6395,7 +6454,7 @@ Ort: ..........................................................................
 Datum: ....................................................................
 (Siegel bzw. Stempel der Stelle)
 
-120
+122
 
 Seearbeitsübereinkommen, 2006
 
@@ -6439,7 +6498,7 @@ privaten Anwerbungs- und Arbeitsvermittlungsdienstes (Regel 1.4) .............
 14. Zahlung der Heuern (Regel 2.2) .................................................................. 
 ...........................................................................................................................
 
-121
+123
 
 0.822.81
 
@@ -6452,7 +6511,7 @@ Arbeitnehmerschutz
 Ich bescheinige hiermit, dass die genannten Massnahmen getroffen worden sind, um
 die fortlaufende Erfüllung der in Teil I aufgeführten Anforderungen zwischen den
 Überprüfungen sicherzustellen.
-Name des Reeders48: ..............................................
+Name des Reeders53: ..............................................
 .................................................................................
 Anschrift des Unternehmens: .................................
 .................................................................................
@@ -6464,9 +6523,9 @@ Unterschrift des Unterschriftsberechtigten: ............
 Datum: ....................................................................
 (Stempel bzw. Siegel des Reeders)
 
-48
+53
 
-122
+124
 
 Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person,
 wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für
@@ -6492,7 +6551,7 @@ Ort: ..........................................................................
 Datum: ....................................................................
 (Siegel bzw. Stempel der Stelle)
 
-123
+125
 
 0.822.81
 
@@ -6514,17 +6573,17 @@ Name des Schiffes ..............................................................
 Unterscheidungssignal ..................................................................................................
 Heimathafen ..................................................................................................................
 Datum der Registrierung ...............................................................................................
-Bruttoraumzahl49 ..........................................................................................................
+Bruttoraumzahl54 ..........................................................................................................
 IMO-Nummer ...............................................................................................................
 Schiffstyp ......................................................................................................................
-Name und Anschrift des Reeders50 ...............................................................................
+Name und Anschrift des Reeders55 ...............................................................................
 .......................................................................................................................................
 
-49
+54
 
-50
+55
 
-124
+126
 
 Für Schiffe, die dem von der Internationalen Seeschifffahrts-Organisation angenommenen
 vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige,
@@ -6572,13 +6631,13 @@ Unterschrift des ordnungsgemäss ermächtigten Bediensteten, der das vorläufige
 Zeugnis ausstellt ...........................................................................................................
 (Siegel bzw. Stempel der ausstellenden Behörde)
 
-125
+127
 
 0.822.81
 
 Arbeitnehmerschutz
 
-Anhang A5-III51
+Anhang A5-III56
 Allgemeine Bereiche, die einer detaillierten Überprüfung durch einen ermächtigten
 Bediensteten in einem Hafen eines Mitglieds unterliegen, der Hafenstaatkontrollmassnahmen gemäss der Norm A5.2.1 durchführt:
 Mindestalter
@@ -6599,9 +6658,9 @@ Zahlung der Heuern
 Finanzielle Sicherheit für die Heimschaffung
 Finanzielle Sicherheit im Zusammenhang mit den Verpflichtungen des Reeders.
 
-51
+56
 
-126
+128
 
 Bereinigt gemäss Ziff. I D und II D der Änderungen der Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 
@@ -6663,7 +6722,7 @@ Die Mindestalter sind die, die im Übereinkommen genannt werden.
 sofern das Seeverkehrsministerium («Ministerium») nicht einen anderen Zeitraum
 genehmigt.
 
-127
+129
 
 0.822.81
 
@@ -6685,7 +6744,7 @@ IAA/WHO-Richtlinien entsprechen.
 .......................................................................................................................................
 .......................................................................................................................................
 
-128
+130
 
 Seearbeitsübereinkommen, 2006
 
@@ -6721,13 +6780,13 @@ Datum der Konsultation.
 .......................................................................................................................................
 .......................................................................................................................................
 
-129
+131
 
 0.822.81
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 29. Mai 201852
+Geltungsbereich am 29. Mai 201857
 Vertragsstaaten
 
 Ratifikation
@@ -6928,9 +6987,9 @@ Kongo (Brazzaville)
 7. April
 2015
 
-52
+57
 
-130
+132
 
 AS 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 und 2018 2417.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
@@ -7164,7 +7223,7 @@ Ungarn
 2013
 31. Juli
 2014
-131
+133
 
 0.822.81
 
@@ -7194,7 +7253,7 @@ a
 
 Das Übereinkommen gilt nicht für Tokelau.
 
-132
+134
 
 Inkrafttreten
 
