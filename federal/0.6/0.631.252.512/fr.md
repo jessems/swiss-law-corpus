@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180701-fr-pdf-a.pdf"
+version: "2019-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20190108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20190108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19771
 Instrument de ratification déposé par la Suisse le 3 février 1978
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 1er juillet 2018)
+(Etat le 8 janvier 2019)
 
 Les Parties contractantes,
 désireuses de faciliter les transports internationaux de marchandises par véhicules
@@ -44,8 +44,7 @@ départ à un bureau de douane de destination, sous le régime, dit régime
 TIR3, établi par la présente Convention;
 
 b)4 par «opération TIR», la partie d’un transport TIR qui est effectuée dans une
-Partie contractante, d’un bureau de départ ou d’entrée (de passage) à un
-bureau de douane de destination ou de sortie (de passage);
+Partie contractante, d’un bureau de départ ou d’entrée (de passage) à un bureau de douane de destination ou de sortie (de passage);
 
 RO 1978 1281; FF 1977 I 1397
 1
@@ -66,9 +65,8 @@ Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 Régime général douanier
 
 c)5 par «début d’une opération TIR», le fait que le véhicule routier, l’ensemble
-de véhicules ou le conteneur ont été présentés, aux fins de contrôle, au
-bureau de douane de départ ou d’entrée (de passage), avec le chargement et
-le carnet TIR y relatifs, et que le carnet TIR a été accepté par le bureau de
+de véhicules ou le conteneur ont été présentés, aux fins de contrôle, au bureau de douane de départ ou d’entrée (de passage), avec le chargement et le
+carnet TIR y relatifs, et que le carnet TIR a été accepté par le bureau de
 douane;
 d)6 par «fin d’une opération TIR», le fait que le véhicule routier, l’ensemble de
 véhicules ou le conteneur ont été présentés, aux fins de contrôle, au bureau
@@ -77,8 +75,7 @@ carnet TIR y relatifs;
 e)7 par «apurement d’une opération TIR», l’attestation par les autorités douanières qu’une opération TIR s’est achevée dans les règles dans une Partie
 contractante. Ceci est établi par les autorités douanières sur la base d’une
 comparaison entre les données ou informations disponibles au bureau de
-douane de destination ou de sortie (de passage) et celles dont dispose le
-bureau de douane de départ ou d’entrée (de passage);
+douane de destination ou de sortie (de passage) et celles dont dispose le bureau de douane de départ ou d’entrée (de passage);
 f)8 par «droits et taxes à l’importation ou à l’exportation», les droits de douane
 et tous autres droits, taxes, redevances et impositions diverses qui sont perçus à l’importation ou à l’exportation, ou à l’occasion de l’importation ou de
 l’exportation de marchandises, à l’exception des redevances et impositions
@@ -86,8 +83,7 @@ dont le montant est limité au coût approximatif des services rendus;
 g)9 par «véhicule routier», non seulement un véhicule routier à moteur, mais
 aussi toute remorque ou semi-remorque conçue pour y être attelée;
 h)10 par «ensemble de véhicules», des véhicules couplés qui participent à la circulation routière comme une unité;
-ij)11 par «conteneur», un engin de transport (cadre, citerne amovible ou autre
-engin analogue):
+ij)11 par «conteneur», un engin de transport (cadre, citerne amovible ou autre engin analogue):
 i) constituant un compartiment, totalement ou partiellement clos, destiné à
 contenir des marchandises;
 ii) ayant un caractère permanent et étant, de ce fait, suffisamment résistant
@@ -135,15 +131,13 @@ m)14 par «bureau de douane de passage», tout bureau de douane d’une Partie c
 n)15 par «personnes», à la fois les personnes physiques et les personnes morales;
 o)16 par «titulaire» d’un carnet TIR, la personne à qui un carnet TIR a été délivré
 conformément aux dispositions pertinentes de la Convention et au nom de
-laquelle une déclaration douanière a été faite sous forme d’un carnet TIR
-indiquant la volonté de placer des marchandises sous le régime TIR au
-bureau de douane de départ. Le titulaire est responsable de la présentation du
-véhicule routier, de l’ensemble de véhicules ou du conteneur, avec le chargement et le carnet TIR y relatifs, au bureau de douane de départ, au bureau
-de douane de passage et au bureau de douane de destination, les dispositions
+laquelle une déclaration douanière a été faite sous forme d’un carnet TIR indiquant la volonté de placer des marchandises sous le régime TIR au bureau
+de douane de départ. Le titulaire est responsable de la présentation du véhicule routier, de l’ensemble de véhicules ou du conteneur, avec le chargement
+et le carnet TIR y relatifs, au bureau de douane de départ, au bureau de
+douane de passage et au bureau de douane de destination, les dispositions
 pertinentes de la Convention étant dûment respectées;
 p)17 par «marchandises pondéreuses ou volumineuses», tout produit pondéreux
-ou volumineux qui, en raison de son poids, de ses dimensions ou de sa
-nature, n’est en général transporté ni dans un véhicule routier clos ni dans un
+ou volumineux qui, en raison de son poids, de ses dimensions ou de sa nature, n’est en général transporté ni dans un véhicule routier clos ni dans un
 conteneur clos;
 q)18 par «association garante», une association habilitée par les autorités douanières d’une Partie contractante à se porter garantie des personnes qui utilisent le régime TIR;
 r)19 par «organisation internationale», une organisation autorisée par le comité
@@ -379,18 +373,15 @@ l’association garante.33
 3. La demande de paiement des sommes visées aux paragraphes 1 et 2 de l’art. 8
 sera adressée à l’association garante au plus tôt trois mois à compter de la date à
 laquelle cette association a été avisée que l’opération TIR n’avait pas été apurée ou
-que le certificat de fin de l’opération TIR avait été falsifié ou obtenu de façon
-abusive ou frauduleuse, et au plus tard deux ans à compter de cette même date.
-Toutefois, en ce qui concerne les cas d’opérations TIR qui font l’objet, dans le délai
-sus-indiqué de deux ans, d’un recours administratif ou d’une action en justice concernant l’obligation de paiement incombant à la ou aux personnes visées au paragraphe 2 du présent article, la demande de paiement sera adressée dans un délai d’un
-an à compter de la date à laquelle la décision des autorités compétentes ou des
-tribunaux est devenue exécutoire.34
+que le certificat de fin de l’opération TIR avait été falsifié ou obtenu de façon abusive ou frauduleuse, et au plus tard deux ans à compter de cette même date. Toutefois, en ce qui concerne les cas d’opérations TIR qui font l’objet, dans le délai susindiqué de deux ans, d’un recours administratif ou d’une action en justice concernant
+l’obligation de paiement incombant à la ou aux personnes visées au paragraphe 2 du
+présent article, la demande de paiement sera adressée dans un délai d’un an à compter de la date à laquelle la décision des autorités compétentes ou des tribunaux est
+devenue exécutoire.34
 4. L’association garante disposera d’un délai de trois mois à compter de la date de la
 demande de paiement qui lui aura été adressée pour acquitter les sommes exigées.35
 5. L’association garante obtient le remboursement des sommes versées si, dans les
 deux ans suivant la date à laquelle la demande de paiement lui a été faite, il a été
-établi à la satisfaction des autorités douanières qu’aucune irrégularité n’a été
-commise en ce qui concerne l’opération TIR en cause. Le délai de deux ans peut être
+établi à la satisfaction des autorités douanières qu’aucune irrégularité n’a été commise en ce qui concerne l’opération TIR en cause. Le délai de deux ans peut être
 prolongé conformément à la législation nationale.36
 
 Chapitre III Transport de marchandises sous carnet TIR
@@ -1275,14 +1266,14 @@ accès au compartiment réservé au chargement.
 
 b)
 
-Lorsque le bord d’une bâche doit être attaché de manière permanente au
-véhicule, l’assemblage sera continu et réalisé au moyen de dispositifs solides.
+Lorsque le bord d’une bâche doit être attaché de manière permanente au véhicule, l’assemblage sera continu et réalisé au moyen de dispositifs solides.
 
 c)
 
 Si un système de verrouillage de la bâche est utilisé, il devra, en position
 verrouillée, unir étroitement la bâche à l’extérieur du compartiment réservé
 au chargement (voir à titre d’exemple le croquis no 6).
+
 27
 
 0.631.252.512
@@ -1347,8 +1338,7 @@ ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présen
 
 Conv. TIR 1975
 
-iii) une lanière) faite d’une matière appropriée, d’une seule pièce et non
-extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
+iii) une lanière) faite d’une matière appropriée, d’une seule pièce et non extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
 dans les anneaux et retenant ensemble les deux bords de la bâche ainsi
 que le rabat; cette courroie sera fixée à l’intérieur de la bâche et pourvue;
 – soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du
@@ -1802,7 +1792,34 @@ Croquis no 10.3
 empêche d’accéder au compartiment de chargement sans laisser de traces visibles une fois les
 portes fermées et scellées.
 
-Fehler! Es ist nicht möglich, durch die Bearbeitung von Feldfunktionen Objekte zu erstellen.
+Câble d’acier
+précontraint inséré
+dans l’ourlet de la
+bâche
+
+Le point de fixation du câble
+d’acier précontraint est
+complètement recouvert, et la
+plaque métallique est fixée par
+soudage ou rivetage (rivet plein)
+
+Dispositif de tension sur
+le mécanisme à levier.
+Une fois la partie du toit
+rabattue sur le dispositif
+de tension, le câble d’acier
+précontraint est sous tension
+
+Chariot de coulissage de la
+bâche de toit (fermé) avec
+système de verrouillage
+(à l’intérieur)
+
+Une fois les portes
+fermées et scellées,
+le système répond
+aux exigences de
+sécurité douanière
 
 48
 
@@ -1999,8 +2016,7 @@ Les notes explicatives ne modifient pas les dispositions de la présente Convent
 iii) En particulier, eu égard aux dispositions de l’art. 12 et de l’annexe 2 de la
 présente Convention, relatives aux conditions techniques d’agrément des véhicules routiers pour le transport sous scellement douanier, les notes explicatives précisent, s’il y a lieu, les techniques de construction qui doivent être
 acceptées par les Parties contractantes comme répondant à ces dispositions.
-Elles précisent aussi, le cas échéant, les techniques de construction qui ne
-satisfont pas à ces dispositions.
+Elles précisent aussi, le cas échéant, les techniques de construction qui ne satisfont pas à ces dispositions.
 iv) Les notes explicatives permettent d’appliquer les dispositions de la présente
 Convention et de ses annexes en tenant compte de l’évolution technique et
 des exigences d’ordre économique.
@@ -2921,10 +2937,10 @@ Structure des conteneurs
 a)
 
 les éléments constitutifs du conteneur (parois, plancher, portes, toit, montants, cadres, traverses, etc.) seront assemblés soit au moyen de dispositifs ne
-pouvant être enlevés et remis en place de l’extérieur sans laisser de traces
-visibles, soit selon des méthodes ayant pour effet de constituer un ensemble
-ne pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher, les portes et le toit sont constitués d’éléments divers, ces éléments
-devront répondre aux mêmes prescriptions et être suffisamment résistants;
+pouvant être enlevés et remis en place de l’extérieur sans laisser de traces visibles, soit selon des méthodes ayant pour effet de constituer un ensemble ne
+pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher,
+les portes et le toit sont constitués d’éléments divers, ces éléments devront
+répondre aux mêmes prescriptions et être suffisamment résistants;
 
 b)
 
@@ -3115,17 +3131,14 @@ Régime général douanier
 
 Les deux bords de la bâche se chevaucheront de façon suffisante. En outre,
 leur fermeture sera assurée par:
-i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent
-article;
+i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent article;
 ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal; et
-iii) une lanière faite d’une matière appropriée, d’une seule pièce et non
-extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
+iii) une lanière faite d’une matière appropriée, d’une seule pièce et non extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
 dans les anneaux et retenant ensemble les deux bords de la bâche ainsi
 que le rabat; cette courroie sera fixée à l’intérieur de la bâche et pourvue:
 – soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du
 présent article,
-– soit d’un œillet qui puisse être appliqué sur l’anneau métallique
-visé au par. 6 du présent article et fixé par le câble ou la corde visé
+– soit d’un œillet qui puisse être appliqué sur l’anneau métallique visé au par. 6 du présent article et fixé par le câble ou la corde visé
 au par. 9 du présent article.
 Lorsqu’il existe un dispositif spécial (chicane, etc.) empêchant d’avoir accès
 au compartiment réservé au chargement sans laisser de traces visibles, un
@@ -3607,8 +3620,7 @@ délivré en 1973);
 
 c)
 
-le numéro d’ordre du conteneur, attribué par le constructeur (numéro de
-fabrication);
+le numéro d’ordre du conteneur, attribué par le constructeur (numéro de fabrication);
 
 d)
 
@@ -3879,8 +3891,7 @@ par la douane.
 3.
 
 Deuxième partie – Par. 5
-Si deux conteneurs bâchés, agréés pour le transport sous scellement douanier, ont été combines de telle sorte qu’ils constituent un seul conteneur
-recouvert d’une seule bâche et satisfaisant aux conditions de transport sous
+Si deux conteneurs bâchés, agréés pour le transport sous scellement douanier, ont été combines de telle sorte qu’ils constituent un seul conteneur recouvert d’une seule bâche et satisfaisant aux conditions de transport sous
 scellement douanier, il ne sera pas exigé de certificat d’agrément distinct ou
 de plaque d’agrément distincte pour cet ensemble.
 
@@ -4027,9 +4038,8 @@ g)
 
 tient un registre central en vue de la diffusion, aux Parties contractantes,
 des renseignements que fourniront les organisations internationales auxquelles il est fait référence dans l’art. 6 sur tous les règlements et procédures
-prescrits pour la délivrance des carnets TIR par des associations, dans la
-mesure où ils concernent les conditions et prescriptions minimales établies
-dans l’annexe 9;
+prescrits pour la délivrance des carnets TIR par des associations, dans la mesure où ils concernent les conditions et prescriptions minimales établies dans
+l’annexe 9;
 
 h)
 
@@ -4105,8 +4115,7 @@ d)
 
 Établissement d’un accord écrit ou de tout autre instrument juridique entre
 elle et les autorités compétentes de la Partie contractante sur le territoire de
-laquelle elle est établie, y compris l’acceptation par l’association de ses
-devoirs tels qu’ils sont définis au par. 3.
+laquelle elle est établie, y compris l’acceptation par l’association de ses devoirs tels qu’ils sont définis au par. 3.
 
 (2) Une copie certifiée conforme de l’accord écrit ou de l’un quelconque des instruments juridiques mentionnés à l’al. d) du par. 1, accompagnée, si nécessaire,
 d’une traduction certifiée exacte, en anglais, français ou russe, sera déposée auprès
@@ -4145,18 +4154,15 @@ présente annexe;
 iv) accorder ses garanties à toutes les responsabilités encourues, dans le pays sur
 le territoire duquel elle est établie, à l’occasion des opérations effectuées
 sous couvert des carnets TIR qu’elle a elle-même délivrés ou qui l’ont été
-par des associations étrangères affiliées à l’organisation internationale à
-laquelle elle est elle-même affiliée;
+par des associations étrangères affiliées à l’organisation internationale à laquelle elle est elle-même affiliée;
 v)
 
 couvrir ses responsabilités à la satisfaction des autorités compétentes de la
 Partie contractante sur le territoire de laquelle elle est établie auprès d’une
 compagnie d’assurances, d’un groupe d’assureurs ou d’une institution financière. Le ou les contrats d’assurance ou de garantie financière doivent couvrir la totalité de ses responsabilités en rapport avec les opérations effectuées
 sous le couvert de carnets TIR qu’elle a elle-même délivrés ou qui l’ont été
-par des associations étrangères affiliées à l’organisation internationale à
-laquelle elle est elle-même affiliée;
-Les délais de notification de l’annulation des contrats d’assurance ou de
-garantie financière ne seront pas inférieurs à ceux de la notification d’annulation de l’accord écrit ou de tout autre instrument juridique visé à l’al. d) du
+par des associations étrangères affiliées à l’organisation internationale à laquelle elle est elle-même affiliée;
+Les délais de notification de l’annulation des contrats d’assurance ou de garantie financière ne seront pas inférieurs à ceux de la notification d’annulation de l’accord écrit ou de tout autre instrument juridique visé à l’al. d) du
 par. (1). Une copie certifiée conforme du ou des contrats d’assurance ou de
 garantie financière ainsi que de tous les avenants ultérieurs à ces documents
 sera déposée auprès de la Commission de contrôle TIR, ainsi qu’une traduction certifiée exacte, le cas échéant, en anglais, français ou russe.
@@ -4317,14 +4323,12 @@ Conv. TIR 1975
 –
 
 Numéro d’identification individuel et unique attribué à la personne par
-l’association garante (en coopération avec l’organisation internationale à
-laquelle cette dernière est affiliée) conformément à un modèle harmonisé. Le
+l’association garante (en coopération avec l’organisation internationale à laquelle cette dernière est affiliée) conformément à un modèle harmonisé. Le
 modèle du numéro d’identification est établi par le Comité de gestion.
 
 –
 
-Nom(s) et adresse(s) de la (des) personne(s) ou de l’entreprise (pour les
-associations commerciales fournir aussi le nom des dirigeants responsables).
+Nom(s) et adresse(s) de la (des) personne(s) ou de l’entreprise (pour les associations commerciales fournir aussi le nom des dirigeants responsables).
 
 –
 
@@ -4441,8 +4445,7 @@ n)
 
 120
 
-Conclure, au minimum deux mois avant la date provisoire de l’entrée en
-vigueur ou du renouvellement de l’autorisation accordée en vertu du par. 2bis
+Conclure, au minimum deux mois avant la date provisoire de l’entrée en vigueur ou du renouvellement de l’autorisation accordée en vertu du par. 2bis
 de l’art. 6 de la Convention, avec le secrétariat de la Commission économique des Nations Unies pour l’Europe, mandaté par le Comité de gestion et
 agissant en son nom, un accord écrit qui prévoira l’acceptation par l’organisation internationale de ses fonctions définies dans le présent paragraphe.
 
@@ -4458,9 +4461,8 @@ documents relatifs à l’organisation et au fonctionnement d’un système de g
 p)
 
 Coopérer pleinement et diligemment, notamment en donnant au personnel
-des services compétents de l’ONU, ou de toute autre entité compétente
-dûment autorisée l’accès au registres et au comptes susmentionnés et en facilitant à tout moment la réalisation par ledit personnel de contrôles et vérifications supplémentaires au nom des Parties contractantes, conformément
-aux dispositions des par. 5 et 6 de l’art. 1a de l’annexe 8;
+des services compétents de l’ONU, ou de toute autre entité compétente dûment autorisée l’accès au registres et au comptes susmentionnés et en facilitant à tout moment la réalisation par ledit personnel de contrôles et vérifications supplémentaires au nom des Parties contractantes, conformément aux
+dispositions des par. 5 et 6 de l’art. 1a de l’annexe 8;
 
 q)
 
@@ -4511,10 +4513,10 @@ système de contrôle conformément à la procédure qui suit:
 1)
 
 Les autorités douanières transmettent à une organisation internationale ou
-aux associations garantes nationales, si possible par le biais de bureaux centraux ou régionaux, par le moyen de communication disponible le plus
-rapide (télécopie, courrier électronique, etc.) et, si possible, quotidiennement, au minimum les informations suivantes dans un format normalisé,
-pour tous les carnets TIR présentés aux bureaux de douane de destination
-définis à l’art. 1 l) de la Convention:
+aux associations garantes nationales, si possible par le biais de bureaux centraux ou régionaux, par le moyen de communication disponible le plus rapide (télécopie, courrier électronique, etc.) et, si possible, quotidiennement,
+au minimum les informations suivantes dans un format normalisé, pour tous
+les carnets TIR présentés aux bureaux de douane de destination définis à
+l’art. 1 l) de la Convention:
 a) Numéro de référence du carnet TIR;
 b) Date et numéro d’inscription au registre des douanes;
 c) Nom ou numéro du bureau de douane de destination;
@@ -4758,7 +4760,7 @@ l’opération TIR s’est terminée.»
 
 Régime général douanier
 
-Champ d’application le 23 février 201867
+Champ d’application le le 8 janvier 201967
 Etats parties
 
 Ratification
@@ -4773,6 +4775,8 @@ Afghanistan*
 Albanie*
 Algérie*
 Allemagne* **
+Arabie Saoudite
+Argentine
 Arménie
 Autriche
 Azerbaïdjan
@@ -4791,7 +4795,7 @@ Iles Féroé
 Emirats arabes unis
 Espagne
 Estonie
-Etats-Unis
+Etats-Unis*
 Finlande
 France**
 Géorgie
@@ -4801,14 +4805,13 @@ Inde*
 Indonésie
 Iran
 Irlande*
-Israël
-Italie*
-Jordanie
 
 23 septembre
 4 janvier
 28 février
 20 décembre
+17 mai
+31 octobre
 8 décembre
 13 mai
 12 juin
@@ -4837,9 +4840,6 @@ Jordanie
 11 octobre
 16 août
 20 décembre
-14 février
-20 décembre
-24 décembre
 
 67
 
@@ -4851,6 +4851,8 @@ Entrée en vigueur
 1985 A
 1989 A
 1982
+2018 A
+2018 A
 1993 A
 1977
 1996 A
@@ -4879,14 +4881,13 @@ Entrée en vigueur
 1989 A
 1984 A
 1982
-1984 A
-1982
-1985 A
 
 23 mars
 4 juillet
 28 août
 20 juin
+17 novembre
+30 avril
 8 juin
 20 mars
 12 décembre
@@ -4915,14 +4916,13 @@ Entrée en vigueur
 11 avril
 16 février
 20 juin
-14 août
-20 juin
-24 juin
 
 1983
 1985
 1989
 1983
+2018
+2019
 1994
 1978
 1996
@@ -4951,12 +4951,10 @@ Entrée en vigueur
 1990
 1985
 1983
-1984
-1983
-1986
 
 RO 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875,
-1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595, 2013 713, 2018 971.
+1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595, 2013 713, 2018 971 et
+2019 377.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -4976,6 +4974,9 @@ Signature sans
 réserve de ratification
 (Si)
 
+Israël*
+Italie*
+Jordanie
 Kazakhstan
 Kirghizistan
 Koweït*
@@ -4991,6 +4992,7 @@ Moldova
 Mongolie
 Monténégro
 Norvège
+Oman*
 Ouzbékistan
 Pakistan*
 Palestine
@@ -5014,11 +5016,10 @@ Russie*
 Serbie
 Slovaquie*
 Slovénie
-Suède
-Suisse
-Syrie*
-Tadjikistan
 
+14 février
+20 décembre
+24 décembre
 17 juillet
 2 avril
 23 novembre
@@ -5034,6 +5035,7 @@ Tadjikistan
 1er octobre
 23 octobre
 11 janvier
+29 novembre
 28 septembre
 21 juillet
 29 décembre
@@ -5041,6 +5043,9 @@ Tadjikistan
 20 décembre
 20 décembre
 
+1984 A
+1982
+1985 A
 1995 A
 1998 A
 1983 A
@@ -5056,6 +5061,7 @@ Tadjikistan
 2002 A
 2006 S
 1980 A
+2018 A
 1995 A
 2015 A
 2017 A
@@ -5063,6 +5069,9 @@ Tadjikistan
 1982
 1982
 
+14 août
+20 juin
+24 juin
 17 janvier
 2 octobre
 23 mai
@@ -5078,6 +5087,7 @@ Tadjikistan
 1er avril
 3 juin
 11 juillet
+29 mai
 28 mars
 21 janvier
 29 juin
@@ -5085,6 +5095,9 @@ Tadjikistan
 20 juin
 20 juin
 
+1984
+1983
+1986
 1996
 1998
 1984
@@ -5100,6 +5113,7 @@ Tadjikistan
 2003
 2006
 1980
+2019
 1996
 2016
 2018
@@ -5123,10 +5137,6 @@ Tadjikistan
 12 mars
 28 mai
 6 juillet
-17 décembre
-3 février
-11 janvier
-11 septembre
 
 1982
 1982
@@ -5144,10 +5154,6 @@ Tadjikistan
 2001 S
 1993 S
 1992 S
-1976 Si
-1978
-1999 A
-1996 A
 
 20 juin
 20 juin
@@ -5165,10 +5171,6 @@ Tadjikistan
 27 avril
 1er janvier
 25 juin
-20 mars
-3 août
-11 juillet
-11 mars
 
 1983
 1983
@@ -5186,10 +5188,6 @@ Tadjikistan
 1992
 1993
 1991
-1978
-1978
-1999
-1997
 127
 
 0.631.252.512
@@ -5208,6 +5206,10 @@ Signature sans
 réserve de ratification
 (Si)
 
+Suède
+Suisse
+Syrie*
+Tadjikistan
 Tunisie
 Turkménistan
 Turquie
@@ -5216,16 +5218,28 @@ Union européenne
 Ukraine
 Uruguay
 
+17 décembre
+3 février
+11 janvier
+11 septembre
 13 octobre
 18 septembre
 12 novembre
 20 décembre
 
+1976 Si
+1978
+1999 A
+1996 A
 1977
 1996 A
 1984 A
 1982
 
+20 mars
+3 août
+11 juillet
+11 mars
 13 avril
 18 mars
 12 mai
@@ -5242,6 +5256,10 @@ Uruguay
 1981
 
 1978
+1978
+1999
+1997
+1978
 1997
 1985
 1983
@@ -5250,7 +5268,7 @@ Uruguay
 ** Objections
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
 en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas à Hong Kong et Macao.
 

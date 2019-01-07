@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180701-de-pdf-a.pdf"
+version: "2019-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20190108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20190108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 19771
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978
 In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 1. Juli 2018)
+(Stand am 8. Januar 2019)
 
 Die Vertragsparteien,
 in dem Wunsch, den internationalen Warentransport mit Strassenfahrzeugen zu
@@ -3283,9 +3283,7 @@ Beschreibung hergestellten Behälter.
 
 der berechtigt ist, an jedem von ihm nach dem zugelassenen Typ hergestellten
 Behälter eine Zulassungstafel anzubringen.
-___________________________
-In
-am ________________________ 19 ____
+In ___________________________ am ________________________ 19 ____
 (Ort)
 
 (Datum)
@@ -4226,7 +4224,7 @@ TIR-Versand beendet wurde.»
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 23. Februar 201865
+Geltungsbereich am 8. Januar 201965
 Vertragsstaaten
 
 Ratifikation
@@ -4240,6 +4238,7 @@ Inkrafttreten
 Afghanistan*
 Albanien*
 Algerien*
+Argentinien
 Armenien
 Aserbaidschan
 Belarus
@@ -4261,7 +4260,7 @@ Indien*
 Indonesien
 Iran
 Irland*
-Israel
+Israel*
 Italien*
 Jordanien
 Kanada
@@ -4278,6 +4277,8 @@ Lettland
 1985 B
 28. Februar
 1989 B
+31. Oktober
+2018 B
 8. Dezember 1993 B
 12. Juni
 1996 B
@@ -4336,6 +4337,8 @@ Lettland
 1985
 28. August
 1989
+30. April
+2019
 8. Juni
 1994
 12. Dezember 1996
@@ -4402,8 +4405,8 @@ Lettland
 124
 
 AS 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875,
-1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595, 2013 713 und
-2018 971. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595, 2013 713, 2018 971,
+2019 377. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.631.252.512
 
@@ -4436,6 +4439,7 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
+Oman*
 Österreich
 Pakistan*
 Palästina
@@ -4443,6 +4447,7 @@ Polen*
 Portugal
 Rumänien*
 Russland*
+Saudi-Arabien
 Schweden
 Schweiz
 Serbien
@@ -4459,8 +4464,6 @@ Ukraine
 Ungarn*
 Uruguay
 Usbekistan
-Vereinigte Arabische Emirate
-Vereinigte Staaten
 
 25. November 1997 B
 16. September 2005 B
@@ -4510,6 +4513,7 @@ Vereinigte Staaten
 20. Dezember 1982
 11. Januar
 1980 B
+29. November 2018 B
 13. Mai
 1977
 21. Juli
@@ -4522,6 +4526,8 @@ Vereinigte Staaten
 1980 B
 8. Juni
 1982 B
+17. Mai
+2018 B
 17. Dezember 1976 U
 3. Februar
 1978
@@ -4548,9 +4554,6 @@ Vereinigte Staaten
 1978
 24. Dezember 1980 B
 28. September 1995 B
-20. April
-2007 B
-18. September 1981 B
 
 20. Juni
 1983
@@ -4558,6 +4561,8 @@ Vereinigte Staaten
 1983
 11. Juli
 1980
+29. Mai
+2019
 20. März
 1978
 21. Januar
@@ -4571,6 +4576,7 @@ Vereinigte Staaten
 14. August
 1980
 8. Dezember 1982
+17. November 2018
 20. März
 1978
 3. August
@@ -4601,10 +4607,6 @@ Vereinigte Staaten
 1981
 28. März
 1996
-20. Oktober
-2007
-18. März
-1982
 125
 
 0.631.252.512
@@ -4619,6 +4621,10 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Gibraltar
 Guernsey
@@ -4626,22 +4632,24 @@ Insel Man
 Jersey
 Zypern
 
+20. April
+2007 B
+18. September 1981 B
 8. Oktober
+1982
 8. Oktober
+1982
 8. Oktober
+1982
 8. Oktober
+1982
 8. Oktober
+1982
 7. August
-
-Inkrafttreten
-
-1982
-1982
-1982
-1982
-1982
 1981 B
 
+20. Oktober
+18. März
 8. April
 8. April
 8. April
@@ -4649,6 +4657,8 @@ Inkrafttreten
 8. April
 7. Februar
 
+2007
+1982
 1983
 1983
 1983

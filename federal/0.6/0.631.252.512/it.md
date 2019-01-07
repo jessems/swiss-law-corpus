@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180701-it-pdf-a.pdf"
+version: "2019-01-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20190108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20190108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 27 settembre 19771
 Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978
 Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 1° luglio 2018)
+(Stato 8 gennaio 2019)
 
 Le Parti Contraenti,
 desiderose di facilitare i trasporti internazionali di merci con veicoli stradali;
@@ -4747,7 +4747,7 @@ l’operazione TIR.
 
 Ordinamento generale delle dogane
 
-Campo d’applicazione il 23 febbraio 201864
+Campo d’applicazione l’8 gennaio 201964
 Stati partecipanti
 
 Ratifica
@@ -4760,6 +4760,8 @@ di ratifica (F)
 Afghanistan*
 Albania*
 Algeria*
+Arabia Saudita
+Argentina
 Armenia
 Austria
 Azerbaigian
@@ -4789,14 +4791,13 @@ Indonesia
 Iran
 Irlanda*
 Israele
-Italia*
-Kazakistan
-Kirghizistan
-Kuwait*
+Israele*
 
 23 settembre
 4 gennaio
 28 febbraio
+17 maggio
+31 ottobre
 8 dicembre
 13 maggio
 12 giugno
@@ -4826,10 +4827,7 @@ Kuwait*
 16 agosto
 20 dicembre
 14 febbraio
-20 dicembre
-17 luglio
-2 aprile
-23 novembre
+14 febbraio
 
 64
 
@@ -4840,6 +4838,8 @@ Entrata in vigore
 1982 A
 1985 A
 1989 A
+2018 A
+2018 A
 1993 A
 1977
 1996 A
@@ -4869,14 +4869,13 @@ Entrata in vigore
 1984 A
 1982
 1984 A
-1982
-1995 A
-1998 A
-1983 A
+1984 A
 
 23 marzo
 4 luglio
 28 agosto
+17 novembre
+30 aprile
 8 giugno
 20 marzo
 12 dicembre
@@ -4906,14 +4905,19 @@ Entrata in vigore
 16 febbraio
 20 giugno
 14 agosto
-20 giugno
-17 gennaio
-2 ottobre
-23 maggio
+14 agosto
+
+RU 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445,
+1983 246, 1984 570 875, 1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664,
+2007 595, 2013 713, 2018 971 e 2019 377.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 1983
 1985
 1989
+2018
+2019
 1994
 1978
 1996
@@ -4943,15 +4947,7 @@ Entrata in vigore
 1985
 1983
 1984
-1983
-1996
-1998
 1984
-
-RU 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875,
-1985 867, 1987 1025, 1990 1605, 1994 1162, 2003 664, 2007 595, 2013 713 e 2018 971.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 0.631.252.512
 
@@ -4968,6 +4964,10 @@ successione (S)
 Firmato senza riserva
 di ratifica (F)
 
+Italia*
+Kazakistan
+Kirghizistan
+Kuwait*
 Lettonia
 Libano
 Liberia
@@ -4980,6 +4980,7 @@ Moldova
 Mongolia
 Montenegro
 Norvegia
+Oman*
 Paesi Bassi* **
 Aruba
 Curaçao
@@ -5004,13 +5005,12 @@ Siria*
 Slovacchia*
 Slovenia
 Spagna
-Stati Uniti
-Svezia
-Svizzera
-Tagikistan
-Tunisia
-Turchia
+Stati Uniti d’America*
 
+20 dicembre
+17 luglio
+2 aprile
+23 novembre
 19 aprile
 25 novembre
 16 settembre
@@ -5023,7 +5023,12 @@ Turchia
 1° ottobre
 23 ottobre
 11 gennaio
+29 novembre
 
+1982
+1995 A
+1998 A
+1983 A
 1993 A
 1997 A
 2005 A
@@ -5036,7 +5041,12 @@ Turchia
 2002 A
 2006 S
 1980 A
+2018 A
 
+20 giugno
+17 gennaio
+2 ottobre
+23 maggio
 19 ottobre
 25 maggio
 16 marzo
@@ -5049,7 +5059,12 @@ Turchia
 1° aprile
 3 giugno
 11 luglio
+29 maggio
 
+1983
+1996
+1998
+1984
 1993
 1998
 2006
@@ -5062,6 +5077,7 @@ Turchia
 2003
 2006
 1980
+2019
 
 20 dicembre
 20 dicembre
@@ -5095,11 +5111,6 @@ Turchia
 6 luglio
 11 agosto
 18 settembre
-17 dicembre
-3 febbraio
-11 settembre
-13 ottobre
-12 novembre
 
 1982
 1982
@@ -5121,11 +5132,6 @@ Turchia
 1992 S
 1982 A
 1981 A
-1976 F
-1978
-1996 A
-1977
-1984 A
 
 20 giugno
 20 giugno
@@ -5147,11 +5153,6 @@ Turchia
 25 giugno
 11 febbraio
 18 marzo
-20 marzo
-3 agosto
-11 marzo
-13 aprile
-12 maggio
 
 1983
 1983
@@ -5172,12 +5173,7 @@ Turchia
 1993
 1991
 1983
-1982
-1978
-1978
-1997
-1978
-1985
+
 125
 
 0.631.252.512
@@ -5193,6 +5189,11 @@ successione (S)
 Firmato senza riserva
 di ratifica (F)
 
+Svezia
+Svizzera
+Tagikistan
+Tunisia
+Turchia
 Turkmenistan
 Ucraina
 Ungheria*
@@ -5200,6 +5201,11 @@ Unione europea**
 Uruguay
 Uzbekistan
 
+17 dicembre
+3 febbraio
+11 settembre
+13 ottobre
+12 novembre
 18 settembre
 11 ottobre
 9 marzo
@@ -5209,6 +5215,11 @@ Uzbekistan
 
 Entrata in vigore
 
+1976 F
+1978
+1996 A
+1977
+1984 A
 1996 A
 1994 S
 1978
@@ -5216,6 +5227,11 @@ Entrata in vigore
 1980 A
 1995 A
 
+20 marzo
+3 agosto
+11 marzo
+13 aprile
+12 maggio
 18 marzo
 12 settembre
 9 settembre
@@ -5223,6 +5239,11 @@ Entrata in vigore
 24 giugno
 28 marzo
 
+1978
+1978
+1997
+1978
+1985
 1997
 1991
 1978
@@ -5232,7 +5253,7 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+Le riserve e dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e
 inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
