@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2018-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-fr-pdf-a.pdf"
+version: "2019-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20190110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20190110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 18 juin 2018)
+(Etat le 10 janvier 2019)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -723,7 +723,8 @@ Art. 28
 Textes faisant foi
 
 L’original du présent Traité, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé auprès du Secrétaire général de l’Organisation des Nations Unies.
-Fait à New York, le deux avril deux mil treize.
+Fait à New York, le deux avril deux mille treize.
+
 (Suivent les signatures)
 
 13
@@ -732,7 +733,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 18 juin 20186
+Champ d’application le 10 janvier 20196
 Etats parties
 
 Ratification
@@ -751,8 +752,10 @@ Belgique*
 Belize
 Bénin
 Bosnie et Herzégovine
+Brésil
 Bulgarie
 Burkina Faso
+Cameroun
 Cap-Vert
 Chili
 Chypre
@@ -773,10 +776,8 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
-Honduras
-Hongrie
-Irlande
 
 22 décembre
 19 mars
@@ -791,8 +792,10 @@ Irlande
 19 mars
 7 novembre
 25 septembre
+14 août
 2 avril
 3 juin
+18 juin
 23 septembre
 18 mai
 10 mai
@@ -813,10 +816,8 @@ Irlande
 21 octobre
 12 juillet
 21 octobre
+22 octobre
 4 juillet
-1er mars
-2 avril
-2 avril
 
 6
 
@@ -837,8 +838,10 @@ Entrée en vigueur
 2015
 2016
 2014
+2018
 2014
 2014
+2018
 2016
 2018
 2016
@@ -859,10 +862,8 @@ Entrée en vigueur
 2013
 2016
 2014
+2018
 2013
-2017
-2014
-2014
 
 24 décembre
 24 décembre
@@ -877,8 +878,10 @@ Entrée en vigueur
 17 juin
 5 février
 24 décembre
+12 novembre
 24 décembre
 24 décembre
+16 septembre
 22 décembre
 16 août
 18 août
@@ -899,9 +902,7 @@ Entrée en vigueur
 24 décembre
 10 octobre
 24 décembre
-24 décembre
-30 mai
-24 décembre
+20 janvier
 24 décembre
 
 2014
@@ -917,8 +918,10 @@ Entrée en vigueur
 2015
 2017
 2014
+2018
 2014
 2014
+2018
 2016
 2018
 2016
@@ -939,12 +942,10 @@ Entrée en vigueur
 2014
 2016
 2014
-2014
-2017
-2014
+2019
 2014
 
-RO 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549.
+RO 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549, 2019 373
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -959,6 +960,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Honduras
+Hongrie
+Irlande
 Islande
 Italie
 Jamaïque
@@ -980,6 +984,7 @@ Mexique
 Moldova
 Monaco
 Monténégro
+Mozambique
 Niger
 Nigéria
 Norvège
@@ -1000,11 +1005,10 @@ République dominicaine
 République tchèque
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Sainte-Lucie
-Samoa
-Serbie
 
+1er mars
+2 avril
+2 avril
 2 juillet
 2 avril
 3 juin
@@ -1026,6 +1030,7 @@ Serbie
 28 septembre
 30 juin
 18 août
+14 décembre
 24 juillet
 12 août
 12 février
@@ -1035,6 +1040,9 @@ Serbie
 9 avril
 18 décembre
 
+2017
+2014
+2014
 2013
 2014
 2014
@@ -1050,12 +1058,13 @@ Serbie
 2016
 2013
 2014
-2015
+2015 A
 2015
 2013
 2015
 2016 A
 2014
+2018
 2015
 2013
 2014
@@ -1065,6 +1074,9 @@ Serbie
 2015
 2014
 
+30 mai
+24 décembre
+24 décembre
 24 décembre
 24 décembre
 24 décembre
@@ -1086,6 +1098,7 @@ Serbie
 27 décembre
 28 septembre
 24 décembre
+14 mars
 22 octobre
 24 décembre
 24 décembre
@@ -1095,6 +1108,9 @@ Serbie
 8 juillet
 14 décembre
 
+2017
+2014
+2014
 2014
 2014
 2014
@@ -1116,6 +1132,7 @@ Serbie
 2015
 2016
 2014
+2019
 2015
 2014
 2014
@@ -1136,10 +1153,6 @@ Serbie
 25 septembre
 15 décembre
 29 juillet
-3 juin
-25 septembre
-3 juin
-5 décembre
 
 2014
 2016
@@ -1152,10 +1165,6 @@ Serbie
 2014
 2014
 2015
-2014
-2014
-2014
-2014
 
 24 décembre
 16 mai
@@ -1168,10 +1177,6 @@ Serbie
 24 décembre
 24 décembre
 27 octobre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
 
 2014
 2016
@@ -1184,10 +1189,6 @@ Serbie
 2014
 2014
 2015
-2014
-2014
-2014
-2014
 15
 
 0.518.61
@@ -1199,12 +1200,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
 Suède
 Suisse*
+Suriname
 Sénégal
 Tchad
 Togo
@@ -1213,12 +1219,17 @@ Tuvalu
 Uruguay
 Zambie
 
+3 juin
+25 septembre
+3 juin
+5 décembre
 2 novembre
 12 août
 2 avril
 2 avril
 16 juin
 30 janvier
+19 octobre
 25 septembre
 25 mars
 8 octobre
@@ -1229,12 +1240,17 @@ Zambie
 
 Entrée en vigueur
 
-2015
 2014
 2014
 2014
 2014
 2015
+2014
+2014
+2014
+2014
+2015
+2018
 2014
 2015
 2015
@@ -1243,12 +1259,17 @@ Entrée en vigueur
 2014
 2016
 
+24 décembre
+24 décembre
+24 décembre
+24 décembre
 31 janvier
 24 décembre
 24 décembre
 24 décembre
 24 décembre
 30 avril
+17 janvier
 24 décembre
 23 juin
 6 janvier
@@ -1257,12 +1278,17 @@ Entrée en vigueur
 24 décembre
 18 août
 
+2014
+2014
+2014
+2014
 2016
 2014
 2014
 2014
 2014
 2015
+2019
 2014
 2015
 2016
