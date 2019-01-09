@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2018-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-it-pdf-a.pdf"
+version: "2019-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20190110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20190110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 18 giugno 2018)
+(Stato 10 gennaio 2019)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -723,7 +723,7 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 18 giugno 20186
+Campo d’applicazione il 10 gennaio 20196
 Stati partecipanti
 
 Ratifica
@@ -740,8 +740,10 @@ Belgio*
 Belize
 Benin
 Bosnia ed Erzegovina
+Brasile
 Bulgaria
 Burkina Faso
+Camerun
 Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
@@ -766,8 +768,6 @@ Giamaica
 Giappone
 Grecia
 Grenada
-Guatemala
-Guinea
 
 19 marzo
 12 agosto
@@ -780,8 +780,10 @@ Guinea
 19 marzo
 7 novembre
 25 settembre
+14 agosto
 2 aprile
 3 giugno
+18 giugno
 23 settembre
 25 settembre
 7 ottobre
@@ -806,8 +808,6 @@ Guinea
 9 maggio
 29 febbraio
 21 ottobre
-12 luglio
-21 ottobre
 
 6
 
@@ -826,8 +826,10 @@ Entrata in vigore
 2015
 2016
 2014
+2018
 2014
 2014
+2018
 2016
 2014
 2015 A
@@ -852,8 +854,6 @@ Entrata in vigore
 2014
 2016
 2013
-2016
-2014
 
 24 dicembre
 24 dicembre
@@ -866,8 +866,10 @@ Entrata in vigore
 17 giugno
 5 febbraio
 24 dicembre
+12 novembre
 24 dicembre
 24 dicembre
+16 settembre
 22 dicembre
 24 dicembre
 5 gennaio
@@ -892,12 +894,10 @@ Entrata in vigore
 24 dicembre
 29 maggio
 24 dicembre
-10 ottobre
-24 dicembre
 
-RU 2015 595 1291 2733, 2016 423 1747 4189 e 2018 2549.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549 e 2019 373.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2014
 2014
@@ -910,8 +910,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2015
 2017
 2014
+2018
 2014
 2014
+2018
 2016
 2014
 2016
@@ -936,8 +938,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2014
-2016
-2014
 
 0.518.61
 
@@ -950,6 +950,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guatemala
+Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Irlanda
@@ -976,6 +979,7 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda* b
+Mozambico
 Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -991,11 +995,10 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
-San Marino
-Seicelle
-Senegal
-Serbia
 
+12 luglio
+21 ottobre
+22 ottobre
 4 luglio
 1° marzo
 2 aprile
@@ -1022,8 +1025,12 @@ Serbia
 12 agosto
 12 febbraio
 2 settembre
+14 dicembre
 18 dicembre
 
+2016
+2014
+2018
 2013
 2017
 2014
@@ -1041,7 +1048,7 @@ Serbia
 2013
 2014
 2015
-2015
+2015 A
 2013
 2015
 2016 A
@@ -1050,8 +1057,12 @@ Serbia
 2013
 2014
 2014
+2018
 2014
 
+10 ottobre
+24 dicembre
+20 gennaio
 24 dicembre
 30 maggio
 24 dicembre
@@ -1078,8 +1089,12 @@ Serbia
 24 dicembre
 24 dicembre
 24 dicembre
+14 marzo
 14 dicembre
 
+2016
+2014
+2019
 2014
 2017
 2014
@@ -1106,6 +1121,7 @@ Serbia
 2014
 2014
 2014
+2019
 2014
 
 18 dicembre
@@ -1121,10 +1137,6 @@ Serbia
 25 settembre
 3 giugno
 3 giugno
-29 luglio
-2 novembre
-25 settembre
-5 dicembre
 
 2014
 2017 A
@@ -1137,10 +1149,6 @@ Serbia
 2014
 2014
 2014
-2014
-2014
-2015
-2015
 2014
 2014
 
@@ -1157,10 +1165,6 @@ Serbia
 24 dicembre
 24 dicembre
 24 dicembre
-27 ottobre
-31 gennaio
-24 dicembre
-24 dicembre
 
 2014
 2018
@@ -1175,10 +1179,6 @@ Serbia
 2014
 2014
 2014
-2015
-2016
-2014
-2014
 15
 
 0.518.61
@@ -1190,11 +1190,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+San Marino
+Seicelle
+Senegal
+Serbia
 Sierra Leone
 Slovacchia
 Slovenia
 Spagna
 Sudafrica
+Suriname
 Svezia
 Svizzera*
 Togo
@@ -1204,11 +1209,16 @@ Ungheria
 Uruguay
 Zambia
 
+29 luglio
+2 novembre
+25 settembre
+5 dicembre
 12 agosto
 2 aprile
 2 aprile
 2 aprile
 22 dicembre
+19 ottobre
 16 giugno
 30 gennaio
 8 ottobre
@@ -1225,11 +1235,16 @@ b
 
 Entrata in vigore
 
+2015
+2015
 2014
 2014
 2014
 2014
 2014
+2014
+2014
+2018
 2014
 2015
 2015
@@ -1239,11 +1254,16 @@ Entrata in vigore
 2014
 2016
 
+27 ottobre
+31 gennaio
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
+24 dicembre
+24 dicembre
+17 gennaio
 24 dicembre
 30 aprile
 6 gennaio
@@ -1253,11 +1273,16 @@ Entrata in vigore
 24 dicembre
 18 agosto
 
+2015
+2016
 2014
 2014
 2014
 2014
 2014
+2014
+2014
+2019
 2014
 2015
 2016
@@ -1287,16 +1312,17 @@ e dell’obiettivo del presente Trattato e secondo il significato comunemente at
 a tali termini – implicano transazioni monetarie o non monetarie, come donazioni,
 prestiti e locazioni. Alle attività indicate da queste transizioni, si applicano quindi le
 disposizioni del Trattato.
-Dichiarazione ad art. 6 par. 3
-La Svizzera ritiene che la frase «gravi violazioni delle Convenzioni di Ginevra del
-1949, attacchi diretti a obiettivi o soggetti civili protetti in quanto tali o altri crimini
-di guerra definiti come tali dagli accordi internazionali di cui lo Stato è parte»
+
 16
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
+Dichiarazione ad art. 6 par. 3
+La Svizzera ritiene che la frase «gravi violazioni delle Convenzioni di Ginevra del
+1949, attacchi diretti a obiettivi o soggetti civili protetti in quanto tali o altri crimini
+di guerra definiti come tali dagli accordi internazionali di cui lo Stato è parte»
 dell’articolo 6 paragrafo 3 si riferisce ad atti commessi sia in conflitti armati internazionali che in conflitti armati non internazionali, e include in particolare le violazioni
 gravi di cui all’articolo 3 comune alle Convenzioni di Ginevra del 1949 e i crimini di
 guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Convenzione

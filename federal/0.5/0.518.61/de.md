@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2018-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-de-pdf-a.pdf"
+version: "2019-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20190110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20190110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 18. Juni 2018)
+(Stand am 10. Januar 2019)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -765,7 +765,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 18. Juni 201814
+Geltungsbereich am 10. Januar 201914
 Vertragsstaaten
 
 Ratifikation
@@ -783,6 +783,7 @@ Belgien*
 Belize
 Benin
 Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Burkina Faso
 Chile
@@ -802,6 +803,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Irland
@@ -809,9 +811,7 @@ Island
 Italien
 Jamaika
 Japan
-Kap Verde
-Kasachstan*
-Korea (Süd-)
+Kamerun
 
 19. März
 2014
@@ -829,6 +829,8 @@ Korea (Süd-)
 2015
 7. November 2016
 25. September 2014
+14. August
+2018
 2. April
 2014
 3. Juni
@@ -865,6 +867,8 @@ Korea (Süd-)
 2016
 21. Oktober
 2014
+22. Oktober
+2018
 4. Juli
 2013
 1. März
@@ -879,9 +883,8 @@ Korea (Süd-)
 2014
 9. Mai
 2014
-23. September 2016
-8. Dezember 2017 B
-28. November 2016
+18. Juni
+2018
 
 24. Dezember 2014
 24. Dezember 2014
@@ -896,6 +899,7 @@ Korea (Süd-)
 5. Februar
 2017
 24. Dezember 2014
+12. November 2018
 24. Dezember 2014
 24. Dezember 2014
 16. August
@@ -923,6 +927,8 @@ Korea (Süd-)
 10. Oktober
 2016
 24. Dezember 2014
+20. Januar
+2019
 24. Dezember 2014
 30. Mai
 2017
@@ -931,17 +937,13 @@ Korea (Süd-)
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-22. Dezember 2016
-8. März
-2018
-26. Februar
-2017
+16. September 2018
 
 14
 
 16
 
-AS 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549.
+AS 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549, 2019 373.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -951,6 +953,14 @@ Waffenhandel. Vertrag
 
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Kap Verde
+Kasachstan*
+Korea (Süd-)
 Kroatien
 Lesotho
 Lettland
@@ -968,6 +978,7 @@ Mexiko
 Moldau
 Monaco
 Montenegro
+Mosambik
 Neuseeland* b
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -991,16 +1002,10 @@ Schweiz*
 Senegal
 Serbien
 Seychellen
-Sierra Leone
-Slowakei
-Slowenien
-Spanien
 
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
+23. September 2016
+8. Dezember 2017 B
+28. November 2016
 2. April
 2014
 25. Januar
@@ -1019,7 +1024,7 @@ Inkrafttreten
 2014
 23. September 2015
 23. Juli
-2015
+2015 B
 6. März
 2014
 25. September 2013
@@ -1028,9 +1033,15 @@ Inkrafttreten
 2016 B
 18. August
 2014
+14. Dezember 2018
 2. September 2014
 18. Dezember 2014
 
+22. Dezember 2016
+8. März
+2018
+26. Februar
+2017
 24. Dezember 2014
 24. April
 2016
@@ -1051,6 +1062,8 @@ Inkrafttreten
 27. Dezember 2015
 28. September 2016
 24. Dezember 2014
+14. März
+2019
 24. Dezember 2014
 14. Dezember 2014
 
@@ -1087,14 +1100,6 @@ Inkrafttreten
 25. September 2014
 5. Dezember 2014
 2. November 2015
-12. August
-2014
-2. April
-2014
-2. April
-2014
-2. April
-2014
 
 24. Dezember 2014
 22. Oktober
@@ -1124,10 +1129,6 @@ Inkrafttreten
 24. Dezember 2014
 31. Januar
 2016
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
 17
 
 0.518.61
@@ -1141,10 +1142,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
+Suriname
 Togo
 Trinidad und Tobago
 Tschad
@@ -1156,11 +1162,21 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+12. August
+2014
+2. April
+2014
+2. April
+2014
+2. April
+2014
 15. Dezember 2014
 25. September 2014
 3. Juni
 2014
 22. Dezember 2014
+19. Oktober
+2018
 8. Oktober
 2015
 25. September 2013
@@ -1182,6 +1198,12 @@ Zypern
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+17. Januar
+2019
 6. Januar
 2016
 24. Dezember 2014
@@ -1215,17 +1237,18 @@ Gemäss der Auslegung der Schweiz umfassen die Begriffe «Ausfuhr», «Einfuhr»
 «Durchfuhr», «Umladung» und «Vermittlungstätigkeit» in Artikel 2 Absatz 2 im
 Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der ihnen
 gewöhnlich zukommenden Bedeutung, entgeltliche oder unentgeltliche Transaktionen, wie Schenkung, Leihe oder Miete, weshalb diese Tätigkeiten in den Geltungsbereich des Vertrags fallen.
-Erklärung zu Art. 6 Abs. 3
-Gemäss der Auslegung der Schweiz schliesst die Formulierung «von schweren
-Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
-Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im
-Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6
+
 18
 
 Waffenhandel. Vertrag
 
 0.518.61
 
+Erklärung zu Art. 6 Abs. 3
+Gemäss der Auslegung der Schweiz schliesst die Formulierung «von schweren
+Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
+Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im
+Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6
 Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen
 von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190715 sowie in dessen beigefügten
 Ordnung, in den Zusatzprotokollen von 197716 zu den Genfer Abkommen und im
