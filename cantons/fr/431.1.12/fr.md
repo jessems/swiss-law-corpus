@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.12"
-title: "Verordnung über Zulassungsbeschränkungen 2018/19 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II"
+title: "Verordnung über Zulassungsbeschränkungen 2019/20 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II"
 lang: "fr"
-version: "2018-01-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.12/versions/5205/show_as_json"
+version: "2019-01-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.12/versions/5915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6614"
 format: "lexwork"
 ---
 
 431.1.12
 
-Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2018/19
+Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2019/20
 
-du 09.01.2018 (version entrée en vigueur le 09.01.2018)
+du 15.01.2019 (version entrée en vigueur le 15.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -21,11 +21,11 @@ Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université;
 
 Considérant:
 
-En automne 2018, un nombre élevé d'inscriptions à la formation francophone à l'enseignement au secondaire II est une nouvelle fois attendu. Les collèges et le Centre d'enseignement et de recherche francophone pour la formation des enseignants et enseignantes aux degrés secondaires I et II ne pourront assurer une formation de qualité que dans les limites de leur capacité d'accueil.
+En automne 2019, un nombre élevé d'inscriptions à la formation francophone à l'enseignement au secondaire II est une nouvelle fois attendu. Les collèges et le Centre d'enseignement et de recherche pour la formation à l'enseignement au secondaire (CERF) ne pourront assurer une formation de qualité que dans les limites de leur capacité d'accueil.
 
-C'est la raison pour laquelle le Rectorat de l'Université de Fribourg, en séance du 4 décembre 2017 et suivant la proposition du Conseil de la formation à l'enseignement au secondaire, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation à l'enseignement au secondaire II pour l'année académique 2018/19.
+C'est la raison pour laquelle le Rectorat de l'Université de Fribourg, en séance du 3 décembre 2018 et suivant la proposition du Conseil de la formation à l'enseignement au secondaire, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation à l'enseignement au secondaire II pour l'année académique 2019/20.
 
-Les critères de sélection demeurent inchangés, si ce n'est la date de l'attestation de l'achèvement complet des études qui a été fixée au 22 juin 2018 en raison de l'organisation des stages.
+Les critères de sélection demeurent inchangés, si ce n'est la date de l'attestation de l'achèvement complet des études qui a été fixée au 21 juin 2019 en raison de l'organisation des stages.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2018/19.
+<sup>1</sup> La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2019/20.
 
 <sup>2</sup> Elle règle la limitation de l'accès aux études, fondée sur une procédure d'admission sélective.
 
@@ -49,35 +49,27 @@ Arrête:
 
 <sup>1</sup> Si le nombre total de demandes d'admission dépasse la capacité d'accueil, selon l'article 2, ou si le nombre de demandes d'admission dans une discipline dépasse le nombre d'admissions possibles, une sélection des candidatures doit être opérée. Pour la décision d'admission sont alors déterminants:
 
-- a) l'attestation de l'achèvement complet, au 22 juin 2018, de la formation disciplinaire, y compris la soutenance du mémoire et les éventuels compléments;
+- a) l'attestation de l'achèvement complet, au 21 juin 2019, de la formation disciplinaire, y compris la soutenance du mémoire et les éventuels compléments;
 - b) le résultat obtenu à l'évaluation mise sur pied conjointement par les départements de l'Université de Fribourg dont dépendent les disciplines enseignables et par les responsables de la didactique de celles-ci.
 
 ###### Art. 5 Dates de la procédure d'admission
 
-<sup>1</sup> Pour l'année académique 2018/19, le dépôt des demandes d'admission est possible jusqu'au 15 février 2018; l'évaluation aura lieu entre le 23 février et le 16 mars 2018.
+<sup>1</sup> Pour l'année académique 2019/20, le dépôt des demandes d'admission est possible jusqu'au 15 février 2019; l'évaluation aura lieu entre le 22 février et le 15 mars 2019.
 
-<sup>2</sup> D'ici au 22 mars 2018, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 let. a.
+<sup>2</sup> D'ici au 22 mars 2019, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 al. 1 let. a.
 
-<sup>3</sup> Les candidats et candidates retenus confirment leur inscription en versant, avant le 28 mars 2018, une finance de réservation de stage de 1000 francs. Cette finance leur est rétrocédée dès le 1er décembre 2018, sur présentation de l'inscription définitive à la formation pour la rentrée académique 2018/19. Une absence de confirmation et de paiement sans justes motifs entraîne automatiquement la fin du droit à l'admission pour l'année académique 2018/19.
+<sup>3</sup> Les candidats et candidates retenus confirment leur inscription en versant, avant le 28 mars 2019, une finance de réservation de stage de 1000 francs. Cette finance leur est rétrocédée dès le 1<sup>er</sup> décembre 2019, sur présentation de l'inscription définitive à la formation pour la rentrée académique 2019/20. Une absence de confirmation et de paiement sans justes motifs entraîne automatiquement la fin du droit à l'admission pour l'année académique 2019/20.
 
-###### Art. 6 Abrogation
-
-<sup>1</sup> L'ordonnance du 24 janvier 2017 limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2017/18 (RSF 431.1.12) est abrogée.
-
-###### Art. 7 Entrée en vigueur
-
-<sup>1</sup> La présente ordonnance entre en vigueur immédiatement.
-
-2018_001
+2019_002
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 09.01.2018 | Acte | acte de base | 09.01.2018 | 2018_001 |
+| 15.01.2019 | Acte | acte de base | 15.01.2019 | 2019_002 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 09.01.2018 | 09.01.2018 | 2018_001 |
+| Acte | acte de base | 15.01.2019 | 15.01.2019 | 2019_002 |
