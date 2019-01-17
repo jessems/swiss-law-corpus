@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2018-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20181017/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20181017-de-pdf-a.pdf"
+version: "2019-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.157.5
 
-vom 17. Oktober 2018 (Stand am 17. Oktober 2018)
+vom 17. Oktober 2018 (Stand am 18. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -390,9 +390,10 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 8
 
-Dieser Anhang wird in der AS nicht veröffentlicht. Der Text kann beim SECO, Ressort
-Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
-Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 227). Sein Inhalt kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen
+werden.
 
 7
 
