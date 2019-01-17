@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20180424-fr-pdf-a.pdf"
+version: "2019-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20190118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20190118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 24 avril 2018)
+du 22 juin 2005 (Etat le 18 janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,2
@@ -354,10 +354,11 @@ par les sanctions financières
 
 18
 
-Cette annexe n’est pas publiée au RO (RO 2018 863 1655). Elle peut être commandée au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
-l’exportation et sanctions > Sanctions / Embargos.
+Non publiée au RO (RO 2018 863 1655, 2019 225). Le texte de l’annexe peut être
+commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
+économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions
+de la Suisse.
 
 7
 
