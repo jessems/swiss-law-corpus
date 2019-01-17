@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2018-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20181017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20181017-fr-pdf-a.pdf"
+version: "2019-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordonnance
 instituant des mesures à l’encontre du Myanmar
-du 17 octobre 2018 (Etat le 17 octobre 2018)
+du 17 octobre 2018 (Etat le 18 janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)2,
@@ -51,8 +51,9 @@ gel des ressources économiques: toute action visant à empêcher l’utilisatio
 de ressources économiques afin d’obtenir des avoirs, des biens ou des services, y compris par leur vente, leur location ou leur hypothèque.
 
 RO 2018 3443
-1
 RS 946.231
+
+1
 
 1
 
@@ -411,9 +412,9 @@ par les sanctions financières
 
 9
 
-La présente annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé
-auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à
+Non publiée au RO (RO 2019 227). Le texte de l’annexe peut être commandé au SECO,
+secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Economie extérieure et Coopération économique > Relations économiques > Contrôles à
 l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
 
 7
