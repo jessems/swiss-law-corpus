@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177110/fr"
+version: "2019-01-19"
+source: "https://www.lexfind.ch/tolv/177111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -37,106 +37,96 @@ Art. 3 (14) Département
 1 Le département de la sécurité (15) (ci-après : département) est chargé de l’application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) délivrer les autorisations d’exploiter et les autorisations d’engager du personnel (art. 8 et 9 du concordat);
-b) nommer les membres de la commission d’examens pour les entreprises de sécurité (art. 8, al. 2, du concordat);
-c) nommer les membres de la commission d’examens pour les tests d’aptitude des conducteurs de chiens (art. 10A, al. 2 et 3, du concordat);
-d) prendre les mesures administratives (art. 13 du concordat) et infliger les amendes administratives (art. 4 de la loi);
-e) communiquer les décisions de refus et de retraits d’autorisations aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (3)
+b) prendre les mesures administratives (art. 13 du concordat) et infliger les amendes administratives (art. 4 de la loi); (16)
+c) communiquer les décisions de refus et de retraits d’autorisations aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (16)
 Art. 4 (3) Police cantonale
-La police cantonale, soit pour elle, le service des armes, explosifs et autorisations, est compétente pour :
+1 La police cantonale est compétente pour : (16)
 a) donner son préavis au département sur les demandes d’autorisations d’exploiter et les demandes d’autorisation d’engager du personnel (art. 8 et 9 du concordat);
-b) organiser les examens portant sur la connaissance de la profession d’agent de sécurité et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2, du
-concordat);
-c) assurer le secrétariat de la commission d’examen pour les entreprises de sécurité visée à l’article 5 du présent règlement;
-d) délivrer les autorisations d’exercer (art. 10, al. 1, du concordat);
-e) reconnaître les autorisations ou certificats de capacité délivrés par les cantons non concordataires (art. 10, al. 3, du concordat);
-f) délivrer les autorisations de conducteur de chiens (art. 10A, al. 1, du concordat);
-g) organiser les tests d’aptitude pour les conducteurs de chiens, conformément aux directives de la commission concordataire (art. 10A, al. 2 et 3, du concordat);
-h) reconnaître les attestations d’aptitude ou autorisations déjà délivrées aux maîtres-chiens (art. 10A, al. 4, du concordat);
-i) recevoir les communications des entreprises de sécurité (art. 11 du concordat); (11)
-j) recevoir les communications des autorités judiciaires cantonales et des tiers (art. 11A et 11B du concordat); (11)
-k) délivrer les autorisations limitées dans le temps, lorsqu'il s'agit d'une manifestation déterminée (art. 12A, al. 3, du concordat); (11)
-l) recevoir des autorités compétentes d'autres cantons concordataires et communiquer à celles-ci tout fait pouvant entraîner le refus ou le retrait de l'autorisation, ainsi que toute
-décision de refus ou de mesures administratives prise à l'encontre d'une personne soumise au concordat (art. 14, al. 1 et 1bis, du concordat);(11)
-m) approuver le matériel et les uniformes utilisés par les agents de sécurité (art. 18 à 20 du concordat);
-n) contrôler régulièrement l'activité des entreprises de sécurité et des agents de sécurité, ainsi que les armes et l'utilisation des chiens, et procéder à des contrôles dans leurs
-locaux (art. 14A du concordat);(11)
-o) tenir à jour la liste des entreprises de sécurité autorisées; cette liste est publique. (5)
-Art. 5 Commission d’examen pour les entreprises de sécurité
-1 La commission d’examen pour les entreprises de sécurité (ci-après : la commission d’examen) est composée de 2 membres titulaires et de 2 membres suppléants, nommés pour une
-période de 5 ans.(13)
-2 Elle est notamment compétente pour :
-a) faire passer les examens portant sur la connaissance de la profession d’agent de sécurité privé et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2,
-du concordat);
-b) examiner les candidats conformément aux dispositions prévues par la commission concordataire.
+b) organiser, conformément aux directives émises par la commission concordataire, les examens portant sur la connaissance de la profession d'agent de sécurité et de la
+législation applicable en la matière et statuer sur ceux-ci (art. 8, al. 1, lettre f, et art. 9, al. 2, du concordat);(16)
+c) délivrer les autorisations d’exercer (art. 10, al. 1, du concordat); (16)
+d) reconnaître les autorisations ou certificats de capacité délivrés par les cantons non concordataires (art. 10, al. 3, du concordat); (16)
+e) délivrer les autorisations de conducteur de chiens (art. 10A, al. 1, du concordat); (16)
+f) organiser, conformément aux directives émises par la commission concordataire, les tests d'aptitude pour les conducteurs de chiens (art. 10A, al. 2 et 3, du concordat); (16)
+g) reconnaître les attestations d’aptitude ou autorisations déjà délivrées aux maîtres-chiens (art. 10A, al. 4, du concordat); (16)
+h) recevoir les communications des entreprises de sécurité (art. 11 du concordat); (16)
+i) recevoir les communications des autorités judiciaires cantonales et des tiers (art. 11A et 11B du concordat); (16)
+j) délivrer les autorisations limitées dans le temps, lorsqu'il s'agit d'une manifestation déterminée (art. 12A, al. 3, du concordat); (16)
+k) recevoir des autorités compétentes d'autres cantons concordataires et communiquer à celles-ci tout fait pouvant entraîner le refus ou le retrait de l'autorisation, ainsi que toute
+décision de refus ou de mesures administratives prise à l'encontre d'une personne soumise au concordat (art. 14, al. 1 et 1bis, du concordat);(16)
+l) approuver le matériel et les uniformes utilisés par les agents de sécurité (art. 18 à 20 du concordat); (16)
+m) contrôler régulièrement l'activité des entreprises de sécurité et des agents de sécurité, ainsi que les armes et l'utilisation des chiens, et procéder à des contrôles dans leurs
+locaux (art. 14A du concordat);(16)
+n) tenir à jour la liste des entreprises de sécurité autorisées; cette liste est publique. (16)
+2 La police cantonale peut déléguer cette compétence à l'un de ses services. (16)
+Art. 5 (16)
 
 Chapitre II(9) Chiens d'agents de sécurité
 Art. 6 (9) Formation et test d'aptitude
-1 Préalablement à leur formation, les chiens d'agents de sécurité doivent être annoncés par les entreprises de sécurité au département, de même que leur conducteur et leur moniteur
-canin, responsable de la formation au sein de l'entreprise.
-2 Un test d'aptitude est organisé par le département et doit être réussi dans les 2 ans suivant l'annonce précitée.
+1 Préalablement à leur formation, les chiens d'agents de sécurité doivent être annoncés par les entreprises de sécurité à la police cantonale, de même que leur conducteur et leur
+moniteur canin, responsable de la formation au sein de l'entreprise.(16)
+2 Le test d'aptitude doit être réussi dans les 2 ans suivant l'annonce précitée. (16)
 3 Tous les chiens mis à la retraite ou n'ayant pas réussi leur examen dans les délais requis sont annoncés au service de la consommation et des affaires vétérinaires.
 
 Chapitre III Procédure d’autorisation
-Art. 7 (11) Requêtes
+Art. 7 (16) Requêtes
 Les demandes d'autorisation d'exploiter (art. 8 du concordat), d'engager du personnel (art. 9 du concordat), d'exercer (art. 10 du concordat) et d'utiliser un chien (art. 10A du
-concordat), ainsi que les demandes d'autorisation limitées dans le temps (art. 12A, al. 3, du concordat) doivent être adressées au service des armes, explosifs et autorisations, au
-moyen de la formule prévue à cet effet et accompagnées des pièces indiquées.
+concordat), ainsi que les demandes d'autorisation limitées dans le temps (art. 12A, al. 3, du concordat), doivent être adressées à la police cantonale, au moyen de la formule prévue à
+cet effet et accompagnées des pièces indiquées.
 Art. 8 (4) Cessation d'activité
-1 L'annonce de la cessation d'activité d'une personne au sein d'une entreprise de sécurité doit être faite auprès du service des armes, explosifs et autorisations, au moyen de la formule
-prévue à cet effet et accompagnée de la carte de légitimation et, le cas échéant, du permis de port d'armes; elle entraîne automatiquement la caducité des autorisations relatives à cette
-personne.(11)
+1 L'annonce de la cessation d'activité d'une personne au sein d'une entreprise de sécurité doit être faite auprès de la police cantonale, au moyen de la formule prévue à cet effet et
+accompagnée de la carte de légitimation et, le cas échéant, du permis de port d'armes; elle entraîne automatiquement la caducité des autorisations relatives à cette personne.(16)
 2 S'il s'agit du responsable d'une entreprise qui désire continuer son activité, celle-ci doit déposer immédiatement une demande d'autorisation d'exploiter pour un nouveau responsable.
 A défaut, toutes les autorisations délivrées à cette entreprise deviennent caduques.
-3 Dans les cas où des autorisations deviennent caduques, l'entreprise a l'obligation de restituer immédiatement au service des armes, explosifs et autorisations les cartes de
-légitimation. Il en va de même des permis de port d'armes.
+3 Dans les cas où des autorisations deviennent caduques, l'entreprise a l'obligation de restituer immédiatement à la police cantonale les cartes de légitimation. Il en va de même des
+permis de port d'armes. (16)
 4 Le présent article est aussi applicable lorsque la cessation d'activité survient par l'expiration d'une autorisation ou suite à un retrait ou à une suspension d'autorisation.
 Art. 9 (4) Perte, vol, détérioration ou destruction de la carte de légitimation
-1 La perte, le vol, la détérioration ou la destruction de la carte de légitimation sont annoncés sans délai au service des armes, explosifs et autorisations au moyen de la formule
-officielle.
+1 La perte, le vol, la détérioration ou la destruction de la carte de légitimation sont annoncés sans délai à la police cantonale au moyen de la formule officielle. (16)
 2 Le titulaire de la carte de légitimation doit en outre avoir préalablement saisi, au for de l'événement, les organes compétents pour traiter la perte, le vol, la détérioration ou la
-
 destruction de la carte.
 3 Les frais d'établissement d'une nouvelle carte de légitimation sont à la charge de l'entreprise.
 Art. 10 Examen pour les chefs d’entreprises et de succursales
-1 L’examen est organisé par le service des armes, explosifs et autorisations selon les besoins, en principe au moins une fois par année.
+1 L'examen est organisé par la police cantonale selon les besoins, en principe au moins une fois par année. (16)
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit être inscrit à l’examen par l’entreprise de sécurité au moyen de la formule d’inscription adéquate.
+
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
 4 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (8). Cette dernière ne peut contrôler que la légalité
 du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11(1)
-Art. 12 Traitement des données concernant les personnes soumises au concordat
-1 Le service des armes, explosifs et autorisations tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d’une autorisation délivrée par le canton. (3)
-2 Il communique régulièrement aux autorités compétentes des cantons concordataires l’état des personnes soumises au concordat et autorisées dans le canton.
+Art. 12(16) Traitement des données concernant les personnes soumises au concordat
+1 La police cantonale tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d'une autorisation délivrée par le canton.
+2 Elle communique régulièrement aux autorités compétentes des cantons concordataires l'état des personnes soumises au concordat et autorisées dans le canton.
 Art. 13 Emoluments
-1 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments suivants :
+1 La police cantonale est habilitée à percevoir les émoluments suivants : (16)
 a) octroi et renouvellement d'une autorisation d'exploiter (art. 8 du concordat)
 
-500 F
+500 fr.
 
 b) examen pour les chefs d'entreprises et de succursales (art. 8, al. 2, et art. 9, al. 2, du concordat) :
 – examen complet
 
-500 F
+500 fr.
 
 – répétition d'une partie
 
-200 F
+200 fr.
 
 – répétition de deux parties
 
-400 F
+400 fr.
 
 – répétition de trois parties
 
-500 F
+500 fr.
 
 c) octroi et renouvellement d'une autorisation d'engager (art. 9 du concordat)
 
-300 F
+300 fr.
 
 d) octroi et renouvellement d'une autorisation d'exercer (art. 10, al. 1 et 2, du concordat)
 
-300 F
+300 fr.
 
 e) reconnaissance d'autorisations (art. 10, al. 3,
 du concordat) :
@@ -147,39 +137,37 @@ gratuit
 – dans les autres cas
 
 200 à
-300 F
+300 fr.
 
 f) octroi d'une autorisation limitée dans le temps (art. 12A, al. 3, du concordat)
 
-100 F (11)
+100 fr.(11)
 
 g) octroi et renouvellement d'une autorisation d'utiliser un chien (art. 10A, al. 1, du concordat)
 
-50 à 100 F
+50 à 100 fr.
 
 h) test d'aptitude pour conducteurs de chiens (art. 10A, al. 2 et 3, du concordat)
 
 300 F
 
 i) reconnaissance d'autorisations, de certificats de capacité ou d'attestations d'aptitude de maîtres-chiens (art. 10A, al. 4, du concordat) :
-– lorsque les autorisations, les certificats de capacité ou les attestations d'aptitude sont équivalents à ceux prévus par le concordat (application de la loi fédérale sur le
-marché intérieur)
+– lorsque les autorisations, les certificats de capacité ou les attestations d'aptitude sont équivalents à ceux prévus par le concordat (application de la loi fédérale sur
+le marché intérieur)
 
 gratuit
 
 – dans les autres cas
 
-100 F
+100 fr.
 
 j) approbation du matériel utilisé (art. 20 du concordat)
-
-100 F
-
 k) duplicata d'une carte de légitimation
 
-100 F (6)
+100 fr.
+100 fr.(6)
 
-2 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments prévus à l’alinéa 1 dès le dépôt de la requête et à différer l’examen de celle-ci en cas de nonpaiement.(3)
+2 La police cantonale est habilitée à percevoir les émoluments prévus à l'alinéa 1 dès le dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. (16)
 3 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
 
 Chapitre IV Dispositions finales et transitoires
@@ -225,6 +213,7 @@ Entrée en vigueur
 16.12.2015
 11.05.2016
 04.09.2018
+16.01.2019
 
 30.05.2006
 12.10.2006
@@ -240,6 +229,7 @@ Entrée en vigueur
 19.12.2015
 18.05.2016
 04.09.2018
+19.01.2019
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -259,3 +249,6 @@ a. : chap. II, 6, 8-9, 11
 13. n.t. : 5/1
 14. n. : (d. : 2 >> 3) 2, 16
 15. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+16. n. : 4/2;
+n.t. : 4 phr. 1, 4/b, 4/f, 6/1, 6/2, 7, 8/1, 8/3, 9/1, 10/1, 12, 13/1 phr. 1, 13/2;
+a. : 3/2b, 3/2c (d. : 3/2d-e >> 3/2b-c), 4/c ( d. : 4/d-o >> 4/c-n), 5
