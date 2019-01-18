@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2018-03-05"
-source: "https://www.lexfind.ch/tolv/171268/fr"
+version: "2019-01-19"
+source: "https://www.lexfind.ch/tolv/171269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -1271,33 +1271,36 @@ exigences précitées.
 
 immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement
 ou de la circulation.
-Art. 109(9) Accessibilité des constructions et installations(49)
+Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements(70)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en
 permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir
 ou à communiquer.(49)
-2 L’alinéa 1 s’applique à la construction et aux transformations importantes des constructions et installations permanentes
-ou provisoires suivantes :
-a) constructions et installations accessibles au public;
+2 L’alinéa 1 s’applique aux nouvelles constructions permanentes ou provisoires et aux transformations et rénovations
+importantes des constructions et installations existantes suivantes :
+a) constructions et installations ouvertes au public;
 b) bâtiments offrant des places de travail;
+c) bâtiments comprenant des logements.(70)
 
-c) habitations collectives de logements subventionnées ou non.(49)
-3 Le règlement d'application détermine à partir de quel nombre de places de travail et de logements l'alinéa 2 s'applique ainsi
-que les mesures à prendre. Lors de son élaboration, le département consulte les milieux intéressés, notamment les
-associations actives depuis plus de 3 ans dans le secteur du handicap ou de la personne âgée.(49)
+3 Le règlement d’application détermine les mesures à prendre dans les différentes catégories ci-dessus. Lors de son
 
-4 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux
+élaboration, le département consulte le département chargé de la politique du handicap et les milieux intéressés, notamment
+les associations actives depuis plus de 3 ans dans la défense des intérêts des personnes en situation de handicap et des
+personnes âgées.(70)
+4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre leur
 
-accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité.
-5 Dans les nouveaux immeubles d’habitation bénéficiant de l’aide des pouvoirs publics ou situés en zone de développement,
-le département peut exiger qu’un nombre suffisant de logements soient adaptés ou du moins facilement adaptables à des
-personnes en situation de handicap ou à mobilité réduite.(49)
-6 Le département peut déroger aux dispositions du présent article si sa stricte application :
+utilisation par tous les visiteurs, cas échéant avec l'aide de tiers.(70)
+5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux
+ouverts au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur utilité
+et pour autant qu'elles n'altèrent pas de manière importante la qualité des espaces bâtis.(70)
+6 Le département peut déroger aux prescriptions du présent article si leur stricte application alternativement :
 
-a) entraîne des mesures disproportionnées par rapport à leur coût ou à leur utilité;
-b) se heurte à des difficultés techniques majeures; ou
-c) est incompatible avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine bâti.
-Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son
-ressort, de la commission des monuments, de la nature et des sites.(49)
+a) entraîne des mesures disproportionnées en fonction de leur coût ou de leur utilité;
+b) se heurte à des obstacles techniques trop importants;
+c) est incompatible avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine bâti;
+d) est de nature à compromettre les qualités d'usage ou spatiale d'un logement, alors que son utilisation par des
+personnes en situation de handicap demeure possible.
+Les demandes de dérogation doivent être motivées.(70)
+
 Art. 110 Exploitations rurales
 1 Les étables et écuries, les clapiers, les poulaillers et les constructions assimilées peuvent être autorisés en 4e zone rurale.
 2 Les porcheries ne peuvent être autorisées qu’en zone agricole, sous réserve des dispositions applicables en matière de
@@ -1336,9 +1339,9 @@ pour les bâtiments existants, telles notamment l’isolation des embrasures et 
 Art. 114 Transformation et rénovation d’immeubles existants
 En cas de transformation ou de rénovation importante d’un immeuble existant, des mesures visant à économiser l’énergie
 doivent être prises, lorsque leur coût n’est pas disproportionné par rapport au résultat obtenu.
+
 Art. 114A(44)Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de
-
 surface.
 2 L'alinéa 1 n'est pas applicable si les constructions bénéficient de rapports de surface augmentés en raison de la
 
@@ -1416,7 +1419,6 @@ Art. 126 Locaux d’habitation
 2 Les locaux destinés à l’habitation de nuit doivent avoir un volume d’air de 15 m3 au moins et être pourvus d’une fenêtre
 
 d’une surface de 1 m2 au moins.
-
 3 Il est interdit de louer, de sous-louer ou d’utiliser pour l’habitation des alcôves qui sont séparées des locaux dont elles
 dépendent par une porte ou par tout autre dispositif.
 
@@ -1493,8 +1495,8 @@ entrepris sans autorisation mais que les travaux sont conformes aux prescription
 
 des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et
 l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation, au sens de l'article 7, non
-
 conforme à la réalité.(43)
+
 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom
 
 collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir
@@ -1573,10 +1575,10 @@ en général
 
 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être
 déférée au Tribunal administratif de première instance(48); l’article 150 est réservé.
+
 de la commune
 
 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en
-
 procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation.
 des associations
 
@@ -1654,6 +1656,7 @@ pour les recherches d’archives ayant trait aux autorisations de construire.
 
 Art. 155 Clause abrogatoire
 La loi sur les constructions et les installations diverses, du 25 mars 1961, est abrogée.
+
 Art. 156(49) Dispositions transitoires
 
 Modification du 28 janvier 2011
@@ -1664,7 +1667,11 @@ entrée en vigueur.
 Modifications du 24 janvier 2014
 
 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24
+
 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57)
+Modifications du 1er novembre 2018
+3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en
+vigueur.(70)
 
 Intitulé
 
@@ -2122,3 +2129,10 @@ ACST/3/2018)
 05.03.2018
 
 05.03.2018
+
+70. n. : 156/3;
+n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
+
+01.11.2018
+
+19.01.2019
