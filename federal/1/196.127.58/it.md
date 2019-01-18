@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto della Tunisia (O-Tunisia)"
 lang: "it"
-version: "2018-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20180221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20180221-it-pdf-a.pdf"
+version: "2019-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20190119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20190119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto della Tunisia
 (O-Tunisia)
-del 25 maggio 2016 (Stato 21 febbraio 2018)
+del 25 maggio 2016 (Stato 19 gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -73,19 +73,22 @@ Entrata in vigore e validità
 18 gennaio 2017.
 2 La validità della presente ordinanza è prorogata fino al 18 gennaio 2018.2
 3 La validità della presente ordinanza è prorogata fino al 18 gennaio 2019.3
+4 La validità della presente ordinanza è prorogata fino al 18 gennaio 2020.4
 
 2
 3
+4
 
 2
 
 Introdotto dal n. I dell’O del 9 dic. 2016, in vigore il 19 gen. 2017 (RU 2016 4821).
 Introdotto dal n. I dell’O del 20 dic. 2017, in vigore il 19 gen. 2018 (RU 2018 5).
+Introdotto dal n. I dell’O del 19 dic. 2018, in vigore il 19 gen. 2019 (RU 2019 11).
 
 O-Tunisia
 
 196.127.58
-Allegato4
+Allegato5
 (art. 1)
 
 Persone politicamente esposte all’estero e persone a loro vicine i
@@ -97,8 +100,7 @@ di nazionalità tunisina, nato il 3 settembre 1936 a
 Hammam-Sousse, ex presidente, figlio di Selma
 HASSEN, coniugato con Leïla TRABELSI
 
-Leïla Bent Mohamed ben
-Rhouma TRABELSI
+Leïla Bent Mohamed ben Rhouma TRABELSI
 
 di nazionalità tunisina, nata il 24 ottobre 1956 a Tunisi,
 figlia di Saida DHERIF, coniugata con Zine El Abidine
@@ -111,12 +113,9 @@ di nazionalità tunisina, nato il 2 dicembre 1981 a Tunisi,
 figlio di Naïma BOUTIBA, coniugato con Nesrine BEN
 ALI
 
-Belhassen Ben Mohamed ben
-Rhouma TRABELSI
-
-di nazionalità tunisina, nato il 5 novembre 1962
+Belhassen Ben Mohamed ben Rhou- di nazionalità tunisina, nato il 5 novembre 1962
+ma TRABELSI
 a Tunisi, figlio di Saida DHRIF
-
 Mohamed Montassar Ben kebaier
 Ben Mohamed MEHREZI
 
@@ -142,8 +141,7 @@ Sirine bent Zine El Abidine ben
 Hadj Hamda BEN ALI
 
 di nazionalità tunisina, nata il 21 agosto 1971 al Bardo,
-figlia di Naïma KEFI, coniugata con Mohamed
-Marouane MABROUK
+figlia di Naïma KEFI, coniugata con Mohamed Marouane MABROUK
 
 Mohamed Marouane ben Ali ben
 Mohamed MABROUK
@@ -151,14 +149,13 @@ Mohamed MABROUK
 di nazionalità tunisina, nato l’11 marzo 1972 a Tunisi,
 figlio di Jaouida BEJI, coniugato con Sirine BEN ALI
 
-Slim ben Mohamed Salah ben
-Ahmed ZARROUK
+Slim ben Mohamed Salah ben Ahmed ZARROUK
 
 di nazionalità tunisina, nato il 13 agosto 1960 a Tunisi,
 figlio di Meherzia GHEDIRA, coniugato con Ghazoua
 BEN ALI
 
-4
+5
 
 Aggiornato dai n. I delle O del DFAE del 21 dic. 2016 (RU 2017 1) e del 16 gen. 2018,
 in vigore dal 21 feb. 2018 (RU 2018 559).
