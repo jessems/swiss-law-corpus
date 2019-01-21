@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.112"
 title: "Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1592/show_as_json"
+version: "2019-01-22"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.112/versions/1634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons
 
-vom 21.11.2000 (Stand 01.01.2019)
+vom 21.11.2000 (Stand 22.01.2019)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -54,7 +54,7 @@ beschliesst:
 - a) die Versicherung der Objekte;
 - b) den Einzug der Miet- und Pachtzinse sowie der Gebühren;
 - c) die Führung einer Datenbank der Immobilien (inkl. der darauf lastenden dinglichen und obligatorischen Rechte und Pflichten) und der Konzessionen.
-- d) das Bereitstellen der Vertragsgrundlagen für die Departemente mit Ausnahme der Pachtgrundlagen, welche beim Landeshauptmannamt bezogen werden können.
+- d) \* das Bereitstellen der Vertragsgrundlagen für die Departemente mit Ausnahme der Pachtgrundlagen, welche beim Land- und Forstwirtschaftsdepartement bezogen werden können.
 
 ###### Art. 6
 
@@ -74,6 +74,7 @@ cGS -
 | 01.07.2003 | 01.07.2003 | Ingress | geändert | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
 | 18.12.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | -- |
+| 22.01.2019 | 22.01.2019 | Art. 5 Abs. 1, d) | geändert | 2019-2 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -82,4 +83,5 @@ cGS -
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | - |
 | Ingress | 01.07.2003 | 01.07.2003 | geändert | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 5 Abs. 1, d) | 22.01.2019 | 22.01.2019 | geändert | 2019-2 |
 | Art. 6 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | -- |
