@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.112"
 title: "Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/4969/de"
+version: "2019-01-22"
+source: "https://www.lexfind.ch/tolv/4971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1354"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Zuständigkeiten bei den Immobilien und
 Konzessionen des Kantons
-vom 21. November 2000 (Stand 1. Januar 2019)
+vom 21. November 2000 (Stand 22. Januar 2019)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -76,15 +76,14 @@ Das Finanzdepartement ist zuständig für:
 a)
 b)
 c)
-d)
+d) *
 
 die Versicherung der Objekte;
 den Einzug der Miet- und Pachtzinse sowie der Gebühren;
 die Führung einer Datenbank der Immobilien (inkl. der darauf lastenden dinglichen und obligatorischen Rechte und Pflichten) und der
 Konzessionen.
 das Bereitstellen der Vertragsgrundlagen für die Departemente mit
-Ausnahme der Pachtgrundlagen, welche beim Landeshauptmannamt
-bezogen werden können.
+Ausnahme der Pachtgrundlagen, welche beim Land- und Forstwirtschaftsdepartement bezogen werden können.
 
 Art. 6
 Den Reinigungsdienst der Objekte, mit Ausnahme des Gymnasiums, des
@@ -155,6 +154,16 @@ geändert
 
 --
 
+22.01.2019
+
+22.01.2019
+
+Art. 5 Abs. 1, d)
+
+geändert
+
+2019-2
+
 3
 
 172.112
@@ -201,6 +210,16 @@ Ingress
 geändert
 
 -
+
+Art. 5 Abs. 1, d)
+
+22.01.2019
+
+22.01.2019
+
+geändert
+
+2019-2
 
 Art. 6 Abs. 1
 
