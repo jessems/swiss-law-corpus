@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/4445/de"
+version: "2019-01-22"
+source: "https://www.lexfind.ch/tolv/4449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. Januar 2018)
+vom 3. April 2001 (Stand 22. Januar 2019)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -227,6 +227,14 @@ Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
 3
 
 172.111
+4
+
+Verbindungsdepartement für: *
+
+a)
+
+Appenzeller Kantonalbank
+
 Art. 5 *
 1
 
@@ -289,10 +297,6 @@ a)
 b)
 c)
 d)
-e)
-f)
-g)
-h)
 4
 
 Gesundheits- und Sozialdepartement
@@ -313,12 +317,12 @@ Departementssekretariat
 Strassenverkehrsamt
 Kantonspolizei
 Verwaltungspolizei
-Amt für Ausländerfragen
-Kreiskommando
-Zivilstandsamt
-Amt für Zivilschutz
 
 Kanton Appenzell Innerrhoden
+e)
+f) *
+g)
+h) *
 i) *
 j)
 k)
@@ -338,6 +342,10 @@ a)
 b)
 4
 
+Amt für Ausländerfragen
+Amt für Militär
+Zivilstandsamt
+Amt für Bevölkerungsschutz
 Eichamt
 Gerichtskanzlei
 Jugendanwaltschaft
@@ -372,7 +380,7 @@ Land- und Forstwirtschaftsdepartement
 Amtsstellen:
 
 a)
-b)
+b) *
 c)
 d)
 e)
@@ -383,7 +391,7 @@ g)
 172.111
 
 Departementssekretariat
-Landeshauptmannamt
+…
 Landwirtschaftsamt
 Vermessungsamt
 Oberforstamt
@@ -394,20 +402,20 @@ Kommissionen:
 
 a)
 b)
-c)
-d)
-e)
 
 Aufsichtskommission für die landwirtschaftliche Berufsbildung
 Bodenrechtskommission
-Landwirtschaftskommission
-Kommission für Hilfen und Beiträge
-Fondskommission für die Unterstützung der Wasserversorgungen
-
 5
 
 172.111
+c)
+d)
+e)
 3
+
+Landwirtschaftskommission
+Kommission für Hilfen und Beiträge
+Fondskommission für die Unterstützung der Wasserversorgungen
 
 Weitere Aufgaben:
 
@@ -462,10 +470,6 @@ Amtsstellen: *
 a)
 b)
 c)
-d)
-e)
-f)
-
 6
 
 Volkswirtschaftsdepartement
@@ -488,14 +492,18 @@ Kanton Appenzell Innerrhoden
 Sekretariat
 Rechtsdienst
 Weibeldienst und Materialzentrale
-Kommunikationsstelle
-Landesarchiv
-Kantonsbibliothek
 
 Kanton Appenzell Innerrhoden
+d)
+e)
+f)
 2
 
 172.111
+
+Kommunikationsstelle
+Landesarchiv
+Kantonsbibliothek
 
 Kommissionen:
 
@@ -954,6 +962,46 @@ geändert
 
 --
 
+22.01.2019
+
+22.01.2019
+
+Art. 4 Abs. 4
+
+eingefügt
+
+1-2019
+
+22.01.2019
+
+22.01.2019
+
+Art. 6 Abs. 1, f)
+
+geändert
+
+1-2019
+
+22.01.2019
+
+22.01.2019
+
+Art. 6 Abs. 1, h)
+
+geändert
+
+1-2019
+
+22.01.2019
+
+22.01.2019
+
+Art. 7 Abs. 1, b)
+
+aufgehoben
+
+1-2019
+
 9
 
 172.111
@@ -1171,6 +1219,16 @@ geändert
 
 -
 
+Art. 4 Abs. 4
+
+22.01.2019
+
+22.01.2019
+
+eingefügt
+
+1-2019
+
 Art. 5
 
 03.05.2011
@@ -1271,16 +1329,6 @@ geändert
 
 -
 
-Art. 6
-
-03.05.2011
-
-03.05.2011
-
-geändert
-
--
-
 10
 
 172.111
@@ -1295,6 +1343,36 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 6
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 6 Abs. 1, f)
+
+22.01.2019
+
+22.01.2019
+
+geändert
+
+1-2019
+
+Art. 6 Abs. 1, h)
+
+22.01.2019
+
+22.01.2019
+
+geändert
+
+1-2019
 
 Art. 6 Abs. 1, i)
 
@@ -1345,6 +1423,16 @@ Art. 7
 geändert
 
 -
+
+Art. 7 Abs. 1, b)
+
+22.01.2019
+
+22.01.2019
+
+aufgehoben
+
+1-2019
 
 Art. 8
 
