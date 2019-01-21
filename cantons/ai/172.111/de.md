@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1593/show_as_json"
+version: "2019-01-22"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.01.2018)
+vom 03.04.2001 (Stand 22.01.2019)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -121,6 +121,10 @@ beschliesst:
 
 - a) \* Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
 
+<sup>4</sup> Verbindungsdepartement für: \*
+
+- a) Appenzeller Kantonalbank
+
 ###### Art. 5 \* Gesundheits- und Sozialdepartement
 
 <sup>1</sup> Amtsstellen: \*
@@ -164,9 +168,9 @@ beschliesst:
 - c) Kantonspolizei
 - d) Verwaltungspolizei
 - e) Amt für Ausländerfragen
-- f) Kreiskommando
+- f) \* Amt für Militär
 - g) Zivilstandsamt
-- h) Amt für Zivilschutz
+- h) \* Amt für Bevölkerungsschutz
 - i) \* Eichamt
 - j) Gerichtskanzlei
 - k) Jugendanwaltschaft
@@ -196,7 +200,7 @@ beschliesst:
 <sup>1</sup> Amtsstellen:
 
 - a) Departementssekretariat
-- b) Landeshauptmannamt
+- b) \* …
 - c) Landwirtschaftsamt
 - d) Vermessungsamt
 - e) Oberforstamt
@@ -310,6 +314,10 @@ cGS -
 | 05.12.2017 | 01.01.2018 | Art. 5 Abs. 2, c) | aufgehoben | -- |
 | 05.12.2017 | 01.01.2018 | Art. 5 Abs. 2, e) | geändert | -- |
 | 05.12.2017 | 01.01.2018 | Art. 5 Abs. 4, a) | geändert | -- |
+| 22.01.2019 | 22.01.2019 | Art. 4 Abs. 4 | eingefügt | 1-2019 |
+| 22.01.2019 | 22.01.2019 | Art. 6 Abs. 1, f) | geändert | 1-2019 |
+| 22.01.2019 | 22.01.2019 | Art. 6 Abs. 1, h) | geändert | 1-2019 |
+| 22.01.2019 | 22.01.2019 | Art. 7 Abs. 1, b) | aufgehoben | 1-2019 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -335,6 +343,7 @@ cGS -
 | Art. 3 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | - |
 | Art. 4 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 4 Abs. 3, a) | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 4 Abs. 4 | 22.01.2019 | 22.01.2019 | eingefügt | 1-2019 |
 | Art. 5 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 5 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 5 Abs. 1, f) | 01.12.2015 | 01.01.2016 | geändert | - |
@@ -346,11 +355,14 @@ cGS -
 | Art. 5 Abs. 5, b) | 01.12.2015 | 01.01.2016 | geändert | - |
 | Art. 6 | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 6 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 6 Abs. 1, f) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
+| Art. 6 Abs. 1, h) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
 | Art. 6 Abs. 1, i) | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 6 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
 | Art. 6 Abs. 4 | 29.01.2013 | 25.03.2013 | eingefügt | - |
 | Art. 6 Abs. 4, b) | 05.12.2017 | 01.01.2018 | eingefügt | - |
 | Art. 7 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 7 Abs. 1, b) | 22.01.2019 | 22.01.2019 | aufgehoben | 1-2019 |
 | Art. 8 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
