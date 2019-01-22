@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-fr-pdf-a.pdf"
+version: "2019-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er décembre 2018)
+du 18 novembre 2015 (Etat le 23 janvier 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -246,17 +246,16 @@ Directive
 5
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
-du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
-(RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701),
-du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017
-(RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679),
-du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du 16 août 2017
-(RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507),
-du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du 24 avr. 2018
-(RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793),
-du 2 août 2018 (RO 2018 2841), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018
-(RO 2018 3317), du 8 nov. 2018 (RO 2018 3909) et du 29 nov. 2018, en vigueur depuis
-le 1er déc. 2018 (RO 2018 4291).
+du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
+(RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697),
+du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
+(RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969),
+du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
+(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
+du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018
+(RO 2018 2793), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018 (RO 2018 3317),
+du 8 nov. 2018 (RO 2018 3909), du 29 nov. 2018 (RO 2018 4291) et du 21 janv. 2019, en
+vigueur depuis le 23 janv. 2019 (RO 2019 347).
 
 4
 
@@ -330,8 +329,8 @@ Règlement (CE) no 178/2002 du Parlement européen et du Conseil du
 28 janvier 2002 établissant les principes généraux et les prescriptions
 générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la
 sécurité des denrées alimentaires, JO L 31 du 1.2.2002, p. 1; modifié
-en dernier lieu par le règlement (UE) no 652/2014, JO L 189 du
-27.6.2014, p. 1
+en dernier lieu par le règlement (UE) 2017/228, JO L 35 du 10.2.2017,
+p. 10.
 
 15. Décision
 2002/805/CE
@@ -457,8 +456,8 @@ no 853/2004
 Règlement (CE) no 853/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux
 denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55;
-modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du
-12.3.2016, p. 22.
+modifié en dernier lieu par le règlement (UE) 2017/1981, JO L 285 du
+1.11.2017, p. 10.
 
 30. Règlement (CE)
 no 854/2004
@@ -467,8 +466,8 @@ Règlement (CE) no 854/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant les règles spécifiques d’organisation des contrôles
 officiels concernant les produits d’origine animale destinés à la
 consommation humaine, JO L 139 du 30.4.2004, p. 206 ; modifié en
-dernier lieu par le règlement (UE) 2015/2285, JO L 323 du 9.12.2015,
-p. 2.
+dernier lieu par le règlement (UE) 2017/1979, JO L 285 du 1.11.2017,
+p. 6.
 
 30a.Règlement (CE)
 no 1/2005
@@ -509,8 +508,7 @@ règlements (CE) no 854/2004 du Parlement européen et du Conseil et
 dérogation au règlement (CE) no 852/2004 du Parlement européen et
 du Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu
-par le règlement d’exécution (UE) 2016/759, JO L 126 du 14.5.2016,
-p. 13.
+par le règlement (UE) 2017/1980, JO L 285 du 1.11.2017, p. 8.
 
 7
 
@@ -809,7 +807,7 @@ Décision 2011/163/UE de la Commission du 16 mars 2011 relative
 à l’approbation des plans soumis par les pays tiers conformément
 à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2018/1067, JO L 192 du 30.7.2018, p. 36.
+2019/64, JO L 13 du 16.1.2019, p. 2.
 
 66. Décision
 d’exécution

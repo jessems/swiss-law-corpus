@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-it-pdf-a.pdf"
+version: "2019-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° dicembre 2018)
+del 18 novembre 2015 (Stato 23 gennaio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -66,7 +66,7 @@ da cova se hanno ricevuto un vaccino vivo.
 
 RU 2015 5251
 1
-RS 916.443.10
+RS 916.443.100
 
 1
 
@@ -239,16 +239,16 @@ Direttiva
 5
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
-2016 1661), dell’11 ott. 2016 (RU 2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31
-ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 2017
-471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017 1679), del 27 giu. 2017
-(RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago. 2017 (RU 2017 4039), del
-28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU
-2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018 (RU 2018 1659), del 16 mag.
-2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 2 ago. 2018 (RU 2018
-2841), del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317), dell’8 nov.
-2018 (RU 2018 3909) e del 29 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4291).
+14 gen. 2016 (RU 2016 55), del 27 mag. 2016 (RU 2016 1661), dell’11 ott. 2016 (RU
+2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 30
+gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017
+1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago.
+2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017
+6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018
+(RU 2018 1659), del 16 mag. 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793),
+del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317), dell’8 nov. 2018 (RU
+2018 3909), del 29 nov. 2018 (RU 2018 4291) e del 21 gen. 2019, in vigore dal 23 gen.
+2019 (RU 2019 347).
 
 4
 
@@ -325,7 +325,7 @@ glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
 sicurezza alimentare e fissa procedure nel campo della sicurezza
 alimentare, GU L 31 del 1.2.2002, pag. 1; modificato da ultimo dal
-regolamento (UE) n. 652/2014, GU L 189 del 27.6.2014, pag. 1.
+regolamento (UE) 2017/228, GU L 35 del 10.2.2017, pag. 10.
 15. Decisione
 2002/805/CE
 
@@ -442,13 +442,13 @@ n. 853/2004
 Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
 materia di igiene per gli alimenti di origine animale, GU L 139 del
 30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE)
-2016/355, GU L 67 del 12.3.2016, pag. 22.
+2017/1981, GU L 285 dell’1.11.2017, pag. 10.
 30. Regolamento (CE) Regolamento (CE) n. 854/2004 del Parlamento europeo e del Consin. 854/2004
 glio, del 29 aprile 2004, che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sui prodotti di origine animale
 destinati al consumo umano, GU L 139 del 30.4.2004, pag. 206;
-modificato da ultimo dal regolamento (UE) 2015/2285, GU L 323
-del 9.12.2015, pag. 2.
+modificato da ultimo dal regolamento (UE) 2017/1979, GU L 285
+dell’1.11.2017, pag. 6.
 30a. Regolamento (CE) Regolamento (CE) n. 1/2005 del Consiglio, del 22 dicembre 2004,
 n. 1/2005
 sulla protezione degli animali durante il trasporto e le operazioni
@@ -479,7 +479,8 @@ norma dei regolamenti del Parlamento europeo e del Consiglio (CE)
 n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE)
 n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei
 regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del
-22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2016/759, GU L 126 del 14.5.2016, pag. 13.
+22.12.2005, pag. 27; modificato da ultimo dal regolamento (UE)
+2017/1980, GU L 285 dell’1.11.2017, pag. 8.
 35. Decisione
 2006/168/CE
 
@@ -764,7 +765,7 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2018/1067, GU L 192 del 30.7.2018, pag. 36.
+(UE) 2019/64, GU L 13 del 16.1.2019, pag. 2.
 
 66. Decisione di
 esecuzione
