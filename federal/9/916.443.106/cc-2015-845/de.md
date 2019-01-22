@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20181201-de-pdf-a.pdf"
+version: "2019-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Dezember 2018)
+vom 18. November 2015 (Stand am 23. Januar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -238,17 +238,16 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016
-(AS 2016 1661), vom 11. Okt. 2016 (AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701),
-vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017 (AS 2017 107), vom 30. Jan. 2017
-(AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679),
-vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom
-16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017
-(AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom
-24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018
-(AS 2018 2793), vom 2. Aug. 2018 (AS 2018 2841), vom 23. Aug. 2018 (AS 2018 3043),
-vom 3. Okt. 2018 (AS 2018 3317), vom 8. Nov. 2018 (AS 2018 3909) und vom
-29. Nov. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4291).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
+(AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
+vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017
+(AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
+vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
+27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
+(AS 2018 997), vom 24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863),
+vom 25. Juli 2018 (AS 2018 2793), vom 23. Aug. 2018 (AS 2018 3043), vom
+3. Okt. 2018 (AS 2018 3317), vom 8. Nov. 2018 (AS 2018 3909), vom 29. Nov. 2018
+(AS 2018 4291) und vom 21. Jan. 2019, in Kraft seit 23. Febr. 2019 (AS 2019 347).
 
 4
 
@@ -328,8 +327,8 @@ Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des
 Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der
 Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung
 von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom 1.2.2002,
-S. 1; zuletzt geändert durch Verordnung (EU) Nr. 652/2014,
-ABl. L 189 vom 27.6.2014, S. 1.
+S. 1; zuletzt geändert durch Verordnung (EU) 2017/228, ABl. L 35
+vom 10.2.2017, S. 10.
 
 15. Entscheidung
 2002/805/EG
@@ -453,19 +452,19 @@ Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 Nr. 853/2004
 
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des
-Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für
+Rates vom 29. April 2004 mit spezifischen Hygienevor-schriften für
 Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55;
-zuletzt geändert durch Verordnung (EU) 2016/355, ABl. L 67 vom
-12.3.2016, S. 22.
+zuletzt geändert durch Verordnung (EU) 2017/1981, ABl. L 285 vom
+1.11.2017, S. 10.
 
 30. Verordnung (EG)
 Nr. 854/2004
 
-Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des
-Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für
-die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs, ABl. L 139 vom 30.4.2004,
-S. 206; zuletzt geändert durch Verordnung (EU) 2015/2285,
-ABl. L 323 vom 9.12.2015, S. 2.
+Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und
+des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften
+für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs, ABl. L 139 vom
+30.4.2004, S. 206; zuletzt geändert durch Verordnung (EU)
+2017/1979, ABl. L 285 vom 1.11.2017, S. 6.
 
 30a.Verordnung (EG)
 Nr. 1/2005
@@ -516,8 +515,8 @@ des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von
 der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und
 des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004
 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27; zuletzt
-geändert durch Durchführungsverordnung (EU) 2016/759, ABl. L 126
-vom 14.5.2016, S. 13.
+geändert durch Verordnung (EU) 2017/1980, ABl. L 285 vom
+1.11.2017, S. 8.
 
 35. Entscheidung
 2006/168/EG
@@ -811,8 +810,8 @@ vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU)
-2018/1067, ABl. L 192 vom 30.7.2018, S. 36.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/64,
+ABl. L 13 vom 16.1.2019, S. 2.
 
 66. Durchführungsbeschluss
 2011/630/EU
