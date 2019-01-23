@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2018-02-08"
-source: "https://www.lexfind.ch/tolv/21112/de"
+version: "2019-01-24"
+source: "https://www.lexfind.ch/tolv/21113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,14 +14,12 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 8. Februar 2018)
+Vom 26. März 2003 (Stand 24. Januar 2019)
 Der Einwohnerrat Riehen,
-beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
-und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
-April 2000 2), § 9 Abs. 1 Ziff. 5 des Gemeindegesetzes vom 17. Oktober
-1984 3) sowie § 21 Abs. 3 lit. b und § 34 Abs. 1 der Gemeindeordnung
-der Einwohnergemeinde Riehen vom 27. Februar 2002 4) folgende
-Ordnung:
+beschliesst auf Antrag des Gemeinderats und gestützt auf § 2
+Abs. 1 und 2 des Gesetzes über die direkten Steuern (Steuergesetz)
+vom 12. April 2000 2), § 9 Abs. 1 Ziff. 5 des Gemeindegesetzes vom 17.
+Oktober 1984 3) sowie § 21 Abs. 3 lit. b und § 34 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 4) folgende Ordnung:
 
 A. Allgemeine Bestimmungen
 § 1
@@ -47,10 +45,9 @@ Das Steuergesetz und die darauf erlassenen Verordnungen sind sinngemäss anwendb
 Reglemente nichts anderes vorschreiben.
 2
 Wo das Steuergesetz Kompetenzen an den Regierungsrat delegiert,
-ist im Rahmen der Riehener Steuerhoheit der Gemeinderat zuständig,
-soweit diese Ordnung und die darauf erlassenen Reglemente nichts
-anderes vorschreiben. Solange der Gemeinderat diese Kompetenzen
-nicht wahrnimmt, sind die Verordnungen und Beschlüsse des Regierungsrats sinngemäss anwendbar.
+ist im Rahmen der Riehener Steuerhoheit der Gemeinderat zuständig, soweit diese Ordnung und die darauf erlassenen Reglemente
+nichts anderes vorschreiben. Solange der Gemeinderat diese Kompetenzen nicht wahrnimmt, sind die Verordnungen und Beschlüsse des
+Regierungsrats sinngemäss anwendbar.
 3
 Wo das Steuergesetz Kompetenzen an die Steuerverwaltung delegiert, ist im Rahmen der Riehener Steuerhoheit die Gemeindeverwaltung zuständig, soweit diese Ordnung und die darauf erlassenen Reglemente nichts anderes vorschreiben.
 1
@@ -108,27 +105,25 @@ Riehen oder des Kantons Basel-Stadt dienen, kann der Gemeinderat
 Steuererleichterungen für das Gründungsjahr oder das Jahr der Sitzverlegung und die neun folgenden Jahre gewähren.
 2
 Der Gemeinderat setzt in seinem Entscheid die Bedingungen der
-Steuererleichterungen fest. Er kann die Steuererleichterungen auf den
-Zeitpunkt der Gewährung widerrufen, wenn diese Bedingungen nicht
-eingehalten werden.
+Steuererleichterungen fest. Er kann die Steuererleichterungen auf
+den Zeitpunkt der Gewährung widerrufen, wenn diese Bedingungen
+nicht eingehalten werden.
 3
 Gegen den Entscheid des Gemeinderats kann Rekurs an den Regierungsrat erhoben werden.
 1
 
 2. Steuerbare Einkünfte
 § 7 7)
-Die Ermittlung des steuerbaren Einkommens und Vermögens richtet
-sich nach den §§ 17–35 bzw. den §§ 45–48 des Steuergesetzes.
+Die Ermittlung des steuerbaren Einkommens und Vermögens richtet sich nach den §§ 17–35 bzw. den §§ 45–48 des Steuergesetzes.
 1
 
+Titel I. in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008),
+bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+7)
+§ 7 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 6)
 
-7)
-
 2
-
-Titel I. in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008), be züglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 7 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 
 RiE 640.100
 
@@ -179,22 +174,19 @@ Veranlagung der kantonalen Steuer massgebend. 13)
 1
 
 § 8 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+9)
 § 9 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
 bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 10)
 § 9 Abs. 2 in der Fassung des ERB vom 27. 8. 2008 (wirksam seit 3. 11. 2008);
-bezüglich Übergangsbestimmung und Steuerfuss siehe Anhang, Ziff. 2. und 3.
+bezüglich Übergangsbestimmung und Steuerfuss siehe Anhang, Ziff. 2. und
+3.
 11)
 § 9 Abs. 3 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
 bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 12)
-§ 10 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); be züglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-13)
-§ 11 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
-bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 10 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 8)
-
-9)
 
 3
 
@@ -256,11 +248,13 @@ Steuergesetzes.
 sich nach den §§ 173–176 des Steuergesetzes.
 1
 
+§ 11 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1.
+2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 14)
+§ 12 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+13)
 
 4
-
-§ 12 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); be züglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 
 RiE 640.100
 
@@ -331,13 +325,13 @@ Vorauszahlungen
 Die Gemeindeverwaltung lädt zu Vorauszahlungen an die Einkommenssteuer und die Vermögenssteuer ein.
 1
 
-§ 18 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
-bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 18 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1.
+2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 § 19 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 17)
 Für die Zinssätze siehe Anhang, Ziff. 4.
 18)
-§ 24 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); be züglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 24 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 15)
 
 16)
@@ -396,13 +390,13 @@ Ein für die Kantonssteuer eingeleitetes Steuerstrafverfahren gilt
 auch für die kommunalen Steuern als eingeleitet. 21)
 1
 
-§ 25 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
-bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
-§ 27 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
-bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 25 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1.
+2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 27 Abs. 1 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1.
+2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 21)
-§ 29 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008);
-bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
+§ 29 Abs. 2 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1.
+2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 19)
 
 20)
@@ -498,10 +492,6 @@ Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode
 
 3. Fussnote zu § 9 Abs. 2, Steuerfuss
 § 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt festgelegt:
-– für das Fälligkeits- und Veranlagungsjahr 2017 (= Steuerperiode 2016)
-für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
-43% der vollen Kantonssteuer (ERB vom 16. 12. 2015, KtBl 2015 II
-2460);
 – für das Fälligkeits- und Veranlagungsjahr 2018 (= Steuerperiode 2017)
 für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
 47% der vollen Kantonssteuer (ERB vom 21. 12. 2016, KtBl 2016 II
@@ -510,6 +500,10 @@ für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
 für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
 47% der vollen Kantonssteuer (ERB vom 20. 12. 2017, KtBl 2017 II
 2479).
+– für das Fälligkeits- und Veranlagungsjahr 2020 (= Steuerperiode 2019)
+für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
+47% der vollen Kantonssteuer (ERB vom 12. 12. 2018, KtBl 2018 II
+2223).
 
 1
 
@@ -519,11 +513,11 @@ Riehen: Einwohnergemeinde
 
 4. Fussnote zu § 23, Vergütungs- und Belastungszinssatz
 § 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-– für 2016 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
-8. 12. 2015, KtBl 2015 II 2390);
 – für 2017 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
 29. 11. 2016, KtBl 2016 II 2285).
 – für 2018 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom
 5. 12. 2017, KtBl 2017 II 2324).
+– für 2019 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom
+11. 12. 2018, KtBl 2018 II 2223).
 
 2
