@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.350"
 title: "Arrêté concernant les expériences pédagogiques dans les écoles publiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62375/fr"
+version: "2019-01-25"
+source: "https://www.lexfind.ch/tolv/62377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11789"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ décembre
 1973
 
 Arrêté
-concernant les expériences pédagogiques
-dans les écoles publiques
+concernant les expériences pédagogiques dans les écoles
+publiques
 
 Etat au
-er
-1 août 2013
+25 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
@@ -57,24 +56,20 @@ A cet effet, il énonce la procédure que les autorités scolaires doivent suivr
 pour obtenir l'autorisation d'organiser de telles expériences.
 Initiative
 
-Art. 35) L'initiative peut émaner du Département de l'éducation et de la famille
-(ci-après: le département), de commissions scolaires, de directions d'école ou
-de membres du corps enseignant.
+Art. 35) L'initiative peut émaner du Département de l'éducation et de la
+famille6) (ci-après: le département), des autorités scolaires communales et
+intercommunales ou de membres du corps enseignant.
 
 RLN V 521
-1)
-RSN 410.10; actuellement L du 28 mars 1984
-2)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-3)
-RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
-4)
-RSN 410.180
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+1) RSN 410.10; actuellement L du 28 mars 1984
+2) RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+3) RLN I 694; actuellement L du 22 février 2005 (RSN 414.10). Teneur selon A du 21 janvier
+2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+4) RSN 410.180
+5) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -95,11 +90,11 @@ des études ou troubler l'activité des classes ne sont pas autorisées.
 
 Procédure
 
-Art. 66) 1Les propositions d'expériences doivent être transmises pour examen
-au département, munies, s'il y a lieu, des préavis de la commission scolaire et
-de la direction d'école; ces demandes sont adressées jusqu'au 31 octobre de
-l'exercice civil précédant l'année scolaire au cours de laquelle il est prévu de
-procéder à l'expérience.
+Art. 67) 1Les propositions d'expériences doivent être transmises pour examen
+au département, munies, s'il y a lieu, des préavis des autorités scolaires
+communales et intercommunales; ces demandes sont adressées jusqu'au 31
+octobre de l'exercice civil précédant l'année scolaire au cours de laquelle il est
+prévu de procéder à l'expérience.
 2
 
 Les propositions mentionnent le but et la durée de l'expérience, les classes
@@ -109,7 +104,7 @@ les modalités financières de l'opération.
 Conditions de
 réalisation
 
-Art. 77) 1Après avoir consulté les organes intéressés, le département fixe les
+Art. 78) 1Après avoir consulté les organes intéressés, le département fixe les
 conditions de réalisation et d'évaluation de l'expérience.
 2
 
@@ -122,21 +117,21 @@ professionnelle.
 Contrôle des
 expériences
 
-Art. 88) 1Le département peut confier le contrôle d'une expérience à la
-direction de l'école, voire à la commission scolaire si la réforme envisagée a
-des incidences sur la gestion de l'école.
+Art. 89) 1Le département peut confier le contrôle d'une expérience à l’autorité
+scolaire communale et intercommunale si la réforme envisagée a des
+incidences sur la gestion de l'école.
 2
 
 Il peut également désigner des experts chargés d'apprécier en tout temps le
 déroulement de l'expérience.
 Rapport
 
-Art. 99) 1A la fin de l'année scolaire ou plus tôt s'il l'estime nécessaire,
+Art. 910) 1A la fin de l'année scolaire ou plus tôt s'il l'estime nécessaire,
 l'organe de contrôle désigné rend compte au département du déroulement de
 l'expérience et présente ses conclusions.
 2
-La commission scolaire est dans tous les cas informée des conclusions du
-rapport, au sujet duquel elle peut se prononcer.
+L’autorité scolaire communale et intercommunale est dans tous les cas
+informée des conclusions du rapport, au sujet duquel elle peut se prononcer.
 
 Intervention
 financière
@@ -147,20 +142,18 @@ habituelles relatives au subventionnement des écoles publiques par l'Etat.
 Entrée en vigueur
 et publication
 
-Art. 1110) Le département est chargé de l'application du présent arrêté, qui
+Art. 1111) Le département est chargé de l'application du présent arrêté, qui
 entre immédiatement en vigueur. Il sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
-
-6)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 21 janvier 2019 (FO 2019 N° 4)
+avec effet au 25 janvier 2019
+8) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 21 janvier 2019 (FO 2019 N° 4)
+avec effet au 25 janvier 2019
+10) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 21 janvier 2019 (FO 2019 N° 4)
+avec effet au 25 janvier 2019
+11) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 2
