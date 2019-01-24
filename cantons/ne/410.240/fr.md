@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.240"
 title: "Arrêté concernant la fréquentation de l'école obligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56903/fr"
+version: "2019-01-25"
+source: "https://www.lexfind.ch/tolv/56904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10772"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant la fréquentation de l'école obligatoire
 
 Etat au
-er
-1 août 2013
+25 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -28,35 +27,31 @@ sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
 
-Article premier 1Les commissions et comités scolaires assument
-responsabilité générale de la fréquentation scolaire des élèves.
-
-la
-
+Article premier3) 1Les autorités scolaires communales ou intercommunales
+assument la responsabilité générale de la fréquentation scolaire des élèves.
 2
 
 Les directeurs d'écoles et les membres du personnel enseignant assurent le
 contrôle des absences conformément aux dispositions du règlement de
 discipline scolaire.
-Art. 2 Le maître de classe est tenu de signaler toute absence injustifiée à la
-commission scolaire ou à la direction d'école.
+Art. 24) Le maître de classe est tenu de signaler toute absence injustifiée à
+l’autorité scolaire communale ou intercommunale.
 Art. 3 Des retards répétés peuvent être considérés comme des absences
 injustifiées.
-Art. 4 La commission scolaire ou la direction d'école dénonce les absences
-injustifiées au ministère public.
-Art. 53) Le Département de l’éducation et de la famille est chargé de
+Art. 45) L’autorité scolaire communale ou intercommunale dénonce les
+absences injustifiées au ministère public.
+Art. 56) Le Département de l’éducation et de la famille est chargé de
 l'application du présent arrêté qui entre immédiatement en vigueur, est publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 RLN XI 350
-1)
-RSN 410.10
-2)
-RSN 410.23
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+1) RSN 410.10
+2) RSN 410.23
+3) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+4) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+5) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
