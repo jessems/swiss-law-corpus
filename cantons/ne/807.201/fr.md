@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.201"
 title: "Règlement sur les vaccinations et les revaccinations"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56241/fr"
+version: "2019-01-25"
+source: "https://www.lexfind.ch/tolv/56243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10587"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 sur les vaccinations et les revaccinations
 
 Etat au
-er
-1 août 2013
+25 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les vaccinations, du 28 février 19611);
@@ -54,16 +53,11 @@ responsabilité, par du personnel qualifié.
 Art. 65)
 
 RLN III 50
-1)
-Actuellement L du 6 février 1995 (RSN 800.1)
-2)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-3)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 27 août 1980 (RLN VII 803)
-5)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+1) Actuellement L du 6 février 1995 (RSN 800.1)
+2) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+3) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+4) Teneur selon A du 27 août 1980 (RLN VII 803)
+5) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
@@ -77,16 +71,16 @@ Art. 109)
 Art. 1110)
 
 IV. Autres vaccinations
-Art. 12 1Les vaccinations contre la poliomyélite et la tuberculose (BCG) sont
-facultatives mais recommandées11).
+Art. 1211) 1Les vaccinations contre la poliomyélite et la tuberculose (BCG)
+sont facultatives mais recommandées12).
 2
 
 Elles peuvent être organisées dans le cadre des vaccinations publiques
 officielles ou dans le cadre scolaire, en collaboration avec le Conseil
-communal, la commission scolaire, le secrétariat antituberculeux cantonal, la
-Ligue cantonale neuchâteloise contre la tuberculose et les dispensaires
-antituberculeux.
-Art. 1312)
+communal, l’autorité scolaire communale ou intercommunale, le secrétariat
+antituberculeux cantonal, la Ligue cantonale neuchâteloise contre la
+tuberculose et les dispensaires antituberculeux.
+Art. 1313)
 Art. 14
 
 1
@@ -103,37 +97,26 @@ scolaires.
 Les honoraires des médecins vaccinateurs sont à la charge des parents ou de
 leurs représentants légaux. Pour les familles économiquement faibles, ils
 incombent à la commune de domicile.
-Art. 1513)
-Art. 1614)
-Art. 1715)
-Art. 1816) 1En cas de danger d'épidémie susceptible d'être combattu par un
+Art. 1514)
+Art. 1615)
+Art. 1716)
+Art. 1817) 1En cas de danger d'épidémie susceptible d'être combattu par un
 vaccin approprié et éprouvé, le Conseil d'Etat peut, sur préavis de la
 commission de santé et par arrêté, en ordonner la vaccination obligatoire.
+
 6)
 
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-11)
-Teneur selon A du 27 août 1980 (RLN VII 803)
-12)
-Abrogé par A du 27 août 1980 (RLN VII 803)
-13)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-14)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-15)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-16)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+8) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+9) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+10) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+11) Teneurs selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+12) Teneur selon A du 27 août 1980 (RLN VII 803)
+13) Abrogé par A du 27 août 1980 (RLN VII 803)
+14) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+15) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+16) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 7)
 
 2
@@ -147,9 +130,9 @@ Les vaccins sont fournis gratuitement aux médecins vaccinateurs.
 
 Les honoraires des médecins vaccinateurs et leur paiement sont fixés par des
 "Instructions" données par le Département des finances et de la santé (ciaprès: le département).
-Art. 1917)
+Art. 1918)
 Art. 20 Les infractions aux dispositions du présent règlement sont passibles
-des peines prévues à l'article 31 du code pénal neuchâtelois18).
+des peines prévues à l'article 31 du code pénal neuchâtelois19).
 Art. 21 Le règlement sur les vaccinations et revaccinations antivarioliques et
 antidiphtériques, du 26 mars 1957, est abrogé.
 Art. 22 Le département est chargé de veiller à l'exécution du présent
@@ -157,9 +140,11 @@ règlement qui entre immédiatement en vigueur, sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
 17)
-18)
 
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-RSN 312.0
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+18) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+19) RSN 312.0
 
 3
