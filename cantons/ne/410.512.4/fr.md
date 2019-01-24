@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.4"
 title: "Arrêté concernant le placement des élèves en classes spéciales et dans les établissements pour enfants et adolescents"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62868/fr"
+version: "2019-01-25"
+source: "https://www.lexfind.ch/tolv/62869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11938"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le placement des élèves en classes spéciales
 et dans les établissements pour enfants et adolescents
 
 Etat au
-er
-1 août 2013
+25 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
@@ -54,46 +53,37 @@ années de scolarité obligatoire.
 Admission en
 classes spéciales
 
-Art. 4 1Sont admis en classes spéciales, les élèves qui éprouvent des
+Art. 43) 1Sont admis en classes spéciales, les élèves qui éprouvent des
 difficultés d'apprentissage telles que les mesures prises dans le cadre de la
 classe ou du soutien pédagogique ne suffisent pas.
+La décision appartient à l’autorité scolaire communale ou intercommunale
+compétente.
 2
 
-A l'école primaire, la décision appartient à la commission scolaire sur
-proposition du maître de classe et de l'inspection des écoles. Dans les villes, la
-compétence appartient à la direction d'école.
 3
 
-Dans les écoles secondaires du degré inférieur, la décision est prise par la
-direction d'école.
+Abrogé.
+
 4
 
 La mesure d'admission est décidée après consultation des parents.
 
 Etablissements
 
-Art. 53)
-
-1
-
-Les établissements sont ceux que reconnaît le Conseil d'Etat en
-
+Art. 54) 1Les établissements sont ceux que reconnaît le Conseil d'Etat en
+vertu des lois sur l'aide financière aux établissements spécialisés pour enfants
+et adolescents du canton, du 22 novembre 1967, et sur les mesures en faveur
 RLN XI 365
-1)
-RSN 410.23
-2)
-RSN 410.10
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+1) RSN 410.23
+2) RSN 410.10
+3) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
 410.512.4
-vertu des lois sur l'aide financière aux établissements spécialisés pour enfants
-et adolescents du canton, du 22 novembre 1967, et sur les mesures en faveur
 des invalides, du 11 décembre 1972.
 2
 
@@ -109,11 +99,11 @@ parascolaires.
 
 Les décisions de l'autorité tutélaire sont réservées.
 
-Art. 74) Le département est chargé de l'application du présent arrêté, qui
+Art. 75) Le département est chargé de l'application du présent arrêté, qui
 entre immédiatement en vigueur, est publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
-4)
+5)
 
 2
 
