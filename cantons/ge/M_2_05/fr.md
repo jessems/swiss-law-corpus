@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170359/fr"
+version: "2019-01-26"
+source: "https://www.lexfind.ch/tolv/170360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -58,7 +58,8 @@ Art. 7 Matières premières renouvelables
 La culture et l’utilisation locale de matières premières renouvelables issues de l’agriculture genevoise sont encouragées.
 Art. 8 Modes de production
 1 Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales.
-2 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière.
+2 Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique. (7)
+3 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière. (7)
 
 Chapitre III Promotion et commercialisation
 Art. 9 Communication
@@ -169,7 +170,6 @@ financer les mesures prévues au chapitre IV de la présente loi. Ce fonds peut 
 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
 
 Chapitre VIII Procédures
-
 Art. 34 Octroi des prestations
 1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton.
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
@@ -238,6 +238,7 @@ Entrée en vigueur
 15.02.2014
 29.01.2016
 04.09.2018
+23.11.2018
 
 08.04.2008
 01.01.2011
@@ -245,6 +246,7 @@ Entrée en vigueur
 15.02.2014
 30.03.2016
 04.09.2018
+26.01.2019
 
 Modifications :
 1. n. : 34/3
@@ -253,3 +255,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (34/3)
 5. n. : 6A
 6. n.t. : rectification selon 7C/1, B 2 05 (34/3)
+7. n. : (d. : 8/2 >> 8/3) 8/2
