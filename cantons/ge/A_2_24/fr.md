@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2018-07-28"
-source: "https://www.lexfind.ch/tolv/180514/fr"
+version: "2019-01-26"
+source: "https://www.lexfind.ch/tolv/180515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -280,7 +280,7 @@ g) les revenus financiers.
 l’institution concernée, fixent les compétences pour autoriser de telles opérations. Le Conseil d’Etat est autorisé à garantir les emprunts de l’institution; l’autorisation du Grand Conseil
 est nécessaire pour la garantie des emprunts dépassant 50 millions de francs.
 Art. 32 Projet de budget
-1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat.
+1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat sauf dans le cas où la loi spéciale prévoit une approbation par le Grand Conseil. (3)
 
 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
 Art. 33 Etats financiers
@@ -436,10 +436,13 @@ Entrée en vigueur
 
 27.04.2018
 24.05.2018
+23.11.2018
 
 27.04.2018
 28.07.2018
+26.01.2019
 
 Modifications :
 1. n.t. : rectification selon 216A/3a, B 1 01 (55/7)
 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b
+3. n.t. : 32/1
