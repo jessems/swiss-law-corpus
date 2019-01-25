@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/174710/fr"
+version: "2019-01-26"
+source: "https://www.lexfind.ch/tolv/174711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -150,7 +150,9 @@ d’être fidèle à la République et canton de Genève, d’observer et de fai
 ne sont qu’une délégation de la suprême autorité du peuple;
 de maintenir l’indépendance et l’honneur de la République, de même que la sûreté et la liberté de tous les citoyens;
 d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes;
-d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité. »; (105)
+d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité;
+de ne solliciter, ni d’accepter, pour moi ou pour autrui, ni directement, ni indirectement, aucun don, avantage ou promesse en raison de ma fonction et de ma situation
+officielle. »;(131)
 f) discours du président du Conseil d’Etat.
 2 La séance est levée aussitôt après.
 
@@ -176,8 +178,8 @@ Art. 23 Mandat impératif
 Les députés ne peuvent être liés par des mandats impératifs.
 Art. 24(70) Obligation de s’abstenir
 1 Dans les séances du Grand Conseil et des commissions, les députés qui, pour eux-mêmes, leurs ascendants, descendants, frères, sœurs, conjoint, partenaire enregistré, ou alliés au
-même degré, ont un intérêt personnel direct à l’objet soumis à la discussion, ne peuvent intervenir ni voter, à l’exception du budget et des comptes rendus pris dans leur ensemble.
 
+même degré, ont un intérêt personnel direct à l’objet soumis à la discussion, ne peuvent intervenir ni voter, à l’exception du budget et des comptes rendus pris dans leur ensemble.
 2 Il en va de même lorsqu’ils ont collaboré à l’élaboration de la proposition ou de la position du Conseil d’Etat en qualité de membre de l’administration cantonale. (113)
 3 Par intérêt personnel direct, on entend un intérêt matériel ou financier. Ne sont pas comprises les normes générales et abstraites. (113)
 Art. 25 Entrée en fonctions
@@ -2051,6 +2053,7 @@ n.t. : 152 (note)
 a. : 4
 129. n.t. : 107A/5c
 130. n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c)
+131. n.t. : 19/1e
 
 14.06.2007 28.08.2007
 
@@ -2120,3 +2123,4 @@ a. : 4
 13.10.2017 09.12.2017
 27.04.2018 30.06.2018
 15.11.2018 15.11.2018
+22.11.2018 26.01.2019
