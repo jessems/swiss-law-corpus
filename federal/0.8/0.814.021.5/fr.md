@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190101-fr-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 1er janvier 2019)
+(Etat le 29 janvier 2019)
 
 Texte original
 Art. 1
@@ -799,12 +799,13 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 8 novembre 2018
+Champ d’application le 29 janvier 20195
 Etats parties
 
 Ratification
 
 Allemagne
+Andorre
 Australie
 Autriche
 Barbade
@@ -818,6 +819,8 @@ Comores
 Corée (Nord)
 Costa Rica
 Côte d’Ivoire
+Croatie
+Danemark a
 Equateur
 Estonie
 Finlande
@@ -827,8 +830,10 @@ Grenade
 Grèce
 Guinée-Bissau
 Hongrie
+Honduras
 Iles Marshall
 Irlande
+Japon
 Kiribati
 Laos
 Lettonie
@@ -839,16 +844,9 @@ Maldives
 Mali
 Mexique
 Micronésie
-Niger
-Nioué
-Norvège
-Ouganda
-Palaos
-Panama
-Paraguay
-Pays-Bas
 
 14 novembre
+23 janvier
 27 octobre
 27 septembre
 19 avril
@@ -862,6 +860,8 @@ Pays-Bas
 21 septembre
 23 mai
 29 novembre
+6 décembre
+6 décembre
 22 janvier
 27 septembre
 14 novembre
@@ -871,8 +871,10 @@ Pays-Bas
 5 octobre
 22 octobre
 14 septembre
+28 janvier
 15 mai
 12 mars
+18 décembre
 26 octobre
 16 novembre
 17 août
@@ -883,20 +885,15 @@ Pays-Bas
 31 mars
 25 septembre
 12 mai
-29 août
-24 avril
-6 septembre
-21 juin
-29 août
-28 septembre
-1er novembre
-8 février
+
+5
 
 12
 
 Entrée en vigueur
 
 2017
+2019
 2017
 2018
 2018
@@ -912,16 +909,20 @@ Entrée en vigueur
 2017
 2018
 2018
-2017
-2018
-2018
-2018
-2018
 2018
 2018
 2017
 2018
 2018
+2018
+2018
+2018
+2018
+2019
+2017
+2018
+2018
+2018
 2017
 2018
 2018
@@ -931,16 +932,9 @@ Entrée en vigueur
 2017
 2018
 2017
-2018
-2018
-2017
-2018
-2017
-2018
-2018
-2018
 
 1er janvier
+23 avril
 1er janvier
 1er janvier
 1er janvier
@@ -965,11 +959,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
+28 avril
 1er janvier
 1er janvier
 1er janvier
@@ -1024,9 +1014,9 @@ Entrée en vigueur
 2019
 2019
 2019
-2019
-2019
-2019
+
+RO 2018 5421, 2019 601. Une version du champ d’application mise à jour est publiée sur
+le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.814.021.5
 
@@ -1037,12 +1027,23 @@ Etats parties
 
 Ratification
 
+Niger
+Nigéria
+Nioué
+Norvège
+Ouganda
+Palaos
+Panama
+Paraguay
+Pays-Bas
+Pologne
 Portugal
 Royaume-Uni
 Rwanda
 République tchèque
 Samoa
 Slovaquie
+Slovénie
 Sri Lanka
 Suisse
 Suède
@@ -1055,12 +1056,23 @@ Union européenne*
 Uruguay
 Vanuatu
 
+29 août
+20 décembre
+24 avril
+6 septembre
+21 juin
+29 août
+28 septembre
+1er novembre
+8 février
+7 janvier
 17 juillet
 14 novembre
 23 mai
 27 septembre
 23 mars
 16 novembre
+7 décembre
 28 septembre
 7 novembre
 17 novembre
@@ -1073,16 +1085,28 @@ Vanuatu
 12 septembre
 20 avril
 
+a
 *
 
 Entrée en vigueur
 
 2018
+2018
+2018
+2017
+2018
+2017
+2018
+2018
+2018
+2019
+2018
 2017
 2017
 2018
 2018
 2017
+2018
 2018
 2018
 2017
@@ -1104,6 +1128,17 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+7 avril
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1130,7 +1165,19 @@ Entrée en vigueur
 2019
 2019
 2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
 
+L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/

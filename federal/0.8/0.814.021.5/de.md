@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190101-de-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 1. Januar 2019)
+(Stand am 29. Januar 2019)
 
 Übersetzung
 Art. 1
@@ -748,10 +748,10 @@ SR 0.814.021.4
 SR 0.814.01
 SR 0.814.011
 
-0.814.021.5
-
 Stoffe, die zu einem Abbau der Ozonschicht führen.
 Änd. des Montrealer Prot.
+
+0.814.021.5
 
 3. Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu
 den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
@@ -767,13 +767,20 @@ dass sie bis zum Inkrafttreten alle Regelungsmassnahmen nach Artikel 2J sowie di
 entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. November 2018
+11
+
+0.814.021.5
+
+Schutz des ökologischen Gleichgewichts
+
+Geltungsbereich am 29. Januar 20195
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Andorra
 Australien
 Barbados
 Belgien
@@ -782,7 +789,8 @@ Bulgarien
 Burkina Faso
 Chile
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
+Dänemark a
 Deutschland
 Ecuador
 Estland
@@ -793,13 +801,29 @@ Gabun
 Grenada
 Griechenland
 Guinea-Bissau
+Honduras
 Irland
+Japan
 Kanada
 Kiribati
 Komoren
 Korea (Nord-)
+Kroatien
 Laos
+Lettland
+Litauen
+Luxemburg
+Malawi
+Malediven
+Mali
+Marshallinseln
+Mexiko
+Mikronesien
+Niederlande
+Niger
 
+23. Januar
+2019
 27. Oktober
 2017
 19. April
@@ -816,6 +840,7 @@ Laos
 23. Mai
 2018
 29. November 2017
+6. Dezember 2018
 14. November 2017
 22. Januar
 2018
@@ -832,114 +857,18 @@ Laos
 2018
 22. Oktober
 2018
+28. Januar
+2019
 12. März
 2018
+18. Dezember 2018
 3. November 2017
 26. Oktober
 2018
 16. November 2017
 21. September 2017
+6. Dezember 2018
 16. November 2017
-
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-11
-
-0.814.021.5
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Lettland
-Litauen
-Luxemburg
-Malawi
-Malediven
-Mali
-Marshallinseln
-Mexiko
-Mikronesien
-Niederlande
-Niger
-Niue
-Norwegen
-Österreich
-Palau
-Panama
-Paraguay
-Portugal
-Ruanda
-Samoa
-Schweden
-Schweiz
-Senegal
-Slowakei
-Sri Lanka
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tuvalu
-Uganda
-Ungarn
-Uruguay
-Vanuatu
-Vereinigtes Königreich
-
 17. August
 2018
 24. Juli
@@ -958,6 +887,138 @@ Vereinigtes Königreich
 2018
 29. August
 2018
+
+23. April
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+28. April
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+
+5
+
+12
+
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+
+AS 2018 5421, 2019 601. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.814.021.5
+
+Stoffe, die zu einem Abbau der Ozonschicht führen.
+Änd. des Montrealer Prot.
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Nigeria
+Niue
+Norwegen
+Österreich
+Palau
+Panama
+Paraguay
+Polen
+Portugal
+Ruanda
+Samoa
+Schweden
+Schweiz
+Senegal
+Slowakei
+Slowenien
+Sri Lanka
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tuvalu
+Uganda
+Ungarn
+Uruguay
+Vanuatu
+Vereinigtes Königreich
+
+20. Dezember 2018
 24. April
 2018
 6. September 2017
@@ -966,6 +1027,8 @@ Vereinigtes Königreich
 2017
 28. September 2018
 1. November 2018
+7. Januar
+2019
 17. Juli
 2018
 23. Mai
@@ -977,6 +1040,7 @@ Vereinigtes Königreich
 31. August
 2018
 16. November 2017
+7. Dezember 2018
 28. September 2018
 8. März
 2018
@@ -999,15 +1063,7 @@ Vereinigtes Königreich
 1. Januar
 1. Januar
 1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
+7. April
 1. Januar
 1. Januar
 1. Januar
@@ -1028,14 +1084,6 @@ Vereinigtes Königreich
 1. Januar
 1. Januar
 
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
 2019
 2019
 2019
@@ -1068,5 +1116,12 @@ Vereinigtes Königreich
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Die Änderung des Montrealer Protokolls gilt nicht für Grönland.
 
-12
+13
+
+0.814.021.5
+
+14
+
+Schutz des ökologischen Gleichgewichts
