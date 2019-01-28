@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20160101-fr-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20190129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20190129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel du Tribunal fédéral
 172.220.114
 
 (OPersTF)
-du 27 août 2001 (Etat le 1er janvier 2016)
+du 27 août 2001 (Etat le 29 janvier 2019)
 
 Le Tribunal fédéral suisse,
 vu l’art. 37, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -156,9 +156,9 @@ Personnel du TF. O
 les moyens pertinents et raisonnables pour le réintégrer dans le monde du travail
 (mesures de réadaptation) sont mis en œuvre. Il peut être fait appel à des services
 spécialisés pour mener des examens.11
-3 L’employé peut être obligé de collaborer à la mise en œuvre des mesures de
-réadaptation.12
+3 L’employé peut être obligé de collaborer à la mise en œuvre des mesures de réa-
 
+daptation.12
 Art. 5
 
 Responsabilités familiales et engagements sociaux
@@ -299,12 +299,6 @@ c.
 
 lorsque des motifs importants le justifient;
 
-d.15
-
-pour les postes à pourvoir dans le cadre de la réintégration professionnelle
-de collaborateurs malades ou accidentés ou de l’intégration de personnes
-handicapées.
-
 Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 3961).
 Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
@@ -314,6 +308,9 @@ Personnel du TF. O
 
 172.220.114
 
+d.15 pour les postes à pourvoir dans le cadre de la réintégration professionnelle
+de collaborateurs malades ou accidentés ou de l’intégration de personnes
+handicapées.
 3 Exceptionnellement, la mise au concours peut être effectuée d’une autre manière.
 
 Art. 12
@@ -355,7 +352,10 @@ f.
 
 le taux d’activité;
 
-g.16 la classe de salaire et le salaire;
+g.16
+
+la classe de salaire et le salaire;
+
 h.
 
 la prévoyance professionnelle et le plan de prévoyance;
@@ -379,13 +379,6 @@ Temps d’essai
 
 sidérés comme temps d’essai. Au besoin, le temps d’essai peut être prévu pour six
 mois au plus, ou prolongé jusqu’à cette durée.
-2 Le temps d’essai est fixé à six mois pour les greffiers, les autres collaborateurs
-
-scientifiques et les chefs de service.
-3 Pour
-
-les engagements de durée déterminée ou en cas de mutation interne,
-l’employeur peut renoncer à tout ou partie du temps d’essai.
 
 15
 16
@@ -398,9 +391,17 @@ Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis
 5
 
 172.220.114
-Art. 15
 
 Conseil fédéral et administration fédérale
+
+2 Le temps d’essai est fixé à six mois pour les greffiers, les autres collaborateurs
+
+scientifiques et les chefs de service.
+3 Pour
+
+les engagements de durée déterminée ou en cas de mutation interne,
+l’employeur peut renoncer à tout ou partie du temps d’essai.
+Art. 15
 
 Rapports de travail de durée déterminée
 (art. 9, al. 1 et 2, LPers)
@@ -437,7 +438,27 @@ Modification du contrat de travail
 2 Si les parties ne parviennent pas à s’entendre sur une modification du contrat,
 
 celui-ci doit être résilié, sous réserve de l’art. 13, al. 3, conformément aux dispositions de l’art. 10 LPers.20
+
+17
+18
+19
+20
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Abrogés par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
+RS 220
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+
+Personnel du TF. O
+
 Art. 17a21
+
+172.220.114
 
 Délais de congé
 (art. 12, al. 2, LPers)
@@ -455,26 +476,6 @@ b.
 2 Après la période d’essai, le contrat peut être résilié pour la fin d’un mois. Les
 
 délais de congé minimaux sont les suivants:
-17
-18
-19
-20
-21
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Abrogés par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
-RS 220
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-
-Personnel du TF. O
-
 a.
 
 deux mois durant la première année de service;
@@ -486,8 +487,6 @@ trois mois de la deuxième à la neuvième année de service;
 c.
 
 quatre mois à partir de la dixième année de service.
-
-172.220.114
 
 3 Dans des cas particuliers, l’employeur peut accorder à l’employé un délai de congé
 
@@ -528,7 +527,18 @@ pas d’exiger la continuation des rapports de travail.
 3 Pour des motifs importants, l’employeur peut décider que la résiliation, dans les
 
 cas prévus à l’al. 2, n’est pas consécutive à une faute.
+
+21
+
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+7
+
+172.220.114
 Art. 18a22
+
+Conseil fédéral et administration fédérale
 
 Résiliation des rapports de travail en cas d’incapacité de travailler
 pour cause de maladie ou d’accident
@@ -545,17 +555,6 @@ motif, pour autant que le motif de résiliation ait été communiqué à l’emp
 le début de l’incapacité de travailler. Fait exception la résiliation au sens de l’art. 10,
 al. 3, let. c, LPers, pour autant que l’aptitude ou la capacité insuffisante soit due à la
 santé de l’employé.
-22
-
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
-
-7
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 3 Si l’employé refuse de collaborer à la mise en œuvre des mesures de réadaptation
 
 selon l’art. 4, al. 3, ou ne suit pas les ordres du médecin conformément à l’art. 67,
@@ -587,7 +586,24 @@ Limite d’âge
 Au cas par cas, après entente avec la personne concernée, les rapports de travail
 peuvent être prolongés au-delà de l’âge ordinaire de départ en retraite au maximum
 jusqu’à l’âge de 70 ans.
+22
+23
+24
+
+8
+
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le
+1er janv. 2011 (RO 2011 639).
+
+Personnel du TF. O
+
 Art. 21
+
+172.220.114
 
 Carrière des greffiers
 
@@ -605,24 +621,7 @@ Classes de salaire
 Le salaire est fixé dans le cadre des classes de salaire prévues par l’art. 36 de
 l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération25 (échelon
 d’appréciation A).
-
-23
-24
-25
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le
-1er janv. 2011 (RO 2011 639).
-RS 172.220.111.3
-
-Personnel du TF. O
-
 Art. 23
-
-172.220.114
 
 Salaire initial
 (art. 15 LPers)
@@ -642,8 +641,8 @@ Salaire en cas de travail à temps partiel
 
 tions correspondent au taux d’activité. Les art. 36 et 36a sont réservés.26
 2 Lorsque l’activité est irrégulière, un salaire journalier, moyen ou horaire peut être
-convenu avec l’employé.
 
+convenu avec l’employé.
 Art. 24a27
 
 Salaire en cas de capacité de travail réduite
@@ -653,6 +652,11 @@ Salaire en cas de capacité de travail réduite
 
 santé, les parties au contrat de travail peuvent convenir, par une modification du
 contrat:
+
+25
+26
+27
+
 a.
 
 d’un taux d’occupation plus élevé que celui fixé dans le contrat pour l’exécution des tâches; le salaire et l’indemnité de résidence restent inchangés;
@@ -661,6 +665,18 @@ b.
 
 d’un salaire et d’une indemnité de résidence moins élevés, correspondant à
 la capacité de travail, pour un taux d’occupation restant inchangé.
+
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5957).
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+9
+
+172.220.114
+
+Conseil fédéral et administration fédérale
 
 2 L’employeur
 
@@ -678,11 +694,6 @@ salaire fondée sur la prestation et l’expérience.
 2 Jusqu’au maximum de la classe de salaire 26, le salaire est augmenté chaque année
 
 comme suit:
-
-26
-27
-28
-
 a.
 
 0,5 % en cas de prestations suffisantes;
@@ -691,19 +702,7 @@ b.
 
 2,5 % en cas de bonnes prestations;
 
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5957).
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3961).
-
-9
-
-172.220.114
 c.
-
-Conseil fédéral et administration fédérale
 
 4 % en cas de très bonnes prestations.29
 
@@ -743,7 +742,31 @@ b.
 6 Si les crédits accordés à l’employeur ne suffisent pas, les augmentations prévues
 
 sont réduites en conséquence.
+
+28
+29
+30
+31
+32
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4105).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4105).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4105).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4105).
+
+Personnel du TF. O
+
 Art. 26
+
+172.220.114
 
 Adaptation extraordinaire du salaire en cas de tâches nouvelles ou de
 réévaluation de la fonction
@@ -765,28 +788,7 @@ Paiement
 (art. 15 LPers)
 
 Le salaire est versé en treize parts.
-
-29
-30
-31
-32
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4105).
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4105).
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4105).
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4105).
-
-Personnel du TF. O
-
 Art. 2833
-
-172.220.114
 
 Indemnité de résidence
 (art. 15 LPers)
@@ -822,7 +824,26 @@ le service de piquet.
 
 2 Les principes du Département fédéral des finances sont appliqués par analogie.36
 
+33
+34
+35
+36
+
+Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juil. 2008 (RO 2008 4299).
+Nouvelle teneur selon le ch. I de l’O du TF du 2 juin 2008, en vigueur depuis le
+2 juin 2008 (RO 2008 2921).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5957).
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5627).
+
+11
+
+172.220.114
 Art. 31
+
+Conseil fédéral et administration fédérale
 
 Mesures particulières
 (art. 15 LPers)
@@ -838,32 +859,6 @@ de deux pour cent dès la deuxième année.37
 3 Lorsque les mesures prises n’apportent pas d’amélioration, les rapports de travail
 
 sont résiliés.38
-
-33
-34
-35
-36
-37
-38
-
-Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
-1er juil. 2008 (RO 2008 4299).
-Nouvelle teneur selon le ch. I de l’O du TF du 2 juin 2008, en vigueur depuis le
-2 juin 2008 (RO 2008 2921).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5957).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5627).
-
-11
-
-172.220.114
-
-Conseil fédéral et administration fédérale
 
 Section 7
 
@@ -897,7 +892,24 @@ prestations particulières.
 nément des prestations particulières.
 3 La prime peut également être attribuée à un groupe d’employés.
 
+37
+38
+39
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
+
+Personnel du TF. O
+
 Art. 3440
+
+172.220.114
 
 Prime de performance sous forme de prime de reconnaissance
 (art. 15 LPers)
@@ -919,22 +931,7 @@ Allocation liée au marché de l’emploi
 (art. 15 LPers)
 
 Afin de recruter ou retenir une personne tout particulièrement qualifiée, une allocation correspondant à 20 % au plus du maximum de la classe de salaire peut être versée.
-
-39
-40
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3961).
-Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3961).
-
-Personnel du TF. O
-
 Art. 3641
-
-172.220.114
 
 Droit à l’allocation familiale
 (art. 31, al. 1 et 2, LPers)
@@ -957,10 +954,30 @@ La moitié du montant de l’allocation prévue pour chaque enfant suivant jusqu
 l’âge de 16 ans révolus peut être versée à l’employé:
 a.
 
+40
+41
+42
+43
+44
+
 dont le conjoint ou le partenaire enregistré est durablement empêché
 d’exercer une activité lucrative en raison d’une maladie grave;
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5957).
+RS 830.1
+Introduit par le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5957).
+Introduit par le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5957).
 
+13
+
+172.220.114
 b.
+
+Conseil fédéral et administration fédérale
 
 qui, par décision de l’autorité, fournit assistance à de proches parents.
 
@@ -980,25 +997,6 @@ accomplir, des exigences à satisfaire, des responsabilités et des risques.
 3 Le chef du personnel prépare l’évaluation. Il applique par analogie les directives du
 
 Département fédéral des finances et peut demander l’avis de l’Office fédéral du personnel.
-
-41
-42
-43
-44
-
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5957).
-RS 830.1
-Introduit par le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5957).
-Introduit par le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5957).
-
-13
-
-172.220.114
-
-Conseil fédéral et administration fédérale
 
 Section 9
 
@@ -1036,6 +1034,17 @@ Heures d’appoint et heures supplémentaires
 
 supplémentaires sont exigées en cas de charge de travail extraordinaire ou de travail
 urgent.
+45
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du TF du 23 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2009 353).
+
+Personnel du TF. O
+
+172.220.114
+
 2 En règle générale, des heures d’appoint ou supplémentaires sont compensées par
 un congé de même durée.
 3 Si la compensation en congé n’est pas possible, les jours de compensation peuvent
@@ -1060,20 +1069,9 @@ vent être remplacées par une indemnité.
 6 Au maximum 100 heures d’appoint ou supplémentaires peuvent être reportées à la
 
 prochaine année civile.
-45
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du TF du 23 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2009 353).
-
-Personnel du TF. O
-
-172.220.114
-
 7 Pour les employés à temps partiel, les al. 4 à 6 sont appliqués en proportion du taux
-d’activité.
 
+d’activité.
 Art. 40
 
 Jours de repos
@@ -1106,7 +1104,23 @@ le 26 décembre. Le personnel a également congé une demi-journée ouvrable le
 4 Pour les employés du Tribunal fédéral travaillant à d’autres endroits, les prescrip-
 
 tions fédérales valables dans ces lieux sont applicables.48
+46
+47
+48
+
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5627).
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5627).
+
+15
+
+172.220.114
 Art. 41
+
+Conseil fédéral et administration fédérale
 
 Vacances
 (art. 17 LPers)
@@ -1136,24 +1150,6 @@ ment des tâches et à garantir le repos.
 3 En principe, les vacances doivent être prises au cours de l’année civile correspon-
 
 dante. Si ce n’est pas possible, elles doivent être prises au cours de l’année suivante.
-
-46
-47
-48
-
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5627).
-
-15
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 4 Les vacances sont réduites en proportion de la durée de l’absence si, au cours
 
 d’une année civile, l’employé est absent de son poste plus longtemps que:
@@ -1196,7 +1192,19 @@ Instruments de travail, matériel
 2 Une indemnité peut être versée lorsqu’ils emploient, d’entente avec l’employeur,
 
 leurs propres instruments de travail.
+
+49
+
+16
+
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+Personnel du TF. O
+
 Art. 44
+
+172.220.114
 
 Tenue de service
 (art. 18, al. 1 et art. 21, al. 1, let. c, LPers)
@@ -1212,10 +1220,6 @@ Frais
 fessionnelle.
 2 Les taux du Département fédéral des finances sont appliqués par analogie pour:
 
-49
-
-16
-
 a.
 
 les repas, le logement et les frais de transport;
@@ -1223,11 +1227,6 @@ les repas, le logement et les frais de transport;
 b.
 
 les voyages de service à l’étranger;
-
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-
-Personnel du TF. O
 
 c.
 
@@ -1243,8 +1242,6 @@ les frais de représentation.
 
 Art. 4650
 
-172.220.114
-
 Prime de fidélité
 (art. 32, let. b, LPers)
 
@@ -1259,8 +1256,7 @@ la moitié du salaire mensuel après les dixième et quinzième années;
 
 b.
 
-un salaire mensuel après la vingtième année et après chaque cinquième
-année suivante.52
+un salaire mensuel après la vingtième année et après chaque cinquième année suivante.52
 
 3 La prime de fidélité consiste en principe en une somme d’argent. En accord avec le
 
@@ -1272,6 +1268,24 @@ prestation ou le comportement ne donnent que partiellement satisfaction.
 5 Pour la constatation du nombre d’années accomplies, les rapports de travail ininter-
 
 rompus au service d’unités administratives de la Confédération sont pris en considération indépendamment du taux d’activité. L’apprentissage selon la loi fédérale du
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4105).
+Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4105).
+
+17
+
+172.220.114
+
+Conseil fédéral et administration fédérale
+
 13 décembre 2002 sur la formation professionnelle53 n’est pas pris en considération.54
 Art. 47
 
@@ -1284,29 +1298,7 @@ encouragent les propositions d’améliorations.
 2 Les propositions retenues peuvent être récompensées par une prime ou par d’autres
 
 prestations équivalentes.
-
-50
-51
-52
-53
-54
-
-Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
-1er sept. 2009 (RO 2009 3961).
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 4105).
-Nouvelle teneur selon le ch. I de l’O du TF du 19 oct. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 4105).
-RS 412.10
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
-
-17
-
-172.220.114
 Art. 48
-
-Conseil fédéral et administration fédérale
 
 Equipements collectifs en faveur du personnel
 (art. 32, let. e, LPers)55
@@ -1358,7 +1350,27 @@ la Confédération est intéressée à la conduite du procès.
 
 des motifs importants, des remboursements peuvent exceptionnellement intervenir
 avant le jugement définitif.
+
+53
+54
+55
+56
+
+18
+
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+
+Personnel du TF. O
+
 Art. 50
+
+172.220.114
 
 Versement d’indemnités
 (art. 19 LPers)
@@ -1383,20 +1395,6 @@ c.
 2 Si la nomination du Secrétaire général ou de son remplaçant n’est pas renouvelée
 
 et que l’intéressé n’a pas commis de faute, une indemnité lui est versée conformément à l’art. 51, al. 1.
-55
-56
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-
-Personnel du TF. O
-
-172.220.114
-
 3 D’autres indemnités selon l’art. 19, al. 4, LPers peuvent être versées en cas de
 
 cessation des rapports de travail, sous réserve de l’al. 4:57
@@ -1431,16 +1429,6 @@ Montant de l’indemnité
 1 L’indemnité selon l’art. 50, al. 1, 2 et 3 correspond au moins à un mois de salaire et
 
 au plus à une année de salaire.62
-2 …63
-
-Art. 52
-
-Prestations en cas d’engagement dans des organisations
-internationales
-(art. 17 et 18, al. 2, LPers)
-
-Pour favoriser la collaboration d’employés auprès d’organisations internationales,
-l’employeur peut accorder, notamment, les prestations suivantes:
 
 57
 58
@@ -1448,17 +1436,6 @@ l’employeur peut accorder, notamment, les prestations suivantes:
 60
 61
 62
-63
-
-a.
-
-l’octroi d’un congé payé, partiellement payé ou non payé jusqu’à une durée
-de cinq ans;
-
-b.
-
-la prise en charge de frais extraordinaires liés à l’engagement, dans la
-mesure où ils ne sont pas couverts par l’organisation internationale.
 
 Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 2453).
@@ -1472,14 +1449,31 @@ Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis
 1er juil. 2013 (RO 2013 2453).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 2453).
-Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2453).
 
 19
 
 172.220.114
 
 Conseil fédéral et administration fédérale
+
+2 …63
+
+Art. 52
+
+Prestations en cas d’engagement dans des organisations
+internationales
+(art. 17 et 18, al. 2, LPers)
+
+Pour favoriser la collaboration d’employés auprès d’organisations internationales,
+l’employeur peut accorder, notamment, les prestations suivantes:
+a.
+
+l’octroi d’un congé payé, partiellement payé ou non payé jusqu’à une durée
+de cinq ans;
+
+b.
+
+la prise en charge de frais extraordinaires liés à l’engagement, dans la mesure où ils ne sont pas couverts par l’organisation internationale.
 
 Section 10a64 Prévoyance professionnelle
 Art. 52a
@@ -1507,7 +1501,27 @@ Annonce
 
 Le salaire assurable est annoncé à PUBLICA en tant que salaire déterminant par le
 service du personnel du Tribunal fédéral.
+
+63
+64
+65
+66
+
+20
+
+Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2453).
+Introduite par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le 1er juil. 2008
+(RO 2008 4299).
+RS 172.220.111.3
+Abrogé par le ch. I de l’O du TF du 29 juin 2015, avec effet au 1er août 2015
+(RO 2015 2339).
+
+Personnel du TF. O
+
 Art. 52c
+
+172.220.114
 
 Participation au rachat
 (art. 32, let. a, LPers)
@@ -1532,22 +1546,6 @@ cas échéant, des modalités de ce maintien.
 
 à partir du troisième mois de congé, il annonce le congé à PUBLICA. L’employé
 peut maintenir la couverture d’assurance qu’il avait jusqu’alors en payant, en plus de
-64
-65
-66
-
-20
-
-Introduite par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 4299).
-RS 172.220.111.3
-Abrogé par le ch. I de l’O du TF du 29 juin 2015, avec effet au 1er août 2015
-(RO 2015 2339).
-
-Personnel du TF. O
-
-172.220.114
-
 sa propre cotisation d’épargne, la cotisation de l’employeur et la prime de risque, ou
 limiter l’assurance à la couverture des risques de décès et d’invalidité.
 4 Les cotisations dues par l’employé pendant son congé sont déduites de son salaire
@@ -1560,9 +1558,10 @@ Maintien de la prévoyance après une réduction de salaire
 1 Lorsque le salaire assuré d’une personne employée est réduit de moitié au plus
 
 après l’âge de 58 ans, la prévoyance peut à sa demande être maintenue au niveau de
-la dernière couverture d’assurance (art. 33a de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité; LPP68); à cette fin la personne employée doit s’acquitter non seulement de ses propres cotisations d’épargne
-mais également de celles de l’employeur et de la prime de risque sur la part du
-salaire assuré jusqu’alors correspondant à la réduction de salaire.
+la dernière couverture d’assurance (art. 33a de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité; LPP68); à cette fin la
+personne employée doit s’acquitter non seulement de ses propres cotisations
+d’épargne mais également de celles de l’employeur et de la prime de risque sur la
+part du salaire assuré jusqu’alors correspondant à la réduction de salaire.
 2 Les adaptations salariales générales, notamment les augmentations de salaires en
 
 termes réels et les corrections globales de classification n’ont aucune incidence sur
@@ -1572,13 +1571,25 @@ les cotisations versées sur la part correspondant à la réduction de salaire.
 peut prendre en charge la moitié au plus des cotisations d’épargne et de la prime de
 risque destinées au maintien de la prévoyance, et en imputer les coûts au budget du
 personnel. Cette contribution peut être temporaire.
+
+67
+68
+
+Introduit par le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 639).
+RS 831.40
+
+21
+
+172.220.114
 Art. 52dter 69
+
+Conseil fédéral et administration fédérale
 
 Maintien de la prévoyance après l’âge de 65 ans
 
 Lorsque l’employeur et la personne employée conviennent de maintenir les relations
-de travail au-delà de l’âge de 65 ans, la prévoyance vieillesse de la personne
-employée peut être maintenue, à sa demande, jusqu’à la fin de son activité lucrative,
+de travail au-delà de l’âge de 65 ans, la prévoyance vieillesse de la personne employée peut être maintenue, à sa demande, jusqu’à la fin de son activité lucrative,
 mais au plus tard jusqu’à ce qu’elle ait atteint l’âge de 70 ans (art. 33b LPP70). Dans
 ce cas, l’employeur finance les cotisations d’épargne de l’employeur.
 Art. 52e
@@ -1589,13 +1600,6 @@ Invalidité professionnelle
 1 L’autorité compétente demande à PUBLICA de verser une prestation d’invalidité
 
 professionnelle à l’employé:71
-
-67
-68
-69
-70
-71
-
 a.
 
 s’il a atteint l’âge de 50 ans;
@@ -1604,23 +1608,8 @@ b.
 
 si le service médical constate, à la demande de l’employeur, que pour des
 raisons de santé l’employé est incapable d’exercer ou ne peut exercer que
-
-Introduit par le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 639).
-RS 831.40
-Introduit par le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 639).
-RS 831.40
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-
-21
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 partiellement l’activité qu’il exerçait jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
+
 c.
 
 si une décision de l’office AI compétent excluant le droit à une rente ou ne
@@ -1648,6 +1637,22 @@ réglé à l’annexe 1 de l’ordonnance du 3 juillet 2001 sur le personnel de 
 2 Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de
 travail qui précède immédiatement l’âge de la retraite est inférieure à cinq ans.
 
+69
+70
+71
+72
+
+22
+
+Introduit par le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 639).
+RS 831.40
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+RS 172.220.111.3
+
+Personnel du TF. O
+
 Section 11
 
 Autres obligations du personnel
@@ -1655,8 +1660,10 @@ Autres obligations du personnel
 Art. 53
 
 Domicile
-(art. 21, al. 1, let. a, et art. 24, al. 2, let. a, LPers)
 
+172.220.114
+
+(art. 21, al. 1, let. a, et art. 24, al. 2, let. a, LPers)
 1 Les employés doivent pouvoir se rendre au tribunal de façon suffisamment rapide.
 2 Le chef du service d’immeuble et son remplaçant sont tenus d’occuper l’apparte-
 
@@ -1677,16 +1684,8 @@ Activité accessoire
 vités que l’employé exerce en dehors de ses rapports de travail avec le Tribunal
 fédéral, lorsque:
 a.
-72
-
-22
 
 la fonction ou l’activité est rétribuée; ou
-RS 172.220.111.3
-
-Personnel du TF. O
-
-172.220.114
 
 b.
 
@@ -1719,7 +1718,13 @@ rétrocéder une partie du revenu correspondant.
 
 faveur de tiers, l’employé peut être totalement ou partiellement libéré de l’obligation
 de rétrocéder.
+
+23
+
+172.220.114
 Art. 57
+
+Conseil fédéral et administration fédérale
 
 Acceptation d’avantages
 (art. 21, al. 3, LPers)
@@ -1748,19 +1753,6 @@ en rapport avec celui-ci, sauf si l’employeur lui en a donné l’autorisation
 4 Les art. 150 à 156 en relation avec l’art. 162, al. 1, let. c, de la loi du 13 décembre
 
 2002 sur le Parlement73 sont réservés.74
-73
-74
-
-RS 171.10
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-
-23
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 Art. 5975
 
 Section 12
@@ -1782,7 +1774,26 @@ concerné. Elle peut être confiée à une personne extérieure au Tribunal féd
 4 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
 administrative76, appliquée par analogie.
+
+73
+74
+75
+76
+
+24
+
+RS 171.10
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+RS 172.021
+
+Personnel du TF. O
+
 Art. 61
+
+172.220.114
 
 Enquête disciplinaire
 (art. 25 LPers)
@@ -1794,13 +1805,11 @@ gée. Elle peut être confiée à une personne extérieure au Tribunal fédéral
 
 20 décembre 1968 sur la procédure administrative77.
 3 L’enquête disciplinaire prend fin en cas de cessation des rapports de travail.
-4 Lorsqu’une
+4 Lorsqu’une violation des devoirs professionnels entraîne simultanément une en-
 
-violation des devoirs professionnels entraîne simultanément une
-enquête disciplinaire et une procédure pénale, la décision concernant la mesure
-disciplinaire est suspendue jusqu’à l’issue de cette procédure. Pour des motifs
-importants, une décision concernant la mesure disciplinaire peut exceptionnellement
-intervenir avant l’issue de la procédure pénale.
+quête disciplinaire et une procédure pénale, la décision concernant la mesure disciplinaire est suspendue jusqu’à l’issue de cette procédure. Pour des motifs importants,
+une décision concernant la mesure disciplinaire peut exceptionnellement intervenir
+avant l’issue de la procédure pénale.
 Art. 62
 
 Mesures disciplinaires
@@ -1815,25 +1824,7 @@ a.
 l’avertissement;
 
 b.78 …
-75
-76
-77
-78
-
-24
-
-Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-RS 172.021
-RS 172.021
-Abrogée par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2453).
-
-Personnel du TF. O
-
 c.
-
-172.220.114
 
 le changement de domaine d’activité.
 
@@ -1861,7 +1852,23 @@ ans après la dernière violation.
 2 La prescription est suspendue aussi longtemps qu’une procédure pénale est en
 
 cours à raison des mêmes faits ou qu’un recours demeure pendant contre une décision prise dans la procédure disciplinaire.
+
+77
+78
+79
+
+RS 172.021
+Abrogée par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+25
+
+172.220.114
 Art. 64
+
+Conseil fédéral et administration fédérale
 
 Responsabilité civile
 (art. 25 LPers)
@@ -1888,11 +1895,6 @@ Suspension
 1 A titre provisionnel, l’employé peut être suspendu de son activité sans délai, ou
 
 affecté à une autre fonction, notamment lorsque:
-
-79
-80
-81
-
 a.
 
 des faits graves, à caractère pénal ou disciplinaire, sont constatés ou soupçonnés; ou
@@ -1901,17 +1903,7 @@ b.
 
 des manquements répétés sont établis; ou
 
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-RS 170.32
-RS 170.321
-
-25
-
-172.220.114
 c.
-
-Conseil fédéral et administration fédérale
 
 une procédure en cours est entravée.
 
@@ -1926,10 +1918,22 @@ Suspension après résiliation des rapports de travail
 1 Si les rapports de travail sont résiliés par l’autorité compétente, celle-ci peut pro-
 
 noncer la suspension de l’employé si la confiance nécessaire n’est plus garantie.
-2 L’employé
+2 L’employé doit déclarer tout revenu de remplacement perçu auprès d’autres em-
 
-doit déclarer tout revenu de remplacement perçu auprès d’autres
-employeurs ou mandants. Ce revenu est déduit de son salaire.
+ployeurs ou mandants. Ce revenu est déduit de son salaire.
+
+80
+81
+82
+
+26
+
+RS 170.32
+RS 170.321
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+Personnel du TF. O
 
 Section 13
 
@@ -1938,8 +1942,10 @@ Mesures en faveur du personnel
 Art. 67
 
 Droit au salaire en cas de maladie ou accident
-(art. 29 LPers)
 
+172.220.114
+
+(art. 29 LPers)
 1 En
 
 cas d’empêchement de travailler pour cause de maladie ou accident,
@@ -1967,24 +1973,6 @@ satisfont aux exigences fixées dans le descriptif de poste.83
 le contrat résilié le prévoyait. Le salaire perçu en vertu du nouveau contrat de travail
 ainsi que les prestations financières de l’assurance-invalidité et de PUBLICA sont
 imputés sur le salaire versé.84
-
-82
-83
-84
-
-26
-
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-
-Personnel du TF. O
-
-172.220.114
-
 7 Au terme des délais fixés aux al. 1 à 3, l’employé perd tout droit au salaire, que le
 
 contrat de travail subsiste ou non.85
@@ -1999,6 +1987,27 @@ Réduction du salaire
 1 Les allocations sociales sont versées en entier pendant le maintien du salaire selon
 
 l’art. 67, al. 2 et 3; elles sont ensuite supprimées.
+
+83
+84
+85
+86
+
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453). Voir les dips. trans. de cette mod. à l’art. 89a.
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+27
+
+172.220.114
+
+Conseil fédéral et administration fédérale
+
 2 La réduction selon l’art. 67, al. 2, n’intervient pas lorsque l’activité doit être sus-
 
 pendue en raison d’un accident ou d’une maladie professionnels.
@@ -2035,24 +2044,6 @@ Service militaire, de protection civile et service civil
 tion civile obligatoire, ou pendant la durée du service civil, le salaire est versé sans
 réduction. Les allocations légales pour perte de gain sont versées à l’employeur.
 2 Si l’employé perçoit le supplément de solde, celui-ci est déduit du salaire.
-
-85
-86
-87
-
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-
-27
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 3 L’employeur peut exiger la restitution du salaire versé pour la durée de l’instruc-
 
 tion militaire de base, dans la mesure où ce salaire excède les allocations pour perte
@@ -2062,7 +2053,18 @@ de gain, si les rapports de travail ont duré moins de quatre ans.
 ouvrables par année.
 5 Les allocations sociales sont versées sans réduction.
 
+87
+
+28
+
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+Personnel du TF. O
+
 Art. 71
+
+172.220.114
 
 Maintien du salaire en cas de maternité
 (art. 29, al. 1, LPers)
@@ -2103,13 +2105,18 @@ Maintien du salaire en cas d’adoption
 
 l’entretien et l’éducation en vue d’une adoption ultérieure, son salaire lui est versé
 pendant deux mois.91
+2 Si les deux parents adoptifs travaillent dans l’administration fédérale, le droit au
+
+versement du salaire ne vaut que pour un seul d’entre eux. Ils peuvent se répartir
+librement les deux mois d’absence.92
+3 Les réglementations cantonales sont réservées.93
 
 88
 89
 90
 91
-
-28
+92
+93
 
 Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 2453).
@@ -2119,18 +2126,17 @@ Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis
 1er juil. 2013 (RO 2013 2453).
 Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
 
-Personnel du TF. O
+29
 
 172.220.114
-
-2 Si les deux parents adoptifs travaillent dans l’administration fédérale, le droit au
-
-versement du salaire ne vaut que pour un seul d’entre eux. Ils peuvent se répartir
-librement les deux mois d’absence.92
-3 Les réglementations cantonales sont réservées.93
-
 Art. 73
+
+Conseil fédéral et administration fédérale
 
 Maintien du salaire en cas de décès
 (art. 29, al. 2, LPers)
@@ -2162,27 +2168,6 @@ Prescription
 Les créances résultant des rapports de travail se prescrivent conformément aux
 art. 127 et 128 CO96.
 
-92
-93
-94
-95
-96
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5957).
-RS 172.220.111.3
-RS 220
-
-29
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 Section 14
 
 Restructurations et réorganisations97
@@ -2192,11 +2177,39 @@ Art. 77
 Mesures en cas de restructurations et réorganisations98
 (art. 10, 19 et 31 LPers)99
 
-1 Les restructurations et réorganisations sont mises en œuvre de manière socialement.100
+1 Les restructurations et réorganisations sont mises en œuvre de manière socialement
+
+supportable.100
+
+94
+
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5957).
+95
+RS 172.220.111.3
+96
+RS 220
+97
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+98
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+99
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+100 Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453). Erratum du 29 janvier 2019 (RO 2019 419).
+
+30
+
+Personnel du TF. O
+
+172.220.114
+
 2 Les mesures suivantes doivent prévaloir sur la résiliation des rapports de travail:
 
-a.101 affectation de l’employé à un autre poste pouvant raisonnablement être
-exigé;
+a.101 affectation de l’employé à un autre poste pouvant raisonnablement être exigé;
 b.102 …
 c.
 
@@ -2218,39 +2231,7 @@ d’un nouveau poste.
 
 d’un plan social avec les partenaires sociaux.104
 
-97
-98
-99
-100
-101
-102
-103
-104
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Abrogée par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2339).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juil. 2004 (RO 2004 2995).
-
-Personnel du TF. O
-
 Art. 78
-
-172.220.114
 
 Prestations en cas de mise à la retraite anticipée dans le cadre d’une
 restructuration ou d’une réorganisation105
@@ -2260,6 +2241,15 @@ restructuration ou d’une réorganisation105
 
 anticipée à partir de 55 ans révolus au plus tôt, pour autant qu’il n’ait pas refusé un
 autre poste pouvant raisonnablement être exigé de lui:107
+
+101
+102
+103
+104
+105
+106
+107
+
 a.
 
 si son poste est supprimé; ou
@@ -2270,8 +2260,28 @@ si son domaine d’activité est modifié dans une mesure importante; ou
 
 c.
 
-si la mesure intervient dans le cadre d’une action de solidarité avec des
-employés plus jeunes, dont les postes sont supprimés.
+si la mesure intervient dans le cadre d’une action de solidarité avec des employés plus jeunes, dont les postes sont supprimés.
+
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Abrogée par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2339).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
+1er juil. 2004 (RO 2004 2995).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 2453).
+
+31
+
+172.220.114
+
+Conseil fédéral et administration fédérale
 
 2 Si l’employé est âgé de 55 à 62 ans au moment de sa retraite anticipée, il touche la
 rente de vieillesse à laquelle il aurait droit dans le cas d’une retraite après l’âge de
@@ -2291,15 +2301,6 @@ de travail
 (art. 19, al. 3 et 31, al. 5, LPers)
 
 L’employeur peut également fournir à l’employé âgé de 60 ans révolus les prestations prévues à l’art. 78:
-
-105
-106
-107
-108
-109
-110
-111
-
 a.
 
 si les rapports de travail sont résiliés d’un commun accord pour des raisons
@@ -2308,27 +2309,6 @@ d’exploitation ou de politique du personnel; et
 b.
 
 s’il n’existe pas de motif de résiliation selon l’art. 10, al. 3 ou 4, LPers.
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 2453).
-Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2339).
-Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
-(RO 2015 2339).
-Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2339).
-Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
-(RO 2015 2339).
-
-31
-
-172.220.114
-
-Conseil fédéral et administration fédérale
 
 Section 15
 
@@ -2351,6 +2331,30 @@ les cas prévus à l’art. 33, al. 2, LPers.
 3 Les partenaires sociaux du Tribunal fédéral sont les associations du personnel de la
 
 Confédération reconnues.
+
+108
+109
+110
+111
+112
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2339).
+Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2339).
+Nouvelle teneur selon le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2339).
+Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2339).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
+1er juil. 2004 (RO 2004 2995).
+
+172.220.114
+
+Personnel du TF. O
+
 4 Dans la mesure où le Tribunal fédéral reprend pour l’essentiel un règlement de
 
 l’administration générale de la Confédération, les informations et consultations se
@@ -2390,21 +2394,6 @@ autant de femmes que d’hommes.
 
 général de sexe différent. La Délégation du personnel désigne deux membres, dont
 l’un au moins en son sein et au moins un greffier. Le chef du personnel préside.
-
-112
-
-Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juil. 2004 (RO 2004 2995).
-113 Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5627).
-114 RS 151.1
-
-32
-
-172.220.114
-
-Personnel du TF. O
-
 3 La procédure est réglée par les dispositions de l’ordonnance du 10 décembre 2004
 
 concernant la commission de conciliation selon la loi sur l’égalité115, applicables par
@@ -2422,7 +2411,26 @@ Les dispositions de l’ordonnance du 26 octobre 2011 concernant la protection d
 données personnelles du personnel de la Confédération117 sont applicables par analogie au traitement des données personnelles des candidats, des employés et des
 anciens employés du Tribunal fédéral, sous réserve des dérogations prévues dans la
 présente section.
+113
+114
+115
+116
+117
+
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5627).
+RS 151.1
+RS 172.327.1
+Introduite par le ch. I de l’O du TF du 17 août 2012, en vigueur depuis le 17 août 2012
+(RO 2012 5413).
+RS 172.220.111.4
+
+33
+
+172.220.114
 Art. 80c
+
+Conseil fédéral et administration fédérale
 
 Conservation, archivage et destruction
 
@@ -2452,27 +2460,6 @@ Préposé à la protection des données
 
 1 Le préposé à la protection des données du Tribunal fédéral est:
 
-115
-116
-117
-118
-119
-120
-
-RS 172.327.1
-Introduite par le ch. I de l’O du TF du 17 août 2012, en vigueur depuis le 17 août 2012
-(RO 2012 5413).
-RS 172.220.111.4
-RS 152.21
-Loi du 17 juin 2005 sur le TF (RS 173.110)
-RS 172.010.442
-
-33
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
 a.
 
 le conseiller à la protection des données au sens de l’art. 11a, al. 5, let. e, de
@@ -2495,6 +2482,25 @@ Section 16
 
 Art. 81123
 
+118
+119
+120
+121
+122
+123
+
+34
+
+RS 152.21
+Loi du 17 juin 2005 sur le TF (RS 173.110)
+RS 172.010.442
+RS 235.1
+RS 235.11
+Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
+(RO 2013 2453).
+
+Personnel du TF. O
+
 Section 17
 
 Compétences
@@ -2502,6 +2508,8 @@ Compétences
 Art. 82124
 
 Cour plénière
+
+172.220.114
 
 La Cour plénière est compétente pour la création, la modification et la cessation des
 rapports de travail du Secrétaire général et de son remplaçant.
@@ -2514,11 +2522,6 @@ Commission administrative
 
 greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire
 général.126 Sa compétence porte notamment sur:
-
-121
-122
-123
-
 a.
 
 l’engagement (art. 13);
@@ -2535,23 +2538,6 @@ les augmentations de salaire et les indemnités de fonction, primes de prestatio
 d.
 
 l’évaluation des fonctions (art. 37);
-
-RS 235.1
-RS 235.11
-Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013
-(RO 2013 2453).
-124 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-125 Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-126 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-
-34
-
-Personnel du TF. O
-
-172.220.114
 
 e.
 
@@ -2589,7 +2575,22 @@ Art. 85
 Secrétaire général
 
 Le Secrétaire général est compétent pour les affaires concernant les autres employés.
+
+124
+
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+125 Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+126 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+35
+
+172.220.114
 Art. 86
+
+Conseil fédéral et administration fédérale
 
 Droit de proposition
 
@@ -2622,32 +2623,18 @@ Prescriptions d’exécution
 Commission administrative édicte les directives relatives aux conditions
 d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).131
 
+2 La Commission administrative et le Secrétaire général adoptent, dans leurs domai-
+
+nes respectifs, des circulaires et des directives en complément de la présente ordonnance, concernant notamment:
+
 127
 128
 129
 130
 131
 
-Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
+36
 
-35
-
-172.220.114
-
-Conseil fédéral et administration fédérale
-
-2 La Commission administrative et le Secrétaire général adoptent, dans leurs domai-
-
-nes respectifs, des circulaires et des directives en complément de la présente ordonnance, concernant notamment:
 a.
 
 la formation continue des greffiers (art. 2, al. 6);
@@ -2688,6 +2675,19 @@ j.
 
 la délégation du personnel (art. 80).
 
+Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+Personnel du TF. O
+
 Section 18
 
 Dispositions finales
@@ -2695,6 +2695,8 @@ Dispositions finales
 Art. 88
 
 Modification du droit en vigueur
+
+172.220.114
 
 …132
 Art. 89
@@ -2717,20 +2719,7 @@ sont régis par le nouveau droit.
 
 de l’ancien au nouveau système salarial, le maintien du salaire actuel, augmenté de
 la compensation du renchérissement, est garanti.
-
-132
-133
-
-36
-
-Les mod. peuvent être consultées au RO 2001 3258.
-[RO 2001 1846. RO 2007 4477 ch. I 7]
-
-Personnel du TF. O
-
 Art. 89a134
-
-172.220.114
 
 Dispositions transitoires de la modification du 24 juin 2013
 
@@ -2755,6 +2744,21 @@ l’employé était dans l’incapacité de travailler pour cause de maladie ou
 d’accident avant l’entrée en vigueur de la modification du 24 juin 2013, la durée de
 l’incapacité de travailler est déduite de la période de deux ans prévue à l’art. 18a.
 
+132
+133
+134
+
+Les mod. peuvent être consultées au RO 2001 3258.
+[RO 2001 1846. RO 2007 4477 ch. I 7]
+Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 2453).
+
+37
+
+172.220.114
+
+Conseil fédéral et administration fédérale
+
 5 Si l’employé n’atteint qu’après l’entrée en vigueur de la modification du 24 juin
 2013 la période de trois mois pendant laquelle il a repris le travail à raison d’au
 moins 50 %, selon l’art. 67, al. 5, de l’ancien droit, l’incapacité de travailler n’est
@@ -2774,17 +2778,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-134
-
-Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 2453).
-135 Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
-(RO 2015 2339).
-
-37
-
-172.220.114
+135
 
 38
 
-Conseil fédéral et administration fédérale
+Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2339).

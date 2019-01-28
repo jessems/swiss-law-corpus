@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20160101-it-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20190129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20190129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale del Tribunale federale
 172.220.114
 
 (OPersTF)
-del 27 agosto 2001 (Stato 1° gennaio 2016)
+del 27 agosto 2001 (Stato 29 gennaio 2019)
 
 Il Tribunale federale svizzero,
 visto l’articolo 37 capoverso 2 della legge federale del 24 marzo 20001 sul personale
@@ -29,9 +29,7 @@ Art. 1
 1 La presente ordinanza disciplina i rapporti di lavoro del personale2 del Tribunale
 
 federale. Circolari e direttive la completano.3
-2 L’ordinanza del 3 luglio 20014 sul personale federale
-
-è applicabile nella misura in
+2 L’ordinanza del 3 luglio 20014 sul personale federale è applicabile nella misura in
 
 cui la presente ordinanza vi si riferisce.
 3 La presente ordinanza non si applica:
@@ -2182,6 +2180,7 @@ piano sociale con le parti sociali.103
 97
 98
 99
+
 100
 101
 102
@@ -2194,7 +2193,8 @@ Nuovo testo giusta il n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° l
 Nuovo testo giusta il n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 2453).
 Nuovo testo giusta il n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 2453).
+(RU 2013 2453). La correzione del 29 gen. 2019 concerne soltanto il testo francese
+(RU 2019 419).
 Nuovo testo giusta il n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 2453).
 Abrogata dal n. I dell’O del TF del 24 giu. 2013, con effetto dal 1° lug. 2013
@@ -2347,6 +2347,7 @@ donne e di uomini.
 2 Il datore di lavoro è rappresentato da due collaboratori scientifici del Segretariato
 
 generale di sesso diverso. La delegazione del personale designa due membri di cui
+
 111
 
 Nuovo testo giusta il n. I dell’O del TF del 24 mag. 2004, in vigore dal 1° lug. 2004
@@ -2418,7 +2419,7 @@ Introdotta dal n. I dell’O del TF del 17 ago. 2012, in vigore dal 17 ago. 2012
 (RU 2012 5413).
 RS 172.220.111.4
 RS 152.21
-L del 17 giu. 2005 sul Tribunale federale (RS 173.110)
+L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 RS 172.010.442
 
 Personale del TF. O
