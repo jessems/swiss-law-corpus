@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2018-12-05"
-source: "https://www.lexfind.ch/tolv/170967/fr"
+version: "2019-01-29"
+source: "https://www.lexfind.ch/tolv/182464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ du 27 octobre 1999
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi); (12)
-vu l’article 2 du règlement général d’exécution de la loi sur la protection des monuments, de la nature et des sites, du 29 novembre 1976,
+vu l’article 2 du règlement général d’exécution de la loi sur la protection des monuments, de la nature et des sites, du 29 novembre 1976;
+vu l'article 11 de la loi sur la biodiversité, du 14 septembre 2012, (14)
 arrête :
 
 Chapitre I Assujettissement
@@ -31,7 +32,9 @@ Art. 2 Champ d’application
 1 Le règlement est applicable aux arbres situés en dehors de la forêt, telle que définie à l’article 2 de la loi sur les forêts, du 20 mai 1999, ainsi qu’aux haies vives et boqueteaux
 présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
-3 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
+3 Les mesures arrêtées en application de la législation fédérale et cantonale sur les forêts, destinées à prévenir et réparer les dégâts qui sont causés par des organismes nuisibles
+particulièrement dangereux, sont applicables aux arbres situés en dehors de la forêt.(13)
+4 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges). (13)
 Art. 3 Autorisation
 1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (ci-après :
 département), sous réserve de l’alinéa 2.(12)
@@ -89,10 +92,10 @@ développement, du 29 juin 1957.(12)
 4 Lorsqu’une modification d’un plan localisé de quartier intervient, le département chargé de l’aménagement en informe l'office cantonal de manière à ce que ce dernier puisse se
 prononcer. (12)
 Art. 9 (9) Coordination avec les autorisations de construire
+
 Lorsqu'une autorisation d'abattage ou de défrichage est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril
 1988, s'applique.
 Art. 10 Cas de peu d’importance
-
 1 Le département détermine, en fonction de l’espèce, des dimensions et de l’emplacement des végétaux, ainsi que du motif invoqué et en se fondant sur les directives qu'il édicte, les
 cas de peu d’importance.(12)
 2 Les autorisations relatives à ces cas sont dispensées de publication.
@@ -136,7 +139,8 @@ boqueteaux existants.
 2 Il leur incombe :
 a) de traiter les arbres malades ou dépérissants;
 b) de prendre, notamment lors de travaux, toutes précautions utiles pour assurer la survie des arbres, haies vives et boqueteaux, en se conformant aux directives édictées par le
-département.
+département;
+c) d'appliquer les mesures arrêtées par le département destinées à prévenir et réparer les dégâts causés par des organismes nuisibles particulièrement dangereux. (13)
 Art. 15 Conditions de l’autorisation
 1 L’autorisation d’abattage d’arbres ou de défrichage de haies vives et de boqueteaux est assortie, en principe, de l’obligation de réaliser des mesures compensatoires.
 2 Une valeur de remplacement est attribuée aux végétaux dont l’abattage ou le défrichage est autorisé.
@@ -166,17 +170,16 @@ Art. 18 Contributions de remplacement
 en tout ou partie à la valeur de remplacement fixée à l’article 15, alinéa 2. Cette contribution doit parvenir au département avant l’exécution des abattages autorisés.
 2 Une contribution de remplacement est également perçue par le département, après sommation et sans préjudice des sanctions prévues par la loi, en cas d’inexécution ou de
 mauvaise exécution des compensations en nature.
-Art. 18A(2) Fonds de compensation
-1 Le fonds de compensation est destiné au financement des mesures encouragées ou réalisées par le département conformément au but du présent règlement.
+Art. 18A(2) Fonds de compensation pour les arbres (14)
+1 Le fonds de compensation pour les arbres dépend du fonds en faveur de la biodiversité institué par l'article 11 de la loi sur la biodiversité, du 14 septembre 2012. (14)
 2 Il est alimenté par les contributions de remplacement prévues à l'article 18. (12)
-3 Il peut notamment financer :
-a) les plantations nouvelles, ainsi que la restauration de la végétation formant les éléments majeurs du paysage urbain et rural;
-b) les études liées à la gestion du patrimoine arboré et tout ou partie des travaux que celles-ci préconisent;
-c) la veille sanitaire du patrimoine arboré;
-d) la rétribution d'experts extérieurs à l'administration, mandatés par le département.
-4 Les modalités d'exécution et la part d'aide attribuée sont fixées dans des directives édictées par le département, qui gère le fonds.
+3 Il est destiné au financement des mesures suivantes :
+a) les plantations nouvelles;
 
-5 Le département peut confier, sur la base de conventions, la gestion de contributions de remplacement à des fondations ou des établissements de droit public.
+b) la conservation et la restauration de la végétation formant les éléments majeurs du paysage urbain et rural. (14)
+4 Les modalités d'exécution et la part d'aide attribuée sont fixées dans des directives édictées par le département, qui gère le fonds.
+5 Le département peut confier, sur la base de conventions, la gestion de contributions de remplacement à des collectivités publiques, des fondations ou des établissements de droit
+public.(14)
 Art. 19 Responsabilité
 1 Le propriétaire est responsable vis-à-vis du département de l’exécution des compensations en nature et, lorsque ces dernières ne sont pas réalisables, du paiement des montants
 compensatoires.
@@ -290,6 +293,12 @@ Entrée en vigueur
 
 05.12.2018
 
+18.09.2019
+22.01.2020
+
+01.10.2019
+29.01.2020
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
 2. n. : 3/2, 17/4, 18A, 21/4;
@@ -308,3 +317,6 @@ n.t. : 3/1, 5/1b;
 a. : 4/1c, 12/1c
 12. n. : 6A, (d. : 12/2-4 >> 12/3-5) 12/2;
 n.t. : 1°cons., 3/1, 4/3, 5/1a, 6, 7/1, 8/1, 8/4, 10/1, 11/2, 11/3, 17A/3, 18A/2, 21A/1, 21A/4
+13. n. : (d. : 2/3 >> 2/4) 2/3, 14/2c
+14. n. : 3°cons.;
+n.t. : 18A (note), 18A/1, 18A/3, 18A/5
