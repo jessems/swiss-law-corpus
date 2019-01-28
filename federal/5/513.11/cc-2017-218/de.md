@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Verordnung vom 29. März 2017 über die Strukturen der Armee (VSA)"
 short: "VSA"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20180101-de-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20190129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20190129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VSA)
-vom 29. März 2017 (Stand am 1. Januar 2018)
+vom 29. März 2017 (Stand am 29. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 60 Absatz 3 des Militärgesetzes vom 3. Februar 19951 (MG)
@@ -212,7 +212,7 @@ Strukturen der Armee. V
 
 513.11
 
-d.3 Militärdienstpflichtige, bei denen ungeordnete persönliche Verhältnisse gemäss Artikel 33 Absatz 2 der Verordnung vom 22. November 20174 über die
+d.3 Militärdienstpflichtige, bei denen besondere persönliche Verhältnisse gemäss Artikel 33 Absatz 2 der Verordnung vom 22. November 20174 über die
 Militärdienstpflicht vorliegen und die deshalb vorübergehend nicht in einer
 Funktion bei der Truppe eingesetzt werden können;
 e.
@@ -278,9 +278,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 3
+
 4
 
-Fassung gemäss Anhang 7 Ziff. II 4 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+Fassung gemäss Anhang 7 Ziff. II 4 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405). Berichtigung vom 29. Jan. 2019
+(AS 2019 421).
 SR 512.21
 
 3

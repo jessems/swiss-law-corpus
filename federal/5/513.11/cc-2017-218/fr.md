@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordonnance du 29 mars 2017 sur les structures de l'armée (OStrA)"
 short: "OStrA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20180101-fr-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20190129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20190129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les structures de l’armée
 513.11
 
 (OStrA)
-du 29 mars 2017 (Etat le 1er janvier 2018)
+du 29 mars 2017 (Etat le 29 janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 60, al. 3, de la loi du 3 février 1995 sur l’armée (LAAM)1,
@@ -280,10 +280,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2018.
 
 3
+
 4
 
 Nouvelle teneur selon le ch. II 4 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations
-militaires, en vigueur le 1er janv. 2018 (RO 2017 7405).
+militaires, en vigueur le 1er janv. 2018 (RO 2017 7405). Erratum du 29 janv. 2019, ne
+concerne que le texte allemand (RO 2019 421).
 RS 512.21
 
 3
