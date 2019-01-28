@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordinanza del 29 marzo 2017 sulle strutture dell'esercito (OStrE)"
 short: "OStrE"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20180101-it-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20190129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-218-20190129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strutture dell’esercito
 513.11
 
 (OStrE)
-del 29 marzo 2017 (Stato 1° gennaio 2018)
+del 29 marzo 2017 (Stato 29 gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 60 capoverso 3 della legge militare del 3 febbraio 19951 (LM);
@@ -277,10 +277,12 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 3
+
 4
 
 Nuovo testo giusta il n. II 4 dell’all. 7 all’O del 22 nov. 2017 concernente l’obbligo di
-prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405).
+prestare servizio militare, in vigore dal 1° gen. 2018 (RU 2017 7405). La correzzione del
+29 gen. 2019 concerne soltanto il testo tedesco (RU 2019 421).
 RS 512.21
 
 3
