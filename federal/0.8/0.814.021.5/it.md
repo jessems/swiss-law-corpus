@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190101-it-pdf-a.pdf"
+version: "2019-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Adottato dalla 28a riunione delle Parti a Kigali il 15 ottobre 2016
 Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 1° gennaio 2019)
+(Stato 29 gennaio 2019)
 
 Traduzione
 Art. 1
@@ -56,7 +56,7 @@ RS 0.814.021
 
 0.814.021.5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Art. 2J
 Dopo l’articolo 2I del Protocollo è inserito il seguente articolo:
@@ -203,7 +203,7 @@ F, i livelli calcolati di:»
 
 0.814.021.5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 All’articolo 3 del Protocollo, alla fine della lettera a), punto i), viene aggiunto il
 testo seguente: «, salvo se altrimenti specificato al paragrafo 2;»
@@ -289,7 +289,7 @@ tali misure nel modo seguente:
 
 0.814.021.5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 (iv) dal 2042 al 2046: 70 %
 (v) 2047 e anni successivi: 15 %;
@@ -401,7 +401,7 @@ Gruppo
 
 …
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanze
 
@@ -689,7 +689,7 @@ HFC-227ea
 
 0.814.021.5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Gruppo
 
@@ -814,15 +814,14 @@ attesa dell’entrata in vigore dell’emendamento.
 
 0.814.021.5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione l’8 novembre 2018
+Campo d’applicazione il 29 gennaio 20195
 Stati partecipanti
 
 Ratifica
 
-Entrata in vigore
-
+Andorra
 Australia
 Austria
 Barbados
@@ -837,15 +836,19 @@ Comore
 Corea (Nord)
 Costa Rica
 Côte d’Ivoire
+Croazia
+Danimarca a
 Ecuador
 Estonia
 Finlandia
 Francia
 Gabon
 Germania
+Giappone
 Grecia
 Grenada
 Guinea-Bissau
+Honduras
 Irlanda
 Isole Marshall
 Kiribati
@@ -858,191 +861,208 @@ Maldive
 Mali
 Messico
 Micronesia
+
+23 gennaio
+27 ottobre
+27 settembre
+19 aprile
+4 giugno
+19 marzo
+1° maggio
+26 luglio
+3 novembre
+27 settembre
+19 settembre
+16 novembre
+21 settembre
+23 maggio
+29 novembre
+6 dicembre
+6 dicembre
+22 gennaio
+27 settembre
+14 novembre
+29 marzo
+28 febbraio
+14 novembre
+18 dicembre
+5 ottobre
+29 maggio
+22 ottobre
+28 gennaio
+12 marzo
+15 maggio
+26 ottobre
+16 novembre
+17 agosto
+24 luglio
+16 novembre
+21 novembre
+13 novembre
+31 marzo
+25 settembre
+12 maggio
+
+5
+
+12
+
+Entrata in vigore
+
+2019
+2017
+2018
+2018
+2018
+2018
+2018
+2018
+2017
+2018
+2017
+2017
+2017
+2018
+2017
+2018
+2018
+2018
+2018
+2017
+2018
+2018
+2017
+2018
+2018
+2018
+2018
+2019
+2018
+2017
+2018
+2017
+2018
+2018
+2017
+2017
+2017
+2017
+2018
+2017
+
+23 aprile
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+28 aprile
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+
+RU 2018 5421 e 2019 601.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+
+Sostanze che impoveriscono lo strato di ozono.
+Emendamento al Prot. di Montreal
+
+0.814.021.5
+
+Stati partecipanti
+
+Ratifica
+
+Entrata in vigore
+
 Niger
+Nigeria
 Niue
 Norvegia
 Paesi Bassi
 Palau
 Panama
 Paraguay
+Polonia
 Portogallo
 Regno Unito
-
-27 ottobre
-2017
-27 settembre 2018
-19 aprile
-2018
-4 giugno
-2018
-19 marzo
-2018
-1° maggio
-2018
-26 luglio
-2018
-3 novembre 2017
-27 settembre 2018
-19 settembre 2017
-16 novembre 2017
-21 settembre 2017
-23 maggio
-2018
-29 novembre 2017
-22 gennaio
-2018
-27 settembre 2018
-14 novembre 2017
-29 marzo
-2018
-28 febbraio
-2018
-14 novembre 2017
-5 ottobre
-2018
-29 maggio
-2018
-22 ottobre
-2018
-12 marzo
-2018
-15 maggio
-2017
-26 ottobre
-2018
-16 novembre 2017
-17 agosto
-2018
-24 luglio
-2018
-16 novembre 2017
-21 novembre 2017
-13 novembre 2017
-31 marzo
-2017
-25 settembre 2018
-12 maggio
-2017
-29 agosto
-2018
-24 aprile
-2018
-6 settembre 2017
-8 febbraio
-2018
-29 agosto
-2017
-28 settembre 2018
-1° novembre 2018
-17 luglio
-2018
-14 novembre 2017
-
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-
-12
-
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-
-0.814.021.5
-
-Sostanze che impoveriscono lo strato di ozono.
-Emendamento al Prot. di Montreal
-
-Stati partecipanti
-
-Ratifica
-
 Ruanda
 Samoa
 Senegal
 Slovacchia
+Slovenia
 Sri Lanka
 Svezia
 Svizzera
@@ -1056,42 +1076,59 @@ Unione europea*
 Uruguay
 Vanuatu
 
+29 agosto
+2018
+20 dicembre 2018
+24 aprile
+2018
+6 settembre 2017
+8 febbraio
+2018
+29 agosto
+2017
+28 settembre 2018
+1° novembre 2018
+7 gennaio
+2019
+17 luglio
+2018
+14 novembre 2017
 23 maggio
+2017
 23 marzo
+2018
 31 agosto
-16 novembre
-28 settembre
-17 novembre
-7 novembre
+2018
+16 novembre 2017
+7 dicembre 2018
+28 settembre 2018
+17 novembre 2017
+7 novembre 2018
 8 marzo
-17 settembre
-17 novembre
-21 settembre
+2018
+17 settembre 2018
+17 novembre 2017
+21 settembre 2017
 21 giugno
-14 settembre
-27 settembre
-12 settembre
+2018
+14 settembre 2018
+27 settembre 2018
+12 settembre 2018
 20 aprile
-
-Entrata in vigore
-
-2017
-2018
-2018
-2017
-2018
-2017
-2018
-2018
-2018
-2017
-2017
-2018
-2018
-2018
-2018
 2018
 
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+7 aprile
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1109,6 +1146,18 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
 2019
 2019
 2019
@@ -1127,10 +1176,11 @@ Entrata in vigore
 2019
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a L’ Emendamento al Prot. di Montreal non si applica alla Groenlandia.
 
 13
 
@@ -1138,4 +1188,4 @@ internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 14
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
