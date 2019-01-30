@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20181222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20181222-fr-pdf-a.pdf"
+version: "2019-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 22 décembre 2018)
+du 18 décembre 2017 (Etat le 31 janvier 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -51,9 +51,6 @@ produits ci-après des animaux visés aux let. a et b:
 4. carcasses et parties de carcasses, y compris de gibier de chasse,
 5. sous-produits animaux, y compris les cuirs et les peaux.
 
-3 Elle règle le transit de sangliers vivant dans la nature ainsi que l’exportation vers
-
-les États membres de l’UE, la Norvège et l’Islande.7
 RO 2017 7647
 1
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis le
@@ -74,11 +71,15 @@ RS 817.190
 1
 
 916.443.107
-Art. 28
 
 Production agricole
 
+3 Elle règle le transit de sangliers vivant dans la nature ainsi que l’exportation vers
+
+les États membres de l’UE, la Norvège et l’Islande.7
 Interdiction d’importer
+
+Art. 28
 
 1 Il est interdit d’importer les animaux et produits animaux visés à l’art. 1, al. 2, en
 
@@ -111,6 +112,7 @@ d’exécution 2014/709/UE13
 En dérogation à l’art. 2, al. 1 let. a, l’importation d’animaux et de produits animaux
 en provenance des zones réglementées dans la décision d’exécution 2014/709/UE
 est admise aux conditions suivantes: 14
+a.
 
 7
 8
@@ -125,14 +127,7 @@ est admise aux conditions suivantes: 14
 
 2
 
-a.
-
 les conditions prévues dans la décision d’exécution 2014/709/UE applicables à l’exportation à destination des États membres qui ne sont pas touchés par la peste porcine africaine sont remplies;
-
-b.
-
-l’autorité compétente de l’État membre concerné a autorisé l’exportation.
-
 Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis le 15 juin 2018
 (RO 2018 2327).
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le
@@ -158,9 +153,13 @@ Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
 les États membres de l’UE, l’Islande et la Norvège. O de l’OSAV
 
-Art. 515
+b.
 
 916.443.107
+
+l’autorité compétente de l’État membre concerné a autorisé l’exportation.
+
+Art. 515
 
 Importation en provenance des zones infectées
 
@@ -247,10 +246,10 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2018/2015, JO L 322 du 18.12.2018, p. 57.
+(UE) 2019/100, JO L 20 du 23.1.2019, p. 8.
 
-L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
-du virus de la peste porcine africaine:
+L’annexe de la décision d’exécution précitée classe certaines zones des États
+membres concernés dans les quatre parties ci-après en fonction du risque d’introduction du virus de la peste porcine africaine:
 Partie I
 
 Zone réglementée en raison du risque découlant d’une proximité relative
@@ -283,8 +282,8 @@ Hongrie
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 30 nov. 2018 (RO 2018 4299). Mise à
-jour selon le ch. I de l’O de l’OSAV du 21 déc. 2018, en vigueur depuis le 22 déc. 2018
-(RO 2018 5337).
+jour selon le ch. I de l’O de l’OSAV du 28 janv. 2019, en vigueur depuis le 31 janv. 2019
+(RO 2019 423).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
