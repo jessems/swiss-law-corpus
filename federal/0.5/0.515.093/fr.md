@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2016-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-fr-pdf-a.pdf"
+version: "2019-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20190131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20190131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20121
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 28 décembre 2016)
+(Etat le 31 janvier 2019)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le fait que les populations civiles et les personnes
@@ -132,8 +132,7 @@ Obligations générales et champ d’application
 (a) employer d’armes à sous-munitions;
 (b) mettre au point, produire, acquérir de quelque autre manière, stocker, conserver ou transférer à quiconque, directement ou indirectement, des armes à
 sous-munitions;
-(c) assister, encourager ou inciter quiconque à s’engager dans toute activité
-interdite à un Etat partie en vertu de la présente Convention.
+(c) assister, encourager ou inciter quiconque à s’engager dans toute activité interdite à un Etat partie en vertu de la présente Convention.
 2. Le par. 1 du présent article s’applique, mutatis mutandis, aux petites bombes
 explosives qui sont spécifiquement conçues pour être dispersées ou libérées d’un
 disperseur fixé à un aéronef.
@@ -217,8 +216,8 @@ sous-munitions.
 
 9.
 
-On entend par «mécanisme d’autodestruction» un mécanisme à fonctionnement automatique incorporé à la munition, qui s’ajoute au mécanisme
-initial de mise à feu de la munition, et qui assure la destruction de la munition à laquelle il est incorporé.
+On entend par «mécanisme d’autodestruction» un mécanisme à fonctionnement automatique incorporé à la munition, qui s’ajoute au mécanisme initial de mise à feu de la munition, et qui assure la destruction de la munition à
+laquelle il est incorporé.
 
 10. On entend par «autodésactivation» le processus automatique qui rend la
 munition inopérante par l’épuisement irréversible d’un élément, par exemple
@@ -236,8 +235,8 @@ moment de l’impact, ou après celui-ci.
 14. On entend par «disperseur» un conteneur qui est conçu pour disperser ou
 libérer des petites bombes explosives et qui demeure fixé sur un aéronef au
 moment où ces bombes sont dispersées ou libérées.
-15. On entend par «petite bombe explosive non explosée» une petite bombe
-explosive qui a été dispersée, libérée par un disperseur ou qui s’en est séparée de toute autre manière et qui aurait dû exploser mais ne l’a pas fait.
+15. On entend par «petite bombe explosive non explosée» une petite bombe explosive qui a été dispersée, libérée par un disperseur ou qui s’en est séparée
+de toute autre manière et qui aurait dû exploser mais ne l’a pas fait.
 Art. 3
 
 Stockage et destruction des stocks
@@ -274,8 +273,7 @@ exceptionnelles justifiant cette prolongation;
 (c) un plan précisant les modalités de destruction des stocks et la date à laquelle
 celle-ci sera achevée;
 (d) la quantité et le type d’armes à sous-munitions et de sous-munitions explosives détenues lors de cette entrée en vigueur de la présente Convention pour
-cet Etat partie, et des autres armes à sous-munitions et sous-munitions
-explosives découvertes après l’entrée en vigueur;
+cet Etat partie, et des autres armes à sous-munitions et sous-munitions explosives découvertes après l’entrée en vigueur;
 (e) la quantité et le type d’armes à sous-munitions et de sous-munitions explosives détruites pendant la période mentionnée au par. 2 du présent article; et
 (f) la quantité et le type d’armes à sous-munitions et de sous-munitions explosives restant à détruire pendant la prolongation proposée et le rythme de destruction annuel prévu.
 5. L’Assemblée des Etats parties, ou la Conférence d’examen, en tenant compte des
@@ -438,13 +436,11 @@ Assistance aux victimes
 
 1. Chaque Etat partie fournira de manière suffisante aux victimes d’armes à sousmunitions dans les zones sous sa juridiction ou son contrôle, et conformément au
 droit international humanitaire et au droit international des droits de l’homme applicables, une assistance prenant en considération l’âge et les sexospécificités, y compris des soins médicaux, une réadaptation et un soutien psychologique, ainsi qu’une
-insertion sociale et économique. Chaque Etat partie mettra tout en œuvre pour
-recueillir des données fiables pertinentes concernant les victimes d’armes à sousmunitions.
+insertion sociale et économique. Chaque Etat partie mettra tout en œuvre pour recueillir des données fiables pertinentes concernant les victimes d’armes à sousmunitions.
 2. En remplissant ses obligations au titre du par. 1 du présent article, chaque Etat
 partie devra:
 (a) évaluer les besoins des victimes des armes à sous-munitions;
-(b) élaborer, mettre en œuvre et faire appliquer toutes les réglementations et
-politiques nationales nécessaires;
+(b) élaborer, mettre en œuvre et faire appliquer toutes les réglementations et politiques nationales nécessaires;
 (c) élaborer un plan et un budget nationaux, comprenant le temps estimé nécessaire à la réalisation de ces activités, en vue de les intégrer aux cadres et aux
 mécanismes relatifs au handicap, au développement et aux droits de
 l’homme, tout en respectant le rôle spécifique et la contribution des acteurs
@@ -493,8 +489,7 @@ destruction des stocks d’armes à sous-munitions et apportera également une a
 au marquage, à l’éducation à la réduction des risques, à la protection des civils, à la
 dépollution et à la destruction prévus à l’art. 4 de la présente Convention.
 6. Lorsque, après l’entrée en vigueur de la présente Convention, des armes à sousmunitions sont devenues des restes d’armes à sous-munitions situés dans des zones
-sous la juridiction ou le contrôle d’un Etat partie, chaque Etat partie qui est en
-mesure de le faire fournira immédiatement une assistance d’urgence à l’Etat partie
+sous la juridiction ou le contrôle d’un Etat partie, chaque Etat partie qui est en mesure de le faire fournira immédiatement une assistance d’urgence à l’Etat partie
 affecté.
 7. Chaque Etat partie qui est en mesure de le faire fournira une assistance visant à la
 mise en œuvre des obligations, mentionnées à l’art. 5 de la présente Convention, de
@@ -552,16 +547,14 @@ Convention;
 par numéro de lot pour chaque type;
 (c) les caractéristiques techniques de chaque type d’armes à sous-munitions
 produites par cet Etat partie préalablement à l’entrée en vigueur de la Convention pour cet Etat, dans la mesure où elles sont connues, ainsi que de
-celles dont l’Etat partie est actuellement propriétaire ou détenteur, en
-indiquant, dans la mesure du possible, le genre de renseignements pouvant
-12
+celles dont l’Etat partie est actuellement propriétaire ou détenteur, en indiquant, dans la mesure du possible, le genre de renseignements pouvant faci12
 
 Armes à sous-munitions. Conv.
 
 0.515.093
 
-faciliter l’identification et l’enlèvement des armes à sous-munitions; ces renseignements comprendront au minimum: les dimensions, le type d’allumeur,
-le contenu en explosif et en métal, des photographies en couleur et tout autre
+liter l’identification et l’enlèvement des armes à sous-munitions; ces renseignements comprendront au minimum: les dimensions, le type d’allumeur, le
+contenu en explosif et en métal, des photographies en couleur et tout autre
 renseignement pouvant faciliter l’enlèvement des restes d’armes à sousmunitions;
 (d) l’état et les progrès des programmes de reconversion ou de mise hors service
 des installations de production d’armes à sous-munitions;
@@ -573,8 +566,7 @@ normes à respecter en matière de sécurité et de protection de l’environnem
 l’al. (e) du présent paragraphe, et les projets pour leur destruction conformément à l’art. 3 de la présente Convention;
 (h) dans la mesure du possible, la superficie et la localisation de toutes les zones
 contaminées par les armes à sous-munitions sous sa juridiction ou son contrôle, avec autant de précisions que possible sur le type et la quantité de
-chaque type de restes d’armes à sous-munitions dans chacune des zones
-affectées et la date de leur emploi;
+chaque type de restes d’armes à sous-munitions dans chacune des zones affectées et la date de leur emploi;
 (i)
 
 l’état et les progrès des programmes de dépollution et de destruction de tous
@@ -592,7 +584,7 @@ sous-munitions et se trouvant sous sa juridiction ou son contrôle où se trouve
 
 (k) l’état et les progrès de la mise en œuvre de ses obligations conformément à
 l’art. 5 de la présente Convention pour assurer de manière suffisante aux victimes d’armes à sous-munitions une assistance prenant en considération
-l’âge et les sexospécificités, des soins médicaux, une réadaptation, un soutien psychologique et une insertion sociale et économique, ainsi que pour
+l’âge et les sexospécificités, des soins médicaux, une réadaptation, un soutien psychologique et une insertion sociale et économique, ainsi que pour re-
 
 13
 
@@ -600,7 +592,7 @@ l’âge et les sexospécificités, des soins médicaux, une réadaptation, un s
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-recueillir des données pertinentes et fiables sur les victimes d’armes à sousmunitions;
+cueillir des données pertinentes et fiables sur les victimes d’armes à sousmunitions;
 (l)
 
 le nom et les coordonnées des institutions mandatées pour fournir les renseignements et prendre les mesures décrites dans le présent paragraphe;
@@ -654,8 +646,7 @@ par les Etats parties concernés. Si elle juge nécessaire cet examen plus appro
 l’Assemblée des Etats parties peut recommander aux Etats parties concernés des
 mesures et des moyens permettant de clarifier davantage la question examinée ou de
 la régler, notamment l’ouverture de procédures appropriées conformément au droit
-international. Lorsque le problème soulevé est imputable à des circonstances échappant au contrôle de l’Etat partie sollicité, l’Assemblée des Etats parties pourra
-recommander des mesures appropriées, notamment le recours aux mesures de coopération mentionnées à l’art. 6 de la présente Convention.
+international. Lorsque le problème soulevé est imputable à des circonstances échappant au contrôle de l’Etat partie sollicité, l’Assemblée des Etats parties pourra recommander des mesures appropriées, notamment le recours aux mesures de coopération mentionnées à l’art. 6 de la présente Convention.
 6. En plus des procédures prévues aux par. 2 à 5 du présent article, l’Assemblée des
 Etats parties peut, en vue de clarifier le respect, y compris les faits, et de résoudre les
 cas de non-respect des dispositions de la présente Convention, décider d’adopter
@@ -890,7 +881,7 @@ français et russe sont également authentiques.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application le 28 décembre 20165
+Champ d’application le 31 janvier 20195
 Etats parties
 
 Ratification
@@ -906,6 +897,7 @@ Australie
 Autriche
 Belgique*
 Belize*
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -929,12 +921,11 @@ Equateur
 Espagne
 Fidji
 France
+Gambie
 Ghana
 Grenade
 Guatemala
 Guinée
-Guinée-Bissau
-Guyana
 
 8 septembre
 28 mai
@@ -946,6 +937,7 @@ Guyana
 2 avril
 22 décembre
 2 septembre
+10 juillet
 30 avril
 7 septembre
 27 juin
@@ -969,12 +961,11 @@ Guyana
 17 juin
 28 mai
 25 septembre
+11 décembre
 3 février
 29 juin
 3 novembre
 21 octobre
-29 novembre
-31 octobre
 
 5
 
@@ -992,6 +983,7 @@ Entrée en vigueur
 2009
 2009
 2014 A
+2017
 2013
 2010
 2011
@@ -1015,12 +1007,11 @@ Entrée en vigueur
 2009
 2010
 2009
+2018
 2011
 2011 A
 2010
 2014
-2010
-2014 A
 
 1er mars
 1er novembre
@@ -1032,6 +1023,7 @@ Entrée en vigueur
 1er août
 1er août
 1er mars
+1er janvier
 1er octobre
 1er mars
 1er décembre
@@ -1055,12 +1047,11 @@ Entrée en vigueur
 1er août
 1er novembre
 1er août
+1er juin
 1er août
 1er décembre
 1er mai
 1er avril
-1er mai
-1er avril
 
 2012
 2015
@@ -1072,6 +1063,7 @@ Entrée en vigueur
 2010
 2010
 2015
+2018
 2013
 2011
 2011
@@ -1095,14 +1087,13 @@ Entrée en vigueur
 2010
 2010
 2010
+2019
 2011
 2011
-2011
-2015
 2011
 2015
 
-RO 2012 5385, 2013 2093, 2015 697 3841, 2017 45.
+RO 2012 5385, 2013 2093, 2015 697 3841, 2017 45, 2019 585.
 Une version du champ d´application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1110,13 +1101,15 @@ Une version du champ d´application mise à jour est publiée sur le site web du
 
 Armes à sous-munitions. Conv.
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Guinée-Bissau
+Guyana
 Honduras
 Hongrie
 Iles Cook
@@ -1132,6 +1125,7 @@ Liechtenstein
 Lituanie*
 Luxembourg
 Macédoine
+Madagascar
 Malawi
 Mali
 Malte
@@ -1142,6 +1136,7 @@ Moldova
 Monaco
 Monténégro
 Mozambique
+Namibie
 Nauru
 Nicaragua
 Niger
@@ -1155,14 +1150,11 @@ Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
 Pérou
+Philippines
 Portugal
-Royaume-Uni
-Ile de Man
-République dominicaine
-République tchèque
-Rwanda
-Saint-Kitts-et-Nevis
 
+29 novembre
+31 octobre
 21 mars
 3 juillet
 23 août
@@ -1178,6 +1170,7 @@ Saint-Kitts-et-Nevis
 24 mars
 10 juillet
 8 octobre
+20 mai
 7 octobre
 30 juin
 24 septembre
@@ -1188,6 +1181,7 @@ Saint-Kitts-et-Nevis
 21 septembre
 25 janvier
 14 mars
+31 août
 4 février
 2 novembre
 2 juin
@@ -1199,6 +1193,8 @@ Saint-Kitts-et-Nevis
 12 mars
 23 février
 
+2010
+2014 A
 2012
 2012
 2011
@@ -1214,6 +1210,7 @@ Saint-Kitts-et-Nevis
 2011
 2009
 2009
+2017
 2009
 2010
 2009
@@ -1224,6 +1221,7 @@ Saint-Kitts-et-Nevis
 2010
 2010
 2011
+2018
 2013
 2009
 2009
@@ -1235,6 +1233,8 @@ Saint-Kitts-et-Nevis
 2015
 2011
 
+1er mai
+1er avril
 1er septembre
 1er janvier
 1er février
@@ -1250,6 +1250,7 @@ Saint-Kitts-et-Nevis
 1er septembre
 1er août
 1er août
+1er novembre
 1er août
 1er décembre
 1er août
@@ -1260,6 +1261,7 @@ Saint-Kitts-et-Nevis
 1er mars
 1er août
 1er septembre
+1er février
 1er août
 1er août
 1er août
@@ -1271,6 +1273,8 @@ Saint-Kitts-et-Nevis
 1er septembre
 1er août
 
+2011
+2015
 2012
 2013
 2012
@@ -1286,6 +1290,7 @@ Saint-Kitts-et-Nevis
 2011
 2010
 2010
+2017
 2010
 2010
 2010
@@ -1296,6 +1301,7 @@ Saint-Kitts-et-Nevis
 2011
 2010
 2011
+2019
 2013
 2010
 2010
@@ -1309,43 +1315,24 @@ Saint-Kitts-et-Nevis
 
 23 février
 26 septembre
+3 janvier
 9 mars
-4 mai
-21 février
-20 décembre
-22 septembre
-25 août
-13 septembre
 
 2011
 2012
+2019
 2011
-2010
-2014
-2011
-2011
-2015
-2013 A
 
 1er août
 1er mars
+1er juillet
 1er septembre
-1er novembre
-21 février
-1er juin
-1er mars
-1er février
-1er mars
 
 2011
 2013
+2019
 2011
-2010
-2014
-2012
-2012
-2016
-2014
+
 21
 
 0.515.093
@@ -1357,6 +1344,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Ile de Man
+République dominicaine
+République tchèque
+Rwanda
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
@@ -1366,6 +1359,7 @@ Sierra Leone
 Slovaquie
 Slovénie
 Somalie
+Sri Lanka
 Suisse*
 Suède
 Swaziland
@@ -1377,6 +1371,12 @@ Tunisie
 Uruguay
 Zambie
 
+4 mai
+21 février
+20 décembre
+22 septembre
+25 août
+13 septembre
 10 juillet
 3 décembre
 29 octobre
@@ -1386,6 +1386,7 @@ Zambie
 24 juillet
 19 août
 30 septembre
+1er mars
 17 juillet
 23 avril
 13 septembre
@@ -1399,6 +1400,12 @@ Zambie
 
 Entrée en vigueur
 
+2010
+2014
+2011
+2011
+2015
+2013 A
 2009
 2008
 2010
@@ -1408,6 +1415,7 @@ Entrée en vigueur
 2015 A
 2009
 2015
+2018 A
 2012
 2012
 2011 A
@@ -1419,6 +1427,12 @@ Entrée en vigueur
 2009
 2009
 
+1er novembre
+21 février
+1er juin
+1er mars
+1er février
+1er mars
 1er août
 1er août
 1er mai
@@ -1428,6 +1442,7 @@ Entrée en vigueur
 1er janvier
 1er août
 1er mars
+1er septembre
 1er janvier
 1er octobre
 1er mars
@@ -1440,6 +1455,12 @@ Entrée en vigueur
 1er août
 
 2010
+2014
+2012
+2012
+2016
+2014
+2010
 2010
 2011
 2010
@@ -1448,6 +1469,7 @@ Entrée en vigueur
 2016
 2010
 2016
+2018
 2013
 2012
 2012
