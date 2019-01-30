@@ -4,23 +4,23 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2016-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-it-pdf-a.pdf"
+version: "2019-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20190131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20190131-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.515.093
 
 Convenzione
 sulle munizioni a grappolo
 Conclusa a Dublino il 30 maggio 2008
-Approvata dall’Assemblea federale il 16 marzo 20122
+Approvata dall’Assemblea federale il 16 marzo 20121
 Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 28 dicembre 2016)
+(Stato 31 gennaio 2019)
 
 Gli Stati Parte della presente Convenzione,
 profondamente preoccupati dal fatto che le popolazioni civili e i civili continuano a
@@ -44,11 +44,12 @@ grappolo, anche attraverso le cure mediche, la riabilitazione e il sostegno psic
 riconoscendo la necessità di prestare un’assistenza alle vittime delle munizioni a
 grappolo che sia commisurata all’età e alle caratteristiche di genere e di affrontare le
 specifiche esigenze dei gruppi vulnerabili;
-
+richiamando la Convenzione sui diritti delle persone con disabilità che richiede, tra
+l’altro, che gli Stati Parte della stessa si impegnino a garantire e promuovere il pieno
+godimento di tutti i diritti dell’uomo e delle libertà fondamentali da parte di tutte le
+persone disabili senza alcuna discriminazione basata sulla disabilità;
 RU 2012 5385; FF 2011 5323
 1
-Dal testo originale francese.
-2
 RU 2012 5383
 
 1
@@ -57,10 +58,6 @@ RU 2012 5383
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-richiamando la Convenzione sui diritti delle persone con disabilità che richiede, tra
-l’altro, che gli Stati Parte della stessa si impegnino a garantire e promuovere il pieno
-godimento di tutti i diritti dell’uomo e delle libertà fondamentali da parte di tutte le
-persone disabili senza alcuna discriminazione basata sulla disabilità;
 consapevoli della necessità di garantire un adeguato coordinamento degli sforzi
 avviati in diverse sedi per esaminare i diritti e le esigenze delle vittime di diversi tipi
 di armi, e decisi a evitare qualsiasi discriminazione tra le vittime di diversi tipi di
@@ -74,11 +71,11 @@ vietata a uno Stato Parte della presente Convenzione;
 apprezzando il forte sostegno internazionale a favore della regola internazionale che
 vieta le mine antiuomo, sancita dalla Convenzione del 1997 sul divieto dell’impiego,
 del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro
-distruzione3;
-apprezzando inoltre l’adozione del Protocollo relativo ai residuati bellici esplosivi4,
+distruzione2;
+apprezzando inoltre l’adozione del Protocollo relativo ai residuati bellici esplosivi3,
 allegato alla Convenzione sul divieto o la limitazione dell’impiego di talune armi
 classiche che possano essere ritenute capaci di causare effetti traumatici eccessivi o
-di colpire in modo indiscriminato5, e della sua entrata in vigore il 12 novembre
+di colpire in modo indiscriminato4, e della sua entrata in vigore il 12 novembre
 2006, e desiderosi di migliorare la protezione dei civili dagli effetti dei residuati di
 munizioni a grappolo nelle situazioni postbelliche;
 richiamando altresì la risoluzione 1325 del Consiglio di sicurezza dell’Organizzazione delle Nazioni Unite sulle donne, la pace e la sicurezza e la risoluzione 1612
@@ -93,9 +90,12 @@ munizioni a grappolo e da molte altre organizzazioni non governative di tutto il
 mondo;
 ribadendo la Dichiarazione della Conferenza di Oslo sulle munizioni a grappolo con
 la quale gli Stati hanno riconosciuto, tra l’altro, le gravi conseguenze prodotte
+dall’impiego di munizioni a grappolo e si sono impegnati a stipulare entro il 2008
+uno strumento giuridico vincolante che vieti l’impiego, la fabbricazione, il trasferimento e il deposito di munizioni a grappolo che provocano danni inaccettabili ai
+civili e che istituisca un quadro di cooperazione e assistenza atto a garantire alle
+2
 3
 4
-5
 
 2
 
@@ -107,9 +107,6 @@ Munizioni a grappolo. Conv.
 
 0.515.093
 
-dall’impiego di munizioni a grappolo e si sono impegnati a stipulare entro il 2008
-uno strumento giuridico vincolante che vieti l’impiego, la fabbricazione, il trasferimento e il deposito di munizioni a grappolo che provocano danni inaccettabili ai
-civili e che istituisca un quadro di cooperazione e assistenza atto a garantire alle
 vittime cure congrue e percorsi di riabilitazione, la bonifica delle aree contaminate,
 l’educazione alla riduzione dei rischi e la distruzione delle scorte;
 sottolineando l’opportunità di stimolare l’adesione di tutti gli Stati alla presente
@@ -148,22 +145,19 @@ abbiano perso la vita o abbiano subito un danno corporale o psicologico, una
 perdita materiale, un’emarginazione sociale o un pregiudizio sostanziale al
 godimento dei loro diritti a seguito dell’impiego di munizioni a grappolo;
 sono da considerarsi vittime di munizioni a grappolo le persone direttamente
+colpite dagli ordigni come pure i loro familiari e le comunità di appartenenza
+coinvolte.
 
-3
+2.
+
+L’espressione «munizioni a grappolo» indica una munizione convenzionale
+progettata per disseminare o rilasciare submunizioni esplosive, ciascuna del3
 
 0.515.093
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-colpite dagli ordigni come pure i loro familiari e le comunità di appartenenza
-coinvolte.
-
-4
-
-2.
-
-L’espressione «munizioni a grappolo» indica una munizione convenzionale
-progettata per disseminare o rilasciare submunizioni esplosive, ciascuna delle quali di peso inferiore a 20 chilogrammi, e contenere dette submunizioni
+le quali di peso inferiore a 20 chilogrammi, e contenere dette submunizioni
 esplosive. Tale espressione non indica:
 (a) una munizione o submunizione ideata per lanciare illuminanti, fumogeni, artifizi pirotecnici o chaff, né una munizione esclusivamente ideata a fini di difesa antiaerea;
 (b) una munizione o submunizione ideata per produrre effetti elettrici o
@@ -177,6 +171,8 @@ presenti le seguenti caratteristiche:
 attaccare un bersaglio costituito da un singolo oggetto,
 (iv) ciascuna submunizione esplosiva è dotata di un dispositivo elettronico di autodistruzione,
 (v) ciascuna submunizione esplosiva è dotata di un dispositivo elettronico di autodisattivazione.
+
+4
 
 3.
 
@@ -207,17 +203,17 @@ L’espressione «residuati di munizioni a grappolo» indica le munizioni a
 grappolo che hanno fallito, quelle abbandonate, le submunizioni inesplose e
 i piccoli ordigni esplosivi inesplosi.
 
-Munizioni a grappolo. Conv.
-
-0.515.093
-
 8.
 
 Il termine «trasferimento» indica, oltre al ritiro materiale di munizioni a
 grappolo dal territorio di uno Stato o alla loro introduzione materiale in quello di un altro Stato, il trasferimento del diritto di proprietà e del controllo su
+
+Munizioni a grappolo. Conv.
+
+0.515.093
+
 dette munizioni a grappolo, ma non la cessione di un territorio contenente
 residuati di munizioni a grappolo.
-
 9.
 
 L’espressione «dispositivo di autodistruzione» indica un dispositivo con
@@ -252,17 +248,16 @@ al paragrafo 1 del presente articolo, o a provvedere alla loro distruzione, il p
 Convenzione per lo Stato Parte in questione. Ciascuno Stato Parte si impegna a
 garantire che i metodi di distruzione rispettino le norme internazionali applicabili in
 materia di tutela della salute pubblica e dell’ambiente.
-
+3. Qualora uno Stato Parte non ritenga di essere in grado di distruggere tutte le
+munizioni a grappolo di cui al paragrafo 1 del presente articolo, o di provvedere alla
+loro distruzione, entro il termine di otto anni a partire dall’entrata in vigore della
+presente Convenzione per detto Stato Parte, potrà presentare a un’Assemblea degli
 5
 
 0.515.093
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-3. Qualora uno Stato Parte non ritenga di essere in grado di distruggere tutte le
-munizioni a grappolo di cui al paragrafo 1 del presente articolo, o di provvedere alla
-loro distruzione, entro il termine di otto anni a partire dall’entrata in vigore della
-presente Convenzione per detto Stato Parte, potrà presentare a un’Assemblea degli
 Stati Parte o a una Conferenza d’esame una domanda di proroga, per un periodo
 massimo di quattro anni, del termine fissato per la distruzione completa di dette
 munizioni a grappolo. Uno Stato Parte potrà, in circostanze eccezionali, chiedere
@@ -293,17 +288,16 @@ distruzione delle munizioni a grappolo e delle submunizioni esplosive, e per la
 formazione a tali tecniche, o per lo sviluppo di contromisure relative alle munizioni
 a grappolo. La quantità di submunizioni esplosive conservate o acquisite non deve
 eccedere il minimo assolutamente necessario ai fini summenzionati.
-
+7. Fatte salve le disposizioni dell’articolo 1 della presente Convenzione, è consentito il trasferimento di munizioni a grappolo a un altro Stato Parte ai fini della loro
+distruzione o per tutti gli scopi di cui al paragrafo 6 del presente articolo.
+8. Gli Stati Parte che conservano, acquisiscono o trasferiscono munizioni a grappolo
+o submunizioni esplosive per gli scopi di cui ai paragrafi 6 e 7 del presente articolo
 6
 
 Munizioni a grappolo. Conv.
 
 0.515.093
 
-7. Fatte salve le disposizioni dell’articolo 1 della presente Convenzione, è consentito il trasferimento di munizioni a grappolo a un altro Stato Parte ai fini della loro
-distruzione o per tutti gli scopi di cui al paragrafo 6 del presente articolo.
-8. Gli Stati Parte che conservano, acquisiscono o trasferiscono munizioni a grappolo
-o submunizioni esplosive per gli scopi di cui ai paragrafi 6 e 7 del presente articolo
 devono presentare un rapporto dettagliato sull’utilizzo corrente e previsto di dette
 munizioni a grappolo e submunizioni esplosive, nonché sul loro tipo, quantità e
 numero di lotto. Qualora le munizioni a grappolo e le submunizioni esplosive siano
@@ -337,19 +331,18 @@ cooperazione e assistenza internazionale:
 grappolo, valutarla, registrare le informazioni pertinenti, adoperandosi per
 individuare tutte le aree contaminate dalle munizioni a grappolo poste sotto
 la sua giurisdizione o il suo controllo;
-
-7
-
-0.515.093
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 (b) valutare e stabilire una graduatoria delle esigenze in termini di segnalazione,
 tutela della popolazione civile, rimozione e distruzione, adottare disposizioni
 finalizzate a mobilitare risorse ed elaborare un piano nazionale per la realizzazione di dette attività, basandosi, se del caso, sulle strutture, le esperienze
 e le metodologie esistenti;
 (c) adottare tutte le disposizioni possibili al fine di assicurarsi che tutte le aree
 poste sotto la sua giurisdizione o il suo controllo contaminate da munizioni a
+7
+
+0.515.093
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 grappolo siano contrassegnate lungo l’intero loro perimetro, sorvegliate e
 protette da un recinto o da altri mezzi allo scopo di impedire efficacemente
 l’accesso ai civili. Sarebbe opportuno adoperare segnali di avvertimento che
@@ -380,16 +373,17 @@ cui è stata accertata la presenza di residuati di munizioni a grappolo.
 5. Qualora uno Stato Parte non ritenga di essere in grado di rimuovere e distruggere
 tutti i residuati di munizioni a grappolo di cui al paragrafo 1 del presente articolo, o di
 provvedere alla loro rimozione e distruzione, entro un termine di dieci anni a partire
+dall’entrata in vigore della presente Convenzione per detto Stato Parte, può presentare
+all’Assemblea degli Stati Parte o a una Conferenza d’esame una domanda di proroga
+del termine fissato per la rimozione e la distruzione totale di detti residuati di munizioni a grappolo, per una durata non superiore a cinque anni. La domanda di proroga
+non dovrà superare il numero di anni strettamente necessari a detto Stato per adempiere agli obblighi sanciti dal paragrafo 1 del presente articolo.
+
 8
 
 Munizioni a grappolo. Conv.
 
 0.515.093
 
-dall’entrata in vigore della presente Convenzione per detto Stato Parte, può presentare
-all’Assemblea degli Stati Parte o a una Conferenza d’esame una domanda di proroga
-del termine fissato per la rimozione e la distruzione totale di detti residuati di munizioni a grappolo, per una durata non superiore a cinque anni. La domanda di proroga
-non dovrà superare il numero di anni strettamente necessari a detto Stato per adempiere agli obblighi sanciti dal paragrafo 1 del presente articolo.
 6. Le domande di proroga devono essere sottoposte a un’Assemblea degli Stati
 Parte o a una Conferenza d’esame entro la scadenza del termine di cui al paragrafo 1
 del presente articolo per tale Stato Parte. La domanda di proroga deve essere presentata almeno nove mesi prima della riunione dell’Assemblea degli Stati Parte o della
@@ -420,18 +414,17 @@ di cui al paragrafo 6 del presente articolo, compresa in particolare la quantit�
 residuati di munizioni a grappolo indicata, valuta la domanda e decide a maggioranza degli Stati Parte presenti e votanti se concedere o meno il periodo di proroga.
 Gli Stati Parte, se del caso, possono decidere di concedere una proroga più breve di
 quella richiesta e possono proporre dei criteri per la stessa.
-
-9
-
-0.515.093
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 8. Tale proroga può essere rinnovata per un periodo di massimo cinque anni, su
 presentazione di una nuova domanda conformemente ai paragrafi 5, 6 e 7 del presente articolo. Lo Stato Parte allega alla sua domanda di proroga aggiuntiva le
 informazioni supplementari relative a quanto è stato intrapreso durante il periodo di
 proroga precedente concesso ai sensi del presente articolo.
+
+9
+
+0.515.093
 Art. 5
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Assistenza alle vittime
 
@@ -466,6 +459,10 @@ Cooperazione e assistenza internazionale
 
 1. Nell’adempimento degli obblighi previsti dalla presente Convenzione, ciascuno
 Stato Parte ha il diritto di chiedere e di ricevere assistenza.
+2. Ciascuno Stato Parte in grado di farlo presta assistenza tecnica, materiale e finanziaria agli Stati Parte danneggiati dalle munizioni a grappolo, allo scopo di attuare
+gli obblighi della presente Convenzione. Tale assistenza può essere fornita, tra
+l’altro, tramite gli organismi delle Nazioni Unite, organizzazioni o istituzioni internazionali, regionali o nazionali, organizzazioni o istituzioni non governative o su
+base bilaterale.
 
 10
 
@@ -473,10 +470,6 @@ Munizioni a grappolo. Conv.
 
 0.515.093
 
-2. Ciascuno Stato Parte in grado di farlo presta assistenza tecnica, materiale e finanziaria agli Stati Parte danneggiati dalle munizioni a grappolo, allo scopo di attuare
-gli obblighi della presente Convenzione. Tale assistenza può essere fornita, tra
-l’altro, tramite gli organismi delle Nazioni Unite, organizzazioni o istituzioni internazionali, regionali o nazionali, organizzazioni o istituzioni non governative o su
-base bilaterale.
 3. Ciascuno Stato Parte si impegna a facilitare lo scambio più ampio possibile di
 equipaggiamenti e informazioni scientifiche e tecnologiche relativamente all’applicazione della presente Convenzione e ha il diritto di partecipare a detto scambio. Gli
 Stati Parte non impongono restrizioni indebite né alla fornitura, né al ricevimento, a
@@ -509,6 +502,11 @@ ripresa economica e sociale che si rende necessaria dopo l’impiego di munizion
 grappolo negli Stati Parte danneggiati.
 9. Ciascuno Stato Parte in grado di farlo può alimentare appositi fondi speciali
 destinati ad agevolare la fornitura di assistenza ai sensi del presente articolo.
+10. Ciascuno Stato Parte che cerca di ottenere o riceve assistenza adotta le disposizioni necessarie a facilitare l’attuazione tempestiva ed efficace della presente
+Convenzione, ivi compresa la facilitazione dell’ingresso e dell’uscita del personale,
+dei materiali e degli equipaggiamenti, nel rispetto delle leggi e dei regolamenti
+nazionali, tenuto conto delle migliori pratiche internazionali.
+11. Ciascuno Stato Parte può, ai fini dell’elaborazione di un piano d’azione nazionale, chiedere agli organismi delle Nazioni Unite, alle organizzazioni regionali, ad
 
 11
 
@@ -516,11 +514,6 @@ destinati ad agevolare la fornitura di assistenza ai sensi del presente articolo
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-10. Ciascuno Stato Parte che cerca di ottenere o riceve assistenza adotta le disposizioni necessarie a facilitare l’attuazione tempestiva ed efficace della presente
-Convenzione, ivi compresa la facilitazione dell’ingresso e dell’uscita del personale,
-dei materiali e degli equipaggiamenti, nel rispetto delle leggi e dei regolamenti
-nazionali, tenuto conto delle migliori pratiche internazionali.
-11. Ciascuno Stato Parte può, ai fini dell’elaborazione di un piano d’azione nazionale, chiedere agli organismi delle Nazioni Unite, alle organizzazioni regionali, ad
 altri Stati Parte o ad altre istituzioni intergovernative o non governative competenti
 di aiutare le proprie autorità a definire, tra l’altro:
 (a) la natura e la quantità dei residuati di munizioni a grappolo che si trovano in
@@ -548,17 +541,18 @@ al numero di lotto per ciascun tipo;
 (c) le specifiche tecniche di ciascun tipo di munizioni a grappolo fabbricate da
 detto Stato Parte anteriormente all’entrata in vigore della Convenzione per
 tale Stato, nella misura in cui siano note, nonché di quelle di cui lo Stato Parte sia attualmente proprietario o detentore, indicando, nella misura del possibile, il genere di informazioni che possono agevolare l’individuazione e la
+rimozione delle munizioni a grappolo; dette informazioni includono almeno
+le dimensioni, il tipo di dispositivo di accensione, il contenuto di esplosivo e
+di metallo, le fotografie a colori e qualsiasi altra informazione che possa facilitare la rimozione di residuati di munizioni a grappolo;
+(d) lo stato e i progressi dei programmi di riconversione o di dismissione degli
+impianti di fabbricazione di munizioni a grappolo;
+
 12
 
 Munizioni a grappolo. Conv.
 
 0.515.093
 
-rimozione delle munizioni a grappolo; dette informazioni includono almeno
-le dimensioni, il tipo di dispositivo di accensione, il contenuto di esplosivo e
-di metallo, le fotografie a colori e qualsiasi altra informazione che possa facilitare la rimozione di residuati di munizioni a grappolo;
-(d) lo stato e i progressi dei programmi di riconversione o di dismissione degli
-impianti di fabbricazione di munizioni a grappolo;
 (e) lo stato e i progressi dei programmi di distruzione, conformemente
 all’articolo 3 della presente Convenzione, delle munizioni a grappolo, comprese le submunizioni esplosive, specificando i metodi che saranno utilizzati
 per la distruzione, l’ubicazione di tutti gli impianti di smantellamento e le
@@ -595,15 +589,16 @@ affidabili sulle vittime di munizioni a grappolo;
 il nome e le coordinate delle istituzioni autorizzate a fornire informazioni e
 ad adottare le misure descritte nel presente paragrafo;
 
+(m) la quantità di risorse nazionali, comprese le risorse finanziarie, materiali o in
+natura, assegnate all’attuazione degli articoli 3, 4 e 5 della presente Convenzione; e
+(n) le quantità, i tipi e le destinazioni della cooperazione e dell’assistenza internazionale fornite ai sensi dell’articolo 6 della presente Convenzione.
+
 13
 
 0.515.093
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-(m) la quantità di risorse nazionali, comprese le risorse finanziarie, materiali o in
-natura, assegnate all’attuazione degli articoli 3, 4 e 5 della presente Convenzione; e
-(n) le quantità, i tipi e le destinazioni della cooperazione e dell’assistenza internazionale fornite ai sensi dell’articolo 6 della presente Convenzione.
 2. Gli Stati Parte aggiorneranno annualmente, coprendo l’ultimo anno civile trascorso, le informazioni fornite conformemente al paragrafo 1 del presente articolo e le
 comunicano al Segretario Generale della Nazioni Unite al più tardi il 30 aprile di
 ogni anno.
@@ -639,17 +634,17 @@ Parte interessato può chiedere al Segretario Generale delle Nazioni Unite di ad
 ulteriormente la questione, tenuto conto di tutte le informazioni presentate dagli Stati
 Parte interessati. Qualora ritenga necessario tale esame più approfondito,
 l’Assemblea degli Stati Parte può raccomandare agli Stati Parte interessati misure e
+mezzi atti a meglio chiarire o a risolvere la questione esaminata, in particolare
+l’avvio di procedure adeguate conformemente al diritto internazionale. Qualora il
+problema sollevato sia ascrivibile a circostanze che esulano dal controllo dello Stato
+Parte sollecitato, l’Assemblea degli Stati Parte può raccomandare misure adeguate,
+in particolare il ricorso alle misure di cooperazione di cui all’articolo 6 della presente Convenzione.
 14
 
 Munizioni a grappolo. Conv.
 
 0.515.093
 
-mezzi atti a meglio chiarire o a risolvere la questione esaminata, in particolare
-l’avvio di procedure adeguate conformemente al diritto internazionale. Qualora il
-problema sollevato sia ascrivibile a circostanze che esulano dal controllo dello Stato
-Parte sollecitato, l’Assemblea degli Stati Parte può raccomandare misure adeguate,
-in particolare il ricorso alle misure di cooperazione di cui all’articolo 6 della presente Convenzione.
 6. In aggiunta alle procedure previste ai paragrafi da 2 a 5 del presente articolo,
 l’Assemblea degli Stati Parte può decidere di adottare tutte le altre procedure generali o i meccanismi specifici che reputi necessari, al fine di chiarire l’osservanza,
 compresi i fatti, e risolvere i casi di inosservanza delle disposizioni della presente
@@ -689,17 +684,16 @@ presente Convenzione;
 (c) la cooperazione e l’assistenza internazionale conformemente all’articolo 6
 della presente Convenzione;
 (d) lo sviluppo di tecnologie di rimozione dei residuati di munizioni a grappolo;
-
-15
+(e) le domande degli Stati Parte in virtù degli articoli 8 e 10 della presente Convenzione; e
+(f) le domande degli Stati Parte previste agli articoli 3 e 4 della presente Convenzione.
+2. Il Segretario Generale delle Nazioni Unite convoca la prima Assemblea degli
+Stati Parte entro un anno dall’entrata in vigore della presente Convenzione. Il Segre15
 
 0.515.093
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-(e) le domande degli Stati Parte in virtù degli articoli 8 e 10 della presente Convenzione; e
-(f) le domande degli Stati Parte previste agli articoli 3 e 4 della presente Convenzione.
-2. Il Segretario Generale delle Nazioni Unite convoca la prima Assemblea degli
-Stati Parte entro un anno dall’entrata in vigore della presente Convenzione. Il Segretario Generale delle Nazioni Unite convoca annualmente le assemblee successive
+tario Generale delle Nazioni Unite convoca annualmente le assemblee successive
 fino alla prima Conferenza d’esame.
 3. Gli Stati non Parte della presente Convenzione, come pure le Nazioni Unite, altre
 organizzazioni o istituzioni internazionali interessate, le organizzazioni regionali, il
@@ -735,18 +729,18 @@ Emendamenti
 comunicata al Segretario Generale dell’Organizzazione delle Nazioni Unite, che la
 inoltra all’insieme degli Stati Parte e raccoglie il loro parere in merito all’opportunità di convocare una Conferenza d’emendamento per esaminare la proposta. Se una
 maggioranza di Stati Parte notifica al Segretario Generale dell’Organizzazione delle
-16
-
-Munizioni a grappolo. Conv.
-
-0.515.093
-
 Nazioni Unite, al più tardi 90 giorni dopo la diffusione della proposta, di essere
 favorevole a un esame più approfondito, il Segretario Generale dell’Organizzazione
 delle Nazioni Unite convoca una conferenza d’emendamento a cui saranno invitati
 tutti gli Stati Parte.
 2. Gli Stati non Parte della presente Convenzione, nonché le Nazioni Unite, altre
 organizzazioni o istituzioni internazionali interessate, le organizzazioni regionali, il
+16
+
+Munizioni a grappolo. Conv.
+
+0.515.093
+
 Comitato internazionale della Croce Rossa, la Federazione internazionale delle
 Società della Croce Rossa e della Mezzaluna Rossa e le organizzazioni non governative competenti possono essere invitati a assistere alle Conferenze d’emendamento
 in qualità di osservatori, conformemente al regolamento interno concordato.
@@ -785,17 +779,16 @@ Art. 16
 Ratifica, accettazione, approvazione o adesione
 
 1. La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione da parte dei firmatari.
+2. La presente Convenzione è aperta all’adesione di qualsiasi Stato non firmatario.
+3. Gli strumenti di ratifica, accettazione, approvazione o adesione sono depositati
+presso il Depositario.
 
 17
 
 0.515.093
+Art. 17
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-2. La presente Convenzione è aperta all’adesione di qualsiasi Stato non firmatario.
-3. Gli strumenti di ratifica, accettazione, approvazione o adesione sono depositati
-presso il Depositario.
-Art. 17
 
 Entrata in vigore
 
@@ -839,16 +832,16 @@ ratificarla, accettarla, approvarla o aderirvi, allo scopo di stimolare la parte
 di tutti gli Stati alla presente Convenzione.
 2. Ciascuno Stato notifica ai governi di tutti gli Stati non Parte della presente Convenzione di cui al paragrafo 3 del presente articolo i suoi obblighi ai sensi della
 presente Convenzione, promuove le norme che essa stabilisce e si adopera per
+dissuadere gli Stati non Parte della presente Convenzione dall’utilizzo di munizioni
+a grappolo.
+3. Fatte salve le disposizioni dell’articolo 1 della presente Convenzione, e conformemente al diritto internazionale, gli Stati Parte, il loro personale militare o i loro
+cittadini possono impegnarsi in una cooperazione e operazioni militari con Stati non
 18
 
 Munizioni a grappolo. Conv.
 
 0.515.093
 
-dissuadere gli Stati non Parte della presente Convenzione dall’utilizzo di munizioni
-a grappolo.
-3. Fatte salve le disposizioni dell’articolo 1 della presente Convenzione, e conformemente al diritto internazionale, gli Stati Parte, il loro personale militare o i loro
-cittadini possono impegnarsi in una cooperazione e operazioni militari con Stati non
 Parte della presente Convenzione che potrebbero intraprendere attività proibite allo
 Stato Parte.
 4. Nulla di quanto contenuto nel paragrafo 3 del presente articolo autorizza uno
@@ -878,7 +871,7 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 28 dicembre 20166
+Campo d’applicazione il 31 gennaio 20195
 Stati Parte
 
 Ratifica
@@ -892,6 +885,7 @@ Australia
 Austria
 Belgio*
 Belize*
+Benin
 Bolivia
 Bosnia ed Erzegovina
 Botswana
@@ -917,12 +911,12 @@ Dominicana, Repubblica
 Ecuador
 El Salvador*
 Figi
+Filippine
 Francia
+Gambia
 Germania
 Ghana
 Giappone
-Grenada
-Guatemala
 
 8 settembre
 16 giugno
@@ -932,6 +926,7 @@ Guatemala
 2 aprile
 22 dicembre
 2 settembre
+10 luglio
 30 aprile
 7 settembre
 27 giugno
@@ -957,14 +952,14 @@ Guatemala
 11 maggio
 10 gennaio
 28 maggio
+3 gennaio
 25 settembre
+11 dicembre
 8 luglio
 3 febbraio
 14 luglio
-29 giugno
-3 novembre
 
-6
+5
 
 20
 
@@ -978,6 +973,7 @@ Entrata in vigore
 2009
 2009
 2014 A
+2017
 2013
 2010
 2011
@@ -1003,12 +999,12 @@ Entrata in vigore
 2010
 2011
 2010
+2019
 2009
+2018
 2009
 2011
 2009
-2011 A
-2010
 
 1° marzo
 2012
@@ -1025,6 +1021,7 @@ Entrata in vigore
 2010
 1° marzo
 2015
+1° gennaio 2018
 1° ottobre
 2013
 1° marzo
@@ -1066,19 +1063,20 @@ Entrata in vigore
 1° luglio
 2011
 1° novembre 2010
+1° luglio
+2019
 1° agosto
 2010
+1° giugno
+2019
 1° agosto
 2010
 1° agosto
 2011
 1° agosto
 2010
-1° dicembre 2011
-1° maggio
-2011
 
-RU 2012 5385, 2013 2093, 2015 697 3841 e 2017 45.
+RU 2012 5385, 2013 2093, 2015 697 3841, 2017 45 e 2019 585.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -1086,13 +1084,15 @@ del DFAE (www.dfae.admin.ch/trattati).
 
 Munizioni a grappolo. Conv.
 
+Entrata in vigore
+
 Stati Parte
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Grenada
+Guatemala
 Guinea
 Guinea-Bissau
 Guyana
@@ -1108,6 +1108,7 @@ Liechtenstein
 Lituania*
 Lussemburgo
 Macedonia
+Madagascar
 Malawi
 Mali
 Malta
@@ -1118,6 +1119,7 @@ Moldova
 Monaco
 Montenegro
 Mozambico
+Namibia
 Nauru
 Nicaragua
 Niger
@@ -1130,15 +1132,9 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Panama
 Paraguay
-Perù
-Portogallo
-Regno Unito
-Man, Isola di
-Ruanda
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-Samoa
 
+29 giugno
+3 novembre
 21 ottobre
 29 novembre
 31 ottobre
@@ -1154,6 +1150,7 @@ Samoa
 24 marzo
 10 luglio
 8 ottobre
+20 maggio
 7 ottobre
 30 giugno
 24 settembre
@@ -1164,6 +1161,7 @@ Samoa
 21 settembre
 25 gennaio
 14 marzo
+31 agosto
 4 febbraio
 2 novembre
 2 giugno
@@ -1173,6 +1171,8 @@ Samoa
 19 aprile
 2 gennaio
 
+2011 A
+2010
 2014
 2010
 2014 A
@@ -1188,6 +1188,7 @@ Samoa
 2011
 2009
 2009
+2017
 2009
 2010
 2009
@@ -1198,6 +1199,7 @@ Samoa
 2010
 2010
 2011
+2018
 2013
 2009
 2009
@@ -1207,6 +1209,9 @@ Samoa
 2016
 2015 A
 
+1° dicembre 2011
+1° maggio
+2011
 1° aprile
 2015
 1° maggio
@@ -1231,6 +1236,7 @@ Samoa
 2010
 1° agosto
 2010
+1° novembre 2017
 1° agosto
 2010
 1° dicembre 2010
@@ -1249,6 +1255,7 @@ Samoa
 1° agosto
 2010
 1° settembre 2011
+1° febbraio 2019
 1° agosto
 2013
 1° agosto
@@ -1269,45 +1276,17 @@ Samoa
 23 febbraio
 29 novembre
 12 marzo
-26 settembre
-9 marzo
-4 maggio
-21 febbraio
-25 agosto
-13 settembre
-29 ottobre
-28 aprile
 
 2011
 2010
 2015
-2012
-2011
-2010
-2014
-2015
-2013 A
-2010
-2010
 
 1° agosto
 2011
 1° maggio
 2011
 1° settembre 2015
-1° marzo
-2013
-1° settembre 2011
-1° novembre 2010
-21 febbraio
-2014
-1° febbraio 2016
-1° marzo
-2014
-1° maggio
-2011
-1° ottobre
-2010
+
 21
 
 0.515.093
@@ -1319,6 +1298,14 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Perù
+Portogallo
+Regno Unito
+Man, Isola di
+Ruanda
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Samoa
 San Marino
 Santa Sede*
 Seicelle
@@ -1328,6 +1315,7 @@ Slovacchia
 Slovenia
 Somalia
 Spagna
+Sri Lanka
 Sudafrica
 Svezia
 Svizzera*
@@ -1339,6 +1327,14 @@ Ungheria
 Uruguay
 Zambia
 
+26 settembre
+9 marzo
+4 maggio
+21 febbraio
+25 agosto
+13 settembre
+29 ottobre
+28 aprile
 10 luglio
 3 dicembre
 20 maggio
@@ -1348,6 +1344,7 @@ Zambia
 19 agosto
 30 settembre
 17 giugno
+1° marzo
 28 maggio
 23 aprile
 17 luglio
@@ -1366,6 +1363,14 @@ b
 
 Entrata in vigore
 
+2012
+2011
+2010
+2014
+2015
+2013 A
+2010
+2010
 2009
 2008
 2010
@@ -1375,6 +1380,7 @@ Entrata in vigore
 2009
 2015
 2009
+2018 A
 2015
 2012
 2012
@@ -1386,6 +1392,19 @@ Entrata in vigore
 2009
 2009
 
+1° marzo
+2013
+1° settembre 2011
+1° novembre 2010
+21 febbraio
+2014
+1° febbraio 2016
+1° marzo
+2014
+1° maggio
+2011
+1° ottobre
+2010
 1° agosto
 2010
 1° agosto
@@ -1401,6 +1420,7 @@ Entrata in vigore
 2016
 1° agosto
 2010
+1° settembre 2018
 1° novembre 2015
 1° ottobre
 2012
