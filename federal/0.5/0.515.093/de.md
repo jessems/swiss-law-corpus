@@ -4,23 +4,23 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2016-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-de-pdf-a.pdf"
+version: "2019-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20190131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20190131-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.515.093
 
 Übereinkommen
 über Streumunition
 Abgeschlossen in Dublin am 30. Mai 2008
-Von der Bundesversammlung genehmigt am 16. März 20122
+Von der Bundesversammlung genehmigt am 16. März 20121
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
 Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-(Stand am 28. Dezember 2016)
+(Stand am 31. Januar 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
 tief besorgt darüber, dass die Zivilbevölkerung und einzelne Zivilpersonen weiterhin die Hauptleidtragenden von bewaffneten Konflikten sind;
@@ -46,21 +46,18 @@ Unterstützung, und für ihre soziale und wirtschaftliche Eingliederung zu sorge
 in Anerkennung der Notwendigkeit, Streumunitionsopfern in einer Weise zu helfen,
 die das Alter und das Geschlecht berücksichtigt, und auf die besonderen Bedürfnisse
 von Gruppen einzugehen, die Schutz benötigen;
+eingedenk des Übereinkommens über die Rechte von Menschen mit Behinderungen,
+das unter anderem vorschreibt, dass die Vertragsstaaten jenes Übereinkommens sich
 AS 2012 5385; BBl 2011 5905
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 2012 5383
 
 1
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-eingedenk des Übereinkommens über die Rechte von Menschen mit Behinderungen,
-das unter anderem vorschreibt, dass die Vertragsstaaten jenes Übereinkommens sich
 dazu verpflichten, die volle Verwirklichung aller Menschenrechte und Grundfreiheiten für alle Menschen mit Behinderungen ohne jede Diskriminierung aufgrund
 von Behinderung zu gewährleisten und zu fördern;
 im Bewusstsein der Notwendigkeit einer angemessenen Koordinierung der Anstrengungen, die in verschiedenen Gremien unternommen werden, um auf die Rechte und
@@ -74,10 +71,10 @@ sind;
 erfreut über die sehr breite internationale Unterstützung für die völkerrechtliche
 Regel des Verbots von Antipersonenminen, die im Übereinkommen von 1997 über
 das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
-Antipersonenminen und über deren Vernichtung3 niedergelegt ist;
-erfreut ferner über die Annahme des Protokolls über explosive Kampfmittelrückstände4 zum Übereinkommen über das Verbot oder die Beschränkung des Einsatzes
+Antipersonenminen und über deren Vernichtung2 niedergelegt ist;
+erfreut ferner über die Annahme des Protokolls über explosive Kampfmittelrückstände3 zum Übereinkommen über das Verbot oder die Beschränkung des Einsatzes
 bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder
-unterschiedslos wirken können5, und sein Inkrafttreten am 12. November 2006 und
+unterschiedslos wirken können4, und sein Inkrafttreten am 12. November 2006 und
 von dem Wunsch geleitet, den Schutz von Zivilpersonen vor den Auswirkungen von
 Streumunitionsrückständen in Situationen nach Konflikten zu verstärken;
 eingedenk ferner der Resolution 1325 des Sicherheitsrats der Vereinten Nationen
@@ -86,9 +83,11 @@ Vereinten Nationen über Kinder in bewaffneten Konflikten;
 erfreut ausserdem über die Schritte, die in den letzten Jahren auf nationaler, regionaler und weltweiter Ebene mit dem Ziel des Verbots, der Beschränkung oder der
 Aussetzung des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von
 Streumunition unternommen worden sind;
-unter Betonung der Rolle des öffentlichen Gewissens bei der Förderung der Grundsätze der Menschlichkeit, erkennbar am weltweiten Ruf nach einem Ende des Leidens von Zivilpersonen, das durch Streumunition verursacht wird, und in Anerkennung der diesbezüglichen Anstrengungen der Vereinten Nationen, des Interna3
+unter Betonung der Rolle des öffentlichen Gewissens bei der Förderung der Grundsätze der Menschlichkeit, erkennbar am weltweiten Ruf nach einem Ende des Leidens von Zivilpersonen, das durch Streumunition verursacht wird, und in Anerkennung der diesbezüglichen Anstrengungen der Vereinten Nationen, des Internationalen Komitees vom Roten Kreuz, der Cluster Munition Coalition und zahlreicher
+anderer nichtstaatlicher Organisationen weltweit;
+2
+3
 4
-5
 
 2
 
@@ -100,8 +99,6 @@ Streumunition. Übereink.
 
 0.515.093
 
-tionalen Komitees vom Roten Kreuz, der Cluster Munition Coalition und zahlreicher
-anderer nichtstaatlicher Organisationen weltweit;
 in Bekräftigung der Erklärung der Konferenz von Oslo über Streumunition, mit der
 Staaten unter anderem die durch den Einsatz von Streumunition verursachten
 schwerwiegenden Folgen anerkannten und sich dazu verpflichteten, bis 2008 eine
@@ -133,19 +130,18 @@ verboten sind.
 2. Absatz 1 findet auf explosive Bomblets, die eigens dazu bestimmt sind, von an
 Luftfahrzeugen angebrachten Ausstossbehältern verstreut oder freigegeben zu werden, entsprechend Anwendung.
 3. Dieses Übereinkommen findet keine Anwendung auf Minen.
-
-3
-
-0.515.093
 Art. 2
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
 
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens:
+3
+
+0.515.093
 
 4
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 1.
 
@@ -193,13 +189,12 @@ Weise von ihr getrennt wurde und nicht wie vorgesehen explodiert ist;
 
 bezeichnet «aufgegebene Streumunition» nicht eingesetzte Streumunition
 oder explosive Submunition, die zurückgelassen oder weggeworfen wurde
-und sich nicht mehr unter der Kontrolle der Partei befindet, von der sie zu-
+und sich nicht mehr unter der Kontrolle der Partei befindet, von der sie zurückgelassen oder weggeworfen wurde. Sie kann einsatzbereit gemacht worden sein oder nicht;
 
 Streumunition. Übereink.
 
 0.515.093
 
-rückgelassen oder weggeworfen wurde. Sie kann einsatzbereit gemacht worden sein oder nicht;
 7.
 
 bezeichnet «Streumunitionsrückstände» Blindgänger, aufgegebene Streumunition, nicht zur Wirkung gelangte Submunition und nicht zur Wirkung gelangte Bomblets;
@@ -242,14 +237,14 @@ die für einen operativen Einsatz zurückbehalten wird, und markiert sie zum Zwe
 der Vernichtung.
 2. Jeder Vertragsstaat verpflichtet sich, so bald wie möglich, spätestens jedoch acht
 Jahre, nachdem dieses Übereinkommen für den betreffenden Vertragsstaat in Kraft
+getreten ist, sämtliche in Absatz 1 genannte Streumunition zu vernichten oder ihre
+Vernichtung sicherzustellen. Jeder Vertragsstaat verpflichtet sich, dafür zu sorgen,
 5
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-getreten ist, sämtliche in Absatz 1 genannte Streumunition zu vernichten oder ihre
-Vernichtung sicherzustellen. Jeder Vertragsstaat verpflichtet sich, dafür zu sorgen,
 dass die Vernichtungsmethoden den geltenden internationalen Normen zum Schutz
 der Gesundheit und der Umwelt entsprechen.
 3. Glaubt ein Vertragsstaat, nicht in der Lage zu sein, binnen acht Jahren nach dem
@@ -275,6 +270,7 @@ mit der Mehrheit der Stimmen der anwesenden und abstimmenden Vertragsstaaten,
 ob dem Ersuchen um Fristverlängerung stattgegeben wird. Die Vertragsparteien
 können, soweit angebracht, beschliessen, eine kürzere Fristverlängerung als die, um
 die ersucht wird, zu gewähren, und Richtwerte für die Fristverlängerung vorschlagen. Ein Ersuchen um Fristverlängerung wird mindestens neun Monate vor dem
+Treffen der Vertragsstaaten oder der Überprüfungskonferenz, auf dem beziehungsweise auf der es geprüft werden soll, vorgelegt.
 
 6
 
@@ -282,7 +278,6 @@ Streumunition. Übereink.
 
 0.515.093
 
-Treffen der Vertragsstaaten oder der Überprüfungskonferenz, auf dem beziehungsweise auf der es geprüft werden soll, vorgelegt.
 6. Unbeschadet des Artikels 1 ist die Zurückbehaltung oder der Erwerb einer beschränkten Anzahl von Streumunitionen und explosiven Submunitionen für die
 Entwicklung von Verfahren zur Suche, Räumung und Vernichtung von Streumunition und explosiven Submunitionen und die Ausbildung in diesen Verfahren oder für
 die Entwicklung von Massnahmen gegen Streumunition zulässig. Die Menge der
@@ -317,15 +312,15 @@ die Räumung und Vernichtung so bald wie möglich abgeschlossen werden,
 spätestens jedoch zehn Jahre nach dem Ende der aktiven Feindseligkeiten, in
 deren Verlauf diese Streumunition zu Streumunitionsrückständen geworden
 ist; und
+(c) nach Erfüllung seiner Verpflichtungen aus Buchstabe a oder b legt der betreffende Vertragsstaat auf dem nächsten Treffen der Vertragsstaaten eine
+Einhaltungserklärung vor.
 
 7
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-(c) nach Erfüllung seiner Verpflichtungen aus Buchstabe a oder b legt der betreffende Vertragsstaat auf dem nächsten Treffen der Vertragsstaaten eine
-Einhaltungserklärung vor.
 2. Bei der Erfüllung seiner Verpflichtungen nach Absatz 1 trifft jeder Vertragsstaat
 unter Berücksichtigung der Bestimmungen des Artikels 6 über internationale Zusammenarbeit und Hilfe so bald wie möglich folgende Massnahmen:
 (a) Untersuchung, Bewertung und Aufzeichnung der von Streumunitionsrückständen ausgehenden Bedrohung, wobei er alles unternimmt, um alle durch
@@ -352,16 +347,15 @@ dem Inkrafttreten dieses Übereinkommens für den betreffenden Vertragsstaat ein
 sind, die sich im Zeitpunkt des Inkrafttretens dieses Übereinkommens für einen
 anderen Vertragsstaat in Gebieten unter der Hoheitsgewalt oder Kontrolle dieses
 anderen Staates befinden.
-
+(a) Der erstgenannte Vertragsstaat wird nachdrücklich dazu ermutigt, in solchen
+Fällen beim Inkrafttreten dieses Übereinkommens für beide Vertragsstaaten
+dem letztgenannten Vertragsstaat bilateral oder über einen gemeinsam vereinbarten Dritten, unter anderem über das System der Vereinten Nationen
 8
 
 Streumunition. Übereink.
 
 0.515.093
 
-(a) Der erstgenannte Vertragsstaat wird nachdrücklich dazu ermutigt, in solchen
-Fällen beim Inkrafttreten dieses Übereinkommens für beide Vertragsstaaten
-dem letztgenannten Vertragsstaat bilateral oder über einen gemeinsam vereinbarten Dritten, unter anderem über das System der Vereinten Nationen
 oder andere einschlägige Organisationen, Hilfe, unter anderem technischer,
 finanzieller, materieller oder personeller Art, zu leisten, um die Kennzeichnung, Räumung und Vernichtung dieser Streumunitionsrückstände zu erleichtern.
 (b) Diese Hilfe umfasst, soweit verfügbar, Informationen über die Arten und
@@ -391,14 +385,14 @@ nach diesem Inkrafttreten entdeckt worden sind;
 (e) Angaben über das Gesamtgebiet mit Streumunitionsrückständen, das seit
 dem Inkrafttreten dieses Übereinkommens geräumt worden ist;
 (f) Angaben über das Gesamtgebiet mit Streumunitionsrückständen, das während der vorgeschlagenen Fristverlängerung noch zu räumen ist;
+(g) Angaben über die Umstände, die den Vertragsstaat daran gehindert haben,
+alle Streumunitionsrückstände, die sich in Gebieten unter seiner Hoheitsgewalt oder Kontrolle befinden, während des in Absatz 1 genannten ersten
 9
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-(g) Angaben über die Umstände, die den Vertragsstaat daran gehindert haben,
-alle Streumunitionsrückstände, die sich in Gebieten unter seiner Hoheitsgewalt oder Kontrolle befinden, während des in Absatz 1 genannten ersten
 Zeitabschnitts von zehn Jahren zu vernichten, und diejenigen, die ihn während der vorgeschlagenen Fristverlängerung daran hindern können;
 (h) Angaben über die humanitären, sozialen, wirtschaftlichen und umweltbezogenen Auswirkungen der vorgeschlagenen Fristverlängerung; und
 (i)
@@ -432,13 +426,13 @@ sammeln.
 einschliesslich Zeitrahmen für die Durchführung dieser Tätigkeiten, im Hinblick auf deren Einbeziehung in die bestehenden innerstaatlichen Strukturen
 und Mechanismen für Behinderungs-, Entwicklungs- und Menschenrechtsfragen, wobei die spezifische Rolle und der spezifische Beitrag der einschlägigen Akteure zu beachten sind;
 (d) Massnahmen treffen, um nationale und internationale Mittel zu mobilisieren;
+(e) jede Diskriminierung von Streumunitionsopfern oder unter ihnen oder zwischen Streumunitionsopfern und Personen, die Verletzungen oder Behinderungen als Folge anderer Ursachen erlitten haben, unterlassen; Unterschiede
 10
 
 Streumunition. Übereink.
 
 0.515.093
 
-(e) jede Diskriminierung von Streumunitionsopfern oder unter ihnen oder zwischen Streumunitionsopfern und Personen, die Verletzungen oder Behinderungen als Folge anderer Ursachen erlitten haben, unterlassen; Unterschiede
 in der Behandlung sollen allein auf medizinischen, rehabilitativen, psychologischen oder sozioökonomischen Erfordernissen beruhen;
 (f) mit Streumunitionsopfern und den sie vertretenden Organisationen enge
 Konsultationen führen und sie aktiv einbeziehen;
@@ -468,13 +462,13 @@ Vernichtung von Streumunitionsrückständen und damit zusammenhängende Tätigke
 von gelagerter Streumunition und leistet ferner Hilfe bei der Ermittlung und Einschätzung der Erfordernisse und praktischen Massnahmen hinsichtlich Kennzeichnung, Aufklärung zur Gefahrenminderung, Schutz von Zivilpersonen und Räumung
 und Vernichtung sowie der Einstufung dieser Erfordernisse und Massnahmen nach
 Dringlichkeit nach Artikel 4.
+6. Ist nach dem Inkrafttreten dieses Übereinkommens Streumunition zu Streumunitionsrückständen geworden, die sich in Gebieten unter der Hoheitsgewalt oder
 11
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-6. Ist nach dem Inkrafttreten dieses Übereinkommens Streumunition zu Streumunitionsrückständen geworden, die sich in Gebieten unter der Hoheitsgewalt oder
 Kontrolle eines Vertragsstaats befinden, so leistet jeder Vertragsstaat, der hierzu in
 der Lage ist, dem betroffenen Vertragsstaat sofort Nothilfe.
 7. Jeder Vertragsstaat, der hierzu in der Lage ist, leistet Hilfe bei der Erfüllung der
@@ -501,6 +495,7 @@ seiner Hoheitsgewalt oder Kontrolle befinden;
 Kontrolle befinden;
 (d) Aufklärungsprogramme zur Gefahrenminderung und Tätigkeiten zur Schärfung des Bewusstseins, um die durch Streumunitionsrückstände verursachten Verletzungen oder Todesfälle zu verringern;
 (e) Hilfe für Streumunitionsopfer; und
+(f) die Koordinierungsbeziehung zwischen der Regierung des betreffenden Vertragsstaats und den einschlägigen staatlichen, zwischenstaatlichen oder
 
 12
 
@@ -508,7 +503,6 @@ Streumunition. Übereink.
 
 0.515.093
 
-(f) die Koordinierungsbeziehung zwischen der Regierung des betreffenden Vertragsstaats und den einschlägigen staatlichen, zwischenstaatlichen oder
 nichtstaatlichen Einrichtungen, die an der Durchführung des Plans beteiligt
 sein werden.
 12. Vertragsstaaten, die aufgrund dieses Artikels Hilfe leisten und erhalten, arbeiten
@@ -539,14 +533,13 @@ einschlägigen Sicherheits- und Umweltschutznormen;
 Angaben über die angewandten Vernichtungsmethoden, die Lage der Vernichtungsstätten und die beachteten einschlägigen Sicherheits- und Umweltschutznormen;
 (g) über Lagerbestände von Streumunition, einschliesslich explosiver Submunitionen, die nach dem gemeldeten Abschluss des unter Buchstabe e genannten Programms entdeckt worden sind, und über Pläne zu ihrer Vernichtung
 nach Artikel 3;
-
+(h) soweit möglich über die Grösse und die Lage aller durch Streumunition kontaminierten Gebiete unter seiner Hoheitsgewalt oder Kontrolle, einschliesslich möglichst ausführlicher Angaben über die Art und die Menge
 13
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-(h) soweit möglich über die Grösse und die Lage aller durch Streumunition kontaminierten Gebiete unter seiner Hoheitsgewalt oder Kontrolle, einschliesslich möglichst ausführlicher Angaben über die Art und die Menge
 jeder Art von Streumunitionsrückständen in jedem dieser Gebiete sowie über
 den Zeitpunkt ihres Einsatzes;
 (i)
@@ -586,16 +579,15 @@ des Übereinkommens
 
 1. Die Vertragsstaaten vereinbaren, in Bezug auf die Durchführung dieses Übereinkommens einander zu konsultieren und zusammenzuarbeiten und im Geist der
 Zusammenarbeit gemeinsam auf die Erleichterung der Einhaltung der Verpflichtungen der Vertragsstaaten aus diesem Übereinkommen hinzuwirken.
-
-14
+2. Wünscht ein Vertragsstaat oder wünschen mehrere Vertragsstaaten die Klarstellung und Lösung von Fragen im Zusammenhang mit einer Angelegenheit, die sich
+auf die Einhaltung dieses Übereinkommens durch einen anderen Vertragsstaat
+bezieht, so kann er oder können sie dem betroffenen Vertragsstaat über den General14
 
 Streumunition. Übereink.
 
 0.515.093
 
-2. Wünscht ein Vertragsstaat oder wünschen mehrere Vertragsstaaten die Klarstellung und Lösung von Fragen im Zusammenhang mit einer Angelegenheit, die sich
-auf die Einhaltung dieses Übereinkommens durch einen anderen Vertragsstaat
-bezieht, so kann er oder können sie dem betroffenen Vertragsstaat über den Generalsekretär der Vereinten Nationen ein Ersuchen um Klarstellung dieser Angelegenheit
+sekretär der Vereinten Nationen ein Ersuchen um Klarstellung dieser Angelegenheit
 vorlegen. Ein solches Ersuchen ist mit allen sachdienlichen Informationen zu versehen. Jeder Vertragsstaat unterlässt unbegründete Ersuchen um Klarstellung in dem
 Bemühen, Missbrauch zu vermeiden. Ein Vertragsstaat, der ein Ersuchen um Klarstellung erhält, legt dem ersuchenden Vertragsstaat über den Generalsekretär der
 Vereinten Nationen binnen 28 Tagen alle der Klarstellung dieser Angelegenheit
@@ -627,12 +619,13 @@ sonstigen Massnahmen zur Durchführung dieses Übereinkommens, einschliesslich
 der Verhängung von Strafen, um jede Tätigkeit, die einem Vertragsstaat aufgrund
 dieses Übereinkommens verboten ist und von Personen oder in Gebieten unter seiner
 Hoheitsgewalt oder Kontrolle vorgenommen wird, zu verhüten und zu unterbinden.
+
 15
 
 0.515.093
 Art. 10
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Beilegung von Streitigkeiten
 
@@ -711,11 +704,11 @@ Vertragsstaaten oder eine Überprüfungskonferenz statt, sofern die Mehrheit der
 Vertragsstaaten nicht einen früheren Termin beantragt.
 4. Jede Änderung dieses Übereinkommens wird mit Zweidrittelmehrheit der auf der
 Änderungskonferenz anwesenden und abstimmenden Vertragsstaaten beschlossen.
-Der Verwahrer6 teilt allen Staaten jede so beschlossene Änderung mit.
+Der Verwahrer5 teilt allen Staaten jede so beschlossene Änderung mit.
 5. Eine Änderung dieses Übereinkommens tritt für die Vertragsstaaten, welche die
 Änderung angenommen haben, am Tag der Hinterlegung der Annahme durch die
 Mehrheit der Staaten, die im Zeitpunkt der Beschlussfassung über die Änderung
-6
+5
 
 Schweiz: Depositar
 
@@ -723,7 +716,7 @@ Schweiz: Depositar
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsparteien waren, in Kraft. Danach tritt sie für jeden weiteren Vertragsstaat
 am Tag der Hinterlegung seiner Annahmeurkunde in Kraft.
@@ -756,7 +749,7 @@ durch die Unterzeichner.
 2. Es steht jedem Staat, der das Übereinkommen nicht unterzeichnet hat, zum
 Beitritt offen.
 3. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
-beim Verwahrer7 hinterlegt.
+beim Verwahrer6 hinterlegt.
 Art. 17
 
 Inkrafttreten
@@ -768,7 +761,7 @@ Beitrittsurkunde hinterlegt worden ist.
 Tag des sechsten Monats nach dem Tag der Hinterlegung seiner Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
-7
+6
 
 18
 
@@ -797,7 +790,7 @@ Geltungsdauer und Rücktritt
 1. Die Geltungsdauer dieses Übereinkommens ist unbegrenzt.
 2. Jeder Vertragsstaat hat in Ausübung seiner staatlichen Souveränität das Recht,
 von diesem Übereinkommen zurückzutreten. Er zeigt seinen Rücktritt allen anderen
-Vertragsstaaten, dem Verwahrer8 und dem Sicherheitsrat der Vereinten Nationen an.
+Vertragsstaaten, dem Verwahrer7 und dem Sicherheitsrat der Vereinten Nationen an.
 Die Rücktrittsurkunde muss eine vollständige Darlegung der Gründe für den Rücktritt enthalten.
 3. Der Rücktritt wird erst sechs Monate nach Eingang der Rücktrittsurkunde beim
 Verwahrer wirksam. Ist der zurücktretende Vertragsstaat jedoch bei Ablauf dieser
@@ -820,7 +813,7 @@ vornehmen, die einem Vertragsstaat verboten sind.
 4. Durch Absatz 3 wird ein Vertragsstaat nicht ermächtigt:
 (a) Streumunition zu entwickeln, herzustellen oder auf andere Weise zu erwerben;
 (b) selbst Streumunition zu lagern oder weiterzugeben;
-8
+7
 
 Schweiz: Depositar
 
@@ -828,7 +821,7 @@ Schweiz: Depositar
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 (c) selbst Streumunition einzusetzen; oder
 (d) ausdrücklich um den Einsatz von Streumunition in Fällen zu ersuchen, in
@@ -836,7 +829,7 @@ denen die Wahl der eingesetzten Munition seiner ausschliesslichen Kontrolle
 unterliegt.
 Art. 22
 
-Verwahrer9
+Verwahrer8
 
 Der Generalsekretär der Vereinten Nationen wird hiermit zum Verwahrer dieses
 Übereinkommens bestimmt.
@@ -846,10 +839,9 @@ Verbindliche Wortlaute
 
 Der arabische, der chinesische, der englische, der französische, der russische und der
 spanische Wortlaut dieses Übereinkommens sind gleichermassen verbindlich.
-
 (Es folgen die Unterschriften)
 
-9
+8
 
 20
 
@@ -859,7 +851,7 @@ Schweiz: Depositar
 
 Streumunition. Übereink.
 
-Geltungsbereich am 28. Dezember 201610
+Geltungsbereich am 31. Januar 20199
 Vertragsstaaten
 
 Ratifikation
@@ -874,6 +866,7 @@ Antigua und Barbuda
 Australien
 Belgien*
 Belize*
+Benin
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -891,6 +884,7 @@ Ecuador
 El Salvador*
 Fidschi
 Frankreich
+Gambia
 Ghana
 Grenada
 Guatemala
@@ -904,9 +898,6 @@ Irland
 Island
 Italien
 Japan
-Kamerun
-Kanada*
-Kap Verde
 
 8. September 2011
 16. Juni
@@ -919,6 +910,8 @@ Kap Verde
 2012
 22. Dezember 2009
 2. September 2014 B
+10. Juli
+2017
 30. April
 2013
 7. September 2010
@@ -948,6 +941,7 @@ Kap Verde
 28. Mai
 2010
 25. September 2009
+11. Dezember 2018
 3. Februar
 2011
 29. Juni
@@ -969,12 +963,6 @@ Kap Verde
 21. September 2011
 14. Juli
 2009
-12. Juli
-2012
-16. März
-2015
-19. Oktober
-2010
 
 1. März
 2012
@@ -990,6 +978,8 @@ Kap Verde
 2010
 1. März
 2015
+1. Januar
+2018
 1. Oktober
 2013
 1. März
@@ -1020,6 +1010,8 @@ Kap Verde
 1. November 2010
 1. August
 2010
+1. Juni
+2019
 1. August
 2011
 1. Dezember 2011
@@ -1043,23 +1035,18 @@ Kap Verde
 2012
 1. August
 2010
-1. Januar
-2013
-1. September 2015
-1. Mai
-2011
 
-10
+9
 
-AS 2012 5385, 2013 2093, 2015 697 3841 und 2017 45.
+AS 2012 5385, 2013 2093, 2015 697 3841, 2017 45, 2019 585.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+des EDA www.eda.admin.ch/vertraege).
 
 21
 
 0.515.093
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
@@ -1068,6 +1055,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kamerun
+Kanada*
+Kap Verde
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
@@ -1079,6 +1069,7 @@ Libanon
 Liechtenstein
 Litauen*
 Luxemburg
+Madagaskar
 Malawi
 Mali
 Malta
@@ -1090,6 +1081,7 @@ Moldau
 Monaco
 Montenegro
 Mosambik
+Namibia
 Nauru
 Neuseeland b
 Nicaragua
@@ -1104,16 +1096,16 @@ Palau
 Panama
 Paraguay
 Peru
+Philippinen
 Portugal
 Ruanda
-Sambia
-Samoa
-San Marino
-Schweden
-Schweiz*
-Senegal
-Seychellen
 
+12. Juli
+2012
+16. März
+2015
+19. Oktober
+2010
 10. September 2015
 28. Juli
 2010
@@ -1133,6 +1125,8 @@ Seychellen
 2011
 10. Juli
 2009
+20. Mai
+2017
 7. Oktober
 2009
 30. Juni
@@ -1153,6 +1147,8 @@ Seychellen
 2010
 14. März
 2011
+31. August
+2018
 4. Februar
 2013
 22. Dezember 2009
@@ -1160,6 +1156,11 @@ Seychellen
 23. Februar
 2011
 
+1. Januar
+2013
+1. September 2015
+1. Mai
+2011
 1. März
 2016
 1. Januar
@@ -1179,6 +1180,7 @@ Seychellen
 1. September 2011
 1. August
 2010
+1. November 2017
 1. August
 2010
 1. Dezember 2010
@@ -1199,6 +1201,8 @@ Seychellen
 1. August
 2010
 1. September 2011
+1. Februar
+2019
 1. August
 2013
 1. August
@@ -1223,24 +1227,12 @@ Seychellen
 12. März
 2015
 26. September 2012
+3. Januar
+2019
 9. März
 2011
 25. August
 2015
-12. August
-2009
-28. April
-2010
-10. Juli
-2009
-23. April
-2012
-17. Juli
-2012
-3. August
-2011
-20. Mai
-2010
 
 1. August
 2011
@@ -1259,22 +1251,11 @@ Seychellen
 1. September 2015
 1. März
 2013
+1. Juli
+2019
 1. September 2011
 1. Februar
 2016
-1. August
-2010
-1. Oktober
-2010
-1. August
-2010
-1. Oktober
-2012
-1. Januar
-2013
-1. Februar
-2012
-1. November 2010
 
 22
 
@@ -1289,11 +1270,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sambia
+Samoa
+San Marino
+Schweden
+Schweiz*
+Senegal
+Seychellen
 Sierra Leone
 Slowakei
 Slowenien
 Somalia
 Spanien
+Sri Lanka
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
@@ -1308,6 +1297,20 @@ Uruguay
 Vereinigtes Königreich
 Insel Man
 
+12. August
+2009
+28. April
+2010
+10. Juli
+2009
+23. April
+2012
+17. Juli
+2012
+3. August
+2011
+20. Mai
+2010
 3. Dezember 2008
 24. Juli
 2015 B
@@ -1316,6 +1319,8 @@ Insel Man
 30. September 2015
 17. Juni
 2009
+1. März
+2018 B
 13. September 2013 B
 29. Oktober
 2010
@@ -1339,6 +1344,19 @@ Insel Man
 
 1. August
 2010
+1. Oktober
+2010
+1. August
+2010
+1. Oktober
+2012
+1. Januar
+2013
+1. Februar
+2012
+1. November 2010
+1. August
+2010
 1. Januar
 2016
 1. August
@@ -1347,6 +1365,7 @@ Insel Man
 2016
 1. August
 2010
+1. September 2018
 1. März
 2014
 1. Mai
@@ -1389,4 +1408,4 @@ dessen Inkrafttreten für die Schweiz vorläufig anwenden.
 
 24
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität.
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
