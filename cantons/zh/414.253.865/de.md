@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/134223/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/134225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "pdf"
 ---
@@ -31,19 +31,19 @@ genden Modulen, werden in einem Anhang geregelt.
 § 3. 1 Der Masterstudiengang kann als Voll- oder Teilzeitstudium Studium und
 Umfang
 angeboten werden.
-2 Der Studiengang umfasst Studienleistungen von 90 Credits.
-§ 4. An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
-Die Studiengangleitung entscheidet über Ausnahmen.
+2 Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits6.
+§ 4. An der ZHAW oder andernorts erworbene ECTS-Credits6 Anrechnung
+werden während sechs Jahren ab dem Semester ihres Erwerbs ange- von ECTSCredits6
+rechnet. Die Studiengangleitung entscheidet über Ausnahmen.
 
 B. Zulassung zum Studium
-§ 5. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
+§ 5.6 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
 werden zum Studium zugelassen:
 5
 a. Bachelorabschluss in Business Administration im Umfang von
-180 Credits, wovon mindestens 12 Credits aus den Themenbereichen Accounting and Controlling stammen müssen,
-
-1. 4. 17 - 96
+180 ECTS-Credits, wovon mindestens 12 ECTS-Credits aus den
+Themenbereichen Accounting and Controlling stammen müssen,
+1. 4. 19 - 104
 
 1
 
@@ -53,31 +53,19 @@ Accounting and Controlling an der ZHAW
 
 b.
 
-gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits, wovon mindestens 12 Credits
-aus den Themenbereichen Accounting and Controlling stammen
-müssen.
+gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 ECTS-Credits, wovon mindestens 12
+ECTS-Credits aus den Themenbereichen Accounting and Controlling stammen müssen.
 2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. b.
 3 Die Bewerberinnen und Bewerber müssen ausserdem
-a. den Nachweis erbringen, dass sie in der Lage sind, dem Unterricht
-in deutscher und englischer Sprache zu folgen,
+a. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
 b. die Eignungsabklärung erfolgreich absolvieren.
-4 Falls die verlangten Credits für den Nachweis im Themenbereich
-«Accounting and Controlling» bei Studienbeginn noch nicht vorliegen,
-kann das Studium dennoch begonnen werden. Die fehlenden Eingangskompetenzen müssen in diesem Fall im ersten und zweiten Semester
-nachgearbeitet werden.
-Eignungsabklärung
-
-§ 6. 1 Die Studiengangleitung führt für sämtliche Bewerberinnen
-und Bewerber ein Verfahren zur Eignungsabklärung durch.
-2 Es werden folgende Kriterien überprüft:
-a. Allgemeine Fachkompetenz
-b. Sprachkompetenz
-c. Motivation
-3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt
-werden.
 4 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
-
+5 Falls die verlangten ECTS-Credits für den Nachweis im Themenbereich «Accounting and Controlling» bei Studienbeginn noch nicht
+vorliegen, kann das Studium dennoch begonnen werden. Die fehlenden
+Eingangskompetenzen müssen in diesem Fall im ersten und zweiten
+Semester nachgearbeitet werden.
+§ 6.7
 Endgültige
 Abweisung an
 einer anderen
@@ -99,55 +87,44 @@ Durchführung
 2 Es besteht kein Anspruch auf einen Platz in einem bestimmten
 Wahlpflichtmodul.
 
+D. Prüfungen und andere Leistungsnachweise
+Modulbewertung und
+Nachbesserung
+
+§ 9. 1 Sämtliche Module sind zu benoten.
+2 Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» oder «nicht bestanden» vergeben werden.
+
 2
 
 Accounting and Controlling an der ZHAW
 
 414.253.865
 
-D. Prüfungen und andere Leistungsnachweise
-§ 9. 1 Sämtliche Module sind zu benoten.
-Modul2 Für einzelne Leistungsnachweise kann auch die Bewertung «be- bewertung und
-Nachbesserung
-standen» oder «nicht bestanden» vergeben werden.
 3 Eine Nachbesserung ist nur für Projektarbeiten und die Masterarbeit möglich, sofern dies in der Modulbeschreibung festgehalten ist
-und der Leistungsnachweis mit mindestens 3,50 bewertet wurde. Nach
-erfolgter Nachbesserung kann höchstens die Note 4,00 vergeben werden.
-§ 10. 1 In der Modulbeschreibung kann vorgesehen werden, dass Expertinnen
-Expertinnen und Experten zur Beurteilung von Leistungsnachweisen, und Experten
-insbesondere von Masterarbeiten und Praxisprojekten, herangezogen
-werden.
+und der nicht bestandene Leistungsnachweis mindestens mit der Note
+3,50 bewertet wurde. Nach erfolgter Nachbesserung kann höchstens
+die Note 4,00 vergeben werden.6
+
+§ 10. 1 Expertinnen und Experten können zur Beurteilung von Expertinnen
+Leistungsnachweisen, insbesondere von Masterarbeiten und Praxis- und Experten
+projekten, herangezogen werden.6
 2 Expertinnen und Experten haben bei der Bewertung eine beratende Funktion.
-§ 11. 1 Ein Modul ist bestanden, wenn
-Bestehen und
-Wiederholung
-a. die Modulnote mindestens 4,00 beträgt und
-von Modulen
-b. alle nicht benoteten Leistungsnachweise des Moduls bestanden
-sind.
-2 Von nicht bestandenen Modulen sind nur alle nicht bestandenen
-Leistungsnachweise zu wiederholen.
+§ 11.6 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
+Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt von Modulen
+Termine und Modalitäten fest.
 
 E. Studienabschluss und Masterdiplom
 § 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
 ZFH in Accounting and Controlling» abgeschlossen.
 § 13. Der Mastertitel wird vergeben, wenn
-a. sämtliche Pflichtmodule bestanden und
-b. 90 Credits erreicht sind.
-
-1. 4. 17 - 96
+a.6 alle erforderlichen Pflichtmodule bestanden und
+b. 90 ECTS-Credits6 erreicht sind.
 
 Abschluss des
 Studiums
 
-3
-
-414.253.865
-Abschlussnote
-
-Accounting and Controlling an der ZHAW
-
-§ 14. Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+§ 14. Die Abschlussnote errechnet sich aus dem Durchschnitt sämt- Abschlussnote
+licher Modulnoten. Die Modulnoten werden nach ECTS-Credits6 gewichtet.
 
 1
 
@@ -158,12 +135,17 @@ OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 
 Kraft seit 1. April 2017.
 5 Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
+6 Fassung gemäss B vom 23. August 2018 (OS 74, 40; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+7 Aufgehoben durch B vom 23. August 2018 (OS 74, 40; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+1. 4. 19 - 104
 
-4
-
-Accounting and Controlling an der ZHAW
+3
 
 414.253.865
+
+Accounting and Controlling an der ZHAW
 
 Anhang
 zur Studienordnung für den Masterstudiengang Accounting
@@ -178,6 +160,4 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 17 - 96
-
-5
+4
