@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (avec annexe et acte final)"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20180201-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er février 2018)
+(Etat le 1er février 2019)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
@@ -627,7 +627,7 @@ Hans van den Broek
 Aviation
 
 Annexe10
-Aux fins du présent Accord:
+Aux fins du présent accord:
 –
 
 en vertu du traité de Lisbonne, entré en vigueur le 1er décembre 2009,
@@ -651,9 +651,7 @@ sans préjudice de l’art. 15 du présent accord, le terme «transporteur aéri
 communautaire» visé dans les directives et règlements communautaires qui
 suivent, s’applique également à un transporteur aérien détenteur d’une autorisation d’exploitation et ayant son principal lieu d’activité et, le cas échéant,
 son siège statutaire en Suisse conformément au règlement (CE)
-no 1008/2008 du Parlement européen et du Conseil. Toute référence au
-règlement (CEE) no 2407/92 du Conseil s’entend comme une référence au
-règlement (CE) no 1008/2008 du Parlement européen et du Conseil;
+no 1008/2008 du Parlement européen et du Conseil. Toute référence au règlement (CEE) no 2407/92 du Conseil s’entend comme une référence au règlement (CE) no 1008/2008 du Parlement européen et du Conseil;
 
 –
 
@@ -666,7 +664,7 @@ applicables à l’aviation civile
 No 1008/2008
 Règlement du Parlement européen et du Conseil du 24 septembre 2008 établissant
 des règles communes pour l’exploitation de services aériens dans la Communauté
-(JO L 293 du 31.10.2008, p. 3).
+(JO L 293 du 31.10.2008, p. 3)
 No 2000/79
 Directive du Conseil du 27 novembre 2000 concernant la mise en œuvre de l’accord
 européen relatif à l’aménagement du temps de travail du personnel mobile dans
@@ -676,8 +674,9 @@ l’Association européenne des personnels navigants techniques (ECA), l’Assoc
 
 14
 
-Nouvelle teneur selon la D no 1/2017 du Comité mixte Communauté/Suisse des transports
-aériens du 29 nov. 2017, en vigueur pour la Suisse depuis le 1er fév. 2018 (RO 2018 403).
+Nouvelle teneur selon la D no 1/2018 du Comité mixte Union européenne/Suisse des
+transports aériens du 12 déc. 2018, en vigueur pour la Suisse depuis le 1er fév. 2019
+(RO 2019 385).
 
 Transport aérien. Ac. avec la CE
 
@@ -693,14 +692,12 @@ la directive 2000/34/CE (JO L 195 du 1.8.2000, p. 41).
 
 No 437/2003
 Règlement du Parlement européen et du Conseil du 27 février 2003 sur les données
-statistiques relatives au transport de passagers, de fret et de courrier par voie
-aérienne (JO L 66 du 11.3.2003, p. 1).
+statistiques relatives au transport de passagers, de fret et de courrier par voie aérienne (JO L 66 du 11.3.2003, p. 1)
 No 1358/2003
 Règlement de la Commission du 31 juillet 2003 concernant la mise en œuvre du
 règlement (CE) no 437/2003 du Parlement européen et du Conseil sur les données
-statistiques relatives au transport de passagers, de fret et de courrier par voie
-aérienne et modifiant les annexes I et II dudit règlement (JO L 194 du 1.8.2003,
-p. 9), modifié par:
+statistiques relatives au transport de passagers, de fret et de courrier par voie aérienne et modifiant les annexes I et II dudit règlement (JO L 194 du 1.8.2003, p. 9),
+modifié par:
 –
 
 le règlement (CE) no 158/2007 de la Commission (JO L 49 du 17.2.2007,
@@ -745,9 +742,9 @@ No 1/2003
 Règlement du Conseil du 16 décembre 2002 relatif à la mise en œuvre des règles de
 concurrence prévues aux art. 81 et 82 du traité (JO L 1 du 4.1.2003, p. 1) (art. 1er à
 13 et 15 à 45)
-(Dans la mesure où ce règlement est pertinent pour l’application du présent Accord.
+(Dans la mesure où ce règlement est pertinent pour l’application du présent accord.
 L’insertion de ce règlement ne change pas la répartition des tâches prévue par le
-présent Accord).
+présent accord).
 No 773/2004
 Règlement de la Commission du 7 avril 2004 relatif aux procédures mises en œuvre
 par la Commission en application des art. 81 et 82 du traité CE (JO L 123 du
@@ -915,15 +912,14 @@ e)
 
 «12. La Suisse participe à la contribution financière de l’Union visée au par. 1,
 point b), selon la formule suivante:
-S (0.2/100) + S [1 - (a+b) 0.2/100] c/C
-dans laquelle:
+S (0.2/100) + S [1 – (a+b) 0.2/100] c/C
+où:
 S = la part du budget de l’Agence non couverte par les honoraires et redevances
 indiqués au par. 1, points c) et d),
 a = le nombre d’États associés,
-b = le nombre d’États membres de l’Union européenne,
+b = le nombre d’États membres de l’UE,
 c = la contribution de la Suisse au budget de l’OACI,
-C = la contribution totale des États membres de l’Union européenne et des États
-associés au budget de l’OACI.»
+C = la contribution totale des États membres de l’UE et des États associés au budget de l’OACI.»
 f)
 
 À l’art. 61, le paragraphe suivant est ajouté:
@@ -940,11 +936,11 @@ d’application pour la certification de navigabilité et environnementale des
 aéronefs et produits, pièces et équipements associés, ainsi que pour la certification des organismes de conception et de production11:
 A/c – [HB-IMY, HB-IWY] – type Gulfstream G-IV
 A/c – [HB-IMJ, HB-IVZ, HB-JES] – type Gulfstream G-V
-A/c – [HB-ZCW, HB-ZDF] – type MD900.
+A/c – [HB-ZDF] – type MD900.
 
 No 1178/2011
-Règlement de la Commission du 3 novembre 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de
-l’aviation civile conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil (JO L 311 du 25.11.2011, p. 1), modifié par:
+Règlement de la Commission du 3 novembre 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de l’aviation civile conformément au règlement (CE) no 216/2008 du Parlement européen et
+du Conseil (JO L 311 du 25.11.2011, p. 1), modifié par:
 11
 
 JO L 243 du 27.9.2003, p. 6.
@@ -1006,8 +1002,8 @@ et la prévention des accidents et des incidents dans l’aviation civile et abr
 directive 94/56/CE (JO L 295 du 12.11.2010, p. 35), modifié par:
 –
 
-le règlement (UE) no 376/2014 du Parlement européen et du Conseil
-(JO L 122 du 24.4.2014, p. 18).
+le règlement (UE) no 376/2014 du Parlement européen et du Conseil (JO L
+122 du 24.4.2014, p. 18).
 
 No 104/2004
 Règlement de la Commission du 22 janvier 2004 fixant les règles relatives à
@@ -1039,8 +1035,8 @@ Communauté visée au chapitre II du règlement (CE) no 2111/2005 du Parlement
 européen et du Conseil (JO L 84 du 23.3.2006, p. 14), modifié en dernier lieu par:
 –
 
-le règlement d’exécution (UE) 2017/830 de la Commission (JO L 124 du
-17.5.2017, p. 3)12.
+le règlement d’exécution (UE) 2018/871 de la Commission (JO L 152 du
+15.6.2018, p. 5)12.
 
 No 1332/2011
 Règlement de la Commission du 16 décembre 2011 établissant des exigences communes pour l’utilisation de l’espace aérien et des procédures d’exploitation communes pour l’évitement des collisions en vol (JO L 336 du 20.12.2011, p. 20),
@@ -1104,8 +1100,8 @@ p. 17),
 
 –
 
-le règlement (UE) no 379/2014 de la Commission (JO L 123 du
-24.4.2014, p. 1),
+le règlement (UE) no 379/2014 de la Commission (JO L 123 du 24.4.2014,
+p. 1),
 
 –
 
@@ -1134,7 +1130,11 @@ p. 13),
 
 –
 
-le règlement (UE) 2017/363 de la Commission (JO L 55 du 2.3.2017, p. 1).
+le règlement (UE) 2017/363 de la Commission (JO L 55 du 2.3.2017, p. 1),
+
+–
+
+le règlement (UE) 2018/394 de la Commission (JO L 71 du 14.3.2018, p. 1).
 
 No 2012/780
 Décision d’exécution de la Commission du 5 décembre 2012 relative aux droits
@@ -1148,22 +1148,28 @@ No 139/2014
 Règlement de la Commission du 12 février 2014 établissant des exigences techniques et des procédures administratives relatives aux aérodromes conformément au
 règlement (CE) no 216/2008 du Parlement européen et du Conseil (JO L 44 du
 14.2.2014, p. 1), modifié par:
+
+22
+
 –
 
-le règlement (UE) 2017/161 de la Commission (JO L 27 du 1.2.2017, p. 99).
+le règlement (UE) 2017/161 de la Commission (JO L 27 du 1.2.2017, p. 99),
 
-No 319/2014
-Règlement de la Commission du 27 mars 2014 relatif aux honoraires et redevances
-perçus par l’Agence européenne de la sécurité aérienne et abrogeant le règlement
-(CE) no 593/2007 (JO L 93 du 28.3.2014, p. 58)
-22
+–
+
+le règlement (UE) 2018/401 de la Commission (JO L 72 du 15.3.2018,
+p. 17).
 
 Transport aérien. Ac. avec la CE
 
 0.748.127.192.68
 
+No 319/2014
+Règlement de la Commission du 27 mars 2014 relatif aux honoraires et redevances
+perçus par l’Agence européenne de la sécurité aérienne et abrogeant le règlement
+(CE) no 593/2007 (JO L 93 du 28.3.2014, p. 58)
 No 376/2014
-Règlement (UE) du Parlement européen et du Conseil du 3 avril 2014 concernant les
+Règlement du Parlement européen et du Conseil du 3 avril 2014 concernant les
 comptes rendus, l’analyse et le suivi d’événements dans l’aviation civile, modifiant
 le règlement (UE) no 996/2010 du Parlement européen et du Conseil et abrogeant la
 directive 2003/42/CE du Parlement européen et du Conseil et les règlements de la
@@ -1172,7 +1178,7 @@ p. 18)
 No 452/2014
 Règlement de la Commission du 29 avril 2014 déterminant les exigences techniques
 et les procédures administratives applicables aux opérations aériennes des exploitants de pays tiers conformément au règlement (CE) no 216/2008 du Parlement
-européen et du Conseil (JO L 133 du 6.5.2014, p. 12), amendé par:
+européen et du Conseil (JO L 133 du 6.5.2014, p. 12), modifié par:
 –
 
 le règlement (UE) 2016/1158 de la Commission (JO L 192 du 16.7.2016,
@@ -1206,17 +1212,19 @@ Commission (JO L 63 du 6.3.2015, p. 1)
 No 2015/640
 Règlement de la Commission du 23 avril 2015 concernant des spécifications de
 navigabilité supplémentaires pour un type donné d’exploitation et modifiant le
-règlement (UE) no 965/2012 (JO L 106 du 24.4.2015, p. 18)
-No 2015/1018
-Règlement d’exécution de la Commission du 29 juin 2015 établissant une liste
-classant les événements dans l’aviation civile devant être obligatoirement notifiés
-
+règlement (UE) no 965/2012 (JO L 106 du 24.4.2015, p. 18), modifié par:
 23
 
 0.748.127.192.68
+–
 
 Aviation
 
+le règlement (UE) 2018/394 de la Commission (JO L 71 du 14.3.2018, p. 1),
+
+No 2015/1018
+Règlement d’exécution de la Commission du 29 juin 2015 établissant une liste
+classant les événements dans l’aviation civile devant être obligatoirement notifiés
 conformément au règlement (UE) no 376/2014 du Parlement européen et du Conseil
 (JO L 163 du 30.6.2015, p. 1)
 No 2016/2357
@@ -1225,6 +1233,10 @@ règlement (CE) no 216/2008 du Parlement européen et du Conseil et de ses règl
 mise en œuvre en ce qui concerne les certificats délivrés par Hellenic Aviation
 Training Academy (HATA) et les licences relevant de la partie 66 délivrées sur la
 base de ces certificats (JO L 348 du 21.12.2016, p. 72)
+No 2018/395
+Règlement de la Commission du 13 mars 2018 établissant des règles détaillées
+concernant l’exploitation de ballons conformément au règlement (CE) no 216/2008
+du Parlement européen et du Conseil (JO L 71 du 14.3.2018, p. 10)
 
 4. Sûreté aérienne
 No 300/2008
@@ -1258,6 +1270,13 @@ p. 5).
 No 1254/2009
 Règlement de la Commission du 18 décembre 2009 fixant les critères permettant
 aux États membres de déroger aux normes de base communes en matière de sûreté
+
+24
+
+Transport aérien. Ac. avec la CE
+
+0.748.127.192.68
+
 de l’aviation civile et d’adopter d’autres mesures de sûreté (JO L 338 du 19.12.2009,
 p. 17), modifié par:
 –
@@ -1269,12 +1288,6 @@ No 18/2010
 Règlement de la Commission du 8 janvier 2010 modifiant le règlement (CE)
 no 300/2008 du Parlement européen et du Conseil en ce qui concerne les spécifications des programmes nationaux de contrôle de la qualité dans le domaine de la
 sûreté de l’aviation civile (JO L 7 du 12.1.2010, p. 3)
-24
-
-Transport aérien. Ac. avec la CE
-
-0.748.127.192.68
-
 No 72/2010
 Règlement (UE) de la Commission du 26 janvier 2010 établissant des procédures
 pour la conduite des inspections effectuées par la Commission dans le domaine de la
@@ -1282,7 +1295,7 @@ sûreté aérienne (JO L 23 du 27.1.2010, p. 1), amendé par:
 –
 
 le règlement d’exécution (UE) 2016/472 de la Commission (JO L 85 du
-1.4.2016, p. 28)
+1.4.2016, p. 28).
 
 No 2015/1998
 Règlement d’exécution de la Commission du 5 novembre 2015 fixant des mesures
@@ -1296,7 +1309,12 @@ le règlement d’exécution (UE) 2015/2426 de la Commission (JO L 334 du
 –
 
 le règlement d’exécution (UE) 2017/815 de la Commission (JO L 122 du
-13.5.2017, p. 1)
+13.5.2017, p. 1),
+
+–
+
+le règlement d’exécution (UE) 2018/55 de la Commission (JO L 10 du
+13.1.2018, p. 5).
 
 No C(2015) 8005
 Décision d’exécution de la Commission du 16 novembre 2015 fixant des mesures
@@ -1306,7 +1324,18 @@ no 300/2008 (non publiée au JO), modifiée par:
 –
 
 la décision d’exécution C(2017) 3030 de la Commission (non publiée au
+JO),
+
+–
+
+la décision d’exécution C(2018) 4857 de la Commission (non publiée au
 JO).
+
+25
+
+0.748.127.192.68
+
+Aviation
 
 5. Gestion du trafic aérien
 No 549/2004
@@ -1327,13 +1356,6 @@ l’accord entre la Communauté européenne et la Confédération suisse sur le 
 aérien, les références aux «États membres» figurant à l’art. 5 du règlement (CE)
 no 549/2004 ou dans les dispositions de la décision 1999/468/CE citées dans ladite
 disposition ne sont pas réputées s’appliquer à la Suisse.
-
-25
-
-0.748.127.192.68
-
-Aviation
-
 No 550/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à la fourniture de services de navigation aérienne dans le ciel unique européen («règlement sur
 la fourniture de services») (JO L 96 du 31.3.2004, p. 10), modifié par:
@@ -1343,8 +1365,7 @@ le règlement (CE) no 1070/2009 (JO L 300 du 14.11.2009, p. 34).
 
 La Commission jouit en Suisse des pouvoirs qui lui sont octroyés en vertu des
 art. 9bis, 9ter, 15, 15bis, 16 et 17.
-Aux fins du présent Accord, les dispositions du règlement sont modifiées comme
-suit:
+Aux fins de l’accord, les dispositions du règlement sont modifiées comme suit:
 a)
 
 L’art. 3 est modifié comme suit:
@@ -1371,9 +1392,16 @@ e)
 
 «3. La Commission communique sa décision aux États membres et en informe le
 prestataire de services, dans la mesure où il est juridiquement concerné.»
+
+26
+
+Transport aérien. Ac. avec la CE
+
+0.748.127.192.68
+
 No 551/2004
-Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à
-l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen («règlement sur l’espace aérien») (JO L 96 du 31.3.2004, p. 20), modifié par:
+Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen («règlement
+sur l’espace aérien») (JO L 96 du 31.3.2004, p. 20), modifié par:
 –
 
 le règlement (CE) no 1070/2009 (JO L 300 du 14.11.2009, p. 34).
@@ -1386,20 +1414,12 @@ l’interopérabilité du réseau européen de gestion du trafic aérien («règ
 l’interopérabilité») (JO L 96 du 31.3.2004, p. 26), modifié par:
 –
 
-le règlement (CE) no 1070/2009 (JO L 300 du 14.11.2009, p. 34)
+le règlement (CE) no 1070/2009 (JO L 300 du 14.11.2009, p. 34).
 
 La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu des art. 4
 et 7 et de l’art. 10, par. 3.
-Aux fins du présent Accord, les dispositions du règlement sont modifiées comme
-suit:
-
-26
-
-Transport aérien. Ac. avec la CE
-
+Aux fins de l’accord, les dispositions du règlement sont modifiées comme suit:
 a)
-
-0.748.127.192.68
 
 L’art. 5 est modifié comme suit:
 
@@ -1435,7 +1455,18 @@ le règlement d’exécution (UE) no 428/2013 de la Commission (JO L 127 du
 –
 
 le règlement d’exécution (UE) 2016/2120 de la Commission (JO L 329 du
-3.12.2016, p. 70).
+3.12.2016, p. 70),
+
+–
+
+le règlement d’exécution (UE) 2018/139 de la Commission (JO L 25 du
+30.1.2018, p. 4).
+
+27
+
+0.748.127.192.68
+
+Aviation
 
 No 1032/2006
 Règlement de la Commission, du 6 juillet 2006, établissant les exigences applicables
@@ -1464,12 +1495,7 @@ Règlement de la Commission du 7 juin 2007 établissant les exigences relatives 
 l’application d’un protocole de transfert de messages de vol utilisé aux fins de la
 notification, de la coordination et du transfert des vols entre les unités de contrôle de
 la circulation aérienne (JO L 146 du 8.6.2007, p. 7), modifié par:
-27
-
-0.748.127.192.68
 –
-
-Aviation
 
 le règlement (UE) no 283/2011 de la Commission (JO L 77 du 23.3.2011,
 p. 23).
@@ -1485,12 +1511,30 @@ No 29/2009
 Règlement de la Commission du 16 janvier 2009 définissant les exigences relatives
 aux services de liaison de données pour le ciel unique européen (JO L 13 du
 17.1.2009, p. 3), modifié par:
+
+13
+
+28
+
+Le règlement d’exécution (UE) 2017/373 ne s’applique qu’à partir de janvier 2020.
+Toutefois, son art. 9, par. 2 s’applique dès la date d’entrée en vigueur dudit règlement; en
+ce qui concerne l’Agence, l’art. 4, par. 1, 2, 5, 6 et 8 et l’art. 5 s’appliquent également à
+compter de la date d’entrée en vigueur. En ce qui concerne les prestataires de services de
+données, l’art. 6 s’applique à partir du 1er janvier 2019 et, dans le cas où un tel prestataire
+demande et obtient un certificat conformément à l’art. 6, s’applique à compter de la date
+d’entrée en vigueur du règlement (UE) 2017/373. Dans l’intervalle, les articles pertinents
+du règlement (CE) no 482/2008 continuent à s’appliquer.
+
+Transport aérien. Ac. avec la CE
+
 –
+
+0.748.127.192.68
 
 le règlement d’exécution (UE) 2015/310 de la Commission (JO L 56 du
 27.2.2015, p. 30).
 
-Aux fins du présent Accord, le texte du règlement est adapté comme suit:
+Aux fins de l’accord, le texte du règlement est adapté comme suit:
 «Suisse UIR» est ajouté à l’Annexe I, Partie A.
 No 262/2009
 Règlement de la Commission du 30 mars 2009 définissant les exigences relatives à
@@ -1506,25 +1550,8 @@ Règlement de la Commission du 26 janvier 2010 définissant les exigences relati
 à la qualité des données et des informations aéronautiques pour le ciel unique européen (JO L 23 du 27.1.2010, p. 6), modifié par:
 –
 
-13
-
-28
-
 le règlement d’exécution (UE) no 1029/2014 de la Commission (JO L 284 du
 30.9.2014, p. 9).
-
-Le règlement d’exécution (UE) 2017/373 ne s’applique qu’à partir de janvier 2020.
-Toutefois, son art. 9, par. 2 s’applique dès la date d’entrée en vigueur dudit règlement; en
-ce qui concerne l’Agence, l’art. 4, par. 1, 2, 5, 6 et 8 et l’art. 5 s’appliquent également à
-compter de la date d’entrée en vigueur. En ce qui concerne les prestataires de services de
-données, l’art. 6 s’applique à partir du 1er janvier 2019 et, dans le cas où un tel prestataire
-demande et obtient un certificat conformément à l’art. 6, s’applique à compter de la date
-d’entrée en vigueur du règlement (UE) 2017/373. Dans l’intervalle, les articles pertinents
-du règlement (CE) no 482/2008 continuent à s’appliquer.
-
-Transport aérien. Ac. avec la CE
-
-0.748.127.192.68
 
 No 255/2010
 Règlement de la Commission du 25 mars 2010 établissant des règles communes
@@ -1538,9 +1565,14 @@ le règlement d’exécution (UE) no 923/2012 de la Commission (JO L 281 du
 –
 
 le règlement d’exécution (UE) 2016/1006 de la Commission (JO L 165 du
-23.6.2016, p. 8).
+23.6.2016, p. 8),
 
-No C (2010) 5134
+–
+
+le règlement d’exécution (UE) 2017/2159 de la Commission (JO L 304 du
+21.11.2017, p. 45).
+
+No C(2010) 5134
 Décision de la Commission du 29 juillet 2010 relative à la désignation de l’organe
 d’évaluation des performances du ciel unique européen (non publiée au JO)
 No 176/2011
@@ -1551,6 +1583,13 @@ No 677/2011
 Règlement de la Commission du 7 juillet 2011 établissant les modalités d’exécution
 des fonctions de réseau de la gestion du trafic aérien et modifiant le règlement (UE)
 no 691/2010 (JO L 185 du 15.7.2011, p. 1), modifié par:
+
+29
+
+0.748.127.192.68
+
+Aviation
+
 –
 
 le règlement d’exécution (UE) no 970/2014 de la Commission (JO L 272 du
@@ -1578,12 +1617,7 @@ p. 23), modifié par:
 le règlement d’exécution (UE) no 923/2012 de la Commission (JO L 281 du
 13.10.2012, p. 1),
 
-29
-
-0.748.127.192.68
 –
-
-Aviation
 
 le règlement d’exécution (UE) no 448/2014 de la Commission (JO L 132 du
 3.5.2014, p. 53).
@@ -1592,7 +1626,7 @@ No 1206/2011
 Règlement d’exécution de la Commission du 22 novembre 2011 fixant les exigences
 relatives à l’identification d’un aéronef dans le cadre des activités de surveillance
 pour le ciel unique européen (JO L 305 du 23.11.2011, p. 23)
-Aux fins du présent Accord, le texte du règlement est adapté comme suit:
+Aux fins de l’accord, le texte du règlement est adapté comme suit:
 «Suisse UIR» est ajouté à l’Annexe I.
 No 1207/2011
 Règlement d’exécution de la Commission du 22 novembre 2011 fixant les exigences
@@ -1605,20 +1639,25 @@ le règlement d’exécution (UE) no 1028/2014 de la Commission (JO L 284 du
 
 –
 
-le règlement d’exécution (UE) no 2017/386 de la Commission (JO L 59 du
+le règlement d’exécution (UE) 2017/386 de la Commission (JO L 59 du
 7.3.2017, p. 34).
 
 No 923/2012
 Règlement d’exécution de la Commission du 26 septembre 2012 établissant les
 règles de l’air communes et des dispositions opérationnelles relatives aux services et
 procédures de navigation aérienne et modifiant le règlement d’exécution (UE)
+30
+
+Transport aérien. Ac. avec la CE
+
+0.748.127.192.68
+
 no 1035/2011, ainsi que les règlements (CE) no 1265/2007, (CE) no 1794/2006, (CE)
 no 730/2006, (CE) no 1033/2006 et (UE) no 255/2010 (JO L 281 du 13.10.2012,
 p. 1), modifié par:
 –
 
-le règlement (UE) no 2015/340 de la Commission (JO L 63 du 6.3.2015, p.
-1),
+le règlement (UE) 2015/340 de la Commission (JO L 63 du 6.3.2015, p. 1),
 
 –
 
@@ -1632,28 +1671,27 @@ ciel unique européen (JO L 320 du 17.11.2012, p. 14), modifié par:
 –
 
 le règlement d’exécution (UE) no 657/2013 de la Commission (JO L 190 du
-11.7.2013, p. 37).
+11.7.2013, p. 37),
 
 –
 
 le règlement d’exécution (UE) no 2016/2345 de la Commission (JO L 348 du
-21.12.2016, p. 11).
+21.12.2016, p. 11),
+
+–
+
+le règlement d’exécution (UE) no 2017/2160 de la Commission (JO L 304 du
+21.11.2017, p. 47).
 
 No 390/2013
 Règlement d’exécution de la Commission du 3 mai 2013 établissant un système de
 performance pour les services de navigation aérienne et les fonctions de réseau
 (JO L 128 du 9.5.2013, p. 1)
-30
-
-Transport aérien. Ac. avec la CE
-
-0.748.127.192.68
-
 No 391/2013
 Règlement d’exécution de la Commission du 3 mai 2013 établissant un système de
 tarification des services de navigation aérienne (JO L 128 du 9.5.2013, p. 31)
 No 409/2013
-Règlement d’exécution de la Commission du 3 mai 2013concernant la définition de
+Règlement d’exécution de la Commission du 3 mai 2013 concernant la définition de
 projets communs et l’établissement d’un mécanisme de gouvernance et de mesures
 incitatives destinées à soutenir la mise œuvre du plan directeur européen de gestion
 du trafic aérien (JO L 123 du 4.5.2013, p. 1)
@@ -1663,9 +1701,16 @@ performance de l’Union pour le réseau de gestion du trafic aérien et les seu
 d’alerte pour la deuxième période de référence 2015–2014 (JO L 71 du 12.3.2014,
 p. 20)
 No 716/2014
-Règlement d’exécution de la Commission du 27 juin 2014 sur la mise en place du
+Décision d’exécution de la Commission du 27 juin 2014 sur la mise en place du
 projet pilote commun de soutien à la mise en œuvre du plan directeur européen de
 gestion du trafic aérien (JO L 190 du 28.6.2014, p. 19)
+
+31
+
+0.748.127.192.68
+
+Aviation
+
 No 2015/2224
 Décision d’exécution de la Commission du 27 novembre 2015 portant nomination
 du président, ainsi que des membres et de leurs suppléants, du comité de gestion du
@@ -1685,12 +1730,6 @@ Directive du Parlement européen et du Conseil du 26 mars 2002 relative à l’�
 transports), section G (Transport aérien), numéro 2, de l’acte relatif aux conditions
 d’adhésion de la République tchèque, de la République d’Estonie, de la République
 de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
-31
-
-0.748.127.192.68
-
-Aviation
-
 République de Slovénie et de la République slovaque, et aux adaptations des traités
 sur lesquels est fondée l’Union européenne, sont applicables.)
 No 89/629
@@ -1707,6 +1746,13 @@ deuxième édition (1988) (JO L 374 du 27.12.2006, p. 1)
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
 forfait (JO L 158 du 23.6.1990, p. 59) (art. 1er à 10)
+
+32
+
+Transport aérien. Ac. avec la CE
+
+0.748.127.192.68
+
 No 93/13
 Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les contrats conclus avec les consommateurs (JO L 95 du 21.4.1993, p. 29) (art. 1er à 11)
 No 2027/97
@@ -1726,16 +1772,10 @@ Règlement du Parlement européen et du Conseil du 5 juillet 2006 concernant les
 droits des personnes handicapées et des personnes à mobilité réduite lorsqu’elles
 font des voyages aériens (JO L 204 du 26.7.2006, p. 1)
 
-32
-
-Transport aérien. Ac. avec la CE
-
-0.748.127.192.68
-
 8. Divers
 No 2003/96
 Directive du Conseil du 27 octobre 2003 restructurant le cadre communautaire de
-taxation des produits énergétiques et de l’électricité (JO L 283 du 31.10.2003, p. 51).
+taxation des produits énergétiques et de l’électricité (JO L 283 du 31.10.2003, p. 51)
 (art. 14, par. 1, point b), et par. 2)
 
 9. Annexes:
@@ -1887,15 +1927,13 @@ tuer sur les litiges entre l’Union et ses fonctionnaires et autres agents. Ils
 continueront à bénéficier de cette immunité après la cessation de leurs fonctions;
 b)
 
-ne sont pas soumis, non plus que leurs conjoints et les membres de leur
-famille vivant à leur charge, aux dispositions limitant l’immigration et aux
+ne sont pas soumis, non plus que leurs conjoints et les membres de leur famille vivant à leur charge, aux dispositions limitant l’immigration et aux
 formalités d’enregistrement des étrangers;
 
 c)
 
 jouissent, en ce qui concerne les réglementations monétaires ou de change,
-des facilités reconnues par l’usage aux fonctionnaires des organisations
-internationales;
+des facilités reconnues par l’usage aux fonctionnaires des organisations internationales;
 
 d)
 
@@ -1953,8 +1991,8 @@ Art. 15
 Le Parlement européen et le Conseil, statuant par voie de règlements conformément
 à la procédure législative ordinaire et après consultation des institutions concernées,
 détermine les catégories de fonctionnaires et autres agents de l’Union auxquels
-s’appliquent, en tout ou partie, les dispositions des art. 11, 12, deuxième alinéa, et
-13.
+s’appliquent, en tout ou partie, les dispositions des art. 11, 12, deuxième alinéa,
+et 13.
 Les noms, qualités et adresses des fonctionnaires et autres agents compris dans ces
 catégories sont communiqués périodiquement aux gouvernements des États
 membres.
@@ -2047,8 +2085,6 @@ fédéraux, cantonaux et communaux sur les traitements, salaires et émoluments
 versés par l’Union européenne et soumis au profit de celle-ci à un impôt interne.
 La Suisse n’est pas considérée comme un État membre au sens du point 1 du présent
 appendice pour l’application de l’art. 13 du protocole.
-Les fonctionnaires et autres agents de l’Agence, ainsi que les membres de leur
-famille qui sont affiliés au système d’assurances sociales applicable aux fonction-
 
 14
 
@@ -2064,7 +2100,8 @@ Transport aérien. Ac. avec la CE
 
 0.748.127.192.68
 
-naires et autres agents de l’Union européenne ne sont pas obligatoirement soumis au
+Les fonctionnaires et autres agents de l’Agence, ainsi que les membres de leur
+famille qui sont affiliés au système d’assurances sociales applicable aux fonctionnaires et autres agents de l’Union européenne ne sont pas obligatoirement soumis au
 système suisse d’assurances sociales.
 La Cour de justice de l’Union européenne aura une compétence exclusive pour
 toutes les questions concernant les relations entre l’Agence ou la Commission et son
