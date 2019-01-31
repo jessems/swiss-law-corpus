@@ -1,283 +1,177 @@
 ---
 jurisdiction: "ZH"
 number: "415.113"
-title: "Verordnung über die Einwerbung und die Verwendung zusätzlicher Mittel (Fundraising) der Universität Zürich"
+title: "Verordnung über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) der Universität Zürich"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/134164/de"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/415.113-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23994"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Fundraising UZH
+Verordnung über die Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen (Fundraising) der Universität Zürich
 
-415.113
+(vom 12. November 2018)[^1][^2]
 
-Verordnung
-über die Einwerbung und die Verwendung
-zusätzlicher Mittel (Fundraising) der Universität
-Zürich
-(vom 2. März 2015)1, 2
 Der Universitätsrat beschliesst:
 
-I. Allgemeines
-§ 1. 1 Die Verordnung bezweckt die Förderung der Forschung Ziele und
-und Lehre sowie der hierfür notwendigen Einrichtungen an der Uni- Zweck
-versität durch Fundraising.
-2 Sie regelt die Rahmenbedingungen und das Vorgehen bei der
-Entgegennahme von Zuwendungen und Sponsoringbeiträgen durch
-die Organe und Angehörigen der Universität sowie die UZH Foundation.
-§ 2. 1 Die Verordnung gilt für sämtliche Organe und Angehörige Geltungsbereich
-der Universität.
-2 Die Grundsätze dieser Verordnung sind auch für die assoziierten
-Institute verbindlich. Die Universität schliesst mit diesen entsprechende
-Vereinbarungen ab.
-3 Nicht Gegenstand dieser Verordnung sind Zuwendungen für Forschungskooperationen und kompetitiv eingeworbene Drittmittel, insbesondere solche des Schweizerischen Nationalfonds (SNF) und der
-EU-Rahmenprogramme, sowie Leistungen im Rahmen einer Auftragsforschung und Einnahmen aus Dienstleistungen zugunsten Dritter.
-§ 3. Ergänzend zu dieser Verordnung gelten die Bestimmungen Anwendbares
-des Finanzreglements der Universität Zürich vom 16. November 20095. Recht
+# I. Allgemeines
 
-II. Begriffe
-§ 4. Fundraising beschreibt die Bemühungen der Universität zur Fundraising
-Einwerbung von Zuwendungen und Sponsoringbeiträgen bei Unternehmen, Organisationen und Privatpersonen sowie im Rahmen von
-Public Private Partnerships (PPP). Es kann sich um Geldleistungen
-oder Sachleistungen handeln.
-1. 10. 16 - 94
+###### § 1 Zweck und Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung bezweckt die Förderung der Forschung und Lehre an der Universität durch Fundraising.
 
-415.113
+<sup>2</sup> Sie regelt die Rahmenbedingungen und das Vorgehen bei der Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen durch die Universität.
 
-Fundraising UZH
+###### § 2 Persönlicher Geltungsbereich
 
-Zuwendungen
+Diese Verordnung gilt für sämtliche Organisationseinheiten, Organe und Angestellten der Universität.
 
-§ 5. 1 Zuwendungen sind Leistungen von Privaten (Zuwenderinnen und Zuwender) an Organisationseinheiten, Organe oder Angehörige der Universität, für die keine vertraglich vereinbarte Gegenleistung im Sinne von § 25 erbracht wird.
-2 Als Zuwendungen gelten insbesondere Schenkungen, Erbschaften, Vermächtnisse (Legate), Spenden sowie Forschungs- und Lehrbeiträge.
+###### § 3 Sachlicher Geltungsbereich
 
-Sponsoring
+<sup>1</sup> Diese Verordnung gilt für Spenden und Sponsoringbeiträge zugunsten der Universität.
 
-§ 6. Bei einem Sponsoring erbringt die Universität für die Sponsorin oder den Sponsor eine vertraglich vereinbarte Gegenleistung.
+<sup>2</sup> Sie gilt sinngemäss auch für Erbschaften und Vermächtnisse zugunsten der Universität.
 
-Public Private
-Partnerships
+<sup>3</sup> Nicht in den Geltungsbereich dieser Verordnung fallen
 
-§ 7. «Public Private Partnerships» (PPP) sind vertraglich geregelte
-Kooperationen zwischen der Universität und privaten Unternehmen
-oder privaten Organisationen.
+- a. Beiträge des Schweizerischen Nationalfonds (SNF), der EU-Rahmenprogramme sowie vergleichbarer Institutionen und Programme,
+- b. Einnahmen aus Dienstleistungen und Weiterbildung.
 
-Erbschaften und
-Vermächtnisse
+###### § 4 UZH Foundation und weitere universitätsnahe Organisationen
 
-§ 8. 1 «Erbschaften» sind Vermögensanteile aus einem Nachlass
-zugunsten der Universität, ihrer Organe oder von Angehörigen der
-Universität als eingesetzten Erben.
-2 «Vermächtnisse» sind Vermögensanteile aus einem Nachlass zugunsten der Universität, ihrer Organe oder von Angehörigen der Universität als Vermächtnisnehmer ohne Erbenstellung.
+Die Universität schliesst mit der UZH Foundation und weiteren universitätsnahen Organisationen, die für die Universität oder unter Verwendung des Namens der Universität Fundraising betreiben, Vereinbarungen über die Zusammenarbeit ab und verpflichtet diese darin, die Grundsätze dieser Verordnung einzuhalten.
 
-Stiftungsprofessuren
+###### § 5 Begriffe
 
-§ 9. «Stiftungsprofessuren» sind Professuren, die substanziell aus
-Zuwendungen Privater finanziert werden.
+In dieser Verordnung bedeuten:
 
-Organe der
-Universität
+- a. Fundraising: Aktivitäten der Universität zur Einwerbung und Entgegennahme von Spenden und Sponsoringbeiträgen bei natürlichen und juristischen Personen im In und Ausland. Es kann sich um Geld-, Sach- oder Dienstleistungen handeln.
+- b. Spenden: Beiträge zur Unterstützung der universitären Aufgaben, für welche die Universität keine mehrwertsteuerpflichtige Gegenleistung gemäss § 18 erbringt. Sie können zweckgebunden oder frei sein.
+- c. Sponsoringbeiträge: Beiträge zur Unterstützung der universitären Aufgaben, für welche die Universität eine mehrwertsteuerpflichtige Gegenleistung gemäss § 18 erbringt.
+- d. Gestiftete Professur: Professur, die substanziell aus einer Spende finanziert wird.
 
-§ 10. «Organe der Universität» sind die Funktionsträgerinnen und
--träger gemäss §§ 28 ff. des Universitätsgesetzes vom 15. März 19984.
+# II. Grundsätze
 
-Assoziierte
-Einheiten
+###### § 6 Fundraisingaktivitäten
 
-§ 11. Als «assoziierte Einheiten» gelten Institutionen, die nicht
-vollständig in die Universität integriert, sondern mit der Universität
-durch eine vertragliche Vereinbarung verbunden sind und deren Infrastruktur nutzen.
+<sup>1</sup> Die Organisationseinheiten, Organe und Angestellten der Universität sind grundsätzlich frei, Fundraisingaktivitäten für universitäre Zwecke zu initiieren.
 
-III. Grundsätze
-Schutz der
-Freiheit von
-Forschung und
-Lehre
+<sup>2</sup> Bei Spenden ab Fr. 500 000 informieren sie frühzeitig die UZH Foundation über ihre Aktivitäten.
 
-§ 12. 1 Die finanzielle Unterstützung der Universität durch Dritte
-darf die Freiheit von Forschung und Lehre nicht beeinträchtigen.
-2 Das Ansehen und die Glaubwürdigkeit der Universität dürfen
-durch Zuwendung und Sponsoringbeiträge nicht gefährdet werden.
+###### § 7 Freiheit von Forschung und Lehre
 
-Begünstigte und
-Zweckbindung
+Spenden und Sponsoringbeiträge dürfen die Freiheit von Forschung und Lehre nicht beeinträchtigen.
 
-§ 13. 1 Zuwendungen und Sponsoringbeiträge sind für die Forschung und Lehre sowie die hierfür notwendigen Einrichtungen an der
-Universität bzw. ihrer Organe und Angehörigen zu verwenden.
+###### § 8 Ansehen und Glaubwürdigkeit
 
-2
+Das Ansehen und die Glaubwürdigkeit der Universität dürfen durch das Fundraising nicht gefährdet werden.
 
-Fundraising UZH
+###### § 9 Zweckbindung
 
-415.113
+<sup>1</sup> Spenden und Sponsoringbeiträge sind für die universitären Aufgaben zu verwenden.
 
-2 Die Zuwendungen und Sponsoringbeiträge können einem bestimmten Zweck gewidmet sein.
-3 Die Universität sorgt für die zweckkonforme Verwendung der
-Mittel.
+<sup>2</sup> Die Universität sorgt für die zweckkonforme Verwendung der Spenden und Sponsoringbeiträge.
 
-§ 14. 1 Die Universität trifft alle notwendigen Vorkehrungen, um Prüfung der
-die korrekte Herkunft der ihr durch Dritte angebotenen Mittel sicher- Herkunft der
-angebotenen
-zustellen.
-Mittel und
-2 Sie kann die Entgegennahme von Zuwendungen und Sponsoring- Ablehnung von
-Zuwendungen
-beiträgen ohne Angabe von Gründen ablehnen.
-3 Die Universität nimmt keine anonymen Zuwendungen oder Sponsoringbeiträge entgegen.
-4 Sie respektiert den Wunsch einer Zuwenderin oder eines Zuwenders bzw. einer Sponsorin oder eines Sponsors, nicht namentlich genannt
-zu werden.
+###### § 10 Prüfung der Herkunft von Spenden und Sponsoringbeiträgen
 
-IV. Formvorschriften
-§ 15. 1 Der Umfang von Zuwendungen muss schriftlich festgelegt Zuwendungen
-werden.
-2 Zuwendungen über Fr. 10 000 sowie mit Bedingungen oder Auflagen versehene Zuwendungen benötigen einen schriftlichen Vertrag.
-§ 16. Sponsoringbeiträge sind unabhängig von der Höhe des Bei- Sponsoringbeiträge
-trags in einem schriftlichen Vertrag zu regeln.
-§ 17. 1 Zuwendungen und Sponsoringbeiträge sind per Überwei- Entgegennahme
-sung an die Universität zu übertragen. Das überweisende Finanzinstitut von Zuwendunund Sponsomuss der Aufsicht der Eidgenössischen Finanzmarktaufsicht FINMA gen
-ringbeiträgen
-oder einer international vergleichbaren Behörde unterstehen.
-2 Die Universität nimmt keine Zuwendungen und Sponsoringbeiträge in bar entgegen.
+<sup>1</sup> Die Universität trifft geeignete Vorkehrungen, um die rechtmässige Herkunft von Spenden und Sponsoringbeiträgen sicherzustellen.
 
-V. Zuständigkeiten
-§ 18. 1 Die Entgegennahme von Zuwendungen erfolgt in der Re- UZH
-Foundation
-gel durch die UZH Foundation, wenn6
-a. die Zuwendung Fr. 500 000 oder mehr beträgt oder
-b. die Zuwendung direkt der UZH Foundation angeboten wird.
+<sup>2</sup> Sie nimmt keine Spenden entgegen, deren Spenderin oder Spender ihr oder der überweisenden Schweizer oder liechtensteinischen Bank unbekannt ist. Von dieser Regelung ausgenommen sind Kleinspenden bis zu Fr. 1000.
 
-1. 10. 16 - 94
+###### § 11 Ablehnung von Spenden und Sponsoringbeiträgen
 
-3
+Die Universität kann die Entgegennahme von Spenden und Sponsoringbeiträgen ohne Angabe von Gründen ablehnen.
 
-415.113
+###### § 12 Entgegennahme von Geldleistungen
 
-Fundraising UZH
+Geldleistungen über Fr. 1000 sind per Überweisung an die Universität oder die UZH Foundation zu übertragen. Das überweisende Finanzinstitut muss der Aufsicht der Eidgenössischen Finanzmarktaufsicht (FINMA) oder einer international vergleichbaren Behörde unterstehen.
 
-2 Alle anderen Zuwendungen werden in der Regel über die Universität entgegengenommen.
-3 Die UZH Foundation nimmt keine Sponsoringbeiträge zugunsten der Universität entgegen.
-4 Ausnahmen von Abs. 1 sind möglich, wenn
-a. die Zuwenderin oder der Zuwender trotz diesbezüglicher Anfrage
-durch die UZH Foundation auf einer Engegennahme durch die
-Universität besteht oder
-b. die Universitätsleitung dies so beschliesst.
-5 Die Universität schliesst mit der UZH Foundation eine Vereinbarung über die Modalitäten der Zusammenarbeit ab.
+# III. Formvorschriften
 
-Organe und
-Angehörige der
-Universität
+###### § 13 Schriftlichkeit
 
-§ 19. 1 Organe und Angehörige der Universität sind grundsätzlich
-frei, Fundraisingaktivitäten für universitäre Zwecke zu initiieren.
-2 Sie informieren frühzeitig die UZH Foundation über ihre entsprechenden Aktivitäten.
-3 Bei Erfüllung der Voraussetzungen gemäss § 18 Abs. 1 ist die Entgegennahme von Mitteln über die UZH Foundation abzuwickeln.
+<sup>1</sup> Der Umfang sowie allfällige Bedingungen und Auflagen von Spenden und Sponsoringbeiträgen müssen schriftlich festgelegt werden. Von dieser Regelung ausgenommen sind Kleinspenden bis zu Fr. 1000.
 
-Finanzielle
-Zuständigkeiten
+<sup>2</sup> Die Formvorschriften richten sich nach dem Finanzreglement der Universität Zürich vom 16. November 2009[^3] und seinen Ausführungserlassen.
 
-§ 20. Die Zuständigkeit für die Entgegennahme von Zuwendungen und Sponsoringbeiträgen richtet sich nach dem Finanzreglement
-der Universität Zürich vom 16. November 20095.
+# IV. Zuständigkeit
 
-VI. Stiftungsprofessuren
-Benennung und
-Finanzierung
-von Stiftungsprofessuren
+###### § 14 Grundsatz
 
-§ 21. 1 Gestiftete Professuren können wie folgt benannt werden:
-a. Stiftungen und Einzelpersonen als Geldgeber: Geldgeber-Professur
-für Lehrumschreibung,
-b. Unternehmen als Geldgeber: Professur für Lehrumschreibung, gestiftet von Geldgeber,
-c. Benennung zu Ehren verstorbener Personen: Personenname-Professur für Lehrumschreibung.
-2 Die Benennung gemäss Abs. 1 wird so lange verwendet, wie die
-Finanzierung andauert. Über Ausnahmen entscheidet die Universitätsleitung.
-3 In offiziellen Dokumenten, Publikationen und Datenbanken ist
-die Bezeichnung der Professur gemäss Abs. 1 zu verwenden.
-4 Die Professorin oder der Professor wird nicht nach der Stifterin
-oder dem Stifter benannt.
+Die Entgegennahme von Spenden und Sponsoringbeiträgen erfolgt unter Vorbehalt von § 15 Abs. 1 durch die Universität.
 
-4
+###### § 15 Entgegennahme von Spenden durch die UZH Foundation
 
-Fundraising UZH
+<sup>1</sup> Die Entgegennahme einer Spende erfolgt in der Regel durch die UZH Foundation, wenn
 
-415.113
+- a. die Spende insgesamt Fr. 500 000 oder mehr beträgt,
+- b. eine Rahmenvereinbarung die Annahme durch die UZH Foundation vorsieht,
+- c. zwischen der Spenderin oder dem Spender und der UZH Foundation bereits eine Geschäftsbeziehung besteht,
+- d. die Spende direkt der UZH Foundation angeboten wird oder
+- e. ein entsprechender Auftrag der Universitätsleitung an die UZH Foundation vorliegt.
 
-5 Diese Bestimmungen gelten analog für die Bezeichnung von Instituten und anderen Einrichtungen der Universität.
+<sup>2</sup> Ausgenommen von Abs. 1 sind insbesondere Spenden, bei denen die Spenderin oder der Spender eine Entgegennahme durch eine andere universitätsnahe Organisation oder die Universität wünscht.
 
-VII. Annahmeverfahren
-§ 22. Das Annahmeverfahren für Zuwendungen zugunsten der Annahme von
-Universität, die gemäss § 18 durch die UZH Foundation entgegen- Zuwendungen
-genommen werden, wird in der Vereinbarung zwischen der Universität
-und der UZH Foundation gemäss § 18 Abs. 5 geregelt.
-§ 23. Sponsoringverträge werden durch die Universität abgeschlos- Annahme von
-Sponsoringsen. Sie nimmt daraus resultierende Mittel direkt entgegen.
-beiträgen
+<sup>3</sup> Die UZH Foundation nimmt keine Sponsoringbeiträge zugunsten der Universität entgegen.
 
-VIII. Anerkennung bei Zuwendungen
-§ 24. 1 Zur Ehrung von Zuwenderinnen und Zuwendern kann die Anerkennung
-Universitätsleitung unter anderem folgende Anerkennungen vorsehen:
-a. Namensnennung,
-b. Ehrentafel,
-c. Einladung zu besonderen Anlässen.
-2 Einzelheiten regelt die Universitätsleitung in einem Merkblatt.
-3 Die Verwendung von Forschungsresultaten durch die Zuwenderin
-oder den Zuwender ist nur gestützt auf eine schriftliche, von der Universitätsleitung genehmigte Vereinbarung zulässig.
+# V. Gestiftete Professuren
 
-IX. Verpflichtungen bei Sponsoring
-§ 25. 1 Beim Sponsoring kann die Universitätsleitung unter ande- Gegenrem folgende Anerkennungen und vertragliche Gegenleistungen vor- leistungen
-sehen:
-a. Namensnennung,
-b. Ehrentafel,
-c. Einladung zu besonderen Anlässen,
-d. Namensnennung der Sponsorin oder des Sponsors auf Webseiten
-der Universität unter Beachtung des Merkblatts für die Nutzung von
-Kommunikationsmitteln und Infrastruktur der Universität Zürich
-zu Werbezwecken und zur Imageförderung Dritter vom 16. Juni
-2009 in seiner jeweils gültigen Fassung,
-1. 10. 16 - 94
+###### § 16 Benennung von gestifteten Professuren
 
-5
+<sup>1</sup> Gestiftete Professuren können wie folgt benannt werden:
 
-415.113
+- a. natürliche Personen und Stiftungen als Spenderin oder Spender: Spenderin- oder Spender-Professur für Lehrumschreibung,
+- b. übrige juristische Personen als Spenderin oder Spender: Professur für Lehrumschreibung, gestiftet von Spenderin oder Spender,
+- c. Benennung zu Ehren verstorbener Personen: Personenname-Professur für Lehrumschreibung.
 
-Fundraising UZH
+<sup>2</sup> Über andere Benennungen entscheidet die Universitätsleitung.
 
-e. das Recht der Sponsorin oder des Sponsors, das Engagement in der
-Werbung zu dokumentieren.
-2 Einzelheiten regelt die Universitätsleitung in einem Merkblatt.
-3 Die Verwendung von Forschungsresultaten durch die Sponsorin
-oder den Sponsor ist nur gestützt auf eine schriftliche, von der Universitätsleitung genehmigte Vereinbarung zulässig.
+<sup>3</sup> Die Professorin oder der Professor wird nicht nach der Spenderin oder dem Spender benannt.
 
-X. Transparenz
-Prinzip der
-Öffentlichkeit
+<sup>4</sup> In offiziellen Dokumenten, Publikationen und Datenbanken ist die Benennung der Professur gemäss Abs. 1 zu verwenden.
 
-§ 26. 1 Die Universität veröffentlicht die von ihr gestützt auf diese
-Verordnung abgeschlossenen Verträge. Vorbehalten bleiben die Ausnahmen gemäss Gesetz über die Information und den Datenschutz
-vom 12. Februar 2007 des Kantons Zürich (IDG)3.
-2 Die Universitätsleitung kann bei Zuwendungen und Sponsoringbeiträgen unter 1 Million Franken auf eine Veröffentlichung verzichten.
-3 Die Veröffentlichung von Verträgen, die durch die UZH Foundation abgeschlossen werden, wird in der Vereinbarung gemäss § 18
-Abs. 5 geregelt.
+<sup>5</sup> Diese Bestimmungen gelten analog für die Benennung von Instituten und anderen Einrichtungen der Universität.
 
-XI. Datenbank
-Fundraisingdatenbank
+# VI. Anerkennung und Gegenleistung
 
-§ 27. Für die Erhebung und Bearbeitung von Daten bestehender
-und potenzieller Partner gelten die Richtlinien für den Umgang mit
-personenbezogenen Daten an der Universität Zürich.
+###### § 17 Anerkennung
 
-1
+<sup>1</sup> Für den Erhalt von Spenden und Sponsoringbeiträgen kann die Universität als Anerkennung unter anderem Folgendes vorsehen:
 
-OS 70, 179; Begründung siehe ABl 2015-03-20.
-Inkrafttreten: 1. Juni 2015.
-3 LS 170.4.
-4 LS 415.11.
-5 LS 415.112.
-6 Fassung gemäss URB vom 23. Mai 2016 (OS 71, 312; ABl 2016-06-10). In Kraft
-seit 1. September 2016.
-2
+- a. Namensnennung und Verwendung des Logos der Spenderin oder des Spenders bzw. der Sponsorin oder des Sponsors in Publikationen und auf der Website,
+- b. Ehrentafel,
+- c. Benennung von Infrastruktur und universitären Einheiten nach der Spenderin oder dem Spender bzw. der Sponsorin oder dem Sponsor,
+- d. Einladung zu besonderen Anlässen.
 
-6
+<sup>2</sup> Einzelheiten regelt die Universitätsleitung in einem Merkblatt.
+
+###### § 18 Gegenleistung
+
+<sup>1</sup> Für den Erhalt von Sponsoringbeiträgen kann die Universität zusätzlich zu den unter § 17 genannten Anerkennungsleistungen als Gegenleistung im mehrwertsteuerrechtlichen Sinne unter anderem folgende Werbeleistungen vorsehen:
+
+- a. Zurverfügungstellung von Werbeflächen und Standplätzen für die Sponsorin oder den Sponsor,
+- b. Berechtigung der Sponsorin oder des Sponsors, Werbematerial abzugeben,
+- c. Berechtigung der Sponsorin oder des Sponsors, das Engagement in der Werbung zu nennen.
+
+<sup>2</sup> Einzelheiten regelt die Universitätsleitung in einem Merkblatt.
+
+# VII. Transparenz
+
+###### § 19 Transparenz
+
+<sup>1</sup> Die gestützt auf diese Verordnung abgeschlossenen Verträge über 1 Mio. Franken werden von der Universität veröffentlicht. Weitergehende Veröffentlichungen regelt die Universitätsleitung. Vorbehalten bleiben Abs. 2 sowie die Einschränkungen gemäss Gesetz über die Information und den Datenschutz vom 12. Februar 2007 des Kantons Zürich (IDG)[^4].
+
+<sup>2</sup> Die Universität respektiert den Wunsch von Spenderinnen und Spendern, nicht namentlich genannt zu werden. Vorbehalten bleiben die gesetzlichen Offenlegungspflichten.
+
+# VIII. Schlussbestimmungen
+
+###### § 20 Aufhebung bisherigen Rechts
+
+Die Verordnung über die Einwerbung und die Verwendung zusätzlicher Mittel (Fundraising) der Universität Zürich vom 2. März 2015 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+
+[^1]: OS 74, 42; Begründung siehe ABl 2018-11-30.
+[^2]: Inkrafttreten: 1. Februar 2019.
+[^3]: LS 415.112.
+[^4]: LS 170.4.
