@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190101-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er janvier 2019)
+du 26 octobre 2011 (Etat le 1er février 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7913,23 +7913,23 @@ douane par tarifaire
 0.00
 0.70
 0.70
-0.90 *
-1.40 *
+0.70 *
+1.40
 42.00
 0.00
 10.00
-10.00 *
-10.00 *
+10.00
+10.00
 0.20
-10.00 *
+10.00
 3.00
 0.20
 57.00
-10.00 *
+10.00
 18.00
-15.00 *
+13.00 *
 17.00
-18.00 *
+16.00 *
 15.00
 14.00
 
@@ -7998,20 +7998,20 @@ douane par tarifaire
 40.00
 55.00
 51.50
-10.00 *
+10.00
 0.00
 43.00
 1.00
 0.00
 0.00
-10.00 *
+10.00
 0.00
 0.10
-10.00 *
-10.00 *
+10.00
+10.00
 7.00
 23.55
-13.00 *
+11.00 *
 15.00
 13.00
 14.00
@@ -8078,19 +8078,19 @@ douane par tarifaire
 0.00
 0.00
 0.00
-10.00 *
-10.00 *
-10.00 *
-3.00 *
-6.00 *
-10.00 *
+10.00
+10.00
+10.00
+3.00
+6.00
+10.00
 2.50
-10.00 *
-10.00 *
-10.00 *
+10.00
+10.00
+10.00
 3.00
 0.00
-10.00 *
+10.00
 7.00
 8.00
 0.20
@@ -8098,7 +8098,7 @@ douane par tarifaire
 1.70
 17.00
 20.00
-15.00 *
+13.00 *
 15.00
 
 0511.9911
@@ -8164,16 +8164,16 @@ douane par
 3.70
 7.00
 7.00
-9.00 *
+7.00 *
 0.20
-0.90 *
+0.90
 0.00
-10.00 *
+10.00
 0.00
 0.00
 7.00
 0.10
-10.00 *
+10.00
 7.00
 0.20
 0.80
@@ -8183,10 +8183,10 @@ douane par
 25.00
 0.00
 14.00
-15.00 *
+15.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 nov. 2018, en vigueur depuis le
-1er déc. 2018 (RO 2018 4187).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 janv. 2019, en vigueur depuis le
+1er fév. 2019 (RO 2019 351).
 
 916.01
 
@@ -8256,9 +8256,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.00 *
+22.00
 3.00
-22.00 *
+22.00
 2.70
 9.00
 1.70
@@ -8374,7 +8374,7 @@ douane par tarifaire
 
 15.00
 26.95
-14.00 *
+14.00
 0.00
 0.00
 1.70
@@ -8387,10 +8387,10 @@ douane par tarifaire
 6.70
 0.10
 50.05
-1.00 *
+1.00
 0.10
 60.00
-1.00 *
+1.00
 0.10
 60.00
 0.00
@@ -8620,10 +8620,10 @@ douane par
 0.00
 0.10
 52.90
-1.00 *
+1.00
 0.10
 52.90
-1.00 *
+1.00
 0.10
 58.30
 1.70
@@ -8706,7 +8706,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-3.00 *
+1.00 *
 0.00
 0.00
 0.00
@@ -8800,14 +8800,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-2.00 *
+0.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-4.55 *
+4.65 *
 17.70
 
 1513.2991
@@ -8846,14 +8846,14 @@ douane par
 9.00
 0.00
 0.00
-3.00 *
+1.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-4.55 *
-4.55 *
+4.65 *
+4.65 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
