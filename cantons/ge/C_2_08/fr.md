@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172091/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/172092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ f) par le développement de formation pour formateurs d’adultes.
 règlements applicables en la matière.
 Art. 4 Etablissements et institutions de formation
 1 Dans la règle, la formation continue au sens de l’article 2 de la présente loi est dispensée par :
-a) les établissements de l’enseignement public secondaire II et tertiaire B (13);
+a) les établissements de l’enseignement public secondaire II et tertiaire B (14);
 b) les collectivités publiques qui dépendent de l’Etat et les établissements de droit public;
 c) (10)
 d) les institutions réputées d’utilité publique, définies dans le règlement d’application de la loi sur la formation professionnelle, du 17 mars 2008; (10)
@@ -59,7 +59,7 @@ b) l'établissement ou l'institution soit au bénéfice :
 Art. 5 Qualité de l’enseignement et accès aux cours
 1 L’Etat veille à ce que les établissements et institutions qui participent à la formation continue et perçoivent à cette fin une aide directe ou indirecte de l’Etat offrent des cours et des
 activités de qualité, dispensés par des personnes qualifiées.
-2 Il s’assure que tout établissement d’enseignement public secondaire II et tertiaire B (13) soit à même de répondre à la demande de formation continue dans les domaines
+2 Il s’assure que tout établissement d’enseignement public secondaire II et tertiaire B (14) soit à même de répondre à la demande de formation continue dans les domaines
 d’enseignement qui sont les siens.
 3 Les cours et les activités sont ouverts à toute personne capable de les suivre, sans distinction d’appartenance politique, syndicale ou religieuse. Demeurent réservées les conditions
 particulières d’admission fixées par d’autres lois ou règlements.
@@ -74,44 +74,65 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 professionnelle et continue un montant extraordinaire équivalent à la somme que la fondation(5) a allouée l'année précédente à la formation des adultes.
 
 Chapitre II Chèques annuels de formation
-Art. 9 Buts, nature et montant du chèque annuel de formation (10)
-1 Le chèque annuel de formation vise les buts suivants :
+Art. 9 (13) Buts et catégories de formation
+1 Le chèque annuel de formation est une prestation tarifaire au sens de l’article 2, alinéas 2 et 3, et de l’article 12, lettre c, de la loi sur le revenu déterminant unifié, du 19 mai 2005.
+2 Il vise les buts suivants :
 a) faciliter l’accès des cours aux personnes les plus faiblement qualifiées;
 b) favoriser la fréquentation des cours permettant d’obtenir une qualification professionnelle;
 c) encourager les adultes à se former tout au long de leur vie;
 d) offrir des formations adaptées aux besoins des publics concernés;
-e) assurer un dispositif de qualité. (10)
-2 Il est octroyé en vue de l’acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de
-perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations.
-3 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activité. Des exceptions à ce
-principe peuvent être prévues par voie réglementaire. Le montant du chèque annuel de formation ne peut être supérieur à 750 francs.(10)
-4 Afin d'encourager durablement la formation continue des adultes, il est possible, en dérogation à l'alinéa 3 du présent article, de financer une formation jusqu'à concurrence de
-2 250 francs par période de 3 ans (soit trois fois 750 francs) dans les 2 cas suivants :
-a) le cours proposé fait partie intégrante d'une formation qualifiante conduisant à l'obtention d'un titre reconnu officiellement;
-b) le cours proposé concerne les formations de base.
-Dans ce cas, le montant du chèque est calculé au prorata du nombre d'heures de formation prévues sur la base de 2 250 francs maximum par période de 3 ans pour 120 heures de
-formation.(7)
+e) assurer un dispositif de qualité.
+3 Il est octroyé en vue de l’acquisition d’une des 5 formations décrites ci‑dessous :
+a) les formations qualifiantes, soit les formations continues à des fins professionnelles conduisant à l’obtention totale ou partielle des titres suivants :
+1° une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation
+professionnelle, du 15 juin 2007,
+2° une certification cantonale reconnue par le département de l’instruction publique, de la culture et du sport au sens des articles 39 à 51 du règlement d’application de la loi
+sur la formation professionnelle, du 17 mars 2008,
+3° une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale);
+b) les formations de base se référant à l’acquisition des compétences requises pour l’apprentissage tout au long de la vie et qui couvrent notamment des connaissances
+fondamentales dans les domaines suivants : communication, lecture, écriture, mathématique élémentaire, utilisation des technologies de l’information et de la communication,
+ainsi que la connaissance de base des principaux droits et devoirs;
+c) les formations ciblées sur un métier se référant à tous les cours liés à une activité professionnelle identifiée; les cours d’informatique et de langue ne sont pas considérés
+comme formations ciblées sur un métier;
+d) les formations transversales avec certification correspondant à des modules de cours de langue et d’informatique ponctués par un examen conforme à des standards nationaux
+ou internationaux de certification;
+e) les formations transversales sans certification se référant à des modules de cours de langue et d’informatique qui ne nécessitent pas la présentation à des examens.
+
+Art. 9A (13) Montants
+1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activité. Des exceptions à ce
+principe peuvent être prévues par voie réglementaire. Pour les formations qualifiantes, les formations de base, les formations ciblées sur un métier, les formations transversales avec
+certification, le montant du chèque annuel de formation ne peut être supérieur à 750 francs. Pour les formations transversales sans certification, le montant du chèque annuel ne peut
+être supérieur à 500 francs.
+2 Afin d’encourager durablement la formation continue des adultes, il est possible, en dérogation à l’alinéa 1, de financer une formation jusqu’à concurrence de 2 250 francs par période
+de 3 ans (soit trois fois 750 francs) dans les 2 cas suivants :
+a) le cours proposé fait partie intégrante d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement au sens de l’article 9, alinéa 3, lettre a;
+b) le cours proposé concerne les formations de base au sens de l’article 9, alinéa 3, lettre b.
+Dans ce cas, le montant du chèque est calculé au prorata du nombre d’heures de formation prévues sur la base de 2 250 francs maximum par période de 3 ans pour 120 heures de
+formation.
 Art. 10 Bénéficiaires
 1 Le service des bourses et prêts d’études (11) (ci-après : service) délivre un chèque annuel de formation :
 a) aux personnes majeures domiciliées et contribuables dans le canton depuis 1 an au moins au moment de la demande;
 b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
-
 c) aux Confédérés majeurs domiciliés en zone frontalière et qui travaillent dans le canton depuis 1 an au moins au moment de la demande. (1)
 2 Le chèque annuel de formation est en principe cumulable d’un an à l’autre pendant 3 ans au maximum. A chaque nouvelle demande, il est examiné si les conditions d’octroi
 demeurent remplies.
-Art. 11(10) Limite de revenu et autres conditions et modalités d’octroi
-1 Pour l’octroi du chèque annuel de formation, la limite du revenu brut annuel, au sens de l’alinéa 2, s’élève à :
-a) 88 340 francs pour la personne célibataire;
-b) 132 510 francs pour la personne mariée ou liée par un partenariat enregistré.
-2 Entrent dans la composition du revenu annuel brut au sens de l’alinéa 1 :
-a) le revenu annuel brut déclaré à l’administration fiscale cantonale par la personne qui sollicite le chèque de formation, y compris celui de son conjoint ou partenaire enregistré, à
-l’exclusion toutefois des éventuelles allocations familiales comprises dans ce revenu brut;
-b) la fortune nette déclarée à l’administration fiscale cantonale, après déduction d’une franchise de 30 000 francs. Une franchise supplémentaire de 30 000 francs par enfant à
-charge, au sens de la législation cantonale en matière fiscale, est en outre déduite de la fortune du groupe familial.
-3 Un montant de 7 460 francs pour chaque enfant à charge est ajouté à la limite du revenu admissible.
-4 La personne intéressée doit remettre, avant le début du cours, sauf cas de force majeure, la formule de demande d’un chèque annuel de formation, dûment remplie, à l’office pour
+Art. 11(13) Limites du revenu déterminant unifié et modalités d’octroi
+1 Pour l’octroi du chèque annuel de formation, le revenu déterminant unifié est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.
+2 La limite du barème du revenu déterminant unifié pour l’octroi du chèque annuel de formation est fixée à :
+a) 72 000 francs pour une personne célibataire;
+b) 116 000 francs pour une personne mariée ou liée par un partenariat enregistré.
+3 La limite est augmentée de 8 000 francs, pour chaque enfant reconnu comme charge par l’administration fiscale cantonale dans la déclaration de la personne sollicitant le chèque
+annuel de formation.
+4 Le revenu déterminant unifié de la personne qui sollicite le chèque annuel de formation est additionné à celui de son conjoint ou partenaire enregistré pour l’application du barème
+prévu à l’alinéa 2, lettre b, du présent article.
+5 La personne intéressée doit remettre, avant le début du cours, sauf cas de force majeure, la formule de demande d’un chèque annuel de formation, dûment remplie, à l’office pour
 l’orientation, la formation professionnelle et continue, à l’un de ses centres ou au service. A défaut, sa demande ne sera pas prise en compte.
-5 Le règlement précise les modalités d’octroi.
+6 Le règlement d’application de la présente loi précise les modalités d’octroi.
+Art. 11A(13) Collecte de données personnelles et base de données
+Dans le cadre des activités du service visant à traiter les demandes de chèque annuel de formation et conformément à l’article 35, alinéa 1, de la loi sur l’information du public, l’accès
+aux documents et la protection des données personnelles, du 5 octobre 2001, le service est autorisé à :
+a) consulter les bases de données de l’office cantonal de la population et des migrations, du revenu déterminant unifié et de l’administration fiscale cantonale;
+b) disposer des données personnelles nécessaires à l’examen des demandes d’aides financières, notamment le numéro AVS.
 Art. 12 Analyse et évaluation
 1 L’application des dispositions du présent chapitre doit être évaluée tous les 4 ans, en regard de l’ensemble des interventions de l’Etat en matière de formation continue. (10)
 2 L’analyse de l’utilisation de chèques de formation fait l’objet d’un rapport annuel des institutions de formation au Grand Conseil par l’intermédiaire de l'office pour l’orientation, la
@@ -130,7 +151,7 @@ Art. 14 Changement de situation
 La personne au bénéfice du chèque de formation doit déclarer au service tout fait nouveau de nature à entraîner la suppression ou la diminution de la prestation.
 Art. 15 Prestation indûment reçue
 1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement.
-2 La décision appartient au département de l’instruction publique, de la formation et de la jeunesse (13) (ci-après : département) qui détermine l’étendue et les modalités de la restitution
+2 La décision appartient au département de l’instruction publique, de la formation et de la jeunesse (14) (ci-après : département) qui détermine l’étendue et les modalités de la restitution
 en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation.
 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 Art. 16(2) Sanctions pénales
@@ -185,10 +206,12 @@ Entrée en vigueur
 
 03.09.2012
 13.03.2014
+01.03.2018
 04.09.2018
 
 03.09.2012
 01.06.2014
+01.02.2019
 04.09.2018
 
 Modifications :
@@ -206,4 +229,5 @@ n.t. : 4/1d, 9 (note), 9/1, 9/3, 11, 12/1, 13/1;
 a. : 3/1a, 3/2, 4/1c
 11. n.t. : rectification selon 7C/1, B 2 05 (10/1 phr. 1)
 12. n.t. : 12/3
-13. n.t. : rectification selon 7C/1, B 2 05 (15/2, 4/1a, 5/2)
+13. n. : 9A, 11A; n.t. : 9, 11
+14. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 5/2, 15/2)
