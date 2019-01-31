@@ -5,1673 +5,703 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1)"
 short: "ARV 1"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20190201/de/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20190201-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Arbeits- und Ruhezeit der berufsmässigen
-Motorfahrzeugführer und -führerinnen
-
 822.221
+
+Verordnung<br>über die Arbeits- und Ruhezeit der berufsmässigen <br>Motorfahrzeugführer und -führerinnen
 
 (Chauffeurverordnung, ARV 1)
-vom 19. Juni 1995 (Stand am 1. Januar 2019)
+
+vom 19. Juni 1995 (Stand am 1. Februar 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes
-vom 19. Dezember 19581,
+
+gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes <br>vom 19. Dezember 1958[^1],
+
 verordnet:
 
-1. Abschnitt: Gegenstand und Begriffe
-Art. 1
+# 1. Abschnitt: Gegenstand und Begriffe
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung regelt die Arbeits-, Lenk- und Ruhezeit der berufsmässigen
+<sup>1</sup> Diese Verordnung regelt die Arbeits‑, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen sowie ihre Kontrolle und die Pflichten der Arbeitgeber.
 
-Motorfahrzeugführer und -führerinnen sowie ihre Kontrolle und die Pflichten der
-Arbeitgeber.
-2 Vorbehalten bleiben die Bestimmungen des Arbeitsgesetzes vom 13. März 19642,
-insbesondere die Bestimmungen über die Kompensation der Nachtarbeit.3
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^2], <br>insbesondere die Bestimmungen über die Kompensation der Nachtarbeit.[^3]
 
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung werden folgende Begriffe verwendet:
-a.
 
-Als Führer oder Führerin gilt, wer, sei es auch nur für kurze Zeit, ein Fahrzeug nach Artikel 3 Absatz 1 lenkt;
+- a. Als *Führer* oder *Führerin* gilt, wer, sei es auch nur für kurze Zeit, ein Fahrzeug nach Artikel 3 Absatz 1 lenkt;
+- b. als *selbständigerwerbend*gilt, wer in keinerlei Anstellungs- oder Unterstellungsverhältnis steht und allein über den Einsatz des Fahrzeuges entscheidet (Betriebsinhaber); in Zweifelsfällen (z. B. bei Vertragsfahrern) ist das tatsächliche Beschäftigungsverhältnis und nicht die Bezeichnung in einem allfälligen Vertrag massgebend; als selbständigerwerbende Führer oder Führerinnen gelten auch der Ehegatte des Betriebsinhabers, seine Verwandten in auf- und absteigender Linie und deren Ehegatten sowie seine Stiefkinder;
+- c. als *Arbeitnehmer* oder *Arbeitnehmerin* gilt, wer nicht selbständigerwerbender Führer oder selbständigerwerbende Führerin ist, insbesondere wer Fahrzeuge in einem Anstellungs- oder Unterstellungsverhältnis führt;
+- d. als *Arbeitgeber* gilt, wer als Betriebsinhaber oder Vorgesetzter gegenüber dem Führer oder der Führerin weisungsbevollmächtigt ist;
+- e.[^4]
+  als *Arbeitsplatz* gelten:
+  - 1. der Standort des Unternehmens, für das der Arbeitnehmer oder die Arbeitnehmerin tätig ist,
+  - 2. das Fahrzeug, das der Arbeitnehmer oder die Arbeitnehmerin bei seiner oder ihrer beruflichen Tätigkeit benutzt,
+  - 3. jeder andere Ort, an dem die mit der Beförderung verbundenen Tätigkeiten ausgeführt werden;
+- f.[^5] als *Arbeitszeit* gilt die Zeit, während der der Arbeitnehmer oder die Arbeitnehmerin am Arbeitsplatz ist, dem Arbeitgeber zur Verfügung steht und seine oder ihre Funktion oder Tätigkeiten ausübt; zur Arbeitszeit zählen ferner die Arbeitspausen von weniger als 15 Minuten;
+- g.[^6] als *Bereitschaftszeit* gilt die Zeit, in der der Arbeitnehmer oder die Arbeitnehmerin nicht verpflichtet ist, am Arbeitsplatz zu bleiben, sich jedoch <br> in Bereitschaft halten muss, um auf Anweisung hin die Fahrtätigkeit oder andere Arbeiten aufzunehmen oder wiederaufzunehmen;
+- h.[^7] als *berufliche Tätigkeit* gilt für den Arbeitnehmer oder die Arbeitnehmerin die Arbeitszeit, für den selbstständigerwerbenden Führer oder die selbstständigerwerbende Führerin die Lenkzeit sowie die mit dem Transport zusammenhängenden Tätigkeiten;
+- i.[^8] als *Ruhezeit* gilt der Zeitraum, in dem der Führer oder die Führerin frei über seine oder ihre Zeit verfügen kann;
+- j.[^9] als *Woche* gilt der Zeitraum zwischen Montag 00.00 Uhr und Sonntag 24.00 Uhr;
+- k.[^10] als *Mehrfachbesatzung*gilt der Fall, in dem während der Lenkdauer zwischen zwei Ruhezeiten mehrere Führer und Führerinnen auf dem Fahrzeug zum Lenken eingesetzt sind.
 
-b.
+# 2. Abschnitt: Geltungsbereich
 
-als selbständigerwerbend gilt, wer in keinerlei Anstellungs- oder Unterstellungsverhältnis steht und allein über den Einsatz des Fahrzeuges entscheidet
-(Betriebsinhaber); in Zweifelsfällen (z. B. bei Vertragsfahrern) ist das tatsächliche Beschäftigungsverhältnis und nicht die Bezeichnung in einem allfälligen Vertrag massgebend; als selbständigerwerbende Führer oder Führerinnen gelten auch der Ehegatte des Betriebsinhabers, seine Verwandten in
-auf- und absteigender Linie und deren Ehegatten sowie seine Stiefkinder;
+###### Art. 3 Geltungsbereich
 
-c.
+<sup>1</sup>
 
-als Arbeitnehmer oder Arbeitnehmerin gilt, wer nicht selbständigerwerbender Führer oder selbständigerwerbende Führerin ist, insbesondere wer Fahrzeuge in einem Anstellungs- oder Unterstellungsverhältnis führt;
+Die Verordnung gilt für die Führer und Führerinnen von Motorwagen und Fahrzeugkombinationen:
 
-AS 1995 4031
-1
-SR 741.01
-2
-SR 822.11
-3
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2012
-(AS 2010 3239 5087).
+- a. zum Sachentransport, deren Gesamtgewicht nach Fahrzeugausweis 3,5 t übersteigt;
+- b. zum Personentransport, die ausser dem Führersitz für eine Platzzahl von mehr als acht Personen zugelassen sind.
 
-1
+<sup>2</sup> Lenkt ein Führer oder eine Führerin im Ausland ein Fahrzeug, das in der Schweiz immatrikuliert ist, so gilt diese Verordnung, sofern die von der Schweiz ratifizierten internationalen Übereinkommen nicht strengere Vorschriften vorsehen.
 
-822.221
-d.
+<sup>3</sup> Die Führer und Führerinnen, die im Ausland immatrikulierte Fahrzeuge in der Schweiz lenken, müssen nur die Vorschriften der Artikel 5, 7, 8 Absätze 1, 2, 4 und 5 sowie Artikel 9–12, 14–14*c* und 18 Absatz 1 einhalten.[^11]
 
-Arbeitnehmerschutz
+<sup>4</sup> Für Arbeitgeber, Unternehmen und Werkstätten gilt diese Verordnung nur, soweit einzelne Bestimmungen dies ausdrücklich vorsehen.[^12]
 
-als Arbeitgeber gilt, wer als Betriebsinhaber oder Vorgesetzter gegenüber
-dem Führer oder der Führerin weisungsbevollmächtigt ist;
+###### Art. 4 Ausnahmen
 
-e.4 als Arbeitsplatz gelten:
-1. der Standort des Unternehmens, für das der Arbeitnehmer oder die Arbeitnehmerin tätig ist,
-2. das Fahrzeug, das der Arbeitnehmer oder die Arbeitnehmerin bei seiner
-oder ihrer beruflichen Tätigkeit benutzt,
-3. jeder andere Ort, an dem die mit der Beförderung verbundenen Tätigkeiten ausgeführt werden;
-f.5
+<sup>1</sup>
 
-als Arbeitszeit gilt die Zeit, während der der Arbeitnehmer oder die Arbeitnehmerin am Arbeitsplatz ist, dem Arbeitgeber zur Verfügung steht und seine oder ihre Funktion oder Tätigkeiten ausübt; zur Arbeitszeit zählen ferner
-die Arbeitspausen von weniger als 15 Minuten;
+Die Verordnung gilt nicht für die Führer und Führerinnen von Fahrzeugen:
 
-g.6 als Bereitschaftszeit gilt die Zeit, in der der Arbeitnehmer oder die Arbeitnehmerin nicht verpflichtet ist, am Arbeitsplatz zu bleiben, sich jedoch
-in Bereitschaft halten muss, um auf Anweisung hin die Fahrtätigkeit oder
-andere Arbeiten aufzunehmen oder wiederaufzunehmen;
-h.7 als berufliche Tätigkeit gilt für den Arbeitnehmer oder die Arbeitnehmerin
-die Arbeitszeit, für den selbstständigerwerbenden Führer oder die selbstständigerwerbende Führerin die Lenkzeit sowie die mit dem Transport zusammenhängenden Tätigkeiten;
-i.8
+- a. mit einer zulässigen Höchstgeschwindigkeit von nicht mehr als 40 km/h;
+- b. die von der Armee, der Polizei, der Feuerwehr, vom Zivilschutz oder im Auftrag dieser Stellen verwendet werden;
+- c. die zum Personentransport im Linienverkehr dienen, sofern die Linienstrecke nicht mehr als 50 km beträgt;
+- d. die in Notfällen, für Rettungsmassnahmen oder für nicht gewerbliche Transporte für humanitäre Hilfe eingesetzt werden;
+- e. die für ärztliche Aufgaben speziell ausgerüstet sind;
+- f. die für die Pannenhilfe speziell ausgerüstet sind und innerhalb eines Umkreises von 100 km um ihren Standort eingesetzt werden;
+- g. mit denen zum Zweck der technischen Entwicklung oder bei Reparatur- oder Wartungsarbeiten Probefahrten oder Überführungsfahrten ausgeführt werden oder die neu oder umgebaut noch nicht in Verkehr stehen;
+- h.[^13]
+  mit einem Gesamtgewicht bis 7,5 t und Fahrzeugkombinationen mit einem Gesamtzugsgewicht bis 7,5 t, die:
+  - 1. nicht für gewerbliche Sachentransporte eingesetzt werden, oder
+  - 2. innerhalb eines Umkreises von 100 km um den Standort des Unternehmens zum Transport von Material oder Ausrüstung benutzt werden, die der Führer oder die Führerin zur Berufsausübung verwendet, sofern das Führen des Fahrzeugs im Durchschnitt einer Woche höchstens die Hälfte der Arbeitszeit in Anspruch nimmt;
+- i. die als historisch gelten (Veteranenfahrzeuge) und die nicht für gewerbliche Sachen- oder Personentransporte eingesetzt werden.[^14]
 
-als Ruhezeit gilt der Zeitraum, in dem der Führer oder die Führerin frei über
-seine oder ihre Zeit verfügen kann;
+<sup>2</sup>
 
-j.9
+Im Binnenverkehr gilt diese Verordnung ferner nicht für Führer und Führerinnen, die ausschliesslich Fahrten mit folgenden Fahrzeugen oder Fahrzeugkombinationen ausführen:
 
-als Woche gilt der Zeitraum zwischen Montag 00.00 Uhr und Sonntag
-24.00 Uhr;
+- a.[^15] Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser dem Führersitz;
+- b. Fahrzeugkombinationen zum Sachentransport, sofern das Gesamtgewicht des Zugfahrzeugs 3,5 t und bei Sattelschleppern zudem das zulässige Gesamtgewicht des Zuges gemäss Fahrzeugausweis des Sattelschleppers 5 t nicht übersteigt;
+- c.[^16] Verwaltungsfahrzeuge des Bundes (Art. 2 Abs. 1 der V vom 23. Febr. 2005[^17] über die Fahrzeuge des Bundes und ihre Führer und Führerinnen);
+- d.[^18] speziell ausgerüstete Fahrzeuge für mobile Projekte, die hauptsächlich im Stand zu Lehrzwecken dienen;
+- e.[^19] Fahrschulfahrzeuge, sofern diese nicht für gewerbliche Personen- oder Sachentransporte eingesetzt werden;
+- f.[^20] Fahrzeuge, die im Rahmen der von Fahrlehrern und Fahrlehrerinnen oder von Weiterbildungsstätten durchgeführten praktischen Fahrausbildung oder Weiterbildung eingesetzt werden, sofern auf diesen Fahrten keine gewerblichen Personen- oder Sachentransporte durchgeführt werden;
+- g.[^21] Fahrzeuge, die von Kanalisations-, Hochwasserschutz-, Strassenunterhaltsdiensten und Sammeldiensten für Siedlungsabfälle, von Wasser-, Gas- und Elektrizitätsversorgungsdiensten, von Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- und Fernsehsendern oder -geräten eingesetzt werden;
+- h.[^22] Fahrzeuge, die Ausrüstungen des Zirkus- oder Schaustellergewerbes transportieren;
+- i.[^23] Fahrzeuge, die bloss im werkinternen Verkehr eingesetzt werden und öffentliche Strassen nur mit behördlicher Bewilligung benützen dürfen (Art. 33 der Verkehrsversicherungsverordnung vom 20. Nov. 1959[^24] und Art. 72 Abs. 1 Bst. e der Verkehrszulassungsverordnung vom 27. Okt. 1976[^25]) oder die ausschliesslich auf Strassen in Güterverteilzentren wie Häfen, Umschlaganlagen des kombinierten Verkehrs und Eisenbahnterminals benutzt werden.
 
-k.10 als Mehrfachbesatzung gilt der Fall, in dem während der Lenkdauer zwischen zwei Ruhezeiten mehrere Führer und Führerinnen auf dem Fahrzeug
-zum Lenken eingesetzt sind.
+<sup>2bis</sup> Führer und Führerinnen, die Fahrzeuge nach Absatz 2 Buchstabe a für berufsmässige Personentransporte einsetzen, unterstehen im Binnenverkehr der Verordnung vom 6. Mai 1981[^26] über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen.[^27]
 
-4
-5
-6
-7
-8
-9
-10
+<sup>3</sup> Im Binnenverkehr gilt die Verordnung nicht für Führer und Führerinnen, die dem Arbeitszeitgesetz vom 8. Oktober 1971[^28] unterstehen und nur Transporte ausführen, die von diesem Gesetz erfasst werden. Werden zusätzlich andere Transporte ausgeführt, müssen sie für ihre gesamte berufliche Tätigkeit die Arbeits‑, Lenk- und Ruhezeitvorschriften der Artikel 5–12 beachten und die Kontrollmittel nach den Artikeln 14–16 führen.
 
-2
+<sup>4</sup> …[^29]
 
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
+# 3. Abschnitt: Lenkzeiten, Arbeitszeiten, Pausen, Ruhezeiten
 
-Chauffeurverordnung
+###### Art. 5[^30] Lenkzeit
 
-822.221
+<sup>1</sup> Die Lenkzeit zwischen einer täglichen Ruhezeit und der darauf folgenden täglichen Ruhezeit oder zwischen einer täglichen und einer wöchentlichen Ruhezeit darf 9 Stunden nicht überschreiten. Sie darf zweimal pro Woche auf 10 Stunden ausgedehnt werden.
 
-2. Abschnitt: Geltungsbereich
-Art. 3
+<sup>2</sup> Die wöchentliche Lenkzeit darf 56 Stunden nicht überschreiten.
 
-Geltungsbereich
+<sup>3</sup> Die Gesamtlenkzeit während zweier aufeinander folgender Wochen darf 90 Stunden nicht überschreiten.
 
-1 Die Verordnung gilt für die Führer und Führerinnen von Motorwagen und Fahr-
+###### Art. 6[^31] Arbeitszeit
 
-zeugkombinationen:
-a.
+<sup>1</sup> Die wöchentliche Arbeitszeit des Arbeitnehmers oder der Arbeitnehmerin darf in einem Zeitraum von 26 Wochen einen Wochendurchschnitt von 48 Stunden nicht überschreiten. Die wöchentliche Höchstarbeitszeit kann bis zu 60 Stunden betragen.
 
-zum Sachentransport, deren Gesamtgewicht nach Fahrzeugausweis 3,5 t
-übersteigt;
+<sup>2</sup> Die Arbeitszeiten bei verschiedenen Arbeitgebern werden zusammengerechnet. Jeder Arbeitgeber muss die Arbeitnehmer und Arbeitnehmerinnen schriftlich auffordern, ihm eine Aufstellung der bei anderen Arbeitgebern geleisteten Arbeitszeiten vorzulegen. Die Arbeitnehmer und Arbeitnehmerinnen legen diese Angaben schriftlich vor.
 
-b.
+###### Art. 7[^32] Bereitschaftszeit
 
-zum Personentransport, die ausser dem Führersitz für eine Platzzahl von
-mehr als acht Personen zugelassen sind.
+<sup>1</sup> Die Bereitschaftszeit und ihre voraussichtliche Dauer müssen dem Führer oder der Führerin im Voraus bekannt sein, damit er oder sie diese Zeit als Bereitschaftszeit nehmen kann. Andernfalls gilt diese Zeit als Arbeitszeit.
 
-2 Lenkt ein Führer oder eine Führerin im Ausland ein Fahrzeug, das in der Schweiz
+<sup>2</sup> Während der Bereitschaftszeit können keine Arbeitspausen und keine Ruhezeiten eingelegt werden.[^33]
 
-immatrikuliert ist, so gilt diese Verordnung, sofern die von der Schweiz ratifizierten
-internationalen Übereinkommen nicht strengere Vorschriften vorsehen.
-3 Die Führer und Führerinnen, die im Ausland immatrikulierte Fahrzeuge in der
+###### Art. 8 Pausen
 
-Schweiz lenken, müssen nur die Vorschriften der Artikel 5, 7, 8 Absätze 1, 2, 4 und
-5 sowie Artikel 9–12, 14–14c und 18 Absatz 1 einhalten.11
-4 Für Arbeitgeber, Unternehmen und Werkstätten gilt diese Verordnung nur, soweit
+<sup>1</sup> Der Führer oder die Führerin hat nach einer Lenkzeit von 4<sup>1</sup>/<sub>2</sub> Stunden eine Pause von mindestens 45 Minuten einzulegen. Diese Pause entfällt, sofern direkt anschliessend eine tägliche oder wöchentliche Ruhezeit begonnen wird.
 
-einzelne Bestimmungen dies ausdrücklich vorsehen.12
-Art. 4
+<sup>2</sup> Die Pause nach Absatz 1 kann unterteilt werden in eine Pause von mindestens 15 Minuten, gefolgt von einer Pause von mindestens 30 Minuten; diese Pausen sind so zu nehmen, dass Absatz 1 eingehalten ist.[^34]
 
-Ausnahmen
+<sup>3</sup> Arbeitnehmer und Arbeitnehmerinnen dürfen nicht länger als 6 Stunden hintereinander ohne Pause arbeiten. Die Arbeit ist durch eine Pause von mindestens 30 Minuten bei einer Gesamtarbeitszeit von 6–9 Stunden und von mindestens 45 Minuten bei einer Gesamtarbeitszeit von mehr als 9 Stunden zu unterbrechen. Die Pausen können in Pausen von je mindestens 15 Minuten unterteilt werden.[^35]
 
-1 Die Verordnung gilt nicht für die Führer und Führerinnen von Fahrzeugen:
+<sup>4</sup> Während der Pausen nach den Absätzen 1–3 darf der Führer oder die Führerin keine berufliche Tätigkeit ausüben.[^36]
 
-a.
+<sup>5</sup> Pausen nach den Absätzen 1–3 gelten nicht als Ruhezeiten.[^37]
 
-mit einer zulässigen Höchstgeschwindigkeit von nicht mehr als 40 km/h;
+###### Art. 9[^38] Tägliche Ruhezeit
 
-b.
+<sup>1</sup> Der Führer oder die Führerin muss innerhalb von 24 Stunden nach dem Ende der vorangegangenen täglichen oder wöchentlichen Ruhezeit eine neue tägliche Ruhezeit genommen haben.
 
-die von der Armee, der Polizei, der Feuerwehr, vom Zivilschutz oder im
-Auftrag dieser Stellen verwendet werden;
+<sup>2</sup> Die tägliche Ruhezeit muss mindestens 11 Stunden umfassen. Sie kann in zwei Teile unterteilt werden, wenn sie insgesamt mindestens 12 Stunden umfasst. Der erste Teil muss einen ununterbrochenen Zeitraum von mindestens 3 Stunden und der zweite Teil einen ununterbrochenen Zeitraum von mindestens 9 Stunden umfassen.
 
-c.
+<sup>3</sup> Der Führer oder die Führerin darf zwischen zwei wöchentlichen Ruhezeiten höchstens drei reduzierte tägliche Ruhezeiten einlegen. Eine reduzierte tägliche Ruhezeit muss mindestens 9 Stunden umfassen.
 
-die zum Personentransport im Linienverkehr dienen, sofern die Linienstrecke nicht mehr als 50 km beträgt;
+<sup>4</sup> Beträgt der Teil der täglichen Ruhezeit, der in den 24-Stunden-Zeitraum fällt, weniger als 11 Stunden, so gilt diese tägliche Ruhezeit als reduzierte tägliche Ruhezeit.
 
-d.
+<sup>5</sup> Eine tägliche Ruhezeit kann verlängert werden, sodass sich eine regelmässige wöchentliche Ruhezeit oder eine reduzierte wöchentliche Ruhezeit ergibt.
 
-die in Notfällen, für Rettungsmassnahmen oder für nicht gewerbliche Transporte für humanitäre Hilfe eingesetzt werden;
+<sup>6</sup> Bei Mehrfachbesatzung muss der Führer oder die Führerin innerhalb von 30 Stunden nach dem Ende einer täglichen oder wöchentlichen Ruhezeit eine neue tägliche Ruhezeit von mindestens 9 Stunden genommen haben.
 
-e.
+<sup>7</sup> Nicht am Standort des Fahrzeugs eingelegte tägliche Ruhezeiten können im Fahrzeug verbracht werden, sofern das Fahrzeug abgestellt und mit geeigneten Schlafmöglichkeiten für jeden Führer und jede Führerin ausgerüstet ist.
 
-die für ärztliche Aufgaben speziell ausgerüstet sind;
+###### Art. 10[^39]
 
-f.
+###### Art. 11[^40] Wöchentliche Ruhezeit
 
-die für die Pannenhilfe speziell ausgerüstet sind und innerhalb eines Umkreises von 100 km um ihren Standort eingesetzt werden;
+<sup>1</sup> Der Führer oder die Führerin muss innerhalb von zwei Wochen zwei wöchentliche Ruhezeiten von je mindestens 45 Stunden einhalten.
 
-g.
+<sup>2</sup> Eine der beiden Ruhezeiten darf bis auf 24 Stunden reduziert werden (reduzierte wöchentliche Ruhezeit). Die Reduzierung ist durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen auszugleichen.
 
-mit denen zum Zweck der technischen Entwicklung oder bei Reparatur- oder
-Wartungsarbeiten Probefahrten oder Überführungsfahrten ausgeführt werden
-oder die neu oder umgebaut noch nicht in Verkehr stehen;
+<sup>3</sup> Eine wöchentliche Ruhezeit muss spätestens am Ende von sechs 24-Stunden-Zeiträumen nach dem Ende der vorangegangenen wöchentlichen Ruhezeit beginnen.
 
-h.13 mit einem Gesamtgewicht bis 7,5 t und Fahrzeugkombinationen mit einem
-Gesamtzugsgewicht bis 7,5 t, die:
+<sup>4</sup> Jede Ruhezeit, die als Ausgleich für eine reduzierte wöchentliche Ruhezeit eingelegt wird, ist an eine andere Ruhezeit von mindestens 9 Stunden anzuhängen.
 
-11
-12
+<sup>5</sup> Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die folgende Woche hineinreicht, kann der einen oder der anderen, nicht aber beiden Wochen zugerechnet werden.
 
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
+<sup>6</sup> Nicht am Standort des Fahrzeugs eingelegte reduzierte wöchentliche Ruhezeiten können im Fahrzeug verbracht werden, sofern das Fahrzeug abgestellt und mit geeigneten Schlafmöglichkeiten für jeden Führer und jede Führerin ausgerüstet ist.[^41]
 
-3
+###### Art. 11a[^42] Verschiebung der wöchentlichen Ruhezeit bei grenzüberschreitenden Rundfahrten
 
-822.221
-1.
-2.
+<sup>1</sup>
 
-i.
+Abweichend von Artikel 11 Absatz 3 darf der Führer oder die Führerin den Beginn der wöchentlichen Ruhezeit auf bis zu zwölf aufeinander folgende 24-Stunden-Zeiträume nach dem Ende der vorangegangenen regelmässigen wöchentlichen Ruhezeit verschieben, wenn:
 
-Arbeitnehmerschutz
+- a. der Führer oder die Führerin im grenzüberschreitenden Personenverkehr für eine einzelne Rundfahrt (Art. 8 Abs. 1 Bst. f der V vom 4. Nov. 2009[^43] über die Personenbeförderung) eingesetzt wird;
+- b. die Fahrt mindestens 24 aufeinander folgende Stunden in einem anderen Staat als in dem Staat, in dem sie begonnen wurde, dauert; und
+- c. das Fahrzeug mit einem digitalen Fahrtschreiber ausgerüstet ist.
 
-nicht für gewerbliche Sachentransporte eingesetzt werden, oder
-innerhalb eines Umkreises von 100 km um den Standort des Unternehmens zum Transport von Material oder Ausrüstung benutzt werden,
-die der Führer oder die Führerin zur Berufsausübung verwendet, sofern
-das Führen des Fahrzeugs im Durchschnitt einer Woche höchstens die
-Hälfte der Arbeitszeit in Anspruch nimmt;
+<sup>2</sup> Bei Fahrten zwischen 22.00 Uhr und 06.00 Uhr ist die Lenkzeit nach Artikel 8 Absatz 1 auf drei Stunden zu verkürzen, ausser bei Mehrfachbesatzung.
 
-die als historisch gelten (Veteranenfahrzeuge) und die nicht für gewerbliche
-Sachen- oder Personentransporte eingesetzt werden.14
+<sup>3</sup>
 
-2 Im Binnenverkehr gilt diese Verordnung ferner nicht für Führer und Führerinnen,
+Verschiebt der Führer oder die Führerin die wöchentliche Ruhezeit, so muss er oder sie nach der Verschiebung einlegen:
 
-die ausschliesslich Fahrten mit folgenden Fahrzeugen oder Fahrzeugkombinationen
-ausführen:
-a.15 Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser
-dem Führersitz;
-b.
-
-Fahrzeugkombinationen zum Sachentransport, sofern das Gesamtgewicht
-des Zugfahrzeugs 3,5 t und bei Sattelschleppern zudem das zulässige Gesamtgewicht des Zuges gemäss Fahrzeugausweis des Sattelschleppers 5 t
-nicht übersteigt;
+- a. zwei regelmässige wöchentliche Ruhezeiten; oder
+- b. eine regelmässige wöchentliche Ruhezeit sowie eine reduzierte wöchentliche Ruhezeit von mindestens 24 Stunden; die Reduzierung ist durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen auszugleichen.
 
-c.16 Verwaltungsfahrzeuge des Bundes (Art. 2 Abs. 1 der V vom 23. Febr. 200517
-über die Fahrzeuge des Bundes und ihre Führer und Führerinnen);
-d.18 speziell ausgerüstete Fahrzeuge für mobile Projekte, die hauptsächlich im
-Stand zu Lehrzwecken dienen;
-e.19 Fahrschulfahrzeuge, sofern diese nicht für gewerbliche Personen- oder Sachentransporte eingesetzt werden;
-f.20 Fahrzeuge, die im Rahmen der von Fahrlehrern und Fahrlehrerinnen oder
-von Weiterbildungsstätten durchgeführten praktischen Fahrausbildung oder
-Weiterbildung eingesetzt werden, sofern auf diesen Fahrten keine gewerblichen Personen- oder Sachentransporte durchgeführt werden;
-g.21 Fahrzeuge, die von Kanalisations-, Hochwasserschutz-, Strassenunterhaltsdiensten und Sammeldiensten für Siedlungsabfälle, von Wasser-, Gas- und
-13
-14
-15
-16
-17
-18
-19
-20
-21
+###### Art. 11b[^44] Anreise zum oder Rückreise vom Fahrzeug
 
-4
+<sup>1</sup> Die Wegzeit vom Wohnsitz des Arbeitnehmers oder der Arbeitnehmerin zum Ort, an dem er oder sie die Arbeit normalerweise beginnt oder beendet, zählt nicht als Arbeitszeit. Befindet sich das Fahrzeug an einem anderen Ort und fällt dadurch die Wegzeit länger als üblich aus, so gilt die zeitliche Differenz zur normalen Wegzeit als Arbeitszeit.
 
-Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015
-(AS 2015 1089).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3324).
-Fassung gemäss Anhang Ziff. II 7 der V vom 23. Febr. 2005 über die Fahrzeuge des
-Bundes und ihre Führer und Führerinnen, in Kraft seit 1. März 2005 (AS 2005 1167).
-SR 514.31
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
+<sup>2</sup> Nicht als Arbeitszeit nach Absatz 1 gilt die Zeit, die der Arbeitnehmer oder die Arbeitnehmerin in einem Zug oder auf einem Fährschiff verbringt und während der er oder sie Zugang zu einer Schlafkabine, einer Koje oder einem Liegeplatz hat.
 
-Chauffeurverordnung
+###### Art. 11c[^45] Mehrfachbesatzung
 
-822.221
+<sup>1</sup> Bei Mehrfachbesatzung gilt die Zeit, die während der Fahrt neben dem Führer oder der Führerin oder in einer Schlafkabine verbracht wird, als Bereitschaftszeit.
 
-Elektrizitätsversorgungsdiensten, von Telegramm- und Telefonanbietern,
-Radio- und Fernsehsendern sowie zur Erfassung von Radio- und Fernsehsendern oder -geräten eingesetzt werden;
-h.22 Fahrzeuge, die Ausrüstungen des Zirkus- oder Schaustellergewerbes transportieren;
-i.23 Fahrzeuge, die bloss im werkinternen Verkehr eingesetzt werden und öffentliche Strassen nur mit behördlicher Bewilligung benützen dürfen (Art. 33 der
-Verkehrsversicherungsverordnung vom 20. Nov. 195924 und Art. 72 Abs. 1
-Bst. e der Verkehrszulassungsverordnung vom 27. Okt. 197625) oder die
-ausschliesslich auf Strassen in Güterverteilzentren wie Häfen, Umschlaganlagen des kombinierten Verkehrs und Eisenbahnterminals benutzt werden.
-2bis Führer und Führerinnen, die Fahrzeuge nach Absatz 2 Buchstabe a für berufsmässige Personentransporte einsetzen, unterstehen im Binnenverkehr der Verordnung vom 6. Mai 198126 über die Arbeits- und Ruhezeit der berufsmässigen Führer
-von leichten Personentransportfahrzeugen und schweren Personenwagen.27
-3 Im Binnenverkehr gilt die Verordnung nicht für Führer und Führerinnen, die dem
+<sup>2</sup> Während der ersten Stunde der Mehrfachbesatzung ist die Anwesenheit eines anderen Führers oder einer anderen Führerin fakultativ, während der restlichen Zeit obligatorisch.
 
-Arbeitszeitgesetz vom 8. Oktober 197128 unterstehen und nur Transporte ausführen,
-die von diesem Gesetz erfasst werden. Werden zusätzlich andere Transporte ausgeführt, müssen sie für ihre gesamte berufliche Tätigkeit die Arbeits-, Lenk- und
-Ruhezeitvorschriften der Artikel 5–12 beachten und die Kontrollmittel nach den
-Artikeln 14–16 führen.
-4 …29
+###### Art. 11d[^46] Kombinierte Transporte
 
-3. Abschnitt: Lenkzeiten, Arbeitszeiten, Pausen, Ruhezeiten
-Art. 530
+<sup>1</sup> Begleitet ein Führer oder eine Führerin ein Fahrzeug, das auf einem Fährschiff oder mit der Eisenbahn befördert wird, so gilt diese Zeit als Bereitschaftszeit. Der Führer oder die Führerin kann die Zeit als tägliche Ruhezeit nehmen, sofern ihm oder ihr eine Schlafkabine, eine Koje oder ein Liegeplatz zur Verfügung steht.
 
-Lenkzeit
+<sup>2</sup>
 
-1 Die Lenkzeit zwischen einer täglichen Ruhezeit und der darauf folgenden täglichen
+In Abweichung von Artikel 9 Absatz 2 darf der Führer oder die Führerin diese tägliche Ruhezeit höchstens zweimal unterbrechen, wenn:
 
-Ruhezeit oder zwischen einer täglichen und einer wöchentlichen Ruhezeit darf
-9 Stunden nicht überschreiten. Sie darf zweimal pro Woche auf 10 Stunden ausgedehnt werden.
+- a. die Dauer der Unterbrechungen insgesamt eine Stunde nicht überschreitet; und
+- b. die Ruhezeit nicht reduziert ist.
 
-22
-23
-24
-25
-26
-27
-28
-29
-30
+###### Art. 12 Abweichungen in Notfällen
 
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-SR 741.31
-SR 741.51
-SR 822.222
-Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3324).
-SR 822.21
-Eingefügt durch Anhang 1 Ziff. 4 der V vom 2. Sept. 1998 (AS 1998 2352). Aufgehoben
-durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
+<sup>1</sup> Sofern es die Verkehrssicherheit erlaubt, kann der Führer oder die Führerin von den Vorschriften über die Arbeits-, Lenk- und Ruhezeit abweichen, um einen geeigneten Abstellplatz zu erreichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten.
 
-5
+<sup>2</sup> Der Führer oder die Führerin hat Art und Grund der Abweichung von den Arbeits‑, Lenk- und Ruhezeitvorschriften beim analogen Fahrtschreiber auf dem Einlageblatt und beim digitalen Fahrtschreiber auf einem besonderen Blatt zu vermerken. Artikel 14*b* Absatz 4 gilt sinngemäss.[^47]
 
-822.221
+# 4. Abschnitt: Kontrollbestimmungen
 
-Arbeitnehmerschutz
+###### Art. 13[^48] Kontrollmittel
 
-2 Die wöchentliche Lenkzeit darf 56 Stunden nicht überschreiten.
-3 Die Gesamtlenkzeit während zweier aufeinander folgender Wochen darf 90 Stun-
+Zur Kontrolle der Einhaltung der Lenkzeiten, Arbeitszeiten, Pausen und Ruhezeiten (Art. 5–11) dienen namentlich:
 
-den nicht überschreiten.
-Art. 631
+- a. die Aufzeichnungen des analogen Fahrtschreibers und die Eintragungen auf den Fahrtschreiber-Einlageblättern;
+- b. die Aufzeichnungen des digitalen Fahrtschreibers und die vom Fahrer oder der Fahrerin datierten und unterschriebenen Ausdrucke;
+- c. die Fahrtschreiberkarten (Art. 13*a* Abs. 1);
+- d. die unter Einhaltung der Datenintegrität aus dem digitalen Fahrtschreiber sowie den Fahrtschreiberkarten auf externe Speichermedien ausgelesenen Daten;
+- e. die Eintragungen im Arbeitsbuch;
+- f. die Eintragungen in betriebsinternen Tagesrapporten und die Daten betriebsinterner Zeiterfassungsgeräte;
+- g. die Eintragungen in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit.
 
-Arbeitszeit
+###### Art. 13a[^49] Fahrtschreiberkarten
 
-1 Die wöchentliche Arbeitszeit des Arbeitnehmers oder der Arbeitnehmerin darf in
+<sup>1</sup>
 
-einem Zeitraum von 26 Wochen einen Wochendurchschnitt von 48 Stunden nicht
-überschreiten. Die wöchentliche Höchstarbeitszeit kann bis zu 60 Stunden betragen.
-2 Die
+Für die Kontrolle der Arbeits-, Lenk- und Ruhezeiten werden folgende Fahrtschreiberkarten ausgestellt:[^50]
 
-Arbeitszeiten bei verschiedenen Arbeitgebern werden zusammengerechnet.
-Jeder Arbeitgeber muss die Arbeitnehmer und Arbeitnehmerinnen schriftlich auffordern, ihm eine Aufstellung der bei anderen Arbeitgebern geleisteten Arbeitszeiten
-vorzulegen. Die Arbeitnehmer und Arbeitnehmerinnen legen diese Angaben schriftlich vor.
-Art. 732
+- a. Fahrerkarten;
+- b. Werkstattkarten;
+- c. Unternehmenskarten;
+- d. Kontrollkarten.
 
-Bereitschaftszeit
+<sup>2</sup>
 
-1 Die Bereitschaftszeit und ihre voraussichtliche Dauer müssen dem Führer oder der
+Fahrtschreiberkarten werden vor Ablauf ihrer Gültigkeitsdauer entzogen oder für ungültig erklärt, wenn:
 
-Führerin im Voraus bekannt sein, damit er oder sie diese Zeit als Bereitschaftszeit
-nehmen kann. Andernfalls gilt diese Zeit als Arbeitszeit.
-2 Während der Bereitschaftszeit können keine Arbeitspausen und keine Ruhezeiten
+- a. sie gefälscht sind;
+- b. jemand eine Karte verwendet, deren Inhaber oder Inhaberin er oder sie nicht ist;
+- c. sie auf der Grundlage falscher Angaben oder gefälschter Dokumente erteilt wurden;
+- d. die Voraussetzungen für die Erteilung nicht mehr erfüllt sind.
 
-eingelegt werden.33
-Art. 8
+<sup>3</sup> Ändern sich die Angaben auf den Fahrtschreiberkarten, so muss eine neue Karte ausgestellt werden. Der Inhaber oder die Inhaberin muss der zuständigen Behörde innerhalb von 14 Tagen jede entsprechende Änderung melden. Die bisherige Karte verliert mit der Aushändigung der neuen Karte ihre Gültigkeit.
 
-Pausen
+<sup>4</sup> Das Erneuerungsgesuch kann frühestens sechs Monate vor Ablauf der Gültigkeit der Karten gestellt werden. Geht das Gesuch weniger als 15 Tage vor Ablauf der Gültigkeit ein, so wird eine neue Karte ausgestellt.[^51]
 
-1 Der Führer oder die Führerin hat nach einer Lenkzeit von 41/2 Stunden eine Pause
+<sup>5</sup> Bei Beschädigung, Fehlfunktion, Verlust oder Diebstahl einer Fahrtschreiberkarte muss der Karteninhaber oder die Karteninhaberin der zuständigen Behörde innerhalb von sieben Tagen Anzeige erstatten. Innerhalb dieser Frist muss er oder sie den Ersatz der Karte beantragen. Mit der Anzeige verliert die betreffende Fahrtschreiberkarte ihre Gültigkeit.
 
-von mindestens 45 Minuten einzulegen. Diese Pause entfällt, sofern direkt anschliessend eine tägliche oder wöchentliche Ruhezeit begonnen wird.
+###### Art. 13b[^52] Fahrerkarte
 
-2 Die Pause nach Absatz 1 kann unterteilt werden in eine Pause von mindestens
+<sup>1</sup> Fahrerkarten werden Führern und Führerinnen erteilt, die einen Lernfahr- oder Führerausweis im Kreditkartenformat (FAK) der Kategorien B, C, D, der Unterkategorien C1 oder D1 oder der Spezialkategorie F (Art. 3 VZV[^53]) besitzen. Fahrzeugführern und Fahrzeugführerinnen aus dem Ausland, die einen schweizerischen Führerausweis benötigen (Art. 42 Abs. 3<sup>bis</sup> VZV), dürfen keine Fahrerkarten erteilt werden, wenn sie Wohnsitz in einem EU-Staat haben.[^54]
 
-15 Minuten, gefolgt von einer Pause von mindestens 30 Minuten; diese Pausen sind
-so zu nehmen, dass Absatz 1 eingehalten ist.34
-3 Arbeitnehmer und Arbeitnehmerinnen dürfen nicht länger als 6 Stunden hinterei-
+<sup>2</sup> Das Gesuch um eine Fahrerkarte ist beim Bundesamt für Strassen einzureichen und beinhaltet die Daten der gesuchstellenden Person nach Anhang 2 Ziffer 212 der Verordnung vom 30. November 2018[^55] über das Informationssystem Verkehrszulassung (IVZV).[^56]
 
-nander ohne Pause arbeiten. Die Arbeit ist durch eine Pause von mindestens 30
-Minuten bei einer Gesamtarbeitszeit von 6–9 Stunden und von mindestens 45 Minuten bei einer Gesamtarbeitszeit von mehr als 9 Stunden zu unterbrechen. Die Pausen
-können in Pausen von je mindestens 15 Minuten unterteilt werden.35
-31
-32
-33
-34
-35
+<sup>3</sup> Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre.
 
-6
+<sup>4</sup> Pro Führer oder Führerin darf nur eine Fahrerkarte ausgestellt werden. Sie ist persönlich und nicht übertragbar.
 
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
+<sup>5</sup> Hat der Inhaber oder die Inhaberin einer von einem ausländischen Staat erteilten gültigen Fahrerkarte den Wohnsitz in die Schweiz verlegt, so kann er oder sie beim Bundesamt für Strassen ein Gesuch um Umtausch der Fahrerkarte stellen. Die ausländische Fahrerkarte muss dem Bundesamt für Strassen abgegeben werden.[^57]
 
-Chauffeurverordnung
+<sup>6</sup> Fahrerkarten müssen dem Bundesamt für Strassen bei Änderungen nach Artikel 13*a* Absatz 3, Beschädigung oder Fehlfunktion zurückgegeben werden. Wird eine ersetzte Fahrerkarte wieder aufgefunden, so muss sie innerhalb von 14 Tagen der Behörde abgegeben werden. Die auf der Karte gespeicherten Daten sind vorgängig zu sichern.[^58]
 
-822.221
+<sup>7</sup> Der Diebstahl einer Fahrerkarte ist den zuständigen Behörden des Staates, in dem sich der Diebstahl ereignet hat, zu melden.
 
-4 Während der Pausen nach den Absätzen 1–3 darf der Führer oder die Führerin
+###### Art. 13c[^59] Werkstattkarte
 
-keine berufliche Tätigkeit ausüben.36
-5 Pausen nach den Absätzen 1–3 gelten nicht als Ruhezeiten.37
+<sup>1</sup> Werkstattkarten werden Werkstätten erteilt, die über eine Bewilligung nach Artikel 101 der Verordnung vom 19. Juni 1995[^60] über die technischen Anforderungen an Strassenfahrzeuge (VTS) verfügen und die die Voraussetzungen für die Erteilung einer Unternehmenskarte nicht erfüllen. In begründeten Fällen können Werkstattkarten auch Werkstätten erteilt werden, die die Voraussetzungen für die Erteilung einer Unternehmenskarte erfüllen, wenn ihre unternehmerische Tätigkeit das Sicherheitssystem nach der Verordnung (EU) Nr. 165/2014[^61] nicht gefährdet.[^62]
 
-Art. 938
+<sup>2</sup> Das Gesuch um eine Werkstattkarte ist bei der Eidgenössischen Zollverwaltung einzureichen und beinhaltet die Daten zur Werkstatt und zum Werkstatttechniker oder zur Werkstatttechnikerin nach Anhang 2 Ziffern 222 und 223 IVZV[^63].[^64]
 
-Tägliche Ruhezeit
+<sup>3</sup> Die Gültigkeitsdauer der Werkstattkarte beträgt ein Jahr.
 
-1 Der Führer oder die Führerin muss innerhalb von 24 Stunden nach dem Ende der
+<sup>4</sup> Die Werkstattkarte wird auf die Werkstatt und deren berechtigte Techniker und Technikerinnen ausgestellt. Sie darf nur vom berechtigten Werkstatttechniker oder von der berechtigten Werkstatttechnikerin und nur am Sitz der entsprechenden Werkstatt benutzt werden. Der Techniker oder die Technikerin ist persönlich verantwortlich für die mit seiner oder ihrer Werkstattkarte durchgeführten Arbeiten und Kalibrierungen an digitalen Fahrtschreibern.
 
-vorangegangenen täglichen oder wöchentlichen Ruhezeit eine neue tägliche Ruhezeit genommen haben.
-2 Die tägliche Ruhezeit muss mindestens 11 Stunden umfassen. Sie kann in zwei
+<sup>5</sup> Werkstattkarten müssen der Eidgenössischen Zollverwaltung bei Änderungen nach Artikel 13*a*Absatz 3, Beschädigung oder Fehlfunktion zurückgegeben werden. Wird eine ersetzte Werkstattkarte wieder aufgefunden, so muss sie innerhalb von 14 Tagen der Behörde abgegeben werden. Die auf der Karte gespeicherten Daten sind vorgängig zu sichern.
 
-Teile unterteilt werden, wenn sie insgesamt mindestens 12 Stunden umfasst. Der
-erste Teil muss einen ununterbrochenen Zeitraum von mindestens 3 Stunden und der
-zweite Teil einen ununterbrochenen Zeitraum von mindestens 9 Stunden umfassen.
-3 Der Führer oder die Führerin darf zwischen zwei wöchentlichen Ruhezeiten höchs-
+###### Art. 13d[^65] Unternehmenskarte
 
-tens drei reduzierte tägliche Ruhezeiten einlegen. Eine reduzierte tägliche Ruhezeit
-muss mindestens 9 Stunden umfassen.
-4 Beträgt der Teil der täglichen Ruhezeit, der in den 24-Stunden-Zeitraum fällt,
+<sup>1</sup> Unternehmenskarten werden Arbeitgebern, selbständig erwerbenden Führern und Führerinnen und Vermietern und Vermieterinnen von Fahrzeugen mit digitalem Fahrtschreiber erteilt.
 
-weniger als 11 Stunden, so gilt diese tägliche Ruhezeit als reduzierte tägliche Ruhezeit.
-5 Eine
+<sup>2</sup> Das Gesuch um eine Unternehmenskarte ist beim Bundesamt für Strassen einzureichen und beinhaltet die Daten zum Unternehmen nach Anhang 2 Ziffer 232 IVZV[^66].[^67]
 
-tägliche Ruhezeit kann verlängert werden, sodass sich eine regelmässige
-wöchentliche Ruhezeit oder eine reduzierte wöchentliche Ruhezeit ergibt.
+<sup>3</sup> Die Gültigkeitsdauer der Unternehmenskarte beträgt fünf Jahre.
 
-6 Bei Mehrfachbesatzung muss der Führer oder die Führerin innerhalb von 30 Stun-
+<sup>4</sup> Die Unternehmenskarte wird auf den Namen des Unternehmens ausgestellt. Einem Unternehmen können mehrere Unternehmenskarten erteilt werden.
 
-den nach dem Ende einer täglichen oder wöchentlichen Ruhezeit eine neue tägliche
-Ruhezeit von mindestens 9 Stunden genommen haben.
-7 Nicht am Standort des Fahrzeugs eingelegte tägliche Ruhezeiten können im Fahrzeug verbracht werden, sofern das Fahrzeug abgestellt und mit geeigneten Schlafmöglichkeiten für jeden Führer und jede Führerin ausgerüstet ist.
+###### Art. 13e[^68] Kontrollkarte
 
-Art. 1039
-Art. 1140
+<sup>1</sup> Kontrollkarten werden den für Strassen- oder Betriebskontrollen zuständigen Behörden der Kantone und der Eidgenössischen Zollverwaltung erteilt.
 
-Wöchentliche Ruhezeit
+<sup>2</sup> Das Gesuch um eine Kontrollkarte ist bei der zuständigen Behörde einzureichen und beinhaltet die Daten zur Kontrollbehörde nach Anhang 2 Ziffer 242 IVZV[^69].[^70]
 
-1 Der Führer oder die Führerin muss innerhalb von zwei Wochen zwei wöchentliche
+<sup>3</sup> Die Gültigkeitsdauer der Kontrollkarte beträgt zwei Jahre.[^71]
 
-Ruhezeiten von je mindestens 45 Stunden einhalten.
+<sup>4</sup> Die Kontrollkarte ist unpersönlich und übertragbar. Einer Behörde können mehrere Kontrollkarten erteilt werden.
 
-36
-37
-38
-39
-40
+###### Art. 14[^72] Fahrtschreiber
 
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
+<sup>1</sup> Während der beruflichen Tätigkeit muss der Führer oder die Führerin, solange er oder sie sich im Fahrzeug oder in dessen Nähe befindet, den Fahrtschreiber ständig in Betrieb halten und so bedienen, dass die Lenkzeit, die übrige Arbeitszeit, die Bereitschaftszeit und die Pausen zeitgerecht aufgezeichnet werden. Bei Mehrfachbesatzung haben sie den Fahrtschreiber so zu bedienen, dass diese Angaben unterscheidbar für jeden von ihnen vom Gerät aufgezeichnet werden.[^73]
 
-7
+<sup>2</sup> Der Arbeitgeber und der Führer oder die Führerin sorgen für das einwandfreie Funktionieren und die ordnungsgemässe Benutzung und Bedienung des Fahrtschreibers.
 
-822.221
+<sup>3</sup> Bei einer Betriebsstörung oder bei mangelhaftem Funktionieren des Fahrtschreibers müssen der Arbeitgeber oder selbstständigerwerbende Führer und Führerinnen dafür sorgen, dass der Fahrtschreiber schnellstmöglich von einer Werkstätte repariert wird, die über eine entsprechende Bewilligung verfügt. Ist eine Rückkehr des Fahrzeugs zum Unternehmensstandort innerhalb einer Woche nach Eintritt der Störung nicht möglich, so muss die Reparatur unterwegs durchgeführt werden.[^74]
 
-Arbeitnehmerschutz
+###### Art. 14a[^75] Bedienung des analogen Fahrtschreibers
 
-2 Eine der beiden Ruhezeiten darf bis auf 24 Stunden reduziert werden (reduzierte
+<sup>1</sup>
 
-wöchentliche Ruhezeit). Die Reduzierung ist durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen auszugleichen.
-3 Eine
+Der Führer oder die Führerin hat auf dem Einlageblatt folgende Angaben einzutragen:
 
-wöchentliche Ruhezeit muss spätestens am Ende von sechs 24-StundenZeiträumen nach dem Ende der vorangegangenen wöchentlichen Ruhezeit beginnen.
+- a.
+  vor dem Einlegen des Einlageblattes:
+  - 1. seinen oder ihren Namen und Vornamen sowie die Kontrollschildnummer des benutzten Fahrzeugs,
+  - 2. den Kilometerstand vor Beginn der Fahrt;
+- b. vor dem Einlegen und nach Herausnahme des Einlageblattes: das Datum und den Ort;
+- c. nach Herausnahme des Blattes nach der letzten Fahrt des Tages: den neuen Kilometerstand und das Total der gefahrenen Kilometer;
+- d. bei einem Fahrzeugwechsel während des Tages: den Kilometerstand des vorherigen und des neuen Fahrzeugs;
+- e. gegebenenfalls die Zeit des Fahrzeugwechsels.
 
-4 Jede Ruhezeit, die als Ausgleich für eine reduzierte wöchentliche Ruhezeit einge-
+<sup>2</sup> Befindet sich der Führer oder die Führerin nicht in der Nähe des Fahrzeugs und ist dadurch nicht in der Lage, den Fahrtschreiber zu bedienen, so hat er oder sie laufend die Angaben über die Arbeits-, Bereitschafts- und Ruhezeiten von Hand oder auf andere geeignete Weise leserlich auf dem Einlageblatt einzutragen. Die handschriftlichen Eintragungen dürfen die Aufzeichnungen des Gerätes nicht beeinträchtigen.[^76]
 
-legt wird, ist an eine andere Ruhezeit von mindestens 9 Stunden anzuhängen.
-5 Eine wöchentliche Ruhezeit, die in einer Woche beginnt und in die folgende Wo-
+<sup>3</sup> Bei einer Betriebsstörung oder bei einem mangelhaften Funktionieren des Fahrtschreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben über die Arbeits-, Lenk-, Bereitschafts- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet werden, diese auf dem Einlageblatt oder auf einem besonderen, dem Einlageblatt beizufügenden Blatt zu vermerken.[^77]
 
-che hineinreicht, kann der einen oder der anderen, nicht aber beiden Wochen zugerechnet werden.
-6 Nicht am Standort des Fahrzeugs eingelegte reduzierte wöchentliche Ruhezeiten
+<sup>4</sup> Kein Einlageblatt darf über den Zeitraum hinaus verwendet werden, für den es bestimmt ist.
 
-können im Fahrzeug verbracht werden, sofern das Fahrzeug abgestellt und mit
-geeigneten Schlafmöglichkeiten für jeden Führer und jede Führerin ausgerüstet ist.41
-Art. 11a42
+<sup>5</sup> Der Führer oder die Führerin muss auf dem Fahrzeug genügend leere Einlageblätter mitführen, die für den betreffenden Fahrtschreiber zugelassen sind. Er oder sie darf keine beschmutzten oder beschädigten Einlageblätter verwenden und muss die Einlageblätter sachgemäss schützen. Wird ein Einlageblatt, das bereits Aufzeichnungen aufweist, beschädigt, ist dieses dem ersatzweise verwendeten Einlageblatt beizufügen.
 
-Verschiebung der wöchentlichen Ruhezeit bei grenzüberschreitenden Rundfahrten
+<sup>6</sup> Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin die Einlageblätter unentgeltlich zur Verfügung zu stellen und ihnen auf Verlangen eine Kopie der benützten Blätter auszuhändigen.
 
-1 Abweichend von Artikel 11 Absatz 3 darf der Führer oder die Führerin den Beginn
+###### Art. 14b[^78] Bedienung des digitalen Fahrtschreibers
 
-der wöchentlichen Ruhezeit auf bis zu zwölf aufeinander folgende 24-StundenZeiträume nach dem Ende der vorangegangenen regelmässigen wöchentlichen Ruhezeit verschieben, wenn:
-a.
+<sup>1</sup> Der Führer oder die Führerin hat das Land des Beginns und des Endes der beruflichen Tätigkeit in den Fahrtschreiber einzugeben. Diese Eingabe ist nicht erforderlich, wenn der Fahrtschreiber mit einem Positionsbestimmungsdienst auf der Basis eines Satellitennavigationssystems verbunden ist und diese Angaben automatisch aufzeichnet.[^79]
 
-der Führer oder die Führerin im grenzüberschreitenden Personenverkehr für
-eine einzelne Rundfahrt (Art. 8 Abs. 1 Bst. f der V vom 4. Nov. 200943 über
-die Personenbeförderung) eingesetzt wird;
+<sup>2</sup> Die Fahrer- und die Beifahrerkarte müssen während der gesamten beruflichen Tätigkeit eingesteckt bleiben. Beim Einstecken und bei der Entnahme der Fahrerkarte muss der Führer oder die Führerin die Eingabeaufforderungen des Fahrtschreibers mit Ja oder Nein beantworten.[^80]
 
-b.
+<sup>3</sup> Befindet sich der Führer oder die Führerin nicht in der Nähe des Fahrzeugs und ist dadurch nicht in der Lage, den Fahrtschreiber zu bedienen, so hat er oder sie die Angaben über die Arbeits-, Bereitschafts- und Ruhezeiten vor der Weiterfahrt manuell in das Gerät einzugeben.[^81]
 
-die Fahrt mindestens 24 aufeinander folgende Stunden in einem anderen
-Staat als in dem Staat, in dem sie begonnen wurde, dauert; und
+<sup>4</sup> Bei einer Betriebsstörung oder bei einem mangelhaften Funktionieren des Fahrtschreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben über die Arbeits-, Lenk-, Bereitschafts- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet, ausgedruckt oder heruntergeladen werden, diese auf einem besonderen Blatt zu vermerken. Das Blatt muss zusätzlich mit den Angaben zur Person (Name, Vorname, Nummer der Fahrerkarte oder des Führerausweises), der Kontrollschildnummer des benutzten Fahrzeugs, dem Ort des Beginns und des Endes der beruflichen Tätigkeit sowie dem Datum und der Unterschrift versehen werden. Artikel 14*c* gilt sinngemäss.[^82]
 
-c.
+<sup>5</sup> Wenn die Fahrerkarte beschädigt ist, Fehlfunktionen aufweist, gestohlen wurde oder sich nicht im Besitz des Führers oder der Führerin befindet, muss der Führer oder die Führerin zu Beginn der beruflichen Tätigkeit die Angaben zum verwendeten Fahrzeug ausdrucken und den Ausdruck mit Namen, Vornamen, Führerausweisnummer, Datum und Unterschrift versehen. Am Ende der beruflichen Tätigkeit muss der Führer oder die Führerin die vom Fahrtschreiber aufgezeichneten Daten ausdrucken und diesen Ausdruck ebenfalls mit Namen, Vornamen, Führerausweisnummer, Datum und Unterschrift versehen. Vom Fahrtschreiber nicht erfasste Zeiten, in denen der Führer oder die Führerin seit dem Erstellen des Ausdrucks zu Beginn der beruflichen Tätigkeit andere Arbeiten als die Lenktätigkeit ausgeübt hat, Bereitschaft hatte, eine Pause oder eine Ruhezeit eingelegt hat, sind ebenfalls zu vermerken. Findet während der beruflichen Tätigkeit ein Fahrzeugwechsel statt, so ist für jedes Fahrzeug ein entsprechender Ausdruck anzufertigen. Artikel 14*c* gilt sinngemäss.[^83]
 
-das Fahrzeug mit einem digitalen Fahrtschreiber ausgerüstet ist.
+<sup>5bis</sup> Das in Absatz 5 genannte Vorgehen findet auch Anwendung bei Führern und Führerinnen, die an einer Praxiserprobung eines Fahrtschreibers teilnehmen, für den noch keine Typengenehmigung vorliegt.[^84]
 
-2 Bei Fahrten zwischen 22.00 Uhr und 06.00 Uhr ist die Lenkzeit nach Artikel 8 Ab-
+<sup>6</sup> In den Fällen nach Absatz 5 darf der Führer oder die Führerin die Fahrt ohne Fahrerkarte während eines Zeitraums von höchstens 15 Kalendertagen fortsetzen; für einen längeren Zeitraum nur, wenn das für die Rückkehr des Fahrzeuges an seinen Standort erforderlich ist.
 
-satz 1 auf drei Stunden zu verkürzen, ausser bei Mehrfachbesatzung.
-3 Verschiebt der Führer oder die Führerin die wöchentliche Ruhezeit, so muss er
+<sup>7</sup> Der Führer oder die Führerin muss auf dem Fahrzeug genügend Druckerpapier mitführen. Er oder sie darf kein beschmutztes, beschädigtes oder nicht für den Fahrtschreiber zugelassenes Druckerpapier verwenden und muss das Druckerpapier sachgemäss schützen.
 
-oder sie nach der Verschiebung einlegen:
+<sup>8</sup> Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin das Druckerpapier sowie die für das Herunterladen der Daten von der Fahrerkarte notwendigen Hilfsmittel unentgeltlich zur Verfügung zu stellen und ihnen auf Verlangen unentgeltlich eine Kopie der Ausdrucke oder der übrigen Daten auszuhändigen.
 
-41
-42
-43
+###### Art. 14c[^85] Vorweisen der Dokumente oder Daten zum Fahrtschreiber
 
-8
+<sup>1</sup> Lenkt der Führer oder die Führerin ein Fahrzeug mit einem analogen Fahrtschreiber, so muss er oder sie der Vollzugsbehörde jederzeit das Einlageblatt des laufenden Tages und die in den vorangehenden 28 Tagen verwendeten Einlageblätter sowie die Fahrerkarte vorweisen können, falls er oder sie Inhaber oder Inhaberin einer solchen Karte ist; ältere Einlageblätter sind dem Arbeitgeber zur Aufbewahrung (Art. 18 Abs. 3) abzugeben.[^86]
 
-a.
+<sup>2</sup> Lenkt der Führer oder die Führerin ein Fahrzeug mit einem digitalen Fahrtschreiber, so muss er oder sie der Vollzugsbehörde jederzeit die Fahrerkarte vorweisen können.
 
-zwei regelmässige wöchentliche Ruhezeiten; oder
+<sup>3</sup>
 
-b.
+Lenkt der Führer oder die Führerin abwechselnd ein Fahrzeug mit einem analogen Fahrtschreiber und ein Fahrzeug mit einem digitalen Fahrtschreiber, so muss er oder sie der Vollzugsbehörde jederzeit vorweisen können:
 
-eine regelmässige wöchentliche Ruhezeit sowie eine reduzierte wöchentliche
-Ruhezeit von mindestens 24 Stunden; die Reduzierung ist durch eine gleichwertige und ununterbrochene Ruhezeit innerhalb der folgenden drei Wochen
-auszugleichen.
+- a. das Einlageblatt und die Ausdrucke nach Artikel 14*b* Absätze 4 und 5 für den laufenden Tag;
+- b. die Einlageblätter und die Ausdrucke nach Artikel 14*b* Absätze 4 und 5 für die vorangehenden 28 Tage, an denen er oder sie ein Fahrzeug geführt hat;
+- c. die Fahrerkarte.[^87]
 
-Die Berichtigung vom 7. Febr. 2017 betrifft nur den französischen Text (AS 2017 511).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-SR 745.11
+###### Art. 14d[^88] Digitaler Fahrtschreiber bei Mietfahrzeugen
 
-Chauffeurverordnung
+Vermieter und Vermieterinnen von Fahrzeugen müssen dem Mieter oder der Mieterin auf Verlangen spätestens einen Monat nach Beendigung des Mietverhältnisses jene Daten im Speicher des Fahrtschreibers zur Verfügung stellen, die sich auf die vom Mieter oder der Mieterin durchgeführten Fahrten beziehen und auf die dieser oder diese nicht unmittelbar zugreifen kann. Dabei ist der Datenschutz zu gewährleisten.
 
-Art. 11b44
+###### Art. 15 Arbeitsbuch
 
-822.221
+<sup>1</sup>
 
-Anreise zum oder Rückreise vom Fahrzeug
+Der Arbeitnehmer oder die Arbeitnehmerin führt ein Arbeitsbuch über seine oder ihre Arbeitszeit, wenn er oder sie:
 
-1 Die Wegzeit vom Wohnsitz des Arbeitnehmers oder der Arbeitnehmerin zum Ort,
+- a.[^89] diese nicht durch andere Kontrollmittel (Fahrtschreibereinlageblätter, Fahrerkarte, Ausdrucke, Tagesrapporte und Zeiterfassungsgeräte) nachweisen kann; oder
+- b. nicht nach einem festen Stundenplan eingesetzt wird.
 
-an dem er oder sie die Arbeit normalerweise beginnt oder beendet, zählt nicht als
-Arbeitszeit. Befindet sich das Fahrzeug an einem anderen Ort und fällt dadurch die
-Wegzeit länger als üblich aus, so gilt die zeitliche Differenz zur normalen Wegzeit
-als Arbeitszeit.
-2 Nicht als Arbeitszeit nach Absatz 1 gilt die Zeit, die der Arbeitnehmer oder die
-Arbeitnehmerin in einem Zug oder auf einem Fährschiff verbringt und während der
-er oder sie Zugang zu einer Schlafkabine, einer Koje oder einem Liegeplatz hat.
+<sup>2</sup> Der Arbeitnehmer oder die Arbeitnehmerin darf gleichzeitig nur ein Arbeitsbuch benützen, auch wenn er oder sie bei mehr als einem Arbeitgeber beschäftigt ist. Das Arbeitsbuch ist persönlich und nicht übertragbar.
 
-Art. 11c45
+<sup>3</sup> Der Arbeitgeber hat das Arbeitsbuch bei der Vollzugsbehörde zu beziehen und dem Arbeitnehmer oder der Arbeitnehmerin unentgeltlich abzugeben. Es ist dem Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt sind oder wenn das Arbeitsverhältnis beendigt ist.
 
-Mehrfachbesatzung
+<sup>4</sup> Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland nach der Rückkehr in die Schweiz, muss der Arbeitnehmer oder die Arbeitnehmerin die Nachweise seiner oder ihrer Arbeitszeit (perforiertes Original des Wochenblattes aus dem Arbeitsbuch, betriebsinterne Tagesrapporte) dem Arbeitgeber abgeben.
 
-1 Bei Mehrfachbesatzung gilt die Zeit, die während der Fahrt neben dem Führer oder
+###### Art. 16 Aufstellung über die Arbeits‑, Lenk- und Ruhezeit
 
-der Führerin oder in einer Schlafkabine verbracht wird, als Bereitschaftszeit.
-2 Während
+<sup>1</sup>
 
-der ersten Stunde der Mehrfachbesatzung ist die Anwesenheit eines
-anderen Führers oder einer anderen Führerin fakultativ, während der restlichen Zeit
-obligatorisch.
-Art. 11d46
+Der Arbeitgeber überwacht laufend anhand der verfügbaren Kontrollmittel, ob die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit eingehalten worden sind. Er hält dazu für jeden Arbeitnehmer und jede Arbeitnehmerin folgende Angaben in einer Aufstellung fest:
 
-Kombinierte Transporte
+- a. die Tageslenkzeit;
+- b. die wöchentliche Arbeitszeit und den aktuellen Wochendurchschnitt;
+- c. die Bereitschaftszeit;
+- d. die eingelegten täglichen Ruhezeiten und bei deren allfälliger Unterteilung die Dauer der Teil-Ruhezeiten;
+- e. die eingelegten wöchentlichen Ruhezeiten und bei deren allfälliger Reduzierung die Dauer der reduzierten Ruhezeiten;
+- f. allfällige Arbeitszeiten bei andern Arbeitgebern.[^90]
 
-1 Begleitet ein Führer oder eine Führerin ein Fahrzeug, das auf einem Fährschiff
+<sup>2</sup>
 
-oder mit der Eisenbahn befördert wird, so gilt diese Zeit als Bereitschaftszeit. Der
-Führer oder die Führerin kann die Zeit als tägliche Ruhezeit nehmen, sofern ihm
-oder ihr eine Schlafkabine, eine Koje oder ein Liegeplatz zur Verfügung steht.
-2 In Abweichung von Artikel 9 Absatz 2 darf der Führer oder die Führerin diese
+Selbstständigerwerbende Führer und Führerinnen halten folgende Angaben in einer Aufstellung fest:
 
-tägliche Ruhezeit höchstens zweimal unterbrechen, wenn:
-a.
+- a. die Tageslenkzeit;
+- b. die eingelegten täglichen Ruhezeiten und bei deren allfälliger Unterteilung die Dauer der Teil-Ruhezeiten;
+- c. die eingelegten wöchentlichen Ruhezeiten und bei deren allfälliger Reduzierung die Dauer der reduzierten Ruhezeiten.[^91]
 
-die Dauer der Unterbrechungen insgesamt eine Stunde nicht überschreitet;
-und
+<sup>3</sup> Für Führer und Führerinnen, deren Tageslenkzeit aufgrund einer summarischen Überprüfung der Fahrtschreiber-Aufzeichnungen offensichtlich weniger als 7 Stunden betragen hat, ist in der Aufstellung kein Eintrag der Lenkzeit erforderlich.
 
-b.
+<sup>4</sup> Spätestens am Ende des Monats muss die Aufstellung nach den Absätzen 1 und 2 für den vorletzten Monat vollständig sein. Für im Ausland tätige Führer und Führerinnen ist die Aufstellung zu erstellen, sobald dies nach ihrer Rückkehr in die Schweiz möglich ist.[^92]
 
-die Ruhezeit nicht reduziert ist.
+<sup>4bis</sup> Der Arbeitgeber muss dem Arbeitnehmer oder der Arbeitnehmerin auf Verlangen eine Kopie der Aufstellung aushändigen.[^93]
 
-Art. 12
+<sup>5</sup> Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen, die die Aufstellung oder die Verwaltung der Speicherdaten durch Dritte ausführen lassen, bleiben für die Richtigkeit der Angaben, die Sicherung und Aufbewahrung der heruntergeladenen Daten sowie deren Vollständigkeit verantwortlich.[^94]
 
-Abweichungen in Notfällen
+<sup>6</sup> Die Vollzugsbehörde kann auf die Aufstellung über die Arbeits-, Lenk- und Ruhezeit nach den Absätzen 1 und 2 für Führer und Führerinnen verzichten, deren berufliche Tätigkeit sich nach einem täglich gleich bleibenden Stundenplan richtet, der eine Verletzung der Arbeits-, Lenk- und Ruhezeitvorschriften ausschliesst. Die entsprechende Befreiungsverfügung enthält den Stundenplan, den Namen des Führers oder der Führerin und allenfalls des Arbeitgebers und ist auf ein Jahr befristet; sie darf nicht erneuert werden, wenn während der abgelaufenen Befreiungsperiode mehr als 20 Fahrten ausserhalb des Stundenplanes durchgeführt worden sind.[^95]
 
-1 Sofern es die Verkehrssicherheit erlaubt, kann der Führer oder die Führerin von
-
-den Vorschriften über die Arbeits-, Lenk- und Ruhezeit abweichen, um einen geeigneten Abstellplatz zu erreichen, soweit dies erforderlich ist, um die Sicherheit der
-Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten.
-2 Der Führer oder die Führerin hat Art und Grund der Abweichung von den Arbeits-,
-
-Lenk- und Ruhezeitvorschriften beim analogen Fahrtschreiber auf dem Einlageblatt
-
-44
-45
-46
-
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-
-9
-
-822.221
-
-Arbeitnehmerschutz
-
-und beim digitalen Fahrtschreiber auf einem besonderen Blatt zu vermerken. Artikel 14b Absatz 4 gilt sinngemäss.47
-
-4. Abschnitt: Kontrollbestimmungen
-Art. 1348
-
-Kontrollmittel
-
-Zur Kontrolle der Einhaltung der Lenkzeiten, Arbeitszeiten, Pausen und Ruhezeiten
-(Art. 5–11) dienen namentlich:
-a.
-
-die Aufzeichnungen des analogen Fahrtschreibers und die Eintragungen auf
-den Fahrtschreiber-Einlageblättern;
-
-b.
-
-die Aufzeichnungen des digitalen Fahrtschreibers und die vom Fahrer oder
-der Fahrerin datierten und unterschriebenen Ausdrucke;
-
-c.
-
-die Fahrtschreiberkarten (Art. 13a Abs. 1);
-
-d.
-
-die unter Einhaltung der Datenintegrität aus dem digitalen Fahrtschreiber
-sowie den Fahrtschreiberkarten auf externe Speichermedien ausgelesenen
-Daten;
-
-e.
-
-die Eintragungen im Arbeitsbuch;
-
-f.
-
-die Eintragungen in betriebsinternen Tagesrapporten und die Daten betriebsinterner Zeiterfassungsgeräte;
-
-g.
-
-die Eintragungen in der Aufstellung über die Arbeits-, Lenk- und Ruhezeit.
-
-Art. 13a49
-
-Fahrtschreiberkarten
-
-1 Für die Kontrolle der Arbeits-, Lenk- und Ruhezeiten werden folgende Fahrt-
-
-schreiberkarten ausgestellt:50
-a.
-
-Fahrerkarten;
-
-b.
-
-Werkstattkarten;
-
-c.
-
-Unternehmenskarten;
-
-d.
-
-Kontrollkarten.
-
-2 Fahrtschreiberkarten werden vor Ablauf ihrer Gültigkeitsdauer entzogen oder für
-
-ungültig erklärt, wenn:
-a.
-47
-48
-49
-50
-
-10
-
-sie gefälscht sind;
-
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-
-Chauffeurverordnung
-
-822.221
-
-b.
-
-jemand eine Karte verwendet, deren Inhaber oder Inhaberin er oder sie nicht
-ist;
-
-c.
-
-sie auf der Grundlage falscher Angaben oder gefälschter Dokumente erteilt
-wurden;
-
-d.
-
-die Voraussetzungen für die Erteilung nicht mehr erfüllt sind.
-
-3 Ändern sich die Angaben auf den Fahrtschreiberkarten, so muss eine neue Karte
-
-ausgestellt werden. Der Inhaber oder die Inhaberin muss der zuständigen Behörde
-innerhalb von 14 Tagen jede entsprechende Änderung melden. Die bisherige Karte
-verliert mit der Aushändigung der neuen Karte ihre Gültigkeit.
-4 Das Erneuerungsgesuch kann frühestens sechs Monate vor Ablauf der Gültigkeit
-
-der Karten gestellt werden. Geht das Gesuch weniger als 15 Tage vor Ablauf der
-Gültigkeit ein, so wird eine neue Karte ausgestellt.51
-5 Bei Beschädigung, Fehlfunktion, Verlust oder Diebstahl einer Fahrtschreiberkarte
-
-muss der Karteninhaber oder die Karteninhaberin der zuständigen Behörde innerhalb
-von sieben Tagen Anzeige erstatten. Innerhalb dieser Frist muss er oder sie den
-Ersatz der Karte beantragen. Mit der Anzeige verliert die betreffende Fahrtschreiberkarte ihre Gültigkeit.
-Art. 13b52
-
-Fahrerkarte
-
-1 Fahrerkarten werden Führern und Führerinnen erteilt, die einen Lernfahr- oder
-
-Führerausweis im Kreditkartenformat (FAK) der Kategorien B, C, D, der Unterkategorien C1 oder D1 oder der Spezialkategorie F (Art. 3 VZV53) besitzen. Fahrzeugführern und Fahrzeugführerinnen aus dem Ausland, die einen schweizerischen
-Führerausweis benötigen (Art. 42 Abs. 3bis VZV), dürfen keine Fahrerkarten erteilt
-werden, wenn sie Wohnsitz in einem EU-Staat haben.54
-2 Das Gesuch um eine Fahrerkarte ist beim Bundesamt für Strassen einzureichen und
-
-beinhaltet die Daten der gesuchstellenden Person nach Anhang 2 Ziffer 212 der
-Verordnung vom 30. November 201855 über das Informationssystem Verkehrszulassung (IVZV).56
-3 Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre.
-4 Pro Führer oder Führerin darf nur eine Fahrerkarte ausgestellt werden. Sie ist per-
-
-sönlich und nicht übertragbar.
-5 Hat der Inhaber oder die Inhaberin einer von einem ausländischen Staat erteilten
-
-gültigen Fahrerkarte den Wohnsitz in die Schweiz verlegt, so kann er oder sie beim
-51
-52
-53
-54
-55
-56
-
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-SR 741.51
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2191).
-SR 741.58
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-
-11
-
-822.221
-
-Arbeitnehmerschutz
-
-Bundesamt für Strassen ein Gesuch um Umtausch der Fahrerkarte stellen. Die ausländische Fahrerkarte muss dem Bundesamt für Strassen abgegeben werden.57
-6 Fahrerkarten
-
-müssen dem Bundesamt für Strassen bei Änderungen nach Artikel 13a Absatz 3, Beschädigung oder Fehlfunktion zurückgegeben werden. Wird
-eine ersetzte Fahrerkarte wieder aufgefunden, so muss sie innerhalb von 14 Tagen
-der Behörde abgegeben werden. Die auf der Karte gespeicherten Daten sind vorgängig zu sichern.58
-
-7 Der Diebstahl einer Fahrerkarte ist den zuständigen Behörden des Staates, in dem
-
-sich der Diebstahl ereignet hat, zu melden.
-Art. 13c59
-
-Werkstattkarte
-
-1 Werkstattkarten werden Werkstätten erteilt, die über eine Bewilligung nach Arti-
-
-kel 101 der Verordnung vom 19. Juni 199560 über die technischen Anforderungen an
-Strassenfahrzeuge (VTS) verfügen und die die Voraussetzungen für die Erteilung
-einer Unternehmenskarte nicht erfüllen. In begründeten Fällen können Werkstattkarten auch Werkstätten erteilt werden, die die Voraussetzungen für die Erteilung einer
-Unternehmenskarte erfüllen, wenn ihre unternehmerische Tätigkeit das Sicherheitssystem nach der Verordnung (EU) Nr. 165/201461 nicht gefährdet.62
-2 Das Gesuch um eine Werkstattkarte ist bei der Eidgenössischen Zollverwaltung
-
-einzureichen und beinhaltet die Daten zur Werkstatt und zum Werkstatttechniker
-oder zur Werkstatttechnikerin nach Anhang 2 Ziffern 222 und 223 IVZV63.64
-3 Die Gültigkeitsdauer der Werkstattkarte beträgt ein Jahr.
-4 Die Werkstattkarte wird auf die Werkstatt und deren berechtigte Techniker und
-
-Technikerinnen ausgestellt. Sie darf nur vom berechtigten Werkstatttechniker oder
-von der berechtigten Werkstatttechnikerin und nur am Sitz der entsprechenden
-Werkstatt benutzt werden. Der Techniker oder die Technikerin ist persönlich verantwortlich für die mit seiner oder ihrer Werkstattkarte durchgeführten Arbeiten und
-Kalibrierungen an digitalen Fahrtschreibern.
-
-57
-58
-59
-60
-61
-
-62
-63
-64
-
-12
-
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-SR 741.41
-Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom
-4. Februar 2014 über Fahrtenschreiber im Strassenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Strassenverkehr und zur
-Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr, Fassung gemäss ABl. L 60 vom 28.2.2014, S. 1.
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-SR 741.58
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-
-Chauffeurverordnung
-
-822.221
-
-5 Werkstattkarten müssen der Eidgenössischen Zollverwaltung bei Änderungen nach
-
-Artikel 13a Absatz 3, Beschädigung oder Fehlfunktion zurückgegeben werden. Wird
-eine ersetzte Werkstattkarte wieder aufgefunden, so muss sie innerhalb von
-14 Tagen der Behörde abgegeben werden. Die auf der Karte gespeicherten Daten
-sind vorgängig zu sichern.
-Art. 13d65
-
-Unternehmenskarte
-
-1 Unternehmenskarten werden Arbeitgebern, selbständig erwerbenden Führern und
-
-Führerinnen und Vermietern und Vermieterinnen von Fahrzeugen mit digitalem
-Fahrtschreiber erteilt.
-2 Das Gesuch um eine Unternehmenskarte ist beim Bundesamt für Strassen einzu-
-
-reichen und beinhaltet die Daten zum Unternehmen nach Anhang 2 Ziffer 232
-IVZV66.67
-3 Die Gültigkeitsdauer der Unternehmenskarte beträgt fünf Jahre.
-4 Die Unternehmenskarte wird auf den Namen des Unternehmens ausgestellt. Einem
-
-Unternehmen können mehrere Unternehmenskarten erteilt werden.
-Art. 13e68
-
-Kontrollkarte
-
-1 Kontrollkarten
-
-werden den für Strassen- oder Betriebskontrollen zuständigen
-Behörden der Kantone und der Eidgenössischen Zollverwaltung erteilt.
-
-2 Das Gesuch um eine Kontrollkarte ist bei der zuständigen Behörde einzureichen
-
-und beinhaltet die Daten zur Kontrollbehörde nach Anhang 2 Ziffer 242 IVZV69.70
-3 Die Gültigkeitsdauer der Kontrollkarte beträgt fünf Jahre.
-4 Die Kontrollkarte ist unpersönlich und übertragbar. Einer Behörde können mehrere
-
-Kontrollkarten erteilt werden.
-Art. 1471
-
-Fahrtschreiber
-
-1 Während der beruflichen Tätigkeit muss der Führer oder die Führerin, solange er
-
-oder sie sich im Fahrzeug oder in dessen Nähe befindet, den Fahrtschreiber ständig
-in Betrieb halten und so bedienen, dass die Lenkzeit, die übrige Arbeitszeit, die
-Bereitschaftszeit und die Pausen zeitgerecht aufgezeichnet werden. Bei Mehrfach65
-66
-67
-68
-69
-70
-71
-
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-SR 741.58
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-SR 741.58
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-
-13
-
-822.221
-
-Arbeitnehmerschutz
-
-besatzung haben sie den Fahrtschreiber so zu bedienen, dass diese Angaben unterscheidbar für jeden von ihnen vom Gerät aufgezeichnet werden.72
-2 Der Arbeitgeber und der Führer oder die Führerin sorgen für das einwandfreie
-
-Funktionieren und die ordnungsgemässe Benutzung und Bedienung des Fahrtschreibers.
-Art. 14a73
-
-Bedienung des analogen Fahrtschreibers
-
-1 Der Führer oder die Führerin hat auf dem Einlageblatt folgende Angaben einzutra-
-
-gen:
-a.
-
-vor dem Einlegen des Einlageblattes:
-1. seinen oder ihren Namen und Vornamen sowie die Kontrollschildnummer des benutzten Fahrzeugs,
-2. den Kilometerstand vor Beginn der Fahrt;
-
-b.
-
-vor dem Einlegen und nach Herausnahme des Einlageblattes: das Datum und
-den Ort;
-
-c.
-
-nach Herausnahme des Blattes nach der letzten Fahrt des Tages: den neuen
-Kilometerstand und das Total der gefahrenen Kilometer;
-
-d.
-
-bei einem Fahrzeugwechsel während des Tages: den Kilometerstand des
-vorherigen und des neuen Fahrzeugs;
-
-e.
-
-gegebenenfalls die Zeit des Fahrzeugwechsels.
-
-2 Befindet sich der Führer oder die Führerin nicht in der Nähe des Fahrzeugs und ist
-
-dadurch nicht in der Lage, den Fahrtschreiber zu bedienen, so hat er oder sie laufend
-die Angaben über die Arbeits-, Bereitschafts- und Ruhezeiten von Hand oder auf
-andere geeignete Weise leserlich auf dem Einlageblatt einzutragen. Die handschriftlichen Eintragungen dürfen die Aufzeichnungen des Gerätes nicht beeinträchtigen.74
-3 Bei einer Betriebsstörung oder bei einem mangelhaften Funktionieren des Fahrt-
-
-schreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben über
-die Arbeits-, Lenk-, Bereitschafts- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet werden, diese auf dem Einlageblatt oder auf einem besonderen, dem Einlageblatt beizufügenden Blatt zu vermerken.75
-4 Kein Einlageblatt darf über den Zeitraum hinaus verwendet werden, für den es
-
-bestimmt ist.
-5 Der Führer oder die Führerin muss auf dem Fahrzeug genügend leere Einlageblät-
-
-ter mitführen, die für den betreffenden Fahrtschreiber zugelassen sind. Er oder sie
-72
-73
-74
-75
-
-14
-
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-
-Chauffeurverordnung
-
-822.221
-
-darf keine beschmutzten oder beschädigten Einlageblätter verwenden und muss die
-Einlageblätter sachgemäss schützen. Wird ein Einlageblatt, das bereits Aufzeichnungen aufweist, beschädigt, ist dieses dem ersatzweise verwendeten Einlageblatt
-beizufügen.
-6 Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin die Einlageblätter
-
-unentgeltlich zur Verfügung zu stellen und ihnen auf Verlangen eine Kopie der benützten Blätter auszuhändigen.
-Art. 14b76
-
-Bedienung des digitalen Fahrtschreibers
-
-1 Der Führer oder die Führerin hat das Land des Beginns und des Endes der beruf-
-
-lichen Tätigkeit in den Fahrtschreiber einzugeben. Diese Eingabe ist nicht erforderlich, wenn der Fahrtschreiber mit einem Positionsbestimmungsdienst auf der Basis
-eines Satellitennavigationssystems verbunden ist und diese Angaben automatisch
-aufzeichnet.77
-2 Die Fahrer- und die Beifahrerkarte müssen während der gesamten beruflichen
-
-Tätigkeit eingesteckt bleiben. Beim Einstecken und bei der Entnahme der Fahrerkarte muss der Führer oder die Führerin die Eingabeaufforderungen des Fahrtschreibers mit Ja oder Nein beantworten.78
-3 Befindet sich der Führer oder die Führerin nicht in der Nähe des Fahrzeugs und ist
-
-dadurch nicht in der Lage, den Fahrtschreiber zu bedienen, so hat er oder sie die
-Angaben über die Arbeits-, Bereitschafts- und Ruhezeiten vor der Weiterfahrt manuell in das Gerät einzugeben.79
-4 Bei einer Betriebsstörung oder bei einem mangelhaften Funktionieren des Fahrt-
-
-schreibers hat der Führer oder die Führerin, sofern die entsprechenden Angaben über
-die Arbeits-, Lenk-, Bereitschafts- und Ruhezeiten nicht mehr einwandfrei aufgezeichnet, ausgedruckt oder heruntergeladen werden, diese auf einem besonderen
-Blatt zu vermerken. Das Blatt muss zusätzlich mit den Angaben zur Person (Name,
-Vorname, Nummer der Fahrerkarte oder des Führerausweises), der Kontrollschildnummer des benutzten Fahrzeugs, dem Ort des Beginns und des Endes der beruflichen Tätigkeit sowie dem Datum und der Unterschrift versehen werden. Artikel
-14c gilt sinngemäss.80
-5 Wenn die Fahrerkarte beschädigt ist, Fehlfunktionen aufweist, gestohlen wurde
-
-oder sich nicht im Besitz des Führers oder der Führerin befindet, muss der Führer
-oder die Führerin zu Beginn der beruflichen Tätigkeit die Angaben zum verwendeten Fahrzeug ausdrucken und den Ausdruck mit Namen, Vornamen, Führerausweis76
-77
-78
-79
-80
-
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015
-(AS 2015 1089).
-Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015
-(AS 2015 1089).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-
-15
-
-822.221
-
-Arbeitnehmerschutz
-
-nummer, Datum und Unterschrift versehen. Am Ende der beruflichen Tätigkeit muss
-der Führer oder die Führerin die vom Fahrtschreiber aufgezeichneten Daten ausdrucken und diesen Ausdruck ebenfalls mit Namen, Vornamen, Führerausweisnummer,
-Datum und Unterschrift versehen. Vom Fahrtschreiber nicht erfasste Zeiten, in
-denen der Führer oder die Führerin seit dem Erstellen des Ausdrucks zu Beginn der
-beruflichen Tätigkeit andere Arbeiten als die Lenktätigkeit ausgeübt hat, Bereitschaft hatte, eine Pause oder eine Ruhezeit eingelegt hat, sind ebenfalls zu vermerken. Findet während der beruflichen Tätigkeit ein Fahrzeugwechsel statt, so ist für
-jedes Fahrzeug ein entsprechender Ausdruck anzufertigen. Artikel 14c gilt sinngemäss.81
-6 In den Fällen nach Absatz 5 darf der Führer oder die Führerin die Fahrt ohne
-
-Fahrerkarte während eines Zeitraums von höchstens 15 Kalendertagen fortsetzen;
-für einen längeren Zeitraum nur, wenn das für die Rückkehr des Fahrzeuges an
-seinen Standort erforderlich ist.
-7 Der Führer oder die Führerin muss auf dem Fahrzeug genügend Druckerpapier
-
-mitführen. Er oder sie darf kein beschmutztes, beschädigtes oder nicht für den Fahrtschreiber zugelassenes Druckerpapier verwenden und muss das Druckerpapier
-sachgemäss schützen.
-8 Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin das Drucker-
-
-papier sowie die für das Herunterladen der Daten von der Fahrerkarte notwendigen
-Hilfsmittel unentgeltlich zur Verfügung zu stellen und ihnen auf Verlangen unentgeltlich eine Kopie der Ausdrucke oder der übrigen Daten auszuhändigen.
-Art. 14c82
-
-Vorweisen der Dokumente oder Daten zum Fahrtschreiber
-
-1 Lenkt der Führer oder die Führerin ein Fahrzeug mit einem analogen Fahrtschrei-
-
-ber, so muss er oder sie der Vollzugsbehörde jederzeit das Einlageblatt des laufenden Tages und die in den vorangehenden 28 Tagen verwendeten Einlageblätter
-sowie die Fahrerkarte vorweisen können, falls er oder sie Inhaber oder Inhaberin
-einer solchen Karte ist; ältere Einlageblätter sind dem Arbeitgeber zur Aufbewahrung (Art. 18 Abs. 3) abzugeben.83
-2 Lenkt der Führer oder die Führerin ein Fahrzeug mit einem digitalen Fahrtschrei-
-
-ber, so muss er oder sie der Vollzugsbehörde jederzeit die Fahrerkarte vorweisen
-können.
-3 Lenkt der Führer oder die Führerin abwechselnd ein Fahrzeug mit einem analogen
-
-Fahrtschreiber und ein Fahrzeug mit einem digitalen Fahrtschreiber, so muss er oder
-sie der Vollzugsbehörde jederzeit vorweisen können:
-a.
-
-81
-82
-83
-
-16
-
-das Einlageblatt und die Ausdrucke nach Artikel 14b Absätze 4 und 5 für
-den laufenden Tag;
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-
-Chauffeurverordnung
-
-822.221
-
-b.
-
-die Einlageblätter und die Ausdrucke nach Artikel 14b Absätze 4 und 5 für
-die vorangehenden 28 Tage, an denen er oder sie ein Fahrzeug geführt hat;
-
-c.
-
-die Fahrerkarte.84
-
-Art. 14d85
-
-Digitaler Fahrtschreiber bei Mietfahrzeugen
-
-Vermieter und Vermieterinnen von Fahrzeugen müssen dem Mieter oder der Mieterin auf Verlangen spätestens einen Monat nach Beendigung des Mietverhältnisses
-jene Daten im Speicher des Fahrtschreibers zur Verfügung stellen, die sich auf die
-vom Mieter oder der Mieterin durchgeführten Fahrten beziehen und auf die dieser
-oder diese nicht unmittelbar zugreifen kann. Dabei ist der Datenschutz zu gewährleisten.
-Art. 15
-
-Arbeitsbuch
-
-1 Der Arbeitnehmer oder die Arbeitnehmerin führt ein Arbeitsbuch über seine oder
-
-ihre Arbeitszeit, wenn er oder sie:
-a.86 diese nicht durch andere Kontrollmittel (Fahrtschreibereinlageblätter, Fahrerkarte, Ausdrucke, Tagesrapporte und Zeiterfassungsgeräte) nachweisen
-kann; oder
-b.
-
-nicht nach einem festen Stundenplan eingesetzt wird.
-
-2 Der Arbeitnehmer oder die Arbeitnehmerin darf gleichzeitig nur ein Arbeitsbuch
-
-benützen, auch wenn er oder sie bei mehr als einem Arbeitgeber beschäftigt ist. Das
-Arbeitsbuch ist persönlich und nicht übertragbar.
-3 Der Arbeitgeber hat das Arbeitsbuch bei der Vollzugsbehörde zu beziehen und
-
-dem Arbeitnehmer oder der Arbeitnehmerin unentgeltlich abzugeben. Es ist dem
-Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt sind oder wenn das Arbeitsverhältnis beendigt ist.
-4 Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland
-
-nach der Rückkehr in die Schweiz, muss der Arbeitnehmer oder die Arbeitnehmerin
-die Nachweise seiner oder ihrer Arbeitszeit (perforiertes Original des Wochenblattes
-aus dem Arbeitsbuch, betriebsinterne Tagesrapporte) dem Arbeitgeber abgeben.
-Art. 16
-
-Aufstellung über die Arbeits-, Lenk- und Ruhezeit
-
-1 Der Arbeitgeber überwacht laufend anhand der verfügbaren Kontrollmittel, ob die
-
-Bestimmungen über die Arbeits-, Lenk- und Ruhezeit eingehalten worden sind. Er
-hält dazu für jeden Arbeitnehmer und jede Arbeitnehmerin folgende Angaben in
-einer Aufstellung fest:
-84
-85
-86
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-
-17
-
-822.221
-
-Arbeitnehmerschutz
-
-a.
-
-die Tageslenkzeit;
-
-b.
-
-die wöchentliche Arbeitszeit und den aktuellen Wochendurchschnitt;
-
-c.
-
-die Bereitschaftszeit;
-
-d.
-
-die eingelegten täglichen Ruhezeiten und bei deren allfälliger Unterteilung
-die Dauer der Teil-Ruhezeiten;
-
-e.
-
-die eingelegten wöchentlichen Ruhezeiten und bei deren allfälliger Reduzierung die Dauer der reduzierten Ruhezeiten;
-
-f.
-
-allfällige Arbeitszeiten bei andern Arbeitgebern.87
-
-2 Selbstständigerwerbende Führer und Führerinnen halten folgende Angaben in einer
-
-Aufstellung fest:
-a.
-
-die Tageslenkzeit;
-
-b.
-
-die eingelegten täglichen Ruhezeiten und bei deren allfälliger Unterteilung
-die Dauer der Teil-Ruhezeiten;
-
-c.
-
-die eingelegten wöchentlichen Ruhezeiten und bei deren allfälliger Reduzierung die Dauer der reduzierten Ruhezeiten.88
-
-3 Für Führer und Führerinnen, deren Tageslenkzeit aufgrund einer summarischen
-
-Überprüfung der Fahrtschreiber-Aufzeichnungen offensichtlich weniger als 7 Stunden betragen hat, ist in der Aufstellung kein Eintrag der Lenkzeit erforderlich.
-4 Spätestens am Ende des Monats muss die Aufstellung nach den Absätzen 1 und 2
-
-für den vorletzten Monat vollständig sein. Für im Ausland tätige Führer und Führerinnen ist die Aufstellung zu erstellen, sobald dies nach ihrer Rückkehr in die
-Schweiz möglich ist.89
-4bis Der Arbeitgeber muss dem Arbeitnehmer oder der Arbeitnehmerin auf Verlangen eine Kopie der Aufstellung aushändigen.90
-5 Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen, die die Aufstel-
-
-lung oder die Verwaltung der Speicherdaten durch Dritte ausführen lassen, bleiben
-für die Richtigkeit der Angaben, die Sicherung und Aufbewahrung der heruntergeladenen Daten sowie deren Vollständigkeit verantwortlich.91
-6 Die Vollzugsbehörde kann auf die Aufstellung über die Arbeits-, Lenk- und Ruhe-
-
-zeit nach den Absätzen 1 und 2 für Führer und Führerinnen verzichten, deren berufliche Tätigkeit sich nach einem täglich gleich bleibenden Stundenplan richtet, der
-eine Verletzung der Arbeits-, Lenk- und Ruhezeitvorschriften ausschliesst. Die
-87
-88
-89
-90
-91
-
-18
-
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-
-Chauffeurverordnung
-
-822.221
-
-entsprechende Befreiungsverfügung enthält den Stundenplan, den Namen des Führers oder der Führerin und allenfalls des Arbeitgebers und ist auf ein Jahr befristet;
-sie darf nicht erneuert werden, wenn während der abgelaufenen Befreiungsperiode
-mehr als 20 Fahrten ausserhalb des Stundenplanes durchgeführt worden sind.92
-Art. 16a93
-
-Herunterladen von Daten beim digitalen Fahrtschreiber
+###### Art. 16a[^96] Herunterladen von Daten beim digitalen Fahrtschreiber
 
 Ist das Fahrzeug mit einem digitalen Fahrtschreiber ausgerüstet, so haben der Arbeitgeber sowie die selbständigerwerbenden Führer und Führerinnen dafür zu sorgen, dass:
 
-92
-93
+- a.
+  die Daten aus dem Speicher des Fahrtschreibers auf ein externes Speichermedium heruntergeladen werden, und zwar:
+  - 1. spätestens alle drei Monate, beginnend mit dem ersten Tag der Aufzeichnung,
+  - 2. bevor ein Fahrzeug oder ein Fahrtschreiber an ein anderes Unternehmen vermietet oder verkauft wird, oder
+  - 3. wenn der Fahrtschreiber nicht mehr korrekt funktioniert, die Daten aber noch heruntergeladen werden können;
+- b.
+  die Daten von der Fahrerkarte heruntergeladen werden, und zwar:
+  - 1. wöchentlich,
+  - 2. bei längerer Abwesenheit des Fahrers oder der Fahrerin spätestens alle 21 Tage, beginnend mit dem ersten Tag der Aufzeichnung,
+  - 3. bei Auflösung des Arbeitsverhältnisses des Arbeitnehmers oder der Arbeitnehmerin, oder
+  - 4. vor Beginn der Fahrtätigkeit im Auftrag eines anderen Unternehmens und mit deren Fahrzeugen;
+- c. die Daten von der Unternehmenskarte spätestens alle drei Monate, beginnend mit dem ersten Tag der Aufzeichnung, heruntergeladen werden;
+- d. die aus dem digitalen Fahrtschreiber, von der Fahrerkarte und von der Unternehmenskarte heruntergeladenen Daten in chronologischer Reihenfolge nach Fahrzeugnummer und Fahrer oder Fahrerin beziehungsweise nach Fahrer oder Fahrerin gespeichert werden;
+- e. von allen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind;
+- f. die Aufstellung nach Artikel 16 Absatz 1 oder Absatz 2 vollständig erstellt wird;
+- g. sie vor der ersten Inbetriebnahme des Fahrtschreibers ihren Datenbereich schützen und diesen Schutz vor dem Verkauf oder der Vermietung des Fahrtschreibers wieder beenden.
 
-a.
+###### Art. 17 Weitere Pflichten des Arbeitsgebers und der Führer und der Führerinnen[^97]
 
-die Daten aus dem Speicher des Fahrtschreibers auf ein externes Speichermedium heruntergeladen werden, und zwar:
-1. spätestens alle drei Monate, beginnend mit dem ersten Tag der Aufzeichnung,
-2. bevor ein Fahrzeug oder ein Fahrtschreiber an ein anderes Unternehmen
-vermietet oder verkauft wird, oder
-3. wenn der Fahrtschreiber nicht mehr korrekt funktioniert, die Daten aber
-noch heruntergeladen werden können;
+<sup>1</sup> Der Arbeitgeber muss dem Arbeitnehmer und der Arbeitnehmerin die Arbeit so zuteilen, dass er oder sie die Bestimmungen über die Arbeits‑, Lenk- und Ruhezeit einhalten kann. Der Arbeitnehmer oder die Arbeitnehmerin muss dem Arbeitgeber rechtzeitig melden, wenn die zugeteilte Arbeit zu einer Verletzung dieser Bestimmungen führen könnte.
 
-b.
+<sup>2</sup> Der Arbeitgeber muss dafür sorgen, dass der Arbeitnehmer oder die Arbeitnehmerin die Bestimmungen über die Arbeits‑, Lenk- und Ruhezeit einhält, die Kontrollmittel vorschriftsgemäss führt und sie ihm rechtzeitig abgibt.
 
-die Daten von der Fahrerkarte heruntergeladen werden, und zwar:
-1. wöchentlich,
-2. bei längerer Abwesenheit des Fahrers oder der Fahrerin spätestens alle
-21 Tage, beginnend mit dem ersten Tag der Aufzeichnung,
-3. bei Auflösung des Arbeitsverhältnisses des Arbeitnehmers oder der Arbeitnehmerin, oder
-4. vor Beginn der Fahrtätigkeit im Auftrag eines anderen Unternehmens
-und mit deren Fahrzeugen;
+<sup>3</sup> Der Arbeitgeber führt ein Verzeichnis, in dem die Namen der Führer und Führerinnen, deren Adresse, Geburtsdatum und allfällige Arbeitsbuch-Nummer eingetragen sind.
 
-c.
+<sup>3bis</sup> Der Arbeitgeber muss dafür sorgen, dass Personendaten der Führer und Führerinnen, die im Zusammenhang mit der Durchführung dieser Verordnung bei ihm anfallen, nur für die Zwecke dieser Verordnung verwendet und gegen unbefugten Zugriff geschützt werden.[^98]
 
-die Daten von der Unternehmenskarte spätestens alle drei Monate, beginnend mit dem ersten Tag der Aufzeichnung, heruntergeladen werden;
+<sup>4</sup> Der Lohn von Arbeitnehmern und Arbeitnehmerinnen darf nicht nach der zurückgelegten Fahrstrecke, der beförderten Gütermenge oder andern die Verkehrssicherheit beeinträchtigenden Leistungen berechnet werden.
 
-d.
+###### Art. 18 Auskunftspflicht
 
-die aus dem digitalen Fahrtschreiber, von der Fahrerkarte und von der Unternehmenskarte heruntergeladenen Daten in chronologischer Reihenfolge
-nach Fahrzeugnummer und Fahrer oder Fahrerin beziehungsweise nach Fahrer oder Fahrerin gespeichert werden;
+<sup>1</sup> Arbeitgeber sowie Führer und Führerinnen müssen der Vollzugsbehörde alle Auskünfte erteilen, die für die Anwendung der Verordnung und für die Kontrolle erforderlich sind.
 
-e.
+<sup>2</sup> Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen müssen der Vollzugsbehörde den Zutritt zum Betrieb und die nötigen Abklärungen gestatten.
 
-von allen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind;
+<sup>3</sup>
 
-f.
+Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen müssen am Geschäftssitz während drei Jahren nach Führer oder Führerin geordnet aufbewahren:[^99]
 
-die Aufstellung nach Artikel 16 Absatz 1 oder Absatz 2 vollständig erstellt
-wird;
+- a. die Einlageblätter des Fahrtschreibers (Art. 14);
+- b.[^100] alle aus dem Speicher des digitalen Fahrtschreibers und von den Fahrer- und Unternehmenskarten heruntergeladenen Daten und die jeweiligen Sicherungskopien (Art. 16*a*); die Aufbewahrungsfrist beginnt mit dem Zeitpunkt, an dem das Datenpaket heruntergeladen wird;
+- c.[^101] die Wochenblätter des Arbeitsbuches, gleichgestellte Nachweise und die ausgefüllten Arbeitsbücher (Art. 15);
+- d.[^102] die Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 16);
+- e.[^103] allfällige Befreiungsverfügungen (Art. 16 Abs. 6).
 
-g.
+<sup>4</sup> Zweigniederlassungen, die Fahrzeuge selbständig einsetzen, bewahren diese Dokumente und Daten an ihrem Sitz auf.[^104]
 
-sie vor der ersten Inbetriebnahme des Fahrtschreibers ihren Datenbereich
-schützen und diesen Schutz vor dem Verkauf oder der Vermietung des
-Fahrtschreibers wieder beenden.
+<sup>5</sup> Die Dokumente und Daten sind der Vollzugsbehörde auf Verlangen vorzuweisen oder in der von ihr verlangten Form einzusenden.[^105]
 
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
+<sup>6</sup> Auskünfte zu Statistik- oder Forschungszwecken richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^106] über den Datenschutz und der Verordnung vom 14. Juni 1993[^107] zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^108].[^109]
 
-19
+# 5. Abschnitt: Sonderbestimmungen
 
-822.221
-Art. 17
+###### Art. 19[^110] Lernende in der beruflichen Grundbildung <br>Strassentransportfachmann/Strassentransportfachfrau EFZ
 
-Arbeitnehmerschutz
+<sup>1</sup> Die Bestimmungen dieses Absatzes gelten nur für Lernende in der beruflichen Grundbildung Strassentransportfachmann/Strassentransportfachfrau EFZ (Art. 6 Abs. 2 VZV[^111]) bis zum vollendeten 18. Altersjahr. Deren Arbeitszeit darf neun Stunden je Tag nicht übersteigen; der obligatorische Schulunterricht gilt als Arbeitszeit. Die Arbeitszeit muss in die Zeit von 05.00 Uhr bis 22.00 Uhr fallen; die Kantone können im Interesse der beruflichen Ausbildung Ausnahmen bewilligen. Die tägliche Ruhezeit nach Artikel 9 Absatz 2 darf nicht verkürzt werden.
 
-Weitere Pflichten des Arbeitgebers und des Führers
+<sup>2</sup> Lernende sowie Ausbilder und Ausbilderinnen unterliegen den Kontrollvorschriften nach Art. 15.
 
-1 Der Arbeitgeber muss dem Arbeitnehmer und der Arbeitnehmerin die Arbeit so
+<sup>3</sup>
 
-zuteilen, dass er oder sie die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit
-einhalten kann. Der Arbeitnehmer oder die Arbeitnehmerin muss dem Arbeitgeber
-rechtzeitig melden, wenn die zugeteilte Arbeit zu einer Verletzung dieser Bestimmungen führen könnte.
-2 Der Arbeitgeber muss dafür sorgen, dass der Arbeitnehmer oder die Arbeitnehme-
+Bei Lernfahrten müssen die Ausbilder und Ausbilderinnen:
 
-rin die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit einhält, die Kontrollmittel vorschriftsgemäss führt und sie ihm rechtzeitig abgibt.
-3 Der Arbeitgeber führt ein Verzeichnis, in dem die Namen der Führer und Führe-
+- a. auf dem Einlageblatt des Fahrtschreibers neben dem Namen der Lernenden ihre Initialen eintragen;
+- b. ein eigenes Einlageblatt benützen; oder
+- c. ihre Fahrerkarte in den für den Beifahrer bestimmten Steckplatz des digitalen Fahrtschreibers einstecken.
 
-rinnen, deren Adresse, Geburtsdatum und allfällige Arbeitsbuch-Nummer eingetragen sind.
-4 Der Lohn von Arbeitnehmern und Arbeitnehmerinnen darf nicht nach der zurück-
+<sup>4</sup> Lernfahrten von Lernenden gelten auch für Ausbilder und Ausbilderinnen als Lenkzeit.
 
-gelegten Fahrstrecke, der beförderten Gütermenge oder andern die Verkehrssicherheit beeinträchtigenden Leistungen berechnet werden.
-Art. 18
+###### Art. 20 Führer und Führerinnen im Nebenberuf
 
-Auskunftspflicht
+<sup>1</sup> Führer und Führerinnen, deren berufliche Tätigkeit nur teilweise dieser Verordnung untersteht (Führer und Führerinnen im Nebenberuf), dürfen in ihrer gesamten beruflichen Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten.
 
-1 Arbeitgeber sowie Führer und Führerinnen müssen der Vollzugsbehörde alle Aus-
+<sup>2</sup> Der Arbeitgeber, der Führer oder Führerinnen im Nebenberuf einsetzt, muss sich vergewissern, dass der Arbeitnehmer oder die Arbeitnehmerin diese Grenzen nicht überschreitet.
 
-künfte erteilen, die für die Anwendung der Verordnung und für die Kontrolle erforderlich sind.
-2 Arbeitgeber
+<sup>3</sup> Die Vollzugsbehörde legt für Führer und Führerinnen im Nebenberuf, die neben ihrer Tätigkeit als Führer oder Führerin keine Erwerbstätigkeit als Arbeitnehmer oder Arbeitnehmerinnen ausüben, wie Landwirte, Studenten, Hausfrauen, eine Anzahl Stunden als Grundarbeitszeit fest, soweit sich dies wegen der Beanspruchung in ihrer Hauptbeschäftigung aufdrängt.
 
-sowie selbständigerwerbende Führer und Führerinnen müssen der
-Vollzugsbehörde den Zutritt zum Betrieb und die nötigen Abklärungen gestatten.
+# 6. Abschnitt: Strafbestimmungen und Strafverfolgung
 
-3 Arbeitgeber sowie selbständigerwerbende Führer und Führerinnen müssen am Ge-
+###### Art. 21 Strafbestimmungen
 
-schäftssitz während drei Jahren nach Führer oder Führerin geordnet aufbewahren:94
-a.
+<sup>1</sup> Wer die Bestimmungen über die Arbeitszeit, Lenkzeit, Bereitschaftszeit, Pausen und Ruhezeiten (Art. 5–11) verletzt, wird mit Busse bestraft.[^112]
 
-die Einlageblätter des Fahrtschreibers (Art. 14);
+<sup>2</sup>
 
-b.95 alle aus dem Speicher des digitalen Fahrtschreibers und von den Fahrer- und
-Unternehmenskarten heruntergeladenen Daten und die jeweiligen Sicherungskopien (Art. 16a); die Aufbewahrungsfrist beginnt mit dem Zeitpunkt,
-an dem das Datenpaket heruntergeladen wird;
-c.96 die Wochenblätter des Arbeitsbuches, gleichgestellte Nachweise und die
-ausgefüllten Arbeitsbücher (Art. 15);
-d.97 die Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 16);
-e.98 allfällige Befreiungsverfügungen (Art. 16 Abs. 6).
-94
-95
-96
-97
-98
+Mit Busse wird bestraft, wer die Kontrollbestimmungen (Art. 13–18) verletzt, insbesondere wer:[^113]
 
-20
+- a. die Kontrollmittel (Art. 13) nicht oder nicht vorschriftsgemäss führt, bedient, sie nicht benutzt oder sie beschädigt;
+- b. gegenüber der für die Fahrtschreiberkarten zuständigen Behörde falsche oder unvollständige Angaben zu seiner Person macht (Art. 13*a*–13*d*);
+- c.[^114] den Fahrtschreiber nicht in Betrieb hält, nicht richtig bedient, die Aufzeichnungen verfälscht oder die Reparatur des Fahrtschreibers nicht rechtzeitig durchführen lässt;
+- d. in Kontrolldokumenten und elektronischen Daten wahrheitswidrige oder unvollständige Angaben macht, die Lesbarkeit der Dokumente und Daten erschwert, ihren Inhalt verändert oder eine teilweise oder vollständige Datenlöschung herbeiführt;
+- e. eine defekte, gefälschte, ungültige oder keine Fahrtschreiberkarte für den digitalen Fahrtschreiber benutzt;
+- f. seine persönliche Fahrtschreiberkarte einer anderen Person zur Verfügung stellt oder eine Fahrtschreiberkarte benutzt, deren Inhaber oder Inhaberin er oder sie nicht ist;
+- g.[^115] …
+- h. das Gesamtsystem des digitalen Fahrtschreibers derart manipuliert, dass dieser falsche Daten liefert.[^116]
 
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
+<sup>3</sup> Wer die nach den Sonderbestimmungen (Art. 19 und 20) bestehenden Pflichten oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.[^117]
 
-Chauffeurverordnung
+<sup>4</sup> Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Führers oder einer Führerin veranlasst oder nicht nach seinen Möglichkeiten verhindert, untersteht der gleichen Strafandrohung wie der Führer oder die Führerin. Der Richter kann den Führer oder die Führerin milder bestrafen oder von einer Bestrafung absehen, wenn die Umstände es rechtfertigen.
 
-822.221
+###### Art. 22 Strafverfolgung
 
-4 Zweigniederlassungen, die Fahrzeuge selbständig einsetzen, bewahren diese Do-
+<sup>1</sup> Die Strafverfolgung ist Sache der Kantone. Neben dem Kanton, in dem die Widerhandlung begangen wurde, ist auch der Kanton zuständig, der sie feststellt.
 
-kumente und Daten an ihrem Sitz auf.99
-5 Die Dokumente und Daten sind der Vollzugsbehörde auf Verlangen vorzuweisen
+<sup>2</sup> Die Vollzugsbehörde des Kantons, in dem das Fahrzeug immatrikuliert ist, wird über die Strafverfolgung unterrichtet.
 
-oder in der von ihr verlangten Form einzusenden.100
-6 Auskünfte zu Statistik- oder Forschungszwecken richten sich nach den Bestim-
+# 7. Abschnitt: Vollzug
 
-mungen des Bundesgesetzes vom 19. Juni 1992101 über den Datenschutz und der
-Verordnung vom 14. Juni 1993102 zum Bundesgesetz über den Datenschutz sowie
-nach dem Bundesstatistikgesetz vom 9. Oktober 1992103.104
+###### Art. 23[^118] Aufgaben der Kantone
 
-5. Abschnitt: Sonderbestimmungen
-Art. 19105
+<sup>1</sup> Die Kantone vollziehen diese Verordnung und bezeichnen die für den Vollzug zuständigen Behörden sowie die für die Erteilung, den Entzug und die Ungültigerklärung der Kontrollkarten zuständigen Stellen.[^119]
 
-Lernende in der beruflichen Grundbildung
-Strassentransportfachmann/Strassentransportfachfrau EFZ
+<sup>2</sup> Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 2007[^120].[^121]
 
-1 Die Bestimmungen dieses Absatzes gelten nur für Lernende in der beruflichen
+<sup>3</sup> …[^122]
 
-Grundbildung Strassentransportfachmann/Strassentransportfachfrau EFZ (Art. 6
-Abs. 2 VZV106) bis zum vollendeten 18. Altersjahr. Deren Arbeitszeit darf neun
-Stunden je Tag nicht übersteigen; der obligatorische Schulunterricht gilt als Arbeitszeit. Die Arbeitszeit muss in die Zeit von 05.00 Uhr bis 22.00 Uhr fallen; die Kantone können im Interesse der beruflichen Ausbildung Ausnahmen bewilligen. Die
-tägliche Ruhezeit nach Artikel 9 Absatz 2 darf nicht verkürzt werden.
-2 Lernende sowie Ausbilder und Ausbilderinnen unterliegen den Kontrollvorschrif-
+<sup>4</sup> Die Vollzugsbehörden erstellen ein Verzeichnis der Betriebe, die im Kanton ihren Geschäftssitz oder eine Zweigniederlassung haben. Sie führen eine Liste der jedem Betrieb abgegebenen Arbeitsbücher.
 
-ten nach Art. 15.
-3 Bei Lernfahrten müssen die Ausbilder und Ausbilderinnen:
+###### Art. 24 Aufgaben des Bundes
 
-a.
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^123] kann generelle Weisungen für den Vollzug dieser Verordnung erlassen.
 
-auf dem Einlageblatt des Fahrtschreibers neben dem Namen der Lernenden
-ihre Initialen eintragen;
+<sup>2</sup> Das Bundesamt für Strassen[^124] kann im Einzelfall aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
 
-b.
+<sup>3</sup> Das Bundesamt für Strassen legt in Übereinstimmung mit den internationalen Vorschriften die Form und das Aussehen der Fahrtschreiberkarten fest und gibt sie heraus.[^125]
 
-ein eigenes Einlageblatt benützen; oder
+<sup>4</sup> Die Eidgenössische Zollverwaltung ist zuständig für die Erteilung, den Entzug und die Ungültigkeitserklärung der Werkstattkarten.[^126]
 
-c.
+<sup>5</sup> Das Bundesamt für Strassen ist zuständig für die Erteilung, den Entzug und die Ungültigkeitserklärung der Fahrer- und Unternehmenskarten.[^127]
 
-ihre Fahrerkarte in den für den Beifahrer bestimmten Steckplatz des digitalen Fahrtschreibers einstecken.
+# 8. Abschnitt: Übergangsbestimmungen[^128]
 
-4 Lernfahrten
+###### Art. 25[^129]
 
-von Lernenden gelten auch für Ausbilder und Ausbilderinnen als
+Kontrollkarten, die vor dem 15. März 2019 ausgestellt wurden, behalten ihre Gültigkeitsdauer von fünf Jahren.
 
-Lenkzeit.
+###### Art. 26−28[^130]
 
-99
-100
-101
-102
-103
-104
-105
-106
+# 9. Abschnitt: Inkrafttreten
 
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-SR 235.1
-SR 235.11
-SR 431.01
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015
-(AS 2015 1089).
-SR 741.51
+###### Art. 29
 
-21
-
-822.221
-Art. 20
-
-Arbeitnehmerschutz
-
-Führer und Führerinnen im Nebenberuf
-
-1 Führer und Führerinnen, deren berufliche Tätigkeit nur teilweise dieser Verord-
-
-nung untersteht (Führer und Führerinnen im Nebenberuf), dürfen in ihrer gesamten
-beruflichen Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten.
-2 Der Arbeitgeber, der Führer oder Führerinnen im Nebenberuf einsetzt, muss sich
-
-vergewissern, dass der Arbeitnehmer oder die Arbeitnehmerin diese Grenzen nicht
-überschreitet.
-3 Die Vollzugsbehörde legt für Führer und Führerinnen im Nebenberuf, die neben
-
-ihrer Tätigkeit als Führer oder Führerin keine Erwerbstätigkeit als Arbeitnehmer
-oder Arbeitnehmerinnen ausüben, wie Landwirte, Studenten, Hausfrauen, eine
-Anzahl Stunden als Grundarbeitszeit fest, soweit sich dies wegen der Beanspruchung in ihrer Hauptbeschäftigung aufdrängt.
-
-6. Abschnitt: Strafbestimmungen und Strafverfolgung
-Art. 21
-
-Strafbestimmungen
-
-1 Wer die Bestimmungen über die Arbeitszeit, Lenkzeit, Bereitschaftszeit, Pausen
-
-und Ruhezeiten (Art. 5–11) verletzt, wird mit Busse bestraft.107
-2 Mit Busse wird bestraft, wer die Kontrollbestimmungen (Art. 13–18) verletzt,
-insbesondere wer:108
-
-107
-108
-
-22
-
-a.
-
-die Kontrollmittel (Art. 13) nicht oder nicht vorschriftsgemäss führt, bedient,
-sie nicht benutzt oder sie beschädigt;
-
-b.
-
-gegenüber der für die Fahrtschreiberkarten zuständigen Behörde falsche oder
-unvollständige Angaben zu seiner Person macht (Art. 13a–13d);
-
-c.
-
-den Fahrtschreiber nicht in Betrieb hält, nicht richtig bedient oder die Aufzeichnungen verfälscht;
-
-d.
-
-in Kontrolldokumenten und elektronischen Daten wahrheitswidrige oder unvollständige Angaben macht, die Lesbarkeit der Dokumente und Daten erschwert, ihren Inhalt verändert oder eine teilweise oder vollständige Datenlöschung herbeiführt;
-
-e.
-
-eine defekte, gefälschte, ungültige oder keine Fahrtschreiberkarte für den digitalen Fahrtschreiber benutzt;
-
-f.
-
-seine persönliche Fahrtschreiberkarte einer anderen Person zur Verfügung
-stellt oder eine Fahrtschreiberkarte benutzt, deren Inhaber oder Inhaberin er
-oder sie nicht ist;
-
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2191).
-
-Chauffeurverordnung
-
-822.221
-
-g.109 …
-h.
-
-das Gesamtsystem des digitalen Fahrtschreibers derart manipuliert, dass dieser falsche Daten liefert.110
-
-3 Wer die nach den Sonderbestimmungen (Art. 19 und 20) bestehenden Pflichten
-
-oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.111
-4 Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Füh-
-
-rers oder einer Führerin veranlasst oder nicht nach seinen Möglichkeiten verhindert,
-untersteht der gleichen Strafandrohung wie der Führer oder die Führerin. Der Richter kann den Führer oder die Führerin milder bestrafen oder von einer Bestrafung
-absehen, wenn die Umstände es rechtfertigen.
-Art. 22
-
-Strafverfolgung
-
-1 Die Strafverfolgung ist Sache der Kantone. Neben dem Kanton, in dem die Wider-
-
-handlung begangen wurde, ist auch der Kanton zuständig, der sie feststellt.
-2 Die Vollzugsbehörde des Kantons, in dem das Fahrzeug immatrikuliert ist, wird
-
-über die Strafverfolgung unterrichtet.
-
-7. Abschnitt: Vollzug
-Art. 23112
-
-Aufgaben der Kantone
-
-1 Die Kantone vollziehen diese Verordnung und bezeichnen die für den Vollzug
-
-zuständigen Behörden sowie die für die Erteilung, den Entzug und die Ungültigerklärung der Kontrollkarten zuständigen Stellen.113
-2 Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben
-
-richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 2007114.115
-3 …116
-
-109
-110
-111
-112
-113
-114
-115
-116
-
-Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 2191).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2191).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-SR 741.013
-Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 2191).
-Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 2191).
-
-23
-
-822.221
-
-Arbeitnehmerschutz
-
-4 Die Vollzugsbehörden erstellen ein Verzeichnis der Betriebe, die im Kanton ihren
-
-Geschäftssitz oder eine Zweigniederlassung haben. Sie führen eine Liste der jedem
-Betrieb abgegebenen Arbeitsbücher.
-Art. 24
-
-Aufgaben des Bundes
-
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion117 kann generelle Weisungen für den Vollzug dieser Verordnung erlassen.
-2 Das Bundesamt für Strassen118 kann im Einzelfall aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
-3 Das
-
-Bundesamt für Strassen legt in Übereinstimmung mit den internationalen
-Vorschriften die Form und das Aussehen der Fahrtschreiberkarten fest und gibt sie
-heraus.119
-
-4 Die Eidgenössische Zollverwaltung ist zuständig für die Erteilung, den Entzug und
-
-die Ungültigkeitserklärung der Werkstattkarten.120
-5 Das Bundesamt für Strassen ist zuständig für die Erteilung, den Entzug und die
-
-Ungültigkeitserklärung der Fahrer- und Unternehmenskarten.121
-
-8. Abschnitt: Übergangsbestimmungen122
-Art. 25123
-1 Bis zum 31. Dezember 2013 kann die Ruhezeit nach Artikel 11a auch dann ver-
-
-schoben werden, wenn das Fahrzeug mit einem analogen Fahrtschreiber ausgerüstet
-ist.
-2 Bis zum 31. Dezember 2013 muss die Lenkzeit nach Artikel 11a bei Fahrten
-zwischen 22.00 Uhr und 06.00 Uhr nicht auf drei Stunden verkürzt werden.
-
-117
-118
-119
-120
-121
-122
-123
-
-24
-
-Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 1796).
-Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 1796).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
-Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 3905).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3239).
-
-Chauffeurverordnung
-
-822.221
-
-Art. 2628124
-
-9. Abschnitt: Inkrafttreten
-Art. 29
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-124
-
-Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006
-(AS 2006 1689).
-
-25
-
-822.221
-
-26
-
-Arbeitnehmerschutz
+[^1]: SR 741.01
+[^2]: SR 822.11
+[^3]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2012 (AS 2010 3239 5087).
+[^4]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^5]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^6]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^7]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^8]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^9]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^10]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^11]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^12]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^13]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
+[^14]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^15]: Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3324).
+[^16]: Fassung gemäss Anhang Ziff. II 7 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen, in Kraft seit 1. März 2005 (AS 2005 1167).
+[^17]: SR 514.31
+[^18]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^19]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^20]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^21]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^22]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^23]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^24]: SR 741.31
+[^25]: SR 741.51
+[^26]: SR 822.222
+[^27]: Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003 (AS 2002 3324).
+[^28]: SR 822.21
+[^29]: Eingefügt durch Anhang 1 Ziff. 4 der V vom 2. Sept. 1998 (AS 1998 2352). Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3239).
+[^30]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^31]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^32]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^33]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^34]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^35]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^36]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^37]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^38]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^39]: Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3239).
+[^40]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^41]: Die Berichtigung vom 7. Febr. 2017 betrifft nur den französischen Text (AS 2017 511).
+[^42]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^43]: SR 745.11
+[^44]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^45]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^46]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^47]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^48]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^49]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^50]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^51]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^52]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^53]: SR 741.51
+[^54]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2191).
+[^55]: SR 741.58
+[^56]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^57]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^58]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^59]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^60]: SR 741.41
+[^61]: Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Strassenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Strassenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr, Fassung gemäss ABl. L 60 vom 28.2.2014, S. 1.
+[^62]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^63]: SR 741.58
+[^64]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^65]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^66]: SR 741.58
+[^67]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^68]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^69]: SR 741.58
+[^70]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^71]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^72]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^73]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^74]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^75]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^76]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^77]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^78]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^79]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
+[^80]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
+[^81]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^82]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^83]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^84]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^85]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^86]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^87]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^88]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^89]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^90]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^91]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^92]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^93]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^94]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^95]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^96]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^97]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^98]: Eingefügt durch Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^99]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^100]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^101]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^102]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^103]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^104]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^105]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^106]: SR 235.1
+[^107]: SR 235.11
+[^108]: SR 431.01
+[^109]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^110]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
+[^111]: SR 741.51
+[^112]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^113]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2191).
+[^114]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^115]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2191).
+[^116]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^117]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2191).
+[^118]: Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^119]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^120]: SR 741.013
+[^121]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2191).
+[^122]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2191).
+[^123]: Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS 1998 1796).
+[^124]: Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS 1998 1796).
+[^125]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^126]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
+[^127]: Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
+[^128]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3239).
+[^129]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 335).
+[^130]: Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006 (AS 2006 1689).
