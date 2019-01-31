@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Verordnung des ASTRA vom 22. Mai 2008 zur Strassenverkehrskontrollverordnung (VSKV-ASTRA)"
 short: "VSKV-ASTRA"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20161001-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ zur Strassenverkehrskontrollverordnung
 741.013.1
 
 (VSKV-ASTRA)
-vom 22. Mai 2008 (Stand am 1. Oktober 2016)
+vom 22. Mai 2008 (Stand am 1. Februar 2019)
 
 Das Bundesamt für Strassen (ASTRA),
-im Einvernehmen mit der Oberzolldirektion, dem Eidgenössischen Institut für
-Metrologie1 und dem Bundesamt für Verkehr,
+im Einvernehmen mit der Eidgenössischen Zollverwaltung, dem Eidgenössischen
+Institut für Metrologie und dem Bundesamt für Verkehr,
 gestützt auf die Artikel 4 Absatz 5, 9 Absätze 2 und 3, 11 Absatz 3, 13 Absatz 3,
 15 Absatz 1, 18, 24 Absatz 4, 26 Absatz 5, 44 Absatz 2 sowie 45 Absatz 3
-der Strassenverkehrskontrollverordnung vom 28. März 20072 (SKV),
+der Strassenverkehrskontrollverordnung vom 28. März 20071 (SKV),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -64,10 +64,10 @@ Rahmen von Strassenverkehrskontrollen für die amtliche Feststellung von Sachver
 
 AS 2008 2447
 1
-Ausdruck gemäss Ziff. I der V des ASTRA vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6801). Die Änderung wurde im ganzen Text vorgenommen.
-2
 SR 741.013
+2
+Fassung gemäss Ziff. I der V des ASTRA vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 241).
 
 1
 
@@ -244,19 +244,18 @@ bei Geschwindigkeitsermittlungen auf der Basis eines zugelassenen Abstandsmessve
 2 Bei
 
 Aufzeichnungen von Fahrt- und Restwegschreibern sowie Datenaufzeichnungsgeräten sind von der aufgezeichneten Geschwindigkeit abzuziehen:
-a.
+a.10 10 km/h bei analogen Fahrtschreibern (Art. 100 Abs. 4 der Verordnung vom
+19. Juni 199511 über die technischen Anforderungen an Strassenfahrzeuge,
+VTS) und bei analogen Restwegschreibern;
 
 6
 7
 8
 9
 10
+11
 
 4
-
-10 km/h bei analogen Fahrtschreibern (Art. 100 Abs. 1 Bst. b der V vom
-19. Juni 199510 über die technischen Anforderungen an Strassenfahrzeuge,
-VTS) und bei analogen Restwegschreibern;
 
 Fassung gemäss Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4675).
@@ -266,17 +265,16 @@ Eingefügt durch Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan.
 (AS 2013 4675).
 Eingefügt durch Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4675).
+Fassung gemäss Ziff. I der V des ASTRA vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 241).
 SR 741.41
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
 741.013.1
 
-b.
-
-6 km/h bei digitalen Fahrtschreibern (Art. 100 Abs. 1 Bst. a VTS) und bei
+b.12 6 km/h bei digitalen Fahrtschreibern (Art. 100 Abs. 2 und 3 VTS) und bei
 digitalen Restwegschreibern;
-
 c.
 
 14 km/h bei Datenaufzeichnungsgeräten (Art. 102 VTS).
@@ -312,6 +310,9 @@ handlungen gegen das Haltegebot durch Lichtsignale.
 Art. 11
 Die für die Kontrolle der Arbeits-, Lenk- und Ruhezeit verwendete Kontrollsoftware
 muss mindestens folgenden Anforderungen genügen:
+
+12
+
 a.
 
 Auslesen der Daten aus der Fahrerkarte ohne digitalen Fahrtschreiber;
@@ -337,16 +338,19 @@ f.
 
 Auswerten der Geschwindigkeit und der Wegstrecke;
 
-g.
-
-Auswerten der Daten aus dem Fahrtschreiber, den Einlageblättern und den
-Fahrerkarten;
+Fassung gemäss Ziff. I der V des ASTRA vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 241).
 
 5
 
 741.013.1
 
 Strassenverkehr
+
+g.
+
+Auswerten der Daten aus dem Fahrtschreiber, den Einlageblättern und den
+Fahrerkarten;
 
 h.
 
@@ -451,23 +455,23 @@ c.
 10 cm betreffend die Länge.
 
 6. Kapitel: Kontrolle der Fahrfähigkeit
-1. Abschnitt: Atemalkoholmessungen11
-Art. 17 und 1812
-Art. 1913
+1. Abschnitt: Atemalkoholmessungen13
+Art. 17 und 1814
+Art. 1915
 
 Bedienungsanleitung
 
 Atemalkoholtestgeräte und Atemalkoholmessgeräte müssen nach der Bedienungsanleitung des Herstellers verwendet werden.
-Art. 2014
+Art. 2016
 
 Sicherheitsabzug
 
 Von den durch Atemalkoholtestgeräte und Atemalkoholmessgeräte angezeigten
 Messwerten dürfen keine Abzüge vorgenommen werden.
-11
-12
 13
 14
+15
+16
 
 Ausdruck gemäss Ziff. I der V des ASTRA vom 30. Juli 2015, in Kraft seit 1. Okt. 2016
 (AS 2015 2591). Diese Anpassung wurde im ganzen Text berücksichtigt.
@@ -481,7 +485,7 @@ Fassung gemäss Ziff. I der V des ASTRA vom 30. Juli 2015, in Kraft seit 1. Okt.
 7
 
 741.013.1
-Art. 2115
+Art. 2117
 
 Strassenverkehr
 
@@ -489,7 +493,7 @@ Gerätestörung
 
 Bei Gerätestörungen oder Zweifeln an der Messgenauigkeit dürfen Atemalkoholtestgeräte und Atemalkoholmessgeräte erst wieder verwendet werden, nachdem sie
 folgenden Verfahren zur Erhaltung der Messbeständigkeit nach der Verordnung des
-EJPD vom 30. Januar 201516 über Atemalkoholmessmittel (AAMV) unterzogen
+EJPD vom 30. Januar 201518 über Atemalkoholmessmittel (AAMV) unterzogen
 wurden:
 a.
 
@@ -537,8 +541,8 @@ Gegenexpertise
 
 muss sie das damit beauftragte Laboratorium darauf hinweisen, dass es eine Gegenexpertise durchzuführen hat.
 
-15
-16
+17
+18
 
 8
 
@@ -584,12 +588,12 @@ rungsfristen verlangen.
 
 3. Abschnitt: Protokollierung, Nachtrunk
 Art. 26
-1 Die Durchführung der Atemalkoholprobe17, die Sicherstellung von Urin, die Fest-
+1 Die Durchführung der Atemalkoholprobe19, die Sicherstellung von Urin, die Fest-
 
 stellungen der Kontrollbehörde, die Anerkennung der Atemalkoholmessungen sowie
 der Auftrag zur Blutentnahme und Sicherstellung von Urin oder die Bestätigung des
 Auftrags (Art. 13 Abs. 3 SKV) sind in einem Protokoll nach Anhang 2 festzuhalten.
-1bis Bei einer Atemalkoholprobe mit einem Atemalkoholmessgerät ist sicherzustellen, dass die Messung der kontrollierten Person zugeordnet werden kann.18
+1bis Bei einer Atemalkoholprobe mit einem Atemalkoholmessgerät ist sicherzustellen, dass die Messung der kontrollierten Person zugeordnet werden kann.20
 2 Macht die betroffene Person geltend, nach dem Ereignis Alkohol konsumiert zu
 
 haben (Nachtrunk), so ist sie eingehend über die Art der Getränke, die Menge und
@@ -597,8 +601,8 @@ den Zeitpunkt der Konsumation zu befragen. Allfällige Beweismittel sind sicherz
 3 Das Protokoll der ärztlichen Untersuchung nach Artikel 15 Absatz 1 SKV richtet
 
 sich nach Anhang 3.
-17
-18
+19
+20
 
 Ausdruck gemäss Ziff. I der V des ASTRA vom 30. Juli 2015, in Kraft seit 1. Okt. 2016
 (AS 2015 2591).
@@ -728,11 +732,11 @@ Räumlichkeiten, Geräten, Akten und Journalen gewähren und Auskunft über die
 Methoden, die Geräte und die internen Qualitätsmassnahmen geben.
 4 Ist ein Laboratorium von der schweizerischen Akkreditierungsstelle nach Artikel 5
 
-der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199619 akkreditiert, so werden keine Audits nach Absatz 1 durchgeführt. Das Laboratorium muss
+der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199621 akkreditiert, so werden keine Audits nach Absatz 1 durchgeführt. Das Laboratorium muss
 jedoch nach jedem Audit eine Checkliste gemäss den Weisungen des ASTRA einreichen. Vorbehalten bleiben vom ASTRA veranlasste Audits bei Anzeichen von
 Unregelmässigkeiten.
 
-19
+21
 
 SR 946.512
 
@@ -745,7 +749,7 @@ Strassenverkehr
 6. Abschnitt: Nachweis von Betäubungsmitteln
 Art. 34
 Die Betäubungsmittel nach Artikel 2 Absatz 2 der Verkehrsregelnverordnung vom
-13. November 196220 gelten als nachgewiesen, wenn die Messwerte im Blut die
+13. November 196222 gelten als nachgewiesen, wenn die Messwerte im Blut die
 folgenden Grenzwerte erreichen oder überschreiten:
 a.
 
@@ -822,7 +826,7 @@ Zeitpunkt der Meldungen an das ASTRA
 1 Die Kantone übermitteln an die zentrale Datenbank des ASTRA (Art. 47 Abs. 1
 
 SKV):
-20
+22
 
 12
 
@@ -853,25 +857,25 @@ Bei Verstössen gegen die Vorschriften über die Personenbeförderung und die Zu
 Bundesamt für Verkehr zur Verfügung gestellten Formulare. In den übrigen Fällen
 ist dem Bundesamt für Verkehr eine Kopie des Anzeigerapportes an die Untersuchungsbehörden zuzustellen.
 
-9. Kapitel: Schlussbestimmungen21
-Art. 38a22
+9. Kapitel: Schlussbestimmungen23
+Art. 38a24
 
 Übergangsbestimmung zur Änderung vom 7. November 2011
 
-Atemalkoholtestgeräte, die nach der AAMV23 bis zum 31. Dezember 2012 nach
+Atemalkoholtestgeräte, die nach der AAMV25 bis zum 31. Dezember 2012 nach
 bisherigem Recht in Verkehr gebracht werden dürfen, müssen die Anforderungen
-nach Artikel 17 Absätze 2 und 3 des bisherigen Rechts24 erfüllen.
+nach Artikel 17 Absätze 2 und 3 des bisherigen Rechts26 erfüllen.
 Art. 39
 
-Inkrafttreten25
+Inkrafttreten27
 
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
-21
-22
 23
 24
 25
+26
+27
 
 Fassung gemäss Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5645).
@@ -888,7 +892,7 @@ Eingefügt durch Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan.
 
 Strassenverkehr
 
-Anhang 126
+Anhang 128
 (Art. 8 Abs. 1 Bst. h)
 
 Sicherheitsabzug bei Nachfahrkontrollen
@@ -969,23 +973,21 @@ Abstand variabel.
 
 6
 
-*
-
-Bei einer ermittelten Geschwindigkeit bis 100 km/h erfolgt der Sicherheitsabzug in km/h,
+* Bei einer ermittelten Geschwindigkeit bis 100 km/h erfolgt der Sicherheitsabzug in km/h,
 bei einer ermittelten Geschwindigkeit über 100 km/h in Prozent.
 
-26
+28
+
+14
 
 Fassung gemäss Ziff. II Abs. 1 der V des ASTRA vom 3. Dez. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4675).
-
-14
 
 741.013.1
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
-Anhang 227
+Anhang 229
 (Art. 22 Abs. 1 und 26 Abs. 1)
 
 Protokoll bei Verdacht auf Fahrunfähigkeit
@@ -1069,13 +1071,9 @@ Trink-Ende bei Alkohol
 Nach dem Ereignis
 Was/wie viel?
 
-43
-
-27
+29
 
 Trink-Ende bei Alkohol
-
-Angaben der Person zu allfälligem Nachtrunk
 
 Bereinigt gemäss Ziff. II der V des ASTRA vom 7. Nov. 2011 (AS 2011 5645),
 Ziff. II Abs. 2 der V des ASTRA vom 3. Dez. 2013 (AS 2013 4675), der am
@@ -1087,9 +1085,13 @@ und Ziff. I und II der V des ASTRA vom 30. Juli 2015, in Kraft seit 1. Okt. 2016
 
 741.013.1
 
-5
-
 Strassenverkehr
+
+43
+
+Angaben der Person zu allfälligem Nachtrunk
+
+5
 
 Angaben der Person zum Schlaf
 Letztmals geschlafen am
@@ -1162,25 +1164,27 @@ Absatz 1 VRV untersteht: einen Wert von 0,05 oder mehr, aber weniger als
 c. wenn sie ein motorloses Fahrzeug oder ein Motorfahrrad geführt hat:
 einen Wert von 0,25 oder mehr, aber weniger als 0,55 mg/l.
 
-Aufklärung über die Folgen der Anerkennung:
-Die Anerkennung des tieferen Messwerts hat beweisrechtliche Folgen.
-Gestützt auf die Feststellung der Atemalkoholkonzentration werden mass16
+16
 
 741.013.1
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
-nahmerechtliche (Führerausweisentzug, Verwarnung oder Fahrverbot) und
+Aufklärung über die Folgen der Anerkennung:
+Die Anerkennung des tieferen Messwerts hat beweisrechtliche Folgen.
+Gestützt auf die Feststellung der Atemalkoholkonzentration werden massnahmerechtliche (Führerausweisentzug, Verwarnung oder Fahrverbot) und
 strafrechtliche (Busse) Verfahren eingeleitet.
 Anerkennung:
+Atemalkoholmessung
+anerkannt
 
 10.2
 
-□
-
-□
-
 Ja
+
+□
+
+□
 
 Ort, Datum:
 
@@ -1201,15 +1205,12 @@ Messung: ……………… mg/l
 
 Nein
 
-Atemalkoholmessung
-anerkannt
-
 Datum und Zeit: ………………
 
 Betäubungsmittelvortest
-nein
-
 ja
+
+nein
 
 Zeit:
 
@@ -1252,24 +1253,26 @@ negativ
 Benzodiazepine:
 Barbiturate:
 Datum:
-13
 
 Unterschrift des Protokollführers/der Protokollführerin
 (Kontrollbehörde):
+
+17
+
+741.013.1
+
+13
+
+Strassenverkehr
 
 Auftragsbestätigung/Auftragserteilung zur
 Blutentnahme/Urinasservierung und Untersuchung auf:
 Alkohol
 Betäubungsmittel
-17
-
-741.013.1
-
-Strassenverkehr
-
 Arzneimittel
 Die Ärztin/der Arzt wurde von … beauftragt, gestützt auf Artikel 12 der
 Strassenverkehrskontrollverordnung vom 28. März 2007 (SKV) eine Blutprobe/Urinprobe zu entnehmen.
+
 14
 
 Zusätzliche Auswertung durch das vom ASTRA anerkannte
@@ -1454,9 +1457,11 @@ Angaben der Person zu Art, Menge, Zeit der letzten Nahrungsaufnahme
 Unterschrift der Hilfsperson:
 
 8
-81
 
 Untersuchungsbefunde
+
+81
+
 Orientierung (zeitlich, örtlich):
 erhalten
 
@@ -1470,6 +1475,8 @@ Haut:
 frische Einstiche
 
 83
+
+20
 
 gerötet
 
@@ -1503,7 +1510,11 @@ ja; Symptome:
 Augen:
 Ungestörte Folgebewegung
 
+ja
+
 nein
+
+Drehnystagmus
 
 ja
 
@@ -1532,12 +1543,6 @@ unauffällig
 gerötet
 
 glänzend
-
-Drehnystagmus
-
-20
-
-ja
 
 741.013.1
 
@@ -1658,18 +1663,17 @@ verweigert
 
 Gesamtbeurteilung
 Eine Beeinträchtigung ist aufgrund der erhobenen Befunde
+nicht merkbar
+
+leicht
+
+ausgeprägt
 
 21
 
 741.013.1
 
-nicht merkbar
-
 Strassenverkehr
-
-leicht
-
-ausgeprägt
 
 16
 
@@ -1681,10 +1685,9 @@ Auftraggeber/in (Kontrollbehörde/Untersuchungsrichter/in)
 
 18
 
-Dauer der Untersuchung
-
 19
 
+Dauer der Untersuchung
 Von:
 
 Bis:
@@ -1706,7 +1709,7 @@ Kopie an das mit der Blut-/Urinuntersuchung beauftragte Laboratorium
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
-Anhang 428
+Anhang 430
 (Art. 35)
 
 Prüfbericht über die Kontrolle des technischen Zustands
@@ -1761,10 +1764,6 @@ Sattelschlepper über 12 t
 
 Transportunternehmen, Adresse:
 
-7a.
-
-Nummer der Transportlizenz:
-
 1
 
 Lastwagen» sind schwere Motorwagen (über 3,50 t) zum Sachentransport (Klassen N2
@@ -1796,7 +1795,7 @@ neun Sitzplätzen einschliesslich Führer oder Führerin (Klasse M2 über 3,50 t
 6
 7
 
-28
+30
 
 Bereinigt gemäss Ziff. II Abs. 2 der V des ASTRA vom 3. Dez. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4675).
@@ -1806,6 +1805,10 @@ Bereinigt gemäss Ziff. II Abs. 2 der V des ASTRA vom 3. Dez. 2013, in Kraft sei
 741.013.1
 
 Strassenverkehr
+
+7a.
+
+Nummer der Transportlizenz:
 
 8.
 
@@ -1994,10 +1997,7 @@ geprüft/codiert2, 3:
 25. UN-Nr. und Gefahrzettel am
  kontrolliert
 Versandstück:
-26. Grosszettel (Placards) auf
- kontrolliert
 
- Anzeige  nicht anwendbar
  Anzeige  nicht anwendbar
  Anzeige  nicht anwendbar
  Anzeige  nicht anwendbar
@@ -2010,11 +2010,17 @@ Versandstück:
 25
 
 741.013.1
+
+26. Grosszettel (Placards) auf
 Tank/Fahrzeug:
 27. Kennzeichnung Beförderungseinheit (orangefarbene
 Tafel/erwärmter Zustand):
 
 Strassenverkehr
+
+ kontrolliert
+
+ Anzeige  nicht anwendbar
 
  kontrolliert  OBV  Anzeige  nicht anwendbar
 
@@ -2027,8 +2033,8 @@ Ausrüstung
  Anzeige  nicht anwendbar
 29. Zusatzausrüstung gemäss
 Sondervorschrift:
-30. Ausrüstung gemäss schriftlichen  kontrolliert
  Anzeige  nicht anwendbar
+30. Ausrüstung gemäss schriftlichen  kontrolliert
 Weisungen:
 31. Feuerlöscher:
  kontrolliert  OBV  Anzeige  nicht anwendbar
@@ -2047,16 +2053,16 @@ SDR-Bestimmungen
 Zusätzliche Angaben
 35. Gegebenenfalls schwerwiegendste Gefahrenkategorie  Kat. I  Kat. II  Kat. III
 der festgestellten Verstösse:
- Sonstige
 36. Ahndung der festgestellten
  Verwarnung
  Geldbusse
+ Sonstige
+Verstösse:
 (OBV)
 (Verzeigung)
-Verstösse:
-37. Stillgelegt:
  Ja
  Nein
+37. Stillgelegt:
 38. Bemerkungen:
 39. Uhrzeit/Kontrollende:
 40. Kontrollbehörde/Prüfer/in:
