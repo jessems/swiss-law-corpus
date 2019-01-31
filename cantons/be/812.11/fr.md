@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105569/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/105574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les soins hospitaliers (LSH)
-du 13.06.2013 (état au 01.01.2017)
+du 13.06.2013 (état au 01.02.2019)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 41 de la Constitution cantonale 1), vu la loi fédérale du
@@ -1566,8 +1566,12 @@ patients et les patientes
 Art. 117
 1
 Le rapport juridique établi, dans le cadre de l’assurance obligatoire des soins,
-entre les hôpitaux et les maisons de naissance répertoriés ainsi que les services de sauvetage situés dans le canton de Berne d’une part, et les patients et
-les patientes d’autre part, se fonde sur un contrat de droit public.
+entre les hôpitaux et les maisons de naissance répertoriés situés dans le canton de Berne ainsi que les services de sauvetage autorisés à pratiquer dans le
+canton de Berne d’une part, et les patients et les patientes d’autre part, se
+fonde sur un contrat de droit public. *
+2
+
+Les prétentions découlant d’un tel contrat de droit public font l’objet d’une action devant le tribunal régional. La procédure est régie par le code de procédure civile du 19 décembre 2008 (CPC)2). *
 
 7 Surveillance et autorisation d’exploiter
 Art. 118
@@ -1575,20 +1579,22 @@ Surveillance
 1
 Quiconque fournit des prestations dans le champ d’application de la présente
 loi est soumis à la surveillance du canton.
-2
-
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale vérifie périodiquement si les fournisseurs de prestations remplissent les
-conditions légales pour exercer leur activité.
 
 1)
+2)
 
 RSB 152.01
+RS 272
 
 812.11
 
 32
 
+2
+
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale vérifie périodiquement si les fournisseurs de prestations remplissent les
+conditions légales pour exercer leur activité.
 Art. 119
 Autorisation d’exploiter
 1
@@ -1625,32 +1631,29 @@ sociale délivre l’autorisation d’exploiter le service de sauvetage lorsque 
 a
 b
 c
+d
+e
+f
+g
 
 d’une direction pour l’exploitation et d’une direction médicale,
 du personnel qualifié nécessaire,
 des moyens de sauvetage terrestres ou aériens, des installations et des
 équipements ainsi que des ressources matérielles nécessaires à l’exploitation,
-d
 d’un raccordement à la centrale d’appels sanitaires urgents,
-e
 d’un programme d’exploitation décrivant son offre,
-f
 d’un système approprié d’assurance de la qualité et
-g
 d’une assurance responsabilité civile professionnelle suffisante.
-2
-Si le fournisseur de prestations est titulaire d’une autorisation d’exploiter d’un
-autre canton, celle-ci est reconnue selon les dispositions de la loi fédérale du 6
-octobre 1995 sur le marché intérieur (LMI)1).
-
-1)
-
-RS 943.02
 
 33
 
 812.11
 
+2
+
+Si le fournisseur de prestations est titulaire d’une autorisation d’exploiter d’un
+autre canton, celle-ci est reconnue selon les dispositions de la loi fédérale du 6
+octobre 1995 sur le marché intérieur (LMI)1).
 Art. 122
 Restrictions à l’autorisation d’exploiter
 1
@@ -1689,15 +1692,19 @@ Surveillance par des tiers
 Dans le cadre de sa mission de surveillance, le service compétent de la Direction de la santé publique et de la prévoyance sociale peut mandater des
 tiers pour effectuer des contrôles auprès des fournisseurs de prestations et
 pour lui rendre rapport.
-Art. 126
-Prescription
-1
-La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service compétent de la Direction de la santé publique et de la prévoyance sociale a eu connaissance des faits déterminants.
+
+1)
+
+RS 943.02
 
 812.11
 
 34
 
+Art. 126
+Prescription
+1
+La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service compétent de la Direction de la santé publique et de la prévoyance sociale a eu connaissance des faits déterminants.
 2
 
 Le délai de prescription est interrompu par tout acte d’instruction ou de procédure que le service compétent de la Direction de la santé publique et de la prévoyance sociale, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits déterminants.
@@ -1836,17 +1843,14 @@ Les autorités judiciaires et administratives annoncent sans retard au service
 compétent de la Direction de la santé publique et de la prévoyance sociale les
 faits susceptibles de constituer une violation du devoir de diligence lié à l’entreprise.
 
-10 Dispositions pénales
-Art. 133
-
-Indications fausses
-
 37
 
 812.11
 
+10 Dispositions pénales
+Art. 133
+Indications fausses
 1
-
 Quiconque aura sciemment fourni des indications fausses sur des faits essentiels ou caché de tels faits dans l’intention d’obtenir une autorisation d’exploiter, d’empêcher qu’il lui soit apporté des restrictions ou d’éviter son retrait
 sera puni d’une amende de 100'000 francs au plus.
 Art. 134
@@ -1878,7 +1882,8 @@ et la juridiction administratives (LPJA)1).
 2
 
 Le Tribunal administratif connaît en instance cantonale unique des actions
-portant sur les contrats de droit public selon la présente loi.
+portant sur les contrats de droit public selon la présente loi, sous réserve de
+l’article 117. *
 
 1)
 
@@ -2261,6 +2266,9 @@ Décision
 09.09.2015
 09.09.2015
 09.09.2015
+13.06.2018
+13.06.2018
+13.06.2018
 
 Entrée en vigueur
 01.01.2014
@@ -2270,6 +2278,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2019
+01.02.2019
+01.02.2019
 
 Elément
 
@@ -2284,6 +2295,9 @@ Art. 9 al. 1, b
 Art. 9 al. 1, c
 Art. 9 al. 1, d
 Art. 9 al. 1, e
+Art. 117 al. 1
+Art. 117 al. 2
+Art. 137 al. 2
 
 première version
 modifié
@@ -2292,6 +2306,9 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+introduit
+modifié
 
 13-89
 16-079
@@ -2300,6 +2317,9 @@ abrogé
 16-079
 16-079
 16-079
+19-003
+19-003
+19-003
 
 812.11
 
@@ -2317,6 +2337,9 @@ Art. 9 al. 1, b
 Art. 9 al. 1, c
 Art. 9 al. 1, d
 Art. 9 al. 1, e
+Art. 117 al. 1
+Art. 117 al. 2
+Art. 137 al. 2
 
 13.06.2013
 09.09.2015
@@ -2325,6 +2348,9 @@ Art. 9 al. 1, e
 09.09.2015
 09.09.2015
 09.09.2015
+13.06.2018
+13.06.2018
+13.06.2018
 
 Entrée en vigueur
 01.01.2014
@@ -2334,6 +2360,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2019
+01.02.2019
+01.02.2019
 
 Modification
 
@@ -2346,6 +2375,9 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+introduit
+modifié
 
 13-89
 16-079
@@ -2354,3 +2386,6 @@ abrogé
 16-079
 16-079
 16-079
+19-003
+19-003
+19-003
