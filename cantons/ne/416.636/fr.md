@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.636"
 title: "Loi sur la Haute école neuchâteloise (HEN)"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/57426/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/225958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10869"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la Haute école neuchâteloise (HEN)
 
 Etat au
-er
-1 août 2004
+1er février 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 19951);
@@ -64,28 +63,17 @@ Art. 610)
 Art. 711)
 
 FO 1998 No 26
-1)
-RS 414.71
-2)
-RS 412.10
-3)
-RSN 414.10
-4)
-RSN 416.634
-5)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-6)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-7)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-8)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-9)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-10)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-11)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+1) RS 414.71
+2) RS 412.10
+3) RSN 414.10
+4) RSN 416.634
+5) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+6) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+7) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+8) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+9) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+10) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+11) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 
 1
 
@@ -165,28 +153,18 @@ Art. 2023)
 
 12)
 
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-14)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-15)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-16)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-17)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-18)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-19)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-20)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-21)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-22)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-23)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+14) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+15) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+16) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+17) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+18) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+19) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+20) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+21) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+22) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+23) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 13)
 
 2
@@ -194,8 +172,6 @@ Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
 416.636
 CHAPITRE 5
 Etudiants
-Art. 2124)
-
 Conditions
 d'admission aux
 écoles relevant de
@@ -207,11 +183,13 @@ la HES-S2
 Taxe de cours,
 contributions
 
-Art. 21a25)
+Art. 2124)
 
 Diplômes
 
 Art. 2327)
+
+Art. 21a25)
 
 Art. 2226)
 
@@ -266,32 +244,20 @@ et droit applicable
 
 24)
 
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-26)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-27)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-28)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-29)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-30)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-31)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-32)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-33)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-34)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-35)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-36)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-37)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+26) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+27) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+28) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+29) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+30) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+31) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+32) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+33) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+34) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+35) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+36) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+37) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 25)
 
 3
@@ -304,42 +270,47 @@ Etudiants
 Art. 34 Les étudiants qui ont commencé à suivre les cours d'une école de la
 HEN antérieurement au premier cycle d'études HES restent régis par les
 anciennes dispositions.
+Art. 34a38) 1Le Conseil d’État maintient un enseignement professionnel de la
+musique dans le canton de Neuchâtel, y compris l’inscription de nouveaux
+élèves, tant et aussi longtemps que la population ne s’est pas exprimée sur
+l’initiative « pour le maintien d’une formation musicale professionnelle dans le
+canton de Neuchâtel » ou que celle-ci ait été retirée.
+La présente disposition s’éteint de son plein droit au plus tard le 31 décembre
+2021.
+2
 
 Prestations
 
-Art. 3538)
+Art. 3539)
 
 Droit transitoire
 
-Art. 3639)
+Art. 3640)
 
 Mesures
 d'application
 
-Art. 3740)
+Art. 3741)
 
 Référendum
 
-Art. 3841)
+Art. 3842)
 
 Promulgation et
 entrée en vigueur
 
-Art. 3942)
+Art. 3943)
 Loi promulguée par le Conseil d'Etat le 18 mai 1998.
 L'entrée en vigueur est immédiate, à l'exception des articles 24 à 32, dont
-l'entrée en vigueur est fixée avec effet au 1er janvier 1999.
 
 38)
 
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-40)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-41)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-42)
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+Introduit par L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er février 2019
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+40) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+41) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+42) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+43) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 39)
 
 4
