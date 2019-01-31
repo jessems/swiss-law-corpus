@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.810"
 title: "Reglement über die Gerichtsgebühren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.810/versions/4317/show_as_json"
+version: "2019-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.810/versions/4676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3203"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Gerichtsgebühren
 
 (Gerichtsgebührenreglement, GGR)
 
-Vom 11. September 2017 (Stand 1. Januar 2018)
+Vom 11. September 2017 (Stand 1. Februar 2019)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -440,7 +440,7 @@ Die Gebühr wird im Einzelfall anhand dieser Grundsätze nach den Bestimmungen d
 
 <sup>1</sup> Wird die Gebühr nicht innert der Zahlungsfrist bezahlt, wird nach Ablauf der Zahlungsfrist eine Zahlungserinnerung (erste Mahnung) verschickt. Diese erste Mahnung ist gebührenfrei.
 
-<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von Fr. 20 erhoben.
+<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von Fr. 40 erhoben. \*
 
 <sup>3</sup> Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung eingeleitet werden, wird hierfür eine Umtriebsgebühr von Fr. 50 erhoben.
 
@@ -458,6 +458,10 @@ Die Gebühr wird im Einzelfall anhand dieser Grundsätze nach den Bestimmungen d
 
 <sup>3</sup> Für die Revision von Entscheiden, die nach der bisher geltenden Verordnung über die Gerichtsgebühren eröffnet worden sind, gilt das neue Reglement über die Gerichtsgebühren.
 
+*Schlussbestimmung*
+
+Dieses Reglement ist zu publizieren. Es tritt am 1. Januar 2018 in Kraft.
+
 16.12.2017
 
 # Änderungstabelle - Nach Beschluss
@@ -465,12 +469,14 @@ Die Gebühr wird im Einzelfall anhand dieser Grundsätze nach den Bestimmungen d
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.09.2017 | 01.01.2018 | Erlass | Erstfassung | 16.12.2017 |
+| 23.01.2019 | 01.02.2019 | § 39 Abs. 2 | geändert | 02.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.09.2017 | 01.01.2018 | Erstfassung | 16.12.2017 |
+| § 39 Abs. 2 | 23.01.2019 | 01.02.2019 | geändert | 02.02.2019 |
 
 [^1]: SG 154.100
 [^2]: SG 154.800
