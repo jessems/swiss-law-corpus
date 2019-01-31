@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-02-01"
-source: "https://zh.odat.ch/cc/414.253.845-100.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.845-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,17 +34,17 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 
 <sup>1</sup> Der Masterstudiengang kann als Vollzeit- oder Teilzeitstudium angeboten werden.
 
-<sup>2</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 ECTS-Credits[^5].
 
-###### § 4 Anrechnung von Credits
+###### § 4 Anrechnung von ECTS-Credits
 
-An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Ausnahmen.
+An der ZHAW oder andernorts erworbene ECTS-Credits[^5] werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Ausnahmen.
 
 # B. Zulassung zum Studium
 
-###### § 5 Voraussetzungen
+###### § 5[^5] Voraussetzungen
 
-<sup>1</sup> Zum Studium zugelassen werden können Bewerberinnen und Bewerber mit einem Bachelorabschluss von mindestens 180 Credits:
+<sup>1</sup> Zum Studium zugelassen werden können Bewerberinnen und Bewerber mit einem Bachelorabschluss von mindestens 180 ECTS-Credits:
 
 - a. in Wirtschaftsrecht oder in einem gleichwertigen rechts- und wirtschaftswissenschaftlichen Studiengang,
 - b. in Business Administration mit Studienrichtung Management and Law (mit Auflagen zur Nachqualifikation im rechtswissenschaftlichen Bereich),
@@ -53,29 +53,18 @@ An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab de
 
 <sup>2</sup> Über die Gleichwertigkeit von Abschlüssen gemäss Abs. 1 lit. a entscheidet die Studiengangleitung.
 
-<sup>3</sup> Falls vorausgesetzte rechts- oder wirtschaftswissenschaftliche Kompetenzen bei Studienbeginn teilweise noch nicht vorliegen, kann das Studium dennoch begonnen werden. Einzelheiten zu den Nachqualifikationsleistungen, insbesondere, bis zu welchem Zeitpunkt diese erbracht werden müssen, sind im Anhang geregelt.
+<sup>3</sup> Die Bewerberinnen und Bewerber müssen ausserdem
 
-<sup>4</sup> Die Bewerberinnen und Bewerber müssen ausserdem
-
-- a. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
+- a. einen Nachweis der Deutsch- und Englischkenntnisse auf Stufe C1 gemäss Common European Framework of Reference for Languages (CEFR) erbringen, sofern Deutsch und Englisch nicht ihre Muttersprache ist,
 - b. die Eignungsabklärung erfolgreich absolvieren.
-
-###### § 6 Eignungsabklärung
-
-<sup>1</sup> Die ZHAW führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
-
-<sup>2</sup> Es werden überprüft:
-
-- a. Rechts- und wirtschaftswissenschaftliche Fachkompetenz,
-- b. Fähigkeit zu wissenschaftlicher Arbeit,
-- c. Sprachkompetenz in Englisch und Deutsch,
-- d. Motivation zum Studium.
-
-<sup>3</sup> Mit allen Bewerberinnen und Bewerbern, welche die Voraussetzungen gemäss Abs. 2 erfüllen, wird ein Aufnahmegespräch in Form eines strukturierten Interviews geführt.
 
 <sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
-###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
+<sup>5</sup> Nachqualifikationen können im Umfang von bis zu 36 ECTS-Credits verlangt werden. Falls die vorausgesetzten rechts- oder wirtschaftswissenschaftlichen Kompetenzen bei Studienbeginn teilweise noch nicht vorliegen, kann das Studium dennoch begonnen werden. Weitere Einzelheiten zu den Nachqualifikationsleistungen, insbesondere, bis zu welchem Zeitpunkt diese erbracht werden müssen, sind im Anhang geregelt.
+
+###### § 6[^6]
+
+###### § 6a[^7] Endgültige Abweisung an einer anderen Hochschule
 
 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
@@ -101,12 +90,7 @@ Die Module werden in deutscher oder englischer Sprache durchgeführt.
 
 <sup>2</sup> Sämtliche Module sind zu benoten. Werden mehrere Leistungsnachweise im Modul eingefordert, so werden die Modalitäten der Notenermittlung auf Modulebene in der Modulbeschreibung festgehalten.
 
-###### § 10 Bestehen von Modulen
-
-Ein Modul ist bestanden, wenn
-
-- a. die Modulnote mindestens 4,0 beträgt und
-- b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind.
+###### § 10[^6]
 
 ###### § 11 Expertinnen und Experten
 
@@ -124,13 +108,13 @@ Ein Modul ist bestanden, wenn
 
 <sup>4</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
-###### § 13 Wiederholung von Modulen
+###### § 13[^5] Wiederholung von Modulen
 
-Von nicht bestandenen Modulen sind die nicht bestandenen Leistungsnachweise zu wiederholen. Termin und Modalitäten legt die Studiengangleitung fest. Die Leistungsnachweise sind grundsätzlich am nächsten regulären Termin zu wiederholen.
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt Termine und Modalitäten fest.
 
 ###### § 14 Masterarbeit
 
-Mit der Masterarbeit kann begonnen werden, wenn 50 Credits erreicht sind.
+Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS-Credits[^5] erreicht sind.
 
 # E. Studienabschluss und Masterdiplom
 
@@ -142,12 +126,12 @@ Das Masterstudium wird mit dem Titel «Master of Science ZFH in Management and L
 
 Der Mastertitel wird vergeben, wenn
 
-- a. sämtliche Module bestanden und
-- b. 90 Credits erreicht sind.
+- a. [^5] alle erforderlichen Pflichtmodule bestanden und
+- b. 90 ECTS-Credits[^5] erreicht sind.
 
 ###### § 17 Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits[^5] gewichtet.
 
 # Anhang zur Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -169,4 +153,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: Inkrafttreten: 1. März 2014.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 57; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
-[^5]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^6]: Aufgehoben durch B vom 23. August 2018 (OS 74, 38; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^7]: Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In Kraft seit 1. April 2017.
