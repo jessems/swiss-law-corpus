@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170044/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/170045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -186,35 +186,24 @@ professionnelle, du 17 mars 2008.(5)
 
 Titre IV Chèque annuel de formation, analyse et évaluation
 Chapitre I Chèque annuel de formation
-Art. 21(3) Nombre d’heures de cours par année
-1 Les cours de formation continue dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation au sens de l’article 9, alinéa 1, de la loi, ont une durée de 40
+Art. 21(17) Nombre d’heures de cours par année
+1 Les cours de formation continue dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation, au sens de l’article 9, alinéa 3, de la loi, ont une durée de 40
 heures au minimum.
-2 Conformément à ce que prévoit l'article 9, alinéa 3, de la loi, il est possible de déroger à cette exigence, dans la mesure où le cours proposé : (12)
-a) fait partie intégrante soit d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement au sens de l'article 23, alinéa 1, du présent règlement, soit d'une
-formation de base au sens de l'article 23, alinéa 2, du présent règlement;(12)
-b) a une durée minimum de 20 heures. (7)
+2 Conformément à ce que prévoit l'article 9A, alinéa 1, de la loi, il est possible de déroger à cette exigence, dans la mesure où le cours proposé a une durée minimum de 20 heures et
+fait partie intégrante :
+a) soit d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement, au sens de l'article 9, alinéa 3, lettre a, de la loi;
+b) soit d'une formation de base, au sens de l'article 9, alinéa 3, lettre b, de la loi.
 Art. 22(12) Liste des établissements et des cours agréés
 1 Chaque année, l’office établit :
 a) la liste des établissements et institutions habilités à dispenser les cours de formation continue au sens de la loi dont la fréquentation peut donner lieu à la délivrance d’un
 chèque annuel de formation;
-b) la liste des cours de formation continue utiles professionnellement au sens des articles 2, alinéa 2, et 9 de la loi, dispensés par les établissements et institutions agréés.
+b) la liste des cours de formation continue utiles professionnellement au sens des articles 2, alinéa 1, et 9 de la loi, dispensés par les établissements et institutions agréés. (17)
 2 Si les conditions légales et réglementaires ne sont pas respectées, l'office peut suspendre, refuser ou retirer l'agrément délivré au sens de l'alinéa 1, lettre a ou b.
 3 Les décisions prises par l'office au sens du présent article peuvent faire l'objet d’une opposition en application de l'article 83 de la loi sur la formation professionnelle, du 15 juin 2007.
 Cette opposition motivée doit être formée par écrit dans un délai de 30 jours à compter de la notification de la décision.
 4 Les décisions de l'office au sens de l'alinéa 3 peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur notification.
 5 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
-Art. 23(12) Formations qualifiantes et formations de base
-1 Font partie intégrante d'une formation qualifiante conduisant à l'obtention d'un titre reconnu officiellement au sens de l'article 9, alinéa 4, lettre a, de la loi les formations continues à
-des fins professionnelles conduisant à l'obtention totale ou partielle des titres suivants :
-a) une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation professionnelle,
-du 15 juin 2007;
-b) une certification cantonale reconnue par le département de l'instruction publique, de la formation et de la jeunesse (16) au sens des articles 39 à 51 du règlement d'application
-de la loi sur la formation professionnelle, du 17 mars 2008;
-c) une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale).
-2 Les formations de base, au sens de l'article 9, alinéa 4, lettre b, de la loi se réfèrent à l'acquisition des compétences requises pour l'apprentissage tout au long de la vie et qui
-couvrent des connaissances fondamentales dans les domaines suivants : lecture, écriture, mathématique élémentaire, utilisation des technologies de l'information et de la
-communication, ainsi que la connaissance de base des principaux droits et devoirs. Ces formations de base doivent conduire à un titre reconnu par le département de l'instruction
-publique, de la formation et de la jeunesse(16), au sens des articles 39 à 51 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.
+Art. 23(17)
 Art. 24(3) Modalités d'octroi(12)
 1 Le service décide de l’octroi d’un chèque annuel de formation, valant titre de paiement, aux personnes majeures qui remplissent les conditions posées aux articles 10 et 11 de la loi.
 2 La personne majeure qui sollicite un chèque annuel de formation doit être domiciliée et contribuable dans le canton, sans interruption depuis une année au moins, au moment du
@@ -230,26 +219,20 @@ b) du service;
 c) des établissements et institutions agréés;
 d) des structures d’accueil des partenaires engagés dans la formation continue (associations professionnelles, syndicats, services sociaux et autres centres).
 Art. 26(3) Dépôt de la formule de demande
-1 La formule de demande d’un chèque annuel de formation est disponible auprès :
-a) de l’office et de ses centres;
-b) du service.
-2 Les conditions ainsi que le délai relatif au dépôt de la demande sont fixés à l'article 11, alinéa 4, de la loi. (12)
+1 La demande de chèque annuel de formation doit être déposée électroniquement par le biais du formulaire en ligne ou adressée par écrit au service. (17)
+2 Les conditions ainsi que le délai relatif au dépôt de la demande sont fixés à l'article 11, alinéa 5, de la loi. (17)
 3 La formule de demande d’un chèque annuel de formation comporte notamment la mention de l’institution organisatrice du cours ainsi que la référence précise de celui-ci.
-4 La formule de demande reçue par l’office ou par l’un de ses centres est communiquée sans délai au service pour décision.
-Art. 27(3) Procédure d’examen de la demande
+Art. 27(17) Procédure d’examen de la demande
 1 Dans la règle, le service statue dans les 3 jours ouvrables qui suivent le dépôt de la demande d’un chèque annuel de formation.
-2 Conformément à l'article 12, alinéa 1, lettre a, de la loi de procédure fiscale, du 4 octobre 2001, l'administration fiscale communique au service les renseignements nécessaires à la
-détermination du droit au chèque annuel de formation. (3)
-3 La requérante ou le requérant est tenu de fournir au service tous renseignements et documents nécessaires à la détermination de son droit.
-Art. 28(3) Cas spécifiques
-1 Il peut être prorogé au délai indiqué à l'alinéa premier de l'article 27 du présent règlement, lorsque l'examen d'une demande requiert une procédure particulière. (3)
-2 (10)
-3 En cas de production d’une décision judiciaire exécutoire ordonnant des mesures protectrices de l’union conjugale ou des mesures provisoires ou pré-provisoires dans le cadre d’une
-procédure de divorce ou de séparation de corps, il n’est tenu compte que du revenu propre de la requérante ou du requérant.
+2 La demanderesse ou le demandeur est tenu de fournir au service tous renseignements et documents nécessaires à la détermination de son droit.
+Art. 28(17) Cas spécifiques
+1 Il peut être prorogé au délai indiqué à l'article 27, alinéa 1, lorsque l'examen d'une demande requiert une procédure particulière.
+2 En cas de production d’une décision judiciaire exécutoire ordonnant des mesures protectrices de l’union conjugale ou des mesures provisoires ou pré-provisoires dans le cadre d’une
+procédure de divorce ou de séparation de corps, il n’est tenu compte que du revenu propre de la demanderesse ou du demandeur.
 Art. 29(3) Délivrance du chèque annuel de formation
-1 Le chèque annuel de formation est délivré par l’autorité administrative auprès de laquelle la formule de demande est déposée.
+1 Le chèque annuel de formation est délivré par le service. (17)
 2 La ou le bénéficiaire remet le chèque annuel de formation à l’institution organisatrice du cours.
-3 Lorsque le droit au chèque de formation n’est pas ouvert, le service notifie par écrit sa décision à la requérante ou au requérant.
+3 Lorsque le droit au chèque de formation n’est pas ouvert, le service notifie par écrit sa décision à la demanderesse ou au demandeur. (17)
 Art. 30(3) Procédure d’indemnisation des établissements agréés
 1 Le service communique aux établissements et institutions agréés la liste des bénéficiaires d’un chèque annuel de formation, inscrits pour suivre leurs cours.
 2 Le service procède mensuellement au règlement des factures globales adressées par les établissements et institutions agréés.
@@ -258,10 +241,8 @@ a) des listes des bénéficiaires qui suivent un cours répertorié;
 b) des chèques qui ont servi de moyen de paiement.
 
 Chapitre II Analyse et évaluation
-
 Art. 31(3) Rapport quadriennal d’évaluation
-1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
-3, de la loi.(12)
+1 Il est préparé à l’intention de la Cour des comptes la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et 3, de la loi. (17)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
 formation.
 Art. 32(3) Rapport annuel des institutions de formation
@@ -276,6 +257,7 @@ d) la durée des formations suivies.
 Art. 33(7) Vérification du suivi effectif des cours, mise en conformité et restitution du chèque (12)
 1 Les établissements et institutions agréés au sens de l'article 22 du présent règlement tiennent à la disposition de l'office :
 a) les feuilles de présence contenant le nom des personnes ayant suivi un cours qu'ils dispensent et dont la fréquentation a donné lieu à la délivrance d'un chèque annuel de
+
 formation;
 b) l'évaluation-qualité dûment complétée en fin de formation.
 2 Chaque année, l'office organise l'audit d'un ou de plusieurs établissements et institutions visés à l'alinéa 1. L'office définit par la voie d’une directive les modalités de l'audit et le
@@ -288,8 +270,8 @@ c) la qualité de la formation dispensée.
 5 En cas d'absence ou d'interruption non justifiée de la formation, l'institution en informe l'office et lui rembourse le chèque annuel de formation. (12)
 6 Le recours de l'office envers le bénéficiaire du chèque ou l'institution demeure réservé.
 Art. 34(12) Evaluation des objectifs à atteindre
-1 L'office procède chaque année à l'évaluation des buts mentionnés à l'article 9, alinéa 1, de la loi, ainsi qu'au suivi des statistiques des demandes dans le rapport prévu à l'article 12,
-alinéa 4, de la loi.
+1 L'office procède chaque année à l'évaluation des buts mentionnés à l'article 9, alinéa 2, de la loi, ainsi qu'au suivi des statistiques des demandes dans le rapport prévu à l'article 12,
+alinéa 4, de la loi. (17)
 2 L'office définit les modalités de cette évaluation, les critères d'évaluation et les indicateurs de réussite, analyse les résultats, et procède aux mises en conformité.
 
 Titre V Entrée en vigueur
@@ -346,11 +328,13 @@ R d'application de la loi sur la formation continue des adultes
 04.06.2014
 19.08.2015
 04.09.2018
+16.01.2019
 
 04.03.2013
 05.03.2014
 01.09.2015
 04.09.2018
+01.02.2019
 
 Modifications :
 1. n.t. : 14/3
@@ -375,3 +359,5 @@ a. : 4/2c
 14. n.t. : 5/1 phr. 1, 5/3
 15. n.t. : 16/1
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4, 23/1b, 23/2)
+17. n.t. : 21, 22/1b, 26/1, 26/2, 27, 28, 29/1, 29/3, 31/1, 34/1;
+a. : 23, 26/4
