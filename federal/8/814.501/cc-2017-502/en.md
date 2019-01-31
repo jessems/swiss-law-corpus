@@ -4,8 +4,8 @@ sr: "814.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190101-en-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,22 @@ provided for information purposes only and has no legal force.
 
 Radiological Protection Ordinance
 (RPO)
-of 26 April 2017 (Status as of 1 January 2019)
+of 26 April 2017 (Status as of 1 February 2019)
 
 The Swiss Federal Council,
-based on the Radiological Protection Act of 22 March 19911 (RPA)and on Article
+based on the Radiological Protection Act of 22 March 19911 (RPA) and on Article
 83 of the Federal Act of 20 March 19812 on Accident Insurance,
 ordains:
 
-Title 1: General Provisions
-Chapter 1: Purpose, Scope and Definitions
-Purpose and scope
+Title 1
+Chapter 1
+
+General Provisions
+Purpose, Scope and Definitions
 
 Art. 1
+
+Purpose and scope
 
 1 For the protection of people and the environment against ionising radiation, this
 
@@ -57,6 +61,10 @@ d.
 training and continuing education of persons handling ionising radiation or
 radioactivity;
 
+e.
+
+supervision and enforcement;
+
 AS 2017 4261
 1
 SR 814.50
@@ -66,14 +74,9 @@ SR 832.20
 1
 
 814.501
+f.
 
 Protection of the Ecological Balance
-
-e.
-
-supervision and enforcement;
-
-f.
 
 advisory activities of the Federal Commission for Radiological Protection
 (KSR).
@@ -140,7 +143,7 @@ radiological protection experts means experts, as specified in Article 16 of
 the RPA, who have the knowledge, training and experience in radiological
 protection needed to ensure the effective protection of people and the environment; experts are responsible for implementation of the legal requirements in internal radiological protection directives and for monitoring compliance within the enterprise;
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -164,8 +167,10 @@ in Annex 3 Column 9;
 
 k.
 
-NORM clearance limit means the value corresponding to the specific activity level of natural radionuclides in NORM below which this material may be
-freely discharged into the environment; the values are specified in Annex 2;
+NORM clearance limit (LLM) means the value corresponding to the specific
+activity level of natural radionuclides in NORM below which this material
+may be freely discharged into the environment; the values are specified in
+Annex 2;
 
 l.
 
@@ -201,10 +206,6 @@ q.
 
 radioactive substance is synonymous with radioactive material;
 
-r.
-
-radioactive source means radioactive material employed for the purpose of
-utilising its radioactivity;
 Footnote relevant to Swiss language texts.
 
 3
@@ -212,6 +213,11 @@ Footnote relevant to Swiss language texts.
 814.501
 
 Protection of the Ecological Balance
+
+r.
+
+radioactive source means radioactive material employed for the purpose of
+utilising its radioactivity;
 
 s.
 
@@ -246,7 +252,10 @@ b.
 the definitions of predominantly technical terms given in Annex 1 and the
 definitions of dose-related terms given in Annex 4.
 
-Chapter 2: Principles of Radiological Protection
+Chapter 2
+
+Principles of Radiological Protection
+
 Art. 3
 
 Justification
@@ -290,16 +299,16 @@ For planned exposure situations, limits shall be specified which must not be exc
 
 4
 
-Radiological Protection Ordinance
+Radiological Protection. O
+
+Art. 6
 
 814.501
 
 Reference levels
 
-Art. 6
-1
+1 If in existing exposure situations or in emergency exposure situations the dose
 
-If in existing exposure situations or in emergency exposure situations the dose
 limits cannot be complied with, or if in these situations compliance with the dose
 limits would involve disproportionate efforts or would be counterproductive, then
 reference levels shall be applied.
@@ -334,9 +343,14 @@ Risk-based graded approach
 All radiological protection measures must be graduated according to the underlying
 risk.
 
-Title 2: Planned Exposure Situations
-Chapter 1: Licences
-Section 1: Mandatory Licensing
+Title 2
+Chapter 1
+Section 1
+
+Planned Exposure Situations
+Licences
+Mandatory Licensing
+
 Art. 9
 
 Activities subject to mandatory licensing
@@ -392,7 +406,11 @@ the further use of radiological legacies as specified in Article 150 paragraph
 i.
 
 activities involving the handling of NORM, if at least one of the situations
-specified in Article 168 paragraph 2 letters b and c applies.
+specified in Article 168 paragraph 2 letters b and c applies;
+
+j.4
+
+the decay storage of radioactive waste from nuclear installations outside nuclear installations.
 
 Art. 10
 
@@ -402,47 +420,47 @@ The following are exempt from mandatory licensing:
 a.
 
 4
-
 5
+
 6
 
 6
 
 the transport of radioactive material which does not exceed the activity concentration limits for exempt material or the activity limits for exempt consignments specified in:
 1. Annex A, Subsection 2.2.7.2, Tables 2.2.7.2.2.1 and 2.2.7.2.2.2, of the
-European Agreement of 30 September 19574 concerning the International Carriage of Dangerous Goods by Road (ADR), and in the Ordinance of 29 November 20025 on the Carriage of Dangerous Goods by
+European Agreement of 30 September 19575 concerning the International Carriage of Dangerous Goods by Road (ADR), and in the Ordinance of 29 November 20026 on the Carriage of Dangerous Goods by
 Road (SDR), or
-2. the Regulations concerning the International Carriage of Dangerous
-Goods by Rail (RID) in accordance with Appendix C, Subsection
-2.2.7.2, Tables 2.2.7.2.2.1 and 2.2.7.2.2.2, to the Protocol of 3 June
-19996 modifying the Convention concerning International Carriage by
-Rail (COTIF) of 9 May 1980, and in the Ordinance of 31 October
+
+Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
 SR 0.741.621. The Annexes to the ADR are not published in the Official Compilation
-(AS). They can be consulted free of charge on the website of the United Nations Economic Commission for Europe (UNECE) at www.unece.org > Legal Instruments and Recommendations > ADR; offprints can be purchased from the Federal Office for Buildings
-and Logistics (BBL), Federal Publication Sales, 3003 Bern.
+(AS). They can be consulted free of charge on the website of the United Nations
+Economic Commission for Europe (UNECE) at www.unece.org > Legal Instruments and
+Recommendations > ADR; offprints can be purchased from the Federal Office for
+Buildings and Logistics (BBL), Federal Publication Sales, 3003 Bern.
 SR 741.621
-SR 0.742.403.12. The Appendices to COTIF are not published in the Official Compilation (AS). The RID can be consulted free of charge on the website of the Intergovernmental Organisation for International Carriage by Rail at www.otif.org > Reference Texts >
-RID; offprints can be purchased from the Federal Office for Buildings and Logistics
-(BBL), Federal Publication Sales, 3003 Bern.
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
-814.501
-
-20127 on the Carriage of Dangerous Goods by Rail and Cableway
-(RSD);
+2.
 
 7
+
 8
 9
 10
-
 11
 
 12
 
-13
-14
+814.501
+
+the Regulations concerning the International Carriage of Dangerous
+Goods by Rail (RID) in accordance with Appendix C, Subsection
+2.2.7.2, Tables 2.2.7.2.2.1 and 2.2.7.2.2.2, to the Protocol of 3 June
+19997 modifying the Convention concerning International Carriage by
+Rail (COTIF) of 9 May 1980, and in the Ordinance of 31 October
+20128 on the Carriage of Dangerous Goods by Rail and Cableway
+(RSD);
 
 b.
 
@@ -451,9 +469,9 @@ the transport of radioactive substances as excepted packages:
 2908, 2909, 2910, 2911 and 3507) of the ADR, and the SDR,
 2. in accordance with Section 3.2.1, Table A (UN Numbers 2908, 2909,
 2910, 2911 and 3507) of the RID, and the RSD,
-3. in accordance with Article 16 of the Ordinance of 17 August 20058 on
+3. in accordance with Article 16 of the Ordinance of 17 August 20059 on
 Air Transport (LTrV),
-4. in accordance with the Ordinance of 2 March 20109 on the Implementation of the European Agreement concerning the International Carriage
+4. in accordance with the Ordinance of 2 March 201010 on the Implementation of the European Agreement concerning the International Carriage
 of Dangerous Goods by Inland Waterways;
 
 c.
@@ -461,39 +479,26 @@ c.
 the transport of radioactive substances by air (UN numbers 2908, 2909,
 2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 and 3507) in
 accordance with Annex 18 to the Convention on International Civil Aviation
-of 7 December 194410 and the associated Technical Instructions11;
+of 7 December 194411 and the associated Technical Instructions12;
 
-d.
-
-the distribution, use, storage and transport, as well as the import, export and
-transit, of finished timepieces containing radioactive sources, provided that
-they comply with the standards ISO12 315713 and ISO 416814, and of no
-more than 1000 timepiece components with radioactive tritium-based luminous paint;
-
-e.
-
-the handling of stray radiation sources, where:
-1. the electron acceleration voltage does not exceed 30 kV, and
-
+SR 0.742.403.12. The Appendices to COTIF are not published in the Official Compilation (AS). The RID can be consulted free of charge on the website of the Intergovernmental Organisation for International Carriage by Rail at www.otif.org > Reference Texts >
+RID; offprints can be purchased from the Federal Office for Buildings and Logistics
+(BBL), Federal Publication Sales, 3003 Bern.
 SR 742.412
 SR 748.411
 SR 747.224.141
 SR 0.748.0. This Annex is not published either in the Official Compilation (AS). It can be
 consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA) at
 www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht,
-or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert-Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada).
+or purchased from the International Civil Aviation Organization (ICAO, Sales
+Department, 999 Robert-Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada).
 The Technical Instructions are not published in the Official Compilation (AS). They can
 be consulted free of charge on the website of the Federal Office of Civil Aviation (FOCA)
 at www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales
-Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales Department, 999 Robert-Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada). They
-can also be consulted free of charge, in English and French, at the national airports’ information centres. They are not translated into German or Italian.
-International Organization for Standardization. The ISO standards referred to in this
-Ordinance can be consulted free of charge at the Federal Office of Public Health,
-CH-3003 Bern. They can be purchased from the Swiss Association for Standardization,
-Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch.
-ISO 3157: 1991-11, Radioluminescence for time measurement instruments – Specifications.
-ISO 4168: 2003-09, Timekeeping instruments – Conditions for carrying out checks on
-radioluminescent deposits.
+Recht, or purchased from the International Civil Aviation Organization (ICAO, Sales
+Department, 999 Robert-Bourassa Boulevard, Montréal, Quebec H3C 5H7, Canada).
+They can also be consulted free of charge, in English and French, at the national airports’
+information centres. They are not translated into German or Italian.
 
 7
 
@@ -501,8 +506,20 @@ radioluminescent deposits.
 
 Protection of the Ecological Balance
 
+d.
+
+the distribution, use, storage and transport, as well as the import, export and
+transit, of finished timepieces containing radioactive sources, provided that
+they comply with the standards ISO13 315714 and ISO 416815, and of no
+more than 1000 timepiece components with radioactive tritium-based luminous paint;
+
+e.
+
+the handling of stray radiation sources, where:
+1. the electron acceleration voltage does not exceed 30 kV, and
 2. the ambient dose rate at a distance of 10 cm from the surface does not
-exceed 1 µSv per hour15;
+exceed 1 μSv per hour16;
+
 f.
 
 the handling of mineral and rock collections with a specific activity below
@@ -517,14 +534,17 @@ which a type licence has been granted;
 h.
 
 activities and radiation sources which are subject to mandatory licensing or a
-decommissioning order under the Nuclear Energy Act of 21 March 200316
+decommissioning order under the Nuclear Energy Act of 21 March 200317
 (NEA);
 
 i.
 
 the deployment of occupationally exposed aircrew by aircraft operators.
 
-Section 2: Licensing Procedures
+Section 2
+
+Licensing Procedures
+
 Art. 11
 
 Licensing authorities
@@ -534,16 +554,42 @@ Licensing authorities
 the licensing authority for all activities and radiation sources subject to mandatory
 licensing under this Ordinance.
 2 The Swiss Federal Nuclear Safety Inspectorate (ENSI) is the licensing authority
+
 for:
+
+13
+
+14
+15
+16
+17
+18
+
+8
 
 a.
 
-activities at nuclear installations which are not subject to mandatory licensing or a decommissioning order under the NEA17;
+activities at nuclear installations which are not subject to mandatory licensing or a decommissioning order under the NEA18;
 
 b.
 
 experiments involving radioactive substances in connection with geological
 investigations as specified in Article 35 of the NEA;
+
+International Organization for Standardization. The ISO standards referred to in this
+Ordinance can be consulted free of charge at the Federal Office of Public Health,
+CH-3003 Bern. They can be purchased from the Swiss Association for Standardisation,
+Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+ISO 3157: 1991-11, Radioluminescence for time measurement instruments – Specifications.
+ISO 4168: 2003-09, Timekeeping instruments – Conditions for carrying out checks on
+radioluminescent deposits.
+Sv = sievert; mSv = millisievert; μSv = microsievert
+SR 732.1
+SR 732.1
+
+Radiological Protection. O
+
+814.501
 
 c.
 
@@ -555,8 +601,9 @@ the transport of radioactive substances from and to nuclear installations;
 
 e.
 
-the discharge of radioactive waste from nuclear installations to the environment.
+the discharge of radioactive waste from nuclear installations to the environment;
 
+f.19 the decay storage of radioactive waste from nuclear installations and all related activities.
 Art. 12
 
 Licence applications
@@ -564,34 +611,22 @@ Licence applications
 1 Applications for the granting or renewal of a licence must be submitted to the
 
 licensing authority with the necessary documents.
+
 2 In cases of high radiological hazard potential, the licensing authority shall addi-
 
 tionally request a hazard analysis.
+
 3 Applicants from abroad must provide a Swiss postal address.
-
-15
-16
-17
-
-8
-
-Sv = sievert; mSv = millisievert; µSv = microsievert
-SR 732.1
-SR 732.1
-
-Radiological Protection Ordinance
-
-814.501
-
 4 The Federal Department of Home Affairs (FDHA) and ENSI may issue specifica-
 
 tions concerning the documents and evidence required in their area of responsibility.
+Art. 13
+
 Standard licensing procedure
 
-Art. 13
-1
+1 Without prejudice to Articles 14 and 15, the licensing authority shall assess activi-
 
-Without prejudice to Articles 14 and 15, the licensing authority shall assess activities and radiation sources subject to mandatory licensing using a standard procedure.
+ties and radiation sources subject to mandatory licensing using a standard procedure.
 2 It shall review the application documents submitted for completeness, form, con-
 
 tent and extent.
@@ -624,6 +659,16 @@ Type licence for radiation sources
 
 and the environment, the FOPH may grant a type licence (Art. 29 let. c RPA), in
 particular if:
+19
+
+Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
+
+9
+
+814.501
+
+Protection of the Ecological Balance
+
 a.
 
 they are designed or measures are taken so as to prevent inadmissible exposure or contamination of persons; and
@@ -652,15 +697,9 @@ c.
 
 whether and how the radiation sources must be marked with a symbol specified by the FOPH.
 
-9
-
-814.501
-
-Protection of the Ecological Balance
+Art. 16
 
 Licence term and communication
-
-Art. 16
 
 1 The licensing authority shall limit the term of the licence to a maximum of ten
 
@@ -668,19 +707,20 @@ years.
 2 It shall communicate its decision to the applicant, the cantons concerned and the
 
 supervisory authority.
-Procedure in the event of uncertainty as to licensing responsibilities
-
 Art. 17
+
+Procedure in the event of uncertainty as to licensing responsibilities
 
 1 If an activity concerns both licensing authorities, the procedures may be combined.
 2 The lead authority shall be the one deemed to be primarily concerned on the basis
+
 of the application documents.
 3 The lead authority shall define the procedure in consultation with the other licens-
 
 ing authority.
-Licence database
-
 Art. 18
+
+Licence database
 
 1 The FOPH shall maintain a database concerning the licences granted under this
 
@@ -703,8 +743,14 @@ to facilitate the supervisory activities of the competent authorities.
 
 a.
 
+10
+
 for a natural person: name, first name, former name; for a legal person:
 company name of the legal person;
+
+Radiological Protection. O
+
+814.501
 
 b.
 
@@ -733,7 +779,7 @@ the information specified in Article 179 paragraph 3 concerning the radiological
 h.
 
 enterprise identification number (UID) in accordance with the Federal Act of
-18 June 201018 on the Enterprise Identification Number;
+18 June 201020 on the Enterprise Identification Number;
 
 i.
 
@@ -742,17 +788,6 @@ Swiss Accident Insurance Fund (Suva) customer number.
 4 In addition, technical information on radiation sources may be stored in the data-
 
 base.
-
-18
-
-10
-
-SR 431.03
-
-Radiological Protection Ordinance
-
-814.501
-
 5 The following individual access rights apply:
 
 a.
@@ -772,7 +807,10 @@ The application managers responsible for maintenance or programming
 tasks obtain access to data insofar as this is required for the fulfilment of
 their duties.
 
-Section 3: Duties of Licence Holders
+Section 3
+
+Duties of Licence Holders
+
 Art. 19
 
 Organisational duties
@@ -792,10 +830,21 @@ b.
 specify in writing the powers of the various line managers and radiological
 protection experts, and of persons handling radiation sources.
 
-3 If the licence holder deploys persons from service or other enterprises as occupationally exposed persons, these enterprises must be made aware of the relevant
+3 If the licence holder deploys persons from service or other enterprises as occupa-
+
+tionally exposed persons, these enterprises must be made aware of the relevant
 radiological protection regulations.
 
+20
+
+SR 431.03
+
+11
+
+814.501
 Art. 20
+
+Protection of the Ecological Balance
 
 Duty to provide information
 
@@ -822,13 +871,10 @@ a change of the radiological protection expert (Art. 32 para. 2 RPA).
 
 must be reported to the supervisory authority without delay.
 
-11
+Chapter 2
 
-814.501
+Public Exposure
 
-Protection of the Ecological Balance
-
-Chapter 2: Public Exposure
 Art. 22
 
 Dose limits for members of the public
@@ -849,34 +895,46 @@ Art. 23
 Determination of doses in the vicinity of enterprises with a licence
 for discharge to the environment
 
-1 In the case of enterprises with a licence for discharge to the environment in accordance with Articles 111–116, the licensing authority may request an annual
+1 In the case of enterprises with a licence for discharge to the environment in ac-
+
+cordance with Articles 111–116, the licensing authority may request an annual
 determination of the dose received by the most exposed members of the public and
 specify the requirements for the determination of radiation doses.
 2 ENSI shall issue guidelines for the determination of radiation doses for the area
-under its supervision.
 
+under its supervision.
 Art. 24
 
 Immission limits
 
-1 Yearly average
+1 Yearly
 
-airborne activity concentrations in accessible locations off-site
+average airborne activity concentrations in accessible locations off-site
 must not exceed the immission limits for air (LIA) specified in Annex 7.
+
 2 Weekly average activity concentrations in publicly accessible waters must not
+
 exceed the immission limits for waters (LIW) specified in Annex 7.
 3 It must be additionally ensured that ambient doses due to external radiation in
-dwellings, public-access buildings and workplaces are kept at such a low level that,
-taking into account residence time and all other exposure pathways, they cannot lead
-to exceedance of the dose limits for members of the public.
 
-Chapter 3: Unjustified Activities
-Art. 25
-The following activities are deemed to be unjustified in accordance with Article 8 of
-the RPA and are therefore prohibited:
+dwellings, public-access buildings and workplaces are kept at such a low level that,
 
 12
 
+Radiological Protection. O
+
+814.501
+
+taking into account residence time and all other exposure pathways, they cannot lead
+to exceedance of the dose limits for members of the public.
+
+Chapter 3
+
+Unjustified Activities
+
+Art. 25
+The following activities are deemed to be unjustified in accordance with Article 8 of
+the RPA and are therefore prohibited:
 a.
 
 the deliberate addition of radionuclides in the production of foodstuffs and
@@ -891,12 +949,12 @@ c.
 
 the import, export and transit of products as specified in letters a and b.
 
-Radiological Protection Ordinance
+Chapter 4
+Section 1
 
-814.501
+Medical Exposures
+Dose Ranges in Medical Imaging
 
-Chapter 4: Medical Exposures
-Section 1: Dose Ranges in Medical Imaging
 Art. 26
 Medical exposures are:
 a.
@@ -913,7 +971,10 @@ c.
 in the high-dose range if the patient receives an effective dose of more than
 5 mSv.
 
-Section 2: Medical Justification
+Section 2
+
+Medical Justification
+
 Art. 27
 
 Fundamental justification
@@ -926,12 +987,20 @@ Justification of diagnostic or therapeutic procedures
 1 Any general application of diagnostic or therapeutic procedures must be justified in
 
 advance.
+
+13
+
+814.501
+
+Protection of the Ecological Balance
+
 2 The justification of existing diagnostic or therapeutic procedures must be reviewed
+
 as soon as important new knowledge on the effectiveness or consequences of such
 procedures becomes available.
 3 In collaboration with the professional bodies and sectoral associations concerned,
-the KSR shall prepare and publish recommendations on the justification of procedures in accordance with paragraphs 1 and 2.19
 
+the KSR shall prepare and publish recommendations on the justification of procedures in accordance with paragraphs 1 and 2.21
 Art. 29
 
 Justification of individual applications
@@ -940,24 +1009,16 @@ Justification of individual applications
 
 diagnostic information and the case history in order to avoid unnecessary radiation
 exposures.
+
 2 Any person who prescribes procedures must establish and document an indication
+
 and forward this to the physician performing the procedure.
 3 Hospitals, radiology centres and referrers must prescribe procedures in accordance
 
 with the current state of science and technology. This is reflected in particular by
 referral guidelines based on national or international guidelines or recommendations.
-
-19
-
-www.ksr-cpr.ch
-
-13
-
-814.501
-
-Protection of the Ecological Balance
-
 4 Each application must be justified in advance by the physician performing the
+
 procedure, taking into account the current state of science and technology, the indication and the characteristics of the individual involved.
 5 A diagnostic or therapeutic procedure which is not justified in accordance with
 
@@ -971,10 +1032,12 @@ Radiological screening
 
 of people for the purpose of early detection of a disease, even though it is not clinically suspected in the individuals concerned. This does not include routine occupational health examinations.
 2 Radiological screening may only be carried out as part of a programme. It must be
-instituted by a health authority.
-3 Radiological screening must satisfy the quality requirements specified for the
-programme by the competent health authority.
 
+instituted by a health authority.
+3 Radiological
+
+screening must satisfy the quality requirements specified for the
+programme by the competent health authority.
 Art. 31
 
 Procedures for non-medical imaging purposes
@@ -984,6 +1047,17 @@ Procedures for non-medical imaging purposes
 in advance, taking into account the specific objectives of the procedure and the
 characteristics of the individual involved.
 2 Exposures in the medium-dose or high-dose range for aptitude tests are prohibited.
+
+21
+
+14
+
+www.ksr-cpr.ch
+
+Radiological Protection. O
+
+814.501
+
 3 If an exposure is ordered by the criminal investigation, security or customs authorities, the imaging procedure must be performed using the lowest possible dose required to resolve the question. If an exposure cannot be performed in the low-dose
 range, this must be documented, with the reasons stated.
 4 If exposures are routinely performed for security reasons, the individual examined
@@ -991,7 +1065,10 @@ range, this must be documented, with the reasons stated.
 must be given the option of choosing a different type of examination not involving
 ionising radiation.
 
-Section 3: Medical Optimisation
+Section 3
+
+Medical Optimisation
+
 Art. 32
 
 Optimisation of medical exposures
@@ -1000,17 +1077,11 @@ Optimisation of medical exposures
 
 licence holder must keep all radiation doses as low as achievable consistent with
 obtaining the required imaging information.
+
 2 For all therapeutic exposures, the licence holder must carry out individual dosimet-
 
 ric planning. The doses for risk organs must be kept as low as is achievable and
 consistent with the intended radiotherapeutic purpose.
-
-14
-
-Radiological Protection Ordinance
-
-814.501
-
 3 For the protection of patients, the optimisation process involves in particular:
 
 a.
@@ -1047,6 +1118,7 @@ for every medical installation, use of the elements required for the protection
 of patients.
 
 4 The dose received by personnel must be taken into account in the optimisation
+
 process.
 5 The FDHA may issue technical optimisation provisions for the protection of pa-
 
@@ -1057,13 +1129,20 @@ Documentation obligation
 
 The licence holder must document all therapeutic and diagnostic exposures in the
 medium-dose or high-dose range and in mammography in such a way that the radiation dose received by the patient can be determined at a later date.
+
+15
+
+814.501
 Art. 34
+
+Protection of the Ecological Balance
 
 Survey of medical population doses
 
 1 The FOPH shall survey on a regular basis, but at least every ten years, the radiation
 
 doses received by the population from medical exposures.
+
 2 It may request from licence holders anonymised data on therapeutic, diagnostic,
 
 interventional or nuclear medicine applications, in particular:
@@ -1094,14 +1173,7 @@ number of individual exposures per application, classified by type and anatomica
 3 It may request third parties to prepare statistics. For this purpose, it shall provide
 
 them with the necessary data.
-
-15
-
-814.501
-
 Art. 35
-
-Protection of the Ecological Balance
 
 Diagnostic reference levels
 
@@ -1110,11 +1182,14 @@ Diagnostic reference levels
 FOPH shall publish recommendations on radiation doses for diagnostic,
 interventional or nuclear medicine examinations in the form of diagnostic reference
 levels.
-2 To this end, it shall conduct national surveys based on the data specified in Article 34 paragraph 2, take international recommendations into account and publish the
+
+2 To this end, it shall conduct national surveys based on the data specified in Arti-
+
+cle 34 paragraph 2, take international recommendations into account and publish the
 results.
 3 Licence holders must regularly review their own practices and account for any
-deviations from diagnostic reference levels.
 
+deviations from diagnostic reference levels.
 Art. 36
 
 Involvement of medical physicists
@@ -1139,7 +1214,14 @@ techniques in the low- and medium-dose range.
 2 For therapeutic procedures, the FDHA may specify the level of involvement of
 
 medical physicists.
+
+16
+
+Radiological Protection. O
+
 Art. 37
+
+814.501
 
 Carers and comforters
 
@@ -1147,19 +1229,19 @@ Carers and comforters
 
 tients in a non-professional capacity are informed about their exposure and the
 associated risks.
+
 2 For carers and comforters, a dose constraint of 5 mSv per year (effective dose)
+
 applies.
 3 If an exceedance of the dose constraint is determined, the licence holder must
+
 inform the person concerned.
 4 The FDHA may define specific dose constraints for particular medical procedures.
 
-16
+Section 4
 
-Radiological Protection Ordinance
+Patients
 
-814.501
-
-Section 4: Patients
 Art. 38
 
 Provision of information for patients
@@ -1195,14 +1277,25 @@ whether the patient is pregnant.
 
 need for the exposure in the justification. In the optimisation, both the dose to the
 unborn child and that to the mother must be taken into account.
+
 3 If the uterus of a pregnant patient lies within the area examined, the dose to the
+
 uterus must be documented.
 4 In the case of nuclear medicine exposures, breastfeeding patients must be informed
 
 about the need for and duration of a suspension of breastfeeding on account of the
 contamination of breast milk.
 
-Section 5: Clinical Audits in Medicine
+17
+
+814.501
+
+Protection of the Ecological Balance
+
+Section 5
+
+Clinical Audits in Medicine
+
 Art. 41
 
 Purpose, content and subjects
@@ -1211,12 +1304,12 @@ Purpose, content and subjects
 
 optimised in accordance with the current state of science and technology, and that
 the quality and outcome of patient care are continuously improved.
+
 2 Clinical audits involve systematically examining patient- and personnel-related
 
 processes for diagnostic and therapeutic procedures involving ionising radiation, and
 comparing them with the current state of science and technology.
-3 The FOPH may order impose a clinical audit on licence holder for the following
-medical radiation applications every five years:
+3 The FOPH may require the licence holder to undergo a clinical audit for the following medical radiation applications every five years:
 
 a.
 
@@ -1225,11 +1318,6 @@ computed tomography;
 b.
 
 nuclear medicine;
-17
-
-814.501
-
-Protection of the Ecological Balance
 
 c.
 
@@ -1248,10 +1336,13 @@ Coordination, preparation and conduct
 audits (Art. 189), they must be experts from various institutions and professional
 bodies.
 2 If the FOPH engages third parties for the conduct of clinical audits (Art. 189),
+
 these auditors must have many years’ professional experience in their field and must
 be independent of the audited licence holders.
 3 The FOPH shall make the necessary data concerning licence holders available to
+
 the third parties engaged.
+
 4 If, in the evaluation of audits, the third parties engaged discover significant devia-
 
 tions from the requirements of this Ordinance or from the current state of science
@@ -1265,6 +1356,7 @@ Licence holders’ self-evaluation and quality manual
 graph 3 shall conduct an annual self-evaluation of their processes.
 2 They shall prepare a quality manual and present this at the audit.
 3 The quality manual must include a detailed description of at least the following
+
 points:
 
 18
@@ -1281,7 +1373,11 @@ c.
 
 personnel training;
 
+Radiological Protection. O
+
 d.
+
+814.501
 
 measures to ensure compliance with requirements concerning the justification of individual applications (Art. 29);
 
@@ -1305,27 +1401,26 @@ i.
 
 self-evaluation.
 
-Radiological Protection Ordinance
+Section 6
 
-814.501
-
-Section 6: Research involving Human Beings
-Authorisations
+Research involving Human Beings
 
 Art. 44
-1
 
-The conduct of human research projects involving the use of radiation sources
+Authorisations
+
+1 The conduct of human research projects involving the use of radiation sources
+
 requires authorisation in accordance with Article 45 of the Human Research Act of
-30 September 201120 (HRA).
-
+30 September 201122 (HRA).
 2 In addition, the conduct of clinical trials of therapeutic products capable of emit-
 
 ting ionising radiation requires authorisation in accordance with Article 54 of the
-Therapeutic Products Act of 15 December 200021 (TPA).
-Dose constraints and dose calculation
+Therapeutic Products Act of 15 December 200023 (TPA).
 
 Art. 45
+
+Dose constraints and dose calculation
 
 1 In research projects with no expected direct benefit, a dose constraint of 5 mSv per
 
@@ -1337,18 +1432,34 @@ expectancy and health status, provided that this is absolutely essential for met
 3 In the case of combined procedures, all radiation sources must be taken into ac-
 
 count in the calculation or estimation of the dose to participants.
+
 4 In the calculation or estimation of the dose, the uncertainty factor must be taken
 
 into account.
 
-Section 7: Radiopharmaceuticals
-Placing products on the market and administration
+Section 7
+
+Radiopharmaceuticals
 
 Art. 46
 
+Placing products on the market and administration
+
 1 For the placing of products on the market and administration of radiopharmaceuti-
 
-cals in humans, the provisions of the TPA22 apply.
+cals in humans, the provisions of the TPA24 apply.
+22
+23
+
+SR 810.30
+SR 812.21
+
+19
+
+814.501
+
+Protection of the Ecological Balance
+
 2 Approval is required from the FOPH for:
 
 a.
@@ -1368,23 +1479,11 @@ with Article 9 paragraph 4 of the TPA.
 
 application for authorisation, and on the assessment and reasoning of the Expert
 Commission for Radiopharmaceuticals.
-20
-21
-22
 
-SR 810.30
-SR 812.21
-SR 812.21
+4 Radiopharmaceuticals
 
-19
-
-814.501
-
-Protection of the Ecological Balance
-
-4 Radiopharmaceuticals must be labelled as such. Their package labelling must
+must be labelled as such. Their package labelling must
 include at least the following radiological protection-related information:
-
 a.
 
 the preparation name;
@@ -1419,24 +1518,36 @@ quirements specified in Article 46 are still being met. For this purpose, it may
 
 ceuticals; it shall take into account national and international guidelines and the
 recommendations of professional bodies, in particular those issued by the European
-Association of Nuclear Medicine (EANM)23 or the Swiss Society of Radiopharmacy/Radiopharmaceutical Chemistry (SGRRC)24.
+Association of Nuclear Medicine (EANM)25 or the Swiss Society of Radiopharmacy/Radiopharmaceutical Chemistry (SGRRC)26.
+
+24
+25
+26
+
+20
+
+SR 812.21
+These guidelines (in English) can be accessed free of charge on the EANM website at
+www.eanm.org.
+These recommendations can be accessed free of charge on the SGRRC website at
+www.sgrrc.ch.
+
+Radiological Protection. O
+
 Art. 48
+
+814.501
 
 Expert Commission for Radiopharmaceuticals
 
 1 The Expert Commission for Radiopharmaceuticals (ECRP) is a standing advisory
 
 commission within the meaning of Article 8a paragraph 2 of the Government and
-Administration Organisation Ordinance of 25 November 199825 (GAOO).
+Administration Organisation Ordinance of 25 November 199827 (GAOO).
+
 2 It shall advise the Federal Department of Home Affairs (FDHA), Swissmedic and
+
 the FOPH on radiopharmaceutical matters. In particular, it has the following tasks:
-
-23
-24
-25
-
-20
-
 a.
 
 it prepares reports on applications for the marketing authorisation of radiopharmaceuticals;
@@ -1445,24 +1556,17 @@ b.
 
 it prepares reports on safety-related questions connected with radiopharmaceuticals;
 
-These guidelines (in English) can be accessed free of charge on the EANM website at
-www.eanm.org.
-These recommendations can be accessed free of charge on the SGRRC website at
-www.sgrrc.ch.
-SR 172.010.1
-
-Radiological Protection Ordinance
-
 c.
 
-814.501
-
-it advises the FHHA on the amendment of Annex 1 of the Therapeutic Products Ordinance of 21 September 201826.27
+it advises the FHHA on the amendment of Annex 1 to the Therapeutic Products Ordinance of 21 September 201828.29
 
 It is comprises specialists from the fields of nuclear medicine, pharmaceutics,
 chemistry and radiological protection.
 
-Section 8: Medical Radiation Incident
+Section 8
+
+Medical Radiation Incident
+
 Art. 49
 
 Definition
@@ -1477,11 +1581,18 @@ Art. 50
 Duties
 
 1 Licence holders must keep a record of medical radiation incidents.
-2 They must, with an interdisciplinary working group, regularly analyse any incidents which have occurred and make the operational adjustments required to prevent
+2 They must, with an interdisciplinary working group, regularly analyse any inci-
+
+dents which have occurred and make the operational adjustments required to prevent
 similar incidents.
 3 They must report the following medical radiation incidents to the supervisory
 
 authority within 30 days:
+
+27
+28
+29
+
 a.
 
 unplanned exposures which led or could have led to moderate organ damage, moderate functional impairment or more serious damage in the patient;
@@ -1490,7 +1601,17 @@ b.
 
 confusion of patients or organs in therapeutic exposures or in diagnostic exposures in the high-dose range;
 
+SR 172.010.1
+SR 821.212.21
+Amended by Annex 6 No II 4 of the Therapeutic Products Ordinance of 21 Sept. 2018, in
+force since 1 Jan. 2019 (AS 2018 3577).
+
+21
+
+814.501
 c.
+
+Protection of the Ecological Balance
 
 unplanned exposures where the patient received an effective dose of more
 than 100 mSv.
@@ -1499,21 +1620,12 @@ than 100 mSv.
 
 holder must conduct an investigation and submit a report in accordance with Article 129.
 
-26
-27
+Chapter 5
+Section 1
 
-SR 821.212.21
-Amended by Annex 6 No II 4 of the Therapeutic Products Ordinance of 21 Sept. 2018, in
-force since 1 Jan. 2019 (AS 2018 3577).
+Occupational Exposures
+Occupationally Exposed Persons
 
-21
-
-814.501
-
-Protection of the Ecological Balance
-
-Chapter 5: Occupational Exposures
-Section 1: Occupationally Exposed Persons
 Art. 51
 
 Definition and principles
@@ -1536,9 +1648,12 @@ c.
 work or undergo training at least once a week in supervised areas as defined
 in Article 85 and may thus be exposed to an increased ambient dose rate.
 
-2 Persons who are subject solely to radon exposure at their workplace are only
+2 Persons
+
+who are subject solely to radon exposure at their workplace are only
 deemed to be occupationally exposed if they may thereby accumulate an effective
 dose of more than 10 mSv per year (Art. 167 para. 3).
+
 3 The licence holder, or in the case of aircrew the aircraft operator, shall designate all
 
 occupationally exposed persons within the enterprise.
@@ -1574,15 +1689,23 @@ Categories
 posed persons into categories A and B in accordance with paragraphs 2–4.
 2 Category A comprises persons who:
 
-22
-
 a.
+
+22
 
 may accumulate the following doses per calendar year in the course of their
 work:
 1. an effective dose greater than 6 mSv,
-2. an equivalent dose for the lens of the eye greater than 15 mSv, or
-3. an equivalent dose for the skin, hands or feet greater than 150 mSv;
+
+Radiological Protection. O
+
+2.
+3.
+
+814.501
+
+an equivalent dose for the lens of the eye greater than 15 mSv, or
+an equivalent dose for the skin, hands or feet greater than 150 mSv;
 
 b.
 
@@ -1593,16 +1716,13 @@ c.
 
 work as internal personnel at a nuclear installation.
 
-Radiological Protection Ordinance
+3 Category B comprises all occupationally exposed persons not belonging to catego-
 
-814.501
-
-3 Category B comprises all occupationally exposed persons not belonging to category A.
-
+ry A.
 4 Persons engaged in activities where the risk of accumulating doses as specified in
+
 paragraph 2 letter a is negligible shall be assigned to category B for the performance
 of these activities. This includes in particular activities:
-
 a.
 
 involving the operation of diagnostic X-ray systems in medical, dental and
@@ -1616,15 +1736,19 @@ as occupationally exposed aircrew.
 
 the conditions specified in paragraph 2, they may request the supervisory authority
 to assign the persons performing this activity to category B.
-Young people and pregnant or breastfeeding women
-
 Art. 53
+
+Young people and pregnant or breastfeeding women
 
 1 Persons aged under 16 years must not be occupationally exposed.
 2 For persons aged between 16 and 18 years and for pregnant women, the dose limits
+
 specified in Article 57 apply.
-3 From the time when a pregnancy becomes known until its completion, the radiation exposure of the pregnant woman must be determined monthly.
+3 From the time when a pregnancy becomes known until its completion, the radia-
+
+tion exposure of the pregnant woman must be determined monthly.
 4 The FDHA shall specify, in consultation with ENSI, when pregnant women must
+
 be additionally equipped with an active personal dosimeter.
 5 Pregnant women must, if they so request, be exempted from the following activi-
 
@@ -1642,36 +1766,37 @@ c.
 from activities which may only be performed by an occupationally exposed
 person in category A.
 
-6 Breastfeeding women must not perform any work with radioactive material involving an increased risk of intakes.
+6 Breastfeeding women must not perform any work with radioactive material involv-
 
+ing an increased risk of intakes.
 Art. 54
 
 Aircrew
 
 For occupationally exposed aircrew, radiation exposure must be optimised when
 establishing work plans.
+
+23
+
+814.501
 Art. 55
+
+Protection of the Ecological Balance
 
 Medical monitoring
 
 1 The licence holder must have medical assessments conducted in accordance with
 
-Article 11a of the Ordinance of 19 December 198328 on Accident Prevention (APO).
-
-28
-
-SR 832.30
-
-23
-
-814.501
-
-Protection of the Ecological Balance
+Article 11a of the Ordinance of 19 December 198330 on Accident Prevention (APO).
 
 2 Suva may subject employees to the preventive occupational medicine provisions
+
 specified in Articles 70–89 APO.
 
-Section 2: Dose Restrictions
+Section 2
+
+Dose Restrictions
+
 Art. 56
 
 Dose limits
@@ -1708,9 +1833,9 @@ Dose limit for young people and pregnant women
 
 6 mSv per calendar year.
 2 Pregnant women may only be deployed as occupationally exposed persons if it is
+
 assured that, from the time when a pregnancy becomes known until its completion,
 the effective dose to the unborn child does not exceed 1 mSv.
-
 Art. 58
 
 Measures to be taken if dose limits are exceeded
@@ -1719,6 +1844,11 @@ Measures to be taken if dose limits are exceeded
 
 is exceeded in an occupationally exposed person, then, for the rest of the calendar
 year, the person concerned may accumulate no more than:
+
+30
+
+24
+
 a.
 
 an effective dose of 1 mSv;
@@ -1728,20 +1858,20 @@ b.
 an equivalent dose of 15 mSv for the lens of the eye, and of 50 mSv for the
 skin, hands and feet.
 
+SR 832.30
+
+Radiological Protection. O
+
+814.501
+
 2 The right of the supervisory authority to grant approval in accordance with Article
 
 56 paragraph 2 is reserved.
-3
+3 If the dose limit specified in Article 57 paragraph 2 is exceeded, the women con-
 
-If the dose limit specified in Article 57 paragraph 2 is exceeded, the women concerned must not, for the remainder of their pregnancy, be deployed in controlled or
+cerned must not, for the remainder of their pregnancy, be deployed in controlled or
 supervised areas as defined in Articles 80 and 85.
-24
-
-Radiological Protection Ordinance
-
 Art. 59
-
-814.501
 
 Medical surveillance in the event of exceedance of dose limits
 
@@ -1770,6 +1900,7 @@ biological dosimetry data.
 4 If the person concerned is an employee, the physician shall also report the data to
 
 Suva.
+
 5 Suva, or the supervisory authority in the case of persons not in employment, shall
 
 take the necessary measures. It may order a temporary or permanent exclusion from
@@ -1783,12 +1914,16 @@ Dose constraints
 case of aircrew the aircraft operator, shall specify dose constraints for occupationally
 exposed persons.
 2 The principle of optimisation is deemed to be satisfied where activities do not lead
-
 to an effective dose of more than 100 µSv per calendar year for occupationally
 exposed persons.
-3 If a dose constraint is exceeded, the working practice must be reviewed and radiological protection improved.
+3 If a dose constraint is exceeded, the working practice must be reviewed and radio-
 
-Section 3: Determination of Radiation Doses (Dosimetry)
+logical protection improved.
+
+Section 3
+
+Determination of Radiation Doses (Dosimetry)
+
 Art. 61
 
 Dosimetry in occupationally exposed persons
@@ -1797,6 +1932,13 @@ Dosimetry in occupationally exposed persons
 
 vidually in accordance with Annex 4 (individual monitoring).
 2 External exposure must be determined every month.
+
+25
+
+814.501
+
+Protection of the Ecological Balance
+
 3 The supervisory authority may grant exemptions from paragraphs 1 and 2 if:
 
 a.
@@ -1807,34 +1949,33 @@ b.
 
 no appropriate dose monitoring system is available, but enhanced radiological protection measures are taken.
 
-25
-
-814.501
-
-Protection of the Ecological Balance
-
 4 The FDHA shall specify, in consultation with ENSI, how and at what intervals
+
 internal radiation exposure is to be determined. In doing so, it shall take into account
 the working conditions and the type of radionuclides used.
 5 It shall specify, in consultation with ENSI, when a second, independent dosimetry
+
 system fulfilling an additional function must be used.
+Art. 62
 
 Determination of radiation doses by calculation
-
-Art. 62
 
 1 In cases where individual dose measurement is not suitable, the licence holder
 
 must determine the radiation dose by calculation; this requires the approval of the
 supervisory authority.
-2 The FDHA, in consultation with ENSI, shall issue provisions concerning the
+
+2 The
+
+FDHA, in consultation with ENSI, shall issue provisions concerning the
 determination of radiation doses by calculation.
+
 3 In the case of aircrew, aircraft operators may themselves determine radiation doses
 by calculation. The software used for this purpose must reflect the state of the art.
 
-Reporting threshold per monitoring period
-
 Art. 63
+
+Reporting threshold per monitoring period
 
 1 For occupationally exposed persons at enterprises licensed by the FOPH, the fol-
 
@@ -1854,12 +1995,14 @@ c.
 2 When a reporting threshold is reached, the reporting duties specified in Article 65
 
 paragraph 1 letter c and Article 69 letter b arise.
+Art. 64
+
 Duties of licence holders or aircraft operators with regard to personal
 dosimetry
 
-Art. 64
+1 Licence holders, or, in the case of aircrew, aircraft operators, must have the radia-
 
-1 Licence holders, or, in the case of aircrew, aircraft operators, must have the radiation exposure of all occupationally exposed persons within the enterprise determined
+tion exposure of all occupationally exposed persons within the enterprise determined
 by an approved personal dosimetry service. They may also themselves determine
 doses by calculation as specified in Article 62 or carry out triage measurements to
 detect internal radiation exposure.
@@ -1875,17 +2018,21 @@ inform the persons concerned of the results of dosimetry;
 b.
 
 furnish them with a written summary of all doses:
-1. upon termination of employment,
-2. prior to deployment at another enterprise;
+
+Radiological Protection. O
+
+1.
+2.
+
+814.501
+
+upon termination of employment,
+prior to deployment at another enterprise;
 
 c.
 
 provide Suva with the operational, personal and dosimetry data required for
 preventive occupational medicine;
-
-Radiological Protection Ordinance
-
-814.501
 
 d.
 
@@ -1911,9 +2058,9 @@ Duties of licence holders or aircraft operators when radiation doses
 are determined by calculation
 
 1 If radiation doses are determined by calculation within the enterprise as specified
+
 in Article 62, licence holders, or, in the case of aircrew, aircraft operators, must
 report:
-
 a.
 
 the data specified in Article 73: to the Central Dose Registry (Art. 72);
@@ -1931,9 +2078,14 @@ d.
 
 a suspected exceedance of a dose limit: within one working day, to the supervisory authority and, if the person concerned is an employee, to Suva.
 
-2 For enterprises within the area supervised by ENSI, this authority shall issue additional guidelines concerning the reporting of radiation doses determined by calculation.
+2 For enterprises within the area supervised by ENSI, this authority shall issue addi-
 
-Section 4: Personal Dosimetry Services
+tional guidelines concerning the reporting of radiation doses determined by calculation.
+
+Section 4
+
+Personal Dosimetry Services
+
 Art. 66
 
 Requirements for approval
@@ -1942,11 +2094,18 @@ Requirements for approval
 
 personal dosimetry service must be approved by the competent authority
 (Art. 68).
+
 2 It shall be approved if the following requirements are met:
 
 a.
 
 It is domiciled in Switzerland.
+
+27
+
+814.501
+
+Protection of the Ecological Balance
 
 b.
 
@@ -1956,19 +2115,15 @@ c.
 
 It demonstrates to the competent authority that it has, and implements, a
 quality assurance programme.
-27
-
-814.501
 
 d.
-
-Protection of the Ecological Balance
 
 The measurement system reflects the state of the art and can be related to
 appropriate standards through an unbroken chain of comparisons.
 
-3 If a personal dosimetry service is accredited for personal dosimetry, the requirements specified in paragraph 2 letters c and d are deemed to be met.
+3 If a personal dosimetry service is accredited for personal dosimetry, the require-
 
+ments specified in paragraph 2 letters c and d are deemed to be met.
 Art. 67
 
 Approval procedure and term
@@ -1999,8 +2154,9 @@ or largely within the area supervised by this authority
 
 competent authorities shall jointly decide which of them is to be responsible for
 approval.
-3 The competent authorities must not operate any personal dosimetry services themselves.
+3 The competent authorities must not operate any personal dosimetry services them-
 
+selves.
 Art. 69
 
 Reporting duties of the personal dosimetry service
@@ -2025,22 +2181,23 @@ reached, the personal dosimetry service shall notify the licence holder and
 the supervisory authority no later than ten working days after receipt of the
 dosimeter.
 
+Radiological Protection. O
+
+814.501
+
 c.
 
 In the event of a suspected exceedance of a dose limit, the personal dosimetry service shall report the result to the licence holder, or, in the case of aircrew, to the aircraft operator, and to the supervisory authority within one
 working day. If the person concerned is an employee, it shall also inform
 Suva.
 
-Radiological Protection Ordinance
-
 d.
-
-Art. 70
-
-814.501
 
 For personal dosimetry services approved by ENSI, this authority shall issue
 reporting guidelines.
+
+Art. 70
+
 Further duties of the personal dosimetry service
 
 1 The personal dosimetry service must retain the dose values and personal details, as
@@ -2087,12 +2244,22 @@ e.
 
 to the Central Dose Registry.
 
-Section 5: Central Dose Registry
+Section 5
+
+Central Dose Registry
+
 Art. 72
 
 Responsible authority and purpose
 
 1 The FOPH shall maintain a Central Dose Registry.
+
+29
+
+814.501
+
+Protection of the Ecological Balance
+
 2 The purpose of the Registry is to record the doses determined throughout the
 period during which a person is occupationally exposed, in order to assess possible
 insurance claims on this basis.
@@ -2103,12 +2270,6 @@ a.
 to review at any time the doses accumulated per monitoring period for each
 occupationally exposed person in Switzerland;
 
-29
-
-814.501
-
-Protection of the Ecological Balance
-
 b.
 
 to conduct statistical analyses and evaluate the effectiveness of the provisions of this Ordinance;
@@ -2116,9 +2277,10 @@ to conduct statistical analyses and evaluate the effectiveness of the provisions
 c.
 
 to ensure data retention.
-Data processed
 
 Art. 73
+
+Data processed
 
 1 The following data concerning occupationally exposed persons shall be stored in
 
@@ -2134,7 +2296,7 @@ date of birth;
 c.
 
 insurance number as specified in Article 50c of the Federal Act of
-20 December 194629 on the Old-Age and Survivors’ Insurance;
+20 December 194631 on the Old-Age and Survivors’ Insurance;
 
 d.
 
@@ -2163,11 +2325,16 @@ category (A or B).
 2 For persons working in Switzerland only temporarily, the doses determined in
 
 Switzerland shall be recorded.
-Access rights
-
 Art. 74
 
+Access rights
+
 The following shall have direct electronic access to data in the Central Dose Registry:
+
+31
+
+30
+
 a.
 
 the staff of the FOPH Radiological Protection Division;
@@ -2184,38 +2351,35 @@ d.
 
 the Federal Office of Civil Aviation (FOCA): the data concerning aircrew.
 
+SR 831.10
+
+Radiological Protection. O
+
 Art. 75
+
+814.501
 
 Reporting
 
 1 The supervisory authorities shall produce annual reports on the results of personal
 
 dosimetry.
+
 2 The reports shall be published by the FOPH. It shall ensure that the persons con-
 
 cerned are not identifiable.
-
-29
-
-30
-
-SR 831.10
-
-Radiological Protection Ordinance
-
-814.501
+Art. 76
 
 Use of data for research projects
-
-Art. 76
 
 1 The FOPH may use, or make available to third parties on request, the personal data
 
 stored in the Central Dose Registry for research projects concerning the effects of
-radiation and radiological protection. The provisions of the HRA30 are applicable.
-2 The FOPH shall only make the personal data available in an anonymised form,
-unless the applicant demonstrates that:
+radiation and radiological protection. The provisions of the HRA32 are applicable.
 
+2 The FOPH shall only make the personal data available in an anonymised form,
+
+unless the applicant demonstrates that:
 a.
 
 the persons concerned have consented to the disclosure of their data; or
@@ -2224,7 +2388,10 @@ b.
 
 the applicant has been granted authorisation by the responsible ethics committee in accordance with Article 45 of the HRA.
 
-Section 6: Technical Provisions for Personal Dosimetry
+Section 6
+
+Technical Provisions for Personal Dosimetry
+
 Art. 77
 1 The FDHA, in consultation with ENSI and after a hearing with the Federal Insti-
 
@@ -2244,8 +2411,12 @@ c.
 
 standard models for calculation of radiation doses.
 
-Chapter 6: Radioactive Material and Installations
-Section 1: Controlled and Supervised Areas
+Chapter 6
+Section 1
+
+Radioactive Material and Installations
+Controlled and Supervised Areas
+
 Art. 78
 
 Principles
@@ -2253,15 +2424,13 @@ Principles
 1 In order to limit and monitor radiation exposure, the licence holder shall establish
 
 controlled or supervised areas.
+
 2 Activities involving radioactive material above the licensing limit, with the excep-
 
 tion of sealed radioactive sources, must be carried out within controlled areas in
 rooms which are designed as working areas as specified in Article 81.
-3 For rooms and locations within supervised or controlled areas where contamination
-of surfaces or indoor air or increased ambient dose rates may occur, the supervisory
-authority may order a classification into zones as specified in Article 82 and dispense with the establishment of working areas.
 
-30
+32
 
 SR 810.30
 
@@ -2269,20 +2438,22 @@ SR 810.30
 
 814.501
 
-Art. 79
-
 Protection of the Ecological Balance
+
+3 For rooms and locations within supervised or controlled areas where contamination
+
+of surfaces or indoor air or increased ambient dose rates may occur, the supervisory
+authority may order a classification into zones as specified in Article 82 and dispense with the establishment of working areas.
+Art. 79
 
 Restriction of ambient doses
 
-1
+1 The room or area in which installations are operated or radioactive material is
 
-The room or area in which installations are operated or radioactive material is
 handled must be designed or shielded in such a way that no limits are exceeded.
+2 At
 
-2
-
-At locations outside of controlled and supervised areas where members of the
+locations outside of controlled and supervised areas where members of the
 public may be continuously present, the weekly ambient dose must not exceed
 0.02 mSv. At locations where people are not continuously present, this value may be
 exceeded by up to a factor of five.
@@ -2296,7 +2467,10 @@ must be taken into account.
 
 ent dose within and outside of controlled and supervised areas.
 
-Section 2: Controlled Areas
+Section 2
+
+Controlled Areas
+
 Art. 80
 
 Definition
@@ -2330,22 +2504,22 @@ trolled areas if this is appropriate for organisational reasons.
 authorised persons.
 5 Controlled areas must be clearly delimited and marked as specified in Annex 8.
 6 The licence holder must supervise compliance with guidance values for ambient
+
 dose rates, contamination and indoor air activity concentrations, and compliance
 with protection measures and safety provisions within controlled areas.
+32
+
+Radiological Protection. O
 
 Art. 81
+
+814.501
 
 Working areas
 
 1 Working areas must be established within a controlled area in separate rooms
 
 reserved for these purposes.
-
-32
-
-Radiological Protection Ordinance
-
-814.501
 
 2 They shall be classified into the following types, according to the activity of the
 
@@ -2377,8 +2551,9 @@ provided that radiological protection is assured.
 
 intakes, assign working areas to a different type from that specified in paragraph 2,
 provided that only activities involving a low risk of inhalation are carried out therein.
-7 The FDHA, in consultation with ENSI, shall issue the necessary regulations concerning protection measures.
+7 The FDHA, in consultation with ENSI, shall issue the necessary regulations con-
 
+cerning protection measures.
 Art. 82
 
 Zones
@@ -2391,9 +2566,11 @@ degree of contamination present or to be expected.
 elevated ambient dose rates, areas with maximum permissible ambient dose rates
 must be established and designated as specified in Annex 10.
 3 The supervisory authority may in exceptional cases approve other zone and area
-types if radiological protection is equally well or better assured.
-4 The FDHA, in consultation with ENSI, shall issue regulations concerning protection measures for the various zone and area types.
 
+types if radiological protection is equally well or better assured.
+4 The FDHA, in consultation with ENSI, shall issue regulations concerning protec-
+
+tion measures for the various zone and area types.
 Art. 83
 
 Treatment after discontinuation of activities
@@ -2404,20 +2581,22 @@ and if necessary also for the surrounding areas, including all installations and
 remaining material, the licence holder must ensure that the clearance measurement
 criteria specified in Article 106 are met and the immission limits specified in Article
 24 are not exceeded.
-2 The licence holder must demonstrate to the supervisory authority that the duty
-specified in paragraph 1 is fulfilled.
-3 The licence holder may only use the controlled areas concerned for other purposes
 
-after approval has been granted by the supervisory authority.
 33
 
 814.501
 
 Protection of the Ecological Balance
 
-Guidance values for contamination
+2 The licence holder must demonstrate to the supervisory authority that the duty
 
+specified in paragraph 1 is fulfilled.
+3 The licence holder may only use the controlled areas concerned for other purposes
+
+after approval has been granted by the supervisory authority.
 Art. 84
+
+Guidance values for contamination
 
 1 Before persons leave, or materials are removed from, controlled areas, it must be
 
@@ -2427,12 +2606,17 @@ Article 106 apply.
 10 times the guidance value specified in Annex 3 Column 12, decontamination
 measures must be implemented or other appropriate protection measures adopted.
 3 If, in controlled areas, part of the contamination will remain attached to the surface
+
 under foreseeable conditions of handling, the guidance values specified in Annex 3
 Column 12 shall only apply to the transferable contamination.
 
-Section 3: Supervised Areas
+Section 3
+
+Supervised Areas
+
 Art. 85
 1 Supervised areas means areas which are subject to specific requirements for the
+
 purpose of protecting against exposures to ionising radiation from the operation of
 installations or the handling of sealed radioactive sources.
 2 The following are to be established as supervised areas:
@@ -2452,8 +2636,10 @@ areas in which persons may accumulate an effective dose of more than
 1 mSv per calendar year from external radiation exposure.
 
 3 The licence holder must ensure that, if elevated ambient dose rates occur during
+
 the operation of installations or the handling of sealed radioactive sources, only
 authorised persons can be present in supervised areas.
+
 4 The licence holder must monitor compliance with the guidance values for ambient
 
 dose rates and compliance with protection measures and safety provisions within
@@ -2466,20 +2652,23 @@ aircrew.
 7 In rooms in which only compact dental X-ray systems are operated, the establish-
 
 ment of supervised areas is not necessary.
-
 34
 
-Radiological Protection Ordinance
+Radiological Protection. O
+
+Section 4
+
+Duties when handling Radiation Sources
+
+Art. 86
+
+Inventory, record-keeping and reporting duties
 
 814.501
 
-Section 4: Duties when handling Radiation Sources
-Inventory, record-keeping and reporting duties
+1 When handling sealed radioactive sources, licence holders must maintain an inven-
 
-Art. 86
-1
-
-When handling sealed radioactive sources, licence holders must maintain an inventory.
+tory.
 2 They must keep records of the purchase, use, transfer and disposal of radioactive
 
 materials.
@@ -2535,7 +2724,16 @@ d.
 
 the type of storage and the requirements for facilities for the storage of radioactive materials.
 
-Section 5: Measuring Instruments
+35
+
+814.501
+
+Protection of the Ecological Balance
+
+Section 5
+
+Measuring Instruments
+
 Art. 89
 
 Measuring instruments for ionising radiation
@@ -2543,26 +2741,21 @@ Measuring instruments for ionising radiation
 1 Licence holders must ensure that the enterprise has the necessary number of suita-
 
 ble measuring instruments for ionising radiation.
-35
-
-814.501
-
-Protection of the Ecological Balance
 
 2 In rooms or areas where radiation sources are handled or operated and a related
 
 hazard exists, suitable measuring instruments for ionising radiation must be available at all times to monitor dose rates and surface or airborne contamination.
-Requirements for measuring instruments for ionising radiation
-
 Art. 90
 
-Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 200631 and the implementing provisions issued by
+Requirements for measuring instruments for ionising radiation
+
+Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 200633 and the implementing provisions issued by
 the Federal Department of Justice and Police (FDJP) in consultation with the FDHA
 and the Federal Department of the Environment, Transport, Energy and Communications (DETEC).
+Art. 91
+
 Requirements for the use of measuring instruments for ionising
 radiation
-
-Art. 91
 
 The FDHA, in consultation with ENSI, shall specify:
 a.
@@ -2584,7 +2777,10 @@ ionising radiation at appropriate intervals, using suitable radiation sources.
 
 parison exercises.
 
-Section 6: Design and Marking of Sealed Radioactive Sources
+Section 6
+
+Design and Marking of Sealed Radioactive Sources
+
 Art. 93
 
 Design
@@ -2592,9 +2788,21 @@ Design
 1 With regard to design, sealed radioactive sources must reflect the state of the art
 
 when they are placed on the market.
+
 2 For sealed radioactive sources, the radionuclides selected must be chemically as
 
 stable as possible.
+
+33
+
+36
+
+SR 941.210
+
+Radiological Protection. O
+
+814.501
+
 3 If sealed radioactive sources are used exclusively as gamma or neutron emitters,
 
 shielding must be provided which prevents the escape of alpha or beta radiation.
@@ -2605,27 +2813,17 @@ Marking
 1 Sealed radioactive sources and their containers must be marked in such a way as to
 
 permit identification of the source at any time.
-31
-
-36
-
-SR 941.210
-
-Radiological Protection Ordinance
-
-814.501
-
 2 The manufacturer or supplier of a high-activity sealed source as defined in Arti-
 
 cle 96 must ensure that it can be identified by a unique number. This number must
 be engraved or stamped on the source and on the source container.
 3 The radionuclide, activity, date of manufacture and measurement, and if appropri-
 
-ate the classification according to ISO 291932, must be immediately apparent or
+ate the classification according to ISO 291934, must be immediately apparent or
 ascertainable from the marking.
 4 The supervisory authority may grant exemptions from paragraphs 1–3 if marking is
-not practicable or if reusable source containers are used.
 
+not practicable or if reusable source containers are used.
 Art. 95
 
 Further requirements for placing on the market
@@ -2634,31 +2832,52 @@ Further requirements for placing on the market
 
 for leak tightness and absence of contamination. Testing must be carried out by a
 body accredited for this activity or recognised by the supervisory authority.
+
 2 The capsule of sealed radioactive sources whose activity is greater than 100 times
-the licensing limit must comply with the requirements of ISO 291933 for the intended application and be classified accordingly.
-3 In
 
-justified cases, the supervisory authority may grant exemptions from paragraphs 1 and 2 or require additional quality tests.
+the licensing limit must comply with the requirements of ISO 291935 for the intended application and be classified accordingly.
+3 In justified cases, the supervisory authority may grant exemptions from para-
 
-Section 7: High-Activity Sealed Sources
+graphs 1 and 2 or require additional quality tests.
+
+Section 7
+
+High-Activity Sealed Sources
+
 Art. 96
 
 Definition
 
 High-activity sealed source means a sealed radioactive source whose activity is
 greater than the activity value specified in Annex 9.
+
+34
+
+35
+
+ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
+requirements and classification. The ISO standards referred to in this Ordinance can be
+consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
+be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
+requirements and classification. The ISO standards referred to in this Ordinance can be
+consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
+be purchased from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+
+37
+
+814.501
 Art. 97
+
+Protection of the Ecological Balance
 
 Inventory
 
 1 The licensing authority shall maintain an inventory of licence holders and of the
 
 high-activity sealed sources in their possession.
+
 2 The inventory shall include:
-
-32
-
-33
 
 a.
 
@@ -2667,23 +2886,6 @@ the identification number;
 b.
 
 the supplier;
-
-ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
-requirements and classification. The ISO standards referred to in this Ordinance can be
-consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
-be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400
-Winterthur; www.snv.ch.
-ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
-requirements and classification. The ISO standards referred to in this Ordinance can be
-consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
-be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400
-Winterthur; www.snv.ch.
-
-37
-
-814.501
-
-Protection of the Ecological Balance
 
 c.
 
@@ -2699,9 +2901,9 @@ the activity of the source at the time of production, first placing on the marke
 
 3 The licensing authority shall continuously update the inventory.
 
-Requirements
-
 Art. 98
+
+Requirements
 
 1 Before a licence is granted for handling high-activity sealed sources, the applicant
 
@@ -2712,19 +2914,25 @@ disposal.
 source and, where relevant, its protective container is in good condition and is still
 present at its place of use or storage. The licence holder shall report the results of the
 inspection to the licensing authority.
+Art. 99
+
 Safety and security
 
-Art. 99
 1 For
 
 each high-activity sealed source, the licence holder shall define adequate
 measures and procedures aimed at preventing unauthorised access to or loss or theft
 of the source or its damage by fire, and shall document the measures and procedures.
+
 2 The FDHA, in consultation with ENSI, shall define the principles for the structural,
+
 technical, organisational and administrative requirements for safety and security
 measures.
 
-Section 8: Quality Assurance Measures
+Section 8
+
+Quality Assurance Measures
+
 Art. 100
 1 The licence holder must ensure that radiation sources:
 
@@ -2740,18 +2948,20 @@ are regularly inspected and maintained.
 
 display and image documentation equipment, nuclear medicine examination systems
 and activimeters.
+
+38
+
+Radiological Protection. O
+
+814.501
+
 3 The FDHA may, in consultation with ENSI, define the minimum scope and the
+
 periodicity of testing, the minimum scope of the quality assurance programme and
 the requirements for the implementing bodies. It shall take into account national and
 international quality assurance standards.
 
-38
-
-Radiological Protection Ordinance
-
-814.501
-
-Section 9:
+Section 9
 Transport and Import, Export and Transit of Radioactive Material
 Art. 101
 
@@ -2783,6 +2993,7 @@ the relevant regulations and are properly maintained.
 
 transport of radioactive material, certified by an accredited body, it shall be assumed
 that they implement an appropriate quality assurance programme.
+
 4 The consignors must verify that the contracted transporter, if necessary, has a
 
 licence for the transport of radioactive material.
@@ -2802,6 +3013,9 @@ customs offices designated by the Directorate General of Customs.
 2 The customs declaration for import, export, or transit must include the following
 
 details:
+
+36
+
 a.
 
 the precise designation of the goods;
@@ -2813,9 +3027,15 @@ lowest licensing limits must be indicated);
 
 c.
 
-the total activity per radionuclide in Bq34;
+the total activity per radionuclide in Bq36;
+Bq = becquerel
 
+39
+
+814.501
 d.
+
+Protection of the Ecological Balance
 
 the licence number of the recipient (for imports) or the sender (for exports)
 in Switzerland.
@@ -2824,20 +3044,14 @@ in Switzerland.
 
 or in a duty-free warehouse, the depositor must present to the customs office a
 licence as specified in Article 28 of the RPA.
+4 The licensing authority may request that a separate licence application be submit-
 
-34
+ted for each import, export and transit of high-activity sealed sources.
 
-Bq = becquerel
+Section 10
 
-39
+Orphan Radioactive Materials
 
-814.501
-
-Protection of the Ecological Balance
-
-4 The licensing authority may request that a separate licence application be submitted for each import, export and transit of high-activity sealed sources.
-
-Section 10: Orphan Radioactive Materials
 Art. 104
 1 If there is an increased likelihood of orphan radioactive materials being encoun-
 
@@ -2860,12 +3074,20 @@ enterprises which prepare scrap metals for export.
 
 2 The duties of the enterprises concerned shall be specified in the licence.
 
-Section 11: Clearance
+Section 11
+
+Clearance
+
 Art. 105
 
 Clearance from mandatory licensing and supervision
 
 Handling of the following shall be cleared from mandatory licensing and supervision:
+
+37
+
+40
+
 a.
 
 material discharged to the environment in accordance with Articles 111–
@@ -2874,7 +3096,7 @@ material discharged to the environment in accordance with Articles 111–
 b.
 
 material cleared or discharged to the environment in accordance with the
-Radiological Protection Ordinance of 22 June 199435;
+Radiological Protection Ordinance of 22 June 199437;
 
 c.
 
@@ -2883,28 +3105,22 @@ material from an activity subject to mandatory licensing cleared in accordance w
 e.
 
 NORM discharged to the environment in accordance with Article 169.
+[AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
+No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
+2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
+3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
+
+Radiological Protection. O
 
 Art. 106
+
+814.501
 
 Clearance measurement and other clearance methods
 
 1 Licence holders may clear the handling of material from mandatory licensing and
 
 supervision if they demonstrate by a measurement (clearance measurement) that:
-
-35
-
-40
-
-[AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
-No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
-2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
-3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
-
-Radiological Protection Ordinance
-
-814.501
-
 a.
 
 the maximum ambient dose rate at a distance of 10 cm from the surface, allowing for natural radiation, is less than 0.1 µSv per hour; and
@@ -2917,8 +3133,10 @@ one of the following requirements is met:
 specific activity is equal to the clearance limit.
 
 2 If persons may be contaminated when handling material cleared in accordance with
+
 paragraph 1, it must additionally be ensured by a measurement that the surface
 contamination guidance value specified in Annex 3 Column 12 is complied with.
+
 3 For the averaging of the values measured in accordance with paragraphs 1 and 2 to
 
 ensure non-exceedance of the clearance limit or the surface contamination guidance
@@ -2953,9 +3171,8 @@ one of the following requirements is met:
 2. the supervisory authority has approved the models and calculations
 used to demonstrate that the clearance limit is not exceeded.
 
-6
+6 The supervisory authority may define the conditions under which the results of a
 
-The supervisory authority may define the conditions under which the results of a
 clearance measurement must be reported to it prior to the clearance of the materials.
 Art. 107
 
@@ -2971,8 +3188,12 @@ is without prejudice to Articles 111–116 and 169.
 
 Protection of the Ecological Balance
 
-Chapter 7: Radioactive Waste
-Section 1: Principle
+Chapter 7
+Section 1
+
+Radioactive Waste
+Principle
+
 Art. 108
 
 Definition
@@ -2989,6 +3210,7 @@ initiated within three years from the last use, is considered to be reuse. The s
 2 The supervisory authority may request that radioactive material be subjected to
 
 reuse.
+
 Art. 110
 
 Monitoring and documentation
@@ -3006,7 +3228,10 @@ c.
 
 keep records of radioactive waste discharged to the environment.
 
-Section 2: Discharge to the Environment
+Section 2
+
+Discharge to the Environment
+
 Art. 111
 
 Principles
@@ -3039,7 +3264,7 @@ c.
 the total activity per week and licence is not greater than the activity of
 10 kg of a material whose specific activity is equal to the clearance limit.
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -3058,6 +3283,7 @@ atmosphere or in wastewater to surface waters.
 where appropriate, discharge activity concentrations for each discharge site on a
 case-by-case basis.
 3 It shall specify the discharge rates and discharge activity concentrations in such a
+
 way that the source-related dose constraint in accordance with Article 13 paragraph
 3 and the immission limits in accordance with Article 24 are not exceeded.
 4 It may increase by up to a factor of three the discharge activity concentrations in
@@ -3081,8 +3307,8 @@ special measurements as part of immission monitoring and to report the results.
 
 background radiation measurements be carried out before operations are commenced.
 5 The licence holder may, with the approval of the supervisory authority, engage
-external bodies to carry out monitoring measurements.
 
+external bodies to carry out monitoring measurements.
 Art. 114
 
 Landfilling with the approval of the licensing authority
@@ -3140,7 +3366,7 @@ Incineration with the approval of the licensing authority
 
 1 Combustible radioactive waste may, with the approval of the licensing authority, be
 
-incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 201536 if:
+incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 201538 if:
 a.
 
 compliance with the clearance limit can be demonstrated by monitoring of
@@ -3159,7 +3385,10 @@ the licensing limit.
 
 tible radioactive waste containing radionuclides other than those specified in paragraph 1 letter b.
 
-Section 3: Treatment of Radioactive Waste
+Section 3
+
+Treatment of Radioactive Waste
+
 Art. 117
 
 Decay storage
@@ -3168,13 +3397,13 @@ Decay storage
 
 or less must, whenever possible, be retained at the sites where it arises until its
 activity has decayed to such an extent that it can be measured for clearance in accordance with Article 106 or discharged within the licensed discharge rate in accordance with Article 112 paragraph 2.
-36
+38
 
 44
 
 SR 814.600
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -3198,8 +3427,11 @@ b.
 marked and provided with documentation indicating the type of waste, activity content and time of possible clearance.
 
 4 Prior to clearance, it must be ensured that Article 106, or Article 112 or 115, is
-complied with.
 
+complied with.
+5 The licensing authority shall specify the technical requirements for decay storage
+
+and any related activities.39
 Art. 118
 
 Gases, dust, aerosols and liquids
@@ -3208,11 +3440,17 @@ Gases, dust, aerosols and liquids
 
 charged to the environment must be retained by suitable technical devices.
 2 Liquid radioactive waste which may not be discharged to the environment must be
+
 converted to a chemically stable solid form.
-3 The supervisory authority may grant exemptions from paragraphs 1 and 2 or permit additional treatment options if an alternative more favourable for people and the
+3 The supervisory authority may grant exemptions from paragraphs 1 and 2 or per-
+
+mit additional treatment options if an alternative more favourable for people and the
 environment can thereby be realised.
 
-Section 4: Delivery of Radioactive Waste
+Section 4
+
+Delivery of Radioactive Waste
+
 Art. 119
 
 Radioactive waste subject to mandatory delivery
@@ -3233,22 +3471,24 @@ radioactive waste with a short half-life as specified in Article 117.
 3 The FDHA shall define the technical details for the treatment of radioactive waste
 
 subject to mandatory delivery prior to its receipt by the federal collection centre.
-Art. 120
-1
 
-Designation and duties of the federal collection centre
+39
 
-The federal collection centre shall be operated by the Paul Scherrer Institute (PSI).
+Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
 
 45
 
 814.501
+Art. 120
 
 Protection of the Ecological Balance
 
-2 The PSI shall take receipt of radioactive waste subject to mandatory delivery and
-be responsible for stacking, treatment and interim storage.
+Designation and duties of the federal collection centre
 
+1 The federal collection centre shall be operated by the Paul Scherrer Institute (PSI).
+2 The PSI shall take receipt of radioactive waste subject to mandatory delivery and
+
+be responsible for stacking, treatment and interim storage.
 Art. 121
 
 Coordination group
@@ -3256,8 +3496,12 @@ Coordination group
 A coordination group comprising representatives from the FOPH, ENSI and the PSI
 shall make recommendations to the supervisory and licensing authorities on ensuring the safe receipt of radioactive waste subject to mandatory delivery.
 
-Chapter 8: Failures
-Section 1: Definition
+Chapter 8
+Section 1
+
+Failures
+Definition
+
 Art. 122
 Failure means an event which involves the deviation of an installation, article or
 activity from normal operation, and which:
@@ -3273,7 +3517,10 @@ c.
 
 has or could have led to the exceedance of a dose limit.
 
-Section 2: Preparedness
+Section 2
+
+Preparedness
+
 Art. 123
 
 Design of enterprises
@@ -3282,6 +3529,9 @@ Design of enterprises
 2 The enterprise must be designed in such a way that the following requirements are
 
 met:
+
+46
+
 a.
 
 For failures with an expected frequency of more than 10-1 per year, it must
@@ -3299,7 +3549,11 @@ For failures with an expected frequency of between 10-2 and 10-4 per year,
 the dose resulting from a single such event for members of the public must
 not be greater than 1 mSv.
 
+Radiological Protection. O
+
 d.
+
+814.501
 
 For failures with an expected frequency of between 10-4 and 10-6 per year,
 the dose resulting from a single such event for members of the public must
@@ -3309,15 +3563,12 @@ dose in individual cases.
 3 The enterprise must be designed in such a way that only a small number of failures
 
 as specified in paragraph 2 letters c or d can occur.
-46
-
-Radiological Protection Ordinance
-
-814.501
 
 4 For failures as specified in paragraph 2 letters c and d and for failures which have
+
 an expected frequency of less than 10-6 per year, but which could have major impacts, the supervisory authority shall require the enterprise to adopt the necessary
 preparedness measures.
+
 5 The supervisory authority shall specify on a case-by-case basis the methodology
 
 and boundary conditions for the analysis of failures and for their assignment to the
@@ -3325,8 +3576,8 @@ frequency classes specified in paragraph 2 letters b–d. The effective dose or 
 equivalent doses arising from failure-related exposure of persons must be determined in accordance with the current state of science and technology, using the
 assessment quantities and dose coefficients specified in Annexes 3, 5 and 6.
 6 For enterprises where failures as specified in paragraph 2 letter d may occur, the
-supervisory authority may order:
 
+supervisory authority may order:
 a.
 
 the measurement of installation parameters which are required to monitor
@@ -3375,11 +3626,6 @@ Preparedness measures
 
 their effects can be managed.
 2 They must issue directives concerning the emergency measures to be adopted.
-3 They must ensure that appropriate resources are available at all times for the management of failures and their effects; in rooms where radioactive materials are
-handled, this also applies to firefighting.
-4 They must ensure that staff receive regular instruction on rules of behaviour, are
-trained in emergency measures and are familiarised with the location and use of the
-relevant resources.
 
 47
 
@@ -3387,18 +3633,31 @@ relevant resources.
 
 Protection of the Ecological Balance
 
+3 They must ensure that appropriate resources are available at all times for the man-
+
+agement of failures and their effects; in rooms where radioactive materials are
+handled, this also applies to firefighting.
+4 They must ensure that staff receive regular instruction on rules of behaviour, are
+
+trained in emergency measures and are familiarised with the location and use of the
+relevant resources.
 5 They must take appropriate measures to ensure that, in a particular case, the per-
 
 sons deployed to manage failures and their effects do not receive an effective dose
 of more than 50 mSv or, to save human lives, more than 250 mSv.
+
 6 They must inform the competent cantonal authorities and emergency services of
+
 the radioactive materials present in the enterprise.
 7 The supervisory authority may require that exercises be conducted to test reporting
 
 channels, the functionality of resources and the necessary skills of staff. It may
 organise exercises itself.
 
-Section 3: Management
+Section 3
+
+Management
+
 Art. 126
 
 Licence holders’ emergency measures
@@ -3439,6 +3698,9 @@ Art. 127
 Licence holders’ reporting duties
 
 Licence holders must report failures in a timely manner, as follows:
+
+48
+
 a.
 
 every failure: to the supervisory authority;
@@ -3452,39 +3714,35 @@ c.
 
 failures within the area supervised by Suva: in addition, to the FOPH;
 
+Radiological Protection. O
+
 d.
+
+814.501
 
 failures leading to an exceedance of the dose limit for occupationally exposed persons in the enterprise: to Suva.
 
 Art. 128
-1
 
 Duties of the supervisory authority
 
-The supervisory authority shall assess the failure. Within the area supervised by
+1 The supervisory authority shall assess the failure. Within the area supervised by
+
 Suva, the FOPH must be informed of the assessment.
-
-48
-
-Radiological Protection Ordinance
-
-814.501
-
 2 The supervisory authority shall forward to the authorities concerned any infor-
 
 mation on failures which is required for the fulfilment of a responsibility.
-3
+3 ENSI shall report to the IAEA the rating of a failure on the International Nuclear
 
-ENSI shall report to the IAEA the rating of a failure on the International Nuclear
-and Radiological Event Scale (INES)37 from Level 2 upwards.
+and Radiological Event Scale (INES)40 from Level 2 upwards.
 Art. 129
 
 Licence holders’ investigation and reporting
 
 1 After an failure, licence holders must carry out an investigation without delay.
 2 The results of the investigation must be recorded in a report. The report must
-contain:
 
+contain:
 a.
 
 a description of the failure, the cause, the effects determined and other possible effects, and the measures taken;
@@ -3510,25 +3768,19 @@ Provision of information on failures
 The supervisory authority shall ensure that the persons and the cantons concerned
 and the public are informed about failures in a timely manner.
 
-Title 3: Emergency Exposure Situations
-Chapter 1: Definition and Reference Levels
+Title 3
+Chapter 1
+
+Emergency Exposure Situations
+Definition and Reference Levels
+
 Art. 132
 
 Definition
 
 Emergency means an failure as defined in Article 122, or another event involving
 increased radioactivity, which necessitates immediate action to mitigate or avert
-serious adverse consequences for human health and safety, living conditions and the
-environment.
-Art. 133
-
-Reference levels for the public
-
-1 In emergency exposure situations, a reference level of 100 mSv in the first year
-
-applies for members of the public.
-
-37
+40
 
 The event scale can be consulted on the website of the Swiss Federal Nuclear Safety
 Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
@@ -3539,12 +3791,21 @@ Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
 
 Protection of the Ecological Balance
 
+serious adverse consequences for human health and safety, living conditions and the
+environment.
+Art. 133
+
+Reference levels for the public
+
+1 In emergency exposure situations, a reference level of 100 mSv in the first year
+
+applies for members of the public.
 2 The Federal Civil Protection Crisis Management Board (CCMB), which is respon-
 
 sible for dealing with incidents of national importance relevant to the protection of
-the population in accordance with the Ordinance of 2 March 201838 on the Federal
+the population in accordance with the Ordinance of 2 March 201841 on the Federal
 Civil Protection Crisis Management Board (CCMBO), may request the Federal
-Council to set a lower reference level, depending on the specific situation.39
+Council to set a lower reference level, depending on the specific situation.42
 Art. 134
 
 Reference levels for persons with special responsibilities
@@ -3552,13 +3813,16 @@ Reference levels for persons with special responsibilities
 1 In emergency exposure situations, a deployment-related reference level of 50 mSv
 
 per year applies for persons with special responsibilities.
-2 The CCMB40 may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with
+2 The CCMB43 may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with
 special responsibilities.
 3 For saving human lives, preventing serious damage to health or averting disasters,
 
 a reference level of 250 mSv per year applies.
 
-Chapter 2: Preparatory Measures
+Chapter 2
+
+Measures
+
 Art. 135
 
 Implementation of emergency preparedness
@@ -3570,23 +3834,19 @@ authorities and the cantons, is responsible for preparing the national emergency
 response plan.
 
 2 The FOPH, in cooperation with the FOCP, shall prepare the radiological protection
+
 strategy for the national emergency response plan. This must be based on reference
 levels. For nuclear power plant scenarios, ENSI shall provide the necessary foundations.
 3 The FOCP, together with the FOPH, is responsible for preparing the sampling and
-measuring organisation specified in Article 4a of the Ordinance of 17 October
-200741 on the National Emergency Operations Centre (ONEOC).
-4 The FOPH is responsible for preparing the measures required for the protection of
-public health. This is without prejudice to preparations for protective measures during
-the acute phase as specified in the CCMBO42.
-5 The FOPH is responsible for the maintenance of knowledge on the treatment of
 
-severely irradiated persons.
-38
-39
-40
+measuring organisation specified in Article 4a of the Ordinance of 17 October
+200744 on the National Emergency Operations Centre (ONEOC).
 
 41
 42
+43
+
+44
 
 50
 
@@ -3597,14 +3857,18 @@ Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal 
 Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This
 amendment has been made throughout the text.
 SR 520.18
-SR 520.17. Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on
-the Federal Civil Protection Crisis Management Board, in force since 1 April 2018
-(AS 2018 1093). This amendment has been made throughout the text.
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
+4 The FOPH is responsible for preparing the measures required for the protection of
+
+public health. This is without prejudice to preparations for protective measures during
+the acute phase as specified in the CCMBO45.
+5 The FOPH is responsible for the maintenance of knowledge on the treatment of
+
+severely irradiated persons.
 6 The FOPH and ENSI, together with the NEOC, shall develop methods and models
 
 for determining radiation doses.
@@ -3614,25 +3878,32 @@ Preparation of emergency response measures in the vicinity of
 enterprises
 
 1 For enterprises where, given the licensed quantity and activity of radionuclides, an
+
 emergency may occur, the licensing authority shall specify on a case-by-case basis
 to what extent they are required to participate in preparing and implementing emergency response measures in the surrounding area, or to adopt such measures themselves.
+
 2 The licensing authority shall involve the competent cantonal authorities and emer-
 
 gency services in preparing emergency response measures and inform them of the
 measures adopted.
-3 For warnings and alerts and for preparing and implementing measures to protect
-against increased radioactivity in the vicinity of nuclear installations, the Emergency
-Response Ordinance of 20 October 201043 and the Alerts and Safety Radio Network
-Ordinance of 18 August 201044 apply.
 
-Chapter 3: Management
+3 For warnings and alerts and for preparing and implementing measures to protect
+
+against increased radioactivity in the vicinity of nuclear installations, the Emergency
+Response Ordinance of 20 October 201046 and the Alerts and Safety Radio Network
+Ordinance of 18 August 201047 apply.
+
+Chapter 3
+
+Management
+
 Art. 137
 
 Reporting duty
 
 The FOPH shall report an emergency to the World Health Organization (WHO) in
 accordance with the International Health Regulations (2005) adopted on 23 May
-200545.
+200548.
 Art. 138
 
 Duty to provide information
@@ -3640,43 +3911,47 @@ Duty to provide information
 The supervisory authority shall ensure that information on emergencies is provided
 in a timely manner to the persons concerned at the enterprise, the public and the
 cantons concerned.
-Art. 139
 
-Determination of radiation doses
-
-1
-
-The FOPH is responsible for the calculation, assessment and verification of radiation doses to the public. In the acute phase of a crisis, the NEOC shall assume this
-responsibility in accordance with the CCMBO46.
-
-2 For simplified dose calculations, the dose coefficients specified in Annexes 5 and 6
-apply.
-
-43
-44
 45
-46
 
-SR 732.33
+46
+47
+48
+
+SR 520.17. Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on
+the Federal Civil Protection Crisis Management Board, in force since 1 April 2018
+(AS 2018 1093). This amendment has been made throughout the text.
+[AS 2010 5191, 2018 4335. AS 2018 4953 Annex 5 No I ]. See now the O of
+14 Nov. 2018 (RS 732.33).
 SR 520.12
 SR 0.818.103
-SR 520.17
 
 51
 
 814.501
-
-Art. 140
+Art. 139
 
 Protection of the Ecological Balance
+
+Determination of radiation doses
+
+1 The FOPH is responsible for the calculation, assessment and verification of radia-
+
+tion doses to the public. In the acute phase of a crisis, the NEOC shall assume this
+responsibility in accordance with the CCMBO49.
+
+2 For simplified dose calculations, the dose coefficients specified in Annexes 5 and 6
+apply.
+
+Art. 140
 
 Management in emergency exposure situations
 
 1 In emergency exposure situations, the CCMB is responsible for management in
 
-accordance with the CCMBO47. It shall take into account the implementation of
+accordance with the CCMBO50. It shall take into account the implementation of
 emergency preparedness as specified in Article 135.
-2 In a crisis, the NEOC shall deploy the sampling and measuring organisation specified in Article 4a paragraph 4 of the ONEOC48.
+2 In a crisis, the NEOC shall deploy the sampling and measuring organisation specified in Article 4a paragraph 4 of the ONEOC51.
 3 The FOPH shall support the NEOC in preparing monitoring programmes.
 4 The FOPH shall advise the CCMB on ordering measures to protect public health.
 
@@ -3688,7 +3963,10 @@ The CCMB, on the basis of the radiological situation, shall request the Federal
 Council to order the transition from an emergency exposure situation to an existing
 or planned exposure situation.
 
-Chapter 4: Persons with Special Responsibilities
+Chapter 4
+
+Persons with Special Responsibilities
+
 Art. 142
 
 Groups of persons
@@ -3696,6 +3974,13 @@ Groups of persons
 1 In an emergency exposure situation, the following are required to assume respon-
 
 sibility for tasks in accordance with Article 20 paragraph 2 letter b of the RPA:
+
+49
+50
+51
+
+52
+
 a.
 
 members of authorities and administrative bodies;
@@ -3718,7 +4003,15 @@ e.
 persons and undertakings, for indirect intervention, such as at-source
 measures designed to prevent further contamination of the surrounding area;
 
+SR 520.17
+SR 520.17
+SR 520.18
+
+Radiological Protection. O
+
 f.
+
+814.501
 
 healthcare professionals and medical staff, for the care of radiation victims
 or other persons affected;
@@ -3735,21 +4028,9 @@ persons and undertakings required to sustain indispensable public services.
 
 apply.
 3 Persons under 18 years of age and pregnant women shall be exempted from tasks
+
 as specified in paragraph 1.
-
-47
-48
-
-52
-
-SR 520.17
-SR 520.18
-
-Radiological Protection Ordinance
-
 Art. 143
-
-814.501
 
 Protection of health
 
@@ -3757,6 +4038,7 @@ Protection of health
 
 at appropriate intervals by means of suitable measurements.
 2 If persons with special responsibilities have received an effective dose of more
+
 than 250 mSv, they must be placed under medical surveillance.
 3 The medical surveillance and duties in the event of an exceedance are governed by
 
@@ -3779,8 +4061,8 @@ the radiological protection activities which the persons may perform on the
 basis of their instruction.
 
 2 The authorities, administrative bodies, organisations and undertakings concerned
-are responsible for providing instruction.
 
+are responsible for providing instruction.
 Art. 145
 
 Equipment
@@ -3806,50 +4088,65 @@ Insurance cover and compensation
 1 In the event of increased radioactivity, persons with special responsibilities are
 
 insured against accidents and illness.
-2 If the cover provided by compulsory accident insurance and existing private insur-
-
-ance is not sufficient, the Confederation shall guarantee benefits in accordance with
-the provisions of the Federal Act of 19 June 199249 on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
-3 If, as a result of their activities, persons and undertakings with special responsibili-
-
-ties incur costs that are not covered, they shall receive compensation from the Confederation. The DDPS shall regulate the processing of financial claims.
-
-49
-
-SR 833.1
-
 53
 
 814.501
 
 Protection of the Ecological Balance
 
-Chapter 5:
+2 If the cover provided by compulsory accident insurance and existing private insur-
+
+ance is not sufficient, the Confederation shall guarantee benefits in accordance with
+the provisions of the Federal Act of 19 June 199252 on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
+3 If, as a result of their activities, persons and undertakings with special responsibili-
+
+ties incur costs that are not covered, they shall receive compensation from the Confederation. The DDPS shall regulate the processing of financial claims.
+
+Chapter 5
 Exceedance of Maximum Concentrations for Radionuclides in Foods
 Art. 147
 1 If, in an emergency exposure situation or in the subsequent existing exposure
+
 situation, the cantonal enforcement authorities determine an exceedance of a maximum concentration for radionuclides in foods in accordance with the food legislation, they shall take measures as specified in the food legislation and inform the
 Federal Food Safety and Veterinary Office (FSVO).
 2 The FSVO shall inform the FOPH and the other cantons of reports received in
 
 accordance with paragraph 1.
 
-Title 4: Existing Exposure Situations
-Chapter 1: Principles
+Title 4
+Chapter 1
+
+Existing Exposure Situations
+Principles
+
 Art. 148
-1 For existing exposure situations, a reference level of 1 mSv per calendar year
+1 For existing
+
+exposure situations, a reference level of 1 mSv per calendar year
 applies. This is without prejudice to the radon reference level specified in Article 155 and the threshold level specified in Article 156.
+
 2 The FOPH may recommend to the Federal Council, in individual cases, reference
 
 levels of up to 20 mSv per calendar year, in particular if measures are required in
 accordance with Article 171.
 
-Chapter 2: Radiological Legacies
-Section 1: Definition
+Chapter 2
+Section 1
+
+Radiological Legacies
+Definition
+
 Art. 149
 Radiological legacies means:
+52
 
 54
+
+SR 833.1
+
+Radiological Protection. O
+
+814.501
 
 a.
 
@@ -3864,19 +4161,23 @@ c.
 
 properties contaminated from past activities where the requirements specified in this Ordinance are not met.
 
-Radiological Protection Ordinance
+Section 2
 
-814.501
+Articles
 
-Section 2: Articles
 Art. 150
 1 The FOPH is responsible for the disposal of radiological legacies in the form of
+
 articles. This disposal is governed in other respects by Articles 108–121.
+
 2 Further use of these articles is permissible if a licence has been granted to this
 
 effect.
 
-Section 3: Properties
+Section 3
+
+Properties
+
 Art. 151
 
 Inventory of properties with possible contamination
@@ -3925,6 +4226,12 @@ Investigation of properties
 
 risk to people and the environment from ionising radiation cannot be ruled out. It
 shall inform in advance the canton and the commune concerned.
+55
+
+814.501
+
+Protection of the Ecological Balance
+
 2 The owners and users are required to grant the FOPH access to the properties
 
 concerned for the investigation.
@@ -3932,24 +4239,16 @@ concerned for the investigation.
 4 It shall carry out the investigations. It may request third parties to carry out the
 
 investigations.
-
-55
-
-814.501
-
 Art. 153
-
-Protection of the Ecological Balance
 
 Remediation of properties
 
-1
+1 On the basis of the investigation, the FOPH shall estimate the effective dose to
 
-On the basis of the investigation, the FOPH shall estimate the effective dose to
 persons who may be present in the building.
-2
 
-The FOPH shall inform the persons concerned, the owner and user of the property,
+2 The FOPH shall inform the persons concerned, the owner and user of the property,
+
 and the canton and commune concerned as to the results of the investigation.
 
 3 If the dose is above the reference level as specified in Article 148 paragraph 1, the
@@ -3966,8 +4265,12 @@ Exchange of information
 remediations of contaminated sites if there is an increased likelihood that radiological legacies are present. This is the case in particular if radium-containing luminous
 paint was used by industry.
 
-Chapter 3: Radon
-Section 1: General Provisions
+Chapter 3
+Section 1
+
+Radon
+General Provisions
+
 Art. 155
 
 Radon reference level
@@ -3975,6 +4278,7 @@ Radon reference level
 1 The radon reference level is the radon gas concentration which, if exceeded, re-
 
 quires measures to be taken in accordance with Article 166.
+
 2 For the annual average radon gas concentration in rooms where persons are regu-
 
 larly present for several hours per day, a radon reference level of 300 Bq/m3 applies.
@@ -3989,23 +4293,24 @@ which, if exceeded, requires measures to be taken in accordance with Article 167
 2 For the annual average radon gas concentration at radon-exposed workplaces, a
 
 threshold level of 1000 Bq/m3 applies.
+
 3 Workplaces at which the threshold level is certainly or presumably exceeded are
+
 considered to be radon-exposed. These are, in particular, workplaces in underground
+56
+
+Radiological Protection. O
+
+814.501
+
 structures, mines, caverns and water supply installations, as well as those classified
 as radon-exposed by the supervisory authority.
-
 Art. 157
 
 Radon Technical and Information Centre
 
 1 The FOPH shall operate a Radon Technical and Information Centre.
 2 The Centre shall carry out, in particular, the following tasks:
-
-56
-
-Radiological Protection Ordinance
-
-814.501
 
 a.
 
@@ -4071,14 +4376,19 @@ Approval of radon measurement providers
 
 measurements must be conducted by an approved radon measurement
 provider in accordance with prescribed measurement protocols.
+
 2 The FOPH shall approve a radon measurement provider if it:
 
 a.
 
 has the specialist staff and measurement system required for due fulfilment
 of its responsibilities; and
+57
 
+814.501
 b.
+
+Protection of the Ecological Balance
 
 can assure proper fulfilment of its responsibilities, and in particular if no
 conflicts of interest exist.
@@ -4087,14 +4397,7 @@ conflicts of interest exist.
 4 The FDJP shall specify the technical requirements for measurement systems and
 
 the methods for maintenance of measurement stability.
-
-57
-
-814.501
-
 Art. 160
-
-Protection of the Ecological Balance
 
 Duties of radon measurement providers
 
@@ -4116,10 +4419,11 @@ Radon consultants
 consultants shall support and advise clients, construction professionals,
 building owners and other interested parties on the implementation of preventive and
 remedial measures for radon mitigation according to the state of the art.
-2 The FOPH shall maintain a list in which radon consultants working in Switzerland
-who have undergone training and continuing education in accordance with Article
-183 letter c are included on request. It shall publish the list50 and regularly update it.
 
+2 The FOPH shall maintain a list in which radon consultants working in Switzerland
+
+who have undergone training and continuing education in accordance with Article
+183 letter c are included on request. It shall publish the list53 and regularly update it.
 Art. 162
 
 Radon database
@@ -4128,8 +4432,16 @@ Radon database
 
 the data which is required to allow continuous assessment of the implementation of
 measurements and remediation projects and to draw statistical and scientific conclusions.
+
 2 The following data on individual buildings shall be stored in the central radon
+
 database:
+
+53
+
+54
+
+58
 
 a.
 
@@ -4138,7 +4450,7 @@ location (coordinates, plot number);
 b.
 
 Swiss federal building identifier (EGID) and dwelling identifier (EWID) in
-accordance with the Ordinance of 31 May 200051 on the Federal Register of
+accordance with the Ordinance of 31 May 200054 on the Federal Register of
 Buildings and Dwellings;
 
 c.
@@ -4156,32 +4468,28 @@ remediation data;
 f.
 
 owner and user (name, address, postcode, place);
+The list may be consulted free of charge on the FOPH website at www.bag.admin.ch >
+Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon
+consultants.
+[AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Annex No 7, 2012 4707. AS
+2017 3459 Annex No 2 I]. See Now the O of 9 June 2017 (RS 431.841).
+
+Radiological Protection. O
 
 g.
+
+814.501
 
 year of construction.
 
 3 The staff of the FOPH Radon Technical and Information Centre are entitled to
+
 process the data in the database.
+
 4 To fulfil the responsibilities assigned to them, the following shall have electronic
+
 access to data in the database as specified below:
-
-50
-
-51
-
-58
-
-The list may be consulted free of charge on the FOPH website at www.bag.admin.ch >
-Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon
-consultants.
-SR 431.841
-
-Radiological Protection Ordinance
-
 a.
-
-814.501
 
 the approved radon measurement providers: to the data which they have collected themselves;
 
@@ -4209,7 +4517,8 @@ c.
 If the results are published, this must be done in a completely anonymised
 form.
 
-Section 2: Preventive Mitigation Measures and Radon Measurements
+Section 2
+Preventive Mitigation Measures and Radon Measurements
 Art. 163
 
 Radon mitigation in new buildings and building alterations
@@ -4219,12 +4528,13 @@ Radon mitigation in new buildings and building alterations
 tions, the building permission authority shall, where appropriate, draw the attention
 of the building owner or, in the case of new buildings, the client to the requirements
 of this Ordinance concerning radon mitigation.
+
 2 The building owner or, in the case of new buildings, the client shall ensure that
+
 preventive structural measures are taken in accordance with the state of the art to
 achieve a radon gas concentration below the reference level specified in Article 155
 paragraph 2. If the current state of science and technology so requires, a radon
 measurement must be conducted in accordance with Article 159 paragraph 1.
-
 Art. 164
 
 Cantonal radon measurements
@@ -4239,7 +4549,12 @@ nursery schools in accordance with Article 159 paragraph 1.
 4 In the case of military buildings, the DDPS is responsible for ordering radon meas-
 
 urements.
+59
+
+814.501
 Art. 165
+
+Protection of the Ecological Balance
 
 Radon measurements at radon-exposed workplaces
 
@@ -4248,16 +4563,14 @@ Radon measurements at radon-exposed workplaces
 conducted by an approved radon measurement provider in accordance with Article
 159 paragraph 1.
 
-59
-
-814.501
-
-Protection of the Ecological Balance
-
 2 The supervisory authority may conduct spot-check measurements at radon-exposed
+
 workplaces.
 
-Section 3: Measures to Reduce Radon Exposure
+Section 3
+
+Measures to Reduce Radon Exposure
+
 Art. 166
 
 Radon remediation
@@ -4266,11 +4579,13 @@ Radon remediation
 
 owner shall take the necessary remedial measures. Recommendations concerning the
 urgency of remedial measures shall be provided by the FOPH and the cantons.
+
 2 If the building owner fails to take action, the canton may order radon remediation.
 
 3 If it is determined that the reference level is exceeded at a school or nursery school,
 
 the canton shall order radon remediation within three years after the time of determination.
+
 4 The costs of remediation shall be borne by the building owner.
 
 Art. 167
@@ -4281,16 +4596,23 @@ Workplace measures
 
 determine the annual radon-related effective dose to exposed persons and review this
 at least every five years.
+
 2 If the effective dose to a person at the workplace is above 10 mSv per calendar
+
 year, the enterprise shall take organisational or technical measures to reduce the dose
 as rapidly as possible.
 3 If, in spite of measures being taken, the effective dose to a person at the workplace
+
 is above 10 mSv per calendar year, this person is considered to be occupationally
 exposed.
 4 The FDHA, after a hearing with Suva, shall specify how the annual radon-related
+
 effective dose is to be determined.
 
-Chapter 4: Naturally Occurring Radioactive Material (NORM)
+Chapter 4
+
+Naturally Occurring Radioactive Material (NORM)
+
 Art. 168
 
 Industrial sectors concerned
@@ -4307,6 +4629,8 @@ b.
 
 gas production;
 
+Radiological Protection. O
+
 c.
 
 geothermal energy production (deep geothermal energy);
@@ -4314,6 +4638,8 @@ geothermal energy production (deep geothermal energy);
 d.
 
 zircon and zirconium industry;
+
+814.501
 
 e.
 
@@ -4323,17 +4649,13 @@ f.
 
 maintenance and removal of heat-resistant zirconium alloy cladding;
 
-Radiological Protection Ordinance
-
 g.
-
-814.501
 
 tunnelling in rock formations with elevated uranium or thorium concentrations.
 
 2 In industrial sectors involving NORM, enterprises shall determine by means of
-representative measurements whether:
 
+representative measurements whether:
 a.
 
 the NORM clearance limit is exceeded in discharged materials;
@@ -4349,6 +4671,7 @@ the handling of NORM may lead to a dose for members of the public which
 is not negligible from a radiological protection point of view.
 
 3 The enterprises shall submit evidence of the tests conducted in accordance with
+
 paragraph 2 and the results thereof to the FOPH.
 4 The FOPH shall support the enterprises in the determination of the situations
 
@@ -4387,10 +4710,6 @@ Building materials
 
 point of view, the FOPH shall, to determine public exposure, establish by means of
 spot checks whether the activity concentration index is greater than 1.
-2 If the activity concentration index is greater than 1, the FOPH shall carry out a
-
-dose estimation to ensure that the reference level specified in Article 148 is complied with.
-3 The FOPH shall inform the public of the results.
 
 61
 
@@ -4398,13 +4717,25 @@ dose estimation to ensure that the reference level specified in Article 148 is c
 
 Protection of the Ecological Balance
 
-Chapter 5: Long-Term Contamination following an Emergency
+2 If the activity concentration index is greater than 1, the FOPH shall carry out a
+
+dose estimation to ensure that the reference level specified in Article 148 is complied with.
+3 The FOPH shall inform the public of the results.
+
+Chapter 5
+
+Long-Term Contamination following an Emergency
+
 Art. 171
 The FOPH shall prepare the long-term federal and cantonal measures for the management of effects after the transition from an emergency exposure situation to an
 existing exposure situation in accordance with Article 141.
 
-Title 5: Training and Continuing Education
-Chapter 1: General Provisions
+Title 5
+Chapter 1
+
+Training and Continuing Education
+General Provisions
+
 Art. 172
 
 Persons who must undergo training and continuing education
@@ -4436,9 +4767,9 @@ e.
 persons who, in the case of a failure or emergency, are involved in the handling of ionising radiation, may be exposed to it, or plan or order the handling thereof, or operate critical infrastructure or provide public services.
 
 2 The FDHA may, in consultation with ENSI and the DDPS, regulate exemptions
+
 from mandatory continuing education for the handling of ionising radiation with a
 low hazard potential.
-
 Art. 173
 
 Responsibility for training and continuing education
@@ -4456,14 +4787,14 @@ b.
 for radon consultants as specified in Article 172 paragraph 1 letter d: these
 persons themselves;
 
+Radiological Protection. O
+
 c.
+
+814.501
 
 for persons specified in Article 172 paragraph 1 letter e: the relevant authorities, administrative bodies, organisations and undertakings; they shall ensure
 that, in accordance with their size and structure, an adequate number of persons who have undergone training and continuing education is available.
-
-Radiological Protection Ordinance
-
-814.501
 
 2 The parties responsible are required to coordinate and document employees’ train-
 
@@ -4478,11 +4809,12 @@ Training
 industrial and nuclear energy sectors require recognised radiological protection
 training including an examination.
 2 The FDHA, in consultation with ENSI and the DDPS, shall determine which
+
 persons require what training.
 3 The FDHA, in consultation with ENSI and the DDPS, shall specify whether the
+
 training for persons specified in Article 172 paragraph 1 letters a and e requires
 recognition.
-
 Art. 175
 
 Continuing education
@@ -4492,8 +4824,12 @@ Continuing education
 in the course of training. Continuing education must ensure that skills, knowledge
 and awareness of the state of the art and its application in practice are maintained
 and brought up to date.
-2 Persons subject to mandatory continuing education must undergo a course of
+
+2 Persons
+
+subject to mandatory continuing education must undergo a course of
 continuing education at least every five years.
+
 3 The FDHA, in consultation with ENSI and the DDPS, may, taking into account the
 
 hazard potential:
@@ -4512,24 +4848,29 @@ Training and continuing education courses
 1 The supervisory authorities and the PSI shall conduct training and continuing
 
 education courses as required.
+
 2 The supervisory authorities may request other agencies or institutions to conduct
+
 training and continuing education courses.
-3 The DDPS shall coordinate the training and continuing education courses for
+
+3 The
+
+DDPS shall coordinate the training and continuing education courses for
 persons who, in the case of an failure or emergency, are involved in the handling of
 ionising radiation, may be exposed to it, or plan or order the handling thereof, or
 operate critical infrastructure or provide public services.
+
 4 The supervisory authorities and the DDPS may, within their area of responsibility,
 
-require that the persons responsible for training and continuing education in accordance with Article 173 report the date and the form, content and extent of training and
-continuing education provided for persons subject to mandatory training and continuing education.
-
-63
+require that the persons responsible for training and continuing education in accord63
 
 814.501
 
-Art. 177
-
 Protection of the Ecological Balance
+
+ance with Article 173 report the date and the form, content and extent of training and
+continuing education provided for persons subject to mandatory training and continuing education.
+Art. 177
 
 Financial assistance
 
@@ -4593,9 +4934,12 @@ to simplify supervision by the authorities in the area of individual training
 and continuing education.
 
 3 The following data concerning persons registered in accordance with paragraph 1
+
 shall be stored in the database:
 
 64
+
+Radiological Protection. O
 
 a.
 
@@ -4609,17 +4953,15 @@ c.
 
 place of origin (for foreign nationals: place of birth and nationality);
 
-Radiological Protection Ordinance
-
 d.
 
 occupational training;
 
+814.501
+
 e.
 
 type, venue and date of radiological protection training courses;
-
-814.501
 
 f.
 
@@ -4648,6 +4990,7 @@ Recognition authorities
 1 The supervisory authorities specified in Article 184 are responsible for the recogni-
 
 tion of training and continuing education courses.
+
 2 The General Secretariat of the DDPS (GS DDPS) is responsible for the recognition
 
 of training and continuing education courses for persons who exclusively in the case
@@ -4657,15 +5000,23 @@ or provide public services.
 3 In the event of uncertainty concerning responsibility for recognition, the FOPH,
 
 ENSI, Suva and the GS DDPS shall consult each other.
+
 4 Training and continuing education courses which are offered by a recognition
 
 authority must be recognised by a different recognition authority.
+
 5 The recognition authorities specified in paragraphs 1 and 2 are entitled, in the
 
 course of their recognition activities, to monitor the training and continuing education requirements of persons concerned and to assess the quality of training and
 continuing education courses.
 
-Chapter 2:
+65
+
+814.501
+
+Protection of the Ecological Balance
+
+Chapter 2
 Content of Regulation and Categories of Persons Subject to Mandatory
 Training and Continuing Education
 Art. 181
@@ -4679,11 +5030,6 @@ a.
 
 the objectives, the requirements and the extent of training and continuing
 education in radiological protection;
-65
-
-814.501
-
-Protection of the Ecological Balance
 
 b.
 
@@ -4709,17 +5055,22 @@ the activities permissible for persons with radiological protection training
 and continuing education which requires recognition.
 
 2 It shall regulate training and continuing education for persons in non-medical
-sectors, in consultation with ENSI and the DDPS.
 
+sectors, in consultation with ENSI and the DDPS.
 Art. 182
 
 Categories of persons subject to mandatory training and continuing
 education in the medical sector
 
 1 The requirements specified by the FDHA for training and continuing education in
+
 radiological protection in the medical sector shall be differentiated according to the
 following categories of persons responsible for radiological protection for patients or
 animals:
+
+55
+
+66
 
 a.
 
@@ -4751,7 +5102,13 @@ radiopharmacists;
 
 h.
 
-medical radiation technologists52 with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
+medical radiation technologists55 with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
+
+Footnote relevant to Swiss language texts.
+
+Radiological Protection. O
+
+814.501
 
 i.
 
@@ -4772,16 +5129,6 @@ dental assistants (CFC);
 m. surgical technicians (HF diploma) and qualified operating theatre nurses
 with a certificate of proficiency from the Swiss Professional Association for
 Nurses (ASI);
-
-52
-
-66
-
-The title was amended on 1 Nov. 2017 in application of Art. 12 para. 2 of the Publications
-Act of 18 June 2004 (SR 170.512).
-
-Radiological Protection Ordinance
-
 n.
 
 veterinary practice assistants (CFC);
@@ -4790,13 +5137,11 @@ o.
 
 persons who deal in, install or maintain medical X-ray systems.
 
-814.501
-
 2 The following persons, if they have completed appropriate radiological protection
+
 training regulated by the FDHA and fulfil their continuing education obligations,
 meet the requirements for being able to serve as radiological protection experts in
 their field of activity:
-
 a.
 
 physicians and chiropractors with an appropriate Swiss specialist title;
@@ -4815,7 +5160,7 @@ radiopharmacists;
 
 e.
 
-medical radiation technologists53 (PEI, UAS).
+medical radiation technologists56 (PEI, UAS).
 
 Art. 183
 
@@ -4825,6 +5170,9 @@ education in non-medical sectors
 The requirements specified by the FDHA, in consultation with ENSI and the DDPS,
 for training and continuing education in radiological protection in non-medical
 sectors shall be differentiated according to the following categories of persons:
+
+56
+
 a.
 
 radiological protection experts and persons in the nuclear, industrial, commercial, teaching, transport and research sectors who are involved in the
@@ -4843,8 +5191,20 @@ d.
 
 persons who, in the case of an failure or emergency, are involved in the handling of ionising radiation, may be exposed to it, or plan or order the handling thereof, or operate critical infrastructure or provide public services.
 
-Title 6: Supervision, Enforcement and Advice
-Chapter 1: Supervision
+Footnote relevant to Swiss language texts.
+
+67
+
+814.501
+
+Protection of the Ecological Balance
+
+Title 6
+Chapter 1
+
+Supervision, Enforcement and Advice
+Supervision
+
 Art. 184
 
 Supervisory authorities
@@ -4853,19 +5213,8 @@ Supervisory authorities
 
 Ordinance.
 2 The FOPH shall supervise those enterprises which are not supervised by Suva or
+
 ENSI, in particular:
-
-53
-
-The title was amended on 1 Nov. 2017 in application of Art. 12 para. 2 of the Publications
-Act of 18 June 2004 (SR 170.512).
-
-67
-
-814.501
-
-Protection of the Ecological Balance
-
 a.
 
 medical enterprises;
@@ -4882,16 +5231,18 @@ nuclear installations;
 
 b.
 
-geological investigations as specified in Article 35 of the NEA54;
+geological investigations as specified in Article 35 of the NEA57;
 
 c.
 
-the receipt and shipment of radioactive substances at or from nuclear installations.
+the receipt and shipment of radioactive substances at or from nuclear installations;
 
+d.58 the decay storage of radioactive waste from nuclear installations and all related activities.
 4 Suva shall supervise industrial and commercial enterprises.
-5 The supervisory authorities shall coordinate enforcement and resolve any uncertainties regarding responsibility by mutual agreement. They shall meet regularly for
-this purpose.
+5 The supervisory authorities shall coordinate enforcement and resolve any uncer-
 
+tainties regarding responsibility by mutual agreement. They shall meet regularly for
+this purpose.
 Art. 185
 
 Supervisory authorities’ archiving duties and duty to provide
@@ -4899,7 +5250,7 @@ information
 
 1 The archiving of documents concerning the granting and modification of licences
 
-and concerning supervision is governed by the Archiving Act of 26 June 199855.
+and concerning supervision is governed by the Archiving Act of 26 June 199859.
 2 The supervisory authorities shall make the required documents available to the
 
 licensing authorities at any time upon request.
@@ -4912,42 +5263,47 @@ Research
 supervisory authorities may, by mutual agreement, commission research
 projects concerning the effects of radiation and radiological protection, or participate
 in such projects.
+
 2 The PSI, the Spiez Laboratory and other federal establishments shall, as far as
+
 possible, place themselves at the disposal of the supervisory authorities to carry out
 research projects concerning the effects of radiation and radiological protection.
-
-Chapter 2: Enforcement
-Section 1: Monitoring
-Art. 187
-
-Principle
-
-The FOPH, Suva and ENSI shall monitor by means of spot checks, graduated according to the hazard potential, whether regulations are complied with and the
-protection of people and the environment against dangers arising from ionising
-radiation is assured.
-
-54
-55
+57
+58
+59
 
 68
 
 SR 732.1
+Inserted by No II of the O of 7 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 183).
 SR 152.1
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
-Art. 188
+Chapter 2
+Section 1
+
+Enforcement
+Monitoring
+
+Art. 187
+
+Principle
 
 814.501
+
+The FOPH, Suva and ENSI shall monitor by means of spot checks, graduated according to the hazard potential, whether regulations are complied with and the
+protection of people and the environment against dangers arising from ionising
+radiation is assured.
+Art. 188
 
 Cooperation duties
 
 1 All information must be provided and all devices, articles and documents required
 
 for inspections must be made available, at no cost, to the FOPH, Suva and ENSI.
-2
+2 They must be granted access to installations, equipment and areas, insofar as this is
 
-They must be granted access to installations, equipment and areas, insofar as this is
 necessary for conducting inspections.
 Art. 189
 
@@ -4981,15 +5337,25 @@ purpose, it shall consult in particular the Directorate General of Customs.
 the procurement and maintenance of, the necessary measuring equipment and shall
 prepare deployment in special situations.
 5 It is responsible for approval of agreements concerning the possible take-back of
+
 exported radioactive waste as specified in Article 25 paragraph 3 letter d of the RPA.
+
 6 The Directorate General of Customs, in consultation with the licensing authorities,
+
 shall issue internal directives for monitoring of the import, export and transit of
 radioactive material.
+
 7 The Swiss Federal Customs Administration may, on request, transfer data from
 
 customs declarations to the licensing and supervisory authorities.
 
-Section 2:
+69
+
+814.501
+
+Protection of the Ecological Balance
+
+Section 2
 Monitoring of Ionising Radiation and Radioactivity in the Environment
 Art. 191
 
@@ -4999,16 +5365,12 @@ Responsibilities
 2 ENSI shall additionally monitor ionising radiation and radioactivity in the vicinity
 
 of nuclear installations.
+
 3 To assess public exposure to radioactivity in the environment, the FOPH shall
 
 carry out measurements in appropriate sampling media such as airborne particulates,
-69
-
-814.501
-
-Protection of the Ecological Balance
-
 water intended for human consumption, or foodstuffs. To this end, it may collaborate with the cantons.
+
 4 To protect the health of consumers, the cantons shall monitor radioactivity in
 
 foodstuffs and in articles of daily use.
@@ -5025,14 +5387,17 @@ activity in the environment. This network shall also measure immission levels in
 vicinity of enterprises which discharge radioactive substances to the environment or
 could discharge larger quantities thereof.
 2 The FOPH, in cooperation with the competent supervisory authority, shall specify
+
 requirements for the monitoring network with regard to monitoring in the vicinity of
 enterprises as specified in paragraph 1.
-
 3 Enterprises where a substantial release of radioactivity cannot be ruled out shall
+
 bear the costs of purchasing and operating those monitoring stations within the
 automatic network which are used to monitor radioactivity in their vicinity.
 4 The costs of purchasing equipment, excluding planning costs, are deemed to be
+
 acquisition costs. The costs of site rental, assurance of information security, maintenance and repair, and electricity are deemed to be operating costs.
+
 5 The FOPH shall charge the previous year’s costs for running the relevant monitor-
 
 ing stations annually to the individual enterprises.
@@ -5047,8 +5412,16 @@ prepare a sampling and measurement programme for planned and for existing exposu
 laboratories, in particular the PSI, the Swiss Federal Institute of Aquatic Science and
 Technology (Eawag) and the Spiez Laboratory, are required to cooperate and to
 make available at all times the necessary human and material resources.
-3 Third parties may be engaged if needed to implement the sampling and measurement programme
 
+70
+
+Radiological Protection. O
+
+814.501
+
+3 Third parties may be engaged if needed to implement the sampling and measure-
+
+ment programme
 Art. 194
 
 Collection of data, radiological assessment and reporting
@@ -5059,19 +5432,15 @@ available to the FOPH the monitoring data generated and interpreted.
 2 On the basis of the results of the sampling and measurement programme specified
 
 in Article 193, the FOPH shall assess the radiological situation. It shall calculate and
-
-70
-
-Radiological Protection Ordinance
-
-814.501
-
 assess the doses accumulated by the public. This is without prejudice, in emergency
-exposure situations, to the provisions of the CCMBO56.
+exposure situations, to the provisions of the CCMBO60.
 3 The FOPH shall determine public radiation exposure in accordance with Annexes
-3–6.
-4 It shall prepare and publish an annual report on the monitoring data and the resultant radiation doses to the public.
 
+3–6.
+
+4 It shall prepare and publish an annual report on the monitoring data and the result-
+
+ant radiation doses to the public.
 Art. 195
 
 Investigation thresholds in environmental monitoring
@@ -5080,9 +5449,9 @@ Investigation thresholds in environmental monitoring
 
 could lead to an effective dose of more than 10 µSv per year for a given exposure
 pathway and for members of the public, the FOPH shall seek to identify the cause.
-2 If the radionuclides were discharged
 
-by an enterprise which has a licence, the
+2 If the radionuclides were discharged by an enterprise which has a licence, the
+
 FOPH shall inform the supervisory authority concerned. Where possible and appropriate, this authority shall request the implementation of optimisation measures to
 reduce the discharge.
 3 If the radionuclides were discharged by an enterprise which does not have a li-
@@ -5090,7 +5459,10 @@ reduce the discharge.
 cence, if the radionuclides originated abroad, or if the cause is unclear, the FOPH
 shall appropriately supplement its measurement programme, if necessary, and inform the public.
 
-Section 3: Further Enforcement Provisions
+Section 3
+
+Further Enforcement Provisions
+
 Art. 196
 
 Provision of information on events of public interest
@@ -5103,27 +5475,29 @@ Monitoring of occupationally exposed aircrew
 
 The FOCA shall supervise aircraft operators with regard to the monitoring of occupationally exposed aircrew.
 
-Chapter 3: Federal Commission for Radiological Protection
-Art. 198
-1 The KSR is a standing advisory commission within the meaning of Article 8a
-paragraph 2 of the GAOO57.
-
-56
-57
+60
 
 SR 520.17
-SR 172.010.1
 
 71
 
 814.501
 
+Chapter 3
+
 Protection of the Ecological Balance
 
+Federal Commission for Radiological Protection
+
+Art. 198
+1 The KSR is a standing advisory commission within the meaning of Article 8a
+
+paragraph 2 of the GAOO61.
+
 2 It shall advise the Federal Council, the FDHA, the DETEC, the DDPS, ENSI,
+
 interested public offices and Suva on radiological protection matters. It has the
 following duties:
-
 a.
 
 regularly informing the public about the radiological protection situation in
@@ -5142,7 +5516,7 @@ c.
 in collaboration with the professional and sectoral associations concerned,
 preparing and publishing recommendations on the justification of diagnostic
 or therapeutic procedures in accordance with Article 28 paragraphs 1 and
-2;58
+2;62
 
 d
 
@@ -5154,23 +5528,32 @@ preparing reports and opinions on behalf of the Federal Council or the superviso
 and the Federal Nuclear Safety Commission (NCS), dealing in particular with joint
 responsibilities in the field of radiological protection.
 5 The KSR and its committees may engage external experts for the examination of
-
 special issues.
 
-Title 7: Criminal Provisions
-Art. 199
-1 In accordance with Article 44 paragraph 1 letter f of the RPA, an offence is committed by any person who:
+Title 7
 
-58
+Criminal Provisions
+
+Art. 199
+1 In accordance with Article 44 paragraph 1 letter f of the RPA, an offence is com-
+
+mitted by any person who:
+a.
+61
+62
 
 72
 
-a.
-
 without a licence, mixes radioactive with other materials so that the handling
 thereof is not subject to mandatory licensing and supervision (Art. 107);
+SR 172.010.1
+www.ksr-cpr.ch
+
+Radiological Protection. O
 
 b.
+
+814.501
 
 performs an activity which may involve an ionising radiation hazard without
 having the training required in accordance with Articles 172–175;
@@ -5184,27 +5567,25 @@ d.
 operates a personal dosimetry service and contravenes the duties specified in
 Articles 69–71;
 
-www.ksr-cpr.ch
-
-Radiological Protection Ordinance
-
 e.
-
-814.501
 
 fails to include in a customs declaration the details specified in Article 103,
 or fails to declare or knowingly makes a false declaration in respect of radioactive goods.
 
 2 Any person who wilfully fails to assume responsibilities imposed in accordance
+
 with Article 20 paragraph 2 letter b of the RPA is liable to a fine not exceeding
 20 000 Swiss francs.
 
-Title 8: Final Provisions
+Title 8
+
+Final Provisions
+
 Art. 200
 
 Repeal of other legislation
 
-The Radiological Protection Ordinance of 22 June 199459 is repealed.
+The Radiological Protection Ordinance of 22 June 199463 is repealed.
 Art. 201
 
 Amendments to other legislation
@@ -5219,10 +5600,14 @@ Transitional provisions
 until their renewal or expiry. The duties arising from a licence are based on the
 provisions of this Ordinance.
 2 Proceedings which are pending when this Ordinance comes into force are subject
+
 to the provisions of this Ordinance.
+
 3 The limit for the equivalent dose for the lens of the eye specified in Article 56
+
 paragraph 3 letter a applies from 1 January 2019; before that date, the limit specified
 in current legislation applies.
+
 4 Article 43 (Licence holders’ self-evaluation and quality manual) must be imple-
 
 mented no later than two years after the commencement of this Ordinance.
@@ -5231,19 +5616,10 @@ mented no later than two years after the commencement of this Ordinance.
 high-activity sealed source must:
 a.
 
+63
+
 submit to the licensing authority, no later than two years after the commencement of this Ordinance, the information specified in Article 97 for the
 preparation of the inventory;
-
-b.
-
-inform the supervisory authority, no later than two years after the commencement of this Ordinance, what safety and security measures have been
-defined in accordance with Article 99.
-
-6 Any person who, when this Ordinance comes into force, owns an enterprise where
-there is an increased likelihood of orphan radioactive materials being encountered
-
-59
-
 [AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
 No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
 2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
@@ -5252,21 +5628,30 @@ No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
 73
 
 814.501
+b.
 
 Protection of the Ecological Balance
 
+inform the supervisory authority, no later than two years after the commencement of this Ordinance, what safety and security measures have been
+defined in accordance with Article 99.
+
+6 Any person who, when this Ordinance comes into force, owns an enterprise where
+
+there is an increased likelihood of orphan radioactive materials being encountered
 must implement the measures specified in Article 104 no later than three years after
 the commencement of this Ordinance and apply for a licence for the activity.
 7 Radioactive waste which, when this Ordinance comes into force, is already in
+
 storage for decay as specified in Article 117 paragraph 2 may, after a new assessment on the basis of the new clearance limits, be stored for a maximum of another
 30 years. The assessment must be presented to the supervisory authority no later
 than two years after the commencement of this Ordinance.
 8 The cantons shall modify the building permission procedure within two years after
+
 the commencement of this Ordinance in such a way that it meets the requirements
 specified in Article 163 paragraph 1.
 9 Article 171 (Long-term contamination following an emergency) does not apply
-until three years after the commencement of this Ordinance.
 
+until three years after the commencement of this Ordinance.
 Art. 203
 
 Commencement
@@ -5277,7 +5662,7 @@ This Ordinance comes into force on 1 January 2018.
 
 814.501
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 Annex 1
 (Art. 2 para. 2 let. b)
@@ -5371,7 +5756,7 @@ X-rays without being operated for this purpose. Electron microscopes are also co
 
 814.501
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 Annex 2
 (Art. 2 para. 1 let. k, 10 let. f, 168 para. 2 let. a and 169 para. 1)
@@ -5399,126 +5784,37 @@ K-40
 
 77
 
-814.501
+78
 
-Protection of the Ecological Balance
+64
 
-Annex 360
-(Art. 2 para. 1 let. j, l and m and Art. 194 para. 3)
-
-Data for operational radiological protection, clearance limits, licensing limits and guidance values
-Explanatory notes on the individual columns and a list of footnotes are given at the end of the table.
-Assessment quantities
-
-Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc,0,07
-LL
-(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
-10 cm
-distance
-
-LA
-Bq
-
-CA
-Bq/m3
-
-CS
-Bq/
-cm2
-
-Unstable daughter
-nuclide
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-H-3, OBT
-H-3, HTO
-H-3, gaz [7]
-Be-7
-Be-10
-C-11
-C-11 monoxide
-C-11 dioxide
-C-14
-C-14 monoxide
-C-14 dioxide
-N-13
-O-15
-F-18
-Na-22
-Na-24
-Mg-28 / Al-28
-
-12.32 a
+
+
+
 53.22 d
+ec / ph
 1.51 E6 a
-20.39 min
-
-β−
-β−
-β−
-ec / ph
-β−
-ec, β+ / ph
-
+
+20.39 min ec,  / ph
+
+
 5.70 E3 a
-
-β−
-
-9.965 min
+
+
+
+9.965 min ec,  / ph
 122.24 s
-109.77 min
+ec,  / ph
+109.77 min ec,  / ph
 2.6019 a
-14.9590 h
+ec,  / ph
+14.9590 h  / ph
 20.915 h
-
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-β− / ph
-β− / ph
+ / ph
+9.30 E-11
+2.00 E-09
+5.30 E-10
+1.70 E-09
 
 4.10 E-11
 1.80 E-11
@@ -5532,55 +5828,20 @@ ec, β+ / ph
 8.00 E-13
 6.50 E-12
 
-60
+4
 
-78
-
-9.30 E-11
-2.00 E-09
-5.30 E-10
-1.70 E-09
-
-7
-
-8
-
-9
-
-4.20 E-11 <0.001
-1.80 E-11 <0.001
-<0.001
-2.80 E-11
-0.008
-1.10 E-09 <0.001
-2.40 E-11
-0.160
-
-<1
-<1
-<1
-<1
-2000
-1000
-
-<0.1
-<0.1
-<0.1
-0.1
-1.6
-1.7
-
-1.E+02
-1.E+02
-
-5.80 E-10 <0.001
+einh
+Sv/Bq
 
 200
+1000
+1000
+2000
+2000
+1000
+2000
 
-0.3
-
-1.E+00
-
+<0.001
 0.160
 0.161
 0.160
@@ -5588,12 +5849,33 @@ ec, β+ / ph
 0.506
 0.529
 
-1000
-1000
+4.90 E-11
+3.20 E-09
+4.30 E-10
+2.20 E-09
+
+2.80 E-11
+1.10 E-09
+2.40 E-11
+5.80 E-10
+
+<1
+<1
+<1
+<1
 2000
-2000
 1000
-2000
+
+7
+
+<0.001
+<0.001
+<0.001
+0.008
+<0.001
+0.160
+
+6
 
 1.7
 1.7
@@ -5602,6 +5884,17 @@ ec, β+ / ph
 1.9
 3.1
 
+0.3
+
+<0.1
+<0.1
+<0.1
+0.1
+1.6
+1.7
+
+8
+
 1.E+02
 1.E+02
 1.E+01
@@ -5609,34 +5902,24 @@ ec, β+ / ph
 1.E+00
 1.E+01
 
-4.90 E-11
-3.20 E-09
-4.30 E-10
-2.20 E-09
-
-The correction of 24 April 2018 relates to the French text only (AS 2018 1653).
+1.E+00
 
 1.E+01
 1.E+02
 1.E+01
 
-1.00 E+08
-3.00 E+08
-3.00 E+12
-1.00 E+08
-3.00 E+05
-[1] 7.00E+07
-7.00E+07
-7.00E+07
-9.00E+06
-6.00E+09
-8.00E+08
-[1] 7.00E+07
-[1] 7.00E+07
-[1] 7.00E+07
-3.00E+06
-9.00E+06
-[2] 3.00E+06
+1.E+02
+1.E+02
+
+9
+
+10
+
+12
+
+CS
+Bq/
+cm2
 
 2.00 E+05
 1000
@@ -5664,72 +5947,107 @@ The correction of 24 April 2018 relates to the French text only (AS 2018 1653).
 5.00 E+03
 3
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc,0,07
-LL
-(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
-distance
-10 cm
-distance
-
-LA
-Bq
+11
 
 CA
 Bq/m3
 
-CS
-Bq/
-cm2
+Licensing limit Guidance values
+LA
+Bq
+
+1.00 E+08
+3.00 E+08
+3.00 E+12
+1.00 E+08
+3.00 E+05
+[1] 7.00E+07
+7.00E+07
+7.00E+07
+9.00E+06
+6.00E+09
+8.00E+08
+[1] 7.00E+07
+[1] 7.00E+07
+[1] 7.00E+07
+3.00E+06
+9.00E+06
+[2] 3.00E+06
+
+Clearance limit
+LL
+h10
+h0,07
+hc,0,07
+(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
+2
+GBq at 1 m GBq at (kBq/cm )
+distance
+10 cm
+distance
+
+4.20 E-11
+1.80 E-11
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+The correction of 24 April 2018 relates to the French text only (AS 2018 1653).
+
+12.32 a
+
+H-3, OBT
+H-3, HTO
+H-3, gaz [7]
+Be-7
+Be-10
+C-11
+C-11 monoxide
+C-11 dioxide
+C-14
+C-14 monoxide
+C-14 dioxide
+N-13
+O-15
+F-18
+Na-22
+Na-24
+Mg-28 / Al-28
+
+3
+
+2
+
+1
+
+Type of decay/
+radiation
+
+Half-life
+
+Explanatory notes on the individual columns and a list of footnotes are given at the end of the table.
+
+Radionuclide
+
+814.501
+
+13
 
 Unstable daughter
 nuclide
 
-1
+Annex 364
+(Art. 2 para. 1 let. j, l and m and Art. 194 para. 3)
+
+Data for operational radiological protection, clearance limits, licensing limits and guidance values
+
+Protection of the Ecological Balance
 
 2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
 
 7.17 E5 a
 157.3 min
@@ -5760,34 +6078,7 @@ nuclide
 83.79 d
 3.3492 d
 
-ec, β+ / ph
-1.40 E-08
-β− / ph
-1.10 E-10
-−
-β
-5.50 E-08
-+
-ec, β / ph
-−
-β
-2.90E-09
-β−
-1.30E-09
-−
-β
-1.10E-09
-−
-β
-1.20E-10
-−
-+
-β , ec, β / ph 5.10E-09
-−
-β / ph
-7.30E-11
-β− / ph
-7.60E-11
+1
 
 Al-26
 Si-31
@@ -5820,92 +6111,151 @@ Sc-47
 
 79
 
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+4
+
+einh
+Sv/Bq
+
 ec / ph
-β−
-β− / ph
-ec, β+ / ph
-β−, ec, β+ / ph 3.00E-09
-β− / ph
+
+ / ph
+ec,  / ph
+, ec,  / ph 3.00E-09
+ / ph
 2.00E-10
-β− / ph
+ / ph
 2.60E-10
-−
-β / ph
+
+ / ph
 3.70E-11
-−
-β / ph
+
+ / ph
 2.80E-11
 ec / ph
 1.90E-10
-−
-β
+
+
 2.30E-09
-−
-β / ph
+
+ / ph
 2.10E-09
-+
-ec, β / ph
+
+ec,  / ph
 1.80E-10
-+
-ec, β / ph
+
+ec,  / ph
 3.00E-10
 it, ec / ph
 2.00E-09
-−
-β / ph
+
+ / ph
 4.80E-09
-−
-β / ph
+
+ / ph
 7.30E-10
+6.20E-09
+4.30E-10
+2.50E-10
+8.40E-11
+5.40E-11
+2.90E-10
+7.60E-10
+1.60E-09
+1.90E-10
+3.50E-10
+2.40E-09
+1.50E-09
+5.40E-10
+
+2.40E-09
+2.40E-10
+1.90E-10
+7.70E-10
+9.30E-10
+1.20E-10
+8.50E-11
 
 3.50 E-09
-0.382
-1.60 E-10 <0.001
-5.60 E-10 <0.001
-0.371
-2.40E-09 <0.001
-2.40E-10 <0.001
-1.90E-10 <0.001
-7.70E-10 <0.001
-9.30E-10 <0.001
+1.60 E-10
+5.60 E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+ec,  / ph
+1.40 E-08
+ / ph
+1.10 E-10
+
+
+5.50 E-08
+
+ec,  / ph
+
+
+2.90E-09
+
+1.30E-09
+
+
+1.10E-09
+
+
 1.20E-10
+
+
+ , ec,  / ph 5.10E-09
+
+ / ph
+7.30E-11
+ / ph
+7.60E-11
+
+3
+
+Type of decay/
+radiation
+
+0.382
+<0.001
+<0.001
+0.371
+<0.001
+<0.001
+<0.001
+<0.001
+<0.001
 1.551
-8.50E-11
 0.241
 <0.001
 <0.001
 0.188
 0.480
-6.20E-09
 0.022
-4.30E-10
 0.464
-2.50E-10
 0.152
-8.40E-11
 1.553
-5.40E-11
 0.302
-2.90E-10 <0.001
-7.60E-10 <0.001
-1.60E-09
+<0.001
+<0.001
 0.156
-1.90E-10
 0.174
-3.50E-10
 0.324
-2.40E-09
 0.045
-1.50E-09
 0.299
-5.40E-10
 0.017
 
-7
-
-8
-
-9
+6
 
 1000
 1000
@@ -5936,6 +6286,8 @@ it, ec / ph
 1000
 1000
 
+7
+
 1.5
 1.6
 0.6
@@ -5965,32 +6317,7 @@ it, ec / ph
 1.2
 1.3
 
-1.E-01
-1.E+03
-1.E+02
-
-4.00E+05
-5.00E+07
-[2] 9.00E+04
-
-1.E+03
-1.E+03
-1.E+02
-1.E+02
-1.E+00
-1.E+01
-1.E+01
-
-2.00E+06
-4.00E+06
-5.00E+06
-4.00E+07
-1.00E+06
-[1] 4.00E+07
-[1] 7.00E+07
-6.00E+13
-6.00E+09
-5.00E+07
+8
 
 1.E+00
 1.E+02
@@ -6005,6 +6332,22 @@ it, ec / ph
 1.E+01
 1.E-01
 1.E+02
+
+1.E+03
+1.E+03
+1.E+02
+1.E+02
+1.E+00
+1.E+01
+1.E+01
+
+1.E-01
+1.E+03
+1.E+02
+
+9
+
+10
 
 2.00E+06
 3.00E+07
@@ -6020,13 +6363,31 @@ it, ec / ph
 1.00E+06
 7.00E+06
 
-6.00 E+02
-8.00 E+04
-2.00 E+02
+2.00E+06
+4.00E+06
+5.00E+06
+4.00E+07
+1.00E+06
+[1] 4.00E+07
+[1] 7.00E+07
+6.00E+13
+6.00E+09
+5.00E+07
+
+12
+
+CS
+Bq/
+cm2
+
+13
+
+Unstable daughter
+nuclide
 
 3
 3
-10 → P-32
+10  P-32
 3
 3.00E+03
 3
@@ -6041,7 +6402,7 @@ it, ec / ph
 4.00E+04 [3] 3
 1.00E+05
 3
-→ Ar-39
+ Ar-39
 6.00E+10
 6.00E+06 [4]
 5.00E+04
@@ -6062,109 +6423,49 @@ it, ec / ph
 10
 4.00E+03
 3
-→ Sc-47
+ Sc-47
 5.00E+04
 3
 3.00E+04
 3
 4.00E+03
-30 → Sc-44 [6]
+30  Sc-44 [6]
 2.00E+03
 3
 1.00E+04
 3
 
-814.501
+6.00 E+02
+8.00 E+04
+2.00 E+02
 
-Protection of the Ecological Balance
+11
 
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+4.00E+05
+5.00E+07
+[2] 9.00E+04
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
-
-CA
-Bq/m3
-
-CS
-Bq/
-cm2
-
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Sc-48
-Sc-49
-Ti-44
-Ti-45
-V-47
-V-48
-V-49
-Cr-48
-Cr-49
-Cr-51
-Mn-51
-Mn-52
-Mn-52m
-Mn-53
-Mn-54
-Mn-56
-Fe-52
 
 43.67 h
 57.2 min
@@ -6184,48 +6485,89 @@ Fe-52
 2.5789 h
 8.275 h
 
-β− / ph
-β− / ph
+2.737 a
+44.495 d
+1.5 E6 a
 
-1.60E-09
-6.10E-11
+17.53 h
+77.23 d
+271.74 d
+70.86 d
+9.04 h
+5.2713 a
+
+1
+
+Sc-48
+Sc-49
+Ti-44
+Ti-45
+V-47
+V-48
+V-49
+Cr-48
+Cr-49
+Cr-51
+Mn-51
+Mn-52
+Mn-52m
+Mn-53
+Mn-54
+Mn-56
+Fe-52
+
+Fe-55
+Fe-59
+Fe-60
+
+Co-55
+Co-56
+Co-57
+Co-58
+Co-58m
+Co-60
+
+80
+
+Half-life
+
+Radionuclide
+
+4
+
+einh
+Sv/Bq
+
+9.20E-10
+3.20E-09
+3.30E-07
+8.30E-10
+4.90E-09
+6.00E-10
+1.70E-09
+1.70E-11
+1.70E-08
+
 ec / ph
-7.20E-08
-+
-ec, β / ph
-1.50E-10
-+
-ec, β / ph
-5.00E-11
-+
-ec, β / ph
-2.70E-09
+ / ph
+
+
+ec,  / ph
+ec,  / ph
 ec / ph
-2.60E-11
-+
-ec, β / ph
-2.50E-10
-+
-ec, β / ph
-5.90E-11
-ec / ph
-3.60E-11
-+
-ec, β / ph
-6.80E-11
-+
-ec, β / ph
+ec,  / ph
+it / ph
+ / ph
+1.10E-09
+2.50E-09
+2.10E-10
+7.40E-10
+2.40E-11
+3.40E-09
+
+3.30E-10
 1.80E-09
-+
-ec, β , it / ph 5.00E-11
-ec / ph
-3.60E-11
-ec, β+, β− / ph 1.20E-09
-−
-β / ph
-2.00E-10
-ec, β+ / ph
-9.50E-10
+1.10E-07
 
 1.70E-09
 8.20E-11
@@ -6245,6 +6587,74 @@ ec, β+ / ph
 2.50E-10
 1.40E-09
 
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+1.60E-09
+6.10E-11
+ec / ph
+7.20E-08
+
+ec,  / ph
+1.50E-10
+
+ec,  / ph
+5.00E-11
+
+ec,  / ph
+2.70E-09
+ec / ph
+2.60E-11
+
+ec,  / ph
+2.50E-10
+
+ec,  / ph
+5.90E-11
+ec / ph
+3.60E-11
+
+ec,  / ph
+6.80E-11
+
+ec,  / ph
+1.80E-09
+
+ec,  , it / ph 5.00E-11
+ec / ph
+3.60E-11
+ec, ,  / ph 1.20E-09
+
+ / ph
+2.00E-10
+ec,  / ph
+9.50E-10
+
+ / ph
+ / ph
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.302
+0.485
+0.021
+0.147
+<0.001
+0.366
+
+<0.001
+0.175
+<0.001
+
 0.495
 0.001
 0.026
@@ -6262,6 +6672,19 @@ ec, β+ / ph
 0.126
 0.275
 0.116
+
+6
+
+1000
+300
+100
+300
+10
+1000
+
+20
+1000
+90
 
 2000
 1000
@@ -6281,6 +6704,19 @@ ec, β+ / ph
 1000
 900
 
+7
+
+1.4
+0.6
+0.1
+0.3
+<0.1
+1.1
+
+<0.1
+1.1
+0.3
+
 1.7
 1.6
 <0.1
@@ -6298,6 +6734,19 @@ ec, β+ / ph
 0.1
 1.7
 1
+
+8
+
+1.E+01
+1.E-01
+1.E+00
+1.E+00
+1.E+04
+1.E-01
+
+1.E+03
+1.E+00
+1.E+01
 
 1.E+00
 1.E+03
@@ -6317,23 +6766,31 @@ ec, β+ / ph
 1.E+01
 1.E+01
 
+9
+
+10
+
+6.00E+06
+1.00E+06
+8.00E+06
 3.00E+06
-[1] 8.00E+07
-[2] 7.00E+04
-[1] 3.00E+07
-[1] 1.00E+08
+3.00E+08
+3.00E+05
+
+5.00E+06
 2.00E+06
-2.00E+08
-2.00E+07
-[1] 8.00E+07
-1.00E+08
-[1] 7.00E+07
-3.00E+06
-[1] 1.00E+08
-1.00E+08
-4.00E+06
-[1] 3.00E+07
-[2] 5.00E+06
+2.00E+04
+
+1.00E+04
+2.00E+03
+1.00E+04
+5.00E+03
+5.00E+05
+5.00E+02
+
+9.00E+03
+3.00E+03
+3.00E+01
 
 5.00E+03
 1.00E+05
@@ -6353,236 +6810,93 @@ ec, β+ / ph
 4.00E+04
 9.00E+03
 
-Fe-55
-Fe-59
-Fe-60
+11
 
-2.737 a
-44.495 d
-1.5 E6 a
-
-ec / ph
-β− / ph
-β−
-
-9.20E-10
-3.20E-09
-3.30E-07
-
-3.30E-10
-1.80E-09
-1.10E-07
-
-<0.001
-0.175
-<0.001
-
-20
-1000
-90
-
-<0.1
-1.1
-0.3
-
-1.E+03
-1.E+00
-1.E+01
-
-5.00E+06
-2.00E+06
-2.00E+04
-
-9.00E+03
-3.00E+03
-3.00E+01
-
-Co-55
-Co-56
-Co-57
-Co-58
-Co-58m
-Co-60
-
-17.53 h
-77.23 d
-271.74 d
-70.86 d
-9.04 h
-5.2713 a
-
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-it / ph
-β− / ph
-
-8.30E-10
-4.90E-09
-6.00E-10
-1.70E-09
-1.70E-11
-1.70E-08
-
-1.10E-09
-2.50E-09
-2.10E-10
-7.40E-10
-2.40E-11
-3.40E-09
-
-0.302
-0.485
-0.021
-0.147
-<0.001
-0.366
-
-1000
-300
-100
-300
-10
-1000
-
-1.4
-0.6
-0.1
-0.3
-<0.1
-1.1
-
-1.E+01
-1.E-01
-1.E+00
-1.E+00
-1.E+04
-1.E-01
-
-6.00E+06
-1.00E+06
-8.00E+06
-3.00E+06
-3.00E+08
-3.00E+05
-
-1.00E+04
-2.00E+03
-1.00E+04
-5.00E+03
-5.00E+05
-5.00E+02
-
-3
-3
-30 → Sc-44 [6]
-3
-3
-10
-1000
-100 → V-48 [6]
-3
-→ V-49
-1000
-3
-→ Cr-51
-10
-3
-→ Mn-52
-1000
-100
-3
-10
-→ Mn-52m
-[6]
-1000
-3
-3
-→ Co-60m
-[10]
-3
-→ Fe-55
-10
-100
-30
-1000 → Co-58 [6]
-3
-
-80
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+3.00E+06
+[1] 8.00E+07
+[2] 7.00E+04
+[1] 3.00E+07
+[1] 1.00E+08
+2.00E+06
+2.00E+08
+2.00E+07
+[1] 8.00E+07
+1.00E+08
+[1] 7.00E+07
+3.00E+06
+[1] 1.00E+08
+1.00E+08
+4.00E+06
+[1] 3.00E+07
+[2] 5.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+3
+30  Sc-44 [6]
+3
+3
+10
+1000
+100  V-48 [6]
+3
+ V-49
+1000
+3
+ Cr-51
+10
+3
+ Mn-52
+1000
+100
+3
+10
+ Mn-52m
+[6]
+1000
+3
+3
+ Co-60m
+[10]
+3
+ Fe-55
+10
+100
+30
+1000  Co-58 [6]
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
 
 10.467 min
 1.650 h
@@ -6613,273 +6927,7 @@ nuclide
 4.86 h
 2.26 h
 
-it, β− / ph
-1.20E-12
-β− / ph
-7.50E-11
-−
-β / ph
-3.70E-11
-+
-ec, β / ph
-9.60E-10
-+
-ec, β / ph
-7.60E-10
-+
-ec, β / ph
-2.20E-10
-−
-β
-5.20E-10
-−
-β / ph
-1.30E-10
-−
-β / ph
-1.90E-09
-+
-ec, β / ph
-6.20E-11
-+
-ec, β / ph
-1.20E-10
-+
-−
-ec, β , β / ph 1.50E-10
-−
-β / ph
-5.80E-10
-ec, β+ / ph
-6.60E-10
-+
-ec, β / ph
-6.10E-11
-+
-ec, β / ph
-2.80E-09
-−
-β
-4.30E-11
-−
-it, β / ph
-3.30E-10
-−
-β / ph
-2.40E-10
-−
-β / ph
-1.50E-09
-+
-ec, β / ph
-2.90E-11
-+
-ec, β / ph
-7.10E-10
-
-1.70E-12
-7.40E-11
-4.70E-11
-8.60E-10
-8.70E-10
-6.30E-11
-1.50E-10
-1.80E-10
-3.00E-09
-7.00E-11
-1.20E-10
-1.20E-10
-3.40E-10
-9.40E-10
-7.90E-11
-3.90E-09
-3.10E-11
-3.30E-10
-2.40E-10
-1.40E-09
-3.70E-11
-1.20E-09
-1.90E-10
-1.00E-10
-3.10E-11
-1.10E-09
-2.60E-10
-1.00E-10
-
-0.001
-0.017
-0.436
-0.260
-0.278
-<0.001
-<0.001
-0.081
-0.039
-0.596
-0.128
-0.030
-0.018
-0.319
-0.175
-0.086
-<0.001
-0.067
-0.240
-0.026
-0.183
-0.877
-0.025
-0.149
-0.001
-0.386
-0.052
-0.108
-
-20
-1000
-1000
-60
-700
-10
-<1
-1000
-2000
-1000
-900
-900
-1000
-1000
-1000
-40
-1000
-70
-1000
-900
-1000
-600
-30
-1000
-1000
-1000
-1000
-400
-
-<0.1
-1.6
-1.8
-0.1
-0.8
-<0.1
-<0.1
-1.6
-2.2
-1.8
-1.1
-0.8
-1.4
-1.9
-1.6
-0.1
-1.6
-0.1
-1.7
-0.9
-1.6
-1.1
-0.3
-1.5
-1.6
-1.7
-1.6
-0.5
-
-1.E+03
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+02
-1.E+01
-1.E+03
-1.E+01
-1.E+01
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E-01
-1.E+03
-1.E+01
-1.E+01
-1.E+00
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-1.E+01
-
-7.00E+06
-1.00E+05
-2.00E+05
-9.00E+03
-1.00E+04
-4.00E+04
-2.00E+04
-6.00E+04
-4.00E+03
-1.00E+05
-7.00E+04
-6.00E+04
-1.00E+04
-1.00E+04
-1.00E+05
-3.00E+03
-2.00E+05
-3.00E+04
-3.00E+04
-6.00E+03
-3.00E+05
-1.00E+04
-3.00E+04
-1.00E+05
-3.00E+05
-1.00E+04
-4.00E+04
-6.00E+04
-
-1000 → Co-60 [6]
-3
-3
-100 → Co-56 [6]
-10 → Co-57
-1000
-1000
-3
-3
-3
-3
-10
-3
-3
-3
-100
-3
-100 → Zn-69
-3
-10 → Ga-72 [6]
-3
-→ Zn-65
-3
-30
-3
-3
-3
-3
-10 → Ga-66 [6]
+1
 
 Co-60m
 Co-61
@@ -6912,12 +6960,23 @@ Ge-66
 
 81
 
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+4
+
+einh
+Sv/Bq
+
 ec / ph
-ec, β+ / ph
-β−, ec / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+ec,  / ph
+, ec / ph
+ / ph
+ / ph
+ec,  / ph
 
 2.80E-10
 8.10E-11
@@ -6925,6 +6984,275 @@ ec, β+ / ph
 8.40E-10
 2.00E-10
 1.30E-10
+
+1.70E-12
+7.40E-11
+4.70E-11
+8.60E-10
+8.70E-10
+6.30E-11
+1.50E-10
+1.80E-10
+3.00E-09
+7.00E-11
+1.20E-10
+1.20E-10
+3.40E-10
+9.40E-10
+7.90E-11
+3.90E-09
+3.10E-11
+3.30E-10
+2.40E-10
+1.40E-09
+3.70E-11
+1.20E-09
+1.90E-10
+1.00E-10
+3.10E-11
+1.10E-09
+2.60E-10
+1.00E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+it,  / ph
+1.20E-12
+ / ph
+7.50E-11
+
+ / ph
+3.70E-11
+
+ec,  / ph
+9.60E-10
+
+ec,  / ph
+7.60E-10
+
+ec,  / ph
+2.20E-10
+
+
+5.20E-10
+
+ / ph
+1.30E-10
+
+ / ph
+1.90E-09
+
+ec,  / ph
+6.20E-11
+
+ec,  / ph
+1.20E-10
+
+
+ec,  ,  / ph 1.50E-10
+
+ / ph
+5.80E-10
+ec,  / ph
+6.60E-10
+
+ec,  / ph
+6.10E-11
+
+ec,  / ph
+2.80E-09
+
+
+4.30E-11
+
+it,  / ph
+3.30E-10
+
+ / ph
+2.40E-10
+
+ / ph
+1.50E-09
+
+ec,  / ph
+2.90E-11
+
+ec,  / ph
+7.10E-10
+
+3
+
+Type of decay/
+radiation
+
+0.001
+0.017
+0.436
+0.260
+0.278
+<0.001
+<0.001
+0.081
+0.039
+0.596
+0.128
+0.030
+0.018
+0.319
+0.175
+0.086
+<0.001
+0.067
+0.240
+0.026
+0.183
+0.877
+0.025
+0.149
+0.001
+0.386
+0.052
+0.108
+
+6
+
+20
+1000
+1000
+60
+700
+10
+<1
+1000
+2000
+1000
+900
+900
+1000
+1000
+1000
+40
+1000
+70
+1000
+900
+1000
+600
+30
+1000
+1000
+1000
+1000
+400
+
+7
+
+<0.1
+1.6
+1.8
+0.1
+0.8
+<0.1
+<0.1
+1.6
+2.2
+1.8
+1.1
+0.8
+1.4
+1.9
+1.6
+0.1
+1.6
+0.1
+1.7
+0.9
+1.6
+1.1
+0.3
+1.5
+1.6
+1.7
+1.6
+0.5
+
+8
+
+1.E+03
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+02
+1.E+01
+1.E+03
+1.E+01
+1.E+01
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E-01
+1.E+03
+1.E+01
+1.E+01
+1.E+00
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+02
+1.E+01
+1.E+02
+1.E+01
+
+9
+
+10
+
+7.00E+06
+1.00E+05
+2.00E+05
+9.00E+03
+1.00E+04
+4.00E+04
+2.00E+04
+6.00E+04
+4.00E+03
+1.00E+05
+7.00E+04
+6.00E+04
+1.00E+04
+1.00E+04
+1.00E+05
+3.00E+03
+2.00E+05
+3.00E+04
+3.00E+04
+6.00E+03
+3.00E+05
+1.00E+04
+3.00E+04
+1.00E+05
+3.00E+05
+1.00E+04
+4.00E+04
+6.00E+04
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 4.00E+09
 [1] 7.00E+07
@@ -6955,79 +7283,61 @@ ec, β+ / ph
 [1] 3.00E+07
 [1] 4.00E+07
 
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+1000  Co-60 [6]
+3
+3
+100  Co-56 [6]
+10  Co-57
+1000
+1000
+3
+3
+3
+3
+10
+3
+3
+3
+100
+3
+100  Zn-69
+3
+10  Ga-72 [6]
+3
+ Zn-65
+3
+30
+3
+3
+3
+3
+10  Ga-66 [6]
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
 
 18.9 min
 270.95 d
@@ -7058,218 +7368,7 @@ nuclide
 96.7 min
 16.2 h
 
-ec, β+ / ph
-
-6.50E-11
-1.30E-09
-2.40E-10
-1.20E-11
-4.60E-11
-3.30E-10
-1.20E-10
-5.70E-11
-1.30E-10
-4.60E-10
-1.80E-09
-2.60E-10
-1.30E-09
-1.60E-09
-4.00E-10
-2.10E-10
-1.40E-10
-3.90E-10
-4.10E-11
-2.60E-09
-2.90E-09
-2.70E-11
-5.90E-11
-5.10E-11
-8.40E-11
-1.40E-10
-7.90E-11
-4.60E-10
-
-0.407
-<0.001
-0.132
-<0.001
-0.006
-0.163
-0.045
-0.250
-0.603
-0.088
-0.339
-0.003
-0.117
-0.132
-0.001
-0.804
-0.158
-0.174
-0.038
-0.064
-<0.001
-0.002
-0.004
-0.362
-1.022
-1.347
-0.189
-0.503
-
-1000
-10
-500
-10
-1000
-1000
-1000
-900
-1000
-700
-900
-20
-900
-1000
-1000
-1000
-900
-900
-300
-80
-200
-1000
-100
-1000
-1000
-900
-900
-700
-
-1.7
-<0.1
-0.6
-<0.1
-1.6
-1.6
-1.5
-1.7
-1.7
-0.7
-1.6
-<0.1
-1.1
-1.6
-1.5
-1.7
-1.3
-1.2
-0.4
-0.1
-0.4
-1.6
-1.1
-1.7
-1.8
-1.8
-1.3
-1.1
-
-1.E+01
-1.E+01
-1.E+01
-1.E+04
-1.E+03
-1.E+01
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+03
-1.E+01
-1.E+01
-1.E+03
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+00
-1.E-01
-1.E+03
-1.E+03
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-
-2.00E+05
-1.00E+03
-2.00E+04
-8.00E+05
-2.00E+05
-2.00E+04
-6.00E+04
-2.00E+05
-7.00E+04
-2.00E+04
-6.00E+03
-1.00E+04
-5.00E+03
-9.00E+03
-2.00E+04
-6.00E+04
-7.00E+04
-3.00E+04
-3.00E+05
-5.00E+03
-3.00E+03
-3.00E+05
-1.00E+05
-2.00E+05
-1.00E+05
-8.00E+04
-1.00E+05
-1.00E+04
-
-3
-→ Ga-67
-300 → Ga-68 [6]
-10
-1000
-3
-3
-3
-→ As-78 [6]
-3
-→ Ge-69
-3
-10 → Ge-71
-3
-1000
-3
-3
-3
-3
-3
-→ As-70 [6]
-3
-→ As-73
-10 → Se-73
-100
-10
-3
-3
-→ Se-81
-3
-→ Br-83
-3
-3
-3
-→ Se-75
-3
+1
 
 Ge-67
 Ge-68
@@ -7302,81 +7401,299 @@ Br-76
 
 82
 
+Half-life
+
+Radionuclide
+
+4
+
+einh
+Sv/Bq
+
+6.50E-11
+1.30E-09
+2.40E-10
+1.20E-11
+4.60E-11
+3.30E-10
+1.20E-10
+5.70E-11
+1.30E-10
+4.60E-10
+1.80E-09
+2.60E-10
+1.30E-09
+1.60E-09
+4.00E-10
+2.10E-10
+1.40E-10
+3.90E-10
+4.10E-11
+2.60E-09
+2.90E-09
+2.70E-11
+5.90E-11
+5.10E-11
+8.40E-11
+1.40E-10
+7.90E-11
+4.60E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
 4.20E-11
 ec / ph
 7.90E-09
-+
-ec, β / ph
+
+ec,  / ph
 3.70E-10
 ec / ph
 1.10E-11
-−
-β / ph
+
+ / ph
 5.40E-11
-−
-β / ph
+
+ / ph
 4.50E-10
-−
-β / ph
+
+ / ph
 1.40E-10
-+
-ec, β / ph
+
+ec,  / ph
 3.50E-11
-+
-ec, β / ph
+
+ec,  / ph
 1.20E-10
-+
-ec, β / ph
+
+ec,  / ph
 5.00E-10
-+
-ec, β / ph
+
+ec,  / ph
 1.30E-09
 ec / ph
 6.50E-10
-+
-−
-ec, β , β / ph 1.80E-09
-−
-β / ph
+
+
+ec,  ,  / ph 1.80E-09
+
+ / ph
 9.20E-10
-β− / ph
+ / ph
 4.20E-10
-−
-β / ph
+
+ / ph
 1.40E-10
-+
-ec, β / ph
+
+ec,  / ph
 1.20E-10
-+
-ec, β / ph
+
+ec,  / ph
 2.40E-10
-+
-it, ec, β / ph 2.70E-11
+
+it, ec,  / ph 2.70E-11
 ec / ph
 1.70E-09
-β−
+
 3.10E-09
-−
-β / ph
+
+ / ph
 2.40E-11
-−
-it, β
+
+it, 
 6.80E-11
-−
-β / ph
+
+ / ph
 5.30E-11
-+
-ec, β / ph
+
+ec,  / ph
 6.80E-11
-+
-ec, β / ph
+
+ec,  / ph
 1.10E-10
-+
-ec, β / ph
+
+ec,  / ph
 8.50E-11
-+
-ec, β / ph
+
+ec,  / ph
 5.80E-10
+
+ec,  / ph
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.407
+<0.001
+0.132
+<0.001
+0.006
+0.163
+0.045
+0.250
+0.603
+0.088
+0.339
+0.003
+0.117
+0.132
+0.001
+0.804
+0.158
+0.174
+0.038
+0.064
+<0.001
+0.002
+0.004
+0.362
+1.022
+1.347
+0.189
+0.503
+
+6
+
+1000
+10
+500
+10
+1000
+1000
+1000
+900
+1000
+700
+900
+20
+900
+1000
+1000
+1000
+900
+900
+300
+80
+200
+1000
+100
+1000
+1000
+900
+900
+700
+
+7
+
+1.7
+<0.1
+0.6
+<0.1
+1.6
+1.6
+1.5
+1.7
+1.7
+0.7
+1.6
+<0.1
+1.1
+1.6
+1.5
+1.7
+1.3
+1.2
+0.4
+0.1
+0.4
+1.6
+1.1
+1.7
+1.8
+1.8
+1.3
+1.1
+
+8
+
+1.E+01
+1.E+01
+1.E+01
+1.E+04
+1.E+03
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+03
+1.E+01
+1.E+01
+1.E+03
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+00
+1.E-01
+1.E+03
+1.E+03
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+
+9
+
+10
+
+2.00E+05
+1.00E+03
+2.00E+04
+8.00E+05
+2.00E+05
+2.00E+04
+6.00E+04
+2.00E+05
+7.00E+04
+2.00E+04
+6.00E+03
+1.00E+04
+5.00E+03
+9.00E+03
+2.00E+04
+6.00E+04
+7.00E+04
+3.00E+04
+3.00E+05
+5.00E+03
+3.00E+03
+3.00E+05
+1.00E+05
+2.00E+05
+1.00E+05
+8.00E+04
+1.00E+05
+1.00E+04
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 [1] 1.00E+08
 [2] 6.00E+05
@@ -7407,98 +7724,117 @@ ec, β / ph
 [1] 6.00E+07
 9.00E+06
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+ Ga-67
+300  Ga-68 [6]
+10
+1000
+3
+3
+3
+ As-78 [6]
+3
+ Ge-69
+3
+10  Ge-71
+3
+1000
+3
+3
+3
+3
+3
+ As-70 [6]
+3
+ As-73
+10  Se-73
+100
+10
+3
+3
+ Se-81
+3
+ Br-83
+3
+3
+3
+ Se-75
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Br-77
-Br-80
-Br-80m
-Br-82
-Br-83
-Br-84
-Kr-79
-Kr-81
-Kr-83m
-Kr-85
-
-57.036 h
-17.68 min
-4.4205 h
-35.30 h
-2.40 h
-31.80 min
-35.04 h
-2.29 E5 a
-1.83 h
-10.756 a
-
-ec, β+ / ph
-1.30E-10
-β−, ec, β+ / ph 1.70E-11
+4.480 h
+, it / ph
+76.3 min
+ / ph
+2.84 h
+ / ph
+3.15 min
+ / ph
+22.9 min
+ec,  / ph
+3.00E-11
+4.576 h
+ec,  / ph
+6.80E-11
+
+30.5 min
+it, ec,  / ph 1.30E-11
+
+6.472 h
+ec,  / ph
+2.20E-10
+86.2 d
+ec / ph
+1.00E-09
+
+
+32.77 d
+ec,  ,  / ph 1.50E-09
+
+18.642 d
+ , ec / ph
+1.30E-09
+4.923 E10 a 
+7.60E-10
+
+17.78 min  / ph
+2.80E-11
+
+15.15 min  / ph
+2.50E-11
+
+106.3 min ec,  / ph
+2.10E-10
+
+22.3 min
+ec,  / ph
+6.10E-11
+25.36 d
+ec / ph
+7.70E-09
 
 Kr-85m
 Kr-87
@@ -7518,79 +7854,56 @@ Sr-80 / Rb-80
 Sr-81
 Sr-82 / Rb-82
 
-4.480 h
-β−, it / ph
-76.3 min
-β− / ph
-2.84 h
-β− / ph
-3.15 min
-β− / ph
-22.9 min
-ec, β+ / ph
-3.00E-11
-4.576 h
-ec, β+ / ph
-6.80E-11
-+
-30.5 min
-it, ec, β / ph 1.30E-11
-+
-6.472 h
-ec, β / ph
-2.20E-10
-86.2 d
-ec / ph
-1.00E-09
-+
-−
-32.77 d
-ec, β , β / ph 1.50E-09
-−
-18.642 d
-β , ec / ph
-1.30E-09
-4.923 E10 a β−
-7.60E-10
-−
-17.78 min β / ph
-2.80E-11
-−
-15.15 min β / ph
-2.50E-11
-+
-106.3 min ec, β / ph
-2.10E-10
-+
-22.3 min
-ec, β / ph
-6.10E-11
-25.36 d
-ec / ph
-7.70E-09
-
 83
 
+57.036 h
+17.68 min
+4.4205 h
+35.30 h
+2.40 h
+31.80 min
+35.04 h
+2.29 E5 a
+1.83 h
+10.756 a
+
+Br-77
+Br-80
+Br-80m
+Br-82
+Br-83
+Br-84
+Kr-79
+Kr-81
+Kr-83m
+Kr-85
+
+4
+
 it / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 ec / ph
 it / ph
-β− / ph
+ / ph
 
 1.00E-10
 8.80E-10
 6.70E-11
 6.20E-11
 
-9.60E-11
-3.10E-11
-1.10E-10
-5.40E-10
-4.30E-11
-8.80E-11
+ec,  / ph
+1.30E-10
+, ec,  / ph 1.70E-11
+
+3
+
+2
+
+einh
+Sv/Bq
 
 5.00E-11
 5.40E-11
@@ -7606,11 +7919,30 @@ it / ph
 7.80E-11
 6.10E-09
 
-7
+9.60E-11
+3.10E-11
+1.10E-10
+5.40E-10
+4.30E-11
+8.80E-11
 
-8
+5
 
-9
+eing
+Sv/Bq
+
+Assessment quantities
+
+1
+
+Type of decay/
+radiation
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
 
 0.051
 0.013
@@ -7622,36 +7954,6 @@ it / ph
 0.004
 0.002
 0.001
-
-60
-1000
-10
-1000
-1000
-1000
-100
-8
-3
-1000
-
-0.1
-1.5
-<0.1
-1.4
-1.5
-1.7
-0.2
-<0.1
-<0.1
-1.5
-
-1.E+01
-1.E+02
-1.E+03
-1.E+00
-1.E+03
-1.E+01
-
 0.026
 0.501
 0.264
@@ -7669,6 +7971,8 @@ it / ph
 1.750
 0.247
 0.434
+
+6
 
 1000
 1000
@@ -7688,6 +7992,19 @@ it / ph
 1000
 900
 
+60
+1000
+10
+1000
+1000
+1000
+100
+8
+3
+1000
+
+7
+
 1.4
 1.7
 1.5
@@ -7706,6 +8023,19 @@ it / ph
 1.6
 1.6
 
+0.1
+1.5
+<0.1
+1.4
+1.5
+1.7
+0.2
+<0.1
+<0.1
+1.5
+
+8
+
 1.E+01
 1.E+01
 1.E+03
@@ -7720,51 +8050,28 @@ it / ph
 1.E+01
 1.E+01
 
-4.00E+07
-[1] 3.00E+08
-[2] 5.00E+07
-6.00E+06
-[2] 7.00E+07
-[1] 8.00E+07
-2.00E+08
-1.00E+10
-1.00E+12
-5.00E+07
-[8]
-4.00E+08
-7.00E+07
-2.00E+07
-3.00E+07
-[1] 2.00E+08
-[1] 7.00E+07
-[1] 4.00E+08
-2.00E+07
-[2] 5.00E+06
-3.00E+06
-4.00E+06
-7.00E+06
-[1] 2.00E+08
-[1] 2.00E+08
-[2] 2.00E+07
-[1] 8.00E+07
-[1] 6.00E+05
+1.E+01
+1.E+02
+1.E+03
+1.E+00
+1.E+03
+1.E+01
 
-6.00E+04
-100
-5.00E+05
-3
-8.00E+04
-1000 → Br-80
-9.00E+03
-3
-1.00E+05
-3
-1.00E+05
-3
-2.00E+05
-1.00E+07
-1.00E+09
-5.00E+06 [4]
+9
+
+10
+
+12
+
+CS
+Bq/
+cm2
+
+13
+
+Unstable daughter
+nuclide
+
 4.00E+05
 7.00E+04
 2.00E+04 [5]
@@ -7796,98 +8103,87 @@ it / ph
 1.00E+03
 3
 
-→ Kr-85
-→ Rb-87
-→ Rb-88 [6]
-→ Rb-89 [6]
-→ Kr-79
-→ Kr-81
-→ Rb-81 [6]
+ Rb-81 [6]
 
-→ Sr-89
-→ Rb-81 [6]
+ Sr-89
 
-814.501
+ Kr-85
+ Rb-87
+ Rb-88 [6]
+ Rb-89 [6]
+ Kr-79
+ Kr-81
+ Rb-81 [6]
 
-Protection of the Ecological Balance
+6.00E+04
+100
+5.00E+05
+3
+8.00E+04
+1000  Br-80
+9.00E+03
+3
+1.00E+05
+3
+1.00E+05
+3
+2.00E+05
+1.00E+07
+1.00E+09
+5.00E+06 [4]
 
-Assessment quantities
+11
 
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+4.00E+07
+[1] 3.00E+08
+[2] 5.00E+07
+6.00E+06
+[2] 7.00E+07
+[1] 8.00E+07
+2.00E+08
+1.00E+10
+1.00E+12
+5.00E+07
+[8]
+4.00E+08
+7.00E+07
+2.00E+07
+3.00E+07
+[1] 2.00E+08
+[1] 7.00E+07
+[1] 4.00E+08
+2.00E+07
+[2] 5.00E+06
+3.00E+06
+4.00E+06
+7.00E+06
+[1] 2.00E+08
+[1] 2.00E+08
+[2] 2.00E+07
+[1] 8.00E+07
+[1] 6.00E+05
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
-
-CA
-Bq/m3
-
-CS
-Bq/
-cm2
-
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Sr-83
-Sr-85
-Sr-85m
-Sr-87m
-Sr-89
-Sr-90
-Sr-91
 
 32.41 h
 64.84 d
@@ -7896,110 +8192,6 @@ Sr-91
 50.53 d
 28.79 a
 9.63 h
-
-ec, β+ / ph
-
-4.90E-10
-6.40E-10
-7.40E-12
-3.50E-11
-5.60E-09
-7.70E-08
-5.70E-10
-
-5.80E-10
-5.60E-10
-6.10E-12
-3.30E-11
-2.60E-09
-2.80E-08
-7.60E-10
-
-0.127
-0.086
-0.035
-0.053
-<0.001
-<0.001
-0.117
-
-400
-20
-70
-300
-1000
-1000
-1000
-
-0.5
-0.1
-0.1
-0.3
-1.6
-1.4
-1.6
-
-1.E+01
-1.E+00
-1.E+02
-1.E+02
-1.E+03
-1.E+00
-1.E+01
-
-1.00E+07
-8.00E+06
-[1] 7.00E+08
-[1] 1.00E+08
-[2] 9.00E+05
-[2] 6.00E+04
-[2] 9.00E+06
-
-2.00E+04
-1.00E+04
-1.00E+06
-2.00E+05
-1.00E+03
-1.00E+02
-1.00E+04
-
-10
-100
-100
-30
-3
-3
-3
-
-→ Rb-83
-
-ec / ph
-it, ec, β+ / ph
-it, ec / ph
-β−
-β−
-β− / ph
-
-Sr-92
-Y-86
-Y-86m
-Y-87
-Y-88
-Y-90
-Y-90m
-Y-91
-Y-91m
-Y-92
-Y-93
-Y-94
-Y-95
-Zr-86
-Zr-88
-Zr-89
-Zr-93
-Zr-95
-Zr-97
-Nb-88
 
 2.66 h
 14.74 h
@@ -8022,27 +8214,52 @@ Nb-88
 16.744 h
 14.5 min
 
-β− / ph
-ec, β+ / ph
-it, ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-β−
-it, β− / ph
-β− / ph
-it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-β−
-β− / ph
-β− / ph
-ec, β+ / ph
+1
 
+Sr-83
+Sr-85
+Sr-85m
+Sr-87m
+Sr-89
+Sr-90
+Sr-91
+
+Sr-92
+Y-86
+Y-86m
+Y-87
+Y-88
+Y-90
+Y-90m
+Y-91
+Y-91m
+Y-92
+Y-93
+Y-94
+Y-95
+Zr-86
+Zr-88
+Zr-89
+Zr-93
+Zr-95
+Zr-97
+Nb-88
+
+84
+
+Half-life
+
+Radionuclide
+
+4
+
+4.90E-10
+6.40E-10
+7.40E-12
+3.50E-11
+5.60E-09
+7.70E-08
+5.70E-10
 3.40E-10
 8.10E-10
 4.90E-11
@@ -8063,6 +8280,39 @@ ec, β+ / ph
 4.20E-09
 1.40E-09
 5.00E-11
+
+ec,  / ph
+
+ec / ph
+it, ec,  / ph
+it, ec / ph
+
+
+ / ph
+
+ / ph
+ec,  / ph
+it, ec,  / ph
+ec,  / ph
+ec, + / ph
+
+it,  / ph
+ / ph
+it / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+
+ / ph
+ / ph
+ec,  / ph
+
+einh
+Sv/Bq
 
 4.90E-10
 9.60E-10
@@ -8085,6 +8335,28 @@ ec, β+ / ph
 2.10E-09
 6.30E-11
 
+5.80E-10
+5.60E-10
+6.10E-12
+3.30E-11
+2.60E-09
+2.80E-08
+7.60E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
 0.194
 0.515
 0.034
@@ -8105,6 +8377,16 @@ ec, β+ / ph
 0.112
 0.027
 0.719
+
+0.127
+0.086
+0.035
+0.053
+<0.001
+<0.001
+0.117
+
+6
 
 1000
 500
@@ -8127,6 +8409,16 @@ ec, β+ / ph
 1000
 1000
 
+400
+20
+70
+300
+1000
+1000
+1000
+
+7
+
 1.4
 0.8
 0.1
@@ -8148,6 +8440,16 @@ ec, β+ / ph
 1.6
 1.8
 
+0.5
+0.1
+0.1
+0.3
+1.6
+1.4
+1.6
+
+8
+
 1.E+01
 1.E+00
 1.E+02
@@ -8168,6 +8470,18 @@ ec, β+ / ph
 1.E+00
 1.E+01
 1.E+01
+
+1.E+01
+1.E+00
+1.E+02
+1.E+02
+1.E+03
+1.E+00
+1.E+01
+
+9
+
+10
 
 [1] 1.00E+07
 6.00E+06
@@ -8211,124 +8525,99 @@ ec, β+ / ph
 6.00E+03
 2.00E+05
 
-3
-10
-100 → Y-86 [6]
-300
-30
-3
-30 → Y-90
-3
-100 → Y-91
-3
-3
-→ Zr-93
-3
-3
-→ Zr-95 [6]
-100 → Y-86 [6]
-100 → Y-88 [6]
-10
-1000 → Nb-93m
-3
-→ Nb-95 [6]
-3
-→ Nb-97
-3
-→ Zr-88
+2.00E+04
+1.00E+04
+1.00E+06
+2.00E+05
+1.00E+03
+1.00E+02
+1.00E+04
 
-84
+11
 
-→ Sr-85
-→ Rb-87
-→ Y-90 [6]
-→ Y-91m, Y91
-→ Y-92 [6]
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+1.00E+07
+8.00E+06
+[1] 7.00E+08
+[1] 1.00E+08
+[2] 9.00E+05
+[2] 6.00E+04
+[2] 9.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ Y-90 [6]
+ Y-91m, Y91
+ Y-92 [6]
 
-CA
-Bq/m3
+ Sr-85
+ Rb-87
+
+ Rb-83
+
+13
+
+Unstable daughter
+nuclide
+
+3
+10
+100  Y-86 [6]
+300
+30
+3
+30  Y-90
+3
+100  Y-91
+3
+3
+ Zr-93
+3
+3
+ Zr-95 [6]
+100  Y-86 [6]
+100  Y-88 [6]
+10
+1000  Nb-93m
+3
+ Nb-95 [6]
+3
+ Nb-97
+3
+ Zr-88
+
+10
+100
+100
+30
+3
+3
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Nb-89
-Nb-89m
-Nb-90
-Nb-91
-Nb-91m
-Nb-92m
-Nb-93m
-Nb-94
-Nb-95
-Nb-95m
-Nb-96
-Nb-97
-Nb-98m
-Mo-90
-Mo-93
-Mo-93m
-Mo-99
 
 2.03 h
 66 min
@@ -8348,59 +8637,9 @@ Mo-99
 6.85 h
 65.94 h
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-it, ec, β+ / ph
-ec, β+ / ph
-
-1.90E-10
-1.20E-10
-1.10E-09
-
-3.00E-10
-1.40E-10
-1.20E-09
-
-it / ph
-β− / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-it, ec / ph
-β− / ph
-
-8.60E-10
-2.50E-08
-1.30E-09
-8.50E-10
-9.70E-10
-7.20E-11
-9.90E-11
-5.60E-10
-1.40E-09
-3.00E-10
-1.10E-09
-
-Mo-101
-Tc-93
-Tc-93m
-
 14.61 min
 2.75 h
 43.5 min
-
-Tc-94
-Tc-94m
-Tc-95
-Tc-95m
-Tc-96
-Tc-96m
 
 293 min
 52.0 min
@@ -8409,58 +8648,78 @@ Tc-96m
 4.28 d
 51.5 min
 
-3
-→ Zr-89
-3
-→ Zr-89
-3
-1000
-300
-300
-1000
-3
-30
-3
-→ Nb-95 [6]
-3
-3
-3
-3
-→ Nb-90 [6]
-100
-10 → Mo-93
-3
-→ Tc-99m, Tc99
-3
-→ Tc-101
-100 → Mo-93
-10 → Tc-93, Mo93
-10
-3
-100
-100 → Tc-95
-30
-1000 → Tc-96
+1
+
+Nb-89
+Nb-89m
+Nb-90
+Nb-91
+Nb-91m
+Nb-92m
+Nb-93m
+Nb-94
+Nb-95
+Nb-95m
+Nb-96
+Nb-97
+Nb-98m
+Mo-90
+Mo-93
+Mo-93m
+Mo-99
+
+Mo-101
+Tc-93
+Tc-93m
+
+Tc-94
+Tc-94m
+Tc-95
+Tc-95m
+Tc-96
+Tc-96m
 
 85
 
-7
+Half-life
 
-8
+Radionuclide
 
-9
+Radiological Protection. O
 
-0.392
-0.306
-0.574
+1.90E-10
+1.20E-10
+1.10E-09
 
-700
-900
-2000
+4.20E-11
+4.90E-11
+2.40E-11
+1.80E-10
+1.10E-10
+1.60E-10
+6.20E-10
+1.10E-09
+1.30E-11
 
-1.3
-1.5
-1.9
+ / ph
+4.50E-11
+ec,  / ph
+6.50E-11
+
+it, ec,  / ph 3.10E-11
+
+ec,  / ph
+ec,  / ph
+ec / ph
+ec, , it / ph
+ec / ph
+it, ec,  / ph
+2.20E-10
+8.00E-11
+1.80E-10
+8.60E-10
+1.00E-09
+1.10E-11
 
 1.20E-10
 1.70E-09
@@ -8474,6 +8733,71 @@ Tc-96m
 2.80E-10
 1.20E-09
 
+3.00E-10
+1.40E-10
+1.20E-09
+
+5
+
+eing
+Sv/Bq
+
+8.60E-10
+2.50E-08
+1.30E-09
+8.50E-10
+9.70E-10
+7.20E-11
+9.90E-11
+5.60E-10
+1.40E-09
+3.00E-10
+1.10E-09
+
+it / ph
+ / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+it, ec / ph
+ / ph
+
+4
+
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+it, ec,  / ph
+ec,  / ph
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+6
+
+0.414
+0.285
+0.135
+0.117
+0.388
+0.016
+
+0.196
+0.222
+0.098
+
 0.003
 0.237
 0.116
@@ -8485,6 +8809,21 @@ Tc-96m
 0.016
 0.330
 0.024
+
+0.392
+0.306
+0.574
+
+200
+700
+20
+100
+40
+3
+
+1000
+20
+300
 
 <1
 1000
@@ -8498,6 +8837,23 @@ Tc-96m
 800
 1000
 
+700
+900
+2000
+
+7
+
+0.4
+1.3
+0.1
+0.1
+0.2
+<0.1
+
+1.7
+0.1
+0.4
+
 <0.1
 1.5
 0.3
@@ -8509,6 +8865,23 @@ Tc-96m
 <0.1
 0.8
 1.6
+
+1.3
+1.5
+1.9
+
+8
+
+1.E+01
+1.E+01
+1.E+01
+1.E+00
+1.E+00
+1.E+03
+
+1.E+01
+1.E+01
+1.E+01
 
 1.E+01
 1.E+01
@@ -8528,23 +8901,31 @@ Tc-96m
 1.E+01
 1.E+01
 
-[1] 3.00E+07
-[1] 4.00E+07
-[1] 5.00E+06
-1.00E+06
-2.00E+06
-8.00E+06
-6.00E+06
-2.00E+05
-4.00E+06
-6.00E+06
+9
+
+10
+
+[1] 2.00E+07
+[1] 6.00E+07
+3.00E+07
+[2] 6.00E+06
 5.00E+06
-[1] 7.00E+07
-[1] 5.00E+07
-[1] 9.00E+06
-4.00E+06
-2.00E+07
-[2] 5.00E+06
+[1] 5.00E+08
+
+[1] 1.00E+08
+[1] 8.00E+07
+[1] 2.00E+08
+
+4.00E+04
+1.00E+05
+5.00E+04
+1.00E+04
+8.00E+03
+8.00E+05
+
+2.00E+05
+1.00E+05
+3.00E+05
 
 4.00E+04
 7.00E+04
@@ -8564,206 +8945,91 @@ Tc-96m
 3.00E+04
 8.00E+03
 
-β− / ph
-4.50E-11
-ec, β+ / ph
-6.50E-11
-+
-it, ec, β / ph 3.10E-11
+11
 
-4.20E-11
-4.90E-11
-2.40E-11
-
-0.196
-0.222
-0.098
-
-1000
-20
-300
-
-1.7
-0.1
-0.4
-
-1.E+01
-1.E+01
-1.E+01
-
-[1] 1.00E+08
-[1] 8.00E+07
-[1] 2.00E+08
-
-2.00E+05
-1.00E+05
-3.00E+05
-
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β+, it / ph
-ec / ph
-it, ec, β+ / ph
-
-1.80E-10
-1.10E-10
-1.60E-10
-6.20E-10
-1.10E-09
-1.30E-11
-
-0.414
-0.285
-0.135
-0.117
-0.388
-0.016
-
-200
-700
-20
-100
-40
-3
-
-0.4
-1.3
-0.1
-0.1
-0.2
-<0.1
-
-1.E+01
-1.E+01
-1.E+01
-1.E+00
-1.E+00
-1.E+03
-
-[1] 2.00E+07
-[1] 6.00E+07
-3.00E+07
-[2] 6.00E+06
-5.00E+06
-[1] 5.00E+08
-
-4.00E+04
-1.00E+05
-5.00E+04
-1.00E+04
-8.00E+03
-8.00E+05
-
-2.20E-10
-8.00E-11
-1.80E-10
-8.60E-10
-1.00E-09
-1.10E-11
-
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 3.00E+07
+[1] 4.00E+07
+[1] 5.00E+06
+1.00E+06
+2.00E+06
+8.00E+06
+6.00E+06
+2.00E+05
+4.00E+06
+6.00E+06
+5.00E+06
+[1] 7.00E+07
+[1] 5.00E+07
+[1] 9.00E+06
+4.00E+06
+2.00E+07
+[2] 5.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+ Zr-89
+3
+ Zr-89
+3
+1000
+300
+300
+1000
+3
+30
+3
+ Nb-95 [6]
+3
+3
+3
+3
+ Nb-90 [6]
+100
+10  Mo-93
+3
+ Tc-99m, Tc99
+3
+ Tc-101
+100  Mo-93
+10  Tc-93, Mo93
+10
+3
+100
+100  Tc-95
+30
+1000  Tc-96
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Tc-97
-Tc-97m
-Tc-98
-Tc-99
-Tc-99m
-Tc-101
-Tc-104
-Ru-94
-Ru-97
-Ru-103
-Ru-105
-Ru-106 / Rh-106
-Rh-99
-Rh-99m
-Rh-100
-Rh-101
-Rh-101m
-Rh-102
-Rh-102m
-Rh-103m
-Rh-105
-Rh-106m
-Rh-107
-Pd-100
-Pd-101
-Pd-103
-Pd-107
-Pd-109
 
 2.6 E6 a
 90.1 d
@@ -8794,80 +9060,47 @@ Pd-109
 6.5 E6 a
 13.7012 h
 
-ec / ph
-1.60E-10
-it / ph
-2.70E-09
-−
-β / ph
-6.10E-09
-−
-β
-3.20E-09
-−
-it, β / ph
-2.90E-11
-−
-β / ph
-2.10E-11
-−
-β / ph
-4.80E-11
-+
-ec, β / ph
-7.40E-11
-ec / ph
-1.60E-10
-−
-β / ph
-2.20E-09
-−
-β / ph
-2.50E-10
-−
-β / ph
-3.50E-08
-+
-ec, β / ph
-8.90E-10
-+
-ec, β / ph
-7.30E-11
-+
-ec, β / ph
-6.30E-10
-ec / ph
-3.10E-09
-ec,it / ph
-2.70E-10
-+
-−
-ec, β , β / ph 4.20E-09
-+
-ec, β , it / ph 9.00E-09
-it / ph
-2.50E-12
-β− / ph
-4.40E-10
-−
-β / ph
-1.90E-10
-−
-β / ph
-2.80E-11
-ec / ph
-9.70E-10
-+
-ec, β / ph
-1.00E-10
-ec / ph
-3.00E-10
-−
-β
-2.90E-10
-−
-β / ph
-5.00E-10
+1
+
+Tc-97
+Tc-97m
+Tc-98
+Tc-99
+Tc-99m
+Tc-101
+Tc-104
+Ru-94
+Ru-97
+Ru-103
+Ru-105
+Ru-106 / Rh-106
+Rh-99
+Rh-99m
+Rh-100
+Rh-101
+Rh-101m
+Rh-102
+Rh-102m
+Rh-103m
+Rh-105
+Rh-106m
+Rh-107
+Pd-100
+Pd-101
+Pd-103
+Pd-107
+Pd-109
+
+86
+
+Half-life
+
+Radionuclide
+
+4
+
+einh
+Sv/Bq
 
 8.30E-11
 6.60E-10
@@ -8898,6 +9131,95 @@ ec / ph
 3.70E-11
 5.50E-10
 
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+ec / ph
+1.60E-10
+it / ph
+2.70E-09
+
+ / ph
+6.10E-09
+
+
+3.20E-09
+
+it,  / ph
+2.90E-11
+
+ / ph
+2.10E-11
+
+ / ph
+4.80E-11
+
+ec,  / ph
+7.40E-11
+ec / ph
+1.60E-10
+
+ / ph
+2.20E-09
+
+ / ph
+2.50E-10
+
+ / ph
+3.50E-08
+
+ec,  / ph
+8.90E-10
+
+ec,  / ph
+7.30E-11
+
+ec,  / ph
+6.30E-10
+ec / ph
+3.10E-09
+ec,it / ph
+2.70E-10
+
+
+ec,  ,  / ph 4.20E-09
+
+ec,  , it / ph 9.00E-09
+it / ph
+2.50E-12
+ / ph
+4.40E-10
+
+ / ph
+1.90E-10
+
+ / ph
+2.80E-11
+ec / ph
+9.70E-10
+
+ec,  / ph
+1.00E-10
+ec / ph
+3.00E-10
+
+
+2.90E-10
+
+ / ph
+5.00E-10
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
 0.017
 0.014
 0.215
@@ -8927,6 +9249,8 @@ ec / ph
 <0.001
 0.010
 
+6
+
 4
 30
 2000
@@ -8955,6 +9279,8 @@ ec / ph
 3
 <1
 1000
+
+7
 
 <0.1
 0.7
@@ -8985,6 +9311,8 @@ ec / ph
 <0.1
 2
 
+8
+
 1.E+01
 1.E+02
 1.E-01
@@ -9013,6 +9341,10 @@ ec / ph
 1.E+03
 1.E+03
 1.E+02
+
+9
+
+10
 
 5.00E+04
 3.00E+03
@@ -9043,38 +9375,14 @@ ec / ph
 3.00E+04
 2.00E+04
 
-1000
-10 → Tc-97
-3
-3
-30 → Tc-99
-3
-3
-100 → Tc-94
-100 → Tc-97
-10
-3
-→ Rh-105
-3
-30
-30
-30
-10
-30 → Rh-101
-10
-30 → Rh-102
-1000
-3
-3
-3
-→ Pd-107
-100 → Rh-100 [6]
-30 → Rh-101m
-1000 → Rh-103m
-1000
-3
+11
 
-86
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 3.00E+07
 2.00E+06
@@ -9105,109 +9413,195 @@ ec / ph
 2.00E+07
 [2] 1.00E+07
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+1000
+10  Tc-97
+3
+3
+30  Tc-99
+3
+3
+100  Tc-94
+100  Tc-97
+10
+3
+ Rh-105
+3
+30
+30
+30
+10
+30  Rh-101
+10
+30  Rh-102
+1000
+3
+3
+3
+ Pd-107
+100  Rh-100 [6]
+30  Rh-101m
+1000  Rh-103m
+1000
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
+7.30E-11
+2.50E-10
+8.10E-11
+3.10E-10
 
-2
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
-3
+4.2 h
+4.9 h
+69.1 min
+2.8047 d
+
+In-109
+In-110
+In-110m
+In-111
+
+87
+
+3.20E-10
+
+ / ph
+
+3.36 h
+
+Cd-117m
+
+ec / ph
+
+6.30E-11
+1.10E-10
+9.60E-09
+1.40E-07
+1.30E-07
+1.30E-09
+6.40E-09
+2.50E-10
+
+ec / ph
+ec,  / ph
+ec / ph
+
+, it
+ / ph
+ / ph
+ / ph
+
+57.7 min
+6.50 h
+461.4 d
+7.7 E15 a
+14.1 a
+53.46 h
+44.6 d
+2.49 h
+
+Cd-104
+Cd-107
+Cd-109
+Cd-113
+Cd-113m
+Cd-115
+Cd-115m
+Cd-117
 
 4
 
+3.20E-11
+4.50E-11
+7.10E-11
+4.50E-11
+ec / ph
+8.00E-10
+
+ec,  , b- / ph 2.70E-11
+ec / ph
+1.60E-09
+ec, it / ph
+1.90E-08
+
+ , it / ph
+7.30E-09
+
+ / ph
+1.60E-09
+
+ / ph
+2.60E-10
+
+ / ph
+4.40E-11
+
+3
+
+einh
+Sv/Bq
+
+6.60E-11
+2.40E-10
+1.00E-10
+2.90E-10
+
+2.80E-10
+
+5.80E-11
+6.20E-11
+2.00E-09
+2.50E-08
+2.30E-08
+1.40E-09
+3.30E-09
+2.80E-10
+
+4.00E-11
+4.30E-11
+6.00E-11
+5.40E-11
+4.70E-10
+3.20E-11
+1.50E-09
+2.30E-09
+2.80E-09
+1.30E-09
+4.30E-10
+6.00E-11
+
 5
 
-6
+eing
+Sv/Bq
 
-10
-
-11
-
-12
-
-13
-
-3
-10 → Pd-103
-10
-10 → Ag-104 [6]
-100
-10
-30
-30
-10
-3
-3
-3
-→ Cd-115, Cd115m
-100 → Ag-104 [6]
-10
-10
-10
-3
-3
-→ In-115
-3
-→ In-115
-3
-→ In-117m, In117
-3
-→ In-117, In117m
-30 → Cd-109
-30
-3
-30
-
-7
-
-8
-
-9
+Assessment quantities
 
 Ag-102
 12.9 min
@@ -9232,48 +9626,23 @@ Ag-112
 Ag-115
 20.0 min
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+, it / ph
+2
 
-3.20E-11
-4.50E-11
-7.10E-11
-4.50E-11
-ec / ph
-8.00E-10
-+
-ec, β , b- / ph 2.70E-11
-ec / ph
-1.60E-09
-ec, it / ph
-1.90E-08
-−
-β , it / ph
-7.30E-09
-−
-β / ph
-1.60E-09
-−
-β / ph
-2.60E-10
-−
-β / ph
-4.40E-11
+1
 
-4.00E-11
-4.30E-11
-6.00E-11
-5.40E-11
-4.70E-10
-3.20E-11
-1.50E-09
-2.30E-09
-2.80E-09
-1.30E-09
-4.30E-10
-6.00E-11
+Type of decay/
+radiation
+
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec, , it / ph
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
 
 0.546
 0.125
@@ -9288,6 +9657,40 @@ ec, it / ph
 0.640
 0.181
 
+0.117
+0.468
+0.238
+0.082
+
+0.282
+
+0.062
+0.030
+0.027
+<0.001
+<0.001
+0.037
+0.003
+0.158
+
+6
+
+300
+60
+700
+400
+
+1000
+
+20
+20
+5
+1000
+1000
+1000
+1000
+1000
+
 800
 500
 300
@@ -9300,6 +9703,24 @@ ec, it / ph
 1000
 1000
 1000
+
+7
+
+0.3
+0.2
+1.1
+0.3
+
+1.5
+
+0.1
+0.6
+0.4
+0.9
+1.4
+1.5
+1.6
+1.5
 
 1.4
 0.8
@@ -9314,6 +9735,24 @@ ec, it / ph
 1.7
 1.7
 
+8
+
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+
+1.E+01
+
+1.E+02
+1.E+03
+1.E+00
+1.E-01
+1.E-01
+1.E+01
+1.E+02
+1.E+01
+
 1.E+01
 1.E+01
 1.E+01
@@ -9327,18 +9766,41 @@ ec, it / ph
 1.E+01
 1.E+01
 
-[1] 2.00E+08
-[1] 1.00E+08
+9
+
+10
+
 [1] 7.00E+07
-[1] 1.00E+08
-6.00E+06
-[1] 2.00E+08
-3.00E+06
-[2] 3.00E+05
-[2] 7.00E+05
-3.00E+06
 [1] 2.00E+07
-[1] 1.00E+08
+[1] 6.00E+07
+[2] 2.00E+07
+
+[1] 2.00E+07
+
+[1] 8.00E+07
+[1] 5.00E+07
+[2] 5.00E+05
+4.00E+04
+[2] 4.00E+04
+[2] 4.00E+06
+[2] 8.00E+05
+[1] 2.00E+07
+
+1.00E+05
+3.00E+04
+1.00E+05
+3.00E+04
+
+3.00E+04
+
+1.00E+05
+8.00E+04
+9.00E+02
+6.00E+01
+6.00E+01
+6.00E+03
+1.00E+03
+3.00E+04
 
 3.00E+05
 2.00E+05
@@ -9353,258 +9815,84 @@ ec, it / ph
 3.00E+04
 2.00E+05
 
-Cd-104
-Cd-107
-Cd-109
-Cd-113
-Cd-113m
-Cd-115
-Cd-115m
-Cd-117
+11
 
-57.7 min
-6.50 h
-461.4 d
-7.7 E15 a
-14.1 a
-53.46 h
-44.6 d
-2.49 h
-
-ec / ph
-ec, β+ / ph
-ec / ph
-β−
-β−, it
-β− / ph
-β− / ph
-β− / ph
-
-6.30E-11
-1.10E-10
-9.60E-09
-1.40E-07
-1.30E-07
-1.30E-09
-6.40E-09
-2.50E-10
-
-5.80E-11
-6.20E-11
-2.00E-09
-2.50E-08
-2.30E-08
-1.40E-09
-3.30E-09
-2.80E-10
-
-0.062
-0.030
-0.027
-<0.001
-<0.001
-0.037
-0.003
-0.158
-
-20
-20
-5
-1000
-1000
-1000
-1000
-1000
-
-0.1
-0.6
-0.4
-0.9
-1.4
-1.5
-1.6
-1.5
-
-1.E+02
-1.E+03
-1.E+00
-1.E-01
-1.E-01
-1.E+01
-1.E+02
-1.E+01
-
-[1] 8.00E+07
-[1] 5.00E+07
-[2] 5.00E+05
-4.00E+04
-[2] 4.00E+04
-[2] 4.00E+06
-[2] 8.00E+05
-[1] 2.00E+07
-
-1.00E+05
-8.00E+04
-9.00E+02
-6.00E+01
-6.00E+01
-6.00E+03
-1.00E+03
-3.00E+04
-
-Cd-117m
-
-3.36 h
-
-β− / ph
-
-3.20E-10
-
-2.80E-10
-
-0.282
-
-1000
-
-1.5
-
-1.E+01
-
-[1] 2.00E+07
-
-3.00E+04
-
-4.2 h
-4.9 h
-69.1 min
-2.8047 d
-
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-
-7.30E-11
-2.50E-10
-8.10E-11
-3.10E-10
-
-6.60E-11
-2.40E-10
-1.00E-10
-2.90E-10
-
-0.117
-0.468
-0.238
-0.082
-
-300
-60
-700
-400
-
-0.3
-0.2
-1.1
-0.3
-
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-
-[1] 7.00E+07
-[1] 2.00E+07
-[1] 6.00E+07
-[2] 2.00E+07
-
-1.00E+05
-3.00E+04
-1.00E+05
-3.00E+04
-
-In-109
-In-110
-In-110m
-In-111
-
-87
-
-ec / ph
-
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 2.00E+08
+[1] 1.00E+08
+[1] 7.00E+07
+[1] 1.00E+08
+6.00E+06
+[1] 2.00E+08
+3.00E+06
+[2] 3.00E+05
+[2] 7.00E+05
+3.00E+06
+[1] 2.00E+07
+[1] 1.00E+08
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+10  Pd-103
+10
+10  Ag-104 [6]
+100
+10
+30
+30
+10
+3
+3
+3
+ Cd-115, Cd115m
+100  Ag-104 [6]
+10
+10
+10
+3
+3
+ In-115
+3
+ In-115
+3
+ In-117m, In117
+3
+ In-117, In117m
+30  Cd-109
+30
+3
+30
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
 
 14.97 min
 1.6579 h
@@ -9635,215 +9923,7 @@ nuclide
 5.00 h
 38.19 h
 
-ec, β+, β− / ph 1.30E-11
-
-1.00E-11
-2.80E-11
-4.10E-09
-3.20E-08
-8.60E-11
-6.40E-11
-3.10E-11
-1.20E-10
-4.70E-11
-3.50E-10
-2.30E-11
-7.30E-10
-7.10E-10
-3.40E-10
-2.30E-10
-3.80E-10
-2.10E-09
-3.80E-11
-3.10E-09
-4.70E-09
-2.00E-10
-1.50E-10
-2.40E-11
-2.60E-11
-6.70E-11
-1.80E-11
-2.10E-10
-8.10E-11
-
-0.047
-0.047
-0.023
-<0.001
-0.033
-0.356
-0.109
-0.019
-0.033
-0.064
-0.087
-0.019
-0.038
-0.011
-<0.001
-0.004
-0.001
-0.024
-0.053
-0.017
-0.313
-0.138
-0.151
-0.321
-0.487
-0.045
-0.411
-0.022
-
-900
-500
-3000
-1000
-900
-1000
-2000
-1000
-1000
-70
-400
-4
-3000
 1
-1000
-300
-1000
-2000
-1000
-1000
-1000
-1000
-400
-500
-400
-400
-200
-3
-
-1
-0.6
-3.2
-1.3
-1
-1.7
-1.8
-1.4
-1.7
-0.1
-0.6
-<0.1
-2.4
-<0.1
-1.1
-0.3
-1.6
-1.9
-1.5
-1.2
-1.6
-1.5
-0.6
-0.9
-0.9
-0.3
-0.3
-<0.1
-
-1.E+02
-1.E+02
-1.E+01
-1.E+02
-1.E+02
-1.E+01
-1.E+01
-1.E+02
-1.E+02
-1.E+02
-1.E+02
-1.E+00
-1.E+02
-1.E+01
-1.E+03
-1.E+00
-1.E+02
-1.E+02
-1.E+01
-1.E-01
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+03
-
-6.00E+05
-3.00E+05
-8.00E+02
-2.00E+01
-1.00E+05
-1.00E+05
-2.00E+05
-8.00E+04
-3.00E+05
-3.00E+04
-4.00E+05
-4.00E+03
-4.00E+03
-6.00E+03
-3.00E+04
-3.00E+03
-1.00E+03
-2.00E+05
-3.00E+03
-5.00E+02
-4.00E+04
-6.00E+04
-4.00E+05
-4.00E+05
-1.00E+05
-3.00E+05
-4.00E+04
-1.00E+05
-
-10
-10
-3
-3
-10 → In-115
-3
-3
-3
-→ In-117 [6]
-3
-100 → In-110S [6]
-10 → In-111
-300 → In-113m
-3
-1000
-3
-30 → Sn-121
-3
-3
-3
-→ Sb-125
-3
-→ Sb-126 [6]
-3
-→ Sb-127 [6]
-3
-→ Sb-128S [6]
-10
-10
-10
-30
-30
-1000
 
 In-112
 In-113m
@@ -9876,32 +9956,41 @@ Sb-119
 
 88
 
+Half-life
+
+Radionuclide
+
+4
+
+einh
+Sv/Bq
+
 it / ph
 it, ec / ph
-β−
-it, β− / ph
-β− / ph
-β− / ph
-β−, it / ph
-β−, it / ph
+
+it,  / ph
+ / ph
+ / ph
+, it / ph
+, it / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
 it / ph
 it / ph
-β−
-it, β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+
+it,  / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 ec / ph
 
 3.20E-11
@@ -9932,6 +10021,215 @@ ec / ph
 2.30E-10
 5.90E-11
 
+1.00E-11
+2.80E-11
+4.10E-09
+3.20E-08
+8.60E-11
+6.40E-11
+3.10E-11
+1.20E-10
+4.70E-11
+3.50E-10
+2.30E-11
+7.30E-10
+7.10E-10
+3.40E-10
+2.30E-10
+3.80E-10
+2.10E-09
+3.80E-11
+3.10E-09
+4.70E-09
+2.00E-10
+1.50E-10
+2.40E-11
+2.60E-11
+6.70E-11
+1.80E-11
+2.10E-10
+8.10E-11
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+ec, ,  / ph 1.30E-11
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.047
+0.047
+0.023
+<0.001
+0.033
+0.356
+0.109
+0.019
+0.033
+0.064
+0.087
+0.019
+0.038
+0.011
+<0.001
+0.004
+0.001
+0.024
+0.053
+0.017
+0.313
+0.138
+0.151
+0.321
+0.487
+0.045
+0.411
+0.022
+
+6
+
+900
+500
+3000
+1000
+900
+1000
+2000
+1000
+1000
+70
+400
+4
+3000
+1
+1000
+300
+1000
+2000
+1000
+1000
+1000
+1000
+400
+500
+400
+400
+200
+3
+
+7
+
+1
+0.6
+3.2
+1.3
+1
+1.7
+1.8
+1.4
+1.7
+0.1
+0.6
+<0.1
+2.4
+<0.1
+1.1
+0.3
+1.6
+1.9
+1.5
+1.2
+1.6
+1.5
+0.6
+0.9
+0.9
+0.3
+0.3
+<0.1
+
+8
+
+1.E+02
+1.E+02
+1.E+01
+1.E+02
+1.E+02
+1.E+01
+1.E+01
+1.E+02
+1.E+02
+1.E+02
+1.E+02
+1.E+00
+1.E+02
+1.E+01
+1.E+03
+1.E+00
+1.E+02
+1.E+02
+1.E+01
+1.E-01
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+03
+
+9
+
+10
+
+6.00E+05
+3.00E+05
+8.00E+02
+2.00E+01
+1.00E+05
+1.00E+05
+2.00E+05
+8.00E+04
+3.00E+05
+3.00E+04
+4.00E+05
+4.00E+03
+4.00E+03
+6.00E+03
+3.00E+04
+3.00E+03
+1.00E+03
+2.00E+05
+3.00E+03
+5.00E+02
+4.00E+04
+6.00E+04
+4.00E+05
+4.00E+05
+1.00E+05
+3.00E+05
+4.00E+04
+1.00E+05
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
+
 [1] 4.00E+08
 [1] 2.00E+08
 [2] 5.00E+05
@@ -9961,88 +10259,65 @@ ec / ph
 [1] 2.00E+07
 [1] 8.00E+07
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10
+10
+3
+3
+10  In-115
+3
+3
+3
+ In-117 [6]
+3
+100  In-110S [6]
+10  In-111
+300  In-113m
+3
+1000
+3
+30  Sn-121
+3
+3
+3
+ Sb-125
+3
+ Sb-126 [6]
+3
+ Sb-127 [6]
+3
+ Sb-128S [6]
+10
+10
+10
+30
+30
+1000
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Sb-120
-Sb-120m
-Sb-122
-Sb-124
-Sb-124n
-Sb-125
-Sb-126
-Sb-126m
-Sb-127
 
 15.89 min
 5.76 d
@@ -10054,190 +10329,12 @@ Sb-127
 19.15 min
 3.85 d
 
-ec, β+ / ph
-
-1.20E-11
-ec / ph
-1.30E-09
-−
-+
-β , ec, β / ph 1.20E-09
-−
-β / ph
-4.70E-09
-it / ph
-8.30E-12
-−
-β / ph
-3.30E-09
-−
-β / ph
-3.20E-09
-−
-β , it / ph
-3.30E-11
-−
-β / ph
-1.70E-09
-
-1.40E-11
-1.20E-09
-1.70E-09
-2.50E-09
-8.00E-12
-1.10E-09
-2.40E-09
-3.60E-11
-1.70E-09
-
-0.079
-0.386
-0.068
-0.261
-<0.001
-0.076
-0.434
-0.239
-0.106
-
-500
-400
-1000
-1000
-<1
-700
-1000
-1000
-1000
-
-0.7
-0.4
-1.6
-1.5
-<0.1
-0.7
-1.5
-1.5
-1.6
-
-1.E+02
-1.E+00
-1.E+01
-1.E+00
-1.E+02
-1.E-01
-1.E+00
-1.E+01
-1.E+01
-
-[1] 4.00E+08
-4.00E+06
-4.00E+06
-1.00E+06
-[1] 6.00E+08
-[2] 2.00E+06
-2.00E+06
-[1] 2.00E+08
-[2] 3.00E+06
-
-7.00E+05
-6.00E+03
-7.00E+03
-2.00E+03
-1.00E+06
-3.00E+03
-3.00E+03
-3.00E+05
-5.00E+03
-
-Sb-128
-Sb-128m
-Sb-129
-
 9.01 h
 10.4 min
 4.40 h
 
-β− / ph
-β−, it / ph
-β− / ph
-
-6.70E-10
-2.60E-11
-3.50E-10
-
-7.60E-10
-3.30E-11
-4.20E-10
-
-0.472
-0.313
-0.212
-
-1000
-1000
-1000
-
-1.8
-1.8
-1.6
-
-1.E+01
-1.E+01
-1.E+01
-
-7.00E+06
-[1] 2.00E+08
-[1] 1.00E+07
-
-1.00E+04
-3.00E+05
-2.00E+04
-
-Sb-130
-Sb-131
-
 39.5 min
 23.03 min
-
-β− / ph
-β− / ph
-
-9.10E-11
-8.30E-11
-
-9.10E-11
-1.00E-10
-
-0.505
-0.278
-
-2000
-1000
-
-2.1
-1.7
-
-1.E+01
-1.E+01
-
-[1] 5.00E+07
-[1] 6.00E+07
-
-9.00E+04
-1.00E+05
-
-Te-116
-Te-119m
-Te-121
-Te-121m
-Te-123
-Te-123m
-Te-125m
-Te-127
-Te-127m
-Te-129
-Te-129m
 
 2.49 h
 4.70 d
@@ -10251,28 +10348,59 @@ Te-129m
 69.6 min
 33.6 d
 
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-it, ec / ph
-ec / ph
-it / ph
-it / ph
-β− / ph
-it, β− / ph
-β− / ph
-it, β− / ph
+1
+
+Sb-120
+Sb-120m
+Sb-122
+Sb-124
+Sb-124n
+Sb-125
+Sb-126
+Sb-126m
+Sb-127
+
+Sb-128
+Sb-128m
+Sb-129
+
+Sb-130
+Sb-131
+
+Te-116
+Te-119m
+Te-121
+Te-121m
+Te-123
+Te-123m
+Te-125m
+Te-127
+Te-127m
+Te-129
+Te-129m
+
+89
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
 
 1.70E-10
-
+4.30E-10
+2.30E-09
+4.40E-09
+1.40E-09
+8.70E-10
 1.70E-10
+2.30E-09
+6.30E-11
+3.00E-09
 
-0.033
-
-8
-
-0.2
-
+9.10E-11
+8.30E-11
+1.70E-10
 4.40E-10
 3.60E-09
 5.00E-09
@@ -10283,15 +10411,88 @@ it, β− / ph
 5.70E-11
 5.40E-09
 
-4.30E-10
-2.30E-09
-4.40E-09
-1.40E-09
-8.70E-10
-1.70E-10
-2.30E-09
-6.30E-11
-3.00E-09
+ / ph
+ / ph
+
+ec,  / ph
+ec,  / ph
+ec / ph
+it, ec / ph
+ec / ph
+it / ph
+it / ph
+ / ph
+it,  / ph
+ / ph
+it,  / ph
+
+9.10E-11
+1.00E-10
+
+7.60E-10
+3.30E-11
+4.20E-10
+
+6.70E-10
+2.60E-11
+3.50E-10
+
+ / ph
+, it / ph
+ / ph
+
+5
+
+eing
+Sv/Bq
+
+1.40E-11
+1.20E-09
+1.70E-09
+2.50E-09
+8.00E-12
+1.10E-09
+2.40E-09
+3.60E-11
+1.70E-09
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+1.20E-11
+ec / ph
+1.30E-09
+
+
+ , ec,  / ph 1.20E-09
+
+ / ph
+4.70E-09
+it / ph
+8.30E-12
+
+ / ph
+3.30E-09
+
+ / ph
+3.20E-09
+
+ , it / ph
+3.30E-11
+
+ / ph
+1.70E-09
+
+ec,  / ph
+
+3
+
+Type of decay/
+radiation
 
 0.104
 0.043
@@ -10303,6 +10504,27 @@ it, β− / ph
 0.012
 0.011
 
+0.033
+
+0.505
+0.278
+
+0.472
+0.313
+0.212
+
+0.079
+0.386
+0.068
+0.261
+<0.001
+0.076
+0.434
+0.239
+0.106
+
+6
+
 20
 200
 2
@@ -10313,6 +10535,27 @@ it, β− / ph
 1000
 600
 
+8
+
+2000
+1000
+
+1000
+1000
+1000
+
+500
+400
+1000
+1000
+<1
+700
+1000
+1000
+1000
+
+7
+
 0.1
 0.4
 <0.1
@@ -10322,6 +10565,27 @@ it, β− / ph
 0.5
 1.6
 1.2
+
+0.2
+
+2.1
+1.7
+
+1.8
+1.8
+1.6
+
+0.7
+0.4
+1.6
+1.5
+<0.1
+0.7
+1.5
+1.5
+1.6
+
+8
 
 1.E+02
 1.E+00
@@ -10335,6 +10599,27 @@ it, β− / ph
 1.E+02
 1.E+01
 
+1.E+01
+1.E+01
+
+1.E+01
+1.E+01
+1.E+01
+
+1.E+02
+1.E+00
+1.E+01
+1.E+00
+1.E+02
+1.E-01
+1.E+00
+1.E+01
+1.E+01
+
+9
+
+10
+
 [1] 3.00E+07
 8.00E+06
 1.00E+07
@@ -10346,6 +10631,13 @@ it, β− / ph
 [2] 8.00E+05
 [1] 9.00E+07
 [2] 9.00E+05
+
+[1] 5.00E+07
+[1] 6.00E+07
+
+7.00E+06
+[1] 2.00E+08
+[1] 1.00E+07
 
 5.00E+04
 1.00E+04
@@ -10359,154 +10651,106 @@ it, β− / ph
 1.00E+05
 2.00E+03
 
-10
-10
-3
-3
-1000 → Sb-124 [6]
-10 → Te-125m
-3
-3
-→ Sb-126 [6]
-3
-→ Te-127, Te127m
-3
-3
-3
-→ Te-129, Te129m
-3
-3
-→ Te-131, Te131m
-30 → Sb-116 [6]
-300
-100
-10 → Te-121 [6]
-100
-10 → Te-123
-3
-3
-10 → Te-127
-3
-→ I-129
-3
-→ Te-129
+9.00E+04
+1.00E+05
 
-89
+1.00E+04
+3.00E+05
+2.00E+04
 
-814.501
+7.00E+05
+6.00E+03
+7.00E+03
+2.00E+03
+1.00E+06
+3.00E+03
+3.00E+03
+3.00E+05
+5.00E+03
 
-Protection of the Ecological Balance
+11
 
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 4.00E+08
+4.00E+06
+4.00E+06
+1.00E+06
+[1] 6.00E+08
+[2] 2.00E+06
+2.00E+06
+[1] 2.00E+08
+[2] 3.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10
+10
+3
+3
+1000  Sb-124 [6]
+10  Te-125m
+3
+3
+ Sb-126 [6]
+3
+ Te-127, Te127m
+3
+3
+3
+ Te-129, Te129m
+3
+3
+ Te-131, Te131m
+30  Sb-116 [6]
+300
+100
+10  Te-121 [6]
+100
+10  Te-123
+3
+3
+10  Te-127
+3
+ I-129
+3
+ Te-129
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Te-131
-Te-131m
 
 25.0 min
 30 h
 
-β− / ph
-β−, it / ph
-
-6.10E-11
-1.60E-09
-
-8.70E-11
-1.90E-09
-
-Te-132
-Te-133
-Te-133m
-
 3.204 d
 12.5 min
 55.4 min
-
-β− / ph
-β− / ph
-β−, it / ph
-
-3.00E-09
-4.40E-11
-1.90E-10
-
-Te-134
-I-120
-I-120m
-I-121
-I-123
-I-124
-I-125
-I-126
-I-128
-I-129
-I-130
-I-131
-I-132
-I-132m
-I-133
 
 41.8 min
 81.6 min
@@ -10524,118 +10768,57 @@ I-133
 1.387 h
 20.8 h
 
-→ I-131
-→ I-131, Te131
-→ I-132 [6]
-→ I-133
-→ I-133, Te133
-→ I-134 [6]
+52.5 min
+6.57 h
+
+20.1 h
+2.08 h
+
+1
+
+Te-131
+Te-131m
+
+Te-132
+Te-133
+Te-133m
+
+Te-134
+I-120
+I-120m
+I-121
+I-123
+I-124
+I-125
+I-126
+I-128
+I-129
+I-130
+I-131
+I-132
+I-132m
+I-133
 
 I-134
 I-135
+
 Xe-122 / I-122
 Xe-123
 
 90
 
-7
+Half-life
 
-8
+Radionuclide
 
-9
-
-0.067
-0.208
-
-2000
-2000
-
-2
-1.5
-
-1.E+02
-1.E+01
-
-8.00E+07
-[2] 3.00E+06
-
-1.00E+05
-5.00E+03
-
-3
-3
-
-3.70E-09
-7.20E-11
-2.80E-10
-
-0.050
-0.151
-0.344
-
-700
-1000
-1000
-
-0.7
-1.7
-1.8
-
-1.E+00
-1.E+01
-1.E+01
-
-[2] 2.00E+06
-[1] 1.00E+08
-[1] 3.00E+07
-
-3.00E+03
-2.00E+05
-4.00E+04
-
-10
-3
-3
-
-β− / ph
 1.10E-10
-ec, β+ / ph
-1.90E-10
-+
-ec, β / ph
-1.40E-10
-+
-ec, β / ph
-3.90E-11
-ec / ph
-1.10E-10
-+
-ec, β / ph
-6.30E-09
-ec / ph
-7.30E-09
-+
-−
-ec, β , β / ph 1.40E-08
-−
-+
-β , ec, β / ph 2.20E-11
-β− / ph
-5.10E-08
-β− / ph
-9.60E-10
-−
-β / ph
-1.10E-08
-−
-β / ph
-2.00E-10
-−
-it, β / ph
-1.10E-10
-−
-β / ph
-2.10E-09
+9.30E-10
+
+ / ph
+ / ph
+
+ec,  / ph
+ec,  / ph
 
 1.10E-10
 3.40E-10
@@ -10653,6 +10836,96 @@ it, β / ph
 2.20E-10
 4.30E-09
 
+ / ph
+1.10E-10
+ec,  / ph
+1.90E-10
+
+ec,  / ph
+1.40E-10
+
+ec,  / ph
+3.90E-11
+ec / ph
+1.10E-10
+
+ec,  / ph
+6.30E-09
+ec / ph
+7.30E-09
+
+
+ec,  ,  / ph 1.40E-08
+
+
+ , ec,  / ph 2.20E-11
+ / ph
+5.10E-08
+ / ph
+9.60E-10
+
+ / ph
+1.10E-08
+
+ / ph
+2.00E-10
+
+it,  / ph
+1.10E-10
+
+ / ph
+2.10E-09
+7.90E-11
+4.60E-10
+
+3.70E-09
+7.20E-11
+2.80E-10
+
+3.00E-09
+4.40E-11
+1.90E-10
+
+ / ph
+ / ph
+, it / ph
+
+8.70E-11
+1.90E-09
+
+6.10E-11
+1.60E-09
+
+5
+
+4
+
+eing
+Sv/Bq
+
+ / ph
+, it / ph
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+6
+
+0.284
+0.107
+
+0.385
+0.223
+
 0.142
 1.155
 1.108
@@ -10668,6 +10941,19 @@ it, β / ph
 0.338
 0.055
 0.093
+
+0.050
+0.151
+0.344
+
+0.067
+0.208
+
+800
+800
+
+1000
+1000
 
 2000
 800
@@ -10685,6 +10971,21 @@ it, β / ph
 300
 1000
 
+700
+1000
+1000
+
+2000
+2000
+
+7
+
+1.3
+0.9
+
+1.8
+1.6
+
 1.7
 1.5
 1.7
@@ -10700,6 +11001,18 @@ it, β / ph
 1.7
 1
 1.6
+
+0.7
+1.7
+1.8
+
+2
+1.5
+
+8
+
+1.E+01
+1.E+01
 
 1.E+01
 1.E+01
@@ -10717,6 +11030,23 @@ it, β / ph
 1.E+02
 1.E+01
 
+1.E+00
+1.E+01
+1.E+01
+
+1.E+02
+1.E+01
+
+9
+
+10
+
+7.00E+07
+1.00E+08
+
+[1] 6.00E+07
+[2] 1.00E+07
+
 [1] 5.00E+07
 [1] 3.00E+07
 [1] 4.00E+07
@@ -10732,6 +11062,16 @@ it, β / ph
 [1] 3.00E+07
 5.00E+07
 2.00E+06
+
+[2] 2.00E+06
+[1] 1.00E+08
+[1] 3.00E+07
+
+7.00E+04
+1.00E+05
+
+1.00E+05
+2.00E+04
 
 8.00E+04
 4.00E+04
@@ -10749,6 +11089,39 @@ it, β / ph
 8.00E+04
 4.00E+03
 
+3.00E+03
+2.00E+05
+4.00E+04
+
+1.00E+05
+5.00E+03
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
+
+8.00E+07
+[2] 3.00E+06
+
+Clearance limit
+LL
+h10
+h0,07
+hc,0,07
+(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
+GBq at 1 m GBq at (kBq/cm2)
+distance
+10 cm
+distance
+
+3
+3
+
 3
 3
 3
@@ -10765,136 +11138,52 @@ it, β / ph
 10
 3
 
-52.5 min
-6.57 h
-
-β− / ph
-β− / ph
-
-1.10E-10
-9.30E-10
-
-0.385
-0.223
-
-1000
-1000
-
-1.8
-1.6
-
-1.E+01
-1.E+01
-
-[1] 6.00E+07
-[2] 1.00E+07
-
-1.00E+05
-2.00E+04
+10
+3
+3
 
 3
 3
 
-20.1 h
-2.08 h
-
-ec, β+ / ph
-ec, β+ / ph
-
-0.284
-0.107
-
-800
-800
-
-1.3
-0.9
-
-7.00E+07
-1.00E+08
-
-7.00E+04
-1.00E+05
-
-7.90E-11
-4.60E-10
-
-→ Te-121
-→ Te-123
-
-→ Xe-129
-→ Xe-131m
-→ I-132 [6]
-→ Xe-133, Xe133m
-→ Xe-135, Xe135m
-→ I-123
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc,0,07
-LL
-(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
-distance
-10 cm
-distance
-
-LA
-Bq
-
-CA
-Bq/m3
+12
 
 CS
 Bq/
 cm2
 
+ I-123
+
+ Xe-135, Xe135m
+
+ I-132 [6]
+ Xe-133, Xe133m
+
+ Xe-131m
+
+ Xe-129
+
+ Te-121
+ Te-123
+
+ I-131
+ I-131, Te131
+ I-132 [6]
+ I-133
+ I-133, Te133
+ I-134 [6]
+
+13
+
 Unstable daughter
 nuclide
 
-1
+814.501
 
 2
 
-3
+1
 
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
+91
 
 Xe-125
 16.9 h
@@ -10950,62 +11239,16 @@ Ba-131m
 Ba-133
 10.52 a
 
-91
+Half-life
 
-ec, β+ / ph
-ec / ph
-it / ph
-it / ph
-β− / ph
-it / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-2.30E-11
-ec, β+ / ph
-4.00E-11
-+
-ec, β / ph
-8.10E-11
-+
-−
-ec, β , β / ph 1.50E-11
-ec / ph
-4.50E-11
-ec, β+, β− / ph 3.80E-10
-−
-β , ec / ph
-9.60E-09
-it / ph
-2.60E-11
-−
-β
-9.90E-10
-it / ph
-2.40E-11
-−
-β / ph
-1.90E-09
-−
-β , it / ph
-6.70E-09
-−
-β / ph
-4.60E-11
-+
-ec, β / ph
-1.20E-10
-+
-ec, β / ph
-1.30E-09
-ec / ph
-3.50E-10
-it / ph
-6.40E-12
-ec / ph
-1.80E-09
+Radionuclide
+
+Radiological Protection. O
+
+4
+
+einh
+Sv/Bq
 
 3.50E-11
 2.40E-11
@@ -11025,6 +11268,76 @@ ec / ph
 4.50E-10
 4.90E-12
 1.00E-09
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+ec / ph
+it / ph
+it / ph
+ / ph
+it / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
+ec,  / ph
+2.30E-11
+ec,  / ph
+4.00E-11
+
+ec,  / ph
+8.10E-11
+
+
+ec,  ,  / ph 1.50E-11
+ec / ph
+4.50E-11
+ec, ,  / ph 3.80E-10
+
+ , ec / ph
+9.60E-09
+it / ph
+2.60E-11
+
+
+9.90E-10
+it / ph
+2.40E-11
+
+ / ph
+1.90E-09
+
+ , it / ph
+6.70E-09
+
+ / ph
+4.60E-11
+
+ec,  / ph
+1.20E-10
+
+ec,  / ph
+1.30E-09
+ec / ph
+3.50E-10
+it / ph
+6.40E-12
+ec / ph
+1.80E-09
+
+ec,  / ph
+
+3
+
+Type of decay/
+radiation
+
+6
 
 0.060
 0.059
@@ -11055,10 +11368,6 @@ ec / ph
 0.019
 0.085
 
-7
-
-8
-
 300
 400
 3000
@@ -11087,6 +11396,8 @@ ec / ph
 300
 50
 70
+
+7
 
 0.2
 0.3
@@ -11117,7 +11428,7 @@ ec / ph
 0.4
 0.1
 
-9
+8
 
 1.E+01
 1.E+02
@@ -11138,34 +11449,9 @@ ec / ph
 1.E+02
 1.E-01
 
-3.00E+08
-2.00E+08
-3.00E+09
-8.00E+09
-2.00E+09
-2.00E+09
-3.00E+08
-2.00E+08
-3.00E+08
-5.00E+07
-[1] 2.00E+08
-1.00E+08
-6.00E+07
-[1] 3.00E+08
-[1] 1.00E+08
-1.00E+07
-5.00E+05
-2.00E+08
-5.00E+06
-[1] 2.00E+08
-3.00E+06
-[2] 7.00E+05
-[1] 1.00E+08
-[1] 4.00E+07
-[2] 4.00E+06
-1.00E+07
-[1] 8.00E+08
-3.00E+06
+9
+
+10
 
 3.00E+05
 2.00E+05
@@ -11196,119 +11482,141 @@ ec / ph
 1.00E+06
 5.00E+03
 
-→ I-125
+11
 
-→ Xe-133
-→ Cs-135
-→ Cs-135
-→ Cs-138 [6]
-10 → Xe-125
-30 → Xe-127
-1000
-10
-1000
-100
-3
-3
-→ Cs-134 [6]
-10
-30 → Cs-135
-3
-3
-3
-3
-3
-10 → Cs-131
-10 → Ba-131
-100
-
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+3.00E+08
+2.00E+08
+3.00E+09
+8.00E+09
+2.00E+09
+2.00E+09
+3.00E+08
+2.00E+08
+3.00E+08
+5.00E+07
+[1] 2.00E+08
+1.00E+08
+6.00E+07
+[1] 3.00E+08
+[1] 1.00E+08
+1.00E+07
+5.00E+05
+2.00E+08
+5.00E+06
+[1] 2.00E+08
+3.00E+06
+[2] 7.00E+05
+[1] 1.00E+08
+[1] 4.00E+07
+[2] 4.00E+06
+1.00E+07
+[1] 8.00E+08
+3.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+ Xe-133
+ Cs-135
+ Cs-135
 
-CA
-Bq/m3
+ I-125
+
+13
+
+Unstable daughter
+nuclide
+
+ Cs-138 [6]
+10  Xe-125
+30  Xe-127
+1000
+10
+1000
+100
+3
+3
+ Cs-134 [6]
+10
+30  Cs-135
+3
+3
+3
+3
+3
+10  Cs-131
+10  Ba-131
+100
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
+ec / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
-2
+Ce-139
+137.641 d
+Ce-141
+32.508 d
+Ce-143
+33.039 h
+Ce-144 / Pr-144m 284.91 d
+Pr-136
+13.1 min
+Pr-137
+1.28 h
+Pr-138m
+2.12 h
+Pr-139
+4.41 h
 
-3
+92
 
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Ba-133m
-Ba-135m
-Ba-139
-Ba-140
-Ba-141
-Ba-142
-La-131
-La-132
-La-135
-La-137
-La-138
-La-140
-La-141
-La-142
-La-143
-Ce-134 / La -134
-Ce-135
-Ce-137
-Ce-137m
+it, ec / ph
+it / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+it, ec / ph
 
 38.9 h
 28.7 h
@@ -11330,25 +11638,49 @@ Ce-137m
 9.0 h
 34.4 h
 
-it, ec / ph
-it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-ec, β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-it, ec / ph
+Ba-133m
+Ba-135m
+Ba-139
+Ba-140
+Ba-141
+Ba-142
+La-131
+La-132
+La-135
+La-137
+La-138
+La-140
+La-141
+La-142
+La-143
+Ce-134 / La -134
+Ce-135
+Ce-137
+Ce-137m
+
+3
+
+2
+
+1
+
+Type of decay/
+radiation
+
+Half-life
+
+Radionuclide
+
+Protection of the Ecological Balance
+
+1.40E-09
+3.10E-09
+1.00E-09
+2.90E-08
+2.50E-11
+3.50E-11
+1.30E-10
+3.00E-11
 
 2.80E-10
 2.30E-10
@@ -11370,6 +11702,20 @@ it, ec / ph
 1.90E-11
 5.90E-10
 
+4
+
+einh
+Sv/Bq
+
+2.60E-10
+7.10E-10
+1.10E-09
+5.20E-09
+3.30E-11
+4.00E-11
+1.30E-10
+3.10E-11
+
 5.50E-10
 4.50E-10
 1.20E-10
@@ -11390,93 +11736,23 @@ it, ec / ph
 2.50E-11
 5.40E-10
 
-Ce-139
-137.641 d
-Ce-141
-32.508 d
-Ce-143
-33.039 h
-Ce-144 / Pr-144m 284.91 d
-Pr-136
-13.1 min
-Pr-137
-1.28 h
-Pr-138m
-2.12 h
-Pr-139
-4.41 h
+5
 
-ec / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+eing
+Sv/Bq
 
-1.40E-09
-3.10E-09
-1.00E-09
-2.90E-08
-2.50E-11
-3.50E-11
-1.30E-10
-3.00E-11
+Assessment quantities
 
-2.60E-10
-7.10E-10
-1.10E-09
-5.20E-09
-3.30E-11
-4.00E-11
-1.30E-10
-3.10E-11
+6
 
-3
-→ Ba-133
-3
-3
-3
-→ La-140 [6]
-3
-→ La-141
-3
-→ La-142 [6]
-10 → Ba-131
-10
-1000
-1000
-10
-3
-3
-→ Ce-141
-3
-3
-→ Ce-143
-10
-3
-→ La-135
-1000 → La-137
-3
-→ Ce-137, La137
-10
-3
-3
-→ Pr-143
-10 → Pr-144
-3
-10 → Ce-137
-10
-100 → Ce-139
-
-92
-
-7
-
-8
-
-9
+0.036
+0.014
+0.053
+0.005
+0.375
+0.083
+0.379
+0.028
 
 0.019
 0.018
@@ -11497,6 +11773,14 @@ ec, β+ / ph
 0.271
 0.016
 0.016
+500
+2000
+1000
+800
+600
+300
+600
+100
 
 2000
 2000
@@ -11517,6 +11801,17 @@ ec, β+ / ph
 2000
 10
 2000
+
+7
+
+0.5
+1.6
+1.6
+0.9
+1.1
+0.5
+0.8
+0.1
 
 1.5
 1.5
@@ -11538,6 +11833,17 @@ ec, β+ / ph
 <0.1
 1.6
 
+8
+
+1.E+00
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+02
+
 1.E+02
 1.E+02
 1.E+02
@@ -11558,25 +11864,27 @@ ec, β+ / ph
 1.E+03
 1.E+02
 
-2.00E+07
-2.00E+07
-[1] 9.00E+07
-3.00E+06
-[1] 1.00E+08
+9
+
+10
+
+4.00E+06
+2.00E+06
+5.00E+06
+[2] 2.00E+05
 [1] 2.00E+08
 [1] 1.00E+08
-[1] 2.00E+07
-2.00E+08
-5.00E+05
-3.00E+04
-3.00E+06
-[1] 2.00E+07
-[1] 3.00E+07
+[1] 4.00E+07
 [1] 2.00E+08
-[2] 3.00E+06
-7.00E+06
-3.00E+08
-[2] 8.00E+06
+
+6.00E+03
+3.00E+03
+8.00E+03
+3.00E+02
+3.00E+05
+2.00E+05
+6.00E+04
+3.00E+05
 
 3.00E+04
 4.00E+04
@@ -11598,143 +11906,97 @@ ec, β+ / ph
 4.00E+05
 1.00E+04
 
-0.036
-0.014
-0.053
-0.005
-0.375
-0.083
-0.379
-0.028
+11
 
-500
-2000
-1000
-800
-600
-300
-600
-100
-
-0.5
-1.6
-1.6
-0.9
-1.1
-0.5
-0.8
-0.1
-
-1.E+00
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-
-4.00E+06
-2.00E+06
-5.00E+06
-[2] 2.00E+05
-[1] 2.00E+08
-[1] 1.00E+08
-[1] 4.00E+07
-[1] 2.00E+08
-
-6.00E+03
-3.00E+03
-8.00E+03
-3.00E+02
-3.00E+05
-2.00E+05
-6.00E+04
-3.00E+05
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+2.00E+07
+2.00E+07
+[1] 9.00E+07
+3.00E+06
+[1] 1.00E+08
+[1] 2.00E+08
+[1] 1.00E+08
+[1] 2.00E+07
+2.00E+08
+5.00E+05
+3.00E+04
+3.00E+06
+[1] 2.00E+07
+[1] 3.00E+07
+[1] 2.00E+08
+[2] 3.00E+06
+7.00E+06
+3.00E+08
+[2] 8.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+ Ba-133
+3
+3
+3
+ La-140 [6]
+3
+ La-141
+3
+ La-142 [6]
+10  Ba-131
+10
+1000
+1000
+10
+3
+3
+ Ce-141
+3
+3
+ Ce-143
+10
+3
+ La-135
+1000  La-137
+3
+ Ce-137, La137
+10
+3
+3
+ Pr-143
+10  Pr-144
+3
+10  Ce-137
+10
+100  Ce-139
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Pr-142
-Pr-142m
-Pr-143
-Pr-144
-Pr-145
-Pr-147
-Nd-136
-Nd-138 / Pr-138
-Nd-139
-Nd-139m
 
 19.12 h
 14.6 min
@@ -11747,187 +12009,12 @@ Nd-139m
 29.7 min
 5.50 h
 
-β−, ec / ph
-it / ph
-β−
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec, β+, it / ph
-
-7.40E-10
-9.40E-12
-2.20E-09
-3.00E-11
-2.60E-10
-3.00E-11
-8.90E-11
-3.80E-10
-1.70E-11
-2.50E-10
-
-1.30E-09
-1.70E-11
-1.20E-09
-5.00E-11
-3.90E-10
-3.30E-11
-9.90E-11
-6.40E-10
-2.00E-11
-2.50E-10
-
-0.011
-<0.001
-0.000
-0.099
-0.002
-0.144
-0.061
-0.398
-0.070
-0.246
-
-1000
-<1
-1000
-1000
-1000
-1000
-200
-700
-300
-500
-
-1.6
-<0.1
-1.5
-1.6
-1.6
-1.8
-0.3
-1.3
-0.4
-0.6
-
-1.E+02
-1.E+07
-1.E+03
-1.E+02
-1.E+03
-1.E+01
-1.E+02
-1.E+03
-1.E+02
-1.E+01
-
-7.00E+06
-[1] 5.00E+08
-2.00E+06
-[1] 2.00E+08
-2.00E+07
-[1] 2.00E+08
-[1] 6.00E+07
-[2] 1.00E+07
-[1] 3.00E+08
-[1] 2.00E+07
-
-1.00E+04
-9.00E+05
-4.00E+03
-3.00E+05
-3.00E+04
-3.00E+05
-9.00E+04
-2.00E+04
-5.00E+05
-3.00E+04
-
-Nd-140
-Nd-141
-Nd-147
-Nd-149
-Nd-151
-Pm-141
-
 3.37 d
 2.49 h
 10.98 d
 1.728 h
 12.44 min
 20.90 min
-
-ec / ph
-ec, β+ / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-
-8.80E-12
-2.10E-09
-1.30E-10
-2.90E-11
-2.50E-11
-
-8.30E-12
-1.10E-09
-1.20E-10
-3.00E-11
-3.60E-11
-
-0.021
-0.027
-0.063
-0.137
-0.137
-
-50
-1000
-2000
-1000
-500
-
-0.1
-1.5
-1.8
-1.7
-0.9
-
-1.E+04
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E+01
-
-[2] 3.00E+06
-[1] 6.00E+08
-2.00E+06
-[1] 4.00E+07
-[1] 2.00E+08
-[1] 2.00E+08
-
-4.00E+03
-9.00E+05
-4.00E+03
-6.00E+04
-3.00E+05
-3.00E+05
-
-Pm-143
-Pm-144
-Pm-145
-Pm-146
-Pm-147
-Pm-148
-Pm-148m
-Pm-149
-Pm-150
-Pm-151
 
 265 d
 363 d
@@ -11940,17 +12027,62 @@ Pm-151
 2.68 h
 28.40 h
 
+1
+
+Pr-142
+Pr-142m
+Pr-143
+Pr-144
+Pr-145
+Pr-147
+Nd-136
+Nd-138 / Pr-138
+Nd-139
+Nd-139m
+
+Nd-140
+Nd-141
+Nd-147
+Nd-149
+Nd-151
+Pm-141
+
+Pm-143
+Pm-144
+Pm-145
+Pm-146
+Pm-147
+Pm-148
+Pm-148m
+Pm-149
+Pm-150
+Pm-151
+
+93
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
 ec / ph
 ec / ph
 ec, α / ph
-ec, β− / ph
-β−
-β− / ph
-β−, it / ph
-β− / ph
-β− / ph
-β− / ph
+ec,  / ph
+
+ / ph
+, it / ph
+ / ph
+ / ph
+ / ph
 
+ec / ph
+ec,  / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
 9.60E-10
 5.40E-09
 2.40E-09
@@ -11961,6 +12093,40 @@ ec, β− / ph
 8.20E-10
 2.10E-10
 6.40E-10
+
+8.80E-12
+2.10E-09
+1.30E-10
+2.90E-11
+2.50E-11
+
+7.40E-10
+9.40E-12
+2.20E-09
+3.00E-11
+2.60E-10
+3.00E-11
+8.90E-11
+3.80E-10
+1.70E-11
+2.50E-10
+
+it / ph
+
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec, , it / ph
+
+4
+
+, ec / ph
+
+einh
+Sv/Bq
 
 2.30E-10
 9.70E-10
@@ -11973,6 +12139,35 @@ ec, β− / ph
 2.60E-10
 7.30E-10
 
+8.30E-12
+1.10E-09
+1.20E-10
+3.00E-11
+3.60E-11
+
+1.30E-09
+1.70E-11
+1.20E-09
+5.00E-11
+3.90E-10
+3.30E-11
+9.90E-11
+6.40E-10
+2.00E-11
+2.50E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
 0.057
 0.248
 0.013
@@ -11983,6 +12178,25 @@ ec, β− / ph
 0.002
 0.226
 0.052
+
+0.021
+0.027
+0.063
+0.137
+0.137
+
+0.011
+<0.001
+0.000
+0.099
+0.002
+0.144
+0.061
+0.398
+0.070
+0.246
+
+6
 
 7
 40
@@ -11995,6 +12209,25 @@ ec, β− / ph
 1000
 1000
 
+50
+1000
+2000
+1000
+500
+
+1000
+<1
+1000
+1000
+1000
+1000
+200
+700
+300
+500
+
+7
+
 <0.1
 0.1
 <0.1
@@ -12006,6 +12239,25 @@ ec, β− / ph
 1.8
 1.5
 
+0.1
+1.5
+1.8
+1.7
+0.9
+
+1.6
+<0.1
+1.5
+1.6
+1.6
+1.8
+0.3
+1.3
+0.4
+0.6
+
+8
+
 1.E+00
 1.E-01
 1.E+01
@@ -12016,6 +12268,28 @@ ec, β− / ph
 1.E+03
 1.E+01
 1.E+01
+
+1.E+04
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E+01
+
+1.E+02
+1.E+07
+1.E+03
+1.E+02
+1.E+03
+1.E+01
+1.E+02
+1.E+03
+1.E+02
+1.E+01
+
+9
+
+10
 
 5.00E+06
 9.00E+05
@@ -12028,6 +12302,13 @@ ec, β− / ph
 [1] 2.00E+07
 8.00E+06
 
+[2] 3.00E+06
+[1] 6.00E+08
+2.00E+06
+[1] 4.00E+07
+[1] 2.00E+08
+[1] 2.00E+08
+
 9.00E+03
 2.00E+03
 3.00E+03
@@ -12039,214 +12320,114 @@ ec, β− / ph
 4.00E+04
 1.00E+04
 
-3
-1000 → Pr-142
-3
-3
-3
-3
-→ Nd-147
-30 → Pr-136 [6]
-3
-10 → Pr-139
-10 → Pr-139, Nd139
-100
-100
-3
-→ Pm-147
-3
-→ Pm-149
-3
-→ Pm-151
-10 → Nd-141, Nd141m
-1000
-100
-1000
-10 → Sm-146
-10 → Sm-147
-3
-3
-→ Sm-148
-3
-3
-3
-→ Sm-151
+4.00E+03
+9.00E+05
+4.00E+03
+6.00E+04
+3.00E+05
+3.00E+05
 
-93
+1.00E+04
+9.00E+05
+4.00E+03
+3.00E+05
+3.00E+04
+3.00E+05
+9.00E+04
+2.00E+04
+5.00E+05
+3.00E+04
 
-814.501
+11
 
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+7.00E+06
+[1] 5.00E+08
+2.00E+06
+[1] 2.00E+08
+2.00E+07
+[1] 2.00E+08
+[1] 6.00E+07
+[2] 1.00E+07
+[1] 3.00E+08
+[1] 2.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+1000  Pr-142
+3
+3
+3
+3
+ Nd-147
+30  Pr-136 [6]
+3
+10  Pr-139
+10  Pr-139, Nd139
+100
+100
+3
+ Pm-147
+3
+ Pm-149
+3
+ Pm-151
+10  Nd-141, Nd141m
+1000
+100
+1000
+10  Sm-146
+10  Sm-147
+3
+3
+ Sm-148
+3
+3
+3
+ Sm-151
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-10.2 min
-22.6 min
-
-ec, β+ / ph
-ec, β+, it / ph
-
-2.70E-11
-5.60E-11
-
-3.90E-11
-6.50E-11
-
-Sm-142 / Pm-142 72.49 min ec, β+ / ph
-Sm-145
-340 d
-ec / ph
-Sm-146
-1.03 E8 a α
-Sm-147
-1.060 E11 a α
-Sm-151
-90 a
-β−
-Sm-153
-46.50 h
-β− / ph
-Sm-155
-22.3 min
-β− / ph
-Sm-156
-9.4 h
-β− / ph
-Eu-145
-5.93 d
-ec, β+ / ph
-Eu-146
-4.61 d
-ec, β+ / ph
-Eu-147
-24.1 d
-ec, β+, α / ph
-
-→ Pm-141 [6]
-→ Pm-141,
-Sm-141
-
-1.10E-10
-1.10E-09
-6.70E-06
-6.10E-06
-2.60E-09
-6.80E-10
-2.80E-11
-2.80E-10
-7.30E-10
-1.20E-09
-1.00E-09
-
-ec, β+, α / ph 2.30E-09
-ec / ph
-2.30E-10
-ec, β+ / ph
-3.40E-08
-−
-+
-β , ec, β / ph 2.80E-10
-+
-−
-ec, β , β / ph 2.70E-08
-β−, ec, β+ / ph 3.20E-10
-β−, ec / ph
-3.50E-08
-β− / ph
-4.70E-09
-−
-β / ph
-3.00E-09
-−
-β / ph
-4.40E-10
-−
-β / ph
-7.50E-11
-+
-ec, β / ph
-3.50E-11
-ec / ph
-5.20E-09
-
-Sm-141
-Sm-141m
-
-Eu-148
-Eu-149
-Eu-150
-Eu-150m
-Eu-152
-Eu-152m
-Eu-154
-Eu-155
-Eu-156
-Eu-157
-Eu-158
-Gd-145
-Gd-146
+1.30E-09
+1.00E-10
+1.30E-09
+3.80E-10
+1.40E-09
+5.00E-10
+2.00E-09
+3.20E-10
+2.20E-09
+6.00E-10
+9.40E-11
+4.40E-11
+9.60E-10
 
 94
 
@@ -12264,32 +12445,50 @@ Gd-146
 23.0 min
 48.27 d
 
-7
+ec, ,  / ph 2.30E-09
+ec / ph
+2.30E-10
+ec,  / ph
+3.40E-08
+
+
+ , ec,  / ph 2.80E-10
+
+
+ec,  ,  / ph 2.70E-08
+, ec,  / ph 3.20E-10
+, ec / ph
+3.50E-08
+ / ph
+4.70E-09
+
+ / ph
+3.00E-09
+
+ / ph
+4.40E-10
+
+ / ph
+7.50E-11
+
+ec,  / ph
+3.50E-11
+ec / ph
+5.20E-09
 
-8
-
-9
-
-0.287
-0.338
-
-500
-900
-
-1
-1.1
-
-1.E+01
-1.E+01
-
-[1] 2.00E+08
-[1] 9.00E+07
-
-3.00E+05
-1.00E+05
-
-10
-3
+Eu-148
+Eu-149
+Eu-150
+Eu-150m
+Eu-152
+Eu-152m
+Eu-154
+Eu-155
+Eu-156
+Eu-157
+Eu-158
+Gd-145
+Gd-146
 
 1.90E-10
 2.10E-10
@@ -12303,91 +12502,93 @@ Gd-146
 1.30E-09
 4.40E-10
 
-0.752
-0.026
-<0.001
-<0.001
-<0.001
-0.016
-0.019
-0.022
-0.217
-0.375
-0.085
+1.10E-10
+1.10E-09
+6.70E-06
+6.10E-06
+2.60E-09
+6.80E-10
+2.80E-11
+2.80E-10
+7.30E-10
+1.20E-09
+1.00E-09
 
-800
-20
-<1
-<1
-<1
-1000
-1000
-1000
-60
-100
-300
+Sm-142 / Pm-142 72.49 min ec,  / ph
+Sm-145
+340 d
+ec / ph
+Sm-146
+1.03 E8 a
+α
+Sm-147
+1.060 E11 a α
+Sm-151
+90 a
+
+Sm-153
+46.50 h
+ / ph
+Sm-155
+22.3 min
+ / ph
+Sm-156
+9.4 h
+ / ph
+Eu-145
+5.93 d
+ec,  / ph
+Eu-146
+4.61 d
+ec,  / ph
+Eu-147
+24.1 d
+ec, ,  / ph
 
-1.5
-<0.1
-<0.1
-<0.1
-<0.1
-1.6
-1.6
-1.4
-0.2
-0.3
-0.3
+3.90E-11
+6.50E-11
 
-1.E+02
-1.E+02
-1.E+00
-1.E+00
-1.E+03
-1.E+02
-1.E+02
-1.E+02
-1.E+00
-1.E+00
-1.E+01
+2.70E-11
+5.60E-11
 
-[1] 5.00E+07
-5.00E+06
-7.00E+02
-8.00E+02
-2.00E+06
-7.00E+06
-[1] 2.00E+08
-2.00E+07
-7.00E+06
-4.00E+06
-5.00E+06
+10.2 min
+22.6 min
 
-8.00E+04
-8.00E+03
-1.00E+00
-1.00E+00
-3.00E+03
-1.00E+04
-3.00E+05
-3.00E+04
-1.00E+04
-7.00E+03
-8.00E+03
+Sm-141
+Sm-141m
 
-1.30E-09
-1.00E-10
-1.30E-09
-3.80E-10
-1.40E-09
-5.00E-10
-2.00E-09
-3.20E-10
-2.20E-09
-6.00E-10
-9.40E-11
-4.40E-11
-9.60E-10
+5
+
+eing
+Sv/Bq
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+ec,  / ph
+ec, , it / ph
+
+2
+
+1
+
+Type of decay/
+radiation
+
+3
+
+Half-life
+
+Radionuclide
+
+Protection of the Ecological Balance
+
+0.287
+0.338
 
 0.327
 0.018
@@ -12403,6 +12604,20 @@ Gd-146
 0.360
 0.057
 
+0.752
+0.026
+<0.001
+<0.001
+<0.001
+0.016
+0.019
+0.022
+0.217
+0.375
+0.085
+
+6
+
 70
 20
 100
@@ -12416,6 +12631,23 @@ Gd-146
 1000
 500
 600
+
+800
+20
+<1
+<1
+<1
+1000
+1000
+1000
+60
+100
+300
+
+500
+900
+
+7
 
 0.2
 <0.1
@@ -12431,6 +12663,23 @@ Gd-146
 0.9
 0.9
 
+1.5
+<0.1
+<0.1
+<0.1
+<0.1
+1.6
+1.6
+1.4
+0.2
+0.3
+0.3
+
+1
+1.1
+
+8
+
 1.E+00
 1.E+01
 1.E-01
@@ -12444,6 +12693,25 @@ Gd-146
 1.E+01
 1.E+01
 1.E+00
+
+1.E+02
+1.E+02
+1.E+00
+1.E+00
+1.E+03
+1.E+02
+1.E+02
+1.E+02
+1.E+00
+1.E+00
+1.E+01
+
+1.E+01
+1.E+01
+
+9
+
+10
 
 2.00E+06
 2.00E+07
@@ -12459,6 +12727,18 @@ Gd-146
 [1] 1.00E+08
 [2] 1.00E+06
 
+[1] 5.00E+07
+5.00E+06
+7.00E+02
+8.00E+02
+2.00E+06
+7.00E+06
+[1] 2.00E+08
+2.00E+07
+7.00E+06
+4.00E+06
+5.00E+06
+
 4.00E+03
 4.00E+04
 2.00E+02
@@ -12473,117 +12753,94 @@ Gd-146
 2.00E+05
 2.00E+03
 
-3
-1000 → Pm-145
-3
-3
-1000
-3
-3
-→ Eu-155
-3
-→ Eu-156 [6]
-30 → Sm-145
-30 → Sm-146
-30 → Sm-147,
-Pm-143
-30 → Pm-144
-1000
-30
-3
-10 → Gd-152
-3
-→ Gd-152
-3
-30
-3
-3
-3
-10 → Eu-145 [6]
-10 → Eu-146 [6]
+8.00E+04
+8.00E+03
+1.00E+00
+1.00E+00
+3.00E+03
+1.00E+04
+3.00E+05
+3.00E+04
+1.00E+04
+7.00E+03
+8.00E+03
 
-814.501
+3.00E+05
+1.00E+05
 
-Radiological Protection Ordinance
+11
 
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 2.00E+08
+[1] 9.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ Pm-141 [6]
+ Pm-141,
+Sm-141
 
-CA
-Bq/m3
+13
+
+Unstable daughter
+nuclide
+
+3
+1000  Pm-145
+3
+3
+1000
+3
+3
+ Eu-155
+3
+ Eu-156 [6]
+30  Sm-145
+30  Sm-146
+30  Sm-147,
+Pm-143
+30  Pm-144
+1000
+30
+3
+10  Gd-152
+3
+ Gd-152
+3
+30
+3
+3
+3
+10  Eu-145 [6]
+10  Eu-146 [6]
+
+10
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Gd-147
-Gd-148
-Gd-149
-Gd-151
-Gd-152
-Gd-153
-Gd-159
-Tb-147
-Tb-149
 
 38.1 h
 74.6 a
@@ -12595,132 +12852,8 @@ Tb-149
 1.64 h
 4.118 h
 
-ec, β+ / ph
-
-5.90E-10
-3.00E-05
-7.90E-10
-9.30E-10
-2.20E-05
-2.50E-09
-3.90E-10
-1.20E-10
-3.10E-09
-
-6.10E-10
-5.50E-08
-4.50E-10
-2.00E-10
-4.10E-08
-2.70E-10
-4.90E-10
-1.60E-10
-2.50E-10
-
-0.206
-<0.001
-0.076
-0.018
-<0.001
-0.029
-0.010
-0.356
-0.241
-
-400
-<1
-400
-200
-<1
-30
-1000
-400
-400
-
-0.4
-<0.1
-0.6
-0.2
-<0.1
-0.1
-1.5
-0.8
-0.6
-
-1.E+01
-1.E+00
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E-01
-
-[1] 8.00E+06
-2.00E+02
-6.00E+06
-5.00E+06
-[1] 2.00E+02
-2.00E+06
-1.00E+07
-[1] 4.00E+07
-2.00E+06
-
-1.00E+04
-3.00E-01
-1.00E+04
-9.00E+03
-4.00E-01
-3.00E+03
-2.00E+04
-7.00E+04
-3.00E+03
-
-10
-3
-10
-30
-3
-100
-3
-10
-10
-
-→ Eu-147
-
-Tb-150
-Tb-151
-
 3.48 h
 17.609 h
-
-ec, β+, α / ph 1.80E-10
-ec, β+, α / ph 3.30E-10
-
-2.50E-10
-3.40E-10
-
-0.346
-0.147
-
-400
-400
-
-0.8
-0.6
-
-1.E+01
-1.E+01
-
-[1] 3.00E+07
-2.00E+07
-
-5.00E+04
-3.00E+04
-
-10
-10
 
 2.34 d
 21.5 h
@@ -12738,120 +12871,20 @@ ec, β+, α / ph 3.30E-10
 2.334 h
 81.6 h
 
-ec, β+ / ph
-ec, β+ / ph
+1
 
-2.50E-10
-6.50E-10
-2.10E-10
-1.20E-09
-1.70E-10
-8.10E-11
-3.40E-11
-1.10E-09
-1.60E-09
-7.20E-10
-1.30E-10
-6.10E-11
-1.00E-10
-1.10E-10
-1.60E-09
+Gd-147
+Gd-148
+Gd-149
+Gd-151
+Gd-152
+Gd-153
+Gd-159
+Tb-147
+Tb-149
 
-0.045
-0.313
-0.031
-0.277
-0.007
-0.001
-0.001
-0.127
-0.169
-0.013
-0.094
-0.065
-0.015
-0.005
-0.010
-
-100
-400
-200
-500
-4
-8
-6
-400
-1000
-1000
-100
-40
-10
-1000
-1000
-
-0.1
-0.6
-0.2
-0.8
-<0.1
-0.6
-<0.1
-0.6
-1.7
-1.3
-0.1
-0.1
-<0.1
-1.6
-1.1
-
-1.E+01
-1.E+01
-1.E+02
-1.E+00
-1.E+01
-1.E+04
-1.E+02
-1.E-01
-1.E+00
-1.E+03
-1.E+01
-1.E+02
-1.E+03
-1.E+03
-1.E+02
-
-2.00E+07
-[1] 8.00E+06
-2.00E+07
-4.00E+06
-2.00E+07
-[1] 4.00E+07
-6.00E+06
-2.00E+05
-9.00E+05
-4.00E+06
-[1] 4.00E+07
-9.00E+07
-2.00E+07
-6.00E+07
-3.00E+06
-
-3.00E+04
-1.00E+04
-3.00E+04
-6.00E+03
-4.00E+04
-6.00E+04
-1.00E+04
-3.00E+02
-2.00E+03
-7.00E+03
-7.00E+04
-2.00E+05
-3.00E+04
-1.00E+05
-5.00E+03
+Tb-150
+Tb-151
 
 Tb-153
 Tb-154
@@ -12871,28 +12904,49 @@ Dy-166
 
 95
 
-α
-ec, β+ / ph
-ec, αα / ph
-α
-ec / ph
-β− / ph
-ec, β+ / ph
-ec, β+, α / ph
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+2.50E-10
+3.40E-10
+2.50E-10
+6.50E-10
+2.10E-10
+1.20E-09
+1.70E-10
+8.10E-11
+3.40E-11
+1.10E-09
+1.60E-09
+7.20E-10
+1.30E-10
+6.10E-11
+1.00E-10
+1.10E-10
+1.60E-09
+
+ec, ,  / ph 1.80E-10
+ec, ,  / ph 3.30E-10
+
+ec,  / ph
+ec,  / ph
 
 ec / ph
 ec / ph
 it / ph
 it / ph
 ec / ph
-ec, β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
+ec,  / ph
+ / ph
+ / ph
+ec,  / ph
 ec / ph
 ec / ph
-β− / ph
-β− / ph
+ / ph
+ / ph
 
 2.40E-10
 6.00E-10
@@ -12910,103 +12964,311 @@ ec / ph
 8.70E-11
 1.80E-09
 
-→ Eu-149
-→ Sm-147
+6.10E-10
+5.50E-08
+4.50E-10
+2.00E-10
+4.10E-08
+2.70E-10
+4.90E-10
+1.60E-10
+2.50E-10
 
-→ Gd-147 [6]
-→ Gd-149, Eu145
+5.90E-10
+3.00E-05
+7.90E-10
+9.30E-10
+2.20E-05
+2.50E-09
+3.90E-10
+1.20E-10
+3.10E-09
 
-→ Gd-151, Eu147
-100 → Gd-153
-10
-30
-10
-1000
-10 → Tb-156 [6]
-1000
-10
-3
-3
-100 → Tb-155
-100 → Tb-157
-1000
-3
-3
-→ Ho-166
+
+ec,  / ph
+ec,  / ph
+
+ec / ph
+ / ph
+ec,  / ph
+ec, ,  / ph
 
-814.501
+5
 
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
+4
 
 eing
 Sv/Bq
 
-h10
-h0,07
-hc,0,07
-LL
-(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
-10 cm
-distance
+ec,  / ph
 
-LA
-Bq
+einh
+Sv/Bq
 
-CA
-Bq/m3
-
-CS
-Bq/
-cm2
-
-Unstable daughter
-nuclide
-
-1
-
-2
+Assessment quantities
 
 3
 
-4
+Type of decay/
+radiation
 
-5
+0.045
+0.313
+0.031
+0.277
+0.007
+0.001
+0.001
+0.127
+0.169
+0.013
+0.094
+0.065
+0.015
+0.005
+0.010
+
+0.346
+0.147
+
+0.206
+<0.001
+0.076
+0.018
+<0.001
+0.029
+0.010
+0.356
+0.241
 
 6
 
+100
+400
+200
+500
+4
+8
+6
+400
+1000
+1000
+100
+40
+10
+1000
+1000
+
+400
+400
+
+400
+<1
+400
+200
+<1
+30
+1000
+400
+400
+
 7
 
+0.1
+0.6
+0.2
+0.8
+<0.1
+0.6
+<0.1
+0.6
+1.7
+1.3
+0.1
+0.1
+<0.1
+1.6
+1.1
+
+0.8
+0.6
+
+0.4
+<0.1
+0.6
+0.2
+<0.1
+0.1
+1.5
+0.8
+0.6
+
 8
+
+1.E+01
+1.E+01
+1.E+02
+1.E+00
+1.E+01
+1.E+04
+1.E+02
+1.E-01
+1.E+00
+1.E+03
+1.E+01
+1.E+02
+1.E+03
+1.E+03
+1.E+02
+
+1.E+01
+1.E+01
+
+1.E+01
+1.E+00
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E-01
 
 9
 
 10
 
+2.00E+07
+[1] 8.00E+06
+2.00E+07
+4.00E+06
+2.00E+07
+[1] 4.00E+07
+6.00E+06
+2.00E+05
+9.00E+05
+4.00E+06
+[1] 4.00E+07
+9.00E+07
+2.00E+07
+6.00E+07
+3.00E+06
+
+[1] 3.00E+07
+2.00E+07
+
+3.00E+04
+1.00E+04
+3.00E+04
+6.00E+03
+4.00E+04
+6.00E+04
+1.00E+04
+3.00E+02
+2.00E+03
+7.00E+03
+7.00E+04
+2.00E+05
+3.00E+04
+1.00E+05
+5.00E+03
+
+5.00E+04
+3.00E+04
+
+1.00E+04
+3.00E-01
+1.00E+04
+9.00E+03
+4.00E-01
+3.00E+03
+2.00E+04
+7.00E+04
+3.00E+03
+
 11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
+
+[1] 8.00E+06
+2.00E+02
+6.00E+06
+5.00E+06
+[1] 2.00E+02
+2.00E+06
+1.00E+07
+[1] 4.00E+07
+2.00E+06
+
+Clearance limit
+h10
+h0,07
+hc,0,07
+LL
+(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
+GBq at 1 m GBq at (kBq/cm2)
+10 cm
+distance
+distance
+
+ Gd-147 [6]
+ Gd-149, Eu145
+
+ Eu-149
+ Sm-147
+
+ Eu-147
+
+13
+
+Unstable daughter
+nuclide
+
+ Gd-151, Eu147
+100  Gd-153
+10
+30
+10
+1000
+10  Tb-156 [6]
+1000
+10
+3
+3
+100  Tb-155
+100  Tb-157
+1000
+3
+3
+ Ho-166
+
+10
+10
+
+10
+3
+10
+30
+3
+100
+3
+10
+10
 
 12
 
-13
+CS
+Bq/
+cm2
+
+814.501
+
+2
 
 48 min
 12.6 min
@@ -13037,214 +13299,7 @@ nuclide
 17.5 min
 32.026 d
 
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-
-3.70E-11
-6.50E-12
-7.90E-12
-1.30E-11
-3.30E-12
-2.60E-11
-9.50E-12
-1.60E-11
-1.40E-09
-2.00E-09
-8.30E-11
-8.00E-11
-1.90E-11
-3.70E-10
-3.60E-10
-1.00E-09
-2.90E-11
-2.80E-10
-5.60E-10
-1.30E-09
-1.10E-10
-1.70E-09
-3.10E-10
-2.70E-11
-2.30E-11
-9.50E-10
-6.70E-12
-7.10E-10
-
-0.066
-0.088
-0.069
-0.022
-0.032
-0.094
-0.009
-0.014
-0.005
-0.268
-0.061
-0.139
-0.011
-<0.001
-0.064
-0.084
-0.261
-0.270
-0.029
-0.001
-<0.001
-0.069
-0.063
-0.160
-0.027
-0.022
-0.053
-0.061
-
-300
-300
-200
-20
-70
-300
-600
-20
-1000
-800
-1000
-400
-7
-1000
-2000
-1000
-300
-200
-2000
-1000
-<1
-1000
-1000
-2000
-60
-10
-200
-1000
-
-0.5
-0.3
-0.2
-<0.1
-0.2
-0.3
-0.7
-<0.1
-1.7
-0.9
-1.4
-0.4
-<0.1
 1
-1.9
-1
-0.9
-0.4
-1.1
-1.6
-<0.1
-1.5
-1.6
-2
-0.1
-0.1
-0.4
-1
-
-1.E+02
-1.E+02
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E+03
-1.E+03
-1.E+02
-1.E-01
-1.E+02
-1.E+01
-1.E+03
-1.E+03
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+02
-1.E+03
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-
-3.00E+05
-1.00E+06
-8.00E+05
-8.00E+05
-2.00E+06
-3.00E+05
-6.00E+05
-5.00E+05
-1.00E+04
-1.00E+02
-8.00E+04
-1.00E+05
-6.00E+05
-9.00E+03
-3.00E+04
-7.00E+03
-3.00E+05
-3.00E+04
-8.00E+03
-2.00E+03
-9.00E+03
-6.00E+03
-3.00E+04
-3.00E+05
-4.00E+05
-9.00E+03
-9.00E+05
-3.00E+03
-
-10 → Dy-155
-30 → Dy-157
-30 → Dy-159
-1000
-30
-30 → Ho-162
-10
-1000 → Ho-164
-3
-10
-3
-10 → Ho-161
-1000
-10
-3
-→ Tm-171
-10 → Tm-172
-10
-10
-3
-3
-1000
-3
-3
-3
-→ Yb-175
-100 → Tm-162 [6]
-100 → Tm-166 [6]
-10 → Tm-167
-10
 
 Ho-155
 Ho-157
@@ -13277,77 +13332,297 @@ Yb-169
 
 96
 
+Half-life
+
+Radionuclide
+
+4
+
+einh
+Sv/Bq
+
+3.70E-11
+6.50E-12
+7.90E-12
+1.30E-11
+3.30E-12
+2.60E-11
+9.50E-12
+1.60E-11
+1.40E-09
+2.00E-09
+8.30E-11
+8.00E-11
+1.90E-11
+3.70E-10
+3.60E-10
+1.00E-09
+2.90E-11
+2.80E-10
+5.60E-10
+1.30E-09
+1.10E-10
+1.70E-09
+3.10E-10
+2.70E-11
+2.30E-11
+9.50E-10
+6.70E-12
+7.10E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
 3.20E-11
 7.60E-12
 1.00E-11
 ec / ph
 1.00E-11
-+
-ec, β / ph
+
+ec,  / ph
 4.50E-12
-+
-it, ec, β / ph 3.30E-11
-−
-ec, β / ph
+
+it, ec,  / ph 3.30E-11
+
+ec,  / ph
 1.30E-11
 it / ph
 1.60E-11
-−
-β / ph
+
+ / ph
 8.30E-10
-−
-β / ph
+
+ / ph
 7.80E-08
-−
-β / ph
+
+ / ph
 1.00E-10
-+
-ec, β
+
+ec, 
 8.50E-11
 ec
 1.40E-11
-−
-β
+
+
 9.20E-10
-−
-β
+
+
 3.00E-10
-−
-β
+
+
 1.20E-09
-+
-ec, β / ph
+
+ec,  / ph
 2.70E-11
-+
-ec, β / ph
+
+ec,  / ph
 2.80E-10
 ec / ph
 1.00E-09
-−
-β , ec / ph
+
+ , ec / ph
 5.20E-09
-−
-β / ph
+
+ / ph
 9.10E-10
-−
-β / ph
+
+ / ph
 1.40E-09
-−
-β / ph
+
+ / ph
 2.60E-10
-−
-β / ph
+
+ / ph
 3.10E-11
-+
-ec, β / ph
+
+ec,  / ph
 2.30E-11
 ec / ph
 9.50E-10
-+
-ec, β / ph
+
+ec,  / ph
 9.50E-12
 ec / ph
 2.40E-09
+
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.066
+0.088
+0.069
+0.022
+0.032
+0.094
+0.009
+0.014
+0.005
+0.268
+0.061
+0.139
+0.011
+<0.001
+0.064
+0.084
+0.261
+0.270
+0.029
+0.001
+<0.001
+0.069
+0.063
+0.160
+0.027
+0.022
+0.053
+0.061
+
+6
+
+300
+300
+200
+20
+70
+300
+600
+20
+1000
+800
+1000
+400
+7
+1000
+2000
+1000
+300
+200
+2000
+1000
+<1
+1000
+1000
+2000
+60
+10
+200
+1000
+
+7
+
+0.5
+0.3
+0.2
+<0.1
+0.2
+0.3
+0.7
+<0.1
+1.7
+0.9
+1.4
+0.4
+<0.1
+1
+1.9
+1
+0.9
+0.4
+1.1
+1.6
+<0.1
+1.5
+1.6
+2
+0.1
+0.1
+0.4
+1
+
+8
+
+1.E+02
+1.E+02
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E+03
+1.E+03
+1.E+02
+1.E-01
+1.E+02
+1.E+01
+1.E+03
+1.E+03
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+02
+1.E+03
+1.E+01
+1.E+02
+1.E+01
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+
+9
+
+10
+
+3.00E+05
+1.00E+06
+8.00E+05
+8.00E+05
+2.00E+06
+3.00E+05
+6.00E+05
+5.00E+05
+1.00E+04
+1.00E+02
+8.00E+04
+1.00E+05
+6.00E+05
+9.00E+03
+3.00E+04
+7.00E+03
+3.00E+05
+3.00E+04
+8.00E+03
+2.00E+03
+9.00E+03
+6.00E+03
+3.00E+04
+3.00E+05
+4.00E+05
+9.00E+03
+9.00E+05
+3.00E+03
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 [1] 2.00E+08
 [1] 7.00E+08
@@ -13378,72 +13653,62 @@ ec / ph
 [1] 5.00E+08
 2.00E+06
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10  Dy-155
+30  Dy-157
+30  Dy-159
+1000
+30
+30  Ho-162
+10
+1000  Ho-164
+3
+10
+3
+10  Ho-161
+1000
+10
+3
+ Tm-171
+10  Tm-172
+10
+10
+3
+3
+1000
+3
+3
+3
+ Yb-175
+100  Tm-162 [6]
+100  Tm-166 [6]
+10  Tm-167
+10
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
 
 4.185 d
 1.911 h
@@ -13473,128 +13738,7 @@ nuclide
 42.39 d
 9E6 a
 
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-
-7.00E-10
-9.40E-11
-1.10E-10
-4.90E-10
-9.50E-10
-9.30E-10
-1.80E-09
-1.50E-09
-2.90E-09
-2.60E-09
-4.60E-08
-1.60E-10
-1.10E-09
-1.20E-08
-4.10E-11
-5.60E-11
-1.60E-10
-4.30E-10
-3.70E-08
-2.20E-10
-8.80E-10
-1.50E-10
-3.10E-07
-3.20E-09
-2.00E-10
-4.10E-09
-3.60E-07
-
-4.40E-10
-9.70E-11
-1.20E-10
-4.60E-10
-9.90E-10
-6.70E-10
-1.30E-09
-2.60E-10
-2.70E-10
-5.30E-10
-1.80E-09
-1.70E-10
-5.30E-10
-1.70E-09
-4.70E-11
-3.80E-11
-2.10E-10
-4.80E-10
-1.00E-09
-2.30E-10
-4.10E-10
-8.10E-11
-4.70E-09
-1.20E-09
-1.70E-10
-1.10E-09
-3.00E-09
-
-1.00E+04
-9.00E+04
-8.00E+04
-2.00E+04
-9.00E+03
-9.00E+03
-5.00E+03
-6.00E+03
-3.00E+03
-3.00E+03
-2.00E+02
-5.00E+04
-8.00E+03
-7.00E+02
-2.00E+05
-1.00E+05
-5.00E+04
-2.00E+04
-2.00E+02
-4.00E+04
-9.00E+03
-6.00E+04
-3.00E+01
-3.00E+03
-4.00E+04
-2.00E+03
-2.00E+01
-
-3
-3
-→ Lu-177
-3
-→ Lu-178
-30 → Yb-169
-30
-100
-10
-100
-1000
-300 → Lu-174
-3
-3
-3
-3
-→ Lu-177
-3
-3
-3
-30 → Lu-170 [6]
-100 → Lu-172 [6]
-30 → Lu-173
-30
 1
-3
-3
-3
-3
-10 → Ta-182 [6]
 
 Yb-175
 Yb-177
@@ -13626,26 +13770,115 @@ Hf-182
 
 97
 
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+7.00E-10
+9.40E-11
+1.10E-10
+4.90E-10
+9.50E-10
+9.30E-10
+1.80E-09
+1.50E-09
+2.90E-09
+2.60E-09
+4.60E-08
+1.60E-10
+1.10E-09
+1.20E-08
+4.10E-11
+5.60E-11
+1.60E-10
+4.30E-10
+3.70E-08
+2.20E-10
+8.80E-10
+1.50E-10
+3.10E-07
+3.20E-09
+2.00E-10
+4.10E-09
+3.60E-07
+
 ec / ph
-ec, β+ / ph
+ec,  / ph
 it, ec / ph
-β− / ph
-β−, ec / ph
-β− / ph
-β−, it / ph
-β− / ph
-β− / ph
-β− / ph
+ / ph
+, ec / ph
+ / ph
+, it / ph
+ / ph
+ / ph
+ / ph
 ec / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
 it / ph
 it / ph
 it / ph
-it, β− / ph
-β− / ph
-β− / ph
+it,  / ph
+ / ph
+ / ph
+
+4
+
+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+einh
+Sv/Bq
+
+4.40E-10
+9.70E-11
+1.20E-10
+4.60E-10
+9.90E-10
+6.70E-10
+1.30E-09
+2.60E-10
+2.70E-10
+5.30E-10
+1.80E-09
+1.70E-10
+5.30E-10
+1.70E-09
+4.70E-11
+3.80E-11
+2.10E-10
+4.80E-10
+1.00E-09
+2.30E-10
+4.10E-10
+8.10E-11
+4.70E-09
+1.20E-09
+1.70E-10
+1.10E-09
+3.00E-09
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+6
 
 0.007
 0.028
@@ -13675,12 +13908,6 @@ it, β− / ph
 0.089
 0.039
 
-7
-
-8
-
-9
-
 1000
 1000
 1000
@@ -13708,6 +13935,8 @@ it, β− / ph
 700
 2000
 500
+
+7
 
 1.1
 1.5
@@ -13737,6 +13966,8 @@ it, β− / ph
 1.9
 0.6
 
+8
+
 1.E+02
 1.E+02
 1.E+03
@@ -13764,6 +13995,47 @@ it, β− / ph
 1.E+01
 1.E+00
 1.E-01
+
+9
+
+10
+
+1.00E+04
+9.00E+04
+8.00E+04
+2.00E+04
+9.00E+03
+9.00E+03
+5.00E+03
+6.00E+03
+3.00E+03
+3.00E+03
+2.00E+02
+5.00E+04
+8.00E+03
+7.00E+02
+2.00E+05
+1.00E+05
+5.00E+04
+2.00E+04
+2.00E+02
+4.00E+04
+9.00E+03
+6.00E+04
+3.00E+01
+3.00E+03
+4.00E+04
+2.00E+03
+2.00E+01
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 7.00E+06
 [1] 5.00E+07
@@ -13793,117 +14065,66 @@ it, β− / ph
 1.00E+06
 [2] 1.00E+04
 
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+3
+ Lu-177
+3
+ Lu-178
+30  Yb-169
+30
+100
+10
+100
+1000
+300  Lu-174
+3
+3
+3
+3
+ Lu-177
+3
+3
+3
+30  Lu-170 [6]
+100  Lu-172 [6]
+30  Lu-173
+30
+1
+3
+3
+3
+3
+10  Ta-182 [6]
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
+98
 
-2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-61.5 min
-
-β−, it / ph
-
-7.10E-11
-
-4.20E-11
-
-1.067 h
-4.12 h
-36.8 min
-3.14 h
-1.14 h
-10.5 h
-8.09 h
-56.56 h
-9.31 min
-
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-
-8.30E-11
-4.50E-10
-5.70E-11
-1.60E-10
-6.60E-11
-2.00E-10
-3.30E-10
-1.30E-10
-
-→ Ta-182 [6],
-Hf-182
-→ Ta-183
-→ Ta-184
-→ Hf-172 [6]
-→ Hf-173
-→ Hf-174
-→ Hf-175
+ec / ph
+ec / ph
+ec,  / ph
 
 Ta-178m
 2.36 h
@@ -13937,10 +14158,21 @@ W-181
 W-185
 75.1 d
 
+ec,  / ph
 ec / ph
 ec / ph
-ec, β− / ph
+ec / ph
+
 
+ / ph
+it / ph
+ / ph
+ / ph
+ / ph
+ / ph
+
+ec / ph
+ec,  / ph
 1.10E-10
 2.90E-10
 6.20E-11
@@ -13958,7 +14190,25 @@ ec, β− / ph
 4.30E-11
 2.20E-10
 
-Hf-182m
+8.30E-11
+4.50E-10
+5.70E-11
+1.60E-10
+6.60E-11
+2.00E-10
+3.30E-10
+1.30E-10
+
+1.067 h
+4.12 h
+36.8 min
+3.14 h
+1.14 h
+10.5 h
+8.09 h
+56.56 h
+9.31 min
+
 Hf-183
 Hf-184
 Ta-172
@@ -13969,120 +14219,26 @@ Ta-176
 Ta-177
 Ta-178
 
-98
+7.10E-11
 
-ec / ph
-ec, β+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
 
-β− / ph
-it / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-ec / ph
-ec / ph
-β−
+61.5 min
 
-7
+Hf-182m
 
-8
+4
 
-9
+, it / ph
 
-0.150
-
-1000
-
-1.8
-
-1.E+01
-
-[1] 7.00E+07
-
-1.00E+05
-
-3
-
-7.30E-11
-5.20E-10
-5.30E-11
-1.90E-10
-5.70E-11
-2.10E-10
-3.10E-10
-1.10E-10
-
-0.116
-0.043
-0.244
-0.098
-0.106
-0.137
-0.280
-0.015
-0.021
-
-1000
-2000
-700
-500
-700
-200
-100
-100
-10
-
-1.6
-2.2
-1.5
-0.7
-1.2
-0.3
-0.5
-0.2
-0.2
-
-1.E+01
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-
-[1] 6.00E+07
-[1] 1.00E+07
-[1] 9.00E+07
-[1] 3.00E+07
-[1] 8.00E+07
-[1] 3.00E+07
-2.00E+07
-[1] 4.00E+07
-[1]
-
-1.00E+05
-2.00E+04
-1.00E+05
-5.00E+04
-1.00E+05
-4.00E+04
-3.00E+04
-6.00E+04
-
-3
-3
-3
-10
-3
-30
-10
-30
-30
+einh
+Sv/Bq
 
 7.80E-11
 6.50E-11
@@ -14101,6 +14257,51 @@ ec / ph
 8.20E-11
 5.00E-10
 
+7.30E-11
+5.20E-10
+5.30E-11
+1.90E-10
+5.70E-11
+2.10E-10
+3.10E-10
+1.10E-10
+
+4.20E-11
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+2
+
+1
+
+Type of decay/
+radiation
+
+Half-life
+
+Radionuclide
+
+Protection of the Ecological Balance
+
+0.116
+0.043
+0.244
+0.098
+0.106
+0.137
+0.280
+0.015
+0.021
+
+0.150
+
 0.172
 0.008
 0.011
@@ -14117,6 +14318,8 @@ ec / ph
 0.019
 0.009
 <0.001
+
+6
 
 700
 6
@@ -14135,6 +14338,20 @@ ec / ph
 7
 1000
 
+1000
+2000
+700
+500
+700
+200
+100
+100
+10
+
+1000
+
+7
+
 1.2
 <0.1
 0.4
@@ -14152,6 +14369,20 @@ ec / ph
 <0.1
 1.1
 
+1.6
+2.2
+1.5
+0.7
+1.2
+0.3
+0.5
+0.2
+0.2
+
+1.8
+
+8
+
 1.E+01
 1.E+01
 1.E+03
@@ -14167,6 +14398,22 @@ ec / ph
 1.E+02
 1.E+01
 1.E+03
+
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+
+1.E+01
+
+9
+
+10
 
 5.00E+07
 2.00E+07
@@ -14185,6 +14432,16 @@ ec / ph
 1.00E+08
 2.00E+07
 
+[1] 6.00E+07
+[1] 1.00E+07
+[1] 9.00E+07
+[1] 3.00E+07
+[1] 8.00E+07
+[1] 3.00E+07
+2.00E+07
+[1] 4.00E+07
+[1]
+
 8.00E+04
 3.00E+04
 1.00E+05
@@ -14202,97 +14459,93 @@ ec / ph
 2.00E+05
 4.00E+04
 
-3
-1000
-10
-10
-3
-3
-→ Ta-182 [6]
-3
-3
-3
-→ W-185
-3
-100 → Ta-176 [6]
-10 → Ta-177
-30
-1000 → Ta-179
-1000
-3
+1.00E+05
+2.00E+04
+1.00E+05
+5.00E+04
+1.00E+05
+4.00E+04
+3.00E+04
+6.00E+04
 
-814.501
+1.00E+05
 
-Radiological Protection Ordinance
+11
 
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 7.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ Ta-182 [6],
+Hf-182
+ Ta-183
+ Ta-184
+ Hf-172 [6]
+ Hf-173
+ Hf-174
+ Hf-175
 
-CA
-Bq/m3
+13
+
+Unstable daughter
+nuclide
+
+3
+1000
+10
+10
+3
+3
+ Ta-182 [6]
+3
+3
+3
+ W-185
+3
+100  Ta-176 [6]
+10  Ta-177
+30
+1000  Ta-179
+1000
+3
+
+3
+3
+3
+10
+3
+30
+10
+30
+30
+
+3
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
 
 23.72 h
 69.78 d
@@ -14323,244 +14576,7 @@ nuclide
 3.09 h
 14.4 h
 
-β− / ph
-β− / ph
-
-3.30E-10
-8.40E-10
-2.20E-11
-2.40E-11
-3.70E-10
-1.70E-09
-3.00E-10
-
-7.10E-10
-2.30E-09
-2.20E-11
-2.50E-11
-4.20E-10
-1.40E-09
-2.70E-10
-
-0.075
-<0.001
-0.100
-0.256
-0.124
-0.177
-0.282
-
-2000
-1000
-300
-700
-500
-80
-900
-
-1.6
 1
-0.8
-1.6
-0.6
-0.6
-1.7
-
-1.80E-09
-4.80E-09
-1.20E-09
-7.90E-09
-4.60E-12
-7.40E-10
-2.00E-11
-6.00E-10
-2.50E-11
-1.00E-10
-5.20E-10
-1.40E-09
-7.90E-12
-1.50E-09
-1.40E-10
-6.80E-10
-4.20E-08
-4.00E-11
-1.90E-10
-2.60E-10
-
-1.00E-09
-1.50E-09
-1.50E-09
-2.20E-09
-5.10E-12
-1.40E-09
-3.00E-11
-7.80E-10
-1.70E-11
-8.90E-11
-5.60E-10
-5.10E-10
-1.80E-11
-5.70E-10
-9.60E-11
-8.10E-10
-2.40E-09
-4.80E-11
-1.70E-10
-2.60E-10
-
-0.138
-0.063
-0.004
-0.004
-<0.001
-0.010
-0.016
-0.011
-0.199
-0.186
-0.071
-0.112
-<0.001
-0.015
-0.002
-0.012
-0.001
-0.584
-0.296
-0.091
-
-300
-300
-2000
-10
-<1
-1000
-40
-2000
-300
-400
-100
-40
-5
-400
-5
-1000
-2
-1000
-1000
-300
-
-0.6
-0.8
-1.6
-0.1
-<0.1
-1.8
-0.2
-1.6
-1
-0.6
-0.2
-0.1
-<0.1
-0.4
-0.1
-1.6
-<0.1
-1.9
-1.5
-0.5
-
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+00
-1.E+01
-1.E+01
-1.E+00
-1.E-01
-1.E+03
-1.E+00
-1.E+03
-1.E+02
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E+01
-1.E+00
-1.E+04
-1.E+02
-1.E+03
-1.E+02
-1.E+00
-1.E+01
-1.E+01
-1.E+01
-
-3.00E+04
-1.00E+04
-4.00E+05
-3.00E+05
-2.00E+04
-5.00E+03
-3.00E+04
-5.00E+03
-5.00E+03
-2.00E+03
-7.00E+03
-1.00E+03
-2.00E+06
-1.00E+04
-4.00E+05
-1.00E+04
-3.00E+05
-8.00E+04
-2.00E+04
-6.00E+03
-1.00E+06
-6.00E+03
-6.00E+04
-1.00E+04
-2.00E+02
-2.00E+05
-4.00E+04
-3.00E+04
-
-3
-→ Re-187
-10 → Re-188
-10 → W-177 [6]
-3
-→ W-178
-10 → W-181
-10
-3
-300
-10
-10 → Re-184 [6]
-3
-100 → Re-186
-1000
-3
-30 → Re-188
-3
-→ Os-189m
-10
-10 → Re-181 [6]
-30 → Re-182-1 [6]
-100
-1000
-10
-100 → Os-191
-3
-100 → Ir-194
-3
-→ Os-182
-3
-10 → Os-185 [6]
 
 W-187
 W-188
@@ -14593,31 +14609,279 @@ Ir-185
 
 99
 
-ec, β+ / ph
-ec, β+ / ph
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+1.00E-09
+1.50E-09
+1.50E-09
+2.20E-09
+5.10E-12
+1.40E-09
+3.00E-11
+7.80E-10
+1.70E-11
+8.90E-11
+5.60E-10
+5.10E-10
+1.80E-11
+5.70E-10
+9.60E-11
+8.10E-10
+2.40E-09
+4.80E-11
+1.70E-10
+2.60E-10
+
+1.80E-09
+4.80E-09
+1.20E-09
+7.90E-09
+4.60E-12
+7.40E-10
+2.00E-11
+6.00E-10
+2.50E-11
+1.00E-10
+5.20E-10
+1.40E-09
+7.90E-12
+1.50E-09
+1.40E-10
+6.80E-10
+4.20E-08
+4.00E-11
+1.90E-10
+2.60E-10
+
+ec,  / ph
+ec,  / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 ec / ph
-ec, β+ / ph
+ec,  / ph
 it, ec / ph
-β−, ec / ph
+, ec / ph
 it / ph
-β−
-β− / ph
+
+ / ph
 it / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
 ec / ph
 ec / ph
 it / ph
-β− / ph
+ / ph
 it / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+7.10E-10
+2.30E-09
+2.20E-11
+2.50E-11
+4.20E-10
+1.40E-09
+2.70E-10
+
+3.30E-10
+8.40E-10
+2.20E-11
+2.40E-11
+3.70E-10
+1.70E-09
+3.00E-10
+
+5
+
+4
+
+eing
+Sv/Bq
+
+ / ph
+ / ph
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+0.138
+0.063
+0.004
+0.004
+<0.001
+0.010
+0.016
+0.011
+0.199
+0.186
+0.071
+0.112
+<0.001
+0.015
+0.002
+0.012
+0.001
+0.584
+0.296
+0.091
+
+0.075
+<0.001
+0.100
+0.256
+0.124
+0.177
+0.282
+
+6
+
+300
+300
+2000
+10
+<1
+1000
+40
+2000
+300
+400
+100
+40
+5
+400
+5
+1000
+2
+1000
+1000
+300
+
+2000
+1000
+300
+700
+500
+80
+900
+
+7
+
+0.6
+0.8
+1.6
+0.1
+<0.1
+1.8
+0.2
+1.6
+1
+0.6
+0.2
+0.1
+<0.1
+0.4
+0.1
+1.6
+<0.1
+1.9
+1.5
+0.5
+
+1.6
+1
+0.8
+1.6
+0.6
+0.6
+1.7
+
+8
+
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+00
+1.E+01
+1.E+01
+1.E+00
+1.E-01
+1.E+03
+1.E+00
+1.E+03
+1.E+02
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E+01
+1.E+00
+1.E+04
+1.E+02
+1.E+03
+1.E+02
+1.E+00
+1.E+01
+1.E+01
+1.E+01
+
+9
+
+10
+
+3.00E+04
+1.00E+04
+4.00E+05
+3.00E+05
+2.00E+04
+5.00E+03
+3.00E+04
+5.00E+03
+5.00E+03
+2.00E+03
+7.00E+03
+1.00E+03
+2.00E+06
+1.00E+04
+4.00E+05
+1.00E+04
+3.00E+05
+8.00E+04
+2.00E+04
+6.00E+03
+1.00E+06
+6.00E+03
+6.00E+04
+1.00E+04
+2.00E+02
+2.00E+05
+4.00E+04
+3.00E+04
+
+11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
 
 2.00E+07
 [2] 6.00E+06
@@ -14648,96 +14912,64 @@ ec, β+ / ph
 [1] 3.00E+07
 [1] 2.00E+07
 
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
 Clearance limit
-
-Licensing limit Guidance values
-
-Radionuclide
-
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+3
+ Re-187
+10  Re-188
+10  W-177 [6]
+3
+ W-178
+10  W-181
+10
+3
+300
+10
+10  Re-184 [6]
+3
+100  Re-186
+1000
+3
+30  Re-188
+3
+ Os-189m
+10
+10  Re-181 [6]
+30  Re-182-1 [6]
+100
+1000
+10
+100  Os-191
+3
+100  Ir-194
+3
+ Os-182
+3
+10  Os-185 [6]
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Ir-186
-Ir-186m
-Ir-187
-Ir-188
-Ir-189
-Ir-190
-Ir-190m
-Ir-190n
-Ir-192
-Ir-192n
-Ir-193m
-Ir-194
-Ir-194m
-Ir-195
-Ir-195m
-Pt-186
 
 16.64 h
 1.92 h
@@ -14756,27 +14988,101 @@ Pt-186
 3.8 h
 2.08 h
 
-ec, β+ / ph
-ec, β+, it / ph
-ec, β+ / ph
-ec, β+ / ph
+10.2 d
+10.87 h
+6.50 E11 a
+2.802 d
+50 a
+4.33 d
+4.02 d
+19.8915 h
+95.41 min
+30.80 min
+12.5 h
 
-5.00E-10
-7.10E-11
+1
+
+Ir-186
+Ir-186m
+Ir-187
+Ir-188
+Ir-189
+Ir-190
+Ir-190m
+Ir-190n
+Ir-192
+Ir-192n
+Ir-193m
+Ir-194
+Ir-194m
+Ir-195
+Ir-195m
+Pt-186
+
+Pt-188
+Pt-189
+Pt-190
+Pt-191
+Pt-193
+Pt-193m
+Pt-195m
+Pt-197
+Pt-197m
+Pt-199
+Pt-200
+
+100
+
+Half-life
+
+Radionuclide
+
+7.60E-10
 1.20E-10
-6.20E-10
-4.60E-10
-2.50E-09
-1.10E-11
-1.40E-10
-4.90E-09
-1.90E-08
-1.00E-09
-7.50E-10
-8.20E-09
-1.00E-10
-2.40E-10
-6.60E-11
+3.40E-10
+3.10E-11
+4.50E-10
+6.30E-10
+4.00E-10
+8.40E-11
+3.90E-11
+1.20E-09
+
+6.30E-10
+7.30E-11
+1.90E-10
+2.70E-11
+2.10E-10
+3.10E-10
+1.60E-10
+4.30E-11
+2.20E-11
+4.00E-10
+
+ec,  / ph
+ec,  / ph
+
+ec / ph
+ec / ph
+it / ph
+it / ph
+ / ph
+it,  / ph
+ / ph
+ / ph
+
+ec / ph
+ec / ph
+it / ph
+ec, it / ph
+, ec / ph
+it / ph
+it / ph
+ / ph
+ / ph
+ / ph
+, it / ph
+ec,  / ph
 
 4.90E-10
 6.10E-11
@@ -14795,176 +15101,46 @@ ec, β+ / ph
 2.10E-10
 9.30E-11
 
-0.243
-0.152
-0.059
-0.223
-0.016
-0.228
-<0.001
-0.247
-0.131
-0.025
-
-1000
-900
-100
-500
-50
-800
-5
-900
-2000
-2
-
-1
-0.9
-0.1
-0.5
-0.1
-1.3
-<0.1
-0.9
-1.6
-<0.1
-
-0.017
-0.367
-0.012
-0.073
-0.115
-
-1000
-1000
-1000
-2000
-20
-
-1.6
-1.5
-1.7
-2.6
-0.1
-
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+02
-1.E+00
-1.E+04
-1.E+01
-1.E+00
-1.E+02
-1.E+04
-1.E+02
-1.E+01
-1.E+02
-1.E+02
-1.E+01
-
-[1] 1.00E+07
-[1] 7.00E+07
-4.00E+07
-[1] 8.00E+06
-[2] 1.00E+07
-[2] 2.00E+06
-[1] 5.00E+08
-[1] 4.00E+07
-1.00E+06
-[1] 3.00E+05
-5.00E+06
-7.00E+06
-[2] 6.00E+05
-[1] 5.00E+07
-[1] 2.00E+07
-[1] 8.00E+07
-
-2.00E+04
-1.00E+05
-7.00E+04
-1.00E+04
-2.00E+04
-3.00E+03
-8.00E+05
-6.00E+04
-2.00E+03
-4.00E+02
-8.00E+03
-1.00E+04
-1.00E+03
-8.00E+04
-3.00E+04
-1.00E+05
-
-Pt-188
-Pt-189
-Pt-190
-Pt-191
-Pt-193
-Pt-193m
-Pt-195m
-Pt-197
-Pt-197m
-Pt-199
-Pt-200
-
-10.2 d
-10.87 h
-6.50 E11 a
-2.802 d
-50 a
-4.33 d
-4.02 d
-19.8915 h
-95.41 min
-30.80 min
-12.5 h
-
-ec, α / ph
-ec, β+ / ph
-α
-ec / ph
-ec / ph
-it / ph
-it / ph
-β− / ph
-it, β− / ph
-β− / ph
-β− / ph
-
-6.30E-10
-7.30E-11
-
-7.60E-10
+5.00E-10
+7.10E-11
 1.20E-10
+6.20E-10
+4.60E-10
+2.50E-09
+1.10E-11
+1.40E-10
+4.90E-09
+1.90E-08
+1.00E-09
+7.50E-10
+8.20E-09
+1.00E-10
+2.40E-10
+6.60E-11
 
-0.035
-0.054
+5
 
-800
-200
+4
 
-0.8
-0.2
+eing
+Sv/Bq
 
-1.90E-10
-2.70E-11
-2.10E-10
-3.10E-10
-1.60E-10
-4.30E-11
-2.20E-11
-4.00E-10
+ec,  / ph
+ec, , it / ph
+ec,  / ph
+ec,  / ph
 
-3.40E-10
-3.10E-11
-4.50E-10
-6.30E-10
-4.00E-10
-8.40E-11
-3.90E-11
-1.20E-09
+einh
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
 
 0.053
 0.001
@@ -14984,6 +15160,49 @@ it, β− / ph
 1000
 1000
 
+800
+200
+
+1000
+1000
+1000
+2000
+20
+
+0.017
+0.367
+0.012
+0.073
+0.115
+0.035
+0.054
+
+1000
+900
+100
+500
+50
+800
+5
+900
+2000
+2
+
+7
+
+0.243
+0.152
+0.059
+0.223
+0.016
+0.228
+<0.001
+0.247
+0.131
+0.025
+
+6
+
 0.3
 <0.1
 1.8
@@ -14992,6 +15211,28 @@ it, β− / ph
 1.6
 1.7
 1.5
+
+0.8
+0.2
+
+1.6
+1.5
+1.7
+2.6
+0.1
+
+1
+0.9
+0.1
+0.5
+0.1
+1.3
+<0.1
+0.9
+1.6
+<0.1
+
+8
 
 1.E+01
 1.E+02
@@ -15004,6 +15245,27 @@ it, β− / ph
 1.E+02
 1.E+02
 1.E+02
+
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+02
+1.E+00
+1.E+04
+1.E+01
+1.E+00
+1.E+02
+1.E+04
+1.E+02
+1.E+01
+1.E+02
+1.E+02
+1.E+01
+
+9
+
+10
 
 [1] 8.00E+06
 7.00E+07
@@ -15029,143 +15291,108 @@ it, β− / ph
 4.00E+05
 2.00E+04
 
-10
-10
-100
-10
-100
-3
-1000 → Ir-190 [6]
-10 → Ir-190
-3
-1000 → Ir-192 [6]
-1000
-3
-3
-3
-3
-→ Ir-195
-100 → Ir-186-1 [6],
-Os-182
-10 → Ir-188 [6]
-30 → Ir-189
-30
-30
-1000
-3
-→ Pt-193
-3
-3
-3
-→ Pt-197
-3
-→ Au-199
-3
-→ Au-200
+2.00E+04
+1.00E+05
+7.00E+04
+1.00E+04
+2.00E+04
+3.00E+03
+8.00E+05
+6.00E+04
+2.00E+03
+4.00E+02
+8.00E+03
+1.00E+04
+1.00E+03
+8.00E+04
+3.00E+04
+1.00E+05
 
-100
+11
 
-ec / ph
-ec / ph
-it / ph
-ec, it / ph
-β−, ec / ph
-it / ph
-it / ph
-β− / ph
-β− / ph
-β− / ph
-β−, it / ph
-ec, α / ph
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 1.00E+07
+[1] 7.00E+07
+4.00E+07
+[1] 8.00E+06
+[2] 1.00E+07
+[2] 2.00E+06
+[1] 5.00E+08
+[1] 4.00E+07
+1.00E+06
+[1] 3.00E+05
+5.00E+06
+7.00E+06
+[2] 6.00E+05
+[1] 5.00E+07
+[1] 2.00E+07
+[1] 8.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10
+10
+100
+10
+100
+3
+1000  Ir-190 [6]
+10  Ir-190
+3
+1000  Ir-192 [6]
+1000
+3
+3
+3
+3
+ Ir-195
+100  Ir-186-1 [6],
+Os-182
+10  Ir-188 [6]
+30  Ir-189
+30
+30
+1000
+3
+ Pt-193
+3
+3
+3
+ Pt-197
+3
+ Au-199
+3
+ Au-200
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Au-193
-Au-194
-Au-195
-Au-196
-Au-198
-Au-198m
-Au-199
-Au-200
-Au-200m
-Au-201
-Hg-193
-Hg-193m
-Hg-194
-Hg-195
-Hg-195m
 
 17.65 h
 38.02 h
@@ -15183,53 +15410,104 @@ Hg-195m
 10.53 h
 41.6 h
 
+64.94 h
+23.8 h
+42.66 min
+46.612 d
+33.0 min
+32.8 min
+1.16 h
+2.84 h
+5.3 h
+1.87 h
+7.42 h
+26.1 h
+
+1
+
+Au-193
+Au-194
+Au-195
+Au-196
+Au-198
+Au-198m
+Au-199
+Au-200
+Au-200m
+Au-201
+Hg-193
+Hg-193m
+Hg-194
+Hg-195
+Hg-195m
+
+Hg-197
+Hg-197m
+Hg-199m
+Hg-203
+Tl-194
+Tl-194m
+Tl-195
+Tl-197
+Tl-198
+Tl-198m
+Tl-199
+Tl-200
+
+101
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
 ec / ph
-ec, β+ / ph
-ec / ph
-ec, β− / ph
-β− / ph
+it, ec / ph
 it / ph
-β− / ph
-β− / ph
-β−, it / ph
-β− / ph
-ec, β+ / ph
-ec, β+, it / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec, , it / ph
+ec,  / ph
+ec,  / ph
+
 ec / ph
-ec, β+ / ph
-it, ec, β+ / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ / ph
+it / ph
+ / ph
+ / ph
+, it / ph
+ / ph
+ec,  / ph
+ec, , it / ph
+ec / ph
+ec,  / ph
+it, ec,  / ph
 
-1.60E-10
-3.80E-10
-1.20E-09
+3
 
-1.30E-10
-4.20E-10
-2.50E-10
+Type of decay/
+radiation
 
-0.029
-0.157
-0.017
-
-400
-200
-40
-
-0.5
-0.2
-0.2
-
-1.10E-09
-2.00E-09
-7.60E-10
-5.60E-11
-1.00E-09
-2.90E-11
-1.00E-10
-3.80E-10
-1.90E-08
-9.20E-11
-6.50E-10
+2.30E-10
+4.70E-10
+3.10E-11
+1.90E-09
+8.10E-12
+4.00E-11
+2.70E-11
+2.30E-11
+7.30E-11
+5.40E-11
+2.60E-11
+2.00E-10
 
 1.00E-09
 1.30E-09
@@ -15243,6 +15521,63 @@ it, ec, β+ / ph
 9.70E-11
 5.60E-10
 
+1.10E-09
+2.00E-09
+7.60E-10
+5.60E-11
+1.00E-09
+2.90E-11
+1.00E-10
+3.80E-10
+1.90E-08
+9.20E-11
+6.50E-10
+2.80E-10
+6.60E-10
+5.20E-11
+1.90E-09
+8.90E-12
+3.60E-11
+3.00E-11
+2.70E-11
+1.20E-10
+7.30E-11
+3.70E-11
+2.50E-10
+
+1.30E-10
+4.20E-10
+2.50E-10
+
+5
+
+eing
+Sv/Bq
+
+1.60E-10
+3.80E-10
+1.20E-09
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+0.014
+0.017
+0.032
+0.039
+0.125
+0.368
+0.159
+0.065
+0.280
+0.188
+0.042
+0.198
+
 0.065
 0.094
 0.015
@@ -15254,6 +15589,25 @@ it, ec, β+ / ph
 0.001
 0.034
 0.037
+
+0.029
+0.157
+0.017
+
+6
+
+20
+3000
+2000
+800
+90
+700
+200
+300
+100
+2000
+600
+100
 
 1000
 3000
@@ -15267,6 +15621,25 @@ it, ec, β+ / ph
 60
 1000
 
+400
+200
+40
+
+7
+
+0.1
+2.7
+2.3
+0.9
+0.1
+1.3
+0.3
+0.3
+0.2
+1.5
+0.5
+0.2
+
 1.6
 3.9
 1.5
@@ -15278,6 +15651,25 @@ it, ec, β+ / ph
 <0.1
 0.1
 1.3
+
+0.5
+0.2
+0.2
+
+8
+
+1.E+02
+1.E+02
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+02
+1.E+01
 
 1.E+02
 1.E+01
@@ -15295,154 +15687,9 @@ it, ec, β+ / ph
 1.E+02
 1.E+02
 
-3.00E+07
-1.00E+07
-4.00E+06
-1.00E+07
-5.00E+06
-3.00E+06
-7.00E+06
-[1] 9.00E+07
-[1] 5.00E+06
-[1] 2.00E+08
-[1] 5.00E+07
-[1] 1.00E+07
-[2] 3.00E+05
-5.00E+07
-[2] 8.00E+06
+9
 
-5.00E+04
-2.00E+04
-7.00E+03
-2.00E+04
-8.00E+03
-4.00E+03
-1.00E+04
-1.00E+05
-8.00E+03
-3.00E+05
-8.00E+04
-2.00E+04
-4.00E+02
-9.00E+04
-1.00E+04
-
-Hg-197
-Hg-197m
-Hg-199m
-Hg-203
-Tl-194
-Tl-194m
-Tl-195
-Tl-197
-Tl-198
-Tl-198m
-Tl-199
-Tl-200
-
-64.94 h
-23.8 h
-42.66 min
-46.612 d
-33.0 min
-32.8 min
-1.16 h
-2.84 h
-5.3 h
-1.87 h
-7.42 h
-26.1 h
-
-ec / ph
-it, ec / ph
-it / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+, it / ph
-ec, β+ / ph
-ec, β+ / ph
-
-2.80E-10
-6.60E-10
-5.20E-11
-1.90E-09
-8.90E-12
-3.60E-11
-3.00E-11
-2.70E-11
-1.20E-10
-7.30E-11
-3.70E-11
-2.50E-10
-
-2.30E-10
-4.70E-10
-3.10E-11
-1.90E-09
-8.10E-12
-4.00E-11
-2.70E-11
-2.30E-11
-7.30E-11
-5.40E-11
-2.60E-11
-2.00E-10
-
-0.014
-0.017
-0.032
-0.039
-0.125
-0.368
-0.159
-0.065
-0.280
-0.188
-0.042
-0.198
-
-20
-3000
-2000
-800
-90
-700
-200
-300
-100
-2000
-600
-100
-
-0.1
-2.7
-2.3
-0.9
-0.1
-1.3
-0.3
-0.3
-0.2
-1.5
-0.5
-0.2
-
-1.E+02
-1.E+02
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-1.E+01
-1.E+01
-1.E+02
-1.E+01
+10
 
 2.00E+07
 8.00E+06
@@ -15470,129 +15717,108 @@ ec, β+ / ph
 2.00E+05
 3.00E+04
 
-10 → Pt-193
-30
-30
-1000
-3
-1
-→ Au-198
-3
-3
-3
-→ Au-200
-3
-3
-→ Au-193
-10 → Hg-193
-3
-→ Au-194 [6]
-100 → Au-195
-3
-→ Hg-195, Au195
-100
-3
-→ Hg-197
-3
-10
-100 → Hg-194
-3
-→ Hg-194
-30 → Hg-195
-30 → Hg-197
-30
-3
-→ Tl-198 [6]
-10
-30
+5.00E+04
+2.00E+04
+7.00E+03
+2.00E+04
+8.00E+03
+4.00E+03
+1.00E+04
+1.00E+05
+8.00E+03
+3.00E+05
+8.00E+04
+2.00E+04
+4.00E+02
+9.00E+04
+1.00E+04
 
-101
+11
 
-814.501
-
-Protection of the Ecological Balance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+3.00E+07
+1.00E+07
+4.00E+06
+1.00E+07
+5.00E+06
+3.00E+06
+7.00E+06
+[1] 9.00E+07
+[1] 5.00E+06
+[1] 2.00E+08
+[1] 5.00E+07
+[1] 1.00E+07
+[2] 3.00E+05
+5.00E+07
+[2] 8.00E+06
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10  Pt-193
+30
+30
+1000
+3
+1
+ Au-198
+3
+3
+3
+ Au-200
+3
+3
+ Au-193
+10  Hg-193
+3
+ Au-194 [6]
+100  Au-195
+3
+ Hg-195, Au195
+100
+3
+ Hg-197
+3
+10
+100  Hg-194
+3
+ Hg-194
+30  Hg-195
+30  Hg-197
+30
+3
+ Tl-198 [6]
+10
+30
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-Tl-201
-Tl-202
-Tl-204
-Tl-209
-Pb-195m
-Pb-198
-Pb-199
-Pb-200
-Pb-201
-Pb-202
-Pb-202m
 
 72.912 h
 12.23 d
@@ -15605,143 +15831,6 @@ Pb-202m
 9.33 h
 5.25 E4 a
 3.53 h
-
-ec / ph
-ec / ph
-β−, ec / ph
-β− / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec / ph
-ec, β+ / ph
-ec, α / ph
-it, ec / ph
-
-7.60E-11
-3.10E-10
-6.20E-10
-
-9.50E-11
-4.50E-10
-1.30E-09
-
-0.2
-0.1
-1.4
-1.9
-1.9
-0.6
-0.3
-1
-0.3
-<0.1
-1
-
-7.00E+07
-2.00E+07
-8.00E+06
-
-1.00E+05
-3.00E+04
-1.00E+04
-
-2.90E-11
-1.00E-10
-5.40E-11
-4.00E-10
-1.60E-10
-8.70E-09
-1.30E-10
-
-100
-60
-1000
-1000
-600
-600
-200
-1000
-300
-4
-900
-
-1.E+02
-1.E+01
-1.E+00
-
-3.00E-11
-8.70E-11
-4.80E-11
-2.60E-10
-1.20E-10
-1.40E-08
-1.20E-10
-
-0.018
-0.077
-<0.001
-0.296
-0.254
-0.073
-0.218
-0.037
-0.120
-0.001
-0.310
-
-1.E+01
-1.E+02
-1.E+01
-1.E+01
-1.E+01
-1.E-01
-1.E+01
-
-[1] 2.00E+08
-[1] 6.00E+07
-[1] 1.00E+08
-2.00E+07
-4.00E+07
-[2] 4.00E+05
-[1] 4.00E+07
-
-3.00E+05
-1.00E+05
-2.00E+05
-3.00E+04
-7.00E+04
-6.00E+02
-7.00E+04
-
-30
-100
-3
-3
-3
-10
-30
-10
-30
-30
-10
-
-Pb-203
-Pb-205
-Pb-209
-Pb-210
-Pb-211 / Bi-211
-Pb-212
-Pb-214
-Bi-200
-Bi-201
-Bi-202
-Bi-203
-Bi-205
-Bi-206
-Bi-207
-Bi-208
-Bi-210
 
 51.873 h
 1.53 E7 a
@@ -15760,37 +15849,78 @@ Bi-210
 3.68 E5 a
 5.013 d
 
-ec / ph
-ec / ph
-β−
-β−, α / ph
-β−, α / ph
-β− / ph
-β− / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec, β+ / ph
-ec / ph
-β−, α
+1
 
-1.60E-10
-4.10E-10
-3.20E-11
-1.10E-06
-5.60E-09
-3.30E-08
-4.80E-09
-5.60E-11
-1.10E-10
-1.00E-10
-4.50E-10
-1.00E-09
-2.10E-09
-3.20E-09
+Tl-201
+Tl-202
+Tl-204
+Tl-209
+Pb-195m
+Pb-198
+Pb-199
+Pb-200
+Pb-201
+Pb-202
+Pb-202m
+
+Pb-203
+Pb-205
+Pb-209
+Pb-210
+Pb-211 / Bi-211
+Pb-212
+Pb-214
+Bi-200
+Bi-201
+Bi-202
+Bi-203
+Bi-205
+Bi-206
+Bi-207
+Bi-208
+Bi-210
+
+102
+
+Half-life
+
+Radionuclide
+
+ec / ph
+ec / ph
+
+,  / ph
+,  / ph
+ / ph
+ / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec / ph
+, 
+
+ec / ph
+ec / ph
+, ec / ph
+ / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec / ph
+ec,  / ph
+ec,  / ph
+it, ec / ph
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
 
 2.40E-10
 2.80E-10
@@ -15806,6 +15936,61 @@ ec / ph
 9.00E-10
 1.90E-09
 1.30E-09
+1.30E-09
+
+6.00E-08
+
+2.90E-11
+1.00E-10
+5.40E-11
+4.00E-10
+1.60E-10
+8.70E-09
+1.30E-10
+
+3.00E-11
+8.70E-11
+4.80E-11
+2.60E-10
+1.20E-10
+1.40E-08
+1.20E-10
+1.60E-10
+4.10E-10
+3.20E-11
+1.10E-06
+5.60E-09
+3.30E-08
+4.80E-09
+5.60E-11
+1.10E-10
+1.00E-10
+4.50E-10
+1.00E-09
+2.10E-09
+3.20E-09
+
+9.50E-11
+4.50E-10
+1.30E-09
+
+5
+
+eing
+Sv/Bq
+
+7.60E-11
+3.10E-10
+6.20E-10
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+<0.001
 
 0.054
 0.001
@@ -15822,6 +16007,22 @@ ec / ph
 0.487
 0.233
 
+0.018
+0.077
+<0.001
+0.296
+0.254
+0.073
+0.218
+0.037
+0.120
+0.001
+0.310
+
+6
+
+1000
+
 500
 4
 1000
@@ -15836,6 +16037,22 @@ ec / ph
 100
 600
 100
+
+100
+60
+1000
+1000
+600
+600
+200
+1000
+300
+4
+900
+
+7
+
+1.6
 
 0.4
 <0.1
@@ -15852,15 +16069,19 @@ ec / ph
 1
 0.3
 
-6.00E-08
+0.2
+0.1
+1.4
+1.9
+1.9
+0.6
+0.3
+1
+0.3
+<0.1
+1
 
-1.30E-09
-
-<0.001
-
-1000
-
-1.6
+8
 
 1.E+01
 1.E+01
@@ -15878,6 +16099,26 @@ ec / ph
 1.E-01
 1.E-02
 1.E+03
+
+1.E+01
+1.E+02
+1.E+01
+1.E+01
+1.E+01
+1.E-01
+1.E+01
+
+1.E+02
+1.E+01
+1.E+00
+
+9
+
+7.00E+07
+2.00E+07
+8.00E+06
+
+10
 
 3.00E+07
 1.00E+07
@@ -15913,392 +16154,120 @@ ec / ph
 2.00E+03
 1.00E+02
 
-10
-1000
-3
-0.3 → Bi-210
-3
-3
-→ Bi-212 [6]
-3
-→ Bi-214 [6]
-10 → Pb-200
-10 → Pb-201 [6]
-10 → Pb-202
-10 → Pb-203
-30 → Pb-205
-10
-30
-300
-3
-→ Po-210
+3.00E+05
+1.00E+05
+2.00E+05
+3.00E+04
+7.00E+04
+6.00E+02
+7.00E+04
 
-102
+1.00E+05
+3.00E+04
+1.00E+04
 
-→ Pb-204
-→ Pb-209
-→ Tl-195 [6]
-→ Tl-198 [6]
-→ Tl-199
-→ Tl-200 [6]
-→ Tl-201
-→ Tl-202
-→ Pb-202, Tl202
+11
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 2.00E+08
+[1] 6.00E+07
+[1] 1.00E+08
+2.00E+07
+4.00E+07
+[2] 4.00E+05
+[1] 4.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ Pb-204
+ Pb-209
+ Tl-195 [6]
+ Tl-198 [6]
+ Tl-199
+ Tl-200 [6]
+ Tl-201
+ Tl-202
+ Pb-202, Tl202
 
-CA
-Bq/m3
+13
+
+Unstable daughter
+nuclide
+
+10
+1000
+3
+0.3  Bi-210
+3
+3
+ Bi-212 [6]
+3
+ Bi-214 [6]
+10  Pb-200
+10  Pb-201 [6]
+10  Pb-202
+10  Pb-203
+30  Pb-205
+10
+30
+300
+3
+ Po-210
+
+30
+100
+3
+3
+3
+10
+30
+10
+30
+30
+10
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
+814.501
 
-1
+3.8235 d
 
-2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Bi-210m
-Bi-212 / Po-212,
-Tl-208
-Bi-213 / Po-213,
-Tl-209
-Bi-214
-
-3.04 E6 a
-60.55 min
-
-α / ph
-β−, α / ph
-
-2.10E-06
-3.90E-08
-
-1.50E-08
-2.60E-10
-
-→ Tl-206
-
-45.59 min
-
-β−, α / ph
-
-4.10E-08
-
-19.9 min
-
-β−, α / ph
-
-Po-203
-Po-205
-
-36.7 min
-1.66 h
-
-ec, β+, α / ph
-ec, β+, α / ph
-
-Po-206
-Po-207
-Po-208
-Po-209
-Po-210
-At-207
-
-8.8 d
-5.80 h
-2.898 a
-102 a
-138.376 d
-1.80 h
-
-ec, α / ph
-ec, β+, α / ph 1.50E-10
-α, ec
-α, ec / ph
-α
-2.20E-06
-ec, β+, α / ph 1.90E-09
-
-At-211
-
-7.214 h
-
-ec, α / ph
-
-Rn-220
-
-55.6 s
+14.2 min
+22.00 min
+11.43 d
 
 Rn-222
+
 Fr-222
 Fr-223
 Ra-223
 
 103
 
-7
+55.6 s
 
-8
+Rn-220
 
-9
-
-0.042
-0.180
-
-500
-1000
-
-0.4
-1.7
-
-1.E-01
-1.E+01
-
-[2] 2.00E+03
-[1] 1.00E+05
-
-4.00E+00
-2.00E+02
-
-10
-3
-
-2.00E-10
-
-0.027
-
-1000
-
-1.6
-
-1.E+02
-
-[1] 1.00E+05
-
-2.00E+02
-
-3
-
-2.10E-08
-
-1.10E-10
-
-0.239
-
-1000
-
-1.7
-
-1.E+01
-
-[1] 2.00E+05
-
-4.00E+02
-
-3
-
-6.10E-11
-8.90E-11
-
-5.20E-11
-5.90E-11
-
-0.245
-0.233
-
-1000
-200
-
-1
-0.3
-
-1.E+01
-1.E+01
-
-[1] 8.00E+07
-[1] 6.00E+07
-
-1.00E+05
-9.00E+04
-
-10
-30
-
-1.40E-10
-
-0.201
-
-200
-
-0.3
-
-2.40E-07
-2.30E-10
-
-<0.001
-0.198
-
-<1
-500
-
-<0.1
-0.5
-
-1.E+00
-1.E+01
-1.E+00
-1.E+00
-1.E+00
-1.E+01
-
-1.00E+04
-[1] 3.00E+07
-2.00E+03
-2.00E+03
-2.00E+03
-[1] 3.00E+06
-
-2.00E+01
-6.00E+04
-3.00E+00
-3.00E+00
-4.00E+00
-4.00E+03
-
-3
-30
-0.3
-0.3
-1
-10
-
-1.10E-08
-
-0.008
-
-3
-
-<0.1
-
-1.E+03
-
-[2] 5.00E+04
-
-8.00E+01
-
-30
-
-α / ph
-
-<0.001
-
-<1
-
-<0.1
-
-3.8235 d
-
-α / ph
-
-<0.001
-
-<1
-
-<0.1
-
-14.2 min
-22.00 min
-11.43 d
-
-β− / ph
-β−, α / ph
-
-0.001
-0.017
-0.024
-
-1000
-2000
-600
-
-1.6
-1.8
-0.5
-
-1.E+03
-1.E+02
-1.E+01
-
-[2] 2.00E+05
-[1] 4.00E+06
-[2] 9.00E+02
-
-4.00E+02
-6.00E+03
-1.00E+00
-
-3
-3
-3
-
-α / ph
-
-1.10E-07
+ / ph
 
 2.10E-08
 1.30E-09
@@ -16308,100 +16277,468 @@ Ra-223
 2.30E-09
 1.00E-07
 
-→ Po-214→
-Pb-210
-→ Bi-203 [6]
-→ Bi-205 [6],
-Pb-201
-→ Bi-206 [6]
-→ Bi-207 [6]
-→ Bi-208
-→ Pb-205
-→ Po-207 [6],
-Bi-203
-→ Po-211, Bi207 [6]
-→ Po-216→
-Pb-212
-→ Po-218→
-Pb-214
-→ Ra-222 etc.
-→ Ra-223
-→ Rn-219→
-Po-215→ Pb211
+0.001
+0.017
+0.024
 
-814.501
+<0.001
 
-Protection of the Ecological Balance
+ / ph
 
-Assessment quantities
+ / ph
+,  / ph
 
-Clearance limit
+<0.001
 
-Licensing limit Guidance values
+0.008
 
-Radionuclide
+ / ph
 
-Half-life
+1.10E-07
 
-Type of decay/
-radiation
+1.10E-08
 
-einh
-Sv/Bq
+7.214 h
 
-eing
-Sv/Bq
+At-211
 
-h10
-h0,07
-hc,0,07
-LL
-(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
-10 cm
-distance
+0.245
+0.233
 
-LA
-Bq
+ec,  / ph
 
-CA
-Bq/m3
+8.8 d
+5.80 h
+2.898 a
+102 a
+138.376 d
+1.80 h
 
-CS
-Bq/
-cm2
+Po-206
+Po-207
+Po-208
+Po-209
+Po-210
+At-207
 
-Unstable daughter
-nuclide
+5.20E-11
+5.90E-11
 
-1
+0.239
 
-2
+<0.001
+0.198
 
-3
+36.7 min
+1.66 h
 
-4
+Po-203
+Po-205
 
-5
+1.10E-10
+
+0.027
+
+2.40E-07
+2.30E-10
+
+6.10E-11
+8.90E-11
+
+ec, ,  / ph
+ec, ,  / ph
+
+19.9 min
+
+2.00E-10
+
+0.042
+0.180
+
+0.201
+
+2.10E-08
+
+,  / ph
 
 6
 
+1000
+2000
+600
+
+<1
+
+<1
+
+3
+
+<1
+500
+
+200
+
+1000
+200
+
+1000
+
+1000
+
+500
+1000
+
 7
 
+1.6
+1.8
+0.5
+
+<0.1
+
+<0.1
+
+<0.1
+
+<0.1
+0.5
+
+0.3
+
+1
+0.3
+
+1.7
+
+1.6
+
+0.4
+1.7
+
 8
+
+1.E+03
+1.E+02
+1.E+01
+
+1.E+03
+
+1.E+00
+1.E+01
+1.E+00
+1.E+00
+1.E+00
+1.E+01
+
+1.E+01
+1.E+01
+
+1.E+01
+
+1.E+02
+
+1.E-01
+1.E+01
 
 9
 
 10
 
+[2] 2.00E+05
+[1] 4.00E+06
+[2] 9.00E+02
+
+[2] 5.00E+04
+
+1.00E+04
+[1] 3.00E+07
+2.00E+03
+2.00E+03
+2.00E+03
+[1] 3.00E+06
+
+[1] 8.00E+07
+[1] 6.00E+07
+
+[1] 2.00E+05
+
+[1] 1.00E+05
+
+4.00E+02
+6.00E+03
+1.00E+00
+
+8.00E+01
+
+2.00E+01
+6.00E+04
+3.00E+00
+3.00E+00
+4.00E+00
+4.00E+03
+
+1.00E+05
+9.00E+04
+
+4.00E+02
+
+2.00E+02
+
+4.00E+00
+2.00E+02
+
 11
+
+CA
+Bq/m3
+
+Licensing limit Guidance values
+LA
+Bq
+
+[2] 2.00E+03
+[1] 1.00E+05
+
+Clearance limit
+h10
+h0,07
+hc,0,07
+LL
+(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
+GBq at 1 m GBq at (kBq/cm2)
+10 cm
+distance
+distance
+
+1.40E-10
+
+4.10E-08
+
+,  / ph
+
+45.59 min
+
+1.50E-08
+2.60E-10
+
+5
+
+eing
+Sv/Bq
+
+ec,  / ph
+ec, ,  / ph 1.50E-10
+, ec
+, ec / ph
+
+2.20E-06
+ec, ,  / ph 1.90E-09
+
+2.10E-06
+3.90E-08
+
+ / ph
+,  / ph
+
+3.04 E6 a
+60.55 min
+
+Bi-210m
+Bi-212 / Po-212,
+Tl-208
+Bi-213 / Po-213,
+Tl-209
+Bi-214
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+4
+
+2
+
+1
+
+Type of decay/
+radiation
+
+3
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+3
+3
+3
+
+30
+
+3
+30
+0.3
+0.3
+1
+10
+
+10
+30
+
+3
+
+3
+
+10
+3
 
 12
 
+CS
+Bq/
+cm2
+
+ Po-207 [6],
+Bi-203
+ Po-211, Bi207 [6]
+ Po-216
+Pb-212
+ Po-218
+Pb-214
+ Ra-222 etc.
+ Ra-223
+ Rn-219
+Po-215 Pb211
+
+ Po-214
+Pb-210
+ Bi-203 [6]
+ Bi-205 [6],
+Pb-201
+ Bi-206 [6]
+ Bi-207 [6]
+ Bi-208
+ Pb-205
+
+ Tl-206
+
 13
+
+Unstable daughter
+nuclide
+
+814.501
+
+2.40E-08
+1.00E-08
+1.10E-06
+4.30E-10
+3.60E-10
+8.90E-09
+7.00E-08
+4.80E-07
+2.10E-07
+3.40E-10
+2.20E-07
+3.40E-09
+4.50E-10
+7.80E-10
+
+ / ph
+6.50E-06
+, ec,  / ph 1.00E-06
+6.30E-04
+2.90E-08
+7.80E-08
+7.60E-06
+3.20E-05
+6.90E-05
+2.80E-05
+4.00E-10
+2.90E-05
+5.80E-09
+
+,  / ph
+
+ / ph
+
+, ec / ph
+9.70E-08
+ec, ,  / ph 5.10E-08
+
+10.0 d
+29.37 h
+
+21.772 a
+
+Ac-225
+Ac-226
+
+Ac-227
+
+104
+
+Pa-227
+Pa-228
+
+38.3 min
+22 h
+
+Ac-228
+6.15 h
+Th-226
+30.57 min  / ph
+Th-227
+18.68 d
+ / ph
+Th-228
+1.9116 a
+ / ph
+Th-229
+7.34 E3 a
+ / ph
+Th-230
+7.538 E4 a  / ph
+Th-231
+25.52 h
+ / ph
+Th-232
+1.405 E10 a  / ph
+Th-234 / Pa-234m 24.10 d
+ / ph
+Th (+ Töchter)
+
+8.40E-11
+6.70E-07
+7.00E-10
+
+2.10E-10
+1.70E-06
+9.90E-08
+
+ / ph
+ / ph
+ec,  / ph
+
+6.50E-08
+9.50E-08
+2.80E-07
+
+2.40E-06
+4.80E-06
+2.20E-06
+
+ / ph
+ / ph
+ / ph
+
+5
+
+eing
+Sv/Bq
 
 Ra-224
 3.66 d
@@ -16417,169 +16754,30 @@ Ra-228
 Ac-224
 2.78 h
 
-α / ph
-β− / ph
-α / ph
+einh
+Sv/Bq
 
-2.40E-06
-4.80E-06
-2.20E-06
+Assessment quantities
 
-6.50E-08
-9.50E-08
-2.80E-07
+4
 
-2.10E-10
-1.70E-06
-9.90E-08
+2
 
-8.40E-11
-6.70E-07
-7.00E-10
-
-30
-1000
-50
-5000
-2000
-<1
-100
-
-<0.1
-0.9
-<0.1
-5.2
-1.8
-<0.1
-0.2
-
-1.E+00
-1.E+01
-1.E-02
-1.E-02
-1.E+02
-1.E-01
-1.E+02
-
-[2] 2.00E+03
-1.00E+03
-[2] 2.00E+03
-2.00E+03
-[1] 2.00E+07
-[2] 3.00E+03
-[1] 5.00E+04
-
-3.00E+00
-2.00E+00
-4.00E+00
-4.00E+00
-4.00E+04
-5.00E+00
-8.00E+01
-
-3
-3
 1
-1
+
+Type of decay/
+radiation
+
 3
-0.3
-30
 
-→ Rn-220 etc.
-→ Ac-225
-→ Rn-222
+Half-life
 
-β− / ph
-β− / ph
-ec, α / ph
+Radionuclide
 
-0.002
+Protection of the Ecological Balance
+
 0.007
-0.001
-0.283
-0.038
-<0.001
-0.038
-
-Ac-225
-Ac-226
-
-10.0 d
-29.37 h
-
-α / ph
-6.50E-06
-β−, ec, α / ph 1.00E-06
-
-2.40E-08
-1.00E-08
-
-0.005
-0.024
-
-20
-1000
-
-0.1
-1.3
-
-1.E+01
-1.E+02
-
-[2] 8.00E+02
-[2] 5.00E+03
-
-1.00E+00
-8.00E+00
-
-10
-3
-
-Ac-227
-
-21.772 a
-
-β−, α / ph
-
-6.30E-04
-
-1.10E-06
-
-<0.001
-
-<1
-
-<0.1
-
-1.E-02
-
-[2] 8.00E+00
-
-1.00E-02
-
-0.1
-
-β− / ph
-
-2.90E-08
-7.80E-08
-7.60E-06
-3.20E-05
-6.90E-05
-2.80E-05
-4.00E-10
-2.90E-05
-5.80E-09
-
-4.30E-10
-3.60E-10
-8.90E-09
-7.00E-08
-4.80E-07
-2.10E-07
-3.40E-10
-2.20E-07
-3.40E-09
+0.168
 
 0.145
 0.002
@@ -16592,6 +16790,24 @@ Ac-227
 0.008
 0.355
 
+<0.001
+
+0.005
+0.024
+
+0.002
+0.007
+0.001
+0.283
+0.038
+<0.001
+0.038
+
+6
+
+5
+400
+
 2000
 100
 200
@@ -16602,6 +16818,24 @@ Ac-227
 3
 1000
 6000
+
+<1
+
+20
+1000
+
+30
+1000
+50
+5000
+2000
+<1
+100
+
+7
+
+<0.1
+0.9
 
 1.8
 0.3
@@ -16614,6 +16848,24 @@ Ac-227
 1.9
 5.4
 
+<0.1
+
+0.1
+1.3
+
+<0.1
+0.9
+<0.1
+5.2
+1.8
+<0.1
+0.2
+
+8
+
+1.E+01
+1.E+01
+
 1.E+01
 1.E+03
 1.E+01
@@ -16624,44 +16876,22 @@ Ac-227
 1.E-01
 1.E+02
 
-3.00E+02
-1.00E+02
-1.00E+00
-3.00E-01
-1.00E-01
-3.00E-01
-2.00E+04
-3.00E-01
-1.00E+03
-
-3
-30
-10
-3
-0.3
-1
-10
-1
-3
-
-α, ec / ph
-9.70E-08
-ec, β+, α / ph 5.10E-08
-
-4.50E-10
-7.80E-10
-
-0.007
-0.168
-
-5
-400
-
-<0.1
-0.9
+1.E-02
 
 1.E+01
+1.E+02
+
+1.E+00
 1.E+01
+1.E-02
+1.E-02
+1.E+02
+1.E-01
+1.E+02
+
+9
+
+10
 
 [1] 2.00E+05
 [1] 6.00E+04
@@ -16677,133 +16907,127 @@ ec, β+, α / ph 5.10E-08
 [1] 5.00E+04
 1.00E+05
 
+[2] 8.00E+00
+
+[2] 8.00E+02
+[2] 5.00E+03
+
 9.00E+01
 2.00E+02
 
-300 → Ac-223
-10 → Th-228, Ac224
+3.00E+02
+1.00E+02
+1.00E+00
+3.00E-01
+1.00E-01
+3.00E-01
+2.00E+04
+3.00E-01
+1.00E+03
 
-Ac-228
-6.15 h
-Th-226
-30.57 min α / ph
-Th-227
-18.68 d
-α / ph
-Th-228
-1.9116 a
-α / ph
-Th-229
-7.34 E3 a α / ph
-Th-230
-7.538 E4 a α / ph
-Th-231
-25.52 h
-β− / ph
-Th-232
-1.405 E10 a α / ph
-Th-234 / Pa-234m 24.10 d
-β− / ph
-Th (+ Töchter)
-Pa-227
-Pa-228
+1.00E-02
 
-104
+1.00E+00
+8.00E+00
 
-38.3 min
-22 h
+3.00E+00
+2.00E+00
+4.00E+00
+4.00E+00
+4.00E+04
+5.00E+00
+8.00E+01
 
-→ Ac-227
-→ Ac-228
-→ Ra-224, Fr220 etc.
-→ Fr-221 etc.
-→ Th-226, Ra226, Fr-222
-→ Th-227, Fr223
-→ Th-228
-→ Ra-222 etc.
-→ Ra-223
-→ Ra-224
-→ Ra-225
-→ Ra-226
-→ Pa-231
-→ Ra-228
-→ Pa-234
+11
 
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[2] 2.00E+03
+1.00E+03
+[2] 2.00E+03
+2.00E+03
+[1] 2.00E+07
+[2] 3.00E+03
+[1] 5.00E+04
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ Ac-227
+ Ac-228
+ Ra-224, Fr220 etc.
+ Fr-221 etc.
+ Th-226, Ra226, Fr-222
+ Th-227, Fr223
+ Th-228
+ Ra-222 etc.
+ Ra-223
+ Ra-224
+ Ra-225
+ Ra-226
+ Pa-231
+ Ra-228
+ Pa-234
 
-CA
-Bq/m3
+ Rn-220 etc.
+ Ac-225
+ Rn-222
+
+13
+
+Unstable daughter
+nuclide
+
+300  Ac-223
+10  Th-228, Ac224
+
+3
+30
+10
+3
+0.3
+1
+10
+1
+3
+
+0.1
+
+10
+3
+
+3
+3
+1
+1
+3
+0.3
+30
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-13
-
-Pa-230
-
 17.4 d
-
-ec, β−, α / ph 5.70E-07
-
-9.20E-10
-
-Pa-231
-Pa-232
-Pa-233
-Pa-234
-U-230
-U-231
 
 3.276 E4 a
 1.31 d
@@ -16812,19 +17036,33 @@ U-231
 20.8 d
 4.2 d
 
-α / ph
-β−, ec / ph
-β− / ph
-β− / ph
-α / ph
-ec, α / ph
+68.9 a
+1.592 E5 a
+2.455 E5 a
+7.04 E8 a
+2.342E7 a
+6.75 d
+4.468 E9 a
+23.45 min
+14.1 h
 
-8.90E-05
-6.80E-09
-3.20E-09
-5.80E-10
-1.20E-05
-4.00E-10
+14.7 min
+36.2 min
+4.4 d
+396.1 d
+
+1.54 E5 a
+
+1
+
+Pa-230
+
+Pa-231
+Pa-232
+Pa-233
+Pa-234
+U-230
+U-231
 
 U-232
 U-233
@@ -16837,121 +17075,26 @@ U-239
 U-240
 U (+ Töchter)
 
-68.9 a
-1.592 E5 a
-2.455 E5 a
-7.04 E8 a
-2.342E7 a
-6.75 d
-4.468 E9 a
-23.45 min
-14.1 h
-
-α / ph
-α / ph
-α / ph
-α / ph
-α / ph
-β− / ph
-α, fs / ph
-β− / ph
-β− / ph
-
 Np-232
 Np-233
 Np-234
 Np-235
 
-14.7 min
-36.2 min
-4.4 d
-396.1 d
-
-ec, β+ / ph
-ec, α / ph
-ec, β+ / ph
-ec, α / ph
-
 Np-236
-
-1.54 E5 a
 
 105
 
-7
+Half-life
 
-8
+Radionuclide
 
-9
+Radiological Protection. O
 
-10
-
-11
-
-12
-
-0.108
-
-200
-
-0.3
-
-1.E+01
-
-9.00E+03
-
-1.00E+01
-
-30
-
-7.10E-07
-7.20E-10
-8.70E-10
-5.10E-10
-5.50E-08
-2.80E-10
-
-0.020
-0.151
-0.041
-0.281
-0.003
-0.032
-
-40
-1000
-2000
-2000
-6
-10
-
-0.1
-1.3
-1.4
-2.9
-<0.1
-0.1
-
-1.E-02
-1.E+01
-1.E+01
-1.E+01
-1.E+01
-1.E+02
-
-6.00E+01
-7.00E+05
-2.00E+06
-9.00E+06
-[2] 4.00E+02
-1.00E+07
-
-9.00E-02
-1.00E+03
-3.00E+03
-1.00E+04
-7.00E-01
-2.00E+04
+9.70E-12
+2.20E-12
+8.10E-10
+5.30E-11
+1.70E-08
 
 2.60E-05
 6.90E-06
@@ -16962,6 +17105,27 @@ Np-236
 5.70E-06
 3.50E-11
 8.40E-10
+3.50E-11
+3.00E-12
+7.30E-10
+2.70E-10
+
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+, fs / ph
+ / ph
+ / ph
+
+ec,  / ph
+ec,  / ph
+ec,  / ph
+ec,  / ph
+
+ec, ,  / ph 2.00E-06
 
 3.30E-07
 5.00E-08
@@ -16972,6 +17136,57 @@ Np-236
 4.40E-08
 2.80E-11
 1.10E-09
+
+7.10E-07
+7.20E-10
+8.70E-10
+5.10E-10
+5.50E-08
+2.80E-10
+
+8.90E-05
+6.80E-09
+3.20E-09
+5.80E-10
+1.20E-05
+4.00E-10
+
+ / ph
+, ec / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+
+5
+
+eing
+Sv/Bq
+
+9.20E-10
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+ec, ,  / ph 5.70E-07
+
+3
+
+Type of decay/
+radiation
+
+6
+
+0.046
+
+0.199
+0.022
+0.219
+0.008
 
 0.002
 0.001
@@ -16984,6 +17199,22 @@ Np-236
 0.009
 0.296
 
+0.020
+0.151
+0.041
+0.281
+0.003
+0.032
+
+0.108
+
+1000
+
+400
+40
+80
+3
+
 6
 2
 3
@@ -16994,6 +17225,24 @@ Np-236
 1000
 1000
 6000
+
+40
+1000
+2000
+2000
+6
+10
+
+200
+
+7
+
+1.8
+
+0.6
+<0.1
+0.2
+<0.1
 
 <0.1
 <0.1
@@ -17006,6 +17255,24 @@ Np-236
 1
 7.1
 
+0.1
+1.3
+1.4
+2.9
+<0.1
+0.1
+
+0.3
+
+8
+
+1.E+00
+
+1.E+01
+1.E+02
+1.E+01
+1.E+03
+
 1.E-01
 1.E+00
 1.E+00
@@ -17016,45 +17283,22 @@ Np-236
 1.E+02
 1.E+02
 
-3.00E-01
-1.00E+00
-1.00E+00
-1.00E+00
-1.00E+00
-5.00E+03
-1.00E+00
-2.00E+05
-1.00E+04
-
-3.50E-11
-3.00E-12
-7.30E-10
-2.70E-10
-
-9.70E-12
-2.20E-12
-8.10E-10
-5.30E-11
-
-0.199
-0.022
-0.219
-0.008
-
-400
-40
-80
-3
-
-0.6
-<0.1
-0.2
-<0.1
-
+1.E-02
+1.E+01
+1.E+01
+1.E+01
 1.E+01
 1.E+02
+
 1.E+01
-1.E+03
+
+9
+
+9.00E+03
+
+10
+
+3.00E+03
 
 [2] 2.00E+02
 7.00E+02
@@ -17072,20 +17316,6 @@ Np-236
 7.00E+06
 2.00E+07
 
-ec, β−, α / ph 2.00E-06
-
-1.70E-08
-
-0.046
-
-1000
-
-1.8
-
-1.E+00
-
-3.00E+03
-
 4.00E+00
 
 2.00E+05
@@ -17093,115 +17323,104 @@ ec, β−, α / ph 2.00E-06
 1.00E+04
 3.00E+04
 
-→ Th-230, U230, Ac-226
-0.3 → Ac-227
-3
-→ U-232
-3
-→ U-233
-3
-→ U-234
-3
-→ Th-226
-100 → Pa-231, Th227
-1
-→ Th-228
-3
-→ Th-229
-3
-→ Th-230
-3
-→ Th-231
-3
-→ Th-232
-3
-→ Np-237
-10 → Th-234
-3
-→ Np-239
-10 → Np-240
-10 → U-232
-1000 → U-233
-30 → U-234
-1000 → U-235, Pa231
-3
-→ U-236, Pu236
+3.00E-01
+1.00E+00
+1.00E+00
+1.00E+00
+1.00E+00
+5.00E+03
+1.00E+00
+2.00E+05
+1.00E+04
 
-814.501
+9.00E-02
+1.00E+03
+3.00E+03
+1.00E+04
+7.00E-01
+2.00E+04
 
-Protection of the Ecological Balance
+1.00E+01
 
-Assessment quantities
+11
 
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+6.00E+01
+7.00E+05
+2.00E+06
+9.00E+06
+[2] 4.00E+02
+1.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+10  U-232
+1000  U-233
+30  U-234
+1000  U-235, Pa231
+3
+ U-236, Pu236
+
+ Th-230, U230, Ac-226
+0.3  Ac-227
+3
+ U-232
+3
+ U-233
+3
+ U-234
+3
+ Th-226
+100  Pa-231, Th227
+1
+ Th-228
+3
+ Th-229
+3
+ Th-230
+3
+ Th-231
+3
+ Th-232
+3
+ Np-237
+10  Th-234
+3
+ Np-239
+10  Np-240
+30
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-Np-236m
-
 22.5 h
-
-ec, β− / ph
-
-3.60E-09
-
-1.90E-10
-
-Np-237
-Np-238
-Np-239
-Np-240
-Np-240m
 
 2.144 E6 a
 2.117 d
@@ -17209,235 +17428,17 @@ Np-240m
 61.9 min
 7.22 min
 
-α / ph
-β− / ph
-β− / ph
-β− / ph
-β−, it / ph
-
-1.50E-05
-1.70E-09
-1.10E-09
-1.30E-10
-
-Pu-234
-
 8.8 h
-
-ec, α / ph
-
-Pu-235
 
 25.3 min
 
-Pu-236
-Pu-237
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-0.013
-
-600
-
-0.6
-
-1.E+02
-
-1.00E+06
-
-2.00E+03
-
-10
-
-1.10E-07
-9.10E-10
-8.00E-10
-8.20E-11
-
-0.018
-0.089
-0.039
-0.225
-0.060
-
-30
-1000
-2000
-3000
-1000
-
-0.1
-1.1
-2.3
-3.4
-1.6
-
-1.E+00
-1.E+01
-1.E+02
-1.E+01
-1.E+03
-
-[2] 3.00E+02
-3.00E+06
-5.00E+06
-[1] 4.00E+07
-
-6.00E-01
-5.00E+03
-8.00E+03
-6.00E+04
-
-3
-3
-3
-1
-3
-
-→ U-236, Pu236
-→ Pa-233
-→ Pu-238
-→ Pu-239
-→ Pu-240
-→ Pu-240
-
-1.80E-08
-
-1.60E-10
-
-0.018
-
-6
-
-<0.1
-
-1.E+02
-
-[1] 3.00E+05
-
-5.00E+02
-
-ec, α / ph
-
-2.60E-12
-
-2.10E-12
-
-0.026
-
-8
-
-<0.1
-
-1.E+02
-
-[1] 2.00E+09
-
-3.00E+06
-
 2.858 a
 45.2 d
-
-α, fs / ph
-ec, α / ph
-
-1.30E-05
-3.00E-10
-
-8.60E-08
-1.00E-10
-
-0.003
-0.018
-
-1
-6
-
-<0.1
-<0.1
-
-1.E+00
-1.E+02
-
-4.00E+02
-2.00E+07
-
-6.00E-01
-3.00E+04
-
-Pu-238
-Pu-239
-Pu-240
-Pu-241
 
 87.7 a
 2.411 E4 a
 6564 a
 14.35 a
-
-α, fs / ph
-α / ph
-α, fs / ph
-β−, a
-
-3.00E-05
-3.20E-05
-3.20E-05
-5.80E-07
-
-2.30E-07
-2.50E-07
-2.50E-07
-4.70E-09
-
-0.002
-0.001
-0.002
-<0.001
-
-<1
-<1
-<1
-<1
-
-<0.1
-<0.1
-<0.1
-<0.1
-
-1.E-01
-1.E-01
-1.E-01
-1.E+01
-
-2.00E+02
-[2] 2.00E+02
-2.00E+02
-9.00E+03
-
-3.00E-01
-3.00E-01
-3.00E-01
-1.00E+01
-
-Pu-242
-Pu-243
-Pu-244 [9]
-Pu-245
-Pu-246
-Am-237
 
 3.75 E5 a
 4.956 h
@@ -17446,19 +17447,92 @@ Am-237
 10.84 d
 73.0 min
 
-α, fs / ph
-β− / ph
-α, fs / ph
-β− / ph
-β− / ph
-ec, α / ph
+1
 
+Np-236m
+
+Np-237
+Np-238
+Np-239
+Np-240
+Np-240m
+
+Pu-234
+
+Pu-235
+
+Pu-236
+Pu-237
+
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+
+Pu-242
+Pu-243
+Pu-244 [9]
+Pu-245
+Pu-246
+Am-237
+
+106
+
+Half-life
+
+Radionuclide
+
+4
+
+3.60E-09
+1.50E-05
+1.70E-09
+1.10E-09
+1.30E-10
+1.80E-08
+2.60E-12
+1.30E-05
+3.00E-10
+3.00E-05
+3.20E-05
+3.20E-05
+5.80E-07
 3.10E-05
 1.10E-10
 3.00E-05
 6.50E-10
 7.00E-09
 3.60E-11
+
+ec,  / ph
+
+ / ph
+ / ph
+ / ph
+ / ph
+, it / ph
+
+ec,  / ph
+
+ec,  / ph
+
+, fs / ph
+ec,  / ph
+
+, fs / ph
+ / ph
+, fs / ph
+, a
+
+, fs / ph
+ / ph
+, fs / ph
+ / ph
+ / ph
+ec,  / ph
+
+einh
+Sv/Bq
 
 2.40E-07
 8.50E-11
@@ -17467,12 +17541,67 @@ ec, α / ph
 3.30E-09
 1.80E-11
 
+2.30E-07
+2.50E-07
+2.50E-07
+4.70E-09
+
+8.60E-08
+1.00E-10
+
+2.10E-12
+
+1.60E-10
+
+1.10E-07
+9.10E-10
+8.00E-10
+8.20E-11
+
+1.90E-10
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.003
+0.018
+
+0.026
+
+0.018
+
+0.018
+0.089
+0.039
+0.225
+0.060
+
+0.013
+
 0.002
 0.007
 0.053
 0.070
 0.034
 0.073
+
+0.002
+0.001
+0.002
+<0.001
+
+6
 
 <1
 1000
@@ -17481,6 +17610,28 @@ ec, α / ph
 700
 800
 
+<1
+<1
+<1
+<1
+
+1
+6
+
+8
+
+6
+
+30
+1000
+2000
+3000
+1000
+
+600
+
+7
+
 <0.1
 1.3
 0.1
@@ -17488,12 +17639,60 @@ ec, α / ph
 0.7
 0.7
 
+<0.1
+<0.1
+<0.1
+<0.1
+
+<0.1
+<0.1
+
+<0.1
+
+<0.1
+
+0.1
+1.1
+2.3
+3.4
+1.6
+
+0.6
+
+8
+
 1.E-01
 1.E+03
 1.E-01
 1.E+02
 1.E+01
 1.E+02
+
+1.E-01
+1.E-01
+1.E-01
+1.E+01
+
+1.E+00
+1.E+02
+
+1.E+02
+
+1.E+02
+
+1.E+00
+1.E+01
+1.E+02
+1.E+01
+1.E+03
+
+1.E+02
+
+9
+
+1.00E+06
+
+10
 
 2.00E+02
 5.00E+07
@@ -17502,6 +17701,18 @@ ec, α / ph
 [2] 7.00E+05
 [1] 1.00E+08
 
+2.00E+02
+[2] 2.00E+02
+2.00E+02
+9.00E+03
+
+4.00E+02
+2.00E+07
+
+[1] 2.00E+09
+
+[1] 3.00E+05
+
 3.00E-01
 8.00E+04
 3.00E-01
@@ -17509,271 +17720,113 @@ ec, α / ph
 1.00E+03
 2.00E+05
 
-1000 → Np-234, U230
-1000 → Np-235, U231
-3
-→ U-232
-1000 → Np-237, U233
-1
-→ U-234
-1
-→ U-235
-1
-→ U-236
-30 → Am-241, U237
-1
-→ U-238
-3
-→ Am-243
-1
-→ U-240
-3
-→ Am-245
-10 → Am-246
-10 → Pu-237, Np233
+3.00E-01
+3.00E-01
+3.00E-01
+1.00E+01
 
-106
+6.00E-01
+3.00E+04
 
-814.501
+3.00E+06
 
-Radiological Protection Ordinance
+5.00E+02
 
-Assessment quantities
+6.00E-01
+5.00E+03
+8.00E+03
+6.00E+04
 
-Clearance limit
+2.00E+03
+
+11
+
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[2] 3.00E+02
+3.00E+06
+5.00E+06
+[1] 4.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+ U-236, Pu236
+ Pa-233
+ Pu-238
+ Pu-239
+ Pu-240
+ Pu-240
 
-CA
-Bq/m3
+13
+
+Unstable daughter
+nuclide
+
+1000  Np-234, U230
+1000  Np-235, U231
+3
+ U-232
+1000  Np-237, U233
+1
+ U-234
+1
+ U-235
+1
+ U-236
+30  Am-241, U237
+1
+ U-238
+3
+ Am-243
+1
+ U-240
+3
+ Am-245
+10  Am-246
+10  Pu-237, Np233
+
+3
+3
+3
+1
+3
+
+10
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Am-238
-
 98 min
-
-ec, β+, α / ph
-
-6.60E-11
-
-3.20E-11
-
-Am-239
 
 11.9 h
 
-ec, α / ph
-
-2.90E-10
-
-Am-240
-
 50.8 h
-
-ec, α / ph
-
-Am-241
-Am-242
 
 432.2 a
 16.02 h
 
-Am-242m
-
-100 → Pu-238, Np234
-3
-→ Pu-239, Np235
-30 → Pu-240, Np236
-1
-→ Np-237
-3
-→ Cm-242, Pu242
-1
-→ Am-242,
-Np-238
-1
-→ Np-239
-3
-→ Cm-244
-3
-→ Cm-244
-3
-→ Cm-245
-1
-→ Cm-246
-3
-→ Cm-246
-1000 → Am-238,
-Pu-234
-30 → Pu-236
-10 → Am-241,
-Pu-237
-10 → Pu-238
-1
-→ Pu-239,
-Am-243
-3
-→ Pu-240
-1
-→ Pu-241
-1
-→ Pu-242
-
-7
-
-8
-
-9
-
-0.145
-
-60
-
-0.1
-
-1.E+01
-
-[1] 8.00E+07
-
-1.00E+05
-
-2.40E-10
-
-0.059
-
-1000
-
-1.4
-
-1.E+02
-
-[1] 2.00E+07
-
-3.00E+04
-
-5.90E-10
-
-5.80E-10
-
-0.171
-
-50
-
-0.3
-
-1.E+01
-
-8.00E+06
-
-1.00E+04
-
-α / ph
-β−, ec / ph
-
-2.70E-05
-1.20E-08
-
-2.00E-07
-3.00E-10
-
-0.019
-0.009
-
-6
-1000
-
-<0.1
-1.1
-
-1.E-01
-1.E+03
-
-2.00E+02
-4.00E+05
-
-3.00E-01
-7.00E+02
-
 141 a
-
-it, α / ph
-
-2.40E-05
-
-1.90E-07
-
-0.006
-
-2
-
-<0.1
-
-1.E-01
-
-[2] 2.00E+02
-
-3.00E-01
-
-Am-243
-Am-244
-Am-244m
-Am-245
-Am-246
-Am-246m
-Cm-238
 
 7.37 E3 a
 10.1 h
@@ -17783,14 +17836,63 @@ Cm-238
 25.0 min
 2.4 h
 
-α / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-β− / ph
-ec, α / ph
+27 d
+32.8 d
 
+162.8 d
+29.1 a
+
+18.10 a
+8.5 E3 a
+4.76 E3 a
+
+1
+
+Am-238
+
+Am-239
+
+Am-240
+
+Am-241
+Am-242
+
+Am-242m
+
+Am-243
+Am-244
+Am-244m
+Am-245
+Am-246
+Am-246m
+Cm-238
+
+Cm-240
+Cm-241
+
+Cm-242
+Cm-243
+
+Cm-244
+Cm-245
+Cm-246 [9]
+
+107
+
+Half-life
+
+Radionuclide
+
+Radiological Protection. O
+
+4
+
+6.60E-11
+2.90E-10
+5.90E-10
+2.70E-05
+1.20E-08
+2.40E-05
 2.70E-05
 1.50E-09
 6.20E-11
@@ -17798,6 +17900,55 @@ ec, α / ph
 1.10E-10
 3.80E-11
 4.80E-09
+2.30E-06
+2.60E-08
+3.70E-06
+2.00E-05
+1.70E-05
+2.70E-05
+2.70E-05
+
+ec, ,  / ph
+
+ec,  / ph
+
+ec,  / ph
+
+ / ph
+, ec / ph
+
+it,  / ph
+
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ / ph
+ec,  / ph
+
+, fs / ph
+ec,  / ph
+
+, fs / ph
+ec / ph
+
+, fs / ph
+, fs / ph
+, fs / ph
+
+einh
+Sv/Bq
+
+1.20E-07
+2.10E-07
+2.10E-07
+
+1.20E-08
+1.50E-07
+
+7.60E-09
+9.10E-10
 
 2.00E-07
 4.60E-10
@@ -17807,6 +17958,41 @@ ec, α / ph
 3.40E-11
 8.00E-11
 
+1.90E-07
+
+2.00E-07
+3.00E-10
+
+5.80E-10
+
+2.40E-10
+
+3.20E-11
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+6
+
+0.002
+0.028
+0.013
+
+0.002
+0.033
+
+0.003
+0.100
+
 0.014
 0.145
 0.002
@@ -17814,6 +18000,27 @@ ec, α / ph
 0.135
 0.154
 0.021
+
+0.006
+
+0.019
+0.009
+
+0.171
+
+0.059
+
+0.145
+
+<1
+400
+<1
+
+<1
+1000
+
+<1
+600
 
 2
 3000
@@ -17823,6 +18030,29 @@ ec, α / ph
 1000
 7
 
+2
+
+6
+1000
+
+50
+
+1000
+
+60
+
+7
+
+<0.1
+0.4
+<0.1
+
+<0.1
+1.1
+
+<0.1
+0.7
+
 <0.1
 2.9
 1.6
@@ -17830,6 +18060,29 @@ ec, α / ph
 4.5
 1.7
 <0.1
+
+<0.1
+
+<0.1
+1.1
+
+0.3
+
+1.4
+
+0.1
+
+8
+
+1.E+00
+1.E-01
+1.E-01
+
+1.E+01
+1.E+00
+
+1.E+02
+1.E+01
 
 1.E-01
 1.E+01
@@ -17839,6 +18092,31 @@ ec, α / ph
 1.E+01
 1.E+02
 
+1.E-01
+
+1.E-01
+1.E+03
+
+1.E+01
+
+1.E+02
+
+1.E+01
+
+9
+
+10
+
+3.00E+02
+2.00E+02
+2.00E+02
+
+1.00E+03
+3.00E+02
+
+2.00E+03
+2.00E+05
+
 [2] 2.00E+02
 3.00E+06
 [1] 8.00E+07
@@ -17846,6 +18124,25 @@ ec, α / ph
 [1] 5.00E+07
 [1] 1.00E+08
 [1] 1.00E+06
+
+[2] 2.00E+02
+
+2.00E+02
+4.00E+05
+
+8.00E+06
+
+[1] 2.00E+07
+
+5.00E-01
+3.00E-01
+3.00E-01
+
+2.00E+00
+4.00E-01
+
+4.00E+00
+3.00E+02
 
 3.00E-01
 6.00E+03
@@ -17855,245 +18152,103 @@ ec, α / ph
 2.00E+05
 2.00E+03
 
-Cm-240
-Cm-241
-
-27 d
-32.8 d
-
-α, fs / ph
-ec, α / ph
-
-2.30E-06
-2.60E-08
-
-7.60E-09
-9.10E-10
-
-0.003
-0.100
-
-<1
-600
-
-<0.1
-0.7
-
-1.E+02
-1.E+01
-
-2.00E+03
-2.00E+05
-
-4.00E+00
-3.00E+02
-
-Cm-242
-Cm-243
-
-162.8 d
-29.1 a
-
-α, fs / ph
-ec / ph
-
-3.70E-06
-2.00E-05
-
-1.20E-08
-1.50E-07
-
-0.002
-0.033
-
-<1
-1000
-
-<0.1
-1.1
-
-1.E+01
-1.E+00
-
-1.00E+03
-3.00E+02
-
-2.00E+00
-4.00E-01
-
-Cm-244
-Cm-245
-Cm-246 [9]
-
-18.10 a
-8.5 E3 a
-4.76 E3 a
-
-α, fs / ph
-α, fs / ph
-α, fs / ph
-
-1.70E-05
-2.70E-05
-2.70E-05
-
-1.20E-07
-2.10E-07
-2.10E-07
-
-0.002
-0.028
-0.013
-
-<1
-400
-<1
-
-<0.1
-0.4
-<0.1
-
-1.E+00
-1.E-01
-1.E-01
-
-3.00E+02
-2.00E+02
-2.00E+02
-
-5.00E-01
-3.00E-01
 3.00E-01
 
-107
+3.00E-01
+7.00E+02
 
-814.501
+1.00E+04
 
-Protection of the Ecological Balance
+3.00E+04
 
-Assessment quantities
+1.00E+05
 
-Clearance limit
+11
+
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[1] 8.00E+07
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
 h10
 h0,07
 hc,0,07
 LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-2
-GBq at 1 m GBq at
-(kBq/cm )
-distance
+GBq at 1 m GBq at (kBq/cm2)
 10 cm
 distance
+distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+100  Pu-238, Np234
+3
+ Pu-239, Np235
+30  Pu-240, Np236
+1
+ Np-237
+3
+ Cm-242, Pu242
+1
+ Am-242,
+Np-238
+1
+ Np-239
+3
+ Cm-244
+3
+ Cm-244
+3
+ Cm-245
+1
+ Cm-246
+3
+ Cm-246
+1000  Am-238,
+Pu-234
+30  Pu-236
+10  Am-241,
+Pu-237
+10  Pu-238
+1
+ Pu-239,
+Am-243
+3
+ Pu-240
+1
+ Pu-241
+1
+ Pu-242
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
-
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
-Cm-247
-Cm-248 [9]
-Cm-249
-Cm-250 [9]
 
 1.56 E7 a
 3.48 E5 a
 64.15 min
 8300 a
 
-α / ph
-α, fs / ph
-β− / ph
-α, β−, fs / ph
-
-2.50E-05
-9.50E-05
-5.10E-11
-5.40E-04
-
-1.90E-07
-7.70E-07
-3.10E-11
-4.40E-06
-
-1
-0.3
-3
-0.1
-
-Bk-245
-
 4.94 d
-
-ec, α / ph
-
-1.80E-09
-
-Bk-246
-Bk-247
-Bk-249
 
 1.80 d
 1.38 E3 a
 330 d
-
-ec / ph
-α / ph
-β−, α
-
-Bk-250
-Cf-244
-Cf-246
-Cf-248 [9]
-Cf-249
-Cf-250 [9]
-Cf-251
-Cf-252 [9]
-Cf-253
 
 3.212 h
 19.4 min
@@ -18105,115 +18260,66 @@ Cf-253
 2.645 a
 17.81 d
 
+60.5 d
+8.6 h
+33 h
+
+20.47 d
+275.7 d
+
+1
+
+Cm-247
+Cm-248 [9]
+Cm-249
+Cm-250 [9]
+
+Bk-245
+
+Bk-246
+Bk-247
+Bk-249
+
+Bk-250
+Cf-244
+Cf-246
+Cf-248 [9]
+Cf-249
+Cf-250 [9]
+Cf-251
+Cf-252 [9]
+Cf-253
+
 Cf-254 [9]
 Es-250
 Es-251
+
 Es-253
 Es-254
 
 108
 
-7
+Half-life
 
-8
+Radionuclide
 
-9
+4.00E-07
+2.10E-11
+1.70E-10
+6.10E-09
+2.80E-08
 
-0.053
-3.8
-0.003
-36
-
-100
-<1
-1000
-<1
-
-0.1
-<0.1
-1.5
-<0.1
-
-1.E-01
-1.E-01
-1.E+03
-1.E-02
-
-[2] 2.00E+02
-5.00E+01
-1.00E+08
-[2] 9.00E+00
-
-3.00E-01
-9.00E-02
-2.00E+05
-2.00E-02
-
-5.70E-10
-
-0.054
-
-2000
-
-1.6
-
-1.E+02
-
-3.00E+06
-
-5.00E+03
-
-4.60E-10
-4.50E-05
-1.00E-07
-
-4.80E-10
-3.50E-07
-9.70E-10
-
-0.161
-0.021
-<0.001
-
-30
-800
-20
-
-0.1
-0.7
-<0.1
-
-1.E+01
-1.E-01
-1.E+02
-
-[1] 1.00E+07
-1.00E+02
-5.00E+04
-
-2.00E+04
-2.00E-01
-8.00E+01
-
-β− / ph
-α / ph
-α, fs / ph
-α, fs / ph
-α, fs / ph
-α, fs / ph
-α / ph
-α, fs / ph
-β−, α / ph
-
-7.10E-10
-1.80E-08
-3.50E-07
-6.10E-06
-4.50E-05
 2.20E-05
-4.60E-05
-1.30E-05
-1.00E-06
+4.20E-10
+1.70E-09
+
+, fs / ph
+ec / ph
+ec,  / ph
+
+, fs / ph
+2.10E-06
+, , fs / ph 6.00E-06
 
 1.40E-10
 7.00E-11
@@ -18225,6 +18331,92 @@ Es-254
 9.00E-08
 1.40E-09
 
+7.10E-10
+1.80E-08
+3.50E-07
+6.10E-06
+4.50E-05
+2.20E-05
+4.60E-05
+1.30E-05
+1.00E-06
+
+4.80E-10
+3.50E-07
+9.70E-10
+
+5.70E-10
+
+ / ph
+ / ph
+, fs / ph
+, fs / ph
+, fs / ph
+, fs / ph
+ / ph
+, fs / ph
+,  / ph
+
+1.80E-09
+
+ec,  / ph
+
+1.90E-07
+7.70E-07
+3.10E-11
+4.40E-06
+
+4.60E-10
+4.50E-05
+1.00E-07
+
+2.50E-05
+9.50E-05
+5.10E-11
+5.40E-04
+
+ / ph
+, fs / ph
+ / ph
+, , fs / ph
+
+5
+
+eing
+Sv/Bq
+
+ec / ph
+ / ph
+, 
+
+4
+
+einh
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+Protection of the Ecological Balance
+
+0.054
+
+0.053
+3.8
+0.003
+36
+
+0.001
+0.021
+
+42
+0.071
+0.028
+
 0.137
 0.003
 0.002
@@ -18234,6 +18426,19 @@ Es-254
 0.037
 1.3
 <0.001
+
+0.161
+0.021
+<0.001
+
+6
+
+1
+6
+
+<1
+20
+200
 
 1000
 <1
@@ -18245,6 +18450,26 @@ Es-254
 <1
 800
 
+30
+800
+20
+
+2000
+
+100
+<1
+1000
+<1
+
+7
+
+<0.1
+<0.1
+
+<0.1
+0.1
+0.2
+
 1.5
 <0.1
 <0.1
@@ -18255,6 +18480,26 @@ Es-254
 <0.1
 0.8
 
+0.1
+0.7
+<0.1
+
+1.6
+
+0.1
+<0.1
+1.5
+<0.1
+
+8
+
+1.E+02
+1.E-01
+
+1.E+00
+1.E+02
+1.E+02
+
 1.E+01
 1.E+04
 1.E+03
@@ -18264,6 +18509,28 @@ Es-254
 1.E-01
 1.E+00
 1.E+02
+
+1.E+01
+1.E-01
+1.E+02
+
+1.E+02
+
+1.E-01
+1.E-01
+1.E+03
+1.E-02
+
+9
+
+10
+
+2.00E+03
+[2] 8.00E+02
+
+2.00E+02
+[1] 1.00E+07
+[1] 3.00E+06
 
 [1] 7.00E+06
 [1] 3.00E+05
@@ -18275,6 +18542,19 @@ Es-254
 4.00E+02
 [2] 5.00E+03
 
+[1] 1.00E+07
+1.00E+02
+5.00E+04
+
+3.00E+06
+
+4.00E+00
+1.00E+00
+
+4.00E-01
+2.00E+04
+5.00E+03
+
 1.00E+04
 5.00E+02
 2.00E+01
@@ -18285,321 +18565,301 @@ Es-254
 6.00E-01
 8.00E+00
 
-60.5 d
-8.6 h
-33 h
-
-α, fs / ph
-ec / ph
-ec, α / ph
-
-2.20E-05
-4.20E-10
-1.70E-09
-
-4.00E-07
-2.10E-11
-1.70E-10
-
-42
-0.071
-0.028
-
-<1
-20
-200
-
-<0.1
-0.1
-0.2
-
-1.E+00
-1.E+02
-1.E+02
-
-2.00E+02
-[1] 1.00E+07
-[1] 3.00E+06
-
-4.00E-01
 2.00E+04
+2.00E-01
+8.00E+01
+
 5.00E+03
 
-20.47 d
-275.7 d
+3.00E-01
+9.00E-02
+2.00E+05
+2.00E-02
 
-α, fs / ph
-2.10E-06
-α, β−, fs / ph 6.00E-06
+11
 
-6.10E-09
-2.80E-08
-
-0.001
-0.021
-
-1
-6
-
-<0.1
-<0.1
-
-1.E+02
-1.E-01
-
-2.00E+03
-[2] 8.00E+02
-
-4.00E+00
-1.00E+00
-
-→ Pu-243
-→ Pu-244
-→ Bk-249
-→ Pu-246, Bk250
-3
-→ Cm-245,
-Am-241
-100 → Cm-246
-1
-→ Am-243
-300 → Cf-249, Am245
-3
-→ Cf-250
-1000 → Cm-240
-100 → Cm-242
-10 → Cm-244
-1
-→ Cm-245
-1
-→ Cm-246
-1
-→ Cm-247
-3
-→ Cm-248
-10 → Es-253, Cm249
-1
-→ Cm-250
-100 → Cf-250
-30 → Cf-251, Bk247
-30 → Bk-249
-10 → Bk-250
-
-814.501
-
-Radiological Protection Ordinance
-
-Assessment quantities
-
-Clearance limit
+CA
+Bq/m3
 
 Licensing limit Guidance values
+LA
+Bq
 
-Radionuclide
+[2] 2.00E+02
+5.00E+01
+1.00E+08
+[2] 9.00E+00
 
-Half-life
-
-Type of decay/
-radiation
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
+Clearance limit
+LL
 h10
 h0,07
 hc,0,07
-LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at
-(kBq/cm2)
+GBq at 1 m GBq at (kBq/cm2)
 distance
 10 cm
 distance
 
-LA
-Bq
+13
 
-CA
-Bq/m3
+Unstable daughter
+nuclide
+
+ Pu-243
+ Pu-244
+ Bk-249
+ Pu-246, Bk250
+3
+ Cm-245,
+Am-241
+100  Cm-246
+1
+ Am-243
+300  Cf-249, Am245
+3
+ Cf-250
+1000  Cm-240
+100  Cm-242
+10  Cm-244
+1
+ Cm-245
+1
+ Cm-246
+1
+ Cm-247
+3
+ Cm-248
+10  Es-253, Cm249
+1
+ Cm-250
+100  Cf-250
+30  Cf-251, Bk247
+30  Bk-249
+10  Bk-250
+1
+0.3
+3
+0.1
+
+12
 
 CS
 Bq/
 cm2
 
-Unstable daughter
-nuclide
-
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-10
-
-11
-
-12
-
-13
-
 39.3 h
-
-β−, α, ec, fs /
-
-3.70E-07
-
-4.20E-09
-
-3
-
-Fm-252
-Fm-253
 
 25.39 h
 3.00 d
-
-ph
-α, fs / ph
-ec, α / ph
-
-2.60E-07
-3.00E-07
-
-Fm-254
-Fm-255
-Fm-257
-Md-257
 
 3.240 h
 20.07 h
 100.5 d
 5.2 h
 
-α, fs / ph
-α, fs / ph
-α, fs / ph
-
-Md-258
-
 55 d
+
+1
 
 Es-254m
 
+Fm-252
+Fm-253
+
+Fm-254
+Fm-255
+Fm-257
+Md-257
+
+Md-258
+
 109
 
-7
+Half-life
 
-8
+Radionuclide
 
-9
-
-0.077
-
-1000
-
-1.4
-
-1.E+01
-
-[2] 1.00E+04
-
-2.00E+01
-
-2.70E-09
-9.10E-10
-
-0.002
-0.023
-
-<1
-200
-
-<0.1
-0.2
-
-1.E+03
-1.E+02
-
-2.00E+04
-2.00E+04
-
-3.00E+01
-3.00E+01
+Radiological Protection. O
 
 7.70E-08
 2.60E-07
 5.20E-06
 2.00E-08
 
+, fs / ph
+, fs / ph
+, fs / ph
+4.40E-06
+
+2.60E-07
+3.00E-07
+
+3.70E-07
+
+ph
+, fs / ph
+ec,  / ph
+
+4
+
+, , ec, fs /
+
+einh
+Sv/Bq
+
+1.30E-08
+
 4.40E-10
 2.50E-09
 1.50E-08
 1.20E-10
+
+2.70E-09
+9.10E-10
+
+4.20E-09
+
+5
+
+eing
+Sv/Bq
+
+Assessment quantities
+
+3
+
+Type of decay/
+radiation
+
+6
+
+0.007
 
 0.002
 0.016
 0.032
 0.027
 
+0.002
+0.023
+
+0.077
+
+2
+
 <1
 5
 600
 30
+
+<1
+200
+
+1000
+
+7
+
+<0.1
 
 <0.1
 0.1
 0.8
 <0.1
 
+<0.1
+0.2
+
+1.4
+
+8
+
+1.E+01
+
 1.E+04
 1.E+02
 1.E+01
 1.E+02
+
+1.E+03
+1.E+02
+
+1.E+01
+
+9
+
+10
+
+1.00E+03
 
 [1] 6.00E+04
 2.00E+04
 1.00E+03
 [1] 3.00E+05
 
+2.00E+04
+2.00E+04
+
+2.00E+00
+
 1.00E+02
 3.00E+01
 2.00E+00
 4.00E+02
 
-4.40E-06
+3.00E+01
+3.00E+01
 
-1.30E-08
+2.00E+01
 
-0.007
+11
 
-2
+CA
+Bq/m3
 
-<0.1
+Licensing limit Guidance values
+LA
+Bq
 
-1.E+01
+[2] 1.00E+04
 
-1.00E+03
+Clearance limit
+h10
+h0,07
+hc,0,07
+LL
+(mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
+GBq at 1 m GBq at (kBq/cm2)
+10 cm
+distance
+distance
 
-2.00E+00
+13
 
-→ Fm-254, Bk250
-100 → Cf-248
-30 → Es-253, Cf249
-1000 → Cf-250
-100 → Cf-251
-10 → Cf-253
-1000 → Fm-257, Es253
-10 → Es-254
+Unstable daughter
+nuclide
+
+ Fm-254, Bk250
+100  Cf-248
+30  Es-253, Cf249
+1000  Cf-250
+100  Cf-251
+10  Cf-253
+1000  Fm-257, Es253
+10  Es-254
+3
+
+12
+
+CS
+Bq/
+cm2
+
+814.501
 
 814.501
 
@@ -18628,7 +18888,7 @@ Safety Series No. 115, GOV/2011/42, 15 August 2011; Table III.2A.
 
 3
 
-Type of decay/radiation: α, alpha radiation; β+, β-, beta radiation; ec, electron capture; it, isomeric transition; sf, spontaneous fission. For «/radiation»,
+Type of decay/radiation: , alpha radiation; +, -, beta radiation; ec, electron capture; it, isomeric transition; sf, spontaneous fission. For «/radiation»,
 «/ph» is given for each radionuclide where decay involves emission of photon radiation (γ or X-rays) with an energy of more than 10-4 MeV per decay.
 
 4, 5
@@ -18647,11 +18907,11 @@ of a radionuclide. The inhalation of 1 Bq yields, at most, the committed effecti
 Note: For twelve radionuclides [Nb-91, Nb-91m, Nb-92m, Te-119m,
 Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] the einh
 values are not included either in the IAEA BSS or on the ICRP CD. For the
-RPO of 22 June 199461, the values for these radionuclides were taken from
+RPO of 22 June 199465, the values for these radionuclides were taken from
 the National Radiological Protection Board report NRPB-R245 (1991). As
 this source is no longer up to date and these radionuclides are of only minor
 
-61
+65
 
 110
 
@@ -18660,7 +18920,7 @@ No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
 2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
 3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -18773,10 +19033,9 @@ most unfavourable being chosen:
 
 112
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 –
-
 –
 –
 –
@@ -18797,7 +19056,7 @@ Unstable daughter nuclide
 
 13
 
-Unstable daughter nuclide; → means: decays into …; in the case of branching, the different nuclides formed are separated by commas; a second arrow
+Unstable daughter nuclide;  means: decays into …; in the case of branching, the different nuclides formed are separated by commas; a second arrow
 indicates a decay series. [6]: The h10 value of the daughter nuclide exceeds
 0.1 (mSv/h)/GBq at a distance of 1 m (attention may need to be paid to the
 daughter nuclide!).
@@ -18876,7 +19135,7 @@ clearance limit or below the guidance value for surface contamination.
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 LL1 LL2
 LLn
 a1, a2, ... an: specific activities of nuclides 1, 2, ..., n in Bq/g.
@@ -18886,7 +19145,7 @@ in Annex 3 Column 9.
 c1
 c
 c
-+ 2 + ... + n < 1
+ 2  ...  n  1
 CS1 CS 2
 CS n
 c1, c2, ... cn : contamination values for nuclides 1, 2, ..., n in Bq/cm2.
@@ -18894,54 +19153,6 @@ CS1, CS2, ... CSn: Guidance values for surface contamination for nuclides 1,
 2, ..., n in Bq/cm2 as specified in Annex 3 Column 12.
 
 114
-
-814.501
-
-Radiological Protection Ordinance
-
-For Footnote [2]: Daughter nuclides taken into account in calculating the clearance limit
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Mg-28
-Si-32
-Ca-45
-Sc-44m
-Ti-44
-Fe-52
-Fe-60
-Ni-66
-Zn-62
-Zn-69m
-Zn-72
-Ge-68
-As-73
-Br-80m
-Br-83
-Rb-83
-Sr-80
-Sr-89
-Sr-90
-Sr-91
-Y-87
-Zr-86
 
 -> Al-28
 -> P-32
@@ -18966,6 +19177,35 @@ Zr-86
 -> Sr-87m
 -> Y-86m
 
+Mg-28
+Si-32
+Ca-45
+Sc-44m
+Ti-44
+Fe-52
+Fe-60
+Ni-66
+Zn-62
+Zn-69m
+Zn-72
+Ge-68
+As-73
+Br-80m
+Br-83
+Rb-83
+Sr-80
+Sr-89
+Sr-90
+Sr-91
+Y-87
+Zr-86
+
+115
+
+Daughter nuclides
+
+Nuclide
+
 Mo-99
 Tc-95m
 Ru-103
@@ -18988,6 +19228,8 @@ Sb-125
 Sb-127
 Te-127m
 Te-129m
+
+Nuclide
 
 -> Tc-99m
 -> Tc-95
@@ -19012,6 +19254,8 @@ Te-129m
 -> Te-127
 -> Te-129
 
+Daughter nuclides
+
 I-135
 Cs-137
 Ba-128
@@ -19034,6 +19278,8 @@ Ir-189
 Ir-190
 Ir-194m
 Pt-191
+
+Nuclide
 
 -> Xe-135m
 -> Ba-137m
@@ -19058,6 +19304,8 @@ Pt-191
 -> Ir-194
 -> Ir-191m
 
+Daughter nuclides
+
 Hg-195m
 Pb-202
 Pb-210
@@ -19080,6 +19328,12 @@ Th-234
 U-230
 U-232
 U-235
+
+Nuclide
+
+For Footnote [2]: Daughter nuclides taken into account in calculating the clearance limit
+
+Radiological Protection. O
 
 -> Hg-195
 -> Tl-202
@@ -19104,6 +19358,8 @@ U-235
 -> Tl-208
 -> Th-231
 
+Daughter nuclides
+
 Np-237
 Pu-239
 Pu-244
@@ -19114,6 +19370,8 @@ Am-243
 Cm-247
 Cm-250
 Cf-253
+
+Nuclide
 
 -> Pa-233
 -> U-235m
@@ -19126,59 +19384,61 @@ Cf-253
 -> Am-246m
 -> Cm-249
 
-115
+Daughter nuclides
 
 814.501
-
-Protection of the Ecological Balance
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Nuclide
-
-Daughter nuclides
-
-Zr-95
-Zr-97
 
 -> Nb-95m
 -> Nb-97
 
+Zr-95
+Zr-97
+
+116
+
+Daughter nuclides
+
+Nuclide
+
 Te-131m
 Te-132
+
+Nuclide
+
+Protection of the Ecological Balance
 
 -> Te-131
 -> I-132
 
+Daughter nuclides
+
 Pt-200
 Hg-194
+
+Nuclide
 
 -> Au-200
 -> Au-194
 
+Daughter nuclides
+
 U-238
 U-240
+
+Nuclide
 
 -> Pa-234
 -> Np-240
 
-116
+Daughter nuclides
 
 Nuclide
 
 Daughter nuclides
 
-Radiological Protection Ordinance
+814.501
+
+Radiological Protection. O
 
 814.501
 
@@ -19194,36 +19454,40 @@ Dose quantities
 Absorbed dose, D
 
 The fundamental dose quantity given by:
-=
+𝑫=
 
-̅ is the mean energy imparted to matter of mass dm by ionising radiation.
-where
+𝒅𝜺
+𝒅𝒎
+
+where 𝑑𝜀̅ is the mean energy imparted to matter of mass dm by ionising radiation.
 The SI unit for absorbed dose is joule per kilogram (J/kg), and its special name is
 gray (Gy).
+
 1.2
 
 Mean absorbed dose in a tissue or organ, DT
 
 The absorbed dose DT, averaged over the tissue or organ T, which is given by:
-=
-where
-is the mean total energy imparted in a tissue or organ T, and
+𝜺𝐓
+𝑫𝐓 =
+𝒎𝐓
+where 𝜀𝑇 is the mean total energy imparted in a tissue or organ T, and 𝑚T is the
 mass of that tissue or organ.
 
 1.3
 
-T is the
-
 Equivalent dose, HT
 
 The dose in a tissue or organ T given by:
+𝑯𝐓 =
 
-=
-
-,
+𝒘𝐑 𝑫𝐓,𝐑
+𝐑
 
 where DT.R is the mean absorbed dose from radiation R in a tissue or organ T, and
+
 wR is the radiation weighting factor. Since wR is dimensionless, the unit for the
+
 equivalent dose is the same as for absorbed dose, J/kg. Its special name is sievert
 (Sv).
 
@@ -19264,11 +19528,11 @@ heavy nuclei
 
 1.5
 
-Committed equivalent dose, HT(τ)
+Committed equivalent dose, HT()
 
 The time integral of the equivalent dose rate in a particular tissue or organ that will
 be received following intake of radioactive material into the body by a Reference
-Person, where τ is the integration time in years.
+Person, where  is the integration time in years.
 
 1.6
 
@@ -19276,12 +19540,16 @@ Effective dose, E
 
 The tissue-weighted sum of the equivalent doses in all specified tissues and organs
 of the body, given by the expression:
+𝑬=
 
-=
+𝒘𝐓
+𝐓
 
-,
+𝒘𝐑 𝑫𝐓,𝐑 =
+𝐑
 
-=
+𝒘𝐓 𝑯𝐓
+𝐓
 
 where HT or wRDT.R is the equivalent dose in a tissue or organ T and wT is the tissue
 weighting factor. The unit for the effective dose is the same as for absorbed dose,
@@ -19319,7 +19587,7 @@ Oesophagus
 
 814.501
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 Tissue or organ
 
@@ -19341,10 +19609,10 @@ Remainder tissues
 
 1.8
 
-Committed effective dose, E(τ)
+Committed effective dose, E()
 
 The sum of the products of the committed organ or tissue equivalent doses and the
-appropriate tissue weighting factors (wT), where τ is the integration time in years
+appropriate tissue weighting factors (wT), where  is the integration time in years
 following the intake. The commitment period is taken to be 50 years for adults, and
 up to age 70 years for children.
 
@@ -19356,7 +19624,7 @@ Dose equivalent, H
 
 The product of D and Q at a point in tissue, where D is the absorbed dose
 and Q is the quality factor for the specific radiation at this point, thus:
-=
+𝐻 = 𝐷𝑄
 
 1.9.2
 
@@ -19369,7 +19637,7 @@ equivalent and ambient dose equivalent.
 Ambient dose
 
 The dose equivalent measured at a specific location. The quantities ambient dose
-equivalent H*(10) and directional dose equivalent H'(d, Ω) are taken to be the
+equivalent H*(10) and directional dose equivalent H'(d,) are taken to be the
 ambient dose.
 
 1.11
@@ -19393,14 +19661,14 @@ eye.
 
 1.12
 
-Directional dose equivalent, H'(d, Ω)
+Directional dose equivalent, H'(d,)
 
 1.12.1 The dose equivalent at a point in a radiation field that would be produced by
-the corresponding expanded field in the ICRU sphere at a depth, d, on a radius in a specified direction, Ω. The unit of directional dose equivalent is
+the corresponding expanded field in the ICRU sphere at a depth, d, on a radius in a specified direction, . The unit of directional dose equivalent is
 joule per kilogram (J/kg), and its special name is sievert (Sv).
 1.12.2 In the particular case of a unidirectional field, the direction can be specified
-in terms of the angle α between the radius opposing the incident field and
-the specified radius Ω. If α= 0°, the quantity H'(d, 0°) may be written as
+in terms of the angle  between the radius opposing the incident field and
+the specified radius . If = 0°, the quantity H'(d, 0°) may be written as
 H'(d) and is equal to H*(d).
 1.12.3 The recommended values for d are 10 mm for penetrating radiation,
 0.07 mm for low-penetrating radiation and 3 mm for the lens of the eye (see
@@ -19429,26 +19697,25 @@ Quality factor, Q(L)
 
 1.15.1 The factor characterising the biological effectiveness of a radiation, based on
 the ionisation density along the tracks of charged particles in tissue. Q is defined as a function of the unrestricted linear energy transfer, LET (L in
-keV/µm), of charged particles in water:
-
+keV/μm), of charged particles in water:
 1
-= 0.32 − 2.2
-300⁄√
+𝑄 𝐿 = 0.32𝐿 − 2.2
+300⁄√𝐿
 
 für
 für
 für
 
-< 10
-10 ≤ ≤ 100
-> 100
+𝐿 < 10
+10 ≤ 𝐿 ≤ 100
+𝐿 > 100
 
 1.15.2 Q has been superseded by the radiation weighting factor, wR, in the definition of equivalent dose, but it is still used in calculating the operational dose
 equivalent quantities used in monitoring.
 
 120
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 2
 2.1
@@ -19547,16 +19814,7 @@ the quantity H'(0.07) (directional dose equivalent) for low-penetrating radiatio
 
 122
 
-814.501
-
-Radiological Protection Ordinance
-
-Annex 5
-(Art. 139 para. 2 and 194 para. 3)
-
-Dose coefficients for members of the public
-1. Inhalation
-Nuclide
+123
 
 H-3, HTO [1]
 H-3, OBT [2]
@@ -19582,41 +19840,9 @@ Mo-99
 Tc-99m
 Ru-103
 
-123
+Nuclide
 
-Absorption class
-
-Infant (1 year)
-
-Child (10 years)
-
-Adult
-
-Type
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
+1. Inhalation
 
 V
 V
@@ -19666,6 +19892,15 @@ M
 9.9 E-11
 8.4 E-09
 
+Infant (1 year)
+
+einh
+Sv/Bq
+
+Absorption class
+
+Type
+
 4.8 E-11
 1.1 E-10
 1.6 E-09
@@ -19690,6 +19925,13 @@ M
 1.4 E-09
 5.3 E-08
 
+hinh, Organ
+Sv/Bq
+
+Dose coefficients for members of the public
+
+Radiological Protection. O
+
 GK
 GK
 GK
@@ -19713,6 +19955,8 @@ Lu
 DD
 ET
 Lu
+
+Organ
 
 2.3 E-11
 5.5 E-11
@@ -19810,6 +20054,19 @@ Lu
 1.9 E-11
 2.4 E-09
 
+Adult
+Organ
+
+einh
+Sv/Bq
+
+hinh, Organ
+Sv/Bq
+
+Child (10 years)
+einh
+Sv/Bq
+
 1.8 E-11
 4.1 E-11
 5.8 E-10
@@ -19833,6 +20090,9 @@ Lu
 5.3 E-09
 2.1 E-10
 1.8 E-08
+
+hinh, Organ
+Sv/Bq
 
 GK
 GK
@@ -19858,11 +20118,14 @@ Lu
 ET
 Lu
 
+Organ
+
+Annex 5
+(Art. 139 para. 2 and 194 para. 3)
+
 814.501
 
-Protection of the Ecological Balance
-
-Nuclide
+124
 
 Ru-106
 Ag-110m
@@ -19897,39 +20160,7 @@ Cs-137 / Ba-137m
 Ba-140
 La-140
 
-124
-
-Absorption class
-
-Infant (1 year)
-
-Type
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-Child (10 years)
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-Adult
-hinh, Organ
-Sv/Bq
-
-Organ
+Nuclide
 
 M
 M
@@ -19997,6 +20228,17 @@ M
 2.0 E-08
 6.3 E-09
 
+Infant (1 year)
+
+einh
+Sv/Bq
+
+Absorption class
+
+Type
+
+Protection of the Ecological Balance
+
 7.1 E-07
 1.1 E-07
 6.5 E-08
@@ -20029,6 +20271,9 @@ M
 2.5 E-08
 1.1 E-07
 4.4 E-08
+
+hinh, Organ
+Sv/Bq
 
 Lu
 Lu
@@ -20063,6 +20308,10 @@ ET
 Lu
 ET
 
+Organ
+
+Child (10 years)
+
 4.1 E-08
 1.2 E-08
 5.0 E-09
@@ -20095,6 +20344,9 @@ ET
 3.7 E-09
 7.6 E-09
 2.0 E-09
+
+einh
+Sv/Bq
 
 2.8 E-07
 5.1 E-08
@@ -20129,6 +20381,9 @@ ET
 4.8 E-08
 1.3 E-08
 
+hinh, Organ
+Sv/Bq
+
 Lu
 Lu
 Lu
@@ -20161,6 +20416,10 @@ ET
 ET
 Lu
 ET
+
+Organ
+
+Adult
 
 2.8 E-08
 7.6 E-09
@@ -20195,6 +20454,9 @@ ET
 5.1 E-09
 1.1 E-09
 
+einh
+Sv/Bq
+
 2.0 E-07
 3.6 E-08
 2.0 E-08
@@ -20228,6 +20490,9 @@ ET
 3.5 E-08
 6.2 E-09
 
+hinh, Organ
+Sv/Bq
+
 Lu
 Lu
 Lu
@@ -20260,146 +20525,14 @@ ET
 ET
 Lu
 ET
+
+Organ
 
 814.501
 
-Radiological Protection Ordinance
+125
 
-Nuclide
-
-Absorption class
-
-Infant (1 year)
-
-Type
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-Ce-141
-Ce-144
-Pr-143
-Pb-210
-Bi-210
-Po-210
-Ra-224
-Ra-226
-Th-227
-Th-228
-Th-230
-Th-232
-Pa-231
-U-234
-U-235
-U-238
-Np-237
-Np-239
-Pu-238
-Pu-239
-Pu-240
-Pu-241
-Am-241
-Cm-242
-Cm-244
-
-M
-M
-M
-M
-M
-M
-M
-M
-S
-S
-S
-S
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-1.1 E-08
-1.6 E-07
-8.4 E-09
-3.7 E-06
-3.0 E-07
-1.1 E-05
-8.2 E-06
-1.1 E-05
-3.0 E-05
-1.3 E-04
-3.5 E-05
-5.0 E-05
-2.3 E-04
-1.1 E-05
-1.0 E-05
-9.4 E-06
-4.0 E-05
-4.2 E-09
-7.4 E-05
-7.7 E-05
-7.7 E-05
-9.7 E-07
-6.9 E-05
-1.8 E-05
-5.7 E-05
-
-6.9 E-08
-6.5 E-07
-4.6 E-08
-2.2 E-05
-2.4 E-06
-8.1 E-05
-6.7 E-05
-9.1 E-05
-2.5 E-04
-1.1 E-03
-2.6 E-04
-3.5 E-04
-1.0 E-02
-9.0 E-05
-8.1 E-05
-7.5 E-05
-8.3 E-04
-1.8 E-08
-1.2 E-03
-1.3 E-03
-1.3 E-03
-2.2 E-05
-1.4 E-03
-1.2 E-04
-9.6 E-04
+einh:
 
 Lu
 Lu
@@ -20531,6 +20664,19 @@ KH
 5.2 E-06
 2.7 E-05
 
+Adult
+Organ
+
+einh
+Sv/Bq
+
+hinh, Organ
+Sv/Bq
+
+Child (10 years)
+einh
+Sv/Bq
+
 2.4 E-08
 1.9 E-07
 1.5 E-08
@@ -20557,6 +20703,9 @@ KH
 3.5 E-05
 9.2 E-04
 
+hinh, Organ
+Sv/Bq
+
 Lu
 Lu
 Lu
@@ -20583,7 +20732,7 @@ KH
 Lu
 KH
 
-Absorption class
+Organ
 
 The absorption class indicates the rate at which an inhaled substance is absorbed from the lung into the blood. Type F: fast, Type M: moderate,
 Type S: slow, Type V: very rapid/instantaneous (only applies to certain gases and vapours)
@@ -20592,33 +20741,133 @@ Dose coefficients taken from: ICRP, 2012. Compendium of Dose Coefficients based 
 Ann. ICRP 41(Suppl.). Tables G.1 and H.1 (AMAD = 1µm)
 Dose coefficients for other nuclides and for other age categories can be found in ICRP Publication 119.
 
-einh:
+6.9 E-08
+6.5 E-07
+4.6 E-08
+2.2 E-05
+2.4 E-06
+8.1 E-05
+6.7 E-05
+9.1 E-05
+2.5 E-04
+1.1 E-03
+2.6 E-04
+3.5 E-04
+1.0 E-02
+9.0 E-05
+8.1 E-05
+7.5 E-05
+8.3 E-04
+1.8 E-08
+1.2 E-03
+1.3 E-03
+1.3 E-03
+2.2 E-05
+1.4 E-03
+1.2 E-04
+9.6 E-04
 
-125
+Organ
 
-Child (10 years)
+Absorption class
 
-Adult
+1.1 E-08
+1.6 E-07
+8.4 E-09
+3.7 E-06
+3.0 E-07
+1.1 E-05
+8.2 E-06
+1.1 E-05
+3.0 E-05
+1.3 E-04
+3.5 E-05
+5.0 E-05
+2.3 E-04
+1.1 E-05
+1.0 E-05
+9.4 E-06
+4.0 E-05
+4.2 E-09
+7.4 E-05
+7.7 E-05
+7.7 E-05
+9.7 E-07
+6.9 E-05
+1.8 E-05
+5.7 E-05
+
+hinh, Organ
+Sv/Bq
+
+M
+M
+M
+M
+M
+M
+M
+M
+S
+S
+S
+S
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+Infant (1 year)
+
+einh
+Sv/Bq
+
+Absorption class
+
+Type
 
 814.501
 
-Protection of the Ecological Balance
+Ce-141
+Ce-144
+Pr-143
+Pb-210
+Bi-210
+Po-210
+Ra-224
+Ra-226
+Th-227
+Th-228
+Th-230
+Th-232
+Pa-231
+U-234
+U-235
+U-238
+Np-237
+Np-239
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+Am-241
+Cm-242
+Cm-244
 
-hinh, Organ:
-
-[1]
-[2]
-
-Committed dose in the most affected organ [WB: whole body, Go: gonads, BM: bone marrow (red), Co: colon, Lu: lung, St: stomach,
-Bl: bladder, Br: breast, Li: liver, Oe: oesophagus, Th: thyroid, Sk: skin, BS: bone surface, remainder (ET: extrathoracic airways,
-Ut: uterus, Ki: kidney, Sp: spleen)]
-Dose coefficients taken from: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD
-Downloads (AMAD = 1µm)
-Tritiated water vapour
-Organically bound tritium
-
-2. Ingestion
 Nuclide
+
+Radiological Protection. O
+
+126
 
 H-3, HTO
 H-3, OBT [2]
@@ -20640,37 +20889,16 @@ Sr-90
 Y-91
 Zr-95
 
-126
+Nuclide
 
-Infant (1a)
+2. Ingestion
 
-Child (10a)
+[1]
+[2]
 
-Adult
+hinh, Organ:
 
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
+814.501
 
 4.8E-11
 1.2E-10
@@ -20692,6 +20920,11 @@ Organ
 1.8E-08
 5.6E-09
 
+eing
+Sv/Bq
+
+Infant (1a)
+
 4.8E-11
 1.6E-10
 1.9E-09
@@ -20712,6 +20945,9 @@ Organ
 1.4E-07
 3.4E-08
 
+hing, Organ
+Sv/Bq
+
 GK
 Ma
 Ma
@@ -20731,6 +20967,8 @@ DD
 KH
 DD
 DD
+
+Organ
 
 2.3E-11
 5.7E-11
@@ -20752,6 +20990,11 @@ DD
 5.2E-09
 1.9E-09
 
+eing
+Sv/Bq
+
+Child (10a)
+
 2.3E-11
 6.7E-11
 8.9E-10
@@ -20771,6 +21014,9 @@ DD
 1.0E-06
 4.2E-08
 1.1E-08
+
+hing, Organ
+Sv/Bq
 
 GK
 Ma
@@ -20792,6 +21038,8 @@ KH
 DD
 DD
 
+Organ
+
 1.8E-11
 4.2E-11
 5.8E-10
@@ -20811,6 +21059,11 @@ DD
 2.8E-08
 2.4E-09
 9.5E-10
+
+eing
+Sv/Bq
+
+Adult
 
 1.8E-11
 4.7E-11
@@ -20832,6 +21085,9 @@ DD
 1.9E-08
 5.1E-09
 
+hing, Organ
+Sv/Bq
+
 GK
 Ma
 Ma
@@ -20852,11 +21108,30 @@ KH
 DD
 DD
 
-814.501
+Organ
 
-Radiological Protection Ordinance
+Committed dose in the most affected organ [WB: whole body, Go: gonads, BM: bone marrow (red), Co: colon, Lu: lung, St: stomach,
+Bl: bladder, Br: breast, Li: liver, Oe: oesophagus, Th: thyroid, Sk: skin, BS: bone surface, remainder (ET: extrathoracic airways,
+Ut: uterus, Ki: kidney, Sp: spleen)]
+Dose coefficients taken from: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD
+Downloads (AMAD = 1µm)
+Tritiated water vapour
+Organically bound tritium
 
-Nuclide
+Protection of the Ecological Balance
+
+127
+
+Ba-140
+La-140
+Ce-141
+Ce-144
+Pr-143
+Pb-210
+Bi-210
+Po-210
+
+Cs-137 / Ba-137m
 
 Nb-95
 Mo-99
@@ -20881,48 +21156,8 @@ I-133
 I-135
 Cs-134
 Cs-136
-Cs-137 / Ba-137m
 
-Ba-140
-La-140
-Ce-141
-Ce-144
-Pr-143
-Pb-210
-Bi-210
-Po-210
-
-127
-
-Infant (1a)
-
-Child (10a)
-
-Adult
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
+Nuclide
 
 3.2E-09
 3.5E-09
@@ -20957,6 +21192,13 @@ Organ
 9.7E-09
 8.8E-06
 
+eing
+Sv/Bq
+
+Infant (1a)
+
+Radiological Protection. O
+
 1.6E-08
 1.6E-08
 4.7E-10
@@ -20989,6 +21231,9 @@ Organ
 3.8E-05
 7.6E-08
 7.6E-05
+
+hing, Organ
+Sv/Bq
 
 DD
 Le
@@ -21023,6 +21268,8 @@ KH
 DD
 Mi
 
+Organ
+
 1.1E-09
 1.1E-09
 4.3E-11
@@ -21055,6 +21302,11 @@ Mi
 1.9E-06
 2.9E-09
 2.6E-06
+
+eing
+Sv/Bq
+
+Child (10a)
 
 5.6E-09
 5.5E-09
@@ -21089,6 +21341,9 @@ Mi
 2.3E-08
 2.5E-05
 
+hing, Organ
+Sv/Bq
+
 DD
 Le/Ni
 DD
@@ -21121,6 +21376,8 @@ DD
 KH
 DD
 Mi
+
+Organ
 
 5.8E-10
 6.0E-10
@@ -21155,6 +21412,11 @@ Mi
 1.3E-09
 1.2E-06
 
+eing
+Sv/Bq
+
+Adult
+
 2.8E-09
 3.1E-09
 6.7E-11
@@ -21188,6 +21450,9 @@ Mi
 1.0E-08
 1.3E-05
 
+hing, Organ
+Sv/Bq
+
 DD
 Ni
 DD
@@ -21220,122 +21485,16 @@ DD
 KH
 DD
 Ni
+
+Organ
 
 814.501
 
-Protection of the Ecological Balance
+128
 
-Nuclide
+[2]
 
-Infant (1a)
-
-Child (10a)
-
-Adult
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-Ra-224
-Ra-226
-Th-227
-Th-228
-Th-230
-Th-232
-Pa-231
-U-234
-U-235
-U-238
-Np-237
-Np-239
-Pu-238
-Pu-239
-Pu-240
-Pu-241
-Am-241
-Cm-242
-Cm-244
-
-6.6E-07
-9.6E-07
-7.0E-08
-3.7E-07
-4.1E-07
-4.5E-07
-1.3E-06
-1.3E-07
-1.3E-07
-1.2E-07
-2.1E-07
-5.7E-09
-4.0E-07
-4.2E-07
-4.2E-07
-5.7E-09
-3.7E-07
-7.6E-08
-2.9E-07
-
-2.3E-05
-2.9E-05
-8.0E-07
-8.4E-06
-1.3E-05
-1.3E-05
-6.0E-05
-1.8E-06
-1.7E-06
-1.6E-06
-5.0E-06
-4.4E-08
-6.9E-06
-7.6E-06
-7.6E-06
-1.2E-07
-8.3E-06
-9.7E-07
-5.8E-06
-
-KH
-KH
-KH
-KH
-KH
-KH
-KH
-KH
-KH
-KH
-KH
-DD
-KH
-KH
-KH
-KH
-KH
-KH
-KH
+hing, Organ:
 
 2.6E-07
 8.0E-07
@@ -21417,6 +21576,11 @@ KH
 1.2E-08
 1.2E-07
 
+eing
+Sv/Bq
+
+Adult
+
 1.7E-06
 1.2E-05
 8.8E-08
@@ -21436,6 +21600,9 @@ KH
 9.0E-06
 1.9E-07
 4.9E-06
+
+hing, Organ
+Sv/Bq
 
 KH
 KH
@@ -21457,7 +21624,7 @@ KH
 KH
 KH
 
-eing:
+Organ
 
 Committed effective dose; integration period: 50 years for adults, 70 years for children
 Dose coefficients taken from: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119.
@@ -21470,21 +21637,115 @@ Dose coefficients taken from: ICRP Database of Dose Coefficients: Workers and Me
 Downloads (AMAD = 1µm)
 Organically bound tritium
 
-hing, Organ:
+KH
+KH
+KH
+KH
+KH
+KH
+KH
+KH
+KH
+KH
+KH
+DD
+KH
+KH
+KH
+KH
+KH
+KH
+KH
 
-[2]
+Organ
 
-128
+eing:
+
+2.3E-05
+2.9E-05
+8.0E-07
+8.4E-06
+1.3E-05
+1.3E-05
+6.0E-05
+1.8E-06
+1.7E-06
+1.6E-06
+5.0E-06
+4.4E-08
+6.9E-06
+7.6E-06
+7.6E-06
+1.2E-07
+8.3E-06
+9.7E-07
+5.8E-06
+
+hing, Organ
+Sv/Bq
+
+6.6E-07
+9.6E-07
+7.0E-08
+3.7E-07
+4.1E-07
+4.5E-07
+1.3E-06
+1.3E-07
+1.3E-07
+1.2E-07
+2.1E-07
+5.7E-09
+4.0E-07
+4.2E-07
+4.2E-07
+5.7E-09
+3.7E-07
+7.6E-08
+2.9E-07
+
+eing
+Sv/Bq
+
+Organ
+
+Child (10a)
+
+hing, Organ
+Sv/Bq
+
+Infant (1a)
+
+eing
+Sv/Bq
 
 814.501
 
-Radiological Protection Ordinance
+Ra-224
+Ra-226
+Th-227
+Th-228
+Th-230
+Th-232
+Pa-231
+U-234
+U-235
+U-238
+Np-237
+Np-239
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+Am-241
+Cm-242
+Cm-244
 
-Annex 6
-(Art. 139 para. 2 and 194 para. 3)
-
-Dose coefficients for cloudshine and groundshine
 Nuclide
+
+Protection of the Ecological Balance
+
+129
 
 H-3
 C-11
@@ -21512,45 +21773,7 @@ Kr-87
 Kr-88
 Kr-88/Rb-88
 
-129
-
-External exposure from
-cloudshine
-
-External exposure from
-groundshine
-
-eimm
-(mSv/h)/(Bq/m3)
-
-esol
-(mSv/h)/(Bq/m2)
-
-0.0E+00
-1.6E-07
-9.4E-12
-1.7E-07
-1.6E-07
-3.7E-07
-7.5E-07
-1.7E-08
-5.0E-09
-1.4E-07
-2.0E-07
-1.8E-08
-1.6E-07
-4.3E-07
-9.8E-08
-6.0E-08
-4.4E-07
-4.0E-08
-8.8E-10
-8.8E-12
-9.2E-10
-2.5E-08
-1.4E-07
-3.5E-07
-4.7E-07
+Nuclide
 
 0.0E+00
 3.6E-09
@@ -21578,7 +21801,47 @@ esol
 6.2E-09
 8.9E-09
 
-Nuclide
+esol
+(mSv/h)/(Bq/m2)
+
+eimm
+(mSv/h)/(Bq/m3)
+
+0.0E+00
+1.6E-07
+9.4E-12
+1.7E-07
+1.6E-07
+3.7E-07
+7.5E-07
+1.7E-08
+5.0E-09
+1.4E-07
+2.0E-07
+1.8E-08
+1.6E-07
+4.3E-07
+9.8E-08
+6.0E-08
+4.4E-07
+4.0E-08
+8.8E-10
+8.8E-12
+9.2E-10
+2.5E-08
+1.4E-07
+3.5E-07
+4.7E-07
+
+External exposure from
+groundshine
+
+External exposure from
+cloudshine
+
+Dose coefficients for cloudshine and groundshine
+
+Radiological Protection. O
 
 Kr-89
 Sr-89
@@ -21606,43 +21869,12 @@ Te-131m
 Te-132
 Te-132/I-132
 
-External exposure from
-cloudshine
-
-External exposure from
-groundshine
-
+Nuclide
 eimm
 (mSv/h)/(Bq/m3)
 
 esol
 (mSv/h)/(Bq/m2)
-
-3.4E-07
-1.6E-09
-3.5E-10
-3.2E-09
-2.2E-09
-1.2E-07
-1.3E-07
-2.5E-08
-4.2E-08
-1.9E-08
-8.0E-08
-0.0E+00
-3.9E-08
-4.6E-07
-5.9E-08
-7.3E-08
-3.2E-07
-6.8E-08
-1.1E-07
-1.2E-09
-4.0E-10
-5.7E-09
-2.4E-07
-3.4E-08
-4.1E-07
 
 6.6E-09
 2.5E-10
@@ -21670,11 +21902,44 @@ esol
 7.7E-10
 8.6E-09
 
+External exposure from
+groundshine
+
+3.4E-07
+1.6E-09
+3.5E-10
+3.2E-09
+2.2E-09
+1.2E-07
+1.3E-07
+2.5E-08
+4.2E-08
+1.9E-08
+8.0E-08
+0.0E+00
+3.9E-08
+4.6E-07
+5.9E-08
+7.3E-08
+3.2E-07
+6.8E-08
+1.1E-07
+1.2E-09
+4.0E-10
+5.7E-09
+2.4E-07
+3.4E-08
+4.1E-07
+
+External exposure from
+cloudshine
+
+Annex 6
+(Art. 139 para. 2 and 194 para. 3)
+
 814.501
 
-Protection of the Ecological Balance
-
-Nuclide
+130
 
 I-125
 I-129
@@ -21707,50 +21972,7 @@ Ce-141
 Ce-144
 Ce-144/Pr-144
 
-130
-
-External exposure from
-cloudshine
-
-External exposure from
-groundshine
-
-eimm
-(mSv/h)/(Bq/m3)
-
-esol
-(mSv/h)/(Bq/m2)
-
-1.4E-09
-1.0E-09
-3.5E-07
-6.1E-08
-3.7E-07
-1.0E-07
-4.4E-07
-2.7E-07
-7.9E-09
-1.0E-07
-3.9E-08
-4.0E-08
-3.4E-09
-1.3E-09
-5.0E-09
-4.6E-09
-4.0E-08
-6.7E-08
-3.7E-08
-2.0E-07
-2.5E-07
-3.5E-07
-3.4E-10
-9.2E-08
-2.9E-08
-4.3E-07
-4.0E-07
-1.1E-08
-2.6E-09
-1.2E-08
+Nuclide
 
 1.1E-10
 7.2E-11
@@ -21783,67 +22005,56 @@ esol
 6.2E-11
 6.4E-10
 
-Nuclide
+esol
+(mSv/h)/(Bq/m2)
 
-Pr-143
-Pb-210
-Bi-210
-Po-210
-Ra-224
-Ra-226
-Th-227
-Th-228
-Th-230
-Th-232
-Pa-231
-U-234
-U-235
-U-238
-Np-237
-Np-239
-Pu-238
-Pu-239
-Pu-240
-Pu-241
-Am-241
-Cm-242
-Cm-244
+eimm
+(mSv/h)/(Bq/m3)
+
+1.4E-09
+1.0E-09
+3.5E-07
+6.1E-08
+3.7E-07
+1.0E-07
+4.4E-07
+2.7E-07
+7.9E-09
+1.0E-07
+3.9E-08
+4.0E-08
+3.4E-09
+1.3E-09
+5.0E-09
+4.6E-09
+4.0E-08
+6.7E-08
+3.7E-08
+2.0E-07
+2.5E-07
+3.5E-07
+3.4E-10
+9.2E-08
+2.9E-08
+4.3E-07
+4.0E-07
+1.1E-08
+2.6E-09
+1.2E-08
+
+External exposure from
+groundshine
 
 External exposure from
 cloudshine
 
-External exposure from
-groundshine
+Protection of the Ecological Balance
 
 eimm
 (mSv/h)/(Bq/m3)
 
 esol
 (mSv/h)/(Bq/m2)
-
-7.0E-10
-1.7E-10
-9.3E-10
-1.6E-12
-1.6E-09
-1.1E-09
-1.9E-08
-3.0E-10
-5.5E-11
-2.8E-11
-5.2E-09
-2.2E-11
-2.5E-08
-1.2E-11
-3.1E-09
-2.6E-08
-1.2E-11
-1.4E-11
-1.2E-11
-2.2E-13
-2.4E-09
-1.4E-11
-1.4E-11
 
 7.5E-11
 7.8E-12
@@ -21869,17 +22080,76 @@ esol
 2.4E-12
 2.1E-12
 
+External exposure from
+groundshine
+
+7.0E-10
+1.7E-10
+9.3E-10
+1.6E-12
+1.6E-09
+1.1E-09
+1.9E-08
+3.0E-10
+5.5E-11
+2.8E-11
+5.2E-09
+2.2E-11
+2.5E-08
+1.2E-11
+3.1E-09
+2.6E-08
+1.2E-11
+1.4E-11
+1.2E-11
+2.2E-13
+2.4E-09
+1.4E-11
+1.4E-11
+
+External exposure from
+cloudshine
+
 Dose coefficients for external exposure from immersion
 in a semi-infinite hemispherical cloud.
-esol:
 Dose coefficients for external exposure from ground
+esol:
 deposition over a wide area.
 Zero values: Values less than 4.0E-19 are given as 0.0E+00.
+
 eimm:
+
+Pr-143
+Pb-210
+Bi-210
+Po-210
+Ra-224
+Ra-226
+Th-227
+Th-228
+Th-230
+Th-232
+Pa-231
+U-234
+U-235
+U-238
+Np-237
+Np-239
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+Am-241
+Cm-242
+Cm-244
+
+Nuclide
 
 814.501
 
-Radiological Protection Ordinance
+814.501
+
+Radiological Protection. O
 
 Annex 7
 (Art. 24 para. 1 and 2)
@@ -21896,7 +22166,7 @@ critical person: infant (eb), ten-year old child (e10) or adult (Ad).
 Nuclide
 
 HTO
-C-14 (org62)
+C-14 (org66)
 Na-22
 Na-24
 Mn-54
@@ -21905,7 +22175,7 @@ Zn-65
 Br-82
 Sr-90/Y-90
 Tc-99m
-I-131 (el63)
+I-131 (el67)
 Cs-137/Ba137m
 Pu-239
 1.3
@@ -21981,7 +22251,7 @@ Minimum
 
 The immission limits for air can be calculated for additional radionuclides
 using the following formula:
-LI air [Bq/m 3 ] = min(
+LI air [Bq/m 3 ]  min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -21989,15 +22259,15 @@ LI air [Bq/m 3 ] = min(
 ;
 ;
 )
-DReb ⋅ einh,eb + Fabs ⋅ eimm ⋅ NH DRe10 ⋅ einh,e10 + Fabs ⋅ eimm ⋅ NH DRad ⋅ einh,ad + Fabs ⋅ eimm ⋅ NH
+DReb  einh,eb  Fabs  eimm  NH DRe10  einh,e10  Fabs  eimm  NH DRad  einh,ad  Fabs  eimm  NH
 
 where einh,eb, einh,e10 and einh,ad [mSv/Bq] are the inhalation dose coefficients
 for infants, ten-year-old children and adults, and eimm [(mSv/h)/(Bq/m3)] is
 the immersion dose coefficient (non-age-dependent). The inhalation and
 immersion dose coefficients are taken from Annexes 5 and 6.
 
-62
-63
+66
+67
 
 org = organic
 el = elemental
@@ -22115,7 +22385,7 @@ Minimum
 
 The immission limits for waters can be calculated for additional radionuclides using the following formula:
 
-LI eaux [Bq/l] = min(
+LI eaux [Bq/l]  min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22123,14 +22393,14 @@ LI eaux [Bq/l] = min(
 ;
 ;
 )
-eing,eb ⋅ CoEeb eing,e10 ⋅ CoEe10 eing,ad ⋅ CoEad
+eing,eb  CoEeb eing,e10  CoEe10 eing,ad  CoEad
 
 where eing,eb, eing,e10 and eing,ad [mSv/Bq] are the ingestion dose coefficients
 for infants, ten-year-old children and adults, and CoEeb, CoEe10, and CoEad
 
 132
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -22149,7 +22419,7 @@ then the mixtures are below the immission limits.
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 LI air1 LI air 2
 LI air n
 a1, a2, … an: airborne activity concentrations of nuclides 1, 2, …, n in
@@ -22160,7 +22430,7 @@ Bq/m3.
 a1
 a
 a
-+ 2 + ... + n < 1
+ 2  ...  n  1
 LI eau1 LI eau 2
 LI eau n
 a1, a2, …an: airborne activity concentrations of nuclides 1, 2, ..., n in Bq/l.
@@ -22173,7 +22443,7 @@ Bq/l.
 
 Protection of the Ecological Balance
 
-Annex 864
+Annex 868
 (Art. 46 para. 4 let. b, 80 para. 5 and 85 para. 5)
 
 Marking of controlled and supervised areas
@@ -22242,13 +22512,13 @@ d.
 
 the hazard warning symbol.
 
-64
+68
 
 134
 
 Revised by the correction of 5 June 2018 (AS 2018 2273).
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 814.501
 
@@ -22268,7 +22538,7 @@ Annex 9
 Activity values for the definition of high-activity sealed sources
 For radionuclides not listed in the Table below, the activity value is the D value
 given in the IAEA publication «Dangerous quantities of radioactive material
-(D values)» (EPR-D-VALUES 2006)65.
+(D values)» (EPR-D-VALUES 2006)69.
 Radionuclide
 
 Activity value (TBq)
@@ -22283,7 +22553,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be66
+Pu-239/Be70
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22307,18 +22577,18 @@ Yb-169
 2×101
 3×10-1
 
-65
-66
+69
+70
 
 136
 
-The IAEA publications referred to in this Ordinance can be accessed free of charge on the
-IAEA website at www.iaea.org > Publications.
+The IAEA publications referred to in this O can be accessed free of charge on the IAEA
+website at www.iaea.org > Publications.
 The activity of the alpha-emitting radionuclide is given.
 
 814.501
 
-Radiological Protection Ordinance
+Radiological Protection. O
 
 Annex 10
 (Art. 80 para. 2 let. b, 82 para. 1 and 2, 85 para. 2 let. b)
@@ -22338,9 +22608,9 @@ II
 III
 IV
 
-CS < 1.CS67
+CS < 1.CS71
 
-CA < 0.05.CA68
+CA < 0.05.CA72
 0.05.CA ≤ CA < 0.1.CA
 0.05.CA ≤ CA < 0.1.CA
 0.1.CA ≤ CA < 10.CA
@@ -22371,13 +22641,13 @@ D < 0.01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-67
+71
 
 Guidance value (Bq/cm2) for surface contamination as specified in Annex 3 Column 12;
 averaged over 100 cm2.
 Guidance value (Bq/m3) for chronic airborne activity as specified in Annex 3 Column 11.
 
-68
+72
 
 137
 
@@ -22390,9 +22660,9 @@ Annex 11
 
 Amendments to other legislation
 The ordinances below are amended as follows:
-…69
+…73
 
-69
+73
 
 138
 
