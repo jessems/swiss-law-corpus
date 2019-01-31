@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.31"
 title: "Verordnung über die Gebühren der Gerichte"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.31/versions/2359/show_as_json"
+version: "2019-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.31/versions/2806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren der Gerichte
 
 (Gebührentarif, GebT)
 
-Vom 15.11.2010 (Stand 01.01.2015)
+Vom 15.11.2010 (Stand 01.02.2019)
 
 Das Kantonsgericht des Kantons Basel-Landschaft,
 
@@ -75,13 +75,13 @@ beschliesst:
 
 <sup>4</sup> Der nachträgliche Erlass von Verfahrenskosten ist ausgeschlossen, wenn die unentgeltliche Prozessführung wegen Aussichtslosigkeit verweigert wurde oder mit Sicherheit verweigert worden wäre.
 
-<sup>5</sup> Über Kostenerlassgesuche entscheidet das Präsidium des Gerichts, welches den Entscheid gefällt hat. Erfolgt der Kosteneinzug durch die Gerichtsverwaltung, so ist diese für die Bewilligung der Stundung zuständig. \*
+<sup>5</sup> Über Kostenerlassgesuche entscheidet das Präsidium des Gerichts, welches den Entscheid gefällt hat. Erfolgt der Kosteneinzug durch die Gerichtsverwaltung, so ist diese für die Bewilligung der Stundung und von Ratenzahlungen zuständig. \*
 
 <sup>6</sup> Gegen den Entscheid über die Abweisung des Kostenerlassgesuchs kann die kostenpflichtige Person innert 10 Tagen seit Zustellung schriftlich und begründet Beschwerde erheben:
 
 - a. \* in Zivilsachen gegen Entscheide der Präsidien der Zivilkreisgerichte beim Präsidium des Kantonsgerichts, Abteilung Zivilrecht;
 - b. in Zivilsachen gegen Entscheide des Präsidiums des Kantonsgerichts bei der Dreierkammer des Kantonsgerichts, Abteilung Zivilrecht;
-- c. in Strafsachen bei der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht;
+- c. \* in Strafsachen beim Präsidium oder bei der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht;
 - d. in Verfassungs- und Verwaltungssachen beim Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht;
 - e. in Sozialversicherungssachen beim Kantonsgericht, Abteilung Sozialversicherungsrecht.
 
@@ -222,17 +222,21 @@ beschliesst:
 - b. die Beurteilung von Gesuchen um Anordnung der amtlichen Verteidigung;
 - c. die Beurteilung von Gesuchen um Gewährung der unentgeltlichen Rechtspflege für die Privatklägerschaft.
 
+<sup>2</sup> Die Kostenlosigkeit erstreckt sich nicht auf das Rechtsmittelverfahren. \*
+
 # 4 Gebühren in verwaltungsgerichtlichen Verfahren
 
 ###### § 16 Gebührenfestlegung
 
 <sup>1</sup> Verfahrensleitende Anordnungen, Zwischenentscheide und andere Verfügungen führen zu keiner separaten Gebühr, werden jedoch bei der Gebührenfestlegung des Endentscheids angemessen berücksichtigt.
 
+<sup>2</sup> Die Beurteilung von Gesuchen um unentgeltliche Rechtspflege ist kostenlos. Die Kostenlosigkeit erstreckt sich nicht auf das Einspracheverfahren. \*
+
 ###### § 17 Steuer- und Enteignungsgericht
 
 <sup>1</sup> Das Steuer- und Enteignungsgericht erhebt folgende Gebühren:
 
-- a. für einen Endentscheid des Präsidiums: CHF 100-500.
+- a. \* für einen Endentscheid des Präsidiums: CHF 100-1'000.
 - b. für einen Endentscheid der Dreierkammer: CHF 400-2'000.
 - c. für einen Endentscheid der Fünferkammer: CHF 500-5'000.
 
@@ -278,6 +282,11 @@ GS 37.0248
 | 31.10.2014 | 01.01.2015 | § 5 Abs. 6, Bst. a. | geändert | GS 2014.121 |
 | 31.10.2014 | 01.01.2015 | § 8 | Titel geändert | GS 2014.121 |
 | 31.10.2014 | 01.01.2015 | § 8 Abs. 1 | geändert | GS 2014.121 |
+| 14.12.2018 | 01.02.2019 | § 5 Abs. 5 | geändert | GS 2018.089 |
+| 14.12.2018 | 01.02.2019 | § 5 Abs. 6, Bst. c. | geändert | GS 2018.089 |
+| 14.12.2018 | 01.02.2019 | § 15 Abs. 2 | eingefügt | GS 2018.089 |
+| 14.12.2018 | 01.02.2019 | § 16 Abs. 2 | eingefügt | GS 2018.089 |
+| 14.12.2018 | 01.02.2019 | § 17 Abs. 1, Bst. a. | geändert | GS 2018.089 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -287,10 +296,15 @@ GS 37.0248
 | Ingress | 31.10.2014 | 01.01.2015 | geändert | GS 2014.121 |
 | § 1 Abs. 1, Bst. b. | 31.10.2014 | 01.01.2015 | geändert | GS 2014.121 |
 | § 5 Abs. 5 | 31.10.2014 | 01.01.2015 | geändert | GS 2014.121 |
+| § 5 Abs. 5 | 14.12.2018 | 01.02.2019 | geändert | GS 2018.089 |
 | § 5 Abs. 6, Bst. a. | 31.10.2014 | 01.01.2015 | geändert | GS 2014.121 |
+| § 5 Abs. 6, Bst. c. | 14.12.2018 | 01.02.2019 | geändert | GS 2018.089 |
 | § 8 | 31.10.2014 | 01.01.2015 | Titel geändert | GS 2014.121 |
 | § 8 Abs. 1 | 31.10.2014 | 01.01.2015 | geändert | GS 2014.121 |
 | § 8 Abs. 2, Bst. i. | 29.10.2012 | 01.11.2012 | eingefügt | GS 37.1109 |
+| § 15 Abs. 2 | 14.12.2018 | 01.02.2019 | eingefügt | GS 2018.089 |
+| § 16 Abs. 2 | 14.12.2018 | 01.02.2019 | eingefügt | GS 2018.089 |
+| § 17 Abs. 1, Bst. a. | 14.12.2018 | 01.02.2019 | geändert | GS 2018.089 |
 
 [^1]: GS 34.161, SGS 170
 [^2]: GS 34.161, SGS 170
