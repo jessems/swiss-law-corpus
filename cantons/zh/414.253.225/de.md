@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.225"
 title: "Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-06-01"
-source: "https://zh.odat.ch/cc/414.253.225-069.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.225-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23762"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 <sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Physiotherapie des Departements Gesundheit.
 
-<sup>2</sup> Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) durchgeführt.
+<sup>2</sup> ...[^3]
 
 ###### § 2 Anhang
 
@@ -67,27 +67,17 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zur Aufnahme
 
 Die Zulassung von Personen mit einem dem Bachelor in Physiotherapie entsprechenden ausländischen Abschluss wird einzeln geprüft. Kriterien für die Äquivalenzprüfung werden im Anhang geregelt. Die Studiengangleitung entscheidet über die Zulassung.
 
-###### § 8 Aufnahmeprüfung zur fachlichen Eignung
+###### § 8[^4] d. Aufnahmeprüfung fachliche Eignung
 
-<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung zur fachlichen Eignung durchlaufen. Sie besteht aus einem Interview, das teilweise in Deutsch, teilweise in Englisch durchgeführt wird.
+<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
 
-<sup>2</sup> Es werden die folgenden Fähigkeiten überprüft:
+<sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung fachliche Eignung werden im Anhang festgelegt.
 
-- a. Vertiefungsrelevante Fachkompetenz: Weiterentwicklungen in eigenem Arbeitsfeld, Kenntnisse über den Forschungsprozess und eigene Forschungsideen,
-- b. Motivation und Lernpotential: organisatorische Vorbereitung des Studiums, getroffene Abmachungen mit Arbeitgeber, Zielsetzungen,
-- c. Ausdrucksfähigkeit in Englisch.
+<sup>3</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
 
-<sup>3</sup> Die Fähigkeiten werden bewertet.
+###### § 9[^4] Endgültige Abweisung an einer anderen Hochschule
 
-<sup>4</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung werden im Anhang festgelegt.
-
-###### § 9 Zulassung zum Studium
-
-<sup>1</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung zur fachlichen Eignung voraus.
-
-<sup>2</sup> Bewerberinnen und Bewerber haben die Aufnahmeprüfung zur fachlichen Eignung bestanden, wenn die Kriterien gemäss § 8 Abs. 2 lit. a–c erfüllt werden.
-
-<sup>3</sup> Die Nichtzulassung aufgrund beschränkter Studienplätze bleibt vorbehalten.
+Personen, die an einer anderen Fachhochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
 
 # C. Studium
 
@@ -164,5 +154,26 @@ Der Masterstudiengang in Physiotherapie wird mit dem Titel «Master of Science Z
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
+# Anhang[^5] zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
 [^1]: OS 65, 237. Vom Fachhochschulrat genehmigt am 20. April 2010.
 [^2]: LS 414.252.3.
+[^3]: Aufgehoben durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^4]: Fassung gemäss B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Eingefügt durch B vom 23. August 2018 (OS 74, 20; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
