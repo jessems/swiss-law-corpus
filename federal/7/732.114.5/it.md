@@ -4,205 +4,125 @@ sr: "732.114.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/269"
 title: "Ordinanza del DATEC del 16 aprile 2008 sulla metodica e le condizioni marginali per la verifica dei criteri per la messa fuori servizio temporanea di centrali nucleari"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-269-20080501-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20190201/it/xml/fedlex-data-admin-ch-eli-cc-2008-269-20190201-it-xml-5.xml"
+format: "akn"
 ---
 
 732.114.5
-Ordinanza del DATEC
-sulla metodica e le condizioni marginali per la
-verifica dei criteri per la messa fuori servizio temporanea
-di centrali nucleari
-del 16 aprile 2008 (Stato 1° maggio 2008)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni,
-visto l’articolo 44 capoverso 2 dell’ordinanza del 10 dicembre 20041 sull’energia
-nucleare (OENu),
+Ordinanza del DATEC <br>sulla metodica e le condizioni marginali per la verifica dei criteri per la messa fuori servizio temporanea di centrali nucleari
+
+del 16 aprile 2008 (Stato 1° febbraio 2019)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni,
+
+visto l’articolo 44 capoverso 2 dell’ordinanza del 10 dicembre 2004[^1] sull’energia nucleare (OENu),
+
 ordina:
 
-Capitolo 1: Oggetto
-Art. 1
-La presente ordinanza disciplina la metodica e le condizioni marginali per la valutazione dei criteri per la messa fuori servizio temporanea di centrali nucleari a causa di
-errori di riferimento e variazioni del riferimento dovute all’invecchiamento.
+# Sezione 1:[^2] Oggetto
 
-Capitolo 2: Messa fuori servizio a causa di errori di riferimento
-Art. 2
+###### Art. 1
 
-Verifica del riferimento
+La presente ordinanza disciplina la metodica e le condizioni marginali per la valutazione dei criteri di cui all’articolo 44 capoverso 1 OENu.
 
-1 Il titolare della licenza d’esercizio deve verificare senza indugio il riferimento della
+# Sezione 2: Raffreddamento del nocciolo[^3]
 
-centrale nucleare, se:
-a.
+###### Art. 2 Verifica del raffreddamento del nocciolo[^4]
 
-deve supporre che, a causa di un errore di riferimento, non sono più assicurate la capacità di raffreddamento del nocciolo in caso di incidenti, l’integrità del circuito primario o l’integrità del contenitore;
+<sup>1</sup>
 
-b.
+Il titolare della licenza d’esercizio (titolare della licenza) deve verificare senza indugio il raffreddamento del nocciolo, se:[^5]
 
-nella sua centrale nucleare si sono verificati eventi o riscontri che secondo la
-scala di valutazione internazionale degli incidenti AIEA-INES, secondo
-l’allegato 6 numero 2 OENu, sono classificati al livello 1 o ad un livello più
-alto;
+- a.[^6] deve supporre che il criterio di cui all’articolo 44 capoverso 1 lettera a OENu è soddisfatto;
+- b. nella sua centrale nucleare si sono verificati eventi o riscontri che secondo la scala di valutazione internazionale degli incidenti AIEA-INES, secondo l’allegato 6 numero 2 OENu, sono classificati al livello 1 o ad un livello più alto;
+- c. in un’altra centrale nucleare in Svizzera o all’estero si sono verificati eventi o riscontri che secondo la scala di valutazione internazionale AIEA-INES degli incidenti, secondo l’allegato 6 numero 2 OENu, sono classificati al livello 2 o ad un livello più alto;
+- d. lo ordina l’autorità di vigilanza secondo l’articolo 6 OENu.
 
-c.
+<sup>2</sup> Il titolare della licenza comunica senza indugio all’autorità di vigilanza il risultato della verifica.
 
-in un’altra centrale nucleare in Svizzera o all’estero si sono verificati eventi
-o riscontri che secondo la scala di valutazione internazionale AIEA-INES
-degli incidenti, secondo l’allegato 6 numero 2 OENu, sono classificati al
-livello 2 o ad un livello più alto;
+<sup>3</sup> L’autorità di vigilanza è incaricata di definire in direttive i requisiti relativi alla verifica del raffreddamento del nocciolo.[^7]
 
-d.
+###### Art. 3[^8]
 
-lo ordina l’autorità di vigilanza secondo l’articolo 6 OENu.
+# Sezione 3: Integrità del circuito primario[^9]
 
-RU 2007 1817
-1
-RS 732.11
+###### Art. 4 Infragilimento del contenitore in pressione del reattore
 
-1
+<sup>1</sup> Il titolare della licenza deve stabilire periodicamente la temperatura di riferimento per la rottura fragile attuale registrata e l’energia di impatto in campo duttile attuale del materiale del contenitore in pressione del reattore, con prove di resilienza o prove di resistenza meccanica.
 
-732.114.5
+<sup>2</sup> Quali regole tecniche riconosciute per stabilire la temperatura di riferimento per la rottura fragile attuale registrata e l’energia di impatto in campo duttile attuale dalle prove di resilienza o prove di resistenza meccanica sono considerate le norme dell’USNRC[^10].
 
-Energia
+<sup>3</sup>
 
-2 Il titolare della licenza comunica senza indugio all’autorità di vigilanza il risultato
+Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se:
 
-della verifica.
-Art. 3
+- a. la temperatura di riferimento per la rottura fragile attuale registrata dalla parete interna a una profondità di un quarto dello spessore della parete raggiunge il valore di 93 °C; o
+- b. l’energia di impatto in campo duttile da prove di resilienza scende sotto i 68 Joule.
 
-Messa fuori servizio
+###### Art. 5 Fessure nel circuito primario
 
-Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la
-centrale nucleare se la verifica fatta in base all’articolo 2 indica che le dosi limite,
-secondo gli articoli 94 capoversi 3–5 e 96 capoverso 5 dell’ordinanza del 22 giugno
-19942 sulla radioprotezione, non sono rispettate.
+<sup>1</sup> Il titolare della licenza deve controllare periodicamente gli equipaggiamenti meccanici sotto pressione della classe di sicurezza 1 alla ricerca di fessure o cali di pressione, secondo l’allegato 4 numero 3.1 lettera a OENu, con eccezione delle condotte con diametro nominale minore o uguale a 25 mm.
 
-Capitolo 3:
-Messa fuori servizio a causa di danni dovuti all’invecchiamento
-Sezione 1: Integrità del circuito primario
-Art. 4
+<sup>2</sup> Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se vengono trovate fessure penetranti le pareti.
 
-Infragilimento del contenitore in pressione del reattore
+###### Art. 6 Spessore della parete del circuito primario
 
-1 Il titolare della licenza deve stabilire periodicamente la temperatura di riferimento
+<sup>1</sup> Il titolare della licenza deve controllare periodicamente gli equipaggiamenti meccanici sotto pressione della classe di sicurezza 1, secondo l’allegato 4 numero 3.1 lettera a OENu, ad eccezione delle condotte con diametro nominale minore o uguale a 25 mm, alla ricerca di diminuzioni dello spessore della parete.
 
-per la rottura fragile attuale registrata e l’energia di impatto in campo duttile attuale
-del materiale del contenitore in pressione del reattore, con prove di resilienza o
-prove di resistenza meccanica.
-2 Quali regole tecniche riconosciute per stabilire la temperatura di riferimento per la
+<sup>2</sup> Quali regole tecniche riconosciute per determinare lo spessore minimo della parete sono considerate le norme dell’ASME-Codes[^11].
 
-rottura fragile attuale registrata e l’energia di impatto in campo duttile attuale dalle
-prove di resilienza o prove di resistenza meccanica sono considerate le norme
-dell’USNRC3.
-3 Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la
+<sup>3</sup> Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se riscontra valori inferiori allo spessore minimo della parete per la pressione di riferimento (senza supplementi, fattore di sicurezza uguale a 1.0).
 
-centrale nucleare se:
-a.
+###### Art. 6a[^12] Verifica senza indugio del circuito primario
 
-la temperatura di riferimento per la rottura fragile attuale registrata dalla
-parete interna a una profondità di un quarto dello spessore della parete raggiunge il valore di 93 ºC; o
+La disposizione di cui all’articolo 4 e i controlli di cui agli articoli 5 e 6 devono essere eseguiti senza indugio se si verificano eventi o riscontri o se l’autorità di vigilanza lo ordina.
 
-b.
+# Sezione 4: Integrità del contenitore[^13]
 
-l’energia di impatto in campo duttile da prove di resilienza scende sotto i
-68 Joule.
+###### Art. 7 Spessore della parete dell’involucro a pressione in acciaio
 
-Art. 5
+<sup>1</sup> Il titolare della licenza deve controllare periodicamente l’involucro a pressione in acciaio alla ricerca di diminuzioni dello spessore delle pareti.
 
-Fessure nel circuito primario
+<sup>2</sup> Quali regole tecniche riconosciute per determinare lo spessore minimo della parete dell’involucro a pressione in acciaio sono considerate le norme dell’ASME-Codes[^14].
 
-1 Il titolare della licenza deve controllare periodicamente gli equipaggiamenti mec-
+<sup>3</sup> Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se riscontra valori inferiori allo spessore minimo della parete per la pressione di riferimento (senza supplementi, fattore di sicurezza uguale a 1.0).
 
-canici sotto pressione della classe di sicurezza 1 alla ricerca di fessure o cali di
-pressione, secondo l’allegato 4 numero 3.1 lettera a OENu, con eccezione delle
-condotte con diametro nominale minore o uguale a 25 mm.
-2 Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la
+###### Art. 8 Crepe e scrostamenti nell’involucro di calcestruzzo
 
-centrale nucleare se vengono trovate fessure penetranti le pareti.
+<sup>1</sup> Il titolare della licenza deve controllare periodicamente lo stato dell’involucro di calcestruzzo del contenitore.
 
-2
-3
+<sup>2</sup>
 
-2
+Deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se, con crepe di larghezza maggiore di 0,5 mm e scrostamenti:
 
-RS 814.501
-United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev. 2
+- a. è danneggiata più del 20 per cento della superficie di calcestruzzo;
+- b. nell’ambito di componenti di calcestruzzo rinforzati, è danneggiata più del 10 per cento della superficie di calcestruzzo.
 
-Metodica e condizioni marginali per la verifica dei criteri
-per la messa fuori servizio temporanea di centrali nucleari
+###### Art. 8a[^15] Verifica senza indugio del contenitore
 
-Art. 6
+I controlli di cui agli articoli 7 e 8 devono essere eseguiti senza indugio se si verificano eventi o riscontri o se l’autorità di vigilanza lo ordina.
 
-732.114.5
+# Sezione 5: Entrata in vigore[^16]
 
-Spessore della parete del circuito primario
+###### Art. 9
 
-1 Il titolare della licenza deve controllare periodicamente gli equipaggiamenti mec-
-
-canici sotto pressione della classe di sicurezza 1, secondo l’allegato 4 numero 3.1
-lettera a OENu, ad eccezione delle condotte con diametro nominale minore o uguale
-a 25 mm, alla ricerca di diminuzioni dello spessore della parete.
-2 Quali regole tecniche riconosciute per determinare lo spessore minimo della parete
-
-sono considerate le norme dell’ASME-Codes4.
-3 Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la
-
-centrale nucleare se riscontra valori inferiori allo spessore minimo della parete per la
-pressione di riferimento (senza supplementi, fattore di sicurezza uguale a 1.0).
-
-Sezione 2: Integrità del contenitore
-Art. 7
-
-Spessore della parete dell’involucro a pressione in acciaio
-
-1 Il titolare della licenza deve controllare periodicamente l’involucro a pressione in
-
-acciaio alla ricerca di diminuzioni dello spessore delle pareti.
-2 Quali regole tecniche riconosciute per determinare lo spessore minimo della parete
-
-dell’involucro a pressione in acciaio sono considerate le norme dell’ASME-Codes5.
-3 Il titolare della licenza deve mettere senza indugio fuori servizio temporaneo la
-
-centrale nucleare se riscontra valori inferiori allo spessore minimo della parete per la
-pressione di riferimento (senza supplementi, fattore di sicurezza uguale a 1.0).
-Art. 8
-
-Crepe e scrostamenti nell’involucro di calcestruzzo
-
-1 Il titolare della licenza deve controllare periodicamente lo stato dell’involucro di
-
-calcestruzzo del contenitore.
-2 Deve mettere senza indugio fuori servizio temporaneo la centrale nucleare se, con
-
-crepe di larghezza maggiore di 0,5 mm e scrostamenti:
-
-4
-5
-
-a.
-
-è danneggiata più del 20 per cento della superficie di calcestruzzo;
-
-b.
-
-nell’ambito di componenti di calcestruzzo rinforzati, è danneggiata più del
-10 per cento della superficie di calcestruzzo.
-
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NB, NB-3640, edizione 2004
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NB, NB-3640, edizione 2004
-
-3
-
-732.114.5
-
-Capitolo 4: Entrata in vigore
-Art. 9
 La presente ordinanza entra in vigore il 1° maggio 2008.
 
-4
-
-Energia
+[^1]: RS 732.11
+[^2]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^4]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^5]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^7]: Introdotto dal n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^8]: Abrogato dal n. I dell’O del DATEC del 7 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 187).
+[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^10]: United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev. 2.
+[^11]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NB, NB‑3640, edizione 2004.
+[^12]: Introdotto dal n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^13]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^14]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NB, NB‑3640, edizione 2004.
+[^15]: Introdotto dal n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
+[^16]: Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 187).
