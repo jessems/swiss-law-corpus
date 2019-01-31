@@ -4,221 +4,126 @@ sr: "732.114.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/269"
 title: "Ordonnance du DETEC du 16 avril 2008 sur la méthode et sur les standards de vérification des critères de la mise hors service provisoire d'une centrale nucléaire"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-269-20080501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20190201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-269-20190201-fr-xml-5.xml"
+format: "akn"
 ---
 
 732.114.5
-Ordonnance du DETEC
-sur la méthode et sur les standards de vérification des
-critères de la mise hors service provisoire d’une
-centrale nucléaire
-du 16 avril 2008 (Etat le 1er mai 2008)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication,
-vu l’art. 44, al. 2, de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire
-(OENu)1,
+Ordonnance du DETEC <br>sur la méthode et sur les standards de vérification des critères de la mise hors service provisoire d’une centrale nucléaire
+
+du 16 avril 2008 (État le 1<sup>er</sup> février 2019)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,
+
+vu l’art. 44, al. 2, de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire (OENu)[^1],
+
 arrête:
 
-Chapitre 1
+# Section 1[^2] Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-La présente ordonnance réglemente la méthode et les standards de vérification des
-critères de la mise hors service provisoire d’une centrale nucléaire en raison
-d’erreurs de conception et d’écarts par rapport à la conception dus au vieillissement.
+La présente ordonnance réglemente la méthode et les standards de vérification des critères visés à l’art. 44, al. 1, OENu[^3].
 
-Chapitre 2
+# Section 2 Refroidissement du cœur du réacteur[^4]
 
-Mise hors service en raison d’erreurs de conception
+###### Art. 2 Vérification du refroidissement du cœur du réacteur[^5]
 
-Art. 2
+<sup>1</sup>
 
-Examen de la conception
+Le détenteur d’une autorisation d’exploitation (détenteur de l’autorisation) est tenu de vérifier sans délai le refroidissement du cœur du réacteur:[^6]
 
-1 Le détenteur d’une autorisation d’exploitation (détenteur de l’autorisation) est tenu
+- a.[^7] lorsqu’il doit supposer que le critère visé à l’art. 44, al. 1, let. a, OENu est rempli;
+- b. lorsque des événements survenus ou des constats effectués dans sa centrale nucléaire sont classés au niveau 1 ou à un niveau supérieur sur l’échelle internationale des événements nucléaires INES conformément à l’annexe 6, ch. 2 OENu;
+- c. lorsque des événements survenus ou des constats effectués dans une autre centrale nucléaire suisse ou étrangère sont classés au niveau 2 ou à un niveau supérieur sur l’échelle internationale des événements nucléaires INES au sens de l’annexe 6, ch. 2 OENu;
+- d. lorsque l’autorité de surveillance l’ordonne en vertu de l’art. 6 OENu.
 
-d'examiner la conception de la centrale nucléaire sans délai:
-a.
+<sup>2</sup> Il communique dans les meilleurs délais le résultat de l’examen à l’autorité de surveillance.
 
-lorsqu’il doit supposer qu’en raison d’une erreur de conception, la capacité
-de refroidissement du cœur du réacteur après une défaillance, l’intégrité du
-circuit primaire ou l’intégrité de l’enceinte de confinement n’est plus
-assurée;
+<sup>3</sup> L’autorité de surveillance est chargée de régler dans des directives les exigences à respecter pour la vérification du refroidissement du cœur du réacteur.[^8]
 
-b.
+###### Art. 3[^9]
 
-lorsque des événements survenus ou des constats effectués dans sa centrale
-nucléaire sont classés au niveau 1 ou à un niveau supérieur sur l’échelle
-internationale des événements nucléaires INES conformément à l’annexe 6,
-ch. 2 OENu;
+## Section 3 Intégrité du circuit primaire[^10]
 
-RO 2008 1817
-1
-RS 732.11
+###### Art. 4 Fragilisation de la cuve du réacteur
 
-1
+<sup>1</sup> Le détenteur de l’autorisation est tenu de déterminer périodiquement la température de référence ajustée de transition ductile-fragile de la résilience ainsi que la valeur effective du palier ductile de la résilience des matériaux composant la cuve du réacteur au moyen d’essais de résilience ou de mécanique de rupture.
 
-732.114.5
+<sup>2</sup> Les normes de l’USNRC[^11] sont les règles techniques reconnues pour déterminer la température de référence ajustée de transition ductile-fragile de la résilience et la valeur effective du palier ductile de la résilience au moyen d’essais de résilience ou de mécanique de rupture.
 
-Energie
+<sup>3</sup>
 
-c.
+Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service provisoire de la centrale nucléaire:
 
-lorsque des événements survenus ou des constats effectués dans une autre
-centrale nucléaire suisse ou étrangère sont classés au niveau 2 ou à un niveau
-supérieur sur l’échelle internationale des événements nucléaires INES au
-sens de l’annexe 6, ch. 2 OENu;
+- a. lorsque la température de référence ajustée de transition ductile-fragile de la résilience atteint 93 °C à un quart de l’épaisseur de la paroi à partir de la face intérieure, ou
+- b. lorsque la valeur effective du palier ductile de la résilience déterminée au moyen d’essais de résilience devient inférieure à 68 Joules.
 
-d.
+###### Art. 5 Fissures dans l’enveloppe du circuit primaire
 
-lorsque l’autorité de surveillance l’ordonne en vertu de l’art. 6 OENu.
+<sup>1</sup> Le détenteur de l’autorisation est tenu de vérifier périodiquement si les équipements mécaniques sous pression de la classe de sécurité 1 selon l’annexe 4, ch. 3.1, let. a OENu, à l’exception des tuyauteries d’un diamètre nominal inférieur ou égal à 25 mm, présentent des fissures et de contrôler en permanence s’ils présentent des fuites.
 
-2 Il communique dans les meilleurs délais le résultat de l'examen à l’autorité de
+<sup>2</sup> Il doit procéder, sans délai, à la mise hors service provisoire de la centrale nucléaire si des fissures traversant la paroi sont constatées.
 
-surveillance.
-Art. 3
+###### Art. 6 Epaisseur de la paroi de l’enveloppe du circuit primaire
 
-Mise hors service
+<sup>1</sup> Le détenteur de l’autorisation est tenu de vérifier périodiquement si l’épaisseur de la paroi des équipements mécaniques sous pression de la classe de sécurité 1 selon l’annexe 4, ch. 3.1, let. a OENu, à l’exception des tuyauteries d’un diamètre nominal inférieur ou égal à 25 mm, diminue.
 
-Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service
-provisoire de la centrale nucléaire lorsque l'examen en vertu de l’art. 2 montre que
-les limites de dose selon les art. 94, al. 3 à 5 et 96, al. 5, de l’ordonnance du 22 juin
-1994 sur la radioprotection2 ne sont pas respectées.
+<sup>2</sup> Les normes du code ASME[^12] sont les règles techniques reconnues pour déterminer l’épaisseur minimale de la paroi.
 
-Chapitre 3
-Mise hors service en raison de dommages dus au vieillissement
-Section 1
-Intégrité du circuit primaire
-Art. 4
+<sup>3</sup> Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service provisoire de la centrale nucléaire lorsque l’épaisseur de la paroi est inférieure à l’épaisseur minimale calculée pour la pression de la conception (sans suppléments, avec un coefficient de sécurité égal à 1.0).
 
-Fragilisation de la cuve du réacteur
+###### Art. 6a[^13] Examen immédiat du circuit primaire
 
-1 Le détenteur de l’autorisation est tenu de déterminer périodiquement la tempéra-
+En cas d’événements ou de constats ou si l’autorité de surveillance l’ordonne, le détenteur doit procéder immédiatement à la détermination des valeurs prévue à l’art. 4 et aux vérifications visées aux art. 5 et 6.
 
-ture de référence ajustée de transition ductile-fragile de la résilience ainsi que la
-valeur effective du palier ductile de la résilience des matériaux composant la cuve du
-réacteur au moyen d’essais de résilience ou de mécanique de rupture.
-2 Les normes de l’USNRC3 sont les règles techniques reconnues pour déterminer la
-température de référence ajustée de transition ductile-fragile de la résilience et la
-valeur effective du palier ductile de la résilience au moyen d’essais de résilience ou
-de mécanique de rupture.
-3 Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service
+## Section 4 Intégrité de l’enceinte de confinement[^14]
 
-provisoire de la centrale nucléaire:
+###### Art. 7 Epaisseur de la paroi de l’enceinte à pression en acier
 
-2
-3
+<sup>1</sup> Le détenteur de l’autorisation est tenu de vérifier périodiquement si l’épaisseur de la paroi de l’enceinte à pression en acier diminue.
 
-2
+<sup>2</sup> Les normes du code ASME[^15] sont les règles techniques reconnues pour déterminer l’épaisseur minimale de la paroi de l’enceinte à pression en acier.
 
-a.
+<sup>3</sup> Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service provisoire de la centrale nucléaire lorsque l’épaisseur de la paroi est inférieure à l’épaisseur minimale calculée pour la pression de la conception (sans suppléments, avec un coefficient de sécurité égal à 1.0).
 
-lorsque la température de référence ajustée de transition ductile-fragile de la
-résilience atteint 93°C à un quart de l’épaisseur de la paroi à partir de la face
-intérieure, ou
+###### Art. 8 Fissures et effritement de l’enveloppe en béton
 
-b.
+<sup>1</sup> Le détenteur de l’autorisation doit vérifier périodiquement l’état de l’enveloppe en béton du confinement.
 
-lorsque la valeur effective du palier ductile de la résilience déterminée au
-moyen d’essais de résilience devient inférieure à 68 Joules.
+<sup>2</sup>
 
-RS 814.501
-United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev.2
+Il doit procéder, sans délai, à la mise hors service provisoire de la centrale nucléaire lorsque des fissures de plus de 0,5 mm de largeur et des effritements:
 
-Méthode et standards de vérification des critères de la mise
-hors service provisoire d’une centrale nucléaire
+- a. endommagent plus de 20 % de la surface en béton, ou
+- b. endommagent plus de 10 % de la surface en béton dans le secteur des éléments de construction précontraints.
 
-Art. 5
+###### Art. 8a[^16] Examen immédiat de l’enceinte de confinement
 
-732.114.5
+En cas d’événements ou de constats ou si l’autorité de surveillance l’ordonne, le détenteur doit procéder immédiatement aux vérifications visées aux art. 7 et 8.
 
-Fissures dans l’enveloppe du circuit primaire
+# Section 5 Entrée en vigueur[^17]
 
-1 Le détenteur de l’autorisation est tenu de vérifier périodiquement si les équipe-
+###### Art. 9
 
-ments mécaniques sous pression de la classe de sécurité 1 selon l’annexe 4, ch. 3.1,
-let. a OENu, à l’exception des tuyauteries d’un diamètre nominal inférieur ou égal à
-25 mm, présentent des fissures et de contrôler en permanence s’ils présentent des
-fuites.
-2 Il
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2008.
 
-doit procéder, sans délai, à la mise hors service provisoire de la centrale
-nucléaire si des fissures traversant la paroi sont constatées.
-Art. 6
-
-Epaisseur de la paroi de l’enveloppe du circuit primaire
-
-1 Le détenteur de l’autorisation est tenu de vérifier périodiquement si l’épaisseur de
-
-la paroi des équipements mécaniques sous pression de la classe de sécurité 1 selon
-l’annexe 4, ch. 3.1, let. a OENu, à l’exception des tuyauteries d’un diamètre nominal
-inférieur ou égal à 25 mm, diminue.
-2 Les normes du code ASME4 sont les règles techniques reconnues pour déterminer
-
-l’épaisseur minimale de la paroi.
-3 Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service
-
-provisoire de la centrale nucléaire lorsque l’épaisseur de la paroi est inférieure à
-l’épaisseur minimale calculée pour la pression de la conception (sans suppléments,
-avec un coefficient de sécurité égal à 1.0).
-
-Section 2
-
-Intégrité de l’enceinte de confinement
-
-Art. 7
-
-Epaisseur de la paroi de l’enceinte à pression en acier
-
-1 Le détenteur de l’autorisation est tenu de vérifier périodiquement si l’épaisseur de
-
-la paroi de l’enceinte à pression en acier diminue.
-2 Les normes du code ASME5 sont les règles techniques reconnues pour déterminer
-
-l’épaisseur minimale de la paroi de l’enceinte à pression en acier.
-3 Le détenteur de l’autorisation doit procéder, sans délai, à la mise hors service
-
-provisoire de la centrale nucléaire lorsque l’épaisseur de la paroi est inférieure à
-l’épaisseur minimale calculée pour la pression de la conception (sans suppléments,
-avec un coefficient de sécurité égal à 1.0).
-
-4
-5
-
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NE, NE-3640, édition 2004
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NE, NE-3320, édition 2004
-
-3
-
-732.114.5
-
-Energie
-
-Art. 8
-Fissures et effritement de l’enveloppe en béton
-1 Le détenteur de l’autorisation doit vérifier périodiquement l’état de l’enveloppe en
-béton du confinement.
-2 Il doit procéder, sans délai, à la mise hors service provisoire de la centrale
-nucléaire lorsque des fissures de plus de 0,5 mm de largeur et des effritements:
-a.
-
-endommagent plus de 20 % de la surface en béton, ou
-
-b.
-
-endommagent plus de 10 % de la surface en béton dans le secteur des éléments de construction précontraints.
-
-Chapitre 4
-
-Entrée en vigueur
-
-Art. 9
-La présente ordonnance entre en vigueur le 1er mai 2008.
-
-4
+[^1]: RS 732.11
+[^2]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^3]: RS 732.11
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^8]: Introduit par le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^9]: Abrogé par le ch. I de l’O du DETEC du 7 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 187).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^11]: United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev.2.
+[^12]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NE, NE-3640, édition 2004.
+[^13]: Introduit par le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^15]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NE, NE-3320, édition 2004.
+[^16]: Introduit par le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 187).

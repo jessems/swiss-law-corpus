@@ -4,202 +4,128 @@ sr: "732.114.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/269"
 title: "Verordnung des UVEK vom 16. April 2008 über die Methodik und die Randbedingungen zur Überprüfung der Kriterien für die vorläufige Ausserbetriebnahme von Kernkraftwerken"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-269-20080501-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/269/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2008-269-20190201-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung des UVEK
-über die Methodik und die Randbedingungen
-zur Überprüfung der Kriterien für die vorläufige
-Ausserbetriebnahme von Kernkraftwerken
-
 732.114.5
 
-vom 16. April 2008 (Stand am 1. Mai 2008)
+Verordnung des UVEK <br>über die Methodik und die Randbedingungen zur Überprüfung der Kriterien für die vorläufige Ausserbetriebnahme von Kernkraftwerken
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation,
-gestützt auf Artikel 44 Absatz 2 der Kernenergieverordnung vom
-10. Dezember 20041 (KEV),
+vom 16. April 2008 (Stand am 1. Februar 2019)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation,
+
+gestützt auf Artikel 44 Absatz 2 der Kernenergieverordnung vom 10. Dezember 2004[^1] (KEV),
+
 verordnet:
 
-1. Kapitel: Gegenstand
-Art. 1
-Diese Verordnung regelt die Methodik und die Randbedingungen zur Überprüfung
-der Kriterien für die vorläufige Ausserbetriebnahme von Kernkraftwerken aufgrund
-von Auslegungsfehlern und aufgrund von alterungsbedingten Abweichungen von
-der Auslegung.
+# 1. Abschnitt:[^2] Gegenstand
 
-2. Kapitel: Ausserbetriebnahme wegen Auslegungsfehlern
-Art. 2
+###### Art. 1
 
-Überprüfung der Auslegung
+Diese Verordnung regelt die Methodik und die Randbedingungen zur Überprüfung der Kriterien gemäss Art. 44 Abs. 1 KEV[^3].
 
-1 Der Inhaber der Betriebsbewilligung (Bewilligungsinhaber) hat die Auslegung des
+# 2. Abschnitt: Kernkühlung[^4]
 
-Kernkraftwerks unverzüglich zu überprüfen, wenn:
-a.
+###### Art. 2 Überprüfung der Kernkühlung[^5]
 
-er annehmen muss, dass aufgrund eines Auslegungsfehlers die Kernkühlbarkeit bei Störfällen, die Integrität des Primärkreislaufs oder die Integrität des
-Containments nicht mehr gewährleistet sind;
+<sup>1</sup>
 
-b.
+Der Inhaber der Betriebsbewilligung (Bewilligungsinhaber) hat die Kernkühlung unverzüglich zu überprüfen, wenn:[^6]
 
-in seinem Kernkraftwerk Ereignisse oder Befunde eingetreten sind, die nach
-der internationalen Störfall-Bewertungsskala INES nach Anhang 6 Ziffer 2
-der KEV der Stufe 1 oder höher zugeordnet werden;
+- a.[^7] er annehmen muss, dass das Kriterium nach Art. 44 Abs. 1 Bst. a KEV[^8] erfüllt ist;
+- b. in seinem Kernkraftwerk Ereignisse oder Befunde eingetreten sind, die nach der internationalen Störfall-Bewertungsskala INES nach Anhang 6 Ziffer 2 der KEV der Stufe 1 oder höher zugeordnet werden;
+- c. in einem anderen in- oder ausländischen Kernkraftwerk Ereignisse oder Befunde eingetreten sind, die nach der internationalen Störfall-Bewertungsskala INES nach Anhang 6 Ziffer 2 der KEV der Stufe 2 oder höher zugeordnet werden;
+- d. die Aufsichtsbehörde nach Artikel 6 KEV dies anordnet.
 
-AS 2008 1817
-1
-SR 732.11
+<sup>2</sup> Er teilt das Ergebnis der Überprüfung unverzüglich der Aufsichtsbehörde mit.
 
-1
+<sup>3</sup> Die Aufsichtsbehörde wird beauftragt, die Anforderungen an die Überprüfung der Kernkühlung in Richtlinien zu regeln.[^9]
 
-732.114.5
+###### Art. 3[^10]
 
-Energie
+# 3. Abschnitt: Integrität des Primärkreislaufs[^11]
 
-c.
+###### Art. 4 Versprödung des Reaktordruckbehälters
 
-in einem anderen in- oder ausländischen Kernkraftwerk Ereignisse oder Befunde eingetreten sind, die nach der internationalen Störfall-Bewertungsskala INES nach Anhang 6 Ziffer 2 der KEV der Stufe 2 oder höher zugeordnet werden;
+<sup>1</sup> Der Bewilligungsinhaber hat die aktuelle justierte Sprödbruch-Referenztemperatur und die aktuelle Hochlagenenergie des Reaktordruckbehältermaterials aus Kerbschlagbiegeversuchen oder bruchmechanischen Versuchen periodisch zu bestimmen.
 
-d.
+<sup>2</sup> Als anerkannte Regeln der Technik zur Bestimmung der aktuellen justierten Sprödbruch-Referenztemperatur und der aktuellen Hochlagenenergie aus Kerbschlagbiegeversuchen oder bruchmechanischen Versuchen gelten die Normen der USNRC[^12].
 
-die Aufsichtsbehörde nach Artikel 6 KEV dies anordnet.
+<sup>3</sup>
 
-2 Er teilt das Ergebnis der Überprüfung unverzüglich der Aufsichtsbehörde mit.
+Der Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn:
 
-Art. 3
+- a. die aktuelle justierte Sprödbruch-Referenztemperatur von der Innenwand in einer Tiefe von einem Viertel der Wanddicke den Wert von 93 °C erreicht; oder
+- b. die aktuelle Hochlagenenergie aus Kerbschlagbiegeversuchen unter 68 Joule absinkt.
 
-Ausserbetriebnahme
+###### Art. 5 Risse im Primärkreislauf
 
-Der Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser
-Betrieb zu nehmen, wenn die Überprüfung nach Artikel 2 zeigt, dass die Dosisgrenzwerte nach Artikel 94 Absätze 3–5 und 96 Absatz 5 der Strahlenschutzverordnung vom 22. Juni 19942 nicht eingehalten werden.
+<sup>1</sup> Der Bewilligungsinhaber hat die druckführenden mechanischen Ausrüstungen der Sicherheitsklasse 1 nach Anhang 4 Ziffer 3.1 Buchstabe a KEV mit Ausnahme der Rohrleitungen mit Nennweiten kleiner oder gleich 25 mm periodisch auf Risse und laufend auf Leckagen zu prüfen.
 
-3. Kapitel: Ausserbetriebnahme wegen Alterungsschäden
-1. Abschnitt: Integrität des Primärkreislaufs
-Art. 4
+<sup>2</sup> Er hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn wanddurchdringende Risse festgestellt werden.[^13]
 
-Versprödung des Reaktordruckbehälters
+###### Art. 6 Wandstärken des Primärkreislaufs
 
-1 Der Bewilligungsinhaber hat die aktuelle justierte Sprödbruch-Referenztemperatur
+<sup>1</sup> Der Bewilligungsinhaber hat die druckführenden mechanischen Ausrüstungen der Sicherheitsklasse 1 nach Anhang 4 Ziffer 3.1 Buchstabe a KEV mit Ausnahme der Rohrleitungen mit Nennweiten kleiner oder gleich 25 mm periodisch auf Wandstärkenabnahme zu prüfen.
 
-und die aktuelle Hochlagenenergie des Reaktordruckbehältermaterials aus Kerbschlagbiegeversuchen oder bruchmechanischen Versuchen periodisch zu bestimmen.
-2 Als
+<sup>2</sup> Als anerkannte Regeln der Technik zur Bestimmung der Mindestwandstärke gelten die Normen des ASME-Codes[^14].
 
-anerkannte Regeln der Technik zur Bestimmung der aktuellen justierten
-Sprödbruch-Referenztemperatur und der aktuellen Hochlagenenergie aus Kerbschlagbiegeversuchen oder bruchmechanischen Versuchen gelten die Normen der
-USNRC3.
+<sup>3</sup> Der Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn die rechnerische Mindestwandstärke für den Auslegungsdruck unterschritten wird (ohne Zuschläge, Sicherheitsfaktor gleich 1.0).
 
-3 Der
+###### Art. 6a[^15] Unverzügliche Überprüfung des Primärkreislaufs
 
-Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser
-Betrieb zu nehmen, wenn:
-a.
+Die Bestimmung nach Artikel 4 und die Prüfungen nach den Artikeln 5 und 6 sind unverzüglich durchzuführen, wenn Ereignisse oder Befunde vorliegen oder auf Anordnung der Aufsichtsbehörde.
 
-die aktuelle justierte Sprödbruch-Referenztemperatur von der Innenwand in
-einer Tiefe von einem Viertel der Wanddicke den Wert von 93 ºC erreicht;
-oder
+## 4. Abschnitt: Integrität des Containments[^16]
 
-b.
+###### Art. 7 Wandstärke der Stahldruckschale
 
-die aktuelle Hochlagenenergie aus Kerbschlagbiegeversuchen unter 68 Joule
-absinkt.
+<sup>1</sup> Der Bewilligungsinhaber hat die Stahldruckschale periodisch auf Wandstärkenabnahme hin zu prüfen.
 
-Art. 5
+<sup>2</sup> Als anerkannte Regeln der Technik zur Bestimmung der Mindestwandstärke der Stahldruckschale gelten die Normen des ASME-Codes[^17].
 
-Risse im Primärkreislauf
+<sup>3</sup> Der Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn die rechnerische Mindestwandstärke für den Auslegungsdruck unterschritten wird (ohne Zuschläge, Sicherheitsfaktor gleich 1.0).
 
-1 Der Bewilligungsinhaber hat die druckführenden mechanischen Ausrüstungen der
+###### Art. 8 Risse und Abplatzungen der Betonhülle
 
-Sicherheitsklasse 1 nach Anhang 4 Ziffer 3.1 Buchstabe a KEV mit Ausnahme der
-Rohrleitungen mit Nennweiten kleiner oder gleich 25 mm periodisch auf Risse und
-laufend auf Leckagen zu prüfen.
+<sup>1</sup> Der Bewilligungsinhaber hat den Zustand der Betonhülle des Containments periodisch zu prüfen.
 
-2
-3
+<sup>2</sup>
 
-2
+Er hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn durch Risse von mehr als 0,5 mm Breite und durch Abplatzungen:
 
-SR 814.501
-United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev.2
+- a. mehr als 20 % der Betonoberfläche beschädigt sind; oder
+- b. im Bereich von vorgespannten Bauteilen mehr als 10 % der Betonoberfläche beschädigt sind.
 
-Methodik und Randbedingungen zur Überprüfung der Kriterien für die
-vorläufige Ausserbetriebnahme von Kernkraftwerken
+###### Art. 8a[^18] Unverzügliche Überprüfung des Containments
 
-732.114.5
+Die Prüfungen nach den Artikeln 7 und 8 sind unverzüglich durchzuführen, wenn Ereignisse oder Befunde vorliegen oder auf Anordnung der Aufsichtsbehörde.
 
-2 Er hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn
+# 5. Abschnitt: Inkrafttreten[^19]
 
-Wand durchdringende Risse festgestellt werden.
-Art. 6
+###### Art. 9
 
-Wandstärken des Primärkreislaufs
-
-1 Der Bewilligungsinhaber hat die druckführenden mechanischen Ausrüstungen der
-
-Sicherheitsklasse 1 nach Anhang 4 Ziffer 3.1 Buchstabe a KEV mit Ausnahme der
-Rohrleitungen mit Nennweiten kleiner oder gleich 25 mm periodisch auf Wandstärkenabnahme zu prüfen.
-2 Als anerkannte Regeln der Technik zur Bestimmung der Mindestwandstärke gelten
-
-die Normen des ASME-Codes4.
-3 Der
-
-Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser
-Betrieb zu nehmen, wenn die rechnerische Mindestwandstärke für den Auslegungsdruck unterschritten wird (ohne Zuschläge, Sicherheitsfaktor gleich 1.0).
-
-2. Abschnitt: Integrität des Containments
-Art. 7
-
-Wandstärke der Stahldruckschale
-
-1 Der Bewilligungsinhaber hat die Stahldruckschale periodisch auf Wandstärken-
-
-abnahme hin zu prüfen.
-2 Als anerkannte Regeln der Technik zur Bestimmung der Mindestwandstärke der
-
-Stahldruckschale gelten die Normen des ASME-Codes5.
-3 Der
-
-Bewilligungsinhaber hat das Kernkraftwerk unverzüglich vorläufig ausser
-Betrieb zu nehmen, wenn die rechnerische Mindestwandstärke für den Auslegungsdruck unterschritten wird (ohne Zuschläge, Sicherheitsfaktor gleich 1.0).
-Art. 8
-
-Risse und Abplatzungen der Betonhülle
-
-1 Der Bewilligungsinhaber hat den Zustand der Betonhülle des Containments perio-
-
-disch zu prüfen.
-2 Er hat das Kernkraftwerk unverzüglich vorläufig ausser Betrieb zu nehmen, wenn
-
-durch Risse von mehr als 0,5 mm Breite und durch Abplatzungen:
-
-4
-5
-
-a.
-
-mehr als 20 % der Betonoberfläche beschädigt sind; oder
-
-b.
-
-im Bereich von vorgespannten Bauteilen mehr als 10 % der Betonoberfläche
-beschädigt sind.
-
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NB, NB-3640, Ausgabe 2004
-American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III,
-Subsection NE, NE-3320, Ausgabe 2004
-
-3
-
-732.114.5
-
-4. Kapitel: Inkrafttreten
-Art. 9
 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 
-4
-
-Energie
+[^1]: SR 732.11
+[^2]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^3]: SR 732.11
+[^4]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^5]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^7]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^8]: SR 732.11
+[^9]: Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^10]: Aufgehoben durch Ziff. I der V des UVEK vom 7. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 187).
+[^11]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^12]: United States Nuclear Regulatory Commission: Regulatory Guide 1.99 Rev. 2.
+[^13]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^14]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NB, NB‑3640, Ausgabe 2004.
+[^15]: Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^16]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^17]: American Society of Mechanical Engineers, Boiler and Pressure Vessel Code, ASME III, Subsection NE, NE‑3320, Ausgabe 2004.
+[^18]: Eingefügt durch Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 187).
