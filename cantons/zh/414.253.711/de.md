@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-04-01"
-source: "https://zh.odat.ch/cc/414.253.711-088.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.711-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,23 +24,21 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering), die in Vertiefungen durchgeführt werden können:[^3]
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering), die in Vertiefungen durchgeführt werden können:
 
 - a. [^3] Aviatik
 - b. [^4] Elektrotechnik
 - c. Systemtechnik mit Vertiefung in
   - Mechatronik
   - Medizintechnik
-- d. [^4] Maschinentechnik mit Vertiefung in
-  - Allgemeine Maschinentechnik
-  - Material- und Verfahrenstechnik
-- e. [^5] Energie- und Umwelttechnik
+- d. [^5] Maschinentechnik
+- e. [^6] Energie- und Umwelttechnik
 - f. Informatik
 - g. [^3] Verkehrssysteme
-- h. Wirtschaftsingenieurwesen mit Vertiefung in
+- h. [^5] Wirtschaftsingenieurwesen mit Vertiefung in
   - Wirtschaftsmathematik
   - Industrial Engineering
-  - Service Engineering und Marketing
+  - Data & Service Engineering
 
 ###### § 2 Anhang
 
@@ -50,9 +48,9 @@ Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, w
 
 Alle Bachelorstudiengänge werden als Vollzeitstudium, ausgewählte Bachelorstudiengänge als Teilzeitstudium geführt. Ein Wechsel vom Teilzeit- ins Vollzeitstudium und umgekehrt ist auf Antrag der oder des Studierenden an die Studiengangleitung möglich.
 
-###### § 4 Anrechnung von Credits
+###### § 4 Anrechnung von ECTS-Credits
 
-<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 
 <sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.
 
@@ -60,7 +58,7 @@ Alle Bachelorstudiengänge werden als Vollzeitstudium, ausgewählte Bachelorstud
 
 ###### § 5 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und -anwärtern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.[^6]
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und -anwärtern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.[^7]
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
@@ -72,15 +70,15 @@ Alle Bachelorstudiengänge werden als Vollzeitstudium, ausgewählte Bachelorstud
 
 Die Module der Assessmentstufe werden im Regelstudium im Vollzeitstudium in den ersten zwei Semestern und im Teilzeitstudium in den ersten vier Semestern besucht.
 
-###### § 7 Abschluss
+###### § 7[^5] Abschluss
 
-Die Assessmentstufe bildet eine Modulgruppe. Die Assessmentstufe ist bestanden, wenn die Modulgruppe bestanden ist.
+Die Assessmentstufe bildet zwei Modulgruppen. Die Assessmentstufe ist bestanden, wenn beide Modulgruppen bestanden sind.
 
 # D. Hauptstudium
 
-###### § 8 Besuch von Modulen des Hauptstudiums
+###### § 8[^5] Besuch von Modulen des Hauptstudiums
 
-Module des Hauptstudiums dürfen erst dann belegt werden, wenn das Assessment bestanden ist. Ausgenommen sind die Module aus der Modulkategorie «Studium Generale» sowie für Teilzeitstudierende die im Anhang aufgeführten Module.
+Module des Hauptstudiums dürfen erst dann belegt werden, wenn das Assessment bestanden ist. Ausgenommen sind die Module aus der Modulkategorie «Kontextmodule» sowie für Teilzeitstudierende die im Anhang aufgeführten Module.
 
 ###### § 9 Überzählige Module
 
@@ -92,17 +90,17 @@ Werden in einer Modulgruppe mit Wahlpflichtmodulen mehr Module als nötig belegt
 
 Ist ein Modul nicht bestanden, müssen alle Leistungsnachweise des Moduls wiederholt werden.
 
-###### § 11 Expertinnen und Experten
+###### § 11[^5] Expertinnen und Experten
 
-<sup>1</sup> Mündliche Prüfungen (einschliesslich Präsentation der Bachelorarbeit) werden unter Beizug eines Experten oder einer Expertin abgenommen. Die Experten werden von der Studiengangleitung eingesetzt.
+<sup>1</sup> Mündliche Prüfungen (einschliesslich Verteidigung der Bachelorarbeit) werden unter Beizug einer Expertin oder eines Experten abgenommen. Die Expertinnen und Experten werden von der Studiengangleitung eingesetzt.
 
-<sup>2</sup> Die Expertinnen und Experten führen Protokoll. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
+<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
 
 <sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
 ###### § 12 Bachelorarbeit
 
-Mit der Bachelorarbeit kann frühestens nach erfolgreich abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von mindestens 130 Credits begonnen werden.
+Mit der Bachelorarbeit kann frühestens nach erfolgreich abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von mindestens 130 ECTS-Credits begonnen werden.
 
 ###### § 13 Rundung von Kursnoten
 
@@ -115,12 +113,12 @@ Die Kursnoten werden auf halbe Noten gerundet.
 Das Bachelorstudium ist bestanden, wenn
 
 - a. alle Pflicht- und die erforderlichen Wahlpflichtmodule gemäss Anhang bestanden sind und
-- b. aus den Modulen gemäss Anhang mindestens 180 Credits erworben wurden und
-- c. mindestens 60 Credits im Hauptstudium an der School of Engineering, im gewählten Studiengang, erreicht wurden.
+- b. aus den Modulen gemäss Anhang mindestens 180 ECTS-Credits erworben wurden und
+- c. mindestens 60 ECTS-Credits im Hauptstudium an der School of Engineering, im gewählten Studiengang, erreicht wurden.
 
-###### § 15 Abschlussnote
+###### § 15[^5] Abschlussnote
 
-Die Abschlussnote setzt sich aus den im gesamten Studiengang bewerteten Pflicht- und Wahlpflichtmodulen zusammen. Die Module werden nach Credits gewichtet.
+Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Pflicht- und Wahlpflichtmodulen. Die Module werden nach ECTS-Credits gewichtet.
 
 ###### § 16 Titel
 
@@ -129,11 +127,11 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of
 - a. [^3] Aviatik,
 - b. [^4] Elektrotechnik,
 - c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
-- d. [^4] Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik oder Material- und Verfahrenstechnik],
-- e. [^5] Energie- und Umwelttechnik,
+- d. [^5] Maschinentechnik,
+- e. [^6] Energie- und Umwelttechnik,
 - f. Informatik,
 - g. [^3] Verkehrssysteme,
-- h. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
+- h. [^5] Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
 
 # G. Übergangsbestimmungen
 
@@ -179,25 +177,38 @@ Studierende, die ihr Studium vor dem Herbstsemester 2010/ 2011 aufgenommen haben
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006 und die Studienordnung für den Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009.
 
-# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^7]
+# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^8]
 
-###### § 23[^7] Übergangsbestimmungen
+###### § 23[^8] Übergangsbestimmungen
 
 <sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober 2012 geltenden Regelung fort.
 
 <sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module mit den Vollzeitstudierenden.
 
-# J. Übergangsbestimmungen zur Änderung vom 30. Oktober 2014[^8]
+# J. Übergangsbestimmungen zur Änderung vom 30. Oktober 2014[^9]
 
-###### § 24[^8] Studiengang Aviatik
+###### § 24[^9] Studiengang Aviatik
 
 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des Hauptstudiums abgelegt haben, schliessen ihr Studium in der von ihnen gewählten Vertiefung mit dem Titel «Bachelor of Science ZFH in Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering]» ab.
 
-###### § 25[^8] Studiengang Verkehrssysteme
+###### § 25[^9] Studiengang Verkehrssysteme
 
 Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2015/2016 aufgenommen haben, schliessen es mit den Vertiefungen gemäss der vor der Änderung vom 30. Oktober 2014 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
 
-# Anhang[^9] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
+# K. Übergangsbestimmungen zur Änderung vom 23. August 2018[^10]
+
+###### § 26[^10]
+
+<sup>1</sup> Es gelten folgende Übergangsbestimmungen:
+
+- a. Studierende im Studiengang Maschinentechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 23. August 2018 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
+- b. Studierende im Studiengang Wirtschaftsingenieurwesen mit Vertiefung in «Service Engineering und Marketing», die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit der Vertiefung gemäss der vor der Änderung vom 23. August 2018 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Data & Service Engineering» übertreten.
+- c. Studierende im Vollzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben sowie Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2017/2018 aufgenommen haben und auf Ende Frühlingssemester 2019 nicht ins Hauptstudium übertreten, werden der Regelung gemäss der Änderung vom 23. August 2018 unterstellt.
+- d. Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben und auf Ende Frühlingssemester 2020 nicht ins Hauptstudium übertreten, werden der Regelung gemäss der Änderung vom 23. August 2018 unterstellt.
+
+<sup>2</sup> Im Übrigen gilt die Studienordnung gemäss der Änderung vom 23. August 2018.
+
+# Anhang[^11] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -217,8 +228,10 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: LS 414.252.3.
 [^3]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
 [^4]: Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
-[^5]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
-[^6]: Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
-[^7]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
-[^8]: Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^9]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^6]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
+[^7]: Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^8]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^9]: Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^10]: Eingefügt durch B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^11]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
