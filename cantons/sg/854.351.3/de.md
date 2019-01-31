@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.3"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/76796/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/238141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15385"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ausführungsbestimmungen über die Fischerei im Zürichsee und
 Obersee
-vom 13. Juli 2007 (Stand 1. Januar 2018)
+vom 13. Juli 2007 (Stand 1. Februar 2019)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und
@@ -88,7 +88,7 @@ e)* …
 
 Fangmindestmasse
 
-Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen: 3
+Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen:3
 a) Forellen: 40 cm
 b) Seesaibling: 25 cm
 c) Äsche: 32 cm
@@ -173,9 +173,8 @@ einen Gast unter seiner Aufsicht ohne zusätzliches Gerät bei gleich bleibenden
 Tagesfanglimiten mitfischen zu lassen.
 1
 
-Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente
-aller Kategorien zu einem reduzierten Preis. Bis zum vollendeten 14. Altersjahr
-dürfen sie vom Boot aus nur in Begleitung eines erwachsenen Patentinhabers fischen.
+Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien zu einem reduzierten Preis. Bis zum vollendeten 14. Altersjahr dürfen sie vom Boot aus nur in Begleitung eines erwachsenen Patentinhabers
+fischen.
 2
 
 § 12
@@ -212,7 +211,7 @@ Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 
 Fangzahlbeschränkung
 
-Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen: 5
+Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:5
 a) Forellen: 4 Stück
 b) Felchen (alle Arten): 10 Stück
 c) Seesaibling: 10 Stück
@@ -232,8 +231,9 @@ sind sofort sorgfältig und mit nassen Händen ins Gewässer zurückzusetzen.
 
 Fischereizeiten
 
-Die Angelfischerei ist erlaubt: 6
+Die Angelfischerei ist erlaubt:6
 a) während der Sommerzeit von 4.00 bis 23.00 Uhr;
+b) während der Winterzeit von 5.00 bis 22.00 Uhr.
 1
 
 4
@@ -250,7 +250,6 @@ Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus techni
 Gründen hinzugefügt.
 
 854.351.3
-b) während der Winterzeit von 5.00 bis 22.00 Uhr.
 § 17
 
 Ausweispflicht
@@ -288,7 +287,7 @@ Bewerber für eine Bewilligung zur Netzfischerei müssen einen Sachkundenachweis
 
 Zahl der Bewilligungen
 
-Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen: 7
+Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen:7
 a) Zürich: 12
 b) Schwyz: 8
 c) St.Gallen: 4
@@ -302,8 +301,17 @@ Die erteilten Bewilligungen werden der Fischereikommission mitgeteilt.
 
 Fangstatistik
 
-Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatistik.
-Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
+Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatistik. Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
+1
+
+§ 23
+
+Gehilfen, Stellvertretung
+
+Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe
+bei der Fischerei erteilen. Der Gehilfe darf die Fischerei nur in Begleitung des
+Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von
+dieser Regelung gewähren.
 1
 
 7
@@ -315,20 +323,10 @@ Gründen hinzugefügt.
 5
 
 854.351.3
-§ 23
-
-Gehilfen, Stellvertretung
-
-Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe
-bei der Fischerei erteilen. Der Gehilfe darf die Fischerei nur in Begleitung des
-Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von
-dieser Regelung gewähren.
-1
-
 Der zuständige Fischereiaufseher kann auf Gesuch hin nach Rücksprache mit
 dem Sekretariat der Fischereikommission in begründeten Fällen eine zeitlich befristete Stellvertretung bewilligen oder bei unhervorgesehener Abwesenheit des
-Berufsfischers, dessen Gehilfen oder einem anderen Berufsfischer das Einholen
-der Geräte gestatten.
+Berufsfischers, dessen Gehilfen oder einem anderen Berufsfischer das Einholen der
+Geräte gestatten.
 2
 
 § 24
@@ -344,16 +342,15 @@ Geräte, die infolge ungünstiger Witterung nicht während der zugelassenen Zeit
 gehoben werden können, sind so bald als möglich zu heben. Der zuständige Fischereiaufseher ist unverzüglich darüber zu informieren.
 2
 
-Netze sind vom 1. Mai bis 31. Oktober täglich, in der übrigen Zeit mindestens alle
-zwei Tage zu leeren.
+Netze sind vom 1. Mai bis 31. Oktober täglich, in der übrigen Zeit mindestens
+alle zwei Tage zu leeren.
 3
 
 § 25
 
 Zugelassene Fanggeräte
 
-Die Berufsfischerei darf folgende von der Fischereiaufsicht plombierte Fanggeräte
-verwenden:
+Die Berufsfischerei darf folgende von der Fischereiaufsicht plombierte Fanggeräte verwenden:
 a) Grundnetze, höchstens 2,5 m hoch und 90 m lang
 b) Schwebnetze, höchstens 10 m hoch und 90 m lang
 c) Treibnetze, höchstens 2,5 m hoch und 90 m lang, Maschenweite mindestens
@@ -369,15 +366,6 @@ Weitere Bestimmungen zum Einsatz der Geräte werden durch die Sachbearbeiter
 der Konkordatskantone besonders geregelt.
 3
 
-8
-
-6
-
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
-Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
-Gründen hinzugefügt.
-
-854.351.3
 4
 
 Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
@@ -385,10 +373,19 @@ Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
 § 26
 1
 
+8
+
+6
+
 Netz- und Reusenmarkierungen
 
 Die Gerätschaften sind gemäss Vorgaben in Anhang IV deutlich zu markieren.
 
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Gedankenstrichen als
+Aufzählungszeichen versehen. Die Buchstaben wurden im September 2013 aus technischen
+Gründen hinzugefügt.
+
+854.351.3
 § 27
 
 Behandlung geschonter Fische
@@ -411,8 +408,8 @@ Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflicht
 
 Inkraftsetzung
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK
-auf den 1. Januar 2008 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+UVEK auf den 1. Januar 2008 in Kraft.
 1
 
 § 30
@@ -445,42 +442,49 @@ Erlass
 § 4, Abs. 1, e)
 § 5, Abs. 1, e)
 § 13, Abs. 1, c)
+Anhang lll
 
 Änderungstyp
 Grunderlass
 aufgehoben
 aufgehoben
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
 43–43
 2017-069
 2017-069
 2017-069
+2019-017
 
 Erlassdatum
 13.07.2007
 16.06.2017
 16.06.2017
 16.06.2017
+14.06.2018
 
 Vollzugsbeginn
 01.01.2008
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2019
 
 Änderungstyp
 Grunderlass
 aufgehoben
 aufgehoben
 geändert
+Inhalt geändert
 
 nGS-Fundstelle
 43–43
 2017-069
 2017-069
 2017-069
+2019-017
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -488,6 +492,7 @@ Erlassdatum
 16.06.2017
 16.06.2017
 16.06.2017
+14.06.2018
 
 8
 
@@ -496,12 +501,14 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.02.2019
 
 Bestimmung
 Erlass
 § 4, Abs. 1, e)
 § 5, Abs. 1, e)
 § 13, Abs. 1, c)
+Anhang lll
 
 854.351.3
 Anhang I
@@ -567,8 +574,10 @@ erlaubt
 
 erlaubt
 
-* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon-Hafenanlage Rietliau
-und der Linie Seewasserpumpwerk Tiefenbrunnen-Stadtgrenze Zürich / Kilchberg.
+* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Wädenswil-Hafen Männedorf und
+der Linie Seewasserpumpwerk Tiefenbrunnen-Stadtgrenze Zürich / Kilchberg.1
+
+1	Geändert durch II. Nachtrag vom 14. Juni 2018, nGS 2019-017.
 
 854.351.3
 Anhang IV
