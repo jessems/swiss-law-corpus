@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105569/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/105574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.11
 
 Spitalversorgungsgesetz (SpVG)
-vom 13.06.2013 (Stand 01.01.2017)
+vom 13.06.2013 (Stand 01.02.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 41 der Kantonsverfassung 1) und gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2),
@@ -1485,7 +1485,9 @@ oder durch Beiträge Privater gedeckt werden können.
 Patientinnen und Patienten
 Art. 117
 1
-Die im Kanton Bern gelegenen Listenspitäler, Listengeburtshäuser und Rettungsdienste begründen ihre Rechtsverhältnisse mit den Patientinnen und Patienten im Rahmen der obligatorischen Krankenpflegeversicherung mit einem öffentlich-rechtlichen Vertrag.
+Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser sowie
+die im Kanton Bern zugelassenen Rettungsdienste begründen ihre Rechtsverhältnisse mit den Patientinnen und Patienten im Rahmen der obligatorischen
+Krankenpflegeversicherung mit einem öffentlich-rechtlichen Vertrag. *
 
 1)
 
@@ -1494,6 +1496,12 @@ BSG 152.01
 31
 
 812.11
+
+2
+
+Ansprüche aus diesem öffentlich-rechtlichen Vertrag sind durch Klage beim
+Regionalgericht geltend zu machen. Das Verfahren richtet sich nach der
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)2). *
 
 7 Aufsicht und Betriebsbewilligung
 Art. 118
@@ -1536,32 +1544,33 @@ Rettungsdienste
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt die
 Betriebsbewilligung für Rettungsdienste, wenn der Leistungserbringer
 a
-b
-c
-d
-e
-f
+2)
 
 über eine betriebliche und eine ärztliche Leitung verfügt,
-über das erforderliche Fachpersonal verfügt,
-über die zum Betrieb notwendigen Fahrzeuge oder Fluggeräte, Anlagen,
-Einrichtungen sowie sachlichen Mittel verfügt,
-an der Sanitätsnotrufzentrale angeschlossen ist,
-sein Angebot in einem Betriebskonzept umschreibt,
-ein geeignetes Qualitätssicherungssystem betreibt und
+SR 272
 
 812.11
 
 32
 
-g
+b
+c
 
+über das erforderliche Fachpersonal verfügt,
+über die zum Betrieb notwendigen Fahrzeuge oder Fluggeräte, Anlagen,
+Einrichtungen sowie sachlichen Mittel verfügt,
+d
+an der Sanitätsnotrufzentrale angeschlossen ist,
+e
+sein Angebot in einem Betriebskonzept umschreibt,
+f
+ein geeignetes Qualitätssicherungssystem betreibt und
+g
 den Nachweis einer genügenden Betriebshaftpflichtversicherung erbringt.
+2
 Ist der Leistungserbringer bereits Inhaber einer Betriebsbewilligung eines
 anderen Kantons, wird die Bewilligung nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
 BGBM)1) anerkannt.
-2
-
 Art. 122
 Einschränkung der Betriebsbewilligung
 1
@@ -1592,11 +1601,6 @@ eine Busse bis zu 200'000 Franken,
 den Entzug der Bewilligung.
 2
 Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen oder in eine befristete Bewilligung umgewandelt werden.
-Art. 125
-Aufsicht durch Dritte
-1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen der Aufsicht
-durchzuführen und ihr Bericht zu erstatten.
 
 1)
 
@@ -1606,6 +1610,11 @@ SR 943.02
 
 812.11
 
+Art. 125
+Aufsicht durch Dritte
+1
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen der Aufsicht
+durchzuführen und ihr Bericht zu erstatten.
 Art. 126
 Verjährung
 1
@@ -1649,14 +1658,14 @@ h
 die Ausübung des Rückgriffrechts des Kantons nach Artikel 79a KVG.
 2
 Die Daten sind soweit zu anonymisieren, dass Rückschlüsse auf andere Personen als die Leistungserbringer ausgeschlossen sind.
-3
-
-Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung näher regeln.
 
 812.11
 
 34
 
+3
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung näher regeln.
 Art. 128
 2. Sanktion
 1
@@ -1694,7 +1703,6 @@ Datenschutz
 1
 Leistungserbringer, denen kantonale Aufgaben übertragen sind, die Kommissionen nach Artikel 4 und die Ombudsstelle nach Artikel 5 unterstehen den Bestimmungen des kantonalen Datenschutzgesetzes vom 19. Februar 1986
 (KDSG)1).
-
 1)
 
 BSG 152.04
@@ -1774,8 +1782,9 @@ Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 (VRPG)1) geführt werden.
 2
 
-Das Verwaltungsgericht beurteilt auf Klage hin als einzige kantonale Instanz
-Streitigkeiten aus öffentlich-rechtlichen Verträgen aufgrund dieses Gesetzes.
+Das Verwaltungsgericht beurteilt unter Vorbehalt von Artikel 117 auf Klage hin
+als einzige kantonale Instanz Streitigkeiten aus öffentlich-rechtlichen Verträgen
+aufgrund dieses Gesetzes. *
 
 12 Verrechnung von Forderungen
 Art. 138
@@ -2154,6 +2163,9 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+13.06.2018
+13.06.2018
+13.06.2018
 
 Inkrafttreten
 01.01.2014
@@ -2163,6 +2175,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2019
+01.02.2019
+01.02.2019
 
 Element
 Erlass
@@ -2172,6 +2187,9 @@ Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
+Art. 117 Abs. 1
+Art. 117 Abs. 2
+Art. 137 Abs. 2
 
 Änderung
 Erstfassung
@@ -2181,6 +2199,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
 13-89
@@ -2190,6 +2211,9 @@ BAG-Fundstelle
 16-079
 16-079
 16-079
+19-003
+19-003
+19-003
 
 45
 
@@ -2204,6 +2228,9 @@ Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
+Art. 117 Abs. 1
+Art. 117 Abs. 2
+Art. 137 Abs. 2
 
 Beschluss
 13.06.2013
@@ -2213,6 +2240,9 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+13.06.2018
+13.06.2018
+13.06.2018
 
 Inkrafttreten
 01.01.2014
@@ -2222,6 +2252,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2019
+01.02.2019
+01.02.2019
 
 Änderung
 Erstfassung
@@ -2231,6 +2264,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
 13-89
@@ -2240,3 +2276,6 @@ BAG-Fundstelle
 16-079
 16-079
 16-079
+19-003
+19-003
+19-003
