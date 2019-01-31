@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV)"
 short: "BetmSV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ suchtbedingte Störungen
 812.121.6
 
 (Betäubungsmittelsuchtverordnung, BetmSV)
-vom 25. Mai 2011 (Stand am 1. Januar 2019)
+vom 25. Mai 2011 (Stand am 1. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3b Absatz 2, 3d Absatz 5, 3e Absätze 2 und 3,
@@ -54,9 +54,9 @@ e.
 
 die Forschungsförderung, die Aus-, Weiter- und Fortbildung sowie die Qualitätssicherung im Suchtbereich;
 
-f.
+f.2
 
-die Eidgenössische Kommission für Suchtfragen.
+die Fachkommission.
 
 Art. 2
 
@@ -71,6 +71,9 @@ Phänomene und von Verhaltensphänomen, die sich nach wiederholtem Konsum psycho
 AS 2011 2639
 1
 SR 812.121
+2
+Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
 
 1
 
@@ -108,12 +111,12 @@ g.
 schwer heroinabhängig: als schwer heroinabhängig gilt, wer die Diagnosedefinition nach der Internationalen Klassifikation der Krankheiten der
 Weltgesundheitsorganisation (WHO), International Statistical Classification
 of Diseases and Related Health Problems, ICD-10 F11.2 in der Version
-2007, publiziert im Januar 2008, erfüllt2;
+2007, publiziert im Januar 2008, erfüllt3;
 
 h.
 
 Gesundheit: Zustand des vollständigen körperlichen, geistigen und sozialen
-Wohlergehens im Sinne der WHO3.
+Wohlergehens im Sinne der WHO4.
 
 2. Kapitel: Prävention
 Art. 3
@@ -122,9 +125,9 @@ Ziele der Prävention
 
 Ziele der Prävention sind:
 
-2
-
 3
+
+4
 
 2
 
@@ -752,9 +755,9 @@ b.
 
 für die Bewilligung nach Absatz 1 Buchstabe b der Nachweis, dass die Voraussetzungen der guten Laborpraxis eingehalten werden;
 
-c.4 für die Bewilligung nach Absatz 1 Buchstabe c der Nachweis, dass die Regeln der Guten Herstellungspraxis nach Anhang 1 der ArzneimittelBewilligungsverordnung vom 14. November 20185 und die Bestimmungen
+c.5 für die Bewilligung nach Absatz 1 Buchstabe c der Nachweis, dass die Regeln der Guten Herstellungspraxis nach Anhang 1 der ArzneimittelBewilligungsverordnung vom 14. November 20186 und die Bestimmungen
 über die klinischen Versuche nach dem Heilmittelgesetz vom 15. Dezember
-20006 und der Verordnung vom 20. September 20137 über klinische Versuche eingehalten werden;
+20007 und der Verordnung vom 20. September 20138 über klinische Versuche eingehalten werden;
 d.
 
 Art. 29
@@ -778,10 +781,10 @@ psychoaktiven Substanzen.
 
 der bewilligten Kredite Finanzhilfen gewähren.
 
-4
 5
 6
 7
+8
 
 10
 
@@ -819,16 +822,14 @@ Nationale Beobachtungsstelle
 
 stelle auf Anfrage die für sie nötigen Informationen und statistischen Daten.
 
-7. Kapitel: Kommission, Gebühren und Datenschutz
-1. Abschnitt: Eidgenössische Kommission für Suchtfragen
+7. Kapitel: Fachkommission, Gebühren und Datenschutz9
+1. Abschnitt: Fachkommission10
 Art. 34
 
 Aufgaben
 
-1 Die
+1 Die Fachkommission hat folgende Aufgaben und Kompetenzen:11
 
-Eidgenössische Kommission für Suchtfragen (Kommission) hat folgende
-Aufgaben und Kompetenzen:
 a.
 
 Sie berät den Bundesrat und die Bundesverwaltung in grundsätzlichen Fragen der Suchtpolitik und der Suchtproblematik.
@@ -850,37 +851,25 @@ Sie berichtet regelmässig über ihre Aktivitäten.
 3 Sie kann Auskünfte über vorhandene Informationen bei den entsprechenden Bun-
 
 desstellen einholen.
-Art. 35
 
-Zusammensetzung und Wahl
+9
+10
+11
 
-1 Die Kommission besteht aus 12 bis 15 Mitgliedern.
-2 Der Bundesrat sorgt bei der Wahl der Mitglieder für eine angemessene Vertretung
-
-der Kantone und Institutionen sowie der im Suchtbereich tätigen Fachleute.
+Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+Fassung gemäss Anhang Ziff. 4 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
 
 11
 
 812.121.6
-Art. 36
 
 Heilmittel
 
-Interne Organisation und Sekretariat
-
-1 Die
-
-Kommission bestimmt ihre Organisation und ihre Arbeitsweise in einem
-Reglement.
-
-2 Sie ist administrativ dem BAG angegliedert.
-
-Art. 37
-
-Schweigepflicht
-
-Die Mitglieder der Kommission unterstehen den für die Angestellten des Bundes
-geltenden Vorschriften über die Schweige- und Zeugnispflicht.
+Art. 35–3712
 
 2. Abschnitt: Gebühren
 Art. 38
@@ -916,7 +905,7 @@ lichen Sachkenntnis und der Funktionsstufe des ausführenden Personals, 100 bis
 250 Franken.
 4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20048.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
 Art. 39
 
 Spezielle Gebühren
@@ -927,19 +916,16 @@ Art. 40
 Gebührenfreiheit
 
 Keine Gebühren werden erhoben für:
-a.
 
-8
+12
+13
 
 12
 
+a.
+
 Entscheide über Ausnahmebewilligungen für die beschränkte medizinische
 Anwendung;
-SR 172.041.1
-
-Betäubungsmittelsuchtverordnung
-
-812.121.6
 
 b.
 
@@ -949,6 +935,14 @@ Forschungen;
 c.
 
 Ausnahmebewilligungen für Bekämpfungsmassnahmen nach Artikel 8 Absatz 8 BetmG;
+
+Aufgehoben durch Anhang Ziff. 4 der V vom 14. Dez. 2018, mit Wirkung seit
+1. Febr. 2019 (AS 2019 155).
+SR 172.041.1
+
+Betäubungsmittelsuchtverordnung
+
+812.121.6
 
 d.
 
@@ -1010,13 +1004,7 @@ Behörden und Institutionen sowie an supranationale und internationale Organisat
 
 dürfen Personendaten weitergeben, wenn völkerrechtliche Vereinbarungen
 oder Beschlüsse internationaler Organisationen dies erfordern.
-
-13
-
-812.121.6
 Art. 45
-
-Heilmittel
 
 Forschung und Statistik
 
@@ -1024,6 +1012,12 @@ Forschung und Statistik
 
 Statistik betraut sind, müssen alle Daten über einzelne natürliche und juristische
 Personen, die ihnen bei der Arbeit bekannt werden, geheim halten.
+13
+
+812.121.6
+
+Heilmittel
+
 2 Für die Erhebung von Personendaten zum Zweck der Forschung oder der Statistik
 
 ist die schriftliche Einwilligung der betroffenen Person erforderlich.
@@ -1039,12 +1033,12 @@ Aufhebung bisherigen Rechts
 Die folgenden Verordnungen werden aufgehoben:
 1.
 
-die Verordnung vom 8. März 19999 über die ärztliche Verschreibung von
+die Verordnung vom 8. März 199914 über die ärztliche Verschreibung von
 Heroin;
 
 2.
 
-die Verordnung vom 23. Oktober 197810 über Gebühren für das Betäubungsmittellaboratorium des Eidgenössischen Gesundheitsamtes.
+die Verordnung vom 23. Oktober 197815 über Gebühren für das Betäubungsmittellaboratorium des Eidgenössischen Gesundheitsamtes.
 
 Art. 47
 
@@ -1057,8 +1051,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
-9
-10
+14
+15
 
 14
 
