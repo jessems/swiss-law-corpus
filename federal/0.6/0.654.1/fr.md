@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accord multilatéral du 27 janvier 2016 entre autorités compétentes portant sur l'échange des déclarations pays par pays"
 lang: "fr"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20171201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20171201-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu le 27 janvier 2016
 Approuvé par l’Assemblée fédérale le 16 juin 20171
 Entré en vigueur le 1er décembre 2017
 
-(Etat le 1er décembre 2017)
+(Etat le 1er février 2019)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange de déclarations pays par pays (l’«Accord»)
 sont des Parties à la Convention concernant l’assistance administrative mutuelle en
@@ -42,8 +42,10 @@ cas échéant à des fins d’analyse économique et statistique;
 considérant que les lois des Juridictions respectives imposent ou devraient imposer à
 l’entité déclarante d’un groupe d’entreprises multinationales de déposer chaque
 année une déclaration pays par pays;
-considérant que la déclaration pays par pays fera partie d’une structure à trois
-niveaux, avec le fichier principal mondial et le fichier local, qui ensemble représentent une approche standardisée de la documentation des prix de transfert et fourniront aux administrations fiscales des informations fiables et pertinentes pour effectuer une analyse efficace et robuste des risques liés aux prix de transfert;
+considérant que la déclaration pays par pays fera partie d’une structure à trois niveaux, avec le fichier principal mondial et le fichier local, qui ensemble représentent
+une approche standardisée de la documentation des prix de transfert et fourniront
+aux administrations fiscales des informations fiables et pertinentes pour effectuer
+une analyse efficace et robuste des risques liés aux prix de transfert;
 considérant que le chapitre III de la Convention autorise l’échange de renseignements à des fins fiscales, y compris de manière automatique, et autorise les autorités
 RO 2017 7247; FF 2017 33
 1
@@ -453,6 +455,295 @@ Fait en français et en anglais, les deux textes faisant également foi.
 
 0.654.1
 
+Echange de renseignements en matière fiscale
+
+Champ d’application le 1er février 20193
+La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays à l’égard des Etats et
+territoires suivants en vertu de la section 8, par. 2, de cet accord:
+Effectif dès le
+
+Afrique du Sud
+
+1er janvier 2018**
+
+Allemagne
+
+1er janvier 2018**
+
+Andorre
+
+1er janvier 2018
+
+Argentine
+
+1er janvier 2018**
+
+Australie
+
+1er janvier 2018**
+
+Autriche
+
+1er janvier 2018**
+
+Belgique
+
+1er janvier 2018**
+
+Bermudes
+
+1er janvier 2018*
+
+Brésil
+
+1er janvier 2018**
+
+Bulgarie
+
+1er janvier 2018**
+
+Canada
+
+1er janvier 2018
+
+Chili
+
+1er janvier 2018
+
+Chine
+
+1er janvier 2018
+
+Chypre
+
+1er janvier 2018*
+
+Colombie
+
+1er janvier 2018**
+
+Costa Rica
+
+1er janvier 2018*
+
+Croatie
+
+1er janvier 2018
+
+Curaçao
+
+1er janvier 2018*
+
+Danemark
+
+1er janvier 2018**
+
+Espagne
+
+1er janvier 2018**
+
+Estonie
+
+1er janvier 2018**
+
+Finlande
+
+1er janvier 2018**
+
+France
+
+1er janvier 2018**
+
+Grèce
+
+1er janvier 2018**
+
+Guernesey
+
+1er janvier 2018**
+
+Hong-Kong
+
+1er janvier 2019
+
+Hongrie
+
+1er janvier 2018
+
+Île de Man
+
+1er janvier 2018**
+
+3
+
 10
 
+RO 2019 897
+
+0.654.1
+
+Echange des déclarations pays par pays.
+Ac. multilatéral
+
+Effectif dès le
+
+Îles Caïmans
+
+1er janvier 2018*
+
+Inde
+
+1er janvier 2018**
+
+Indonésie
+
+1er janvier 2018**
+
+Irlande
+
+1er janvier 2018**
+
+Islande
+
+1er janvier 2018**
+
+Italie
+
+1er janvier 2018**
+
+Japon
+
+1er janvier 2018**
+
+Jersey
+
+1er janvier 2018**
+
+Lettonie
+
+1er janvier 2018
+
+Liechtenstein
+
+1er janvier 2018**
+
+Lituanie
+
+1er janvier 2018**
+
+Luxembourg
+
+1er janvier 2018**
+
+Malaisie
+
+1er janvier 2018**
+
+Malte
+
+1er janvier 2018**
+
+Maurice
+
+1er janvier 2018
+
+Mexique
+
+1er janvier 2018**
+
+Nigeria
+
+1er janvier 2018*
+
+Norvège
+
+1er janvier 2018**
+
+Nouvelle-Zélande
+
+1er janvier 2018**
+
+Pakistan
+
+1er janvier 2018**
+
+Pays-Bas
+
+1er janvier 2018**
+
+Pérou
+
+1er janvier 2018*
+
+Pologne
+
+1er janvier 2018**
+
+Portugal
+
+1er janvier 2018**
+
+Qatar
+
+1er janvier 2020*
+
+République de Corée
+
+1er janvier 2018**
+
+Roumanie
+
+1er janvier 2018*
+
+Royaume-Uni
+
+1er janvier 2018**
+
+Russie
+
+1er janvier 2018
+
+Singapour
+
+1er janvier 2018**
+
+Slovaquie
+
+1er janvier 2018**
+
+Slovénie
+
+1er janvier 2018**
+11
+
+0.654.1
+
 Echange de renseignements en matière fiscale
+
+Effectif dès le
+
+Suède
+
+1er janvier 2018**
+
+Tchéquie
+
+1er janvier 2018
+
+Uruguay
+
+1er janvier 2018
+
+* Ces Etats et territoires appliquent l’échange automatique de
+renseignements de manière non-réciproque permanente sur la base
+d’une notification selon l’al. 1 b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays
+par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.
+** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange
+de renseignements prévus par l’Accord multilatéral entre autorités
+compétentes portant sur l’échange des déclarations pays par pays4.
+
+4
+
+12
+
+RO 2018 25
