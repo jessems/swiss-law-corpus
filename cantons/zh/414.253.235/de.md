@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.235"
 title: "Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/134292/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/134294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24043"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ A. Allgemeine Bestimmungen
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
 ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Hebamme
 des Departements Gesundheit.
-2 Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) durchgeführt.
+2 . . .5
 § 2. Einzelheiten zu den Studiengängen, insbesondere zum Zulas- Anhang
 sungsverfahren, zur Eignungsabklärung, zu den zu belegenden Modulen und den zu erreichenden Credits sowie zur Masterthesis werden in
 einem Anhang geregelt.
@@ -41,7 +41,7 @@ Umfang von durchschnittlich 15 Credits pro Semester belegen.
 während sieben Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 2 Die Studienleitung entscheidet über Ausnahmen.
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 1
 
@@ -68,23 +68,11 @@ Arbeiten, klinisches Assessment und Englischkenntnisse ein.
 
 c. Aufnahmeprüfung fachliche Eignung
 
-§ 7. 1 Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
-2 Die Aufnahmeprüfung fachliche Eignung besteht aus der Prüfung
-des Aufnahmedossiers und einem individuellen Eignungsgespräch.
-3 Es werden die folgenden Fähigkeiten überprüft:
-a. Fach-, Methoden- und Selbstkompetenzen,
-b. Konzeptionelle Kompetenz,
-c. Reflexionsfähigkeit.
-4 Die Kompetenzen werden bewertet.
-5 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
-werden im Anhang festgelegt.
-
-Zulassung zum
-Studium
-
-§ 8. 1 Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
-2 Einzelheiten zu den Bestehensvoraussetzungen sind im Anhang
-geregelt.
+§ 7.4 1 Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
+2 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
+fachliche Eignung werden im Anhang festgelegt.
+3 Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
+§ 8.5
 
 Endgültige
 Abweisung an
@@ -99,19 +87,20 @@ Module
 § 10. Die zu besuchenden Module für den Masterstudiengang
 werden im Anhang geregelt.
 
+Überzählige
+Credits aus
+Wahl- oder
+Wahlpflichtmodulen
+
+§ 11. 1 Überzählige Module bzw. Credits werden nicht berücksichtigt. Massgebend sind die zuerst absolvierten Module.
+2 Bei Modulen, die im gleichen Semester abgelegt wurden, fallen
+jene mit den schlechteren Noten als überzählig weg.
+
 2
 
 Masterstudiengang Hebamme an der ZHAW
 
 414.253.235
-
-§ 11. 1 Überzählige Module bzw. Credits werden nicht berück- Überzählige
-Credits aus
-sichtigt. Massgebend sind die zuerst absolvierten Module.
-Wahl- oder
-2 Bei Modulen, die im gleichen Semester abgelegt wurden, fallen
-Wahlpflichtmodulen
-jene mit den schlechteren Noten als überzählig weg.
 
 D. Leistungsnachweise
 § 12. 1 Für Leistungsnachweise in Form von schriftlichen Arbei- Nachbesserung
@@ -137,23 +126,21 @@ Leistungsnachweise des Moduls wiederholen.
 2 Die Noten der bestandenen Leistungsnachweise werden für die
 Beurteilung des Moduls übernommen.
 
-1. 7. 17 - 97
+E. Masterthesis
+§ 16. 1 Mit der Masterthesis kann frühestens nach Abschluss von Masterthesis
+Lernleistungen im Umfang von 30 Credits begonnen werden.
+2 Kriterien für die Zulassung und Einzelheiten zur Masterthesis
+werden im Anhang und in der Modulbeschreibung geregelt.
+3 Die Masterthesis darf sich über zwei Semester erstrecken. Über
+Ausnahmen entscheidet die Studienleitung.
+
+1. 4. 19 - 104
 
 3
 
 414.253.235
 
 Masterstudiengang Hebamme an der ZHAW
-
-E. Masterthesis
-Masterthesis
-
-§ 16. 1 Mit der Masterthesis kann frühestens nach Abschluss von
-Lernleistungen im Umfang von 30 Credits begonnen werden.
-2 Kriterien für die Zulassung und Einzelheiten zur Masterthesis
-werden im Anhang und in der Modulbeschreibung geregelt.
-3 Die Masterthesis darf sich über zwei Semester erstrecken. Über
-Ausnahmen entscheidet die Studienleitung.
 
 F. Studienabschluss und Masterdiplom
 Bestehensvoraussetzungen
@@ -177,6 +164,10 @@ Module zusammen.
 OS 72, 152; Begründung siehe ABl 2017-02-17. Vom Fachhochschulrat genehmigt am 7. Februar 2017.
 2 Inkrafttreten: 1. April 2017.
 3 LS 414.252.3.
+4 Fassung gemäss B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+5 Aufgehoben durch B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In
+Kraft seit 1. Februar 2019.
 
 4
 
@@ -197,6 +188,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 5
