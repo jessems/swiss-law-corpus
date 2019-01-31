@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordinanza del 25 maggio 2011 sulla dipendenza da stupefacenti e sulle altre turbe legate alla dipendenza (Ordinanza sulla dipendenza da stupefacenti, ODStup)"
 short: "ODStup"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla dipendenza da stupefacenti e sulle altre turbe legate
 alla dipendenza
 (Ordinanza sulla dipendenza da stupefacenti, ODStup)
-del 25 maggio 2011 (Stato 1° gennaio 2019)
+del 25 maggio 2011 (Stato 1° febbraio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3b capoverso 2, 3d capoverso 5, 3e capoversi 2 e 3, 3f capoverso 3,
@@ -52,9 +52,9 @@ e.
 
 la promozione della ricerca, la formazione, il perfezionamento e la formazione continua, nonché la garanzia della qualità nel settore delle dipendenze;
 
-f.
+f.2
 
-la Commissione federale per le questioni legate alla dipendenza.
+la Commissione peritale.
 
 Art. 2
 
@@ -66,21 +66,24 @@ a.
 dipendenza: complesso di fenomeni fisiologici, cognitivi e comportamentali
 che possono insorgere in seguito al ripetuto consumo di sostanze psicoattive;
 
-b.
-
-cure basate sulla prescrizione di stupefacenti o cure sostitutive: sostituzione,
-su prescrizione medica, di uno stupefacente consumato senza autorizzazione
-con un preparato dispensato nell’ambito di una cura medica e psicosociale;
-
 RU 2011 2639
 1
 RS 812.121
+2
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU
+2019 155).
 
 1
 
 812.121.6
 
 Sostanze terapeutiche
+
+b.
+
+cure basate sulla prescrizione di stupefacenti o cure sostitutive: sostituzione,
+su prescrizione medica, di uno stupefacente consumato senza autorizzazione
+con un preparato dispensato nell’ambito di una cura medica e psicosociale;
 
 c.
 
@@ -106,11 +109,11 @@ g.
 persona gravemente dipendente da eroina: una persona che soddisfa la definizione diagnostica secondo la Classificazione internazionale delle malattie
 dell’Organizzazione mondiale della sanità (OMS), International Statistical
 Classification of Diseases and Related Health Problems, ICD-10 F11.2 nella
-versione del 2007 pubblicata nel gennaio 20082;
+versione del 2007 pubblicata nel gennaio 20083;
 
 h.
 
-salute: stato di completo benessere fisiologico, mentale e sociale, conformemente alla definizione dell’OMS3.
+salute: stato di completo benessere fisiologico, mentale e sociale, conformemente alla definizione dell’OMS4.
 
 Capitolo 2: Prevenzione
 Art. 3
@@ -118,6 +121,13 @@ Art. 3
 Scopi della prevenzione
 
 Gli scopi della prevenzione sono:
+
+3
+
+4
+
+2
+
 a.
 
 impedire il consumo non autorizzato di sostanze controllate e promuovere
@@ -138,21 +148,6 @@ d.
 instaurare condizioni quadro per promuovere la salute in relazione con il
 consumo di sostanze psicoattive.
 
-Art. 4
-
-Promozione di programmi di prevenzione
-
-1 L’Ufficio
-
-federale della sanità pubblica (UFSP) sostiene i competenti servizi
-federali, i Cantoni, i Comuni, le istituzioni pubbliche e le organizzazioni private nel
-
-2
-
-3
-
-2
-
 Il testo della classificazione è disponibile gratuitamente presso l’Ufficio federale della
 sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere
 consultato all’indirizzo Internet http://apps.who.int/classifications/apps/icd/icd10online/.
@@ -161,9 +156,18 @@ pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere
 
 O sulla dipendenza da stupefacenti
 
+Art. 4
+
 812.121.6
 
+Promozione di programmi di prevenzione
+
+1 L’Ufficio
+
+federale della sanità pubblica (UFSP) sostiene i competenti servizi
+federali, i Cantoni, i Comuni, le istituzioni pubbliche e le organizzazioni private nel
 pianificare e realizzare programmi di prevenzione nel settore delle sostanze psicoattive.
+
 2 Adempie segnatamente i seguenti compiti:
 
 a.
@@ -239,7 +243,6 @@ Art. 7
 Offerta terapeutica
 
 L’UFSP elabora raccomandazioni sul finanziamento di terapie e di misure di reinserimento.
-
 3
 
 812.121.6
@@ -756,12 +759,12 @@ b.
 per ottenere l’autorizzazione secondo il capoverso 1 lettera b va fornita la
 prova che i presupposti della buona prassi di laboratorio sono rispettati;
 
-c.4 per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la
+c.5 per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la
 prova che sono rispettate le norme della Buona prassi di fabbricazione di cui
-all’allegato 1 dell’ordinanza del 14 novembre 20185 sull’autorizzazione dei
+all’allegato 1 dell’ordinanza del 14 novembre 20186 sull’autorizzazione dei
 medicamenti e le disposizioni sulle sperimentazioni cliniche previste nella
-legge del 15 dicembre 20006 sugli agenti terapeutici e l’ordinanza del
-20 settembre 20137 sulle sperimentazioni cliniche con agenti terapeutici;
+legge del 15 dicembre 20007 sugli agenti terapeutici e l’ordinanza del
+20 settembre 20138 sulle sperimentazioni cliniche con agenti terapeutici;
 d.
 
 Art. 29
@@ -792,10 +795,10 @@ L’UFSP elabora raccomandazioni sulla garanzia della qualità negli ambiti dell
 prevenzione, della terapia e della riduzione dei danni, segnatamente collaborando
 con le autorità e con le organizzazioni specializzate. A tal fine tiene conto dei risultati e delle raccomandazioni dei settori della ricerca e della prassi.
 
-4
 5
 6
 7
+8
 
 10
 
@@ -828,15 +831,14 @@ Osservatorio nazionale
 
 zionale le informazioni e i dati statistici che gli occorrono.
 
-Capitolo 7: Commissione, emolumenti e protezione dei dati
-Sezione 1: Commissione federale per le questioni legate alla dipendenza
+Capitolo 7: Commissione peritale, emolumenti e protezione dei dati9
+Sezione 1: Commissione peritale10
 Art. 34
 
 Compiti
 
-1 La Commissione federale per le questioni legate alla dipendenza (Commissione)
+1 La Commissione peritale ha i compiti e le competenze seguenti:11
 
-ha i compiti e le competenze seguenti:
 a.
 
 funge da consulente del Consiglio federale e dell’Amministrazione federale
@@ -858,35 +860,27 @@ riferisce regolarmente sulle proprie attività.
 2 Adempie i suoi compiti in maniera indipendente.
 3 Può ottenere le informazioni disponibili presso i servizi federali interessati.
 
-Art. 35
+Art. 35 a 3712
 
-Composizione e nomina
+9
+10
+11
+12
 
-1 La Commissione è composta da 12 a 15 membri.
-2 Nell’ambito della nomina dei membri, il Consiglio federale si adopera affinché sia
-
-garantita un’adeguata rappresentanza dei Cantoni, delle istituzioni e degli specialisti
-attivi nel settore della dipendenza.
-Art. 36
-
-Organizzazione interna e segreteria
-
-1 La Commissione stabilisce in un regolamento la propria organizzazione e i propri
-
-processi lavorativi.
-2 Dal profilo amministrativo è aggregata all’UFSP.
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 dic. 2018, in vigore dal 1° feb. 2019
+(RU 2019 155).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 dic. 2018, in vigore dal 1° feb. 2019
+(RU 2019 155).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 dic. 2018, in vigore dal 1° feb. 2019
+(RU 2019 155).
+Abrogati dal n. 4 dell’all. all’O del 14 dic. 2018, con effetto dal 1° feb. 2019
+(RU 2019 155).
 
 11
 
 812.121.6
-Art. 37
 
 Sostanze terapeutiche
-
-Obbligo del segreto
-
-I membri della commissione sottostanno alle prescrizioni sull’obbligo del segreto e
-l’obbligo di testimoniare che si applicano agli impiegati della Confederazione.
 
 Sezione 2: Emolumenti
 Art. 38
@@ -921,7 +915,7 @@ a seconda delle qualifiche e del livello gerarchico degli impiegati che eseguono
 lavoro.
 4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’ 8 settembre 20048 sugli emolumenti.
+zioni dell’ordinanza generale dell’ 8 settembre 200413 sugli emolumenti.
 Art. 39
 
 Emolumenti speciali
@@ -934,7 +928,7 @@ Esenzione dagli emolumenti
 
 Sono esenti da emolumenti:
 
-8
+13
 
 12
 
@@ -951,12 +945,6 @@ c.
 
 le autorizzazioni eccezionali nell’ambito di misure di lotta secondo l’articolo 8 capoverso 8 LStup;
 
-RS 172.041.1
-
-O sulla dipendenza da stupefacenti
-
-812.121.6
-
 d.
 
 le autorizzazioni e i controlli nel settore delle cure basate sulla prescrizione
@@ -965,6 +953,12 @@ di diacetilmorfina;
 e.
 
 le semplici informazioni che possono essere fornite in tempi brevi.
+
+RS 172.041.1
+
+O sulla dipendenza da stupefacenti
+
+812.121.6
 
 Sezione 3: Protezione dei dati
 Art. 41
@@ -1028,18 +1022,18 @@ Ricerca e statistica
 
 mantenere segreti tutti i dati concernenti singole persone fisiche o giuridiche di cui
 vengono a conoscenza nell’ambito del lavoro.
-13
-
-812.121.6
-
-Sostanze terapeutiche
-
 2 Per raccogliere dati personali a fini di ricerca o a fini statistici occorre il consenso
 
 scritto dell’interessato.
 3 I dati personali raccolti a fini di ricerca o a fini statistici non devono essere impie-
 
 gati ad altri fini senza il consenso scritto dell’interessato.
+
+13
+
+812.121.6
+
+Sostanze terapeutiche
 
 Capitolo 8: Disposizioni finali
 Art. 46
@@ -1049,11 +1043,11 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza dell’8 marzo 19999 concernente la prescrizione medica di eroina;
+ordinanza dell’8 marzo 199914 concernente la prescrizione medica di eroina;
 
 2.
 
-ordinanza del 23 ottobre 197810 che fissa gli emolumenti del Laboratorio
+ordinanza del 23 ottobre 197815 che fissa gli emolumenti del Laboratorio
 degli stupefacenti del Servizio federale dell’igiene pubblica.
 
 Art. 47
@@ -1068,8 +1062,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2011.
 
-9
-10
+14
+15
 
 14
 

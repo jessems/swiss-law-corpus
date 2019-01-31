@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordonnance du 25 mai 2011 relative à l'addiction aux stupéfiants et aux autres troubles liés à l'addiction (Ordonnance relative à l'addiction aux stupéfiants, OAStup)"
 short: "OAStup"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et aux autres troubles liés à l’addiction
 812.121.6
 
 (Ordonnance relative à l’addiction aux stupéfiants, OAStup)
-du 25 mai 2011 (Etat le 1er janvier 2019)
+du 25 mai 2011 (Etat le 1er février 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 3b, al. 2, 3d, al. 5, 3e, al. 2 et 3, 3f, al. 3, 29, al. 4, 29c, al. 1 et 2, et
@@ -58,9 +58,9 @@ e.
 la promotion de la recherche, la formation, le perfectionnement, la formation
 continue et l’assurance qualité dans le domaine des addictions;
 
-f.
+f.2
 
-la Commission fédérale pour les questions liées à l’addiction.
+la commission d’experts.
 
 Art. 2
 
@@ -76,11 +76,13 @@ b.
 
 traitement avec prescription de stupéfiants ou de produits de substitution:
 remplacement, sur prescription médicale, d’un stupéfiant consommé sans
-autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
 
 RO 2011 2639
 1
 RS 812.121
+2
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 
 1
 
@@ -88,6 +90,7 @@ RS 812.121
 
 Substances thérapeutiques
 
+autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
 c.
 
 diacétylmorphine: dérivé pharmaceutique de la morphine fabriqué légalement en pharmacie pour le traitement médical des personnes dépendantes à
@@ -112,11 +115,11 @@ g.
 
 personne gravement dépendante à l’héroïne: personne remplissant les critères de ce diagnostic selon la Classification internationale des maladies de
 l’Organisation mondiale de la santé (OMS), International Statistical Classification of Diseases and Related Health Problems, ICD-10 F11.2, version
-2007, publiée en janvier 20082;
+2007, publiée en janvier 20083;
 
 h.
 
-santé: état de bien-être physique, psychique et social complet selon la définition de l’OMS3.
+santé: état de bien-être physique, psychique et social complet selon la définition de l’OMS4.
 
 Chapitre 2
 
@@ -127,6 +130,13 @@ Art. 3
 Buts de la prévention
 
 Les buts de la prévention sont les suivants:
+
+3
+
+4
+
+2
+
 a.
 
 empêcher la consommation non autorisée de substances soumises à contrôle
@@ -146,19 +156,6 @@ d.
 créer des conditions générales propices à la promotion de la santé en relation
 avec la consommation de substances psychoactives.
 
-Art. 4
-
-Encouragement de programmes de prévention
-
-1 L’Office fédéral de la santé publique (OFSP) aide les services fédéraux compé-
-
-tents, les cantons, les communes, les institutions publiques et les organisations
-2
-
-3
-
-2
-
 Le texte de cette classification peut être obtenu gratuitement auprès de l’Office fédéral de
 la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consulté
 sur Internet à l’adresse http://apps.who.int/classifications/apps/icd/icd10online/.
@@ -166,10 +163,17 @@ La définition de l’OMS peut être obtenue gratuitement auprès de l’Office 
 santé publique, division Programmes nationaux de prévention, 3003 Berne, et consultée
 sur Internet à l’adresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf.
 
-Ordonnance relative à l’addiction aux stupéfiants
+O relative à l’addiction aux stupéfiants
+
+Art. 4
 
 812.121.6
 
+Encouragement de programmes de prévention
+
+1 L’Office fédéral de la santé publique (OFSP) aide les services fédéraux compé-
+
+tents, les cantons, les communes, les institutions publiques et les organisations
 privées à concevoir et à réaliser des programmes de prévention dans le domaine des
 substances psychoactives.
 2 Il assume notamment les tâches suivantes:
@@ -247,18 +251,17 @@ e.
 
 les amener à s’abstenir de consommer sans autorisation des substances soumises à contrôle.
 
+3
+
+812.121.6
 Art. 7
+
+Substances thérapeutiques
 
 Offre de thérapies
 
 L’OFSP élabore des recommandations relatives au financement de thérapies et de
 mesures de réinsertion.
-
-3
-
-812.121.6
-
-Substances thérapeutiques
 
 Section 2
 
@@ -340,7 +343,7 @@ l’institution.
 
 4
 
-Ordonnance relative à l’addiction aux stupéfiants
+O relative à l’addiction aux stupéfiants
 
 812.121.6
 
@@ -499,7 +502,7 @@ prescription de diacétylmorphine ne peut pas être déléguée.
 
 6
 
-Ordonnance relative à l’addiction aux stupéfiants
+O relative à l’addiction aux stupéfiants
 
 Art. 16
 
@@ -589,13 +592,11 @@ s’il remplit les critères d’admission fixés à l’art. 10;
 b.
 
 si la direction médicale a présenté la demande d’admission à un traitement
-avec prescription de diacétylmorphine et d’octroi d’une autorisation au
-patient au sens de l’al. 2;
+avec prescription de diacétylmorphine et d’octroi d’une autorisation au patient au sens de l’al. 2;
 
 c.
 
-si l’autorité cantonale compétente au sens de l’art. 3e, al. 1, LStup ne s’y
-oppose pas, et
+si l’autorité cantonale compétente au sens de l’art. 3e, al. 1, LStup ne s’y oppose pas, et
 
 d.
 
@@ -660,7 +661,7 @@ l’évolution du traitement avec prescription de diacétylmorphine.
 
 8
 
-Ordonnance relative à l’addiction aux stupéfiants
+O relative à l’addiction aux stupéfiants
 
 Art. 25
 
@@ -694,9 +695,8 @@ assurer aux personnes ayant une consommation problématique ou une addiction à 
 
 c.
 
-informer les personnes ayant une consommation problématique ou une
-addiction à des substances psychoactives des formes de consommation
-moins risquées;
+informer les personnes ayant une consommation problématique ou une addiction à des substances psychoactives des formes de consommation moins
+risquées;
 
 d.
 
@@ -775,12 +775,12 @@ b.
 pour l’autorisation visée à l’al. 1, let. b, la preuve que les bonnes pratiques
 de laboratoire sont respectées;
 
-c.4 pour l’autorisation visée à l’al.1, let. c, la preuve du respect des règles des
+c.5 pour l’autorisation visée à l’al.1, let. c, la preuve du respect des règles des
 bonnes pratiques de fabrication énoncées à l’annexe 1 de l’ordonnance du
-14 novembre 2018 sur les autorisations dans le domaine des médicaments5
+14 novembre 2018 sur les autorisations dans le domaine des médicaments6
 et des dispositions applicables aux essais cliniques figurant dans la loi du
-15 décembre 2000 sur les produits thérapeutiques6 et dans l’ordonnance du
-20 septembre 2013 sur les essais cliniques7;
+15 décembre 2000 sur les produits thérapeutiques7 et dans l’ordonnance du
+20 septembre 2013 sur les essais cliniques8;
 d.
 
 pour l’autorisation visée à l’al. 1, let. d et e, une déclaration écrite du patient
@@ -808,10 +808,10 @@ continue dans le domaine de l’addiction aux substances psychoactives.
 
 faveur de mesures visant à promouvoir le perfectionnement et la formation continue.
 
-4
 5
 6
 7
+8
 
 10
 
@@ -821,7 +821,7 @@ RS 812.212.1
 RS 812.21
 RS 810.305
 
-Ordonnance relative à l’addiction aux stupéfiants
+O relative à l’addiction aux stupéfiants
 
 Art. 31
 
@@ -851,18 +851,15 @@ Observatoire national
 vatoire national les informations et les données statistiques dont il a besoin.
 
 Chapitre 7
+Commission d’experts, émoluments et protection des données9
 Section 1
-
-Commission, émoluments et protection des données
-Commission fédérale pour les questions liées à l’addiction
-
+Commission d’experts10
 Art. 34
 
 Tâches
 
-1 La Commission fédérale pour les questions liées à l’addiction (commission) a les
+1 La commission d’experts a les tâches et compétences suivantes:11
 
-tâches et compétences suivantes:
 a.
 
 elle conseille le Conseil fédéral et l’administration fédérale sur les questions
@@ -876,8 +873,7 @@ domaine des addictions;
 
 c.
 
-elle élabore des plans et des idées d’avenir pour une politique suisse en
-matière d’addiction;
+elle élabore des plans et des idées d’avenir pour une politique suisse en matière d’addiction;
 
 d.
 
@@ -887,11 +883,16 @@ elle présente régulièrement des rapports d’activité.
 3 Elle peut se renseigner auprès des services fédéraux concernés sur les informations
 
 existantes.
-Art. 35
+9
+10
+11
 
-Composition et nomination
-
-1 La commission se compose de 12 à 15 membres.
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 
 11
 
@@ -899,24 +900,7 @@ Composition et nomination
 
 Substances thérapeutiques
 
-2 Lors de la nomination des membres, le Conseil fédéral veille à une représentation
-
-équilibrée des cantons et des institutions ainsi que des professionnels intervenant
-dans le domaine des addictions.
-Art. 36
-
-Organisation interne et secrétariat
-
-1 La commission définit son organisation et son mode de fonctionnement dans un
-
-règlement.
-2 Elle est rattachée administrativement à l’OFSP.
-
-Art. 37
-
-Devoir de discrétion
-
-Les membres de la commission sont soumis aux dispositions sur le devoir de discrétion et sur l’obligation de témoigner qui sont applicables aux employés de la Confédération.
+Art. 35 à 3712
 
 Section 2
 
@@ -956,7 +940,7 @@ du temps consacré.
 ayant effectué le travail.
 4 Sauf disposition particulière figurant dans la présente ordonnance, les dispositions
 
-de l’ordonnance générale du 8 septembre 2004 sur les émoluments8 sont applicables.
+de l’ordonnance générale du 8 septembre 2004 sur les émoluments13 sont applicables.
 Art. 39
 
 Emoluments spéciaux
@@ -964,22 +948,17 @@ Emoluments spéciaux
 Pour les actes administratifs d’une ampleur extraordinaire, présentant des difficultés
 particulières ou ayant un caractère urgent, l’OFSP peut percevoir des suppléments
 allant jusqu’à 50 % de l’émolument ordinaire.
-
-8
-
-12
-
-RS 172.041.1
-
-Ordonnance relative à l’addiction aux stupéfiants
-
 Art. 40
-
-812.121.6
 
 Exonération des émoluments
 
 Sont exonérées des émoluments:
+
+12
+13
+
+12
+
 a.
 
 les décisions afférentes à des autorisations exceptionnelles pour une application médicale limitée;
@@ -993,6 +972,14 @@ c.
 
 les autorisations exceptionnelles dans le cadre de mesures de lutte contre les
 abus selon l’art. 8, al. 8, LStup;
+
+Abrogés par le ch. 4 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019
+(RO 2019 155).
+RS 172.041.1
+
+O relative à l’addiction aux stupéfiants
+
+812.121.6
 
 d.
 
@@ -1029,8 +1016,7 @@ le sexe et la date de naissance;
 
 d.
 
-le pays de domicile et la nationalité, le canton de domicile et le lieu de
-domicile;
+le pays de domicile et la nationalité, le canton de domicile et le lieu de domicile;
 
 e.
 
@@ -1049,13 +1035,7 @@ Communication de données personnelles à des tiers
 
 L’OFSP et l’institut ont le droit de communiquer à des tiers des données personnelles uniquement sous forme anonymisée, notamment à des fins de statistique, de
 recherche, de planification et d’évaluation sans lien avec des personnes.
-
-13
-
-812.121.6
 Art. 44
-
-Substances thérapeutiques
 
 Communication de données personnelles à des autorités étrangères
 ainsi qu’à des organisations supranationales et internationales
@@ -1071,6 +1051,12 @@ Recherche et statistique
 1 Les personnes chargées de collecter des données à des fins de recherche ou de
 
 statistique sont tenues de garder le secret sur toutes les données concernant des
+13
+
+812.121.6
+
+Substances thérapeutiques
+
 personnes physiques ou morales portées à leur connaissance dans le cadre de leur
 travail.
 2 La collecte de données personnelles à des fins de recherche ou de statistique est
@@ -1092,11 +1078,11 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne9;
+l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne14;
 
 2.
 
-l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique10.
+l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique15.
 
 Art. 47
 
@@ -1111,8 +1097,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2011.
 
-9
-10
+14
+15
 
 14
 
