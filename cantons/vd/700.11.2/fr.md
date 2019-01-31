@@ -3,24 +3,24 @@ jurisdiction: "VD"
 number: "700.11.2"
 title: "RÈGLEMENT sur l'aménagement du territoire"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/136453/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/183688/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24371"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2018 (Actuelle)
+Entrée en vigueur dès le 01.02.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 sur l'aménagement du territoire
 (RLAT)
-du 22 août 2018
 
 700.11.2
 
+du 22 août 2018
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les
-constructions
+vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions
 vu le préavis du Département du territoire et de l'environnement
 
 arrête
@@ -31,46 +31,51 @@ Art. 1
 Dispositions générales
 Objet
 
-1 Le présent règlement a pour objet l'application de la loi du 4 décembre 1985 sur
+1 Le présent règlement a pour objet l'application de la loi du 4 décembre 1985 sur l'aménagement du
 
-l'aménagement du territoire et les constructions (ci-après : la loi).
+territoire et les constructions (ci-après : la loi).
 
 Art. 2
 
 Information et participation de la population
 
-1 L'autorité chargée de l'élaboration d'un plan choisit les moyens appropriés pour
+1 L'autorité chargée de l'élaboration d'un plan choisit les moyens appropriés pour assurer l'information
 
-assurer l'information et la participation de la population.
+et la participation de la population.
 
-2 L'information et la participation portent sur les objectifs généraux d'aménagement et
+2 L'information et la participation portent sur les objectifs généraux d'aménagement et sur les mesures
 
-sur les mesures envisagées pour leur réalisation.
+envisagées pour leur réalisation.
 
 Art. 3
 
 Transmission des projets de planification
 
-1 L'autorité chargée de la planification remet au service en charge de l'aménagement du
+1 L'autorité chargée de la planification remet au service en charge de l'aménagement du territoire (ci-
 
-territoire (ci-après : le service), sur papier et sur un support informatique répondant aux
-normes édictées par le département en charge de l'aménagement du territoire (ci-après :
-le département), les documents utiles à l'étude des dossiers de planification.
+après : le service), sur papier et sur un support informatique répondant aux normes édictées par le
+département en charge de l'aménagement du territoire (ci-après : le département), les documents utiles
+à l'étude des dossiers de planification.
 
 Art. 4
 
-Commission cantonale consultative d'aménagement du territoire
+Commission cantonale consultative d'aménagement du territoire 1
 
-1 La commission se compose de 5 membres, dont un président et un vice-président. Elle
+1 La commission se compose de 6 à 10 membres dont un président et un vice-président. Elle peut
 
-peut siéger si la majorité de ses membres est présente.
+siéger si la majorité de ses membres est présente.
+
+2 Le Conseil d'Etat désigne ses membres au début de chaque législature.
 
 1
 
-2 Le Conseil d'Etat désigne ses membres au début de chaque législature.
-3 Le service participe à toutes les séances de la commission avec voix consultative. Il en
+Modifié par le règlement du 30.01.2019 entré en vigueur le 01.02.2019
 
-assure le secrétariat.
+1
+
+3 Le service participe à toutes les séances de la commission avec voix consultative. Il en assure le
+
+secrétariat.
 
 Titre II
 
@@ -84,31 +89,31 @@ Art. 5
 
 Information et participation de la population
 
-1 Lors d'une modification importante du plan directeur cantonal, le département
+1 Lors d'une modification importante du plan directeur cantonal, le département informe la population
 
-informe la population concernée sur les objectifs recherchés dès le commencement de
-l'étude. Il la renseigne sur le déroulement de la procédure et les moyens de formuler des
-observations ou propositions. Il détermine et met en place une démarche participative.
-2 Le département peut prévoir les mesures de l'alinéa précédent pour des modifications
+concernée sur les objectifs recherchés dès le commencement de l'étude. Il la renseigne sur le
+déroulement de la procédure et les moyens de formuler des observations ou propositions. Il détermine
+et met en place une démarche participative.
+2 Le département peut prévoir les mesures de l'alinéa précédent pour des modifications de peu
 
-de peu d'importance du plan.
+d'importance du plan.
 
 Art. 6
 
 Consultation publique
 
-1 Le projet de plan directeur cantonal soumis à la consultation publique mentionne la
+1 Le projet de plan directeur cantonal soumis à la consultation publique mentionne la manière dont
 
-manière dont l'information et la participation de la population se sont déroulées.
+l'information et la participation de la population se sont déroulées.
 
-2 Toute personne peut formuler une remarque pendant la consultation publique. Elle est
+2 Toute personne peut formuler une remarque pendant la consultation publique. Elle est adressée au
 
-adressée au service.
+service.
 
-3 Le rapport de consultation indique les remarques formulées lors de la consultation
+3 Le rapport de consultation indique les remarques formulées lors de la consultation publique et les
 
-publique et les réponses qui leur ont été apportées. Il est joint au dossier constitué en
-vue de l'adoption et de l'approbation.
+réponses qui leur ont été apportées. Il est joint au dossier constitué en vue de l'adoption et de
+l'approbation.
 
 Chapitre II
 Art. 7
@@ -117,42 +122,42 @@ Plans d'affectation cantonaux
 
 Elaboration
 
-1 Le service demandeur adresse une requête d'élaboration d'un plan d'affectation
+1 Le service demandeur adresse une requête d'élaboration d'un plan d'affectation cantonal au service,
 
-cantonal au service, qui fait la demande au Conseil d'Etat accompagnée de son préavis.
-2 Le plan est élaboré par le service en collaboration avec le service demandeur et sur
+qui fait la demande au Conseil d'Etat accompagnée de son préavis.
 
-mandat du Conseil d'Etat. La mise à l'enquête publique ne peut avoir lieu qu'avec
-l'assentiment du service demandeur.
+2 Le plan est élaboré par le service en collaboration avec le service demandeur et sur mandat du
 
-3 Sauf décision contraire du Conseil d'Etat, l'élaboration du plan jusqu'à son approbation
+Conseil d'Etat. La mise à l'enquête publique ne peut avoir lieu qu'avec l'assentiment du service
+demandeur.
 
-est financée par le service demandeur.
+3 Sauf décision contraire du Conseil d'Etat, l'élaboration du plan jusqu'à son approbation est financée
 
-2
+par le service demandeur.
 
 Art. 8
 
 Oppositions et observations
 
-1 A l'issue de l'enquête publique, les municipalités transmettent au service les
+1 A l'issue de l'enquête publique, les municipalités transmettent au service les observations et
 
-observations et oppositions qui leur ont été adressées.
+oppositions qui leur ont été adressées.
 
-2 Le service rédige pour le département un rapport sur le plan comportant des
+2
 
-propositions de réponses aux oppositions. Si le département apporte des modifications
-susceptibles de porter atteinte aux intérêts des tiers, il procède à une mise à l'enquête
-complémentaire.
-3 Dans un délai de huit mois dès la fin de l'enquête publique, le département statue avec
+2 Le service rédige pour le département un rapport sur le plan comportant des propositions de réponses
 
-plein pouvoir d'examen, par une décision motivée unique, sur le plan et le règlement
-ainsi que sur les oppositions. Il notifie sa décision à chaque opposant.
+aux oppositions. Si le département apporte des modifications susceptibles de porter atteinte aux
+intérêts des tiers, il procède à une mise à l'enquête complémentaire.
+
+3 Dans un délai de huit mois dès la fin de l'enquête publique, le département statue avec plein pouvoir
+
+d'examen, par une décision motivée unique, sur le plan et le règlement ainsi que sur les oppositions. Il
+notifie sa décision à chaque opposant.
 
 Art. 9
 
-Application des dispositions relatives aux plans d'affectation
-communaux
+Application des dispositions relatives aux plans d'affectation communaux
 
 1 La procédure des articles 15, 19, 20, 22 à 24 et 26 est applicable par analogie.
 
@@ -162,76 +167,70 @@ Aménagement communal et intercommunal
 
 Chapitre I
 
-Plans directeurs communaux, intercommunaux
-et régionaux et projets d'agglomération
+Plans directeurs communaux, intercommunaux et
+régionaux et projets d'agglomération
 
 Art. 10
 
 Examen préliminaire
 
-1 La municipalité peut soumettre au service un projet d'intentions pour examen
-
-préliminaire.
+1 La municipalité peut soumettre au service un projet d'intentions pour examen préliminaire.
 
 Art. 11
 
 Examen préalable
 
-1 En vue de leur examen préalable, les projets de plans directeurs communaux,
+1 En vue de leur examen préalable, les projets de plans directeurs communaux, intercommunaux et
 
-intercommunaux et régionaux sont remis en huit exemplaires et sur support
-informatique au service. Ils sont accompagnés d'un rapport explicatif démontrant leur
-conformité aux buts et principes de l'aménagement du territoire, à la protection de
-l'environnement et aux autres plans directeurs.
-2 La même procédure est applicable lorsque seule la partie opérationnelle d'un plan
+régionaux sont remis en huit exemplaires et sur support informatique au service. Ils sont accompagnés
+d'un rapport explicatif démontrant leur conformité aux buts et principes de l'aménagement du territoire,
+à la protection de l'environnement et aux autres plans directeurs.
+2 La même procédure est applicable lorsque seule la partie opérationnelle d'un plan directeur
 
-directeur intercommunal est modifiée.
+intercommunal est modifiée.
 
 Art. 12
 
 Consultation publique
 
-1 Le projet de plan est tenu à disposition du public avec le rapport d'examen préalable et,
+1 Le projet de plan est tenu à disposition du public avec le rapport d'examen préalable et, dans la
 
-dans la mesure du possible, publié en ligne.
+mesure du possible, publié en ligne.
 
-3
+2 Toute personne peut formuler une remarque, adressée par écrit à la commune, pendant la durée de la
 
-2 Toute personne peut formuler une remarque, adressée par écrit à la commune,
+consultation publique. Le rapport de consultation indique les remarques qui ont été formulées et les
+réponses qui leur sont apportées.
+3 La même procédure est applicable lorsque seule la partie opérationnelle d'un plan directeur
 
-pendant la durée de la consultation publique. Le rapport de consultation indique les
-remarques qui ont été formulées et les réponses qui leur sont apportées.
-3 La même procédure est applicable lorsque seule la partie opérationnelle d'un plan
-
-directeur intercommunal est modifiée.
+intercommunal est modifiée.
 
 Art. 13
 
-Plan directeur intercommunal dans un périmètre compact
-d'agglomération (projet d'agglomération)
+Plan directeur intercommunal dans un périmètre compact d'agglomération (projet
+d'agglomération)
 
-1 Pour établir un plan directeur intercommunal dans un périmètre compact
+1 Pour établir un plan directeur intercommunal dans un périmètre compact d'agglomération selon
 
-d'agglomération selon l'article 20 de la loi, l'Etat et les municipalités concernées se
-réfèrent aux directives de la Confédération pour l'examen et le cofinancement des
-projets d'agglomération ainsi qu'aux lois spéciales.
-2 Si l'agglomération n'est pas organisée selon les dispositions prévues par la loi
+l'article 20 de la loi, l'Etat et les municipalités concernées se réfèrent aux directives de la Confédération
+pour l'examen et le cofinancement des projets d'agglomération ainsi qu'aux lois spéciales.
+3
 
-du 28 février 1956 sur les communes, l'Etat et les municipalités concernées définissent
-par convention le mode de gouvernance pour l'établissement et la mise en œuvre du
-plan.
-3 La convention contient les instances, les règles de fonctionnement, le processus
+2 Si l'agglomération n'est pas organisée selon les dispositions prévues par la loi du 28 février 1956 sur
 
-décisionnel ainsi que les sources de financement des instances et des études. Elle est
-approuvée avant le début des travaux d'établissement du plan.
+les communes, l'Etat et les municipalités concernées définissent par convention le mode de
+gouvernance pour l'établissement et la mise en œuvre du plan.
+
+3 La convention contient les instances, les règles de fonctionnement, le processus décisionnel ainsi
+
+que les sources de financement des instances et des études. Elle est approuvée avant le début des
+travaux d'établissement du plan.
 
 Art. 14
 
 Mise en vigueur du plan pour une commune ne l'ayant pas adopté
 
-1 Le Conseil d'Etat rend une décision motivée après avoir entendu la municipalité
-
-concernée.
+1 Le Conseil d'Etat rend une décision motivée après avoir entendu la municipalité concernée.
 
 Chapitre II
 Art. 15
@@ -240,172 +239,165 @@ Plans d'affectation communaux
 
 Etablissement et forme des plans d'affectation
 
-1 Les plans d'affectation communaux sont établis conformément au plan cadastral mis
+1 Les plans d'affectation communaux sont établis conformément au plan cadastral mis à jour et
 
-à jour et authentifié par un ingénieur géomètre breveté. En cas de remaniement de
-terrains à bâtir, le fonds cadastral indique le projet du nouvel état parcellaire.
-2 Le plan indique les limites et le numéro des parcelles et mentionne le nom des
+authentifié par un ingénieur géomètre breveté. En cas de remaniement de terrains à bâtir, le fonds
+cadastral indique le projet du nouvel état parcellaire.
+2 Le plan indique les limites et le numéro des parcelles et mentionne le nom des propriétaires
 
-propriétaires intéressés, sauf s'il porte sur des parties importantes de territoire.
+intéressés, sauf s'il porte sur des parties importantes de territoire.
 
-3 Les plans et règlements sont établis conformément à la directive du Conseil d'Etat
+3 Les plans et règlements sont établis conformément à la directive du Conseil d'Etat prévue à
 
-prévue à l'article 25 de la loi.
+l'article 25 de la loi.
 
 Art. 16
 
 Affectation du domaine public routier
 
-1 Le domaine public routier affecté selon les articles 11 ss et 22 ss de la loi est régi par
+1 Le domaine public routier affecté selon les articles 11 ss et 22 ss de la loi est régi par le règlement du
 
-le règlement du plan et par la législation spéciale sur les routes et la circulation routière.
+plan et par la législation spéciale sur les routes et la circulation routière.
 
-4
+2 Le domaine public qui a été affecté selon les articles 13 ss de la loi du 10 décembre 1991 sur les
 
-2 Le domaine public qui a été affecté selon les articles 13 ss de la loi
-
-du 10 décembre 1991 sur les routes ne peut être modifié ou réaffecté que selon la
-procédure prévue par cette loi.
+routes ne peut être modifié ou réaffecté que selon la procédure prévue par cette loi.
 
 Art. 17
 
 Exigences en matière de places de sport, de jeu et de loisirs
 
-1 Les exigences minimales en matière de places de sport, de jeu et de loisirs sont
+1 Les exigences minimales en matière de places de sport, de jeu et de loisirs sont prévues par une
 
-prévues par une directive du Conseil d'Etat.
+directive du Conseil d'Etat.
 
 Art. 18
 
 Examen préliminaire
 
-1 L'examen préliminaire se fonde sur un questionnaire établi par le service, en
+1 L'examen préliminaire se fonde sur un questionnaire établi par le service, en collaboration avec les
 
-collaboration avec les services concernés, et est complété par l'autorité qui élabore le
-plan.
-2 Sur la base du questionnaire, le service rend un avis préliminaire et dresse, le cas
+services concernés, et est complété par l'autorité qui élabore le plan.
 
-échéant, la liste des instances, services cantonaux et organisations concernés par le
-projet et oriente sur la suite de la procédure.
-3 Le service peut proposer une coordination avec la municipalité requérante et les
+2 Sur la base du questionnaire, le service rend un avis préliminaire et dresse, le cas échéant, la liste des
 
-services cantonaux et organisations concernés par le projet.
+instances, services cantonaux et organisations concernés par le projet et oriente sur la suite de la
+procédure.
+
+3 Le service peut proposer une coordination avec la municipalité requérante et les services cantonaux
+
+et organisations concernés par le projet.
+
+4
 
 Art. 19
 
 Examen préalable
 
-1 En vue de leur examen préalable, les projets de plans sont remis en huit exemplaires et
+1 En vue de leur examen préalable, les projets de plans sont remis en huit exemplaires et sur support
 
-sur support informatique au service. Ils sont accompagnés du règlement, du rapport
-prévu à l'article 47 de l'ordonnance du 28 juin 2000 sur l'aménagement du territoire
-(OAT ; RS 700.1) (ci-après : rapport 47 OAT) et, cas échéant, du rapport d'étude d'impact
-sur l'environnement et de l'étude de mobilité et de tous les autres documents
-nécessaires.
+informatique au service. Ils sont accompagnés du règlement, du rapport prévu à l'article 47 de
+l'ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT ; RS 700.1) (ci-après :
+rapport 47 OAT) et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de
+mobilité et de tous les autres documents nécessaires.
 
 Art. 20
 
 Enquête publique
 
-1 Les projets de plan et de règlement sont mis à l'enquête accompagnés du
+1 Les projets de plan et de règlement sont mis à l'enquête accompagnés du rapport 47 OAT, du rapport
 
-rapport 47 OAT, du rapport d'examen préalable et, cas échéant, du rapport d'étude
-d'impact sur l'environnement et de l'étude de mobilité.
-2 Les observations et oppositions sont adressées au greffe municipal. Elles
+d'examen préalable et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de
+mobilité.
+2 Les observations et oppositions sont adressées au greffe municipal. Elles mentionnent le nom et
 
-mentionnent le nom et l'adresse de l'auteur et peuvent être consultées par les
-intéressés.
-3 Lorsque l'enquête publique ne porte que sur les amendements formulés par le conseil
+l'adresse de l'auteur et peuvent être consultées par les intéressés.
 
-communal ou général, l'avis d'enquête mentionne que seules les oppositions relatives à
-ces amendements sont recevables.
-4 Les oppositions ainsi que les propositions de réponses de la municipalité sont jointes
+3 Lorsque l'enquête publique ne porte que sur les amendements formulés par le conseil communal ou
 
-au dossier transmis au conseil communal ou général pour adoption.
+général, l'avis d'enquête mentionne que seules les oppositions relatives à ces amendements sont
+recevables.
 
-5
+4 Les oppositions ainsi que les propositions de réponses de la municipalité sont jointes au dossier
+
+transmis au conseil communal ou général pour adoption.
 
 Art. 21
 
 Adoption par le conseil communal ou général
 
-1 Le plan et le règlement adoptés par le conseil communal ou général sont transmis en
+1 Le plan et le règlement adoptés par le conseil communal ou général sont transmis en six exemplaires
 
-six exemplaires et sur support informatique au service en vue de l'approbation par le
-département. Deux exemplaires approuvés sont retournés à la commune.
+et sur support informatique au service en vue de l'approbation par le département. Deux exemplaires
+approuvés sont retournés à la commune.
 
-2 Ils sont accompagnés de toutes les pièces utiles, notamment du préavis municipal et
+2 Ils sont accompagnés de toutes les pièces utiles, notamment du préavis municipal et des rapports de
 
-des rapports de commissions, de l'extrait du procès-verbal des séances du conseil
-communal ou général comportant les décisions prises, en particulier les décisions sur
-les oppositions et les procès-verbaux des éventuelles séances de conciliation.
-3 Le conseil communal ou général peut, si les circonstances le justifient, n'adopter
+commissions, de l'extrait du procès-verbal des séances du conseil communal ou général comportant
+les décisions prises, en particulier les décisions sur les oppositions et les procès-verbaux des
+éventuelles séances de conciliation.
 
-qu'une partie du plan et du règlement. Dans ce cas, seule la partie adoptée est
-transmise au département pour approbation.
+3 Le conseil communal ou général peut, si les circonstances le justifient, n'adopter qu'une partie du plan
+
+et du règlement. Dans ce cas, seule la partie adoptée est transmise au département pour approbation.
 
 Art. 22
 
 Géodonnées de base
 
-1 La municipalité établit les géodonnées de base liées au plan et au règlement
+1 La municipalité établit les géodonnées de base liées au plan et au règlement d'affectation.
+2 Ces géodonnées sont livrées au service selon les prescriptions et les délais de la directive
 
-d'affectation.
+mentionnée à l'article 15, alinéa 3.
 
-2 Ces géodonnées sont livrées au service selon les prescriptions et les délais de la
-
-directive mentionnée à l'article 15, alinéa 3.
-
-3 L'approbation des plans et règlements est conditionnée à la validation préalable de ces
-
-géodonnées.
+3 L'approbation des plans et règlements est conditionnée à la validation préalable de ces géodonnées.
 
 Art. 23
 
 Approbation
 
-1 Le département peut procéder à l'approbation partielle d'un plan. Les géodonnées sont
+1 Le département peut procéder à l'approbation partielle d'un plan. Les géodonnées sont adaptées en
 
-adaptées en conséquence par le service.
+conséquence par le service.
+
+5
 
 Art. 24
 
 Modification du plan et du règlement
 
-1 En cas d'approbation partielle et lorsque les modifications apportées sont
+1 En cas d'approbation partielle et lorsque les modifications apportées sont susceptibles de porter
 
-susceptibles de porter atteinte à des intérêts dignes de protection, le département
-communique à la municipalité et aux propriétaires concernés les modifications devant
-être apportées. A sa demande, la municipalité est entendue préalablement par le
-département.
-2 Le département peut prendre dans l'intervalle des mesures provisionnelles ou prévoir
+atteinte à des intérêts dignes de protection, le département communique à la municipalité et aux
+propriétaires concernés les modifications devant être apportées. A sa demande, la municipalité est
+entendue préalablement par le département.
+2 Le département peut prendre dans l'intervalle des mesures provisionnelles ou prévoir une zone
 
-une zone réservée.
+réservée.
 
 Art. 25
 
 Notification des décisions communales sur les oppositions
 
-1 Le département notifie à chaque opposant la décision communale sur son opposition,
+1 Le département notifie à chaque opposant la décision communale sur son opposition, simultanément
 
-simultanément à la décision d'approbation.
-
-6
+à la décision d'approbation.
 
 Art. 26
 
-Plan d'affectation valant permis de construire ou autorisation
-préalable d'implantation
+Plan d'affectation valant permis de construire ou autorisation préalable
+d'implantation
 
-1 Pour valoir permis de construire, le plan d'affectation doit contenir tous les éléments
+1 Pour valoir permis de construire, le plan d'affectation doit contenir tous les éléments exigés pour une
 
-exigés pour une demande de permis de construire ou d'une demande préalable
-d'implantation, à savoir les éléments énumérés aux articles 69 ou 70 RLATC. L'enquête
-publique précise que le plan vaut permis de construire.
-2 Le service coordonne la circulation du dossier auprès des services concernés. Il établit
+demande de permis de construire ou d'une demande préalable d'implantation, à savoir les éléments
+énumérés aux articles 69 ou 70 RLATC. L'enquête publique précise que le plan vaut permis de
+construire.
 
-une synthèse des autorisations cantonales nécessaires ; elle est notifiée simultanément
-à la décision concernant l'approbation du plan.
+2 Le service coordonne la circulation du dossier auprès des services concernés. Il établit une synthèse
+
+des autorisations cantonales nécessaires ; elle est notifiée simultanément à la décision concernant
+l'approbation du plan.
 
 Chapitre III
 Art. 27
@@ -414,56 +406,54 @@ Mesures conservatoires
 
 Zones réservées
 
-1 Les zones réservées établies par la commune ou le département indiquent les buts et
+1 Les zones réservées établies par la commune ou le département indiquent les buts et les dispositions
 
-les dispositions applicables à la zone délimitée, sous forme de plan et de règlement,
-accompagnés du rapport 47 OAT.
+applicables à la zone délimitée, sous forme de plan et de règlement, accompagnés du rapport 47 OAT.
+2 Lorsque la durée d'une zone réservée est prolongée, la commune, respectivement le département en
 
-2 Lorsque la durée d'une zone réservée est prolongée, la commune, respectivement le
-
-département en informe les propriétaires concernés. Lorsque la commune prolonge la
-durée de sa zone réservée, elle en informe également le service.
+informe les propriétaires concernés. Lorsque la commune prolonge la durée de sa zone réservée, elle
+en informe également le service.
 
 Titre IV
 
 Art. 28
 
-Mesures favorisant et garantissant la
-disponibilité des terrains à bâtir
+Mesures favorisant et garantissant la disponibilité des
+terrains à bâtir
 Disponibilité des terrains
 
-1 Les éléments nécessaires à l'appréciation de la disponibilité des terrains, y compris les
+1 Les éléments nécessaires à l'appréciation de la disponibilité des terrains, y compris les contrats qui
 
-contrats qui garantissent celle-ci, sont intégrés dans le dossier d'enquête.
+garantissent celle-ci, sont intégrés dans le dossier d'enquête.
+
+6
 
 Art. 29
 
 Caducité du classement en zone à bâtir
 
-1 A l'échéance du délai imparti pour déposer le permis de construire, la municipalité, ou à
+1 A l'échéance du délai imparti pour déposer le permis de construire, la municipalité, ou à son défaut le
 
-son défaut le service, informe les propriétaires, le conseil communal ou général et le
-service de la caducité du classement.
+service, informe les propriétaires, le conseil communal ou général et le service de la caducité du
+classement.
 
-2 Le service constate le retour à l'affectation antérieure et adapte les géodonnées en
+2 Le service constate le retour à l'affectation antérieure et adapte les géodonnées en conséquence. La
 
-conséquence. La commune adapte les plans. Le retour à l'affectation antérieure fait
-l'objet d'une publication dans la Feuille des avis officiels.
+commune adapte les plans. Le retour à l'affectation antérieure fait l'objet d'une publication dans la
+Feuille des avis officiels.
 
 Art. 30
 
 Obligation de construire
 
-1 Le délai de construction est fixé dans le règlement communal du plan. Il peut porter
+1 Le délai de construction est fixé dans le règlement communal du plan. Il peut porter sur une ou
 
-sur une ou plusieurs parcelles, ou sur l'ensemble de la commune.
+plusieurs parcelles, ou sur l'ensemble de la commune.
 
-7
+2 A l'échéance du délai de construction, la municipalité opte pour le déclassement ou la taxation. Elle
 
-2 A l'échéance du délai de construction, la municipalité opte pour le déclassement ou la
-
-taxation. Elle ne peut choisir le déclassement que si cela est pertinent d'un point de vue
-de l'aménagement du territoire et après consultation du service.
+ne peut choisir le déclassement que si cela est pertinent d'un point de vue de l'aménagement du
+territoire et après consultation du service.
 3 La décision de déclassement suit la procédure des plans d'affectation communaux.
 
 Titre V
@@ -474,13 +464,13 @@ Art. 31
 
 Aperçu de l'état d'équipement
 
-1 La municipalité établit et tient à jour l'aperçu de l'état de l'équipement existant ou qui
+1 La municipalité établit et tient à jour l'aperçu de l'état de l'équipement existant ou qui sera réalisé
 
-sera réalisé dans les cinq ans à venir pour desservir les zones à bâtir. Cet aperçu est
-révisé au minimum tous les cinq ans.
-2 Il est transmis au service sous forme de géodonnées selon les prescriptions et les
+dans les cinq ans à venir pour desservir les zones à bâtir. Cet aperçu est révisé au minimum tous les
+cinq ans.
+2 Il est transmis au service sous forme de géodonnées selon les prescriptions et les délais définis par le
 
-délais définis par le service.
+service.
 
 Titre VI
 Art. 32
@@ -488,15 +478,15 @@ Art. 32
 Surfaces d'assolement
 Etudes pédologiques sur fonds privé
 
-1 Le service peut procéder sur les fonds privés aux études pédologiques nécessaires
+1 Le service peut procéder sur les fonds privés aux études pédologiques nécessaires pour constater
 
-pour constater l'existence de surfaces d'assolement. Il prend les mesures utiles pour
-limiter les impacts sur les cultures et, le cas échéant, sécuriser les lieux.
-2 Les municipalités, ainsi que les propriétaires et exploitants agricoles concernés sont
+l'existence de surfaces d'assolement. Il prend les mesures utiles pour limiter les impacts sur les
+cultures et, le cas échéant, sécuriser les lieux.
 
-informés.
-
+2 Les municipalités, ainsi que les propriétaires et exploitants agricoles concernés sont informés.
 3 Les dégâts aux cultures sont indemnisés.
+
+7
 
 Titre VII
 
@@ -510,38 +500,36 @@ Art. 33
 
 Identification des parcelles faisant l'objet d'une plus-value
 
-1 La municipalité identifie les parcelles bénéficiant d'une plus-value sensible. Cette liste
+1 La municipalité identifie les parcelles bénéficiant d'une plus-value sensible. Cette liste est reportée
 
-est reportée dans le rapport 47 OAT.
+dans le rapport 47 OAT.
 
 2 Le service contrôle l'exactitude de ces données lors de l'examen préalable.
-
-8
 
 Art. 34
 
 Estimation de la plus-value
 
-1 L'estimation de la plus-value est faite sur la base d'une expertise effectuée par un
+1 L'estimation de la plus-value est faite sur la base d'une expertise effectuée par un mandataire externe,
 
-mandataire externe, financée par le Fonds pour l'aménagement du territoire.
+financée par le Fonds pour l'aménagement du territoire.
 
-2 Le mandataire externe est désigné par le service. Les propriétaires concernés peuvent
+2 Le mandataire externe est désigné par le service. Les propriétaires concernés peuvent demander une
 
-demander une contre-expertise à leurs frais.
+contre-expertise à leurs frais.
 
-3 En règle générale, un mandataire unique est désigné pour traiter l'ensemble des cas de
+3 En règle générale, un mandataire unique est désigné pour traiter l'ensemble des cas de plus-value
 
-plus-value induits par une mesure d'aménagement.
+induits par une mesure d'aménagement.
 
 Art. 35
 
 Exonération des collectivités publiques
 
-1 En cas de construction de logements d'utilité publique, les collectivités publiques sont
+1 En cas de construction de logements d'utilité publique, les collectivités publiques sont exonérées du
 
-exonérées du paiement de la taxe de manière proportionnelle à la part dévolue aux
-logements d'utilité publique dans le règlement.
+paiement de la taxe de manière proportionnelle à la part dévolue aux logements d'utilité publique dans
+le règlement.
 
 Chapitre II
 Art. 36
@@ -550,27 +538,28 @@ Décision de taxation
 
 Décision de taxation
 
-1 Le service est compétent pour rendre les décisions de taxation prévues à l'article 68 de
+1 Le service est compétent pour rendre les décisions de taxation prévues à l'article 68 de la loi, ainsi
 
-la loi, ainsi que pour requérir l'inscription au registre foncier des mentions relatives aux
-décisions de taxation.
+que pour requérir l'inscription au registre foncier des mentions relatives aux décisions de taxation.
 
-2 La décision est adressée au débiteur de la taxe ; avant de statuer, le service lui soumet
+2 La décision est adressée au débiteur de la taxe ; avant de statuer, le service lui soumet un projet de
 
-un projet de décision pour détermination.
+décision pour détermination.
 
 Art. 37
 
 Contenu de la décision
 
-1 La décision de taxation détermine la valeur du bien avant et après la mesure
+1 La décision de taxation détermine la valeur du bien avant et après la mesure d'aménagement, le
 
-d'aménagement, le montant de la plus-value avant déductions au sens de l'article 66,
-alinéa 1 de la loi et le montant de la taxe sous réserve des déductions qui n'ont pas
-encore pu être prises en considération à la date de la taxation.
-2 Elle prévoit l'inscription au registre foncier d'une mention spécifiant le montant de la
+montant de la plus-value avant déductions au sens de l'article 66, alinéa 1 de la loi et le montant de la
+taxe sous réserve des déductions qui n'ont pas encore pu être prises en considération à la date de la
+taxation.
+2 Elle prévoit l'inscription au registre foncier d'une mention spécifiant le montant de la plus-value et le
 
-plus-value et le montant de la taxe.
+montant de la taxe.
+
+8
 
 Chapitre III
 Art. 38
@@ -581,81 +570,79 @@ Compétence
 
 1 Le service procède à la perception de la taxe sur la plus-value.
 
-9
-
 Art. 39
 
-Information du service en cas de délivrance d'un permis de
-construire
+Information du service en cas de délivrance d'un permis de construire
 
-1 Sur la base des informations transmises par le service, la centrale des autorisations en
+1 Sur la base des informations transmises par le service, la centrale des autorisations en matière de
 
-matière de construction (CAMAC) informe le service des permis de construire délivrés
-sur des parcelles ayant fait l'objet d'une décision de taxation selon l'article 68 de la loi.
+construction (CAMAC) informe le service des permis de construire délivrés sur des parcelles ayant fait
+l'objet d'une décision de taxation selon l'article 68 de la loi.
 
 Art. 40
 
 Information en cas d'aliénation d'un bien-fonds
 
-1 En cas d'aliénation du bien-fonds, ou lors de la conclusion de tout acte juridique
+1 En cas d'aliénation du bien-fonds, ou lors de la conclusion de tout acte juridique pouvant donner lieu à
 
-pouvant donner lieu à la perception d'un impôt sur les gains immobiliers, le notaire
-ayant instrumenté l'acte informe le service.
-2 De la même façon, il informe le service des cas donnant lieu à report de la perception
+la perception d'un impôt sur les gains immobiliers, le notaire ayant instrumenté l'acte informe le
+service.
 
-de la taxe selon l'article 69, alinéa 2 de la loi.
+2 De la même façon, il informe le service des cas donnant lieu à report de la perception de la taxe selon
+
+l'article 69, alinéa 2 de la loi.
 
 Art. 41
 
 Décision de perception
 
-1 La décision de perception fixe le montant définitif de la plus-value et de la taxe en
+1 La décision de perception fixe le montant définitif de la plus-value et de la taxe en prenant en compte
 
-prenant en compte les déductions de l'article 66, alinéa 1 de la loi qui n'ont pas encore
-pu être prises en considération lors de la décision de taxation.
-2 Avant de statuer, le service soumet un projet de décision de perception au débiteur de
+les déductions de l'article 66, alinéa 1 de la loi qui n'ont pas encore pu être prises en considération lors
+de la décision de taxation.
+2 Avant de statuer, le service soumet un projet de décision de perception au débiteur de la taxe pour
 
-la taxe pour détermination.
+détermination.
 
-3 Il appartient au débiteur de la taxe de renseigner le service au sujet des déductions
+3 Il appartient au débiteur de la taxe de renseigner le service au sujet des déductions pouvant être
 
-pouvant être prises en compte dans le cadre de son droit d'être entendu. Il est toutefois
-rendu attentif à ce point dans le projet de décision.
+prises en compte dans le cadre de son droit d'être entendu. Il est toutefois rendu attentif à ce point
+dans le projet de décision.
 
 Art. 42
 
 Travaux de peu d'importance
 
-1 La délivrance d'un permis de construire pour des rénovations ou constructions de peu
+1 La délivrance d'un permis de construire pour des rénovations ou constructions de peu d'importance
 
-d'importance ne provoque pas la perception de la taxe.
+ne provoque pas la perception de la taxe.
 
-2 Sont considérées comme constructions ou rénovations de peu d'importance
+2 Sont considérées comme constructions ou rénovations de peu d'importance notamment les
 
-notamment les rénovations usuelles sans utilisation de droits à bâtir supplémentaires
-ou la construction de dépendances.
+rénovations usuelles sans utilisation de droits à bâtir supplémentaires ou la construction de
+dépendances.
 
 Art. 43
 
 Cas de déduction postérieurs à la perception
 
-1 Si l'un des cas de déductions de l'article 66, alinéa 1 de la loi se réalise
+1 Si l'un des cas de déductions de l'article 66, alinéa 1 de la loi se réalise postérieurement à l'entrée en
 
-postérieurement à l'entrée en force de la décision de perception, le débiteur de la taxe en
-informe sans délai le service.
-2 Le service procède alors à un réexamen de la décision de perception et, cas échéant,
+force de la décision de perception, le débiteur de la taxe en informe sans délai le service.
 
-restitue le trop perçu au débiteur.
+2 Le service procède alors à un réexamen de la décision de perception et, cas échéant, restitue le trop
 
-10
+perçu au débiteur.
+
+9
 
 Art. 44
 
 Indemnité due au titre d'expropriation matérielle
 
-1 Celui à qui une indemnité pour expropriation matérielle est due adresse au service une
+1 Celui à qui une indemnité pour expropriation matérielle est due adresse au service une copie du
 
-copie du jugement accompagnée de l'attestation d'entrée en force.
+jugement accompagnée de l'attestation d'entrée en force.
 
 2 Le service s'acquitte du montant de l'indemnisation dans les 3 mois.
 
@@ -666,9 +653,9 @@ Fonds
 
 Fonds pour l'aménagement du territoire
 
-1 Le fonds prévu à l'article 67, alinéa 1 de la loi est nommé "Fonds pour l'aménagement
+1 Le fonds prévu à l'article 67, alinéa 1 de la loi est nommé "Fonds pour l'aménagement du territoire" (ci-
 
-du territoire" (ci-après : le Fonds).
+après : le Fonds).
 
 Art. 46
 
@@ -678,42 +665,35 @@ Gestion
 
 Art. 47
 
-Mesures d'identification de protection et de reconversion de terres
-en surfaces d'assolement (SDA)
+Mesures d'identification de protection et de reconversion de terres en surfaces
+d'assolement (SDA)
 
-1 Le Fonds finance les besoins en matériel, personnel et études nécessaires à la mise en
+1 Le Fonds finance les besoins en matériel, personnel et études nécessaires à la mise en œuvre des
 
-œuvre des mesures d'identification, de protection et de réhabilitation de sols dégradés
-prévues par la Stratégie cantonale des surfaces d'assolement adoptée par le Conseil
-d'Etat.
+mesures d'identification, de protection et de réhabilitation de sols dégradés prévues par la Stratégie
+cantonale des surfaces d'assolement adoptée par le Conseil d'Etat.
 
 Art. 48
 
-Mesures de protection ou de valorisation de la forêt en cas de
-défrichement
+Mesures de protection ou de valorisation de la forêt en cas de défrichement
 
-1 Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant
+1 Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant une autorisation
 
-une autorisation de défrichement sont dévolus et versés au Fonds cantonal de
-conservation des forêts visé à l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ;
-RSV 921.01), jusqu'à concurrence du montant qui aurait été perçu au titre de
-l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0) et 21 LVLFO.
+de défrichement sont dévolus et versés au Fonds cantonal de conservation des forêts visé à
+l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ; RSV 921.01), jusqu'à concurrence du montant qui
+aurait été perçu au titre de l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0)
+et 21 LVLFO.
+2 Le service en charge de l'application de la législation forestière indique au service les cas visés par
 
-2 Le service en charge de l'application de la législation forestière indique au service les
+l'alinéa précédent.
 
-cas visés par l'alinéa précédent.
-
-3 Cette communication a lieu à la fin de l'année pour les cas identifiés au cours de celle-
-
-ci.
+3 Cette communication a lieu à la fin de l'année pour les cas identifiés au cours de celle-ci.
 
 Art. 49
 
 Haute surveillance
 
 1 Le Conseil d'Etat exerce la haute surveillance du Fonds.
-
-11
 
 Chapitre V
 Art. 50
@@ -722,17 +702,18 @@ Dispositions finales
 
 Disposition transitoire
 
-1 Après l'entrée en vigueur du présent règlement, le Conseil d'Etat nomme les membres
+1 Après l'entrée en vigueur du présent règlement, le Conseil d'Etat nomme les membres de la
 
-de la Commission cantonale consultative d'aménagement du territoire pour la fin de la
-législature en cours.
+Commission cantonale consultative d'aménagement du territoire pour la fin de la législature en cours.
+
+10
 
 Art. 51
 
 Entrée en vigueur et exécution
 
-1 Le Département du territoire et de l'environnement est chargé de l'exécution du présent
+1 Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui
 
-règlement qui entre en vigueur le 1er septembre 2018.
+entre en vigueur le 1er septembre 2018.
 
-12
+11
