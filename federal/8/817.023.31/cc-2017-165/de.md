@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Verordnung des EDI vom 16. Dezember 2016 über kosmetische Mittel (VKos)"
 short: "VKos"
 lang: "de"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.023.31
 
 (VKos)
-vom 16. Dezember 2016 (Stand am 30. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Februar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 47 Absatz 5, 54 Absatz 7, 55 Absatz 2, 57 Absatz 2, 58, 60,
@@ -65,12 +65,6 @@ Begriffe
 
 1 In dieser Verordnung bedeuten:
 
-a.
-
-Stoff: jedes chemische Element und seine Verbindungen in natürlicher Form
-oder gewonnen durch ein Herstellungsverfahren einschliesslich der zur
-Wahrung seiner Stabilität notwendigen Zusatzstoffe und der durch das an-
-
 AS 2017 1597
 1
 SR 817.02
@@ -81,8 +75,13 @@ SR 817.02
 
 Lebensmittel und Gebrauchsgegenstände
 
-gewandte Verfahren bedingten Verunreinigungen; ausgenommen sind Lösungsmittel, die vom Stoff ohne Beeinträchtigung seiner Stabilität und ohne
+a.
+
+Stoff: jedes chemische Element und seine Verbindungen in natürlicher Form
+oder gewonnen durch ein Herstellungsverfahren einschliesslich der zur
+Wahrung seiner Stabilität notwendigen Zusatzstoffe und der durch das angewandte Verfahren bedingten Verunreinigungen; ausgenommen sind Lösungsmittel, die vom Stoff ohne Beeinträchtigung seiner Stabilität und ohne
 Änderung seiner Zusammensetzung abgetrennt werden können;
+
 b.
 
 Bestandteile: jeder Stoff und jede Zubereitung von Stoffen, der oder die im
@@ -203,16 +202,17 @@ Sicherheitsbewertung
 
 der massgeblichen Informationen vorgenommen, und es wird ein Sicherheitsbericht
 für das kosmetische Mittel gemäss Anhang 5 erstellt.
-2 Die Sicherheitsbewertung muss die beabsichtigte Verwendung des kosmetischen
 
-Mittels und die voraussichtliche systemische Belastung durch einzelne Inhaltsstoffe
-in der endgültigen Zusammensetzung berücksichtigen.
 3
 
 817.023.31
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 Die Sicherheitsbewertung muss die beabsichtigte Verwendung des kosmetischen
+
+Mittels und die voraussichtliche systemische Belastung durch einzelne Inhaltsstoffe
+in der endgültigen Zusammensetzung berücksichtigen.
 3 Bei der Sicherheitsbewertung wird ein angemessenes Beweiskraftkonzept für die
 
 Überprüfung der Daten aus allen vorhandenen Quellen angewendet.
@@ -285,16 +285,16 @@ c.
 
 eine Beschreibung der Herstellungsmethode und eine Erklärung zur Einhaltung der in Artikel 12 genannten guten Herstellungspraxis;
 
+Kosmetische Mittel. V des EDI
+
+817.023.31
+
 d.
 
 wenn dies aufgrund der Beschaffenheit des kosmetischen Mittels oder seiner
 Wirkung gerechtfertigt ist: den Nachweis der für das kosmetische Mittel angepriesenen Wirkung;
 
-Kosmetische Mittel. V des EDI
-
 e.
-
-817.023.31
 
 Daten über Tierversuche, die von der Herstellerin, ihren Vertreibern oder
 Zulieferern im Zusammenhang mit der Entwicklung oder der Sicherheitsbewertung des kosmetischen Mittels oder seiner Bestandteile durchgeführt
@@ -320,20 +320,42 @@ Verbotene Stoffe
 1 Abweichend von Artikel 54 Absatz 1 LGV lautet Eintrag 358 aus Anhang II der
 
 Verordnung (EG) Nr. 1223/20092 wie folgt: «Furocumarine, darunter Trioxylsalenum (INN) sowie 8- und 5-Methoxypsoralen, ausgenommen normale Gehalte in
-natürlichen ätherischen Ölen. In Produkten, die dem Sonnenlicht ausgesetzt werden
-können, müssen die Gehalte an Furocumarinen weniger als 1 mg/kg im Endprodukt
-betragen; natürliche ätherische Öle sind entsprechend zu dosieren.»
+natürlichen ätherischen Ölen. Bei kosmetischen Mitteln, ausgenommen Parfums,
+Toilettenwässer und Kölnischwasser, müssen die Gehalte an Furocumarinen im
+Endprodukt weniger als 1 mg/kg betragen und natürliche ätherische Öle sind entsprechend zu dosieren, wenn das kosmetische Mittel bei normalem und vernünftigerweise vorhersehbarem Gebrauch:
+a.
+
+auf der Haut verbleibt; und
+
+b.
+
+direkt dem Sonnenlicht ausgesetzt sein kann.»3
+
 2 Die
 
-Verwendung krebserzeugender, erbgutverändernder oder fortpflanzungsgefährdender Stoffe (CMR-Stoffe), die nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 20153 (ChemV) genannten Fassung der Verordnung (EG)
+Verwendung krebserzeugender, erbgutverändernder oder fortpflanzungsgefährdender Stoffe (CMR-Stoffe), die nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 20154 (ChemV) genannten Fassung der Verordnung (EG)
 Nr. 1272/2008 als «erbgutverändernd», «krebserregend» oder «fortpflanzungsgefährdend» (CMR-Stoffe) der Kategorien 1A, 1B oder 2 eingestuft werden, ist in
 kosmetischen Mitteln verboten. Von diesem Verbot ausgenommen sind CMRStoffe, die in Artikel 54 Absätze 2–5 LGV genannt sind.
-
-3 Kleine Mengen eines verbotenen Stoffes werden toleriert, wenn sie:
 
 2
 
 3
+4
+
+Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
+30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt
+geändert durch die Verordnung (EU) 2017/1410, ABl. L 202 vom 3.8.2017, S. 1.
+Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019
+(AS 2019 333).
+SR 813.11
+
+5
+
+817.023.31
+
+Lebensmittel und Gebrauchsgegenstände
+
+3 Kleine Mengen eines verbotenen Stoffes werden toleriert, wenn sie:
 
 a.
 
@@ -348,22 +370,12 @@ c.
 
 die Gesundheit nicht gefährden.
 
-Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
-30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt
-geändert durch die Verordnung (EU) Nr. 1198/2016 ABl. L 198 vom 23.7.2016, S. 10.
-SR 813.11
-
-5
-
-817.023.31
 Art. 7
-
-Lebensmittel und Gebrauchsgegenstände
 
 Begrenzt zulässige Stoffe
 
-Abweichend von Artikel 54 Absatz 2 LGV lautet Spalte h von Eintrag 12 aus Anhang III der Verordnung (EG) Nr. 1223/20094 für Zahnaufheller und -bleichmittel
-wie folgt: «Darf nur an Zahnärztinnen und Zahnärzte im Sinne des Medizinalberufegesetzes vom 23. Juni 20065 oder an diplomierte Dentalhygienikerinnen und Dentalhygieniker HF gemäss der Verordnung des WBF vom 11. März 20056 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien
+Abweichend von Artikel 54 Absatz 2 LGV lautet Spalte h von Eintrag 12 aus Anhang III der Verordnung (EG) Nr. 1223/20095 für Zahnaufheller und -bleichmittel
+wie folgt: «Darf nur an Zahnärztinnen und Zahnärzte im Sinne des Medizinalberufegesetzes vom 23. Juni 20066 oder an diplomierte Dentalhygienikerinnen und Dentalhygieniker HF gemäss der Verordnung des WBF vom 11. März 20057 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien
 der höheren Fachschule abgegeben werden. In jedem Anwendungszyklus muss die
 erste Anwendung stets einer Zahnärztin, einem Zahnarzt, einer Dentalhygienikerin
 oder einem Dentalhygieniker vorbehalten sein oder, sofern ein gleichwertiges Sicherheitsniveau gewährleistet ist, unter deren direkter Aufsicht erfolgen,. Danach
@@ -378,12 +390,12 @@ Liste der Bestandteile in der Kennzeichnung
 1 Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbrin-
 
 gens, unter dem Begriff «Ingredients», die Liste der Bestandteile in mengenmässig
-absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:7
+absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:8
 
-4
 5
 6
 7
+8
 
 6
 
@@ -405,6 +417,14 @@ Bei dekorativen kosmetischen Mitteln, die in einer Palette von Farbnuancen
 vermarktet werden, können alle in der Palette verwendeten Farbstoffe ausser
 solchen, die zum Färben von Haar oder Gesichtshaar und Wimpern bestimmt sind, aufgeführt werden, sofern die Worte «kann … enthalten» oder
 das Symbol «+/–» hinzugefügt werden.
+Siehe Fussnote zu Art. 6 Abs. 1.
+SR 811.11
+SR 412.101.61
+Berichtigung vom 30. Mai 2017 (AS 2017 3263).
+
+Kosmetische Mittel. V des EDI
+
+817.023.31
 
 d.
 
@@ -416,19 +436,11 @@ sind in der Liste der Bestandteile zusätzlich zum Begriff «Parfum» oder
 e.
 
 Alle Bestandteile in Form von Nanomaterialien müssen eindeutig in der Liste der Bestandteile aufgeführt werden, gefolgt vom Wort «Nano» in Klammern.
-Siehe Fussnote zu Art. 6 Abs. 1.
-SR 811.11
-SR 412.101.61
-Berichtigung vom 30. Mai 2017 (AS 2017 3263).
-
-Kosmetische Mittel. V des EDI
 
 f.
 
-817.023.31
-
 Die Bestandteile werden im Einklang mit der gemeinsamen Nomenklatur
-gemäss Anhang des Beschlusses 2006/257/EG8 aufgeführt. Ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus
+gemäss Anhang des Beschlusses 2006/257/EG9 aufgeführt. Ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus
 einer allgemein anerkannten Nomenklatur zu verwenden.
 
 2 Kann die Liste der Bestandteile aus praktischen Gründen nicht in der Kennzeich-
@@ -448,9 +460,9 @@ Weitere Angaben der Kennzeichnung
 
 kehrbringen folgende Angaben tragen:
 
-8
-
 9
+
+10
 
 a.
 
@@ -460,7 +472,7 @@ aus der Aufmachung des Mittels ergibt;
 b.
 
 den Namen, die Firma und die Adresse der Herstellerin, Importeurin, Händlerin oder verantwortlichen Person gemäss Artikel 4 der Verordnung (EG)
-Nr. 1223/20099; diese Angaben zur Identifizierung der Person und deren
+Nr. 1223/200910; diese Angaben zur Identifizierung der Person und deren
 Adresse dürfen abgekürzt werden;
 
 c.
@@ -470,18 +482,6 @@ kosmetische Mittel bei sachgemässer Aufbewahrung seine ursprüngliche
 Funktion erfüllt, angegeben in der Reihenfolge Monat und Jahr oder Tag,
 Monat und Jahr mit vorausgehendem Piktogramm gemäss Anhang 4 oder
 dem Hinweis «mindestens haltbar bis»;
-
-d.
-
-beträgt die Mindesthaltbarkeit mehr als 30 Monate, so ist die Angabe des
-Mindesthaltbarkeitsdatums nicht zwingend; für solche Erzeugnisse wird angegeben, wie lange das Mittel nach dem Öffnen sicher ist und ohne Schaden
-für die Konsumentin oder den Konsumenten verwendet werden kann; diese
-Information wird, ausser wenn das Konzept der Haltbarkeit nach dem Öffnen nicht relevant ist, mit dem in Anhang 3 abgebildeten Piktogramm angegeben, gefolgt von der Angabe, wie lange das Erzeugnis verwendet werden
-kann, ausgedrückt in Monaten oder Jahren;
-
-e.
-
-nötigenfalls die Aufbewahrungsbedingungen, die eingehalten werden müssen, damit die angegebene Mindesthaltbarkeit gewährleistet ist;
 
 Beschluss 96/335/EG der Kommission vom 8. Mai 1996 zur Festlegung einer Liste und
 einer gemeinsamen Nomenklatur der Bestandteile kosmetischer Mittel, ABl. L 132 vom
@@ -494,6 +494,18 @@ Siehe Fussnote zu Art. 6 Abs. 1.
 817.023.31
 
 Lebensmittel und Gebrauchsgegenstände
+
+d.
+
+beträgt die Mindesthaltbarkeit mehr als 30 Monate, so ist die Angabe des
+Mindesthaltbarkeitsdatums nicht zwingend; für solche Erzeugnisse wird angegeben, wie lange das Mittel nach dem Öffnen sicher ist und ohne Schaden
+für die Konsumentin oder den Konsumenten verwendet werden kann; diese
+Information wird, ausser wenn das Konzept der Haltbarkeit nach dem Öffnen nicht relevant ist, mit dem in Anhang 3 abgebildeten Piktogramm angegeben, gefolgt von der Angabe, wie lange das Erzeugnis verwendet werden
+kann, ausgedrückt in Monaten oder Jahren;
+
+e.
+
+nötigenfalls die Aufbewahrungsbedingungen, die eingehalten werden müssen, damit die angegebene Mindesthaltbarkeit gewährleistet ist;
 
 f.
 
@@ -532,7 +544,14 @@ sich darauf beziehenden Schriftstück, Schild, Etikett, Ring oder Verschluss nur
 vermerkt werden, sofern die Herstellerin oder ihre Zulieferin keine solchen Versuche für das kosmetische Fertigerzeugnis oder dessen Prototyp oder Bestandteile
 davon durchgeführt oder in Auftrag gegeben hat und keine Bestandteile verwendet
 hat, die von Dritten in Tierversuchen zum Zweck der Entwicklung neuer kosmetischer Mittel geprüft wurden.
+
+8
+
+Kosmetische Mittel. V des EDI
+
 Art. 11
+
+817.023.31
 
 Angaben zu den Stoffen
 
@@ -540,24 +559,13 @@ Unbeschadet des Schutzes des Geschäftsgeheimnisses und der Rechte am geistigen
 Eigentum gewährleistet die Herstellerin, die Importeurin oder die Händlerin, dass
 folgende Angaben der Öffentlichkeit auf Anfrage mit geeigneten Mitteln leicht
 zugänglich gemacht werden:
-
-10
-
-8
-
 a.
 
 qualitative Zusammensetzung des kosmetischen Mittels;
 
 b.
 
-quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV10 genannten Fassung der Verordnung (EG) Nr. 1272/2008;
-
-SR 813.11
-
-Kosmetische Mittel. V des EDI
-
-817.023.31
+quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV11 genannten Fassung der Verordnung (EG) Nr. 1272/2008;
 
 c.
 
@@ -582,6 +590,9 @@ Anhang 7 erfolgt.
 7. Abschnitt: Selbstkontrolle
 Art. 13
 Die Informationen müssen für einen Zeitraum von drei Jahren den kantonalen Vollzugsbehörden vorgelegt werden können:
+
+11
+
 a.
 
 durch die Herstellerin ab dem Zeitpunkt des Inverkehrbringens des kosmetischen Mittels;
@@ -591,6 +602,14 @@ b.
 durch die Importeurin und die Händlerin ab dem Zeitpunkt, in dem ihnen das
 Warenlos des kosmetischen Mittels zugestellt worden ist.
 
+SR 813.11
+
+9
+
+817.023.31
+
+Lebensmittel und Gebrauchsgegenstände
+
 8. Abschnitt: Anpassung der Anhänge
 Art. 14
 1 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt die Anhänge
@@ -599,18 +618,12 @@ dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie
 dem Recht der wichtigsten Handelspartner der Schweiz an.
 2 Es kann dabei Übergangsbestimmungen festlegen.
 
-9
-
-817.023.31
-
-Lebensmittel und Gebrauchsgegenstände
-
 9. Abschnitt: Schlussbestimmungen
 Art. 15
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 200511 über kosmetische Mittel wird
+Die Verordnung des EDI vom 23. November 200512 über kosmetische Mittel wird
 aufgehoben.
 Art. 16
 
@@ -653,7 +666,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-11
+12
 
 10
 
@@ -923,7 +936,7 @@ Risikobewertungen, die in anderen relevanten Bereichen vorgenommen wurden.
 
 Teil B: Sicherheitsbewertung kosmetischer Mittel
 1. Schlussfolgerungen aus der Bewertung
-Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 201412.
+Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 201413.
 
 2. Warnhinweise in der Kennzeichnung und Gebrauchsanweisungen
 Aussagen zur Notwendigkeit, in der Kennzeichnung bestimmte Warnhinweise und
@@ -935,7 +948,7 @@ Bewertung nach Ziffer 1 und zu den Aussagen nach Ziffer 2 geführt haben. Diese
 Erläuterung stützt sich auf die Beschreibungen nach Teil A. Gegebenenfalls sind
 Sicherheitsmargen zu bewerten und zu erörtern.
 
-12
+13
 
 SR 817.0
 
@@ -1046,7 +1059,7 @@ Kosmetische Mittel. V des EDI
 Anhang 7
 (Art. 12 Abs. 3)
 
-Technische Normen für kosmetische Mittel13
+Technische Normen für kosmetische Mittel14
 Nummer
 
 Titel
@@ -1056,9 +1069,10 @@ SN EN ISO 22716:2008-02
 Kosmetik – Gute Herstellungspraxis (GMP) – Leitfaden zur
 guten Herstellungspraxis (ISO 22716:2007)
 
-13
+14
 
-Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 21
 
