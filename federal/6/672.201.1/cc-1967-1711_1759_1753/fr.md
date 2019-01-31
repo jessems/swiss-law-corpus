@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20180201-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ relative à l’imputation forfaitaire d’impôt1
 
 672.201.1
 
-du 6 décembre 1967 (Etat le 1er février 2018)
+du 6 décembre 1967 (Etat le 1er février 2019)
 
 Le Département fédéral des finances (DFF)2,
 vu les art. 9, 10, 11 et 24 de l’ordonnance du 22 août 1967 relative à l’imputation
@@ -198,7 +198,7 @@ de 287 000 à 331 999
 
 II.11 Liste des Etats contractants
 
-(valable pour les revenus échus au cours de l’année 2017)12
+(valable pour les revenus échus au cours de l’année 2018)12
 L’imputation forfaitaire d’impôt doit actuellement être appliquée sur la base des
 conventions contre les doubles impositions mentionnées dans la liste ci-dessous; elle
 est accordée pour les revenus et impôts indiqués pour chaque Etat contractant13.
@@ -244,7 +244,7 @@ contractants
 % [A2]
 
 5
-15 [B26]
+15
 5
 5
 15
@@ -255,9 +255,9 @@ contractants
 10 [C1]
 10 [D23]
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 15 déc. 2017 en vigueur depuis le
-1er fév. 2018 (RO 2018 57).
-Pour les revenus échus en 2016, voir RO 2017 75.
+Nouvelle teneur selon le ch. I de l’O du SFI du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 167).
+Pour les revenus échus en 2017, voir RO 2018 57.
 Cette liste présente les dégrèvements des impôts sur la base des conventions contre les
 doubles impositions conclues par la Suisse. Sous certaines conditions, l’art. 9 de l’accord
 du 26 oct. 2004 entre la Confédération suisse et l’Union européenne sur l’échange automatique d’informations relatives aux comptes financiers en vue d’améliorer le respect des
@@ -306,28 +306,6 @@ Dividendes
 – de filiales (dès 20 %)
 – autres
 Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
-– de brevets et de know-how
-– de leasing
-– autres
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Intérêts
 
 Argentine
 20.3.2014
@@ -353,6 +331,29 @@ Belgique
 Bulgarie
 28.10.1991
 
+Redevances de licences
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+– de brevets et de know-how
+– de leasing
+– autres
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+
 Impôts non récupérables des Etats
 contractants
 % [A2]
@@ -361,7 +362,7 @@ contractants
 0
 26,375 [B9]
 15
-10 [B4]
+7 [B4]
 12 [C1]
 15 [D6]
 15
@@ -377,6 +378,7 @@ contractants
 5 [B6]
 10 [B1]
 10 [C1] [C3]
+[C21]
 10 [D4]
 10
 15
@@ -388,7 +390,7 @@ contractants
 3
 5
 10
-10
+0
 15
 10 [C1]
 0
@@ -446,6 +448,7 @@ Chypre
 25.7.2014
 Colombie
 26.10.2007
+
 Corée (Sud)
 12.2.1980
 
@@ -458,14 +461,15 @@ Danemark
 Egypte
 20.5.1987
 
-Emirats Arabes Unis
-6.10.2011
-
 6
 
 Dividendes
+– de filiales (dès 20 %)
+– à des personnes morales
+– à des personnes physiques
 Intérêts
 Redevances de licences
+Rémunérations pour prestations de services
 Dividendes
 – de filiales (dès 10 %)
 – autres
@@ -485,8 +489,6 @@ Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
-Redevances de licences
-Dividendes
 
 Impôts non récupérables des Etats
 contractants
@@ -499,8 +501,7 @@ contractants
 10 [D1]
 15 [B8]
 15 [C8]
-5
-10
+2 [D7]
 10
 5
 10
@@ -511,8 +512,11 @@ contractants
 10 [C1]
 10
 [B1]
-[B38]
+0
+5 [B38]
+15
 10 [C1] [C26]
+10
 10
 5
 15
@@ -521,7 +525,7 @@ contractants
 10 [B11]
 15 [C1] [C27]
 [C10]
-10
+10 [D20]
 5
 12 [B1]
 5
@@ -530,8 +534,6 @@ contractants
 5
 10 [B1]
 15 [C1] [C2]
-9,75 [D22]
-[B31]
 
 672.201.1
 
@@ -540,28 +542,10 @@ Imputation forfaitaire d’impôt. O 1 du DFF
 Etats contractants
 date de la convention
 
-Revenus [A1]
-
-Impôts non récupérables des Etats
-contractants
-% [A2]
-
+Emirats Arabes Unis
+6.10.2011
 Equateur
 28.11.1994
-
-Dividendes
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Redevances de licences
-Dividendes
-
-[B10]
-10 [C1] [C7]
-10
-
 Espagne
 26.4.1966
 Estonie
@@ -587,6 +571,31 @@ Hongrie
 
 Inde
 2.11.1994
+
+Revenus [A1]
+
+Impôts non récupérables des Etats
+contractants
+% [A2]
+
+Redevances de licences
+Dividendes
+
+9,75 [D22]
+[B31]
+
+Dividendes
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Redevances de licences
+Dividendes
+
+[B10]
+10 [C1] [C7]
+10
 
 Dividendes
 – de filiales (dès 10 %)
@@ -634,7 +643,7 @@ techniques
 0
 10
 0 [B13]
-15
+12,8 / 15 [B26]
 5
 0
 5 [B2]
@@ -700,10 +709,45 @@ Kazakhstan
 Kirghizistan
 26.1.2001
 
-Koweït
-16.2.1999
-
 8
+
+Redevances de licences
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Redevances de licences
+Dividendes
+– de filiales (dès 10 %)
+– de filiales (dès 10 %), en cas d’imposition
+de la société israélienne distributrice à un
+taux inférieur au taux normal
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+Intérêts
+Redevances de licences (leasing inclus)
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences
+Paiements pour services
+Dividendes
+– de filiales (dès 50 %)
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences (leasing inclus)
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
 
 Impôts non récupérables des Etats
 contractants
@@ -718,79 +762,36 @@ contractants
 3 [C1] [C4]
 [C31]
 de 1,5 à 5 [D25]
-
-Redevances de licences
-Dividendes
-– de filiales (dès 10 %)
 0
-– autres
 15
-Redevances de licences
 5
-Dividendes
-– de filiales (dès 10 %)
 5
 10
-– de filiales (dès 10 %), en cas
-d’imposition de la société israélienne distributrice à un taux inférieur au taux normal
-– autres
 15
-Intérêts
 10 [C1] [C3]
 [C28]
 5
-Redevances de licences
-Dividendes
 15
-Intérêts
 12,5 [B30]
-Redevances de licences (leasing inclus)
 5
-Dividendes
-– de filiales (dès 10 %)
 10
-– autres
 15
-Intérêts
 10 [C1] [C2]
 [C3]
-Redevances de licences
 10 [D5] [D8]
 5 [E2]
-Paiements pour services
-Dividendes
-– de filiales (dès 50 %)
 0
-– de filiales (dès 10 %)
 5
-– autres
 10
-Intérêts
 10 [C1]
-Dividendes
-– de filiales (dès 10 %)
 5 [B17] [B39]
-– autres
 15
-Intérêts
 10 [C1]
 10 [D9]
-Redevances de licences (leasing inclus)
-Dividendes
-– de filiales (dès 25 %)
 5
-– autres
 10 [B1]
-Intérêts
 5
-Redevances de licences
 5
-Dividendes
-[B1]
-Intérêts
-[C4]
-Redevances de licences
-[D2]
 
 Imputation forfaitaire d’impôt. O 1 du DFF
 
@@ -799,9 +800,12 @@ date de la convention
 
 Revenus [A1]
 
-Lettonie
-31.1.2002
+Koweït
+16.2.1999
 
+Dividendes
+Intérêts
+Redevances de licences
 Dividendes
 – de filiales (dès 20 %)
 – à des personnes morales
@@ -813,6 +817,9 @@ Redevances de licences
 – à des personnes morales
 – autres
 Dividendes
+
+Lettonie
+31.1.2002
 
 Liechtenstein
 10.7.2015
@@ -832,9 +839,6 @@ Maroc
 
 Mexique
 3.8.1993
-
-Moldova
-13.1.1999
 
 Dividendes
 – de filiales (dès 10 %)
@@ -865,10 +869,6 @@ Intérêts
 au Mexique ou dans un Etat ayant conclu une CDI avec le Mexique
 – autres
 Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
 
 672.201.1
 
@@ -876,6 +876,9 @@ Impôts non récupérables des Etats
 contractants
 % [A2]
 
+[B1]
+[C4]
+[D2]
 0 [B3]
 0 [B1]
 10 [B1]
@@ -908,9 +911,6 @@ contractants
 4,9
 10
 10 [D24]
-5
-6 [B1]
-10 [C1]
 
 9
 
@@ -923,9 +923,13 @@ date de la convention
 
 Revenus [A1]
 
-Mongolie
-20.9.1999
+Moldova
+13.1.1999
 
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
 Dividendes
 – de filiales (dès 25 %)
 – autres
@@ -941,6 +945,8 @@ Dividendes
 Intérêts
 Redevances de licences
 Dividendes
+– de filiales (dès 10 %)
+– autres
 Intérêts
 Redevances de licences
 Dividendes
@@ -951,29 +957,9 @@ Redevances de licences
 Dividendes
 – de filiales (dès 20 %)
 – autres
-Intérêts
-Redevances de licences
-Redevances pour des prestations
-de services techniques
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Dividendes
-Intérêts
-Redevances de licences
-Rémunérations pour l’assistance technique
-et des services numériques
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Intérêts
-Redevances de licences
 
+Mongolie
+20.9.1999
 Monténégro
 13.4.2005
 Norvège
@@ -982,6 +968,7 @@ Nouvelle-Zélande
 6.6.1980
 Oman
 22.5.2015
+
 Ouzbékistan
 3.4.2002
 
@@ -996,15 +983,33 @@ Pérou
 Philippines
 24.6.1998
 
-Pologne
-2.9.1991
-
 10
+
+Intérêts
+Redevances de licences
+Rémunérations pour des prestations
+de services techniques
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Dividendes
+Intérêts
+Redevances de licences
+Rémunérations pour l’assistance technique
+et des services numériques
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences
 
 Impôts non récupérables des Etats
 contractants
 % [A2]
 
+5
+6 [B1]
+10 [C1]
 5
 15
 10 [C1]
@@ -1016,15 +1021,17 @@ contractants
 15
 10 [C16]
 10
-[B1]
-[C1] [C32]
+5
+10 [B1]
+5 [C1]
 8
 5
 10 [B1]
 5 [C1]
 5
 10
-de 7,5 à 20 [B22]
+de 7,5 à
+20 [B22]
 10 [C17]
 10
 6 à 7,5 [E3]
@@ -1039,10 +1046,6 @@ de 7,5 à 20 [B22]
 15
 10
 10 [D12]
-0
-15
-5 [C6] [C18]
-5 [D13] [D14]
 
 672.201.1
 
@@ -1053,15 +1056,23 @@ date de la convention
 
 Revenus [A1]
 
-Portugal
-26.9.1974
+Pologne
+2.9.1991
 
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences
 Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
 Redevances de licences
 Dividendes
+
+Portugal
+26.9.1974
 
 Qatar
 24.9.2009
@@ -1087,8 +1098,6 @@ Sri Lanka
 
 Suède
 7.5.1965
-Tadjikistan
-23.6.2010
 
 Dividendes
 – de filiales (dès 10 %)
@@ -1126,16 +1135,15 @@ Paiements pour services
 Dividendes
 – de filiales (dès 10 %)
 – autres
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
 
 Impôts non récupérables des Etats
 contractants
 % [A2]
 
+0
+15
+5 [C6] [C18]
+5 [D13] [D14]
 5 [B35]
 15
 10 [C1]
@@ -1155,7 +1163,7 @@ contractants
 10
 [B23]
 5 [C14]
-5 [D15]
+5
 [B24]
 5 [C1] [C6]
 5 [D1] [D13]
@@ -1170,10 +1178,6 @@ contractants
 5
 0
 15
-5 [B40]
-12 [B1] [B40]
-10 [C1]
-5
 
 11
 
@@ -1186,15 +1190,23 @@ date de la convention
 
 Revenus [A1]
 
-Thaïlande
-12.2.1996
+Tadjikistan
+23.6.2010
 
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
 Dividendes
 – de filiales (dès 10 %)
 – autres
 Intérêts
-Redevances de licences (leasing inclus)
 
+Thaïlande
+12.2.1996
+
+Redevances de licences (leasing inclus)
 Trinité-et-Tobago
 1.2.1973
 Tunisie
@@ -1212,8 +1224,8 @@ Uruguay
 18.10.2010
 Venezuela
 20.12.1996
-Vietnam
-6.5.1996
+
+12
 
 Dividendes
 Intérêts
@@ -1250,22 +1262,15 @@ Intérêts
 Dividendes
 Intérêts
 Redevances de licences
-Dividendes
-– payés à des sociétés
-– payés à des personnes physiques
-Intérêts
-– payés à des sociétés
-– payés à des personnes physiques
-Redevances de licences (leasing inclus)
-– payées à des sociétés
-– payées à des personnes physiques
-
-12
 
 Impôts non récupérables des Etats
 contractants
 % [A2]
 
+5 [B40]
+12 [B1] [B40]
+10 [C1]
+5
 10 [B27]
 10 [B1] [B27]
 10 [C1] [C9]
@@ -1276,8 +1281,8 @@ contractants
 10 [C2]
 10
 5
-5 [B36]
-10 [C2] [C21]
+10 [B36]
+10 [C2]
 10 [D8]
 5
 15
@@ -1286,7 +1291,7 @@ contractants
 5
 15
 15 [C22]
-10 [D20]
+10
 5 [B15]
 5
 15
@@ -1300,18 +1305,43 @@ contractants
 [B30]
 5 [C1] [C5]
 5
-[B33] [B34]
+
+672.201.1
+
+Imputation forfaitaire d’impôt. O 1 du DFF
+
+Etats contractants
+date de la convention
+
+Revenus [A1]
+
+Vietnam
+6.5.1996
+
+Dividendes
+– payés à des sociétés
+– payés à des personnes physiques
+Intérêts
+– payés à des sociétés
+– payés à des personnes physiques
+Redevances de licences (leasing inclus)
+– payées à des sociétés
+– payées à des personnes physiques
+
+Impôts non récupérables des Etats
+contractants
+% [A2]
+
 0
 5
+
+[B33] [B34]
+
 5 [C1] [C4]
 [C12]
 5 [C12]
 10 [D10]
 5 [D2] [D10]
-
-Imputation forfaitaire d’impôt. O 1 du DFF
-
-672.201.1
 
 Notes
 A. Général
@@ -1324,8 +1354,8 @@ Pour les dividendes de filiales, la participation minimale est indiquée entre p
 Les taux d’impôt sont valables pour les cas normaux. Dans quelques cas, les taux
 effectifs sont inférieurs; quelques législations prévoient pour certains revenus des exonérations ou des réductions d’impôt; dans ces cas, l’imputation forfaitaire d’impôt n’est
 accordée que pour l’impôt effectivement prélevé. Font exception l’Egypte [C2, D22], la
-Jamaïque [C2, D8, E2], la Malaisie [C24, D11], le Maroc [C2], le Pakistan [C17], Singapour [B14, D15], la Thaïlande [B27, C20, D19], Trinité-et-Tobago [C2], la Tunisie
-[D8], la Turquie [C22, D20] et le Vietnam [B33, C12, D10].
+Jamaïque [C2, D8, E2], la Malaisie [C24, D11], le Maroc [C2], le Pakistan [C17], Singapour [B14], la Thaïlande [B27, C20, D19], Trinité-et-Tobago [C2], la Tunisie [D8], la
+Turquie [C22] et le Vietnam [B33, C12, D10].
 Il n’existe pas de convention entre la Suisse et le Taipei chinois. Il existe seulement un
 accord privé contre les doubles impositions qui a été reconnu par le Conseil fédéral le
 9 décembre 2011. Ses dispositions sont applicables à partir du 1er janvier 2011.
@@ -1340,12 +1370,6 @@ B. Dividendes
 [7]
 
 [8]
-[9]
-[10]
-[11]
-
-[12]
-[13]
 
 En vertu de la convention, droit de l’Etat de la source de prélever un impôt à la source
 de 15 %.
@@ -1353,7 +1377,7 @@ En vertu de la convention, droit de l’Etat de la source de prélever un impôt
 de 10 %.
 En vertu de la convention, droit de l’Etat de la source de prélever un impôt à la source
 de 5 %.
-L’Argentine prélève un impôt à la source de 10 % sur les dividendes. En vertu de la
+L’Argentine prélève un impôt à la source de 7 % sur les dividendes. En vertu de la
 convention, elle aurait le droit de prélever un impôt à la source de 15 %, respectivement
 de 10 % pour une participation d’au moins 25 % au capital.
 A condition que le capital étranger investi excède 200 000 CHF ou cette valeur convertie en une autre monnaie.
@@ -1364,22 +1388,16 @@ pour les dividendes payés à des sociétés détenant une participation d’au 
 société distributrice.
 Imputation tant que le crédit chilien de l’impôt de 1ère catégorie est accordé sur l’impôt
 additionnel chilien.
-Ne s’applique que si ces montants sont déductibles lors de la détermination des bénéfices du débiteur (contribution de solidarité incluse). En vertu de la convention,
-l’Allemagne aurait le droit de prélever un impôt à la source de 30 %.
-L’Equateur ne prélève pas d’impôt à la source sur les dividendes lorsqu’ils proviennent
-de bénéfices imposés. En vertu de la convention, il aurait le droit de prélever un impôt à
-la source de 15 %.
-10 % pour les dividendes distribués par des sociétés cotées, 15 % pour les dividendes
-distribués par des sociétés non cotées, lorsque les bénéfices ont été soumis à l’impôt sur
-le bénéfice. La Suisse n’accorde pas d’imputation forfaitaire pour l’impôt ivoirien à la
-source de 15 % retenu sur des dividendes provenant de bénéfices non soumis à l’impôt
-sur les sociétés.
-L’Estonie ne prélève pas d’impôt à la source sur les dividendes. En vertu de la convention, elle aurait le droit de prélever un impôt à la source de 10 % sur les dividendes, respectivement de 0 % pour une participation d’au moins 10 % au capital.
-Peut être de 15 % en cas d’intérêts étrangers prépondérants par des personnes domiciliées hors de l’UE dans la société suisse (art. 11, par. 2, let. b, ch. ii).
 
 13
 
 672.201.1
+[9]
+[10]
+[11]
+
+[12]
+[13]
 [14]
 
 [15]
@@ -1395,18 +1413,23 @@ Peut être de 15 % en cas d’intérêts étrangers prépondérants par des pers
 
 [24]
 [25]
-[26]
-
-[27]
-
-[28]
-[29]
-[30]
 
 14
 
 Double imposition
 
+Ne s’applique que si ces montants sont déductibles lors de la détermination des bénéfices du débiteur (contribution de solidarité incluse). En vertu de la convention,
+l’Allemagne aurait le droit de prélever un impôt à la source de 30 %.
+L’Equateur ne prélève pas d’impôt à la source sur les dividendes lorsqu’ils proviennent
+de bénéfices imposés. En vertu de la convention, il aurait le droit de prélever un impôt à
+la source de 15 %.
+10 % pour les dividendes distribués par des sociétés cotées, 15 % pour les dividendes
+distribués par des sociétés non cotées, lorsque les bénéfices ont été soumis à l’impôt sur
+le bénéfice. La Suisse n’accorde pas d’imputation forfaitaire pour l’impôt ivoirien à la
+source de 15 % retenu sur des dividendes provenant de bénéfices non soumis à l’impôt
+sur les sociétés.
+L’Estonie ne prélève pas d’impôt à la source sur les dividendes. En vertu de la convention, elle aurait le droit de prélever un impôt à la source de 10 % sur les dividendes, respectivement de 0 % pour une participation d’au moins 10 % au capital.
+Peut être de 15 % en cas d’intérêts étrangers prépondérants par des personnes domiciliées hors de l’UE dans la société suisse (art. 11, par. 2, let. b, ch. ii).
 L’Iran ne prélève pas d’impôt à la source sur les dividendes versés à des personnes qui
 ne sont pas domiciliées dans le pays. En vertu de la convention, il aurait le droit de prélever un impôt à la source de 15 %, respectivement de 5 % pour une participation d’au
 moins 15 % au capital.
@@ -1434,23 +1457,18 @@ Singapour ne perçoit aucun impôt à la source sur les dividendes, à l’excep
 dividendes des REITs (Real Estate Investment Trusts). En vertu de la convention, Singapour aurait le droit de prélever un impôt à la source de 15 % respectivement de 5 %
 en cas d’une participation d’au moins 10 % au capital.
 La Slovaquie ne prélève pas d’impôt à la source sur les dividendes. D’après la convention, elle aurait le droit de prélever un impôt à la source de 15 %, sauf pour une participation d’au moins 10 %.
-Pas d’impôt résiduel si les conditions de l’art. 10, par. 2, let. b, sont remplies.
-Pour les personnes physiques, la Secondary Tax on Companies donne droit à une
-imputation correspondant au montant le moins élevé soit de l’impôt secondaire effectivement prélevé soit de 15 % du montant brut des dividendes. Le 1er avril 2012, la Secondary Tax on Companies a été remplacée par la Dividends Tax ordinaire.
-L’imputation forfaitaire est accordée à concurrence de 10 % pour les dividendes qui
-sont exonérés de l’impôt thaïlandais ou imposés à un taux inférieur à celui prévu dans la
-convention en application de l’Investment Promotion Act (B.E. 2520), du Revenue Code
-(B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
-5 % si la société qui verse le dividende est détenue à hauteur de 50 % au moins par la
-société qui le reçoit.
-Aucune imputation forfaitaire n’est accordée pour les revenus de sources américaines
-qui sont soumis, selon les art. 10, par. 2, 11, par. 6, ou 22 de la convention, à l’impôt
-américain à la source au taux de 30 %.
-Le Venezuela ne prélève pas d’impôt à la source sur les dividendes lorsqu’ils proviennent de bénéfices imposés. En vertu de la convention, il aurait le droit de prélever un
-impôt à la source de 10 %, sauf en cas de participation d’au moins 25 % au capital.
+Pas d’impôt résiduel si les conditions de l’art. 10, par. 2, let. b, de la convention et des
+paragraphes II et III du protocole sont remplies.
 
 Imputation forfaitaire d’impôt. O 1 du DFF
 
+[26]
+
+[27]
+
+[28]
+[29]
+[30]
 [31]
 
 [32]
@@ -1466,10 +1484,22 @@ Imputation forfaitaire d’impôt. O 1 du DFF
 
 [39]
 
-[40]
-
 672.201.1
 
+Depuis le 1.1.2018, il est prélevé en France un impôt à la source de 12,8% sur les
+dividendes versés à des personnes physiques et de 30% en règle générale sur les dividendes versés à des personnes morales. Dans le premier cas, l’imputation forfaitaire est
+de 12,8%, dans le second elle est de 15%.
+L’imputation forfaitaire est accordée à concurrence de 10 % pour les dividendes qui
+sont exonérés de l’impôt thaïlandais ou imposés à un taux inférieur à celui prévu dans la
+convention en application de l’Investment Promotion Act (B.E. 2520), du Revenue Code
+(B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
+5 % si la société qui verse le dividende est détenue à hauteur de 50 % au moins par la
+société qui le reçoit.
+Aucune imputation forfaitaire n’est accordée pour les revenus de sources américaines
+qui sont soumis, selon les art. 10, par. 2, 11, par. 6, ou 22 de la convention, à l’impôt
+américain à la source au taux de 30 %.
+Le Venezuela ne prélève pas d’impôt à la source sur les dividendes lorsqu’ils proviennent de bénéfices imposés. En vertu de la convention, il aurait le droit de prélever un
+impôt à la source de 10 %, sauf en cas de participation d’au moins 25 % au capital.
 Actuellement, les Emirats arabes unis ne prélèvent pas d’impôt à la source sur les
 dividendes. En vertu de la convention, ils auraient le droit de prélever un impôt à la
 source de 15 %, respectivement de 5 % pour une participation d’au moins 10 % au capital.
@@ -1477,8 +1507,9 @@ Le Royaume-Uni ne prélève pas d’impôt à la source sur les dividendes, à l
 des dividendes des REITs (Real Estate Investment Trusts). En vertu de la convention, il
 aurait le droit de prélever un impôt à la source de 15 %, sauf en cas de participation d’au
 moins 10 % au capital.
-L’imputation forfaitaire est accordée aux taux prévus dans la convention pour les dividendes qui ne sont pas imposés au Vietnam, ou qui sont imposés à un taux inférieur à
-celui prévu dans la convention, à des fins de promotion économique.
+L’imputation forfaitaire est accordée aux taux prévus dans la convention pour les
+dividendes qui ne sont pas imposés au Vietnam, ou qui sont imposés à un taux inférieur
+à celui prévu dans la convention, à des fins de promotion économique.
 En vertu de la convention, le Vietnam aurait le droit de prélever un impôt à la source
 comme suit: 7 % pour les dividendes payés à des sociétés détenant une participation
 d’au moins 50 % à la société distributrice, 10 % pour les dividendes payés à des sociétés
@@ -1490,17 +1521,25 @@ sociétés sont assujetties à l’impôt sans bénéficier d’une exonération
 l’art. 2 de la convention, qu’aux termes d’une convention en vue d’éviter les doubles
 impositions conclue avec un Etat tiers, aucune de ces sociétés n’a sa résidence fiscale
 dans cet Etat tiers, et que ces deux sociétés revêtent la forme d’une société de capitaux.
-La Tunisie prélève un impôt à la source sur les dividendes, si ces derniers proviennent
-de bénéfices réalisés à partir de 2014. En vertu de la convention, la Tunisie aurait le
-droit de prélever un impôt à la source de 10 %.
+La Tunisie prélève un impôt de 10 % à la source sur les dividendes, si ces derniers
+proviennent de bénéfices réalisés à partir de 2014.
 Le Pérou prélève un impôt à la source de 5 % sur les dividendes. En vertu de la convention, il aurait le droit de prélever un impôt à la source de 15 %, sauf s’il existe une participation au capital de 10 %. Dans ce cas l’impôt à la source ne peut dépasser 10 %.
-La Colombie ne prélève pas d’impôt à la source sur les dividendes s’ils sont distribués à
-partir de bénéfices déjà imposés. En vertu de la convention, elle aurait le droit de prélever un impôt à la source de 15 %, pour autant qu’il ne s’agisse pas d’une participation
-qualifiée (détention d’au moins 20 %).
+La Colombie prélève un impôt à la source de 5 % sur les dividendes qui sont payés à
+des personnes morales, s’ils sont distribués à partir de bénéfices générés dès 2017.En
+vertu de la convention, elle aurait le droit de prélever un impôt à la source de 15 %, pour
+autant qu’il ne s’agisse pas d’une participation qualifiée (détention d’au moins 20 %).
 Pas d’impôt, selon le droit kazakh, lorsque la participation au titre de laquelle le dividende est payé a été détenue pendant une période ininterrompue de trois ans avant le
 paiement du dividende, que la société qui paye le dividende n’est pas active dans
 l’exploitation du sous-sol et que la société qui paye le dividende n’est pas détenue pour
 plus de 50 % par une société active dans l’exploitation du sous-sol.
+
+15
+
+672.201.1
+[40]
+
+Double imposition
+
 Pas d’impôt à la source pour les dividendes distribués par des sociétés cotées en bourse,
 dans les premiers 5 ans de la cotation en bourse.
 
@@ -1512,21 +1551,6 @@ C. Intérêts
 [5]
 [6]
 [7]
-
-Pour les intérêts qui sont exonérés, d’après la convention, de l’impôt de l’Etat d’où ils
-proviennent, aucune imputation forfaitaire n’est accordée.
-Sans égard au montant de l’impôt effectivement déduit car la convention prévoit une
-imputation de l’impôt fictif.
-5 % pour les prêts bancaires.
-En vertu de la convention, l’Etat de source a le droit de prélever un impôt à la source
-de 10 %.
-4,95 % pour les intérêts versés à des institutions financières non-résidentes.
-0 % entre entreprises associées.
-Le taux de l’impôt à la source équatorien est de 0 % sur les intérêts versés à des institutions financières privées internationales et à des institutions financières multilatérales.
-
-15
-
-672.201.1
 [8]
 
 [9]
@@ -1542,20 +1566,25 @@ Le taux de l’impôt à la source équatorien est de 0 % sur les intérêts ver
 [16]
 [17]
 [18]
-[19]
-[20]
-
-[21]
-[22]
 
 16
 
-Double imposition
-
+Pour les intérêts qui sont exonérés, d’après la convention, de l’impôt de l’Etat d’où ils
+proviennent, aucune imputation forfaitaire n’est accordée.
+Sans égard au montant de l’impôt effectivement déduit car la convention prévoit une
+imputation de l’impôt fictif.
+5 % pour les prêts bancaires.
+En vertu de la convention, l’Etat de source a le droit de prélever un impôt à la source
+de 10 %.
+4,95 % pour les intérêts versés à des institutions financières non-résidentes.
+0 % entre entreprises associées.
+Le taux de l’impôt à la source équatorien est de 0 % sur les intérêts versés à des institutions financières privées internationales et à des institutions financières multilatérales.
 0 % sur les intérêts qui sont payés par un institut financier au Chili à une banque, un
 institut financier à l’étranger ou à un institut financier international; 4 % sur des
 comptes-courants ou des dépôts à terme auprès d’instituts financiers autorisés, et pour
-les intérêts sur des prêts qui sont accordés par des banques ou des instituts financiers internationaux autorisés.
+les intérêts sur des prêts qui sont accordés par des banques, des assurances ou des instituts financiers internationaux autorisés, ainsi que pour les intérêts en relation avec une
+vente à crédit payés par l’acheteur au vendeur de machines et d’équipement; 5 % sur les
+obligations qui sont négociées régulièrement.
 Pour autant qu’il ne s’agisse pas d’intérêts payés pour un prêt accordé par une institution financière ou par une société d’assurances [voir C19], la Thaïlande peut prélever
 selon la convention un impôt de 15 %. 10 % des intérêts bruts sont imputés. Au surplus,
 seuls 95 % du montant brut des intérêts sont imposables.
@@ -1576,27 +1605,19 @@ celui prévu dans la convention, à des fins de promotion économique.
 Dégrèvement total dans l’Etat de source sur les intérêts en relation avec des ventes à
 crédit entre des entreprises non associées.
 Aucune imputation n’est possible pour les intérêts versés entre établissements bancaires.
-S’agissant des intérêts qui sont payés jusqu’au 1er août 2017 sur la base de contrats approuvés, qui sont exempts d’impôts sous la convention, l’imputation est de 10 %.
 L’impôt à la source mexicain sur des intérêts bancaires est de 4,9 %.
 Aucune imputation forfaitaire, lorsqu’à la place de l’impôt à la source une «approved
 issuers levy» de 2 % est perçue.
 Imputation forfaitaire de 10 % des intérêts bruts d’un crédit approuvé.
 Valable depuis le 1er juillet 2013. Auparavant 10 % sur les intérêts.
-10 % pour les intérêts sur les prêts accordés par un institut financier ou une compagnie
-d’assurances.
-L’imputation forfaitaire est accordée à concurrence de 10 % pour les intérêts qui sont
-exonérés de l’impôt thaïlandais ou imposés à un taux inférieur à celui prévu dans la
-convention en application de l’Investment Promotion Act (B.E. 2520), du Revenue Code
-(B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
-5 % pour des intérêts versés à des banques résidentes hors de Tunisie.
-Les taux d’impôt suivants ont été convenus avec la Turquie en ce qui concerne l’imposition à la source des intérêts: 0 % pour les intérêts payés à un Etat contractant ou à sa
-banque centrale; 5 % pour les intérêts payés sur la base d’un prêt ou d’un crédit accordé,
-garanti ou assuré par une banque d’import-export (Eximbank par exemple) ou une institution similaire qui vise à encourager l’exportation; 15 % dans tous les autres cas (ch. 3
-du protocole).
-Lorsqu’une personne résidant en Suisse perçoit des intérêts qui, en vertu de la législation turque, sont exonérés de l’impôt turc ou sont soumis à un taux inférieur à ceux prévus à l’art. 11, par. 2, on considère que l’impôt turc sur ces intérêts et ces redevances a
-été perçu au taux de 5 % (imputation d’impôt fictif ou tax sparing). Ces dispositions ne
 
 Imputation forfaitaire d’impôt. O 1 du DFF
+
+[19]
+[20]
+
+[21]
+[22]
 
 [23]
 [24]
@@ -1611,8 +1632,18 @@ Imputation forfaitaire d’impôt. O 1 du DFF
 
 672.201.1
 
-valent que pour les cinq premières années durant lesquelles la convention s’applique
-(autrement dit jusqu’au 31.12.2017), voir art. 22, par. 1, let. c, de la convention.
+10 % pour les intérêts sur les prêts accordés par un institut financier ou une compagnie
+d’assurances.
+L’imputation forfaitaire est accordée à concurrence de 10 % pour les intérêts qui sont
+exonérés de l’impôt thaïlandais ou imposés à un taux inférieur à celui prévu dans la
+convention en application de l’Investment Promotion Act (B.E. 2520), du Revenue Code
+(B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la promotion économique.
+5 % pour les intérêts en rapport avec la vente à crédit des marchandises par une entreprise à une autre entreprise.
+Les taux d’impôt suivants ont été convenus avec la Turquie en ce qui concerne
+l’imposition à la source des intérêts: 0 % pour les intérêts payés à un Etat contractant ou
+à sa banque centrale; 5 % pour les intérêts payés sur la base d’un prêt ou d’un crédit accordé, garanti ou assuré par une banque d’import-export (Eximbank par exemple) ou
+une institution similaire qui vise à encourager l’exportation; 15 % dans tous les autres
+cas (ch. 3 du protocole).
 5 % pour les intérêts des dépôts en banque.
 Ce taux s’applique aussi aux intérêts exonérés d’impôts en Malaisie selon la convention,
 payés pour des prêts approuvés par les autorités malaisiennes.
@@ -1620,11 +1651,13 @@ payés pour des prêts approuvés par les autorités malaisiennes.
 des prêts étrangers, ainsi que sur les obligations émises par ces banques et instituts financiers péruviens.
 5 % pour des prêts d’une durée de 8 ans au moins dans le cadre de partenariats publicprivé. 1 % pour des accords de leasing portant sur des hélicoptères, des avions et leurs
 pièces détachées.
-Seuls 95 % du montant brut des intérêts doivent être déclarés. Le montant de l’imputation forfaitaire correspond à 10 % du montant brut total.
+Seuls 95 % du montant brut des intérêts doivent être déclarés. Le montant de
+l’imputation forfaitaire correspond à 10 % du montant brut total.
 De nombreuses exonérations existent en Israël. En particulier, les intérêts payés à des
 personnes physiques et les intérêts pour les obligations d’Etat et de dépôts bancaires en
 monnaie étrangère ne sont pas imposés en Israël.
-0 % sur les intérêts de certaines obligations d’Etat en devise étrangère.
+0 % selon le droit interne sur les intérêts de certaines obligations d’Etat en devise
+étrangère. En vertu de la convention 0 % sur la vente à crédit d’un équipement industriel, commercial ou scientifique et sur tout prêt accordé par une banque.
 Le taux de l’impôt à la source peut être dans certains cas, comme par exemple pour les
 intérêts de certaines obligations, inférieur à 12,5 %.
 Il existe différentes exonérations des intérêts dans le droit national iranien et sous la
@@ -1639,12 +1672,6 @@ D. Redevances de licences
 [3]
 [4]
 [5]
-[6]
-
-[7]
-[8]
-[9]
-[10]
 
 Pour redevances de licences qui sont exonérées, d’après la convention, de l’impôt de
 l’Etat d’où ils proviennent, aucune imputation forfaitaire n’est accordée.
@@ -1655,24 +1682,16 @@ En vertu de la convention droit de l’Etat de la source de prélever un impôt 
 secrets ainsi que le know-how.
 Impôt à la source prélevé sur 60 % seulement du montant brut des revenus provenant du
 leasing.
-10 % pour l’usage ou la concession de l’usage d’un équipement industriel, commercial
-ou scientifique, ou pour des informations ayant trait à une expérience acquise dans le
-domaine industriel ou scientifique; 5 % pour l’usage ou la concession de l’usage d’un
-droit d’auteur sur une œuvre littéraire, dramatique, musicale ou une autre œuvre artistique, pour autant que le bénéficiaire effectif soit l’auteur ou l’héritier de ce dernier; 3 %
-pour l’usage ou la concession de l’usage de nouvelles; pas d’imputation forfaitaire pour
-les paiements de location (leasing) assorti d’une option d’achat.
-[…]
-Sans égard au montant de l’impôt effectivement déduit car la convention prévoit une
-imputation de l’impôt fictif.
-Pour les redevances de leasing, possibilité d’opter pour une imposition du bénéfice net
-(art. 12, al. 4, CDI). Dans ce cas, pas d’imputation forfaitaire.
-L’imputation forfaitaire est accordée aux taux prévus dans la convention pour les
-redevances de licences qui ne sont pas imposées au Vietnam, ou qui sont imposées à un
-taux inférieur à celui prévu dans la convention, à des fins de promotion économique.
 
 17
 
 672.201.1
+[6]
+
+[7]
+[8]
+[9]
+[10]
 [11]
 [12]
 [13]
@@ -1684,7 +1703,6 @@ taux inférieur à celui prévu dans la convention, à des fins de promotion éc
 [19]
 
 [20]
-
 [21]
 
 [22]
@@ -1694,14 +1712,26 @@ taux inférieur à celui prévu dans la convention, à des fins de promotion éc
 
 Double imposition
 
+10 % pour l’usage ou la concession de l’usage d’un équipement industriel, commercial
+ou scientifique ou d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin
+ou d’un modèle, d’un plan, d’une formule ou d’un procédé secrets, ou pour des informations ayant trait à une expérience acquise dans le domaine industriel ou scientifique;
+5 % pour l’usage ou la concession de l’usage d’un droit d’auteur sur une œuvre littéraire, dramatique, musicale ou une autre œuvre artistique, pour autant que le bénéficiaire
+effectif soit l’auteur ou l’héritier de ce dernier; 3 % pour l’usage ou la concession de
+l’usage de nouvelles; pas d’imputation forfaitaire pour les paiements de location (leasing) assorti d’une option d’achat.
+En vertu d’une clause évolutive de la nation la plus favorisée.
+Sans égard au montant de l’impôt effectivement déduit car la convention prévoit une
+imputation de l’impôt fictif.
+Pour les redevances de leasing, possibilité d’opter pour une imposition du bénéfice net
+(art. 12, al. 4, CDI). Dans ce cas, pas d’imputation forfaitaire.
+L’imputation forfaitaire est accordée aux taux prévus dans la convention pour les
+redevances de licences qui ne sont pas imposées au Vietnam, ou qui sont imposées à un
+taux inférieur à celui prévu dans la convention, à des fins de promotion économique.
 S’applique également aux redevances de licences (payées sur la base d’un contrat
 approuvé) qui sont exonérées en vertu de la convention.
 Les impôts doivent être payés sur seuls 95 % du montant brut des redevances de licences. Le montant de l’imputation forfaitaire correspond à 10 % du montant brut.
 0 % entre entreprises associées.
 Valable depuis le 1er juillet 2013. Auparavant 0 % sur les redevances de licences.
-Aussi applicable aux redevances de licences approuvées payées jusqu’au 1er août 2017
-lorsque les redevances de licences sont exemptées de l’impôt singapourien en vertu de
-la convention.
+[…]
 0 % si les conditions de l’art. 12, par. 7, de la convention sont remplies (sociétés liées).
 S’agissant du leasing financier, l’impôt à la source est de 1 %.
 5 % pour les redevances de licences d’œuvres littéraires, artistiques ou scientifiques.
@@ -1709,14 +1739,8 @@ L’imputation forfaitaire est accordée à concurrence de 10 % pour les redevan
 licences qui sont exonérées de l’impôt thaïlandais ou imposées à un taux inférieur à celui prévu dans la convention en application de l’Investment Promotion Act (B.E. 2520),
 du Revenue Code (B.E. 2481) ou d’autres dispositions spécifiques de la législation sur la
 promotion économique.
-Lorsqu’une personne résidant en Suisse perçoit des redevances de licences qui, en vertu
-de la législation turque, sont exonérés de l’impôt turc ou sont soumis à un taux inférieur
-à ceux prévus par l’art. 12, par. 2, on considère que l’impôt turc sur ces redevances a été
-perçu au taux de 5 % en cas de paiements de leasing et 10 % dans tous les autres cas
-concernant des redevances de licences (imputation d’impôt fictif ou tax sparing).
-Ces dispositions ne valent que pour les cinq premières années durant lesquelles la
-convention s’applique (autrement dit jusqu’au 31.12. 2017), voir art. 22, par. 1, let. c, de
-la convention.
+S’agissant d’un paiement pour l’utilisation des droits de propriété industrielle le montant
+de l’impôt à la source en Côte d’Ivoire s’élève à 2,5 %.
 Dégrèvement total dans l’Etat de la source pour les redevances de droits d’auteur sur
 des œuvres scientifiques, pour les brevets, marques de fabrique ou de commerce, dessins ou modèles, plans, formules ou procédés secrets ainsi que pour des informations
 ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.
@@ -1729,21 +1753,24 @@ iranien dépend de la nature du créancier et de la capacité économique.
 
 E. Prestations de services
 [1]
-[2]
-[3]
 
 18
 
 Rémunérations de services payées à une personne physique (autre qu’un salarié du
 débiteur de la rémunération) au titre de services de gestion, de services techniques ou de
 conseil.
+
+Imputation forfaitaire d’impôt. O 1 du DFF
+
+[2]
+
+672.201.1
+
 Sans égard au montant de l’impôt effectivement déduit car la convention prévoit une
 imputation de l’impôt fictif.
 En vertu de la convention, le Pakistan peut prélever un impôt de 7,5 % sur les rémunérations de services; pour le calcul, des dépenses à hauteur d’au maximum 20 % des rémunérations peuvent toutefois être déduites.
 
-Imputation forfaitaire d’impôt. O 1 du DFF
-
-672.201.1
+[3]
 
 III.15 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
 du 6 décembre 1967
@@ -1756,8 +1783,7 @@ les impôts suisses sur le revenu dus pour l’année d’échéance.
 
 a.
 
-pour les sociétés anonymes, les sociétés en commandite par actions, les
-sociétés à responsabilité limitée, les coopératives, les associations et les fondations: par l’addition des taux d’impôts sur le revenu perçus par la Confédération, le canton et la commune, et dus pour l’année d’échéance dans la
+pour les sociétés anonymes, les sociétés en commandite par actions, les sociétés à responsabilité limitée, les coopératives, les associations et les fondations: par l’addition des taux d’impôts sur le revenu perçus par la Confédération, le canton et la commune, et dus pour l’année d’échéance dans la
 commune de leur siège;
 
 b.
