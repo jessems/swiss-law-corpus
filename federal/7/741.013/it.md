@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20161001-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo della circolazione stradale
 741.013
 
 (OCCS)
-del 28 marzo 2007 (Stato 1° ottobre 2016)
+del 28 marzo 2007 (Stato 1° febbraio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 55 capoverso 7, 56 capoverso 1, 57 capoverso 3
@@ -103,9 +103,9 @@ Circolazione stradale
 
 h.6 OLR 2:
 
-Ordinanza del 6 maggio 19817 sulla durata del lavoro e
-del riposo dei conducenti professionali di veicoli leggeri
-per il trasporto di persone e di automobili pesanti.
+Ordinanza del 6 maggio 19817 sulla durata del lavoro e del
+riposo dei conducenti professionali di veicoli leggeri per il
+trasporto di persone e di automobili pesanti.
 
 2 Sono veicoli utilitari i trattori a sella e i rimorchi con un peso totale superiore a
 
@@ -123,8 +123,8 @@ agli organi di polizia competenti secondo il diritto cantonale. È fatta salva l
 commesse infrazioni, denuncia i contravventori e infligge multe disciplinari conformemente alla legge federale del 24 giugno 19709 concernente le multe disciplinari.
 Art. 4
 
-Competenza degli uffici doganali e del Corpo delle guardie
-di confine
+Competenza degli uffici doganali e del Corpo delle guardie di
+confine
 
 1 Gli uffici doganali e il Corpo delle guardie di confine sono competenti per il con-
 
@@ -507,8 +507,8 @@ la persona interessata lo richiede.
 non è possibile eseguire un accertamento etilometrico o se quest’ultimo non è idoneo ad accertare l’infrazione.
 Art. 12a28
 
-Esame del sangue e prelievo delle urine per rilevare la presenza
-di sostanze diverse dall’alcol
+Esame del sangue e prelievo delle urine per rilevare la presenza di
+sostanze diverse dall’alcol
 
 L’esame del sangue deve essere disposto se vi sono indizi di inabilità alla guida non
 attribuibili o non unicamente attribuibili all’influsso dell’alcol. È possibile disporre
@@ -665,8 +665,8 @@ Diplomatici e persone con statuto analogo
 I conducenti al beneficio di privilegi e immunità diplomatici o consolari non possono essere sottoposti, senza il loro consenso, a esami per l’accertamento dell’inabilità alla guida.
 
 Sezione 2:
-Controllo della durata del lavoro, della guida e del riposo
-dei conducenti professionali di veicoli a motore
+Controllo della durata del lavoro, della guida e del riposo dei
+conducenti professionali di veicoli a motore
 Art. 2037
 
 Controlli
@@ -707,7 +707,9 @@ Art. 21
 
 Controlli su strada
 
-Sulla strada, La polizia controlla in particolare l’osservanza delle prescrizioni concernenti:
+1 Sulla strada, La polizia controlla in particolare l’osservanza delle prescrizioni
+
+concernenti:
 a.
 
 i periodi di guida giornalieri;
@@ -728,10 +730,60 @@ e.
 
 la presenza a bordo del veicolo e l’uso dell’apparecchio di controllo;
 
+f.40 l’impiego e il corretto funzionamento del tachigrafo.
+2 Per individuare precocemente abusi e manipolazioni del tachigrafo, la polizia può
+
+consultare mediante collegamento radio i seguenti dati per decidere se sia il caso di
+fermare il veicolo per un controllo:
+a.
+
+ultimo tentativo di violazione della sicurezza;
+
+b.
+
+interruzione di corrente più lunga negli ultimi dieci giorni;
+
+c.
+
+malfunzionamento di sensori negli ultimi dieci giorni;
+
+d.
+
+dati errati in relazione a percorso e velocità negli ultimi dieci giorni;
+
+e.
+
+dati contrastanti sul movimento del veicolo negli ultimi dieci giorni;
+
 f.
 
-l’impiego e il corretto funzionamento dell’odocronografo.
+guida senza carta valida;
 
+g.
+
+inserimento della carta durante la guida negli ultimi dieci giorni;
+
+h.
+
+dati relativi alla regolazione dell’ora;
+
+i.
+
+dati relativi alla calibrazione, inclusa la data delle ultime due calibrazioni;
+
+j.
+
+targa del veicolo;
+
+k.
+
+velocità indicata dal tachigrafo.41
+
+3 I dati trasmessi mediante collegamento radio devono essere distrutti dalla Polizia al
+
+più tardi entro tre ore dalla trasmissione, a meno che non facciano presumere una
+manipolazione o un abuso del tachigrafo. Se nel corso del controllo stradale tale
+sospetto non è confermato, i dati trasmessi vanno distrutti.42
 Art. 22
 
 Controlli nell’azienda
@@ -739,6 +791,21 @@ Controlli nell’azienda
 1 I controlli nell’azienda sono effettuati nella sede dell’azienda o di una sua succur-
 
 sale. Se la sede o la succursale è situata fuori del Cantone in cui è immatricolato il
+40
+41
+42
+
+10
+
+Nuovo testo gisuta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019
+(RU 2019 239).
+Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+
+Controllo della circolazione stradale. O
+
+741.013
+
 veicolo, il Cantone d’immatricolazione informa l’autorità competente per il controllo nell’azienda.
 2 I controlli nell’azienda devono essere effettuati in particolare se:
 
@@ -754,19 +821,13 @@ vi è il sospetto che il datore di lavoro abbia commesso un’infrazione.
 4 Invece di un controllo in loco, il controllo può essere effettuato sulla base di docu-
 
 menti di controllo. Se un’azienda registra tutti i dati con i mezzi di controllo giusta
-l’articolo 13 lettere b, c e d OLR 140 o l’articolo 16a OLR 241, può trasmetterli per
+l’articolo 13 lettere b, c e d OLR 143 o l’articolo 16a OLR 244, può trasmetterli per
 via elettronica all’autorità di controllo nella forma da essa richiesta e in osservanza
-delle necessarie misure di sicurezza.42
+delle necessarie misure di sicurezza.45
 5 Se possibile la valutazione deve coinvolgere almeno i mezzi di controllo di un
 
 mese.
 6 Sono oggetto dei controlli:
-
-40
-41
-42
-
-10
 
 a.
 
@@ -783,15 +844,6 @@ i periodi di guida nell’arco di una o due settimane;
 d.
 
 la durata massima di lavoro settimanale;
-
-RS 822.221
-RS 822.222
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4929).
-
-Controllo della circolazione stradale. O
-
-741.013
 
 e.
 
@@ -813,9 +865,9 @@ i.
 
 i riepiloghi del tempo di lavoro, di guida e di riposo;
 
-j.
+j.46
 
-lo scaricamento di dati da odocronografi digitali.
+lo scaricamento di dati da tachigrafi digitali.
 
 Capitolo 3: Controllo dei veicoli
 Sezione 1: Controllo dello stato tecnico dei veicoli
@@ -824,7 +876,24 @@ Art. 23
 Principio
 
 Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia debitamente controllato.
+43
+44
+45
+46
+
+RS 822.221
+RS 822.222
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4929).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019
+(RU 2019 239).
+
+11
+
+741.013
 Art. 24
+
+Circolazione stradale
 
 Controllo di veicoli utilitari
 
@@ -838,13 +907,13 @@ b.
 
 esame dei documenti attestanti:
 1. un recente controllo dello stato tecnico (cpv. 4),
-2. l’ultimo esame periodico giusta l’articolo 33 OETV43 o la legislazione
+2. l’ultimo esame periodico giusta l’articolo 33 OETV47 o la legislazione
 straniera;
 
 c.
 
 ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno,
-più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE44;
+più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE48;
 
 d.
 
@@ -858,22 +927,6 @@ conformemente alle disposizioni dell’allegato II della direttiva 2000/30/CE.
 3 Prima dell’ispezione tecnica giusta il capoverso 1 lettera c devono essere consultati
 
 i documenti di cui al capoverso 1 lettera b. Se è dimostrato che sono già stati controllati durante gli ultimi tre mesi, i punti da verificare devono essere controllati
-
-43
-44
-
-RS 741.41
-Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai
-controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203
-del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90
-dell’8.4.2003, pag. 37)
-
-11
-
-741.013
-
-Circolazione stradale
-
 soltanto in presenza di difetti manifesti o di incongruenze con i documenti di cui al
 capoverso 1 lettera b.
 4 Dopo l’ispezione tecnica giusta il capoverso 1 lettere c e d, al conducente è rila-
@@ -890,13 +943,33 @@ Controllo della manutenzione del sistema antinquinamento
 1 Basandosi
 
 sul documento di manutenzione antinquinamento (art. 35 cpv. 4
-OETV45), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di
-manutenzione di cui all’articolo 59a ONC46 ha effettuato il servizio di manutenzione
+OETV49), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di
+manutenzione di cui all’articolo 59a ONC50 ha effettuato il servizio di manutenzione
 del sistema antinquinamento.
 2 Nel
 
 traffico essa può effettuare controlli successivi dei gas di scarico giusta
 l’articolo 36 OETV in collaborazione con l’autorità d’immatricolazione.
+
+47
+48
+
+49
+50
+
+12
+
+RS 741.41
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai
+controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203
+del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90
+dell’8.4.2003, pag. 37)
+RS 741.41
+RS 741.11
+
+Controllo della circolazione stradale. O
+
+741.013
 
 Sezione 2: Controllo delle merci pericolose
 Art. 26
@@ -905,7 +978,7 @@ Controlli stradali
 
 1 Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base
 
-alla lista di controllo di cui all’allegato I della direttiva 95/50/CE47.
+alla lista di controllo di cui all’allegato I della direttiva 95/50/CE51.
 2 Le autorità cantonali provvedono affinché sia sottoposta a controllo una quota
 
 rappresentativa dei trasporti su strada di merci pericolose.
@@ -926,24 +999,6 @@ Controlli nell’azienda
 1 Le autorità cantonali eseguono controlli presso le aziende che spediscono, traspor-
 
 tano o ricevono merci pericolose.
-
-45
-46
-47
-
-12
-
-RS 741.41
-RS 741.11
-Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in
-materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995,
-pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e
-del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
-
-Controllo della circolazione stradale. O
-
-741.013
-
 2 Se in occasione di un controllo in un’azienda si rileva un’infrazione alle norme sul
 
 trasporto di merci pericolose, il trasporto previsto deve essere reso conforme alle
@@ -962,6 +1017,19 @@ laboratorio riconosciuto dal Cantone.
 3 Se il prodotto trasportato non è conforme alle prescrizioni, può essere vietata
 
 l’esecuzione del trasporto o possono essere sequestrati gli imballaggi.
+
+51
+
+Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in
+materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995,
+pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e
+del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
+
+13
+
+741.013
+
+Circolazione stradale
 
 Capitolo 4: Provvedimenti
 Sezione 1: Ripristino dello stato conforme alle prescrizioni
@@ -993,21 +1061,18 @@ b.
 in uno stato che impedisce di guidare con sicurezza, conduce un veicolo per
 il quale non è richiesta una licenza di condurre;
 
-c.48 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
+c.52 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
 0,25 mg/l;
-48
+cbis.53 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
+0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2a capoverso 1 ONC 54;
 
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
-(RU 2015 2585).
+52
+53
+54
+55
 
-13
+14
 
-741.013
-
-Circolazione stradale
-
-cbis.49 presenta una concentrazione di alcol nell’aria espirata pari o superiore a
-0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2a capoverso 1 ONC 50;
 d.
 
 non osserva una condizione concernente la vista;
@@ -1020,17 +1085,28 @@ di veicoli adattati alla menomazione o alla statura;
 f.
 
 conduce un veicolo che può circolare senza licenza di circolazione e senza
-targhe giusta l’articolo 72 OAC51, se è dato uno dei motivi di cui all’articolo 32.
+targhe giusta l’articolo 72 OAC55, se è dato uno dei motivi di cui all’articolo 32.
+
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I
+dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+RS 741.11
+RS 741.51
+
+Controllo della circolazione stradale. O
 
 Art. 31
 
-Sequestro della licenza per allievo conducente o della licenza
-di condurre
+741.013
+
+Sequestro della licenza per allievo conducente o della licenza di
+condurre
 
 1 La polizia sequestra immediatamente la licenza per allievo conducente o la licenza
 
-di condurre se il conducente:52
-a.53 appare in evidente stato di ebrietà o presenta una concentrazione di alcol
+di condurre se il conducente:56
+a.57 appare in evidente stato di ebrietà o presenta una concentrazione di alcol
 nell’aria espirata pari o superiore a 0,40 mg/l;
 b.
 
@@ -1067,29 +1143,7 @@ determinata categoria, sottocategoria o categoria speciale comporta il sequestro
 licenza per allievo conducente o della licenza di condurre per tutte le categorie,
 sottocategorie e categorie speciali, fino alla restituzione della licenza o fino a quando
 l’autorità di revoca ha emanato la sua decisione.
-
-49
-50
-51
-52
-53
-
-14
-
-Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I
-dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-RS 741.11
-RS 741.51
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
-(RU 2015 2585).
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
-(RU 2015 2585).
-
-Controllo della circolazione stradale. O
-
 Art. 32
-
-741.013
 
 Sequestro della licenza di circolazione e delle targhe
 
@@ -1110,8 +1164,20 @@ oppure se la licenza di circolazione e le targhe sono usate abusivamente.
 3 Il sequestro della licenza di circolazione comporta anche il sequestro delle targhe e
 il divieto di continuare la corsa. Il veicolo può essere sequestrato e sottoposto a un
 esame suppletivo.
+56
+57
 
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+15
+
+741.013
 Art. 33
+
+Circolazione stradale
 
 Procedura
 
@@ -1136,7 +1202,7 @@ fare uso del veicolo o il sequestro del veicolo sono ammessi se si tratta di vei
 stranieri che sono manifestamente in uno stato non conforme alle prescrizioni.
 2 Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure
 
-ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 195954 sull’assicurazione dei
+ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 195958 sull’assicurazione dei
 veicoli.
 3 Le misure ordinate giusta il capoverso 1 devono essere annullate se il veicolo
 
@@ -1145,16 +1211,7 @@ ripristinato lo stato conforme alle prescrizioni, l’autorità cantonale annull
 e distrugge o oblitera le targhe. Restituisce le licenze all’autorità d’immatricolazione
 annunciandole che le targhe sono state distrutte o obliterate. Il detentore può esigere
 la restituzione delle targhe obliterate o la conferma che sono state distrutte.
-54
-
-RS 741.31
-
-15
-
-741.013
 Art. 35
-
-Circolazione stradale
 
 Diplomatici e persone con statuto analogo
 
@@ -1167,7 +1224,20 @@ l’accertamento dell’identità. Essi devono presentare la carta di legittimaz
 non possono essere sequestrati.
 3 La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si
 
-trovano in uno stato tale da mettere in grave pericolo la circolazione.55
+trovano in uno stato tale da mettere in grave pericolo la circolazione.59
+
+58
+59
+
+16
+
+RS 741.31
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
+
+Controllo della circolazione stradale. O
+
+741.013
 
 Sezione 3: Notifiche degli organi di polizia
 Art. 36
@@ -1177,7 +1247,7 @@ Denunce
 La polizia notifica all’autorità competente in materia di circolazione stradale del
 Cantone di domicilio del contravventore le denunce per infrazioni alle norme della
 circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa
-sull’articolo 6 capoverso 3 ultimo periodo della legge federale del 24 giugno 197056
+sull’articolo 6 capoverso 3 ultimo periodo della legge federale del 24 giugno 197060
 sulle multe disciplinari.
 Art. 37
 
@@ -1203,22 +1273,9 @@ diplomatici o consolari. Ciò vale anche se è stata impedita la continuazione d
 corsa secondo l’articolo 35 capoverso 3. La notifica deve precisare il veicolo e i dati
 personali del conducente.
 
-55
-56
-
-16
-
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
-(RU 2015 2585).
-RS 741.03
-
-Controllo della circolazione stradale. O
-
-741.013
-
 Capitolo 5:
-Informazioni e notifiche tra la Svizzera e gli Stati membri
-dell’Unione europea
+Informazioni e notifiche tra la Svizzera e gli Stati membri dell’Unione
+europea
 Art. 40
 
 Trasporto di merci pericolose
@@ -1232,6 +1289,17 @@ sede. Le autorità cantonali possono chiedere allo Stato straniero di prendere i
 2 Se il conducente di un veicolo svizzero o un’impresa svizzera commette infrazioni
 
 gravi o ripetute in uno Stato membro dell’Unione europea a seguito delle quali le
+
+60
+
+RS 741.03
+
+17
+
+741.013
+
+Circolazione stradale
+
 autorità cantonali effettuano un controllo nelle imprese interessate, tali autorità ne
 comunicano l’esito allo Stato che ha segnalato i fatti o ha richiesto informazioni.
 Art. 41
@@ -1271,12 +1339,6 @@ Notifiche degli Stati membri dell’Unione europea
 L’USTRA riceve le notifiche degli Stati membri dell’Unione europea sulle infrazioni commesse da veicoli immatricolati in Svizzera o da imprese ivi domiciliate e le
 trasmette all’autorità cantonale competente.
 
-17
-
-741.013
-
-Circolazione stradale
-
 Capitolo 6: Notifiche e trattamento dei dati
 Sezione 1: Notifiche dei Cantoni
 Art. 44
@@ -1284,6 +1346,8 @@ Art. 44
 Notifiche all’USTRA
 
 1 I Cantoni notificano ogni anno all’USTRA:
+
+18
 
 a.
 
@@ -1300,9 +1364,13 @@ c.
 i dati rilevati durante i controlli dei periodi di lavoro, di guida e di controllo
 giusta l’articolo 48 lettera b numero 3;
 
+Controllo della circolazione stradale. O
+
+741.013
+
 d.
 
-il numero delle aziende sottoposte all’OLR 157 domiciliate nel Cantone e il
+il numero delle aziende sottoposte all’OLR 161 domiciliate nel Cantone e il
 numero di quelle controllate;
 
 e.
@@ -1340,28 +1408,28 @@ Art. 46
 L’USTRA trasmette:
 a.
 
-57
-
-18
-
 alla Commissione europea:
 1. un rapporto annuale sui controlli delle merci pericolose,
-
-RS 822.221
-
-Controllo della circolazione stradale. O
-
-2.
-
-741.013
-
-ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di
+2. ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di
 guida e di riposo nonché sui controlli tecnici;
 
-b.58 al «Forum internazionale dei trasporti» (International Transport Forum, ITF)
+b.62 al «Forum internazionale dei trasporti» (International Transport Forum, ITF)
 dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE),
 ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida
 e di riposo.
+
+61
+62
+
+RS 822.221
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4671).
+
+19
+
+741.013
+
+Circolazione stradale
 
 Sezione 3: Trattamento dei dati
 Art. 47
@@ -1378,7 +1446,7 @@ a.
 ad allestire statistiche sulle attività di controllo svolte conformemente alla
 presente ordinanza;
 
-b.59 alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
+b.63 alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
 3 Non possono essere trattati dati (art. 44–46 e 48) relativi a una persona identificata
 
 o identificabile.
@@ -1390,10 +1458,12 @@ Art. 48
 Contenuto della banca dati
 
 La banca dati contiene:
-a.
 
-58
-59
+63
+
+20
+
+a.
 
 quali dati statistici:
 1. genere del controllo,
@@ -1406,17 +1476,8 @@ controllati,
 7. Stato d’immatricolazione dei veicoli controllati,
 8. tipo e numero di infrazioni constatate,
 9. tipo e numero delle misure adottate;
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4671).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4671).
 
-19
-
-741.013
 b.
-
-Circolazione stradale
 
 quali dati del rapporto:
 1. sui controlli delle merci pericolose:
@@ -1425,11 +1486,23 @@ quali dati del rapporto:
 – numero di veicoli controllati, suddivisi secondo lo Stato di immatricolazione,
 – tipo e numero di infrazioni constatate,
 – tipo e numero delle misure adottate;
-2. sui controlli tecnici:
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4671).
+
+Controllo della circolazione stradale. O
+
+2.
+
+3.
+
+741.013
+
+sui controlli tecnici:
 – numero di veicoli utilitari controllati, suddivisi secondo la categoria dei veicoli e lo Stato d’immatricolazione,
 – tipo e numero dei difetti constatati,
 – tipo e numero delle misure adottate;
-3. sui controlli dei periodi di lavoro, di guida e di riposo:
+sui controlli dei periodi di lavoro, di guida e di riposo:
 – numero di conducenti controllati durante i controlli su strada, suddivisi secondo la cittadinanza e secondo il trasporto di persone o di
 merci,
 – numero di conducenti controllati durante i controlli aziendali, suddivisi secondo il trasporto di persone o di merci,
@@ -1445,9 +1518,6 @@ Art. 49
 Disposizioni penali
 
 È punito con la multa chi:
-
-20
-
 a.
 
 rifiuta di esibire alle autorità d’esecuzione, su richiesta, le licenze, i permessi, i supporti elettronici di dati e altri documenti di controllo necessari per i
@@ -1462,36 +1532,35 @@ c.
 ostacola intenzionalmente in altro modo o tenta di vanificare le attività di
 controllo previste dalla presente ordinanza.
 
-Controllo della circolazione stradale. O
-
 Art. 50
-
-741.013
 
 Disposizione transitoria
 
 In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli
 soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati
-all’OLR 160.
-Art. 50a61
+all’OLR 164.
+
+64
+
+RS 822.221
+
+21
+
+741.013
+
+Circolazione stradale
+
+Art. 50a65
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-60
-61
-
-RS 822.221
-Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2)
-(RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
-(RU 2015 2585).
-
-21
-
-741.013
+65
 
 22
 
-Circolazione stradale
+Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2)
+(RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2585).
