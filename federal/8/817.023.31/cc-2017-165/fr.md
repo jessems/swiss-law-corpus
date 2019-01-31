@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les cosmétiques (OCos)"
 short: "OCos"
 lang: "fr"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les cosmétiques
 817.023.31
 
 (OCos)
-du 16 décembre 2016 (Etat le 30 mai 2017)
+du 16 décembre 2016 (Etat le 1er février 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 47, al. 5, 54, al. 7, 55, al. 2, 57, al. 2, 58, 60, 83, al. 4, et 95, al. 3, de
@@ -58,11 +58,12 @@ e.
 
 les devoirs spécifiques du fabricant, de l’importateur et du distributeur.
 
-3 La section 3 ne s’applique pas aux produits cosmétiques artisanaux distribués à
+3 La section 3 «Evaluation de la sécurité et dossier d’information sur le produit» ne
 
-l’échelle locale, dans le cadre limité d’un bazar, d’une fête scolaire ou d’une autre
-situation analogue, à l’exception des produits cosmétiques spécifiquement destinés
-aux enfants de moins de trois ans ou appliqués à proximité des yeux et sur les muqueuses.
+s’applique pas aux produits cosmétiques artisanaux distribués à l’échelle locale, dans
+le cadre limité d’un bazar, d’une fête scolaire ou d’une autre situation analogue, à
+l’exception des produits cosmétiques spécifiquement destinés aux enfants de moins
+de trois ans ou appliqués à proximité des yeux et sur les muqueuses.
 Art. 2
 
 Définitions
@@ -331,15 +332,29 @@ Substances interdites
 1 En dérogation à l’art. 54, al. 1, ODAlOUs, l’entrée 358 de l’annexe II du règlement
 
 (CE) no 1223/20092 est libellée comme suit: «Furocoumarines, dont trioxysalène
-(DCI) et méthoxy-5 et -8 psoralène, sauf teneurs normales dans les essences naturelles utilisées. Dans les produits pouvant être exposés au soleil, les furocoumarines
-doivent être en quantité inférieure à 1 mg/kg dans le produit fini; les huiles essentielles naturelles doivent être dosées en conséquence.»
+(DCI) et méthoxy-5 et -8 psoralène, sauf teneurs normales dans les essences naturelles utilisées. Dans les cosmétiques, à l’exception des parfums, des eaux de toilette
+et de l’eau de Cologne, les teneurs en furocoumarines dans le produit final doivent
+être inférieures à 1 mg/kg et les essences naturelles doivent être dosées en conséquence lorsque le produit cosmétique, utilisé dans des conditions d’utilisation normales ou raisonnablement prévisibles,
+a.
+
+reste sur la peau, et
+
+b.
+
+peut être directement exposé à la lumière du soleil.»3
+
 2 Les substances cancérogènes, mutagènes ou toxiques pour la reproduction (subs-
 
 tances CMR) qui sont classées dans les catégories de danger 1A, 1B ou 2 dans la
-version du règlement (CE) no 1272/2008 figurant à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)3 sont interdites dans les
+version du règlement (CE) no 1272/2008 figurant à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)4 sont interdites dans les
 cosmétiques. Font exception à cette interdiction les substances CMR spécifiées à
 l’art. 54, al. 2 à 5, ODAlOUs.
 3 Une petite quantité d’une substance interdite est tolérée si:
+
+2
+
+3
+4
 
 a.
 
@@ -355,34 +370,28 @@ c.
 
 elle ne met pas en danger la santé.
 
-Art. 7
-
-Substances soumises à restriction
-
-En dérogation à l’art. 54, al. 2, ODAlOUs, la colonne h de l’entrée 12 de l’annexe III
-du règlement (CE) no 1223/20094 est libellée comme suit pour les produits de blanchiment ou d’éclaircissement des dents: «Doit être vendu uniquement à des dentistes
-
-2
-
-3
-4
-
-Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
-2009 relatif aux produits cosmétiques (refonte), JO L 342 du 22.12.2009, p. 59; modifié
-en dernier lieu par le règlement (UE) 2016/1198, JO L 198 du 23.7.2016, p. 10.
+Règlement (CE) no 1223/2009 du Parlement européen et du Conseil,
+du 30 novembre 2009 sur les cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en
+dernier lieu par le règlement (UE) 2017/1410, JO L 202 du 03.08.2017, p. 1.
+Nouvelle teneur selon le ch. I de l’O du DFI du 3 janv. 2019, en vigueur depuis le
+1er fév. 2019 (RO 2019 333).
 RS 813.11
-Cf. note de bas de page relative à l’art. 6, al. 1.
 
 5
 
 817.023.31
+Art. 7
 
 Denrées alimentaires et objets usuels
 
-tels que définis dans la loi du 23 juin 2006 sur les professions médicales5 ou à des
+Substances soumises à restriction
+
+En dérogation à l’art. 54, al. 2, ODAlOUs, la colonne h de l’entrée 12 de l’annexe III
+du règlement (CE) no 1223/20095 est libellée comme suit pour les produits de blanchiment ou d’éclaircissement des dents: «Doit être vendu uniquement à des dentistes
+tels que définis dans la loi du 23 juin 2006 sur les professions médicales6 ou à des
 hygiénistes dentaires diplômés ES, tels que définis dans l’ordonnance du DEFR du
 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de
-formation et des études postdiplômes des écoles supérieures6. Pour chaque cycle
+formation et des études postdiplômes des écoles supérieures7. Pour chaque cycle
 d’utilisation, la première utilisation est effectuée par des dentistes ou des hygiénistes
 dentaires ou sous leur supervision directe, si un niveau de sécurité équivalent est
 assuré. Ensuite, le produit est remis au consommateur pour terminer le cycle
@@ -399,7 +408,7 @@ Liste des ingrédients dans l’étiquetage
 
 1 L’emballage des cosmétiques doit porter, au moment de la mise sur le marché, la
 
-liste des ingrédients, dans l’ordre pondéral décroissant, précédée du terme «Ingredients», en tenant compte des indications suivantes:7
+liste des ingrédients, dans l’ordre pondéral décroissant, précédée du terme «Ingredients», en tenant compte des indications suivantes:8
 
 5
 6
@@ -440,21 +449,21 @@ e.
 tout ingrédient présent sous la forme d’un nanomatériau doit être clairement
 indiqué dans la liste des ingrédients, suivi du mot «nano» entre crochets;
 
-f.
-
-les ingrédients sont listés conformément à la dénomination commune établie
-dans l’annexe de la décision 2006/257/CE8; à défaut de dénomination comRS 811.11
+Cf. note de bas de page relative à l’art. 6, al. 1.
+RS 811.11
 RS 412.101.61
 Erratum du 30 mai 2017 (RO 2017 3263).
-Décision 96/335/CE de la Commission du 8 mai 1996 portant établissement d’un inventaire et d’une nomenclature commune des ingrédients employés dans les produits cosmétiques, JO L 132 du 1.6.1996, p. 1; modifiée en dernier lieu par la décision 2006/257/CE,
-JO L 97 du 5.4.2006, p. 1.
 
 Cosmétiques. O du DFI
 
+f.
+
 817.023.31
 
-mune de l’ingrédient, un terme figurant dans la nomenclature généralement
+les ingrédients sont listés conformément à la dénomination commune établie
+dans l’annexe de la décision 2006/257/CE9; à défaut de dénomination commune de l’ingrédient, un terme figurant dans la nomenclature généralement
 admise est utilisé.
+
 2 Lorsque la liste des ingrédients ne peut être apposée sur l’étiquetage pour des
 
 raisons d’ordre pratique, elle doit figurer sur une notice, une étiquette, une bande ou
@@ -471,6 +480,11 @@ Autres indications de l’étiquetage
 1 L’emballage et le récipient des cosmétiques doivent porter, au moment de la mise
 
 sur le marché, les indications suivantes:
+
+9
+
+10
+
 a.
 
 l’usage prévu du produit, sauf si cela ressort de la présentation du produit;
@@ -478,7 +492,7 @@ l’usage prévu du produit, sauf si cela ressort de la présentation du produit
 b.
 
 le nom, la raison sociale et l’adresse du fabricant, de l’importateur, du distributeur ou de la personne responsable dans l’UE selon l’art. 4 du règlement
-(CE) no 1223/20099; les mentions permettant l’identification de la personne
+(CE) no 1223/200910; les mentions permettant l’identification de la personne
 et de son adresse peuvent être abrégées;
 
 c.
@@ -510,7 +524,16 @@ le numéro de lot de fabrication ou la référence permettant l’identification
 produit; en cas d’impossibilité pratique due aux dimensions réduites des
 cosmétiques, une telle mention doit figurer sur l’emballage;
 
+Décision 96/335/CE de la Commission du 8 mai 1996 portant établissement d’un inventaire et d’une nomenclature commune des ingrédients employés dans les produits cosmétiques, JO L 132 du 1.6.1996, p. 1; modifiée en dernier lieu par la décision 2006/257/CE,
+JO L 97 du 5.4.2006, p. 1.
+Cf. note de bas de page relative à l’art. 6, al. 1.
+
+7
+
+817.023.31
 g.
+
+Denrées alimentaires et objets usuels
 
 les précautions d’emploi et, au minimum, les mentions visées à l’art. 54,
 al. 2 à 5, ODAlOUs, ainsi que d’éventuelles précautions particulières à
@@ -519,16 +542,6 @@ observer pour les produits cosmétiques à usage professionnel.
 2 Les indications visées à l’al. 1, let. g, doivent se distinguer clairement du reste de
 
 l’étiquetage.
-9
-
-Cf. note de bas de page relative à l’art. 6, al. 1.
-
-7
-
-817.023.31
-
-Denrées alimentaires et objets usuels
-
 3 Lorsque les indications visées à l’al. 1, let. g, ne peuvent être apposées sur l’éti-
 
 quetage pour des raisons d’ordre pratique, elles doivent figurer sur une notice, une
@@ -561,6 +574,11 @@ Information sur les substances
 Sans préjudice de la protection du secret commercial et des droits de propriété
 intellectuelle, le fabricant, l’importateur ou le distributeur veille à ce que les informations suivantes soient rendues, sur demande, facilement accessibles au public par
 des moyens appropriés:
+
+11
+
+8
+
 a.
 
 formule qualitative du produit cosmétique;
@@ -568,7 +586,7 @@ formule qualitative du produit cosmétique;
 b.
 
 formule quantitative du produit cosmétique portant uniquement sur les substances dangereuses conformément au règlement (CE) no 1272/2008 dans sa
-version figurant à l’annexe 2, ch. 1, OChim10;
+version figurant à l’annexe 2, ch. 1, OChim11;
 
 c.
 
@@ -580,7 +598,13 @@ d.
 données existantes concernant les effets indésirables et indésirables graves
 provoqués par le produit cosmétique suite à son utilisation.
 
+RS 813.11
+
+Cosmétiques. O du DFI
+
 Section 6
+
+817.023.31
 
 Fabrication et hygiène
 
@@ -589,16 +613,6 @@ Art. 12
 
 cosmétiques doivent être fabriqués de façon à satisfaire aux conditions
 d’hygiène et de propreté, afin de garantir la protection de la santé humaine.
-
-10
-
-8
-
-RS 813.11
-
-Cosmétiques. O du DFI
-
-817.023.31
 
 2 La fabrication des cosmétiques respecte les bonnes pratiques de fabrication.
 3 Le respect des bonnes pratiques de fabrication est présumé lorsque la fabrication
@@ -641,7 +655,7 @@ Art. 15
 
 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 23 novembre 2005 sur les cosmétiques11 est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur les cosmétiques12 est abrogée.
 Art. 16
 
 Dispositions transitoires
@@ -649,13 +663,7 @@ Dispositions transitoires
 1 En dérogation à l’art. 95, ODAlOUs, les cosmétiques non conformes aux exi-
 
 gences de l’art. 54, al. 1 à 5, ODAlOUs, peuvent être fabriqués, importés et étiquetés
-selon l’ancien droit jusqu’au 30 avril 2018 et être remis au consommateur jusqu’à
-épuisement des stocks.
-2 En dérogation à l’art. 95 ODAIOUs, les cosmétiques qui ne satisfont pas aux
-
-exigences fixées aux art. 4, 5 et 12 de la présente ordonnance peuvent être mis sur le
-marché selon l’ancien droit jusqu’au 30 avril 2021.
-11
+12
 
 [RO 2005 6423, 2010 4669, 2012 4747, 2015 1981 ch. II 4 3463]
 
@@ -665,6 +673,12 @@ marché selon l’ancien droit jusqu’au 30 avril 2021.
 
 Denrées alimentaires et objets usuels
 
+selon l’ancien droit jusqu’au 30 avril 2018 et être remis au consommateur jusqu’à
+épuisement des stocks.
+2 En dérogation à l’art. 95 ODAIOUs, les cosmétiques qui ne satisfont pas aux
+
+exigences fixées aux art. 4, 5 et 12 de la présente ordonnance peuvent être mis sur le
+marché selon l’ancien droit jusqu’au 30 avril 2021.
 3 En dérogation aux al. 1 et 2, les substances suivantes peuvent être mises sur le
 
 marché selon la présente ordonnance jusqu’au 30 avril 2021 si un rapport sur la
@@ -963,7 +977,7 @@ Partie B
 Évaluation de la sécurité du produit cosmétique
 1. Conclusion de l’évaluation
 Indication relative à la sécurité du produit cosmétique au regard de l’art. 15 de la loi
-du 20 juin 2014 sur les denrées alimentaires12.
+du 20 juin 2014 sur les denrées alimentaires13.
 
 2. Avertissements et instructions d’utilisation figurant sur l’étiquetage
 Indication de la nécessité de faire figurer sur l’étiquetage des avertissements particuliers et les instructions d’utilisation conformément à l’art. 9, al. 1, let. g.
@@ -974,7 +988,7 @@ indiquée au ch. 1 et aux informations prévues au ch. 2. Cette explication repo
 les descriptions visées à la partie A. Le cas échéant, des marges de sécurité sont
 évaluées et analysées.
 
-12
+13
 
 RS 817.0
 
@@ -1085,7 +1099,7 @@ Cosmétiques. O du DFI
 Annexe 7
 (art. 12, al. 3)
 
-Normes techniques s’appliquant aux cosmétiques13
+Normes techniques s’appliquant aux cosmétiques14
 Numéro
 
 Titre
@@ -1095,10 +1109,11 @@ SN EN ISO 22716:2008-02
 Cosmétiques – Bonnes pratiques de fabrication (BPF) –
 Lignes directrices relatives aux bonnes pratiques de fabrication (ISO 22716:2007)
 
-13
+14
 
-Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
+www.snv.ch.
 
 21
 
