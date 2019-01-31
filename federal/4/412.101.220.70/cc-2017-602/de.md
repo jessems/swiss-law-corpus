@@ -4,959 +4,412 @@ sr: "412.101.220.70"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/602"
 title: "Verordnung des SBFI vom 17. Oktober 2017 über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-602-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/602/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2017-602-20190201-de-xml-6.xml"
+format: "akn"
 ---
 
 412.101.220.70
-Verordnung des SBFI
-über die berufliche Grundbildung
-Zahntechnikerin/Zahntechniker
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 17. Oktober 2017 (Stand am 1. Januar 2018)
 
-54104
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Zahntechnikerin/Zahntechniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-Zahntechnikerin EFZ / Zahntechniker EFZ
-Technicienne-dentiste CFC /
-Technicien-dentiste CFC
-Odontotecnica AFC / Odontotecnico AFC
+vom 17. Oktober 2017 (Stand am 1. Februar 2019)
+
+| 54104 | Zahntechnikerin EFZ / Zahntechniker EFZ Technicienne-dentiste CFC / <br>Technicien-dentiste CFC Odontotecnica AFC / Odontotecnico AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
+
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+
 verordnet:
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+# 1. Abschnitt: Gegenstand und Dauer
 
-Berufsbild
+###### Art. 1 Berufsbild
 
-Zahntechnikerinnen und Zahntechniker auf Stufe EFZ beherrschen namentlich die
-folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten
-und Haltungen aus:
-a.
+Zahntechnikerinnen und Zahntechniker auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-Sie erfassen die Bedürfnisse der Kundinnen und Kunden, legen die notwendigen Arbeiten fest und planen die Schritte zu deren Umsetzung.
+- a. Sie erfassen die Bedürfnisse der Kundinnen und Kunden, legen die notwendigen Arbeiten fest und planen die Schritte zu deren Umsetzung.
+- b. Sie erfassen die funktionellen und ästhetischen Anforderungen für abnehmbaren Zahnersatz und stellen Teil-, Total- und Hybridprothesen her.
+- c. Sie erfassen die funktionellen und ästhetischen Anforderungen für festsitzenden Zahnersatz und stellen Einzelzahn- und Brückenversorgungen auf Eigenbezahnung oder Implantaten her.
+- d. Sie stellen kieferorthopädische Apparaturen und Schienen mit geeigneten Verfahren her.
+- e. Sie führen Reparaturen an Produkten und Nachsorgearbeiten mit geeigneten Verfahren aus und bieten Serviceleistungen sowie Erweiterungen an.
+- f. In allen Tätigkeitsbereichen berücksichtigen sie die Vorgaben der Arbeitssicherheit, des Umweltschutzes und der Hygiene.
 
-b.
+###### Art. 2 Dauer und Beginn
 
-Sie erfassen die funktionellen und ästhetischen Anforderungen für abnehmbaren Zahnersatz und stellen Teil-, Total- und Hybridprothesen her.
+<sup>1</sup> Die berufliche Grundbildung dauert vier Jahre.
 
-c.
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Sie erfassen die funktionellen und ästhetischen Anforderungen für festsitzenden Zahnersatz und stellen Einzelzahn- und Brückenversorgungen auf
-Eigenbezahnung oder Implantaten her.
+# 2. Abschnitt: Ziele und Anforderungen
 
-d.
+###### Art. 3 Grundsätze
 
-Sie stellen kieferorthopädische Apparaturen und Schienen mit geeigneten
-Verfahren her.
+<sup>1</sup> Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
 
-e.
+<sup>2</sup> Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
 
-Sie führen Reparaturen an Produkten und Nachsorgearbeiten mit geeigneten
-Verfahren aus und bieten Serviceleistungen sowie Erweiterungen an.
+<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
 
-AS 2017 5571
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-
-1
-
-412.101.220.70
-f.
-
-Berufsbildung
-
-In allen Tätigkeitsbereichen berücksichtigen sie die Vorgaben der Arbeitssicherheit, des Umweltschutzes und der Hygiene.
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert vier Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Grundsätze
-
-1 Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form
-
-von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
-2 Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkom-
-
-petenzen.
-3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie
-
-koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
 
-2
+- a.
+  Organisieren des Arbeitsprozesses:
+  - 1. Bedürfnisse der Kundinnen und Kunden erfassen und Leistungsanforderungen festlegen,
+  - 2. Arbeitsabläufe und -techniken definieren und optimieren,
+  - 3. Verbrauchs- und Verkaufsmaterialien bestellen, lagern und nachhaltig bewirtschaften,
+  - 4. Geräte und Apparate bedienen und deren Betriebsbereitschaft gewährleisten;
+- b.
+  Herstellen von abnehmbarem Zahnersatz:
+  - 1. funktionelle und ästhetische Anforderungen an Teil-, Total- und Hybridprothesen erfassen und Arbeiten planen,
+  - 2. Aufstellmethoden und -systeme auswählen,
+  - 3. Halte- und Verankerungselemente auswählen,
+  - 4. Teil-, Total- und Hybridprothesen herstellen;
+- c.
+  Herstellen von festsitzendem Zahnersatz:
+  - 1. funktionelle und ästhetische Anforderungen an Einzelzahn- und Brückenversorgungen erfassen und Arbeiten planen,
+  - 2. Meso- und Suprastrukturen je nach Implantatsystem auswählen, designen und weiterverarbeiten,
+  - 3. Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten herstellen,
+  - 4. Einzelzahn- und Brückenversorgungen mit geeigneten Techniken und Materialien verblenden und individualisieren;
+- d.
+  Herstellen kieferorthopädischer Apparaturen und Schienen:
+  - 1. für Kiefer- und Zahnfehlstellungen den zahnärztlichen Behandlungsplan und den Auftrag für die kieferorthopädischen Apparaturen und Schienen analysieren,
+  - 2. Halte-, Bewegungs- und Dehnelemente auswählen,
+  - 3. kieferorthopädische Apparaturen und Schienen herstellen;
+- e.
+  Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen:
+  - 1. Abnützungen und Schäden an abnehmbarem und bedingt abnehmbarem Zahnersatz sowie an kieferorthopädischen Apparaturen und Schienen beurteilen, Lösungen vorschlagen und Arbeiten planen,
+  - 2. Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen an abnehmbarem und bedingt abnehmbarem Zahnersatz ausführen,
+  - 3. Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen an kieferorthopädischen Apparaturen und Schienen ausführen.
 
-a.
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Organisieren des Arbeitsprozesses:
-1. Bedürfnisse der Kundinnen und Kunden erfassen und Leistungsanforderungen festlegen,
-2. Arbeitsabläufe und -techniken definieren und optimieren,
-3. Verbrauchs- und Verkaufsmaterialien bestellen, lagern und nachhaltig
-bewirtschaften,
-4. Geräte und Apparate bedienen und deren Betriebsbereitschaft gewährleisten;
+###### Art. 5
 
-b.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-Herstellen von abnehmbarem Zahnersatz:
-1. funktionelle und ästhetische Anforderungen an Teil-, Total- und Hybridprothesen erfassen und Arbeiten planen,
-2. Aufstellmethoden und -systeme auswählen,
-3. Halte- und Verankerungselemente auswählen,
-4. Teil-, Total- und Hybridprothesen herstellen;
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-c.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-Herstellen von festsitzendem Zahnersatz:
-1. funktionelle und ästhetische Anforderungen an Einzelzahn- und Brückenversorgungen erfassen und Arbeiten planen,
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-2.
-3.
-4.
+# 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
-412.101.220.70
+###### Art. 6 Bildung in beruflicher Praxis im Betrieb und an vergleichbaren Lernorten
 
-Meso- und Suprastrukturen je nach Implantatsystem auswählen, designen und weiterverarbeiten,
-Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten
-herstellen,
-Einzelzahn- und Brückenversorgungen mit geeigneten Techniken und
-Materialien verblenden und individualisieren;
+Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
 
-d.
+###### Art. 7 Berufsfachschule
 
-Herstellen kieferorthopädischer Apparaturen und Schienen:
-1. für Kiefer- und Zahnfehlstellungen den zahnärztlichen Behandlungsplan und den Auftrag für die kieferorthopädischen Apparaturen und
-Schienen analysieren,
-2. Halte-, Bewegungs- und Dehnelemente auswählen,
-3. kieferorthopädische Apparaturen und Schienen herstellen;
+<sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1440 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
-e.
+| Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr | Total |
+|---|---|---|---|---|---|
+| a. Berufskenntnisse |  |  |  |  |  |
+| – Organisieren des Arbeitsprozesses | 40 | 40 | 20 |  | 100 |
+| – Herstellen von abnehmbarem Zahnersatz | 70 | 70 | 70 | 60 | 270 |
+| – Herstellen von festsitzendem Zahnersatz | 70 | 70 | 90 | 80 | 310 |
+| – Herstellen kieferorthopädischer Apparaturen und Schienen |  |  |  | 40 | 40 |
+| – Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen | 20 | 20 | 20 | 20 | 80 |
+| Total Berufskenntnisse | 200 | 200 | 200 | 200 | 800 |
+| b. Allgemeinbildung | 120 | 120 | 120 | 120 | 480 |
+| c. Sport | 40 | 40 | 40 | 40 | 160 |
+| Total Lektionen | 360 | 360 | 360 | 360 | 1440 |
 
-Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und
-Erweiterungen:
-1. Abnützungen und Schäden an abnehmbarem und bedingt abnehmbarem
-Zahnersatz sowie an kieferorthopädischen Apparaturen und Schienen
-beurteilen, Lösungen vorschlagen und Arbeiten planen,
-2. Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen
-an abnehmbarem und bedingt abnehmbarem Zahnersatz ausführen,
-3. Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen
-an kieferorthopädischen Apparaturen und Schienen ausführen.
+<sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+<sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+###### Art. 8 Überbetriebliche Kurse
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+<sup>1</sup> Die überbetrieblichen Kurse umfassen 33 Tage zu 8 Stunden.
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-3
+<sup>2</sup> Die Tage und die Inhalte sind wie folgt auf 9 Kurse aufgeteilt:
 
-412.101.220.70
+| Lehrjahr | Kurse | Handlungskompetenz | Dauer |
+|---|---|---|---|
+| 1. | Kurs 1 | Teil-, Total- und Hybridprothesen herstellen | 3 Tage |
+|  | Kurs 2 | Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten herstellen | 3 Tage |
+| 2. | Kurs 3 | Teil-, Total- und Hybridprothesen herstellen | 4 Tage |
+|  | Kurs 4 | Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten herstellen | 3 Tage |
+| 3. | Kurs 5 | Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten herstellen Einzelzahn- und Brückenversorgungen mit geeigneten Techniken und Materialien verblenden und individualisieren | 4 Tage |
+|  | Kurs 6 | Teil-, Total- und Hybridprothesen herstellen | 4 Tage |
+|  | Kurs 7 | Einzelzahn- und Brückengerüste auf Eigenbezahnung oder Implantaten herstellen Einzelzahn- und Brückenversorgungen mit geeigneten Techniken und Materialien verblenden und individualisieren | 4 Tage |
+| 4. | Kurs 8 | Teil-, Total- und Hybridprothesen herstellen | 4 Tage |
+|  | Kurs 9 | Kieferorthopädische Apparaturen und Schienen <br>herstellen | 4 Tage |
 
-Berufsbildung
+<sup>3</sup> Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen Kurse stattfinden.
 
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+# 5. Abschnitt: Bildungsplan
 
-4. Abschnitt:
-Umfang der Bildung an den einzelnen Lernorten und
-Unterrichtssprache
-Art. 6
+###### Art. 9
 
-Bildung in beruflicher Praxis im Betrieb und an vergleichbaren
-Lernorten
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisationen der Arbeitswelt vor.[^6]
 
-Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
-beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
-Art. 7
+<sup>2</sup>
 
-Berufsfachschule
+Der Bildungsplan hat folgenden Inhalt:
 
-1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1440 Lektionen.
+- a.
+  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  - 1. dem Berufsbild,
+  - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen,
+  - 3. dem Anforderungsniveau des Berufes.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
+- c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-Diese teilen sich gemäss nachfolgender Tabelle auf:
-Unterricht
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-a. Berufskenntnisse
-– Organisieren des Arbeitsprozesses
-– Herstellen von abnehmbarem
-Zahnersatz
-– Herstellen von festsitzendem
-Zahnersatz
-– Herstellen kieferorthopädischer Apparaturen und
-Schienen
-– Durchführen von Nachsorgearbeiten, Serviceleistungen,
-Reparaturen und Erweiterungen
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-1. Lehrjahr
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
-2. Lehrjahr
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-3. Lehrjahr
+- a. Zahntechnikerin EFZ oder Zahntechniker EFZ mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte Zahntechnikerin oder gelernter Zahntechniker mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet;
+- c. einschlägiger Abschluss der höheren Berufsbildung;
+- d. einschlägiger Hochschulabschluss mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet.
 
-4. Lehrjahr
+###### Art. 11 Höchstzahl der Lernenden
 
-Total
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-40
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-40
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-20
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-70
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-70
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
-70
+###### Art. 12 Lerndokumentation
 
-60
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-270
+<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-70
+###### Art. 13 Bildungsbericht
 
-70
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-90
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
 
-80
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-310
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-40
+###### Art. 14 Leistungsdokumentation in der Berufsfachschule
 
-40
+Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellt ihr am Ende jedes Semesters ein Zeugnis aus.
 
-100
+###### Art. 15 Leistungsdokumentation in den überbetrieblichen Kursen
 
-20
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises der Kurse 3, 5, 8 und 9.
 
-20
+<sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die Berechnung der Erfahrungsnote.
 
-20
+# 8. Abschnitt: Qualifikationsverfahren
 
-20
+###### Art. 16 Zulassung
 
-80
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung absolviert hat:
 
-Total Berufskenntnisse
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Zahntechnikerin EFZ und des Zahntechnikers EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
-200
+###### Art. 17 Gegenstand
 
-200
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-200
+###### Art. 18 Umfang und Durchführung des Qualifikationsverfahrens mit Abschlussprüfung
 
-200
+<sup>1</sup>
 
-800
+Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-b. Allgemeinbildung
-c. Sport
+- a.
+  Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 32 Stunden. Dafür gilt Folgendes:
+  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+  - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
+  - 3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+  - 4.[^7] Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 40 Minuten mit den nachstehenden Gewichtungen:
 
-120
-40
+| Position | Handlungskompetenzbereiche | Gewichtung |
+|---|---|---|
+| 1 | Herstellen von abnehmbarem Zahnersatz | 40 % |
+| 2 | Herstellen von festsitzendem Zahnersatz | 40 % |
+| 3 | Organisieren des Arbeitsprozesses Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen | 10 % |
+| 4 | Fachgespräch | 10 % |
 
-120
-40
+- b.
+  Berufskenntnisse, im Umfang von 3 Stunden und 20 Minuten. Dafür gilt Folgendes:
+  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+  - 2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst die folgenden Handlungskompetenzbereiche in nachstehender Dauer und mit den nachstehenden Gewichtungen:
 
-120
-40
+| Position | Handlungskompetenzbereiche | Dauer | Gewichtung |
+|---|---|---|---|
+| 1 | Organisieren des Arbeitsprozesses Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen | 20 Min. | 10 % |
+| 2 | Organisieren des Arbeitsprozesses Herstellen von abnehmbarem Zahnersatz | 80 Min. | 40 % |
+| 3 | Organisieren des Arbeitsprozesses Herstellen von festsitzendem Zahnersatz | 80 Min. | 40 % |
+| 4 | Organisieren des Arbeitsprozesses Herstellen kieferorthopädischer Apparaturen und Schienen | 20 Min. | 10 % |
 
-120
-40
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-480
-160
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-Total Lektionen
+###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
 
-360
+<sup>1</sup>
 
-360
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-360
+- a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und
+- b. die Gesamtnote mindestens 4 beträgt.
 
-360
+<sup>2</sup>
 
-1440
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
 
-2 Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjah-
+- a. praktische Arbeit: 40 %;
+- b. Berufskenntnisse: 20 %;
+- c. Allgemeinbildung: 20 %;
+- d. Erfahrungsnote: 20 %.
 
-ren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den
-zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall
-gewährleistet sein.
+<sup>3</sup>
 
-4
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
+- a. Note für den Unterricht in den Berufskenntnissen: 50 %;
+- b. Note für die überbetrieblichen Kurse: 50 %.
 
-412.101.220.70
+<sup>4</sup> Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten.
 
-3 Für
+<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier benoteten Kompetenznachweise.
 
-den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20064 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+###### Art. 20 Wiederholungen
 
-4 Unterrichtssprache
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-ist die Landessprache des Schulortes. Die Kantone können
-neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
+<sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-ren Landessprache oder in Englisch ist empfohlen.
-Art. 8
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-Überbetriebliche Kurse
+###### Art. 21 Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
 
-1 Die überbetrieblichen Kurse umfassen 33 Tage zu 8 Stunden.
-2 Die Tage und die Inhalte sind wie folgt auf 9 Kurse aufgeteilt:
-Lehrjahr Kurse
+<sup>1</sup> Hat eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-Handlungskompetenz
+<sup>2</sup>
 
-Dauer
+Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie folgt gewichtet:
 
-1.
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %.
 
-Kurs 1
-Kurs 2
+# 9. Abschnitt: Ausweise und Titel
 
-3 Tage
-3 Tage
+###### Art. 22
 
-2.
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
 
-Kurs 3
-Kurs 4
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Zahntechnikerin EFZ» oder «Zahntechniker EFZ» zu führen.
 
-3.
+<sup>3</sup>
 
-Kurs 5
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-Teil-, Total- und Hybridprothesen herstellen
-Einzelzahn- und Brückengerüste auf Eigenbezahnung oder
-Implantaten herstellen
-Teil-, Total- und Hybridprothesen herstellen
-Einzelzahn- und Brückengerüste auf Eigenbezahnung oder
-Implantaten herstellen
-Einzelzahn- und Brückengerüste auf Eigenbezahnung oder
-Implantaten herstellen
-Einzelzahn- und Brückenversorgungen mit geeigneten
-Techniken und Materialien verblenden und individualisieren
-Teil-, Total- und Hybridprothesen herstellen
-Einzelzahn- und Brückengerüste auf Eigenbezahnung oder
-Implantaten herstellen
-Einzelzahn- und Brückenversorgungen mit geeigneten
-Techniken und Materialien verblenden und individualisieren
-Teil-, Total- und Hybridprothesen herstellen
-Kieferorthopädische Apparaturen und Schienen
-herstellen
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
-Kurs 6
-Kurs 7
+# 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-4.
+###### Art. 23 SchweizerischeKommission für Berufsentwicklung und Qualität für Zahntechnikerin EFZ und Zahntechniker EFZ
 
-Kurs 8
-Kurs 9
+<sup>1</sup>
 
-4 Tage
-3 Tage
-4 Tage
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürZahntechnikerin EFZ und Zahntechniker EFZ setzt sich zusammen aus:
 
-4 Tage
-4 Tage
+- a. drei Vertreterinnen oder Vertretern des Verbandes Swiss Dental Laboratories;
+- b. zwei Vertreterinnen oder Vertretern der Schweizerischen Zahntechniker-Vereinigung;
+- c. zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- d. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-4 Tage
-4 Tage
+<sup>2</sup>
 
-3 Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen
+Für die Zusammensetzung gilt überdies:
 
-Kurse stattfinden.
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.
 
-5. Abschnitt: Bildungsplan
-Art. 9
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan5 vor, der von der
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
+<sup>4</sup>
 
-4
+Sie hat insbesondere folgende Aufgaben:
 
-SR 412.101.241
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d.
+  Sie nimmt Stellung zu:
+  - 1. den Instrumenten für die Validierung von Bildungsleistungen,
+  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.
 
-5
+###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-412.101.220.70
+<sup>1</sup> Trägerin für die überbetrieblichen Kurse ist der Verband Swiss Dental Laboratories.
 
-Berufsbildung
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
 
-2 Der Bildungsplan hat folgenden Inhalt:
+<sup>3</sup> Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbetrieblichen Kurse.
 
-a.
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-Er enthält das Qualifikationsprofil; dieses besteht aus:
-1. dem Berufsbild,
-2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen,
-3. dem Anforderungsniveau des Berufes.
+# 11. Abschnitt: Schlussbestimmungen
 
-b.
+###### Art. 25 Aufhebung eines anderen Erlasses
 
-Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
+Die Verordnung des SBFI vom 30. November 2007[^9] über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
-c.
+###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
-Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+<sup>1</sup> Lernende, die ihre Bildung als Zahntechnikerin oder Zahntechniker vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.
 
-3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Zahntechnikerin oder Zahntechniker bis zum 31. Dezember 2023 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit
-Angabe der Bezugsquelle.
+<sup>3</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) kommen ab dem 1. Januar 2022 zur Anwendung.
 
-6. Abschnitt:
-Anforderungen an die Berufsbildnerinnen und Berufsbildner und
-Höchstzahl der Lernenden im Betrieb
-Art. 10
-
-Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
-
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner
-erfüllt, wer über eine der folgenden Qualifikationen verfügt:
-a.
-
-Zahntechnikerin EFZ oder Zahntechniker EFZ mit mindestens zwei Jahren
-beruflicher Praxis im Lehrgebiet;
-
-b.
-
-gelernte Zahntechnikerin oder gelernter Zahntechniker mit mindestens zwei
-Jahren beruflicher Praxis im Lehrgebiet;
-
-c.
-
-einschlägiger Abschluss der höheren Berufsbildung;
-
-d.
-
-einschlägiger Hochschulabschluss mit mindestens zwei Jahren beruflicher
-Praxis im Lehrgebiet.
-
-Art. 11
-
-Höchstzahl der Lernenden
-
-1 Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder
-
-zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
-2 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei
-
-Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-5
-
-6
-
-Der Bildungsplan ist zu finden auf der Internetseite des SBFI über das Berufsverzeichnis
-unter www.bvz.admin.ch > Berufe von A–Z.
-
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
-
-412.101.220.70
-
-3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
-
-sches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
-4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
-
-lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
-
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-7. Abschnitt:
-Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
-Art. 12
-
-Lerndokumentation
-
-1 Die lernende Person führt während der Bildung in beruflicher Praxis eine Lern-
-
-dokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit
-den zu erwerbenden Handlungskompetenzen festhält.
-2 Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin
-
-oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden
-Person.
-Art. 13
-
-Bildungsbericht
-
-1 Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
-
-Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
-sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
-die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
-oder er bespricht den Bildungsbericht mit der lernenden Person.
-2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
-
-wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
-Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
-3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
-
-Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-4 Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der
-
-Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies
-den Vertragsparteien und der kantonalen Behörde schriftlich mit.
-Art. 14
-
-Leistungsdokumentation in der Berufsfachschule
-
-Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den
-unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und
-stellt ihr am Ende jedes Semesters ein Zeugnis aus.
-
-7
-
-412.101.220.70
-Art. 15
-
-Berufsbildung
-
-Leistungsdokumentation in den überbetrieblichen Kursen
-
-1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
-
-nenden in Form je eines Kompetenznachweises der Kurse 3, 5, 8 und 9.
-2 Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die
-
-Berechnung der Erfahrungsnote.
-
-8. Abschnitt: Qualifikationsverfahren
-Art. 16
-
-Zulassung
-
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-absolviert hat:
-a.
-
-nach den Bestimmungen dieser Verordnung;
-
-b.
-
-in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
-Zahntechnikerin EFZ und des Zahntechnikers EFZ erworben hat, und
-3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
-
-Art. 17
-
-Gegenstand
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 18
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
-
-tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
-a.
-
-8
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
-32 Stunden. Dafür gilt Folgendes:
-1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
-3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-4. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 40 Minuten mit
-den nachstehenden Gewichtungen:
-
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
-
-b.
-
-Position
-
-Handlungskompetenzbereiche
-
-1
-2
-3
-4
-
-Herstellen von abnehmbarem Zahnersatz
-Herstellen von festsitzendem Zahnersatz
-Organisieren des Arbeitsprozesses (Fachgespräch)
-Durchführen von Nachsorgearbeiten, Serviceleistungen,
-Reparaturen und Erweiterungen
-
-Gewichtung
-
-40 %
-40 %
-10 %
-10 %
-
-Berufskenntnisse, im Umfang von 3 Stunden und 20 Minuten. Dafür gilt
-Folgendes:
-1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst die folgenden Handlungskompetenzbereiche in nachstehender Dauer und mit
-den nachstehenden Gewichtungen:
-Position
-
-Handlungskompetenzbereiche
-
-1
-
-Organisieren des Arbeitsprozesses
-Durchführen von Nachsorgearbeiten, Serviceleistungen, Reparaturen und Erweiterungen
-Organisieren des Arbeitsprozesses
-Herstellen von abnehmbarem Zahnersatz
-Organisieren des Arbeitsprozesses
-Herstellen von festsitzendem Zahnersatz
-Organisieren des Arbeitsprozesses
-Herstellen kieferorthopädischer Apparaturen
-und Schienen
-
-2
-3
-4
-
-c.
-
-412.101.220.70
-
-Dauer Gewichtung
-
-20 Min.
-
-10 %
-
-80 Min.
-
-40 %
-
-80 Min.
-
-40 %
-
-20 Min.
-
-10 %
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20066 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-Art. 19
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
-bewertet wird; und
-
-b.
-
-die Gesamtnote mindestens 4 beträgt.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
-
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
-der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
-
-6
-
-SR 412.101.241
-
-9
-
-412.101.220.70
-
-Berufsbildung
-
-a.
-
-praktische Arbeit: 40 %;
-
-b.
-
-Berufskenntnisse: 20 %;
-
-c.
-
-Allgemeinbildung: 20 %;
-
-d.
-
-Erfahrungsnote: 20 %.
-
-3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
-
-der folgenden Noten mit nachstehender Gewichtung:
-a.
-
-Note für den Unterricht in den Berufskenntnissen: 50 %;
-
-b.
-
-Note für die überbetrieblichen Kurse: 50 %.
-
-4 Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder
-
-halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten.
-5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
-
-gerundete Mittel aus der Summe der vier benoteten Kompetenznachweise.
-Art. 20
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
-
-zu wiederholen.
-3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
-
-kenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht
-in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen
-für die Berechnung der Erfahrungsnote nur die neuen Noten.
-4 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
-
-wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 21
-
-Qualifikationen ausserhalb eines geregelten Bildungsganges
-(Spezialfall)
-
-1 Hat
-
-eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-
-2 Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten
-
-wie folgt gewichtet:
-
-10
-
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
-
-412.101.220.70
-
-9. Abschnitt: Ausweise und Titel
-Art. 22
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
-2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Zahntechnike-
-
-rin EFZ» oder «Zahntechniker EFZ» zu führen.
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
-
-10. Abschnitt: Qualitätsentwicklung und Organisation
-Art. 23
-
-Schweizerische Kommission für Berufsentwicklung und Qualität
-für Zahntechnikerin EFZ und Zahntechniker EFZ
-
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Zahntechnikerin EFZ und Zahntechniker EFZ setzt sich zusammen aus:
-
-a.
-
-drei Vertreterinnen oder Vertretern des Verbandes Swiss Dental Laboratories;
-
-b.
-
-zwei Vertreterinnen oder Vertretern der Schweizerischen ZahntechnikerVereinigung;
-
-c.
-
-zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-d.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-
-2 Für die Zusammensetzung gilt überdies:
-
-a.
-
-Eine paritätische Vertretung beider Geschlechter ist anzustreben.
-
-b.
-
-Die Sprachregionen müssen gebührend vertreten sein.
-
-3 Die Kommission konstituiert sich selbst.
-4 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf
-Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
-
-b.
-
-Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI
-die entsprechende Änderung zu beantragen.
-11
-
-412.101.220.70
-
-Berufsbildung
-
-c.
-
-Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf
-Anpassung des Bildungsplans.
-
-d.
-
-Sie nimmt Stellung zu:
-1. den Instrumenten für die Validierung von Bildungsleistungen,
-2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen
-Grundbildung sowie zur Förderung der Qualität, insbesondere zu
-den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.
-
-Art. 24
-
-Trägerschaft und Organisation der überbetrieblichen Kurse
-
-1 Trägerin für die überbetrieblichen Kurse ist der Verband Swiss Dental Laborato-
-
-ries.
-2 Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwir-
-
-kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
-übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-3 Sie regeln mit der Trägerschaft die Organisation und die Durchführung der überbe-
-
-trieblichen Kurse.
-4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des SBFI vom 30. November 20077 über die berufliche Grundbildung Zahntechnikerin/Zahntechniker mit eidgenössischem Fähigkeitszeugnis (EFZ)
-wird aufgehoben.
-Art. 26
-
-Übergangsbestimmungen und erstmalige Anwendung einzelner
-Bestimmungen
-
-1 Lernende, die ihre Bildung als Zahntechnikerin oder Zahntechniker vor dem In-
-
-krafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht
-ab, längstens jedoch bis zum 31. Dezember 2023.
-2 Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Zahn-
-
-technikerin oder Zahntechniker bis zum 31. Dezember 2023 wiederholen, werden
-nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach
-neuem Recht beurteilt.
-3 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22)
-kommen ab dem 1. Januar 2022 zur Anwendung.
-7
-
-12
-
-[AS 2008 105]
-
-Berufliche Grundbildung Zahntechnikerin/Zahntechniker mit EFZ.
-V des SBFI
-
-Art. 27
-
-412.101.220.70
-
-Inkrafttreten
+###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-13
-
-412.101.220.70
-
-14
-
-Berufsbildung
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: SR 412.101.241
+[^5]: Der Bildungsplan vom 17. Okt. 2017 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 12. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 165).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 12. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 165).
+[^8]: SR 412.101.241
+[^9]: [AS 2008 105]
