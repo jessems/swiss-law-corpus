@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/126760/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/126763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 1
 
@@ -53,6 +53,19 @@ f. Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer info
 g. Zusammenarbeit mit den Aus- und Weiterbildungsinstitutionen aller
 Stufen sowie mit den Lehrbetrieben und den Organisationen der
 Arbeitswelt.
+Besondere
+Aufträge
+
+§ 3 a.7 1 Das Amt kann im Bereich der Berufs-, Studien- und Laufbahnberatung und der beruflichen Eingliederung gegen Erstattung der
+vollen Kosten mittels Leistungsvereinbarung besondere Aufträge von
+Stellen übernehmen, die selber öffentliche Aufgaben wahrnehmen.
+2 Auftraggebende Stellen können insbesondere sein:
+a. Gemeinden,
+b. die Sozialversicherungsanstalt,
+c. Regionale Arbeitsvermittlungszentren,
+d. Kinder- und Jugendpsychiatrische Dienste, Spitäler und andere Einrichtungen des Gesundheitswesens,
+e. beitragsberechtigte Kinder- und Jugendheime.
+
 Leistungsvereinbarung
 
 § 4. 1 Das Amt schliesst Leistungsvereinbarungen gemäss § 35
@@ -76,19 +89,6 @@ Abrechnung
 entfallenden Beiträge für das Folgejahr bis 30. Juni mit.
 2 Die Gemeinde leistet Akontozahlungen im Umfang von je 50%
 des Beitrags gemäss Abs. 1 bis 31. Januar und bis 31. Juli.
-3 Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das Statistische Amt per 31. Dezember des
-Vorjahres erhoben hat.
-
-Kostenanteil
-
-§ 7. 1 Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über den Kostenanteil an die Stadt
-Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5
-sinngemäss.6
-2 Das Amt teilt der Stadt Zürich den voraussichtlichen Kostenanteil
-für das Folgejahr bis 30. Juni mit.
-3 Es leistet für das laufende Jahr eine Akontozahlung in der Höhe
-des im Vorjahr mitgeteilten Kostenanteils bis 30. Juni und erstellt die
-Abrechnung bis zum 30. Juni des Folgejahres.
 
 2
 
@@ -96,6 +96,18 @@ Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 413.319
 
+3 Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das Statistische Amt per 31. Dezember des
+Vorjahres erhoben hat.
+
+§ 7. 1 Das Amt entscheidet im Rahmen der Ausgabenkompeten- Kostenanteil
+zen des Regierungsrates endgültig über den Kostenanteil an die Stadt
+Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5
+sinngemäss.6
+2 Das Amt teilt der Stadt Zürich den voraussichtlichen Kostenanteil
+für das Folgejahr bis 30. Juni mit.
+3 Es leistet für das laufende Jahr eine Akontozahlung in der Höhe
+des im Vorjahr mitgeteilten Kostenanteils bis 30. Juni und erstellt die
+Abrechnung bis zum 30. Juni des Folgejahres.
 § 8. 1 Das Amt entscheidet im Rahmen seiner Ausgabenkompe- Subventionen
 tenzen über die Ausrichtung von Subventionen gestützt auf § 37 Abs. 1
 lit. d EG BBG im Bereich der Berufs-, Studien- und Laufbahnberatung.
@@ -117,6 +129,15 @@ schluss auf Sekundarstufe II,
 b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
 c. Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür ein
 Stipendium eines Kantons bezogen haben,
+
+1. 4. 19 - 104
+
+3
+
+413.319
+
+Berufs-, Studien- und Laufbahnberatung (V BSLB)
+
 d. Personen, bei denen die Stipendienstelle des Kantons oder eines
 öffentlichen Organs zur Prüfung ihres Stipendiengesuchs die Abklärung verlangt.
 2 Abweichend von Abs. 1 werden Gebühren erhoben von:
@@ -126,18 +147,12 @@ b. Personen gemäss Abs. 1 lit. c, wenn sie eine Ausbildung auf der
 Tertiärstufe abgeschlossen haben.
 3 Beruft sich eine Person auf Abs. 1 lit. b–d, weist sie nach, dass
 die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
-§ 11. Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebüh- Gebührenhöhe
-ren gemäss dem Anhang zu dieser Verordnung.
+Gebührenhöhe
 
-1. 7. 18 - 101
+§ 11. Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu dieser Verordnung.
 
-3
-
-413.319
 Weitere
 Bestimmungen
-
-Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
 § 12. 1 Die Stellen der Berufs-, Studien- und Laufbahnberatung
 weisen Personen, die Leistungen in Anspruch nehmen, auf die Gebührenpflicht hin.
@@ -160,6 +175,8 @@ Inkrafttreten: 1. März 2014.
 Kraft seit 1. März 2014.
 6 Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In
 Kraft seit 1. Juni 2018.
+7 Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30).
+In Kraft seit 1. Februar 2019.
 2
 
 4
@@ -180,7 +197,7 @@ pro Stunde
 b. Veranstaltungen (§ 9 Abs. 1 lit. b):
 Pro Veranstaltungsstunde pro Person
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 Fr. 80
 Fr. 170
