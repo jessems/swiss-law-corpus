@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/121147/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/121154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Seesaibling
 1. Januar bis 30. April
 Felchen (alle Rassen) 20. November bis 31. Dezember
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 Schonzeiten
 
@@ -148,7 +148,7 @@ Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom
 vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
 Gemäss Art. 53 Abs. 1 und 2 Bst. c der Binnenschifffahrtsverordnung3 dürfen Schiffe, die mit der Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 3
 
@@ -257,7 +257,7 @@ Sachbearbeiter der Konkordatskantone besonders geregelt.
 4 Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und
 gehoben werden.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 5
 
@@ -305,13 +305,15 @@ LS 923.72.
 UVEK genehmigt worden.
 5 Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar
 2009.
-6 Fassung gemäss B vom 16. Juni 2017 (OS 72, 521: ABl 2017-09-08). In Kraft
+6 Fassung gemäss B vom 16. Juni 2017 (OS 72, 521; ABl 2017-09-08). In Kraft
 seit 1. Januar 2018.
+7 Fassung gemäss B vom 14. Juni 2018 (OS 74, 88; ABl 2018-11-23). In Kraft seit
+1. Februar 2019.
 2
 
 6
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 A) Netzsperrgebiet Stadt Zürich
 
@@ -383,7 +385,8 @@ erlaubt
 
 20. 11.–31. 12.
 
-* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasserpumpwerk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg.
+* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Wädenswil–Hafen Männedorf und der Linie Seewasserpumpwerk
+Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg.7
 
 erlaubt
 
@@ -398,7 +401,7 @@ Anhang III
 
 923.721 Fischerei im Zürichsee und Obersee – Ausführungsbestimmungen
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 50 m
 
