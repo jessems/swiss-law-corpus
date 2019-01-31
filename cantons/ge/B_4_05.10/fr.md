@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/169818/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/169819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -29,10 +29,10 @@ Art. 1 Départements
 a) présidentiel;
 b) finances et ressources humaines;
 c) instruction publique, formation et jeunesse; (1)
-d) sécurité;
+d) sécurité, emploi et santé;(5)
 e) territoire;
 f) infrastructures;
-g) emploi et santé;
+g) développement économique;(5)
 h) cohésion sociale.
 2 La chancellerie d’Etat est placée sous l’autorité du département présidentiel .
 Art. 2 Présidentiel (PRE)
@@ -75,7 +75,17 @@ d) la direction générale de l’office du personnel de l’Etat, qui comprend 
 1° la direction administration et finances,
 2° la direction du développement des ressources humaines;
 e) l’office cantonal de la statistique;
-f) le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques.
+f) le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques;
+g) l’office cantonal des poursuites, qui comprend :
+1° la direction de la préexécution,
+2° la direction des saisies et séquestres,
+3° la direction des caisses et services généraux,
+4° la direction financière et du contrôle interne,
+5° la direction juridique et de la formation; (5)
+h) l’office cantonal des faillites, qui comprend :
+1° la direction de l’exécution forcée I,
+2° la direction de l’exécution forcée II,
+3° la direction administration, finances et logistique. (5)
 2 L'organisme suivant est rattaché administrativement au département, soit pour lui au secrétariat général :
 – le service d'audit interne de l'Etat de Genève.
 3 Les organismes suivants sont placés sous la surveillance du département :
@@ -96,6 +106,7 @@ a) le secrétariat général, qui comprend :
 5° la direction de la logistique,
 6° la direction de l'organisation et de la sécurité de l'information,
 7° la direction des affaires juridiques;
+
 b) le service de médiation scolaire;
 c) le service de l’enseignement privé;
 d) le service de la recherche en éducation;
@@ -107,7 +118,6 @@ g) la direction générale de l'office de l'enfance et de la jeunesse, qui compr
 – le service dentaire scolaire,
 2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
 – le service de protection des mineurs,
-
 3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
 – le secrétariat à la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
@@ -140,16 +150,14 @@ c) l'Institut de hautes études internationales et du développement (IHEID);
 d) les institutions et écoles accréditées chargées de l'enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre;
 e) la Fondation officielle de la jeunesse;
 f) la Fondation en faveur de la formation professionnelle et continue.
-Art. 5 Sécurité (DS)
-1 Le département de la sécurité comprend :
+Art. 5 (5) Sécurité, emploi et santé (DSES)
+1 Le département de la sécurité, de l’emploi et de la santé comprend :
 a) le secrétariat général, qui comprend :
-1° la direction des finances,
-2° la direction des ressources humaines,
-3° la direction du contrôle interne,
-4° la direction de l’organisation, de la sécurité de l'information et de la logistique,
-5° la direction juridique,
-6° la direction administrative,
-7° la cellule communication;
+1° les ressources humaines,
+2° les finances,
+3° l'organisation et la sécurité de l'information,
+4° le contrôle interne,
+5° la logistique et les archives;
 b) le corps de police, qui comprend :
 1° police-secours,
 2° la police judiciaire,
@@ -188,18 +196,29 @@ e) l'office cantonal de la protection de la population et des affaires militaire
 4° le centre de la logistique civile et militaire,
 5° l'état-major cantonal de conduite,
 6° le centre d'analyse des risques;
-f) la direction générale du développement économique, de la recherche et de l'innovation; (2)
-g) la direction générale de l’intérieur, qui comprend :
-– le service de surveillance des communes. (2)
+f) l’office cantonal de l’emploi, qui comprend :
+1° le service de l’office régional de placement,
+2° le service des mesures pour l’emploi,
+3° le service des employeurs,
+4° le service des emplois de solidarité;
+g) l’office cantonal de l’inspection et des relations du travail, qui comprend :
+1° le service de la main-d’œuvre étrangère,
+2° le service de l’inspection du travail,
+3° le service de police du commerce et de lutte contre le travail au noir,
+4° le registre du commerce;
+h) la direction générale de la santé, qui comprend :
+1° le service de la consommation et des affaires vétérinaires,
+2° le service du pharmacien cantonal,
+3° le service du médecin cantonal;
+4° le service de la planification et du réseau de soins.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les offices communaux de l'état civil;
+
 b) le corps de musique officiel de Landwehr;
-c) Palexpo SA;(2)
-d) les Ports Francs et Entrepôts de Genève SA; (2)
-e) la Fondation Genève Tourisme & Congrès; (2)
-f) l’Office pour la promotion de l’industrie et des technologies (OPI); (2)
-g) la Fondation d’aide aux entreprises (FAE); (2)
-h) la Fondation Eclosion.(3)
+c) la caisse cantonale genevoise de chômage;
+d) les établissements médico-sociaux (EMS);
+e) l’Institution de maintien, d’aide et de soins à domicile (IMAD);
+f) les établissements publics médicaux (HUG).
 Art. 6 Territoire (DT)
 1 Le département du territoire comprend :
 a) le secrétariat général, qui comprend :
@@ -211,7 +230,6 @@ a) le secrétariat général, qui comprend :
 6° la direction générale du projet Praille-Acacias-Vernets (PAV),
 7° la direction de l’information du territoire,
 8° le service cantonal du développement durable;
-
 b) l'office de l'urbanisme, qui comprend :
 1° la direction de la planification cantonale, (3)
 2° la direction du développement urbain,
@@ -295,46 +313,26 @@ f) l’office cantonal des systèmes d’information et du numérique, qui compr
 a) les Transports publics genevois (TPG);
 b) la Compagnie générale de navigation sur le Lac Léman (CGN);
 c) la Fondation des parkings (FP);
-d) l’Aéroport international de Genève.(2)
-Art. 8 Emploi et santé (DES)
-1 Le département de l’emploi et de la santé comprend :
-a) le secrétariat général, qui comprend :
-1° les ressources humaines,
-2° les finances,
-3° l'organisation et la sécurité de l'information,
-4° le contrôle interne,
-5° la logistique et les archives;
-b) l’office cantonal de l’emploi, qui comprend :
-1° le service de l’office régional de placement,
-2° le service des mesures pour l’emploi,
-3° le service des employeurs,
-4° le service des emplois de solidarité;
-c) la direction générale de la santé, qui comprend :
-1° le service de la consommation et des affaires vétérinaires,
 
-2° le service du pharmacien cantonal,
-3° le service du médecin cantonal,
-4° le service de la planification et du réseau de soins; (3)
-d) l’office cantonal des poursuites, qui comprend :
-1° la direction de la préexécution,
-2° la direction des saisies et séquestres,
-3° la direction des caisses et services généraux,
-4° la direction financière et du contrôle interne,
-5° la direction juridique et de la formation; (3)
-e) l’office cantonal des faillites, qui comprend :
-1° la direction de l’exécution forcée I,
-2° la direction de l’exécution forcée II,
-3° la direction administration, finances et logistique; (3)
-f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
-1° le service de la main-d’œuvre étrangère,
-2° le service de l’inspection du travail,
-3° le service de police du commerce et de lutte contre le travail au noir,
-4° le registre du commerce.(3)
+d) l’Aéroport international de Genève.(2)
+Art. 8 (5) Développement économique (DDE)
+1 Le département du développement économique comprend :
+a) le secrétariat général, qui comprend :
+1° la direction des finances,
+2° la direction des ressources humaines,
+3° la direction du contrôle interne,
+4° la direction de l’organisation, de la sécurité de l'information et de la logistique,
+5° la direction juridique,
+6° la direction administrative,
+7° la cellule communication;
+b) la direction générale du développement économique, de la recherche et de l'innovation.
 2 Les organismes suivants sont placés sous la surveillance du département :
-a) la caisse cantonale genevoise de chômage;
-b) les établissements médico-sociaux (EMS);
-c) l’Institution de maintien, d’aide et de soins à domicile (IMAD);
-d) les établissements publics médicaux (HUG).
+a) Palexpo SA;
+b) les Ports Francs et Entrepôts de Genève SA;
+c) la Fondation Genève Tourisme & Congrès;
+d) l’Office pour la promotion de l’industrie et des technologies (OPI);
+e) la Fondation d’aide aux entreprises (FAE);
+f) la Fondation Eclosion.
 Art. 9 Cohésion sociale (DCS)
 1 Le département de la cohésion sociale comprend :
 a) le secrétariat général, qui comprend :
@@ -351,7 +349,8 @@ b) l'office de l'action, de l'insertion et de l'intégration sociales, qui compr
 4° le service de protection de l’adulte,
 5° le service des bourses et prêts d’études,
 6° le bureau de l'intégration des étrangers; (4)
-c) l’office cantonal de la culture et du sport. (3)
+c) l’office cantonal de la culture et du sport; (3)
+d) le service de surveillance des communes. (5)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assurance-invalidité, allocations pour perte de gain; service cantonal d’allocations
@@ -422,6 +421,10 @@ Entrée en vigueur
 
 01.01.2019
 
+23.01.2019
+
+01.02.2019
+
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
 2. n. : 5/1f, 5/1g, 5/2c, 5/2d, 5/2e, 5/2f, 5/2g, 7/2d;
@@ -432,3 +435,4 @@ a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
 4. n. : 9/1b 6°;
 n.t. : 9/1b phr. 1, 9/2g;
 a. : 9/1d
+5. n. : 3/1g, 3/1h; n.t. : 1/1d, 1/1g, 5, 8, 9/1d
