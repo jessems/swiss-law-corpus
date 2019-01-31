@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/114320/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/114326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’Université (OUni)
-du 12.09.2012 (état au 01.02.2018)
+du 12.09.2012 (état au 01.02.2019)
 
 vu les articles 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a, 65b,
 67, 68, 78a et 81 de la loi du 5 septembre 1996 sur l’Université (LUni)1), *
@@ -535,8 +535,7 @@ Lors de l’attribution des places d’études restantes, les personnes ayant ob
 4
 
 Les places d’études visées à l’alinéa 2 ainsi que d’éventuelles places encore
-disponibles sont attribuées conformément aux directives de la direction de
-l’Université.
+disponibles sont attribuées conformément au règlement de la direction de l’Université. *
 
 2.5 Doctorat
 Art. 30
@@ -554,7 +553,10 @@ Art. 31
 Admission
 1
 Toute personne souhaitant être admise en tant que doctorant ou doctorante
-doit posséder un master universitaire ou un diplôme universitaire équivalent.
+doit posséder un master universitaire ou un titre équivalent. *
+1a
+
+La direction de l’Université règle par voie de règlement les modalités d'application concernant l’équivalence des titres. *
 2
 
 Les règlements de promotion fixent les modalités concernant les conditions
@@ -578,20 +580,22 @@ b
 c
 d
 e
-f
 
 les objectifs des études et les conditions d’admission,
 la structure des études,
 le conseil aux études,
 les examens,
 la reconnaissance de résultats obtenus dans d’autres parcours d’études,
-les exigences pour l’octroi des diplômes de bachelor et master et du doctorat.
-3
-La Direction de l’instruction publique approuve ces règlements.
 
 436.111.1
 
 12
+
+f
+
+les exigences pour l’octroi des diplômes de bachelor et master et du doctorat.
+3
+La Direction de l’instruction publique approuve ces règlements.
 
 2.7 Durée des études, prolongation et congé
 Art. 34
@@ -613,11 +617,10 @@ Prolongation de la durée des études pour de justes motifs
 1
 Si de justes motifs l’exigent, la durée des études doit être prolongée dans une
 mesure adéquate. Sont notamment considérés comme de justes motifs une
-maladie, une grossesse, la garde d’enfants, les stages liés à la formation et ne
-s’inscrivant pas dans le programme d’études, les séjours d’études dans une
-autre région ou un autre pays, les cours de langue pour allophones, le service
-militaire ou le service civil, un engagement bénévole interne à l’Université ou
-une activité lucrative.
+maladie, une grossesse, des charges familiales, les stages liés à la formation
+et ne s’inscrivant pas dans le programme d’études, les séjours d’études dans
+une autre région ou un autre pays, les cours de langue pour allophones, le ser vice militaire ou le service civil, un engagement bénévole interne à l’Université
+ou une activité lucrative. *
 2
 
 La direction de l’Université fixe les modalités de détail par voie de règlement.
@@ -625,16 +628,16 @@ La direction de l’Université fixe les modalités de détail par voie de règl
 Art. 36
 Congé
 1
-Les étudiants et les étudiantes peuvent bénéficier d’un congé en cas de maladie, de grossesse, de garde d’enfants, de stage lié à la formation et ne s’inscrivant pas dans le programme d’études, de séjour d’études dans une autre région ou un autre pays n’entrant pas dans le cadre de programmes d’échange
-de l’Université, de service militaire ou de service civil pour le semestre concerné.
-2
-
-La durée du congé ne peut excéder deux semestres au sein d’une même filière d’études.
+Les étudiants et les étudiantes peuvent bénéficier d’un congé en cas de maladie, de grossesse, de charges familiales, de stage lié à la formation et ne s’inscrivant pas dans le programme d’études, de séjour d’études dans une autre région ou un autre pays n’entrant pas dans le cadre de programmes d’échange
+de l’Université, de service militaire ou de service civil pour le semestre concerné. *
 
 13
 
 436.111.1
 
+2
+
+La durée du congé ne peut excéder deux semestres au sein d’une même filière d’études.
 3
 
 Les personnes en congé ne peuvent prétendre à aucune prestation de l’Université, notamment suivre des cours ou se présenter à des contrôles de
@@ -686,16 +689,16 @@ les habilitant à s'inscrire à une filière d'études menant au bachelor. *
 Les personnes qui étudient pendant plus de douze semestres sans obtenir de
 diplôme s’acquittent d’une taxe universitaire de 1500 francs pour le treizième
 semestre. Le montant de la taxe double à chaque semestre supplémentaire.
-3
-
-Dans des cas de rigueur, la direction de l’Université peut exempter totalement
-ou partiellement les personnes concernées du paiement de la taxe universitaire
-visée à l’alinéa 2.
 
 436.111.1
 
 14
 
+3
+
+Dans des cas de rigueur, la direction de l’Université peut exempter totalement
+ou partiellement les personnes concernées du paiement de la taxe universitaire
+visée à l’alinéa 2.
 Art. 40
 Taxe semestrielle
 1
@@ -745,16 +748,16 @@ d’études.
 4
 
 En cas d’abandon des études, les taxes ne sont généralement pas remboursées. Le doyen ou la doyenne statue sur les dérogations.
-5
-
-Les facultés et les autres unités administratives compétentes fixent dans leurs
-règlements d’études les modalités de perception et de remboursement des
-taxes d’examen.
 
 15
 
 436.111.1
 
+5
+
+Les facultés et les autres unités administratives compétentes fixent dans leurs
+règlements d’études les modalités de perception et de remboursement des
+taxes d’examen.
 Art. 44
 Doctorants et doctorantes
 1
@@ -796,20 +799,20 @@ Il y a infraction au principe d’intégrité de la science lorsque des étudian
 des étudiantes
 a
 b
-c
 
 utilisent les résultats de recherche de tiers sans en citer la source et les
 font passer ainsi pour les leurs;
 falsifient des résultats de recherche en présentant intentionnellement de
 manière erronée le processus de recherche ou
-contreviennent d’une autre manière aux règles de bonne pratique scientifique.
 
 436.111.1
 
 16
 
-3
+c
 
+contreviennent d’une autre manière aux règles de bonne pratique scientifique.
+3
 En cas d’infraction mineure au règlement disciplinaire ou contre le principe
 d’intégrité de la science, le doyen ou la doyenne de la faculté concernée peut
 donner un avertissement à la personne fautive.
@@ -856,25 +859,27 @@ Le corps enseignant comprend
 a
 b
 c
-d
-e
 
 les professeurs et les professeures ordinaires,
 les professeurs et les professeures extraordinaires,
 les enseignants et les enseignantes à titre principal,
-les professeurs assistants et les professeures assistantes avec prétitularisation conditionnelle,
-les professeurs assistants et les professeures assistantes,
 
 17
-f
-g
-h
 
 436.111.1
-les chargés et les chargées de cours,
-les enseignants et les enseignantes invités,
-les chefs et les cheffes de clinique I.
 
+d
+
+les professeurs assistants et les professeures assistantes avec prétitularisation conditionnelle,
+e
+les professeurs assistants et les professeures assistantes,
+e1 * les enseignants assistants et les enseignantes assistantes avec prétitularisation conditionnelle,
+f
+les chargés et les chargées de cours,
+g
+les enseignants et les enseignantes invités,
+h
+les chefs et les cheffes de clinique I.
 Art. 50
 Assistants et assistantes
 1
@@ -882,20 +887,23 @@ Les assistants et les assistantes se répartissent en
 a
 b
 c
-d
-e
-f
+d*
+e*
 
 maîtres assistants et maîtres assistantes,
 chefs et cheffes de clinique II,
 assistants et assistantes scientifiques ayant effectué une thèse,
-assistants et assistantes scientifiques,
-médecins assistants et médecins assistantes,
+…
+médecins assistants et médecins assistantes de la médecine
+humaine/dentaire,
+e1 * médecins assistants et médecins assistantes de la médecine vétérinaire,
+e2 * assistants et assistantes scientifiques,
+f
 assistants et assistantes auxiliaires.
 2
 Les chefs et les cheffes de clinique ainsi que les médecins assistants et les
-médecins assistantes entrent dans le champ d’application de la présente ordonnance pour autant qu’ils ne soient pas soumis à la législation sur les soins
-hospitaliers.
+médecins assistantes de la médecine humaine/dentaire entrent dans le champ
+d’application de la présente ordonnance pour autant qu’ils ne soient pas soumis à la législation sur les soins hospitaliers. *
 
 3.2 Dispositions générales
 Art. 51
@@ -913,34 +921,29 @@ La direction de l’Université définit les modalités d’engagement par voie 
 4
 
 La législation cantonale sur le personnel est applicable si la présente ordonnance ne fixe pas de dispositions particulières en la matière.
-Art. 51a * Rapports de travail relevant de la recherche et de l’enseignement
-1
-L’article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
-(LPers)1) n’est pas applicable aux rapports de travail relevant de la recherche et
-de l’enseignement.
-
-1)
-
-RSB 153.01
 
 436.111.1
 
 18
 
+Art. 51a * Rapports de travail relevant de la recherche et de l’enseignement
+1
+L’article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
+(LPers)1) n’est pas applicable aux rapports de travail relevant de la recherche et
+de l’enseignement.
 2
 
 Les personnes engagées pour une durée déterminée à l’Université depuis
 plus de cinq ans sans interruption ont droit aux rentes particulières prévues à
 l’article 33 LPers en cas de résiliation non fautive de leurs rapports de travail.
-Les professeurs assistants et les professeures assistantes, les chargés et les
-chargées de cours, les assistants et les assistantes ainsi que les doctorants et
-les doctorantes ne sont pas concernés. Les articles 33 à 35 LPers s’appliquent
-par analogie.
+Les professeurs assistants et les professeures assistantes avec ou sans prétitularisation conditionnelle, les enseignants assistants et les enseignantes assistantes avec prétitularisation conditionnelle, les chargés et les chargées de
+cours, les assistants et les assistantes ainsi que les doctorants et les doctorantes ne sont pas concernés. Les articles 33 à 35 LPers s’appliquent par ana logie. *
 3
 
 La durée des engagements en tant que professeur assistant ou professeure
-assistante, chargé ou chargée de cours, assistant ou assistante ou doctorant
-ou doctorante n’entre pas dans le calcul de la durée d’engagement visée à l’alinéa 2.
+assistante avec ou sans prétitularisation conditionnelle, enseignant assistant
+ou enseignante assistante avec prétitularisation conditionnelle, chargé ou chargée de cours, assistant ou assistante ou doctorant ou doctorante n’entre pas
+dans le calcul de la durée d’engagement visée à l’alinéa 2. *
 4
 
 La fin de rapports de travail à durée déterminée causée par l’expiration du
@@ -951,7 +954,9 @@ sens de l’alinéa 2.
 Si aucun nouveau contrat de travail n’est conclu après la fin de rapports de
 travail à durée déterminée au sens de l’alinéa 2, le supérieur ou la supérieure
 hiérarchique doit en informer le collaborateur ou la collaboratrice concernée au
-moins trois mois avant la fin du contrat. En cas de manquement à cette obligation, les rapports de travail sont prolongés de trois mois. *
+moins trois mois avant la fin du contrat. Si l’annonce intervient plus tard, les
+rapports de travail s'achèvent à la fin du troisième mois suivant cette annonce
+mais au plus tard trois mois après la date de fin d’engagement convenue initia lement. *
 6
 
 L’Université indemnise l’institution de prévoyance compétente pour les prestations et la charge administrative supplémentaires ainsi que les pertes de recettes résultant des droits à des rentes particulières visés à l’alinéa 2.
@@ -960,6 +965,14 @@ Contrat d’engagement et traitement
 1
 Au moment de l’engagement, la direction de l’Université détermine le traitement de départ du collaborateur ou de la collaboratrice ainsi que ses tâches et
 ses responsabilités.
+1)
+
+RSB 153.01
+
+19
+
+436.111.1
+
 2
 
 Dans des cas motivés, elle peut fixer un traitement forfaitaire unique en lieu et
@@ -977,11 +990,6 @@ Vacances et solde horaire
 1
 Le corps enseignant prend en principe ses vacances en dehors des périodes
 de cours.
-
-19
-
-436.111.1
-
 2
 
 Le recteur ou la rectrice statue sur les demandes exceptionnelles des
@@ -1007,6 +1015,27 @@ prévoyance reconnue par la LPP.
 3
 
 Les médecins peuvent s’assurer auprès de l’Association suisse des médecins-assistants et chefs de clinique.
+4
+
+a
+b
+c
+
+1)
+2)
+
+Ils doivent s’affilier à la Caisse de pension bernoise *
+au bout de dix années d'engagement;
+lorsqu'ils prennent en charge une fonction de direction;
+lorsqu'ils sont engagés en tant qu'enseignant ou enseignante.
+
+RSB 153.011.1
+RS 831.40
+
+436.111.1
+
+20
+
 Art. 55
 Assurance d’indemnités journalières en cas de maladie
 1
@@ -1022,17 +1051,6 @@ Résiliation en cas de suppression des contributions de tiers
 S’agissant des engagements relevant de la recherche et de l’enseignement
 conclus pour une durée déterminée et financés par des contributions de tiers,
 la suppression de ces fonds constitue un motif pertinent de résiliation des rapports de travail au sens de la législation sur le personnel. *
-
-1)
-2)
-
-RSB 153.011.1
-RS 831.40
-
-436.111.1
-
-20
-
 Art. 57
 Délai et termes de résiliation des rapports de travail
 1
@@ -1046,6 +1064,10 @@ du corps enseignant et à la fin d’un mois pour les autres collaborateurs et c
 Pour de justes motifs, le supérieur ou la supérieure hiérarchique ou un organe
 supérieur peut approuver un délai de résiliation plus court ou un autre terme de
 départ.
+4
+
+Le délai et les termes de résiliation des rapports de travail durant la période
+probatoire sont régis par la législation sur le personnel. *
 Art. 58
 Obligation de garder le secret sur les résultats de recherche
 1
@@ -1055,6 +1077,11 @@ Les collaborateurs et collaboratrices sont tenus de traiter les résultats de re
 Si des tiers souhaitent en prendre connaissance avant la publication, ils
 doivent obtenir l’accord préalable du chercheur ou de la chercheuse concernée
 ainsi que, en règle générale, de la direction de l’Université.
+
+21
+
+436.111.1
+
 3
 
 Les facultés et leurs instituts ainsi que les autres unités administratives
@@ -1068,10 +1095,6 @@ auxiliaires immatriculés en tant qu’étudiants et étudiantes, verse une rede
 mois compris, mais allocations pour enfants et allocations d’entretien exclues)
 afin de contribuer au financement des institutions sociales et culturelles et du
 sport universitaire visés à l’article 4. *
-
-21
-
-436.111.1
 
 3.3 Tâches des différentes catégories de personnel et prescriptions
 particulières
@@ -1103,7 +1126,11 @@ assistants et des assistantes sont entendus.
 
 La direction de l’Université prend ses décisions en accord avec la faculté
 concernée.
+
+436.111.1
 5
+
+22
 
 Elle fixe les modalités de détail par voie de règlement.
 
@@ -1119,24 +1146,20 @@ L’engagement comme professeur ou professeure ordinaire ou extraordinaire
 requiert une habilitation ou une qualification scientifique équivalente, ainsi
 qu’une expérience dans l’enseignement et, en règle générale, dans la conduite
 d’équipe.
-
-436.111.1
-
-22
-
 2
 
 Les charges de professorat vacantes sont en règle générale mises au
 concours.
 3
 
-a
+Il est possible de renoncer à la mise au concours
+
+a*
 b
 
 c
 
-Il est possible de renoncer à la mise au concours
-s’il est prévu d’engager un professeur assistant ou une professeure assistante avec prétitularisation conditionnelle déjà en fonction;
+…
 si un professeur assistant ou associé ou une professeure assistante ou
 associée est promue en interne professeur ou professeure extraordinaire
 ou si un professeur ou une professeure extraordinaire est promue en interne professeur ou professeure ordinaire;
@@ -1152,16 +1175,20 @@ La faculté adresse une proposition d’engagement à la direction de l’Univer
 Celle-ci comporte en règle générale une liste des trois candidats et candidates les mieux appropriés pour le poste.
 3
 
-Les négociations d’engagement sont conduites par le recteur ou la rectrice ou
-une personne qu’il ou elle a désignée.
+L'entretien d'embauche est conduit par le recteur ou la rectrice ou une personne qu’il ou elle a désignée. *
 4
 
-Le doyen ou la doyenne de la faculté concernée participe en règle générale
-aux négociations d’engagement.
+Le doyen ou la doyenne de la faculté concernée participe en règle générale à
+l'entretien d'embauche. *
 5
 
 Le recteur ou la rectrice communique ensuite au public le nom de la personne
 engagée.
+
+23
+
+436.111.1
+
 Art. 64
 
 Charges de professorat assorties d’un mandat
@@ -1173,11 +1200,6 @@ l’hôpital universitaire concerné.
 2
 
 Ce dernier est représenté de manière appropriée dans la commission compétente.
-
-23
-
-436.111.1
-
 Art. 65
 Tâches et contrat d’engagement
 1
@@ -1218,6 +1240,11 @@ Le prêt doit être remboursé intégralement si l’engagement est résilié du
 les trois premières années suivant l’entrée en fonction. Si la résiliation intervient après ces trois années, la somme à rembourser est réduite de cinq pour
 cent du montant octroyé par année de service accomplie depuis l’entrée en
 fonction.
+
+436.111.1
+
+24
+
 5
 
 Si le ou la bénéficiaire du prêt part à la retraite moins de trois ans avant la limite d’âge, décède ou devient invalide, le remboursement du prêt n’est pas
@@ -1227,11 +1254,6 @@ Indemnité pour la fonction de doyen ou de doyenne
 1
 Si un professeur ou une professeure ordinaire ou extraordinaire assume la
 fonction de doyen ou de doyenne, il ou elle perçoit durant cette période une indemnité annuelle de 8000 francs qui s’ajoute à son traitement.
-
-436.111.1
-
-24
-
 Art. 68
 Fin des rapports de travail et résiliation
 1
@@ -1244,7 +1266,7 @@ personne concernée pour la fin du mois au cours duquel elle atteint l’âge de
 ans.
 3
 
-Le délai de résiliation est de six mois.
+Si les rapports de travail prennent fin par voie de résiliation, le délai de préavis est de six mois. *
 
 3.3.2 Enseignants et enseignantes à titre principal
 Art. 69
@@ -1257,7 +1279,19 @@ au sein de leur institut ou d’une autre unité administrative.
 Ils exercent leur mandat d’enseignement et de recherche de manière autonome et sous leur propre responsabilité.
 3
 
-L’engagement requiert une habilitation ou un doctorat.
+L’engagement requiert un doctorat. *
+
+4
+
+La faculté concernée se charge de la mise au concours. *
+
+5
+
+La direction de l’Université fixe les modalités de détail par voie de règlement. *
+
+25
+
+436.111.1
 
 3.3.3 Professeurs assistants et professeures assistantes avec
 prétitularisation conditionnelle
@@ -1273,11 +1307,10 @@ Les professeurs assistants et les professeures assistantes avec prétitularisati
 l’enseignement au sein de leur institut ou d’une autre unité administrative. Ils
 exercent leur mandat de recherche et d’enseignement de manière autonome et
 sous leur propre responsabilité dans le respect des critères de qualification définis.
-
-25
-
-436.111.1
-
+Art. 70a * Participation aux frais de déménagement
+1
+La direction de l’Université peut, à titre exceptionnel, aider les professeurs assistants et les professeures assistantes avec prétitularisation conditionnelle à
+financer leur déménagement.
 Art. 71
 Exigences structurelles
 1
@@ -1294,61 +1327,67 @@ Qualifications requises et mise au concours
 L’engagement comme professeur assistant ou professeure assistante avec
 prétitularisation conditionnelle requiert
 a
+b
 
 une habilitation en règle générale achevée ou une qualification scientifique équivalente,
-b
 un curriculum scientifique remarquable et
-c
-un séjour d’au moins un an dans une autre université, de préférence
-étrangère, ou une activité professionnelle de plusieurs années à un haut
-niveau de compétences.
-2
-Le recteur ou la rectrice se charge de la mise au concours.
-Art. 73
-Evaluation
-1
-La faculté concernée fixe les critères de qualification que le professeur assistant ou la professeure assistante avec prétitularisation conditionnelle doit remplir pour assumer la charge de professorat envisagée.
-2
-
-Les prestations des professeurs assistants et des professeures assistantes
-avec prétitularisation conditionnelle sont régulièrement évaluées par un comité
-d’experts institué par la faculté concernée.
-3
-
-Une fois par an, les facultés soumettent à la direction de l’Université un rapport sur l’évolution des prestations fournies par les professeurs assistants et
-les professeures assistantes avec prétitularisation conditionnelle.
-4
-
-Si un professeur assistant ou une professeure assistante avec prétitularisation conditionnelle ne répond pas aux attentes en termes d’évolution sur le plan
-scientifique ou ne remplit pas les critères de qualification, la direction de l’Université, sur demande du comité d’experts, transforme son engagement en un
-engagement sans prétitularisation conditionnelle ou le résilie.
 
 436.111.1
 
 26
 
-Art. 74
-Durée de l’engagement et transformation
-1
-En cas d’évaluation positive, la transformation d’une charge de professorat
-créée avec une prétitularisation conditionnelle en une charge de professorat
-extraordinaire ou ordinaire a lieu au plus tard après cinq années. Ce délai peut,
-sur demande motivée, être prolongé d’une année au maximum notamment en
-cas de maladie, d’accident, de grossesse, de service militaire ou de charges
-familiales. La demande doit être adressée à la direction de l'Université au plus
-tard six mois avant l'expiration des rapports de travail. *
-2
+c
 
-Afin de préparer la demande de transformation visée à l’alinéa 1, le comité
-d’experts chargé de l’évaluation scientifique rédige un rapport final faisant état
-notamment du respect des critères de qualification.
+un séjour d’au moins un an dans une autre université, de préférence
+étrangère, ou une activité professionnelle de plusieurs années à un haut
+niveau de compétences.
+2
+Le recteur ou la rectrice approuve l’annonce de mise au concours. *
 3
 
-Les congés non payés ne sont pas comptabilisés dans les années de service.
+La faculté concernée se charge de la mise au concours. *
 
+Art. 73
+Evaluation
+1
+Les prestations des professeurs assistants et des professeures assistantes
+avec prétitularisation conditionnelle sont régulièrement évaluées. Servent de
+base pour l’évaluation les critères de qualification prédéfinis qui doivent être
+remplis pour la charge de professorat visée. *
+2
+
+La direction de l’Université fixe les modalités de détail de l'évaluation par voie
+de règlement. *
+3
+
+…*
+
+4
+
+En cas d’évaluation négative d’un professeur assistant ou d’une professeure
+assistante avec prétitularisation conditionnelle sur la base des critères de qualification, la direction de l’Université transforme la charge de professorat en une
+charge de professorat sans prétitularisation conditionnelle sur demande du comité compétent ou l’engagement prend fin à la date de fin d’engagement
+convenue dans le contrat de travail. *
+Art. 74
+Durée de l’engagement et transformation *
+1
+Les professeurs assistants et les professeures assistantes avec prétitularisation conditionnelle sont d’abord engagés pour quatre ans. *
+2
+
+L’engagement peut être prolongé de deux ans. La prolongation est subordonnée à une évaluation positive sur la base des critères de qualification. *
+3
+
+La transformation d’une charge de professorat assistant avec prétitularisation
+conditionnelle en une charge de professorat extraordinaire ou ordinaire a lieu
+au plus tard après six années sous réserve que les critères de qualification
+soient remplis. Ce délai peut, sur demande motivée, être prolongé de deux années au plus notamment en cas de maladie, d’accident, de grossesse, de service militaire, de service civil ou de charges familiales. *
 Art. 74a * Délai de résiliation
 1
 Le délai de résiliation applicable au poste de professeur assistant ou de professeure assistante avec prétitularisation conditionnelle est de six mois.
+
+27
+
+436.111.1
 
 3.3.4 Professeurs assistants et professeures assistantes
 Art. 75
@@ -1374,10 +1413,6 @@ direction de l’Université.
 
 La direction de l’Université détermine la procédure d’engagement.
 
-27
-
-436.111.1
-
 Art. 77
 Qualifications requises et mise au concours
 1
@@ -1401,13 +1436,64 @@ une durée maximale de quatre ans, quel que soit leur degré d’occupation.
 Dans des cas motivés, l’engagement peut être prolongé de deux ans au plus
 après la réalisation d’une évaluation par la faculté concernée.
 3
+4
 
 Les congés non payés ne sont pas comptabilisés dans les années de service.
 
-4
-
 La direction de l’Université fixe la grille des traitements applicable aux
 charges de professorat créées dans le but de promouvoir la recherche scientifique et financées par le Fonds national suisse (FNS) conformément aux prescriptions de ce dernier en la matière.
+
+436.111.1
+
+28
+
+3.3.4a Enseignants assistants et enseignantes assistantes avec
+prétitularisation conditionnelle *
+Art. 78a * Tâches
+1
+La création d’une charge d’assistanat d'enseignement avec prétitularisation
+conditionnelle vise l’acquisition d’une qualification scientifique dans la perspective de reprendre une charge d’enseignement nouvelle ou existante à titre principal.
+2
+
+Les enseignants assistants et les enseignantes assistantes avec prétitularisation conditionnelle assument des tâches dans le domaine de l'enseignement,
+de la recherche et des services au sein de leur institut ou d’une autre unité administrative.
+Art. 78b * Qualifications requises et mise au concours
+1
+L’engagement requiert un doctorat.
+2
+
+La faculté concernée se charge de la mise au concours.
+
+3
+
+La direction de l’Université fixe les modalités de détail par voie de règlement.
+
+Art. 78c * Evaluation
+1
+Les prestations des enseignants assistants et des enseignantes assistantes
+avec prétitularisation conditionnelle sont régulièrement évaluées. Servent de
+base pour l’évaluation les critères de qualification prédéfinis qui doivent être
+remplis pour la charge d’enseignement visée.
+2
+
+La direction de l’Université fixe les modalités de détail de l’évaluation par voie
+de règlement.
+Art. 78d * Durée de l’engagement et transformation
+1
+Les enseignants assistants et les enseignantes assistantes avec prétitularisation conditionnelle sont d’abord engagés pour trois ans.
+2
+
+L’engagement peut être prolongé d’un an. La prolongation est subordonnée à
+une évaluation positive sur la base des critères de qualification.
+3
+
+La transformation d’une charge d’assistanat d'enseignement avec prétitularisation conditionnelle en une charge d’enseignement à titre principal a lieu au
+plus tard après quatre années sous réserve que les critères de qualification
+soient remplis. Ce délai peut, sur demande motivée, être prolongé de deux années au plus notamment en cas de maladie, d’accident, de grossesse, de service militaire, de service civil ou de charges familiales.
+
+29
+
+436.111.1
 
 3.3.5 Chefs et cheffes de clinique I et chargés et chargées de cours
 Art. 79
@@ -1428,11 +1514,6 @@ Les chargés et chargées de cours ont un mandat d’enseignement à l’Univer 
 2
 
 Un mandat d’enseignement est attribué pour un semestre ou une année universitaire.
-
-436.111.1
-
-28
-
 3
 
 Un mandat d’enseignement à durée indéterminée peut être attribué dans des
@@ -1458,6 +1539,11 @@ Art. 82
 Objectif
 1
 L’assistanat sert à acquérir une expérience professionnelle dans un environnement scientifique ainsi qu’une qualification scientifique supplémentaire.
+
+436.111.1
+
+30
+
 Art. 83
 Durée de l’engagement et exceptions
 1
@@ -1465,25 +1551,24 @@ La durée de l’engagement des assistants et des assistantes se fonde sur les
 articles 86, 87, alinéa 2, 89, alinéa 2 et 90, alinéa 2.
 2
 
-A titre exceptionnel, la direction de l’Université peut prolonger la durée de
-l’engagement d’assistants et d’assistantes. Elle règle les modalités de détail de
-la prolongation dans ses directives.
+A titre exceptionnel, la direction de l’Université peut prolonger la durée des
+engagements d’assistants et d’assistantes. La prolongation dure deux années
+au plus pour l’ensemble de la durée de l’assistanat. Sont réservées les situations dans lesquelles ce délai paraît inéquitable au vu des circonstances ou serait contraire aux prescriptions du Fonds national suisse de la recherche scientifique (FNS) ou d’autres instances de soutien. *
 3
 
-Les prolongations ne doivent pas dépasser deux années pour l’ensemble de
-la durée de l’assistanat. Sont pris en compte dans cette durée tous les engagements dans une catégorie d’assistanat à l’exception de l’engagement en tant
-qu’assistant ou assistante auxiliaire.
+Sont pris en compte dans la durée de l’assistanat tous les engagements dans
+une catégorie d’assistanat à l’exception de l’engagement en tant qu’assistant
+ou assistante auxiliaire. *
 4
 
-Les congés non payés ne sont pas pris en compte dans la durée de l’engagement.
-
-29
-
-436.111.1
+La direction de l’Université fixe les modalités de détail de la prolongation par
+voie de règlement. *
 
 3.3.7.2 Maîtres assistants et maîtres assistantes, chefs et cheffes de
 clinique II, assistants et assistantes scientifiques ayant effectué une
-thèse, médecins assistants et médecins assistantes
+thèse, médecins assistants et médecins assistantes de la médecine
+humaine/dentaire ainsi que médecins assistants et médecins
+assistantes de la médecine vétérinaire *
 Art. 84
 Conditions d’engagement
 1
@@ -1494,16 +1579,23 @@ L’engagement comme chef ou cheffe de clinique II requiert un diplôme fédéra
 en médecine, un diplôme d’une faculté ou un titre équivalent et, en règle générale, un titre de spécialiste en médecine.
 3
 
-L’engagement comme médecin assistant ou médecin assistante requiert un
-diplôme fédéral en médecine, un diplôme d’une faculté ou un titre équivalent.
+L’engagement comme médecin assistant ou médecin assistante de la médecine humaine/dentaire ou comme médecin assistant ou médecin assistante de
+la médecine vétérinaire requiert un diplôme fédéral en médecine, un diplôme
+d’une faculté ou un titre équivalent. *
+
+31
+
+436.111.1
+
 Art. 85
 Tâches
 1
 Les maîtres assistants et les maîtres assistantes, les chefs et les cheffes de
-clinique II, les médecins assistants et les médecins assistantes ainsi que les
-assistants et les assistantes ayant effectué une thèse participent aux tâches
-d’enseignement et de recherche et, le cas échéant, aux services de leur institut
-ou d’une autre unité administrative.
+clinique II, les médecins assistants et les médecins assistantes de la médecine
+humaine/dentaire, les médecins assistants et les médecins assistantes de la
+médecine vétérinaire ainsi que les assistants et les assistantes ayant effectué
+une thèse participent aux tâches d’enseignement et de recherche et, le cas
+échéant, aux services de leur institut ou d’une autre unité administrative. *
 2
 
 Les maîtres assistants et les maîtres assistantes ainsi que les assistants et
@@ -1512,26 +1604,35 @@ travail scientifique est prévu, ils ont le droit d’y consacrer au moins un ti
 leur temps de travail.
 3
 
-Les chefs et les cheffes de clinique II ainsi que les médecins assistants et les
-médecins assistantes poursuivent leur formation postgrade en vue de se spécialiser. Pour autant que le fonctionnement ordinaire de leur unité puisse être
-assuré, ils sont autorisés à suivre la formation ou la formation postgrade nécessaire à l’obtention de ce titre pendant leur temps de travail.
+Les chefs et les cheffes de clinique II, les médecins assistants et les médecins assistantes de la médecine humaine/dentaire ainsi que les médecins assistants et les médecins assistantes de la médecine vétérinaire poursuivent
+leur formation postgrade en vue de se spécialiser. Pour autant que le fonctionnement ordinaire de leur unité puisse être assuré, ils sont autorisés à suivre la
+formation ou la formation postgrade nécessaire à l’obtention de ce titre pendant
+leur temps de travail. *
+4
+
+L'Université fixe par voie de règlement les modalités de détail de la formation
+postgrade suivie pendant le temps de travail. *
 Art. 86
 Durée de l’engagement
 1
 Les maîtres assistants et les maîtres assistantes, les chefs et les cheffes de
-clinique II, les médecins assistants et les médecins assistantes ainsi que les
-assistants et les assistantes ayant effectué une thèse sont engagés pour une
-durée maximale de six ans, quel que soit leur degré d’occupation.
-
-436.111.1
-
-30
-
+clinique II, les médecins assistants et les médecins assistantes de la médecine
+humaine/dentaire, les médecins assistants et les médecins assistantes de la
+médecine vétérinaire ainsi que les assistants et les assistantes ayant effectué
+une thèse sont engagés pour une durée maximale de six ans, quel que soit
+leur degré d’occupation. *
 2
 
 La durée de l’engagement en tant qu’assistant scientifique ayant effectué une
 thèse et maître assistant ou assistante scientifique ayant effectué une thèse et
-maître assistante ou en tant que médecin assistant et chef de clinique II ou médecin assistante et cheffe de clinique II ne peut dépasser dix ans au total.
+maître assistante ou en tant que médecin assistant de la médecine
+humaine/dentaire, médecin assistant de la médecine vétérinaire et chef de clinique II ou médecin assistante de la médecine humaine/dentaire, médecin assistante de la médecine vétérinaire et cheffe de clinique II ne peut dépasser dix
+ans au total. *
+
+436.111.1
+
+32
+
 3
 
 Les chefs et les cheffes de clinique II peuvent être engagés à durée indéterminée pour autant que leur tâche consiste principalement à fournir des services.
@@ -1576,7 +1677,7 @@ prescriptions du FNS.
 Les doctorants et doctorantes peuvent aussi être engagés en tant qu’assistant ou assistante scientifique à un degré d’occupation maximal de 25 pour
 cent.
 
-31
+33
 
 436.111.1
 
@@ -1628,7 +1729,7 @@ de mandats d’enseignement dans le domaine de la formation ou de la formation c
 436.111.1
 b
 
-32
+34
 
 de services tels que des activités de conseil, des mandats d’administrateur ou d’administratrice, des mandats dans les conseils de fondation ou
 des arbitrages.
@@ -1678,7 +1779,7 @@ comprennent deux leçons au maximum par semaine, ou quatre leçons au
 maximum par semaine pour la durée d’une année d’études au plus, dans
 le cadre d’accords de coopération de l’Université;
 
-33
+35
 
 436.111.1
 
@@ -1734,7 +1835,7 @@ indicatives déterminées par la direction de l’Université.
 
 436.111.1
 
-34
+36
 
 Art. 97
 Assurance
@@ -1784,7 +1885,7 @@ La demande est motivée et contient des indications sur le projet poursuivi.
 Une fois le congé terminé, celui-ci doit faire l’objet d’un rapport présenté à la
 direction de l’Université.
 
-35
+37
 
 436.111.1
 
@@ -1841,7 +1942,7 @@ peut être raccourcie ou rallongée en conséquence.
 
 436.111.1
 
-36
+38
 
 Art. 106
 
@@ -1898,7 +1999,7 @@ Institut de pathologie,
 Institut de médecine légale,
 Cliniques de médecine dentaire,
 
-37
+39
 
 436.111.1
 
@@ -1913,8 +2014,7 @@ Institut de bactériologie vétérinaire,
 i * Centre de médecine pour poissons et animaux sauvages.
 2
 La nature et le volume des services sont fixés par la direction de l’Université
-dans la convention de prestations assignée à l’unité administrative sur la base
-du mandat de prestations confié par le Conseil-exécutif.
+dans la convention de prestations ou d’objectifs assignée à l’unité administrative sur la base du mandat de prestations confié par le Conseil-exécutif. *
 3
 
 L’Université peut fournir ces prestations en collaboration avec des tiers.
@@ -1954,7 +2054,7 @@ l’engagement des membres de la direction de l’Université.
 
 436.111.1
 
-38
+40
 
 2
 
@@ -1995,7 +2095,7 @@ Durant son mandat de vice-recteur ou de vice-rectrice, elle perçoit une indemni
 
 Pour de justes motifs, le recteur ou la rectrice peut déterminer un autre pourcentage pour la fonction exercée au sein de la direction de l’Université. L’indemnité de fonction visée à l’alinéa 2 est adaptée en conséquence.
 
-39
+41
 
 436.111.1
 
@@ -2050,7 +2150,7 @@ compte de la liberté académique.
 
 436.111.1
 
-40
+42
 
 2
 
@@ -2098,7 +2198,7 @@ Si des coupes sont pratiquées dans le cadre de mesures visant à main-tenir
 l’équilibre des finances, le Conseil-exécutif adapte le mandat de prestations en
 conséquence.
 
-41
+43
 
 436.111.1
 
@@ -2148,7 +2248,7 @@ prestations.
 
 436.111.1
 
-42
+44
 
 2
 
@@ -2204,7 +2304,7 @@ prescriptions du canton en matière de droit du personnel et de politique
 des traitements,
 comptes annuels de l’Université.
 
-43
+45
 
 436.111.1
 
@@ -2275,7 +2375,7 @@ Recommandations relatives à la présentation des comptes 2010/2011 SWISS GAAP R
 
 436.111.1
 
-44
+46
 
 3
 
@@ -2326,7 +2426,7 @@ Art. 136 * Composition
 La Commission de recours est l’autorité de justice administrative interne de
 l’Université.
 
-45
+47
 
 436.111.1
 
@@ -2392,7 +2492,7 @@ Abrogé par la LUni du 5 septembre 1996, RSB 436.11
 436.111.1
 3.
 
-46
+48
 
 ordonnance du 15 octobre 2003 sur le compte spécial de l’Université
 (RSB 621.14).
@@ -2430,7 +2530,7 @@ Art. T2-1 *
 La taxe universitaire supplémentaire pour les étudiants étrangers et les étudiantes étrangères visée à l'article 39, alinéa 1a est prélevée pour la première
 fois pour le semestre d'automne de l'année universitaire 2018-2019.
 
-47
+49
 
 436.111.1
 
@@ -2478,7 +2578,7 @@ ans;
 
 436.111.1
 
-48
+50
 
 h*
 
@@ -2519,7 +2619,7 @@ Les conditions générales d'admission de l'Université de Berne sont réservée
 RS 413.11
 RS 413.14
 
-49
+51
 Berne, le 12 septembre 2012
 
 436.111.1
@@ -2529,7 +2629,7 @@ le chancelier: Nuspliger
 
 436.111.1
 
-50
+52
 
 Tableau des modifications par date de décision
 Décision
@@ -2750,7 +2850,7 @@ introduit
 16-045
 16-045
 
-51
+53
 Décision
 22.06.2016
 22.06.2016
@@ -2783,6 +2883,19 @@ Décision
 06.12.2017
 06.12.2017
 06.12.2017
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 436.111.1
 Entrée en vigueur
@@ -2817,6 +2930,19 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 01.02.2018
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
 
 Elément
 
@@ -2855,6 +2981,19 @@ Art. A2-1 al. 3
 Art. 39 al. 1a
 Titre T2
 Art. T2-1
+Art. 29 al. 4
+Art. 31 al. 1
+Art. 31 al. 1a
+Art. 35 al. 1
+Art. 36 al. 1
+Art. 49 al. 1, e1
+Art. 50 al. 1, d
+Art. 50 al. 1, e
+Art. 50 al. 1, e1
+Art. 50 al. 1, e2
+Art. 50 al. 2
+Art. 51a al. 2
+Art. 51a al. 3
 
 introduit
 introduit
@@ -2887,6 +3026,19 @@ abrogé
 introduit
 introduit
 introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
 
 16-045
 16-045
@@ -2919,10 +3071,223 @@ introduit
 18-005
 18-005
 18-005
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
 
 436.111.1
+Décision
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
-52
+54
+Entrée en vigueur
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 51a al. 5
+Art. 54 al. 4
+Art. 57 al. 4
+Art. 62 al. 3, a
+Art. 63 al. 3
+Art. 63 al. 4
+Art. 68 al. 3
+Art. 69 al. 3
+Art. 69 al. 4
+Art. 69 al. 5
+Art. 70a
+Art. 72 al. 2
+Art. 72 al. 3
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 73 al. 4
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Titre 3.3.4a
+Art. 78a
+Art. 78b
+Art. 78c
+Art. 78d
+Art. 83 al. 2
+Art. 83 al. 3
+Art. 83 al. 4
+Titre 3.3.7.2
+Art. 84 al. 3
+Art. 85 al. 1
+Art. 85 al. 3
+Art. 85 al. 4
+Art. 86 al. 1
+Art. 86 al. 2
+Art. 110 al. 2
+
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+
+55
+
+436.111.1
 
 Tableau des modifications par disposition
 Elément
@@ -2953,23 +3318,23 @@ Art. 27 al. 1, d
 Art. 27 al. 1, e
 Art. 27 al. 2
 Art. 27 al. 3
+Art. 29 al. 4
+Art. 31 al. 1
+Art. 31 al. 1a
+Art. 35 al. 1
+Art. 36 al. 1
 Art. 39 al. 1a
+Art. 49 al. 1, e1
+Art. 50 al. 1, d
+Art. 50 al. 1, e
+Art. 50 al. 1, e1
+Art. 50 al. 1, e2
+Art. 50 al. 2
 Art. 51 al. 3
 Art. 51a
+Art. 51a al. 2
+Art. 51a al. 3
 Art. 51a al. 5
-Art. 52 al. 4
-Art. 56 al. 1
-Art. 57 al. 1
-Art. 59 al. 1
-Art. 74 al. 1
-Art. 74a
-Art. 91 al. 2
-Art. 91 al. 4
-Art. 95 al. 3
-Art. 110 al. 1, i
-Art. 131 al. 3
-Art. 136
-Art. 137 al. 1
 
 12.09.2012
 22.06.2016
@@ -2995,23 +3360,23 @@ Art. 137 al. 1
 22.06.2016
 22.06.2016
 22.06.2016
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 06.12.2017
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 22.06.2016
 22.06.2016
+19.12.2018
+19.12.2018
 22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.04.2015
-22.04.2015
 
 Entrée en vigueur
 01.01.2013
@@ -3038,23 +3403,23 @@ Entrée en vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
 01.02.2018
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
 01.09.2016
 01.09.2016
+01.02.2019
+01.02.2019
 01.08.2017
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.05.2015
-01.05.2015
 
 Modification
 
@@ -3084,23 +3449,23 @@ abrogé
 abrogé
 modifié
 introduit
+modifié
+modifié
 introduit
+modifié
 modifié
 introduit
 introduit
 abrogé
 modifié
-modifié
+introduit
+introduit
 modifié
 modifié
 introduit
 modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 
 12-75
 16-045
@@ -3126,25 +3491,263 @@ modifié
 16-045
 16-045
 16-045
+19-001
+19-001
+19-001
+19-001
+19-001
 18-005
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
 16-045
 16-045
+19-001
+19-001
 16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-15-33
-15-33
 
-53
+436.111.1
+
+56
+
+Elément
+
+Décision
+
+Art. 51a al. 5
+Art. 52 al. 4
+Art. 54 al. 4
+Art. 56 al. 1
+Art. 57 al. 1
+Art. 57 al. 4
+Art. 59 al. 1
+Art. 62 al. 3, a
+Art. 63 al. 3
+Art. 63 al. 4
+Art. 68 al. 3
+Art. 69 al. 3
+Art. 69 al. 4
+Art. 69 al. 5
+Art. 70a
+Art. 72 al. 2
+Art. 72 al. 3
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 73 al. 4
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 74a
+Titre 3.3.4a
+Art. 78a
+Art. 78b
+Art. 78c
+Art. 78d
+Art. 83 al. 2
+Art. 83 al. 3
+Art. 83 al. 4
+Titre 3.3.7.2
+Art. 84 al. 3
+Art. 85 al. 1
+Art. 85 al. 3
+Art. 85 al. 4
+Art. 86 al. 1
+Art. 86 al. 2
+Art. 91 al. 2
+Art. 91 al. 4
+
+19.12.2018
+22.06.2016
+19.12.2018
+22.06.2016
+22.06.2016
+19.12.2018
+22.06.2016
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+22.06.2016
+
+Entrée en vigueur
+01.02.2019
+01.09.2016
+01.02.2019
+01.09.2016
+01.09.2016
+01.02.2019
+01.09.2016
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.09.2016
+01.02.2019
+01.02.2019
+01.02.2019
+01.09.2016
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.09.2016
+01.09.2016
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+
+19-001
+16-045
+19-001
+16-045
+16-045
+19-001
+16-045
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+16-045
+19-001
+19-001
+19-001
+16-045
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+19-001
+16-045
+16-045
+
+57
 
 436.111.1
 
@@ -3152,6 +3755,12 @@ Elément
 
 Décision
 
+Art. 95 al. 3
+Art. 110 al. 1, i
+Art. 110 al. 2
+Art. 131 al. 3
+Art. 136
+Art. 137 al. 1
 Titre T1
 Art. T1-1
 Art. T1-2
@@ -3186,6 +3795,12 @@ Art. A2-1 al. 3
 
 22.06.2016
 22.06.2016
+19.12.2018
+22.06.2016
+22.04.2015
+22.04.2015
+22.06.2016
+22.06.2016
 22.06.2016
 22.06.2016
 22.06.2016
@@ -3217,6 +3832,12 @@ Art. A2-1 al. 3
 22.06.2016
 
 Entrée en vigueur
+01.09.2016
+01.09.2016
+01.02.2019
+01.09.2016
+01.05.2015
+01.05.2015
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3253,6 +3874,12 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -3285,6 +3912,12 @@ introduit
 introduit
 abrogé
 
+16-045
+16-045
+19-001
+16-045
+15-33
+15-33
 16-045
 16-045
 16-045
