@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/126330/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/126336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.01
 
 Personalgesetz (PG)
-vom 16.09.2004 (Stand 01.01.2017)
+vom 16.09.2004 (Stand 01.02.2019)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1627,6 +1627,10 @@ Vorschriften des VRPG geführt werden.
 
 34
 
+3
+
+Ansprüche auf Schadenersatz oder Genugtuung gegen die im Kanton gelegenen Listenspitäler und Listengeburtshäuser sowie gegen die im Kanton zugelassenen Rettungsdienste sind durch Klage beim Regionalgericht geltend zu
+machen. Das Verfahren richtet sich nach der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1). *
 Art. 104b * 3. bei Ansprüchen gegen den Kanton aus der Amtstätigkeit von
 hauptamtlichen Behördenmitgliedern
 1
@@ -1662,6 +1666,15 @@ einzureichen und zu begründen.
 
 Die Erledigung der Anzeige ist zu begründen. Das Verfahren ist kostenlos. Es
 werden keine Parteikosten gesprochen.
+
+1)
+
+SR 272
+
+35
+
+153.01
+
 Art. 107
 Verfügung
 1
@@ -1672,20 +1685,12 @@ aus dem Arbeitsverhältnis keine Einigung zu Stande kommt.
 Soweit dieses Gesetz nichts anderes bestimmt, verfügt
 
 a*
-b*
 
 die zuständige Stelle der Finanzdirektion, wenn Gehaltsansprüche umstritten sind,
-die zuständige Stelle der Finanzdirektion bzw. die Justizleitung, wenn
+b * die zuständige Stelle der Finanzdirektion bzw. die Justizleitung, wenn
 über Rückgriffsansprüche nach Artikel 102 oder über Haftungsansprüche
 nach Artikel 103 zu entscheiden ist,
-
-35
-
-153.01
-
-c*
-
-die Anstellungsbehörde, die zuständige Stelle der Justiz-, Gemeinde- und
+c * die Anstellungsbehörde, die zuständige Stelle der Justiz-, Gemeinde- und
 Kirchendirektion oder die am Vertragsverhältnis für den Kanton beteiligte
 Organisationseinheit in den übrigen Fällen sowie bei Streitigkeiten über
 den Gehaltsaufstieg nach Artikel 72.
@@ -1716,31 +1721,31 @@ Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind,
 ganz oder teilweise an die zuständige Direktion oder die Staatskanzlei, an eine
 selbstständige öffentlich-rechtliche Anstalt, an das Obergericht oder an das
 Verwaltungsgericht übertragen, soweit die Kantonsverfassung und dieses Gesetz die Übertragung nicht ausschliessen.
+
+153.01
+
+36
+
 Art. 110
 Gesamtarbeitsvertrag
 1
-Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlich-rechtlichen Gesamtarbeitsvertrag (GAV) abschliessen.
+Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlichrechtlichen Gesamtarbeitsvertrag (GAV) abschliessen.
 2
 
 Gegenstand des GAV kann alles sein, was in der Regelungskompetenz des
 Regierungsrates liegt.
 3
 
+Der GAV enthält zudem Bestimmungen über
+
 a
 b
-c
 
-Der GAV enthält zudem Bestimmungen über
 Dauer, Verlängerung und Kündigung der Arbeitsverhältnisse,
 das Schlichtungsverfahren bei sozialpartnerschaftlichen Auseinandersetzungen sowie
+c
 weitere schuldrechtliche oder sozialpartnerschaftliche Vereinbarungen.
-
-153.01
-
-36
-
 4
-
 Durch den GAV kann verbindlich geregelt werden, dass Angestellte, die keinem der vertragsschliessenden Personalverbände angehören, einen jährlichen
 Solidaritätsbeitrag zur Abgeltung der Aufwendungen der Personalverbände
 zum Vollzug dieses Gesetzes zu leisten haben. Der Solidaritätsbeitrag beträgt
@@ -1764,6 +1769,11 @@ Bisherige BPK–Sonderleistungen
 Für bei Inkrafttreten dieses Gesetzes bereits laufende Sonderrenten der BPK
 gelten weiterhin die bisherigen Anspruchsvoraussetzungen des vollendeten 45.
 Lebensjahres bei mindestens 15 Beitragsjahren.
+
+37
+
+153.01
+
 2
 
 Bei Inkrafttreten dieses Gesetzes laufende Renten, welche auf Grund der gestützt auf Artikel 15 Absatz 2 des Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG1)) erlassenen Sonderregelungen zugesprochen
@@ -1777,15 +1787,6 @@ Art. 114
 Hängige Verfahren
 1
 Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die Rechtsmittel richten sich nach neuem Recht.
-
-1)
-
-BSG 430.250
-
-37
-
-153.01
-
 Art. 115
 
 Umsetzung des Ergebnisses der Volksabstimmung vom 28. November 2004
@@ -1802,6 +1803,14 @@ die besonderen Verhältnisse erfordern.
 4 Der Regierungsrat sorgt nach Rücksprache mit den Personalverbänden bei
 der Zuteilung der für den individuellen Gehaltsaufstieg zur Verfügung stehenden Mittel für eine ausgewogene Berücksichtigung von Erfahrung und Leistung.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er erlässt insbesondere Regeln für die Anrechnung der Erfahrung und für die systematische Beurteilung der Leistung der Mitarbeiterinnen und Mitarbeiter.
+1)
+
+BSG 430.250
+
+153.01
+
+38
+
 2
 
 Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein
@@ -1813,11 +1822,6 @@ fest.
 2 Der Gehaltsaufstieg stützt sich auf die Leistungs- und Verhaltensbeurteilung
 nach Artikel 48. Überdies kann eine für die Ausübung der Funktion dienliche
 Fort- und Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
-
-153.01
-
-38
-
 3 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer
 Berufsgruppe ein ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es
 die besonderen Verhältnisse erfordern.
@@ -1841,52 +1845,35 @@ Art. 117
 Folgende Erlasse werden geändert:
 1.
 2.
-3.
-4.
-5.
-6.
-7.
-
 1)
 2)
-3)
-4)
-5)
-
-6)
-7)
 
 Publikationsgesetz vom 18. Januar 1993 (PuG)1):
 Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die
 Gleichstellung von Frau und Mann (EG GIG)2):
-Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 3):
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 4):
-Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG)5):
-Gemeindegesetz vom 16. März 1998 (GG)6):
-Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 7):
-
 BSG 103.1
 BSG 152.072
-Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
-BSG 155.21
-Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft; BSG 161.1
-BSG 170.11
-BSG 410.11
 
 39
 
 153.01
 
-8.
-
-Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
-der Schiffe (Schifffahrtsgesetz):8)
+Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 1):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2):
+Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
+Zivil- und Strafsachen (GOG)3):
+6. Gemeindegesetz vom 16. März 1998 (GG)4):
+7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 5):
+8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
+der Schiffe (Schifffahrtsgesetz):6)
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und
-Arbeitnehmer (KZG)2):
-10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)3):
-11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)4):
+Arbeitnehmer (KZG)7):
+10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)8):
+11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)9):
+3.
+4.
+5.
+
 Art. 118
 Aufhebung von Erlassen
 1
@@ -1897,6 +1884,17 @@ Folgende Erlasse werden aufgehoben:
 4.
 5.
 
+1)
+2)
+3)
+
+4)
+5)
+6)
+7)
+8)
+9)
+
 Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG) (BSG 153.01)
 Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV) (BSG 153.011.1)
 Verordnung vom 5. Mai 1999 über die Stellenvermittlung für das Personal
@@ -1906,33 +1904,32 @@ Dekret vom 8. November 1995 über Gehalt und Zulagen des Personals
 der bernischen Kantonsverwaltung (Gehaltsdekret) (153.311)
 Gehaltsverordnung vom 26. Juni 1996 (GehV) (BSG 153.311.1)
 
+Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
+BSG 155.21
+Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1
+BSG 170.11
+BSG 410.11
+BSG 767.1
+Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
+BSG 841.11
+BSG 841.21
+
+153.01
+
+40
+
 Art. 119
 Veröffentlichung
 1
 Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die
-politischen Rechte (GPR)5) erfolgt nach der Erwahrung des Ergebnisses der
+politischen Rechte (GPR)10) erfolgt nach der Erwahrung des Ergebnisses der
 Volksabstimmung zum «Volksvorschlag für ein gerechtes Lohnsystem» (Art. 18
 GPR).
 Art. 120
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Juli 2005 in Kraft.
-
-8)
-2)
-3)
-4)
-5)
-
-BSG 767.1
-Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
-BSG 841.11
-BSG 841.21
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-
-153.01
-
-40
 
 T1 Übergangsbestimmungen der Änderung vom 02.04.2008 *
 Art. T1-1 *
@@ -1959,6 +1956,20 @@ Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
 Bereinigung von Gesetzen und Dekreten: Der Regierungsrat wird ermächtigt,
 Änderungen von Gesetzen und Dekreten, die bloss die Terminologie dieser
 Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
+
+T2 Übergangsbestimmungen der Änderung vom 13.06.2018 *
+Art. T2-1 *
+1
+Das neue Recht findet Anwendung auf alle Ansprüche auf Schadenersatz
+oder Genugtuung gegen die im Kanton gelegenen Listenspitäler und Listengeburtshäuser sowie gegen die im Kanton zugelassenen Rettungsdienste, über
+die zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht verfügt worden ist.
+10)
+
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+
+41
+
+153.01
 
 A1 Anhang 1: zu Artikel 69
 Art. A1-1
@@ -1999,14 +2010,6 @@ Grundgehalt
 07
 
 48'033.70
-
-41
-
-153.01
-
-Gehaltsklasse
-
-Grundgehalt
 
 08
 
@@ -2056,6 +2059,14 @@ Grundgehalt
 
 77'077.65
 
+153.01
+
+42
+
+Gehaltsklasse
+
+Grundgehalt
+
 20
 
 81'089.45
@@ -2100,10 +2111,8 @@ Grundgehalt
 
 139'745.45
 
-153.01
 Bern, 16. September 2004
 
-42
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Vizestaatsschreiber: Krähenbühl
@@ -2500,8 +2509,8 @@ aufgehoben
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2511,8 +2520,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -2813,6 +2822,9 @@ Beschluss
 18.01.2016
 18.01.2016
 18.01.2016
+13.06.2018
+13.06.2018
+13.06.2018
 
 46
 Inkrafttreten
@@ -2820,17 +2832,26 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.02.2019
+01.02.2019
+01.02.2019
 
 Element
 Art. 50a
 Art. 7a
 Art. 33 Abs. 1
 Art. 52a
+Art. 104a Abs. 3
+Titel T2
+Art. T2-1
 
 Änderung
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -2838,6 +2859,9 @@ BAG-Fundstelle
 16-048
 16-048
 16-048
+19-003
+19-003
+19-003
 
 47
 
@@ -2995,13 +3019,13 @@ geändert
 aufgehoben
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 Titel geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3341,13 +3365,13 @@ Art. 98 Abs. 3
 Art. 104
 Art. 104
 Art. 104a
+Art. 104a Abs. 3
 Art. 104b
 Art. 104b Abs. 3
 Art. 104b Abs. 4
 Art. 107 Abs. 2, a
 Art. 107 Abs. 2, b
 Art. 107 Abs. 2, c
-Art. 108
 
 153.01
 Beschluss
@@ -3389,13 +3413,13 @@ Beschluss
 10.04.2008
 10.04.2008
 10.04.2008
+13.06.2018
 10.04.2008
 11.06.2009
 11.06.2009
 20.11.2012
 20.11.2012
 02.04.2008
-20.11.2012
 
 Inkrafttreten
 01.01.2009
@@ -3436,13 +3460,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.02.2019
 01.01.2009
 01.01.2011
 01.01.2011
 01.06.2013
 01.06.2013
 01.01.2009
-01.06.2013
 
 Änderung
 geändert
@@ -3480,8 +3504,9 @@ geändert
 eingefügt
 Titel geändert
 eingefügt
-geändert
 Titel geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -3489,7 +3514,6 @@ aufgehoben
 geändert
 eingefügt
 geändert
-Titel geändert
 
 BAG-Fundstelle
 08-108
@@ -3530,42 +3554,57 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
+19-003
 08-109
 09-147 | 10-44
 09-147 | 10-44
 13-23
 13-23
 08-108
-13-23
 
 153.01
 Element
+Art. 108
 Art. 108 Abs. 3
 Art. 108 Abs. 3
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 50
 Beschluss
+20.11.2012
 10.04.2008
 20.11.2012
 02.04.2008
 02.04.2008
+13.06.2018
+13.06.2018
 
 Inkrafttreten
+01.06.2013
 01.01.2009
 01.06.2013
 01.01.2009
 01.01.2009
+01.02.2019
+01.02.2019
 
 Änderung
+Titel geändert
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+13-23
 08-109
 13-23
 08-108
 08-108
+19-003
+19-003
