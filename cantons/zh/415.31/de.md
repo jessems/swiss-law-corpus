@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.31"
 title: "Verordnung über die Zulassung zum Studium an der Universität Zürich"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/124839/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/124841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22399"
 format: "pdf"
 ---
@@ -16,34 +16,41 @@ V über die Zulassung zum Studium an der Universität (VZS)
 Verordnung
 über die Zulassung zum Studium an der Universität
 Zürich (VZS)
-(vom 18. April 2011)1, 2
+(vom 27. August 2018)1, 2
 Der Universitätsrat beschliesst:
 
-1. Teil: Allgemeines
-1. Abschnitt: Definitionen
-§ 1. Die Zulassung ist die Berechtigung zur Immatrikulation in Zulassung
-einen bestimmten Studiengang.
-§ 2. Die Immatrikulation ist die Einschreibung in die Liste der Immatrikulation
-Studierenden.
-§ 3. Die Semestereinschreibung ist die semesterweise erforder- Semestereinschreibung
-liche Bestätigung der Immatrikulation durch die Studierenden.
-§ 4. 1 Als ordentliche Studierende gelten die von der Universität Ordentliche
-durch Immatrikulation aufgenommenen Personen, welche in einem Studierende
-Bachelor- oder Masterstudiengang oder einer Mastervorbereitungsphase eingeschrieben sind.
-2 Als ordentliche Studierende gelten auch Studierende, die ein zusätzliches Hauptfach ohne Nebenfach absolvieren (Zusatzstudium). Sie sind
-nicht berechtigt, einen zusätzlichen Abschluss zu erlangen.
-3 Als ordentliche Studierende gelten auch Studierende, welche im
-Studiengang «Lehrdiplom für Maturitätsschulen» eingeschrieben sind.
-Die Zulassungsvoraussetzungen richten sich nach der Verordnung über
-den Studiengang «Lehrdiplom an Maturitätsschulen»7. Abs. 2 ist analog
-anwendbar.
-§ 5. Als Mobilitätsstudierende gelten Personen, die an einer ande- Mobilitätsren Universität immatrikuliert sind und sich im Rahmen der Mobilität studierende
-an der UZH zusätzlich immatrikulieren können.
-§ 6. 1 Als Studierende in Joint-Degree-Studiengängen gelten Perso- Studierende in
-nen, die an einer anderen Universität in einen Joint-Degree-Studiengang Joint-Degreeimmatrikuliert sind und im Rahmen des betreffenden Joint-Degree- Studiengängen
-Studiengangs auch an Lehrveranstaltungen der UZH teilnehmen.
+1. Teil: Allgemeine Bestimmungen
+a.
+b.
+c.
+d.
 
-1. 7. 17 - 97
+§ 1. Diese Verordnung regelt an der Universität Zürich (UZH)
+die Zulassung zum Studium,
+die mit der Immatrikulation verbundenen Rechte und Pflichten,
+die Exmatrikulation,
+die Rechte und Pflichten der Auditorinnen und Auditoren.
+
+Gegenstand
+
+§ 2. 1 Diese Verordnung gilt für
+Geltungsbereich
+a. Studienanwärterinnen und Studienanwärter,
+b. Studierende der UZH, insbesondere
+1. Studierende im Bachelor-, Master- oder Lehrdiplomstudium,
+2. Doktorierende,
+3. Studierende in besonderen Programmen,
+4. Weiterbildungsstudierende,
+c. Studierende anderer Hochschulen an der UZH,
+d. Auditorinnen und Auditoren.
+2 Für die Zulassung zum Studiengang «Lehrdiplom für Maturitätsschulen» geht dessen Rahmenverordnung6 vor.
+3 Für die Zulassung zur Medizinischen Fakultät und zur VetsuisseFakultät gilt zusätzlich die Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich5.
+§ 3. Die Universitätsleitung erlässt Ausführungsbestimmungen Ausführungsbestimmungen
+zu dieser Verordnung.
+§ 4. 1 Die UZH bearbeitet Daten von Personen, die unter den Datenschutz
+Geltungsbereich dieser Verordnung fallen, soweit dies für die Umsetzung dieser Verordnung erforderlich ist.
+
+1. 4. 19 - 104
 
 1
 
@@ -51,55 +58,43 @@ Studiengangs auch an Lehrveranstaltungen der UZH teilnehmen.
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-2 Studierende, die an der UZH immatrikuliert sind und an einem
-Joint-Degree-Studiengang teilnehmen, gelten als ordentliche Studierende.
+2 Sie gibt Namen, Vornamen, Geburtsdaten, Matrikelnummern,
+Kontaktdaten, erworbene Titel oder Grade, Studiengänge und Studienprogramme der Absolventinnen und Absolventen den AlumniVereinen zur Kontaktaufnahme beim Abschluss jeder Studienstufe
+bekannt.
+3 Sie kann die erworbenen Titel oder Grade wahlweise mit Namen,
+Vornamen, Abschlussjahr, Studiengang und Studienprogrammen gesuchsabhängig im Einzelfall oder gesuchsunabhängig der Öffentlichkeit gegenüber bekannt geben.
 
-Doktorierende
+Verifizierung
+von Daten
 
-§ 7. Als Doktorierende gelten die von der Universität durch Immatrikulation aufgenommenen Personen, die ein Doktorat oder die
-Doktoratsvorbereitungsphase absolvieren.
+§ 5. 1 Die UZH ist berechtigt, die ihr zum Zweck der Zulassung
+und Immatrikulation bekannt gegebenen Daten auf deren Richtigkeit
+und Vollständigkeit hin zu überprüfen. Die für diesen Zweck und zur
+Identifizierung notwendigen Daten dürfen bekannt gegeben werden.
+2 Sie ist insbesondere berechtigt, bei den von der Studienanwärterin oder dem Studienwärter besuchten Gymnasien und Hochschulen
+Auskünfte einzuholen, ob Zulassungshindernisse gemäss §§ 13–16 bestehen.
 
-Gaststudierende
+Digitale
+Infrastruktur
 
-§ 8. Als Gaststudierende gelten Personen, die, ohne die regulären
-Zulassungsvoraussetzungen zu erfüllen, für eine beschränkte Zeit immatrikuliert sind.
+§ 6. Die UZH stellt eine digitale Infrastruktur zur Verfügung.
 
-Studierende in
-besonderen
-Studiengängen
+Informationen
 
-§ 9. Als Studierende in besonderen Studiengängen gelten Personen, die, ohne die regulären Zulassungsvoraussetzungen zu erfüllen,
-für ein bestimmtes Lehrveranstaltungsprogramm immatrikuliert sind.
+§ 7. 1 Alle relevanten Informationen werden in geeigneter Weise,
+insbesondere auf den Webseiten der UZH, verbindlich bekannt gegeben.
+2 Die Studienanwärterinnen und Studienanwärter sowie die Studierenden sind verpflichtet, sich über sämtliche relevanten Belange,
+geltenden Erlasse und Fristen selbstständig zu informieren.
 
-Studierende in
-Weiterbildungsstudiengängen
+Anordnungen
+und Entscheide
 
-§ 10. Als Studierende in Weiterbildungsstudiengängen gelten Personen, die für einen Zertifikats-, Diplom- oder MAS-Weiterbildungsstudiengang immatrikuliert sind.
-
-Auditorinnen
-und Auditoren
-
-§ 11. 1 Als Auditorinnen und Auditoren gelten Personen, die ohne
-Immatrikulation für die Teilnahme an einzelnen Lehrveranstaltungen
-registriert sind.
-2 Sie sind nicht berechtigt, ECTS Credits oder akademische Abschlüsse zu erwerben.
-
-2. Abschnitt: Allgemeine Bestimmungen
-Datenschutz
-
-§ 12. 1 Persönliche Daten der Studierenden dürfen nur dann von
-den universitären Stellen bearbeitet werden, wenn sich dies aus der
-universitären Gesetzgebung ergibt, insbesondere, wenn dies mit dem
-Studium in einem direkten Zusammenhang steht.
-2 Für weitere universitäre Angelegenheiten sowie für Zwecke, welche im Interesse der Studierenden sind oder sich aus der Zusammenarbeit mit anderen staatlichen und gemeinnützigen Institutionen ergeben, kann die Universität die persönlichen Daten gemäss Freigabe der
-Studierenden bei der Immatrikulation oder der Semestereinschreibung
-bearbeiten und bekannt geben.
-3 Die Universität veröffentlicht die erworbenen Titel und akademischen Grade mit den persönlichen Daten der Studierenden.
-
-Änderung persönlicher Daten
-und Adressänderungen
-
-§ 13. 1 Die Studierenden sind verpflichtet, Änderungen ihrer persönlichen Daten umgehend der Universität unter Vorlage der entsprechenden amtlichen Ausweise persönlich zu melden.
+§ 8. 1 Für die Zulassung oder das Studium relevante Anordnungen und Entscheide der UZH (wie insbesondere der Leistungsausweis) werden postalisch oder elektronisch zugestellt.
+2 Die elektronische Zustellung erfolgt in der digitalen Infrastruktur.
+3 Elektronisch bereitgestellte Anordnungen und Entscheide gelten
+am siebten Tag, nachdem sie in der digitalen Infrastruktur abrufbar
+sind, als verbindlich zugestellt und empfangen, wobei der Eingangstag
+nicht mitgezählt wird.
 
 2
 
@@ -107,35 +102,38 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-2 Adressänderungen sind innert zehn Tagen der Universität bekannt
-zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht angezeigt wurde.
+2. Teil: Zulassung
+1. Abschnitt: Zulassungsgrundsätze
+§ 9. 1 Die Zulassung ist die Berechtigung zur Immatrikulation in Grundsätze
+einen bestimmten Studiengang und umfasst die gewählte Studienprogrammkombination sowie allfällige Schwerpunkte.
+2 Sie setzt den Nachweis der erforderlichen Vorbildung voraus.
+3 Sie berechtigt zur Immatrikulation in das auf dem Zulassungsentscheid aufgeführte Semester.
+§ 10. 1 Studienanwärterinnen und Studienanwärter haben vor der Kenntnisse der
+Immatrikulation einen Nachweis ausreichender Kenntnisse der Unter- Unterrichtsrichtssprache bzw. Unterrichtssprachen der jeweiligen Studienpro- sprache
+gramme zu erbringen.
+2 Die Erweiterte Universitätsleitung regelt die Einzelheiten des
+Sprachnachweises in einem Reglement.
 
-§ 14.10 1 Für die Zulassung oder das Studium relevante Anordnun- Digitale
-gen und Entscheide der Universität (wie insbesondere der Leistungs- Infrastruktur
-ausweis) können postalisch oder elektronisch zugestellt werden. Weitere Informationen werden in geeigneter Weise bekannt gegeben.
-2 Die Universität stellt für die elektronische Zustellung die geeignete digitale Infrastruktur zur Verfügung.
-3 Die Studierenden sind verpflichtet, diese digitale Infrastruktur
-mindestens einmal wöchentlich zu nutzen und Dokumente bzw. Daten
-gemäss Abs. 1 abzurufen. Diese Daten gelten am siebten Tag, nachdem
-sie in der digitalen Infrastruktur abrufbar sind, als verbindlich zugestellt, wobei der Eingangstag nicht mitgezählt wird.
-4 Einzelheiten sind im Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung (RüMIS) geregelt.
+2. Abschnitt: Zulassungshindernisse
+§ 11. 1 Eine Zulassung ist ausgeschlossen, wenn ein Zulassungs- Grundsatz
+hindernis vorliegt.
+2 Studienanwärterinnen und Studienanwärter, die zuvor eine andere Hochschule besuchten, haben die UZH über sämtliche Zulassungshindernisse zu informieren. Die diesbezüglichen Unterlagen sind
+einzureichen.
+§ 12. Die Zulassung zu einem Bachelor- oder Masterstudienpro- Äquivalente
+gramm ist in der Regel nicht möglich, wenn zuvor ein fachinhaltlich Studienprogramme
+äquivalentes Studium abgeschlossen wurde.
+§ 13. 1 Für Studienanwärterinnen und Studienanwärter, die an Endgültige
+der UZH von einem oder mehreren Studienprogrammen endgültig Abweisung
+an der UZH
+abgewiesen wurden, gilt:
+a. Eine Zulassung zu allen Studienprogrammen, für die gemäss der
+jeweiligen Rahmenverordnung für das Studium in den Bachelorund Masterstudiengängen eine Sperre auferlegt wurde oder für die
+eine unter früherem Recht verfügte endgültige Abweisung besteht,
+ist ausgeschlossen.
+b. Eine Zulassung zu allen Studienprogrammen, für die gemäss § 20
+eine Sperre auferlegt wurde, ist ausgeschlossen.
 
-3. Abschnitt: Bestimmungen zur Immatrikulation und Zulassung
-§ 15. 1 Die Immatrikulation ist die Voraussetzung für die Teilnahme Grundsätze
-an Studiengängen. Die Immatrikulation erfolgt für einen bestimmten
-Studiengang.
-2 Ist die Zulassungskommission für die Anerkennung von Vorbildungsausweisen zuständig, entscheidet sie im Rahmen der Zulassungsstrategie der Erweiterten Universitätsleitung.
-3 Die Universitätsleitung erlässt administrativ-organisatorische Vorschriften zu den Modalitäten des Immatrikulationsverfahrens.
-§ 16. 1 Das Immatrikulationsverfahren wird mit der Anmeldung Anmeldung
-eröffnet.
-2 Die Modalitäten (verbindlicher Anmeldetermin und -ort sowie
-erforderliche Unterlagen) werden von der Universitätsleitung in geeigneter Weise insbesondere auf der Webseite der Universität bekannt
-gegeben.
-3 Eine verspätete Anmeldung kann nur erfolgen, wenn für die Verspätung wichtige Gründe nachgewiesen werden. Als solche gelten insbesondere Krankheit und Unfall.
-4 Für die Bewerbung zur Anmeldung ist eine Anmeldegebühr zu
-entrichten.
-
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 3
 
@@ -143,47 +141,46 @@ entrichten.
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-Studium und
-Behinderung
+2 Für Studienanwärterinnen und Studienanwärter, die an der UZH
+von einem Doktoratsstudium endgültig abgewiesen wurden, ist die
+Zulassung zu einem Doktoratsstudium, für das gemäss der jeweiligen
+Promotionsverordnung oder Doktoratsordnung eine Sperre auferlegt
+wurde, ausgeschlossen.
 
-§ 17. 1 Bei Vorliegen einer ärztlich bescheinigten Behinderung
-oder chronischen Krankheit (gemäss Behindertengleichstellungsgesetz,
-BehiG8, Art. 2) ist während des Immatrikulationsverfahrens bei der
-Beratungsstelle Studium und Behinderung ein Gesuch zur Prüfung der
-Auswirkung auf studienrelevante Aktivitäten einzureichen.
-2 Allfällig den Nachteil ausgleichende Massnahmen können nur
-nach erfolgter Prüfung semesterweise gewährt werden.
+Endgültige
+Abweisung
+an einer anderen Hochschule
 
-Immatrikulation
+§ 14. 1 Für Studienanwärterinnen und Studienanwärter, die an
+einer anderen Hochschule von einem oder mehreren Studienprogrammen endgültig abgewiesen wurden, ist eine Zulassung zu allen nach
+Massgabe der Fakultät ähnlichen Studienprogrammen auf allen Studienstufen ausgeschlossen.
+2 Für Studienanwärterinnen und Studienanwärter, die an einer
+anderen Hochschule von einem Doktoratsstudium endgültig abgewiesen wurden, ist eine Zulassung zu einem nach Massgabe der Fakultät
+ähnlichen Doktoratsstudium in der Regel ausgeschlossen.
 
-§ 18. 1 Für die Teilnahme an einem Studiengang sind eine Kollegiengeldpauschale sowie die obligatorischen Semesterbeiträge zu entrichten.
-2 Der Bescheid über die vollzogene Immatrikulation wird den Bewerberinnen und Bewerbern zusammen mit den Semesterunterlagen zugestellt.
-3 Abs. 1 und 2 gelten nicht für Mobilitätsstudierende (§ 5) sowie
-Studierende in Joint-Degree-Studiengängen (§ 6).
-4 Mobilitätsstudierenden kann die Immatrikulation verweigert werden, falls keine verfügbaren Studienplätze vorhanden sind.
+Studierunfähigkeit
 
-Immatrikulationsobligatorium
+§ 15. 1 Studienanwärterinnen und Studienanwärter, die von der
+UZH oder einer anderen Hochschule aufgrund einer ärztlich attestierten Studierunfähigkeit exmatrikuliert worden sind, können nur nach
+Vorlage eines ärztlichen Zeugnisses, das die Studierfähigkeit bescheinigt, zugelassen werden.
+2 In Zweifelsfällen kann die Universitätsleitung eine vertrauensärztliche Begutachtung verlangen.
+3 Über eine Verweigerung der Zulassung wegen Studierunfähigkeit
+entscheidet die Universitätsleitung.
 
-§ 19. 1 Studierende gemäss §§ 4–10 haben so lange an der Universität immatrikuliert zu bleiben, wie sie Leistungen der Universität beanspruchen.
-2 Dazu gehören insbesondere die Teilnahme an Lehrveranstaltungen, die Inanspruchnahme von Beratung und Betreuung, die Benutzung
-von Bibliotheken und Sammlungen, die Inanspruchnahme von Informatikdienstleistungen, die Anmeldung zu Leistungsnachweisen und der
-Erwerb von ECTS Credits sowie die Anmeldung zum Abschluss.
-3 Die Einhaltung des Immatrikulationsobligatoriums wird bei der
-offiziellen Anmeldung zum Abschluss durch die Dekanate überprüft.
+Disziplinarmassnahmen
 
-Durch
-Immatrikulation
-erlangte Rechte
+§ 16. Besteht ein von der UZH oder einer anderen Hochschule
+als Disziplinarmassnahme verhängter und zum Zeitpunkt des Zulassungsverfahrens noch andauernder Ausschluss vom Studium, wird die
+Zulassung so lange verweigert, wie der Disziplinarausschluss andauert.
 
-§ 20. 1 Die Immatrikulation berechtigt insbesondere,
-a. die universitären Lehrveranstaltungen zu besuchen, soweit nicht
-besondere Bestimmungen gemäss § 26 gelten,
-b. die universitären Einrichtungen zu benützen,
-c. ECTS Credits zu erwerben, sofern die erforderlichen Voraussetzungen der Fakultäten erfüllt sind.
-2 Nur ordentliche Studierende, Studierende in Joint-Degree-Studiengängen sowie Doktorierende sind berechtigt, akademische Grade
-zu erwerben.
-3 Studierende in Weiterbildungsstudiengängen sind berechtigt, den
-dem jeweiligen Studiengang entsprechenden Abschluss zu erwerben.
+Unlauteres
+Handeln
+
+§ 17. 1 Wird festgestellt, dass die Studienanwärterin oder der Studienanwärter die Zulassung in unlauterer oder strafrechtlich relevanter Weise zu erlangen versucht, so wird das Gesuch um Zulassung abgewiesen.
+2 Unlauter und allenfalls strafrechtlich relevant handelt insbesondere, wer gegenüber der UZH
+a. falsche oder unvollständige Angaben macht,
+b. gefälschte, verfälschte oder nicht auf sie oder ihn ausgestellte Urkunden, Zeugnisse oder Ausweisschriften verwendet.
+3 Die Zulassung kann in diesen Fällen maximal sechs Semester verweigert werden.
 
 4
 
@@ -191,32 +188,35 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-§ 21. 1 Personen, die Leistungen der Universität in Anspruch neh- Immatrikumen, sind verpflichtet, sich mittels Legitimationskarte über die Berech- lationsnachweis
-tigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
-2 Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der
-entsprechenden Leistung ausgeschlossen.
-§ 22. 1 Studierenden, die infolge Krankheit, Schwangerschaft, Kin- Urlaub
-derbetreuung, Militärdienst oder Zivildienst an der Teilnahme an Lehrveranstaltungen verhindert sind, kann ein maximal zwei Jahre dauernder Urlaub gewährt werden.
-2 Studierenden, die gleichzeitig in mehreren Studiengängen immatrikuliert sind (Mehrfachstudium § 30), kann der Urlaub nur für alle
-Studiengänge gleichzeitig gewährt werden.
-3 Während des Urlaubs bleiben die betreffenden Studierenden immatrikuliert, haben jedoch keine Kollegiengeldpauschale sowie keine
-obligatorischen Semesterbeiträge zu entrichten.
-4 Urlaubsgesuche sind, soweit der Urlaubsgrund bereits nachgewiesen werden kann, zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss dem Reglement über die Modalitäten
-des Immatrikulationsverfahrens und der Semestereinschreibung einzureichen.
-5 Andernfalls ist die Semesterrechnung innerhalb der vorgegebenen
-Zahlungsfrist zu bezahlen und das Urlaubsgesuch sofort nach Bekanntwerden des Urlaubsgrundes, spätestens jedoch bis zum Beginn der Lehrveranstaltungen bei der Universität mit den entsprechenden Belegen
-einzureichen. Bei Bewilligung des Urlaubsgesuchs werden die bereits
-bezahlten Gebühren zurückerstattet.
-§ 23. 1 Studierenden, die infolge eines nicht obligatorischen, jedoch Sistierung der
-empfohlenen Praktikums oder eines empfohlenen Sprachaufenthaltes, Immatrikulation
-für welche keine ECTS Credits angerechnet werden, an der Teilnahme
-an Lehrveranstaltungen verhindert sind, kann die Immatrikulation
-während maximal zwei Semestern sistiert werden.
-2 Bei Studierenden, die im Rahmen eines Double-Degree-Programmes an einer anderen Universität ihr Studium fortsetzen, wird die Immatrikulation während des externen Aufenthalts sistiert. Im Abschlusssemester ist eine reguläre Immatrikulation wiederum notwendig.
-3 Studierenden, die gleichzeitig in mehreren Studiengängen immatrikuliert sind (Mehrfachstudium § 30), kann die Sistierung nur für alle
-Studiengänge gemeinsam gewährt werden.
+§ 18. Die Zulassung kann für Studiengänge und -programme mit Zulassungsbeschränkung
+Zulassungsbeschränkung verweigert werden.
 
-1. 7. 17 - 97
+3. Abschnitt: Bedingungen und Auflagen
+§ 19. 1 Die Zulassung zu einem Masterstudienprogramm oder Grundsätze
+zum Doktoratsstudium kann vom Nachweis zusätzlicher Kenntnisse
+und Fähigkeiten abhängig gemacht werden. Es erfolgt in diesem Fall
+eine Zulassung mit Bedingungen und/oder Auflagen. Vorbehalten ist
+§ 32 Abs. 2.
+2 Bedingungen werden verfügt, wenn grundlegende oder fachspezifische Kenntnisse und Fähigkeiten fehlen, die für die Absolvierung
+des betreffenden Masterstudienprogramms oder Doktoratsstudiums
+benötigt werden.
+3 Auflagen werden verfügt, wenn Kenntnisse und Fähigkeiten fehlen, die von einer Absolventin oder einem Absolventen des betreffenden Masterstudienprogramms oder Doktoratsstudiums erwartet werden und parallel dazu erworben werden können.
+4 Werden Bedingungen verfügt, so sind diese in einer Vorbereitungsphase zu erfüllen. In der Vorbereitungsphase können Studierende
+im Masterstudium keine Mastermodule und Doktorierende keine Doktoratsmodule belegen.
+5 Umfassen die für alle Masterstudienprogramme eines Masterstudiengangs oder für das Doktoratsstudium als Bedingungen und Auflagen zu erbringenden Studienleistungen insgesamt mehr als 60 ECTS
+Credits, wird keine Zulassung erteilt.
+§ 20. 1 Für die Erfüllung von Bedingungen und Auflagen gelten Erfüllung von
+a. die Bestimmungen zu Modulen und Leistungsnachweisen in der Bedingungen
+und Auflagen
+jeweiligen Rahmenverordnung für das Studium in den Bachelorund Masterstudiengängen,
+b. allfällige weitere mit der Zulassung verfügte Modalitäten wie Modultypen oder Anzahl der maximal zulässigen Fehlversuche.
+2 Mit der Zulassung kann zudem verfügt werden, dass die Bedingungen und Auflagen innert einer Frist von vier Semestern vollständig
+zu erfüllen sind. Diese Frist beginnt am ersten Tag des Semesters, für
+das die Immatrikulation erfolgt ist.
+3 Können Studierende in einem Masterstudienprogramm die Bedingungen oder Auflagen wegen nicht bestandener Leistungsnachweise
+(Fehlversuche) nicht mehr vollständig erfüllen oder halten sie eine mit
+der Zulassung verfügte Frist nicht ein, erfolgt eine endgültige Abweisung vom jeweiligen Masterstudienprogramm.
+1. 4. 19 - 104
 
 5
 
@@ -224,39 +224,49 @@ Studiengänge gemeinsam gewährt werden.
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-4 Die betreffenden Studierenden haben während der Sistierung
-keine Kollegiengeldpauschale und keine obligatorischen Semesterbeiträge zu entrichten. Sie erhalten eine entsprechende Bestätigung.
-5 Sistierungsgesuche sind zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss dem Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung
-einzureichen.
+4 Eine endgültige Abweisung von einem Studienprogramm gemäss
+Abs. 3 bewirkt eine Sperre für das betreffende Studienprogramm sowie
+für alle nach Massgabe der Fakultät ähnlichen Studienprogramme auf
+allen Studienstufen.
+5 Für Doktorierende gelten die Bestimmungen der Promotionsverordnungen und der Doktoratsordnungen der jeweiligen Fakultät.
 
-Sprachkenntnisse
+4. Abschnitt: Zulassungsverfahren
+Bewerbung
 
-§ 24. 1 Fremdsprachige Studienbewerberinnen und Studienbewerber haben ausreichende Deutschkenntnisse nachzuweisen und gegebenenfalls eine Deutschprüfung gemäss besonderen Richtlinien der Erweiterten Universitätsleitung abzulegen.
-2 Auf Antrag der Fakultät können die Studienbewerberinnen und
-Studienbewerber für Masterstudiengänge, MAS-Weiterbildungsstudiengänge und zu Doktoratsstudien, deren Unterrichtssprache eine Fremdsprache ist, vom Nachweis ausreichender Deutschkenntnisse befreit
-werden.
-3 Für Studiengänge, welche nicht oder nur teilweise in Deutsch angeboten werden, wird der Nachweis genügender Kenntnisse der Unterrichtssprache verlangt. Dies gilt auch für das Doktorat.
-
-Zulassungshindernisse
-
-§ 25. 1 Personen, die an der Universität Zürich oder an einer anderen Hochschule endgültig abgewiesen worden sind, bleiben von einer
-Zulassung in der gleichen Studienrichtung auf allen Studienstufen ausgeschlossen.
-2 Personen, die von der Universität Zürich oder einer anderen
-Hochschule aufgrund einer ärztlich attestierten Studierunfähigkeit
-exmatrikuliert worden sind, können nur nach Vorlage eines ärztlichen
-Zeugnisses, das die Studierfähigkeit bescheinigt, zugelassen werden. In
-Zweifelsfällen kann eine vertrauensärztliche Begutachtung auf Kosten
-dieser Personen verlangt werden.
-
-Lehrveranstaltungen mit
-beschränkter
-Zulassung
-
-§ 26. 1 Sofern der Besuch von Lehrveranstaltungen gemäss den
-Bestimmungen der Fakultäten bestimmte Vorkenntnisse oder bestandene Prüfungen voraussetzt, haben die Studierenden die entsprechenden Nachweise zu erbringen.
-2 Die Dozierenden sind berechtigt, die Zulassung zu solchen Lehrveranstaltungen zu verweigern, wenn dieser Nachweis nicht erbracht
+§ 21. 1 Das Zulassungsverfahren wird mit der Bewerbung eröffnet.
+2 Für die Bearbeitung jeder Bewerbung ist eine Gebühr zu entrichten, die weder zurückerstattet noch an andere Gebühren angerechnet
 wird.
-3 Die Fakultäten können den Besuch von Lehrveranstaltungen Studierenden eines bestimmten Studiengangs vorbehalten.
+3 Einzelheiten sind in den Ausführungsbestimmungen gemäss § 3
+geregelt.
+
+Erforderliche
+Unterlagen
+
+§ 22. 1 Für die Bewerbung haben die Studienanwärterinnen und
+Studienanwärter die für die Zulassung notwendigen Unterlagen einzureichen. Diese werden in den Ausführungsbestimmungen gemäss § 3
+aufgeführt.
+2 Die UZH kann verlangen, dass einzelne Unterlagen im Original
+einzureichen sind, damit
+a. deren Authentizität überprüft und
+b. die schweizerische Matrikelnummer zugeteilt werden kann.
+3 Falls ein Dokument nicht in deutscher, französischer, italienischer
+oder englischer Sprache abgefasst ist, ist eine beglaubigte Übersetzung
+in eine der genannten Sprachen beizulegen.
+
+Anmeldung
+
+§ 23. 1 Für Studiengänge mit Bachelorabschluss der Medizinischen
+Fakultät und der Vetsuisse-Fakultät ist zusätzlich zur Bewerbung bei
+der UZH eine Anmeldung bei swissuniversities gemäss Verordnung
+über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich5 erforderlich.
+2 Die Universitätsleitung kann nach Rücksprache mit der zuständigen Fakultät für weitere Studiengänge eine obligatorische Anmeldung einführen.
+
+Umleitung
+an andere
+Universitäten
+
+§ 24. Für die Aufnahme des Studiums in Studiengängen mit obligatorischer Anmeldung und gleichzeitig beschränkter Aufnahmekapazität können Studienanwärterinnen und Studienanwärter an eine andere
+Universität umgeleitet werden.
 
 6
 
@@ -264,40 +274,41 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-4. Abschnitt: Exmatrikulation, Streichung
-§ 27. Durch Exmatrikulation oder durch Streichung aus der Liste Grundsatz
-der Studierenden erlöschen alle mit der Immatrikulation erworbenen
-Rechte.
-§ 28. Die Exmatrikulation wird vorgenommen:
-Exmatrikulation
-a. durch die Universität nach erfolgreichem Abschluss eines Masterstudiengangs, eines Doktoratsstudiums, des Lehrdiploms sowie nach
-Ablauf des Mobilitätsaufenthalts,
-b. von der oder dem betreffenden Studierenden, mit Ausnahme der
-Studierenden in Weiterbildungsstudiengängen, durch schriftliche
-Erklärung oder persönliche Vorsprache bei der Universität auf Ende
-des Semesters,
-c. durch Verfügung der Erweiterten Universitätsleitung aufgrund von
-Verstössen gegen die Weisungen der Universität, basierend auf der
-Disziplinarordnung5 bzw. dem Reglement zum Schutz vor sexueller
-Belästigung4, oder durch die Universitätsleitung im Falle einer ärztlich attestierten Studierunfähigkeit. Die Universitätsleitung ist befugt, auf Antrag der Fakultät eine vertrauensärztliche Untersuchung
-anzuordnen und einzuleiten. Wird diese verweigert, entscheidet die
-Universitätsleitung abschliessend.
-§ 29. Werden die Zahlungsfristen für die Bezahlung der Kollegien- Streichung aus
-geldpauschale und der obligatorischen Semesterbeiträge nicht einge- der Liste der
-Studierenden
-halten, erfolgt die Streichung aus der Liste der Studierenden.
+§ 25. 1 Studienanwärterinnen und Studienanwärter mit einer ärzt- Studium und
+lich bescheinigten Behinderung oder chronischen Krankheit können Behinderung
+im Rahmen des Zulassungsverfahrens bei der Fachstelle Studium und
+Behinderung prüfen lassen, ob sich diese auf studienrelevante Aktivitäten auswirken.
+2 Die Fachstelle Studium und Behinderung kann diesfalls nachteilsausgleichende Massnahmen vorschlagen.
 
-2. Teil: Ordentliche Studierende
-1. Abschnitt: Allgemeines
-§ 30. 1 Die gleichzeitige Zulassung in mehrere Studiengänge bedarf Mehrfachder Zustimmung der Akademischen Dienste und der Fakultät bzw. der studium
-Fakultäten. Ein Mehrfachstudium ist in der Regel erst nach dem Erlangen mindestens eines universitären Bachelorabschlusses möglich.
-2 Werden mehrere Studiengänge gleichzeitig absolviert, ist für jeden
-einzelnen Studiengang die volle Kollegiengeldpauschale geschuldet.
-3 Abs. 2 gilt nicht für Studierende, die den Studiengang «Lehrdiplom für Maturitätsschulen» absolvieren, sofern sie gleichzeitig in den
-Masterstudiengang der entsprechenden Fachrichtung immatrikuliert
-sind.
+5. Abschnitt: Zulassung zum Bachelorstudium
+§ 26. Zur Zulassung zu allen Fakultäten berechtigen folgende Schweizerische
+Ausweise
+Ausweise:
+zur Zulassung
+a. eidgenössisch bzw. schweizerisch anerkannter gymnasialer Matu- zu allen Fakultäten
+ritätsausweis,
+b. Maturitätszeugnis der Eidgenössischen bzw. Schweizerischen Maturitätskommission,
+c. Bachelordiplom, Masterdiplom, Lizenziat, Diplom, Doktorat einer
+schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich7,
+d. Abschlusszeugnis eines mindestens dreijährigen ordentlichen Studiengangs einer Fachhochschule oder Pädagogischen Hochschule
+im Sinne des Bundesgesetzes über die Förderung der Hochschulen
+und die Koordination im schweizerischen Hochschulbereich7,
+e. eidgenössisches oder vom Staatssekretariat für Bildung, Forschung
+und Innovation (SBFI) anerkanntes liechtensteinisches Berufsmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene
+Ergänzungsprüfung,
+f. gesamtschweizerisch anerkanntes Fachmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene Ergänzungsprüfung.
+§ 27. 1 Zur Zulassung zu allen Fakultäten mit Ausnahme der Me- Schweizerische
+dizinischen Fakultät und der Vetsuisse-Fakultät berechtigen zusätzlich Ausweise
+zur Zulassung
+folgende Ausweise:
+zu einzelnen
+a. Maturitätszeugnis der Zürcher Kantonalen Maturitätskommission, Fakultäten
+b. Zeugnis über die bestandene Aufnahmeprüfung der UZH,
+c. Lehramtsmaturitätszeugnis und Abschlusszeugnis von Unterseminaren des Kantons Zürich,
+d. schweizerische Lehramtsmaturität und Primarlehrerpatent, wenn
+die Dauer der gesamten Ausbildung mindestens 12,5 Jahre betragen hat (davon mindestens vier Jahre an einer Mittelschule),
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 7
 
@@ -305,91 +316,79 @@ sind.
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-Immatrikulation
-an mehreren
-Hochschulen
+e. kantonales Sekundar- oder Bezirkslehrerdiplom,
+f. Zeugnis über die bestandene umfassende Aufnahmeprüfung an eine
+Eidgenössische Technische Hochschule, sofern dieses nicht älter als
+zwei Jahre ist.
+2 Zur Zulassung zur Rechtswissenschaftlichen Fakultät und zur
+Wirtschaftswissenschaftlichen Fakultät berechtigt zusätzlich die Handelsmatur des Kantons Tessin (Attestato cantonale di maturità commerciale).
+Ausländische
+Ausweise
+zur Zulassung
+zu allen Fakultäten
 
-§ 31. 1 Ordentliche Studierende können in der Regel nicht gleichzeitig an mehreren Hochschulen immatrikuliert sein. Ausnahmen bedürfen der Bewilligung durch die Akademischen Dienste und die betroffene Fakultät. Eine Immatrikulation an mehreren Hochschulen ist erst
-nach dem Erlangen mindestens eines universitären Bachelorabschlusses möglich.
-2 Ein Studium des gleichen Studiengangs an mehreren Hochschulen
-ist in der Regel ausgeschlossen. Ausnahmen bedürfen der Bewilligung
-durch die Akademischen Dienste und die betroffene/n Fakultät/en.
-3 Besondere Regelungen gelten für ordentliche Studierende in
-Joint-Degree-Studiengängen.
+§ 28. 1 Zur Zulassung zu allen Fakultäten berechtigen folgende
+Ausweise:
+a. ausländisches gymnasiales Reifezeugnis, das hinsichtlich des Ausbildungsziels, des Ausbildungsinhalts und der Ausbildungsdauer
+einem schweizerischen gymnasialen Maturitätsausweis gemäss § 26
+lit. a entspricht,
+b. Diplom einer staatlich anerkannten ausländischen universitären
+Hochschule, das von der UZH als gleichwertig zu einem schweizerischen Diplom gemäss § 26 lit. c anerkannt wird,
+c. bei Staaten, die das Übereinkommen vom 11. April 1997 über die
+Anerkennung von Qualifikationen im Hochschulbereich in der
+europäischen Region (Lissabonner Konvention)8 ratifiziert haben,
+zusätzlich auch:
+1. ausländisches gymnasiales Reifezeugnis, bei dem die Voraussetzungen nach lit. a nur teilweise erfüllt sind, ergänzt mit einem
+Nachweis über mindestens zwei erfolgreich absolvierte Studienjahre (gemäss Regelstudienplan eines Vollzeitstudiums) an
+einer staatlich anerkannten universitären Hochschule des betreffenden Hochschulbereichs in einer Studienrichtung, die auch
+an einer schweizerischen Universität angeboten wird,
+2. Diplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, das von der UZH als gleichwertig zu einem
+schweizerischen Diplom gemäss § 26 lit. d anerkannt wird.
+2 Zusätzlich muss der Ausweis an einer staatlich anerkannten universitären Hochschule (keine Fernuniversität) des betreffenden Hochschulbereichs zur Zulassung zu Studienprogrammen berechtigen, die
+den an der UZH gewählten Bachelorstudienprogrammen entsprechen
+(Studienplatznachweis).
+3 Einzelheiten sind in den Ausführungsbestimmungen gemäss § 3
+geregelt.
 
-Studiengangsund Fakultätswechsel
-
-§ 32. 1 Die Studierenden sind berechtigt, den Studiengang oder die
-Fakultät zu wechseln, sofern die entsprechenden Zulassungsvoraussetzungen erfüllt sind.
-2 Das Verfahren richtet sich nach dem Immatrikulationsverfahren
-gemäss §§ 34–36.
-
-Zulassungsbeschränkung
-
-§ 33. 1 Für die Zulassung zur Medizinischen Fakultät und zur Vetsuisse-Fakultät gilt zusätzlich die Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität
-Zürich6.
-2 Die Zulassung kann für Fächer mit Zulassungsbeschränkung verweigert werden.
-
-2. Abschnitt: Immatrikulationsverfahren
-Erforderliche
-Unterlagen
-
-§ 34. 1 Für die Anmeldung haben die Bewerberinnen und Bewerber der Universität folgende Unterlagen einzureichen:
-a. das ausgefüllte Anmeldeformular,
-b. einen zur Zulassung berechtigenden Vorbildungsausweis, allfällige
-Ausweise über abgelegte Aufnahme- oder Ergänzungsprüfungen
-sowie allenfalls den schriftlichen Zulassungsbescheid,
-c. ein Passfoto,
-d. Nachweis über die Bezahlung der Anmeldegebühr,
-e. allfällige weitere von der Universität im Einzelfall verlangte Unterlagen.
-2 Bewerberinnen und Bewerber, die zuvor eine andere Hochschule
-besuchten, haben die Bescheinigung der Exmatrikulation einzureichen.
-Sie haben zu bestätigen, dass sie in der/den gewählten Studienrichtung/en
-nicht aus einer zuvor besuchten Hochschule definitiv ausgeschlossen
-wurden.
 8
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-3
+§ 29. 1 Die UZH sorgt dafür, dass in geeigneter Weise, insbeson- Länderdere auf der Webseite von swissuniversities, publiziert wird, welche spezifische
+ausländischen gymnasialen Reifezeugnisse aus welchen Ländern unter Zulassungsvoraussetzungen
+welchen Voraussetzungen im jeweils folgenden Studienjahr die Zulas- für ausländische
+gymnasiale
+sung zum Bachelorstudium ermöglichen.
+2 Sie kann Mindestnoten für die Zulassung festlegen. Zudem kann Reifezeugnisse
+sie die Zulassung zum Bachelorstudium vom Bestehen einer Ergänzungsprüfung abhängig machen.
+3 Die Zulassungskommission kann andere Arten von Ausweisen
+für die Zulassung anerkennen. Sie kann zuvor die Stellungnahme der
+zuständigen Fakultät einholen.
 
-Alle Unterlagen sind im Original einzureichen.
-Falls ein Ausweis nicht in deutscher, französischer, italienischer
-oder englischer Sprache abgefasst ist, ist ausserdem eine beglaubigte
-Übersetzung in eine der genannten Sprachen beizulegen.
-4
+6. Abschnitt: Zulassung zum Masterstudium
+§ 30. 1 Die Zulassung zu einem Masterstudiengang setzt einen Formale
+Zulassungsder folgenden Abschlüsse voraus:
+voraussetzungen
+a. Bachelordiplom oder mindestens gleichwertiger Abschluss einer
+schweizerischen universitären Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich7,
+b. Bachelordiplom oder mindestens gleichwertiger Abschluss einer
+staatlich anerkannten ausländischen universitären Hochschule,
+c. Bachelordiplom mit mindestens der Gesamtnote 5 (ungerundet)
+auf einer Skala von 1 (Minimum) bis 6 (Maximum) einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne
+des Bundesgesetzes über die Förderung der Hochschulen und die
+Koordination im schweizerischen Hochschulbereich7,
+d. Bachelordiplom mit mindestens einer der Note 5 gemäss lit. c entsprechenden Gesamtnote einer ausländischen Fachhochschule oder
+Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die
+Anerkennung von Qualifikationen im Hochschulbereich in der
+europäischen Region (Lissabonner Konvention)8 ratifiziert hat.
+2 Studienanwärterinnen und Studienanwärter, die an ihrer Hochschule nicht nach einem zweistufigen Studiensystem studieren oder
+studiert haben und über keinen akademischen Abschluss gemäss Abs. 1
+verfügen, können nicht zu einem Masterstudiengang zugelassen werden. Für sie ist, sofern die Voraussetzungen gemäss §§ 26 ff. erfüllt
+sind, eine Zulassung zum Bachelorstudium möglich.
 
-§ 35. 1 Für Studiengänge mit Bachelorabschluss der Medizinischen Voranmeldung
-Fakultät und der Vetsuisse-Fakultät ist die Voranmeldung obligatorisch.
-2 Die Universitätsleitung kann nach Rücksprache mit der zuständigen Fakultät für weitere Studiengänge eine obligatorische Voranmeldung einführen.
-3 Allfällige Voranmeldefristen werden in geeigneter Weise, insbesondere auf der Webseite der Universität, bekannt gegeben.
-§ 36. 1 Für die Aufnahme des Studiums in Studiengängen mit obli- Umleitung
-gatorischer Voranmeldung und gleichzeitig beschränkter Aufnahme- an andere
-kapazität können Bewerberinnen und Bewerber an eine andere Uni- Universitäten
-versität umgeleitet werden.
-2 Dabei ist die spezielle Situation im Einzelfall angemessen zu
-berücksichtigen.
-3 Die spätere Fortsetzung des Studiums bleibt vorbehalten und
-richtet sich nach den Aufnahmekapazitäten im betreffenden Studienjahr.
-
-3. Abschnitt: Zulassung zu einem Studiengang mit Bachelorabschluss
-§ 37. 1 Für die Zulassung müssen die Bedingungen gemäss § 13 Voraussetzungen
-Abs. 2 des Universitätsgesetzes3 erfüllt sein:
-a. Besitz eines eidgenössischen bzw. schweizerischen oder eidgenössisch bzw. schweizerisch anerkannten gymnasialen Maturitätsausweises oder
-b. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-c. eine bestandene Aufnahmeprüfung.
-2 Ferner ist der Nachweis einer gegebenenfalls erforderten Voranmeldung gemäss § 35 zu erbringen.
-3 Besondere Regelungen im Rahmen von Konventionen zur Förderung der studentischen Mobilität bleiben vorbehalten.
-§ 38. Zur Zulassung an allen Fakultäten berechtigen folgende Schweizerische
-Ausweise mit
-Ausweise:
-Zugang zu allen
-a. Eidgenössisch bzw. schweizerisch anerkannte gymnasiale Maturi- Fakultäten
-tätsausweise,
-
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 9
 
@@ -397,49 +396,45 @@ tätsausweise,
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-b. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen
-Maturitätskommission,
-c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hochschule,
-d. Abschlusszeugnisse eines mindestens dreijährigen ordentlichen Studiengangs einer schweizerischen Fachhochschule gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen9.
-Schweizerische
-Ausweise mit
-Zugang zu
-einzelnen
-Fakultäten
+3 Ein Bachelordiplom gemäss Abs. 1 lit. b und d muss an einer staatlich anerkannten universitären Hochschule des betreffenden Hochschulbereichs zur Zulassung zu Studienprogrammen berechtigen, die den an
+der UZH gewählten Masterstudienprogrammen entsprechen (Studienplatznachweis).
+4 Einzelheiten sind in den Ausführungsbestimmungen gemäss § 3
+geregelt.
 
-§ 39. Zur Zulassung an allen Fakultäten in einen Studiengang mit
-Bachelorabschluss, mit Ausnahme der Medizinischen Fakultät und der
-Vetsuisse-Fakultät, berechtigen zusätzlich folgende Ausweise:
-a. Maturitätszeugnisse der Zürcher Kantonalen Maturitätskommission
-bzw. Zeugnisse über die bestandene Aufnahmeprüfung der Universität Zürich,
-b. Lehramtsmaturitätszeugnisse und Abschlusszeugnisse von Unterseminaren des Kantons Zürich,
-c. schweizerische Lehramtsmaturitäten und Primarlehrerpatente, wenn
-die Dauer der gesamten Ausbildung mindestens 12,5 Jahre betragen hat (davon mindestens vier Jahre an einer Mittelschule),
-d. kantonale Sekundar- oder Bezirkslehrerdiplome,
-e. Zeugnis über die bestandene umfassende Aufnahmeprüfung an
-eine Eidgenössische Technische Hochschule.
+Fachwissenschaftliche
+Zulassungsvoraussetzungen
 
-Ausländische
-Ausweise
+§ 31. 1 Die Zulassung zu einem Masterstudiengang setzt neben
+der Erfüllung der formalen Zulassungsvoraussetzungen die Erfüllung
+der fachwissenschaftlichen Zulassungsvoraussetzungen der gewählten
+Studienprogramme des Masterstudiengangs voraus.
+2 Die für die einzelnen Masterstudienprogramme qualifizierenden
+Studienrichtungen oder erforderlichen Kenntnisse und Fähigkeiten
+(Anforderungsprofil) sind in den Studienordnungen aufgeführt.
+3 Einzelheiten sind in den Ausführungsbestimmungen gemäss § 3
+geregelt.
 
-§ 40. 1 Die Zulassungskommission legt unter Berücksichtigung der
-Gleichwertigkeit mit einer schweizerischen gymnasialen Maturität und
-gesamtschweizerischen Richtlinien fest, welche ausländischen gymnasialen Vorbildungsausweise anerkannt oder zum Teil anerkannt sind.
-2 Die Beurteilung ausländischer Vorbildungsausweise wird in der
-Liste der Rektorenkonferenz der Schweizer Universitäten über die
-Bewertung ausländischer Vorbildungsausweise für das Studium an
-schweizerischen Hochschulen veröffentlicht.
+Zulassung zum
+Masterstudium
+mit Bedingungen und/oder
+Auflagen
 
-Andere
-Ausweise und
-Besitzstandsgarantie
+§ 32. 1 Die Zulassung zum Masterstudium kann mit Bedingungen
+und/oder Auflagen gemäss §§ 19 f. erfolgen.
+2 Für die Zulassung zu einem konsekutiven Masterstudienprogramm
+können Bedingungen nur dann verfügt werden, wenn kein Bachelorstudienprogramm einer kantonalen Universität oder einer Eidgenössischen Technischen Hochschule vorliegt, das einer entsprechenden
+Studienrichtung zugeordnet ist.
 
-§ 41. 1 Die Zulassungskommission kann andere Ausweise für die
-Zulassung anerkennen. Sie kann zuvor die Stellungnahme der zuständigen Fakultät einholen.
-2 Inhaberinnen und Inhaber von Hochschulzulassungsausweisen,
-die bis zum Inkrafttreten der vorliegenden Verordnung zum Studium
-zugelassen waren, können sich weiterhin im Umfang ihrer damaligen
-Berechtigung immatrikulieren.
+7. Abschnitt: Zulassung zum Doktoratsstudium
+Formale
+Zulassungsvoraussetzungen
+
+§ 33. 1 Die Zulassung zu einem Doktoratsstudium setzt einen der
+folgenden Abschlüsse voraus:
+a. Masterdiplom oder gleichwertiger Abschluss einer schweizerischen
+universitären Hochschule im Sinne des Bundesgesetzes über die
+Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich7,
+b. Masterdiplom oder gleichwertiger Abschluss einer staatlich anerkannten ausländischen universitären Hochschule.
 
 10
 
@@ -447,73 +442,82 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-§ 42. 1 Sind die Zulassungsvoraussetzungen gemäss §§ 37–40 nicht Gaststudierende
-erfüllt, werden Gesuchstellerinnen und Gesuchsteller für die Dauer
-von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
-2 Die Zulassung als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
-3 Sie kann in begründeten Fällen auf höchstens vier Semester verlängert werden.
+2 Die Fakultäten können in ihren Promotionsverordnungen vorsehen, dass zusätzlich folgende Abschlüsse die Zulassung zu einem
+Doktoratsstudium ermöglichen können:
+a. Masterdiplom einer schweizerischen Fachhochschule oder Pädagogischen Hochschule im Sinne des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen
+Hochschulbereich7,
+b. Masterdiplom einer ausländischen Fachhochschule oder Pädagogischen Hochschule, die über eine Anerkennung eines Staates verfügt, der das Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen
+Region (Lissabonner Konvention)8 ratifiziert hat.
+3 Ein Abschluss eines Weiterbildungsstudiengangs berechtigt nicht
+zur Zulassung zu einem Doktoratsstudium.
+4 Ein Masterdiplom gemäss Abs. 1 lit. b und Abs. 2 lit. b muss an
+einer staatlich anerkannten universitären Hochschule des betreffenden Hochschulbereichs zum Zugang zum Doktoratsstudium berechtigen.
+5 Einzelheiten sind in den Ausführungsbestimmungen gemäss § 3
+geregelt.
 
-4. Abschnitt: Zulassung zu einem Studiengang mit Masterabschluss
-§ 43. 1 Die Zulassung an allen Fakultäten in einen Studiengang mit VorausMasterabschluss erfolgt für Inhaberinnen und Inhaber eines Bachelor- setzungen
-diploms der entsprechenden Studienrichtung einer schweizerischen
-universitären Hochschule ohne weitere Bedingungen.
-2 Von Inhaberinnen und Inhabern eines Bachelordiploms einer
-anderen Studienrichtung kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit
-Bedingungen).
-3 Für die Zulassung zu den Spezialisierten Masterstudiengängen
-können zusätzliche, für alle Bewerberinnen und Bewerber identische
-Bedingungen gestellt werden.
-4 Für Absolventinnen und Absolventen von Bachelorstudiengängen
-an Fachhochschulen und Pädagogischen Hochschulen gilt die Vereinbarung der Rektorenkonferenz der Schweizer Universitäten mit der
-Rektorenkonferenz der Fachhochschulen der Schweiz und der Schweizerischen Konferenz der Rektorinnen und der Rektoren der Pädagogischen Hochschulen betreffend die Durchlässigkeit zwischen den
-Hochschultypen. Zusätzlich muss beim Bachelorabschluss die Gesamtnote 5,0 oder B erreicht worden sein.
-5 In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden,
-die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
-§ 44. 1 Inhaberinnen und Inhaber eines Bachelordiploms, welchen Studierende
-für die Zulassung zu einem Masterstudium Bedingungen gemäss § 43 in der Masterauferlegt wurden, werden in eine Mastervorbereitungsphase immatri- vorbereitungsphase
-kuliert.
-2 Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
+§ 34. 1 Die Zulassung zu einem Doktoratsstudium setzt neben der FachwissenErfüllung der formalen Zulassungsvoraussetzungen die Erfüllung der schaftliche
+Zulassungsfachwissenschaftlichen Zulassungsvoraussetzungen voraus.
+voraussetzungen
+2 Die fachwissenschaftlichen Zulassungsvoraussetzungen sind in
+den Promotionsverordnungen oder Doktoratsordnungen geregelt.
+§ 35. 1 Die Zulassung zu einem Doktoratsprogramm setzt die vor- Doktoratsgängige Aufnahme gemäss der jeweiligen Promotionsverordnung oder programme
+Doktoratsordnung voraus.
+2 Für die Aufnahme in ein Doktoratsprogramm können in den Promotionsverordnungen oder Doktoratsordnungen zusätzliche Voraussetzungen festgelegt werden.
+§ 36. Die Zulassung zum Doktoratsstudium kann mit Bedingun- Zulassung zum
+Doktoratsgen und/oder Auflagen gemäss §§ 19 f. erfolgen.
+studium mit
+Bedingungen
+und/oder
+Auflagen
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 11
 
 415.31
+Herausragende
+Qualifikation
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-3 Die zuständige Fakultät entscheidet über eine Zuweisung in den
-entsprechenden Bachelorstudiengang, wenn der Umfang der zu erfüllenden Bedingungen 60 ECTS Credits pro Studienprogramm des Bachelorabschlusses überschreiten würde.
-4 Eine entsprechende Immatrikulation ist auf vier Semester beschränkt.
+§ 37. Studienanwärterinnen und Studienanwärter mit herausragender Qualifikation, aber ohne Abschluss gemäss § 33, können mit Zustimmung der zuständigen Fakultät zum Doktoratsstudium zugelassen
+werden, sofern folgende Gutachten vorliegen:
+a. je ein Gutachten zweier Professorinnen oder Professoren der UZH
+und
+b. ein Gutachten einer von der zuständigen Fakultät bestimmten externen Fachperson.
 
-Ausländische
-Ausweise
+3. Teil: Immatrikulation und Exmatrikulation
+1. Abschnitt: Immatrikulation
+Immatrikulation
 
-§ 45. 1 Ein Bachelordiplom einer ausländischen Universität berechtigt nur zum Masterstudium, wenn dieses, zusätzlich zu den Voraussetzungen unter § 43, an einer Universität im Land, in dem der Bachelor
-erworben wurde, zum Masterstudium berechtigen würde (Studienplatznachweis).
-2 Auf begründeten Antrag der zuständigen Fakultät kann auf den
-Nachweis verzichtet werden.
-3 Studierende, die an ihrer Heimuniversität nicht nach dem Bachelor-Master-Modell studieren und noch keinen akademischen Abschluss
-in der betreffenden Studienrichtung im Heimatland erworben haben,
-können mangels Bachelorabschluss nicht zum Masterstudium zugelassen werden. Unter Beachtung der Rahmenverordnungen der Fakultäten können sie ein Bachelorstudium unter Anrechnung der bisher
-erbrachten Leistungen absolvieren. Eine Zulassung ist nur möglich,
-wenn die Voraussetzungen für die Zulassung im Bachelor gegeben
-sind. Es müssen mindestens 60 ECTS Credits der für den Abschluss
-erforderlichen Credits an der UZH erworben werden. Diese Fälle sind
-in einer Rahmenverordnung zu regeln.
-4 Studierende, die an ihrer Heimuniversität nach dem BachelorMaster-Modell studieren und ihr Studium im Heimatland noch nicht
-abgeschlossen haben, können in Ausnahmefällen bereits vor Abschluss
-des Bachelorstudiums eine Zulassung zum Masterstudium beantragen,
-falls die Vorbildung inhaltlich gleichwertig ist und den Vorgaben in
-Abs. 1 und 2 entspricht. Das Masterdiplom kann nur erworben werden, wenn vorgängig an der Heimuniversität das Bachelordiplom erworben wurde. Diese Fälle sind in einer Rahmenverordnung zu regeln.
-5 Die Zulassung von ausländischen Studierenden, die in ihrem Heimatland bereits einen akademischen Titel in der entsprechenden Studien- bzw. Fachrichtung erlangt haben, obliegt den Fakultäten. Diese
-Fälle sind in einer Rahmenverordnung zu regeln.
+§ 38. 1 Die Immatrikulation vollzieht die Zulassung und begründet die Aufnahme als Studentin oder Student an der UZH mit den
+damit verbundenen Rechten und Pflichten.
+2 Für die Teilnahme an einem Studiengang sind Studiengebühren
+zu entrichten. Die Immatrikulation wird wirksam, wenn die Studiengebühren beglichen wurden.
+3 Nachdem die Immatrikulation wirksam ist, erhalten die Studierenden einen Studierendenausweis und eine Bestätigung über die Immatrikulation.
 
-Gaststudierende
+Durch
+Immatrikulation
+erlangte Rechte
 
-§ 46. 1 Sind die Zulassungsvoraussetzungen gemäss §§ 43 und 45
-nicht erfüllt, können bei begründeten Ausnahmen Gesuchstellerinnen
-und Gesuchsteller für die Dauer von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen werden, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
+§ 39. 1 Die Immatrikulation berechtigt insbesondere,
+a. die universitären Lehrveranstaltungen zu besuchen und sich zu Leistungsnachweisen anzumelden, sofern die erforderlichen Voraussetzungen der Fakultäten erfüllt sind,
+b. universitäre Einrichtungen wie Bibliotheken, digitale Infrastruktur
+und Beratungsangebote zu nutzen.
+2 Studierende im Bachelor-, Master- oder Lehrdiplomstudium sowie
+Doktorierende sind berechtigt, akademische Abschlüsse zu erwerben.
+3 Weiterbildungsstudierende sind berechtigt, den für den jeweiligen Studiengang vorgesehenen Abschluss zu erwerben.
+
+Mit der
+Immatrikulation
+verbundene
+Pflichten
+
+§ 40. Die Immatrikulation verpflichtet insbesondere,
+a. die Studiengebühren fristgerecht zu entrichten,
+b. die Änderung der Identitätsdaten unter Vorlage der entsprechenden amtlichen Ausweise der UZH umgehend zu melden,
+c. die Änderung der Kontaktdaten der UZH innert zehn Tagen zu
+melden,
 
 12
 
@@ -521,36 +525,42 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-2 Die Zulassung als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
+d. die digitale Infrastruktur mindestens alle sieben Tage zu nutzen,
+um Dokumente bzw. Daten abzurufen,
+e. die administrativen Vorgänge wie Modulbuchung, Studiengangsund -programmwechsel und Anmeldung zum Abschluss fristgerecht über die digitale Infrastruktur vorzunehmen.
+§ 41. 1 Studierende haben so lange immatrikuliert zu bleiben, wie Immatrikulationssie Leistungen der UZH beanspruchen.
+obligatorium
+2 Die Einhaltung des Immatrikulationsobligatoriums wird bei der
+Anmeldung zum Abschluss durch die Fakultäten überprüft.
+§ 42. 1 Studierende sind verpflichtet, sich mit dem Studierenden- Immatrikuausweis auszuweisen, wenn sie Leistungen der UZH in Anspruch neh- lationsnachweis
+men möchten.
+2 Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der
+entsprechenden Leistung ausgeschlossen.
+§ 43. 1 Studierende können in der Regel nicht gleichzeitig in meh- Immatrikulation
+in mehreren
+reren Studiengängen an der UZH immatrikuliert sein.
+Studiengängen
+2 Ausnahmen bedürfen der Bewilligung durch die Abteilung Stuan der UZH
+dierende und die zuständigen Fakultäten.
+3 Werden mehrere Studiengänge gleichzeitig absolviert, sind für
+jeden einzelnen Studiengang die Studiengebühren zu entrichten.
+4 Abs. 1–3 gelten nicht für Studierende, die gleichzeitig immatrikuliert sind in
+a. den Studiengang «Lehrdiplom für Maturitätsschulen» (ein Unterrichtsfach oder zwei Unterrichtsfächer) und
+b. einen Masterstudiengang, dessen Abschluss zur Erlangung des
+Lehrdiploms für Maturitätsschulen im jeweiligen Unterrichtsfach
+oder den jeweiligen Unterrichtsfächern vorausgesetzt ist.
+§ 44. 1 Studierende im Bachelor-, Master- oder Lehrdiplomstu- Immatrikulation
+dium sowie Doktorierende können in der Regel nicht gleichzeitig an an mehreren
+Hochschulen
+mehreren Hochschulen immatrikuliert sein.
+2 Ausnahmen bedürfen der Bewilligung durch die Abteilung Studierende und die zuständige Fakultät.
+§ 45. 1 Studierenden im Bachelor-, Master- oder Lehrdiplomstu- Urlaub
+dium sowie Doktorierenden kann auf Antrag Urlaub gewährt werden.
+Es können insbesondere folgende Gründe geltend gemacht werden:
+a. Krankheit,
+b. Unfall,
 
-3. Teil: Doktorierende
-§ 47. 1 Für die Anmeldung haben die Bewerberinnen und Bewer- Erforderliche
-Unterlagen
-ber der Universität folgende Unterlagen einzureichen:
-a. das ausgefüllte Anmeldeformular,
-b. einen zur Zulassung berechtigenden Vorbildungsausweis,
-c. eine durch die betreuende Dozentin oder den betreuenden Dozenten visierte Bestätigung,
-d. ein Anerkennungs- und/oder ein Aufnahmebescheid der Fakultät
-in das entsprechende Doktoratsprogramm. Nach Vorlegen des Bescheids bzw. der Bescheide bezahlen Doktorierende eine reduzierte
-Kollegiengeldpauschale,
-e. ein Passfoto,
-f. Nachweis über die Bezahlung der Anmeldegebühr,
-g. allfällige weitere von der Universität im Einzelfall verlangte Unterlagen.
-2 Alle Unterlagen sind im Original einzureichen.
-3 Falls ein Ausweis nicht in deutscher, französischer, italienischer
-oder englischer Sprache abgefasst ist, ist eine beglaubigte Übersetzung
-in einer der genannten Sprachen beizulegen.
-§ 48. 1 Die Zulassung zur Doktoratsstufe kann für Inhaberinnen Vorausund Inhaber eines Masterdiploms der entsprechenden Fachrichtung setzungen
-unter folgenden Voraussetzungen erfolgen:
-a. Besitz eines anerkannten schweizerischen universitären Abschlusses auf Masterstufe,
-b. Besitz eines Ausweises über eine, zum schweizerischen universitären Masterabschluss gemäss Litera a gleichwertig anerkannte Vorbildung,
-c. weitere Voraussetzungen, welche die Fakultäten in den Promotionsordnungen vorsehen können.
-2 In allen Fällen kann der Abschluss des Doktorats vom Nachweis
-weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die
-im absolvierten Masterstudium nicht erworben wurden (Zulassung mit
-Auflagen).
-
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 13
 
@@ -558,38 +568,52 @@ Auflagen).
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-3 Für die Zulassung zu den Doktoratsprogrammen können zusätzliche, für alle Bewerberinnen und Bewerber identische Voraussetzungen festgelegt werden.
-4 Wenn es sich nicht um eine als gleichwertig anerkannte Vorbildung
-gemäss Abs. 1 handelt, kann vor der Zulassung der Erwerb zusätzlicher
-Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen). In diesen Fällen erfolgt die Zulassung in eine sogenannte Doktoratsvorbereitungsphase oder in einen Masterstudiengang.
-5 Ein Masterabschluss der Weiterbildungsstufe berechtigt nicht
-zur Zulassung zum Doktorat.
+c.
+d.
+e.
+f.
+g.
 
-Studierende in
-der Doktoratsvorbereitungsphase
+Mutterschaft,
+Betreuung von Kindern und Familienangehörigen,
+Militär- oder Zivildienst,
+nichtobligatorisches Praktikum,
+freie Mobilität.
+2 Der Urlaub ist auf zwei Semester pro Studienstufe beschränkt. In
+begründeten Fällen kann er auf vier Semester verlängert werden.
+3 Doktorierende können zudem während der Publikationsphase für
+maximal vier Semester beurlaubt werden.
+4 Studierenden, die gleichzeitig in mehreren Studiengängen immatrikuliert sind, wird der Urlaub nur für alle Studiengänge gleichzeitig
+gewährt.
+5 Während des Urlaubs bleiben die Studierenden immatrikuliert,
+sind jedoch in dieser Zeit nicht berechtigt, Module zu buchen, ECTS
+Credits zu erwerben und sich für den Abschluss anzumelden.
+6 Es sind keine Studiengebühren zu entrichten.
+Studiengangsoder Studienprogrammwechsel
 
-§ 49. 1 Inhaberinnen und Inhaber eines Masterdiploms, welchen
-für die Zulassung zum Doktorat Bedingungen gemäss § 48 auferlegt
-wurden, werden in eine Doktoratsvorbereitungsphase immatrikuliert.
-2 Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
-3 Die zuständige Fakultät entscheidet über eine Zuweisung in den
-entsprechenden Masterstudiengang, wenn der Umfang der zu erfüllenden Bedingungen 60 ECTS Credits des Masterabschlusses überschreiten würde.
-4 Eine entsprechende Zulassung ist auf vier Semester beschränkt.
-5 In der Doktoratsvorbereitungsphase ist die vollständige Kollegiengeldpauschale zu entrichten.
+§ 46. Wird ein Studiengangs- oder Studienprogrammwechsel beantragt, findet erneut eine vollumfängliche Zulassungsprüfung statt.
 
-Immatrikulationslücken
+Studierfähigkeit
 
-§ 50. Bei unbegründeten Immatrikulationslücken kann die Annahme der Dissertation verweigert werden. In begründeten Fällen kann
-die Universitätsleitung den Doktorierenden gestatten, durch Nachzahlung die Immatrikulationslücken zu schliessen.
+§ 47. 1 Liegen dokumentierte Hinweise für eine medizinisch bedingte Studierunfähigkeit vor, so kann die zuständige Fakultät oder das
+zuständige Universitätsleitungsmitglied bei der Universitätsleitung einen
+Antrag auf Prüfung der Studierfähigkeit stellen.
+2 Die Universitätsleitung ist befugt, hierzu ein ärztliches Zeugnis zu
+verlangen sowie eine vertrauensärztliche Untersuchung anzuordnen.
+3 Wird die Mitwirkungspflicht seitens der oder des Studierenden
+verweigert, entscheidet die Universitätsleitung aufgrund der Akten.
+4 Liegt eine Studierunfähigkeit vor, kann die Universitätsleitung
+die Exmatrikulation beschliessen.
 
-4. Teil: Studierende in besonderen Studiengängen
-Gesuchstellung
+2. Abschnitt: Exmatrikulation
+Grundsatz
 
-§ 51. 1 Für die Immatrikulation als Studierende in besonderen
-Studiengängen haben die Bewerberinnen und Bewerber ein schriftliches Gesuch unter Beilage der verlangten Nachweise an die Universität zu richten.
-2 Für die Bewerbung ist eine Anmeldegebühr zu entrichten.
-3 Einzelne Lehrprogramme können eigene Anmeldemodalitäten
-festlegen.
+§ 48. Durch die Exmatrikulation erlöschen alle mit der Immatrikulation erworbenen Rechte.
+
+Exmatrikulation auf Antrag
+
+§ 49. Studierende können die Exmatrikulation auf Ende eines
+Semesters beantragen.
 
 14
 
@@ -597,84 +621,77 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-§ 52. Mit dem Gesuch haben die Bewerberinnen und Bewerber Erforderliche
-Unterlagen
-folgende Unterlagen einzureichen:
-a. das ausgefüllte Anmeldeformular,
-b. die gemäss §§ 53 und 54 zur Immatrikulation berechtigenden Ausweise und Unterlagen im Original,
-c. ein Passfoto,
-d. Nachweis über die Bezahlung der Anmeldegebühr,
-e. allfällige weitere von der Universität im Einzelfall verlangte Unterlagen,
-f. allfällige weitere von der jeweiligen Kursleitung verlangte Unterlagen.
-§ 53. Voraussetzungen für die Immatrikulation als Studierende in Notariatsbesonderen Studiengängen zur Vorbereitung auf das Notariatsexamen examen
-sind ein Ausweis über die abgeschlossene Berufslehre auf einem Notariat oder Ausweise über eine entsprechende gleichwertige Ausbildung.
-§ 54. Voraussetzung für die Immatrikulation als Studierende in Kolloquium
-besonderen Studiengängen zur Vorbereitung auf das Kolloquium des des kantonalen
-kantonalen Kirchenrats ist eine Bestätigung des Kirchenrats des Kan- Kirchenrats
-tons Zürich über das eingereichte Gesuch um Zulassung zum Kolloquium.
+§ 50. Die Exmatrikulation durch die UZH wird vorgenommen: Exmatrikuladurch die
+a. nach Beendigung eines Weiterbildungsstudiengangs gemäss § 59, tion
+UZH
+eines besonderen Programms und nach Ablauf eines Mobilitätsaufenthalts von Studierenden anderer Hochschulen,
+b. als Folge einer endgültigen Abweisung aus einem Studiengang
+oder Studienprogramm, sofern der oder die betreffende Studierende keinen entsprechenden Wechsel gemäss § 46 beantragt hat,
+c. als Folge eines von der zuständigen Fakultät verfügten Exmatrikulationsgrunds bei einem Doktoratsstudium, sofern keine Immatrikulation in einem anderen Studiengang vorliegt,
+d. auf das Ende des vorangegangenen Semesters, sofern die Studiengebühren nicht fristgerecht beglichen wurden,
+e. als Folge eines von den Disziplinarorganen verfügten Ausschlusses
+von der UZH,
+f. als Folge eines Beschlusses der Universitätsleitung gemäss Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich3,
+g. als Folge eines Beschlusses der Universitätsleitung wegen Studierunfähigkeit.
 
-5. Teil: Studierende in Weiterbildungsstudiengängen
-§ 55. Die Voraussetzungen zur Zulassung zu den Weiterbildungs- Zulassung
-studiengängen und Fortbildungskursen richten sich nach der Verordnung oder dem Reglement des jeweiligen Weiterbildungsstudiengangs.
-Die Leitungen der Weiterbildungsstudiengänge melden der Universität die zur Immatrikulation vorgesehenen Studierenden in Weiterbildungsstudiengängen.
-§ 56. 1 Die Anmeldung erfolgt bei der Leitung des jeweiligen Wei- Immatrikuterbildungsstudiengangs, die der zuständigen Stelle die notwendigen lationsverfahren
-Unterlagen zur Immatrikulation überweist.
-2 Die Leitung des Weiterbildungsstudiengangs teilt den Studierenden in Weiterbildungsstudiengängen die vollzogene Immatrikulation
-mit.
+4. Teil: Studierende anderer Hochschulen an der UZH
+§ 51. 1 Die Zulassung Studierender anderer Hochschulen im Rah- Studierende
+men eines Abkommens erfolgt gemäss den darin festgehaltenen Be- im Rahmen
+eines
+stimmungen.
+Abkommens
+2 Sofern das Abkommen dies vorsieht, können die Studierenden
+an der UZH einen Abschluss erwerben (Joint Degree oder Double
+Degree).
+3 Bezahlen die Studierenden an der anderen Hochschule Studiengebühren, sind an der UZH keine Studiengebühren zu entrichten.
+§ 52. 1 Studierende, die an einer anderen kantonalen Universität Studierende
+oder einer Eidgenössischen Technischen Hochschule auf der Bachelor-, im Rahmen der
+Master- oder Doktoratsstufe immatrikuliert sind, können an der UZH freien Mobilität
+für den Besuch einzelner Lehrveranstaltungen der betreffenden Studienstufe zugelassen werden.
+2 Bezahlen sie an der anderen Hochschule die vollen Studiengebühren, sind an der UZH keine Studiengebühren zu entrichten.
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 15
 
 415.31
+Gaststudierende
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
-Gebühren
+§ 53. 1 Studierende, die an einer staatlich anerkannten ausländischen universitären Hochschule immatrikuliert sind, können an der
+UZH im Rahmen eines selbstorganisierten Aufenthalts als Gaststudierende zugelassen werden, wenn sie
+a. an der Heimuniversität auf der Bachelor-, Master- oder Doktoratsstufe studieren und
+b. die zuständige Fakultät zustimmt.
+2 Die Zulassung wird auf die entsprechende Studienstufe erteilt.
+3 Die Immatrikulation ist auf zwei Semester beschränkt. In begründeten Fällen kann sie auf höchstens vier Semester verlängert werden.
+4 Gaststudierende haben während der gesamten Dauer der Immatrikulation an der UZH an der ausländischen universitären Hochschule
+immatrikuliert zu bleiben.
+5 Bezahlen sie an der anderen Hochschule die vollen Studiengebühren, sind an der UZH keine Studiengebühren zu entrichten.
 
-§ 57. 1 Studierende in einem Weiterbildungsstudiengang bezahlen
-eine individuelle, durch das jeweilige Reglement des Weiterbildungsstudiengangs festgelegte Gebühr sowie die obligatorischen Semesterbeiträge.
-2 Mit der Immatrikulation zum Weiterbildungsstudiengang verpflichten sie sich grundsätzlich zur Bezahlung des gesamten, im jeweiligen
-Reglement vorgesehenen Betrages.
+5. Teil: Studierende in besonderen Programmen
+Notariatsprogramm
 
-Exmatrikulation
+§ 54. Studienanwärterinnen und Studienanwärter, die sich auf eine
+Notariatsprüfung vorbereiten, werden zum Notariatsprogramm zugelassen, sofern sie über einen Ausweis über die abgeschlossene Berufslehre auf einem Notariat oder einen Ausweis über eine entsprechende
+gleichwertige Ausbildung verfügen.
 
-§ 58. 1 Die Exmatrikulation erfolgt mit dem Abschluss des Weiterbildungsstudiengangs oder dem definitiven Ausschluss aus dem Weiterbildungsstudiengang.
-2 Die Leitung des Weiterbildungsstudiengangs teilt der zuständigen
-Stelle der Universität den Abschluss mit.
+Ergänzungsprogramm zur
+Berufsausübung
 
-Reguläre
-Immatrikulatios
-vorschriften
+§ 55. 1 Inhaberinnen und Inhaber eines universitären Diploms
+können zum Ergänzungsprogramm zugelassen werden, sofern
+a. sie für die Berufsausübung in der Schweiz ein Bewilligungs- oder
+Anerkennungsverfahren durch den Bund, die Kantone oder die
+reformierte Kirche zu durchlaufen haben,
+b. sie hierfür an einer schweizerischen universitären Hochschule ergänzende Kenntnisse und Fähigkeiten erwerben müssen,
+c. sie über ein entsprechendes Schreiben der für die Bewilligung zuständigen Stelle verfügen und
+d. die zuständige Fakultät der Zulassung zustimmt.
+2 Die Immatrikulation ist auf vier Semester beschränkt.
 
-§ 59. 1 Für Studierende im Studiengang Master of Advanced Studies in Secondary and Higher Education gelten anstelle der §§ 56–58 die
-regulären Immatrikulationsvorschriften, 1. Teil, 3. und 4. Abschnitt.
-2 Diese Regelung gilt auch für andere Weiterbildungsstudiengänge,
-in deren Reglementen die regulären Immatrikulationsvorschriften,
-1. Teil, 3. und 4. Abschnitt, vorgesehen sind.
+Kurzprogramme
 
-6. Teil: Auditorinnen und Auditoren
-Voraussetzungen für
-die Registrierung
-
-§ 60. 1 Voraussetzung für die Registrierung als Auditorin oder
-Auditor ist das zurückgelegte 16. Altersjahr.
-2 In begründeten Ausnahmefällen kann auch jüngeren Personen die
-Registrierung als Auditorin oder Auditor gestattet werden.
-
-Umfang der
-Registrierung
-
-§ 61. 1 Die Registrierung als Auditorin oder Auditor beschränkt
-sich auf höchstens zwölf Wochenstunden und auf den Besuch von Vorlesungen der Theologischen, der Rechtswissenschaftlichen, der Wirtschaftswissenschaftlichen, der Philosophischen und der Mathematischnaturwissenschaftlichen Fakultät.
-2 Der Besuch von anderen Lehrveranstaltungen der genannten
-Fakultäten bedarf der Zustimmung der oder des Dozierenden.
-3 Der Besuch von Lehrveranstaltungen der Medizinischen Fakultät
-und der Vetsuisse-Fakultät ist nur mit schriftlicher Zustimmung der
-oder des Dozierenden und des Dekanats der betreffenden Fakultät
-gestattet, soweit es sich nicht um Vorlesungen handelt, die von den
-Dekanaten der Medizinischen Fakultät oder der Vetsuisse-Fakultät
-semesterweise als öffentlich zugänglich erklärt werden.
+§ 56. Für Kurzprogramme richten sich die Zulassungsvoraussetzungen, das Zulassungsverfahren sowie die Gebühren nach den Bestimmungen des betreffenden Programms.
 
 16
 
@@ -682,35 +699,86 @@ V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
-4 Der Besuch von Laboratorien bedarf der Zustimmung des zuständigen Instituts.
-5 Von Auditorinnen und Auditoren erbrachte Studienleistungen
+6. Teil: Weiterbildungsstudierende
+§ 57. 1 Die Zulassung und Immatrikulation richten sich nach der Zulassung und
+Verordnung oder dem Reglement des jeweiligen Weiterbildungsstu- Immatrikulation
+diengangs.
+2 Die Leitung des jeweiligen Weiterbildungsstudiengangs übermittelt der zuständigen Stelle der UZH die für die Immatrikulation nötigen Daten und Unterlagen der zugelassenen Personen.
+§ 58. 1 Weiterbildungsstudierende bezahlen individuelle, in der Gebühren
+Verordnung oder dem Reglement des jeweiligen Weiterbildungsstudiengangs festgelegte Studiengebühren.
+2 Mit der Immatrikulation in den Weiterbildungsstudiengang verpflichten sie sich grundsätzlich zur Bezahlung des gesamten vorgesehenen Betrages.
+§ 59. 1 Die Exmatrikulation erfolgt
+Exmatrikulation
+a. mit dem Abschluss des Weiterbildungsstudiengangs oder
+b. dem definitiven Ausschluss vom Weiterbildungsstudiengang.
+2 Die Leitung des Weiterbildungsstudiengangs teilt der zuständigen
+Stelle der UZH den Abschluss oder den definitiven Ausschluss mit.
+
+7. Teil: Auditorinnen und Auditoren
+§ 60. 1 Als Auditorinnen und Auditoren gelten Personen, die ohne Auditorinnen
+Immatrikulation für die Teilnahme an einzelnen Lehrveranstaltungen und Auditoren
+registriert sind.
+2 Sie sind nicht berechtigt, ECTS Credits oder akademische Abschlüsse zu erwerben.
+§ 61. 1 Voraussetzung für die Registrierung als Auditorin oder Voraussetzungen
+Auditor ist das zurückgelegte 16. Altersjahr.
+für die
+2 In begründeten Ausnahmefällen kann auch jüngeren Personen
+Registrierung
+die Registrierung als Auditorin oder Auditor gestattet werden.
+§ 62. 1 Die Registrierung ist für höchstens 12 Wochenstunden Umfang der
+möglich und nur für den Besuch von Lehrveranstaltungen, die im Vor- Registrierung
+lesungsverzeichnis für Auditorinnen und Auditoren freigegeben sind.
+2 Von Auditorinnen und Auditoren erbrachte Studienleistungen
 werden für ein Studium nicht angerechnet.
 
-§ 62. Die Registrierung erfolgt semesterweise bei der Abteilung Registrierung
-Rechnungswesen.
-
-7. Teil: Schlussbestimmungen
-§ 63. 1 Für Studierende gemäss §§ 4–10, die sich in einem Stu- Übergangsdiengang befinden, welcher nicht gemäss den Bologna-Richtlinien der regelung
-Schweizerischen Universitätskonferenz geführt wird, gelten die Bestimmungen des 1. Teils, 2. bis 4. Abschnitt.
-2 Für ordentliche Studierende gemäss Abs. 1 gelten auch die Bestimmungen des 2. Teils, 1. und 2. Abschnitt.
-3 Für Doktorierende gemäss Abs. 1 gilt auch § 50.
-4 Im Übrigen gilt das bisherige Recht.
-
-1
-
-OS 66, 408; Begründung siehe ABl 2011, 1443.
-Inkrafttreten: 1. August 2011.
-3 LS 415.11.
-4 LS 415.116.
-5 LS 415.33.
-6 LS 415.432.
-7 LS 415.456.1.
-8 SR 151.3.
-9 SR 414.71.
-10 Fassung gemäss URB vom 10. April 2017 (OS 72, 380; ABl 2017-04-21). In
-Kraft seit 1. Juli 2017.
-2
-
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 17
+
+415.31
+Gebühren
+
+V über die Zulassung zum Studium an der Universität (VZS)
+
+§ 63. Die Gebühren für Auditorinnen und Auditoren richten sich
+nach der Verordnung über die Studiengebühren an der Universität
+Zürich4.
+
+8. Teil: Rechtsschutz
+Einsprache und
+Rekurs
+
+§ 64. 1 Entscheide über eine Zulassung zum Bachelor-, Master-,
+Lehrdiplom- und Doktoratsstudium unterliegen der Einsprache an die
+Abteilung Studierende.
+2 Die Einsprache ist innerhalb von 30 Tagen nach Zustellung des
+Entscheids schriftlich, mit einem Antrag versehen und begründet einzureichen.
+3 Der Einspracheentscheid und alle weiteren Verfügungen gemäss
+dieser Verordnung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+9. Teil: Schlussbestimmungen
+Übergangsbestimmungen
+
+§ 65. 1 Diese Verordnung findet auf alle Zulassungen Anwendung,
+die ab dem 1. Februar 2019 verfügt werden.
+2 Für Zulassungen, die vor dem 1. Februar 2019 verfügt wurden,
+gelten die mit der Zulassung verfügten Modalitäten.
+3 Auf am 1. Februar 2019 bereits immatrikulierte Studierende finden unter Vorbehalt von Abs. 2 die Bestimmungen dieser Verordnung
+Anwendung.
+4 Diese Verordnung geht den jeweiligen am 1. Februar 2019 gültigen Rahmenverordnungen für das Studium in den Bachelor- und
+Masterstudiengängen vor. Für die in dieser Verordnung nicht geregelten
+Bereiche gelten weiterhin die jeweiligen am 1. Februar 2019 gültigen
+Rahmenverordnungen für das Studium in den Bachelor- und Masterstudiengängen.
+1
+
+OS 73, 467; Begründung siehe ABl 2018-09-14.
+Inkrafttreten: 1. Februar 2019.
+3 LS 415.116.
+4 LS 415.321.
+5 LS 415.432.
+6 LS 415.456.1.
+7 SR 414.20.
+8 SR 0.414.8.
+2
+
+18
