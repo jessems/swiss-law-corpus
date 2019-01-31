@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2011-08-01"
-source: "https://zh.odat.ch/cc/414.253.611-073.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.611-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,6 +64,10 @@ Wer ein Modul nicht besteht, muss die nicht bestandenen Leistungsnachweise des M
 
 <sup>3</sup> Die Studienleitung ist für die Eignungsabklärung zuständig und entscheidet über die Zulassung zum Studium.
 
+###### § 7a[^4] Endgültige Abweisung an einer anderen Hochschule
+
+Studienanwärterinnen und Studienanwärter, die an einer anderen Hochschule im Fachbereich Soziale Arbeit endgültig abgewiesen wurden, werden nicht zugelassen.
+
 # C. Praxisausbildung
 
 ###### § 8 Praxisorganisationen und Begleitung
@@ -86,19 +90,25 @@ Die Praxisausbildung findet in einer vom Departement Soziale Arbeit anerkannten 
 
 <sup>3</sup> Die Studienleitung ernennt die Expertinnen und Experten.
 
-###### § 11 Nachbesserung und Nachprüfung
+###### § 11[^5] Nachbesserung
 
-<sup>1</sup> In den Modulen zur Praxisausbildung und Bachelorarbeit kann eine Nachbesserung erbracht werden, wenn die Praxisausbildung oder die Bachelorarbeit mit einer Note zwischen 3,50 und 3,99 bewertet wurde.
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurden, kann eine Nachbesserung erbracht werden, wenn die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht oder es sich um Module zur Praxisausbildung oder die Bachelorarbeit handelt.
 
-<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 bewertet.
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 oder mit dem Prädikat «bestanden» bewertet.
 
-<sup>3</sup> Es werden keine Nachprüfungen durchgeführt.
+<sup>3</sup> Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
 
-###### § 12 Bachelorarbeit
+###### § 11a[^4] Nachprüfung
 
-<sup>1</sup> Mit der Bachelorarbeit kann im Vollzeitstudium im fünften Semester begonnen werden.
+<sup>1</sup> Für andere Formen von Leistungsnachweisen, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachprüfung möglich)» bewertet wurden, kann eine Nachprüfung angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
 
-<sup>2</sup> Die Studienleitung legt aufgrund des bisherigen Studienverlaufs fest, zu welchem Zeitpunkt Teilzeitstudierende mit der Bachelorarbeit beginnen können.
+<sup>2</sup> Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+
+###### § 12[^5] Bachelorarbeit
+
+<sup>1</sup> Die Bachelorarbeit wird frühestens im fünften Semester des Vollzeitstudiums verfasst. Mit der Bachelorarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
+
+<sup>2</sup> Die Studienleitung legt für Teilzeitstudierende aufgrund ihres bisherigen Studienverlaufs fest, zu welchem Zeitpunkt sie mit der Bachelorarbeit beginnen können.
 
 <sup>3</sup> Der Abgabetermin der Bachelorarbeit wird bei Beginn der Bachelorarbeit festgelegt.
 
@@ -134,6 +144,26 @@ Diese Studienordnung ersetzt das Reglement betreffend den Bachelorstudiengang in
 
 <sup>2</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen durch individuelle Transferregelungen.
 
+# Anhang[^4] zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
 [^1]: OS 66, 264; Begründung siehe ABl 2011, 36. Vom Fachhochschulrat genehmigt am 14. Dezember 2010.
 [^2]: Inkrafttreten: 1. August 2011.
 [^3]: LS 414.252.3.
+[^4]: Eingefügt durch B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
