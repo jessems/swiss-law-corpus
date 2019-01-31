@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.245"
 title: "Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133360/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/133362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23767"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ A. Allgemeine Bestimmungen
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
 ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in Pflege
 des Departements Gesundheit.
-2 Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) und der Fachhochschule St. Gallen (FHS) durchgeführt.
+2 . . .8
 § 2. Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang
 verfahren, zur Eignungsabklärung, zu den zu belegenden Modulen und
 den zu erreichenden Credits sowie zur Master Thesis werden in einem
@@ -44,7 +44,7 @@ det über die Anerkennung.
 2 An der ZHAW oder andernorts erworbene Credits werden während sieben Jahren ab dem Semester ihres Erwerbs angerechnet. Die
 Studiengangleitung entscheidet über Ausnahmen.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 1
 
@@ -85,7 +85,14 @@ b. Vertiefungsrelevante Kompetenzen.
 die Kriterien gemäss Abs. 3 lit. a und b erfüllt werden.
 5 Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung
 zur fachlichen Eignung werden im Anhang festgelegt.
-§ 8.6
+
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 8.6, 7 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+werden nicht zum Studium zugelassen.
 
 2
 
@@ -128,7 +135,7 @@ Ausnahmen entscheidet die Studiengangleitung.
 3 Kriterien für die Zulassung zur Master Thesis werden von der
 Studiengangleitung im Anhang geregelt.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 3
 
@@ -174,6 +181,10 @@ seit 1. Januar 2018.
 seit 1. Januar 2018.
 6 Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In
 Kraft seit 1. Januar 2018.
+7 Eingefügt durch B vom 23. August 2018 (OS 74, 23; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+8 Aufgehoben durch B vom 23. August 2018 (OS 74, 23; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
 2
 
 4
@@ -195,6 +206,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 5
