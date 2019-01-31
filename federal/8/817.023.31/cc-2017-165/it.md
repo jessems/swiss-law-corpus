@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui cosmetici (OCos)"
 short: "OCos"
 lang: "it"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cosmetici
 817.023.31
 
 (OCos)
-del 16 dicembre 2016 (Stato 30 maggio 2017)
+del 16 dicembre 2016 (Stato 1° febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 47 capoverso 5, 54 capoverso 7, 55 capoverso 2, 57 capoverso 2, 58,
@@ -57,9 +57,11 @@ gli obblighi specifici del fabbricante, dell’importatore e del distributore.
 
 3 La
 
-sezione 3 non si applica ai cosmetici artigianali distribuiti localmente,
-nell’ambito circoscritto di un bazar, di una festa scolastica o di una situazione analoga, fatta eccezione per i cosmetici specificamente destinati ai bambini al di sotto di
-3 anni o applicati in zona perioculare e sulle membrane mucose.
+sezione 3 «Valutazione della sicurezza e documentazione informativa sul
+prodotto» non si applica ai cosmetici artigianali distribuiti localmente, nell’ambito
+circoscritto di un bazar, di una festa scolastica o di una situazione analoga, fatta
+eccezione per i cosmetici specificamente destinati ai bambini al di sotto di 3 anni o
+applicati in zona perioculare e sulle membrane mucose.
 Art. 2
 
 Definizioni
@@ -309,14 +311,22 @@ Sostanze vietate
 
 1 In deroga all’articolo 54 capoverso 1 ODerr, per la voce n. 358 dell’allegato II del
 
-regolamento (CE) n. 1223/20092 si applica quanto segue: «Furocumarine, per esempio Trioxysalenum (INN), metossi-5-psoralene, metossi-8-psoralene, salvo tenori
-normali nelle essenze naturali impiegate. Nei prodotti suscettibili di essere esposti al
-sole, le furocumarine devono essere presenti in quantità inferiori a 1 mg/kg nel
-prodotto finito; gli oli essenziali naturali devono essere dosati di conseguenza.»
+regolamento (CE) n. 1223/20092 si applica quanto segue: «Furocumarine, tra cui
+Trioxysalenum (INN), metossi-8-psoralene, metossi-5-psoralene, salvo tenori normali negli oli essenziali naturali impiegati. Nei cosmetici, esclusi profumi, acque da
+toeletta e acqua di Colonia, nel prodotto finale le furocumarine devono essere presenti in quantità inferiori a 1 mg/kg e gli oli essenziali naturali devono essere dosati
+di conseguenza se in caso di uso normale e ragionevolmente prevedibile il cosmetico:
+a.
+
+non è da risciacquare; e
+
+b.
+
+può essere esposto direttamente al sole. »3
+
 2 Nei cosmetici è vietato l’utilizzo di sostanze cancerogene, mutagene o tossiche per
 
 il ciclo riproduttivo (sostanze CMR) classificate nelle categorie di pericolo 1A, 1B o
-2 conformemente al regolamento (CE) n. 1272/2008 secondo la versione dell’allegato 2 numero 1 dell’ordinanza del 5 giugno 20153 sui prodotti chimici (OPChim).
+2 conformemente al regolamento (CE) n. 1272/2008 secondo la versione dell’allegato 2 numero 1 dell’ordinanza del 5 giugno 20154 sui prodotti chimici (OPChim).
 Sono escluse dal divieto le sostanze CMR elencate nell’articolo 54 capoversi 2–5
 ODerr.
 3 La presenza di piccole quantità di una sostanza vietata è tollerata se:
@@ -341,24 +351,23 @@ Art. 7
 Sostanze soggette a restrizioni
 
 In deroga all’articolo 54 capoverso 2 ODerr, per la colonna h della voce 12
-dell’allegato III del regolamento (CE) n. 1223/20094 si applica quanto segue per i
-prodotti per lo sbiancamento o lo schiarimento dei denti: «Vendita destinata esclusivamente ai dentisti, come definiti ai sensi della legge del 23 giugno 20065 sulle
+dell’allegato III del regolamento (CE) n. 1223/20095 si applica quanto segue per i
+prodotti per lo sbiancamento o lo schiarimento dei denti: «Vendita destinata esclusivamente ai dentisti, come definiti ai sensi della legge del 23 giugno 20066 sulle
 professioni mediche, o agli igienisti dentali dipl. SSS, come definiti ai sensi
-dell’ordinanza del DEFR dell’11 marzo 20056 concernente le esigenze minime per il
-riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori. Per ciascun ciclo di utilizzo, la prima utilizzazione è riservata ai
-dentisti o agli igienisti dentali o deve avvenire sotto la loro diretta supervisione se si
-garantisce un livello di sicurezza equivalente. In seguito il prodotto deve essere
-fornito al consumatore per completare il ciclo di utilizzo. Da non utilizzare su persone di età inferiore a 18 anni».
-
-2
+dell’ordinanza del DEFR dell’11 marzo 20057 concernente le esigenze minime per il
+riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specia2
 
 3
 4
 5
 6
+7
 
-Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici (rifusione), GU L 342 del 22.12.2009, pag. 59; modificato
-da ultimo dal regolamento (UE) n. 1198/2016, GU L 198 del 23.7.2016, pag. 10.
+Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
+30 novembre 2009 sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato
+da ultimo dal regolamento (UE) 2017/1410, GU L 202 del 3.8.2017, pag. 1.
+Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019
+(RU 2019 333).
 RS 813.11
 Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
 RS 811.11
@@ -370,6 +379,11 @@ RS 412.101.61
 
 Derrate alimentari e oggetti d’uso
 
+lizzate superiori. Per ciascun ciclo di utilizzo, la prima utilizzazione è riservata ai
+dentisti o agli igienisti dentali o deve avvenire sotto la loro diretta supervisione se si
+garantisce un livello di sicurezza equivalente. In seguito il prodotto deve essere
+fornito al consumatore per completare il ciclo di utilizzo. Da non utilizzare su persone di età inferiore a 18 anni».
+
 Sezione 5: Caratterizzazione, pubblicità e divieto di inganno
 Art. 8
 
@@ -379,7 +393,7 @@ Elenco degli ingredienti nella caratterizzazione
 
 imballaggi dei cosmetici deve figurare, al momento dell’immissione sul
 mercato, l’elenco degli ingredienti, in ordine decrescente di peso, preceduto dal
-termine «Ingredients» e occorre tener conto delle indicazioni seguenti:7
+termine «Ingredients» e occorre tener conto delle indicazioni seguenti:8
 a.
 
 gli ingredienti presenti in concentrazioni inferiori all’1 per cento in massa
@@ -414,20 +428,14 @@ posta tra virgolette;
 f.
 
 gli ingredienti sono elencati secondo la denominazione comune definita
-nell’allegato della decisione 2006/257/CE8. In mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella
+nell’allegato della decisione 2006/257/CE9. In mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella
 nomenclatura generalmente riconosciuta.
 
 2 Se per ragioni pratiche non può essere apposto sulla caratterizzazione, l’elenco
 
 degli ingredienti deve figurare su un foglio di istruzioni, un’etichetta, una fascetta o
-un cartellino allegato o attaccato al cosmetico e un’indicazione scritta o il pittogramma illustrato nell’allegato 2 deve figurare sull’imballaggio.
-3 Per i saponi e le perle da bagno e altri prodotti piccoli, l’elenco degli ingredienti
-
-può figurare su un cartellino collocato vicino al recipiente in cui è contenuto il
-cosmetico offerto in vendita.
-
-7
 8
+9
 
 6
 
@@ -439,9 +447,14 @@ dell’1.6.1996, pag. 1; modificata da ultimo dalla decisione 2006/257/CE, GU L 
 
 Cosmetici. O del DFI
 
-Art. 9
-
 817.023.31
+
+un cartellino allegato o attaccato al cosmetico e un’indicazione scritta o il pittogramma illustrato nell’allegato 2 deve figurare sull’imballaggio.
+3 Per i saponi e le perle da bagno e altri prodotti piccoli, l’elenco degli ingredienti
+
+può figurare su un cartellino collocato vicino al recipiente in cui è contenuto il
+cosmetico offerto in vendita.
+Art. 9
 
 Altre indicazioni sulla caratterizzazione
 
@@ -458,7 +471,7 @@ b.
 
 il nome, la ragione sociale e l’indirizzo del fabbricante, dell’importatore, del
 distributore o della persona responsabile nell’UE secondo l’articolo 4 del
-regolamento (CE) n. 1223/20099; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
+regolamento (CE) n. 1223/200910; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
 
 c.
 
@@ -496,23 +509,23 @@ per ragioni pratiche non possono essere apposte sulla caratterizzazione, le
 indicazioni secondo il capoverso 1 lettera g devono figurare su un foglio di istruzioni, un’etichetta, una fascetta o un cartellino allegato o attaccato al cosmetico e
 un’indicazione scritta o il pittogramma illustrato nell’allegato 2 deve figurare sul
 recipiente o sull’imballaggio.
-Art. 10
 
-Dichiarazioni
-
-1 Le dichiarazioni sotto forma di testi, denominazioni, marchi, immagini o altri
-
-segni, figurativi o meno, non possono essere utilizzate né esplicitamente né implicitamente per attribuire a questi prodotti caratteristiche o funzioni che non possiedono.
-9
+10
 
 Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
 
 7
 
 817.023.31
+Art. 10
 
 Derrate alimentari e oggetti d’uso
 
+Dichiarazioni
+
+1 Le dichiarazioni sotto forma di testi, denominazioni, marchi, immagini o altri
+
+segni, figurativi o meno, non possono essere utilizzate né esplicitamente né implicitamente per attribuire a questi prodotti caratteristiche o funzioni che non possiedono.
 2 Le dichiarazioni utilizzate per i cosmetici devono essere conformi ai criteri elencati
 
 nell’allegato 6.
@@ -539,7 +552,7 @@ b.
 
 composizione quantitativa del cosmetico limitata alle sostanze pericolose
 conformemente al regolamento (CE) n. 1272/2008 nella versione secondo
-l’allegato 2 numero 1 OPChim10;
+l’allegato 2 numero 1 OPChim11;
 
 c.
 
@@ -562,7 +575,7 @@ e di pulizia al fine di garantire la protezione della salute umana.
 alla buona prassi di fabbricazione di cui all’allegato 7, si presume il rispetto della
 buona prassi di fabbricazione.
 
-10
+11
 
 8
 
@@ -596,7 +609,7 @@ Art. 15
 
 Abrogazione di un altro atto legislativo
 
-L’ordinanza del DFI del 23 novembre 200511 sui cosmetici è abrogata.
+L’ordinanza del DFI del 23 novembre 200512 sui cosmetici è abrogata.
 Art. 16
 
 Disposizioni transitorie
@@ -619,7 +632,7 @@ articoli 5 e 12 non sono soddisfatte; in mancanza di una relazione sulla sicurez
 dette sostanze possono ancora essere utilizzate secondo il diritto anteriore fino al
 30 aprile 2021:
 
-11
+12
 
 [RU 2005 6423, 2010 4669, 2012 4747, 2015 1981 n. II 4 3463]
 
@@ -915,7 +928,7 @@ in altri ambiti pertinenti.
 Parte B: Valutazione della sicurezza del cosmetico
 1. Conclusioni della valutazione
 Dichiarazione sulla sicurezza del cosmetico ai sensi dell’articolo 15 della legge del
-20 giugno 201412 sulle derrate alimentari.
+20 giugno 201413 sulle derrate alimentari.
 
 2. Avvertenze e istruzioni per l’uso riportate sulla caratterizzazione
 Dichiarazione relativa alla necessità di indicare sulla caratterizzazione tutte le avvertenze particolari e le istruzioni per l’uso conformemente all’articolo 9 capoverso 1
@@ -931,7 +944,7 @@ Vanno valutate le eventuali interazioni tra le sostanze contenute nel cosmetico.
 Vanno inoltre fornite le motivazioni della considerazione o non considerazione dei
 vari profili tossicologici.
 
-12
+13
 
 RS 817.0
 
@@ -1040,7 +1053,7 @@ Cosmetici. O del DFI
 Allegato 7
 (art. 12 cpv. 3)
 
-Norme tecniche per i cosmetici13
+Norme tecniche per i cosmetici14
 Numero
 
 Titolo
@@ -1051,10 +1064,10 @@ Cosmetici – Pratiche di Buona fabbricazione (GMP) –
 Linee guida sulle Pratiche di Buona Fabbricazione
 (ISO 22716:2007)
 
-13
+14
 
-Le norme menzionate possono essere ottenute e consultate presso l’Associazione svizzera
-di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Le norme menzionate possono essere consultate gratuitamente od ottenute a pagamento
+presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 21
 
