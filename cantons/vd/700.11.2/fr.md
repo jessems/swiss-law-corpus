@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "700.11.2"
 title: "RÈGLEMENT sur l'aménagement du territoire"
 lang: "fr"
-version: "2018-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bc04f05b-3c65-4fd4-aaae-23d92ef82b88/html"
+version: "2019-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eda11e15-a336-4bab-9c0a-b347f3f1df7f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24371"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 22 août 2018
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions
+vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^1]
 
 vu le préavis du Département du territoire et de l'environnement
 
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 1 Objet
 
-<sup>1</sup> Le présent règlement a pour objet l'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (ci-après : la loi).
+<sup>1</sup> Le présent règlement a pour objet l'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (ci-après : la loi)[^1].
 
 ###### Art. 2 Information et participation de la population
 
@@ -41,9 +41,9 @@ arrête
 
 <sup>1</sup> L'autorité chargée de la planification remet au service en charge de l'aménagement du territoire (ci-après : le service), sur papier et sur un support informatique répondant aux normes édictées par le département en charge de l'aménagement du territoire (ci-après : le département), les documents utiles à l'étude des dossiers de planification.
 
-###### Art. 4 Commission cantonale consultative d'aménagement du territoire[^1]
+###### Art. 4 Commission cantonale consultative d'aménagement du territoire[^2]
 
-<sup>1</sup> La commission se compose de 5 membres, dont un président et un vice-président. Elle peut siéger si la majorité de ses membres est présente.
+<sup>1</sup> La commission se compose de 6 à 10 membres dont un président et un vice-président. Elle peut siéger si la majorité de ses membres est présente.
 
 <sup>2</sup> Le Conseil d'Etat désigne ses membres au début de chaque législature.
 
@@ -113,9 +113,9 @@ arrête
 
 ###### Art. 13 Plan directeur intercommunal dans un périmètre compact d'agglomération (projet d'agglomération)
 
-<sup>1</sup> Pour établir un plan directeur intercommunal dans un périmètre compact d'agglomération selon l'article 20 de la loi, l'Etat et les municipalités concernées se réfèrent aux directives de la Confédération pour l'examen et le cofinancement des projets d'agglomération ainsi qu'aux lois spéciales.
+<sup>1</sup> Pour établir un plan directeur intercommunal dans un périmètre compact d'agglomération selon l'article 20 de la loi[^1], l'Etat et les municipalités concernées se réfèrent aux directives de la Confédération pour l'examen et le cofinancement des projets d'agglomération ainsi qu'aux lois spéciales.
 
-<sup>2</sup> Si l'agglomération n'est pas organisée selon les dispositions prévues par la loi du 28 février 1956 sur les communes, l'Etat et les municipalités concernées définissent par convention le mode de gouvernance pour l'établissement et la mise en œuvre du plan.
+<sup>2</sup> Si l'agglomération n'est pas organisée selon les dispositions prévues par la loi du 28 février 1956 sur les communes[^3], l'Etat et les municipalités concernées définissent par convention le mode de gouvernance pour l'établissement et la mise en œuvre du plan.
 
 <sup>3</sup> La convention contient les instances, les règles de fonctionnement, le processus décisionnel ainsi que les sources de financement des instances et des études. Elle est approuvée avant le début des travaux d'établissement du plan.
 
@@ -131,13 +131,13 @@ arrête
 
 <sup>2</sup> Le plan indique les limites et le numéro des parcelles et mentionne le nom des propriétaires intéressés, sauf s'il porte sur des parties importantes de territoire.
 
-<sup>3</sup> Les plans et règlements sont établis conformément à la directive du Conseil d'Etat prévue à l'article 25 de la loi.
+<sup>3</sup> Les plans et règlements sont établis conformément à la directive du Conseil d'Etat prévue à l'article 25 de la loi[^1].
 
 ###### Art. 16 Affectation du domaine public routier
 
-<sup>1</sup> Le domaine public routier affecté selon les articles 11 ss et 22 ss de la loi est régi par le règlement du plan et par la législation spéciale sur les routes et la circulation routière.
+<sup>1</sup> Le domaine public routier affecté selon les articles 11 ss et 22 ss de la loi[^1] est régi par le règlement du plan et par la législation spéciale sur les routes et la circulation routière.
 
-<sup>2</sup> Le domaine public qui a été affecté selon les articles 13 ss de la loi du 10 décembre 1991 sur les routes ne peut être modifié ou réaffecté que selon la procédure prévue par cette loi.
+<sup>2</sup> Le domaine public qui a été affecté selon les articles 13 ss de la loi du 10 décembre 1991 sur les routes[^4] ne peut être modifié ou réaffecté que selon la procédure prévue par cette loi.
 
 ###### Art. 17 Exigences en matière de places de sport, de jeu et de loisirs
 
@@ -153,11 +153,11 @@ arrête
 
 ###### Art. 19 Examen préalable
 
-<sup>1</sup> En vue de leur examen préalable, les projets de plans sont remis en huit exemplaires et sur support informatique au service. Ils sont accompagnés du règlement, du rapport prévu à l'article 47 de l'ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT ; RS 700.1) (ci-après : rapport 47 OAT) et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de mobilité et de tous les autres documents nécessaires.
+<sup>1</sup> En vue de leur examen préalable, les projets de plans sont remis en huit exemplaires et sur support informatique au service. Ils sont accompagnés du règlement, du rapport prévu à l'article 47 de l'ordonnance du 28 juin 2000 sur l'aménagement du territoire[^5] (OAT ; RS 700.1) (ci-après : rapport 47 OAT) et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de mobilité et de tous les autres documents nécessaires.
 
 ###### Art. 20 Enquête publique
 
-<sup>1</sup> Les projets de plan et de règlement sont mis à l'enquête accompagnés du rapport 47 OAT, du rapport d'examen préalable et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de mobilité.
+<sup>1</sup> Les projets de plan et de règlement sont mis à l'enquête accompagnés du rapport 47 OAT[^5], du rapport d'examen préalable et, cas échéant, du rapport d'étude d'impact sur l'environnement et de l'étude de mobilité.
 
 <sup>2</sup> Les observations et oppositions sont adressées au greffe municipal. Elles mentionnent le nom et l'adresse de l'auteur et peuvent être consultées par les intéressés.
 
@@ -197,7 +197,7 @@ arrête
 
 ###### Art. 26 Plan d'affectation valant permis de construire ou autorisation préalable d'implantation
 
-<sup>1</sup> Pour valoir permis de construire, le plan d'affectation doit contenir tous les éléments exigés pour une demande de permis de construire ou d'une demande préalable d'implantation, à savoir les éléments énumérés aux articles 69 ou 70 RLATC. L'enquête publique précise que le plan vaut permis de construire.
+<sup>1</sup> Pour valoir permis de construire, le plan d'affectation doit contenir tous les éléments exigés pour une demande de permis de construire ou d'une demande préalable d'implantation, à savoir les éléments énumérés aux articles 69 ou 70 RLATC[^6]. L'enquête publique précise que le plan vaut permis de construire.
 
 <sup>2</sup> Le service coordonne la circulation du dossier auprès des services concernés. Il établit une synthèse des autorisations cantonales nécessaires ; elle est notifiée simultanément à la décision concernant l'approbation du plan.
 
@@ -205,7 +205,7 @@ arrête
 
 ###### Art. 27 Zones réservées
 
-<sup>1</sup> Les zones réservées établies par la commune ou le département indiquent les buts et les dispositions applicables à la zone délimitée, sous forme de plan et de règlement, accompagnés du rapport 47 OAT.
+<sup>1</sup> Les zones réservées établies par la commune ou le département indiquent les buts et les dispositions applicables à la zone délimitée, sous forme de plan et de règlement, accompagnés du rapport 47 OAT[^5].
 
 <sup>2</sup> Lorsque la durée d'une zone réservée est prolongée, la commune, respectivement le département en informe les propriétaires concernés. Lorsque la commune prolonge la durée de sa zone réservée, elle en informe également le service.
 
@@ -253,7 +253,7 @@ arrête
 
 ###### Art. 33 Identification des parcelles faisant l'objet d'une plus-value
 
-<sup>1</sup> La municipalité identifie les parcelles bénéficiant d'une plus-value sensible. Cette liste est reportée dans le rapport 47 OAT.
+<sup>1</sup> La municipalité identifie les parcelles bénéficiant d'une plus-value sensible. Cette liste est reportée dans le rapport 47 OAT[^5].
 
 <sup>2</sup> Le service contrôle l'exactitude de ces données lors de l'examen préalable.
 
@@ -273,13 +273,13 @@ arrête
 
 ###### Art. 36 Décision de taxation
 
-<sup>1</sup> Le service est compétent pour rendre les décisions de taxation prévues à l'article 68 de la loi, ainsi que pour requérir l'inscription au registre foncier des mentions relatives aux décisions de taxation.
+<sup>1</sup> Le service est compétent pour rendre les décisions de taxation prévues à l'article 68 de la loi[^1], ainsi que pour requérir l'inscription au registre foncier des mentions relatives aux décisions de taxation.
 
 <sup>2</sup> La décision est adressée au débiteur de la taxe ; avant de statuer, le service lui soumet un projet de décision pour détermination.
 
 ###### Art. 37 Contenu de la décision
 
-<sup>1</sup> La décision de taxation détermine la valeur du bien avant et après la mesure d'aménagement, le montant de la plus-value avant déductions au sens de l'article 66, alinéa 1 de la loi et le montant de la taxe sous réserve des déductions qui n'ont pas encore pu être prises en considération à la date de la taxation.
+<sup>1</sup> La décision de taxation détermine la valeur du bien avant et après la mesure d'aménagement, le montant de la plus-value avant déductions au sens de l'article 66, alinéa 1 de la loi[^1] et le montant de la taxe sous réserve des déductions qui n'ont pas encore pu être prises en considération à la date de la taxation.
 
 <sup>2</sup> Elle prévoit l'inscription au registre foncier d'une mention spécifiant le montant de la plus-value et le montant de la taxe.
 
@@ -291,23 +291,23 @@ arrête
 
 ###### Art. 39 Information du service en cas de délivrance d'un permis de construire
 
-<sup>1</sup> Sur la base des informations transmises par le service, la centrale des autorisations en matière de construction (CAMAC) informe le service des permis de construire délivrés sur des parcelles ayant fait l'objet d'une décision de taxation selon l'article 68 de la loi.
+<sup>1</sup> Sur la base des informations transmises par le service, la centrale des autorisations en matière de construction (CAMAC) informe le service des permis de construire délivrés sur des parcelles ayant fait l'objet d'une décision de taxation selon l'article 68 de la loi[^1].
 
 ###### Art. 40 Information en cas d'aliénation d'un bien-fonds
 
 <sup>1</sup> En cas d'aliénation du bien-fonds, ou lors de la conclusion de tout acte juridique pouvant donner lieu à la perception d'un impôt sur les gains immobiliers, le notaire ayant instrumenté l'acte informe le service.
 
-<sup>2</sup> De la même façon, il informe le service des cas donnant lieu à report de la perception de la taxe selon l'article 69, alinéa 2 de la loi.
+<sup>2</sup> De la même façon, il informe le service des cas donnant lieu à report de la perception de la taxe selon l'article 69, alinéa 2 de la loi[^1].
 
 ###### Art. 41 Décision de perception
 
-<sup>1</sup> La décision de perception fixe le montant définitif de la plus-value et de la taxe en prenant en compte les déductions de l'article 66, alinéa 1 de la loi qui n'ont pas encore pu être prises en considération lors de la décision de taxation.
+<sup>1</sup> La décision de perception fixe le montant définitif de la plus-value et de la taxe en prenant en compte les déductions de l'article 66, alinéa 1 de la loi[^1] qui n'ont pas encore pu être prises en considération lors de la décision de taxation.
 
 <sup>2</sup> Avant de statuer, le service soumet un projet de décision de perception au débiteur de la taxe pour détermination.
 
 <sup>3</sup> Il appartient au débiteur de la taxe de renseigner le service au sujet des déductions pouvant être prises en compte dans le cadre de son droit d'être entendu. Il est toutefois rendu attentif à ce point dans le projet de décision.
 
-###### Art. 42 Travaux de peu d'importance[^2]
+###### Art. 42 Travaux de peu d'importance[^7]
 
 <sup>1</sup> La délivrance d'un permis de construire pour des rénovations ou constructions de peu d'importance ne provoque pas la perception de la taxe.
 
@@ -315,11 +315,11 @@ arrête
 
 ###### Art. 43 Cas de déduction postérieurs à la perception
 
-<sup>1</sup> Si l'un des cas de déductions de l'article 66, alinéa 1 de la loi se réalise postérieurement à l'entrée en force de la décision de perception, le débiteur de la taxe en informe sans délai le service.
+<sup>1</sup> Si l'un des cas de déductions de l'article 66, alinéa 1 de la loi[^1] se réalise postérieurement à l'entrée en force de la décision de perception, le débiteur de la taxe en informe sans délai le service.
 
 <sup>2</sup> Le service procède alors à un réexamen de la décision de perception et, cas échéant, restitue le trop perçu au débiteur.
 
-###### Art. 44 Indemnité due au titre d'expropriation matérielle[^3]
+###### Art. 44 Indemnité due au titre d'expropriation matérielle[^8]
 
 <sup>1</sup> Celui à qui une indemnité pour expropriation matérielle est due adresse au service une copie du jugement accompagnée de l'attestation d'entrée en force.
 
@@ -329,7 +329,7 @@ arrête
 
 ###### Art. 45 Fonds pour l'aménagement du territoire
 
-<sup>1</sup> Le fonds prévu à l'article 67, alinéa 1 de la loi est nommé "Fonds pour l'aménagement du territoire" (ci-après : le Fonds).
+<sup>1</sup> Le fonds prévu à l'article 67, alinéa 1 de la loi[^1] est nommé "Fonds pour l'aménagement du territoire" (ci-après : le Fonds).
 
 ###### Art. 46 Gestion
 
@@ -341,7 +341,7 @@ arrête
 
 ###### Art. 48 Mesures de protection ou de valorisation de la forêt en cas de défrichement
 
-<sup>1</sup> Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant une autorisation de défrichement sont dévolus et versés au Fonds cantonal de conservation des forêts visé à l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ; RSV 921.01), jusqu'à concurrence du montant qui aurait été perçu au titre de l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0) et 21 LVLFO.
+<sup>1</sup> Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant une autorisation de défrichement sont dévolus et versés au Fonds cantonal de conservation des forêts visé à l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ; RSV 921.01)[^9], jusqu'à concurrence du montant qui aurait été perçu au titre de l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0)[^10] et 21 LVLFO.
 
 <sup>2</sup> Le service en charge de l'application de la législation forestière indique au service les cas visés par l'alinéa précédent.
 
@@ -361,13 +361,13 @@ arrête
 
 <sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2018.
 
-[^1]: Historique: Modif. 1 du 30.01.2019 (Modification Al. 1; entrée en vigueur au 01.02.2019)
-[^2]: Historique: Modif. 2 du 23.09.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020)
-[^3]: Historique: Modif. 2 du 23.09.2020 (Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020; Abrogation Al. 1; entrée en vigueur au 01.10.2020)
+[^1]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^2]: Historique: Modif. 1 du 30.01.2019 (Modification Al. 1; entrée en vigueur au 01.02.2019)
+[^3]: Loi du 28.02.1956 sur les communes (BLV 175.11)
 [^4]: Loi du 10.12.1991 sur les routes (BLV 725.01)
-[^5]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-[^6]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^7]: Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
-[^8]: Loi forestière du 08.05.2012 (BLV 921.01)
-[^9]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^10]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^5]: Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
+[^6]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^7]: Historique: Modif. 2 du 23.09.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020)
+[^8]: Historique: Modif. 2 du 23.09.2020 (Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020; Abrogation Al. 1; entrée en vigueur au 01.10.2020)
+[^9]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^10]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
