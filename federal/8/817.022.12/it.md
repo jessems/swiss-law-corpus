@@ -4,8 +4,8 @@ sr: "817.022.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/220"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle bevande"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-220-20170501-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/220/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-220-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle bevande
 
 817.022.12
 
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4, 12 capoverso 3, 14 e 36 capoversi 3 e 4
@@ -86,9 +86,11 @@ Derrate alimentari e oggetti d’uso
 
 Tenore di alcool etilico e aggiunta di anidride carbonica
 
-1 Il tenore di alcool etilico delle bevande analcoliche non deve superare lo 0,5 per
+1 Il
 
-cento in volume della bevanda pronta al consumo.
+tenore di alcool etilico delle bevande analcoliche non deve superare lo
+0,5 per cento in volume della bevanda pronta al consumo.
+
 2 L’aggiunta di anidride carbonica è ammessa, fuorché nelle bevande spiritose.
 
 Art. 3
@@ -143,6 +145,7 @@ microbiologici.
 2 Le competenti autorità esecutive cantonali devono essere informate in merito al
 
 risultato delle suddette analisi. Deve essere presentata la documentazione menzionata nell’allegato 1.
+
 2
 
 Bevande. O del DFI
@@ -431,7 +434,9 @@ Definizioni
 
 1 Il succo di frutta è un succo non fermentato ma fermentescibile, ottenuto dalla
 
-parte commestibile di frutti sani e maturi, freschi o conservati mediante refrigerazio4
+parte commestibile di frutti sani e maturi, freschi o conservati mediante refrigerazione, appartenenti a una o più specie. Il succo di frutta possiede il colore, l’aroma e il
+sapore caratteristici dei frutti dai quali proviene.
+4
 
 6
 
@@ -441,8 +446,6 @@ Bevande. O del DFI
 
 817.022.12
 
-ne, appartenenti a una o più specie. Il succo di frutta possiede il colore, l’aroma e il
-sapore caratteristici dei frutti dai quali proviene.
 2 Il succo di frutta da concentrato è un succo ottenuto mediante ricostituzione del
 
 succo di frutta concentrato con acqua potabile.
@@ -499,21 +502,26 @@ con purea di frutta. Per fabbricare succo di frutta da concentrato, è consentit
 la miscelazione di succo di frutta o succo di frutta concentrato con purea di
 frutta o purea di frutta concentrata;
 
+c.
+
+il succo di frutta può contenere:
+
 7
 
 817.022.12
 
 Derrate alimentari e oggetti d’uso
 
-c.
+1.
 
-il succo di frutta può contenere:
-1. il succo di mele, al massimo il 10 per cento in massa di succo di pere
+il succo di mele, al massimo il 10 per cento in massa di succo di pere
 oppure la quantità corrispondente di concentrato,
-2. il succo di pere, al massimo il 10 per cento in massa di succo di mele
+il succo di pere, al massimo il 10 per cento in massa di succo di mele
 oppure la quantità corrispondente di concentrato,
-3. il succo d’arancia, al massimo il 10 per cento in massa di succo di mandarino oppure la quantità corrispondente di concentrato;
+il succo d’arancia, al massimo il 10 per cento in massa di succo di mandarino oppure la quantità corrispondente di concentrato;
 
+2.
+3.
 d.
 
 sono ammesse l’aggiunta al succo di frutta e al succo di frutta da concentrato
@@ -564,21 +572,22 @@ anidro, per correggerne il gusto acido.
 2 Il succo concentrato, disidratato e diluito, destinato alla consegna diretta ai consu-
 
 matori, deve soddisfare i seguenti requisiti:
-a.
 
 8
 
+a.
+
 il succo di frutta concentrato deve essere concentrato almeno alla metà del
 volume del succo di frutta originale;
-
-Bevande. O del DFI
-
-817.022.12
 
 b.
 
 gli aromi, la polpa e le cellule ottenuti mediante processi fisici adeguati da
 frutti della stessa specie possono essere restituiti al succo di frutta concentrato;
+
+Bevande. O del DFI
+
+817.022.12
 
 c.
 
@@ -706,15 +715,12 @@ sono permessi come ingredienti:
 2. sorte di zuccheri o miele fino a un totale di 50 g/kg,
 3. spezie, erbe ed estratti derivati,
 4. succhi di frutta,
+5. siero di latte o scotta che hanno subito una fermentazione acidolattica,
+fino a 100 g/kg.
 
 Bevande. O del DFI
 
-5.
-
 817.022.12
-
-siero di latte o scotta che hanno subito una fermentazione acidolattica,
-fino a 100 g/kg.
 
 2 Il succo di verdura concentrato e il succo di verdura diluito destinati alla consegna
 
@@ -780,20 +786,17 @@ sostanza secca,
 2. «doppio concentrato»
 per almeno il 24 per cento in massa di
 sostanza secca,
+3. «triplo concentrato»
+per almeno il 36 per cento in massa di
+sostanza secca;
 RS 817.022.16
 
 11
 
 817.022.12
-3.
 b.
 
 Derrate alimentari e oggetti d’uso
-
-«triplo concentrato»
-
-per almeno il 36 per cento in massa di
-sostanza secca;
 
 per il succo di verdura diluito: l’indicazione della parte di succo di verdura
 nel prodotto finito, in per cento in massa, e ciò accanto alla denominazione
@@ -846,16 +849,16 @@ l’articolo 19 capoverso 1.
 2 Nella preparazione di nettare di frutta designato con la denominazione specifica o
 
 il nome comune del frutto utilizzato devono essere utilizzate le specie di frutta
+corrispondenti ai nomi botanici che figurano nell’allegato 4. Se la specie di frutta
+non è inclusa nell’allegato 4, si applica il nome botanico o comune corretto.
 
 12
 
 Bevande. O del DFI
 
-817.022.12
-
-corrispondenti ai nomi botanici che figurano nell’allegato 4. Se la specie di frutta
-non è inclusa nell’allegato 4, si applica il nome botanico o comune corretto.
 Art. 29
+
+817.022.12
 
 Caratterizzazione complementare
 
@@ -967,6 +970,7 @@ almeno il 60 per cento della massa.
 2 Lo sciroppo di frutta deve avere un tenore di succo di frutta pari ad almeno il
 
 30 per cento della massa.
+
 7
 
 14
@@ -1092,14 +1096,7 @@ Definizione
 
 Il caffè decaffeinato (caffè senza caffeina) è caffè crudo o torrefatto, il quale, dopo
 la torrefazione, presenta un tenore di caffeina dello 0,1 per cento in massa al massimo, riferito alla sostanza secca.
-
-16
-
-Bevande. O del DFI
-
 Art. 45
-
-817.022.12
 
 Requisiti
 
@@ -1107,6 +1104,12 @@ Requisiti
 
 riamente sottratte con l’estrazione. I quantitativi aggiunti non devono superare i
 quantitativi sottratti.
+16
+
+Bevande. O del DFI
+
+817.022.12
+
 2 Il tenore di acqua non deve essere superiore al:
 
 a.
@@ -1164,18 +1167,20 @@ b.
 
 per l’estratto di caffè in pasta: dal 70 all’85 per cento in massa;
 
-17
-
-817.022.12
 c.
-
-Derrate alimentari e oggetti d’uso
 
 per l’estratto di caffè liquido: dal 15 al 55 per cento in massa.
 
 4 L’estratto di caffè in forma solida o in pasta non deve contenere sostanze diverse
 
 da quelle provenienti dalla sua estrazione.
+
+17
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 5 L’estratto di caffè liquido può contenere sorte di zuccheri, caramellizzate o meno,
 
 fino a un massimo del 12 per cento in massa.
@@ -1231,16 +1236,16 @@ da quelle provenienti dalla sua estrazione.
 3 Il contenuto di sostanze non derivanti dalla cicoria non deve essere superiore
 
 all’1 per cento in massa.
+4 L’estratto di cicoria liquido può contenere sorte di zuccheri fino al 35 per cento in
+
+massa.
+5 Sono vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
+
 18
 
 Bevande. O del DFI
 
 817.022.12
-
-4 L’estratto di cicoria liquido può contenere sorte di zuccheri fino al 35 per cento in
-
-massa.
-5 Sono vietati i procedimenti di idrolisi con aggiunta di acidi o di basi.
 
 Sezione 8: Estratto di altri surrogati di caffè
 Art. 54
@@ -1301,17 +1306,18 @@ la menzione «torrefatto con zucchero» per gli estratti liquidi di caffè e di
 cicoria ottenuti da materie prime torrefatte con zucchero; se sono impiegate
 altre sorte di zuccheri invece dello zucchero, esse devono essere menzionate;
 
+d.
+
+la menzione «zuccherato» o «reso conservabile con zucchero» oppure «con
+aggiunta di zucchero» se lo zucchero è stato aggiunto alla materia prima dopo la torrefazione; se sono impiegate altre sorte di zuccheri invece dello zucchero, esse devono essere menzionate.
+
 RS 817.022.16
 
 19
 
 817.022.12
-d.
 
 Derrate alimentari e oggetti d’uso
-
-la menzione «zuccherato» o «reso conservabile con zucchero» oppure «con
-aggiunta di zucchero» se lo zucchero è stato aggiunto alla materia prima dopo la torrefazione; se sono impiegate altre sorte di zuccheri invece dello zucchero, esse devono essere menzionate.
 
 2 Per le miscele di caffè con surrogati di caffè nonché per le miscele di estratti di
 
@@ -1365,6 +1371,14 @@ farmacologico prevalente.
 5 Per la preparazione di tè di frutti si possono utilizzare unicamente i frutti menzio-
 
 nati all’articolo 21 dell’ordinanza del DFI del 16 dicembre 201611 concernente le
+derrate alimentari di origine vegetale, i funghi e il sale commestibile. Invece dei
+frutti interi possono essere usate anche parti di essi (per es. la buccia).
+Art. 60
+
+Denominazione specifica
+
+Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazione specifica è
+«tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».
 
 11
 
@@ -1375,15 +1389,6 @@ RS 817.022.17
 Bevande. O del DFI
 
 817.022.12
-
-derrate alimentari di origine vegetale, i funghi e il sale commestibile. Invece dei
-frutti interi possono essere usate anche parti di essi (per es. la buccia).
-Art. 60
-
-Denominazione specifica
-
-Per il tè nero, il tè di erbe o il tè di frutti aromatizzato, la denominazione specifica è
-«tè aromatizzato (di erbe o di frutti)» oppure «tè (di erbe o di frutti) aromatizzato».
 
 Titolo 6:
 Bevande alcoliche, incluse le bevande analoghe analcoliche o a basso
@@ -1407,6 +1412,11 @@ regolamento (CE) n. 1308/201312.
 
 in materia di derrate alimentari valgono le definizioni dell’allegato VII parte II del
 regolamento (CE) n. 1308/2013.
+5 Le disposizioni dei capitoli 3 e 5 si applicano a tutti i vini, vini spumanti e vini
+frizzanti, al mosto d’uva e al vino liquoroso. I vini svizzeri devono inoltre soddisfare
+i requisiti di cui agli articoli 27a–27e e 48b dell’ordinanza del 14 novembre 200713
+sul vino.14
+
 Art. 62
 
 Indicazione complementare per le bevande alcoliche dolci
@@ -1430,17 +1440,30 @@ della denominazione specifica.
 
 12
 
+13
+14
+
 Regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio, del 17 dicembre
 2013, recante organizzazione comune dei mercati dei prodotti agricoli e che abroga i
 regolamenti (CEE) n. 922/72, (CEE) n. 234/79, (CE) n. 1037/2001 e (CE) n. 1234/2007
 del Consiglio, GU L 347 del 20.12.2013, pag. 671; modificato da ultimo dal regolamento
 (UE) 2016/791, GU L 135 del 24.5.2016, pag. 1.
+RS 916.140
+Introdotto dal n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019
+(RU 2019 331).
 
 21
 
 817.022.12
+Art. 62a15
 
 Derrate alimentari e oggetti d’uso
+
+Coordinamento dell’esecuzione
+
+Nelle aziende che sottostanno al controllo del commercio dei vini (art. 33 cpv. 1
+dell’ordinanza del 14 novembre 200716 sul vino) le autorità esecutive di cui alla
+legislazione sulle derrate alimentari attuano gli articoli 69–76 e 84–86 conformemente alla legislazione sulle derrate alimentari.
 
 Capitolo 2: Birra, birra analcolica
 Sezione 1: Birra
@@ -1504,6 +1527,20 @@ superiore al 14 per cento in massa.
 3 La denominazione «birra leggera» può essere utilizzata se il tenore di alcool non è
 
 superiore al 3 per cento vol.
+
+15
+16
+
+22
+
+Introdotto dal n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019
+(RU 2019 331).
+RS 916.140
+
+Bevande. O del DFI
+
+817.022.12
+
 4 La denominazione «birra povera di carboidrati» può essere utilizzata se la concen-
 
 trazione volumetrica di carboidrati non è superiore a 7,5 g/l e il tenore di alcool non
@@ -1518,13 +1555,7 @@ birra che durante il processo di fabbricazione è sottoposta a fermentazione lat
 2 La denominazione «birra a...», completata dalla natura della materia di origine
 
 vegetale impiegata, è riservata alla birra aromatizzata mediante fermentazione o
-macerazione di frutta, verdura o erbe o tramite aggiunta di succo di frutta o di verdu22
-
-Bevande. O del DFI
-
-817.022.12
-
-ra, succo di frutta o di verdura concentrato o estratti vegetali. Queste materie prime
+macerazione di frutta, verdura o erbe o tramite aggiunta di succo di frutta o di verdura, succo di frutta o di verdura concentrato o estratti vegetali. Queste materie prime
 aromatizzanti non devono superare il 10 per cento del volume del prodotto finito.
 3 La denominazione «birra aromatizzata a ...» è obbligatoria per la birra aromatizzata
 
@@ -1558,31 +1589,29 @@ Vino
 1 Il vino è una bevanda prodotta per fermentazione alcolica, totale o parziale, di uve,
 
 anche ammostate, oppure di mosto d’uva fresco.
-2 Il vino rosso e il vino rosato («rosé») sono vini ottenuti da sole uve nere macerate
+2 e 3 ...17
 
-o fermentate parzialmente a contatto con il mosto per un tempo più o meno lungo e
-in seguito torchiate. L’articolo 73 capoverso 6 rimane riservato.
-3 Il vino bianco è vino ottenuto da uve bianche oppure da uve nere torchiate non
+17
 
-fermentate.
-4 Dopo le eventuali operazioni di arricchimento di cui all’allegato 9, il vino deve
-
-presentare un titolo alcolometrico volumico effettivo non inferiore a 8,5 per cento
-vol. e un titolo alcolometrico volumico totale non superiore a 15 per cento vol.
-5 Il limite massimo del titolo alcolometrico totale può essere superiore a 15 per cento
-
-vol. per i vini svizzeri ottenuti senza operazioni di arricchimento.
-6 I vini esteri che recano una denominazione d’origine (DOP, DOC ecc.) o qualsiasi
-
-altra denominazione protetta tutelata da una legislazione estera devono rispettare i
-limiti massimi e minimi dei titoli alcolometrici effettivo e totale fissati in tale legislazione.
+Abrogati dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019
+(RU 2019 331).
 
 23
 
 817.022.12
-Art. 70
 
 Derrate alimentari e oggetti d’uso
+
+4 Dopo le eventuali operazioni di arricchimento di cui all’allegato 9, il vino deve
+
+presentare un titolo alcolometrico volumico effettivo non inferiore a 8,5 per cento
+vol. e un titolo alcolometrico volumico totale non superiore a 15 per cento vol.
+5 ...18
+6 I vini esteri che recano una denominazione d’origine (DOP, DOC ecc.) o qualsiasi
+
+altra denominazione protetta tutelata da una legislazione estera devono rispettare i
+limiti massimi e minimi dei titoli alcolometrici effettivo e totale fissati in tale legislazione.
+Art. 70
 
 Vino spumante
 
@@ -1638,60 +1667,26 @@ Pratiche e trattamenti consentiti
 I prodotti di cui al presente capitolo possono essere fabbricati o trattati soltanto
 mediante le pratiche enologiche menzionate nell’allegato 9, fatti salvi gli articoli 73
 e 74.
-Art. 73
+18
 
-Taglio e assemblaggio
-
-1 Per taglio s’intende la miscelazione di uve, mosti d’uva o vini di origine o prove-
-
-nienza diverse.
-2 Per assemblaggio s’intende la miscelazione di uve, mosti d’uva o vini della stessa
-
-origine o provenienza.
-3 Non sono considerati taglio o assemblaggio:
-
-a.
 24
 
-l’arricchimento;
+Abrogato dal n. I dell’O del DFI del 3 gen. 2019, con effetto dal 1° feb. 2019
+(RU 2019 331).
 
 Bevande. O del DFI
 
+Art. 7319
+
 817.022.12
 
-b.
+Taglio e assemblaggio di vini esteri
 
-l’edulcorazione;
+Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC,
+ecc.) o qualsiasi altra denominazione geografica protetta tutelata da una legislazione
+estera devono rispettare le disposizioni di tale legislazione in materia di taglio e
+assemblaggio.
 
-c.
-
-l’aggiunta, per il vino spumante, di «sciroppo di dosaggio» o di «sciroppo
-zuccherino».
-
-4 I vini svizzeri non possono essere tagliati con vino estero.
-5 Possono essere tagliati con vini svizzeri soltanto se sono rispettate le seguenti
-
-prescrizioni:
-a.
-
-i vini recanti una denominazione di origine controllata (DOC) possono essere tagliati al 10 per cento con vini di uguale colore;
-
-b.
-
-i vini con indicazione geografica tipica possono essere tagliati al
-15 per cento con vini di uguale colore.
-
-6 I vini rosati DOC possono essere tagliati o assemblati al 10 per cento con vini
-
-bianchi se le disposizioni cantonali applicabili lo consentono. Sono fatte salve le
-disposizioni dell’ordinanza sul vino del 14 novembre 200713.
-7 Le restrizioni definite nel capoverso 6 non si applicano alla preparazione delle
-
-partite (cuvées) destinate alla fabbricazione di vino spumante o frizzante.
-8 Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC,
-
-ecc.) o un’altra denominazione geografica protetta tutelata da una legislazione estera
-devono rispettare le disposizioni di tale legislazione in materia di taglio.
 Art. 74
 
 Pratiche e trattamenti aggiuntivi per il vino spumante o frizzante
@@ -1721,7 +1716,8 @@ Disposizioni generali
 
 1 Sull’etichetta devono figurare le seguenti indicazioni:
 
-13
+19
+20
 
 a.
 
@@ -1731,18 +1727,9 @@ b.
 
 il nome o la ragione sociale del produttore, del vinificatore, del negoziante,
 dell’importatore, dell’imbottigliatore o del venditore, corredato del rispettivo
-indirizzo; nella ragione sociale può figurare un termine definito in una legi-
-
-RS 916.140
-
-25
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
-
-slazione federale o cantonale soltanto se soddisfa i requisiti definiti in detta
+indirizzo; nella ragione sociale può figurare un termine definito in una legislazione federale o cantonale soltanto se soddisfa i requisiti definiti in detta
 legislazione;
+
 c.
 
 il Paese di produzione dei vini, sempre che esso non possa essere desunto
@@ -1750,7 +1737,7 @@ dalla denominazione specifica o dal nome, dalla ragione sociale o dall’indiriz
 
 d.
 
-le informazioni di cui all’articolo 3 capoverso 1 lettere l, m e o OID14;
+le informazioni di cui all’articolo 3 capoverso 1 lettere l, m e o OID20;
 
 e.
 
@@ -1761,6 +1748,16 @@ f.
 
 l’indicazione «trattato con radiazioni ionizzanti» oppure «irradiato» nel caso
 in cui sia stato impiegato tale procedimento.
+
+Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019
+(RU 2019 331).
+RS 817.022.16
+
+25
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
 
 2 Tutte le indicazioni devono figurare nel medesimo campo visivo, fatta eccezione
 
@@ -1812,12 +1809,13 @@ delle indicazioni seguenti:
 
 «secco»
 
+fino a un massimo di 4 g
+
 –
 
 «semisecco» oppure
 «leggermente dolce»
 
-fino a un massimo di 4 g
 oltre 4 g e fino a un massimo di 12 g
 
 –
@@ -1833,69 +1831,58 @@ oltre 12 g e fino a un massimo di 45 g
 oltre 45 g.
 
 5 In caso di utilizzo di trucioli di legno di quercia ai sensi dell’allegato 9, l’etichetta
-
 non può contenere alcuna indicazione facente riferimento a un recipiente in legno
 come barrique o fusto.
 6 È consentito indicare in etichetta uno o più vitigni esclusivamente se il vino è
 
 prodotto con almeno l’85 per cento di uve dei vitigni in questione. I vitigni devono
 essere menzionati secondo l’ordine decrescente dei quantitativi impiegati.
-14
+7 Nel
+
+caso in cui figuri l’annata, il vino deve essere prodotto con almeno
+l’85 per cento di uve raccolte nell’annata indicata.
+Art. 7621
+
+Denominazione specifica
+
+1 La denominazione specifica dei vini coincide con le definizioni degli articoli 69–
+
+71 della presente ordinanza e degli articoli 27a–27e dell’ordinanza del 14 novembre
+200722 sul vino.
+2 Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC,
+
+ecc.) o qualsiasi altra denominazione protetta tutelata da una legislazione estera
+devono rispettare le disposizioni di tale legislazione in materia di denominazione
+specifica.
+
+21
+22
 
 26
 
-RS 817.022.16
+Nuovo testo giusta il n. I dell’O del DFI del 3 gen. 2019, in vigore dal 1° feb. 2019
+(RU 2019 331).
+RS 916.140
 
 Bevande. O del DFI
 
 817.022.12
 
-7 Nel
+3 I vini senza denominazione di origine e senza un’altra denominazione protetta
 
-caso in cui figuri l’annata, il vino deve essere prodotto con almeno
-l’85 per cento di uve raccolte nell’annata indicata.
-Art. 76
-
-Denominazione specifica
-
-1 La
-
-denominazione specifica dei vini coincide con le definizioni degli articoli
-69–71.
-2 I vini svizzeri devono recare, invece della denominazione specifica «vino», il nome
-
-della categoria a cui appartengono in virtù dell’articolo 63 capoverso 1 della legge
-federale del 29 aprile 199815 sull’agricoltura.
-3 L’etichetta dei vini svizzeri della categoria DOC deve inoltre contenere il nome
-
-della corrispondente origine geografica.
-4 L’etichetta
-
-dei vini svizzeri della categoria «vino con indicazione geografica
-tipica» deve inoltre contenere la corrispondente provenienza.
-
-5 L’etichetta dei vini svizzeri della categoria «vino da tavola» deve inoltre contenere
-l’indicazione «svizzero». È vietata l’aggiunta di altre indicazioni quali origine,
-provenienza, vitigno o annata.
-6 Alla consegna, i vini esteri che recano una denominazione d’origine (DOP, DOC,
-
-ecc.) o qualsiasi altra denominazione protetta tutelata da una legislazione estera
-devono rispettare le disposizioni di tale legislazione in materia di denominazione.
-7 Gli
-
-altri vini recano la denominazione specifica «vino»; essa è completata
-dall’indicazione del Paese di produzione come segue:
+recano la denominazione specifica «vino» completata dall’indicazione del Paese di
+produzione come segue:
 a.
 
 Paese di produzione, secondo le condizioni dell’articolo 75 capoverso 1 lettera c; o
 
 b.
 
-se il Paese di produzione del prodotto finale non coincide con quello di origine delle uve o dei vini dai quali è ottenuto:
+se il Paese di produzione del prodotto finale non coincide con quello di origine delle uve o dei vini dai quali è ottenuto, il Paese di produzione è indicato in uno dei modi seguenti:
 1. «vino prodotto in (nome del Paese dove è avvenuta l’ultima trasformazione) ottenuto da vini di (nome del Paese) o di diversi Paesi»,
 2. «vino prodotto in (nome del Paese dove è avvenuta l’ultima trasformazione) ottenuto da uve di (nome del Paese) o di diversi Paesi».
 
-8 La denominazione specifica può essere integrata dall’indicazione del colore del
+4 La denominazione specifica può essere completata dall’indicazione del colore del
 
 vino.
 
@@ -1906,16 +1893,7 @@ Definizione
 
 Il vino analcolico o lo spumante analcolico sono vini ai quali è stato sottratto
 l’alcool mediante un procedimento fisico oppure la cui fermentazione è stata condotta in modo da non formare alcol.
-15
-
-RS 910.1
-
-27
-
-817.022.12
 Art. 78
-
-Derrate alimentari e oggetti d’uso
 
 Requisiti
 
@@ -1944,6 +1922,11 @@ essere dichiarata.
 
 lico deve avere un tenore di anidride carbonica aggiunta almeno pari a 4 g/l. La
 menzione deve figurare accanto alla denominazione specifica.
+27
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
 
 Capitolo 5: Mosto d’uva e vino liquoroso
 Art. 80
@@ -1971,14 +1954,7 @@ zione di mosto d’uva e avente un titolo alcolometrico effettivo superiore a
 3 L’indicazione del tenore di alcool per il vino-mosto non pastorizzato deve essere
 
 sostituita dall’indicazione «contenente alcool».
-
-28
-
-Bevande. O del DFI
-
 Art. 82
-
-817.022.12
 
 Mosto d’uva concentrato
 
@@ -2010,6 +1986,8 @@ Vino liquoroso
 
 1 Il vino liquoroso è il prodotto ottenuto da:
 
+28
+
 a.
 
 mosto d’uva in fermentazione;
@@ -2022,7 +2000,11 @@ c.
 
 una miscela dei prodotti suddetti; oppure
 
+Bevande. O del DFI
+
 d.
+
+817.022.12
 
 mosto d’uva o una miscela di questo prodotto con vino.
 
@@ -2052,12 +2034,7 @@ nazione specifica dei vini liquorosi.
 2 L’aggiunta dei prodotti di cui all’articolo 84 capoverso 2 non è considerata per
 
 l’indicazione del nome dei vitigni e l’indicazione dell’annata.
-29
-
-817.022.12
 Art. 86
-
-Derrate alimentari e oggetti d’uso
 
 Pratiche e trattamenti enologici consentiti nonché taglio
 
@@ -2085,6 +2062,13 @@ altri ingredienti.
 3 Non possono essere tagliate con nessun altro tipo di alcool; fa eccezione la Zurra.
 4 Il tenore di vino nel prodotto finito deve essere almeno del 50 per cento in massa.
 5 Il tenore di alcool deve essere compreso tra il 7 e il 14,5 per cento vol.
+
+29
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 6 A complemento della denominazione specifica «bevanda aromatizzata a base di
 
 vino» può essere utilizzata una delle denominazioni di cui all’allegato 11.
@@ -2107,13 +2091,6 @@ altri ingredienti.
 6 A complemento della denominazione specifica «cocktail aromatizzato a base di
 
 vino» può essere utilizzata una delle denominazioni di cui all’allegato 12.
-
-30
-
-817.022.12
-
-Bevande. O del DFI
-
 Art. 89
 
 Vini aromatizzati
@@ -2154,6 +2131,8 @@ almeno del 95 per cento.
 2 Le denominazioni di cui agli articoli 87‒89 possono essere completate, in base al
 tenore di zucchero residuo per litro, da una delle indicazioni seguenti:
 
+30
+
 –
 
 «extra-secco»
@@ -2165,6 +2144,10 @@ meno di 30 g/l
 «secco»
 
 meno di 50 g/l
+
+817.022.12
+
+Bevande. O del DFI
 
 –
 
@@ -2197,13 +2180,7 @@ Definizione
 Il sidro è una bevanda alcolica ottenuta dalla fermentazione alcolica parziale o totale
 di succo di mele o di pere, spremuto fresco o reso conservabile con un procedimento
 fisico.
-
-31
-
-817.022.12
 Art. 92
-
-Derrate alimentari e oggetti d’uso
 
 Requisiti
 
@@ -2246,6 +2223,13 @@ alla denominazione specifica, come «parzialmente fermentato».
 2 Per il sidro spumante può essere utilizzata, in luogo di «parzialmente fermentato»,
 
 una delle indicazioni seguenti:
+
+31
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 –
 
 «brut»
@@ -2283,14 +2267,7 @@ Definizione
 
 Il sidro analcolico è ottenuto per sottrazione dell’alcool mediante un procedimento
 fisico oppure per fermentazione condotta in modo da non formare alcool.
-
-32
-
-Bevande. O del DFI
-
 Art. 96
-
-817.022.12
 
 Requisiti
 
@@ -2328,6 +2305,13 @@ Denominazione specifica
 
 che deve essere integrata dall’indicazione «pastorizzato» se la pastorizzazione è
 avvenuta in fase di fermentazione.
+
+32
+
+Bevande. O del DFI
+
+817.022.12
+
 2 Se al succo di frutta a granelli in fermentazione è stata aggiunta anidride carbonica
 
 e il tenore totale di anidride carbonica è pari o superiore a 4 g/l, la denominazione
@@ -2345,12 +2329,7 @@ Definizione
 
 Il vino di frutta è una bevanda alcolica ottenuta dalla fermentazione parziale o totale
 di succo di bacche o di frutta, a eccezione del succo di mele, di pere o di uva, spremuti freschi o conservati con un procedimento fisico.
-33
-
-817.022.12
 Art. 103
-
-Derrate alimentari e oggetti d’uso
 
 Requisiti
 
@@ -2394,6 +2373,12 @@ Caratterizzazione complementare
 
 del succo deve essere indicata, in per cento in massa, come segue accanto alla
 denominazione specifica: «dal … % di succo di [nome del frutto utilizzato]».
+33
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 2 L’articolo 94 è applicabile per analogia all’indicazione «parzialmente fermentato»
 
 e alle sue alternative.
@@ -2411,13 +2396,6 @@ Requisiti
 
 1 Il titolo alcolometrico dell’idromele deve essere almeno del 7 per cento vol.
 2 È vietata l’aggiunta di zuccheri prima della fermentazione.
-
-34
-
-Bevande. O del DFI
-
-817.022.12
-
 3 È consentito aromatizzare l’idromele con spezie ed erbe aromatiche.
 
 Capitolo 10: Bevande spiritose
@@ -2433,6 +2411,8 @@ presentano particolari caratteristiche organolettiche.
 
 15 per cento vol.
 3 Sono ottenute mediante uno dei seguenti procedimenti:
+
+34
 
 a.
 
@@ -2459,7 +2439,11 @@ miscela di una bevanda spiritosa ottenuta mediante un procedimento menzionato al
 2. alcool etilico di origine agricola, distillati di origine agricola o acquavite ai sensi della presente ordinanza, oppure
 3. bevande alcoliche o analcoliche.
 
+Bevande. O del DFI
+
 Art. 109
+
+817.022.12
 
 Alcool etilico di origine agricola (alcool potabile)
 
@@ -2476,13 +2460,7 @@ Distillato di origine agricola
 Il distillato di origine agricola è il liquido alcolico ottenuto dalla distillazione di
 prodotti agricoli sottoposti a fermentazione alcolica, che non presenta né le caratteristiche dell’alcool etilico né quelle di una bevanda spiritosa, ma ha conservato un
 aroma e un sapore derivanti dalle materie prime usate.
-
-35
-
-817.022.12
 Art. 111
-
-Derrate alimentari e oggetti d’uso
 
 Categoria di bevande spiritose
 
@@ -2533,7 +2511,13 @@ area geografica di produzione.
 2 La bevanda ottenuta appartiene alla stessa categoria di bevande spiritose della
 
 quale fanno parte le bevande spiritose originali prima dell’assemblaggio.
+
+35
+
+817.022.12
 Art. 115
+
+Derrate alimentari e oggetti d’uso
 
 Miscela
 
@@ -2546,14 +2530,7 @@ Maturazione o invecchiamento
 La maturazione o l’invecchiamento sono procedimenti mediante i quali è possibile
 far acquisire alla bevanda spiritosa, in recipienti adatti e grazie a processi naturali,
 caratteristiche organolettiche che non aveva in precedenza.
-
-36
-
-Bevande. O del DFI
-
 Art. 117
-
-817.022.12
 
 Riduzione
 
@@ -2579,6 +2556,9 @@ Edulcorazione
 
 L’edulcorazione è il procedimento che consiste nell’impiegare, per la fabbricazione
 delle bevande spiritose, uno o più dei seguenti prodotti:
+
+36
+
 a.
 
 zucchero di fabbrica, zucchero bianco, zucchero raffinato o zucchero bianco
@@ -2607,7 +2587,11 @@ f.
 qualsiasi altra sostanza glucidica naturale avente un effetto analogo a quello
 dei prodotti sopraelencati.
 
+Bevande. O del DFI
+
 Art. 120
+
+817.022.12
 
 Aromatizzazione
 
@@ -2617,12 +2601,6 @@ Art. 121
 Colorazione
 
 Salvo disposizione contraria, le bevande spiritose di cui agli articoli 122–136 possono essere colorate esclusivamente mediante l’aggiunta di caramello.
-
-37
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
 
 Sezione 2: Categorie specifiche di bevande spiritose
 Art. 122
@@ -2666,7 +2644,13 @@ distillazione di un mosto fermentato di cereali a chicchi interi e presenta cara
 2 L’acquavite di cereali è una bevanda spiritosa ottenuta dalla distillazione a meno di
 
 95 per cento vol. di un mosto fermentato di cereali a chicchi interi e presenta caratteristiche organolettiche derivanti dalle materie prime utilizzate.
+
+37
+
+817.022.12
 Art. 125
+
+Derrate alimentari e oggetti d’uso
 
 Acquavite di vino
 
@@ -2677,14 +2661,7 @@ di un distillato di vino a meno di 86 per cento vol.
 2 Il tenore minimo di sostanze volatili deve essere pari o superiore a 125 g/hl di
 
 alcool a 100 per cento vol.
-
-38
-
-Bevande. O del DFI
-
 Art. 126
-
-817.022.12
 
 Brandy o Weinbrand
 
@@ -2733,6 +2710,12 @@ Art. 129
 Acquavite di uve essiccate o raisin brandy
 
 L’acquavite di uve essiccate o raisin brandy è la bevanda spiritosa ottenuta esclusivamente dalla distillazione del prodotto risultante dalla fermentazione alcolica
+38
+
+Bevande. O del DFI
+
+817.022.12
+
 dell’estratto di uve essiccate dei vitigni «nero di Corinto» o moscato di Alessandria,
 distillato a meno di 94,5 per cento vol., cosicché il distillato abbia un aroma e un
 sapore provenienti dalla materia prima utilizzata.
@@ -2743,12 +2726,6 @@ Acquavite di frutta o di verdure
 1 L’acquavite di frutta o di verdure è la bevanda spiritosa ottenuta esclusivamente
 
 mediante fermentazione alcolica e distillazione di un frutto polposo o di un mosto di
-39
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
-
 tale frutto, nonché di bacche o verdure, con o senza nocciolo, e distillata a meno di
 86 per cento vol. cosicché il prodotto della distillazione abbia un aroma e un sapore
 provenienti dalle materie prime distillate.
@@ -2789,7 +2766,13 @@ Acquavite di birra
 L’acquavite di birra è la bevanda spiritosa ottenuta esclusivamente dalla distillazione
 diretta a pressione normale di birra fresca e ha un titolo alcolometrico volumico
 inferiore a 86 per cento vol., cosicché il distillato presenti caratteristiche organolettiche derivanti dalla birra.
+
+39
+
+817.022.12
 Art. 135
+
+Derrate alimentari e oggetti d’uso
 
 Topinambur o acquavite di elianto
 
@@ -2801,13 +2784,7 @@ Acquavite di patate
 
 L’acquavite di patate è una bevanda spiritosa ottenuta dalla distillazione di patate
 ammostate e fermentate.
-40
-
-Bevande. O del DFI
-
 Art. 137
-
-817.022.12
 
 Acquavite di erbe
 
@@ -2869,6 +2846,12 @@ distillazione e/o rettificazione, onde attenuare selettivamente le caratteristic
 2 Sono autorizzati la ridistillazione e un trattamento con coadiuvanti tecnologici
 
 adatti, come il carbone attivo, onde conferire al prodotto caratteristiche organolettiche particolari.
+40
+
+Bevande. O del DFI
+
+817.022.12
+
 3 Al prodotto finale possono essere aggiunti unicamente gli aromi naturali presenti
 
 nel distillato ottenuto dalle materie prime fermentate.
@@ -2878,15 +2861,7 @@ Acquavite di [nome del frutto] ottenuta dalla macerazione
 e dalla distillazione
 
 1 L’acquavite di [nome del frutto] ottenuta mediante macerazione e distillazione è la
-bevanda spiritosa ottenuta dalla macerazione di frutti o bacche elencati nel capoverso 2 in un massimo di 20 l di alcool etilico di origine agricola, di acquavite, di distil-
-
-41
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
-
-lato proveniente dallo stesso frutto o di una miscela degli stessi per 100 kg di frutta o
+bevanda spiritosa ottenuta dalla macerazione di frutti o bacche elencati nel capoverso 2 in un massimo di 20 l di alcool etilico di origine agricola, di acquavite, di distillato proveniente dallo stesso frutto o di una miscela degli stessi per 100 kg di frutta o
 bacche, seguita da una distillazione a meno di 86 per cento vol.
 2 L’acquavite può essere ottenuta esclusivamente dai frutti o dalle bacche seguenti:
 
@@ -2981,17 +2956,16 @@ Geist di [nome del frutto o della materia prima impiegata]
 
 Il Geist di [nome del frutto o della materia prima impiegata] è la bevanda spiritosa
 ottenuta dalla macerazione di frutti o di bacche non fermentati elencati nell’articolo
+41
+
+817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 140 capoverso 2 o di verdure, frutti con guscio o altri vegetali quali erbe o petali di
 rosa, in alcool etilico di origine agricola, seguita da una distillazione a meno di
 86 per cento vol.
-
-42
-
-Bevande. O del DFI
-
 Art. 142
-
-817.022.12
 
 Genziana o acquavite di genziana
 
@@ -3047,8 +3021,13 @@ alcool etilico di origine agricola con estratti naturali di anice stellato (Illi
 Hook f.), di anice verde (Pimpinella anisum L.), di finocchio (Foeniculum vulgare
 Mill.) o di qualsiasi altra pianta che contenga lo stesso costituente aromatico principale, usando uno dei seguenti procedimenti o una loro combinazione:
 a.
+42
 
 macerazione;
+
+Bevande. O del DFI
+
+817.022.12
 
 b.
 
@@ -3062,11 +3041,6 @@ suddette;
 d.
 
 aggiunta di estratti naturali distillati di piante aromatizzate all’anice.
-43
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
 
 2 È consentito aggiungere altri estratti vegetali naturali o semi aromatici. Il sapore
 
@@ -3125,19 +3099,19 @@ Bevande spiritose di sapore amaro o bitter
 Le bevande spiritose di sapore amaro o bitter sono bevande spiritose dal sapore
 prevalentemente amaro, ottenute mediante aromatizzazione di alcool etilico di
 origine agricola con aromi, con estratti naturali di aromi o con una loro combinazione.
+
+43
+
+817.022.12
 Art. 150
+
+Derrate alimentari e oggetti d’uso
 
 Liquore
 
 1 Il liquore è la bevanda spiritosa ottenuta dall’aromatizzazione di alcool etilico di
 
 origine agricola, di un distillato di origine agricola, di una o più bevande spiritose o
-44
-
-Bevande. O del DFI
-
-817.022.12
-
 di una miscela di tali prodotti, edulcorati e addizionati di prodotti di origine agricola
 o prodotti alimentari quali panna, latte o altri prodotti lattiero-caseari, frutta, vino e
 vino aromatizzato.
@@ -3199,11 +3173,11 @@ Liquore all’uovo
 Il liquore all’uovo è un liquore a base di uova, il cui tenore minimo di tuorlo d’uovo
 è di 70 g/l di prodotto finito.
 
-45
+44
+
+Bevande. O del DFI
 
 817.022.12
-
-Derrate alimentari e oggetti d’uso
 
 Sezione 3: Caratterizzazione
 Art. 156
@@ -3283,13 +3257,14 @@ denominazione specifica è «acquavite di residui di frutta».
 5 La denominazione specifica dell’acquavite di [nome del frutto] ottenuta per mace-
 
 razione e distillazione ai sensi dell’articolo 140 è «acquavite di [nome del frutto]»,
-46
+seguita dall’indicazione complementare «ottenuta per macerazione e distillazione».
 
-Bevande. O del DFI
+45
 
 817.022.12
 
-seguita dall’indicazione complementare «ottenuta per macerazione e distillazione».
+Derrate alimentari e oggetti d’uso
+
 Quest’ultima deve figurare nel medesimo campo visivo dell’indicazione «acquavite
 di [nome del frutto]».
 6 L’acquavite di vino, se sottoposta a invecchiamento, può continuare a essere com-
@@ -3328,24 +3303,24 @@ designazione «vecchio» per prodotti di una distillazione il cui ingrediente pi
 
 spiritosa ha assunto il suo carattere definitivo deve essersi svolta nella regione
 geografica menzionata. Sono fatte salve le disposizioni dell’ordinanza del 28 maggio
-199716 DOP/IPG. L’indicazione del Paese di produzione è disciplinata dall’articolo 15 OID17.
+199723 DOP/IPG. L’indicazione del Paese di produzione è disciplinata dall’articolo 15 OID24.
 3 Se la designazione, la presentazione o la caratterizzazione di una bevanda spiritosa
 
 reca l’indicazione della materia prima impiegata per produrre l’alcool etilico di
 origine agricola, ciascun alcool agricolo utilizzato è menzionato secondo l’ordine
 decrescente dei quantitativi impiegati.
 
-16
-17
+23
+24
+
+46
 
 RS 910.12
 RS 817.022.16
 
-47
+Bevande. O del DFI
 
 817.022.12
-
-Derrate alimentari e oggetti d’uso
 
 Titolo 7: Aggiornamento degli allegati
 Art. 160
@@ -3362,16 +3337,16 @@ Abrogazione di altri atti normativi
 Sono abrogate:
 1.
 
-l’ordinanza del DFI del 23 novembre 200518 concernente l’acqua potabile,
+l’ordinanza del DFI del 23 novembre 200525 concernente l’acqua potabile,
 l’acqua sorgiva e l’acqua minerale;
 
 2.
 
-l’ordinanza del DFI del 29 novembre 201319 sulle bevande alcoliche;
+l’ordinanza del DFI del 29 novembre 201326 sulle bevande alcoliche;
 
 3.
 
-l’ordinanza del DFI del 23 novembre 200520 sulle bevande analcoliche (in
+l’ordinanza del DFI del 23 novembre 200527 sulle bevande analcoliche (in
 particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose).
 
 Art. 162
@@ -3380,19 +3355,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-18
-19
-20
-
-48
+25
+26
+27
 
 [RU 2005 5929, 2013 2731 4915]
 [RU 2013 4977]
 [RU 2005 6135, 2006 4975, 2008 1021, 2009 2023, 2013 5017]
 
-Bevande. O del DFI
+47
 
 817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 1
 (art. 6 cpv. 2)
 
@@ -3435,6 +3411,9 @@ Documentazione delle analisi fisiche e chimiche
 
 I documenti che recano i risultati delle analisi fisiche, chimiche e fisico-chimiche
 dell’acqua minerale naturale in questione, devono fornire informazioni relative a:
+
+48
+
 a.
 
 il gettito della sorgente;
@@ -3459,13 +3438,11 @@ il contenuto in componenti secondari, che presentano un eventuale interesse,
 come potassio, manganese, ferro, acido silicico (H2SiO3), fluoruro, ioduro,
 nitrato;
 
-49
-
-817.022.12
+Bevande. O del DFI
 
 3.
 
-Derrate alimentari e oggetti d’uso
+817.022.12
 
 f.
 
@@ -3497,11 +3474,11 @@ La documentazione sugli esami microbiologici deve dimostrare che sono soddisfatt
 i requisiti di cui all’allegato 2. Deve inoltre includere campioni prelevati durante e
 alla fine di un periodo di piogge prolungato e durante la fusione delle nevi.
 
-50
+49
 
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 2
 (art. 6 cpv. 3 e 13 cpv. 1)
@@ -3617,18 +3594,19 @@ mg/l
 mg/l
 µg/l
 
+50
+
 Osservazioni
 
 tenore complessivo di cianuro
 in tutte le sue forme, calcolato
 come cianuro
 
-51
-
 817.022.12
-B.
 
-Derrate alimentari e oggetti d’uso
+Bevande. O del DFI
+
+B.
 
 Limiti massimi per i residui di trattamento con aria arricchita
 di ozono dell’acqua minerale naturale e dell’acqua sorgiva
@@ -3652,13 +3630,14 @@ Tribromometano (bromoformio)
 µg/l
 µg/l
 
-52
-
 Osservazioni
 
-Bevande. O del DFI
+51
 
 817.022.12
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 3
 (art. 17 e 26)
 
@@ -3725,32 +3704,33 @@ carboni;
 
 coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite,
 diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone,
-polistirene), conformi al regolamento (CE) n. 1935/200421;
+polistirene), conformi al regolamento (CE) n. 1935/200428;
 
-21
+28
+
+52
 
 Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio del 27 ottobre
 2004 riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE, GU L 338 del 13.11.2004,
 pag. 4; modificato da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del
 18.07.2009, pag. 14.
 
-53
+Bevande. O del DFI
 
-817.022.12
 10.
 
-54
-
-Derrate alimentari e oggetti d’uso
+817.022.12
 
 coadiuvanti di assorbimento chimicamente inerti conformi al regolamento
 (CE) n. 1935/2004, utilizzati per ridurre il tenore di limonoidi e naringina
 del succo di agrumi senza incidere in modo rilevante sul tenore di glucosidi
 dei limonoidi, acido, zuccheri (compresi gli oligosaccaridi) o minerali.
 
+53
+
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 4
 (art. 18 cpv. 1 lett. g, 19 cpv. 6 e 28 cpv. 2)
@@ -3825,14 +3805,16 @@ Uva (*)
 
 Questi valori Brix minimi si riferiscono al succo di frutta ricostituito o alla purea di frutta
 ricostituita, senza gli ingredienti aggiunti se del caso (compresi gli additivi).
-Per i prodotti contrassegnati da un asterisco (*), che sono prodotti come succo, viene determinata una densità relativa minima rispetto all’acqua a 20/20 °C.
-Per i prodotti contrassegnati da due asterischi (**), che sono prodotti come purea, viene determinato solo un valore Brix minimo non corretto (senza correzione dell’acidità).
+Per i prodotti contrassegnati da un asterisco (*), che sono prodotti come succo, viene
+determinata una densità relativa minima rispetto all’acqua a 20/20 °C.
+Per i prodotti contrassegnati da due asterischi (**), che sono prodotti come purea, viene
+determinato solo un valore Brix minimo non corretto (senza correzione dell’acidità).
 
-55
+54
 
 817.022.12
 
-Derrate alimentari e oggetti d’uso
+Bevande. O del DFI
 
 Allegato 5
 (art. 27 cpv. 1 e 3)
@@ -3940,14 +3922,15 @@ Vaccinium macrocarpon Ait.
 Vaccinium oxycoccos L.
 Vaccinium vitis-idaea L.
 
-56
+2. Frutta con bassa acidità o molta polpa oppure frutti molto aromatici con
+succo non idoneo al consumo immediato
+
+55
 
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
-2. Frutta con bassa acidità o molta polpa oppure frutti molto aromatici con
-succo non idoneo al consumo immediato
 Nome botanico
 
 Nome comune del frutto
@@ -4029,17 +4012,17 @@ Pesche
 50
 50
 
+56
+
 Pere
 50
 Agrumi, esclusi limoni e limette 50
 Altra frutta di questa categoria
 50
 
-57
-
 817.022.12
 
-Derrate alimentari e oggetti d’uso
+Bevande. O del DFI
 
 Allegato 6
 (art. 31 cpv. 2)
@@ -4094,11 +4077,11 @@ a. Species: ibridazione DNA-DNA oppure analisi della sequenza dell’rRNA 16S
 b. Ceppi: metodi di biologia molecolare internazionalmente accettati come
 le procedure di fingerprint PFGE o RAPD.
 
-58
+57
 
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 7
 (art. 38 cpv. 2)
@@ -4114,6 +4097,8 @@ Niacina
 Vitamina B6
 Acido pantotenico
 Vitamina B12
+
+58
 
 Bevande pronte contenenti caffeina
 
@@ -4142,12 +4127,9 @@ giornaliera
 6 mg
 3 µg
 
-59
+Bevande. O del DFI
 
 817.022.12
-
-Derrate alimentari e oggetti d’uso
-
 Allegato 8
 (art. 61 cpv. 2)
 
@@ -4174,11 +4156,11 @@ volumici effettivo e potenziale.
 Titolo alcolometrico naturale (in % vol): il titolo alcolometrico volumico
 totale del prodotto prima di qualsiasi arricchimento.
 
-60
+59
 
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Allegato 9
 (art. 69 cpv. 4, 72, 74 cpv. 1 e 2, 75 cpv. 5 e 86 cpv. 1)
@@ -4205,7 +4187,7 @@ coadiuvante di filtrazione inerte
 
 5.
 
-61
+60
 
 Condizioni d’uso
 
@@ -4215,8 +4197,8 @@ o miscelati tra loro, per creare un’atmosfera inerte
 e manipolare il prodotto al riparo dall’aria
 Impiego di lieviti per vinificazione, secchi o in
 Soltanto per le uve fresche, il mosto d’uva, il mosto d’uva
-parzialmente fermentato, il mosto d’uva parzialmente
 sospensione vinica
+parzialmente fermentato, il mosto d’uva parzialmente
 fermentato ottenuto con uve appassite, il mosto d’uva
 concentrato, il vino nuovo ancora in fermentazione nonché
 per la seconda fermentazione alcolica di tutte le categorie
@@ -4230,7 +4212,7 @@ prodotto trattato
 
 817.022.12
 
-Derrate alimentari e oggetti d’uso
+Bevande. O del DFI
 
 N.
 
@@ -4251,10 +4233,10 @@ di ammonio
 
 – aggiunta di autolisato di lievito
 
-22
-23
+29
+30
 
-62
+61
 
 Condizioni d’uso
 
@@ -4281,11 +4263,11 @@ parzialmente fermentato, il mosto d’uva parzialmente
 fermentato ottenuto con uve appassite, il mosto d’uva
 concentrato e il vino nuovo ancora in fermentazione
 
-Limite massimo di 1 g/l (espresso in sali)22 o
+Limite massimo di 1 g/l (espresso in sali)29 o
 di 0,3 g/l per la seconda fermentazione dei
 vini spumanti
 
-Limite massimo di 0,2 g/l (espresso in sali)23
+Limite massimo di 0,2 g/l (espresso in sali)30
 e nei limiti previsti al punto 7
 Limite massimo di 0,6 mg/l (espresso in
 tiamina) per ogni trattamento
@@ -4297,31 +4279,55 @@ di 0,2 g/l.
 
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 N.
 
-7.
-
 Pratica enologica
 
-Condizioni d’uso
+7.
 
 Impiego di anidride solforosa (biossido di zolfo),
 di bisolfito di potassio o di metabisolfito di potassio (disolfito di potassio o pirosolfito di potassio),
 di disolfito di potassio, di bisolfito di calcio, di
 solfito di calcio, di disolfito di sodio, di bisolfito
 di sodio o di solfito di sodio
-8. Eliminazione dell’anidride solforosa
+Eliminazione dell’anidride solforosa
 Soltanto per le uve fresche, il mosto d’uva, il mosto d’uva
-parzialmente fermentato, il mosto d’uva parzialmente
 con procedimenti fisici
+parzialmente fermentato, il mosto d’uva parzialmente
 fermentato ottenuto con uve appassite, il mosto d’uva
 concentrato, il mosto d’uva concentrato rettificato e il vino
 nuovo ancora in fermentazione
-9. Trattamento con carbone per uso enologico
+Trattamento con carbone per uso enologico
 Soltanto per il mosto e il vino nuovo ancora in fermentazione, il mosto d’uva concentrato rettificato e per i vini
 bianchi
+
+8.
+
+9.
+
+62
+
+Condizioni d’uso
+
+Limiti d’uso
+
+Limiti (quantità massime nel prodotto immesso in commercio) stabiliti nell’appendice
+9
+
+Limite massimo di 100 g di prodotto secco/hl
+
+817.022.12
+
+Bevande. O del DFI
+
+N.
+
+Pratica enologica
+
+Condizioni d’uso
+
 10. Chiarificazione con una o più delle seguenti
 sostanze per uso enologico, definite in base al
 Codex enologico dell’Organizzazione internazionale della vigna e del vino (OIV):
@@ -4339,32 +4345,6 @@ di soluzione colloidale
 – chitosano derivato da Aspergillus niger
 – chitina-glucano derivata da Aspergillus niger
 – estratti proteici di lieviti
-
-63
-
-Limiti d’uso
-
-Limiti (quantità massime nel prodotto immesso in commercio) stabiliti nell’appendice
-9
-
-Limite massimo di 100 g di prodotto secco/hl
-Per il trattamento dei vini può essere
-impiegato chitosano in quantità massima
-di 100 g/hl
-Per il trattamento dei vini può essere
-impiegata chitina-glucano in quantità
-massima di 100 g/hl
-
-817.022.12
-
-Derrate alimentari e oggetti d’uso
-
-N.
-
-Pratica enologica
-
-Condizioni d’uso
-
 11. Impiego di acido sorbico sotto forma di sorbato
 di potassio
 12. Impiego di una o più delle seguenti sostanze
@@ -4379,25 +4359,22 @@ degli acidi L(+) tartarico e L(–) malico
 – preparato omogeneo di acido tartarico e di
 carbonato di calcio in proporzioni equivalenti
 e finemente polverizzato
-13. Impiego di preparati di scorze di lieviti
-14. Impiego di polivinilpolipirrolidone
-15. Impiego di batteri lattici
-16. Aggiunta di lisozima
 
-17. Aggiunta di acido L-ascorbico
+63
 
-24
+Limiti d’uso
 
-64
-
-Limite massimo di 250 mg/l per ogni trattamento.
+Per il trattamento dei vini può essere
+impiegato chitosano in quantità massima
+di 100 g/hl
+Per il trattamento dei vini può essere
+impiegata chitina-glucano in quantità
+massima di 100 g/hl
 
 Le uve fresche, il mosto d’uva, il mosto d’uva parzialmente fermentato, il vino nuovo ancora in fermentazione
 e il vino possono essere sottoposti a disacidificazione
 L’acido L(+) tartarico deve essere di origine agricola e in
 particolare estratto da prodotti vitivinicoli
-
-Limiti d’uso
 
 Quantità massima di acido sorbico nel
 prodotto trattato immesso in commercio:
@@ -4409,27 +4386,30 @@ Il mosto d’uva destinato alla concentrazione
 può essere sottoposto a una disacidificazione
 parziale
 
-Limite massimo di 40 g/hl
-Limite massimo di 80 g/hl
-Limite massimo di 500 mg/l (se l’aggiunta è
-effettuata nel mosto d’uva e nel vino, il
-quantitativo cumulativo non può superare 500
-mg/l)
-Quantità massima nel vino trattato immesso
-in commercio: 250 mg/l24
-
 817.022.12
 
-Bevande. O del DFI
+Derrate alimentari e oggetti d’uso
 
 N.
 
 Pratica enologica
 
+13.
+14.
+15.
+16.
+
+Impiego di preparati di scorze di lieviti
+Impiego di polivinilpolipirrolidone
+Impiego di batteri lattici
+Aggiunta di lisozima
+
 Condizioni d’uso
 
-Limiti d’uso
+Limite massimo di 40 g/hl
+Limite massimo di 80 g/hl
 
+17. Aggiunta di acido L-ascorbico
 18. Impiego di resine scambiatrici di ioni
 
 Soltanto per il mosto d’uva destinato alla preparazione
@@ -4444,10 +4424,28 @@ spumante gassificato, il vino frizzante, il vino frizzante
 gassificato, il vino ottenuto da uve appassite e il vino
 di uve stramature
 
+20. Immissione di argo o azoto
+
+31
+32
+
+64
+
+Limite massimo di 250 mg/l per ogni trattamento.
+RS 817.023.21
+
+Limiti d’uso
+
+Limite massimo di 500 mg/l (se l’aggiunta è
+effettuata nel mosto d’uva e nel vino, il
+quantitativo cumulativo non può superare 500
+mg/l)
+Quantità massima nel vino trattato immesso
+in commercio: 250 mg/l31
 Le resine scambiatrici di ioni devono essere
 copolimeri dello stirene o del divinilbenzene,
 contenenti gruppi acido solfonico o ammonio. Esse devono essere conformi ai requisiti
-dell’ordinanza del 16 dicembre 201625 sui
+dell’ordinanza del 16 dicembre 201632 sui
 materiali e gli oggetti. Inoltre non devono
 cedere più di 1 mg/l di sostanze organiche. La
 loro rigenerazione deve essere effettuata
@@ -4456,28 +4454,47 @@ l’elaborazione degli alimenti
 Quantità non superiori al 5 per cento del
 volume del prodotto trattato
 
-20. Immissione di argo o azoto
+817.022.12
+
+Bevande. O del DFI
+
+N.
+
+Pratica enologica
+
+Condizioni d’uso
+
+Limiti d’uso
+
 21. Aggiunta di anidride carbonica
-
-22. Aggiunta di acido citrico per la stabilizzazione
-del vino
-
-23. Aggiunta di tannino
-
-25
-
-65
-
-RS 817.023.21
 
 Per il mosto d’uva parzialmente fermentato destinato
 al consumo umano diretto, il vino, il vino spumante
 gassificato e il vino frizzante gassificato
+
+22. Aggiunta di acido citrico per la stabilizzazione
+del vino
+
 Per il mosto d’uva parzialmente fermentato destinato al
 consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante,
 il vino frizzante gassificato, il vino ottenuto da uve
 appassite e il vino di uve stramature
+Per il mosto d’uva parzialmente fermentato destinato al
+consumo umano diretto, il vino, il vino liquoroso, il vino
+spumante, il vino spumante gassificato, il vino frizzante, il
+vino frizzante gassificato, il vino ottenuto da uve appassite
+e il vino di uve stramature
+Per il mosto d’uva parzialmente fermentato destinato al
+consumo umano diretto, il vino, il vino liquoroso, il vino
+spumante, il vino spumante gassificato, il vino frizzante, il
+vino frizzante gassificato, il vino ottenuto da uve appassite
+e il vino di uve stramature
+Per il mosto d’uva parzialmente fermentato destinato al
+consumo umano diretto, il vino, il vino liquoroso, il vino
+spumante, il vino spumante gassificato, il vino frizzante, il
+vino frizzante gassificato, il vino ottenuto da uve appassite
+e il vino di uve stramature
 Per il mosto d’uva parzialmente fermentato destinato al
 consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante, il
@@ -4492,6 +4509,24 @@ inferiore a 1 bar alla temperatura di 20 °C
 Quantità massima nel vino trattato immesso
 in commercio: 1 g/l
 
+23. Aggiunta di tannino
+
+24. Trattamento:
+– dei vini bianchi e rosati con ferrocianuro
+di potassio
+– dei vini rossi con ferrocianuro di potassio
+o con fitato di calcio
+25. Aggiunta di acido metatartarico
+
+26. Impiego di gomma arabica
+
+65
+
+Per il fitato di calcio, limite massimo di 8 g/hl
+Dopo il trattamento al ferrocianuro di potassio o al fitato di calcio, il vino deve contenere
+tracce di ferro
+Limite massimo di 100 mg/l
+
 817.022.12
 
 Derrate alimentari e oggetti d’uso
@@ -4500,26 +4535,25 @@ N.
 
 Pratica enologica
 
-Per il mosto d’uva parzialmente fermentato destinato al
-consumo umano diretto, il vino, il vino liquoroso, il vino
-spumante, il vino spumante gassificato, il vino frizzante, il
-vino frizzante gassificato, il vino ottenuto da uve appassite
-e il vino di uve stramature
-Per il mosto d’uva parzialmente fermentato destinato al
-consumo umano diretto, il vino, il vino liquoroso, il vino
-spumante, il vino spumante gassificato, il vino frizzante, il
-vino frizzante gassificato, il vino ottenuto da uve appassite
-e il vino di uve stramature
-Impiego di gomma arabica
-Per il mosto d’uva parzialmente fermentato destinato al
-consumo umano diretto, il vino, il vino liquoroso, il vino
-spumante, il vino spumante gassificato, il vino frizzante, il
-vino frizzante gassificato, il vino ottenuto da uve appassite
-e il vino di uve stramature
-Impiego di acido DL-tartarico, detto altresì acido Per il mosto d’uva parzialmente fermentato destinato al
+Condizioni d’uso
+
+27. Impiego di acido DL-tartarico, detto altresì acido
 racemico, o del suo sale neutro di potassio, per
+ottenere la precipitazione del calcio in eccedenza
+28.
+
+29.
+
+30.
+31.
+
+32.
+
+66
+
+Per il mosto d’uva parzialmente fermentato destinato al
 consumo umano diretto, il vino, il vino liquoroso, il vino
-ottenere la precipitazione del calcio in eccedenza spumante, il vino spumante gassificato, il vino frizzante, il
+spumante, il vino spumante gassificato, il vino frizzante, il
 vino frizzante gassificato, il vino ottenuto da uve appassite
 e il vino di uve stramature
 Per il mosto d’uva parzialmente fermentato destinato al
@@ -4538,67 +4572,11 @@ del vino
 spumante, il vino spumante gassificato, il vino frizzante, il
 vino frizzante gassificato, il vino ottenuto da uve appassite
 e il vino di uve stramature
-
-24. Trattamento:
-– dei vini bianchi e rosati con ferrocianuro
-di potassio
-– dei vini rossi con ferrocianuro di potassio
-o con fitato di calcio
-25. Aggiunta di acido metatartarico
-
-26.
-
-27.
-
-28.
-
-29.
-
-66
-
-Condizioni d’uso
-
-Limiti d’uso
-
-Per il fitato di calcio, limite massimo di 8 g/hl
-Dopo il trattamento al ferrocianuro di potassio o al fitato di calcio, il vino deve contenere
-tracce di ferro
-Limite massimo di 100 mg/l
-
-Per il tartrato di calcio, limite massimo di 200
-g/hl
-
-Limite massimo di 1 g/hl, purché il tenore di
-rame del prodotto trattato non superi 1 mg/l
-
-817.022.12
-
-Bevande. O del DFI
-
-N.
-
-Pratica enologica
-
-30. Aggiunta di caramello, per accentuare il colore
-31. Aggiunta di dimetildicarbonato (DMDC) ai vini
-per garantirne la stabilizzazione microbiologica
-
-32.
-
-33.
-
-34.
-
-35.
-
-36.
-
-67
-
-Condizioni d’uso
-
 Soltanto per i vini liquorosi
+Aggiunta di caramello, per accentuare il colore
 Per il mosto d’uva parzialmente fermentato destinato al
+Aggiunta di dimetildicarbonato (DMDC) ai vini
+per garantirne la stabilizzazione microbiologica
 consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante,
 il vino frizzante gassificato, il vino ottenuto da uve appassite e il vino di uve stramature, alle condizioni di cui
@@ -4609,41 +4587,84 @@ consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante, il
 vino frizzante gassificato, il vino ottenuto da uve appassite
 e il vino di uve stramature
-Trattamento per elettrodialisi per garantire la
-Per il mosto d’uva parzialmente fermentato destinato al
+
+Limiti d’uso
+
+Per il tartrato di calcio, limite massimo di 200
+g/hl
+
+Limite massimo di 1 g/hl, purché il tenore di
+rame del prodotto trattato non superi 1 mg/l
+
+Impiego dell’additivo E 150 a–d
+Limite massimo di 200 mg/l, purché nel vino
+immesso in commercio non siano rilevabili
+residui
+
+817.022.12
+
+Bevande. O del DFI
+
+N.
+
+Pratica enologica
+
+33. Trattamento per elettrodialisi per garantire la
 stabilizzazione tartarica del vino
+
+34. Impiego di ureasi per diminuire il tenore di urea
+nel vino
+
+35. Impiego di pezzi di legno di quercia nella
+vinificazione e nell’affinamento del vino,
+anche per la fermentazione delle uve fresche
+e dei mosti di uve
+36. Impiego:
+– di alginato di calcio, oppure
+– di alginato di potassio
+37. Dealcolizzazione parziale del vino
+38. Impiego dei copolimeri polivinilimidazolo –
+polivinilpirrolidone (PVI/PVP) per ridurre
+il tenore di rame, di ferro e di metalli pesanti
+39. Aggiunta di carbossimetilcellulosa (gomme di
+cellulosa) ai vini per garantirne la stabilizzazione
+tartarica
+
+67
+
+Condizioni d’uso
+
+Limiti d’uso
+
+Per il mosto d’uva parzialmente fermentato destinato al
 consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante, il
 vino frizzante gassificato, il vino ottenuto da uve appassite
 e il vino di uve stramature, alle condizioni di cui
 all’appendice 2
 Per il mosto d’uva parzialmente fermentato destinato al
-Impiego di ureasi per diminuire il tenore di urea
-nel vino
 consumo umano diretto, il vino, il vino liquoroso, il vino
 spumante, il vino spumante gassificato, il vino frizzante, il
 vino frizzante gassificato, il vino ottenuto da uve appassite
 e il vino di uve stramature, alle condizioni di cui
 all’appendice 3
-Impiego di pezzi di legno di quercia nella
 Alle condizioni di cui all’appendice 4
-vinificazione e nell’affinamento del vino,
-anche per la fermentazione delle uve fresche
-e dei mosti di uve
-Impiego:
+
 Soltanto per l’elaborazione di tutte le categorie di vini
-– di alginato di calcio, oppure
 spumanti e di vini frizzanti ottenuti dalla fermentazione in
-– di alginato di potassio
 bottiglia e per i quali la separazione delle fecce è effettuata
 mediante sboccatura
+Soltanto per il vino e alle condizioni di cui all’appendice 5
+Alle condizioni di cui all’appendice 6
 
-Limiti d’uso
+Soltanto per il vino e per tutte le categorie di vini spumanti
+e di vini frizzanti
 
-Impiego dell’additivo E 150 a–d
-Limite massimo di 200 mg/l, purché nel vino
-immesso in commercio non siano rilevabili
-residui
+Limite massimo di 500 mg/l (se i copolimeri
+sono impiegati nel mosto e nel vino, il
+quantitativo cumulativo non può superare 500
+mg/l)
+Limite massimo di 100 mg/l
 
 817.022.12
 
@@ -4653,23 +4674,7 @@ N.
 
 Pratica enologica
 
-Condizioni d’uso
-
-37. Dealcolizzazione parziale del vino
-38. Impiego dei copolimeri polivinilimidazolo –
-polivinilpirrolidone (PVI/PVP) per ridurre
-il tenore di rame, di ferro e di metalli pesanti
-
-Soltanto per il vino e alle condizioni di cui all’appendice 5
-Alle condizioni di cui all’appendice 6
-
-39. Aggiunta di carbossimetilcellulosa (gomme di
-cellulosa) ai vini per garantirne la stabilizzazione
-tartarica
 40. Trattamento con scambiatori di cationi per garantire la stabilizzazione tartarica del vino
-
-Soltanto per il vino e per tutte le categorie di vini spumanti
-e di vini frizzanti
 
 41. Trattamento del vino con chitosano derivato
 da Aspergillus niger
@@ -4678,20 +4683,8 @@ derivata da Aspergillus niger
 43. Impiego di preparati enzimatici a uso enologico
 per la macerazione, la chiarificazione, la stabilizzazione, la filtrazione e la rivelazione dei precursori aromatici dell’uva presenti nel mosto
 e nel vino
-44. Edulcorazione dei vini
-45. Arricchimento delle uve fresche, del mosto d’uva,
-del mosto d’uva parzialmente fermentato, del vino
-nuovo ancora in fermentazione e del vino
 
-68
-
-Limiti d’uso
-
-Limite massimo di 500 mg/l (se i copolimeri
-sono impiegati nel mosto e nel vino, il
-quantitativo cumulativo non può superare 500
-mg/l)
-Limite massimo di 100 mg/l
+Condizioni d’uso
 
 Per il mosto d’uva parzialmente fermentato destinato al
 consumo umano diretto, il vino, il vino liquoroso, il vino
@@ -4705,6 +4698,22 @@ pectina liasi, pectina metilesterasi, poligalatturonasi, emicellulasi, cellulasi
 conformi ai requisiti di purezza e alle pertinenti specifiche
 stabiliti nel Codex enologico internazionale pubblicato
 dall’OIV
+
+44. Edulcorazione dei vini
+45. Arricchimento delle uve fresche, del mosto d’uva,
+del mosto d’uva parzialmente fermentato, del vino
+nuovo ancora in fermentazione e del vino
+46. Impiego di oro e/o argento
+Soltanto per i vini spumanti e i vini frizzanti
+Soltanto per il mosto d’uva e alle condizioni di cui
+47. Riduzione del tenore di zucchero nei mosti
+all’appendice 15
+mediante accoppiamento tra membrane
+
+68
+
+Limiti d’uso
+
 Conformemente ai requisiti di cui
 all’appendice 11
 Conformemente ai requisiti di cui
@@ -4718,9 +4727,6 @@ N.
 
 Pratica enologica
 
-46. Impiego di oro e/o argento
-47. Riduzione del tenore di zucchero nei mosti
-mediante accoppiamento tra membrane
 48. Disacidificazione mediante trattamento
 elettromembranario
 
@@ -4738,7 +4744,7 @@ o di acido lattico
 Altre pratiche ammesse in base alla legislazione
 europea
 
-26
+33
 
 Cfr. nota a piè di pagina relativa all’art. 61 cpv. 3.
 
@@ -4746,12 +4752,18 @@ Cfr. nota a piè di pagina relativa all’art. 61 cpv. 3.
 
 Condizioni d’uso
 
-Soltanto per i vini spumanti e i vini frizzanti
-Soltanto per il mosto d’uva e alle condizioni di cui
-all’appendice 15
+Limiti d’uso
+
 Le uve fresche, il mosto d’uva, il mosto d’uva parzialmente fermentato, il vino nuovo ancora in fermentazione
 e il vino possono essere sottoposti a disacidificazione
 alle condizioni di cui all’appendice 16
+
+La disacidificazione dei vini può essere
+effettuata soltanto entro un limite massimo,
+espresso in acido tartarico, di 1 g/l
+Il mosto d’uva destinato alla concentrazione
+può essere sottoposto a una disacidificazione
+parziale
 
 Soltanto per il vino, il vino nuovo ancora in fermentazione,
 il vino liquoroso, il vino spumante, il vino spumante
@@ -4762,18 +4774,10 @@ spumante, al vino spumante gassificato, al vino frizzante
 e al vino frizzante gassificato
 Per l’acidificazione di mosti e vini
 
-In base alle condizioni stabilite dalla legislazione europea
-
-Limiti d’uso
-
-La disacidificazione dei vini può essere
-effettuata soltanto entro un limite massimo,
-espresso in acido tartarico, di 1 g/l
-Il mosto d’uva destinato alla concentrazione
-può essere sottoposto a una disacidificazione
-parziale
 Pratica utilizzata dalla fine della fermentazione alcolica fino al condizionamento per
 sostituire l’uso di un apparecchio di gorgogliamento o di sistemi di tipo Venturi
+
+In base alle condizioni stabilite dalla legislazione europea
 
 L’acidificazione di mosti e vini può essere
 effettuata entro il limite massimo di 54 mEq
@@ -4782,7 +4786,7 @@ nel vino
 In base ai limiti stabiliti dalla legislazione
 europea. La Svizzera è considerata parte della
 zona CI, CII o CIIIa in base a quanto definito
-nell’appendice I dell’allegato VII del Regolamento (UE) n. 1308/201326.
+nell’appendice I dell’allegato VII del Regolamento (UE) n. 1308/201333.
 
 817.022.12
 
@@ -5716,7 +5720,7 @@ Pastis di Marsiglia
 
 b.
 
-Whisky, acquavite di patate, pastis, assenzio, Mistrà27
+Whisky, acquavite di patate, pastis, assenzio, Mistrà34
 
 40,0 %
 
@@ -5786,7 +5790,7 @@ Liquore a base di uova
 
 14,0 %
 
-27
+34
 
 Il titolo alcolometrico volumico massimo del Mistrà è di 47 per cento.
 
