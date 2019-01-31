@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Verordnung vom 5. März 2004 über den Tabakpräventionsfonds (TPFV)"
 short: "TPFV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20120101-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.316
 
 (TPFV)
-vom 5. März 2004 (Stand am 1. Januar 2012)
+vom 5. März 2004 (Stand am 1. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 Absatz 2 Buchstabe c des Bundesgesetzes vom
@@ -80,6 +80,10 @@ b.
 
 Sie gewährt Dritten finanzielle Leistungen an Präventionsprojekte.
 
+c.
+
+Sie informiert die Öffentlichkeit über ihre Aktivitäten.
+
 AS 2004 1591
 1
 SR 641.31
@@ -87,16 +91,13 @@ SR 641.31
 1
 
 641.316
-c.
 
 Steuern
-
-Sie informiert die Öffentlichkeit über ihre Aktivitäten.
 
 3 Sie erfüllt ihre Aufgaben in Zusammenarbeit mit dem Bundesamt für Sport.
 4 Sie zieht Organisationen der Tabakprävention, insbesondere die Eidgenössische
 
-Kommission für Tabakprävention, zur strategischen Ausrichtung des Tabakpräventionsfonds und zu anderen Fragen der Tabakprävention bei.
+Fachkommission für Tabakprävention, zur strategischen Ausrichtung des Tabakpräventionsfonds und zu anderen Fragen der Tabakprävention bei.
 
 2. Abschnitt: Finanzielle Leistungen an Präventionsprojekte
 Art. 4
@@ -144,13 +145,14 @@ beabsichtigten Präventionswirkung ermöglichen.
 2 Die Gesuche enthalten insbesondere:
 
 a.3 umfassende Angaben über die Gesuchstellerin oder den Gesuchsteller;
-b.
 
 2
 
 3
 
 2
+
+b.
 
 eine ausführliche Projektbeschreibung mit Angaben über Ziel, Vorgehen und
 erwartete Wirkungen;
@@ -165,11 +167,12 @@ einen detaillierten Kostenvoranschlag.
 
 [AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
 1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II. AS 2009 5577
-Art. 43]. Siehe heute: die Tabaksteuerverordnung vom 14. Okt. 2009 (SR 641.311).
+Art. 43]. Siehe heute: Art. 38 der Tabaksteuerverordnung vom 14. Okt. 2009 (SR
+641.311).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
 
-Tabakpräventionsfonds
+Tabakpräventionsfonds. V
 
 Art. 6
 
@@ -186,7 +189,7 @@ zurück.4
 eine Stellungnahme des Bundesamts für Sport ein. Von dessen Stellungnahme
 abweichende Entscheide sind zusätzlich zu begründen.
 3 Sie kann Sachverständige beiziehen.
-3bis Sie unterbreitet die Gesuche der Expertenkommission nach Artikel 7a.5
+3bis Sie unterbreitet die Gesuche der Fachkommission5 nach Artikel 7a.6
 4 Sie entscheidet über Gesuche durch Verfügung.
 5 Die Zusicherung von finanziellen Leistungen kann mit Auflagen verbunden sein,
 
@@ -199,31 +202,31 @@ Auszahlung
 2 Vorauszahlung und gestaffelte Auszahlung sind zulässig.
 3 Die Auszahlung kann an den Nachweis von Leistungen gebunden werden.
 
-2a. Abschnitt:6 Expertenkommission für den Tabakpräventionsfonds
-Art. 7a7
+2a. Abschnitt:7 Fachkommission für den Tabakpräventionsfonds
+Art. 7a8
 
 Stellung
 
-Die Expertenkommission für den Tabakpräventionsfonds (Expertenkommission) ist
-eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19988.
+Die Fachkommission für den Tabakpräventionsfonds (Fachkommission) ist eine
+ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 der Regierungsund Verwaltungsorganisationsverordnung vom 25. November 19989.
 Art. 7b
 
 Einsetzung, Zusammensetzung und Organisation
 
-1 Der Bundesrat setzt die Expertenkommission ein und ernennt deren Mitglieder.9
-2 Die Expertenkommission setzt sich aus fünf bis sieben Fachpersonen aus dem
-
-Präventions- und Gesundheitsförderungsbereich zusammen.
-
+1 Der Bundesrat setzt die Fachkommission ein und ernennt deren Mitglieder.10
+2 Die Fachkommission setzt sich aus fünf bis sieben Fachpersonen aus dem Präventions- und Gesundheitsförderungsbereich zusammen.
 4
 5
 6
 7
 8
 9
+10
 
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
+Ausdruck gemäss Anhang Ziff. 2 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
 Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
@@ -239,33 +242,33 @@ Fassung gemäss Ziff. I 2.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparl
 Steuern
 
 3 Sie bestimmt ihre Organisation und Arbeitsweise in einem Geschäftsreglement.
-4 Das Sekretariat der Expertenkommission wird von der Fachstelle geführt.
+4 Das Sekretariat der Fachkommission wird von der Fachstelle geführt.
 
 Art. 7c
 
 Aufgabe
 
-1 Die Expertenkommission begutachtet die Gesuche um finanzielle Leistungen an
+1 Die Fachkommission begutachtet die Gesuche um finanzielle Leistungen an Pro-
 
-Projekte der Tabakprävention und gibt Empfehlungen zuhanden der Fachstelle ab.
-2 Die Expertenkommission bezieht die Stellungnahmen des Bundesamts für Sport
+jekte der Tabakprävention und gibt Empfehlungen zuhanden der Fachstelle ab.
+2 Die Fachkommission bezieht die Stellungnahmen des Bundesamts für Sport und
 
-und der Sachverständigen in ihre Begutachtung ein.
+der Sachverständigen in ihre Begutachtung ein.
 Art. 7d
 
 Ausstand und Verschwiegenheit
 
-1 Die Mitglieder der Expertenkommission treten im Falle eines Interessenkonflikts
+1 Die Mitglieder der Fachkommission treten im Falle eines Interessenkonflikts in
 
-in den Ausstand.
+den Ausstand.
 2 Sie unterstehen den für die Angestellten des Bundes geltenden Vorschriften über
 
 die Schweige- und die Zeugnispflicht.
-Art. 7e10
+Art. 7e11
 
 Anwendbares Recht
 
-Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199811.
+Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199812.
 
 3. Abschnitt: Finanzen
 Art. 8
@@ -273,13 +276,13 @@ Art. 8
 Finanzierung
 
 Der Fonds wird finanziert durch:
-a.12 Abgaben nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober
-200913;
+a.13 Abgaben nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober
+200914;
 
-10
 11
 12
 13
+14
 
 4
 
@@ -302,7 +305,7 @@ Fassung gemäss Art. 44 Ziff. 2 der Tabaksteuerverordnung vom 14. Okt. 2009, in 
 seit 1. Jan. 2010 (AS 2009 5577).
 SR 641.311
 
-Tabakpräventionsfonds
+Tabakpräventionsfonds. V
 
 Art. 9
 
@@ -312,10 +315,10 @@ Verwaltung der Aktiven
 
 1 Die Aktiven des Fonds werden von der Eidgenössischen Finanzverwaltung separat
 
-verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198914).
+verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198915).
 2 Die Verzinsung richtet sich nach Artikel 46 Absatz 2 der Finanzhaushaltverord-
 
-nung vom 11. Juni 199015.
+nung vom 11. Juni 199016.
 3 Die Zinserträge und die übrigen Erträge werden dem Fonds jährlich gutgeschrie-
 
 ben.
@@ -328,28 +331,28 @@ Mittelverwendung
 3 Im Sinne eines Richtwerts ist eine Verwendung von 20 bis 30 Prozent der jähr-
 
 lichen Einnahmen für Projekte im Bereich Sport und Bewegung anzustreben.
-Art. 1116
+Art. 1117
 
 Verwaltungskosten und Entschädigungen
 
 Die Verwaltungskosten des Fonds und der Fachstelle sowie die Entschädigungen für
-die Mitglieder der Expertenkommission werden aus Mitteln des Fonds gedeckt.
+die Mitglieder der Fachkommission werden aus Mitteln des Fonds gedeckt.
 
 4. Abschnitt: Aufsicht
 Art. 12
 
 Allgemeine Aufsicht
 
-1 Das EDI beaufsichtigt die Fachstelle.17
-2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:18
-
-14
+1 Das EDI beaufsichtigt die Fachstelle.18
+2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:19
 
 15
 
 16
+
 17
 18
+19
 
 a.
 
@@ -388,18 +391,18 @@ Steuern
 
 Finanzaufsicht
 
-Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196719 wahr.
+Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196720 wahr.
 
 5. Abschnitt: Schlussbestimmungen
-Art. 14 und 1520
+Art. 14 und 1521
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2004 in Kraft.
 
-19
 20
+21
 
 6
 

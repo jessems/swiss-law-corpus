@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Ordonnance du 5 mars 2004 sur le fonds de prévention du tabagisme (OFPT)"
 short: "OFPT"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20120101-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le fonds de prévention du tabagisme
 641.316
 
 (OFPT)
-du 5 mars 2004 (Etat le 1er janvier 2012)
+du 5 mars 2004 (Etat le 1er février 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 28, al. 2, let. c, de la loi fédérale du 21 mars 1969 sur l’imposition
@@ -162,9 +162,9 @@ procédure prévue et des effets attendus;
 
 [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159. RO 2009 5577 art. 43].
-Voir actuellement l’O du 14 oct. 2009 (RS 641.311).
+Voir actuellement l’art. 38 de l’O du 14 oct. 2009 (RS 641.311).
 
-Fonds de prévention du tabagisme
+Fonds de prévention du tabagisme. O
 
 c.
 
@@ -188,7 +188,7 @@ ses aux requérants en leur demandant de les compléter ou de les préciser.
 jets de prévention concernant le domaine du sport et de l’activité physique. Toute
 décision contraire à la prise de position de cet office doit faire l’objet d’une justification complémentaire.
 3 Il peut solliciter l’avis d’experts.
-3bis Il soumet les demandes à la Commission d’experts selon l’art. 7a.3
+3bis Il soumet les demandes à la Commission d’experts3 selon l’art. 7a.4
 4 Il statue sur les demandes en rendant des décisions.
 5 La garantie de contributions financières peut être soumise à des conditions, no-
 
@@ -203,22 +203,24 @@ Versement
 
 tions ont été fournies.
 
-Section 2a4
+Section 2a5
 Commission d’experts du fonds de prévention du tabagisme
-Art. 7a5
+Art. 7a6
 
 Statut
 
 La Commission d’experts du fonds de prévention du tabagisme (commission
 d’experts) est une commission consultative permanente au sens de l’art. 8a, al. 2, de
 l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration6.
+l’administration7.
 
 3
 4
 5
 6
+7
 
+La nouvelle expression ne concerne que le texte allemand (RO 2019 155).
 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3159).
 Introduite par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er sept. 2008
@@ -236,7 +238,7 @@ Impôts
 
 Institution, composition et organisation
 
-1 Le Conseil fédéral institue la commission d’experts et en nomme les membres.7
+1 Le Conseil fédéral institue la commission d’experts et en nomme les membres.8
 2 La commission d’experts se compose de cinq à sept spécialistes du domaine de la
 
 prévention et de la promotion sanitaires.
@@ -266,12 +268,12 @@ Récusation et confidentialité
 2 Ils sont soumis aux prescriptions applicables au personnel de la Confédération
 
 concernant l’obligation de garder le secret et de témoigner.
-Art. 7e8
+Art. 7e9
 
 Droit applicable
 
 Au surplus, les dispositions de l’ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration9 sont applicables.
+du gouvernement et de l’administration10 sont applicables.
 
 Section 3
 
@@ -282,15 +284,15 @@ Art. 8
 Financement
 
 Le fonds est financé par:
-a.10 la redevance au sens de l’art. 38 de l’ordonnance du 14 octobre 2009 sur
-l’imposition du tabac11;
+a.11 la redevance au sens de l’art. 38 de l’ordonnance du 14 octobre 2009 sur
+l’imposition du tabac12;
 b.
 
-7
 8
 9
 10
 11
+12
 
 4
 
@@ -305,7 +307,7 @@ Nouvelle teneur selon l’art. 44 ch. 2 de l’O du 14 oct. 2009 sur l’imposit
 en vigueur depuis le 1er janv. 2010 (RO 2009 5577).
 RS 641.311
 
-Fonds de prévention du tabagisme
+Fonds de prévention du tabagisme. O
 
 641.316
 
@@ -324,10 +326,10 @@ Gestion des actifs
 
 1 Les actifs du fonds sont gérés séparément par l’Administration fédérale des finan-
 
-ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération12).
+ces (art. 35, al. 1, de la LF du 6 oct. 1989 sur les finances de la confédération13).
 2 Le taux d’intérêt applicable au fonds est régi par l’art. 46, al. 2, de l’ordonnance du
 
-11 juin 1990 sur les finances de la Confédération13.
+11 juin 1990 sur les finances de la Confédération14.
 3 Le produit des intérêts et autres produits sont crédités chaque année au fonds.
 
 Art. 10
@@ -338,7 +340,7 @@ Utilisation des ressources
 2 Elles doivent être utilisées de manière à satisfaire à un bon rapport coût-efficacité.
 3 A titre indicatif, une valeur approximative de 20 à 30 % des entrées annuelles peuvent être utilisés pour des projets dans le domaine du sport et de l’activité physique.
 
-Art. 1114
+Art. 1115
 
 Frais de gestion et émoluments
 
@@ -353,14 +355,14 @@ Art. 12
 
 Surveillance générale
 
-1 Le DFI exerce son droit de surveillance sur le service.15
-
-12
+1 Le DFI exerce son droit de surveillance sur le service.16
 
 13
 
 14
+
 15
+16
 
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
@@ -378,11 +380,11 @@ Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1e
 5
 
 641.316
-2
 
 Impôts
 
-Le service établit les rapports suivants à l’attention du DFI:16
+2 Le service établit les rapports suivants à l’attention du DFI:17
+
 a.
 
 programme annuel;
@@ -400,22 +402,22 @@ Art. 13
 Contrôle des finances
 
 Le Contrôle fédéral des finances exerce son droit de surveillance conformément à la
-loi fédérale du 28 juin 1967 sur le Contrôle des finances17.
+loi fédérale du 28 juin 1967 sur le Contrôle des finances18.
 
 Section 5
 
 Dispositions finales
 
-Art. 14 et 1518
+Art. 14 et 1519
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2004.
 
-16
 17
 18
+19
 
 6
 
