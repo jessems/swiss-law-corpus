@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.437"
 title: "Verordnung über das Zentrum für Zahnmedizin der Universität Zürich"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/415.437-070.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/415.437-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,9 +26,9 @@ Der Universitätsrat beschliesst:
 
 # 2. Teil: Organisation und Zusammensetzung
 
-###### § 2 Organisation
+###### § 2[^2] Organisation
 
-Das Zentrum besteht aus fünf Kliniken, dem Institut für Orale Biologie und der Verwaltung. Diese Einheiten werden je von einer Direktorin oder einem Direktor geleitet.
+Das Zentrum besteht aus sechs Kliniken, dem Institut für Orale Biologie und der Verwaltung. Diese Einheiten werden je von einer Direktorin oder einem Direktor geleitet.
 
 ###### § 3 Zentrumsvorsteherin oder Zentrumsvorsteher
 
@@ -40,7 +40,7 @@ Das Zentrum besteht aus fünf Kliniken, dem Institut für Orale Biologie und der
 
 <sup>1</sup> Die Zentrumsleitung besteht aus der Zentrumsvorsteherin oder dem Zentrumsvorsteher sowie der Direktorin oder dem Direktor Forschung, der Direktorin oder dem Direktor Lehre sowie der Direktorin oder dem Direktor Verwaltung.
 
-<sup>2</sup> Die Mitglieder der Zentrumsleitung, ohne die Direktorin oder den Direktor Verwaltung, sowie deren Stellvertretungen werden auf Antrag der Zentrumsversammlung von der Universitätsleitung für eine Amtszeit von zwei Jahren gewählt. Wiederwahl in derselben Funktion ist für maximal zwei aufeinanderfolgende Amtsperioden möglich. Wählbar sind Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin.
+<sup>2</sup> Die Mitglieder der Zentrumsleitung, ohne die Direktorin oder den Direktor Verwaltung, sowie deren Stellvertretungen werden auf Antrag der Zentrumsversammlung von der Universitätsleitung für eine Amtszeit von vier Jahren gewählt. Wiederwahl in derselben Funktion ist maximal einmal für eine direkt folgende Amtsperiode möglich. Wählbar sind Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin.[^2]
 
 <sup>3</sup> Die Direktorin oder der Direktor Verwaltung, die oder der für diese Aufgabe angestellt wird, ist ex officio Mitglied der Zentrumsleitung. Bei der Auswahl bezieht die Zentrumsleitung die anderen Mitglieder der Medizinischen Fakultät am Zentrum für Zahnmedizin ein.
 
@@ -76,9 +76,9 @@ Das Zentrum besteht aus fünf Kliniken, dem Institut für Orale Biologie und der
 
 # 3. Teil: Privatärztliche Tätigkeit am Zentrum
 
-###### § 7 Privatpraxis – a. Allgemeine Bestimmungen
+###### § 7[^2] Privatpraxis – a. Allgemeine Bestimmungen
 
-Die Universitätsleitung kann gemäss § 51 Personalverordnung der Universität Zürich[^2]
+Die Universitätsleitung kann gemäss § 62 der Personalverordnung der Universität Zürich[^3]
 
 Professorinnen und Professoren, leitenden Ärztinnen und Ärzten, Oberärztinnen und Oberärzten sowie Oberassistentinnen und Oberassistenten die Bewilligung erteilen, Patientinnen und Patienten privatärztlich zu behandeln.
 
@@ -148,4 +148,5 @@ Betragen die Einnahmen der leitenden Ärztinnen und Ärzte, Oberärztinnen und O
 Diese Verordnung tritt am 1. August 2010 in Kraft. Die Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde vom 5. Mai 2000 wird aufgehoben.
 
 [^1]: OS 65, 480.
-[^2]: LS 415.21.
+[^2]: Fassung gemäss URB vom 12. November 2018 (OS 74, 67; ABl 2018-11-30). In Kraft seit 1. Februar 2019.
+[^3]: LS 415.21.
