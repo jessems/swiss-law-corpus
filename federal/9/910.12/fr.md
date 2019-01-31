@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20170101-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des indications géographiques des produits agricoles,
 des produits agricoles transformés, des produits sylvicoles
 et des produits sylvicoles transformés1
 (Ordonnance sur les AOP et les IGP)
-du 28 mai 1997 (Etat le 1er janvier 2017)
+du 28 mai 1997 (Etat le 1er février 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 14, al. 1, let. d, 16, al. 1 et 2, et 177 de la loi du 29 avril 1998 sur
@@ -104,8 +104,7 @@ originaire de cette région, de ce lieu ou de ce pays;
 b.
 
 dont la qualité ou les caractères sont dus essentiellement ou exclusivement
-au milieu géographique comprenant les facteurs naturels et les facteurs
-humains; et
+au milieu géographique comprenant les facteurs naturels et les facteurs humains; et
 
 c.
 
@@ -429,17 +428,13 @@ peut justifier que le conditionnement doit avoir lieu dans l’aire géographiqu
 délimitée afin de sauvegarder la qualité du produit et d’assurer la traçabilité
 ou le contrôle.30
 
-Art. 8
+Art. 831
 
 Consultation
 
-1 L’OFAG prend l’avis de la Commission des appellations d’origine et des indica-
-
-tions géographiques (commission, art. 22).
-2 Il invite également les autorités cantonales et fédérales concernées à donner leur
-
-avis.
-Art. 8a31
+L’OFAG invite également les autorités cantonales et fédérales concernées à donner
+leur avis.
+Art. 8a32
 
 Procédure d’enregistrement des dénominations étrangères
 
@@ -459,32 +454,35 @@ demande est adressée dans une autre langue, l’OFAG peut ordonner une traducti
 4 Lorsque l’orthographe originale de la dénomination n’utilise pas de caractères
 
 latins, cette dernière doit être accompagnée d’une transcription en caractères latins.
-5 L’OFAG prend l’avis de la commission et des autorités fédérales concernées.
-
-Art. 9
-
-Décision et publication
-
-1 L’OFAG statue sur la conformité de la demande aux exigences des art. 2 à 7 en te-
-
-nant compte particulièrement de l’avis de la commission.
+5 L’OFAG prend l’avis des autorités fédérales concernées.33
 
 29
 30
 31
+32
+33
 
 6
 
 Abrogée par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6109).
 Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4867). Nouvelle teneur selon le
 ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6109).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 
 O sur les AOP et les IGP
 
+Art. 9
+
 910.12
 
+Décision et publication
+
+1 L’OFAG statue sur la conformité de la demande aux exigences des art. 2 à 7.34
 2 S’il admet la demande, celle-ci est publiée, avec les éléments principaux du cahier
 
 des charges, dans la Feuille officielle suisse du commerce.
@@ -498,7 +496,7 @@ a.
 
 toute personne justifiant d’un intérêt digne de protection;
 
-b.32
+b.35
 
 les cantons, s’il s’agit d’une dénomination suisse, d’une dénomination transfrontalière au sens de l’art. 8a, al. 2, ou d’une dénomination étrangère totalement ou partiellement homonyme d’une entité géographique cantonale.
 
@@ -518,14 +516,13 @@ c.
 
 le groupement n’est pas représentatif;
 
-d.33 l’enregistrement envisagé risque de porter préjudice à une marque ou à une
+d.36 l’enregistrement envisagé risque de porter préjudice à une marque ou à une
 dénomination totalement ou partiellement homonyme utilisée depuis longtemps.
-Art. 1134
+Art. 1137
 
 Décision sur opposition
 
-L’OFAG statue sur l’opposition, après avoir consulté la commission ainsi que les
-autorités fédérales et cantonales concernées.
+L’OFAG statue sur l’opposition, après avoir consulté les autorités fédérales et cantonales concernées.
 Art. 12
 
 Enregistrement et publication
@@ -537,20 +534,22 @@ a.
 
 si aucune opposition n’a été déposée dans les délais;
 
-b.35 si les éventuelles oppositions ou recours ont été rejetés.
+b.38 si les éventuelles oppositions ou recours ont été rejetés.
 2 L’enregistrement est publié dans la Feuille officielle suisse du commerce.
-
-32
-33
 34
 35
+36
+37
+38
 
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3903).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4867).
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3281).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6109).
 
@@ -613,24 +612,24 @@ modification des éléments spécifiques de l’étiquetage;
 
 c.
 
-modification de la description de l’aire géographique si les entités géographiques sont renommées, notamment en cas de fusion de communes.36
+modification de la description de l’aire géographique si les entités géographiques sont renommées, notamment en cas de fusion de communes.39
 
 3 En procédure simplifiée, il est renoncé à la prise d’avis prévue à l’art. 8 et à la
 
 publication de la décision prévue à l’art. 9; la procédure d’opposition prévue aux
-art. 10 et 11 ne s’applique pas.37
+art. 10 et 11 ne s’applique pas.40
 
 Section 2a
 
-Procédure de radiation38
+Procédure de radiation41
 
-Art. 1539
+Art. 1542
 1 L’OFAG radie l’enregistrement d’une dénomination protégée:
 
-36
-37
-38
 39
+40
+41
+42
 
 8
 
@@ -657,19 +656,18 @@ b.
 
 s’il est constaté que le respect du cahier des charges de la dénomination protégée n’est plus assuré pour des raisons justifiées;
 
-c.40 si elle n’est plus protégée dans son pays d’origine conformément à l’art. 8a.
-2 Au préalable, l’OFAG consulte les autorités cantonales et fédérales concernées
+c.43 si elle n’est plus protégée dans son pays d’origine conformément à l’art. 8a.
+2 Au préalable, l’OFAG consulte les autorités cantonales et fédérales concernées,
 
-ainsi que la commission, pour autant qu’il s’agisse d’une dénomination suisse ou
-d’une dénomination transfrontalière au sens de l’art. 8a, al. 2. Il entend les parties en
-vertu de l’art. 30a de la loi fédérale du 20 décembre 1968 sur la procédure administrative41.42
+pour autant qu’il s’agisse d’une dénomination suisse ou d’une dénomination transfrontalière au sens de l’art. 8a, al. 2. Il entend les parties en vertu de l’art. 30a de la
+loi fédérale du 20 décembre 1968 sur la procédure administrative44.45
 3 La radiation est publiée dans la Feuille officielle suisse du commerce.
 
 Section 3
 
 Protection
 
-Art. 1643
+Art. 1646
 
 Interdiction d’utiliser les mentions AOC, AOP ou IGP ou des
 mentions similaires
@@ -678,35 +676,36 @@ mentions similaires
 
 et «indication géographique protégée» ainsi que leur abréviation respective (AOC,
 AOP, IGP) ne peuvent être utilisées pour les produits dont la dénomination n’a pas
-été enregistrée conformément à la présente ordonnance.44
+été enregistrée conformément à la présente ordonnance.47
 2 Est également interdite l’utilisation de mentions similaires à celles citées à l’al. 1
 
 ou portant à confusion.
 3 Les al. 1 et 2 s’appliquent également aux produits dont la dénomination a été
 
-enregistrée, mais pas certifiée conformément à l’art. 18.45
+enregistrée, mais pas certifiée conformément à l’art. 18.48
 4 Sont réservées les dénominations étrangères enregistrées dans leur pays d’origine.
 
-Art. 16a46
+Art. 16a49
 
 Mention AOC, AOP ou IGP
 
 1 Les mentions «appellation d’origine contrôlée», «appellation d’origine protégée»
 
 et «indication géographique protégée» ou leur abréviation respective (AOC, AOP,
-40
-41
-42
+
 43
 44
 45
 46
+47
+48
+49
 
 Introduite par le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3903).
 RS 172.021
-Nouvelle teneur selon le ch. I de lֹ’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3903).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le
+1er fév. 2019 (RO 2019 155).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6109).
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
@@ -761,7 +760,7 @@ d.
 
 si la provenance du produit est indiquée;
 
-e.47
+e.50
 
 si le produit est utilisé comme ingrédient ou comme composant.
 
@@ -776,8 +775,8 @@ b.
 
 toute utilisation d’un récipient ou d’un emballage de nature à créer une impression erronée sur l’origine du produit;
 
-c.48 tout recours à la forme distinctive du produit selon l’art. 7, al. 2, let. b.
-Art. 17a49
+c.51 tout recours à la forme distinctive du produit selon l’art. 7, al. 2, let. b.
+Art. 17a52
 
 Produits non conformes au cahier des charges
 
@@ -786,9 +785,9 @@ Produits non conformes au cahier des charges
 lation d’origine ou d’une indication géographique enregistrée, mais qui étaient
 commercialisés légalement sous cette dénomination au moins cinq ans avant la
 publication de la demande d’enregistrement, peuvent encore être fabriqués, conditionnés et étiquetés selon l’ancien droit pendant deux ans à compter de la date de la
-47
-48
-49
+50
+51
+52
 
 10
 
@@ -812,7 +811,7 @@ pendant deux ans à compter de la date de la publication des modifications.
 
 Section 4
 
-Contrôle et exécution50
+Contrôle et exécution53
 
 Art. 18
 
@@ -822,24 +821,24 @@ Désignation de l’organisme de certification
 
 fier à un organisme de certification défini dans le cahier des charges le contrôle de la
 production, de la transformation ou de l’élaboration du produit.
-2 Le Département fédéral de l’économie, de la formation et de la recherche51 fixe les
-exigences minimales relatives au contrôle.52
+2 Le Département fédéral de l’économie, de la formation et de la recherche54 fixe les
+exigences minimales relatives au contrôle.55
 
-Art. 1953
+Art. 1956
 
 Exigences auxquelles doivent satisfaire les organismes
 de certification
 
-1 Les organismes de certification doivent être accrédités pour leur activité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)54.
+1 Les organismes de certification doivent être accrédités pour leur activité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)57.
 Pour chaque dénomination pour laquelle ils exercent le contrôle, les organismes de
 certification doivent être au bénéfice de l’extension du champ d’accréditation.
 2 Les organismes de certification doivent remplir les conditions suivantes:
 
-50
-51
-52
 53
 54
+55
+56
+57
 
 a.
 
@@ -857,7 +856,7 @@ leurs fonctions.
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 3281).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Introduit par le ch. I 10 de l’O du 10 déc. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 303).
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
@@ -870,7 +869,7 @@ RS 946.512
 
 Promotion de l’agriculture en général
 
-Art. 19a55
+Art. 19a58
 
 Organismes de certification étrangers
 
@@ -898,7 +897,7 @@ avoir leur siège social en Suisse.
 gences des al. 1 et 2 sont remplies.
 4 L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
 
-commerce56 est réservé.
+commerce59 est réservé.
 5 L’OFAG peut accorder la reconnaissance pour une durée limitée et la subordonner
 
 à des charges. Il peut notamment imposer à l’organisme de certification étranger les
@@ -931,15 +930,15 @@ réserves suffisantes.
 6 Il peut annuler la reconnaissance si les exigences, les obligations et les charges ne
 
 sont pas remplies.
-Art. 2057
+Art. 2060
 
 Dénonciation des irrégularités
 
 Les organismes de certification signalent à l’OFAG, aux chimistes cantonaux compétents et aux groupements les irrégularités constatées lors des contrôles.
 
-55
-56
-57
+58
+59
+60
 
 12
 
@@ -951,7 +950,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 
 O sur les AOP et les IGP
 
-Art. 2158
+Art. 2161
 
 910.12
 
@@ -977,7 +976,7 @@ de surveiller les organismes de certification (art. 19 et 19a).
 
 3 Il peut faire appel à des experts.
 
-Art. 21a59
+Art. 21a62
 
 Surveillance des organismes de certification
 
@@ -1000,12 +999,12 @@ de contestation et de recours.
 art. 19 et 19a, al. 2, soient respectées.
 4 Il peut demander au SAS la suspension ou la révocation d’une accréditation au
 
-sens de l’art. 21 de l’OAccD60, dans le domaine d’application de la présente ordonnance, si un organisme de certification n’applique pas les prescriptions de la présente ordonnance ou ne remplit pas les exigences qui y sont contenues.
+sens de l’art. 21 de l’OAccD63, dans le domaine d’application de la présente ordonnance, si un organisme de certification n’applique pas les prescriptions de la présente ordonnance ou ne remplit pas les exigences qui y sont contenues.
 5 Il peut édicter des instructions à l’intention des organismes de certification. Les
 
 instructions comprennent également un catalogue destiné à l’harmonisation des
 procédures des organismes de certification en cas d’irrégularités.
-Art. 21b61
+Art. 21b64
 
 Inspection annuelle des organismes de certification
 
@@ -1016,10 +1015,10 @@ pas garanti dans le cadre de l’accréditation.
 2 A cette occasion, il contrôle notamment si l’organisme de certification dispose
 
 d’une procédure et de modèles écrits, et qu’il les utilise, pour les tâches suivantes:
-58
-59
-60
 61
+62
+63
+64
 
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 3281).
@@ -1053,9 +1052,9 @@ cas d’irrégularités ou d’infractions;
 d.
 
 respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection
-des données62.
+des données65.
 
-Art. 21c63
+Art. 21c66
 
 Exécution par les cantons
 
@@ -1070,20 +1069,8 @@ Section 5
 
 Dispositions finales
 
-Art. 22
-
-Commission des appellations d’origine et des
-indications géographiques
-
-1 Le
-
-Conseil fédéral institue une Commission des appellations d’origine et des
-indications géographiques.64
-
-2 La commission conseille l’OFAG dans l’exécution de la présente ordonnance.
-3 …65
-
-Art. 2366
+Art. 2267
+Art. 2368
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
@@ -1096,44 +1083,44 @@ enregistrées peuvent être étiquetés en dérogation à l’art. 16a selon l�
 jusqu’au 1er juin 2008 et mis en circulation jusqu’à la date limite de consommation.
 3 L’ancien art. 17a est applicable à toutes les dénominations enregistrées, pour
 lesquelles le délai transitoire n’est pas échu.
-62
-63
-64
+
+Art. 24
+
+Modification du droit en vigueur
+
+…69
+
 65
 66
+67
+68
+69
 
 14
 
 RS 235.1
 Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 3281).
-Nouvelle teneur selon le ch. I 6.6 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6109).
+Abrogé par le ch. 5 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019
+(RO 2019 155).
 Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur
 selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+La mod. peut être consultée au RO 1997 1198.
 
 O sur les AOP et les IGP
 
-Art. 24
-
 910.12
 
-Modification du droit en vigueur
-
-…67
-Art. 2568
-Art. 2669
+Art. 2570
+Art. 2671
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997
 
-67
-68
-69
+70
+71
 
-La mod. peut être consultée au RO 1997 1198.
 Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
 Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 573).
@@ -1144,9 +1131,9 @@ Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueu
 
 Promotion de l’agriculture en général
 
-Annexe70
+Annexe72
 
-70
+72
 
 16
 

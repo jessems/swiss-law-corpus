@@ -4,20 +4,21 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20170101-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-910.12
 Verordnung
+
+910.12
+
 über den Schutz von Ursprungsbezeichnungen
-und geografischen Angaben für landwirtschaftliche
-Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse,
-waldwirtschaftliche Erzeugnisse und verarbeitete
-waldwirtschaftliche Erzeugnisse1
+und geografischen Angaben für landwirtschaftliche Erzeugnisse,
+verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche
+Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse1
 (GUB/GGA-Verordnung)
-vom 28. Mai 1997 (Stand am 1. Januar 2017)
+vom 28. Mai 1997 (Stand am 1. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe d, 16 Absätze 1 und 2 sowie 177 des
@@ -38,8 +39,6 @@ und geografische Angaben für landwirtschaftliche Erzeugnisse, verarbeitete land
 
 wendet werden. Sie können von jedem Akteur verwendet werden, der Erzeugnisse
 vermarktet, die dem betreffenden Pflichtenheft entsprechen.6
-2bis Aus landwirtschaftlichen Erzeugnissen hergestellte Lebensmittel sind in allen
-Stufen der Verarbeitung verarbeiteten landwirtschaftlichen Erzeugnissen gleichgestellt.7
 
 AS 1997 1198
 1
@@ -58,9 +57,6 @@ Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 6
 Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
-7
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
 
 1
 
@@ -68,6 +64,8 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Förderung der Landwirtschaft im Allgemeinen
 
+2bis Aus landwirtschaftlichen Erzeugnissen hergestellte Lebensmittel sind in allen
+Stufen der Verarbeitung verarbeiteten landwirtschaftlichen Erzeugnissen gleichgestellt.7
 3 Für die Weinbezeichnungen gilt die Weinverordnung vom 14. November 20078.9
 
 Art. 1a10
@@ -110,26 +108,19 @@ wurde.
 2 Traditionelle Bezeichnungen für Erzeugnisse, welche die Voraussetzungen nach
 
 Absatz 1 erfüllen, können als Ursprungsbezeichnungen eingetragen werden.13
-Art. 314
 
-Geografische Angabe
-
-1 Als geografische Angabe kann der Name einer Gegend, eines Ortes oder in Aus-
-
-nahmefällen eines Landes eingetragen werden, der dazu dient, ein Erzeugnis zu
-bezeichnen: 15
-
+7
 8
 9
 10
 11
 12
 13
-14
-15
 
 2
 
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 SR 916.140
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6109).
@@ -141,15 +132,19 @@ Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
 Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
 
 GUB/GGA-Verordnung
 
+Art. 314
+
 910.12
 
+Geografische Angabe
+
+1 Als geografische Angabe kann der Name einer Gegend, eines Ortes oder in Aus-
+
+nahmefällen eines Landes eingetragen werden, der dazu dient, ein Erzeugnis zu
+bezeichnen: 15
 a.
 
 das aus der entsprechenden Gegend, dem entsprechenden Ort oder dem entsprechenden Land stammt;
@@ -189,31 +184,35 @@ Gleich lautende Bezeichnungen
 
 und lässt die einzutragende gleichlautende Bezeichnung die Öffentlichkeit vermuten,
 dass die Erzeugnisse aus einer anderen Gegend oder von einem anderen Ort stammen, so darf diese Bezeichnung nicht eingetragen werden, auch wenn es sich um die
-richtige Bezeichnung der Gegend beziehungsweise des Orts der Erzeugnisse handelt.19
-2 Die
 
-Verwendung der nachträglich eingetragenen gleich lautenden Bezeichnung
-muss sich von der Verwendung der bereits registrierten Bezeichnung klar unterscheiden, damit die angemessene Behandlung der betroffenen Produzenten gewährleistet ist und die Konsumenten nicht getäuscht werden.
-
+14
+15
 16
 17
 18
-19
 
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
 Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6109).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4867).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
 
 3
 
 910.12
 
 Förderung der Landwirtschaft im Allgemeinen
+
+richtige Bezeichnung der Gegend beziehungsweise des Orts der Erzeugnisse handelt.19
+2 Die
+
+Verwendung der nachträglich eingetragenen gleich lautenden Bezeichnung
+muss sich von der Verwendung der bereits registrierten Bezeichnung klar unterscheiden, damit die angemessene Behandlung der betroffenen Produzenten gewährleistet ist und die Konsumenten nicht getäuscht werden.
 
 Art. 4b20
 
@@ -242,27 +241,43 @@ beim Bundesamt für Landwirtschaft (BLW21) ein Gesuch um Eintragung einreichen.
 1bis Eine Gruppierung gilt als repräsentativ, wenn:
 
 a.22 ihre Mitglieder mindestens die Hälfte des Volumens des Erzeugnisses herstellen, verarbeiten oder veredeln;
+
+19
+20
+21
+22
+23
+
+4
+
 b.
 
-mindestens 60 % der Produzenten, 60 % der Verarbeiter und 60 % der Veredler des Erzeugnisses Mitglied sind; und
+mindestens 60 Prozent der Produzenten, 60 Prozent der Verarbeiter und
+60 Prozent der Veredler des Erzeugnisses Mitglied sind; und
 
 c.
 
 sie den Nachweis erbringt, dass die Gruppierung nach demokratischen
 Grundsätzen organisiert ist.23
 
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Ausdruck gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+
+GUB/GGA-Verordnung
+
+910.12
+
 1ter Bei den waldwirtschaftlichen Erzeugnissen und den verarbeiteten waldwirtschaft-
 
 lichen Erzeugnissen gilt eine Gruppierung als repräsentativ, wenn:
-
-20
-21
-22
-23
-24
-
-4
-
 a.
 
 ihre Mitglieder mindestens die Hälfte des Volumens des Erzeugnisses herstellen, verarbeiten oder veredeln;
@@ -276,21 +291,6 @@ c.
 
 sie den Nachweis erbringt, dass die Gruppierung nach demokratischen
 Grundsätzen organisiert ist.24
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-Ausdruck gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-
-GUB/GGA-Verordnung
-
-910.12
 
 2 Bei Ursprungsbezeichnungen muss eine Gruppierung die Produzenten aller Pro-
 
@@ -315,6 +315,9 @@ Inhalt des Gesuchs25
 
 ordnung für den Schutz der entsprechenden Ursprungsbezeichnung oder geographischen Angabe erfüllt sind.
 2 Es enthält insbesondere:
+
+24
+25
 
 a.
 
@@ -343,6 +346,17 @@ f.
 
 die Beschreibung allfälliger lokaler, redlicher und gleichbleibender Verfahren;
 
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+
+5
+
+910.12
+
+Förderung der Landwirtschaft im Allgemeinen
+
 g.26 eine Zusammenfassung mit folgenden Angaben:
 – Name, Anschrift und Zusammensetzung der gesuchstellenden Gruppierung,
 – Name des Erzeugnisses,
@@ -351,29 +365,10 @@ g.26 eine Zusammenfassung mit folgenden Angaben:
 – Nachweis der Repräsentativität der gesuchstellenden Gruppierung,
 – Nachweis, dass es sich um keine Gattungsbezeichnung handelt,
 – Darstellung der geschichtlichen Entwicklung des Erzeugnisses,
-25
-26
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-
-5
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
-
-–
-–
-–
-
-die aus dem Terroir hergeleiteten typischen Eigenschaften des Erzeugnisses,
-Beschreibung der lokalen, redlichen und gleich bleibenden Verfahren,
-die wichtigsten Elemente des Pflichtenhefts (geografisches Gebiet, Beschreibung des Erzeugnisses und seiner Haupteigenschaften, Beschreibung der Herstellungsmethode, Zertifizierungsstelle, Kennzeichnung
+– die aus dem Terroir hergeleiteten typischen Eigenschaften des Erzeugnisses,
+– Beschreibung der lokalen, redlichen und gleich bleibenden Verfahren,
+– die wichtigsten Elemente des Pflichtenhefts (geografisches Gebiet, Beschreibung des Erzeugnisses und seiner Haupteigenschaften, Beschreibung der Herstellungsmethode, Zertifizierungsstelle, Kennzeichnung
 und Rückverfolgbarkeit).
-
 3 Dem Gesuch ist ein Pflichtenheft und der Nachweis, dass das Gesuch von der
 
 Vertreterversammlung der Gruppierung angenommen wurde, beizulegen.27
@@ -382,6 +377,13 @@ Art. 7
 Pflichtenheft
 
 1 Das Pflichtenheft enthält folgende Angaben:
+
+26
+27
+28
+29
+
+6
 
 a.
 
@@ -392,23 +394,34 @@ b.
 
 die Abgrenzung des geographischen Gebiets;
 
-c.28 die Beschreibung des Erzeugnisses, insbesondere seine Rohstoffe und seine
+c.28
+
+die Beschreibung des Erzeugnisses, insbesondere seine Rohstoffe und seine
 physischen, chemischen, mikrobiologischen und organoleptischen Haupteigenschaften; für waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse enthält es die Beschreibung der Holzart und der physischen oder anderer charakteristischer Eigenschaften;
+
 d.
 
 die Beschreibung der Herstellungsmethode;
 
-e.29 die Bezeichnung einer oder mehrerer Zertifizierungsstellen und die Mindestanforderungen an die Kontrolle;
+e.29
+
+die Bezeichnung einer oder mehrerer Zertifizierungsstellen und die Mindestanforderungen an die Kontrolle;
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+
+GUB/GGA-Verordnung
+
+910.12
+
 f.30 …
 2 Es kann auch folgende Angaben enthalten:
-
-27
-28
-29
-30
-31
-
-6
 
 a.
 
@@ -421,32 +434,14 @@ die Beschreibung einer allfälligen besonderen Form des Erzeugnisses;
 c.
 
 die Elemente der Aufmachung, wenn die gesuchstellende Gruppierung begründen kann, dass die Aufmachung zur Wahrung der Produktequalität sowie zur Gewährleistung der Rückverfolgbarkeit oder der Kontrolle im abgegrenzten geografischen Gebiet erfolgen muss.31
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6109).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4867). Fassung gemäss Ziff. I
-der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
 
-GUB/GGA-Verordnung
-
-Art. 8
-
-910.12
+Art. 832
 
 Stellungnahmen
 
-1 Das BLW holt die Stellungnahme der Kommission für Ursprungsbezeichnungen
-
-und geographische Angaben (Kommission, Art. 22) ein.
-2 Es fordert auch die betreffenden kantonalen Behörden und Bundesbehörden zur
-
+Das BLW fordert die betreffenden kantonalen Behörden und Bundesbehörden zur
 Stellungnahme auf.
-Art. 8a32
+Art. 8a33
 
 Verfahren zur Eintragung ausländischer Bezeichnungen
 
@@ -468,16 +463,38 @@ richten. Ist das Gesuch in einer anderen Sprache verfasst, kann das BLW eine Üb
 
 muss die Bezeichnung zusätzlich in einer Transkription in lateinischen Buchstaben
 wiedergegeben werden.
-5 Das BLW holt die Stellungnahme der Kommission und der betroffenen Bundesbe-
+5 Das BLW holt die Stellungnahme der betroffenen Bundesbehörden ein.34
 
-hörden ein.
+30
+31
+32
+33
+34
+
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4867). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+
+7
+
+910.12
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Art. 9
 
 Entscheid und Veröffentlichung
 
 1 Das BLW entscheidet darüber, ob das Gesuch den Anforderungen der Artikel 2–7
 
-entspricht; es berücksichtigt insbesondere die Stellungnahme der Kommission.
+entspricht.35
 2 Heisst das BLW das Gesuch gut, so veröffentlicht es dieses zusammen mit den
 
 wichtigsten Elementen des Pflichtenheftes im Schweizerischen Handelsamtsblatt.
@@ -491,19 +508,8 @@ a.
 
 Personen, die ein schutzwürdiges Interesse geltend machen können;
 
-b.33 die Kantone, sofern es sich um eine schweizerische Bezeichnung, eine
+b.36 die Kantone, sofern es sich um eine schweizerische Bezeichnung, eine
 grenzübergreifende Bezeichnung im Sinne von Artikel 8a Absatz 2 oder eine
-32
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-
-7
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
-
 ausländische Bezeichnung, die vollständig oder teilweise gleich lautet wie
 eine kantonale geografische Einheit, handelt.
 2 Die Einsprache ist innerhalb von drei Monaten nach der Veröffentlichung des Ein-
@@ -523,18 +529,14 @@ c.
 
 Die Gruppierung ist nicht repräsentativ.
 
-d.34
-
-Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine
+d.37 Die beabsichtigte Eintragung wirkt sich nachteilig auf eine Marke oder eine
 ganz oder teilweise gleich lautende und schon lange gebrauchte Bezeichnung
 aus.
-
-Art. 1135
+Art. 1138
 
 Entscheid über die Einsprache
 
-Das BLW entscheidet über die Einsprache nach Anhörung der Kommission und der
-betreffenden kantonalen Behörden und Bundesbehörden.
+Das BLW entscheidet über die Einsprache nach Anhörung der betreffenden kantonalen Behörden und Bundesbehörden.
 Art. 12
 
 Eintragung und Veröffentlichung
@@ -544,12 +546,29 @@ Eintragung und Veröffentlichung
 schen Angaben eingetragen, wenn:
 a.
 
+35
+36
+37
+38
+
+8
+
 keine Einsprache fristgerecht erfolgt ist;
 
-b.36
+Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4867).
+Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
 
-allfällige Einsprachen und Beschwerden abgelehnt worden sind.
+GUB/GGA-Verordnung
 
+910.12
+
+b.39 allfällige Einsprachen und Beschwerden abgelehnt worden sind.
 2 Die Eintragung wird im Schweizerischen Handelsamtsblatt veröffentlicht.
 
 Art. 13
@@ -561,13 +580,6 @@ Register
 BLW geführt.
 2 Das Register enthält:
 
-33
-34
-35
-36
-
-8
-
 a.
 
 die Bezeichnung, den Vermerk GUB (geschützte Ursprungsbezeichnung)
@@ -576,17 +588,6 @@ oder GGA (geschützte geographische Angabe) und ihre Nummer;
 b.
 
 den Namen der Gruppierung;
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-
-GUB/GGA-Verordnung
 
 c.
 
@@ -599,8 +600,6 @@ das Datum der Eintragung;
 e.
 
 das Datum der Veröffentlichung der Eintragung.
-
-910.12
 
 3 Jede Person kann das Register einsehen und Auszüge verlangen.
 
@@ -625,15 +624,32 @@ b.
 
 c.
 
-Änderung der Beschreibung des geografischen Gebiets aufgrund von Namensänderungen der geografischen Einheiten, namentlich im Falle von Gemeindefusionen.37
+Änderung der Beschreibung des geografischen Gebiets aufgrund von Namensänderungen der geografischen Einheiten, namentlich im Falle von Gemeindefusionen.40
 
 3 Im vereinfachten Verfahren wird auf das Einholen der Stellungnahmen nach Arti-
 
 kel 8 und die Veröffentlichung des Entscheides nach Artikel 9 verzichtet und das
-Einspracheverfahren nach den Artikeln 10 und 11 findet keine Anwendung.38
+Einspracheverfahren nach den Artikeln 10 und 11 findet keine Anwendung.41
 
-Abschnitt 2a: Löschungsverfahren39
-Art. 1540
+39
+40
+41
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+
+9
+
+910.12
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Abschnitt 2a: Löschungsverfahren42
+Art. 1543
 1 Das BLW löscht die Eintragung einer geschützten Bezeichnung:
 
 a.
@@ -645,42 +661,17 @@ b.
 
 wenn festgestellt wird, dass die Einhaltung des Pflichtenhefts der geschützten Bezeichnung aus triftigen Gründen nicht mehr gewährleistet ist;
 
-c.41 wenn sie in ihrem Ursprungsland nach Artikel 8a nicht mehr geschützt ist.
-
-37
-38
-39
-40
-41
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4867).
-Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss
-Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-
-9
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
-
+c.44 wenn sie in ihrem Ursprungsland nach Artikel 8a nicht mehr geschützt ist.
 2 Handelt es sich um eine schweizerische Bezeichnung oder eine grenzübergreifende
 
 Bezeichnung im Sinne von Artikel 8a Absatz 2, so konsultiert das BLW vorgängig
-die betroffenen Behörden von Bund und Kantonen sowie die Kommission. Es hört
-die Parteien nach Artikel 30a des Verwaltungsverfahrensgesetzes vom 20. Dezember 196842 an.43
+die betroffenen Behörden von Bund und Kantonen. Es hört die Parteien nach Artikel 30a des Verwaltungsverfahrensgesetzes vom 20. Dezember 196845 an.46
 3 Die Löschung der Eintragung wird im schweizerischen Handelsamtsblatt veröffent-
 
 licht.
 
 3. Abschnitt: Schutz
-Art. 1644
+Art. 1647
 
 Unzulässige Verwendung der Vermerke KUB, GUB bzw. GGA
 oder ähnlicher Vermerke
@@ -688,21 +679,49 @@ oder ähnlicher Vermerke
 1 Die
 
 Vermerke «kontrollierte Ursprungsbezeichnung», «geschützte Ursprungsbezeichnung» und «geschützte geografische Angabe» sowie die entsprechenden Abkürzungen (KUB, GUB, GGA) dürfen nicht für Erzeugnisse verwendet werden,
-deren Bezeichnung nicht nach der vorliegenden Verordnung eingetragen wurde.45
+deren Bezeichnung nicht nach der vorliegenden Verordnung eingetragen wurde.48
 
 2 Die
 
 Verwendung von Vermerken, die denjenigen nach Absatz 1 ähnlich oder
 irreführend sind, ist ebenfalls verboten.
 
+42
+43
+44
+45
+46
+47
+48
+
+10
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4867).
+Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss
+Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4867).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
+SR 172.021
+Fassung gemäss Anhang Ziff. 5 der V vom 14. Dez. 2018, in Kraft seit 1. Febr. 2019
+(AS 2019 155).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+
+GUB/GGA-Verordnung
+
+910.12
+
 3 Die Absätze 1 und 2 gelten auch für Erzeugnisse, deren Bezeichnung zwar einge-
 
-tragen, aber nicht nach Artikel 18 zertifiziert wurde.46
+tragen, aber nicht nach Artikel 18 zertifiziert wurde.49
 4 Vorbehalten
 
 bleiben ausländische Bezeichnungen, die in ihrem Ursprungsland
 eingetragen sind.
-Art. 16a47
+Art. 16a50
 
 Vermerke KUB, GUB bzw. GGA
 
@@ -715,32 +734,7 @@ aufgeführt sein.
 2 Die Vermerke und Abkürzungen nach Absatz 1 sind für Erzeugnisse, deren Be-
 
 zeichnung nach Artikel 8a eingetragen wurde, fakultativ.
-42
-43
-44
-45
-46
-47
-
-10
-
-SR 172.021
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6109). Fassung gemäss Ziff. I
-der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-
-GUB/GGA-Verordnung
-
 Art. 17
-
-910.12
 
 Schutzumfang
 
@@ -773,7 +767,7 @@ d.
 
 wenn die Herkunft des Erzeugnisses angegeben wird;
 
-e.48
+e.51
 
 wenn das Erzeugnis als Zutat oder als Bestandteil verwendet wird.
 
@@ -781,15 +775,31 @@ wenn das Erzeugnis als Zutat oder als Bestandteil verwendet wird.
 
 a.
 
+49
+50
+51
+
 jede falsche oder irreführende Angabe in der Aufmachung, auf der Verpackung, in der Werbung oder in den Unterlagen des Erzeugnisses über den
 wirklichen Ursprung, die Herkunft, das Herstellungsverfahren, die Natur oder die wesentlichen Eigenschaften.
 
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007 (AS 2007 6109). Fassung gemäss Ziff. I
+der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3903). Fassung gemäss Ziff. I
+der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+
+11
+
+910.12
 b.
+
+Förderung der Landwirtschaft im Allgemeinen
 
 jede Verwendung eines Behältnisses oder einer Verpackung, die einen irreführenden Eindruck über den Ursprung des Erzeugnisses machen kann;
 
-c.49 jeder Rückgriff auf die besondere Form des Erzeugnisses nach Artikel 7 Absatz 2 Buchstabe b.
-Art. 17a50
+c.52 jeder Rückgriff auf die besondere Form des Erzeugnisses nach Artikel 7 Absatz 2 Buchstabe b.
+Art. 17a53
 
 Mit dem Pflichtenheft nicht konforme Erzeugnisse
 
@@ -803,29 +813,10 @@ produziert, verpackt und etikettiert werden. Sie können noch bis zu drei Jahre 
 der genannten Veröffentlichung in Verkehr gebracht werden.
 2 Wird das Pflichtenheft gemäss Artikel 14 Absatz 1 geändert, so können die betref-
 
-fenden Erzeugnisse noch bis zu zwei Jahre nach der Veröffentlichung der Änderun-
-
-48
-49
-50
-
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3903). Fassung gemäss Ziff. I
-der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I
-der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-
-11
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
-
-gen nach bisherigem Recht produziert, verpackt, etikettiert und in Verkehr gebracht
+fenden Erzeugnisse noch bis zu zwei Jahre nach der Veröffentlichung der Änderungen nach bisherigem Recht produziert, verpackt, etikettiert und in Verkehr gebracht
 werden.
 
-4. Abschnitt: Kontrolle und Vollzug51
+4. Abschnitt: Kontrolle und Vollzug54
 Art. 18
 
 Bezeichnung der Zertifizierungsstelle
@@ -834,28 +825,46 @@ Bezeichnung der Zertifizierungsstelle
 
 det, muss die im Pflichtenheft aufgeführten Zertifizierungsstellen mit der Kontrolle
 der Erzeugung, Verarbeitung oder Veredelung des entsprechenden Erzeugnisses
-betrauen.52
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung53 legt die
-Mindestanforderungen an die Kontrolle fest.54
+betrauen.55
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung56 legt die
+Mindestanforderungen an die Kontrolle fest.57
 
-Art. 1955
+52
+53
+54
+55
+56
+
+57
+
+12
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379). Fassung gemäss Ziff. I
+der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013
+angepasst.
+Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 303).
+
+GUB/GGA-Verordnung
+
+Art. 1958
+
+910.12
 
 Anforderungen an die Zertifizierungsstellen
 
 1 Die Zertifizierungsstellen müssen für ihre Tätigkeit nach der Akkreditierungs- und
 
-Bezeichnungsverordnung vom 17. Juni 199656 (AkkBV) akkreditiert sein. Ihr Akkreditierungsbereich muss für jede Bezeichnung, für welche die Zertifizierungsstellen die Kontrolle durchführen, auf das betreffende Erzeugnis ausgedehnt sein.
+Bezeichnungsverordnung vom 17. Juni 199659 (AkkBV) akkreditiert sein. Ihr Akkreditierungsbereich muss für jede Bezeichnung, für welche die Zertifizierungsstellen die Kontrolle durchführen, auf das betreffende Erzeugnis ausgedehnt sein.
 2 Die Zertifizierungsstellen müssen die folgenden Anforderungen erfüllen:
-
-51
-52
-53
-
-54
-55
-56
-
-12
 
 a.
 
@@ -869,23 +878,7 @@ b.
 Sie müssen angemessene Garantien für Objektivität und Unparteilichkeit bieten und über qualifiziertes Personal und die erforderlichen Ressourcen für
 die Wahrnehmung ihrer Aufgaben verfügen.
 
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 303).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-SR 946.512
-
-GUB/GGA-Verordnung
-
-Art. 19a57
-
-910.12
+Art. 19a60
 
 Ausländische Zertifizierungsstellen
 
@@ -911,12 +904,18 @@ den Geschäftssitz in der Schweiz zu haben.
 3 Mit dem Anerkennungsgesuch ist darzulegen, dass die Anforderungen nach den
 
 Absätzen 1 und 2 erfüllt werden.
-4 Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 199558
+4 Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 199561
 
 über die technischen Handelshemmnisse.
 5 Das BLW kann die Anerkennung befristen und sie mit Auflagen verbinden. Insbe-
 
 sondere kann der Stelle zur Auflage gemacht werden:
+
+58
+59
+60
+61
+
 a.
 
 die Überwachungstätigkeit des BLW über die in der Schweiz ausgeübten
@@ -925,6 +924,19 @@ Aktivitäten zu dulden und zu unterstützen;
 b.
 
 dem BLW über die Tätigkeit in der Schweiz detailliert Bericht zu erstatten;
+
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+SR 946.512
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+SR 946.51
+
+13
+
+910.12
+
+Förderung der Landwirtschaft im Allgemeinen
 
 c.
 
@@ -943,30 +955,13 @@ Rücklagen zu bilden.
 6 Es kann die Anerkennung aufheben, wenn die Anforderungen, Pflichten und Auf-
 
 lagen nicht erfüllt werden.
-Art. 2059
+Art. 2062
 
 Meldung von Unregelmässigkeiten
 
 Die Zertifizierungsstellen melden dem BLW, den zuständigen Kantonschemikern
 und den Gruppierungen die bei Kontrollen festgestellten Unregelmässigkeiten.
-
-57
-58
-59
-
-Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-SR 946.51
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3903).
-
-13
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Art. 2160
+Art. 2163
 
 Vollzug durch das BLW
 
@@ -990,7 +985,7 @@ die Zertifizierungsstellen (Art. 19 und 19a) zu beaufsichtigen.
 
 3 Es kann Sachverständige beiziehen.
 
-Art. 21a61
+Art. 21a64
 
 Überwachung der Zertifizierungsstellen
 
@@ -1007,37 +1002,17 @@ die Überprüfung der Vorgehensweise im Falle von Nichtkonformitäten und
 bei Einsprüchen und Beschwerden.
 
 2 Das BLW stimmt seine Überwachungstätigkeit auf die Tätigkeit der SAS ab.
-3 Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforde-
 
-rungen nach den Artikeln 19 und 19a Absatz 2 erfüllt sind.
-4 Es kann der SAS eine Suspendierung oder den Entzug einer Akkreditierung im
-
-Sinne von Artikel 21 der AkkBV62 für den Geltungsbereich der vorliegenden Verordnung beantragen, wenn eine Zertifizierungsstelle die Vorschriften der vorliegenden Verordnung nicht befolgt oder die Anforderungen der vorliegenden Verordnung
-nicht erfüllt.
-5 Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfas-
-
-sen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen
-bei Unregelmässigkeiten.
-Art. 21b63
-
-Jährliche Inspektion der Zertifizierungsstellen
-
-1 Das BLW führt jährlich eine Inspektion der nach den Artikeln 19 und 19a in der
-
-Schweiz zugelassenen Zertifizierungsstellen durch, soweit dies nicht im Rahmen der
-Akkreditierung gewährleistet ist.
-60
-61
 62
 63
+64
 
 14
 
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3903).
 Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
-Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-SR 946.512
 Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3281).
 
@@ -1045,6 +1020,25 @@ GUB/GGA-Verordnung
 
 910.12
 
+3 Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforde-
+
+rungen nach den Artikeln 19 und 19a Absatz 2 erfüllt sind.
+4 Es kann der SAS eine Suspendierung oder den Entzug einer Akkreditierung im
+
+Sinne von Artikel 21 der AkkBV65 für den Geltungsbereich der vorliegenden Verordnung beantragen, wenn eine Zertifizierungsstelle die Vorschriften der vorliegenden Verordnung nicht befolgt oder die Anforderungen der vorliegenden Verordnung
+nicht erfüllt.
+5 Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfas-
+
+sen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen
+bei Unregelmässigkeiten.
+Art. 21b66
+
+Jährliche Inspektion der Zertifizierungsstellen
+
+1 Das BLW führt jährlich eine Inspektion der nach den Artikeln 19 und 19a in der
+
+Schweiz zugelassenen Zertifizierungsstellen durch, soweit dies nicht im Rahmen der
+Akkreditierung gewährleistet ist.
 2 Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schriftli-
 
 che Verfahren und Vorlagen für folgende Aufgaben verfügt und diese anwendet:
@@ -1063,10 +1057,10 @@ Anwendung und Weiterverfolgung der getroffenen Massnahmen nach Artikel 21a Absat
 
 d.
 
-Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 199264 über
+Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 199267 über
 den Datenschutz.
 
-Art. 21c65
+Art. 21c68
 
 Vollzug durch die Kantone
 
@@ -1077,19 +1071,27 @@ der Lebensmittelgesetzgebung, unter Vorbehalt von Artikel 21.
 
 mässigkeiten.
 
+65
+66
+67
+68
+
+SR 946.512
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+SR 235.1
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3281).
+
+15
+
+910.12
+
+Förderung der Landwirtschaft im Allgemeinen
+
 5. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Kommission für Ursprungsbezeichnungen und geographische
-Angaben
-
-1 Der Bundesrat setzt eine Kommission für Ursprungsbezeichnungen und geographi-
-
-sche Angaben ein.66
-2 Die Kommission berät das BLW beim Vollzug dieser Verordnung.
-3 …67
-
-Art. 2368
+Art. 2269
+Art. 2370
 
 Übergangsbestimmungen zur Änderung vom 14. November 2007
 
@@ -1097,27 +1099,6 @@ Art. 2368
 
 die zum Zeitpunkt des Inkrafttretens der Änderung vom
 14. November 2007 hängig sind, werden nach dem neuen Recht behandelt.
-
-64
-65
-66
-67
-68
-
-SR 235.1
-Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3281).
-Fassung gemäss Ziff. I 6.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6109).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6109).
-
-15
-
-910.12
-
-Förderung der Landwirtschaft im Allgemeinen
 
 2 Landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse,
 
@@ -1131,9 +1112,9 @@ Art. 24
 
 Änderung bisherigen Rechts
 
-…69
-Art. 2570
-Art. 2671
+…71
+Art. 2572
+Art. 2673
 
 Inkrafttreten
 
@@ -1142,9 +1123,15 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 69
 70
 71
+72
+73
 
 16
 
+Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit
+1. Febr. 2019 (AS 2019 155).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6109).
 Die Änderung kann unter AS 1997 1198 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000
 (AS 2000 379).
@@ -1154,9 +1141,9 @@ Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit
 GUB/GGA-Verordnung
 
 910.12
-Anhang72
+Anhang74
 
-72
+74
 
 Aufgehoben durch Ziff. I 10 der V vom 7. Dez. 1998, mit Wirkung seit 1. Jan. 1999
 (AS 1999 303).
