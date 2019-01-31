@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122913/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/122915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22137"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ k. Wildschutzanlagen,
 l. Böschungen, deren Bewirtschaftung und Unterhalt dem Anstösser
 nicht zugemutet werden kann.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 1
 
@@ -123,7 +123,7 @@ a. mündlich in der ersten oder nötigenfalls in einer weitern Orientierungsvers
 b. schriftlich im Antrag zur Kreditbewilligung, im Kreditbeschluss
 oder durch besondern Bericht.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 3
 
@@ -210,7 +210,7 @@ Bauträgers angeordnet; im Übrigen gelten die entsprechenden Gesetze.
 gesetzgebung10; sofern dieses Gesetz keine abweichenden Bestimmungen enthält.
 § 22.22
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 5
 
@@ -294,7 +294,7 @@ sofern der Wegabschnitt:
 a. in unmittelbarer Nähe des Ufers verläuft oder die Erschliessung
 öffentlicher Betriebe und Anlagen am Gewässer verbessert und
 b. einen hohen Erholungswert aufweist.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 7
 
@@ -305,7 +305,14 @@ Strassengesetz (StrG)
 3 Der Anteil der Gemeinden beträgt einen Fünftel der Kosten für
 die Planung und den Bau des Wegabschnitts, einschliesslich der Landerwerbskosten. Der Beitrag der Gemeinde wird mit der Projektfestsetzung festgelegt.
 
-§ 28 c.32
+b. Beanspruchung von
+privatem
+Grundeigentum
+
+§ 28 c.32, 34 1 Gegen den Willen der Eigentümerinnen und Eigentümer dürfen private Grundstücke für die Erstellung von Uferwegen
+grundsätzlich nicht beansprucht werden.
+2 Die Beanspruchung ist ausnahmsweise zulässig, wenn eine andere
+Führung des Uferweges nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
 
 2. Staatsbeiträge an Gemeinden
 Sonderlastenausgleich
@@ -336,24 +343,19 @@ an Private
 
 § 34. Projektierung, Bau und Unterhalt werden, soweit die fachgerechte Betreuung und Überwachung dieser Aufgaben durch das Gemeinwesen sowie das Interesse an einem dauernden und verkehrssicheren Betrieb der Strassen es zulassen, nach Möglichkeit Privaten
 übertragen.
-
-Wege
-
-§ 35. 1 Rad-, Fuss-, Reit- und Wanderwege können auch unter
-Inanspruchnahme von Anlagen bereitgestellt werden, die nicht dem
-Träger der Baupflicht gehören; dies gilt auch für die Verwendung von
-Flur- und Genossenschaftswegen.
-
 8
 
 Strassengesetz (StrG)
 
 722.1
 
+§ 35. 1 Rad-, Fuss-, Reit- und Wanderwege können auch unter Wege
+Inanspruchnahme von Anlagen bereitgestellt werden, die nicht dem
+Träger der Baupflicht gehören; dies gilt auch für die Verwendung von
+Flur- und Genossenschaftswegen.
 2 Für den Rechtserwerb und für allfällige besondere Bau- und Unterhaltspflichten aus der erweiterten Nutzung gelten sinngemäss die
 Bestimmungen für den jeweiligen Bauträger.
 3 Vorbehalten bleiben abweichende Regelungen mit dem Wegeigentümer durch verwaltungsrechtlichen Vertrag.
-
 § 36. Über seine gesamten Aufwendungen für Bau und Unterhalt Kostenstatistik
 von Strassen führt der Staat eine Statistik.
 § 37. 1 Der Eigentümer einer öffentlichen Strasse hat die Ver- Verkehrs- und
@@ -375,19 +377,24 @@ der Strasseneigentümer im Aufhebungsbeschluss die Massnahmen, die
 zur Erhaltung einer Verbindung dieser Grundstücke mit dem öffentlichen Strassennetz unerlässlich sind; es steht ihm zu diesem Zweck das
 Enteignungsrecht zu.
 3 Vorbehalten bleiben die Bestimmungen des Planungs- und Baugesetzes8.
-§ 39. 1 Staat und Gemeinden stellen, soweit ein Bedürfnis besteht Strassenund das Planungs- und Baugesetz8 keine abschliessende Ordnung trifft, polizeiliche
-Polizeivorschriften über das Strassengebiet selbst, seine Benützung sowie Vorschriften
-über das an die öffentlichen und privaten Strassen im Gemeingebrauch
-grenzende Gebiet auf.
-2 Vorbehalten bleiben die verkehrspolizeilichen Vorschriften.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 9
 
 722.1
 
 Strassengesetz (StrG)
+
+Strassenpolizeiliche
+Vorschriften
+
+§ 39. 1 Staat und Gemeinden stellen, soweit ein Bedürfnis besteht
+und das Planungs- und Baugesetz8 keine abschliessende Ordnung trifft,
+Polizeivorschriften über das Strassengebiet selbst, seine Benützung sowie
+über das an die öffentlichen und privaten Strassen im Gemeingebrauch
+grenzende Gebiet auf.
+2 Vorbehalten bleiben die verkehrspolizeilichen Vorschriften.
 
 Aufsicht
 
@@ -431,25 +438,20 @@ Oktober des Vorjahres Bericht über das Bauprogramm der nächsten
 drei Jahre für die Strassen mit überkommunaler Bedeutung auf ihrem
 Gebiet.
 
-Projektierung
-und Projektgenehmigung
-
-§ 45.23 1 Die Stadträte arbeiten die Projekte aus. Sie geben der
-Baudirektion sowie den interessierten regionalen Planungsverbänden
-und Nachbargemeinden in geeigneten Bearbeitungsstadien Gelegenheit zur Äusserung von Begehren.
-2 Die Projekte werden durch die Stadträte festgesetzt. Für das Verfahren gelten die allgemeinen Bestimmungen über die Projektfestsetzung. Der Entscheid kann beim Regierungsrat angefochten werden.
-
 10
 
 Strassengesetz (StrG)
 
 722.1
 
+§ 45.23 1 Die Stadträte arbeiten die Projekte aus. Sie geben der Projektierung
+Baudirektion sowie den interessierten regionalen Planungsverbänden und Projektund Nachbargemeinden in geeigneten Bearbeitungsstadien Gelegen- genehmigung
+heit zur Äusserung von Begehren.
+2 Die Projekte werden durch die Stadträte festgesetzt. Für das Verfahren gelten die allgemeinen Bestimmungen über die Projektfestsetzung. Der Entscheid kann beim Regierungsrat angefochten werden.
 3 Die bereinigten Projekte bedürfen der Genehmigung durch den
 Regierungsrat. Mit dem Genehmigungsgesuch ist darzulegen, ob und
 in welcher Weise den Begehren gemäss Abs. 1 Rechnung getragen
 werden konnte. Mit der Genehmigung ist das Enteignungsrecht erteilt.
-
 § 46.21 1 Für die Erstellung, den Ausbau und die Erneuerung der Finanzierung
 Strassen mit überkommunaler Bedeutung auf dem Gebiet der Städte 1. Bau
 Zürich und Winterthur leistet der Staat jährlich einen pauschalen
@@ -469,17 +471,19 @@ einen pauschalen Betrag.
 2 Der Betrag entspricht dem Produkt der Länge ihres Strassennetzes mit überkommunaler Bedeutung und der um einen Faktor erhöhten Unterhaltsaufwendungen des Staates im letzten abgeschlossenen
 Rechnungsjahr je Kilometer seines Strassennetzes.
 3 Die Faktoren werden alle drei Jahre durch den Regierungsrat festgesetzt, der dabei die durch städtische Verhältnisse bedingten Mehrkosten angemessen berücksichtigt.
-4 Nationalstrassen fallen bei der Berechnung der Beträge ausser
-Betracht. Autobahnähnlich ausgebaute Strassen werden doppelt, Einbahnstrassensysteme in beiden Richtungen angerechnet.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 11
 
 722.1
-3. Berichterstattung
 
 Strassengesetz (StrG)
+
+4 Nationalstrassen fallen bei der Berechnung der Beträge ausser
+Betracht. Autobahnähnlich ausgebaute Strassen werden doppelt, Einbahnstrassensysteme in beiden Richtungen angerechnet.
+
+3. Berichterstattung
 
 § 48.21 1 Über die Verwendung der mit den Pauschalbeträgen zur
 Verfügung gestellten Mittel und den Stand der Reservestellungen bzw.
@@ -517,21 +521,17 @@ dem Anteil der Stadt an den Verkehrsabgaben festgesetzt und verrechnet.
 2 Nach Abschluss der Bauarbeiten überträgt der Regierungsrat der
 Stadt die neuerstellte oder erweiterte Anlage.
 
-2. Andere Gemeinden
-Bau
-1. Grundsatz
-
-§ 53. 1 Der Regierungsrat kann den Gemeinden auf deren Gesuch
-die Projektierung, den Landerwerb, die Bauleitung und die Bauausführung für Staatsstrassen auf ihrem Gebiet allgemein oder im Einzelfall übertragen.
-
 12
 
 Strassengesetz (StrG)
 
 722.1
 
+2. Andere Gemeinden
+§ 53. 1 Der Regierungsrat kann den Gemeinden auf deren Gesuch Bau
+die Projektierung, den Landerwerb, die Bauleitung und die Bauaus- 1. Grundsatz
+führung für Staatsstrassen auf ihrem Gebiet allgemein oder im Einzelfall übertragen.
 2 Er hat Begehren im Einzelfall zu entsprechen, wenn die Wahrnehmung überkommunaler Interessen dennoch gesichert bleibt.
-
 § 54. Die generellen und die Ausführungsprojekte bedürfen der 2. Projektierung
 Genehmigung durch den Regierungsrat; alle andern wichtigen Ent- und Ausführung
 scheide, wie die Aufnahme von Projektierungsarbeiten, der vorsorgliche Kauf von Grundstücken und die Einleitung von Landerwerbsverfahren, erfordern die vorgängige Zustimmung durch die Baudirektion
@@ -553,17 +553,18 @@ gemeinde auf deren Gesuch die Regelung der Inanspruchnahme zu
 privaten Zwecken allgemein oder im Einzelfall übertragen.
 2 Er hat Begehren auf Regelung des Sondergebrauchs zu entsprechen, wenn die Gemeinde den Unterhalt besorgt; die Einnahmen sind
 dabei an die Ersatzforderung gegenüber dem Staat anzurechnen.
-3 Ist eine Anrechnung an den Ersatz der Unterhaltskosten nicht
-möglich, ist die staatliche Beteiligung an den Einnahmen aus dem Sondergebrauch bei der Übertragung zu ordnen.
-4 Vorbehalten bleiben die inhaltlichen Bestimmungen des Planungsund Baugesetzes8 über die Inanspruchnahme des öffentlichen Grunds.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 13
 
 722.1
 
 Strassengesetz (StrG)
+
+3 Ist eine Anrechnung an den Ersatz der Unterhaltskosten nicht
+möglich, ist die staatliche Beteiligung an den Einnahmen aus dem Sondergebrauch bei der Übertragung zu ordnen.
+4 Vorbehalten bleiben die inhaltlichen Bestimmungen des Planungsund Baugesetzes8 über die Inanspruchnahme des öffentlichen Grunds.
 
 3. Vorbehalt
 Verweisung
@@ -598,22 +599,19 @@ der Staatsstrassen finden keine Anwendung auf Projekte, für die vor
 Inkrafttreten ein Verpflichtungskredit durch das nach bisherigem
 Recht zuständige Organ bewilligt worden ist.
 
-Grundeigentümerbeiträge
-
-§ 62. Nachstehende Bestimmungen des Strassengesetzes vom
-20. August 1893 gelten mit folgenden Änderungen vorerst weiter:
-a. (§ 17 a) Private, welche Grundeigentum zu öffentlichen Strassen,
-Plätzen und Trottoiren abtreten müssen, haben Anspruch auf vollen Ersatz aller Vermögensnachteile gemäss der kantonalen Enteignungsgesetzgebung10.
-b. (§ 17 b) Die Grundeigentümer, deren Liegenschaften durch den
-Bau oder die Verbesserung einer Strasse oder eines Platzes eine
-Wertvermehrung erfahren, leisten dem baupflichtigen Gemeinwesen Beiträge an die Kosten.
-
 14
 
 Strassengesetz (StrG)
 
 722.1
 
+§ 62. Nachstehende Bestimmungen des Strassengesetzes vom Grundeigentümerbeiträge
+20. August 1893 gelten mit folgenden Änderungen vorerst weiter:
+a. (§ 17 a) Private, welche Grundeigentum zu öffentlichen Strassen,
+Plätzen und Trottoiren abtreten müssen, haben Anspruch auf vollen Ersatz aller Vermögensnachteile gemäss der kantonalen Enteignungsgesetzgebung10.
+b. (§ 17 b) Die Grundeigentümer, deren Liegenschaften durch den
+Bau oder die Verbesserung einer Strasse oder eines Platzes eine
+Wertvermehrung erfahren, leisten dem baupflichtigen Gemeinwesen Beiträge an die Kosten.
 Bei Strassenverbreiterungen, die vorwiegend mit Rücksicht auf
 den durchgehenden Verkehr erfolgen, sind Beiträge nur für Liegenschaften zu leisten, bei denen die veränderten Verkehrsverhältnisse die Wertvermehrung bewirken.
 c. (§ 17 c) Der Beitrag des einzelnen Grundeigentümers soll sich auf
@@ -635,14 +633,8 @@ Wertvermehrung bewirken.
 Der Regierungsrat regelt durch Verordnung die Beiträge für Trottoire, welche der Staat anlegt12 oder an welche er den Gemeinden
 Beiträge leistet. Im Übrigen regeln die Gemeinden die Beiträge
 durch Verordnungen, die der Genehmigung durch den Regierungsrat bedürfen.
-e. (§ 17 e) Die Strassen- und Trottoirbeiträge sind in dem für den Bezug von Mehrwertbeiträgen gemäss der kantonalen Enteignungsgesetzgebung10 vorgeschriebenen Verfahren zu erheben.
-Hat der Grundeigentümer für den Strassen- und Trottoirbau Rechte
-abzutreten, wird die vom baupflichtigen Gemeinwesen zu leistende
-Abtretungsentschädigung mit dem Mehrwertbeitrag verrechnet.
-Schuldner des Beitrags bleibt, wer im Zeitpunkt der Vollendung
-der Anlage Eigentümer des Grundstücks ist, für welches die Beitragspflicht besteht.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 15
 
@@ -650,6 +642,12 @@ der Anlage Eigentümer des Grundstücks ist, für welches die Beitragspflicht be
 
 Strassengesetz (StrG)
 
+e. (§ 17 e) Die Strassen- und Trottoirbeiträge sind in dem für den Bezug von Mehrwertbeiträgen gemäss der kantonalen Enteignungsgesetzgebung10 vorgeschriebenen Verfahren zu erheben.
+Hat der Grundeigentümer für den Strassen- und Trottoirbau Rechte
+abzutreten, wird die vom baupflichtigen Gemeinwesen zu leistende
+Abtretungsentschädigung mit dem Mehrwertbeitrag verrechnet.
+Schuldner des Beitrags bleibt, wer im Zeitpunkt der Vollendung
+der Anlage Eigentümer des Grundstücks ist, für welches die Beitragspflicht besteht.
 f. (§ 17 f) Die Beiträge sind, soweit sie nicht verrechnet werden, in
 der Regel innert sechs Monaten seit der rechtskräftigen Feststellung von Bestand und Umfang der Beitragspflicht und der allfälligen Abtretungsentschädigung für das betreffende Grundstück,
 frühestens jedoch sechs Monate nach der Bauvollendung, zu bezahlen.
@@ -676,16 +674,16 @@ Widerruf sowie um vorläufigen Verzicht auf die Geltendmachung
 der Beitragsforderung und deren nachträgliche Geltendmachung
 entscheidet die Baudirektion oder bei Bauten der Gemeinden die
 zuständige Gemeindebehörde.
-i.
-
 16
-
-(§ 17 i) Für die nicht verrechneten Beitragsforderungen besteht am
-betreffenden Grundstück zugunsten der beitragsberechtigten Gemeinwesen ein gesetzliches Pfandrecht gemäss § 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch5.
 
 Strassengesetz (StrG)
 
+i.
+
 722.1
+
+(§ 17 i) Für die nicht verrechneten Beitragsforderungen besteht am
+betreffenden Grundstück zugunsten der beitragsberechtigten Gemeinwesen ein gesetzliches Pfandrecht gemäss § 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch5.
 
 k. (§ 17 k) Das Gemeinwesen kann innert 60 Tagen, nachdem der
 letzte Entscheid über die Abtretungsentschädigung und die Beiträge in Rechtskraft erwachsen ist, auf die Ausführung des Unternehmens oder auf die Abtretung im einzelnen Fall verzichten, sofern
@@ -721,17 +719,18 @@ bisherigen
 1893 wird aufgehoben.
 Rechts
 
-§ 66. 1 Dieses Gesetz untersteht der Volksabstimmung.
-Inkrafttreten
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens14.
-
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 17
 
 722.1
 
 Strassengesetz (StrG)
+
+§ 66. 1 Dieses Gesetz untersteht der Volksabstimmung.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens14.
+
+Inkrafttreten
 
 Übergangsbestimmung zur Änderung vom 28. Oktober 2013
 (OS 69, 262)
@@ -763,9 +762,6 @@ LS 101.
 an die Kosten der erstmaligen Erstellung von Trottoiren an Staatsstrassen in
 bebauten oder in baulicher Entwicklung befindlichen Gebieten auf 25% der
 gesamten Kosten einschliesslich Landerwerb festgesetzt.
-13 In Kraft seit 1. Oktober 1982 (OS 48, 610).
-14 In Kraft seit 1. Januar 1983 (OS 48, 618).
-15 Text siehe OS 48, 273.
 2
 
 18
@@ -774,9 +770,12 @@ Strassengesetz (StrG)
 
 722.1
 
-16
+13
 
-Eingefügt durch G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
+In Kraft seit 1. Oktober 1982 (OS 48, 610).
+In Kraft seit 1. Januar 1983 (OS 48, 618).
+15 Text siehe OS 48, 273.
+16 Eingefügt durch G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
 17 Fassung gemäss G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
 18 Fassung gemäss Gesetz über den öffentlichen Personenverkehr (OS 50, 393).
 In Kraft seit 1. Mai 1988 (OS 50, 401).
@@ -809,6 +808,10 @@ Kraft seit 1. April 2016.
 32 Aufgehoben durch Urteil des Bundesgerichts vom 4. November 2015 (1C_157/
 2014).
 33 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
-1. 1. 18 - 99
+34 Eingefügt durch G vom 18. Juni 2018 (OS 74, 73; ABl 2017-12-22). In Kraft seit
+1. Februar 2019.
+14
+
+1. 4. 19 - 104
 
 19
