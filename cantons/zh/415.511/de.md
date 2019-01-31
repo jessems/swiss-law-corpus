@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.511"
 title: "Rahmenverordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Masterstudiengang mit zwei Hauptfächern bzw. Hauptfachprogrammen der Theologischen und der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/131324/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/131327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23358"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ erworben werden.
 3 Pro Studienstufe müssen mindestens 60 ECTS Credits an der Universität Zürich erworben werden, davon mindestens 20 ECTS Credits
 in jedem der beiden Hauptfächer.
 
-1. 1. 14 - 83
+1. 4. 19 - 104
 
 1
 
@@ -113,7 +113,7 @@ begleitet und das Erstgutachten erstellt. Durchführung und Benotung
 der Masterarbeit richten sich im Übrigen nach der Studienordnung der
 Fakultät, der die hauptverantwortliche Person angehört.
 
-1. 1. 14 - 83
+1. 4. 19 - 104
 
 3
 
@@ -195,7 +195,7 @@ Verwaltungsaufgaben (Buchführung über erfolgreich absolvierte Studienleistunge
 2 Verwaltungsaufgaben, die mit einem der beiden Hauptfachprogramme zusammenhängen, werden von der jeweils zuständigen Instanz wahrgenommen. Dies betrifft namentlich das Prüfungswesen und
 die Studienfachberatung.
 
-1. 1. 14 - 83
+1. 4. 19 - 104
 
 5
 
@@ -222,12 +222,35 @@ dass die in der Philosophischen Fakultät entfallenden modulübergreifenden Prü
 5 Studierende, welche zum Zeitpunkt des Inkrafttretens dieser Rahmenverordnung bereits einen Fehlversuch der modulübergreifenden
 Prüfung gemacht haben, erhalten vom Fach einen Ersatz für die einmalige Wiederholung der modulübergreifenden Prüfung.
 
+8. Schlussbestimmungen5
+Schlussbestimmungen
+
+§ 18.5 1 Die Zulassung zu einem Bachelor- oder Masterstudiengang
+nach dieser Verordnung ist letztmals auf das Frühjahrssemester 2019
+möglich.
+2 Der Bachelorstudiengang wird auf Ende Frühjahrssemester 2023
+geschlossen. Der Abschluss des Bachelorstudiengangs ist ab diesem Zeitpunkt ausgeschlossen.
+3 Der Masterstudiengang wird auf Ende Frühjahrssemester 2022 geschlossen. Der Abschluss des Masterstudiengangs ist ab diesem Zeitpunkt ausgeschlossen.
+
+6
+
+Masterstudiengang Theologische/Philosophische Fakultät
+
+415.511
+
+4 Eine Beurlaubung oder Sistierung der Immatrikulation hat keinen
+Einfluss auf den Zeitpunkt des letztmöglichen Abschlusses.
+
 1
 
 OS 68, 420; Begründung siehe ABl 2013-10-11.
 Inkrafttreten: 1. Dezember 2013.
 3 LS 415.31.
 4 LS 415.455.1.
+5 Eingefügt durch B vom 17. Dezember 2018 (OS 74, 124; ABl 2019-01-11). In
+Kraft seit 1. Februar 2019.
 2
 
-6
+1. 4. 19 - 104
+
+7
