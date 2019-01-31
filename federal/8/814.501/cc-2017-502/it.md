@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordinanza del 26 aprile 2017 sulla radioprotezione (ORaP)"
 short: "ORaP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190101-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radioprotezione
 814.501
 
 (ORaP)
-del 26 aprile 2017 (Stato 1° gennaio 2019)
+del 26 aprile 2017 (Stato 1° febbraio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 marzo 19911 sulla radioprotezione (LRaP) e
@@ -402,7 +402,12 @@ l’ulteriore uso di oggetti radiologicamente contaminati secondo l’articolo 1
 i.
 
 le attività riguardanti la manipolazione di NORM se si applica almeno una
-delle fattispecie di cui all’articolo 168 capoverso 2 lettere b e c.
+delle fattispecie di cui all’articolo 168 capoverso 2 lettere b e c;
+
+j.4
+
+lo stoccaggio per il decadimento radioattivo di scorie radioattive provenienti
+da impianti nucleari al di fuori di impianti nucleari.
 
 Art. 10
 
@@ -413,17 +418,19 @@ Deroghe all’obbligo della licenza
 a.
 
 4
-
 5
+
+6
 
 6
 
 il trasporto di materiale radioattivo che si situa al di sotto dell’attività che
 riguarda la massa per i materiali esenti o dei limiti di attività per le spedizioni esenti, che sono fissati:
 1. nell’allegato A sottosezione 2.2.7.2 tabelle 2.2.7.2.2.1 e 2.2.7.2.2.2
-dell’Accordo europeo del 30 settembre 19574 relativo al trasporto internazionale su strada delle merci pericolose (ADR) e nell’ordinanza del
-29 novembre 20025 concernente il trasporto di merci pericolose su strada (SDR), o
+dell’Accordo europeo del 30 settembre 19575 relativo al trasporto internazionale su strada delle merci pericolose (ADR) e nell’ordinanza del
+29 novembre 20026 concernente il trasporto di merci pericolose su strada (SDR), o
 
+Introdotta dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 RS 0.741.621. Gli all. all’ADR non sono pubblicati nella RU. Possono essere consultati
 gratuitamente sul sito Internet della Commissione economica delle Nazioni Unite (UN)
 per l’Europa (UNECE, ECE): www.unece.org > Legal Instruments and Recommendations > ADR; esemplari separati comprendenti le modifiche possono essere ordinati presso l’Ufficio federale delle costruzioni e della logistica, vendita pubblicazioni federali,
@@ -434,22 +441,22 @@ Radioprotezione. O
 
 2.
 
-6
-
 7
+
 8
 9
 10
-
 11
+
+12
 
 814.501
 
 nel Regolamento concernente il trasporto internazionale per ferrovia
 delle merci pericolose (RID) secondo l’appendice C sottosezione
 2.2.7.2 tabelle 2.2.7.2.2.1 e 2.2.7.2.2.2 del protocollo del 3 giugno
-19996 recante modifica della Convenzione relativa ai trasporti internazionali ferroviari (COTIF) del 9 maggio 1980 e nell’ordinanza del 31
-ottobre 20127 concernente il trasporto di merci pericolose per ferrovia e
+19997 recante modifica della Convenzione relativa ai trasporti internazionali ferroviari (COTIF) del 9 maggio 1980 e nell’ordinanza del 31
+ottobre 20128 concernente il trasporto di merci pericolose per ferrovia e
 tramite impianti di trasporto a fune (RSD);
 
 b.
@@ -459,16 +466,16 @@ il trasporto di sostanze radioattive sotto forma di colli esenti:
 2910, 2911 e 3507) ADR e secondo l’SDR,
 2. secondo la sezione 3.2.1 tabella A (numeri ONU 2908, 2909, 2910,
 2911 e 3507) RID e secondo l’RSD,
-3. secondo l’articolo 16 dell’ordinanza del 17 agosto 20058 sul trasporto
+3. secondo l’articolo 16 dell’ordinanza del 17 agosto 20059 sul trasporto
 aereo (OTrA),
-4. secondo l’ordinanza del 2 marzo 20109 sulla messa in vigore
+4. secondo l’ordinanza del 2 marzo 201010 sulla messa in vigore
 dell’Accordo europeo sul trasporto internazionale di merci pericolose
 per via navigabile interna;
 
 c.
 
 il trasporto di sostanze radioattive per via aerea (numeri ONU 2908, 2909,
-2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 e 3507 conformemente all’allegato 18 della Convenzione del 7 dicembre 194410 relativa all’aviazione civile internazionale e alle relative disposizioni tecniche11);
+2910, 2911, 2912, 2913, 2915, 2916, 2978, 3321, 3322, 3332 e 3507 conformemente all’allegato 18 della Convenzione del 7 dicembre 194411 relativa all’aviazione civile internazionale e alle relative disposizioni tecniche12);
 
 RS 0.742.403.12. Gli all. al RID non sono pubblicati nella RU. Possono essere consultati
 gratuitamente sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia: www.otif.org > Pubblicazioni > RID; esemplari separati comprendenti le modifiche possono essere ordinati presso l’Ufficio federale delle costruzioni e
@@ -496,11 +503,11 @@ e.
 Protezione dell’equilibrio ecologico
 
 il commercio, l’utilizzazione, il deposito, il trasporto, nonché l’importazione,
-l’esportazione e il transito di strumenti di cronometria finiti provvisti di sorgenti radioattive, se corrispondenti alle norme ISO12 315713 e 416814, nonché di un massimo di 1000 componenti di strumenti di cronometria contenenti pittura luminescente radioattiva al trizio;
+l’esportazione e il transito di strumenti di cronometria finiti provvisti di sorgenti radioattive, se corrispondenti alle norme ISO13 315714 e 416815, nonché di un massimo di 1000 componenti di strumenti di cronometria contenenti pittura luminescente radioattiva al trizio;
 la manipolazione di apparecchi che emanano radiazioni parassite per i quali:
 1. la tensione di accelerazione degli elettroni non supera 30 kilovolt, e
 2. l’intensità di dose ambientale, misurata a una distanza di 10 cm dalla
-superficie, non supera 1 μSv/h15;
+superficie, non supera 1 µSv/h16;
 
 f.
 
@@ -515,7 +522,7 @@ le quali è stata rilasciata un’omologazione;
 
 h.
 
-le attività e le sorgenti di radiazioni soggette a obbligo di licenza o a decisione di disattivazione in virtù della legge federale del 21 marzo 200316
+le attività e le sorgenti di radiazioni soggette a obbligo di licenza o a decisione di disattivazione in virtù della legge federale del 21 marzo 200317
 sull’energia nucleare (LENu);
 
 i.
@@ -537,20 +544,20 @@ l’autorità preposta al rilascio delle licenze per tutte le attività e le sor
 
 licenze per:
 
-12
-
 13
+
 14
 15
 16
 17
+18
 
 8
 
 a.
 
 le attività svolte negli impianti nucleari non soggette a obbligo di licenza o a
-decisione di disattivazione in virtù della LENu17;
+decisione di disattivazione in virtù della LENu18;
 
 b.
 
@@ -559,12 +566,12 @@ cui all’articolo 35 LENu;
 
 International Organization for Standardization. Le norme tecniche ISO menzionate nella
 presente ordinanza possono essere consultate gratuitamente presso l’UFSP, 3003 Berna.
-Possono essere richieste, a pagamento, all’Associazione svizzera di normazione (SNV),
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione
+(SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 ISO 3157, versione 1991-11, Radioluminescenza per strumenti orari, specifiche.
 SN ISO 4168, versione 2003-09, Strumenti orari – Condizioni per l’esecuzione di
 controlli dei depositi radioluminescenti.
-Sv = Sievert; mSv = Millisievert; μSv = Microsievert
+Sv = Sievert; mSv = Millisievert; µSv = Microsievert
 RS 732.1
 RS 732.1
 
@@ -584,8 +591,10 @@ da essi;
 
 e.
 
-l’immissione nell’ambiente di scorie radioattive provenienti da impianti nucleari.
+l’immissione nell’ambiente di scorie radioattive provenienti da impianti nucleari;
 
+f.19 lo stoccaggio per il decadimento radioattivo di scorie radioattive provenienti
+da impianti nucleari e tutte le attività a esso connesse.
 Art. 12
 
 Domande di licenza
@@ -631,7 +640,17 @@ il funzionamento di impianti dotati di dispositivi di protezione totale o parzia
 2 Nella procedura semplificata, l’UFSP esamina solamente la completezza e la forma
 
 dei documenti presentati.
+
+19
+
+Introdotta dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+
+9
+
+814.501
 Art. 15
+
+Protezione dell’equilibrio ecologico
 
 Omologazione per sorgenti di radiazioni
 
@@ -642,12 +661,8 @@ un potenziale di rischio particolarmente esiguo per l’essere umano e l’ambie
 a.
 
 mediante la costruzione o mediante provvedimenti, si impedisce che le persone siano esposte a radiazioni o contaminate in modo inammissibile; e
-9
 
-814.501
 b.
-
-Protezione dell’equilibrio ecologico
 
 si garantisce che, al termine del periodo d’impiego, siano effettivamente
 consegnate al centro di raccolta della Confederazione quali scorie radioattive
@@ -709,6 +724,12 @@ Banca dati delle licenze
 ordinanza.
 2 Lo scopo della banca dati è di:
 
+10
+
+Radioprotezione. O
+
+814.501
+
 a.
 
 mettere a disposizione le informazioni necessarie per il rilascio di licenze;
@@ -724,12 +745,6 @@ semplificare le attività di vigilanza delle autorità competenti.
 3 I seguenti dati riguardanti il titolare della licenza possono essere memorizzati nella
 
 banca dati:
-10
-
-Radioprotezione. O
-
-814.501
-
 a.
 
 per le persone fisiche: cognome, nome e cognomi precedenti; per le persone
@@ -761,7 +776,7 @@ indicazioni di cui all’articolo 179 capoverso 3 concernenti i periti in radiop
 
 h.
 
-numero d’identificazione delle imprese (IDI) conformemente alla legge federale del 18 giugno 201018 sul numero d’identificazione delle imprese;
+numero d’identificazione delle imprese (IDI) conformemente alla legge federale del 18 giugno 201020 sul numero d’identificazione delle imprese;
 
 i.
 
@@ -797,23 +812,24 @@ Obblighi di carattere organizzativo
 
 necessarie e mettergli a disposizione i mezzi necessari all’adempimento dei suoi
 compiti.
-2 Il titolare della licenza deve inoltre:
-
-a.
-
-18
-
-stabilire per la propria azienda istruzioni relative ai metodi di lavoro e ai
-provvedimenti protettivi e sincerarsi che siano osservate;
+20
 
 RS 431.03
 
 11
 
 814.501
-b.
 
 Protezione dell’equilibrio ecologico
+
+2 Il titolare della licenza deve inoltre:
+
+a.
+
+stabilire per la propria azienda istruzioni relative ai metodi di lavoro e ai
+provvedimenti protettivi e sincerarsi che siano osservate;
+
+b.
 
 fissare per scritto le competenze dei diversi superiori gerarchici e dei periti
 in radioprotezione come pure di coloro che manipolano sorgenti di radiazioni.
@@ -872,19 +888,20 @@ di immissione nell’ambiente
 
 1 L’autorità preposta al rilascio delle licenze può esigere dalle aziende con una
 
-licenza per l’immissione nell’ambiente secondo gli articoli 111–116 un accertamento annuo delle dosi per gli individui della popolazione più esposti da parte
-dell’azienda e stabilire le prescrizioni per l’accertamento delle dosi di radiazione.
-2 L’IFSN emana direttive per l’accertamento delle dosi di radiazione per il suo
-
-ambito di vigilanza.
+licenza per l’immissione nell’ambiente secondo gli articoli 111–116 un accertamen-
 
 12
 
 Radioprotezione. O
 
-Art. 24
-
 814.501
+
+to annuo delle dosi per gli individui della popolazione più esposti da parte
+dell’azienda e stabilire le prescrizioni per l’accertamento delle dosi di radiazione.
+2 L’IFSN emana direttive per l’accertamento delle dosi di radiazione per il suo
+
+ambito di vigilanza.
+Art. 24
 
 Limiti di immissione
 
@@ -934,7 +951,6 @@ compresa tra 1 mSv e 5 mSv;
 c.
 
 nell’ambito di dose forte se portano a una dose efficace per il paziente superiore a 5 mSv.
-
 13
 
 814.501
@@ -960,7 +976,7 @@ giustificata preventivamente.
 appena ci sono prove nuove e rilevanti circa l’efficacia o le conseguenze delle procedure.
 3 La CPR elabora, in collaborazione con le associazioni professionali o di categoria
 
-interessate, e pubblica raccomandazioni19 a giustificazione delle procedure di cui ai
+interessate, e pubblica raccomandazioni21 a giustificazione delle procedure di cui ai
 capoversi 1 e 2.
 Art. 29
 
@@ -995,7 +1011,7 @@ nato gruppo di persone per la diagnosi precoce di una malattia senza che vi sia 
 sospetto di una malattia per una persona specifica. Non sono considerati esami su
 vasta scala gli esami preventivi di medicina del lavoro.
 
-19
+21
 
 14
 
@@ -1355,11 +1371,11 @@ Autorizzazioni
 1 Lo svolgimento di progetti di ricerca con applicazione di sorgenti di radiazioni
 
 sull’essere umano necessita di un’autorizzazione di cui all’articolo 45 della legge del
-30 settembre 201120 sulla ricerca umana (LRUm).
+30 settembre 201122 sulla ricerca umana (LRUm).
 2 Per condurre sperimentazioni cliniche con agenti terapeutici che possono emettere
 
 radiazioni ionizzanti occorre inoltre un’autorizzazione di cui all’articolo 54 della
-legge del 15 dicembre 200021 sugli agenti terapeutici (LATer).
+legge del 15 dicembre 200023 sugli agenti terapeutici (LATer).
 Art. 45
 
 Vincoli di dose e calcolo delle dosi
@@ -1368,8 +1384,8 @@ Vincoli di dose e calcolo delle dosi
 
 partecipanti vige un vincolo di dose di 5 mSv di dose efficace all’anno.
 
-20
-21
+22
+23
 
 RS 810.30
 RS 812.21
@@ -1397,7 +1413,7 @@ Immissione in commercio e applicazione
 
 1 Per l’immissione in commercio di radiofarmaci e la loro applicazione sull’essere
 
-umano si applicano le disposizioni della LATer22.
+umano si applicano le disposizioni della LATer24.
 2 Il consenso dell’UFSP è necessario per:
 
 a.
@@ -1450,7 +1466,7 @@ informazioni professionali.
 2 L’UFSP può prelevare in qualsiasi momento campioni per accertare se i presuppo-
 
 sti di cui all’articolo 46 sono ancora soddisfatti. A tale scopo, può avvalersi di laboratori specializzati.
-22
+24
 
 20
 
@@ -1463,7 +1479,7 @@ Radioprotezione. O
 3 Il DFI può stabilire requisiti applicabili alla preparazione e all’applicazione di
 
 radiofarmaci; a tal fine tiene conto delle direttive nazionali e internazionali come
-pure delle raccomandazioni delle associazioni specializzate, in particolare dell’European Association of Nuclear Medicine (EANM)23 o della Società Svizzera di Radiofarmacia / Chimica Radiofarmaceutica (SSRCR)24.
+pure delle raccomandazioni delle associazioni specializzate, in particolare dell’European Association of Nuclear Medicine (EANM)25 o della Società Svizzera di Radiofarmacia / Chimica Radiofarmaceutica (SSRCR)26.
 Art. 48
 
 Commissione tecnica per i radiofarmaci
@@ -1471,7 +1487,7 @@ Commissione tecnica per i radiofarmaci
 1 La Commissione tecnica per i radiofarmaci (CTRF) è una commissione consultiva
 
 permanente ai sensi dell’articolo 8a capoverso 2 dell’ordinanza del 25 novembre
-199825 sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
+199827 sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
 2 Consiglia il Dipartimento federale dell’interno (DFI), l’Istituto svizzero per gli
 
 agenti terapeutici e l’UFSP per le questioni legate alla radiofarmaceutica. Ha in
@@ -1487,7 +1503,7 @@ radiofarmaci;
 
 c.
 
-consiglia il DFI nell’adeguamento dell’allegato 1 dell’ordinanza del 21 settembre 201826 sui medicamenti.27
+consiglia il DFI nell’adeguamento dell’allegato 1 dell’ordinanza del 21 settembre 201828 sui medicamenti.29
 
 3 È composta di periti dei settori scientifici della medicina nucleare, della farmacia,
 
@@ -1508,18 +1524,18 @@ Obblighi
 
 1 Il titolare della licenza deve tenere un registro degli eventi radiologici medici.
 
-23
-24
 25
 26
 27
+28
+29
 
 Queste raccomandazioni possono essere consultate gratuitamente in inglese sul sito
 Internet dell’EANM all’indirizzo www.eanm.org.
 Queste raccomandazioni possono essere consultate gratuitamente sul sito Internet della
 SSRCR all’indirizzo www.sgrrc.ch.
 RS 172.010.1
-RS 821.212.21
+RS 812.212.21
 Nuovo testo giusta il n. II 4 dell’all. 6 all’O del 21 set. 2018 sui medicamenti, in vigore
 dal 1° gen. 2019 (RU 2018 3577).
 
@@ -1714,7 +1730,7 @@ Sorveglianza medica
 
 1 Il titolare della licenza deve far svolgere accertamenti medici secondo l’articolo
 
-11a dell’ordinanza del 19 dicembre 198328 sulla prevenzione degli infortuni (OPI).
+11a dell’ordinanza del 19 dicembre 198330 sulla prevenzione degli infortuni (OPI).
 2 L’INSAI
 
 può assoggettare i lavoratori alle prescrizioni sulla prevenzione nel
@@ -1749,7 +1765,7 @@ per pelle, mani e piedi 500 mSv per anno civile.
 accumulare in Svizzera soltanto una dose efficace di 20 mSv per anno civile, tolta la
 dose già ricevuta nell’anno civile in corso.
 
-28
+30
 
 24
 
@@ -2214,7 +2230,7 @@ data di nascita;
 
 c.
 
-numero d’assicurato secondo l’articolo 50c della legge federale del 20 dicembre 194629 su l’assicurazione per la vecchiaia e per i superstiti;
+numero d’assicurato secondo l’articolo 50c della legge federale del 20 dicembre 194631 su l’assicurazione per la vecchiaia e per i superstiti;
 
 d.
 
@@ -2282,10 +2298,10 @@ Utilizzazione dei dati per progetti di ricerca
 
 dosi per progetti di ricerca sugli effetti delle radiazioni e sulla radioprotezione o
 metterli a disposizione di terzi su richiesta. Sono applicabili le disposizioni della
-LRUm.30
+LRUm.32
 
-29
-30
+31
+32
 
 RS 831.10
 RS 810.30
@@ -2648,7 +2664,7 @@ Art. 90
 Requisiti degli strumenti di misurazione delle radiazioni ionizzanti
 
 Gli strumenti di misurazione delle radiazioni ionizzanti sono assoggettati
-all’ordinanza del 15 febbraio 200631 sugli strumenti di misurazione e alle disposizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP) emanate
+all’ordinanza del 15 febbraio 200633 sugli strumenti di misurazione e alle disposizioni d’esecuzione del Dipartimento federale di giustizia e polizia (DFGP) emanate
 d’intesa con il DFI e il Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni (DATEC).
 Art. 91
@@ -2700,7 +2716,7 @@ Contrassegno
 
 modo che sia sempre possibile identificare la sorgente.
 
-31
+33
 
 RS 941.210
 
@@ -2717,7 +2733,7 @@ Tale numero deve essere inciso o impresso in profondità sulla sorgente e sul co
 3 Dal contrassegno devono essere visibili o derivabili il radionuclide, l’attività, la
 
 data di fabbricazione e di misurazione nonché eventualmente la classificazione
-conformemente alla norma ISO 291932.
+conformemente alla norma ISO 291934.
 4 L’autorità di vigilanza può accordare deroghe ai capoversi 1–3 se è impossibile
 
 collocare un contrassegno o se sono utilizzati contenitori riutilizzabili.
@@ -2733,7 +2749,7 @@ dall’autorità di vigilanza a svolgere tale attività.
 
 2 La capsula delle sorgenti radioattive sigillate la cui attività supera di 100 volte il
 
-livello di licenza deve soddisfare i requisiti della norma ISO 291933 per l’impiego
+livello di licenza deve soddisfare i requisiti della norma ISO 291935 per l’impiego
 previsto ed essere debitamente classificata.
 3 In casi motivati, l’autorità di vigilanza può ammettere deroghe ai capoversi 1 e 2,
 
@@ -2756,9 +2772,9 @@ licenze e delle sorgenti sigillate ad alta attività che si trovano in loro poss
 2 L’inventario comprende:
 
 a.
-32
+34
 
-33
+35
 
 38
 
@@ -2766,13 +2782,13 @@ il numero di identificazione;
 ISO 2919, versione 2012-02-15, Protezione dalle radiazioni – Sorgenti radioattive
 sigillate – requisiti generali e classificazione. Le norme tecniche ISO menzionate nella
 presente ordinanza possono essere consultate gratuitamente presso l’UFSP, 3003 Berna.
-Possono essere richieste, a pagamento, all’Associazione svizzera di normazione (SNV),
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione
+(SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 ISO 2919, versione 2012-02-15, Protezione dalle radiazioni – Sorgenti radioattive
 sigillate – requisiti generali e classificazione. Le norme tecniche ISO menzionate nella
 presente ordinanza possono essere consultate gratuitamente presso l’UFSP, 3003 Berna.
-Possono essere richieste, a pagamento, all’Associazione svizzera di normazione (SNV),
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione
+(SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch..
 
 Radioprotezione. O
 
@@ -2901,7 +2917,7 @@ mente tramite gli uffici doganali designati dalla Direzione generale delle dogan
 
 contenere le indicazioni seguenti:
 
-34
+36
 
 40
 
@@ -2916,7 +2932,7 @@ valori più bassi del livello di licenza);
 
 c.
 
-l’attività totale per radionuclide in Bq34;
+l’attività totale per radionuclide in Bq36;
 
 d.
 
@@ -2965,7 +2981,7 @@ Esenzione dall’obbligo della licenza e dalla vigilanza
 
 È esente dall’obbligo della licenza e dalla vigilanza la manipolazione di:
 
-35
+37
 
 a.
 
@@ -2974,7 +2990,7 @@ materiale che è stato immesso nell’ambiente secondo gli articoli 111–116;
 b.
 
 materiale che è stato esentato conformemente all’ordinanza del 22 giugno
-199435 sulla radioprotezione oppure è stato immesso nell’ambiente;
+199437 sulla radioprotezione oppure è stato immesso nell’ambiente;
 
 c.
 
@@ -3245,7 +3261,7 @@ delle licenze
 1 Le
 
 scorie radioattive combustibili possono essere incenerite con il consenso
-dell’autorità preposta al rilascio delle licenze negli impianti per il trattamento termico dei rifiuti secondo l’ordinanza del 4 dicembre 201536 sui rifiuti se:
+dell’autorità preposta al rilascio delle licenze negli impianti per il trattamento termico dei rifiuti secondo l’ordinanza del 4 dicembre 201538 sui rifiuti se:
 a.
 
 l’osservanza del livello di allontanamento può essere comprovata con la sorveglianza della concentrazione di attività o con un calcolo della contaminazione possibile dei residui di incenerimento;
@@ -3265,7 +3281,7 @@ casi giustificati, l’autorità preposta al rilascio delle licenze può autoriz
 l’incenerimento di scorie radioattive combustibili contenenti radionuclidi diversi da
 quelli di cui al capoverso 1 lettera b.
 
-36
+38
 
 RS 814.600
 
@@ -3307,6 +3323,9 @@ contrassegnate e accompagnate da una documentazione che fornisca indicazioni sul
 4 Prima dell’allontanamento è necessario assicurare l’osservanza dell’articolo 106,
 
 rispettivamente degli articoli 112 o 115.
+5 L’autorità preposta al rilascio delle licenze stabilisce i requisiti tecnici per i deposi-
+
+ti di decadimento e per le attività a essi connesse.39
 Art. 118
 
 Gas, polveri, aerosol e liquidi
@@ -3322,6 +3341,16 @@ no essere trasformate in una forma solida e chimicamente stabile.
 bilità di trattamento, purché con esse sia realizzabile un’alternativa migliore per
 l’essere umano e l’ambiente.
 
+39
+
+46
+
+Introdotto dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+
+Radioprotezione. O
+
+814.501
+
 Sezione 4: Consegna di scorie radioattive
 Art. 119
 
@@ -3331,13 +3360,6 @@ Scorie radioattive che devono essere consegnate
 
 devono essere consegnate, dopo essere state eventualmente trattate ai sensi
 dell’articolo 118, al centro di raccolta della Confederazione.
-
-46
-
-Radioprotezione. O
-
-814.501
-
 2 Non sono soggette all’obbligo di consegna al centro di raccolta della Confederazione:
 
 a.
@@ -3387,6 +3409,12 @@ c.
 
 ha provocato o avrebbe potuto provocare il superamento di un limite di dose.
 
+47
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 Sezione 2: Prevenzione
 Art. 123
 
@@ -3399,11 +3427,6 @@ a.
 
 per gli incidenti la cui probabile frequenza annua è superiore a 10–1, i vincoli
 di dose stabiliti nella licenza devono poter essere osservati;
-47
-
-814.501
-
-Protezione dell’equilibrio ecologico
 
 b.
 
@@ -3454,9 +3477,14 @@ Rapporto sulla sicurezza
 1 L’autorità di vigilanza può esigere dal titolare della licenza un rapporto sulla
 
 sicurezza.
-2 Il rapporto sulla sicurezza comprende la descrizione:
 
 48
+
+Radioprotezione. O
+
+814.501
+
+2 Il rapporto sulla sicurezza comprende la descrizione:
 
 a.
 
@@ -3474,11 +3502,7 @@ d.
 
 degli incidenti e delle loro conseguenze sull’azienda e i suoi dintorni, nonché della loro probabile frequenza;
 
-Radioprotezione. O
-
 e.
-
-814.501
 
 del piano di protezione della popolazione in caso di emergenza per le aziende di cui all’articolo 136.
 
@@ -3526,6 +3550,12 @@ a.
 evitare un’ulteriore propagazione dell’incidente, segnatamente mediante
 provvedimenti all’origine;
 
+49
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 b.
 
 fare in modo che tutte le persone non impegnate nella gestione dell’incidente
@@ -3539,12 +3569,6 @@ sorveglianza delle dosi e la formazione;
 d.
 
 censire tutte le partecipanti, controllarle per quanto concerne la contaminazione e l’incorporazione e, se del caso, sottoporle a decontaminazione.
-
-49
-
-814.501
-
-Protezione dell’equilibrio ecologico
 
 3 Il prima possibile, devono:
 
@@ -3593,7 +3617,7 @@ l’UFSP deve essere informato in merito alla valutazione.
 incidenti che sono necessarie per lo svolgimento di un compito.
 3 L’IFSN comunica all’AIEA la classificazione dell’incidente secondo la Scala di
 
-valutazione internazionale degli eventi nucleari (INES)37 a partire dal livello 2.
+valutazione internazionale degli eventi nucleari (INES)40 a partire dal livello 2.
 Art. 129
 
 Inchiesta e rapporto dei titolari delle licenze
@@ -3605,6 +3629,11 @@ un’inchiesta.
 2 Il risultato dell’inchiesta deve essere registrato in un rapporto. Il rapporto deve
 
 contenere:
+
+40
+
+50
+
 a.
 
 la descrizione dell’incidente, la causa, le ulteriori conseguenze accertate e
@@ -3614,23 +3643,18 @@ b.
 
 la descrizione dei provvedimenti previsti o già adottati per evitare che incidenti analoghi si ripetano.
 
-3 Il titolare della licenza trasmette il rapporto all’autorità di vigilanza al più tardi
-
-entro sei settimane dalla data dell’incidente.
-
-37
-
-50
-
 La scala di valutazione può essere consultata sul sito dell’Ispettorato federale della
 sicurezza nucleare (IFSN) all’indirizzo: www.ensi.ch > Protezione d’emergenza Livello
 INES.
 
 Radioprotezione. O
 
-Art. 130
-
 814.501
+
+3 Il titolare della licenza trasmette il rapporto all’autorità di vigilanza al più tardi
+
+entro sei settimane dalla data dell’incidente.
+Art. 130
 
 Provvedimenti da adottare in caso di superamento di un limite di
 immissione
@@ -3664,9 +3688,9 @@ applica un livello di riferimento pari a 100 mSv nel primo anno.
 2 Lo Stato maggiore federale Protezione della popolazione (SMFP), competente in
 
 caso di eventi di portata nazionale rilevanti per la protezione della popolazione
-secondo l’articolo 2 capoverso 1 dell’ordinanza del 2 marzo 201838 sullo Stato
+secondo l’articolo 2 capoverso 1 dell’ordinanza del 2 marzo 201841 sullo Stato
 maggiore federale Protezione della popolazione (OSMFP), può, in situazioni specifiche, chiedere al Consiglio federale l’applicazione di un livello di riferimento
-inferiore.39
+inferiore.42
 Art. 134
 
 Livelli di riferimento per le persone mobilitate
@@ -3674,28 +3698,24 @@ Livelli di riferimento per le persone mobilitate
 1 In situazioni di esposizione di emergenza, per le persone mobilitate si applica un
 
 livello di riferimento dovuto all’intervento di 50 mSv all’anno.
-2 Lo SMFP40 può chiedere al Consiglio federale livelli di riferimento inferiori ade-
 
-guati alle situazioni per determinate attività eseguite dalle persone mobilitate.
-3 Per salvare vite umane, evitare gravi danni alla salute provocati da radiazioni o
-
-impedire catastrofi, si applica un livello di riferimento pari a 250 mSv all’anno.
-38
-39
-40
+41
+42
 
 RS 520.17
 Nuovo testo giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
 Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
-Nuova espr. giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
-Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093). Di detta mod. é
-tenuto conto in tutto il presente testo.
 
 51
 
 814.501
 
 Protezione dell’equilibrio ecologico
+
+2 Lo SMFP43 può chiedere al Consiglio federale livelli di riferimento inferiori adeguati alle situazioni per determinate attività eseguite dalle persone mobilitate.
+3 Per salvare vite umane, evitare gravi danni alla salute provocati da radiazioni o
+
+impedire catastrofi, si applica un livello di riferimento pari a 250 mSv all’anno.
 
 Capitolo 2: Misure preparatorie
 Art. 135
@@ -3711,11 +3731,11 @@ nazionale.
 piano di emergenza nazionale. Tale strategia si deve basare su livelli di riferimento.
 L’IFSN fornisce le basi necessarie per gli scenari riguardanti le centrali nucleari.
 3 L’UFPP provvede insieme all’UFSP all’approntamento dell’organizzazione incaricata dei prelievi e delle misurazioni di cui all’articolo 4a dell’ordinanza del
-17 ottobre 200741 sulla Centrale nazionale d’allarme (OCENAL).
+17 ottobre 200744 sulla Centrale nazionale d’allarme (OCENAL).
 4 L’UFSP è responsabile della preparazione delle misure necessarie per la protezione
 
 della salute della popolazione. Sono fatti salvi i preparativi delle misure di protezione
-durante la fase acuta di cui all’ OSMFP42.
+durante la fase acuta di cui all’ OSMFP45.
 5 L’UFSP provvede alla conservazione delle conoscenze per il trattamento di persone fortemente irradiate.
 6 L’UFSP e l’IFSN elaborano insieme alla CENAL i metodi e i modelli per l’accer-
 
@@ -3736,29 +3756,29 @@ la preparazione dei provvedimenti protettivi d’emergenza, si avvale della
 collaborazione degli organi e dei servizi d’intervento cantonali competenti e li
 informa in merito ai provvedimenti adottati.
 
-3 Per il preallarme o l’allarme e per la preparazione e l’esecuzione dei provvedimenti
-
-protettivi in caso di aumento della radioattività in prossimità di impianti nucleari si
-applicano l’ordinanza del 20 ottobre 201043 sulla protezione d’emergenza e l’ordinanza del 18 agosto 201044 sull’allarme.
-
-41
-42
-
 43
+
 44
+45
 
 52
 
+Nuova espr. giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
+Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093). Di detta mod. é
+tenuto conto in tutto il presente testo.
 RS 520.18
 RS 520.17. Nuova espr. giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato
 maggiore federale Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018
 1093). Di detta mod. é tenuto conto in tutto il presente testo.
-RS 732.33
-RS 520.12
 
 Radioprotezione. O
 
 814.501
+
+3 Per il preallarme o l’allarme e per la preparazione e l’esecuzione dei provvedimenti
+
+protettivi in caso di aumento della radioattività in prossimità di impianti nucleari si
+applicano l’ordinanza del 20 ottobre 201046 sulla protezione d’emergenza e l’ordinanza del 18 agosto 201047 sull’allarme.
 
 Capitolo 3: Gestione
 Art. 137
@@ -3766,7 +3786,7 @@ Art. 137
 Obbligo di notifica
 
 L’UFSP notifica un’emergenza all’Organizzazione mondiale della sanità (OMS)
-secondo il Regolamento sanitario internazionale (2005) del 23 maggio 200545.
+secondo il Regolamento sanitario internazionale (2005) del 23 maggio 200548.
 Art. 138
 
 Obbligo d’informazione
@@ -3780,7 +3800,7 @@ Accertamento delle dosi di radiazione
 1 L’UFSP è responsabile del calcolo, del bilancio e della verifica delle dosi di radia-
 
 zione della popolazione. Durante la fase acuta di un evento, la CENAL assume
-questo compito secondo l’OSMFP46.
+questo compito secondo l’OSMFP49.
 2 Per il calcolo semplificato delle dosi si applicano i fattori di dose di cui agli alle-
 
 gati 5 e 6.
@@ -3790,28 +3810,26 @@ Direzione nella situazione di esposizione di emergenza
 
 1 La direzione nella situazione di esposizione di emergenza compete allo SMFP
 
-secondo l’OSMFP47. Lo SMFP tiene conto dell’attuazione della prevenzione delle
+secondo l’OSMFP50. Lo SMFP tiene conto dell’attuazione della prevenzione delle
 emergenze di cui all’articolo 135.
 2 In caso di evento, la CENAL attiva l’organizzazione incaricata dei prelievi e delle
 
-misurazioni di cui all’articolo 4a capoverso 4 OCENAL48.
+misurazioni di cui all’articolo 4a capoverso 4 OCENAL51.
 3 L’UFSP sostiene la CENAL nell’elaborazione dei programmi di misurazione.
 4 Fornisce consulenza allo SMFP nella disposizione di provvedimenti per la prote-
 
 zione della salute della popolazione.
-Art. 141
 
-Transizione a una situazione di esposizione esistente o pianificata
-
-In base alla situazione radiologica, lo SMFP presenta al Consiglio federale una
-proposta per la transizione da una situazione di esposizione di emergenza a una
-situazione di esposizione esistente o pianificata.
-
-45
 46
 47
 48
+49
+50
+51
 
+[RU 2010 5191, 2018 4335. RU 2018 4953 all. 5 n. I]. Vedi ora l’O del 14 nov. 2018
+(RS 732.33).
+RS 520.12
 RS 0.818.103
 RS 520.17
 RS 520.17
@@ -3820,8 +3838,15 @@ RS 520.18
 53
 
 814.501
+Art. 141
 
 Protezione dell’equilibrio ecologico
+
+Transizione a una situazione di esposizione esistente o pianificata
+
+In base alla situazione radiologica, lo SMFP presenta al Consiglio federale una
+proposta per la transizione da una situazione di esposizione di emergenza a una
+situazione di esposizione esistente o pianificata.
 
 Capitolo 4: Persone mobilitate
 Art. 142
@@ -3888,7 +3913,14 @@ essere sottoposta a controllo medico.
 3 In caso di superamento di tale valore, i controlli medici e i compiti sono retti
 
 dall’articolo 59 capoversi 2–5.
+
+54
+
+Radioprotezione. O
+
 Art. 144
+
+814.501
 
 Istruzione
 
@@ -3898,13 +3930,6 @@ istruite.
 2 Il DFI, d’intesa con l’IFSN e il Dipartimento federale della difesa, della protezione
 
 della popolazione e dello sport (DDPS) stabilisce:
-
-54
-
-Radioprotezione. O
-
-814.501
-
 a.
 
 gli obiettivi dell’istruzione;
@@ -3947,12 +3972,22 @@ gli infortuni e la malattia.
 
 offrono una protezione assicurativa sufficiente, la Confederazione garantisce le
 prestazioni conformemente alle disposizioni della legge federale del 19 giugno
-192249 sull’assicurazione militare. Per l’esecuzione si può ricorrere, in caso di
+192252 sull’assicurazione militare. Per l’esecuzione si può ricorrere, in caso di
 necessità, alla collaborazione dell’assicurazione militare.
 3 La Confederazione indennizza le persone e le aziende mobilitate per gli eventuali
 
 costi della loro attività non coperti. Il DDPS definisce le modalità per la concessione
 delle indennità.
+
+52
+
+RS 833.1
+
+55
+
+814.501
+
+Protezione dell’equilibrio ecologico
 
 Capitolo 5:
 Superamento del tenore massimo per i radionuclidi nelle derrate
@@ -3965,17 +4000,6 @@ esposizione di emergenza o nella successiva situazione di esposizione esistente,
 autorità di esecuzione cantonali adottano i provvedimenti secondo la legislazione
 sulle derrate alimentari e ne informano l’Ufficio federale della sicurezza alimentare
 e di veterinaria (USAV).
-
-49
-
-RS 833.1
-
-55
-
-814.501
-
-Protezione dell’equilibrio ecologico
-
 2 L’USAV informa l’UFSP e gli altri Cantoni riguardo alle notifiche di cui al capo-
 
 verso 1 pervenutegli.
@@ -3996,6 +4020,8 @@ Sezione 1: Definizione
 Art. 149
 1 Sono radiologicamente contaminati:
 
+56
+
 a.
 
 gli oggetti di attività precedenti contenenti radionuclidi che, ai sensi della
@@ -4009,17 +4035,15 @@ c.
 
 i beni fondiari contaminati da attività precedenti che non soddisfano i requisiti della presente ordinanza.
 
+Radioprotezione. O
+
+814.501
+
 Sezione 2: Oggetti
 Art. 150
 1 L’UFSP provvede allo smaltimento degli oggetti radiologicamente contaminati. Lo
 smaltimento è retto per altro dagli articoli 108−121.
 2 L’ulteriore uso di questi oggetti è consentito se per esso sussiste una licenza.
-
-56
-
-Radioprotezione. O
-
-814.501
 
 Sezione 3: Beni fondiari
 Art. 151
@@ -4076,7 +4100,12 @@ fondiari interessati ai fini dell’ispezione.
 3 L’UFSP stabilisce la procedura di ispezione.
 4 Effettua le ispezioni. Può affidare a terzi l’incarico di eseguire le ispezioni.
 
+57
+
+814.501
 Art. 153
+
+Protezione dell’equilibrio ecologico
 
 Risanamento di beni fondiari
 
@@ -4089,13 +4118,7 @@ rio, il Cantone e il Comune interessati dei risultati dell’ispezione.
 3 Se la dose supera il livello di riferimento stabilito all’articolo 148 capoverso 1,
 
 l’UFSP dichiara il bene fondiario bisognoso di risanamento e ne informa il proprietario.
-
-57
-
-814.501
 Art. 154
-
-Protezione dell’equilibrio ecologico
 
 Scambio di informazioni
 
@@ -4137,14 +4160,19 @@ valore soglia di 1000 Bq/m3, calcolato come media nel corso di un anno.
 
 mente o presumibilmente superato. Si tratta in particolare di posti di lavoro in costruzioni sotterranee, miniere, grotte e impianti per l’approvvigionamento dell’acqua, nonché di quelli che vengono classificati come esposti al radon dall’autorità di
 vigilanza.
+
+58
+
+Radioprotezione. O
+
 Art. 157
+
+814.501
 
 Servizio tecnico e d’informazione sul radon
 
 1 L’UFSP gestisce un servizio tecnico e d’informazione sul radon.
 2 Il servizio svolge in particolare i seguenti compiti:
-
-58
 
 a.
 
@@ -4158,10 +4186,6 @@ c.
 
 informa e offre consulenza ai Cantoni, ai proprietari di edifici, ai locatari, ai
 professionisti del settore edile e di altri ambienti interessati;
-
-Radioprotezione. O
-
-814.501
 
 d.
 
@@ -4223,6 +4247,12 @@ b.
 garantisce un adempimento irreprensibile dei suoi compiti e segnatamente
 quando non sussiste alcun conflitto di interesse.
 
+59
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 3 L’UFSP limita il riconoscimento a cinque anni al massimo.
 4 Il DFGP disciplina i requisiti tecnici dei sistemi di misurazione e le procedure per
 mantenerne la stabilità.
@@ -4240,12 +4270,7 @@ b.
 
 a immettere i loro dati nella banca dati sul radon entro due mesi dalla conclusione della misurazione.
 
-59
-
-814.501
 Art. 161
-
-Protezione dell’equilibrio ecologico
 
 Consulenti in materia di radon
 
@@ -4257,7 +4282,7 @@ allo stato della tecnica.
 2 L’UFSP tiene una lista in cui sono inseriti su richiesta consulenti in materia di
 
 radon che hanno seguito una formazione e un’aggiornamento secondo l’articolo 183
-lettera c e che operano in Svizzera. Pubblica la lista50 e l’aggiorna regolarmente.
+lettera c e che operano in Svizzera. Pubblica la lista53 e l’aggiorna regolarmente.
 Art. 162
 
 Banca dati sul radon
@@ -4269,13 +4294,19 @@ ad acquisire conoscenze statistiche e scientifiche.
 2 Nella banca dati centralizzata sul radon sono memorizzati i seguenti dati sui singoli
 
 edifici:
+
+53
+54
+
+60
+
 a.
 
 ubicazione (coordinate, numero di particella);
 
 b.
 
-identificatore federale dell’edificio (EGID) e identificatore federale dell’abitazione (EWID) ai sensi dell’ordinanza del 31 maggio 200051 sul Registro
+identificatore federale dell’edificio (EGID) e identificatore federale dell’abitazione (EWID) ai sensi dell’ordinanza del 31 maggio 200054 sul Registro
 federale degli edifici e delle abitazioni;
 
 c.
@@ -4297,6 +4328,15 @@ proprietari e inquilini (nome, indirizzo, numero postale di avviamento, localit�
 g.
 
 anno di costruzione.
+
+La lista può essere consultata gratuitamente sul sito Internet dell’UFSP www.ch-radon.ch
+> Consulenza da parte di specialisti in materia di radon.
+[RU 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 all. n. 7, 2012 4707. RU 2017
+3459 all. 2 n. I]. Vedo ora l’O del 9 giu. 2017 (RS 431.841).
+
+Radioprotezione. O
+
+814.501
 
 3 I collaboratori del Servizio tecnico e d’informazione sul radon dell’UFSP sono
 
@@ -4322,19 +4362,8 @@ l’INSAI: a tutti i dati rilevati nei posti di lavoro.
 di ricerca sulla base di un accordo sulla protezione dei dati, ai seguenti oneri e
 condizioni:
 a.
-50
-51
-
-60
 
 i dati sono anonimizzati, quando lo scopo dell’elaborazione lo permette;
-La lista può essere consultata gratuitamente sul sito Internet dell’UFSP www.ch-radon.ch
-> Consulenza da parte di specialisti in materia di radon.
-RS 431.841
-
-Radioprotezione. O
-
-814.501
 
 b.
 
@@ -4376,7 +4405,12 @@ radon ai sensi dell’articolo 159 capoverso 1.
 3 Può eseguire ulteriori misurazioni del radon.
 4 Per le costruzioni militari, compete al DDPS ordinare misurazioni del radon.
 
+61
+
+814.501
 Art. 165
+
+Protezione dell’equilibrio ecologico
 
 Misurazioni del radon nei posti di lavoro esposti al radon
 
@@ -4387,12 +4421,6 @@ di misurazione del radon.
 2 L’autorità di vigilanza può eseguire misurazioni a campione nei posti di lavoro
 
 esposti al radon.
-
-61
-
-814.501
-
-Protezione dell’equilibrio ecologico
 
 Sezione 3: Provvedimenti volti a ridurre la concentrazione di radon
 Art. 166
@@ -4431,6 +4459,12 @@ tecnici per ridurre la dose.
 
 provocata dal radon su un anno.
 
+62
+
+Radioprotezione. O
+
+814.501
+
 Capitolo 4:
 Materiali contenenti radionuclidi presenti in natura (NORM)
 Art. 168
@@ -4438,8 +4472,6 @@ Art. 168
 Settori industriali interessati
 
 1 I settori industriali interessati da NORM sono, in particolare:
-
-62
 
 a.
 
@@ -4465,11 +4497,7 @@ f.
 
 la manutenzione e l’ampliamento di rivestimenti resistenti al calore in materiali contenenti zirconio;
 
-Radioprotezione. O
-
 g.
-
-814.501
 
 la costruzione di tunnel in formazioni rocciose con un contenuto elevato di
 uranio o torio.
@@ -4520,6 +4548,12 @@ per gli individui della popolazione rimane inferiore a 0,3 mSv per anno civile.
 2 Nel quadro del programma di prelievo di campioni e di misurazioni di cui all’arti-
 
 colo 193, l’UFSP vigila sul rispetto della dose efficace ammessa.
+63
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 3I
 
 NORM possono essere esportati per l’immissione nell’ambiente soltanto se
@@ -4538,12 +4572,6 @@ dal punto di vista della radioprotezione l’indice di concentrazione di attivit
 della dose per garantire l’osservanza del livello di riferimento di cui all’articolo 148.
 3 L’UFSP informa la popolazione dei risultati.
 
-63
-
-814.501
-
-Protezione dell’equilibrio ecologico
-
 Capitolo 5: Contaminazione a lungo termine dopo un’emergenza
 Art. 171
 L’UFSP appronta i provvedimenti a lungo termine federali e cantonali volti a far
@@ -4559,6 +4587,9 @@ Persone che devono essere formate e aggiornate
 1 Le seguenti persone devono essere formate e aggiornate in radioprotezione in fun-
 
 zione della loro attività e responsabilità:
+
+64
+
 a.
 
 persone che manipolano le radiazioni ionizzanti, possono esservi esposte nel
@@ -4583,6 +4614,10 @@ persone che, in caso di incidente o di emergenza, manipolano le radiazioni
 ionizzanti, possono esservi esposte oppure ne pianificano od ordinano la
 manipolazione o gestiscono le infrastrutture critiche oppure forniscono servizi pubblici.
 
+Radioprotezione. O
+
+814.501
+
 2 Il DFI può, d’intesa con l’IFSN e con il DDPS, emanare deroghe all’obbligo di
 
 aggiornamento per la manipolazione di radiazioni ionizzanti con un potenziale di
@@ -4592,8 +4627,6 @@ Art. 173
 Responsabilità in materia di formazione e aggiornamento
 
 1 Sono responsabili della formazione e dell’aggiornamento:
-
-64
 
 a.
 
@@ -4608,10 +4641,6 @@ c.
 
 per le persone di cui all’articolo 172 capoverso 1 lettera e: le rispettive autorità, amministrazioni, organizzazioni e aziende; queste si assicurano di avere
 a disposizione un numero sufficiente di persone formate e aggiornate in radioprotezione, corrispondente alle loro dimensioni e alla loro struttura.
-
-Radioprotezione. O
-
-814.501
 
 2 Gli organismi responsabili hanno l’obbligo di coordinare e documentare i corsi di
 
@@ -4652,7 +4681,12 @@ b.
 
 prescrivere che l’aggiornamento debba essere riconosciuto.
 
+65
+
+814.501
 Art. 176
+
+Protezione dell’equilibrio ecologico
 
 Corsi di formazione e aggiornamento
 
@@ -4672,13 +4706,7 @@ no esigere che i responsabili della formazione e dell’aggiornamento secondo
 l’articolo 173 segnalino la data di effettuazione, nonché la forma, il contenuto e la
 portata della formazione e dell’aggiornamento delle persone soggette all’obbligo di
 formazione e di aggiornamento.
-
-65
-
-814.501
 Art. 177
-
-Protezione dell’equilibrio ecologico
 
 Aiuti finanziari
 
@@ -4725,6 +4753,12 @@ i consulenti in materia di radon di cui all’articolo 161 capoverso 1.
 
 2 Lo scopo della banca dati è di:
 
+66
+
+Radioprotezione. O
+
+814.501
+
 a.
 
 predisporre le informazioni necessarie per il rilascio di licenze concernenti la
@@ -4743,9 +4777,6 @@ dell’aggiornamento individuale.
 3 I seguenti dati delle persone registrate secondo il capoverso 1 sono memorizzati
 
 nella banca dati:
-
-66
-
 a.
 
 cognome, cognome precedente, nome;
@@ -4765,10 +4796,6 @@ formazione professionale;
 e.
 
 tipo, luogo e data delle formazioni in radioprotezione;
-
-Radioprotezione. O
-
-814.501
 
 f.
 
@@ -4808,6 +4835,13 @@ l’IFSN, l’INSAI e la SG DDPS si consultano tra loro.
 
 devono essere riconosciuti da un’autorità di riconoscimento diversa da quella che li
 offre.
+
+67
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 5 Le autorità di riconoscimento di cui ai capoversi 1 e 2 sono autorizzate, nell’am-
 
 bito della loro attività di riconoscimento, a controllare l’esigenza di formazione e
@@ -4831,11 +4865,6 @@ b.
 
 le competenze e le conoscenze che vanno acquisite dalle persone di cui
 all’articolo 172 che devono essere formate o aggiornate;
-67
-
-814.501
-
-Protezione dell’equilibrio ecologico
 
 c.
 
@@ -4868,6 +4897,9 @@ di aggiornamento nel settore della medicina
 
 differenziati nel settore della medicina in base alle seguenti categorie di persone
 responsabili della radioprotezione di pazienti o animali:
+
+68
+
 a.
 
 persone che prescrivono applicazioni diagnostiche con radiazioni ionizzanti
@@ -4897,6 +4929,10 @@ fisici medici;
 g.
 
 radiofarmacisti;
+
+Radioprotezione. O
+
+814.501
 
 h.
 
@@ -4932,13 +4968,6 @@ provvedono alla loro manutenzione.
 2 A condizione che abbiano assolto una pertinente formazione in radioprotezione
 
 disciplinata dal DFI e adempiano all’obbligo di aggiornamento, le seguenti persone
-
-68
-
-Radioprotezione. O
-
-814.501
-
 soddisfano i presupposti per esercitare la funzione di periti in radioprotezione
 nell’ambito della loro attività:
 a.
@@ -4989,6 +5018,12 @@ persone che, in caso di incidente o di emergenza, manipolano le radiazioni
 ionizzanti, possono esservi esposte oppure ne pianificano od ordinano la
 manipolazione o gestiscono le infrastrutture critiche oppure forniscono servizi pubblici.
 
+69
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 Titolo sesto: Vigilanza, esecuzione e consulenza
 Capitolo 1: Vigilanza
 Art. 184
@@ -5010,12 +5045,6 @@ b.
 
 gli istituti di ricerca e di insegnamento.
 
-69
-
-814.501
-
-Protezione dell’equilibrio ecologico
-
 3 L’IFSN vigila su:
 
 a.
@@ -5024,13 +5053,15 @@ gli impianti nucleari;
 
 b.
 
-le indagini geologiche di cui all’articolo 35 LENu52;
+le indagini geologiche di cui all’articolo 35 LENu55;
 
 c.
 
 il ricevimento e la spedizione di sostanze radioattive negli o dagli impianti
-nucleari.
+nucleari;
 
+d.56 lo stoccaggio per il decadimento radioattivo di scorie radioattive provenienti
+da impianti nucleari e tutte le attività a esso connesse.
 4 L’INSAI vigila sulle aziende industriali e artigianali.
 5 Le autorità di vigilanza coordinano l’esecuzione della vigilanza e si accordano tra
 
@@ -5041,7 +5072,7 @@ Obbligo di archiviazione e informazione delle autorità di vigilanza
 
 1 L’archiviazione di documenti relativi al rilascio della licenza, agli adeguamenti
 
-della licenza nonché alla vigilanza è retta dalla legge del 26 giugno 199853
+della licenza nonché alla vigilanza è retta dalla legge del 26 giugno 199857
 sull’archiviazione.
 2 Le autorità di vigilanza forniscono su richiesta i documenti necessari alle autorità
 
@@ -5057,6 +5088,19 @@ progetti di ricerca sugli effetti delle radiazioni e sulla radioprotezione, oppu
 
 loro possibilità, rimangono a disposizione delle autorità di vigilanza per l’esecuzione
 di mandati di ricerca sugli effetti delle radiazioni e sulla radioprotezione.
+55
+56
+57
+
+70
+
+RS 732.1
+Introdotta dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+RS 152.1
+
+Radioprotezione. O
+
+814.501
 
 Capitolo 2: Esecuzione
 Sezione 1: Controlli
@@ -5075,18 +5119,6 @@ Obblighi di collaborazione
 
 formazioni e messi a disposizione tutti gli apparecchi, gli oggetti e i documenti
 necessari per i controlli.
-52
-53
-
-70
-
-RS 732.1
-RS 152.1
-
-Radioprotezione. O
-
-814.501
-
 2 Deve essere consentito loro di accedere a impianti, dispositivi e zone se ciò è
 necessario per l’esecuzione dei controlli.
 
@@ -5129,6 +5161,13 @@ scorie radioattive esportate secondo l’articolo 25 capoverso 3 lettera d LRaP.
 
 delle dogane emana istruzioni interne per il controllo dell’importazione,
 dell’esportazione e del transito di materiale radioattivo.
+
+71
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 7 Se richiesto, la Direzione generale delle dogane può trasmettere alle autorità pre-
 
 poste al rilascio delle licenze e alle autorità di vigilanza i dati dalle dichiarazioni
@@ -5148,14 +5187,9 @@ degli impianti nucleari.
 3 Per
 
 determinare l’esposizione della popolazione alla radioattività ambientale,
-lʼUFSP effettua misurazioni su campioni idonei allo scopo, quali particelle trasporta71
-
-814.501
-
-Protezione dell’equilibrio ecologico
-
-te dall’aria, acqua per uso umano o derrate alimentari. A tale fine può collaborare
+lʼUFSP effettua misurazioni su campioni idonei allo scopo, quali particelle trasportate dall’aria, acqua per uso umano o derrate alimentari. A tale fine può collaborare
 con i Cantoni.
+
 4 I Cantoni sorvegliano la radioattività di derrate alimentari e oggetti d’uso a tutela
 
 della salute dei consumatori.
@@ -5187,7 +5221,13 @@ l’elettricità.
 5 Ogni anno l’UFSP addebita ai singoli gestori i costi dell’anno precedente per le
 stazioni di misurazione a loro assegnate.
 
+72
+
+Radioprotezione. O
+
 Art. 193
+
+814.501
 
 Programma di prelievo di campioni e di misurazioni
 
@@ -5210,16 +5250,10 @@ Raccolta dei dati, valutazione radiologica e rapporto
 1 L’IFSN, l’INSAI, la CENAL, i Cantoni e i laboratori coinvolti mettono a dispo-
 
 sizione dell’UFSP i dati raccolti nel quadro della sorveglianza, dopo averli interpretati.
-72
-
-Radioprotezione. O
-
-814.501
-
 2 L’UFSP valuta la situazione radiologica sulla base dei risultati del programma di
 
 prelievo di campioni e di misurazioni di cui all’articolo 193. Calcola e verifica le
-dosi accumulate dalla popolazione. Sono fatte salve le disposizioni dell’OSMFP54
+dosi accumulate dalla popolazione. Sono fatte salve le disposizioni dell’OSMFP58
 nelle situazioni di esposizione di emergenza.
 3 L’UFSP accerta l’esposizione a radiazioni della popolazione secondo gli allegati
 3–6.
@@ -5244,6 +5278,16 @@ se i radionuclidi provengono dall’estero o la causa non è chiara, l’UFSP in
 suo programma di misurazione in maniera adeguata, se necessario, e informa la
 popolazione.
 
+58
+
+RS 520.17
+
+73
+
+814.501
+
+Protezione dell’equilibrio ecologico
+
 Sezione 3: Ulteriori disposizioni d’esecuzione
 Art. 196
 
@@ -5263,19 +5307,7 @@ Capitolo 3: Commissione federale della radioprotezione
 Art. 198
 1 La CPR è una commissione consultiva permanente ai sensi dell’articolo 8a capo-
 
-verso 2 OLOGA55.
-54
-55
-
-RS 520.17
-RS 172.010.1
-
-73
-
-814.501
-
-Protezione dell’equilibrio ecologico
-
+verso 2 OLOGA59.
 2 Presta consulenza al Consiglio federale, al DFI, al DATEC, al DDPS, all’IFSN,
 
 agli uffici interessati e all’INSAI nelle questioni inerenti la radioprotezione. A
@@ -5296,7 +5328,7 @@ popolazione;
 
 c.
 
-nell’elaborare e pubblicare56, in collaborazione con le associazioni professionali e di categoria interessate, raccomandazioni a giustificazione delle
+nell’elaborare e pubblicare60, in collaborazione con le associazioni professionali e di categoria interessate, raccomandazioni a giustificazione delle
 procedure diagnostiche o terapeutiche di cui all’articolo 28 capoversi 1 e 2;
 
 d.
@@ -5304,6 +5336,19 @@ d.
 nell’elaborare rapporti e pareri su incarico del Consiglio federale o delle autorità di vigilanza.
 
 3 La CPR si compone di specialisti in campo scientifico e industriale.
+
+59
+60
+
+74
+
+RS 172.010.1
+www.ksr-cpr.ch
+
+Radioprotezione. O
+
+814.501
+
 4 Collabora con la Commissione federale per la protezione NBC (ComNBC) e con la
 
 Commissione per la sicurezza nucleare (CSN). Si tratta in particolare di svolgere
@@ -5315,10 +5360,6 @@ esperti esterni.
 Titolo settimo: Disposizioni penali
 Art. 199
 1 È punito conformemente all’articolo 44 capoverso 1 lettera f LRaP chiunque:
-
-56
-
-74
 
 a.
 
@@ -5335,12 +5376,6 @@ senza disporre della formazione richiesta a tale scopo secondo gli articoli
 c.
 
 gestisce un servizio di dosimetria individuale non riconosciuto (art. 66);
-
-www.ksr-cpr.ch
-
-Radioprotezione. O
-
-814.501
 
 d.
 
@@ -5360,13 +5395,26 @@ Art. 200
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 22 giugno 199457 sulla radioprotezione è abrogata.
+L’ordinanza del 22 giugno 199461 sulla radioprotezione è abrogata.
 Art. 201
 
 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato 11.
+
+61
+
+[RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7,
+2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2
+5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065
+n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
+
+75
+
+814.501
 Art. 202
+
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -5386,9 +5434,6 @@ essere attuato al più tardi due anni dopo l’entrata in vigore della presente 
 5 Chi all’entrata in vigore della presente ordinanza è titolare di una licenza per una
 
 sorgente sigillata ad alta attività deve:
-
-57
-
 a.
 
 fornire all’autorità preposta al rilascio delle licenze, entro due anni dall’entrata in vigore della presente ordinanza, le indicazioni di cui all’articolo 97
@@ -5398,17 +5443,6 @@ b.
 
 comunicare all’autorità di vigilanza, entro due anni dall’entrata in vigore
 della presente ordinanza, quali misure di garanzia e di sicurezza di cui all’articolo 99 ha stabilito.
-
-[RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7,
-2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2
-5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065
-n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
-
-75
-
-814.501
-
-Protezione dell’equilibrio ecologico
 
 6 Chi all’entrata in vigore della presente ordinanza è titolare di un’azienda in cui
 
@@ -5561,7 +5595,7 @@ K-40
 
 Protezione dell’equilibrio ecologico
 
-Allegato 358
+Allegato 362
 (art. 2 cpv. 1 lett. j, l e m nonché 194 cpv. 3)
 
 Dati per la radioprotezione operativa, livelli di allontanamento, livelli di licenza e vincoli
@@ -5754,7 +5788,7 @@ N-13
 O-15
 F-18
 Na-22
-58
+62
 
 80
 
@@ -19495,7 +19529,7 @@ superiore a 10–4 MeV per decadimento.
 
 Coefficiente di dose per la dose efficace impegnata in seguito a inalazione (respirazione) o a ingestione (cibi, bevande) di un radionuclide per
 adulti [Fonte: IAEA, Safety Requirements: Radiation Protection and
-Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 agosto 2011; tabella III-2A colonna e(g)5 μm per inalazione e colonna e(g) per ingestione].
+Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 agosto 2011; tabella III-2A colonna e(g)5 µm per inalazione e colonna e(g) per ingestione].
 Singoli nuclidi che non vi figurano: International Commission on Radiological Protection, «ICRP Database of Dose Coefficients: Workers and
 Members of the Public», accessibile nella rubrica «Free Educational CD
 Downloads» del sito www.icrp.org/.
@@ -19506,12 +19540,12 @@ Coefficiente di dose per la dose efficace impegnata in seguito a inalazione di
 un radionuclide. L’inalazione di 1 Bq conduce al massimo alla dose efficace
 impegnata indicata in Sv. Il valore indicato corrisponde al valore massimo
 ottenuto per i vari tipi (o velocità) di assorbimento dei polmoni nel sangue
-(F, M o S), con un AMAD di 5 μm.
+(F, M o S), con un AMAD di 5 µm.
 N.B.: Per 12 radionuclidi [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], i valori di einh non
 sono dati né nelle BSS dell’AIEA né nel CD1 ICRP. Nell’ORaP del
-22 giugno 199459, i valori per questi radionuclidi erano stati ricavati dal rapporto NRPB-R245 del 1991. Vista l’anzianità della fonte e poiché questi ra-
+22 giugno 199463, i valori per questi radionuclidi erano stati ricavati dal rapporto NRPB-R245 del 1991. Vista l’anzianità della fonte e poiché questi ra-
 
-59
+63
 
 [RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7,
 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2
@@ -20279,7 +20313,7 @@ Fattore di qualità Q(L) (quality factor)
 1.15.1 Fattore che designa l’efficacia biologica di una radiazione sulla base della
 densità di ionizzazione lungo le tracce di particelle cariche nel tessuto. Q è
 definito come una funzione del trasferimento lineare di energia LET (L in
-keV/μm) illimitato di particelle cariche nell’acqua:
+keV/µm) illimitato di particelle cariche nell’acqua:
 
 1
 per
@@ -21454,13 +21488,13 @@ descrive la velocità alla quale una sostanza inalata passa dai polmoni al sangu
 immediata (solo per alcuni gas e vapori)
 Dose efficace impegnata; tempo di integrazione: 50 anni per gli adulti, 70 anni per i bambini
 Fattori di dose tratti da: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann.
-ICRP 41 (Suppl.). Allegato G1, H1 (AMAD = 1 m).
+ICRP 41 (Suppl.). Allegato G1, H1 (AMAD = 1 µm).
 I fattori di dose per altri nuclidi e per altre classi di età figurano nella ICRP Publication 119.
 Dose impegnata nell’organo più colpito (GK: corpo intero, Go: gonadi, KM: midollo osseo (rosso), DD: colon, Lu: polmoni, Ma: stomaco,
 Bl: vescica, Br: seno, Le: fegato, SR: esofago, SD: tiroide, Ha: pelle, KH: periostio, altri organi (ET: vie respiratorie extratoraciche, Ut:
 utero, Ni: reni, Mi: milza))
 Fattori di dose tratti da: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 - Free Educational CD
-Downloads (AMAD = 1 m)
+Downloads (AMAD = 1 µm)
 Sotto forma di acqua evaporata
 Trizio legato organicamente
 
@@ -22319,12 +22353,12 @@ hing, organo:
 
 Dose efficace impegnata; tempo di integrazione: 50 anni per gli adulti, 70 anni per i bambini
 Fattori di dose tratti da: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119. Ann. ICRP 41
-(Suppl.). Allegato F1 (AMAD = 1 m)
+(Suppl.). Allegato F1 (AMAD = 1 µm)
 I fattori di dose per altri nuclidi e per altre classi di età figurano nella ICRP Publication 119.
 Dose impegnata nell’organo più colpito (GK: corpo intero, Go: gonadi, KM: midollo osseo (rosso), DD: colon, Lu: polmoni, Ma: stomaco,
 Bl: vescica, Br: seno, Le: fegato, SR: esofago, SD: tiroide, Ha: pelle, KH: periostio, altri organi (ET: vie respiratorie extratoraciche, Ut: utero,
 Ni: reni, Mi: milza)).
-Fattori di dose tratti da: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads (AMAD = 1 m)
+Fattori di dose tratti da: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads (AMAD = 1 µm)
 Trizio legato organicamente
 
 814.501
@@ -22751,7 +22785,7 @@ Ad.
 
 HTO
 2,2E+03
-C-14 (org60)
+C-14 (org64)
 6,8E+01
 Na-22
 2,7E+01
@@ -22769,7 +22803,7 @@ Sr-90/Y-90
 1,1E+00
 Tc-99m
 1,4E+03
-I-131 (el61)
+I-131 (el65)
 2,0E+00
 Cs-137/Ba-137m 8,5E+00
 Pu-239
@@ -22840,8 +22874,8 @@ dove einal,inf, einal,10a ed eing,ad [mSv/Bq] è il coefficiente di dose per l�
 eimm [(mSv/h)/(Bq/m3)] è il coefficiente di dose per l’immersione (non
 legato all’età). I fattori di dose per inalazione e immersione provengono
 dagli allegati 5 e 6.
-60
-61
+64
+65
 
 org. = organico
 el = elementare
@@ -23018,7 +23052,7 @@ LIacque 1, LIacque 2, … LIacque n: limiti di immissione per le acque dei nucli
 
 Protezione dell’equilibrio ecologico
 
-Allegato 862
+Allegato 866
 (art. 46 cpv. 4 lett. b, 80 cpv. 5 e 85 cpv. 5)
 
 Designazione delle aree controllate e sorvegliate
@@ -23086,7 +23120,7 @@ d.
 
 il segnale di pericolo.
 
-62
+66
 
 138
 
@@ -23113,7 +23147,7 @@ Valori di attività per la definizione di sorgenti sigillate
 ad alta attività
 Per i radionuclidi che non figurano nella tabella sottostante, il valore di attività
 corrisponde al valore D della pubblicazione dell’AIEA «Dangerous quantities of
-radioactive material (D-values)» (EPR-D-VALUES 2006)63.
+radioactive material (D-values)» (EPR-D-VALUES 2006)67.
 Radionuclide
 
 Valore di attività (TBq)
@@ -23128,7 +23162,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be64
+Pu-239/Be68
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -23152,8 +23186,8 @@ Yb-169
 2×101
 3×10-1
 
-63
-64
+67
+68
 
 140
 
@@ -23182,9 +23216,9 @@ II
 III
 IV
 
-KO < 1.CS65
+KO < 1.CS69
 
-KL < 0,05.CA66
+KL < 0,05.CA70
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -23215,8 +23249,8 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-65
-66
+69
+70
 
 Valore indicativo (Bq/cm2) per la contaminazione superficiale secondo l’all. 3 colonna
 12, media su 100 cm2.
@@ -23233,9 +23267,9 @@ Allegato 11
 
 Modifica di altri atti normativi
 Le ordinanze qui appresso sono modificate come segue:
-…67
+…71
 
-67
+71
 
 142
 
