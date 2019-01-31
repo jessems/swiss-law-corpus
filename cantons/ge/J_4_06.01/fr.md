@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178943/fr"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/178944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ b) service des loisirs : application de tarifs;
 c) service dentaire scolaire : application de tarifs;
 d) service de protection des mineurs : application de tarifs;
 e) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des écoles accréditées pour l’enseignement de la musique, de la
-rythmique, de la danse et du théâtre;
+rythmique, de la danse et du théâtre et octroi du chèque annuel de formation;(4)
 f) office cantonal du logement et de la planification foncière : accès à un logement d'utilité publique et calcul de la surtaxe liée à ce dernier.
 2 Les services de l'Etat visés à l'article 2, alinéa 2, lettre b, de la loi, sont les suivants :
 a) le service de protection de l'adulte;
@@ -139,7 +139,7 @@ par voie électronique, les pièces et informations nécessaires et pertinentes 
 a) établir le droit aux prestations;
 b) calculer et verser les prestations;
 c) demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y relatives.
-2 Le département chargé des politiques sociales, soit pour lui la direction générale de l'action sociale, tient à jour un fichier des services et collaborateurs autorisés à consulter et
+2 Le département chargé des politiques sociales, soit pour lui la direction générale de l’action sociale, tient à jour un fichier des services et collaborateurs autorisés à consulter et
 transmettre les pièces et informations au sens de l'alinéa 1. Ce fichier est mis à jour périodiquement.
 3 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les services et institutions visés à l'alinéa 1 peuvent s'échanger les pièces et
 informations qu'elle a fournies.
@@ -328,11 +328,14 @@ Entrée en vigueur
 10.05.2017
 
 04.09.2018
+16.01.2019
 
 04.09.2018
+01.02.2019
 
 Modifications :
 1. n.t. : 1/b
 2. n. : 4/4, 4/5, 6A, 6B, 9A, 11/1d, 17/4;
 n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1, 11/1c, 12/2, 12/3, annexe (ch. 2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/g)
+4. n.t. : 1/1e
