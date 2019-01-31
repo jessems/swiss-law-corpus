@@ -4,450 +4,221 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20180701-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2003-31-20190201-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Finanzhilfen für familienergänzende
-Kinderbetreuung
-
 861
 
-(KBFHG)1
-vom 4. Oktober 2002 (Stand am 1. Juli 2018)
+Bundesgesetz*<br>*über Finanzhilfen für familienergänzende <br>Kinderbetreuung
+
+(KBFHG)**<sup>[^1]</sup>**
+
+vom 4. Oktober 2002 (Stand am 1. Februar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 116 Absatz 1 der Bundesverfassung2,
-nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit
-des Nationalrates vom 22. Februar 20023
-und in die Stellungnahme des Bundesrates vom 27. März 20024,
+
+gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^2], <br>nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 22. Februar 2002[^3]***<br>***und in die Stellungnahme des Bundesrates vom 27. März 2002[^4],
+
 beschliesst:
 
-1. Abschnitt:5 Zweck und Massnahmen
-Art. 1
-1 Mit diesem Gesetz will der Bund erreichen, dass Familie und Erwerbstätigkeit oder
+# 1. Abschnitt:[^5] Zweck und Massnahmen
 
-Ausbildung besser miteinander vereinbar sind.
-2 Zu diesem Zweck gewährt der Bund im Rahmen der bewilligten Kredite Finanz-
+###### Art. 1
 
-hilfen für:
-a.
+<sup>1</sup> Mit diesem Gesetz will der Bund erreichen, dass Familie und Erwerbstätigkeit oder Ausbildung besser miteinander vereinbar sind.
 
-die Schaffung von familienergänzenden Betreuungsplätzen für Kinder;
+<sup>2</sup>
 
-b.
+Zu diesem Zweck gewährt der Bund im Rahmen der bewilligten Kredite Finanzhilfen für:
 
-die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung, wenn dadurch die Drittbetreuungskosten
-der Eltern reduziert werden können;
+- a. die Schaffung von familienergänzenden Betreuungsplätzen für Kinder;
+- b. die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung, wenn dadurch die Drittbetreuungskosten der Eltern reduziert werden können;
+- c. Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.
 
-c.
+# 2. Abschnitt: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder und für Projekte mit Innovationscharakter[^6]
 
-Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.
+###### Art. 2 Empfängerinnen und Empfänger[^7]
 
-AS 2003 229
-1
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-2
-SR 101
-3
-BBl 2002 4219
-4
-BBl 2002 4262
-5
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
+<sup>1</sup>
 
-1
+Die Finanzhilfen können ausgerichtet werden an:
 
-861
+- a. Kindertagesstätten;
+- b. Einrichtungen für die schulergänzende Betreuung von Kindern bis zum Ende der obligatorischen Schulzeit;
+- c. Strukturen für die Koordination der Betreuung in Tagesfamilien; und
+- d.[^8] natürliche Personen, Kantone, Gemeinden und weitere juristische Personen für Projekte mit Innovationscharakter im Bereich der familienergänzenden Betreuung von Kindern im Vorschulalter.
 
-Schutz der Familie
+<sup>2</sup> Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich erhöhen.
 
-2. Abschnitt:
-Finanzhilfen für die Schaffung von familienergänzenden
-Betreuungsplätzen für Kinder und für Projekte mit
-Innovationscharakter6
-Art. 2
+###### Art. 3 Voraussetzungen
 
-Empfängerinnen und Empfänger7
+<sup>1</sup>
 
-1 Die Finanzhilfen können ausgerichtet werden an:
+Die Finanzhilfen können Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung gewährt werden:
 
-a.
+- a.[^9] die von natürlichen Personen, Kantonen, Gemeinden oder weiteren juristischen Personen geführt werden;
+- b. deren Finanzierung langfristig, mindestens aber für sechs Jahre, gesichert erscheint; und
+- c. die den kantonalen Qualitätsanforderungen genügen.
 
-Kindertagesstätten;
+<sup>2</sup>
 
-b.
+Die Finanzhilfen können den Strukturen für die Koordination der Betreuung in Tagesfamilien gewährt werden, wenn die Voraussetzungen nach Absatz 1 Buchstabe a sinngemäss erfüllt sind. Die Finanzhilfen sind zu verwenden für:
 
-Einrichtungen für die schulergänzende Betreuung von Kindern bis zum Ende
-der obligatorischen Schulzeit;
+- a. die Koordination und die Professionalisierung der Betreuung in Tagesfamilien; oder
+- b. die Förderung der Ausbildung der Tagesfamilien.
 
-c.
+<sup>3</sup>
 
-Strukturen für die Koordination der Betreuung in Tagesfamilien; und
+Die Finanzhilfen für Projekte mit Innovationscharakter können gewährt werden, wenn:
 
-d.8 natürliche Personen, Kantone, Gemeinden und weitere juristische Personen
-für Projekte mit Innovationscharakter im Bereich der familienergänzenden
-Betreuung von Kindern im Vorschulalter.
-2 Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können
-auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich
-erhöhen.
+- a. das Projekt Modellcharakter für die Weiterentwicklung der familienergänzenden Betreuung von Kindern im Vorschulalter hat und zur Schaffung von Betreuungsplätzen beiträgt;
+- b. das Projekt von den Kantonen oder Gemeinden, in denen es realisiert wird, finanziell unterstützt wird; und
+- c. die Kantone oder Gemeinden, die ein Gesuch um Finanzhilfen stellen oder ein von Dritten durchgeführtes Projekt mit Innovationscharakter mitfinanzieren, die familienergänzende Betreuung von Kindern im Vorschulalter finanziell gesamthaft weiterhin mindestens im selben Umfang unterstützen wie im Kalenderjahr vor dem Projektbeginn.[^10]
 
-Art. 3
+<sup>4</sup> Die Finanzhilfen werden nur ausgerichtet, wenn die Kantone, öffentlich-rechtliche Gebietskörperschaften, Arbeitgeber oder andere Dritte sich ebenfalls angemessen finanziell beteiligen.[^11]
 
-Voraussetzungen
+# 2a. Abschnitt:[^12] Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
 
-1 Die
+###### Art. 3a Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung
 
-Finanzhilfen können Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung gewährt werden:
-a.9 die von natürlichen Personen, Kantonen, Gemeinden oder weiteren juristischen Personen geführt werden;
-b.
+<sup>1</sup> Die Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung können Kantonen gewährt werden, die gewährleisten, die Summe der Subventionen von Kanton und Gemeinden für die familienergänzende Kinderbetreuung zu erhöhen mit dem Ziel, die Drittbetreuungskosten der Eltern zu reduzieren. Als Referenz für den Vergleich gilt das Kalenderjahr vor Gewährung der Finanzhilfen. Von Kantonen oder Gemeinden gesetzlich vorgeschriebene Beiträge der Arbeitgeber an die Erhöhung der Subventionen werden angerechnet.
 
-deren Finanzierung langfristig, mindestens aber für sechs Jahre, gesichert
-erscheint; und
+<sup>2</sup> Die Finanzhilfen können Kantonen gewährt werden, wenn die Finanzierung der Erhöhung der Subventionen langfristig, mindestens aber für sechs Jahre, gesichert erscheint.
 
-c.
+<sup>3</sup> Sie können einem Kanton während der Laufzeit dieses Gesetzes nur einmal gewährt werden.
 
-die den kantonalen Qualitätsanforderungen genügen.
+###### Art. 3b Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
 
-2 Die Finanzhilfen können den Strukturen für die Koordination der Betreuung in
+<sup>1</sup> Die Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern können Kantonen, Gemeinden, weiteren juristischen sowie natürlichen Personen gewährt werden.
 
-Tagesfamilien gewährt werden, wenn die Voraussetzungen nach Absatz 1 Buchstabe a sinngemäss erfüllt sind. Die Finanzhilfen sind zu verwenden für:
+<sup>2</sup>
 
-6
-7
-8
-9
+Sie können für Projekte gewährt werden, die darauf abzielen, die familienergänzenden Betreuungsangebote auf kantonaler, regionaler oder kommunaler Ebene besser auf die Bedürfnisse der Eltern abzustimmen. Dies gilt insbesondere für Projekte, die:
 
-2
+- a. umfassende und gemeinsam mit der Schule organisierte Betreuungsangebote für Schulkinder bereitstellen;
+- b. Betreuungsangebote für Eltern mit unregelmässigen Arbeitszeiten oder flexiblen Arbeitseinsätzen bereitstellen; oder
+- c. Betreuungsangebote ausserhalb der üblichen Öffnungszeiten, namentlich in Randzeiten oder während der Schulferien bereitstellen.
 
-a.
+<sup>3</sup> Die Projekte müssen den kantonalen Qualitätsanforderungen genügen.
 
-die Koordination und die Professionalisierung der Betreuung in Tagesfamilien; oder
+# 2b. Abschnitt: Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen[^13]
 
-b.
+###### Art. 4 Verfügbare Mittel
 
-die Förderung der Ausbildung der Tagesfamilien.
+<sup>1</sup> Die Bundesversammlung beschliesst für die Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) und dem 2*a*. Abschnitt (Art. 3*a* und 3*b*) je einen mehrjährigen Verpflichtungskredit.[^14]
 
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
+<sup>2</sup> …[^15]
 
-Finanzhilfen für familienergänzende Kinderbetreuung. BG
+<sup>2bis</sup> Für Projekte mit Innovationscharakter nach Artikel 2 Absatz 1 Buchstabe d dürfen höchstens 15 Prozent der mittels Verpflichtungskredit für Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) zur Verfügung gestellten Mittel eingesetzt werden.[^16]
 
-861
+<sup>3</sup> Übersteigen die Gesuche die zur Verfügung stehenden Mittel, so erlässt das Eidgenössische Departement des Innern eine Prioritätenordnung; dabei wird eine ausgewogene regionale Verteilung angestrebt.
 
-3 Die Finanzhilfen für Projekte mit Innovationscharakter können gewährt werden,
+###### Art. 5[^17] Bemessung und Dauer der Finanzhilfen
 
-wenn:
-a.
+<sup>1</sup> Die Finanzhilfen an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung decken höchstens einen Drittel der Investitions- und Betriebskosten. Sie dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
 
-das Projekt Modellcharakter für die Weiterentwicklung der familienergänzenden Betreuung von Kindern im Vorschulalter hat und zur Schaffung von
-Betreuungsplätzen beiträgt;
+<sup>2</sup> Die Finanzhilfen an Strukturen für die Koordination der Betreuung in Tagesfamilien decken höchstens einen Drittel der Kosten der Massnahme nach Artikel 3 Absatz 2 Buchstabe a oder b.
 
-b.
+<sup>3</sup> Die Finanzhilfen für Projekte mit Innovationscharakter decken höchstens einen Drittel der Kosten des Projekts einschliesslich seiner Evaluation.
 
-das Projekt von den Kantonen oder Gemeinden, in denen es realisiert wird,
-finanziell unterstützt wird; und
+<sup>3bis</sup> Die Finanzhilfen nach Artikel 3*a* werden während der ersten drei Jahre der Subventionserhöhung gewährt. Sie betragen im ersten Jahr 65 Prozent, im zweiten Jahr 35 Prozent und im dritten Jahr 10 Prozent der Subventionserhöhung.[^18]
 
-c.
+<sup>3ter</sup> Die Finanzhilfen nach Artikel 3*b* decken höchstens die Hälfte der Kosten des Projekts einschliesslich seiner Evaluation.[^19]
 
-die Kantone oder Gemeinden, die ein Gesuch um Finanzhilfen stellen oder
-ein von Dritten durchgeführtes Projekt mit Innovationscharakter mitfinanzieren, die familienergänzende Betreuung von Kindern im Vorschulalter finanziell gesamthaft weiterhin mindestens im selben Umfang unterstützen wie
-im Kalenderjahr vor dem Projektbeginn.10
+<sup>4</sup> Die Finanzhilfen werden während höchstens drei Jahren ausgerichtet.
 
-4 Die Finanzhilfen werden nur ausgerichtet, wenn die Kantone, öffentlich-rechtliche
+# 3. Abschnitt: Verfahren[^20]
 
-Gebietskörperschaften, Arbeitgeber oder andere Dritte sich ebenfalls angemessen
-finanziell beteiligen.11
+###### Art. 6[^21] Gesuche um Finanzhilfen
 
-2a. Abschnitt:12
-Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur
-besseren Abstimmung des familienergänzenden Betreuungsangebots
-auf die Bedürfnisse der Eltern
-Art. 3a
+<sup>1</sup> Gesuche um Finanzhilfen sind beim Bundesamt für Sozialversicherungen (BSV) einzureichen.
 
-Finanzhilfen für die Erhöhung von kantonalen und kommunalen
-Subventionen für die familienergänzende Kinderbetreuung
+<sup>2</sup> Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung müssen das Gesuch vor der Betriebsaufnahme oder vor der Erhöhung des Angebots einreichen.
 
-1 Die Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen
+<sup>3</sup> Strukturen für die Koordination der Betreuung in Tagesfamilien müssen das Gesuch vor Beginn der Durchführung der Massnahme einreichen.
 
-für die familienergänzende Kinderbetreuung können Kantonen gewährt werden, die
-gewährleisten, die Summe der Subventionen von Kanton und Gemeinden für die
-familienergänzende Kinderbetreuung zu erhöhen mit dem Ziel, die Drittbetreuungskosten der Eltern zu reduzieren. Als Referenz für den Vergleich gilt das Kalenderjahr vor Gewährung der Finanzhilfen. Von Kantonen oder Gemeinden gesetzlich
-vorgeschriebene Beiträge der Arbeitgeber an die Erhöhung der Subventionen werden angerechnet.
-2 Die Finanzhilfen können Kantonen gewährt werden, wenn die Finanzierung der
+<sup>4</sup> Natürliche Personen, Kantone, Gemeinden und weitere juristische Personen müssen das Gesuch vor Beginn des Projekts mit Innovationscharakter einreichen.
 
-Erhöhung der Subventionen langfristig, mindestens aber für sechs Jahre, gesichert
-erscheint.
-3 Sie
+<sup>5</sup> Die Kantone müssen das Gesuch um Finanzhilfen nach Artikel 3*a* vor der Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung einreichen.[^22]
 
-können einem Kanton während der Laufzeit dieses Gesetzes nur einmal
-gewährt werden.
+<sup>6</sup> Kantone, Gemeinden, weitere juristische sowie natürliche Personen müssen das Gesuch um Finanzhilfen nach Artikel 3*b* vor Beginn des Projekts einreichen. Sofern es sich nicht um ein Gesuch eines Kantons handelt, ist dem Gesuch eine Stellungnahme der betreffenden Kantone beizulegen.[^23]
 
-10
-11
-12
+###### Art. 7[^24] Entscheid und Leistungsverträge[^25]
 
-Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
+<sup>1</sup> Das BSV entscheidet durch Verfügung über die Gesuche der Kindertagesstätten, der Einrichtungen für die schulergänzende Betreuung und der Strukturen für die Koordination der Betreuung in Tagesfamilien; es hört vorher die zuständige Behörde des Kantons an.
 
-3
+<sup>2</sup> Das BSV gewährt Finanzhilfen für Projekte mit Innovationscharakter aufgrund von Leistungsverträgen. Bei Projekten, die von einer natürlichen Person, einer Gemeinde oder einer weiteren juristischen Person durchgeführt werden, hört es vorher die zuständige Behörde des Kantons an.
 
-861
+<sup>3</sup> Das BSV entscheidet durch Verfügung über die Gesuche um Finanzhilfen für die Erhöhung von Subventionen für die familienergänzende Kinderbetreuung und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.[^26]
 
-Schutz der Familie
+# 4. Abschnitt: Evaluation
 
-Art. 3b
+###### Art. 8
 
-Finanzhilfen für Projekte zur besseren Abstimmung
-des familienergänzenden Betreuungsangebots auf die Bedürfnisse
-der Eltern
-
-1 Die Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden
-
-Betreuungsangebots auf die Bedürfnisse der Eltern können Kantonen, Gemeinden,
-weiteren juristischen sowie natürlichen Personen gewährt werden.
-2 Sie
-
-können für Projekte gewährt werden, die darauf abzielen, die familienergänzenden Betreuungsangebote auf kantonaler, regionaler oder kommunaler
-Ebene besser auf die Bedürfnisse der Eltern abzustimmen. Dies gilt insbesondere für
-Projekte, die:
-a.
-
-umfassende und gemeinsam mit der Schule organisierte Betreuungsangebote
-für Schulkinder bereitstellen;
-
-b.
-
-Betreuungsangebote für Eltern mit unregelmässigen Arbeitszeiten oder flexiblen Arbeitseinsätzen bereitstellen; oder
-
-c.
-
-Betreuungsangebote ausserhalb der üblichen Öffnungszeiten, namentlich in
-Randzeiten oder während der Schulferien bereitstellen.
-
-3 Die Projekte müssen den kantonalen Qualitätsanforderungen genügen.
-
-2b. Abschnitt:
-Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen13
-Art. 4
-
-Verfügbare Mittel
-
-1 Die Bundesversammlung beschliesst für die Finanzhilfen nach dem 2. Abschnitt
-
-(Art. 2 und 3) und dem 2a. Abschnitt (Art. 3a und 3b) je einen mehrjährigen Verpflichtungskredit.14
-2 …15
-2bis Für Projekte mit Innovationscharakter nach Artikel 2 Absatz 1 Buchstabe d dürfen höchstens 15 Prozent der mittels Verpflichtungskredit für Finanzhilfen nach dem
-2. Abschnitt (Art. 2 und 3) zur Verfügung gestellten Mittel eingesetzt werden.16
-3 Übersteigen die Gesuche die zur Verfügung stehenden Mittel, so erlässt das Eid-
-
-genössische Departement des Innern eine Prioritätenordnung; dabei wird eine ausgewogene regionale Verteilung angestrebt.
-
-13
-14
-15
-16
-
-4
-
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (AS 2011 307; BBl 2010 1627). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247;
-BBl 2016 6377).
-
-Finanzhilfen für familienergänzende Kinderbetreuung. BG
-
-Art. 517
-
-861
-
-Bemessung und Dauer der Finanzhilfen
-
-1 Die Finanzhilfen an Kindertagesstätten und Einrichtungen für die schulergänzende
-
-Betreuung decken höchstens einen Drittel der Investitions- und Betriebskosten. Sie
-dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
-2 Die Finanzhilfen an Strukturen für die Koordination der Betreuung in Tagesfami-
-
-lien decken höchstens einen Drittel der Kosten der Massnahme nach Artikel 3 Absatz 2 Buchstabe a oder b.
-3 Die Finanzhilfen für Projekte mit Innovationscharakter decken höchstens einen
-
-Drittel der Kosten des Projekts einschliesslich seiner Evaluation.
-3bis Die Finanzhilfen nach Artikel 3a werden während der ersten drei Jahre der
-
-Subventionserhöhung gewährt. Sie betragen im ersten Jahr 65 Prozent, im zweiten
-Jahr 35 Prozent und im dritten Jahr 10 Prozent der Subventionserhöhung.18
-3ter Die Finanzhilfen nach Artikel 3b decken höchstens die Hälfte der Kosten des
-Projekts einschliesslich seiner Evaluation.19
-4 Die Finanzhilfen werden während höchstens drei Jahren ausgerichtet.
-
-3. Abschnitt: Verfahren20
-Art. 621
-
-Gesuche um Finanzhilfen
-
-1 Gesuche um Finanzhilfen sind beim Bundesamt für Sozialversicherungen (BSV)
-
-einzureichen.
-2 Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung müssen
-
-das Gesuch vor der Betriebsaufnahme oder vor der Erhöhung des Angebots einreichen.
-3 Strukturen für die Koordination der Betreuung in Tagesfamilien müssen das Ge-
-
-such vor Beginn der Durchführung der Massnahme einreichen.
-4 Natürliche Personen, Kantone, Gemeinden und weitere juristische Personen müs-
-
-sen das Gesuch vor Beginn des Projekts mit Innovationscharakter einreichen.
-5 Die Kantone müssen das Gesuch um Finanzhilfen nach Artikel 3a vor der Erhö-
-
-hung von kantonalen und kommunalen Subventionen für die familienergänzende
-Kinderbetreuung einreichen.22
-17
-18
-19
-20
-21
-22
-
-Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-
-5
-
-861
-
-Schutz der Familie
-
-6 Kantone, Gemeinden, weitere juristische sowie natürliche Personen müssen das
-
-Gesuch um Finanzhilfen nach Artikel 3b vor Beginn des Projekts einreichen. Sofern
-es sich nicht um ein Gesuch eines Kantons handelt, ist dem Gesuch eine Stellungnahme der betreffenden Kantone beizulegen.23
-Art. 724
-
-Entscheid und Leistungsverträge25
-
-1 Das BSV entscheidet durch Verfügung über die Gesuche der Kindertagesstätten,
-
-der Einrichtungen für die schulergänzende Betreuung und der Strukturen für die
-Koordination der Betreuung in Tagesfamilien; es hört vorher die zuständige Behörde
-des Kantons an.
-2 Das BSV gewährt Finanzhilfen für Projekte mit Innovationscharakter aufgrund von
-
-Leistungsverträgen. Bei Projekten, die von einer natürlichen Person, einer Gemeinde
-oder einer weiteren juristischen Person durchgeführt werden, hört es vorher die
-zuständige Behörde des Kantons an.
-3 Das BSV entscheidet durch Verfügung über die Gesuche um Finanzhilfen für die
-
-Erhöhung von Subventionen für die familienergänzende Kinderbetreuung und für
-Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes
-auf die Bedürfnisse der Eltern.26
-
-4. Abschnitt: Evaluation
-Art. 8
 Die Auswirkung dieses Gesetzes wird regelmässig evaluiert.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 927
+# 5. Abschnitt: Schlussbestimmungen
 
-Ausführungsbestimmungen
+###### Art. 9[^27] Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-23
-24
-25
-26
-27
+###### Art. 9a[^28] Übergangsbestimmung zur Änderung vom 16. Juni 2017
 
-6
+Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bis zum 31. Januar 2019.
 
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
+###### Art. 9b[^29] Verlängerung der Frist nach Artikel 9a
 
-Finanzhilfen für familienergänzende Kinderbetreuung. BG
+Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
 
-Art. 9a28
+###### Art. 10 Referendum, Geltungsdauer und Inkrafttreten
 
-861
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Übergangsbestimmung zur Änderung vom 16. Juni 2017
+<sup>2</sup> Es gilt während der Dauer von acht Jahren.
 
-Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bis
-zum 31. Januar 2019.
-Art. 10
+<sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Referendum, Geltungsdauer und Inkrafttreten
+<sup>4</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlängert.[^30]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es gilt während der Dauer von acht Jahren.
-3 Der Bundesrat bestimmt das Inkrafttreten.
-4 Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlän-
+<sup>5</sup> In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum 31. Januar 2019 verlängert.[^31]
 
-gert.29
-5 In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum
+<sup>6</sup> Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni 2017 um fünf Jahre verlängert.[^32]
 
-31. Januar 2019 verlängert.30
-6 Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni
+Datum des Inkrafttretens: 1. Febr. 2003[^33]
 
-2017 um fünf Jahre verlängert.31
-Datum des Inkrafttretens: 1. Febr. 200332
-
-28
-29
-30
-31
-32
-
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011
-(AS 2011 307; BBl 2010 1627).
-Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015
-(AS 2015 513; BBl 2014 6619 6643).
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018
-(AS 2018 2247; BBl 2016 6377).
-BRB vom 9. Dez. 2002
-
-7
-
-861
-
-8
-
-Schutz der Familie
+[^1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^2]: SR 101
+[^3]: BBl 2002 4219
+[^4]: BBl 2002 4262
+[^5]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^6]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^7]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^8]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^9]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^10]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^11]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^12]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^13]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^14]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^15]: Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^16]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (AS 2011 307; BBl 2010 1627). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^17]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^18]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^19]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^20]: Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^21]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^22]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^23]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^24]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^25]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^26]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^27]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^28]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^29]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 349; BBl 2018 3335 3361).
+[^30]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^31]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 (AS 2015 513; BBl 2014 6619 6643).
+[^32]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^33]: BRB vom 9. Dez. 2002
