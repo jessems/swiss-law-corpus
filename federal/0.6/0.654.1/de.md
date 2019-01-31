@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20171201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20171201-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen am 27. Januar 2016
 Von der Bundesversammlung genehmigt am 16. Juni 20171
 In Kraft getreten am 1. Dezember 2017
 
-(Stand am 1. Dezember 2017)
+(Stand am 1. Februar 2019)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte
 («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige
@@ -145,7 +145,6 @@ ii) eine eigenständige Geschäftseinheit, die nur aufgrund ihrer Grösse oder
 aus Wesentlichkeitsgründen nicht in den Konzernabschluss des multinationalen Konzerns einbezogen wird; oder
 iii) eine Betriebsstätte einer unter Ziffer i oder ii fallenden eigenständigen
 Geschäftseinheit eines multinationalen Konzerns, sofern die Geschäftseinheit für Rechnungslegungs-, Aufsichts-, Steuer- oder interne Steuerungszwecke einen Einzelabschluss für diese Betriebsstätte aufstellt.
-
 3
 
 0.654.1
@@ -398,6 +397,294 @@ Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleiche
 
 0.654.1
 
+Informationsaustausch in Steuersachen
+
+Geltungsbereich am 1. Februar 20193
+Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der
+zuständigen Behörden über den Austausch länderbezogener Berichte in Bezug auf
+die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser
+Vereinbarung:
+Wirksam ab
+
+Andorra
+
+1. Januar 2018
+
+Argentinien
+
+1. Januar 2018**
+
+Australien
+
+1. Januar 2018**
+
+Belgien
+
+1. Januar 2018**
+
+Bermudas
+
+1. Januar 2018*
+
+Brasilien
+
+1. Januar 2018**
+
+Bulgarien
+
+1. Januar 2018**
+
+Chile
+
+1. Januar 2018
+
+China
+
+1. Januar 2018
+
+Costa Rica
+
+1. Januar 2018*
+
+Curaçao
+
+1. Januar 2018*
+
+Dänemark
+
+1. Januar 2018**
+
+Deutschland
+
+1. Januar 2018**
+
+Estland
+
+1. Januar 2018**
+
+Finnland
+
+1. Januar 2018**
+
+Frankreich
+
+1. Januar 2018**
+
+Griechenland
+
+1. Januar 2018**
+
+Grossbritannien
+
+1. Januar 2018**
+
+Guernsey
+
+1. Januar 2018**
+
+Hongkong
+
+1. Januar 2019
+
+Indien
+
+1. Januar 2018**
+
+Indonesien
+
+1. Januar 2018**
+
+Insel Man
+
+1. Januar 2018**
+
+Irland
+
+1. Januar 2018**
+
+Island
+
+1. Januar 2018**
+
+Italien
+
+1. Januar 2018**
+
+Japan
+
+1. Januar 2018**
+
+3
+
 10
 
+AS 2019 897
+
+Austausch länderbezogener Berichte. Multilaterale Vereinb.
+
+0.654.1
+
+Wirksam ab
+
+Jersey
+
+1. Januar 2018**
+
+Kaimaninseln
+
+1. Januar 2018*
+
+Kanada
+
+1. Januar 2018
+
+Katar
+
+1. Januar 2020*
+
+Kolumbien
+
+1. Januar 2018**
+
+Kroatien
+
+1. Januar 2018
+
+Lettland
+
+1. Januar 2018
+
+Liechtenstein
+
+1. Januar 2018**
+
+Litauen
+
+1. Januar 2018**
+
+Luxemburg
+
+1. Januar 2018**
+
+Malaysia
+
+1. Januar 2018**
+
+Malta
+
+1. Januar 2018**
+
+Mauritius
+
+1. Januar 2018
+
+Mexiko
+
+1. Januar 2018**
+
+Neuseeland
+
+1. Januar 2018**
+
+Niederlande
+
+1. Januar 2018**
+
+Nigeria
+
+1. Januar 2018*
+
+Norwegen
+
+1. Januar 2018**
+
+Österreich
+
+1. Januar 2018**
+
+Pakistan
+
+1. Januar 2018**
+
+Peru
+
+1. Januar 2018*
+
+Polen
+
+1. Januar 2018**
+
+Portugal
+
+1. Januar 2018**
+
+Republik Korea
+
+1. Januar 2018**
+
+Rumänien
+
+1. Januar 2018*
+
+Russland
+
+1. Januar 2018
+
+Schweden
+
+1. Januar 2018**
+
+Singapur
+
+1. Januar 2018**
+
+Slowakei
+
+1. Januar 2018**
+
+Slowenien
+
+1. Januar 2018**
+
+Spanien
+
+1. Januar 2018**
+
+Südafrika
+
+1. Januar 2018**
+
+Tschechien
+
+1. Januar 2018
+11
+
+0.654.1
+
 Informationsaustausch in Steuersachen
+
+Wirksam ab
+
+Ungarn
+
+1. Januar 2018
+
+Uruguay
+
+1. Januar 2018
+
+Zypern
+
+1. Januar 2018*
+
+* Diese Staaten und Gebiete wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 8
+Absatz 1 Buchstabe b der Multilateralen Vereinbarung ständig in
+nichtreziproker Weise an. Dies bedeutet, dass sie keine länderbezogene Berichte von der Schweiz erhalten, der Schweiz aber solche Berichte übermitteln werden.
+** Einschliesslich freiwillig in der Schweiz eingereichte länderbezogene Berichte für Steuerperioden 2016 und 2017 gemäss Erklärung zum zeitlichen Geltungsbereich für den Informationsaustausch gemäss der multilateralen Vereinbarung der
+zuständigen Behörden über den Austausch länderbezogener Berichte4.
+
+4
+
+12
+
+AS 2018 25

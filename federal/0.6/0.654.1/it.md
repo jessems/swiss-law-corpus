@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20171201-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-785-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso il 27 gennaio 2016
 Approvato dall’Assemblea federale il 16 giugno 20171
 Entrato in vigore il 1° dicembre 2017
 
-(Stato 1° dicembre 2017)
+(Stato 1° febbraio 2019)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità
 competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo»)
@@ -433,6 +433,298 @@ Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
 0.654.1
 
+Scambio automatico di informazioni in materia fiscale
+
+Campo d’applicazione il 1° febbraio 20193
+La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità
+competenti concernente lo scambio di rendicontazioni Paese per Paese verso gli Stati
+e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente
+Accordo:
+Con effetto dal
+
+Andorra
+
+1° gennaio 2018
+
+Argentina
+
+1° gennaio 2018**
+
+Australia
+
+1° gennaio 2018**
+
+Austria
+
+1° gennaio 2018**
+
+Belgio
+
+1° gennaio 2018**
+
+Bermuda
+
+1° gennaio 2018*
+
+Brasile
+
+1° gennaio 2018**
+
+Bulgaria
+
+1° gennaio 2018**
+
+Canada
+
+1° gennaio 2018
+
+Cayman, Isole
+
+1° gennaio 2018*
+
+Cechia
+
+1° gennaio 2018
+
+Cile
+
+1° gennaio 2018
+
+Cina
+
+1° gennaio 2018
+
+Cipro
+
+1° gennaio 2018*
+
+Columbia
+
+1° gennaio 2018**
+
+Corea, Repubblica di
+
+1° gennaio 2018**
+
+Costa Rica
+
+1° gennaio 2018*
+
+Croazia
+
+1° gennaio 2018
+
+Curaçao
+
+1° gennaio 2018*
+
+Danimarca
+
+1° gennaio 2018**
+
+Estonia
+
+1° gennaio 2018**
+
+Finlandia
+
+1° gennaio 2018**
+
+Francia
+
+1° gennaio 2018**
+
+Germania
+
+1° gennaio 2018**
+
+Giappone
+
+1° gennaio 2018**
+
+Gran Bretagna
+
+1° gennaio 2018**
+
+Grecia
+
+1° gennaio 2018**
+
+3
+
 10
 
+RU 2019 897
+
+Scambio di rendicontazioni Paese per Paese. Acc. multilaterale
+
+0.654.1
+
+Con effetto dal
+
+Guernsey
+
+1° gennaio 2018**
+
+Hong Kong
+
+1° gennaio 2019
+
+India
+
+1° gennaio 2018**
+
+Indonesia
+
+1° gennaio 2018**
+
+Irlanda
+
+1° gennaio 2018**
+
+Islanda
+
+1° gennaio 2018**
+
+Italia
+
+1° gennaio 2018**
+
+Jersey
+
+1° gennaio 2018**
+
+Lettonia
+
+1° gennaio 2018
+
+Liechtenstein
+
+1° gennaio 2018**
+
+Lituania
+
+1° gennaio 2018**
+
+Lussemburgo
+
+1° gennaio 2018**
+
+Malaysia
+
+1° gennaio 2018**
+
+Malta
+
+1° gennaio 2018**
+
+Man, Isola di
+
+1° gennaio 2018**
+
+Maurizio
+
+1° gennaio 2018
+
+Messico
+
+1° gennaio 2018**
+
+Nigeria
+
+1° gennaio 2018*
+
+Norvegia
+
+1° gennaio 2018**
+
+Nuova Zelanda
+
+1° gennaio 2018**
+
+Paesi Bassi
+
+1° gennaio 2018**
+
+Pakistan
+
+1° gennaio 2018**
+
+Perù
+
+1° gennaio 2018*
+
+Polonia
+
+1° gennaio 2018**
+
+Portogallo
+
+1° gennaio 2018**
+
+Qatar
+
+1° gennaio 2020*
+
+Romania
+
+1° gennaio 2018*
+
+Russia
+
+1° gennaio 2018
+
+Singapore
+
+1° gennaio 2018**
+
+Slovacchia
+
+1° gennaio 2018**
+
+Slovenia
+
+1° gennaio 2018**
+
+Spagna
+
+1° gennaio 2018**
+
+Sudafrica
+
+1° gennaio 2018**
+11
+
+0.654.1
+
 Scambio automatico di informazioni in materia fiscale
+
+Con effetto dal
+
+Svezia
+
+1° gennaio 2018**
+
+Ungheria
+
+1° gennaio 2018
+
+Uruguay
+
+1° gennaio 2018
+
+* Questi Stati e territori applicano sistematicamente lo scambio
+automatico di informazioni in modo non reciproco, sulla base
+di una notifica secondo il capoverso 1 b) della sezione 8
+dell’Accordo multilaterale. Questo significa che non ricevono
+rendicontazioni Paese per Paese da parte della Svizzera, ma
+le trasmettono tali rendicontazioni.
+** Incluse le rendicontazioni Paese per Paese fornite su base volontaria in Svizzera per i periodi fiscali 2016 e 2017 in conformità alla
+dichiarazione relativa alla data effettiva per lo scambio di informazioni previsto dall’Accordo multilaterale tra autorità competenti
+concernente lo scambio di rendicontazioni Paese per Paese4.
+
+4
+
+12
+
+RU 2018 25
