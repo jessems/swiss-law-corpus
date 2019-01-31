@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/133267/de"
+version: "2019-02-01"
+source: "https://www.lexfind.ch/tolv/133268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -40,12 +40,8 @@ a. Biotechnologie
 b. Chemie
 – Chemie,
 – Biologische Chemie,
-c.6 Facility Management
-– General Facility Management,
-– Immobilienmanagement,
-– Hospitality Management,
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 1
 
@@ -53,6 +49,11 @@ c.6 Facility Management
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
+c.10 Facility Management
+– Immobilien,
+– Gebäudesysteme,
+– Services und Events,
+– Workplace,
 d. Lebensmitteltechnologie
 – Lebensmitteltechnologie,
 – Getränketechnologie,
@@ -76,12 +77,7 @@ Aufnahmeprüfung
 
 § 5. Für nicht prüfungsfrei zugelassene Studienanwärterinnen und
 Studienanwärter werden Aufnahmeprüfungen durchgeführt. Die Einzelheiten sind im Anhang geregelt.
-
-Anrechnung
-von Noten beim
-Übertritt innerhalb der ZHAW
-
-§ 6. Beim Übertritt aus einem Studiengang eines andern Departements der ZHAW entscheidet die Studienleitung, welche Noten übernommen werden und wie sie in die Modulnoten einfliessen.
+§ 6.11
 
 C. Eintritt ins dritte Semester
 Eintrittsbedingungen
@@ -125,7 +121,7 @@ wie in § 9 verfahren.
 § 12. Für Leistungsnachweise in der Bachelorarbeit kann eine c. Nacheinmalige Nachbesserung erbracht werden, wenn die Gesamtbewer- besserung
 tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 3
 
@@ -164,16 +160,14 @@ Bewertungen der Leistungsnachweise während des Semesters werden für die Notenb
 F. Studienabschluss und Bachelordiplom
 Titel
 
-§ 16. Die Bachelorstudiengänge werden mit folgenden Titeln
-abgeschlossen:
-– Bachelor of Science ZFH in Biotechnologie mit Vertiefung in
-[gewählte Vertiefungsrichtung],
+§ 16.10 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+– Bachelor of Science ZFH in Biotechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Chemie mit Vertiefung in [gewählte
 Vertiefungsrichtung],
+– Bachelor of Science ZFH in Facility Management mit Vertiefung
+in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZFH in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
-– Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung],
-– Bachelor of Science ZFH in Facility Management mit Vertiefung in
-[gewählte Vertiefungsrichtung].
+– Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung].
 
 4
 
@@ -204,7 +198,12 @@ H. Übergangsbestimmung zur Änderung vom 26. März 20155
 2016 aufgenommen und dieses bis Ende Frühlingssemester 2017 been- Umweltdet haben, schliessen mit den Vertiefungstiteln gemäss der vor der Än- ingenieurwesen
 derung vom 26. März 2015 geltenden Regelung ab.
 
-1. 10. 16 - 94
+I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
+§ 22.7 Für Studierende, die ihr Studium vor dem Herbstsemester Studiengang
+2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach Umweltingenieurwesen
+den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
+
+1. 4. 19 - 104
 
 5
 
@@ -212,13 +211,18 @@ derung vom 26. März 2015 geltenden Regelung ab.
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
-I. Übergangsbestimmung zur Änderung vom 10. Mai 20167
+J. Übergangsbestimmungen zur Änderung vom 23. August 20189
 Studiengang
-Umweltingenieurwesen
+Facility
+Management
 
-§ 22.7 Für Studierende, die ihr Studium vor dem Herbstsemester
-2016/2017 aufgenommen haben, richten sich die Vertiefungstitel nach
-den Übergangsbestimmungen gemäss Anhang zur Studienordnung.
+§ 23.9 1 Studierende im Vollzeitstudium, die ihr Studium vor dem
+Herbstsemester 2019/2020 aufgenommen haben, und Studierende im
+Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2017/2018 aufgenommen haben und dieses bis Ende Frühlingssemester 2021 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der
+Änderung vom 23. August 2018 geltenden Regelung ab.
+2 Studierende im Teilzeitstudium, die ihr Studium per Herbstsemester 2017/2018 oder 2018/2019 aufgenommen haben, schliessen mit den
+Vertiefungstiteln gemäss der nach der Änderung vom 23. August 2018
+geltenden Regelung ab.
 
 1
 
@@ -236,6 +240,12 @@ seit 1. August 2015.
 seit 1. August 2016.
 8 Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft
 seit 1. August 2016.
+9 Eingefügt durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+10 Fassung gemäss B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
+11 Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft
+seit 1. Februar 2019.
 2
 
 6
@@ -261,6 +271,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 10. 16 - 94
+1. 4. 19 - 104
 
 7
