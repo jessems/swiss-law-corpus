@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.245"
 title: "Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/414.253.245-100.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.245-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 <sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Pflege des Departements Gesundheit.
 
-<sup>2</sup> Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) und der Fachhochschule St. Gallen (FHS) durchgeführt.
+<sup>2</sup> ...[^3]
 
 ###### § 2 Anhang
 
@@ -48,17 +48,17 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zur Eignungs
 
 # B. Zulassung zum Studium
 
-###### § 5[^3] Zulassungsbedingungen – a. Allgemein
+###### § 5[^4] Zulassungsbedingungen – a. Allgemein
 
 Zum Masterstudium wird zugelassen, wer über einen Schweizer Bachelorabschluss in Pflege verfügt.
 
-###### § 6[^3] b. Äquivalenzprüfung
+###### § 6[^4] b. Äquivalenzprüfung
 
 <sup>1</sup> Aufnahmen von Bewerberinnen und Bewerbern ohne Schweizer Bachelorabschluss in Pflege gemäss § 5 und aller Bewerberinnen und Bewerber mit einem ausländischen Bachelorabschluss in Pflege können in einem Äquivalenzverfahren geprüft werden.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen die Bewilligung zum Tragen des Fachhochschultitels gemäss Art. 7 der Verordnung des WBF über den nachträglichen Erwerb des Fachhochschultitels[^4] (NTE) vorlegen oder im Besitz eines vom Schweizerischen Roten Kreuz (SRK) anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im Umfang und Inhalt dem Bachelor in Pflege äquivalente Fortbildung auf Hochschulniveau erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
+<sup>2</sup> Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen die Bewilligung zum Tragen des Fachhochschultitels gemäss Art. 7 der Verordnung des WBF über den nachträglichen Erwerb des Fachhochschultitels[^5] (NTE) vorlegen oder im Besitz eines vom Schweizerischen Roten Kreuz (SRK) anerkannten berufsbefähigenden Abschlusses als dipl. Pflegefachperson sein und zusätzlich eine im Umfang und Inhalt dem Bachelor in Pflege äquivalente Fortbildung auf Hochschulniveau erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
 
-###### § 7[^3] c. Aufnahmeprüfung fachliche Eignung
+###### § 7[^4] c. Aufnahmeprüfung fachliche Eignung
 
 <sup>1</sup> Alle Bewerberinnen und Bewerber mit einem Schweizer Bachelorabschluss in Pflege, deren Abschlussnote weniger als 5,0 gemäss Schweizer Notensystem (6–1) beträgt, sowie alle Bewerberinnen und Bewerber gemäss § 6 müssen eine Aufnahmeprüfung fachliche Eignung bestehen.
 
@@ -73,7 +73,9 @@ Zum Masterstudium wird zugelassen, wer über einen Schweizer Bachelorabschluss i
 
 <sup>5</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung zur fachlichen Eignung werden im Anhang festgelegt.
 
-###### § 8[^5]
+###### § 8[^6][^7] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, werden nicht zum Studium zugelassen.
 
 # C. Studium
 
@@ -142,7 +144,7 @@ Der Masterstudiengang wird mit dem Titel «Master of Science ZFH in Pflege» abg
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft.
 
-# Anhang[^6] zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^8] zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -162,7 +164,9 @@ www.zhaw.ch ) eingesehen werden.
 
 [^1]: OS 65, 242. Vom Fachhochschulrat genehmigt am 20. April 2010.
 [^2]: LS 414.252.3.
-[^3]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
-[^4]: SR 414.711.5.
-[^5]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
-[^6]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^3]: Aufgehoben durch B vom 23. August 2018 (OS 74, 23; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^5]: SR 414.711.5.
+[^6]: Aufgehoben durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
+[^7]: Eingefügt durch B vom 23. August 2018 (OS 74, 23; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^8]: Eingefügt durch B vom 24. Oktober 2017 (OS 73, 49; ABl 2017-11-17). In Kraft seit 1. Januar 2018.
