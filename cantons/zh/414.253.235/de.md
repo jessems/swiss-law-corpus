@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.235"
 title: "Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/414.253.235-097.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/414.253.235-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24043"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 <sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Masterstudiengang Hebamme des Departements Gesundheit.
 
-<sup>2</sup> Der Masterstudiengang wird in Kooperation mit der Berner Fachhochschule (BFH) durchgeführt.
+<sup>2</sup> ...[^4]
 
 ###### § 2 Anhang
 
@@ -58,27 +58,15 @@ Einzelheiten zu den Studiengängen, insbesondere zum Zulassungsverfahren, zur Ei
 
 Bewerberinnen und Bewerber, die in einem Äquivalenzverfahren geprüft werden, müssen im Besitz eines anerkannten Abschlusses als diplomierte Hebamme sein und zusätzlich eine im Umfang und Inhalt dem Bachelor Hebamme vergleichbare Fortbildung erfolgreich abgeschlossen haben. Diese schliesst insbesondere wissenschaftliches Arbeiten, klinisches Assessment und Englischkenntnisse ein.
 
-###### § 7 c. Aufnahmeprüfung fachliche Eignung
+###### § 7[^5] c. Aufnahmeprüfung fachliche Eignung
 
 <sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Aufnahmeprüfung fachliche Eignung durchlaufen.
 
-<sup>2</sup> Die Aufnahmeprüfung fachliche Eignung besteht aus der Prüfung des Aufnahmedossiers und einem individuellen Eignungsgespräch.
+<sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung fachliche Eignung werden im Anhang festgelegt.
 
-<sup>3</sup> Es werden die folgenden Fähigkeiten überprüft:
+<sup>3</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
 
-- a. Fach-, Methoden- und Selbstkompetenzen,
-- b. Konzeptionelle Kompetenz,
-- c. Reflexionsfähigkeit.
-
-<sup>4</sup> Die Kompetenzen werden bewertet.
-
-<sup>5</sup> Details zu Inhalt, Bewertung und Ablauf der Aufnahmeprüfung werden im Anhang festgelegt.
-
-###### § 8 Zulassung zum Studium
-
-<sup>1</sup> Die Zulassung zum Studium setzt eine erfolgreiche Aufnahmeprüfung fachliche Eignung voraus.
-
-<sup>2</sup> Einzelheiten zu den Bestehensvoraussetzungen sind im Anhang geregelt.
+###### § 8[^4]
 
 ###### § 9 Endgültige Abweisung an einer anderen Hochschule
 
@@ -180,3 +168,5 @@ www.zhaw.ch ) eingesehen werden.
 [^1]: OS 72, 152; Begründung siehe ABl 2017-02-17. Vom Fachhochschulrat genehmigt am 7. Februar 2017.
 [^2]: Inkrafttreten: 1. April 2017.
 [^3]: LS 414.252.3.
+[^4]: Aufgehoben durch B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 22; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
