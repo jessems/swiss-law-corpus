@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "521.11"
 title: "Verordnung über die Jagdprüfung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/521.11/versions/2333/show_as_json"
+version: "2019-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/521.11/versions/2609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2256"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Jagdprüfung
 
-Vom 29.04.2008 (Stand 01.01.2014)
+Vom 29.04.2008 (Stand 01.02.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -39,13 +39,13 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 3 Prüfungsgebühr
 
-<sup>1</sup> Die Prüfungsgebühr beträgt CHF 425.
+<sup>1</sup> Die Prüfungsgebühr beträgt CHF 500.–. \*
 
 <sup>2</sup> Die Gebühren für die Wiederholungen betragen für:
 
-- a. 1 Teilbereich
-- b. 2 Teilbereiche
-- c. 3 Teilbereiche
+- a. \* 1 Teilbereich
+- b. \* 2 Teilbereiche
+- c. \* 3 Teilbereiche
 
 ###### § 4 Praktischer Lehrgang
 
@@ -53,24 +53,26 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 - a. Gesellschaftsjagden: Teilnahme oder Anwesenheit an 3 vollen Jagdtagen nach Anordnung der Jagdleiterin oder des Jagdleiters;
 - b. Reviergänge: Teilnahme an mindestens 5 Reviergängen mit einem Mitglied der Jagdgesellschaft;
-- c. rote Arbeit: Eigenhändiger Aufbruch von 2 Stück Schalenwild und dessen Versorgung;
+- c. rote Arbeit: eigenhändiger Aufbruch von 2 Stück Schalenwild und dessen Versorgung;
 - d. Hegemassnahmen, Reviergänge und jagdliche Veranstaltungen: z.B. Wildzählung, Verblenden, Äsungsverbesserung, Wildschadenverhütung, Entfernen von Einzäunungen, Hochsitzbau, Pflege und Schutz von Hecken, Wildfütterung, Anlegen von Salzlecken, jagdliche Fortbildungskurse während 36 Stunden, pro Tätigkeit werden höchstens 12 Stunden angerechnet;
 - e. Jagdhunde- oder Schweisshundeseminar: Teilnahme an oder Anwesenheit bei mindestens 1 Seminar (halber Tag);
 - f. Anschussseminar: Teilnahme an einem Anschussseminar (halber Tag);
-- g. \* Jagdwaffenhandhabung, Sicherheitsbestimmungen und Schätzen von Distanzen, Verhalten im Gelände, praktisches Üben der Waffenmanipulation hinsichtlich laden, entladen, sichern, entsichern, tragen und transportieren der Waffe: Teilnahme an einem ganztägigen Seminar;
+- g. \* Jagdwaffenhandhabung, Sicherheitsbestimmungen und Schätzen von Distanzen, Verhalten im Gelände, praktisches Üben der Waffenmanipulation hinsichtlich Laden, Entladen, Sichern, Entsichern, Tragen und Transportieren der Waffe: Teilnahme an einem ganztägigen Seminar;
 - h. praktische Schiessseminare: Teilnahme an 3 zwei- bis dreistündigen Schiessseminaren;
-- i. Wildbrethygiene: Teilnahme an einem halbtägigen Seminar;
+- i. \* Wildbrethygiene und Wildtierkrankheiten: Teilnahme an 1 ganztägigen Seminar;
 - j. forstliche und ornithologische Exkursionen: Teilnahme an mindestens je 1 Exkursion.
 
 <sup>2</sup> Die Tätigkeiten nach Bst. a–d sind bei einer Jagdgesellschaft im Kanton zu absolvieren.
 
 <sup>3</sup> Wenn wichtige Gründe vorliegen, kann die Fachstelle bewilligen, dass diese Tätigkeiten bei einer ausserkantonalen Jagdgesellschaft absolviert werden können.
 
-<sup>4</sup> Die Seminare nach den Bst. e–i müssen bei JagdBaselland absolviert werden, die diese Seminare mindestens einmal pro Jahr anbietet. Die Fachstelle kann ausnahmsweise den Seminarbesuch der Seminare nach den Bst. e, f, und i bei anderen Jagdorganisationen bewilligen, wenn diese inhaltlich denen von JagdBaselland entsprechen. \*
+<sup>4</sup> Die Seminare nach den Bst. e–h müssen beim kantonalen Jagdverband (JagdBaselland) absolviert werden, der diese Seminare mindestens einmal pro Jahr anbietet. Die Fachstelle kann ausnahmsweise den Seminarbesuch bei anderen Jagdorganisationen bewilligen, wenn diese inhaltlich den Anforderungen entsprechen. \*
 
 <sup>4<sup>bis</sup></sup> Die Zulassung zu den Schiessseminaren nach Bst. h kann erst erfolgen, wenn das Seminar nach Bst. g absolviert und die fehlerfreie Waffenhandhabung von der Kursleitung bestätigt worden ist. \*
 
-<sup>5</sup> Die forstliche Exkursion wird vom Forstamt beider Basel durchgeführt. Die ornithologische Exkursion kann auch von Jagdschulen oder von ornithologischen Organisationen durchgeführt werden.
+<sup>5</sup> Die forstliche Exkursion wird vom Amt für Wald beider Basel organisiert. Die ornithologische Exkursion kann auch von Jagdschulen oder von ornithologischen Organisationen durchgeführt werden. \*
+
+<sup>5<sup>bis</sup></sup> Das Seminar über Wildbrethygiene und Wildtierkrankheiten wird von den Fachstellen für Jagd und für Veterinärwesen organisiert. \*
 
 <sup>6</sup> Die Tätigkeiten gemäss Abs. 1 sind in einem von der Fachstelle abgegebenen Lehrgangsausweisheft einzutragen und von der Jagdgesellschaft oder der Kursleitung zu bestätigen.
 
@@ -85,7 +87,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>3</sup> Die Prüfungskommission ist zuständig für:
 
 - a. die Abnahme der Prüfungen;
-- b. Festlegung des Prüfungsplanes;
+- b. Festlegung des Prüfungsplans;
 - c. die Information der Kandidatinnen und Kandidaten über die Art und den Umfang der Prüfung.
 
 <sup>4</sup> Die Mitglieder der Prüfungskommission haben die Prüfung sachlich und ohne persönliche Rücksicht gegenüber den Kandidatinnen und Kandidaten abzunehmen.
@@ -107,9 +109,10 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>1</sup> Die Prüfung setzt sich zusammen aus:
 
 - a. der theoretisch-praktischen Waffenhandhabungs- und Schiessprüfung;
-- b. der theoretischen Prüfung über jagdliche Kenntnisse.
+- b. \* der theoretischen Prüfung über jagdliche Kenntnisse;
+- c. \* der Prüfung über Wildbrethygiene und Wildtierkrankheiten.
 
-<sup>2</sup> Die theoretisch-praktische Waffenhandhabungs- und Schiessprüfung wird zweimal im Jahr durchgeführt, die theoretische Prüfung über jagdliche Kenntnisse einmal pro Jahr.
+<sup>2</sup> Die theoretisch-praktische Waffenhandhabungs- und Schiessprüfung, die theoretische Prüfung über jagdliche Kenntnisse und die Prüfung über Wildbrethygiene und Wildtierkrankheiten werden einmal im Jahr durchgeführt. \*
 
 <sup>3</sup> Die theoretische Prüfung kann auch schriftlich durchgeführt werden.
 
@@ -182,9 +185,9 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Für die Bewertung des theoretischen Teils der Schiessprüfung wird eine Note mit den Werten von 1 bis 6 gegeben, halbe Noten sind zulässig.
 
-###### § 15 Theoretische Prüfung der jagdlichen Kenntnisse
+###### § 15 Theoretische Prüfung der jagdlichen Kenntnisse und Prüfung über Wildbrethygiene und Wildtierkrankheiten \*
 
-<sup>1</sup> Die theoretische Prüfung der jagdlichen Kenntnisse umfasst 7 Fächer:
+<sup>1</sup> Die theoretische Prüfung der jagdlichen Kenntnisse umfasst 6 Fächer: \*
 
 - a. Jagdrecht: namentlich bundes- und kantonalrechtliche Bestimmungen über Jagdberechtigung, jagdbare Arten und Schonzeiten, Schutz von Tieren, Rechte und Pflichten der Jagenden, Haftpflicht, Wildschaden, erlaubte und verbotene Jagdpraktiken, Fallwild und Waffengesetzgebung;
 - b. Federwild und geschützte Vögel: namentlich Kenntnis der verschiedenen Arten, Körperbau, Organfunktionen, Verhalten, Brutzeiten, Gestüber, Lautäusserungen, Vorkommen und Zugverhalten;
@@ -192,7 +195,9 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - d. Jagdkunde: namentlich Ansprechen des Wildes, Jagdarten, Jagdplanung, weidmännisches Verhalten, jagdliches Brauchtum und Jagdsprache, Hege (Salzlecken, Fütterungen, Wildäcker, Schutz vor Unfällen, Siedlungsgebiet) und Beurteilung von Jagdtrophäen;
 - e. Lebensraumkunde: namentlich Lebensräume Wald, offenes Kulturland und Wasser, kennen der wichtigsten Bäume, Sträucher und Äsungspflanzen, Erkennen von Wildschäden in Wald und Feld und Wildschadenverhütung, Biotophege und Waldwirtschaftsformen;
 - f. Jagdhunde: namentlich gebräuchlichste Jagdhunderassen, Jagdhundeausbildung, Jagdhundeprüfungen, Führung des Jagdhundes in der Praxis, Nachsuche, Verhalten vor und nach dem Schuss sowie Pirschzeichen;
-- g. Wildbrethygiene und Wildkrankheiten: namentlich Einfluss des Schusses und der Trefferlage, Aufbrechen, Bergen und Versorgen von Wild, Wildbrethygiene, Umgang mit Fallwild und die wichtigsten Wildtierkrankheiten die für die menschliche Gesundheit oder die Wildtierpopulation von Bedeutung sind.
+- g. \* …
+
+<sup>1<sup>bis</sup></sup> Die theoretische Prüfung über Wildbrethygiene und Wildkrankheiten umfasst: namentlich Einfluss des Schusses und der Trefferlage, Aufbrechen, Bergen und Versorgen von Wild, Wildbrethygiene, Umgang mit Fallwild und die wichtigsten Wildtierkrankheiten, die für die menschliche Gesundheit oder die Wildtierpopulation von Bedeutung sind. \*
 
 <sup>2</sup> Die theoretische Prüfung erfolgt schriftlich oder mündlich.
 
@@ -236,27 +241,30 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 18 \* Theoretisch-praktische Waffenhandhabung
 
-<sup>1</sup> Die theoretisch-praktische Waffenhandhabungsprüfung ist bestanden, wenn der Notendurchschnitt aus der Waffenhandhabung und dem theoretischen Teil der Schiessprüfung mindestens 4 und keine der Noten weniger als 4 beträgt.
+<sup>1</sup> Die theoretisch-praktische Waffenhandhabungsprüfung ist bestanden, wenn keine der Einzelnoten aus der Waffenhandhabung und dem theoretischen Teil der Schiessprüfung weniger als 4 beträgt. \*
 
 ###### § 19 Jagdliche Kenntnisse
 
-<sup>1</sup> Die Prüfung über die jagdlichen Kenntnisse ist bestanden, wenn der Notendurchschnitt aus den 7 Fächern mindestens 4 und keine der Einzelnoten weniger als 3 und nicht mehr als eine der Einzelnoten weniger als 4 beträgt.
+<sup>1</sup> Die Prüfung über die jagdlichen Kenntnisse ist bestanden, wenn der Notendurchschnitt aus den 6 Fächern mindestens 4 und keine der Einzelnoten weniger als 3 und nicht mehr als eine der Einzelnoten weniger als 4 beträgt. \*
+
+<sup>2</sup> Die Prüfung über Wildbrethygiene und Wildtierkrankheiten ist bestanden, wenn keine der Einzelnoten aus der Wildbrethygiene und den Wildtierkrankheiten weniger als 4 beträgt. \*
 
 ###### § 20 Bestandene Jagdprüfung
 
-<sup>1</sup> Die Jagdprüfung ist bestanden, wenn das Schiessen, die theoretisch-praktische Waffenhandhabung und die jagdlichen Kenntnisse bestanden sind.
+<sup>1</sup> Die Jagdprüfung ist bestanden, wenn das Schiessen, die theoretisch-praktische Waffenhandhabungsprüfung, die Prüfung der jagdlichen Kenntnisse und die Prüfung über Wildbrethygiene und Wildtierkrankheiten bestanden sind. \*
 
 ###### § 21 \* Wiederholung der Prüfung
 
-<sup>1</sup> Einmalig kann an einem der beiden nachfolgenden Prüfungstermine wiederholt werden, sofern nur dieser Teil nicht bestanden wurde:
+<sup>1</sup> Einmalig kann am nachfolgenden Prüfungstermin wiederholt werden, sofern nur dieser Teil nicht bestanden wurde: \*
 
 - a. die Schiessprüfung;
-- b. die theoretisch-praktische Waffenhandhabungsprüfung;
-- c. das nicht bestandene Fach in den jagdlichen Kenntnissen, wenn der Notendurchschnitt weniger als 4 und nur eine Einzelnote nicht weniger als 3 beträgt.
+- b. \* das nicht bestandene Fach in der theoretisch-praktischen Waffenhandhabungsprüfung;
+- c. \* das nicht bestandene Fach in den jagdlichen Kenntnissen, wenn der Notendurchschnitt weniger als 4 und nur eine Einzelnote nicht weniger als 3 beträgt;
+- d. \* das nicht bestandene Fach in der Prüfung über Wildbrethygiene und Wildtierkrankheiten.
 
-<sup>2</sup> Frühestens nach 1 Jahr kann die Prüfung der jagdlichen Kenntnisse einmalig wiederholt werden, wenn diese Prüfung aus anderen als den in Abs. 1 Bst. c genannten Gründen nicht bestanden ist.
+<sup>2</sup> Frühestens nach 1 Jahr kann die Prüfung der jagdlichen Kenntnisse wiederholt werden, wenn diese Prüfung aus anderen als den in Abs. 1 Bst. c genannten Gründen nicht bestanden wurde. \*
 
-<sup>3</sup> Wer bei der Jagdprüfung mehr als nur 1 Prüfungsteil oder bei der Wiederholung eines Prüfungsteils nach den Abs. 1 und 2 erneut nicht bestanden hat, kann einmalig die gesamte Jagdprüfung wiederholen.
+<sup>3</sup> Wer bei der Jagdprüfung mehr als nur 1 Prüfungsteil oder bei der Wiederholung eines Prüfungsteils nach den Abs. 1 und 2 erneut nicht bestanden hat, kann die gesamte Jagdprüfung wiederholen. \*
 
 <sup>4</sup> Die Zulassungsvoraussetzungen gelten auch für die Wiederholungsprüfungen.
 
@@ -294,15 +302,51 @@ GS 36.0645
 | 29.10.2013 | 01.01.2014 | § 13 | aufgehoben | GS 38.293 |
 | 29.10.2013 | 01.01.2014 | § 18 | totalrevidiert | GS 38.293 |
 | 29.10.2013 | 01.01.2014 | § 21 | totalrevidiert | GS 38.293 |
+| 15.01.2019 | 01.02.2019 | § 3 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 3 Abs. 2, Bst. a. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 3 Abs. 2, Bst. b. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 3 Abs. 2, Bst. c. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 4 Abs. 1, Bst. i. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 4 Abs. 4 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 4 Abs. 5 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 4 Abs. 5<sup>bis</sup> | eingefügt | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 7 Abs. 1, Bst. b. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 7 Abs. 1, Bst. c. | eingefügt | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 7 Abs. 2 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 15 | Titel geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 15 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 15 Abs. 1, Bst. g. | aufgehoben | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 15 Abs. 1<sup>bis</sup> | eingefügt | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 18 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 19 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 19 Abs. 2 | eingefügt | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 20 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 1 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 1, Bst. b. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 1, Bst. c. | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 1, Bst. d. | eingefügt | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 2 | geändert | GS. 2019.002 |
+| 15.01.2019 | 01.02.2019 | § 21 Abs. 3 | geändert | GS. 2019.002 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 29.04.2008 | 01.05.2008 | Erstfassung | GS 36.0645 |
+| § 3 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 3 Abs. 2, Bst. a. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 3 Abs. 2, Bst. b. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 3 Abs. 2, Bst. c. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 4 Abs. 1, Bst. g. | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
+| § 4 Abs. 1, Bst. i. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 4 Abs. 4 | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
+| § 4 Abs. 4 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 4 Abs. 4<sup>bis</sup> | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.293 |
+| § 4 Abs. 5 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 4 Abs. 5<sup>bis</sup> | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
+| § 7 Abs. 1, Bst. b. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 7 Abs. 1, Bst. c. | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
+| § 7 Abs. 2 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 8 Abs. 1, Bst. b. | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
 | § 8 Abs. 1, Bst. c. | 29.10.2013 | 01.01.2014 | aufgehoben | GS 38.293 |
 | § 12 Abs. 1 | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
@@ -311,7 +355,21 @@ GS 36.0645
 | § 12 Abs. 1, Bst. e. | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.293 |
 | § 12 Abs. 2 | 29.10.2013 | 01.01.2014 | geändert | GS 38.293 |
 | § 13 | 29.10.2013 | 01.01.2014 | aufgehoben | GS 38.293 |
+| § 15 | 15.01.2019 | 01.02.2019 | Titel geändert | GS. 2019.002 |
+| § 15 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 15 Abs. 1, Bst. g. | 15.01.2019 | 01.02.2019 | aufgehoben | GS. 2019.002 |
+| § 15 Abs. 1<sup>bis</sup> | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
 | § 18 | 29.10.2013 | 01.01.2014 | totalrevidiert | GS 38.293 |
+| § 18 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 19 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 19 Abs. 2 | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
+| § 20 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 | § 21 | 29.10.2013 | 01.01.2014 | totalrevidiert | GS 38.293 |
+| § 21 Abs. 1 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 21 Abs. 1, Bst. b. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 21 Abs. 1, Bst. c. | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 21 Abs. 1, Bst. d. | 15.01.2019 | 01.02.2019 | eingefügt | GS. 2019.002 |
+| § 21 Abs. 2 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
+| § 21 Abs. 3 | 15.01.2019 | 01.02.2019 | geändert | GS. 2019.002 |
 
-[^1]: GS 34.1, SGS 521.11
+[^1]: GS 34.1
