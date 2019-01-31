@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/923.721-099.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/923.721-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -248,7 +248,7 @@ Gebiete im Zürichsee und Obersee
 
 # Anhang I
 
-| 1. 1.–30. 4. 1. 5.–30. 9. 1. 10.–19. 11. 20. 11.–31. 12. | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Tiefer Seeteil\*, ausserhalb der 300-m-Uferzone: | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – erlaubt – erlaubt Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – erlaubt erlaubt erlaubt Übriges Seegebiet, Samstag und Sonntag: | -\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasser pumpwerk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg. |
+| 1. 1.–30. 4. 1. 5.–30. 9. 1. 10.–19. 11. 20. 11.–31. 12. | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Tiefer Seeteil\*, ausserhalb der 300-m-Uferzone: | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – erlaubt – erlaubt Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – erlaubt erlaubt erlaubt Übriges Seegebiet, Samstag und Sonntag: | \* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Wädenswil–Hafen Männedorf und der Linie Seewasserpumpwerk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg.<sup>[^7]</sup> |
 |---|---|---|---|---|---|
 
 Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und Schlüchli
@@ -313,7 +313,8 @@ Schwimmkörper sind mit den Initialen des Berufsfischers zu versehen.
 
 [^1]: OS 63, 31.
 [^2]: LS 923.72.
-[^3]: Fassung gemäss B vom 16. Juni 2017 (OS 72, 521: ABl 2017-09-08). In Kraft seit 1. Januar 2018. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
+[^3]: Fassung gemäss B vom 16. Juni 2017 (OS 72, 521; ABl 2017-09-08). In Kraft seit 1. Januar 2018.
 [^4]: Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar 2009.
 [^5]: SR 747.201.1.
 [^6]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden.
+[^7]: Fassung gemäss B vom 14. Juni 2018 (OS 74, 88; ABl 2018-11-23). In Kraft seit 1. Februar 2019. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
