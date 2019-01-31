@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Ordinanza del 5 marzo 2004 sul fondo per la prevenzione del tabagismo (OFPT)"
 short: "OFPT"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20120101-it-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20190201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20190201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul fondo per la prevenzione del tabagismo
 641.316
 
 (OFPT)
-del 5 marzo 2004 (Stato 1° gennaio 2012)
+del 5 marzo 2004 (Stato 1° febbraio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 28 capoverso 2 lettera c della legge federale del 21 marzo 19691
@@ -78,6 +78,10 @@ b.
 
 accorda a terzi contributi finanziari per progetti di prevenzione;
 
+c.
+
+tiene informato il pubblico sulle proprie attività.
+
 RU 2004 1591
 1
 RS 641.31
@@ -85,11 +89,8 @@ RS 641.31
 1
 
 641.316
-c.
 
 Imposte
-
-tiene informato il pubblico sulle proprie attività.
 
 3 Adempie i propri compiti in collaborazione con l’Ufficio federale dello sport.
 4 Consulta altre organizzazioni attive nella prevenzione del tabagismo, in particolare la
@@ -137,10 +138,6 @@ Domande
 dell’effetto preventivo previsto.
 2 Le domande contengono in particolare:
 
-2
-
-2
-
 a.
 
 indicazioni complete sul richiedente;
@@ -158,21 +155,25 @@ d.
 
 un preventivo dettagliato dei costi.
 
-[RU 1969 1289, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
-2003 2465, 2007 1469 allegato 4 n. 25, 2008 3159. RU 2009 5577 art. 43]. Vedi ora l’O
-del 14 ott. 2009 (RS 641.311).
-
-Fondo per la prevenzione del tabagismo
-
 Art. 6
-
-641.316
 
 Procedura
 
 1 Il servizio esamina le domande. Esso rispedisce le domande incomplete o non
 
 chiare al richiedente affinché siano completate o chiarite.
+2
+
+2
+
+[RU 1969 1289, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
+2003 2465, 2007 1469 allegato 4 n. 25, 2008 3159. RU 2009 5577 art. 43]. Vedi ora l’art.
+38 dell’O del 14 ott. 2009 (RS 641.311).
+
+Fondo per la prevenzione del tabagismo. O
+
+641.316
+
 2 Per
 
 le domande riguardanti progetti di prevenzione nel settore dello sport e
@@ -180,7 +181,10 @@ dell’attività fisica, il servizio chiede un parere all’Ufficio federale del
 decisioni che divergono da tale parere devono essere ulteriormente motivate.
 
 3 Il servizio può consultare periti.
-3bis Il servizio sottopone le domande alla Commissione peritale di cui all’articolo 7a.3
+3bis Il
+
+servizio sottopone le domande alla Commissione peritale3 di cui all’articolo 7a.4
+
 4 Il servizio decide in merito alle domande mediante decisione formale.
 5 La concessione di contributi finanziari può essere vincolata a condizioni, segnata-
 
@@ -194,28 +198,34 @@ Versamento
 3 Il versamento può essere vincolato alla presentazione di una prova delle prestazioni
 fornite.
 
-Sezione 2a:4
+Sezione 2a:5
 Commissione peritale per il fondo per la prevenzione del tabagismo
-Art. 7a5
+Art. 7a6
 
 Statuto
 
 La Commissione peritale per il fondo per la prevenzione del tabagismo (Commissione peritale) è una commissione consultiva permanente ai sensi dell’articolo 8a
-capoverso 2 dell’ordinanza del 25 novembre 19986 sull’organizzazione del Governo
+capoverso 2 dell’ordinanza del 25 novembre 19987 sull’organizzazione del Governo
 e dell’Amministrazione.
 Art. 7b
 
 Istituzione, composizione e organizzazione
 
-1 Il Consiglio federale istituisce la Commissione peritale e nomina i suoi membri. 7
+1 Il Consiglio federale istituisce la Commissione peritale e nomina i suoi membri. 8
 2 La Commissione peritale si compone di 5–7 specialisti del settore della prevenzione e della promozione della salute.
+3 La Commissione peritale disciplina la sua organizzazione e il suo funzionamento
+
+in un regolamento interno.
+4 La segreteria della Commissione peritale è assicurata dal servizio.
 
 3
 4
 5
 6
 7
+8
 
+La nuova espr. concerne soltanto il testo tedesco (RU 2019 155).
 Introdotto dal n. I dell’O del 18 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3159).
 Introdotta dal n. I dell’O del 18 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 3159).
 Nuovo testo giusta il n. I 2.4 dell’O del 9 nov. 2011 (verifica delle commissioni
@@ -227,15 +237,9 @@ extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 3
 
 641.316
+Art. 7c
 
 Imposte
-
-3 La Commissione peritale disciplina la sua organizzazione e il suo funzionamento
-
-in un regolamento interno.
-4 La segreteria della Commissione peritale è assicurata dal servizio.
-
-Art. 7c
 
 Compiti
 
@@ -256,11 +260,11 @@ sarsi.
 2 I membri della Commissione peritale sottostanno alle disposizioni sull’obbligo del
 
 segreto e di testimoniare applicabili agli impiegati della Confederazione.
-Art. 7e8
+Art. 7e9
 
 Diritto applicabile
 
-Per il rimanente si applicano le disposizioni dell’ordinanza del 25 novembre 19989
+Per il rimanente si applicano le disposizioni dell’ordinanza del 25 novembre 199810
 sull’organizzazione del Governo e dell’Amministrazione.
 
 Sezione 3: Finanze
@@ -269,16 +273,8 @@ Art. 8
 Finanziamento
 
 Il fondo è finanziato mediante:
-a.10 le tasse ai sensi dell’articolo 38 dell’ordinanza del 14 ottobre 200911
+a.11 le tasse ai sensi dell’articolo 38 dell’ordinanza del 14 ottobre 200912
 sull’imposizione del tabacco;
-
-8
-9
-10
-11
-
-4
-
 b.
 
 donazioni dirette di terzi;
@@ -293,27 +289,37 @@ d.
 i proventi degli interessi e altri proventi realizzati con l’amministrazione
 degli attivi.
 
+Art. 9
+
+Amministrazione degli attivi
+
+1 L’Amministrazione federale delle finanze amministra separatamente gli attivi del
+
+fondo (art. 35 cpv. 1 della LF del 6 ott. 198913 sulle finanze della Confederazione).
+9
+10
+11
+12
+13
+
+4
+
 Nuovo testo giusta il n. I 2.4 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 RS 172.010.1
 Nuovo testo giusta l’art. 44 n. 2 dell’O del 14 ott. 2009 sull’imposizione del tabacco,
 in vigore dal 1° gen. 2010 (RU 2009 5577).
 RS 641.311
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 
-Fondo per la prevenzione del tabagismo
-
-Art. 9
+Fondo per la prevenzione del tabagismo. O
 
 641.316
 
-Amministrazione degli attivi
-
-1 L’Amministrazione federale delle finanze amministra separatamente gli attivi del
-
-fondo (art. 35 cpv. 1 della LF del 6 ott. 198912 sulle finanze della Confederazione).
 2 Si applicano i tassi d’interesse previsti nell’articolo 46 capoverso 2 dell’ordinanza
 
-dell’11 giugno 199013 sulle finanze della Confederazione.
+dell’11 giugno 199014 sulle finanze della Confederazione.
 3 I proventi degli interessi e gli altri proventi sono accreditati ogni anno al fondo.
 
 Art. 10
@@ -329,7 +335,7 @@ all’articolo 2.
 3 A titolo indicativo, è auspicabile che il 20–30 per cento delle entrate annuali sia
 
 destinato a progetti nel settore dello sport e dell’attività fisica.
-Art. 1114
+Art. 1115
 
 Costi amministrativi e indennità
 
@@ -341,16 +347,8 @@ Art. 12
 
 Vigilanza generale
 
-1 Il DFI esercita la vigilanza sul servizio.15
-2 Il servizio presenta al DFI i rapporti seguenti:16
-
-12
-
-13
-
-14
-15
-16
+1 Il DFI esercita la vigilanza sul servizio.16
+2 Il servizio presenta al DFI i rapporti seguenti:17
 
 a.
 
@@ -364,8 +362,19 @@ c.
 
 un consuntivo annuale.
 
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+Art. 13
+
+Vigilanza finanziaria
+
+La vigilanza finanziaria è esercitata dal Controllo federale delle finanze conformemente alla legge del 28 giugno 196718 sul controllo delle finanze.
+
+14
+
+15
+16
+17
+18
+
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
 Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
@@ -377,30 +386,24 @@ Nuovo testo giusta il n. I dell’O del 18 giu. 2008, in vigore dal 1° set. 200
 (RU 2008 3159).
 Nuovo testo giusta il n. I dell’O del 18 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3159).
+RS 614.0
 
 5
 
 641.316
-Art. 13
 
 Imposte
 
-Vigilanza finanziaria
-
-La vigilanza finanziaria è esercitata dal Controllo federale delle finanze conformemente alla legge del 28 giugno 196717 sul controllo delle finanze.
-
 Sezione 5: Disposizioni finali
-Art. 14 e 1518
+Art. 14 e 1519
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra retroattivamente in vigore il 1º gennaio 2004.
 
-17
-18
+19
 
 6
 
-RS 614.0
 Abrogati dal n. I dell’O del 18 giu. 2008, con effetto dal 1° set. 2008 (RU 2008 3159).
