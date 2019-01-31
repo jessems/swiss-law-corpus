@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.511"
 title: "Rahmenverordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Masterstudiengang mit zwei Hauptfächern bzw. Hauptfachprogrammen der Theologischen und der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2013-12-01"
-source: "https://zh.odat.ch/cc/415.511-083.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/415.511-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23358"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -148,7 +148,20 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 
 <sup>5</sup> Studierende, welche zum Zeitpunkt des Inkrafttretens dieser Rahmenverordnung bereits einen Fehlversuch der modulübergreifenden Prüfung gemacht haben, erhalten vom Fach einen Ersatz für die einmalige Wiederholung der modulübergreifenden Prüfung.
 
+# 8. Schlussbestimmungen[^5]
+
+###### § 18[^5] Schlussbestimmungen
+
+<sup>1</sup> Die Zulassung zu einem Bachelor- oder Masterstudiengang nach dieser Verordnung ist letztmals auf das Frühjahrssemester 2019 möglich.
+
+<sup>2</sup> Der Bachelorstudiengang wird auf Ende Frühjahrssemester 2023 geschlossen. Der Abschluss des Bachelorstudiengangs ist ab diesem Zeitpunkt ausgeschlossen.
+
+<sup>3</sup> Der Masterstudiengang wird auf Ende Frühjahrssemester 2022 geschlossen. Der Abschluss des Masterstudiengangs ist ab diesem Zeitpunkt ausgeschlossen.
+
+<sup>4</sup> Eine Beurlaubung oder Sistierung der Immatrikulation hat keinen Einfluss auf den Zeitpunkt des letztmöglichen Abschlusses.
+
 [^1]: OS 68, 420; Begründung siehe ABl 2013-10-11.
 [^2]: Inkrafttreten: 1. Dezember 2013.
 [^3]: LS 415.31.
 [^4]: LS 415.455.1.
+[^5]: Eingefügt durch B vom 17. Dezember 2018 (OS 74, 124; ABl 2019-01-11). In Kraft seit 1. Februar 2019.
