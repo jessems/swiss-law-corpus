@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "553.3"
 title: "Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung vom 7. Januar 2005 über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
 lang: "de"
-version: "2006-07-01"
-source: "https://zh.odat.ch/cc/553.3-053.html"
+version: "2019-02-01"
+source: "https://zh.odat.ch/cc/553.3-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23296"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -68,7 +68,9 @@ Organe dieser Vereinbarung sind:
 
 ### 1. Fachdirektorenkonferenz
 
-###### Art. 4Zuständigkeit
+###### Art. 4
+
+Zuständigkeit
 
 <sup>1</sup> Die Fachdirektorenkonferenz ist oberstes Vereinbarungsorgan. Sie setzt sich zusammen aus je einem Regierungsvertreter jedes Kantons.
 
@@ -102,9 +104,7 @@ Organisation
 
 <sup>3</sup> Der Kommission steht ein ständiges Sekretariat zur Seite. Sie kann dazu mit Dritten Leistungsverträge abschliessen.
 
-###### Art. 7
-
-Zuständigkeit
+###### Art. 7Zuständigkeit
 
 <sup>1</sup> Die Kommission ist Zulassungs- und Aufsichtsbehörde für Lotterien und Wetten gemäss dieser Vereinbarung.
 
@@ -339,12 +339,46 @@ Verhältnis zu bestehenden interkantonalen Vereinbarungen
 
 Die Anwendung von dieser Vereinbarung widersprechenden Bestimmungen der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937[^6] sowie der Convention relative à la Loterie de la Suisse Romande vom 6. Februar 1985 wird ausgesetzt, solange diese Vereinbarung in Kraft ist.
 
+# Zusatzvereinbarung[^4] zur Interkantonalen Vereinbarung vom 7. Januar 2005 über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten (IVLW)
+
+(vom 28. Mai 2018)
+
+Die Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz zur Ratifizierung in den Kantonen verabschiedet:
+
+###### Art. 1
+
+Interkantonale Behörde
+
+Die auf der Grundlage der IVLW eingesetzte Lotterie- und Wettkommission ist die interkantonale Behörde gemäss Art. 105 BGS[^7]. Sie nimmt die im BGS[^7] der interkantonalen Behörde zugewiesenen Aufgaben wahr und verfügt über die ihr bundesrechtlich zugewiesenen Befugnisse.
+
+###### Art. 2
+
+Unabhängigkeit
+
+<sup>1</sup> Ab 1. Januar 2019 entsenden die Kantone nur noch Vertretungen in die FDKL, welche gegenüber den Veranstaltern und Veranstalterinnen von Geldspielen unabhängig sind.
+
+<sup>2</sup> Soweit bis zum Inkrafttreten des gesamtschweizerischen Geldspielkonkordats Ersatzwahlen für Mitglieder der Lotterie- und Wettkommission oder der Rekurskommission notwendig werden, erfolgen diese unter Beachtung der Vorgaben des BGS[^7] zur Unabhängigkeit.
+
+###### Art. 3
+
+Geltungsdauer
+
+Diese Vereinbarung gilt bis zum Inkrafttreten des gesamtschweizerischen Geldspielkonkordats.
+
+###### Art. 4
+
+Zustandekommen
+
+Die Vereinbarung kommt mit der Zustimmung sämtlicher Kantone zustande.
+
 [^1]: OS 61, 143.
 [^2]: In Kraft seit 1. Juli 2006.
 [^3]: ABl 2005, 658.
-[^4]: SR 172.021.
+[^4]: Eingefügt durch B vom 28. Mai 2018 (OS 74, 161). In Kraft seit 1. Februar 2019. Vom Regierungsrat genehmigt am 30. Januar 2019.
 [^5]: Verwaltungsgerichtsgesetz vom 17. Juni 2005 (SR 173.32); Inkrafttreten: 1. Januar 2007.
 [^6]: LS 553.2.
 [^7]: SR 935.51.
-[^8]: Art. 8 IKV.
-[^9]: Art. 6 Convention.
+[^8]: SR 935.51.
+[^9]: Art. 8 IKV.
+[^10]: Art. 6 Convention.
+[^11]: SR 172.021.
