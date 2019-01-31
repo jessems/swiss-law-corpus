@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20161001-fr-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20190201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle de la circulation routière
 741.013
 
 (OCCR)
-du 28 mars 2007 (Etat le 1er octobre 2016)
+du 28 mars 2007 (Etat le 1er février 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 55, al. 7, 56, al. 1, 57, al. 3, let. b, 103 et 106, al. 1,
@@ -61,15 +61,13 @@ d.
 
 OCR:
 
-Ordonnance du 13 novembre 1962 sur les règles de la
-circulation routière2;
+Ordonnance du 13 novembre 1962 sur les règles de la circulation routière2;
 
 e.
 
 OETV:
 
-Ordonnance du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers3;
+Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers3;
 
 f.
 
@@ -83,13 +81,6 @@ g.
 OTR 1:
 
 Ordonnance du 19 juin 1995 sur les chauffeurs5;
-
-h.6 OTR 2:
-
-Ordonnance du 6 mai 1981 sur la durée du travail et du repos
-des conducteurs professionnels de véhicules légers affectés
-au transport de personnes et de voitures de tourisme
-lourdes7.
 
 RO 2007 2081
 1
@@ -107,7 +98,14 @@ RS 822.221
 
 741.013
 
+h.6 OTR 2:
+
 Circulation routière
+
+Ordonnance du 6 mai 1981 sur la durée du travail et du repos
+des conducteurs professionnels de véhicules légers affectés
+au transport de personnes et de voitures de tourisme
+lourdes7.
 
 2 Par véhicules utilitaires, on entend les tracteurs à sellette et les remorques d’un
 
@@ -136,6 +134,13 @@ contrôle de police routière des véhicules et des conducteurs qui entrent en S
 qui en sortent. Ils effectuent le contrôle routier en même temps que le contrôle
 douanier des véhicules et de leurs chargements.
 2 Ils contrôlent en particulier:
+
+6
+7
+8
+9
+
+2
 
 a.
 
@@ -173,24 +178,6 @@ i.
 
 le respect des prescriptions relatives au transport de voyageurs et à l’admission des transporteurs routiers.
 
-3 Ils sont en droit d’ordonner:
-
-6
-7
-8
-9
-
-2
-
-a.
-
-les mêmes mesures que les organes cantonaux de police lorsqu’ils contrôlent
-les véhicules et leur chargement;
-
-b.
-
-l’interdiction de reprendre la route (art. 30) lorsqu’ils contrôlent les conducteurs.
-
 Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4929).
 RS 822.222
@@ -200,6 +187,17 @@ RS 741.03
 Contrôle de la circulation routière. O
 
 741.013
+
+3 Ils sont en droit d’ordonner:
+
+a.
+
+les mêmes mesures que les organes cantonaux de police lorsqu’ils contrôlent
+les véhicules et leur chargement;
+
+b.
+
+l’interdiction de reprendre la route (art. 30) lorsqu’ils contrôlent les conducteurs.
 
 4 Si les bureaux de douane ou le corps de gardes-frontières constatent des infractions
 
@@ -242,25 +240,23 @@ Détournement de véhicules
 
 La police peut détourner des véhicules automobiles et des remorques de leur itinéraire afin de les peser sur des balances ou de les soumettre à des contrôles plus
 complets dans des centres prévus à cet effet.
-Art. 813
-
 10
 11
 12
-13
 
 RS 631.0
 RS 740.1
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4671).
-Abrogé par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4671).
 
 3
 
 741.013
-Art. 9
 
 Circulation routière
+
+Art. 813
+Art. 9
 
 Recours à des moyens techniques
 
@@ -326,6 +322,7 @@ l’évaluation.
 permis d’exploitation temporaire basé sur un rapport d’essai de l’Institut fédéral de
 métrologie et définir les marges de sécurité en fonction de la technique.18
 
+13
 14
 15
 16
@@ -334,13 +331,13 @@ métrologie et définir les marges de sécurité en fonction de la technique.18
 
 4
 
+Abrogé par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4671).
 Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355).
 RS 941.210
 Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355).
-Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en
-métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
+Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355). Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases
 légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
@@ -551,8 +548,7 @@ a.
 
 qu’une prise de sang sera ordonnée en cas de refus de coopérer à un test préliminaire ou au contrôle au moyen de l’éthylomètre (art. 55, al. 3, LCR);
 
-b.29 que la reconnaissance du résultat du contrôle de l’alcool dans l’air expiré
-selon l’art. 11 entraînera l’introduction d’une procédure administrative et
+b.29 que la reconnaissance du résultat du contrôle de l’alcool dans l’air expiré selon l’art. 11 entraînera l’introduction d’une procédure administrative et
 d’une procédure pénale;
 c.30 qu’elle peut exiger une prise de sang.
 
@@ -718,7 +714,8 @@ Art. 21
 
 Contrôles routiers
 
-Sur la route, la police contrôle notamment le respect des dispositions concernant:
+1 Sur la route, la police contrôle notamment le respect des dispositions concernant:
+
 a.
 
 les durées de conduite journalière;
@@ -743,6 +740,72 @@ f.
 
 le maniement et le fonctionnement correct du tachygraphe.
 
+2 Pour détecter rapidement des utilisations abusives ou des manipulations du tachy-
+
+graphe, la police peut téléconsulter les données ci-après afin de décider si un véhicule doit être arrêté ou non à des fins de contrôle:
+
+34
+35
+36
+
+10
+
+a.
+
+dernière tentative d’infraction à la sécurité;
+
+b.
+
+coupure d’électricité la plus longue au cours des dix derniers jours;
+
+c.
+
+anomalie du capteur au cours des dix derniers jours;
+
+d.
+
+erreur sur les données de mouvement au cours des dix derniers jours;
+
+e.
+
+conflit concernant le mouvement du véhicule au cours des dix derniers jours;
+
+f.
+
+conduite sans carte valide;
+
+g
+
+insertion de la carte pendant la conduite au cours des dix derniers jours;
+
+h.
+
+dates des remises à l’heure;
+
+i.
+
+données d’étalonnage, y compris les dates des deux derniers étalonnages;
+
+j.
+
+numéro de la plaque de contrôle du véhicule;
+
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4929).
+RS 822.221
+RS 822.222
+
+Contrôle de la circulation routière. O
+
+k.
+
+741.013
+
+vitesse enregistrée par le tachygraphe.37
+
+3 La police détruit les données télétransmises au plus tard trois heures après leur
+
+communication, sauf si elles laissent supposer une possible manipulation ou utilisation abusive du tachygraphe. Les données transmises sont détruites si cette supposition n’est pas confirmée lors de l’étape suivante du contrôle routier.38
 Art. 22
 
 Contrôles d’entreprise
@@ -766,30 +829,16 @@ s’il y a soupçon d’une infraction commise par l’employeur.
 4 Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents
 
 de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle
-visés à l’art. 13, let. b, c et d, OTR 137 ou à l’art. 16a OTR 238, elle peut, en prenant
-
-34
-35
-36
-37
-38
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4929).
-RS 822.221
-RS 822.222
-RS 822.221
-RS 822.222
-
-Contrôle de la circulation routière. O
-
-741.013
-
-les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.39
+visés à l’art. 13, let. b, c et d, OTR 139 ou à l’art. 16a OTR 240, elle peut, en prenant
+les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.41
 5 Si possible, l’évaluation se fonde sur les moyens de contrôle d’au moins un mois.
 6 Les contrôles portent sur les éléments suivants:
+
+37
+38
+39
+40
+41
 
 a.
 
@@ -824,6 +873,21 @@ h.
 
 l’utilisation et la conservation des moyens de contrôle;
 
+Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019
+(RO 2019 239).
+Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019
+(RO 2019 239).
+RS 822.221
+RS 822.222
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4929).
+
+11
+
+741.013
+
+Circulation routière
+
 i.
 
 le récapitulatif des périodes de travail, de conduite et de repos;
@@ -850,9 +914,6 @@ Contrôle des véhicules utilitaires
 
 1 Au moins une des procédures de contrôle suivantes doit être effectuée:
 
-39
-40
-
 a.
 
 inspection visuelle de l’état d’entretien du véhicule à l’arrêt;
@@ -861,29 +922,17 @@ b.
 
 examen des documents attestant:
 1. un contrôle récent de l’état technique du véhicule (al. 4),
-2. le dernier contrôle subséquent effectué selon l’art. 33 OETV40 ou la
-législation étrangère;
-
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4929).
-RS 741.41
-
-11
-
-741.013
-
-Circulation routière
+2. le dernier contrôle subséquent effectué selon l’art. 33 OETV42 ou la législation étrangère;
 
 c.
 
 inspection technique visant à déceler les défauts d’entretien concernant un,
 plusieurs ou l’ensemble des points faisant l’objet du contrôle selon l’annexe
-I, ch. 10, de la directive 2000/30/CE41;
+I, ch. 10, de la directive 2000/30/CE43;
 
 d.
 
-inspection définie à l’art. 33, al. 1bis, OETV si les défauts d’entretien,
-notamment une défectuosité des dispositifs de freinage, risquent de compromettre la sécurité.
+inspection définie à l’art. 33, al. 1bis, OETV si les défauts d’entretien, notamment une défectuosité des dispositifs de freinage, risquent de compromettre la sécurité.
 
 2 L’inspection
 
@@ -901,6 +950,22 @@ qu’en cas de défectuosité ou de non-conformité manifeste avec les documents
 
 de la directive 2000/30/CE sera remis au conducteur. L’OFROU définit la forme et
 le contenu de ce rapport.
+
+42
+43
+
+12
+
+RS 741.41
+Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
+contrôle technique routier des véhicules utilitaires circulant dans la Communauté
+(JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE,
+JO L 90 du 8.4.2003, p. 37)
+
+Contrôle de la circulation routière. O
+
+741.013
+
 5 Les contrôles
 
 routiers de l’état technique des véhicules utilitaires ne sont pas
@@ -909,9 +974,9 @@ Art. 25
 
 Contrôle d’entretien du système antipollution
 
-1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV42), la police contrôle si le
+1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV44), la police contrôle si le
 
-détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR43 a
+détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR45 a
 fait effectuer le service d’entretien du système antipollution.
 2 Elle peut effectuer des contrôles subséquents des gaz d’échappement selon l’art. 36
 OETV sur la route et en collaboration avec l’autorité d’immatriculation.
@@ -926,31 +991,7 @@ Contrôles routiers
 
 1 Le contrôle des transports de marchandises dangereuses doit se faire selon la liste
 
-de l’annexe I de la directive 95/50/CE44.
-41
-
-42
-43
-44
-
-12
-
-Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
-contrôle technique routier des véhicules utilitaires circulant dans la Communauté
-(JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE,
-JO L 90 du 8.4.2003, p. 37)
-RS 741.41
-RS 741.11
-Directive 95/50/CE du Conseil du 6 oct. 1995 concernant des procédures uniformes en
-matière de contrôle des transports de marchandises dangereuses par route (JO L 249 du
-17.10.1995, p. 35; modifiée en dernier lieu par la directive 2008/54/CE du Parlement
-européen et du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11;
-voir RO 2009 3139).
-
-Contrôle de la circulation routière. O
-
-741.013
-
+de l’annexe I de la directive 95/50/CE46.
 2 Les autorités cantonales veillent à ce qu’une proportion représentative des trans-
 
 ports routiers de marchandises dangereuses soit soumise à des contrôles.
@@ -974,7 +1015,24 @@ transportent ou reçoivent des marchandises dangereuses.
 
 reuses est constatée lors d’un contrôle d’entreprise, les transports envisagés doivent
 être mis en conformité avant le départ du véhicule ou soumis aux mesures appropriées.
+
+44
+45
+46
+
+RS 741.41
+RS 741.11
+Directive 95/50/CE du Conseil du 6 oct. 1995 concernant des procédures uniformes en
+matière de contrôle des transports de marchandises dangereuses par route (JO L 249 du
+17.10.1995, p. 35; modifiée en dernier lieu par la directive 2008/54/CE du Parlement européen et du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11;
+voir RO 2009 3139).
+
+13
+
+741.013
 Art. 28
+
+Circulation routière
 
 Dispositions communes
 
@@ -1007,12 +1065,6 @@ véhicule jusqu’au poids autorisé et surveille l’opération.
 
 elle ordonne qu’il soit accompli.
 
-13
-
-741.013
-
-Circulation routière
-
 Section 2
 
 Interdiction de reprendre la route et saisie du permis
@@ -1032,11 +1084,27 @@ b.
 s’il se trouve dans un état qui ne lui permet pas de conduire avec sûreté un
 véhicule pour lequel le permis de conduire n’est pas nécessaire;
 
-c.45 s’il présente une concentration d’alcool dans l’air expiré de 0,25 mg/l ou
+c.47 s’il présente une concentration d’alcool dans l’air expiré de 0,25 mg/l ou
 plus;
-cbis.46 s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou
+cbis.48 s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou
 plus, et s’il est soumis à l’interdiction de conduire sous l’influence de
-l’alcool visée à l’art. 2a, al. 1, OCR47;
+l’alcool visée à l’art. 2a, al. 1, OCR49;
+47
+48
+49
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
+(RO 2015 2585).
+Introduite par le ch. I de l’O du 29 nov. 2013 (RO 2013 4671). Nouvelle teneur selon le
+ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+RS 741.11
+
+Contrôle de la circulation routière. O
+
+741.013
+
 d.
 
 si le conducteur n’observe pas une condition concernant la capacité visuelle;
@@ -1048,7 +1116,7 @@ taille;
 
 f.
 
-s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC48, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
+s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC50, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
 
 Art. 31
 
@@ -1057,7 +1125,7 @@ Saisie du permis d’élève conducteur ou du permis de conduire
 1 La police saisit le permis d’élève conducteur ou le permis de conduire sur-le-
 
 champ si le conducteur:
-a.49 est manifestement pris de boisson ou présente une concentration d’alcool
+a.51 est manifestement pris de boisson ou présente une concentration d’alcool
 dans l’air expiré de 0,40 mg/l ou plus;
 b.
 
@@ -1071,28 +1139,6 @@ aux prescriptions.
 2 Le permis d’élève conducteur ou le permis de conduire peut être saisi lorsque le
 
 conducteur met en danger la circulation, notamment s’il:
-
-45
-46
-47
-48
-49
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
-(RO 2015 2585).
-Introduite par le ch. I de l’O du 29 nov. 2013 (RO 2013 4671). Nouvelle teneur selon le
-ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-RS 741.11
-RS 741.51
-Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
-(RO 2015 2585).
-
-Contrôle de la circulation routière. O
-
-741.013
-
 a.
 
 dépasse la vitesse maximale autorisée de plus de 30 km/h à l’intérieur des
@@ -1126,9 +1172,21 @@ Saisie du permis de circulation et des plaques de contrôle
 
 a.
 
+50
+51
+
 si l’assurance prescrite pour le véhicule fait défaut;
 
+RS 741.51
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
+(RO 2015 2585).
+
+15
+
+741.013
 b.
+
+Circulation routière
 
 si, à l’occasion d’un contrôle de transports de marchandises dangereuses par
 route, elle constate qu’une violation des prescriptions déterminantes en la
@@ -1154,17 +1212,11 @@ en indiquant les conséquences juridiques de ces mesures.
 
 canton de domicile chargée des retraits de permis; les plaques et les permis de circulation saisis, à l’autorité chargée des retraits de permis du canton de stationnement
 du véhicule. Le rapport de police sera joint dans les deux cas.
-3 Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction de
+3 Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction de re-
 
-reprendre la route deviennent sans objet, le permis, les plaques et le véhicule seront
+prendre la route deviennent sans objet, le permis, les plaques et le véhicule seront
 restitués immédiatement, avec permission d’en faire usage.
-
-15
-
-741.013
 Art. 34
-
-Circulation routière
 
 Véhicules étrangers
 
@@ -1175,7 +1227,7 @@ qui se trouvent manifestement dans un état non réglementaire.
 2 La saisie de plaques et de permis de circulation étrangers est également admissible
 
 si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2e phrase, de
-l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules50 est réservé.
+l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules52 est réservé.
 3 Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule
 
 incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de
@@ -1184,15 +1236,24 @@ les plaques. Elle envoie les permis à l’autorité d’immatriculation en lui 
 que les plaques ont été détruites ou rendues caduques. Le détenteur peut exiger la
 restitution des plaques devenues caduques ou une preuve de leur destruction.
 Art. 35
+1 Si
 
 Diplomates et personnes ayant un statut analogue
-
-1 Si
 
 les conducteurs bénéficiant de privilèges ou d’immunités diplomatiques ou
 consulaires commettent des infractions en matière de circulation routière, ils peuvent
 être retenus pour une vérification de l’identité. Ils doivent présenter la carte
 d’identité délivrée par le Département fédéral des affaires étrangères.
+
+52
+
+16
+
+RS 741.31
+
+Contrôle de la circulation routière. O
+
+741.013
 
 2 Ni les papiers d’identité ni les permis de conduire ou de circulation ne seront saisis.
 3 La police empêchera le conducteur de reprendre la route si ce dernier ou le véhi-
@@ -1211,26 +1272,13 @@ La police communique à l’autorité compétente dans le domaine de la circulat
 routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction
 à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations
 effectuées en vertu de l’art. 6, al. 3, dernière phrase, de la loi du 24 juin 1970 sur les
-amendes d’ordre51.
+amendes d’ordre53.
 Art. 37
 
 Soupçon d’inaptitude à la conduite
 
 Si la police est informée de faits, par exemple de graves maladies ou de toxicomanie, pouvant entraîner un refus ou un retrait du permis, elle en avise l’autorité compétente en matière de circulation routière.
-
-50
-51
-
-16
-
-RS 741.31
-RS 741.03
-
-Contrôle de la circulation routière. O
-
 Art. 38
-
-741.013
 
 Véhicules défectueux
 
@@ -1256,6 +1304,16 @@ Transport de marchandises dangereuses
 
 lation du véhicule ou d’établissement de l’entreprise les infractions graves ou répétées qui, commises par le conducteur d’un véhicule ou par une entreprise d’un Etat
 membre de l’Union européenne, mettent en danger la sécurité du transport des
+53
+
+RS 741.03
+
+17
+
+741.013
+
+Circulation routière
+
 marchandises dangereuses. Les autorités cantonales peuvent demander à celles du
 pays étranger que des mesures appropriées soient prises à l’encontre des personnes
 ou des entreprises concernées.
@@ -1274,20 +1332,14 @@ Durée du travail, de la conduite et du repos
 graves ou répétées aux prescriptions relatives à la durée du travail, de la conduite et
 du repos, les autorités cantonales les signalent, de même que les mesures prises le
 cas échéant, aux autorités compétentes de l’Etat dans lequel l’entreprise du conducteur est établie. Les autorités cantonales peuvent demander à l’Etat étranger de
-procéder à un contrôle dans les locaux de l’entreprise concernée et de leur en
-communiquer le résultat.
+procéder à un contrôle dans les locaux de l’entreprise concernée et de leur en communiquer le résultat.
 2 Si des conducteurs suisses commettent des infractions graves ou répétées aux
 
 prescriptions relatives à la durée du travail, de la conduite et du repos dans un Etat
 membre de l’Union européenne et que les autorités cantonales effectuent de ce fait
 un contrôle dans l’entreprise concernée, elles en communiquent le résultat à l’Etat
 qui signale ces faits ou qui demande ces informations.
-17
-
-741.013
 Art. 42
-
-Circulation routière
 
 Véhicules utilitaires
 
@@ -1307,6 +1359,10 @@ Communications des Etats membres de l’Union européenne
 L’OFROU réceptionne les communications des Etats membres de l’Union européenne concernant les infractions commises avec des véhicules immatriculés ou par
 des entreprises établies en Suisse et les transmet à l’autorité cantonale compétente.
 
+18
+
+Contrôle de la circulation routière. O
+
 Chapitre 6
 Section 1
 
@@ -1316,6 +1372,8 @@ Communications des cantons
 Art. 44
 
 Communications à l’OFROU
+
+741.013
 
 1 Les cantons communiquent annuellement à l’OFROU:
 
@@ -1336,7 +1394,7 @@ de repos au sens de l’art. 48, let. b, ch. 3;
 
 d.
 
-le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 152, ont été contrôlées;
+le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 154, ont été contrôlées;
 
 e.
 
@@ -1356,19 +1414,9 @@ Communications adressées à l’OFT
 
 a.
 
-52
-
-18
-
 les infractions au sens des art. 40 à 42 et les mesures prises en conséquence;
 
-RS 822.221
-
-Contrôle de la circulation routière. O
-
 b.
-
-741.013
 
 les autres infractions graves ou répétées constatées lors des contrôles exécutés conformément à la présente ordonnance.
 
@@ -1380,7 +1428,17 @@ muniquées.
 procédure qui s’y rapporte lors d’infractions aux dispositions relatives au transport
 de voyageurs et à l’admission des transporteurs routiers.
 
+54
+
+RS 822.221
+
+19
+
+741.013
+
 Section 2
+
+Circulation routière
 
 Rapports de l’OFROU
 
@@ -1393,9 +1451,8 @@ a.
 1. annuellement, concernant les contrôles relatifs aux marchandises dangereuses,
 2. tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos et les contrôles techniques;
 
-b.53 au Forum international des transports de l’Organisation de coordination et de
-développement économiques, tous les deux ans, concernant les contrôles
-relatifs aux périodes de travail, de conduite et de repos.
+b.55 au Forum international des transports de l’Organisation de coordination et de
+développement économiques, tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos.
 
 Section 3
 
@@ -1415,27 +1472,12 @@ a.
 à établir les statistiques relatives aux contrôles exécutés conformément à la
 présente ordonnance;
 
-b.54 à dresser le rapport à l’intention de la Commission européenne et du Forum
+b.56 à dresser le rapport à l’intention de la Commission européenne et du Forum
 international des transports concernant les contrôles exécutés conformément
 à la présente ordonnance.
 3 Il est interdit de traiter toute donnée (art. 44 à 46 et 48) qui se rapporte à une per-
 
 sonne identifiée ou identifiable.
-
-53
-54
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4671).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4671).
-
-19
-
-741.013
-
-Circulation routière
-
 4 L’OFROU édicte les directives technico-administratives nécessaires, notamment le
 
 règlement de traitement.
@@ -1444,24 +1486,41 @@ Art. 48
 Contenu de la base de données
 
 La base contient les données suivantes:
+a.
+
+55
+56
 
 20
-
-a.
 
 à titre de statistiques:
 1. genre de contrôle,
 2. autorité qui exécute le contrôle,
 3. lieu du contrôle,
-4. durée du contrôle,
-5. genre et nombre des véhicules contrôlés et nombre des conducteurs
-contrôlés,
-6. nationalité du conducteur contrôlé,
-7. Etat d’immatriculation des véhicules contrôlés,
-8. genre et nombre des infractions constatées,
-9. genre et nombre des mesures ordonnées;
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4671).
 
+Contrôle de la circulation routière. O
+
+4.
+5.
+6.
+7.
+8.
+9.
 b.
+
+741.013
+
+durée du contrôle,
+genre et nombre des véhicules contrôlés et nombre des conducteurs
+contrôlés,
+nationalité du conducteur contrôlé,
+Etat d’immatriculation des véhicules contrôlés,
+genre et nombre des infractions constatées,
+genre et nombre des mesures ordonnées;
 
 à titre de rapport:
 1. sur les contrôles relatifs aux marchandises dangereuses:
@@ -1485,8 +1544,6 @@ transports de personnes et par transports de marchandises,
 – nombre des entreprises contrôlées,
 – genre et nombre des infractions constatées.
 
-Contrôle de la circulation routière. O
-
 Chapitre 7
 
 Dispositions pénales et dispositions finales
@@ -1495,13 +1552,16 @@ Art. 49
 
 Dispositions pénales
 
-741.013
-
 Sera puni de l’amende quiconque:
 a.
 
 refuse de présenter aux autorités d’exécution, sur leur demande, les permis,
 autorisations, supports de données électroniques et autres documents de contrôle requis en vertu de la présente ordonnance ou de communiquer les renseignements nécessaires, ou qui fournit intentionnellement de faux renseignements lors des contrôles;
+21
+
+741.013
+
+Circulation routière
 
 b.
 
@@ -1517,26 +1577,20 @@ Art. 50
 Disposition transitoire
 
 En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs
-soumis à l’OTR 155 devront être contrôlés en 2008 et en 2009.
-Art. 50a56
+soumis à l’OTR 157 devront être contrôlés en 2008 et en 2009.
+Art. 50a58
 Art. 51
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-55
-56
+57
+58
+
+22
 
 RS 822.221
 Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de
 fer 2; RO 2009 5959). Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au
 1er oct. 2016 (RO 2015 2585).
-
-21
-
-741.013
-
-22
-
-Circulation routière
