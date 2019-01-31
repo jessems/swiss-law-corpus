@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (mit Anhang und Schlussakte)"
 lang: "de"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20180201-de-pdf-a.pdf"
+version: "2019-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20190201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Februar 2018)
+(Stand am 1. Februar 2019)
 
 Die Schweizerische Eidgenossenschaft, nachstehend «Schweiz» genannt,
 die Europäische Gemeinschaft2, nachstehend «Gemeinschaft» genannt,
@@ -409,14 +409,13 @@ Art. 23
 Sachverhalt einseitig zu ändern.
 (2) Bei der Ausarbeitung neuer Rechtsvorschriften holt die betreffende Vertragspartei auf informellem Weg den Rat von Sachverständigen der anderen Vertragspartei
 ein. In der Zeit vor der förmlichen Verabschiedung der neuen Rechtsvorschriften
-
-9
+informieren und konsultieren die Vertragsparteien einander so umfassend wie mög9
 
 0.748.127.192.68
 
 Luftfahrt
 
-informieren und konsultieren die Vertragsparteien einander so umfassend wie möglich. Auf Verlangen einer der Vertragsparteien kann ein erster Meinungsaustausch
+lich. Auf Verlangen einer der Vertragsparteien kann ein erster Meinungsaustausch
 im Gemischten Ausschuss erfolgen.
 (3) Hat eine Vertragspartei eine Änderung ihrer Rechtsvorschriften verabschiedet,
 informiert sie die andere Vertragspartei spätestens acht Tage nach der entsprechenden Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften oder in der
@@ -457,22 +456,27 @@ Die Konsultationen erfolgen innerhalb eines Monats nach dem Verlangen oder bei
 Dringlichkeit so bald wie möglich.
 Art. 25
 (1) Hauptzweck der Konsultationen nach Artikel 24 Buchstabe a ist,
-a)
 
 10
 
-gemeinsam zu ermitteln, ob die Angelegenheiten Probleme von gemeinsamem Interesse aufwerfen, und
+a)
 
-Luftverkehr. Abk. mit der EG
+gemeinsam zu ermitteln, ob die Angelegenheiten Probleme von gemeinsamem Interesse aufwerfen, und
 
 b)
 
+je nach Art der Probleme
+
+Luftverkehr. Abk. mit der EG
+
+–
+–
+
 0.748.127.192.68
 
-je nach Art der Probleme
-– gemeinsam in Betracht zu ziehen, ob das Vorgehen der Vertragsparteien in den betreffenden internationalen Organisationen koordiniert
+gemeinsam in Betracht zu ziehen, ob das Vorgehen der Vertragsparteien in den betreffenden internationalen Organisationen koordiniert
 werden sollte, oder
-– gemeinsam ein anderes geeignetes Vorgehen in Betracht zu ziehen.
+gemeinsam ein anderes geeignetes Vorgehen in Betracht zu ziehen.
 
 (2) Die Vertragsparteien tauschen so bald wie möglich alle Informationen aus, die
 für die Ziele des Absatzes 1 von Bedeutung sind.
@@ -502,14 +506,14 @@ Art. 29
 Jede Vertragspartei kann den Gemischten Ausschuss mit einer Streitigkeit befassen,
 die die Auslegung oder Anwendung dieses Abkommens betrifft. Der Gemischte
 Ausschuss bemüht sich, die Streitigkeit beizulegen. Dem Gemischten Ausschuss
-11
+werden alle Informationen zur Verfügung gestellt, die für eine eingehende Prüfung
+der Angelegenheit im Hinblick auf eine annehmbare Lösung von Nutzen sein kön11
 
 0.748.127.192.68
 
 Luftfahrt
 
-werden alle Informationen zur Verfügung gestellt, die für eine eingehende Prüfung
-der Angelegenheit im Hinblick auf eine annehmbare Lösung von Nutzen sein können. Zu diesem Zweck untersucht der Gemischte Ausschuss alle Möglichkeiten, das
+nen. Zu diesem Zweck untersucht der Gemischte Ausschuss alle Möglichkeiten, das
 ordnungsgemässe Funktionieren dieses Abkommens aufrechtzuerhalten. Dieser
 Artikel findet keine Anwendung auf Angelegenheiten, für die nach Artikel 20 ausschliesslich der Gerichtshof der Europäischen Gemeinschaften zuständig ist.
 Art. 30
@@ -532,6 +536,9 @@ einerseits und für das Hoheitsgebiet der Schweiz andererseits.
 Art. 35
 (1) Bei Ausserkrafttreten dieses Abkommens gemäss Artikel 36 Absatz 4 dürfen
 Flugdienste, die zum Zeitpunkt dieses Ausserkrafttretens gemäss Artikel 15 durchgeführt werden, bis zum Ende der Flugplanperiode, in die der Zeitpunkt des Ausserkrafttretens fällt, durchgeführt werden.
+(2) Rechte und Pflichten, die von Unternehmen gemäss den Artikeln 4 und 5 dieses
+Abkommens und den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des
+Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, erworben wurden,
 
 12
 
@@ -539,9 +546,6 @@ Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
-(2) Rechte und Pflichten, die von Unternehmen gemäss den Artikeln 4 und 5 dieses
-Abkommens und den Bestimmungen der Verordnung (EWG) Nr. 2407/92 des
-Rates, wie sie im Anhang zu diesem Abkommen angeführt ist, erworben wurden,
 bleiben vom Ausserkrafttreten dieses Abkommens nach Artikel 36 Absatz 4 unberührt.
 Art. 36
 (1) Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am ersten Tag des zweiten
@@ -584,6 +588,8 @@ findet Absatz 4 Anwendung.
 (4) Die in Absatz 1 aufgeführten sieben Abkommen treten sechs Monate nach
 Erhalt der Notifikation über die Nichtverlängerung gemäss Absatz 2 oder über die
 Kündigung gemäss Absatz 3 ausser Kraft.
+Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zwei Urschriften in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, portugiesischer, schwedischer
+und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
 4
 5
@@ -605,9 +611,6 @@ SR 0.172.052.68
 
 Luftfahrt
 
-Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zwei Urschriften in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, portugiesischer, schwedischer
-und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
-
 Für die
 Schweizerische Eidgenossenschaft:
 
@@ -627,7 +630,7 @@ Luftverkehr. Abk. mit der EG
 0.748.127.192.68
 Anhang10
 
-Für die Zwecke dieses Abkommens gilt:
+Für die Zwecke dieses Abkommens gilt Folgendes:
 –
 
 Gemäss dem Vertrag von Lissabon, der am 1. Dezember 2009 in Kraft getreten ist, tritt die Europäische Union an die Stelle der Europäischen Gemeinschaft, deren Rechtsnachfolgerin sie ist.
@@ -642,7 +645,7 @@ oder das Erfordernis einer gleichen Bindung an sie verweist.
 
 –
 
-Die Verweise auf die Verordnungen des Rates (EWG) Nr. 2407/92 und
+Die Bezugnahmen auf die Verordnungen des Rates (EWG) Nr. 2407/92 und
 Nr. 2408/92 in den Artikeln 4, 15, 18, 27 und 35 des Abkommens sind als
 Verweise auf die Verordnung (EG) Nr. 1008/2008 zu verstehen.
 
@@ -651,9 +654,9 @@ Verweise auf die Verordnung (EG) Nr. 1008/2008 zu verstehen.
 Unbeschadet des Artikels 15 schliesst «Luftfahrtunternehmen der Gemeinschaft» in den folgenden Richtlinien und Verordnungen der Gemeinschaft
 Luftfahrtunternehmen ein, die in der Schweiz über eine Betriebsbewilligung
 verfügen und dort ihre Hauptniederlassung sowie gegebenenfalls ihren eingetragenen Sitz gemäss den Bestimmungen der Verordnung (EG)
-Nr. 1008/2008 des Europäischen Parlaments und des Rates haben. Alle
-Verweise auf die Verordnung (EWG) Nr. 2407/92 sind als Verweise auf die
-Verordnung (EG) Nr. 1008/2008 des Europäischen Parlaments und des Rates zu verstehen.
+Nr. 1008/2008 des Europäischen Parlaments und des Rates haben. Alle Bezugnahmen auf die Verordnung (EWG) Nr. 2407/92 sind als Verweise auf
+die Verordnung (EG) Nr. 1008/2008 des Europäischen Parlaments und des
+Rates zu verstehen.
 
 –
 
@@ -666,14 +669,14 @@ für die Zivilluftfahrt
 Nr. 1008/2008
 Verordnung des Europäischen Parlaments und des Rates vom 24. September 2008
 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in
-der Gemeinschaft (Abl. Nr. L 293 vom 31.10.2008, S. 3)
+der Gemeinschaft (ABl. L 293 vom 31.10.2008, S. 3)
 Nr. 2000/79
 Richtlinie des Rates vom 27. November 2000 über die Durchführung der von der
-Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transport10
+Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European
+10
 
-Fassung gemäss Beschluss Nr. 1/2017 des Luftverkehrsausschusses Gemeinschaft/
-Schweiz vom 29. Nov. 2017, in Kraft getreten für die Schweiz am 1. Febr. 2018
-(AS 2018 403).
+Fassung gemäss Beschluss Nr. 1/2018 des Luftverkehrsausschusses EU/ Schweiz vom 12.
+Dez. 2018, in Kraft getreten für die Schweiz am 1. Febr. 2019 (AS 2019 385).
 
 15
 
@@ -681,47 +684,51 @@ Schweiz vom 29. Nov. 2017, in Kraft getreten für die Schweiz am 1. Febr. 2018
 
 Luftfahrt
 
-arbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European
 Regions Airline Association (ERA) und der International Air Carrier Association
 (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation
-für das fliegende Personal der Zivilluftfahrt (Abl. Nr. L 302 vom 1.12.2000, S. 57)
+für das fliegende Personal der Zivilluftfahrt (ABl. L 302 vom 1.12.2000, S. 57)
 Nr. 93/104
-Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung (Abl. Nr. L 307 vom 13.12.1993, S. 18), geändert durch:
+Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. L 307 vom 13.12.1993, S. 18), geändert durch:
 –
 
-Richtlinie 2000/34/EG (Abl. Nr. L 195 vom 1.8.2000, S. 41).
+Richtlinie 2000/34/EG (ABl. L 195 vom 1.8.2000, S. 41).
 
 Nr. 437/2003
 Verordnung des Europäischen Parlaments und des Rates vom 27. Februar 2003 über
 die statistische Erfassung der Beförderung von Fluggästen, Fracht und Post im
-Luftverkehr (Abl. Nr. L 66 vom 11.3.2003, S. 1)
+Luftverkehr (ABl. L 66 vom 11.3.2003, S. 1)
 Nr. 1358/2003
-Verordnung der Kommission vom 31. Juli 2003 zur Durchführung der Verordnung (EG) Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische Erfassung der Beförderung von Fluggästen, Fracht und Post im Luftverkehr
-und zur Änderung der Anhänge I und II der genannten Verordnung (Abl. Nr. L 194
-vom 1.8.2003, S. 9), geändert durch:
-Verordnung (EG) Nr. 158/2007 der Kommission (Abl. Nr. L 49 vom
-17.2.2007, S. 9).
+Verordnung der Kommission vom 31. Juli 2003 zur Durchführung der Verordnung
+(EG) Nr. 437/2003 des Europäischen Parlaments und des Rates über die statistische
+Erfassung der Beförderung von Fluggästen, Fracht und Post im Luftverkehr und zur
+Änderung der Anhänge I und II der genannten Verordnung (ABl. L 194 vom
+1.8.2003, S. 9), geändert durch:
+–
+
+Verordnung (EG) Nr. 158/2007 der Kommission (ABl. L 49 vom 17.2.2007,
+S. 9).
+
 Nr. 785/2004
 Verordnung des Europäischen Parlaments und des Rates vom 21. April 2004 über
 Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber
-(Abl. Nr. L 138 vom 30.4.2004, S. 1), geändert durch:
+(ABl. L 138 vom 30.4.2004, S. 1), geändert durch:
 –
 
-Verordnung (EU) Nr. 285/2010 der Kommission (Abl. Nr. L 87 vom
-7.4.2010, S. 19).
+Verordnung (EU) Nr. 285/2010 der Kommission (ABl. L 87 vom 7.4.2010,
+S. 19).
 
 Nr. 95/93
-Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft (Art. 1–12) (Abl. Nr. L 14
-vom 22.1.1993, S. 1), geändert durch:
+Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft (ABl. L 14 vom 22.1.1993,
+S. 1) (Art. 1–12), geändert durch:
 –
 
-Verordnung (EG) Nr. 793/2004 (Abl. Nr. L 138 vom 30.4.2004, S. 50).
+Verordnung (EG) Nr. 793/2004 (ABl. L 138 vom 30.4.2004, S. 50).
 
 Nr. 2009/12
 Richtlinie des Europäischen Parlaments und des Rates vom 11. März 2009 über
-Flughafenentgelte (Abl. Nr. L 70 vom 14.3.2009, S. 11)
+Flughafenentgelte (ABl. L 70 vom 14.3.2009, S. 11)
 Nr. 96/67
-Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft (Abl. Nr. L 272 vom
+Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft (ABl. L 272 vom
 25.10.1996, S. 36) (Art. 1–9, 11–23, 25)
 
 16
@@ -732,33 +739,32 @@ Luftverkehr. Abk. mit der EG
 
 Nr. 80/2009
 Verordnung des Europäischen Parlaments und des Rates vom 14. Januar 2009 über
-einen Verhaltenskodex in Bezug auf Computerreservierungssysteme und zur Aufhebung der Verordnung (EWG) Nr. 2299/89 des Rates (Abl. Nr. L 35 vom 4.2.2009,
+einen Verhaltenskodex in Bezug auf Computerreservierungssysteme und zur Aufhebung der Verordnung (EWG) Nr. 2299/89 des Rates (ABl. L 35 vom 4.2.2009,
 S. 47)
 
 2. Wettbewerbsregeln
 Nr. 1/2003
-Verordnung (EG) des Rates vom 16. Dezember 2002 zur Durchführung der in den
-Artikeln 81 und 82 des Vertrags niedergelegten Wettbewerbsregeln (Art. 1–13,
-15–45) (Abl. Nr. L 1 vom 4.1.2003, S. 1)
+Verordnung des Rates vom 16. Dezember 2002 zur Durchführung der in den Artikeln 81 und 82 des Vertrags niedergelegten Wettbewerbsregeln (ABl. L 1 vom
+4.1.2003, S. 1) (Art. 1–13, 15–45)
 (Insoweit diese Verordnung für die Durchführung dieses Abkommens von Belang
 ist. Die Aufnahme dieser Verordnung berührt nicht die Aufgabenteilung gemäss
 diesem Abkommen.)
 Nr. 773/2004
-Verordnung der Kommission vom 7. April 2004 über die Durchführung von Verfahren auf der Grundlage der Artikel 81 und 82 EG-Vertrag durch die Kommission
-(Abl. Nr. L 123 vom 27.4.2004, S. 18), geändert durch:
+Verordnung der Kommission vom 7. April 2004 über die Durchführung von Verfahren auf der Grundlage der Artikel 81 und 82 EGV durch die Kommission (ABl.
+L 123 vom 27.4.2004, S. 18), geändert durch:
 –
 
-Verordnung (EG) Nr. 1792/2006 der Kommission (Abl. Nr. L 362 vom
-20.12.2006, S. 1),
+Verordnung (EG) Nr. 1792/2006 der Kommission (ABl. L 362 vom
+20.12.2006, S. 1);
 
 –
 
-Verordnung (EG) Nr. 622/2008 der Kommission (Abl. Nr. L 171 vom
-1.7.2008, S. 3).
+Verordnung (EG) Nr. 622/2008 der Kommission (ABl. L 171 vom 1.7.2008,
+S. 3).
 
 Nr. 139/2004
-Verordnung des Rates vom 20. Januar 2004 über die Kontrolle von Unternehmenszusammenschlüssen («EG-Fusionskontrollverordnung») (Abl. Nr. L 24 vom
-29.1.2004, S. 1) (Art. 1–18, Art. 19 Abs. 1–2, Art. 20–23)
+Verordnung des Rates vom 20. Januar 2004 über die Kontrolle von Unternehmenszusammenschlüssen («EG-Fusionskontrollverordnung») (ABl. L 24 vom 29.1.2004,
+S. 1) (Art. 1–18, Art. 19 Abs. 1 und 2, Art. 20–23)
 Im Zusammenhang mit Artikel 4 Absatz 5 der Fusionskontrollverordnung gilt zwischen der Europäischen Gemeinschaft und der Schweiz Folgendes:
 (1) Bei einem Zusammenschluss gemäss der Definition des Artikels 3 der Verordnung (EG) Nr. 139/2004, der keine gemeinschaftsweite Bedeutung im
 Sinne des Artikels 1 dieser Verordnung hat und nach dem Wettbewerbsrecht
@@ -781,114 +787,110 @@ und Artikel 22 Absatz 2 der Fusionskontrollverordnung genannten Fristen gilt:
 Artikel 22 Absatz 2 der Verordnung (EG) Nr. 139/2004 genannten Fristen
 beginnt für die Schweizerische Eidgenossenschaft mit dem Eingang der jeweiligen Dokumente bei der schweizerischen Wettbewerbsbehörde.
 Nr. 802/2004
-Verordnung der Kommission vom 7. April 2004 zur Durchführung der Verordnung (EG) Nr. 139/2004 des Rates über die Kontrolle von Unternehmenszusammenschlüssen (Art. 1–24) (Abl. Nr. L 133 vom 30.4.2004, S. 1), zuletzt geändert durch:
+Verordnung der Kommission vom 7. April 2004 zur Durchführung der Verordnung
+(EG) Nr. 139/2004 des Rates über die Kontrolle von Unternehmenszusammenschlüssen (ABl. L 133 vom 30.4.2004, S. 1) (Art. 1–24), geändert durch:
 –
 
-Verordnung (EG) Nr. 1972/2006 der Kommission (Abl. Nr. L 362 vom
-20.12.2006, S. 3),
-
-–
-
-Verordnung (EG) Nr. 1033/2008 der Kommission (Abl. Nr. L 279 vom
-22.10.2008, S. 3),
+Verordnung (EG) Nr. 1792/2006 der Kommission (ABl. L 362 vom
+20.12.2006, S. 3);
 
 –
 
-Durchführungsverordnung (EU) Nr. 1269/2013 der Kommission (Abl. Nr.
+Verordnung (EG) Nr. 1033/2008 der Kommission (ABl. L 279 vom
+22.10.2008, S. 3);
+
+–
+
+Durchführungsverordnung (EU) Nr. 1269/2013 der Kommission (ABl.
 L 336 vom 14.12.2013, S. 1).
 
 Nr. 2006/111
 Richtlinie der Kommission vom 16. November 2006 über die Transparenz der
 finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen sowie über die finanzielle Transparenz innerhalb bestimmter Unternehmen
-(Abl. Nr. L 318 vom 17.11.2006, S. 17)
+(ABl. L 318 vom 17.11.2006, S. 17)
 Nr. 487/2009
-Verordnung (EG) Nr. 487/2009 der Kommission vom 25. Mai 2009 zur Anwendung
-von Artikel 81 Absatz 3 des Vertrags auf bestimmte Gruppen von Vereinbarungen
-und aufeinander abgestimmten Verhaltensweisen im Luftverkehr (Abl. Nr. L 148
-vom 11.6.2009, S. 1)
+Verordnung des Rates vom 25. Mai 2009 zur Anwendung von Artikel 81 Absatz 3
+des Vertrags auf bestimmte Gruppen von Vereinbarungen und aufeinander abgestimmten Verhaltensweisen im Luftverkehr (ABl. L 148 vom 11.6.2009, S. 1)
 
 3. Flugsicherheit
 Nr. 216/2008
 Verordnung des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur
 Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
 Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie
-
+91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie
+2004/36/EG (ABl. L 79 vom 19.2.2008, S. 1), geändert durch:
 18
 
 Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
-91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie
-2004/36/EG (Abl. Nr. L 79 vom 19.2.2008, S. 1), geändert durch:
 –
 
-Verordnung (EG) Nr. 690/2009 der Kommission (Abl. Nr. L 199 vom
-31.7.2009, S. 6),
-
-–
-
-Verordnung (EG) Nr. 1108/2009 (Abl. Nr. L 309 vom 24.11.2009, S. 51),
+Verordnung (EG) Nr. 690/2009 der Kommission (ABl. L 199 vom
+31.7.2009, S. 6);
 
 –
 
-Verordnung (EG) Nr. 6/2013 der Kommission (Abl. Nr. L 4 vom 9.1.2013,
-S. 34),
+Verordnung (EG) Nr. 1108/2009 (ABl. L 309 vom 24.11.2009, S. 51);
 
 –
 
-Verordnung (EG) Nr. 2016/4 der Kommission (Abl. Nr. L 3 vom 6.1.2016,
-S. 1).
+Verordnung (EU) Nr. 6/2013 der Kommission (ABl. L 4 vom 9.1.2013,
+S. 34);
+
+–
+
+Verordnung (EU) 2016/4 der Kommission (ABl. L 3 vom 6.1.2016, S. 1).
 
 Die Agentur verfügt auch in der Schweiz über die ihr durch die Verordnung zugewiesenen Zuständigkeiten.
 Die Kommission verfügt auch in der Schweiz über die ihr zugewiesenen Zuständigkeiten bezüglich Entscheidungen gemäss Artikel 11 Absatz 2, Artikel 14 Absätze 5
 und 7, Artikel 24 Absatz 5, Artikel 25 Absatz 1, Artikel 38 Absatz 3 Buchstabe i,
 Artikel 39 Absatz 1, Artikel 40 Absatz 3, Artikel 41 Absätze 3 und 5, Artikel 42
 Absatz 4, Artikel 54 Absatz 1 und Artikel 61 Absatz 3.
-Unbeschadet der horizontalen Anpassung gemäss dem zweiten Spiegelstrich des
+Unbeschadet der horizontalen Anpassung gemäss dem zweiten Gedankenstrich des
 Anhangs zum Abkommen zwischen der Europäischen Gemeinschaft und der
-Schweizerischen Eidgenossenschaft über den Luftverkehr gelten die Verweise auf
-die «Mitgliedstaaten» in Artikel 65 der Verordnung oder in den Bestimmungen des
-Beschlusses 1999/468/EG, auf die in diesem Artikel Bezug genommen wird, nicht
-für die Schweiz.
+Schweizerischen Eidgenossenschaft über den Luftverkehr gelten die Bezugnahmen
+auf die «Mitgliedstaaten» in Artikel 65 der Verordnung oder in den Bestimmungen
+des Beschlusses 1999/468/EG, auf die in diesem Artikel Bezug genommen wird,
+nicht für die Schweiz.
 Die Verordnung ist nicht so auszulegen, dass der EASA die Zuständigkeit übertragen wird, im Rahmen internationaler Übereinkünfte im Namen der Schweiz für
 andere Zwecke zu handeln als zur Unterstützung bei der ihr aus solchen Übereinkünften erwachsenden Verpflichtungen.
-Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgenden
+Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit folgenden
 Anpassungen zu verstehen:
 a)
 
 Artikel 12 wird wie folgt geändert:
-i) In Absatz 1 werden nach den Wörtern «der Gemeinschaft» die Wörter
-«oder der Schweiz» eingefügt.
-ii) In Absatz 2 Buchstabe a werden nach den Wörtern «die Gemeinschaft»
-die Wörter «oder die Schweiz» eingefügt.
+i) In Absatz 1 werden nach den Wörtern «in der Gemeinschaft» die Wörter «oder in der Schweiz» eingefügt.
+ii) In Absatz 2 Buchstabe a werden nach den Wörtern «in der Gemeinschaft» die Wörter «oder in der Schweiz» eingefügt.
 iii) In Absatz 2 werden die Buchstaben b und c gestrichen.
-iv) Folgender Absatz wird eingefügt:
+iv) Folgender Absatz wird angefügt:
 
 «3. Verhandelt die Gemeinschaft mit einem Drittland über den Abschluss eines
 Abkommens, in dem bestimmt wird, dass ein Mitgliedstaat oder die Agentur Bescheinigungen auf der Grundlage der von der Luftfahrtbehörde des betreffenden
 Drittlandes ausgestellten Bescheinigungen ausstellen können, bemüht sie sich darum, für die Schweiz ein Angebot für ein ähnliches Abkommen mit dem betreffenden Drittland zu erreichen. Die Schweiz bemüht sich ihrerseits darum, mit Drittländern Abkommen zu schliessen, die denen der Gemeinschaft entsprechen.»
-19
-
-0.748.127.192.68
 b)
-
-Luftfahrt
 
 In Artikel 29 wird folgender Absatz angefügt:
 
 «4. Abweichend von Artikel 12 Absatz 2 Buchstabe a der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften können
+19
+
+0.748.127.192.68
+
+Luftfahrt
+
 schweizerische Staatsangehörige, die im Besitz ihrer vollen staatsbürgerlichen
 Rechte sind, vom Exekutivdirektor der Agentur auf Vertragsbasis eingestellt werden.»
 c)
 
-In Artikel 30 wird folgender Unterabsatz angefügt:
+In Artikel 30 wird folgender Absatz angefügt:
 
 «Die Schweiz wendet auf die Agentur das Protokoll über die Vorrechte und Befreiungen der Europäischen Union, das diesem Anhang als Anhang A angefügt ist,
 gemäss der Anlage zu Anhang A an.»
 d)
 
-In Artikel 37 wird folgender Unterabsatz angefügt:
+In Artikel 37 wird folgender Absatz angefügt:
 
 «Die Schweiz beteiligt sich in vollem Umfang am Verwaltungsrat und hat dort die
 gleichen Rechte und Pflichten wie EU-Mitgliedstaaten mit Ausnahme des Stimmrechts.»
@@ -897,8 +899,8 @@ e)
 In Artikel 59 wird folgender Absatz angefügt:
 
 «12. Die Schweiz leistet den in Absatz 1 Buchstabe b genannten finanziellen Beitrag auf der Grundlage folgender Formel:
-S (0,2/100) + S [1 – (a+b) 0,2/100] c/C
-Dabei ist:
+S (0,2/100) + S [1 – (a + b) 0,2/100] c/C
+Dabei sind:
 S = der Teil des Haushalts der Agentur, der nicht durch die in Absatz 1 Buchstaben c und d genannten Gebühren und Entgelte abgedeckt ist
 a = Zahl der assoziierten Staaten
 b = Zahl der EU-Mitgliedstaaten
@@ -907,7 +909,7 @@ C = Gesamtbeitrag der EU-Mitgliedstaaten und der assoziierten Staaten zum
 ICAO-Haushalt.»
 f)
 
-In Artikel 61 wird folgender Unterabsatz angefügt:
+In Artikel 61 wird folgender Absatz angefügt:
 
 «Die Bestimmungen für die Finanzkontrolle in der Schweiz im Hinblick auf die
 Teilnehmer an den Aktivitäten der Agentur durch die Gemeinschaft sind in Anhang B zu diesem Anhang niedergelegt.»
@@ -924,6 +926,8 @@ Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und
 Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und
 Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben ausgedehnt11:
 Luftfahrzeug – [HB-IMY, HB-IWY] – Muster Gulfstream G-IV
+Luftfahrzeug – [HB-IMJ, HB-IVZ, HB-JES] – Muster Gulfstream G-V
+Luftfahrzeug – [HB-ZDF] – Muster MD900.
 
 ABl. L 243 vom 27.9.2003, S. 6.
 
@@ -931,124 +935,129 @@ Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
-Luftfahrzeug – [HB-IMJ, HB-IVZ, HB-JES] – Muster Gulfstream G-V
-Luftfahrzeug – [HB-ZCW, HB-ZDF] – Muster MD900
 Nr. 1178/2011
 Verordnung der Kommission vom 3. November 2011 zur Festlegung technischer
 Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in
-der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäisches
-Parlaments und des Rates (Abl. Nr. L 311 vom 25.11.2011, S. 1), geändert durch:
+der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen
+Parlaments und des Rates (ABl. L 311 vom 25.11.2011, S. 1), geändert durch:
 –
 
-Verordnung (EU) Nr. 290/2012 der Kommission (Abl. Nr. L 100 vom
-5.4.2012, S. 1),
-
-–
-
-Verordnung (EU) Nr. 70/2014 der Kommission (Abl. Nr. L 23 vom
-28.1.2014, S. 25),
+Verordnung (EU) Nr. 290/2012 der Kommission (ABl. L 100 vom 5.4.2012,
+S. 1);
 
 –
 
-Verordnung (EU) Nr. 245/2014 der Kommission (Abl. Nr. L 74 vom
-14.3.2014, S. 33),
+Verordnung (EU) Nr. 70/2014 der Kommission (ABl. L 23 vom 28.1.2014,
+S. 25);
 
 –
 
-Verordnung (EU) 2015/445 der Kommission (Abl. Nr. L 74 vom 18.3.2015,
-S. 1),
+Verordnung (EU) Nr. 245/2014 der Kommission (ABl. L 74 vom 14.3.2014,
+S. 33);
 
 –
 
-Verordnung (EU) 2016/539 der Kommission (Abl. Nr. L 91 vom 7.4.2016,
+Verordnung (EU) 2015/445 der Kommission (ABl. L 74 vom 18.3.2015,
+S. 1);
+
+–
+
+Verordnung (EU) 2016/539 der Kommission (ABl. L 91 vom 7.4.2016,
 S. 1).
 
 Nr. 3922/91
 Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
-Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt (Art. 1–3, Art. 4
-Abs. 2, 5–11 und 13) (Abl. Nr. L 373 vom 31.12.1991, S. 4), geändert durch:
+Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt (ABl. L 373 vom
+31.12.1991, S. 4) (Art. 1–3, Art. 4 Abs. 2, 5–11 und 13), geändert durch:
 –
 
-Verordnung (EG) Nr. 1899/2006 (Abl. Nr. L 377 vom 27.12.2006, S. 1),
-
-–
-
-Verordnung (EG) Nr. 1900/2006 (Abl. Nr. L 377 vom 27.12.2006, S. 176),
+Verordnung (EG) Nr. 1899/2006 (ABl. L 377 vom 27.12.2006, S. 1);
 
 –
 
-Verordnung (EG) Nr. 8/2008 der Kommission (Abl. Nr. L 10 vom
-12.1.2008, S. 1),
+Verordnung (EG) Nr. 1900/2006 (ABl. L 377 vom 27.12.2006, S. 176);
 
 –
 
-Verordnung (EG) Nr. 859/2008 der Kommission (Abl. Nr. L 254 vom
+Verordnung (EG) Nr. 8/2008 der Kommission (ABl. L 10 vom 12.1.2008,
+S. 1);
+
+–
+
+Verordnung (EG) Nr. 859/2008 der Kommission (ABl. L 254 vom
 20.9.2008, S. 1).
 
 Nr. 996/2010
 Verordnung des Europäischen Parlaments und des Rates vom 20. Oktober 2010 über
 die Untersuchung und Verhütung von Unfällen und Störungen in der Zivilluftfahrt
-und zur Aufhebung der Richtlinie 94/56/EG (Abl. Nr. L 295 vom 12.11.2010,
-S. 35), geändert durch:
+und zur Aufhebung der Richtlinie 94/56/EG (ABl. L 295 vom 12.11.2010, S. 35),
+geändert durch:
 –
 
-Verordnung (EG) Nr. 376/2014 des Europäischen Parlaments und des Rates
-(Abl. Nr. L 122 vom 24.4.2014, S. 18).
+Verordnung (EU) Nr. 376/2014 (ABl. L 122 vom 24.4.2014, S. 18).
 
 Nr. 104/2004
 Verordnung der Kommission vom 22. Januar 2004 zur Festlegung von Vorschriften
 für Organisation und Besetzung der Beschwerdekammer der Europäischen Agentur
-für Flugsicherheit (Abl. Nr. L 16 vom 23.1.2004, S. 20)
-
+für Flugsicherheit (ABl. L 16 vom 23.1.2004, S. 20)
+Nr. 2111/2005
+Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005
+über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen
+die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, sowie über die
 21
 
 0.748.127.192.68
 
 Luftfahrt
 
-Nr. 2111/2005
-Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005
-über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen
-die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, sowie über die
-Unterrichtung von Fluggästen über die Identität des ausführenden Luftfahrtunternehmens und zur Aufhebung des Artikels 9 der Richtlinie 2004/36/EG (Abl. Nr.
-L 344 vom 27.12.2005, S. 15)
+Unterrichtung von Fluggästen über die Identität des ausführenden Luftfahrtunternehmens und zur Aufhebung des Artikels 9 der Richtlinie 2004/36/EG (ABl. L 344
+vom 27.12.2005, S. 15).
 Nr. 473/2006
 Verordnung der Kommission vom 22. März 2006 zur Festlegung der Durchführungsbestimmungen bezüglich der in Kapitel II der Verordnung (EG) Nr. 2111/2005
 des Europäischen Parlaments und des Rates genannten gemeinschaftlichen Liste der
 Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung
-ergangen ist (Abl. Nr. L 84 vom 23.3.2006, S. 8)
+ergangen ist (ABl. L 84 vom 23.3.2006, S. 8)
 Nr. 474/2006
 Verordnung der Kommission vom 22. März 2006 zur Erstellung der in Kapitel II der
-Verordnung (EG) Nr. 2111/2005 des Europäischen Parlaments und des Rates genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist (Abl. Nr. L 84 vom 23.3.2006,
-S. 14), zuletzt geändert durch:
+Verordnung (EG) Nr. 2111/2005 des Europäischen Parlaments und des Rates genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist (ABl. L 84 vom 23.3.2006, S. 14),
+zuletzt geändert durch:
 –
 
-Durchführungsverordnung (EU) 2017/830 der Kommission (Abl. Nr. L 124
-vom 17.5.2017, S. 3)12.
+Durchführungsverordnung (EU) 2018/871 der Kommission (ABl. L 152
+vom 15.6.2018, S. 5)12.
 
 Nr. 1332/2011
 Verordnung der Kommission vom 16. Dezember 2011 zur Festlegung gemeinsamer
 Anforderungen für die Nutzung des Luftraums und gemeinsamer Betriebsverfahren
-für bordseitige Kollisionswarnsysteme (Abl. Nr. L 336 vom 20.12.2011, S. 20),
-geändert durch:
+für bordseitige Kollisionswarnsysteme (ABl. L 336 vom 20.12.2011, S. 20), geändert durch:
 –
 
-Durchführungsverordnung (EU) 2016/583 der Kommission (Abl. Nr. L 101
-vom 16.4.2016, S. 7).
+Verordnung (EU) 2016/583 der Kommission (ABl. L 101 vom 16.4.2016,
+S. 7).
 
 Nr. 646/2012
 Durchführungsverordnung der Kommission vom 16. Juli 2012 mit Bestimmungen
 über Geldbussen und Zwangsgelder gemäss der Verordnung (EG) Nr. 216/2008 des
-Europäischen Parlaments und des Rates (Abl. Nr. L 187 vom 17.7.2012, S. 29)
+Europäischen Parlaments und des Rates (ABl. L 187 vom 17.7.2012, S. 29)
 Nr. 748/2012
 Verordnung der Kommission vom 3. August 2012 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen
 für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für
-die Zulassung von Entwicklungs- und Herstellungsbetrieben (Abl. Nr. L 224 vom
+die Zulassung von Entwicklungs- und Herstellungsbetrieben (ABl. L 224 vom
 21.8.2012, S. 1), geändert durch:
 
 12
 
 22
+
+–
+
+Verordnung (EU) Nr. 7/2013 der Kommission (ABl. L 4 vom 9.1.2013,
+S. 36);
+
+–
+
+Verordnung (EU) Nr. 69/2014 der Kommission (ABl. L 23 vom 28.1.2014,
+S. 12);
 
 Die Verordnung findet in der Schweiz Anwendung, solange sie in der EU in Kraft ist.
 
@@ -1058,137 +1067,134 @@ Luftverkehr. Abk. mit der EG
 
 –
 
-Verordnung (EU) Nr. 7/2013 der Kommission (Abl. Nr. L 4 vom 9.1.2013,
-S. 36),
+Verordnung (EU) 2015/1039 der Kommission (ABl. L 167 vom 1.7.2015,
+S. 1);
 
 –
 
-Verordnung (EU) Nr. 69/2014 der Kommission (Abl. Nr. L 23 vom
-28.1.2014, S. 12),
-
-–
-
-Verordnung (EU) 2015/1039 der Kommission (Abl. Nr. L 167 vom
-1.7.2015, S. 1),
-
-–
-
-Verordnung (EU) 2016/5 der Kommission, (Abl. Nr. L 3 vom 6.1.2016,
-S. 3).
+Verordnung (EU) 2016/5 der Kommission (ABl. L 3 vom 6.1.2016, S. 3).
 
 Nr. 965/2012
 Verordnung der Kommission vom 5. Oktober 2012 zur Festlegung technischer
-Vorschriften und von Verwaltungsverfahren in Bezug auf dem Flugbetrieb gemäss
-der Verordnung (EG) Nr. 216/2008 des Europäisches Parlaments und des Rates
-(Abl. Nr. L 296 vom 25.10.2012, S. 1), geändert durch:
+Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in
+der Zivilluftfahrt gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen
+Parlaments und des Rates (ABl. L 296 vom 25.10.2012, S. 1), geändert durch:
 –
 
-Verordnung (EU) Nr. 800/2013 der Kommission (Abl. Nr. L 227 vom
-24.8.2013, S. 1),
-
-–
-
-Verordnung (EU) Nr. 71/2014 der Kommission (Abl. Nr. L 23 vom
-28.1.2014, S. 27),
+Verordnung (EU) Nr. 800/2013 der Kommission (ABl. L 227 vom
+24.8.2013, S. 1);
 
 –
 
-Verordnung (EU) Nr. 83/2014 der Kommission (Abl. Nr. L 28 vom
-31.1.2014, S. 17),
+Verordnung (EU) Nr. 71/2014 der Kommission (ABl. L 23 vom 28.1.2014,
+S. 27);
 
 –
 
-Verordnung (EU) Nr. 379/2014 der Kommission (Abl. Nr. L 123 vom
-24.4.2014, S. 1),
+Verordnung (EU) Nr. 83/2014 der Kommission (ABl. L 28 vom 31.1.2014,
+S. 17);
 
 –
 
-Verordnung (EU) 2015/140 der Kommission (Abl. Nr. L 24 vom 30.1.2015,
-S. 5),
+Verordnung (EU) Nr. 379/2014 der Kommission (ABl. L 123 vom
+24.4.2014, S. 1);
 
 –
 
-Verordnung (EU) 2015/1329 der Kommission (Abl. Nr. L 206 vom
-1.8.2015, S. 21),
+Verordnung (EU) 2015/140 der Kommission (ABl. L 24 vom 30.1.2015,
+S. 5);
 
 –
 
-Verordnung (EU) 2015/640 der Kommission (Abl. Nr. L 106 vom
-24.4.2015, S. 18),
+Verordnung (EU) 2015/1329 der Kommission (ABl. L 206 vom 1.8.2015,
+S. 21);
 
 –
 
-Verordnung (EU) 2015/2338 der Kommission (Abl. Nr. L 330 vom
-16.12.2015, S. 1),
+Verordnung (EU) 2015/640 der Kommission (ABl. L 106 vom 24.4.2015,
+S. 18);
 
 –
 
-Verordnung (EU) 2016/1199 der Kommission (Abl. Nr. L 198 vom
-23.7.2016, S. 13),
+Verordnung (EU) 2015/2338 der Kommission (ABl. L 330 vom 16.12.2015,
+S. 1);
 
 –
 
-Verordnung (EU) 2017/363 der Kommission (Abl. Nr. L 55 vom 2.3.2017,
+Verordnung (EU) 2016/1199 der Kommission (ABl. L 198 vom 23.7.2016,
+S. 13);
+
+–
+
+Verordnung (EU) 2017/363 der Kommission (ABl. L 55 vom 2.3.2017,
+S. 1);
+
+–
+
+Verordnung (EU) 2018/394 der Kommission (ABl. L 71 vom 14.3.2018,
 S. 1).
 
 Nr. 2012/780
 Beschluss der Kommission vom 5. Dezember 2012 über Zugangsrechte für die
-gemäss Artikel 18 Absatz 5 der Verordnung des Europäischen Parlaments und des
-Rates über die Untersuchung und Verhütung von Unfällen und Störungen in der
-Zivilluftfahrt und zur Aufhebung der Richtlinie 94/56/EG eingerichtete zentrale
-Europäische Datenbank für Sicherheitsempfehlungen und Antworten auf Sicherheitsempfehlungen (Abl. Nr. L 342 vom 14.12.2012, S. 46)
+gemäss Artikel 18 Absatz 5 der Verordnung (EU) Nr. 996/2010 des Europäischen
+Parlaments und des Rates über die Untersuchung und Verhütung von Unfällen und
+Störungen in der Zivilluftfahrt und zur Aufhebung der Richtlinie 94/56/EG eingerichtete zentrale europäische Datenbank für Sicherheitsempfehlungen und Antworten auf Sicherheitsempfehlungen (ABl. L 342 vom 14.12.2012, S. 46).
+Nr. 628/2013
+Durchführungsverordnung der Kommission vom 28. Juni 2013 über die Arbeitsweise der Europäischen Agentur für Flugsicherheit bei Inspektionen zur Kontrolle der
 23
 
 0.748.127.192.68
 
 Luftfahrt
 
-Nr. 628/2013
-Durchführungsverordnung der Kommission vom 28. Juni 2013 über die Arbeitsweise der Europäischen Agentur für Flugsicherheit bei Inspektionen zur Kontrolle der
-Normung und für die Überwachung der Anwendung der Bestimmungen der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 736/2006 der Kommission (Abl. Nr. L 179 vom
+Normung und für die Überwachung der Anwendung der Bestimmung der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 736/2006 der Kommission (ABl. L 179 vom
 29.6.2013, S. 46)
 Nr. 139/2014
-Verordnung der Kommission vom 12. Februar 2014 zur Festlegung der Anforderungen und Verwaltungsverfahren in Bezug auf Flugplätze gemäss der Verordnung
-(EG) Nr. 216/2008 des Europäisches Parlaments und des Rates (Abl. Nr. L 44 vom
-14.2.2014, S. 1), geändert durch:
+Verordnung der Kommission vom 12. Februar 2014 zur Festlegung technischer
+Vorschriften und von Verwaltungsverfahren in Bezug auf Flugplätze gemäss der
+Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates (ABl.
+L 44 vom 14.2.2014, S. 1), geändert durch:
 –
 
-Verordnung (EU) 2017/161 der Kommission (Abl. Nr. L 27 vom 1.2.2017,
-S. 99).
+Verordnung (EU) 2017/161 der Kommission (ABl. L 27 vom 1.2.2017,
+S. 99);
+
+–
+
+Verordnung (EU) 2018/401 der Kommission (ABl. L 72 vom 15.3.2018,
+S. 17).
 
 Nr. 319/2014
 Verordnung der Kommission vom 27. März 2014 über die von der Europäischen
 Agentur für Flugsicherheit erhobenen Gebühren und Entgelte und zur Aufhebung
-der Verordnung (EG) Nr. 593/2007 (Abl. Nr. L 93 vom 28.3.2014, S. 58)
+der Verordnung (EG) Nr. 593/2007 (ABl. L 93 vom 28.3.2014, S. 58)
 Nr. 376/2014
 Verordnung des Europäischen Parlaments und des Rates vom 3. April 2014 über die
 Meldung, Analyse und Weiterverfolgung von Ereignissen in der Zivilluftfahrt, zur
 Änderung der Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des
 Rates und zur Aufhebung der Richtlinie 2003/42/EG des Europäischen Parlaments
 und des Rates und der Verordnungen (EG) Nr. 1321/2007 und (EG) Nr. 1330/2007
-(Abl. Nr. L 122 vom 24.4.2014, S. 18).
+der Kommission (ABl. L 122 vom 24.4.2014, S. 18)
 Nr. 452/2014
-Verordnung der Kommission vom 29. April 2014 zur Festlegung von technischen
-Vorschriften und Verwaltungsverfahren für den Flugbetrieb von Drittlandsbetreibern
-gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des
-Rates (Abl. Nr. L 133 vom 6.5.2014, S. 12)., geändert durch:
+Verordnung der Kommission vom 29. April 2014 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren für den Flugbetrieb von Drittlandsbetreibern gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und
+des Rates (ABl. L 133 vom 6.5.2014, S. 12), geändert durch:
 –
 
-Verordnung (EU) 2016/1158 der Kommission (Abl. Nr. L 192 vom
-16.7.2016, S. 21).
+Verordnung (EU) 2016/1158 der Kommission (ABl. L 192 vom 16.7.2016,
+S. 21).
 
 Nr. 1321/2014
 Verordnung der Kommission vom 26. November 2014 über die Aufrechterhaltung
-der Lufttüchtigkeit von Luftfahrtzeugen und Luftfahrttechnischen Erzeugnissen,
+der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
 Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen
-und Personen, die diese Tätigkeiten ausführen (Abl. Nr. L 362 vom 17.12.2014,
-S. 1), geändert durch:
+und Personen, die diese Tätigkeiten ausführen (ABl. L 362 vom 17.12.2014, S. 1),
+geändert durch:
 –
 
 24
 
-Verordnung (EU) 2015/1088 der Kommission (Abl. Nr. L 176 vom
-7.7.2015, S. 4),
+Verordnung (EU) 2015/1088 der Kommission (ABl. L 176 vom 7.7.2015,
+S. 4);
 
 Luftverkehr. Abk. mit der EG
 
@@ -1196,41 +1202,40 @@ Luftverkehr. Abk. mit der EG
 
 –
 
-Verordnung (EU) 2015/1536 der Kommission (Abl. Nr. L 241 vom
-17.9.2015, S. 16),
+Verordnung (EU) 2015/1536 der Kommission (ABl. L 241 vom 17.9.2015,
+S. 16);
 
 –
 
-Verordnung (EU) 2017/334 der Kommission (Abl. Nr. L 50 vom 28.2.2017,
+Verordnung (EU) 2017/334 der Kommission (ABl. L 50 vom 28.2.2017,
 S. 13).
 
 Nr. 2015/340
 Verordnung der Kommission vom 20. Februar 2015 zur Festlegung technischer
 Vorschriften und von Verwaltungsverfahren in Bezug auf Lizenzen und Bescheinigungen von Fluglotsen gemäss der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, zur Änderung der Durchführungsverordnung (EU)
 Nr. 923/2012 der Kommission und zur Aufhebung der Verordnung (EU)
-Nr. 805/2011 der Kommission (Abl. Nr. L 63 vom 6.3.2015, S. 1).
+Nr. 805/2011 der Kommission (ABl. L 63 vom 6.3.2015, S. 1)
 Nr. 2015/640
 Verordnung der Kommission vom 23. April 2015 über zusätzliche Anforderungen
-an die Lufttüchtigkeit für bestimmte Betriebsarten und zur Änderung der Verordnung (EU) Nr. 965/2012 (Abl. Nr. L 106 vom 24.4.2015, S. 18).
+an die Lufttüchtigkeit für bestimmte Betriebsarten und zur Änderung der Verordnung (EU) Nr. 965/2012 (ABl. L 106 vom 24.4.2015, S. 18), geändert durch:
+–
+
+Verordnung (EU) 2018/394 der Kommission (ABl. L 71 vom 14.3.2018,
+S. 1).
+
 Nr. 2015/1018
 Durchführungsverordnung der Kommission vom 29. Juni 2015 zur Festlegung einer
 Liste zur Einstufung von Ereignissen in der Zivilluftfahrt, die gemäss der Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates meldepflichtig
-sind (Abl. Nr. L 163 vom 30.6.2015, S. 1).
+sind (ABl. L 163 vom 30.6.2015, S. 1)
 Nr. 2016/2357
 Beschluss der Kommission vom 19. Dezember 2016 über die nicht wirksame Einhaltung der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des
 Rates und ihrer Durchführungsvorschriften in Bezug auf die Urkunden, die von der
-Hellenic Aviation Training Academy (HATA) ausgestellt wurden, und die Teil-66Lizenzen, die auf der Grundlage dieser Urkunden erteilt wurden (Abl. Nr. L 348
-vom 21.12.2016, S. 72).
-
-4. Luftsicherheit
-Nr. 300/2008
-Verordnung des Europäischen Parlaments und des Rates vom 11. März 2008 über
-gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur Aufhebung
-der Verordnung (EG) Nr. 2320/2002 (Abl. Nr. L 97 vom 9.4.2008, S. 72)
-Nr. 272/2009
-Verordnung der Kommission vom 2. April 2009 zur Ergänzung der im Anhang der
-Verordnung (EG) Nr. 300/2008 des Europäischen Parlaments und des Rates festgelegten gemeinsamen Grundstandards für die Sicherheit der Zivilluftfahrt (Abl. Nr.
-L 91 vom 3.4.2009, S. 7), zuletzt geändert durch:
+Hellenic Aviation Training Academy (HATA) ausgestellt wurden, und die Teil-66Lizenzen, die auf der Grundlage dieser Urkunden erteilt wurden (ABl. L 348 vom
+21.12.2016, S. 72)
+Nr. 2018/395
+Verordnung der Kommission vom 13. März 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Ballonen gemäss der Verordnung (EG)
+Nr. 216/2008 des Europäischen Parlaments und des Rates (ABl. L 71 vom
+14.3.2018, S. 10)
 
 25
 
@@ -1238,110 +1243,134 @@ L 91 vom 3.4.2009, S. 7), zuletzt geändert durch:
 
 Luftfahrt
 
+4. Luftsicherheit
+Nr. 300/2008
+Verordnung des Europäischen Parlaments und des Rates vom 11. März 2008 über
+gemeinsame Vorschriften für die Sicherheit in der Zivilluftfahrt und zur Aufhebung
+der Verordnung (EG) Nr. 2320/2002 (ABl. L 97 vom 9.4.2008, S. 72)
+Nr. 272/2009
+Verordnung der Kommission vom 2. April 2009 zur Ergänzung der im Anhang der
+Verordnung (EG) Nr. 300/2008 des Europäischen Parlaments und des Rates festgelegten gemeinsamen Grundstandards für die Sicherheit der Zivilluftfahrt (ABl. L 91
+vom 3.4.2009, S. 7), geändert durch:
 –
 
-Verordnung (EU) Nr. 297/2010 der Kommission (Abl. Nr. L 90 vom
-10.4.2010, S. 1),
+Verordnung (EU) Nr. 297/2010 der Kommission (ABl. L 90 vom 10.4.2010,
+S. 1);
 
 –
 
-Verordnung (EU) Nr. 720/2011 der Kommission (Abl. Nr. L 193 vom
-23.7.2011, S. 19),
+Verordnung (EU) Nr. 720/2011 der Kommission (ABl. L 193 vom
+23.7.2011, S. 19);
 
 –
 
-Verordnung (EU) Nr. 1141/2011 der Kommission (Abl. Nr. L 293 vom
-11.11.2011, S. 22),
+Verordnung (EU) Nr. 1141/2011 der Kommission (ABl. L 293 vom
+11.11.2011, S. 22);
 
 –
 
-Verordnung (EU) Nr. 245/2013 der Kommission (Abl. Nr. L 77 vom
-20.3.2013, S. 5).
+Verordnung (EU) Nr. 245/2013 der Kommission (ABl. L 77 vom 20.3.2013,
+S. 5).
 
 Nr. 1254/2009
-Verordnung (EU) der Kommission vom 18. Dezember 2009 zur Festlegung der
-Bedingungen, unter denen die Mitgliedstaaten von den gemeinsamen Grundnormen
-für die Luftsicherheit in der Zivilluftfahrt abweichen und alternative Sicherheitsmassnahmen treffen können (Abl. Nr. L 338 vom 19.12.2009, S. 17), geändert
-durch:
+Verordnung der Kommission vom 18. Dezember 2009 zur Festlegung der Bedingungen, unter denen die Mitgliedstaaten von den gemeinsamen Grundnormen für die
+Luftsicherheit in der Zivilluftfahrt abweichen und alternative Sicherheitsmassnahmen treffen können (ABl. L 338 vom 19.12.2009, S. 17), geändert durch:
 –
 
-Verordnung (EU) 2016/2096 der Kommission (Abl. Nr. L 326 vom
-1.12.2016, S. 7).
+Verordnung (EU) 2016/2096 der Kommission (ABl. L 326 vom 1.12.2016,
+S. 7).
 
 Nr. 18/2010
-Verordnung (EU) der Kommission vom 8. Januar 2010 zur Änderung der Verordnung (EG) Nr. 300/2008 des Europäischen Parlaments und des Rates in Bezug auf
-Spezifikationen für nationale Qualitätskontrollprogramme im Bereich der Luftsicherheit in der Zivilluftfahrt (Abl. Nr. L 7 vom 12.1.2010, S. 3)
+Verordnung der Kommission vom 8. Januar 2010 zur Änderung der Verordnung
+(EG) Nr. 300/2008 des Europäischen Parlaments und des Rates in Bezug auf Spezifikationen für nationale Qualitätskontrollprogramme im Bereich der Luftsicherheit
+in der Zivilluftfahrt (ABl. L 7 vom 12.1.2010, S. 3)
 Nr. 72/2010
-Verordnung (EU) der Kommission vom 26. Januar 2010 zur Festlegung von Verfahren für die Durchführung von Luftsicherheitsinspektionen der Kommission (Abl. Nr.
-L 23 vom 27.1.2010, S. 1), geändert durch:
+Verordnung der Kommission vom 26. Januar 2010 zur Festlegung von Verfahren für
+die Durchführung von Luftsicherheitsinspektionen der Kommission (ABl. L 23 vom
+27.1.2010, S. 1), geändert durch:
 –
 
-Durchführungsverordnung (EU) 2016/472 der Kommission (Abl. Nr. L 85
+26
+
+Durchführungsverordnung (EU) Nr. 2016/472 der Kommission (ABl. L 85
 vom 1.4.2016, S. 28).
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
 
 Nr. 2015/1998
 Durchführungsverordnung der Kommission vom 5. November 2015 zur Festlegung
 detaillierter Massnahmen für die Durchführung der gemeinsamen Grundstandards
-für die Luftsicherheit (Abl. Nr. L 299 vom 14.11.2015, S. 1), geändert durch:
+für die Luftsicherheit (ABl. L 299 vom 14.11.2015, S. 1), geändert durch:
 –
 
-Durchführungsverordnung (EU) 2015/2426 der Kommission (Abl. Nr. L 334
-vom 22.12.2015, S. 5),
+Durchführungsverordnung (EU) Nr. 2015/2426 der Kommission (ABl.
+L 334 vom 22.12.2015, S. 5);
 
 –
 
-Durchführungsverordnung (EU) 2017/815 der Kommission (Abl. Nr. L 122
-vom 13.5.2017, S. 1).
+Durchführungsverordnung (EU) Nr. 2017/815 der Kommission (ABl. L 122
+vom 13.5.2017, S. 1);
 
-Nr. K(2015) 8005
+–
+
+Durchführungsverordnung (EU) 2018/55 der Kommission (ABl. L 10 vom
+13.1.2018, S. 5).
+
+Nr. C(2015) 8005
 Durchführungsbeschluss der Kommission vom 16. November 2015 zur Festlegung
-von detaillierter Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der
-Verordnung (EG) Nr. 300/2008 (nicht publiziert im Abl.), geändert durch:
-26
+von detaillierten Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der
+Verordnung (EG) Nr. 300/2008, geändert durch:
+–
 
-Luftverkehr. Abk. mit der EG
+Durchführungsbeschluss C(2017) 3030 der Kommission;
 
 –
 
-0.748.127.192.68
-
-Durchführungsbeschluss C(2017) 3030 der Kommission (nicht publiziert im
-Abl.).
+Durchführungsbeschluss C(2018) 4857 der Kommission.
 
 5. Flugverkehrsmanagement (ATM)
 Nr. 549/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 zur
-Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums («Rahmenverordnung») (Abl. Nr. L 96 vom 31.3.2004, S. 1), geändert durch:
+Festlegung des Rahmens für die Schaffung eines einheitlichen europäischen Luftraums («Rahmenverordnung») (ABl. L 96 vom 31.3.2004, S. 1), geändert durch:
 –
 
-Verordnung (EG) Nr. 1070/2009 (Abl. Nr. L 300 vom 14.11.2009, S. 34).
+Verordnung (EG) Nr. 1070/2009 (ABl. L 300 vom 14.11.2009, S. 34).
 
 Die Kommission verfügt in der Schweiz über die Zuständigkeiten, die ihr gemäss
 den Artikeln 6, 8, 10, 11 und 12 übertragen sind.
 Artikel 10 wird wie folgt geändert:
-In Absatz 2 werden die Wörter «auf Gemeinschaftsebene» ersetzt durch «auf Gemeinschaftsebene, unter Einbeziehung der Schweiz».
-Unbeschadet der horizontalen Anpassung gemäss dem zweiten Spiegelstrich des
+In Absatz 2 werden die Wörter «auf Gemeinschaftsebene» ersetzt durch die Wörter
+«auf Gemeinschaftsebene, unter Einbeziehung der Schweiz».
+Unbeschadet der horizontalen Anpassung gemäss dem zweiten Gedankenstrich des
 Anhangs zum Abkommen zwischen der Europäischen Gemeinschaft und der
-Schweizerischen Eidgenossenschaft über den Luftverkehr gelten die Verweise auf
-die «Mitgliedstaaten» in Artikel 5 der Verordnung (EG) Nr. 549/2004 oder in den
-Bestimmungen des Beschlusses 1999/468/EG, auf die in diesem Artikel Bezug
+Schweizerischen Eidgenossenschaft über den Luftverkehr gelten die Bezugnahmen
+auf die «Mitgliedstaaten» in Artikel 5 der Verordnung (EG) Nr. 549/2004 oder in
+den Bestimmungen des Beschlusses 1999/468/EG, auf die in diesem Artikel Bezug
 genommen wird, nicht für die Schweiz.
+Nr. 550/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum
-(«Flugsicherungsdienste-Verordnung») (Abl. Nr. L 96 vom 31.3.2004, S. 10), geändert durch:
+(«Flugsicherungsdienste-Verordnung»), geändert durch:
+27
+
+0.748.127.192.68
 –
 
-Verordnung (EG) Nr. 1070/2009 (Abl. Nr. L 300 vom 14.11.2009, S. 34).
+Luftfahrt
+
+Verordnung (EG) Nr. 1070/2009 (ABl. L 300 vom 14.11.2009, S. 34).
 
 Die Kommission verfügt gegenüber der Schweiz über die Zuständigkeiten, die ihr
 gemäss den Artikeln 9a, 9b, 15, 15a, 16 und 17 übertragen sind.
-Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgenden
+Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit folgenden
 Anpassungen zu verstehen:
 a)
 
 Artikel 3 wird wie folgt geändert:
 
-In Absatz 2 werden nach den Wörtern «der Gemeinschaft» die Wörter «und in der
+In Absatz 2 werden nach den Wörtern «der Gemeinschaft» die Wörter «und der
 Schweiz» eingefügt.
 b)
 
@@ -1353,47 +1382,46 @@ c)
 
 Artikel 8 wird wie folgt geändert:
 
-In Absatz 1 werden nach den Wörtern «der Gemeinschaft» die Wörter «und in der
-Schweiz» eingefügt.
+In Absatz 1 werden nach den Wörtern «in der Gemeinschaft» die Wörter «oder in
+der Schweiz» eingefügt.
 d)
 
 Artikel 10 wird wie folgt geändert:
-27
 
-0.748.127.192.68
-
-Luftfahrt
-
-In Absatz 1 werden nach den Wörtern «der Gemeinschaft» die Wörter «und in der
-Schweiz» eingefügt.
+In Absatz 1 werden nach den Wörtern «in der Gemeinschaft» die Wörter «oder in
+der Schweiz» eingefügt.
 e)
 
 Artikel 16 Absatz 3 erhält folgende Fassung:
 
 «3. Die Kommission richtet ihre Entscheidung an die Mitgliedstaaten und unterrichtet den Dienstleister hiervon, soweit er rechtlich betroffen ist.»
+Nr. 551/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Ordnung und Nutzung des Luftraums im einheitlichen europäischen Luftraum
-(«Luftraum-Verordnung») (Abl. Nr. L 96 vom 31.3.2004, S. 20), geändert durch:
+(«Luftraum-Verordnung») (ABl. L 96 vom 31.3.2004, S. 20), geändert durch:
 –
 
-Verordnung (EG) Nr. 1070/2009 (Abl. Nr. L 300 vom 14.11.2009, S. 34).
+Verordnung (EG) Nr. 1070/2009 (ABl. L 300 vom 14.11.2009, S. 34).
 
 Die Kommission verfügt in der Schweiz über die Zuständigkeiten, die ihr gemäss
-den Artikeln 3a, 6 und 106 übertragen sind.
+den Artikeln 3a, 6 und 10 übertragen sind.
 Nr. 552/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
-die Interoperabilität des europäischen Flugverkehrsmanagementnetzes («Interoperabilitäts-Verordnung») (Abl. Nr. L 96 vom 31.3.2004, S. 26), geändert durch:
-–
-
-Verordnung (EG) Nr. 1070/2009 (Abl. Nr. L 300 vom 14.11.2009, S. 34).
-
+die Interoperabilität des europäischen Flugverkehrsmanagementnetzes («Interoperabilitäts-Verordnung») (ABl. L 96 vom 31.3.2004, S. 26), geändert durch:
+– Verordnung (EG) Nr. 1070/2009 (ABl. L 300 vom 14.11.2009, S. 34).
 Die Kommission verfügt in der Schweiz über die Zuständigkeiten, die ihr gemäss
 Artikel 4, Artikel 7 und Artikel 10 Absatz 3 übertragen sind.
-Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgenden
+Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit folgenden
 Anpassungen zu verstehen:
 a)
 
+28
+
 Artikel 5 wird wie folgt geändert:
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
 
 In Absatz 2 werden nach den Wörtern «in der Gemeinschaft» die Wörter «oder in
 der Schweiz» eingefügt.
@@ -1407,82 +1435,57 @@ c)
 
 Anhang III wird wie folgt geändert:
 
-In Abschnitt 3, zweiter und letzter Spiegelstrich, werden nach den Wörtern «in der
-Gemeinschaft» die Wörter «oder in der Schweiz» eingefügt.
+In Abschnitt 3, zweiter und letzter Gedankenstrich, werden nach den Wörtern «in
+der Gemeinschaft» die Wörter «oder in der Schweiz» eingefügt.
 Nr. 2150/2005
 Verordnung der Kommission vom 23. Dezember 2005 über gemeinsame Regeln für
-die flexible Luftraumnutzung (Abl. Nr. L 342 vom 24.12.2005, S. 20)
+die flexible Luftraumnutzung (ABl. L 342 vom 24.12.2005, S. 20)
 Nr. 1033/2006
 Verordnung der Kommission vom 4. Juli 2006 zur Festlegung der Anforderungen zu
 den Verfahren für Flugpläne bei der Flugvorbereitung im Rahmen des einheitlichen
-europäischen Luftraums (Abl. Nr. L 186 vom 7.7.2006, S. 46), geändert durch:
+europäischen Luftraums (ABl. L 186 vom 7.7.2006, S. 46), geändert durch:
 –
 
-28
-
-Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (Abl. Nr.
-L 281 vom 13.10.2012, S. 1),
-
-Luftverkehr. Abk. mit der EG
-
-0.748.127.192.68
+Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (ABl. L 281
+vom 13.10.2012, S. 1);
 
 –
 
-Durchführungsverordnung (EU) Nr. 428/2013 der Kommission (Abl. Nr.
-L 127 vom 9.5.2013, S. 23),
+Durchführungsverordnung (EU) Nr. 428/2013 der Kommission (ABl. L 127
+vom 9.5.2013, S. 23);
 
 –
 
-Durchführungsverordnung (EU) 2016/2120 der Kommission (Abl. Nr. L 329
-vom 3.12.2016, S. 70).
+Durchführungsverordnung (EU) Nr. 2016/2120 der Kommission (ABl.
+L 329 vom 3.12.2016, S. 70);
+
+–
+
+Durchführungsverordnung (EU) 2018/139 der Kommission (ABl. L 25 vom
+30.1.2018, S. 4).
 
 Nr. 1032/2006
 Verordnung der Kommission vom 6. Juli 2006 zur Festlegung der Anforderungen an
 automatische Systeme zum Austausch von Flugdaten für die Benachrichtigung,
 Koordinierung und Übergabe von Flügen zwischen Flugverkehrskontrollstellen
-(Abl. Nr. L 186 vom 7.7.2006, S. 27), geändert durch:
+(ABl. L 186 vom 7.7.2006, S. 27), geändert durch:
 –
 
-Verordnung (EG) Nr. 30/2009 der Kommission (Abl. Nr. L 13 vom
-17.1.2009, S. 20).
+Verordnung (EG) Nr. 30/2009 der Kommission (ABl. L 13 vom 17.1.2009,
+S. 20).
 
 Nr. 219/2007
 Verordnung des Rates vom 27. Februar 2007 zur Gründung eines gemeinsamen
 Unternehmens zur Entwicklung des europäischen Flugverkehrsmanagementsystems
-der neuen Generation (SESAR) (Abl. Nr. L 64 vom 2.3.2007, S. 1), geändert durch:
+der neuen Generation (SESAR) (ABl. L 64 vom 2.3.2007, S. 1), geändert durch:
 –
 
-Verordnung (EG) Nr. 1361/2008 des Rates (Abl. Nr. L 352 vom 31.12.2008,
-S. 12),
+Verordnung (EG) Nr. 1361/2008 des Rates (ABl. L 352 vom 31.12.2008,
+S. 12);
 
 –
 
-Verordnung (EG) Nr. 721/2014 des Rates (Abl. Nr. L 192 vom 1.7.2014,
-S. 1).
-
-Nr. 633/2007
-Verordnung der Kommission vom 7. Juni 2007 zur Festlegung der Anforderungen
-an die Anwendung eines Flugnachrichten-Übertragungsprotokolls für die Benachrichtigung, Koordinierung und Übergabe von Flügen zwischen Flugverkehrskontrollstellen (Abl. Nr. L 146 vom 8.6.2007, S. 7), geändert durch:
-–
-
-Verordnung (EU) Nr. 283/2011 der Kommission (Abl. Nr. L 77 vom
-23.3.2011, S. 23).
-
-Nr. 2017/37313
-Durchführungsverordnung der Kommission vom 1. März 2017 zur Festlegung
-gemeinsamer Anforderungen an Flugverkehrsmanagementanbieter und Anbieter von
-Flugsicherungsdiensten sowie sonstiger Funktionen des Flugverkehrsmanagementnetzes und die Aufsicht hierüber sowie zur Aufhebung der Verordnung (EG)
-Nr. 482/2008, der Durchführungsverordnungen (EU) Nr. 1034/2011, (EU) Nr.
-1035/2011 und (EU) 2016/1377 und zur Änderung der Verordnung (EU) Nr.
-677/2011 (Abl. Nr. L 62 vom 8.3.2017, S. 1)
-13
-
-Die Verordnung (EU) 2017/373 gilt erst ab Januar 2020. Artikel 9 Absatz 2 gilt jedoch ab
-dem Zeitpunkt des Inkrafttretens der Verordnung (EU) 2017/373; in Bezug auf die Agentur gelten Artikel 4 Absätze 1, 2, 5, 6 und 8 sowie Artikel 5 ebenfalls ab dem Zeitpunkt
-des Inkrafttretens dieser Verordnung. In Bezug auf Anbieter von Datendiensten gilt Artikel 6 ab dem 1. Januar 2019 bzw. ab dem Zeitpunkt des Inkrafttretens der Verordnung
-(EU) 2017/373, wenn ein solcher Anbieter ein Zeugnis nach Artikel 6 beantragt oder dieses erteilt bekommt. In der Zwischenzeit gelten auch weiterhin die einschlägigen Artikel
-der Verordnung (EG) Nr. 482/2008.
+Verordnung (EU) Nr. 721/2014 des Rates (ABl. L 192 vom 1.7.2014, S. 1).
 
 29
 
@@ -1490,193 +1493,229 @@ der Verordnung (EG) Nr. 482/2008.
 
 Luftfahrt
 
+Nr. 633/2007
+Verordnung der Kommission vom 7. Juni 2007 zur Festlegung der Anforderungen
+an die Anwendung eines Flugnachrichten-Übertragungsprotokolls für die Benachrichtigung, Koordinierung und Übergabe von Flügen zwischen Flugverkehrskontrollstellen (ABl. L 146 vom 8.6.2007, S. 7), geändert durch:
+–
+
+Verordnung (EU) Nr. 283/2011 der Kommission (ABl. L 77 vom 23.3.2011,
+S. 23).
+
+Nr. 2017/37313
+Durchführungsverordnung der Kommission vom 1. März 2017 zur Festlegung
+gemeinsamer Anforderungen an Flugverkehrsmanagementanbieter und Anbieter von
+Flugsicherungsdiensten sowie sonstiger Funktionen des Flugverkehrsmanagementnetzes und die Aufsicht hierüber sowie zur Aufhebung der Verordnung (EG)
+Nr. 482/2008, der Durchführungsverordnungen (EU) Nr. 1034/2011, (EU)
+Nr. 1035/2011 und (EU) 2016/1377 und zur Änderung der Verordnung (EU)
+Nr. 677/2011 (ABl. L 62 vom 8.3.2017, S. 1)
 Nr. 29/2009
-Verordnung der Kommission vom 16. Januar 2009 Festlegung der Anforderungen
-an Datalink-Dienste im einheitlichen europäischen Luftraum (Abl. Nr. L 13 vom
+Verordnung der Kommission vom 16. Januar 2009 zur Festlegung der Anforderungen an Datalink-Dienste im einheitlichen europäischen Luftraum (ABl. L 13 vom
 17.1.2009, S. 3), geändert durch:
 –
 
-Durchführungsverordnung (EU) 2015/310 der Kommission (Abl. Nr. L 56
+Durchführungsverordnung (EU) Nr. 2015/310 der Kommission (ABl. L 56
 vom 27.2.2015, S. 30).
 
-Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgenden
-Anpassungen zu verstehen:
-«Schweiz UIR» wird im Annex I, Teil A eingefügt.
+Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit der folgenden Anpassung zu verstehen:
+In Anhang I Teil A wird «Switzerland UIR» hinzugefügt.
 Nr. 262/2009
 Verordnung der Kommission vom 30. März 2009 zur Festlegung der Anforderungen
-für die koordinierte Zuweisung und Nutzung von Modus-S-Abfragecodes im einheitlichen europäischen Luftraum (Abl. Nr. L 84 vom 31.3.2009, S. 20), geändert
-durch:
+für die koordinierte Zuweisung und Nutzung von Modus-S-Abfragecodes im einheitlichen europäischen Luftraum (ABl. L 84 vom 31.3.2009, S. 20), geändert durch:
 –
 
-Durchführungsverordnung (EU) 2016/2345 der Kommission (Abl. Nr. L 348
-vom 21.12.2016, S. 11).
-
-Nr. 73/2010
-Verordnung der Kommission vom 26. Januar 2010 zur Festlegung der qualitativen
-Anforderungen an Luftfahrtdaten und Luftfahrtinformationen für den einheitlichen
-europäischen Luftraum (Abl. Nr. L 23 vom 27.1.2010, S. 6), geändert durch:
-–
-
-Durchführungsverordnung (EU) 1029/2014 der Kommission (Abl. Nr. L 284
-vom 30.9.2014, S. 9).
-
-Nr. 255/2010
-Verordnung der Kommission vom 25. März 2010 zur Festlegung gemeinsamer
-Regeln für die Verkehrsflussregelung im Flugverkehr (Abl. Nr. L 80 vom 26.3.2010,
-S. 10), geändert durch:
-–
-
-Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (Abl. Nr.
-L 281 vom 13.10.2012, S. 1),
-
-–
-
-Durchführungsverordnung (EU) 2016/1006 der Kommission (Abl. Nr. L 165
-vom 23.6.2016, S. 8).
-
-Nr. K(2010) 5134
-Beschluss der Kommission vom 29. Juli 2010 über die Einsetzung eines Leistungsüberprüfungsgremiums für den einheitlichen europäischen Luftraum (nicht publiziert im Abl.)
-Nr. 176/2011
-Verordnung der Kommission vom 24. Februar 2011 über die vor Einrichtung und
-Änderung eines funktionalen Luftraumblocks bereitzustellenden Informationen
-(Abl. Nr. L 51 vom 25.2.2011, S. 2)
+13
 
 30
+
+Durchführungsverordnung (EU) Nr. 2016/2345 der Kommission (ABl.
+L 348 vom 21.12.2016, S. 11).
+
+Die Verordnung (EU) 2017/373 gilt erst ab Januar 2020. Artikel 9 Absatz 2 gilt jedoch ab
+dem Zeitpunkt des Inkrafttretens der Verordnung (EU) 2017/373; in Bezug auf die Agentur gelten Artikel 4 Absätze 1, 2, 5, 6 und 8 sowie Artikel 5 ebenfalls ab dem Zeitpunkt
+des Inkrafttretens dieser Verordnung. In Bezug auf Anbieter von Datendiensten gilt Artikel 6 ab dem 1. Januar 2019 bzw. ab dem Zeitpunkt des Inkrafttretens der Verordnung
+(EU) 2017/373, wenn ein solcher Anbieter ein Zeugnis nach Artikel 6 beantragt oder dieses erteilt bekommt. In der Zwischenzeit gelten auch weiterhin die einschlägigen Artikel
+der Verordnung (EG) Nr. 482/2008.
 
 Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
+Nr. 73/2010
+Verordnung der Kommission vom 26. Januar 2010 zur Festlegung der qualitativen
+Anforderungen an Luftfahrtdaten und Luftfahrtinformationen für den einheitlichen
+europäischen Luftraum (ABl. L 23 vom 27.1.2010, S. 6), geändert durch:
+–
+
+Durchführungsverordnung (EU) Nr. 1029/2014 der Kommission (ABl.
+L 284 vom 30.9.2014, S. 9).
+
+Nr. 255/2010
+Verordnung der Kommission vom 25. März 2010 zur Festlegung gemeinsamer
+Regeln für die Verkehrsflussregelung im Flugverkehr (ABl. L 80 vom 26.3.2010,
+S. 10), geändert durch:
+–
+
+Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (ABl. L 281
+vom 13.10.2012, S. 1);
+
+–
+
+Durchführungsverordnung (EU) Nr. 2016/1006 der Kommission (ABl.
+L 165 vom 23.6.2016, S. 8);
+
+–
+
+Durchführungsverordnung (EU) 2017/2159 der Kommission (ABl. L 304
+vom 21.11.2017, S. 45).
+
+Nr. K(2010) 5134
+Beschluss der Kommission vom 29. Juli 2010 über die Einsetzung eines Leistungsüberprüfungsgremiums für den einheitlichen europäischen Luftraum
+Nr. 176/2011
+Verordnung der Kommission vom 24. Februar 2011 über die vor Einrichtung und
+Änderung eines funktionalen Luftraumblocks bereitzustellenden Informationen
+(ABl. L 51 vom 25.2.2011, S. 2)
 Nr. 677/2011
 Verordnung der Kommission vom 7. Juli 2011 zur Festlegung von Durchführungsbestimmungen für die Funktionen des Flugverkehrsmanagementnetzes und zur
-Änderung der Verordnung (EU) Nr. 691/2010 (Abl. Nr. L 185 vom 15.7.2011, S. 1),
+Änderung der Verordnung (EU) Nr. 691/2010 (ABl. L 185 vom 15.7.2011, S. 1),
 geändert durch:
 –
 
-Durchführungsverordnung (EU) 970/2014 der Kommission (Abl. Nr. L 272
-vom 13.9.2014, S. 11).
+Durchführungsverordnung (EU) Nr. 970/2014 der Kommission (ABl. L 272
+vom 13.9.2014, S. 11);
 
 –
 
-Durchführungsverordnung (EU) 2017/373 der Kommission (Abl. Nr. L 62
+Durchführungsverordnung (EU) Nr. 2017/373 der Kommission (ABl. L 62
 vom 8.3.2017, S. 1).
 
-Nr. 2011/4130/EU
+Nr. 2011/4130
 Beschluss der Kommission vom 7. Juli 2011 über die Benennung des Netzmanagers
-für die Funktion des Flugverkehrsmanagementnetzes des einheitlichen europäischen
-Luftraums (nicht publiziert im Abl.)
+für die Funktionen des Flugverkehrsmanagementnetzes des einheitlichen europäischen Luftraums
 Nr. 1034/2011
-Durchführungsverordnung der Kommission vom 17. Oktober 2011 über die Sicherheitsaufsicht im Bereich des Flugverkehrsmanagements und der Flugsicherungsdienste und zur Änderung der Verordnung (EU) Nr. 691/2010 (Abl. Nr. L 271 vom
-18.10.2011, S. 15)
-Nr. 1035/2011
-Durchführungsverordnung der Kommission vom 17. Oktober 2011 zur Festlegung
-gemeinsamer Anforderungen an die Erbringung von Flugsicherungsdiensten und zur
-Änderung der Verordnungen (EG) Nr. 482/2008 und (EU) Nr. 691/2010 (Abl. Nr.
-L 271 vom 18.11.2011, S. 1), geändert durch:
-–
-
-Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (Abl. Nr.
-L 281 vom 13.10.2012, S. 1),
-
-–
-
-Durchführungsverordnung (EU) Nr. 448/2014 der Kommission (Abl. Nr.
-L 132 vom 3.5.2014, S. 53).
-
-Nr. 1206/2011
-Durchführungsverordnung der Kommission vom 22. November 2011 zur Festlegung
-der Anforderungen an die Luftfahrzeugidentifizierung für die Überwachung im
-einheitlichen europäischen Luftraum (Abl. Nr. L 305 vom 23.11.2011, S. 23)
-Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit folgender
-Anpassung zu verstehen:
-In Anhang I wird «Switzerland UIR» hinzugefügt.
-Nr. 1207/2011
-Durchführungsverordnung der Kommission vom 22. November 2011 zur Festlegung
-der Anforderungen an die Leistung und die Interoperabilität der Überwachung im
-einheitlichen europäischen Luftraum (Abl. Nr. L 305 vom 23.11.2011, S. 35), geändert durch:
-
-31
+Durchführungsverordnung der Kommission vom 17. Oktober 2011 über die Sicherheitsaufsicht im Bereich des Flugverkehrsmanagements und der Flugsicherungs31
 
 0.748.127.192.68
 
 Luftfahrt
 
+dienste und zur Änderung der Verordnung (EU) Nr. 691/2010 (ABl. L 271 vom
+18.10.2011, S. 15)
+Nr. 1035/2011
+Durchführungsverordnung der Kommission vom 17. Oktober 2011 zur Festlegung
+gemeinsamer Anforderungen an die Erbringung von Flugsicherungsdiensten und zur
+Änderung der Verordnungen (EG) Nr. 482/2008 und (EU) Nr. 691/2010 (ABl.
+L 271 vom 18.11.2011, S. 23), geändert durch:
 –
 
-Durchführungsverordnung (EU) Nr. 1028/2014 der Kommission (Abl. Nr.
-L 284 vom 30.9.2014, S. 7),
+Durchführungsverordnung (EU) Nr. 923/2012 der Kommission (ABl. L 281
+vom 13.10.2012, S. 1);
 
 –
 
-Durchführungsverordnung (EU) 2017/386 der Kommission (Abl. Nr. L 59
+Durchführungsverordnung (EU) Nr. 448/2014 der Kommission (ABl. L 132
+vom 3.5.2014, S. 53).
+
+Nr. 1206/2011
+Durchführungsverordnung der Kommission vom 22. November 2011 zur Festlegung
+der Anforderungen an die Luftfahrzeugidentifizierung für die Überwachung im
+einheitlichen europäischen Luftraum (ABl. L 305 vom 23.11.2011, S. 23)
+Der Wortlaut der Verordnung ist für die Zwecke dieses Abkommens mit der folgenden Anpassung zu verstehen:
+In Anhang I wird «Switzerland UIR» hinzugefügt.
+Nr. 1207/2011
+Durchführungsverordnung der Kommission vom 22. November 2011 zur Festlegung
+der Anforderungen an die Leistung und die Interoperabilität der Überwachung im
+einheitlichen europäischen Luftraum (ABl. L 305 vom 23.11.2011, S. 35), geändert
+durch:
+–
+
+Durchführungsverordnung (EU) Nr. 1028/2014 der Kommission (ABl.
+L 284 vom 30.9.2014, S. 7);
+
+–
+
+Durchführungsverordnung (EU) Nr. 2017/386 der Kommission (ABl. L 59
 vom 7.3.2017, S. 34).
 
 Nr. 923/2012
-Durchführungsverordnung (EU) Nr. 923/2012 der Kommission vom. 26. September
-2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für
-Dienste und Verfahren der Flugsicherung und zur Änderung der Durchführungsverordnung (EG) Nr. 1035/2011 sowie der Verordnungen (EG) Nr. 1265/2007, (EG)
-Nr. 1794/2006, (EG) Nr. 730/2006, (EG) Nr. 1033/2006 und (EU) Nr. 255/2010
-(Abl. Nr. L 281 vom 13.12.2012, S. 1), geändert durch:
-–
-
-Verordnung (EU) Nr. 2015/340 der Kommission (Abl. Nr. L 63 vom
-6.3.2015, S. 1),
-
-–
-
-Durchführungsverordnung (EU) 2016/1185 der Kommission (Abl. Nr. L 196
-vom 21.7.2016, S. 3).
-
-Nr. 1079/2012
-Durchführungsverordnung vom 16. November 2012 zur Festlegung der Anforderungen bezüglich des Sprachkanalsabstands für den Einheitlichen europäischen Luftraum (Abl. Nr. L 320 vom 17.11.2012, S. 14), geändert durch:
-–
-
-Durchführungsverordnung (EU) Nr. 657/2013 der Kommission (Abl. Nr.
-L 190 vom 11.7.2013, S. 37).
-
-–
-
-Durchführungsverordnung (EU) 2016/2345 der Kommission (Abl. Nr. L 348
-vom 21.12.2016, S. 11).
-
-Nr. 390/2013
-Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Festlegung eines
-Leistungssystems für Flugsicherungsdienste und Netzfunktionen (Abl. Nr. L 128
-vom 9.5.2013, S. 1)
-Nr. 391/2013
-Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Festlegung einer
-Gemeinsamen Gebührenregelung für Flugsicherungsdienste (Abl. Nr. L 128 vom
-9.5.2013, S. 31)
-Nr. 409/2013
-Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Festlegung gemeinsamer Vorhaben, zum Aufbau von Entscheidungsstrukturen und zur Schaffung
-von Anreizen für die Unterstützung der Durchführung des europäischen Masterplans
-für das Flugverkehrsmanagement (Abl. Nr. L 123 vom 4.5.2013, S. 1)
+Durchführungsverordnung der Kommission vom 26. September 2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und
+Verfahren der Flugsicherung und zur Änderung der Durchführungsverordnung (EU)
+Nr. 1035/2011 sowie der Verordnungen (EG) Nr. 1265/2007, (EG) Nr. 1794/2006,
+(EG) Nr. 730/2006, (EG) Nr. 1033/2006 und (EU) Nr. 255/2010 (ABl. L 281 vom
+13.10.2012, S. 1), geändert durch:
 
 32
+
+–
+
+Verordnung (EU) Nr. 2015/340 der Kommission (ABl. L 63 vom 6.3.2015,
+S. 1);
+
+–
+
+Durchführungsverordnung (EU) Nr. 2016/1185 der Kommission (ABl.
+L 196 vom 21.7.2016, S. 3).
 
 Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
+Nr. 1079/2012
+Durchführungsverordnung der Kommission vom 16. November 2012 zur Festlegung
+der Anforderungen bezüglich des Sprachkanalabstands für den einheitlichen europäischen Luftraum (ABl. L 320 vom 17.11.2012, S. 14), geändert durch:
+–
+
+Durchführungsverordnung (EU) Nr. 657/2013 der Kommission (ABl. L 190
+vom 11.7.2013, S. 37);
+
+–
+
+Durchführungsverordnung (EU) Nr. 2016/2345 der Kommission (ABl.
+L 348 vom 21.12.2016, S. 11);
+
+–
+
+Durchführungsverordnung (EU) 2017/2160 der Kommission (ABl. L 304
+vom 21.11.2017, S. 47).
+
+Nr. 390/2013
+Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Festlegung eines
+Leistungssystems für Flugsicherungsdienste und Netzfunktionen (ABl. L 128 vom
+9.5.2013, S. 1)
+Nr. 391/2013
+Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Einführung einer
+gemeinsamen Gebührenregelung für Flugsicherungsdienste (ABl. L 128 vom
+9.5.2013, S. 31)
+Nr. 409/2013
+Durchführungsverordnung der Kommission vom 3. Mai 2013 zur Festlegung gemeinsamer Vorhaben, zum Aufbau von Entscheidungsstrukturen und zur Schaffung
+von Anreizen für die Unterstützung der Durchführung des europäischen Masterplans
+für das Flugverkehrsmanagement (ABl. L 123 vom 4.5.2013, S. 1)
 Nr. 2014/132
 Durchführungsbeschluss der Kommission vom 11. März 2014 zur Festlegung unionsweiter Leistungsziele für das Luftverkehrsmanagementnetz und Warnschwellen
-für den Bezugszeitraum 2015–2019 (Abl. Nr. L 71 vom 12.3.2014, S. 20)
+für den zweiten Bezugszeitraum 2015–2019 (ABl. L 71 vom 12.3.2014, S. 20)
 Nr. 716/2014
-Ausführungsverordnung der Kommission vom 27. Juni 2014 über die Einrichtung
-des Pilotvorhabens für die Unterstützung der Durchführung des europäischen Masterplans für das Flugverkehrsmanagement (Abl. Nr. L 190 vom 28.6.2014, S. 19)
+Durchführungsverordnung der Kommission vom 27. Juni 2014 über die Einrichtung
+des gemeinsamen Pilotvorhabens für die Unterstützung der Durchführung des europäischen Masterplans für das Flugverkehrsmanagement (ABl. L 190 vom 28.6.2014,
+S. 19)
 Nr. 2015/2224
 Durchführungsbeschluss der Kommission vom 27. November 2015 über die Ernennung des Vorsitzenden, der Mitglieder und deren Vertreter im Netzmanagementgremium für die Funktionen des Flugverkehrsmanagementnetzes für den zweiten
-Bezugszeitraum (2015–2019) (Abl. Nr. L 316 vom 2.12.2015, S. 9)
+Bezugszeitraum (2015–2019) (ABl. L 316 vom 2.12.2015, S. 9)
+
+33
+
+0.748.127.192.68
+
+Luftfahrt
+
 Nr. 2016/1373
-Ausführungsverordnung der Kommission vom 11. August 2016 über die Annahme
+Durchführungsbeschluss der Kommission vom 11. August 2016 über die Annahme
 des Netzleistungsplans für den zweiten Bezugszeitraum des SES-Leistungssystems
-(2015–2019) (Abl. Nr. L 217 vom 12.8.2016, S. 51)
+(2015–2019) (ABl. L 217 vom 12.8.2016, S. 51)
 
 6. Umwelt und Lärmschutz
 Nr. 2002/30
 Richtlinie des Europäischen Parlaments und des Rates vom 26. März 2002 über
 Regeln und Verfahren für lärmbedingte Betriebsbeschränkungen auf Flughäfen der
-Gemeinschaft (Art. 1–12, 14–18) (Abl. Nr. L 85 vom 28.3.2002, S. 40)
+Gemeinschaft (Art. 1–12 sowie 14–18) (ABl. L 85 vom 28.3.2002, S. 40)
 (Anwendbar sind die Änderungen des Anhangs I auf der Grundlage von Anhang II,
 Kapitel 8 (Verkehrspolitik), Abschnitt G (Luftverkehr), Ziffer 2 der Akte über die
 Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der
@@ -1684,55 +1723,56 @@ Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungar
 Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge.)
 Nr. 89/629
 Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
-zivilen Unterschallstrahlflugzeugen (Abl. Nr. L 363 vom 13.12.1989, S. 27)
-(Art. 1–8)
+zivilen Unterschallstrahlflugzeugen (ABl. L 363 vom 13.12.1989, S. 27) (Art. 1–8)
 Nr. 2006/93
 Richtlinie des Europäischen Parlaments und des Rates vom 12. Dezember 2006 zur
 Regelung des Betriebs von Flugzeugen des Teils II Kapitel 3 Band 1 des Anhangs 16 zum Abkommen über die Internationale Zivilluftfahrt, 2. Ausgabe (1988)
-(Abl. Nr. L 374 vom 27.12.2006, S. 1)
-33
+(ABl. L 374 vom 27.12.2006, S. 1)
+
+7. Verbraucherschutz
+Nr. 90/314
+Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen (ABl. L 158 vom
+23.6.1990, S. 59) (Art. 1–10)
+Nr. 93/13
+Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen (ABl. L 95 vom 21.4.1993, S. 29) (Art. 1–11)
+Nr. 2027/97
+Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen (ABl. L 285 vom 17.10.1997, S. 1) (Art. 1–8), geändert durch:
+–
+
+34
+
+Verordnung (EG) Nr. 889/2002 (ABl. L 140 vom 30.5.2002, S. 2).
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
+
+Nr. 261/2004
+Verordnung des Europäischen Parlaments und des Rates vom 11. Februar 2004 über
+eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder grosser Verspätung
+von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91 (ABl. L 46 vom
+17.2.2004, S. 1) (Art. 1–18)
+Nr. 1107/2006
+Verordnung des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die
+Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter
+Mobilität (ABl. L 204 vom 26.7.2006, S. 1)
+
+8. Verschiedenes
+Nr. 2003/96
+Richtlinie des Rates vom 27. Oktober 2003 zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. L 283 vom 31.10.2003, S. 51) (Art. 14 Abs. 1 Bst. b und Art. 14
+Abs. 2)
+
+9. Anhänge:
+A: Protokoll über die Vorrechte und Befreiungen der Europäischen Union
+B: Bestimmungen für die Finanzkontrolle durch die Europäische Union in Bezug auf
+die schweizerischen Teilnehmer an Aktivitäten der Europäischen Agentur für Flugsicherheit (EASA)
+
+35
 
 0.748.127.192.68
 
 Luftfahrt
 
-7. Verbraucherschutz
-Nr. 90/314
-Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen (Abl. Nr. L 158 vom
-23.6.1990, S. 59) (Art. 1–10)
-Nr. 93/13
-Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen (Abl. Nr. L 95 vom 21.4.1993, S. 29) (Art. 1–11)
-Nr. 2027/97
-Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen (Art. 1–8) (Abl. Nr. L 285 vom 17.10.1997, S. 29), geändert
-durch:
-–
-
-Verordnung Nr. 889/2002 des Rates (Abl. Nr. L 140 vom 30.5.2002, S. 2)
-
-Nr. 261/2004
-Verordnung des Europäischen Parlaments und des Rates vom 11. Februar 2004 über
-eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder grosser Verspätung
-von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91 (Abl. Nr. L 46
-vom 17.2.2004, S. 1). (Art. 1–18)
-Nr. 1107/2006
-Verordnung des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die
-Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter
-Mobilität (Abl. Nr. L 204 vom 26.7.2006, S. 1)
-
-8. Verschiedenes
-Nr. 2003/96
-Richtlinie des Rates vom 27. Oktober 2003 zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (Abl. Nr. L 283 vom 31.10.2003, S. 51) (Art. 14 Abs. 1 Bst. b und
-Abs. 2)
-
-9. Anhänge:
-A: Protokoll über die Vorrechte und Befreiungen der Europäischen Gemeinschaften
-B: Bestimmungen für die Finanzkontrolle in Bezug auf die schweizerischen Teilnehmer an Aktivitäten der Europäischen Agentur für Flugsicherheit (EASA)
-
-34
-
-Luftverkehr. Abk. mit der EG
-
-0.748.127.192.68
 Anhang A
 
 Protokoll
@@ -1740,16 +1780,16 @@ Protokoll
 Die Hohen Vertragsparteien,
 (1) in der Erwägung, dass die Europäische Union und die Europäische Atomgemeinschaft nach Artikel 343 des Vertrags über die Arbeitsweise der Europäischen Union und Artikel 191 des Vertrags zur Gründung der Europäischen Atomgemeinschaft im Hoheitsgebiet der Mitgliedstaaten die zur
 Erfüllung ihrer Aufgabe erforderlichen Vorrechte und Befreiungen geniessen,
-sind über folgende Bestimmungen ÜBEREINGEKOMMEN, die dem Vertrag über
-die Europäische Union, dem Vertrag über die Arbeitsweise der Europäischen Union
-und dem Vertrag zur Gründung der Europäischen Atomgemeinschaft beigefügt sind:
+sind über folgende Bestimmungen übereingekommen, die dem Vertrag über die
+Europäische Union, dem Vertrag über die Arbeitsweise der Europäischen Union und
+dem Vertrag zur Gründung der Europäischen Atomgemeinschaft als Anhang beigefügt sind:
 
 Kapitel I
 Vermögensgegenstände, Liegenschaften, Guthaben und Geschäfte
 der Europäischen Union
 Art. 1
 Die Räumlichkeiten und Gebäude der Union sind unverletzlich. Sie dürfen nicht
-durchsucht, beschlagnahmt, eingezogen oder enteignet werden. Die Vermögensgegenstände und Guthaben der Union dürfen ohne Ermächtigung des Gerichtshofes
+durchsucht, beschlagnahmt, eingezogen oder enteignet werden. Die Vermögensgegenstände und Guthaben der Union dürfen ohne Ermächtigung des Gerichtshofs
 nicht Gegenstand von Zwangsmassnahmen der Verwaltungsbehörden oder Gerichte
 sein.
 Art. 2
@@ -1762,14 +1802,15 @@ indirekten Steuern und Verkaufsabgaben, die in den Preisen für bewegliche oder
 unbewegliche Güter inbegriffen sind, wenn die Union für ihren Dienstbedarf grössere Einkäufe tätigt, bei denen derartige Steuern und Abgaben im Preis enthalten sind.
 Die Durchführung dieser Massnahmen darf jedoch den Wettbewerb innerhalb der
 Union nicht verfälschen.
-Von den Abgaben, die lediglich die Vergütung für Leistungen gemeinnütziger
-Versorgungsbetriebe darstellen, wird keine Befreiung gewährt.
-35
+
+36
+
+Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
 
-Luftfahrt
-
+Von den Abgaben, die lediglich die Vergütung für Leistungen gemeinnütziger
+Versorgungsbetriebe darstellen, wird keine Befreiung gewährt.
 Art. 4
 Die Union ist von allen Zöllen sowie Ein- und Ausfuhrverboten und -beschränkungen bezüglich der zu ihrem Dienstgebrauch bestimmten Gegenstände befreit: die in
 dieser Weise eingeführten Gegenstände dürfen im Hoheitsgebiet des Staates, in das
@@ -1799,26 +1840,39 @@ Art. 7
 Die Reise der Mitglieder des Europäischen Parlaments zum und vom Tagungsort des
 Europäischen Parlaments unterliegt keinen verwaltungsmässigen oder sonstigen
 Beschränkungen.
-Die Mitglieder des Europäischen Parlaments erhalten bei der Zollabfertigung und
-Devisenkontrolle:
-(a) seitens ihrer eigenen Regierung dieselben Erleichterungen wie hohe Beamte,
-die sich in offiziellem Auftrag vorübergehend ins Ausland begeben;
-36
 
-Luftverkehr. Abk. mit der EG
+37
 
 0.748.127.192.68
 
-(b) seitens der Regierungen der anderen Mitgliedstaaten dieselben Erleichterungen wie ausländische Regierungsvertreter mit vorübergehendem offiziellem
+Luftfahrt
+
+Die Mitglieder des Europäischen Parlaments erhalten bei der Zollabfertigung und
+Devisenkontrolle:
+a)
+
+seitens ihrer eigenen Regierung dieselben Erleichterungen wie hohe Beamte,
+die sich in offiziellem Auftrag vorübergehend ins Ausland begeben;
+
+b)
+
+seitens der Regierungen der anderen Mitgliedstaaten dieselben Erleichterungen wie ausländische Regierungsvertreter mit vorübergehendem offiziellem
 Auftrag.
+
 Art. 8
 Wegen einer in Ausübung ihres Amtes erfolgten Äusserung oder Abstimmung
 dürfen Mitglieder des Europäischen Parlaments weder in ein Ermittlungsverfahren
 verwickelt noch festgenommen oder verfolgt werden.
 Art. 9
 Während der Dauer der Sitzungsperiode des Europäischen Parlaments:
-(a) steht seinen Mitgliedern im Hoheitsgebiet ihres eigenen Staates die den Parlamentsmitgliedern zuerkannte Unverletzlichkeit zu;
-(b) können seine Mitglieder im Hoheitsgebiet jedes anderen Mitgliedstaats weder festgehalten noch gerichtlich verfolgt werden.
+a)
+
+steht seinen Mitgliedern im Hoheitsgebiet ihres eigenen Staates die den Parlamentsmitgliedern zuerkannte Unverletzlichkeit zu;
+
+b)
+
+können seine Mitglieder im Hoheitsgebiet jedes anderen Mitgliedstaats weder festgehalten noch gerichtlich verfolgt werden.
+
 Die Unverletzlichkeit besteht auch während der Reise zum und vom Tagungsort des
 Europäischen Parlaments.
 Bei Ergreifung auf frischer Tat kann die Unverletzlichkeit nicht geltend gemacht
@@ -1834,40 +1888,54 @@ teilnehmen, sowie ihren Beratern und Sachverständigen stehen während der Ausü
 Vorrechte, Befreiungen und Erleichterungen zu.
 Dies gilt auch für die Mitglieder der beratenden Einrichtungen der Union.
 
+38
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
+
 Kapitel V
 Beamte und sonstige Bedienstete der Europäischen Union
 Art. 11
 Den Beamten und sonstigen Bediensteten der Union stehen im Hoheitsgebiet jedes
 Mitgliedstaats ohne Rücksicht auf ihre Staatsangehörigkeit folgende Vorrechte und
 Befreiungen zu:
+a)
 
-37
-
-0.748.127.192.68
-
-Luftfahrt
-
-(a) Befreiung von der Gerichtsbarkeit bezüglich der von ihnen in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen
+Befreiung von der Gerichtsbarkeit bezüglich der von ihnen in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen
 und schriftlichen Äusserungen, jedoch vorbehaltlich der Anwendung der
 Bestimmungen der Verträge über die Vorschriften betreffend die Haftung
 der Beamten und sonstigen Bediensteten gegenüber der Union und über die
 Zuständigkeit des Gerichtshofs der Europäischen Union für Streitsachen
 zwischen der Union und ihren Beamten sowie sonstigen Bediensteten. Diese
 Befreiung gilt auch nach Beendigung ihrer Amtstätigkeit;
-(b) Befreiung von Einwanderungsbeschränkungen und von der Meldepflicht für
-Ausländer; das Gleiche gilt für ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder;
-(c) die den Beamten der internationalen Organisationen üblicherweise gewährten Erleichterungen auf dem Gebiet der Vorschriften des Währungs- und
+
+b)
+
+Befreiung von Einwanderungsbeschränkungen und von der Meldepflicht für
+Ausländer, das Gleiche gilt für ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder;
+
+c)
+
+die den Beamten der internationalen Organisationen üblicherweise gewährten Erleichterungen auf dem Gebiet der Vorschriften des Währungs- und
 Devisenrechts;
-(d) das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände bei Antritt ihres Dienstes in das in Frage stehende Land zollfrei
+
+d)
+
+das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände bei Antritt ihres Dienstes in das infrage stehende Land zollfrei
 einzuführen und bei Beendigung ihrer Amtstätigkeit in diesem Land ihre
 Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände zollfrei
 wieder auszuführen, vorbehaltlich der Bedingungen, welche die Regierung
 des Landes, in dem dieses Recht ausgeübt wird, in dem einen und anderen
 Fall für erforderlich erachtet;
-(e) das Recht, das zu ihrem eigenen Gebrauch bestimmte Kraftfahrzeug, sofern
+
+e)
+
+das Recht, das zu ihrem eigenen Gebrauch bestimmte Kraftfahrzeug, sofern
 es im Land ihres letzten ständigen Aufenthalts oder in dem Land, dem sie
-angehören, zu den auf dem Binnenmarkt dieses Landes geltenden Bedingungen erworben worden ist, zollfrei einzuführen und es zollfrei wieder auszuführen, vorbehaltlich der Bedingungen, welche die Regierung des in Frage
+angehören, zu den auf dem Binnenmarkt dieses Landes geltenden Bedingungen erworben worden ist, zollfrei einzuführen und es zollfrei wieder auszuführen, vorbehaltlich der Bedingungen, welche die Regierung des infrage
 stehenden Landes in dem einen und anderen Fall für erforderlich erachtet.
+
 Art. 12
 Von den Gehältern, Löhnen und anderen Bezügen, welche die Union ihren Beamten
 und sonstigen Bediensteten zahlt, wird zugunsten der Union eine Steuer gemäss den
@@ -1876,22 +1944,21 @@ vom Rat durch Verordnungen gemäss dem ordentlichen Gesetzgebungsverfahren
 und nach Anhörung der betroffenen Organe festgelegt werden.
 Die Beamten und sonstigen Bediensteten sind von innerstaatlichen Steuern auf die
 von der Union gezahlten Gehälter, Löhne und Bezüge befreit.
-Art. 13
-Die Beamten und sonstigen Bediensteten der Union, die sich lediglich zur Ausübung
-einer Amtstätigkeit im Dienst der Union im Hoheitsgebiet eines anderen Mitgliedstaats als des Staates niederlassen, in dem sie zur Zeit des Dienstantritts bei der
-Union ihren steuerlichen Wohnsitz haben, werden in den beiden genannten Staaten
-für die Erhebung der Einkommen-, Vermögen- und Erbschaftsteuer sowie für die
-Anwendung der zur Vermeidung der Doppelbesteuerung zwischen den Mitgliedstaa38
-
-Luftverkehr. Abk. mit der EG
+39
 
 0.748.127.192.68
 
-ten der Union geschlossenen Abkommen so behandelt, als hätten sie ihren früheren
-Wohnsitz beibehalten, sofern sich dieser in einem Mitgliedstaat der Union befindet.
-Dies gilt auch für den Ehegatten, soweit dieser keine eigene Berufstätigkeit ausübt,
-sowie für die Kinder, die unter der Aufsicht der in diesem Artikel bezeichneten
-Personen stehen und von ihnen unterhalten werden.
+Luftfahrt
+
+Art. 13
+Die Beamten und sonstigen Bediensteten der Union, die sich lediglich zur Ausübung
+einer Amtstätigkeit im Dienst der Union im Hoheitsgebiet eines anderen Mitgliedstaats als des Staates niederlassen, in dem sie zurzeit des Dienstantritts bei der Union
+ihren steuerlichen Wohnsitz haben, werden in den beiden genannten Staaten für die
+Erhebung der Einkommen-, Vermögen- und Erbschaftsteuer sowie für die Anwendung der zur Vermeidung der Doppelbesteuerung zwischen den Mitgliedstaaten der
+Union geschlossenen Abkommen so behandelt, als hätten sie ihren früheren Wohnsitz beibehalten, sofern sich dieser in einem Mitgliedstaat der Union befindet. Dies
+gilt auch für den Ehegatten, soweit dieser keine eigene Berufstätigkeit ausübt, sowie
+für die Kinder, die unter der Aufsicht der in diesem Artikel bezeichneten Personen
+stehen und von ihnen unterhalten werden.
 Das im Hoheitsgebiet des Aufenthaltsstaats befindliche bewegliche Vermögen der in
 Absatz 1 bezeichneten Personen ist in diesem Staat von der Erbschaftsteuer befreit;
 für die Veranlagung dieser Steuer wird es vorbehaltlich der Rechte dritter Länder
@@ -1907,9 +1974,15 @@ fest.
 Art. 15
 Das Europäische Parlament und der Rat bestimmen durch Verordnungen gemäss
 dem ordentlichen Gesetzgebungsverfahren nach Anhörung der anderen betroffenen
-Organe die Gruppen von Beamten und sonstigen Bediensteten der Union, auf welche die Artikel 11, 12 Absatz 2 und Artikel 13 ganz oder teilweise Anwendung
+Organe die Gruppen von Beamten und sonstigen Bediensteten der Union, auf welche Artikel 11, Artikel 12 Absatz 2 und Artikel 13 ganz oder teilweise Anwendung
 finden.
 Namen, Dienstrang und -stellung sowie Anschrift der Beamten und sonstigen Bediensteten dieser Gruppen werden den Regierungen der Mitgliedstaaten in regelmässigen Zeitabständen mitgeteilt.
+
+40
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
 
 Kapitel VI
 Vorrechte und Befreiungen der Vertretungen dritter Länder,
@@ -1917,12 +1990,6 @@ die bei der Europäischen Union beglaubigt sind
 Art. 16
 Der Mitgliedstaat, in dessen Hoheitsgebiet sich der Sitz der Union befindet, gewährt
 den bei der Union beglaubigten Vertretungen dritter Länder die üblichen diplomatischen Vorrechte und Befreiungen.
-
-39
-
-0.748.127.192.68
-
-Luftfahrt
 
 Kapitel VII
 Allgemeine Bestimmungen
@@ -1935,7 +2002,7 @@ Union nicht zuwiderläuft.
 Art. 18
 Bei der Anwendung dieses Protokolls handeln die Organe der Union und die verantwortlichen Behörden der beteiligten Mitgliedstaaten im gegenseitigen Einvernehmen.
 Art. 19
-Die Artikel 11–14 und 17 finden auf die Mitglieder der Kommission Anwendung.
+Die Artikel 11–14 und Artikel 17 finden auf die Mitglieder der Kommission Anwendung.
 Art. 20
 Die Artikel 11–14 und Artikel 17 finden auf die Richter, die Generalanwälte, die
 Kanzler und die Hilfsberichterstatter des Gerichtshofs der Europäischen Union
@@ -1947,6 +2014,13 @@ Dieses Protokoll gilt auch für die Europäische Investitionsbank, die Mitgliede
 Organe, ihr Personal und die Vertreter der Mitgliedstaaten, die an ihren Arbeiten
 teilnehmen; die Bestimmungen des Protokolls über die Satzung der Bank bleiben
 hiervon unberührt.
+
+41
+
+0.748.127.192.68
+
+Luftfahrt
+
 Die Europäische Investitionsbank ist ausserdem von allen Steuern und sonstigen
 Abgaben anlässlich der Erhöhungen ihres Kapitals sowie von den verschiedenen
 Förmlichkeiten befreit, die hiermit in dem Staat, in dem sie ihren Sitz hat, verbunden
@@ -1956,30 +2030,23 @@ sie nach Massgabe der Satzung ausgeübt wird, nicht der Umsatzsteuer.
 Art. 22
 Dieses Protokoll gilt auch für die Europäische Zentralbank, die Mitglieder ihrer
 Beschlussorgane und ihre Bediensteten; die Bestimmungen des Protokolls über die
-Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank bleiben hiervon unberührt.
-40
-
-Luftverkehr. Abk. mit der EG
-
-0.748.127.192.68
-
+Satzung des Europäischen Systems der Zentralbanken und der Europäisch en Zentralbank bleiben hiervon unberührt.
 Die Europäische Zentralbank ist ausserdem von allen Steuern und sonstigen Abgaben anlässlich der Erhöhungen ihres Kapitals sowie von den verschiedenen Förmlichkeiten befreit, die hiermit in dem Staat, in dem sie ihren Sitz hat, verbunden sind.
 Ferner unterliegt die Tätigkeit der Bank und ihrer Beschlussorgane, soweit sie nach
 Massgabe der Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank ausgeübt wird, nicht der Umsatzsteuer.
 
-41
+42
+
+Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
-
-Luftfahrt
-
 Anlage zu Anhang A
 
 Verfahren für die Anwendung des Protokolls über die Vorrechte
 und Befreiungen der Europäischen Union in der Schweiz
 1. Ausweitung der Anwendung auf die Schweiz
-Alle Verweise auf die Mitgliedstaaten im Protokoll über die Vorrechte und Befreiungen der Europäischen Union (nachstehend «Protokoll» genannt) sind so zu verstehen, dass auch die Schweiz einbezogen ist, sofern nicht in den nachstehenden
-Bestimmungen etwas Anderes festgelegt ist.
+Alle Bezugnahmen auf die Mitgliedstaaten im Protokoll über die Vorrechte und
+Befreiungen der Europäischen Union (im Folgenden «Protokoll») sind so zu verstehen, dass auch die Schweiz einbezogen ist, sofern nicht in den nachstehenden Bestimmungen etwas anderes festgelegt ist.
 
 2. Befreiung der Agentur von den indirekten Steuern
 (einschliesslich der Mehrwertsteuer)
@@ -2000,38 +2067,18 @@ auf das Personal der Agentur
 In Bezug auf Artikel 12 Absatz 2 des Protokolls befreit die Schweiz nach den
 Grundsätzen ihres innerstaatlichen Rechts die Beamten oder sonstigen Bediensteten
 der Agentur im Sinne des Artikels 2 der Verordnung (Euratom, EGKS, EWG)
-Nr. 549/6914 des Rates, die einer unionsinternen Steuer zugunsten der Europäischen
+Nr. 549/69 des Rates14, die einer unionsinternen Steuer zugunsten der Europäischen
 Union unterliegen, von den Bundes-, Kanton- und Gemeindesteuern auf die von der
 Europäischen Union gezahlten Gehälter, Löhne und anderen Bezüge.
 Für die Zwecke der Anwendung des Artikels 13 des Protokolls gilt die Schweiz
 nicht als Mitgliedstaat im Sinne von Ziffer 1.
 14
 
-42
-
 Verordnung (Euratom, EGKS, EWG) Nr. 549/69 des Rates vom 25. März 1969 zur
 Bestimmung der Gruppen von Beamten und sonstigen Bediensteten der Europäischen
-Gemeinschaften, auf welche die Artikel 12, 13 Absatz 2 und Artikel 14 des Protokolls
-über die Vorrechte und Befreiungen der Gemeinschaften Anwendung finden (ABl. L 74
-vom 27.3.1969, S. 1). Zuletzt geändert durch die Verordnung (EG, Euratom)
-Nr. 1749/2002 (ABl. L 264 vom 2.10.2002, S. 13).
-
-Luftverkehr. Abk. mit der EG
-
-0.748.127.192.68
-
-Die Beamten und sonstigen Bediensteten der Agentur sowie ihre Familienmitglieder, die dem Sozialversicherungssystem für die Beamten und sonstigen Bediensteten
-der Europäischen Union angeschlossen sind, sind nicht verpflichtet, sich am Sozialversicherungssystem der Schweiz zu beteiligen.
-Für alle Fragen im Zusammenhang mit den Beziehungen zwischen der Agentur oder
-der Kommission und ihrem Personal hinsichtlich der Anwendung der Verordnung (Euratom, EGKS, EWG) Nr. 259/68 des Rates15 und der übrigen Rechtsvorschriften der Europäischen Union zur Festlegung der Arbeitsbedingungen ist ausschliesslich der Gerichtshof der Europäischen Union zuständig.
-
-15
-
-Verordnung (EWG, Euratom, EGKS) Nr. 259/68 des Rates vom 29. Februar 1968 Festlegung des Statuts der Beamten der Europäischen Gemeinschaften und der Beschäftigungsbedingungen für die sonstigen Bediensteten dieser Gemeinschaften sowie zur Einführung
-von Sondermassnahmen, die vorübergehend auf die Beamten der Kommission anwendbar
-sind (Beschäftigungsbedingungen für die sonstigen Bediensteten) (ABl. L 56 vom
-4.3.1968, S. 1). Zuletzt geändert durch die Verordnung (EG, Euratom) Nr. 2104/2005
-(ABl. L 337 vom 22.12.2005, S. 7).
+Gemeinschaften, auf welche die Artikel 12, Artikel 13 Absatz 2 und Artikel 14 des Protokolls über die Vorrechte und Befreiungen der Gemeinschaften Anwendung finden (ABl.
+L 74 vom 27.3.1969, S. 1). Zuletzt geändert durch die Verordnung (EG) Nr. 1749/2002
+der Kommission (ABl. L 264 vom 2.10.2002, S. 13).
 
 43
 
@@ -2039,10 +2086,28 @@ sind (Beschäftigungsbedingungen für die sonstigen Bediensteten) (ABl. L 56 vom
 
 Luftfahrt
 
+Die Beamten und sonstigen Bediensteten der Agentur sowie ihre Familienmitglieder, die dem Sozialversicherungssystem für die Beamten und sonstigen Bediensteten
+der Europäischen Union angeschlossen sind, sind nicht verpflichtet, sich am Sozialversicherungssystem der Schweiz zu beteiligen.
+Für alle Fragen im Zusammenhang mit den Beziehungen zwischen der Agentur oder
+der Kommission und ihrem Personal hinsichtlich der Anwendung der Verordnung (EWG, Euratom, EGKS) Nr. 259/68 des Rates15 und der übrigen Rechtsvorschriften der Europäischen Union zur Festlegung der Arbeitsbedingungen ist ausschliesslich der Gerichtshof der Europäischen Union zuständig.
+
+15
+
+44
+
+Verordnung (EWG, Euratom, EGKS) Nr. 259/68 des Rates vom 29. Februar 1968 zur
+Festlegung des Statuts der Beamten der Europäischen Gemeinschaften und der Beschäftigungsbedingungen für die sonstigen Bediensteten dieser Gemeinschaften sowie zur Einführung von Sondermassnahmen, die vorübergehend auf die Beamten der Kommission
+anwendbar sind (Beschäftigungsbedingungen für die sonstigen Bediensteten) (ABl. L 56
+vom 4.3.1968, S. 1). Zuletzt geändert durch die Verordnung (EG) Nr. 2104/2005 der
+Kommission (ABl. L 337 vom 22.12.2005, S. 7).
+
+Luftverkehr. Abk. mit der EG
+
+0.748.127.192.68
 Anhang B
 
-Finanzkontrolle in Bezug auf die Schweizerischen Teilnehmer an
-Aktivitäten des Europäischen Luftfahrtabkommens
+Finanzkontrolle in Bezug auf die Schweizerischen Teilnehmer
+an Aktivitäten des Europäischen Luftfahrtabkommens
 Art. 1
 
 Direkte Kommunikation
@@ -2079,14 +2144,14 @@ Massgabe der jeweiligen Verträge oder Vereinbarungen oder Beschlüsse stattfind
 16
 17
 
-44
-
 ABl. L 248 vom 16.9.2002, S. 1.
 ABl. L 357 vom 31.12.2002, S. 72.
 
-Luftverkehr. Abk. mit der EG
+45
 
 0.748.127.192.68
+
+Luftfahrt
 
 5. Die schweizerische Bundesfinanzkontrolle wird von den auf schweizerischem
 Hoheitsgebiet durchgeführten Prüfungen zuvor unterrichtet. Diese Unterrichtung ist
@@ -2102,7 +2167,7 @@ zum Schutz der finanziellen Interessen der Europäischen Gemeinschaften vor Betr
 und anderen Unregelmässigkeiten durchzuführen.
 2. Die Kommission bereitet diese Kontrollen und Überprüfungen in enger Zusammenarbeit mit der schweizerischen Bundesfinanzkontrolle oder mit den anderen
 zuständigen, von der schweizerischen Bundesfinanzkontrolle bestimmten Behörden
-vor, die zu gegebener Zeit über den Gegenstand, den Zweck und die Rechtsgrundlage der Kontrollen und Überprüfungen unterrichtet werden, so dass sie die notwendige Unterstützung gewähren können. Zu diesem Zweck können die Bediensteten der
+vor, die zu gegebener Zeit über den Gegenstand, den Zweck und die Rechtsgrundlage der Kontrollen und Überprüfungen unterrichtet werden, sodass sie die notwendige Unterstützung gewähren können. Zu diesem Zweck können die Bediensteten der
 zuständigen schweizerischen Behörden an den Kontrollen und Überprüfungen vor
 Ort teilnehmen.
 3. Auf Wunsch der zuständigen schweizerischen Behörden werden die Kontrollen
@@ -2126,14 +2191,15 @@ Vereinbarungen vermuten lassen, die in Anwendung der Rechtsakte geschlossen
 wurden, auf die sich dieser Beschluss bezieht.
 18
 
+46
+
 ABl. L 292 vom 15.11.1996, S. 2.
 
-45
+Luftverkehr. Abk. mit der EG
 
-0.748.127.192.68
 Art. 5
 
-Luftfahrt
+0.748.127.192.68
 
 Geheimhaltung
 
@@ -2146,9 +2212,10 @@ Art. 6
 Verwaltungsrechtliche Massnahmen und Sanktionen
 
 Unbeschadet der Anwendung des schweizerischen Strafrechts können die Agentur
-oder die Kommission gemäss den Verordnungen (EG, Euratom) Nr. 1605/2002 vom
-25. Juni 2002 und Nr. 2342/2002 vom 23. Dezember 2002 sowie der Verordnung (EG, Euratom) Nr. 2988/95 des Rates vom 18. Dezember 199519 über den
-Schutz der finanziellen Interessen der Europäischen Gemeinschaften zu administrativen Massnahmen und Sanktionen greifen.
+oder die Kommission gemäss den Verordnungen (EG, Euratom) Nr. 1605/2002 des
+Rates vom 25. Juni 2002 und (EG, Euratom) Nr. 2342/2002 der Kommission vom
+23. Dezember 2002 sowie der Verordnung (EG, Euratom) Nr. 2988/95 des Rates
+vom 18. Dezember 199519 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften zu administrativen Massnahmen und Sanktionen greifen.
 Art. 7
 
 Einforderung und Vollstreckung
@@ -2163,13 +2230,13 @@ Die Urteile, die der Gerichtshof der Europäischen Union aufgrund einer Schiedsk
 
 19
 
-46
-
 ABl. L 312 vom 23.12.1995, S. 1.
+
+47
 
 0.748.127.192.68
 
-Luftverkehr. Abk. mit der EG
+Luftfahrt
 
 Schlussakte
 
@@ -2199,11 +2266,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-47
+48
+
+Luftverkehr. Abk. mit der EG
 
 0.748.127.192.68
-
-Luftfahrt
 
 Gemeinsame Erklärung
 über die Abkommen mit Drittländern
@@ -2245,30 +2312,24 @@ Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
 EWR-Abkommen21 konsultieren.
 
-20
-21
-
-48
-
-SR 0.632.401.2
-BBl 1992 IV 668
-
-Luftverkehr. Abk. mit der EG
-
-0.748.127.192.68
-
 Erklärung der Schweiz
 zu einer etwaigen Änderung des Statuts des EuGH
 Die schweizerische Regierung bringt ihren Wunsch zum Ausdruck, dass bei einer
 Änderung der Satzung und der Verfahrensordnung des Gerichtshofs der Europäischen Gemeinschaften, mit der es Anwälten, die bei Gerichten von Staaten auftreten
-dürfen, die Vertragsparteien ähnlicher Abkommen wie des vorliegenden sind, ermöglicht wird, beim Gerichtshof der Europäischen Gemeinschaften aufzutreten,
-auch für schweizerische Anwälte, die bei schweizerischen Gerichten zugelassen
-sind, die Möglichkeit geschaffen wird, beim Gerichtshof der Europäischen Gemeinschaften in Angelegenheiten aufzutreten, die dem Gerichtshof nach diesem Abkommen vorgelegt werden.
+20
+21
+
+SR 0.632.401.2
+BBl 1992 IV 668
 
 49
 
 0.748.127.192.68
 
-50
-
 Luftfahrt
+
+dürfen, die Vertragsparteien ähnlicher Abkommen wie des vorliegenden sind, ermöglicht wird, beim Gerichtshof der Europäischen Gemeinschaften aufzutreten,
+auch für schweizerische Anwälte, die bei schweizerischen Gerichten zugelassen
+sind, die Möglichkeit geschaffen wird, beim Gerichtshof der Europäischen Gemeinschaften in Angelegenheiten aufzutreten, die dem Gerichtshof nach diesem Abkommen vorgelegt werden.
+
+50
