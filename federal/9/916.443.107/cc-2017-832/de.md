@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190131-de-pdf-a.pdf"
+version: "2019-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 31. Januar 2019)
+vom 18. Dezember 2017 (Stand am 2. Februar 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -244,8 +244,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/100, ABl. L 20 vom
-23.1.2019, S. 8.
+durch Durchführungsbeschluss (EU) 2019/122, ABl. L 24 vom
+28.1.2019, S. 31.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -278,8 +278,8 @@ Lettland
 4
 
 Fassung gemäss Ziff. I der V des BLV vom 30. Nov. 2018 (AS 2018 4299). Bereinigt
-gemäss Ziff. I der V des BLV vom 28. Jan. 2019, in Kraft seit 31. Jan. 2019
-(AS 2019 423).
+gemäss Ziff. I der V des BLV vom 31. Jan. 2019, in Kraft seit 2. Febr. 2019
+(AS 2019 427).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
@@ -301,6 +301,7 @@ Estland
 Lettland
 Litauen
 Polen
+Rumänien
 Tschechien
 Ungarn
 
