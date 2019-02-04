@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel tierischer Herkunft (VLtH)"
 short: "VLtH"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20170501-de-pdf-a.pdf"
+version: "2019-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20190205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20190205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.108
 
 (VLtH)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 5. Februar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 9, 10 Absatz 4 Buchstabe a, 14 Absatz 1 sowie 36 Absätze 3
@@ -572,23 +572,26 @@ durch die teilweise Hydrolyse von Kollagen aus Haut, Fellen, Sehnen, Bändern od
 Knochen von Tieren gewonnen wird.
 2 Kollagen ist ein Erzeugnis auf Eiweissbasis aus tierischen Knochen, Fellen, Häuten und Sehnen.
 
+5
+
+8
+
+[AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
+2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
+Anhang 3 Ziff. II 6 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: V
+vom 16. Dez. 2016 (SR 817.190).
+
+Lebensmittel tierischer Herkunft. V des EDI
+
 Art. 12
+
+817.022.108
 
 Anforderungen
 
 1 Gelatine und Kollagen, das in Lebensmitteln verwendet werden soll, darf nur aus
 
 folgenden Rohstoffen hergestellt werden:
-5
-
-8
-
-SR 817.190
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
-
 a.
 
 Knochen, die nicht als spezifiziertes Risikomaterial nach Artikel 179d Absatz 1 TSV6 gelten;
@@ -663,13 +666,6 @@ d.
 
 Lab;
 
-e.
-
-Hausenblase;
-
-f.
-
-Aminosäuren, die als Lebensmittelzusatzstoffe nach der Zusatzstoffverordnung des EDI vom 25. November 20137 (ZuV) zugelassen sind.
 SR 916.401
 
 9
@@ -677,6 +673,14 @@ SR 916.401
 817.022.108
 
 Lebensmittel und Gebrauchsgegenstände
+
+e.
+
+Hausenblase;
+
+f.
+
+Aminosäuren, die als Lebensmittelzusatzstoffe nach der Zusatzstoffverordnung des EDI vom 25. November 20137 (ZuV) zugelassen sind.
 
 2 Die Rohstoffe für die Herstellung hochverarbeiteter Erzeugnisse tierischer Her-
 
@@ -743,6 +747,13 @@ enthalten über:
 
 10
 
+SR 817.022.31
+SR 817.024.1
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
+
 a.
 
 die Tierart unter Angabe der gemeinen und der wissenschaftlichen Bezeichnung;
@@ -751,13 +762,6 @@ b.
 
 das Abpackdatum, das zumindest aus dem Tag und dem Monat bestehen
 muss.
-
-SR 817.022.31
-SR 817.024.1
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
 
 2 Das Mindesthaltbarkeitsdatum kann durch folgende Angabe ersetzt werden: «Die-
 
@@ -1023,11 +1027,6 @@ Anforderungen an Fischöle
 1 Rohstoffe, die zur Zubereitung von Fischölen für den menschlichen Verzehr ver-
 
 wendet werden, müssen:
-
-12
-
-14
-
 a.
 
 aus genusstauglichen Fischereierzeugnissen stammen;
@@ -1045,13 +1044,16 @@ d.
 so schnell wie möglich gekühlt und bei Temperaturen nach Artikel 44
 HyV12 gelagert werden.
 
+2 Von der Kühlung kann abgesehen werden, wenn:
+12
+
+14
+
 SR 817.024.1
 
 Lebensmittel tierischer Herkunft. V des EDI
 
 817.022.108
-
-2 Von der Kühlung kann abgesehen werden, wenn:
 
 a.
 
@@ -1109,17 +1111,17 @@ zen von Fleisch, einschliesslich Knochen, gewonnen werden.
 3 Grieben sind eiweisshaltige feste Bestandteile, die sich beim Ausschmelzen des
 
 Rohfettes nach teilweiser Trennung von Fett und Wasser absetzen.
-
-15
-
-817.022.108
 Art. 30
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
 1 Die Rohstoffe für Fette tierischer Herkunft und Grieben müssen:
+
+15
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
 
 a.
 
@@ -1174,17 +1176,20 @@ Artikel 2 Buchstabe a, die regelmässig gemolken werden.
 2 Rohmilch ist Milch, die nicht über 40 °C erwärmt und keiner weiteren Behandlung
 
 mit ähnlicher Wirkung unterzogen wurde.
-
-16
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
-
 3 Milch gilt als genussfertig, wenn sie einer Behandlung nach Artikel 49 HyV13
 
 unterzogen worden ist. Davon ausgenommen ist Milch nach Artikel 53 Absatz 2
 HyV.
+
+13
+
+16
+
+SR 817.024.1
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
 
 2. Abschnitt: Anforderungen
 Art. 33
@@ -1233,9 +1238,6 @@ Art. 34
 Kuh-Vollmilch
 
 Kuh-Vollmilch muss:
-
-13
-
 a.
 
 bei einem Fettgehalt von 35 g/kg und einer Temperatur von 20 °C eine Masse von mindestens 1028 g pro Liter oder bei einem anderen Fettgehalt eine
@@ -1251,14 +1253,7 @@ c.
 bei einem Fettgehalt von 35 g/kg mindestens 85 g fettfreie Trockenmasse
 pro Kilogramm oder bei einem andern Fettgehalt einen entsprechenden Anteil fettfreier Trockenmasse enthalten.
 
-SR 817.024.1
-
-17
-
-817.022.108
 Art. 35
-
-Lebensmittel und Gebrauchsgegenstände
 
 Zulässige Gehaltsveränderungen
 
@@ -1266,6 +1261,13 @@ Zulässige Gehaltsveränderungen
 
 Stoffen mit ernährungsbezogener oder physiologischer Wirkung nach Artikel 25
 LGV angereichert werden; ausgenommen ist Vollmilch.
+
+17
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Kuhmilch, die mit Eiweiss angereichert wurde, muss einen Milcheiweissgehalt von
 
 mindestens 38 g/kg aufweisen. Zur Anreicherung darf einzig Milcheiweiss verwendet werden. Ein vorgängiger Entzug von Milcheiweiss ist nicht zulässig.
@@ -1321,12 +1323,6 @@ d.
 
 bei Milch, die kühl gelagert wird, ein Hinweis auf die Lagertemperatur;
 
-SR 817.022.16
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
-
 e.
 
 bei pasteurisierter und hochpasteurisierter Milch der Hinweis «Vor Licht geschützt aufbewahren»;
@@ -1335,7 +1331,13 @@ f.
 
 bei Milch, die einer Homogenisation unterzogen wurde, der Hinweis «Homogenisiert».
 
+SR 817.022.16
+
+Lebensmittel tierischer Herkunft. V des EDI
+
 Art. 38
+
+817.022.108
 
 Zusätzliche Kennzeichnung für Rohmilch
 
@@ -1383,24 +1385,8 @@ Kennzeichnung
 1 Für Milchprodukte sind zusätzlich zu den Angaben nach Artikel 3 LIV16 anzuge-
 
 ben:
-
-15
-16
-
-SR 817.022.16
-SR 817.022.16
-
-19
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
-a.
-
-der Fettgehalt im Milchanteil als «Gramm pro Kilogramm», «Gramm pro
+a.17 der Fettgehalt im Milchanteil als «Gramm pro Kilogramm», «Gramm pro
 100 Gramm» oder als Prozentangabe («%»);
-
 b.
 
 die Art der Hitzebehandlung.
@@ -1409,6 +1395,20 @@ die Art der Hitzebehandlung.
 
 verwendet, so müssen die Tierarten und das Mischungsverhältnis gemäss Rezeptur
 in Prozent angegeben werden.
+15
+16
+17
+
+SR 817.022.16
+SR 817.022.16
+Die Berichtigung vom 5. Febr. 2019 betrifft nur den italienischen Text (AS 2019 519).
+
+19
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Produktspezifische Kennzeichnungsvorschriften bleiben vorbehalten.
 4 Bei
 
@@ -1457,14 +1457,7 @@ lus delbrueckii ssp. bulgaricus und Streptococcus thermophilus hergestellt.
 
 tococcus thermophilus und gesundheitlich unbedenklichen Lactobacillus-Species
 hergestellt.
-
-20
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 46
-
-817.022.108
 
 Anforderungen an Joghurt
 
@@ -1474,6 +1467,10 @@ heiten der Mikroorganismen nach Artikel 45 je Gramm vorhanden sein.
 2 Joghurt kann zusätzlich andere geeignete Mikroorganismen enthalten.
 3 Bezüglich des Milchfettgehaltes gilt für:
 
+20
+
+Lebensmittel tierischer Herkunft. V des EDI
+
 a.
 
 Magerjoghurt oder entrahmtes Joghurt: höchstens 5 g/kg;
@@ -1481,6 +1478,8 @@ Magerjoghurt oder entrahmtes Joghurt: höchstens 5 g/kg;
 b.
 
 teilentrahmtes Joghurt: mehr als 5 g und weniger als 35 g/kg;
+
+817.022.108
 
 c.
 
@@ -1530,14 +1529,15 @@ Art des Erzeugnisses weiterbehandelt oder gereift werden.
 2 Ungereifter Käse oder Frischkäse ist Käse, der unmittelbar nach der Herstellung
 
 genussfertig ist; dazu gehören namentlich Quark, Mozzarella, Hüttenkäse, Frischkäsegallerte und Mascarpone.
+3 Gereifter Käse ist Käse, der erst genussfertig ist, wenn er während einer bestimmten Zeit und unter definierten Bedingungen gereift worden ist; dazu gehören namentlich Käse mit schimmelgereifter, geschmierter oder trockener Rinde oder auch
+rindenlos gereifter Käse.
+
 21
 
 817.022.108
 
 Lebensmittel und Gebrauchsgegenstände
 
-3 Gereifter Käse ist Käse, der erst genussfertig ist, wenn er während einer bestimmten Zeit und unter definierten Bedingungen gereift worden ist; dazu gehören namentlich Käse mit schimmelgereifter, geschmierter oder trockener Rinde oder auch
-rindenlos gereifter Käse.
 4 Bei der Herstellung von gereiftem Käse dürfen nebst den Verarbeitungshilfsstoffen
 
 lediglich Milchbestandteile zugegeben werden.
@@ -1561,7 +1561,7 @@ von Speisesalz.
 a.
 
 die Behandlung der Käseoberfläche mit Spirituosen nach den Artikeln
-122–149 der Verordnung des EDI vom 16. Dezember 201617 über Getränke,
+122–149 der Verordnung des EDI vom 16. Dezember 201618 über Getränke,
 sowie mit Wein, Obstwein und Essig;
 
 b.
@@ -1603,7 +1603,7 @@ Fettgehalts- und Festigkeitsstufen
 
 gehaltsstufen eingeteilt:
 
-17
+18
 
 22
 
@@ -1637,10 +1637,6 @@ Halbfettkäse
 
 250–349 g/kg;
 
-SR 817.022.12
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 f.
 
 Viertelfettkäse
@@ -1652,6 +1648,10 @@ g.
 Magerkäse
 
 weniger als 150 g/kg.
+
+SR 817.022.12
+
+Lebensmittel tierischer Herkunft. V des EDI
 
 817.022.108
 
@@ -1692,10 +1692,10 @@ Kennzeichnung
 
 1 Käse darf anstelle einer Sachbezeichnung eine Käsebezeichnung tragen. Als solche
 
-gelten Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 199718
+gelten Bezeichnungen, die nach der GUB/GGA-Verordnung vom 28. Mai 199719
 oder nach einem für die Schweiz bindenden völkerrechtlichen Vertrag geschützt
 sind.
-2 Zusätzlich zu den Angaben nach Artikel 3 LIV19 sind anzugeben:
+2 Zusätzlich zu den Angaben nach Artikel 3 LIV20 sind anzugeben:
 
 a.
 
@@ -1724,15 +1724,18 @@ Temperatur von über 40 °C und weniger als 72 °C erwärmt wurde und die Milch
 einen positiven Phosphatasetest aufweist.
 4 Die Bezeichnung «pasteurisiert» oder «aus pasteurisierter Milch» kann verwendet
 
-werden, wenn die Milch oder die Käsemasse zu einem Zeitpunkt des Herstellungsprozesses eine der Pasteurisation nach Artikel 49 Absatz 1 Buchstabe a HyV20
+werden, wenn die Milch oder die Käsemasse zu einem Zeitpunkt des Herstellungsprozesses eine der Pasteurisation nach Artikel 49 Absatz 1 Buchstabe a HyV21
 entsprechende Hitzebehandlung erfahren hat.
 5 Ist die gesamte für die Käsefabrikation verwendete Milchmenge Rohmilch nach
 
 Artikel 32 Absatz 2, so kann in Abweichung von Absatz 2 Buchstabe d in geeigneter
 Weise darauf hingewiesen werden.
-18
+6 Anstelle des Fettgehalts nach Artikel 41 Absatz 1 Buchstabe a ist die Fettgehalts-
+
+stufe nach Artikel 52 Absatz 1 oder als Prozent Fett i. T. anzugeben.
 19
 20
+21
 
 SR 910.12
 SR 817.022.16
@@ -1744,9 +1747,6 @@ SR 817.024.1
 
 Lebensmittel und Gebrauchsgegenstände
 
-6 Anstelle des Fettgehalts nach Artikel 41 Absatz 1 Buchstabe a ist die Fettgehalts-
-
-stufe nach Artikel 52 Absatz 1 oder als Prozent Fett i. T. anzugeben.
 7 Wird Käse aus Ziegen- oder Schafmilch nicht ausschliesslich aus Ziegen- oder
 
 Schafmilch hergestellt, so sind folgende Sachbezeichnungen zu verwenden:
@@ -1767,7 +1767,7 @@ Stempeln der Käserinde
 Zum Stempeln von Käserinde dürfen verwendet werden:
 a.
 
-die nach der ZuV21 zum Färben von Lebensmitteln zugelassenen Zusatzstoffe;
+die nach der ZuV22 zum Färben von Lebensmitteln zugelassenen Zusatzstoffe;
 
 b.
 
@@ -1804,26 +1804,24 @@ Art. 58
 Fertig-Fondue
 
 Fertig-Fondue ist ein Erzeugnis, das aus Käse und weiteren Zutaten unter Anwendung von Wärme und einem Emulsionsprozess hergestellt wird.
-
-21
-
-24
-
-SR 817.022.31
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 59
-
-817.022.108
 
 Anforderungen an Fertig-Fondue
 
 1 Fertig-Fondue muss folgende Zusammensetzungsmerkmale aufweisen:
 
 a
+22
+
+24
 
 Die Trockenmasse muss mindestens 300 g/kg Endprodukt betragen.
+
+SR 817.022.31
+
+817.022.108
+
+Lebensmittel tierischer Herkunft. V des EDI
 
 b.
 
@@ -1840,6 +1838,8 @@ a.
 
 Rahmstufe
 
+mindestens 500 g/kg;
+
 b.
 
 Vollfettstufe
@@ -1853,8 +1853,6 @@ Halbfettstufe
 200–399 g/kg.
 
 Art. 61
-
-mindestens 500 g/kg;
 
 Schmelzkäse und Streichschmelzkäse
 
@@ -1908,14 +1906,7 @@ Anforderungen an Schmelzkäse und Streichschmelzkäse
 trockenmasse bestehen.
 2 Der Fett i. T. muss dem in der Bezeichnung genannten Käse entsprechen.
 3 Entsprechend dem Fett i. T. muss die Trockenmasse betragen:
-
-25
-
-817.022.108
-
 Fettgehaltsstufe
-
-Lebensmittel und Gebrauchsgegenstände
 
 mindestens
 Fett i. T. in g/kg
@@ -1957,6 +1948,22 @@ Dreiviertelfett
 450
 
 400
+25
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
+Fettgehaltsstufe
+
+mindestens
+Fett i. T. in g/kg
+
+Schmelzkäse
+mind. T in g/kg
+
+Streichschmelzkäse
+mind. T in g/kg
 
 Halbfett
 
@@ -2001,13 +2008,13 @@ beim Schmelzen von weichem Käse: mindestens 350 g/kg.
 a.
 
 Wird zusammen mit der Sachbezeichnung eine Bezeichnung verwendet, die
-nach der GUB/GGA-Verordnung vom 28. Mai 199722 oder nach einem für
+nach der GUB/GGA-Verordnung vom 28. Mai 199723 oder nach einem für
 die Schweiz bindenden völkerrechtlichen Vertrag geschützt ist, so darf ausschliesslich der genannte Käse eingeschmolzen sein.
 
 b.
 
 Wird zusammen mit der Sachbezeichnung eine Herkunftsangabe nach dem
-Markenschutzgesetz vom 28. August 199223 verwendet, so muss die
+Markenschutzgesetz vom 28. August 199224 verwendet, so muss die
 Schmelzmischung mindestens 750 g/kg des genannten Käses enthalten. Der
 übrige Käse muss dem genannten Käse ähnlich sein.
 
@@ -2026,12 +2033,6 @@ se pro Kilogramm bestehen.
 3 Entsprechend dem Fett i. T. muss das Endprodukt die folgende Trockenmasse
 
 aufweisen:
-
-22
-23
-
-26
-
 a.
 
 bei 450 g/kg (Fett i. T.) und mehr: mindestens 400 g/kg;
@@ -2040,14 +2041,7 @@ b.
 
 bei weniger als 450 g/kg (Fett i. T.): mindestens 200 g/kg.
 
-SR 910.12
-SR 232.11
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 64
-
-817.022.108
 
 Kennzeichnung
 
@@ -2055,6 +2049,19 @@ Kennzeichnung
 
 in Käseerzeugnissen die Geschmacksgebung durch Gewürze, Kräuter, Behandlung
 mit Rauch, Spirituosen oder andere Zutaten anzugeben.
+
+23
+24
+
+26
+
+SR 910.12
+SR 232.11
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
+
 2 Bei
 
 Käsezubereitungen und Fertig-Fondue kann, bezogen auf den Käseanteil,
@@ -2119,12 +2126,6 @@ b.
 
 Zitronensäure;
 
-27
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 c.
 
 Essigsäure;
@@ -2142,8 +2143,12 @@ Speisesalz;
 b.
 
 Gewürze und Kräuter sowie daraus hergestellte Extrakte;
+27
 
+817.022.108
 c.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Räuchern.
 
@@ -2184,9 +2189,6 @@ Art. 70
 Fettgehaltsstufen
 
 Für Rahm gelten folgende Fettgehaltsstufen:
-
-28
-
 a.
 
 «Halbrahm» oder «Kaffeerahm»: mindestens 150 g Milchfett/kg;
@@ -2200,11 +2202,7 @@ c.
 
 «Doppelrahm»: mindestens 450 g Milchfett/kg.
 
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 71
-
-817.022.108
 
 Kennzeichnung
 
@@ -2213,7 +2211,17 @@ Kennzeichnung
 verwenden.
 2 Wird Rohrahm vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach
 
-Artikel 3 LIV24 anzubringen:
+Artikel 3 LIV25 anzubringen:
+25
+
+28
+
+SR 817.022.16
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
+
 a.
 
 ein Hinweis auf die Lagertemperatur;
@@ -2261,17 +2269,7 @@ Milchbestandteilen und Wasser enthält.
 5 Butterfraktionen sind Produkte, die mittels physikalischer Prozesse aus Butterfett
 
 gewonnen werden und in ihren Schmelzeigenschaften verändert worden sind.
-
-24
-
-SR 817.022.16
-
-29
-
-817.022.108
 Art. 73
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Butter, Milchstreichfette, Butterzubereitungen
 und andere Butterprodukte
@@ -2308,7 +2306,13 @@ Butterzubereitungen
 
 mindestens 620 g/kg;
 
+29
+
+817.022.108
+
 f.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Milchstreichfette
 
@@ -2365,13 +2369,6 @@ Prozenten zu ergänzen.
 
 Zutaten hergestellt, so ist die Sachbezeichnung mit dem Hinweise «unpasteurisiert»
 zu ergänzen.
-
-30
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
-
 4 Butter nach Artikel 73 Absatz 1 Buchstabe a kann auch als «Milchrahmbutter»,
 
 «Süssrahmbutter» oder «gesäuerte Butter» bezeichnet werden, wenn sie aus den
@@ -2384,6 +2381,12 @@ ter» bezeichnet werden.
 
 Butter tragen, wie «Buttergebäck» oder «Margarine mit Butter», darf als Zutat
 Butter jeder Art nach Absatz 1 Buchstaben a–c verwendet werden.
+30
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
+
 7 Dreiviertelfettbutter darf auch als «Butter, fettreduziert» und Halbfettbutter als
 
 «Butter, leicht» oder «Butter, light» bezeichnet werden.
@@ -2430,13 +2433,8 @@ bei der Käse- oder Kaseinherstellung anfällt.
 2 Sauermolke ist Molke, deren Laktose ganz oder teilweise durch geeignete Mikro-
 
 organismen zu Milchsäure vergoren worden ist.
-31
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Gesäuerte Molke wird durch Zugabe von geeigneten Säuerungsmitteln zu Molke
+
 hergestellt.
 4 Entmineralisierte Molke ist Molke, der mit geeigneten Verfahren die Mineralstoffe
 
@@ -2449,6 +2447,12 @@ Milchserum
 
 Fettes aus Milch oder Molke.
 2 Für saures und gesäuertes Milchserum gilt Artikel 79 Absätze 2 und 3 sinngemäss.
+
+31
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
 
 9. Abschnitt:
 Konzentrierte Milch, Milchpulver, Milchproduktepulver und
@@ -2485,14 +2489,14 @@ milch)
 
 mindestens 75 g/kg;
 
-mindestens 265 g/kg
+c. fettangereicherte, konzentrierte
+Milch
 
 mindestens 150 g/kg.
 
 a. konzentrierte Magermilch (Kondensmagermilch)
 
-c. fettangereicherte, konzentrierte
-Milch
+mindestens 265 g/kg
 
 2 Für gezuckerte konzentrierte Milch gelten die Werte nach Absatz 1 unter entspre-
 
@@ -2501,18 +2505,14 @@ chender Berücksichtigung des Zuckeranteils.
 
 34 Prozent der fettfreien Milchtrockenmasse standardisiert werden. Zur Standardisierung des Milcheiweissgehaltes sind ausschliesslich Milchbestandteile zulässig.
 Das Verhältnis zwischen Molkenprotein und Kasein darf nicht verändert werden.
-32
-
-817.022.108
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 83
 
 Anforderungen an Milchpulver
 
 1 Der Wassergehalt darf nicht mehr als 50 g/kg Milchpulver betragen.
 2 Milchpulver muss folgende Fettgehalte aufweisen:
+
+32
 
 a.
 
@@ -2533,6 +2533,10 @@ Vollmilchpulver
 
 mindestens 260 g/kg und
 weniger als 420 g/kg;
+
+817.022.108
+
+Lebensmittel tierischer Herkunft. V des EDI
 
 d.
 
@@ -2577,12 +2581,6 @@ angegeben werden.
 
 dürfen nicht als Vollmilchprodukte bezeichnet werden.
 
-33
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 12. Kapitel: Kolostrum und Erzeugnisse auf Kolostrumbasis
 Art. 86
 
@@ -2600,6 +2598,13 @@ Art. 87
 Kennzeichnung
 
 1 Die Sachbezeichnung von Kuhkolostrum ist «Kolostrum».
+
+33
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Erzeugnisse, die auf Basis von Kuhkolostrum hergestellt sind, müssen den Hinweis
 
 «kolostrumhaltig» tragen.
@@ -2625,8 +2630,6 @@ kochten Keimzellen eines Haushuhnes (Gallus domesticus) oder anderer Vogelarten.
 Sie sind zum unmittelbaren menschlichen Konsum oder zur Herstellung von Eiprodukten geeignet.
 2 Das Ei besteht aus:
 
-34
-
 a.
 
 dem Eidotter oder Eigelb: dem innersten, homogen gelblich durchscheinenden Teil des Eis;
@@ -2639,10 +2642,6 @@ c.
 
 der Schalenhaut: der zwischen der Kalkschale und dem Eiweiss liegenden
 Membran.
-
-Lebensmittel tierischer Herkunft. V des EDI
-
-817.022.108
 
 3 Als
 
@@ -2662,6 +2661,8 @@ Anforderungen an Eier mit Mängeln
 kel 90 Absatz 2 bleibt vorbehalten.
 2 Nicht als Lebensmittel dürfen verwendet werden:
 
+34
+
 a.
 
 angeschlagene Eier oder Brucheier: Eier mit zersprungener Schale und zerrissener Schalenhaut;
@@ -2670,7 +2671,11 @@ b.
 
 aus dem Brutapparat stammende, unbefruchtete Eier;
 
+Lebensmittel tierischer Herkunft. V des EDI
+
 c.
+
+817.022.108
 
 Schiereier: angebrütete Eier mit abgestorbener Frucht.
 
@@ -2715,13 +2720,6 @@ Trockenmasse nicht überschreiten.
 
 darf 1 g/kg Trockenmasse nicht überschreiten. Bei fermentierten Erzeugnissen muss
 dieser Wert dem vor der Fermentierung ermittelten Wert entsprechen.
-
-35
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Die Reste von Schalen, Schalenhaut und anderen Teilchen in Eiprodukten dürfen
 
 100 mg/kg Eiprodukt nicht überschreiten.
@@ -2732,9 +2730,12 @@ Art. 92
 
 Eier
 
-1 Werden die Eier vorverpackt abgegeben, so sind die Angaben nach Artikel 3 LIV25
+1 Werden die Eier vorverpackt abgegeben, so sind die Angaben nach Artikel 3 LIV26
 
 zu ergänzen mit:
+
+26
+
 a.
 
 einem Hinweis auf die Lagertemperatur, falls das Produkt gekühlt abgegeben wird;
@@ -2744,10 +2745,18 @@ b.
 der Eierstückzahl und dem Nettogewicht oder der Eierstückzahl und dem
 Mindestgewicht pro Ei in Gramm.
 
+SR 817.022.16
+
+35
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Wird das Legedatum angegeben, so muss es deutlich als solches erkennbar sein.
 3 Die Angabe des Produktionslandes kann abgekürzt werden. Als Abkürzung ist
 
-ausschliesslich der ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif26 in der Fassung vom 1. Januar 2015 zugelassen.
+ausschliesslich der ISO 2-Code nach dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif27 in der Fassung vom 1. Januar 2015 zugelassen.
 4 Das Mindesthaltbarkeitsdatum nach Artikel 13 Absatz 1 LIV ist auf höchstens 28
 
 Tage nach dem Legen festzusetzen.
@@ -2755,15 +2764,7 @@ Art. 93
 
 Eiprodukte
 
-Zusätzlich zu den Angaben nach Artikel 3 LIV27 sind anzugeben:
-
-25
-26
-27
-28
-
-36
-
+Zusätzlich zu den Angaben nach Artikel 3 LIV28 sind anzugeben:
 a.
 
 bei Eiprodukten, die nicht für den Einzelhandel, sondern als Zutaten für die
@@ -2777,20 +2778,10 @@ in Massenprozenten bezogen auf das Endprodukt;
 
 c.
 
-bei Flüssigei nach Artikel 57 Absatz 7 HyV28: zusätzlich zur Angabe nach
+bei Flüssigei nach Artikel 57 Absatz 7 HyV29: zusätzlich zur Angabe nach
 Buchstabe b «nichtpasteurisiertes Flüssigei – am Bestimmungsort zu behandeln» sowie das Datum und die Uhrzeit des Aufschlagens.
 
-SR 817.022.16
-Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
-eingesehen und bezogen werden.
-SR 817.022.16
-SR 817.024.1
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 94
-
-817.022.108
 
 Eier, die nicht von Hühnern stammen
 
@@ -2806,6 +2797,21 @@ Aufschrift tragen wie: «Vor Genuss mindestens 10 Minuten kochen!».
 Art. 95
 Zum Färben von Eierschalen und zum Stempeln von Eiern dürfen die Farbstoffe
 nach Anhang 6 verwendet werden.
+
+27
+28
+29
+
+36
+
+Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
+eingesehen und bezogen werden.
+SR 817.022.16
+SR 817.024.1
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
 
 14. Kapitel: Honig, Gelée royale und Blütenpollen
 1. Abschnitt: Honig
@@ -2837,13 +2843,7 @@ Waben dürfen dabei nicht oder nur schonend auf höchstens 45 °C erwärmt werde
 9 Pollen ist ein natürlicher Bestandteil von Honig und ist keine Zutat im Sinne von
 
 Artikel 2 Absatz 1 Ziffer 20 LGV.
-
-37
-
-817.022.108
 Art. 97
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
@@ -2877,6 +2877,12 @@ e.
 
 Presshonig.
 
+37
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Waben-
 
 oder Scheibenhonig sowie Honig mit Wabenteilen müssen als solche
@@ -2907,7 +2913,7 @@ Honig überwiegend aus diesen stammt und wenn er deren sensorische, physikalisch
 b.
 
 einen regionalen, territorialen oder topografischen Namen, wenn der Honig
-aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 199729 bleiben vorbehalten.
+aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 199730 bleiben vorbehalten.
 
 2. Abschnitt: Gelée royale
 Art. 99
@@ -2915,18 +2921,7 @@ Art. 99
 Begriff
 
 Gelée royale ist das Sekretionsprodukt des Schlunddrüsensystems der Arbeiterbienen.
-
-29
-
-38
-
-SR 910.12
-
-Lebensmittel tierischer Herkunft. V des EDI
-
 Art. 100
-
-817.022.108
 
 Anforderungen
 
@@ -2940,6 +2935,16 @@ Sachbezeichnung
 
 Gelée royale kann auch die Sachbezeichnung «Weiselfuttersaft», «Königinnenkost»
 oder «Königinnenfuttersaft» tragen.
+
+30
+
+38
+
+SR 910.12
+
+Lebensmittel tierischer Herkunft. V des EDI
+
+817.022.108
 
 3. Abschnitt: Blütenpollen
 Art. 102
@@ -2969,18 +2974,12 @@ Art. 104
 dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 2 Es kann Übergangsbestimmungen festlegen.
 
-39
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 16. Kapitel: Schlussbestimmungen
 Art. 105
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 200530 über Lebensmittel tierischer
+Die Verordnung des EDI vom 23. November 200531 über Lebensmittel tierischer
 Herkunft wird aufgehoben.
 Art. 106
 
@@ -2988,15 +2987,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-30
-
-40
+31
 
 [AS 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
 
+39
+
 817.022.108
 
-Lebensmittel tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 1
 (Art. 6 Abs. 4 und 10 Abs. 7)
@@ -3006,8 +3005,8 @@ Fett
 (%)
 
 Verhältnis zwischen
-Bindegewebeeiweiss31
-und Fleischeiweiss32
+Bindegewebeeiweiss32
+und Fleischeiweiss33
 (%)
 
 mageres Hackfleisch
@@ -3034,30 +3033,30 @@ Hackfleisch von anderen Tierarten
 
 ≤15
 
-31
 32
+33
+
+40
 
 Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8
 vervielfältigte Gehalt an Hydroxyprolin.
 Als Fleischeiweiss gilt der mit dem Faktor 6,25 vervielfältigte Gehalt an Gesamtstickstoff.
 
-41
-
 817.022.108
 
-Lebensmittel und Gebrauchsgegenstände
+Lebensmittel tierischer Herkunft. V des EDI
 
 Anhang 2
 (Art. 10 Abs. 1 Bst. a)
 
 Höchstwerte der Fett- und Bindegewebeanteile für Zutaten,
-die mit dem Begriff «X33-fleisch» bezeichnet werden
+die mit dem Begriff «X34-fleisch» bezeichnet werden
 Spezies
 
 Fett
 (%)
 
-Bindegewebe34
+Bindegewebe35
 (%)
 
 Säugetiere, ausgenommen Kaninchen und Schweine,
@@ -3079,17 +3078,18 @@ Vögel und Kaninchen
 
 10
 
-33
 34
-
-42
+35
 
 X = Tierart
 Der Bindegewebeanteil wird berechnet aufgrund des Verhältnisses zwischen Kollagengehalt und Fleischeiweissgehalt. Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
 
-Lebensmittel tierischer Herkunft. V des EDI
+41
 
 817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 3
 (Art. 19 Abs. 1 Bst. b)
 
@@ -3103,11 +3103,11 @@ Haken und Langleinen
 Dredgen
 Reusen und Fallen
 
-43
+42
 
 817.022.108
 
-Lebensmittel und Gebrauchsgegenstände
+Lebensmittel tierischer Herkunft. V des EDI
 
 Anhang 4
 (Art. 30 Abs. 4 und 31 Abs. 2)
@@ -3122,11 +3122,11 @@ Verfeinern
 
 Feintalg
 (Premier
-jus)35
+jus)36
 
 anderer
 
-ffa36 (m/m
+ffa37 (m/m
 Ölsäure
 in %) max.
 
@@ -3134,10 +3134,10 @@ in %) max.
 
 1,25
 
-POZ37 max.
+POZ38 max.
 
 4
-meq38/
+meq39/
 kg
 
 4
@@ -3207,13 +3207,11 @@ Normal
 
 Normal
 
-35
-
 36
+
 37
 38
-
-44
+39
 
 Normal
 
@@ -3223,9 +3221,12 @@ ffa = freie Fettsäuren
 Peroxidzahl in meq O2/kg
 meq = Milliäquivalent
 
-Lebensmittel tierischer Herkunft. V des EDI
+43
 
 817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 5
 (Art. 73 Abs. 2)
 
@@ -3243,19 +3244,18 @@ Für den pH-Wert im Serum gilt:
 2.1 für Süssrahmbutter: mindestens 6,0;
 2.2 für gesäuerte Butter höchstens 5,5.
 
-45
+44
+
+Lebensmittel tierischer Herkunft. V des EDI
 
 817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 6
 (Art. 95)
 
 Zulässige Farbstoffe für Eier
 1. Färben von Eierschalen
 Zum Färben von Eierschalen dürfen verwendet werden:
-1.1 die vom EDI in der ZuV39 als Lebensmittel-Zusatzstoffe zugelassenen Farbstoffe;
+1.1 die vom EDI in der ZuV40 als Lebensmittel-Zusatzstoffe zugelassenen Farbstoffe;
 1.2 Brillantgrün (CI-Nr. 42040);
 1.3 Viktoriablau (CI-Nr. 44045);
 1.4 Rhodamin B (CI-Nr. 45170);
@@ -3273,15 +3273,15 @@ Zum Stempeln von Eiern dürfen verwendet werden:
 2.1 die in den Ziffern 1,1, 1.4 und 1.5 genannten Farbstoffe;
 2.2 Methylviolett B (CI-Nr. 42535).
 
-39
-
-46
+40
 
 SR 817.022.31
 
+45
+
 817.022.108
 
-Lebensmittel tierischer Herkunft. V des EDI
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 7
 (Art. 97)
@@ -3334,25 +3334,27 @@ Süssklee (Hedysarum), Roter Eukalyptus (Eucalyptus camadulensis), Eucryphia luc
 höchstens 10 g/100 g
 c) Honig von Lavendel (Lavandula spp.), Borretsch (Borago officinalis)
 höchstens 15 g/100 g
-
-47
-
-817.022.108
-
 3.2
+
+46
+
+Wassergehalt
+a) Im Allgemeinen
+b) Honig von Heidekraut (Calluna) und Backhonig im Allgemeinen
+
+höchstens 20 %
+höchstens 23 %
+
+Lebensmittel tierischer Herkunft. V des EDI
 
 3.3
 
 3.4
 
-Lebensmittel und Gebrauchsgegenstände
+817.022.108
 
-Wassergehalt
-a) Im Allgemeinen
-b) Honig von Heidekraut (Calluna) und Backhonig im Allgemeinen
 c) Backhonig von Heidekraut (Calluna)
 
-höchstens 23 %
 höchstens 25 %
 
 Gehalt an wasserunlöslichen Stoffen
@@ -3362,12 +3364,10 @@ b) Presshonig
 höchstens 0,1 g/100 g
 höchstens 0,5 g/100 g
 
-höchstens 20 %
-
 Elektrische Leitfähigkeit
 a) Honigarten im Allgemeinen und Mischungen
 dieser Honigarten
-höchstens 0,8 mS40/cm
+höchstens 0,8 mS41/cm
 b) Honigtauhonig und Kastanienhonig und Mischungen dieser Honigarten
 mindestens 0,8 mS/cm
 Den unter den Buchstaben a und b festgelegten Anforderungen müssen die
@@ -3390,8 +3390,8 @@ Hydroxymethylfurfuralgehalt (HMF), bestimmt nach Behandlung und Mischung
 a) Im Allgemeinen mit Ausnahme von Backhöchstens 40 mg/kg (vorhonig
 behaltlich der Bestimmungen unter Nr. 3.7 Buchstabe b)
 b) Honig mit angegebenem Ursprung in Regionen mit tropischem Klima und Mischungen
-solcher Honigarten untereinander
 höchstens 80 mg/kg
+solcher Honigarten untereinander
 
 3.7.
 
@@ -3403,8 +3403,14 @@ Enzymgehalt, wie Zitrushonig, und einem
 HMF-Gehalt von höchstens 15 mg/kg
 mindestens 3
 
-40
+41
+
+mS = Millisiemens
+
+47
+
+817.022.108
 
 48
 
-mS = Millisiemens
+Lebensmittel und Gebrauchsgegenstände
