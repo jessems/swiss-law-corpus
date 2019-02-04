@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "180.100"
 title: "Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti"
 lang: "it"
-version: "2016-04-18"
-source: "https://www.lexfind.ch/tolv/103314/it"
+version: "2019-02-05"
+source: "https://www.lexfind.ch/tolv/103318/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19928"
 format: "pdf"
 ---
@@ -127,11 +127,10 @@ Circolo delle Isole: Ascona, Brissago, Ronco sopra Ascona, Losone.
 Circolo di Onsernone:43 44 45 Onsernone.46
 Circolo del Gambarogno:47 48 Gambarogno.
 Circolo della Melezza:49 50 Centovalli, Terre di Pedemonte.51
-Circolo della Verzasca:52 53 Lavertezzo, Vogorno, Corippo, Brione (Verzasca), Frasco, Sonogno,
-Cugnasco-Gerra.
+Circolo della Verzasca:52 53 Verzasca, Cugnasco-Gerra, Lavertezzo.
 Circolo della Navegna:54 55 Tenero-Contra, Minusio, Mergoscia, Brione sopra Minusio, Gordola.
 DISTRETTO DI VALLEMAGGIA
-
+Circolo della Rovana:56 57 Cevio, Linescio, Cerentino, Campo (Vallemaggia), Bosco/Gurin.
 La Costituzione del 1814 ha sostituito alla denominazione di Sala quella di Tesserete e fissato il
 capoluogo del Circolo a Tesserete - BU 1813/14, 276.
 39 Con DL 4.12.2007 i Comuni di Bioggio, Capriasca e Lugaggia sono stati aggregati in un solo Comune
@@ -163,21 +162,22 @@ di Intragna - BU 1972, 68.
 Comune denominato Centovalli - BU 2009, 332.
 51 Con DL 5.6.2012 i Comuni di Cavigliano, Tegna e Verscio sono stati aggregati in un nuovo Comune
 denominato Terre di Pedemonte - BU 2012, 371.
-52 Con DL 10.3.2014 i Comuni di Brione Verzasca, Corippo, Frasco, Sonogno e Vogorno sono stati
-aggregati in un nuovo Comune denominato Comune di Verzasca - BU 2014, 223; l’entrata in vigore del
-DL è sospesa per decreto 27.6.2014 del Presidente della I Corte di diritto pubblico del Tribunale federale
-- BU 2014, 464.
-53 Con DL 17.9.2007 i Comuni di Cugnasco e Gerra Verzasca sono stati aggregati in un nuovo Comune
+52 Con DL 17.9.2007 i Comuni di Cugnasco e Gerra Verzasca sono stati aggregati in un nuovo Comune
 denominato Comune di Cugnasco-Gerra - BU 2007, 666.
+53 Con DL 10.12.2018 i Comuni di Brione (Verzasca), Corippo, Frasco, Sonogno, Vogorno e i territori in
+valle dei Comuni di Cugnasco-Gerra e di Lavertezzo sono stati aggregati in un nuovo Comune
+denominato Comune di Verzasca – BU 2019, 40.
 54 Il capoluogo è fissato a Tenero, con DL 19.5.1840 - BU 1841/43, 234.
 55 Con DL 17.9.2007 il Comune di Cugnasco è stato aggregato in un solo Comune denominato Comune
 di Cugnasco-Gerra - BU 2007, 666.
+56 Con DL 25.1.2005, i Comuni di Cevio, Bignasco e Cavergno sono stati aggregati in un nuovo Comune
+denominato Comune di Cevio - BU 2005, 110.
 38
 
 3
 
 180.100
-Circolo della Rovana:56 57 Cevio, Linescio, Cerentino, Campo (Vallemaggia), Bosco/Gurin.
+
 Circolo della Maggia:58 59 Maggia, Avegno Gordevio.
 Circolo della Lavizzara:60 61 Lavizzara.
 DISTRETTO DI BELLINZONA62
@@ -190,10 +190,9 @@ DISTRETTO DI BLENIO
 Circolo di Malvaglia:69 Serravalle.
 Circolo di Acquarossa:70 Acquarossa.
 Circolo di Olivone:71 72 73 Blenio.
-Con DL 25.1.2005, i Comuni di Cevio, Bignasco e Cavergno sono stati aggregati in un nuovo Comune
-denominato Comune di Cevio - BU 2005, 110.
-57 I Comuni di Niva e Cimalmotto sono fusi al Comune di Campo (Vallemaggia).
-58 Con DL 8.10.2003 i Comuni di Aurigeno, Coglio, Giumaglio, Lodano, Maggia, Moghegno e Someo
+DISTRETTO DI LEVENTINA
+I Comuni di Niva e Cimalmotto sono fusi al Comune di Campo (Vallemaggia).
+Con DL 8.10.2003 i Comuni di Aurigeno, Coglio, Giumaglio, Lodano, Maggia, Moghegno e Someo
 sono stati aggregati in un solo Comune denominato Comune di Maggia - BU 2003, 405.
 59
 Con DL 17.9.2007 i Comuni di Avegno e Gordevio sono stati aggregati in un solo Comune
@@ -227,13 +226,12 @@ Ponto Valentino e Prugiasco sono stati aggregati in un solo Comune denominato Co
 72 Con DL 25.1.2005 i Comuni di Aquila, Campo Blenio, Ghirone, Olivone e Torre sono stati aggregati in
 un nuovo Comune denominato Comune di Blenio - BU 2005, 108.
 73 Il Comune di Bottino è fuso con Ghirone nel 1836.
-56
+57
+58
 
 4
 
 180.100
-
-DISTRETTO DI LEVENTINA
 Circolo di Giornico: Giornico, Bodio, Personico, Pollegio.
 Circolo di Faido:74 75 76 77 Faido.
 Circolo di Quinto: Quinto, Prato Leventina,78 Dalpe.
@@ -253,7 +251,7 @@ Isone.
 Distretto di Riviera
 Circolo di Riviera: Osogna, Biasca, Cresciano, Claro, Iragna, Lodrino.
 
-Con DL 9.5.1853, il Comune di Calpiogna è diviso in due Comuni: Calpiogna e Campello - BU 1853,
+74 Con DL 9.5.1853, il Comune di Calpiogna è diviso in due Comuni: Calpiogna e Campello - BU 1853,
 36.
 75 Con DL 12.10.2005 i Comuni di Faido, Calonico, Chiggiogna e Rossura sono aggregati in un solo
 Comune denominato Comune di Faido - BU 2005, 406.
@@ -263,6 +261,5 @@ Mairengo e Osco sono stati aggregati in un nuovo Comune denominato Faido - BU 20
 77 Con DL 23.11.2015 i Comuni di Faido, Sobrio sono stati aggregati in un solo Comune denominato
 Faido - BU 2016, 5.
 78 Denominazione modificata con DL 14.10.1940 - BU 1940, 301.
-74
 
 5
