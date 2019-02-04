@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine animale (ODOA)"
 short: "ODOA"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20170501-it-pdf-a.pdf"
+version: "2019-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20190205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20190205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari di origine animale
 817.022.108
 
 (ODOA)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 5 febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 9, 10 capoverso 4 lettera a, 14 capoverso 1 e 36 capoversi 3 e 4
@@ -578,6 +578,7 @@ Requisiti
 alimentari possono essere impiegate solo le seguenti materie prime:
 
 5
+
 6
 
 8
@@ -599,13 +600,16 @@ d.
 
 pelli di volatili;
 
-e.
-
-legamenti e tendini;
-RS 817.190
+[RU 2005 5493, 2006 4807, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8
+n. II 2 5453 all. 2 n. II 2, 2013 3041, 2014 1691 all. 3 n. II 6, 2015 3629 5201all. n. II 3.
+RU 2017 411 art. 62 cpv. 1]. Ora l’O del 16 dic. 2016 (RS 817.190).
 RS 916.401
 
 Derrate alimentari di origine animale. O del DFI
+
+e.
+
+legamenti e tendini;
 
 f.
 
@@ -681,7 +685,6 @@ a.
 animali, incluse le piume, macellati in un macello autorizzato e sottoposti al
 controllo degli animali da macello, le cui carcasse sono risultate idonee al
 consumo umano in seguito all’ispezione della carne; o
-
 RS 817.022.31
 
 9
@@ -750,13 +753,6 @@ la data di imballaggio, costituita almeno da giorno e mese.
 ripartizione del contenuto dell’invio le etichette degli imballaggi e degli involucri di
 molluschi bivalvi vivi che non sono destinati al consumo in imballaggi singoli.
 
-Capitolo 7: Prodotti della pesca
-Art. 17
-
-Definizioni
-
-1 I prodotti della pesca comprendono:
-
 8
 
 10
@@ -766,6 +762,13 @@ RS 817.024.1
 Derrate alimentari di origine animale. O del DFI
 
 817.022.108
+
+Capitolo 7: Prodotti della pesca
+Art. 17
+
+Definizioni
+
+1 I prodotti della pesca comprendono:
 
 a
 
@@ -829,16 +832,9 @@ ti direttamente ai consumatori dai pescatori o dai produttori dell’acquacoltur
 
 la categoria di attrezzi da pesca impiegati devono essere presenti in ogni fase della
 catena alimentare.
-4 Per l’immissione sul mercato, i prodotti della pesca trattati ai sensi dell’articolo 42
-
-ORI10 devono essere muniti di un certificato del fabbricante, dal quale risulta il
-genere di trattamento a cui sono stati sottoposti. Fa eccezione la consegna diretta ai
-consumatori.
 9
-10
 
 RS 817.022.16
-RS 817.024.1
 
 11
 
@@ -846,6 +842,11 @@ RS 817.024.1
 
 Derrate alimentari e oggetti d’uso
 
+4 Per l’immissione sul mercato, i prodotti della pesca trattati ai sensi dell’articolo 42
+
+ORI10 devono essere muniti di un certificato del fabbricante, dal quale risulta il
+genere di trattamento a cui sono stati sottoposti. Fa eccezione la consegna diretta ai
+consumatori.
 5 In deroga alle disposizioni dell’allegato 2 parte A numero 2 OID, per i seguenti
 
 prodotti della pesca la denominazione specifica non deve essere seguita
@@ -896,13 +897,24 @@ cui all’allegato III sezione VII capitolo V numero 2 del regolamento (CE) n.
 3 I prodotti della pesca non trasformati appartenenti alle seguenti categorie di specie
 
 sono considerati impropri al consumo da parte dell’essere umano, qualora dal controllo organolettico emergano dubbi circa la loro freschezza e i controlli chimici
-dimostrino che i seguenti valori limite di azoto basico volatile totale (ABVT) sono
-superati:
 
+10
 11
 
 12
 
+RS 817.024.1
+Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del
+29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di
+origine animale, GU L 139 del 30.4.2004, pag. 55; da ultimo modificato dal regolamento
+(UE) n. 2016/355, GU L 67 del 12.3.2016, pag. 22.
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
+
+dimostrino che i seguenti valori limite di azoto basico volatile totale (ABVT) sono
+superati:
 a.
 
 25 mg di azoto/100 g di carne di pesce per le specie Sebastes spp., Helicolenus dactylopterus e Sebastichthys capensis;
@@ -911,16 +923,7 @@ b.
 
 30 mg di azoto/100 g di carne di pesce per le specie appartenenti alla famiglia dei Pleuronectidae, a eccezione dell’halibut (Hippoglossus spp.);
 
-Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del
-29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di
-origine animale, GU L 139 del 30.4.2004, pag. 55; da ultimo modificato dal regolamento
-(UE) n. 2016/355, GU L 67 del 12.3.2016, pag. 22.
-
-Derrate alimentari di origine animale. O del DFI
-
 c.
-
-817.022.108
 
 35 mg di azoto/100 g di carne di pesce per la specie Salmo salar nonché per
 le specie appartenenti alla famiglia dei Merluciidae e a quella dei Gadidae.
@@ -974,6 +977,12 @@ per campionatura.
 
 possono essere utilizzate per il consumo umano.
 
+13
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
+
 Capitolo 9:
 Oli e grassi commestibili di origine animale e prodotti derivati
 Sezione 1: Oli commestibili di origine animale
@@ -983,13 +992,7 @@ Definizione
 
 Gli oli commestibili di origine animale sono ottenuti dai tessuti adiposi di carcasse e
 pesci idonei al consumo umano. Essi sono costituiti prevalentemente da esteri glicerici degli acidi grassi naturali. Gli oli commestibili sono liquidi a temperatura ambiente.
-
-13
-
-817.022.108
 Art. 26
-
-Derrate alimentari e oggetti d’uso
 
 Requisiti degli oli commestibili di origine animale
 
@@ -1048,6 +1051,16 @@ risulta che soddisfano in particolare i criteri di freschezza.
 
 rie prime destinate alla produzione dell’olio di pesce grezzo siano sottoposte a un
 trattamento comprendente, a seconda della materia prima, le fasi di riscaldamento,
+12
+
+14
+
+RS 817.024.1
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
+
 pressatura, separazione, centrifugazione, trasformazione, raffinamento e purificazione prima che il prodotto finito sia immesso sul mercato.
 4 Se tutte le materie prime e il processo di produzione soddisfano i requisiti che si
 
@@ -1060,16 +1073,6 @@ Denominazione specifica
 1 Per l’olio commestibile di origine animale deve essere indicata la specie animale
 
 dalla quale è ottenuto.
-12
-
-14
-
-RS 817.024.1
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
-
 2 La denominazione specifica degli oli ottenuti da un’unica specie di pesce deve
 
 essere seguita dal nome scientifico della famiglia di pesci in questione. La denominazione specifica degli altri oli di pesce è «olio di pesce».
@@ -1114,6 +1117,13 @@ essere costituite da tessuti adiposi e ossa contenenti il meno possibile di sang
 
 2 Per la fusione delle materie prime ai fini della produzione di grassi commestibili
 non possono essere utilizzati solventi.
+
+15
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
+
 3 Nei grassi commestibili da frittura la parte polare non deve essere superiore al 27
 
 per cento.
@@ -1128,13 +1138,6 @@ Denominazione specifica
 1 Per il grasso commestibile di origine animale deve essere indicata la specie anima-
 
 le dalla quale è ottenuto.
-
-15
-
-817.022.108
-
-Derrate alimentari e oggetti d’uso
-
 2 Il grasso commestibile che soddisfa i requisiti dell’allegato 4 può essere caratteriz-
 
 zato nel modo corrispondente.
@@ -1170,10 +1173,15 @@ Categorie di tenori di grasso nel latte pronto al consumo
 1 Per quanto riguarda il tenore di grasso nel latte vaccino pronto al consumo vale
 
 quanto segue:
-
 13
 
 16
+
+RS 817.024.1
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
 
 a.
 
@@ -1191,12 +1199,6 @@ c.
 
 il latte parzialmente scremato deve avere un tenore di grasso superiore a 5 g
 e inferiore a 35 g/kg;
-
-RS 817.024.1
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
 
 d.
 
@@ -1253,6 +1255,12 @@ latte. L’estrazione preliminare delle proteine del latte non è consentita.
 
 in glucosio e galattosio.
 
+17
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
+
 Sezione 3: Caratterizzazione
 Art. 36
 
@@ -1262,13 +1270,6 @@ Denominazione specifica
 
 minazioni di cui all’articolo 33 capoverso 1.
 2 Per il latte di altri mammiferi deve essere indicata la specie animale.
-
-17
-
-817.022.108
-
-Derrate alimentari e oggetti d’uso
-
 3 Il latte intero ai sensi dell’articolo 33 capoverso 1 lettera a può inoltre recare una
 
 menzione quale «con tenore naturale di grasso».
@@ -1323,7 +1324,19 @@ il latte crudo è consegnato preimballato, oltre alle indicazioni di cui
 all’articolo 3 OID15 devono figurare:
 a.
 
+14
+15
+
+18
+
 la temperatura di conservazione;
+
+RS 817.022.16
+RS 817.022.16
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
 
 b.
 
@@ -1339,17 +1352,6 @@ la menzione «conservare al riparo dalla luce».
 tamente i consumatori sul fatto che il latte crudo non è pronto al consumo e che deve
 essere riscaldato almeno a 70 °C prima di essere consumato. Inoltre, il punto di
 consegna è tenuto a informare sulla conservabilità e sulle condizioni di conservazione del latte crudo.
-14
-15
-
-18
-
-RS 817.022.16
-RS 817.022.16
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
 
 Capitolo 11: Prodotti a base di latte
 Sezione 1: Disposizioni generali
@@ -1378,10 +1380,8 @@ Caratterizzazione
 1 Nel caso dei prodotti a base di latte, oltre alle indicazioni di cui all’articolo 3
 
 OID16 devono figurare:
-a.
-
-il tenore di grasso in «g per kg», in «g per 100 g» o in percentuale («%»);
-
+a.17 il tenore di grasso nella parte di latte in «g per kg», in «g per 100 g» o in
+percentuale («%»);
 b.
 
 il tipo di trattamento termico.
@@ -1397,6 +1397,18 @@ dotti.
 
 10 cm2 e che sono contenuti in imballaggi multipli, le indicazioni di cui ai capoversi
 1 e 2 e all’articolo 3 OID devono figurare sull’imballaggio multiplo.
+16
+17
+
+RS 817.022.16
+Correzione del 5 feb. 2019 (RU 2019 519).
+
+19
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
+
 5 I prodotti a base di latte fabbricati con latte crudo secondo l’articolo 32 capoverso
 
 2, il cui processo di fabbricazione non presuppone un trattamento termico o un
@@ -1405,16 +1417,6 @@ trattamento fisico o chimico, devono recare la menzione «fabbricato con latte c
 
 fabbricazione e se sono presenti nel prodotto finito nella misura di almeno di 1
 milione di unità formanti colonia per grammo.
-
-16
-
-RS 817.022.16
-
-19
-
-817.022.108
-
-Derrate alimentari e oggetti d’uso
 
 Sezione 2: Latte acidulato, latte acidificato, yogurt e kefir
 Art. 42
@@ -1459,6 +1461,8 @@ formanti colonia dei microrganismi di cui all’articolo 45 per grammo.
 2 Lo yogurt può contenere anche altri microrganismi adeguati.
 3 Per quanto riguarda il tenore di grasso di latte vale quanto segue:
 
+20
+
 a.
 
 nello yogurt magro o nello yogurt scremato: al massimo 5 g/kg;
@@ -1471,13 +1475,16 @@ c.
 
 nello yogurt o nello yogurt intero: almeno 35 g/kg;
 
-d.
+Derrate alimentari di origine animale. O del DFI
 
-nello yogurt arricchito con panna, prodotto con latte e panna: almeno
-50 g/kg.
+d.
 
 Art. 47
 
+817.022.108
+
+nello yogurt arricchito con panna, prodotto con latte e panna: almeno
+50 g/kg.
 Denominazione specifica dello yogurt
 
 1 Lo yogurt di cui all’articolo 45 capoverso 1 deve avere la denominazione «yogurt».
@@ -1485,12 +1492,6 @@ Denominazione specifica dello yogurt
 
 deve essere completata con un’espressione, ad esempio «yogurt dolce», che informi
 in modo adeguato in merito alle proprietà dello yogurt modificate mediante lattobacilli specifici.
-20
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
-
 3 Per lo yogurt e lo yogurt ottenuto mediante altri tipi di colture parzialmente scremati o arricchiti con panna occorre menzionare, accanto alla denominazione specifica, il tenore di grasso in per cento in massa. L’indicazione del tenore di grasso si
 riferisce alla parte di latte.
 
@@ -1529,7 +1530,13 @@ crosta fiorita, a crosta untuosa, a crosta secca o anche maturato senza crosta.
 4 Nella fabbricazione di formaggio maturato devono essere aggiunti, oltre ai coadiu-
 
 vanti tecnologici, soltanto componenti del latte.
+
+21
+
+817.022.108
 Art. 51
+
+Derrate alimentari e oggetti d’uso
 
 Coadiuvanti tecnologici e procedimenti
 
@@ -1543,18 +1550,12 @@ b.
 
 l’impiego di coadiuvanti tecnologici di cui all’art. 24 ODerr e di sale commestibile.
 
-21
-
-817.022.108
-
-Derrate alimentari e oggetti d’uso
-
 2 Per conferire sapore sono permessi:
 
 a.
 
 il trattamento della superficie del formaggio con bevande spiritose secondo
-gli articoli 122–149 dell’ordinanza del DFI del 16 dicembre 201617 sulle bevande, nonché con vino, sidro e aceto;
+gli articoli 122–149 dell’ordinanza del DFI del 16 dicembre 201618 sulle bevande, nonché con vino, sidro e aceto;
 
 b.
 
@@ -1639,6 +1640,11 @@ meno di 150 g/kg.
 2 Il formaggio maturato è suddiviso secondo il tenore di acqua presente nel formag-
 
 gio sgrassato (tafs) nei seguenti gradi di consistenza:
+
+18
+
+22
+
 a.
 
 extra duro
@@ -1650,6 +1656,10 @@ b.
 duro
 
 più di 500 e fino a 540 g/kg;
+
+RS 817.022.12
+
+Derrate alimentari di origine animale. O del DFI
 
 c.
 
@@ -1663,31 +1673,22 @@ molle
 
 più di 650 g/kg.
 
+817.022.108
+
 3 Nel formaggio non maturato o formaggio fresco, il valore tafs può essere al mas-
 
 simo di 880 g/kg. Nella gelatina di formaggio fresco, il valore tafs deve essere
 superiore a 880 g/kg, ma al massimo di 890 g/kg.
-
-17
-
-22
-
-RS 817.022.12
-
-Derrate alimentari di origine animale. O del DFI
-
 Art. 53
-
-817.022.108
 
 Caratterizzazione
 
 1 Invece di una denominazione specifica, il formaggio può recare una denominazio-
 
 ne di formaggio. Sono considerate denominazioni di formaggio le denominazioni
-protette secondo DOP/IGP del 28 maggio 199718 oppure un trattato internazionale
+protette secondo DOP/IGP del 28 maggio 199719 oppure un trattato internazionale
 vincolante per la Svizzera.
-2 Oltre alle indicazioni di cui all’articolo 3 OID19 devono figurare:
+2 Oltre alle indicazioni di cui all’articolo 3 OID20 devono figurare:
 
 a.
 
@@ -1718,7 +1719,7 @@ positiva al test della fosfatasi.
 
 in una fase del processo di fabbricazione il latte o la massa di formaggio sono stati
 sottoposti a un trattamento termico corrispondente alla pastorizzazione secondo
-l’articolo 49 capoverso 1 lettera a ORI20.
+l’articolo 49 capoverso 1 lettera a ORI21.
 5 Se tutta la quantità di latte impiegata per la fabbricazione del formaggio è latte
 
 crudo ai sensi dell’articolo 32 capoverso 2, in deroga al capoverso 2 lettera d si può
@@ -1731,10 +1732,19 @@ percentuale di grasso s.s.
 
 esclusivamente latte di capra o latte di pecora, valgono le seguenti denominazioni
 specifiche:
-
-18
 19
 20
+21
+
+RS 910.12
+RS 817.022.16
+RS 817.024.1
+
+23
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
 
 a.
 
@@ -1748,23 +1758,14 @@ b.
 Y% di latte di pecora», se il latte destinato alla fabbricazione è composto di
 meno di 500 g/kg di latte di capra o di pecora.
 
-RS 910.12
-RS 817.022.16
-RS 817.024.1
-
-23
-
-817.022.108
 Art. 54
-
-Derrate alimentari e oggetti d’uso
 
 Marchiatura della crosta del formaggio
 
 Per marchiare la crosta del formaggio possono essere impiegati:
 a.
 
-gli additivi ammessi quali coloranti alimentari ai sensi dell’OAdd21;
+gli additivi ammessi quali coloranti alimentari ai sensi dell’OAdd22;
 
 b.
 
@@ -1817,16 +1818,21 @@ formaggio per kg.
 
 2 La fondue pronta può contenere al massimo 30 g di amido per kg.
 
+22
+
+24
+
+RS 817.022.31
+
+817.022.108
+
+Derrate alimentari di origine animale. O del DFI
+
 Art. 60
 
 Categorie di tenore di grasso della fondue pronta
 
 A seconda del grasso s.s., la fondue pronta è suddivisa nelle seguenti categorie:
-
-21
-
-24
-
 a.
 
 categoria alla panna
@@ -1844,12 +1850,6 @@ c.
 categoria semigrassa
 
 200-399 g/kg.
-
-RS 817.022.31
-
-817.022.108
-
-Derrate alimentari di origine animale. O del DFI
 
 Art. 61
 
@@ -1955,6 +1955,23 @@ mezzo grasso
 
 300
 
+25
+
+817.022.108
+
+Derrate alimentari e oggetti d’uso
+
+Categoria di tenore di grasso
+
+Grasso s.s. in g/kg (min.)
+
+Formaggio fuso
+s.s. in g/kg (min.)
+
+Formaggio fuso da
+spalmare
+s.s. in g/kg (min.)
+
 quarto grasso
 
 150
@@ -1984,22 +2001,17 @@ b.
 c.
 
 350 g/kg per la fusione di formaggio molle;
-25
-
-817.022.108
-
-Derrate alimentari e oggetti d’uso
 
 5 Per la composizione valgono i seguenti requisiti:
 
 a.
 
 se con la denominazione specifica viene usata una denominazione protetta
-secondo l’ordinanza DOP/IGP del 28 maggio 199722 o un trattato internazionale vincolante per la Svizzera, per la fusione può essere usato esclusivamente il formaggio a essa corrispondente;
+secondo l’ordinanza DOP/IGP del 28 maggio 199723 o un trattato internazionale vincolante per la Svizzera, per la fusione può essere usato esclusivamente il formaggio a essa corrispondente;
 
 b.
 
-se oltre alla denominazione specifica viene usata un’indicazione di provenienza secondo la legge del 28 agosto 199223 sulla protezione dei marchi, la
+se oltre alla denominazione specifica viene usata un’indicazione di provenienza secondo la legge del 28 agosto 199224 sulla protezione dei marchi, la
 miscela di fusione deve contenere almeno 750 g/kg del formaggio menzionato. Il formaggio rimanente deve essere formaggio di composizione simile;
 
 c.
@@ -2035,18 +2047,9 @@ Caratterizzazione
 guardo alla parte di formaggio nei prodotti a base di formaggio, le sostanze o i
 trattamenti che conferiscono sapore come spezie, erbe aromatiche, affumicature,
 bevande spiritose o altri ingredienti.
-2 Nei preparati di formaggio e fondue pronta, invece del tenore di grasso secondo
 
-l’articolo 41 capoverso 1 lettera a può essere menzionata riguardo alla parte di
-formaggio la categoria di tenore di grasso secondo l’articolo 52 capoverso 1.
-3 Per il formaggio fuso, il formaggio fuso da spalmare e i preparati di formaggio
-
-fuso, invece del tenore di grasso secondo l’articolo 41 capoverso 1 lettera a si può
-indicare la categoria di tenore di grasso o il tenore minimo di grasso nella sostanza
-secca secondo l’articolo 62 capoverso 3.
-
-22
 23
+24
 
 26
 
@@ -2056,6 +2059,16 @@ RS 232.11
 Derrate alimentari di origine animale. O del DFI
 
 817.022.108
+
+2 Nei preparati di formaggio e fondue pronta, invece del tenore di grasso secondo
+
+l’articolo 41 capoverso 1 lettera a può essere menzionata riguardo alla parte di
+formaggio la categoria di tenore di grasso secondo l’articolo 52 capoverso 1.
+3 Per il formaggio fuso, il formaggio fuso da spalmare e i preparati di formaggio
+
+fuso, invece del tenore di grasso secondo l’articolo 41 capoverso 1 lettera a si può
+indicare la categoria di tenore di grasso o il tenore minimo di grasso nella sostanza
+secca secondo l’articolo 62 capoverso 3.
 
 Sezione 5: Formaggio di siero di latte
 Art. 65
@@ -2127,8 +2140,12 @@ sale commestibile;
 b.
 
 spezie ed erbe aromatiche nonché i loro estratti;
+27
 
+817.022.108
 c.
+
+Derrate alimentari e oggetti d’uso
 
 l’affumicatura.
 
@@ -2136,13 +2153,7 @@ l’affumicatura.
 5 Al formaggio di siero di latte ottenuto per concentrazione può essere aggiunto
 
 zucchero.
-
-27
-
-817.022.108
 Art. 67
-
-Derrate alimentari e oggetti d’uso
 
 Ziger o ricotta
 
@@ -2201,11 +2212,17 @@ dell’articolo 70.
 2 Se
 
 la panna cruda è consegnata preimballata, oltre alle indicazioni di cui
-all’articolo 3 OID24 devono figurare:
+all’articolo 3 OID25 devono figurare:
 
-24
+25
 
 28
+
+RS 817.022.16
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
 
 a.
 
@@ -2218,12 +2235,6 @@ l’indicazione che si tratta di panna cruda non pronta al consumo;
 c.
 
 la menzione «conservare al riparo dalla luce».
-
-RS 817.022.16
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
 
 3 Se la panna cruda è consegnata sfusa, il punto di consegna è tenuto a informare
 
@@ -2301,18 +2312,18 @@ f.
 per i grassi lattieri da spalmare
 
 1. più di 100 e meno di 390 g/kg,
-2. più di 410 e meno di 600 g/kg, oppure
-3. più di 620 e meno di 820 g/kg.
-
-2 Al burro e al grasso di burro sono applicabili i requisiti di cui all’allegato 5.
-3 Il burro salato può contenere al massimo 20 g di sale commestibile per kg.
-
 29
 
 817.022.108
-Art. 74
 
 Derrate alimentari e oggetti d’uso
+
+2. più di 410 e meno di 600 g/kg, oppure
+3. più di 620 e meno di 820 g/kg.
+2 Al burro e al grasso di burro sono applicabili i requisiti di cui all’allegato 5.
+3 Il burro salato può contenere al massimo 20 g di sale commestibile per kg.
+
+Art. 74
 
 Requisiti del burro di panna dolce e del burro acidificato
 
@@ -2374,17 +2385,16 @@ caseificio».
 da un riferimento al burro, come «biscotti al burro» o «margarina con burro», può
 essere utilizzato come ingrediente qualsiasi tipo di burro secondo il capoverso 1
 lettere a–c.
-7 Il burro tre quarti grasso può essere denominato anche «burro a ridotto tenore di
-
-grasso» e il burro mezzo grasso «burro leggero» oppure «burro light».
-
 30
 
 Derrate alimentari di origine animale. O del DFI
 
-Art. 76
-
 817.022.108
+
+7 Il burro tre quarti grasso può essere denominato anche «burro a ridotto tenore di
+
+grasso» e il burro mezzo grasso «burro leggero» oppure «burro light».
+Art. 76
 
 Ulteriori caratterizzazioni
 
@@ -2444,7 +2454,6 @@ latte o dal siero di latte.
 2 L’articolo 79 capoversi 2 e 3 è applicabile per analogia alla scotta acidula e alla
 
 scotta acidificata.
-
 31
 
 817.022.108
@@ -2730,12 +2739,12 @@ Art. 92
 
 Uova
 
-1 Se le uova sono vendute preconfezionate, le indicazioni di cui all’articolo 3 OID25
+1 Se le uova sono vendute preconfezionate, le indicazioni di cui all’articolo 3 OID26
 
 devono essere completate:
 a.
 
-25
+26
 
 dall’indicazione della temperatura di conservazione, se il prodotto è consegnato refrigerato;
 RS 817.022.16
@@ -2755,7 +2764,7 @@ minimo per uovo in g.
 come tale.
 3 L’indicazione del Paese di produzione può essere abbreviata. Come abbreviazione
 
-è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso26, nella versione del 1° gennaio 2015.
+è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso27, nella versione del 1° gennaio 2015.
 4 Il termine minimo di conservazione ai sensi dell’articolo 13 capoverso 1 OID non
 
 deve essere superiore a 28 giorni dalla deposizione.
@@ -2763,7 +2772,7 @@ Art. 93
 
 Ovoprodotti
 
-Le indicazioni di cui all’articolo 3 OID27 devono essere completate come segue:
+Le indicazioni di cui all’articolo 3 OID28 devono essere completate come segue:
 a.
 
 per gli ovoprodotti che non sono destinati al commercio al dettaglio, ma utilizzati come ingredienti per la fabbricazione di un altro prodotto deve essere
@@ -2777,7 +2786,7 @@ uova deve essere indicato in per cento in massa, riferito al prodotto finito;
 
 c.
 
-nel caso di uova liquide di cui all’articolo 57 capoverso 7 ORI28 deve essere
+nel caso di uova liquide di cui all’articolo 57 capoverso 7 ORI29 deve essere
 apposta, oltre all’indicazione di cui alla lettera b, la dicitura «uova liquide
 non pastorizzate - da trattare nel luogo di destinazione», come pure la data e
 l’ora in cui sono state sbattute.
@@ -2798,9 +2807,9 @@ Art. 95
 Per colorare i gusci delle uova e stampigliare le uova possono essere utilizzati i
 coloranti menzionati nell’allegato 6.
 
-26
 27
 28
+29
 
 36
 
@@ -2906,7 +2915,7 @@ organolettiche, fisico-chimiche e microscopiche;
 b.
 
 un nome regionale, territoriale o topografico, se il miele proviene dalla regione indicata. Sono fatte salve le disposizioni dell’ordinanza DOP/IGP del
-28 maggio 199729.
+28 maggio 199730.
 
 Sezione 2: Pappa reale
 Art. 99
@@ -2939,7 +2948,7 @@ me raccolte dalle api. Il polline di fiori è inumidito con il nettare o la mela
 dallo stomaco delle api e quindi arricchito con enzimi propri dell’organismo, trasportato tra le api a fini di nutrimento come palline di polline e raccolto con speciali
 spazzoline.
 
-29
+30
 
 38
 
@@ -2975,7 +2984,7 @@ Art. 105
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 200530 sulle derrate alimentari di origine
+L’ordinanza del DFI del 23 novembre 200531 sulle derrate alimentari di origine
 animale è abrogata.
 Art. 106
 
@@ -2983,7 +2992,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-30
+31
 
 [RU 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
 
@@ -3001,36 +3010,36 @@ Grasso
 (%)
 
 Rapporto tra proteine
-del tessuto connettivo31
-e proteine di carne32
+del tessuto connettivo32
+e proteine di carne33
 (%)
 
 Carne macinata magra
 
 ≤ 7
 
-≤12
+≤ 12
 
 Carne macinata di solo manzo
 
-≤20
+≤ 20
 
-≤15
+≤ 15
 
 Carne macinata contenente carne suina
 
-≤30
+≤ 30
 
-≤18
+≤ 18
 
 Carne macinata di altre specie
 
-≤25
+≤ 25
 
-≤15
+≤ 15
 
-31
 32
+33
 
 40
 
@@ -3046,13 +3055,13 @@ Allegato 2
 (art. 10 cpv. 1 lett. a)
 
 Valori massimi delle parti di grasso e tessuto connettivo per gli
-ingredienti che sono designati con il termine «carne di X33»
+ingredienti che sono designati con il termine «carne di X34»
 Specie
 
 Grasso
 (%)
 
-Tessuto connettivo34
+Tessuto connettivo35
 (%)
 
 Mammiferi, a eccezione di conigli e maiali,
@@ -3074,8 +3083,8 @@ Uccelli e conigli
 
 10
 
-33
 34
+35
 
 X = specie animale
 La percentuale di tessuto connettivo è calcolata in base al rapporto fra tenore di collagene
@@ -3116,7 +3125,7 @@ Sego
 commestibile
 
 Prima
-spremitura35
+spremitura36
 
 Grasso di suini
 Sego da
@@ -3147,7 +3156,7 @@ bili
 grassi
 commestibili)
 
-AGL36 (m/m 0,75
+AGL37 (m/m 0,75
 in %
 acido oleico)
 massimo
@@ -3166,10 +3175,10 @@ massimo
 
 3,0
 
-PV37 max.
+PV38 max.
 
 4
-meq38/
+meq39/
 kg
 
 4
@@ -3204,11 +3213,11 @@ Odore,
 normale
 sapore, colore
 
-35
-
 36
+
 37
 38
+39
 
 max.
 0,5 %
@@ -3262,7 +3271,7 @@ Allegato 6
 Coloranti ammessi per le uova
 1. Colorazione dei gusci delle uova
 Per colorare i gusci delle uova possono essere utilizzati:
-1.1 i coloranti ammessi quali additivi alimentari dall’OAdd39;
+1.1 i coloranti ammessi quali additivi alimentari dall’OAdd40;
 1.2 Verde brillante (n. CI 42040);
 1.3 Blu Vittoria (n. CI 44045);
 1.4 Rodamina B (n. CI 45170);
@@ -3280,7 +3289,7 @@ Per stampigliare le uova possono essere utilizzati:
 2.1 i coloranti menzionati ai numeri 1.1, 1.4 e 1.5;
 2.2 il Violetto di metile B (n. CI 42535).
 
-39
+40
 
 RS 817.022.31
 
@@ -3323,27 +3332,30 @@ completamente gli enzimi naturali.
 3. Requisiti specifici
 3.1
 
-Tenore di zuccheri
+Tenore di zuccheri:
 
-3.1.1 Tenore di fruttosio e glucosio (somma dei due)
-a) Miele di fiori
-b) Miele di mielata puro o mischiato al miele
-di fiori
+3.1.1
 
+Tenore di fruttosio e glucosio (somma dei due):
+a) miele di fiori
 almeno 60 g/100 g
+b) miele di mielata puro o mischiato al miele
+di fiori
 almeno 45 g/100 g
 
-3.1.2 Tenore di saccarosio
-a) In generale
+3.1.2
+
+Tenore di saccarosio:
+a) in generale
 al massimo 5 g/100 g
-b) Miele di acacia (Robinia pseudoacacia), erba
-medica (Medicago sativa), Banksia menziesii,
-sulla spontanea (Hedysarum), eucalipto rosso
-(Eucalyptus camadulensis), Eucryphia lucida,
-Eucryphia milliganii, Citrus spp.
+b) miele di acacia (Robinia pseudoacacia),
+erba medica (Medicago sativa), Banksia
+menziesii, sulla spontanea (Hedysarum),
+eucalipto rosso (Eucalyptus camadulensis),
+Eucryphia lucida, Eucryphia milliganii,
+Citrus spp.
 al massimo 10 g/100 g
-c) Miele di lavanda (Lavandula spp.), borragine
-(Borago officinalis)
+c) miele di lavanda (Lavandula spp.), borragine (Borago officinalis)
 al massimo 15 g/100 g
 
 46
@@ -3358,41 +3370,41 @@ Derrate alimentari di origine animale. O del DFI
 
 817.022.108
 
-Tenore di acqua
-a) In generale
-b) Miele di brugo (Calluna) e miele per
+Tenore di acqua:
+a) in generale
+b) miele di brugo (Calluna) e miele per
 pasticceria in generale
-c) Miele per pasticceria di brugo (Calluna)
+c) miele per pasticceria di brugo (Calluna)
 
 al massimo 23 %
 al massimo 25 %
 
-Tenore di sostanze insolubili nell’acqua
-a) In generale
-b) Miele torchiato
+Tenore di sostanze insolubili nell’acqua:
+a) in generale
+b) miele torchiato
 
 al massimo 0,1 g/100 g
 al massimo 0,5 g/100 g
 
-Conduttività elettrica
-a) Tipi di miele in generale e miscele di questi
-tipi di miele
-b) Miele di mielata, miele di castagna e
-miscele di questi tipi di miele
-
 al massimo 20 %
 
-al massimo 0,8 mS40/cm
+Conduttività elettrica:
+a) tipi di miele in generale e miscele di questi
+tipi di miele
+al massimo 0,8 mS41/cm
+b) miele di mielata, miele di castagna e
+miscele di questi tipi di miele
 al massimo 0,8 mS/cm
-
-I seguenti tipi di miele e le miscele con questi tipi di miele non devono soddisfare i requisiti di cui alle lettere a e b:
+I seguenti tipi di miele e le miscele con questi tipi di miele non devono
+soddisfare i requisiti di cui alle lettere a e b:
 Miele di corbezzolo (Arbutus unedo), erica, eucalipto, tiglio (Tilia spp.),
 brugo (Calluna vulgaris), Leptospermum, albero del tè (Melaleuca spp.).
+
 3.5.
 
-Acido libero
-a) In generale
-b) Miele per pasticceria
+Acido libero:
+a) in generale
+b) miele per pasticceria
 
 al massimo 50 mEq per kg
 al massimo 80 mEq per kg
@@ -3400,27 +3412,24 @@ al massimo 80 mEq per kg
 3.6.
 
 Tenore di idrossimetilfurfurale (HMF), determinato dopo trattamento e
-miscela
-a) In generale, eccetto il miele per pasticceria
-al massimo 40 mg/kg
+miscela:
+a) in generale, eccetto il miele per pasticceria al massimo 40 mg/kg
 (fatte salve le disposizioni
 di cui al n. 3.7 lettera b)
-b) Miele di origine dichiarata proveniente da
+b) miele di origine dichiarata proveniente da
 regioni con un clima tropicale e miscele di
-al massimo 80 mg/kg
 questi tipi di miele
+al massimo 80 mg/kg
 
 3.7.
 
 Indice diastasico secondo Schade, determinato dopo trattamento e miscela
-a) In generale, eccetto il miele per pasticceria
-almeno 8
-b) Tipi di miele con un tenore ridotto di enzimi
-naturali, come il miele di agrumi, e un tenore
-di HMF non superiore a 15 mg/kg
-almeno 3
+a) in generale, eccetto il miele per pasticceria almeno 8
+b) tipi di miele con un tenore ridotto di enzimi
+naturali, come il miele di agrumi, e un
+tenore di HMF non superiore a 15 mg/kg almeno 3
 
-40
+41
 
 mS = millisiemens
 
