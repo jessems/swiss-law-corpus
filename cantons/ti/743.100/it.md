@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "743.100"
 title: "Legge sull’Azienda elettrica ticinese"
 lang: "it"
-version: "2016-07-08"
-source: "https://www.lexfind.ch/tolv/113855/it"
+version: "2019-02-05"
+source: "https://www.lexfind.ch/tolv/113861/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20982"
 format: "pdf"
 ---
@@ -38,27 +38,27 @@ Scopi e indirizzi
 1L’Azienda ha per scopi principali la produzione, il trasporto e il commercio di energia
 Art. 2
 elettrica.
-2L’Azienda, conformemente alle norme della legge cantonale sull’energia dell’8 febbraio 1994
-(LEn) e al Piano energetico cantonale (PEC), concorre all’attuazione e al coordinamento delle
-scelte di politica energetica cantonale, alla produzione e alla commercializzazione di energia
-elettrica, di gas naturale e di energie da fonti rinnovabili; promuove l’uso razionale dell’energia e il
-contenimento dei consumi, la differenziazione nell’uso dei vettori energetici, nonché le ricerche e
-le sperimentazioni in materia di energie da fonti rinnovabili.
+2L’Azienda, conformemente alle norme della legge cantonale sull’energia dell’8 febbraio 1994 (LEn)
+e al Piano energetico cantonale (PEC), concorre all’attuazione e al coordinamento delle scelte di
+politica energetica cantonale, alla produzione e alla commercializzazione di energia elettrica, di gas
+naturale e di energie da fonti rinnovabili; promuove l’uso razionale dell’energia e il contenimento dei
+consumi, la differenziazione nell’uso dei vettori energetici, nonché le ricerche e le sperimentazioni
+in materia di energie da fonti rinnovabili.
 3L’Azienda non può acquisire quote di partecipazione in centrali nucleari e centrali elettriche a
 carbone - in Svizzera e all’estero - né direttamente né indirettamente.
-4Sul totale dell’energia fornita, l’Azienda deve poter offrire al consumatore finale in Ticino una
-quota minima del 90% di energia certificata di origine rinnovabile a prezzi concorrenziali.
+4Sul totale dell’energia fornita, l’Azienda deve poter offrire al consumatore finale in Ticino una quota
+minima del 90% di energia certificata di origine rinnovabile a prezzi concorrenziali.
 Mezzi
 Art. 3
 Per adempiere i suoi compiti l’Azienda dispone:
-a) del capitale di dotazione fornitole dallo Stato, sul quale essa dovrà corrispondere
-annualmente allo Stato un interesse pari all’interesse medio pagato dallo Stato nell’anno
-corrente per la provvista del suo capitale;
-b) delle forze idriche che lo Stato decide di utilizzare in proprio, secondo la legislazione
-cantonale e federale, di altri impianti, nonché delle quote di energia provenienti da
-partecipazioni del Cantone;
-c) dei mezzi e degli impianti propri, come pure delle quote di energia provenienti da
-partecipazioni dell’Azienda.
+a) del capitale di dotazione fornitole dallo Stato, sul quale essa dovrà corrispondere annualmente
+allo Stato un interesse pari all’interesse medio pagato dallo Stato nell’anno corrente per la
+provvista del suo capitale;
+b) delle forze idriche che lo Stato decide di utilizzare in proprio, secondo la legislazione cantonale
+e federale, di altri impianti, nonché delle quote di energia provenienti da partecipazioni del
+Cantone;
+c) dei mezzi e degli impianti propri, come pure delle quote di energia provenienti da partecipazioni
+dell’Azienda.
 Capitolo secondo
 Strategia del proprietario e vigilanza
 Strategia del proprietario
@@ -69,6 +69,7 @@ perseguire, in coerenza con il Piano energetico cantonale, come proprietario del
 
 Sede modificata a seguito dell’aggregazione del Comune di Monte Carasso nel nuovo Comune
 denominato Bellinzona - BU 2016, 227.
+
 1
 
 1
@@ -77,35 +78,35 @@ denominato Bellinzona - BU 2016, 227.
 questa base il consiglio di amministrazione dell’azienda sviluppa e implementa la strategia
 aziendale, precisando e predisponendo le necessarie risorse finanziarie.
 2Nell’ambito dell’attuazione degli obiettivi strategici il Gran Consiglio:
-a) si informa, mediante i rapporti che gli sottopone il Consiglio di Stato, sulla realizzazione di
-detti obiettivi;
+a) si informa, mediante i rapporti che gli sottopone il Consiglio di Stato, sulla realizzazione di detti
+obiettivi;
 b) dà al Consiglio di Stato indicazioni di principio per definire gli obiettivi strategici adeguati allo
 scopo dell’Azienda e prende decisioni genericamente programmatiche.
-3Il consiglio di amministrazione provvede all’attuazione degli obiettivi strategici, riferisce al
-Consiglio di Stato in merito al loro raggiungimento e gli mette a disposizione le informazioni
-necessarie per la relativa verifica.
+3Il consiglio di amministrazione provvede all’attuazione degli obiettivi strategici, riferisce al Consiglio
+di Stato in merito al loro raggiungimento e gli mette a disposizione le informazioni necessarie per la
+relativa verifica.
 4Il Consiglio di Stato riferisce al Gran Consiglio, in sede di approvazione dei conti aziendali, sul
 raggiungimento degli obiettivi strategici fissati d’intesa con l’Azienda.
 Vigilanza
-1L’Azienda è posta sotto la vigilanza dello Stato. Il Consiglio di Stato esercita la
+1L’Azienda è posta sotto la vigilanza dello Stato. Il Consiglio di Stato esercita la vigilanza
 Art. 5
-vigilanza diretta.
+diretta.
 2Il Consiglio di Stato esercita la vigilanza mediante l’esercizio del più ampio diritto d’informazione
 su tutte le tematiche inerenti alla strategia aziendale e alla gestione dei rischi, nonché di rilevanza
 per l’attività dell’Azienda, come pure per il tramite del controlling finanziario e di un sistema
-standardizzato di reporting da parte del consiglio di amministrazione. Questi diritti d’informazione
-si estendono anche alle società affiliate e partecipate dall’Azienda, purché non pregiudichino gli
+standardizzato di reporting da parte del consiglio di amministrazione. Questi diritti d’informazione si
+estendono anche alle società affiliate e partecipate dall’Azienda, purché non pregiudichino gli
 interessi di altre imprese partecipanti.
-3Il Consiglio di Stato informa annualmente la Commissione del controllo del mandato pubblico
-sugli esiti della sua vigilanza diretta, come pure ogni qualvolta questa Commissione ne faccia
-esplicita richiesta. La Commissione del controllo del mandato pubblico può chiedere al Consiglio di
-Stato, su una situazione specifica, di essere informata direttamente da AET.
+3Il Consiglio di Stato informa annualmente la Commissione del controllo del mandato pubblico sugli
+esiti della sua vigilanza diretta, come pure ogni qualvolta questa Commissione ne faccia esplicita
+richiesta. La Commissione del controllo del mandato pubblico può chiedere al Consiglio di Stato, su
+una situazione specifica, di essere informata direttamente da AET.
 Alta vigilanza
-1Il Gran Consiglio, per il tramite della Commissione speciale dell’energia e per essa
+1Il Gran Consiglio, per il tramite della Commissione speciale dell’energia2 e per essa
 Art. 6
 della Commissione del controllo del mandato pubblico, esercita l’alta vigilanza sull’Azienda.
 2La Commissione del controllo del mandato pubblico è composta da un membro per ogni gruppo
-parlamentare, nominati dal Gran Consiglio fra i membri della Commissione speciale dell’energia
+parlamentare, nominati dal Gran Consiglio fra i membri della Commissione speciale dell’energia3
 per la durata della legislatura. Il regolamento disciplina la rieleggibilità, la decadenza della nomina,
 le incompatibilità della carica.
 3La Commissione del controllo del mandato pubblico prende conoscenza dei rapporti del Consiglio
@@ -118,8 +119,8 @@ atto ogni anno del rapporto di gestione e del rapporto di revisione; approva ino
 esso si pronuncia nel contempo anche sulla destinazione dell’utile e sul discarico agli organi
 dell’Azienda.
 5Gli impegni straordinari e particolarmente importanti dell’Azienda sono soggetti, previa adesione
-scritta del Consiglio di Stato, all’approvazione del Gran Consiglio che delibera con decreto
-legislativo non soggetto a referendum.
+scritta del Consiglio di Stato, all’approvazione del Gran Consiglio che delibera con decreto legislativo
+non soggetto a referendum.
 Capitolo terzo
 Organi, personale e responsabilità
 Organi
@@ -132,18 +133,25 @@ ineleggibilità, durata in carica, capacità di deliberare
 1Il consiglio di amministrazione si compone di 7 membri scelti fra cittadini svizzeri
 Art. 8
 domiciliati nel Cantone; è nominato dal Consiglio di Stato e l’intero consiglio o ogni suo singolo
-membro può essere revocato in ogni tempo per motivi oggettivamente fondati, previa informazione
-della Commissione del controllo del mandato pubblico.
-2I membri del consiglio di amministrazione devono garantire indipendenza e imparzialità. Non
-sono eleggibili o devono rinunciare immediatamente alla carica quando si trovano in questo stato, i
+
+2
+3
+
 2
 
+Adesso Commissione ambiente, territorio ed energia.
+Adesso Commissione ambiente, territorio ed energia.
+
 743.100
-membri del Consiglio di Stato e del Gran Consiglio, i funzionari governativi, i dipendenti
-dell’Azienda, i magistrati dell’ordine giudiziario eccettuati i giudici di pace, i parenti, e i congiunti in
-linea diretta, i coniugi, i partner registrati, i conviventi di fatto, i fratelli e i cognati di membri del
-consiglio di amministrazione o di un dipendente dell’Azienda e le persone condannate per crimini
-o delitti contrari alla dignità della carica.
+membro può essere revocato in ogni tempo per motivi oggettivamente fondati, previa informazione
+della Commissione del controllo del mandato pubblico.
+2I membri del consiglio di amministrazione devono garantire indipendenza e imparzialità. Non sono
+eleggibili o devono rinunciare immediatamente alla carica quando si trovano in questo stato, i
+membri del Consiglio di Stato e del Gran Consiglio, i funzionari governativi, i dipendenti dell’Azienda,
+i magistrati dell’ordine giudiziario eccettuati i giudici di pace, i parenti, e i congiunti in linea diretta, i
+coniugi, i partner registrati, i conviventi di fatto, i fratelli e i cognati di membri del consiglio di
+amministrazione o di un dipendente dell’Azienda e le persone condannate per crimini o delitti
+contrari alla dignità della carica.
 3Non sono di principio eleggibili nel consiglio di amministrazione, o devono rinunciare
 immediatamente alla carica quando si trovano in questo stato, i membri del consiglio di
 amministrazione o dipendenti di società o imprese che esercitano attività nei settori della
@@ -152,8 +160,8 @@ appartengono a gruppi con attività in concorrenza con l’AET o con una societ�
 partecipata. Il Consiglio di Stato può derogare eccezionalmente a questi criteri se l’elezione è
 sorretta da un interesse assolutamente preminente dell’Azienda; in caso di conflitto di interessi il
 membro del consiglio di amministrazione si astiene dalla discussione e dal voto.
-4Il Consigliere di Stato a capo del Dipartimento delle finanze e dell’economia può partecipare a
-titolo informativo e consultivo alle sedute del consiglio di amministrazione.
+4Il Consigliere di Stato a capo del Dipartimento delle finanze e dell’economia può partecipare a titolo
+informativo e consultivo alle sedute del consiglio di amministrazione.
 5I membri del consiglio di amministrazione stanno in carica per la durata di tre anni con scadenza
 al 31 agosto; i membri uscenti sono rieleggibili fino a una durata massima del mandato di 12 anni.
 Criteri di nomina
@@ -169,8 +177,7 @@ e conflitti d’interesse
 Art. 10
 qualvolta gli affari lo richiedono o a seguito di una richiesta scritta e motivata di un membro del
 medesimo o del direttore.
-2Il consiglio di amministrazione può validamente deliberare quando sono presenti almeno 4
-membri.
+2Il consiglio di amministrazione può validamente deliberare quando sono presenti almeno 4 membri.
 3Un membro del consiglio di amministrazione non può partecipare alle discussioni e al voto su
 oggetti che riguardano il suo interesse personale, quello dei suoi parenti, ai sensi della legge
 organica comunale, o quello di persone giuridiche o imprese di cui è beneficiario economico,
@@ -179,10 +186,9 @@ amministratore o dipendente, ovvero con le quali è in relazione d’affari.
 disposizioni del regolamento di organizzazione dell’Azienda; in caso di parità dei voti decide il
 presidente.
 Attribuzioni
-1Il consiglio di amministrazione ha le attribuzioni inalienabili e irrevocabili indicate
+1Il consiglio di amministrazione ha le attribuzioni inalienabili e irrevocabili indicate nell’art.
 Art. 11
-nell’art. 716a cpv. 1 del Codice delle obbligazioni, sempreché questa legge non disponga
-altrimenti.
+716a cpv. 1 del Codice delle obbligazioni, sempreché questa legge non disponga altrimenti.
 2Il consiglio di amministrazione svolge in particolare le seguenti funzioni:
 a) emana il regolamento per la gestione e l’organizzazione dell’Azienda, soggetto a ratifica da
 parte del Consiglio di Stato;
@@ -199,18 +205,17 @@ i)
 approva i contratti di acquisto e di vendita dell’energia, in quanto non sono delegati ad altri
 organi;
 l)
-delibera sul rapporto di gestione, i conti annuali e il bilancio, all’attenzione del Consiglio di
-Stato, il quale, previa approvazione, riferisce al Gran Consiglio.
-Emolumenti
+delibera sul rapporto di gestione, i conti annuali e il bilancio, all’attenzione del Consiglio di Stato,
+il quale, previa approvazione, riferisce al Gran Consiglio.
 
 3
 
 743.100
+Emolumenti
 Art. 12
 Gli emolumenti e le indennità spettanti ai membri del consiglio di amministrazione sono
 fissati dal Consiglio di Stato tenuto conto dei criteri invalsi in Svizzera per la remunerazione degli
 organi superiori delle imprese statali autonome.
-
 Direzione
 1La direzione quale principale organo operativo dell’Azienda ne cura la gestione
 Art. 13
@@ -218,25 +223,25 @@ conformemente al regolamento per la gestione e l’organizzazione e alle diretti
 2La direzione istruisce le pratiche di competenza del consiglio di amministrazione e formula il suo
 preavviso.
 Ufficio di revisione
-1Il consiglio di amministrazione, in accordo con il Consiglio di Stato, nomina una
+1Il consiglio di amministrazione, in accordo con il Consiglio di Stato, nomina una società
 Art. 14
-società di revisione abilitata ad analizzare e verificare un conto di gruppo ai sensi dell’art. 963 seg.
-del Codice delle obbligazioni.
-2I compiti di tale organo sono determinati dagli articoli 728 e seguenti del Codice delle
-obbligazioni, applicabili per analogia. Esso in particolare verifica la contabilità, le operazioni di
-gestione, la rispondenza di questa con le decisioni degli organi dell’azienda, il conto economico e
-il bilancio, e presenta annualmente il suo rapporto al consiglio di amministrazione e per suo
-tramite al Consiglio di Stato. I membri di questo ufficio hanno in ogni tempo il diritto di accedere a
-ogni documento aziendale.
+di revisione abilitata ad analizzare e verificare un conto di gruppo ai sensi dell’art. 963 seg. del
+Codice delle obbligazioni.
+2I compiti di tale organo sono determinati dagli articoli 728 e seguenti del Codice delle obbligazioni,
+applicabili per analogia. Esso in particolare verifica la contabilità, le operazioni di gestione, la
+rispondenza di questa con le decisioni degli organi dell’azienda, il conto economico e il bilancio, e
+presenta annualmente il suo rapporto al consiglio di amministrazione e per suo tramite al Consiglio
+di Stato. I membri di questo ufficio hanno in ogni tempo il diritto di accedere a ogni documento
+aziendale.
 Rapporti d’impiego
 Art. 15
 Il rapporto di lavoro è retto dal diritto privato nella forma di una convenzione collettiva di
 lavoro.
 Precedenze nelle assunzioni
-Art. 16
-Nell’assunzione del personale, la direzione dell’azienda, a parità di requisiti e qualifiche
-e salvaguardando gli obiettivi aziendali, darà la precedenza alle persone residenti disoccupate o in
-assistenza, purché idonee ad occupare il posto di lavoro offerto.
+Art. 164 Nell’assunzione del personale, la direzione dell’Azienda elettrica ticinese, a parità di
+requisiti e qualifiche e salvaguardando gli obiettivi aziendali, deve dare la precedenza alle persone
+residenti, purché idonee a occupare il posto di lavoro offerto. Essa tiene in debita considerazione
+candidature di chi si trova in disoccupazione o al beneficio dell’assistenza.
 Rapporti giuridici e responsabilità
 1I rapporti giuridici dell’Azienda sono retti dalle disposizioni del diritto privato, quando le
 Art. 17
@@ -245,8 +250,8 @@ leggi federali applicabili non li assoggettano imperativamente al diritto pubbli
 diritto privato. Sono in particolare applicabili a titolo di diritto pubblico suppletivo gli articoli 752-760
 del Codice delle obbligazioni.
 3I membri del consiglio d’amministrazione devono prestare una copertura adeguata per la
-responsabilità civile professionale; il Consiglio di Stato per regolamento fissa la copertura minima
-e le modalità della stessa.
+responsabilità civile professionale; il Consiglio di Stato per regolamento fissa la copertura minima e
+le modalità della stessa.
 Capitolo quarto
 Principi di gestione aziendale e assoggettamento fiscale
 Rendiconto, tenuta della contabilità e
@@ -254,43 +259,49 @@ destinazione dell’utile
 1L’esercizio dell’Azienda si chiude al 31 dicembre di ogni anno.
 Art. 18
 2Entro cinque mesi dalla chiusura il rapporto di gestione e il conto annuale dovranno essere
-trasmessi al Consiglio di Stato, previa approvazione del consiglio di amministrazione e dell’ufficio
-di revisione. Entro fine settembre il rapporto di gestione e il conto annuale dovranno essere
-sottoposti al Gran Consiglio, previa approvazione del Consiglio di Stato che si esprimerà al
-riguardo con relativo messaggio all’indirizzo del Gran Consiglio. Il Gran Consiglio dovrà esprimersi
-entro fine febbraio del secondo anno successivo alla chiusura dell’esercizio.
+trasmessi al Consiglio di Stato, previa approvazione del consiglio di amministrazione e dell’ufficio di
+revisione. Entro fine settembre il rapporto di gestione e il conto annuale dovranno essere sottoposti
+al Gran Consiglio, previa approvazione del Consiglio di Stato che si esprimerà al riguardo con
+relativo messaggio all’indirizzo del Gran Consiglio. Il Gran Consiglio dovrà esprimersi entro fine
+febbraio del secondo anno successivo alla chiusura dell’esercizio.
 3L’Azienda è tenuta ad allestire un conto consolidato annuale secondo i principi degli articoli 963 e
 seguenti del Codice delle obbligazioni, applicabili per analogia. Il conto annuale è allestito
 conformemente a raccomandazioni contabili adeguate secondo regolamento aziendale.
-4Il consiglio di amministrazione costituisce le riserve necessarie per un adeguato
-autofinanziamento degli investimenti e per coprire le perdite di esercizi sfavorevoli, secondo criteri
-di economia aziendale.
-5Il consiglio di amministrazione riferisce annualmente sui criteri adottati per la costituzione o lo
-scioglimento delle riserve.
-6L’utile rimanente dell’Azienda, risultante dopo l’assegnazione alle riserve, è devoluto allo Stato.
+4Il consiglio di amministrazione costituisce le riserve necessarie per un adeguato autofinanziamento
+degli investimenti e per coprire le perdite di esercizi sfavorevoli, secondo criteri di economia
+aziendale.
+
 4
 
+4
+
+Art. modificato dalla L 11.12.2018; in vigore dal 5.2.2019 – BU 2019, 35.
+
 743.100
+5Il consiglio di amministrazione riferisce annualmente sui criteri adottati per la costituzione o lo
+
+scioglimento delle riserve.
+6L’utile rimanente dell’Azienda, risultante dopo l’assegnazione alle riserve, è devoluto allo Stato.
 
 Esonero dalle imposte, compenso e riparto
-1L’azienda cantonale è esonerata da imposte e tasse cantonali e comunali che non
+1L’azienda cantonale è esonerata da imposte e tasse cantonali e comunali che non siano
 Art. 19
-siano quelle di concessione e di esercizio, riservato il diritto a un’indennità di compenso per la
-perdita delle imposte comunali su impianti assunti o costruiti dall’azienda.
-2L’indennità di compenso per la perdita delle imposte comunali è fissata in fr. 13.60 all’anno per
-kW lordo.
-3Il Consiglio di Stato determina nel regolamento i criteri per la fissazione di questa indennità in
-base alla produzione massima teorica, alla popolazione residente permanente del Comune al 31
-dicembre dell’anno precedente, alle stime immobiliari degli impianti di proprietà dell’Azienda, ai
-salti teorici dei corsi d’acqua, ai deflussi naturali misurati alla captazione e alle lunghezze di
-sponda dei corsi d’acqua.
+quelle di concessione e di esercizio, riservato il diritto a un’indennità di compenso per la perdita delle
+imposte comunali su impianti assunti o costruiti dall’azienda.
+2L’indennità di compenso per la perdita delle imposte comunali è fissata in fr. 13.60 all’anno per kW
+lordo.
+3Il Consiglio di Stato determina nel regolamento i criteri per la fissazione di questa indennità in base
+alla produzione massima teorica, alla popolazione residente permanente del Comune al 31
+dicembre dell’anno precedente, alle stime immobiliari degli impianti di proprietà dell’Azienda, ai salti
+teorici dei corsi d’acqua, ai deflussi naturali misurati alla captazione e alle lunghezze di sponda dei
+corsi d’acqua.
 Capitolo quinto
 Rimedi di diritto
 Diritto di ricorso
 Art. 20
 Contro le decisioni di diritto amministrativo cantonale dell’Azienda è dato ricorso al
-Tribunale cantonale amministrativo entro 30 giorni dall’intimazione della decisione. Rimane
-riservata la tutela giurisdizionale disciplinata dalle leggi federali.
+Tribunale cantonale amministrativo entro 30 giorni dall’intimazione della decisione. Rimane riservata
+la tutela giurisdizionale disciplinata dalle leggi federali.
 Capitolo sesto
 Disposizioni finali
 Esecuzione
@@ -306,22 +317,22 @@ La legge istituente l’Azienda elettrica ticinese del 25 giugno 1958 è abrogat
 Norme transitorie
 1Quale interesse medio pagato dall’Azienda allo Stato per la provvista del suo capitale
 Art. 23
-di dotazione (art. 3 lett. a) fa stato l’interesse pagato al 31 dicembre dell’esercizio concluso
-nell’anno dell’entrata in vigore di questa legge.
+di dotazione (art. 3 lett. a) fa stato l’interesse pagato al 31 dicembre dell’esercizio concluso nell’anno
+dell’entrata in vigore di questa legge.
 2Il computo della durata della carica dei membri del consiglio di amministrazione in funzione al
-giorno dell’entrata in vigore di questa legge (art. 8 cpv. 5) è effettuato dal giorno dell’entrata
-effettiva in carica.
-3I revisori nominati dal Gran Consiglio secondo la legge abrogata rimangono in carica fino al
-giorno dell’entrata in vigore di questa legge.
+giorno dell’entrata in vigore di questa legge (art. 8 cpv. 5) è effettuato dal giorno dell’entrata effettiva
+in carica.
+3I revisori nominati dal Gran Consiglio secondo la legge abrogata rimangono in carica fino al giorno
+dell’entrata in vigore di questa legge.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata
+1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata nel
 Art. 24
-nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.2
+Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore.5
 
 Pubblicata nel BU 2016, 329.
 
-2
+5
 
 Entrata in vigore: 8 luglio 2016 - BU 2016, 329.
 5
