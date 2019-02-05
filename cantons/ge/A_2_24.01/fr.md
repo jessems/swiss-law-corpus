@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/180530/fr"
+version: "2019-02-06"
+source: "https://www.lexfind.ch/tolv/180531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -303,93 +303,7 @@ d) membre
 500 francs par séance
 
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 15(1) Haute école spécialisée de Suisse occidentale – Genève (art. 22, al. 1, de la loi ainsi qu’art. 23, al. 4 à 6, de la loi sur la Haute école spécialisée de Suisse
-occidentale – Genève, du 29 août 2013)
-Conseil de direction
-
-1 La rémunération annuelle, toutes indemnités comprises, versée en 13 mensualités, des membres du conseil de direction de la Haute école spécialisée de Suisse occidentale –
-Genève est fixée comme suit :
-a) directeur général 250 000 francs
-b) directeurs d’école 230 000 francs
-Les modalités de versement du 13 e salaire et celles relatives à l'adaptation au coût de la vie prévues dans la loi concernant le traitement et les diverses prestations alloués aux
-membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont applicables.(2)
-2 Il n’y a pas d’indemnités forfaitaires pour frais.
-Conseil d’orientation stratégique
-
-3 La rémunération des membres du conseil d’orientation stratégique de la Haute école spécialisée de Suisse occidentale – Genève est fixée comme suit :
-a) président
-
-5 000 francs par an
-
-b) membres 1 000 francs par séance
-4 Il n’y a pas d’indemnités forfaitaires pour frais.
-Conseils académiques
-
-5 La rémunération des membres des conseils académiques de la Haute école spécialisée de Suisse occidentale – Genève est fixée comme suit :
-a) président
-
-2 500 francs par an
-
-b) membres externes à la Haute école spécialisée de Suisse occidentale – Genève 500 francs par séance
-6 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 16(1) Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » (art. 22, al. 1, de la loi ainsi qu’art. 38, al. 9, de la loi sur la Haute école
-spécialisée de Suisse occidentale – Genève, du 29 août 2013)
-1 La rémunération des membres du conseil de la Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » est fixée comme suit :
-a) président
-
-10 000 francs par an
-
-b) membres externes à la Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » 500 francs par séance
-2 Il n’y a pas d’indemnités forfaitaires pour frais.
-
-Art. 17(1) Université de Genève (art. 22, al. 1, de la loi ainsi qu’art. 27, al. 5, et 36A de la loi sur l’université, du 13 juin 2008)
-Recteur
-
-1 La rémunération annuelle du recteur de l’Université de Genève, toutes indemnités comprises, versée en 13 mensualités, est fixée comme suit :
-– recteur 253 850 francs
-Les modalités de versement du 13 e salaire figurant dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
-des établissements hospitaliers, du 21 décembre 1973, sont applicables par analogie. La rémunération est adaptée chaque année à l’évolution du coût de la vie sur la base des mêmes
-critères que ceux arrêtés par le Conseil d’Etat pour les membres du personnel de l’administration cantonale.
-2 Il n’y a pas d’indemnités forfaitaires pour frais.
-Vice-recteurs
-
-3 La rémunération annuelle des vice-recteurs de l’Université de Genève, toutes indemnités comprises, versée en 13 mensualités, est fixée comme suit :
-– vice-recteurs 253 850 francs
-Les modalités de versement du 13 e salaire figurant dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et
-des établissements hospitaliers, du 21 décembre 1973, sont applicables par analogie. La rémunération est adaptée chaque année à l’évolution du coût de la vie sur la base des mêmes
-critères que ceux arrêtés par le Conseil d’Etat pour les membres du personnel de l’administration cantonale.
-4 Il n’y a pas d’indemnités forfaitaires pour frais.
-Conseil d’orientation stratégique
-
-5 La rémunération annuelle des membres du conseil d’orientation stratégique de l’Université de Genève est fixée comme suit :
-a) président 10 000 francs
-b) membre
-
-8 000 francs
-
-La rémunération comprend le travail de préparation ordinaire que les membres doivent fournir avant et après les séances du conseil d’orientation stratégique. Elle est fixée sur la base
-de la feuille de présence. En cas d’absence à plus d’une séance durant une année civile, la rémunération est calculée proportionnellement au nombre de séances auxquelles le
-membre a assisté.
-6 Il n’y a pas d’indemnités forfaitaires pour frais.
-Comité d’audit
-
-7 La rémunération annuelle des membres du comité d’audit de l’Université de Genève est fixée comme suit :
-a) président 8 000 francs
-b) membre 5 000 francs
-La rémunération comprend le travail de préparation ordinaire que les membres doivent fournir avant et après les séances du comité d’audit. Elle est fixée sur la base de la feuille de
-présence. En cas d’absence à plus d’une séance durant une année civile, l’indemnité est calculée proportionnellement au nombre de séances auxquelles le membre a assisté.
-8 Le président et les membres du comité d’audit qui fournissent, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre de préparation
-ordinaire avant et après les séances du comité d’audit ont droit à une indemnité supplémentaire calculée sur la base d’un tarif horaire de 100 francs sur la base d’un décompte dûment
-établi, signé par l’intéressé et contresigné par le président du comité d’audit.
-9 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 18(1) Comité d’éthique et de déontologie commun à l’Université de Genève et à la Haute école spécialisée de Suisse occidentale – Genève (art. 22, al. 1, de la loi ainsi
-qu’art. 36A de la loi sur l’université, du 13 juin 2008, et art. 23, al. 5, de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013)
-1 La rémunération annuelle des membres du comité d’éthique et de déontologie commun à l’Université de Genève et à la Haute école spécialisée de Suisse occidentale – Genève est
-fixée comme suit :
-a) président 8 000 francs
-b) membre 5 000 francs
-En cas d’absence à plus d’une séance durant une année civile, l’indemnité est calculée proportionnellement au nombre de séances auxquelles le membre a assisté.
-2 Il n’y a pas d’indemnités forfaitaires pour frais.
+[Art. 15, 16, 17, 18] (3)
 Art. 19(1) Fondation en faveur de la formation professionnelle et continue (art. 22, al. 1, de la loi ainsi qu’art. 69, al. 3, de la loi sur la formation professionnelle, du 15 juin
 2007)
 1 La rémunération annuelle des membres du conseil de la Fondation en faveur de la formation professionnelle et continue est fixée comme suit :
@@ -424,9 +338,9 @@ c) membre
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 21(1) Fonds cantonal de compensation de l’assurance-maternité (art. 22, al. 1, de la loi ainsi qu’art. 13, al. 6, de la loi instituant une assurance en cas de maternité et
 d’adoption, du 21 avril 2005)
+
 1 La rémunération annuelle des membres du conseil d’administration du fonds cantonal de compensation de l’assurance-maternité est fixée comme suit :
 a) président 15 000 francs
-
 b) membre
 
 aucune
@@ -464,8 +378,6 @@ Art. 24(1) Modalités de versement de la rémunération (art. 22, al. 1, de la l
 L’institution reverse au membre une somme à concurrence du montant versé, mais au maximum selon le tarif des jetons de présence. Lorsque le membre du conseil est nommé
 président de l’entité externe, le montant maximal des jetons de présence est porté à 1 000 francs par séance.
 5 Les membres du personnel de l’administration cantonale siégeant en qualité de représentants de l’Etat au sein des conseils des institutions de droit public ne sont pas rémunérés.
-6 Cet article ne s’applique pas aux membres du conseil de direction de la Haute école spécialisée de Suisse occidentale – Genève, ni aux membres du rectorat de l’Université de
-Genève.
 Art. 25(1) Représentant du personnel (art. 22, al. 2, de la loi)
 1 Le représentant du personnel choisit s'il veut être rémunéré ou recevoir une décharge en temps afin de préparer les séances du conseil et d’y participer. Il en informe son employeur.
 2 Les deux modes prévus à l'alinéa 1 peuvent être panachés en concertation avec l’employeur, mais non cumulés.
@@ -507,8 +419,8 @@ Genève.
 
 Chapitre V(1) Dispositions finales et transitoires
 Art. 34(1) Clause abrogatoire
-Sont abrogés :
 
+Sont abrogés :
 a) le règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de l’emploi, des affaires sociales et de la santé, du
 22 décembre 1993;
 b) le règlement concernant l’élection de 4 membres du conseil d’administration des Services industriels de Genève par le personnel de cet établissement, du 14 octobre 1998;
@@ -537,10 +449,13 @@ R sur l’organisation des institutions de droit public
 
 22.08.2018
 14.11.2018
+30.01.2019
 
 29.08.2018
 01.01.2019
+06.02.2019
 
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
 2. n.t. : 15/1
+3. a. : 15, 16, 17, 18, 24/6
