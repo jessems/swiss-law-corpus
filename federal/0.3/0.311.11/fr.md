@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convention du 9 décembre 1948 pour la prévention et la répression du crime de génocide"
 lang: "fr"
-version: "2014-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20140611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20140611-fr-pdf-a.pdf"
+version: "2019-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20190206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20190206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblé fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 7 septembre 2000
 Entrée en vigueur pour la Suisse le 6 décembre 2000
 
-(Etat le 11 juin 2014)
+(Etat le 6 février 2019)
 
 Les Parties contractantes
 considérant que l’Assemblée générale de l’Organisation des Nations Unies, par sa
@@ -99,7 +99,7 @@ Art. V
 Les Parties contractantes s’engagent à prendre, conformément à leurs constitutions
 respectives, les mesures législatives nécessaires pour assurer l’application des dispositions de la présente Convention, et notamment à prévoir des sanctions pénales efficaces frappant les personnes coupables de génocide ou de l’un quelconque des autres actes énumérés à l’art. III.
 Art. VI
-Les personnes accusées de génocide ou de l’un quelconque des autres actes énumérés à l’art. III seront traduites devant les tribunaux compétents de l’Etat sur le territoire duquel l’acte a été commis ou devant la Cour criminelle internationale qui sera
+Les personnes accusées de génocide ou de l’un quelconque des autres actes énumérés à l’art. III seront traduites devant les tribunaux compétents de l’État sur le territoire duquel l’acte a été commis ou devant la Cour criminelle internationale qui sera
 compétente à l’égard de celles des Parties contractantes qui en auront reconnu la
 juridiction.
 Art. VII
@@ -124,7 +124,7 @@ Prévention et répression du crime du génocide. Conv.
 Art. IX
 Les différends entre les Parties contractantes relatifs à l’interprétation, l’application
 ou l’exécution de la présente Convention, y compris ceux relatifs à la responsabilité
-d’un Etat en matière de génocide ou de l’un quelconque des autres actes énumérés à
+d’un État en matière de génocide ou de l’un quelconque des autres actes énumérés à
 l’art. III, seront soumis à la Cour internationale de Justice, à la requête d’un Partie au
 différend.
 Art. X
@@ -132,12 +132,12 @@ La présente Convention, dont les textes anglais, chinois, espagnol, français e
 feront également foi, portera la date du 9 décembre 1948.
 Art. XI
 La présente Convention sera ouverte jusqu’au 31 décembre 1949 à la signature au
-nom de tout Membre des Nations Unies et de tout Etat non membre à qui
+nom de tout Membre des Nations Unies et de tout État non membre à qui
 l’Assemblée générale aura adressé une invitation à cet effet.
 La présente Convention sera ratifiée et les instruments de ratification seront déposés
 auprès du Secrétaire général des Nations Unies.
-A partir du 1er janvier 1950, il pourra être adhéré à la présente Convention au nom
-de tout Membre des Nations Unies et de tout Etat non membre qui aura reçu
+À partir du 1er janvier 1950, il pourra être adhéré à la présente Convention au nom
+de tout Membre des Nations Unies et de tout État non membre qui aura reçu
 l’invitation susmentionnée.
 Les instruments d’adhésion seront déposés auprès du Secrétaire général de
 l’Organisation des Nations Unies.
@@ -148,7 +148,7 @@ extérieures.
 Art. XIII
 Dès le jour où les vingt premiers instruments de ratification ou d’adhésion auront été
 déposés, le Secrétaire général en dressera procès-verbal. Il transmettra copies de ce
-procès-verbal à tous les Etats Membres des Nations Unies et aux Etats non-membres
+procès-verbal à tous les États Membres des Nations Unies et aux États non-membres
 visés par l’art. XI.
 La présente Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra la
 date du dépôt du vingtième instrument de ratification ou d’adhésion.
@@ -180,7 +180,7 @@ temps par toute Partie contractante, par voie de notification écrite adressée 
 L’Assemblée générale statuera sur les mesures à prendre, s’il y a lieu, au sujet de
 cette demande.
 Art. XVII
-Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres des Nations Unies et aux Etats non membres visés par l’art. XI:
+Le Secrétaire général des Nations Unies notifiera à tous les États Membres des Nations Unies et aux États non membres visés par l’art. XI:
 a)
 
 les signatures, ratifications et adhésions reçues en application de l’art. XI;
@@ -209,8 +209,8 @@ les notifications reçues en application de l’art. XVI.
 Art. XVIII
 L’original de la présente Convention sera déposé aux archives de l’Organisation des
 Nations Unies.
-Une copie certifiée conforme sera adressée à tous les Etats Membres des Nations
-Unies et aux Etats non membres visés par l’art. XI.
+Une copie certifiée conforme sera adressée à tous les États Membres des Nations
+Unies et aux États non membres visés par l’art. XI.
 
 4
 
@@ -229,8 +229,8 @@ La présente Convention sera enregistrée par le Secrétaire général des Natio
 
 Répression de certains délits
 
-Champ d’application le 11 juin 20143
-Etats parties
+Champ d’application le 6 février 20193
+États parties
 
 Ratification
 Adhésion (A)
@@ -257,6 +257,7 @@ Barbade
 Bélarus*
 Belgique**
 Belize
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil**
@@ -274,7 +275,6 @@ Chypre**
 Colombie
 Comores
 Congo (Kinshasa)
-Corée (Nord)
 
 22 mars
 10 décembre
@@ -296,6 +296,7 @@ Corée (Nord)
 11 août
 5 septembre
 10 mars
+2 novembre
 14 juin
 29 décembre
 15 avril
@@ -313,7 +314,6 @@ Corée (Nord)
 27 octobre
 27 septembre
 31 mai
-31 janvier
 
 3
 
@@ -341,6 +341,7 @@ Entrée en vigueur
 1954
 1951
 1998 A
+2017 A
 2005
 1992 S
 1952
@@ -358,7 +359,6 @@ Entrée en vigueur
 1959
 2004 A
 1962 S
-1989 A
 
 20 juin
 10 mars
@@ -380,6 +380,7 @@ Entrée en vigueur
 9 novembre
 4 décembre
 8 juin
+31 janvier
 12 septembre
 6 mars
 14 juillet
@@ -397,7 +398,6 @@ Entrée en vigueur
 25 janvier
 26 décembre
 30 juin
-1er mai
 
 1956
 1999
@@ -419,6 +419,7 @@ Entrée en vigueur
 1954
 1951
 1998
+2018
 2005
 1992
 1952
@@ -436,9 +437,8 @@ Entrée en vigueur
 1960
 2004
 1960
-1989
 
-RO 2002 2611, 2006 1853, 2009 2545, 2012 621, 2014 1897.
+RO 2002 2606, 2006 1853, 2009 2545, 2012 621, 2014 1897, 2019 835.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -446,27 +446,28 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Prévention et répression du crime du génocide. Conv.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie**
 Cuba
 Danemark**
-Egypte
+Égypte
 El Salvador
-Emirats arabes unis*
-Equateur**
+Émirats arabes unis*
+Équateur**
 Espagne**
 Estonie**
-Etats-Unis*
-Ethiopie
+États-Unis*
+Éthiopie
 Fidji
 Finlande**
 France
@@ -495,8 +496,8 @@ Kirghizistan
 Koweït
 Laos
 Lesotho
-Lettonie
 
+31 janvier
 14 octobre
 14 octobre
 18 décembre
@@ -539,10 +540,10 @@ Lettonie
 7 mars
 8 décembre
 29 novembre
-14 avril
 
 Entrée en vigueur
 
+1989 A
 1950 A
 1950 A
 1995 A
@@ -585,8 +586,8 @@ Entrée en vigueur
 1995 A
 1950 A
 1974 A
-1992 A
 
+1er mai
 12 janvier
 12 janvier
 17 mars
@@ -629,8 +630,8 @@ Entrée en vigueur
 5 juin
 8 mars
 27 février
-13 juillet
 
+1989
 1951
 1951
 1996
@@ -673,7 +674,6 @@ Entrée en vigueur
 1995
 1951
 1975
-1992
 
 7
 
@@ -681,21 +681,23 @@ Entrée en vigueur
 
 Répression de certains délits
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie
 Liban
 Libéria
 Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malaisie*
+Malawi
 Maldives
 Mali
 Malte
@@ -729,9 +731,8 @@ République tchèque
 Roumanie*
 Royaume-Uni* **
 Bermudes
-Gibraltar
-Ile de Man
 
+14 avril
 17 décembre
 9 juin
 16 mai
@@ -740,6 +741,7 @@ Ile de Man
 7 octobre
 18 janvier
 20 décembre
+14 juillet
 24 avril
 16 juillet
 6 juin
@@ -773,13 +775,12 @@ Ile de Man
 2 novembre
 30 janvier
 30 janvier
-30 janvier
-30 janvier
 
 8
 
 Entrée en vigueur
 
+1992 A
 1953
 1950
 1989 A
@@ -788,6 +789,7 @@ Entrée en vigueur
 1981 A
 1994 S
 1994 A
+2017 A
 1984 A
 1974 A
 2014 A
@@ -821,9 +823,8 @@ Entrée en vigueur
 1950 A
 1970 A
 1970
-1970
-1970
 
+13 juillet
 7 mars
 12 janvier
 14 août
@@ -832,6 +833,7 @@ Entrée en vigueur
 5 janvier
 17 septembre
 20 mars
+12 octobre
 23 juillet
 14 octobre
 4 septembre
@@ -865,9 +867,8 @@ Entrée en vigueur
 31 janvier
 30 avril
 30 avril
-30 avril
-30 avril
 
+1992
 1954
 1951
 1989
@@ -876,6 +877,7 @@ Entrée en vigueur
 1982
 1991
 1995
+2017
 1984
 1974
 2014
@@ -909,28 +911,28 @@ Entrée en vigueur
 1951
 1970
 1970
-1970
-1970
 
 0.311.11
 
 Prévention et répression du crime du génocide. Conv.
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno,
+Gibraltar
+Île de Man
+Îles Falkland
+Îles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
-Iles Turques et Caïques
-Iles Vierges britanniques
-Iles de la Manche
+Îles Turques et Caïques
+Îles Vierges britanniques
+Îles de la Manche
 Sainte-Hélène et dépendances
 (Ascension et Tristan da Cunha)
 Russie*
@@ -948,12 +950,14 @@ Sri Lanka**
 Suède**
 Suisse
 Syrie
+Tadjikistan
 Taïwan (Taipei chinois)
 Tanzanie
 Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Ukraine*
 Uruguay
@@ -963,11 +967,19 @@ Yémen*
 Zimbabwe
 
 30 janvier
+30 janvier
+30 janvier
 
+1970
+1970
 1970
 
 30 avril
+30 avril
+30 avril
 
+1970
+1970
 1970
 
 30 janvier
@@ -1002,12 +1014,14 @@ Zimbabwe
 27 mai
 7 septembre
 25 juin
+3 novembre
 19 juillet
 5 avril
 24 mai
 16 février
 13 décembre
 29 novembre
+26 décembre
 31 juillet
 15 novembre
 11 juillet
@@ -1032,12 +1046,14 @@ Zimbabwe
 1952
 2000 A
 1955 A
+2015 A
 1951
 1984 A
 1984 A
 1972 A
 2002 A
 1956 A
+2018 A
 1950 A
 1954
 1967
@@ -1062,12 +1078,14 @@ Zimbabwe
 25 août
 6 décembre
 23 septembre
+1er février
 17 octobre
 4 juillet
 22 août
 16 mai
 13 mars
 27 février
+26 mars
 12 janvier
 13 février
 9 octobre
@@ -1092,12 +1110,14 @@ Zimbabwe
 1952
 2000
 1955
+2016
 1951
 1984
 1984
 1972
 2003
 1957
+2019
 1951
 1955
 1967
@@ -1106,25 +1126,11 @@ Zimbabwe
 1987
 1991
 
-* Réserves et déclarations.
-** Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
-a Cette convention s’applique aux territoires d’outre-mer.
-
 9
 
 0.311.11
 
-Etats parties
-
-b
-
-c
-
-10
+États parties
 
 Répression de certains délits
 
@@ -1135,8 +1141,17 @@ succession (S)
 
 Entrée en vigueur
 
-En vertu d’une déclaration de la République populaire de Chine du 6 juin 1997, la Convention est applicable à la Région administrative (RAS) de Hong Kong à partir du 1er juillet
+* Réserves et déclarations.
+** Objections
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
+a Cette convention s’applique aux territoires d’outre-mer.
+b En vertu d’une déclaration de la République populaire de Chine du 6 juin 1997, la Convention est applicable à la Région administrative (RAS) de Hong Kong à partir du 1er juillet
 1997.
-En vertu d’une déclaration de la République populaire de Chine du 17 décembre 1999, la
+c En vertu d’une déclaration de la République populaire de Chine du 17 décembre 1999, la
 Convention est applicable à la Région administrative (RAS) de Macao à partir du
 20 décembre 1999.
+
+10

@@ -4,23 +4,23 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes"
 lang: "de"
-version: "2014-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20140611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20140611-de-pdf-a.pdf"
+version: "2019-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20190206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20190206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.311.11
 
 Übereinkommen vom 9. Dezember 1948
 über die Verhütung und Bestrafung des Völkermordes
 Abgeschlossen in New York am 9. Dezember 1948
-Von der Bundesversammlung genehmigt am 9. März 20002
+Von der Bundesversammlung genehmigt am 9. März 20001
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000
 Für die Schweiz in Kraft getreten am 6. Dezember 2000
 
-(Stand am 11. Juni 2014)
+(Stand am 6. Februar 2019)
 
 Die Vertragsparteien,
 Nach Erwägung der Erklärung, die von der Generalversammlung der Vereinten
@@ -33,6 +33,7 @@ der Geschichte grosse Verluste zugeführt hat, und
 In der Überzeugung, dass zur Befreiung der Menschheit von einer solch
 verabscheuungswürdigen Geissel internationale Zusammenarbeit erforderlich ist,
 sind hiermit wie folgt übereingekommen:
+
 Art. I
 Die Vertragsparteien bestätigen, dass Völkermord, ob im Frieden oder im Krieg
 begangen, ein Verbrechen gemäss internationalem Recht ist, zu dessen Verhütung
@@ -54,9 +55,6 @@ vorsätzliche Auferlegung von Lebensbedingungen für die Gruppe, die geeignet si
 
 AS 2002 2606; BBl 1999 5327
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2002 2605
 
 1
@@ -122,7 +120,7 @@ Verhütung und Bestrafung des Völkermordes. Übereink.
 0.311.11
 
 Art. VIII
-Eine Vertragschliessende Partei kann die zuständigen Organe der Vereinten Nationen damit befassen, gemäss der Charta der Vereinten Nationen3 die Massnahmen zu
+Eine Vertragschliessende Partei kann die zuständigen Organe der Vereinten Nationen damit befassen, gemäss der Charta der Vereinten Nationen2 die Massnahmen zu
 ergreifen, die sie für die Verhütung und Bekämpfung von Völkermordhandlungen
 oder einer der sonstigen in Artikel III aufgeführten Handlungen für geeignet erachten.
 Art. IX
@@ -148,7 +146,7 @@ Art. XII
 Eine Vertragschliessende Partei kann jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen die Anwendung dieser Konvention auf alle oder
 eines der Gebiete erstrecken, für deren auswärtige Angelegenheiten diese Vertragschliessende Partei verantwortlich ist.
 
-3
+2
 
 SR 0.120
 
@@ -225,7 +223,6 @@ Nationen und jedem der in Artikel XI in Betracht gezogenen Nichtmitgliedstaaten
 Art. XIX
 Diese Konvention wird am Tage ihres Inkrafttretens von dem Generalsekretär der
 Vereinten Nationen registriert.
-
 (Es folgen die Unterschriften)
 
 5
@@ -234,7 +231,7 @@ Vereinten Nationen registriert.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 11. Juni 20144
+Geltungsbereich am 6. Februar 20193
 Vertragsstaaten
 
 Ratifikation
@@ -261,6 +258,7 @@ Barbados
 Belarus*
 Belgien**
 Belize
+Benin
 Bolivien
 Bosnien und Herzegowina
 Brasilien**
@@ -280,7 +278,6 @@ El Salvador
 Estland**
 Fidschi
 Finnland**
-Frankreich
 
 22. März
 1956 B
@@ -316,6 +313,7 @@ Frankreich
 5. September 1951
 10. März
 1998 B
+2. November 2017 B
 14. Juni
 2005
 29. Dezember 1992 N
@@ -346,8 +344,6 @@ Frankreich
 11. Januar
 1973 N
 18. Dezember 1959 B
-14. Oktober
-1950
 
 20. Juni
 1956
@@ -378,6 +374,8 @@ Frankreich
 4. Dezember 1951
 8. Juni
 1998
+31. Januar
+2018
 12. September 2005
 6. März
 1992
@@ -411,14 +409,12 @@ Frankreich
 1970
 17. März
 1959
-12. Januar
-1951
 
-4
+3
 
 6
 
-AS 2002 2606, 2006 1853, 2009 2545, 2012 621 und 2014 1897.
+AS 2002 2606, 2006 1853, 2009 2545, 2012 621, 2014 1897, 2019 835.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -434,6 +430,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -476,8 +473,9 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
-Malaysia*
 
+14. Oktober
+1950
 21. Januar
 1983 B
 29. Dezember 1978 B
@@ -550,8 +548,9 @@ Malaysia*
 1996 B
 7. Oktober
 1981 B
-20. Dezember 1994 B
 
+12. Januar
+1951
 21. April
 1983
 29. März
@@ -625,8 +624,6 @@ Malaysia*
 1996
 5. Januar
 1982
-20. März
-1995
 
 7
 
@@ -642,11 +639,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malawi
+Malaysia*
 Malediven
 Mali
 Malta
 Marokko*
-Mazedonien
 Mexiko**
 Moldau
 Monaco
@@ -660,6 +658,7 @@ Neuseeland
 Nicaragua
 Niederlande**
 Nigeria
+Nordmazedonien
 Norwegen**
 Österreich
 Pakistan
@@ -683,9 +682,10 @@ Serbien*
 Seychellen
 Simbabwe
 Singapur*
-Slowakei
-Slowenien
 
+14. Juli
+2017 B
+20. Dezember 1994 B
 24. April
 1984 B
 16. Juli
@@ -694,8 +694,6 @@ Slowenien
 2014 B
 24. Januar
 1958 B
-18. Januar
-1994 N
 22. Juli
 1952
 26. Januar
@@ -720,6 +718,8 @@ Slowenien
 1966 B
 27. Juli
 2009 B
+18. Januar
+1994 N
 22. Juli
 1949
 19. März
@@ -762,11 +762,11 @@ Slowenien
 1991 B
 18. August
 1995 B
-28. Mai
-1993 N
-6. Juli
-1992 N
 
+12. Oktober
+2017
+20. März
+1995
 23. Juli
 1984
 14. Oktober
@@ -774,7 +774,6 @@ Slowenien
 4. September 2014
 24. April
 1958
-17. November 1991
 20. Oktober
 1952
 26. April
@@ -800,6 +799,7 @@ Slowenien
 18. September 1966
 25. Oktober
 2009
+17. November 1991
 12. Januar
 1951
 17. Juni
@@ -843,10 +843,6 @@ Slowenien
 11. August
 1991
 16. November 1995
-1. Januar
-1993
-25. Juni
-1991
 
 8
 
@@ -862,12 +858,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei
+Slowenien
 Spanien**
 Sri Lanka**
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Syrien
+Tadschikistan
 Taiwan (Chinesisches Taipeh)
 Tansania
 Togo
@@ -876,6 +875,7 @@ Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Uganda
 Ukraine*
 Ungarn*
@@ -888,6 +888,10 @@ Vereinigtes Königreich* **
 Vietnam*
 Zypern**
 
+28. Mai
+1993 N
+6. Juli
+1992 N
 13. September 1968 B
 12. Oktober
 1950 B
@@ -897,6 +901,7 @@ Zypern**
 2003 B
 25. Juni
 1955 B
+3. November 2015 B
 19. Juli
 1951
 5. April
@@ -911,6 +916,7 @@ Zypern**
 29. November 1956 B
 31. Juli
 1950 B
+26. Dezember 2018 B
 14. November 1995 B
 15. November 1954
 7. Januar
@@ -929,6 +935,10 @@ Zypern**
 29. März
 1982 B
 
+1. Januar
+1993
+25. Juni
+1991
 12. Dezember 1968
 12. Januar
 1951
@@ -939,6 +949,8 @@ Zypern**
 11. Januar
 2004
 23. September 1955
+1. Februar
+2016
 17. Oktober
 1951
 4. Juli
@@ -955,6 +967,8 @@ Zypern**
 1957
 12. Januar
 1951
+26. März
+2019
 12. Februar
 1996
 13. Februar
@@ -976,26 +990,16 @@ Zypern**
 27. Juni
 1982
 
-*
-**
-
-a
-b
-
-c
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieses Übereink. gilt für die Überseegebiete.
-Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong
-anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das
-Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion
-(SAR) Macau anwendbar.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Dieses Übereink. gilt für die Überseegebiete.
+b Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
+c Auf Grund einer Erklärung der Volksrepublik China vom 17. Dezember 1999 ist das
+Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR)
+Macau anwendbar.
 
 9
 

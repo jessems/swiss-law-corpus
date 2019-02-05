@@ -4,23 +4,23 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convenzione del 9 dicembre 1948 per la prevenzione e la repressione del delitto di genocidio"
 lang: "it"
-version: "2014-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20140611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20140611-it-pdf-a.pdf"
+version: "2019-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20190206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20190206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.311.11
 
 Convenzione del 9 dicembre 1948
 per la prevenzione e la repressione del delitto di genocidio
 Conclusa a New York il 9 dicembre 1948
-Approvata dall’Assemblea federale il 9 marzo 20002
+Approvata dall’Assemblea federale il 9 marzo 20001
 Ratificata con strumenti depositati il 7 settembre 2000
 Entrata in vigore per la Svizzera il 6 dicembre 2000
 
-(Stato 11 giugno 2014)
+(Stato 6 febbraio 2019)
 
 Le Alte Parti Contraenti,
 considerando che l’Assemblea Generale delle Nazioni Unite, nella
@@ -64,8 +64,6 @@ trasferimento forzato di fanciulli da un gruppo ad un altro.
 
 RU 2002 2606; FF 1999 4611
 1
-Dal testo originale francese.
-2
 RU 2002 2605
 
 1
@@ -98,7 +96,7 @@ la complicità nel genocidio.
 
 Art. IV
 Le persone che commettono il genocidio o uno degli atti elencati nell’articolo III
-saranno punite, sia che rivestano la qualità di governanti costituzionalmente responsabili3 o che siano funzionari pubblici o individui privati.
+saranno punite, sia che rivestano la qualità di governanti costituzionalmente responsabili2 o che siano funzionari pubblici o individui privati.
 Art. V
 Le Parti contraenti si impegnano ad emanare, in conformità alle loro rispettive
 Costituzioni, le leggi necessarie per dare attuazione alle disposizioni della presente
@@ -116,12 +114,12 @@ Le Parti contraenti si impegnano in tali casi ad accordare l’estradizione in c
 alle loro leggi ed ai trattati in vigore.
 Art. VIII
 Ogni Parte contraente può invitare gli organi competenti delle Nazioni Unite a
-prendere, ai sensi della Carta delle Nazioni Unite4 ogni misura che essi giudichino
+prendere, ai sensi della Carta delle Nazioni Unite3 ogni misura che essi giudichino
 appropriata ai fini della prevenzione e della repressione degli atti di genocidio o di uno
 qualsiasi degli altri atti elencati all’articolo III.
-3
+2
 
-4
+3
 
 2
 
@@ -241,7 +239,7 @@ alla data della sua entrata in vigore.
 
 Repressione di taluni reati
 
-Campo d’applicazione l’11 giugno 20145
+Campo d’applicazione il 6 febbraio 20194
 Stati partecipanti
 
 Ratifica
@@ -267,6 +265,7 @@ Barbados
 Belarus*
 Belgio**
 Belize
+Benin
 Bolivia
 Bosnia e Erzegovina
 Brasile**
@@ -302,6 +301,7 @@ Colombia
 11 agosto
 5 settembre
 10 marzo
+2 novembre
 14 giugno
 29 dicembre
 15 aprile
@@ -319,7 +319,7 @@ Colombia
 29 marzo
 27 ottobre
 
-5
+4
 
 6
 
@@ -343,6 +343,7 @@ Entrata in vigore
 1954
 1951
 1998 A
+2017 A
 2005
 1992 S
 1952
@@ -389,6 +390,8 @@ Entrata in vigore
 4 dicembre 1951
 8 giugno
 1998
+31 gennaio
+2018
 12 settembre 2005
 6 marzo
 1992
@@ -416,7 +419,7 @@ Entrata in vigore
 25 gennaio
 1960
 
-RU 2002 2606, 2006 1853, 2009 2545, 2012 621 e 2014 1897.
+RU 2002 2606, 2006 1853, 2009 2545, 2012 621, 2014 1897, 2019 835.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -662,7 +665,8 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
+Malawi
 Malaysia*
 Maldive
 Mali
@@ -703,6 +707,7 @@ Portogallo*
 1° febbraio
 7 ottobre
 18 gennaio
+14 luglio
 20 dicembre
 24 aprile
 16 luglio
@@ -747,6 +752,7 @@ Entrata in vigore
 1996 A
 1981 A
 1994 S
+2017 A
 1994 A
 1984 A
 1974 A
@@ -787,6 +793,7 @@ Entrata in vigore
 1° maggio
 5 gennaio
 17 novembre
+12 ottobre
 20 marzo
 23 luglio
 14 ottobre
@@ -827,6 +834,7 @@ Entrata in vigore
 1996
 1982
 1991
+2017
 1995
 1984
 1974
@@ -859,14 +867,14 @@ Entrata in vigore
 
 Prevenzione e repressione del delitto di genocidio. Conv.
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Regno Unito* **
 Bermuda
@@ -898,6 +906,7 @@ Sudafrica
 Sudan
 Svezia**
 Svizzera
+Tagikistan
 Taiwan (Taipei cinese)
 Tanzania
 Togo
@@ -905,6 +914,7 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Turkmenistan
 Ucraina*
 Uganda
 Ungheria*
@@ -969,6 +979,7 @@ Ungheria*
 13 ottobre
 27 maggio
 7 settembre
+3 novembre
 19 luglio
 5 aprile
 24 maggio
@@ -976,6 +987,7 @@ Ungheria*
 13 dicembre
 29 novembre
 31 luglio
+26 dicembre
 15 novembre
 14 novembre
 7 gennaio
@@ -1000,6 +1012,7 @@ Ungheria*
 2003 A
 1952
 2000 A
+2015 A
 1951
 1984 A
 1984 A
@@ -1007,6 +1020,7 @@ Ungheria*
 2002 A
 1956 A
 1950 A
+2018 A
 1954
 1995 A
 1952 A
@@ -1031,6 +1045,7 @@ Ungheria*
 11 gennaio
 25 agosto
 6 dicembre
+1° febbraio
 17 ottobre
 4 luglio
 22 agosto
@@ -1038,6 +1053,7 @@ Ungheria*
 13 marzo
 27 febbraio
 12 gennaio
+26 marzo
 13 febbraio
 12 febbraio
 6 aprile
@@ -1062,6 +1078,7 @@ Ungheria*
 2004
 1952
 2000
+2016
 1951
 1984
 1984
@@ -1069,6 +1086,7 @@ Ungheria*
 2003
 1957
 1951
+2019
 1955
 1996
 1952
