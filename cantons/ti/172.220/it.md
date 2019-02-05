@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2018-11-07"
-source: "https://www.lexfind.ch/tolv/123445/it"
+version: "2019-02-06"
+source: "https://www.lexfind.ch/tolv/123448/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4453,15 +4453,33 @@ L
 ratifica delle delibere per opere sussidiate in materia di
 arginatura
 
+L
+
+730.100
+
+43
+
+L
+
+730.100
+
+L
+
 DT
 
 Ufficio dei corsi d’acqua
 
 no
 
-L
+singole assegnazioni di lavori a ditte titolari di contratti di CdS
+durata
 
-730.100
+- fino a fr. 100'000.-: Area
+dell’esercizio e della manutenzione
+- fino a fr. 400'000.-: Divisione delle
+costruzioni
+
+no
 
 60 lett. f
 
@@ -4473,8 +4491,6 @@ DT
 Ufficio dei corsi d’acqua
 
 no
-
-L
 
 730.110
 
@@ -4584,24 +4600,6 @@ L
 
 approvazione PGS
 
-L
-
-833.100
-
-36
-
-approvazione piani di protezione delle captazioni acqua DT
-potabile
-
-L
-
-833.100
-
-44 e segg.
-
-autorizzazione preventiva a costruire impianti di
-fognatura
-
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 500 franchi (1000 franchi per la recidiva)
 addebito al perturbatore dei costi d’intervento in caso
@@ -4624,17 +4622,7 @@ DT
 
 Sezione della protezione dell’aria
 dell’acqua e del suolo
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-Sezione della protezione dell’aria
-dell’acqua e del suolo
 
-no
-
-DT
-
-no
 no
 
 31
@@ -4644,8 +4632,48 @@ L
 
 833.100
 
+36
+
+approvazione piani di protezione delle captazioni acqua DT
+potabile
+
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+Ufficio competente della Sezione
+della protezione dell’aria
+dell’acqua e del suolo
+a) Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per
+progetti generali consortili
+equiparabili ad un Piano generale
+di smaltimento
+
+no
+
+L
+
+833.100
+
+44 e segg.
+
+L
+
+833.100
+
 45-50
 
+autorizzazione preventiva a costruire impianti di
+DT
+fognatura
 ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
 sistemi speciali di evacuazione e depurazione
 
@@ -4704,8 +4732,6 @@ DT
 
 no
 
-L
-
 833.100
 
 61 cpv. 3 e 4 esecuzione di allacciamenti e determinazione di termini
@@ -4735,6 +4761,8 @@ DA
 
 L
 
+L
+
 833.100
 
 65 cpv. 3
@@ -4758,6 +4786,18 @@ Sezione della protezione dell’aria
 dell’acqua e del suolo
 DA
 
+32
+
+no
+no
+no
+
+no
+sì
+
+no
+
+172.220
 L
 
 833.100
@@ -4768,6 +4808,14 @@ autorizzazione alle imprese per il servizio di pulizia e
 manutenzione separatori idrocarburi
 
 DT
+
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+fino a fr. 100’000: DA
 
 no
 
@@ -4781,39 +4829,6 @@ ordini di risanamento e revisione impianti
 
 DT
 
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-
-32
-
-Ufficio competente della Sezione no
-della protezione dell’aria
-dell’acqua e del suolo
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per
-progetti generali consortili
-equiparabili ad un Piano generale
-di smaltimento
-
-no
-sì
-
-no
-
-sì
-
-172.220
 L
 
 833.100
@@ -4824,10 +4839,6 @@ concessione sussidi per impianti di evacuazione e
 depurazione delle acque e di smaltimento dei rifiuti
 
 CdS
-
-fino a fr. 100’000: DA
-
-no
 
 L
 
@@ -4994,6 +5005,14 @@ DA
 
 no
 
+sì
+no
+
+no
+
+33
+
+172.220
 L
 
 922.100
@@ -5016,17 +5035,12 @@ L
 
 corsi, formazione, ricerca
 
+CdS
+
 Ufficio della caccia e della pesca
 
 no
 
-CdS
-
-no
-
-33
-
-172.220
 L
 
 922.100
@@ -5146,8 +5160,7 @@ L
 
 173.100
 
-L
-L
+12 e 17
 
 34
 
@@ -5175,8 +5188,6 @@ SRU e Direzione IAS
 
 no
 
-12 e 17
-
 pubblicazione dei concorsi per la nomina o l’incarico di
 impiegati sul Foglio ufficiale, annullamento o
 sospensione della procedura di concorso
@@ -5186,6 +5197,9 @@ CdS
 SRU e Direzione IAS
 
 sì
+
+172.220
+L
 
 173.100
 
@@ -5200,6 +5214,8 @@ SRU e Direzione IAS
 
 no
 
+L
+
 173.100
 
 16 lett. g
@@ -5212,7 +5228,6 @@ SRU e Direzione IAS
 
 no
 
-172.220
 L
 
 173.100
@@ -5362,6 +5377,9 @@ Area di gestione
 
 no
 
+35
+
+172.220
 L
 
 173.300
@@ -5371,18 +5389,22 @@ L
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
-CdS
-
-SRU / Ufficio degli stipendi e delle
-assicurazioni e Direzione IAS
-
-sì
-
 L
 
 173.300
 
 22 cpv. 2
+
+L
+
+173.300
+
+L
+
+SRU / Ufficio degli stipendi e delle
+assicurazioni e Direzione IAS
+
+sì
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
@@ -5390,13 +5412,6 @@ mensilità
 DR
 
 no
-
-35
-
-172.220
-L
-
-173.300
 
 22 cpv. 2
 
@@ -5408,8 +5423,6 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
-
-L
 
 173.300
 
@@ -5456,6 +5469,12 @@ L
 600.100
 
 L
+
+L
+
+36
+
+CdS
 
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
@@ -5509,8 +5528,6 @@ CdS
 
 no
 
-L
-
 600.100
 
 alienazione di materiale tecnico, apparecchiature
@@ -5524,6 +5541,9 @@ SL e CSI
 - fino a fr. 100'000: (valore d’acquisto)
 DR
 
+DFE
+
+172.220
 L
 
 600.100
@@ -5531,15 +5551,17 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
+L
+
+600.100
+
+L
+
 CdS
 
 DR
 
 sì
-
-L
-
-600.100
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -5547,13 +5569,6 @@ eredi
 - fino a fr. 30’000: SF, oltre DR
 
 sì
-
-36
-
-DFE
-
-172.220
-L
 
 600.100
 
@@ -5649,29 +5664,12 @@ L
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
 
-CdS
-
 - fino a fr. 5000: SL/Direttori di
 cantiere
 - fino a fr. 10'000: SL/Area di
 costruzione/ capi progetto
-- fino a fr. 30’000: SL
-- fino a fr. 50’000: DR
-
-no
-
-L
-
-600.100
-
-aggiudicazione di lavori e forniture per servizi ausiliari
-(pulizia, traslochi …)
 
 CdS
-
-- fino a fr. 5000: SL/Servizio
-- fino a fr. 10’000: SL/Area di
-gestione
 
 no
 
@@ -5684,12 +5682,31 @@ L
 
 600.100
 
+aggiudicazione di lavori e forniture per servizi ausiliari
+(pulizia, traslochi …)
+
+CdS
+
+- fino a fr. 5000: SL/Servizio
+- fino a fr. 10’000: SL/Area di
+gestione
+- fino a fr. 30’000: SL
+- fino a fr. 50’000: DR
+
+no
+
+L
+
+600.100
+
 aggiudicazione mandati di prestazione per progettazione CdS
 
 - fino a fr. 10'000: SL / Area di
 program./capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
+
+no
 
 L
 
@@ -5821,6 +5838,9 @@ Ufficio dell’energia
 
 no
 
+38
+
+172.220
 L
 
 721.100
@@ -5861,15 +5881,10 @@ contravvenzioni
 CdS
 
 - fino a fr. 5000: Ufficio dell’energia
-
-no
-
-38
-
-no
-
-172.220
 - da fr. 5000 a fr. 10'000: DR
+
+no
+
 L
 
 841.100
@@ -6008,6 +6023,11 @@ controlling
 
 no
 
+no
+
+39
+
+172.220
 L
 
 L
@@ -6028,12 +6048,6 @@ DR
 
 no
 
-no
-
-39
-
-172.220
-
 Pubblicato nel BU 2000:, 167.
 Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
 164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
@@ -6049,6 +6063,6 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
 2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU
-2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414.
+2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43.
 
 40
