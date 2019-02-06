@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2019-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190202-it-pdf-a.pdf"
+version: "2019-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 2 febbraio 2019)
+del 18 dicembre 2017 (Stato 7 febbraio 2019)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -246,8 +246,8 @@ Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2019/122,
-GU L 24 del 28.1.2019, pag. 31.
+modificata da ultimo dalla decisione di esecuzione (UE) 2019/161,
+GU L 31 del 1.2.2019, pag. 77.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -261,10 +261,8 @@ Parte II
 
 zona disciplinata in base alla popolazione di cinghiali infetta
 
-Parte III zona disciplinata in base alle detenzioni di suini e alla popolazione di
-cinghiali infette, in caso di situazione epidemiologica instabile
-Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione di
-cinghiali infette, in caso di situazione endemica
+Parte III zona disciplinata in base alle detenzioni di suini e alla popolazione di cinghiali infette, in caso di situazione epidemiologica instabile
+Parte IV zona disciplinata in base alle detenzioni di suini e alla popolazione di cinghiali infette, in caso di situazione endemica
 
 Stati membri con zone figuranti nella parte I
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte I della decisione di esecuzione 2014/709/UE:
@@ -279,7 +277,7 @@ Repubblica Ceca
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2018 (RU 2018 4299). Aggiornato dal n. I dell’O dell’USAV del 31 gen. 2019, in vigore dal 2 feb. 2019 (RU 2019 427).
+Nuovo testo giusta il n. I dell’O dell’USAV del 30 nov. 2018 (RU 2018 4299). Aggiornato dal n. I dell’O dell’USAV del 5 feb. 2019, in vigore dal 7 feb. 2019 (RU 2019 521).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
