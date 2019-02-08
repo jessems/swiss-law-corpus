@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/169892/fr"
+version: "2019-02-09"
+source: "https://www.lexfind.ch/tolv/169893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -404,12 +404,15 @@ d) du bulletin électronique spécifique aux élections pour le vote électroniq
 Art. 57(38) Manière d’exprimer sa volonté
 1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune
 des questions posées.
-2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case
-« initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
+2 Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et
+qu’elles sont soumises en votation lors de la même opération électorale, l’électeur doit au surplus indiquer sa préférence pour l’une ou l’autre des deux lois en répondant à la question
+subsidiaire. Pour ce faire, il doit cocher, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’il choisit.(76)
+3 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case
+« initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.(76)
 Assainissement financier
 
-3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer
-sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée. (67)
+4 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer
+sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée. (76)
 Art. 58 Choix des candidats
 1 L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
 2 Lors d'une élection avec dépouillement par lecture électronique, l'électeur doit exprimer ses choix exclusivement en cochant les cases en regard du candidat choisi ou des candidats
@@ -418,9 +421,9 @@ Absence de liste
 
 3 Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection complémentaire à la majorité relative pour repourvoir les postes vacants. (66)
 4 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation. (66)
+
 Art. 59(46) Vote au local
 1 L’électeur se rend au local de vote de son arrondissement et apporte son matériel électoral.
-
 2 Pour voter, il décline au préalable son identité et, le cas échéant, en justifie.
 Art. 60(72) Vote électronique : principe
 1 L'électeur peut voter à distance par la voie électronique.
@@ -495,10 +498,10 @@ Art. 66(46) Dépouillement dans les locaux de vote
 4 Ces opérations sont publiques.
 5 Le service des votations et élections peut nommer un délégué pour assister la présidence.
 6 Le Conseil d’Etat fixe par voie réglementaire la procédure du dépouillement.
+
 Art. 67(46) Dépouillement anticipé des votations
 1 Lors des votations, le dépouillement des votes par correspondance et électroniques peut se faire de manière anticipée le dimanche du scrutin, sous le contrôle de la commission
 électorale centrale.
-
 2 Toutes mesures utiles doivent être prises pour garantir le secret du dépouillement anticipé des votes jusqu'à la clôture du scrutin.
 3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement.
 Art. 68(46) Dépouillement centralisé des élections
@@ -575,7 +578,6 @@ b) le cas échéant :
 2 Cette destruction fait l’objet d’un procès-verbal.
 
 Chapitre XIV Frais électoraux
-
 Art. 80(9) Frais relatifs aux locaux de vote
 1 Les frais d’aménagement des locaux et l’entretien du matériel de vote sont à la charge des communes.
 2 La fourniture des urnes et des isoloirs est assurée par le service des votations et élections; le paiement en incombe à l’Etat et aux communes par moitié chacun.
@@ -656,9 +658,9 @@ d) pour une initiative, mentionner sur chaque liste de signatures les noms et ad
 Art. 86A(53) Nombre de signatures
 1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’une initiative ou d’un référendum, il est tenu compte du nombre d’électeurs et d’électrices tel que déterminé
 en application de l’article 5.
+
 2 Fait foi à cet égard le nombre en vigueur lors de l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c. L’autorité compétente communique ce
 nombre au comité d’initiative ou au comité référendaire.
-
 Art. 87 Formules
 1 Les formules destinées à recevoir les signatures doivent :
 a) être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
@@ -732,17 +734,20 @@ Référendum
 
 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total
 des votes valables.(38)
+2 Dans le cas d’une votation où deux lois de contenu incompatible modifiant la même loi au sens de l’article 57, alinéa 2, obtiennent la majorité absolue des suffrages, la loi qui a
+obtenu le plus grand nombre de suffrages à la question subsidiaire est acceptée. En cas d’égalité à la question subsidiaire, la loi qui a obtenu le plus grand nombre de suffrages est
+acceptée.(76)
 Initiative
 
-2 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (38)
-3 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant
-que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(7)
+3 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (76)
+4 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant
+que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(76)
 
 Chapitre II Elections majoritaires
+
 Section 1 Système majoritaire
 Art. 95(53) Majorité absolue
 La majorité absolue est le nombre entier immédiatement supérieur à la moitié du nombre des bulletins valables.
-
 Art. 96(53) Majorité relative
 La majorité relative est le nombre entier immédiatement supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 97(9)
@@ -813,12 +818,12 @@ Art. 116A(57) Préavis
 3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un
 préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature. (73)
 Art. 117 Bulletin
+
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés
 par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
-
 5 L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins recto verso. (59)
 Art. 118 (53)
 Art. 119 Remplacement
@@ -887,12 +892,12 @@ Le dépouillement s’opère par les scrutateurs désignés conformément à la 
 Art. 129 (17) Publication des résultats
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
 [Art. 130, 131, 132, 133, 134, 135, 136, 137, 138](73)
+
 Art. 139 (73) Election complémentaire
 1 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux sièges vacants, soit d’une augmentation importante du nombre de litiges,
 le Tribunal des prud’hommes en informe la commission de gestion du pouvoir judiciaire, laquelle peut, après consultation des organisations professionnelles, demander au Grand
 Conseil de procéder à un scrutin complémentaire.
 2 Il est procédé de même si le Tribunal des prud’hommes constate, en cours de législature, que le nombre de juges conciliateurs ou de juges conciliateurs-assesseurs s’avère
-
 insuffisant, en raison de vacance de postes ou d’une augmentation importante du nombre de litiges.
 Art. 140 (73) Fin de la fonction
 1 Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui ne satisfait plus aux conditions définies aux articles 5, 6 et 10 de la loi
@@ -964,6 +969,7 @@ Art. 162 Listes apparentées
 aux articles 160 et 161.
 Art. 163 Elus
 1 Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni le plus grand nombre de suffrages sont proclamés élus.
+
 2 En cas d’égalité de suffrages entre candidats d’une même liste, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
 Art. 164 (9) Sièges non pourvus lors d’élections générales
 1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de
@@ -1037,19 +1043,20 @@ Art. 182 (46) Nouveau scrutin
 2 Lors de ce nouveau scrutin, seuls peuvent déposer une liste les partis politiques, les associations ou groupements qui ont participé au scrutin qui a été annulé.
 
 Chapitre II(46) Sanctions pénales et administratives
+
 Section 1(46) Sanctions pénales
 Art. 183 Dispositions générales
 Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque : (38)
 a) concernant l’exercice du droit de vote :
 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur,
-
 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux, (9)
 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il
 connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-b) (9)
+(9)
+b)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1125,9 +1132,10 @@ Modification du 25 novembre 2016
 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux élections générales organisées en 2017 pour le mandat débutant le 1 er
 janvier 2018 ainsi qu’à l’ensemble des opérations préalables nécessaires à leur organisation.(73)
 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux
-conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 (72)
+
+conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 RSG
 
@@ -1324,6 +1332,7 @@ a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131
 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4;
 n.t. : 89/1
 75. n.t. : rectification selon 7C/1, B 2 05 (45/3)
+76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, ( d. : 94/2-3 >> 94/3-4) 94/2
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1344,3 +1353,4 @@ n.t. : 89/1
 
 01.03.2018 28.04.2018
 04.09.2018 04.09.2018
+31.01.2019 09.02.2019
