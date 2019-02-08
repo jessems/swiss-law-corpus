@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/92264/de"
+version: "2019-02-09"
+source: "https://www.lexfind.ch/tolv/92266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18458"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über den
 Wasserbau und den Schutz vor gravitativen Naturgefahren
 (WBSNV)
-vom 12. Dezember 2017 (Stand 1. Januar 2018)
+vom 12. Dezember 2017 (Stand 9. Februar 2019)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -30,6 +30,8 @@ Landschaftsschutz, die Raumentwicklung, die Wasserwirtschaft und die Gewässernu
 Grundlagen, Mitwirkung
 1 Das Departement erstellt die Grundlagen gemäss § 2 des Gesetzes. Sie werden mit
 der Genehmigung durch den Regierungsrat behördenverbindlich.
+1bis Nachführungen der Naturgefahrenkarten gemäss § 2 Absatz 1 Ziffer 5 des Geset zes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das
+Departement behördenverbindlich. *
 2 Entwürfe sind den betroffenen Gemeinden zur Stellungnahme zu unterbreiten.
 § 3
 Gewässerkataster
@@ -37,11 +39,6 @@ Gewässerkataster
 1.
 die digitalen Daten zu den Fliessgewässern und den stehenden Gewässern im
 Massstab 1:5000;
-2.
-die Gewässerart;
-3.
-die räumliche Lage des Gewässers;
-
 1)
 
 SR 721.101
@@ -51,10 +48,14 @@ SR 721.101
 1
 
 721.11
+2.
+3.
 4.
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
+die Gewässerart;
+die räumliche Lage des Gewässers;
 das Hochwasserprofil beim Bodensee und Untersee sowie die Uferlinie bei
 den übrigen Seen und Weihern.
 
@@ -84,22 +85,20 @@ Anforderungen von § 10 Absatz 1 des Gesetzes entsprechen.
 haben, sind im Unterhaltskonzept auszuweisen.
 4 Unterhaltskonzepte sind periodisch sowie in der Folge von Korrektionsprojekten
 zu überprüfen und bei erheblich veränderten Verhältnissen nötigenfalls anzupassen.
-§ 7
-Unterhalt und Korrektion der Flüsse
-1 Das Amt für Umwelt ist zuständig für den Unterhalt der Flüsse.
 
 2
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 721.11
 
-Das Departement ist unter Vorbehalt von Absatz 3 zuständig für die Korrektion der
+§ 7
+Unterhalt und Korrektion der Flüsse
+1 Das Amt für Umwelt ist zuständig für den Unterhalt der Flüsse.
+2 Das Departement ist unter Vorbehalt von Absatz 3 zuständig für die Korrektion der
 Flüsse.
 3 Der Regierungsrat gibt Korrektionsprojekte zur Durchführung des Verfahrens nach
 den §§ 18 und 19 des Gesetzes frei.
-2
-
 § 8
 Korrektion der Bäche
 1 Das Departement genehmigt Korrektionsprojekte für Bäche.
@@ -141,18 +140,19 @@ Risiken;
 Notfallplanung;
 5.
 Kostenvoranschlag;
-6.
-Übersichts- und Situationspläne, Längen- und Querprofile (Technische- und
-Normalprofile) sowie Gestaltungsprofile;
-7.
-Landbeanspruchungsplan für die vorübergehende Beanspruchung von Boden;
 
 3
 
 721.11
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
+6.
+
+Übersichts- und Situationspläne, Längen- und Querprofile (Technische- und
+Normalprofile) sowie Gestaltungsprofile;
+7.
+Landbeanspruchungsplan für die vorübergehende Beanspruchung von Boden;
 8.
 Flächenanalyse in Bezug auf Kulturlandverlust;
 9.
@@ -187,14 +187,13 @@ den Entscheid über Kantonsbeiträge gemäss § 25 des Gesetzes.
 3 Für die Auszahlung des Kantonsbeitrages gemäss § 25 des Gesetzes sind dem Amt
 für Umwelt bis Ende August des Kalenderjahres die entsprechenden Nachweise und
 Pläne der in der Abrechnungsperiode durchgeführten Unterhaltsarbeiten einzureichen.
-
 1)
 
 4
 
 SR 814.01
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 721.11
 
@@ -249,7 +248,7 @@ Natur und Landschaft darzulegen und zu begründen.
 
 721.11
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 § 15
 Beiträge der Gemeinden an die Kosten für die Korrektion von Flüssen
@@ -294,7 +293,7 @@ Hochwasserprofil
 
 6
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 721.11
 
@@ -339,7 +338,7 @@ Kiesfänger
 
 721.11
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 5. Notarbeiten
 § 25
@@ -383,7 +382,7 @@ die Beseitigung von Schwemmholz gemäss § 46 des Gesetzes.
 
 530.1
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 721.11
 
@@ -431,7 +430,7 @@ sind, richtet sich das Verfahren, die Finanzierung sowie die Kostenbeteiligung D
 
 721.11
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
+WBSNV
 
 § 32
 Hängige Verfahren
@@ -442,24 +441,29 @@ neuen Gewässerraumlinienplans zu beurteilen.
 
 10
 
-RRV Wasserbau und Schutz vor gravitativen Naturgefahren (WBSNV)
-
 721.11
+
+WBSNV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 1bis
 
 Beschluss
 12.12.2017
+05.02.2019
 
 Inkrafttreten
 01.01.2018
+09.02.2019
 
 Änderung
 Erstfassung
+eingefügt
 
 Amtsblatt
 50/2017
+6/2019
 
 11
