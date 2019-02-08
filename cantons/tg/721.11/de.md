@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/1487/show_as_json"
+version: "2019-02-09"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/1594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor
 
 (WBSNV)
 
-vom 12.12.2017 (Stand 01.01.2018)
+vom 12.12.2017 (Stand 09.02.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -30,6 +30,8 @@ vom 12.12.2017 (Stand 01.01.2018)
 ###### § 2 Grundlagen, Mitwirkung
 
 <sup>1</sup> Das Departement erstellt die Grundlagen gemäss § 2 des Gesetzes. Sie werden mit der Genehmigung durch den Regierungsrat behördenverbindlich.
+
+<sup>1<sup>bis</sup></sup> Nachführungen der Naturgefahrenkarten gemäss § 2 Absatz 1 Ziffer 5 des Gesetzes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das Departement behördenverbindlich. \*
 
 <sup>2</sup> Entwürfe sind den betroffenen Gemeinden zur Stellungnahme zu unterbreiten.
 
@@ -312,6 +314,7 @@ vom 12.12.2017 (Stand 01.01.2018)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | 50/2017 |
+| § 2 Abs. 1<sup>bis</sup> | 05.02.2019 | 09.02.2019 | eingefügt | 6/2019 |
 
 [^1]: SR 721.101
 [^2]: SR 814.01
