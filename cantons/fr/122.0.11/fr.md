@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2018-05-23"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/5327/show_as_json"
+version: "2019-02-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/5944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté attribuant les Directions administratives du Conseil d'Etat et formant ses délégations
 
-du 23.05.2018 (version entrée en vigueur le 23.05.2018)
+du 23.05.2018 (version entrée en vigueur le 12.02.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 - b) Délégation des travaux publics et de l'environnement: Jean-François Steiert (DAEC), Olivier Curty (DEE), Didier Castella (DIAF).
 - c) Délégation des affaires du personnel: Georges Godel (DFIN), Anne-Claude Demierre (DSAS), Jean-Pierre Siggen (DICS).
 - d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre (DSAS), Maurice Ropraz (DSJ), Olivier Curty (DEE).
-- e) Délégation pour les structures territoriales: Didier Castella (DIAF), Georges Godel (DFIN), Maurice Ropraz (DSJ).
+- e) Délégation pour les agglomérations et les structures territoriales: Didier Castella (DIAF), Georges Godel (DFIN), Jean-François Steiert (DAEC).
 
 <sup>2</sup> Deux délégations temporaires sont en outre formées, dont la composition est la suivante:
 
@@ -75,9 +75,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.05.2018 | Acte | acte de base | 23.05.2018 | 2018_030 |
+| 12.02.2019 | Art. 2 al. 1, e) | modifié | 12.02.2019 | 2019_010 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.05.2018 | 23.05.2018 | 2018_030 |
+| Art. 2 al. 1, e) | modifié | 12.02.2019 | 12.02.2019 | 2019_010 |
