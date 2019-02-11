@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2018-05-23"
-source: "https://www.lexfind.ch/tolv/31821/fr"
+version: "2019-02-12"
+source: "https://www.lexfind.ch/tolv/31823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 122.0.11
 Arrêté attribuant les Directions administratives du Conseil
 d'Etat et formant ses délégations
-du 23.05.2018 (version entrée en vigueur le 23.05.2018)
+du 23.05.2018 (version entrée en vigueur le 12.02.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
-Vu l'arrêté du 27 mars 2018 indiquant le résultat du second tour de scrutin
-de l'élection complémentaire au Conseil d'Etat du 25 mars 2018;
+Vu l'arrêté du 27 mars 2018 indiquant le résultat du second tour de scrutin de
+l'élection complémentaire au Conseil d'Etat du 25 mars 2018;
 
 Arrête:
 Art. 1
@@ -30,15 +30,15 @@ b) Direction de la sécurité et de la justice (DSJ): Maurice Ropraz; suppléanc
 c) Direction des institutions, de l'agriculture et des forêts (DIAF): Didier
 Castella; suppléance: Olivier Curty.
 d) Direction de l'économie et de l'emploi (DEE): Olivier Curty; suppléance: Anne-Claude Demierre.
-e) Direction de la santé et des affaires sociales (DSAS): Anne-Claude
-Demierre; suppléance: Georges Godel.
+e) Direction de la santé et des affaires sociales (DSAS): Anne-Claude Demierre; suppléance: Georges Godel.
 f)
-Direction des finances (DFIN): Georges Godel; suppléance: JeanPierre Siggen.
+Direction des finances (DFIN): Georges Godel; suppléance: Jean-Pierre
+Siggen.
 g) Direction de l'aménagement, de l'environnement et des constructions
 (DAEC): Jean-François Steiert; suppléance: Maurice Ropraz.
 h) Chancelière d'Etat: Danielle Gagnaux-Morel.
 i)
-Vice-chancelière et vice-chancelier d'Etat: Sophie Perrier et Marc Val loton.
+Vice-chancelière et vice-chancelier d'Etat: Sophie Perrier et Marc Valloton.
 1
 
 Directions administratives du Conseil d’Etat et délégations – A
@@ -56,11 +56,12 @@ Steiert (DAEC), Olivier Curty (DEE), Didier Castella (DIAF).
 c) Délégation des affaires du personnel: Georges Godel (DFIN), AnneClaude Demierre (DSAS), Jean-Pierre Siggen (DICS).
 d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre
 (DSAS), Maurice Ropraz (DSJ), Olivier Curty (DEE).
-e) Délégation pour les structures territoriales: Didier Castella (DIAF),
-Georges Godel (DFIN), Maurice Ropraz (DSJ).
+e) Délégation pour les agglomérations et les structures territoriales: Didier
+Castella (DIAF), Georges Godel (DFIN), Jean-François Steiert
+(DAEC).
 2
-Deux délégations temporaires sont en outre formées, dont la composition
-est la suivante:
+Deux délégations temporaires sont en outre formées, dont la composition est
+la suivante:
 a) Délégation pour le désenchevêtrement des tâches Etat/communes: Didier Castella (DIAF), Georges Godel (DFIN), Anne-Claude Demierre
 (DSAS).
 b) Délégation pour les infrastructures sportives: Jean-Pierre Siggen
@@ -76,54 +77,63 @@ Art. 4
 1
 Le présent arrêté entre en vigueur immédiatement.
 2
-Il est publié dans le Recueil officiel fribourgeois et dans la Feuille offi cielle.
+Il est publié dans le Recueil officiel fribourgeois et dans la Feuille officielle.
 3
-La répartition des Directions est communiquée au Conseil fédéral, au Tri bunal fédéral et aux gouvernements cantonaux.
+La répartition des Directions est communiquée au Conseil fédéral, au Tribunal fédéral et aux gouvernements cantonaux.
 
 2
 
 122.0.11
 
 Directions administratives du Conseil d’Etat et délégations – A
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 23.05.2018
+12.02.2019
 
 Acte
+Art. 2 al. 1, e)
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 23.05.2018
+12.02.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 23.05.2018
+12.02.2019
 
 Source (ROF depuis 2002)
 
 2018_030
+2019_010
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1, e)
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 23.05.2018
+12.02.2019
 
 3
 
 2018_030
+2019_010

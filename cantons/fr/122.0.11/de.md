@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2018-05-23"
-source: "https://www.lexfind.ch/tolv/31821/de"
+version: "2019-02-12"
+source: "https://www.lexfind.ch/tolv/31823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,20 +12,22 @@ format: "pdf"
 122.0.11
 Beschluss über die Verteilung der Direktionen des Staatsrats
 und die Bildung seiner Delegationen
-vom 23.05.2018 (Fassung in Kraft getreten am 23.05.2018)
+vom 23.05.2018 (Fassung in Kraft getreten am 12.02.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
 Staatsrates und der Verwaltung;
-gestützt auf den Beschluss vom 27. März 2018 über das Ergebnis des zwei ten Wahlgangs der Ergänzungswahl in den Staatsrat vom 25. März 2018;
+gestützt auf den Beschluss vom 27. März 2018 über das Ergebnis des zweiten
+Wahlgangs der Ergänzungswahl in den Staatsrat vom 25. März 2018;
 
 beschliesst:
 Art. 1
 1
 Die Direktionen des Staatsrats und die Stellvertretungen werden wie folgt
 verteilt:
-a) Direktion für Erziehung, Kultur und Sport (EKSD): Jean-Pierre Siggen; Stellvertretung: Jean-François Steiert.
+a) Direktion für Erziehung, Kultur und Sport (EKSD): Jean-Pierre Siggen;
+Stellvertretung: Jean-François Steiert.
 b) Sicherheits- und Justizdirektion (SJD): Maurice Ropraz; Stellvertretung: Didier Castella.
 c) Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD):
 Didier Castella; Stellvertretung: Olivier Curty.
@@ -50,28 +52,27 @@ Verteilung der Direktionen des Staatsrats und Delegationen – B
 
 Art. 2
 1
-Es werden fünf ständige Delegationen gebildet, die sich wie folgt zusam mensetzen:
+Es werden fünf ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
 a) Delegation für das Wirtschafts- und Finanzwesen: Olivier Curty
 (VWD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François
 Steiert (RUBD), Olivier Curty (VWD), Didier Castella (ILFD).
 c) Delegation für das Personalwesen: Georges Godel (FIND), Anne-Claude Demierre (GSD), Jean-Pierre Siggen (EKSD).
 d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Maurice Ropraz (SJD), Olivier Curty (VWD).
-e) Delegation für die territorialen Strukturen: Didier Castella (ILFD),
-Georges Godel (FIND), Maurice Ropraz (SJD).
+e) Delegation für die Agglomerationen und die territorialen Strukturen:
+Didier Castella (ILFD), Georges Godel (FIND), Jean-François Steiert
+(RUBD).
 2
-Ausserdem werden zwei befristete Delegationen gebildet, die sich wie
-folgt zusammensetzen:
-a) Delegation für die Aufgabenentflechtung Staat/Gemeinden: Didier
-Castella (ILFD), Georges Godel (FIND), Anne-Claude Demierre
-(GSD).
+Ausserdem werden zwei befristete Delegationen gebildet, die sich wie folgt
+zusammensetzen:
+a) Delegation für die Aufgabenentflechtung Staat/Gemeinden: Didier Castella (ILFD), Georges Godel (FIND), Anne-Claude Demierre (GSD).
 b) Delegation für Sportinfrastrukturen: Jean-Pierre Siggen (EKSD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 3
-Die Person, deren Namen zuerst genannt wird, übt das Präsidium der Dele gation aus.
+Die Person, deren Namen zuerst genannt wird, übt das Präsidium der Delegation aus.
 Art. 3
 1
-Der Beschluss vom 12. Dezember 2016 über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen (SGF 122.0.11) wird
-aufgehoben.
+Der Beschluss vom 12. Dezember 2016 über die Verteilung der Direktionen
+des Staatsrats und die Bildung seiner Delegationen (SGF 122.0.11) wird aufgehoben.
 Art. 4
 1
 Dieser Beschluss tritt sofort in Kraft.
@@ -90,29 +91,39 @@ Verteilung der Direktionen des Staatsrats und Delegationen – B
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.05.2018
+12.02.2019
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, e)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 23.05.2018
 2018_030
+12.02.2019
+2019_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, e)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 23.05.2018
+12.02.2019
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 23.05.2018
 2018_030
+12.02.2019
+2019_010
