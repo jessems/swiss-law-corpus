@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "de"
-version: "2018-10-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5819/show_as_json"
+version: "2019-02-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung
 
-vom 03.11.2015 (Fassung in Kraft getreten am 08.10.2018)
+vom 03.11.2015 (Fassung in Kraft getreten am 12.02.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -310,6 +310,38 @@ beschliesst:
 
 <sup>3</sup> Im Weiteren gelten die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
+# A4 ANHANG 4 – Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange
+
+###### Art. A4-1 Einsetzung und Status
+
+<sup>1</sup> Es wird eine Kommission der Generalsekretärinnen und Generalsekretäre für Informatikbelange (KGSI) eingesetzt, um die festgelegten Ziele und die für die Informatik bereitgestellten Mittel in den Bereichen, die nicht von anderen Fachkommissionen abgedeckt werden, im Gleichgewicht zu halten.
+
+<sup>2</sup> Die KGSI ist das Organ der Informatikkommission des Staates (IKS) für alle Projekte in diesen Bereichen.
+
+###### Art. A4-2 Zusammensetzung
+
+<sup>1</sup> Die Konferenz der Generalsekretäre (KGS) tagt in der Form der KGSI, wenn Geschäfte auf ihrer Traktandenliste stehen, für die die KGSI zuständig ist.
+
+<sup>2</sup> Die KGSI wird von der Vertreterin oder vom Vertreter der KGS in der IKS präsidiert.
+
+<sup>3</sup> Das Amt für Informatik und Telekommunikation (ITA) ist in der KGSI mit beratender Stimme vertreten.
+
+###### Art. A4-3 Aufgaben
+
+<sup>1</sup> Die KGSI hat folgende Aufgaben:
+
+- a) Sie koordiniert die Budgeteingaben für Projekte in ihrem Zuständigkeitsbereich und nimmt dazu Stellung.
+- b) Sie stellt sicher, dass das Projektportfolio mit der vom Staatsrat beschlossenen strategischen Ausrichtung (Regierungsprogramm und Finanzplan) übereinstimmt, legt die Prioritäten fest und unterbreitet das Portfolio der IKS.
+- c) Sie überwacht den allgemeinen Verlauf der Projekte des Portfolios.
+
+###### Art. A4-4 Funktionsweise und Entschädigung
+
+<sup>1</sup> Das Sekretariat der KGSI wird vom Sekretariat der KGS geführt.
+
+<sup>2</sup> Die Mitglieder der KGSI werden nicht entschädigt.
+
+<sup>3</sup> Im Weiteren gelten die Bestimmungen des Reglements über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+
 2015_111
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -330,6 +362,11 @@ beschliesst:
 | 08.10.2018 | Art. 9 Abs. 2, d) | eingefügt | 08.10.2018 | 2018_087 |
 | 08.10.2018 | Art. 9 Abs. 3 | eingefügt | 08.10.2018 | 2018_087 |
 | 08.10.2018 | Art. 9 Abs. 4 | eingefügt | 08.10.2018 | 2018_087 |
+| 12.02.2019 | Abschnitt A4 | eingefügt | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-1 | eingefügt | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-2 | eingefügt | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-3 | eingefügt | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-4 | eingefügt | 12.02.2019 | 2019_012 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -349,3 +386,8 @@ beschliesst:
 | Art. 9 Abs. 4 | eingefügt | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. A1-3 | geändert | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Abschnitt A3 | eingefügt | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Abschnitt A4 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-1 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-2 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-3 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-4 | eingefügt | 12.02.2019 | 12.02.2019 | 2019_012 |

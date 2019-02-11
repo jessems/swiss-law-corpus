@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
 lang: "fr"
-version: "2018-10-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5819/show_as_json"
+version: "2019-02-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/5946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la gestion de l'informatique et des télécommunications dans l'administration cantonale
 
-du 03.11.2015 (version entrée en vigueur le 08.10.2018)
+du 03.11.2015 (version entrée en vigueur le 12.02.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -310,6 +310,38 @@ Arrête:
 
 <sup>3</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables.
 
+# A4 ANNEXE 4 – Commission des secrétaires généraux pour l'informatique
+
+###### Art. A4-1 Institution et statut
+
+<sup>1</sup> Il est institué une Commission des secrétaires généraux pour l'informatique (ci-après: CSGI) afin que l'équilibre entre les objectifs fixés et les moyens alloués à l'informatique pour les domaines qui ne sont pas couverts par d'autres commissions spécialisées soit assuré.
+
+<sup>2</sup> La CSGI est l'organe de la Commission informatique de l'Etat (ci-après: CIE) pour tous les projets relevant de ces domaines.
+
+###### Art. A4-2 Composition
+
+<sup>1</sup> La Conférence des secrétaires généraux (ci-après: CSG) siège sous la forme de la CSGI lorsque des dossiers relevant de cette dernière sont inscrits à son ordre du jour.
+
+<sup>2</sup> Elle est présidée par la personne représentant la CSG au sein de la CIE.
+
+<sup>3</sup> Le Service de l'informatique et des télécommunications (SITel) est représenté au sein de la CSGI avec voix consultative.
+
+###### Art. A4-3 Attributions
+
+<sup>1</sup> La CSGI a les attributions suivantes:
+
+- a) elle coordonne et préavise les demandes de budget en rapport avec les projets relevant de son domaine de compétence;
+- b) elle assure l'alignement du portefeuille de projets par rapport aux orientations stratégiques fixées par le Conseil d'Etat (programme gouvernemental et plan financier), le priorise et le propose à la CIE;
+- c) elle supervise le déroulement général des projets du portefeuille.
+
+###### Art. A4-4 Fonctionnement et indemnisation
+
+<sup>1</sup> Le secrétariat de la CSGI est assuré par le secrétariat de la CSG.
+
+<sup>2</sup> Les membres de la CSGI ne sont pas indemnisés.
+
+<sup>3</sup> Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables.
+
 2015_111
 
 # Tableau des modifications – Par date d'adoption
@@ -330,6 +362,11 @@ Arrête:
 | 08.10.2018 | Art. 9 al. 2, d) | introduit | 08.10.2018 | 2018_087 |
 | 08.10.2018 | Art. 9 al. 3 | introduit | 08.10.2018 | 2018_087 |
 | 08.10.2018 | Art. 9 al. 4 | introduit | 08.10.2018 | 2018_087 |
+| 12.02.2019 | Section A4 | introduit | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-1 | introduit | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-2 | introduit | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-3 | introduit | 12.02.2019 | 2019_012 |
+| 12.02.2019 | Art. A4-4 | introduit | 12.02.2019 | 2019_012 |
 
 # Tableau des modifications – Par article
 
@@ -349,3 +386,8 @@ Arrête:
 | Art. 9 al. 4 | introduit | 08.10.2018 | 08.10.2018 | 2018_087 |
 | Art. A1-3 | modifié | 22.08.2017 | 01.10.2017 | 2017_072 |
 | Section A3 | introduit | 22.08.2017 | 01.10.2017 | 2017_072 |
+| Section A4 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-1 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-2 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-3 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
+| Art. A4-4 | introduit | 12.02.2019 | 12.02.2019 | 2019_012 |
