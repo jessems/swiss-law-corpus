@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2018-05-23"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/5327/show_as_json"
+version: "2019-02-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/5944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen
 
-vom 23.05.2018 (Fassung in Kraft getreten am 23.05.2018)
+vom 23.05.2018 (Fassung in Kraft getreten am 12.02.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 - b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François Steiert (RUBD), Olivier Curty (VWD), Didier Castella (ILFD).
 - c) Delegation für das Personalwesen: Georges Godel (FIND), Anne-Claude Demierre (GSD), Jean-Pierre Siggen (EKSD).
 - d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Maurice Ropraz (SJD), Olivier Curty (VWD).
-- e) Delegation für die territorialen Strukturen: Didier Castella (ILFD), Georges Godel (FIND), Maurice Ropraz (SJD).
+- e) Delegation für die Agglomerationen und die territorialen Strukturen: Didier Castella (ILFD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 
 <sup>2</sup> Ausserdem werden zwei befristete Delegationen gebildet, die sich wie folgt zusammensetzen:
 
@@ -75,9 +75,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.05.2018 | Erlass | Grunderlass | 23.05.2018 | 2018_030 |
+| 12.02.2019 | Art. 2 Abs. 1, e) | geändert | 12.02.2019 | 2019_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.05.2018 | 23.05.2018 | 2018_030 |
+| Art. 2 Abs. 1, e) | geändert | 12.02.2019 | 12.02.2019 | 2019_010 |
