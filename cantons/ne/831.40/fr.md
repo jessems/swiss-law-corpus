@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.40"
 title: "Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/63576/fr"
+version: "2019-02-13"
+source: "https://www.lexfind.ch/tolv/192209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12123"
 format: "pdf"
 ---
@@ -19,14 +19,13 @@ d'exécution de la loi sur l'harmonisation et la coordination
 des prestations sociales (RELHaCoPS)
 
 Etat au
-er
-1 mai 2017
+13 février 2019
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'harmonisation et la coordination des prestations sociales
 (LHaCoPS), du 23 février 20051);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie et
-de l'action sociale,
+sur la proposition du conseiller d'Etat, chef du Département de l'économie et de
+l'action sociale,
 arrête:
 
 CHAPITRE PREMIER
@@ -43,8 +42,8 @@ Le présent règlement définit:
 a) les autorités chargées de l'application de la loi sur l'harmonisation et la
 coordination des prestations sociales (ci-après: LHaCoPS);
 b) leurs missions et tâches;
-c) la participation de l'Etat aux charges de fonctionnement des guichets
-sociaux régionaux.
+c) la participation de l'Etat aux charges de fonctionnement des guichets sociaux
+régionaux.
 2
 
 Il détermine les prestations soumises à la LHaCoPS.
@@ -70,11 +69,8 @@ Art. 2 1Le département de l'économie et de l'action sociale (ci-après: le
 département) est chargé de l’application des tâches dévolues à l’Etat par la
 LHaCoPS.
 
-o
-
-FO 2013 N 51
-1)
-RSN 831.4
+FO 2013 No 51
+1) RSN 831.4
 
 1
 
@@ -82,8 +78,8 @@ RSN 831.4
 2
 
 Il peut conclure des contrats de prestations avec les regroupements de
-communes opérés en application de la loi sur l’action sociale (ci-après:
-LASoc), du 25 juin 19962).
+communes opérés en application de la loi sur l’action sociale (ci-après: LASoc),
+du 25 juin 19962).
 3
 
 Il reconnaît les guichets sociaux régionaux (ci-après GSR) qui remplissent les
@@ -96,8 +92,8 @@ condition de ressources au sens de la LHaCoPS.
 
 Communes
 
-Art. 4 1Les communes confient à un organe directeur unique la tâche de
-créer un GSR au sens de la LHaCoPS.
+Art. 4 1Les communes confient à un organe directeur unique la tâche de créer
+un GSR au sens de la LHaCoPS.
 2
 
 Par organe directeur unique on entend la commission sociale au sens de
@@ -118,13 +114,13 @@ Art. 5 1Les GSR constituent dans chaque région le point d'accès au dispositif
 social, en particulier pour les prestations ressortant des alinéas 2 et 3.
 2
 
-Ils réunissent notamment le service social au sens des articles 14 et 15
-LASoc, l'agence régionale AVS au sens de l'article 4 du règlement de la caisse
+Ils réunissent notamment le service social au sens des articles 14 et 15 LASoc,
+l'agence régionale AVS au sens de l'article 4 du règlement de la caisse
 cantonale de compensation, du 11 juin 19713), et le guichet ACCORD.
 3
 
-Le guichet ACCORD est le point d'accès aux prestations sociales versées
-sous condition de ressources au sens de la LHaCoPS.
+Le guichet ACCORD est le point d'accès aux prestations sociales versées sous
+condition de ressources au sens de la LHaCoPS.
 4
 
 Le service social, l'agence AVS/AI et le guichet ACCORD sont localisés à
@@ -170,8 +166,8 @@ RSN 822.30
 Section 3: Missions et tâches
 Tâches du service
 
-Art. 8 1Pour les GSR, le service coordonne les activités des services et
-offices compétents.
+Art. 8 1Pour les GSR, le service coordonne les activités des services et offices
+compétents.
 2
 
 Pour les guichets ACCORD, il exerce notamment les tâches générales
@@ -190,11 +186,11 @@ service informatique de l'entité neuchâteloise (ci-après: SIEN).
 
 Il assure également les tâches de surveillance suivantes:
 
-a) veiller au traitement adéquat et diligent des demandes de prestations par
-les guichets ACCORD et par les services et offices prestataires;
+a) veiller au traitement adéquat et diligent des demandes de prestations par les
+guichets ACCORD et par les services et offices prestataires;
 b) s'assurer de la bonne gestion des guichets ACCORD;
-c) veiller à l’observation du processus d’examen du droit aux prestations par
-les guichets ACCORD.
+c) veiller à l’observation du processus d’examen du droit aux prestations par les
+guichets ACCORD.
 Tâches des
 communes
 
@@ -207,8 +203,8 @@ Par leur organe directeur unique, elles:
 a) garantissent un accès adéquat au GSR aux personnes qui sollicitent des
 prestations sociales;
 b) désignent le responsable du GSR;
-c) veillent à la formation du personnel travaillant au sein du GSR et font en
-sorte qu'il suive les formations proposées par le service;
+c) veillent à la formation du personnel travaillant au sein du GSR et font en sorte
+qu'il suive les formations proposées par le service;
 d) s'assurent du respect par le GSR des consignes et directives émanant du
 service de l'action sociale et des services compétents.
 Mission des GSR
@@ -219,8 +215,8 @@ a) vers le service social régional si elle a manifestement besoin d’une aide
 d’urgence;
 b) vers l'agence régionale AVS si elle relève de celle-ci;
 c) vers le guichet ACCORD si elle requiert des prestations sociales versées
-sous condition de ressources au sens de la LHaCoPS ou si sa situation
-relève du dispositif social général.
+sous condition de ressources au sens de la LHaCoPS ou si sa situation relève
+du dispositif social général.
 
 3
 
@@ -235,11 +231,9 @@ a) donnent une information à la personne intéressée sur le dispositif social 
 en place par les organismes publics et privés du canton et l'orientent au
 besoin;
 b) renseignent la personne intéressée sur ses droits et obligations, dans le
-cadre des prestations sociales versées sous condition de ressources au
-sens de la LHaCoPS;
-c) remettent à la personne qui sollicite une prestation sociale un formulaire
-pré-rempli comprenant les données la concernant fournies par la
-BACEDOS;
+cadre des prestations sociales versées sous condition de ressources au sens
+de la LHaCoPS;
+c) remettent à la personne qui sollicite une prestation sociale un formulaire prérempli comprenant les données la concernant fournies par la BACEDOS;
 d) s'assurent que toutes les pièces nécessaires à l’examen de la demande ont
 été jointes au formulaire;
 e) reçoivent au besoin ou sur demande la personne pour un entretien;
@@ -268,8 +262,8 @@ ou le RDU établi par le guichet ACCORD, il peut saisir le service.
 
 a) traitent les demandes de prestations transmises par les guichets ACCORD;
 b) saisissent dans la BACEDOS la décision rendue;
-c) communiquent au guichet ACCORD les changements de situation
-annoncés par la personne qui a déposé une demande.
+c) communiquent au guichet ACCORD les changements de situation annoncés
+par la personne qui a déposé une demande.
 
 2
 
@@ -292,14 +286,13 @@ La dotation globale initiale reconnue fait l'objet d'un arrêté d'un Conseil d'
 
 Une évaluation de la charge de travail est effectuée par la commission de
 coordination. La commission fait ensuite rapport au département.
-
-4
-
-831.40
 4
 
 Fait l'objet de la répartition entre l'Etat et les GSR la somme totale des forfaits
 pour les postes pris en compte dans le calcul de la dotation.
+4
+
+831.40
 5
 
 Le service adresse aux GSR en décembre le décompte global comprenant,
@@ -344,45 +337,52 @@ sollicitant des
 prestations
 sociales
 
-Art. 17 1La personne qui sollicite des prestations sociales versées sous
+Art. 179) 1La personne qui sollicite des prestations sociales versées sous
 condition de ressources au sens de la LHaCoPS:
-a) s’adresse au guichet ACCORD de la région dans laquelle elle a son
-domicile;
+a) s’adresse au guichet ACCORD de la région dans laquelle elle a son domicile;
 b) fournit toutes les informations requises sur sa situation personnelle et
 matérielle et sur celle des personnes faisant partie de son UER;
 c) complète les rubriques du formulaire pré-rempli que lui remet le guichet
-ACCORD, met à jour ou corrige les données qui y figurent déjà, date et
-signe le formulaire;
+ACCORD, met à jour ou corrige les données qui y figurent déjà, date et signe
+le formulaire;
 d) joint au formulaire toutes les pièces justificatives demandées;
 e) peut solliciter l'aide du guichet ACCORD pour compléter le formulaire.
-2
+1bis
 
-La personne qui sollicite des prestations s'engage à communiquer sans tarder
-à l'autorité compétente tout changement dans sa situation personnelle ou
+La demande de prestations est clôturée si la personne ne retourne pas le
+formulaire complété, daté et signé dans le délai imparti. Il en va de même si la
+personne ne remet pas les pièces justificatives dans le délai imparti.
+
 4)
 5)
 6)
 7)
 8)
+9)
 
 Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
 RSN 213.221
 RSN 821.10
 RSN 418.10
 RSN 831.10
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
 
 5
 
 831.40
-matérielle au même titre que celle de tous les membres de son UER, tant en
-Suisse qu'à l'étranger. Les changements peuvent notamment concerner l'état
-civil, le nombre de personnes vivant sous le même toit, le domicile, le revenu
-et la fortune ainsi que la formation.
+2
+
+La personne qui sollicite des prestations s'engage à communiquer
+immédiatement à l’autorité compétente tout changement dans sa situation
+personnelle ou matérielle au même titre que celle de tous les membres de son
+UER, tant en Suisse qu'à l'étranger. Les changements peuvent notamment
+concerner l'état civil, le nombre de personnes vivant sous le même toit, le
+domicile, le revenu et la fortune ainsi que la formation.
 3
 
-Sont soumis au même engagement son conjoint, son partenaire, son
-concubin et son curateur ainsi que la personne qui a procuration de même que
-ses parents si la personne est majeure en formation.
+Sont soumis au même engagement son conjoint, son partenaire, son concubin
+et son curateur ainsi que la personne qui a procuration de même que ses parents
+si la personne est majeure en formation.
 
 CHAPITRE IV
 Unité économique de référence (UER)
@@ -412,50 +412,57 @@ d) d'autres éléments permettent de présumer de la stabilité de leur union;
 
 La personne domiciliée à l'étranger ne fait pas partie de l'UER, sauf cas
 particulier, notamment lorsque l'équité l'exige.
-Absence de
-relation entre
-parents et enfants
+Vie commune
+exclue
 
-Art. 19 Lorsque l'enfant mineur ou majeur en formation ne partage le domicile
-d'aucun de ses parents et qu'il n'entretient de relation avec aucun d'eux, il ne
-fait pas partie de leur UER.
+Art. 1910) Lorsque l’enfant mineur ou majeur en formation ne partage le
+domicile d’aucun de ses parents et que la vie commune avec le ou les parent-s
+est explicitement exclue, il ne fait pas partie de leur UER.
 
 Divorce et
 séparation
 
-Art. 20 1En cas de divorce ou de séparation, l'enfant mineur ou majeur en
+Art. 2011) 1En cas de divorce ou de séparation, l'enfant mineur ou majeur en
 formation fait partie de l'UER du parent dont il partage le domicile.
+S'il ne partage le domicile d'aucun de ses parents, il fait partie de l'UER de l’un
+de ses parents, selon les modalités fixées par directive.
 2
 
-S'il ne partage le domicile d'aucun de ses parents, il fait partie de l'UER du
-parent avec lequel il entretient la relation la plus étroite.
 2. Enfant mineur
 ou majeur en
 formation
 titulaire du droit
 
-Art. 21 1Si l'enfant mineur ou majeur en formation est le titulaire du droit, son
+Art. 2112) 1Si l'enfant mineur ou majeur en formation est le titulaire du droit, son
 UER est composée:
 a) de lui-même;
 b) des personnes qui composent l'UER de ses parents.
+10)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+12) Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+11)
+
+6
+
+831.40
 2
 
 En cas de divorce ou de séparation de ses parents, l'article 20 s'applique par
 analogie.
 3
 
-Lorsque l'enfant mineur ou majeur en formation ne partage le domicile
-d'aucun de ses parents et qu'il n'entretient de relation avec aucun d'eux, son
-UER n'est composée que de lui-même.
-6
+Lorsque l'enfant mineur ou majeur en formation ne partage le domicile d'aucun
+de ses parents et que la vie commune avec le ou les parent-s est explicitement
+exclue, son UER n’est composée que de lui-même.
 
-831.40
 Section 2: Définitions
 Divorce et
 séparation
 
-Art. 22 1Ne sont pas considérées comme conjoints les personnes divorcées
-ou séparées légalement.
+Art. 22 1Ne sont pas considérées comme conjoints les personnes divorcées ou
+séparées légalement.
 2
 
 La séparation de fait peut être assimilée à la séparation légale lorsqu'il y a,
@@ -474,18 +481,22 @@ qui assume l'entretien de l'enfant.
 Enfant majeur en
 formation
 
-Art. 24 Est considéré comme étant en formation l'enfant majeur qui,
+Art. 2413) 1Est considéré comme étant en formation l'enfant majeur qui,
 cumulativement:
 a) suit une première formation;
-b) n'est ni marié, ni lié par un partenariat enregistré, ni séparé légalement, ni
-divorcé, ni veuf, ni n'a de partenaire au sens de l'article 18, alinéa 1, chiffre
-4;
+b) n'est ni marié, ni lié par un partenariat enregistré, ni séparé, ni divorcé, ni
+veuf, ni n'a de partenaire au sens de l'article 18, alinéa 1, chiffre 4;
 c) n'a pas d'enfant.
+Est également considéré comme étant en formation l’enfant majeur qui suit une
+première formation et qui est séparé, divorcé, veuf, dont le partenariat a été
+dissous ou qui n’a plus de partenaire au sens de l’article 18, alinéa 1, chiffre 4,
+lorsqu’il partage à nouveau le domicile de ses parents.
+2
 
 Domicile
 
-Art. 25 Par domicile, on entend en principe le domicile défini aux articles 23
-et suivants du code civil suisse.
+Art. 25 Par domicile, on entend en principe le domicile défini aux articles 23 et
+suivants du code civil suisse.
 
 Titulaire du droit,
 calcul et montant
@@ -499,13 +510,20 @@ Revenu déterminant unifié (RDU)
 Revenu
 déterminant unifié
 
-Art. 27 Le calcul du RDU se fonde sur les éléments de revenus, de charges
-et de fortune de toutes les personnes composant l'UER.
+Art. 27 Le calcul du RDU se fonde sur les éléments de revenus, de charges et
+de fortune de toutes les personnes composant l'UER.
 
+13)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+7
+
+831.40
 Base de calcul
 
-Art. 28 1Le RDU est établi selon les éléments résultant de la dernière
-décision de taxation.
+Art. 28 1Le RDU est établi selon les éléments résultant de la dernière décision
+de taxation.
 2
 
 Les montants des rubriques sont au besoin actualisés pour tenir compte des
@@ -518,20 +536,16 @@ Art. 29 1En cas d'imposition à la source ou de taxation d'office, le RDU est
 fournies par le demandeur.
 2
 
-Lorsque l'un des membres de l'UER exerce une activité lucrative
-indépendante au sens de la loi sur les contributions directes (LCDir), les
-revenus, charges et fortune le concernant sont établis notamment sur la base
-7
-
-831.40
-des éléments résultant de la dernière décision de taxation, selon les modalités
-définies par directive.
+Lorsque l'un des membres de l'UER exerce une activité lucrative indépendante
+au sens de la loi sur les contributions directes (LCDir), les revenus, charges et
+fortune le concernant sont établis notamment sur la base des éléments résultant
+de la dernière décision de taxation, selon les modalités définies par directive.
 Référence à la
-Art. 30
+Art. 3014)
 déclaration d'impôt
 
 Les chiffres mentionnés dans le présent chapitre se réfèrent aux
-rubriques de la déclaration d'impôt et de la décision de taxation.
+rubriques de la déclaration d’impôt 2016 et à celles de la décision de taxation.
 
 Revenu de
 l'activité
@@ -544,8 +558,7 @@ Sont retenus les revenus suivants:
 
 1. Les revenus d'une activité:
 a) dépendante principale (salaire net selon certificat de salaire), chiffre 1.11;
-b) dépendante accessoire (salaire net selon certificat de salaire), chiffre
-1.12;
+b) dépendante accessoire (salaire net selon certificat de salaire), chiffre 1.12;
 c) à laquelle la personne a délibérément renoncé.
 2. Les allocations familiales non comprises dans le certificat de salaire, chiffre
 1.13.
@@ -569,18 +582,24 @@ c) indemnités journalières provenant d'assurances non obligatoires.
 
 Sont également prises en compte les allocations familiales et les indemnités
 pour perte de gain auxquelles les personnes ont délibérément renoncé.
+
+14)
+
+8
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 Rentes et
 pensions
 
-Art. 32
+Art. 3215)
 
 1
 
 Sont retenues les rentes et pensions suivantes:
 
-er
-
-a) 1 pilier, AVS/AI, chiffre 2.1;
+a) 1er pilier, AVS/AI, chiffre 2.1;
 b) 2e pilier, prévoyance professionnelle, chiffre 2.2;
 c) 3e pilier A, prévoyance individuelle liée, chiffre 2.3;
 d) 3e pilier B, autres rentes et pensions, chiffre 2.4;
@@ -592,12 +611,8 @@ Les rentes et pensions ci-devant sont prises en considération à 100%, même
 lorsqu'elles ne sont pas ou que partiellement imposables.
 3
 
-Les prestations de prévoyance professionnelle, de prévoyance individuelle
-liée et individuelle libre, versées sous forme de capital, ainsi que les bénéfices
-de liquidation sont pris en compte.
-8
+Abrogé.
 
-831.40
 4
 
 Sont également prises en compte les rentes et pensions auxquelles les
@@ -609,8 +624,8 @@ capitaux et
 créances
 
 Art. 33 Sont retenus les revenus suivants:
-a) placements privés y compris compte salaire, CCP, fonds de rénovation
-PPE, gains de loteries, Sport-Toto, PMU, etc., chiffre 3.1;
+a) placements privés y compris compte salaire, CCP, fonds de rénovation PPE,
+gains de loteries, Sport-Toto, PMU, etc., chiffre 3.1;
 b) divers, en particulier successions non partagées, chiffre 3.3.
 
 Revenu immobilier Art. 34
@@ -624,44 +639,54 @@ b) les revenus, diminués des frais d'entretien, des immeubles hors canton et à
 l'étranger, chiffre 4.2.
 Autres revenus
 
-Art. 35 Sont retenus:
+Art. 3516) Sont retenus:
 a) les autres revenus tels que droit d'habitation gratuit, sous-location, etc.,
 chiffre 5.1;
 b) tout autre revenu que les personnes perçoivent;
 c) un montant forfaitaire, lorsque les personnes composant une même UER
 cohabitent avec une ou plusieurs personnes qui ne sont pas membres de
-celle-ci.
+celle-ci;
+d) la contribution d’entretien des parents, même si ceux-ci ne sont pas dans la
+même UER que leur enfant.
 
 Prestations
 sociales
 cantonales
 
-Art. 36 Ne sont pas retenus les revenus provenant de prestations soumises
-au processus d'examen du droit aux prestations sociales.
+Art. 36 Ne sont pas retenus les revenus provenant de prestations soumises au
+processus d'examen du droit aux prestations sociales.
 
 Déductions sur le
 revenu
 
-Art. 37 Sont déduits:
-a) les intérêts passifs des immeubles non destinés à l'habitation principale de
-la personne propriétaire;
+Art. 3717) Sont déduits:
+a) les intérêts passifs des immeubles non destinés à l'habitation principale de la
+personne propriétaire;
+
+15)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+17) Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+16)
+
+9
+
+831.40
 b) les dépenses professionnelles liées au revenu d'une activité dépendante
 principale, chiffre 6.4, selon les modalités fixées par directive;
 c) les frais pour activité dépendante accessoire, chiffre 6.5, selon les modalités
 fixées par directive;
 d) les cotisations AVS/AI/APG/AC versées par des personnes sans activité
-lucrative et des contribuables de condition indépendante, chiffre 6.7;
+lucrative, chiffre 6.7;
 e) les pensions alimentaires versées;
 f) les allocations familiales et rentes pour enfants reversées.
-
 Fortune
 
-Art. 38
-
-1
-
-Est retenu en principe le montant de la fortune nette, chiffre 6.15.
-
+Art. 3818) 1Est retenu en principe le montant de la fortune nette, chiffre 6.16
+ainsi que le montant des prestations de prévoyance professionnelle, de
+prévoyance individuelle liée et individuelle libre, versées sous forme de capital
+et les bénéfices de liquidation.
 2
 
 La législation applicable à la prestation définit de quelle façon est prise en
@@ -671,9 +696,7 @@ Dessaisissement
 Art. 39 La législation applicable à la prestation détermine la mesure dans
 laquelle il est tenu compte des éléments de revenus et de fortune dont les
 personnes composant l'unité économique de référence se sont dessaisies.
-9
 
-831.40
 CHAPITRE VI
 Processus d'examen du droit aux prestations sociales
 Ordre d'examen
@@ -702,23 +725,30 @@ Est réservé l'octroi de prestations de l'aide sociale dans les cas d'urgence.
 
 3
 
-L'octroi rétroactif de prestations est compensé, cas échéant, avec les
-montants avancés dans le cadre de l'aide sociale.
+L'octroi rétroactif de prestations est compensé, cas échéant, avec les montants
+avancés dans le cadre de l'aide sociale.
 Modification
 1. de l'UER
 
 Art. 43 Toute modification de l'UER entraîne un réexamen du droit aux
 prestations.
 
+18)
+
+10
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 Modification
 2. du RDU
 
-Art. 44 1Toute modification du RDU entraîne un réexamen du droit aux
+Art. 4419) 1Toute modification du RDU entraîne un réexamen du droit aux
 prestations.
+Les prestations énoncées aux lettres c) et d) de l’article 16 ne sont réexaminées
+que lorsque le RDU est modifié d'au moins 20%.
 2
 
-Les prestations énoncées aux lettres b, c et d de l'article 16 ne sont
-réexaminées que lorsque le RDU est modifié d'au moins 20%.
 Prestation
 
 Art. 45 1L'octroi, la suppression ou la modification d'une prestation n'entraîne
@@ -726,30 +756,32 @@ pas le réexamen du droit aux prestations situées avant celle-ci dans le
 processus.
 2
 
-L'octroi, la suppression ou la modification d'une prestation entraîne le
-réexamen du droit aux prestations situées après celle-ci dans le processus
-lorsque le revenu déterminant de ces prestations s'en trouve modifié d'au
-moins 20%, à l'exception de l'aide sociale matérielle.
-Rétroactif
+L'octroi, la suppression ou la modification d'une prestation entraîne le réexamen
+du droit aux prestations situées après celle-ci dans le processus lorsque le
+revenu déterminant de ces prestations s'en trouve modifié d'au moins 20%, à
+l'exception de l'aide sociale matérielle.
+Information au
+guichet
 
-Art. 46 Les services et offices prestataires informent le guichet ACCORD
-lorsqu'ils apprennent que des revenus ou des prestations entrant dans le RDU
-sont octroyés avec effet rétroactif.
+Art. 4620) Les services et offices prestataires informent le guichet ACCORD
+lorsqu’ils:
+a) apprennent que des revenus ou des prestations entrant dans le RDU sont
+octroyés avec effet rétroactif;
+b) demandent la restitution de prestations qu'ils ont octroyées;
+c) découvrent que l’un des membres de l’UER a effectué une déclaration
+inexacte ou incomplète ou encore omis d’annoncer un fait ou un changement
+de situation.
 
 Restitution
 
-Art. 47 Les services et offices prestataires informent le guichet ACCORD
-lorsqu'ils demandent la restitution de prestations qu'ils ont octroyées.
+Art. 4721)
 
-10
-
-831.40
 CHAPITRE VII
 BACEDOS et protection des données
 Données
 
-Art. 48 La BACEDOS comprend les données suivantes pour l'UER prise
-dans son ensemble ainsi que pour chacune des personnes qui la compose:
+Art. 48 La BACEDOS comprend les données suivantes pour l'UER prise dans
+son ensemble ainsi que pour chacune des personnes qui la compose:
 a) numéro d'assuré AVS;
 b) nom(s) et prénom(s);
 c) adresse;
@@ -767,6 +799,16 @@ n) charges reconnues;
 o) fortune;
 p) loyer ou intérêts et charges liés au logement;
 q) situation au regard de la formation;
+19)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+21) Abrogé par A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+20)
+
+11
+
+831.40
 r) situation au regard de l'emploi;
 s) situation au regard du chômage;
 t) situation au regard de l'assurance-invalidité;
@@ -777,7 +819,6 @@ x) coordonnées de la personne ayant procuration;
 y) avis d'orientation;
 z) prestations selon l'article 16 du présent règlement, perçues ou auxquelles il
 a été renoncé.
-
 Accès
 
 Art. 49 1L'accès aux données de la BACEDOS est de type modification ou de
@@ -790,10 +831,11 @@ Limitations du
 traitement et
 confidentialité
 
-Art. 50 1Les utilisateurs appartenant aux guichets ACCORD ainsi qu'aux
-services et offices prestataires et ayant accès aux données de la BACEDOS,
-limitent le traitement des données à ce qui est strictement nécessaire à
-l'accomplissement de leurs tâches.
+Art. 5022) 1Les utilisateurs appartenant aux guichets ACCORD ainsi qu’aux
+services et offices prestataires et autres autorités octroyant des prestations
+sociales ou chargées des contrôles et ayant accès aux données de la
+BACEDOS, limitent le traitement des données à ce qui est strictement
+nécessaire à l'accomplissement de leurs tâches.
 2
 
 Ils traitent ces données de manière confidentielle par rapport à des tiers, sauf
@@ -806,19 +848,16 @@ traitées
 
 Art. 51 1Les personnes dont des données sont traitées dans le cadre de la
 BACEDOS peuvent demander de consulter les données les concernant.
-2
 
-Une demande de consultation peut être formulée auprès du guichet ACCORD
-compétent.
-
-11
-
-831.40
 Organe de gestion
 et d'organisation
 
 Art. 52
 
+2
+
+Une demande de consultation peut être formulée auprès du guichet ACCORD
+compétent.
 1
 
 Le service est l'organe de gestion et d'organisation de la BACEDOS.
@@ -832,8 +871,8 @@ b) suit l’utilisation adéquate de la BACEDOS en matière d’accès aux donn�
 et de leur traitement par les utilisateurs. Il dispose d'un historique des
 transactions des utilisateurs de la BACEDOS;
 c) assure le respect des règles concernant la protection des données;
-d) applique les règles concernant la conservation et la destruction des
-données de la BACEDOS;
+d) applique les règles concernant la conservation et la destruction des données
+de la BACEDOS;
 e) autorise la communication de données de la BACEDOS à des fins
 statistiques.
 Droits d'accès
@@ -841,6 +880,14 @@ Droits d'accès
 Art. 53 1Le service est l'autorité d'exécution du département pour octroyer,
 modifier ou supprimer les droits d'accès individuels des collaborateurs, en
 modification ou en consultation, de la BACEDOS.
+
+22)
+
+12
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 2
 
 Le SIEN est l'organe d'exploitation de la BACEDOS; il assume notamment la
@@ -848,25 +895,27 @@ gestion technique des droits d'accès.
 Obligations des
 utilisateurs
 
-Art. 54 1Le guichet ACCORD de même que tout service et office prestataire,
-utilisateur de la BACEDOS, est soumis aux obligations suivantes:
+Art. 5423) 1Le guichet ACCORD de même que tout service et office prestataire
+et autre autorité octroyant des prestations sociales ou chargée des contrôles et
+ayant accès aux données de la BACEDOS, est soumis aux obligations
+suivantes:
 a) n'utiliser les données de la BACEDOS que dans le but pour lequel leur
 consultation a été accordée;
 b) n’accorder un droit de consultation de la BACEDOS qu’aux collaborateurs
 dont la fonction nécessite un tel accès;
-c) communiquer sans délai au SIEN toutes les mutations des collaborateurs
-qui ont une incidence sur les droits de consultation, tels le changement de
-poste ou le départ des intéressés;
+c) communiquer sans délai au SIEN toutes les mutations des collaborateurs qui
+ont une incidence sur les droits de consultation, tels le changement de poste
+ou le départ des intéressés;
 d) instruire de manière suffisante ses collaborateurs de leurs obligations en
 matière de confidentialité et veiller au respect de ses instructions;
 e) prendre toutes les mesures nécessaires pour exclure un emploi abusif des
 données de la BACEDOS.
 2
 
-Demeurent réservées les autres obligations et la responsabilité des
-utilisateurs découlant de la Convention intercantonale relative à la protection
-des données et à la transparence dans les cantons du Jura et de Neuchâtel
-(CPDT-JUNE), du 9 mai 20129).
+Demeurent réservées les autres obligations et la responsabilité des utilisateurs
+découlant de la Convention intercantonale relative à la protection des données
+et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE),
+du 9 mai 201224).
 Conservation,
 destruction et
 archivage
@@ -875,25 +924,17 @@ Art. 55 La conservation, la destruction et l'archivage des documents contenus
 dans la BACEDOS font l'objet d'une directive.
 
 Traitement des
-Art. 56 1L’organe d’exploitation de la BACEDOS est compétent pour
-données à des fins
-autoriser, à des fins statistiques, de planification ou de recherche, le traitement
+Art. 56 1L’organe d’exploitation de la BACEDOS est compétent pour autoriser,
+données à des fins à des fins statistiques, de planification ou de recherche, le traitement des
 statistiques, de
-planification ou de des données contenues dans la BACEDOS par les utilisateurs, ainsi que leur
+planification ou de données contenues dans la BACEDOS par les utilisateurs, ainsi que leur
 communication à des autorités et institutions cantonales, fédérales et
 recherche
 
 communales et à des tiers.
-9)
-
-12
-
-RSN 150.30
-
-831.40
 2
 
-Pour le surplus, la loi sur la statistique cantonale, du 25 janvier 201110),
+Pour le surplus, la loi sur la statistique cantonale, du 25 janvier 201125),
 s’applique.
 
 CHAPITRE VIII
@@ -901,12 +942,8 @@ Dispositions d'application
 Service de l'action
 sociale
 
-Art 57 Le service émet les directives d'application
-collaboration avec les services et offices concernés.
-
-nécessaires
-
-en
+Art 57 Le service émet les directives d'application nécessaires en collaboration
+avec les services et offices concernés.
 
 CHAPITRE IX
 Dispositions finales
@@ -915,12 +952,22 @@ abrogées
 
 Art. 58 Sont abrogés:
 
+23)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+RSN 150.30
+25) RSN 150.6
+24)
+
+13
+
+831.40
+a) le règlement relatif à l'unité économique de référence, du 2 avril 200826);
+b) le règlement relatif au revenu déterminant unifié, du 2 avril 200827).
 Entrée en vigueur
 
 Art. 59
 
-a) le règlement relatif à l'unité économique de référence, du 2 avril 200811);
-b) le règlement relatif au revenu déterminant unifié, du 2 avril 200812).
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2014.
@@ -930,22 +977,19 @@ Le présent règlement entre en vigueur le 1er janvier 2014.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-10)
+26)
+27)
 
-RSN 150.6
-FO 2008 N° 20
-12)
-FO 2008 N° 20
-11)
+14
 
-13
+FO 2008 N° 20
+FO 2008 N° 20
 
 831.40
 
 Annexe 1
-Accès aux données de la BACEDOS (art. 49 RELHaCoPS) pour les services compétents, les guichets ACCORD ainsi que les services et offices
-prestataires13)
-
+Accès aux données de la BACEDOS (art. 49 RELHaCoPS) pour les services compétents, les guichets ACCORD, les services et offices
+prestataires, ainsi que d’autres autorités octroyant des prestations sociales ou chargées du contrôle (art. 8, al. 3 LHaCoPS)28)
 O = Oui
 N = Non
 
@@ -955,15 +999,12 @@ et SIEN
 
 Guichet
 ACCORD,
-pour
-les
+pour les
 données
-de
-ce
+de ce
 guichet
 
 Guichet
-ORACE
 ACCORD,
 pour
 les
@@ -971,7 +1012,9 @@ données
 des autres
 guichets
 
-OMAT
+ORACE
+
+OMAT29)
 
 OCAM
 
@@ -979,18 +1022,21 @@ OCBE
 
 Services
 sociaux
-intercomm
-unaux
+intercommu
+-naux
 
 Services
 sociaux
-privés
-(CSP,
-Caritas),
-pour
-les
-réfugiés
+privés (CSP,
+Caritas), pour
+les réfugiés
 statutaires
+
+ORCT
+
+CCNC
+
+ODAS
 
 Accès en
 consultation
@@ -998,6 +1044,12 @@ consultation
 O
 
 O
+
+O
+
+O
+
+-
 
 O
 
@@ -1024,7 +1076,7 @@ N
 
 N
 
-N
+-
 
 N
 
@@ -1034,10 +1086,192 @@ N
 
 N
 
-13)
+N
 
-er
+N
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+N
+
+28)
+29)
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Abrogé par A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+15
+
+831.40
+
+TABLE DES MATIÈRES
+Règlement d'exécution de la Loi sur l'harmonisation et la
+coordination des prestations sociales (RELHaCoPS)
+
+CHAPITRE PREMIER - Organisation
+Section 1: Généralités
+But et objet .......................................................................................
+Section 2: Autorités
+Département ....................................................................................
+Service .............................................................................................
+Communes ......................................................................................
+Guichets sociaux régionaux .............................................................
+Services et offices ............................................................................
+Commission de coordination ............................................................
+Section 3: Missions et tâches
+Tâches du service ............................................................................
+Tâches des communes ....................................................................
+Mission des GSR .............................................................................
+Tâches des guichets ACCORD ........................................................
+Tâches des services et offices prestataires ......................................
+Divergences .....................................................................................
+
+Article
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+Section 4: Financement des guichets ACCORD
+Dotation ...........................................................................................
+Forfait ..............................................................................................
 
 14
+15
+
+CHAPITRE II - Prestations
+Prestations .......................................................................................
+
+16
+
+CHAPITRE III – Demandes de prestations
+Droits et obligations de la personne sollicitant des prestations
+sociales ............................................................................................
+
+17
+
+CHAPITRE IV – Unité économique de référence (UER)
+Section 1: Composition
+1. Personne titulaire du droit ............................................................
+Vie commune exclue ........................................................................
+Divorce et séparation .......................................................................
+2. Enfant mineur ou majeur en formation titulaire du droit ................
+
+18
+19
+20
+21
+
+Section 2: Définitions
+Divorce et séparation .......................................................................
+Parent ..............................................................................................
+Enfant majeur en formation ..............................................................
+Domicile ...........................................................................................
+Titulaires du droit, calcul et montant de la prestation ........................
+
+22
+23
+24
+25
+26
+
+CHAPITRE V – Revenu déterminant unifié (RDU)
+Revenu déterminant unifié ...............................................................
+Base de calcul .................................................................................
+Situations particulières .....................................................................
+
+27
+28
+29
+16
+
+831.40
+Référence à la déclaration d’impôt ...................................................
+Revenu de l’activité ..........................................................................
+Rente et pensions ............................................................................
+Revenu provenant de titres, autres placements de capitaux et
+créances ..........................................................................................
+Revenu immobilier ...........................................................................
+Autres revenus .................................................................................
+Prestations sociales cantonales .......................................................
+Déductions sur le revenu .................................................................
+Fortune ............................................................................................
+Dessaisissement ..............................................................................
+CHAPITRE VI – Processus d’examen du droit aux prestations
+sociales
+Ordre d’examen ...............................................................................
+Avis d’orientation .............................................................................
+Présence .........................................................................................
+Modification 1. de l’UER ...................................................................
+Modification 2. de l’UER ....................................................................
+Prestation .........................................................................................
+Information au guichet ......................................................................
+Abrogé ..............................................................................................
+CHAPITRE VII – BACEDOS et protection des données
+Données ..........................................................................................
+Accès ...............................................................................................
+Limitations du traitement et confidentialité .......................................
+Consultation des données par les personnes dont les données sont
+traitées ..............................................................................................
+Organe de gestion et d’organisation .................................................
+Droits d’accès ..................................................................................
+Obligation des utilisateurs ................................................................
+Conservation, destruction et archivage ............................................
+Traitement des données à des fins statistique, de planification ou de
+recherche .........................................................................................
+
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+
+CHAPITRE VIII – Dispositions d’application
+Service de l’action sociale ................................................................
+
+57
+
+CHAPITRE IX – Dispositions finales
+Dispositions abrogées ......................................................................
+Entrée en vigueur .............................................................................
+
+58
+59
+
+Annexe 1
+Accès aux données de la BACEDOS (art. 49 RELHaCoPS) pour les
+services compétents, les guichets ACCORD, les services et offices
+prestataires, ainsi que d’autres autorités octroyant les prestations
+sociales ou chargées de contrôle (art. 8, al. 3 LHaCoPS) .................
+
+17
