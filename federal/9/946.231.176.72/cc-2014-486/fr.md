@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2018-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20181221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20181221-fr-pdf-a.pdf"
+version: "2019-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 21 décembre 2018)
+du 27 août 2014 (Etat le 14 février 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -218,9 +218,7 @@ une banque ou une autre entreprise sise en Russie visée à l’annexe 2;
 
 b.
 
-une banque, une entreprise ou une entité sise en dehors de la Suisse et
-contrôlée à plus de 50 % par des banques ou des entreprises visées à
-l’annexe 2;
+une banque, une entreprise ou une entité sise en dehors de la Suisse et contrôlée à plus de 50 % par des banques ou des entreprises visées à l’annexe 2;
 
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015
 (RO 2015 809).
@@ -676,8 +674,7 @@ Turbines à vapeur
 
 8407
 
-Moteurs à piston alternatif ou rotatif, à allumage par étincelles
-(moteurs à explosion)
+Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à explosion)
 
 8408
 
@@ -738,10 +735,7 @@ Fours industriels ou de laboratoires, y compris les incinérateurs, non
 
 8418
 
-Réfrigérateurs, congélateurs-conservateurs et autres matériel,
-machines et appareils pour la production du froid, à équipement
-électrique ou autre; pompes à chaleur autres que les machines et
-appareils pour le conditionnement de l’air du numéro 8415
+Réfrigérateurs, congélateurs-conservateurs et autres matériel, machines et appareils pour la production du froid, à équipement électrique ou autre; pompes à chaleur autres que les machines et appareils pour le conditionnement de l’air du numéro 8415
 
 8420
 
@@ -765,8 +759,7 @@ machines et appareils à gazéifier les boissons
 
 8423
 
-Appareils et instruments de pesage, y compris les bascules et
-balances à vérifier les pièces usinées, mais à l’exclusion des balances
+Appareils et instruments de pesage, y compris les bascules et balances à vérifier les pièces usinées, mais à l’exclusion des balances
 sensibles à un poids de 5 cg ou moins; poids pour toutes balances
 
 8424
@@ -1570,16 +1563,13 @@ Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos.
 Cette annexe n’est pas publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341).
-Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement:
-www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
-économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions
-de la Suisse
+3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341,
+2019 613). Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch > Economie extérieure et Coopération économique >
+Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos >
+Sanctions de la Suisse
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
-Cette annexe n’est pas publiée au RO (RO 2014 4059). Commande: SECO, secteur
-Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch >
-Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
-> Sanctions / Embargos.
+Cette annexe n’est pas publiée au RO (RO 2014 4059). Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne; téléchargement: www.seco.admin.ch > Economie
+extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
 
 21
 
