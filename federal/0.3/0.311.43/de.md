@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Übereinkommen vom 23. November 2001 über die Cyberkriminalität"
 lang: "de"
-version: "2017-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20170808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20170808-de-pdf-a.pdf"
+version: "2019-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20190214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20190214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 20112
 Schweizerische Ratifikationsurkunde hinterlegt am 21. September 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 8. August 2017)
+(Stand am 14. Februar 2019)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -1688,7 +1688,7 @@ diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 
 Cyberkriminalität. Übereink.
 
-Geltungsbereich am 8. August 201716
+Geltungsbereich am 14. Februar 201916
 Vertragsstaaten
 
 Ratifikation
@@ -1698,6 +1698,7 @@ Inkrafttreten
 
 Albanien
 Andorra*
+Argentinien*
 Armenien
 Aserbaidschan*
 Australien*
@@ -1705,41 +1706,41 @@ Belgien*
 Bosnien und Herzegowina
 Bulgarien*
 Chile*
+Costa Rica*
 Dänemark* a
 Deutschland*
 Dominikanische Republik*
 Estland
 Finnland*
 Frankreich*
+Georgien*
+Ghana*
 Griechenland*
 Island*
 Israel*
 Italien
+Japan*
 Kanada*
+Kap Verde*
 Kroatien
 Lettland*
 Liechtenstein*
 Litauen*
 Luxemburg
 Malta*
+Marokko*
 Mauritius*
 Mazedonien
 Moldau*
 Monaco*
 Montenegro*
 Niederlande b
-Norwegen*
-Österreich*
-Panama*
-Polen*
-Portugal*
-Rumänien
-Schweiz*
-Senegal*
 
 20. Juni
 2002
 16. November 2016
+5. Juni
+2018
 12. Oktober
 2006
 15. März
@@ -1753,6 +1754,7 @@ Senegal*
 2005
 20. April
 2017
+22. September 2017 B
 21. Juni
 2005
 9. März
@@ -1765,6 +1767,9 @@ Senegal*
 2007
 10. Januar
 2006
+6. Juni
+2012
+3. Dezember 2018 B
 25. Januar
 2017
 29. Januar
@@ -1773,8 +1778,12 @@ Senegal*
 2016
 5. Juni
 2008
+3. Juli
+2012
 8. Juli
 2015
+19. Juni
+2018 B
 17. Oktober
 2002
 14. Februar
@@ -1787,6 +1796,8 @@ Senegal*
 2014
 12. April
 2012
+29. Juni
+2018 B
 15. November 2013 B
 15. September 2004
 12. Mai
@@ -1796,25 +1807,13 @@ Senegal*
 3. März
 2010
 16. November 2006
-30. Juni
-2006
-13. Juni
-2012
-5. März
-2014 B
-20. Februar
-2015
-24. März
-2010
-12. Mai
-2004
-21. September 2011
-16. Dezember 2016
 
 1. Juli
 2004
 1. März
 2017
+1. Oktober
+2018
 1. Februar
 2007
 1. Juli
@@ -1827,6 +1826,8 @@ Senegal*
 2005
 1. August
 2017
+1. Januar
+2018
 1. Oktober
 2005
 1. Juli
@@ -1838,6 +1839,10 @@ Senegal*
 1. September 2007
 1. Mai
 2006
+1. Oktober
+2012
+1. April
+2019
 1. Mai
 2017
 1. Mai
@@ -1845,7 +1850,10 @@ Senegal*
 1. September 2016
 1. Oktober
 2008
+1. November 2012
 1. November 2015
+1. Oktober
+2018
 1. Juli
 2004
 1. Juni
@@ -1858,6 +1866,8 @@ Senegal*
 2015
 1. August
 2012
+1. Oktober
+2018
 1. März
 2014
 1. Januar
@@ -1869,25 +1879,12 @@ Senegal*
 2010
 1. März
 2007
-1. Oktober
-2006
-1. Oktober
-2012
-1. Juli
-2014
-1. Juni
-2015
-1. Juli
-2010
-1. September 2004
-1. Januar
-2012
-1. April
-2017
 
 16
 
-AS 2011 6297, 2013 2825, 2016 2847, 2017 3981. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2011 6297, 2013 2825, 2016 2847, 2017 3981, 2019 753.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1902,6 +1899,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Norwegen*
+Österreich*
+Panama*
+Polen*
+Portugal*
+Rumänien
+Schweiz*
+Senegal*
 Serbien
 Slowakei*
 Slowenien
@@ -1916,6 +1921,20 @@ Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+30. Juni
+2006
+13. Juni
+2012
+5. März
+2014 B
+20. Februar
+2015
+24. März
+2010
+12. Mai
+2004
+21. September 2011
+16. Dezember 2016
 14. April
 2009
 8. Januar
@@ -1939,6 +1958,21 @@ Zypern
 19. Januar
 2005
 
+1. Oktober
+2006
+1. Oktober
+2012
+1. Juli
+2014
+1. Juni
+2015
+1. Juli
+2010
+1. September 2004
+1. Januar
+2012
+1. April
+2017
 1. August
 2009
 1. Mai
@@ -1966,7 +2000,7 @@ Zypern
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
 Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
 b Das Übereinkommen gilt nur für das Königreich in Europa.
 
@@ -1978,15 +2012,6 @@ Verletzung von Sicherheitsmassnahmen begangen wird.
 b. Erklärung zu Art. 3:
 Die Schweiz erklärt, dass sie Artikel 3 nur insoweit anwendet, als die Tat in der
 Absicht unrechtmässiger Bereicherung begangen wird.
-c. Vorbehalt gemäss Art. 6 Abs. 3:
-Die Schweiz behält sich das Recht vor, Artikel 6 Absatz 1 nur insoweit anzuwenden,
-als die Tat im Verkaufen, Verbreiten oder anderweitigen Verfügbarmachen von
-Mitteln gemäss Artikel 6 Absatz 1 Buchstabe a Ziffer ii besteht.
-d. Erklärung zu Art. 7:
-Die Schweiz erklärt, dass sie Artikel 7 nur insoweit anwendet, als die Tat in der
-Absicht begangen wird, sich oder einem andern einen unrechtmässigen Vorteil zu
-verschaffen oder einen Schaden zu verursachen.
-e. Erklärung gemäss Art. 9 Abs. 3:
 
 17
 
@@ -1998,6 +2023,15 @@ Cyberkriminalität. Übereink.
 
 0.311.43
 
+c. Vorbehalt gemäss Art. 6 Abs. 3:
+Die Schweiz behält sich das Recht vor, Artikel 6 Absatz 1 nur insoweit anzuwenden,
+als die Tat im Verkaufen, Verbreiten oder anderweitigen Verfügbarmachen von
+Mitteln gemäss Artikel 6 Absatz 1 Buchstabe a Ziffer ii besteht.
+d. Erklärung zu Art. 7:
+Die Schweiz erklärt, dass sie Artikel 7 nur insoweit anwendet, als die Tat in der
+Absicht begangen wird, sich oder einem andern einen unrechtmässigen Vorteil zu
+verschaffen oder einen Schaden zu verursachen.
+e. Erklärung gemäss Art. 9 Abs. 3:
 Die Schweiz erklärt, dass sie für die Bestimmung einer «minderjährigen Person» im
 Sinne von Artikel 9 Absatz 2 eine Altersgrenze von 16 Jahren vorsieht.
 f. Vorbehalt gemäss Art. 9 Abs. 4:

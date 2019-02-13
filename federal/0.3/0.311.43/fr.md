@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convention du 23 novembre 2001 sur la cybercriminalité"
 lang: "fr"
-version: "2017-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20170808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20170808-fr-pdf-a.pdf"
+version: "2019-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20190214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20190214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 20111
 Instrument de ratification déposé par la Suisse le 21 septembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 8 août 2017)
+(Etat le 14 février 2019)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -116,15 +116,13 @@ l’information;
 eu égard à la Résolution no 1, adoptée par les ministres européens de la Justice lors
 de leur 21e Conférence (Prague, 10 et 11 juin 1997), qui recommande au Comité des
 Ministres de soutenir les activités concernant la cybercriminalité menées par le
-Comité européen pour les problèmes criminels (CDPC) afin de rapprocher les
-législations pénales nationales et de permettre l’utilisation de moyens d’investigation
+Comité européen pour les problèmes criminels (CDPC) afin de rapprocher les législations pénales nationales et de permettre l’utilisation de moyens d’investigation
 efficaces en matière d’infractions informatiques, ainsi qu’à la Résolution no 3,
 adoptée lors de la 23e Conférence des ministres européens de la Justice (Londres,
 8 et 9 juin 2000), qui encourage les parties aux négociations à poursuivre leurs
 efforts afin de trouver des solutions permettant au plus grand nombre d’Etats d’être
 parties à la Convention et qui reconnaît la nécessité de disposer d’un mécanisme
-rapide et efficace de coopération internationale qui tienne dûment compte des
-exigences spécifiques de la lutte contre la cybercriminalité;
+rapide et efficace de coopération internationale qui tienne dûment compte des exigences spécifiques de la lutte contre la cybercriminalité;
 prenant également en compte le plan d’action adopté par les chefs d’Etat et de
 gouvernement du Conseil de l’Europe à l’occasion de leur 2e Sommet (Strasbourg,
 10 et 11 octobre 1997) afin de trouver des réponses communes au développement
@@ -143,17 +141,15 @@ Définitions
 Aux fins de la présente Convention:
 a.
 
-l’expression «système informatique» désigne tout dispositif isolé ou
-ensemble de dispositifs interconnectés ou apparentés, qui assure ou dont un
-ou plusieurs éléments assurent, en exécution d’un programme, un traitement
+l’expression «système informatique» désigne tout dispositif isolé ou ensemble de dispositifs interconnectés ou apparentés, qui assure ou dont un ou
+plusieurs éléments assurent, en exécution d’un programme, un traitement
 automatisé de données;
 
 b.
 
 l’expression «données informatiques» désigne toute représentation de faits,
 d’informations ou de concepts sous une forme qui se prête à un traitement
-informatique, y compris un programme de nature à faire en sorte qu’un
-système informatique exécute une fonction;
+informatique, y compris un programme de nature à faire en sorte qu’un système informatique exécute une fonction;
 
 c.
 
@@ -241,8 +237,7 @@ la production, la vente, l’obtention pour utilisation, l’importation, la dif
 i. d’un dispositif, y compris un programme informatique, principalement
 conçu ou adapté pour permettre la commission de l’une des infractions
 établies conformément aux art. 2 à 5 ci-dessus,
-ii. d’un mot de passe, d’un code d’accès ou de données informatiques
-similaires permettant d’accéder à tout ou partie d’un système informatique,
+ii. d’un mot de passe, d’un code d’accès ou de données informatiques similaires permettant d’accéder à tout ou partie d’un système informatique,
 dans l’intention qu’ils soient utilisés afin de commettre l’une ou l’autre des
 infractions visées par les art. 2 à 5; et
 
@@ -259,8 +254,7 @@ engagée.
 pénale lorsque la production, la vente, l’obtention pour utilisation, l’importation, la
 diffusion ou d’autres formes de mise à disposition mentionnées au par. 1 du présent
 article n’ont pas pour but de commettre une infraction établie conformément aux
-art. 2 à 5 de la présente Convention, comme dans le cas d’essai autorisé ou de
-protection d’un système informatique.
+art. 2 à 5 de la présente Convention, comme dans le cas d’essai autorisé ou de protection d’un système informatique.
 3 Chaque Partie peut se réserver le droit de ne pas appliquer le par. 1 du présent
 
 article, à condition que cette réserve ne porte pas sur la vente, la distribution ou toute
@@ -296,8 +290,7 @@ Chaque Partie adopte les mesures législatives et autres qui se révèlent néce
 pour ériger en infraction pénale, conformément à son droit interne, le fait intentionnel et sans droit de causer un préjudice patrimonial à autrui:
 a.
 
-par toute introduction, altération, effacement ou suppression de données
-informatiques;
+par toute introduction, altération, effacement ou suppression de données informatiques;
 
 b.
 
@@ -527,8 +520,7 @@ Convention;
 
 b.
 
-à toutes les autres infractions pénales commises au moyen d’un système
-informatique; et
+à toutes les autres infractions pénales commises au moyen d’un système informatique; et
 
 c.
 
@@ -638,10 +630,7 @@ cette communication; et
 b.
 
 pour assurer la divulgation rapide à l’autorité compétente de la Partie, ou à
-une personne désignée par cette autorité, d’une quantité suffisante de
-données relatives au trafic pour permettre l’identification par la Partie des
-fournisseurs de services et de la voie par laquelle la communication a été
-transmise.
+une personne désignée par cette autorité, d’une quantité suffisante de données relatives au trafic pour permettre l’identification par la Partie des fournisseurs de services et de la voie par laquelle la communication a été transmise.
 
 2 Les pouvoirs et procédures mentionnés dans le présent article doivent être soumis
 
@@ -660,15 +649,12 @@ Injonction de produire
 pour habiliter ses autorités compétentes à ordonner:
 a.
 
-à une personne présente sur son territoire de communiquer les données
-informatiques spécifiées, en sa possession ou sous son contrôle, qui sont
+à une personne présente sur son territoire de communiquer les données informatiques spécifiées, en sa possession ou sous son contrôle, qui sont
 stockées dans un système informatique ou un support de stockage informatique; et
 
 b.
 
-à un fournisseur de services offrant des prestations sur le territoire de la
-Partie, de communiquer les données en sa possession ou sous son contrôle
-relatives aux abonnés et concernant de tels services.
+à un fournisseur de services offrant des prestations sur le territoire de la Partie, de communiquer les données en sa possession ou sous son contrôle relatives aux abonnés et concernant de tels services.
 
 2 Les pouvoirs et procédures mentionnés dans le présent article doivent être soumis
 
@@ -752,8 +738,7 @@ préserver l’intégrité des données informatiques stockées pertinentes;
 
 d.
 
-rendre inaccessibles ou enlever ces données informatiques du système
-informatique consulté.
+rendre inaccessibles ou enlever ces données informatiques du système informatique consulté.
 
 4 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
 
@@ -790,8 +775,7 @@ son territoire; et
 b.
 
 à obliger un fournisseur de services, dans le cadre de ses capacités techniques existantes:
-i. à collecter ou à enregistrer par l’application de moyens techniques
-existant sur son territoire, ou
+i. à collecter ou à enregistrer par l’application de moyens techniques existant sur son territoire, ou
 ii. à prêter aux autorités compétentes son concours et son assistance pour
 collecter ou enregistrer,
 en temps réel, les données relatives au trafic associées à des communications
@@ -827,8 +811,7 @@ sur son territoire; et
 b.
 
 à obliger un fournisseur de services, dans le cadre de ses capacités techniques:
-i. à collecter ou à enregistrer par l’application de moyens techniques
-existant sur son territoire, ou
+i. à collecter ou à enregistrer par l’application de moyens techniques existant sur son territoire, ou
 ii. à prêter aux autorités compétentes son concours et son assistance pour
 collecter ou enregistrer,
 
@@ -983,8 +966,7 @@ la Partie requise peut refuser l’extradition.
 6 Si l’extradition pour une infraction pénale mentionnée au par. 1 du présent article
 
 est refusée uniquement sur la base de la nationalité de la personne recherchée ou
-parce que la Partie requise s’estime compétente pour cette infraction, la Partie
-requise soumet l’affaire, à la demande de la Partie requérante, à ses autorités compétentes aux fins de poursuites, et rendra compte, en temps utile, de l’issue de l’affaire
+parce que la Partie requise s’estime compétente pour cette infraction, la Partie requise soumet l’affaire, à la demande de la Partie requérante, à ses autorités compétentes aux fins de poursuites, et rendra compte, en temps utile, de l’issue de l’affaire
 à la Partie requérante. Les autorités en question prendront leur décision et mèneront
 l’enquête et la procédure de la même manière que pour toute autre infraction de
 nature comparable, conformément à la législation de cette Partie.
@@ -999,8 +981,8 @@ autorité responsable de l’envoi ou de la réception d’une demande d’extra
 
 b.
 
-Le Secrétaire Général du Conseil de l’Europe établit et tient à jour un
-registre des autorités ainsi désignées par les Parties. Chaque Partie doit veiller en permanence à l’exactitude des données figurant dans le registre.
+Le Secrétaire Général du Conseil de l’Europe établit et tient à jour un registre des autorités ainsi désignées par les Parties. Chaque Partie doit veiller
+en permanence à l’exactitude des données figurant dans le registre.
 
 Titre 3
 
@@ -1025,16 +1007,14 @@ conditions suffisantes de sécurité et d’authentification (y compris, si néc
 cryptage), avec confirmation officielle ultérieure si l’Etat requis l’exige. L’Etat
 requis accepte la demande et y répond par n’importe lequel de ces moyens rapides
 de communication.
-4 Sauf
+4 Sauf disposition contraire expressément prévue dans les articles du présent cha-
 
-disposition contraire expressément prévue dans les articles du présent
-chapitre, l’entraide est soumise aux conditions fixées par le droit interne de la Partie
+pitre, l’entraide est soumise aux conditions fixées par le droit interne de la Partie
 requise ou par les traités d’entraide applicables, y compris les motifs sur la base
 desquels la Partie requise peut refuser la coopération. La Partie requise ne doit pas
 exercer son droit de refuser l’entraide concernant les infractions visées aux art. 2 à
 11 au seul motif que la demande porte sur une infraction qu’elle considère comme
 de nature fiscale.
-
 16
 
 Cybercriminalité. Conv.
@@ -1106,8 +1086,7 @@ d.
 
 Répression de certains délits
 
-Le Secrétaire Général du Conseil de l’Europe établit et tient à jour un
-registre des autorités centrales désignées par les Parties. Chaque Partie veille
+Le Secrétaire Général du Conseil de l’Europe établit et tient à jour un registre des autorités centrales désignées par les Parties. Chaque Partie veille
 en permanence à l’exactitude des données figurant dans le registre.
 
 3 Les demandes d’entraide sous le présent article sont exécutées conformément à la
@@ -1133,8 +1112,7 @@ d’autres intérêts essentiels.
 porter préjudice à des enquêtes ou procédures conduites par ses autorités
 6 Avant de refuser ou de différer sa coopération, la Partie requise examine, après
 
-avoir le cas échéant consulté la Partie requérante, s’il peut être fait droit à la
-demande partiellement, ou sous réserve des conditions qu’elle juge nécessaires.
+avoir le cas échéant consulté la Partie requérante, s’il peut être fait droit à la demande partiellement, ou sous réserve des conditions qu’elle juge nécessaires.
 7 La Partie requise informe rapidement la Partie requérante de la suite qu’elle entend
 
 donner à la demande d’entraide. Elle doit motiver son éventuel refus d’y faire droit
@@ -1161,24 +1139,23 @@ biais de l’autorité centrale de la Partie requérante.
 b.
 
 Toute demande ou communication formulée au titre du présent paragraphe
-peut l’être par l’intermédiaire de l’Organisation internationale de police
-criminelle (Interpol).
+peut l’être par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
 
 c.
 
 Lorsqu’une demande a été formulée en application de le let. a du présent article et lorsque l’autorité n’est pas compétente pour la traiter, elle la transmet
-à l’autorité nationale compétente et en informe directement la Partie
-requérante.
+à l’autorité nationale compétente et en informe directement la Partie requérante.
+
+d.
+
+Les demandes ou communications effectuées en application du présent paragraphe qui ne supposent pas de mesure de coercition peuvent être directe-
 
 Cybercriminalité. Conv.
 
 0.311.43
 
-d.
-
-Les demandes ou communications effectuées en application du présent paragraphe qui ne supposent pas de mesure de coercition peuvent être directement transmises par les autorités compétentes de la Partie requérante aux
+ment transmises par les autorités compétentes de la Partie requérante aux
 autorités compétentes de la Partie requise.
-
 e.
 
 Chaque Partie peut informer le Secrétaire Général du Conseil de l’Europe,
@@ -1231,18 +1208,16 @@ Conservation rapide de données informatiques stockées
 façon la conservation rapide de données stockées au moyen d’un système informatique se trouvant sur le territoire de cette autre Partie, et au sujet desquelles la Partie
 requérante a l’intention de soumettre une demande d’entraide en vue de la perquisition ou de l’accès par un moyen similaire, de la saisie ou de l’obtention par un
 moyen similaire, ou de la divulgation desdites données.
-
-19
-
-0.311.43
-
-Répression de certains délits
-
 2 Une demande de conservation faite en application du par. 1 doit préciser:
 
 a.
 
 l’autorité qui demande la conservation;
+19
+
+0.311.43
+
+Répression de certains délits
 
 b.
 
@@ -1297,13 +1272,11 @@ intérêts essentiels.
 6 Lorsque la Partie requise estime que la conservation simple ne suffira pas à garan-
 
 tir la disponibilité future des données, ou compromettra la confidentialité de
-l’enquête de la Partie requérante, ou nuira d’une autre façon à celle-ci, elle en
-informe rapidement la Partie requérante, qui décide alors s’il convient néanmoins
+l’enquête de la Partie requérante, ou nuira d’une autre façon à celle-ci, elle en informe rapidement la Partie requérante, qui décide alors s’il convient néanmoins
 d’exécuter la demande.
-7 Toute
+7 Toute conservation effectuée en réponse à une demande visée au par. 1 sera va-
 
-conservation effectuée en réponse à une demande visée au par. 1 sera
-valable pour une période d’au moins 60 jours afin de permettre à la Partie requérante
+lable pour une période d’au moins 60 jours afin de permettre à la Partie requérante
 de soumettre une demande en vue de la perquisition ou de l’accès par un moyen
 similaire, de la saisie ou de l’obtention par un moyen similaire, ou de la divulgation
 des données. Après la réception d’une telle demande, les données doivent continuer
@@ -1337,9 +1310,7 @@ si la demande porte sur une infraction que la Partie requise considère comme
 
 b.
 
-si elle considère que le fait d’accéder à la demande risquerait de porter
-atteinte à sa souveraineté, à sa sécurité, à son ordre public ou à d’autres
-intérêts essentiels.
+si elle considère que le fait d’accéder à la demande risquerait de porter atteinte à sa souveraineté, à sa sécurité, à son ordre public ou à d’autres intérêts essentiels.
 
 Titre 2
 
@@ -1383,8 +1354,7 @@ ouverte), quelle que soit la localisation géographique de ces données; ou
 
 b.
 
-accéder à, ou recevoir au moyen d’un système informatique situé sur son
-territoire, des données informatiques stockées situées dans un autre Etat, si la
+accéder à, ou recevoir au moyen d’un système informatique situé sur son territoire, des données informatiques stockées situées dans un autre Etat, si la
 Partie obtient le consentement légal et volontaire de la personne légalement
 autorisée à lui divulguer ces données au moyen de ce système informatique.
 21
@@ -1530,10 +1500,9 @@ Art. 39
 
 Effets de la Convention
 
-1 L’objet de la présente Convention est de compléter les traités ou les accords
+1 L’objet de la présente Convention est de compléter les traités ou les accords multi-
 
-multilatéraux ou bilatéraux applicables existant entre les Parties, y compris les
-dispositions:
+latéraux ou bilatéraux applicables existant entre les Parties, y compris les dispositions:
 –
 
 de la Convention européenne d’extradition14, ouverte à la signature le
@@ -1596,11 +1565,10 @@ Cybercriminalité. Conv.
 obligations en vertu du chap. II. En tout état de cause, il se dote de moyens étendus
 et effectifs permettant la mise en œuvre des mesures prévues par ledit chapitre.
 3 En ce qui concerne les dispositions de cette Convention dont l’application relève
-de la compétence législative de chacun des Etats constituants ou autres entités
-territoriales analogues, qui ne sont pas, en vertu du système constitutionnel de la
-fédération, tenus de prendre des mesures législatives, le gouvernement fédéral porte,
-avec son avis favorable, lesdites dispositions à la connaissance des autorités compétentes des Etats constituants, en les encourageant à adopter les mesures appropriées
-pour les mettre en œuvre.
+de la compétence législative de chacun des Etats constituants ou autres entités territoriales analogues, qui ne sont pas, en vertu du système constitutionnel de la fédération, tenus de prendre des mesures législatives, le gouvernement fédéral porte, avec
+son avis favorable, lesdites dispositions à la connaissance des autorités compétentes
+des Etats constituants, en les encourageant à adopter les mesures appropriées pour
+les mettre en œuvre.
 
 Art. 42
 
@@ -1621,8 +1589,7 @@ Statut et retrait des réserves
 ou en partie par notification adressée au Secrétaire Général du Conseil de l’Europe.
 Ce retrait prend effet à la date de réception de ladite notification par le Secrétaire
 Général. Si la notification indique que le retrait d’une réserve doit prendre effet à
-une date précise, et si cette date est postérieure à celle à laquelle le Secrétaire
-Général reçoit la notification, le retrait prend effet à cette date ultérieure.
+une date précise, et si cette date est postérieure à celle à laquelle le Secrétaire Général reçoit la notification, le retrait prend effet à cette date ultérieure.
 2 Une Partie qui a fait une réserve comme celles mentionnées à l’art. 42 retire cette
 
 réserve, en totalité ou en partie, dès que les circonstances le permettent.
@@ -1658,11 +1625,10 @@ Répression de certains délits
 4 Le texte de tout amendement adopté par le Comité des Ministres conformément au
 
 par. 3 du présent article est communiqué aux Parties pour acceptation.
-5 Tout
+5 Tout amendement adopté conformément au par. 3 du présent article entre en vi-
 
-amendement adopté conformément au par. 3 du présent article entre en
-vigueur le trentième jour après que toutes les Parties ont informé le Secrétaire
-Général de leur acceptation.
+gueur le trentième jour après que toutes les Parties ont informé le Secrétaire Général
+de leur acceptation.
 Art. 45
 
 Règlement des différends
@@ -1755,13 +1721,11 @@ ses art. 36 et 37;
 
 d.
 
-toute déclaration faite en application de l’art. 40 ou toute réserve faite en
-application de l’art. 42;
+toute déclaration faite en application de l’art. 40 ou toute réserve faite en application de l’art. 42;
 
 e.
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention.
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -1778,7 +1742,7 @@ invité à y adhérer.
 
 Répression de certains délits
 
-Champ d’application le 8 août 201715
+Champ d’application le 14 février 201915
 Etats parties
 
 Ratification
@@ -1787,6 +1751,7 @@ Adhésion (A)
 Albanie
 Allemagne*
 Andorre*
+Argentine*
 Arménie
 Australie*
 Autriche*
@@ -1794,9 +1759,11 @@ Azerbaïdjan*
 Belgique*
 Bosnie et Herzégovine
 Bulgarie*
+Cabo Verde*
 Canada*
 Chili*
 Chypre
+Costa Rica*
 Croatie
 Danemark* a
 Espagne*
@@ -1804,29 +1771,27 @@ Estonie
 Etats-Unis*
 Finlande*
 France*
+Géorgie*
+Ghana*
 Grèce*
 Hongrie*
 Islande*
 Israël*
 Italie
+Japon*
 Lettonie*
 Liechtenstein*
 Lituanie*
 Luxembourg
 Macédoine
 Malte*
+Maroc*
 Maurice*
-Moldova*
-Monaco*
-Monténégro*
-Norvège*
-Panama*
-Pays-Bas b
-Pologne*
 
 20 juin
 9 mars
 16 novembre
+5 juin
 12 octobre
 30 novembre
 13 juin
@@ -1834,9 +1799,11 @@ Pologne*
 20 août
 19 mai
 7 avril
+19 juin
 8 juillet
 20 avril
 19 janvier
+22 septembre
 17 octobre
 21 juin
 3 juin
@@ -1844,25 +1811,22 @@ Pologne*
 29 septembre
 24 mai
 10 janvier
+6 juin
+3 décembre
 25 janvier
 4 décembre
 29 janvier
 9 mai
 5 juin
+3 juillet
 14 février
 27 janvier
 18 mars
 16 octobre
 15 septembre
 12 avril
+29 juin
 15 novembre
-12 mai
-17 mars
-3 mars
-30 juin
-5 mars
-16 novembre
-20 février
 
 15
 
@@ -1873,6 +1837,7 @@ Entrée en vigueur
 2002
 2009
 2016
+2018
 2006
 2012 A
 2012
@@ -1880,9 +1845,11 @@ Entrée en vigueur
 2012
 2006
 2005
+2108 A
 2015
 2017
 2005
+2017 A
 2002
 2005
 2010
@@ -1890,29 +1857,27 @@ Entrée en vigueur
 2006
 2007
 2006
+2012
+2018 A
 2017
 2003
 2007
 2016
 2008
+2012
 2007
 2016
 2004
 2014
 2004
 2012
+2018 A
 2013 A
-2009
-2017
-2010
-2006
-2014 A
-2006
-2015
 
 1er juillet
 1er juillet
 1er mars
+1er octobre
 1er février
 1er mars
 1er octobre
@@ -1920,9 +1885,11 @@ Entrée en vigueur
 1er décembre
 1er septembre
 1er août
+1er octobre
 1er novembre
 1er août
 1er mai
+1er janvier
 1er juillet
 1er octobre
 1er octobre
@@ -1930,29 +1897,27 @@ Entrée en vigueur
 1er janvier
 1er septembre
 1er mai
+1er octobre
+1er avril
 1er mai
 1er juillet
 1er mai
 1er septembre
 1er octobre
+1er novembre
 1er juin
 1er mai
 1er juillet
 1er février
 1er janvier
 1er août
-1er mars
-1er septembre
-1er juillet
-1er juillet
 1er octobre
-1er juillet
 1er mars
-1er juin
 
 2004
 2009
 2017
+2018
 2007
 2013
 2012
@@ -1960,9 +1925,11 @@ Entrée en vigueur
 2012
 2006
 2005
+2018
 2015
 2017
 2005
+2018
 2004
 2005
 2010
@@ -1970,27 +1937,24 @@ Entrée en vigueur
 2007
 2007
 2006
+2012
+2019
 2017
 2004
 2007
 2016
 2008
+2012
 2007
 2016
 2004
 2015
 2005
 2012
+2018
 2014
-2009
-2017
-2010
-2006
-2014
-2007
-2015
 
-RO 2011 6297, 2013 2825, 2016 2847, 2016 3981.
+RO 2011 6297, 2013 2825, 2016 2847, 2016 3981, 2017 3981, 2019 753.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2003,6 +1967,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Moldova*
+Monaco*
+Monténégro*
+Norvège*
+Panama*
+Pays-Bas b
+Pologne*
 Portugal*
 République dominicaine*
 République tchèque*
@@ -2018,6 +1989,13 @@ Tonga*
 Turquie*
 Ukraine*
 
+12 mai
+17 mars
+3 mars
+30 juin
+5 mars
+16 novembre
+20 février
 24 mars
 7 février
 22 août
@@ -2035,6 +2013,13 @@ Ukraine*
 
 Entrée en vigueur
 
+2009
+2017
+2010
+2006
+2014 A
+2006
+2015
 2010
 2013 A
 2013
@@ -2050,6 +2035,13 @@ Entrée en vigueur
 2014
 2006
 
+1er septembre
+1er juillet
+1er juillet
+1er octobre
+1er juillet
+1er mars
+1er juin
 1er juillet
 1er juin
 1er décembre
@@ -2065,6 +2057,13 @@ Entrée en vigueur
 1er janvier
 1er juillet
 
+2009
+2017
+2010
+2006
+2014
+2007
+2015
 2010
 2013
 2013
@@ -2095,10 +2094,6 @@ commise en violation de mesures de sécurité.
 b. déclaration relative à l’art. 3:
 La Suisse déclare qu’elle n’appliquera l’art. 3 que dans la mesure où l’infraction est
 commise dans un dessein d’enrichissement illégitime.
-c. réserve relative à l’art. 6, par. 3:
-La Suisse se réserve le droit de n’appliquer l’art. 6, par. 1, que lorsque l’infraction
-consiste en la vente, la distribution ou toute autre mise à disposition des éléments
-mentionnés à l’art. 6, par. 1. let. a. ch. ii.
 
 16
 
@@ -2110,6 +2105,10 @@ Art. 1 al. 3 et 4 de l’AF du 18 mars 2011 (RO 2011 6293).
 
 Répression de certains délits
 
+c. réserve relative à l’art. 6, par. 3:
+La Suisse se réserve le droit de n’appliquer l’art. 6, par. 1, que lorsque l’infraction
+consiste en la vente, la distribution ou toute autre mise à disposition des éléments
+mentionnés à l’art. 6, par. 1. let. a. ch. ii.
 d. déclaration relative à l’art. 7:
 La Suisse déclare qu’elle n’appliquera l’art. 7 que dans la mesure où l’infraction est
 commise dans le dessein de procurer un avantage à soi-même ou à un tiers ou de
@@ -2139,8 +2138,7 @@ a.
 
 selon l’art. 24, par. 7, l’Office fédéral de la justice, du Département fédéral
 de justice et police, 3003 Berne, est l’autorité compétente, pour la Suisse,
-pour l’envoi et la réception des demandes d’extradition ou d’arrestation
-provisoire;
+pour l’envoi et la réception des demandes d’extradition ou d’arrestation provisoire;
 
 b.
 
@@ -2150,6 +2148,5 @@ l’envoi et la réception des demandes d’entraide judiciaire;
 
 c.
 
-selon l’art. 35, l’Office fédéral de la police, du Département fédéral de
-justice et police, 3003 Berne, est le point de contact joignable 24 heures sur
-24, sept jours sur sept.
+selon l’art. 35, l’Office fédéral de la police, du Département fédéral de justice et police, 3003 Berne, est le point de contact joignable 24 heures sur 24,
+sept jours sur sept.
