@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2018-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20181221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20181221-it-pdf-a.pdf"
+version: "2019-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190214-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 21 dicembre 2018)
+del 27 agosto 2014 (Stato 14 febbraio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -1550,11 +1550,12 @@ finanziarie
 22
 
 L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
-economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
-Svizzera.
+3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259 5341 e 2019
+613).
+È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Politica esterna e cooperazione economica > Relazioni economiche > Controlli
+all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
@@ -1570,10 +1571,10 @@ duplice impiego e a beni militari speciali
 31
 
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
-dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarlo sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione
-economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
+(RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinarne il contenuto
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica >
+Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
 
 23
 
