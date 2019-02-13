@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2017-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20170808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20170808-it-pdf-a.pdf"
+version: "2019-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20190214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20190214-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 20111
 Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 8 agosto 2017)
+(Stato 14 febbraio 2019)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -1633,7 +1633,7 @@ invitati ad aderirvi.
 
 Cibercriminalità. Conv.
 
-Campo d’applicazione l’8 agosto 201715
+Campo d’applicazione il 14 febbraio 201915
 Stati partecipanti
 
 Ratifica
@@ -1641,6 +1641,7 @@ Adesione (A)
 
 Albania
 Andorra*
+Argentina*
 Armenia
 Australia*
 Austria*
@@ -1649,16 +1650,21 @@ Belgio*
 Bosnia e Erzegovina
 Bulgaria*
 Canada*
+Capo Verde*
 Ceca, Repubblica*
 Cile*
 Cipro
+Costa Rica*
 Croazia
 Danimarca* a
 Dominicana, Repubblica*
 Estonia
 Finlandia*
 Francia*
+Georgia*
 Germania*
+Ghana*
+Giappone*
 Grecia*
 Islanda*
 Israele*
@@ -1670,18 +1676,13 @@ Lussemburgo
 Lussemburgo**
 Macedonia
 Malta*
+Marocco*
 Maurizio*
-Moldavia*
-Monaco*
-Montenegro*
-Norvegia*
-Paesi Bassi b
-Panama*
-Polonia*
-Portogallo*
+Moldava*
 
 20 giugno
 16 novembre
+5 giugno
 12 ottobre
 30 novembre
 13 giugno
@@ -1690,16 +1691,21 @@ Portogallo*
 19 maggio
 7 aprile
 8 luglio
+19 giugno
 22 agosto
 20 aprile
 19 gennaio
+22 settembre
 17 ottobre
 21 giugno
 7 febbraio
 12 maggio
 24 maggio
 10 gennaio
+6 giugno
 9 marzo
+3 dicembre
+3 luglio
 25 gennaio
 29 gennaio
 9 maggio
@@ -1711,15 +1717,9 @@ Portogallo*
 16 ottobre
 15 settembre
 12 aprile
+29 giugno
 15 novembre
 12 maggio
-17 marzo
-3 marzo
-30 giugno
-16 novembre
-5 marzo
-20 febbraio
-24 marzo
 
 15
 
@@ -1727,6 +1727,7 @@ Entrata in vigore
 
 2002
 2016
+2018
 2006
 2012 A
 2012
@@ -1735,16 +1736,21 @@ Entrata in vigore
 2006
 2005
 2015
+2108 A
 2013
 2017
 2005
+2017 A
 2002
 2005
 2013 A
 2003
 2007
 2006
+2012
 2009
+2018 A
+2012
 2017
 2007
 2016
@@ -1756,20 +1762,16 @@ Entrata in vigore
 2014
 2004
 2012
+2018 A
 2013 A
 2009
-2017
-2010
-2006
-2006
-2014 A
-2015
-2010
 
 1° luglio
 2004
 1° marzo
 2017
+1° ottobre
+2018
 1° febbraio 2007
 1° marzo
 2013
@@ -1782,11 +1784,14 @@ Entrata in vigore
 1° agosto
 2005
 1° novembre 2015
+1° ottobre
+2018
 1° dicembre 2013
 1° agosto
 2017
 1° maggio
 2005
+1° gennaio 2018
 1° luglio
 2004
 1° ottobre
@@ -1798,8 +1803,13 @@ Entrata in vigore
 1° settembre 2007
 1° maggio
 2006
+1° ottobre
+2012
 1° luglio
 2009
+1° aprile
+2019
+1° novembre 2012
 1° maggio
 2017
 1° maggio
@@ -1818,25 +1828,13 @@ Entrata in vigore
 1° gennaio 2005
 1° agosto
 2012
+1° ottobre
+2018
 1° marzo
 2014
 1° settembre 2009
-1° luglio
-2017
-1° luglio
-2010
-1° ottobre
-2006
-1° marzo
-2007
-1° luglio
-2014
-1° giugno
-2015
-1° luglio
-2010
 
-RU 2011 6297, 2013 2825, 2016 2847 e 2017 3981.
+RU 2011 6297, 2013 2825, 2016 2847, 2017 3981 e 2019 753.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -1851,6 +1849,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Monaco*
+Montenegro*
+Norvegia*
+Paesi Bassi b
+Panama*
+Polonia*
+Portogallo*
 Regno Unito*
 Romania
 Senegal*
@@ -1865,6 +1870,13 @@ Turchia*
 Ucraina*
 Ungheria*
 
+17 marzo
+3 marzo
+30 giugno
+16 novembre
+5 marzo
+20 febbraio
+24 marzo
 25 maggio
 12 maggio
 16 dicembre
@@ -1881,6 +1893,13 @@ Ungheria*
 
 Entrata in vigore
 
+2017
+2010
+2006
+2006
+2014 A
+2015
+2010
 2011
 2004
 2016
@@ -1895,6 +1914,13 @@ Entrata in vigore
 2006
 2003
 
+1° luglio
+1° luglio
+1° ottobre
+1° marzo
+1° luglio
+1° giugno
+1° luglio
 1° settembre
 1° settembre
 1° aprile
@@ -1909,6 +1935,13 @@ Entrata in vigore
 1° luglio
 1° luglio
 
+2017
+2010
+2006
+2007
+2014
+2015
+2010
 2011
 2004
 2017
@@ -1939,14 +1972,7 @@ commesso violando misure di sicurezza.
 b. dichiarazione in merito all’articolo 3:
 La Svizzera dichiara che applicherà l’articolo 3 soltanto nel caso in cui il reato sia
 commesso a fine di lucro.
-c. riserva relativa all’articolo 6 paragrafo 3:
-La Svizzera si riserva il diritto di applicare l’articolo 6 paragrafo 1 soltanto nel caso
-in cui il reato consista nel vendere, distribuire o mettere a disposizione in altro modo
-gli elementi di cui all’articolo 6 paragrafo 1 lettera a numero ii.
-d. dichiarazione in merito all’articolo 7:
-La Svizzera dichiara che applicherà l’articolo 7 soltanto nel caso in cui il reato sia
-commesso con l’intento di procurare un indebito vantaggio a se stessi o a terzi
-oppure di arrecare un danno.
+
 16
 
 28
@@ -1957,6 +1983,14 @@ Cibercriminalità. Conv.
 
 0.311.43
 
+c. riserva relativa all’articolo 6 paragrafo 3:
+La Svizzera si riserva il diritto di applicare l’articolo 6 paragrafo 1 soltanto nel caso
+in cui il reato consista nel vendere, distribuire o mettere a disposizione in altro modo
+gli elementi di cui all’articolo 6 paragrafo 1 lettera a numero ii.
+d. dichiarazione in merito all’articolo 7:
+La Svizzera dichiara che applicherà l’articolo 7 soltanto nel caso in cui il reato sia
+commesso con l’intento di procurare un indebito vantaggio a se stessi o a terzi
+oppure di arrecare un danno.
 e. dichiarazione in merito all’articolo 9 paragrafo 3:
 La Svizzera dichiara che, ai fini dell’articolo 9 paragrafo 2, considera «minori» tutti
 i soggetti di età inferiore a 16 anni.
