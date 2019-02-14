@@ -4,8 +4,8 @@ sr: "956.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/597"
 title: "Ordinanza dell'Autorità federale di vigilanza dell' 8 settembre 2011 sui mercati finanziari relativa al trattamento dei dati (Ordinanza FINMA sui dati)"
 lang: "it"
-version: "2017-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20170915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20170915-it-pdf-a.pdf"
+version: "2019-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20190215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20190215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 relativa al trattamento dei dati
 (Ordinanza FINMA sui dati)
-dell’8 settembre 2011 (Stato 15 settembre 2017)
+dell’8 settembre 2011 (Stato 15 febbraio 2019)
 
 Il Consiglio di amministrazione dell’Autorità federale di vigilanza sui mercati
 finanziari (FINMA),
@@ -156,7 +156,9 @@ provvedimenti di diritto del lavoro, provvedimenti amministrativi e provvediment
 Nuovo testo giusta il n. I dell’O della FINMA del 16 ago. 2017, in vigore dal
 15 set. 2017 (RU 2017 4809).
 
-Ordinanza FINMA sui dati
+O FINMA sui dati
+
+956.124
 
 i.
 
@@ -164,16 +166,18 @@ rapporti di società di audit e rapporti di incaricati dalla FINMA;
 
 j.
 
-rapporti concernenti verifiche e inchieste interne di assoggettati.
+rapporti concernenti verifiche e inchieste interne di assoggettati;
+
+k.7
+
+ammissione scritta, nei confronti di un’autorità, di un comportamento scorretto e autodenuncia.
 
 Art. 4
-
-956.124
 
 Sicurezza dei dati
 
 1 I dati raccolti in forma cartacea devono essere conservati sotto chiave.
-2 La sicurezza dei dati è retta per il rimanente dall’ordinanza del 14 giugno 19937
+2 La sicurezza dei dati è retta per il rimanente dall’ordinanza del 14 giugno 19938
 
 relativa alla legge federale sulla protezione dei dati.
 3 Il servizio responsabile della compliance e il servizio informatico della FINMA
@@ -217,42 +221,40 @@ g.
 
 le società di audit e le persone incaricate della FINMA;
 
-h.8
+h.9
 
 ...
 
 3 Nella collezione la FINMA può raccogliere anche dati comunicati da terzi che
 
-soddisfano le condizioni secondo l’articolo 3.9
-Art. 5a10
-
-Informazione della persona interessata
-
-Le persone interessate vengono informate una volta avvenuta la registrazione nella
-collezione di dati. È fatto salvo l’articolo 18b della legge federale del 19 giugno
-199211 sulla protezione dei dati.
+soddisfano le condizioni secondo l’articolo 3.10
 
 7
 8
 9
 10
-11
 
+Introdotta dal n. I dell’O della FINMA del 24 gen. 2019, in vigore dal 15 feb. 2019
+(RU 2019 451).
 RS 235.11
 Abrogata dal n. I dell’O della FINMA del 16 ago. 2017, con effetto dal 15 set. 2017
 (RU 2017 4809).
 Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
 (RU 2017 4809).
-Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
-(RU 2017 4809).
-RS 235.1
 
 3
 
 956.124
-Art. 6
+Art. 5a11
 
 Vigilanza dei mercati finanziari
+
+Informazione della persona interessata
+
+Le persone interessate vengono informate una volta avvenuta la registrazione nella
+collezione di dati. È fatto salvo l’articolo 18b della legge federale del 19 giugno
+199212 sulla protezione dei dati.
+Art. 6
 
 Diritto d’informazione
 
@@ -294,48 +296,51 @@ ritiene privi di valore archivistico vengono distrutti.
 per cui è necessaria la garanzia di irreprensibilità e dalla relativa verifica della
 FINMA risulta una valutazione positiva, la registrazione di tale persona viene cancellata prima della scadenza dei termini di cui al capoverso 1.
 
-Sezione 3:12 Trattamento dei dati da parte di terzi
+11
+12
+
+4
+
+Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
+RS 235.1
+
+O FINMA sui dati
+
+956.124
+
+Sezione 3:13 Trattamento dei dati da parte di terzi
 Art. 9a
 Nell’ambito della vigilanza ai sensi della LFINMA e delle leggi sui mercati finanziari, alle seguenti persone la FINMA può fornire l’accesso, trasmettere e affidare il
 trattamento dei dati che non sono pubblicamente accessibili, compresi dati personali
 degni di particolare protezione e profili della personalità:
 a.
 
-12
-
-4
-
 incaricati della FINMA, se:
 1. il trattamento dei dati è necessario per l’adempimento del mandato, e
-
-Introdotta dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
-(RU 2017 4809).
-
-Ordinanza FINMA sui dati
-
-2.
-b.
-
-956.124
-
-vengono adottati adeguati provvedimenti organizzativi e tecnici per
+2. vengono adottati adeguati provvedimenti organizzativi e tecnici per
 impedire un’ulteriore diffusione dei dati;
+
+b.
 
 fornitori di prestazioni esterne, se:
 1. il trattamento dei dati è necessario per la fornitura della prestazione, e
 2. vengono adottati adeguati provvedimenti contrattuali, organizzativi e
 tecnici per impedire un’ulteriore diffusione dei dati.
 
-Sezione 4: Disposizione finale13
+Sezione 4: Disposizione finale14
 Art. 10
 
-...14
+...15
 
 La presente ordinanza entra in vigore il 1° ottobre 2011.
 
 13
 14
+15
 
+Introdotta dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
+(RU 2017 4809).
 Introdotto dal n. I dell’O della FINMA del 16 ago. 2017, in vigore dal 15 set. 2017
 (RU 2017 4809).
 Abrogata dal n. I dell’O della FINMA del 16 ago. 2017, con effetto dal 15 set. 2017
