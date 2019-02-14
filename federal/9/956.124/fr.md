@@ -4,8 +4,8 @@ sr: "956.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/597"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 8 septembre 2011 sur le traitement des données (Ordonnance de la FINMA sur les données)"
 lang: "fr"
-version: "2017-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20170915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20170915-fr-pdf-a.pdf"
+version: "2019-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/597/20190215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-597-20190215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ financiers sur le traitement des données
 956.124
 
 (Ordonnance de la FINMA sur les données)
-du 8 septembre 2011 (Etat le 15 septembre 2017)
+du 8 septembre 2011 (Etat le 15 février 2019)
 
 Le conseil d’administration de l’Autorité fédérale de surveillance des marchés
 financiers (FINMA),
@@ -159,9 +159,9 @@ Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur
 
 O de la FINMA sur les données
 
-h.
-
 956.124
+
+h.
 
 mesures pénales, mesures administratives et mesures relevant du droit du
 travail;
@@ -172,7 +172,11 @@ rapports d’audit et rapports des personnes mandatées par la FINMA;
 
 j.
 
-rapports sur des audits et enquêtes internes d’assujettis.
+rapports sur des audits et enquêtes internes d’assujettis;
+
+k.7
+
+reconnaissance écrite devant une autorité d’un comportement fautif et autodénonciation.
 
 Art. 4
 
@@ -181,7 +185,7 @@ Sécurité des données
 1 Les données sur support papier doivent être conservées sous clef.
 2 La sécurité des données est régie par l’ordonnance relative à la loi fédérale du
 
-14 juin 1993 sur la protection des données7.
+14 juin 1993 sur la protection des données8.
 3 Les unités de la FINMA chargées de la compliance et de l’informatique prennent
 
 les mesures techniques et organisationnelles propres à garantir la sécurité des données dans leur domaine d’activité.
@@ -218,17 +222,20 @@ f.
 
 de parties à la procédure;
 
-g.8 de sociétés d’audit et de personnes mandatées par la FINMA.
-h.9 …
+g.9 de sociétés d’audit et de personnes mandatées par la FINMA.
+h.10 …
 3 Elle peut aussi intégrer au fichier des données que des tiers ont portées à sa con-
 
-naissance et qui remplissent les conditions mentionnées à l’art. 3.10
+naissance et qui remplissent les conditions mentionnées à l’art. 3.11
 
 7
 8
 9
 10
+11
 
+Introduite par le ch. I de l’O de la FINMA du 24 janv. 2019, en vigueur depuis le
+15 fév. 2019 (RO 2019 451).
 RS 253.11
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
 15 sept. 2017 (RO 2017 4809).
@@ -240,14 +247,14 @@ Introduit par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis 
 3
 
 956.124
-Art. 5a11
+Art. 5a12
 
 Surveillance des marchés financiers
 
 Information de la personne concernée
 
 Les personnes concernées sont informées une fois les données saisies dans le fichier.
-L’art. 18b de la loi fédérale du 19 juin 1992 sur la protection des données12 est
+L’art. 18b de la loi fédérale du 19 juin 1992 sur la protection des données13 est
 réservé.
 Art. 6
 
@@ -292,11 +299,11 @@ détruites.
 
 qu’elles concernent souhaite occuper une position pour laquelle elle doit présenter
 toutes garanties d’une activité irréprochable et si l’examen de la FINMA se termine
-sur une évaluation positive.13
+sur une évaluation positive.14
 
-11
 12
 13
+14
 
 4
 
@@ -308,7 +315,7 @@ Nouvelle teneur selon le ch. I de l’O de la FINMA du 16 août 2017, en vigueur
 
 O de la FINMA sur les données
 
-Section 314
+Section 315
 
 956.124
 
@@ -336,17 +343,17 @@ tiers.
 
 Section 4
 
-Disposition finale15
+Disposition finale16
 
 Art. 10
 
-…16
+…17
 
 La présente ordonnance entre en vigueur le 1er octobre 2011.
 
-14
 15
 16
+17
 
 Introduite par le ch. I de l’O de la FINMA du 16 août 2017, en vigueur depuis le
 15 sept. 2017 (RO 2017 4809).
