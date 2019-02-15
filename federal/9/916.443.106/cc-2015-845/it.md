@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-it-pdf-a.pdf"
+version: "2019-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 23 gennaio 2019)
+del 18 novembre 2015 (Stato 16 febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -244,11 +244,11 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017
 1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago.
 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017
-6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 24 apr. 2018
-(RU 2018 1659), del 16 mag. 2018 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793),
-del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317), dell’8 nov. 2018 (RU
-2018 3909), del 29 nov. 2018 (RU 2018 4291) e del 21 gen. 2019, in vigore dal 23 gen.
-2019 (RU 2019 347).
+6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 16 mag. 2018
+(RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 23 ago. 2018 (RU 2018 3043), del
+3 ott. 2018 (RU 2018 3317), dell’8 nov. 2018 (RU 2018 3909), del 29 nov. 2018 (RU
+2018 4291), del 21 gen. 2019 (RU 2019 347) e del 14 feb. 2019, in vigore dal 16 feb.
+2019 (RU 2019 617).
 
 4
 
@@ -932,7 +932,7 @@ esecuzione (UE)
 Decisione di esecuzione (UE) 2017/675 della Commissione, del
 7 aprile 2017, relativa a misure volte a prevenire l’introduzione
 nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
-dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2018/489; GU L 81 del 23.3.2018, pag. 20
+dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2019/242; GU L 39 dell’11.2.2019, pag. 16.
 
 85. Decisione di
 esecuzione (UE)

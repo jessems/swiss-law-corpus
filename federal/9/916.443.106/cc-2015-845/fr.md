@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-fr-pdf-a.pdf"
+version: "2019-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 23 janvier 2019)
+du 18 novembre 2015 (Etat le 16 février 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -247,15 +247,14 @@ Directive
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
 du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
-(RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697),
-du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
-(RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969),
-du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
-(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
-du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO 2018 1863), du 25 juil. 2018
-(RO 2018 2793), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018 (RO 2018 3317),
-du 8 nov. 2018 (RO 2018 3909), du 29 nov. 2018 (RO 2018 4291) et du 21 janv. 2019, en
-vigueur depuis le 23 janv. 2019 (RO 2019 347).
+(RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du
+30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
+(RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
+16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
+(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du
+16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793), du 23 août 2018
+(RO 2018 3043), du 3 oct. 2018 (RO 2018 3317), du 8 nov. 2018 (RO 2018 3909), du
+29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347) et du 14 fév. 2019, en vigueur depuis le 16 fév. 2019 (RO 2019 617).
 
 4
 
@@ -565,8 +564,7 @@ JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’ex
 40. Décision
 2006/766/CE
 
-Décision 2006/766/CE de la Commission du 6 novembre 2006
-établissant les listes de pays tiers et territoires en provenance desquels
+Décision 2006/766/CE de la Commission du 6 novembre 2006 établissant les listes de pays tiers et territoires en provenance desquels
 l’importation de mollusques bivalves, d’échinodermes, de tuniciers
 et de gastéropodes marins et de produits de la pêche est autorisée,
 JO L 320 du 18.11.2006, p. 53; modifiée en dernier lieu par la décision d’exécution (UE) 2018/1668, JO L 278 du 8.11.2018, p. 26.
@@ -977,7 +975,7 @@ Décision d’exécution (UE) 2017/675 de la Commission du
 7 avril 2017 relative à des mesures visant à prévenir l’introduction du
 virus de la fièvre aphteuse dans l’Union à partir de l’Algérie, JO L 97
 du 8.4.2017, p. 31; modifiée en dernier lieu par la décision
-d’exécution (UE) 2018/489, JO L 81 du 23.3.2018, p. 20.
+d’exécution (UE) 2019/242, JO L 39 du 11.2.2019, p. 16.
 
 85. Décision
 d’exécution (UE)
@@ -1350,20 +1348,16 @@ produits similaires,
 5. olives farcies de poisson,
 6. capsules de gélatine vides;
 
-d.
-
-autres denrées alimentaires composées, à condition qu’elles:
-
 916.443.106
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
-–
-–
+d.
 
-ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
-comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
+autres denrées alimentaires composées, à condition qu’elles:
+– ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
+– comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
 
 III. Les produits animaux suivants ne peuvent être importés en Suisse ou transiter
 par celle-ci que dans les quantités mentionnées ci-après:
