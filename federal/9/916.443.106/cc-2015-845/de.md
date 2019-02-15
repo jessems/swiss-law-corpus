@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190123-de-pdf-a.pdf"
+version: "2019-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190216-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 23. Januar 2019)
+vom 18. November 2015 (Stand am 16. Februar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -244,10 +244,10 @@ vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 
 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
 vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
-(AS 2018 997), vom 24. April 2018 (AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863),
-vom 25. Juli 2018 (AS 2018 2793), vom 23. Aug. 2018 (AS 2018 3043), vom
-3. Okt. 2018 (AS 2018 3317), vom 8. Nov. 2018 (AS 2018 3909), vom 29. Nov. 2018
-(AS 2018 4291) und vom 21. Jan. 2019, in Kraft seit 23. Febr. 2019 (AS 2019 347).
+(AS 2018 997), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793),
+vom 23. Aug. 2018 (AS 2018 3043), vom 3. Okt. 2018 (AS 2018 3317), vom
+8. Nov. 2018 (AS 2018 3909), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019
+(AS 2019 347) und vom 14. Febr. 2019, in Kraft seit 16. Febr. 2019 (AS 2019 617).
 
 4
 
@@ -961,7 +961,7 @@ vom 3.2.2017, S. 21.
 Durchführungsbeschluss (EU) 2017/675 der Kommission vom
 7. April 2017 über Massnahmen zum Schutz der Union gegen die
 Einschleppung des Maul- und Klauenseuche-Virus aus Algerien,
-ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/489, ABl. L 81 vom 23.3.2018, S. 20.
+ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/242, ABl. L 39 vom 11.2.2019, S. 16.
 
 85. Durchführungsbeschluss (EU)
 2017/2181
