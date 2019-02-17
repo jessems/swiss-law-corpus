@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/178325/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/199954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ a) de tenir à jour le cadastre viticole par commune, ainsi que les plans des ap
 des zones en fonction de la destination de la production;
 b) de tenir à jour le registre des vignes et d’établir les droits de production en vue de la valorisation du raisin;
 c) d’organiser le blocage-financement;
-d) de confier toute tâche à la direction générale de l'agriculture et de la nature visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture
+d) de confier toute tâche à l’office cantonal de l'agriculture et de la nature (10) visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture
 biologique et de la production intégrée et à maintenir un bon état sanitaire du vignoble et d’ordonner toute mesure appropriée dans le but de prévenir les maladies ou infestations
 de la vigne;(8)
 e) d'assurer la promotion des vins genevois et de toute autre forme de valorisation du raisin et, à cet effet, de se charger de la perception, du recouvrement et, de manière plus
@@ -90,6 +90,7 @@ s’appliquent aussi bien aux surfaces sises hors du cadastre viticole qu’à c
 Art. 12 Autorité de décision
 Il appartient au département de délivrer les autorisations requises, après avoir obtenu le préavis de la commission compétente, de la commune concernée, ainsi que celui du service
 chargé de la protection de la nature et avoir consulté l’Interprofession.
+
 Art. 13 Reconstitution
 Toute reconstitution de vigne doit être annoncée au département, dans le cadre de la mise à jour annuelle du registre des vignes.
 Art. 14 Cépages et porte-greffes
@@ -136,10 +137,10 @@ c) par des subventions cantonales et fédérales éventuelles;
 d) par des dons, des legs ou cotisations volontaires de communes, d’associations ou de particuliers.
 Art. 23 Contributions
 1 Les contributions prévues à l'article 22, lettres a et b, sont fixées par le département, sur préavis de l'Interprofession. (1)
-2 La contribution annuelle prévue à l’article 22, lettre a, est fixée sur la base des surfaces inscrites dans le registre des vignes conformément à l’article 10. Elle ne peut dépasser 500 F
-par hectare.
+2 La contribution annuelle prévue à l’article 22, lettre a, est fixée sur la base des surfaces inscrites dans le registre des vignes conformément à l’article 10. Elle ne peut dépasser
+500 francs par hectare.
 3 La contribution annuelle prévue à l’article 22, lettre b, est fixée sur la base des hectolitres encavés résultant de la déclaration d’encavage effectuée par l’encaveur et dûment contrôlée
-par le département chargé de la santé. Elle ne peut dépasser 5 F par hectolitre produit.
+par le département chargé de la santé. Elle ne peut dépasser 5 francs par hectolitre produit.
 Art. 24 Perception
 1 Les contributions annuelles prévues à l'article 22, lettres a et b, sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès de
 ce dernier dans les 30 jours à compter de leur notification.(1)
@@ -166,15 +167,15 @@ c) le retrait de l’autorisation de planter.
 Art. 31 Exécution
 L’exécution des décisions est régie par les articles 53 à 56 de la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 32 Amende administrative
+
 1 Sous réserve des infractions aux dispositions pénales fédérales, les infractions à la présente loi, à ses dispositions d’application et aux mesures ordonnées en vertu de cette
-législation, sont passibles d’une amende administrative de 100 à 60 000 F.
+législation, sont passibles d’une amende administrative de 100 à 60 000 francs.
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas, de prime abord, quelles sont les personnes
 responsables.
 3 L'action pénale se prescrit par 7 ans. (2)
 Art. 33 Dispositions pénales
-
 1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au Ministère public les infractions aux dispositions pénales fédérales. (5)
 2 (2)
 3 La confiscation des gains et avantages procurés par l’infraction est réservée.
@@ -216,6 +217,7 @@ Entrée en vigueur
 19.12.2015
 18.03.2016
 31.08.2017
+18.02.2019
 
 27.01.2007
 11.11.2008
@@ -225,6 +227,7 @@ Entrée en vigueur
 19.12.2015
 17.05.2016
 01.05.2018
+18.02.2019
 
 Modifications :
 1. n. : 3/e;
@@ -238,3 +241,4 @@ a. : 5
 7. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 8. n.t. : 3/d
 9. n.t. : 17/1
+10. n.t. : rectification selon 7C/1, B 2 05 (3/d)
