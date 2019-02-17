@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/177004/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/177005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ cet effet, à l’exclusion des équipements de base du quartier, au sens de l�
 Art. 2 (6) Commission d’attribution du fonds de compensation
 1 La commission d’attribution du fonds de compensation (ci-après : la commission) est composée de 3 membres, nommés par le Conseil d’Etat, et comprend :
 a) 1 représentant de l’office de l’urbanisme du département (10), qui la préside;
-b) 1 représentant du service de surveillance des communes du département de la sécurité (14);
+b) 1 représentant du service de surveillance des communes du département de la cohésion sociale (15);
 c) 1 représentant de l’Association des communes genevoises.
 2 La commission se réunit en fonction des besoins.
 3 Elle est chargée, après étude, de rendre un préavis sur l’attribution, par le département (10), des montants du fonds de compensation destinés au financement des frais
@@ -141,6 +141,7 @@ Entrée en vigueur
 21.02.2017
 04.09.2018
 15.11.2018
+18.02.2019
 
 25.09.1993
 01.01.1994
@@ -156,6 +157,7 @@ Entrée en vigueur
 21.02.2017
 04.09.2018
 15.11.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 2
@@ -172,3 +174,4 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (10/3)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/2, 3, 4/1, 5, 7)
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1b)
+15. n.t. : rectification selon 7C/1, B 2 05 (2/1b)
