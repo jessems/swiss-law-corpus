@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/173417/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/173419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31236"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b) le groupe interdépartemental de l’intégration (ci-après : groupe).
 
 Chapitre II Bureau de l’intégration des étrangers(1) et délégué à l’intégration
 Art. 3 Organisation et rattachement administratif
-1 Le bureau est un service rattaché administrativement à l’office cantonal de la population et des migrations (3).
+1 Le bureau est un service rattaché administrativement à l’office de l’action, de l’insertion et de l’intégration sociales (5).
 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à
 l’accomplissement de ses diverses tâches.
 Art. 4 Missions du bureau
@@ -52,13 +52,14 @@ a) l’éducation et la formation générale, professionnelle et continue;
 b) la connaissance et l’accès au tissu social genevois, notamment par l’apprentissage de la langue et la participation aux manifestations culturelles, sportives et de loisirs;
 c) l’accès aux associations et institutions compétentes en matière d’assurances, d’aides sociales, de garde d’enfants, de soins, d’emploi, de logement;
 d) l’accès aux associations d’étrangers et à celles qui ont pour but l’accueil et l’intégration des étrangers;
-e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes (2);
+e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences
+domestiques (5);
 f) la connaissance et, le cas échéant, la mise en œuvre des dispositions pénales sur le racisme.
 3 Il apporte son soutien aux partenaires publics et privés concernés par l’intégration et favorise leurs contacts, leur collaboration et leur coordination.
 4 Il cherche également à sensibiliser la population résidente du canton à la diversité culturelle et informe régulièrement sur l’ensemble des activités en cours et sur les changements
 réalisés.
 Art. 5 Compétences du bureau
-1 Le bureau est chargé, de manière permanente, d’examiner la mise en oeuvre de la politique d’intégration tant dans la législation genevoise que dans la pratique administrative; il
+1 Le bureau est chargé, de manière permanente, d’examiner la mise en œuvre de la politique d’intégration tant dans la législation genevoise que dans la pratique administrative; il
 intervient au besoin auprès des chefs de département concernés.
 2 Il est consulté sur les modifications légales envisagées dans les domaines concernant les étrangers.
 3 Il propose des modifications législatives ou réglementaires ou toute autre solution susceptible d’harmoniser et de coordonner les procédures dans le domaine de l’intégration.
@@ -76,7 +77,7 @@ concernés par l’intégration des étrangers.
 
 Chapitre III Activité interdépartementale
 Art. 7 Groupe interdépartemental
-1 Le groupe est composé de hauts fonctionnaires en charge des questions d’intégration dans chacun des départements.
+1 Le groupe est composé de hauts fonctionnaires chargés des questions d’intégration dans chacun des départements.
 2 Ses membres sont désignés par les chefs de chacun des départements.
 3 Il est présidé par le délégué.
 Art. 8 Réunions
@@ -93,8 +94,8 @@ Chapitre IV(4) Médiation relative aux pratiques administratives
 Art. 10(4) Désignation
 Le Conseil d’Etat nomme, pour la durée de la législature, un responsable auquel peut s’adresser toute personne qui s’estime victime d’une discrimination ou d’une inégalité, non
 fondées en droit, en raison d’une pratique administrative cantonale ou communale relative aux étrangers.
-Art. 11(4) Attributions
 
+Art. 11(4) Attributions
 1 S’il considère l’allégation fondée, le responsable entreprend, après en avoir informé le bureau mais avec la discrétion qui sied, les démarches qu’il estime utiles auprès des autorités
 concernées afin de remédier à la discrimination ou à l’inégalité constatée.
 2 Il peut au besoin instituer une médiation, le cas échéant d’entente avec le délégué.
@@ -134,14 +135,17 @@ Entrée en vigueur
 04.03.2013
 01.09.2014
 15.10.2015
+18.02.2019
 
 11.11.2008
 04.03.2013
 01.09.2014
 19.12.2015
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II)
 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e)
 3. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 4. a. : 2/c, 6/6 (d. : 6/7-8 >> 6/6-7), chap. IV ( d. : chap. V-VII >> chap. IV-VI), 10, 11, 12 ( d. : 13-18 >> 10-15)
+5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2e)
