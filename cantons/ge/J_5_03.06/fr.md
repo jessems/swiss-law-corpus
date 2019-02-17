@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/176932/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/176933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -44,13 +44,13 @@ d) 6 représentants des associations privées travaillant dans le domaine de la 
 e) 3 experts actifs dans les domaines de l’éducation, de la santé, de l’économie ou de la sociologie familiale.
 2 Le président et 2 membres élus par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
 3 La commission est nommée par le Conseil d’Etat. (3)
-4 La commission est rattachée administrativement à la direction générale de l’action sociale.
+4 La commission est rattachée administrativement à l’office de l’action, de l’insertion et de l’intégration sociales (11).
 5 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (3)
 Art. 4 Fonctionnement
 1 La commission se réunit en séance plénière aussi souvent que cela est nécessaire, mais au moins 3 fois par an.
 2 La commission s’organise librement. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s’adjoindre des experts avec voix
 consultative.
-3 Le secrétariat de la commission est assuré par la direction générale de l’action sociale.
+3 Le secrétariat de la commission est assuré par l’office de l’action, de l’insertion et de l’intégration sociales (11).
 4 Les services de l’Etat, des établissements et fondations de droit public sont tenus de prêter leur concours à la commission dans l’accomplissement de ses tâches.
 Art. 5 (3) Rapports
 En cas de besoin, la commission présente des rapports particuliers au Conseil d’Etat, spontanément ou sur mandat.
@@ -87,6 +87,7 @@ Entrée en vigueur
 15.11.2014
 19.08.2015
 25.07.2018
+18.02.2019
 
 09.03.2006
 30.05.2006
@@ -98,6 +99,7 @@ Entrée en vigueur
 15.11.2014
 01.09.2015
 01.08.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 3/1b, 6
@@ -110,3 +112,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
 9. n.t. : 3/1b
 10. n.t. : 3/1b, 6
+11. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4/3)
