@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172446/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/172447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -416,7 +416,7 @@ Zone viticole protégée
 2 La zone viticole protégée est comprise dans la zone agricole, conformément aux dispositions de la loi sur la viticulture, du 17 mars 2000. Elle est destinée à l’exploitation de la vigne, à
 l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient
-pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture et de la nature, prend les mesures de sauvegarde à cet
+pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de l’office cantonal de l'agriculture et de la nature(74), prend les mesures de sauvegarde à cet
 effet.(69)
 Plans localisés agricoles
 
@@ -425,7 +425,7 @@ portant sur des constructions et installations excédant les limites du dévelop
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
 5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le plan
-directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture et de la nature, le département est tenu d’élaborer, dans les meilleurs
+directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de l’office cantonal de l'agriculture et de la nature(74), le département est tenu d’élaborer, dans les meilleurs
 délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder. (69)
 6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(57)
@@ -999,7 +999,10 @@ n.t. : 16/4, 16/5, 16/7
 Modifications et commentaire :
 
 73. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5)
 
 04.09.2018
+18.02.2019
 
 04.09.2018
+18.02.2019
