@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D"
 lang: "fr"
-version: "2017-12-15"
-source: "https://www.lexfind.ch/tolv/171933/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/171934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ arrête :
 
 Chapitre I Organisation
 Art. 1 Structures
-1 La direction de la mensuration officielle (ci-après : la direction) est rattachée au département de l'aménagement, du logement et de l'énergie.
+1 La direction de l’information du territoire (3) (ci-après : la direction) est rattachée au département du territoire (3).
 2 Elle est dirigée par un ingénieur géomètre breveté qui porte le titre de géomètre cantonal.
 3 Le géomètre cantonal est assisté par 3 ingénieurs géomètres en qualité d'adjoint de direction, dont un au moins est porteur du brevet fédéral de géomètre.
 Art. 2 Spécialistes en mensuration
@@ -264,7 +264,7 @@ Foi publique
 
 2 Seuls bénéficient des effets du registre foncier, au sens de l'article 973 du code civil suisse, du 10 décembre 1907, les extraits établis conformément aux dispositions énoncées à
 l’alinéa 1, lettre a, ci-dessus.
-3 La direction et le registre foncier délivrent, contre émolument, les extraits de la mensuration officielle suivants :
+3 La direction et l’office du registre foncier (3) délivrent, contre émolument, les extraits de la mensuration officielle suivants :
 a) des extraits de plan du registre foncier (plan cadastral) datés, identifiées, munies du montant de l’émolument et authentifiées par le numéro d’enregistrement dans le journal de
 la direction;
 b) des copies du fichier « état descriptif » datées.
@@ -286,11 +286,11 @@ Art. 42 Prestations cartographiques et plaques de numérotation de bâtiments
 1 La direction perçoit des émoluments dans le cadre de ses prestations cartographiques, soit pour la vente de plans officiels, de plans muraux de ville ainsi que la vente de plaques de
 numérotation des bâtiments de la Ville de Genève (émaillées) et du reste du canton (métal injecté).
 2 L'émolument s'élève à :
-– 23 F pour le plan officiel;
-– 15 F pour le plan officiel petit format;
-– 25 F pour le plan mural de ville 1/10000 e ;
-– 90 F pour les plaques de la Ville de Genève;
-– 75 F pour les plaques du reste du canton.
+– 23 francs pour le plan officiel;
+– 15 francs pour le plan officiel petit format;
+– 25 francs pour le plan mural de ville 1/10000 e ;
+– 90 francs pour les plaques de la Ville de Genève;
+– 75 pour les plaques du reste du canton.
 
 Chapitre III Cadastre des restrictions de droit public à la propriété foncière
 Art. 43 Dispositions générales
@@ -353,8 +353,8 @@ propriété foncière a été certifiée par la direction. L’extrait est authe
 3 Les extraits certifiés conformes constituent des documents officiels au sens de l'article 9 du code civil suisse, du 10 décembre 1907.
 4 Aucune certification a posteriori n’est délivrée.
 Art. 51 Emoluments
-L’extrait certifié conforme est délivré contre émolument, dont le montant est fixé par le règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle, du 22 juin
-2011.
+L’extrait certifié conforme est délivré contre émolument, dont le montant est fixé par le règlement sur le tarif des émoluments de l’office du registre foncier et de la direction de
+l’information du territoire(3), du 22 juin 2011.
 
 Art. 52 Conditions géométriques
 1 Seuls les droites et les arcs de cercle sont autorisés comme éléments géométriques linéaires.
@@ -416,7 +416,7 @@ Plan d'affectation (cantonaux/communaux)
 art. 14 et 26
 Loi fédérale sur l'aménagement du territoire
 
-Canton – DALE – Office de l'urbanisme
+Canton – DT (3) – Office de l'urbanisme
 
 Zones réservées des routes nationales
 
@@ -472,7 +472,7 @@ Cadastre des sites pollués
 art. 32c
 Loi fédérale sur la protection de l'environnement
 
-Canton – DETA – Service de géologie, sols et déchets
+Canton – DT (3) – Service de géologie, sols et déchets
 
 Cadastre des sites pollués – domaine militaire
 
@@ -502,7 +502,7 @@ art. 20
 Loi fédérale
 sur la protection des eaux
 
-Canton – DETA – Service de géologie, sols et déchets
+Canton – DT (3) – Service de géologie, sols et déchets
 
 Périmètres de protection des eaux souterraines
 
@@ -510,34 +510,34 @@ art. 21
 Loi fédérale
 sur la protection des eaux
 
-Canton – DETA – Service de géologie, sols et déchets
+Canton – DT (3) – Service de géologie, sols et déchets
 
 Limite de la forêt
 
 art. 13
 Loi fédérale sur les forêts
 
-Canton – DALE –
+Canton – DT (3) –
 
 Distance par rapport à la forêt
 
 art. 17
 Loi fédérale sur les forêts
 
-Canton – DETA –
+Canton – DT (3) –
 
 Degré de sensibilité au bruit
 
 art. 43
 Ordonnance sur la protection contre le bruit
 
-Canton – DETA – Service de l'air, du bruit et des rayonnements non
+Canton – DT (3) – Service de l'air, du bruit et des rayonnements non
 ionisants
 
 Zones réservées d'aménagement
 
 art. 13C
-Canton – DALE – Office de l'urbanisme (2)
+Canton – DT (3) – Office de l'urbanisme (2)
 Loi d'application de la loi fédérale sur l'aménagement du
 territoire
 
@@ -561,6 +561,9 @@ du sous-sol et 3D
 
 01.07.2015
 
+1. n.t. : annexe (15 e et 16e lignes)
+2. n. : annexe (18 e ligne)
+
 25.11.2015
 
 17.05.2016
@@ -569,6 +572,10 @@ du sous-sol et 3D
 
 15.12.2017
 
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1, 38/3 phr. 1, 51, annexe (1 re, 9 e , 13 e , 14 e , 15 e , 16 e , 17 e et 18e lignes))
+
+18.02.2019
+
+18.02.2019
+
 Modifications :
-1. n.t. : annexe (15 e et 16e lignes)
-2. n. : annexe (18 e ligne)
