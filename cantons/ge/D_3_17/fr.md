@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/175767/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/175768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ Art. 3 Autorités de surveillance et d’exécution
 1 Le Conseil d’Etat exerce la haute surveillance en matière fiscale.
 2 Il arrête les dispositions d’exécution propres à assurer l’application de la législation fiscale.
 Art. 4 Département et autorités subordonnées
-1 Toutes les opérations qui incombent au département des finances (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat
-chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
+1 Toutes les opérations qui incombent au département des finances et des ressources humaines (36) (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la
+direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des
 cantons et des communes, du 14 décembre 1990.
 Art. 5 Collaboration des administrations municipales
@@ -103,7 +103,7 @@ c) à la commission des allocations spéciales, à la chambre des assurances soc
 saisis;(20)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-f) au personnel de l’office du registre foncier et de la mensuration officielle (30);
+f) au personnel de l’office du registre foncier (36);
 g) au personnel de l’office cantonal de la statistique chargé de l’élaboration des statistiques cantonales en matière fiscale et en matière de revenus; (29)
 h) au Tribunal administratif de première instance (21) pour l'instruction des cas en matière fiscale dont il est saisi; (12)
 i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (22)
@@ -915,6 +915,10 @@ n.t. : 12/1k
 
 01.01.2019
 
+18.02.2019
+
+18.02.2019
+
 de la 2e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2e partie, 53 (note),
 53, 54 (note), 54)
 
@@ -922,3 +926,5 @@ a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4)
 (Arrêt de la chambre constitutionnelle
 de la Cour de justice ACST/20/2017
 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
+
+36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f)
