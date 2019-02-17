@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.04"
 title: "Règlement instituant une commission consultative de la politique d'asile"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/179736/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/179737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31855"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ j) 2 représentants des syndicats.
 Art. 4 Présidence et rattachement administratif
 1 La commission est présidée par le représentant du département de la cohésion sociale. (4)
 2 Elle est assistée par un secrétariat.
-3 Elle est rattachée administrativement à la direction générale de l'action sociale.
+3 Elle est rattachée administrativement à l’office de l’action, de l’insertion et de l’intégration sociales (6).
 Art. 5 Fonctionnement
 1 La commission se réunit à fréquence régulière, aussi souvent que l'exige l'accomplissement des tâches qui lui sont confiées, mais au minimum 2 fois par année.
 2 Chaque membre peut faire inscrire un ou plusieurs objets à l'ordre du jour moyennant annonce au président au plus tard 20 jours avant la date fixée pour la séance.
@@ -82,12 +82,14 @@ Entrée en vigueur
 25.06.2014
 25.07.2018
 15.11.2018
+18.02.2019
 
 03.09.2012
 15.05.2014
 02.07.2014
 01.08.2018
 15.11.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1b, 3/1d)
@@ -95,3 +97,4 @@ Modifications :
 3. n.t. : 3/1d
 4. n.t. : 3/1a, 3/1b, 3/1c, 4/1, 6/2, 8
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1d)
+6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
