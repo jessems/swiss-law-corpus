@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178294/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/178295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -98,7 +98,7 @@ a) 1,50 m pour les murs, palissades à partir du niveau du terrain naturel;
 b) 2 m pour les haies.
 2 Afin de ménager les vues, les clôtures visées à l’alinéa 1, lettre a, doivent être discontinues.
 Art. 11(12) Frondaisons
-Le cadre végétal existant doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature peut demander qu’il soit adapté. Les plantations nouvelles doivent
+Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature (16) peut demander qu’il soit adapté. Les plantations nouvelles doivent
 s’intégrer au site tout en ménageant les vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification de l’état extérieur des
 lieux.
 Art. 12 Morcellement
@@ -110,10 +110,10 @@ d) le calcul du rapport des surfaces.
 Art. 13(14) Dérogation
 1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11.
 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la
-commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité
+commission des monuments, de la nature et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature(16), ainsi que de la commission consultative de la diversité
 biologique.
-3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la
-direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
+3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à l’office
+cantonal de l’agriculture et de la nature(16), ainsi qu’à la commission consultative de la diversité biologique.
 Art. 14 Restrictions du droit de propriété
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une mention au registre foncier.
 Art. 15 Voies de recours
@@ -166,9 +166,11 @@ Entrée en vigueur
 
 22.09.2017
 04.09.2018
+18.02.2019
 
 18.11.2017
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
@@ -187,3 +189,4 @@ Modifications :
 n.t. : 2, 5, 6/4
 14. n.t. : 13
 15. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/4)
+16. n.t. : rectification selon 7C/1, B 2 05 (11, 13/2, 13/3)
