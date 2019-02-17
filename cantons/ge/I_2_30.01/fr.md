@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/174941/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/174942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art. 1 Autorisation
 1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de l'emploi et de la santé (11),
 soit pour lui le service de police du commerce et de lutte contre le travail au noir(10) (ci-après : service), sur la formule délivrée par ce dernier. (6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2, de la loi ne s’oppose à la vente, notamment les attestations de l’office
-des poursuites, de l’office des faillites, de la justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux services de la police.
+cantonal des poursuites(12), de l’office cantonal des faillites (12), de la Justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux services de la police.
 Art. 2 Vente d’armes et de munitions
 1 L’huissier requis de prêter son ministère pour une vente d’armes et de munitions doit en informer les services de la police et leur fournir toutes indications utiles à l’identification des
 armes.
@@ -88,8 +88,8 @@ contiennent.
 3 La communication d'extraits du procès-verbal est décidée par le service. (6)
 Art. 17 Emoluments dus à l’huissier
 1 Les émoluments maximaux dus à l’huissier pour les prestations qu’il fournit dans l’exercice de ses fonctions d’officier public sont perçus sur le produit brut et total de la vente des
-objets mis en vente par le même vendeur et sur le dixième du prix de réserve total des objets appartenant au même vendeur retirés faute d’enchères suffisantes. Ils sont calculés selon
 
+objets mis en vente par le même vendeur et sur le dixième du prix de réserve total des objets appartenant au même vendeur retirés faute d’enchères suffisantes. Ils sont calculés selon
 le barème dégressif suivant, qui est déterminé par le nombre de vendeurs regroupés dans une même vente :
 Tarif
 Tarif
@@ -102,183 +102,171 @@ n° 3
 n° 4
 + 1/10 du total des prix de réserve par vendeur pour les objets retirés
 1-20 vendeurs 21-60 vendeurs 61-100 vendeurs 101-150 vendeurs
-%
+4%
 
-%
+3,5%
 
-%
+3%
 
-%
+2%
 
-F
+0 fr.
 
-F
+1 500 fr.
 
-4
+3,8%
 
-3,5
+3,3%
 
-3
+2,8%
 
-2
+1,8%
 
-0
+1 501 fr.
 
-1 500
+3 000 fr.
 
-3,8
+3,5%
 
-3,3
+3,1%
 
-2,8
+2,5%
 
-1,8
+1,5%
 
-1 501
+3 001 fr.
 
-3 000
+5 000 fr.
 
-3,5
+3,2%
 
-3,1
+3%
 
-2,5
+2,2%
 
-1,5
+1,3%
 
-3 001
+5 001 fr.
 
-5 000
+10 000 fr.
 
-3,2
+3%
 
-3
+2,8%
 
-2,2
+2%
 
-1,3
+1,2%
 
-5 001
+10 001 fr.
 
-10 000
+20 000 fr.
 
-3
+2,7%
 
-2,8
+2,5%
 
-2
+1,8%
 
-1,2
+1,1%
 
-10 001
+20 001 fr.
 
-20 000
+40 000 fr.
 
-2,7
+2,3%
 
-2,5
+2,3%
 
-1,8
+1,6%
 
-1,1
+1%
 
-20 001
+40 001 fr.
 
-40 000
+70 000 fr.
 
-2,3
+2%
 
-2,3
+2%
 
-1,6
+1,4%
 
-1
+0,9%
 
-40 001
+70 001 fr.
 
-70 000
+100 000 fr.
 
-2
+1,8%
 
-2
+1,8%
 
-1,4
+1,2%
 
-0,9
+0,8%
 
-70 001
+100 001 fr.
 
-100 000
+150 000 fr.
 
-1,8
+1,5%
 
-1,8
+1,5%
 
-1,2
+1%
 
-0,8
+0,7%
 
-100 001
+150 001 fr.
 
-150 000
+200 000 fr.
 
-1,5
+1,3%
 
-1,5
+1,3%
 
-1
+0,9%
 
-0,7
+0,6%
 
-150 001
+200 001 fr.
 
-200 000
+300 000 fr.
 
-1,3
+1,1%
 
-1,3
+1%
 
-0,9
+0,7%
 
-0,6
+0,5%
 
-200 001
+300 001 fr.
 
-300 000
+500 000 fr.
 
-1,1
+1%
 
-1
+0,6%
 
-0,7
+0,5%
 
-0,5
+0,4%
 
-300 001
+500 001 fr.
 
-500 000
+1 000 000 fr.
 
-1
+0,5%
 
-0,6
+0,4%
 
-0,5
+0,3%
 
-0,4
+0,3%
 
-500 001
-
-1 000 000
-
-0,5
-
-0,4
-
-0,3
-
-0,3
-
-au-dessus de 1 000 000
+au-dessus de 1 000 000 fr.
 
 Tarif
 Tarif
@@ -289,153 +277,143 @@ n° 6
 n° 7
 + 1/10 du total des prix de réserve par vendeur pour les objets retirés
 151-250 vendeurs 251-400 vendeurs plus de 400 vendeurs
-%
+1,5%
 
-%
+1,3%
 
-%
+1,1%
 
-F
+0 fr.
 
-F
+1 500 fr.
 
-1,5
+1,3%
 
-1,3
+1,2%
 
-1,1
+1%
 
-0
+1 501 fr.
 
-1 500
+3 000 fr.
 
-1,3
+1,1%
 
-1,2
+1%
 
-1
+0,85%
 
-1 501
+3 001 fr.
 
-3 000
+5 000 fr.
 
-1,1
+1%
 
-1
+0,8%
 
-0,85
+0,7%
 
-3 001
+5 001 fr.
 
-5 000
+10 000 fr.
 
-1
+0,9%
 
-0,8
+0,7%
 
-0,7
+0,6%
 
-5 001
+10 001 fr.
 
-10 000
+20 000 fr.
 
-0,9
+0,8%
 
-0,7
+0,6%
 
-0,6
+0,5%
 
-10 001
+20 001 fr.
 
-20 000
+40 000 fr.
 
-0,8
+0,7%
 
-0,6
+0,5%
 
-0,5
+0,4%
 
-20 001
+40 001 fr.
 
-40 000
+70 000 fr.
 
-0,7
+0,65%
 
-0,5
+0,45%
 
-0,4
+0,37%
 
-40 001
+70 001 fr.
 
-70 000
+100 000 fr.
 
-0,65
+0,6%
 
-0,45
+0,4%
 
-0,37
+0,35%
 
-70 001
+100 001 fr.
 
-100 000
+150 000 fr.
 
-0,6
+0,5%
 
-0,4
+0,35%
 
-0,35
+0,32%
 
-100 001
+150 001 fr.
 
-150 000
+200 000 fr.
 
-0,5
+0,4%
 
-0,35
+0,3%
 
-0,32
+0,3%
 
-150 001
+200 001 fr.
 
-200 000
+300 000 fr.
 
-0,4
+0,35%
 
-0,3
+0,28%
 
-0,3
+0,25%
 
-200 001
+300 001 fr.
 
-300 000
+500 000 fr.
 
-0,35
+0,3%
 
-0,28
+0,24%
 
-0,25
+0,2%
 
-300 001
+500 001 fr.
 
-500 000
+1 000 000 fr.
 
-0,3
+0,2%
 
-0,24
+0,2%
 
-0,2
+0,18%
 
-500 001
-
-1 000 000
-
-0,2
-
-0,2
-
-0,18
-
-au-dessus de 1 000 000
+au-dessus de 1 000 000 fr.
 
 2 L’huissier peut exiger le versement d’un acompte avant la vente.
 3 L’exécution d’ordres d’achat ne donne pas droit à perception d’un émolument.
@@ -456,10 +434,10 @@ ou enfants adoptifs;(4)
 b) familiers de l’huissier ou du crieur, ceux qui font ménage commun avec eux;
 c) associés de l’huissier, les personnes qui, exerçant elles-mêmes les fonctions d’huissier, travaillent en collaboration régulière avec l’huissier et partagent ses locaux;
 d) auxiliaires de l’huissier, les personnes qui assistent l’huissier dans l’exercice de ses fonctions.
-
 Art. 21 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur la profession de crieur, du 15 mars 1949;
+
 b) les articles 19, 23 et 26 du règlement fixant le tarif des émoluments et dépens des avocats et huissiers en matière civile, du 8 juin 1971;
 c) l’article 2 du règlement autorisant le département de justice et police à percevoir des émoluments administratifs lors de la délivrance d’autorisations de commerce, du 5 février
 1949;
@@ -494,6 +472,7 @@ Entrée en vigueur
 15.05.2014
 01.01.2017
 04.09.2018
+18.02.2019
 
 13.12.1984
 01.01.1994
@@ -506,6 +485,7 @@ Entrée en vigueur
 15.05.2014
 01.01.2017
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 17/5
@@ -519,3 +499,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+12. n.t. : rectification selon 7C/1, B 2 05 (1/2)
