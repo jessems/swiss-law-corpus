@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/176341/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/190310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ C 1 20.01
 
 Tableau historique
 du 2 mai 2012
-(Entrée en vigueur : 1 er juin 2012)
+(Entrée en vigueur : 1er juin 2012)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les bourses et prêts d'études, du 17 décembre 2009 (ci-après : la loi), en particulier son article 30,
@@ -88,11 +88,11 @@ classes préparatoires qui lui sont rattachées comprises, quel que soit le lieu
 3 Si les frais de formation dans un établissement de formation non universitaire en Suisse sont supérieurs de 500 francs par année de formation aux montants forfaitaires indiqués à
 l'alinéa 1, la partie non couverte par la bourse peut être prise en considération dans le cas de l’octroi d'un prêt jusqu'à concurrence du montant maximum d'une bourse d'études.
 Art. 14 Modifications relatives aux données personnelles
+
 1 Sont considérés comme données personnelles nouvelles dont la déclaration est obligatoire au sens de l'article 21 de la loi :
 a) l'interruption ou la cessation de la formation;
 b) le changement d'état civil;
 c) la modification de la situation financière prise en considération lors de l'octroi de l'aide financière.
-
 2 L'article 27 de la loi est applicable en cas de non-déclaration d'un fait nouveau.
 3 A la demande de la personne en formation, de ses parents ou de tiers légalement tenus au financement, le droit à une aide financière est revu lorsque :
 a) les revenus diminuent de plus de 20%;
@@ -152,7 +152,7 @@ g) la personne représentant l'Union des associations patronales genevoises;
 h) la personne représentant la Communauté genevoise d'action syndicale;
 i) la personne représentant l'Association genevoise des écoles privées;
 j) la personne représentant la direction de l'Hospice général;
-k) la personne représentant la direction générale de l'action sociale.
+k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales (4).
 3 Le directeur ou la directrice du service participe, avec voix consultative, aux travaux de la commission.
 Art. 23(1) Organisation et rémunération
 1 Sur convocation de la présidence, la commission se réunit au moins 2 fois par année.
@@ -184,12 +184,15 @@ Entrée en vigueur
 15.01.2014
 16.12.2015
 25.07.2018
+18.02.2019
 
 22.01.2014
 19.12.2015
 01.08.2018
+18.02.2019
 
 Modifications :
 1. n. : (d. : chap. V >> chap. VI) chap. V, ( d. : 20 >> 24) 20, ( d. : 21 >> 25) 21, 22, 23
 2. n.t. : 22/1
 3. n.t. : 22/2a, 22/2c
+4. n.t. : rectification selon 7C/1, B 2 05 (22/2k)
