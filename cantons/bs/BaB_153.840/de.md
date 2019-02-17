@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.840"
 title: "Gebührenreglement der Zentralen Dienste"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/4429/show_as_json"
+version: "2019-02-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/4616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5088"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.840
 
 Gebührenreglement der Zentralen Dienste
 
-Vom 4. Februar 2014 (Stand 1. Juli 2018)
+Vom 4. Februar 2014 (Stand 18. Februar 2019)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -38,14 +38,15 @@ beschliesst:
 - a) für die Entlassung aus dem Gemeindebürgerrecht
 - b) bei gleichzeitiger Entlassung aus dem Schweizer Bürgerrecht
 
-###### § 3 Sprachnachweis
+###### § 3 Sprachnachweis fide \*
 
-<sup>1</sup> Im Zusammenhang mit dem gemäss § 14a Verordnung zum Bürgerrechtsgesetz (BüRV) zu erbringenden Sprachnachweis erheben die Zentralen Dienste eine Gebühr für
+<sup>1</sup> Die Zentralen Dienste führen den Sprachnachweis fide durch. Für diesen Sprachnachweis werden folgende Teilnahmegebühren erhoben: \*
 
-- a) den Sprachtest
-- b) die Bearbeitung eines Gesuchs für die vollständige/teilweise Befreiung vom Sprachtest
+- a) \* Teilnahmegebühr beide Teile
+- b) \* Teilnahmegebühr Sprechen und Verstehen
+- c) \* Teilnahmegebühr Lesen und Schreiben
 
-<sup>2</sup> Bei einer teilweisen Befreiung vom Sprachtest reduziert sich die Sprachtestgebühr um die Hälfte.
+<sup>2</sup> Bei Rückzug der Anmeldung bis zwei Wochen vor dem Durchführungstermin wird eine Bearbeitungsgebühr von CHF 30 erhoben. Bei späterem Rückzug der Anmeldung oder bei Nichterscheinen zum Durchführungstermin erfolgt keine Rückerstattung der Teilnahmegebühren. \*
 
 ###### § 3a \* Kurse
 
@@ -63,7 +64,7 @@ beschliesst:
 
 ###### § 4 Vorauszahlungspflicht
 
-<sup>1</sup> Die in diesem Reglement genannten Gebühren für die ordentliche Einbürgerung und den Sprachnachweis sind im Voraus zu bezahlen.
+<sup>1</sup> Die in diesem Reglement genannten Gebühren für die ordentliche Einbürgerung und den Sprachnachweis fide sind im Voraus zu bezahlen. \*
 
 ###### § 5 Weitere Gebühren
 
@@ -112,13 +113,27 @@ KB 24.04.2014
 |---|---|---|---|---|
 | 04.02.2014 | 25.04.2014 | Erlass | Erstfassung | KB 24.04.2014 |
 | 19.12.2017 | 01.07.2018 | § 3a | eingefügt | KB 09.05.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 | Titel geändert | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 Abs. 1 | geändert | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 Abs. 1, lit. a) | geändert | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 Abs. 1, lit. b) | geändert | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 Abs. 1, lit. c) | eingefügt | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 3 Abs. 2 | geändert | KB 13.02.2018 |
+| 05.02.2019 | 18.02.2019 | § 4 Abs. 1 | geändert | KB 13.02.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.02.2014 | 25.04.2014 | Erstfassung | KB 24.04.2014 |
+| § 3 | 05.02.2019 | 18.02.2019 | Titel geändert | KB 13.02.2018 |
+| § 3 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 3 Abs. 1, lit. a) | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 3 Abs. 1, lit. b) | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 3 Abs. 1, lit. c) | 05.02.2019 | 18.02.2019 | eingefügt | KB 13.02.2018 |
+| § 3 Abs. 2 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 | § 3a | 19.12.2017 | 01.07.2018 | eingefügt | KB 09.05.2018 |
+| § 4 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 
 [^1]: SG 121.100.
 [^2]: SG 153.800.
