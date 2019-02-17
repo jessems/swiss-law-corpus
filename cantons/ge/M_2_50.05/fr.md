@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2016-10-19"
-source: "https://www.lexfind.ch/tolv/179474/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/179475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -32,27 +32,27 @@ Art. 2 Champ d'application
 1 Le présent règlement s'applique à toute production issue de vignes à vocation vinicole situées sur le territoire du canton et recensées dans le cadastre viticole.
 2 Sous réserve du titre II, la récolte des exploitants possédant moins de 200 m 2 , destinée à leur consommation personnelle, n'est pas soumise au présent règlement.
 Art. 3 Autorités compétentes
-1 Le département chargé de l'agriculture (ci-après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est chargé de
+1 Le département chargé de l'agriculture (ci-après : département), soit pour lui l’office cantonal de l'agriculture et de la nature (8) (ci-après : l’office cantonal (8)), est chargé de
 l'application du présent règlement, sous réserve des compétences du département chargé du service de la consommation et des affaires vétérinaires.(5)
 2 Les autorités cantonales compétentes peuvent, le cas échéant, collaborer avec le contrôle suisse du commerce des vins (CSCV) et d'autres organismes.
 Art. 4 Interprofession
 1 (6)
 2 L’Interprofession du vignoble et des vins de Genève (ci-après : l'Interprofession) est consultée pour donner des avis et peut formuler des propositions sur toutes les questions
 relatives à la viti-viniculture, ainsi que sur tous les projets de modification de la législation et de la réglementation en la matière.(6)
-3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant de la direction générale assiste à ses travaux et tient un procès-verbal de ses séances. En fonction
-des objets traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels
-sont habilités également à assister aux séances.
+3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant de l’office cantonal (8) assiste à ses travaux et tient un procès-verbal de ses séances. En fonction des
+objets traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels sont
+habilités également à assister aux séances.
 Art. 5 Commission consultative d'experts du cadastre viticole
 1 La commission consultative d'experts du cadastre viticole (ci-après : la commission du cadastre) est composée de :
 a) 5 viticulteurs répartis par région, soit 2 dont l'exploitation se situe sur la rive droite, 1 dans la région Arve-Lac et 2 dans la région Arve-Rhône;
-b) 1 représentant de la direction générale qui la préside;
+b) 1 représentant de l’office cantonal (8) qui la préside;
 c) 1 représentant de l’office de l’urbanisme (3).
 2 (5)
 3 La commission du cadastre préavise :
 a) les requêtes relatives aux nouvelles plantations et celles visant à modifier le cadastre viticole;
 b) les dossiers portant sur l'introduction d'une parcelle dans la zone viticole protégée;
 c) les plans de délimitation des périmètres AOC Premier cru et ceux donnant droit à une mention régionale.
-4 La direction générale tient un procès-verbal de ses séances.
+4 L’office cantonal(8) tient un procès-verbal de ses séances.
 5 Les membres de la commission du cadastre sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 6 Commission de dégustation des AOC
 1 La commission de dégustation des AOC (ci-après : la commission AOC) est composée de 9 membres et 9 suppléants, répartis de la manière suivante :
@@ -63,11 +63,11 @@ d) 1 représentant des milieux de la restauration;
 e) 1 personne choisie en fonction de ses connaissances en la matière.
 2 La commission AOC est compétente pour procéder à l'analyse et à la dégustation des vins destinés à être commercialisés avec la mention AOC. Elle procède également à la
 dégustation prévue dans le cadre du blocage-financement.
-3 Les membres de la commission AOC doivent disposer des connaissances nécessaires en la matière; la direction générale peut à cet effet organiser des cours de perfectionnement.
+3 Les membres de la commission AOC doivent disposer des connaissances nécessaires en la matière; l’office cantonal (8) peut à cet effet organiser des cours de perfectionnement.
 4 Les membres de la commission AOC sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 7 Commission de dégustation chargée de procéder à la contre-expertise
 1 La commission de dégustation chargée de procéder à la contre-expertise (ci‑après : la commission de contre-expertise) est composée :
-a) d'un représentant de la direction générale qui la préside;
+a) d'un représentant de l’office cantonal (8)qui la préside;
 b) d'un représentant de l'Union suisse des œnologues;
 c) d'un représentant de l'Ecole d'ingénieurs de Changins ou de la Station fédérale Agroscope Changins-Wädenswil (ACW);
 d) d'un représentant des négociants en vins;
@@ -97,7 +97,7 @@ Art. 10 Registre des vignes
 1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution, sises sur le territoire du canton de Genève et sur les
 
 parcelles en France pouvant prétendre à l'AOC Genève. Il est mis à jour annuellement. (2)
-2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
+2 A cette fin, chaque exploitant doit fournir à l’office cantonal (8), sur une formule ad hoc, les données suivantes :
 a) son nom et celui du propriétaire foncier;
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
@@ -107,9 +107,8 @@ f) le cépage;
 g) à des fins statistiques et techniques, le porte-greffe, le clone du cépage ainsi que celui du porte-greffe, le système de culture, le mode d'entretien du sol et d'autres informations
 diverses telles que les remaniements ou drainages effectués peuvent être demandés.
 3 Ces données doivent être communiquées au plus tard le 31 mars de chaque année. Passé ce délai, les déclarations ne sont plus prises en considération.
-4 La direction générale peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis et solliciter, à cet effet, toute pièce justificative. Les contrôles physiques sur
-le territoire français sont effectués sur mandat de la direction générale par un organisme de contrôle français agréé par les autorités françaises. L’organisme fait rapport à la direction
-générale. (2)
+4 L’office cantonal(8) peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis et solliciter, à cet effet, toute pièce justificative. Les contrôles physiques sur le
+territoire français sont effectués sur mandat de l’office cantonal(8) par un organisme de contrôle français agréé par les autorités françaises. L’organisme fait rapport à l’office cantonal (8).
 Art. 11 Production issue des vignes
 Toute production vinicole doit être issue exclusivement de vignes destinées à cette affectation, selon le cadastre viticole. Une valorisation des produits issus de ces vignes sous forme
 non alcoolique est également admise.
@@ -120,17 +119,17 @@ conformément aux critères fédéraux.
 affecté à une autre culture. Le terrain considéré doit néanmoins présenter des aptitudes à produire du raisin de qualité.
 3 Lors de l'examen des demandes, les critères relatifs à la protection de la nature, des sites et de l'environnement doivent également être examinés.
 Art. 13 Procédure d'autorisation pour les nouvelles plantations
-1 La requête en matière de nouvelles plantations doit être adressée à la direction générale, par le propriétaire ou l'exploitant avec l'accord du propriétaire, sur le formulaire ad hoc, au
-plus tard le 31 juillet de l'année précédant la plantation projetée.
+1 La requête en matière de nouvelles plantations doit être adressée à l’office cantonal (8), par le propriétaire ou l'exploitant avec l'accord du propriétaire, sur le formulaire ad hoc, au plus
+tard le 31 juillet de l'année précédant la plantation projetée.
 2 Elle doit préciser notamment la variété du cépage et être accompagnée, en deux exemplaires :
 a) d'un plan de situation de la parcelle (échelle 1/5 000 e ou 1/2 500e );
 b) d'un plan cadastral récent (échelle 1/1 000 e ).
 3 Le périmètre de la plantation projetée doit être clairement et précisément délimité sur l'ensemble des plans.
-4 L'autorisation est délivrée par la direction générale conformément à l'article 12 de la loi. Sa décision mentionne la zone dans laquelle est incorporée la nouvelle plantation.
+4 L'autorisation est délivrée par l’office cantonal (8) conformément à l'article 12 de la loi. Sa décision mentionne la zone dans laquelle est incorporée la nouvelle plantation.
 Art. 14 Procédure de notification
 1 Toute plantation non soumise à autorisation, soit exclusivement les vignes destinées à produire du raisin à des fins vinicoles pour la consommation personnelle, sur des surfaces de
-200 m 2 au maximum, doit être notifiée à la direction générale au plus tard 30 jours avant le début de la plantation.
-2 Les intéressés doivent fournir à la direction générale les documents visés à l'article 13, alinéa 2, en un exemplaire.
+200 m 2 au maximum, doit être notifiée à l’office cantonal (8) au plus tard 30 jours avant le début de la plantation.
+2 Les intéressés doivent fournir à l’office cantonal (8) les documents visés à l'article 13, alinéa 2, en un exemplaire.
 3 Seules les personnes ne possédant ou n'exploitant aucune vigne à destination vinicole peuvent prétendre à disposer d'une vigne de 200 m 2 au maximum pour leur consommation
 personnelle.
 Art. 15 Nouvelles plantations en zone non viticole
@@ -152,29 +151,29 @@ Afin d'éviter tout risque d'extension des maladies du bois (esca et eutypiose),
 sans délai. Les tas de souches de vignes existants doivent être brûlés ou mis à l'abri de la pluie.
 Art. 20 Dégénérescence infectieuse et jaunisses
 1 Tout exploitant est tenu d'inspecter à intervalles réguliers les vignes qu'il cultive afin de dépister toute dégénérescence infectieuse et jaunisses (bois noir et flavescence dorée).
-2 Les cas de maladie doivent être annoncés immédiatement à la direction générale.
+2 Les cas de maladie doivent être annoncés immédiatement à l’office cantonal (8).
 3 Il est interdit d'utiliser, de vendre ou de donner à des tiers des porte-greffes, boutures ou greffons issus de vignes infectées ou suspectes d'infection.
 4 Les ceps, boutures, porte-greffes et greffons infectés doivent être détruits sans délai par le feu.
 Art. 21 Vignes non entretenues ou laissées à l'abandon
 Les vignes non entretenues ou laissées à l'abandon doivent être mises en fermage ou, sinon, arrachées par l'exploitant ou à défaut par le propriétaire, avant qu'elles ne portent préjudice
 aux parcelles voisines.
 Art. 22 Mesures
-La direction générale peut ordonner l'exécution des mesures décrites aux articles 19, 20 et 21 ou faire procéder à ces dernières aux frais du responsable.
+L’office cantonal (8) peut ordonner l'exécution des mesures décrites aux articles 19, 20 et 21 ou faire procéder à ces dernières aux frais du responsable.
 Art. 23 Traçabilité du matériel végétal
 1 Toute acquisition de matériel végétal doit être accompagnée du passeport phytosanitaire. L'exploitant doit conserver le passeport phytosanitaire pendant 10 ans au moins.
-2 Tout viticulteur doit être en mesure de démontrer à la direction générale l'origine du matériel végétal planté sur son domaine et fournir tout document attestant de l'authenticité de la
-variété du cépage et du porte-greffe, du nom du fournisseur et des quantités concernées. Pour toute marchandise importée de l'étranger, il est tenu de présenter, sur demande de la
-direction générale, les pièces d'accompagnement exigées par la Confédération lors de l'entrée en Suisse.
+2 Tout viticulteur doit être en mesure de démontrer à la l’office cantonal (8) l'origine du matériel végétal planté sur son domaine et fournir tout document attestant de l'authenticité de la
+variété du cépage et du porte-greffe, du nom du fournisseur et des quantités concernées. Pour toute marchandise importée de l'étranger, il est tenu de présenter, sur demande de
+l’office cantonal(8), les pièces d'accompagnement exigées par la Confédération lors de l'entrée en Suisse.
 3 Tout pépiniériste a l'obligation de tenir un livre de contrôle des pépinières et des ventes, avec indication des porte-greffes, du genre de greffon (cépage et variété) et de leur origine,
-ainsi que du nom du client et de la quantité vendue. La direction générale peut en tout temps procéder aux contrôles utiles, soit dans les livres, soit dans les pépinières.
-4 Toute plantation avec du matériel végétal importé doit être annoncée à la direction générale au plus tard le 30 juin qui suit la plantation.
+ainsi que du nom du client et de la quantité vendue. L’office cantonal(8) peut en tout temps procéder aux contrôles utiles, soit dans les livres, soit dans les pépinières.
+4 Toute plantation avec du matériel végétal importé doit être annoncée à l’office cantonal (8) au plus tard le 30 juin qui suit la plantation.
 Art. 24 Mise à ban – Interdiction de pénétrer dans les vignes
 1 La période de mise à ban des vignes est déterminée d'après la maturité du raisin. Elle prend fin à l'achèvement des vendanges.
 2 L'arrêté de mise à ban est publié dans la Feuille d'avis officielle et fait l'objet d'affichage dans les communes.
 3 Des panneaux d'information sont placés par les communes sur les principaux accès aux vignes.
 4 Durant la période de mise à ban, l'accès aux vignes est interdit sans autorisation écrite de l'exploitant.
-5 La surveillance est assurée par les agents de la direction générale; le concours des agents de la police municipale, ainsi que celui des gardes auxiliaires des communes, peut
-également être requis.(5)
+5 La surveillance est assurée par les agents de l’office cantonal (8); le concours des agents de la police municipale, ainsi que celui des gardes auxiliaires des communes, peut également
+être requis.(5)
 
 Titre III Appellations et désignations des vins
 
@@ -225,12 +224,11 @@ L'indication « appellation d'origine contrôlée premier cru » ou « appellati
 Art. 32(7) Cépages autorisés
 Seuls sont admis en AOC les cépages figurant en annexe du présent règlement.
 Art. 33 Cépages à l'essai
-1 L'introduction de toute nouvelle variété de cépage en AOC doit faire l'objet d'une requête auprès de la direction générale, qui conclut à cet effet une convention d'essai avec
-l'exploitant.
-2 La durée de l'essai est de 10 ans au maximum. Au terme de cette échéance, une prolongation de l'essai pour une durée de 5 ans peut être admise si la direction générale estime que
+1 L'introduction de toute nouvelle variété de cépage en AOC doit faire l'objet d'une requête auprès de l’office cantonal (8), qui conclut à cet effet une convention d'essai avec l'exploitant.
+2 La durée de l'essai est de 10 ans au maximum. Au terme de cette échéance, une prolongation de l'essai pour une durée de 5 ans peut être admise si l’office cantonal (8) estime que
 cette période supplémentaire est nécessaire pour l'évaluation des résultats de cet essai.
 3 Pendant la durée de l'essai, la nouvelle variété de cépage peut prétendre exclusivement à l'AOC Genève.
-4 En fonction de l'aptitude de la nouvelle variété à produire des vins de qualité, le requérant peut solliciter auprès de la direction générale l'introduction de cette nouvelle variété dans la
+4 En fonction de l'aptitude de la nouvelle variété à produire des vins de qualité, le requérant peut solliciter auprès de l’office cantonal (8) l'introduction de cette nouvelle variété dans la
 liste cantonale des cépages autorisés en AOC.
 Art. 34 Méthodes de culture autorisées
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
@@ -255,8 +253,8 @@ Art. 36D(7) Enrichissement
 nouveau encore en fermentation ou du vin :
 a) pour le vin blanc, jusqu'à 14,5% vol.;
 b) pour le vin rouge et le vin rosé, jusqu'à 15% vol.
-
 2 Dans tous les cas, l'augmentation du titre alcoométrique volumique naturel ne peut dépasser 2,5% vol.
+
 Art. 36E (7) Edulcoration
 L'édulcoration à l'aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou de tout autre produit similaire est interdite pour les vins tranquilles AOC.
 Art. 36F(7) Morceaux de bois de chêne
@@ -275,7 +273,7 @@ Les vins destinés à être mis au bénéfice d'une appellation d'origine contr�
 Art. 38 Commission de dégustation des AOC
 1 La commission AOC est compétente pour procéder à la dégustation des vins.
 2 Elle s'organise librement, désigne son président conformément à l’article 6 et son secrétariat.
-3 Elle tient un procès-verbal de ses séances, qui est transmis, dans les 15 jours, au service de la consommation et des affaires vétérinaires et à la direction générale.
+3 Elle tient un procès-verbal de ses séances, qui est transmis, dans les 15 jours, au service de la consommation et des affaires vétérinaires et à l’office cantonal (8).
 4 Elle peut procéder à une analyse chimique des vins pour étayer les conclusions issues de la dégustation.
 Art. 39 Echantillons
 1 La commission AOC sélectionne et déguste annuellement au minimum 80 vins.
@@ -304,8 +302,8 @@ La commission AOC informe chaque encaveur du résultat de la dégustation, au pl
 Art. 44(7)
 Art. 45 Contre-expertise
 1 L'encaveur qui demande une contre-expertise doit solliciter cette dernière dans les 15 jours après réception des résultats des dégustations.
-2 La direction générale procède à l'analyse du vin et consulte la commission de contre-expertise. Sur la base des résultats obtenus, elle rend sa décision, qui est définitive, et la notifie à
-l'encaveur, qui prend cas échéant les mesures nécessaires. Elle la communique également pour information à la commission AOC et au service de la consommation et des affaires
+2 L’office cantonal(8) procède à l'analyse du vin et consulte la commission de contre-expertise. Sur la base des résultats obtenus, il rend sa décision, qui est définitive, et la notifie à
+l'encaveur, qui prend cas échéant les mesures nécessaires. Il la communique également pour information à la commission AOC et au service de la consommation et des affaires
 vétérinaires, qui s'assure du respect des mesures imposées.
 
 Section 4(7) Dénominations spécifiques réservées aux AOC
@@ -332,10 +330,10 @@ L'indication « vin doux naturel » n'est autorisée que pour les vins répondan
 
 Chapitre III AOC Premier cru
 Art. 51 Aire géographique de production
-L'aire géographique des AOC Premier cru est délimitée par des plans approuvés par le département et conservés par la direction générale.
+L'aire géographique des AOC Premier cru est délimitée par des plans approuvés par le département et conservés par l’office cantonal (8).
 
 Art. 52 Procédure
-1 Les exploitants souhaitant inscrire une parcelle dans le cadastre des AOC Premier cru doivent formuler une demande auprès de la direction générale, accompagnée d'un projet de
+1 Les exploitants souhaitant inscrire une parcelle dans le cadastre des AOC Premier cru doivent formuler une demande auprès de l’office cantonal (8), accompagnée d'un projet de
 périmètre et d'une proposition d'appellation.
 2 Les plans, après avoir été soumis à la commission du cadastre pour préavis, sont mis à l'enquête publique pendant 30 jours, par publication dans la Feuille d'avis officielle.
 3 A la fin de l'enquête publique, le département, après avoir traité les oppositions et obtenu le préavis de la commission du cadastre sur ces dernières, approuve le périmètre.
@@ -391,9 +389,10 @@ b) cépages rouges
 
 Art. 55 Normes de limitation de la production
 Le rendement autorisé est limité à :
-a) chasselas et riesling-sylvaner 80 hl/hectare
+a) chasselas et riesling-sylvaner
 b) autres cépages
 
+80 hl/hectare
 70 hl/hectare
 
 Art. 56 Elaboration et conditionnement
@@ -407,7 +406,7 @@ L'aire géographique de l'AOC Genève comprend :
 a) la totalité du territoire du canton de Genève;
 b) la totalité des communes françaises de Challex et Ferney-Voltaire;
 c) les parties des communes françaises d'Ornex, Chens-sur-Léman, Veigy-Foncenex, Saint-Julien-en-Genevois et Viry, conformément au plan adopté par le Conseil d'Etat et
-conservé par la direction générale.
+conservé par l’office cantonal(8).
 Art. 57A(2) Zone de production du raisin
 La zone de production pouvant prétendre à l'AOC Genève comprend :
 a) sur le territoire genevois : les surfaces faisant partie du cadastre viticole au sens de l'article 61 de la loi fédérale sur l'agriculture, du 29 avril 1998, et dont la production est
@@ -425,7 +424,7 @@ de la production. Le droit de coupage demeure réservé.
 Art. 59 Mention régionale
 1 Les exploitants d'une même région, formée d'une ou plusieurs communes genevoises, peuvent s'entendre pour délimiter, sur des plans, des périmètres donnant droit à une mention
 régionale ou communale pouvant être indiquée sur l'étiquette d'un vin AOC Genève. Cette mention doit être distincte du nom de l'appellation.(2)
-2 Les plans sont établis par la direction générale à la demande des exploitants. La procédure stipulée à l'article 52 s'applique par analogie.
+2 Les plans sont établis par l’office cantonal (8) à la demande des exploitants. La procédure stipulée à l'article 52 s'applique par analogie.
 3 Les périmètres prévus ne peuvent, ni entièrement ni partiellement, se superposer.
 4 Les vins issus de raisins provenant de régions limitrophes peuvent porter le nom de la région d'où provient au moins 85% de la production. Le droit de coupage demeure réservé.
 5 Toute mention du nom d'une région française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
@@ -435,7 +434,6 @@ Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
 % Brix ° Oechslé
 1° vins tranquilles
-
 a) chasselas
 
 15,2%
@@ -544,22 +542,21 @@ Art. 67 Livre de cave
 
 Chapitre II Droits de production
 Art. 68 Droits de production
-1 La direction générale transmet chaque année à l'exploitant :
+1 L’office cantonal(8) transmet chaque année à l'exploitant :
 a) une copie de son registre des vignes, au plus tard le 31 mai;
 b) ses droits potentiels de production, par classe, par appellation et par cépage, au plus tard le 31 juillet.
 2 Les attestations de droits de production sont délivrées sur la base des indications figurant dans le registre des vignes pour les parcelles destinées à la production vinicole. Elles
 précisent notamment la production maximale autorisée et la teneur naturelle en sucre exigée.
 3 La production à destination non vinicole n'est pas limitée. Elle ne peut en aucun cas être utilisée directement ou indirectement à des fins œnologiques, ni être ajoutée à la production
-maximale autorisée. Les droits de production correspondants doivent être renvoyés par l'exploitant à la direction générale, accompagnés d'une déclaration de récolte en kilogrammes,
-au plus tard le 10 novembre.
+maximale autorisée. Les droits de production correspondants doivent être renvoyés par l'exploitant à l’office cantonal(8), accompagnés d'une déclaration de récolte en kilogrammes, au
+plus tard le 10 novembre.
 Art. 69 Division des droits de production
-1 La division des droits de production doit être demandée à la direction générale par l'exploitant, s'il entend, pour une même attestation, soit utiliser plus d'une appellation ou
-désignation, soit livrer du raisin auprès de plusieurs encaveurs.
+1 La division des droits de production doit être demandée à l’office cantonal (8) par l'exploitant, s'il entend, pour une même attestation, soit utiliser plus d'une appellation ou désignation,
+soit livrer du raisin auprès de plusieurs encaveurs.
 2 La division est possible pendant toute la durée des vendanges, mais en aucun cas au-delà de la date de remise de la déclaration d'encavage (10 novembre).
 Art. 70 Dépôt des droits de production
 1 Aucune livraison de vendange ne peut être faite sans le dépôt préalable, auprès de l'encaveur, de l'attestation du droit de production correspondant au lot de vendange. Cette
 disposition est également applicable aux vendanges livrées en dehors du canton.
-
 2 Lors de la livraison de la vendange, l'exploitant doit indiquer, sur chaque attestation de droits de production, l'appellation ou la désignation souhaitée; un seul choix est admis par droit
 de production.
 
@@ -609,31 +606,31 @@ d) le pourcent Brix ou le degré Oechslé moyen;
 e) la quantité en litres de vin clair, chaptalisation non comprise et avant toute forme de concentration;
 f) la liste des numéros d'attestation des droits de production;
 g) le lieu où se trouve le vin et le propriétaire de ce dernier.
-3 L'original de la déclaration signé par l'encaveur est remis à la direction générale dès la fin des vendanges, mais au plus tard le 10 novembre. L'encaveur doit conserver, pendant une
+3 L'original de la déclaration signé par l'encaveur est remis à l’office cantonal (8) dès la fin des vendanges, mais au plus tard le 10 novembre. L'encaveur doit conserver, pendant une
 durée de 10 ans, tous les documents afférents à la déclaration, en particulier les attestations de droits de production, les bulletins de contrôle, les bulletins de livraison de moûts et de
 vins en vrac, les justificatifs d'achat et le livre de cave.
 4 Lors de toute transaction commerciale, l'encaveur garantit l'origine et l'appellation du produit.
 Art. 76 Surveillance
-1 La direction générale effectue, par sondage, le contrôle des déclarations d'encavage.
+1 L’office cantonal(8) effectue, par sondage, le contrôle des déclarations d'encavage.
 2 Le service de la consommation et des affaires vétérinaires exerce la surveillance du contrôle des vins et des caves ainsi que des mouvements y afférents.
 3 Aux fins de surveillance, les autorités compétentes ont libre accès à tous les locaux des encaveurs et à l'ensemble de leurs documents.
 4 Les frais des contrôles équivalents au sens de l'article 36, alinéa 2, de l'ordonnance sur le vin, exécutés par l'organe de contrôle cantonal, sont à la charge des assujettis. (7)
 
 Titre V Analyses de vins et expertises viticoles
 Art. 77(7) Compétence
-La direction générale est habilitée à procéder à des analyses de vins ainsi qu'à des expertises viticoles.
+L’office cantonal (8) est habilité à procéder à des analyses de vins ainsi qu'à des expertises viticoles.
 Art. 78 Analyses de vin
-1 Le laboratoire d'œnologie de la direction générale procède soit à un programme d'analyses organoleptiques et chimiques complet, qui donne droit à des conseils relatifs à la
-vinification dès la vendange et jusqu'à la mise en bouteille, soit à un programme d'analyses partiel qui donne droit uniquement à des analyses chimiques. Des analyses
-complémentaires peuvent également être demandées.(7)
+1 Le laboratoire d'œnologie de l’office cantonal (8) procède soit à un programme d'analyses organoleptiques et chimiques complet, qui donne droit à des conseils relatifs à la vinification
+dès la vendange et jusqu'à la mise en bouteille, soit à un programme d'analyses partiel qui donne droit uniquement à des analyses chimiques. Des analyses complémentaires peuvent
+également être demandées.(7)
 2 Le type de programme est défini par le requérant au début de la campagne.
 3 La campagne débute le 1 er septembre et s'achève le 31 août.
-4 Il appartient à toute personne intéressée de transmettre des échantillons à la direction générale et de lui signaler tout fait et constatation pouvant provoquer son intervention.
+4 Il appartient à toute personne intéressée de transmettre des échantillons à l’office cantonal (8) et de lui signaler tout fait et constatation pouvant provoquer son intervention.
 5 Chaque échantillon doit comporter distinctement le numéro du récipient et la désignation du lot vinifié.
 Art. 79 Programme complet d'analyses de vin
 1 Le programme complet d'analyses de vin comprend, en principe, la dégustation, l'examen d'un ou de plusieurs paramètres nécessaires à la conduite de la vinification et les conseils
 œnologiques qui en résultent.
-2 Le choix des analyses et des paramètres est décidé par la direction générale en fonction de la dégustation et du stade de la vinification. Les analyses et paramètres de base sont les
+2 Le choix des analyses et des paramètres est décidé par l’office cantonal(8) en fonction de la dégustation et du stade de la vinification. Les analyses et paramètres de base sont les
 suivants :
 a) pH et acidité totale;
 b) anhydride sulfureux libre;
@@ -649,9 +646,9 @@ k) alcool.
 Art. 80 Programme partiel d'analyses de vin
 1 Le programme partiel d'analyses de vin comprend certaines analyses chimiques de base. Sont exclus de ce programme l'analyse organoleptique, le suivi et les conseils œnologiques.
 2 Ce programme est réservé aux encavages dont l'apport s'élève au minimum à 400 échantillons par campagne.
-
-3 Le choix des paramètres est décidé par la direction générale en fonction du stade de la vinification. Les paramètres de base sont les suivants :
+3 Le choix des paramètres est décidé par l’office cantonal(8) en fonction du stade de la vinification. Les paramètres de base sont les suivants :
 a) pH et acidité totale;
+
 b) glucose et fructose;
 c) acidité volatile;
 d) acide lactique;
@@ -686,40 +683,40 @@ Art. 87 Stocks de vins
 1 Les encaveurs établissent annuellement, au 31 décembre, un inventaire des stocks de vins genevois.
 2 Tous les encaveurs domiciliés sur le territoire du canton ou en dehors de ce dernier sont soumis à cette déclaration obligatoire, dès qu'ils disposent de vins issus de vendanges
 genevoises.
-3 L'état des stocks doit être communiqué à la direction générale sur une formule ad hoc au plus tard le dernier jour du mois qui suit la date de référence de l'inventaire.
+3 L'état des stocks doit être communiqué à l’office cantonal (8) sur une formule ad hoc au plus tard le dernier jour du mois qui suit la date de référence de l'inventaire.
 4 Les données individuelles recueillies sont confidentielles et ne peuvent en aucun cas être transmises à des tiers.
 5 Une récapitulation globale, sans références personnelles, est remise aux organisations professionnelles intéressées et aux encaveurs soumis à la déclaration; elle peut être librement
 diffusée.
-6 La direction générale peut solliciter l'établissement d'un deuxième inventaire au 30 juin.
+6 L’office cantonal(8) peut solliciter l'établissement d'un deuxième inventaire au 30 juin.
 
 Chapitre II Fonds viti-vinicole
 Art. 88 Intérêts moratoires
 1 Les montants de la contribution au fonds viti-vinicole peuvent porter intérêt au taux de 5% à l'expiration d'un délai de 30 jours à compter de la notification du bordereau.
 2 L'intérêt se calcule sur tous les montants impayés, pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
 Art. 89 Emoluments
-Un émolument de 50 F peut être perçu en cas d'envoi de la sommation prévue à l'article 24, alinéa 2, de la loi.
+Un émolument de 50 francs peut être perçu en cas d'envoi de la sommation prévue à l'article 24, alinéa 2, de la loi.
 
 Chapitre III Blocage-financement
 Art. 90 Principe
 1 Afin de disposer de liquidités en attendant la commercialisation de son vin, l'encaveur peut demander à bénéficier du système de blocage-financement prévu à l'article 28 de la loi.
 2 Le blocage ne peut porter, pour chaque encaveur, que sur le 50% des vins non encore commercialisés et libres de tout engagement, et dont il est le responsable économique.
 Art. 91 Requête
-1 Les encaveurs souhaitant bénéficier de ce système sont tenus d'adresser une requête à la direction générale, laquelle doit parvenir à cette dernière au plus tard le 30 novembre de
-l'année civile, sous peine d'irrecevabilité.
-2 Ils doivent fournir, sur demande de la direction générale, toutes indications utiles sur leur situation financière, notamment par la présentation d'une comptabilité d'exploitation,
-d'éléments fiscaux et d'une attestation des offices des poursuites et des faillites.
-3 La direction générale est habilitée à procéder à toute vérification utile, en particulier auprès de l'administration fiscale cantonale et peut, cas échéant, rejeter la requête.
+1 Les encaveurs souhaitant bénéficier de ce système sont tenus d'adresser une requête à l’office cantonal (8), laquelle doit parvenir à ce dernier au plus tard le 30 novembre de l'année
+civile, sous peine d'irrecevabilité.
+2 Ils doivent fournir, sur demande de l’office cantonal (8), toutes indications utiles sur leur situation financière, notamment par la présentation d'une comptabilité d'exploitation, d'éléments
+fiscaux et d'une attestation des offices des poursuites et des faillites.
+3 L’office cantonal(8) est habilité à procéder à toute vérification utile, en particulier auprès de l'administration fiscale cantonale et peut, cas échéant, rejeter la requête.
 Art. 92 Conditions relatives aux vins
 1 Seuls peuvent prétendre au blocage les vins genevois AOC ou de pays :
 a) issus des raisins récoltés au terme du dernier cycle végétatif;
-b) ayant obtenu en moyenne au minimum 60 points selon la grille de l'Office international de la vigne et du vin (OIV), lors de la dégustation effectuée par 1 représentant de la
-direction générale et au moins 2 membres de la commission de dégustation des AOC. En outre, les aspects « franchise et qualité » des critères olfactifs et gustatifs doivent au
-minimum être qualifiés de « satisfaisant », conformément à l'article 41.
-2 La valeur des vins est fixée par la direction générale, après consultation de l'Interprofession.
+b) ayant obtenu en moyenne au minimum 60 points selon la grille de l'Office international de la vigne et du vin (OIV), lors de la dégustation effectuée par 1 représentant de l’office
+cantonal(8) et au moins 2 membres de la commission de dégustation des AOC. En outre, les aspects « franchise et qualité » des critères olfactifs et gustatifs doivent au minimum
+être qualifiés de « satisfaisant », conformément à l'article 41.
+2 La valeur des vins est fixée par l’office cantonal (8), après consultation de l'Interprofession.
 Art. 93 Garantie de l'Etat
 1 L'Etat de Genève garantit, sous la forme d'un aval des billets à ordre, les prêts consentis par un établissement bancaire à un encaveur dont les vins sont bloqués.
 2 La garantie ne peut excéder un montant total de 10 millions de francs et, pour chaque encaveur, au maximum le 60% de la valeur du vin bloqué.
-3 Elle fait l'objet d'une convention entre l'encaveur et l'Etat de Genève, signée pour ce dernier par la direction générale.
+3 Elle fait l'objet d'une convention entre l'encaveur et l'Etat de Genève, signée pour ce dernier par l’office cantonal (8).
 4 La garantie est dégressive et s'éteint automatiquement dans le délai fixé par convention.
 Art. 94 Gage en faveur de l'Etat
 1 L'Etat possède un droit de gage préférentiel sur la totalité du vin bloqué.
@@ -728,135 +725,126 @@ sous scellés des cuves et, cas échéant, de la cave.
 3 L'encaveur s'engage en outre à constituer toute autre forme de garantie sollicitée par l'Etat.
 4 En cas de nécessité, l'Etat est expressément autorisé à réaliser de gré à gré les gages créés en sa faveur.
 Art. 95 Accès aux vins
-La direction générale doit avoir en tout temps libre accès aux vins bloqués ainsi qu'au livre de cave.
-
+L’office cantonal (8) doit avoir en tout temps libre accès aux vins bloqués ainsi qu'au livre de cave.
 Art. 96 Vente des vins bloqués
+
 1 Toute vente de vin bloqué ne peut être réalisée qu'avec l'accord préalable de l'Etat.
 2 L'encaveur est tenu de rembourser les billets avalisés au moment de la vente des vins bloqués au prorata des quantités vendues.
-3 La preuve de ce remboursement doit être immédiatement fournie à la direction générale par la présentation d'une attestation bancaire.
+3 La preuve de ce remboursement doit être immédiatement fournie à l’office cantonal (8) par la présentation d'une attestation bancaire.
 Art. 97 Recours
-1 Les décisions de la direction générale peuvent faire l'objet d'un recours auprès du chef du département dans les 10 jours suivant leur notification. Ce dernier peut faire appel à la
+1 Les décisions de l’office cantonal (8) peuvent faire l'objet d'un recours auprès du chef du département dans les 10 jours suivant leur notification. Ce dernier peut faire appel à la
 commission de contre-expertise afin qu'elle procède à une nouvelle dégustation du vin concerné.
 2 Les décisions du chef du département sont prises en dernier ressort.
 
 Titre VII Emoluments
 Art. 98 Perception
-La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
+L’office cantonal (8) est autorisé à percevoir des émoluments conformément aux dispositions du présent règlement.
 Art. 99(7) Programme d'analyses de vin
-L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
-générale, à :
+L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à l’office
+cantonal(8), à :
 a) programme complet
 
-9,50 F
+9,50 fr.
 
 b) programme partiel
 
-8F
+8 fr.
 
 c) analyses et prestations complémentaires :
-1° anhydride sulfureux total; polyphénols totaux, intensité colorante et anthocyanes; essais de collage 12,50 F
+1° anhydride sulfureux total; polyphénols totaux, intensité colorante et anthocyanes; essais de collage 12,50 fr.
 2° recherche de l'origine des troubles; mise en culture, comptage des germes totaux; tests de stabilité
 
-15 F
+15 fr.
 
 Art. 100 Analyses spécifiques
-L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins, de moûts et de jus de fruits est fixé forfaitairement à 10 F par échantillon déposé à la direction générale.
+L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins, de moûts et de jus de fruits est fixé forfaitairement à 10 francs par échantillon déposé à l’office cantonal (8).
 Art. 101 (7)
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
 a) si la valeur de l'expertise est inférieure ou égale
-à 1 000 F
+à 1 000 fr.
 
-140 F
+140 fr.
 
-b) si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
+b) si la valeur de l'expertise est supérieure à 1 000 fr.
+mais inférieure ou égale à 5 000 fr.
 
-270 F
+270 fr.
 
-c) si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F 400 F
-d) si la valeur de l'expertise est supérieure à 10 000 F
+c) si la valeur de l'expertise est supérieure à 5 000 fr.
+mais inférieure ou égale à 10 000 fr.
 
-670 F
+400 fr.
 
+d) si la valeur de l'expertise est supérieure à 10 000 fr. 670 fr.
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
-La direction générale perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
+L’office cantonal (8) perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
 a) vin sélectionné
 
-100 F
+100 fr.
 
-b) demande spontanée de l'encaveur 150 F
+b) demande spontanée de l'encaveur 150 fr.
 
 Art. 104 Requête en autorisation de plantation de nouvelles vignes
-La direction générale perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
-a) jusqu'à 10 000 m²
+L’office cantonal (8) perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
+a) jusqu'à 10 000 m 2
 
-150 F
+150 fr.
 
-b) supérieure à 10 000 m² 300 F
+b) supérieure à 10 000 m 2 300 fr.
 
 Art. 105 Extrait du registre des vignes
-1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de 40 F, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du contrôle
-de la vendange.
+1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de 40 francs, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du
+contrôle de la vendange.
 2 Un émolument complémentaire est perçu, en fonction de l'objet de la demande :
 a) parcelle
 
-5F
+5 fr.
 
 b) parcelles d'un exploitant, d'une surface totale :
-1°
+1° inférieure à 5 hectares
 
-inférieure à 5 hectares
+10 fr.
 
-10 F
+2° entre 5 et 10 hectares
 
-2°
+20 fr.
 
-entre 5 et 10 hectares
+3° supérieure à 10 hectares
 
-20 F
-
-3°
-
-supérieure à 10 hectares
-
-30 F
+30 fr.
 
 c) parcelles d'une commune, d'une surface totale :
-1°
+1° inférieure à 10 hectares
 
-inférieure à 10 hectares
+20 fr.
 
-20 F
+2° entre 10 et 100 hectares
 
-2°
+40 fr.
 
-entre 10 et 100 hectares
+3° supérieure à 100 hectares
 
-40 F
-
-3°
-
-supérieure à 100 hectares
-
-60 F
+60 fr.
 
 d) parcelles du canton
 
-500 F
+500 fr.
 
 Art. 106 Impression de plans
 1 L'impression et la délivrance d'un plan donne lieu à la perception d'un émolument en fonction du format requis :
-a) formats A3 et A4 25 F
-b) formats A1 et A2 35 F
+a) formats A3 et A4 25 fr.
+b) formats A1 et A2 35 fr.
+
 c) format A0
 
-45 F
+45 fr.
 
-2 Pour les impressions spéciales ou en grand nombre, un tarif de 90 F par heure est appliqué.
+2 Pour les impressions spéciales ou en grand nombre, un tarif de 90 francs par heure est appliqué.
 Art. 107 Traitement administratif
 Lorsque le traitement d'une demande nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou inexactes, de retard dans le dépôt de
-la requête ou de réponse tardive, la direction générale peut percevoir un émolument de 50 F à 500 F au maximum destiné à couvrir les frais administratifs supplémentaires.
+la requête ou de réponse tardive, l’office cantonal(8) peut percevoir un émolument de 50 francs à 500 francs au maximum destiné à couvrir les frais administratifs supplémentaires.
 
 Titre VIII Dispositions finales et transitoires
 Art. 108 Sanctions
@@ -946,45 +934,38 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 M 2 50.05
 
 R sur la vigne et les vins de Genève
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-20.05.2009
-
-28.05.2009
-
-1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
-10.03.2010
-2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
-09.06.2010
-n.t. : 10/1, 10/4, 57, 58/1, 59/1
-3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
-03.09.2012
-4. n. : 111/4
-24.07.2013
-5. n.t. : 3/1, 24/5; a. : 5/2
-25.11.2015
-6. n.t. : 4/2; a. : 4/1, 4/4
-16.12.2015
-7. n. : 8/j, 30A, ( d. : sections 2-3 du chap. II >> sections 3-4 du chap. II) section 2 du chap. II, 36A, 36B, 36C, 36D, 36E, 36F, 36G, 36H, 47A, 59A, 76/4, 111/5, 111/6,12.10.2016
-111/7, annexe;
-n.t. : 29/4, 32, 42/1a, 42/1b, 47, 77, 78/1, 99;
-a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f), 84, 101
-
-01.06.2010
-01.08.2010
+20.05.2009 28.05.2009
 
 Modifications :
+1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
+2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
+n.t. : 10/1, 10/4, 57, 58/1, 59/1
+3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
+4. n. : 111/4
+5. n.t. : 3/1, 24/5; a. : 5/2
+6. n.t. : 4/2; a. : 4/1, 4/4
+7. n. : 8/j, 30A, ( d. : sections 2-3 du chap. II >> sections 3-4 du chap. II) section 2 du chap. II, 36A, 36B, 36C, 36D, 36E, 36F, 36G, 36H, 47A, 59A, 76/4, 111/5, 111/6, 111/7,
+annexe;
+n.t. : 29/4, 32, 42/1a, 42/1b, 47, 77, 78/1, 99;
+a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f), 84, 101
+8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/3, 5/1b, 5/4, 6/3, 7/1a, 10/2 phr. 1, 10/4, 13/1, 13/4, 14/1, 14/2, 20/2, 22, 23/2, 23/3, 23/4, 24/5, 33/1, 33/2, 33/4, 38/3, 45/2, 51,
+52/1, 57/c, 59/2, 68/1 phr. 1, 68/3, 69/1, 75/3, 76/1, 77, 78/1, 78/4, 79/2 phr. 1, 80/3 phr. 1, 87/3, 87/6, 91/1, 91/2, 91/3, 92/1b, 92/2, 93/3, 95, 96/3, 97/1, 98, 99 phr. 1, 100,
+103 phr. 1, 104 phr. 1, 107)
 
-03.09.2012
-31.07.2013
-17.05.2016
-19.12.2015
-19.10.2016
+10.03.2010 01.06.2010
+09.06.2010 01.08.2010
+03.09.2012 03.09.2012
+24.07.2013 31.07.2013
+25.11.2015 17.05.2016
+16.12.2015 19.12.2015
+12.10.2016 19.10.2016
+
+18.02.2019 18.02.2019
