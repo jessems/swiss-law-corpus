@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/175031/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/175032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ sa tâche.
 
 Chapitre II Coordination interdépartementale
 Art. 3 Structure de coordination
-1 Il est institué une commission interdépartementale sur les risques majeurs (ci-après : la commission).
+1 Il est institué une commission interdépartementale sur les risques majeurs (ci‑après : la commission).
 2 La commission est chargée :
 a) de coordonner l’exécution cantonale de la protection contre les accidents majeurs et les organismes dangereux pour l’environnement;
 b) de donner son préavis, de sa propre initiative ou à la demande des autorités compétentes, sur des cas particuliers traitant de l’acceptabilité des risques;
@@ -60,7 +60,7 @@ d) de rendre régulièrement compte au Conseil d’Etat du suivi de ses activit�
 Art. 4 (3) Composition
 1 La commission est composée des représentants des services suivants, nommés par le Conseil d'Etat : (10)
 a) l’office cantonal de la protection de la population et des affaires militaires (12);
-b) la direction générale de l'eau (7);
+b) l’office cantonal de l'eau (18);
 c) le service de l'environnement et des risques majeurs (ci-après : service); (13)
 d) la police;
 e) le service du pharmacien cantonal;
@@ -176,16 +176,16 @@ h) de fournir sur demande à la population les renseignements demandés, dans le
 
 Section 2 Dissémination dans l’environnement
 Art. 17(16) Autorité compétente
-La direction générale de l’agriculture et de la nature est l’autorité cantonale compétente pour l’exécution de l’ODE.
+L’office cantonal de l’agriculture et de la nature (18) est l’autorité cantonale compétente pour l’exécution de l’ODE.
 Art. 18 Attributions
-1 La direction générale de l’agriculture et de la nature est chargée : (16)
+1 L’office cantonal de l’agriculture et de la nature (18) est chargé :(16)
 a) de surveiller l’observation du devoir de diligence relatif à l’utilisation d’organismes dans l’environnement, au sens de l’article 26, ODE;
 b) le cas échéant, de représenter le canton dans le cadre du groupe fédéral de suivi, au sens de l’article 27, ODE;
 c) d’assurer le contrôle ultérieur (surveillance du marché) dans les cas où le service du pharmacien cantonal ou le service de la consommation et des affaires vétérinaires ne
 l’effectuent pas déjà en vertu d’autres prescriptions(art. 28 et 29, ODE);
 d) sur demande, de fournir à la population les renseignements disponibles (art. 34, ODE);
-e) elle est également compétente pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
-2 La direction générale de l’agriculture et de la nature fournit son préavis aux autorités fédérales compétentes : (16)
+e) il est également compétent pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
+2 L’office cantonal de l’agriculture et de la nature (18) fournit son préavis aux autorités fédérales compétentes : (16)
 a) lors des demandes d’autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
 
 b) lors de l’octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
@@ -221,29 +221,29 @@ Art. 20A(13) Tarif horaire
 Les tarifs horaires sont les suivants :
 a) intervention du directeur du service
 
-135 F
+135 fr.
 
-b) intervention d'un adjoint scientifique ou d'un chef de secteur 115 F
+b) intervention d'un adjoint scientifique ou d'un chef de secteur 115 fr.
 c) intervention d'un inspecteur
 
-95 F
+95 fr.
 
 d) intervention d'un secrétaire ou d'un technicien
 
-80 F
+80 fr.
 
 Art. 20B(13) Décisions
 1 Le montant des émoluments relatifs aux décisions est le suivant :
 a) pour l'examen d'un rapport succinct en matière de protection contre les accidents majeurs, selon la complexité du dossier
 
-de 600 à 1 500 F
+de 600 à 1 500 fr.
 
-b) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier de 1 000 à 3 000 F
+b) pour l'examen d'une étude de risques en matière de protection contre les accidents majeurs, selon la complexité du dossier de 1 000 à 3 000 fr.
 c) pour l'examen d'un rapport en cas d'accident majeur, selon la complexité du dossier
 
-de 600 à 1 500 F
+de 600 à 1 500 fr.
 
-2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'un dossier entraîne des frais particuliers, tels que visites supplémentaires et examens
+2 Un émolument complémentaire de 200 à 500 francs peut être perçu lorsque l'instruction d'un dossier entraîne des frais particuliers, tels que visites supplémentaires et examens
 complémentaires.
 Art. 20C(13) Reproduction de documents
 Les émoluments dus au titre de la reproduction de documents sont régis par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975.
@@ -317,11 +317,13 @@ vigueur
 29.10.2014
 25.11.2015
 04.09.2018
+18.02.2019
 
 15.05.2014
 05.11.2014
 17.05.2016
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 11/1a
@@ -345,3 +347,4 @@ n.t. : 4/1c, 9/b, 11, 20
 15. n.t. : 14/1
 16. n.t. : 17, 18/1 phr. 1, 18/2 phr. 1
 17. n.t. : rectification selon 7C/1, B 2 05 (12/2)
+18. n.t. : rectification selon 7C/1, B 2 05 (4/1b, 17, 18/1 phr. 1, 18/2 phr. 1)
