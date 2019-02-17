@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/177644/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/177646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -26,14 +26,14 @@ Titre I Autorités
 Art. 1 (11) Autorités compétentes
 Autorité d'application
 
-1 L'autorité compétente en matière de tourisme est le département de la sécurité (22) (ci-après : département).
+1 L'autorité compétente en matière de tourisme est le département du développement économique (23) (ci-après : département).
 Autorité de perception
 
 2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances et des ressources humaines (21), soit pour lui
 l'administration fiscale cantonale (art. 8 et 25(21) de la loi).
 Art. 2 (11)
 
-Titre II Organismes en charge du tourisme
+Titre II Organisme chargé du tourisme
 Chapitre I(16) Fondation Genève Tourisme & Congrès
 Art. 3 (16) Organes de la Fondation Genève Tourisme & Congrès
 1 Les organes de la Fondation Genève Tourisme & Congrès (ci-après : la fondation) sont le conseil de fondation, la direction générale et l’organe de révision.
@@ -601,6 +601,8 @@ a. : 5A, 6, chap. II du titre II
 04.09.2018
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 13.09.2018
+23. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+18.02.2019
 
 18.06.1994
 
@@ -629,3 +631,4 @@ Modifications :
 01.01.2019
 04.09.2018
 13.09.2018
+18.02.2019
