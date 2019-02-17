@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180166/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/180167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -25,11 +25,10 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 La direction générale de l'agriculture et de la nature (ci-après : la direction générale) est chargée de l’application de la loi et assure les coordinations nécessaires dans ce but. (2)
-2 La commission consultative de la diversité biologique (ci-après : la commission) assiste la direction générale, notamment pour l’élaboration de la stratégie cantonale de la
-biodiversité.
+1 L’office cantonal de l'agriculture et de la nature (5) (ci-après : l’office cantonal (5)) est chargé de l’application de la loi et assure les coordinations nécessaires dans ce but. (2)
+2 La commission consultative de la diversité biologique (ci-après : la commission) assiste l’office cantonal (5), notamment pour l’élaboration de la stratégie cantonale de la biodiversité.
 Art. 2 Champ d’activités
-La direction générale est chargée :
+L’office cantonal (5) est chargé :
 a) d'établir et de maintenir le système d'information et de suivi, prévu à l'article 5 de la loi;
 b) d'élaborer, avec tous les partenaires et acteurs concernés, la stratégie cantonale de la biodiversité visée à l'article 6 de la loi, d'établir au besoin des plans d'actions sectoriels
 et de mettre en œuvre les programmes d'actions relevant de sa compétence;
@@ -39,16 +38,16 @@ e) d'identifier les objectifs et priorités relatifs à l'information et à la s
 concernés;
 f) d'être l'interlocuteur genevois des projets transfrontaliers liés à la biodiversité.
 Art. 3 Evaluation
-La direction générale rend rapport au Conseil d’Etat au début de chaque législature sur l’évolution de la biodiversité et l’effet des mesures mises en œuvre, afin de revoir sa stratégie et
+L’office cantonal (5) rend rapport au Conseil d’Etat au début de chaque législature sur l’évolution de la biodiversité et l’effet des mesures mises en œuvre, afin de revoir sa stratégie et
 les ressources nécessaires à sa réalisation.
 
 Chapitre II Nature en ville
 Art. 4 Programme d'actions relatif à la nature en ville
-1 Sur la base de la stratégie cantonale de la biodiversité, du plan d’actions sectoriel visé à l’article 14 de la loi ainsi que de l'inventaire visé à l'article 16 de la loi, la direction générale
+1 Sur la base de la stratégie cantonale de la biodiversité, du plan d’actions sectoriel visé à l’article 14 de la loi ainsi que de l'inventaire visé à l'article 16 de la loi, l’office cantonal (5)
 établit un programme d'actions et d'incitation relatif à la nature en ville.
 2 Le programme d'actions, visant à organiser et mettre en œuvre des mesures en faveur de la nature en milieu urbain, est élaboré en coordination avec la commission.
 3 Les mesures en faveur de la biodiversité doivent répondre aux objectifs du programme d'actions.
-4 Au besoin, la direction générale édicte des directives d'application.
+4 Au besoin, l’office cantonal (5) édicte des directives d'application.
 Art. 5 Définition
 1 La nature en ville vise à favoriser la biodiversité dans l'espace urbain pour maintenir et développer les milieux favorables à la faune et la flore indigènes. Son développement
 nécessite une démarche participative et itérative.
@@ -60,38 +59,38 @@ d) les prairies extensives;
 e) les surfaces rudérales;
 f) les étangs;
 g) les fossés et noues;
-h) tout autre habitat favorable aux espèces, validé par la direction générale, sur avis de la commission.
-3 La direction générale collabore aux démarches participatives visant à l'augmentation de la biodiversité, de la prise de conscience de ses valeurs et à l'appropriation, par le public, des
+h) tout autre habitat favorable aux espèces, validé par l’office cantonal (5), sur avis de la commission.
+3 L’office cantonal(5) collabore aux démarches participatives visant à l'augmentation de la biodiversité, de la prise de conscience de ses valeurs et à l'appropriation, par le public, des
 espaces verts en milieu urbain.
 Art. 6 Contributions relatives à l'espace urbain existant
-La direction générale participe au financement :
+L’office cantonal (5) participe au financement :
 a) des études permettant d'approfondir les connaissances en matière de biodiversité dans l'espace urbain;
 b) des mesures visées à l'article 5, alinéa 2, ainsi qu'à leur entretien, pendant une période maximale de 3 ans, à compter de leur réalisation;
 c) des démarches participatives visées à l'article 5, alinéa 3.
 Art. 7 Contributions relatives aux extensions urbaines
-1 La direction générale veille, lors de la phase de planification des extensions urbaines, à l'intégration de la biodiversité existante, à l'établissement de mesures pour son développement
+1 L’office cantonal(5) veille, lors de la phase de planification des extensions urbaines, à l'intégration de la biodiversité existante, à l'établissement de mesures pour son développement
 dans les nouveaux projets et à leur réalisation dans le périmètre concerné.
-2 Elle s'assure de l'intégration de ces mesures dans le cadre des projets financés, en particulier, par la loi fédérale sur le fonds d’infrastructure pour le trafic d’agglomération, le réseau
+2 Il s'assure de l'intégration de ces mesures dans le cadre des projets financés, en particulier, par la loi fédérale sur le fonds d’infrastructure pour le trafic d’agglomération, le réseau
 des routes nationales de même que pour les routes principales dans les régions de montagne et les régions périphériques, du 6 octobre 2006, ainsi que les lois d'investissements
 cantonales et communales.
-3 Elle contribue, en particulier, au financement d'études en matière de préverdissement et de contrats de culture avec les pépinières.
+3 Il contribue, en particulier, au financement d'études en matière de préverdissement et de contrats de culture avec les pépinières.
 Art. 8 Bénéficiaires
 Seuls les titulaires de droits réels peuvent bénéficier des financements prévus par la loi et le présent règlement.
 Art. 9 Modalités de financement
 1 Le taux de financement étatique s'élève au maximum à 50% du coût des mesures, le bénéficiaire devant en outre en prendre 20% au minimum à sa charge.
-2 La durée des prestations de la direction générale est fixée par convention avec le bénéficiaire.
+2 La durée des prestations de l’office cantonal (5) est fixée par convention avec le bénéficiaire.
 
 Chapitre III Continuums et corridors biologiques
 Art. 10 Plan d'actions sectoriel des continuums et corridors biologiques
-1 La direction générale établit une cartographie des continuums et corridors biologiques.
-2 Elle identifie les points de rupture des continuums et corridors biologiques.
+1 L’office cantonal(5) établit une cartographie des continuums et corridors biologiques.
+2 Il identifie les points de rupture des continuums et corridors biologiques.
 3 Un plan d'actions sectoriel relatif aux continuums et corridors biologiques est établi; il est intégré au plan directeur cantonal, à travers la fiche de coordination y relative.
 4 Les documents de planification territoriale tiennent compte du plan d'actions sectoriel.
 Art. 11 Contrats « corridors biologiques »
-1 La direction générale, en collaboration avec les acteurs concernés, définit les enjeux transfrontaliers en relation avec les continuums et corridors biologiques.
-2 Elle élabore les contrats « corridors biologiques » avec ses partenaires transfrontaliers, en particulier avec les structures du groupement local de coopération transfrontalière du
-Grand Genève, afin d'identifier les mesures à mettre en œuvre, pour une période de 5 ans.
-3 Elle assure la coordination des contrats et le suivi des mesures.
+1 L’office cantonal(5), en collaboration avec les acteurs concernés, définit les enjeux transfrontaliers en relation avec les continuums et corridors biologiques.
+2 Il élabore les contrats « corridors biologiques » avec ses partenaires transfrontaliers, en particulier avec les structures du groupement local de coopération transfrontalière du Grand
+Genève, afin d'identifier les mesures à mettre en œuvre, pour une période de 5 ans.
+3 Il assure la coordination des contrats et le suivi des mesures.
 4 La signature de ces contrats au nom de la République et canton de Genève est déléguée par le Conseil d'Etat au conseiller d'Etat représentant le département chargé de la nature et
 du paysage.
 5 Peuvent être parties à ces contrats :
@@ -107,19 +106,19 @@ b) des mesures de planification destinées à préserver les continuités biolog
 c) des mesures de restauration ou de maintien des continuités biologiques;
 d) des mesures d'animation visant à faire connaître les continuums et corridors biologiques.
 Art. 12 Financement des mesures
-1 La direction générale assume la maîtrise d'ouvrage et le financement des mesures cantonales.
-2 Elle soutient et contribue aux mesures prévues dans les contrats « corridors biologiques » à un taux s'élevant au maximum à 50% du coût de ces mesures, le bénéficiaire devant en
+1 L’office cantonal(5) assume la maîtrise d'ouvrage et le financement des mesures cantonales.
+2 Il soutient et contribue aux mesures prévues dans les contrats « corridors biologiques » à un taux s'élevant au maximum à 50% du coût de ces mesures, le bénéficiaire devant en
 outre en prendre 20% au minimum à sa charge.
-3 Elle peut accorder un financement particulier à toute autre mesure de restauration des continuums et corridors biologiques, compatible avec le plan d'actions sectoriel, au taux fixé à
+3 Il peut accorder un financement particulier à toute autre mesure de restauration des continuums et corridors biologiques, compatible avec le plan d'actions sectoriel, au taux fixé à
 l'alinéa 2.
 Art. 13 Bénéficiaires
 Les communes, les établissements de droit public, les associations et les particuliers peuvent bénéficier des financements prévus par la loi et le présent règlement.
 
 Chapitre IV Information et sensibilisation
 Art. 14 Groupe de coordination
-1 La direction générale met sur pied un groupe de travail visant à partager les connaissances relatives à la biodiversité, à identifier les moyens nécessaires et à coordonner les actions à
+1 L’office cantonal(5) met sur pied un groupe de travail visant à partager les connaissances relatives à la biodiversité, à identifier les moyens nécessaires et à coordonner les actions à
 mener en vue de favoriser la diffusion d'informations et la sensibilisation du public en la matière.
-2 Font notamment partie de ce groupe de travail, outre la direction générale, des représentants :
+2 Font notamment partie de ce groupe de travail, outre l’office cantonal (11), des représentants :
 a) du département de l'instruction publique, de la formation et de la jeunesse (4);
 b) des communes;
 c) des associations de protection de la nature;
@@ -132,9 +131,9 @@ jeunesse(4) et des plans de gestion des différents écosystèmes.
 3 Il établit les critères permettant de définir les lieux propices à la découverte de la biodiversité, en application de l'article 18, alinéa 2, de la loi.
 4 Il contribue à la recherche de toute ressource utile au développement de l'information et de la sensibilisation, et veille à l'optimisation des moyens mis en œuvre.
 Art. 16 Organisation
-1 Le groupe de travail est piloté par la direction générale et se réunit au minimum 2 fois par an.
+1 Le groupe de travail est piloté par l’office cantonal (5) et se réunit au minimum deux fois par an.
 2 Un ordre du jour des séances et un procès-verbal sont établis.
-3 La direction générale apporte son soutien logistique aux travaux du groupe.
+3 L’office cantonal(5) apporte son soutien logistique aux travaux du groupe.
 
 Chapitre V Fonds en faveur de la biodiversité
 Art. 17 Modalités d'octroi des financements
@@ -144,18 +143,18 @@ la loi.
 lettre g, de la loi.
 3 Les mesures compensatoires ne peuvent être financées par le présent règlement.
 Art. 18 Critères
-La direction générale définit, en collaboration avec la commission, les critères d'octroi des financements et élabore, au besoin, des directives en la matière, qui sont rendues publiques.
+L’office cantonal (5) définit, en collaboration avec la commission, les critères d'octroi des financements et élabore, au besoin, des directives en la matière, qui sont rendues publiques.
 Art. 19 Réserve
 La loi et le présent règlement ne confèrent aucun droit à l'obtention d'un financement ou d'une quelconque autre prestation de l'Etat.
 
 Chapitre VI Solidarité internationale
 Art. 20 Projets et actions dans le cadre de la solidarité internationale
-1 La direction générale peut apporter son soutien technique aux porteurs de projets au sens de l'article 7 du règlement d'application de la loi sur le financement de la solidarité
+1 L’office cantonal(5) peut apporter son soutien technique aux porteurs de projets au sens de l'article 7 du règlement d'application de la loi sur le financement de la solidarité
 internationale, du 19 juin 2002.
-2 Elle édicte des directives relatives aux critères et modalités d'octroi de soutiens techniques et de conseils.
+2 Il édicte des directives relatives aux critères et modalités d'octroi de soutiens techniques et de conseils.
 3 Pour le surplus, la procédure d'attribution des subventions ainsi que les décisions d'octroi sont régies par les dispositions du chapitre III du règlement d'application de la loi sur le
 financement de la solidarité internationale, du 19 juin 2002.
-4 Au besoin, la direction générale peut fournir son expertise au service de la solidarité internationale du département présidentiel dans l'évaluation des demandes instruites par ce
+4 Au besoin, l’office cantonal (5) peut fournir son expertise au service de la solidarité internationale du département présidentiel dans l'évaluation des demandes instruites par ce
 dernier.(3)
 
 Chapitre VII Dispositions finales et transitoires
@@ -166,13 +165,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 M 5 15.01
 
 R d'application de la loi sur la biodiversité
-
-Date d'adoption
-
-Entrée en vigueur
 
 08.05.2013
 
@@ -182,14 +179,17 @@ Entrée en vigueur
 25.11.2015
 15.06.2016
 04.09.2018
+18.02.2019
 
 15.05.2014
 17.05.2016
 01.07.2016
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/4)
 2. n.t. : 1/1
 3. n.t. : 20/4
 4. n.t. : rectification selon 7C/1, B 2 05 (14/2a, 15/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 2/1 phr. 1, 3, 4/1, 4/4, 5/2h, 5/3, 6 phr. 1, 7/1, 9/2, 10/1, 11/1, 12/1, 14/1, 14/2 phr. 1, 16/1, 16/3, 18, 20/1, 20/4)
