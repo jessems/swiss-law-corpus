@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/178944/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/199816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 (2) Institutions admises à utiliser le revenu déterminant unifié
 1 Les institutions admises à utiliser le revenu déterminant unifié pour le calcul de leurs prestations tarifaires, de leurs émoluments ou pour l'application de tarifs, au sens des articles 2,
 alinéas 2, lettre a, et 3, et 12, lettre c, de la loi, sont les suivantes :
 a) Institution de maintien, d'aide et de soins à domicile (IMAD) : application de tarifs;
-b) service des loisirs : application de tarifs;
+b) office cantonal de la culture et du sport (5) : application de tarifs;
 c) service dentaire scolaire : application de tarifs;
 d) service de protection des mineurs : application de tarifs;
 e) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des écoles accréditées pour l’enseignement de la musique, de la
@@ -51,7 +51,7 @@ d) les conseils et le soutien technique aux utilisateurs, leur information régu
 e) l’application des procédures relatives au revenu déterminant unifié par les services et entités intégrés au dispositif;
 f) la gestion et le contrôle de la qualité des données du système d’information du revenu déterminant unifié placées sous la responsabilité du département chargé des politiques
 sociales;
-g) la qualification des incidents, leur signalement à la direction générale des systèmes d’information et du numérique (3) et la contribution à leur résolution;
+g) la qualification des incidents, leur signalement à l’office cantonal des systèmes d’information et du numérique (5) et la contribution à leur résolution;
 h) la sécurité du dispositif du système d’information du revenu déterminant unifié;
 i) le contrôle interne du système d’information du revenu déterminant unifié selon le modèle défini par le département chargé des politiques sociales;
 j) la supervision du contrôle interne effectué par les services et entités intégrés au dispositif du revenu déterminant unifié en adéquation avec le contrôle interne visé à la lettre i.
@@ -98,12 +98,12 @@ c) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de
 3 Les coefficients et forfaits au sens des alinéas 1 et 2 sont fixés par le département chargé des politiques sociales, en fonction des calculs effectués par l'administration fiscale
 cantonale. Ils sont révisés périodiquement.
 Art. 6A (2) Période de prise en compte des éléments en cas d'actualisation
+
 En application de l'article 10, alinéa 4, de la loi, les éléments suivants sont actualisés sur la base de la situation au 31 décembre de l'année précédant l'actualisation :
 a) le produit de l'activité lucrative indépendante visé à l'article 4, alinéa 1, lettre b, de la loi;
 b) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de la loi;
 c) les frais médicaux et dentaires à charge visés à l'article 5, alinéa 1, lettre h, de la loi;
 d) les éléments de fortune immobilière et mobilière visés à l'article 6 de la loi.
-
 Art. 6B (2) Actualisation en lien avec les prestations tarifaires
 Le processus d'actualisation du revenu déterminant unifié selon l'article 10, alinéas 1 et 3, de la loi s'applique également aux prestations délivrées par les services et institutions visés à
 l'article 1, alinéa 1, lettre f, et alinéa 3, du présent règlement.
@@ -139,8 +139,8 @@ par voie électronique, les pièces et informations nécessaires et pertinentes 
 a) établir le droit aux prestations;
 b) calculer et verser les prestations;
 c) demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y relatives.
-2 Le département chargé des politiques sociales, soit pour lui la direction générale de l’action sociale, tient à jour un fichier des services et collaborateurs autorisés à consulter et
-transmettre les pièces et informations au sens de l'alinéa 1. Ce fichier est mis à jour périodiquement.
+2 Le département chargé des politiques sociales, soit pour lui l’office de l’action, de l’insertion et de l’intégration sociales (5), tient à jour un fichier des services et collaborateurs autorisés
+à consulter et transmettre les pièces et informations au sens de l'alinéa 1. Ce fichier est mis à jour périodiquement.
 3 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les services et institutions visés à l'alinéa 1 peuvent s'échanger les pièces et
 informations qu'elle a fournies.
 Art. 10(2) Autorité sur les données
@@ -181,6 +181,7 @@ Chapitre V Dispositions finales et transitoires
 Art. 15 Clause abrogatoire
 Le règlement d’exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, est abrogé.
 Art. 16 Entrée en vigueur
+
 Le présent règlement entre en vigueur simultanément à la loi 11326 modifiant la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 5 juin 2014.
 Art. 17 Dispositions transitoires
 1 Le calcul du revenu déterminant unifié des personnes visées à l’article 17, alinéa 2, de la loi, se fait manuellement par les services lors de chaque demande de prestations.
@@ -190,7 +191,6 @@ invalidité.
 3 Pour les prestations octroyées en vertu des dispositions de la loi sur les bourses et prêts d’études, du 17 décembre 2009, et de son règlement d’application, du 2 mai 2012, les
 coefficients visés à l’article 4A du règlement d’exécution de la loi déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, continuent à s'appliquer, pendant une
 période de 2 ans à compter de l'entrée en vigueur du présent règlement, de la manière suivante :
-
 a) pour les personnes soumises à l’impôt au barème ordinaire, le revenu déterminant est calculé sur la base du revenu brut fiscal résultant du dernier avis de taxation de
 l'administration fiscale cantonale, multiplié par le coefficient 0,96, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi;
 b) pour les personnes imposées à la source, le revenu déterminant est calculé sur la base du produit brut de l'activité lucrative ou du salaire brut le plus récent, multiplié par le
@@ -265,6 +265,7 @@ Numéro du contribuable
 Rôle (dossier IBO ou IS)
 Résidence fiscale
 Flag dossier sensible
+
 Numéro de taxation
 Date notification au contribuable
 Taxation annulée
@@ -278,7 +279,6 @@ Etat civil du contribuable
 Sexe du contribuable
 Numéro de référence du contribuable
 N° AVS13 du contribuable
-
 Nom du contribuable à la date de l'assujettissement
 Prénom du contribuable à la date de l'assujettissement
 Etat civil du contribuable à la date de l'assujettissement
@@ -329,9 +329,11 @@ Entrée en vigueur
 
 04.09.2018
 16.01.2019
+18.02.2019
 
 04.09.2018
 01.02.2019
+18.02.2019
 
 Modifications :
 1. n.t. : 1/b
@@ -339,3 +341,4 @@ Modifications :
 n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1, 11/1c, 12/2, 12/3, annexe (ch. 2)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/g)
 4. n.t. : 1/1e
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1b, 2/g, 9A/2)
