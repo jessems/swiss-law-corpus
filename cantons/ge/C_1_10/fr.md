@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/174478/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/174479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ professionnels fédéraux et examens professionnels fédéraux supérieurs.
 
 Chapitre II Compétences des autorités
 Art. 5 Compétences du Grand Conseil
-Les députés peuvent visiter un établissement scolaire après autorisation du département de l’instruction publique, de la culture et du sport (ci-après : département).
+Les députés peuvent visiter un établissement scolaire après autorisation du département de l’instruction publique, de la formation et de la jeunesse (7) (ci‑après : département).
 Art. 6 Compétences du Conseil d’Etat
 1 Le Conseil d’Etat est chargé d’édicter tous les règlements d’application de la présente loi.
 2 Il rend compte régulièrement au Grand Conseil du fonctionnement du système scolaire.
@@ -376,8 +376,8 @@ Art. 51 Frais d’écolage
 département pour admettre, dans les limites des places disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une convention intercantonale, voire internationale, ne
 reconnaît un droit à être admis. Les montants des frais d’écolage, ainsi que l’instance seule habilitée à autoriser ces admissions, sont définis par voie réglementaire.
 Art. 52 Taxes scolaires
-Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au paiement d’une taxe scolaire annuelle forfaitaire de 1 000 F correspondant aux frais administratifs liés à leur
-inscription dans une filière. Les catégories d’élèves astreints au paiement de la taxe scolaire sont fixées par voie réglementaire.
+Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au paiement d’une taxe scolaire annuelle forfaitaire de 1 000 francs correspondant aux frais administratifs liés à
+leur inscription dans une filière. Les catégories d’élèves astreints au paiement de la taxe scolaire sont fixées par voie réglementaire.
 Art. 53 Frais à la charge des élèves
 1 Les fournitures et le matériel scolaires mis à disposition des élèves de l’enseignement obligatoire sont gratuits, sous réserve de l’alinéa 2.
 2 Un émolument, dont le montant est fixé par le département en fonction du prix des fournitures du matériel considéré, peut être perçu en contrepartie de la valeur des fournitures et du
@@ -721,7 +721,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 Chapitre XIV Formation continue des adultes
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de la sécurité et de l’économie, en application de la loi sur la formation professionnelle, du 15 juin 2007.
+2 Demeurent réservées les compétences dévolues au département de l’emploi et de la santé (7), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
 
@@ -821,9 +821,9 @@ e) mesures liées au comportement de l’élève, en particulier les absences et
 f) sanctions disciplinaires;
 g) besoins particuliers de l’élève, notamment en matière d’enseignement spécialisé;
 h) données relatives à la santé de l’élève.
-3 Le département, soit pour lui l’entité chargée de la recherche en éducation, la direction des systèmes d’information et l’office pour l’orientation, la formation professionnelle et
-continue, est habilité à récolter et utiliser le numéro d’assuré au sens de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, dans
-l’accomplissement de ses tâches légales.
+3 Le département, soit pour lui l’entité chargée de la recherche en éducation, la direction de l’organisation et de la sécurité de l’information (7) et l’office pour l’orientation, la formation
+professionnelle et continue, est habilité à récolter et utiliser le numéro d’assuré au sens de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
+dans l’accomplissement de ses tâches légales.
 Art. 117 Assurance-accidents
 1 Les élèves des degrés primaire, secondaire I et II et tertiaire B doivent, s’ils ne sont pas assurés en vertu de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, être assurés
 contre les accidents survenant pendant les activités scolaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir.
@@ -1128,6 +1128,7 @@ Entrée en vigueur
 24.02.2017
 15.11.2017
 01.03.2018
+18.02.2019
 
 19.12.2015
 01.01.2017
@@ -1135,6 +1136,7 @@ Entrée en vigueur
 01.08.2018
 15.11.2017
 19.05.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 147
@@ -1143,3 +1145,4 @@ Modifications :
 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4
 5. n.t. : rectification selon 7C/1, B 2 05 (131/1)
 6. n. : 33/4; n.t. : 8/2
+7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3)
