@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 21"
 title: "Loi pour une mobilité cohérente et équilibrée"
 lang: "fr"
-version: "2016-07-02"
-source: "https://www.lexfind.ch/tolv/180406/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/190520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32005"
 format: "pdf"
 ---
@@ -83,7 +83,7 @@ Art. 6 Zones
 1 Le périmètre des zones est défini sur la base de critères objectifs d’aménagement du territoire, notamment la densité de population, d’emplois, les types d’activités, de services et de
 loisirs, et les paramètres environnementaux.
 2 Le périmètre des zones ainsi que la moyenne ceinture routière, destinés à évoluer dans le temps, sont définis par une carte dans le plan d’actions du réseau routier tel que défini à
-l’article 12, alinéa 2, lettre a, de la loi sur la mobilité (H 1 20).
+l’article 12, alinéa 2, lettre a, de la loi sur la mobilité, du 23 septembre 2016(1).
 3 Le périmètre des zones tient compte de la multipolarité de l’agglomération.
 4 La hiérarchie du réseau routier est adaptée à la définition du périmètre des zones.
 Art. 7 Priorisation différenciée des modes de transport par zone
@@ -96,13 +96,13 @@ b) l’accès à cette zone par les autres modes de transport est restreint;
 c) certains axes à plusieurs voies seront équipés d’une limitation de vitesse adaptative par des panneaux lumineux. Ces axes seront limités à 30 km/h aux heures de forte
 demande et à 50 km/h le reste du temps;
 d) les zones piétonnes ou à priorité piétonne, ainsi que les zones à trafic limité, sont favorisées;
+
 e) des dérogations au principe de compensation des places de stationnement énoncé dans l’article 7B de la loi d’application de la législation fédérale sur la circulation routière en
 faveur d’aménagements améliorant la fluidité et la sécurité des différents modes de déplacement sont possibles jusqu’à un maximum de 20%;
 f) le stationnement des voitures automobiles sur l’espace public est payant.
 4 En zone II :
 a) le trafic de transit est fortement restreint;
 b) des axes routiers structurants sont aménagés de façon à garantir la fluidité du transport individuel motorisé;
-
 c) des axes sont aménagés de façon à favoriser la circulation des vélos;
 d) la création de zones 30 est favorisée, selon les conditions prescrites par le droit fédéral et la loi sur les zones 30 et les zones de rencontre, du 21 septembre 2007;
 e) des dérogations au principe de compensation des places de stationnement énoncé dans l’article 7B de la loi d’application de la législation fédérale sur la circulation routière en
@@ -135,10 +135,17 @@ H 1 21
 
 L pour une mobilité cohérente et équilibrée
 
-Modification : néant
-
 Date d'adoption
-05.06.2016
 
 Entrée en vigueur
+
+05.06.2016
+
 02.07.2016
+
+18.02.2019
+
+18.02.2019
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (6/2)
