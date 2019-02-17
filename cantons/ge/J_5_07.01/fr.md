@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/178269/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/190658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 5 07.01
 
 Tableau historique
 du 11 mai 2005
-(Entrée en vigueur : 1 er juillet 2005)
+(Entrée en vigueur : 1er juillet 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952;
@@ -39,8 +39,7 @@ toutefois à l'employeur de payer l'intégralité des cotisations à la caisse d
 indépendante ou par le salarié d'un employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant taxé fiscalement dans le canton de
 Genève. En cas de revenu taxé par un autre canton, la personne de condition indépendante peut apporter la preuve de son revenu réalisé exclusivement dans le canton de Genève.
 Les cotisations et les prestations en cas de maternité et d'adoption sont alors établies sur ce seul revenu.
-4 Le taux de cotisation peut être revu par le Conseil d'Etat sur proposition du conseil d'administration du fonds de compensation de l'assurance cantonale en cas de maternité et
-d'adoption.
+4 Le taux de cotisation peut être revu par le Conseil d'Etat sur proposition du conseil d'administration du fonds cantonal de compensation de l'assurance-maternité (14).
 
 Chapitre II Droit aux prestations
 Art. 3 Conditions
@@ -85,20 +84,20 @@ Art. 10 Caisse de compensation compétente pour le paiement des prestations
 1 Est compétente la caisse qui a prélevé les dernières cotisations cantonales, conformément à l'article 15 de la loi.
 2 Si plusieurs caisses sont compétentes pour le versement des prestations, la personne bénéficiaire choisit la caisse qui verse la totalité des prestations, à l'exclusion des autres
 caisses de compensation.
-3 Si aucune caisse au sens de l'article 19, alinéa 1, lettre a. du règlement sur les allocations pour perte de gain, du 24 novembre 2004, ne pratique l'assurance cantonale en cas de
+3 Si aucune caisse au sens de l'article 19, alinéa 1, lettre a, du règlement sur les allocations pour perte de gain, du 24 novembre 2004, ne pratique l'assurance cantonale en cas de
 maternité et d'adoption, la caisse cantonale genevoise de compensation est compétente à titre supplétif.
 Art. 11 Exercice du droit à l'allocation
 1 La personne qui entend bénéficier des prestations doit fournir à la caisse de compensation compétente tous les documents nécessaires à établir son assujettissement à l'assurance
 cantonale en cas de maternité et d'adoption, la filiation, ou le placement en vue d'adoption de l'enfant, et la perte de gain.
+
 2 Pour le dépôt de la demande, les personnes salariées doivent en principe agir par l'intermédiaire de leur employeur.
 Art. 12 Paiement des prestations
 1 Les prestations sont payées mensuellement, à terme échu.
-
 2 Les ayants droit qui, avant la naissance du droit, exerçaient une activité salariée reçoivent l'allocation de leur employeur, à moins que des motifs particuliers ne commandent le
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
-Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de la cohésion sociale(12).
+Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds cantonal de compensation de l'assurance-maternité (14) ont le
+devoir de dénoncer les infractions dont ils ont connaissance au département de la cohésion sociale (12).
 
 Chapitre VI Voies de droit
 Art. 14 Procédure d'opposition
@@ -166,6 +165,7 @@ Entrée en vigueur
 22.11.2017
 04.09.2018
 21.11.2018
+18.02.2019
 
 01.01.2006
 28.02.2006
@@ -180,6 +180,7 @@ Entrée en vigueur
 01.01.2018
 04.09.2018
 01.01.2019
+18.02.2019
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -195,3 +196,4 @@ Modifications :
 11. n.t. : 2/2
 12. n.t. : rectification selon 7C/1, B 2 05 (13)
 13. n.t. : 7/3
+14. n.t. : rectification selon 7C/1, B 2 05 (2/4, 13)
