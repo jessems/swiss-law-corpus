@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172036/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/172037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
 1 Le département de l'emploi et de la santé (9), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le
 canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 La direction générale de l’agriculture et de la nature du département du territoire (9) est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits
-phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures
+2 L’office cantonal de l’agriculture et de la nature (10) du département du territoire (9) est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits
+phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, il dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures
 prévues par la loi fédérale. (7)
 3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire (9) est l'autorité compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance
 fédérale sur les produits chimiques.(8)
@@ -86,6 +86,7 @@ Entrée en vigueur
 25.11.2015
 15.06.2016
 04.09.2018
+18.02.2019
 
 11.11.2008
 18.05.2010
@@ -96,6 +97,7 @@ Entrée en vigueur
 17.05.2016
 01.07.2016
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
@@ -107,3 +109,4 @@ Modifications :
 7. n.t. : 1/2
 8. n.t. : 1/3, 4/2
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/2)
