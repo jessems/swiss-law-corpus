@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2019-01-26"
-source: "https://www.lexfind.ch/tolv/169700/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/169701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -435,11 +435,13 @@ Art. 47 Assemblée de l’université
 Le rectorat organise, dans les 3 mois suivant l’entrée en vigueur de la présente loi, l’élection des représentantes et représentants de l’assemblée de l’université, élus en leur sein,
 conformément à la loi sur l’université, du 26 mai 1973.
 Art. 48 Taxes universitaires
-Lors de l’entrée en vigueur de la présente loi, l’article 63, alinéa 1, de la loi sur l’université, du 26 mai 1973, est maintenu jusqu’à l’adoption de la loi prévue par l’article 16, alinéa 2.
+Lors de l’entrée en vigueur de la présente loi, l’article 63, alinéa 1, de la loi sur l’université, du 26 mai 1973, est maintenu jusqu’à l’adoption de la loi prévue par l’article 16, alinéa 3
 Art. 49 Clause abrogatoire
 La loi sur l’université, du 26 mai 1973, est abrogée sous réserve de l’article 48.
 Art. 50 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+
+(9).
 
 RSG
 
@@ -473,9 +475,11 @@ Entrée en vigueur
 
 22.09.2017
 23.11.2018
+18.02.2019
 
 01.05.2018
 26.01.2019
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
@@ -488,3 +492,4 @@ n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25
 a. : 34/3d, 34/3e ( d. : 34/3f-g >> 34/3d-e), 40/3d, 40/3e
 7. n. : 27/5, 36A
 8. n.t. : 27/5, 36A
+9. n.t. : rectification selon 7C/1, B 2 05 (48)
