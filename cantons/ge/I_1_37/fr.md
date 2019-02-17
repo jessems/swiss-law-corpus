@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/175848/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/175849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
@@ -127,8 +127,8 @@ et tout autre document utile et délie en tant que de besoin l’établissement 
 liquidité ou le financement de l'entreprise, ainsi que les rapports de propriété du capital.
 Art. 12 Sanctions
 1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au
-département de la sécurité(9), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre
-sanction jugée nécessaire.
+département du développement économique(10), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de
+50 000 francs ou toute autre sanction jugée nécessaire.
 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 Art. 13 Voies de recours
 1 La fondation statue sur l’attribution de l’aide financière, sur sa nature et sur son montant. Ces décisions ne peuvent faire l’objet d’aucun recours.
@@ -157,7 +157,7 @@ Titre IV Dispositions finales et transitoires
 Art. 17 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 18 Compétence
-Le département de la sécurité (9) est chargé de la mise en œuvre de la présente loi.
+Le département du développement économique(10) est chargé de la mise en œuvre de la présente loi.
 Art. 19 Clause d’évaluation
 1 La présente loi fait l’objet d’une évaluation 2 ans après l’entrée en vigueur de l’article 7A. (3)
 2 L’évaluation est menée par un expert externe à l'administration et mandaté par le Conseil d'Etat.
@@ -196,6 +196,7 @@ Entrée en vigueur
 15.02.2014
 04.12.2015
 15.11.2018
+18.02.2019
 
 18.05.2010
 27.09.2011
@@ -203,6 +204,7 @@ Entrée en vigueur
 15.02.2014
 06.02.2016
 15.11.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12, 18)
@@ -215,3 +217,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 7. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
 8. n. : 7B, 7C; n.t. : 4/1, 7A (note), 7A/1
 9. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
+10. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
