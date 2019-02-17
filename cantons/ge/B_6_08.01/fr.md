@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.01"
 title: "Règlement d'application de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179551/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/179552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31832"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 18 novembre 2009
 (Entrée en vigueur : 26 novembre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 14, 15, 17 à 20 et 24 de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité, du 3 avril 2009 (ci-après : la
 loi);
 vu la délibération de l’assemblée générale de l’Association des communes genevoises en date du 16 septembre 2009,
@@ -73,7 +73,7 @@ Sur la base de la liste dressée par le département de l’instruction publique
 humaines(4), les communes indiquent à ce dernier, au plus tard au 30 avril de chaque année :
 a) le nombre de places d’accueil pour la petite enfance, au sens de l’article 18, alinéa 1, de la loi, effectivement exploitées au 31 décembre de l’année précédente;
 b) les financements privés à déduire au sens de l’article 18, alinéa 2, de la loi.
-Art. 10 Informations à fournir par le département présidentiel (3)
+Art. 10 Informations à fournir par le département de la cohésion sociale (5)
 Le service chargé de la surveillance des communes communique au département des finances et des ressources humaines (4), au plus tard au 20 juin de chaque année et pour chaque
 commune, le montant du patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les revenus de la taxe professionnelle
 communale (sans les dégrèvements) durant la même année.
@@ -152,6 +152,10 @@ développement de l'intercommunalité
 
 04.09.2018
 
+18.02.2019
+
+18.02.2019
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (8 (note), 8/1, 8/2, 9, 10 (note))
@@ -160,3 +164,5 @@ Modifications :
 (10 (note))
 4. n.t. : rectification selon 7C/1, B 2 05
 (2, 3/3, 8 (note), 8/1, 8/2, 9 phr. 1, 10, 11/1, 11/2, 12, 13)
+5. n.t. : rectification selon 7C/1, B 2 05
+(10 (note))
