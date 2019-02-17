@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/169513/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/190349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ D 1 06.01
 
 Tableau historique
 du 19 juin 2002
-(Entrée en vigueur : 1 er juillet 2002)
+(Entrée en vigueur : 1er juillet 2002)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
@@ -90,11 +90,11 @@ rend compte de façon détaillée au département de l’utilisation des fonds p
 5 L'aide financière annuelle est versée conformément aux échéances prévues dans le contrat de prestations. (7)
 
 Chapitre III Procédure
+
 Art. 9 Dépôt du dossier
 1 Le requérant remet au département toutes pièces permettant de déterminer si les conditions fixées dans le présent règlement sont réunies.
 2 Chaque dossier déposé doit notamment contenir :
 a) le descriptif et les buts de l'organisme qui présente le projet;
-
 b) la liste des membres du comité ou de l’organe correspondant de l'organisme qui dépose la demande;
 c) pour le dernier exercice, les comptes de l’organisme, le rapport d’activité et celui de l’organe de contrôle, ainsi que, le cas échéant, le procès-verbal de la dernière assemblée
 générale ordinaire portant approbation des comptes;
@@ -106,7 +106,7 @@ préalable du service de la solidarité internationale avant le dépôt formel d
 Art. 10 Instruction et décision
 1 Le département instruit les demandes reçues. Il peut solliciter du requérant tout renseignement ou pièce complémentaires ainsi que faire examiner le projet présenté par un expert
 indépendant.
-2 Sur la base de son examen, le département est habilité à octroyer toute subvention inférieure ou égale à 60 000 F.
+2 Sur la base de son examen, le département est habilité à octroyer toute subvention inférieure ou égale à 60 000 francs.
 3 Les dossiers portant sur un montant supérieur sont soumis au préavis de la commission consultative visée à l’article 11 pour les projets et actions visés à l'article 3, alinéa 1, lettre d.
 Ils sont ensuite transmis au Conseil d’Etat pour décision.(9)
 4 Les décisions du Conseil d’Etat ou du département portant sur l’octroi, la quotité ou le refus d’une subvention ou d’une quelconque prestation sont définitives et ne sont pas
@@ -115,14 +115,14 @@ Art. 11(7) Commission consultative
 Missions
 
 1 Une commission consultative (ci-après : la commission) est constituée aux fins :
-a) de fournir un préavis au Conseil d'Etat sur tout projet de coopération au développement impliquant un financement supérieur à 60 000 F;
+a) de fournir un préavis au Conseil d'Etat sur tout projet de coopération au développement impliquant un financement supérieur à 60 000 francs;
 b) de fournir un préavis au Conseil d'Etat sur tout projet de contrat de prestations élaboré conformément au présent règlement;
 c) d'examiner toute question que lui soumet le département dans le domaine de la solidarité internationale.
 Composition
 
 2 La commission est composée comme suit :
 a) 1 représentant du département, qui la préside;
-b) 1 représentant du département chargé de l'instruction publique, de la culture et du sport;
+b) 1 représentant du département de l'instruction publique, de la formation et de la jeunesse (11);
 c) 1 représentant du département chargé de la santé;
 d) 5 experts reconnus pour leurs compétences techniques en matière de coopération au développement.
 Mandat et indemnité
@@ -184,7 +184,6 @@ fonctionnement courant de l'Etat, hors imputations internes, consacré à la sol
 Modification du 29 novembre 2006
 
 3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant de
-
 l'Etat (hors imputations internes, subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale. (1)
 
 RSG
@@ -219,6 +218,7 @@ Entrée en vigueur
 28.05.2014
 16.12.2015
 15.06.2016
+18.02.2019
 
 18.05.2010
 07.07.2011
@@ -228,6 +228,7 @@ Entrée en vigueur
 01.06.2014
 19.12.2015
 01.07.2016
+18.02.2019
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -242,3 +243,4 @@ n.t. : 11/3
 8. n.t. : 14/4
 9. n.t. : 10/3
 10. n.t. : 4/2, 9/3, 11/5
+11. n.t. : rectification selon 7C/1, B 2 05 (11/2b)
