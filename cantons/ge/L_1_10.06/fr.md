@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/169980/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/169981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu la loi fédérale sur les chemins de fer, du 20 décembre 1957;
 vu la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
 vu la loi sur les routes, du 28 avril 1967 (ci-après : la loi sur les routes);
 vu la loi sur les commissions officielles, du 18 septembre 2009; (1)
-vu le règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle, du 22 juin 2011; (7)
+vu le règlement sur le tarif des émoluments de l’office du registre foncier et de la direction de l’information du territoire (10), du 22 juin 2011; (7)
 vu le règlement concernant la classification des voies publiques, du 27 octobre 1999,
 arrête :
 
@@ -218,6 +218,7 @@ R sur les noms géographiques et la numérotation des bâtiments
 25.06.2014
 27.07.2016
 04.09.2018
+18.02.2019
 
 01.06.2010
 18.05.2010
@@ -228,6 +229,7 @@ R sur les noms géographiques et la numérotation des bâtiments
 02.07.2014
 03.08.2016
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : 5°cons., 8/2
@@ -239,3 +241,4 @@ Modifications :
 7. n.t. : 6°cons., 6, 8/1a, 8/1b, 8/3, 9, 10, 12/2, 15/4, 16/1, 16/2, 17/2, 22, 23/2, 24/2, 24/3, 27, 29
 8. n.t. : 13/4
 9. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5, 6 (note), 6, 8/1a, 8/1b, 8/3, 9, 10/1, 10/2, 10/3, 12/2, 15/4, 16/1, 16/2, 17/2, 22, 23/2, 24/2, 24/3, 27, 29)
+10. n.t. : rectification selon 7C/1, B 2 05 (6°cons.)
