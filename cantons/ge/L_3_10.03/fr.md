@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/171977/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/171978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -234,8 +234,8 @@ pierreuses indésirables ou qui auraient été délibérément moins bien triés
 6 La couche terminale du remblayage, d’un mètre d’épaisseur minimum, doit être constituée par des matériaux de terrassement semi-perméables.
 7 Le remblayage est arrêté aux niveaux définis dans le plan d'extraction, après tassement et mise en place de la sous-couche arable et de la terre végétale. La pose de gabarits est
 nécessaire avant le remblayage final. Les exigences particulières figurant dans l'autorisation d'exploiter sont réservées.(7)
-8 Avant chaque phase de remblayage, l’exploitant demande à la direction générale de l'agriculture et de la nature de s’assurer qu’aucune espèce méritant protection n’est menacée par
-le remblayage. Cas échéant, la direction générale de l'agriculture et de la nature prend les mesures conservatoires qui s’imposent, notamment en faisant déplacer les espèces
+8 Avant chaque phase de remblayage, l’exploitant demande à l’office cantonal de l'agriculture et de la nature (11) de s’assurer qu’aucune espèce méritant protection n’est menacée par
+le remblayage. Cas échéant, l’office cantonal de l'agriculture et de la nature(11) prend les mesures conservatoires qui s’imposent, notamment en faisant déplacer les espèces
 concernées.(9)
 Art. 40 Remise en état des lieux
 1 A l’achèvement du remblayage, l’exploitant avise le département (7) qui fixe les mesures à prendre avant les travaux de remise en état.
@@ -269,17 +269,17 @@ Art. 44 Responsabilité
 Les contrôles de l’administration ne libèrent pas les intéressés de leurs obligations et leur responsabilité.
 Art. 45 Tarifs
 1 Le département (7) perçoit pour la constitution du dossier et l’élaboration du plan d’extraction, un émolument calculé comme suit :
-a) volume global d’exploitation inférieur ou égal à 300 000 m 3 1 500 F
+a) volume global d’exploitation inférieur ou égal à 300 000 m 3 1 500 francs
 volume global d’exploitation supérieur à 300 000 m 3
 
-2 500 F
+2 500 francs
 
 b) dossier fourni avec le projet de plan d’extraction :
 volume global d’exploitation inférieur ou égal à 300 000 m 3
 volume global d’exploitation supérieur à 300 000 m 3
 
-500 F
-1 000 F
+500 francs
+1 000 francs
 
 2 Le département (7) perçoit pour toute autorisation qu’il délivre un émolument calculé comme suit :
 a) volume global d’exploitation inférieur ou égal à 100 000 m 3 : 500 francs;
@@ -325,10 +325,12 @@ R d’application de la loi sur les gravières et exploitations assimilées
 15.05.2014
 25.11.2015
 04.09.2018
+18.02.2019
 
 15.05.2014
 17.05.2016
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
@@ -343,3 +345,4 @@ Remplacement de « service » par « département » : 5, 6/1, 6/2, 16/1, 16/4, 
 8. n.t. : rectification selon 7C/1, B 2 05 (26)
 9. n.t. : 39/8
 10. n.t. : rectification selon 7C/1, B 2 05 (26)
+11. n.t. : rectification selon 7C/1, B 2 05 (39/8)
