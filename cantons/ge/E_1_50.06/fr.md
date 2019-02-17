@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "E 1 50.06"
-title: "Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle"
+title: "Règlement sur le tarif des émoluments de l’office du registre foncier et de la direction de l’information du territoire"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179956/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/179957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31886"
 format: "pdf"
 ---
 
-Règlement sur le tarif des émoluments du
-registre foncier et de la mensuration officielle
-(REmRFMO)
+Règlement sur le tarif des émoluments de l’office
+du registre foncier et de la direction de
+l’information du territoire(4)
+(REmORFDIT)
 
 E 1 50.06
 
@@ -25,8 +26,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d'application et perception
-1 Les prestations publiques accomplies par la direction de la mensuration officielle et par le registre foncier font l'objet d'émoluments perçus, pour le compte de l'Etat, par l'office du
-registre foncier et de la mensuration officielle.(3)
+1 Les prestations publiques accomplies par la direction de l’information du territoire (4) et par l’office du registre foncier(4) font l'objet d'émoluments perçus, pour le compte de l'Etat, par
+l'office du registre foncier (4).
 2 Les émoluments et prix prévus pour la vente du plan de ville et autres produits cartographiques sont exclus du champ d'application du présent règlement.
 3 L'émolument est dû par le requérant.
 4 L'émolument peut être exigé avant l'exécution de l'opération.
@@ -36,49 +37,44 @@ registre foncier et de la mensuration officielle.(3)
 Chapitre II Emoluments
 Art. 2 Immeubles
 Les émoluments sont fixés à :
-a) pour l'inscription d'une mutation parcellaire, par dossier de mutation, traitement des droits existants compris 1 500 F
+a) pour l'inscription d'une mutation parcellaire, par dossier de mutation, traitement des droits existants compris 1 500 francs
 b) pour l'inscription ou la modification d'une propriété par étages, traitement des droits existants compris
 
-1 500 F
+1 500 francs
 
 c) pour l'immatriculation d'un droit distinct et permanent
 
-500 F
+500 francs
 
 Art. 3 Propriété
 Il est perçu pour toute inscription relative à la propriété :
 a) 0,25% du prix de l'immeuble ou de la valeur équivalant à 20 fois la rente d'un droit distinct et permanent ou, à défaut, de l'estimation fiscale, sans déduction des accessoires, et
-au maximum 40 000 F par opération. En cas d'échange, l'émolument est calculé sur la valeur totale des immeubles échangés. En cas d'acte portant sur une part indivise,
+au maximum 40 000 francs par opération. En cas d'échange, l'émolument est calculé sur la valeur totale des immeubles échangés. En cas d'acte portant sur une part indivise,
 l'émolument est calculé proportionnellement à cette part;
 b) en cas de mutation successorale ou de partage successoral, de délivrance de legs, de donation, de transfert résultant d'une liquidation du régime matrimonial ou d'une
-opération soumise à la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003, l'émolument est fixé à 500 F.
+opération soumise à la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003, l'émolument est fixé à 500 francs.
 Art. 4 Gages immobiliers
 Il est perçu, pour l'inscription ou l'augmentation d'un gage immobilier conventionnel, radiation totale comprise, 0,1% du montant de la créance ou de son augmentation, au maximum
-20 000 F par gage.
+20 000 francs par gage.
 Art. 5 Servitudes et charges foncières
 Les émoluments sont fixés à :
 a) pour l'inscription d'une servitude ou d'une charge foncière, radiation totale comprise
 
-300 F
+300 francs
 
 b) pour la modification d'une servitude ou d'une charge foncière, à l'exclusion des cas prévus à l'article 2
 
-300 F
+300 francs
 
 Art. 6 Annotations et mentions
-Pour l'inscription ou la modification d'une annotation ou d'une mention, radiation totale comprise, l'émolument est fixé à 300 F
+Pour l'inscription ou la modification d'une annotation ou d'une mention, radiation totale comprise, l'émolument est fixé à 300 francs
 
 Art. 7 (3) Consultation
-Pour la consultation du registre foncier ou de la documentation cadastrale, nécessitant le concours d’un collaborateur du registre foncier ou de la direction de la mensuration
-officielle, ou pour toute recherche spécifique, effectuée pour un requérant privé, l'émolument est fixé, par heure, à
-
-200 F
-
+Pour la consultation du registre foncier ou de la documentation cadastrale, nécessitant le concours d’un collaborateur de l’office du registre foncier (4) ou de la direction de 200 francs
+l’information du territoire(4), ou pour toute recherche spécifique, effectuée pour un requérant privé, l'émolument est fixé, par heure, à
 Art. 8 (3) Attestation et extrait
-Pour chaque attestation ou extrait certifié conforme par le registre foncier ou par la direction de la mensuration officielle sur un support papier, l'émolument est fixé à
-
-50 F
-
+Pour chaque attestation ou extrait certifié conforme par l’office du registre foncier (4) ou par la direction de l’information du territoire (4) sur un support papier, l'émolument est 50 francs
+fixé à
 Art. 9 Exonération
 1 Aucun émolument n'est perçu lorsque :
 a) les frais de l'opération sont à la charge de l'Etat de Genève;
@@ -87,8 +83,8 @@ de Genève;
 c) les frais de l'opération sont à la charge d'une institution reconnue, de par la loi, d'utilité publique;
 d) l'opération a, compte tenu de son but d'utilité publique ou cultuel, fait l'objet d'une décision d'exonération fiscale totale; (1)
 e) l'opération est déterminée par des améliorations du sol au sens de la loi sur les améliorations foncières, du 5 juin 1987.
-2 Pour les opérations qui, compte tenu de leur but d'utilité publique ou cultuel, ont fait l'objet d'une exonération fiscale partielle, le registre foncier applique une exonération partielle au
-même prorata.(1)
+2 Pour les opérations qui, compte tenu de leur but d'utilité publique ou cultuel, ont fait l'objet d'une exonération fiscale partielle, l’office du registre foncier (4) applique une exonération
+partielle au même prorata.(1)
 3 La justification de l'exonération doit figurer dans l'acte ou y être annexée. (1)
 Art. 10(3) Rapports
 Pour le terme de chaque législature, le département compétent adresse au Conseil d'Etat un rapport sur l'application du présent règlement, mettant notamment en évidence ses
@@ -101,8 +97,8 @@ a) le règlement fixant le tarif des émoluments du registre foncier, du 7 septe
 b) le règlement fixant le tarif des émoluments du service de la mensuration officielle, du 13 décembre 2006.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 2011.
-Art. 13(1) Disposition transitoire
 
+Art. 13(1) Disposition transitoire
 Modification du 9 novembre 2011
 
 1 Demeurent réservées les conventions suivantes, venant à échéance au 31 décembre 2014 :
@@ -121,7 +117,8 @@ Intitulé
 
 E 1 50.06
 
-R sur le tarif des émoluments du registre foncier et de la mensuration officielle
+R sur le tarif des émoluments de l’office du registre foncier et de la direction de l’information du
+territoire
 
 Date d'adoption
 
@@ -134,12 +131,15 @@ Entrée en vigueur
 09.11.2011
 29.05.2013
 25.06.2014
+18.02.2019
 
 17.11.2011
 05.06.2013
 02.07.2014
+18.02.2019
 
 Modifications :
 1. n. : (d. : 9/2 >> 9/3) 9/2, 13; n.t. : 9/1d
 2. n.t. : cons.
 3. n.t. : 1/1, 7, 8, 10
+4. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 7, 8, 9/2)
