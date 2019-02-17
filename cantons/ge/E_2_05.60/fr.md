@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.60"
 title: "Règlement relatif aux interprètes et traducteurs mis en œuvre par le pouvoir judiciaire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180379/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/180380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31997"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Art. 4 Inscription
 – ne pas faire l'objet d'un acte de défaut de biens et ne pas être en état de faillite;
 – satisfaire aux exigences de formation professionnelle précisées aux articles 8 (interprètes) et 12 (traducteurs) du présent règlement.
 2 L'interprète ou le traducteur qui souhaite être inscrit au registre donne par écrit son accord aux démarches que le pouvoir judiciaire entreprendra pour s'assurer du respect des
-conditions précitées, notamment auprès du Ministère public, de la police, de l'office des poursuites et de l'office des faillites.
+conditions précitées, notamment auprès du Ministère public, de la police, de l'office cantonal des poursuites(1) et de l'office cantonal des faillites (1).
 Art. 5 Obligation de confidentialité
 1 L'interprète ou le traducteur est tenu de garder le secret le plus absolu sur toutes les données et informations, quelle qu'en soit leur nature, auxquelles il aura accès dans le cadre de
 son mandat.
@@ -78,23 +78,24 @@ Le pouvoir judicaire peut, à titre exceptionnel, recourir aux services d'un int
 a) lorsqu'il s'avère impossible de mandater un interprète figurant au registre à temps pour que l'audience nécessitant son intervention puisse se tenir;
 b) lorsque le registre ne contient, pour la langue considérée, aucun interprète satisfaisant aux exigences formulées à l'article précédent.
 Art. 10 Tarifs
-1 Le tarif est de 80 F par heure.
+1 Le tarif est de 80 francs par heure.
 2 La première heure d'interprétation est payée quelle que soit la durée de l'intervention. Le temps est ensuite décompté par demi-heure commencée.
 3 Une majoration de 25% est ajoutée au tarif susmentionné lorsque l'intervention est faite les samedis, dimanches et jours fériés, ainsi qu’entre 20 h 00 et 6 h 00.
 4 Des dérogations au tarif sont possibles pour les interprètes en langue des signes.
 5 Les déplacements ne sont pas indemnisés. Des exceptions sont possibles en cas de domicile éloigné de plus de 100 km du canton.
 Art. 11 Annulation d'audience
 1 Aucune indemnité n'est due si l'audience est annulée plus de 24 heures à l'avance.
-2 En cas d'annulation de l'audience moins de 24 heures à l'avance, le pouvoir judiciaire verse une rémunération forfaitaire de 80 F.
-3 La rémunération forfaitaire est portée à 150 F si l'audience annulée était prévue pour une demi-journée ou plus et à 300 F si l'audience annulée était prévue pour plus d'une journée.
+2 En cas d'annulation de l'audience moins de 24 heures à l'avance, le pouvoir judiciaire verse une rémunération forfaitaire de 80 francs.
+3 La rémunération forfaitaire est portée à 150 francs si l'audience annulée était prévue pour une demi-journée ou plus et à 300 francs si l'audience annulée était prévue pour plus d'une
+journée.
 
 Titre III Traducteurs
 Art. 12 Exigences professionnelles
 1 Pour être inscrits au registre, les traducteurs mis en œuvre par le pouvoir judiciaire doivent être titulaires :
 a) d’un diplôme universitaire de traduction (niveau master), ou
 b) d'un diplôme universitaire d’interprétation (niveau master) et justifier de quelques années d'expérience dans la traduction, ou
-c) d'un diplôme universitaire (niveau master), de préférence en droit ou en lettres, justifier de quelques années d'expérience dans la traduction, de préférence dans le domaine
 
+c) d'un diplôme universitaire (niveau master), de préférence en droit ou en lettres, justifier de quelques années d'expérience dans la traduction, de préférence dans le domaine
 juridique, et posséder une maîtrise orale et écrite approfondie du français, ainsi que de l’autre langue, ou
 d) pour les langues rares pour lesquelles il y a pénurie de traducteurs, d'un diplôme universitaire de préférence en droit ou en lettres (niveau master) et justifier de quelques
 années d'expérience dans la traduction ou l’interprétation de préférence dans le domaine juridique ou, à défaut d'un diplôme universitaire, posséder une maîtrise orale et écrite du
@@ -112,17 +113,17 @@ réserve et sans limitation au pouvoir judiciaire.
 Art. 15 Tarif
 1 Les traductions sont rétribuées selon une tarification par page de 1 800 caractères (espaces compris). Les chiffres et tableaux sont convertis en pages normalisées.
 2 Le texte en français fait foi pour le calcul des pages.
-3 Le prix minimum par mandat est de 80 F.
+3 Le prix minimum par mandat est de 80 francs.
 4 Le tarif par page est fixé par groupe de langues, comme suit :
 Langues indo-européennes :
 – langues latines et germaniques :
 
-90 F
+90 francs
 
-– autres langues indo-européennes : 115 F
+– autres langues indo-européennes : 115 francs
 Langues non indo-européennes :
 
-128 F
+128 francs
 
 5 Pour les traductions volumineuses, le tarif est réduit de 10% à compter de la 51 e page et de 20% à compter de la 101 e page.
 6 Pour toute traduction de plus de 3 pages à rendre dans les 24 heures, le tarif est majoré de 50%.
@@ -130,7 +131,8 @@ Art. 16 Vérification d'une traduction
 Les travaux de vérification d'une traduction sont de 50% du tarif applicable selon les dispositions du précédent article.
 Art. 17 Documents multiples
 Lorsque le traducteur est appelé, dans le cadre d’un même mandat, à traduire plusieurs documents dont seuls quelques éléments (références, chiffres, noms, etc.) varient, sans
-modification du corps du texte, le premier document traduit est facturé conformément au tarif fixé à l'article 15; les autres documents sont facturés à raison de 10 F par page modifiée.
+modification du corps du texte, le premier document traduit est facturé conformément au tarif fixé à l'article 15; les autres documents sont facturés à raison de 10 francs par page
+modifiée.
 
 Titre IV Dispositions finales et transitoires
 Art. 18 Interprètes et traducteurs déjà inscrits dans la base de données du pouvoir judiciaire
@@ -147,10 +149,17 @@ E 2 05.60
 
 R relatif aux interprètes et traducteurs mis en œuvre par le pouvoir judiciaire
 
-Modification : néant
-
 Date d'adoption
-29.10.2015
 
 Entrée en vigueur
+
+29.10.2015
+
 01.01.2016
+
+18.02.2019
+
+18.02.2019
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
