@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/170934/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/170935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -26,15 +26,15 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (9) Autorités compétentes
-1 Le département de l’environnement, des transports et de l’agriculture (24) (ci‑après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19
-décembre 1958, et de ses dispositions d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
+1 Le département chargé des transports (34) (ci-après : département) est l'autorité d'exécution de la loi fédérale sur la circulation routière, du 19 décembre 1958, et de ses dispositions
+d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.(12)
 2 Le département est également l'autorité compétente pour accorder toutes autorisations ou prendre toutes décisions concernant les conducteurs et les véhicules au sens de l'article 9
 de la loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987 (ci-après : la loi), et que la législation fédérale n'attribue pas à une autre autorité. (26)
 3 La police est compétente pour placer les signaux indiquant des mesures temporaires ne dépassant pas 8 jours ainsi que pour placer ou enlever les signaux ne faisant pas l’objet
 d’une réglementation locale du trafic au sens de l’article 3 de la loi.
 4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses celles ne dépassant pas 8 jours. Il est également habilité, en sus de la police,
 à dénoncer les chauffeurs de camions qui commettent des infractions liées aux chantiers.
-5 Le département de la sécurité et de l'économie est l'autorité d'exécution des articles 9A à 11 de la loi. (26)
+5 Le département chargé de la sécurité (34) est l'autorité d'exécution des articles 9A à 11 de la loi. (26)
 Art. 1A (31) Communes
 1 Sont de la compétence des communes, au sens de l'article 2, alinéa 3, de la loi :
 a) la pose de signaux de danger;
@@ -50,8 +50,8 @@ Art. 2 Enquête publique
 1 Le département désigne ceux de ses services auprès desquels les dossiers des projets de réglementation locale du trafic faisant l’objet d’une enquête publique peuvent être
 consultés.
 2 Le département peut également prévoir la consultation de ces dossiers auprès de l’autorité administrative de la commune de site.
-Art. 3 (12) Préavis du département de la sécurité et de l’économie (24)
-Le préavis du département de la sécurité et de l’économie (24), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
+Art. 3 (12) Préavis du département chargé de l’économie (34)
+Le préavis du département chargé de l’économie (34), au sens de l’article 5, alinéa 2, de la loi, se fonde sur une analyse des conséquences économiques de la réglementation
 envisagée et doit tenir compte, notamment, de l’accessibilité du public dans les zones d’intense activité commerciale prises en considération.
 Art. 4 Coordination
 1 Lorsqu’un projet de réglementation locale du trafic implique des aménagements de voirie ou d’autres modifications des lieux, le département ainsi que les autres départements
@@ -61,11 +61,13 @@ intéressés coordonnent les publications de leurs enquêtes publiques et de leu
 Art. 5 (21) Parcomètres
 Aux endroits où la durée de parcage des voitures automobiles est contrôlée au moyen de parcomètres ou horodateurs, le conducteur doit acquitter une taxe horaire selon le tarif
 suivant :
-a) 2,80 F à l’intérieur de la zone délimitée par les rues et places de la Ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc, quai Wilson, avenue
-de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï, avenue Edmond-Vaucher, avenue HenriGolay, avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des Acacias, rue des Epinettes, rue des Mouettes, quai du ChevalBlanc du numéro 3 à la route des Acacias sur la rive gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin Rieu, avenue de
-l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives,
+a) 2,80 francs à l’intérieur de la zone délimitée par les rues et places de la Ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc, quai Wilson,
+avenue de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï, avenue Edmond-Vaucher, avenue
+Henri-Golay, avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des Acacias, rue des Epinettes, rue des Mouettes, quai du
+Cheval-Blanc du numéro 3 à la route des Acacias sur la rive gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin Rieu, avenue
+de l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives,
 quai Gustave-Ador jusqu’à la place de Traînant sur la rive droite de l’Arve et la rive gauche du Rhône et du lac;
-b) 1,50 F en dehors de la zone définie à la lettre a et dans tout le reste du canton.
+b) 1,50 franc en dehors de la zone définie à la lettre a et dans tout le reste du canton.
 Art. 5A (27)
 Art. 6 Heures de pointe
 1 Les heures de pointe de la circulation sont :
@@ -75,7 +77,7 @@ c) de 17 h à 19 h 30.
 2 Le département peut, pour des raisons sérieuses, modifier en tout ou partie le régime des heures de pointe pour une durée n’excédant pas 6 mois. La décision est publiée dans la
 Feuille d’avis officielle.
 Art. 7 (14) Signalisation pour des tiers
-Le département perçoit un émolument de 400 F pour les frais de procédure relatifs aux décisions prises en application de l'article 8 de la loi.
+Le département perçoit un émolument de 400 francs pour les frais de procédure relatifs aux décisions prises en application de l'article 8 de la loi.
 
 Chapitre IIA(6) Zones de parcage
 Art. 7A (12) Secteurs
@@ -88,7 +90,7 @@ Sont considérées comme voitures automobiles des résidents :
 a) les voitures automobiles immatriculées à Genève dont le titulaire du permis de circulation a son domicile à l'intérieur du secteur et y réside effectivement (habitants) et ne
 dispose pas déjà d'une place de parking en tant que propriétaire ou locataire dans la zone de domicile (excepté les zones B et BB) et les zones adjacentes;(33)
 b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis
-du département de la sécurité et de l'économie(24), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation. (12)
+du département chargé de la sécurité(34), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation. (12)
 Art. 7C (9) Macarons
 
 1 L'autorisation pour les voitures automobiles des résidents peut être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation, comporte
@@ -103,10 +105,11 @@ de fin de validité.(33)
 Art. 7D (6) Procédure
 1 La gestion des macarons est effectuée par la Fondation des parkings. (9)
 2 Le département exerce une tâche de surveillance. Il rend au besoin une décision motivée et comportant l’indication de la voie de recours sur la qualité d’ayant droit; un émolument de
-100 F est perçu.
+100 francs est perçu.
 Art. 7E(21) Tarif
-1 Les ayants droit peuvent obtenir un macaron valable 12 mois contre paiement d'une taxe de 200 F pour les habitants et de 400 F pour les exploitations.
-2 En cas de restitution anticipée du macaron, la fraction de la taxe correspondant aux jours non utilisés est remboursée. Des frais administratifs d’un montant de 20 F sont facturés. (33)
+1 Les ayants droit peuvent obtenir un macaron valable 12 mois contre paiement d'une taxe de 200 francs pour les habitants et de 400 francs pour les exploitations.
+2 En cas de restitution anticipée du macaron, la fraction de la taxe correspondant aux jours non utilisés est remboursée. Des frais administratifs d’un montant de 20 francs sont
+facturés.(33)
 Art. 7F (6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus
 remplies sont punissables.
@@ -118,9 +121,9 @@ bénéficiaires de stationner leur véhicule utilitaire et sérigraphié, dans l
 automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
 3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne donnent droit à aucune dérogation aux règles générales de stationnement
 en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa 2.
-4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demi-journée, et de 20 F à la journée.
+4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 francs à la demi-journée, et de 20 francs à la journée.
 5 Des macarons multizones annuels « voitures en libre-service » peuvent, sur préavis du département, être délivrés aux entreprises proposant une offre de voitures automobiles en
-libre-service contre paiement d’une taxe de 480 F. Ces véhicules doivent être sérigraphiés. (30)
+libre-service contre paiement d’une taxe de 480 francs. Ces véhicules doivent être sérigraphiés. (30)
 6 Les articles 7C, alinéas 2, 3, 4 et 7, 7D et 7F sont réservés. (33)
 
 Chapitre IIB(23) Gestion de la compensation
@@ -169,8 +172,8 @@ Art. 7N (23) Simultanéité
 circonstances particulières préalablement communiquées au comité de suivi, au sens de l’article 7O, alinéa 2. La suppression des places de stationnement à usage public sur voirie
 n’intervient qu'à ce moment.
 Art. 7O(23) Comité de suivi
-1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark,
 
+1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark,
 des représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour examiner la mise en œuvre du principe de
 compensation. Sa composition évolue en fonction de l'extension de la zone dense.
 2 Le comité de suivi a un rôle consultatif et a pour mission d'examiner, suivant les projets urbains qui lui sont soumis, le dispositif de compensation à mettre en œuvre parmi les modes
@@ -197,12 +200,12 @@ Art. 9A (3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut excéder :
 a)
 
-52 F(5)
+52 fr.(5)
 pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des 4 doubles leçons
 
 b)
 
-62 F(5)
+62 fr.(5)
 pour l’instruction pratique de base pour motocyclistes (8 h) : chacune des 4 doubles leçons
 
 2 Ce tarif plafond n’inclut pas le prix du manuel d’enseignement nécessaire à l’élève pendant le cours, ni la mise à disposition de motocycles pour l’instruction pratique.
@@ -245,8 +248,8 @@ Art. 16 Dispositions transitoires
 1 Les nouvelles taxes de parcage (parcomètres) mentionnées à l’article 5 entrent en vigueur au fur et à mesure de la pose de nouveaux parcomètres ou de la transformation de ceux
 déjà en service.
 2 Dans l’intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
-a) 0,60 F pour 1 heure;
-b) 0,30 F pour 30 minutes.
+a) 0,60 franc pour 1 heure;
+b) 0,30 franc pour 30 minutes.
 Modification du 18 décembre 2002
 
 3 Les recours interjetés avant le 1 er janvier 2003 contre les décisions prises sur requête pendants devant le Conseil d'Etat sont transmis d'office au Tribunal administratif. Toutefois, le
@@ -256,11 +259,12 @@ Modification du 17 décembre 2003
 
 4 La Commission consultative de la circulation continue son mandat en gardant ses précédentes attributions jusqu'au terme de la législature en cours. Le Conseil des déplacements
 débute son mandat dès la nomination de ses membres. (10)
+
 Modification du 30 janvier 2008
 
 5 Le montant de la redevance, contre paiement de laquelle la brigade du trafic délivre la vignette annuelle prévue à l'article 5A, est diminué si les conducteurs handicapés n'ont pas la
-possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois de retard et intervient dès le 2 e jour de chaque
-mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux
+possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 francs par mois de retard et intervient dès le 2 e jour de
+chaque mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux
 semaines avant cette date.(15)
 Annexe 1 (33)
 Annexe 2 (23)
@@ -355,6 +359,10 @@ Entrée en vigueur
 08.03.2017
 01.07.2017
 
+18.02.2019
+
+18.02.2019
+
 Modifications :
 1. n.t. : 8/2-3
 2. n. : 11/1r-u
@@ -393,4 +401,5 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
 31. n. : 1A
 32. n. : 7I/7; n.t. : 7I/1d, 7I/5, 7J
 33. n. : (d. : 7C/2-4 >> 7C/5-7) 7C/2, 7C/3, 7C/4;
-n.t. :7B/a, 7C/1, 7E/2, 7G/6, annexe 1
+n.t. : 7B/a, 7C/1, 7E/2, 7G/6, annexe 1
+34. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/5, 3 (note), 3, 7B/b)
