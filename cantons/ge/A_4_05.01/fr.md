@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172814/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/172815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -69,7 +69,8 @@ naturalisation suisse et genevoise, qui doit obligatoirement être accompagnée 
 a) un acte tiré du registre de l'état civil suisse datant de moins de 6 mois;
 b) une photographie;
 c) une attestation de l'administration fiscale, datant de moins de 3 mois, certifiant qu'il a intégralement acquitté ses impôts;
-d) une attestation de l'office des poursuites, datant de moins de 3 mois, certifiant qu'il n'a fait l'objet d'aucune poursuite en force ni acte de défaut de biens dans les 5 ans;
+d) une attestation de l'office cantonal des poursuites (27), datant de moins de 3 mois, certifiant qu'il n'a fait l'objet d'aucune poursuite en force ni acte de défaut de biens dans les 5
+ans;
 e) un extrait du casier judiciaire central, datant de moins de 3 mois, ne comportant aucune condamnation révélant un réel mépris de nos lois;
 f) une attestation de connaissance orale de la langue nationale, correspondant à un niveau équivalent ou supérieur au niveau A2 (intermédiaire) du Cadre européen commun de
 référence pour les langues, publié par le Conseil de l'Europe; la maîtrise du français est exigée pour la naturalisation ordinaire;
@@ -95,9 +96,9 @@ Le département perçoit, au moment du dépôt de la requête, un émolument de 
 a) 300 francs pour l'étranger mineur de 11 à 17 ans (procédure allégée);
 b) 850 francs pour l'étranger majeur de moins de 25 ans (procédure allégée);
 c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
+
 d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
 e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
-
 f) 300 francs par enfant compris dans les différents types de procédure.
 Art. 13 Procédure
 1 Le département procède à l’enquête prescrite par la loi. (16)
@@ -176,9 +177,9 @@ Art. 27 Introduction de la requête
 Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
+
 d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
-
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
 Le citoyen genevois qui a en outre une nationalité étrangère acquise ou assurée et désire être libéré des liens de la nationalité suisse et genevoise présente sa requête au Conseil
 d’Etat, par l’intermédiaire d’un représentant diplomatique ou consulaire de la Confédération suisse, accompagnée d’actes officiels établissant son état civil, de la preuve de sa nationalité
@@ -264,6 +265,7 @@ a. : 11/4
 a. : 33/a (d. : 33/b-e >> 33/a-d)
 25. n.t. : 2/e, 12
 26. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
+27. n.t. : rectification selon 7C/1, B 2 05 (11/1d)
 
 24.02.1993
 22.12.1993
@@ -323,8 +325,10 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 
 26.04.2017
 04.09.2018
+18.02.2019
 
 01.06.2017
 04.09.2018
+18.02.2019
 
 Modifications :
