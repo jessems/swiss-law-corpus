@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/177569/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/177570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ décembre 1946, peuvent être admises dans un établissement, sur dérogation.
 2 Une dérogation est accordée sur la base du préavis positif :
 a) de la commission d'indication instituée par les articles 48 et suivants de la loi sur l'intégration des personnes handicapées, du 16 mai 2003; et
 b) de l'organe chargé de la surveillance des soins en application de la loi sur la santé, du 7 avril 2006.
-3 La dérogation fait l'objet d'une décision de la direction générale de l'action sociale. Une directive règle la procédure. (6)
+3 La dérogation fait l'objet d'une décision de l’office de l’action, de l’insertion et de l’intégration sociales (9). Une directive règle la procédure. (6)
 Art. 5 Contrat-type d'accueil
 1 Un contrat-type d'accueil unique, selon modèle approuvé par la direction générale de la santé, est conclu par l'établissement avec chaque résidant. (4)
 2 Il contient notamment :
@@ -334,11 +334,13 @@ Entrée en vigueur
 21.03.2018
 04.09.2018
 15.11.2018
+18.02.2019
 
 07.03.2018
 28.03.2018
 04.09.2018
 15.11.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
@@ -350,3 +352,4 @@ a. : 32/3
 6. n.t. : 4/3
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (9/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (4/3)
