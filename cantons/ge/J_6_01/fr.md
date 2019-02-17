@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 lang: "fr"
-version: "2018-05-19"
-source: "https://www.lexfind.ch/tolv/180524/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/180525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32055"
 format: "pdf"
 ---
@@ -121,10 +121,10 @@ En lien avec la loi sur la formation professionnelle, du 15 juin 2007, les forma
 enfants et les jeunes, ou organisées en leur faveur, peuvent être reconnues comme équivalentes à des stages exigés dans le cursus de la formation professionnelle, en particulier dans
 le domaine de la santé, du social et de l’enseignement. Les conditions d’équivalences sont fixées par voie réglementaire.
 Art. 14 Action socio-éducative et socioculturelle
-1 Le département veille particulièrement à l’organisation et au développement d’actions socio-éducatives et socioculturelles en faveur des enfants et des jeunes conformément à la loi
-relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998.
-2 Il déploie une action socio-éducative au sein d’établissements scolaires publics et dans les réseaux socio-éducatifs, visant à renforcer l’intégration sociale des enfants en vue de
-soutenir leur participation et leur autonomie d’apprentissage, conformément à la loi sur l’instruction publique, du 17 septembre 2015.
+1 Le département de la cohésion sociale et le département (1) veillent particulièrement à l’organisation et au développement d’actions socio-éducatives et socioculturelles en faveur des
+enfants et des jeunes conformément à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998.
+2 Le département (1) déploie une action socio-éducative au sein d’établissements scolaires publics et dans les réseaux socio-éducatifs, visant à renforcer l’intégration sociale des
+enfants en vue de soutenir leur participation et leur autonomie d’apprentissage, conformément à la loi sur l’instruction publique, du 17 septembre 2015.
 Art. 15 Soutien à la parentalité
 1 Le département soutient la parentalité par des actions visant notamment à favoriser la construction d’une relation harmonieuse au sein de la famille, à promouvoir l’intégration sociale
 des membres de la famille et à prévenir les situations de négligences parentales, de comportements à risque et de carences éducatives.
@@ -324,10 +324,17 @@ J 6 01
 
 L sur l’enfance et la jeunesse
 
-Modification : néant
-
 Date d'adoption
-01.03.2018
 
 Entrée en vigueur
+
+01.03.2018
+
 19.05.2018
+
+18.02.2019
+
+18.02.2019
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (14/1, 14/2)
