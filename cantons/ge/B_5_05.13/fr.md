@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.13"
 title: "Règlement sur le télétravail"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179801/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/179802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
@@ -60,13 +60,13 @@ Art. 6 Conduite et contrôle du personnel
 
 Chapitre III Procédure et organisation
 Art. 7 (2) Procédure
-Le télétravail est autorisé, au cas par cas, par le secrétaire général du département concerné, sur proposition du supérieur hiérarchique. Le préavis positif de la direction générale des
-systèmes d’information et du numérique(4) est requis.
+Le télétravail est autorisé, au cas par cas, par le secrétaire général du département concerné, sur proposition du supérieur hiérarchique. Le préavis positif de l’office cantonal des
+systèmes d’information et du numérique(5) est requis.
 Art. 8 Convention de télétravail
 1 Les modalités du télétravail sont fixées par un accord écrit entre la personne concernée, son supérieur hiérarchique et le responsable des ressources humaines du département.
 2 La convention porte en particulier sur les missions faisant l'objet du télétravail, la durée du télétravail, sa répartition, la fréquence des contacts entre le télétravailleur et son supérieur
 hiérarchique, ainsi que sur les aspects de confidentialité absolue.(1)
-3 La direction générale des systèmes d'information et du numérique (4), en concertation avec l'office du personnel de l'Etat, établit les directives qui fixent notamment les moyens et
+3 L’office cantonal des systèmes d'information et du numérique (5), en concertation avec l'office du personnel de l'Etat, établit les directives qui fixent notamment les moyens et
 modalités techniques. (1)
 Art. 9 (1) Part du télétravail
 1 La part du télétravail est d'au minimum une journée non fractionnée par semaine.
@@ -94,12 +94,12 @@ Art. 13 Aménagement de la place de télétravail
 2 L'espace bureau doit pouvoir être fermé à clé ou tout au moins disposer de meubles de rangement pouvant être fermés à clé.
 3 Le télétravailleur doit veiller à ce que son espace bureau soit conforme aux règles de sécurité, d'hygiène et d'ergonomie.
 Art. 14 Outils de travail et matériel de bureau
-1 La direction générale des systèmes d’information et du numérique (4), en accord avec le supérieur hiérarchique, évalue les moyens à mettre en œuvre. (2)
+1 L’office cantonal des systèmes d’information et du numérique (5), en accord avec le supérieur hiérarchique, évalue les moyens à mettre en œuvre. (2)
 2 Le petit matériel de bureau (par exemple papier, trombones) mis à disposition au lieu de service ordinaire peut être utilisé si nécessaire pour le télétravail.
 Art. 15 Support technique
-1 Le télétravailleur peut accéder au service d’assistance de la direction générale des systèmes d’information et du numérique (4) pendant l’horaire ordinaire de travail. (2)
-2 La direction générale des systèmes d’information et du numérique (4) fournit au télétravailleur un service approprié d'appui technique en rapport avec la plateforme d'accès à distance
-au réseau de l'Etat. (2)
+1 Le télétravailleur peut accéder au service d’assistance de l’office cantonal des systèmes d’information et du numérique (5) pendant l’horaire ordinaire de travail. (2)
+2 L’office cantonal des systèmes d’information et du numérique (5) fournit au télétravailleur un service approprié d'appui technique en rapport avec la plateforme d'accès à distance au
+réseau de l'Etat.(2)
 3 L'intervention au domicile du télétravailleur est exclue. (1)
 Art. 16 Coûts
 1 Le télétravail ne donne droit à aucune indemnité.
@@ -173,10 +173,12 @@ Entrée en vigueur
 26.06.2013
 23.08.2017
 04.09.2018
+18.02.2019
 
 03.07.2013
 30.08.2017
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n. : 15/3, 18A;
@@ -185,3 +187,4 @@ a. : 12/3
 2. n.t. : 7, 14/1, 15/1, 15/2
 3. n.t. : 18
 4. n.t. : rectification selon 7C/1, B 2 05 (7, 8/3, 14/1, 15/1, 15/2)
+5. n.t. : rectification selon 7C/1, B 2 05 (7, 8/3, 14/1, 15/1, 15/2)
