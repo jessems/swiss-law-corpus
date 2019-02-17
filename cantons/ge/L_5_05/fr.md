@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2019-01-19"
-source: "https://www.lexfind.ch/tolv/171269/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/171270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -56,9 +56,8 @@ c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les inst
 les installations collectives;
 d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61)
 
-6 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ci-
-
-après : département) est tenu de délivrer l'autorisation de construire.(61)
+6 Dès que les conditions légales sont réunies, le département du territoire(71) (ci-après : département) est tenu de délivrer
+l'autorisation de construire.(61)
 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne
 peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
 8 (69)
@@ -170,11 +169,10 @@ Caducité
 d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la
 procédure, y compris une éventuelle instance devant une juridiction fédérale.
 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le
-
 département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de
 démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent
-alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le
-département de l’environnement, des transports et de l’agriculture(58) en relation avec une autorisation de construire.(30)
+alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées(71) en
+relation avec une autorisation de construire.(30)
 Prolongation
 
 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département
@@ -187,7 +185,6 @@ Art. 5 Demande préalable
 Objet
 
 1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et
-
 la dévestiture du projet présenté.
 Conversion
 
@@ -251,9 +248,8 @@ constructions ou installations neuves ou modifiées ouvertes à un large public.
 Dossier de cadastration
 
 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de
+cadastration doit être communiqué à la direction de l’information du territoire(71).
 
-cadastration doit être communiqué à l’office du registre foncier et de la mensuration officielle(58) du département de
-l’aménagement, du logement et de l’énergie(58).
 Art. 8 Visite des constructions, installations et dépôts
 1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les constructions, les
 installations et les dépôts en tout genre.
@@ -1021,10 +1017,10 @@ Art. 82 Dispositions applicables
 l’aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5e zone de la
 présente loi.
 2 En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000,
+le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, de l’office cantonal de
+l’agriculture et de la nature(71); de même, sur préavis dudit office(71), la caducité d’une autorisation, au sens de l’article
 
-le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, du département chargé
-de l’agriculture; de même, sur préavis dudit département, la caducité d’une autorisation, au sens de l’article 40, alinéa 5, de
-cette ordonnance, pourra être constatée.(32)
+40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
 
 Chapitre IX Zones protégées
 
@@ -1389,8 +1385,8 @@ Art. 122 Responsabilité des propriétaires
 Les propriétaires sont responsables, dans l’application de la présente loi et sous réserve des droits civils, de la sécurité et de
 la salubrité des constructions et installations.
 Art. 123 Eau de puits
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de l’emploi,
-des affaires sociales et de la santé(58).
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la sécurité,
+de l’emploi et de la santé(71).
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d’eau, la qualité de l’eau des puits et des fontaines alimentées
 par des sources.
@@ -1482,15 +1478,15 @@ foncier.
 Titre VI Sanctions et voies de recours
 Chapitre I Sanctions administratives
 Art. 137 Amendes
-1 Est passible d’une amende administrative de 100 F à 150 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 francs à 150 000 francs tout contrevenant :
 
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en
 vertu de celle-ci.(43)
 
-2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre ouvrage a été
-entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
+2 Le montant maximum de l’amende est de 20 000 francs lorsqu’une construction, une installation ou tout autre ouvrage a
+été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction. Constituent notamment
 
 des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et
@@ -1673,15 +1669,11 @@ Modifications du 1er novembre 2018
 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en
 vigueur.(70)
 
-Intitulé
-
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-L sur les constructions et les installations diverses
 
 14.04.1988
 
@@ -1700,8 +1692,6 @@ L sur les constructions et les installations diverses
 11.11.1989
 
 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2,
-(d. : 59/8 >> 59/11) 59/8-10;
-n.t. : 15/2, 36, 42, 59/2, 77/2
 
 05.10.1989
 
@@ -1726,17 +1716,14 @@ n.t. : 15/2, 36, 42, 59/2, 77/2
 13.06.1992
 
 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6;
-n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c,
-42 (note), 59/7
 
 18.09.1992
 
 14.11.1992
 
-8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C),
-section 2 du chap. II du titre III (119D-119H),
-section 3 du chap. II du titre III, 119I;
-n.t. : 113/3, 119
+8. n. : chap. I du titre III, chap. II du titre III, section 1 du
+chap. II du titre III (119A-119C), section 2 du chap. II du titre
+III (119D-119H),
 
 09.04.1992
 
@@ -1760,7 +1747,8 @@ n.t. : 113/3, 119
 
 26.03.1994
 
-12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123)
+12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1,
+105, 123)
 
 28.04.1994
 
@@ -1777,6 +1765,27 @@ n.t. : 113/3, 119
 21.10.1994
 
 01.04.1995
+
+RSG
+
+L 5 05
+
+Intitulé
+
+L sur les constructions et les
+installations diverses
+
+Modifications :
+
+(d. : 59/8 >> 59/11) 59/8-10;
+n.t. : 15/2, 36, 42, 59/2, 77/2
+
+n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a,
+36/c,
+42 (note), 59/7
+
+section 3 du chap. II du titre III, 119I;
+n.t. : 113/3, 119
 
 15. n.t. : 59/4b, 75/1, 75/3
 
@@ -1807,12 +1816,6 @@ n.t. : 113/3, 119
 25.01.1996
 
 23.03.1996
-
-RSG
-
-L 5 05
-
-Modifications :
 
 20. n. : titre IIIA, 118A
 
@@ -1850,7 +1853,8 @@ Modifications :
 
 05.08.1999
 
-26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1
+26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3,
+149/1
 
 11.06.1999
 
@@ -1875,8 +1879,6 @@ Modifications :
 10.11.2001
 
 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI;
-a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119,
-119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
 05.10.2001
 
@@ -1905,6 +1907,10 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 01.04.2004
 
 29.05.2004
+
+a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III,
+119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II
+du titre III, 119I
 
 35. n.t. : 59/1, 59/4
 
@@ -1937,29 +1943,25 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 20.11.2007
 
 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2;
-n.t. : 113 (note)
 
 16.12.2007
 
 29.01.2008
 
-41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7,
-(d. : 29/2-3 >> 29/3-4) 29/2;
-n.t. : 23/2, 23/3, 27/2, 27/3
+41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2,
+27/4, 27/5, 27/6, 27/7,
 
 22.02.2008
 
 22.04.2008
 
 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143;
-a. : 150
 
 18.09.2008
 
 01.01.2009
 
 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3;
-n.t. : 7, 137/1, 137/5
 
 17.09.2009
 
@@ -1989,8 +1991,9 @@ n.t. : 7, 137/1, 137/5
 
 01.01.2011
 
-48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2
-du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1,
+48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III
+du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1,
+145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1,
 149/2)
 
 01.01.2011
@@ -1998,8 +2001,6 @@ du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du 
 01.01.2011
 
 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3,
-(d. : 145/4 >> 145/5) 145/4, 156;
-n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 
 28.01.2011
 
@@ -2023,15 +2024,26 @@ n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 
 03.09.2012
 
-53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3;
-n.t. : 83/1, 94/1
+n.t. : 113 (note)
+
+(d. : 29/2-3 >> 29/3-4) 29/2;
+n.t. : 23/2, 23/3, 27/2, 27/3
+
+a. : 150
+
+n.t. : 7, 137/1, 137/5
+
+(d. : 145/4 >> 145/5) 145/4, 156;
+n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
+
+53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. :
+106/3 >> 106/4) 106/3;
 
 16.11.2012
 
 12.01.2013
 
 54. n. : 59/4bis;
-n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 
 30.11.2012
 
@@ -2050,7 +2062,6 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 01.02.2014
 
 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2;
-n.t. : 3A/2, 4/1
 
 24.01.2014
 
@@ -2111,7 +2122,6 @@ n.t. : 3A/2, 4/1
 29.07.2017
 
 67. n. : 93A/4, 93A/5;
-n.t. : 85, 93, 93A/3, 96, 106
 
 22.09.2017
 
@@ -2123,16 +2133,32 @@ n.t. : 85, 93, 93A/3, 96, 106
 
 15.11.2017
 
-69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et
-ACST/3/2018)
+69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour
+de justice ACST/2/2018 et ACST/3/2018)
 
 05.03.2018
 
 05.03.2018
 
 70. n. : 156/3;
-n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
 
 01.11.2018
 
 19.01.2019
+
+71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2,
+123)
+
+18.02.2019
+
+18.02.2019
+
+n.t. : 83/1, 94/1
+
+n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
+
+n.t. : 3A/2, 4/1
+
+n.t. : 85, 93, 93A/3, 96, 106
+
+n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
