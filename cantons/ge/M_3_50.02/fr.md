@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176065/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/176066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Art. 2 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
 a) la direction générale de la santé;
 b) le service de la consommation et des affaires vétérinaires, soit pour lui le vétérinaire cantonal;
-c) la direction générale de l'agriculture et de la nature. (4)
+c) l’office cantonal de l'agriculture et de la nature (7).
 Art. 3 Compétences de la direction générale de la santé et du service de la consommation et des affaires vétérinaires
 1 Le vétérinaire cantonal dirige les affaires vétérinaires du service de la consommation et des affaires vétérinaires, service cantonal spécialisé en matière de protection des animaux au
 sens de la législation fédérale.
@@ -61,7 +61,7 @@ Art. 5 Commission cantonale pour la protection des animaux
 Composition
 
 2 Le Conseil d'Etat désigne 10 membres, sur proposition du service de la consommation et des affaires vétérinaires :
-a) 1 représentant de la direction générale de l'agriculture et de la nature; (4)
+a) 1 représentant de l’office cantonal de l'agriculture et de la nature (7);
 b) 1 représentant du service de la consommation et des affaires vétérinaires;
 c) 1 représentant de la société genevoise des vétérinaires;
 d) 2 représentants des sociétés protectrices des animaux dont le siège est à Genève;
@@ -130,14 +130,13 @@ la consommation et des affaires vétérinaires conformément à la loi fédéral
 2 Pour autoriser la détention d'animaux dont la garde et les soins sont particulièrement difficiles, le service de la consommation et des affaires vétérinaires doit faire appel à un expert
 indépendant choisi d'entente avec le requérant. L'expertise est à la charge de ce dernier.
 Art. 8 Contrôle de la détention et des unités d'élevage dans l'agriculture
-1 Le service de la consommation et des affaires vétérinaires, en collaboration avec la direction générale de l'agriculture et de la nature, contrôle la détention et les soins donnés aux
-unités d'élevage dans l'agriculture.(4)
+1 Le service de la consommation et des affaires vétérinaires, en collaboration avec l’office cantonal de l'agriculture et de la nature (7), contrôle la détention et les soins donnés aux unités
+d'élevage dans l'agriculture.(4)
 2 Il s'assure que la législation fédérale sur la protection des animaux est respectée.
 3 La mission de coordination prévue par l'article 4 de l'ordonnance fédérale sur la coordination des inspections dans les exploitations agricoles, du 14 novembre 2007, est assurée par
-la direction générale de l'agriculture et de la nature, laquelle se charge de la coordination des inspections.(4)
-4 Après concertation, le service de la consommation et des affaires vétérinaires ou la direction générale de l'agriculture et de la nature peut confier les contrôles des unités d'élevage
-dans l'agriculture à des organisations ou des entreprises accréditées, pour autant que ces dernières respectent les exigences légales fédérales et cantonales en la matière.(4)
-
+l’office cantonal de l'agriculture et de la nature (7), lequel se charge de la coordination des inspections. (4)
+4 Après concertation, le service de la consommation et des affaires vétérinaires ou l’office cantonal de l'agriculture et de la nature (7) peut confier les contrôles des unités d'élevage dans
+l'agriculture à des organisations ou des entreprises accréditées, pour autant que ces dernières respectent les exigences légales fédérales et cantonales en la matière.(4)
 Art. 9 Contrôle de la détention des animaux de compagnie et des animaux sauvages ainsi que des commerces d'animaux
 1 Le service de la consommation et des affaires vétérinaires inspecte les conditions de détention des animaux de compagnie et des animaux sauvages, les refuges et les pensions
 d'animaux ainsi que les commerces d'animaux conformément aux exigences de la loi fédérale et de l'ordonnance fédérale en vigueur.
@@ -163,7 +162,7 @@ Art. 11 Emoluments
 2 Les contrôles, interventions et inspections des organes d'exécution dans le cadre de l'application de la loi fédérale sont également soumis à émolument.
 Art. 12(4) Assistance des agents publics
 Dans l'exécution de sa tâche, le service de la consommation et des affaires vétérinaires peut se faire assister de la police cantonale, des agents de la police municipale et des agents
-de la direction générale de l'agriculture et de la nature ainsi que des préposés de l'administration fédérale des douanes.
+de l’office cantonal de l'agriculture et de la nature(7) ainsi que des préposés de l'administration fédérale des douanes.
 Art. 13 Constatation des infractions
 Les agents de la force publique et tout autre fonctionnaire ayant mandat de veiller à l'observation de la législation sur la protection des animaux, notamment les agents de la police
 municipale, les agents de la police cantonale et les gardes de l'environnement, sont compétents pour prendre les dispositions nécessaires, afin de prévenir ou faire cesser les actes
@@ -207,6 +206,7 @@ Entrée en vigueur
 25.11.2015
 14.05.2018
 04.09.2018
+18.02.2019
 
 03.09.2012
 04.03.2013
@@ -214,6 +214,7 @@ Entrée en vigueur
 17.05.2016
 14.05.2018
 04.09.2018
+18.02.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -222,3 +223,4 @@ Modifications :
 4. n.t. : 2/c, 5/2a, 8/1, 8/3, 8/4, 12; a. : 2/d
 5. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 6°cons., 7°cons., 1, 6/3, 17)
 6. n.t. : rectification selon 7C/1, B 2 05 (1)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/c, 5/2a, 8/1, 8/3, 8/4, 12)
