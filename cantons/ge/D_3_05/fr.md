@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/170887/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/170888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -2711,6 +2711,7 @@ a. : 312, 313/3, 313/4, 314/4
 248. n.t. : titre III de la 1 re partie, 217/5, 219/1, 219/3, 263/2, 263/3, 287/a, 288;
 a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
 249. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456)
+250. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2724,3 +2725,4 @@ a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275,
 13.10.2016 01.07.2017
 27.04.2018 01.01.2019
 04.09.2018 04.09.2018
+18.02.2019 18.02.2019
