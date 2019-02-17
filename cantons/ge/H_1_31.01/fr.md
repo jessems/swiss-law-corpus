@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31.01"
 title: "Règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/180464/fr"
+version: "2019-02-18"
+source: "https://www.lexfind.ch/tolv/180465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32029"
 format: "pdf"
 ---
@@ -28,8 +28,9 @@ Art. 1 Objet
 Le présent règlement désigne les autorités cantonales compétentes pour l'exécution de la loi, règle les modalités d'exécution
 de celle-ci, fixe le montant de la taxe annuelle pour usage accru du domaine public et le montant des émoluments.
 Art. 2 Autorités compétentes
-1 Le département de l'emploi et de la santé(2) (ci-après : département) est chargé de l'exécution de la loi et du présent
-règlement.
+1 Le département de la sécurité, de l'emploi et de la santé(4) (ci-après : département) est chargé de l'exécution de la loi et
+
+du présent règlement.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (ci-après : service).
 
 3 Sont réservées les dispositions spéciales de la loi et du présent règlement attribuant des compétences à d'autres autorités.
@@ -331,9 +332,8 @@ Art. 23 Délivrance de l'autorisation
 condition mentionnée à la lettre b dudit alinéa est examinée conformément à l'article 6 du présent règlement.
 2 L'autorisation délivrée par le service précise la date de son échéance.
 
-3 Sur présentation de l'autorisation, la direction générale des véhicules accorde l'immatriculation correspondante au
-
-requérant réalisant les obligations résultant du droit fédéral.
+3 Sur présentation de l'autorisation, l’office cantonal des véhicules(4) accorde l'immatriculation correspondante au requérant
+réalisant les obligations résultant du droit fédéral.
 4 L'usage accru du domaine public ou des signes distinctifs des voitures de taxi avant l'obtention de l'immatriculation
 correspondante est strictement interdit.
 
@@ -452,9 +452,8 @@ a) que le taxi est libre et en service, respectivement qu'il est occupé et en s
 b) que le tarif I ou II au sens de l'article 32, alinéa 2, est appliqué à la course.
 6 Lorsque le taxi n’est pas en service ou est utilisé pour l'usage privé, l’enseigne lumineuse doit être masquée ou démontée.
 
-7 Seules les entreprises agréées par la direction générale des véhicules sont autorisées à monter et/ou réparer ces appareils.
+7 Seules les entreprises agréées par l’office cantonal des véhicules(4) sont autorisées à monter et/ou réparer ces appareils.
 La liste des entreprises concernées est fournie sur demande.
-
 Art. 32 Tarifs maximaux
 1 Les tarifs des taxis sont fixés librement dans les limites définies aux alinéas 2 et 3. L'alinéa 6 est réservé.
 
@@ -463,17 +462,17 @@ suivants :
 
 a) prise en charge :
 
-6,30 F
+6,30 francs
 
 b) prise en charge dans le périmètre de l'Aéroport international de Genève :
 
-7,80 F
+7,80 francs
 
 c) kilomètre parcouru / tarif I :
 (de 6 h 31 à 20 h 30, sauf le samedi dès 18 h,
 le dimanche et les jours fériés) :
 
-3,20 F
+3,20 francs
 
 d) kilomètre parcouru / tarif II :
 (de 20 h 31 à 6 h 30, le samedi dès 18 h,
@@ -481,22 +480,22 @@ le dimanche et les jours fériés ou transport
 de plus de 3 personnes) :
 e) temps d’attente par heure :
 
-3,80 F
-60,00 F
+3,80 francs
+60,00 francs
 
 3 Les tarifs maximaux des suppléments pour bagages sont les suivants :
 a) par bagage de 5 kg à 30 kg,
 paire de skis ou par chien :
 
-1,50 F
+1,50 franc
 
 b) par bagage de plus de 30 kg :
 
-3,00 F
+3,00 francs
 
 c) transport des bagages, depuis le taxi au domicile ou à l’étage, par objet :
 
-1,50 F
+1,50 franc
 
 4 Aucun autre supplément que ceux mentionnés à l'alinéa 3 ne peut être demandé. Le transport des chiens d’assistance et
 des dispositifs destinés aux personnes en situation de handicap est gratuit.
@@ -561,7 +560,7 @@ l'article 6 du présent règlement.
 mois.
 4 Sur présentation d'une carte professionnelle datant de moins de 3 mois ou d'une décision du service attestant de la
 
-réalisation de la condition de l'article 23, alinéa 2, de la loi, la direction générale des véhicules accorde l'immatriculation
+réalisation de la condition de l'article 23, alinéa 2, de la loi, l’office cantonal des véhicules(4) accorde l'immatriculation
 correspondante au requérant réalisant les obligations résultant du droit fédéral.
 Equipements
 
@@ -579,7 +578,7 @@ Art. 39 Autorisations d'usage accru du domaine public temporaires et exceptionne
 
 d'événements entraînant un fort accroissement de la demande de taxis. Le service détermine l'étendue des droits découlant
 de ces autorisations.
-2 Les permis temporaires ne peuvent être délivrés que sur préavis favorable de la direction générale des transports et s'il
+2 Les permis temporaires ne peuvent être délivrés que sur préavis favorable de l’office cantonal des transports(4) et s'il
 apparaît que les taxis ne sont pas en mesure de répondre à l'entier de la demande.
 
 Art. 40 Limitation des immatriculations
@@ -661,17 +660,17 @@ Traitement des demandes
 1 Les émoluments perçus par le service pour l’examen des demandes sont les suivants :
 a) requête en délivrance de la carte professionnelle de chauffeur visée à l'article 5 de la loi :
 
-200 F
+200 francs
 
 b) requête en délivrance de l'autorisation d'usage accru du domaine public visée à l'article 10 de la loi :
 
-100 F
+100 francs
 
-c) requête en délivrance de l'autorisation d'usage accru du domaine public temporaire et exceptionnelle, visée
-à l'article 22, alinéa 3, 2e phrase, de la loi, selon le nombre de voitures concernées :
+c) requête en délivrance de l'autorisation d'usage accru du domaine public temporaire et exceptionnelle,
+visée à l'article 22, alinéa 3, 2e phrase, de la loi, selon le nombre de voitures concernées :
 
 100 à
-2 000 F
+2 000 francs
 
 2 Les émoluments relatifs au traitement des demandes restent acquis ou dus même en cas de rejet ou de retrait de ces
 dernières.
@@ -681,66 +680,72 @@ Délivrance de cartes professionnelles et d'autorisations
 3 Les émoluments perçus par le service pour la délivrance de cartes professionnelles et d'autorisations sont les suivants :
 a) délivrance de la carte professionnelle de chauffeur visée à l'article 5 de la loi :
 
-50 F
+50 francs
 
 b) délivrance de l'autorisation d'usage accru du domaine public visée à l'article 10 de la loi :
 
-50 F
+50 francs
 
-c) délivrance de l'autorisation d'usage accru du domaine public temporaire et exceptionnelle, visée à l'article 22,
-alinéa 3, 2e phrase, de la loi :
+c) délivrance de l'autorisation d'usage accru du domaine public temporaire et exceptionnelle, visée à l'article
+22, alinéa 3, 2e phrase, de la loi :
 
-50 F
+50 francs
 
 Délivrance d'une immatriculation
 
-4 Les émoluments perçus pour la délivrance d'une immatriculation sont régis par le règlement sur les émoluments de la
-direction générale des véhicules, du 15 décembre 1982.
+4 Les émoluments perçus pour la délivrance d'une immatriculation sont régis par le règlement sur les émoluments de l’office
+cantonal des véhicules(4), du 15 décembre 1982.
 Annonce
 
-5 L’émolument perçu par le service pour l'examen de l'annonce visée à l'article 8, respectivement 9 de la loi s’élève 100 F
-à:
+5 L’émolument perçu par le service pour l'examen de l'annonce visée à l'article 8, respectivement 9 de la loi
+s’élève à :
+
+100 francs
+
 Examens professionnels
 
-6 Les émoluments perçus par le service pour l'admission aux examens professionnels, selon le nombre et la
-durée des épreuves :
+6 Les émoluments perçus par le service pour l'admission aux examens professionnels, selon le nombre
+et la durée des épreuves :
 
 Décisions de la commission d'examens
 
 7 Les émoluments perçus pour les décisions de la commission d'examens sont les suivants :
 a) décisions sur réclamation visées à l'article 17, sous réserve de l'alinéa 8 :
 
-200 F
+200 francs
 
 b) décisions de dispense de tout ou partie des examens :
 
-80 F
+80 francs
 
 c) décisions de reconnaissance d'un titre externe, sous réserve de l'alinéa 8 :
 
-80 F
+80 francs
 
 8 Il n'est pas perçu d'émolument pour les :
 
 100 à
-1 200 F
+1 200 francs
 
 a) décisions sur réclamation donnant droit aux conclusions du réclamant;
 b) reconnaissances de permis ou d'autorisations délivrées par d'autres cantons.
 Sanctions
 
-9 Les émoluments perçus par le service pour le prononcé des mesures prévues aux articles 36 et 37 de la loi
-s'élèvent à :
+9 Les émoluments perçus par le service pour le prononcé des mesures prévues aux articles 36 et 37 de
+la loi s'élèvent à :
 
 150 à
-500 F
+500 francs
 
 10 Les émoluments perçus par le service des contraventions pour le prononcé des contraventions pénales prévues à l'article
 38 de la loi sont régis par le règlement fixant le tarif des frais en matière pénale, du 22 décembre 2010.
 Autres émoluments
 
-11 Les émoluments perçus par le service pour la délivrance en 2 exemplaires du feuillet d'informations visé à l'article 30 F
-29 du présent règlement s'élèvent à :
+11 Les émoluments perçus par le service pour la délivrance en 2 exemplaires du feuillet d'informations visé à
+l'article 29 du présent règlement s'élèvent à :
+
+30 francs
+
 12 Les émoluments perçus pour la reproduction de documents sont régis par le règlement sur les émoluments de
 l'administration cantonale, du 15 septembre 1975, les dispositions spéciales étant réservées.
 
@@ -751,12 +756,13 @@ Genève, du 14 octobre 2012, une directive relative aux mesures et sanctions pro
 Art. 50 Suspension ou retrait de l'autorisation d'usage accru du domaine public
 1 En cas de suspension de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre a, de la loi,
 le titulaire de l'autorisation doit, dès l'entrée en force de la décision, déposer les plaques d'immatriculation correspondantes
-auprès de la direction générale des véhicules. L’enseigne lumineuse doit être masquée ou démontée pendant la durée de la
+auprès de l’office cantonal des véhicules(4). L’enseigne lumineuse doit être masquée ou démontée pendant la durée de la
 mesure. Le chauffeur peut poursuivre son activité en tant que chauffeur de voiture de transport avec chauffeur, sur la base
 d'une nouvelle immatriculation.
 2 En cas de retrait de l'autorisation d'usage accru du domaine public, au sens de l'article 37, alinéa 1, lettre b, de la loi, le
 titulaire de l'autorisation doit, dès l'entrée en force de la décision, déposer les plaques d'immatriculation correspondantes
-auprès de la direction générale des véhicules. L’enseigne lumineuse ainsi que le logo officiel doivent être démontés. Le
+auprès de l’office cantonal des véhicules(4). L’enseigne lumineuse ainsi que le logo officiel doivent être démontés. Le
+
 chauffeur peut poursuivre son activité en tant que chauffeur de voiture de transport avec chauffeur, sur la base d'une
 nouvelle immatriculation.
 
@@ -764,15 +770,14 @@ Art. 51 Contraventions pénales
 Le service des contraventions est chargé de poursuivre et de juger les contraventions pénales visées à l'article 38 de la loi.
 Art. 52 Collaboration entre autorités concernées
 1 Les autorités concernées, dont l'Aéroport international de Genève, coordonnent leurs activités et collaborent entre elles.
-
 Elles se transmettent les documents et renseignements nécessaires à l'accomplissement de leurs tâches.
-2 Le service informe en particulier la direction générale des véhicules de toute décision exécutoire prononcée en application
+2 Le service informe en particulier l’office cantonal des véhicules(4) de toute décision exécutoire prononcée en application
 
 des articles 12, alinéas 3 et 4, et 37 de la loi ou lorsqu'il refuse le renouvellement de l'autorisation au sens de l'article 24 du
 présent règlement.
 3 Le service des contraventions informe en particulier le service de toute décision exécutoire prononcée en application de
 l'article 38 de la loi.
-4 Les agents de police, la direction générale des véhicules, l'Aéroport international de Genève ainsi que le service de
+4 Les agents de police, l’office cantonal des véhicules(4), l'Aéroport international de Genève ainsi que le service de
 
 l'inspection du travail communiquent au service tout fait ou décision pouvant donner lieu au prononcé d'une mesure ou
 sanction en application des articles 36 à 38 de la loi.
@@ -884,6 +889,7 @@ Le logo officiel doit être imprimé et placé sur les voitures de taxis selon l
 le service.
 B. Impression du logo sur support magnétique
 Les supports magnétiques doivent être garantis en stabilité pour une vitesse de 180 km/h à une température comprise
+
 entre -20° C et +50° C.
 
 Date
@@ -913,6 +919,13 @@ vigueur
 31.10.2018
 
 01.12.2018
+
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 23/3, 31/7, 36/4, 39/2, 48/4, 50/1, 50/2,
+52/2, 52/4)
+
+18.02.2019
+
+18.02.2019
 
 RSG
 
