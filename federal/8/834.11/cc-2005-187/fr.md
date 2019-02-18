@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-fr-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2019)
+du 24 novembre 2004 (Etat le 19 février 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -142,7 +142,7 @@ calculée d’après le salaire global déterminé selon l’art. 14, al. 3, du 
 
 RS 831.101
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 Art. 5
 
@@ -276,7 +276,7 @@ la durée de l’école de recrues qui correspond à l’arme respective, si la 
 
 RS 831.10
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 Section 3
 
@@ -435,7 +435,7 @@ Depuis le 1er janv. 2019 : Office fédéral du service civil.
 Nouvelle teneur selon le ch. III 2 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 Art. 17
 
@@ -581,7 +581,7 @@ si la mère en fait la demande selon l’art. 16c, al. 2, LAPG; et
 RS 831.10
 RS 831.111
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 b.
 
@@ -734,7 +734,7 @@ assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Jour
 des CE.
 RS 837.0
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 b.
 
@@ -914,7 +914,7 @@ RS 831.101
 
 834.11
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 Revenu annuel provenant d’une activité lucrative
 d’au moins fr.
@@ -989,7 +989,7 @@ salariées.
 24
 
 Nouvelle teneur selon le ch. I de 1 de l’O du 21 sept. 2018, en vigueur du 1er janv. 2019
-au 31 décembre 2020 (RO 2018 3539).
+au 31 décembre 2020 (RO 2018 3539). Erratum du 19 fév. 2019 (RO 2019 691).
 RS 836.1
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
@@ -1060,7 +1060,7 @@ RS 831.101
 RS 831.101
 RS 831.101
 
-Allocations pour perte de gain. R.
+Allocations pour perte de gain. R
 
 Chapitre 4
 
