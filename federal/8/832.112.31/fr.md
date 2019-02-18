@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190101-fr-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er janvier 2019)
+du 29 septembre 1995 (Etat le 19 février 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -4088,9 +4088,9 @@ du 17 juin 2015 (RO 2015 2197), du 27 nov. 2015 (RO 2015 5125), du 20 juin 2016
 (RO 2016 2537), du 25 nov. 2016 (RO 2016 4639), l’erratum du 10 janv. 2017
 (RO 2017 71), le ch. II 1 de l’O du DFI du 2 juin 20172017 (RO 2017 3487),
 le ch. II de l’O du DFI du 16 juin 2017, (RO 2017 3689), l’erratum publié le 3 août 2017
-(RO 2017 3881), le ch. II al. 1 de l’O du DFI du 28 nov. 2017 (RO 2017 7151), les ch. II
-et III al. 1 de l’O du DFI du 7 juin 2018 (RO 2018 2361) et le ch. II al. 1 de l’O du DFI du
-30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5085).
+(RO 2017 3881), le ch. II al. 1 de l’O du DFI du 28 nov. 2017 (RO 2017 7151), le ch. I de
+l’O du DFI du 12 février 2018 (RO 2018 967), les ch. II et III al. 1 de l’O du DFI du
+7 juin 2018 (RO 2018 2361), le ch. II al. 1 de l’O du DFI du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5085), et par l’erratum du 19 fév. 2019 (RO 2019 687).
 
 63
 
@@ -4299,6 +4299,10 @@ mécano-chimique
 endoveineuse de type
 Clarivein®
 
+279
+
+66
+
 Le patient présente un indice de masse corporelle
 (IMC) supérieur à 35.
 Un traitement amaigrissant approprié de deux ans
@@ -4344,6 +4348,50 @@ formation continue (AFC) en ablation thermique 1.1.2016
 endoveineuse de veines saphènes en cas de varices.
 1.7.2013
 
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+O sur les prestations de l’assurance des soins
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
+Traitement hospita- Oui
+lier:interventions
+électives concernant
+des varices, des
+hémorroïdes des
+hernies inguinales,
+des végétations
+adénoïdes ou des
+amygdales,
+d’interventions
+arthroscopiques sur le
+genou ou
+d’interventions
+diagnostiques et
+thérapeutiques dans
+l’utérus conformément au document de
+référence de l’OFSP
+«liste des interventions électives à
+effectuer en ambulatoire» version 1.0 du
+23 novembre 2017280
+
+Prise en charge seulement si l’intervention ne
+peut pas, en raison de circonstances particulières,
+être effectuée en ambulatoire.
+
+832.112.31
+
+Décision
+valable à
+partir du
+
+1.1.2019
+
 1.2
 Chirurgie de transplantation
 Transplantation
@@ -4355,19 +4403,47 @@ rénale isolée
 compris le traitement des complications éven1.8.2008
 tuelles ainsi que les prestations visées à l’art. 14,
 al. 1 et 2, de la loi fédérale du 8 octobre 2004 sur
-la transplantation280 et à l’art. 12 de l’ordonnance
-du 16 mars 2007 sur la transplantation281.
+281
+la transplantation et à l’art. 12 de l’ordonnance
+du 16 mars 2007 sur la transplantation282.
 La responsabilité de l’assureur du receveur en cas
 de décès éventuel du donneur est exclue.
-279
-280
+31.8.1989
+Transplantation
+Oui
+En cas d’affections cardiaques graves et incucardiaque isolée
+rables telles que la cardiopathie ischémique, la
+cardiomyopathie idiopathique, les malformations
+cardiaques et l’arythmie maligne.
+Transplantation
+Oui
+Stade terminal d’une maladie pulmonaire chro1.1.2003
+isolée du poumon
+nique.
+d’un donneur non
+Dans les centres suivants: Universitätsspital
+vivant
+Zürich, Hôpital cantonal universitaire de Genève
+en collaboration avec le Centre hospitalier universitaire vaudois, si les centres participent au registre de SwissTransplant.
+Non
+31.8.1989/
+Transplantation
+1.4.1994
+cœur-poumon
 
-66
+280
+281
+282
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 RS 810.21
+RS 810.211
 
-O sur les prestations de l’assurance des soins
+67
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
 
 Mesure
 
@@ -4377,23 +4453,8 @@ charge de
 l’assurance
 
 Transplantation
-cardiaque isolée
-
-Oui
-
-Transplantation
-isolée du poumon
-d’un donneur non
-vivant
-
-Oui
-
-Transplantation
-cœur-poumon
-Transplantation
 isolée du foie
 
-Non
 Oui
 
 Transplantation du
@@ -4416,31 +4477,32 @@ isolée du pancréas
 
 Oui
 
-En cas d’affections cardiaques graves et incurables telles que la cardiopathie ischémique, la
-cardiomyopathie idiopathique, les malformations
-cardiaques et l’arythmie maligne.
-Stade terminal d’une maladie pulmonaire chronique.
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpital cantonal universitaire de Genève
-en collaboration avec le Centre hospitalier universitaire vaudois, si les centres participent au registre de SwissTransplant.
-
+31.8.1989/
 Exécution dans un centre qui dispose de
 l’infrastructure nécessaire et de l’expérience
+1.3.1995
 adéquate («fréquence minimale»: en moyenne dix
 transplantations de foie par année).
 Dans les centres suivants: Universitätsspital
-Zürich, Hôpital cantonal universitaire de Genève,
-si les centres participent au registre de Swisstransplant.
+1.7.2002/
+Zürich, Hôpital cantonal universitaire de Genève, 1.1.2003/
+si les centres participent au registre de Swisstrans- 1.1.2005/
+plant.
+1.7.2005/
+1.7.2008/
 Sont inclus les frais d’opération du donneur, y
+1.1.2012
 compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14,
 al. 1 et 2, de la loi sur la transplantation et à
 l’art. 12 de l’ordonnance sur la transplantation.
 La responsabilité de l’assureur du receveur en cas
 de décès éventuel du donneur est exclue.
+1.1.2003
 Dans les centres suivants: Universitätsspital
 Zürich, Hôpital cantonal universitaire de Genève,
 si le centre participe au registre de SwissTransplant.
 Dans les centres suivants: Universitätsspital
+1.7.2010
 Zürich, Hôpitaux Universitaires de Genève, si les
 centres participent au registre de Swisstransplant.
 
@@ -4458,63 +4520,6 @@ Transplantation
 Oui
 d’îlots de Langerhans
 après une transplantation du rein
-
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
-
-281
-
-832.112.31
-
-Décision
-valable à
-partir du
-
-31.8.1989
-
-1.1.2003
-
-31.8.1989/
-1.4.1994
-31.8.1989/
-1.3.1995
-1.7.2002/
-1.1.2003/
-1.1.2005/
-1.7.2005/
-1.7.2008/
-1.1.2012
-
-1.1.2003
-
-1.7.2010
-
-31.8.1989/
-1.4.1994/
-1.7.2002/
-1.7.2010
-1.7.2010
-1.7.2010
-
-RS 810.211
-
-67
-
-832.112.31
-
-Mesure
-
-Assurance en cas de maladie et d’accidents
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
 Allotransplantation Oui
 isolée d’îlots de
 Langerhans
@@ -4529,6 +4534,58 @@ Transplantation de Oui
 l’intestin grêle et du
 foie et transplantation
 multiviscérale
+
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+
+68
+
+Décision
+valable à
+partir du
+
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+Dans les centres suivants: Universitätsspital
+Zürich, Hôpitaux Universitaires de Genève, si les
+centres participent au registre de Swisstransplant.
+
+31.8.1989/
+1.4.1994/
+1.7.2002/
+1.7.2010
+1.7.2010
+1.7.2010
+
+1.7.2002/
+1.7.2010
+1.7.2002/
+1.7.2010
+1.7.2002/
+1.7.2010
+1.7.2002/
+1.7.2010
+
+O sur les prestations de l’assurance des soins
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
 Greffe d’épiderme Oui
 autologue de culture
 (kératinocytes)
@@ -4538,22 +4595,21 @@ difficilement guérissables au moyen
 d’une greffe de peau
 issue d’une culture
 
-282
+Transplantation de Oui
+graisse autologue
+pour corriger des
+lésions congénitales,
+liées à la maladie ou
+post-traumatiques
+Transplantation de Oui
+graisse autologue
+pour la reconstruction mammaire post
+opératoire
 
-68
+283
 
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
-Dans les centres suivants: Universitätsspital
-Zürich, Hôpitaux Universitaires de Genève, si les
-centres participent au registre de Swisstransplant.
+832.112.31
+
 Adultes:
 – brûlures à 70 % ou plus de la surface corporelle totale;
 – brûlures profondes à 50 % ou plus de la
@@ -4569,7 +4625,7 @@ a échoué.
 Pose de l’indication et sélection de la méthode
 ou du produit selon les directives du 1er avril
 2011 sur l’utilisation des équivalents de peau en
-cas de plaies difficilement guérissables282, émises
+cas de plaies difficilement guérissables283, émises
 par la Société suisse de dermatologie et vénéréologie et l’Association suisse pour les soins de
 plaies.
 Dans des centres reconnus par la Société suisse
@@ -4581,21 +4637,15 @@ et vénéréologie et l’Association suisse pour les
 soins de plaies, il est nécessaire de demander
 préalablement une garantie spéciale à l’assureurmaladie qui prend en compte la recommandation
 du médecin-conseil.
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Par des spécialistes en chirurgie plastique, reconstructive et esthétique.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 
 Décision
 valable à
 partir du
 
-1.7.2002/
-1.7.2010
-1.7.2002/
-1.7.2010
-1.7.2002/
-1.7.2010
-1.7.2002/
-1.7.2010
 1.1.1997/
 1.1.2001
 
@@ -4607,37 +4657,6 @@ partir du
 1.1.2008/
 1.8.2008/
 1.1.2012
-
-O sur les prestations de l’assurance des soins
-
-Mesure
-
-832.112.31
-
-Obligatoire- Conditions
-ment à la
-charge de
-l’assurance
-
-Transplantation de Oui
-graisse autologue
-pour corriger des
-lésions congénitales,
-liées à la maladie ou
-post-traumatiques
-Transplantation de Oui
-graisse autologue
-pour la reconstruction mammaire post
-opératoire
-
-Par des spécialistes en chirurgie plastique, reconstructive et esthétique.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
-
-Décision
-valable à
-partir du
 
 1.8.2016/
 1.7.2018
@@ -4652,6 +4671,25 @@ Par des spécialistes en chirurgie plastique, reconstructive et esthétique.
 Maximum trois séances et pas de traitement
 ultérieur incluant une transplantation de graisse
 autologue.
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+69
+
+832.112.31
+
+Mesure
+
+Assurance en cas de maladie et d’accidents
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
+Décision
+valable à
+partir du
 
 1.3
 Orthopédie, traumatologie
@@ -4685,40 +4723,47 @@ Non
 l’arthrose par injection d’une solution
 mixte contenant de
 l’huile iodoforme
-1.1.1997/
 Thérapie par ondes Non
-1.1.2000/
-de choc extracorpo1.1.2002
+1.1.1997/
+de choc extracorpo1.1.2000/
 relles (lithotripsie)
+1.1.2002
 appliquée à l’appareil
 locomoteur
 1.1.2004
 Thérapie par ondes Non
 de choc radiales
+Non
+1.1.1999/
+Protection des
+1.1.2000
+hanches pour prévenir les fractures du
+col du fémur
+Greffe ostéochonOui
+Traitement des lésions osseuses ou cartilagineuses 1.1.2002/
+post-traumatiques de l’articulation du genou
+1.1.2017
+drale en mosaïque
+pour couvrir des
+d’une étendue maximale de 2 cm2.
+lésions du tissu
+Prise en charge uniquement si l’assureur-maladie
+osseux
+a donné préalablement une garantie spéciale après
+ou cartilagineux
+avoir consulté le médecin-conseil.
 
-69
+70
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
 
-Protection des
-Non
-hanches pour prévenir les fractures du
-col du fémur
-Greffe ostéochonOui
-drale en mosaïque
-pour couvrir des
-lésions du tissu
-osseux
-ou cartilagineux
 Greffe autologue
 de chondrocytes
 
@@ -4735,29 +4780,20 @@ traitement des fractures vertébrales
 Oui
 
 Coussinets en gel
+Non
 dans le cas d’une
 prothèse totale du
 genou
-
+Implant de ménisque Non
+au collagène
+Ménisectomie au
 Non
-
-283
-
-70
+laser
 
 Décision
 valable à
 partir du
 
-1.1.1999/
-1.1.2000
-Traitement des lésions osseuses ou cartilagineuses 1.1.2002/
-post-traumatiques de l’articulation du genou
-1.1.2017
-d’une étendue maximale de 2 cm2.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
 En cours d’évaluation
 1.1.2002/
 1.1.2004/
@@ -4767,9 +4803,9 @@ jusqu’au
 et contre-indications énumérées dans la fiche
 d’information 2016.131.725.01-1 du 26 octobre 31.12.2019
 2011 de la CMT sont déterminantes.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 1.7.2002/
 1.1.2003/
 1.1.2004/
@@ -4782,7 +4818,7 @@ sique et qui montrent une déformation ayant
 besoin d’être corrigée.
 1.1.2013
 Indications selon les lignes directrices du
-23 septembre 2004 de la Société suisse de chirurgie spinale283.
+23 septembre 2004 de la Société suisse de chirurgie spinale284.
 L’opération doit être exécutée par un chirurgien
 qualifié. Les chirurgiens reconnus par la Société
 suisse de chirurgie spinale, la Société suisse
@@ -4795,51 +4831,84 @@ de demander préalablement une garantie spéciale
 recommandation du médecin-conseil.
 1.1.2006
 
+1.4
+Urologie et proctologie
+Oui
+Uroflowmétrie
+(mesure du flux
+urinaire par enregistrement de courbes)
+
+284
+
+832.112.31
+
+1.8.2008
+1.1.2006
+
+3.12.1981/
+1.1.2012
+
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-O sur les prestations de l’assurance des soins
+71
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
 
-Implant de ménisque Non
-au collagène
-Ménisectomie au
-Non
-laser
+Lithotripsie rénale
+Oui
+extra corporelle par
+ondes de choc
+(ESWL), fragmentation des calculs
+rénaux
 
-832.112.31
+Traitement chirurgical des troubles de
+l’érection
+– Prothèses péNon
+niennes
+– Chirurgie de
+Non
+revascularisation
+Implantation d’un
+Oui
+sphincter artificiel
+Traitement au laser Oui
+des tumeurs vésicales
+ou du pénis
+Embolisation de
+varicocèle
+– par caustique ou Oui
+par coils
+– par ballons ou par Non
+microcoils
+Ablation transurétrale Non
+de la prostate à l’aide
+d’un laser dirigé par
+ultrasons
+Traitement par micro- Non
+ondes transurétrales à
+haute énergie
+(HETUMT)
+
+72
 
 Décision
 valable à
 partir du
 
-1.8.2008
-1.1.2006
-
-1.4
-Urologie et proctologie
-Oui
-3.12.1981/
-Uroflowmétrie
-(mesure du flux
-1.1.2012
-urinaire par enregistrement de courbes)
 22.8.1985/
-Lithotripsie rénale
-Oui
 Indications
-1.8.2006
-L’ESWL est indiquée lorsque le traitement conextra corporelle par
-ondes de choc
+L’ESWL est indiquée lorsque le traitement con1.8.2006
 servateur n’a pas eu de succès et que l’élimination
-spontanée du calcul est considérée comme impro(ESWL), fragmentation des calculs
-bable, vu sa localisation, sa forme et sa dimension,
-rénaux
+spontanée du calcul est considérée comme improbable, vu sa localisation, sa forme et sa dimension,
 en cas de
 a. lithiases du bassinet;
 b. lithiases calicielles;
@@ -4849,52 +4918,25 @@ surveillance anesthésique appropriée (formation
 spéciale des médecins et du personnel paramédical
 – aides en anesthésiologie – et appareils adéquats
 de surveillance).
-Traitement chirurgical des troubles de
-l’érection
-– Prothèses péNon
-1.1.1993/
-niennes
-1.4.1994
-– Chirurgie de
-Non
-1.1.1993/
-revascularisation
-1.4.1994
-Oui
+
 En cas d’incontinence grave
+
+1.1.1993/
+1.4.1994
+1.1.1993/
+1.4.1994
 31.8.1989
-Implantation d’un
-sphincter artificiel
 1.1.1993
-Traitement au laser Oui
-des tumeurs vésicales
-ou du pénis
-Embolisation de
-varicocèle
+
 1.3.1995
-– par caustique ou Oui
-par coils
-– par ballons ou par Non
 1.3.1995
-microcoils
 1.1.1997
-Ablation transurétrale Non
-de la prostate à l’aide
-d’un laser dirigé par
-ultrasons
+
 1.1.2004
-Traitement par micro- Non
-ondes transurétrales à
-haute énergie
-(HETUMT)
 
-71
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -4931,17 +4973,17 @@ dans la paroi vésicale
 
 Stents urologiques
 
+832.112.31
+
 Oui
 
 Ultrasons focalisés à Non
 haute fréquence
 (HIFU) pour le
 
-72
-
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 Ne peut être effectuée que dans une institution
 reconnue, disposant d’une unité d’urodynamique
 capable de réaliser une évaluation dynamique
@@ -4951,9 +4993,9 @@ l’évaluation de la fonction des nerfs périphériques
 Après échec des traitements conservateurs (y
 compris la réadaptation).
 Après un test de stimulation (PNE) positif.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 Ne peut être effectuée que dans une institution
 reconnue, disposant d’une unité de manométrie
 anorectale capable de réaliser une évaluation
@@ -4998,9 +5040,13 @@ en raison de comorbidité ou d’atteinte corporelle
 grave ou pour des motifs techniques.
 1.7.2009
 
-O sur les prestations de l’assurance des soins
+73
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5014,9 +5060,9 @@ de la prostate par
 laser (VPP)
 2
 
-832.112.31
-
 Symptômes du syndrome d’obstruction prostatique.
+
+74
 
 1.7.2011
 
@@ -5033,14 +5079,14 @@ Exécution selon les normes éditées par le Comité
 EBMT» et la «Foundation for the Accreditation of
 Cellular Therapy»: «FACT-JACIE International
 Standards for Cellular Therapy Product Collection, Processing and Administration», 5e édition
-de mars 2012284.
+de mars 2012285.
 Les frais de l’opération du donneur sont également
 à la charge de l’assureur du receveur, y compris le
 traitement des complications éventuelles ainsi que
 les prestations visées à l’art. 14, al. 1 et 2, de la loi
-du 8 octobre 2004 sur la transplantation285 et à
+du 8 octobre 2004 sur la transplantation286 et à
 l’art. 12 de l’ordonnance du 16 mars 2007 sur la
-transplantation286.
+transplantation287.
 La responsabilité de l’assureur du receveur
 en cas de décès du donneur est exclue.
 – autologue
@@ -5059,13 +5105,17 @@ dans le cadre d’études cliniques:
 – sarcome des tissus mous
 – tumeur de Wilms
 
-284
 285
 286
+287
 
 Décision
 valable à
 partir du
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
+RS 810.21
+RS 810.211
 
 1.8.2008/
 1.1.2011/
@@ -5082,17 +5132,9 @@ partir du
 jusqu’au
 31.12.2022
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref
-RS 810.21
-RS 810.211
-
-73
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5102,22 +5144,50 @@ l’assurance
 Oui
 
 Non
+Oui
+
+– lésions actiniques chroniques ou tardives;
+
+1.4.1994
+
+– ostéomyélite aiguë de la mâchoire;
+– ostéomyélite chronique;
+– syndrome du pied diabétique au stade ≥2B
+selon la classification Wagner-Armstrong;
+– maladie de la décompression lorsque la notion d’accident n’est pas satisfaite. Traitement
+à l’étranger lorsqu’il n’est pas possible de garantir que le transport jusqu’au prochain caisson hyperbare à l’intérieur du territoire suisse
+soit assez rapide et ménage suffisamment le
+patient. Dans les centres cités dans la «Notice
+pour services d’urgences» élaborée par le Divers Alert Network (DAN) et la REGA288.
+– surdité soudaine neurosensorielle idiopathique;
+
+1.9.1988
+
+Non
+
+Non
+
+288
+
+Décision
+valable à
+partir du
 
 Dans le cadre d’études cliniques multicentriques
 1.1.2002/
 prospectives:
 1.1.2008/
 – en cas de maladie auto-immune hors scléro1.1.2013/
-1.1.2018
-dermie systémique, sclérose en plaque, malajusqu’au
+dermie systémique, sclérose en plaque, mala1.1.2018
 die de Crohn et diabète sucré.
-Prise en charge uniquement sur garantie spéciale 31.12.2022
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+jusqu’au
+Prise en charge uniquement si l’assureur-maladie 31.12.2022
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 En cas d’échec de la thérapie conventionnelle
 ou de progression de la maladie.
-En cours d’évaluation
 1.7.2018
+En cours d’évaluation
 – en cas de sclérose en plaque
 jusqu’au
 À l’hôpital universitaire de Zurich dans le cadre 30.06.2024
@@ -5145,42 +5215,11 @@ de Zurich.
 
 Oui
 
-– lésions actiniques chroniques ou tardives;
-
-1.4.1994
-
-– ostéomyélite aiguë de la mâchoire;
-– ostéomyélite chronique;
-– syndrome du pied diabétique au stade ≥2B
-selon la classification Wagner-Armstrong;
-– maladie de la décompression lorsque la notion d’accident n’est pas satisfaite. Traitement
-à l’étranger lorsqu’il n’est pas possible de garantir que le transport jusqu’au prochain caisson hyperbare à l’intérieur du territoire suisse
-soit assez rapide et ménage suffisamment le
-patient. Dans les centres cités dans la «Notice
-pour services d’urgences» élaborée par le Divers Alert Network (DAN) et la REGA287.
-– surdité soudaine neurosensorielle idiopathique;
-
-1.9.1988
-
-Oui
-
-Non
-
 Thérapie par injection d’ozone
 Traitement par O2
 hyperbare
 
-Non
-
-287
-
-74
-
-Décision
-valable à
-partir du
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+832.112.31
 
 1.7.2011
 1.1.2006/
@@ -5188,7 +5227,13 @@ Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.1.2016
 
-O sur les prestations de l’assurance des soins
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+75
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
 
 Mesure
 
@@ -5234,9 +5279,9 @@ traitement ambulatoire
 Plasmaphérèse
 Oui
 
-288
+289
 
-832.112.31
+76
 
 Décision
 valable à
@@ -5263,9 +5308,9 @@ poids.
 Lorsqu’une nutrition suffisante par voie orale sans 1.3.1995
 utilisation de sonde est impossible.
 Indication posée selon les «directives de la Socié- 1.7.2002/
-té suisse de nutrition clinique (SSNC) sur Home
 1.7.2012/
-care, nutrition artificielle à domicile»288 de janvier 1.7.2013
+té suisse de nutrition clinique (SSNC) sur Home
+care, nutrition artificielle à domicile»289 de janvier 1.7.2013
 2013
 1.3.1995
 1.1.1997
@@ -5283,15 +5328,11 @@ plasmaphérèse s’est révélée efficace, soit notamment en cas de:
 – intoxication aiguë
 – hypercholestérolémie familiale homozy-
 
-25.8.1988
-
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-75
+25.8.1988
 
-832.112.31
-
-Assurance en cas de maladie et d’accidents
+O sur les prestations de l’assurance des soins
 
 Mesure
 
@@ -5317,11 +5358,11 @@ Oui
 
 Oui
 
-289
 290
 291
+292
 
-76
+832.112.31
 
 gote.
 Hypercholestérolémie familiale homozygote
@@ -5337,12 +5378,12 @@ Exécution selon les normes éditées par le Comité
 EBMT» et «Foundation for the Accreditation of
 Cellular Therapy»: «FACT-JACIE International
 Standards for Cellular Therapy Product Collection, Processing and Administration», 5e édition
-de mars 2012289.
+de mars 2012290.
 Les frais de l’opération du donneur sont également à la charge de l’assureur du receveur, y
 compris le traitement des complications éventuelles ainsi que les prestations visées à l’art. 14,
 al. 1 et 2, de la loi du 8 octobre 2004 sur la
-transplantation290 et à l’art. 12 de l’ordonnance du
-16 mars 2007 sur la transplantation291.
+transplantation291 et à l’art. 12 de l’ordonnance du
+16 mars 2007 sur la transplantation292.
 La responsabilité de l’assureur du receveur en cas
 de décès du donneur est exclue.
 – lymphomes
@@ -5382,22 +5423,26 @@ partir du
 1.1.2018
 jusqu’au
 31.12.2022
-Dans le cadre d’études cliniques multicentriques
 1.1.2002/
+Dans le cadre d’études cliniques multicentriques
 prospectives:
 1.1.2008/
 – en cas de maladie auto-immune hors scléro1.1.2013/
-1.1.2018
-dermie systémique, maladie de Crohn et diabète sucré.
+dermie systémique, maladie de Crohn et dia1.1.2018
+bète sucré.
 jusqu’au
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 RS 810.21
 RS 810.211
 
-O sur les prestations de l’assurance des soins
+77
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5416,17 +5461,17 @@ Non
 
 – allogénique
 
-Oui
+78
 
-832.112.31
+Oui
 
 Décision
 valable à
 partir du
 
-Prise en charge uniquement sur garantie spéciale 31.12.2022
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie 31.12.2022
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 En cas d’échec de la thérapie conventionnelle ou
 de progression de la maladie.
 – récidive d’une leucémie myéloïde aiguë
@@ -5464,11 +5509,10 @@ prospectives:
 – en cas de maladie auto-immune.
 1.1.2013/
 1.1.2018
-Prise en charge uniquement sur garantie spéciale
-jusqu’au
-de l’assureur-maladie qui prend en compte la
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après jusqu’au
 31.12.2022
-recommandation du médecin-conseil.
+avoir consulté le médecin-conseil.
 En cas d’échec de la thérapie conventionnelle ou
 de progression de la maladie.
 1.1.1997/
@@ -5494,13 +5538,9 @@ de progression de la maladie.
 – myélome multiple
 – tumeur du système lymphatique (lymphome
 
-77
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5522,9 +5562,9 @@ Oui
 
 Non
 
-292
+293
 
-78
+832.112.31
 
 Décision
 valable à
@@ -5538,11 +5578,10 @@ prospectives:
 – en cas de maladie auto-immune.
 1.1.2013/
 1.1.2018
-Prise en charge uniquement sur garantie spéciale
-jusqu’au
-de l’assureur-maladie qui prend en compte la
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après jusqu’au
 31.12.2022
-recommandation du médecin-conseil.
+avoir consulté le médecin-conseil.
 En cas d’échec de la thérapie conventionnelle ou
 de progression de la maladie.
 1.1.1997/
@@ -5568,8 +5607,8 @@ En cas de forte suspicion de:
 1.1.1997/
 – mouvements périodiques des jambes pendant
 1.1.2002/
-1.7.2017
 le sommeil
+1.7.2017
 – narcolepsie, lorsque le diagnostic clinique
 est incertain
 – parasomnie sévère (par ex. dystonie épileptique nocturne ou comportements violents
@@ -5580,7 +5619,7 @@ qui répondent aux conditions des «Directives pour
 la certification des centres de médecine du sommeil et pour l’obtention du certificat pour
 l’enregistrement de polygraphies respiratoires»
 du 2 novembre 2016 de la «Swiss Society for
-Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)292.
+Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)293.
 Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions.
 Si l’examen est exécuté dans un centre
 non reconnu par la SSSSC, il est nécessaire de
@@ -5592,9 +5631,13 @@ de l’insomnie chronique, de la fibromyalgie et
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-O sur les prestations de l’assurance des soins
+79
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5617,11 +5660,11 @@ d’endormissement
 (multiple sleep
 latency test)
 
-293
 294
 295
+296
 
-832.112.31
+80
 
 Décision
 valable à
@@ -5632,8 +5675,8 @@ En cas de forte suspicion de:
 1.1.1997/
 – troubles de l’endormissement et du sommeil,
 1.1.2002/
-lorsque le diagnostic initial est incertain et
 1.4.2003
+lorsque le diagnostic initial est incertain et
 seulement lorsque le traitement comportemental ou médicamenteux est sans succès;
 – troubles persistants du rythme circadien,
 lorsque le diagnostic est incertain.
@@ -5654,9 +5697,9 @@ pour la certification des centres de médecine du
 sommeil et pour l’obtention du certificat pour
 l’enregistrement de polygraphies respiratoires»
 du 2 novembre 2016 de la «Swiss Society for
-Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)293 ou aux «Directives pour la
+Sleep Research, Sleep Medicine and Chronobiology» (SSSSC)294 ou aux «Directives pour la
 délivrance d’un certificat d’aptitude à la réalisation de polygraphies respiratoires par des médecins ORL» du 26 mars 2015 de la Société suisse
-d’oto-rhino-laryngologie et de chirurgie cervicofaciale (SSORL)294.
+d’oto-rhino-laryngologie et de chirurgie cervicofaciale (SSORL)295.
 Les médecins spécialistes (pneumologie ou ORL)
 reconnus par la Société suisse de pneumologie
 (SSP) ou la SSORL sont réputés satisfaire à ces
@@ -5670,24 +5713,20 @@ Pose de l’indication et exécution par des centres
 qui répondent aux conditions des «Directives pour
 la certification des centres de médecine du sommeil et pour l’obtention du certificat pour
 l’enregistrement de polygraphies respiratoires»
-du 2 novembre 2016 de la SSSSC295.
+du 2 novembre 2016 de la SSSSC296.
 Les centres reconnus par la SSSSC sont réputés
 satisfaire à ces conditions.
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.1.2000/
 1.7.2017
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-79
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5717,10 +5756,10 @@ namique au méthylester de l’acide aminolévulinique
 Traitement photody- Oui
 namique à l’acide 5aminolévulinique
 
-296
 297
+298
 
-80
+832.112.31
 
 Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander
 préalablement une garantie spéciale à l’assureurmaladie qui prend en compte la recommandation
@@ -5730,7 +5769,7 @@ qui répondent aux conditions des «Directives
 pour la certification des centres de médecine du
 sommeil et pour l’obtention du certificat pour
 l’enregistrement de polygraphies respiratoires»
-du 2 novembre 2016 de la SSSSC296.
+du 2 novembre 2016 de la SSSSC297.
 Les centres reconnus par la SSSSC sont réputés
 satisfaire à ces conditions.
 Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander
@@ -5740,7 +5779,7 @@ Pose de l’indication et exécution par des centres
 qui répondent aux conditions des «Directives pour
 la certification des centres de médecine du sommeil et pour l’obtention du certificat pour
 l’enregistrement de polygraphies respiratoires»
-du 2 novembre 2016 de la SSSSC297.
+du 2 novembre 2016 de la SSSSC298.
 Les centres reconnus par la SSSSC sont réputés satisfaire à ces conditions.
 Si l’examen est exécuté dans un centre non reconnu par la SSSSC, il est nécessaire de demander
 préalablement une garantie spéciale à l’assureurmaladie qui prend en compte la recommandation
@@ -5775,9 +5814,13 @@ les limitations fixées dans la liste des spécialités.
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-O sur les prestations de l’assurance des soins
+81
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5797,8 +5840,6 @@ corporelle
 Oui
 Oui
 
-832.112.31
-
 Décision
 valable à
 partir du
@@ -5811,9 +5852,9 @@ Treitz à la valvule iléocæcale
 – inflammation chronique de l’intestin grêle.
 Si la gastroscopie et la colonoscopie se sont
 révélées négatives.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 Réticulomatose cutanée (syndrome de Sézary).
 
 1.1.2004/
@@ -5873,13 +5914,11 @@ Oui
 Implantation d’un
 défibrillateur
 
-81
+82
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -5919,9 +5958,9 @@ insuffisance mitrale
 Implantation transcathéter de valve
 aortique (TAVI)
 
-298
+299
 
-82
+832.112.31
 
 Oui
 
@@ -5974,15 +6013,17 @@ conditions (cumulatives) suivantes sont remplies: 30.6.2019
 1. les conditions d’application de la procédure
 TAVI suivent les directives européennes:
 «Guidelines on the management of valvular
-heart disease (version 2012)»298;
+heart disease (version 2012)»299;
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-O sur les prestations de l’assurance des soins
+83
+
+832.112.31
 
 Mesure
 
-832.112.31
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6018,8 +6059,8 @@ d’examens neurologiques spéciaux
 Electrostimulation
 Oui
 Traitement des douleurs chroniques graves, avant 21.4.1983/
-de la moelle épinière
 1.3.1995
+de la moelle épinière
 tout des douleurs du type de désafférentation
 par implantation d’un
 (douleurs fantômes), douleurs par adhérence des
@@ -6050,18 +6091,18 @@ symptômes par le traitement médicamenteux.
 Examens et opérations dans des centres spécialisés
 qui disposent des infrastructures nécessaires
 (neurochirurgie stéréotaxique, neurologie spécialisée dans les troubles moteurs, neuroradiologie).
-Non
+ElectroneuroNon
 1.7.2013/
-Electroneuro1.7.2014
 modulation des nerfs
+1.7.2014
 
-83
+84
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -6100,8 +6141,6 @@ subthalamique
 ElectroOui
 neurostimulation
 transcutanée (TENS)
-
-84
 
 Décision
 valable à
@@ -6149,9 +6188,13 @@ l’appareil lorsque les conditions suivantes sont
 remplies:
 – le médecin ou, sur ordre de celui-ci, le physiothérapeute doit avoir testé l’efficacité du TENS
 
-O sur les prestations de l’assurance des soins
+85
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6178,9 +6221,9 @@ Résection curative Oui
 d’un foyer épileptogène
 
 Chirurgie palliative
-299
+300
 
-832.112.31
+86
 
 Oui
 
@@ -6202,7 +6245,7 @@ thérapie au sens des critères diagnostiques de
 l’International Headache Society (International
 classification of headache disorders, 2nd edition,
 Cephalalgia 2004 (suppl 1) IHS ICHD-II code
-1.5.1299).
+1.5.1300).
 En cas de spasticité résistant à la thérapie.
 
 Décision
@@ -6228,7 +6271,9 @@ neurophysiologie clinique.
 IRM, etc.), d’un service de neuro-psychologie,
 du savoir-faire chirurgical et thérapeutique et
 de possibilités de suivi du traitement.
-Prise en charge uniquement sur garantie spéciale
+Prise en charge uniquement si l’assureur-maladie
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.1.1999
 
@@ -6237,15 +6282,11 @@ Prise en charge uniquement sur garantie spéciale
 
 1.1.1996/
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-85
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -6280,16 +6321,13 @@ ou greffe osseuse
 Prothèses de disques Oui
 cervicaux
 
-86
-
 Décision
 valable à
 partir du
 
-de l’assureur-maladie qui prend en compte la
-1.7.2002/
-recommandation du médecin-conseil.
+a donné préalablement une garantie spéciale après 1.7.2002/
 1.1.2005/
+avoir consulté le médecin-conseil.
 Lorsque les investigations montrent que la chirur- 1.8.2006/
 1.1.2009
 gie curative de l’épilepsie focale n’est pas indiquée et qu’une méthode palliative permet un
@@ -6310,9 +6348,9 @@ intervertébrales lombaires
 1.1.2004/
 1.1.2005
 
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 – Instabilité de la colonne vertébrale avec hernie
 discale, récidive de hernie discale ou sténose
 chez des patients présentant un syndrome vertébral ou radiculaire invalidant, résistant au
@@ -6341,14 +6379,16 @@ ou chez lesquels des pertes neurologiques progressives apparaissent malgré une 
 1.1.2012/
 1.7.2017
 
-O sur les prestations de l’assurance des soins
+87
+
+832.112.31
 
 Mesure
 
 Prothèses de
 disques lombaires
 
-832.112.31
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6360,6 +6400,8 @@ Oui
 Stabilisation inter- Oui
 épineuse et dynamique de la colonne
 vertébrale
+
+88
 
 – Dégénérescence de 2 segments maximum
 – Absence de cyphose segmentaire primaire
@@ -6422,13 +6464,11 @@ partir du
 1.1.2014/
 1.7.2017
 
-87
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -6451,8 +6491,6 @@ infiltration, locale et
 régionale (thérapie
 neurale locale et
 segmentaire)
-
-88
 
 d’orthopédie ou la Société suisse de neurochirurgie sont réputés suffisamment qualifiés.
 Si l’intervention doit être pratiquée par un chirurgien non reconnu par la Société suisse de chirurgie spinale, la Société suisse d’orthopédie ou la
@@ -6502,11 +6540,13 @@ partir du
 1.7.2011/
 1.7.2012
 
-O sur les prestations de l’assurance des soins
+89
+
+832.112.31
 
 Mesure
 
-832.112.31
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6551,6 +6591,8 @@ tumorale (TNF)
 
 Non
 
+90
+
 Décision
 valable à
 partir du
@@ -6586,13 +6628,9 @@ Mélanome ou sarcome:
 
 1.1.2001
 
-89
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6612,6 +6650,10 @@ Test d’expression
 Oui
 multigénique en cas
 de cancer du sein
+
+Décision
+valable à
+partir du
 
 1.8.2007
 
@@ -6642,8 +6684,8 @@ croissance épidermique humain (HER2-);
 Exigences concernant le test:
 Le test doit être effectué par un médecin spécialisé en pathologie avec comme sous-spécialité la
 pathologie moléculaire. S’il a lieu dans un laboratoire étranger, celui-ci doit satisfaire à la directive
-IVDD 98/79/CE300 ou à la norme ISO 15189
-/17025301.
+IVDD 98/79/CE301 ou à la norme ISO 15189
+/17025302.
 
 3
 Gynécologie, obstétrique
@@ -6660,17 +6702,10 @@ en vue de déterminer
 une éventuelle
 stérilité
 
-300
 301
+302
 
-90
-
-Décision
-valable à
-partir du
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+832.112.31
 
 23.3.1972/
 1.1.1997
@@ -6678,9 +6713,16 @@ Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.4.1994
 
-O sur les prestations de l’assurance des soins
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+91
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6727,9 +6769,9 @@ Interventions mam- Oui
 maires mini-invasives
 sous guidage radiologique ou échographique
 
-302
+303
 
-832.112.31
+92
 
 Décision
 valable à
@@ -6770,22 +6812,20 @@ ménopause.
 
 Selon les déclarations consensuelles de la Société
 suisse de sénologie (SSS) et du groupe de travail
-«Bildgesteuerte minimal invasive Mammaeingriffe»; Senologie – Zeitschrift für Mammadiagnostik und -therapie 2009; 6: 181–184302.
+«Bildgesteuerte minimal invasive Mammaeingriffe»; Senologie – Zeitschrift für Mammadiagnostik und -therapie 2009; 6: 181–184303.
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.7.2002/
 1.1.2007/
 1.1.2008/
 1.7.2009
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-91
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -6803,7 +6843,7 @@ pour l’urogynécologie et la pathologie du
 plancher pelvien GTU, mise à jour de l’avis
 d’experts du 16 juin 2016 «mise en place de
 bandelettes pour le traitement de
-l’incontinence d’effort féminine»303.
+l’incontinence d’effort féminine»304.
 – L’implant Reemex® n’est pas pris en charge.
 
 4
@@ -6829,29 +6869,22 @@ traitement psychiatrique.
 Définition de l’obésité, du surpoids et des
 maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la
 revue Pediatrica no 6/2006 du 19 décembre
-2006304 et no 1/2011 du 4 mars 2011305
+2006305 et no 1/2011 du 4 mars 2011306
 2. Programmes:
 programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association
 suisse Obésité de l’enfant et de l’adolescent
 publiées dans la revue «Pediatrica» no 2/2007
-du 13 avril 2007306. Les programmes en
+du 13 avril 2007307. Les programmes en
 groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent, sont réputés
 satisfaire à ces conditions.
 Si la thérapie s’inscrit dans un programme qui
 n’est pas reconnu par cette commission, il est
 nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend
 en compte de la recommandation du médecinconseil.
-303
 304
 305
 306
-
-92
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+307
 
 Décision
 valable à
@@ -6866,9 +6899,18 @@ partir du
 1.1.2014/
 1.7.2014
 
-O sur les prestations de l’assurance des soins
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+93
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -6883,11 +6925,11 @@ et adolescents en
 surpoids ou atteints
 d’obésité, en 4 étapes
 
-307
 308
 309
+310
 
-832.112.31
+94
 
 3. Une rémunération forfaitaire doit être convenue.
 Programme allégé pour les enfants de 4 à 8 ans.
@@ -6905,8 +6947,8 @@ alimentaires faisant l’objet d’un traitement
 psychiatrique.
 Définition de l’obésité, du surpoids et des
 maladies selon les recommandations de la Société suisse de pédiatrie (SSP) publiées dans la
-revue Pediatrica no 6/2006307 du 19 décembre
-2006 et no 1/2011308 du 4 mars 2011.
+revue Pediatrica no 6/2006308 du 19 décembre
+2006 et no 1/2011309 du 4 mars 2011.
 2. Thérapie:
 a. étape 1: suivi multidisciplinaire par un médecin pendant 6 mois avec au maximum
 6 séances de consultation diététique et
@@ -6919,9 +6961,13 @@ c. étape 4: suivi thérapeutique par un médecin.
 programmes en groupes dirigés par un médecin avec approche thérapeutique pluridisciplinaire selon les exigences de l’association
 suisse Obésité de l’enfant et de l’adolescent
 publiées dans la revue «Pediatrica» no 2/2007
-du 13 avril 2007309. Les programmes en
+du 13 avril 2007310. Les programmes en
 groupes dirigés par un médecin qui sont reconnus par la commission formée de représentants de la SSP et de l’association suisse Obésité de l’enfant et de l’adolescent sont réputés
 satisfaire à ces conditions.
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 Décision
 valable à
@@ -6930,17 +6976,11 @@ partir du
 1.1.2014
 1.1.2014
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-93
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -6992,8 +7032,6 @@ acoustiques pulsées
 traitement des problèmes de cicatrisation de la peau aigus
 ou chroniques
 
-94
-
 Si la thérapie s’inscrit dans un programme qui
 n’est pas reconnu par cette commission, il est
 nécessaire de demander préalablement une garantie spéciale à l’assureur-maladie qui prend
@@ -7040,9 +7078,13 @@ Ne doit pas être facturée plus cher que le traitement chirurgical (excision).
 
 1.7.2009
 
-O sur les prestations de l’assurance des soins
+95
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -7084,9 +7126,9 @@ Potentiels évoqués Oui
 visuels dans le cadre
 d’examens ophtalmologiques spéciaux
 
-310
+311
 
-832.112.31
+96
 
 Décision
 valable à
@@ -7104,7 +7146,7 @@ Pose de l’indication et sélection de la méthode ou
 du produit selon la directive «Richtlinien zum
 Einsatz von azellulären biologisch aktiven Materialien bei schwer heilenden Wunden» du
 1er juillet 2011 de la Société suisse de dermatologie et vénéréologie et l’Association suisse pour
-les soins de plaies310.
+les soins de plaies311.
 Dans des centres reconnus par la Société suisse de
 dermatologie et vénéréologie et l’Association
 suisse pour les soins de plaies.
@@ -7122,9 +7164,9 @@ Pour le traitement de plaies chroniques.
 
 En cas de lipoatrophie faciale découlant d’un
 traitement médicamenteux ou d’une maladie.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 
 1.7.2013
 
@@ -7132,17 +7174,16 @@ Par le médecin lui-même ou sous sa surveillance
 directe.
 
 27.3.1969
-15.11.1979
 
 Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
-95
+15.11.1979
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -7187,8 +7228,6 @@ Dilatation par ballon- Oui
 net en cas de sténose
 du canal lacrymal
 
-96
-
 Décision
 valable à
 partir du
@@ -7208,16 +7247,16 @@ anisométropie supérieure à 3 dioptries non corrigeable par des lunettes et un
 aux lentilles de contact; pour la correction d’un
 œil pour obtenir des valeurs corrigeables par des
 lunettes.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 Prestation obligatoire seulement en cas
 1.1.2000/
 d’anisométropie supérieure à 10 dioptries associée 1.1.2005
 à une kératotomie.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 1.1.2001
 
 Dégénérescence maculaire exsudative liée à l’âge,
@@ -7235,21 +7274,22 @@ myopie pathologique.
 1.1.2006/
 1.1.2009/
 1.1.2012
-1.1.2008
-
-Autres formes de la dégénérescence maculaire liée
+Autres formes de la dégénérescence maculaire liée 1.1.2008
 à l’âge.
+1.1.2006/
 – sous contrôle radiologique
 – avec ou sans implantation d’un stent
+1.1.2008
 – radiologies interventionnelles effectuées par
 des personnes possédant l’expérience correspondante.
 
-1.1.2006/
-1.1.2008
+97
 
-O sur les prestations de l’assurance des soins
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -7271,8 +7311,6 @@ d’anneaux intracornéens
 Mesure de
 l’osmolarité du
 liquide lacrymal
-
-832.112.31
 
 Non
 
@@ -7335,13 +7373,11 @@ Oui
 1.1.1993
 langue
 
-97
+98
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -7383,7 +7419,7 @@ toxicomanie
 Oui
 – hospitalier
 
-98
+832.112.31
 
 Oui
 
@@ -7436,9 +7472,13 @@ en moyenne 30 premiers traitements par année).
 Réduction des prestations possible en cas de faute
 grave de l’assuré.
 
-O sur les prestations de l’assurance des soins
+99
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -7450,10 +7490,10 @@ tution en cas de
 dépendance aux
 opiacés
 
-311
 312
+313
 
-832.112.31
+100
 
 1. Respect des dispositions, directives et recommandations suivantes:
 a. concernant le traitement avec prescription
@@ -7462,14 +7502,14 @@ morphine-retard: «Dépendance aux
 opioïdes: traitements basés sur la substitution – Recommandations de l’Office fédéral de la santé publique (OFSP), de la Société Suisse de Médecine de l’Addiction
 (SSAM) et de l’Association des médecins
 cantonaux de Suisse (AMCS)» de juillet
-2013311;
+2013312;
 b. concernant le traitement avec prescription
 d’héroïne: les dispositions de l’ordonnance
 du 25 mai 2011 relative à l’addiction aux
 stupéfiants (RS 812.121.6) et les directives
 et recommandations du manuel de l’OFSP
 «Traitement avec prescription d’héroïne;
-directives, recommandations, informations» de septembre 2000312.
+directives, recommandations, informations» de septembre 2000313.
 2. La substance ou la préparation utilisée doivent
 figurer sur la liste des médicaments avec tarif
 (LMT) ou sur la liste des spécialités (LS) dans
@@ -7498,6 +7538,9 @@ pharmacien;
 – assurance de la qualité;
 – traitement des troubles liés à l’usage
 
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
 Décision
 valable à
 partir du
@@ -7512,16 +7555,11 @@ partir du
 1.1.2010/
 1.1.2014
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-99
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -7580,8 +7618,6 @@ Thérapie par le jeu et Oui
 la peinture chez
 l’enfant
 
-100
-
 1.1.2001
 
 1.1.1998
@@ -7599,7 +7635,11 @@ directe.
 22.3.1973
 7.3.1974
 
-O sur les prestations de l’assurance des soins
+101
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
 
 Mesure
 
@@ -7621,8 +7661,6 @@ Oui
 l’insomnie par
 thérapie cognitivocomportementale
 basée sur Internet
-
-832.112.31
 
 Selon les art. 2 et 3 OPAS.
 
@@ -7650,10 +7688,6 @@ pour le traitement de
 la dépression
 9
 
-Décision
-valable à
-partir du
-
 13.5.1976/
 1.1.1996
 16.2.1978
@@ -7672,6 +7706,12 @@ Ostéodensitométrie
 – par absorptiomé- Oui
 trie double énergie à rayons X
 (DEXA)
+
+102
+
+Décision
+valable à
+partir du
 
 Pas d’examen de routine (screening).
 
@@ -7698,13 +7738,11 @@ l’indication chirurgicale n’est pas nette)
 1.7.2010/
 1.1.2015
 
-101
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -7734,8 +7772,6 @@ Des examens ultérieurs par la DEXA sont uniquement pris en charge en cas de tra
 médicamenteux de l’ostéoporose et au maximum
 tous les deux ans.
 
-102
-
 1.3.1995
 
 1.3.1995
@@ -7759,7 +7795,7 @@ Oui
 Dans des centres qui satisfont aux directives
 émission de posiadministratives du 20 juin 2008 de la Société
 trons (TEP, TEP/TC)
-suisse de médecine nucléaire (SSMN)313.
+suisse de médecine nucléaire (SSMN)314.
 a) Au moyen de F-2-Fluoro-Deoxy-Glucose
 (FDG), seulement pour les indications suivantes:
 1. en cardiologie:
@@ -7769,22 +7805,19 @@ une transplantation cardiaque,
 contrôle thérapeutique
 2. en oncologie:
 – selon les directives cliniques du
-28 avril 2011 de la SSMN314, chapitre 1.0, pour TEP au FDG,
+28 avril 2011 de la SSMN315, chapitre 1.0, pour TEP au FDG,
 3. en neurologie:
 – comme mesure préopératoire en cas
 d’épilepsie focale résistante à la thérapie,
 – pour diagnostic de démence: comme
 examen complémentaire dans des cas
 peu clairs, après examen préalable par
-313
 314
+315
 
 Décision
 valable à
 partir du
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 1.1.2003/
 1.8.2006
@@ -7809,16 +7842,21 @@ Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 1.1.2016/
 1.7.2018
 
-O sur les prestations de l’assurance des soins
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+103
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
 charge de
 l’assurance
-
-832.112.31
 
 Décision
 valable à
@@ -7856,18 +7894,18 @@ l’ischémie du myocarde.
 d) Au moyen de 18F-Fluorocholine
 Pour examen d’une récidive biochimique
 1.1.2018/
-démontrée (élévation du PSA) d’un carci1.1.2019
-nome prostatique.
-1.7.2018
+1.1.2019
+démontrée (élévation du PSA) d’un carcinome prostatique.
 En cours d’évaluation:
-jusqu’au
-pour la localisation préopératoire d’un adé30.6.2020
+1.7.2018
+pour la localisation préopératoire d’un adéjusqu’au
+30.6.2020
 nome parathyroïdien en cas
 d’hyperparathyroïdie primaire, si l’imagerie
 médicale conventionnelle est négative ou non
 conclusive (scintigraphie au sestamibi ou TEMP/TC).
-1.1.2016
 e) Au moyen de 18F Ethyl-Thyrosine (FET)
+1.1.2016
 Pour les indications suivantes:
 à des fins d’évaluation dans le cas des tumeurs cérébrales et de réévaluation dans
 le cas des tumeurs cérébrales malignes.
@@ -7886,13 +7924,13 @@ h) Au moyen de H215O, pour l’indication sui1.7.2018
 vante uniquement:
 pour mesurer la perfusion avant et après
 
-103
+104
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Obligatoire- Conditions
 ment à la
@@ -7985,11 +8023,13 @@ carcinome épidermoïde, adénocarcinome, carcinome adénoïde kystique, lympho�
 ostéosarcomes, carcinomes non différenciés,
 tumeurs rares telles que les paragangliomes)
 
-104
+105
 
-O sur les prestations de l’assurance des soins
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -8021,7 +8061,7 @@ marqueurs en or
 
 Oui
 
-832.112.31
+106
 
 Décision
 valable à
@@ -8033,9 +8073,9 @@ de bas grade, 1 ou 2; méningiomes)
 colonne vertébrale, du tronc et des extrémités
 (sarcomes des tissus mous et de l’os)
 – tumeurs de l’enfant et de l’adolescent.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
 – Radiothérapie postopératoire du cancer du sein 1.7.2012/
 – Cancer bronchique non à petites cellules
 15.7.2015/
@@ -8059,8 +8099,8 @@ hamartome associé à une épilepsie, épilepsie
 extra-temporale)
 1.1.1999/
 – métastases cérébrales d’un volume maximum
-de 25 cm3 ou d’un diamètre ne dépassant pas
 1.1.2000/
+de 25 cm3 ou d’un diamètre ne dépassant pas
 3,5 cm, s’il y a au maximum 3 métastases et
 1.1.2003
 que la maladie primaire est bien contrôlée (pas
@@ -8072,8 +8112,8 @@ diamètre de 3,5 cm, lorsque la localisation de
 la tumeur ne permet pas de l’opérer.
 1.1.1999/
 – métastases cérébrales d’un volume maximum
-de 25 cm3 ou d’un diamètre ne dépassant pas
 1.1.2000/
+de 25 cm3 ou d’un diamètre ne dépassant pas
 3,5 cm, s’il y a au maximum 3 métastases et
 1.4.2003/
 que la maladie primaire est bien contrôlée (pas 1.7.2011
@@ -8086,13 +8126,9 @@ la tumeur ne permet pas de l’opérer.
 Pour le traitement de la prostate par marquage
 1.8.2008
 
-105
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -8111,6 +8147,8 @@ yttrium 90
 
 Embolisation de
 fibrome de l’utérus
+
+832.112.31
 
 Oui
 
@@ -8133,8 +8171,6 @@ de traitement tumoral,
 combinée avec une
 radiothérapie externe
 ou une brachythérapie
-
-106
 
 Décision
 valable à
@@ -8190,8 +8226,8 @@ Pour les indications suivantes:
 – cancer du col de l’utérus, en cas de contre1.1.2019
 indications pour une chimiothérapie ou dans
 jusqu’au
-31.12.2020
 une zone déjà irradiée
+31.12.2020
 – carcinome de la vessie (maintien des fonctions), en cas de contre-indications pour
 une chimiothérapie ou dans une zone déjà irradiée
 – cancer du rectum (maintien des fonctions),
@@ -8200,11 +8236,13 @@ déjà irradiée
 – sarcome des tissus mous (maintien des fonctions), en cas de contre-indications pour une
 chimiothérapie
 
-O sur les prestations de l’assurance des soins
+107
+
+832.112.31
 
 Mesure
 
-832.112.31
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -8257,6 +8295,8 @@ patients souffrant de
 maladies cardiovasculaires ou de
 diabète
 
+108
+
 1.7.1999/
 1.1.2012/
 1.8.2016/
@@ -8284,15 +8324,14 @@ diabète
 1.1.2012/
 1.8.2017
 
+Prise en charge uniquement si l’assureur-maladie
 1.1.2003
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
-Prise en charge uniquement sur garantie spéciale 12.5.1977/
-1.1.1997/
-de l’assureur-maladie qui prend en compte la
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie 12.5.1977/
+a donné préalablement une garantie spéciale après 1.1.1997/
 1.1.2000/
-recommandation du médecin-conseil.
+avoir consulté le médecin-conseil.
 1.1.2003/
 La réadaptation en cas de diagnostic principal
 d’une maladie artérielle périphérique (MAP) et de 1.1.2009/
@@ -8300,13 +8339,9 @@ d’une maladie artérielle périphérique (MAP) et de 1.1.2009/
 diabète a lieu sous forme ambulatoire. La réédu1.1.2010/
 cation cardio-vasculaire peut faire l’objet d’un
 
-107
-
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Mesure
-
-Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -8315,11 +8350,11 @@ l’assurance
 
 Oui
 
-315
 316
 317
+318
 
-108
+832.112.31
 
 traitement ambulatoire ou hospitalier. Les critères
 suivants plaident en faveur d’un traitement
@@ -8340,11 +8375,11 @@ Réadaptation cardiaque: profil indiqué par le
 Groupe de travail pour la réhabilitation cardiaque
 de la Société suisse de cardiologie (GSRC, pour
 des cliniques de réhabilitation /institutions reconnues officiellement par le GSRC) le 15 mars
-2011315.
+2011316.
 Réadaptation en cas de MAP: profil indiqué par la
-Société suisse d’angiologie le 5 mars 2009316.
+Société suisse d’angiologie le 5 mars 2009317.
 Réadaptation en cas de diabète: profil indiqué par
-la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010317.
+la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010318.
 Indications:
 – Patients ayant fait un infarctus du myocarde,
 avec ou sans PTCA
@@ -8364,10 +8399,6 @@ chronique et d’une mauvaise fonction ventriculaire
 (limitation: au maximum une fois en trois
 ans).
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
 Décision
 valable à
 partir du
@@ -8375,9 +8406,17 @@ partir du
 1.7.2011
 1.1.2013
 
-O sur les prestations de l’assurance des soins
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+109
+
+832.112.31
 
 Mesure
+
+Assurance en cas de maladie et d’accidents
 
 Obligatoire- Conditions
 ment à la
@@ -8389,9 +8428,9 @@ Non
 Réadaptation pulmo- Oui
 naire
 
-318
+319
 
-832.112.31
+110
 
 – Patients souffrant d’une maladie artérielle
 périphérique (MAP) à partir du stade IIa selon
@@ -8405,15 +8444,17 @@ dans une institution dirigée par un médecin. Le
 déroulement du programme, le personnel et
 l’infrastructure doivent correspondre aux indications formulées en 2003 par la Commission de
 réadaptation pulmonaire de la Société suisse de
-pneumologie318.
+pneumologie319.
 Le directeur du programme doit être reconnu par
 la Commission de réadaptation pulmonaire et de
 formation des patients de la Société suisse de
 pneumologie
 Prise en charge une fois par an au maximum.
-Prise en charge uniquement sur garantie spéciale
-de l’assureur-maladie qui prend en compte la
-recommandation du médecin-conseil.
+Prise en charge uniquement si l’assureur-maladie
+a donné préalablement une garantie spéciale après
+avoir consulté le médecin-conseil.
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 Décision
 valable à
@@ -8424,15 +8465,10 @@ partir du
 1.7.2013
 1.1.2005
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-109
+O sur les prestations de l’assurance des soins
 
 832.112.31
-
-Assurance en cas de maladie et d’accidents
-
-Annexe 1a319
+Annexe 1a320
 (art. 3c)
 
 Restriction de prise en charge des coûts pour certaines
@@ -8441,7 +8477,7 @@ I. Liste des interventions électives à effectuer en ambulatoire
 1. Opérations des veines variqueuses des membres inférieurs
 Les interventions marquées d’un astérisque (*) ne doivent être effectuées en ambulatoire en principe que si elles sont unilatérales.
 Code selon CHOP
-2019320
+2019321
 
 Dénomination
 
@@ -8483,19 +8519,19 @@ Autre excision de vaisseau (38.6):
 38.69
 Autre excision de veines de membre inférieur
 
-319
+320
 
 Introduite par le ch. III al. 4 de l’O du DFI du 7 juin 2018 (RO 2018 2361). Nouvelle
 teneur selon le ch. II al. 2 de l’O du DFI du 30 nov. 2018, en vigueur depuis le
 1er janv. 2019 (RO 2018 5085).
-320 La classification suisse des interventions chirurgicales (CHOP), version 2019, est disponible sur: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codages médicaux > Instruments
+321 La classification suisse des interventions chirurgicales (CHOP), version 2019, est disponible sur: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codages médicaux > Instruments
 pour le codage médical.
 
-110
-
-O sur les prestations de l’assurance des soins
+111
 
 832.112.31
+
+Assurance en cas de maladie et d’accidents
 
 2. Interventions pour hémorroïdes
 Code selon CHOP
@@ -8564,14 +8600,14 @@ membranes ou filets
 Opération de hernie inguinale, par chirurgie ouverte, avec implantation de
 membranes et filets
 
-111
+112
 
-832.112.31
+O sur les prestations de l’assurance des soins
 
 Code selon CHOP
 2019
 
-Assurance en cas de maladie et d’accidents
+832.112.31
 
 Dénomination
 
@@ -8640,14 +8676,14 @@ Biopsie fermée des ligaments utérins
 68.16
 Biopsie fermée de l’utérus
 
-112
+113
 
-O sur les prestations de l’assurance des soins
+832.112.31
 
 Code selon CHOP
 2019
 
-832.112.31
+Assurance en cas de maladie et d’accidents
 
 Dénomination
 
@@ -8704,11 +8740,11 @@ Résection partielle d’amygdale, sans excision de végétations adénoïdes
 28.6
 Excision de végétations adénoïdes, sans amygdalectomie
 
-113
+114
 
 832.112.31
 
-Assurance en cas de maladie et d’accidents
+O sur les prestations de l’assurance des soins
 
 II. Critères à satisfaire pour un traitement en milieu hospitalier
 Remarque introductive
@@ -8722,9 +8758,9 @@ Catégorie
 Critère
 
 Référence selon les données
-standard de MedStat321
+standard de MedStat322
 (classification CIM-10-GM,
-version 2018322, âge)
+version 2018323, âge)
 
 ≤3 ans
 
@@ -8763,12 +8799,11 @@ BPCO GOLD >II
 
 4.4
 
-Oxygénothérapie de longue durée
-
 Asthme instable ou exacerbé
 Syndrome d’apnée obstructive du
 sommeil, SAOS avec IAH ≥15 et pas
 de CPAP possible à domicile
+Oxygénothérapie de longue durée
 
 J44*, cinquième
 position -0 ou -1
@@ -8805,18 +8840,16 @@ position -2, -4,
 (chez les enfants: >97e percentile)
 -5
 
-321
+322
 
 La statistique médicale des hôpitaux peut être consultée à l’adresse suivante:
 www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Statistique médicale des hôpitaux.
-322 La classification statistique internationale des maladies et des problèmes de santé connexes, 10e révision, German Modification, version 2018 (CIM-10-GM, version 2018)
+323 La classification statistique internationale des maladies et des problèmes de santé connexes, 10e révision, German Modification, version 2018 (CIM-10-GM, version 2018)
 peut être consultée à l’adresse suivante: www.statistique.admin.ch > Trouver des statistiques > Santé > Bases statistiques et enquêtes > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical > CIM-10-GM.
 
-114
+115
 
 832.112.31
-
-O sur les prestations de l’assurance des soins
 
 N°
 
@@ -8829,6 +8862,8 @@ Catégorie
 9.1 Psychisme
 9.2
 
+Assurance en cas de maladie et d’accidents
+
 Critère
 
 Référence selon les données
@@ -8840,7 +8875,7 @@ Malnutrition/cachexie
 chez les enfants: PYMS-Score <3e et
 définition des stades de la malnutrition
 chez les enfants selon le manuel de
-codage 323) )
+codage 324) )
 Anomalies sévères du métabolisme
 
 E40*–E46*, à
@@ -8870,7 +8905,9 @@ Autres facteurs
 93
 94
 
-323
+324
+
+116
 
 Besoin d’une surveillance permanente Z74.3
 Problèmes de compréhension pertinents non codé
@@ -8893,20 +8930,15 @@ Manuel de codage médical, BFS, version 2019, annexe: Malnutrition, définition 
 stades de la malnutrition dans l’annexe. Peut être consultée à l’adresse suivante:
 www.statistique.admin.ch > Trouver des statistiques > Santé > Système de santé > Nomenclatures > Classifications et codage médicaux > Instruments pour le codage médical.
 
-115
+O sur les prestations de l’assurance des soins
 
 832.112.31
-
-Assurance en cas de maladie et d’accidents
-
-Annexe 2324
+Annexe 2325
 (art. 20a)
 
 Liste des moyens et appareils
 
-324
-
-116
+325
 
 Cette annexe n’est pas publiée au RO (RO 2009 2821 6083, 2010 2755 5837, 2011 2669
 6487, 2012 3553 6587, 2013 5329, 2014 1251 4393, 2015 2197 5125, 2016 2537 4639,
@@ -8914,35 +8946,43 @@ Cette annexe n’est pas publiée au RO (RO 2009 2821 6083, 2010 2755 5837, 2011
 à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie >
 Prestations et tarifs > Liste de moyens et appareils (LiMA).
 
-O sur les prestations de l’assurance des soins
-
-832.112.31
-Annexe 3325
-(art. 28)
-
-Liste des analyses
-
-325
-
-Cette annexe n’est pas publiée au RO (RO 2009 1669 3173 6083, 2010 2755 5837,
-2011 2669 6487, 2012 3553 4347 6587, 2013 5329, 2014 1251 3487 4393, 2015 2197
-5125, 2016 2537 4639, 2017 3487 7151, 2018 2361 5085). La liste peut être consultée sur
-le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
-
 117
 
 832.112.31
 
 Assurance en cas de maladie et d’accidents
 
-Annexe 4326
-(art. 29)
+Annexe 3326
+(art. 28)
 
-Liste des médicaments avec tarif
+Liste des analyses
 
 326
 
 118
 
+Cette annexe n’est pas publiée au RO (RO 2009 1669 3173 6083, 2010 2755 5837,
+2011 2669 6487, 2012 3553 4347 6587, 2013 5329, 2014 1251 3487 4393, 2015 2197
+5125, 2016 2537 4639, 2017 3487 7151, 2018 2361 5085). La liste peut être consultée sur
+le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
+
+O sur les prestations de l’assurance des soins
+
+832.112.31
+Annexe 4327
+(art. 29)
+
+Liste des médicaments avec tarif
+
+327
+
 Cette annexe n’est pas publiée au RO (RO 2005 2875). La liste peut être consultée sur le
 site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et tarifs > Médicaments.
+
+119
+
+832.112.31
+
+120
+
+Assurance en cas de maladie et d’accidents
