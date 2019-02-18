@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-fr-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20190219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20190219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 7 juin 2016)
+(Etat le 19 février 2019)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -49,6 +49,10 @@ Définition du terme «apatride»
 
 1. Aux fins de la présente Convention, le terme «apatride» désigne une personne
 qu’aucun Etat ne considère comme son ressortissant par application de sa législation.
+2. Cette Convention ne sera pas applicable:
+i)
+
+aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
 
 RO 1972 2374; FF 1971 II 425
 1
@@ -64,13 +68,8 @@ RS 0.142.30
 
 Migration
 
-2. Cette Convention ne sera pas applicable:
-i)
-
-aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
 que le Haut-Commissaire des Nations Unies pour les réfugiés, tant qu’elles
 bénéficieront de ladite protection ou de ladite assistance;
-
 ii)
 
 aux personnes considérées par les autorités compétentes du pays dans lequel
@@ -114,16 +113,16 @@ L’expression «dans les mêmes circonstances»
 Aux fins de cette Convention, les termes «dans les mêmes circonstances» impliquent
 que toutes les conditions (et notamment celles qui ont trait à la durée et aux conditions de séjour ou de résidence) que l’intéressé devrait remplir pour pouvoir exercer
 le droit en question, s’il n’était pas un apatride, doivent être remplies par lui, à
+l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
+par un apatride.
 
 2
 
 Statut des apatrides. Conv.
 
-0.142.40
-
-l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
-par un apatride.
 Art. 7
+
+0.142.40
 
 Dispense de réciprocité
 
@@ -168,14 +167,14 @@ Continuité de résidence
 1. Lorsqu’un apatride a été déporté au cours de la deuxième guerre mondiale et
 transporté sur le territoire de l’un des Etats contractants et y réside, la durée de ce
 séjour forcé comptera comme résidence régulière sur ce territoire.
+2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
+deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
 3
 
 0.142.40
 
 Migration
 
-2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
-deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
 déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
 Art. 11
 
@@ -215,19 +214,18 @@ la propriété littéraire, artistique et scientifique, tout apatride bénéfici
 où il a sa résidence habituelle de la protection qui est accordée aux nationaux dudit
 pays. Dans le territoire de l’un quelconque des autres Etats contractants, il bénéficiera de la protection qui est accordée dans ledit territoire aux nationaux du pays
 dans lequel il a sa résidence habituelle.
-
-4
-
-Statut des apatrides. Conv.
-
 Art. 15
-
-0.142.40
 
 Droit d’association
 
 Les Etats contractants accorderont aux apatrides qui résident régulièrement sur leur
 territoire, en ce qui concerne les associations à but non politique et non lucratif et les
+4
+
+Statut des apatrides. Conv.
+
+0.142.40
+
 syndicats professionnels, un traitement aussi favorable que possible et, de toute
 façon, un traitement qui ne soit pas moins favorable que celui qui est accordé, dans
 les mêmes circonstances, aux étrangers en général.
@@ -264,19 +262,18 @@ Les Etats contractants accorderont aux apatrides se trouvant régulièrement sur
 territoire un traitement aussi favorable que possible et, de toute façon, un traitement
 qui ne soit pas moins favorable que celui qui est accordé, dans les mêmes circonstances, aux étrangers en général, en ce qui concerne l’exercice d’une profession non
 salariée dans l’agriculture, l’industrie, l’artisanat et le commerce, ainsi que la création de sociétés commerciales et industrielles.
-
-5
-
-0.142.40
 Art. 19
-
-Migration
 
 Professions libérales
 
 Tout Etat contractant accordera aux apatrides résidant régulièrement sur son territoire, qui sont titulaires de diplômes reconnus par les autorités compétentes dudit
 Etat et qui sont désireux d’exercer une profession libérale, un traitement aussi favorable que possible et, de toute façon, un traitement qui ne soit pas moins favorable
 que celui qui est accordé, dans les mêmes circonstances, aux étrangers en général.
+5
+
+0.142.40
+
+Migration
 
 Chapitre IV Avantages sociaux
 Art. 20
@@ -314,14 +311,7 @@ Assistance publique
 
 Les Etats contractants accorderont aux apatrides résidant régulièrement sur leur territoire le même traitement en matière d’assistance et de secours publics qu’à leurs
 nationaux.
-
-6
-
-Statut des apatrides. Conv.
-
 Art. 24
-
-0.142.40
 
 Législation du travail et sécurité sociale
 
@@ -329,12 +319,18 @@ Législation du travail et sécurité sociale
 territoire le même traitement qu’aux nationaux en ce qui concerne les matières suivantes:
 a)
 
+6
+
 dans la mesure où ces questions sont réglementées par la législation ou dépendent des autorités administratives: la rémunération, y compris les allocations familiales lorsque ces allocations font partie de la rémunération, la
 durée du travail, les heures supplémentaires, les congés payés, les restrictions au travail à domicile, l’âge d’admission à l’emploi, l’apprentissage et la
 formation professionnelle, le travail des femmes et des adolescents et la
 jouissance des avantages offerts par les conventions collectives;
 
+Statut des apatrides. Conv.
+
 b)
+
+0.142.40
 
 la sécurité sociale (les dispositions légales relatives aux accidents du travail,
 aux maladies professionnelles, à la maternité, à la maladie, à l’invalidité, à la
@@ -369,13 +365,6 @@ Aide administrative
 1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants sur
 le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par leurs
 propres autorités.
-
-7
-
-0.142.40
-
-Migration
-
 2. La ou les autorités visées au par. 1 délivreront ou feront délivrer, sous leur contrôle, aux apatrides les documents ou certificats qui, normalement, seraient délivrés à
 un étranger par ses autorités nationales ou par leur intermédiaire.
 3. Les documents ou certificats ainsi délivrés remplaceront les actes officiels délivrés à des étrangers par leurs autorités nationales ou par leur intermédiaire et feront
@@ -384,7 +373,12 @@ foi jusqu’à preuve du contraire.
 les services mentionnés dans le présent article pourront être rétribués, mais ces rétributions seront modérées et en rapport avec les perceptions opérées sur les nationaux
 à l’occasion de services analogues.
 5. Les dispositions de cet article n’affectent en rien les art. 27 et 28.
+7
+
+0.142.40
 Art. 26
+
+Migration
 
 Liberté de circulation
 
@@ -418,14 +412,7 @@ qui seront perçus sur leurs nationaux dans des situations analogues.
 2. Les dispositions du paragraphe précédent ne s’opposent pas à l’application aux
 apatrides des dispositions des lois et règlements concernant les taxes afférentes à la
 délivrance aux étrangers de documents administratifs, pièces d’identité y comprises.
-
-8
-
-Statut des apatrides. Conv.
-
 Art. 30
-
-0.142.40
 
 Transfert des avoirs
 
@@ -442,6 +429,12 @@ Expulsion
 leur territoire que pour des raisons de sécurité nationale ou d’ordre public.
 2. L’expulsion de cet apatride n’aura lieu qu’en exécution d’une décision rendue
 conformément à la procédure prévue par la loi. L’apatride devra, sauf si des raisons
+8
+
+Statut des apatrides. Conv.
+
+0.142.40
+
 impérieuses de sécurité nationale s’y opposent, être admis à fournir des preuves tendant à le disculper, à présenter un recours et à se faire représenter à cet effet devant
 une autorité compétente ou devant une ou plusieurs personnes spécialement désignées par l’autorité compétente.
 3. Les Etats contractants accorderont à un tel apatride un délai raisonnable pour lui
@@ -472,13 +465,7 @@ Règlement des différends
 Tout différend entre les parties à cette Convention relatif à son interprétation ou à
 son application, qui n’aura pu être réglé par d’autres moyens, sera soumis à la Cour
 internationale de Justice à la demande de l’une des parties au différend.
-
-9
-
-0.142.40
 Art. 35
-
-Migration
 
 Signature, ratification et adhésion
 
@@ -501,6 +488,13 @@ une invitation à signer ou à adhérer.
 
 3. Elle devra être ratifiée et les instruments de ratification seront déposés auprès du
 Secrétaire général des Nations Unies.
+
+9
+
+0.142.40
+
+Migration
+
 4. Les Etats visés au par. 2 du présent article pourront adhérer à cette Convention.
 L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
 général des Nations Unies.
@@ -526,18 +520,15 @@ Art. 37
 Clause fédérale
 
 Dans le cas d’un Etat fédératif ou non unitaire, les dispositions ci-après s’appliqueront:
-a)
 
 10
+
+a)
 
 en ce qui concerne les articles de cette Convention dont la mise en œuvre
 relève de l’action législative du pouvoir législatif fédéral, les obligations du
 gouvernement fédéral seront, dans cette mesure, les mêmes que celle des
 parties qui ne sont pas des Etats fédératifs;
-
-Statut des apatrides. Conv.
-
-0.142.40
 
 b)
 
@@ -556,7 +547,11 @@ dans la fédération et ses unités constituantes en ce qui concerne telle ou te
 disposition de la Convention, indiquant la mesure dans laquelle effet a été
 donné, par une action législative ou autre, à ladite disposition.
 
+Statut des apatrides. Conv.
+
 Art. 38
+
+0.142.40
 
 Réserves
 
@@ -585,13 +580,7 @@ elle aura été reçue par le Secrétaire général des Nations Unies.
 3. Tout Etat qui a fait une déclaration ou une notification conformément à l’art. 36
 pourra notifier ultérieurement au Secrétaire général des Nations Unies que la Convention cessera de s’appliquer à tout territoire désigné dans la notification. La Convention cessera alors de s’appliquer au territoire en question un an après la date à
 laquelle le Secrétaire général aura reçu cette notification.
-
-11
-
-0.142.40
 Art. 41
-
-Migration
 
 Revision
 
@@ -617,7 +606,12 @@ c)
 
 les réserves formulées ou retirées visées à l’art. 38;
 
+11
+
+0.142.40
 d)
+
+Migration
 
 la date à laquelle cette Convention entrera en vigueur, en application de
 l’art. 39;
@@ -631,6 +625,7 @@ f)
 les demandes de révision visées à l’art. 41.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé, au nom de leurs Gouvernements respectifs, la présente Convention.
+
 Fait à New York, le vingt-huit septembre mil neuf cent cinquante-quatre, en un seul
 exemplaire dont les textes anglais, espagnol et français font également foi et qui sera
 déposé dans les archives de l’Organisation des Nations Unies et dont les copies certifiées conformes seront remises à tous les Etats Membres des Nations Unies et aux
@@ -742,19 +737,13 @@ Couverture du carnet
 Titre de voyage
 (Convention du 28 septembre 1954)
 
-16
-
-0.142.40
-
-Statut des apatrides. Conv.
-
 No ......................
 (1)
 Titre de voyage
 (Convention du 28 septembre 1954)
 Ce document expire le .................. sauf prorogation de validité.
 Nom: .............................................................................................................................
-Prénom(s): ....................................................................................................................
+Prénom(s): .....................................................................................................................
 Accompagné de ........ enfant(s)
 1.
 
@@ -773,9 +762,67 @@ rentrée.)
 
 En cas d’établissement dans un autre pays que celui où le présent titre a été
 délivré, le titulaire doit, s’il veut se déplacer à nouveau, faire la demande
+
+16
+
+0.142.40
+
+Statut des apatrides. Conv.
+
 d’un nouveau titre aux autorités compétentes du pays de sa résidence.
 (L’ancien titre de voyage sera remis à l’autorité qui délivre le nouveau titre
 pour être renvoyé à l’autorité qui l’a délivré4.)
+(Ce titre contient 32 pages, non compris la couverture.
+(2)
+Lieu et date de naissance: .............................................................................................
+Profession: ....................................................................................................................
+Résidence actuelle: .......................................................................................................
+Nom (avant le mariage) et prénom(s) de l’épouse:* ....................................................
+Nom et prénom(s) du mari:* ........................................................................................
+*
+
+Biffer la mention inutile.
+
+Signalement
+Taille: ............................................................................................................................
+Cheveux: .......................................................................................................................
+Couleur des yeux: .........................................................................................................
+Nez: ...............................................................................................................................
+Forme du visage: ..........................................................................................................
+Teint: .............................................................................................................................
+Signes particuliers: .......................................................................................................
+Enfants accompagnant le titulaire
+Nom
+
+Prénom(s)
+
+Lieu et date de naissance
+
+Sexe
+
+..............................
+
+...............................
+
+............................... ...............................
+
+..............................
+
+...............................
+
+............................... ...............................
+
+..............................
+
+...............................
+
+............................... ...............................
+
+..............................
+
+...............................
+
+............................... ...............................
 
 (Ce titre contient 32 pages, non compris la couverture.)
 
@@ -789,49 +836,10 @@ La phrase entre crochets peut être insérée par les gouvernements qui le dési
 
 Migration
 
-(2)
-Lieu et date de naissance: .............................................................................................
-Profession: ....................................................................................................................
-Résidence actuelle: .......................................................................................................
-Nom (avant le mariage) et prénom(s) de l’épouse:* .....................................................
-Nom et prénom(s) du mari:* .........................................................................................
-*
-
-Biffer la mention inutile.
-
-Signalement
-Taille: ............................................................................................................................
-Cheveux: .......................................................................................................................
-Couleur des yeux: .........................................................................................................
-Nez: ...............................................................................................................................
-Forme du visage: ...........................................................................................................
-Teint: .............................................................................................................................
-Signes particuliers: ........................................................................................................
-Enfants accompagnant le titulaire
-Nom
-
-Prénom(s)
-
-Lieu et date de naissance
-
-Sexe
-
-.............................. ............................... ..............................
-
-...............................
-
-.............................. ............................... ..............................
-
-...............................
-
-.............................. ............................... ..............................
-
-...............................
-
-.............................. ............................... ..............................
-
-...............................
-
+(3)
+Photographie du titulaire et cachet de l’autorité qui délivre le titre Empreintes digitales du titulaire (facultatif)
+Signature du titulaire:
+.....................................................................
 (Ce titre contient 32 pages, non compris la couverture.)
 
 18
@@ -839,18 +847,6 @@ Sexe
 0.142.40
 
 Statut des apatrides. Conv.
-
-(3)
-Photographie du titulaire et cachet de l’autorité qui délivre le titre Empreintes digitales du titulaire (facultatif)
-Signature du titulaire:
-....................................................................
-(Ce titre contient 32 pages, non compris la couverture.)
-
-19
-
-0.142.40
-
-Migration
 
 (4)
 1. Ce titre est délivré pour les pays suivants:
@@ -860,12 +856,59 @@ Migration
 2. Document ou documents sur la base duquel ou desquels le présent titre est délivré:
 .......................................................................................................................................
 .......................................................................................................................................
-Délivre à ........................................................................................................................
+Délivre à .......................................................................................................................
 Date: ..............................................................................................................................
 Signature et cachet de l’autorité
 qui délivre le titre:
-.....................................................................
+....................................................................
 Taxe perçue: ............................................
+(Ce titre contient 32 pages, non compris la couverture.)
+
+19
+
+0.142.40
+
+Migration
+
+(5)
+Prorogation de validité
+Taxe perçue: .......................................
+Fait à: ..................................................
+
+du
+
+.......................................................
+
+au
+
+.......................................................
+
+le
+
+.......................................................
+Signature et cachet de l’autorité
+qui proroge la validité du titre:
+.........................................................
+
+Prorogation de validité
+Taxe perçue: .......................................
+Fait à: ..................................................
+
+du
+
+.......................................................
+
+au
+
+.......................................................
+
+le
+
+.......................................................
+Signature et cachet de l’autorité
+qui proroge la validité du titre:
+.........................................................
+
 (Ce titre contient 32 pages, non compris la couverture.)
 
 20
@@ -874,100 +917,46 @@ Taxe perçue: ............................................
 
 Statut des apatrides. Conv.
 
-(5)
-Prorogation de validité
-Taxe perçue: ......................................
-Fait à: ..................................................
-
-du
-
-........................................................
-
-au
-
-........................................................
-
-le
-
-........................................................
-Signature et cachet de l’autorité
-qui proroge la validité du titre:
-.........................................................
-
-Prorogation de validité
-Taxe perçue: ......................................
-Fait à: ..................................................
-
-du
-
-........................................................
-
-au
-
-........................................................
-
-le
-
-........................................................
-Signature et cachet de l’autorité
-qui proroge la validité du titre:
-.........................................................
-
-(Ce titre contient 32 pages, non compris la couverture.)
-
-21
-
-0.142.40
-
-Migration
-
 (6)
 Prorogation de validité
-Taxe perçue: .......................................
+Taxe perçue: ......................................
 Fait à: ..................................................
 
 du
 
-.......................................................
+........................................................
 
 au
 
-.......................................................
+........................................................
 
 le
 
-.......................................................
+........................................................
 Signature et cachet de l’autorité
 qui proroge la validité du titre:
 .........................................................
 
 Prorogation de validité
-Taxe perçue: .......................................
+Taxe perçue: ......................................
 Fait à: ..................................................
 
 du
 
-.......................................................
+........................................................
 
 au
 
-.......................................................
+........................................................
 
 le
 
-.......................................................
+........................................................
 Signature et cachet de l’autorité
 qui proroge la validité du titre:
 .........................................................
 
 (Ce titre contient 32 pages, non compris la couverture.)
-
-22
-
-Statut des apatrides. Conv.
-
-0.142.40
-
 (7–32)
 Visa
 Reproduire dans chaque visa le nom du titulaire.
@@ -977,13 +966,15 @@ Reproduire dans chaque visa le nom du titulaire.
 .......................................................................................................................................
 .......................................................................................................................................
 
-23
+21
 
 0.142.40
 
 Migration
 
-Champ d’application le 7 juin 20165
+Champ d’application le 19 février 20195
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -1010,6 +1001,7 @@ Botswana*
 Brésil
 Bulgarie*
 Burkina Faso
+Chili
 Chine
 Hong Kong a
 Corée (Sud)
@@ -1026,7 +1018,6 @@ France*
 Gambie
 Géorgie
 Grèce
-Guatemala*
 
 23 juin
 15 juillet
@@ -1047,6 +1038,7 @@ Guatemala*
 13 août
 22 mars
 1er mai
+11 avril
 
 2003 A
 1964 A
@@ -1067,6 +1059,7 @@ Guatemala*
 1996
 2012 A
 2012 A
+2018 A
 
 22 septembre
 13 octobre
@@ -1087,6 +1080,7 @@ Guatemala*
 11 novembre
 20 juin
 30 juillet
+10 juillet
 
 2003
 1964
@@ -1107,6 +1101,7 @@ Guatemala*
 1996
 2012
 2012
+2018
 
 10 juin
 22 août
@@ -1123,7 +1118,6 @@ Guatemala*
 1er juillet
 23 décembre
 4 novembre
-28 novembre
 
 1997
 1962 A
@@ -1140,7 +1134,6 @@ Guatemala*
 2014 A
 2011 A
 1975 A
-2000
 
 1er juillet
 20 novembre
@@ -1157,7 +1150,6 @@ Guatemala*
 29 septembre
 22 mars
 2 février
-26 février
 
 1997
 1962
@@ -1174,17 +1166,14 @@ Guatemala*
 2014
 2012
 1976
-2001
 
 5
 
-24
-
-Entrée en vigueur
+22
 
 RO 1972 2374, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
 2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271,
-2016 2217.
+2016 2217, 2019 747.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1199,7 +1188,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guatemala*
 Guinée
+Guinée-Bissau
+Haïti
 Honduras
 Hongrie*
 Irlande*
@@ -1240,11 +1232,11 @@ Sénégal
 Serbie
 Sierra Leone
 Slovaquie*
-Slovénie
-Suède*
-Suisse
 
+28 novembre
 21 mars
+19 septembre
+27 septembre
 1er octobre
 21 novembre
 17 décembre
@@ -1285,13 +1277,13 @@ Suisse
 12 mars
 9 mai
 3 avril
-6 juillet
-2 avril
-3 juillet
 
 Entrée en vigueur
 
+2000
 1962 A
+2016 A
+2018 A
 2012
 2001 A
 1962 A
@@ -1332,11 +1324,11 @@ Entrée en vigueur
 2001 S
 2016 A
 2000 A
-1992 S
-1965
-1972
 
+26 février
 19 juin
+18 décembre
+26 décembre
 30 décembre
 19 février
 17 mars
@@ -1377,11 +1369,11 @@ Entrée en vigueur
 27 avril
 7 août
 2 juillet
-25 juin
-1er juillet
-1er octobre
 
+2001
 1962
+2016
+2018
 2012
 2002
 1963
@@ -1422,10 +1414,7 @@ Entrée en vigueur
 1992
 2016
 2000
-1991
-1965
-1972
-25
+23
 
 0.142.40
 
@@ -1438,6 +1427,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Suède*
+Suisse
 Swaziland
 Tchad
 Trinité-et-Tobago
@@ -1449,6 +1441,9 @@ Uruguay
 Zambie*
 Zimbabwe
 
+6 juillet
+2 avril
+3 juillet
 16 novembre
 12 août
 11 avril
@@ -1464,10 +1459,13 @@ Zimbabwe
 
 a
 
-26
+24
 
 Entrée en vigueur
 
+1992 S
+1965
+1972
 1999 A
 1999 A
 1966
@@ -1479,6 +1477,9 @@ Entrée en vigueur
 1974
 1998 S
 
+25 juin
+1er juillet
+1er octobre
 14 février
 10 novembre
 31 août
@@ -1490,6 +1491,9 @@ Entrée en vigueur
 24 octobre
 18 avril
 
+1991
+1965
+1972
 2000
 1999
 1962
@@ -1504,10 +1508,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.

@@ -4,34 +4,34 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-de-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20190219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20190219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung aus dem französischen und englischen Originaltext1
+Übersetzung aus dem französischen und englischen Originaltext
 
 0.142.40
 
 Übereinkommen
 über die Rechtsstellung der Staatenlosen
 Abgeschlossen in New York am 28. September 1954
-Von der Bundesversammlung genehmigt am 27. April 19722
+Von der Bundesversammlung genehmigt am 27. April 19721
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 7. Juni 2016)
+(Stand am 19. Februar 2019)
 
 Präambel
 Die Hohen Vertragsparteien,
-in der Erwägung, dass die Charta der Vereinten Nationen3 und die am 10. Dezember
+in der Erwägung, dass die Charta der Vereinten Nationen2 und die am 10. Dezember
 1948 von der Generalversammlung angenommene allgemeine Erklärung der Menschenrechte den Grundsatz bestätigt haben, dass die Menschen ohne Unterschied die
 Menschenrechte und die Grundfreiheiten geniessen sollen,
 in der Erwägung, dass die Vereinten Nationen wiederholt ihr grosses Interesse für
 die Staatenlosen bekundet und sich bestrebt haben diesen in möglichst weitem
 Umfang die Ausübung der Menschenrechte und der Grundfreiheiten zu gewährleisten,
 in der Erwägung, dass nur diejenigen Staatenlosen, die gleichzeitig Flüchtlinge sind,
-durch das Abkommen vom 28. Juli 19514 über die Rechtsstellung der Flüchtlinge
+durch das Abkommen vom 28. Juli 19513 über die Rechtsstellung der Flüchtlinge
 erfasst werden und dass jenes Abkommen auf zahlreiche Staatenlose nicht anwendbar ist,
 in der Erwägung, dass es wünschenswert ist, die Stellung der Staatenlosen durch ein
 internationales Übereinkommen zu regeln und zu verbessern,
@@ -44,16 +44,13 @@ Definition des Begriffs «Staatenloser»
 
 1. «Staatenlos» im Sinne dieses Übereinkommens ist eine Person, die kein Staat auf
 Grund seiner Gesetzgebung als seinen Angehörigen betrachtet.
-2. Dieses Übereinkommen ist nicht anwendbar:
 
 AS 1972 2320; BBl 1971 II 424
 1
-Übersetzung des französischen Originaltexts.
-2
 Abs. 1 des BB vom 27. April 1972 (AS 1972 2317)
-3
+2
 SR 0.120
-4
+3
 SR 0.142.30
 
 1
@@ -62,6 +59,7 @@ SR 0.142.30
 
 Migration
 
+2. Dieses Übereinkommen ist nicht anwendbar:
 i)
 
 auf Personen, die zurzeit durch eine andere Organisation oder Institution der
@@ -675,15 +673,14 @@ Gültigkeitsdauer der von ihrer Regierung ausgestellten Ausweise um höchstens
 sechs Monate zu verlängern.
 3. Die vertragschliessenden Staaten prüfen wohlwollend, ob Staatenlosen, die sich
 nicht mehr rechtmässig auf ihrem Gebiet aufhalten und die vom Land
-
+ihres rechtmässigen Aufenthalts keinen Reiseausweis erhalten können, ein solcher
+ausgestellt, erneuert oder verlängert werden kann.
 14
 
 Rechtsstellung der Staatenlosen. Übereink.
 
 0.142.40
 
-ihres rechtmässigen Aufenthalts keinen Reiseausweis erhalten können, ein solcher
-ausgestellt, erneuert oder verlängert werden kann.
 Paragraph 7
 Die vertragschliessenden Staaten anerkennen die gemäss Artikel 28 dieses Übereinkommens abgegebenen Ausweise.
 Paragraph 8
@@ -711,6 +708,7 @@ Paragraph 13
 1. Ein nach Artikel 28 des Übereinkommens ausgestellter Reiseausweis berechtigt
 den Inhaber, vorbehältlich eines anders lautenden Vermerks, jederzeit während der
 Gültigkeitsdauer des Ausweises in das Gebiet des ausstellenden Staates zurückzukehren. Die Frist zur Rückkehr darf aber nicht weniger als drei Monate betragen,
+ausser wenn das Land, in welches der Staatenlose reisen will, keine Rückkehrgarantie im Reiseausweis verlangt.
 
 15
 
@@ -718,7 +716,6 @@ Gültigkeitsdauer des Ausweises in das Gebiet des ausstellenden Staates zurückz
 
 Migration
 
-ausser wenn das Land, in welches der Staatenlose reisen will, keine Rückkehrgarantie im Reiseausweis verlangt.
 2. Unter Vorbehalt von Absatz 1 kann jeder vertragschliessende Staat verlangen,
 dass sich der Inhaber des Ausweises allen Formalitäten unterwirft, die in Bezug auf
 Ausreise oder Rückkehr in das Land vorgeschrieben werden können.
@@ -780,7 +777,7 @@ Migration
 
 Lässt sich der Inhaber in einem anderen Lande nieder als dem, in dem der
 Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde, die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn
-ausgestellt hat, zurückzuschicken.5
+ausgestellt hat, zurückzuschicken.4
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 (2)
@@ -810,24 +807,32 @@ Geburtsort und -datum
 
 Geschlecht
 
-.............................. ............................... ..............................
+..............................
+
+............................... ..............................
 
 ...............................
 
-.............................. ............................... ..............................
+..............................
+
+............................... ..............................
 
 ...............................
 
-.............................. ............................... ..............................
+..............................
+
+............................... ..............................
 
 ...............................
 
-.............................. ............................... ..............................
+..............................
+
+............................... ..............................
 
 ...............................
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
-5
+4
 
 18
 
@@ -872,7 +877,7 @@ Erhobene Gebühr: ...................................
 
 Rechtsstellung der Staatenlosen. Übereink.
 
-(5/6)
+(5)
 Verlängerung der Gültigkeitsdauer
 Erhobene Gebühr: ..............................
 Fait à: ..................................................
@@ -917,6 +922,51 @@ verlängernden Behörde:
 
 Migration
 
+(6)
+Verlängerung der Gültigkeitsdauer
+Erhobene Gebühr: ..............................
+Fait à: ..................................................
+
+Vom
+
+.......................................................
+
+bis
+
+.......................................................
+
+Datum: .......................................................
+Unterschrift und Stempel der die
+Gültigkeit des Ausweises
+verlängernden Behörde:
+.........................................................
+
+Verlängerung der Gültigkeitsdauer
+Erhobene Gebühr: .............................
+Ausgestellt in: ...................................
+
+Vom
+
+.........................................................
+
+bis
+
+.........................................................
+
+Datum: .........................................................
+Unterschrift und Stempel der die
+Gültigkeit des Ausweises
+verlängernden Behörde:
+.........................................................
+
+(Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
+
+22
+
+Rechtsstellung der Staatenlosen. Übereink.
+
+0.142.40
+
 (7–32)
 Visa
 Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
@@ -926,13 +976,13 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 .......................................................................................................................................
 .......................................................................................................................................
 
-22
+23
 
 0.142.40
 
-Rechtsstellung der Staatenlosen. Übereink.
+Migration
 
-Geltungsbereich am 7. Juni 20166
+Geltungsbereich am 19. Februar 20195
 Inkrafttreten
 
 Vertragsstaaten
@@ -958,6 +1008,7 @@ Botsuana*
 Brasilien
 Bulgarien*
 Burkina Faso
+Chile
 China
 Hongkonga
 Costa Rica
@@ -974,10 +1025,9 @@ Georgien
 Griechenland
 Guatemala*
 Guinea
+Guinea-Bissau
+Haiti
 Honduras
-Irland*
-Israel
-Italien*
 
 23. Juni
 15. Juli
@@ -996,6 +1046,7 @@ Italien*
 13. August
 22. März
 1. Mai
+11. April
 
 2003 B
 1964 B
@@ -1014,6 +1065,7 @@ Italien*
 1996
 2012 B
 2012 B
+2018 B
 
 22. September
 13. Oktober
@@ -1032,6 +1084,7 @@ Italien*
 11. November
 20. Juni
 30. Juli
+10. Juli
 
 2003
 1964
@@ -1050,6 +1103,7 @@ Italien*
 1996
 2012
 2012
+2018
 
 10. Juni
 2. November
@@ -1066,10 +1120,9 @@ Italien*
 4. November
 28. November
 21. März
+19. September
+27. September
 1. Oktober
-17. Dezember
-23. Dezember
-3. Dezember
 
 1997
 1977
@@ -1086,10 +1139,9 @@ Italien*
 1975 B
 2000
 1962 B
+2016 B
+2018 B
 2012
-1962 B
-1958
-1962
 
 1. Juli
 31. Januar
@@ -1106,10 +1158,9 @@ Italien*
 2. Februar
 26. Februar
 19. Juni
+18. Dezember
+26. Dezember
 30. Dezember
-17. März
-23. März
-3. März
 
 1997
 1978
@@ -1126,22 +1177,22 @@ Italien*
 1976
 2001
 1962
+2016
+2018
 2012
-1963
-1959
-1963
 
-6
+5
+
+24
 
 AS 1972 2320, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271 und
-2016 2217. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-23
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271,
+2016 2217, 2019 747. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.142.40
 
-Migration
+Rechtsstellung der Staatenlosen. Übereink.
 
 Vertragsstaaten
 
@@ -1149,8 +1200,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Irland*
+Israel
+Italien*
 Kiribati*
 Korea (Süd-)
 Kroatien
@@ -1191,84 +1243,100 @@ Simbabwe
 Slowakei*
 Slowenien
 Spanien*
-St. Vincent und die Grenadinen*
-Swasiland
-Trinidad und Tobago
 
-29. November 1983 N
+17. Dezember
+23. Dezember
+3. Dezember
+29. November
 22. August
-1962 B
 12. Oktober
-1992 N
-4. November 1974
-5. November 1999 B
-11. September 1964 B
+4. November
+5. November
+11. September
 16. Mai
-1989 B
-25. September 2009
+25. September
 7. Februar
-2000 B
 27. Juni
-1960
 7. Oktober
-2011 B
 27. Mai
-2016 B
 18. Januar
-1994 N
 7. Juni
-2000 B
 19. April
-2012 B
 23. Oktober
-2006 N
 1. Oktober
-2014 B
 15. Juli
-2013 B
 12. April
-1962
-7. November 2014 B
-20. September 2011 B
-19. November 1956
+7. November
+20. September
+19. November
 8. Februar
-2008 B
 2. Juni
-2011 B
 1. Juli
-2014 B
 23. Januar
-2014 B
-22. September 2011
+22. September
 1. Oktober
-2012 B
 4. Oktober
-2006 B
 27. Januar
-2006 B
-1. November 1974
+1. November
 2. April
-1965
 3. Juli
-1972
-21. September 2005 B
+21. September
 12. März
-2001 N
 9. Mai
-2016 B
-1. Dezember 1998 N
+1. Dezember
 3. April
-2000 B
 6. Juli
-1992 N
 12. Mai
-1997 B
-27. April
-1999 N
-16. November 1999 B
-11. April
-1966
 
+Inkrafttreten
+
+1962 B
+1958
+1962
+1983 N
+1962 B
+1992 N
+1974
+1999 B
+1964 B
+1989 B
+2009
+2000 B
+1960
+2011 B
+2016 B
+1994 N
+2000 B
+2012 B
+2006 N
+2014 B
+2013 B
+1962
+2014 B
+2011 B
+1956
+2008 B
+2011 B
+2014 B
+2014 B
+2011
+2012 B
+2006 B
+2006 B
+1974
+1965
+1972
+2005 B
+2001 N
+2016 B
+1998 N
+2000 B
+1992 N
+1997 B
+
+17. März
+23. März
+3. März
 12. Juli
 20. November
 8. Oktober
@@ -1309,12 +1377,10 @@ Trinidad und Tobago
 2. Juli
 25. Juni
 10. August
-27. Oktober
-14. Februar
-31. August
 
-24
-
+1963
+1959
+1963
 1979
 1962
 1991
@@ -1355,13 +1421,12 @@ Trinidad und Tobago
 2000
 1991
 1997
-1979
-2000
-1962
+
+25
 
 0.142.40
 
-Rechtsstellung der Staatenlosen. Übereink.
+Migration
 
 Vertragsstaaten
 
@@ -1369,6 +1434,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+St. Vincent und die Grenadinen*
+Swasiland
+Trinidad und Tobago
 Tschad
 Tschechische Republik*
 Tunesien
@@ -1380,6 +1448,9 @@ Ungarn*
 Uruguay
 Vereinigtes Königreich*
 
+27. April
+16. November
+11. April
 12. August
 19. Juli
 29. Juli
@@ -1393,6 +1464,9 @@ Vereinigtes Königreich*
 
 Inkrafttreten
 
+1999 N
+1999 B
+1966
 1999 B
 2004 B
 1969 B
@@ -1404,6 +1478,9 @@ Inkrafttreten
 2004 B
 1959
 
+27. Oktober
+14. Februar
+31. August
 10. November
 17. Oktober
 27. Oktober
@@ -1415,6 +1492,9 @@ Inkrafttreten
 1. Juli
 15. Juli
 
+1979
+2000
+1962
 1999
 2004
 1969
@@ -1434,10 +1514,4 @@ a Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund eine
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
-25
-
-0.142.40
-
 26
-
-Migration

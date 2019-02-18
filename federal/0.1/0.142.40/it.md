@@ -4,32 +4,32 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-it-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20190219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20190219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.142.40
 
-Traduzione1
+Traduzione
 
 Convenzione sullo statuto degli apolidi
 Conchiusa a Nuova York il 28 settembre 1954
-Approvata dall’Assemblea federale il 27 aprile 19722
+Approvata dall’Assemblea federale il 27 aprile 19721
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 7 giugno 2016)
+(Stato 19 febbraio 2019)
 
 Preambolo
 Le Alte Parti contraenti,
-considerando che la Carta delle Nazioni Unite3 e la Dichiarazione universale dei
+considerando che la Carta delle Nazioni Unite2 e la Dichiarazione universale dei
 diritti dell’uomo approvata il 10 dicembre 1948 dall’Assemblea generale delle
 Nazioni Unite hanno affermato il principio che gli esseri umani, senza discriminazione, devono godere dei diritti dell’uomo e delle libertà fondamentali,
 considerando che l’Organizzazione delle Nazioni Unite ha più volte manifestato il
 suo profondo interessamento per gli apolidi e si è preoccupata di garantire loro, nella
 maggiore misura possibile, l’esercizio dei diritti dell’uomo e delle libertà fondamentali,
-considerando che unicamente gli apolidi rifugiati possono beneficiare della Convenzione del 28 luglio 19514 sullo statuto dei rifugiati e che esistono numerosi apolidi ai
+considerando che unicamente gli apolidi rifugiati possono beneficiare della Convenzione del 28 luglio 19513 sullo statuto dei rifugiati e che esistono numerosi apolidi ai
 quali detta Convenzione non è applicabile,
 considerando che è auspicabile di regolare e migliorare le condizioni degli apolidi
 mediante un accordo internazionale,
@@ -51,12 +51,10 @@ da parte di un organismo o di un’istituzione delle Nazioni Unite che non sia
 
 RU 1972 2150; FF 1971 II 181
 1
-Dai testi originali francese ed inglese.
-2
 Cpv. 1 del DF del 27 apr. 1972 (RU 1992 2317).
-3
+2
 RS 0.120
-4
+3
 RS 0.142.30
 
 1
@@ -778,7 +776,7 @@ Statuto degli apolidi. Conv.
 In caso di trasferimento del domicilio in un paese diverso da quello in cui il
 presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nuovamente, richiedere un nuovo titolo alle autorità competenti dei paese di residenza.
 (Il vecchio titolo di viaggio sarà rimesso all’autorità che rilascia quello
-nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato5).
+nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato4).
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
 (2)
@@ -834,7 +832,7 @@ Sesso
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
 
-5
+4
 
 La frase tra parentesi può venire inserita dai Governi che lo desiderano.
 
@@ -860,8 +858,8 @@ Firma dei titolare:
 .......................................................................................................................................
 Rilasciato a ....................................................................................................................
 Data: ..............................................................................................................................
-Firma e sigillo dell’autorità che rilascia
-il titolo:
+Firma e sigillo dell’autorità che rilascia il
+titolo:
 .....................................................................
 Tassa riscossa: .........................................
 (Il presente titolo consta di 32 pagine, copertina esclusa)
@@ -888,8 +886,8 @@ al
 il
 
 ........................................................
-Firma e sigillo dell’autorità
-di proroga:
+Firma e sigillo dell’autorità di
+proroga:
 .........................................................
 
 Proroga
@@ -907,8 +905,8 @@ al
 il
 
 ........................................................
-Firma e sigillo dell’autorità
-di proroga:
+Firma e sigillo dell’autorità di
+proroga:
 .........................................................
 
 (Il presente titolo consta di 32 pagine, copertina esclusa)
@@ -935,8 +933,8 @@ al
 il
 
 .......................................................
-Firma e sigillo dell’autorità
-di proroga:
+Firma e sigillo dell’autorità di
+proroga:
 .........................................................
 
 Proroga
@@ -954,8 +952,8 @@ al
 il
 
 .......................................................
-Firma e sigillo dell’autorità
-di proroga:
+Firma e sigillo dell’autorità di
+proroga:
 .........................................................
 
 (Il presente titolo consta di 32 pagine, copertina esclusa)
@@ -981,7 +979,9 @@ Iscrivere in ogni visto il nome del titolare.
 
 Migrazione
 
-Campo d’applicazione il 7 giugno 20166
+Campo d’applicazione il 19 febbraio 20195
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1009,6 +1009,7 @@ Bulgaria*
 Burkina Faso
 Ceca, Repubblica*
 Ciad
+Cile
 Cina
 Cina-Hong Kong* a
 Corea (Sud)
@@ -1024,8 +1025,6 @@ Finlandia*
 Francia*
 Gambia
 Georgia
-Germania*
-Grecia
 
 23 giugno
 15 luglio
@@ -1047,6 +1046,7 @@ Grecia
 1° maggio
 19 luglio
 12 agosto
+11 aprile
 
 2003 A
 1964 A
@@ -1068,6 +1068,7 @@ Grecia
 2012 A
 2004 A
 1999 A
+2018 A
 
 22 settembre 2003
 13 ottobre
@@ -1101,6 +1102,8 @@ Grecia
 17 ottobre
 2004
 10 novembre 1999
+10 luglio
+2018
 
 10 giugno
 22 agosto
@@ -1116,8 +1119,6 @@ Grecia
 8 marzo
 1° luglio
 23 dicembre
-2 agosto
-4 novembre
 
 1997
 1962 A
@@ -1133,8 +1134,6 @@ Grecia
 1960
 2014 A
 2011 A
-1976
-1975 A
 
 1° luglio
 20 novembre
@@ -1150,14 +1149,10 @@ Grecia
 6 giugno
 29 settembre
 22 marzo
-24 gennaio
-2 febbraio
 
-6
+5
 
 22
-
-Entrata in vigore
 
 1999
 1962
@@ -1173,13 +1168,12 @@ Entrata in vigore
 1960
 2014
 2012
-1977
-1976
 
 RU 1972 2150, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271 e 2016 2217.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271, 2016 2217 e
+2019 747.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.142.40
 
@@ -1192,8 +1186,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Germania*
+Grecia
 Guatemala*
 Guinea
+Guinea-Bissau
+Haiti
 Honduras
 Irlanda*
 Israele
@@ -1232,13 +1230,13 @@ Sierra Leone
 Slovacchia*
 Slovenia
 Spagna*
-Svezia*
-Svizzera
-Swaziland
-Trinidad e Tobago
 
+2 agosto
+4 novembre
 28 novembre
 21 marzo
+19 settembre
+27 settembre
 1° ottobre
 17 dicembre
 23 dicembre
@@ -1277,15 +1275,15 @@ Trinidad e Tobago
 3 aprile
 6 luglio
 12 maggio
-2 aprile
-3 luglio
-16 novembre
-11 aprile
 
 Entrata in vigore
 
+1976
+1975 A
 2000
 1962 A
+2016 A
+2018 A
 2012
 1962 A
 1958
@@ -1324,13 +1322,13 @@ Entrata in vigore
 2000 A
 1992 S
 1997 A
-1965
-1972
-1999 A
-1966
 
+24 gennaio
+2 febbraio
 26 febbraio
 19 giugno
+18 dicembre
+26 dicembre
 30 dicembre
 17 marzo
 23 marzo
@@ -1369,13 +1367,13 @@ Entrata in vigore
 2 luglio
 25 giugno
 10 agosto
-1° luglio
-1° ottobre
-14 febbraio
-31 agosto
 
+1977
+1976
 2001
 1962
+2016
+2018
 2012
 1963
 1959
@@ -1414,10 +1412,6 @@ Entrata in vigore
 2000
 1991
 1997
-1965
-1972
-2000
-1962
 23
 
 0.142.40
@@ -1433,6 +1427,10 @@ successione (S)
 
 Entrata in vigore
 
+Svezia*
+Svizzera
+Swaziland
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -1443,6 +1441,13 @@ Uruguay
 Zambia*
 Zimbabwe
 
+2 aprile
+1965
+3 luglio
+1972
+16 novembre 1999 A
+11 aprile
+1966
 29 luglio
 1969 A
 26 marzo
@@ -1458,6 +1463,10 @@ Zimbabwe
 1° novembre 1974
 1° dicembre 1998 S
 
+1° luglio
+1° ottobre
+14 febbraio
+31 agosto
 27 ottobre
 24 giugno
 6 marzo
@@ -1468,6 +1477,10 @@ Zimbabwe
 24 ottobre
 18 aprile
 
+1965
+1972
+2000
+1962
 1969
 2015
 2012
