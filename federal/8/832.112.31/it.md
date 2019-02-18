@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190101-it-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2019)
+del 29 settembre 1995 (Stato 19 febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -3949,7 +3949,8 @@ gen. 2017 (RU 2017 71), dal n. II cpv. 1 dell’O del DFI del 2 giu. 2017 (RU 20
 dal n. II dell’O del DFI del 16 giu. 2017 (RU 2017 3689), dalla correzione del 3 ago. 2017
 (RU 2017 3881), dal n. II cpv. 1 dell’O del DFI del 28 nov. 2017 (RU 2017 7151), dai n.
 II e III cpv. 1 dell’O del DFI del 7 giu. 2018 (RU 2018 2361) e dal n. II cpv. 1 dell’O del
-DFI del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5085).
+DFI del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5085). La correzione del 19
+feb. 2019 concerne soltanto il testo francese (RU 2019 687).
 
 O sulle prestazioni
 
@@ -8588,14 +8589,14 @@ Resezione parziale di tonsilla (tonsillotomia) senza adenoidectomia
 28.6
 Adenoidectomia senza tonsillectomia
 
+II. Criteri a favore di un’esecuzione stazionaria
+Osservazione preliminare
 113
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-II. Criteri a favore di un’esecuzione stazionaria
-Osservazione preliminare
 Un * al termine del codice ICD-10 nell’ultima colonna della tabella indica che il
 criterio vale per tutti i codici del prefisso indicato (=lettera e numero prima
 dell’asterisco) con eventuali ulteriori posizioni dopo di esso.
