@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20181101-fr-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20190219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20190219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er novembre 2018)
+du 30 novembre 2012 (Etat le 19 février 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -548,8 +548,9 @@ l’échéance de la période de crédit du programme, dans la mesure où la mis
 attestations pour des réductions d’émissions qui découlent de prestations
 pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
 la protection du climat, ne sont délivrées au requérant que s’il démontre que la
-collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions découlant de l’octroi de fonds provenant du supplément visé à l’art. 15b de la loi du 26 juin 1998 sur l’énergie24 ne donnent pas lieu
-à la délivrance d’attestations.
+collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions découlant de l’octroi de fonds provenant du supplément visé à l’art. 15b de la loi du 26 juin 1998 sur l’énergie (LEne)24 ne donnent
+pas lieu à la délivrance d’attestations.
+
 5 La plus-value écologique des réductions d’émissions est indemnisée par le biais de
 
 la délivrance des attestations. Aucune attestation n’est délivrée si la plus-value
@@ -631,11 +632,11 @@ sens de l’art. 67; et
 c.29 aucune prestation pécuniaire à fonds perdu de la Confédération, des cantons
 ou des communes, destinée à encourager les énergies renouvelables,
 l’efficacité énergétique ou la protection du climat, ni fonds provenant du
-supplément visé à l’art. 35, al. 1, de la loi du 30 septembre 2016 sur l’énergie (LEne)30 pour de l’énergie géothermique, de la biomasse ou des déchets
-provenant de la biomasse n’ont été octroyés à l’entreprise pour des mesures
-de réduction des émissions; sont exceptées les entreprises qui avaient déjà
-fait une annonce pour l’obtention de fonds de ce type avant la modification
-du 8 octobre 2014.
+supplément visé à l’art. 35, al. 1, LEne30 pour de l’énergie géothermique, de
+la biomasse ou des déchets provenant de la biomasse n’ont été octroyés à
+l’entreprise pour des mesures de réduction des émissions; sont exceptées les
+entreprises qui avaient déjà fait une annonce pour l’obtention de fonds de ce
+type avant la modification du 8 octobre 2014.
 2 Les attestations pour les réductions d’émissions sont délivrées à hauteur de la
 
 différence entre la trajectoire de réduction, moins 5 %, et les émissions de gaz à effet
@@ -2120,7 +2121,7 @@ Ouverture d’un compte
 1 Les entreprises et les personnes visées à l’art. 57, al. 1 à 3, doivent demander
 
 l’ouverture d’un compte à l’OFEV.
-2 La demande doit contenir:
+
 75
 76
 77
@@ -2139,6 +2140,8 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 641.711
 
 O sur le CO2
+
+2 La demande doit contenir:
 
 a.
 
@@ -2198,10 +2201,7 @@ b.
 
 les personnes qui ont procuration sur le compte;
 
-c.80
-
-les personnes habilitées à valider les transactions.
-
+c.80 les personnes habilitées à valider les transactions.
 2 L’al. 1 ne s’applique pas si le compte a été ouvert avant le 1er janvier 2012.
 
 79
@@ -4096,13 +4096,6 @@ peut demander toutes les informations qui lui sont nécessaires pour
 
 4 Il peut, dans des cas fondés, exiger des garanties pour obtenir le cautionnement.139
 
-Art. 116
-
-Obligation de communiquer et rapport
-
-1 Toute entreprise emprunteuse à qui la Confédération a accordé un prêt cautionné
-
-informe immédiatement l’OFEV, pendant la durée du cautionnement:
 138
 139
 
@@ -4116,6 +4109,13 @@ Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2
 
 O sur le CO2
 
+Art. 116
+
+Obligation de communiquer et rapport
+
+1 Toute entreprise emprunteuse à qui la Confédération a accordé un prêt cautionné
+
+informe immédiatement l’OFEV, pendant la durée du cautionnement:
 a.
 
 des changements susceptibles d’avoir une influence sur le cautionnement;
@@ -4164,10 +4164,6 @@ Art. 118
 Financement
 
 1 Les ressources pour le fonds de technologie sont inscrites au budget.
-2 L’Assemblée fédérale décide des crédits d’engagement pour l’octroi de caution-
-
-nements.
-
 140
 141
 142
@@ -4191,6 +4187,9 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 
 Impôts
 
+2 L’Assemblée fédérale décide des crédits d’engagement pour l’octroi de caution-
+
+nements.
 3 La somme des cautionnements ne peut à aucun moment dépasser 500 millions de
 
 francs.
@@ -4237,6 +4236,9 @@ l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assuranc
 3 Les assureurs redistribuent la part de la population en montants égaux à toutes les
 
 personnes qui, au cours de l’année de prélèvement, remplissent les conditions suivantes:
+
+145
+
 a.
 
 elles sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1
@@ -4245,13 +4247,6 @@ ou 2, LAM;
 b.
 
 elles sont domiciliées ou résident habituellement en Suisse.
-
-4 Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur
-
-pendant l’année de prélèvement, les montants sont redistribués au prorata de la durée
-d’affiliation.
-
-145
 
 Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6753).
@@ -4266,6 +4261,10 @@ Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1
 
 O sur le CO2
 
+4 Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur
+
+pendant l’année de prélèvement, les montants sont redistribués au prorata de la durée
+d’affiliation.
 5 Les assureurs déduisent les montants des primes exigibles durant l’année de prélè-
 
 vement.
@@ -4325,7 +4324,6 @@ Part des entreprises
 comprend la part du produit annuel estimé revenant aux entreprises pour l’année de
 prélèvement et la différence par rapport à la part estimée deux ans auparavant, ainsi
 que les moyens financiers visés à l’art. 34, al. 4, de la loi sur le CO2 qui ne sont pas
-
 149
 
 RS 814.018
@@ -5292,7 +5290,7 @@ nouvelle construction: bâtiment en construction au moment du raccordement
 au réseau de chauffage à distance et qui n’est pas un consommateur existant.
 
 Introduite par le ch. II al.1 de l’O du 21 sept. 2018, en vigueur depuis le 1er nov. 2018
-(RO 2018 3477).
+(RO 2018 3477). Erratum du 19 fév. 2019 (RO 2019 683).
 
 73
 
@@ -5464,7 +5462,7 @@ convient d’utiliser le facteur 0,0036 TJ/MWh
 
 FE1HC
 
-Facteur d’émission de l’huile de chauffage; il vaut 2,65 t éq-CO2/
+Facteur d’émission de l’huile de chauffage; il vaut 0,265 t éq-CO2/
 MWh
 
 FEél
@@ -5622,7 +5620,7 @@ en t éq-CO2/MWh. Pour la conversion des t éq-CO2/TJ en t éqCO2/MWh, il convie
 
 FE1HC
 
-Facteur d’émission de l’huile de chauffage; il vaut 2,65 t éq-CO2/
+Facteur d’émission de l’huile de chauffage; il vaut 0,265 t éq-CO2/
 MWh
 
 FEél

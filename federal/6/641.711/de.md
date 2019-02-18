@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20181101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20181101-de-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20190219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20190219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. November 2018)
+vom 30. November 2012 (Stand am 19. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -525,7 +525,8 @@ betreffenden Vorhabens während der Kreditierungsperiode begonnen wurde.
 Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes zurückzuführen sind, werden dem Gesuchsteller nur
 bescheinigt, wenn dieser nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden
 Emissionsverminderungen, die auf die Ausrichtung von Mitteln aus dem Zuschlag
-nach Artikel 15b des Energiegesetzes vom 26. Juni 199824 zurückzuführen sind.
+nach Artikel 15b des Energiegesetzes vom 26. Juni 199824 (EnG) zurückzuführen
+sind.
 5 Der ökologische Mehrwert von Emissionsverminderungen ist mit der Ausstellung
 
 der Bescheinigung abgegolten. Ist der ökologische Mehrwert bereits vergütet worden, so werden keine Bescheinigungen ausgestellt.
@@ -604,11 +605,7 @@ Reduktionspfad nach Artikel 67 um mehr als 5 Prozent unterschritten haben;
 und
 
 c.29 dem Unternehmen für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes
-noch Mittel aus dem Zuschlag nach Artikel 35 Absatz 1 des Energiegesetzes
-vom 30. September 201630 (EnG) für Geothermie, Biomasse oder Abfälle
-aus Biomasse ausgerichtet wurden; davon ausgenommen sind Unternehmen,
-die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014 für den
-Erhalt solcher Mittel angemeldet waren.
+noch Mittel aus dem Zuschlag nach Artikel 35 Absatz 1 EnG30 für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Unternehmen, die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014 für den Erhalt solcher Mittel angemeldet waren.
 2 Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Dif-
 
 ferenz zwischen dem Reduktionspfad abzüglich 5 Prozent und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2020, ausgestellt.
@@ -1401,6 +1398,7 @@ drei Jahren weniger als 25 000 Tonnen CO2eq pro Jahr betrugen.
 Unternehmen muss weiterhin ein Monitoringkonzept (Art. 51) und einen
 Monitoringbericht (Art. 52) einreichen, es sei denn, es hat sich zu einer Verminderung der Treibhausgasemissionen nach Artikel 31 Absatz 156 des CO2-Gesetzes
 verpflichtet.
+
 3 Steigen die Treibhausgasemissionen des Unternehmens während eines Jahres auf
 
 mehr als 25 000 Tonnen CO2eq, so nimmt es ab Beginn des Folgejahres wieder am
@@ -2370,8 +2368,8 @@ c.
 sie gemeinsam in einem der vergangenen zwei Jahre Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO2eq ausgestossen haben.
 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18.
-Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
 
 641.711
 
@@ -2440,7 +2438,6 @@ Massnahmenziel
 1 Ein Unternehmen, das in der Regel nicht mehr als 1500 Tonnen CO2eq pro Jahr
 
 ausstösst, kann beantragen, dass der Umfang der Verminderung mittels eines Massnahmenziels festgelegt wird.
-
 2 Das Massnahmenziel umfasst die Gesamtmenge der Treibhausgasemissionen, die
 
 das Unternehmen bis Ende 2020 mittels Massnahmen vermindern muss.
@@ -4262,12 +4259,10 @@ von Personenwagen, Lieferwagen und leichten Sattelschleppern. Es wird dabei vom
 ASTRA unterstützt.154
 
 3 Die EZV vollzieht die Bestimmungen über die CO2-Abgabe.
-4bis Das BFE vollzieht die Bestimmungen über die Globalbeiträge zur langfristigen
-Verminderung der CO2-Emissionen bei Gebäuden und über die Beiträge für die
-direkte Nutzung der Geothermie.155
-5 Das BAFU vollzieht nach Anhörung des BFE die Bestimmungen über die Förde-
+4 Das BAFU vollzieht im Einvernehmen mit dem BFE die Bestimmungen über die
 
-rung der Aus- und Weiterbildung.
+Bescheinigungen für Emissionsverminderungen im Inland und über die Förderung
+von Technologien zur Verminderung der Treibhausgasemissionen.155
 
 153
 154
@@ -4275,8 +4270,8 @@ rung der Aus- und Weiterbildung.
 SR 412.10
 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6753).
-155 Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I
-der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+155 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
 
 60
 
@@ -4284,6 +4279,12 @@ der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 
 CO2-Verordnung
 
+4bis Das BFE vollzieht die Bestimmungen über die Globalbeiträge zur langfristigen
+Verminderung der CO2-Emissionen bei Gebäuden und über die Beiträge für die
+direkte Nutzung der Geothermie.156
+5 Das BAFU vollzieht nach Anhörung des BFE die Bestimmungen über die Förde-
+
+rung der Aus- und Weiterbildung.
 6 Das BFE sowie vom BFE oder vom BAFU beauftragte private Organisationen
 
 unterstützen das BAFU beim Vollzug der Bestimmungen über die Verpflichtung zur
@@ -4298,12 +4299,12 @@ Treibhausgasinventar
 Artikel 3 des CO2-Gesetzes erreicht wurde. Dabei werden die CO2-Emissionen von
 fossil-thermischen Kraftwerken und die im Rahmen der Kompensationsverträge bis
 im Jahr 2020 geleisteten Emissionsverminderungen nicht berücksichtigt.
-Art. 132156
+Art. 132157
 
 Aufwandsentschädigung
 
 Die Entschädigung für den Vollzugsaufwand beträgt 1,4 Prozent der Einnahmen aus
-der CO2-Abgabe (Einnahmen).157 Das UVEK reduziert den Prozentsatz bei einer
+der CO2-Abgabe (Einnahmen).158 Das UVEK reduziert den Prozentsatz bei einer
 Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
 Art. 133
 
@@ -4326,7 +4327,21 @@ b.
 
 alle Bücher, Geschäftspapiere, elektronischen Daten und Urkunden vorzulegen, die für den Vollzug dieser Verordnung erforderlich sind.
 
+156
+
+Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I
+der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+157 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3293).
+158 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6753).
+
+61
+
+641.711
 Art. 134
+
+Steuern
 
 Datenbearbeitung
 
@@ -4334,33 +4349,13 @@ Datenbearbeitung
 
 betroffenen Vollzugsbehörden zur Verfügung, soweit sie diese für den Vollzug
 benötigen. Insbesondere übermittelt:
-a.158 das ASTRA dem BFE die Daten, die für den Vollzug des 3. Kapitels dieser
+a.159 das ASTRA dem BFE die Daten, die für den Vollzug des 3. Kapitels dieser
 Verordnung erforderlich sind;
-b.159 das BAFU dem BFE die Daten, die erforderlich sind für die Prüfung der:
-
-156
-
-Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3293).
-157 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6753).
-158 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6753).
-
-61
-
-641.711
-1.
-2.
-3.
-
-Steuern
-
-Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12a),
-Gesuche um Festlegung der Verminderungsverpflichtung, und
-Monitoringberichte (Art. 9, 52, 72 und 91);
-
-c.160 die EZV dem BAFU die Daten, die erforderlich sind für die Prüfung der:
+b.160 das BAFU dem BFE die Daten, die erforderlich sind für die Prüfung der:
+1. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12a),
+2. Gesuche um Festlegung der Verminderungsverpflichtung, und
+3. Monitoringberichte (Art. 9, 52, 72 und 91);
+c.161 die EZV dem BAFU die Daten, die erforderlich sind für die Prüfung der:
 1. Erfüllung der Kompensationspflicht bei Treibstoffen,
 2. Monitoringberichte (Art. 9, 52, 72 und 91), und
 3. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12a);
@@ -4372,7 +4367,7 @@ erforderlich sind.
 2 Die Oberzolldirektion und die Schweizerische Pflichtlagerorganisation für flüssige
 
 Treib- und Brennstoffe (Carbura) können Daten für den Vollzug der Bestimmungen
-über die Kompensation der CO2-Emissionen von Treibstoffen austauschen.161
+über die Kompensation der CO2-Emissionen von Treibstoffen austauschen.162
 Art. 135
 
 Anpassung der Anhänge
@@ -4387,13 +4382,8 @@ b.
 
 Anhang 3: an die technische und wirtschaftliche Entwicklung;
 
-bbis.162 Anhang 3a: an die technische und wirtschaftliche Entwicklung;
-bter.163 Anhang 3b: an die technische und wirtschaftliche Entwicklung;
-c.164 Anhang 4a Ziffer 2: zur jährlichen Festlegung des durchschnittlichen Leergewichts der jeweils im Kalenderjahr zuvor erstmals in Verkehr gesetzten
-Personenwagen, Lieferwagen und leichten Sattelschlepper;
-cbis.165Anhang 5: zur jährlichen Festlegung der Beträge nach Artikel 13 Absatz 1
-des CO2-Gesetzes;
-d.
+bbis.163 Anhang 3a: an die technische und wirtschaftliche Entwicklung;
+bter.164 Anhang 3b: an die technische und wirtschaftliche Entwicklung;
 
 159
 160
@@ -4401,13 +4391,11 @@ d.
 162
 163
 164
-165
 
 62
 
-Anhang 7: wenn weitere Wirtschaftszweige ähnlichen Rahmenbedingungen
-unterliegen;
-
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6753).
 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
@@ -4418,16 +4406,21 @@ Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
 (AS 2018 3477).
 Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
 (AS 2018 3477).
-Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6753).
-Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6753).
 
 641.711
 
 CO2-Verordnung
 
-dbis.166 Anhang 9 Ziffer 3: wenn der Beschluss 2014/746/EU167 ändert;
+c.165 Anhang 4a Ziffer 2: zur jährlichen Festlegung des durchschnittlichen Leergewichts der jeweils im Kalenderjahr zuvor erstmals in Verkehr gesetzten
+Personenwagen, Lieferwagen und leichten Sattelschlepper;
+cbis.166Anhang 5: zur jährlichen Festlegung der Beträge nach Artikel 13 Absatz 1
+des CO2-Gesetzes;
+d.
+
+Anhang 7: wenn weitere Wirtschaftszweige ähnlichen Rahmenbedingungen
+unterliegen;
+
+dbis.167 Anhang 9 Ziffer 3: wenn der Beschluss 2014/746/EU168 ändert;
 e.
 
 Anhang 11: entsprechend der Erhöhung des Abgabesatzes (Art. 94 Abs. 1).
@@ -4441,54 +4434,47 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-CO2-Anrechnungsverordnung vom 22. Juni 2005168;
+CO2-Anrechnungsverordnung vom 22. Juni 2005169;
 
 2.
 
-CO2-Verordnung vom 8. Juni 2007169;
+CO2-Verordnung vom 8. Juni 2007170;
 
 3.
 
-Verordnung des UVEK vom 27. September 2007170 über das nationale
+Verordnung des UVEK vom 27. September 2007171 über das nationale
 Emissionshandelsregister;
 
 4.
 
-CO2-Kompensationsverordnung vom 24. November 2010171;
+CO2-Kompensationsverordnung vom 24. November 2010172;
 
 5.
 
-Verordnung vom 16. Dezember 2011172 über die Verminderung der
+Verordnung vom 16. Dezember 2011173 über die Verminderung der
 CO2-Emissionen von Personenwagen.
 
 Art. 137
 
 Änderung bisherigen Rechts
 
-…173
-
-2. Abschnitt: Übergangsbestimmungen
-Art. 138
-
-Umwandlung nicht verwendeter Emissionsrechte
-
-1 Emissionsrechte, die in den Jahren 2008–2012 nicht verwendet wurden, werden
-
-am 30. Juni 2014 umgewandelt:
-a.
-
+…174
+165
 166
 167
-
 168
+
 169
 170
 171
 172
 173
+174
 
-für EHS-Unternehmen: in Emissionsrechte nach dieser Verordnung;
-
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6753).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6753).
 Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I
 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2473).
 Beschluss 2014/746/EU der Kommission vom 27. Oktober 2014 zur Festlegung eines
@@ -4510,6 +4496,18 @@ Die Änderung kann unter AS 2012 7005 konsultiert werden.
 
 Steuern
 
+2. Abschnitt: Übergangsbestimmungen
+Art. 138
+
+Umwandlung nicht verwendeter Emissionsrechte
+
+1 Emissionsrechte, die in den Jahren 2008–2012 nicht verwendet wurden, werden
+
+am 30. Juni 2014 umgewandelt:
+a.
+
+für EHS-Unternehmen: in Emissionsrechte nach dieser Verordnung;
+
 b.
 
 für Unternehmen mit Verminderungsverpflichtung: in Gutschriften zur
@@ -4526,13 +4524,13 @@ werden.
 Art. 139
 
 Übertragung nicht verwendeter Emissionsminderungszertifikate aus
-dem Zeitraum 2008–2012174
+dem Zeitraum 2008–2012175
 
 1 EHS-Unternehmen,
 
 Unternehmen mit Verminderungsverpflichtung und Kraftwerkbetreiber können beim BAFU beantragen, dass höchstens so viele nicht verwendete Emissionsminderungszertifikate aus dem Zeitraum 2008–2012 in den
 Zeitraum 2013–2020 übertragen werden, wie sie zur Erfüllung ihrer Pflichten nach
-dieser Verordnung voraussichtlich abgeben können.175
+dieser Verordnung voraussichtlich abgeben können.176
 
 2 Es können nur Emissionsminderungszertifikate übertragen werden, die den Anfor-
 
@@ -4546,11 +4544,28 @@ Verminderungsverpflichtung bewilligt.
 5 Nicht übertragene Emissionsminderungszertifikate können bis zum 30. April 2015
 
 zur Erfüllung von Pflichten nach dieser Verordnung abgegeben werden, sofern sie
-den Anforderungen nach Artikel 4 entsprechen.176
+den Anforderungen nach Artikel 4 entsprechen.177
 6 Nicht
 
 übertragene Emissionsminderungszertifikate werden nach dem 30. April
-2015 vom BAFU gelöscht.177
+2015 vom BAFU gelöscht.178
+
+175
+
+Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+176 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+177 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+178 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
+(AS 2014 3293).
+
+64
+
+641.711
+
+CO2-Verordnung
 
 Art. 140
 
@@ -4563,24 +4578,6 @@ projekte im Inland beurteilt hat, gilt das neue Recht.
 
 2013 erzielt und durch das BAFU bestätigt wurden, können auf Gesuch bis zum
 31. Dezember 2014 Bescheinigungen nach dieser Verordnung beantragt werden.
-
-174
-
-Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
-(AS 2014 3293).
-175 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
-(AS 2014 3293).
-176 Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
-(AS 2014 3293).
-177 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
-(AS 2014 3293).
-
-64
-
-641.711
-
-CO2-Verordnung
-
 Art. 141
 
 Berechnung der CO2-Emissionen von Personenwagen
@@ -4617,7 +4614,7 @@ nach Artikel 51 zur Genehmigung ein.
 3 EHS-Unternehmen, die ab 2013 von der Pflicht zur Teilnahme am EHS ausge-
 
 nommen werden möchten, reichen das Gesuch bis zum 1. Juni 2013 ein.
-Art. 143178
+Art. 143179
 Art. 144
 
 Verpflichtung zur Verminderung der Treibhausgasemissionen
@@ -4630,16 +4627,24 @@ Treibhausgasemissionen der Jahre 2010 und 2011.
 
 Sanktionierung einer allfälligen Nichterfüllung im Zeitraum 2008–2012 gilt das
 bisherige Recht.
+
+179
+
+Aufgehoben durch Ziff. I der V vom 8. Okt. 2014, mit Wirkung seit 1. Dez. 2014
+(AS 2014 3293).
+
+65
+
+641.711
 Art. 145
+
+Steuern
 
 Rechtskräftig bewilligte Kraftwerke
 
 1 Für Kraftwerke, die vor dem 1. Januar 2011 rechtskräftig bewilligt wurden, gilt bis
 
 zum 31. Dezember 2020 Folgendes:
-
-178
-
 a.
 
 die Artikel 80–85 finden keine Anwendung;
@@ -4648,18 +4653,9 @@ b.
 
 die CO2-Abgabe wird nicht zurückerstattet.
 
-Aufgehoben durch Ziff. I der V vom 8. Okt. 2014, mit Wirkung seit 1. Dez. 2014
-(AS 2014 3293).
-
-65
-
-641.711
-
-Steuern
-
 2 Absatz 1 gilt nicht für Kraftwerke gemäss dem Geltungsbereich des Bundesbe-
 
-schlusses vom 23. März 2007179 über die Kompensation der CO2-Emissionen von
+schlusses vom 23. März 2007180 über die Kompensation der CO2-Emissionen von
 Gaskombikraftwerken.
 Art. 146
 
@@ -4683,7 +4679,7 @@ Teilnahme am EHS ab dem Jahr 2013 eingereicht hat.
 oder wird das Gesuch um Festlegung einer Verminderungsverpflichtung abgelehnt,
 so muss es die vorläufig rückerstatteten Beträge einschliesslich Zinsen nachzahlen.
 
-2a. Abschnitt:180
+2a. Abschnitt:181
 Übergangsbestimmungen zur Änderung vom 8. Oktober 2014
 Art. 146a
 
@@ -4701,28 +4697,23 @@ Emissionshandelsregister eingetragen werden können
 
 treten der Änderung vom 8. Oktober 2014 im Emissionshandelsregister eingetragen
 worden sind, müssen spätestens bis zum 30. April 2015:
+
+180
+181
+
 a.
 
 in ein Emissionshandelsregister einer anderen Vertragspartei nach Anhang B
-des Kyoto-Protokolls181 transferiert werden; oder
+des Kyoto-Protokolls182 transferiert werden; oder
 
 b.
 
 nach den Regeln des Kyoto-Protokolls freiwillig gelöscht werden.
 
-2 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem 30. April
-
-2015 ablaufen, können durch die entsprechende Anzahl von nach Artikel 4 anrechenbaren Emissionsminderungszertifikaten nach den Regeln des Kyoto-Protokolls
-ersetzt werden.
-3 Abgelaufene Emissionsminderungszertifikate werden gelöscht.
-
-179
-180
-
 AS 2008 5
 Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
-181 SR 0.814.011
+182 SR 0.814.011
 
 66
 
@@ -4730,7 +4721,13 @@ CO2-Verordnung
 
 641.711
 
-2b. Abschnitt:182 Übergangsbestimmungen183
+2 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem 30. April
+
+2015 ablaufen, können durch die entsprechende Anzahl von nach Artikel 4 anrechenbaren Emissionsminderungszertifikaten nach den Regeln des Kyoto-Protokolls
+ersetzt werden.
+3 Abgelaufene Emissionsminderungszertifikate werden gelöscht.
+
+2b. Abschnitt:183 Übergangsbestimmungen184
 Art. 146c
 1 Für
 
@@ -4743,9 +4740,9 @@ Artikel 111a; Artikel 111 gilt nicht.
 
 Änderung vom 22. Juni 2016 abgeschlossen wurden, erstattet der Kanton dem Bund
 bis spätestens drei Jahre nach Ablauf der Programmvereinbarung zurück.
-Art. 146d184
+Art. 146d185
 Die Bestimmungen des 3. Kapitels, soweit sie Lieferwagen und leichte Sattelschlepper betreffen, sind ab dem Referenzjahr 2020 anwendbar.
-Art. 146e185
+Art. 146e186
 Bei der erstmaligen Anwendung von Artikel 37 umfasst die Schlussabrechnung auch
 die Mittel aus bis zum Inkrafttreten dieser Verordnung erhobenen Sanktionen nach
 Artikel 13 des CO2-Gesetzes.
@@ -4754,15 +4751,15 @@ Artikel 13 des CO2-Gesetzes.
 Art. 147
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-182
+183
 
 Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2473).
-183 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+184 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6753).
-184 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+185 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6753).
-185 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017
+186 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017
 (AS 2017 6753).
 
 67
@@ -4893,7 +4890,7 @@ NF3
 
 CO2-Verordnung
 
-Anhang 2186
+Anhang 2187
 (Art. 4 Abs. 2 Bst. b)
 
 Nicht anrechenbare Emissionsverminderungen im Ausland
@@ -4939,7 +4936,7 @@ der Anrechnung gebieten.
 3. Ziffer 1 Buchstabe a gilt nicht für:
 a.
 
-Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 1997187, die vor dem 1. Januar 2013 registriert
+Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 1997188, die vor dem 1. Januar 2013 registriert
 wurden;
 
 b.
@@ -4947,11 +4944,11 @@ b.
 Emissionsminderungszertifikate aus Projekten nach Artikel 6 des KyotoProtokolls vom 11. Dezember 1997 über Emissionsverminderungen, die vor
 dem 1. Januar 2013 erzielt wurden.
 
-186
+187
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 (AS 2014 3293).
-187 SR 0.814.011
+188 SR 0.814.011
 
 69
 
@@ -4959,7 +4956,7 @@ Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 
 Steuern
 
-Anhang 3188
+Anhang 3189
 (Art. 5 Abs. 1 Bst. a)
 
 Emissionsverminderungen im Inland, für die keine
@@ -4977,7 +4974,7 @@ den Einsatz biologischer oder geologischer CO2-Sequestrierung; ausgenommen ist d
 
 bbis. die Wiedervernässung von Mooren und Feuchtgebieten;
 
-188
+189
 
 c.
 
@@ -4985,7 +4982,7 @@ Forschung und Entwicklung oder Information und Beratung;
 
 d.
 
-den Einsatz biogener Treibstoffe, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 1996189 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
+den Einsatz biogener Treibstoffe, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 1996190 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
 
 e.
 
@@ -4997,7 +4994,7 @@ den Ersatz von fossilen Heizkesseln durch fossile Heizkessel.
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014 (AS 2014 3293) und Ziff. II Abs. 1 vom
 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-189 SR 641.61
+190 SR 641.61
 
 70
 
@@ -5005,7 +5002,7 @@ Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014 (AS 2014 3293) und Ziff. II Ab
 
 CO2-Verordnung
 
-Anhang 3a190
+Anhang 3a191
 (Art. 6 Abs. 2bis)
 
 Anforderungen an die Berechnung der
@@ -5049,7 +5046,7 @@ Begriffe
 
 Im Sinne dieses Anhangs bedeuten:
 
-190
+191
 
 a.
 
@@ -5065,7 +5062,7 @@ c.
 Neubauten: Gebäude, die zum Zeitpunkt des Anschlusses an den Wärmeverbund erstellt werden und keine bestehenden Bezüger sind.
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
-(AS 2018 3477).
+(AS 2018 3477). Berichtigung vom 19. Febr. 2019 (AS 2019 683).
 
 71
 
@@ -5153,10 +5150,10 @@ Parameter ist gleich 1 zu setzen.
 Wird mit der Wärmequelle des Wärmeverbundes Elektrizität produziert und wird diese durch die kostendeckende Einspeisevergütung
 vergütet, ist der einzusetzende Parameter wie folgt zu bestimmen:
 1. für KEV-Projekte vor dem 1. Januar 2018 ist nach Anhang 1.5 der
-Energieverordnung vom 7. Dezember 1998 (EnV)191 die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen; oder
+Energieverordnung vom 7. Dezember 1998192 (EnV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen; oder
 2. für KEV-Projekte ab dem 1. Januar 2018 ist nach Anhang 1.5 der
 Verordnung über die Förderung der Produktion von Elektrizität aus
-erneuerbaren Energien vom 1. November 2017 (EnFV)192 die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten
+erneuerbaren Energien vom 1. November 2017193 (EnFV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten
 Wärmenutzung der Anlage zu setzen.
 
 Die einzelnen Terme sind wie folgt zu berechnen:
@@ -5207,8 +5204,8 @@ EFbestehend
 Emissionsfaktor des Wärmeverbundes, abhängig von der Art des zu
 ersetzenden zentralen Heizkessels.
 
-191
 192
+193
 
 SR 730.01
 SR 730.03
@@ -5228,7 +5225,7 @@ ist der Faktor 0.0036 TJ/MWh zu verwenden.
 
 EF1Heizöl
 
-Emissionsfaktor von Heizöl; dieser beträgt 2,65 tCO2eq/MWh.
+Emissionsfaktor von Heizöl; dieser beträgt 0,265 tCO2eq/MWh.
 
 EFStrom
 
@@ -5274,7 +5271,7 @@ tCO2eq/MWh ist der Faktor 0,0036 TJ/MWh zu verwenden.
 
 EF2Heizöl
 
-Emissionsfaktor Heizöl; dieser beträgt 2,65 tCO2eq/1000 l.
+Emissionsfaktor von Heizöl; dieser beträgt 2,65 tCO2eq/1000 l.
 
 74
 
@@ -5385,13 +5382,13 @@ verwenden.
 
 EF1Heizöl
 
-Emissionsfaktor von Heizöl; dieser beträgt 2,65
-tCO2eq/MWh.
+Emissionsfaktor von Heizöl; dieser beträgt
+0,265 tCO2eq/MWh.
 
 EFStrom
 
-Emissionsfaktor von elektrischem Strom; dieser beträgt 29,8
-* 10-6 tCO2eq/kWh.
+Emissionsfaktor von elektrischem Strom; dieser beträgt
+29,8 * 10-6 tCO2eq/kWh.
 
 4.2
 
@@ -5399,7 +5396,7 @@ Bei Bezügern gemessene Wärmemenge
 
 Bei der Messung der gelieferten Wärme (Wneu,1,y) (Wbestehend,l,y) an neue und bestehende Bezüger sind die folgenden Anforderungen zu beachten:
 
-193
+194
 
 76
 
@@ -5421,7 +5418,7 @@ die Messung hat kontinuierlich zu erfolgen;
 
 e.
 
-die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006193 (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements
+die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006194 (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements
 (EJPD) zu erfolgen; und
 
 SR 941.210
@@ -5527,14 +5524,14 @@ d.
 
 Die Messung hat kontinuierlich zu erfolgen.
 
-e)
+e.
 
 Die Qualitätssicherung hat nach den Vorgaben der MessMV und den entsprechenden Ausführungsvorschriften des EJPD zu erfolgen.
 
 CO2-Verordnung
 
 641.711
-Anhang 3b194
+Anhang 3b195
 (Art. 6 Abs. 2bis)
 
 Anforderungen an die Berechnung
@@ -5567,7 +5564,7 @@ Begriffe
 
 Im Sinne dieses Anhangs bedeuten:
 
-194
+195
 
 a.
 
@@ -5981,7 +5978,7 @@ Die Qualitätssicherung hat gemäss Herstellerangaben zu erfolgen.
 
 Steuern
 
-Anhang 4195
+Anhang 4196
 (Art. 25 Abs. 3)
 
 Berechnung der CO2-Emissionen von Fahrzeugen ohne Angaben
@@ -6026,7 +6023,7 @@ Die CO2-Emissionen werden wie folgt auf die nächste ganze Zahl gerundet:
 a. Ist der Wert der ersten Dezimalstelle 4 oder kleiner, so wird abgerundet.
 b. Ist der Wert der ersten Dezimalstelle 5 oder grösser, so wird aufgerundet.
 
-195
+196
 
 86
 
@@ -6036,7 +6033,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 20
 CO2-Verordnung
 
 641.711
-Anhang 4a196
+Anhang 4a197
 (Art. 28 Abs. 1)
 
 Berechnung der individuellen Zielvorgabe
@@ -6074,7 +6071,7 @@ Dezimalstellen
 Mt-2: durchschnittliches Leergewicht der in der Schweiz im vorletzten Kalenderjahr vor dem Referenzjahr erstmals in Verkehr gesetzten Personenwagen beziehungsweise Lieferwagen oder leichten Sattelschlepper
 in kg
 
-196
+197
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 1. Nov. 2017 (AS 2017 6753). Bereinigt
 gemäss Ziff. I Abs. 1 der V des UVEK vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
@@ -6103,7 +6100,7 @@ Das durchschnittliche Leergewicht der erstmals in Verkehr gesetzten Personenwage
 
 CO2-Verordnung
 
-Anhang 5197
+Anhang 5198
 (Art. 29 Abs. 1)
 
 Sanktionsbeträge bei Überschreiten der individuellen
@@ -6166,7 +6163,7 @@ Die zu entrichtenden Sanktionsbeträge bei Überschreiten der individuellen Ziel
 Zielvorgabe:
 a.
 
-197
+198
 
 für das Referenzjahr 2019:
 
@@ -6181,7 +6178,7 @@ Fassung gemäss gemäss Ziff. I Abs. 2 der V des UVEK vom 21. Sept. 2018, in Kra
 
 Steuern
 
-Anhang 6198
+Anhang 6199
 (Art. 40 Abs. 1)
 
 Zur Teilnahme am EHS verpflichtete Unternehmen
@@ -6192,7 +6189,7 @@ EHS teilnehmen:
 Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer
 Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die
 Verbrennung von fossilen oder teilweise fossilen Energieträgern in ortsfesten Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen
-nach Artikel 3 Buchstabe a der VVEA199 ist;
+nach Artikel 3 Buchstabe a der VVEA200 ist;
 
 2.
 
@@ -6235,12 +6232,12 @@ Produktionskapazität von über 50 t pro Tag;
 11. Herstellung von Kalk oder Brennen von Dolomit oder Magnesit in Drehrohröfen oder in anderen Öfen mit einer installierten Produktionskapazität
 von über 50 t pro Tag;
 
-198
+199
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014 (AS 2014 3293) und gemäss
 Anhang 6 Ziff. 2 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5699).
-199 SR 814.600
+200 SR 814.600
 
 90
 
@@ -6278,7 +6275,7 @@ pro Tag;
 
 Steuern
 
-Anhang 7200
+Anhang 7201
 (Art. 42 Abs. 1 Bst. a und 66 Abs. 1 Bst. a und b und 3 Bst. a und b)
 
 Tätigkeiten, die zur Teilnahme am EHS oder zur
@@ -6335,7 +6332,7 @@ und Erden (ohne Be- und Verarbeitung von Naturwerksteinen und Natursteinen) sowi
 16. Herstellung von Uhren;
 17. Herstellung von Maschinen für Tätigkeiten nach den Ziffern 1–16, von
 Pumpen, Kompressoren, Automobilen, sonstigen Fahrzeugen und Motoren;
-200
+201
 
 92
 
@@ -6361,7 +6358,7 @@ Ziffern 1–19 und 21 ausüben;
 
 Steuern
 
-Anhang 8201
+Anhang 8202
 (Art. 45 Abs. 1)
 
 Berechnung der maximal zur Verfügung stehenden Menge
@@ -6390,7 +6387,7 @@ berücksichtigt werden
 benötigte Wärme, die es aus fossilen Energieträgern erzeugt hat, neu von einem
 fossil-thermischen Kraftwerk nach Artikel 22 des CO2-Gesetzes bezieht.
 
-201
+202
 
 94
 
@@ -6401,7 +6398,7 @@ Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014
 
 CO2-Verordnung
 
-Anhang 9202
+Anhang 9203
 (Art. 46 Abs. 1 und 46c Abs. 3)
 
 Berechnung der kostenlos zugeteilten Emissionsrechte
@@ -6484,7 +6481,7 @@ Gestrichener Karton
 0,237
 0,273
 
-202
+203
 
 Bereinigt gemäss Ziff. II der V vom 8. Okt. 2014 (AS 2014 3293) und vom 22. Juni 2016,
 in Kraft seit 1. Aug. 2016 (AS 2016 2473).
@@ -6640,7 +6637,7 @@ Anpassungsfaktoren
 3.1
 
 Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses
-2014/746/EU203 aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
+2014/746/EU204 aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
 3.1.1
 für das Jahr 2013: 0,8
 3.1.2
@@ -6650,7 +6647,7 @@ für das Jahr 2015: 0,6571
 3.1.4
 für das Jahr 2016: 0,5857
 
-203
+204
 
 Siehe Fussnote zu Art. 135 Bst. dbis.
 
@@ -6766,11 +6763,11 @@ Ethylenoxid und Ethylenglycole
 
 Steuern
 
-Anhang 10204
+Anhang 10205
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer205
+Zolltarifnummer206
 
 2710.1211
 
@@ -6781,8 +6778,8 @@ Warenbezeichnung
 Emissionsfaktor
 t CO2 je 1000 kg
 
-3,15
 Benzin und seine
+3,15
 Fraktionen, sowie
 Mineralölanteil in
 Mischungen dieser
@@ -6929,11 +6926,11 @@ bei 15 °C
 ** bei –161,5 °C
 *** bei 0 °C, 1 bar
 
-204
+205
 
 Eingefügt durch Anhang 2 Ziff. 3 der V vom 29. März 2017 über das Bundesinventar der
 Landschaften und Naturdenkmäler, in Kraft seit 1. Juni 2017 (AS 2017 2815).
-205 SR 632.10 Anhang
+206 SR 632.10 Anhang
 
 100
 
@@ -6941,12 +6938,12 @@ Landschaften und Naturdenkmäler, in Kraft seit 1. Juni 2017 (AS 2017 2815).
 
 CO2-Verordnung
 
-Anhang 11206
+Anhang 11207
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 96 Franken pro Tonne CO2
-Zolltarifnummer207Warenbezeichnung
+Zolltarifnummer208Warenbezeichnung
 
 Abgabesatz
 Fr.
@@ -7026,11 +7023,11 @@ je 1000 kg
 
 304.30
 
-206
+207
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018
 (AS 2018 3477).
-207 SR 632.10 Anhang
+208 SR 632.10 Anhang
 
 101
 
@@ -7152,7 +7149,7 @@ Brennstoffe aus anderen fossilen Ausgangsstoffen
 CO2-Verordnung
 
 641.711
-Anhang 12208
+Anhang 12209
 (Art. 112–113b)
 
 Direkte Nutzung der Geothermie für die Wärmebereitstellung
@@ -7203,7 +7200,7 @@ g. geologische Begleitung, Datenanalyse und Interpretation.
 
 Nicht anrechenbar sind die Kosten, die im Rahmen von behördlichen Abläufen im Zusammenhang mit der Prospektion und der Erschliessung anfallen.
 
-208
+209
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6753).
@@ -7465,7 +7462,7 @@ Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen
 
 5.2
 
-Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007209 sowie der Landesgeologieverordnung vom 21. Mai 2008210 nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007210 sowie der Landesgeologieverordnung vom 21. Mai 2008211 nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 
 5.3
 
@@ -7473,8 +7470,8 @@ Es stellt die primären und die prozessierten primären Geodaten innert
 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach
 Abschluss der Erschliessung der Öffentlichkeit zur Verfügung.
 
-209
 210
+211
 
 108
 

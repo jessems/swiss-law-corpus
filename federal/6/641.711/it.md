@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20181101-it-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20190219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20190219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° novembre 2018)
+del 30 novembre 2012 (Stato 19 febbraio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -495,7 +495,7 @@ volte a promuovere le energie rinnovabili, l’efficienza energetica o la protez
 clima unicamente se egli comprova che lcente pubblico competente non fa valere in
 altro modo le riduzioni delle emissioni. Le riduzioni delle emissioni riconducibili al
 versamento di fondi ottenuti dai supplementi di cui all’articolo 15b della legge del
-26 giugno 199824 sull’energia non danno luogo al rilascio di attestati.
+26 giugno 199824 sull’energia (LEne) non danno luogo al rilascio di attestati.
 5 Il plusvalore ecologico delle riduzioni delle emissioni è compensato con il rilascio
 
 dell’attestato. Se il plusvalore ecologico è già stato indennizzato, non viene rilasciato
@@ -601,10 +601,8 @@ O sul CO2
 
 c.29 all’impresa non sono stati versati né prestazioni in denaro non rimborsabili
 di Confederazione, Cantoni o Comuni volte a promuovere le energie rinnovabili, l’efficienza energetica o la protezione del clima, né fondi ottenuti dai
-supplementi di cui all’articolo 35 capoverso 1 della legge del 30 settembre
-201630 sull’energia (LEne) per geotermia, biomassa e scorie da biomassa; ne
-sono escluse le imprese che si erano annunciate per ricevere tali fondi già
-prima dell’entrata in vigore della modifica dell’8 ottobre 2014.
+supplementi di cui all’articolo 35 capoverso 1 LEne30 per geotermia, biomassa e scorie da biomassa; ne sono escluse le imprese che si erano annunciate per ricevere tali fondi già prima dell’entrata in vigore della modifica
+dell’8 ottobre 2014.
 2 Gli attestati sono rilasciati per riduzioni delle emissioni in misura corrispondente
 
 alla differenza tra il percorso di riduzione, ridotto del 5 per cento, e le emissioni di
@@ -731,10 +729,6 @@ b.
 
 i rapporti di convalida di cui all’articolo 6 capoverso 4;
 
-c.
-
-i rapporti di monitoraggio di cui all’articolo 9 capoverso 1;
-
 Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
@@ -743,14 +737,17 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
-d.
+c.
 
-641.711
+i rapporti di monitoraggio di cui all’articolo 9 capoverso 1;
+
+d.
 
 i rapporti di verifica di cui all’articolo 9 capoverso 4.
 
-2 Prima della pubblicazione l’UFAM sottopone al richiedente i documenti di cui al
+641.711
 
+2 Prima della pubblicazione l’UFAM sottopone al richiedente i documenti di cui al
 capoverso 1. Gli chiede di indicare le informazioni soggette al segreto di fabbricazione e d’affari.38
 
 Sezione 6: Coordinamento dei provvedimenti di adattamento
@@ -782,6 +779,16 @@ l’andamento delle emissioni di CO2 degli edifici sul territorio cantonale.
 
 al rapporto.
 
+38
+
+Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+
+11
+
+641.711
+
+Imposte
+
 Capitolo 3:39
 Provvedimenti per ridurre le emissioni di CO2 di automobili,
 autofurgoni e trattori a sella leggeri
@@ -790,19 +797,6 @@ Art. 17
 1 Alle disposizioni del presente capitolo è assoggettato chi importa o produce in
 
 Svizzera un’automobile, un autofurgone o un trattore a sella leggero immatricolati
-38
-39
-
-Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6753).
-
-11
-
-641.711
-
-Imposte
-
 per la prima volta. È determinante lo stato di questi veicoli al momento della prima
 immatricolazione.
 2 Sono considerati immatricolati per la prima volta i veicoli ammessi alla circolazio-
@@ -844,28 +838,32 @@ riferimento.
 2 Un importatore è considerato nell’anno di riferimento, in relazione ai propri parchi
 
 veicoli nuovi, come grande importatore se almeno 6 autofurgoni o trattori a sella
+39
+40
+
+12
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6753).
+RS 631.0
+
+641.711
+
+O sul CO2
+
 leggeri di questi parchi veicoli sono stati immatricolati per la prima volta nell’anno
 precedente l’anno di riferimento.
 Art. 19
-1 Un
 
 Statuto provvisorio di grande importatore
+
+1 Un
 
 importatore può chiedere all’Ufficio federale dell’energia (UFE) di essere
 considerato provvisoriamente nell’anno di riferimento, in relazione ai propri parchi
 veicoli nuovi, come grande importatore se al massimo 49 automobili oppure se al
 massimo 5 autofurgoni o trattori a sella leggeri di questi parchi veicoli sono stati
 immatricolati per la prima volta nell’anno precedente l’anno di riferimento.
-
-40
-
-12
-
-RS 631.0
-
-641.711
-
-O sul CO2
 
 2 Nel corrispondente parco veicoli nuovi sono conteggiati automobili oppure auto-
 
@@ -901,6 +899,12 @@ Raggruppamento di emissioni
 sioni devono presentare all’UFE, entro il 30 novembre antecedente l’anno di riferimento, una corrispondente richiesta per un periodo da uno a cinque anni.
 2 Il raggruppamento di emissioni deve designare un rappresentante.
 
+13
+
+641.711
+
+Imposte
+
 Sezione 3: Basi di calcolo
 Art. 23
 
@@ -914,13 +918,6 @@ un’eventuale sanzione e per l’attribuzione del veicolo a un parco veicoli nu
 
 re all’USTRA antecedentemente alla prima immatricolazione del veicolo i seguenti
 documenti:
-
-13
-
-641.711
-
-Imposte
-
 a.
 
 il rapporto di perizia compilato di cui all’articolo 6 capoverso 3 dell’ordinanza del 19 giugno 199541 concernente l’approvazione del tipo di veicoli
@@ -977,6 +974,13 @@ seguenti dati basati sul certificato di conformità secondo l’articolo 18 dell
 
 14
 
+RS 741.511
+Vedasi nota a piè di pagina all’art. 2 lett. a.
+
+641.711
+
+O sul CO2
+
 a.
 
 per le automobili, gli autofurgoni e i trattori a sella leggeri:
@@ -989,19 +993,12 @@ b.
 
 per gli autofurgoni e i trattori a sella leggeri con un’approvazione del tipo in
 più fasi secondo l’articolo 3 numero 7 della direttiva 2007/46/CE, ai fini della determinazione delle emissioni di CO2 e del peso a vuoto del veicolo
-
-RS 741.511
-Vedasi nota a piè di pagina all’art. 2 lett. a.
-
-641.711
-
-O sul CO2
-
 completato conformemente all’allegato XII numero 5 del regolamento (CE)
 n. 692/200843:
 1. i dati di cui alla lettera a numeri 1–3,
 2. il peso a vuoto del veicolo di base, e
 3. il peso complessivo ammesso tecnicamente del veicolo di base carico.
+
 4 Per i veicoli il cui tipo è stato approvato, che antecedentemente alla prima imma-
 
 tricolazione vengono equipaggiati con un motore alimentato con un altro carburante,
@@ -1022,6 +1019,11 @@ del tipo
 
 esonerati dall’approvazione del tipo (art. 4 OATV44), sono determinanti le seguenti
 prove:
+
+43
+
+44
+
 a.
 
 i dati basati sul COC secondo l’articolo 24 capoverso 3 lettera a;
@@ -1032,6 +1034,17 @@ la prova scritta sulla scorta di un rapporto di perizia redatto da un servizio
 d’esame indicato nell’appendice 2 OATV (valutazione della conformità) o
 da un servizio d’esame estero (certificazione della conformità), attestante la
 conformità del veicolo alle prescrizioni svizzere;
+
+Regolamento (CE) n. 692/2008 della Commissione del 18 luglio 2008 recante attuazione
+e modifica del regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio relativo all’omologazione dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri
+e commerciali leggeri (EUR 5 ed EUR 6) e all’ottenimento di informazioni per la riparazione e la manutenzione del veicolo, GU L 199 del 28.7.2008, pag. 1; modificato dal regolamento (UE) 143/2013, GU. L 47 del 20.2.2013, pag. 51.
+RS 741.511
+
+15
+
+641.711
+
+Imposte
 
 c.
 
@@ -1045,26 +1058,7 @@ il rapporto di perizia allestito da un servizio d’esame elencato nell’append
 2 Se il veicolo è un autofurgone o un trattore a sella leggero con un’approvazione del
 
 tipo in più fasi secondo l’articolo 3 numero 7 della direttiva 2007/46/CE46, ai fini
-della determinazione delle emissioni di CO2 e del peso a vuoto del veicolo comple43
-
-44
-45
-46
-
-Regolamento (CE) n. 692/2008 della Commissione del 18 luglio 2008 recante attuazione
-e modifica del regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio relativo all’omologazione dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri
-e commerciali leggeri (EUR 5 ed EUR 6) e all’ottenimento di informazioni per la riparazione e la manutenzione del veicolo, GU L 199 del 28.7.2008, pag. 1; modificato dal regolamento (UE) 143/2013, GU. L 47 del 20.2.2013, pag. 51.
-RS 741.511
-RS 741.41
-Vedasi nota a piè di pagina all’art. 2 lett. a.
-
-15
-
-641.711
-
-Imposte
-
-tato sono determinanti le prove di cui al capoverso 1 lettere b–d e all’articolo 24
+della determinazione delle emissioni di CO2 e del peso a vuoto del veicolo completato sono determinanti le prove di cui al capoverso 1 lettere b–d e all’articolo 24
 capoverso 3 lettera b.
 3 Nel caso dei veicoli per i quali non sussistono le prove di cui al capoverso 1 o 2, le
 
@@ -1092,32 +1086,18 @@ Calcolo delle emissioni medie di CO2 per i grandi importatori
 
 1 Le emissioni medie di CO2 di un parco veicoli nuovi di un grande importatore si
 
-calcolano mediante la media aritmetica delle emissioni medie di CO2 delle automobili o degli autofurgoni e dei trattori a sella leggeri del grande importatore immatricolati per la prima volta nell’anno di riferimento, con arrotondamento a tre cifre
-decimali.
+calcolano mediante la media aritmetica delle emissioni medie di CO2 delle automobili o degli autofurgoni e dei trattori a sella leggeri del grande importatore immatri-
 
-2 Ai fini del calcolo delle emissioni medie di CO2 di un parco veicoli nuovi secondo
-
-il capoverso 1, negli anni di riferimento 2020–2022 vengono considerate le seguenti
-quote di veicoli con le emissioni di CO2 più basse:
-
+45
+46
 47
 
 48
 
 16
 
-a.
-
-nell’anno di riferimento 2020: 85 per cento;
-
-b.
-
-nell’anno di riferimento 2021: 90 per cento;
-
-c.
-
-nell’anno di riferimento 2022: 95 per cento.
-
+RS 741.41
+Vedasi nota a piè di pagina all’art. 2 lett. a.
 Regolamento (CE) n. 443/2009 del Parlamento europeo e del Consiglio, del 23 aprile
 2009, che definisce i livelli di prestazione in materia di emissioni delle autovetture nuove
 nell’ambito dell’approccio comunitario integrato finalizzato a ridurre le emissioni di CO2
@@ -1132,11 +1112,29 @@ emissioni di CO2 dei veicoli leggeri, GU L 145 del 31.5.2011, pag. 1; modificato
 
 O sul CO2
 
+colati per la prima volta nell’anno di riferimento, con arrotondamento a tre cifre
+decimali.
+2 Ai fini del calcolo delle emissioni medie di CO2 di un parco veicoli nuovi secondo
+
+il capoverso 1, negli anni di riferimento 2020–2022 vengono considerate le seguenti
+quote di veicoli con le emissioni di CO2 più basse:
+a.
+
+nell’anno di riferimento 2020: 85 per cento;
+
+b.
+
+nell’anno di riferimento 2021: 90 per cento;
+
+c.
+
+nell’anno di riferimento 2022: 95 per cento.
+
 3 Ai fini del calcolo delle emissioni medie di CO2 di un parco veicoli nuovi secondo
+
 il capoverso 1, negli anni di riferimento 2020–2022 i veicoli con emissioni inferiori
 a 50 g CO2/km sono computati fino a una diminuzione complessiva massima delle
 emissioni medie di CO2 del parco veicoli nuovi di 7,5 g CO2/km, come segue:
-
 a.
 
 nell’anno di riferimento 2020: due volte;
@@ -1173,19 +1171,7 @@ Importi delle sanzioni
 
 capoverso 1 della legge sul CO2 per il successivo anno di riferimento. Esso si basa
 sugli importi vigenti nell’Unione europea conformemente all’articolo 9 del regolamento (CE) n. 443/200951 e all’articolo 9 del regolamento (UE) n. 510/201152 nonché sul tasso di cambio secondo il capoverso 2.
-2 Per la conversione in franchi svizzeri si applica il valore medio dei tassi di cambio
 
-giornalieri nella vendita dei dodici mesi antecedenti il 30 giugno dell’anno precedente l’anno di riferimento.
-
-Sezione 4:
-Calcolo e riscossione della sanzione per i grandi importatori
-Art. 30
-
-Sanzione in caso di superamento dell’obiettivo individuale
-
-1 Terminato l’anno di riferimento, l’UFE verifica per ogni grande importatore se le
-
-emissioni medie di CO2 del parco veicoli nuovi superano l’obiettivo individuale.
 49
 50
 51
@@ -1202,6 +1188,19 @@ Vedasi nota a piè di pagina all’art. 26.
 
 Imposte
 
+2 Per la conversione in franchi svizzeri si applica il valore medio dei tassi di cambio
+
+giornalieri nella vendita dei dodici mesi antecedenti il 30 giugno dell’anno precedente l’anno di riferimento.
+
+Sezione 4:
+Calcolo e riscossione della sanzione per i grandi importatori
+Art. 30
+
+Sanzione in caso di superamento dell’obiettivo individuale
+
+1 Terminato l’anno di riferimento, l’UFE verifica per ogni grande importatore se le
+
+emissioni medie di CO2 del parco veicoli nuovi superano l’obiettivo individuale.
 2 Ai fini del calcolo della sanzione le emissioni che superano l’obiettivo individuale
 
 vengono arrotondate per difetto al precedente decigrammo di CO2/km.
@@ -1254,6 +1253,12 @@ ricevimento.
 2 I rimborsi secondo l’articolo 30 capoverso 4, compreso l’interesse sugli importi da
 
 rimborsare, vengono effettuati entro lo stesso termine.
+18
+
+641.711
+
+O sul CO2
+
 3 Se non paga la fattura o la fattura finale entro il termine stabilito, il grande impor-
 
 tatore deve un interesse di mora.
@@ -1267,16 +1272,6 @@ Decisione della sanzione
 
 Se nonostante il sollecito il grande importatore non paga una fattura o la fattura
 finale, l’UFE decide la sanzione.
-53
-
-18
-
-RS 642.124
-
-641.711
-
-O sul CO2
-
 Art. 34
 
 Garanzie
@@ -1307,6 +1302,17 @@ Art. 36
 1 Il DATEC redige, per la prima volta nel 2019 e successivamente ogni tre anni, un
 
 rapporto sul raggiungimento degli obiettivi individuali e sull’efficacia delle misure
+
+53
+
+RS 642.124
+
+19
+
+641.711
+
+Imposte
+
 di riduzione delle emissioni di CO2 delle automobili all’attenzione delle competenti
 commissioni del Consiglio nazionale e del Consiglio degli Stati.
 2 Per gli autofurgoni e i trattori a sella leggeri il rapporto viene redatto per la prima
@@ -1326,12 +1332,6 @@ il numero dei grandi importatori o dei raggruppamenti di emissioni;
 c.
 
 il numero e il tipo dei parchi veicoli nuovi.
-
-19
-
-641.711
-
-Imposte
 
 Sezione 7:
 Utilizzazione dei proventi della sanzione di cui all’articolo 13
@@ -1364,6 +1364,19 @@ l’allegato 6.55
 2 Un’impresa che avvia un’attività secondo l’allegato 6 lo notifica all’UFAM al più
 
 tardi tre mesi dopo l’avvio dell’attività.
+54
+55
+
+20
+
+RS 725.13
+Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+
+641.711
+
+O sul CO2
+
 Art. 41
 
 Deroga all’obbligo di partecipare
@@ -1377,23 +1390,6 @@ CO2eq all’anno.
 
 rapporto di monitoraggio (art. 52), salvo che si sia impegnata a ridurre le emissioni
 di gas serra conformemente all’articolo 31 capoverso 156 della legge sul CO2.
-
-54
-55
-56
-
-20
-
-RS 725.13
-Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
-sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
-
-641.711
-
-O sul CO2
-
 3 Se le emissioni di gas serra dell’impresa superano le 25 000 tonnellate di CO2eq
 nell’arco di un anno, l’impresa entra nuovamente a far parte del SSQE a decorrere
 dall’inizio dell’anno successivo.
@@ -1446,6 +1442,25 @@ Impianti fissi non considerati
 verso 1 o 42 capoversi 1 o 2bis e nel calcolare la quantità di diritti di emissione o di
 certificati di riduzione delle emissioni che un’impresa deve consegnare annualmente
 alla Confederazione, non sono considerati gli impianti fissi negli ospedali.59
+56
+57
+58
+59
+
+Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+
+21
+
+641.711
+
+Imposte
+
 2 L’impresa può chiedere che inoltre non siano considerati i seguenti impianti fissi:
 
 a.
@@ -1455,28 +1470,6 @@ di nuovi prodotti e processi;
 
 b.60 gli impianti destinati principalmente allo smaltimento dei rifiuti speciali secondo l’articolo 3 lettera c dell’ordinanza del 4 dicembre 201561 sui rifiuti
 (OPSR).
-
-57
-58
-59
-60
-61
-
-Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-Nuovo testo giusta il n. 2 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
-1° gen. 2016 (RU 2015 5699).
-RS 814.600
-
-21
-
-641.711
-
-Imposte
-
 3 Per i combustibili utilizzati negli impianti fissi non considerati la tassa sul CO2 non
 
 è restituita.
@@ -1519,6 +1512,21 @@ supera la quantità massima di diritti di emissione disponibili dedotta la riser
 all’articolo 45 capoverso 2, l’UFAM riduce proporzionalmente la quantità assegnata
 alla singola impresa SSQE.
 
+60
+61
+62
+
+22
+
+Nuovo testo giusta il n. 2 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+RS 814.600
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+
+641.711
+
+O sul CO2
+
 Art. 46a63
 
 Assegnazione di diritti di emissione a titolo gratuito per nuovi
@@ -1529,19 +1537,6 @@ partecipanti al SSQE
 riceve un’assegnazione di diritti di emissione a titolo gratuito dalla riserva di cui
 all’articolo 45 capoverso 2 dal momento della partecipazione al SSQE.
 2 L’assegnazione di diritti di emissione a titolo gratuito è retta dall’articolo 46.
-
-62
-63
-
-22
-
-Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-
-641.711
-
-O sul CO2
-
 3 Se la partecipazione dell’impresa al SSQE avviene dopo un ampliamento di impianti fissi o dopo un potenziamento materiale delle capacità, l’assegnazione di
 diritti di emissione a titolo gratuito è retta dagli articoli 46 e 46c.
 
@@ -1591,17 +1586,12 @@ cento della capacità installata di un elemento di assegnazione.
 
 capacità supplementare è sfruttata in media almeno al 40 per cento durante 90 giorni
 (esercizio normale).
-3 Se una modifica materiale di un impianto fisso o la costruzione di un nuovo im-
 
-pianto fisso dà luogo a un nuovo elemento di assegnazione, all’impresa SSQE nel
-periodo tra la messa in esercizio materiale e l’avvio dell’esercizio normale sono
-assegnati diritti di emissione in funzione dei gas serra emessi e in applicazione dei
-fattori di adeguamento secondo l’allegato 9. Per la produzione di energia elettrica
-non sono assegnati diritti di emissione a titolo gratuito.
-
+63
 64
 65
 
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 
@@ -1611,6 +1601,13 @@ Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU
 
 Imposte
 
+3 Se una modifica materiale di un impianto fisso o la costruzione di un nuovo im-
+
+pianto fisso dà luogo a un nuovo elemento di assegnazione, all’impresa SSQE nel
+periodo tra la messa in esercizio materiale e l’avvio dell’esercizio normale sono
+assegnati diritti di emissione in funzione dei gas serra emessi e in applicazione dei
+fattori di adeguamento secondo l’allegato 9. Per la produzione di energia elettrica
+non sono assegnati diritti di emissione a titolo gratuito.
 4 Se, dopo una chiusura parziale secondo l’articolo 46b capoverso 2, l’esercizio degli
 
 impianti fissi riprende, l’assegnazione a titolo gratuito viene adeguata di conseguenza dall’anno successivo.
@@ -1658,18 +1655,11 @@ Certificati di riduzione delle emissioni
 1 La quantità massima di certificati di riduzione delle emissioni che un’impresa
 
 SSQE può consegnare è calcolato come segue:68
-a.
-
 66
 67
 68
 
 24
-
-per gli impianti fissi contemplati nel SSQE già nel periodo 2008–2012:
-l’11 per cento del quintuplo dei diritti di emissione assegnati annualmente in
-media in questo periodo; vengono dedotti i certificati di riduzione delle
-emissioni computati in questo lasso di tempo;
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
@@ -1680,6 +1670,13 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 641.711
 
 O sul CO2
+
+a.
+
+per gli impianti fissi contemplati nel SSQE già nel periodo 2008–2012:
+l’11 per cento del quintuplo dei diritti di emissione assegnati annualmente in
+media in questo periodo; vengono dedotti i certificati di riduzione delle
+emissioni computati in questo lasso di tempo;
 
 b.
 
@@ -1732,14 +1729,6 @@ emissione da assegnare a titolo gratuito della singola impresa SSQE.
 2 L’impresa SSQE è tenuta a collaborare. Se viola il suo obbligo di collaborazione,
 
 non le sono assegnati diritti di emissione a titolo gratuito.
-Art. 51
-
-Piano di monitoraggio
-
-1 L’impresa tenuta a partecipare al SSQE sottopone per approvazione all’UFAM un
-
-piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica
-di cui all’articolo 40 capoverso 2.
 
 69
 70
@@ -1752,9 +1741,16 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 25
 
 641.711
+Art. 51
 
 Imposte
 
+Piano di monitoraggio
+
+1 L’impresa tenuta a partecipare al SSQE sottopone per approvazione all’UFAM un
+
+piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica
+di cui all’articolo 40 capoverso 2.
 2 L’impresa
 
 che partecipa al SSQE, su domanda, sottopone per approvazione
@@ -1816,12 +1812,6 @@ cato da un organismo da esso ammesso.
 5 Se l’impresa SSQE presenta un rapporto di monitoraggio incompleto o non rispetta
 
 i termini stabiliti, l’UFAM stima le emissioni di gas serra dell’impresa.
-Art. 53
-
-Obbligo di notifica in caso di cambiamenti all’interno di un’impresa
-SSQE
-
-L’impresa SSQE notifica senza indugio all’UFAM:
 71
 72
 73
@@ -1839,6 +1829,12 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
+Art. 53
+
+Obbligo di notifica in caso di cambiamenti all’interno di un’impresa
+SSQE
+
+L’impresa SSQE notifica senza indugio all’UFAM:
 a.
 
 qualsiasi cambiamento che potrebbe incidere sull’assegnazione dei diritti di
@@ -1902,18 +1898,16 @@ c.
 
 l’acquisizione dei diritti di emissione mancanti al di fuori di vendite all’asta
 pregiudicherebbe notevolmente la competitività dell’impresa SSQE; ed
-
-d.
-
-è disposta ad acquistare diritti di emissione europei in quantità corrispondente ai certificati di riduzione delle emissioni supplementari richiesti.
-
 Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 
 27
 
 641.711
+d.
 
 Imposte
+
+è disposta ad acquistare diritti di emissione europei in quantità corrispondente ai certificati di riduzione delle emissioni supplementari richiesti.
 
 2 L’UFAM considera in particolare anche i proventi che l’impresa ha realizzato dalla
 
@@ -1961,10 +1955,7 @@ Principio
 1 Le imprese SSQE devono avere un conto per gestori nel Registro dello scambio di
 
 quote di emissioni.
-2 Le imprese con impegno di riduzione secondo il capitolo 5, i gestori di centrali
 
-termiche a combustibili fossili secondo il capitolo 6 e gli importatori e i produttori di
-carburanti fossili secondo il capitolo 7 che intendono tenere o scambiare diritti di
 75
 76
 
@@ -1979,6 +1970,10 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
+2 Le imprese con impegno di riduzione secondo il capitolo 5, i gestori di centrali
+
+termiche a combustibili fossili secondo il capitolo 6 e gli importatori e i produttori di
+carburanti fossili secondo il capitolo 7 che intendono tenere o scambiare diritti di
 emissione, certificati di riduzione delle emissioni o attestati nel Registro dello scambio di quote di emissioni devono avere un conto per gestori o un conto personale.
 3 Tutte le altre imprese e persone che intendono tenere o scambiare diritti di emissione, certificati di riduzione delle emissioni o attestati nel Registro dello scambio di
 quote di emissioni devono avere un conto personale.
@@ -2034,9 +2029,6 @@ e 3.
 5 Può chiedere informazioni supplementari se sono necessarie per l’apertura del
 
 conto. Esse comprendono in particolare gli estratti del casellario giudiziario.
-6 Apre il conto richiesto dopo aver esaminato le informazioni e la documentazione e
-
-non appena il richiedente ha versato gli emolumenti.
 77
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -2045,9 +2037,13 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 29
 
 641.711
-Art. 59
 
 Imposte
+
+6 Apre il conto richiesto dopo aver esaminato le informazioni e la documentazione e
+non appena il richiedente ha versato gli emolumenti.
+
+Art. 59
 
 Recapito
 
@@ -2062,10 +2058,7 @@ b.
 
 i titolari di una procura sul conto; e
 
-c.79
-
-le persone incaricate di convalidare le transazioni.
-
+c.79 le persone incaricate di convalidare le transazioni.
 2 Il capoverso 1 non si applica se il conto è stato aperto prima del 1° gennaio 2012.
 
 Art. 59a80
@@ -2081,9 +2074,12 @@ a.
 
 le informazioni o i documenti trasmessi sono inesatti o incomprensibili;
 
-b.81 l’impresa, il gestore o una delle persone menzionate nella frase introduttiva
+b.81
+
+l’impresa, il gestore o una delle persone menzionate nella frase introduttiva
 negli ultimi dieci anni sono stati condannati per riciclaggio di denaro o per
 reati contro il patrimonio oppure per altri reati legati allo scambio di emissioni o alla legislazione sulle infrastrutture del mercato finanziario.
+
 2 Sospende l’apertura del conto o l’iscrizione se contro l’impresa o una persona di
 
 cui al capoverso 1 lettera b è pendente un’inchiesta per un reato menzionato nel
@@ -2100,10 +2096,6 @@ Iscrizione nel Registro dello scambio di quote di emissioni
 1 Tutti i diritti di emissione, i certificati di riduzione delle emissioni, gli attestati e le
 
 offerte d’asta devono essere iscritti nel Registro dello scambio di quote di emissioni.
-2 Le modifiche relative all’entità dei diritti di emissione, dei certificati di riduzione
-
-delle emissioni e degli attestati sono valide unicamente se sono iscritte nel Registro
-dello scambio di quote di emissioni.
 78
 79
 80
@@ -2126,6 +2118,10 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
+2 Le modifiche relative all’entità dei diritti di emissione, dei certificati di riduzione
+
+delle emissioni e degli attestati sono valide unicamente se sono iscritte nel Registro
+dello scambio di quote di emissioni.
 3 I certificati di riduzione delle emissioni per le seguenti riduzioni delle emissioni
 
 non possono essere iscritti nel Registro dello scambio di quote di emissioni:
@@ -2183,10 +2179,6 @@ verbalizza tutte le transazioni e le offerta d’asta.
 2 Garantisce che, sulla base dei verbali, sia possibile risalire in qualsiasi momento a
 
 ogni transazione e offerta.
-3 Oltre alle informazioni presentate al momento dell’apertura del conto, l’UFAM
-
-può esigere in ogni momento ulteriori informazioni se ciò è necessario alla gestione
-sicura del Registro dello scambio di quote di emissioni.
 
 83
 84
@@ -2199,9 +2191,14 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 31
 
 641.711
-Art. 63
 
 Imposte
+
+3 Oltre alle informazioni presentate al momento dell’apertura del conto, l’UFAM
+
+può esigere in ogni momento ulteriori informazioni se ciò è necessario alla gestione
+sicura del Registro dello scambio di quote di emissioni.
+Art. 63
 
 Esclusione della responsabilità
 
@@ -2261,14 +2258,6 @@ c.
 
 i diritti di emissione, i certificati di riduzione delle emissioni e gli attestati
 per ogni conto;
-
-d.
-
-per le imprese SSQE: le offerte d’asta, i dati riguardanti gli impianti e le
-emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la
-quantità di diritti di emissione e di certificati di riduzione delle emissioni
-consegnati per adempiere l’obbligo;
-
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -2279,6 +2268,13 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 641.711
 
 O sul CO2
+
+d.
+
+per le imprese SSQE: le offerte d’asta, i dati riguardanti gli impianti e le
+emissioni, la quantità di diritti di emissione assegnati a titolo gratuito e la
+quantità di diritti di emissione e di certificati di riduzione delle emissioni
+consegnati per adempiere l’obbligo;
 
 e.
 
@@ -2326,6 +2322,10 @@ vo di emissione o un obiettivo basato su provvedimenti.
 3 Diverse imprese possono impegnarsi congiuntamente a ridurre le emissioni di gas
 
 serra se:
+
+88
+89
+
 a.
 
 ognuna di esse esercita un’attività di cui all’allegato 7;
@@ -2340,13 +2340,6 @@ c.
 hanno emesso congiuntamente gas serra in quantità globale superiore
 a 100 tonnellate di CO2eq in uno dei due anni precedenti.
 
-4 Queste imprese sono considerate come un’impresa. Devono designare un rappre-
-
-sentante.
-
-88
-89
-
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
 Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
@@ -2355,9 +2348,13 @@ sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
 33
 
 641.711
-Art. 67
 
 Imposte
+
+4 Queste imprese sono considerate come un’impresa. Devono designare un rappre-
+
+sentante.
+Art. 67
 
 Obiettivo di emissione
 
@@ -2440,14 +2437,14 @@ c.
 
 l’economicità dei possibili provvedimenti di riduzione dei gas serra;
 
+641.711
+
+O sul CO2
+
 d.
 
 la quota di energia elettrica prodotta che rispetto al 2012 è inoltre utilizzata
 al di fuori dell’impresa;
-
-641.711
-
-O sul CO2
 
 e.
 
@@ -2509,15 +2506,6 @@ Art. 70
 Decisione
 
 L’UFAM determina l’impegno di riduzione mediante decisione.
-Art. 71
-
-Miglioramenti dei prodotti al di fuori dei propri impianti
-di produzione
-
-1 Le riduzioni di emissioni conseguite da un’impresa al di fuori dei propri impianti
-
-di produzione grazie a miglioramenti dei prodotti possono essere computate, su
-domanda, all’adempimento del suo impegno di riduzione, se:
 
 90
 91
@@ -2533,9 +2521,17 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 35
 
 641.711
+Art. 71
 
 Imposte
 
+Miglioramenti dei prodotti al di fuori dei propri impianti
+di produzione
+
+1 Le riduzioni di emissioni conseguite da un’impresa al di fuori dei propri impianti
+
+di produzione grazie a miglioramenti dei prodotti possono essere computate, su
+domanda, all’adempimento del suo impegno di riduzione, se:
 a.
 
 soddisfano, per analogia, i requisiti di cui all’articolo 5; e
@@ -2595,6 +2591,12 @@ Adeguamento dell’obiettivo di emissione
 duratura delle quantità prodotte o della miscela del prodotto oppure a causa di una
 fornitura di calore o di freddo da parte di terzi le emissioni di gas serra dell’impresa
 sono superiori o inferiori al percorso di riduzione:94
+
+93
+94
+
+36
+
 a.
 
 di almeno il 10 per cento l’anno per tre anni consecutivi; oppure
@@ -2602,16 +2604,6 @@ di almeno il 10 per cento l’anno per tre anni consecutivi; oppure
 b.
 
 di almeno il 30 per cento in un anno.
-
-2 Adegua l’obiettivo di emissione retroattivamente all’inizio dell’anno in cui per la
-
-prima volta le emissioni sono state superiori o inferiori rispetto al percorso di riduzione.
-3 Tiene conto a tal fine dei criteri di cui all’articolo 67 capoverso 3.
-
-93
-94
-
-36
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
@@ -2621,6 +2613,11 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 641.711
 
 O sul CO2
+
+2 Adegua l’obiettivo di emissione retroattivamente all’inizio dell’anno in cui per la
+
+prima volta le emissioni sono state superiori o inferiori rispetto al percorso di riduzione.
+3 Tiene conto a tal fine dei criteri di cui all’articolo 67 capoverso 3.
 
 Art. 74
 
@@ -2674,16 +2671,10 @@ Computo di certificati di riduzione delle emissioni
 basato su provvedimenti di riduzione e alla quale non sono stati rilasciati attestati di
 cui all’articolo 12 può farsi computare all’adempimento dell’impegno di riduzione
 certificati di riduzione delle emissioni nel seguente volume:
-a.
-
 95
 96
 97
 
-per le imprese già soggette negli anni 2008–2012 a un impegno di riduzione:
-l’8 per cento del quintuplo dei diritti di emissione ammessi come media annuale in questo periodo, dedotti i certificati di riduzione delle emissioni
-computati nello stesso periodo che non sono serviti all’impresa per
-l’adempimento dell’impegno di riduzione 2008–2012;
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
 Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
@@ -2692,9 +2683,17 @@ Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 
 37
 
 641.711
-b.
 
 Imposte
+
+a.
+
+per le imprese già soggette negli anni 2008–2012 a un impegno di riduzione:
+l’8 per cento del quintuplo dei diritti di emissione ammessi come media annuale in questo periodo, dedotti i certificati di riduzione delle emissioni
+computati nello stesso periodo che non sono serviti all’impresa per
+l’adempimento dell’impegno di riduzione 2008–2012;
+
+b.
 
 per le imprese e i gas serra rimanenti: il 4,5 per cento delle effettive emissioni di gas serra degli anni 2013–2020.
 
@@ -2735,13 +2734,6 @@ legge sul CO2.101
 caso di pagamento tardivo è addebitato un interesse di mora del 5 per cento l’anno.
 3 Gli importi restituiti di cui al capoverso 1bis sono considerati proventi della tassa
 sul CO2.102
-
-Art. 77
-
-Garanzia della sanzione
-
-Se un’impresa rischia di non raggiungere il suo obiettivo, l’UFAM può chiedere la
-garanzia della sanzione prevista fino a quando tale rischio cessa di esistere.
 98
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -2760,6 +2752,12 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
+Art. 77
+
+Garanzia della sanzione
+
+Se un’impresa rischia di non raggiungere il suo obiettivo, l’UFAM può chiedere la
+garanzia della sanzione prevista fino a quando tale rischio cessa di esistere.
 Art. 78
 
 Obbligo di notifica in caso di cambiamenti nell’impresa
@@ -2826,7 +2824,13 @@ Rendimento globale
 2 Il rendimento globale di una centrale ubicata dove era già in servizio una centrale
 
 deve ammontare ad almeno il 58,5 per cento.
+
+39
+
+641.711
 Art. 82
+
+Imposte
 
 Impianti non considerati centrali
 
@@ -2840,12 +2844,7 @@ b.
 in servizio in un’ubicazione per meno di due anni o per meno di 50 ore
 l’anno;
 
-39
-
-641.711
 c.
-
-Imposte
 
 utilizzato esclusivamente per la ricerca, lo sviluppo e la prova di nuovi prodotti e processi; oppure
 
@@ -2887,15 +2886,6 @@ se egli comprova che l’ente pubblico competente non fa valere in altro modo le
 riduzioni delle emissioni. Le riduzioni delle emissioni riconducibili al versamento di
 fondi ottenuti dai supplementi di cui all’articolo 35 capoverso 1 LEne106 non danno
 luogo al rilascio di attestati.107
-3 Per il computo delle riduzioni delle emissioni conseguite mediante investimenti
-
-secondo il capoverso 1 lettera b, sono determinanti le emissioni medie di CO2 generate dalla produzione di energia elettrica in Svizzera.
-Art. 84
-
-Contratto di compensazione
-
-1 Il contratto di compensazione è concluso tra il gestore della centrale e l’UFAM.
-2 Comprende in particolare:
 
 103
 104
@@ -2917,6 +2907,16 @@ Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 20
 641.711
 
 O sul CO2
+
+3 Per il computo delle riduzioni delle emissioni conseguite mediante investimenti
+
+secondo il capoverso 1 lettera b, sono determinanti le emissioni medie di CO2 generate dalla produzione di energia elettrica in Svizzera.
+Art. 84
+
+Contratto di compensazione
+
+1 Il contratto di compensazione è concluso tra il gestore della centrale e l’UFAM.
+2 Comprende in particolare:
 
 a.
 
@@ -2974,7 +2974,14 @@ cui all’allegato 10.
 esentati dall’imposta sugli oli minerali conformemente all’articolo 17 della legge
 federale del 21 giugno 1996108 sull’imposizione degli oli minerali.
 
+108 RS 641.61
+
+41
+
+641.711
 Art. 87
+
+Imposte
 
 Deroga all’obbligo di compensazione in caso di piccole quantità
 
@@ -2985,15 +2992,7 @@ anni precedenti hanno immesso in consumo quantità di carburanti la cui utilizza
 
 emissioni di CO2, prodotte dall’utilizzazione energetica della quantità di carburante
 immessa in consumo, sono superiori a 1000 tonnellate di CO2.
-
-108 RS 641.61
-
-41
-
-641.711
 Art. 88
-
-Imposte
 
 Raggruppamenti di compensazione
 
@@ -3050,6 +3049,17 @@ la consegna di attestati per le riduzioni delle emissioni conseguite in Svizzera
 2 Le misure di compensazione di cui al capoverso 1 lettera a sono computate in
 
 misura corrispondente alle riduzioni delle emissioni comprovate. Al richiedente
+109
+
+42
+
+Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+
+641.711
+
+O sul CO2
+
 sono rilasciati attestati per le riduzioni delle emissioni riconducibili a prestazioni in
 denaro non rimborsabili di Confederazione, Cantoni o Comuni e volte a promuovere
 le energie rinnovabili, l’efficienza energetica o la protezione del clima unicamente
@@ -3057,20 +3067,6 @@ se egli comprova che l’ente pubblico competente non fa valere in altro modo le
 riduzioni delle emissioni. Le riduzioni delle emissioni riconducibili al versamento di
 fondi ottenuti dai supplementi di cui all’articolo 35 capoverso 1 LEne110 non danno
 luogo al rilascio di attestati.111
-109
-
-Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-110 RS 730.0
-111 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6753).
-
-42
-
-641.711
-
-O sul CO2
-
 Art. 91
 
 Adempimento dell’obbligo di compensazione
@@ -3116,6 +3112,25 @@ e.
 
 la quantità di riduzioni delle emissioni non ancora utilizzate a titolo di compensazione;
 
+110
+111
+
+RS 730.0
+Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6753).
+112 Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
+(RU 2018 5477).
+113 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+114 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
+(RU 2014 3293).
+
+43
+
+641.711
+
+Imposte
+
 f.
 
 indicazioni sui costi per tonnellata di CO2 compensata;
@@ -3131,23 +3146,6 @@ Inadempimento dell’obbligo di compensazione
 1 Se la persona soggetta all’obbligo di compensazione non adempie a tale obbligo
 
 entro il termine stabilito, l’UFAM fissa un termine supplementare adeguato.
-
-112
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
-(RU 2018 5477).
-113 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-114 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
-(RU 2014 3293).
-115 Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
-
-43
-
-641.711
-
-Imposte
-
 2 Se la persona soggetta all’obbligo di compensazione non adempie a tale obbligo
 
 neanche dopo la scadenza di quest’ultimo termine, l’UFAM decide la sanzione di
@@ -3181,6 +3179,7 @@ Aliquota della tassa
 
 1 L’aliquota della tassa è aumentata come segue:
 
+115
 116
 
 44
@@ -3196,7 +3195,17 @@ b.
 a partire dal 1° gennaio 2016:
 1. a 72 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2 derivanti dai combustibili sono state superiori al 76 per cento di quelle
 del 1990,
-2. a 84 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2 derivanti dai combustibili sono state superiori al 78 per cento di quelle
+
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
+RS 641.61
+
+O sul CO2
+
+641.711
+
+2.
+
+a 84 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2 derivanti dai combustibili sono state superiori al 78 per cento di quelle
 del 1990;
 
 c.
@@ -3206,12 +3215,6 @@ a partire dal 1° gennaio 2018:
 del 1990,
 2. a 120 franchi per tonnellata di CO2, se nel 2016 le emissioni di CO2 derivanti dai combustibili sono state superiori al 76 per cento di quelle
 del 1990.
-
-RS 641.61
-
-641.711
-
-O sul CO2
 
 2 La tassa sul CO2 è riscossa applicando la tariffa riportata nell’allegato 11.
 
@@ -3261,7 +3264,21 @@ e gestiscono impianti di cogenerazione
 
 1 Un’impresa che ha preso un impegno di riduzione e gestisce impianti di cogenera-
 
-zione, su richiesta ottiene il rimborso del 60 per cento della tassa sul CO2 sui combustibili impiegati per la produzione di elettricità di cui all’articolo 32a della legge
+zione, su richiesta ottiene il rimborso del 60 per cento della tassa sul CO2 sui com117
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6753).
+118 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6753).
+119 Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+
+45
+
+641.711
+
+Imposte
+
+bustibili impiegati per la produzione di elettricità di cui all’articolo 32a della legge
 sul CO2 se:
 a.
 
@@ -3277,23 +3294,10 @@ c.
 
 ha utilizzato al di fuori dell’impresa l’elettricità supplementare prodotta.
 
-117
+2 Essa ha diritto al rimborso del restante 40 per cento della tassa sul CO2 sui combu-
 
-Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6753).
-118 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6753).
-119 Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-
-45
-
-641.711
-
-Imposte
-
-2 Essa ha diritto al rimborso del restante 40 per cento della tassa sul CO2 sui combustibili impiegati per la produzione di elettricità di cui all’articolo 32a della legge sul
+stibili impiegati per la produzione di elettricità di cui all’articolo 32a della legge sul
 CO2 se:
-
 a.
 
 utilizza questo importo per misure di cui all’articolo 31a capoverso 2 della
@@ -3363,7 +3367,13 @@ Periodicità della restituzione per imprese esentate dalla tassa sul CO2
 
 a.
 
+46
+
 per l’anno precedente;
+
+641.711
+
+O sul CO2
 
 b.
 
@@ -3372,13 +3382,6 @@ per l’esercizio terminato l’anno precedente.
 3 Il diritto alla restituzione si estingue qualora la domanda non sia inoltrata entro il
 
 termine stabilito.
-
-46
-
-641.711
-
-O sul CO2
-
 Art. 98a120
 
 Rimborso per le imprese che gestiscono impianti di cogenerazione e
@@ -3452,14 +3455,6 @@ d.
 
 il rapporto di monitoraggio;
 
-e.
-
-indicazioni sull’evoluzione annuale delle emissioni di CO2 generate dalla
-produzione misurata di elettricità;
-
-f.
-
-l’attestazione del Cantone di ubicazione circa il rispetto dell’ordinanza contro l’inquinamento atmosferico;
 Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
 Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
 RS 730.0
@@ -3469,6 +3464,15 @@ RS 730.0
 641.711
 
 Imposte
+
+e.
+
+indicazioni sull’evoluzione annuale delle emissioni di CO2 generate dalla
+produzione misurata di elettricità;
+
+f.
+
+l’attestazione del Cantone di ubicazione circa il rispetto dell’ordinanza contro l’inquinamento atmosferico;
 
 g.
 
@@ -3524,6 +3528,10 @@ sulle entrate, sulle uscite e sul consumo dei combustibili, nonché sulle scorte
 da quest’ultima.
 3 Deve contenere informazioni riguardanti:
 
+123
+
+48
+
 a.
 
 il tipo di utilizzo a scopo non energetico;
@@ -3532,6 +3540,12 @@ b.
 
 la quantità e il tipo dei combustibili utilizzati a scopo non energetico;
 
+Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
+
+641.711
+
+O sul CO2
+
 c.
 
 l’aliquota applicata per la tassa sul CO2.
@@ -3539,17 +3553,6 @@ l’aliquota applicata per la tassa sul CO2.
 4 L’AFD può chiedere ulteriori informazioni di cui necessita per decidere in merito
 
 alla restituzione della tassa.
-
-123
-
-48
-
-Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6753).
-
-641.711
-
-O sul CO2
-
 Art. 100
 
 Periodicità della restituzione per utilizzo a scopo non energetico
@@ -3594,6 +3597,20 @@ Confederazione accorda ai Cantoni contributi globali secondo l’articolo 34
 capoverso 1 della legge sul CO2 al fine di agevolare l’adozione di misure per la
 riduzione a lungo termine delle emissioni di CO2 degli edifici, compresa la riduzione
 del consumo di energia elettrica nel semestre invernale, se:
+
+124
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
+(RU 2018 5477).
+125 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6753).
+
+49
+
+641.711
+
+Imposte
+
 a.
 
 sono rispettati i requisiti di cui agli articoli 55–60 dell’ordinanza del 1° novembre 2017126 sull’energia (OEn);
@@ -3605,20 +3622,6 @@ le misure, compresa la riduzione del consumo di energia elettrica nel semestre i
 c.
 
 le misure sono attuate dai Cantoni in modo armonizzato.
-
-124
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
-(RU 2018 5477).
-125 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6753).
-126 RS 730.01
-
-49
-
-641.711
-
-Imposte
 
 2 Essa non accorda contributi globali in particolare per misure:
 
@@ -3674,17 +3677,13 @@ Spese di esecuzione
 
 CO2 degli edifici secondo l’articolo 34 capoverso 1 della legge sul CO2 e versate
 sotto forma di contributi globali ai Cantoni, sono utilizzate per indennizzare in modo
-forfettario i costi di esecuzione sostenuti dal Cantone. L’importo forfettario ammonta al 5 per cento dei contributi di promozione da esso accordati e computabili come
-quota federale.
-2 Dalle stesse risorse viene tratto l’indennizzo all’UFE per la comunicazione del
-
-programma, pari al massimo a un milione di franchi all’anno.
-
+forfettario i costi di esecuzione sostenuti dal Cantone. L’importo forfettario ammon126
 127
 128
 
 50
 
+RS 730.01
 RS 730.01
 RS 730.0
 
@@ -3692,6 +3691,11 @@ RS 730.0
 
 O sul CO2
 
+ta al 5 per cento dei contributi di promozione da esso accordati e computabili come
+quota federale.
+2 Dalle stesse risorse viene tratto l’indennizzo all’UFE per la comunicazione del
+
+programma, pari al massimo a un milione di franchi all’anno.
 Art. 109
 
 Comunicazione
@@ -3733,13 +3737,7 @@ Progetti che danno diritto a un contributo
 
 1 Ai progetti finalizzati all’impiego diretto della geotermia per la produzione di
 
-calore (art. 34 cpv. 2 della legge sul CO2) che soddisfano i requisiti di cui all’allegato 12 possono essere concessi contributi per la prospezione e lo sfruttamento di
-serbatoi geotermici.
-2 Gli importi ammontano al massimo al 60 per cento dei costi d’investimento com-
-
-putabili del progetto. Essi sono stabiliti nell’allegato 12.
-
-129
+calore (art. 34 cpv. 2 della legge sul CO2) che soddisfano i requisiti di cui all’alle129
 130
 131
 132
@@ -3753,9 +3751,15 @@ Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 20
 51
 
 641.711
-Art. 113133
 
 Imposte
+
+gato 12 possono essere concessi contributi per la prospezione e lo sfruttamento di
+serbatoi geotermici.
+2 Gli importi ammontano al massimo al 60 per cento dei costi d’investimento com-
+
+putabili del progetto. Essi sono stabiliti nell’allegato 12.
+Art. 113133
 
 Domanda
 
@@ -3799,14 +3803,7 @@ a posteriori che i contributi non sarebbero stati necessari.
 2 Qualora il progetto sia utilizzato per altri scopi conseguendo in tal modo un utile,
 
 l’UFE può richiedere la restituzione parziale o totale dei contributi versati.
-3 Prima di un utilizzo per altri scopi o di un’alienazione l’UFE deve essere informato
-
-in merito a:
-a.
-
 133
-
-tipo di utilizzazione previsto;
 
 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6753).
@@ -3819,6 +3816,13 @@ Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 20
 641.711
 
 O sul CO2
+
+3 Prima di un utilizzo per altri scopi o di un’alienazione l’UFE deve essere informato
+in merito a:
+
+a.
+
+tipo di utilizzazione previsto;
 
 b.
 
@@ -3887,19 +3891,18 @@ cui all’articolo 114.
 3 L’UFAM può chiedere ulteriori informazioni di cui necessita per valutare la do-
 
 manda.
-4 In casi motivati può esigere garanzie per garantire la fideiussione.138
 
 137 RS 952.0
-138
-
-Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 
 53
 
 641.711
-Art. 116
 
 Imposte
+
+4 In casi motivati può esigere garanzie per garantire la fideiussione.138
+
+Art. 116
 
 Obbligo di notifica e rendicontazione
 
@@ -3947,12 +3950,8 @@ all’articolo 116.
 
 calcolato in funzione delle spese; ammonta annualmente al massimo allo 0,9 per
 cento dell’importo della fideiussione per anno.
-Art. 118
 
-Finanziamento
-
-1 I mezzi finanziari destinati al fondo per le tecnologie sono integrati nel preventivo.
-
+138
 139
 140
 141
@@ -3961,6 +3960,7 @@ Finanziamento
 
 54
 
+Introdotto dal n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
 (RU 2014 3293).
 Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014
@@ -3975,6 +3975,11 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2
 
 O sul CO2
 
+Art. 118
+
+Finanziamento
+
+1 I mezzi finanziari destinati al fondo per le tecnologie sono integrati nel preventivo.
 2 L’Assemblea federale decide i crediti d’impegno affinché siano concesse fideius-
 
 sioni.
@@ -4026,11 +4031,6 @@ b.
 
 sono domiciliate o dimorano abitualmente in Svizzera.
 
-4 Alle persone assicurate soltanto temporaneamente presso un assicuratore durante
-
-l’anno di riscossione, gli importi sono distribuiti proporzionalmente a questo lasso di
-tempo.
-
 144
 
 Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018
@@ -4046,6 +4046,10 @@ Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 20
 
 Imposte
 
+4 Alle persone assicurate soltanto temporaneamente presso un assicuratore durante
+
+l’anno di riscossione, gli importi sono distribuiti proporzionalmente a questo lasso di
+tempo.
 5 Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno
 
 di riscossione.
@@ -4100,7 +4104,6 @@ Quota spettante all’economia
 
 te all’economia) comprende la quota dei proventi annui stimati spettante all’economia per l’anno di riscossione e la differenza rispetto alla quota stimata due anni
 prima nonché le risorse secondo l’articolo 34 capoverso 4 della legge sul CO2 non
-
 148 RS 814.018
 
 56
@@ -4999,7 +5002,7 @@ costruzioni nuove: edifici creati al momento dell’allacciamento alla rete di
 riscaldamento a distanza e che non sono utilizzatori esistenti.
 
 Introdotto dal n. II cpv. 1 dell’O del 21 set. 2018, in vigore dal 1° nov. 2018
-(RU 2018 5477).
+(RU 2018 3477). Correzione del 19 feb. 2019 (RU 2019 683).
 
 69
 
@@ -5171,7 +5174,7 @@ FEelettricità
 3.5
 
 Fattore di emissione dell’olio da riscaldamento =
-2,65 tCO2eq/1MWh.
+0,265 tCO2eq/MWh.
 
 Fattore di emissione dell’elettricità = 29,8 * 10-6 tCO2eq/kWh.
 
@@ -5316,7 +5319,7 @@ secondo l’allegato 10. Per la conversione dell’unità tCO2eq/MJ in
 tCO2eq/MWh deve essere applicato il fattore 0,0036 TJ.
 
 FE1olio da riscald. Fattore di emissione dell’olio da riscaldamento =
-2,65 tCO2eq/MWh.
+0,265 tCO2eq/MWh.
 FEelettricità
 
 4.2
