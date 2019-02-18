@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20190201-de-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20190219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20190219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ an Strassenfahrzeuge
 741.41
 
 (VTS)
-vom 19. Juni 1995 (Stand am 1. Februar 2019)
+vom 19. Juni 1995 (Stand am 19. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 9 Absätze 1bis, 2 und 3, 13 Absätze 2 und 4, 18 Absatz 2,
@@ -1297,7 +1297,7 @@ f.113 «Schlittenanhänger» sind Anhänger mit einer Höchstgeschwindigkeit bis
 20 km/h, die teilweise oder ganz auf Kufen laufen.
 4 Hydraulisch einstellbare Deichseln mit Gelenk, die eine vertikale Stützlast auf das
 
-Zugfahrzeug übertagen, gelten als Starrdeichseln.114
+Zugfahrzeug übertragen, gelten als Starrdeichseln.114
 Art. 21115
 
 Klasseneinteilung von Anhängern nach EU-Recht
@@ -2866,7 +2866,7 @@ die Angaben der entsprechenden EU-Richtlinie enthalten.252
 2 Bei Fahrzeugen, die mittels EU-Mehrstufen-Typengenehmigungsverfahren zuge-
 
 lassen werden, müssen zusätzliche, der Anzahl der Fertigungsstufen entsprechende
-Schilder vorhanden sein. Auf diesen müssen der Name des Umbauers, die neue EGTypengenehmigungsnummer, die Genehmigungsstufe sowie die gegenüber dem
+Schilder vorhanden sein. Auf diesen müssen der Name des Umbauers, die neue EUTypengenehmigungsnummer, die Genehmigungsstufe sowie die gegenüber dem
 Grundschild geänderten Angaben angebracht sein.
 3 An
 
@@ -3293,7 +3293,7 @@ Nr. 134/2014;
 
 f.
 
-UNECE-Reglement Nr. 41; oder
+UNECE-Reglement Nr. 41;
 
 g.
 
@@ -6368,7 +6368,6 @@ Art. 118a497
 
 Land- und forstwirtschaftliche Traktoren mit
 einer Höchstgeschwindigkeit bis 40 km/h498
-(Art. 161 Abs. 1bis)
 
 1 Für land- und forstwirtschaftliche Traktoren mit einer Höchstgeschwindigkeit von
 
@@ -16526,24 +16525,15 @@ je 25
 
 * Sind Schluss- und Bremslichter gleicher Farbe in einer Vorrichtung vereinigt, so
 muss die Lichtstärke des Brems-lichtes fünfmal grösser sein als diejenige des
+Schlusslichtes.
 
 249
 
 741.41
 
-Strassenverkehr
-
-Art der Vorrichtung
-
-Lichtstärke in Candela (cd)
-in der optischen Achse
-mindestens
-
-höchstens
-
-Schlusslichtes.
-
 44
+
+Strassenverkehr
 
 Rückstrahler
 Die Rückstrahlwerte von roten Rückstrahlern müssen mindestens den in der
