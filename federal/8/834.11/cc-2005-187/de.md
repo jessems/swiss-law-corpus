@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-de-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2019)
+vom 24. November 2004 (Stand am 19. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -927,7 +927,7 @@ zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, den
 23
 
 Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 bis zum
-31. Dez. 2020 (AS 2018 3539).
+31. Dez. 2020 (AS 2018 3539). Berichtigung vom 19. Febr. 2019 (AS 2019 691).
 SR 836.1
 
 13
