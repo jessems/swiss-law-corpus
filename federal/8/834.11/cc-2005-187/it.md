@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-it-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2019)
+del 24 novembre 2004 (Stato 19 febbraio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -948,7 +948,7 @@ tori salariati.
 24
 
 Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 con effetto
-sino al 31 dic. 2020 (RU 2018 3539).
+sino al 31 dic. 2020 (RU 2018 3539). Correzione del 19 feb. 2019 (RU 2019 691).
 RS 836.1
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
