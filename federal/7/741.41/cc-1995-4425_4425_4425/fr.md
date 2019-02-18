@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20190201-fr-pdf-a.pdf"
+version: "2019-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20190219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20190219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les véhicules routiers
 741.41
 
 (OETV)
-du 19 juin 1995 (Etat le 1er février 2019)
+du 19 juin 1995 (Etat le 19 février 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1bis, 2 et 3, 13, al. 2 et 4, 18, al. 2, 20, 25, 30, al. 1 et 4, 41, al. 2bis
@@ -1020,8 +1020,9 @@ les voitures automobiles équipées d’engins de travail qui transportent sur d
 courtes distances des matériaux qu’ils chargent ou déchargent en roulant lors
 de l’entretien des routes;
 
-d.87 les voitures automobiles des services du feu et de la protection qui transportent exclusivement des personnes ou du matériel appartenant à l’organisation
-concernée.
+d.87 les voitures automobiles des services du feu et de la protection civile qui
+transportent exclusivement des personnes ou du matériel appartenant à
+l’organisation concernée.
 3 On distingue les genres de voitures automobiles de travail suivants:
 
 a.
@@ -1032,7 +1033,7 @@ les «machines de travail» sont des voitures automobiles de travail dont la
 vitesse maximale dépasse 30 km/h, par construction (tolérance: 10 %);
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019
-(RO 2019 253).
+(RO 2019 253). Erratum du 19 fév. 2019 (RO 2019 685).
 
 13
 
