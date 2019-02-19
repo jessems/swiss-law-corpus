@@ -4,23 +4,23 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Zollabkommen vom 2. Dezember 1972 über Behälter von 1972 (mit Anlagen und Unterzeichnungsprotokoll)"
 lang: "de"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20160122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20160122-de-pdf-a.pdf"
+version: "2019-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20190220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20190220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.631.250.112
 
 Zollabkommen
 über Behälter von 1972
 Abgeschlossen in Genf am 2. Dezember 1972
-Von der Bundesversammlung genehmigt am 17. März 19762
+Von der Bundesversammlung genehmigt am 17. März 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Oktober 1976
 In Kraft getreten für die Schweiz am 12. April 1977
 
-(Stand am 22. Januar 2016)
+(Stand am 20. Februar 2019)
 
 Präambel
 Die Vertragsparteien,
@@ -54,9 +54,6 @@ oder mehrere Verkehrsträger ohne Umladung des Inhalts zu erleichtern;
 
 AS 1977 647; BBl 1975 II 813
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 1977 645
 
 1
@@ -70,7 +67,7 @@ der Umladung von einem Verkehrsträger auf einen anderen;
 v) so gebaut ist, dass es leicht beladen und entladen werden kann, und
 vi) einen Rauminhalt von mindestens einem Kubikmeter hat.
 Der Begriff «Behälter» schliesst das Zubehör und die Ausrüstung des Behälters je nach seiner Art ein, sofern Zubehör und Ausrüstung mit dem Behälter
-zusammen befördert werden. Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder Ersatzteile noch Umschliessungen ein. Abnehmbare Karosserien gelten als Behälter.3
+zusammen befördert werden. Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder Ersatzteile noch Umschliessungen ein. Abnehmbare Karosserien gelten als Behälter.2
 d)
 
 «Binnenverkehr» die Beförderung von Waren, die innerhalb des Hoheitsgebietes eines Staates eingeladen werden, um auch innerhalb des Hoheitsgebietes dieses Staates wieder ausgeladen zu werden.
@@ -100,7 +97,7 @@ Art. 4
 1. Die zur vorübergehenden Einfuhr zugelassenen Behälter sind innerhalb von drei
 Monaten nach der Einfuhr wieder auszuführen. Die zuständigen Zollbehörden können diese Frist jedoch verlängern.
 
-3
+2
 
 2
 
@@ -301,7 +298,7 @@ Art. 20
 
 Ausserkraftsetzung des Zollabkommens über Behälter (1956)
 
-1. Dieses Abkommen setzt mit seinem Inkrafttreten das am 18. Mai 19564 in Genf
+1. Dieses Abkommen setzt mit seinem Inkrafttreten das am 18. Mai 19563 in Genf
 zur Unterzeichnung aufgelegte Zollabkommen über Behälter ausser Kraft und tritt in
 den Beziehungen zwischen den Vertragsparteien an dessen Stelle.
 2. Ungeachtet des Artikels 12 Absätze 1, 2 und 4 werden die Behälter, die nach dem
@@ -319,7 +316,7 @@ seiner Anlagen
 1. Jede Vertragspartei kann eine oder mehrere Änderungen dieses Abkommens vorschlagen. Der Wortlaut jedes Änderungsvorschlags wird dem Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens übermittelt, der ihn an alle Vertragsparteien weiterleitet und die in Artikel 18 bezeichneten Staaten, die keine Vertragsparteien sind, davon unterrichtet. Der Rat für die Zusammenarbeit auf dem Gebiete des
 Zollwesens beruft ferner einen Verwaltungsausschuss nach der Geschäftsordnung
 der Anlage 7 ein.
-4
+3
 
 SR 0.631.250.111
 
@@ -493,7 +490,7 @@ Geschehen in Genf am zweiten Dezember neunzehnhundertzweiundsiebzig.
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 22. Januar 20165
+Geltungsbereich am 20. Februar 20194
 Vertragsstaaten
 
 Ratifikation
@@ -523,6 +520,7 @@ Libanon
 Liberia
 Litauen
 Marokko
+Moldau
 Montenegro
 Neuseeland*
 Österreich
@@ -574,6 +572,8 @@ Türkei*
 2002 B
 14. August
 1990 B
+11. Oktober
+2016 B
 23. Oktober
 2006
 20. Dezember 1974 B
@@ -641,6 +641,8 @@ Türkei*
 27. September 2002
 14. Februar
 1991
+11. April
+2017
 3. Juni
 2006
 6. Dezember 1975
@@ -666,13 +668,13 @@ Türkei*
 13. Januar
 1995
 
-5
+4
 
 12
 
 AS 1977 647, 1982 2090, 1985 748, 1987 1022, 1990 1528, 2004 3909, 2007 1907,
-2010 3987 und 2016 425. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2010 3987, 2016 425, 2019 841. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.631.250.112
 
@@ -708,9 +710,7 @@ Vereinigte Staaten
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
 Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a
-
-Bis zum 30. Juni 1997 war das Abkommen auf Basis der Gebietserweiterung des Vereinigten Königreichs auch auf Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Abkommen seit dem 1. Juli 1997 auch in der
+a Bis zum 30. Juni 1997 war das Abkommen auf Basis der Gebietserweiterung des Vereinigten Königreichs auch auf Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Abkommen seit dem 1. Juli 1997 auch in der
 SAR Hongkong anwendbar.
 
 Vorbehalte und Erklärungen
@@ -718,9 +718,9 @@ Schweiz
 a) Die Schweiz lässt die vorübergehende Einfuhr von Behältern nach dem in Artikel 6 des Abkommens bestimmten Verfahren zu;
 b) Im Binnenverkehr ist die Verwendung der zu vorübergehender Einfuhr zugelassenen Behälter, wie sie Artikel 9 des Abkommens vorsieht, unter den zwei in Anlage 3 aufgeführten Bedingungen gestattet;
 c) Das Abkommen erstreckt sich auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag6 mit der Schweiz verbunden ist.
+durch einen Zollanschlussvertrag5 mit der Schweiz verbunden ist.
 
-6
+5
 
 SR 0.631.112.514
 
@@ -730,7 +730,7 @@ SR 0.631.112.514
 
 Zollordnung im Allgemeinen
 
-Anlage 17
+Anlage 16
 
 Vorschriften über die Kennzeichnung der Behälter
 1. Die Behälter müssen gemäss internationaler Norm ISO 6346 an einer geeigneten,
@@ -748,7 +748,7 @@ Das Eigengewicht des Behälters einschliesslich der fest angebrachten Ausrüstun
 2. Die zur Beförderung unter Zollverschluss zugelassenen Behälter müssen ausserdem die folgenden Angaben tragen, die nach Anlage 5 auch auf der Zulassungstafel
 anzubringen sind:
 
-7
+6
 
 14
 
@@ -816,7 +816,7 @@ der Behälter wird vor seiner Wiederausfuhr nur ein einziges Mal im Binnenverkeh
 Behälter. Zollabkommen von 1972
 
 0.631.250.112
-Anlage 48
+Anlage 47
 
 Vorschriften über die technischen Bedingungen für Behälter,
 die zur internationalen Beförderung unter Zollverschluss
@@ -853,7 +853,7 @@ Bauart der Behälter
 1. Damit die Behälter den Erfordernissen des vorstehenden Artikels 1 entsprechen,
 gilt folgendes:
 
-8
+7
 
 a)
 
@@ -1327,13 +1327,13 @@ a)
 
 die Wörter «Agréé pour le transport sous scellement douanier» oder «Approved for transport under Customs seal»;
 
-b)9 die Bezeichnung des Landes, in dem der Behälter zugelassen worden ist, entweder ausgeschrieben oder mit dem in der internationalen Norm ISO 3166
+b)8 die Bezeichnung des Landes, in dem der Behälter zugelassen worden ist, entweder ausgeschrieben oder mit dem in der internationalen Norm ISO 3166
 vorgesehenen Nationalitätszeichen ISO alpha-2 oder durch das im internationalen Kraftfahrzeugverkehr verwendete Nationalitätszeichen, sowie die
 Nummer (Ziffer, Buchstaben usw.) der Zulassungsbescheinigung und das
 Zulassungsjahr (z.B. «NL/26/73» für Niederlande, Zulassungsbescheinigung
 Nr. 26 von 1973);
 
-9
+8
 
 34
 
@@ -1445,9 +1445,9 @@ Behälter. Zollabkommen von 1972
 0.631.250.112
 Anhang 2 der Anlage 5
 
-Muster II10
+Muster II9
 
-10
+9
 
 In der SR nicht veröffentlicht. Siehe AS 1977 647.
 
@@ -1459,9 +1459,9 @@ Zollordnung im Allgemeinen
 
 Anhang 3 der Anlage 5
 
-Muster III11
+Muster III10
 
-11
+10
 
 40
 
@@ -1522,8 +1522,8 @@ c)
 
 Trennwände, Paletten, Regale, Gestelle, Haken und ähnliche Vorrichtungen zur Warenunterbringung.
 
-Buchstabe c) – Abnehmbare Karosserien12
-0.1.c)-213
+Buchstabe c) – Abnehmbare Karosserien11
+0.1.c)-212
 
 1.
 
@@ -1534,7 +1534,7 @@ diesen Zweck hergerichtet sind. Diese Begriffsumschreibung gilt auch
 für Wechselbehälter, die als besondere Transportbehältnisse für den
 kombinierten Verkehr Schiene-Strasse hergerichtet sind.
 
-Anlage 114
+Anlage 113
 
 1.1
 
@@ -1548,9 +1548,9 @@ die nachstehenden Bedingungen erfüllt sein:
 
 1.1-2
 
+11
 12
 13
-14
 
 42
 
@@ -1600,18 +1600,18 @@ c)
 
 d)
 
+14
 15
 16
-17
 
 Sind Verbindungen (Nieten, Schrauben, Bolzen, Mutterschrauben usw.)
 verwendet, so müssen sie in ausreichender Zahl von aussen angebracht
 sein, ins Innere durchgehen und dort gut gesichert sein (z.B. vernietet,
-verschweisst, mit Schliessring versehen oder verschraubt und die Muttern vernietet oder verschweisst).15 Dagegen dürfen herkömmliche Nieten (d.h. Nieten, bei deren Anbringung beide Seiten der verbundenen
+verschweisst, mit Schliessring versehen oder verschraubt und die Muttern vernietet oder verschweisst).14 Dagegen dürfen herkömmliche Nieten (d.h. Nieten, bei deren Anbringung beide Seiten der verbundenen
 Teile zugänglich sein müssen) auch von innen angebracht sein. Dessen
 ungeachtet kann der Boden des Behälters durch Gewindeschneidschrauben oder mittels Treibladungen oder Druckluft eingeschlossene
 Nieten oder Bolzen, die von innen angebracht sind und im rechten
-Winkel durch den Boden und die darunterliegenden Querträger aus Metall hindurchgehen, befestigt sein, sofern bei einigen – Gewindeschneideschrauben ausgenommen – das Ende mit der Aussenseite des Querträgers planeben abschliesst oder mit ihm verschweisst ist.16
+Winkel durch den Boden und die darunterliegenden Querträger aus Metall hindurchgehen, befestigt sein, sofern bei einigen – Gewindeschneideschrauben ausgenommen – das Ende mit der Aussenseite des Querträgers planeben abschliesst oder mit ihm verschweisst ist.15
 Die zuständige Behörde bestimmt, welche und wieviele Verbindungsteile den Erfordernissen nach Buchstabe a) dieser Erläuterung
 entsprechen müssen, wobei sie sich davon zu überzeugen hat, dass die
 verbundenen Teile nicht verschoben werden können, ohne sichtbare
@@ -1622,7 +1622,7 @@ Seiten der verbundenen Teile zugänglich sind, sind nach Buchstabe a)
 dieser Erläuterung nicht zulässig. Hiezu gehören insbesondere Sprengund Blindnieten und dergleichen.
 Blindnieten können jedoch nur angewendet werden, wenn eine genügende Anzahl anderer Verschlussvorrichtungen, die in der Erläuterung
 4.2.1.a)–1 a) der Anlage 6 dieses Abkommens beschrieben sind, für die
-wesentlichen Verbindungsteile verwendet werden.17
+wesentlichen Verbindungsteile verwendet werden.16
 Die vorstehend beschriebenen Zusammenbaumethoden gelten für Spezialbehälter, z.B. Isolierbehälter, Kühlbehälter und Tankbehälter, soweit
 sie mit den technischen Erfordernissen, die sich aus der Zweckbestimmung dieser Behälter ergeben, nicht unvereinbar sind. Können die Bestandteile aus technischen Gründen nicht nach der unter Buchstabe a)
 beschriebenen Methode verbunden werden, so können sie mit den unter
@@ -1649,12 +1649,12 @@ a)
 
 b)
 
+17
 18
 19
 20
 21
 22
-23
 
 44
 
@@ -1662,23 +1662,23 @@ Die Vorrichtung, die die Anbringung eines Zollverschlusses ermöglicht,
 muss
 i) angeschweisst oder mit mindestens zwei unter Buchstabe 01023a)
 der Erläuterungen 4.2.1. a)-1 beschriebenen Verbindungsteilen befestigt sein oder
-ii)18 so beschaffen sein, dass sie, nachdem der Behälter geschlossen
+ii)17 so beschaffen sein, dass sie, nachdem der Behälter geschlossen
 und mit einem Zollverschluss versehen worden ist, nicht entfernt
 werden kann, ohne sichtbare Spuren zu hinterlassen. Sie muss ferner
-iii)19 Öffnungen von mindestens 11 mm Durchmesser oder Schlitze
+iii)18 Öffnungen von mindestens 11 mm Durchmesser oder Schlitze
 von mindestens 11 mm Länge und 3 mm Breite besitzen und
-iv)20 bei jeder Art Zollverschluss, der verwendet wird, gleichermassen
+iv)19 bei jeder Art Zollverschluss, der verwendet wird, gleichermassen
 sicher sein.
-Scharniere, Türbänder, Angeln und andere Vorrichtungen zum Anschlagen von Türen usw. müssen nach den Vorschriften des Buchstabens a) Ziffern i und ii dieser Erläuterungen angebracht sein.21 Ausserdem müssen die Beschlagteile (z. B. Platten, Stifte, Angeln), falls sie
+Scharniere, Türbänder, Angeln und andere Vorrichtungen zum Anschlagen von Türen usw. müssen nach den Vorschriften des Buchstabens a) Ziffern i und ii dieser Erläuterungen angebracht sein.20 Ausserdem müssen die Beschlagteile (z. B. Platten, Stifte, Angeln), falls sie
 zur Sicherung des Behälters erforderlich sind (siehe Zeichnung 7 dieser
 Anlage), so gesichert sein, dass sie, nachdem der Behälter geschlossen
 und mit einem Zollverschluss versehen worden ist, nicht entfernt oder
-ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen.22 Ist
+ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen.21 Ist
 dagegen die Anschlagvorrichtung von aussen nicht zugänglich, so genügt es, wenn z. B. die Tür, nachdem sie geschlossen und mit einem
 Zollverschluss versehen worden ist, von der Vorrichtung nicht gelöst
 werden kann, ohne sichtbare Spuren zu hinterlassen. Besitzt eine Tür
 oder eine Abschliesseinrichtung mehr als zwei Angeln, so müssen nur
-die beiden Angeln, die den Türenden am nächsten sind, nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung befestigt sein.23
+die beiden Angeln, die den Türenden am nächsten sind, nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung befestigt sein.22
 
 Geänderte Fassung, vom BR angenommen am 4. März 1985, in Kraft seit 18. Sept. 1985
 (AS 1985 1088).
@@ -1697,7 +1697,7 @@ Behälter. Zollabkommen von 1972
 
 0.631.250.112
 
-c)24 Bei wärmeisolierenden Behältern können ausnahmsweise das Zollverschlusssystem, die Scharniere und die anderen Teile, deren Entfernung den Zugang zum Inneren des Behälters oder zu etwaigen Verstecken gestatten würde, an den Türen des Behälters mit nachstehenden
+c)23 Bei wärmeisolierenden Behältern können ausnahmsweise das Zollverschlusssystem, die Scharniere und die anderen Teile, deren Entfernung den Zugang zum Inneren des Behälters oder zu etwaigen Verstecken gestatten würde, an den Türen des Behälters mit nachstehenden
 Einrichtungen befestigt sein:
 i) mit Bolzen oder Schrauben, die von aussen angebracht werden,
 aber sonst den Bedingungen des Buchstabens a) der Erläuterung
@@ -1714,19 +1714,19 @@ Tür und der Isoliermasse befestigten Vorrichtung angebracht werden; und der Kop
 und die Vorrichtungen nicht entfernt werden können, ohne sichtbare Spuren zu hinterlassen (siehe Zeichnung 8 dieser Anlage).
 Der Ausdruck «wärmeisolierter Behälter» umfasst Behälter mit
 Kühl- oder Wärmeanlage.
-d)25 Behälter mit zahlreichen Verschlüssen wie Ventilen, Hähnen,
+d)24 Behälter mit zahlreichen Verschlüssen wie Ventilen, Hähnen,
 Mannlochdeckeln, Flanschen usw. müssen so beschaffen sein, dass
 die Zahl der erforderlichen Zollverschlüsse möglichst gering ist.
 Zu diesem Zweck müssen benachbarte Verschlüsse an eine gemeinsame Vorrichtung angeschlossen sein, für die ein einziger
 Zollverschluss genügt, oder mit einer Abdeckung versehen sein,
 die dem gleichen Zweck dient.
-e)26 Behälter mit Schiebedach müssen so gebaut sein, dass die Zahl der
+e)25 Behälter mit Schiebedach müssen so gebaut sein, dass die Zahl der
 erforderlichen Zollverschlüsse möglichst gering ist.
 
-24
+23
 
+24
 25
-26
 
 Eingefügt durch die vom BR am 11. Aug. 1982 angenommene Änderung, geänderte
 Fassung, vom BR angenommen am 13. März 1995, in Kraft seit 10. Juni 1995
@@ -1743,33 +1743,32 @@ Zollordnung im Allgemeinen
 Absatz 1 Buchstabe c) – Lüftungsöffnungen
 4.2.1.c)-1
 a) Ihre grösste Weite darf grundsätzlich 400 mm nicht überschreiten.
-b)27 Öffnungen, die einen unmittelbaren Zugang zum Inneren des Behälters
+b)26 Öffnungen, die einen unmittelbaren Zugang zum Inneren des Behälters
 gestatten, müssen
 i) mit Drahtgeflecht oder durchlochten Blechen (grösste Weite der
-Maschen oder Löcher 3 mm) versperrt und durch ein geschweisstes Metallgitter (grösste Weite der Maschen 10 mm) geschützt
-oder
+Maschen oder Löcher 3 mm) versperrt und durch ein geschweisstes Metallgitter (grösste Weite der Maschen 10 mm) geschützt oder
 ii) mit ausreichend starkem, durchlochtem Blech (grösste Weite der
 Löcher 3 mm; Stärke des Blechs mindestens 1 mm) versperrt sein.
-c)28 Öffnungen, die keinen unmittelbaren Zugang zum Inneren des Behälters gestatten (z. B. bei Verwendung von Lüftungskanälen, die aus gebogenen Rohren bestehen oder Sperreinrichtungen besitzen), müssen
+c)27 Öffnungen, die keinen unmittelbaren Zugang zum Inneren des Behälters gestatten (z. B. bei Verwendung von Lüftungskanälen, die aus gebogenen Rohren bestehen oder Sperreinrichtungen besitzen), müssen
 mit Vorrichtungen nach Buchstabe b) versehen sein, wobei aber die
 Loch- oder Maschenweite 10 mm (bei Drahtgeflecht oder Blech) bzw.
 20 mm (bei Metallgitter) betragen darf.
 d) Wenn die Öffnungen in Schutzdecken angebracht sind, werden grundsätzlich die Vorrichtungen nach Buchstabe b) dieser Erläuterung verlangt. Doch sind Sperrvorrichtungen in Form eines an der Aussenseite
 angebrachten durchlochten Blechs und eines an der Innenseite angebrachten Geflechts aus Draht oder anderem Material gestattet.
-e)29 Gleichartige Vorrichtungen aus anderem Material als Metall sind zulässig, wenn die Loch- oder Maschenweite den festgesetzten Massen entspricht und das verwendete Material genügend widerstandsfähig ist,
+e)28 Gleichartige Vorrichtungen aus anderem Material als Metall sind zulässig, wenn die Loch- oder Maschenweite den festgesetzten Massen entspricht und das verwendete Material genügend widerstandsfähig ist,
 damit die Löcher bzw. Maschen ohne sichtbaren Schaden nicht wesentlich vergrössert werden können. Ferner darf die Lüftungsvorrichtung
 nicht ersetzt werden können, wenn nur von einer Seite der Schutzdecke
 aus Zugang besteht.
-f)30 die Lüftungsöffnung kann mit einer Schutzvorrichtung versehen sein.
+f)29 die Lüftungsöffnung kann mit einer Schutzvorrichtung versehen sein.
 Diese Vorrichtung muss an der Schutzdecke in der Weise befestigt sein,
 dass der Zollkontrolle die Öffnung möglich ist. Die Schutzvorrichtung
 muss an der Schutzdecke im Abstand von mindestens 5 cm von der vor
 der Lüftungsöffnung angebrachten Sperre befestigt sein.
 
+26
 27
 28
 29
-30
 
 46
 
@@ -1816,12 +1815,12 @@ Bei der Herstellung der Schutzdecke ist jede Anordnung der einzelnen
 Stücke zulässig, die eine ausreichende Sicherheit gewährleistet, sofern
 die Stücke nach den Vorschriften des Artikels 4 der Anlage 4 zusammengesetzt sind.
 
-Absatz 6 Buchstabe a) – Behälter mit Schutzdecken und Gleitringen31
+Absatz 6 Buchstabe a) – Behälter mit Schutzdecken und Gleitringen30
 4.4.6.a)-1
 
 Die Zeichnungen 1-3 dieser Anlage zeigen Beispiele von Vorrichtungen, die zur Befestigung der Schutzdecke am Behälter und um die Eckpfosten des Behälters herum für Zollzwecke annehmbar sind.
 
-4.4.6.a)-232
+4.4.6.a)-231
 
 Befestigungsringe aus Metall, die über die an den Behältern angebrachten Metallstangen gleiten, sind für die Zwecke diese Absatzes zulässig
 (siehe Zeichnung 5 dieser Anlage), sofern
@@ -1830,8 +1829,8 @@ befestigt sind, und zwar so, dass sie nicht entfernt und wieder angebracht werde
 b) die Ringe aus einer Doppelschleife bestehen oder mit einem Mittelsteg versehen und in einem Stück ohne Schweissung hergestellt
 sind;
 
+30
 31
-32
 
 Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März 1983
 (AS 1983 336).
@@ -1850,8 +1849,8 @@ die Schutzdecke am Behälter in einer Weise befestigt ist, die genau
 der in Artikel 1 Buchstabe a) der Anlage 4 festgelegten Bedingung
 entspricht.
 
-Absatz 6a)i)33 – Behälter mit Schutzdecken mit drehbaren Befestigungsringen
-4.4.6.a)-334
+Absatz 6a)i)32 – Behälter mit Schutzdecken mit drehbaren Befestigungsringen
+4.4.6.a)-333
 
 Befestigungsringe aus Metall, die einzeln in einem am Behälter befestigten Metallbügel drehbar sind, sind für die Zwecke dieses Absatzes
 zulässig (siehe Zeichnung 6 im Anhang), sofern
@@ -1859,8 +1858,8 @@ a) jeder Bügel in der Weise am Behälter befestigt ist, dass er nicht
 entfernt und wieder angebracht werden kann, ohne sichtbare Spuren zu hinterlassen;
 b) die Druckfeder jedes Bügels vollständig mit einer glockenförmigen Abdeckkappe aus Metall abgedeckt ist.
 
-Absatz 6 Buchstabe b)35 – Bleibend befestigte Schutzdecken
-4.4.6.b)-136
+Absatz 6 Buchstabe b)34 – Bleibend befestigte Schutzdecken
+4.4.6.b)-135
 
 Ist ein Rand oder sind mehrere Ränder der Schutzdecke auf Dauer am
 Behälter selbst befestigt, so muss die Schutzdecke mit einem Band oder
@@ -1868,16 +1867,16 @@ Bändern aus Metall oder einem anderen geeigneten Material gehalten
 werden, wobei das Band durch Verbindungsteile, die den Bedingungen
 des Buchstabens a) der Erläuterung 4.2.1a)-1 entsprechen, mit dem Behälter selbst verbunden ist.
 
-Absatz 837 – Zwischenraum zwischen den Ringen und zwischen den Ösen
-4.4.8-138
+Absatz 836 – Zwischenraum zwischen den Ringen und zwischen den Ösen
+4.4.8-137
 
+32
 33
 34
 35
 36
-37
 
-38
+37
 
 48
 
@@ -1906,15 +1905,15 @@ Behälter. Zollabkommen von 1972
 
 0.631.250.112
 
-Absatz 939 – Befestigungsseile mit Textilseele
-4.4.9-140
+Absatz 938 – Befestigungsseile mit Textilseele
+4.4.9-139
 
 Zulässig sind auch die Seile mit einer Textilseele, die von mindestens
-vier Litzen41 aus Stahldraht so umwunden ist, dass die Seele vollständig
+vier Litzen40 aus Stahldraht so umwunden ist, dass die Seele vollständig
 bedeckt ist, sofern der Durchmesser des Seils (ohne einen etwa vorhandenen durchsichtigen Kunststoffüberzug) mindestens 3 mm beträgt.
 
-Absatz 11 Buchstabe a)i)42 – Spannüberfall bei Schutzdecken
-4.4.11.a)-143 Bei vielen Behältern hat die Schutzdecke an der Aussenseite einen
+Absatz 11 Buchstabe a)i)41 – Spannüberfall bei Schutzdecken
+4.4.11.a)-142 Bei vielen Behältern hat die Schutzdecke an der Aussenseite einen
 horizontalen Überfall mit Ösen, der sich entlang der Seitenwand des
 Behälters erstreckt. Dieser Überfall, der als Spannüberfall bezeichnet
 wird, ermöglicht es, die Schutzdecke mit Seilen oder ähnlichen Vorrichtungen zu spannen.
@@ -1929,15 +1928,16 @@ der Schutzdecke befestigt werden, und zwar in Abständen, die ein
 zufriedenstellendes Spannen der Schutzdecke gewährleisten.
 In gewissen Fällen lässt sich die Verwendung von Spannüberfällen
 bei Schutzdecken auch ganz vermeiden.
-Absatz 11 Buchstabe a)iii)44 – Schutzdecken-Riemen
-4.4.11.a)245 Für die Herstellung der Riemen werden folgende Stoffe als geeignet
+Absatz 11 Buchstabe a)iii)43 – Schutzdecken-Riemen
+4.4.11.a)244 Für die Herstellung der Riemen werden folgende Stoffe als geeignet
 angesehen:
 a) Leder,
-b)46 nichtdehnbare Spinnstoffwaren, einschliesslich kunststoff- oder
+b)45 nichtdehnbare Spinnstoffwaren, einschliesslich kunststoff- oder
 kautschukbeschichteter Gewebe, sofern sie nach Durchtrennung
 nicht wieder zusammengeschweisst oder zusammengefügt werden
 können, ohne sichtbare Spuren zu hinterlassen. Ausserdem muss
 der Kunststoffüberzug der Riemen durchsichtig und an der Oberfläche glatt sein.
+38
 39
 40
 41
@@ -1945,7 +1945,6 @@ der Kunststoffüberzug der Riemen durchsichtig und an der Oberfläche glatt sein
 43
 44
 45
-46
 
 Ursprünglich Abs. 8.
 Ursprünglich 4.4.8 - 1.
@@ -1966,7 +1965,7 @@ Geänderte Fassung, vom BR angenommen am 11. Aug. 1982, in Kraft seit 8. März 1
 
 Zollordnung im Allgemeinen
 
-4.4.11.a)-347 Die in Zeichnung 3 dieser Anlage abgebildete Vorrichtung entspricht
+4.4.11.a)-346 Die in Zeichnung 3 dieser Anlage abgebildete Vorrichtung entspricht
 den Vorschriften des Artikels 4 Absatz 11.a) Satz 3 der Anlage 4. Sie
 entspricht auch den Vorschriften des Artikels 4 Absatz 6 der Anlage 4.
 
@@ -1978,7 +1977,7 @@ Absatz 1 – Zulassung kombinierter Behälter mit Schutzdecken
 
 5.1-1
 
-47
+46
 
 50
 
@@ -2028,12 +2027,12 @@ letzter Satz der Anlage 4. Sie entspricht auch den Vorschriften des Artikels 4 A
 
 Zollordnung im Allgemeinen
 
-Zeichnung 448
+Zeichnung 447
 
 Scharniere und Zollverschlusssysteme für Türen von wärmeisolierten
 Behältern
 
-48
+47
 
 54
 
@@ -2043,11 +2042,11 @@ seit 8. März 1983 (AS 1983 336).
 Behälter. Zollabkommen von 1972
 
 0.631.250.112
-Zeichnung 549
+Zeichnung 548
 
 Behälter mit Schutzdecken und Gleitringen
 
-49
+48
 
 Eingefügt durch die vom BR am 11. Aug. 1982 angenommene Änderung, in Kraft
 seit 8. März 1983 (AS 1983 336).
@@ -2058,11 +2057,11 @@ seit 8. März 1983 (AS 1983 336).
 
 Zollordnung im Allgemeinen
 
-Zeichnung 650
+Zeichnung 649
 
 Beispiel eines drehbaren Befestigungsringes (Modell «D»)
 
-50
+49
 
 56
 
@@ -2072,7 +2071,7 @@ seit 18. Sept. 1985 (AS 1985 1088).
 Behälter. Zollabkommen von 1972
 
 0.631.250.112
-Zeichnung 751
+Zeichnung 750
 
 Beispiel für ein Scharnier, bei dem es nicht erforderlich ist, den
 Scharnierbolzen besonders zu sichern
@@ -2083,7 +2082,7 @@ seinem Hinterschnitt hinter die Backen des Scharnierbockes greift. Der Hintersch
 verhindert, dass die zollamtlich verschlossene Tür auch bei Entfernung des ungesicherten Scharnierbolzens an der Anschlagvorrichtung geöffnet werden kann, ohne
 sichtbare Spuren zu hinterlassen.
 
-51
+50
 
 Eingefügt durch die vom BR am 13. März 1995 angenommene Änderung, in Kraft seit
 10. Juni 1995 (AS 1997 738).
@@ -2094,12 +2093,12 @@ Eingefügt durch die vom BR am 13. März 1995 angenommene Änderung, in Kraft se
 
 Zollordnung im Allgemeinen
 
-Zeichnung 852
+Zeichnung 851
 
 Befestigungsvorrichtung, die von der Innenseite der isolierten Tür
 angebracht wird
 
-52
+51
 
 58
 
@@ -2133,11 +2132,11 @@ von Fragen in die Tagesordnung der Ausschusstagungen. Der Rat für die Zusammena
 Verwaltungen der Vertragsparteien und der in Artikel 18 dieses Abkommens bezeichneten Staaten, die keine Vertragsparteien sind.
 Art. 5
 1. Der Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens beruft den Ausschuss auf ein von diesem festgesetztes Datum ein, mindestens aber einmal alle zwei
-Jahre und auch wenn es die zuständigen Verwaltungen von mindestens fünf Vertragsparteien wünschen.53 Er übermittelt den zuständigen Verwaltungen der Vertragsparteien und den in Artikel 18 dieses Abkommens bezeichneten Staaten, die
+Jahre und auch wenn es die zuständigen Verwaltungen von mindestens fünf Vertragsparteien wünschen.52 Er übermittelt den zuständigen Verwaltungen der Vertragsparteien und den in Artikel 18 dieses Abkommens bezeichneten Staaten, die
 keine Vertragsparteien sind, den Entwurf der Tagesordnung mindestens sechs Wochen vor der Tagung des Ausschusses.
 2. Liegt ein Beschluss des Ausschusses nach vorstehendem Artikel 1 Absatz 2 vor,
 so fordert der Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens die
-53
+52
 
 Geänderte Fassung, vom BR angenommen am 4. März 1985, in Kraft seit 18. Sept. 1985
 (AS 1985 1088).
@@ -2155,18 +2154,18 @@ Art. 6
 Abkommens sind, werden vom Ausschuss mit der Mehrheit der Stimmen der anwesenden und abstimmenden Mitglieder angenommen. Vorschläge zur Änderung
 dieses Abkommens sowie Entscheidungen über das Inkrafttreten der Änderungen
 nach Artikel 21 Absatz 5 und Artikel 22 Absatz 6 dieses Abkommens werden mit
-einer Zweidrittelmehrheit der Stimmen der anwesenden und abstimmenden Mitglieder angenommen.54
+einer Zweidrittelmehrheit der Stimmen der anwesenden und abstimmenden Mitglieder angenommen.53
 2. In den Fällen des Artikels 18 Absatz 3bis dieses Abkommens haben die Zoll- oder
 Wirtschaftsunionen, die Vertragsparteien dieses Abkommens sind, bei Abstimmungen nur die Stimmenzahl, die der Gesamtzahl der Stimmen entspricht, die
-ihren Mitgliedern zustehen, die Vertragsparteien dieses Abkommens sind.55
+ihren Mitgliedern zustehen, die Vertragsparteien dieses Abkommens sind.54
 Art. 7
 Vor Abschluss der Tagung hat der Ausschuss einen Bericht anzunehmen.
 Art. 8
 Soweit in dieser Anlage nichts bestimmt ist, gilt die Geschäftsordnung des Rats für
 die Zusammenarbeit auf dem Gebiete des Zollwesens, es sei denn, dass der Ausschuss anders entscheidet.
 
+53
 54
-55
 
 60
 
