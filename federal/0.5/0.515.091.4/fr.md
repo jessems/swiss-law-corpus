@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2016-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-fr-pdf-a.pdf"
+version: "2019-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20190220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20190220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 15 juin 2016)
+(Etat le 20 février 2019)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -608,12 +608,13 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre. Prot. V
 
-Champ d’application le 15 juin 20166
+Champ d’application le 20 février 20196
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Allemagne
@@ -628,6 +629,7 @@ Belgique
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burkina Faso
 Burundi
 Cameroun
 Canada
@@ -650,9 +652,8 @@ Estonie
 Etats-Unis*
 Finlande
 France
-Gabon
-Géorgie
 
+9 août
 24 janvier
 12 mai
 3 mars
@@ -667,6 +668,7 @@ Géorgie
 28 novembre
 30 novembre
 7 novembre
+10 octobre
 13 juillet
 7 décembre
 19 mai
@@ -689,13 +691,12 @@ Géorgie
 21 janvier
 23 mars
 31 octobre
-22 septembre
-22 décembre
 
 6
 
 Entrée en vigueur
 
+2017
 2012
 2006
 2005
@@ -710,6 +711,7 @@ Entrée en vigueur
 2007
 2010
 2005
+2016
 2012
 2010
 2009
@@ -732,9 +734,8 @@ Entrée en vigueur
 2009
 2005
 2006
-2010
-2008
 
+9 février
 24 juillet
 12 novembre
 12 novembre
@@ -749,6 +750,7 @@ Entrée en vigueur
 28 mai
 30 mai
 12 novembre
+10 avril
 13 janvier
 7 juin
 19 novembre
@@ -771,9 +773,8 @@ Entrée en vigueur
 21 juillet
 12 novembre
 30 avril
-22 mars
-22 juin
 
+2018
 2012
 2006
 2006
@@ -788,6 +789,7 @@ Entrée en vigueur
 2008
 2011
 2006
+2017
 2013
 2011
 2009
@@ -810,11 +812,9 @@ Entrée en vigueur
 2009
 2006
 2007
-2011
-2009
 
 RO 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
-2013 3527, 2016 2295 .
+2013 3527, 2016 2295, 2019 839.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -829,6 +829,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Gabon
+Géorgie
 Grenade
 Grèce
 Guatemala
@@ -849,10 +851,11 @@ Libéria
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Mali
 Malte
+Maurice
 Moldova
 Monténégro
 Nicaragua
@@ -860,6 +863,7 @@ Norvège
 Nouvelle-Zélande
 Tokelau
 Pakistan
+Palestine
 Panama
 Paraguay
 Pays-Bas a
@@ -870,11 +874,9 @@ Pologne
 Portugal
 Qatar
 République dominicaine
-République tchèque
-Roumanie
-Russie
-Saint-Siège*
 
+22 septembre
+22 décembre
 10 décembre
 21 octobre
 28 février
@@ -899,6 +901,7 @@ Saint-Siège*
 14 mars
 24 avril
 22 septembre
+2 novembre
 21 avril
 20 mai
 15 septembre
@@ -906,10 +909,13 @@ Saint-Siège*
 2 octobre
 2 octobre
 3 février
+29 décembre
 29 novembre
 3 décembre
 18 juillet
 
+2010
+2008
 2014
 2014
 2008
@@ -934,6 +940,7 @@ Saint-Siège*
 2008
 2009
 2006
+2018
 2008
 2016
 2005
@@ -941,10 +948,13 @@ Saint-Siège*
 2007
 2007
 2009
+2017 A
 2010
 2008
 2005
 
+22 mars
+22 juin
 10 juin
 21 avril
 28 août
@@ -969,6 +979,7 @@ Saint-Siège*
 14 septembre
 24 octobre
 22 mars
+2 mai
 21 octobre
 20 novembre
 12 novembre
@@ -976,10 +987,13 @@ Saint-Siège*
 2 avril
 2 avril
 3 août
+29 juin
 29 mai
 3 juin
 12 novembre
 
+2011
+2009
 2015
 2015
 2008
@@ -1004,6 +1018,7 @@ Saint-Siège*
 2008
 2009
 2007
+2019
 2008
 2016
 2006
@@ -1011,6 +1026,7 @@ Saint-Siège*
 2008
 2008
 2009
+2018
 2011
 2009
 2006
@@ -1021,10 +1037,6 @@ Saint-Siège*
 22 février
 16 novembre
 21 juin
-6 juin
-29 janvier
-21 juillet
-13 décembre
 
 2014
 2009
@@ -1032,10 +1044,6 @@ Saint-Siège*
 2008
 2009
 2010
-2006
-2008
-2008
-2005
 
 28 avril
 29 novembre
@@ -1043,10 +1051,6 @@ Saint-Siège*
 22 août
 16 mai
 21 décembre
-6 décembre
-29 juillet
-21 janvier
-12 novembre
 
 2014
 2009
@@ -1054,10 +1058,6 @@ Saint-Siège*
 2008
 2010
 2010
-2006
-2008
-2009
-2006
 
 14
 
@@ -1072,6 +1072,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Russie
+Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Sénégal
 Sierra Leone
@@ -1086,6 +1090,10 @@ Ukraine
 Uruguay
 Zambie
 
+6 juin
+29 janvier
+21 juillet
+13 décembre
 6 décembre
 6 novembre
 30 septembre
@@ -1102,6 +1110,10 @@ Zambie
 
 Entrée en vigueur
 
+2006
+2008
+2008
+2005
 2010
 2008
 2004
@@ -1116,6 +1128,10 @@ Entrée en vigueur
 2007
 2013
 
+6 décembre
+29 juillet
+21 janvier
+12 novembre
 6 juin
 6 mai
 12 novembre
@@ -1130,6 +1146,10 @@ Entrée en vigueur
 7 février
 25 mars
 
+2006
+2008
+2009
+2006
 2011
 2009
 2006
