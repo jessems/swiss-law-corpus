@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2016-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-de-pdf-a.pdf"
+version: "2019-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20190220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20190220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 15. Juni 2016)
+(Stand am 20. Februar 2019)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
@@ -156,12 +156,24 @@ humanitäre Gefahr bewertet werden, sind bei der Räumung, Beseitigung oder Zers
 ergreift jede Hohe Vertragspartei und jede an einem bewaffneten Konflikt beteiligte
 Partei die folgenden Massnahmen in betroffenen Gebieten unter ihrer Kontrolle, um
 die von explosiven Kriegsmunitionsrückständen ausgehenden Gefahren zu begrenzen:
-a) Untersuchung und Bewertung der von explosiven Kriegsmunitionsrückständen ausgehenden Bedrohung;
-b) Einschätzung und Ermittlung der vorrangigen Erfordernisse und der Durchführbarkeit hinsichtlich der Kennzeichnung und Räumung, Beseitigung oder
+a)
+
+Untersuchung und Bewertung der von explosiven Kriegsmunitionsrückständen ausgehenden Bedrohung;
+
+b)
+
+Einschätzung und Ermittlung der vorrangigen Erfordernisse und der Durchführbarkeit hinsichtlich der Kennzeichnung und Räumung, Beseitigung oder
 Zerstörung;
-c) Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver
+
+c)
+
+Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver
 Kriegsmunitionsrückstände;
-d) Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchführung dieser Tätigkeiten.
+
+d)
+
+Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchführung dieser Tätigkeiten.
+
 4. Bei der Durchführung der oben genannten Tätigkeiten berücksichtigen die Hohen
 Vertragsparteien und die an einem bewaffneten Konflikt beteiligten Parteien internationale Normen einschliesslich der Internationalen Normen für Minenaktionen
 (International Mine Action Standards, IMAS).
@@ -407,13 +419,13 @@ In Bezug auf nicht zur Wirkung gelangte explosive Munition sollten die
 freigegebenen Informationen Einzelheiten enthalten über:
 (1) die ungefähre Lage bekannter und vermuteter nicht zur Wirkung
 gelangter explosiver Munition;
-(2) die Art und ungefähre Anzahl explosiver Munition, die in den
-Zielgebieten eingesetzt wurde;
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
+(2) die Art und ungefähre Anzahl explosiver Munition, die in den
+Zielgebieten eingesetzt wurde;
 (3) das Verfahren zur Bestimmung der explosiven Munition einschliesslich Farbe, Grösse und Form sowie andere einschlägige
 Kennzeichnungen;
 (4) das Verfahren für die sichere Entsorgung der explosiven Munition.
@@ -443,21 +455,20 @@ werden, wobei Probleme wie etwaige laufende militärische und humanitäre Massna
 Zuverlässigkeit von Informationen und einschlägige Sicherheitsfragen
 zu berücksichtigen sind.
 
-2. Warnung, Aufklärung über Gefahren, Kennzeichnung, Absperrung
-und Überwachung
-Schlüsselbegriffe
-a)
-
-Unter Warnung versteht man die rechtzeitige Erteilung von Sicherheitshinweisen an die Zivilbevölkerung mit dem Ziel, die von explosiven Kriegsmu-
-
 9
 
 0.515.091.4
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-nitionsrückständen ausgehenden Gefahren in betroffenen Gebieten auf ein
+2. Warnung, Aufklärung über Gefahren, Kennzeichnung, Absperrung
+und Überwachung
+Schlüsselbegriffe
+a)
+
+Unter Warnung versteht man die rechtzeitige Erteilung von Sicherheitshinweisen an die Zivilbevölkerung mit dem Ziel, die von explosiven Kriegsmunitionsrückständen ausgehenden Gefahren in betroffenen Gebieten auf ein
 Mindestmass zu beschränken.
+
 b)
 
 Die Aufklärung der Zivilbevölkerung über Gefahren sollte durch Programme zur Aufklärung über Gefahren zur Erleichterung des Informationsaustauschs zwischen betroffenen Gemeinschaften, Regierungsbehörden und
@@ -497,26 +508,27 @@ Dazu könnten gehören: Bereitstellung logistischer Unterstützung, Herstellung 
 
 Kennzeichnung, Absperrung, und Überwachung eines von explosiven
 Kriegsmunitionsrückständen betroffenen Gebiets
+h)
 
 10
 
-h)
-
 Wenn möglich sollten die an einem Konflikt beteiligten Parteien jederzeit
-während eines Konflikts und danach möglichst früh und möglichst umfassend sicherstellen, dass Gebiete, in denen sich explosive Kriegsmunitionsrückstände befinden, gekennzeichnet, abgesperrt und überwacht werden, um
-Zivilpersonen in Übereinstimmung mit den folgenden Bestimmungen wirksam fern zu halten.
-
-i)
-
-Bei der Kennzeichnung mutmasslich gefährlicher Gebiete sollten Warnschilder verwendet werden, die so gekennzeichnet sind, dass sie die betroffene Gemeinschaft verstehen kann. Schilder und andere Begrenzungs-
+während eines Konflikts und danach möglichst früh und möglichst umfassend sicherstellen, dass Gebiete, in denen sich explosive Kriegsmunitions-
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
-markierungen für gefährliche Gebiete sollten soweit möglich sichtbar, lesbar, widerstandsfähig und umweltbeständig sein und deutlich erkennbar machen, welche Seite der gekennzeichneten Begrenzung als innerhalb des von
-explosiven Kriegsmunitionsrückständen betroffenen Gebiets liegend und
-welche Seite als sicher angesehen wird.
+rückstände befinden, gekennzeichnet, abgesperrt und überwacht werden, um
+Zivilpersonen in Übereinstimmung mit den folgenden Bestimmungen wirksam fern zu halten.
+i)
+
+Bei der Kennzeichnung mutmasslich gefährlicher Gebiete sollten Warnschilder verwendet werden, die so gekennzeichnet sind, dass sie die betroffene Gemeinschaft verstehen kann. Schilder und andere Begrenzungsmarkierungen für gefährliche Gebiete sollten soweit möglich sichtbar,
+lesbar, widerstandsfähig und umweltbeständig sein und deutlich erkennbar
+machen, welche Seite der gekennzeichneten Begrenzung als innerhalb des
+von explosiven Kriegsmunitionsrückständen betroffenen Gebiets liegend
+und welche Seite als sicher angesehen wird.
+
 j)
 
 Für die Überwachung und Wartung dauerhafter und provisorischer Kennzeichnungssysteme sollte eine geeignete Struktur eingerichtet werden, die in
@@ -548,14 +560,16 @@ anzuwenden.
 i) Explosive Munition sollte, wenn nötig, in sicheren Einrichtungen oder
 geeigneten Behältern gelagert werden, die explosive Munition und ihre
 Bestandteile erforderlichenfalls unter kontrollierten Umgebungsbedingungen schützen.
-ii) Ein Staat sollte explosive Munition in und aus Einrichtungen zur Herstellung und Lagerung sowie im Feld so transportieren, dass Beschädigungen der explosiven Munition auf ein Mindestmass beschränkt werden.
-iii) Ein Staat sollte bei der Lagerung und beim Transport explosiver Munition erforderlichenfalls geeignete Behälter und kontrollierte Umgebungsbedingungen einsetzen.
 11
 
 0.515.091.4
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+ii)
+
+Ein Staat sollte explosive Munition in und aus Einrichtungen zur Herstellung und Lagerung sowie im Feld so transportieren, dass Beschädigungen der explosiven Munition auf ein Mindestmass beschränkt werden.
+iii) Ein Staat sollte bei der Lagerung und beim Transport explosiver Munition erforderlichenfalls geeignete Behälter und kontrollierte Umgebungsbedingungen einsetzen.
 iv) Die Explosionsgefahr in Lagerbeständen sollte durch das Treffen geeigneter Lagerungsvorkehrungen auf ein Mindestmass beschränkt werden.
 v) Die Staaten sollten geeignete Verfahren zur Registrierung, Verfolgung
 und Prüfung explosiver Munition einsetzen, die auch Informationen
@@ -593,7 +607,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 15. Juni 20167
+Geltungsbereich am 20. Februar 20197
 Vertragsstaaten
 
 Ratifikation
@@ -601,6 +615,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Albanien
 Argentinien*
 Australien
@@ -611,6 +626,7 @@ Belgien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burkina Faso
 Burundi
 Chile
 China
@@ -638,9 +654,9 @@ Indien
 Irak
 Irland
 Island
-Italien
-Jamaika
 
+9. August
+2017
 12. Mai
 2006
 7. Oktober
@@ -656,6 +672,8 @@ Jamaika
 28. November 2007
 30. November 2010
 7. November 2005
+10. Oktober
+2016
 13. Juli
 2012
 18. August
@@ -703,10 +721,9 @@ Jamaika
 8. November 2006
 22. August
 2008
-11. Februar
-2010
-25. September 2008
 
+9. Februar
+2018
 12. November 2006
 7. April
 2012
@@ -724,6 +741,8 @@ Jamaika
 30. Mai
 2011
 12. November 2006
+10. April
+2017
 13. Januar
 2013
 18. Februar
@@ -766,16 +785,12 @@ Jamaika
 2007
 22. Februar
 2009
-11. August
-2010
-25. März
-2009
 
 7
 
 AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
-2013 3527, 2016 2295. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2013 3527, 2016 2295, 2019 839. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -790,6 +805,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Italien
+Jamaika
 Kamerun
 Kanada
 Katar
@@ -807,7 +824,7 @@ Luxemburg
 Madagaskar
 Mali
 Malta
-Mazedonien
+Mauritius
 Moldau
 Montenegro
 Neuseeland
@@ -816,9 +833,11 @@ Nicaragua
 Niederlande a
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
+Nordmazedonien
 Norwegen
 Österreich
 Pakistan
+Palästina
 Panama
 Paraguay
 Peru
@@ -831,11 +850,10 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Sierra Leone
-Slowakei
-Slowenien
-Spanien
 
+11. Februar
+2010
+25. September 2008
 7. Dezember 2010
 19. Mai
 2009
@@ -863,8 +881,7 @@ Spanien
 24. April
 2009
 22. September 2006
-19. März
-2007
+2. November 2018
 21. April
 2008
 20. Mai
@@ -877,6 +894,10 @@ Spanien
 18. Juli
 2005
 
+11. August
+2010
+25. März
+2009
 7. Juni
 2011
 19. November 2009
@@ -903,7 +924,8 @@ Spanien
 2009
 22. März
 2007
-19. September 2007
+2. Mai
+2019
 21. Oktober
 2008
 20. November 2016
@@ -916,11 +938,14 @@ Spanien
 
 28. April
 2014
+19. März
+2007
 8. Dezember 2005
 1. Oktober
 2007
 3. Februar
 2009
+29. Dezember 2017 B
 29. November 2010
 3. Dezember 2008
 29. Mai
@@ -940,21 +965,17 @@ Spanien
 12. Mai
 2006
 6. November 2008
-30. September 2004
-23. März
-2006
-22. Februar
-2007
-9. Februar
-2007
 
 28. April
 2014
+19. September 2007
 12. November 2006
 1. April
 2008
 3. August
 2009
+29. Juni
+2018
 29. Mai
 2011
 3. Juni
@@ -976,12 +997,6 @@ Spanien
 12. November 2006
 6. Mai
 2009
-12. November 2006
-12. November 2006
-22. August
-2007
-9. August
-2007
 
 14
 
@@ -996,6 +1011,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
 St. Vincent und die Grenadinen
 Südafrika
 Tadschikistan
@@ -1009,6 +1028,13 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Zypern
 
+30. September 2004
+23. März
+2006
+22. Februar
+2007
+9. Februar
+2007
 6. Dezember 2010
 24. Januar
 2012
@@ -1032,6 +1058,12 @@ Zypern
 11. März
 2010
 
+12. November 2006
+12. November 2006
+22. August
+2007
+9. August
+2007
 6. Juni
 2011
 24. Juli

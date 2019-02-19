@@ -4,14 +4,14 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2016-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-it-pdf-a.pdf"
+version: "2019-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20190220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20190220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.515.091.4
 
-Traduzione1
+Traduzione
 
 Protocollo
 relativo ai residuati bellici esplosivi allegato alla
@@ -20,11 +20,11 @@ dell’impiego di talune armi classiche che possono essere ritenute
 capaci di causare effetti traumatici eccessivi o di colpire
 in modo indiscriminato (Protocollo V)
 Concluso a Ginevra il 28 novembre 2003
-Approvato dall’Assemblea federale il 9 maggio 20062
+Approvato dall’Assemblea federale il 9 maggio 20061
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 15 giugno 2016)
+(Stato 20 febbraio 2019)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -42,7 +42,7 @@ Art. 1
 
 Disposizioni generali e campo d’applicazione
 
-1. Le Alte Parti contraenti, conformemente allo Statuto delle Nazioni Unite3 e alle
+1. Le Alte Parti contraenti, conformemente allo Statuto delle Nazioni Unite2 e alle
 regole ad esse applicabili del diritto internazionale inerente ai conflitti armati, convengono di rispettare gli obblighi enunciati nel presente Protocollo, sia individualmente sia in collaborazione con altre Alte Parti contraenti, allo scopo di ridurre al
 minimo i rischi e gli effetti dei residuati bellici esplosivi nelle situazioni posteriori ai
 conflitti.
@@ -51,10 +51,8 @@ suolo delle Alte Parti contraenti, comprese le loro acque interne.
 
 RU 2006 3871; FF 2005 4977
 1
-Dal testo originale francese.
-2
 RU 2006 3869
-3
+2
 RS 0.120
 
 1
@@ -64,7 +62,7 @@ RS 0.120
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 3. Il presente Protocollo si applica alle situazioni risultanti dai conflitti ai sensi
-dell’articolo 1 paragrafi 1–6 della Convenzione4 nella versione modificata il 21 dicembre 20015.
+dell’articolo 1 paragrafi 1–6 della Convenzione3 nella versione modificata il 21 dicembre 20014.
 4. Gli articoli 3, 4, 5 e 8 del presente Protocollo si applicano a residuati bellici
 esplosivi diversi dai residuati bellici esplosivi preesistenti definiti nell’articolo 2
 paragrafo 5.
@@ -75,7 +73,7 @@ Definizioni
 Ai fini del presente Protocollo, s’intendono per:
 1.
 
-munizioni esplosive: le munizioni classiche contenenti esplosivi, ad eccezione di mine, trappole e altri dispositivi definiti nel Protocollo II alla Convenzione nella versione modificata il 3 maggio 19966;
+munizioni esplosive: le munizioni classiche contenenti esplosivi, ad eccezione di mine, trappole e altri dispositivi definiti nel Protocollo II alla Convenzione nella versione modificata il 3 maggio 19965;
 
 2.
 
@@ -115,9 +113,9 @@ sul piano bilaterale o mediante terzi designati di comune accordo e che possono
 essere, fra gli altri, organismi delle Nazioni Unite o altre organizzazioni competenti,
 in particolare un’assistenza tecnica, finanziaria, materiale o in termini di personale
 per facilitare la demarcazione e la bonifica, l’eliminazione o la distruzione dei residuati bellici esplosivi in questione.
+3
 4
 5
-6
 
 2
 
@@ -600,12 +598,13 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d’applicazione il 15 giugno 20167
+Campo d’applicazione il 20 febbraio 20196
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Arabia Saudita
 Argentina*
@@ -618,6 +617,7 @@ Belgio
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Burkina Faso
 Burundi
 Camerun
 Canada
@@ -642,10 +642,8 @@ Finlandia
 Francia
 Gabon
 Georgia
-Germania
-Giamaica
-Grecia
 
+9 agosto
 12 maggio
 8 gennaio
 7 ottobre
@@ -658,6 +656,7 @@ Grecia
 28 novembre
 30 novembre
 7 novembre
+10 ottobre
 13 luglio
 7 dicembre
 19 maggio
@@ -682,14 +681,12 @@ Grecia
 31 ottobre
 22 settembre
 22 dicembre
-3 marzo
-25 settembre
-21 ottobre
 
-7
+6
 
 Entrata in vigore
 
+2017
 2006
 2010 A
 2011
@@ -702,6 +699,7 @@ Entrata in vigore
 2007
 2010
 2005
+2016
 2012
 2010
 2009
@@ -726,10 +724,8 @@ Entrata in vigore
 2006
 2010
 2008
-2005
-2008
-2014
 
+9 febbraio
 12 novembre
 8 luglio
 7 aprile
@@ -742,6 +738,7 @@ Entrata in vigore
 28 maggio
 30 maggio
 12 novembre
+10 aprile
 13 gennaio
 7 giugno
 19 novembre
@@ -766,10 +763,8 @@ Entrata in vigore
 30 aprile
 22 marzo
 22 giugno
-12 novembre
-25 marzo
-21 aprile
 
+2018
 2006
 2010
 2012
@@ -782,6 +777,7 @@ Entrata in vigore
 2008
 2011
 2006
+2017
 2013
 2011
 2009
@@ -806,12 +802,9 @@ Entrata in vigore
 2007
 2011
 2009
-2006
-2009
-2015
 
 RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
-2013 3527, 2016 2295.
+2013 3527, 2016 2295, 2019 839.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -821,11 +814,16 @@ DFAE (www.dfae.admin.ch/trattati).
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Germania
+Giamaica
+Grecia
 Grenada
 Guatemala
 Guinea-Bissau
@@ -843,10 +841,11 @@ Liberia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Mali
 Malta
+Maurizio
 Moldova
 Montenegro
 Nicaragua
@@ -857,6 +856,7 @@ Paesi Bassi a
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Pakistan
+Palestina
 Panama
 Paraguay
 Perù
@@ -866,13 +866,10 @@ Qatar
 Romania
 Russia
 Saint Vincent e Grenadine
-Santa Sede*
-Senegal
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
 
+3 marzo
+25 settembre
+21 ottobre
 10 dicembre
 28 febbraio
 6 agosto
@@ -894,6 +891,7 @@ Spagna
 14 marzo
 24 aprile
 22 settembre
+2 novembre
 21 aprile
 20 maggio
 15 settembre
@@ -902,6 +900,9 @@ Spagna
 2 ottobre
 18 luglio
 
+2005
+2008
+2014
 2014
 2008
 2008
@@ -923,6 +924,7 @@ Spagna
 2008
 2009
 2006
+2018
 2008
 2016
 2005
@@ -931,6 +933,9 @@ Spagna
 2007
 2005
 
+12 novembre
+25 marzo
+21 aprile
 10 giugno
 28 agosto
 6 febbraio
@@ -952,6 +957,7 @@ Spagna
 14 settembre
 24 ottobre
 22 marzo
+2 maggio
 21 ottobre
 20 novembre
 12 novembre
@@ -960,6 +966,9 @@ Spagna
 2 aprile
 12 novembre
 
+2006
+2009
+2015
 2015
 2008
 2009
@@ -981,6 +990,7 @@ Spagna
 2008
 2009
 2007
+2019
 2008
 2016
 2006
@@ -991,6 +1001,7 @@ Spagna
 
 28 aprile
 3 febbraio
+29 dicembre
 29 novembre
 3 dicembre
 29 maggio
@@ -1000,15 +1011,10 @@ Spagna
 29 gennaio
 21 luglio
 6 dicembre
-13 dicembre
-6 novembre
-30 settembre
-23 marzo
-22 febbraio
-9 febbraio
 
 2014
 2009
+2017 A
 2010
 2008
 2009
@@ -1018,15 +1024,10 @@ Spagna
 2008
 2008
 2010
-2005
-2008
-2004
-2006
-2007
-2007
 
 28 aprile
 3 agosto
+29 giugno
 29 maggio
 3 giugno
 29 novembre
@@ -1036,15 +1037,10 @@ Spagna
 29 luglio
 21 gennaio
 6 giugno
-12 novembre
-6 maggio
-12 novembre
-12 novembre
-22 agosto
-9 agosto
 
 2014
 2009
+2018
 2011
 2009
 2009
@@ -1054,16 +1050,8 @@ Spagna
 2008
 2009
 2011
-2006
-2009
-2006
-2006
-2007
-2007
 
 14
-
-Entrata in vigore
 
 0.515.091.4
 
@@ -1074,6 +1062,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Santa Sede*
+Senegal
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
 Stati Uniti*
 Sudafrica
 Svezia
@@ -1086,6 +1080,12 @@ Ungheria
 Uruguay
 Zambia
 
+13 dicembre
+6 novembre
+30 settembre
+23 marzo
+22 febbraio
+9 febbraio
 21 gennaio
 24 gennaio
 2 giugno
@@ -1100,6 +1100,12 @@ Zambia
 
 Entrata in vigore
 
+2005
+2008
+2004
+2006
+2007
+2007
 2009
 2012
 2004
@@ -1112,6 +1118,12 @@ Entrata in vigore
 2007
 2013
 
+12 novembre
+6 maggio
+12 novembre
+12 novembre
+22 agosto
+9 agosto
 21 luglio
 24 luglio
 12 novembre
@@ -1124,6 +1136,12 @@ Entrata in vigore
 7 febbraio
 25 marzo
 
+2006
+2009
+2006
+2006
+2007
+2007
 2009
 2012
 2006
