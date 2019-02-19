@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convention douanière du 2 décembre 1972 relative aux conteneurs 1972 (avec annexes et protocole de signature)"
 lang: "fr"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20160122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20160122-fr-pdf-a.pdf"
+version: "2019-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20190220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20190220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19761
 Instrument de ratification déposé par la Suisse le 12 octobre 1976
 Entrée en vigueur pour la Suisse le 12 avril 1977
 
-(Etat le 22 janvier 2016)
+(Etat le 20 février 2019)
 
 Préambule
 Les Parties contractantes,
@@ -1921,7 +1921,7 @@ de la présente Convention et elles s’efforceront de parvenir à ce résultat.
 
 Conteneurs. Conv. douanière 1972
 
-Champ d’application le 22 janvier 201617
+Champ d’application le 20 février 201917
 Etats parties
 
 Ratification
@@ -1957,6 +1957,7 @@ Liban
 Libéria
 Lituanie
 Maroc
+Moldova
 Monténégro
 Nouvelle-Zélande*
 Ouzbékistan
@@ -1968,7 +1969,6 @@ Serbie
 Slovaquie
 Suisse*
 Trinité-et-Tobago
-Tunisie
 
 14 décembre 1978 A
 23 décembre 2008 A
@@ -2012,6 +2012,8 @@ Tunisie
 2002 A
 14 août
 1990 A
+11 octobre
+2016 A
 23 octobre
 2006
 20 décembre 1974 A
@@ -2031,8 +2033,6 @@ Tunisie
 1976
 23 mars
 1990 A
-11 mars
-2009 A
 
 14 juin
 23 juin
@@ -2060,6 +2060,7 @@ Tunisie
 16 mars
 27 septembre
 14 février
+11 avril
 3 juin
 6 décembre
 27 mai
@@ -2071,7 +2072,6 @@ Tunisie
 1er janvier
 12 avril
 23 septembre
-11 septembre
 
 17
 
@@ -2101,6 +2101,7 @@ Tunisie
 2006
 2002
 1991
+2017
 2006
 1975
 1997
@@ -2112,10 +2113,9 @@ Tunisie
 1993
 1977
 1990
-2009
 
 RO 1977 647, 1982 2090, 1985 748, 1987 1022, 1990 1528, 2004 3909, 2007 1907,
-2010 3987, 2016 425.
+2010 3987, 2016 425, 2019 841.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2132,19 +2132,25 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Tunisie
 Turquie*
 Ukraine*
 
+11 mars
 13 juillet
+
+Entrée en vigueur
+
+2009 A
 1994
+
 1er septembre 1976
 
+11 septembre 2009
 13 janvier
+1995
 1er mars
 
-1995
 1977
 
 * Réserves et déclarations.
