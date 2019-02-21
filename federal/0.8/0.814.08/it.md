@@ -4,12 +4,12 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocollo del 21 maggio 2003 sui registri delle emissioni e dei trasferimenti di sostanze inquinanti (con all.)"
 lang: "it"
-version: "2016-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20160523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20160523-it-pdf-a.pdf"
+version: "2019-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20190222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20190222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.814.08
 
@@ -20,7 +20,7 @@ Firmato a Kiev il 21 maggio 2003
 Strumento di ratifica depositato dalla Svizzera il 27 aprile 2007
 Entrato in vigore per la Svizzera l’8 ottobre 2009
 
-(Stato 23 maggio 2016)
+(Stato 22 febbraio 2019)
 
 Le Parti del presente Protocollo,
 rammentando l’articolo 5, paragrafo 9 e l’articolo 10, paragrafo 2 della Convenzione
@@ -51,8 +51,6 @@ creazione di registri delle emissioni e dei trasferimenti di sostanze inquinanti
 realizzazione di inventari delle emissioni,
 
 RU 2009 5133
-1
-Dai testi originali francese ed inglese.
 
 1
 
@@ -78,7 +76,7 @@ riconoscendo il collegamento tra sistemi adeguati di informazione ambientale e
 l’esercizio dei diritti sanciti dalla convenzione di Aarhus,
 constatando la necessità di cooperare con altre iniziative internazionali in materia di
 sostanze inquinanti e rifiuti, tra cui la convenzione di Stoccolma sugli inquinanti
-organici persistenti del 20012 e la convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento del 19893,
+organici persistenti del 20011 e la convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento del 19892,
 riconoscendo che gli obiettivi di un’impostazione integrata volta a ridurre al minimo
 l’inquinamento e la quantità di rifiuti prodotti dagli impianti industriali e da altre
 fonti sono il raggiungimento di un livello elevato di tutela dell’ambiente nel suo
@@ -97,8 +95,8 @@ possano produrre benefici tangibili per il settore industriale migliorando la ge
 delle sostanze inquinanti,
 osservando le possibilità esistenti di utilizzare i dati dei registri delle emissioni e dei
 trasferimenti di sostanze inquinanti, unitamente alle pertinenti informazioni sanitarie, ambientali, demografiche, economiche o di altro tipo, per comprendere meglio i
+1
 2
-3
 
 2
 
@@ -934,14 +932,13 @@ da cui è stato sottoscritto.
 2. Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni
 regionali di integrazione economica di cui all’articolo 24 a decorrere dal 1° gennaio
 2004.
-
+3. Qualsiasi organizzazione regionale di integrazione economica di cui all’articolo 24 che diventi Parte del presente Protocollo senza che alcuno dei suoi Stati
 16
 
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
-3. Qualsiasi organizzazione regionale di integrazione economica di cui all’articolo 24 che diventi Parte del presente Protocollo senza che alcuno dei suoi Stati
 membri ne sia Parte è soggetta a tutti gli obblighi imposti dal Protocollo stesso.
 Qualora uno o più Stati membri di tale organizzazione siano Parti del presente
 Protocollo, l’organizzazione e i suoi Stati membri stabiliscono le rispettive responsabilità ai fini dell’adempimento degli obblighi imposti dal Protocollo stesso. In tal
@@ -1006,9 +1003,6 @@ N°
 
 Attività
 
-Soglia di capacità
-(colonna 1)
-
 1.
 a)
 b)
@@ -1060,8 +1054,13 @@ da minerali, concentrati o materie prime
 secondarie mediante processi metallurgici,
 chimici o elettrolitici
 
+Soglia di capacità
+
 Soglia di
 dipendenti
+
+(colonna 1)
+
 (colonna 2)
 
 *
@@ -1112,9 +1111,14 @@ N°
 
 Soglia di capacità
 
-Attività
+Soglia di
+dipendenti
 
 (colonna 1)
+
+(colonna 2)
+
+Attività
 
 ii) per la fusione, comprese le leghe, di metalli
 non ferrosi, inclusi i prodotti di recupero
@@ -1163,10 +1167,6 @@ mediante cottura, in particolare tegole, mattoni,
 mattoni refrattari, piastrelle, gres, porcellane
 
 20
-
-Soglia di
-dipendenti
-(colonna 2)
 
 Capacità di
 fusione di
@@ -1220,16 +1220,10 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
+Attività
+
 4.
 a)
-
-b)
-
-c)
-d)
-e)
-
-Attività
 
 Industria chimica
 Impianti chimici per la produzione su scala industriale di prodotti chimici organici di base quali:
@@ -1276,14 +1270,21 @@ Impianti che utilizzano un processo chimico o
 biologico per la fabbricazione su scala industriale
 di prodotti farmaceutici di base
 
-Soglia di capacità
+b)
+
+c)
+d)
+e)
 
 0.814.08
 
-(colonna 1)
+Soglia di capacità
 
 Soglia di
 dipendenti
+
+(colonna 1)
+
 (colonna 2)
 
 *
@@ -1304,44 +1305,26 @@ Protezione dell’equilibrio ecologico
 
 N°
 
-Soglia di capacità
-
 Attività
 
-(colonna 1)
-
-f)
-5.
-a)
-b)
-c)
-d)
-
-e)
-
-f)
-g)
-6.
-a)
-b)
-
-c)
-7.
-a)
-
-22
+Soglia di capacità
 
 Soglia di
 dipendenti
+
+(colonna 1)
+
 (colonna 2)
 
-*
+f)
+
 Impianti per la fabbricazione su scala industriale
+*
 di esplosivi e prodotti pirotecnici
 Gestione dei rifiuti e delle acque reflue
-10 dipendenti
 Impianti di incenerimento, pirolisi, recupero,
 Ricezione di
+10 dipendenti
 trattamento chimico o discarica di rifiuti pericolosi 10 tonnellate
 al giorno
 Impianti di incenerimento dei rifiuti urbani
@@ -1370,12 +1353,12 @@ Capacità di
 equivalenti
 Impianti a gestione indipendente per il trattamento Capacità di
 delle acque reflue industriali risultanti da una o più 10 000 m3
-delle attività del presente allegato
 al giorno
+delle attività del presente allegato
 Produzione e lavorazione della carta e del legno
+Impianti industriali per la fabbricazione di pasta
 *
 10 dipendenti
-Impianti industriali per la fabbricazione di pasta
 per carta a partire da legno o altre materie fibrose
 Impianti industriali per la fabbricazione di carta
 Capacità di
@@ -1402,16 +1385,36 @@ oltre 30 kg)
 iii) 750 posti per
 le scrofe
 
+5.
+a)
+b)
+c)
+d)
+
+e)
+
+f)
+g)
+6.
+a)
+b)
+
+c)
+7.
+a)
+
+22
+
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
 Attività
 
-Soglia di capacità
-(colonna 1)
-
 b)
+
+Acquacoltura intensiva
+
 8.
 a)
 
@@ -1427,6 +1430,17 @@ b)
 c)
 
 d)
+
+0.814.08
+
+Soglia di capacità
+
+Soglia di
+dipendenti
+
+(colonna 1)
+
+(colonna 2)
 
 1000 tonnellate
 di pesci e molluschi l’anno
@@ -1487,14 +1501,6 @@ Impianti per la fabbricazione di carbonio (carbone *
 duro) o grafite artificiale mediante incenerimento
 o grafitizzazione
 
-0.814.08
-
-Soglia di
-dipendenti
-(colonna 2)
-
-Acquacoltura intensiva
-
 10 dipendenti
 
 10 dipendenti
@@ -1507,20 +1513,21 @@ Protezione dell’equilibrio ecologico
 
 N°
 
-Soglia di capacità
-
 Attività
 
+Soglia di capacità
+
+Soglia di
+dipendenti
+
 (colonna 1)
+
+(colonna 2)
 
 e)
 
 Impianti per la costruzione e la verniciatura o la
 sverniciatura delle navi
-
-Soglia di
-dipendenti
-(colonna 2)
 
 Capacità di
 lavorare su
@@ -1590,8 +1597,7 @@ Totale azoto
 Totale fosforo
 Idroclorofluorocarburi (HCFC)
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -1599,12 +1605,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 Soglia di
@@ -1769,8 +1778,7 @@ Clorfenvinfos
 Cloroalcani, C10-C13
 Clorpirifos
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -1778,12 +1786,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 1
@@ -1963,8 +1974,7 @@ Pentaclorobenzene
 Pentaclorofenolo (PCP)
 Bifenili policlorurati (PCB)
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -1972,12 +1982,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 1
@@ -2151,8 +2164,7 @@ Eteri di difenile polibromurati (PBDE)
 Etossilati di nonilfenolo (NP/NPE) e sostanze connesse
 Etilbenzene
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -2160,12 +2172,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 –
@@ -2338,8 +2353,7 @@ Xileni
 
 Sostanza inquinante
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -2347,12 +2361,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 1 000
@@ -2487,8 +2504,7 @@ Numero CAS
 
 Sostanza inquinante
 
-Soglia di emissione
-(colonna 1)
+Soglia di emissione (colonna 1)
 Nell’aria
 
 Nell’acqua
@@ -2496,12 +2512,15 @@ Nell’acqua
 Nel suolo
 
 (colonna 1a)
-(kg/anno)
 
 (colonna 1b)
-(kg/anno)
 
 (colonna 1c)
+
+(kg/anno)
+
+(kg/anno)
+
 (kg/anno)
 
 Soglia di
@@ -2698,8 +2717,6 @@ Rigenerazione/recupero dei solventi
 
 Riciclaggio/recupero delle sostanze organiche non utilizzate come solventi
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
-
 –
 
 Riciclaggio/recupero dei metalli e dei composti metallici
@@ -2707,6 +2724,8 @@ Riciclaggio/recupero dei metalli e dei composti metallici
 –
 
 Riciclaggio/recupero di altre sostanze inorganiche
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 –
 
@@ -2831,11 +2850,13 @@ l’ha emessa, o se questo non può essere investito della questione, ad un altr
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 23 maggio 20164
+Campo d’applicazione il 22 febbraio 20193
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Albania
 Austria
@@ -2854,9 +2875,10 @@ Israele*
 Lettonia
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Malta
 Moldova
+Montenegro
 Norvegia
 Paesi Bassi
 Polonia
@@ -2891,6 +2913,7 @@ Ucraina
 2 novembre
 20 maggio
 23 dicembre
+11 ottobre
 27 giugno
 11 febbraio
 25 settembre
@@ -2905,7 +2928,7 @@ Ucraina
 27 aprile
 2 maggio
 
-4
+3
 
 36
 
@@ -2931,6 +2954,7 @@ Entrata in vigore
 2010
 2016 A
 2013
+2017 S
 2008
 2008
 2012
@@ -2965,6 +2989,7 @@ Entrata in vigore
 31 gennaio
 18 agosto
 23 marzo
+9 gennaio
 8 ottobre
 8 ottobre
 24 dicembre
@@ -2978,10 +3003,6 @@ Entrata in vigore
 8 ottobre
 8 ottobre
 31 luglio
-
-RU 2009 5133, 2012 1665 e 2016 1659.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2010
@@ -3003,6 +3024,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2011
 2016
 2014
+2018
 2009
 2009
 2012
@@ -3017,6 +3039,9 @@ DFAE (www.dfae.admin.ch/trattati).
 2009
 2016
 
+RU 2009 5133, 2012 1665, 2016 1659 e 2019 851. Una versione aggiornata del campo
+d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+
 0.814.08
 
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
@@ -3025,6 +3050,8 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Ungheria
 Unione europea*

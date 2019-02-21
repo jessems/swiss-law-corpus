@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocole du 21 mai 2003 sur les registres des rejets et transferts de polluants (avec annexes)"
 lang: "fr"
-version: "2016-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20160523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20160523-fr-pdf-a.pdf"
+version: "2019-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20190222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20190222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclu à Kiev le 21 mai 2003
 Instrument de ratification déposé par la Suisse le 27 avril 2007
 Entré en vigueur pour la Suisse le 8 octobre 2009
 
-(Etat le 23 mai 2016)
+(Etat le 22 février 2019)
 
 Les Parties au présent Protocole,
 rappelant le par. 9 de l’art. 5 et le par. 2 de l’art. 10 de la Convention de 1998 sur
@@ -108,7 +108,7 @@ identifiées ou identifiables lors du traitement des informations communiquées 
 registres des rejets et transferts de polluants, conformément aux normes internationales applicables qui concernent la protection des données,
 reconnaissant également qu’il importe d’élaborer des systèmes de registres nationaux des rejets et transferts de polluants compatibles au niveau international afin
 d’accroître la comparabilité des données,
-notant que de nombreux Etats membres de la CEE, la Communauté européenne et
+notant que de nombreux États membres de la CEE, la Communauté européenne et
 les Parties à l’Accord de libre-échange nord-américain s’emploient actuellement à
 recueillir des données concernant les rejets et transferts de polluants de sources
 diverses et à mettre celles-ci à la disposition du public, et tenant compte tout particulièrement de la longue et précieuse expérience acquise par certains pays dans ce
@@ -137,7 +137,7 @@ Art. 2
 Définitions
 
 Aux fins du présent Protocole,
-1. le terme «Partie» désigne, sauf indication contraire, un Etat ou une organisation
+1. le terme «Partie» désigne, sauf indication contraire, un État ou une organisation
 d’intégration économique régionale visé à l’art. 24 qui a accepté d’être lié par le
 présent Protocole et pour lequel le Protocole est en vigueur;
 
@@ -227,7 +227,7 @@ que possible aux sources d’information existantes, comme les mécanismes de no
 rejets et transferts de polluants.
 Art. 4
 
-Eléments essentiels d’un système de registres des rejets et
+Éléments essentiels d’un système de registres des rejets et
 transferts de polluants
 
 Conformément au présent Protocole, chaque Partie établit et tient un registre national des rejets et transferts de polluants accessible au public:
@@ -268,17 +268,15 @@ h)
 
 Protection de l’équilibre écologique
 
-qui est cohérent et est conçu de manière à être convivial et accessible au
-public, y compris sous forme électronique;
+qui est cohérent et est conçu de manière à être convivial et accessible au public, y compris sous forme électronique;
 
 i)
 
-qui habilite le public à participer à sa mise en place et à sa modification; et
+qui habilite le public à participer à sa mise en place et à sa modification, et
 
 j)
 
-qui se compose d’une base de données ou de plusieurs bases de données
-reliées entre elles, structurées et informatisées et tenues par l’autorité compétente.
+qui se compose d’une base de données ou de plusieurs bases de données reliées entre elles, structurées et informatisées et tenues par l’autorité compétente.
 
 Art. 5
 
@@ -339,7 +337,7 @@ les rejets de polluants soumis à notification en vertu du par. 2 de l’art. 7;
 
 b)
 
-les transferts hors du site soumis à notification en vertu du par. 2 de l’art. 7;
+les transferts hors du site soumis à notification en vertu du par. 2 de l’art. 7,
 et
 
 Registre des rejets et transferts de polluants. Prot.
@@ -395,7 +393,7 @@ iv) qui transfère hors du site tout polluant indiqué à l’annexe II dans des
 eaux usées destinées à faire l’objet d’une épuration, dans des quantités
 supérieures au seuil applicable fixé à l’annexe II, colonne 1b,
 de se conformer aux dispositions que ledit propriétaire ou exploitant est tenu
-de prendre conformément au par. 2; ou
+de prendre conformément au par. 2, ou
 
 b)
 
@@ -456,8 +454,7 @@ opération de récupération ou d’élimination, en indiquant par les lettres
 ou éliminés conformément à l’annexe III et, dans le cas de mouvements
 transfrontières de déchets dangereux, le nom et l’adresse de l’entreprise
 qui procède à la récupération ou à l’élimination des déchets et ceux du
-site de récupération ou d’élimination qui reçoit effectivement les
-déchets transférés;
+site de récupération ou d’élimination qui reçoit effectivement les déchets transférés;
 
 Registre des rejets et transferts de polluants. Prot.
 
@@ -466,7 +463,7 @@ Registre des rejets et transferts de polluants. Prot.
 e)
 
 la quantité de chaque polluant contenu dans les eaux usées, soumis à notification en vertu du par. 2, qui est transférée hors du site au cours de l’année
-de notification; et
+de notification, et
 
 f)
 
@@ -629,8 +626,7 @@ Accès à la justice
 
 1. Chaque Partie veille, dans le cadre de sa législation nationale, à ce que toute
 personne qui estime que sa demande d’information en vertu du par. 2 de l’art. 11 a
-été ignorée, rejetée abusivement, en totalité ou en partie, ou qu’elle a reçu une
-réponse insuffisante, ou encore que de toute autre manière elle n’a pas été traitée
+été ignorée, rejetée abusivement, en totalité ou en partie, ou qu’elle a reçu une réponse insuffisante, ou encore que de toute autre manière elle n’a pas été traitée
 conformément aux dispositions dudit paragraphe, ait la possibilité de former un
 recours devant une instance judiciaire ou un autre organe indépendant et impartial
 établi par la loi.
@@ -696,11 +692,9 @@ Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
 
-autrement, la Réunion des Parties tient ses sessions ordinaires juste après les
-réunions ordinaires des Parties à la Convention ou en parallèle avec elles. La
-Réunion des Parties peut tenir une session extraordinaire si elle en décide ainsi lors
-d’une session ordinaire ou à la demande écrite d’une Partie, sous réserve que cette
-demande soit communiquée à l’ensemble des Parties par le Secrétaire exécutif de la
+autrement, la Réunion des Parties tient ses sessions ordinaires juste après les réunions ordinaires des Parties à la Convention ou en parallèle avec elles. La Réunion
+des Parties peut tenir une session extraordinaire si elle en décide ainsi lors d’une
+session ordinaire ou à la demande écrite d’une Partie, sous réserve que cette demande soit communiquée à l’ensemble des Parties par le Secrétaire exécutif de la
 Commission économique pour l’Europe et appuyée par au moins un tiers de ces
 Parties dans les six mois qui suivent cette communication.
 2. La Réunion des Parties suit en permanence l’application et le développement du
@@ -708,8 +702,7 @@ présent Protocole sur la base des informations notifiées régulièrement par l
 et, dans cette optique:
 a)
 
-examine l’élaboration des registres des rejets et transferts de polluants et
-favorise leur convergence et leur renforcement progressifs;
+examine l’élaboration des registres des rejets et transferts de polluants et favorise leur convergence et leur renforcement progressifs;
 
 b)
 
@@ -763,7 +756,7 @@ déchet et examine ces données afin d’étudier la possibilité de faire conve
 deux approches compte tenu de l’intérêt que présente l’information pour le public,
 conformément à l’art. 1, et de l’efficacité générale des registres nationaux des rejets
 et transferts de polluants.
-4. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat ou organisation d’intégration
+4. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout État ou organisation d’intégration
 13
 
 0.814.08
@@ -787,8 +780,8 @@ Droit de vote
 1. Sous réserve des dispositions du par. 2, chaque Partie au présent Protocole dispose d’une voix.
 2. Dans les domaines relevant de leur compétence, les organisations d’intégration
 économique régionale disposent, pour exercer leur droit de vote, d’un nombre de
-voix égal au nombre de leurs Etats membres qui sont Parties. Ces organisations
-n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
+voix égal au nombre de leurs États membres qui sont Parties. Ces organisations
+n’exercent pas leur droit de vote si leurs États membres exercent le leur, et inversement.
 Art. 19
 
 Annexes
@@ -805,7 +798,7 @@ session de la Réunion des Parties.
 3. Le texte de toute proposition d’amendement au présent Protocole est soumis par
 écrit au secrétariat, qui le communique six mois au moins avant la réunion au cours
 de laquelle l’amendement est proposé pour adoption, à toutes les Parties, aux autres
-Etats et organisations d’intégration économique régionale qui ont accepté d’être liés
+États et organisations d’intégration économique régionale qui ont accepté d’être liés
 par le Protocole et pour lesquels il n’est pas encore entré en vigueur, ainsi qu’aux
 Signataires.
 4. Les Parties n’épargnent aucun effort pour parvenir à un accord par consensus sur
@@ -822,7 +815,7 @@ Registre des rejets et transferts de polluants. Prot.
 les Parties présentes à la réunion qui émettent un vote affirmatif ou négatif.
 6. Les amendements au présent Protocole adoptés conformément au par. 4 sont
 soumis par le secrétariat au Dépositaire qui les distribue à toutes les Parties, aux
-autres Etats et organisations d’intégration économique régionale qui ont accepté
+autres États et organisations d’intégration économique régionale qui ont accepté
 d’être liés par le Protocole et pour lesquels il n’est pas encore entré en vigueur, ainsi
 qu’aux Signataires.
 7. Les amendements, autres que les amendements à une annexe, entrent en vigueur
@@ -836,7 +829,7 @@ amendement en donne notification au Dépositaire par écrit dans les douze mois 
 suivent la date de sa communication par le Dépositaire. Le Dépositaire informe sans
 retard toutes les Parties de la réception de cette notification. Une Partie peut à tout
 moment retirer une notification antérieure de non-acceptation, après quoi l’amendement à une annexe entre en vigueur à l’égard de cette Partie.
-9. A l’expiration du délai de douze mois à compter de la date de sa communication
+9. À l’expiration du délai de douze mois à compter de la date de sa communication
 par le Dépositaire aux termes du par. 6, l’amendement à une annexe entre en vigueur
 à l’égard des Parties qui n’ont pas soumis de notification au Dépositaire conformément aux dispositions du par. 8, pour autant que, à la date en question, un tiers au
 plus de ceux qui étaient Parties au moment de l’adoption de l’amendement ait soumis une notification de cette nature.
@@ -874,7 +867,7 @@ Protection de l’équilibre écologique
 
 Examen du respect des dispositions
 
-A sa première session, la Réunion des Parties établit, par consensus, des procédures
+À sa première session, la Réunion des Parties établit, par consensus, des procédures
 et des mécanismes institutionnels de coopération à caractère non judiciaire, non
 conflictuel et consultatif en vue d’évaluer et de promouvoir le respect des dispositions du présent Protocole et de traiter les cas de non-respect. Lorsqu’elle établit ces
 procédures et mécanismes, la Réunion des Parties se pose, entre autres, la question
@@ -889,7 +882,7 @@ ou de l’application du présent Protocole, ces Parties s’efforcent de le ré
 de négociation ou par tout autre moyen pacifique de règlement des différends
 qu’elles jugent acceptable.
 2. Lorsqu’il signe, ratifie, accepte, approuve le présent Protocole ou y adhère, ou à
-tout moment par la suite, un Etat peut signifier par écrit au Dépositaire que, pour les
+tout moment par la suite, un État peut signifier par écrit au Dépositaire que, pour les
 différends qui n’ont pas été réglés conformément au par. 1, il accepte de considérer
 comme obligatoires l’un des deux ou les deux moyens de règlement ci-après dans
 ses relations avec toute Partie acceptant la même obligation:
@@ -913,8 +906,8 @@ Signature
 Le présent Protocole est ouvert à la signature à Kiev (Ukraine) du 21 au 23 mai 2003
 à l’occasion de la cinquième Conférence ministérielle «Un environnement pour
 l’Europe», puis au Siège de l’Organisation des Nations Unies à New York jusqu’au
-31 décembre 2003, pour tous les Etats qui sont Membres de l’Organisation des
-Nations Unies ainsi que les organisations d’intégration économique régionale constituées par des Etats souverains Membres de l’Organisation auxquelles des Etats
+31 décembre 2003, pour tous les États qui sont Membres de l’Organisation des
+Nations Unies ainsi que les organisations d’intégration économique régionale constituées par des États souverains Membres de l’Organisation auxquelles des États
 membres ont donné compétence dans des domaines régis par le présent Protocole,
 notamment pour conclure des accords dans ces domaines.
 Art. 25
@@ -935,14 +928,14 @@ Art. 26
 Ratification, acceptation, approbation et adhésion
 
 1. Le présent Protocole est soumis à la ratification, l’acceptation ou l’approbation
-des Etats et des organisations d’intégration économique régionale signataires visés à
+des États et des organisations d’intégration économique régionale signataires visés à
 l’art. 24.
-2. Le présent Protocole est ouvert à l’adhésion des Etats et organisations d’intégration économique régionale visés à l’art. 24 à compter du 1er janvier 2004.
+2. Le présent Protocole est ouvert à l’adhésion des États et organisations d’intégration économique régionale visés à l’art. 24 à compter du 1er janvier 2004.
 3. Toute organisation d’intégration économique régionale visée à l’art. 24 qui
-devient Partie au présent Protocole sans qu’aucun de ses Etats membres n’y soit
-Partie est liée par toutes les obligations qui découlent du présent Protocole. Lorsqu’un ou plusieurs Etats membres d’une telle organisation sont Parties au présent
-Protocole, cette organisation et ses Etats membres conviennent de leurs responsabilités respectives dans l’exécution des obligations qu’il leur impose. En pareil cas,
-l’organisation et les Etats membres ne sont pas habilités à exercer concurremment
+devient Partie au présent Protocole sans qu’aucun de ses États membres n’y soit
+Partie est liée par toutes les obligations qui découlent du présent Protocole. Lorsqu’un ou plusieurs États membres d’une telle organisation sont Parties au présent
+Protocole, cette organisation et ses États membres conviennent de leurs responsabilités respectives dans l’exécution des obligations qu’il leur impose. En pareil cas,
+l’organisation et les États membres ne sont pas habilités à exercer concurremment
 les droits qui découlent du présent Protocole.
 4. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations d’intégration économique régionale visées à l’art. 24 indiquent l’étendue de leur compétence à l’égard des matières dont traite le présent
 Protocole. En outre, ces organisations informent le Dépositaire de toute modification
@@ -954,13 +947,13 @@ Entrée en vigueur
 1. Le présent Protocole entre en vigueur le quatre-vingt-dixième jour qui suit la
 date de dépôt du seizième instrument de ratification, d’acceptation, d’approbation
 ou d’adhésion.
-2. Aux fins du par. 1, l’instrument déposé par une organisation d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés par les Etats membres de
+2. Aux fins du par. 1, l’instrument déposé par une organisation d’intégration économique régionale ne s’ajoute pas à ceux qui sont déposés par les États membres de
 cette organisation.
-3. A l’égard de chaque Etat ou organisation d’intégration économique régionale qui
+3. À l’égard de chaque État ou organisation d’intégration économique régionale qui
 ratifie, accepte ou approuve le présent Protocole ou y adhère après le dépôt du
 seizième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, le
 Protocole entre en vigueur le quatre-vingt-dixième jour qui suit la date du dépôt par
-cet Etat ou cette organisation de son instrument de ratification, d’acceptation,
+cet État ou cette organisation de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
 Art. 28
 
@@ -971,7 +964,7 @@ Art. 29
 
 Dénonciation
 
-A tout moment après l’expiration d’un délai de trois ans commençant à courir à la
+À tout moment après l’expiration d’un délai de trois ans commençant à courir à la
 date d’entrée en vigueur du présent Protocole à l’égard d’une Partie, cette Partie peut
 dénoncer l’instrument par notification écrite adressée au Dépositaire. Cette dénonciation prend effet le quatre-vingt-dixième jour qui suit la date de réception de sa
 notification par le Dépositaire.
@@ -1024,6 +1017,7 @@ e)
 f)
 
 *
+10 employés
 *
 Avec un apport
 thermique de
@@ -1032,9 +1026,8 @@ thermique de
 Cokeries
 *
 Broyeurs à charbon
-Avec une
-capacité d’une
-tonne par heure
+Avec une capacité d’une tonne
+par heure
 Installations pour la fabrication des produits à base *
 de charbon et de combustibles non fumigènes
 solides
@@ -1057,6 +1050,11 @@ i) Par laminage à chaud
 b)
 c)
 
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
+
 ii) Par forgeage à l’aide de marteaux
 
 iii) Application de couches de protection de métal
@@ -1064,23 +1062,14 @@ en fusion
 
 *
 
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
-
 10 employés
 
-10 employés
+Avec une capacité de 2,5 tonnes
+par heure
 
-Avec une
-capacité de 2,5
-tonnes par heure
-
-Avec une
-capacité de 20
-tonnes d’acier
-brut par heure
+Avec une capacité de 20 tonnes
+d’acier brut par
+heure
 Avec une énergie
 de frappe de
 50 kilojoules par
@@ -1090,11 +1079,10 @@ calorifique mise
 en œuvre est
 supérieure à
 20 MW
-Avec une
-capacité de
-traitement de 2
-tonnes d’acier
-brut par heure
+Avec une capacité de traitement
+de 2 tonnes
+d’acier brut par
+heure
 
 19
 
@@ -1111,6 +1099,9 @@ Seuil d’activité
 d)
 
 Fonderies de métaux ferreux
+
+Avec une capacité de production de 20 tonnes
+par jour
 
 e)
 
@@ -1129,8 +1120,7 @@ etc.)
 f)
 
 Installations de traitement de surface de métaux et
-matières plastiques utilisant un procédé
-électrolytique ou chimique
+matières plastiques utilisant un procédé électrolytique ou chimique
 
 3.
 
@@ -1148,6 +1138,7 @@ Installations destinées à la production:
 i) De clinker (ciment) dans des fours rotatifs
 
 d)
+e)
 
 20
 
@@ -1156,14 +1147,9 @@ sur le nombre
 d’employés
 (colonne 2)
 
-Avec une capacité de
-production de 20
-tonnes par jour
 *
 
-Avec une
-capacité de
-fusion de
+Avec une capacité de fusion de
 4 tonnes par jour
 pour le plomb et
 le cadmium ou
@@ -1182,25 +1168,26 @@ Lorsque la superficie du site est
 égale à
 25 hectares
 
-Avec une
-capacité de
-production de
-500 tonnes par
-jour
+Avec une capacité de production
+de 500 tonnes
+par jour
 ii) De chaux dans des fours rotatifs
-Avec une
-capacité de
-production
+Avec une capacité de production
 supérieure à
 50 tonnes par
 jour
-iii) De clinker ou de chaux dans d’autres types de Avec une
-fours
-capacité de
-production de 50
-tonnes par jour
+iii) De clinker ou de chaux dans d’autres types de Avec une capacifours
+té de production
+de 50 tonnes par
+jour
 Installations destinées à la production d’amiante et *
 à la fabrication de produits à base d’amiante
+Installations destinées à la fabrication du verre, y
+Avec une capacicompris celles destinées à la fabrication de fibres
+té de fusion de
+de verre
+20 tonnes par
+jour
 
 0.814.08
 
@@ -1210,19 +1197,10 @@ No
 
 Activité
 
-Seuil d’activité
-
-e)
-
-Installations destinées à la fabrication du verre, y
-compris celles destinées à la fabrication de fibres
-de verre
-
 f)
 
 Installations destinées à la fusion de matières
-minérales, y compris celles destinées à la
-production de fibres minérales
+minérales, y compris celles destinées à la production de fibres minérales
 
 g)
 
@@ -1230,28 +1208,6 @@ Installations destinées à la fabrication de produits
 céramiques par cuisson, notamment de tuiles, de
 briques (simples ou réfractaires), de carrelages, de
 grès ou de porcelaines
-
-Avec une
-capacité de
-fusion de
-20 tonnes par
-jour
-Avec une
-capacité de
-fusion de
-20 tonnes par
-jour
-Avec une
-capacité de
-production de 75
-tonnes par jour,
-ou une capacité
-de four de 4 m3
-et avec une
-densité
-d’empilage de
-300 kg/m3 par
-four
 
 4.
 
@@ -1263,12 +1219,10 @@ Installations chimiques destinées à la fabrication
 *
 industrielle de produits chimiques organiques de
 base, tels que:
-i) Hydrocarbures simples (linéaires ou
-cycliques, saturés ou insaturés, aliphatiques
-ou aromatiques)
+i) Hydrocarbures simples (linéaires ou cycliques, saturés ou insaturés, aliphatiques ou
+aromatiques)
 ii) Hydrocarbures oxygénés, notamment alcools,
-aldéhydes, cétones, acides carboxyliques,
-esters, acétates, éthers, peroxydes, résines
+aldéhydes, cétones, acides carboxyliques, esters, acétates, éthers, peroxydes, résines
 époxydes
 iii) Hydrocarbures sulfurés
 iv) Hydrocarbures azotés, notamment amines,
@@ -1282,11 +1236,16 @@ synthétiques, fibres à base de cellulose)
 ix) Caoutchoucs synthétiques
 x) Colorants et pigments
 xi) Tensioactifs et agents de surface
-*
 Installations chimiques destinées à la fabrication
+*
 industrielle de produits chimiques inorganiques de
 base, tels que:
+i) Gaz, notamment ammoniac, chlore ou chlorure
+d’hydrogène, fluor ou fluorure d’hydrogène,
+oxydes de carbone, composés soufrés, oxydes
+d’azote, hydrogène, dioxyde de soufre, dichlorure de carbonyle
 
+Seuil d’activité
 (colonne 1)
 
 b)
@@ -1295,6 +1254,19 @@ Seuil fondé
 sur le nombre
 d’employés
 (colonne 2)
+
+Avec une capacité de fusion de
+20 tonnes par
+jour
+Avec une capacité de production
+de 75 tonnes par
+jour, ou une
+capacité de four
+de 4 m3 et avec
+une densité
+d’empilage de
+300 kg/m3 par
+four
 
 10 employés
 
@@ -1317,10 +1289,6 @@ d)
 e)
 f)
 
-i) Gaz, notamment ammoniac, chlore ou chlorure
-d’hydrogène, fluor ou fluorure d’hydrogène,
-oxydes de carbone, composés soufrés, oxydes
-d’azote, hydrogène, dioxyde de soufre, dichlorure de carbonyle
 ii) Acides, notamment acide chromique, acide
 fluorhydrique, acide phosphorique, acide nitrique, acide chlorhydrique, acide sulfurique,
 oléum, acides sulfurés
@@ -1358,7 +1326,6 @@ Installations pour l’incinération des déchets
 municipaux
 
 b)
-
 c)
 
 Installations pour l’élimination des déchets non
@@ -1368,6 +1335,15 @@ d)
 
 Décharges (à l’exclusion des décharges de déchets
 inertes)
+
+e)
+
+Installations destinées à l’élimination ou au recyclage de carcasses et de déchets d’animaux
+
+f)
+
+Installations municipales d’épuration des eaux
+usées
 
 22
 
@@ -1385,19 +1361,20 @@ Recevant
 10 employés
 10 tonnes par
 jour
-Avec une
-capacité de
-3 tonnes par
+Avec une capacité de 3 tonnes par
 heure
-Avec une
-capacité de
-50 tonnes par
-jour
+Avec une capacité de 50 tonnes
+par jour
 Recevant
 10 tonnes par
 jour ou avec une
 capacité totale de
 25 000 tonnes
+Avec une capacité de traitement
+de 10 tonnes par
+jour
+Avec une capacité de 100 000
+équivalentshabitants
 
 0.814.08
 
@@ -1409,35 +1386,16 @@ Activité
 
 Seuil d’activité
 
-e)
-
-Installations destinées à l’élimination ou au
-recyclage de carcasses et de déchets d’animaux
-
-f)
-
-Installations municipales d’épuration des eaux
-usées
-
 g)
 
 Installations industrielles autonomes d’épuration
 des eaux usées issues de l’une ou de plusieurs des
 activités figurant dans la présente annexe
 
-Avec une
-capacité de
-traitement de
-10 tonnes par
-jour
-Avec une
-capacité de
-100 000
-équivalentshabitants
-Avec une
-capacité de
-10 000 m3 par
-jour
+Avec une capacité de 10 000 m3
+par jour
+
+(colonne 1)
 
 6.
 
@@ -1446,35 +1404,17 @@ Fabrication et transformation du papier et du bois
 a)
 
 Installations industrielles destinées à la fabrication
-de pâte à papier à partir de bois ou d’autres
-matières fibreuses
+de pâte à papier à partir de bois ou d’autres matières fibreuses
 Installations industrielles destinées à la fabrication
 de papier et de carton et d’autres produits dérivés
 du bois (tels que l’aggloméré, le panneau de fibres
 ou le contreplaqué)
-
-(colonne 1)
+Installations industrielles destinées à la conservation du bois et des produits dérivés du bois au
+moyen de substances chimiques
 
 b)
 
 c)
-
-Installations industrielles destinées à la
-conservation du bois et des produits dérivés du
-bois au moyen de substances chimiques
-
-7.
-
-Elevage intensif et aquaculture
-
-a)
-
-Installations destinées à l’élevage intensif de
-volailles ou de porcs
-
-b)
-
-Aquaculture intensive
 
 *
 
@@ -1485,32 +1425,57 @@ d’employés
 
 10 employés
 
-Avec une
-capacité de
-production de
-20 tonnes par
+Avec une capacité de production
+de 20 tonnes par
 jour
-Avec une
-capacité de
-50 m3 par jour
+Avec une capacité de 50 m3 par
+jour
+
+7.
+
+Élevage intensif et aquaculture
+
+a)
+
+Installations destinées à l’élevage intensif de
+volailles ou de porcs
+
+b)
+
+Aquaculture intensive
+
+8.
+
+Produits d’origine animale et végétale issus de l’industrie alimentaire et des boissons
+
+a)
+
+Abattoirs
+
+b)
+
+Traitement et transformation destinés à la fabrication de produits alimentaires et de boissons à partir
+de:
 
 i) Disposant de
-40 000
-emplacements pour
-la volaille
+40 000 emplacements
+pour la volaille
 ii) Disposant de
-2000
-emplacements pour
-porcs de
-production
-(plus de 30
-kg)
+2000 emplacements pour
+porcs de production (plus
+de 30 kg)
 iii) Disposant de
 750 emplacements pour
 truies
 1000 tonnes de
 poissons et de
 crustacés par an
+
+Avec une capacité de production de carcasses
+de 50 tonnes par
+jour
+
+10 employés
 
 10 employés
 
@@ -1528,23 +1493,8 @@ Activité
 
 (colonne 1)
 
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
+c)
 
-8.
-
-Produits d’origine animale et végétale issus de l’industrie alimentaire et des boissons
-
-a)
-
-Abattoirs
-
-b)
-
-Traitement et transformation destinés à la fabrication de produits alimentaires et de boissons à partir
-de:
 i) Matières premières animales (autres que le lait) Avec une capacité de production
 de produits finis
 de 75 tonnes par
@@ -1563,8 +1513,6 @@ Avec une quantité de lait reçue
 jour (valeur
 moyenne sur une
 base annuelle)
-
-c)
 
 9.
 
@@ -1589,17 +1537,24 @@ pour les opérations d’apprêt, d’impression, de
 revêtement, de dégraissage, d’imperméabilisation,
 de collage, de peinture, de nettoyage ou
 d’imprégnation
+Installations destinées à la fabrication de carbone
+(charbon dur) ou d’électrographite par combustion
+ou graphitisation
+Installations destinées à la construction, à la
+peinture ou au décapage de bateaux
+
+d)
+e)
 
 24
 
-Avec une capacité de production de carcasses
-de 50 tonnes par
-jour
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
 
-10 employés
-
-10 employés
-Avec une capacité de traitement
+Avec une capa10 employés
+cité de traitement
 de 10 tonnes par
 jour
 Avec une capacité de traitement
@@ -1610,39 +1565,14 @@ Avec une capacité de consommation de 150 kg
 par heure ou de
 200 tonnes par
 an
-
-0.814.08
-
-Registre des rejets et transferts de polluants. Prot.
-
-No
-
-Activité
-
-Seuil d’activité
-
-d)
-
-Installations destinées à la fabrication de carbone
-(charbon dur) ou d’électrographite par combustion
-ou graphitisation
-Installations destinées à la construction, à la
-peinture ou au décapage de bateaux
-
 *
-
-(colonne 1)
-
-e)
-
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
-
 Avec une capacité d’accueil de
 bateaux de 100 m
 de long
+
+Registre des rejets et transferts de polluants. Prot.
+
+0.814.08
 
 Notes explicatives:
 La colonne 1 indique les seuils d’activités visés au par. 1 a) de l’art. 7.
@@ -1712,11 +1642,6 @@ Chlorofluorocarbones (CFC)
 Halons
 
 Seuil de rejet (colonne 1)
-
-Seuil de transfert
-de polluants hors
-du site
-
 Dans
 l’atmosphère
 (colonne 1a)
@@ -1724,6 +1649,10 @@ l’atmosphère
 Dans l’eau
 
 Dans le sol
+
+Seuil de transfert
+de polluants hors
+du site
 
 (colonne 1b)
 
@@ -2300,9 +2229,9 @@ Benzène
 100-41-4
 
 Diphényléthers bromés (PBDE)
-Ethoxylates de nonylphénol (NP/NPE) et substances
+Éthoxylates de nonylphénol (NP/NPE) et substances
 associées
-Ethylbenzène
+Éthylbenzène
 
 66
 67
@@ -2434,9 +2363,9 @@ ou d’utilisation
 10 000
 10 000
 
-(en BTEX)a
-
 200
+
+(en BTEX)a
 
 (en BTEX)a
 
@@ -2727,8 +2656,7 @@ Traitement biologique non spécifié ailleurs dans la présente annexe, aboutiss
 
 Traitement physico-chimique non spécifié ailleurs dans la présente annexe,
 aboutissant à des composés ou à des mélanges qui sont éliminés selon l’un
-des procédés énumérés dans la présente partie (par exemple évaporation,
-séchage, calcination, neutralisation, précipitation).
+des procédés énumérés dans la présente partie (par exemple évaporation, séchage, calcination, neutralisation, précipitation).
 
 –
 
@@ -2779,8 +2707,6 @@ Recyclage ou récupération des métaux ou des composés métalliques.
 
 Registre des rejets et transferts de polluants. Prot.
 
-0.814.08
-
 –
 
 Recyclage ou récupération d’autres matières inorganiques.
@@ -2797,13 +2723,15 @@ Récupération des produits servant à capter les polluants.
 
 Récupération des produits provenant des catalyseurs.
 
+0.814.08
+
 –
 
 Régénération ou autres réemplois des huiles usées.
 
 –
 
-Epandage sur le sol au profit de l’agriculture ou de l’écologie.
+Épandage sur le sol au profit de l’agriculture ou de l’écologie.
 
 –
 
@@ -2812,7 +2740,7 @@ mentionnées dans la présente partie.
 
 –
 
-Echange de déchets en vue de les soumettre à l’une des opérations mentionnées dans la présente partie.
+Échange de déchets en vue de les soumettre à l’une des opérations mentionnées dans la présente partie.
 
 –
 
@@ -2837,8 +2765,7 @@ Parties au présent Protocole.
 2. Le tribunal arbitral se compose de trois membres. Le ou les demandeurs et l’autre
 ou les autres parties au différend nomment un arbitre et les deux arbitres ainsi nommés désignent d’un commun accord le troisième arbitre, lequel préside le tribunal
 arbitral. Ce dernier n’est pas un ressortissant de l’une des parties au différend, n’a
-pas son lieu de résidence habituel sur le territoire de l’une de ces parties, n’est
-employé par aucune d’entre elles et n’a pas traité cette affaire dans l’exercice de
+pas son lieu de résidence habituel sur le territoire de l’une de ces parties, n’est employé par aucune d’entre elles et n’a pas traité cette affaire dans l’exercice de
 quelque autre fonction que ce soit.
 3. Si le président du tribunal arbitral n’a pas été désigné dans les deux mois qui
 suivent la nomination du deuxième arbitre, le Secrétaire exécutif de la Commission
@@ -2913,11 +2840,13 @@ tribunal constitué à cet effet de la même façon que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 23 mai 20163
-Etats parties
+Champ d’application le 22 février 20193
+États parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne
@@ -2937,9 +2866,10 @@ Israël*
 Lettonie
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malte
 Moldova
+Monténégro
 Norvège
 Pays-Bas
 Pologne
@@ -2976,6 +2906,7 @@ Union européenne*
 2 novembre
 20 mai
 23 décembre
+11 octobre
 27 juin
 11 février
 25 septembre
@@ -3018,6 +2949,7 @@ Entrée en vigueur
 2010
 2016 A
 2013
+2017 S
 2008
 2008
 2012
@@ -3054,6 +2986,7 @@ Entrée en vigueur
 31 janvier
 18 août
 23 mars
+9 janvier
 8 octobre
 8 octobre
 24 décembre
@@ -3090,6 +3023,7 @@ Entrée en vigueur
 2011
 2016
 2014
+2018
 2009
 2009
 2012
@@ -3105,16 +3039,18 @@ Entrée en vigueur
 2016
 2009
 
-RO 2009 5168, 2012 1665, 2016 1659.
+RO 2009 5133, 2012 1665, 2016 1659, 2019 851.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Registre des rejets et transferts de polluants. Prot.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 0.814.08
 
