@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "813.120"
 title: "Regolamento concernente l’esercizio di un’attività sanitaria da parte degli operatori sanitari"
 lang: "it"
-version: "2018-11-16"
-source: "https://www.lexfind.ch/tolv/132000/it"
+version: "2019-02-22"
+source: "https://www.lexfind.ch/tolv/132004/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23501"
 format: "pdf"
 ---
@@ -154,6 +154,14 @@ c) per quanto riguarda i pazienti a rischio deve concordare il trattamento con i
 4Il naturopata e il terapista complementare con diploma federale sottostanno agli obblighi e limiti di
 cui all’art. 63b della legge sanitaria, ritenuto che il naturopata con diploma federale in medicina
 tradizionale cinese MTC è autorizzato d’ufficio ad eseguire le punzioni richieste dall’agopuntura.
+Disposizione transitoria relativa
+ai terapisti complementari
+Art. 7a2 A coloro che hanno sostenuto con successo, prima del 1° settembre 2018, l’esame
+cantonale per l’ottenimento dell’autorizzazione di esercizio quale terapista complementare di cui
+all’art. 63a della legge e a coloro che il 1° settembre 2018 erano validamente iscritti a un percorso
+formativo «tronco comune» riconosciuto dall’Organizzazione del mondo del Lavoro terapia
+complementare (OmL TC) si applica il diritto previgente la modifica dell’11 dicembre 2017 della
+legge.
 Entrata in vigore
 Art. 8
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi ed entra in vigore
@@ -161,4 +169,7 @@ il 1° settembre 2018.
 
 Pubblicato nel BU 2018, 284.
 
+2
+
+Art. introdotto dal R 20.2.2019; in vigore dal 22.2.2019 - BU 2019, 56.
 3
