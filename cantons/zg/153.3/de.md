@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/102323/de"
+version: "2019-02-23"
+source: "https://www.lexfind.ch/tolv/102326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 1. Januar 2019)
+Vom 28. November 2017 (Stand 23. Februar 2019)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwal­
@@ -929,11 +929,9 @@ heim Zug» vom 29. August 19681));
 b) Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über
 den Entschädigungsfonds für Tierverluste vom 22. September
 19982));
-c) * Kommission für Suchtprobleme (§ 12 Abs. 1 des Einführungs­
-gesetzes zum Bundesgesetz über die Betäubungsmittel (EG
-BetmG) vom 6. September 19793));
+c) * …
 d) * Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. Au­
-gust 20024)).
+gust 20023)).
 § 13
 Organisationshandbuch
 1
@@ -950,13 +948,11 @@ schieden.
 1)
 2)
 3)
-4)
 
 16
 
 BGS 868.7
 BGS 925.161
-BGS 823.5
 BGS 417.1
 
 153.3
@@ -1006,6 +1002,10 @@ Inkrafttreten
 
 01.01.2019
 
+19.02.2019
+
+23.02.2019
+
 Element
 Erlass
 § 12 Abs. 1,
@@ -1028,6 +1028,8 @@ Erlass
 4., c)
 § 12 Abs. 1,
 4., d)
+§ 12 Abs. 1,
+4., c)
 
 Änderung
 Erstfassung
@@ -1072,6 +1074,10 @@ GS 2018/065
 eingefügt
 
 GS 2018/065
+
+aufgehoben
+
+GS 2019/016
 
 17
 
@@ -1089,6 +1095,7 @@ Erlass
 § 12 Abs. 1, 2.
 § 12 Abs. 1, 3., a)
 § 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., c)
 § 12 Abs. 1, 4., d)
 
 18
@@ -1104,6 +1111,7 @@ Beschluss
 18.12.2018
 30.05.2017
 18.12.2018
+19.02.2019
 18.12.2018
 
 Inkrafttreten
@@ -1117,6 +1125,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+23.02.2019
 01.01.2019
 
 Änderung
@@ -1130,6 +1139,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 eingefügt
 
 GS Fundstelle
@@ -1143,4 +1153,5 @@ GS 2018/056
 GS 2018/065
 GS 2018/061
 GS 2018/065
+GS 2019/016
 GS 2018/065
