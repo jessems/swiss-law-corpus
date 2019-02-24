@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/121680/de"
+version: "2019-02-25"
+source: "https://www.lexfind.ch/tolv/121684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ a. im
 Schülern.
 Allgemeinen
 
-1. 1. 17 - 95
+1. 4. 19 - 104
 
 1
 
@@ -138,7 +138,7 @@ Schulleitung.
 Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren.
 Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.7
 
-1. 1. 17 - 95
+1. 4. 19 - 104
 
 3
 
@@ -218,7 +218,7 @@ einer Prüfung und einer Probezeit abhängig.
 § 15.7 Die Leistungen der Schülerinnen und Schüler werden in Promotion
 Zeugnissen mit Noten bewertet. Der Bildungsrat legt die Promotionsbedingungen fest.
 
-1. 1. 17 - 95
+1. 4. 19 - 104
 
 5
 
@@ -308,7 +308,7 @@ die Schulleiterkonferenz.
 2 Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen
 den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-1. 1. 17 - 95
+1. 4. 19 - 104
 
 7
 
@@ -327,11 +327,29 @@ Delegiertenversammlung. Deren Kosten sowie die Kosten der Versammlungen trägt d
 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
 2. zu neuen Schulkonzepten.
 
-F. Finanzen
+F. Ausgleich behinderungsbedingter Erschwernisse18
+§ 30 b.18 1 Der Kanton trägt die Kosten zum Ausgleich behinderungsbedingter Erschwernisse für Schülerinnen und Schüler kantonaler Mittelschulen mit Wohnsitz im Kanton Zürich für:
+1. Hilfsmittel,
+2. Beratung und Unterstützung durch eine Fachstelle,
+3. ausbildungsbedingte Transportkosten.
+2 Die Leistungspflicht endet mit dem Abschluss der obligatorischen
+Schulpflicht. Leistungspflichten Dritter gehen der Leistungspflicht des
+Kantons vor.
+3 Über die Finanzierung von Massnahmen mit Kostenfolge entscheidet die für das Bildungswesen zuständige Direktion. Über Massnahmen ohne Kostenfolge und über die Verwendung von Hilfsmitteln
+entscheidet die Schulleitung.
+
+G.19 Finanzen
 Finanzierung
 
 § 31. 1 Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert
 finanziert.
+
+8
+
+Mittelschulgesetz (MSG)
+
+413.21
+
 2 Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an
 die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden
 einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl
@@ -340,31 +358,20 @@ der in einer Gemeinde wohnhaften Schülerinnen und Schüler des
 3 Die Beiträge sollen mittelfristig die Hälfte der Kosten für die
 Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.10
 
-Benutzungsgebühren
-
-§ 32. 1 Die Schulleitung setzt angemessene Gebühren für die Benutzung von Einrichtungen und Räumlichkeiten durch Dritte fest.
+§ 32. 1 Die Schulleitung setzt angemessene Gebühren für die Be- Benutzungsgebühren
+nutzung von Einrichtungen und Räumlichkeiten durch Dritte fest.
 2 Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für gemeinnützige Veranstaltungen kann eine Reduktion oder ein Erlass vorgesehen werden.
-
-Schulgeld
-
-§ 33. 1 Der Unterricht ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich unentgeltlich.
+§ 33. 1 Der Unterricht ist für Schülerinnen und Schüler mit Wohn- Schulgeld
+sitz im Kanton Zürich unentgeltlich.
 2 Von Schülerinnen und Schülern, die im Kanton Zürich keinen
 Wohnsitz haben, wird ein Schulgeld erhoben. Der Regierungsrat setzt
 die Höhe fest. Er kann den Begriff des Wohnsitzes näher bestimmen
 und weitere Vollziehungsbestimmungen erlassen.
-
-8
-
-Mittelschulgesetz (MSG)
-
-413.21
-
 3 Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.2
 4 Für besondere Veranstaltungen wie Fachwochen, Exkursionen
 und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
 5 An die Kosten für die von den Schülerinnen und Schülern persönlich benötigten Lehrmittel und Unterrichtsmaterialien werden keine
 Beiträge ausgerichtet.
-
 § 34. Der Regierungsrat kann mit anderen Kantonen Vereinba- Vereinbarungen
 mit anderen
 rungen über Schulbeiträge abschliessen.
@@ -374,24 +381,8 @@ Kantonen
 § 35.7 Die Errichtung und Führung nichtstaatlicher Mittelschulen Bewilligung
 bedarf der Bewilligung der für das Bildungswesen zuständigen Direktion, sofern die Ausbildung innerhalb der Schulpflicht beginnt und der
 Unterricht an die Stelle des obligatorischen öffentlichen Unterrichts tritt.
-§ 36. 1 Die für das Bildungswesen zuständige Direktion entschei- Anerkennung
-det über die kantonale Anerkennung von Bildungsabschlüssen. Sie er- von
-lässt Bestimmungen über die Anerkennung und das Anerkennungs- Ausbildungsabschlüssen
-verfahren.7
-2 Die Ausbildungsabschlüsse nichtstaatlicher Mittelschulen werden
-kantonal anerkannt, wenn die Ausbildungsmöglichkeiten im öffentlichen Interesse liegen, die Bildungsziele erreicht werden und Gewähr
-für einen Unterricht besteht, der den Anforderungen der staatlichen
-Schulen des gleichen Schultypus entspricht.
-3 Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr
-erfüllt sind.
-§ 37.11 1 Der Kanton kann an nichtstaatliche Mittelschulen mit Finanzielle
-schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler Leistungen
-mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens
-zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für
-die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
-2 Die Verordnung5 regelt die Einzelheiten.
 
-1. 1. 17 - 95
+1. 4. 19 - 104
 
 9
 
@@ -399,6 +390,27 @@ die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Ka
 
 Mittelschulgesetz (MSG)
 
+Anerkennung
+von
+Ausbildungsabschlüssen
+
+§ 36. 1 Die für das Bildungswesen zuständige Direktion entscheidet über die kantonale Anerkennung von Bildungsabschlüssen. Sie erlässt Bestimmungen über die Anerkennung und das Anerkennungsverfahren.7
+2 Die Ausbildungsabschlüsse nichtstaatlicher Mittelschulen werden
+kantonal anerkannt, wenn die Ausbildungsmöglichkeiten im öffentlichen Interesse liegen, die Bildungsziele erreicht werden und Gewähr
+für einen Unterricht besteht, der den Anforderungen der staatlichen
+Schulen des gleichen Schultypus entspricht.
+3 Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr
+erfüllt sind.
+
+Finanzielle
+Leistungen
+
+§ 37.11 1 Der Kanton kann an nichtstaatliche Mittelschulen mit
+schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler
+mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens
+zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für
+die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
+2 Die Verordnung5 regelt die Einzelheiten.
 3 Die für das Bildungswesen zuständige Direktion verfügt die Höhe
 der Subvention und legt die Auflagen fest. Sie erhält Einblick in die
 Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
@@ -420,19 +432,22 @@ Rechtspflege
 
 § 39.9 1 Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem
 Rekurs an die für das Bildungswesen zuständige Direktion.
+
+10
+
+Mittelschulgesetz (MSG)
+
+413.21
+
 2 Entscheide der nichtstaatlichen Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterliegen dem Rekurs an
 die für das Bildungswesen zuständige Direktion, soweit öffentliches
 Recht angewendet wird.
 
 5. Teil: Schluss- und Übergangsbestimmungen
-Verordnung
-
 § 40. 1 Der Regierungsrat erlässt die Verordnung5.
+Verordnung
 2 Die Ausführungsbestimmungen von § 37 bedürfen der Genehmigung des Kantonsrates.
-
-Aufhebung bisherigen Rechts
-
-§ 41. Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze
+§ 41. Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze Aufhebung bisherigen Rechts
 aufgehoben:
 a. das Gesetz über die Kantonsschule Zürcher Oberland vom 5. Oktober 1952
 b. das Gesetz über die Errichtung weiterer Mittelschulen im Kanton
@@ -441,13 +456,6 @@ c. das Gesetz betreffend die Übernahme der Töchterschule der Stadt
 Zürich durch den Staat vom 2. März 1975
 d. das Gesetz betreffend die Übernahme der Mädchenschule der
 Stadt Winterthur durch den Staat vom 2. März 1975.
-
-10
-
-Mittelschulgesetz (MSG)
-
-413.21
-
 § 42. Die nachfolgenden Gesetze werden wie folgt geändert:
 a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .6
 b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .6
@@ -469,7 +477,19 @@ In Kraft seit 1. November 1999 (OS 55, 501).
 Kraft seit 1. Juli 2003 (OS 58, 153).
 8 Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885).
 In Kraft seit 1. Juli 2003 (OS 58, 153).
-9 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
+2
+
+1. 4. 19 - 104
+
+11
+
+413.21
+
+9
+
+Mittelschulgesetz (MSG)
+
+Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
 Kraft seit 1. Januar 2004 (OS 58, 271).
 10 Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft
 seit 1. Januar 2004 (OS 58, 373).
@@ -489,8 +509,9 @@ seit 1. August 2016.
 17 Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
-2
+18 Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit
+25. Februar 2019.
+19 Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit
+25. Februar 2019.
 
-1. 1. 17 - 95
-
-11
+12
