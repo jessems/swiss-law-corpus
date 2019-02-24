@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20180101-de-pdf-a.pdf"
+version: "2019-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20190225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20190225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2018)
+(Stand am 25. Februar 2019)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die Mitgliedstaaten der Organisation für
@@ -876,7 +876,7 @@ Staaten beglaubigte Abschriften.
 
 Gegenseitige Amtshilfe in Steuersachen
 
-Geltungsbereich am 27. Juni 20172
+Geltungsbereich am 25. Februar 20192
 Vertragsstaaten
 
 Ratifikation
@@ -885,9 +885,12 @@ Inkrafttreten
 
 Albanien*
 Andorra*
+Antigua und Barbuda*
 Argentinien*
 Aserbaidschan*
 Australien*
+Bahamas*
+Bahrain*
 Barbados*
 Belgien*
 Belize*
@@ -895,19 +898,48 @@ Brasilien*
 Bulgarien*
 Chile*
 China*
+China-Hongkong*
+China-Macau*
 Cook-Inseln*
 Costa Rica*
 Deutschland*
+Dänemark*
+Färöer
+Grönland
+Estland*
+Finnland*
+Frankreich*
+Frankreich-Neukaledonien*
+Georgien*
+Ghana*
+Grenada*
+Griechenland*
+Guatemala*
+Indien*
+Indonesien*
+Irland*
+Island*
+Israel*
+Italien*
+Jamaika*
+Japan*
+Kamerun*
 
 8. August
 2013
 28. August
 2016
+16. Oktober
+2018
 13. September 2012
 29. Mai
 2015
 30. August
 2012
+26. April
+2018
+3. Mai
+2018
 4. Juli
 2016
 8. Dezember 2014
@@ -921,61 +953,16 @@ Deutschland*
 2016
 16. Oktober
 2015
+16. Oktober
+2015
+16. Oktober
+2015
 29. Mai
 2017
 5. April
 2013
 28. August
 2015
-
-1. Dezember 2013
-1. Dezember 2016
-1. Januar
-2013
-1. September 2015
-1. Dezember 2012
-1. November 2016
-1. April
-2015
-1. September 2013
-1. Oktober
-2016
-1. Juli
-2016
-1. November 2016
-1. Februar
-2016
-1. September 2017
-1. August
-2013
-1. Dezember 2015
-
-Dänemark*
-Färöer
-Grönland
-Estland*
-Finnland*
-Frankreich*
-Georgien*
-Ghana*
-Griechenland*
-Guatemala*
-Indien*
-Indonesien*
-Irland*
-Island*
-Israel*
-Italien*
-Japan*
-Kamerun*
-Kanada*
-Kasachstan*
-Kolumbien*
-Korea (Süd-)*
-Kroatien*
-Lettland*
-Libanon*
-
 28. Januar
 2011
 28. Januar
@@ -986,10 +973,13 @@ Libanon*
 2014
 21. Dezember 2010
 13. Dezember 2011
+1. Dezember 2018
 28. Februar
 2011
 29. Mai
 2013
+31. Mai
+2018
 29. Mai
 2013
 9. Juni
@@ -1006,24 +996,42 @@ Libanon*
 2016
 17. Januar
 2012
+29. November 2018
 28. Juni
 2013
 30. Juni
 2015
-21. November 2013
-8. April
-2015
-19. März
-2014
-26. März
-2012
-28. Februar
-2014
-15. Juli
-2014
-12. Mai
-2017
 
+1. Dezember 2013
+1. Dezember 2016
+1. Februar
+2019
+1. Januar
+2013
+1. September 2015
+1. Dezember 2012
+1. August
+2018
+1. September 2018
+1. November 2016
+1. April
+2015
+1. September 2013
+1. Oktober
+2016
+1. Juli
+2016
+1. November 2016
+1. Februar
+2016
+1. Februar
+2016
+1. Februar
+2016
+1. September 2017
+1. August
+2013
+1. Dezember 2015
 1. Juni
 2011
 1. Juni
@@ -1035,9 +1043,11 @@ Libanon*
 2011
 1. April
 2012
+1. Dezember 2018
 1. Juni
 2011
 1. September 2013
+1. September 2018
 1. September 2013
 1. Oktober
 2017
@@ -1051,29 +1061,18 @@ Libanon*
 1. Dezember 2016
 1. Mai
 2012
+1. März
+2019
 1. Oktober
 2013
 1. Oktober
 2015
-1. März
-2014
-1. August
-2015
-1. Juli
-2014
-1. Juli
-2012
-1. Juni
-2014
-1. November 2014
-1. September 2017
 
 2
 
 18
 
-AS 2016 5071, 2017 3729 und 2018 25. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2016 5071, 2017 3729, 2018 25, 2019 847. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.652.1
 
@@ -1085,6 +1084,15 @@ Ratifikation
 
 Inkrafttreten
 
+Kanada*
+Kasachstan*
+Katar*
+Kolumbien*
+Korea (Süd-)*
+Kroatien*
+Kuwait*
+Lettland*
+Libanon*
 Liechtenstein*
 Litauen*
 Luxemburg*
@@ -1109,6 +1117,7 @@ Norwegen*
 Österreich*
 Pakistan*
 Panama*
+Peru*
 Polen*
 Portugal*
 Rumänien*
@@ -1121,17 +1130,23 @@ Schweiz*
 Senegal*
 Seychellen*
 Singapur*
-Slowakei*
-Slowenien*
-Spanien*
-St. Kitts und Nevis*
-St. Lucia*
-St. Vincent und die Grenadinen*
-Südafrika*
-Tschechische Republik*
-Tunesien*
-Uganda*
 
+21. November 2013
+8. April
+2015
+17. September 2018
+19. März
+2014
+26. März
+2012
+28. Februar
+2014
+17. August
+2018
+15. Juli
+2014
+12. Mai
+2017
 22. August
 2016
 4. Februar
@@ -1159,6 +1174,21 @@ Uganda*
 29. Mai
 2013
 
+1. März
+2014
+1. August
+2015
+1. Januar
+2019
+1. Juli
+2014
+1. Juli
+2012
+1. Juni
+2014
+1. Dezember 2018
+1. November 2014
+1. September 2017
 1. Dezember 2016
 1. Juni
 2014
@@ -1197,6 +1227,8 @@ Uganda*
 14. Dezember 2016
 16. März
 2017
+28. Mai
+2018
 22. Juni
 2011
 17. November 2014
@@ -1218,22 +1250,6 @@ Uganda*
 2015
 20. Januar
 2016
-21. November 2013
-31. Januar
-2011
-28. September 2012
-25. August
-2016
-21. November 2016
-31. August
-2016
-21. November 2013
-11. Oktober
-2013
-31. Oktober
-2013
-26. Mai
-2016
 
 1. September 2013
 1. September 2013
@@ -1247,6 +1263,7 @@ Uganda*
 2017
 1. Juli
 2017
+1. September 2018
 1. Oktober
 2011
 1. März
@@ -1266,23 +1283,6 @@ Uganda*
 2015
 1. Mai
 2016
-1. März
-2014
-1. Mai
-2011
-1. Januar
-2013
-1. Dezember 2016
-1. März
-2017
-1. Dezember 2016
-1. März
-2014
-1. Februar
-2014
-1. Februar
-2014
-1. September 2016
 19
 
 0.652.1
@@ -1295,9 +1295,22 @@ Ratifikation
 
 Inkrafttreten
 
+Slowakei*
+Slowenien*
+Spanien*
+St. Kitts und Nevis*
+St. Lucia*
+St. Vincent und die Grenadinen*
+Südafrika*
+Tschechische Republik*
+Tunesien*
+Türkei*
+Uganda*
 Ukraine*
 Ungarn*
 Uruguay*
+Vanuatu*
+Vereinigte Arabische Emirate*
 Vereinigtes Königreich*
 Anguilla*
 Bermudas*
@@ -1309,12 +1322,36 @@ Jersey*
 Kaimaninseln*
 Montserrat*
 Turks- und Caicosinseln*
+Vereinigte Staaten3
+Zypern* **
 
+21. November 2013
+31. Januar
+2011
+28. September 2012
+25. August
+2016
+21. November 2016
+31. August
+2016
+21. November 2013
+11. Oktober
+2013
+31. Oktober
+2013
+26. März
+2018
+26. Mai
+2016
 22. Mai
 2013
 7. November 2014
 31. August
 2016
+23. August
+2018
+21. Mai
+2018
 30. Juni
 2011
 1. März
@@ -1337,10 +1374,31 @@ Turks- und Caicosinseln*
 2013
 1. Dezember 2013
 
+1. März
+2014
+1. Mai
+2011
+1. Januar
+2013
+1. Dezember 2016
+1. März
+2017
+1. Dezember 2016
+1. März
+2014
+1. Februar
+2014
+1. Februar
+2014
+1. Juli
+2018
+1. September 2016
 1. September 2013
 1. März
 2015
 1. Dezember 2016
+1. Dezember 2018
+1. September 2018
 1. Oktober
 2011
 1. März
@@ -1363,9 +1421,6 @@ Turks- und Caicosinseln*
 2013
 1. Dezember 2013
 
-Vereinigte Staaten3
-Zypern* **
-
 19. Dezember 2014
 
 1. April
@@ -1377,18 +1432,23 @@ Zypern* **
 Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
 Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
 Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+3
+
+20
+
+Ratifiziert wurde nur das Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25.1.1988. Der französische und englische Text können auf der Internetseite
+des Europarates eingesehen werden:
+www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127
+
+Gegenseitige Amtshilfe in Steuersachen. Übereink.
+
+0.652.1
 
 Vorbehalte und Erklärungen
 Schweiz4
 Vorbehalte zu Art. 2 Abs. 1, 11–17 und 28 Abs. 7 des Übereinkommens:
-
-3
-
-4
-
-20
-
 1.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe a leistet die Schweiz keine
@@ -1399,18 +1459,8 @@ fallen.
 2.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe b leistet die Schweiz keine
-Amtshilfe bei der Vollstreckung von Steuerforderungen gemäss den Arti-
+Amtshilfe bei der Vollstreckung von Steuerforderungen gemäss den Artikeln 11 bis 16 hinsichtlich Steuern, die in Artikel 2 Absatz 1 des Übereinkommens aufgeführt sind.
 
-Ratifiziert wurde nur das Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25.1.1988. Der französische und englische Text können auf der Internetseite
-des Europarates eingesehen werden:
-www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127
-BB vom 18. Dez. 2015 (AS 2016 5059).
-
-Gegenseitige Amtshilfe in Steuersachen. Übereink.
-
-0.652.1
-
-keln 11 bis 16 hinsichtlich Steuern, die in Artikel 2 Absatz 1 des Übereinkommens aufgeführt sind.
 3.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe c leistet die Schweiz keine
@@ -1436,6 +1486,9 @@ b. wenn es keinen Besteuerungszeitraum gibt, auf Amtshilfe im Zusammenhang mit S
 des dritten Jahres entstehen, das dem Jahr vorangeht, in dem das Übereinkommen für eine Vertragspartei in Kraft getreten ist.
 
 Erklärungen zu Art. 4 Abs. 3 und 9 Abs. 3 des Übereinkommens:
+
+4
+
 1.
 
 Die zuständige Schweizer Behörde kann die betroffenen Personen unterrichten, bevor sie gemäss den Artikeln 5 und 7 Informationen über sie übermittelt.
@@ -1446,6 +1499,14 @@ Die Schweiz nimmt Ersuchen, dass Vertreter der zuständigen Behörde des
 ersuchenden Staates während Steuerprüfungen in der Schweiz anwesend
 sind, nicht an.
 
+BB vom 18. Dez. 2015 (AS 2016 5059).
+
+21
+
+0.652.1
+
+Gegenseitige Amtshilfe in Steuersachen
+
 Mitteilungen:
 1.
 
@@ -1455,20 +1516,11 @@ a. Artikel 2 Absatz 1 Buchstabe a Ziffer i:
 b. Artikel 2 Absatz 1 Buchstabe b Ziffer i:
 – von Kantonen und Gemeinden erhobene Steuern vom Einkommen
 (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte),
-
-21
-
-0.652.1
-
-Gegenseitige Amtshilfe in Steuersachen
-
-–
-
-2.
-
-von Kantonen und Gemeinden erhobene Steuern vom Vermögen
+– von Kantonen und Gemeinden erhobene Steuern vom Vermögen
 (Gesamtvermögen, bewegliches und unbewegliches Vermögen,
 Geschäftsvermögen, Kapital und Reserven und andere Vermögensteile).
+
+2.
 
 Als zuständige Schweizer Behörde ist in Anlage B des Übereinkommens der
 «Vorsteher des Eidgenössischen Finanzdepartements oder sein Stellvertreter» aufzuführen (Wiederholung der Mitteilung der Schweiz vom 22. Januar
@@ -1491,16 +1543,8 @@ gibt, für die Amtshilfe im Zusammenhang mit Steuerverbindlichkeiten, die ab 201
 entstehen, und dass die Schweiz für die Besteuerungszeiträume 2016 und 2017
 sowie für die 2016 oder 2017 entstandenen Steuerverbindlichkeiten nur freiwillig
 eingereichte länderbezogene Berichte austauschen wird;
-in der Erwägung, dass das geänderte Übereinkommen gemäss dessen Artikel 28
-Absatz 6 für die Amtshilfe im Zusammenhang mit Besteuerungszeiträumen gilt, die
-am oder nach dem 1. Januar des Jahres beginnen, das auf das Jahr folgt, in dem das
-geänderte Übereinkommen für eine Vertragspartei in Kraft getreten ist, oder, wenn
-es keinen Besteuerungszeitraum gibt, für die Amtshilfe im Zusammenhang mit
-Steuerverbindlichkeiten, die am oder nach dem 1. Januar des Jahres entstehen, das
-auf das Jahr folgt, in dem das geänderte Übereinkommen für eine Vertragspartei in
-Kraft getreten ist;
-in der Erwägung, dass nach Artikel 28 Absatz 6 des geänderten Übereinkommens
-zwei oder mehr Vertragsparteien vereinbaren können, dass das geänderte Überein5
+
+5
 
 22
 
@@ -1510,7 +1554,16 @@ Gegenseitige Amtshilfe in Steuersachen. Übereink.
 
 0.652.1
 
-kommen für die Amtshilfe im Zusammenhang mit früheren Besteuerungszeiträumen
+in der Erwägung, dass das geänderte Übereinkommen gemäss dessen Artikel 28
+Absatz 6 für die Amtshilfe im Zusammenhang mit Besteuerungszeiträumen gilt, die
+am oder nach dem 1. Januar des Jahres beginnen, das auf das Jahr folgt, in dem das
+geänderte Übereinkommen für eine Vertragspartei in Kraft getreten ist, oder, wenn
+es keinen Besteuerungszeitraum gibt, für die Amtshilfe im Zusammenhang mit
+Steuerverbindlichkeiten, die am oder nach dem 1. Januar des Jahres entstehen, das
+auf das Jahr folgt, in dem das geänderte Übereinkommen für eine Vertragspartei in
+Kraft getreten ist;
+in der Erwägung, dass nach Artikel 28 Absatz 6 des geänderten Übereinkommens
+zwei oder mehr Vertragsparteien vereinbaren können, dass das geänderte Übereinkommen für die Amtshilfe im Zusammenhang mit früheren Besteuerungszeiträumen
 oder Steuerverbindlichkeiten gilt;
 wissend, dass gemäss geändertem Übereinkommen Informationen nur für Besteuerungszeiträume oder Steuerverbindlichkeiten eines Empfängerstaates, auf den das
 geänderte Übereinkommen anwendbar ist, ausgetauscht werden dürfen, und demzufolge die Senderstaaten, für die das Übereinkommen in einem bestimmten Jahr in
