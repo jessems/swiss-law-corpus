@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20180101-fr-pdf-a.pdf"
+version: "2019-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20190225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20190225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 26 septembre 2016
 Entrée en vigueur pour la Suisse le 1er janvier 2017
 
-(Etat le 1er janvier 2018)
+(Etat le 25 février 2019)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -896,7 +896,7 @@ pour devenir partie.
 
 Assistance administrative mutuelle en matière fiscale. Conv.
 
-Champ d’application le 27 juin 20172
+Champ d’application le 25 février 20192
 Etats parties
 
 Ratification
@@ -905,11 +905,14 @@ Afrique du Sud*
 Albanie*
 Allemagne*
 Andorre*
+Antigua-et-Barbuda*
 Arabie Saoudite*
 Argentine*
 Australie*
 Autriche*
 Azerbaïdjan*
+Bahamas*
+Bahreïn*
 Barbade*
 Belgique*
 Belize*
@@ -919,6 +922,8 @@ Cameroun*
 Canada*
 Chili*
 Chine*
+Hong Kong*
+Macao*
 Chypre* **
 Colombie*
 Corée (Sud) *
@@ -927,27 +932,24 @@ Croatie*
 Danemark*
 Groenland
 Iles Féroé
+Emirats arabes unis*
 Espagne*
 Estonie*
 Etats-Unis3
 Finlande*
-France*
-Géorgie*
-Ghana*
-Grèce*
-Guatemala*
-Hongrie*
-Iles Cook*
 
 21 novembre
 8 août
 28 août
 28 août
+16 octobre
 17 décembre
 13 septembre
 30 août
 28 août
 29 mai
+26 avril
+3 mai
 4 juillet
 8 décembre
 29 mai
@@ -957,6 +959,8 @@ Iles Cook*
 21 novembre
 7 juillet
 16 octobre
+16 octobre
+16 octobre
 19 décembre
 19 mars
 26 mars
@@ -965,6 +969,7 @@ Iles Cook*
 28 janvier
 28 janvier
 28 janvier
+21 mai
 28 septembre
 8 juillet
 
@@ -972,11 +977,14 @@ Iles Cook*
 2013
 2015
 2016
+2018
 2015
 2012
 2012
 2014
 2015
+2018
+2018
 2016
 2014
 2013
@@ -986,6 +994,8 @@ Iles Cook*
 2013
 2016
 2015
+2015
+2015
 2014
 2014
 2012
@@ -994,6 +1004,7 @@ Iles Cook*
 2011
 2011
 2011
+2018
 2012
 2014
 
@@ -1001,10 +1012,13 @@ Iles Cook*
 1er décembre
 1er décembre
 1er décembre
+1er février
 1er avril
 1er janvier
 1er décembre
 1er décembre
+1er septembre
+1er août
 1er septembre
 1er novembre
 1er avril
@@ -1015,6 +1029,8 @@ Iles Cook*
 1er mars
 1er novembre
 1er février
+1er février
+1er février
 1er avril
 1er juillet
 1er juillet
@@ -1023,6 +1039,7 @@ Iles Cook*
 1er juin
 1er juin
 1er juin
+1er septembre
 1er janvier
 1er novembre
 
@@ -1030,11 +1047,14 @@ Iles Cook*
 2013
 2015
 2016
+2019
 2016
 2013
 2012
 2014
 2015
+2018
+2018
 2016
 2015
 2013
@@ -1042,6 +1062,8 @@ Iles Cook*
 2016
 2015
 2014
+2016
+2016
 2016
 2016
 2015
@@ -1052,44 +1074,17 @@ Iles Cook*
 2011
 2011
 2011
+2018
 2013
 2014
 
 21 décembre
-13 décembre
-28 février
-29 mai
-29 mai
-6 juin
-7 novembre
-29 mai
 
 2010
-2011
-2011
-2013
-2013
-2017
-2014
-2017
 
 1er juin
-1er avril
-1er juin
-1er septembre
-1er septembre
-1er octobre
-1er mars
-1er septembre
 
 2011
-2012
-2011
-2013
-2013
-2017
-2015
-2017
 
 2
 
@@ -1097,7 +1092,7 @@ Iles Cook*
 
 Entrée en vigueur
 
-RO 2016 5071, 2017 3729, 2018 25.
+RO 2016 5071, 2017 3729, 2019 847.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Seule la Convention concernant l’assistance administrative mutuelle en matière fiscale du
@@ -1115,6 +1110,17 @@ Etats parties
 
 Ratification
 
+Entrée en vigueur
+
+France*
+Nouvelle-Calédonie*
+Géorgie*
+Ghana*
+Grèce*
+Grenade*
+Guatemala*
+Hongrie*
+Iles Cook*
 Iles Marshall*
 Inde*
 Indonésie*
@@ -1122,8 +1128,10 @@ Irlande*
 Islande*
 Israël*
 Italie*
+Jamaïque*
 Japon*
 Kazakhstan*
+Koweït*
 Lettonie*
 Liban*
 Liechtenstein*
@@ -1149,83 +1157,93 @@ Curaçao*
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)*
 Sint Maarten*
-Pologne*
-Portugal*
-République tchèque*
-Roumanie*
-Royaume-Uni*
-Anguilla*
-Bermudes*
-Gibraltar*
-Guernesey*
-Ile de Man*
-Iles Cayman*
-Iles Turques et Caïques*
+Pérou*
 
-22 décembre
-21 février
-21 janvier
+13 décembre 2011
+1er décembre 2018
+28 février
+2011
 29 mai
-28 octobre
-31 août
-17 janvier
-28 juin
-8 avril
-15 juillet
-12 mai
-22 août
-4 février
-11 juillet
-3 janvier
+2013
 29 mai
-31 août
-23 mai
-24 novembre
-14 décembre
-28 juin
-29 mai
+2013
+31 mai
+2018
 6 juin
+2017
+7 novembre 2014
+29 mai
+2017
+22 décembre 2016
+21 février
+2012
+21 janvier
+2015
+29 mai
+2013
+28 octobre
+2011
+31 août
+2016
+17 janvier
+2012
+29 novembre 2018
+28 juin
+2013
+8 avril
+2015
+17 août
+2018
+15 juillet
+2014
+12 mai
+2017
+22 août
+2016
+4 février
+2014
+11 juillet
+2014
+3 janvier
+2017
+29 mai
+2013
+31 août
+2015
+23 mai
+2012
+24 novembre 2011
+14 décembre 2016
+28 juin
+2016
+29 mai
+2015
+6 juin
+2016
 18 février
-21 novembre
+2011
+21 novembre 2013
 26 mai
-14 décembre
+2016
+14 décembre 2016
 16 mars
-29 mai
-29 mai
-29 mai
-
-2016
-2012
-2015
-2013
-2011
-2016
-2012
-2013
-2015
-2014
 2017
-2016
-2014
-2014
-2017
+29 mai
 2013
-2015
-2012
-2011
-2016
-2016
-2015
-2016
-2011
+29 mai
 2013
-2016
-2016
-2017
-2013
-2013
+29 mai
 2013
 
+1er avril
+1er décembre
+1er juin
+1er septembre
+1er septembre
+1er septembre
+1er octobre
+1er mars
+1er septembre
 1er avril
 1er juin
 1er mai
@@ -1233,8 +1251,10 @@ Iles Turques et Caïques*
 1er février
 1er décembre
 1er mai
+1er mars
 1er octobre
 1er août
+1er décembre
 1er novembre
 1er septembre
 1er décembre
@@ -1258,101 +1278,62 @@ Iles Turques et Caïques*
 1er septembre
 1er septembre
 
-2017
-2012
-2015
-2013
-2012
-2016
-2012
-2013
-2015
-2014
-2017
-2016
-2014
-2014
-2017
-2013
-2015
-2012
-2012
-2017
-2016
-2015
-2016
-2011
-2014
-2016
-2017
-2017
-2013
-2013
-2013
-
 29 mai
 29 mai
-22 juin
-17 novembre
-11 octobre
-11 juillet
-30 juin
-1er mars
-1er mars
-1er mars
-1er août
-1er mars
-1er janvier
-1er décembre
+28 mai
 
-2013
-2013
-2011
-2014
-2013
-2014
-2011
-2014
-2014
-2014
-2014
-2014
-2014
-2013
-
-1er septembre
-1er septembre
-1er octobre
-1er mars
-1er février
-1er novembre
-1er octobre
-1er mars
-1er mars
-1er mars
-1er août
-1er mars
-1er janvier
-1er décembre
-
-2013
-2013
-2011
-2015
-2014
-2014
-2011
-2014
-2014
-2014
-2014
-2014
-2014
-2013
+1er septembre 2013
+1er septembre 2013
+1er septembre 2018
 
 18
 
-Entrée en vigueur
+2013
+2013
+2018
+
+2012
+2018
+2011
+2013
+2013
+2018
+2017
+2015
+2017
+2017
+2012
+2015
+2013
+2012
+2016
+2012
+2019
+2013
+2015
+2018
+2014
+2017
+2016
+2014
+2014
+2017
+2013
+2015
+2012
+2012
+2017
+2016
+2015
+2016
+2011
+2014
+2016
+2017
+2017
+2013
+2013
+2013
 
 0.652.1
 
@@ -1362,6 +1343,19 @@ Etats parties
 
 Ratification
 
+Pologne*
+Portugal*
+Qatar*
+République tchèque*
+Roumanie*
+Royaume-Uni*
+Anguilla*
+Bermudes*
+Gibraltar*
+Guernesey*
+Ile de Man*
+Iles Cayman*
+Iles Turques et Caïques*
 Iles Vierges britanniques*
 Jersey*
 Montserrat*
@@ -1379,9 +1373,24 @@ Suisse*
 Suède*
 Sénégal*
 Tunisie*
+Turquie*
 Ukraine*
 Uruguay*
+Vanuatu*
 
+22 juin
+17 novembre
+17 septembre
+11 octobre
+11 juillet
+30 juin
+1er mars
+1er mars
+1er mars
+1er août
+1er mars
+1er janvier
+1er décembre
 1er mars
 1er juin
 1er octobre
@@ -1399,11 +1408,26 @@ Uruguay*
 27 mai
 25 août
 31 octobre
+26 mars
 22 mai
 31 août
+23 août
 
 Entrée en vigueur
 
+2011
+2014
+2018
+2013
+2014
+2011
+2014
+2014
+2014
+2014
+2014
+2014
+2013
 2014
 2014
 2013
@@ -1421,9 +1445,24 @@ Entrée en vigueur
 2011
 2016
 2013
+2018
 2013
 2016
+2018
 
+1er octobre
+1er mars
+1er janvier
+1er février
+1er novembre
+1er octobre
+1er mars
+1er mars
+1er mars
+1er août
+1er mars
+1er janvier
+1er décembre
 1er mars
 1er juin
 1er octobre
@@ -1441,9 +1480,24 @@ Entrée en vigueur
 1er septembre
 1er décembre
 1er février
+1er juillet
 1er septembre
 1er décembre
+1er décembre
 
+2011
+2015
+2019
+2014
+2014
+2011
+2014
+2014
+2014
+2014
+2014
+2014
+2013
 2014
 2014
 2013
@@ -1461,8 +1515,10 @@ Entrée en vigueur
 2011
 2016
 2014
+2018
 2013
 2016
+2018
 
 * Réserves et déclarations
 ** Objections
@@ -1471,12 +1527,15 @@ Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuve
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
+19
+
+0.652.1
+
+Assistance administrative mutuelle en matière fiscale
+
 Réserves et déclarations4
 Suisse
 Réserves concernant l’art. 2, par. 1, 11 à 17 et 28, par. 7 de la Convention:
-
-4
-
 1.
 
 Conformément à l’art. 30, par. 1, let. a, la Suisse n’accorde aucune forme
@@ -1493,17 +1552,9 @@ la Convention pour les impôts cités à l’art. 2, par. 1.
 Conformément à l’art. 30, par. 1, let. c, la Suisse n’accorde aucune assistance administrative en rapport avec des créances fiscales qui existent déjà à
 la date d’entrée en vigueur de la Convention pour la Suisse; en cas de retrait
 d’une réserve au sens des ch. 1 et 2, la Suisse n’accorde aucune assistance
-
-AF du 18 déc. 2016 (RO 2016 5059).
-
-19
-
-0.652.1
-
-Assistance administrative mutuelle en matière fiscale
-
 administrative en rapport avec des créances fiscales qui existent déjà à la
 date du retrait d’une telle réserve au sujet des impôts de la catégorie en question.
+
 4.
 
 Conformément à l’art. 30, par. 1, let. d, la Suisse n’accorde aucune assistance administrative en matière de notification de documents en vertu de
@@ -1534,30 +1585,38 @@ l’autorité compétente de l’Etat requérant à assister à des contrôles f
 Suisse.
 
 Communications:
+1.
+
+4
 
 20
 
-1.
-
 Les catégories d’impôts à énumérer pour la Suisse à l’annexe A de la Convention sont les suivantes:
-a. art. 2, par. 1, let. a, point i:
+
+AF du 18 déc. 2016 (RO 2016 5059).
+
+Assistance administrative mutuelle en matière fiscale. Conv.
+
+a.
+
+b.
+
+2.
+
+0.652.1
+
+art. 2, par. 1, let. a, point i:
 – les impôts fédéraux sur le revenu (revenu global, produit du travail, rendement de la fortune, bénéfices industriels et commerciaux, gains en capital et autres revenus);
-b. art. 2, par. 1, let. b, point i:
+art. 2, par. 1, let. b, point i:
 – les impôts cantonaux et communaux sur le revenu (revenu global,
 produit du travail, rendement de la fortune, bénéfices industriels et
 commerciaux, gains en capital et autres revenus);
 – les impôts cantonaux et communaux sur la fortune (fortune totale,
 fortune mobilière et immobilière, fortune industrielle et commerciale, capital et réserves et autres éléments de la fortune).
 
-2.
-
 L’autorité suisse compétente à mentionner à l’annexe B de la Convention est
 «Le chef du Département fédéral des finances ou son représentant autorisé»
 (rappel de la communication suisse du 22 janvier 2016).
-
-Assistance administrative mutuelle en matière fiscale. Conv.
-
-0.652.1
 
 Déclaration
 relative à la date d’effet pour les échanges de renseignements prévus par
@@ -1579,6 +1638,16 @@ l’assistance administrative couvrant les périodes d’imposition qui débuten
 1er janvier, ou après le 1er janvier de l’année qui suit celle durant laquelle la Convention amendée est entrée en vigueur à l’égard d’une Partie ou, en l’absence de période
 d’imposition, elle s’applique à l’assistance administrative portant sur des obligations
 fiscales prenant naissance le 1er janvier, ou après le 1er janvier de l’année qui suit
+5
+
+RS 0.654.1
+
+21
+
+0.652.1
+
+Assistance administrative mutuelle en matière fiscale
+
 celle durant laquelle la Convention amendée est entrée en vigueur à l’égard d’une
 Partie;
 considérant que l’art. 28(6) de la Convention amendée prévoit que deux Parties ou
@@ -1591,16 +1660,6 @@ Convention vient d’entrer en vigueur à une année donnée ne peuvent apporter
 assistance administrative aux juridictions destinataires que pour les périodes fiscales
 ou les obligations fiscales prenant naissance le 1er janvier ou après le 1er janvier de
 l’année suivante;
-5
-
-RS 0.654.1
-
-21
-
-0.652.1
-
-Assistance administrative mutuelle en matière fiscale
-
 reconnaissant qu’une Partie existante à la Convention amendée pourrait recevoir
 d’une nouvelle Partie des renseignements en vertu de l’art. 6 de la Convention
 amendée et de l’Accord pour ce qui concerne des périodes d’imposition ou des
