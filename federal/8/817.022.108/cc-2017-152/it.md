@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine animale (ODOA)"
 short: "ODOA"
 lang: "it"
-version: "2019-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20190205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20190205-it-pdf-a.pdf"
+version: "2019-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20190226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-152-20190226-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari di origine animale
 817.022.108
 
 (ODOA)
-del 16 dicembre 2016 (Stato 5 febbraio 2019)
+del 16 dicembre 2016 (Stato 26 febbraio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 9, 10 capoverso 4 lettera a, 14 capoverso 1 e 36 capoversi 3 e 4
@@ -416,7 +416,7 @@ minazioni possono essere impiegate per i seguenti prodotti a base di carne e pre
 salsiccia di fegato, salsiccia di Lione, mortadella, pancetta piana, prosciutto crudo,
 salame (Milano, Nostrano, Varzi), prosciutto (cotto contadino, cotto di coscia, cotto
 di spalla, cotto sottovuoto), schüblig, salsiccia di maiale da arrostire, carne secca del
-Ticino, carne secca del Vallese, salsicce di Vienna.
+Ticino, carne secca del Vallese, salsicce di Vienna.4
 5 Non è necessario indicare le specie animali per i prodotti a base di carne e i prepa-
 
 rati di carne che sono costituiti esclusivamente da carne di animali delle specie
@@ -424,19 +424,24 @@ bovina o suina e quando viene impiegata una denominazione abituale secondo il
 capoverso 4. Se nella denominazione specifica si menziona una delle due specie, la
 parte di carne della specie animale menzionata deve eccedere il 50 per cento in
 massa della carne trasformata presente nel prodotto.
+
+4
+
+6
+
+La correzione del 26 feb. 2019 concerne soltanto il testo francese (RU 2019 761).
+
+Derrate alimentari di origine animale. O del DFI
+
 Art. 10
+
+817.022.108
 
 Ulteriore caratterizzazione
 
 1 Nell’elenco degli ingredienti dei preparati di carne e dei prodotti a base di carne gli
 
 ingredienti carnei devono essere indicati nel seguente modo:
-6
-
-Derrate alimentari di origine animale. O del DFI
-
-817.022.108
-
 a.
 
 carne muscolare: «carne di (specie animale)»; se per tale ingrediente sono
@@ -504,25 +509,14 @@ preparati di carne con carne separata meccanicamente.
 5 Sugli imballaggi e sugli involucri della carne, dei preparati di carne e dei prodotti a
 
 base di carne non destinati a essere consegnati ai consumatori, deve figurare una
-datazione ai sensi dell’articolo 13 OID4. Per la carne, al posto del termine minimo di
+datazione ai sensi dell’articolo 13 OID5. Per la carne, al posto del termine minimo di
 conservazione o della data di scadenza, può essere indicata la data di imballaggio.
 6 L’affumicatura, il condimento, la marinatura o l’impanatura di carne e prodotti a
 
 base di carne non sono considerati una elaborazione o trasformazione sufficienti
 secondo l’articolo 15 capoverso 3 OID.
-7 Sugli imballaggi e sugli involucri della carne macinata devono inoltre figurare le
 
-seguenti indicazioni di cui all’allegato 1:
-
-4
-
-a.
-
-«tenore di grasso inferiore al … %»;
-
-b.
-
-«rapporto tessuto connettivo e proteine di carne inferiore al … %».
+5
 
 RS 817.022.16
 
@@ -532,9 +526,20 @@ RS 817.022.16
 
 Derrate alimentari e oggetti d’uso
 
+7 Sugli imballaggi e sugli involucri della carne macinata devono inoltre figurare le
+
+seguenti indicazioni di cui all’allegato 1:
+a.
+
+«tenore di grasso inferiore al … %»;
+
+b.
+
+«rapporto tessuto connettivo e proteine di carne inferiore al … %».
+
 8 Con misure opportune si deve garantire che la carne di suini domestici, ai sensi
 
-dell’articolo 31 capoverso 2 lettera b dell’ordinanza del 23 novembre 20055 concernente la macellazione e il controllo delle carni, che non è stata sottoposta all’esame
+dell’articolo 31 capoverso 2 lettera b dell’ordinanza del 23 novembre 20056 concernente la macellazione e il controllo delle carni, che non è stata sottoposta all’esame
 trichinoscopico, nonché i preparati di carne o i prodotti a base di carne preconfezionati che sono stati fabbricati con tale carne siano destinati solamente al mercato
 svizzero. Gli imballaggi e gli involucri di tali prodotti devono essere caratterizzati
 per la consegna al consumatore con un contrassegno quadrato che contiene
@@ -577,16 +582,22 @@ Requisiti
 
 alimentari possono essere impiegate solo le seguenti materie prime:
 
-5
-
 6
 
 8
 
+[RU 2005 5493, 2006 4807, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8
+n. II 2 5453 all. 2 n. II 2, 2013 3041, 2014 1691 all. 3 n. II 6, 2015 3629 5201all. n. II 3.
+RU 2017 411 art. 62 cpv. 1]. Ora l’O del 16 dic. 2016 (RS 817.190).
+
+Derrate alimentari di origine animale. O del DFI
+
+817.022.108
+
 a.
 
 ossa non considerate materiale a rischio specificato secondo l’articolo 179d
-capoverso 1 OFE6;
+capoverso 1 OFE7;
 
 b.
 
@@ -600,13 +611,6 @@ d.
 
 pelli di volatili;
 
-[RU 2005 5493, 2006 4807, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8
-n. II 2 5453 all. 2 n. II 2, 2013 3041, 2014 1691 all. 3 n. II 6, 2015 3629 5201all. n. II 3.
-RU 2017 411 art. 62 cpv. 1]. Ora l’O del 16 dic. 2016 (RS 817.190).
-RS 916.401
-
-Derrate alimentari di origine animale. O del DFI
-
 e.
 
 legamenti e tendini;
@@ -618,8 +622,6 @@ pelli di selvaggina allo stato libero;
 g.
 
 pelli e spine di pesce.
-
-817.022.108
 
 2 L’uso di pelli che non sono destinate alla produzione di derrate alimentari e che
 
@@ -650,6 +652,8 @@ Capitolo 5: Prodotti altamente raffinati di origine animale
 Art. 14
 1 I prodotti altamente raffinati di origine animale sono:
 
+7
+
 a.
 
 il solfato di condroitina, l’acido ialuronico e altri prodotti di cartilagine idrolizzata;
@@ -670,32 +674,31 @@ e.
 
 la colla di pesce;
 
+RS 916.401
+
+9
+
+817.022.108
 f.
 
+Derrate alimentari e oggetti d’uso
+
 amminoacidi autorizzati come additivi alimentari ai sensi dell’ordinanza del
-DFI del 25 novembre 20137 sugli additivi (OAdd).
+DFI del 25 novembre 20138 sugli additivi (OAdd).
 
 2 Le materie prime utilizzate per la fabbricazione di prodotti altamente raffinati di
 
 origine animale devono provenire da:
 a.
 
-7
-
 animali, incluse le piume, macellati in un macello autorizzato e sottoposti al
 controllo degli animali da macello, le cui carcasse sono risultate idonee al
 consumo umano in seguito all’ispezione della carne; o
-RS 817.022.31
 
-9
-
-817.022.108
 b.
 
-Derrate alimentari e oggetti d’uso
-
 prodotti della pesca conformi ai requisiti di cui al capitolo 5 sezione 6
-dell’ordinanza del DFI del 16 dicembre 20168 sui requisiti igienici (ORI).
+dell’ordinanza del DFI del 16 dicembre 20169 sui requisiti igienici (ORI).
 
 3 I capelli umani non possono essere utilizzati per la produzione di amminoacidi.
 
@@ -748,20 +751,23 @@ la data di imballaggio, costituita almeno da giorno e mese.
 2 Il termine minimo di conservazione può essere sostituita dall’indicazione seguente:
 
 «Al momento della vendita questi animali devono essere vivi».
-3 Le aziende di vendita al dettaglio devono conservare per almeno 60 giorni dopo la
-
-ripartizione del contenuto dell’invio le etichette degli imballaggi e degli involucri di
-molluschi bivalvi vivi che non sono destinati al consumo in imballaggi singoli.
 
 8
+9
 
 10
 
+RS 817.022.31
 RS 817.024.1
 
 Derrate alimentari di origine animale. O del DFI
 
 817.022.108
+
+3 Le aziende di vendita al dettaglio devono conservare per almeno 60 giorni dopo la
+
+ripartizione del contenuto dell’invio le etichette degli imballaggi e degli involucri di
+molluschi bivalvi vivi che non sono destinati al consumo in imballaggi singoli.
 
 Capitolo 7: Prodotti della pesca
 Art. 17
@@ -816,7 +822,10 @@ Ulteriore caratterizzazione e imballaggio
 
 1 L’etichettatura dei prodotti della pesca deve contenere, oltre alle indicazioni di cui
 
-all’articolo 3 OID9, le seguenti indicazioni:
+all’articolo 3 OID10, le seguenti indicazioni:
+
+10
+
 a.
 
 il metodo di produzione, in particolare con le diciture «pescato in …», «pescato in acque interne» o «allevato»;
@@ -824,15 +833,6 @@ il metodo di produzione, in particolare con le diciture «pescato in …», «pe
 b.
 
 la categoria di attrezzi da pesca impiegati, secondo l’allegato 3.
-
-2 Il capoverso 1 non si applica a piccoli quantitativi di prodotti della pesca consegna-
-
-ti direttamente ai consumatori dai pescatori o dai produttori dell’acquacoltura.
-3 La denominazione specifica e le indicazioni riguardanti il metodo di produzione e
-
-la categoria di attrezzi da pesca impiegati devono essere presenti in ogni fase della
-catena alimentare.
-9
 
 RS 817.022.16
 
@@ -842,9 +842,14 @@ RS 817.022.16
 
 Derrate alimentari e oggetti d’uso
 
+2 Il capoverso 1 non si applica a piccoli quantitativi di prodotti della pesca consegnati direttamente ai consumatori dai pescatori o dai produttori dell’acquacoltura.
+3 La denominazione specifica e le indicazioni riguardanti il metodo di produzione e
+
+la categoria di attrezzi da pesca impiegati devono essere presenti in ogni fase della
+catena alimentare.
 4 Per l’immissione sul mercato, i prodotti della pesca trattati ai sensi dell’articolo 42
 
-ORI10 devono essere muniti di un certificato del fabbricante, dal quale risulta il
+ORI11 devono essere muniti di un certificato del fabbricante, dal quale risulta il
 genere di trattamento a cui sono stati sottoposti. Fa eccezione la consegna diretta ai
 consumatori.
 5 In deroga alle disposizioni dell’allegato 2 parte A numero 2 OID, per i seguenti
@@ -891,15 +896,10 @@ paralizzano i muscoli, non possono essere immessi sul mercato.
 2 Sono esclusi i prodotti della pesca ottenuti da molluschi bivalvi, echinodermi,
 
 tunicati e gasteropodi marini, che sono stati fabbricati in conformità con l’allegato
-III Sezione VII del regolamento (CE) n. 853/200411 e che soddisfano i requisiti di
-cui all’allegato III sezione VII capitolo V numero 2 del regolamento (CE) n.
-853/2004.
-3 I prodotti della pesca non trasformati appartenenti alle seguenti categorie di specie
+III Sezione VII del regolamento (CE) n. 853/200412 e che soddisfano i requisiti di
 
-sono considerati impropri al consumo da parte dell’essere umano, qualora dal controllo organolettico emergano dubbi circa la loro freschezza e i controlli chimici
-
-10
 11
+12
 
 12
 
@@ -913,6 +913,11 @@ Derrate alimentari di origine animale. O del DFI
 
 817.022.108
 
+cui all’allegato III sezione VII capitolo V numero 2 del regolamento (CE) n.
+853/2004.
+3 I prodotti della pesca non trasformati appartenenti alle seguenti categorie di specie
+
+sono considerati impropri al consumo da parte dell’essere umano, qualora dal controllo organolettico emergano dubbi circa la loro freschezza e i controlli chimici
 dimostrino che i seguenti valori limite di azoto basico volatile totale (ABVT) sono
 superati:
 a.
@@ -1029,7 +1034,7 @@ essere trasportate e depositate osservando modalità igienicamente ineccepibili;
 d.
 
 essere refrigerate appena possibile e depositate alle temperature stabilite
-nell’articolo 44 ORI12.
+nell’articolo 44 ORI13.
 
 2 È possibile evitare la refrigerazione se:
 
@@ -1051,7 +1056,7 @@ risulta che soddisfano in particolare i criteri di freschezza.
 
 rie prime destinate alla produzione dell’olio di pesce grezzo siano sottoposte a un
 trattamento comprendente, a seconda della materia prima, le fasi di riscaldamento,
-12
+13
 
 14
 
@@ -1163,7 +1168,7 @@ Art. 32
 né sottoposto ad altri trattamenti dalle conseguenze simili.
 3 Il latte è ritenuto pronto al consumo, se è stato sottoposto a un trattamento confor-
 
-memente all’articolo 49 ORI13. È eccettuato il latte ai sensi dell’articolo 53 capoverso 2 ORI.
+memente all’articolo 49 ORI14. È eccettuato il latte ai sensi dell’articolo 53 capoverso 2 ORI.
 
 Sezione 2: Requisiti
 Art. 33
@@ -1173,7 +1178,7 @@ Categorie di tenori di grasso nel latte pronto al consumo
 1 Per quanto riguarda il tenore di grasso nel latte vaccino pronto al consumo vale
 
 quanto segue:
-13
+14
 
 16
 
@@ -1281,7 +1286,7 @@ Art. 37
 
 Ulteriore caratterizzazione per il latte pronto al consumo
 
-Nel caso del latte pronto al consumo, oltre alle indicazioni di cui all’articolo 3 OID14
+Nel caso del latte pronto al consumo, oltre alle indicazioni di cui all’articolo 3 OID15
 devono figurare:
 a.
 
@@ -1321,11 +1326,11 @@ Ulteriore caratterizzazione per il latte crudo
 1 Se
 
 il latte crudo è consegnato preimballato, oltre alle indicazioni di cui
-all’articolo 3 OID15 devono figurare:
+all’articolo 3 OID16 devono figurare:
 a.
 
-14
 15
+16
 
 18
 
@@ -1379,8 +1384,8 @@ Caratterizzazione
 
 1 Nel caso dei prodotti a base di latte, oltre alle indicazioni di cui all’articolo 3
 
-OID16 devono figurare:
-a.17 il tenore di grasso nella parte di latte in «g per kg», in «g per 100 g» o in
+OID17 devono figurare:
+a.18 il tenore di grasso nella parte di latte in «g per kg», in «g per 100 g» o in
 percentuale («%»);
 b.
 
@@ -1397,8 +1402,8 @@ dotti.
 
 10 cm2 e che sono contenuti in imballaggi multipli, le indicazioni di cui ai capoversi
 1 e 2 e all’articolo 3 OID devono figurare sull’imballaggio multiplo.
-16
 17
+18
 
 RS 817.022.16
 Correzione del 5 feb. 2019 (RU 2019 519).
@@ -1555,7 +1560,7 @@ l’impiego di coadiuvanti tecnologici di cui all’art. 24 ODerr e di sale comm
 a.
 
 il trattamento della superficie del formaggio con bevande spiritose secondo
-gli articoli 122–149 dell’ordinanza del DFI del 16 dicembre 201618 sulle bevande, nonché con vino, sidro e aceto;
+gli articoli 122–149 dell’ordinanza del DFI del 16 dicembre 201619 sulle bevande, nonché con vino, sidro e aceto;
 
 b.
 
@@ -1641,7 +1646,7 @@ meno di 150 g/kg.
 
 gio sgrassato (tafs) nei seguenti gradi di consistenza:
 
-18
+19
 
 22
 
@@ -1686,9 +1691,9 @@ Caratterizzazione
 1 Invece di una denominazione specifica, il formaggio può recare una denominazio-
 
 ne di formaggio. Sono considerate denominazioni di formaggio le denominazioni
-protette secondo DOP/IGP del 28 maggio 199719 oppure un trattato internazionale
+protette secondo DOP/IGP del 28 maggio 199720 oppure un trattato internazionale
 vincolante per la Svizzera.
-2 Oltre alle indicazioni di cui all’articolo 3 OID20 devono figurare:
+2 Oltre alle indicazioni di cui all’articolo 3 OID21 devono figurare:
 
 a.
 
@@ -1719,7 +1724,7 @@ positiva al test della fosfatasi.
 
 in una fase del processo di fabbricazione il latte o la massa di formaggio sono stati
 sottoposti a un trattamento termico corrispondente alla pastorizzazione secondo
-l’articolo 49 capoverso 1 lettera a ORI21.
+l’articolo 49 capoverso 1 lettera a ORI22.
 5 Se tutta la quantità di latte impiegata per la fabbricazione del formaggio è latte
 
 crudo ai sensi dell’articolo 32 capoverso 2, in deroga al capoverso 2 lettera d si può
@@ -1732,9 +1737,9 @@ percentuale di grasso s.s.
 
 esclusivamente latte di capra o latte di pecora, valgono le seguenti denominazioni
 specifiche:
-19
 20
 21
+22
 
 RS 910.12
 RS 817.022.16
@@ -1765,7 +1770,7 @@ Marchiatura della crosta del formaggio
 Per marchiare la crosta del formaggio possono essere impiegati:
 a.
 
-gli additivi ammessi quali coloranti alimentari ai sensi dell’OAdd22;
+gli additivi ammessi quali coloranti alimentari ai sensi dell’OAdd23;
 
 b.
 
@@ -1818,7 +1823,7 @@ formaggio per kg.
 
 2 La fondue pronta può contenere al massimo 30 g di amido per kg.
 
-22
+23
 
 24
 
@@ -2007,11 +2012,11 @@ c.
 a.
 
 se con la denominazione specifica viene usata una denominazione protetta
-secondo l’ordinanza DOP/IGP del 28 maggio 199723 o un trattato internazionale vincolante per la Svizzera, per la fusione può essere usato esclusivamente il formaggio a essa corrispondente;
+secondo l’ordinanza DOP/IGP del 28 maggio 199724 o un trattato internazionale vincolante per la Svizzera, per la fusione può essere usato esclusivamente il formaggio a essa corrispondente;
 
 b.
 
-se oltre alla denominazione specifica viene usata un’indicazione di provenienza secondo la legge del 28 agosto 199224 sulla protezione dei marchi, la
+se oltre alla denominazione specifica viene usata un’indicazione di provenienza secondo la legge del 28 agosto 199225 sulla protezione dei marchi, la
 miscela di fusione deve contenere almeno 750 g/kg del formaggio menzionato. Il formaggio rimanente deve essere formaggio di composizione simile;
 
 c.
@@ -2048,8 +2053,8 @@ guardo alla parte di formaggio nei prodotti a base di formaggio, le sostanze o i
 trattamenti che conferiscono sapore come spezie, erbe aromatiche, affumicature,
 bevande spiritose o altri ingredienti.
 
-23
 24
+25
 
 26
 
@@ -2212,9 +2217,9 @@ dell’articolo 70.
 2 Se
 
 la panna cruda è consegnata preimballata, oltre alle indicazioni di cui
-all’articolo 3 OID25 devono figurare:
+all’articolo 3 OID26 devono figurare:
 
-25
+26
 
 28
 
@@ -2739,12 +2744,12 @@ Art. 92
 
 Uova
 
-1 Se le uova sono vendute preconfezionate, le indicazioni di cui all’articolo 3 OID26
+1 Se le uova sono vendute preconfezionate, le indicazioni di cui all’articolo 3 OID27
 
 devono essere completate:
 a.
 
-26
+27
 
 dall’indicazione della temperatura di conservazione, se il prodotto è consegnato refrigerato;
 RS 817.022.16
@@ -2764,7 +2769,7 @@ minimo per uovo in g.
 come tale.
 3 L’indicazione del Paese di produzione può essere abbreviata. Come abbreviazione
 
-è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso27, nella versione del 1° gennaio 2015.
+è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi per la statistica del commercio estero nella tariffa d’uso28, nella versione del 1° gennaio 2015.
 4 Il termine minimo di conservazione ai sensi dell’articolo 13 capoverso 1 OID non
 
 deve essere superiore a 28 giorni dalla deposizione.
@@ -2772,7 +2777,7 @@ Art. 93
 
 Ovoprodotti
 
-Le indicazioni di cui all’articolo 3 OID28 devono essere completate come segue:
+Le indicazioni di cui all’articolo 3 OID29 devono essere completate come segue:
 a.
 
 per gli ovoprodotti che non sono destinati al commercio al dettaglio, ma utilizzati come ingredienti per la fabbricazione di un altro prodotto deve essere
@@ -2786,7 +2791,7 @@ uova deve essere indicato in per cento in massa, riferito al prodotto finito;
 
 c.
 
-nel caso di uova liquide di cui all’articolo 57 capoverso 7 ORI29 deve essere
+nel caso di uova liquide di cui all’articolo 57 capoverso 7 ORI30 deve essere
 apposta, oltre all’indicazione di cui alla lettera b, la dicitura «uova liquide
 non pastorizzate - da trattare nel luogo di destinazione», come pure la data e
 l’ora in cui sono state sbattute.
@@ -2807,9 +2812,9 @@ Art. 95
 Per colorare i gusci delle uova e stampigliare le uova possono essere utilizzati i
 coloranti menzionati nell’allegato 6.
 
-27
 28
 29
+30
 
 36
 
@@ -2915,7 +2920,7 @@ organolettiche, fisico-chimiche e microscopiche;
 b.
 
 un nome regionale, territoriale o topografico, se il miele proviene dalla regione indicata. Sono fatte salve le disposizioni dell’ordinanza DOP/IGP del
-28 maggio 199730.
+28 maggio 199731.
 
 Sezione 2: Pappa reale
 Art. 99
@@ -2948,7 +2953,7 @@ me raccolte dalle api. Il polline di fiori è inumidito con il nettare o la mela
 dallo stomaco delle api e quindi arricchito con enzimi propri dell’organismo, trasportato tra le api a fini di nutrimento come palline di polline e raccolto con speciali
 spazzoline.
 
-30
+31
 
 38
 
@@ -2984,7 +2989,7 @@ Art. 105
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 200531 sulle derrate alimentari di origine
+L’ordinanza del DFI del 23 novembre 200532 sulle derrate alimentari di origine
 animale è abrogata.
 Art. 106
 
@@ -2992,7 +2997,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-31
+32
 
 [RU 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
 
@@ -3010,8 +3015,8 @@ Grasso
 (%)
 
 Rapporto tra proteine
-del tessuto connettivo32
-e proteine di carne33
+del tessuto connettivo33
+e proteine di carne34
 (%)
 
 Carne macinata magra
@@ -3038,8 +3043,8 @@ Carne macinata di altre specie
 
 ≤ 15
 
-32
 33
+34
 
 40
 
@@ -3055,13 +3060,13 @@ Allegato 2
 (art. 10 cpv. 1 lett. a)
 
 Valori massimi delle parti di grasso e tessuto connettivo per gli
-ingredienti che sono designati con il termine «carne di X34»
+ingredienti che sono designati con il termine «carne di X35»
 Specie
 
 Grasso
 (%)
 
-Tessuto connettivo35
+Tessuto connettivo36
 (%)
 
 Mammiferi, a eccezione di conigli e maiali,
@@ -3083,8 +3088,8 @@ Uccelli e conigli
 
 10
 
-34
 35
+36
 
 X = specie animale
 La percentuale di tessuto connettivo è calcolata in base al rapporto fra tenore di collagene
@@ -3125,7 +3130,7 @@ Sego
 commestibile
 
 Prima
-spremitura36
+spremitura37
 
 Grasso di suini
 Sego da
@@ -3156,7 +3161,7 @@ bili
 grassi
 commestibili)
 
-AGL37 (m/m 0,75
+AGL38 (m/m 0,75
 in %
 acido oleico)
 massimo
@@ -3175,10 +3180,10 @@ massimo
 
 3,0
 
-PV38 max.
+PV39 max.
 
 4
-meq39/
+meq40/
 kg
 
 4
@@ -3213,11 +3218,11 @@ Odore,
 normale
 sapore, colore
 
-36
-
 37
+
 38
 39
+40
 
 max.
 0,5 %
@@ -3271,7 +3276,7 @@ Allegato 6
 Coloranti ammessi per le uova
 1. Colorazione dei gusci delle uova
 Per colorare i gusci delle uova possono essere utilizzati:
-1.1 i coloranti ammessi quali additivi alimentari dall’OAdd40;
+1.1 i coloranti ammessi quali additivi alimentari dall’OAdd41;
 1.2 Verde brillante (n. CI 42040);
 1.3 Blu Vittoria (n. CI 44045);
 1.4 Rodamina B (n. CI 45170);
@@ -3289,7 +3294,7 @@ Per stampigliare le uova possono essere utilizzati:
 2.1 i coloranti menzionati ai numeri 1.1, 1.4 e 1.5;
 2.2 il Violetto di metile B (n. CI 42535).
 
-40
+41
 
 RS 817.022.31
 
@@ -3391,7 +3396,7 @@ al massimo 20 %
 Conduttività elettrica:
 a) tipi di miele in generale e miscele di questi
 tipi di miele
-al massimo 0,8 mS41/cm
+al massimo 0,8 mS42/cm
 b) miele di mielata, miele di castagna e
 miscele di questi tipi di miele
 al massimo 0,8 mS/cm
@@ -3429,7 +3434,7 @@ b) tipi di miele con un tenore ridotto di enzimi
 naturali, come il miele di agrumi, e un
 tenore di HMF non superiore a 15 mg/kg almeno 3
 
-41
+42
 
 mS = millisiemens
 
