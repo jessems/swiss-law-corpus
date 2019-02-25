@@ -4,22 +4,24 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convenzione del 6 marzo 1948 istitutiva dell'Organizzazione marittima internazionale (con All.)"
 lang: "it"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20160719/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20160719-it-xml.xml"
+version: "2019-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/it/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-it-xml-4.xml"
 format: "akn"
 ---
 
 0.747.305.91
 
-<sup></sup>
+Traduzione
 
-Traduzione[^1]
+Convenzione istitutiva<br>dell’Organizzazione marittima internazionale<sup>[^1]</sup>
 
-Convenzione istitutiva<br>dell’Organizzazione marittima internazionale<sup>[^2]</sup>
+Conchiusa a Ginevra il 6 marzo 1948
 
-Conchiusa a Ginevra il 6 marzo 1948<br>Approvata dall’Assemblea federale il 6 giugno 1955[^3]<br>Entrata in vigore il 17 marzo 1958
+Approvata dall’Assemblea federale il 6 giugno 1955[^2]
 
-(Stato 19 luglio 2016)
+Entrata in vigore il 17 marzo 1958
+
+(Stato 26 febbraio 2019)
 
 Gli stati che partecipano alla presente convenzione decidono di istituire l’Organizzazione marittima internazionale (chiamata qui di seguito «l’Organizzazione»).
 
@@ -29,15 +31,15 @@ Gli stati che partecipano alla presente convenzione decidono di istituire l’Or
 
 Gli scopi dell’Organizzazione sono:
 
-- a)[^4] l’istituzione di un sistema di collaborazione tra i governi nel campo della regolamentazione e degli usi governativi su le questioni tecniche di ogni genere relative alla navigazione commerciale internazionale e il promovimento e l’agevolazione della generalizzazione di norme il più possibile elevate per quanto concerne la sicurezza marittima, l’efficacia della navigazione, la prevenzione dell’inquinamento marino da navi e la lotta contro questo inquinamento, come anche l’esame delle questioni amministrative e giuridiche vincolate alle finalità di cui al presente articolo;
+- a)[^3] l’istituzione di un sistema di collaborazione tra i governi nel campo della regolamentazione e degli usi governativi su le questioni tecniche di ogni genere relative alla navigazione commerciale internazionale e il promovimento e l’agevolazione della generalizzazione di norme il più possibile elevate per quanto concerne la sicurezza marittima, l’efficacia della navigazione, la prevenzione dell’inquinamento marino da navi e la lotta contro questo inquinamento, come anche l’esame delle questioni amministrative e giuridiche vincolate alle finalità di cui al presente articolo;
 - b) il promovimento della rinuncia alle misure discriminanti e alle limitazioni non indispensabili, applicate dai Governi alla navigazione commerciale mondiale, allo scopo di mettere a disposizione del commercio mondiale, senza restrizione, i mezzi della navigazione marittima; l’aiuto e l’incoraggiamento da parte di un Governo intesi a sviluppare la marina mercantile nazionale e a salvaguardare la sicurezza non costituiscono per sé una discriminazione, eccetto che siano fondati su misure le quali mirino a limitare le libertà dei navigli di qualunque bandiera di partecipare al commercio internazionale;
 - c) l’esame, giusta la Parte II, delle questioni concernenti le pratiche ristrettive sleali d’imprese di navigazione marittima;
-- d)[^5] l’esame di tutti i problemi concernenti la navigazione marittima e i suoi effetti sull’ambiente marino, che a essa potranno essere affidati da qualsiasi organo o da qualsiasi istituzione specializzata delle Nazioni Unite;
+- d)[^4] l’esame di tutti i problemi concernenti la navigazione marittima e i suoi effetti sull’ambiente marino, che a essa potranno essere affidati da qualsiasi organo o da qualsiasi istituzione specializzata delle Nazioni Unite;
 - e) lo scambio intergovernativo di informazioni sulle questioni studiate dall’Organizzazione.
 
 # Parte II: Funzioni
 
-###### Art. 2[^6]
+###### Art. 2[^5]
 
 Per raggiungere gli scopi indicati nella Parte I, all’Organizzazione sono affidate le funzioni seguenti:
 
@@ -59,7 +61,7 @@ Tutti gli Stati possono diventare membri dell’Organizzazione alle condizioni p
 
 ###### Art. 5
 
-I Membri delle Nazioni Unite possono diventare membri dell’Organizzazione aderendo alla Convenzione conformemente alle disposizioni dell’articolo 76[^7].
+I Membri delle Nazioni Unite possono diventare membri dell’Organizzazione aderendo alla Convenzione conformemente alle disposizioni dell’articolo 76[^6].
 
 ###### Art. 6
 
@@ -67,13 +69,13 @@ Gli Stati non membri delle Nazioni Unite che sono stati invitati a mandare rappr
 
 ###### Art. 7
 
-Ogni Stato che non possiede i requisiti previsti negli articoli 5 e 6 può domandare, per il tramite del Segretario generale dell’Organizzazione, di diventare membro; esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente alle disposizioni dell’articolo 76, purché la domanda d’ammissione sia stata accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri dell’Organizzazione, esclusi i membri associati.
+Ogni Stato che non possiede i requisiti previsti negli articoli 5 e 6 può domandare, per il tramite del Segretario generale dell’Organizzazione, di diventare membro; esso sarà accolto come membro quando avrà aderito alla Convenzione conformemente alle disposizioni all’articolo 76, purché la domanda d’ammissione sia stata accettata, mediante raccomandazione del Consiglio, dai due terzi dei membri dell’Organizzazione, esclusi i membri associati.
 
 ###### Art. 8
 
-Ogni territorio o gruppo di territori cui, in virtù dell’articolo 77[^8], la Convenzione è stata dichiarata applicabile dal Membro che ne assicura le relazioni internazionali oppure dalle Nazioni Unite, può divenire membro associato dell’Organizzazione mediante notificazione scritta fatta al Segretario generale dell’Organizzazione delle Nazioni Unite dal membro responsabile oppure, dato il caso, dall’Organizzazione delle Nazioni Unite.
+Ogni territorio o gruppo di territori cui, in virtù dell’articolo 77[^7], la Convenzione è stata dichiarata applicabile dal Membro che ne assicura le relazioni internazionali oppure dalle Nazioni Unite, può divenire membro associato dell’Organizzazione mediante notificazione scritta fatta al Segretario generale dell’Organizzazione delle Nazioni Unite dal membro responsabile oppure, dato il caso, dall’Organizzazione delle Nazioni Unite.
 
-###### Art. 9[^9]
+###### Art. 9[^8]
 
 Un membro associato ha i diritti e gli obblighi riconosciuti a qualsiasi membro dalla Convenzione. Esso, Tuttavia, non può partecipare alle votazioni del Consiglio né essere membro di quest’organo. Con questa riserva, la parola «membro», nella presente Convenzione, è considerata salvo indicazione contraria del contesto, designare anche i membri associati.
 
@@ -83,9 +85,9 @@ Nessuno Stato o territorio può divenire o rimanere membro dell’Organizzazione
 
 # Parte IV: Organi
 
-###### Art. 11
+###### Art. 11[^9]
 
-L’Organizzazione comprende un’Assemblea, un Consiglio, un Comitato per la sicu-rezza marittima, un Comitato giuridico, un Comitato per la protezione dell’ambiente marino, un Comitato per la cooperazione tecnica, un Comitato per la semplificazione delle formalità e gli organi ausiliari che l’Organizzazione ritenesse necessario istituire, come anche un Segretariato.[^10]
+L’Organizzazione comprende un’Assemblea, un Consiglio, un Comitato per la sicu-rezza marittima, un Comitato giuridico, un Comitato per la protezione dell’ambiente marino, un Comitato per la cooperazione tecnica, un Comitato per la semplificazione delle formalità e gli organi ausiliari che l’Organizzazione ritenesse necessario istituire, come anche un Segretariato.
 
 # Parte V: L’Assemblea
 
@@ -101,7 +103,7 @@ L’Assemblea si riunisce in sessione ordinaria una volta ogni due anni. Dovrà 
 
 Per deliberare validamente, l’Assemblea deve riunire la maggioranza dei membri che non siano membri associati.
 
-###### Art. 15[^11]
+###### Art. 15[^10]
 
 Le funzioni dell’Assemblea sono le seguenti:
 
@@ -111,21 +113,21 @@ Le funzioni dell’Assemblea sono le seguenti:
 - d) eleggere i Membri che saranno rappresentati nel Consiglio, conformemente all’articolo 17;
 - e) ricevere e esaminare i rapporti del Consiglio e pronunciarsi su tutte le questioni che quello le sottoponesse;
 - f) approvare il programma di lavoro dell’Organizzazione;
-- g) votare il bilancio di previsione e stabilire l’ordinamento finanziario dell’Organizzazione, conformemente alla Parte XIII[^12];
+- g) votare il bilancio di previsione e stabilire l’ordinamento finanziario dell’Organizzazione, conformemente alla Parte XIII[^11];
 - h) esaminare le spese e approvare i conti dell’Organizzazione;
 - i) adempiere le funzioni affidate all’Organizzazione, con la riserva che l’Assemblea trasmetterà al Consiglio le questioni indicati nelle lettere a) e b) dell’articolo 2 affinché faccia raccomandazioni o proponga strumenti appropriati, come pure con la riserva che tutti gli strumenti o raccomandazione sottoposti dal Consiglio all’Assemblea e che questa non avrà accettato saranno trasmessi al consiglio per riesame, con le eventuali osservazioni dell’Assemblea;
 - j) raccomandare ai Membri l’introduzione di norme e di direttive relative alla sicurezza marittima, alla prevenzione dell’inquinamento marittimo da navi, alla lotta contro questo inquinamento e ad altre questioni concernenti gli effetti della navigazione marittima sull’ambiente marino, assegnate all’Organizzazione da o in virtù di strumenti internazionali, oppure l’adozione d’emendamenti a questo norme e direttive sottopostele;
 - k) adottare qualsiasi provvedimento che giudicasse appropriato per promuovere la cooperazione tecnica conformemente alle disposizioni della lettera e) dell’articolo 2, tenendo conto dei bisogni propri ai Paesi in via di sviluppo;
-- l)[^13] decidere di adunare una conferenza internazionale o di seguire qualsiasi altra procedura adeguata all’adozione di convenzioni internazionali o di emendamenti a convenzioni internazionali elaborate dal Comitato per la sicurezza marittima, dal Comitato giuridico, dal Comitato per la protezione dell’ambiente marino, dal Comitato per la cooperazione tecnica, dal Comitato per la semplificazione delle formalità o da altri organi dell’Organizzazione;
+- l)[^12] decidere di adunare una conferenza internazionale o di seguire qualsiasi altra procedura adeguata all’adozione di convenzioni internazionali o di emendamenti a convenzioni internazionali elaborate dal Comitato per la sicurezza marittima, dal Comitato giuridico, dal Comitato per la protezione dell’ambiente marino, dal Comitato per la cooperazione tecnica, dal Comitato per la semplificazione delle formalità o da altri organi dell’Organizzazione;
 - m) rinviare al consiglio, per esame o decisione, qualsiasi affare di competenza dell’Organizzazione, restando però inteso che non deve essere delegata la facoltà di presentare raccomandazioni, prevista nella lettera j) del presente articolo.
 
 # Parte VI: Il consiglio
 
-###### Art. 16[^14]
+###### Art. 16[^13]
 
 Il Consiglio è composto di quaranta Membri eletti dall’Assemblea.
 
-###### Art. 17[^15]
+###### Art. 17[^14]
 
 L’Assemblea, eleggendo i Membri del Consiglio, osserva i principi seguenti:
 
@@ -137,11 +139,11 @@ L’Assemblea, eleggendo i Membri del Consiglio, osserva i principi seguenti:
 
 I membri rappresentanti nel Consiglio, in virtù dell’articolo 16, rimangono in carica fino alla chiusura della successiva sessione ordinaria dell’Assemblea. I membri uscenti possono essere rieletti.
 
-###### Art. 19[^16]
+###### Art. 19[^15]
 
 a) Il consiglio nomina il suo presidente e adotta il regolamento interno, salvo disposizioni contrarie della presente convenzione.
 
-b) Ventisei Membri del Consiglio costituiscono il quorum.[^17]
+b) Ventisei Membri del Consiglio costituiscono il quorum.[^16]
 
 c) Il consiglio si aduna, dopo preavviso di un mese, su convocazione del suo presidente o a domanda di almeno quattro dei suoi Membri, ogni qualvolta sia necessario per la buona esecuzione della sua missione. Esso si aduna in qualsiasi luogo che giudica appropriato.
 
@@ -149,7 +151,7 @@ c) Il consiglio si aduna, dopo preavviso di un mese, su convocazione del suo pre
 
 Il Consiglio, ove esamini una questione che interessa particolarmente un membro dell’Organizzazione, invita quest’ultimo a partecipare, senza diritto di voto, alle deliberazioni.
 
-###### Art. 21[^18]
+###### Art. 21[^17]
 
 a) Il Consiglio esamina il progetto di programma di lavoro e le previsioni di bilancio approntato dal Segretario generale alla luce delle proposte del Comitato per la sicurezza marittima, del Comitato giuridico, del Comitato per la protezione dell’ambiente marino, del Comitato per la cooperazione tecnica, del Comitato per la semplificazione delle formalità e di altri organi dell’Organizzazione e ne tiene conto per allestire e sottoporre all’Assemblea il programma di lavoro e il bilancio preventivo dell’Organizzazione, considerando l’interesse generale e le priorità dell’Organizzazione.
 
@@ -161,39 +163,39 @@ c) Il Consiglio esamina le questioni risultanti dagli articoli 28, 33, 38, 43 e 
 
 Il consiglio nomina, con l’approvazione dell’Assemblea, il Segretario generale. Il Consiglio prende tutte le disposizioni utili per l’assunzione del personale necessario. Esso stabilisce le condizioni d’impiego del Segretario generale e del personale, uniformandosi per quanto possibile alle disposizioni prese dall’Organizzazione delle Nazioni Unite e dalle sue istituzioni specializzate.
 
-###### Art. 23[^19]
+###### Art. 23[^18]
 
 Il Consiglio dovrà redigere un rapporto all’Assemblea, in occasione di ogni Sessione Ordinaria, circa il lavoro svolto dall’Organizzazione a partire dalla precedente Sessione Ordinaria dell’Assemblea.
 
-###### Art. 24[^20]
+###### Art. 24[^19]
 
 Il consiglio sottoporrà all’Assemblea i rendiconti finanziari dell’Organizzazione, insieme ai commenti e alle raccomandazioni del Consiglio stesso.
 
-###### Art. 25[^21]
+###### Art. 25[^20]
 
-a Il Consiglio può conchiudere accordi o prendere disposizioni concernenti i rapporti con le altre organizzazioni, conformemente alle disposizioni della Parte XVI[^22]. Questi accordi e queste disposizioni soggiacciono all’approvazione dell’Assemblea.
+a) Il Consiglio può conchiudere accordi o prendere disposizioni concernenti i rapporti con le altre organizzazioni, conformemente alle disposizioni della Parte XVI[^21]. Questi accordi e queste disposizioni soggiacciono all’approvazione dell’Assemblea.
 
-b) Tenuto conto delle disposizioni della Parte XVI e dei rapporti intrattenuti con altri organismi dai rispettivi comitati in virtù degli articoli 28, 33, 38, 43 e 48, il Consiglio assicura, tra le sessioni dell’Assemblea, le relazioni con le altre organizzazioni. [^23]
+b) Tenuto conto delle disposizioni della Parte XVI e dei rapporti intrattenuti con altri organismi dai rispettivi comitati in virtù degli articoli 28, 33, 38, 43 e 48, il Consiglio assicura, tra le sessioni dell’Assemblea, le relazioni con le altre organizzazioni. [^22]
 
-###### Art. 26[^24]
+###### Art. 26[^23]
 
 Nell’intervallo tra le sessione dell’Assemblea, il Consiglio svolgerà tutte le funzioni dell’Organizzazione, salvo la funzione de fare raccomandazioni ai sensi dell’articolo 15*j*). In particolare, il Consiglio coordinerà le attività degli organi dell’Organizzazione e potrà apportare al programma di lavoro quegli adeguamenti che siano strettamente necessari per assicurare l’efficace funzionalmente dell’Organizzazione.
 
 # Parte VII: Comitato di sicurezza marittima
 
-###### Art. 27[^25]
+###### Art. 27[^24]
 
 Il Comitato di sicurezza marittima si compone di tutti i membri.
 
-###### Art. 28[^26]
+###### Art. 28[^25]
 
-a) il Comitato per la Sicurezza Marittima esaminerà ogni questione che ricade nella sfera di competenza dell’Organizzazione riguardante gli aiuti alla navigazione marittima, la costruzione e l’equipaggiamento delle navi, le questioni relative all’equipaggio dal punto di vista della sicurezza, le norme per la prevenzione di collisioni, il modo di maneggiare merci pericolose, le procedure e i requisiti sicurezza marittima, l’informazione idrografica, i giornali di bordo e i documenti relativi alla navigazione marittima, le inchieste sugli incidenti in mare, il salvataggio di beni e persone e ogni altra questione direttamente connessa alla sicurezza marittima.
+a) Il Comitato per la Sicurezza Marittima esaminerà ogni questione che ricade nella sfera di competenza dell’Organizzazione riguardante gli aiuti alla navigazione marittima, la costruzione e l’equipaggiamento delle navi, le questioni relative all’equipaggio dal punto di vista della sicurezza, le norme per la prevenzione di collisioni, il modo di maneggiare merci pericolose, le procedure e i requisiti sicurezza marittima, l’informazione idrografica, i giornali di bordo e i documenti relativi alla navigazione marittima, le inchieste sugli incidenti in mare, il salvataggio di beni e persone e ogni altra questione direttamente connessa alla sicurezza marittima.
 
 b) Il Comitato per la Sicurezza Marittima dovrà provvedere a tutti quei meccanismi che gli permettono di svolgere le funzioni ad esso assegnate dalla Convenzione, dall’Assemblea o dal Consiglio, o qualsiasi compito che ricada nell’ambito di quanto previsto al presente articolo, che possa essergli attribuito da o ai sensi di qualsiasi altro strumento internazionale che l’Organizzazione avrà accettato.
 
-c) Fatte salve le disposizioni dell’articolo 25, il Comitato per la Sicurezza Marittima su richiesta dell’Assemblea e[^27] del Consiglio o qualora esso stesso reputi tale azione utile all’interesse del proprio lavoro, aumenterà con altri organismi quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
+c) Fatte salve le disposizioni dell’articolo 25, il Comitato per la Sicurezza Marittima su richiesta dell’Assemblea e[^26] del Consiglio o qualora esso stesso reputi tale azione utile all’interesse del proprio lavoro, aumenterà con altri organismi quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
 
-###### Art. 29[^28]
+###### Art. 29[^27]
 
 Il Comitato per la Sicurezza Marittima sottoporrà al Consiglio:
 
@@ -201,15 +203,15 @@ Il Comitato per la Sicurezza Marittima sottoporrà al Consiglio:
 - b) raccomandazioni e direttive che esso stesso ha elaborato;
 - c) un Rapporto sul lavoro del Comitato a partire dalla precedente sessione del Consiglio.
 
-###### Art. 30[^29]
+###### Art. 30[^28]
 
 Il Comitato di sicurezza marittima si riunisce almeno una volta l’anno. Esso nomina l’Ufficio una volta l’anno e adotta il suo regolamento interno.
 
-###### Art. 31[^30]
+###### Art. 31[^29]
 
 Nonostante qualsiasi disposizione contrastante alla presente Convenzione, ma subordinatamente alle disposizioni dell’articolo 27, il Comitato per la Sicurezza Marittima, allorché eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi convenzione internazionale o altro strumento, dovrà confermarsi alle pertinenti disposizioni della Convenzione o dello strumento in questione, in particolare per quanto concerne le norme di procedura da seguire.
 
-# Parte VIII[^31]: Comitato giuridico
+# Parte VIII[^30]: Comitato giuridico
 
 ###### Art. 32
 
@@ -221,7 +223,7 @@ a) Il Comitato Giuridico esaminerà ogni questione giuridica che ricada nell’a
 
 b) Il Comitato Giuridico compirà tutti quei passi necessari all’espletamento dei compiti assegnatogli dalla presente Convenzione o dell’Assemblea o dal Consiglio, o qualsiasi compito, che ricada nell’ambito delle materie trattate al presente articolo, che possa esserle assegnato da o ai sensi di un qualsiasi altro strumento internazionale che l’Organizzazione avrà accettato.
 
-c) Tenuto conto delle disposizioni dell’articolo 25, il Comitato Giuridico, su richiesta dell’Assemblea e[^32] del Consiglio o qualora esso stesso reputi tale azione utile nell’interesse del proprio lavoro, manterrà con altri organismi quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
+c) Tenuto conto delle disposizioni dell’articolo 25, il Comitato Giuridico, su richiesta dell’Assemblea e[^31] del Consiglio o qualora esso stesso reputi tale azione utile nell’interesse del proprio lavoro, manterrà con altri organismi quelle strette relazioni che possano promuovere gli scopi dell’Organizzazione.
 
 ###### Art. 34
 
@@ -238,7 +240,7 @@ Il Comitato Giuridico si riunirà almeno una volta all’anno. Eleggerà i propr
 
 Nonostante qualsiasi disposizione contrastante alla presente Convenzione ma subordinatamente alle disposizioni dell’articolo 32, il Comitato Giuridico, allorché eserciterà le funzioni ad esso conferite da o ai sensi di qualsiasi convenzione internazionale o altro strumento, dovrà conformarsi alle pertinenti disposizioni della Convenzione o dello strumento in questione, in particolare per quanto concerne le norme di procedura da seguire.
 
-# Parte IX[^33]: Comitato per la Protezione dell’ambiente marino
+# Parte IX[^32]: Comitato per la Protezione dell’ambiente marino
 
 ###### Art. 37
 
@@ -270,7 +272,7 @@ Il Comitato per la Protezione dell’Ambiente Marino si riunirà almeno una volt
 
 Nonostante qualsiasi disposizione contrastante alla presente Convenzione, ma subordinatamente alle disposizioni dell’articolo 37, il Comitato per la Protezione dell’Ambiente Marino, allorché eserciterà le funzioni ad esso conferite da o ai sensi si qualsiasi convenzione internazionale o altro strumento, dovrà conformarsi alle pertinenti disposizioni della convenzione o dello strumento in questione, in particolare per quanto concerne le norme di procedura da seguire.
 
-# Parte X[^34]: Comitato per la cooperazione tecnica
+# Parte X[^33]: Comitato per la cooperazione tecnica
 
 ###### Art. 42
 
@@ -301,7 +303,7 @@ Il Comitato per la cooperazione tecnica si aduna almeno una volta all’anno. El
 
 Nonostante qualsiasi disposizione contraria alla presente Convenzione, ma con riserva delle disposizioni dell’articolo 42, il Comitato per la cooperazione tecnica, quando esercita le funzioni assegnategli da o in virtù di una convenzione internazionale o di qualsiasi altro strumento, si conforma alle pertinenti disposizioni della convenzione o di questo strumento, in particolare per le norme procedurali.
 
-# Parte XI[^35]
+# Parte XI[^34]
 
 # Comitato per la semplificazione delle formalità
 
@@ -331,13 +333,13 @@ Il Comitato per la semplificazione delle formalità si riunisce almeno una volta
 
 Nonostante qualsiasi disposizione contraria alla presente Convenzione ma subordinatamente alle disposizioni dell’articolo 47, il Comitato per la semplificazione delle formalità, allorché esercita le funzioni a esso conferite da o ai sensi di una convenzione internazionale o un qualsiasi altro strumento, dovrà conformarsi alle pertinenti disposizioni della Convenzione o dello strumento in questione, in particolare per quanto concerne le norme di procedura da seguire.
 
-# Parte XII[^36]: Il segretariato
+# Parte XII[^35]: Il segretariato
 
-###### Art. 52[^37]
+###### Art. 52[^36]
 
 Il Segretariato comprenderà il Segretario Generale e tutto quel personale che possa necessitare all’Organizzazione. Il Segretario Generale sarà il principale funzionario amministrativo dell’Organizzazione e, subordinatamente alle disposizioni dell’articolo 22, nominerà il suddetto personale.
 
-###### Art. 53[^38]
+###### Art. 53[^37]
 
 Il Segretariato conserverà tutte quelle raccolte di documenti che siano necessarie per l’efficiente svolgimento delle funzioni dell’Organizzazione e preparerà, raccoglierà e farà circolare gli scritti, documenti, ordini del giorno, verbali e informazioni che siano necessari al lavoro dell’Organizzazione.
 
@@ -353,13 +355,13 @@ Il Segretario generale é incaricato di tenere informati i membri sull’attivit
 
 Il Segretario generale e il personale, nell’esercizio delle loro funzioni, non devono domandare né ricevere istruzioni da alcun Governo o da autorità estranea all’Organizzazione. Essi devono astenersi da qualunque atto incompatibile con la loro condizione di funzionari internazionali e sono responsabili soltanto verso l’Organizzazione. Ogni membro dell’Organizzazione si impegna a rispettare il carattere esclusivamente internazionale delle funzione del Segretario generale e del personale e riunisca a esercitare qualsiasi influenza sulle loro funzioni.
 
-###### Art. 57[^39]
+###### Art. 57[^38]
 
 Il Segretario Generale assumerà qualsiasi altra funzione che potrà essergli assegnata dalla Convenzione, dall’Assemblea o dal Consiglio.
 
 # Parte XIII: Finanze
 
-###### Art. 58[^40]
+###### Art. 58[^39]
 
 Ogni Membro si assumerà gli oneri relativi alla remunerazione, spese di viaggio e altre spese della propria delegazione in occasione delle riunioni indette dall’Organizzazione.
 
@@ -373,13 +375,13 @@ a. Con riserva di qualunque accordo che potesse essere conchiuso fra l’Organiz
 
 b. L’Assemblea ripartisce l’importo delle spese fra i membri conformemente a una graduatoria da esse stabilita, tenuto conto delle proposte del Consiglio.
 
-###### Art. 61[^41]
+###### Art. 61[^40]
 
 Qualsiasi Membro che non adempie i suoi obblighi finanziari nei confronti dell’Organizzazione entro il termine di un anno dalla data di scadenza non ha diritto di voto né all’Assemblea, né al Consiglio, né al Comitato per la sicurezza marittima, né al Comitato giuridico, né al Comitato per la protezione dell’ambiente marino, né al Comitato per la cooperazione tecnica, né al Comitato per la semplificazione delle formalità; l’Assemblea, se lo auspica, può tuttavia derogare a queste disposizioni.
 
 # Parte XIV: Voto
 
-###### Art. 62[^42]
+###### Art. 62[^41]
 
 Se la Convenzione o un accordo internazionale conferente attribuzioni all’Assemblea, al Consiglio, al Comitato per la sicurezza marittima, al Comitato giuridico, al Comitato per la protezione dell’ambiente marino, al Comitato per la cooperazione tecnica o al Comitato per la semplificazione delle formalità non dispone altrimenti, il voto in questi organi è retto dalle disposizioni seguenti:
 
@@ -399,9 +401,9 @@ c. Ove il Consiglio lo reputi necessario, l’Assemblea può riunirsi in qualsia
 
 # Parte XVI: Rapporti con le Nazioni Unite e le altre Organizzazioni
 
-###### Art. 64[^43]
+###### Art. 64[^42]
 
-Conformemente all’articolo 57 della Carta[^44], l’Organizzazione è collegata all’Organizzazione delle Nazioni Unite come istituzione specializzata nel settore della navigazione marittima e dei suoi effetti sull’ambiente marino. Le relazioni sono istituite mediante un accordo concluso con l’Organizzazione delle Nazioni Unite, in virtù dell’articolo 63 della Carta e secondo le disposizioni dell’articolo 25 della Convenzione.
+Conformemente all’articolo 57 della Carta[^43], l’Organizzazione è collegata all’Organizzazione delle Nazioni Unite come istituzione specializzata nel settore della navigazione marittima e dei suoi effetti sull’ambiente marino. Le relazioni sono istituite mediante un accordo concluso con l’Organizzazione delle Nazioni Unite, in virtù dell’articolo 63 della Carta e secondo le disposizioni dell’articolo 25 della Convenzione.
 
 ###### Art. 65
 
@@ -431,13 +433,13 @@ Ogni membro si impegna ad applicare le disposizioni dell’Allegato II della pre
 
 # Parte XVIII: Emendamenti
 
-###### Art. 71[^45]
+###### Art. 71[^44]
 
 I testi dei progetti d’emendamenti alla Convenzione sono comunicati ai Membri dalla Segreteria generale sei mesi almeno primo che siano sottoposti all’esame dell’Assemblea. Gli emendamenti sono adottati dall’Assemblea alla maggioranza di due terzi dei voti. Dodici mesi dopo la sua approvazione da parte dei due terzi dei Membri dell’Organizzazione, esclusi i Membri associati, ogni emendamento entra in vigore per tutti i Membri. Se, entro un termine di 60 giorni dall’inizio di questo periodo di dodici mesi, un Membro comunica il ritiro dall’Organizzazione a cagione di un emendamento, il ritiro ha effetto, nonostante le disposizioni dell’articolo 58, alla data in cui entra in vigore l’emendamento.
 
 ###### Art. 72
 
-Ogni emendamento, approvato conformemente alle disposizioni dell’articolo 71[^46], è depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che immediatamente ne comunicherà il testo a tutti i membri.
+Ogni emendamento, approvato conformemente alle disposizioni dell’articolo 71[^45], è depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che immediatamente ne comunicherà il testo a tutti i membri.
 
 ###### Art. 73
 
@@ -445,13 +447,13 @@ Le dichiarazioni o accettazioni previste nell’articolo 71 sono notificate medi
 
 # Parte XIX: Interpretazione
 
-###### Art. 74[^47]
+###### Art. 74[^46]
 
 Ogni questione o disputa riguardante l’interpretazione o l’applicazione della Convenzione verrà demandata all’Assemblea per la sua soluzione, o verrà risolta in qualsiasi altro modo sul quale si accorderanno le Parti in disputa. Nulla nel presente articolo preclude a qualsiasi organo dell’Organizzazione la possibilità di risolvere una qualsiasi questione o disputa che possa sorgere nell’esercizio delle sue funzioni.
 
 ###### Art. 75
 
-Qualsiasi questione giuridica che non possa essere regolata con i rimedi indicati nell’articolo 74[^48] può essere deferita dall’Organizzazione alla Corte Internazionale di Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle Nazioni Unite[^49].
+Qualsiasi questione giuridica che non possa essere regolata con i rimedi indicati nell’articolo 74[^47] può essere deferita dall’Organizzazione alla Corte Internazionale di Giustizia per parere consultivo conformemente all’articolo 96 della Carta delle Nazioni Unite[^48].
 
 # Parte XX: Disposizioni varie
 
@@ -473,19 +475,19 @@ b. La presente Convenzione si applica ai territori di cui i membri assicurano le
 
 c. Qualunque dichiarazione fatta conformemente alla lettera a del presente articolo è comunicata al Segretario generale dell’Organizzazione delle Nazioni Unite, il quale ne manda copia a tutti gli Stati invitati alla Conferenza marittima delle Nazioni Unite, come pure a tutti gli altri Stati che fossero divenuti membri.
 
-d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in nome di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria, conformemente alla procedura indicata nell’articolo 76[^50].
+d. Nel caso in cui, in virtù di un accordo di amministrazione fiduciaria, l’Organizzazione delle Nazioni Unite è l’Autorità incaricata dell’amministrazione di certi territori, l’Organizzazione delle Nazioni Unite può accettare la Convenzione in nome di uno, di alcuni o di tutti i territori sotto la sua amministrazione fiduciaria, conformemente alla procedura indicata nell’articolo 76[^49].
 
 ###### Art. 78 Recesso
 
 a. I membri possono recedere dall’Organizzazione mediante notificazione scritta al Segretario generale delle Nazioni Unite. Questi ne informa immediatamente gli altri membri e il Segretario generale dell’Organizzazione. La notificazione del recesso può essere fatta in qualunque momento dopo un periodo di dodici mesi a contare dalla data dell’entrata in vigore della Convenzione. Il recesso ha effetto dodici mesi dopo il ricevimento della notificazione scritta da parte del Segretario generale dell’Organizzazione delle Nazioni Unite.
 
-b. L’applicazione della Convenzione ai territori o gruppi di territori indicati nell’articolo 77[^51] può cessare in qualunque momento mediante notificazione scritta indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte del membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si tratta di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario generale delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al Segretario generale dell’Organizzazione. La notificazione ha effetto dodici mesi dopo la data nella quale essa è giunta al Segretario generale delle Nazioni Unite.
+b. L’applicazione della Convenzione ai territori o gruppi di territori indicati nell’articolo 77[^50] può cessare in qualunque momento mediante notificazione scritta indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite da parte del membro incaricato delle loro relazioni esterne oppure delle Nazioni Unite se si tratta di territorio del quale esse hanno l’amministrazione fiduciaria. Il Segretario generale delle Nazioni Unite ne dà immediatamente avviso a tutti i membri e al Segretario generale dell’Organizzazione. La notificazione ha effetto dodici mesi dopo la data nella quale essa è giunta al Segretario generale delle Nazioni Unite.
 
 # Parte XXI: Entrata in vigore
 
 ###### Art. 79
 
-La presente Convenzione entra in vigore allorché vi avranno aderito conformemente all’articolo 76[^52] ventun nazioni, sette delle quali devono possedere un tonnellaggio complessivo pari, almeno, a un milione di tonnellate di stazza lorda.
+La presente Convenzione entra in vigore allorché vi avranno aderito conformemente all’articolo 76[^51] ventun nazioni, sette delle quali devono possedere un tonnellaggio complessivo pari, almeno, a un milione di tonnellate di stazza lorda.
 
 ###### Art. 80
 
@@ -509,7 +511,7 @@ Allegato I
 
 Allegato II
 
-(indicato nell’art. 70[^53])
+(indicato nell’art. 70[^52])
 
 # Capacità giuridica, privilegi e immunità
 
@@ -528,9 +530,9 @@ L’Organizzazione gode, sul territorio di ciascun membro, della capacità giuri
 
 Nell’applicare le disposizioni dei Capi primo e secondo del presente Allegato, i membri si uniformeranno, per quanto sia possibile, alle clausole normali della Convenzione generale su i privilegi e le immunità delle istituzioni specializzate.
 
-Campo d’applicazione il 19 luglio 2016
+Campo d’applicazione il 26 febbraio 2019
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 24 maggio | 1993 | 24 maggio | 1993 |
 | Algeria | 31 ottobre | 1963 | 31 ottobre | 1963 |
@@ -538,6 +540,7 @@ Campo d’applicazione il 19 luglio 2016
 | Antigua e Barbuda | 13 gennaio | 1986 | 13 gennaio | 1986 |
 | Arabia Saudita | 25 febbraio | 1969 | 25 febbraio | 1969 |
 | Argentina | 18 giugno | 1953 | 17 marzo | 1958 |
+| Armenia | 19 gennaio | 2018 | 19 gennaio | 2018 |
 | Australia | 13 febbraio | 1952 | 17 marzo | 1958 |
 | Austria | 2 aprile | 1975 | 2 aprile | 1975 |
 | Azerbaigian | 15 maggio | 1995 | 15 maggio | 1995 |
@@ -548,6 +551,7 @@ Campo d’applicazione il 19 luglio 2016
 | Belgio | 9 agosto | 1951 | 17 marzo | 1958 |
 | Belize | 13 settembre | 1990 | 13 settembre | 1990 |
 | Benin | 19 marzo | 1980 | 19 marzo | 1980 |
+| Belarus | 29 novembre | 2016 | 29 novembre | 2016 |
 | Bolivia | 6 luglio | 1987 | 6 luglio | 1987 |
 | Bosnia e Erzegovina | 16 luglio | 1993 | 16 luglio | 1993 |
 | Brasile | 4 marzo | 1963 | 4 marzo | 1963 |
@@ -625,8 +629,8 @@ Campo d’applicazione il 19 luglio 2016
 | Liberia | 6 gennaio | 1959 | 6 gennaio | 1959 |
 | Libia | 16 febbraio | 1970 | 16 febbraio | 1970 |
 | Lituania | 7 dicembre | 1995 | 7 dicembre | 1995 |
-| Lussemburgo | 14 febbraio | 1991 A | 14 febbraio | 1991 |
-| Macedonia | 13 ottobre | 1993 | 13 ottobre | 1993 |
+| Lussemburgo | 14 febbraio | 1991 | 14 febbraio | 1991 |
+| Macedonia del nord | 13 ottobre | 1993 | 13 ottobre | 1993 |
 | Madagascar | 8 marzo | 1961 | 8 marzo | 1961 |
 | Malawi | 19 gennaio | 1989 | 19 gennaio | 1989 |
 | Malaysia<sup>*</sup> | 17 giugno | 1971 | 17 giugno | 1971 |
@@ -643,6 +647,7 @@ Campo d’applicazione il 19 luglio 2016
 | Mozambico | 17 gennaio | 1979 | 17 gennaio | 1979 |
 | Myanmar | 6 luglio | 1951 | 17 marzo | 1958 |
 | Namibia | 27 ottobre | 1994 | 27 ottobre | 1994 |
+| Nauru | 14 maggio | 2018 | 14 maggio | 2018 |
 | Nepal | 31 gennaio | 1979 | 31 gennaio | 1979 |
 | Nicaragua | 17 marzo | 1982 | 17 marzo | 1982 |
 | Nigeria | 15 marzo | 1962 | 15 marzo | 1962 |
@@ -652,7 +657,7 @@ Campo d’applicazione il 19 luglio 2016
 | Paesi Bassi | 31 marzo | 1949 | 17 marzo | 1958 |
 | Aruba <sup>c</sup> | 1° gennaio | 1986 | 1° gennaio | 1986 |
 | Curaçao | 3 ottobre | 1949 | 17 marzo | 1958 |
-| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 3 ottobre | 1949 | 17 marzo | 1958 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 3 ottobre | 1949 | 17 marzo | 1958 |
 | Sint Maarten | 3 ottobre | 1949 | 17 marzo | 1958 |
 | Pakistan | 21 novembre | 1958 | 21 novembre | 1958 |
 | Palau | 8 settembre | 2011 | 8 settembre | 2011 |
@@ -711,9 +716,9 @@ Campo d’applicazione il 19 luglio 2016
 | Zambia | 2 ottobre | 2014 | 2 ottobre | 2014 |
 | Zimbabwe | 16 agosto | 2005 | 16 agosto | 2005 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| a Dal 7 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| b Dal 2 feb. 1990 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 apr. 1987, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| c Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
+| <sup>a</sup> Dal 7 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 2 feb. 1990 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 apr. 1987, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>c</sup> Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -721,56 +726,55 @@ Riserve e dichiarazioni
 
 In occasione del deposito del proprio istrumento di ratificazione per la convenzione concernente l’istituzione d’una organizzazione marittima (IMCO), la Svizzera fa la riserva generale che la propria collaborazione col IMCO, segnatamente in quanto concerne i rapporti fra questa organizzazione con quella delle Nazioni Unite, non può superare quei limiti determinati dal suo atteggiamento di Stato perpetuamente neutrale. Nel senso di tale riserva generale è fatta una riserva speciale sia per quanto concerne il testo dell’articolo VI, dell’accordo, attualmente in fase di disegno fra l’IMCO e l’UNO, sia per qualsiasi altra clausola analoga che dovesse sostituire o completare questa disposizione, nell’accordo menzionato o in qualsiasi altro trattato.
 
-[^1]: RU 1958 1031; FF 1954 II 473 ediz. franc. 1954 II ediz. ted. Dal testo originale francese.
-[^2]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1984 (RU 1982 671 670; FF 1980 II 681).
-[^3]: RU 1958 1029
-[^4]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268; 1982 670; FF 1980 II 681).
-[^5]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU1984 1268 1982 670; FF 1980 II 681).
-[^6]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681). Giusta detta ris, gli originari art. 3 a 31 diventano art. 2 a 30, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
-[^7]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^8]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^9]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
-[^10]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^11]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 709).
-[^12]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^13]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^1]: RU 1958 1031; FF 1954 II 473 ediz. franc. 1954 II ediz. ted. Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF. il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1984 (RU 1982 671 670; FF 1980 II 681).
+[^2]: RU 1958 1029
+[^3]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^4]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU1984 1268 1982 670; FF 1980 II 681).
+[^5]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681). Giusta detta ris, gli originari art. 3 a 31 diventano art. 2 a 30, le riferenze a detti art. che figurano nel testo della Conv., sono stati adattati in conseguenza.
+[^6]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^7]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^8]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
+[^9]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^10]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 709).
+[^11]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^12]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^13]: Nuovo testo giusta gli em. dell’Assemblea generale dell’Organizzazione del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
 [^14]: Nuovo testo giusta gli em. dell’Assemblea generale dell’Organizzazione del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
-[^15]: Nuovo testo giusta gli em. dell’Assemblea generale dell’Organizzazione del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
-[^16]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
-[^17]: Nuovo testo giusta gli em. dell’Assemblea generale dell’Organizzazione I del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
-[^18]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^15]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
+[^16]: Nuovo testo giusta gli em. dell’Assemblea generale dell’Organizzazione I del 4 nov. 1993, in vigore dal 7 nov. 2002 (RU 2004 3291).
+[^17]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^18]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^19]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^20]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^21]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
-[^22]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^23]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^24]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^25]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera dal 1° apr. 1978 (RU 1978 365,1977 1074 Art. 1 lett d; FF 1980 II 917).
-[^26]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^27]: Espr. introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
-[^28]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^29]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
-[^30]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681). Giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), gli originari art. 32 a 42 diventano art. 31 a 41, le riferenze a detti articoli che figurano nel testo della conv., sono stati adattati in conseguenza.
-[^31]: Introdotto dalla ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^32]: Espr. introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 12681982 670; FF 1980 II 681).
-[^33]: Introdotto dalla ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag.1982 (RU 1982 671 670; FF 1980 II 681).
-[^34]: Introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
-[^35]: Introdotta dagli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^36]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438).Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettivamente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che figurano nel testo della Conv., sono stati adattati in conseguenza.
+[^20]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^21]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^22]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^23]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^24]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera dal 1° apr. 1978 (RU 1978 365,1977 1074 Art. 1 lett d; FF 1980 II 917).
+[^25]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^26]: Espr. introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^27]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^28]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 17 ott. 1974, approvata dall’AF il 24 set. 1975, in vigore per la Svizzera il 1° apr. 1978 (RU 1978 365, 1977 1074 art. 1 cpv. 1 lett. d; FF 1975 I 917).
+[^29]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681). Giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), gli originari art. 32 a 42 diventano art. 31 a 41, le riferenze a detti art. che figurano nel testo della Conv., sono stati adattati in conseguenza.
+[^30]: Introdotto dalla ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^31]: Espr. introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 12681982 670; FF 1980 II 681).
+[^32]: Introdotto dalla ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag.1982 (RU 1982 671 670; FF 1980 II 681).
+[^33]: Introdotta dalla ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^34]: Introdotta dagli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^35]: Le originari parti XI a XX diventano parti XII a XXI, rispettivamente gli art. 47 a 77 diventano art. 52 a 82, le riferenze a tali parti ed articoli che figurano nel testo della conv., sono stati adattati in conseguenza (RU 2025 438).Giusta la risoluzione dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’Ass. fed. il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681), le originari parti VIII a XVII diventano parti XI a XX, rispettiva-mente gli art. 33 a 63 diventano art. 43 a 73, le riferenze a tali parti ed art. che fi-gurano nel testo della Conv., sono stati adattati in conseguenza.
+[^36]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^37]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^38]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
 [^39]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^40]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^40]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^41]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^42]: Nuovo testo giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI del 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^43]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
-[^44]: RS 0.120
-[^45]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
-[^46]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^47]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
-[^48]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^49]: RS 0.120
+[^42]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 17 nov. 1977, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1268 1982 670; FF 1980 II 681).
+[^43]: RS 0.120
+[^44]: Nuovo testa giusta la ris. dell’Assemblea generale dell’OMCI del 15 nov. 1979, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 10 nov. 1984 (RU 1984 1276 1982 670; FF 1980 II 681).
+[^45]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^46]: Nuovo testo giusta la ris. dell’Assemblea generale dell’OMCI del 14 nov. 1975, approvata dall’AF il 9 dic. 1980, in vigore per la Svizzera il 22 mag. 1982 (RU 1982 671 670; FF 1980 II 681).
+[^47]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
+[^48]: RS 0.120
+[^49]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^50]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^51]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
 [^52]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
-[^53]: Nuovo riferimento giusta gli emendamenti adottati dell’Assemblea generale dell’OMCI il 7 nov. 1991, in vigore per la Svizzera il 7 dic. 2008 (RU 2025 438).
