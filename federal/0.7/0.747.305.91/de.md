@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen)"
 lang: "de"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20160719/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20160719-de-xml.xml"
+version: "2019-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/de/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen zur Schaffung einer <br>Internationalen Seeschiffahrts-Organisation<sup
 
 Abgeschlossen in Genf am 6. März 1948 <br>Von der Bundesversammlung genehmigt am 6. Juni 1955[^2] <br>In Kraft getreten am 17. März 1958
 
-(Stand am 19. Juli 2016)
+(Stand am 26. Februar 2019)
 
 Die am vorliegenden Abkommen beteiligten Staaten
 
@@ -529,9 +529,9 @@ b. Die Vertreter der Mitglieder, einschliesslich der Stellvertreter und Experten
 
 Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges passen sich die Mitgliedstaaten möglichst den Standardklauseln des allgemeinen Abkommens betreffend die Privilegien und Immunitäten der Spezialorganisationen an.
 
-## Geltungsbereich am 19. Juli 2016[^55]
+Geltungsbereich am 26. Februar 2019
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 17. März | 1958 | 17. März | 1958 |
 | Albanien | 24. Mai | 1993 | 24. Mai | 1993 |
@@ -540,6 +540,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Antigua und Barbuda | 13. Januar | 1986 | 13. Januar | 1986 |
 | Äquatorialguinea | 6. September | 1972 | 6. September | 1972 |
 | Argentinien | 18. Juni | 1953 | 17. März | 1958 |
+| Armenien | 19. Januar | 2018 | 19. Januar | 2018 |
 | Aserbaidschan | 15. Mai | 1995 | 15. Mai | 1995 |
 | Äthiopien | 3. Juli | 1975 | 3. Juli | 1975 |
 | Australien | 13. Februar | 1952 | 17. März | 1958 |
@@ -547,6 +548,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Bahrain | 22. September | 1976 | 22. September | 1976 |
 | Bangladesch | 27. Mai | 1976 | 27. Mai | 1976 |
 | Barbados | 7. Januar | 1970 | 7. Januar | 1970 |
+| Belarus | 29. November | 2016 | 29. November | 2016 |
 | Belgien | 9. August | 1951 | 17. März | 1958 |
 | Belize | 13. September | 1990 | 13. September | 1990 |
 | Benin | 19. März | 1980 | 19. März | 1980 |
@@ -621,7 +623,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Liberia | 6. Januar | 1959 | 6. Januar | 1959 |
 | Libyen | 16. Februar | 1970 | 16. Februar | 1970 |
 | Litauen | 7. Dezember | 1995 | 7. Dezember | 1995 |
-| Luxemburg | 14. Februar | 1991 B | 14. Februar | 1991 |
+| Luxemburg | 14. Februar | 1991 | 14. Februar | 1991 |
 | Madagaskar | 8. März | 1961 | 8. März | 1961 |
 | Malawi | 19. Januar | 1989 | 19. Januar | 1989 |
 | Malaysia<sup>*</sup> | 17. Juni | 1971 | 17. Juni | 1971 |
@@ -631,7 +633,6 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Marshallinseln | 26. März | 1998 | 26. März | 1998 |
 | Mauretanien | 8. Mai | 1961 | 8. Mai | 1961 |
 | Mauritius | 18. Mai | 1978 | 18. Mai | 1978 |
-| Mazedonien | 13. Oktober | 1993 | 13. Oktober | 1993 |
 | Mexiko<sup>*</sup> | 21. September | 1954 | 17. März | 1958 |
 | Moldau | 12. Dezember | 2001 | 12. Dezember | 2001 |
 | Monaco | 22. Dezember | 1989 | 22. Dezember | 1989 |
@@ -640,6 +641,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Mosambik | 17. Januar | 1979 | 17. Januar | 1979 |
 | Myanmar | 6. Juli | 1951 | 17. März | 1958 |
 | Namibia | 27. Oktober | 1994 | 27. Oktober | 1994 |
+| Nauru | 14. Mai | 2018 | 14. Mai | 2018 |
 | Nepal | 31. Januar | 1979 | 31. Januar | 1979 |
 | Neuseeland | 9. November | 1960 | 9. November | 1960 |
 | Nicaragua | 17. März | 1982 | 17. März | 1982 |
@@ -649,6 +651,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 3. Oktober | 1949 | 17. März | 1958 |
 | Sint Maarten | 3. Oktober | 1949 | 17. März | 1958 |
 | Nigeria | 15. März | 1962 | 15. März | 1962 |
+| Nordmazedonien | 13. Oktober | 1993 | 13. Oktober | 1993 |
 | Norwegen<sup>*</sup> | 29. Dezember | 1958 | 29. Dezember | 1958 |
 | Oman | 30. Januar | 1974 | 30. Januar | 1974 |
 | Österreich | 2. April | 1975 | 2. April | 1975 |
@@ -711,7 +714,7 @@ Für die Anwendung der Bestimmungen des 1. und 2. Abschnitts dieses Anhanges pas
 | Vereinigtes Königreich | 14. Februar | 1949 | 17. März | 1958 |
 | Vietnam<sup>*</sup> | 12. Juni | 1984 | 12. Juni | 1984 |
 | Zypern | 21. November | 1973 | 21. November | 1973 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 7. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Vom 7. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
@@ -773,4 +776,3 @@ Bei Anlass der Hinterlegung ihrer Ratifikationsurkunde in bezug auf das Abkommen
 [^52]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
 [^53]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
 [^54]: Verweis gemäss Änderung der Generalversammlung der IMCO vom 7. Nov. 1991, in Kraft getreten für die Schweiz am 7. Dez. 2008 (AS 2025 438).
-[^55]: AS 1976 1853; 1978 364; 1980 1661; 1982 1550; 1984 270, 1268; 1987 1147, 1174; 1989 404; 1990 1700; 2003 3537; 2004 3291; 2007 4407; 2014 1425; 2016 2859. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht: www.fedlex.admin.ch/de/treaty .

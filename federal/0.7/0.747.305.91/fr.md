@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes)"
 lang: "fr"
-version: "2016-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20160719/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20160719-fr-xml.xml"
+version: "2019-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20190226/fr/xml/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20190226-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 6 juin 1955[^2]
 
 Entrée en vigueur le 17 mars 1958
 
-(État le 19 juillet 2016)
+(État le 26 février 2019)
 
 Les états parties à la présente convention
 
@@ -512,7 +512,7 @@ Fait à Genève, le 6 mars 1948
 
 Annexe I
 
-*Annexe II*
+Annexe II
 
 (Mentionnée à l’art. 70[^53])
 
@@ -534,9 +534,9 @@ Section 3
 
 Pour l’application des dispositions des sections 1 et 2 de la présente Annexe, les membres se conformeront, dans la mesure du possible, aux clauses types de la Convention générale sur les privilèges et immunités des institutions spécialisées.
 
-Champ d’application le 19 juillet 2016
+Champ d’application le 26 février 2019
 
-| Etats parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| Etats parties | Ratification Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 28 février | 1995 | 28 février | 1995 |
 | Albanie | 24 mai | 1993 | 24 mai | 1993 |
@@ -546,6 +546,7 @@ Champ d’application le 19 juillet 2016
 | Antigua-et-Barbuda | 13 janvier | 1986 | 13 janvier | 1986 |
 | Arabie Saoudite | 25 février | 1969 | 25 février | 1969 |
 | Argentine | 18 juin | 1953 | 17 mars | 1958 |
+| Arménie | 19 janvier | 2018 | 19 janvier | 2018 |
 | Australie | 13 février | 1952 | 17 mars | 1958 |
 | Autriche | 2 avril | 1975 | 2 avril | 1975 |
 | Azerbaïdjan | 15 mai | 1995 | 15 mai | 1995 |
@@ -553,6 +554,7 @@ Champ d’application le 19 juillet 2016
 | Bahreïn | 22 septembre | 1976 | 22 septembre | 1976 |
 | Bangladesh | 27 mai | 1976 | 27 mai | 1976 |
 | Barbade | 7 janvier | 1970 | 7 janvier | 1970 |
+| Bélarus | 29 novembre | 2016 | 29 novembre | 2016 |
 | Belgique | 9 août | 1951 | 17 mars | 1958 |
 | Belize | 13 septembre | 1990 | 13 septembre | 1990 |
 | Bénin | 19 mars | 1980 | 19 mars | 1980 |
@@ -632,8 +634,8 @@ Champ d’application le 19 juillet 2016
 | Libéria | 6 janvier | 1959 | 6 janvier | 1959 |
 | Libye | 16 février | 1970 | 16 février | 1970 |
 | Lituanie | 7 décembre | 1995 | 7 décembre | 1995 |
-| Luxembourg | 14 février | 1991 A | 14 février | 1991 |
-| Macédoine | 13 octobre | 1993 | 13 octobre | 1993 |
+| Luxembourg | 14 février | 1991 | 14 février | 1991 |
+| Macédoine du Nord | 13 octobre | 1993 | 13 octobre | 1993 |
 | Madagascar | 8 mars | 1961 | 8 mars | 1961 |
 | Malaisie<sup>*</sup> | 17 juin | 1971 | 17 juin | 1971 |
 | Malawi | 19 janvier | 1989 | 19 janvier | 1989 |
@@ -650,6 +652,7 @@ Champ d’application le 19 juillet 2016
 | Mozambique | 17 janvier | 1979 | 17 janvier | 1979 |
 | Myanmar | 6 juillet | 1951 | 17 mars | 1958 |
 | Namibie | 27 octobre | 1994 | 27 octobre | 1994 |
+| Nauru | 14 mai | 2018 | 14 mai | 2018 |
 | Népal | 31 janvier | 1979 | 31 janvier | 1979 |
 | Nicaragua | 17 mars | 1982 | 17 mars | 1982 |
 | Nigéria | 15 mars | 1962 | 15 mars | 1962 |
@@ -717,9 +720,9 @@ Champ d’application le 19 juillet 2016
 | Zambie | 2 octobre | 2014 | 2 octobre | 2014 |
 | Zimbabwe | 16 août | 2005 | 16 août | 2005 |
 | * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| a Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| b Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |  |
-| c Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
+| <sup>a</sup> Du 7 juin 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre 1984, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| <sup>b</sup> Du 2 février 1990 au 19 décembre 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la Convention est également applicable à la RAS Macao à partir du 20 décembre 1999 |  |  |  |  |
+| <sup>c</sup> Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
 
 Réserves et déclarations
 
