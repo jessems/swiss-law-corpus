@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190101-de-pdf-a.pdf"
+version: "2019-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190226-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Januar 2019)
+vom 18. Mai 2005 (Stand am 26. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -4019,13 +4019,11 @@ in kosmetischen Mitteln, sofern der Stoff ausschliesslich aufgrund der inhärent
 menschliche Gesundheit» in die Liste nach Ziffer 5 aufgenommen worden
 ist;
 
-i.
-
-in Materialien und Gegenständen, die dazu bestimmt sind, mit Lebensmitteln
-in Berührung zu kommen, sofern der Stoff ausschliesslich aufgrund der inEingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
+Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V des BAFU
-vom 27. Okt. 2016 (AS 2016 4051), vom 10. Jan. 2017 (AS 2017 173) und vom
-27. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3519).
+vom 27. Okt. 2016 (AS 2016 4051), vom 10. Jan. 2017 (AS 2017 173), vom
+27. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3519) und der Berichtigung vom
+26. Febr. 2019 (AS 2019 759).
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
@@ -4037,11 +4035,15 @@ SR 813.11
 
 Chemikalien-Risikoreduktions-Verordnung
 
+i.
+
 814.81
 
-härenten Eigenschaften «krebserzeugend», «erbgutverändernd», «fortpflanzungsgefährdend» oder «andere schwerwiegende Wirkungen auf die
+in Materialien und Gegenständen, die dazu bestimmt sind, mit Lebensmitteln
+in Berührung zu kommen, sofern der Stoff ausschliesslich aufgrund der inhärenten Eigenschaften «krebserzeugend», «erbgutverändernd», «fortpflanzungsgefährdend» oder «andere schwerwiegende Wirkungen auf die
 menschliche Gesundheit» in die Liste nach Ziffer 5 aufgenommen worden
 ist;
+
 j.
 
 im Rahmen der wissenschaftlichen Forschung und Entwicklung;
@@ -4077,6 +4079,10 @@ das bei der Europäischen Chemikalienagentur eingereichte Zulassungsdossier vorz
 Anmeldestelle kann im Einvernehmen mit dem Bundesamt für Umwelt
 (BAFU), dem Bundesamt für Gesundheit (BAG) und dem SECO auf begründetes
 Gesuch weitere, befristete Ausnahmen von den Verboten nach Ziffer 1 unter Vergabe einer Nummer bewilligen (Bewilligungsnummer), wenn:
+
+93
+94
+
 a.
 
 der Antragsteller die Informationen gemäss Artikel 62 Absätze 4–6 der Verordnung (EG) Nr. 1907/2006 zur Verfügung stellt, wobei die sozioökonomische Analyse auf die Schweizer Verhältnisse zugeschnitten sein muss; und
@@ -4085,13 +4091,6 @@ b.
 
 die Voraussetzungen für eine Zulassungserteilung nach Artikel 60 Absätze
 2–10 der Verordnung (EG) Nr. 1907/2006 sinngemäss erfüllt sind.
-
-4bis Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
-BAFU, des BAG und des SECO, soweit angemessen, auf die Vorlage bestimmter
-Informationen im Sinne von Absatz 4 verzichten.
-
-93
-94
 
 Siehe Fussnote zum Titel dieses Anhangs.
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
@@ -4107,6 +4106,9 @@ und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 
 Schutz des ökologischen Gleichgewichts
 
+4bis Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen des
+BAFU, des BAG und des SECO, soweit angemessen, auf die Vorlage bestimmter
+Informationen im Sinne von Absatz 4 verzichten.
 5 Gesuche nach Absatz 4 sind spätestens 18 Monate vor Ablauf der Übergangsfrist
 
 gemäss Ziffer 5 Absatz 1 einzureichen. Die Anmeldestelle gewährt eine angemessene Fristerstreckung, wenn spätestens 18 Monate vor Ablauf der Übergangsfrist
@@ -4173,7 +4175,6 @@ EU-Zulassungsnummer dieses Stoffs zu melden.
 2 Die Anmeldestelle führt ein laufend aktualisiertes Verzeichnis über die Meldungen
 
 nach Absatz 1.
-
 62
 
 814.81
@@ -4659,7 +4660,7 @@ Krebserzeugend
 (Kategorie 1B)
 
 1. Februar
-2021
+2022
 
 –
 
@@ -4667,7 +4668,7 @@ Krebserzeugend
 
 27.
 
-2,2′-Dichlor-4,4′methylendianilin
+2,2'-Dichlor-4,4'methylendianilin
 (MOCA)
 EG-Nr.: 202-918-9
 CAS-Nr.: 101-14-4
@@ -4676,7 +4677,7 @@ Krebserzeugend
 (Kategorie 1B)
 
 1. Februar
-2021
+2022
 
 –
 
