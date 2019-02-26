@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "901.111"
-title: "Arrêté relatif au sixième programme de développement économique 2013-2022 (étape 1 : 2013-2017)"
+title: "Arrêté relatif au sixième programme de développement économique 2013-2022 (étape 2 : 2018-2022)"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/48024/fr"
+version: "2019-02-27"
+source: "https://www.lexfind.ch/tolv/48025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Arrêté
 relatif au sixième programme de développement économique
-2013-2022 (étape 1 : 2013-2017)
+2013-2022 (étape 2 : 2018-2022)2)
 du 27 novembre 2013
 
 Le Parlement de la République et Canton du Jura,
@@ -25,8 +25,7 @@ arrête :
 
 Approbation
 
-Article premier
-La première étape (2013-2017) du programme de
+Article premier3) La deuxième étape (2018-2022) du programme de
 développement économique 2013-2022 (ci-après : "le programme") est
 approuvée.
 
@@ -55,11 +54,11 @@ a) les conditions cadres de l'économie;
 b) l'émergence d'idées innovantes et la démonstration de leur faisabilité;
 c) la mise en œuvre des projets issus du processus d'innovation;
 d) l'accessibilité des projets innovants au marché;
-e) la consolidation des projets innovants et leur valorisation.
+e) la consolidation des projets innovants et leur valorisation;
 1
 
 901.111
-
+f)4) le soutien à la digitalisation et à la numérisation.
 Mesures
 
 Art. 5 La réalisation du programme porte l'accent sur les mesures suivantes :
@@ -97,29 +96,32 @@ optimisé.
 Organisation
 
 Art. 7 1 La mise en œuvre du programme incombe au Gouvernement, par le
-Département de l'Economie.
-2 A cet effet, le Département de l'Economie propose au Gouvernement autant
+département auquel est rattaché le Service de l'économie et de l'emploi6).
+2 A cet effet, le département auquel est rattaché le Service de l'économie et
 
-de programmes de mise en œuvre que nécessaire recoupant les projets, les
-objectifs ainsi que la planification financière nécessaire à la réalisation
-opérationnelle du programme.
-3 La réalisation des mesures incombe au Service de l'économie, au besoin
+de l'emploi propose au Gouvernement autant de programmes de mise en
+œuvre que nécessaire recoupant les projets, les objectifs ainsi que la
+planification financière nécessaire à la réalisation opérationnelle du
+programme.
+3
 
-avec la collaboration des unités administratives concernées.
-4 Le Département de l'Economie veille à disposer d'outils de suivi en continu
-
-du programme.
+La réalisation des mesures incombe au Service de l'économie et de
+l'emploi5), au besoin avec la collaboration des unités administratives
+concernées.
 
 2
 
 901.111
 
+4 Le département auquel est rattaché le Service de l'économie et de l'emploi
+
+veille à disposer d'outils de suivi en continu du programme.
 Coordination
 
-Art. 8 1 Le Département de l'Economie veille à s'assurer la collaboration des
-milieux économiques et professionnels, des partenaires sociaux, des
-communes ainsi que de tout organisme intéressé au développement
-économique cantonal.
+Art. 8 1 Le département auquel est rattaché le Service de l'économie et de
+l'emploi veille à s'assurer la collaboration des milieux économiques et
+professionnels, des partenaires sociaux, des communes ainsi que de tout
+organisme intéressé au développement économique cantonal.
 2
 
 Il entretient un dialogue avec la commission consultative pour le
@@ -148,15 +150,18 @@ Information sur la
 réalisation du
 programme
 
-Art. 11 Le Gouvernement informe le Parlement sur la réalisation du
-programme, en lui fournissant :
- en 2018, un rapport intermédiaire relatif à la première étape;
- au terme du programme, un rapport final exhaustif.
+Art. 113) Le Gouvernement informe le Parlement sur la réalisation du
+programme en lui fournissant, au terme de la deuxième étape, un rapport final
+exhaustif.
 
 Abrogation
 
 Art. 12 L'arrêté du 22 juin 2005 relatif au programme de développement
 économique 2005-2010 est abrogé.
+
+3
+
+901.111
 
 Entrée en
 vigueur
@@ -169,12 +174,24 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
-3
-
-901.111
-
 1)
+2)
+3)
+4)
+5)
+
+6)
 
 RSJU 901.1
+Nouvelle teneur du titre selon le ch. I de l'arrêté du Parlement du 27 février 2019
+Nouvelle teneur selon le ch. I de l'arrêté du Parlement du 27 février 2019
+Introduite par le ch. I de l'arrêté du Parlement du 27 février 2019
+Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+Gouvernement et de l'administration cantonale du 3 décembre 2014, en vigueur depuis le
+1er juin 2015
+Nouvelle dénomination selon l'article 104, alinéa 1, du décret d'organisation du
+Gouvernement et de l'administration cantonale du 27 avril 2016, en vigueur depuis le
+1er août 2016 (RSJU 172.111). Il a été tenu compte de cette nouvelle dénomination dans
+tout l'arrêté.
 
 4
