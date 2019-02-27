@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20180228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20180228-de-pdf-a.pdf"
+version: "2019-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 28. Februar 2018)
+vom 25. Mai 2016 (Stand am 28. Februar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -72,9 +72,11 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 27. Februar 2017.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2018 verlängert.2
 3 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2019 verlängert.3
+4 Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2020 verlängert.4
 
 2
 3
+4
 
 2
 
@@ -82,11 +84,13 @@ Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 28. Febr. 2017
 (AS 2016 4823).
 Eingefügt durch Ziff. I der V vom 20. Dez. 2017, in Kraft seit 28. Febr. 2018
 (AS 2018 563).
+Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 28. Febr. 2019
+(AS 2019 13).
 
 Ukraine-Verordnung
 
 196.127.67
-Anhang4
+Anhang5
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -101,7 +105,6 @@ Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 12. August
 1964, ehemaliger Chef der Präsidialabteilung
 Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), geboren am 19. August 1969,
 Geschäftsmann, Bruder von Andriy Klyuyev
-Volodymyr Vasylovych KOZAK, geboren am 9. August 1959, ehemaliger Infrastrukturminister
 Olena Leonidivna LUKASH, geboren am 12. November 1976, ehemalige Justizministerin
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954, ehemaliger Generalstaatsanwalt
 Eduard Anatoliyovych STAVYTSKY, geboren am 4. Oktober 1972, ehemaliger
@@ -115,11 +118,15 @@ Vitaliy Yuriyovych ZAKHARCHENKO, geboren am 20. Januar 1963, ehemaliger
 Innenminister
 Oleksii Mykolayovych AZAROV, Sohn des ehemaligen Premierministers Azarov
 Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985, Geschäftsmann
+Artem Viktorovych PSHONKA, geboren am 19. März 1976, Sohn des ehemaligen
+Generalstaatsanwalts, stellvertretender Fraktionschef der Partei der Regionen im
+Werchowna Rada (ukrainisches Parlament)
 
-4
+5
 
 Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Berichtigung vom 22. Nov. 2016 (AS 2016 4141), Ziff. I der V des EDA vom 21. Dez. 2016
-(AS 2017 603) und vom 16. Jan. 2018, in Kraft seit 28. Febr. 2018 (AS 2018 565).
+(AS 2017 603), vom 16. Jan. 2018 (AS 2018 565) und vom 12. Febr. 2019, in Kraft seit
+28. Febr. 2019 (AS 2019 623).
 
 3
 
@@ -127,9 +134,6 @@ Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929), der Be
 
 Unrechtmässig erworbene Vermögenswerte
 
-Artem Viktorovych PSHONKA, geboren am 19. März 1976, Sohn des ehemaligen
-Generalstaatsanwalts, stellvertretender Fraktionschef der Partei der Regionen im
-Werchowna Rada (ukrainisches Parlament)
 Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959, ehemaliger stellvertretender Innenminister
 Dmytro Volodymyrovych TABACHNYK, geboren am 28. November 1963, ehemaliger Minister für Bildung und Wissenschaft
 

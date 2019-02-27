@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20180228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20180228-fr-pdf-a.pdf"
+version: "2019-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20190228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20190228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 28 février 2018)
+du 25 mai 2016 (Etat le 28 février 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
+vu les art. 3, et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
 d’origine illicite (LVP)1,
 arrête:
 
@@ -76,9 +76,13 @@ jusqu’au 27 février 2017.
 3 La durée de validité de la présente ordonnance est prolongée jusqu’au 27 février
 
 2019.3
+4 La durée de validité de la présente ordonnance est prolongée jusqu’au 27 février
+
+2020.4
 
 2
 3
+4
 
 2
 
@@ -86,11 +90,13 @@ Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 
 (RO 2016 4823).
 Introduit par le ch. I de l’O du 20 déc. 2017, en vigueur depuis le 28 févr. 2018
 (RO 2018 563).
+Introduit par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 28 févr. 2019
+(RO 2019 13).
 
 O-Ukraine
 
 196.127.67
-Annexe4
+Annexe5
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et
@@ -105,7 +111,6 @@ Andriy (Andrey) Petrovych KLYUYEV (KLUEV/KLYUEV), né le 12 août 1964,
 ancien Chef de l’Administration présidentielle
 Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), né le 19 août 1969, homme
 d’affaires, frère d’Andriy Klyuyev
-Volodymyr Vasylovych KOZAK, né le 9 août 1959, ancien Ministre des infrastructures
 Olena Leonidivna LUKASH, née le 12 novembre 1976, ancienne Ministre de la
 justice
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
@@ -121,12 +126,14 @@ l’intérieur
 Oleksii Mykolayovych AZAROV, fils de l’ancien premier ministre Azarov
 Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
 Artem Viktorovych PSHONKA, né le 19 mars 1976, fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions à la Verkhovna Rada (Conseil suprême)
-
-4
+Viktor Ivanovych RATUSHINIAK, né le 16 octobre 1959, ancien vice-ministre de
+l’intérieur
+5
 
 Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016 (RO 2016 2929), l’erratum du
-22 nov. 2016 (RO 2016 4141), le ch. I des O du DFAE du 21 déc. 2017 (RO 2017 603) et
-du 16 janv. 2018, en vigueur depuis le 28 févr. 2018 (RO 2018 565).
+22 nov. 2016 (RO 2016 4141), le ch. I des O du DFAE du 21 déc. 2017 (RO 2017 603),
+du 16 janv. 2018 (RO 2018 565) et du 12 fév. 2019, en vigueur depuis le 28 fév. 2019
+(RO 2019 623)
 
 3
 
@@ -134,8 +141,6 @@ du 16 janv. 2018, en vigueur depuis le 28 févr. 2018 (RO 2018 565).
 
 Valeurs patrimoniales d’origine illicite
 
-Viktor Ivanovych RATUSHNIAK, né le 16 octobre 1959, ancien vice-ministre de
-l’intérieur
 Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963, ancien ministre de
 l’éducation et des sciences
 
