@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.11.3"
 title: "ARRÊTÉ concernant les fréquences et le tarif des frais du ramonage obligatoire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/94c86b81-2e6b-4b95-8c92-ef5cb3045699/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.11.3?id=4929f701-17fa-4bb7-b975-d412cf83445b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18863"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 17f de la loi du 27 mai 1970 sur la prévention des incendies et des dangers résultant des éléments naturels[^1]
 
-vu le préavis du Département de la prévoyance sociale et des assurances
+vu le préavis du Département de la prévoyance sociale et des assurances[^2]
 
 arrête
 
@@ -29,7 +29,7 @@ arrête
 
 <sup>1</sup> Le présent tarif réglemente la fréquence et la rémunération de tous les travaux entrepris par le maître ramoneur dans le cadre du ramonage obligatoire au sens de l'article 17b de la loi[^1] .
 
-###### Art. 2[^2]
+###### Art. 2[^3]
 
 <sup>1</sup> Les canaux de fumée fixes au sens de l'article 17b de la loi[^1] doivent être nettoyés régulièrement en tenant compte du genre de combustible utilisé, du degré d'utilisation et de la technique actuelle.
 
@@ -61,32 +61,32 @@ arrête
     - Par installations de chauffage professionnelles et industrielles, on entend celles qui ne font pas partie des catégories mentionnées à l'article 2, chiffre 1, du présent arrêté.
   - 2.2 Les installations d'incinération de déchets urbains et déchets spéciaux ne sont pas soumises au présent arrêté.
 
-###### Art. 3[^3]
+###### Art. 3[^4]
 
 <sup>1</sup> Le maître ramoneur peut facturer au maximum les frais suivants, la taxe sur la valeur ajoutée (TVA) n'étant pas comprise :
 
-- 1. Frais généraux d'intervention (déplacement, préparation du travail et consignes, outillage, véhicules et machines, établissement des factures, etc.) : par intervention Fr. 14.-
+- 1. Frais généraux d'intervention (déplacement, préparation du travail et consignes, outillage, véhicules et machines, établissement des factures, etc.) : par intervention Fr. 15.40.-
 - 2. Conduit de fumée, cheminée jusqu'à 900 cm² de surface
-  - jusqu'à 9 m de longueur : la pièce Fr. 20.50
-  - de 9,01 m à 15 m de longueur : la pièce Fr. 25.50
-  - 15,01 m de longueur et plus : la pièce Fr. 29.50.-
-    - Majoration pour section supérieure à 900 cm² : la pièce Fr. 3.-
-    - Majoration pour combustible solide : la pièce Fr. 3.-
+  - jusqu'à 9 m de longueur : la pièce Fr. 22.55.-
+  - de 9,01 m à 15 m de longueur : la pièce Fr. 28.05.-
+  - 15,01 m de longueur et plus : la pièce Fr. 32.45.-
+    - Majoration pour section supérieure à 900 cm² : la pièce Fr. 3.30.-
+    - Majoration pour combustible solide : la pièce Fr. 3.30.-
     - Supplément pour cheminée savoyarde (à grande section et manteau, cheminée construite en bois) : selon le temps consacré
 - 3. Cheminée de salon y compris conduit, avaloir, foyer et récupérateur de chaleur (nettoyage et mesures de protection) : selon le temps consacré
 - 4. Cheminée de centrale de chauffe et de chauffage à distance ou industriel
-  - à partir de 1'400 kW : le m courant Fr. 5.-
+  - à partir de 1'400 kW : le m courant Fr. 5.50.-
   - mesures de prévention, moyens de précaution : selon le temps consacré
   - cheminée d'usine : selon le temps consacré
   - bâtiment de 9 étages et plus, bâtiment dont la hauteur du plancher du dernier étage se trouve à plus de 22 mètres au dessus de la surface du terrain avoisinant ou dont la gouttière est située à une hauteur de plus de 25 mètres au dessus de la surface du terrain avoisinant : selon le temps consacré
 - 5. Canal de communication, carneau, tuyau intérieur non démontable en tôle ou en fonte, traînasse , bras de cheminée
-  - à petite section (jusqu'à 900 cm²) : le m courant Fr. 5.-
-  - à grande section (plus de 900 cm²) : le m courant Fr. 6.-
+  - à petite section (jusqu'à 900 cm²) : le m courant Fr. 5.50.-
+  - à grande section (plus de 900 cm²) : le m courant Fr. 6.60.-
 - 6. Nettoyage (mécanique ou par le feu) d'une cheminée goudronnée, tous essais compris (fournitures à la charge de l'usager) : selon le temps consacré
 - 7. Supplément pour nettoyage, entretien, graissage des capes de cheminées : selon le temps consacré
-- 8. Travaux de ramonage "selon le temps consacré" : par heure d'ouvrier Fr. 74.80, par heure d'apprenti Fr. 29.30
-- 9. Examen préalable de l'état de propreté d'un canal de fumée ; prestation due seulement si aucun travaux de ramonage ne sont effectués chez l'usager : Fr. 8.50
-- 10. Indemnité pour déplacement particulier (chalet d'alpage, maison isolée ne faisant pas partie d'un groupe de bâtiments, ramonage sur demande) ; les kilomètres sont calculés à partir de l'atelier du maître ramoneur : le 1er km Fr. 4.-, les suivants Fr. 1.50
+- 8. Travaux de ramonage "selon le temps consacré" : par heure d'ouvrier Fr. 82.30.-, par heure d'apprenti Fr. 32.30.-
+- 9. Examen préalable de l'état de propreté d'un canal de fumée ; prestation due seulement si aucun travaux de ramonage ne sont effectués chez l'usager : Fr. 9.35.-
+- 10. Indemnité pour déplacement particulier (chalet d'alpage, maison isolée ne faisant pas partie d'un groupe de bâtiments, ramonage sur demande) ; les kilomètres sont calculés à partir de l'atelier du maître ramoneur : le 1er km Fr. 4.40.-, les suivants Fr. 1.65.-
 - 11. Supplément pour ramonage sur demande (hors tournée) :
   - le samedi de 6 h à 19 h : 25%
   - du lundi au samedi de 19 h à 6 h : 50 %
@@ -97,6 +97,6 @@ arrête
 <sup>1</sup> Le Département de la prévoyance sociale et des assurances est chargé de l'exécution du présent arrêté qui entre immédiatement en vigueur.
 
 [^1]: Loi du 27.05.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
-[^2]: Historique: Modif. 7 du 06.10.2004 (Modification Al. 1 ch.1,ch.3; entrée en vigueur au 01.10.2004; Abrogation Al. 1 ch.3,ch.4; entrée en vigueur au 01.10.2004)
-[^3]: Historique: Modif. 1 du 06.09.1991 (Modification Art. 3; entrée en vigueur au 06.09.1991) / Modif. 2 du 27.08.1993 (Modification Art. 3; entrée en vigueur au 27.08.1993) / Modif. 3 du 11.01.1995 (Modification Art. 3; entrée en vigueur au 01.01.1995) / Modif. 4 du 09.07.1997 (Modification Art. 3; entrée en vigueur au 01.08.1997) / Modif. 5 du 12.05.1999 (Modification Art. 3; entrée en vigueur au 12.05.1999) / Modif. 6 du 03.06.2002 (Modification Art. 3; entrée en vigueur au 03.06.2002) / Modif. 8 du 09.08.2006 (Modification Art. 3; entrée en vigueur au 01.09.2006) / Modif. 9 du 16.12.2009 (Modification Al. 1 ch.1,ch.8; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.02.2019 (Modification Al. 1, 1; entrée en vigueur au 01.03.2019; Modification Al. 1, 2, Tiret 1-3; entrée en vigueur au 01.03.2019; Modification Al. 1, 2, Tiret 3, Tiret 1-2; entrée en vigueur au 01.03.2019; Modification Al. 1, 4, Tiret 1; entrée en vigueur au 01.03.2019; Modification Al. 1, 5, Tiret 1-2; entrée en vigueur au 01.03.2019; Modification Al. 1, 10,8,9; entrée en vigueur au 01.03.2019)
-[^4]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 7 du 06.10.2004 (Modification Al. 1 ch.1,ch.3; entrée en vigueur au 01.10.2004; Abrogation Al. 1 ch.3,ch.4; entrée en vigueur au 01.10.2004)
+[^4]: Historique: Modif. 1 du 06.09.1991 (Modification Art. 3; entrée en vigueur au 06.09.1991) / Modif. 2 du 27.08.1993 (Modification Art. 3; entrée en vigueur au 27.08.1993) / Modif. 3 du 11.01.1995 (Modification Art. 3; entrée en vigueur au 01.01.1995) / Modif. 4 du 09.07.1997 (Modification Art. 3; entrée en vigueur au 01.08.1997) / Modif. 5 du 12.05.1999 (Modification Art. 3; entrée en vigueur au 12.05.1999) / Modif. 6 du 03.06.2002 (Modification Art. 3; entrée en vigueur au 03.06.2002) / Modif. 8 du 09.08.2006 (Modification Art. 3; entrée en vigueur au 01.09.2006) / Modif. 9 du 16.12.2009 (Modification Al. 1 ch.1,ch.8; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.02.2019 (Modification Al. 1, 1; entrée en vigueur au 01.03.2019; Modification Al. 1, 2, Tiret 1-3; entrée en vigueur au 01.03.2019; Modification Al. 1, 2, Tiret 3, Tiret 1-2; entrée en vigueur au 01.03.2019; Modification Al. 1, 4, Tiret 1; entrée en vigueur au 01.03.2019; Modification Al. 1, 5, Tiret 1-2; entrée en vigueur au 01.03.2019; Modification Al. 1, 10,8,9; entrée en vigueur au 01.03.2019)
