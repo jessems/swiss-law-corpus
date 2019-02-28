@@ -3,521 +3,281 @@ jurisdiction: "VD"
 number: "963.41.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/105946/fr"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.41.1?id=7d30f062-8584-404c-bd7a-d97461b9b210"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20188"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.07.2016 jusqu'au 28.02.2019 (Actuelle)
-
 RÈGLEMENT
-963.41.1
-d'application de la loi
-du 17 novembre 1952 concernant l'assurance des
-bâtiments et du mobilier contre l'incendie et les
-éléments naturels
+
+d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels
+
 (RLAIEN)
+
 du 13 novembre 1981
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du
-mobilier contre l'incendie et les éléments naturels [A]
+
+vu la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels[^1]
+
 vu le préavis du Département de la prévoyance sociale et des assurances
 
 arrête
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
 
-l'incendie et les éléments naturels (BLV 963.41)
+# Chapitre I Dispositions générales
 
-Chapitre I
+###### Art. 1
 
-Dispositions générales
+<sup>1</sup> L'Etablissement d'assurance contre l'incendie et les éléments naturels (ci-après: l'Etablissement) fixe les conditions de l'assurance à la valeur à neuf, à la valeur actuelle et à la valeur agréée, les conditions des couvertures particulières ou facultatives, ainsi que les conditions spéciales applicables à certaines catégories de biens.
 
-Art. 1
-1 L'Etablissement d'assurance contre l'incendie et les éléments naturels (ci-après:
+<sup>2</sup> Il édicte les instructions nécessaires concernant notamment l'assurance des bâtiments, du mobilier et le règlement des sinistres.
 
-l'Etablissement) fixe les conditions de l'assurance à la valeur à neuf, à la valeur actuelle
-et à la valeur agréée, les conditions des couvertures particulières ou facultatives, ainsi
-que les conditions spéciales applicables à certaines catégories de biens.
-2 Il édicte les instructions nécessaires concernant notamment l'assurance des
+###### Art. 2[^2]
 
-bâtiments, du mobilier et le règlement des sinistres.
+<sup>1</sup> Les membres des commissions d'estimation des bâtiments exécutent les tâches qui leur incombent en application de la loi[^1] .
 
-Art. 2
+<sup>2</sup> Ils sont nommés pour une période déterminée par le conseil d'administration de l'Etablissement.
 
-2
+<sup>3</sup> Leurs statut et rémunération sont fixés par le conseil d'administration de l'Etablissement.
 
-1 Les membres des commissions d'estimation des bâtiments exécutent les tâches qui
+###### Art. 3[^3]
 
-leur incombent en application de la loi [A] .
+<sup>1</sup> L'Etablissement peut recourir aux services d'experts ou de membres d'autres commissions d'estimation des bâtiments dont il fixe le mandat.
 
-2 Ils sont nommés pour une période déterminée par le conseil d'administration de
+###### Art. 4[^4]
 
-l'Etablissement.
+<sup>1</sup> Dans chaque district, les agents et les membres d'une commission d'estimation des bâtiments ne peuvent être parents ou alliés entre eux jusqu'au 4e degré inclusivement. Ils ne peuvent fonctionner et sont tenus de se récuser :
 
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+- 1. lorsqu'ils sont propriétaires des biens en cause ou mandataires des propriétaires, ou parents ou alliés des propriétaires jusqu'au 4e degré inclusivement;
+- 2. lorsqu'ils sont entrepreneurs ou architectes des bâtiments en cause;
+- 3. lorsqu'ils ont, à quelque autre titre, un intérêt direct ou indirect au résultat de l'opération.
 
-1
+###### Art. 5
 
-3 Leurs statut et rémunération sont fixés par le conseil d'administration de
+<sup>1</sup> Les compagnies d'assurance privées dont les contrats relatifs à des risques couverts par la loi[^1] arrivent à échéance doivent en aviser l'Etablissement.
 
-l'Etablissement.
+# Chapitre II Etendue de l'assurance
 
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
+###### Art. 6
 
-l'incendie et les éléments naturels (BLV 963.41)
+<sup>1</sup> Par incendie, on comprend un feu destructeur se manifestant par des flammes qui s'est formé en dehors d'un foyer régulier ou s'est étendu hors de celui-ci et qui s'est propagé et développé par sa propre impulsion.
 
-Art. 3
+###### Art. 7
 
-2
+<sup>1</sup> Par explosion, il faut entendre un dégagement de force subite provenant de la tendance expansive de gaz ou de vapeur existant avant l'explosion ou formés au cours de celle-ci. Lors de l'explosion de récipients de tout genre (chaudières, appareils, conduites, etc.), il faut en outre que leurs parois se fissurent de telle manière que l'échappement de gaz, de vapeur ou de liquide provoque un équilibre subit des pressions à l'intérieur et à l'extérieur du récipient.
 
-1 L'Etablissement peut recourir aux services d'experts ou de membres d'autres
+<sup>2</sup> Ne constituent notamment pas une explosion la sous-pression (implosion), le bang supersonique et le retour de flammes.
 
-commissions d'estimation des bâtiments dont il fixe le mandat.
+###### Art. 8[^5]
 
-Art. 4
+<sup>1</sup> Par éléments naturels, il faut entendre une action naturelle, soudaine et imprévisible d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution raisonnablement exigibles. Cette définition n'est pas applicable aux dolines et glissements de terrain.
 
-2
+<sup>2</sup> Par dolines et glissements de terrain, il faut entendre une action naturelle d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution raisonnablement exigibles.
 
-1 Dans chaque district, les agents et les membres d'une commission d'estimation des
+###### Art. 9
 
-bâtiments ne peuvent être parents ou alliés entre eux jusqu'au 4e degré inclusivement.
-Ils ne peuvent fonctionner et sont tenus de se récuser :
-1.
+<sup>1</sup> L'exclusion prévue à l'article 9a, chiffre 1, de la loi[^6] s'applique par analogie aux bâtiments en transformation.
 
-lorsqu'ils sont propriétaires des biens en cause ou mandataires des
-propriétaires, ou parents ou alliés des propriétaires jusqu'au 4e degré
-inclusivement;
+###### Art. 10
 
-2.
+<sup>1</sup> Les véhicules à moteur non immatriculés et destinés à la vente sont assimilés à des marchandises et soumis à l'obligation d'assurance auprès de l'Etablissement.
 
-lorsqu'ils sont entrepreneurs ou architectes des bâtiments en cause;
+# Chapitre III Assurance des bâtiments
 
-3.
+###### Art. 11
 
-lorsqu'ils ont, à quelque autre titre, un intérêt direct ou indirect au résultat de
-l'opération.
+<sup>1</sup> Par bâtiment, il faut entendre tout produit immobilier, issu de l'activité de la construction, couvert d'un toit, renfermant des locaux utilisables et construit à titre permanent.
 
-Art. 5
-1 Les compagnies d'assurance privées dont les contrats relatifs à des risques couverts
+<sup>2</sup> Sont considérés comme ouvrages extérieurs (art. 6, al. 2, de la loi[^6] ) les produits de la construction distincts du bâtiment, à condition qu'ils soient érigés en matériaux durables, tels que ponts, citernes, réservoirs, fontaines, escaliers, débarcadères, silos, tunnels, passages souterrains, bassins, piscines, ponts-bascules.
 
-par la loi [A] arrivent à échéance doivent en aviser l'Etablissement.
+###### Art. 12[^7]
 
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
+<sup>1</sup> La demande d'assurance ou d'estimation doit être adressée par écrit à l'Etablissement.
 
-l'incendie et les éléments naturels (BLV 963.41)
+<sup>2</sup> Les municipalités avisent l'Etablissement en cas de délivrance d'un permis de construire portant sur la construction, la transformation, la démolition ou sur un changement d'affectation susceptible d'aggraver les risques d'un bâtiment existant. Elles transmettent un exemplaire du plan de situation au sens des dispositions d'application en matière de construction[^8] .
 
-Chapitre II
+###### Art. 13[^9]
 
-Etendue de l'assurance
+<sup>1</sup> Le propriétaire ou son représentant est convoqué pour l'estimation du bâtiment.
 
-Art. 6
-1 Par incendie, on comprend un feu destructeur se manifestant par des flammes qui
+<sup>2</sup> En cas de renvoi injustifié, les frais d'estimation sont mis à la charge du propriétaire.
 
-s'est formé en dehors d'un foyer régulier ou s'est étendu hors de celui-ci et qui s'est
-propagé et développé par sa propre impulsion.
+###### Art. 14[^10]
 
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+<sup>1</sup> Lors d'une estimation requise conformément à l'article 19, alinéa 4, de la loi[^1] , le propriétaire peut être tenu de faire une avance de frais.
 
-2
+###### Art. 15[^11]
 
-Art. 7
-1 Par explosion, il faut entendre un dégagement de force subite provenant de la
+<sup>1</sup> Chaque bâtiment reçoit un numéro d'assurance.
 
-tendance expansive de gaz ou de vapeur existant avant l'explosion ou formés au cours
-de celle-ci. Lors de l'explosion de récipients de tout genre (chaudières, appareils,
-conduites, etc.), il faut en outre que leurs parois se fissurent de telle manière que
-l'échappement de gaz, de vapeur ou de liquide provoque un équilibre subit des pressions
-à l'intérieur et à l'extérieur du récipient.
-2 Ne constituent notamment pas une explosion la sous-pression (implosion), le bang
+<sup>2</sup> Le numéro est apposé sur le bâtiment par les soins et sous la responsabilité de la commission d'estimation, au moyen d'une plaque spéciale fournie par l'Etablissement.
 
-supersonique et le retour de flammes.
+<sup>3</sup> Le propriétaire répond de la conservation de cette plaque.
 
-Art. 8
+###### Art. 16[^12]
 
-4
+<sup>1</sup> Les bâtiments présentant des risques particuliers ou élevés sont exclus de l'assurance à la valeur à neuf prévue à l'article 22 de la loi[^1] notamment ceux :
 
-1 Par éléments naturels, il faut entendre une action naturelle, soudaine et imprévisible
+- 1. qui, lors de l'estimation ou après constat sur site, présentent un état d'entretien défectueux ou un degré de vétusté de 30% et plus de la valeur à neuf ;
+- 2. qui sont au bénéfice d'un permis de démolir ;
+- 3. dont la construction n'a pas été achevée ou est interrompue au moment de l'estimation.
 
-d'une violence extraordinaire, dont on ne peut se prémunir par des mesures de
-précaution raisonnablement exigibles. Cette définition n'est pas applicable aux dolines
-et glissements de terrain.
-2 Par dolines et glissements de terrain, il faut entendre une action naturelle d'une
+<sup>2</sup> …
 
-violence extraordinaire, dont on ne peut se prémunir par des mesures de précaution
-raisonnablement exigibles.
+<sup>3</sup> Lorsque l'Etablissement décide de ne pas assurer un bâtiment en valeur à neuf, il adresse à l'assuré une décision motivée, avec l'indication des voies de recours.
 
-Art. 9
-1 L'exclusion prévue à l'article 9a, chiffre 1, de la loi [B] s'applique par analogie aux
+###### Art. 17[^13]
 
-bâtiments en transformation.
+<sup>1</sup> Les commissions d'estimation des bâtiments ont pour fonction de fixer la valeur d'assurance des bâtiments et des ouvrages extérieurs.
 
-[B] Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours
+<sup>2</sup> L'estimation des bâtiments n'implique pas reconnaissance de la bienfacture du bâtiment ou de l'ouvrage extérieur ; elle laisse entièrement subsister la responsabilité du propriétaire ou de tiers et n'engage pas celle de l'Etablissement en cas de violation notamment des règles de l'art ou des prescriptions applicables en matière de police du feu ou des constructions[^8] .
 
-(BLV 963.15)
+###### Art. 18
 
-Art. 10
-1 Les véhicules à moteur non immatriculés et destinés à la vente sont assimilés à des
+<sup>1</sup> Les bâtiments détruits, démolis ou délabrés à tel point qu'ils sont inutilisables ou ont perdu toute valeur, ne sont plus assurés. Les polices sont annulées.
 
-marchandises et soumis à l'obligation d'assurance auprès de l'Etablissement.
+###### Art. 19
 
-Chapitre III
+<sup>1</sup> Les conservateurs du registre foncier signalent à l'Etablissement tous les transferts immobiliers intéressant les bâtiments, les radiations et les immatriculations.
 
-Assurance des bâtiments
+###### Art. 20
 
-Art. 11
-1 Par bâtiment, il faut entendre tout produit immobilier, issu de l'activité de la
+<sup>1</sup> L'Etablissement signale aux conservateurs du registre foncier les bâtiments neufs, démolis, modifiés en surface ou quant à la destination, ou encore ceux qui subissent une transformation intérieure importante.
 
-construction, couvert d'un toit, renfermant des locaux utilisables et construit à titre
-permanent.
+# Chapitre IV Assurance mobilière
 
-4 Modifié par le Règlement du 06.07.2016 entré en vigueur le 01.07.2016
+###### Art. 21
 
-3
+<sup>1</sup> Les municipalités veillent à ce que l'Etablissement soit informé sans retard des arrivées et des départs intervenus dans la commune, des changements de domicile à l'intérieur de la commune, ainsi que des modifications importantes parvenues à leur connaissance dans la composition des biens mobiliers assurés.
 
-2 Sont considérés comme ouvrages extérieurs (art. 6, al. 2, de la loi [B] ) les produits de la
+###### Art. 22
 
-construction distincts du bâtiment, à condition qu'ils soient érigés en matériaux
-durables, tels que ponts, citernes, réservoirs, fontaines, escaliers, débarcadères, silos,
-tunnels, passages souterrains, bassins, piscines, ponts-bascules.
-[B] Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours
+<sup>1</sup> Sauf convention contraire, les biens sont assurés au lieu indiqué dans la police.
 
-(BLV 963.15)
+###### Art. 23
 
-Art. 12
+<sup>1</sup> Sauf convention contraire, l'assurance ne couvre que les biens appartenant au preneur d'assurance, aux membres de sa famille et à ses employés faisant ménage commun avec lui.
 
-2
+###### Art. 24
 
-1 La demande d'assurance ou d'estimation doit être adressée par écrit à l'Etablissement.
-2 Les municipalités avisent l'Etablissement en cas de délivrance d'un permis de
+<sup>1</sup> L'assurance des machines doit comprendre, outre leur valeur, les frais de transport et d'installation, l'outillage et les fondements.
 
-construire portant sur la construction, la transformation, la démolition ou sur un
-changement d'affectation susceptible d'aggraver les risques d'un bâtiment existant.
-Elles transmettent un exemplaire du plan de situation au sens des dispositions
-d'application en matière de construction [C] .
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV
+###### Art. 25
 
-700.11)
+<sup>1</sup> En règle générale, il doit être établi un inventaire des objets assurés.
 
-Art. 13
+<sup>2</sup> A cet effet, l'Etablissement détermine les rubriques figurant sur les polices d'assurance et peut exiger que certains biens soient désignés spécialement dans la police.
 
-2
+###### Art. 26
 
-1 Le propriétaire ou son représentant est convoqué pour l'estimation du bâtiment.
-2 En cas de renvoi injustifié, les frais d'estimation sont mis à la charge du propriétaire.
+<sup>1</sup> L'assuré qui modifie son mobilier d'une manière notable est tenu d'établir une nouvelle police. Si les modifications sont peu importantes, il peut établir un avenant.
 
-Art. 14
+###### Art. 27
 
-2
+<sup>1</sup> Tout fait nouveau important pour l'appréciation du risque doit être annoncé immédiatement et par écrit à l'Etablissement.
 
-1 Lors d'une estimation requise conformément à l'article 19, alinéa 4, de la loi [A] , le
+###### Art. 28
 
-propriétaire peut être tenu de faire une avance de frais.
+<sup>1</sup> L'Etablissement peut exiger le renouvellement de toute police datant de plus de dix ans.
 
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
+###### Art. 29
 
-l'incendie et les éléments naturels (BLV 963.41)
+<sup>1</sup> En cas de contestation sur le contenu de la police, l'exemplaire de l'Etablissement fait foi.
 
-Art. 15
+###### Art. 30[^14]
 
-2
+<sup>1</sup> Les biens mobiliers soumis à une dépréciation rapide ou qui présentent des risques particuliers ou élevés sont exclus de la valeur à neuf prévue à l'article 33 de la loi[^1] ou soumis à des conditions particulières fixées par l'Etablissement.
 
-1 Chaque bâtiment reçoit un numéro d'assurance.
-2 Le numéro est apposé sur le bâtiment par les soins et sous la responsabilité de la
+<sup>2</sup> …
 
-commission d'estimation, au moyen d'une plaque spéciale fournie par l'Etablissement.
-3 Le propriétaire répond de la conservation de cette plaque.
+# Chapitre V Primes
 
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+###### Art. 31[^15]
 
-4
+<sup>1</sup> Le tarif des primes d'assurance, le montant des contributions aux frais de prévention et de défense contre l'incendie et les éléments naturels, ainsi que leurs modalités de perception sont fixés par le conseil d'administration de l'Etablissement.
 
-Art. 16
+<sup>2</sup> A la fin de chaque année, le conseil d'administration de l'Etablissement définit, pour l'année suivante, les indices prévus aux articles 25 et 28 de la loi, ainsi que le montant des contributions précitées.
 
-2, 3
+# Chapitre VI Fixation de l'indemnité
 
-1 Les bâtiments présentant des risques particuliers ou élevés sont exclus de l'assurance
+###### Art. 32
 
-à la valeur à neuf prévue à l'article 22 de la loi[A] notamment ceux :
-1.
+<sup>1</sup> Il ne peut y avoir de compensation, au sens de l'article 55, alinéa 3, de la loi[^1] , que dans le cadre d'une seule et même exploitation locale.
 
-qui, lors de l'estimation ou après constat sur site, présentent un état d'entretien
-défectueux ou un degré de vétusté de 30% et plus de la valeur à neuf ;
+###### Art. 33
 
-2.
+<sup>1</sup> Si une assurance est spécialement convenue pour des biens qui sont habituellement déplacés (assurance externe), les dommages atteignant ces biens pendant qu'ils sont déplacés sont indemnisés dans la limite de la somme assurée pour l'assurance externe.
 
-qui sont au bénéfice d'un permis de démolir ;
+<sup>2</sup> Si la valeur totale des biens déplacés au moment du sinistre excède la somme assurée pour l'assurance externe (sous-assurance), l'indemnité est réduite conformément à l'article 55, alinéa 2, de la loi[^1] .
 
-3.
+###### Art. 34
 
-dont la construction n'a pas été achevée ou est interrompue au moment de
-l'estimation.
+<sup>1</sup> La valeur de remplacement des objets fabriqués ou en cours de fabrication se détermine sur la base du coût des matières premières et des produits utilisés, des frais de fabrication déjà engagés et d'une part proportionnelle des frais généraux.
 
-2…
-3 Lorsque l'Etablissement décide de ne pas assurer un bâtiment en valeur à neuf, il
+###### Art. 35
 
-adresse à l'assuré une décision motivée, avec l'indication des voies de recours.
+<sup>1</sup> En cas d'assurance à la valeur à neuf, l'indemnité ne pourra excéder le 150 % de la valeur actuelle au jour du sinistre.
 
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
+###### Art. 36
 
-l'incendie et les éléments naturels (BLV 963.41)
+<sup>1</sup> Lors de la fixation de la valeur vénale du bâtiment, la valeur de rendement capitalisée, la valeur d'estimation fiscale et le prix de vente supputé au jour du sinistre sont des éléments qui peuvent entrer en ligne de compte, à l'exclusion de la valeur du terrain ainsi que des droits et des avantages liés au bâtiment.
 
-Art. 17
+###### Art. 37
 
-2
+<sup>1</sup> L'indemnité prévue à l'article 11a de la loi[^1] est calculée comme il suit :
 
-1 Les commissions d'estimation des bâtiments ont pour fonction de fixer la valeur
+- 1. pour des locaux loués, le bail fait règle ; si le loyer est manifestement surfait, l'indemnité doit être ramenée à un prix normal ;
+- 2. dans les autres cas, l'indemnité correspond au loyer que le propriétaire du bâtiment a dû débourser pour des locaux de même valeur;
+- 3. les prestations complémentaires, comprises dans le loyer (chauffage, éclairage, eau, ascenseur, etc.) ne sont pas indemnisables.
 
-d'assurance des bâtiments et des ouvrages extérieurs.
+<sup>2</sup> En cas de retard injustifié dans la remise en état du bâtiment, l'Etablissement peut réduire équitablement l'indemnité.
 
-2 L'estimation des bâtiments n'implique pas reconnaissance de la bienfacture du
+###### Art. 38
 
-bâtiment ou de l'ouvrage extérieur ; elle laisse entièrement subsister la responsabilité du
-propriétaire ou de tiers et n'engage pas celle de l'Etablissement en cas de violation
-notamment des règles de l'art ou des prescriptions applicables en matière de police du
-feu ou des constructions [C] .
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV
+<sup>1</sup> Les frais d'intervention des sapeurs-pompiers (art. 11, al. 2, de la loi[^1] ) ne sont pas indemnisables à titre de frais de déblaiement (art. 11b de la loi).
 
-700.11)
+# Chapitre VII Paiement de l'indemnité
 
-Art. 18
-1 Les bâtiments détruits, démolis ou délabrés à tel point qu'ils sont inutilisables ou ont
+###### Art. 39
 
-perdu toute valeur, ne sont plus assurés. Les polices sont annulées.
+<sup>1</sup> L'indemnité n'est payée que sous déduction des primes dues, y compris les intérêts de retard et les frais.
 
-Art. 19
-1 Les conservateurs du registre foncier signalent à l'Etablissement tous les transferts
+# Chapitre VIII Contributions et subventions
 
-immobiliers intéressant les bâtiments, les radiations et les immatriculations.
+###### Art. 40[^16]
 
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-3 Modifié par le Règlement du 18.09.2013 entré en vigueur le 01.10.2013
+<sup>1</sup> Les assurances contre les accidents et la maladie des sapeurs-pompiers en service sont conclues par les communes qui en supportent la charge.
 
-5
+<sup>2</sup> L'Etablissement subventionne le paiement des primes. Le montant et les conditions de cette participation sont fixés par le conseil d'administration de l'Etablissement.
 
-Art. 20
-1 L'Etablissement signale aux conservateurs du registre foncier les bâtiments neufs,
+# Chapitre IX Dispositions finales
 
-démolis, modifiés en surface ou quant à la destination, ou encore ceux qui subissent
-une transformation intérieure importante.
+###### Art. 41
 
-Chapitre IV
+<sup>1</sup> Le règlement du 28 juin 1954 concernant l'assurance du bâtiment et du mobilier contre l'incendie et autres dommages est abrogé.
 
-Assurance mobilière
+###### Art. 42
 
-Art. 21
-1 Les municipalités veillent à ce que l'Etablissement soit informé sans retard des
+<sup>1</sup> Le règlement du 7 juillet 1959 sur l'assurance complémentaire de la valeur à neuf est abrogé.
 
-arrivées et des départs intervenus dans la commune, des changements de domicile à
-l'intérieur de la commune, ainsi que des modifications importantes parvenues à leur
-connaissance dans la composition des biens mobiliers assurés.
+###### Art. 43
 
-Art. 22
-1 Sauf convention contraire, les biens sont assurés au lieu indiqué dans la police.
+<sup>1</sup> Le Département de la prévoyance sociale et des assurances (Etablissement cantonal d'assurance) est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-Art. 23
-1 Sauf convention contraire, l'assurance ne couvre que les biens appartenant au preneur
-
-d'assurance, aux membres de sa famille et à ses employés faisant ménage commun
-avec lui.
-
-Art. 24
-1 L'assurance des machines doit comprendre, outre leur valeur, les frais de transport et
-
-d'installation, l'outillage et les fondements.
-
-Art. 25
-1 En règle générale, il doit être établi un inventaire des objets assurés.
-2 A cet effet, l'Etablissement détermine les rubriques figurant sur les polices d'assurance
-
-et peut exiger que certains biens soient désignés spécialement dans la police.
-
-Art. 26
-1 L'assuré qui modifie son mobilier d'une manière notable est tenu d'établir une nouvelle
-
-police. Si les modifications sont peu importantes, il peut établir un avenant.
-
-Art. 27
-1 Tout fait nouveau important pour l'appréciation du risque doit être annoncé
-
-immédiatement et par écrit à l'Etablissement.
-
-6
-
-Art. 28
-1 L'Etablissement peut exiger le renouvellement de toute police datant de plus de dix
-
-ans.
-
-Art. 29
-1 En cas de contestation sur le contenu de la police, l'exemplaire de l'Etablissement fait
-
-foi.
-
-Art. 30
-
-2
-
-1 Les biens mobiliers soumis à une dépréciation rapide ou qui présentent des risques
-
-particuliers ou élevés sont exclus de la valeur à neuf prévue à l'article 33 de la loi [A] ou
-soumis à des conditions particulières fixées par l'Etablissement.
-2…
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-Chapitre V
-Art. 31
-
-Primes
-
-2
-
-1 Le tarif d'assurance et les modalités de la perception des primes sont fixés par le
-
-conseil d'administration de l'Etablissement.
-
-2 A la fin de chaque année, le conseil d'administration de l'Etablissement définit, pour
-
-l'année suivante, les indices prévus aux articles 25 et 28 de la loi [A] .
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-Chapitre VI
-
-Fixation de l'indemnité
-
-Art. 32
-1 Il ne peut y avoir de compensation, au sens de l'article 55, alinéa 3, de la loi [A] , que
-
-dans le cadre d'une seule et même exploitation locale.
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-
-7
-
-Art. 33
-1 Si une assurance est spécialement convenue pour des biens qui sont habituellement
-
-déplacés (assurance externe), les dommages atteignant ces biens pendant qu'ils sont
-déplacés sont indemnisés dans la limite de la somme assurée pour l'assurance externe.
-2 Si la valeur totale des biens déplacés au moment du sinistre excède la somme assurée
-
-pour l'assurance externe (sous-assurance), l'indemnité est réduite conformément à
-l'article 55, alinéa 2, de la loi [A] .
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-Art. 34
-1 La valeur de remplacement des objets fabriqués ou en cours de fabrication se
-
-détermine sur la base du coût des matières premières et des produits utilisés, des frais
-de fabrication déjà engagés et d'une part proportionnelle des frais généraux.
-
-Art. 35
-1 En cas d'assurance à la valeur à neuf, l'indemnité ne pourra excéder le 150 % de la
-
-valeur actuelle au jour du sinistre.
-
-Art. 36
-1 Lors de la fixation de la valeur vénale du bâtiment, la valeur de rendement capitalisée,
-
-la valeur d'estimation fiscale et le prix de vente supputé au jour du sinistre sont des
-éléments qui peuvent entrer en ligne de compte, à l'exclusion de la valeur du terrain
-ainsi que des droits et des avantages liés au bâtiment.
-
-Art. 37
-1 L'indemnité prévue à l'article 11a de la loi [A] est calculée comme il suit :
-
-1.
-
-pour des locaux loués, le bail fait règle ; si le loyer est manifestement surfait,
-l'indemnité doit être ramenée à un prix normal ;
-
-2.
-
-dans les autres cas, l'indemnité correspond au loyer que le propriétaire du
-bâtiment a dû débourser pour des locaux de même valeur;
-
-3.
-
-les prestations complémentaires, comprises dans le loyer (chauffage, éclairage,
-eau, ascenseur, etc.) ne sont pas indemnisables.
-
-2 En cas de retard injustifié dans la remise en état du bâtiment, l'Etablissement peut
-
-réduire équitablement l'indemnité.
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-8
-
-Art. 38
-1 Les frais d'intervention des sapeurs-pompiers (art. 11, al. 2, de la loi [A] ) ne sont pas
-
-indemnisables à titre de frais de déblaiement (art. 11b de la loi).
-
-[A] Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre
-
-l'incendie et les éléments naturels (BLV 963.41)
-
-Chapitre VII
-
-Paiement de l'indemnité
-
-Art. 39
-1 L'indemnité n'est payée que sous déduction des primes dues, y compris les intérêts de
-
-retard et les frais.
-
-Chapitre VIII
-Art. 40
-
-Contributions et subventions
-
-1, 2
-
-1 Les assurances contre les accidents et la maladie des sapeurs-pompiers en service
-
-sont conclues par les communes qui en supportent la charge.
-
-2 L'Etablissement subventionne le paiement des primes. Le montant et les conditions de
-
-cette participation sont fixés par le conseil d'administration de l'Etablissement.
-
-Chapitre IX
-
-Dispositions finales
-
-Art. 41
-1 Le règlement du 28 juin 1954 concernant l'assurance du bâtiment et du mobilier contre
-
-l'incendie et autres dommages est abrogé.
-
-Art. 42
-1 Le règlement du 7 juillet 1959 sur l'assurance complémentaire de la valeur à neuf est
-
-abrogé.
-
-Art. 43
-1 Le Département de la prévoyance sociale et des assurances (Etablissement cantonal
-
-d'assurance) est chargé de l'exécution du présent règlement qui entre immédiatement
-en vigueur.
-
-1 Modifié par le Règlement du 14.12.1984 entré en vigueur le 14.12.1984
-2 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-
-9
+[^1]: Loi du 17.11.1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels (BLV 963.41)
+[^2]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 2; entrée en vigueur au 01.01.2000)
+[^3]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 3; entrée en vigueur au 01.01.2000)
+[^4]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 4; entrée en vigueur au 01.01.2000)
+[^5]: Historique: Modif. 4 du 06.07.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016; Introduction Al. 2; entrée en vigueur au 01.07.2016)
+[^6]: Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15)
+[^7]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 12; entrée en vigueur au 01.01.2000)
+[^8]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^9]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 13; entrée en vigueur au 01.01.2000)
+[^10]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 14; entrée en vigueur au 01.01.2000)
+[^11]: Historique: Modif. 2 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000)
+[^12]: Historique: Modif. 2 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2; entrée en vigueur au 01.01.2000) / Modif. 3 du 18.09.2013 (Modification Al. 1; entrée en vigueur au 01.10.2013; Introduction Al. 3; entrée en vigueur au 01.10.2013)
+[^13]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 17; entrée en vigueur au 01.01.2000)
+[^14]: Historique: Modif. 2 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2; entrée en vigueur au 01.01.2000)
+[^15]: Historique: Modif. 2 du 22.12.1999 (Modification Art. 31; entrée en vigueur au 01.01.2000) / Modif. 5 du 30.01.2019 (Modification Al. 1-2; entrée en vigueur au 01.03.2019)
+[^16]: Historique: Modif. 1 du 14.12.1984 (Modification Art. 40; entrée en vigueur au 14.12.1984) / Modif. 2 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000)
