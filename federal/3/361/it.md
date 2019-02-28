@@ -5,1400 +5,553 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20170901-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2008-698-20190301-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sui sistemi d’informazione di polizia
-della Confederazione
-
 361
+
+Legge federale<br>sui sistemi d’informazione di polizia<br>della Confederazione
 
 (LSIP)
-del 13 giugno 2008 (Stato 1° settembre 2017)
+
+del 13 giugno 2008 (Stato 1° gennaio 2011) (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 24 maggio 20062,
+
+visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 24 maggio 2006[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
 La presente legge disciplina l’uso dei sistemi d’informazione di polizia della Confederazione di cui all’articolo 2.
-Art. 2
 
-Campo d’applicazione
+###### Art. 2 Campo d’applicazione
 
-La presente legge si applica al trattamento dei dati da parte delle autorità federali e
-cantonali nei seguenti sistemi d’informazione di polizia della Confederazione
-(sistemi d’informazione di polizia):
-a.
+La presente legge si applica al trattamento dei dati da parte delle autorità federali e cantonali nei seguenti sistemi d’informazione di polizia della Confederazione (sistemi d’informazione di polizia):
 
-rete dei sistemi d’informazione di polizia (art. 9–14);
+- a. rete dei sistemi d’informazione di polizia (art. 9–14);
+- b. sistema di ricerca informatizzato di polizia (art. 15);
+- c. parte nazionale del Sistema d’informazione Schengen (N–SIS; art. 16);
+- d. registro nazionale di polizia (art. 17);
+- e. sistema di gestione delle pratiche e degli atti dell’Ufficio federale di polizia (fedpol; art. 18).
 
-b.
+###### Art. 3 Principi
 
-sistema di ricerca informatizzato di polizia (art. 15);
+<sup>1</sup> I sistemi d’informazione di polizia sono usati per permettere alle autorità aventi funzioni di perseguimento penale, di polizia e di tutela della sicurezza interna, di adempiere i loro compiti.
 
-c.
+<sup>2</sup> Nell’ambito della presente legge, le autorità di polizia della Confederazione sono autorizzate a trattare dati degni di particolare protezione e profili della personalità e a comunicarli alle autorità di polizia e di perseguimento penale dei Cantoni nonché ad altre autorità svizzere e straniere. I dati personali possono essere trattati nella misura in cui e fintantoché l’adempimento dei compiti legali lo richiede.
 
-parte nazionale del Sistema d’informazione Schengen (N–SIS; art. 16);
+###### Art. 4 Trattamento di dati nell’ambito della cooperazione internazionale di polizia
 
-d.
+<sup>1</sup> Nell’ambito della cooperazione internazionale di polizia con le autorità estere e le organizzazioni internazionali, le autorità federali sono autorizzate a trattare dati nei sistemi d’informazione di polizia a condizione che tale trattamento sia previsto da una legge in senso formale o da un trattato internazionale approvato dall’Assemblea federale.
 
-registro nazionale di polizia (art. 17);
+<sup>2</sup> Le autorità estere e le organizzazioni internazionali hanno accesso ai dati dei sistemi d’informazione di polizia mediante procedura di richiamo informatizzata soltanto se lo prevede una legge in senso formale o un trattato internazionale approvato dall’Assemblea federale.
 
-e.
+###### Art. 5 Trattamento di dati per il controllo interno e la manutenzione informatica
 
-sistema di gestione delle pratiche e degli atti dell’Ufficio federale di polizia
-(fedpol; art. 18).
+<sup>1</sup> I servizi di controllo interni all’Amministrazione e gli organi o le persone interni all’Amministrazione incaricati di verificare l’osservanza delle disposizioni sulla protezione dei dati possono trattare dati personali in tutti i sistemi d’informazione di polizia contemplati dalla presente legge, se necessario per adempiere i loro compiti di controllo.
 
-Art. 3
+<sup>2</sup>
 
-Principi
+Le persone incaricate della manutenzione informatica e della programmazione possono trattare dati nei sistemi d’informazione di polizia contemplati dalla presente legge unicamente per quanto:
 
-1 I sistemi d’informazione di polizia sono usati per permettere alle autorità aventi
+- a. sia assolutamente necessario allo svolgimento dei lavori di manutenzione e di programmazione; e
+- b. sia garantita la sicurezza dei dati.
 
-funzioni di perseguimento penale, di polizia e di tutela della sicurezza interna, di
-adempiere i loro compiti.
+###### Art. 6 Durata di conservazione, cancellazione, archiviazione e distruzione dei dati
 
-RU 2008 4989
-1
-RS 101
-2
-FF 2006 4631
+<sup>1</sup> I dati trattati nei sistemi d’informazione di polizia possono essere conservati soltanto finché è necessario allo scopo del trattamento, ma al massimo fino allo scadere della durata di conservazione stabilita secondo l’articolo 19 lettera d; in seguito sono cancellati.
 
-1
+<sup>2</sup>
 
-361
+La cancellazione dei dati allo scadere della durata di conservazione è effettuata secondo una delle procedure seguenti:
 
-Coordinamento e prestazioni di servizio della polizia
+- a. i dati sono cancellati individualmente allo scadere della relativa durata di conservazione;
+- b. i dati collegati fra loro sono cancellati in blocco allo scadere della durata di conservazione dei dati registrati più recentemente.
 
-2 Nell’ambito della presente legge, le autorità di polizia della Confederazione sono
+<sup>3</sup> Quando si applica la procedura di cui al capoverso 2 lettera b, il detentore della collezione di dati effettua a intervalli regolari una verifica generale del sistema d’informazione. In occasione della verifica generale, è esaminata la conformità di ogni blocco di dati alle disposizioni applicabili al relativo sistema d’informazione. I dati divenuti inutili sono cancellati.
 
-autorizzate a trattare dati degni di particolare protezione e profili della personalità e
-a comunicarli alle autorità di polizia e di perseguimento penale dei Cantoni nonché
-ad altre autorità svizzere e straniere. I dati personali possono essere trattati nella
-misura in cui e fintantoché l’adempimento dei compiti legali lo richiede.
-Art. 4
+<sup>4</sup> I dati destinati alla cancellazione conformemente ai capoversi 1–3 possono essere conservati in forma anonima se necessario per scopi statistici o di analisi sulla criminalità.
 
-Trattamento di dati nell’ambito della cooperazione internazionale di
-polizia
+<sup>5</sup> I dati destinati alla cancellazione e i relativi documenti sono offerti all’Archivio federale per l’archiviazione. I dati e i documenti che l’Archivio federale giudica privi di valore archivistico sono distrutti.
 
-1 Nell’ambito della cooperazione internazionale di polizia con le autorità estere e le
+###### Art. 7 Diritto d’accesso
 
-organizzazioni internazionali, le autorità federali sono autorizzate a trattare dati nei
-sistemi d’informazione di polizia a condizione che tale trattamento sia previsto da
-una legge in senso formale o da un trattato internazionale approvato dall’Assemblea
-federale.
-2 Le autorità estere e le organizzazioni internazionali hanno accesso ai dati dei
-sistemi d’informazione di polizia mediante procedura di richiamo informatizzata
-soltanto se lo prevede una legge in senso formale o un trattato internazionale approvato dall’Assemblea federale.
+<sup>1</sup> Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^3] sulla protezione dei dati (LPD).
 
-Art. 5
+<sup>2</sup> Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha iscritto o fatto iscrivere i dati nel sistema d’informazione; sono fatti salvi gli articoli 8 e 8*a*.[^4]
 
-Trattamento di dati per il controllo interno e la manutenzione
-informatica
+<sup>3</sup> La Segreteria di Stato della migrazione (SEM)[^5] fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge federale del 16 dicembre 2005[^6] sugli stranieri e la loro integrazione (LStrI)[^7].[^8]
 
-1 I servizi di controllo interni all’Amministrazione e gli organi o le persone interni
+- [tab] <sup>4</sup> Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette dall’articolo 108 del Codice di procedura penale del 5 ottobre 2007[^9] (CPP).[^10]
 
-all’Amministrazione incaricati di verificare l’osservanza delle disposizioni sulla
-protezione dei dati possono trattare dati personali in tutti i sistemi d’informazione di
-polizia contemplati dalla presente legge, se necessario per adempiere i loro compiti
-di controllo.
-2 Le persone incaricate della manutenzione informatica e della programmazione
-possono trattare dati nei sistemi d’informazione di polizia contemplati dalla presente
-legge unicamente per quanto:
+###### Art. 8[^11] Restrizione del diritto d’accesso concernente il sistema di trattamento dei dati relativi ai reati federali
 
-a.
+<sup>1</sup>
 
-sia assolutamente necessario allo svolgimento dei lavori di manutenzione e
-di programmazione; e
+Qualora una persona domandi alla Polizia giudiziaria federale (PGF) se stia trattando dati che la concernono nel sistema di cui all’articolo 11, fedpol differisce tale informazione:
 
-b.
+- a. se e nella misura in cui interessi preponderanti inerenti al procedimento penale, debitamente motivati negli atti, esigono il mantenimento del segreto riguardo ai dati concernenti il richiedente; o
+- b. se non sono trattati dati concernenti il richiedente.
 
-sia garantita la sicurezza dei dati.
+<sup>2</sup> Fedpol comunica al richiedente il differimento dell’informazione rendendolo attento al fatto che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (Incaricato) di verificare se dati che lo concernono sono trattati in modo lecito e se interessi preponderanti al mantenimento del segreto giustificano il differimento.
 
-Art. 6
+<sup>3</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali o relativi al differimento dell’informazione, che ha aperto un’inchiesta conformemente all’articolo 22 della legge del 28 settembre 2018[^12] sulla protezione dei dati in ambito Schengen (LPDS).
 
-Durata di conservazione, cancellazione, archiviazione e distruzione
-dei dati
+<sup>4</sup> Se riscontra errori nel trattamento dei dati o relativi al differimento dell’informazione, l’Incaricato ordina a fedpol di porvi rimedio.
 
-1 I dati trattati nei sistemi d’informazione di polizia possono essere conservati sol-
+<sup>5</sup> Le comunicazioni di cui ai capoversi 2 e 3 hanno sempre lo stesso tenore e non vengono motivate. La comunicazione di cui al capoverso 3 non è impugnabile.
 
-tanto finché è necessario allo scopo del trattamento, ma al massimo fino allo scadere
-della durata di conservazione stabilita secondo l’articolo 19 lettera d; in seguito sono
-cancellati.
-2 La cancellazione dei dati allo scadere della durata di conservazione è effettuata
+<sup>6</sup> Fedpol fornisce le informazioni al richiedente appena viene meno l’interesse al mantenimento del segreto, ma al più tardi allo scadere della durata di conservazione dei dati, purché ciò non comporti un onere di lavoro eccessivo. Le persone di cui non sono stati trattati dati ne sono informate da fedpol tre anni dopo il ricevimento della loro domanda.
 
-secondo una delle procedure seguenti:
-a.
+<sup>7</sup> Qualora l’interessato renda verosimile che il differimento dell’informazione gli arrecherebbe un danno rilevante e irreparabile, l’Incaricato può ordinare che, a titolo eccezionale, fedpol fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
 
-2
+###### Art. 8a[^13] Restrizione del diritto d’accesso in caso di segnalazioni per l’arresto a scopo di estradizione
 
-i dati sono cancellati individualmente allo scadere della relativa durata di
-conservazione;
+<sup>1</sup> Qualora una persona domandi a fedpol se è segnalata in un sistema d’informazione di polizia per l’arresto a scopo di estradizione, fedpol le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’Incaricato di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.
 
-Sistemi d’informazione di polizia della Confederazione. LF
+<sup>2</sup> L’Incaricato effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 22 LPDS[^14].
 
-b.
+<sup>3</sup> Se riscontra errori nel trattamento dei dati, l’Incaricato ordina a fedpol di porvi rimedio.
 
-361
+<sup>4</sup> Le comunicazioni di cui ai capoversi 1 e 2 hanno sempre lo stesso tenore e non vengono motivate.
 
-i dati collegati fra loro sono cancellati in blocco allo scadere della durata di
-conservazione dei dati registrati più recentemente.
+<sup>5</sup> La comunicazione di cui al capoverso 2 non è impugnabile.
 
-3 Quando si applica la procedura di cui al capoverso 2 lettera b, il detentore della
+# Sezione 2: Rete dei sistemi d’informazione di polizia
 
-collezione di dati effettua a intervalli regolari una verifica generale del sistema
-d’informazione. In occasione della verifica generale, è esaminata la conformità di
-ogni blocco di dati alle disposizioni applicabili al relativo sistema d’informazione. I
-dati divenuti inutili sono cancellati.
-4 I dati destinati alla cancellazione conformemente ai capoversi 1–3 possono essere
+###### Art. 9 Principio
 
-conservati in forma anonima se necessario per scopi statistici o di analisi sulla criminalità.
-5 I dati destinati alla cancellazione e i relativi documenti sono offerti all’Archivio
+<sup>1</sup>
 
-federale per l’archiviazione. I dati e i documenti che l’Archivio federale giudica
-privi di valore archivistico sono distrutti.
-Art. 7
+Fedpol gestisce una rete di sistemi d’informazione; la rete comprende:
 
-Diritto d’accesso
+- a. il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10);
+- b. il sistema di trattamento dei dati relativi ai reati federali (art. 11);
+- c. il sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale (art. 12);
+- d. il sistema di sostegno alle indagini dei Cantoni nell’ambito delle loro competenze in materia di perseguimento penale (art. 13);
+- e. il sistema d’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse (art. 14).
 
-1 Il diritto d’accesso è retto dagli articoli 8 e 9 della legge federale del 19 giugno
+<sup>2</sup> I sistemi sono collegati fra loro in maniera da consentire agli utenti che dispongono dei necessari diritti d’accesso di verificare, mediante un’unica interrogazione, se determinate persone o organizzazioni figurano in uno o più sistemi della rete.
 
-19923 sulla protezione dei dati (LPD).
-2 Fedpol fornisce le informazioni richieste dopo aver consultato l’autorità che ha
+###### Art. 10 Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione
 
-iscritto o fatto iscrivere i dati nel sistema d’informazione; è fatto salvo l’articolo 8.
-3 La Segreteria di Stato della migrazione (SEM)4 fornisce le informazioni concer-
+<sup>1</sup> Fedpol gestisce il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione.
 
-nenti i dati trattati nel sistema d’informazione di cui all’articolo 16 relativi ai divieti
-d’entrata di sua competenza in virtù dell’articolo 67 capoversi 1 e 2 della legge
-federale del 16 dicembre 20055 sugli stranieri (LStr).6
-4 Il Ministero pubblico della Confederazione fornisce le informazioni concernenti i
+<sup>2</sup> Il sistema contiene i dati raccolti dalla PGF nel corso delle indagini di polizia giudiziaria da essa svolte nell’ambito di procedimenti penali pendenti.
 
-dati trattati nel sistema d’informazione di cui all’articolo 10. Le restrizioni sono rette
-dall’articolo 108 del Codice di procedura penale del 5 ottobre 20077 (CPP).8
-Art. 8
+<sup>3</sup> I dati raccolti sono trattati conformemente agli articoli 95–99 CPP[^15].[^16]
 
-Restrizione del diritto d’accesso concernente il sistema di
-trattamento dei dati relativi ai reati federali
+<sup>4</sup>
 
-1 Qualora una persona domandi alla Polizia giudiziaria federale (PGF) se stia trat-
+Hanno accesso a questi dati mediante procedura di richiamo (accesso online):
 
-tando dati che la concernono nel sistema di cui all’articolo 11, fedpol differisce tale
-informazione:
+- a.[^17] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. il Ministero pubblico della Confederazione;
+- c. le autorità di polizia e di perseguimento penale dei Cantoni;
+- d.[^18] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^19], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
 
-3
-4
+<sup>5</sup> L’accesso ai dati concernenti un determinato procedimento penale può essere limitato per decisione del Ministero pubblico della Confederazione.
 
-5
-6
+###### Art. 11 Sistema di trattamento dei dati relativi ai reati federali
 
-7
-8
+<sup>1</sup> Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di coordinamento al di fuori di un procedimento penale, previsti dalla legge federale del 7 ottobre 1994[^20] sugli Uffici centrali di polizia giudiziaria della Confederazione e dagli accordi internazionali di cooperazione di polizia.
 
-RS 235.1
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
-gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 142.20
-Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
-diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
-vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-RS 312.0
-Vedi il n. I 2 dell’all. 2, qui appresso.
+<sup>2</sup>
 
-3
+Il sistema contiene dati relativi a persone e organizzazioni sospettate di partecipare ad attività criminali che rientrano nella competenza della PGF quale ufficio centrale o quale autorità di perseguimento penale. Il sistema contiene inoltre:
 
-361
+- a. dati relativi alle caratteristiche e alle tecniche di tali attività criminali;
+- b. dati utili all’adempimento dei compiti della PGF provenienti da fonti pubbliche;
+- c. rapporti sulla situazione nazionale e internazionale in materia di criminalità;
+- d. risultati di analisi sulla criminalità.
 
-Coordinamento e prestazioni di servizio della polizia
+<sup>3</sup> Il sistema è programmato in maniera tale da consentire una distinzione fra le informazioni scambiate nell’ambito di Interpol, di Schengen, di Europol o nell’ambito di altri canali della cooperazione di polizia previsti da un accordo internazionale.
 
-a.
+<sup>4</sup> I dati del sistema possono essere repertoriati secondo le diverse categorie criminologiche. L’accesso a determinate categorie di dati può essere limitato a determinate cerchie di utenti. I dati del sistema possono inoltre non figurare nel registro nazionale di polizia (art. 17), se ciò è necessario per non compromettere importanti interessi inerenti al procedimento penale.
 
-se e nella misura in cui interessi preponderanti inerenti al procedimento
-penale, debitamente motivati negli atti, esigono il mantenimento del segreto
-riguardo ai dati concernenti il richiedente; o
+<sup>5</sup>
 
-b.
+Hanno accesso a questi dati mediante procedura di richiamo:
 
-se non sono trattati dati concernenti il richiedente.
+- a.[^21] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^22] sull’assistenza internazionale in materia penale;
+- c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con la PGF;
+- d.[^23] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera.
 
-2 Fedpol
+<sup>6</sup>
 
-comunica al richiedente il differimento dell’informazione rendendolo
-attento al fatto che può domandare all’Incaricato federale della protezione dei dati e
-della trasparenza di verificare se dati che lo concernono sono trattati in modo lecito e
-se interessi preponderanti al mantenimento del segreto giustificano il differimento.
+I dati personali possono essere raccolti all’insaputa dell’interessato se ciò è necessario per non compromettere importanti interessi inerenti al procedimento penale. Se la PGF raccoglie i dati all’insaputa dell’interessato, quest’ultimo ne è informato quando la necessità di mantenere il segreto non sussiste più, purché ciò non comporti un onere di lavoro eccessivo. È tuttavia possibile differire l’informazione o rinunciarvi se:
 
-3 Su domanda del richiedente, l’Incaricato federale della protezione dei dati e della
+- a. è indispensabile per proteggere interessi pubblici preponderanti, segnatamente in materia di sicurezza interna o esterna oppure di lotta contro i reati che sottostanno alla giurisdizione federale;
+- b. la comunicazione rischia di mettere seriamente in pericolo terzi; o
+- c. l’interessato non è reperibile.
 
-trasparenza effettua la verifica e gli comunica che nessun dato che lo concerne è
-trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati o
-relativi al differimento dell’informazione, che ha inviato a fedpol una raccomandazione ai sensi dell’articolo 27 LPD9 affinché tali errori vengano corretti. Rende
-attento il richiedente al fatto che può domandare al Tribunale amministrativo federale di verificare tale comunicazione o l’esecuzione della raccomandazione.
-4 Alla raccomandazione dell’Incaricato federale della protezione dei dati e della
+###### Art. 12 Sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale
 
-trasparenza di cui al capoverso 3 si applica per analogia l’articolo 27 capoversi 4–6
-LPD.
-5 Su domanda del richiedente, il Tribunale amministrativo federale effettua la veri-
+<sup>1</sup>
 
-fica e gli comunica che la stessa ha avuto luogo. Se riscontra errori nel trattamento
-dei dati o relativi al differimento dell’informazione, invia a fedpol una decisione in
-cui dispone che tali errori vengano corretti. Lo stesso vale in caso di inosservanza
-della raccomandazione dell’Incaricato federale della protezione dei dati e della
-trasparenza. Questi può impugnare tale decisione con ricorso al Tribunale federale.
-6 Le comunicazioni di cui ai capoversi 2–5 hanno sempre lo stesso tenore e non
+Fedpol gestisce il sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale. Il sistema serve per:
 
-vengono motivate. Non sono impugnabili.
-7 Fedpol fornisce le informazioni al richiedente appena viene meno l’interesse al
+- a.
+  lo scambio di informazioni:
+  - 1. di polizia giudiziaria,
+  - 2. concernenti reati che non sottostanno alla giurisdizione federale,
+  - 3. utili alla ricerca di persone scomparse,
+  - 4. utili all’identificazione di persone sconosciute;
+- b. la cooperazione degli organi di polizia della Confederazione con autorità cantonali ed estere.
 
-mantenimento del segreto, ma al più tardi allo scadere della durata di conservazione
-dei dati, purché ciò non comporti un onere di lavoro eccessivo. Le persone di cui
-non sono stati trattati dati ne sono informate da fedpol tre anni dopo il ricevimento
-della loro domanda.
-8 Qualora una persona renda verosimile che il differimento dell’informazione le
+<sup>2</sup>
 
-arrecherebbe un danno rilevante e irreparabile, l’Incaricato federale della protezione
-dei dati e della trasparenza può raccomandare che, a titolo eccezionale, fedpol fornisca immediatamente le informazioni richieste, se e nella misura in cui ciò non pregiudichi la sicurezza interna o esterna.
+Il sistema contiene:
 
-9
+- a. dati trasmessi ad altre autorità di polizia e di perseguimento penale nell’ambito di Interpol, di Schengen e di Europol nonché nell’ambito di altri canali della cooperazione di polizia;
+- b. dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^24] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
-4
+<sup>3</sup>
 
-RS 235.1
+Il sistema contiene dati su persone segnalate a fedpol:
 
-Sistemi d’informazione di polizia della Confederazione. LF
+- a. come autori presunti di reati, come danneggiati o come persone informate sui fatti nell’ambito di un’indagine di polizia giudiziaria condotta da autorità di perseguimento penale o da organi di polizia svizzeri o esteri oppure nell’ambito di comunicazioni di autorità abilitate o tenute per legge a trasmettere dati a fedpol;
+- b. nell’ambito di attività di polizia intese a prevenire reati;
+- c. nell’ambito della ricerca di persone scomparse e dell’identificazione di persone sconosciute.
 
-361
+<sup>4</sup> Il sistema contiene anche dati relativi agli oggetti smarriti o rubati.
 
-Sezione 2: Rete dei sistemi d’informazione di polizia
-Art. 9
+<sup>5</sup> Il sistema è programmato in maniera da consentire una distinzione fra le informazioni scambiate nell’ambito di Interpol, di Schengen, di Europol o mediante altri canali della cooperazione di polizia previsti da un accordo internazionale.
 
-Principio
+<sup>6</sup>
 
-1 Fedpol gestisce una rete di sistemi d’informazione; la rete comprende:
+Hanno accesso a questi dati mediante procedura di richiamo:
 
-a.
+- a.[^25] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^26] sull’assistenza internazionale in materia penale;
+- c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti, collaborano con la PGF.
 
-il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10);
+###### Art. 13 Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
 
-b.
+<sup>1</sup> Fedpol gestisce il sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale.
 
-il sistema di trattamento dei dati relativi ai reati federali (art. 11);
+<sup>2</sup> Il sistema contiene dati raccolti dagli organi di polizia dei Cantoni nell’ambito di indagini preliminari e di indagini di polizia giudiziaria nei settori di loro competenza. Il trattamento di questi dati è disciplinato dal diritto cantonale.
 
-c.
+<sup>3</sup> Ogni Cantone può concedere l’accesso ai propri dati, mediante procedura di richiamo, ai servizi di polizia e di perseguimento penale dei Cantoni e della Confederazione che, nell’ambito dei loro compiti, collaborano con il Cantone in questione.
 
-il sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale (art. 12);
+<sup>4</sup> I Cantoni sono tenuti a emanare disposizioni sulla protezione di tali dati e a designare un organo incaricato di sorvegliare l’osservanza delle stesse.
 
-d.
+###### Art. 14 Sistema d’informazione per l’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse
 
-il sistema di sostegno alle indagini dei Cantoni nell’ambito delle loro competenze in materia di perseguimento penale (art. 13);
+<sup>1</sup> Fedpol gestisce il sistema d’informazione per l’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse. Il sistema contiene dati relativi alle persone oggetto di una segnalazione (identità, motivo della segnalazione, informazioni concernenti il reato) e i dati relativi alle tracce rilevate sul luogo di un reato.
 
-e.
+<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^27] sui profili del DNA e dall’articolo 354 del Codice penale[^28]. I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
 
-il sistema d’identificazione di persone nell’ambito di procedimenti penali e
-di ricerche di persone scomparse (art. 14).
+<sup>3</sup>
 
-2 I sistemi sono collegati fra loro in maniera da consentire agli utenti che dispongono
+Il trattamento dei dati nel sistema d’informazione è riservato al personale di fedpol specializzato in materia d’identificazione. Hanno accesso a questi dati mediante procedura di richiamo:
 
-dei necessari diritti d’accesso di verificare, mediante un’unica interrogazione, se
-determinate persone o organizzazioni figurano in uno o più sistemi della rete.
-Art. 10
+- a.[^29] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^30] sull’assistenza internazionale in materia penale;
+- c. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia, per verificare l’identità delle persone oggetto di una ricerca.
 
-Sistema di sostegno alle indagini di polizia giudiziaria della
-Confederazione
+# Sezione 3: Altri sistemi d’informazione di polizia
 
-1 Fedpol gestisce il sistema di sostegno alle indagini di polizia giudiziaria della Con-
+###### Art. 15 Sistema di ricerca informatizzato di polizia
 
-federazione.
-2 Il sistema contiene i dati raccolti dalla PGF nel corso delle indagini di polizia
+<sup>1</sup>
 
-giudiziaria da essa svolte nell’ambito di procedimenti penali pendenti.
-3 I dati raccolti sono trattati conformemente agli articoli 95–99 CPP10.11
-4 Hanno accesso a questi dati mediante procedura di richiamo (accesso online):
+Fedpol gestisce, in collaborazione con i Cantoni, un sistema di ricerca informatizzato di persone e oggetti. Il sistema serve a sostenere le autorità federali e cantonali nell’adempimento dei compiti seguenti:[^31]
 
-a.12 la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché
-Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla
-divisione principale Servizi;
-b.
+- a. arrestare una persona o individuarne il luogo di dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
+- b.[^32] trattenere una persona per applicarle una misura di protezione dei minori o degli adulti o per ricoverarla a scopo di assistenza;
+- c. individuare il luogo di dimora di persone scomparse;
+- d.[^33] eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, l’articolo 66*a*o 66*a*<sup>bis</sup> del Codice penale[^34] o l’articolo 49*a*o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^35], la LStrI[^36] e la legge del 26 giugno 1998[^37] sull’asilo;
+- d<sup>bis</sup>.[^38] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104*a*capoverso 4 LStrI;
+- e. comunicare disconoscimenti di licenze di condurre straniere non valide in Svizzera;
+- f. individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di un’assicurazione di responsabilità civile;
+- g. ricercare veicoli e oggetti smarriti o rubati;
+- h. segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24*c* della legge federale del 21 marzo 1997[^39] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- i.[^40] prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori;
+- j. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza.
+- k. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale[^41].
 
-il Ministero pubblico della Confederazione;
+<sup>2</sup> Il sistema contiene i dati che permettono di identificare le persone e gli oggetti ricercati e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso di ritrovamento, alle autorità competenti, a terzi implicati (testimoni, danneggiati, rappresentanti legali, detentori, inventori) e ai reati non chiariti.
 
-c.
+<sup>3</sup>
 
-le autorità di polizia e di perseguimento penale dei Cantoni;
+Le seguenti autorità possono diffondere segnalazioni per mezzo del sistema informatizzato:
 
-d.13 fedpol e il Servizio delle attività informative della Confederazione (SIC)14,
-per elaborare analisi e per pronunciare o revocare misure di allontanamento
-10
-11
-12
+- a. fedpol, per l’adempimento dei compiti secondo il capoverso 1;
+- b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- c. il Ministero pubblico della Confederazione, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
+- d. l’Autorità centrale in materia di rapimento internazionale dei minori secondo la Convenzione del 25 ottobre 1980[^42] sugli aspetti civili del rapimento internazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1 lettere c ed i;
+- e. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^43] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- f.[^44] la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e d<sup>bis</sup>;
+- g. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- h. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
+- i. le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1;
+- j. le altre autorità civili cantonali designate mediante ordinanza dal Consiglio federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c, e, f, g ed i;
+- k.[^45] il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera j.
 
-13
+<sup>4</sup>
 
-RS 312.0
-Vedi il n. I 2 dell’all. 2, qui appresso.
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+Nell’adempimento dei loro compiti, le autorità seguenti possono consultare i dati del sistema informatizzato mediante procedura di richiamo:
 
-5
+- a. le autorità menzionate nel capoverso 3;
+- b. il Corpo delle guardie di confine e gli uffici doganali;
+- c. le rappresentanze svizzere all’estero e la sezione Protezione consolare del Dipartimento federale degli affari esteri;
+- d. la Segreteria generale di Interpol e gli Uffici centrali nazionali di Interpol di altri Stati, per quanto concerne la ricerca di veicoli e di oggetti, esclusi i dati relativi alle persone;
+- e. gli uffici della circolazione stradale, per quanto concerne i veicoli;
+- f. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI;
+- g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare se uno straniero è iscritto nel sistema d’informazione;
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^46] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i.[^47] il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^48] sulle attività informative (LAIn);
+- j. le altre autorità giudiziarie e amministrative designate mediante ordinanza dal Consiglio federale.
 
-361
+<sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
 
-Coordinamento e prestazioni di servizio della polizia
+###### Art. 16 Parte nazionale del Sistema d’informazione Schengen
 
-nei confronti di stranieri che minacciano la sicurezza interna o esterna della
-Svizzera.
-5 L’accesso ai dati concernenti un determinato procedimento penale può essere limi-
+<sup>1</sup> Fedpol gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS), avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
 
-tato per decisione del Ministero pubblico della Confederazione.
-Art. 11
+<sup>2</sup>
 
-Sistema di trattamento dei dati relativi ai reati federali
+Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei compiti seguenti:
 
-1 Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema
+- a. arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere all’estradizione;
+- b.[^49] ordinare e controllare i divieti d’entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen[^50];
+- c. individuare il luogo di dimora di persone scomparse;
+- d.[^51] trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle una misura di protezione dei minori o degli adulti, per ricoverarla a scopo di assistenza o per prevenire minacce;
+- e. individuare il domicilio o il luogo di dimora di testimoni nonché di persone accusate o imputate nell’ambito di un procedimento penale o condannate alla conclusione dello stesso;
+- f. procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli per avviare un procedimento penale o prevenire minacce per la pubblica sicurezza;
+- g. ricercare veicoli e altri oggetti smarriti o rubati;
+- h. verificare se i veicoli loro presentati possono essere immatricolati;
+- i.[^52] confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104*a* capoverso 4 LStrI[^53].
 
-contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di
-coordinamento al di fuori di un procedimento penale, previsti dalla legge federale
-del 7 ottobre 199415 sugli Uffici centrali di polizia giudiziaria della Confederazione
-e dagli accordi internazionali di cooperazione di polizia.
-2 Il sistema contiene dati relativi a persone e organizzazioni sospettate di partecipare
+<sup>3</sup> Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri oggetti ricercati.
 
-ad attività criminali che rientrano nella competenza della PGF quale ufficio centrale
-o quale autorità di perseguimento penale. Il sistema contiene inoltre:
-a.
+<sup>4</sup>
 
-dati relativi alle caratteristiche e alle tecniche di tali attività criminali;
+I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
-b.
+- a. fedpol;
+- b. il Ministero pubblico della Confederazione;
+- c. l’Ufficio federale di giustizia;
+- d. le autorità di polizia e di perseguimento penale dei Cantoni;
+- e. le autorità preposte all’esecuzione delle pene;
+- f.[^54] le autorità della giustizia militare e il SIC;
+- g. la SEM;
+- i. le autorità cantonali e comunali competenti nel settore della migrazione;
+- j. gli uffici cantonali della circolazione stradale;
+- k. le altre autorità cantonali designate per ordinanza dal Consiglio federale e incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
 
-dati utili all’adempimento dei compiti della PGF provenienti da fonti pubbliche;
+<sup>5</sup>
 
-c.
+I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
-rapporti sulla situazione nazionale e internazionale in materia di criminalità;
+- a.[^55] fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
+- b. la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
+- b<sup>bis</sup>.[^56] la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
+- c. gli uffici cantonali della circolazione stradale.
 
-d.
+<sup>6</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione di polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
 
-risultati di analisi sulla criminalità.
+<sup>7</sup> Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di polizia e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1 della legge federale del 20 giugno 2003[^57] sul sistema d’informazione per il settore degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
 
-3 Il sistema è programmato in maniera tale da consentire una distinzione fra le infor-
+<sup>8</sup>
 
-mazioni scambiate nell’ambito di Interpol, di Schengen, di Europol o nell’ambito di
-altri canali della cooperazione di polizia previsti da un accordo internazionale.
-4 I dati del sistema possono essere repertoriati secondo le diverse categorie criminologiche. L’accesso a determinate categorie di dati può essere limitato a determinate
-cerchie di utenti. I dati del sistema possono inoltre non figurare nel registro nazionale di polizia (art. 17), se ciò è necessario per non compromettere importanti interessi inerenti al procedimento penale.
-5 Hanno accesso a questi dati mediante procedura di richiamo:
+Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio federale disciplina:
 
-a.16 la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché
-Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla
-divisione principale Servizi;
-b.
+- a. il diritto d’accesso per il trattamento delle varie categorie di dati;
+- b. la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione con altre autorità federali e i Cantoni;
+- c. le autorità di cui al capoverso 4 autorizzate a inserire direttamente nel N-SIS determinate categorie di dati;
+- d. le autorità e i terzi cui possono, in casi specifici, essere comunicati dati;
+- e. i diritti degli interessati, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che li riguardano;
+- f.
+  l’obbligo di comunicare a posteriori agli interessati che le segnalazioni nel N-SIS giusta il capoverso 4 sono state distrutte, se:
+  - 1. tali persone non hanno potuto rendersi conto dell’inserimento delle segnalazioni nel N-SIS,
+  - 2. non vi si oppongono interessi preponderanti inerenti al procedimento penale o di terzi, e
+  - 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
+- g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
-14
+<sup>9</sup> Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^58].[^59]
 
-15
-16
+###### Art. 17 Registro nazionale di polizia
 
-6
+<sup>1</sup>
 
-l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro
-nazionale di contatto con Europol e l’Ufficio federale di giustizia, per
+Fedpol gestisce, in collaborazione con le autorità di perseguimento penale e di polizia della Confederazione e dei Cantoni, il registro nazionale di polizia (registro). Il registro permette di appurare se su una determinata persona sono trattati dati:
 
-Nuova espr. giusta il n. I 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali
-in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
-vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente
-testo.
-RS 360
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+- a. nei sistemi d’informazione di polizia dei Cantoni;
+- b. nella rete dei sistemi d’informazione di polizia (art. 9–14);
+- c. nel sistema di ricerca informatizzato di polizia (art. 15);
+- d. nel N-SIS (art. 16).
 
-Sistemi d’informazione di polizia della Confederazione. LF
+<sup>2</sup> Il registro serve a migliorare la ricerca di informazioni sulle persone e ad agevolare le procedure di assistenza giudiziaria e amministrativa.
 
-361
+<sup>3</sup>
 
-l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo
-198117 sull’assistenza internazionale in materia penale;
-c.
+Il registro contiene le seguenti informazioni:
 
-i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal
-Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con
-la PGF;
+- a. l’identità completa della persona i cui dati sono trattati (in particolare cognome, nome, pseudonimo, cognome(i) d’affinità, cognome dei genitori, luogo e data di nascita, numero di controllo);
+- b. la data dell’iscrizione;
+- c. il motivo dell’iscrizione, se sono stati rilevati i dati segnaletici di una persona;
+- d. l’indicazione dell’autorità alla quale richiedere ulteriori informazioni in applicazione dei principi sull’assistenza giudiziaria e amministrativa;
+- e. la designazione del sistema d’informazione o del tipo di sistema da cui provengono i dati.
 
-d.18 fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di
-allontanamento nei confronti di stranieri che minacciano la sicurezza interna
-o esterna della Svizzera.
-6 I dati personali possono essere raccolti all’insaputa dell’interessato se ciò è necessario per non compromettere importanti interessi inerenti al procedimento penale. Se
-la PGF raccoglie i dati all’insaputa dell’interessato, quest’ultimo ne è informato
-quando la necessità di mantenere il segreto non sussiste più, purché ciò non comporti un onere di lavoro eccessivo. È tuttavia possibile differire l’informazione o rinunciarvi se:
+<sup>4</sup>
 
-a.
+Hanno accesso a questi dati mediante procedura di richiamo informatizzata:
 
-è indispensabile per proteggere interessi pubblici preponderanti, segnatamente in materia di sicurezza interna o esterna oppure di lotta contro i reati
-che sottostanno alla giurisdizione federale;
+- a. la PGF;
+- b. il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale;
+- c. il SIC;
+- d. il Servizio federale di sicurezza;
+- e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
+- f. le autorità cantonali di polizia;
+- g. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia;
+- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^60] sull’assistenza internazionale in materia penale;
+- i. il Corpo delle guardie di confine e i servizi antifrode doganale;
+- j. la sicurezza militare;
+- k. le autorità della giustizia militare;
+- l. l’autorità incaricata di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 LMSI[^61].
 
-b.
+<sup>5</sup> Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui al capoverso 3, sia i sistemi di cui al capoverso 1.
 
-la comunicazione rischia di mettere seriamente in pericolo terzi; o
+<sup>6</sup> In base alle indicazioni fornite dalle autorità fonti dell’informazione, fedpol può riunire i dati relativi a una medesima persona.
 
-c.
+<sup>7</sup> Una persona è catalogata nel registro soltanto fintantoché figura in uno o più sistemi d’informazione di cui al capoverso 1. L’iscrizione che la concerne è cancellata automaticamente quando essa non figura più nei sistemi d’informazione di cui al capoverso 1.
 
-l’interessato non è reperibile.
+<sup>8</sup>
 
-Art. 12
+Le autorità cantonali decidono autonomamente se collegare il proprio sistema al registro nazionale di polizia (cpv. 1 lett. a) e quali dati registrare in quest’ultimo. In caso di collegamento sono tuttavia tenute a rispettare:
 
-Sistema di trattamento dei dati relativi alla cooperazione di polizia
-internazionale e intercantonale
+- a. i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel registro; e
+- b. gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di dati.
 
-1 Fedpol gestisce il sistema di trattamento dei dati relativi alla cooperazione di
+###### Art. 18 Sistema di gestione delle pratiche e degli atti di fedpol
 
-polizia internazionale e intercantonale. Il sistema serve per:
-a.
+<sup>1</sup> Fedpol gestisce il sistema informatizzato per la gestione interna delle pratiche e degli atti, che può contenere dati personali degni di particolare protezione e profili della personalità. Il sistema può contenere tutte le comunicazioni (trascrizioni o registrazioni di telefonate, messaggi di posta elettronica, lettere, telefax) indirizzate a fedpol o provenienti da quest’ultimo.
 
-lo scambio di informazioni:
-1. di polizia giudiziaria,
-2. concernenti reati che non sottostanno alla giurisdizione federale,
-3. utili alla ricerca di persone scomparse,
-4. utili all’identificazione di persone sconosciute;
+<sup>2</sup> Il sistema serve a trattare dati relativi alle pratiche di fedpol, organizzare in modo efficace e razionale lo svolgimento dei lavori, tenere il controllo dello svolgimento delle pratiche ed elaborare statistiche.
 
-b.
+<sup>3</sup> I dati possono essere catalogati per persona, per oggetto o per evento e collegati ad altri sistemi d’informazione di polizia o ad altri sistemi d’informazione di fedpol. Quando i dati sono collegati a un altro sistema d’informazione, sottostanno alle medesime disposizioni di trattamento dei dati e alle medesime restrizioni circa l’accesso al sistema d’informazione principale.
 
-la cooperazione degli organi di polizia della Confederazione con autorità
-cantonali ed estere.
+<sup>4</sup> Il sistema è programmato in maniera da consentire una distinzione fra le informazioni scambiate nell’ambito di Interpol, di Schengen, di Europol o mediante altri canali della cooperazione di polizia previsti da un accordo internazionale.
 
-2 Il sistema contiene:
+<sup>5</sup> Il sistema contiene, separatamente dagli altri dati, anche dati concernenti pratiche dei servizi competenti in materia di documenti d’identità e di ricerca di persone scomparse.
 
-a.
+<sup>6</sup> L’accesso a questo sistema mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^62] sull’assistenza internazionale in materia penale.
 
-17
-18
+# Sezione 4: Disposizioni finali
 
-dati trasmessi ad altre autorità di polizia e di perseguimento penale
-nell’ambito di Interpol, di Schengen e di Europol nonché nell’ambito di altri
-canali della cooperazione di polizia;
-
-RS 351.1
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-
-7
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-b.
-
-dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 199419
-sugli Uffici centrali di polizia giudiziaria della Confederazione.
-
-3 Il sistema contiene dati su persone segnalate a fedpol:
-
-a.
-
-come autori presunti di reati, come danneggiati o come persone informate
-sui fatti nell’ambito di un’indagine di polizia giudiziaria condotta da autorità
-di perseguimento penale o da organi di polizia svizzeri o esteri oppure
-nell’ambito di comunicazioni di autorità abilitate o tenute per legge a trasmettere dati a fedpol;
-
-b.
-
-nell’ambito di attività di polizia intese a prevenire reati;
-
-c.
-
-nell’ambito della ricerca di persone scomparse e dell’identificazione di persone sconosciute.
-
-4 Il sistema contiene anche dati relativi agli oggetti smarriti o rubati.
-5 Il sistema è programmato in maniera da consentire una distinzione fra le informa-
-
-zioni scambiate nell’ambito di Interpol, di Schengen, di Europol o mediante altri
-canali della cooperazione di polizia previsti da un accordo internazionale.
-6 Hanno accesso a questi dati mediante procedura di richiamo:
-
-a.20 la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché
-Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla
-divisione principale Servizi;
-b.
-
-l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro
-nazionale di contatto con Europol e l’Ufficio federale di giustizia, per
-l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo
-198121 sull’assistenza internazionale in materia penale;
-
-c.
-
-i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal
-Consiglio federale che, nell’ambito dei loro compiti, collaborano con la
-PGF.
-
-Art. 13
-
-Sistema di sostegno alle indagini dei Cantoni nei settori di loro
-competenza in materia di perseguimento penale
-
-1 Fedpol gestisce il sistema di sostegno alle indagini dei Cantoni nei settori di loro
-
-competenza in materia di perseguimento penale.
-2 Il sistema contiene dati raccolti dagli organi di polizia dei Cantoni nell’ambito di
-
-indagini preliminari e di indagini di polizia giudiziaria nei settori di loro competenza. Il trattamento di questi dati è disciplinato dal diritto cantonale.
-
-19
-20
-
-21
-
-8
-
-RS 360
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-RS 351.1
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
-
-3 Ogni
-
-Cantone può concedere l’accesso ai propri dati, mediante procedura di
-richiamo, ai servizi di polizia e di perseguimento penale dei Cantoni e della Confederazione che, nell’ambito dei loro compiti, collaborano con il Cantone in questione.
-
-4 I Cantoni sono tenuti a emanare disposizioni sulla protezione di tali dati e a designare un organo incaricato di sorvegliare l’osservanza delle stesse.
-
-Art. 14
-
-Sistema d’informazione per l’identificazione di persone nell’ambito
-di procedimenti penali e di ricerche di persone scomparse
-
-1 Fedpol
-
-gestisce il sistema d’informazione per l’identificazione di persone
-nell’ambito di procedimenti penali e di ricerche di persone scomparse. Il sistema
-contiene dati relativi alle persone oggetto di una segnalazione (identità, motivo della
-segnalazione, informazioni concernenti il reato) e i dati relativi alle tracce rilevate
-sul luogo di un reato.
-
-2 I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce
-
-rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati,
-disciplinati rispettivamente dalla legge del 20 giugno 200322 sui profili del DNA e
-dall’articolo 354 del Codice penale23. I profili del DNA e i dati segnaletici sono
-collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli
-altri dati.
-3 Il trattamento dei dati nel sistema d’informazione è riservato al personale di fedpol
-
-specializzato in materia d’identificazione. Hanno accesso a questi dati mediante
-procedura di richiamo:
-a.24 la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché
-Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla
-divisione principale Servizi;
-
-22
-23
-24
-
-25
-
-b.
-
-l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli
-dalla legge federale del 20 marzo 198125 sull’assistenza internazionale in
-materia penale;
-
-c.
-
-il servizio incaricato della gestione del sistema di ricerca informatizzato di
-polizia, per verificare l’identità delle persone oggetto di una ricerca.
-
-RS 363
-RS 311.0
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-RS 351.1
-
-9
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-Sezione 3: Altri sistemi d’informazione di polizia
-Art. 15
-
-Sistema di ricerca informatizzato di polizia
-
-1 Fedpol gestisce, in collaborazione con i Cantoni, un sistema di ricerca informatiz-
-
-zato di persone e oggetti. Il sistema serve a sostenere le autorità federali e cantonali
-nell’adempimento dei compiti seguenti:26
-a.
-
-arrestare una persona o individuarne il luogo di dimora nell’ambito di
-un’inchiesta penale o dell’esecuzione di una pena o di una misura;
-
-b.27 trattenere una persona per applicarle una misura di protezione dei minori o
-degli adulti o per ricoverarla a scopo di assistenza;
-c.
-
-individuare il luogo di dimora di persone scomparse;
-
-d.28
-
-eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, l’articolo 66a o 66abis del Codice penale29 o l’articolo 49a o 49abis del Codice
-penale militare del 13 giugno 192730, la legge federale del 16 dicembre
-200531 sugli stranieri e la legge del 26 giugno 199832 sull’asilo;
-
-dbis.33 confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente
-all’articolo 104a capoverso 4 LStr;
-
-26
-
-27
-
-28
-
-29
-30
-31
-32
-33
-
-34
-
-10
-
-e.
-
-comunicare disconoscimenti di licenze di condurre straniere non valide in
-Svizzera;
-
-f.
-
-individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di
-un’assicurazione di responsabilità civile;
-
-g.
-
-ricercare veicoli e oggetti smarriti o rubati;
-
-h.
-
-segnalare le persone nei confronti delle quali è stato pronunciato un divieto
-di recarsi in un Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 199734 sulle misure per la salvaguardia della sicurezza
-interna (LMSI);
-
-Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725,
-2012 7501; FF 2006 6391).
-Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725,
-2012 7501; FF 2006 6391).
-Nuovo testo giusta il n. 8 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv.
-3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016
-(RU 2016 2329; FF 2013 5163).
-RS 311.0
-RS 321.0
-RS 142.20
-RS 142.31
-Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e
-di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal
-1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-RS 120
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
-
-i.35 prevenire il rapimento internazionale di minori, previo ordine di un’autorità
-giudiziaria o dell’autorità di protezione dei minori;
-j.
-
-procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli
-per avviare un procedimento penale o prevenire minacce per la pubblica
-sicurezza.
-
-k.
-
-controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale36.
-
-2 Il sistema contiene i dati che permettono di identificare le persone e gli oggetti
-
-ricercati e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso
-di ritrovamento, alle autorità competenti, a terzi implicati (testimoni, danneggiati,
-rappresentanti legali, detentori, inventori) e ai reati non chiariti.
-3 Le seguenti autorità possono diffondere segnalazioni per mezzo del sistema infor-
-
-matizzato:
-a.
-
-fedpol, per l’adempimento dei compiti secondo il capoverso 1;
-
-b.
-
-la Commissione federale delle case da gioco, per l’adempimento dei compiti
-secondo il capoverso 1 lettere a e g;
-
-c.
-
-il Ministero pubblico della Confederazione, per l’adempimento dei compiti
-secondo il capoverso 1 lettera a;
-
-d.
-
-l’Autorità centrale in materia di rapimento internazionale dei minori secondo
-la Convenzione del 25 ottobre 198037 sugli aspetti civili del rapimento internazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1
-lettere c ed i;
-
-e.
-
-l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 198138 sull’assistenza internazionale in materia penale, per
-l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
-
-f.39 la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e
-dbis;
-
-35
-
-36
-37
-38
-39
-
-g.
-
-la Direzione generale delle dogane, per l’adempimento dei compiti secondo
-il capoverso 1 lettere a e g;
-
-h.
-
-le autorità della giustizia militare, per l’adempimento dei compiti secondo il
-capoverso 1 lettera a;
-
-i.
-
-le autorità cantonali di polizia, per l’adempimento dei compiti secondo il
-capoverso 1;
-
-Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725,
-2012 7501; FF 2006 6391).
-RS 311.0
-RS 0.211.230.02
-RS 351.1
-Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
-diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
-vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-
-11
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-j.
-
-le altre autorità civili cantonali designate mediante ordinanza dal Consiglio
-federale, per l’adempimento dei compiti secondo il capoverso 1 lettere b, c,
-e, f, g ed i;
-
-k.40 il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera j.
-4 Nell’adempimento dei loro compiti, le autorità seguenti possono consultare i dati
-
-del sistema informatizzato mediante procedura di richiamo:
-a.
-
-le autorità menzionate nel capoverso 3;
-
-b.
-
-il Corpo delle guardie di confine e gli uffici doganali;
-
-c.
-
-le rappresentanze svizzere all’estero e la sezione Protezione consolare del
-Dipartimento federale degli affari esteri;
-
-d.
-
-la Segreteria generale di Interpol e gli Uffici centrali nazionali di Interpol di
-altri Stati, per quanto concerne la ricerca di veicoli e di oggetti, esclusi i dati
-relativi alle persone;
-
-e.
-
-gli uffici della circolazione stradale, per quanto concerne i veicoli;
-
-f.
-
-l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 LMSI;
-
-g.
-
-la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti nel settore della migrazione e del mercato del lavoro, per verificare
-se uno straniero è iscritto nel sistema d’informazione;
-
-h.
-
-le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 200141
-sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-
-i.42 il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli
-secondo la legge federale del 25 settembre 201543 sulle attività informative
-(LAIn);
-j.
-
-le altre autorità giudiziarie e amministrative designate mediante ordinanza
-dal Consiglio federale.
-
-5 Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con
-
-altri sistemi d’informazione per consentire agli utenti menzionati al capoverso 4 di
-consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che
-essi dispongano dei necessari diritti d’accesso.
-Art. 16
-
-Parte nazionale del Sistema d’informazione Schengen
-
-1 Fedpol gestisce la parte nazionale del Sistema d’informazione Schengen (N-SIS),
-
-avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un
-40
-41
-42
-43
-
-12
-
-Introdotta dal n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore
-dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-RS 143.1
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in
-vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-RS 121
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
-
-sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
-2 Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei
-
-compiti seguenti:
-a.
-
-arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere
-all’estradizione;
-
-b.44 ordinare e controllare i divieti d’entrata nei confronti di persone che non
-sono cittadini di uno Stato vincolato da un accordo di associazione alla
-normativa di Schengen45;
-c.
-
-individuare il luogo di dimora di persone scomparse;
-
-d.46 trattenere e prendere in custodia una persona per garantirne l’incolumità, per
-applicarle una misura di protezione dei minori o degli adulti, per ricoverarla
-a scopo di assistenza o per prevenire minacce;
-
-44
-
-45
-
-46
-
-47
-
-e.
-
-individuare il domicilio o il luogo di dimora di testimoni nonché di persone
-accusate o imputate nell’ambito di un procedimento penale o condannate
-alla conclusione dello stesso;
-
-f.
-
-procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli
-per avviare un procedimento penale o prevenire minacce per la pubblica
-sicurezza;
-
-g.
-
-ricercare veicoli e altri oggetti smarriti o rubati;
-
-h.
-
-verificare se i veicoli loro presentati possono essere immatricolati;
-
-i.47
-
-confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104a capoverso 4 LStr48.
-
-Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
-diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
-vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità
-europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo
-sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle
-parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione
-Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e
-lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo
-Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o
-in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera,
-l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del
-Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea
-e la Comunità europea, riguardante l’associazione della Confederazione Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311).
-Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
-diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725,
-2012 7501; FF 2006 6391).
-Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e
-di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal
-1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-
-13
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-3 Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri
-
-oggetti ricercati.
-4 I seguenti uffici possono comunicare segnalazioni da inserire nel N-SIS per svol-
-
-gere i compiti di cui al capoverso 2:
-a.
-
-fedpol;
-
-b.
-
-il Ministero pubblico della Confederazione;
-
-c.
-
-l’Ufficio federale di giustizia;
-
-d.
-
-le autorità di polizia e di perseguimento penale dei Cantoni;
-
-e.
-
-le autorità preposte all’esecuzione delle pene;
-
-f.49 le autorità della giustizia militare e il SIC;
-g.
-
-la SEM;
-
-i.
-
-le autorità cantonali e comunali competenti nel settore della migrazione;
-
-j.
-
-gli uffici cantonali della circolazione stradale;
-
-k.
-
-le altre autorità cantonali designate per ordinanza dal Consiglio federale e
-incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
-
-5 I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati
-che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
-
-a.50 fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale
-di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
-b.
-
-la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura
-in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
-
-bbis.51 la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
-c.
-
-gli uffici cantonali della circolazione stradale.
-
-6 I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utiliz-
-
-zando altri sistemi d’informazione di polizia, nella misura in cui gli utenti dispongano delle autorizzazioni del caso.
-
-48
-49
-
-50
-
-51
-
-14
-
-RS 142.20
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e
-di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal
-1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
-
-7 Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di
-
-polizia e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1
-della legge federale del 20 giugno 200352 sul sistema d’informazione per il settore
-degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
-8 Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio
-
-federale disciplina:
-a.
-
-il diritto d’accesso per il trattamento delle varie categorie di dati;
-
-b.
-
-la durata di conservazione dei dati, la sicurezza dei dati e la collaborazione
-con altre autorità federali e i Cantoni;
-
-c.
-
-le autorità di cui al capoverso 4 autorizzate a inserire direttamente nel N-SIS
-determinate categorie di dati;
-
-d.
-
-le autorità e i terzi cui possono, in casi specifici, essere comunicati dati;
-
-e.
-
-i diritti degli interessati, in particolare quello di ottenere informazioni nonché di poter consultare, far rettificare o distruggere i dati che li riguardano;
-
-f.
-
-l’obbligo di comunicare a posteriori agli interessati che le segnalazioni nel
-N-SIS giusta il capoverso 4 sono state distrutte, se:
-1. tali persone non hanno potuto rendersi conto dell’inserimento delle
-segnalazioni nel N-SIS,
-2. non vi si oppongono interessi preponderanti inerenti al procedimento
-penale o di terzi, e
-3. la comunicazione a posteriori non richiede mezzi sproporzionati;
-
-g.
-
-la responsabilità degli organi federali e cantonali in materia di protezione dei
-dati.
-
-9 Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi
-
-l’articolo 8 della presente legge e gli articoli 63–66 LAIn53.54
-Art. 17
-
-Registro nazionale di polizia
-
-1 Fedpol gestisce, in collaborazione con le autorità di perseguimento penale e di
-
-polizia della Confederazione e dei Cantoni, il registro nazionale di polizia (registro).
-Il registro permette di appurare se su una determinata persona sono trattati dati:
-a.
-
-nei sistemi d’informazione di polizia dei Cantoni;
-
-b.
-
-nella rete dei sistemi d’informazione di polizia (art. 9–14);
-
-c.
-
-nel sistema di ricerca informatizzato di polizia (art. 15);
-
-d.
-
-nel N-SIS (art. 16).
-
-2 Il registro serve a migliorare la ricerca di informazioni sulle persone e ad agevolare
-
-le procedure di assistenza giudiziaria e amministrativa.
-52
-53
-54
-
-RS 142.51
-RS 121
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in
-vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-
-15
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-3 Il registro contiene le seguenti informazioni:
-
-a.
-
-l’identità completa della persona i cui dati sono trattati (in particolare
-cognome, nome, pseudonimo, cognome(i) d’affinità, cognome dei genitori,
-luogo e data di nascita, numero di controllo);
-
-b.
-
-la data dell’iscrizione;
-
-c.
-
-il motivo dell’iscrizione, se sono stati rilevati i dati segnaletici di una persona;
-
-d.
-
-l’indicazione dell’autorità alla quale richiedere ulteriori informazioni in
-applicazione dei principi sull’assistenza giudiziaria e amministrativa;
-
-e.
-
-la designazione del sistema d’informazione o del tipo di sistema da cui provengono i dati.
-
-4 Hanno accesso a questi dati mediante procedura di richiamo informatizzata:
-
-a.
-
-la PGF;
-
-b.
-
-il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale;
-
-c.
-
-il SIC;
-
-d.
-
-il Servizio federale di sicurezza;
-
-e.
-
-l’Ufficio di comunicazione in materia di riciclaggio di denaro;
-
-f.
-
-le autorità cantonali di polizia;
-
-g.
-
-il servizio incaricato della gestione del sistema di ricerca informatizzato di
-polizia;
-
-h.
-
-l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli
-dalla legge federale del 20 marzo 198155 sull’assistenza internazionale in
-materia penale;
-
-i.
-
-il Corpo delle guardie di confine e i servizi antifrode doganale;
-
-j.
-
-la sicurezza militare;
-
-k.
-
-le autorità della giustizia militare;
-
-l.
-
-l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 LMSI56.
-
-5 Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui
-al capoverso 3, sia i sistemi di cui al capoverso 1.
-6 In base alle indicazioni fornite dalle autorità fonti dell’informazione, fedpol può
-
-riunire i dati relativi a una medesima persona.
-7 Una persona è catalogata nel registro soltanto fintantoché figura in uno o più
-
-sistemi d’informazione di cui al capoverso 1. L’iscrizione che la concerne è cancel55
-56
-
-16
-
-RS 351.1
-RS 120
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
-
-lata automaticamente quando essa non figura più nei sistemi d’informazione di cui al
-capoverso 1.
-8 Le autorità cantonali decidono autonomamente se collegare il proprio sistema al
-
-registro nazionale di polizia (cpv. 1 lett. a) e quali dati registrare in quest’ultimo. In
-caso di collegamento sono tuttavia tenute a rispettare:
-a.
-
-i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel
-registro; e
-
-b.
-
-gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di
-dati.
-
-Art. 18
-
-Sistema di gestione delle pratiche e degli atti di fedpol
-
-1 Fedpol gestisce il sistema informatizzato per la gestione interna delle pratiche e
-
-degli atti, che può contenere dati personali degni di particolare protezione e profili
-della personalità. Il sistema può contenere tutte le comunicazioni (trascrizioni o
-registrazioni di telefonate, messaggi di posta elettronica, lettere, telefax) indirizzate a
-fedpol o provenienti da quest’ultimo.
-2 Il sistema serve a trattare dati relativi alle pratiche di fedpol, organizzare in modo
-
-efficace e razionale lo svolgimento dei lavori, tenere il controllo dello svolgimento
-delle pratiche ed elaborare statistiche.
-3 I dati possono essere catalogati per persona, per oggetto o per evento e collegati ad
-
-altri sistemi d’informazione di polizia o ad altri sistemi d’informazione di fedpol.
-Quando i dati sono collegati a un altro sistema d’informazione, sottostanno alle
-medesime disposizioni di trattamento dei dati e alle medesime restrizioni circa
-l’accesso al sistema d’informazione principale.
-4 Il sistema è programmato in maniera da consentire una distinzione fra le informa-
-
-zioni scambiate nell’ambito di Interpol, di Schengen, di Europol o mediante altri
-canali della cooperazione di polizia previsti da un accordo internazionale.
-5 Il sistema contiene, separatamente dagli altri dati, anche dati concernenti pratiche
-
-dei servizi competenti in materia di documenti d’identità e di ricerca di persone
-scomparse.
-6 L’accesso a questo sistema mediante procedura di richiamo informatizzata è riser-
-
-vato al personale di fedpol e all’Ufficio federale di giustizia, per l’adempimento dei
-compiti conferitigli dalla legge federale del 20 marzo 198157 sull’assistenza internazionale in materia penale.
-
-Sezione 4: Disposizioni finali
-Art. 19
-
-Disposizioni esecutive
+###### Art. 19 Disposizioni esecutive
 
 Per ogni sistema d’informazione di polizia il Consiglio federale disciplina:
-57
 
-RS 351.1
+- a. la responsabilità per il trattamento dei dati;
+- b. il catalogo dei dati trattati;
+- c. l’estensione dei diritti d’accesso mediante procedura di richiamo;
+- d. la durata di conservazione dei dati e la procedura per la loro cancellazione;
+- e. la collaborazione con i Cantoni;
+- f. la comunicazione, nei singoli casi, dei dati dei sistemi d’informazione di polizia a terzi, quando questi ne hanno bisogno per l’adempimento dei loro compiti;
+- g. le modalità per garantire la sicurezza dei dati.
 
-17
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
-
-a.
-
-la responsabilità per il trattamento dei dati;
-
-b.
-
-il catalogo dei dati trattati;
-
-c.
-
-l’estensione dei diritti d’accesso mediante procedura di richiamo;
-
-d.
-
-la durata di conservazione dei dati e la procedura per la loro cancellazione;
-
-e.
-
-la collaborazione con i Cantoni;
-
-f.
-
-la comunicazione, nei singoli casi, dei dati dei sistemi d’informazione di
-polizia a terzi, quando questi ne hanno bisogno per l’adempimento dei loro
-compiti;
-
-g.
-
-le modalità per garantire la sicurezza dei dati.
-
-Art. 20
-
-Modifica del diritto vigente
+###### Art. 20 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 1.
-Art. 21
 
-Regole di coordinamento
+###### Art. 21 Regole di coordinamento
 
 Il coordinamento tra la presente legge e le disposizioni di altri atti normativi è disciplinato nell’allegato 2.
-Art. 22
 
-Entrata in vigore
+###### Art. 22 Entrata in vigore
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Data dell’entrata in vigore: 5 dicembre 200858
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-58
+Data dell’entrata in vigore: 5 dicembre 2008[^63]
 
-18
-
-DCF del 15 ott. 2008.
-
-Sistemi d’informazione di polizia della Confederazione. LF
-
-361
 Allegato 1
+
 (art. 20)
 
-Modifica del diritto vigente
-…59
+# Modifica del diritto vigente
 
-59
-
-Le mod. possono essere consultate alla RU 2008 4989.
-
-19
-
-361
-
-Coordinamento e prestazioni di servizio della polizia
+…[^64]
 
 Allegato 2
+
 (art. 21)
-...60
 
-60
+...[^65]
 
-20
-
-Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
+[^1]: RS 101
+[^2]: FF 2006 4631
+[^3]: RS 235.1
+[^4]: Nuovo testo dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: RS 142.20
+[^7]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^9]: RS 312.0
+[^10]: Vedi il n. I 2 dell’all. 2, qui appresso.
+[^11]: Nuovo testo dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^12]: RS 235.3
+[^13]: Introdotto dal n. II 8 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^14]: RS 235.3
+[^15]: RS 312.0
+[^16]: Vedi il n. I 2 dell’all. 2, qui appresso.
+[^17]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^18]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^19]: Nuova espr. giusta il n. I 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
+[^20]: RS 360
+[^21]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^22]: RS 351.1
+[^23]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^24]: RS 360
+[^25]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^26]: RS 351.1
+[^27]: RS 363
+[^28]: RS 311.0
+[^29]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^30]: RS 351.1
+[^31]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391).
+[^32]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391).
+[^33]: Nuovo testo giusta il n. 8 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^34]: RS 311.0
+[^35]: RS 321.0
+[^36]: RS 142.20
+[^37]: RS 142.31
+[^38]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^39]: RS 120
+[^40]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391).
+[^41]: RS 311.0
+[^42]: RS 0.211.230.02
+[^43]: RS 351.1
+[^44]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^45]: Introdotta dal n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^46]: RS 143.1
+[^47]: Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^48]: RS 121
+[^49]: Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^50]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 28 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311).
+[^51]: Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725, 2012 7501; FF 2006 6391).
+[^52]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^53]: RS 142.20
+[^54]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^55]: Nuovo testo giusta il n. I 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^56]: Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^57]: RS 142.51
+[^58]: RS 121
+[^59]: Nuovo testo giusta il n. II 7 dell’all. alla LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^60]: RS 351.1
+[^61]: RS 120
+[^62]: RS 351.1
+[^63]: DCF del 15 ott. 2008.
+[^64]: Le mod. possono essere consultate alla RU 2008 4989.
+[^65]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
