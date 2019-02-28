@@ -2,1625 +2,754 @@
 jurisdiction: "CH"
 sr: "235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945"
-title: "Bundesgesetz vom 19. Juni 1992 über den Datenschutz (DSG)"
+title: "Federal Act of 19 June 1992 on Data Protection (FADP)"
+short: "FADP"
 lang: "en"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20140101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20140101-en-pdf-a.pdf"
-format: "pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20190301/en/xml/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20190301-en-xml-6.xml"
+format: "akn"
 ---
 
 235.1
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on Data Protection
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act<br>on Data Protection
+
 (FADP)
-of 19 June 1992 (Status as of 1 January 2014)
+
+of 19 June 1992 (Status as of 1 March 2019)
 
 The Federal Assembly of the Swiss Confederation,
-based on Articles 95, 122 and 173 paragraph 2 of the Federal Constitution1,2
-and having regard to the Federal Council Dispatch dated 23 March 19883,
+
+based on Articles 95, 122 and 173 paragraph 2 of the Federal Constitution[^1],[^2] <br>and having regard to the Federal Council Dispatch dated 23 March 1988[^3],
+
 decrees:
 
-Section 1:
+# Section 1 Aim, Scope and Definitions
 
-Aim, Scope and Definitions
+###### Art. 1 Aim
 
-Art. 1
+This Act aims to protect the privacy and the fundamental rights of persons when their data is processed.
 
-Aim
+###### Art. 2 Scope
 
-This Act aims to protect the privacy and the fundamental rights of persons when
-their data is processed.
-Art. 2
+<sup>1</sup>
 
-Scope
+This Act applies to the processing of data pertaining to natural persons and legal persons by:
 
-1 This Act applies to the processing of data pertaining to natural persons and legal
+- a. private persons;
+- b. federal bodies.
 
-persons by:
-a.
+<sup>2</sup>
 
-private persons;
+It does not apply to:
 
-b.
+- a. personal data that is processed by a natural person exclusively for personal use and which is not disclosed to outsiders;
+- b. deliberations of the Federal Assembly and in parliamentary committees;
+- c. pending civil proceedings, criminal proceedings, international mutual assistance proceedings and proceedings under constitutional or under administrative law, with the exception of administrative proceedings of first instance;
+- d. public registers based on private law;
+- e. personal data processed by the International Committee of the Red Cross.
 
-federal bodies.
-
-2 It does not apply to:
-
-a.
-
-personal data that is processed by a natural person exclusively for personal
-use and which is not disclosed to outsiders;
-
-b.
-
-deliberations of the Federal Assembly and in parliamentary committees;
-
-AS 1993 1945
-1
-SR 101
-2
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
-3
-BBl 1988 II 413
-
-1
-
-235.1
-
-Data Protection
-
-c.
-
-pending civil proceedings, criminal proceedings, international mutual assistance proceedings and proceedings under constitutional or under administrative law, with the exception of administrative proceedings of first instance;
-
-d.
-
-public registers based on private law;
-
-e.
-
-personal data processed by the International Committee of the Red Cross.
-
-Art. 3
-
-Definitions
+###### Art. 3 Definitions
 
 The following definitions apply:
 
-4
-5
+- a. *personal data (data):* all information relating to an identified or identifiable person;
+- b. *data subjects:* natural or legal persons whose data is processed;
+- c.
+  *sensitive personal data:* data on:
+  - 1. religious, ideological, political or trade union-related views or activities,
+  - 2. health, the intimate sphere or the racial origin,
+  - 3. social security measures,
+  - 4. administrative or criminal proceedings and sanctions;
+- d. *personality profile:* a collection of data that permits an assessment of essential characteristics of the personality of a natural person;
+- e. *processing:* any operation with personal data, irrespective of the means applied and the procedure, and in particular the collection, storage, use, revision, disclosure, archiving or destruction of data;
+- f. *disclosure:* making personal data accessible, for example by permitting access, transmission or publication;
+- g. *data file:* any set of personal data that is structured in such a way that the data is accessible by data subject;
+- h. *federal bodi**es:* federal authorities and services as well as persons who are entrusted with federal public tasks;
+- i.[^4] *controller of the data file:* private persons or federal bodies that decide on the purpose and content of a data file;
+- j.[^5]
+  *formal enactment:*
+  - 1. federal acts,
+  - 2. decrees of international organisations that are binding on Switzerland and international treaties containing legal rules that are approved by the Federal Assembly;
+- k.[^6] …
 
-2
+# Section 2 General Data Protection Provisions
 
-a.
+###### Art. 4 Principles
 
-personal data (data): all information relating to an identified or identifiable
-person;
+<sup>1</sup> Personal data may only be processed lawfully.[^7]
 
-b.
+<sup>2</sup> Its processing must be carried out in good faith and must be proportionate.
 
-data subjects: natural or legal persons whose data is processed;
+<sup>3</sup> Personal data may only be processed for the purpose indicated at the time of collection, that is evident from the circumstances, or that is provided for by law.
 
-c.
+<sup>4</sup> The collection of personal data and in particular the purpose of its processing must be evident to the data subject.[^8]
 
-sensitive personal data: data on:
-1. religious, ideological, political or trade union-related views or activities,
-2. health, the intimate sphere or the racial origin,
-3. social security measures,
-4. administrative or criminal proceedings and sanctions;
+<sup>5</sup> If the consent of the data subject is required for the processing of personal data, such consent is valid only if given voluntarily on the provision of adequate information. Additionally, consent must be given expressly in the case of processing of sensitive personal data or personality profiles.[^9]
 
-d.
+###### Art. 5 Correctness of the data
 
-personality profile: a collection of data that permits an assessment of essential characteristics of the personality of a natural person;
+<sup>1</sup> Anyone who processes personal data must make certain that it is correct. He must take all reasonable measures to ensure that data that is incorrect or incomplete in view of the purpose of its collection is either corrected or destroyed.[^10]
 
-e.
+<sup>2</sup> Any data subject may request that incorrect data be corrected.
 
-processing: any operation with personal data, irrespective of the means applied and the procedure, and in particular the collection, storage, use, revision, disclosure, archiving or destruction of data;
+###### Art. 6[^11] Cross-border disclosure
 
-f.
+<sup>1</sup> Personal data may not be disclosed abroad if the privacy of the data subjects would be seriously endangered thereby, in particular due to the absence of legislation that guarantees adequate protection.
 
-disclosure: making personal data accessible, for example by permitting access, transmission or publication;
+<sup>2</sup>
 
-g.
+In the absence of legislation that guarantees adequate protection, personal data may be disclosed abroad only if:
 
-data file: any set of personal data that is structured in such a way that the data is accessible by data subject;
+- a. sufficient safeguards, in particular contractual clauses, ensure an adequate level of protection abroad;
+- b. the data subject has consented in the specific case;
+- c. the processing is directly connected with the conclusion or the performance of a contract and the personal data is that of a contractual party;
+- d. disclosure is essential in the specific case in order either to safeguard an overriding public interest or for the establishment, exercise or enforcement of legal claims before the courts;
+- e. disclosure is required in the specific case in order to protect the life or the physical integrity of the data subject;
+- f. the data subject has made the data generally accessible and has not expressly prohibited its processing;
+- g. disclosure is made within the same legal person or company or between legal persons or companies that are under the same management, provided those involved are subject to data protection rules that ensure an adequate level of protection.
 
-h.
+<sup>3</sup> The Federal Data Protection and Information Commissioner (the Commissioner, Art. 26) must be informed of the safeguards under paragraph 2 letter a and the data protection rules under paragraph 2 letter g. The Federal Council regulates the details of this duty to provide information.
 
-federal bodies: federal authorities and services as well as persons who are
-entrusted with federal public tasks;
+###### Art. 7 Data security
 
-i.4
+<sup>1</sup> Personal data must be protected against unauthorised processing through adequate technical and organisational measures.
 
-controller of the data file: private persons or federal bodies that decide on the
-purpose and content of a data file;
+<sup>2</sup> The Federal Council issues detailed provisions on the minimum standards for data security.
 
-j.5
+###### Art. 7a[^12]
 
-formal enactment:
-1. federal acts,
-2. decrees of international organisations that are binding on Switzerland
-and international treaties containing legal rules that are approved by the
-Federal Assembly;
+###### Art. 8 Right to information
 
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
+<sup>1</sup> Any person may request information from the controller of a data file as to whether data concerning them is being processed.
 
-235.1
+<sup>2</sup>
 
-Federal Act
+The controller of a data file must notify the data subject:[^13]
 
-k.6 …
+- a.[^14] of all available data concerning the subject in the data file, including the available information on the source of the data;
+- b. the purpose of and if applicable the legal basis for the processing as well as the categories of the personal data processed, the other parties involved with the file and the data recipient.
 
-Section 2:
+<sup>3</sup> The controller of a data file may arrange for data on the health of the data subject to be communicated by a doctor designated by the subject.
 
-General Data Protection Provisions
+<sup>4</sup> If the controller of a data file has personal data processed by a third party, the controller remains under an obligation to provide information. The third party is under an obligation to provide information if he does not disclose the identity of the controller or if the controller is not domiciled in Switzerland.
 
-Art. 4
+<sup>5</sup> The information must normally be provided in writing, in the form of a printout or a photocopy, and is free of charge. The Federal Council regulates exceptions.
 
-Principles
+<sup>6</sup> No one may waive the right to information in advance.
 
-1 Personal data may only be processed lawfully.7
-2 Its processing must be carried out in good faith and must be proportionate.
-3 Personal data may only be processed for the purpose indicated at the time of collec-
+###### Art. 9[^15] Limitation of the duty to provide information
 
-tion, that is evident from the circumstances, or that is provided for by law.
-4 The collection of personal data and in particular the purpose of its processing must
+<sup>1</sup>
 
-be evident to the data subject.8
-5 If the consent of the data subject is required for the processing of personal data,
+The controller of a data file may refuse, restrict or defer the provision of information where:
 
-such consent is valid only if given voluntarily on the provision of adequate information. Additionally, consent must be given expressly in the case of processing of
-sensitive personal data or personality profiles.9
-Art. 5
+- a. a formal enactment so provides;
+- b. this is required to protect the overriding interests of third parties.
 
-Correctness of the data
+<sup>2</sup>
 
-1 Anyone who processes personal data must make certain that it is correct. He must
+A federal body may further refuse, restrict or defer the provision of information where:
 
-take all reasonable measures to ensure that data that is incorrect or incomplete in
-view of the purpose of its collection is either corrected or destroyed.10
-2 Any data subject may request that incorrect data be corrected.
+- a. this is required to protect overriding public interests, and in particular the internal or external security of the Confederation;
+- b. the information would jeopardise the outcome of a criminal investigation or any other investigation proceedings.
 
-Art. 611
+<sup>3</sup> As soon as the reason for refusing, restricting or deferring the provision of information ceases to apply, the federal body must provide the information unless this is impossible or only possible with disproportionate inconvenience or expense.
 
-Cross-border disclosure
+<sup>4</sup> The private controller of a data file may further refuse, restrict or defer the provision of information where his own overriding interests so require and he does not disclose the personal data to third parties.
 
-1 Personal data may not be disclosed abroad if the privacy of the data subjects would
+<sup>5</sup> The controller of a data file must indicate the reason why he has refused, restricted or deferred access to information.
 
-be seriously endangered thereby, in particular due to the absence of legislation that
-guarantees adequate protection.
-2 In the absence of legislation that guarantees adequate protection, personal data may
+###### Art. 10 Limitations of the right to information for journalists
 
-be disclosed abroad only if:
+<sup>1</sup>
 
-6
-7
-8
-9
-10
-11
+The controller of a data file that is used exclusively for publication in the edited section of a periodically published medium may refuse to provide information, limit the information or defer its provision provided:
 
-Repealed by No. I of the Federal Act of 24 March 2006, with effect from 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Second sentence inserted by No. I of the Federal Act of 24 March 2006, in force since
-1 Jan. 2008 (AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008 (AS
-2007 4983 4991; BBl 2003 2101).
+- a. the personal data reveals the sources of the information;
+- b. access to the drafts of publications would have to be given;
+- c. the freedom of the public to form its opinion would be prejudiced.
 
-3
+<sup>2</sup> Journalists may also refuse restrict or defer information if the data file is being used exclusively as a personal work aid.
 
-235.1
+###### Art. 10a[^16] Data processing by third parties
 
-Data Protection
+<sup>1</sup>
 
-a.
+The processing of personal data may be assigned to third parties by agreement or by law if:
 
-sufficient safeguards, in particular contractual clauses, ensure an adequate
-level of protection abroad;
+- a. the data is processed only in the manner permitted for the instructing party itself; and
+- b. it is not prohibited by a statutory or contractual duty of confidentiality.
 
-b.
+<sup>2</sup> The instructing party must in particular ensure that the third party guarantees data security.
 
-the data subject has consented in the specific case;
+<sup>3</sup> Third parties may claim the same justification as the instructing party.
 
-c.
+###### Art. 11[^17] Certification procedure
 
-the processing is directly connected with the conclusion or the performance
-of a contract and the personal data is that of a contractual party;
+<sup>1</sup> In order to improve data protection and data security, the manufacturers of data processing systems or programs as well as private persons or federal bodies that process personal data may submit their systems, procedures and organisation for evaluation by recognised independent certification organisations.
 
-d.
+<sup>2</sup> The Federal Council shall issue regulations on the recognition of certification procedures and the introduction of a data protection quality label. In doing so, it shall take account of international law and the internationally recognised technical standards.
 
-disclosure is essential in the specific case in order either to safeguard an
-overriding public interest or for the establishment, exercise or enforcement of
-legal claims before the courts;
+###### Art. 11a[^18] Register of data files
 
-e.
+<sup>1</sup> The Commissioner maintains a register of data files that is accessible online. Anyone may consult the register.
 
-disclosure is required in the specific case in order to protect the life or the
-physical integrity of the data subject;
+<sup>2</sup> Federal bodies must declare all their data files to the Commissioner in order to have them registered.
 
-f.
+<sup>3</sup>
 
-the data subject has made the data generally accessible and has not expressly
-prohibited its processing;
+Private persons must declare their data files if:
 
-g.
+- a. they regularly process sensitive personal data or personality profiles; or
+- b. they regularly disclose personal data to third parties.
 
-disclosure is made within the same legal person or company or between legal
-persons or companies that are under the same management, provided those
-involved are subject to data protection rules that ensure an adequate level of
-protection.
+<sup>4</sup> The data files must be declared before they are opened.
 
-3 The Federal Data Protection and Information Commissioner (the Commissioner,
+<sup>5</sup>
 
-Art. 26) must be informed of the safeguards under paragraph 2 letter a and the data
-protection rules under paragraph 2 letter g. The Federal Council regulates the details
-of this duty to provide information.
-Art. 7
+In derogation from the provisions in paragraphs 2 and 3, the controller of data files is not required to declare his files if:
 
-Data security
+- a. private persons are processing the data in terms of a statutory obligation;
+- b. the Federal Council has exempted the processing from the registration requirement because it does not prejudice the rights of the data subjects;
+- c. he uses the data exclusively for publication in the edited section of a periodically published medium and does not pass on any data to third parties without informing the data subjects;
+- d. the data is processed by journalists who use the data file exclusively as a personal work aid;
+- e. he has designated a data protection officer who independently monitors internal compliance with data protection regulations and maintains a list of the data files;
+- f. he has acquired a data protection quality mark under a certification procedure in accordance with Article 11 and has notified the Commissioner of the result of the evaluation.
 
-1 Personal data must be protected against unauthorised processing through adequate
+<sup>6</sup> The Federal Council regulates the modalities for the declaration of data files for registration, the maintenance and the publication of the register, the appointment and duties of the data protection officer under paragraph 5 letter e and the publication of a list of controllers of data files that are relieved of the reporting obligation under paragraph 5 letters e and f.
 
-technical and organisational measures.
-2 The Federal Council issues detailed provisions on the minimum standards for data
+# Section 3 Processing of Personal Data by Private Persons
 
-security.
-Art. 7a12
-Art. 8
+###### Art. 12 Breaches of privacy
 
-Right to information
+<sup>1</sup> Anyone who processes personal data must not unlawfully breach the privacy of the data subjects in doing so.
 
-1 Any person may request information from the controller of a data file as to whether
+<sup>2</sup>
 
-data concerning them is being processed.
-2 The controller of a data file must notify the data subject:13
+In particular, he must not:
 
-12
+- a. process personal data in contravention of the principles of Articles 4, 5 paragraph 1 and 7 paragraph 1;
+- b. process data pertaining to a person against that person’s express wish without justification;
+- c. disclose sensitive personal data or personality profiles to third parties without justification.[^19]
 
-13
+<sup>3</sup> Normally there is no breach of privacy if the data subject has made the data generally accessible and has not expressly prohibited its processing.
 
-4
+###### Art. 13 Justification
 
-Inserted by No. I of the Federal Act of 24 March 2006 (AS 2007 4983; BBl 2003 2101).
-Repealed by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
+<sup>1</sup> A breach of privacy is unlawful unless it is justified by the consent of the injured party, by an overriding private or public interest or by law.
 
-235.1
+<sup>2</sup>
 
-Federal Act
+An overriding interest of the person processing the data shall in particular be considered if that person:
 
-a.14 of all available data concerning the subject in the data file, including the
-available information on the source of the data;
-b.
+- a. processes personal data in direct connection with the conclusion or the performance of a contract and the personal data is that of a contractual party;
+- b. is or intends to be in commercial competition with another and for this purpose processes personal data without disclosing the data to third parties;
+- c. process data that is neither sensitive personal data nor a personality profile in order to verify the creditworthiness of another, and discloses such data to third parties only if the data is required for the conclusion or the performance of a contract with the data subject;
+- d. processes personal data on a professional basis exclusively for publication in the edited section of a periodically published medium;
+- e. processes personal data for purposes not relating to a specific person, in particular for the purposes of research, planning and statistics and publishes the results in such a manner that the data subjects may not be identified;
+- f. collects data on a person of public interest, provided the data relates to the public activities of that person.
 
-the purpose of and if applicable the legal basis for the processing as well as
-the categories of the personal data processed, the other parties involved with
-the file and the data recipient.
+###### Art. 14[^20] Duty to provide information on the collection of sensitive personal data and personality profiles
 
-3 The controller of a data file may arrange for data on the health of the data subject to
+<sup>1</sup> The controller of the data file is obliged to inform the data subject of the collection of sensitive personal data or personality profiles; this duty to provide information also applies where the data is collected from third parties.
 
-be communicated by a doctor designated by the subject.
-4 If the controller of a data file has personal data processed by a third party, the
+<sup>2</sup>
 
-controller remains under an obligation to provide information. The third party is
-under an obligation to provide information if he does not disclose the identity of the
-controller or if the controller is not domiciled in Switzerland.
-5 The information must normally be provided in writing, in the form of a printout or
+The data subject must be notified as a minimum of the following:
 
-a photocopy, and is free of charge. The Federal Council regulates exceptions.
-6 No one may waive the right to information in advance.
+- a. the controller of the data file;
+- b. the purpose of the processing;
+- c. the categories of data recipients if a disclosure of data is planned.
 
-Art. 915
+<sup>3</sup> If the data is not collected from the data subject, the data subject must be informed at the latest when the data is stored or if the data is not stored, on its first disclosure to a third party.
 
-Limitation of the duty to provide information
+<sup>4</sup>
 
-1 The controller of a data file may refuse, restrict or defer the provision of infor-
+The duty of the controller of the data file to provide information ceases to apply if the data subject has already been informed or, in cases under paragraph 3, if:
 
-mation where:
-a.
+- a. the storage or the disclosure of the data is expressly provided for by law; or
+- b. the provision of information is not possible or possible only with disproportionate inconvenience or expense.
 
-a formal enactment so provides;
+<sup>5</sup> The controller of the data file may refuse, restrict or defer the provision of information subject to the requirements of Article 9 paragraphs 1 and 4.
 
-b.
+###### Art. 15[^21] Legal claims
 
-this is required to protect the overriding interests of third parties.
+<sup>1</sup> Actions relating to protection of privacy are governed by Articles 28, 28*a* and 28*l* of the Civil Code[^22]. The plaintiff may in particular request that data processing be stopped, that no data be disclosed to third parties, or that the personal data be corrected or destroyed.
 
-2 A federal body may further refuse, restrict or defer the provision of information
+<sup>2</sup> Where it is impossible to demonstrate that personal data is accurate or inaccurate, the plaintiff may request that a note to this effect be added to the data.
 
-where:
-a.
+<sup>3</sup> The plaintiff may request that notification of third parties or the publication of the correction, destruction, blocking, and in particular the prohibition of disclosure to third parties, the marking of the data as disputed or the court judgment.
 
-this is required to protect overriding public interests, and in particular the internal or external security of the Confederation;
+<sup>4</sup> Actions on the enforcement of a right to information shall be decided by the courts in a simplified procedure under the Civil Procedure Code of 19 December 2008[^23].
 
-b.
+# Section 4 Processing of Personal Data by Federal Bodies
 
-the information would jeopardise the outcome of a criminal investigation or
-any other investigation proceedings.
+###### Art. 16 Responsible body and controls[^24]
 
-3 As soon as the reason for refusing, restricting or deferring the provision of infor-
+<sup>1</sup> The federal body that processes or arranges for the processing of personal data in fulfilment of its tasks is responsible for data protection.
 
-mation ceases to apply, the federal body must provide the information unless this is
-impossible or only possible with disproportionate inconvenience or expense.
-4 The private controller of a data file may further refuse, restrict or defer the provi-
+<sup>2</sup> If federal bodies process personal data together with other federal bodies, with cantonal bodies or with private persons, the Federal Council may specifically regulate the control of and responsibility for data protection.[^25]
 
-sion of information where his own overriding interests so require and he does not
-disclose the personal data to third parties.
-5 The controller of a data file must indicate the reason why he has refused, restricted
+###### Art. 17 Legal basis
 
-or deferred access to information.
-14
-15
+<sup>1</sup> Federal bodies may process personal data if there is a statutory basis for doing so.
 
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
+<sup>2</sup>
 
-5
+They may process sensitive personal data and personality profiles only if a formal enactment expressly provides therefor or if, by way of exception:
 
-235.1
+- a. such processing is essential for a task clearly defined in a formal enactment;
+- b. the Federal Council authorises processing in an individual case because the rights of the data subject are not endangered; or
+- c. the data subject has given his consent in an individual case or made his data general accessible and has not expressly prohibited its processing.[^26]
 
-Data Protection
+###### Art. 17a[^27] Automated data processing in pilot projects
 
-Art. 10
+<sup>1</sup>
 
-Limitations of the right to information for journalists
+The Federal Council may, having consulted the Commissioner and before a formal enactment comes into force, approve the automated processing of sensitive personal data or personality profiles if:
 
-1 The controller of a data file that is used exclusively for publication in the edited
+- a. the tasks that require such processing required are regulated in a formal enactment;
+- b. adequate measures are taken to prevent breaches of privacy;
+- c. a test phase before the formal enactment comes into force is indispensable for the practical implementation of data processing.
 
-section of a periodically published medium may refuse to provide information, limit
-the information or defer its provision provided:
-a.
+<sup>2</sup>
 
-the personal data reveals the sources of the information;
+A test phase may be mandatory for the practical implementation of data processing if:
 
-b.
+- a. the fulfilment of a task requires technical innovations, the effects of which must first be evaluated;
+- b. the fulfilment of a task requires significant organisational or technical measures, the effectiveness of which must first be tested, in particular in the case of cooperation between federal and the cantonal bodies; or
+- c. processing requires that sensitive personal data or personality profiles be transmitted online to cantonal authorities.
 
-access to the drafts of publications would have to be given;
+<sup>3</sup> The Federal Council shall regulate the modalities of automated data processing in an ordinance.
 
-c.
+<sup>4</sup> The competent federal body shall provide the Federal Council with an evaluation report at the latest within two years of the pilot system coming into operation. The report contains a proposal on whether the processing should be continued or terminated.
 
-the freedom of the public to form its opinion would be prejudiced.
+<sup>5</sup> Automated data processing must be terminated in every case if within five years of the pilot systems coming into operation no formal enactment has come in force that contains the required legal basis.
 
-2 Journalists may also refuse restrict or defer information if the data file is being used
+###### Art. 18 Collection of personal data
 
-exclusively as a personal work aid.
-Art. 10a16
+<sup>1</sup> In the case of systematic surveys, in particular by means of questionnaires, the federal organ shall disclose the purpose of and the legal basis for the processing, and the categories of persons involved with the data file and of the data recipients.
 
-Data processing by third parties
+<sup>2</sup> …[^28]
 
-1 The processing of personal data may be assigned to third parties by agreement or
+###### Art. 18a[^29] Duty to provide information on the collection of personal data
 
-by law if:
-a.
+<sup>1</sup> Federal bodies are obliged to inform the data subject of the collection of personal data; this duty to provide information also applies where the data is collected from third parties.
 
-the data is processed only in the manner permitted for the instructing party
-itself; and
+<sup>2</sup>
 
-b.
+The data subject must be notified as a minimum of the following:
 
-it is not prohibited by a statutory or contractual duty of confidentiality.
+- a. the controller of the data file;
+- b. the purpose of processing;
+- c. the categories of the data recipients where a disclosure of data is planned;
+- d. the right to information in accordance with Article 8;
+- e. the consequences of the refusal of the data subject to provide the requested personal data.
 
-2 The instructing party must in particular ensure that the third party guarantees data
+<sup>3</sup> If the data is not collected from the data subject, the data subject must be informed at the latest when the data is stored or if the data is not stored, on its first disclosure to a third party.
 
-security.
-3 Third parties may claim the same justification as the instructing party.
+<sup>4</sup>
 
-Art. 1117
+The duty of the controller of the data file to provide information ceases to apply if the data subject has already been informed or, in cases under paragraph 3, if:
 
-Certification procedure
+- a. the storage or the disclosure of the data is expressly provided for by law; or
+- b. the provision of information is not possible or possible only with disproportionate inconvenience or expense.
 
-1 In order to improve data protection and data security, the manufacturers of data
+<sup>5</sup> If the duty to provide information would compromise the competitiveness of a federal body, the Federal Council may limit the application of the duty to the collection of sensitive personal data and personality profiles.
 
-processing systems or programs as well as private persons or federal bodies that
-process personal data may submit their systems, procedures and organisation for
-evaluation by recognised independent certification organisations.
-2 The
+###### Art. 18b[^30] Restriction of the duty to provide information
 
-Federal Council shall issue regulations on the recognition of certification
-procedures and the introduction of a data protection quality label. In doing so, it shall
-take account of international law and the internationally recognised technical standards.
-Art. 11a18
+<sup>1</sup> Federal bodies may refuse, restrict or defer the provision of information subject to the requirements of Article 9 paragraphs 1 and 2.
 
-Register of data files
+<sup>2</sup> As soon as the reason for refusal, restriction or deferral ceases to apply, the federal bodies are bound by the duty to provide information unless compliance is not possible or possible only with disproportionate inconvenience or expense.
 
-1 The Commissioner maintains a register of data files that is accessible online. Any-
+###### Art. 19 Disclosure of personal data
 
-one may consult the register.
+<sup>1</sup>
 
-16
-17
-18
+Federal bodies may disclose personal data if there is legal basis for doing so in accordance with Article 17 or if:[^31]
 
-6
+- a. the data is indispensable to the recipient in the individual case for the fulfilment of his statutory task;
+- b.[^32] the data subject has consented in the individual case;
+- c.[^33] the data subject has made the data generally accessible and has not expressly prohibited disclosure; or
+- d. the recipient demonstrates credibly that the data subject is withholding consent or blocking disclosure in order to prevent the enforcement of legal claims or the safeguarding of other legitimate interests; the data subject must if possible be given the opportunity to comment beforehand.
 
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
+<sup>1bis</sup>
 
-235.1
+Federal bodies may also disclose personal data within the terms of the official information disclosed to the general public, either ex officio or based on the Freedom of Information Act of 17 December 2004[^34] if:
 
-Federal Act
+- a. the personal data concerned is connected with the fulfilment of public duties; and
+- b. there is an overriding public interest in its disclosure.[^35]
 
-2 Federal bodies must declare all their data files to the Commissioner in order to have
+<sup>2</sup> Federal bodies may on request also disclose the name, first name, address and date of birth of a person if the requirements of paragraph1 are not fulfilled.
 
-them registered.
-3 Private persons must declare their data files if:
+<sup>3</sup> Federal bodies may make personal data accessible online if this is expressly provided for. Sensitive personal data and personality profiles may be made accessible online only if this is expressly provided for in a formal enactment.[^36]
 
-a.
+<sup>3bis</sup> Federal bodies may make personal data generally accessible by means of automated information and communication services if a legal basis is provided for the publication of such data or if they make information accessible to the general public on the basis of paragraph1<sup>bis</sup>. If there is no longer a public interest in the accessibility of such data, the data concerned must be removed from the automated information and communication service.[^37]
 
-they regularly process sensitive personal data or personality profiles; or
+<sup>4</sup>
 
-b.
+The federal body shall refuse or restrict disclosure, or make it subject to conditions if:
 
-they regularly disclose personal data to third parties.
+- a. essential public interests or clearly legitimate interests of a data subject so require, or
+- b. statutory duties of confidentiality or special data protection regulations so require.
 
-4 The data files must be declared before they are opened.
-5 In derogation from the provisions in paragraphs 2 and 3, the controller of data files
+###### Art. 20 Blocking disclosure
 
-is not required to declare his files if:
-a.
+<sup>1</sup> A data subject that credibly demonstrates a legitimate interest may request the federal body concerned to block the disclosure of certain personal data.
 
-private persons are processing the data in terms of a statutory obligation;
+<sup>2</sup>
 
-b.
+The federal body shall refuse to block disclosure or lift the block if:
 
-the Federal Council has exempted the processing from the registration requirement because it does not prejudice the rights of the data subjects;
+- a. there is a legal duty of disclosure; or
+- b. the fulfilment of its task would otherwise be prejudiced.
 
-c.
+<sup>3</sup> Any blocking of disclosure is subject to Article 19 paragraph 1<sup>bis</sup>.[^38]
 
-he uses the data exclusively for publication in the edited section of a periodically published medium and does not pass on any data to third parties without informing the data subjects;
+###### Art. 21[^39] Offering documents to the Federal Archives
 
-d.
+<sup>1</sup> In accordance with the Archiving Act of 26 June 1998[^40], federal bodies shall offer the Federal Archives all personal data that is no longer in constant use.
 
-the data is processed by journalists who use the data file exclusively as a personal work aid;
+<sup>2</sup>
 
-e.
+The federal bodies shall destroy personal data designated by the Federal Archives as not being of archival value unless it:
 
-he has designated a data protection officer who independently monitors internal compliance with data protection regulations and maintains a list of the
-data files;
+- a. is rendered anonymous;
+- b.[^41] must be preserved on evidentiary or security grounds or in order to safeguard the legitimate interests of the data subject.
 
-f.
+###### Art. 22 Processing for research, planning and statistics
 
-he has acquired a data protection quality mark under a certification procedure
-in accordance with Article 11 and has notified the Commissioner of the result of the evaluation.
+<sup>1</sup>
 
-6 The Federal Council regulates the modalities for the declaration of data files for
+Federal bodies may process personal data for purposes not related to specific persons, and in particular for research, planning and statistics, if:
 
-registration, the maintenance and the publication of the register, the appointment and
-duties of the data protection officer under paragraph 5 letter e and the publication of
-a list of controllers of data files that are relieved of the reporting obligation under
-paragraph 5 letters e and f.
+- a. the data is rendered anonymous, as soon as the purpose of the processing permits;
+- b. the recipient only discloses the data with the consent of the federal body; and
+- c. the results are published in such a manner that the data subjects may not be identified.
 
-Section 3:
+<sup>2</sup>
 
-Processing of Personal Data by Private Persons
+The requirements of the following provisions need not be fulfilled:
 
-Art. 12
+- a. Article 4 paragraph 3 on the purpose of processing;
+- b. Article17 paragraph 2 on the legal basis for the processing of sensitive personal data and personality profiles;
+- c. Article 19 paragraph 1 on the disclosure of personal data.
 
-Breaches of privacy
+###### Art. 23 Private law activities of federal bodies
 
-1 Anyone who processes personal data must not unlawfully breach the privacy of the
+<sup>1</sup> If a federal body acts under private law, the provisions for the processing of personal data by private persons apply.
 
-data subjects in doing so.
-2 In particular, he must not:
+<sup>2</sup> Supervision is governed by the provisions on federal bodies.
 
-a.
+###### Art. 24[^42]
 
-process personal data in contravention of the principles of Articles 4, 5 paragraph 1 and 7 paragraph 1;
+###### Art. 25 Claims and procedure
 
-b.
+<sup>1</sup>
 
-process data pertaining to a person against that person’s express wish without
-justification;
+Anyone with a legitimate interest may request the federal body concerned to:
 
-7
+- a. refrain from processing personal data unlawfully;
+- b. eliminate the consequences of unlawful processing;
+- c. ascertain whether processing is unlawful.
 
-235.1
+<sup>2</sup> If it is not possible to prove the accuracy or the inaccuracy of personal data, the federal body must mark the data correspondingly.
 
-Data Protection
+<sup>3</sup>
 
-c.
+The applicant may in particular request that the federal body:
 
-disclose sensitive personal data or personality profiles to third parties without
-justification.19
+- a. corrects or destroys the personal data or blocks its disclosure to third parties;
+- b. communicates its decision to third parties, in particular on the correction, destruction, blocking of the data or marking of the data as disputed, or publishes the decision.
 
-3 Normally there is no breach of privacy if the data subject has made the data generally accessible and has not expressly prohibited its processing.
+<sup>4</sup> The procedure is governed by the Federal Act of 20 December 1968[^43] on Administrative Procedure (Administrative Procedure Act). The exceptions contained in Articles 2 and 3 of the Administrative Procedure Act do not apply.
 
-Art. 13
+<sup>5</sup> …[^44]
 
-Justification
+###### Art. 25<sup>bis</sup>[^45] Procedure in the event of the disclosure of official documents containing personal data
 
-1 A breach of privacy is unlawful unless it is justified by the consent of the injured
+For as long as proceedings relating to access to official documents within the meaning of the Freedom of Information Act of 17 December 2004[^46] that contain personal data are ongoing, the data subject may within the terms of such proceedings claim the rights accorded to him on the basis of Article 25 of this Act in relation to those documents that are the subject matter of the access proceedings.
 
-party, by an overriding private or public interest or by law.
-2 An overriding interest of the person processing the data shall in particular be con-
+# Section 5 Federal Data Protection and Information Commissioner
 
-sidered if that person:
-a.
+###### Art. 26[^47] Appointment and status
 
-processes personal data in direct connection with the conclusion or the performance of a contract and the personal data is that of a contractual party;
+<sup>1</sup> The Commissioner is appointed by the Federal Council for a term of office of four years. The appointment must be approved by the Federal Assembly.
 
-b.
+<sup>2</sup> The employment relationship is governed by the Federal Personnel Act of 24 March 2000[^48], unless this Act provides otherwise.
 
-is or intends to be in commercial competition with another and for this purpose processes personal data without disclosing the data to third parties;
+<sup>3</sup> The Commissioner shall exercise his duties independently, without receiving directives from any authority.[^49] He is assigned to the Federal Chancellery for administrative purposes.
 
-c.
+<sup>4</sup> He has a permanent secretariat and his own budget. He appoints his own staff.
 
-process data that is neither sensitive personal data nor a personality profile in
-order to verify the creditworthiness of another, and discloses such data to
-third parties only if the data is required for the conclusion or the performance
-of a contract with the data subject;
+<sup>5</sup> The Commissioner is not subject to the system of assessment under Article 4 paragraph 3 of the Federal Personnel Act of 24 March 2000.
 
-d.
+###### Art. 26a[^50] Reappointment and termination of the term of office
 
-processes personal data on a professional basis exclusively for publication in
-the edited section of a periodically published medium;
+<sup>1</sup> The Commissioner’s term of office may be extended twice.[^51]
 
-e.
+<sup>1bis</sup> This term of office shall be extended automatically unless the Federal Council has issued an order based on materially adequate grounds that the term of office should not be extended.[^52]
 
-processes personal data for purposes not relating to a specific person, in particular for the purposes of research, planning and statistics and publishes the
-results in such a manner that the data subjects may not be identified;
+<sup>2</sup> The Commissioner may request the Federal Council to be discharged from office at the end of any month subject to six months advance notice.
 
-f.
+<sup>3</sup>
 
-collects data on a person of public interest, provided the data relates to the
-public activities of that person.
+The Federal Council may dismiss the Commissioner from office before the expiry of his term of office if he:
 
-Art. 1420
+- a. wilfully or through gross negligence seriously violates his duties of office; or
+- b. he is permanently unable to fulfil his duties of office.
 
-Duty to provide information on the collection of sensitive personal
-data and personality profiles
+###### Art. 26b[^53] Secondary occupation
 
-1 The controller of the data file is obliged to inform the data subject of the collection
+<sup>1</sup> The Commissioner may not carry on another occupation.
 
-of sensitive personal data or personality profiles; this duty to provide information
-also applies where the data is collected from third parties.
-2 The data subject must be notified as a minimum of the following:
+<sup>2</sup> The Federal Council may permit the Commissioner to carry on another occupation provided this does not compromise his independence and standing. The decision shall be published.
 
-a.
+###### Art. 27 Supervision of federal bodies
 
-19
-20
+<sup>1</sup> The Commissioner[^54] supervises compliance by federal bodies with this Act and other federal data protection regulations of the Confederation. The Federal Council is excluded from such supervision.
 
-8
+<sup>2</sup> The Commissioner investigates cases either on his own initiative or at the request of a third party.
 
-the controller of the data file;
+<sup>3</sup> In investigating cases, he may request the production of files, obtain information and arrange for processed data to be shown to him. The federal bodies must assist in determining the facts of any case. The right to refuse to testify under Article 16 of the Administrative Procedure Act[^55] applies by analogy.
 
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Repealed by No. I of the Federal Act of 24 March 2006 (AS 2007 4983; BBl 2003 2101).
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
+<sup>4</sup> If the investigation reveals that data protection regulations are being breached, the Commissioner shall recommend that the federal body concerned change the method of processing or abandon the processing. He informs the department concerned or the Federal Chancellery of his recommendation.
 
-235.1
+<sup>5</sup> If a recommendation is not complied with or is rejected, he may refer the matter to the department or to the Federal Chancellery for a decision. The decision is communicated to the data subjects in the form of a ruling.[^56]
 
-Federal Act
+<sup>6</sup> The Commissioner has a right of appeal against the ruling under paragraph 5 and against the decision of the appeal authority.[^57]
 
-b.
-
-the purpose of the processing;
-
-c.
-
-the categories of data recipients if a disclosure of data is planned.
-
-3 If the data is not collected from the data subject, the data subject must be informed
-
-at the latest when the data is stored or if the data is not stored, on its first disclosure
-to a third party.
-4 The duty of the controller of the data file to provide information ceases to apply if
-
-the data subject has already been informed or, in cases under paragraph 3, if:
-a.
-
-the storage or the disclosure of the data is expressly provided for by law; or
-
-b.
-
-the provision of information is not possible or possible only with disproportionate inconvenience or expense.
-
-5 The controller of the data file may refuse, restrict or defer the provision of infor-
-
-mation subject to the requirements of Article 9 paragraphs 1 and 4.
-Art. 1521
-
-Legal claims
-
-1 Actions relating to protection of privacy are governed by Articles 28, 28a and 28l
-
-of the Civil Code22. The plaintiff may in particular request that data processing be
-stopped, that no data be disclosed to third parties, or that the personal data be corrected or destroyed.
-2 Where it is impossible to demonstrate that personal data is accurate or inaccurate,
-
-the plaintiff may request that a note to this effect be added to the data.
-3 The plaintiff may request that notification of third parties or the publication of the
-
-correction, destruction, blocking, and in particular the prohibition of disclosure to
-third parties, the marking of the data as disputed or the court judgment.
-4 Actions on the enforcement of a right to information shall be decided by the courts
-in a simplified procedure under the Civil Procedure Code of 19 December 200823
-
-Section 4:
-
-Processing of Personal Data by Federal Bodies
-
-Art. 16
-
-Responsible body and controls24
-
-1 The federal body that processes or arranges for the processing of personal data in
-
-fulfilment of its tasks is responsible for data protection.
-
-21
-22
-23
-24
-
-Amended by Annex 1 No. II 14 of the Civil Procedure Code of 19 Dec. 2008, in force
-since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-SR 210
-SR 272
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-
-9
-
-235.1
-
-Data Protection
-
-2 If federal bodies process personal data together with other federal bodies, with
-
-cantonal bodies or with private persons, the Federal Council may specifically regulate the control of and responsibility for data protection.25
-Art. 17
-
-Legal basis
-
-1 Federal bodies may process personal data if there is a statutory basis for doing so.
-2 They may process sensitive personal data and personality profiles only if a formal
-
-enactment expressly provides therefor or if, by way of exception:
-a.
-
-such processing is essential for a task clearly defined in a formal enactment;
-
-b.
-
-the Federal Council authorises processing in an individual case because the
-rights of the data subject are not endangered; or
-
-c.
-
-the data subject has given his consent in an individual case or made his data
-general accessible and has not expressly prohibited its processing.26
-
-Art. 17a27
-
-Automated data processing in pilot projects
-
-1 The Federal Council may, having consulted the Commissioner and before a formal
-
-enactment comes into force, approve the automated processing of sensitive personal
-data or personality profiles if:
-a.
-
-the tasks that require such processing required are regulated in a formal enactment;
-
-b.
-
-adequate measures are taken to prevent breaches of privacy;
-
-c.
-
-a test phase before the formal enactment comes into force is indispensable
-for the practical implementation of data processing.
-
-2 A test phase may be mandatory for the practical implementation of data processing
-
-if:
-
-25
-26
-27
-
-10
-
-a.
-
-the fulfilment of a task requires technical innovations, the effects of which
-must first be evaluated;
-
-b.
-
-the fulfilment of a task requires significant organisational or technical
-measures, the effectiveness of which must first be tested, in particular in the
-case of cooperation between federal and the cantonal bodies; or
-
-c.
-
-processing requires that sensitive personal data or personality profiles be
-transmitted online to cantonal authorities.
-
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. I of the Federal Act of 24 March 2006 (AS 2006 4873; BBl 2003 2101,
-2006 3547). Amended by No. I of the Federal Act of 24 March 2006, in force since
-15 Dec. 2006 (AS 2007 4983 4991; BBl 2003 2101).
-
-235.1
-
-Federal Act
-
-3 The Federal Council shall regulate the modalities of automated data processing in
-
-an ordinance.
-4 The competent federal body shall provide the Federal Council with an evaluation
-
-report at the latest within two years of the pilot system coming into operation. The
-report contains a proposal on whether the processing should be continued or terminated.
-5 Automated data processing must be terminated in every case if within five years of
-the pilot systems coming into operation no formal enactment has come in force that
-contains the required legal basis.
-
-Art. 18
-
-Collection of personal data
-
-1 In the case of systematic surveys, in particular by means of questionnaires, the
-
-federal organ shall disclose the purpose of and the legal basis for the processing, and
-the categories of persons involved with the data file and of the data recipients.
-2 …28
-
-Art. 18a29
-
-Duty to provide information on the collection of personal data
-
-1 Federal bodies are obliged to inform the data subject of the collection of personal
-
-data; this duty to provide information also applies where the data is collected from
-third parties.
-2 The data subject must be notified as a minimum of the following:
-
-a.
-
-the controller of the data file;
-
-b.
-
-the purpose of processing;
-
-c.
-
-the categories of the data recipients where a disclosure of data is planned;
-
-d.
-
-the right to information in accordance with Article 8;
-
-e.
-
-the consequences of the refusal of the data subject to provide the requested
-personal data.
-
-3 If the data is not collected from the data subject, the data subject must be informed
-
-at the latest when the data is stored or if the data is not stored, on its first disclosure
-to a third party.
-4 The duty of the controller of the data file to provide information ceases to apply if
-
-the data subject has already been informed or, in cases under paragraph 3, if:
-a.
-
-28
-29
-
-the storage or the disclosure of the data is expressly provided for by law; or
-
-Repealed by No. I of the Federal Act of 24 March 2006, with effect from 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-
-11
-
-235.1
-
-Data Protection
-
-b.
-
-the provision of information is not possible or possible only with disproportionate inconvenience or expense.
-
-5 If the duty to provide information would compromise the competitiveness of a
-
-federal body, the Federal Council may limit the application of the duty to the collection of sensitive personal data and personality profiles.
-Art. 18b30
-
-Restriction of the duty to provide information
-
-1 Federal bodies may refuse, restrict or defer the provision of information subject to
-
-the requirements of Article 9 paragraphs 1 and 2.
-2 As soon as the reason for refusal, restriction or deferral ceases to apply, the federal
-
-bodies are bound by the duty to provide information unless compliance is not possible or possible only with disproportionate inconvenience or expense.
-Art. 19
-
-Disclosure of personal data
-
-1 Federal bodies may disclose personal data if there is legal basis for doing so in
-
-accordance with Article 17 or if:31
-a.
-
-the data is indispensable to the recipient in the individual case for the fulfilment of his statutory task;
-
-b.32 the data subject has consented in the individual case;
-c.33 the data subject has made the data generally accessible and has not expressly
-prohibited disclosure; or
-d.
-
-the recipient demonstrates credibly that the data subject is withholding consent or blocking disclosure in order to prevent the enforcement of legal
-claims or the safeguarding of other legitimate interests; the data subject must
-if possible be given the opportunity to comment beforehand.
-
-1bis Federal bodies may also disclose personal data within the terms of the official
-information disclosed to the general public, either ex officio or based on the Freedom
-of Information Act of 17 December 200434 if:
-
-a.
-
-30
-
-31
-32
-33
-34
-
-12
-
-the personal data concerned is connected with the fulfilment of public duties;
-and
-
-Inserted by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-SR 152.3
-
-235.1
-
-Federal Act
-
-b.
-
-there is an overriding public interest in its disclosure.35
-
-2 Federal bodies may on request also disclose the name, first name, address and date
-
-of birth of a person if the requirements of paragraph1 are not fulfilled.
-3 Federal bodies may make personal data accessible online if this is expressly pro-
-
-vided for. Sensitive personal data and personality profiles may be made accessible
-online only if this is expressly provided for in a formal enactment.36
-3bis Federal bodies may make personal data generally accessible by means of automated information and communication services if a legal basis is provided for the
-publication of such data or if they make information accessible to the general public
-on the basis of paragraph1bis. If there is no longer a public interest in the accessibility
-of such data, the data concerned must be removed from the automated information
-and communication service.37
-4 The federal body shall refuse or restrict disclosure, or make it subject to conditions
-
-if:
-a.
-
-essential public interests or clearly legitimate interests of a data subject so
-require or
-
-b.
-
-statutory duties of confidentiality or special data protection regulations so
-require.
-
-Art. 20
-
-Blocking disclosure
-
-1 A data subject that credibly demonstrates a legitimate interest may request the
-
-federal body concerned to block the disclosure of certain personal data.
-2 The federal body shall refuse to block disclosure or lift the block if:
-
-a.
-
-there is a legal duty of disclosure; or
-
-b.
-
-the fulfilment of its task would otherwise be prejudiced.
-
-3 Any blocking of disclosure is subject to Article 19 paragraph 1bis.38
-
-Art. 2139
-
-Offering documents to the Federal Archives
-
-1 In accordance with the Archiving Act of 26 June 199840, federal bodies shall offer
-
-the Federal Archives all personal data that is no longer in constant use.
-35
-36
-37
-38
-39
-40
-
-Inserted by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in force
-since 1 July 2006 (SR 152.3).
-Second sentence according to No. I of the Federal Act of 24 March 2006, with effect from
-1 Jan. 2008 (AS 2007 4983 4991; BBl 2003 2101).
-Inserted by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in force
-since 1 July 2006 (SR 152.3).
-Inserted by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in force
-since 1 July 2006 (SR 152.3).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-SR 152.1
-
-13
-
-235.1
-
-Data Protection
-
-2 The federal bodies shall destroy personal data designated by the Federal Archives
-
-as not being of archival value unless it:
-a.
-
-is rendered anonymous;
-
-b.41 must be preserved on evidentiary or security grounds or in order to safeguard
-the legitimate interests of the data subject.
-Art. 22
-
-Processing for research, planning and statistics
-
-1 Federal bodies may process personal data for purposes not related to specific per-
-
-sons, and in particular for research, planning and statistics, if:
-a.
-
-the data is rendered anonymous, as soon as the purpose of the processing
-permits;
-
-b.
-
-the recipient only discloses the data with the consent of the federal body and
-
-c.
-
-the results are published in such a manner that the data subjects may not be
-identified.
-
-2 The requirements of the following provisions need not be fulfilled:
-
-a.
-
-Article 4 paragraph 3 on the purpose of processing
-
-b.
-
-Article17 paragraph 2 on the legal basis for the processing of sensitive personal data and personality profiles;
-
-c.
-
-Article 19 paragraph 1 on the disclosure of personal data.
-
-Art. 23
-
-Private law activities of federal bodies
-
-1 If a federal body acts under private law, the provisions for the processing of per-
-
-sonal data by private persons apply.
-2 Supervision is governed by the provisions on federal bodies.
-
-Art. 2442
-Art. 25
-
-Claims and procedure
-
-1 Anyone with a legitimate interest may request the federal body concerned to:
-
-41
-
-42
-
-14
-
-a.
-
-refrain from processing personal data unlawfully;
-
-b.
-
-eliminate the consequences of unlawful processing;
-
-c.
-
-ascertain whether processing is unlawful.
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
-Repealed by Art. 31 of the Federal Act of 21 March 1997 on Measures to Safeguard
-Internal Security (SR 120).
-
-235.1
-
-Federal Act
-
-2 If it is not possible to prove the accuracy or the inaccuracy of personal data, the
-
-federal body must mark the data correspondingly.
-3 The applicant may in particular request that the federal body:
-
-a.
-
-corrects or destroys the personal data or blocks its disclosure to third parties;
-
-b.
-
-communicates its decision to third parties, in particular on the correction, destruction, blocking of the data or marking of the data as disputed, or publishes the decision.
-
-4 The procedure is governed by the Federal Act of 20 December 196843 on Adminis-
-
-trative Procedure (Administrative Procedure Act). The exceptions contained in
-Articles 2 and 3 of the Administrative Procedure Act do not apply.
-5 …44
-
-Art. 25bis 45
-
-Procedure in the event of the disclosure of official
-documents containing personal data
-
-For as long as proceedings relating to access to official documents within the meaning of the Freedom of Information Act of 17 December 200446 that contain personal
-data are ongoing, the data subject may within the terms of such proceedings claim
-the rights accorded to him on the basis of Article 25 of this Act in relation to those
-documents that are the subject matter of the access proceedings.
-
-Section 5:
-
-Federal Data Protection and Information Commissioner
-
-Art. 2647
-
-Appointment and status
-
-1 The Commissioner is appointed by the Federal Council for a term of office of four
-
-years. The appointment must be approved by the Federal Assembly.
-2 The employment relationship is governed by the Federal Personnel Act of 24
-
-March 200048, unless this Act provides otherwise.
-2 The Commissioner fulfils his tasks independently without being subject to the
-
-directives of any authority. He is assigned to the Federal Chancellery for administrative purposes.
-43
-44
-45
-46
-47
-
-48
-
-SR 172.021
-Repealed by Annex No. 26 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in force
-since 1 July 2006 (SR 152.3).
-SR 152.3
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
-SR 172.220.1
-
-15
-
-235.1
-
-Data Protection
-
-3 He has a permanent secretariat and his own budget. He appoints his own staff.
-5 The Commissioner is not subject to the system of assessment under Article 4
-
-paragraph 3 of the Federal Personnel Act of 24 March 2000.
-Art. 26a49
-
-Reappointment and termination of the term of office
-
-1 The Commissioner is automatically reappointed for a further term of office unless,
-
-at least six months prior to the expiry of his term of office, the Federal Council has
-issued an order based on materially adequate grounds for the Commissioner not to be
-reappointed.
-2 The Commissioner may request the Federal Council to be discharged from office at
-
-the end of any month subject to six months advance notice.
-3 The Federal Council may dismiss the Commissioner from office before the expiry
-
-of his term of office if he:
-a.
-
-wilfully or through gross negligence seriously violates his duties of office; or
-
-b.
-
-he is permanently unable to fulfil his duties of office.
-
-Art. 26b50
-
-Secondary occupation
-
-The Federal Council may permit the Commissioner to carry on another occupation
-provided this does not compromise his independence and standing.
-Art. 27
-
-Supervision of federal bodies
-
-1 The Commissioner51 supervises compliance by federal bodies with this Act and
-
-other federal data protection regulations of the Confederation. The Federal Council is
-excluded from such supervision.
-2 The Commissioner investigates cases either on his own initiative or at the request
-
-of a third party.
-3 In investigating cases, he may request the production of files, obtain information
-
-and arrange for processed data to be shown to him. The federal bodies must assist in
-determining the facts of any case. The right to refuse to testify under Article 16 of
-the Administrative Procedure Act52 applies by analogy.
-49
-
-50
-
-51
-
-52
-
-16
-
-Inserted by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Inserted by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Title according to Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in
-force since 1 July 2006 (SR 152.3). This amendment is taken into account throughout this
-Act.
-SR 172.021
-
-235.1
-
-Federal Act
-
-4 If the investigation reveals that data protection regulations are being breached, the
-
-Commissioner shall recommend that the federal body concerned change the method
-of processing or abandon the processing. He informs the department concerned or
-the Federal Chancellery of his recommendation.
-5 If a recommendation is not complied with or is rejected, he may refer the matter to
-
-the department or to the Federal Chancellery for a decision. The decision is communicated to the data subjects in the form of a ruling.53
-6 The Commissioner has a right of appeal against the ruling under paragraph 5 and
-
-against the decision of the appeal authority.54
-Art. 28
-
-Advice to private persons
+###### Art. 28 Advice to private persons
 
 The Commissioner advises private persons on data protection matters.
-Art. 29
 
-Investigations and recommendations in the private sector
+###### Art. 29 Investigations and recommendations in the private sector
 
-1 The Commissioner shall investigate cases in more detail on his own initiative or at
+<sup>1</sup>
 
-the request of a third party if:
-a.
+The Commissioner shall investigate cases in more detail on his own initiative or at the request of a third party if:
 
-methods of processing are capable of breaching the privacy of larger number
-of persons (system errors);
+- a. methods of processing are capable of breaching the privacy of larger number of persons (system errors);
+- b.[^58] data files must be registered (Art. 11*a*);
+- c.[^59] there is a duty to provide information in terms of Article 6 paragraph 3.
 
-b.55 data files must be registered (Art. 11a);
-c.56 there is a duty to provide information in terms of Article 6 paragraph 3.
-2 To this end, he may request files, obtain information and arrange for processed data
+<sup>2</sup> To this end, he may request files, obtain information and arrange for processed data to be shown to him. The right to refuse to testify under Article 16 of the Administrative Procedure Act[^60] applies by analogy.
 
-to be shown to him. The right to refuse to testify under Article 16 of the Administrative Procedure Act57 applies by analogy.
-3 On the basis of his investigations, the Commissioner may recommend that the
+<sup>3</sup> On the basis of his investigations, the Commissioner may recommend that the method of processing be changed or abandoned.
 
-method of processing be changed or abandoned.
-4 If a recommendation made by the Commissioner is not complied with or is reject-
+<sup>4</sup> If a recommendation made by the Commissioner is not complied with or is rejected, he may refer the matter to the Federal Administrative Court for a decision. He has the right to appeal against this decision.[^61]
 
-ed, he may refer the matter to the Federal Administrative Court for a decision. He
-has the right to appeal against this decision.58
+###### Art. 30 Information
 
-53
-54
-55
-56
-57
-58
+<sup>1</sup> The Commissioner shall submit a report to the Federal Assembly at regular intervals and as required. He shall provide the Federal Council with a copy of the report at the same time. The regular reports are published.[^62]
 
-Second sentence according to No. I of the Federal Act of 24 March 2006, in force since
-1 Jan. 2008 (AS 2007 4983 4991; BBl 2003 2101).
-Inserted by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-SR 172.021
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
+<sup>2</sup> In cases of general interest, he informs the general public of his findings and recommendations. He may only publish personal data subject to official secrecy with consent of the authority responsible. If it refuses its consent, the President of the division of the Federal Administrative Court responsible for data protection makes the final decision.[^63]
 
-17
+###### Art. 31 Additional tasks
 
-235.1
-Art. 30
+<sup>1</sup>
 
-Data Protection
+The Commissioner has the following additional tasks in particular:[^64]
 
-Information
+- a. he assists federal and cantonal bodies on data protection issues;
+- b. he provides an opinion on draft federal legislation and on other federal measures that are relevant to data protection;
+- c. he cooperates with domestic and foreign data protection authorities;
+- d.[^65] he provides an expert opinion on the extent to which foreign data protection legislation guarantees adequate protection;
+- e.[^66] he examines safeguards and data protection rules notified to him under Article 6 paragraph 3;
+- f.[^67] he examines the certification procedure under Article11 and may issue recommendations in accordance with Article 27 paragraph 4 or Article 29 paragraph 3;
+- g.[^68] he carries out the tasks assigned to him under the Freedom of Information Act of 17 December 2004[^69];
+- h.[^70] he shall raise the level of public awareness of data protection matters.
 
-1 The Commissioner shall submit a report to the Federal Assembly at regular inter-
+<sup>2</sup> He may also advise bodies of the Federal Administration even if, in accordance with Article 2 paragraph 2 letters c and d, this Act does not apply. The bodies of the Federal Administration may permit him to inspect their files.
 
-vals and as required. He shall provide the Federal Council with a copy of the report
-at the same time. The regular reports are published. 59
-2 In cases of general interest, he informs the general public of his findings and rec-
+###### Art. 32[^71]
 
-ommendations. He may only publish personal data subject to official secrecy with
-consent of the authority responsible. If it refuses its consent, the President of the
-division of the Federal Administrative Court responsible for data protection makes
-the final decision.60
-Art. 31
+# Section 6[^72] Legal Protection
 
-Additional tasks
+###### Art. 33
 
-1 The Commissioner has the following additional tasks in particular:61
+<sup>1</sup> Legal protection is governed by the general provisions on the administration of federal justice.
 
-a.
+<sup>2</sup> If the Commissioner establishes in a case investigation under Article 27 paragraph 2 or under Article 29 paragraph 1 that the data subjects are threatened with a disadvantage that cannot be easily remedied, he may apply to the President of the division of the Federal Administrative Court responsible for data protection for interim measures to be taken. The procedure is governed by analogy by Articles 79–84 of the Federal Act of 4 December 1947[^73] on Federal Civil Procedure.
 
-he assists federal and cantonal bodies on data protection issues.
+# Section 7 Criminal Provisions
 
-b.
+###### Art. 34 Breach of obligations to provide information, to register or to cooperate
 
-he provides an opinion on draft federal legislation and on other federal
-measures that are relevant to data protection.
+<sup>1</sup>
 
-c.
+On complaint, private persons are liable to a fine if they:[^74]
 
-he cooperates with domestic and foreign data protection authorities.
+- a. breach their obligations under Articles 8–10 and 14, in that they wilfully provide false or incomplete information; or
+- b.
+  wilfully fail:
+  - 1. to inform the data subject in accordance with Article 14 paragraph 1, or
+  - 2. to provide information required under Article 14 paragraph 2.[^75]
 
-d.62
+<sup>2</sup>
 
-he provides an expert opinion on the extent to which foreign data protection
-legislation guarantees adequate protection.
+Private persons are liable to a fine[^76] if they wilfully:
 
-e.63 he examines safeguards and data protection rules notified to him under Article 6 paragraph 3.
-f.64 He examines the certification procedure under Article11 and may issue recommendations in accordance with Article 27 paragraph 4 or Article 29 paragraph 3.
-g.65 He carries out the tasks assigned to him under the Freedom of Information
-Act of 17 December 200466.
+- a.[^77] fail to provide information in accordance with Article 6 paragraph 3 or to declare files in accordance with Article11*a* or who in doing so wilfully provide false information; or
+- b. provide the Commissioner with false information in the course of a case investigation (Art. 29) or who refuse to cooperate.
 
-59
+###### Art. 35 Breach of professional confidentiality
 
-60
-61
-62
-63
+<sup>1</sup> Anyone who without authorisation wilfully discloses confidential, sensitive personal data or personality profiles that have come to their knowledge in the course of their professional activities where such activities require the knowledge of such data is, on complaint, liable to a fine.[^78]
 
-64
-65
-66
+<sup>2</sup> The same penalties apply to anyone who without authorisation wilfully discloses confidential, sensitive personal data or personality profiles that have come to their knowledge in the course of their activities for a person bound by professional confidentiality or in the course of training with such a person.
 
-18
+<sup>3</sup> The unauthorised disclosure of confidential, sensitive personal data or personality profiles remains an offence after termination of such professional activities or training.
 
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
-Wording of sentence according to Annex No. 26 of the Administrative Court Act of
-17 June 2005, in force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004, in force
-since 1 July 2006 (SR 152.3).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Inserted by Annex No. 4 of the Freedom of Information Act of 17 Dec. 2004
-(SR 152.3). Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan.
-2008 (AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-SR 152.3
+# Section 8 Final Provisions
 
-235.1
+###### Art. 36 Implementation
 
-Federal Act
+<sup>1</sup> The Federal Council shall issue the implementing provisions.
 
-2 He may also advise bodies of the Federal Administration even if, in accordance
+<sup>2</sup> …[^79]
 
-with Article 2 paragraph 2 letters c and d, this Act does not apply. The bodies of the
-Federal Administration may permit him to inspect their files.
-Art. 3267
+<sup>3</sup> It may provide for derogations from Articles 8 and 9 in relation to the provision of information by Swiss diplomatic and consular representations abroad.
 
-Section 6:68 Legal Protection
-Art. 33
-1 Legal protection is governed by the general provisions on the administration of
+<sup>4</sup>
 
-federal justice.
-2 If the Commissioner establishes in a case investigation under Article 27 para-
+It may also specify:
 
-graph 2 or under Article 29 paragraph 1 that the data subjects are threatened with a
-disadvantage that cannot be easily remedied, he may apply to the President of the
-division of the Federal Administrative Court responsible for data protection for
-interim measures to be taken. The procedure is governed by analogy by Articles 79–
-84 of the Federal Act of 4 December 194769 on Federal Civil Procedure.
+- a. which data files require processing regulations;
+- b. the requirements under which a federal body may arrange for the processing of personal data by a third party or for a third party;
+- c. how the means of identification of persons may be used.
 
-Section 7:
+<sup>5</sup> It may conclude international treaties on data protection provided they comply with the principles of this Act.
 
-Criminal Provisions
+<sup>6</sup> It regulates how data files must be secured where the data may constitute a danger to life and limb for the data subjects in the event of war or other crisis.
 
-Art. 34
+###### Art. 37 Implementation by the cantons
 
-Breach of obligations to provide information, to register or
-to cooperate
+<sup>1</sup> Unless there are cantonal data protection regulations that ensure an adequate level of protection, Articles 1–11*a*, 16, 17, 18–22 and 25 paragraphs 1–3 of this Act apply to the processing of personal data by cantonal bodies in the implementation of federal law.[^80]
 
-1 On complaint, private persons are liable to a fine70 if they:
+<sup>2</sup> The cantons shall appoint a controlling body to ensure compliance with data protection requirements. Articles 27, 30 and 31 are applicable in an analogous manner.
 
-a.
+###### Art. 38 Transitional provisions
 
-breach their obligations under Articles 8–10 and 14, in that they wilfully
-provide false or incomplete information; or
+<sup>1</sup> The controllers of data files must register existing data files that must be registered under Article 11 within one year of the commencement of this Act at the latest.
 
-b.
+<sup>2</sup> They must take the required measures within one year of the commencement of this Act to be able to provide the information required under Article 8.
 
-wilfully fail:
-1. to inform the data subject in accordance with Article 14 paragraph 1, or
-2. to provide information required under Article 14 paragraph 2.71
+<sup>3</sup> Federal bodies may continue to use an existing data file with sensitive personal data or with personality profiles until 31 December 2000 without fulfilling the requirements of Article 17 paragraph 2.[^81]
 
-2 Private persons are liable to a fine72 if they wilfully:
+<sup>4</sup> In matters relating to asylum and foreign nationals, the period mentioned in paragraph 3 is extended until the commencement of the totally revised Asylum Act of 26 June 1998[^82] and the amendments to the Federal Act of 26 March 1931[^83] on the Residence and Permanent Settlement of Foreign Nationals.[^84]
 
-67
-68
-69
-70
-71
+###### Art. 38a[^85] Transitional provision to the Amendment of 19 March 2010
 
-Repealed by Annex No I of the Federal Act of 30 Sept. 2011 on Research involving
-Human Beings, with effect from 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-Amended by Annex No. 26 des Administrative Court Act of 17 June 2005, in force since
-1 Jan. 2007 (SR 173.32).
-SR 273
-Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the Federal Act
-of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-Amended by No. 3 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
+The appointment of the Commissioner and the termination of his employment relationship are subject to the previous law until the end of the legislative period in which this amendment comes into force.
 
-19
+###### Art. 39 Referendum and commencement
 
-235.1
+<sup>1</sup> This Act is subject to an optional referendum.
 
-Data Protection
+<sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-a.73 fail to provide information in accordance with Article 6 paragraph 3 or to declare files in accordance with Article11a or who in doing so wilfully provide
-false information; or
-b.
+Commencement Date: 1 July 1993[^86]
 
-provide the Commissioner with false information in the course of a case investigation (Art. 29) or who refuse to cooperate.
+# Final Provision of the Amendment of 24 March 2006[^87]
 
-Art. 35
+Within a year of the commencement of this Act, the controllers of data files must take the required measures to inform data subjects in accordance with Article 4 paragraph 4 and Article 7*a*.
 
-Breach of professional confidentiality
-
-1 Anyone who without authorisation wilfully discloses confidential, sensitive person-
-
-al data or personality profiles that have come to their knowledge in the course of
-their professional activities where such activities require the knowledge of such data
-is, on complaint, liable to a fine.74
-2 The same penalties apply to anyone who without authorisation wilfully discloses
-
-confidential, sensitive personal data or personality profiles that have come to their
-knowledge in the course of their activities for a person bound by professional confidentiality or in the course of training with such a person.
-3 The unauthorised disclosure of confidential, sensitive personal data or personality
-
-profiles remains an offence after termination of such professional activities or training.
-
-Section 8:
-
-Final Provisions
-
-Art. 36
-
-Implementation
-
-1 The Federal Council shall issue the implementing provisions.
-2 …75
-3 It may provide for derogations from Articles 8 and 9 in relation to the provision of
-
-information by Swiss diplomatic and consular representations abroad.
-4 It may also specify:
-
-72
-73
-74
-75
-
-20
-
-a.
-
-which data files require processing regulations;
-
-b.
-
-the requirements under which a federal body may arrange for the processing
-of personal data by a third party or for a third party;
-
-c.
-
-how the means of identification of persons may be used.
-
-Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the Federal Act
-of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983 4991; BBl 2003 2101).
-Amended by Art. 333 of the Criminal Code (SR 311.0) in the version of the Federal Act
-of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459).
-Repealed by Art. 25 of the Archiving Act of 26 June 1998 (SR 152.1).
-
-235.1
-
-Federal Act
-
-5 It may conclude international treaties on data protection provided they comply with
-
-the principles of this Act.
-6 It regulates how data files must be secured where the data may constitute a danger
-
-to life and limb for the data subjects in the event of war or other crisis.
-Art. 37
-
-Implementation by the cantons
-
-1 Unless there are cantonal data protection regulations that ensure an adequate level
-
-of protection, Articles 1–11a, 16, 17, 18–22 and 25 paragraphs 1–3 of this Act apply
-to the processing of personal data by cantonal bodies in the implementation of federal law.76
-2 The cantons shall appoint a controlling body to ensure compliance with data pro-
-
-tection requirements. Articles 27, 30 and 31 are applicable in an analogous manner.
-Art. 38
-
-Transitional provisions
-
-1 The controllers of data files must register existing data files that must be registered
-
-under Article 11 within one year of the commencement of this Act at the latest.
-2 They must take the required measures within one year of the commencement of this
-
-Act to be able to provide the information required under Article 8.
-3 Federal bodies may continue to use an existing data file with sensitive personal data
-
-or with personality profiles until 31 December 2000 without fulfilling the requirements of Article 17 paragraph 2.77
-4 In matters relating to asylum and foreign nationals, the period mentioned in para-
-
-graph 3 is extended until the commencement of the totally revised Asylum Act78 and
-the amendments to the Federal Act of 26 March 193179 on the Residence and Permanent Settlement of Foreign Nationals.80
-Art. 38a81
-
-Transitional provision to the Amendment of 19 March 2010
-
-The appointment of the Commissioner and the termination of his employment relationship are subject to the previous law until the end of the legislative period in
-which this amendment comes into force.
-
-76
-77
-78
-79
-80
-81
-
-Amended by No. I of the Federal Act of 24 March 2006, in force since 1 Jan. 2008
-(AS 2007 4983; BBl 2003 2101).
-Amended by No. I of the des Federal Decree of 26 June 1998, in force until 31 Dec. 2000
-(AS 1998 1586; BBl 1998 1579 1583).
-SR 142.31
-SR 142.20
-Inserted by No. II of the Federal Decree of 20 June 1997, in force since 1 Jan. 1998
-(AS 1997 2372; BBl 1997 I 877). The Acts mentioned come into force on 1 Oct. 1999.
-Inserted by No. 3 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-
-21
-
-235.1
-Art. 39
-
-Data Protection
-
-Referendum and commencement
-
-1 This Act is subject to an optional referendum.
-2 The Federal Council determines the date on which this Act comes into force.
-
-Commencement Date: 1 July 199382
-
-Final Provision of the Amendment of 24 March 200683
-Within a year of the commencement of this Act, the controllers of data files must
-take the required measures to inform data subjects in accordance with Article 4
-paragraph 4 and Article 7a.
-
-82
-83
-
-22
-
-Federal Council Decree of 14 June 1993 (AS 1993 1958).
-AS 2007 4983 4991
-
-Federal Act
-
-235.1
 Annex
 
-Amendment of Federal Acts
-…84
+# Amendment of Federal Acts
 
-84
+…[^88]
 
-The amendments may be consulted under AS 1993 1945.
-
-23
-
-235.1
-
-24
-
-Data Protection
+[^1]: SR 101
+[^2]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^3]: BBl 1988 II 413
+[^4]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^5]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^6]: Repealed by No I of the FA of 24 March 2006, with effect from 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^7]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^8]: Inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^9]: Inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^10]: Second sentence inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^11]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^12]: Inserted by No I of the FA of 24 March 2006 (AS 2007 4983; BBl 2003 2101). Repealed by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^13]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^14]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^15]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^16]: Inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^17]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^18]: Inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^19]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^20]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^21]: Amended by Annex 1 No II 14 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^22]: SR 210
+[^23]: SR 272
+[^24]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^25]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^26]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^27]: Inserted by No I of the FA of 24 March 2006 (AS 2006 4873; BBl 2003 2101, 2006 3547). Amended by No I of the FA of 24 March 2006, in force since 15 Dec. 2006 (AS 2007 4983; BBl 2003 2101).
+[^28]: Repealed by No I of the FA of 24 March 2006, with effect from 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^29]: Inserted by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^30]: Inserted by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^31]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^32]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^33]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^34]: SR 152.3
+[^35]: Inserted by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963).
+[^36]: Second sentence amended by No I of the FA of 24 March 2006, with effect from 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^37]: Inserted by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963).
+[^38]: Inserted by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963).
+[^39]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^40]: SR 152.1
+[^41]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^42]: Repealed by Art. 31 of the FA of 21 March 1997 on Measures to Safeguard Internal Security, with effect from 1 July 1998 (AS 1998 1546; BBl 1994 II 1127).
+[^43]: SR 172.021
+[^44]: Repealed by Annex No 26 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^45]: Inserted by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963).
+[^46]: SR 152.3
+[^47]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^48]: SR 172.220.1
+[^49]: Amended by No II 1 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^50]: Inserted by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^51]: Amended by No II 1 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^52]: Inserted by No II 1 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^53]: Inserted by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387 3418; BBl 2009 6749). Amended by No II 1 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^54]: Term in accordance with Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963). This amendment is taken into account throughout this Act.
+[^55]: SR 172.021
+[^56]: Second sentence amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^57]: Inserted by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^58]: Amended by No I of the FA of 24 March 2006, in force since 1Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^59]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^60]: SR 172.021
+[^61]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^62]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^63]: Amended by No Annex No 26 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^64]: Amended by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004, in force since 1 July 2006 (AS 2006 2319; BBl 2003 1963).
+[^65]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^66]: Inserted by Annex No 4 of the Freedom of Information Act of 17 Dec. 2004 (AS 2006 2319; BBl 2003 1963). Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^67]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^68]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^69]: SR 152.3
+[^70]: Inserted by No II 1 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^71]: Repealed by Annex No I of the FA of 30 Sept. 2011 on Research involving Human Beings, with effect from 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^72]: Amended by Annex No 26 des Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^73]: SR 273
+[^74]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^75]: Amended by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^76]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^77]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^78]: Amended by Art. 333 of the Criminal Code in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^79]: Repealed by Art. 25 of the Archiving Act of 26 June 1998, with effect from 1 Oct. 1999 (AS 1999 2243; BBl 1997 II 941).
+[^80]: Amended by No I of the FA of 24 March 2006, in force since 1 Jan. 2008 (AS 2007 4983; BBl 2003 2101).
+[^81]: Amended by No I of the FD of 26 June 1998, in force until 31 Dec. 2000 (AS 1998 1586; BBl 1998 1579 1583).
+[^82]: SR 142.31
+[^83]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 para. 2, 1991 362 No II 11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2, 2002 685 No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655 No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197 Annex No 3 3459 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437 Annex No I]
+[^84]: Inserted by No II of the FD of 20 June 1997, in force since 1 Jan. 1998 (AS 1997 2372; BBl 1997 I 877). The Acts mentioned come into force on 1 Oct. 1999.
+[^85]: Inserted by No 3 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^86]: FCD of 14 June 1993.
+[^87]: AS 2007 4983
+[^88]: The amendments may be consulted under AS 1993 1945..
