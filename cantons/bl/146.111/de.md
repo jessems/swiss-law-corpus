@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-, Kultur- und Sportdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17969/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/17971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4192"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Bildungs-, Kultur- und
 Sportdirektion
-Vom 14. März 2018 (Stand 1. Januar 2018)
+Vom 14. März 2018 (Stand 1. März 2019)
 
 Die Vorsteherin der Bildungs-, Kultur- und Sportdirektion des Kantons BaselLandschaft,
 gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
@@ -62,9 +62,9 @@ von wiederkehrenden Ausgaben bis CHF 50‘000.
 
 GS 2018.018
 
-2
-
 146.111
+
+2
 
 § 3
 Besondere Zuständigkeiten (§ 39 Abs. 5 Vo FHG)
@@ -78,9 +78,12 @@ für die Lehrmittel die jeweils zuständige Organisationseinheit,
 c.
 für das Schul- und Büromaterial die Schul- und Büromaterialverwaltung,
 d.
-für die schulischen Aufgaben- und Leistungschecks das Amt für Volks schulen,
+für die schulischen Aufgaben- und Leistungschecks das Amt für Volksschulen,
+*
 e.
-für die Kulturvertragspauschale das Amt für Kultur.
+für die Kulturvertragspauschale das Amt für Kultur,
+f. * für die bedarfsabhängigen Leistungen der Behinderten-, Jugendhilfe und
+Sonderschulung.
 2
 Die Ausgaben gemäss Absatz 1 gelten durch die Zahlungsanweisung der finanziellen Prüferin oder des finanziellen Prüfers als bewilligt.
 § 4
@@ -91,58 +94,93 @@ Der Leiter oder die Leiterin des Stabs Informatik ist zuständig für die Bewill
 Zuständigkeiten innerhalb des Amtes für Volksschulen
 1
 Der Leiter oder die Leiterin der Abteilung Sonderpädagogik ist zuständig für
-die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 im Bereich der Speziellen Förderung und
-Sonderschulung.
+die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 für bedarfsunabhängige Leistungen im Bereich der Speziellen Förderung und Sonderschulung. *
 2
 Die Schulleitungen der Sekundarschulen sind zuständig für die Bewilligung
 von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben
 bis CHF 50‘000 in ihrem Bereich.
-§ 6
-Zuständigkeiten innerhalb der Gymnasien
-1
-Die Rektoren und die Rektorinnen der Gymnasien sind zuständig für die Be willigung von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden
-Ausgaben bis CHF 50‘000 in ihrem Bereich.
-§ 7
+§ 6*
 
-Zuständigkeiten innerhalb des Amtes für Berufsbildung und
-Berufsberatung
+…
+
+§ 6a *
+
+Zuständigkeiten innerhalb Berufsbildung, Mittelschulen und
+Hochschulen (BMH)
 1
-Der Leiter oder die Leiterin der Abteilung Ausbildungsbeiträge und Finanzen
-ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF 100‘000
-und wiederkehrenden Ausgaben bis CHF 50‘000 im Bereich der Stipendien
-und Ausbildungsbeiträge.
+Der Leiter oder die Leiterin der Hauptabteilung Berufsbildung und Berufsberatung ist zuständig für die Bewilligung von einmaligen Ausgaben bis
+CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in seinem bzw.
+ihrem Aufgabenbereich.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.018
 
-3
-
 146.111
 
-§ 8
-Zuständigkeiten innerhalb des Berufsfachschulen
-1
-Die Rektoren und die Rektorinnen der Berufsfachschulen sind zuständig für
-die Bewilligung von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in ihrem Bereich.
+3
+2
+
+In der Hauptabteilung Berufsbildung und Berufsberatung sind der Leiter oder
+die Leiterin der Abteilung Ausbildungsbeiträge zuständig für die Bewilligung
+von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben
+bis CHF 50‘000 im Bereich der Stipendien und Ausbildungsbeiträge.
+3
+In der Hauptabteilung Berufsbildung und Berufsberatung sind die Rektoren
+und die Rektorinnen der Berufsfachschulen zuständig für die Bewilligung von
+einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben bis
+CHF 50‘000 in ihrem Aufgabenbereich.
+4
+Der Leiter oder die Leiterin der Hauptabteilung Mittelschulen ist zuständig für
+die Bewilligung von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in seinem bzw. ihrem Aufgabenbereich.
+5
+In der Hauptabteilung Mittelschulen sind die Rektoren und die Rektorinnen
+der Gymnasien zuständig für die Bewilligung von einmaligen Ausgaben bis
+CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in ihrem Aufgabenbereich.
+6
+Der Leiter oder die Leiterin der Hauptabteilung Hochschulen ist zuständig für
+die Bewilligung von einmaligen Ausgaben bis CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in seinem bzw. ihrem Aufgabenbereich.
+§ 7*
+
+…
+
+§ 8*
+
+…
+
 § 9
 
 Zuständigkeiten innerhalb des Amtes für Kind, Jugend und Behindertenangebote
 1
 Der Bereichssachbearbeiter oder die Bereichssachbearbeiterin ist zuständig
-für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 im Bereich Behindertenhilfe.
+für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 für bedarfsunabhängige Leistungen der
+Behindertenhilfe. *
 2
 Der Bereichssachbearbeiter oder die Bereichssachbearbeiterin ist zuständig
-für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 im Bereich Jugendhilfe.
+für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 für bedarfsunabhängige Leistungen der Jugendhilfe. *
 3
 Der Bereichssachbearbeiter oder die Bereichssachbearbeiterin ist zuständig
-für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 im Bereich Sonderschulung.
+für die Bewilligung von einmaligen Ausgaben bis CHF 300‘000 und wiederkehrenden Ausgaben bis CHF 100‘000 für bedarfsunabhängige Leistungen der
+Sonderschulung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.018
+
+4
+
+146.111
+
 § 10
 Zuständigkeiten innerhalb des Amtes für Kultur
 1
 Die Hauptabteilungsleiterinnen oder die Hauptabteilungsleiter des Amtes für
 Kultur sind zuständig für die Bewilligung von einmaligen Ausgaben bis
 CHF 100‘000 und wiederkehrenden Ausgaben bis CHF 50‘000 in ihrem Bereich.
+2
+Die Leiterin oder der Leiter Projekt- und Produktionsförderung der Hauptabteilung kulturelles.bl ist zuständig für die Bewilligung von einmaligen Ausgaben
+bis CHF 50‘000 in ihrem bzw. seinem Bereich der Projekt- und Produktionsförderung (subsidiäre Förderkredite BL, Vermittlung und Fachausschüsse BS/
+BL). *
 § 11
 Aufbewahrung und Nachweisbarkeit
 1
@@ -150,8 +188,7 @@ Die Dienststellen sorgen für die zentrale Aufbewahrung der Aufgabenbewilligunge
 § 12
 Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG)
 1
-Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf
-dieses Reglement ergehen.
+Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
 § 13
 Publikation (§ 48 Abs. 3 Vo FHG)
 1
@@ -163,7 +200,7 @@ GS 2018.018
 
 146.111
 
-4
+5
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -186,13 +223,123 @@ Erstfassung
 
 GS 2018.018
 
+12.02.2019
+
+01.03.2019
+
+§ 3 Abs. 1, lit. e.
+
+geändert
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 3 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§6
+
+aufgehoben
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 6a
+
+eingefügt
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§7
+
+aufgehoben
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§8
+
+aufgehoben
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2019.011
+
+12.02.2019
+
+01.03.2019
+
+§ 10 Abs. 2
+
+eingefügt
+
+GS 2019.011
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.018
 
 146.111
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
@@ -214,6 +361,116 @@ Erlass
 Erstfassung
 
 GS 2018.018
+
+§ 3 Abs. 1, lit. e.
+
+12.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.011
+
+§ 3 Abs. 1, lit. f.
+
+12.02.2019
+
+01.03.2019
+
+eingefügt
+
+GS 2019.011
+
+§ 5 Abs. 1
+
+12.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.011
+
+§6
+
+12.02.2019
+
+01.03.2019
+
+aufgehoben
+
+GS 2019.011
+
+§ 6a
+
+12.02.2019
+
+01.03.2019
+
+eingefügt
+
+GS 2019.011
+
+§7
+
+12.02.2019
+
+01.03.2019
+
+aufgehoben
+
+GS 2019.011
+
+§8
+
+12.02.2019
+
+01.03.2019
+
+aufgehoben
+
+GS 2019.011
+
+§ 9 Abs. 1
+
+12.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.011
+
+§ 9 Abs. 2
+
+12.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.011
+
+§ 9 Abs. 3
+
+12.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.011
+
+§ 10 Abs. 2
+
+12.02.2019
+
+01.03.2019
+
+eingefügt
+
+GS 2019.011
 
 * Änderungstabellen am Schluss des Erlasses
 
