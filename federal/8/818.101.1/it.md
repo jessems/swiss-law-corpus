@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20160101-it-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20190301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la lotta contro le malattie trasmissibili
 dell’essere umano
 (Ordinanza sulle epidemie, OEp)
-del 29 aprile 2015 (Stato 1° gennaio 2016)
+del 29 aprile 2015 (Stato 1° marzo 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 28 settembre 20121 sulle epidemie (LEp),
@@ -668,7 +668,8 @@ Art. 28
 
 Lotta contro le malattie
 
-Provvedimenti di prevenzione nelle scuole e nelle strutture di custodia collettiva diurna
+Provvedimenti di prevenzione nelle scuole e nelle strutture di
+custodia collettiva diurna
 
 1 Le autorità scolastiche provvedono affinché al momento dell’entrata del bambino
 
@@ -751,19 +752,16 @@ piano nazionale di vaccinazione.
 
 Art. 31
 
-Provvedimenti di prevenzione nei centri di registrazione e
-di procedura della Confederazione e negli alloggi collettivi cantonali
-per richiedenti l’asilo
+Provvedimenti di prevenzione nei centri della Confederazione
+e negli alloggi collettivi cantonali per richiedenti l’asilo2
 
-1 I gerenti dei centri di registrazione e di procedura della Confederazione e degli
+1 I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per
 
-alloggi collettivi cantonali per richiedenti l’asilo devono garantire a tutte le persone
-in loro custodia l’accesso a provvedimenti di prevenzione appropriati. L’attuazione
-dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.
-2 I gerenti dei centri di registrazione e di procedura della Confederazione e degli
+richiedenti l’asilo devono garantire a tutte le persone in loro custodia l’accesso a
+provvedimenti di prevenzione appropriati. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.3
+2 I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per
 
-alloggi collettivi cantonali per richiedenti l’asilo provvedono in particolare affinché
-le persone in loro custodia:
+richiedenti l’asilo provvedono in particolare affinché le persone in loro custodia:4
 a.
 
 dopo l’entrata nell’alloggio collettivo siano informate in tempo utile, in una
@@ -787,9 +785,22 @@ capoverso 2. Con il coinvolgimento della Segreteria di Stato della migrazione
 e amministrative e verifica periodicamente l’efficacia dei provvedimenti di prevenzione.
 4 L’UFSP emana d’intesa con la SEM raccomandazioni concernenti i provvedimenti
 
-di prevenzione nei centri di registrazione e di procedura della Confederazione e
-negli alloggi collettivi cantonali per richiedenti l’asilo. Mette altresì a disposizione il
-materiale informativo necessario.
+di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per
+richiedenti l’asilo. Mette altresì a disposizione il materiale informativo necessario.5
+
+2
+3
+4
+5
+
+Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
 
 11
 
@@ -1014,14 +1025,14 @@ Requisiti per ottenere l’autorizzazione
 
 L’autorizzazione è rilasciata a chi:
 
-2
+6
 
 14
 
 a.
 
 possiede un diploma federale o estero riconosciuto di medico secondo la
-legge del 23 giugno 20062 sulle professioni mediche (LPMed); e
+legge del 23 giugno 20066 sulle professioni mediche (LPMed); e
 
 b.
 
@@ -1082,8 +1093,8 @@ Art. 46
 Portata dell’autorizzazione
 
 Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la febbre
-gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del
-23 maggio 20053 (RSI).
+gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del 23
+maggio 20057 (RSI).
 Art. 47
 
 Doveri del titolare dell’autorizzazione
@@ -1092,13 +1103,13 @@ Doveri del titolare dell’autorizzazione
 
 tenuto a:
 
-3
-4
+7
+8
 
 a.
 
 rilasciare il certificato internazionale di vaccinazione conforme al modello di
-cui all’allegato 6 RSI4, firmato e provvisto del timbro ufficiale;
+cui all’allegato 6 RSI8, firmato e provvisto del timbro ufficiale;
 
 b.
 
@@ -1160,7 +1171,7 @@ Art. 50
 Certificato di vaccinazione o di profilassi
 
 Per il certificato di vaccinazione o di profilassi occorre seguire il modello
-dell’allegato 6 RSI5.
+dell’allegato 6 RSI9.
 Art. 51
 
 Questionario sullo stato di salute
@@ -1168,7 +1179,7 @@ Questionario sullo stato di salute
 Lo stato di salute è rilevato tramite un questionario. Questo contiene le seguenti
 informazioni:
 
-5
+9
 
 16
 
@@ -1284,9 +1295,9 @@ quadro delle possibilità dell’azienda.
 
 Lotta contro le malattie
 
-2 Le risorse riportate all’allegato 1 B RSI6 devono essere approntate dagli aeroporti
-nazionali di Zurigo e Ginevra.
+2 Le risorse riportate all’allegato 1 B RSI10 devono essere approntate dagli aeroporti
 
+nazionali di Zurigo e Ginevra.
 Art. 57
 
 Rete di aeroporti
@@ -1348,7 +1359,7 @@ ferrovia, autobus, via navigabile o aerea e gli esercenti di aeroporti a distrib
 schede di contatto o questionari sullo stato di salute, ritirare i documenti compilati e
 inoltrarli a un organo designato dall’UFSP.
 
-6
+10
 
 18
 
@@ -1584,7 +1595,7 @@ Lotta contro le malattie
 
 2 Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del
 
-10 febbraio 19377 concernente il trasporto dei cadaveri è applicabile ai trasporti dei
+10 febbraio 193711 concernente il trasporto dei cadaveri è applicabile ai trasporti dei
 cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta
 nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di
 partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di
@@ -1634,7 +1645,7 @@ una descrizione del progetto da sostenere, in particolare le informazioni sullo
 scopo e sull’utilità nonché un piano di finanziamento con le indicazioni concernenti le prestazioni proprie che l’organizzazione è tenuta a fornire.
 
 3 Se necessario l’UFSP può richiedere altri documenti.
-7
+11
 
 22
 
@@ -1662,7 +1673,7 @@ Presupposti per l’esercizio delle funzioni
 Chi funge da medico cantonale secondo la legge sulle epidemie deve possedere:
 a.
 
-un diploma federale o estero riconosciuto di medico secondo la LPMed8; e
+un diploma federale o estero riconosciuto di medico secondo la LPMed12; e
 
 b.
 
@@ -1696,7 +1707,7 @@ dall’UFSP.
 
 organizzativo.
 
-8
+12
 
 RS 811.11
 
@@ -1707,8 +1718,8 @@ Art. 81
 
 Lotta contro le malattie
 
-Sostegno degli organi competenti della Confederazione
-e dei Cantoni
+Sostegno degli organi competenti della Confederazione e dei
+Cantoni
 
 L’organo di coordinamento per la legge sulle epidemie sostiene gli organi competenti della Confederazione e dei Cantoni nell’attuazione delle misure, in particolar
 modo per le situazioni particolari o straordinarie.
@@ -1950,7 +1961,7 @@ del modulo «gestione dei contatti».
 2 Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema
 
 d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35
-dell’ordinanza del 16 dicembre 20099 sui sistemi d’informazione militari.
+dell’ordinanza del 16 dicembre 200913 sui sistemi d’informazione militari.
 3 Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di
 
 dichiarazione.
@@ -1995,7 +2006,7 @@ Registrazione dei dati nel modulo «gestione dei contatti»
 informazioni epidemiologiche e i dati seguenti concernenti le persone malate, sospette malate, contagiate o sospette contagiate o che espellono agenti patogeni
 nonché le persone con cui sono venute a contatto:
 
-9
+13
 
 a.
 
@@ -2129,7 +2140,7 @@ Art. 96
 Sicurezza dei dati
 
 Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del
-14 giugno 199310 relativa alla legge federale sulla protezione dei dati.
+14 giugno 199314 relativa alla legge federale sulla protezione dei dati.
 Art. 97
 
 Verbalizzazione
@@ -2157,7 +2168,7 @@ Elaborazione a fini statistici
 
 statistici:
 
-10
+14
 
 a.
 
@@ -2293,7 +2304,7 @@ dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel tr
 internazionale di viaggiatori e della collaborazione internazionale.
 2 La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure
 
-organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI11.
+organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI15.
 Art. 104
 
 Rapporto
@@ -2337,7 +2348,7 @@ Collaborazione dell’UFSP con altre autorità
 
 1 L’UFSP collabora con le competenti autorità della Confederazione e dei Cantoni:
 
-11
+15
 
 a.
 
@@ -2368,43 +2379,43 @@ Abrogazione di altri atti normativi
 Sono abrogate le seguenti ordinanze:
 1.
 
-ordinanza del 20 novembre 200212 concernente la prevenzione della malattia
+ordinanza del 20 novembre 200216 concernente la prevenzione della malattia
 di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
 
 2.
 
-ordinanza del 27 aprile 200513 sulla pandemia d’influenza;
+ordinanza del 27 aprile 200517 sulla pandemia d’influenza;
 
 3.
 
-ordinanza del 17 giugno 197414 concernente il Servizio sanitario di confine;
+ordinanza del 17 giugno 197418 concernente il Servizio sanitario di confine;
 
 4.
 
-ordinanza del DFI del 9 dicembre 200515 concernente i provvedimenti del
+ordinanza del DFI del 9 dicembre 200519 concernente i provvedimenti del
 Servizio sanitario di confine;
 
 5.
 
-ordinanza del DFI del 15 dicembre 200316 per impedire l’introduzione di
+ordinanza del DFI del 15 dicembre 200320 per impedire l’introduzione di
 malattie infettive emergenti;
 
 6.
 
-ordinanza del 22 dicembre 197617 sulle vaccinazioni gratuite;
+ordinanza del 22 dicembre 197621 sulle vaccinazioni gratuite;
 
 7.
 
-ordinanza del 13 gennaio 199918 sulla dichiarazione;
+ordinanza del 13 gennaio 199922 sulla dichiarazione;
 
 8.
 
-ordinanza del 2 dicembre 198519 concernente l’assegnazione di sussidi per la
+ordinanza del 2 dicembre 198523 concernente l’assegnazione di sussidi per la
 lotta contro le malattie;
 
 9.
 
-ordinanza del 17 giugno 197420 concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri
+ordinanza del 17 giugno 197424 concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri
 in provenienza dall’estero e a destinazione di quest’ultimo.
 
 Art. 108
@@ -2419,15 +2430,15 @@ rimangono autorizzati a esercitare tale mandato.
 gono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore
 della presente ordinanza.
 
-12
-13
-14
-15
 16
 17
 18
 19
 20
+21
+22
+23
+24
 
 32
 
