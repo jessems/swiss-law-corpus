@@ -3,509 +3,280 @@ jurisdiction: "NW"
 number: "717.1"
 title: "Gesetz über Lebensmittel und das Veterinärwesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/64504/de"
+version: "2019-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/717.1/versions/939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12365"
-format: "pdf"
+format: "lexwork"
 ---
 
 717.1
-Gesetz
-über Lebensmittel und das Veterinärwesen
+
+Gesetz<br>über Lebensmittel und das Veterinärwesen
+
 (Lebensmittel- und Veterinärgesetz, LVG)
-vom 19. Oktober 20111
 
-De r Landrat vo n Nid wa ld en,
-gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
-Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und
-Gebrauchsgegenstände (Lebensmittelgesetz, LMG)2, des Tierseuchengesetzes vom 1. Juli 1966 (TSG)3 und des Tierschutzgesetzes vom 16.
-Dezember 2005 (TSchG)4,
-b e sch li e s st:
+vom 19.10.2011 (Stand 01.03.2019)
 
-I.
+Der Landrat von Nidwalden,
 
-ALLGEMEINE BESTIMMUNGEN
+gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)[^1], des Tierseuchengesetzes vom 1. Juli 1966 (TSG)[^2] und des Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)[^3], \*
 
-Art. 1
+beschliesst:
 
-Gegenstand
+# 1 Allgemeine Bestimmungen
 
-Dieses Gesetz regelt den Vollzug des Lebensmittelgesetzes2, des Tierseuchengesetzes3 und des Tierschutzgesetzes4, soweit dieser nicht
-durch das Konkordat betreffend das Laboratorium der Urkantone5 oder
-das Hundegesetz6 geregelt ist.
-Art. 2
+###### Art. 1 Gegenstand
 
-Organisation, Zusammenarbeit
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Lebensmittelgesetzes[^4], des Tierseuchengesetzes[^5] und des Tierschutzgesetzes[^6], soweit dieser nicht durch das Konkordat betreffend das Laboratorium der Urkantone[^7] oder das Hundegesetz[^8] geregelt ist.
 
-Der Regierungsrat regelt die Organisation und die Zuständigkeiten in
-der Vollzugsverordnung.
-1
+###### Art. 2 Organisation, Zusammenarbeit
 
-Der Regierungsrat pflegt die Zusammenarbeit mit anderen Kantonen
-und kann mit ihnen, den Gemeinden sowie Dritten Vereinbarungen zur
-Erfüllung der kantonalen Aufgaben abschliessen.
-2
+<sup>1</sup> Der Regierungsrat regelt die Organisation und die Zuständigkeiten in der Vollzugsverordnung.
 
-Stand: 1. Januar 2012
+<sup>2</sup> Der Regierungsrat pflegt die Zusammenarbeit mit anderen Kantonen und kann mit ihnen, den Gemeinden sowie Dritten Vereinbarungen zur Erfüllung der kantonalen Aufgaben abschliessen.
 
-1
+# 2 Lebensmittelsicherheit
 
-717.1
-II.
-Art. 3
+###### Art. 3 Notschlachtungen
 
-Lebensmittel- und Veterinärgesetz, LVG
+<sup>1</sup> Der Kanton stellt den Betrieb einer Notschlachtanlage mit Kühlräumen sicher.
 
-LEBENSMITTELSICHERHEIT
-Notschlachtungen
+<sup>2</sup> Schlachtungen von krankem Vieh sind in der Notschlachtanlage durchzuführen.
 
-Der Kanton stellt den Betrieb einer Notschlachtanlage mit Kühlräumen sicher.
-1
+<sup>3</sup> Der Regierungsrat regelt die Organisation, die Benützung sowie die Gebühren der Notschlachtanlage.
 
-Schlachtungen von krankem Vieh sind in der Notschlachtanlage
-durchzuführen.
-2
+# 3 Tierseuchen
 
-Der Regierungsrat regelt die Organisation, die Benützung sowie die
-Gebühren der Notschlachtanlage.
-3
+## 3.1 Tierseuchenbekämpfung
 
-III.
+###### Art. 4 Kanton
 
-TIERSEUCHEN
+<sup>1</sup> Die Tierseuchenbekämpfung erfolgt unter der Leitung der Kantonstierärztin oder des Kantonstierarztes durch die kantonalen oder interkantonalen seuchenpolizeilichen Organe.
 
-A.
+###### Art. 5 Gemeinden
 
-Tierseuchenbekämpfung
+<sup>1</sup> Die Gemeinden unterstützen die seuchenpolizeilichen Organe bei der Durchführung ihrer Aufgaben und haben hierzu eine geeignete Organisation vorzusehen.
 
-Art. 4
+<sup>2</sup> Namentlich haben sie auf Anordnung der Kantonstierärztin oder des Kantonstierarztes auf ihrem Gemeindegebiet:
 
-Kanton
+- 1. Anordnungen der Kantonstierärztin oder des Kantonstierarztes bekannt zu machen;
+- 2. die Einhaltung von Sperrmassnahmen zu überwachen;
+- 3. bei der Reinigung und Desinfektion mitzuwirken sowie im Rahmen ihrer Möglichkeiten das erforderliche Material und Hilfspersonal zur Verfügung zu stellen.
 
-Die Tierseuchenbekämpfung erfolgt unter der Leitung der Kantonstierärztin oder des Kantonstierarztes durch die kantonalen oder interkantonalen seuchenpolizeilichen Organe.
-Art. 5
+<sup>3</sup> Die Gemeinden haben für eine angemessene Aus- und Weiterbildung ihrer seuchenpolizeilichen Organe zu sorgen. Die Kantonstierärztin oder der Kantonstierarzt kann Aus- und Weiterbildungskurse für obligatorisch erklären.
 
-Gemeinden
+###### Art. 6 Bereitschaftsdienst
 
-Die Gemeinden unterstützen die seuchenpolizeilichen Organe bei der
-Durchführung ihrer Aufgaben und haben hierzu eine geeignete Organisation vorzusehen.
-1
+<sup>1</sup> Die nichtamtlichen Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung im Kanton Nidwalden sind verpflichtet, bei Seuchengefahr oder beim Ausbruch von Tierseuchen sich im ganzen Konkordatsgebiet des Laboratoriums der Urkantone auch ausserhalb der ordentlichen Bürozeiten zur Seuchenbekämpfung zur Verfügung zu halten.
 
-Namentlich haben sie auf Anordnung der Kantonstierärztin oder des
-Kantonstierarztes auf ihrem Gemeindegebiet:
-1. Anordnungen der Kantonstierärztin oder des Kantonstierarztes
-bekannt zu machen;
-2. die Einhaltung von Sperrmassnahmen zu überwachen;
-3. bei der Reinigung und Desinfektion mitzuwirken sowie im Rahmen
-ihrer Möglichkeiten das erforderliche Material und Hilfspersonal zur
-Verfügung zu stellen.
-2
+###### Art. 7 Prämien für die Beseitigung von Wild
 
-Die Gemeinden haben für eine angemessene Aus- und Weiterbildung ihrer seuchenpolizeilichen Organe zu sorgen. Die Kantonstierärztin oder der Kantonstierarzt kann Aus- und Weiterbildungskurse für obligatorisch erklären.
-3
+<sup>1</sup> Der Kanton richtet Prämien aus für die behördlich angeordnete Beseitigung von Wild.
 
-2
+## 3.2 Tierverkehr und Tiergesundheitsdienste
 
-Lebensmittel- und Veterinärgesetz, LVG
+###### Art. 8 Viehmärkte und Ausstellungen
 
-Art. 6
+<sup>1</sup> Bei akuter Tierseuchengefahr oder der Gefahr der Verschleppung ansteckender Krankheiten kann die Kantonstierärztin oder der Kantonstierarzt für die Durchführung von Viehmärkten und Viehausstellungen im Rahmen des Bundesrechts besondere Massnahmen anordnen oder solche Veranstaltungen untersagen.
 
-717.1
+###### Art. 9 Tiergesundheitsdienste
 
-Bereitschaftsdienst
+<sup>1</sup> Der Kanton fördert Tiergesundheitsdienste im Rahmen des Leistungsauftrages an das Laboratorium der Urkantone.
 
-Die nichtamtlichen Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung im Kanton Nidwalden sind verpflichtet, bei Seuchengefahr oder
-beim Ausbruch von Tierseuchen sich im ganzen Konkordatsgebiet des
-Laboratoriums der Urkantone auch ausserhalb der ordentlichen Bürozeiten zur Seuchenbekämpfung zur Verfügung zu halten.
-Art. 7
+<sup>2</sup> Beiträge an Tiergesundheitsdienste werden im Rahmen des Globalbudgets des Laboratoriums der Urkantone entrichtet.
 
-Prämien für die Beseitigung von Wild
+## 3.3 Entschädigung für Tierverluste
 
-Der Kanton richtet Prämien aus für die behördlich angeordnete Beseitigung von Wild.
-B.
+###### Art. 10 Grundsatz
 
-Tierverkehr und Tiergesundheitsdienste
+<sup>1</sup> Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen werden nach der Bundesgesetzgebung und den nachfolgenden Bestimmungen geleistet.
 
-Art. 8
+<sup>2</sup> Der Regierungsrat kann weitere Entschädigungsfälle sowie Beiträge an die Bekämpfungsmassnahmen vorsehen.
 
-Viehmärkte und Ausstellungen
+###### Art. 11 Schätzung der Tiere
 
-Bei akuter Tierseuchengefahr oder der Gefahr der Verschleppung ansteckender Krankheiten kann die Kantonstierärztin oder der Kantonstierarzt für die Durchführung von Viehmärkten und Viehausstellungen im Rahmen des Bundesrechts besondere Massnahmen anordnen
-oder solche Veranstaltungen untersagen.
-Art. 9
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt schätzt die Tiere und legt den Schätzwert sowie die Entschädigung fest.
 
-Tiergesundheitsdienste
+<sup>2</sup> Dazu können Schätzungsexpertinnen oder Schätzungsexperten und für Spezialfälle Fachexpertinnen oder Fachexperten beigezogen werden.
 
-Der Kanton fördert Tiergesundheitsdienste im Rahmen des Leistungsauftrages an das Laboratorium der Urkantone.
-1
+###### Art. 12 Höhe der Entschädigung
 
-Beiträge an Tiergesundheitsdienste werden im Rahmen des Globalbudgets des Laboratoriums der Urkantone entrichtet.
-2
+<sup>1</sup> Die Entschädigungen betragen bei auszurottenden Seuchen und bei zu bekämpfenden Seuchen 90 Prozent des Schätzwertes.
 
-C.
+<sup>2</sup> Der Verwertungserlös ist an die Entschädigung anzurechnen.
 
-Entschädigung für Tierverluste
+###### Art. 13 Ausschluss oder Herabsetzung der Entschädigung
 
-Art. 10
+<sup>1</sup> Die Ausschluss- und Herabsetzungsgründe richten sich nach der Bundesgesetzgebung.
 
-Grundsatz
+<sup>2</sup> Ausserdem wird die Entschädigung verweigert oder herabgesetzt, wenn:
 
-Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen
-werden nach der Bundesgesetzgebung und den nachfolgenden Bestimmungen geleistet.
-1
+- 1. den kranken Tieren nicht die nötige Behandlung und Pflege zuteil wurde, insbesondere wenn keine Tierärztin oder kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
+- 2. der Verwertungsertrag durch fahrlässiges Verhalten der Tierhalterin oder des Tierhalters beeinträchtigt wurde;
+- 3. bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung der Diagnose, wie tierärztlicher Befunde, Sektionsberichte, Laborbefunde oder für die Schätzung nötigen Unterlagen, insbesondere bezüglich Abstammung, Trächtigkeit, Milch- oder Mastleistung, nicht oder nur teilweise vorliegen.
 
-Der Regierungsrat kann weitere Entschädigungsfälle sowie Beiträge
-an die Bekämpfungsmassnahmen vorsehen.
-2
+<sup>3</sup> Zu Unrecht entrichtete Entschädigungen sind mit Verfügung zurückzufordern.
 
-Stand: 1. Januar 2012
+## 3.4 Entsorgung tierischer Nebenprodukte
 
-3
+###### Art. 14 Zentrale Sammelstelle
 
-717.1
-Art. 11
+<sup>1</sup> Der Kanton errichtet und betreibt eine zentrale Sammelstelle für das Sammeln, Zwischenlagern und den Transport von tierischen Nebenprodukten, für deren Entsorgung er verantwortlich ist.
 
-Lebensmittel- und Veterinärgesetz, LVG
+<sup>2</sup> Tierische Nebenprodukte, die nicht direkt dem Entsorgungsbetrieb übergeben werden müssen, sind in die zentrale Sammelstelle zu bringen.
 
-Schätzung der Tiere
+###### Art. 15 Entsorgungsbetrieb
 
-Die Kantonstierärztin oder der Kantonstierarzt schätzt die Tiere und
-legt den Schätzwert sowie die Entschädigung fest.
-1
+<sup>1</sup> Der Regierungsrat schliesst mit einem Entsorgungsbetrieb für tierische Nebenprodukte einen für das ganze Kantonsgebiet verbindlichen Vertrag ab.
 
-Dazu können Schätzungsexpertinnen oder Schätzungsexperten und
-für Spezialfälle Fachexpertinnen oder Fachexperten beigezogen werden.
-2
+<sup>2</sup> Inhaberinnen und Inhaber von tierischen Nebenprodukten haben Tierkörper von Grossvieh und grosse Mengen Tierkörper von Kleinvieh sowie Schlacht- und Metzgereiabfälle aus der gewerbsmässigen Schlachtung von Tieren oder Verarbeitung von Fleisch dem Sammeldienst des vertraglich verpflichteten Entsorgungsbetriebs zur direkten Abholung zu melden und deren Sammeldienst zu übergeben.
 
-Art. 12
+###### Art. 16 Plätze zum Vergraben von Tierkörpern
 
-Höhe der Entschädigung
+<sup>1</sup> Die Gemeinden sorgen für geeignete Plätze für das Vergraben von Tierkörpern (Wasenplätze). Sie können gemeinsame Wasenplätze bezeichnen.
 
-Die Entschädigungen betragen bei auszurottenden Seuchen und bei
-zu bekämpfenden Seuchen 90 Prozent des Schätzwertes.
-1
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt genehmigt nach Rücksprache mit den zuständigen Umweltbehörden die Wasenplätze.
 
-2
+# 4 Tierschutz
 
-Der Verwertungserlös ist an die Entschädigung anzurechnen.
+###### Art. 17 Meldepflicht bei Widerhandlungen
 
-Art. 13
+<sup>1</sup> Polizeiorgane sowie Vollzugsorgane nach diesem Gesetz und der darauf gestützten Vollzugsverordnung oder dem Gesetz über das Halten von Hunden (Hundegesetz)[^9] haben der Kantonstierärztin oder dem Kantonstierarzt Widerhandlungen gegen die Tierschutzgesetzgebung, die ihnen in ihrer amtlichen Tätigkeit bekannt werden, unverzüglich zu melden.
 
-Ausschluss oder Herabsetzung der Entschädigung
+<sup>2</sup> Personen, die einen melde- oder bewilligungspflichtigen Beruf der Tiergesundheitspflege oder ‑fortpflanzung ausüben, haben der Kantonstierärztin oder dem Kantonstierarzt Widerhandlungen gegen die Tierschutzgesetzgebung, die ihnen in ihrer beruflichen Tätigkeit bekannt werden, unverzüglich zu melden.
 
-Die Ausschluss- und Herabsetzungsgründe richten sich nach der
-Bundesgesetzgebung.
-1
+# 5 Finanzierung
 
-Ausserdem wird die Entschädigung verweigert oder herabgesetzt,
-wenn:
-1. den kranken Tieren nicht die nötige Behandlung und Pflege zuteil
-wurde, insbesondere wenn keine Tierärztin oder kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
-2. der Verwertungsertrag durch fahrlässiges Verhalten der Tierhalterin
-oder des Tierhalters beeinträchtigt wurde;
-3. bei umgestandenen oder geschlachteten Tieren Unterlagen zur
-Sicherung der Diagnose, wie tierärztlicher Befunde, Sektionsberichte, Laborbefunde oder für die Schätzung nötigen Unterlagen,
-insbesondere bezüglich Abstammung, Trächtigkeit, Milch- oder
-Mastleistung, nicht oder nur teilweise vorliegen.
-2
+###### Art. 18 Tierseuchenbekämpfung 1. Kanton
 
-Zu Unrecht entrichtete Entschädigungen sind mit Verfügung zurückzufordern.
-3
+<sup>1</sup> Der Kanton trägt unter Vorbehalt der Bundesgesetzgebung und den nachfolgenden Bestimmungen die Kosten der Tierseuchenbekämpfung.
 
-D.
+<sup>2</sup> Der Regierungsrat bestimmt, in welchen Fällen und zu welchem Anteil die Kosten der Tierseuchenbekämpfung der Tierhalterin oder dem Tierhalter übertragen werden.
 
-Entsorgung tierischer Nebenprodukte
+<sup>3</sup> Der Kanton trägt die Entschädigungen für Tierverluste.
 
-Art. 14
+<sup>4</sup> Er leistet keine Entschädigungen für Produktionsausfall sowie für Material- und Futterverluste infolge seuchenpolizeilicher Massnahmen.
 
-Zentrale Sammelstelle
+###### Art. 19 2. Gemeinden
 
-Der Kanton errichtet und betreibt eine zentrale Sammelstelle für das
-Sammeln, Zwischenlagern und den Transport von tierischen Nebenprodukten, für deren Entsorgung er verantwortlich ist.
-1
+<sup>1</sup> Die Gemeinden tragen:
 
-4
+- 1. die Kosten in Zusammenhang mit den von ihnen zu erfüllenden Aufgaben oder zu erbringenden Leistungen gemäss diesem Gesetz;
+- 2. die Entschädigung ihrer seuchenpolizeilichen Organe für den Besuch von obligatorischen Ausbildungs- und Weiterbildungskursen.
 
-Lebensmittel- und Veterinärgesetz, LVG
+###### Art. 20 Entsorgung tierischer Nebenprodukte
 
-717.1
+<sup>1</sup> Inhaberinnen und Inhaber tierischer Nebenprodukte, welche diese direkt dem Entsorgungsbetrieb übergeben müssen, haben die Kosten der Entsorgung einschliesslich jener für die Transport- und Konfiskatbehälter selber zu tragen. Betriebe mit kleinen Mengen tierischer Nebenprodukte können diese gegen Entschädigung über die zentrale Sammelstelle entsorgen.
 
-Tierische Nebenprodukte, die nicht direkt dem Entsorgungsbetrieb
-übergeben werden müssen, sind in die zentrale Sammelstelle zu bringen.
-2
+<sup>2</sup> Der Kanton trägt die Kosten für die zentrale Sammelstelle sowie die Entsorgung der tierischen Nebenprodukte ab der zentralen Sammelstelle einschliesslich der Vorhaltekapazität für die Entsorgung in Seuchen- und Katastrophenfällen.
 
-Art. 15
+###### Art. 21 Notschlachtanlage
 
-Entsorgungsbetrieb
+<sup>1</sup> Der Kanton trägt die Kosten für den Bau und den Betrieb der Notschlachtanlage.
 
-Der Regierungsrat schliesst mit einem Entsorgungsbetrieb für tierische Nebenprodukte einen für das ganze Kantonsgebiet verbindlichen
-Vertrag ab.
-1
+<sup>2</sup> Die Tierhalterin oder der Tierhalter trägt die Kosten für die Notschlachtung.
 
-Inhaberinnen und Inhaber von tierischen Nebenprodukten haben
-Tierkörper von Grossvieh und grosse Mengen Tierkörper von Kleinvieh
-sowie Schlacht- und Metzgereiabfälle aus der gewerbsmässigen
-Schlachtung von Tieren oder Verarbeitung von Fleisch dem Sammeldienst des vertraglich verpflichteten Entsorgungsbetriebs zur direkten
-Abholung zu melden und deren Sammeldienst zu übergeben.
-2
+###### Art. 22 Findeltiere
 
-Art. 16
+<sup>1</sup> Der Kanton trägt die Kosten für die Unterbringung von Findeltieren, sofern diese einem Tierheim im Sinne der Bestimmungen von Art. 722 Abs. 1<sup>ter</sup> ZGB[^10] anvertraut werden. Vorbehalten bleiben die Bestimmungen der Hundegesetzgebung[^11].
 
-Plätze zum Vergraben von Tierkörpern
+###### Art. 23 Gebühren
 
-Die Gemeinden sorgen für geeignete Plätze für das Vergraben von
-Tierkörpern (Wasenplätze). Sie können gemeinsame Wasenplätze bezeichnen.
-1
+<sup>1</sup> Die Gebühren werden gemäss der Gebührenordnung des Laboratoriums der Urkantone[^12] erhoben, soweit diese anwendbar ist. Für die Schlachttier- und Fleischuntersuchung werden die Gebühren den Schlachtbetrieben in Rechnung gestellt.
 
-Die Kantonstierärztin oder der Kantonstierarzt genehmigt nach Rücksprache mit den zuständigen Umweltbehörden die Wasenplätze.
-2
+<sup>2</sup> Im Übrigen werden Gebühren nach der Gebührengesetzgebung[^13] erhoben.
 
-IV.
+# 6 Rechtsschutz
 
-TIERSCHUTZ
+###### Art. 24 \* Lebensmittelgesetzgebung
 
-Art. 17
+<sup>1</sup> Das Einsprache- und das Beschwerdeverfahren gegen Verfügungen kantonaler Behörden richten sich nach Art. 67 und Art. 69–71 LMG[^14].
 
-Meldepflicht bei Widerhandlungen
+<sup>2</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^15].
 
-Polizeiorgane sowie Vollzugsorgane nach diesem Gesetz und der
-darauf gestützten Vollzugsverordnung oder dem Gesetz über das Halten von Hunden (Hundegesetz)6 haben der Kantonstierärztin oder dem
-Kantonstierarzt Widerhandlungen gegen die Tierschutzgesetzgebung,
-die ihnen in ihrer amtlichen Tätigkeit bekannt werden, unverzüglich zu
-melden.
-1
+###### Art. 25 Veterinärwesen
 
-Personen, die einen melde- oder bewilligungspflichtigen Beruf der
-Tiergesundheitspflege oder -fortpflanzung ausüben, haben der Kantonstierärztin oder dem Kantonstierarzt Widerhandlungen gegen die
-Tierschutzgesetzgebung, die ihnen in ihrer beruflichen Tätigkeit bekannt
-werden, unverzüglich zu melden.
-2
+<sup>1</sup> Der Rechtsschutz im Veterinärwesen richtet sich nach dem Konkordat betreffend das Laboratorium der Urkantone[^16].
 
-Stand: 1. Januar 2012
+###### Art. 26 Mitteilung von Strafentscheiden
 
-5
+<sup>1</sup> Strafentscheide, die Widerhandlungen gegen die Lebensmittel-, Tierseuchen- oder Tierschutzgesetzgebung betreffen, sind dem Laboratorium der Urkantone mitzuteilen.
 
-717.1
-V.
+# 7 Übergangs- und Schlussbestimmungen
 
-Lebensmittel- und Veterinärgesetz, LVG
+###### Art. 27 Vollzug
 
-FINANZIERUNG
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Art. 18
+###### Art. 28 Übergangsbestimmung
 
-Tierseuchenbekämpfung
-1. Kanton
+<sup>1</sup> Die Tierseuchenkasse gemäss Art. 10–14 des Gesetzes vom 27. April 1969 über das Veterinärwesen[^17] wird aufgehoben.
 
-Der Kanton trägt unter Vorbehalt der Bundesgesetzgebung und den
-nachfolgenden Bestimmungen die Kosten der Tierseuchenbekämpfung.
-1
+<sup>2</sup> Die beim Inkrafttreten dieses Gesetzes vorhandenen Mittel der Tierseuchenkasse werden der Staatskasse überwiesen.
 
-Der Regierungsrat bestimmt, in welchen Fällen und zu welchem Anteil die Kosten der Tierseuchenbekämpfung der Tierhalterin oder dem
-Tierhalter übertragen werden.
-2
+###### Art. 29 Änderung bisherigen Rechts 1. Hundegesetz
 
-3
+<sup>1</sup> Das Gesetz vom 4. Februar 2004 über das Halten von Hunden (Hundegesetz)[^18] wird wie folgt geändert: …
 
-Der Kanton trägt die Entschädigungen für Tierverluste.
+###### Art. 30 2. Gesetz über die Viehversicherung
 
-Er leistet keine Entschädigungen für Produktionsausfall sowie für Material- und Futterverluste infolge seuchenpolizeilicher Massnahmen.
-4
+<sup>1</sup> Das Gesetz vom 28. April 1974 über die Viehversicherung[^19] wird wie folgt geändert: …
 
-Art. 19
+###### Art. 31 Aufhebung bisherigen Rechts
 
-2. Gemeinden
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Die Gemeinden tragen:
-1. die Kosten in Zusammenhang mit den von ihnen zu erfüllenden
-Aufgaben oder zu erbringenden Leistungen gemäss diesem Gesetz;
-2. die Entschädigung ihrer seuchenpolizeilichen Organe für den Besuch von obligatorischen Ausbildungs- und Weiterbildungskursen.
-Art. 20
+- 1. Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)[^20];
+- 2. Gesetz vom 27. April 1969 über das Veterinärwesen[^21];
+- 3. Vollzugsverordnung vom 3. Dezember 1982 zum Gesetz über das Veterinärwesen (Kantonale Tierseuchenverordnung)[^22];
+- 4. Einführungsverordnung vom 15. April 1986 zur Bundesgesetzgebung über den Tierschutz (Tierschutzverordnung)[^23];
+- 5. Verordnung vom 6. Dezember 1995 zum Gesetz über die Viehversicherung (Viehversicherungsverordnung)[^24].
 
-Entsorgung tierischer Nebenprodukte
+###### Art. 32 Inkrafttreten
 
-Inhaberinnen und Inhaber tierischer Nebenprodukte, welche diese
-direkt dem Entsorgungsbetrieb übergeben müssen, haben die Kosten
-der Entsorgung einschliesslich jener für die Transport- und Konfiskatbehälter selber zu tragen. Betriebe mit kleinen Mengen tierischer Nebenprodukte können diese gegen Entschädigung über die zentrale Sammelstelle entsorgen.
-1
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Der Kanton trägt die Kosten für die zentrale Sammelstelle sowie die
-Entsorgung der tierischen Nebenprodukte ab der zentralen Sammelstelle einschliesslich der Vorhaltekapazität für die Entsorgung in Seuchen- und Katastrophenfällen.
-2
+<sup>2</sup> Es tritt am 1. Januar 2012 in Kraft.
 
-Art. 21
+A 2011, 1377; A 2012, 100
 
-Notschlachtanlage
+# Änderungstabelle - Nach Beschluss
 
-Der Kanton trägt die Kosten für den Bau und den Betrieb der Notschlachtanlage.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.10.2011 | 01.01.2012 | Erlass | Erstfassung | A 2011, 1377; A 2012, 100 |
+| 21.11.2018 | 01.03.2019 | Ingress | geändert | A 2018, 2011; 2019, 339 |
+| 21.11.2018 | 01.03.2019 | Art. 24 | totalrevidiert | A 2018, 2011; 2019, 339 |
 
-6
+# Änderungstabelle - Nach Artikel
 
-Lebensmittel- und Veterinärgesetz, LVG
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.2011 | 01.01.2012 | Erstfassung | A 2011, 1377; A 2012, 100 |
+| Ingress | 21.11.2018 | 01.03.2019 | geändert | A 2018, 2011; 2019, 339 |
+| Art. 24 | 21.11.2018 | 01.03.2019 | totalrevidiert | A 2018, 2011; 2019, 339 |
 
-717.1
-
-Die Tierhalterin oder der Tierhalter trägt die Kosten für die Notschlachtung.
-2
-
-Art. 22
-
-Findeltiere
-
-Der Kanton trägt die Kosten für die Unterbringung von Findeltieren,
-sofern diese einem Tierheim im Sinne der Bestimmungen von Art. 722
-Abs. 1ter ZGB7 anvertraut werden. Vorbehalten bleiben die Bestimmungen der Hundegesetzgebung6.
-Art. 23
-
-Gebühren
-
-Die Gebühren werden gemäss der Gebührenordnung des Laboratoriums der Urkantone8 erhoben, soweit diese anwendbar ist. Für die
-Schlachttier- und Fleischuntersuchung werden die Gebühren den
-Schlachtbetrieben in Rechnung gestellt.
-1
-
-Im Übrigen werden Gebühren nach der Gebührengesetzgebung9 erhoben.
-2
-
-VI.
-
-RECHTSSCHUTZ
-
-Art. 24
-
-Lebensmittelgesetzgebung
-
-Gegen Verfügungen der Vollzugs- und Kontrollorgane kann binnen
-5 Tagen nach erfolgter Zustellung bei der Kantonschemikerin oder dem
-Kantonschemiker beziehungsweise bei der Kantonstierärztin oder dem
-Kantonstierarzt Einsprache erhoben werden.
-1
-
-Gegen einen Einspracheentscheid kann binnen 10 Tagen nach erfolgter Zustellung beim Regierungsrat Beschwerde erhoben werden. Im
-Bereich der Schlachttier- und Fleischuntersuchung beträgt die Beschwerdefrist 5 Tage.
-2
-
-Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-3
-
-Art. 25
-
-Veterinärwesen
-
-Der Rechtsschutz im Veterinärwesen richtet sich nach dem Konkordat
-betreffend das Laboratorium der Urkantone5.
-
-Stand: 1. Januar 2012
-
-7
-
-717.1
-Art. 26
-
-Lebensmittel- und Veterinärgesetz, LVG
-
-Mitteilung von Strafentscheiden
-
-Strafentscheide, die Widerhandlungen gegen die Lebensmittel-, Tierseuchen- oder Tierschutzgesetzgebung betreffen, sind dem Laboratorium der Urkantone mitzuteilen.
-
-VII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 27
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 28
-
-Übergangsbestimmung
-
-Die Tierseuchenkasse gemäss Art. 10-14 des Gesetzes vom 27. April 1969 über das Veterinärwesen10 wird aufgehoben.
-1
-
-Die beim Inkrafttreten dieses Gesetzes vorhandenen Mittel der Tierseuchenkasse werden der Staatskasse überwiesen.
-2
-
-Art. 29
-
-Änderung bisherigen Rechts
-1. Hundegesetz
-
-Das Gesetz vom 4. Februar 2004 über das Halten von Hunden (Hundegesetz)6 wird wie folgt geändert: …
-Art. 30
-
-2. Gesetz über die Viehversicherung
-
-Das Gesetz vom 28. April 1974 über die Viehversicherung11 wird wie
-folgt geändert: …
-Art. 31
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)12;
-2. Gesetz vom 27. April 1969 über das Veterinärwesen10;
-3. Vollzugsverordnung vom 3. Dezember 1982 zum Gesetz über das
-Veterinärwesen (Kantonale Tierseuchenverordnung)13;
-4. Einführungsverordnung vom 15. April 1986 zur Bundesgesetzgebung über den Tierschutz (Tierschutzverordnung)14;
-
-8
-
-Lebensmittel- und Veterinärgesetz, LVG
-
-5.
-
-717.1
-
-Verordnung vom 6. Dezember 1995 zum Gesetz über die Viehversicherung (Viehversicherungsverordnung)15.
-
-Art. 32
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Es tritt am 1. Januar 2012 in Kraft.
-
-____________________
-1
-
-A 2011, 1377; A 2012, 100; in Kraft seit 1. Januar 2012
-SR 817.0
-3
-SR 916.40
-4
-SR 455
-5
-NG 717.3
-6
-NG 826.3
-7
-SR 210
-8
-NG 717.311, NG 717.313
-9
-NG 265.1; NG 265.11
-10
-A 1969, 507 (NG 826.1)
-11
-NG 826.2
-12
-A 1996, 2395 (NG 717.1)
-13
-A 1982, 1819 (NG 826.11)
-14
-A 1986, 660 (NG 333.1)
-15
-A 1995, 2091 (NG 826.21)
-2
-
-Stand: 1. Januar 2012
-
-9
+[^1]: SR 817.0
+[^2]: SR 916.40
+[^3]: SR 455
+[^4]: SR 817.0
+[^5]: SR 916.40
+[^6]: SR 455
+[^7]: NG 717.3
+[^8]: NG 826.3
+[^9]: NG 826.3
+[^10]: SR 210
+[^11]: NG 826.3
+[^12]: NG 717.311, NG 717.313
+[^13]: NG 265.5; NG 265.51
+[^14]: SR 817.0
+[^15]: NG 265.1
+[^16]: NG 717.3
+[^17]: A 1969, 507 (NG 826.1)
+[^18]: NG 826.3
+[^19]: NG 826.2
+[^20]: A 1996, 2395 (NG 717.1)
+[^21]: A 1969, 507 (NG 826.1)
+[^22]: A 1982, 1819 (NG 826.11)
+[^23]: A 1986, 660 (NG 333.1)
+[^24]: A 1995, 2091 (NG 826.21)
