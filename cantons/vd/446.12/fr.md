@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "446.12"
 title: "LOI sur le patrimoine mobilier et immatériel"
 lang: "fr"
-version: "2015-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/15b55702-e6e3-4be2-81f8-f6263267b820/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c7acc704-0572-4eb3-9308-a1111bf1c7f7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24334"
 format: "portal-html"
 ---
@@ -73,7 +73,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 ###### Art. 6 Autorité cantonale compétente
 
-<sup>1</sup> Le département en charge de la culture (ci-après : le département) exerce les attributions de l'Etat prévues par la présente loi, sauf disposition contraire de la loi ou du règlement.
+<sup>1</sup> Le département en charge de la culture (ci-après : le département) exerce les attributions de l'Etat prévues par la présente loi, sauf disposition contraire de la loi ou du règlement[^3].
 
 <sup>2</sup> Il s'appuie sur une Commission du patrimoine mobilier et immatériel.
 
@@ -93,7 +93,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 <sup>4</sup> Un représentant du département en charge du patrimoine culturel immobilier participe aux travaux lorsque ceux-ci portent sur un bien culturel mobilier ou un élément du patrimoine immatériel lié à un élément du patrimoine culturel immobilier.
 
-<sup>5</sup> Un règlement fixe la procédure de nomination des membres de la commission et ses règles de fonctionnement.
+<sup>5</sup> Un règlement[^3] fixe la procédure de nomination des membres de la commission et ses règles de fonctionnement.
 
 # Titre III Mesures de la sauvegarde du patrimoine mobilier et immatériel
 
@@ -115,7 +115,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 <sup>1</sup> Le département établit un inventaire du patrimoine mobilier et immatériel d'importance cantonale (ci-après : l'inventaire).
 
-<sup>2</sup> Il coordonne l'inventaire avec celui établi par l'Office cantonal chargé de la mise en œuvre de la loi d'application de la loi fédérale sur la protection des biens culturels en cas de conflits armés[^3] .
+<sup>2</sup> Il coordonne l'inventaire avec celui établi par l'Office cantonal chargé de la mise en œuvre de la loi d'application de la loi fédérale sur la protection des biens culturels en cas de conflits armés[^4] .
 
 ###### Art. 11 Biens culturels mobiliers et éléments du patrimoine immatériel inscrits à l'inventaire
 
@@ -143,7 +143,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 ###### Art. 14 Relation avec l'inventaire fédéral de biens culturels
 
-<sup>1</sup> L'inventaire est relié à la banque de données établie par la Confédération en application de la loi fédérale sur le transfert international des biens culturels du 20 juin 2003[^4] .
+<sup>1</sup> L'inventaire est relié à la banque de données établie par la Confédération en application de la loi fédérale sur le transfert international des biens culturels du 20 juin 2003[^5] .
 
 ### Section II Effets de l'inscription à l'inventaire
 
@@ -293,7 +293,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 <sup>3</sup> Elles ont pour missions générales de :
 
-- a. constituer des collections par l'acquisition de biens culturels mobiliers par achat, don, prêt, dépôt, legs, versement, prospection, échange ou en application de la loi sur la dation en paiement d'impôts sur les successions et donations[^5] ;
+- a. constituer des collections par l'acquisition de biens culturels mobiliers par achat, don, prêt, dépôt, legs, versement, prospection, échange ou en application de la loi sur la dation en paiement d'impôts sur les successions et donations[^6] ;
 - b. recenser, conserver, restaurer et documenter les collections ;
 - c. rendre les collections accessibles au public le plus large, par la consultation, le prêt ou la reproduction ;
 - d. valoriser les collections par des expositions permanentes et temporaires, des animations culturelles, des manifestations ou des publications ;
@@ -305,7 +305,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 ###### Art. 31 Missions spécifiques des Archives cantonales
 
-<sup>1</sup> Les missions spécifiques, les domaines de compétences, les moyens d'action et l'organisation des Archives cantonales sont définis dans la loi sur l'archivage[^6] et les règlements y relatifs[^7] .
+<sup>1</sup> Les missions spécifiques, les domaines de compétences, les moyens d'action et l'organisation des Archives cantonales sont définis dans la loi sur l'archivage[^7] et les règlements y relatifs[^8] .
 
 ###### Art. 32 Missions spécifiques de la Bibliothèque cantonale et universitaire
 
@@ -362,7 +362,7 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 # Titre VI Financement
 
-###### Art. 37 Financement et subventionnement des institutions patrimoniales cantonales[^8]
+###### Art. 37 Financement et subventionnement des institutions patrimoniales cantonales[^9]
 
 <sup>1</sup> L'Etat dote les institutions patrimoniales cantonales et le conservateur du patrimoine immatériel du personnel, des moyens financiers, des infrastructures et des équipements nécessaires à l'accomplissement de leurs missions par la voie du budget.
 
@@ -372,19 +372,12 @@ f) Collection : ensemble de biens culturels mobiliers détenus par une instituti
 
 <sup>4</sup> Les fonds existants suivants :
 
-fonds du Musée des beaux-arts ;
-
-fonds du Musée de l'Elysée ;
-
-fonds du Musée cantonal d'archéologie et d'histoire ;
-
-fonds des publications du Musée cantonal d'archéologie et d'histoire ;
-
-fonds de la Bibliothèque cantonale et universitaire ;
-
-fonds des acquisitions pour l'Université de Lausanne ;
-
-fonds de coordination du réseau vaudois des bibliothèques affiliées au Réseau romand et tessinois (RERO),
+- a. fonds du Musée de l'Elysée ;
+- b. fonds du Musée cantonal d'archéologie et d'histoire ;
+- c. fonds des publications du Musée cantonal d'archéologie et d'histoire ;
+- d. fonds de la Bibliothèque cantonale et universitaire ;
+- e. fonds des acquisitions pour l'Université de Lausanne ;
+- f. fonds de coordination du réseau vaudois des bibliothèques affiliées au Réseau romand et tessinois (RERO),
 
 sont destinés à faciliter l'achat d'objets culturels mobiliers, l'organisation d'expositions temporaires particulières ou d'événements spéciaux ainsi que des publications.
 
@@ -403,7 +396,7 @@ sont destinés à faciliter l'achat d'objets culturels mobiliers, l'organisation
 
 <sup>2</sup> Le département est l'autorité compétente pour l'octroi de cette contribution.
 
-<sup>3</sup> Le règlement détermine sa forme et les modalités de son versement et de son suivi.
+<sup>3</sup> Le règlement[^3] détermine sa forme et les modalités de son versement et de son suivi.
 
 ###### Art. 39 Autres subventions de l'Etat
 
@@ -479,11 +472,17 @@ sont destinés à faciliter l'achat d'objets culturels mobiliers, l'organisation
 
 ###### Art. 46 Dispositions pénales
 
-<sup>1</sup> Celui qui ne se conforme pas aux décisions de l'autorité prises en application de la présente loi sera poursuivi conformément à la loi sur les contraventions[^9] .
+<sup>1</sup> Celui qui ne se conforme pas aux décisions de l'autorité prises en application de la présente loi sera poursuivi conformément à la loi sur les contraventions[^10] .
 
 ###### Art. 47 Institutions patrimoniales reconnues
 
 <sup>1</sup> La reconnaissance dont bénéficient des musées au titre de l'article 75 LPNMS[^2] est maintenue pendant une durée de cinq ans dès l'entrée en vigueur de la loi.
+
+###### Art. 47a Dispositions transitoires de la loi modifiante du 11.12.2018[^11]
+
+<sup>1</sup> Le Fonds cantonal du musée des beaux-arts (Fonds N°3019) au sens de l'article 37, alinéa 4 de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel[^12] est dissout au jour de l'entrée en vigueur de la présente loi.
+
+<sup>2</sup> Le solde au jour de la dissolution est alloué au fonds de réserve et de développement du Musée cantonal des beaux-arts (FMCB-A) au sens de l'article 11, alinéa 2 de la loi du 18 mars 2014 pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts[^13].
 
 ###### Art. 48 Abrogation
 
@@ -497,16 +496,17 @@ sont destinés à faciliter l'achat d'objets culturels mobiliers, l'organisation
 
 [^1]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
 [^2]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-[^3]: Loi fédérale du 20.06.2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (RS 520.3)
-[^4]: Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
-[^5]: Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations (BLV 648.21)
-[^6]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
-[^7]: Règlement du 19.12.2011d'application de la loi sur l'archivage ( BLV 432.11.1)
-[^8]: Historique: Modif. 1 du 11.12.2018 (Modification Al. 4; entrée en vigueur au 01.03.2019; Introduction Al. 4, a-f; entrée en vigueur au 01.03.2019; Introduction Art. 47a; entrée en vigueur au 01.03.2019) / Modif. 2 du 08.12.2020 (Abrogation Al. 4, a; entrée en vigueur au 01.03.2021; Modification Al. 4, b; entrée en vigueur au 01.03.2021) / Modif. 3 du 11.12.2024 (Modification Al. 4; entrée en vigueur au 01.01.2025; Modification Al. 4, b; entrée en vigueur au 01.01.2025; Modification Al. 5, Tiret 2; entrée en vigueur au 01.01.2025; Introduction Al. 5, Tiret 3; entrée en vigueur au 01.01.2025)
-[^9]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^10]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
-[^11]: Loi du 18.03.2014 pour la création d’une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) (434.01)
-[^12]: Loi du 14.12.1970 d'application de la loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé (BLV 524.11)
-[^13]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^14]: Code civil suisse du 10 décembre 1907, RS 210
-[^15]: Règlement du 01.04.2015 d'application de la loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12.1)
+[^3]: Règlement du 01.04.2015 d'application de la loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12.1)
+[^4]: Loi du 14.12.1970 d'application de la loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé (BLV 524.11)
+[^5]: Loi fédérale du 20.06.2003 sur le transfert international des biens culturels (RS 444.1)
+[^6]: Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations (BLV 648.21)
+[^7]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
+[^8]: Règlement du 19.12.2011d'application de la loi sur l'archivage ( BLV 432.11.1)
+[^9]: Historique: Modif. 1 du 11.12.2018 (Modification Al. 4; entrée en vigueur au 01.03.2019; Introduction Al. 4, a-f; entrée en vigueur au 01.03.2019) / Modif. 2 du 08.12.2020 (Abrogation Al. 4, a; entrée en vigueur au 01.03.2021; Modification Al. 4, b; entrée en vigueur au 01.03.2021) / Modif. 3 du 11.12.2024 (Modification Al. 4; entrée en vigueur au 01.01.2025; Modification Al. 4, b; entrée en vigueur au 01.01.2025; Modification Al. 5, Tiret 2; entrée en vigueur au 01.01.2025; Introduction Al. 5, Tiret 3; entrée en vigueur au 01.01.2025)
+[^10]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^11]: Historique: Modif. 1 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 47a; entrée en vigueur au 01.03.2019)
+[^12]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
+[^13]: Loi du 18.03.2014 pour la création d’une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) (434.01)
+[^14]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^15]: Code civil suisse du 10 décembre 1907, RS 210
+[^16]: Loi fédérale du 20.06.2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (RS 520.3)
