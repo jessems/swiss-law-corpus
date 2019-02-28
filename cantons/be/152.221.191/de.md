@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/126694/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/126696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und
 Energiedirektion (Organisationsverordnung BVE; OrV BVE)
-vom 18.10.1995 (Stand 01.03.2017)
+vom 18.10.1995 (Stand 01.03.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 33 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -53,8 +53,8 @@ des Wasserbaus,
 des Strassenbaus,
 der Energie,
 des öffentlichen Verkehrs,
-des Bergregals,
-der Gesetzgebung über öffentliche Beschaffungen.
+des Bergregals.
+…
 
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
@@ -692,6 +692,8 @@ Beschluss
 18.01.2017
 18.01.2017
 18.01.2017
+23.01.2019
+23.01.2019
 
 152.221.191
 Inkrafttreten
@@ -709,6 +711,8 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.03.2019
+01.03.2019
 
 Element
 Anhang 1
@@ -725,6 +729,8 @@ Art. 12 Abs. 1, h
 Art. 12 Abs. 1, i
 Art. 14 Abs. 1, a
 Art. 15 Abs. 2
+Art. 1 Abs. 1, l
+Art. 1 Abs. 1, m
 
 Änderung
 Inhalt geändert
@@ -741,6 +747,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
 
 BAG-Fundstelle
 14-100
@@ -757,6 +765,8 @@ BAG-Fundstelle
 17-004
 17-004
 17-004
+19-004
+19-004
 
 152.221.191
 
@@ -767,6 +777,8 @@ Element
 Erlass
 Art. 1 Abs. 1, a
 Art. 1 Abs. 1, l
+Art. 1 Abs. 1, l
+Art. 1 Abs. 1, m
 Art. 1 Abs. 1, m
 Art. 2
 Art. 2 Abs. 1, b
@@ -804,14 +816,14 @@ Art. 11
 Art. 12
 Art. 12 Abs. 1, e
 Art. 12 Abs. 1, g
-Art. 12 Abs. 1, h
-Art. 12 Abs. 1, h
 
 Beschluss
 18.10.1995
 29.10.2014
 17.12.2003
+23.01.2019
 05.11.2014
+23.01.2019
 02.07.1997
 26.10.2005
 26.01.2005
@@ -848,14 +860,14 @@ Beschluss
 29.10.2008
 29.10.2014
 29.10.2014
-29.10.2014
-18.01.2017
 
 Inkrafttreten
 01.01.1996
 01.01.2015
 01.03.2004
+01.03.2019
 01.01.2015
+01.03.2019
 01.01.1998
 01.01.2006
 01.04.2005
@@ -892,14 +904,14 @@ Inkrafttreten
 01.01.2009
 01.01.2015
 01.01.2015
-01.01.2015
-01.03.2017
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -913,6 +925,7 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -920,7 +933,6 @@ geändert
 Titel geändert
 geändert
 geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -936,14 +948,14 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
 95-96
 14-100
 04-4
+19-004
 14-109
+19-004
 97-54
 05-129
 05-11
@@ -980,11 +992,11 @@ BAG-Fundstelle
 08-124
 14-100
 14-100
-14-100
-17-004
 
 13
 Element
+Art. 12 Abs. 1, h
+Art. 12 Abs. 1, h
 Art. 12 Abs. 1, i
 Art. 13
 Art. 14 Abs. 1, a
@@ -1002,6 +1014,8 @@ Anhang 1
 
 152.221.191
 Beschluss
+29.10.2014
+18.01.2017
 18.01.2017
 29.10.2014
 29.10.2014
@@ -1018,6 +1032,8 @@ Beschluss
 29.10.2014
 
 Inkrafttreten
+01.01.2015
+01.03.2017
 01.03.2017
 01.01.2015
 01.01.2015
@@ -1036,6 +1052,8 @@ Inkrafttreten
 Änderung
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1050,6 +1068,8 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-100
+17-004
 17-004
 14-100
 14-100
