@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.14"
 title: "Verordnung über die Gewährung von Nothilfe an Personen ohne Aufenthaltsrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/132079/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/132082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23522"
 format: "pdf"
 ---
@@ -36,6 +36,8 @@ a. notwendig ist, um den geordneten Betrieb in den Unterkünften zu
 gewährleisten und unerwünschte Auswirkungen auf die Umgebung
 und die Nachbarschaft zu vermeiden oder
 b. ihre besondere persönliche Situation verlangt.
+3 In ausserordentlichen Situationen können den Personen besondere Leistungen für die Vorbereitung und Erleichterung der Rückkehr
+in ihre Heimat bereitgestellt werden.5
 § 3. 1 Der Kanton entscheidet über die Gewährung von Nothilfe Zuständigkeit
 und Abgeltung
 und richtet sie aus.
@@ -47,7 +49,7 @@ zugewiesen hat.
 4 Die Sicherheitsdirektion legt die Pauschalen gemäss Abs. 3 auf
 der Grundlage der Leistungen des Bundes in der Asylfürsorge fest.
 
-1. 1. 08 - 59
+1. 4. 19 - 104
 
 1
 
@@ -81,12 +83,10 @@ Unterkünfte
 
 § 6. 1 Das Kantonale Sozialamt führt eine Kontrolle über die
 Personen, denen eine Unterkunft der Nothilfe zugewiesen worden ist.
-2 Die mit der Führung der Notunterkünfte betrauten Personen
-sorgen für die Aufrechterhaltung der Ordnung in den Unterkünften.
-Sie können dafür die Polizei beiziehen.
-3 Bestehen Anhaltspunkte dafür, dass Rechtsgüter von in Notunterkünften untergebrachten Personen oder Dritter gefährdet sind,
-kann die Polizei in den Unterkünften Kontrollen durchführen und
-dabei insbesondere Räume und Behältnisse durchsuchen.
+2 Die mit der Führung der Notunterkünfte betrauten Personen sorgen für die Aufrechterhaltung der Ordnung in den Unterkünften. Sie
+können dafür die Polizei beiziehen.
+3 Bestehen Anhaltspunkte dafür, dass Rechtsgüter von in Notunterkünften untergebrachten Personen oder Dritter gefährdet sind, kann
+die Polizei in den Unterkünften Kontrollen durchführen und dabei insbesondere Räume und Behältnisse durchsuchen.
 
 Zusammenarbeit
 
@@ -101,9 +101,8 @@ für Migration
 
 § 8. Die Kantonspolizei, das Migrationsamt und das Kantonale
 Sozialamt sind befugt, die vom Bundesamt für Migration verlangten
-Daten zu erheben und an dieses weiterzuleiten. Sie können diese
-Daten zum Zweck der Planung und Prüfung ihrer eigenen Tätigkeit
-auswerten.
+Daten zu erheben und an dieses weiterzuleiten. Sie können diese Daten
+zum Zweck der Planung und Prüfung ihrer eigenen Tätigkeit auswerten.
 
 2
 
@@ -121,8 +120,10 @@ OS 62, 452; Begründung siehe ABl 2007, 2010.
 LS 832.01.
 3 LS 851.1.
 4 SR 101.
+5 Eingefügt durch RRB vom 22. August 2018 (OS 73, 443; ABl 2018-08-31). In
+Kraft seit 1. März 2019.
 2
 
-1. 1. 08 - 59
+1. 4. 19 - 104
 
 3
