@@ -4,23 +4,23 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Ordonnance du SEFRI du 16 août 2011 sur la formation professionnelle initiale d'assistante/assistant en promotion de l'activité physique et de la santé avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-682-20130101-fr-xml.xml"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.67
 
-Ordonnance du SEFRI**[^1]**<br>sur la formation professionnelle initiale <br>Assistante en promotion de l’activité physique et de la santé /<br>Assistant en promotion de l’activité physique et de la santé <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI[^1]<br>sur la formation professionnelle initiale <br>d’assistante en promotion de l’activité physique et de la santé/<br>assistant en promotion de l’activité physique et de la santé <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 16 août 2011 (Etat le 1<sup>er</sup> janvier 2013)
+du 16 août 2011 (État le 1<sup>er</sup> mars 2019)
 
 | 85701 | Assistante/Assistant en promotion de l’activité physique et de la santé CFC Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC |
 |---|---|
 
 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle[^3], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^4],
 
 arrête:
 
@@ -53,13 +53,14 @@ Les assistants en promotion de l’activité physique et de la santé de niveau 
 
 ###### Art. 4 Compétences opérationnelles
 
-La formation comprend les compétences opérationnelles ci-après relatives aux domaines correspondants:
+La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:[^5]
 
 - a.
   Identification et encouragement d’un mode de vie sain:
   - 1. conformément aux directives, transmettre aux clients les connaissances fondamentales acquises,
   - 2. aider les clients à atteindre leur objectif personnel,
-  - 3. interroger, selon une procédure standardisée, les clients sur leurs habitudes en matière de santé;
+  - 3. interroger, selon une procédure standardisée, les clients sur leurs habitudes en matière de santé,
+  - 4.[^6] conseiller les clients sur les questions d’alimentation et les aider à avoir un mode de vie équilibré;
 - b.
   Collecte des données, définition des objectifs et conception d’un système de procédures:
   - 1. enregistrer des données personnelles pertinentes de manière ciblée,
@@ -138,78 +139,89 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 8 Plan de formation
+###### Art. 8[^7] Plan de formation
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
-Le plan de formation détaille les compétences opérationnelles décrites à l’art. 4 de la manière suivante:
+Le plan de formation:
 
-- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
-- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
-- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
-- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+- a.
+  contient le profil de qualification, qui comprend:
+  - 1. le profil de la profession,
+  - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles,
+  - 3. le niveau d’exigences de la profession;
+- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement;
+- c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
+- d. contient le tableau des périodes d’enseignement à l’école professionnelle;
+- e. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
+- f. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-En outre, le plan de formation fixe:
-
-- a. la structure curriculaire de la formation professionnelle initiale;
-- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
-- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
-
-<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 10 Exigences minimales posées aux formateurs
+###### Art. 10 Exigences posées aux formateurs[^10]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^11]
 
 - a. les assistants en promotion de l’activité physique et de la santé CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - c. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - d. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11 Nombre maximal de personnes en formation
+###### Art. 11[^12] Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
-
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7[^13] Dossier de formation, rapport de formation et dossiers des prestations
 
-###### Art. 12 Entreprise formatrice
+###### Art. 12 Dossier de formation
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
-<sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+###### Art. 12a Rapport de formation
 
-<sup>4</sup> Le formateur documente les prestations de la personne en formation relatives à la pratique professionnelle sous la forme de contrôles de compétence effectués au terme de chaque semestre (à l’exception du 6<sup>e</sup> semestre).
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
-<sup>5</sup> Ces contrôles de compétence sont sanctionnés par des notes qui sont prises en compte pour le calcul de la note d’expérience au sens de l’art. 17, al. 3.
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-###### Art. 13 Formation scolaire et formation initiale en école
+<sup>3</sup> Au terme du délai fixé, le formateur vérifie l’efficacité des mesures prises; il consigne ses conclusions dans le rapport de formation suivant.
 
-Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+<sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 12b Dossier des prestations relatives à la formation à la pratique professionnelle
+
+<sup>1</sup> À la fin de chaque semestre, le formateur documente les prestations de la personne en formation sous la forme de contrôles de compétence.
+
+<sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes. Celles-ci sont prises en compte pour le calcul de la note d’expérience.
+
+<sup>3</sup> Aucun contrôle de compétence n’est documenté durant le dernier semestre de la formation professionnelle initiale.
+
+###### Art. 13 Dossier des prestations fournies à l’école professionnelle
+
+L’école professionnelle documente les prestations de la personne en formation relatives aux domaines de compétences opérationnelles enseignés et à la culture générale; elle établit un bulletin à son intention au terme de chaque semestre.
+
+###### Art. 13a Dossier des prestations fournies durant les cours interentreprises
+
+<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme d’un contrôle de compétence effectué après les cours IV, V et VI.
+
+<sup>2</sup> Les contrôles de compétence sont sanctionnés par des notes. Celles-ci sont prises en compte pour le calcul de la note d’expérience.
 
 # Section 8 Procédures de qualification
 
@@ -222,8 +234,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des assistants en promotion de l’activité physique et de la santé CFC,
-  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 16).
+  - 2.[^14] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des assistants en promotion de l’activité physique et de la santé CFC, et
+  - 3.[^15] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 15 Objet des procédures de qualification
 
@@ -237,7 +249,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 8 à 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -261,14 +273,17 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 <sup>3</sup>
 
-La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes concernant:
+La note d’expérience correspond à la moyenne, arrondie à la première décimale, des notes ci-après pondérées de la manière suivante:
 
-- a. la formation à la pratique professionnelle;
-- b. l’enseignement des connaissances professionnelles.
+- a. formation à la pratique professionnelle: 25%;
+- b. enseignement des connaissances professionnelles: 50%;
+- c. cours interentreprises: 25%.[^17]
 
-<sup>4</sup> La note de la formation à la pratique professionnelle correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
+<sup>4</sup> La note de la formation à la pratique professionnelle correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 5 notes des contrôles de compétence.[^18]
 
-<sup>5</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des notes correspondantes des bulletins semestriels.
+<sup>5</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles.[^19]
+
+<sup>6</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 3 notes des contrôles de compétence.[^20]
 
 ###### Art. 18 Répétitions
 
@@ -277,6 +292,8 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 <sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus la formation à la pratique professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau la formation à la pratique professionnelle pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^21]
 
 ###### Art. 19 Cas particulier
 
@@ -311,22 +328,29 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 <sup>1</sup>
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+La Commission suisse pour le développement de la profession et la qualité de la formation des assistants en promotion de l’activité physique et de la santé CFC (commission) comprend:[^22]
 
 - a. cinq à huit représentants de l’OrTra Activité physique et santé – Association suisse des professions du mouvement;
 - b. un à deux représentants du corps des enseignants spécialisés;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
+
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.[^23]
 
 <sup>3</sup> La commission s’auto-constitue.
 
 <sup>4</sup>
 
-La commission est chargée des tâches suivantes:
+Elle est notamment chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^24]
 
 # Section 11 Dispositions finales
 
@@ -334,14 +358,42 @@ La commission est chargée des tâches suivantes:
 
 Les personnes ayant obtenu une certification Qualitop reconnue dans les domaines du fitness, de la gymnastique du dos et de la gymnastique du plancher pelvien et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation des assistants en promotion de l’activité physique et de la santé CFC ainsi que les personnes ayant obtenu le «statut OK» de Qualitop reconnu dans le domaine des centres fitness et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation des assistants en promotion de l’activité physique et de la santé CFC sont habilitées à former des personnes jusqu’à 6 ans après l’entrée en vigueur de la présente ordonnance.
 
+###### Art. 22a[^25] Dispositions transitoires relatives à la modification du 18 octobre 2018 et première application de dispositions particulières
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’assistant en promotion de l’activité physique et de la santé avant l’entrée en vigueur de la modification du 18 octobre 2018 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2023.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final d’assistant en promotion de l’activité physique et de la santé jusqu’au 31 décembre 2023 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
+
+<sup>3</sup> Les modifications des dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 20) sont applicables au 1<sup>er</sup> janvier 2022.
+
 ###### Art. 23 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 20) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^3]: RS 412.10
+[^4]: RS 412.101
+[^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^6]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^8]: Le plan de formation du 16 août 2011 (Etat le 1er mars 2019) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^16]: RS 412.101.241
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^20]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^25]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
