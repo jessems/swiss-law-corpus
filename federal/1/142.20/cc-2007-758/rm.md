@@ -4,8 +4,8 @@ sr: "142.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 lang: "rm"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20190101-rm-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20190301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20190301-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -42,7 +42,6 @@ Champ d’applicaziun
 naginas autras disposiziuns dal dretg federal u da contracts internaziunals ch’èn
 vegnids concludids da la Svizra.
 2 Per persunas ch’èn burgaisas dals stadis commembers da la Communitad europeica
-
 (CE), per lur confamigliars e per lavurants che vegnan tramess en Svizra da patruns
 che han lur domicil u lur sedia en in da quels stadis vala questa lescha mo, uschenavant che la Cunvegna dals 21 da zercladur 19994 tranter la Confederaziun svizra
 d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart davart
@@ -79,6 +78,7 @@ disposiziuns pli favuraivlas.
 la partenza da la Svizra valan mo, uschenavant che las cunvegnas d’associaziun a la
 reglamentaziun da Schengen na cuntegnan naginas disposiziuns divergentas.6
 5 Las cunvegnas d’associaziun a la reglamentaziun da Schengen èn inditgadas en
+
 l’agiunta 1 cifra 1.7
 
 Chapitel 2
@@ -95,7 +95,6 @@ l’economia generala; decisivas èn las schanzas per ina integraziun persistent
 martgà da lavur svizzer sco er l’ambient social. Ils basegns culturals e scientifics da
 la Svizra vegnan resguardads adequatamain.
 2 Persunas estras vegnan medemamain admessas, sche obligaziuns internaziunalas,
-
 sche motivs umanitars u la reuniun da la famiglia pretendan quai.
 3 Tar l’admissiun da persunas estras vegn tegnì quint dal svilup demografic e social
 
@@ -108,8 +107,11 @@ Integraziun
 
 basa da las valurs da la Constituziun federala sco er sin basa dal respect vicendaivel
 e da la toleranza vicendaivla.
-2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e legala en Svizra da prender part da la vita economica, sociala e culturala da la societad.
+2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e lega-
+
+la en Svizra da prender part da la vita economica, sociala e culturala da la societad.
 3 L’integraziun premetta tant la voluntad correspundenta da las persunas estras sco
+
 er l’avertadad da la populaziun svizra.
 
 5
@@ -133,7 +135,9 @@ Lescha federala davart las persunas estras e l'integraziun
 
 142.20
 
-4 Per las persunas estras èsi indispensabel da sa famigliarisar cun las relaziuns socialas e cun las cundiziuns da viver en Svizra e d’emprender cunzunt ina lingua naziunala.
+4 Per las persunas estras èsi indispensabel da sa famigliarisar cun las relaziuns socia-
+
+las e cun las cundiziuns da viver en Svizra e d’emprender cunzunt ina lingua naziunala.
 
 Chapitel 3
 
@@ -162,6 +166,7 @@ sco er per las relaziuns internaziunalas da la Svizra; e
 d.8 na dastgan betg esser pertutgadas d’ina mesira d’allontanament u d’ina expulsiun tenor l’artitgel 66a u 66abis dal Cudesch penal (CP)9 u tenor l’artitgel
 49a u 49abis da la Lescha penala militara dals 13 da zercladur 192710 (LPM).
 2 Sch’igl è previs mo ina dimora temporara, ston ellas dar la garanzia ch’ellas partan
+
 puspè da la Svizra.
 3 …11
 4 Il Cussegl federal determinescha ils documents da legitimaziun ch’èn renconu-
@@ -174,7 +179,9 @@ Emissiun dal visum
 1 Per incumbensa da l’autoritad federala u chantunala cumpetenta vegn il visum
 
 emess da la represchentanza svizra a l’exteriur u d’ina autra autoritad che vegn designada dal Cussegl federal.
-2 Sch’il visum per ina dimora, per la quala i na sto betg vegnir dumandada ina permissiun (art. 10), vegn refusà, decretescha la represchentanza estra – tut tenor il
+2 Sch’il visum per ina dimora, per la quala i na sto betg vegnir dumandada ina per-
+
+missiun (art. 10), vegn refusà, decretescha la represchentanza estra – tut tenor il
 champ da cumpetenza – en num dal Secretariat da stadi per migraziun (SEM)13 u dal
 Departament federal d’affars exteriurs (DFAE) ina disposiziun cun agid d’in formu-
 
@@ -207,9 +214,10 @@ lar. Il Cussegl federal po prevair ch’auters posts dal DFAE dastgian medemamai
 decretar disposiziuns en num dal DFAE.14
 2bis Cunter ina disposiziun tenor l’alinea 2 poi vegnir fatg protesta en scrit tar l’instanza disponenta (SEM u DFAE) entaifer 30 dis. L’artitgel 63 da la Lescha federala
 dals 20 da december 196815 davart la procedura administrativa vala tenor il senn.16
-3 Per cuvrir eventuals custs da dimora, d’assistenza e da return pon vegnir dumandads ina decleraziun d’obligaziun d’ina durada limitada, il deposit d’ina cauziun u
-autras segirezzas.17
+3 Per cuvrir eventuals custs da dimora, d’assistenza e da return pon vegnir duman-
 
+dads ina decleraziun d’obligaziun d’ina durada limitada, il deposit d’ina cauziun u
+autras segirezzas.17
 Art. 718
 
 Passar sur il cunfin e controllas da cunfin
@@ -282,6 +290,7 @@ Cumpetenza per la controlla da cunfin
 
 1 Sin lur territori suveran exequeschan ils chantuns la controlla da persunas.
 2 En enclegientscha cun ils chantuns da cunfin regla il Cussegl federal la controlla da
+
 persunas tras la Confederaziun en il territori da cunfin.
 
 Chapitel 4
@@ -294,17 +303,20 @@ Obligaziun da dumandar ina permissiun per ina dimora senza
 activitad da gudogn
 
 1 Per ina dimora senza activitad da gudogn fin a 3 mais na basegnan persunas estras
+
 betg ina permissiun; sch’il visum cuntegna ina durada pli curta da la dimora, vala
 quella.
-2 Sche la persuna estra prevesa ina dimora pli lunga senza activitad da gudogn, basegna ella ina permissiun che sto vegnir dumandada tar l’autoritad cumpetenta, e quai
-avant che entrar en Svizra. L’artitgel 17 alinea 2 resta resalvà.
+2 Sche la persuna estra prevesa ina dimora pli lunga senza activitad da gudogn, base-
 
+gna ella ina permissiun che sto vegnir dumandada tar l’autoritad cumpetenta, e quai
+avant che entrar en Svizra. L’artitgel 17 alinea 2 resta resalvà.
 Art. 11
 
 Obligaziun da dumandar ina permissiun per ina dimora
 cun activitad da gudogn
 
 1 Persunas estras che vulan pratitgar in’activitad da gudogn en Svizra basegnan ina
+
 permissiun, e quai independentamain da la durada da la dimora. Questa permissiun
 sto vegnir dumandada tar l’autoritad ch’è cumpetenta al lieu da lavur previs.
 2 Sco activitad da gudogn vala mintga activitad dependenta u independenta che vegn
@@ -312,8 +324,8 @@ sto vegnir dumandada tar l’autoritad ch’è cumpetenta al lieu da lavur previ
 normalmain pratitgada cunter indemnisaziun, er sche questa activitad da gudogn
 succeda gratuitamain.
 3 En cas d’ina activitad da gudogn dependenta sto la permissiun vegnir dumandada
-tras il patrun.
 
+tras il patrun.
 Art. 12
 
 Obligaziun d’annunzia
@@ -322,7 +334,9 @@ Obligaziun d’annunzia
 
 dimora u ina permissiun da domicil ston s’annunziar tar l’autoritad ch’è cumpetenta
 al lieu da domicil en Svizra, e quai avant che la dimora, che na basegna betg ina permissiun, scada u avant che cumenzar cun in’activitad da gudogn.
-2 Persunas estras ston s’annunziar tar l’autoritad ch’è cumpetenta al nov lieu da domicil, sch’ellas dischlocheschan en in’autra vischnanca u en in auter chantun.
+2 Persunas estras ston s’annunziar tar l’autoritad ch’è cumpetenta al nov lieu da do-
+
+micil, sch’ellas dischlocheschan en in’autra vischnanca u en in auter chantun.
 3 Il Cussegl federal fixescha ils termins d’annunzia.
 
 22
@@ -333,7 +347,6 @@ Abolì per ils 12 da dec. 2008 tras l’art. 127 LEst), cun effect dapi ils 12 d
 5
 
 142.20
-
 Art. 13
 
 Migraziun
@@ -343,11 +356,8 @@ Procedura da permissiun e d’annunzia
 1 Tar l’annunzia ston persunas estras preschentar in document da legitimaziun valai-
 
 vel. Il Cussegl federal determinescha las excepziuns ed ils documents da legitimaziun renconuschids.
-2 L’autoritad
-
-cumpetenta po pretender in extract dal register penal dal stadi da
+2 L’autoritad cumpetenta po pretender in extract dal register penal dal stadi da
 derivanza u dal stadi d’origin sco er ulteriurs documents ch’èn necessaris per la procedura.
-
 3 L’annunzia dastga succeder pir, cur che tut ils documents che vegnan designads da
 
 l’autoritad cumpetenta e ch’èn necessaris per conceder la permissiun èn avant maun.
@@ -479,9 +489,9 @@ Migraziun
 d.25 persunas admessas provisoricamain;
 e.26 persunas che han survegnì protecziun provisorica e che possedan ina permissiun per pratitgar in’activitad da gudogn.
 3 Persunas estras che han in diplom svizzer da scola auta pon – en divergenza da
+
 l’alinea 1 – vegnir admessas, sche lur activitad da gudogn è d’in grond interess per
 la scienza u per l’economia. Suenter ch’ellas han terminà lur scolaziun u lur furmaziun supplementara, vegnan ellas admessas provisoricamain en Svizra per ina perioda da 6 mais per chattar in’activitad da gudogn correspundenta.27
-
 Art. 21a28
 
 Mesiras per persunas che tschertgan ina plazza
@@ -493,7 +503,9 @@ svizzer. L’emprim taidla el ils chantuns ed ils partenaris socials.
 
 champs d’activitad u en tschertas regiuns economicas sur la media, ston vegnir prendidas mesiras d’ina durada limitada per promover las persunas ch’èn registradas tar
 l’intermediaziun publica da lavur sco persunas che tschertgan ina plazza. Las mesiras pon vegnir limitadas a singulas regiuns economicas.
-3 En las gruppas professiunalas, en ils champs d’activitad u en las regiuns economicas che han ina dischoccupaziun sur la media ston ils patruns annunziar las plazzas
+3 En las gruppas professiunalas, en ils champs d’activitad u en las regiuns economi-
+
+cas che han ina dischoccupaziun sur la media ston ils patruns annunziar las plazzas
 libras a l’intermediaziun publica da lavur. L’access a las infurmaziuns davart las
 plazzas annunziadas vegn restrenschì durant in temp limità a las persunas ch’èn
 annunziadas tar l’intermediaziun publica da lavur en Svizra.
@@ -530,7 +542,9 @@ Lescha federala davart las persunas estras e l'integraziun
 
 142.20
 
-6 Il Cussegl federal po fixar ulteriuras excepziuns da l’obligaziun d’annunziar plazzas libras tenor l’alinea 3, en spezial per tegnair quint da la situaziun speziala
+6 Il Cussegl federal po fixar ulteriuras excepziuns da l’obligaziun d’annunziar plaz-
+
+zas libras tenor l’alinea 3, en spezial per tegnair quint da la situaziun speziala
 d’interpresas da famiglia u areguard persunas che han lavurà gia pli baud tar il
 medem patrun; avant che decretar las disposiziuns executivas taidla el ils chantuns
 ed ils partenaris socials. Plinavant emetta el periodicamain glistas cun gruppas
@@ -559,6 +573,7 @@ Premissas persunalas
 
 vegnir concedidas mo al cader, a spezialists ed ad auters lavurants qualifitgads.
 2 Tar la concessiun da permissiuns da dimora ston ultra da quai la qualificaziun
+
 professiunala, l’abilitad da s’adattar en la professiun ed en la societad, las enconuschientschas linguisticas e la vegliadetgna laschar spetgar ina integraziun persistenta
 en il martgà da lavur svizzer ed en l’ambient social.
 3 En divergenza dals alineas 1 e 2 pon vegnir admess:
@@ -592,16 +607,15 @@ Abitaziun
 
 Persunas estras pon mo vegnir admessas per pratitgar in’activitad da gudogn, sch’ellas
 disponan d’ina abitaziun che correspunda als basegns.
-
 9
 
 142.20
 
 Migraziun
 
-Admissiun da cunfinaris
-
 Art. 25
+
+Admissiun da cunfinaris
 
 1 Persunas estras pon mo vegnir admessas per pratitgar in’activitad da gudogn sco
 
@@ -617,9 +631,9 @@ ellas han in’activitad da gudogn entaifer la zona da cunfin svizra.
 
 2 Ils artitgels 20, 23 e 24 n’èn betg applitgabels.
 
-Admissiun per servetschs transcunfinals
-
 Art. 26
+
+Admissiun per servetschs transcunfinals
 
 1 Persunas estras pon mo vegnir admessas per furnir in servetsch transcunfinal tem-
 
@@ -675,7 +689,6 @@ in alloschi che correspunda als basegns stat a disposiziun;
 c.
 
 ils meds finanzials necessaris èn avant maun; e
-
 Integrà tras la cifra I da la LF dals 16 da dec. 2016 (integraziun), en vigur dapi il
 1. da schan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
 Versiun tenor la cifra I da la LF dals 18 da zer. 2010 (admissiun facilitada da persunas
@@ -690,12 +703,12 @@ d.31 ellas adempleschan las premissas persunalas e las premissas areguard la
 furmaziun per far la scolaziun u la furmaziun supplementara previsa.
 2 Tar persunas minorennas sto l’assistenza esser garantida.
 3 Sche la scolaziun u la furmaziun supplementara è vegnida terminada u smessa, sa
+
 drizza l’ulteriura dimora en Svizra tenor las premissas d’admissiun generalas da
 questa lescha.32
+Art. 28
 
 Persunas pensiunadas
-
-Art. 28
 
 Persunas estras che n’han betg pli in’activitad da gudogn pon vegnir admessas,
 sch’ellas:
@@ -710,9 +723,10 @@ han relaziuns persunalas spezialas cun la Svizra; e
 c.
 
 disponan dals meds finanzials necessaris.
-Tractament medicinal
 
 Art. 29
+
+Tractament medicinal
 
 Persunas estras pon vegnir admessas per tractaments medicinals. La finanziaziun e
 la partenza da la Svizra ston esser garantidas.
@@ -758,7 +772,6 @@ en vigur dapi il 1. da fan. 2018 (AS 2018 733; BBl 2016 3007).
 11
 
 142.20
-
 d.
 
 Migraziun
@@ -802,6 +815,7 @@ basegnan protecziun (art. 75 LAsil).
 Partiziun 4 Persunas senza naziunalitad
 Art. 31
 1 Ina persuna che vegn renconuschida da la Svizra sco persuna senza naziunalitad ha
+
 il dretg da survegnir ina permissiun da dimora en il chantun, en il qual ella sa trategna legalmain.
 
 34
@@ -849,8 +863,8 @@ riuras cundiziuns.
 
 midada mo per motivs impurtants.
 4 La permissiun da dimora curta po vegnir concedida danovamain, suenter che la
-dimora en Svizra è vegnida interrutta adequatamain.
 
+dimora en Svizra è vegnida interrutta adequatamain.
 Art. 33
 
 Permissiun da dimora
@@ -863,6 +877,7 @@ riuras cundiziuns.
 
 motivs da revocaziun tenor l’artitgel 62 alinea 139.
 4 En cas da la concessiun e da la prolungaziun da la permissiun da dimora vegn
+
 resguardada l’integraziun da la persuna pertutgada per fixar la durada da la valaivladad.40
 5 La permissiun da dimora po vegnir concedida e prolungada sut la cundiziun ch’i
 
@@ -887,7 +902,6 @@ Integrà tras la cifra I da la LF dals 16 da dec. 2016 (integraziun), en vigur d
 13
 
 142.20
-
 Art. 34
 
 Migraziun
@@ -923,8 +937,8 @@ rant ils ultims 5 onns tenor ils alineas 2 litera a e 4. Dimoras per ina scolazi
 ina furmaziun supplementara (art. 27) vegnan messas a quint, sche la persuna pertutgada è – suenter ch’ella ha terminà la scolaziun u la furmaziun supplementara – stada
 2 onns nuninterruttamain en possess d’ina permissiun per ina dimora durabla.45
 6 Sche la permissiun da domicil tenor l’artitgel 63 alinea 2 è vegnida revocada e
-remplazzada tras ina permissiun da dimora, po la permissiun da domicil vegnir concedida da nov il pli baud suenter 5 onns, premess che la persuna estra saja s’integrada bain en il fratemp.46
 
+remplazzada tras ina permissiun da dimora, po la permissiun da domicil vegnir concedida da nov il pli baud suenter 5 onns, premess che la persuna estra saja s’integrada bain en il fratemp.46
 Art. 35
 
 Permissiun da cunfinaris
@@ -963,9 +977,9 @@ Lescha federala davart las persunas estras e l'integraziun
 
 3 Ella ha ina durada limitada e po vegnir prolungada.
 4 Suenter in’activitad da gudogn nuninterrutta da 5 onns exista in dretg da prolungar
+
 la permissiun da cunfinaris, sch’i n’èn avant maun nagins motivs da revocaziun
 tenor l’artitgel 62 alinea 1.
-
 Art. 36
 
 Lieu da domicil
@@ -998,14 +1012,16 @@ Activitad da gudogn
 gudogn independenta u dependenta pon pratitgar l’activitad permessa en l’entira
 Svizra. Ina midada da plazza po vegnir permessa, sch’i èn avant maun motivs impurtants e sche las premissas tenor ils artitgels 22 e 23 èn ademplidas.
 2 Persunas cun ina permissiun da dimora ch’èn admessas per in’activitad da gudogn
+
 independenta u dependenta pon pratitgar lur activitad en l’entira Svizra. Ellas pon
 midar la plazza senza ulteriuras permissiuns.
 3 A persunas cun ina permissiun da dimora po vegnir concedì da midar ad in’activi-
 
 tad da gudogn independenta, sche las premissas tenor l’artitgel 19 litera a e b èn
 ademplidas.
-4 Persunas cun ina permissiun da domicil pon pratitgar in’activitad da gudogn independenta u dependenta en l’entira Svizra.
+4 Persunas cun ina permissiun da domicil pon pratitgar in’activitad da gudogn inde-
 
+pendenta u dependenta en l’entira Svizra.
 Art. 39
 
 Activitad da gudogn dals cunfinaris
@@ -1015,7 +1031,6 @@ Activitad da gudogn dals cunfinaris
 ordaifer la zona da cunfin. Sch’ellas vulan transferir il center da l’activitad da gudogn
 en la zona da cunfin d’in auter chantun, ston ellas dumandar l’emprim ina permissiun dal nov chantun. Suenter in’activitad da gudogn nuninterrutta da 5 onns exista
 in dretg da midar il chantun.
-
 15
 
 142.20
@@ -1026,9 +1041,9 @@ Migraziun
 
 sche las premissas tenor ils artitgels 21 e 22 èn ademplidas. Suenter in’activitad da
 gudogn nuninterrutta da 5 onns exista in dretg da midar la plazza.
-3 A persunas
+3A
 
-cun ina permissiun da cunfinaris po vegnir concedì da midar ad
+persunas cun ina permissiun da cunfinaris po vegnir concedì da midar ad
 in’activitad da gudogn independenta, sche las premissas tenor l’artitgel 19 litera a e
 b èn ademplidas.
 Art. 40
@@ -1037,6 +1052,7 @@ Autoritad da permissiun e decisiun preliminara areguard
 il martgà da lavur
 
 1 Las permissiuns tenor ils artitgels 32–35 e 37–39 vegnan concedidas dals chantuns.
+
 Resalvada resta la cumpetenza da la Confederaziun en il rom da mesiras da
 limitaziun (art. 20) sco er per divergiar da las premissas d’admissiun (art. 30) e da la
 procedura d’approvaziun (art. 99).
@@ -1045,9 +1061,9 @@ preliminara da l’autoritad chantunala cumpetenta areguard il martgà da lavur 
 l’admissiun ad in’activitad da gudogn sco er per midar la plazza u per midar ad
 in’activitad da gudogn independenta.
 3 Sch’in chantun fa ina dumonda per conceder ina permissiun da dimora curta u ina
+
 permissiun da dimora en il rom dals dumbers maximals da la Confederaziun,
 decretescha il SEM la decisiun preliminara areguard il martgà da lavur.
-
 Art. 41
 
 Documents da legitimaziun
@@ -1138,9 +1154,11 @@ persunas.
 pretensiuns tenor ils alineas 1 e 2. Sch’il post da producziun fa part d’ina gruppa
 d’interpresas, valan questas pretensiuns per l’entira gruppa.
 4 Las disposiziuns dals alineas 1–3 èn applitgablas per ils furniturs da servetschs e da
+
 rauba, sche las prestaziuns furnidas han ina impurtanza decisiva per la producziun
 dals documents d’identitad.
 5 Il Cussegl federal fixescha las ulteriuras pretensiuns per il post da producziun, per
+
 las interpresas generalas sco er per ils furniturs da servetschs e da rauba.
 49
 
@@ -1181,10 +1199,11 @@ Confamigliars da persunas svizras
 
 survegnir e da pudair prolungar la permissiun da dimora, sch’els abiteschan ensemen
 cun las persunas svizras.
-2 Confamigliars esters da persunas svizras han il dretg da survegnir e da pudair prolungar la permissiun da dimora, sch’els èn en possess d’ina permissiun da dimora
+2 Confamigliars esters da persunas svizras han il dretg da survegnir e da pudair pro-
+
+lungar la permissiun da dimora, sch’els èn en possess d’ina permissiun da dimora
 permanenta d’in stadi, cun il qual igl è vegnida fatga ina cunvegna davart la libra
 circulaziun. Sco confamigliars valan:
-
 a.
 
 il conjugal e la parentella en lingia descendenta, sch’ils parents han main che
@@ -1196,7 +1215,6 @@ l’atgna parentella e la parentella dal conjugal, sch’i vegn procurà per ses
 mantegniment.
 
 3 Suenter ina dimora ordinaria e nuninterrutta da 5 onns han ils conjugals il dretg da
-
 survegnir la permissiun da domicil, sch’ils criteris d’integraziun da l’artitgel 58a èn
 ademplids.53
 4 Uffants sut 12 onns han il dretg da survegnir la permissiun da domicil.
@@ -1260,7 +1278,6 @@ Lescha federala davart las persunas estras e l'integraziun
 vegnia concludida ina cunvegna d’integraziun, sch’igl è avant maun in basegn
 d’integraziun spezial tenor ils criteris da l’artitgel 58a.
 5 Suenter ina dimora ordinaria e nuninterrutta da 5 onns han ils conjugals il dretg da
-
 survegnir la permissiun da domicil, sch’ils criteris d’integraziun da l’artitgel 58a èn
 ademplids.
 6 Uffants sut 12 onns han il dretg da survegnir la permissiun da domicil.
@@ -1348,16 +1365,16 @@ l’autoritad cumpetenta tenor l’artitgel 106 CCS. La dumonda per la reuniun d
 conjugal vegn sistida, fin che questa autoritad ha prendì ina decisiun. Sche
 l’autoritad porta plant, vegn la dumonda sistida fin ch’ina sentenzia cun vigur legala
 è avant maun.
-Activitad da gudogn dals conjugals e dals uffants
-
 Art. 46
+
+Activitad da gudogn dals conjugals e dals uffants
 
 Conjugals ed uffants da persunas svizras sco er da persunas cun ina permissiun da
 domicil u da dimora (art. 42–44) pon pratitgar in’activitad da gudogn independenta u
 dependenta en l’entira Svizra.
-Termin per la reuniun da la famiglia
-
 Art. 47
+
+Termin per la reuniun da la famiglia
 
 1 Il dretg da la reuniun da la famiglia sto vegnir fatg valair entaifer 5 onns. Per
 
@@ -1376,12 +1393,12 @@ persunas estras cun la concessiun da la permissiun da dimora u da domicil u
 cun la fundaziun da la famiglia.
 
 4 Pli tard vegn permess ina reuniun da la famiglia mo, sch’i vegnan fatgs valair
+
 motivs famigliars impurtants. Sch’igl è necessari, vegnan uffants sur 14 onns tadlads
 en connex cun la reuniun da la famiglia.
+Art. 48
 
 Uffants confidads per l’adopziun
-
-Art. 48
 
 1 Uffants confidads han il dretg da survegnir e da pudair prolungar ina permissiun da
 
@@ -1421,9 +1438,9 @@ lur entrada en Svizra cun l’intent d’als adoptar è succedida legalmain.
 
 mora e 5 onns suenter l’entrada en Svizra in dretg da survegnir la permissiun da
 domicil.
-Excepziuns da la pretensiun d’abitar ensemen
-
 Art. 49
+
+Excepziuns da la pretensiun d’abitar ensemen
 
 La pretensiun d’abitar ensemen tenor ils artitgels 42–44 n’exista betg, sch’i vegnan
 fatgs valair motivs impurtants per lieus da domicil separads e sche la cuminanza da
@@ -1436,8 +1453,8 @@ Excepziun da la premissa da la cumprova linguistica
 
 divergià, sch’i èn avant maun motivs impurtants.
 2 Sco motivs impurtants valan en spezial in impediment, ina malsogna u in’autra
-restricziun che engrevgescha considerablamain l’abilitad d’emprender ina lingua.
 
+restricziun che engrevgescha considerablamain l’abilitad d’emprender ina lingua.
 Art. 50
 
 Schliaziun da la cuminanza da famiglia
@@ -1520,6 +1537,7 @@ nancas ils basegns da l’integraziun e da la protecziun cunter discriminaziun.
 
 per la participaziun da la populaziun estra a la vita publica. Els tiran a niz ils potenzials da la populaziun estra, resguardan la multifariadad e promovan l’atgna responsabladad.
 3 Els promovan las persunas estras cunzunt tar l’acquist da cumpetenzas linguisticas
+
 e d’autras cumpetenzas fundamentalas, tar l’avanzament professiunal e tar la prevenziun da la sanadad; ultra da quai sustegnan els stentas che faciliteschan la chapientscha vicendaivla tranter la populaziun svizra ed estra e lur convivenza.
 4 Las autoritads federalas, chantunalas e communalas, ils partenaris socials, las orga-
 
@@ -1555,8 +1573,8 @@ Gruppas en mira
 
 promoziun da l’integraziun. L’emprim taidla el ils chantuns e las federaziuns communalas.
 2 Tar la promoziun da l’integraziun vegnan resguardads ils basegns spezials da las
-dunnas, dals uffants e dals giuvenils.
 
+dunnas, dals uffants e dals giuvenils.
 Art. 5469
 
 Promoziun da l’integraziun en las structuras regularas
@@ -1619,7 +1637,6 @@ Integrà tras la cifra I da la LF dals 16 da dec. 2016 (integraziun), en vigur d
 23
 
 142.20
-
 Art. 5672
 
 Migraziun
@@ -1632,12 +1649,15 @@ la Confederaziun. El procura ch’ils servetschs federals prendian – ensemen c
 autoritads chantunalas cumpetentas – mesiras per la promoziun da l’integraziun e
 per la protecziun cunter discriminaziun.
 2 Il SEM coordinescha las mesiras dals servetschs federals per la promoziun da
+
 l’integraziun e per la protecziun cunter discriminaziun, cunzunt en ils secturs da la
 segirezza sociala, da la furmaziun professiunala, da la furmaziun supplementara e
 dals fatgs da la sanadad. Ils servetschs federals consulteschan il SEM en cas d’activitads che pon avair consequenzas per l’integraziun.
 3 Il SEM procura per il barat d’infurmaziuns e d’experientschas cun ils chantuns,
+
 cun las vischnancas e cun ulteriuras parts participadas.
 4 Ils chantuns fixeschan la politica d’integraziun en lur champ da cumpetenza. Els
+
 procuran che las autoritads chantunalas prendian – ensemen cun las autoritads communalas cumpetentas – mesiras per la promoziun da l’integraziun e per la protecziun
 cunter discriminaziun. Els designeschan in post da contact per dumondas d’integraziun per il SEM e procuran per il barat d’infurmaziuns e d’experientschas cun las
 vischnancas.
@@ -1654,13 +1674,19 @@ Infurmaziun e cussegliaziun
 persunas estras davart las cundiziuns da viver e da lavurar en Svizra, cunzunt davart
 lur dretgs e davart lur obligaziuns.
 2 Las autoritads cumpetentas infurmeschan las persunas estras davart las purschidas
+
 da la promoziun da l’integraziun.
 3 Ils chantuns procuran per l’emprima infurmaziun da las persunas estras ch’èn
+
 arrivadas da nov en Svizra. La Confederaziun sustegna ils chantuns tar questa
 incumbensa.
-4 La Confederaziun, ils chantuns e las vischnancas infurmeschan la populaziun
+4 La
+
+Confederaziun, ils chantuns e las vischnancas infurmeschan la populaziun
 davart la politica d’integraziun e davart la situaziun speziala da las persunas estras.
+
 5 La Confederaziun, ils chantuns e las vischnancas pon surdar a terzas persunas las
+
 incumbensas tenor ils alineas 1–4.
 
 72
@@ -1685,17 +1711,23 @@ Contribuziuns finanzialas
 
 neas 2 e 3. Questas contribuziuns cumpletteschan las expensas dals chantuns a favur
 da l’integraziun.
-2 Las contribuziuns per persunas admessas provisoricamain, per fugitivs renconuschids e per persunas cun basegn da protecziun che han ina permissiun da dimora,
+2 Las contribuziuns per persunas admessas provisoricamain, per fugitivs renconu-
+
+schids e per persunas cun basegn da protecziun che han ina permissiun da dimora,
 per ils quals la Confederaziun indemnisescha als chantuns ils custs da l’agid social
 tenor l’artitgel 87 da questa lescha e tenor ils artitgels 88 ed 89 LAsil75, vegnan concedidas als chantuns tras pauschalas d’integraziun u tras la finanziaziun da programs
 chantunals d’integraziun. Ellas pon vegnir colliadas cun la cundiziun ch’i vegnian
 cuntanschidas finamiras sociopoliticas, ed ellas pon vegnir restrenschidas a tschertas
 gruppas.
 3 Las ulteriuras contribuziuns vegnan concedidas per finanziar programs chantunals
+
 d’integraziun sco er programs e projects d’impurtanza naziunala che servan a promover l’integraziun da persunas estras, independentamain da lur status. La coordinaziun e la realisaziun d’activitads en il rom da programs e da projects po vegnir
 surdada a terzas persunas.
-4 Il Cussegl federal fixescha l’autezza da las contribuziuns pajadas da la Confederaziun tenor ils alineas 2 e 3.
+4 Il Cussegl federal fixescha l’autezza da las contribuziuns pajadas da la Confedera-
+
+ziun tenor ils alineas 2 e 3.
 5 Il Cussegl federal designescha ils secturs da promoziun en enclegientscha cun ils
+
 chantuns e regla ils detagls da la procedura tenor ils alineas 2 e 3.
 
 Partiziun 276 Premissas d’integraziun
@@ -1744,8 +1776,8 @@ Integrà tras la cifra I da la LF dals 16 da dec. 2016 (integraziun), en vigur d
 Migraziun
 
 3 Il Cussegl federal fixescha las cumpetenzas linguisticas che ston esser avant maun
-per pudair conceder e prolungar ina permissiun.
 
+per pudair conceder e prolungar ina permissiun.
 Art. 58b
 
 Cunvegnas d’integraziun e recumandaziuns d’integraziun
@@ -1755,7 +1787,6 @@ Cunvegnas d’integraziun e recumandaziuns d’integraziun
 las finamiras, las mesiras ed ils termins d’ina promoziun da l’integraziun. Ella regla
 plinavant la finanziaziun.
 2 La cunvegna d’integraziun po cuntegnair cunzunt finamiras concernent l’acquist da
-
 cumpetenzas linguisticas, l’integraziun en scola u areguard l’integraziun professiunala ed economica sco er l’acquist d’enconuschientschas davart las cundiziuns da
 viver, davart il sistem economic e davart l’urden giuridic en Svizra.
 3 Sche las autoritads cumpetentas pretendan la conclusiun d’ina cunvegna d’inte-
@@ -1763,6 +1794,7 @@ viver, davart il sistem economic e davart l’urden giuridic en Svizra.
 graziun, vegn concedida u prolungada la permissiun da dimora pir suenter che la
 cunvegna d’integraziun è concludida.
 4 Las autoritads cumpetentas pon surdar recumandaziuns d’integraziun a persunas
+
 ch’èn suttamessas al champ d’applicaziun da l’artitgel 2 alineas 2 e 3 sco er da l’artitgel 42.
 
 Chapitel 9
@@ -1809,7 +1841,9 @@ Lescha federala davart las persunas estras e l'integraziun
 
 142.20
 
-3 Nagin dretg da documents da viadi n’han persunas che han cuntrafatg considerablamain u repetidamain a la segirezza publica ed a l’urden public en Svizra u a
+3 Nagin dretg da documents da viadi n’han persunas che han cuntrafatg conside-
+
+rablamain u repetidamain a la segirezza publica ed a l’urden public en Svizra u a
 l’exteriur u che pericliteschan tals u che pericliteschan la segirezza interna u externa
 da la Svizra u ch’èn vegnidas sentenziadas cun vigur legala ad in’expulsiun tenor
 l’artitgel 66a u 66abis CP80 u tenor l’artitgel 49a u 49abis LPM81.82
@@ -1824,6 +1858,7 @@ dals dets da la persuna che posseda il document. Er las ulteriuras datas tenor l
 Lescha federala dals 22 da zercladur 2011 davart ils documents d’identitad vala
 tenor il senn.85
 6 Il Cussegl federal fixescha tge tips da documents da viadi per persunas estras che
+
 han da vegnir munids cun in chip da datas e tge datas che duain vegnir arcunadas sin
 il chip.86
 
@@ -1888,9 +1923,9 @@ da persunas tenor l’artitgel 30 alinea 1 litera d ed e.
 
 3 L’agid per il return e per la reintegraziun cumpiglia:
 
-la cussegliaziun per il return tenor l’artitgel 93 alinea 1 litera a LAsil87;
-
 a.
+
+la cussegliaziun per il return tenor l’artitgel 93 alinea 1 litera a LAsil87;
 
 abis. l’access als projects en Svizra per mantegnair l’abilitad da returnar tenor
 l’artitgel 93 alinea 1 litera b LAsil;
@@ -1918,13 +1953,14 @@ Art. 61
 Scadenza da las permissiuns
 
 Ina permissiun scada:
-a.
 
 87
 88
 89
 
 28
+
+a.
 
 cun annunziar la partenza per l’exteriur;
 
@@ -1968,9 +2004,12 @@ Scadenza dal dretg da dimora da burgais da la UE e da la AECL
 ina permissiun da dimora curta scada 6 mais suenter che la relaziun da lavur è vegnida terminada nunvoluntarmain. Il dretg da dimora da burgais dals stadis commembers da la UE e da la AECL cun ina permissiun da dimora scada 6 mais suenter che
 la relaziun da lavur è vegnida terminada nunvoluntarmain, sche quella finescha
 avant la scadenza dals emprims 12 mais da la dimora.
-2 Sche l’indemnisaziun da dischoccupaziun vegn pajada vinavant er suenter la scadenza dals 6 mais tenor l’alinea 1, scada il dretg da dimora cun la fin dal pajament
+2 Sche l’indemnisaziun da dischoccupaziun vegn pajada vinavant er suenter la sca-
+
+denza dals 6 mais tenor l’alinea 1, scada il dretg da dimora cun la fin dal pajament
 da questa indemnisaziun.
 3 A partir da la terminaziun da la relaziun da lavur fin a la scadenza dal dretg da
+
 dimora tenor ils alineas 1 e 2 n’exista nagin dretg d’agid social.
 4 Sche la relaziun da lavur vegn terminada nunvoluntarmain suenter ils emprims
 
@@ -1979,9 +2018,9 @@ da la UE e da la AECL cun ina permissiun da dimora 6 mais suenter la terminaziun
 da la relaziun da lavur. Sche l’indemnisaziun da dischoccupaziun vegn pajada vinavant er suenter la scadenza dals 6 mais, scada il dretg da dimora 6 mais suenter la fin
 dal pajament da questa indemnisaziun.
 5 Ils alineas 1–4 na valan betg, sche la relaziun da lavur vegn terminada pervia d’ina
+
 incapacitad da lavurar temporara en consequenza da malsogna, d’accident u d’invaliditad, sco er per persunas che pon sa referir ad in dretg da restar tenor la Cunvegna
 dals 21 da zercladur 199995 tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas (CLC) u
-
 90
 
 91
@@ -2101,7 +2140,7 @@ dretg da burgais svizzer u il dretg da burgais svizzer è vegnì retratg ad ella
 sin basa d’ina disposiziun legalmain valaivla pronunziada en il rom d’ina
 annullaziun tenor l’artitgel 36 da la Lescha federala dals 20 da zercladur
 2014104 davart il dretg da burgais svizzer;
-e.105 in’expulsiun è vegnida pronunziada cunter la persuna estra.
+e.105 ...
 2 La permissiun da domicil po vegnir revocada e remplazzada tras ina permissiun da
 
 dimora, sch’ils criteris d’integraziun da l’artitgel 58a n’èn betg ademplids.106
@@ -2124,7 +2163,6 @@ sche:
 103
 104
 105
-
 106
 107
 
@@ -2139,14 +2177,18 @@ b.
 ina persuna estra n’ademplescha betg u betg pli las premissas per entrar en
 Svizra (art. 5);
 
+c.
+
+ina permissiun vegn refusada ad ina persuna estra u ina permissiun vegn
+revocada u betg pli prolungada suenter ina dimora permessa.
+
 Versiun tenor la cifra IV 3 da la LF dals 19 da zer. 2015 (midada dal dretg da sancziuns),
 en vigur dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
 Integrà tras la cifra II 1 da l’agiunta da la LF dals 20 da zer. 2014 davart il dretg da burgais,
 en vigur dapi il 1. da schan. 2018 (AS 2016 2561; BBl 2011 2825).
 SR 141.0
-Oriundamain: lit. d. Versiun tenor cifra 1 da l’agiunta da la LF dals 19 da zer. 2015
-(midada dal dretg da sancziuns), en vigur dapi il 1. da schan. 2018 (AS 2016 1249;
-BBl 2012 4721).
+Oriundamain: lit. d. Abolì tenor la cifra IV 3 da la LF dals 19 da zer. 2015 (midada dal
+dretg da sancziuns), cun effect dapi il 1. da schan. 2018 (AS 2016 1249; BBl 2012 4721).
 Versiun tenor la cifra I da la LF dals 16 da dec. 2016 (integraziun), en vigur dapi il
 1. da schan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
 Integrà tras la cifra 1 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da
@@ -2160,12 +2202,7 @@ da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi 
 
 142.20
 
-c.
-
 Migraziun
-
-ina permissiun vegn refusada ad ina persuna estra u ina permissiun vegn
-revocada u betg pli prolungada suenter ina dimora permessa.
 
 2 Sche las persunas estras che sa trategnan illegalmain en Svizra possedan in titel da
 
@@ -2185,8 +2222,8 @@ da recurs decida entaifer 10 dis, sche l’effect suspensiv duai tuttina vegnir 
 chantunalas cumpetentas immediatamain ina persuna da confidenza che defenda lur
 interess per la durada da la procedura da spedida.
 5 Il Cussegl federal definescha la rolla, las cumpetenzas e las incumbensas da la
-persuna da confidenza tenor l’alinea 4.110
 
+persuna da confidenza tenor l’alinea 4.110
 Art. 64a111
 
 Spedida sin basa da las cunvegnas d’associaziun a la
@@ -2198,7 +2235,10 @@ taziun da Dublin (al. 4) è cumpetent – sin basa da las disposiziuns da l’Or
 (UE) nr. 604/2013112 – da realisar ina procedura d’asil e da spedida (stadi da
 Dublin), decretescha il SEM ina disposiziun da spedida cunter ina persuna che sa
 trategna illegalmain en Svizra.113
+2 In recurs sto vegnir inoltrà entaifer 5 dis da lavur suenter l’avertura da la dispo-
 
+siziun. Il recurs n’ha betg in effect suspensiv. Entaifer il termin da recurs po la persuna estra dumandar da conceder l’effect suspensiv. Il Tribunal administrativ federal
+decida davart ina tala dumonda entaifer 5 dis da lavur suenter ch’ella è vegnida
 109
 110
 
@@ -2228,18 +2268,15 @@ Lescha federala davart las persunas estras e l'integraziun
 
 142.20
 
-2 In recurs sto vegnir inoltrà entaifer 5 dis da lavur suenter l’avertura da la dispo-
-
-siziun. Il recurs n’ha betg in effect suspensiv. Entaifer il termin da recurs po la persuna estra dumandar da conceder l’effect suspensiv. Il Tribunal administrativ federal
-decida davart ina tala dumonda entaifer 5 dis da lavur suenter ch’ella è vegnida
 inoltrada. Sche l’effect suspensiv na vegn betg concedì entaifer quest termin, po la
 spedida vegnir exequida.
 3 Cumpetent per exequir la spedida e, sche necessari, per garantir il pajament e la
+
 finanziaziun da l’agid social u da l’agid d’urgenza è il chantun da dimora da la persuna pertutgada.
 3bis Per persunas minorennas betg accumpagnadas è applitgabel l’artitgel 64 alinea 4.114
 4 Las cunvegnas d’associaziun a la reglamentaziun da Schengen èn inditgadas en
-l’agiunta 1 cifra 2.
 
+l’agiunta 1 cifra 2.
 Art. 64b115
 
 Disposiziun da spedida cun in formular da standard
@@ -2262,7 +2299,9 @@ la Svezia u da l’Ungaria;
 
 b.117 l’entrada è vegnida refusada precedentamain ad ellas tenor l’artitgel 14 dal
 Codex da cunfin tenor Schengen118.
-2 Sche la persuna pertutgada pretenda quai immediatamain, vegn decretada ina
+2 Sche
+
+la persuna pertutgada pretenda quai immediatamain, vegn decretada ina
 disposiziun cun in formular da standard (art. 64b).
 
 114
@@ -2306,8 +2345,8 @@ Termin da partenza ed execuziun immediata
 prolungà, sche circumstanzas spezialas sco la situaziun famigliara, problems da la
 sanadad u ina durada lunga da la dimora pretendan quai.
 2 La spedida po vegnir exequida immediatamain u i po vegnir fixà in termin da
-partenza da pli pauc che 7 dis, sche:
 
+partenza da pli pauc che 7 dis, sche:
 a.
 
 la persuna pertutgada è in privel per la segirezza publica e per l’urden public
@@ -2339,9 +2378,10 @@ Art. 64e122
 Obligaziuns suenter l’avertura d’ina disposiziun da spedida
 
 L’autoritad cumpetenta po obligar persunas estras suenter che la disposiziun da spedida è vegnida averta:
-a.
 
 119
+
+a.
 
 da s’annunziar regularmain tar in’autoritad;
 
@@ -2379,9 +2419,9 @@ Translaziun da la disposiziun da spedida
 da – translatada en scrit u a bucca en ina lingua che vegn chapida da la persuna
 pertutgada u ch’ins po far quint ch’ella vegnia chapida da la persuna pertutgada.
 2 Sche la disposiziun da spedida vegn averta cun in formular da standard tenor
+
 l’artitgel 64b, na vegn ella betg translatada. A las persunas pertutgadas sto vegnir
 consegnà in fegl d’infurmaziun cun explicaziuns davart la disposiziun da spedida.
-
 Art. 65124
 
 Refusa d’entrar en Svizra e spedida a la plazza aviatica
@@ -2474,16 +2514,17 @@ c.
 El po vegnir disponì per ina perioda pli lunga, sche la persuna pertutgada è in privel
 gravant per la segirezza publica e per l’urden public.
 4 Per mantegnair la segirezza interna u externa da la Svizra po l’Uffizi federal da
+
 polizia (fedpol) disponer in scumond d’entrar en Svizra envers persunas estras; el
 consultescha ordavant il Servetsch d’infurmaziun da la Confederaziun (SIC). Il
 fedpol po disponer scumonds d’entrar en Svizra per ina durada da dapli che 5 onns
 ed en cas gravants per ina durada illimitada.
 5 Per motivs umanitars u per auters motivs impurtants po l’autoritad disponenta
+
 desister excepziunalmain da decretar in scumond d’entrar en Svizra u abolir definitivamain u temporarmain in scumond d’entrar en Svizra. En quest connex ston
 vegnir considerads en spezial ils motivs che han chaschunà il scumond d’entrar en
 Svizra sco er la protecziun da la segirezza publica e da l’urden public ed il mantegniment da la segirezza interna u externa da la Svizra e vegnir cumparegliads cun ils
 interess privats da la persuna pertutgada.132
-
 Art. 68
 
 Expulsiun
@@ -2518,6 +2559,7 @@ Lescha federala davart las persunas estras e l'integraziun
 u illimitada. L’autoritad che dispona po abolir temporarmain il scumond d’entrar en
 Svizra, sch’i èn avant maun motivs impurtants.
 4 Sche la persuna pertutgada ha cuntrafatg considerablamain u repetidamain a la
+
 segirezza publica ed a l’urden public u ha periclità tals u ha periclità la segirezza
 interna u externa, po l’expulsiun vegnir exequida immediatamain.
 
@@ -2542,6 +2584,7 @@ ellas sa chattan en arrest tenor ils artitgels 76 e 77 ed igl è avant maun ina
 decisiun d’expulsiun u da spedida cun vigur legala.
 
 2 Sche persunas estras han la pussaivladad da bandunar la Svizra legalmain en plirs
+
 stadis, las po l’autoritad cumpetenta expulsar en il pajais da lur tscherna.
 3 L’autoritad cumpetenta po suspender l’expulsiun per in tschert temp, sche circum-
 
@@ -2581,13 +2624,14 @@ da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi 
 
 Migraziun
 
-2 Sche l’emprima instanza ha pronunzià ina decisiun, po l’autoritad giudiziala ordinar la perquisiziun d’ina abitaziun u d’auters locals, sch’igl exista in suspect che la
+2 Sche l’emprima instanza ha pronunzià ina decisiun, po l’autoritad giudiziala ordi-
+
+nar la perquisiziun d’ina abitaziun u d’auters locals, sch’igl exista in suspect che la
 persuna che sto vegnir spedida u expulsada sa zuppia là ubain ch’i vegnian zuppads
 là documents da viadi e d’identitad ch’èn necessaris per la procedura e per l’execuziun.137
+Art. 71
 
 Sustegn da la Confederaziun per las autoritads executivas
-
-Art. 71
 
 Il Departament federal da giustia e polizia (DFGP) sustegna ils chantuns che han
 l’incumbensa d’exequir ina spedida, in’expulsiun tenor questa lescha u in’expulsiun
@@ -2668,11 +2712,11 @@ Transmissiun da datas medicinalas per giuditgar l’abilitad da vegnir
 transportà
 
 1 La persuna medicinala spezialisada che fa il tractament transmetta sin dumonda las
+
 datas medicinalas da las persunas cun ina decisiun da spedida u d’expulsiun cun
 vigur legala, ch’èn necessarias per giuditgar lur abilitad da vegnir transportadas, a
 las suandantas autoritads, uschenavant che quellas dovran las datas per ademplir lur
 incumbensas legalas:
-
 a.
 
 autoritads chantunalas cumpetentas per la spedida u per l’expulsiun;
@@ -2725,6 +2769,7 @@ dapi ils 24 da schan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 3709).
 Migraziun
 
 2 La persuna dastga vegnir tegnida en fermanza mo per la durada da la cooperaziun
+
 u da l’interrogaziun necessaria sco er per il transport ch’è eventualmain necessari,
 maximalmain dentant 3 dis.
 3 Sch’ina persuna vegn tegnida en fermanza, sto ella:
@@ -2743,20 +2788,21 @@ sch’ella basegna agid.
 survegnir avant la pussaivladad da liquidar u da laschar liquidar chaussas persunalas
 urgentas.
 5 Sin dumonda sto l’autoritad giudiziala cumpetenta controllar posteriuramain la
+
 legitimitad da la fermanza.
 6 La durada da la fermanza na vegn betg messa a quint a la durada d’in eventual
+
 arrest d’expulsiun, d’in eventual arrest preparatoric u d’in eventual arrest pervia
 d’insubordinaziun.
-
 Art. 74
 
 Assegnaziun d’in lieu da dimora e scumond d’entrar en in tschert
 territori
 
 1 L’autoritad chantunala cumpetenta po far la cundiziun ad ina persuna estra da betg
+
 bandunar in territori ch’è vegnì assegnà ad ella u da betg entrar en in tschert territori,
 sche:
-
 a.
 
 ella n’ha nagina permissiun da dimora curta, nagina permissiun da dimora u
@@ -2784,6 +2830,7 @@ Lescha federala davart las persunas estras e l'integraziun
 142.20
 
 2 Questas mesiras vegnan ordinadas da l’autoritad da quel chantun ch’è responsabel
+
 per exequir la spedida u l’expulsiun. Per persunas che sa trategnan en centers d’accoglientscha e da procedura149 ubain en centers spezials tenor l’artitgel 26 alinea 1bis
 LAsil150, è responsabel il chantun, nua che quest center sa chatta. Il scumond
 d’entrar en in tschert territori po vegnir decretà er da l’autoritad da quel chantun, en
@@ -2879,8 +2926,8 @@ h.
 
 1bis …156
 2 L’autoritad cumpetenta decida senza retard davart il dretg da dimora da la persuna
-
 arrestada.
+
 Art. 76
 
 Arrest d’expulsiun
@@ -3024,7 +3071,9 @@ c.
 mesiras main rigurusas na pon betg vegnir applitgadas en moda efficazia
 (art. 28 al. 2 da l’Ordinaziun [UE] nr. 604/2013169).
 
-2 Ils suandants indizis concrets laschan temair che la persuna pertutgada veglia mitschar da l’execuziun da la spedida:
+2 Ils suandants indizis concrets laschan temair che la persuna pertutgada veglia mi-
+
+tschar da l’execuziun da la spedida:
 
 168
 
@@ -3088,8 +3137,9 @@ Lescha federala davart las persunas estras e l'integraziun
 
 142.20
 
-3 A partir da l’ordinaziun da l’arrest po la persuna pertutgada vegnir laschada vinavant en arrest u vegnir prendida en arrest per ina durada da maximalmain:
+3 A partir da l’ordinaziun da l’arrest po la persuna pertutgada vegnir laschada vina-
 
+vant en arrest u vegnir prendida en arrest per ina durada da maximalmain:
 a.
 
 7 emnas durant la preparaziun da la decisiun davart la cumpetenza per la
@@ -3129,8 +3179,8 @@ Arrest d’expulsiun en cas che la cooperaziun manca tar la
 procuraziun dals documents da viadi
 
 1 Per garantir l’execuziun da la spedida u da l’expulsiun po l’autoritad chantunala
-cumpetenta arrestar ina persuna, sche:
 
+cumpetenta arrestar ina persuna, sche:
 a.
 
 ina decisiun executabla è avant maun;
@@ -3145,6 +3195,7 @@ ella ha stuì procurar ils documents da viadi per questa persuna.
 
 2 L’arrest dastga durar maximalmain 60 dis.
 3 Las mesiras ch’èn necessarias per exequir la spedida u l’expulsiun ston vegnir
+
 prendidas immediatamain.
 
 171
@@ -3158,7 +3209,6 @@ ABl. L 222 dals 5 da sett. 2003, p. 3.
 45
 
 142.20
-
 Art. 78
 
 Migraziun
@@ -3173,10 +3223,12 @@ ch’ella adempleschia l’obligaziun da partir da la Svizra, premess che l’or
 l’arrest d’expulsiun na saja betg admessa e ch’ina autra mesira main severa n’haja
 nagin success.174
 2 L’arrest po vegnir ordinà per 1 mais. Cun il consentiment da l’autoritad chantunala
+
 giudiziala po el vegnir prolungà per mintgamai 2 mais, sche la persuna pertutgada
 n’è vinavant betg pronta da midar ses cumportament e da partir da la Svizra.
 L’artitgel 79 resta resalvà.175
 3 L’arrest e sia prolungaziun vegnan ordinads da l’autoritad da quel chantun ch’è
+
 responsabel per l’execuziun da la spedida u da l’expulsiun. Sch’ina persuna pertutgada è gia en arrest sin basa da l’artitgel 75, 76 u 77, po ella vegnir laschada vinavant en arrest, sche las premissas da l’alinea 1 èn ademplidas.176
 4 L’emprima ordinaziun da l’arrest sto vegnir controllada d’ina autoritad giudiziala il
 pli tard suenter 96 uras, e quai sin basa d’ina tractativa a bucca. Sin dumonda da la
@@ -3232,12 +3284,11 @@ Durada maximala da l’arrest
 
 pervia d’insubordinaziun tenor l’artitgel 78 na dastgan betg surpassar ensemen la
 durada maximala d’arrest da 24 mais.
-2 La durada
-
-maximala da l’arrest po vegnir prolungada cun il consentiment da
+2 La durada maximala da l’arrest po vegnir prolungada cun il consentiment da
 l’autoritad giudiziala chantunala per ina tscherta durada, dentant maximalmain per
 12 mais, per persunas minorennas tranter 15 e 18 onns per maximalmain 6 mais,
 sche:
+
 a.
 
 la persuna pertutgada na cooperescha betg cun l’autoritad cumpetenta;
@@ -3258,10 +3309,13 @@ LAsil178, è responsabel per l’ordinaziun da l’arrest preparatoric (art. 75)
 nua ch’il center sa chatta. En ils cas tenor l’artitgel 76 alinea 1 litera b cifra 5 vegn
 l’arrest ordinà dal SEM.179
 2 La legitimitad e la commensurabladad da l’arrest ston vegnir controlladas d’ina
+
 autoritad giudiziala il pli tard suenter 96 uras, e quai sin basa d’ina tractativa a
 bucca. Sche l’arrest d’expulsiun è vegnì ordinà tenor l’artitgel 77, vegn la procedura
 per controllar l’arrest fatga en scrit.180
-2bis En cas d’in arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 sa drizzan la procedura per controllar la legitimitad e la commensurabladad da l’arrest sco er la
+2bis En cas d’in arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 sa drizzan la pro-
+
+cedura per controllar la legitimitad e la commensurabladad da l’arrest sco er la
 cumpetenza respectiva tenor ils artitgels 105, 108, 109 e 111 LAsil.181
 
 177
@@ -3299,6 +3353,7 @@ BBl 2014 2675).
 Migraziun
 
 3 L’autoritad giudiziala po renunziar ad ina tractativa a bucca, sche l’expulsiun vegn
+
 previsiblamain a succeder entaifer 8 dis suenter l’ordinaziun da l’arrest e sche la persuna pertutgada ha declerà en scrit ch’ella saja d’accord cun quai. Sche l’expulsiun
 na po betg vegnir fatga entaifer quest termin, sto ina tractativa a bucca vegnir prendida suenter il pli tard 12 dis suenter l’ordinaziun da l’arrest.
 4 Tar la controlla d’ina decisiun davart l’ordinaziun, davart la cuntinuaziun e davart
@@ -3306,7 +3361,9 @@ na po betg vegnir fatga entaifer quest termin, sto ina tractativa a bucca vegnir
 l’aboliziun da l’arrest resguarda l’autoritad giudiziala er las relaziuns famigliaras da
 la persuna arrestada e las circumstanzas da l’execuziun da l’arrest. Igl è exclus d’ordinar in arrest preparatoric, in arrest d’expulsiun u in arrest pervia d’insubordinaziun
 envers uffants e giuvenils che n’han betg anc cumplenì 15 onns.182
-5 1 mais suenter che l’arrest è vegnì controllà po la persuna arrestada inoltrar ina dumonda da vegnir relaschada da l’arrest. Davart la dumonda sto l’autoritad giudiziala
+5 1 mais suenter che l’arrest è vegnì controllà po la persuna arrestada inoltrar ina du-
+
+monda da vegnir relaschada da l’arrest. Davart la dumonda sto l’autoritad giudiziala
 decider entaifer 8 dis da lavur sin basa d’ina tractativa a bucca. Ina nova dumonda
 da vegnir relaschà da l’arrest po vegnir fatga suenter 1 mais en cas da l’arrest tenor
 l’artitgel 75 u suenter 2 mais en cas da l’arrest tenor l’artitgel 76.
@@ -3344,7 +3401,9 @@ en cas da persunas ch’èn vegnidas attribuidas ad in chantun u che sa trategna
 en in chantun senza avair inoltrà ina dumonda d’asil (art. 64a): il chantun
 correspundent.
 
-2 Sche l’arrest è vegnì ordinà dal SEM, sa drizzan la procedura per controllar la legitimitad e la commensurabladad da l’arrest sco er la cumpetenza correspundenta
+2 Sche l’arrest è vegnì ordinà dal SEM, sa drizzan la procedura per controllar la le-
+
+gitimitad e la commensurabladad da l’arrest sco er la cumpetenza correspundenta
 tenor ils artitgels 105, 108, 109 e 111 LAsil.
 
 182
@@ -3369,7 +3428,6 @@ stada – la legitimitad e la commensurabladad da l’arrest controlladas d’in
 giudiziala en ina procedura en scrit. Questa controlla po vegnir dumandada da tut
 temp.
 4 La persuna arrestada po inoltrar da tut temp ina dumonda da vegnir relaschada da
-
 l’arrest. Davart la dumonda sto l’autoritad giudiziala decider entaifer 8 dis da lavur
 en ina procedura en scrit.
 5 L’ordinaziun da l’arrest envers uffants e giuvenils sut 15 onns è exclusa.
@@ -3405,10 +3463,12 @@ Cundiziuns d’arrest
 stada e che sa chatta en Svizra vegnia infurmada. La persuna arrestada po avair contact a bucca u en scrit cun sia represchentanza legala sco er cun confamigliars e cun
 autoritads consularas.
 2 L’arrest sto vegnir exequì en localitads adattadas. Il regruppament cun persunas en
+
 l’arrest d’inquisiziun u en l’execuziun d’in chasti sto sche pussaivel vegnir evità e
 dastga vegnir ordinà sin il pli transitoricamain e per superar stretgas en il sectur da
 l’arrest administrativ.186
 3 Concepind l’arrest stoi vegnir tegnì quint dals basegns da persunas che basegnan
+
 protecziun, da persunas minorennas betg accumpagnadas e da famiglias cun uffants
 minorens.187
 
@@ -3452,9 +3512,9 @@ l’execuziun da l’arrest preparatoric, da l’arrest d’expulsiun e da l’a
 federala dals 5 d’october 1984192 davart las prestaziuns da la Confederaziun per
 l’execuziun da chastis e da mesiras.
 2 La Confederaziun sa participescha cun ina pauschala per di vi dals custs da gestiun
+
 dals chantuns per exequir l’arrest preparatoric, l’arrest d’expulsiun e l’arrest pervia
 d’insubordinaziun sco er la fermanza da curta durada. La pauschala vegn pajada per:
-
 a.
 
 requirents d’asil;
@@ -3523,14 +3583,14 @@ internaziunalas da la Svizra.
 concretamain tras situaziuns da guerra, da guerra civila, da violenza generala e tras
 situaziuns medicinalas d’urgenza en il stadi d’origin u da derivanza.
 5 Il Cussegl federal designescha stadis d’origin u da derivanza u territoris da quests
+
 stadis, en ils quals in return è pussaivel. Sche persunas estras spedidas u expulsadas
 derivan d’in da quests stadis u d’in stadi commember da la UE u da la AECL, èsi per
 regla pussaivel d’exequir la spedida u l’expulsiun.194
 5bis Il Cussegl federal controllescha periodicamain il conclus tenor l’alinea 5.195
 6 L’admissiun provisorica po vegnir dumandada da las autoritads chantunalas.
-7 L’admissiun provisorica tenor ils alineas 2 e 4 na vegn betg disponida, sche la per-
+7 L’admissiun provisorica tenor ils alineas 2 e 4 na vegn betg disponida, sche la persuna estra spedida u expulsada:
 
-suna estra spedida u expulsada:
 a.196 è vegnida sentenziada en Svizra u a l’exteriur ad in chasti da detenziun d’ina
 durada pli lunga u igl è vegnida ordinada ina mesira penala en il senn dals
 artitgels 59–61 u 64 CP197 cunter ella;
@@ -3604,6 +3664,7 @@ l’admissiun provisorica, perquai che l’execuziun n’è betg raschunaivla u 
 pussaivla (art. 83 al. 2 e 4), ed ordinar l’execuziun da la spedida, sche motivs tenor
 l’artitgel 83 alinea 7 èn dads.202
 4 L’admissiun provisorica scada, sche la persuna estra parta definitivamain da la
+
 Svizra, sch’ella sa trategna passa 2 mais senza permissiun a l’exteriur u sch’ella survegn ina permissiun da dimora.203
 5 Dumondas per conceder ina permissiun da dimora che vegnan inoltradas da persu-
 
@@ -3619,8 +3680,10 @@ Concepziun da l’admissiun provisorica
 al. 2) vegn emess dal chantun da dimora per maximalmain 12 mais per la controlla e
 vegn prolungà cun resalva da l’artitgel 84.
 2 Per reparter las persunas ch’èn admessas provisoricamain è applitgabel l’artitgel 27
+
 LAsil204 tenor il senn.
 3 Las persunas ch’èn admessas provisoricamain ston inoltrar la dumonda da midar il
+
 chantun tar il SEM. Cun resalva da l’alinea 4 decida quel definitivamain davart la
 midada dal chantun suenter avair tadlà ils chantuns pertutgads.
 4 La decisiun davart la midada dal chantun po vegnir contestada mo cun la motiva-
@@ -3650,10 +3713,11 @@ domicil en il territori dal chantun d’enfin ussa u dal chantun assegnà. Las a
 chantunalas pon attribuir in lieu da domicil u in alloschi entaifer il chantun a las persunas admessas provisoricamain che n’èn betg vegnidas renconuschidas sco fugitivs
 e che retiran agid social.205
 6 …206
-7 Per conjugals e per uffants nubils sut 18 onns da persunas ch’èn admessas provisoricamain e da fugitivs ch’èn admess provisoricamain dastga la reuniun avair lieu il
+7 Per conjugals e per uffants nubils sut 18 onns da persunas ch’èn admessas proviso-
+
+ricamain e da fugitivs ch’èn admess provisoricamain dastga la reuniun avair lieu il
 pli baud 3 onns suenter l’ordinaziun da l’admissiun provisorica e vegnir inclus en
 quella, sche:
-
 a.
 
 els abiteschan ensemen cun talas persunas;
@@ -3676,6 +3740,7 @@ l’alinea 7 litera d – l’annunzia ad ina purschida da promoziun linguistica
 sut 18 onns. Da questa premissa poi ultra da quai vegnir divergià, sch’i èn avant
 maun motivs impurtants tenor l’artitgel 49a alinea 2.211
 8 Sche la controlla da la reuniun tenor l’alinea 7 porta indizis ch’igl existia in motiv
+
 da nunvalaivladad tenor l’artitgel 105 cifra 5 u 6 CCS212, annunzia il SEM quai a
 l’autoritad cumpetenta tenor l’artitgel 106 CCS. La dumonda per la reuniun vegn
 sistida, fin che questa autoritad ha prendì ina decisiun. Sche l’autoritad porta plant,
@@ -3738,8 +3803,10 @@ c.
 il lieu da lavur.
 
 3 Il patrun sto agiuntar a l’annunzia ina decleraziun ch’el enconuschia las cundiziuns
+
 da salari e da lavur usitadas al lieu, en la professiun ed en la branscha e ch’el s’obligheschia d’observar quellas.
 4 Als organs da controlla ch’èn responsabels per examinar che las cundiziuns da
+
 salari e da lavur vegnian observadas, transmetta l’autoritad tenor l’alinea 2 immediatamain ina copia da l’annunzia.
 5 Il Cussegl federal designescha ils organs da controlla responsabels.
 6 El regla la procedura d’annunzia.
@@ -3757,9 +3824,8 @@ pli bassa che la tariffa per la populaziun indigena. Per fugitivs ch’èn admes
 66abis CP216 u tenor l’artitgel 49a u 49abis LPM217 valan – areguard il standard da
 l’agid social – las medemas disposiziuns sco per fugitivs che han survegnì asil da la
 Svizra.218
-2 Areguard
+2 Areguard l’assicuranza obligatorica da persunas malsaunas per persunas ch’èn
 
-l’assicuranza obligatorica da persunas malsaunas per persunas ch’èn
 admessas provisoricamain èn applitgablas las disposiziuns correspundentas davart
 ils requirents d’asil tenor la LAsil e tenor la Lescha federala dals 18 da mars 1994219
 davart l’assicuranza da malsauns.
@@ -3817,6 +3883,7 @@ Taxa speziala sin valurs da facultad
 
 valurs da facultad tenor l’artitgel 86 LAsil228. Las disposiziuns dal 5. chapitel 2. secziun e dal 10. chapitel da la LAsil sco er l’artitgel 112a LAsil èn applitgabels.
 2 L’obligaziun da pajar la taxa speziala vala durant maximalmain 10 onns suenter
+
 l’entrada en Svizra.
 
 220
@@ -3896,6 +3963,7 @@ Obligaziun da diligenza da vart dals patruns sco er da vart da las
 persunas che retschaivan servetschs
 
 1 Avant che la persuna estra entra en plazza sto il patrun sa persvader che la persuna
+
 estra haja il dretg da pratitgar in’activitad da gudogn en Svizra, e quai cun prender
 invista dal document da legitimaziun u cun dumandar las autoritads cumpetentas.
 2 Tgi che fa diever d’in servetsch transcunfinal sto sa persvader che la persuna estra
@@ -3946,9 +4014,9 @@ la surpigliada dals custs betg cuvrids per l’accumpagnament necessari sco er
 ils custs usitads da vita e d’assistenza fin a la partenza da la Svizra u fin a
 l’entrada en Svizra.
 
-3 Sch’ina interpresa d’aviaziun na po betg cumprovar ch’ella haja ademplì sia obligaziun da diligenza, sto ella surpigliar supplementarmain:234
+3 Sch’ina interpresa d’aviaziun na po betg cumprovar ch’ella haja ademplì sia obli-
 
-a.
+gaziun da diligenza, sto ella surpigliar supplementarmain:234
 
 230
 
@@ -3958,6 +4026,8 @@ a.
 233
 
 234
+
+a.
 
 ils custs da vita e d’assistenza che n’èn betg cuvrids e ch’èn vegnids purtads
 da las autoritads federalas u chantunalas, e quai fin ad ina dimora da 6 mais,
@@ -4074,8 +4144,8 @@ Diever dal bainappreziar
 
 ress publics e las relaziuns persunalas sco er l’integraziun da las persunas estras.241
 2 Sch’ina mesira è giustifitgada, ma betg adequata a las circumstanzas, po la persuna
-pertutgada vegnir admonida, e quai cun smanatschar questa mesira.
 
+pertutgada vegnir admonida, e quai cun smanatschar questa mesira.
 Art. 97
 
 Agid uffizial e communicaziun da datas242
@@ -4089,8 +4159,8 @@ e sa dattan – sin dumonda – invista da las actas uffizialas.
 das da communitgar las datas e las infurmaziuns ch’èn necessarias per exequir
 questa lescha.
 3 Il Cussegl federal determinescha tge datas che ston vegnir communitgadas a las
-autoritads tenor l’alinea 1 en connex cun:
 
+autoritads tenor l’alinea 1 en connex cun:
 a.
 
 l’avertura d’inquisiziuns penalas;
@@ -4145,7 +4215,9 @@ Repartiziun da las incumbensas
 1 Il
 
 SEM è cumpetent per tut las incumbensas che n’èn betg resalvadas expressivamain ad autras autoritads federalas u a las autoritads chantunalas.
+
 2 Il Cussegl federal regla l’entrada en Svizra e la partenza da la Svizra, l’admissiun
+
 sco er la dimora da persunas che – tenor l’artitgel 2 alinea 2 da la Lescha dals 22 da
 zercladur 2007251 davart il stadi ospitant – profitan da privilegis, d’immunitads e da
 facilitaziuns.252
@@ -4233,6 +4305,7 @@ respedir il passaport al possessur a la fin da la procedura.
 
 DFAE ed il SEM procuran che las prescripziuns davart la protecziun e la
 segirezza da las datas vegnian observadas da las terzas persunas incumbensadas.
+
 3 Il Cussegl federal determinescha sut tge cundiziuns che terzas persunas pon vegnir
 
 incaricadas cun las incumbensas tenor l’alinea 1.
@@ -4264,10 +4337,12 @@ Art. 100
 Contracts internaziunals256
 
 1 Il Cussegl federal promova partenadis da migraziun bilaterals e multilaterals cun
+
 auters stadis. El po far cunvegnas per rinforzar la collavuraziun en il sectur da la
 migraziun sco er per reducir la migraziun illegala e sias consequenzas negativas.
-2 Il Cussegl federal po far cunvegnas cun stadis esters u cun organisaziuns internaziunalas davart:257
+2 Il Cussegl federal po far cunvegnas cun stadis esters u cun organisaziuns interna-
 
+ziunalas davart:257
 a.
 
 l’obligaziun da visum e l’execuziun da la controlla da cunfin;
@@ -4372,6 +4447,7 @@ migraziun; latiers tutgan en spezial las cumissiuns chantunalas e communalas da
 persunas estras ch’èn activas en il sectur da l’integraziun. Ella sa participescha al
 barat d’opiniuns e d’experientschas sin plaun internaziunal.
 4 La cumissiun po vegnir tadlada davart las dumondas da princip che concernan la
+
 promoziun da l’integraziun. Ella è autorisada da dumandar il SEM contribuziuns
 finanzialas per realisar projects d’integraziun d’impurtanza naziunala.
 5 Il Cussegl federal po attribuir ulteriuras incumbensas a la cumissiun.
@@ -4412,13 +4488,16 @@ Art. 102
 Registraziun da datas per l’identificaziun e per la determinaziun da
 la vegliadetgna265
 
-1 Per constatar e per segirar l’identitad d’ina persuna estra pon las autoritads cumpetentas ordinar da registrar datas biometricas en connex cun la controlla da las premissas
+1 Per constatar e per segirar l’identitad d’ina persuna estra pon las autoritads cumpeten-
+
+tas ordinar da registrar datas biometricas en connex cun la controlla da las premissas
 per entrar en Svizra sco er en connex cun proceduras tenor il dretg da persunas estras.
 1bis Sch’i dat indizis ch’ina persuna estra che pretenda dad esser minorenna haja gia
 cuntanschì la maiorennitad, pon las autoritads cumpetentas laschar far in’expertisa
 per determinar la vegliadetgna.266
-2 Il Cussegl federal fixescha, tge datas biometricas tenor l’alinea 1 che vegnan registradas, ed el regla l’access.267
+2 Il Cussegl federal fixescha, tge datas biometricas tenor l’alinea 1 che vegnan regi-
 
+stradas, ed el regla l’access.267
 Art. 102a268
 
 Datas biometricas per documents da legitimaziun
@@ -4516,7 +4595,9 @@ la communicaziun pon ellas trametter vinavant las datas correspundentas.271
 
 utilisadas per ina procedura penala pendenta, per ina procedura d’asil pendenta u per
 ina procedura pendenta tenor il dretg da persunas estras, po il Cussegl federal prevair che tschertas datas vegnian conservadas pli ditg.
-4 Als chantuns, en ils quals sa chattan plazzas aviaticas internaziunalas, po la Confederaziun pajar contribuziuns als custs da la surveglianza tenor l’alinea 1.
+4 Als chantuns, en ils quals sa chattan plazzas aviaticas internaziunalas, po la Confe-
+
+deraziun pajar contribuziuns als custs da la surveglianza tenor l’alinea 1.
 
 269
 
@@ -4536,8 +4617,8 @@ d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 62
 Migraziun
 
 5 Il Cussegl federal regla las specificaziuns, a las qualas in sistem per identifitgar la
-fatscha sto satisfar, sco er ils detagls da la procedura da surveglianza e la communicaziun d’infurmaziuns al SIC.272
 
+fatscha sto satisfar, sco er ils detagls da la procedura da surveglianza e la communicaziun d’infurmaziuns al SIC.272
 Art. 103a273
 
 Controlla da cunfin automatisada a la plazza aviatica
@@ -4547,8 +4628,8 @@ Controlla da cunfin automatisada a la plazza aviatica
 pon applitgar ina procedura da controlla da cunfin automatisada. Quella gida a simplifitgar la controlla da las persunas pertutgadas tar lur entrada en il territori da
 Schengen e tar lur partenza dal territori da Schengen.
 2 A la procedura da controlla da cunfin automatisada pon sa participar mo persunas
-che:
 
+che:
 a.
 
 han la naziunalitad svizra; u
@@ -4683,10 +4764,9 @@ dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
 67
 
 142.20
+d.
 
 Migraziun
-
-d.
 
 la plazza aviatica da partenza da l’aviun, las plazzas aviaticas da transit u la
 plazza aviatica da destinaziun en Svizra sco er indicaziuns davart la ruta da
@@ -4709,11 +4789,12 @@ la data e las uras da la partenza planisada e da l’arrivada planisada da l’a
 
 18a da la Lescha federala dals 19 da zercladur 1992279 davart la protecziun da datas.
 5 Ordinaziuns u aboliziuns da l’obligaziun d’annunzia vegnan decretadas en furma
+
 d’ina disposiziun generala e vegnan publitgadas en il Fegl uffizial federal. Recurs
 cunter talas disposiziuns n’han betg in effect suspensiv.
 6 Las interpresas d’aviaziun dastgan conservar las datas tenor l’alinea 3 unicamain
-per motivs da cumprova. Ellas ston stizzar questas datas:
 
+per motivs da cumprova. Ellas ston stizzar questas datas:
 a.
 
 sch’igl è cler ch’il SEM n’avra nagina procedura pervia da violaziun da
@@ -4732,9 +4813,12 @@ Sistem d’infurmaziun davart ils passagiers
 
 entradas illegalas en il territori da Schengen e cunter passadis illegals tras las zonas
 da transit internaziunalas da las plazzas aviaticas maina il SEM in sistem d’infurmaziun davart ils passagiers (sistem API). Il sistem API cuntegna las datas tenor l’artitgel 104 alinea 3 sco er ils resultats da las cumparegliaziuns tenor l’alinea 4.
-2 Per controllar, sche las interpresas d’aviaziun adempleschan lur obligaziun d’annunzia, e per far valair las sancziuns tenor l’artitgel 122b dastga il SEM consultar en
+2 Per controllar, sche las interpresas d’aviaziun adempleschan lur obligaziun d’an-
+
+nunzia, e per far valair las sancziuns tenor l’artitgel 122b dastga il SEM consultar en
 il sistem API las datas tenor l’artitgel 104 alinea 3 cun agid d’ina procedura d’invista.
 3 Per meglierar las controllas da cunfin e per cumbatter en moda efficazia cunter
+
 entradas illegalas en il territori da Schengen e cunter passadis illegals tras las zonas
 da transit internaziunalas da las plazzas aviaticas dastgan las autoritads responsablas
 per las controllas da persunas als cunfins exteriurs dal territori da Schengen consultar las datas tenor l’artitgel 104 alinea 3 sco er ils resultats da las cumparegliaziuns
@@ -4801,7 +4885,6 @@ il biro da viadi, sur il qual il sgol è vegnì reservà.
 
 da metter a disposiziun las glistas da passagiers finescha 6 mais
 suenter la data dal sgol.
-
 4 Las autoritads responsablas per la controlla da cunfin stizzan las datas entaifer
 
 72 uras suenter ch’ellas han survegnì las datas.
@@ -4905,7 +4988,9 @@ Art. 107
 Communicaziun da datas da persunas en cas da cunvegnas
 da readmissiun e da transit
 
-1 Per realisar las cunvegnas da readmissiun e da transit ch’èn menziunadas en l’artitgel 100 pon il SEM e las autoritads chantunalas cumpetentas communitgar las datas
+1 Per realisar las cunvegnas da readmissiun e da transit ch’èn menziunadas en l’arti-
+
+tgel 100 pon il SEM e las autoritads chantunalas cumpetentas communitgar las datas
 da persunas necessarias er a stadis che n’han betg ina protecziun da datas ch’è
 equivalenta a la protecziun da datas svizra.
 2 Per readmetter ses agens burgais pon vegnir communitgadas las suandantas datas
@@ -4920,6 +5005,8 @@ en il stadi d’origin u da derivanza) e – sche quai è necessari – dals con
 
 Lescha federala davart las persunas estras e l'integraziun
 
+142.20
+
 b.
 
 indicaziuns davart il passaport u davart auters documents d’identitad;
@@ -4927,8 +5014,6 @@ indicaziuns davart il passaport u davart auters documents d’identitad;
 c.
 
 datas biometricas;
-
-142.20
 
 d.
 
@@ -4952,8 +5037,8 @@ tras quai; l’artitgel 2 da la Lescha federala dals 20 da mars 1981282 davart
 l’assistenza giudiziala vala tenor il senn.
 
 3 En vista al transit da persunas d’ulteriurs stadis pon vegnir communitgadas las
-suandantas datas a l’auter stadi contrahent:
 
+suandantas datas a l’auter stadi contrahent:
 a.
 
 las datas tenor l’alinea 2;
@@ -4976,6 +5061,7 @@ Consultaziun da las datas dal sistem d’infurmaziun central
 per ils visums
 
 1 Il sistem d’infurmaziun central per ils visums (C-VIS) cuntegna las datas davart ils
+
 visums da tut ils stadis, en ils quals è en vigur l’Ordinaziun (CE) nr. 767/2008285.
 2 Las suandantas autoritads han il dretg da consultar online las datas dal C-VIS:
 
@@ -5022,10 +5108,11 @@ il Corp da guardias da cunfin e las autoritads polizialas chantunalas responsabl
 betg pli las premissas per entrar en il territori svizzer u per ina dimora en
 Svizra.
 
-3 Las autoritads suandantas han il dretg, tenor la decisiun 2008/633/JI289 per
+3 Las
+
+autoritads suandantas han il dretg, tenor la decisiun 2008/633/JI289 per
 impedir, scuvrir ed investigar delicts terroristics ed auters grevs delicts, da pretender
 tschertas datas or dal C-VIS tenor l’alinea 4 tar l’autoritad centrala:
-
 a.
 
 il fedpol;
@@ -5044,8 +5131,8 @@ las autoritads penalas e polizialas chantunalas e las autoritads polizialas da
 las citads Turitg, Winterthur, Losanna, Chiasso e Lugano.
 
 4 L’autoritad centrala è en il senn da l’artitgel 3 alinea 3 da la decisiun 2008/633/JI
-la centrala dal fedpol.
 
+la centrala dal fedpol.
 Art. 109b290
 
 Sistem naziunal da visums
@@ -5099,6 +5186,7 @@ ordinaziun da la CE èn ademplidas.
 2bis Il sistem naziunal da visums cuntegna ultra da quai in subsistem electronic cun
 ils dossiers da las persunas che han dumandà visums.294
 3 Il SEM, las represchentanzas svizras a l’exteriur e las missiuns, las autoritads
+
 chantunalas da migraziun cumpetentas per visums e las autoritads communalas, a
 las qualas ils chantuns han delegà questas cumpetenzas, il Secretariat da stadi e la
 Direcziun politica dal DFAE sco er il Corp da guardias da cunfin ed ils posts da
@@ -5374,6 +5462,7 @@ Lescha federala davart las persunas estras e l'integraziun
 142.20
 
 4 Las datas ch’èn vegnidas registradas sin basa da l’alinea 2 vegnan elavuradas da
+
 collavuraturs dal SEM che han l’incumbensa d’emetter documents da viadi svizzers
 e permissiuns da return.309
 5 Tras ina procedura d’invista po il SEM porscher a las suandantas autoritads u als
@@ -5478,10 +5567,10 @@ indicaziuns davart ils lieus da dimora e davart ils itineraris.
 la reglamentaziun da Schengen pon las represchentanzas svizras a l’exteriur barattar
 las datas ch’èn necessarias per la collavuraziun consulara al lieu, cunzunt infurmaziuns davart l’utilisaziun da documents falsifitgads u sfalsifitgads e davart organisaziuns da cuntrabanda da persunas sco er datas da las categorias menziunadas en l’alinea 2.
 4 Il Cussegl federal po adattar las categorias da datas da persunas ch’èn menziunadas
-
 en l’alinea 2 als svilups ils pli novs dal possess actual da Schengen. Per quest intent
 consultescha el l’incumbensada federala u l’incumbensà federal per la protecziun da
 datas.
+
 Art. 111c
 
 Barat da datas
@@ -5649,7 +5738,6 @@ da las vischnancas pon prender las improntas da tut ils dets da persunas estras 
 pli veglias che 14 onns e che sa trategnan illegalmain en Svizra per controllar,
 sch’ellas han gia inoltrà ina dumonda d’asil en in auter stadi ch’è lià tras ina da las
 cunvegnas d’associaziun a la reglamentaziun da Dublin.
-
 319
 320
 
@@ -5686,7 +5774,6 @@ ha survegnì la naziunalitad d’in stadi ch’è lià tras ina da las cunvegnas
 d’associaziun a la reglamentaziun da Dublin.
 
 9 Per las proceduras tenor ils alineas 1–8 èn applitgabels ils artitgels 102b, 102c e
-
 102e LAsil321.
 
 Chapitel 15 Protecziun giuridica
@@ -5695,10 +5782,11 @@ Art. 112
 … 322
 
 1 La procedura da las autoritads federalas sa drizza tenor las disposiziuns generalas
+
 da l’organisaziun giudiziala.
 2 Las disposiziuns davart la sistida dals termins na vegnan betg applitgadas en las
-proceduras tenor l’artitgel 65 e tenor l’artitgel 76 alinea 1 litera b cifra 5.
 
+proceduras tenor l’artitgel 65 e tenor l’artitgel 76 alinea 1 litera b cifra 5.
 Art. 113 e 114323
 
 Chapitel 16 Disposiziuns penalas e sancziuns administrativas
@@ -5729,10 +5817,9 @@ e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en v
 81
 
 142.20
+b.
 
 Migraziun
-
-b.
 
 sa trategna illegalmain en Svizra, cunzunt suenter la scadenza da la dimora
 che na basegna betg ina permissiun u da la dimora permessa;
@@ -5823,11 +5910,12 @@ vegn chastià cun in chasti da detenziun fin 1 onn u cun in chasti pecuniar. En 
 grevs è il chastì in chasti da detenziun fin 3 onns u in chasti pecuniar. Cun il chasti
 da detenziun sto vegnir collià in chasti pecuniar.
 2 Tgi ch’è vegnì sentenzià cun vigur legala e commetta entaifer 5 onns danovamain
+
 acts chastiabels tenor l’alinea 1, vegn chastià cun in chasti da detenziun fin 3 onns u
 cun in chasti pecuniar. Cun il chasti da detenziun sto vegnir collià in chasti pecuniar.
 3 Sch’il malfatg vegn commess per negligientscha, importa la multa fin 20 000
-francs.328
 
+francs.328
 Art. 117a329
 
 Violaziun da las obligaziuns d’annunziar plazzas libras
@@ -5852,8 +5940,8 @@ ch’ina tala lètg vegn serrada, e quai cun l’intenziun da guntgir las prescr
 davart l’admissiun e la dimora da persunas estras, vegn chastià cun in chasti da
 detenziun fin 3 onns u cun in chasti pecuniar.
 3 Il chastì è in chasti da detenziun fin 5 onns u in chasti pecuniar e cun il chasti da
-detenziun sto vegnir collià in chasti pecuniar, sche l’autur dal delict:
 
+detenziun sto vegnir collià in chasti pecuniar, sche l’autur dal delict:
 a.
 
 agescha cun l’intenziun d’enritgir illegalmain sasez u in’autra persuna; u
@@ -5978,9 +6066,12 @@ documents da viadi e d’identitad falsifitgads e sfalsifitgads sco er documents
 viadi e d’identitad autentics u metter en segirezza tals per als surdar a las persunas
 autorisadas, sch’i dat indizis concrets che quests documents vegnian duvrads en
 moda abusiva.
-2 La confiscaziun u la surdada tenor l’alinea 1 è er pussaivla, sch’i dat indizis concrets che documents da viadi e d’identitad autentics èn destinads a persunas che sa
+2 La confiscaziun u la surdada tenor l’alinea 1 è er pussaivla, sch’i dat indizis con-
+
+crets che documents da viadi e d’identitad autentics èn destinads a persunas che sa
 trategnan illegalmain en Svizra.
 3 Sco documents d’identitad en il senn da l’alinea 1 valan documents d’identitad ed
+
 ulteriurs documents che furneschan indicaziuns davart l’identitad d’ina persuna
 estra.
 
@@ -6025,14 +6116,15 @@ Art. 122
 Cuntravenziuns tras patruns338
 
 1 Sch’in patrun ha cuntrafatg repetidamain a las prescripziuns da questa lescha, po
+
 l’autoritad cumpetenta refusar u permetter mo parzialmain sias dumondas per
 l’admissiun da lavurants esters che n’han nagin dretg da survegnir ina permissiun.
 2 L’autoritad cumpetenta po er smanatschar la sancziun.
 3 Il patrun che ha engaschà u che vuleva engaschar lavurants esters che n’avevan
+
 betg il dretg da pratitgar in’activitad da gudogn surpiglia ils custs betg cuvrids che
 resultan a la communitad tras il mantegniment, tras accidents, tras malsognas e tras
 il return da las persunas respectivas.
-
 Art. 122a339
 
 Violaziun da l’obligaziun da diligenza tras interpresas d’aviaziun
@@ -6095,11 +6187,13 @@ Violaziun da l’obligaziun d’annunzia tras interpresas d’aviaziun
 
 lescha l’obligaziun d’annunzia. En cas grevs sto ella pajar 12 000 francs per sgol. En
 cas levs poi vegnir desistì d’avrir ina procedura.
-2 Ina violaziun da l’obligaziun d’annunzia vegn supponida, sche l’interpresa d’aviaziun na transmetta betg a temp las datas tenor l’artitgel 104 alinea 3 u sche questas
+2 Ina violaziun da l’obligaziun d’annunzia vegn supponida, sche l’interpresa d’avia-
+
+ziun na transmetta betg a temp las datas tenor l’artitgel 104 alinea 3 u sche questas
 datas èn incumplettas u faussas.
 3 Ina violaziun da l’obligaziun d’annunzia n’è betg avant maun, sche l’interpresa
-d’aviaziun cumprova che:
 
+d’aviaziun cumprova che:
 a.
 
 la transmissiun n’è betg stada pussaivla en il cas singul per motivs tecnics,
@@ -6119,8 +6213,8 @@ Disposiziuns cuminaivlas per sancziunar las interpresas d’aviaziun
 diligenza u d’annunzia è vegnida violada en Svizra u a l’exteriur.
 2 Cumpetent per sancziunar las cuntravenziuns tenor ils artitgels 122a e 122b è il SEM.
 3 La procedura sa drizza tenor la Lescha federala dals 20 da december 1968342
-davart la procedura administrativa. Ella sto vegnir averta:
 
+davart la procedura administrativa. Ella sto vegnir averta:
 a.
 
 en cas d’ina violaziun da l’obligaziun da diligenza: il pli tard 2 onns suenter
@@ -6185,21 +6279,25 @@ resta applitgabel il dretg vertent.
 vigur, sche l’entrada en Svizra ha gì lieu u sche la famiglia è vegnida fundada avant
 questa data.
 4 Per cuntravenziuns ch’èn vegnidas commessas avant che questa lescha è entrada en
+
 vigur vegnan applitgadas sias disposiziuns penalas, sche quellas èn pli favuraivlas
 per l’autur dal delict.
-5 L’artitgel 107 vala mo per las cunvegnas da readmissiun e da transit ch’èn vegnidas fatgas suenter il 1. da mars 1999.
-6 Cur che la Lescha federala dals 20 da zercladur 2003343 davart il sistem d’infurmaziun per il sectur da las persunas estras e da l’asil entra en vigur, vegnan abolids ils
-artitgels 108 e 109.
+5 L’artitgel 107 vala mo per las cunvegnas da readmissiun e da transit ch’èn vegni-
 
+das fatgas suenter il 1. da mars 1999.
+6 Cur che la Lescha federala dals 20 da zercladur 2003343 davart il sistem d’infurma-
+
+ziun per il sectur da las persunas estras e da l’asil entra en vigur, vegnan abolids ils
+artitgels 108 e 109.
 Art. 126a344
 
 Disposiziuns transitoricas da la midada dals 16 da december 2005 da
 la LAsil345
 
 1 Sch’i resulta in motiv per in rendaquint intermediar u final tenor l’artitgel 87 LAsil
+
 en la versiun dals 26 da zercladur 1998346, e quai avant l’entrada en vigur da la
 midada dals 16 da december 2005 da la LAsil, vegnan fatgs il rendaquint intermediar u final e la saldaziun dal conto tenor il dretg vertent.
-
 343
 344
 
@@ -6216,21 +6314,19 @@ Lescha federala davart las persunas estras e l'integraziun
 142.20
 
 2 Il Cussegl federal regla la procedura da rendaquint sco er la dimensiun e la durada da
-
 la taxa speziala e da la sequestraziun da las valurs da facultad per persunas ch’èn
 admessas provisoricamain e che han gì in’activitad da gudogn avant l’entrada en vigur
 da la midada dals 16 da december 2005 da la LAsil e per las qualas i n’è betg resultà in
 motiv per in quint final tenor l’alinea 1 il mument da la midada dals 16 da december
 2005 da la LAsil.
 3 Per proceduras tenor ils artitgels 85–87 LAsil en la versiun dals 26 da zercladur
+
 1998 ch’èn pendentas il mument che la midada dals 16 da december 2005 da la
 LAsil entra en vigur vegn applitgà – cun resalva dals alineas 1 e 2 da questas disposiziuns transitoricas – il nov dretg.
 4 Per persunas ch’èn admessas provisoricamain il mument da l’entrada en vigur da la
-
 midada dals 16 da december 2005 da la LAsil sco er da questa lescha vala, cun resalva dals alineas 5–7, il nov dretg. Sch’ina admissiun provisorica è vegnida ordinada
 sin basa da l’artitgel 44 alinea 3 LAsil, resta quella en vigur.
 5 Per persunas ch’èn admessas provisoricamain il mument da l’entrada en vigur da la
-
 midada dals 16 da december 2005 da la LAsil paja la Confederaziun als chantuns las
 pauschalas tenor ils artitgels 88 alineas 1 e 2 ed 89 LAsil per la durada da l’admissiun provisorica, e quai maximalmain durant 7 onns dapi l’entrada en Svizra. Per
 persunas ch’èn admessas provisoricamain il mument da l’entrada en vigur da la
@@ -6238,7 +6334,6 @@ midada dals 16 da december 2005 da la LAsil paja la Confederaziun als chantuns
 supplementarmain ina contribuziun unica che duai facilitar en spezial l’integraziun
 professiunala. Il Cussegl federal fixescha l’autezza da questa contribuziun.
 6 Per proceduras tenor l’artitgel 20 alinea 1 litera b da la Lescha federala davart la
-
 dimora ed il domicil dals esters (LDDE) en la versiun dals 19 da december 2003347,
 ch’èn pendentas il mument che la midada dals 16 da december 2005 da la LAsil
 entra en vigur, vala il dretg vertent.
@@ -6268,7 +6363,6 @@ dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
 89
 
 142.20
-
 Art. 126c350
 
 Migraziun
@@ -6312,8 +6406,10 @@ Lescha federala davart las persunas estras e l'integraziun
 
 Disposiziuns transitoricas da la midada dals 14 da december 2012354
 1 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
+
 dals 14 da december 2012 da questa lescha vala il dretg nov cun excepziun da l’alinea 2.
 2 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
+
 dals 14 da december 2012 da questa lescha n’è l’artitgel 83 alineas 5 e 5bis da questa
 lescha betg applitgabel.
 3 Ils gestiunaris da plazzas aviaticas èn responsabels per metter a disposiziun ils
