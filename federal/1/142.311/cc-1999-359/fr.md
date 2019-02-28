@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20170301-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er mars 2017)
+du 11 août 1999 (Etat le 1er mars 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -85,13 +85,78 @@ Migration
 e.7 famille: les conjoints et leurs enfants mineurs; sont assimilés aux conjoints
 les partenaires enregistrés et les personnes qui vivent en concubinage de manière durable; dans le cadre de la procédure Dublin, les termes membres de
 la famille et proches se réfèrent au règlement (UE) n° 604/20138.
+Art. 1b9
+
+Régions
+
+Afin de mener la procédure d’asile et de renvoi, les cantons sont regroupés dans les
+régions suivantes:
+a.
+
+Région Suisse romande: cantons de Fribourg, de Genève, du Jura, de Neuchâtel, de Vaud et du Valais;
+
+b.
+
+Région Suisse du Nord-Ouest: cantons d’Argovie, de Bâle-Campagne, de
+Bâle-Ville et de Soleure;
+
+c.
+
+Région Berne: canton de Berne;
+
+d.
+
+Région Zurich: canton de Zurich;
+
+e.
+
+Région Tessin et Suisse centrale: cantons de Lucerne, de Nidwald,
+d’Obwald, de Schwyz, du Tessin, d’Uri et de Zoug;
+
+f.
+
+Région Suisse orientale: cantons d’Appenzell Rhodes-Extérieures, d’Appenzell Rhodes-Intérieures, de Glaris, des Grisons, de Saint-Gall, de Schaffhouse et de Thurgovie.
+
+Art. 1c10
+
+Calcul des délais
+
+Lorsqu’un délai dans le cadre de la procédure d’asile est calculé en jours ouvrables,
+les samedis, les dimanches et les jours fériés de la Confédération, de même que ceux
+reconnus par le droit cantonal du domicile ou du siège de la partie ou de sa représentation ne sont pas considérés comme tels.
+
+7
+
+8
+
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
+critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
+demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+
+142.311
+
+O 1 sur l’asile
 
 Chapitre 2
 Section 1
-Art. 29
 
 Requérants d’asile
 Dispositions générales
+
+Art. 211
+
 Etat d’origine ou de provenance exempt de persécutions
 (art. 6a, al. 2, let. a, et 3, LAsi)
 
@@ -117,7 +182,7 @@ d’autres caractéristiques spécifiques du pays.
 2 Les Etats mentionnés dans l’annexe 2 sont considérés comme exempts de persécu-
 
 tion.
-Art. 2a10
+Art. 2a12
 
 Remise des documents
 (art. 8, al. 1, let. a et b, LAsi)
@@ -125,87 +190,54 @@ Remise des documents
 Le requérant d’asile est tenu de remettre tous ses documents, en particulier ceux qui
 établissent son identité, sa provenance et l’itinéraire qu’il a suivi jusqu’en Suisse ou
 dont ces informations peuvent découler.
+Art. 2b13
 
-7
+Saisie de documents
+(art. 10, al. 2, LAsi)
 
-8
+1 Les autorités et les services administratifs sont tenus de saisir tous les documents
 
-9
-10
-
-2
-
-Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
-R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
-critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
-demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
-Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1873).
-Anciennement art. 2.
-
-142.311
-
-O 1 sur l’asile
-
-Art. 311
-
-Transmission et notification des décisions
-(art. 13, al. 3 et 5, LAsi)
-
-La notification est communiquée sans retard au mandataire, au besoin par télécopie,
-pour autant que cette transmission soit techniquement possible. Il convient, à cet
-effet, de se référer à l’art. 13, al. 3, ou à l’art. 13, al. 5, LAsi, qui régissent la notification des décisions aux requérants d’asile.
-Art. 412
-Art. 513
-
-Demandes d’asile émanant de conjoints, de partenaires enregistrés
-ou d’une famille
-(art. 17, al. 2, LAsi)
-
-Lorsque des conjoints, des partenaires enregistrés ou une famille demandent l’asile,
-chaque personne requérant l’asile a droit, pour autant qu’elle soit capable de discernement, à ce que ses propres motifs d’asile soient examinés.
-Art. 6
-
-Procédure en cas de persécution de nature sexuelle
-(art. 17, al. 2, LAsi)
-
-S’il existe des indices concrets de persécution de nature sexuelle ou si la situation
-dans l’Etat de provenance permet de déduire qu’il existe de telles persécutions, la
-personne requérant l’asile est entendue par une personne du même sexe.
-Art. 714
-
-Situation particulière des mineurs dans la procédure d’asile
-(art. 17, al. 2, 3 et 6, LAsi)15
-
-1 Lors de l’établissement des faits, il est loisible aux autorités de déterminer si l’âge
-
-indiqué par le requérant d’asile correspond à son âge réel en recourant à des méthodes scientifiques.
-2 Lorsqu’il n’est pas possible d’instituer une curatelle ou une tutelle en faveur d’un
-requérant d’asile mineur non accompagné sitôt la décision d’attribution au canton
-prise, l’autorité cantonale compétente désigne sans retard une personne de confiance
-pour la durée de la procédure d’asile et de renvoi, le mandat de cette personne prenant toutefois fin à la nomination d’un curateur ou d’un tuteur ou à la majorité de
-l’intéressé.
+de voyage, pièces d’identité et autres documents délivrés à l’étranger ou dans une
+représentation étrangère et d’en transmettre immédiatement les originaux au SEM.
+2 Font notamment partie des autres documents:
 
 11
 12
 13
 
-14
-15
+a.
 
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5347).
-Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5347).
-Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
-migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
-(RO 2006 4869).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
+les documents d’état civil;
+
+b.
+
+les justificatifs de liens familiaux;
+
+c.
+
+les actes de baptême;
+
+d.
+
+les justificatifs de nationalité;
+
+e.
+
+les cartes de réfugiés;
+
+f.
+
+les permis de conduire;
+
+g.
+
+les cartes d’identité militaires.
+
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1873).
+Anciennement art. 2.
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
 3
 
@@ -213,15 +245,149 @@ raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depu
 
 Migration
 
-2bis L’activité de la personne de confiance commence par l’audition sommaire visée
-à l’art. 26, al. 2, LAsi et dure jusqu’à ce que la décision sur la demande d’asile entre
-en force. Lors d’une procédure Dublin, elle dure jusqu’au transfert du mineur vers
-l’Etat Dublin compétent et s’étend également aux procédures visées aux art. 76a et
-80a de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)16.17
-3 La personne de confiance doit posséder des connaissances du droit de l’asile et du
+3 Les documents énumérés à l’al. 1 doivent être saisis pendant la procédure d’asile et
 
-droit relatif à la procédure Dublin. Elle guide et soutient le mineur non accompagné
-tout au long de la procédure d’asile ou de la procédure Dublin et s’acquitte notamment des tâches suivantes:
+après sa clôture définitive tant que la personne concernée ne possède pas
+d’autorisation de séjour ou d’établissement. L’art. 10, al. 5, LAsi s’applique aux
+réfugiés reconnus.
+Art. 314
+
+Notification de décisions à l’aéroport
+(art. 13, al. 1 et 2, LAsi)
+
+1 Si un requérant d’asile faisant l’objet d’une procédure à un aéroport suisse dispose
+
+d’un représentant juridique désigné, toute décision transmise par télécopie est réputée notifiée dès qu’elle est remise au prestataire chargé de fournir la représentation
+juridique. Ce prestataire fait part de la notification le jour même au représentant
+juridique désigné.
+2 S’agissant d’un requérant d’asile pour lequel aucun représentant juridique n’a été
+
+désigné, toute décision transmise par télécopie est réputée notifiée dès qu’elle est
+remise au requérant d’asile. L’annonce de la notification d’une décision à un mandataire désigné par le requérant d’asile lui-même est régie par l’art. 3a.
+Art. 3a15
+
+Annonce de notification d’une décision ou de remise
+d’une communication au mandataire
+(art. 12a, al. 3, et 13, al. 1, LAsi)
+
+Si le requérant d’asile a désigné un mandataire, la notification d’une décision ou la
+remise d’une communication est immédiatement annoncée à ce mandataire. Il convient, à cet effet, de se référer aux art. 12a, al. 3, et 13, al. 1, LAsi, qui régissent la
+notification ou la remise aux requérants d’asile.
+Art. 416
+
+Langue de la procédure en cas de requête déposée dans un centre
+de la Confédération
+(art. 16, al. 1, LAsi)
+
+Les requérants qui séjournent dans un centre de la Confédération et se font représenter par un mandataire doivent formuler leurs requêtes dans une des langues officielles de la région à laquelle appartient le canton dans lequel se situe le centre.
+
+14
+15
+16
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+
+142.311
+
+O 1 sur l’asile
+
+Art. 517
+
+Demandes d’asile émanant de conjoints, de partenaires enregistrés
+ou d’une famille
+(art. 17, al. 2, LAsi)
+
+Lorsque des conjoints, des partenaires enregistrés ou une famille demandent l’asile,
+chaque personne requérant l’asile a droit, pour autant qu’elle soit capable de discernement, à ce que ses propres motifs d’asile soient examinés.
+Art. 618
+
+Procédure en cas de persécution liée au genre
+(art. 17, al. 2, LAsi)
+
+S’il existe des indices concrets de persécution liée au genre ou si la situation dans
+l’Etat de provenance permet de déduire qu’il existe de telles persécutions, la personne requérant l’asile est entendue par une personne du même sexe.
+Art. 719
+
+Situation particulière des mineurs dans la procédure d’asile
+(art. 17, al. 2, 3 et 6, LAsi)20
+
+1 Lors de l’établissement des faits, il est loisible aux autorités de déterminer si l’âge
+
+indiqué par le requérant d’asile correspond à son âge réel en recourant à des méthodes scientifiques.
+2 L’activité de personne de confiance exercée par le représentant juridique désigné
+
+dans le centre de la Confédération ou à l’aéroport commence après le dépôt de la
+demande d’asile et dure aussi longtemps que le requérant d’asile mineur non accompagné séjourne dans ledit centre ou à l’aéroport ou jusqu’à ce qu’il devienne majeur.21
+2bis Lors d’une procédure Dublin, l’activité de personne de confiance exercée par le
+représentant juridique désigné dure jusqu’à ce que le requérant d’asile mineur non
+accompagné soit transféré vers l’État Dublin compétent ou qu’il devienne majeur et
+s’étend également aux procédures visées aux art. 76a et 80a de la loi fédérale du
+16 décembre 2005 sur les étrangers et l’intégration (LEI)22.23
+
+17
+
+18
+19
+20
+
+21
+22
+
+23
+
+Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
+(RO 2006 4869).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
+Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac (RO 2015 1849). Nouvelle teneur
+selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+
+5
+
+142.311
+
+Migration
+
+2ter Si le requérant d’asile mineur non accompagné renonce au représentant juridique
+
+désigné dans le centre de la Confédération ou à l’aéroport, ce représentant reste
+chargé, en qualité de personne de confiance, de défendre les intérêts dudit requérant.24
+2quater Une curatelle ou une tutelle est instituée en faveur d’un requérant d’asile
+
+mineur non accompagné après l’attribution au canton. Si ce n’est pas possible immédiatement, l’autorité cantonale compétente désigne sans délai une personne de
+confiance pour la durée de la procédure d’asile et de renvoi, le mandat de cette
+personne prenant toutefois fin à la nomination d’un curateur ou d’un tuteur ou à la
+majorité de l’intéressé.25
+2quinquies Si un requérant d’asile mineur non accompagné ne séjourne plus dans le
+
+centre de la Confédération et qu’il n’a été attribué à aucun canton, la désignation de
+la personne de confiance est régie par l’al. 2quater. La durée de l’activité de la personne de confiance est régie par l’al. 2bis pour la procédure Dublin et par l’al. 2quater
+pour la procédure accélérée.26
+3 La personne de confiance doit posséder des connaissances du droit de l’asile, du
+
+droit relatif à la procédure Dublin et des droits de l’enfant et avoir l’expérience du
+travail avec des mineurs. Elle guide et soutient le mineur non accompagné tout au
+long de la procédure d’asile ou de la procédure Dublin et s’acquitte notamment des
+tâches suivantes:27
 a.
 
 conseil avant et pendant les auditions;
@@ -233,43 +399,36 @@ soutien en vue de l’indication et de l’obtention de moyens de preuve;
 c.
 
 assistance notamment dans la communication avec les autorités et avec les
-établissements de santé.18
+établissements de santé.28
 
 4 L’autorité cantonale communique sans tarder au Secrétariat d’Etat aux migrations
 
-(SEM)19 ou au Tribunal administratif fédéral, ainsi qu’aux mineurs le nom de la
-personne de confiance désignée et toutes les mesures tutélaires prises.20
+(SEM)29 ou au Tribunal administratif fédéral, ainsi qu’aux mineurs le nom de la
+personne de confiance désignée et toutes les mesures tutélaires prises.30
 5 Les personnes chargées de l’audition de requérants d’asile mineurs tiennent compte
 
 des aspects particuliers de la minorité.
-Art. 7a21
 
-Droit à un conseiller juridique et à un représentant légal
-(art. 17, al. 4, LAsi)
+24
+25
+26
+27
+28
 
-1 Le SEM informe les requérants d’asile qui déposent une demande dans un aéroport
+29
 
-ou dans un centre d’enregistrement et de procédure22, par écrit ou d’une autre manière appropriée et dans une langue qui leur est compréhensible, de la possibilité
-qu’ils ont de faire appel à un conseiller juridique ou à un représentant légal.
+30
 
-16
-17
+6
 
-18
-
-19
-
-20
-21
-
-22
-
-4
-
-RS 142.20
-Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
-nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
-(RO 2015 1849).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
 raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
 1er juil. 2015 (RO 2015 1849).
@@ -278,26 +437,13 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
 (RO 2013 5347).
-Introduit par le ch. I 1 de l’O du 8 nov. 2006 (Entrée en vigueur partielle des mod. du
-16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et de la LF sur
-l’assurance-vieillesse et survivants; RO 2006 4739). Nouvelle teneur selon le ch. I de l’O
-du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
-La désignation de l’unité administrative a été adaptée au 1er fév. 2014 en application de
-l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989). Il a été
-tenu compte de cette mod. dans tout le texte.
 
 142.311
 
 O 1 sur l’asile
 
-2 Le SEM donne aux requérants d’asile, dans les aéroports, les centres d’enregistre-
-
-ment et de procédure et les centres spécifiques visés à l’art. 26, al. 1bis, LAsi, les
-moyens de faire appel à un conseiller juridique ou à un représentant légal.23
-3 Le département édicte dans une ordonnance des dispositions sur les modalités des
-
-contacts personnels entre le conseiller juridique ou le représentant légal et son mandant.24
-Art. 7b25
+Art. 7a31
+Art. 7b32
 
 Emoluments pour prestations
 (art. 17a LAsi)
@@ -306,20 +452,21 @@ Le SEM ne perçoit aucun émolument pour les prestations qu’il fournit à d’
 autorités fédérales, de même qu’aux autorités cantonales ou communales, et ne
 facture aucun frais, dans la mesure où ces autorités font elles-mêmes usage de ces
 prestations.
-Art. 7c26
+Art. 7c33
 
 Emoluments pour demandes de réexamen et demandes multiples
-(art. 111d, al. 4, LAsi)27
+(art. 111d, al. 4, LAsi)34
 
 1 L’émolument occasionné par la procédure au sens des art. 111b et 111c LAsi
-s’élève à 600 francs.28
+
+s’élève à 600 francs.35
 2 Un supplément pouvant aller jusqu’à 50 % de l’émolument est perçu pour les
 
 procédures d’une durée extraordinaire ou d’une difficulté particulière.
 3 Les taxes spéciales ne peuvent servir à couvrir l’avance de frais.
 4 Pour autant que la présente ordonnance ne prévoie pas de réglementation spéciale,
 
-les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments29
+les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments36
 s’appliquent.
 
 Section 2
@@ -334,18 +481,22 @@ Dépôt de la demande d’asile
 1 Lorsqu’un étranger se présente auprès d’une autorité cantonale ou fédérale, celle-
 
 ci:
-23
-24
-25
-26
-27
-28
-29
+a.
 
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
+31
+
+32
+33
+34
+35
+36
+
+relève son identité complète;
+
+Introduit par le ch. I 1 de l’O du 8 nov. 2006 (Entrée en vigueur partielle des mod. du
+16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et de la LF sur
+l’assurance-vieillesse et survivants; RO 2006 4739). Abrogé par le ch. I de l’O du 8 juin
+2018, avec effet au 1er mars 2019 (RO 2018 2857).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -356,28 +507,22 @@ Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1
 (RO 2013 5347).
 RS 172.041.1
 
-5
+7
 
 142.311
 
 Migration
 
-a.
-
-relève son identité complète;
-
-b.
-
-l’envoie dans le centre d’enregistrement et de procédure le plus proche et
-avise ce dernier, et
-
+b.37 l’attribue à un centre de la Confédération visé à l’art. 24 LAsi ou à un centre
+géré par un canton ou une commune en vertu de l’art. 24d LAsi et avise ledit
+centre;
 c.
 
 lui délivre un laissez-passer.
 
-2 Le requérant d’asile doit se présenter au centre d’enregistrement et de procédure au
+2 Le requérant d’asile doit se présenter au centre auquel il a été attribué conformé-
 
-plus tard dans le courant du jour ouvré qui suit.
+ment à l’al. 1, let. b, au plus tard dans le courant du jour ouvrable qui suit.38
 3 Les demandes d’asile émanant de personnes qui se trouvent en détention ou qui
 
 purgent une peine doivent être adressées aux autorités cantonales.
@@ -385,9 +530,9 @@ purgent une peine doivent être adressées aux autorités cantonales.
 
 leur demande d’asile directement auprès des autorités du canton de séjour de ces
 derniers.
-Art. 9 et 1030
-Art. 1131
-Art. 11a32
+Art. 9 et 1039
+Art. 1140
+Art. 11a41
 
 Demande d’asile déposée à l’aéroport et autorisation d’entrée
 accordée sur place
@@ -401,26 +546,30 @@ parti pour venir en Suisse est assimilé au pays d’entrée directe en Suisse.
 a.
 
 lorsque le requérant d’asile a des liens étroits avec des personnes vivant en
-Suisse; ou
+Suisse, ou
 
-b.33 lorsque la Suisse est compétente pour mener la procédure d’asile en application du règlement (UE) n° 604/201334 et que le requérant d’asile ne s’est pas
+b.42 lorsque la Suisse est compétente pour mener la procédure d’asile en application du règlement (UE) n° 604/201343 et que le requérant d’asile ne s’est pas
 rendu directement de son Etat d’origine ou de provenance à la frontière
 suisse, mais rend vraisemblable qu’il a quitté cet Etat pour l’un des motifs
 énoncés à l’art. 3, al. 1, LAsi et qu’il a cherché à atteindre la frontière suisse
-sans tarder.35
+sans tarder.44
+37
+38
+39
+40
+41
+42
 
-30
-31
-32
-33
+43
+44
 
-34
-35
+8
 
-6
-
-Abrogés par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogés au 28 sept. 2019 (voir art. 53 al. 4).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Abrogés par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
 Abrogé par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), avec effet au
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -439,8 +588,8 @@ O 1 sur l’asile
 3 Le SEM peut autoriser l’entrée pour des motifs humanitaires même si la compé-
 
 tence de la Suisse pour mener la procédure d’asile en application du règlement (UE)
-n° 604/2013 n’est pas établie.36
-Art. 1237
+n° 604/2013 n’est pas établie.45
+Art. 1246
 
 Procédure, séjour et hébergement à l’aéroport
 (art. 22 LAsi)
@@ -448,512 +597,449 @@ Procédure, séjour et hébergement à l’aéroport
 1 L’autorité compétente pour le contrôle à la frontière communique immédiatement
 
 au SEM les demandes d’asile déposées dans un aéroport suisse.
-2 Le département édicte dans une ordonnance des dispositions concernant l’exploi-
+2 Le Département fédéral de justice et police (DFJP) édicte dans une ordonnance des
 
-tation des logements situés dans les aéroports, notamment l’utilisation des locaux
-dans lesquels les requérants d’asile séjournent, l’hébergement, l’occupation des
-chambres, la possibilité de se promener à l’air libre et la garde des objets appartenant
-aux requérants.38
+dispositions concernant l’exploitation des logements situés dans les aéroports, notamment l’utilisation des locaux dans lesquels les requérants d’asile séjournent,
+l’hébergement, l’occupation des chambres, la possibilité de se promener à l’air libre
+et la garde des objets appartenant aux requérants d’asile.47
 3 Le SEM peut conclure des règlements d’exploitation des logements de la Confédé-
 
 ration avec les autorités compétentes des aéroports de Zurich-Kloten et de GenèveCointrin ou des tiers.
-Art. 13 à 1539
 
-Section 3
+Section 2a
 
-Procédure de première instance
+Centres de la Confédération48
 
-Art. 1640
+Art. 1349
 
-Séjour au centre d’enregistrement et de procédure
-(art. 26, LAsi)
+Fonction des centres de la Confédération
+(art. 24, 24a et 24d LAsi)
 
-1 Pendant son séjour au centre d’enregistrement et de procédure, le requérant d’asile
+Les centres de la Confédération permettent de mener des procédures d’asile; des
+renvois peuvent y être ordonnés et être exécutés à partir de ces centres.
+Art. 1450
 
-doit se tenir à la disposition des autorités.
-2 La durée du séjour ne dépasse pas 90 jours. Pour de justes motifs, elle peut être
+Séjour dans les centres de la Confédération
+(art. 24, 24a et 24d LAsi)
 
-prolongée de quelques jours.41
+1 Pendant son séjour dans un centre de la Confédération, le requérant d’asile doit se
 
-36
+tenir à la disposition des autorités.
+2 La durée maximale de 140 jours du séjour dans les centres de la Confédération
 
-37
-38
-39
-40
-41
+peut faire l’objet d’une prolongation appropriée, notamment si des mesures
+45
+
+46
+47
+48
+49
+50
 
 Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
 1er juil. 2015 (RO 2015 1849).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 2004
-(RO 2004 1653).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5773).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
-7
+9
 
 142.311
-Art. 16a42
 
 Migration
 
-Hébergement dans des sites délocalisés en cas de situation
-particulière
-(art. 26, al. 1, LAsi)
-
-1 En cas de situation particulière due à l’augmentation passagère ou durable du
-
-nombre des demandes d’asile, les centres d’enregistrement et de procédure peuvent,
-afin de garantir l’hébergement des requérants d’asile, gérer également des sites
-délocalisés tels que des centres de transit, des foyers de secours et des abris de
-fortune. Il n’est toutefois pas possible d’y déposer une demande d’asile.
-2 Le séjour des requérants d’asile dans ces sites délocalisés est autorisé jusqu’à ce
-
-que les autorités cantonales disposent des infrastructures nécessaires, mais au plus
-pendant douze mois.
-Art. 16b43
+d’instruction supplémentaires sont nécessaires dans le cadre de la procédure accélérée ou de la procédure Dublin et qu’elles peuvent être entreprises à brève échéance,
+ou que l’exécution du renvoi est imminente.
+Art. 1551
 
 Assignation à un centre spécifique
-(art. 26, al. 1bis et 1ter LAsi)
+(art. 24a LAsi; art. 74, al. 1bis et 2, LEI)
 
-1 Le SEM peut assigner à un centre spécifique le requérant d’asile qui se trouve dans
+1 Le SEM assigne à un centre spécifique le requérant d’asile majeur qui se trouve
 
-un centre d’enregistrement et de procédure et menace la sécurité et l’ordre publics
-ou, par son comportement, porte sensiblement atteinte au fonctionnement du centre
-d’enregistrement et de procédure. Le SEM tient compte du principe de l’unité de la
-famille.
-2 La sécurité et l’ordre publics sont menacés lorsque des éléments concrets indi-
+dans un centre de la Confédération et menace sensiblement la sécurité et l’ordre
+publics ou, par son comportement, porte sensiblement atteinte au fonctionnement et
+à la sécurité du centre de la Confédération.
+2 Il y a notamment une atteinte sensible au fonctionnement et à la sécurité d’un
 
-quentque le comportement du requérant d’asile conduit selon toute vraisemblance à
-une atteinte à la sécurité et à l’ordre publics.
-3 Il y a notamment une atteinte sensible au fonctionnement d’un centre d’enregistre-
-
-ment et de procédure lorsque le requérant d’asile:
+centre de la Confédération lorsque le requérant d’asile:
 a.
 
-viole gravement le règlement intérieur du centre d’enregistrement et de procédure, notamment parce qu’il possède ou conserve des armes ou des stupéfiants, ou enfreint, de manière répétée, une interdiction de sortie;
+viole gravement le règlement intérieur du centre de la Confédération, notamment parce qu’il possède ou conserve des armes ou des stupéfiants, ou
+enfreint, de manière répétée, une interdiction de sortie, ou
 
 b.
 
-ne respecte pas les consignes de comportement du responsable du centre
-d’enregistrement et de procédure ou de son représentant et, de ce fait, harcèle, menace ou met en danger, de manière répétée, le personnel ou d’autres
-requérants d’asile;
+ne respecte pas les consignes de comportement du personnel du centre de la
+Confédération et, de ce fait, harcèle, menace ou met en danger d’autres requérants d’asile ou le personnel.
 
-c.
-
-entrave, de manière répétée, le bon fonctionnement du centre d’enregistrement et de procédure, notamment en refusant de participer aux travaux domestiques ou en ne respectant pas la période de repos nocturne.
-
-4 Le
+3 Le
 
 SEM informe immédiatement l’autorité cantonale compétente en matière
 d’assignation d’un lieu de résidence et d’interdiction de pénétrer dans une région
+déterminée visées à l’art. 74, al. 1bis, LEI52 des motifs de l’assignation à un centre
+spécifique.
+4 L’autorité cantonale compétente ordonne l’assignation d’un lieu de résidence ou
 
-42
-43
+l’interdiction de pénétrer dans une région déterminée qui s’impose dans le contexte
+de l’hébergement dans un centre spécifique et en informe immédiatement le SEM.
 
-8
+Section 3
 
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogés au 28 sept. 2019 (voir art. 53 al. 3).
+Procédure de première instance
+
+Art. 1653
+
+Exploitation des centres de la Confédération
+(art. 24b, al. 2, LAsi)
+
+Le DFJP édicte dans une ordonnance des dispositions concernant l’exploitation des
+centres de la Confédération, notamment les heures d’ouverture, le droit d’accès, les
+conditions d’entrée, de séjour et de sortie, la fouille des requérants d’asile et la garde
+des objets leur appartenant.
+
+51
+52
+53
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
 142.311
 
 O 1 sur l’asile
 
-déterminée visées à l’art. 74 LEtr44 des motifs de l’assignation à un centre spécifique.45
-5 Lorsque le SEM est d’avis que les conditions pour l’assignation d’un lieu de rési-
-
-dence ou l’interdiction de pénétrer dans une région déterminée au sens de l’art. 74
-LEtr pourraient être remplies, il doit le communiquer immédiatement à l’autorité
-cantonale compétente.
-6 La décision d’assignation à un centre spécifique ne peut être attaquée que dans le
-
-cadre d’un recours contre la décision finale.
-Art. 16c46
-
-Séjour dans un centre spécifique
-(art. 26, al. 1bis et 1ter, LAsi)
-
-1 Pendant son séjour dans le centre spécifique, le requérant d’asile doit se tenir à la
-
-disposition des autorités.
-2 Après l’entrée en force de la décision d’exécution du renvoi, le séjour dans le
-
-centre spécifique peut être prolongé par le SEM. La durée du séjour ne dépasse pas
-140 jours à compter de l’assignation.
-Art. 1747
-
-Gestion des sites délocalisés
-(art. 26, al. 2ter, LAsi)
-
-Le SEM peut, en vue d’assurer le fonctionnement des sites délocalisés, confier à des
-tiers des tâches qui ne relèvent pas de la puissance publique. Ces derniers sont
-soumis à l’obligation de garder le secret au même titre que le personnel de la Confédération.
-Art. 1848
-
-Exploitation des centres d’enregistrement et de procédure, des
-centres spécifiques et des sites délocalisés
-(art. 26, al. 3, LAsi)
-
-Le département édicte dans une ordonnance des dispositions sur l’exploitation des
-centres d’enregistrement et de procédure, des centres spécifiques visés à l’art. 26, al.
-1bis, LAsi et des sites délocalisés, notamment sur les heures d’ouverture, le droit
-d’accès, les conditions d’entrée et de sortie, ainsi que la garde des objets appartenant
-aux requérants d’asile.
-
-44
-45
-
-46
-47
-48
-
-RS 142.20
-Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
-Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-
-9
-
-142.311
-Art. 1949
-
-Migration
+Art. 16a54
+Art. 16b et 16c55
+Art. 17 et 1856
+Art. 1957
 
 Vérification de l’identité et audition sommaire
-(art. 26, al. 1ter et 2, LAsi)50
+(art. 26, al. 2 et 3, LAsi)58
 
-1 Il est possible de procéder à d’autres éclaircissements dans les centres d’enregistre-
+1 Il est possible de procéder à des mesures d’instruction supplémentaires dans les
 
-ment et de procédure, les centres spécifiques ou les sites délocalisés afin de vérifier
-l’identité du requérant d’asile.51
+centres de la Confédération afin de vérifier l’identité du requérant d’asile.59
 2 L’audition sommaire se déroule, si nécessaire, en présence d’un interprète. Le
 
 procès-verbal de l’audition est retraduit au requérant d’asile et signé par toutes les
 personnes qui ont pris part à l’audition. L’audition sommaire peut être remplacée par
 l’audition sur les motifs d’asile au sens de l’art. 29 LAsi.
-Art. 2052
+Art. 2060
+Art. 20a61
 
-Entretien de conseil
-(art. 25a LAsi)
+Établissement des faits médicaux
+(art. 8, al. 1, let. f, et 26a LAsi)
 
-1 L’entretien de conseil est mené lors de l’audition sommaire visée à l’art. 26, al. 2,
+1 Le SEM informe le requérant d’asile, pendant la phase préparatoire, de la régle-
 
-LAsi.
-2 Si l’audition sommaire est remplacée par l’audition sur les motifs de la demande
+mentation légale applicable s’il fait valoir une atteinte à la santé qui pourrait s’avérer
+déterminante dans le cadre de la procédure d’asile et de renvoi et lui remet une
+déclaration de consentement à la transmission des données médicales pertinentes
+pour l’exécution du renvoi aux autorités compétentes en matière d’exécution.
+2 Le SEM édicte, en accord avec l’Office fédéral de la santé publique (OFSP), des
 
-d’asile visée à l’art. 29 LAsi, l’entretien de conseil est mené immédiatement avant le
-début de l’audition.
-Art. 20a53
+directives en vue de délimiter l’examen médical visé à l’art. 26a, al. 2, LAsi par
+rapport aux mesures prévues par la loi fédérale du 28 septembre 2012 sur la lutte
+contre les maladies transmissibles de l’homme62.
 
-Etablissement des faits médicaux
-(art. 26bis LAsi)
-
-1 Le SEM informe le requérant d’asile de la réglementation légale applicable s’il fait
-
-valoir une atteinte à la santé qui pourrait s’avérer déterminante dans le cadre de la
-procédure d’asile et de renvoi.
-2 Le SEM édicte, en accord avec l’Office fédéral de la santé publique, des directives
-
-en vue de délimiter l’examen médical visé à l’art. 26bis, al. 2, LAsi par rapport aux
-mesures sanitaires à la frontière fondées sur la loi fédérale du 18 décembre 1970 sur
-la lutte contre les maladies transmissibles de l’homme54.
-
-49
-50
-51
-52
-53
 54
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5347).
-Introduit par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5347).
-RS 818.101
-
-142.311
-
-O 1 sur l’asile
-
-Art. 21
-
-Répartition entre les cantons
-(art. 22, al. 6, 23, al. 2, et 27 LAsi)55
-
-1 Les requérants d’asile enregistrés dans les centres d’enregistrement et de procédure
-
-ou dans les aéroports suisses sont répartis entre les cantons par le SEM selon la clé
-de répartition suivante:
-en pourcentage
-
-Zurich
-Berne
-Lucerne
-Uri
-Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
-Glaris
-Zoug
-Fribourg
-Soleure
-Bâle-Ville
-Bâle-Campagne
-
-17,0
-13,5
-4,9
-0,5
-1,8
-0,5
-0,5
-0,6
-1,4
-3,3
-3,5
-2,3
-3,7
-
-en pourcentage
-
-Schaffhouse
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Saint-Gall
-Grisons
-Argovie
-Thurgovie
-Tessin
-Vaud
-Valais
-Neuchâtel
-Genève
-Jura
-
-1,1
-0,8
-0,2
-6,0
-2,7
-7,7
-2,8
-3,9
-8,4
-3,9
-2,4
-5,6
-1,0
-
-.56
-
-2 …57
-3 Les personnes dont le renvoi est exécuté à partir d’un centre d’enregistrement et de
-
-procédure ou d’un centre spécifique visé à l’art. 26, al. 1bis, LAsi sont attribuées au
-canton dans lequel se situe ce centre.58
-Art. 22
-
-Répartition effectuée par le SEM
-(art. 27, al. 3 et 4, LAsi)59
-
-1 Le SEM répartit les requérants d’asile entre les cantons le plus uniformément
-possible en tenant compte de la présence en Suisse de membres de leur famille, de
-leur nationalité et, tout particulièrement, de leur besoin d’encadrement.
-2 Le SEM ne décide de changer un requérant d’asile de canton que si les deux can-
-
-tons concernés y consentent, suite à une revendication du principe de l’unité de la
-famille ou en cas de menace grave pesant sur l’intéressé ou sur d’autres personnes.
-
 55
 56
 57
 58
-
 59
+60
+61
+62
 
+Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5577). Abrogé par le ch. I de l’O du
+8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Introduits par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065. Abrogés par le ch. I de l’O
+du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Abrogés par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 64). Voir aussi la disp. fin. de cette mod. à la fin du texte.
-Abrogé par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 4).
-Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1653). Nouvelle teneur selon le
-ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065)
-et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 2004
-(RO 2004 1653).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Abrogé par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Introduit par le ch. I de l’O du 13 déc. 2013 (RO 2013 5347). Nouvelle teneur selon le
+ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+RS 818.101
 
 11
 
 142.311
-Art. 2360
+Art. 20b63
 
 Migration
 
-Obligation de se présenter auprès d’une autorité cantonale
-(art. 22, al. 6, 23, al. 2, et 27 LAsi)
+Procédure Dublin
+(art. 26b et 31, al. 1, let. b, LAsi)
 
-Les cantons désignent l’autorité auprès de laquelle le requérant d’asile doit se présenter dans les 24 heures après avoir quitté le centre d’enregistrement et de procédure, le centre spécifique visé à l’art. 26, al. 1bis, LAsi ou l’aéroport.
-Art. 23a61
+1 Lors
 
-Audition sur les motifs de la demande d’asile
-(art. 29, al. 4, LAsi)
+de l’audition pendant la phase préparatoire visée à l’art. 26, al. 3, LAsi,
+l’octroi au requérant du droit d’être entendu quant à son retour dans l’État Dublin
+présumé responsable de l’examen de sa demande d’asile s’ajoute aux étapes de
+procédure mentionnées à l’art. 26, al. 2 et 4, LAsi.
 
-Le SEM peut s’entendre avec les cantons sur le déroulement des auditions sur les
-motifs des demandes d’asile, notamment:
+2 Lorsque la phase préparatoire est terminée, la suite de la procédure est régie par
+
+analogie par l’art. 20c, let. g et h.
+Art. 20c64
+
+Procédure accélérée
+(art. 26c LAsi)
+
+La procédure accélérée commence lorsque la phase préparatoire est terminée. Elle
+comprend notamment les étapes suivantes:
 a.
 
-sur le moment où les autorités cantonales mènent les auditions; et
+préparation de l’audition sur les motifs d’asile;
 
 b.
 
-sur la formation par le SEM des collaborateurs cantonaux chargés des auditions.
+audition sur les motifs d’asile ou octroi du droit d’être entendu;
 
-Art. 24
+c.
 
-Œuvres d’entraide autorisées
-(art. 30, al. 2, LAsi)
+autre avis éventuel du représentant juridique;
 
-1 Les œuvres d’entraide suisses affiliées à l’Organisation suisse d’aide aux réfugiés
+d.
 
-au moment de l’entrée en vigueur de la présente ordonnance sont considérées
-comme autorisées.
-2 D’autres œuvres d’entraide suisses peuvent bénéficier d’une autorisation si elles
+triage: poursuite de la procédure accélérée ou passage à la procédure étendue;
 
-garantissent qu’elles sont à même d’assumer durablement les tâches définies à
-l’art. 30 de la loi.
-Art. 25
+e.
 
-Communication des dates des auditions
-(art. 30, al. 3, LAsi)
+rédaction du projet de décision;
 
-1 Les dates des auditions conformément à l’art. 30, al. 3, de la loi sont, en règle
+f.
 
-générale, communiquées à l’Organisation suisse d’aide aux réfugiés ou à un service
-désigné par cette dernière au moins cinq jours ouvrés à l’avance.
-2 Si le représentant des œuvres d’entraide ne donne pas suite à l’invitation ou ne
+avis du représentant juridique sur le projet de décision négative;
 
-comparaît pas à l’heure à l’audition, cette dernière peut avoir lieu sans sa présence.
-Elle déploie son plein effet juridique.
-Art. 26
+g.
 
-Participation du représentant des œuvres d’entraide à l’audition
-(art. 30, al. 4)
+rédaction finale de la décision;
 
-1 Le représentant des œuvres d’entraide a la possibilité de prendre connaissance, en
+h.
 
-règle générale deux heures avant l’audition, du contenu des procès-verbaux
-d’audition déjà dressés.
+notification de la décision.
 
-60
-61
+Art. 2165
+
+Attribution aux cantons
+(art. 27, al. 1 à 3, LAsi)
+
+1 Les cantons s’entendent sur la répartition des requérants d’asile et sur la prise en
+
+compte des prestations particulières des cantons abritant des centres de la Confédération ou des aéroports. S’ils ne parviennent pas à s’entendre, le SEM entreprend la
+répartition des requérants entre les cantons et les attribue, en prenant en compte les
+prestations particulières des cantons, selon les al. 2 à 6.
+2 Le SEM attribue aux cantons, proportionnellement à leur population:
+
+63
+64
+65
 
 12
 
-Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
+a.
+
+les requérants d’asile dont la demande est traitée en procédure étendue;
+
+b.
+
+les personnes auxquelles l’asile a été accordé ou qui ont été admises à titre
+provisoire en procédure accélérée;
+
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
 142.311
 
 O 1 sur l’asile
 
-2 Il peut prendre des notes manuscrites sur les observations qu’il fait durant l’audi-
+c.
 
-tion. Ces notes ne peuvent cependant être remises au requérant d’asile qu’à la fin de
-la procédure de première instance. De même, elles peuvent être remises à un éventuel mandataire ou à des tiers seulement à l’issue de la procédure de première instance et uniquement avec l’accord du requérant.
-3 Le représentant des œuvres d’entraide qui entrave par son comportement le bon
+les requérants d’asile qui font l’objet d’une procédure accélérée ou d’une
+procédure Dublin et dont la demande d’asile n’a encore donné lieu à aucune
+décision entrée en force dans le centre de la Confédération à l’expiration de
+la durée maximale du séjour visée à l’art. 24, al. 4 et 5, LAsi;
 
-déroulement de l’audition reçoit un avertissement de l’auditeur. Si l’avertissement
-reste sans effet, ce dernier peut l’exclure de l’audition. Dans ce cas, les motifs de
-l’exclusion sont consignés dans le procès-verbal. Le représentant des œuvres
-d’entraide peut se déterminer sur cet incident.
-4 Lorsque le représentant des œuvres d’entraide est exclu de l’audition, cette dernière
+d.
 
-peut être menée à terme sans sa présence. Elle déploie son plein effet juridique.
+les requérants d’asile qui relèvent d’une situation particulière visée à
+l’art. 24, al. 6, LAsi.
+
+3 L’attribution proportionnelle à la population repose sur la clé de répartition définie
+
+à l’annexe 3. Cette clé est vérifiée périodiquement par le SEM et ajustée si nécessaire par le DFJP.
+4 Si, dans les cas mentionnés à l’al. 2, let. c et d, une décision d’asile ou de renvoi de
+
+première instance a déjà été rendue dans le centre de la Confédération, les requérants
+d’asile concernés sont, sous réserve de l’art. 34, attribués au canton abritant le
+centre. Il en va de même des requérants d’asile qui font l’objet d’une procédure à
+l’aéroport et dont la demande d’asile a donné lieu à une décision d’asile et de renvoi
+à l’expiration d’un délai de 60 jours, mais que cette décision n’est pas encore entrée
+en force. La compensation dudit canton est régie par l’al. 5, let. d.
+5 L’attribution de requérants d’asile dont la demande d’asile est traitée en procédure
+
+étendue donne lieu aux déductions suivantes sur la part proportionnelle à la population, visée à l’annexe 3, de personnes à prendre en charge en procédure étendue:
+a.
+
+0,2 personne par place d’hébergement dans un centre de la Confédération
+visé aux art. 24, 24c et 24d LAsi;
+
+b.
+
+0,4 personne par place d’hébergement dans un centre spécifique visé à
+l’art. 24a LAsi;
+
+c.
+
+0,1 personne par départ contrôlé et effectué sous escorte policière à partir
+d’un aéroport;
+
+d.
+
+0,15 personne par personne affectée en vue de l’exécution de son renvoi.
+
+6 Chaque canton doit prendre en charge au moins 10 % de sa part, définie à l’an-
+
+nexe 3, de personnes en procédure étendue.
+Art. 22
+
+Attribution effectuée par le SEM
+(art. 27, al. 3, LAsi)66
+
+1 Le SEM attribue les requérants d’asile aux cantons proportionnellement à leur
+
+population, en tenant compte de la présence en Suisse de membres de leur famille,
+de leur nationalité et de ceux qui ont un besoin d’encadrement particulier.67
+
+66
+67
+
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+
+13
+
+142.311
+
+Migration
+
+2 Le SEM ne décide de changer un requérant d’asile de canton que si les deux can-
+
+tons concernés y consentent, suite à une revendication du principe de l’unité de la
+famille ou en cas de menace grave pesant sur l’intéressé ou sur d’autres personnes.
+Art. 2368
+
+Affectation en vue de l’exécution du renvoi
+(art. 22, al. 6, et 27, al. 2 et 4, LAsi)
+
+Le SEM affecte les personnes dont l’exécution du renvoi a été ordonnée et dont la
+décision d’asile est entrée en force dans un centre de la Confédération ou à
+l’aéroport, ou dont la demande d’asile a été classée dans un centre de la Confédération ou à l’aéroport, au canton abritant ledit centre ou l’aéroport, en vue de l’exécution du renvoi. L’art. 34, al. 2, est réservé.
+Art. 23a69
+Art. 2470
+
+Obligation de se présenter auprès d’une autorité cantonale
+(art. 27, al. 3 et 4, LAsi)
+
+Les cantons désignent l’autorité auprès de laquelle la personne attribuée ou affectée
+à un canton doit se présenter dans les 24 heures après avoir quitté le centre de la
+Confédération ou l’aéroport.
+Art. 25 et 2671
 Art. 27
 
 Préparation des décisions en matière d’asile par les cantons
 (art. 31, LAsi)
 
-1 Le Département fédéral de justice et police arrête les principes régissant la prépara-
+1 Le DFJP arrête les principes régissant la préparation des décisions en matière
 
-tion des décisions en matière d’asile quant au fond et à l’organisation et réglemente
-l’échange d’informations entre le SEM et les cantons.
+d'asile quant au fond et à l'organisation et réglemente l'échange d'informations entre
+le SEM et les cantons.72
 2 Lorsqu’un recours est interjeté contre une décision préparée par un canton et que le
 
-Tribunal administratif fédéral ordonne un échange d’écritures, le SEM peut demander l’avis du canton.62
+Tribunal administratif fédéral ordonne un échange d’écritures, le SEM peut demander l’avis du canton.73
+
+68
+69
+70
+71
+72
+73
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5577). Abrogé par le ch. I de l’O du
+8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Abrogés par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+Nouvelle teneur selon le ch. II 4 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
+
+142.311
+
+O 1 sur l’asile
+
 3 Toute personne chargée par un canton de préparer des décisions en matière d’asile
 
 est soumise au devoir de diligence et à l’obligation de garder le secret au même titre
 que le personnel de la Confédération. Pour les questions d’ordre technique, elle doit
 se conformer aux instructions du SEM.
-Art. 2863
+Art. 2874
 
 Avis du HCR
 (art. 31a LAsi)
 
 Lorsqu’il instruit les demandes d’asile, le SEM peut demander l’avis du HCR.
-Art. 28a64
-
-62
-
-63
-64
-
-Nouvelle teneur selon le ch. II 4 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
-révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1873).
-Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5577). Abrogé par le ch. I de l’O du
-13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5347).
-
-13
-
-142.311
-Art. 28b65
-
-Migration
+Art. 28a75
+Art. 28b76
 
 Coopération lors de l’établissement des faits
-(art. 29a LAsi)66
+(art. 29a LAsi)77
 
 Des accords relatifs à la coopération lors de l’établissement des faits garantissent le
 respect de l’art. 98 LAsi.
-Art. 2967
-Art. 29a68
+Art. 2978
+Art. 29a79
 
 Examen de la compétence selon Dublin
-(art. 31a, al. 1, let. b LAsi)69
+(art. 31a, al. 1, let. b LAsi)80
 
 1 Le SEM examine la compétence relative au traitement d’une demande d’asile selon
 
-les critères fixés dans le règlement (UE) n°604/201370.71
+les critères fixés dans le règlement (UE) n°604/201381.82
 2 S’il ressort de cet examen qu’un autre Etat est responsable du traitement de la
 
 demande d’asile, le SEM rend une décision de non-entrée en matière après que l’Etat
@@ -961,32 +1047,21 @@ requis a accepté la prise ou la reprise en charge du requérant d’asile.
 3 Le SEM peut, pour des raisons humanitaires, également traiter la demande lors-
 
 qu’il ressort de l’examen qu’un autre Etat est compétent.
-4 La procédure de prise ou de reprise en charge du requérant d’asile par l’Etat com-
-
-pétent se déroule selon le règlement (CE) n° 1560/200372.73
-Art. 29b74
-
-Réouverture de la procédure d’asile pour cause de compétence
-selon Dublin
-(art. 35a LAsi)
-
-1 La réouverture de la procédure d’asile est consignée dans une décision incidente.
-65
-66
-67
-68
-69
-70
-71
-
-72
-
-73
 
 74
+75
+76
+77
+78
+79
+80
+81
+82
 
-14
-
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1873).
+Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5577). Abrogé par le ch. I de l’O du
+13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5347).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
@@ -1000,27 +1075,28 @@ Cf. note de bas de page relative à l’art. 1a, let. e.
 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
 raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
 1er juil. 2015 (RO 2015 1849).
-R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
-d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de
-détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du
-5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014,
-p. 1.
-Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
-Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
-nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
-(RO 2015 1849).
+
+15
 
 142.311
 
-O 1 sur l’asile
+Migration
 
+4 La procédure de prise ou de reprise en charge du requérant d’asile par l’Etat com-
+
+pétent se déroule selon le règlement (CE) n° 1560/200383.84
+Art. 29b85
+
+Réouverture de la procédure d’asile pour cause de compétence
+selon Dublin
+(art. 35a LAsi)
+
+1 La réouverture de la procédure d’asile est consignée dans une décision incidente.
 2 Si un requérant d’asile a déjà été attribué à un canton dans le cadre d’une procé-
 
 dure antérieure, le canton en question reste compétent en cas de réouverture de la
 procédure.
-Art. 29c75
+Art. 29c86
 
 Reconnaissance des décisions en matière d’asile et de renvoi
 (art. 31a, al. 1, let. f, et. 31b LAsi)
@@ -1033,7 +1109,7 @@ renvoi prononcée par l’Etat Dublin compétent:
 a.
 
 si la décision en matière d’asile et de renvoi établit que les conditions
-d’octroi d’une protection ne sont pas remplies; ou
+d’octroi d’une protection ne sont pas remplies, ou
 
 b.
 
@@ -1042,15 +1118,56 @@ postérieure ne contenant aucun élément nouveau.
 
 2 Les frais d’exécution du renvoi sont remboursés conformément à l’art. 7 de la
 
-directive 2001/40/CE76 et en vertu de la décision 2004/191/CE77. Le SEM est le
+directive 2001/40/CE87 et en vertu de la décision 2004/191/CE88. Le SEM est le
 point de contact au sens de cette décision.
+
+83
+
+84
+
+85
+
+86
+
+87
+
+88
+
+16
+
+R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
+d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de
+détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du
+5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014,
+p. 1.
+Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
+(RO 2015 1849).
+Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
+(RO 2015 1849).
+Directive 2001/40/CE du Conseil du 28 mai 2001 relative à la reconnaissance mutuelle
+des décisions d’éloignement des ressortissants de pays tiers, version du JO L 149 du
+2.6.2001, p. 34.
+Décision 2004/191/CE du Conseil du 23 février 2004 définissant les critères et modalités
+pratiques de la compensation des déséquilibres financiers résultant de l’application de la
+directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement
+des ressortissants de pays tiers, version du JO L 60 du 27.2.2004, p. 55.
+
+142.311
+
+O 1 sur l’asile
 
 Section 4
 
 Statut du requérant d’asile pendant la procédure
 
-Art. 30
 (art. 42, al. 1, LAsi)
+
+Art. 30
 1 Lorsque, selon toute vraisemblance, le requérant d’asile peut séjourner en Suisse
 
 jusqu’à la fin de la procédure, l’autorité cantonale lui délivre un livret N, dont la
@@ -1064,38 +1181,15 @@ de ce document.
 
 non ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
 
-75
-
-76
-
-77
-
-Introduit par le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
-nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
-(RO 2015 1849).
-Directive 2001/40/CE du Conseil du 28 mai 2001 relative à la reconnaissance mutuelle
-des décisions d’éloignement des ressortissants de pays tiers, version du JO L 149 du
-2.6.2001, p. 34.
-Décision 2004/191/CE du Conseil du 23 février 2004 définissant les critères et modalités
-pratiques de la compensation des déséquilibres financiers résultant de l’application de la
-directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement
-des ressortissants de pays tiers, version du JO L 60 du 27.2.2004, p. 55.
-
-15
-
-142.311
-
 Section 5
-
-Migration
 
 Renvoi
 
-Art. 3178
+Art. 3189
 Art. 32
 
 Empêchement au prononcé de la décision de renvoi
-(art. 44 LAsi)79
+(art. 44 LAsi)90
 
 1 Le renvoi de Suisse ne peut être prononcé lorsque le requérant d’asile
 
@@ -1105,44 +1199,22 @@ est titulaire d’une autorisation de séjour ou d’établissement valable;
 
 b.
 
-fait l’objet d’une décision d’extradition; ou
+fait l’objet d’une décision d’extradition, ou
 
-c.80 fait l’objet d’une décision d’expulsion conformément à l’art. 121, al. 2, de la
-Constitution81 ou 68 LEtr82, ou
-d.83 fait l’objet d’une décision exécutoire d’expulsion pénale au sens de l’art. 66a
-ou 66abis du code pénal84 ou 49a ou 49abis du code pénal militaire du 13 juin
-192785.
-2 Pour les cas visés à l’al. 1, let. c et d, l’autorité cantonale peut demander l’avis du
-
-SEM sur les éventuels empêchements à l’exécution du renvoi.86
-Art. 3387
-Art. 34
-
-Exécution des renvois
-(art. 46, LAsi)
-
-1 Lorsque plusieurs membres d’une famille frappés de la même décision de renvoi
-
-ne tiennent pas compte du délai de départ imparti, il est possible, si nécessaire,
-d’exécuter leur renvoi par étapes.
-1bis L’al. 1 s’applique par analogie aux partenariats enregistrés.88
-2 …89
-
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
+c.91 fait l’objet d’une décision d’expulsion conformément à l’art. 121, al. 2, de la
+Constitution92 ou 68 LEI93, ou
+d.94 fait l’objet d’une décision exécutoire d’expulsion pénale au sens de l’art. 66a
+ou 66abis du code pénal95 ou 49a ou 49abis du code pénal militaire du 13 juin
+192796.
 
 89
-
-16
+90
+91
+92
+93
+94
+95
+96
 
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
 Nouvelle teneur selon le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de
@@ -1155,25 +1227,85 @@ Introduite par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l�
 pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 RS 311.0
 RS 321.0
+
+17
+
+142.311
+
+Migration
+
+2 Pour les cas visés à l’al. 1, let. c et d, l’autorité cantonale peut demander l’avis du
+
+SEM sur les éventuels empêchements à l’exécution du renvoi.97
+Art. 3398
+Art. 3499
+
+Désignation du canton chargé de l’exécution du renvoi
+(art. 45, al. 1, let. f, et 46, al. 1bis, LAsi)
+
+1 Le SEM désigne dans la décision de renvoi le canton qui aura compétence pour
+
+exécuter le renvoi en vertu de l’art. 46, al. 1bis, LAsi.
+2 Il peut désigner dans la décision de renvoi un autre canton qui aura compétence
+
+pour exécuter le renvoi que celui abritant le centre de la Confédération, lorsque ce
+dernier ne peut épuiser les déductions visées à l’art. 21, al. 5.
+3 En présence d’un cas visé à l’al. 2, les cantons d’une région peuvent convenir
+
+d’autres compétences pour l’exécution du renvoi. Après l’approbation des autres
+cantons de la région, le canton ainsi désigné pour exécuter le renvoi informe le SEM
+de l’étendue et de la durée de sa compétence.
+4 La Confédération rembourse au canton désigné pour exécuter le renvoi à la place
+
+du canton abritant le centre les frais liés au départ en vertu des art. 54 à 61 de
+l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement (OA 2)100, le
+forfait d’aide d’urgence prévu à l’art. 28 OA 2 ainsi que le montant forfaitaire visé à
+l’art. 15 de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion
+d’étrangers101.
+5 Les cantons ainsi désignés pour exécuter les renvois ont droit aux déductions
+
+visées à l’art. 21, al. 5.
+Art. 34a102
+
+Soutien mutuel des cantons
+(art. 45, al. 1, let. f, et 46, al. 1bis, LAsi)
+
+Si le canton abritant un centre de la Confédération est surchargé de travail en raison
+d’un nombre invariablement élevé de renvois à exécuter, les cantons d’une région
+peuvent se soutenir mutuellement, étant toutefois entendu que le canton abritant le
+centre de la Confédération aura toujours compétence pour exécuter les renvois. Si
+les déductions visées à l’art. 21, al. 5, doivent être cédées aux cantons appelés à
+apporter leur soutien, les cantons de la région informent le plus tôt possible le SEM
+de l’étendue et de la durée de cette cession.
+
+97
+
 Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
 en vigueur depuis le 1er mars 2017 (RO 2017 563).
+98
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Introduit par le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des migrations en relation avec la LF sur le partenariat, en vigueur depuis le 1er janv. 2007
-(RO 2006 4869).
-Abrogé par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
-avec effet au 1er mars 2017 (RO 2017 563).
+99
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+100 RS 142.312
+101 RS 142.281
+102 Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale
+(RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2857).
+
+18
 
 142.311
 
 O 1 sur l’asile
 
-Art. 34a90
+Art. 34b103
 
-Communications de l’autorité cantonale
+Communication des autorités cantonales
 
-L’autorité cantonale communique au SEM, dans les 14 jours, les renvois exécutés,
-les expulsions pénales exécutées, les départs effectués sous contrôle, les passages à
-la clandestinité constatés et les cas dont les conditions de résidence sont réglementées.
+L’autorité cantonale communique au SEM, dans les 14 jours, les expulsions pénales
+et renvois exécutés, les départs effectués sous contrôle, les départs non contrôlés
+constatés et les cas dont les conditions de résidence sont réglementées.
 Art. 35
 
 Inscription au système de recherches informatisées de police
@@ -1201,7 +1333,7 @@ dispositions applicables aux étrangers en général.
 années, le réfugié n’a pas vécu plus de six mois au total à l’étranger. En cas
 d’absence plus longue, le séjour n’est considéré comme ininterrompu que lorsqu’il
 s’explique par des raisons impérieuses.
-Art. 3791
+Art. 37104
 
 Extension de la qualité de réfugié
 (art. 17, al. 2 et art. 51, LAsi)
@@ -1210,24 +1342,23 @@ La qualité de réfugié n’est étendue au conjoint, au partenaire enregistré
 parent de son bénéficiaire conformément à l’art. 51, al. 1, de la loi, que s’il a été
 constaté, en vertu de l’art. 5, qu’ils ne remplissent pas personnellement les conditions visées à l’art. 3.
 
-90
-91
+103
 
-Introduit par le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
-en vigueur depuis le 1er mars 2017 (RO 2017 563).
-Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+104 Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
 migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
 (RO 2006 4869).
 
-17
+19
 
 142.311
 
 Migration
 
-Art. 3892
-Art. 3993
-Art. 4094
+Art. 38105
+Art. 39106
+Art. 40107
 
 Section 2
 
@@ -1244,34 +1375,32 @@ réglementées par le canton auquel cette personne a, une fois entrée en Suisse
 attribuée en tant que requérant d’asile. Si, au cours de la procédure d’asile, ladite
 personne a, conformément à l’art. 22, al. 2, été attribuée par le SEM à un autre
 canton, la compétence en la matière revient à ce dernier.
-2 …95
+2 …108
 
-Art. 42
-
-Admission des réfugiés aux examens fédéraux pour les
-professions médicales
-(art. 62, LAsi)
-
-L’admission des réfugiés aux examens fédéraux pour les professions médicales est
-régie par l’ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales96 et par l’ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales97.
+Art. 42109
 
 Section 3
 
 Fin de l’asile
 
+(art. 64 LAsi)
+
 Art. 43
-(art. 64, LAsi)
 1 L’extinction de l’asile prime sa révocation.
+2 L’autorité cantonale peut, avant l’exécution de l’expulsion ou de l’expulsion pé-
 
-92
-93
+nale, demander au SEM si, à son avis, d’éventuels empêchements n’y feraient pas
+obstacle.110
 
-94
-95
-96
-97
+105
+106
 
-18
+107
+108
+109
+110
+
+20
 
 Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5347).
 Abrogé par le ch. I 1 de l’O du 8 nov. 2006 (Entrée en vigueur partielle des mod. du
@@ -1279,31 +1408,24 @@ Abrogé par le ch. I 1 de l’O du 8 nov. 2006 (Entrée en vigueur partielle des
 l’assurance-vieillesse et survivants, avec effet au 1er janv. 2007; RO 2006 4739).
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-[RO 1982 563, 1995 4367, 1999 2643. RO 2008 6007 annexe 1 ch. 1]. Voir actuellement
-l’O du 26 nov. 2008 concernant les examens LPMéd (RS 811.113.3).
-[RO 1979 1298. RO 2008 6007 annexe 1 ch. 9]. Voir actuellement l’O du 26 nov. 2008
-concernant les examens LPMéd (RS 811.113.3).
+Abrogé par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
+Nouvelle teneur selon le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 142.311
 
 O 1 sur l’asile
 
-2 L’autorité
-
-cantonale peut, avant l’exécution de l’expulsion ou de l’expulsion
-pénale, demander au SEM si, à son avis, d’éventuels empêchements n’y feraient pas
-obstacle.98
-
 Chapitre 4
 Octroi de la protection provisoire aux personnes à protéger
 Section 1
 Procédure
-Art. 44
-(art. 72, LAsi)
+(art. 72 LAsi)
 
-Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection provisoire conformément à l’art. 68, al. 1, ou 69, al. 2, de la loi sont réparties entre les
-cantons selon la clé de répartition figurant à l’art. 21, al. 1. La répartition de ces personnes et celle des requérants d’asile sont effectuées séparément. L’attribution, ainsi
-que tout changement de canton sont régis par l’art. 22, applicable par analogie.
+Art. 44111
+Les personnes nouvellement arrivées en Suisse qui ont obtenu la protection provisoire conformément à l’art. 68, al. 1, ou 69, al. 2, LAsi sont attribuées aux cantons
+conformément à l’art. 21, al. 2 à 6. La répartition de ces personnes et celle des requérants d’asile sont effectuées séparément. L’attribution ainsi que tout changement de
+canton sont régis par l’art. 22, applicable par analogie.
 
 Section 2
 
@@ -1312,7 +1434,7 @@ Statut
 Art. 45
 
 Pièce de légitimation
-(art. 74, LAsi)
+(art. 74 LAsi)
 
 1 Durant les cinq premières années consécutives à l’octroi de la protection provi-
 
@@ -1332,26 +1454,27 @@ Autorisation de séjour
 
 1 Les personnes à protéger titulaires d’une autorisation de séjour en vertu de l’art. 33
 
-LEtr99 obtiennent un livret B, délivré pour une durée maximale d’un an. Sous ré-
+LEI112 obtiennent un livret B, délivré pour une durée maximale d’un an. Sous réserve de l’al. 2, le canton de séjour prolonge la validité de ce document, en règle
+générale, pour une durée maximale d’un an à chaque fois.113
+2 L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire.
 
-98
-99
+Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.
 
-Nouvelle teneur selon le ch. I 4 de l’O du 1er fév. 2017 sur la mise en oeuvre de
-l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-RS 142.20
+111
 
-19
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+112 RS 142.20
+113 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+
+21
 
 142.311
 
 Migration
 
-serve de l’al. 2, le canton de séjour prolonge la validité de ce document, en règle
-générale, pour une durée maximale d’un an à chaque fois.100
-2 L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire.
-
-Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.
 3 Le séjour de l’étranger jusqu’à l’exécution du renvoi est, par analogie, régi par les
 
 art. 42 et 43 de la loi.
@@ -1371,7 +1494,7 @@ Art. 48
 
 Octroi du droit d’être entendu en cas de levée de la protection
 provisoire
-(art. 35 et 76, al. 2, LAsi)
+(art. 76, al. 2, LAsi)114
 
 Le droit d’être entendu est exercé, en règle générale, par écrit.
 Art. 49
@@ -1395,39 +1518,322 @@ Séjour dans l’Etat d’origine ou de provenance
 (art. 78, al. 1, let. c, LAsi)
 
 Le terme «longtemps» signifie, en règle générale, quinze jours.
-
-100
-
-20
-
-Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
-raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
-1er juil. 2015 (RO 2015 1849).
-
-142.311
-
-O 1 sur l’asile
-
 Art. 52
 
 Renonciation à l’audition en cas de révocation de la protection
 provisoire
 (art. 78, al. 4, LAsi)
 
-L’étranger qui, conformément aux art. 29 et 30 de la loi, a déjà été entendu avant
-d’obtenir la protection provisoire ne fait pas l’objet d’une autre audition, mais a la
-possibilité d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale,
-par écrit.
+L’étranger qui, conformément à l’art. 29 LAsi, a déjà été entendu avant d’obtenir la
+protection provisoire ne fait pas l’objet d’une autre audition, mais a la possibilité
+d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale, par écrit.115
 
-Chapitre 5101 Délai de recours
-Art. 53102
+114
 
-Calcul du délai de recours
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+115 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
-Dans le calcul du délai de recours prévu à l’art. 108, al. 2, LAsi, les samedis, les
-dimanches et les jours fériés de la Confédération, de même que ceux reconnus par le
-droit cantonal du domicile ou du siège de la partie ou de sa représentation ne sont
-pas considérés comme des jours ouvrables.
+22
+
+142.311
+
+O 1 sur l’asile
+
+Chapitre 5 Voies de droit et procédure de recours116
+Section 1117 Principes des voies de droit
+Art. 52a
+
+Accès et qualité
+(art. 102f à 102l LAsi)
+
+1 Durant son séjour dans un centre de la Confédération, à un aéroport ou dans un
+
+canton après son affectation à une procédure étendue, le requérant d’asile a accès au
+conseil et à la représentation juridique indépendants nécessaires à l’exécution de la
+procédure d’asile.
+2 Les prestataires et les bureaux de conseil juridique compétents veillent à ce que la
+qualité nécessaire à l’exécution de la procédure d’asile soit assurée, s’agissant aussi
+bien du conseil que de la représentation juridique.
+3 Lorsque plusieurs prestataires ont été mandatés et que plusieurs bureaux de conseil
+
+juridique ont été habilités, la qualité du conseil et de la représentation juridique doit
+être assurée moyennant notamment une coordination adéquate.
+
+Section 2118
+Voies de droit à l’aéroport et dans les centres de la Confédération
+Art. 52b
+
+Conseil et représentation juridique dans la procédure à l’aéroport
+(art. 22, al. 3bis, LAsi)
+
+1 Durant son séjour à l’aéroport, le requérant a accès à un conseil concernant la
+
+procédure d’asile. Ce conseil comprend notamment les informations sur les droits et
+obligations durant la procédure à l’aéroport.
+2 À compter du dépôt de la demande d’asile et pour la suite de la procédure d’asile,
+
+le requérant se voit attribuer un représentant juridique, à moins qu’il y renonce
+expressément.
+3 Le représentant juridique désigné informe dès que possible le requérant sur ses
+
+chances de succès dans la procédure d’asile.
+4 La représentation juridique est assurée jusqu’à l’entrée en force de la décision ou
+
+jusqu’à ce que le requérant soit autorisé à entrer à Suisse.
+5 La représentation juridique prend fin lorsque le représentant juridique désigné
+
+communique au requérant qu’il n’est pas disposé à déposer un recours parce que
+celui-ci serait voué à l’échec. Cette communication doit avoir lieu aussi rapidement
+que possible après la notification de la décision d’asile négative.
+
+116
+
+Anciennement avant l’art. 53. Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en
+vigueur depuis le 1er mars 2019 (RO 2018 2857).
+117 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+118 Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+
+23
+
+142.311
+
+Migration
+
+6 Outre les tâches visées à l’art. 102k, al. 1, let. a à f, LAsi, le représentant juridique
+
+à l’aéroport accomplit notamment les tâches suivantes:
+a.
+
+participation à l’audition sommaire conformément à l’art. 22, al. 1, LAsi;
+
+b.
+
+représentation juridique lors de l’octroi du droit d’être entendu conformément à l’art. 22, al. 4, LAsi;
+
+c.
+
+avis sur le projet de décision d’asile négative conformément à l’art. 52d.
+
+Art. 52c
+
+Communication en temps utile des dates aux prestataires
+(art. 22, al. 3bis, et 102j, al. 2, LAsi)
+
+1 Le SEM communique au prestataire les dates des étapes de procédure dans le
+
+centre de la Confédération ou à l’aéroport qui nécessitent la participation du représentant juridique dès qu’elles ont été fixées, mais au minimum un jour ouvrable
+avant la réalisation de l’étape correspondante.
+2 Il communique au prestataire les dates des auditions sur les motifs d’asile et de
+
+l’octroi du droit d’être entendu dans le cadre de la procédure accélérée et de la
+procédure Dublin dans les centres de la Confédération au minimum deux jours
+ouvrables à l’avance.
+Art. 52d
+
+Avis sur le projet de décision d’asile négative
+(art. 22, al. 3bis, 102j, al. 3, et 102k, al. 1, let. c, LAsi)
+
+1 Le délai imparti pour prendre position sur le projet de décision d’asile négative
+
+expire le jour ouvrable qui suit la remise du projet au prestataire, à la même heure.
+2 Dans le cadre de la procédure accélérée et de la procédure à l’aéroport, les déci-
+
+sions du SEM visées à l’art. 31a, al. 1, let. a et c à f, et al. 3 et 4, LAsi sont considérées comme des décisions d’asile négatives au sens de l’al. 1.
+Art. 52e
+
+Information au terme de la représentation juridique
+(art. 22, al. 3bis, et 102h, al. 4, LAsi)
+
+Lorsque le représentant juridique désigné dans le centre de la Confédération ou à
+l’aéroport n’est pas disposé à déposer un recours parce que celui-ci serait voué à
+l’échec, il informe le requérant d’asile des autres possibilités de conseil et de représentation juridique.
+
+24
+
+142.311
+
+O 1 sur l’asile
+
+Section 3119
+Voies de droit dans la procédure étendue après l’attribution
+à un canton
+Art. 52f
+
+Conseil et représentation juridique dans la procédure étendue
+(art. 102l, al. 1 et 3, LAsi)
+
+1 Lors de l’entretien de départ précédant l’attribution au canton en vue de mener la
+
+procédure étendue, le représentant juridique désigné informe le requérant d’asile de
+la suite de la procédure d’asile et des possibilités de conseil et de représentation
+juridique dans le cadre de la procédure étendue.
+2 Une fois attribué au canton en vue de mener la procédure étendue, le requérant
+d’asile peut s’adresser au bureau de conseil juridique compétent du canton
+d’attribution pour être conseillé ou représenté lors des étapes de la procédure de
+première instance déterminantes pour la décision d’asile.
+3 Le représentant juridique désigné dans le centre de la Confédération ou à l’aéroport
+
+peut, à titre exceptionnel, conserver la compétence de conseiller et représenter le
+requérant d’asile dans le cadre de la procédure étendue lorsque les conditions suivantes sont réunies:
+a.
+
+lors de l’entretien de départ, le requérant d’asile et le représentant juridique
+désigné constatent qu’ils entretiennent un rapport de confiance particulier;
+
+b.
+
+le prestataire donne son consentement; il peut notamment refuser de le donner lorsqu’il ne dispose pas des ressources suffisantes en termes de personnel.
+
+4 Le prestataire fait savoir au SEM, au plus tard lorsque le requérant d’asile sort du
+
+centre de la Confédération ou de l’aéroport, si le représentant juridique désigné dans
+le centre reste à la disposition du requérant d’asile dans le cadre de la procédure
+étendue.
+5 Si le requérant d’asile renonce au représentant juridique désigné, il peut s’adresser
+
+au bureau de conseil juridique compétent du canton d’attribution pour être conseillé
+ou représenté lors des étapes de la procédure de première instance déterminantes
+pour la décision d’asile.
+Art. 52g
+
+Information sur l’état d’avancement de la procédure, les dates et
+la décision d’asile
+
+1 Si le représentant juridique désigné dans le centre de la Confédération ou à l’aéro-
+
+port n’assume plus ladite compétence, il informe immédiatement, avec l’accord du
+requérant d’asile, le bureau de conseil juridique compétent du canton d’attribution de
+l’état actuel de la procédure. Avec l’accord du requérant d’asile, le SEM communique au bureau de conseil juridique:
+
+119
+
+Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+
+25
+
+142.311
+
+Migration
+
+a.
+
+les dates des étapes de la procédure de première instance déterminantes pour
+la décision d’asile;
+
+b.
+
+la décision d’asile de première instance.
+
+2 Faute d’accord du requérant d’asile en vertu de l’al. 1, le bureau de conseil juri-
+
+dique compétent peut renoncer à ses activités si le requérant d’asile ne porte pas en
+temps utile à sa connaissance les dates des étapes de la procédure de première instance déterminantes pour la décision d’asile qui ont été communiquées par le SEM.
+Art. 52h
+
+Étapes déterminantes pour la décision
+
+Constituent des étapes de la procédure de première instance déterminantes pour la
+décision d’asile la réalisation d’auditions supplémentaires sur les motifs d’asile,
+l’octroi du droit d’être entendu et la remise d’éléments qui contribuent de manière
+déterminante à établir les faits.
+Art. 52i
+
+Communication en temps utile des dates des auditions et de l’octroi
+du droit d’être entendu par oral
+
+1 Le SEM communique en temps utile les dates des auditions et de l’octroi du droit
+
+d’être entendu par oral au prestataire ayant désigné le représentant juridique ou,
+conformément à l’art. 52g, al. 1, let. a, au bureau de conseil juridique compétent. Le
+prestataire ou le bureau en informe immédiatement la personne chargée d’assumer le
+conseil et la représentation.
+2 Ces dates sont réputées communiquées en temps utile si elles sont portées à la
+
+connaissance du prestataire ayant désigné le représentant juridique ou du bureau de
+conseil juridique compétent immédiatement après avoir été fixées, mais au minimum
+dix jours ouvrables à l’avance.
+Art. 52j
+
+Habilitation des bureaux de conseil juridique
+
+1 Sur demande, le SEM se prononce sur l’habilitation et désigne le bureau de conseil
+
+juridique compétent du canton d’attribution.
+2 Peuvent être habilités les bureaux de conseil juridique garantissant qu’ils sont à
+même d’assumer durablement les tâches définies à l’art. 102l, al. 1, LAsi. Ils doivent
+notamment disposer d’un financement suffisant pour pouvoir assurer à long terme
+leurs activités en cas de fluctuations du nombre de demandes d’asile. Afin d’être
+habilités, ils doivent posséder des connaissances juridiques, notamment en droit de
+l’asile et en droit procédural, et avoir de l’expérience dans le domaine du conseil et
+de la représentation juridique de requérants d’asile en Suisse.
+3 Lors de l’évaluation des conditions visées à l’al. 2, le SEM tient compte notam-
+
+ment:
+
+26
+
+a.
+
+de la part de représentants juridiques titulaires d’un diplôme universitaire en
+droit ou d’un brevet d’avocat;
+
+b.
+
+de la durée d’existence du bureau de conseil juridique;
+
+142.311
+
+O 1 sur l’asile
+
+c.
+
+de l’assurance qualité au travers de contacts professionnels réguliers
+qu’entretient ledit bureau avec d’autres bureaux de conseil juridique.
+
+4 Il conclut avec les bureaux de conseil juridique habilités une convention dans
+
+laquelle il fixe l’indemnité qu’il leur verse en vertu de l’art. 102l, al. 2, LAsi.
+Art. 52k
+
+Échange d’informations
+
+Les bureaux de conseil juridique et le SEM procèdent à un échange d’informations
+régulier, en vue notamment de coordonner les tâches et d’assurer la qualité.
+
+Section 4
+
+Procédure de recours au niveau fédéral120
+
+Art. 53121
+
+Exigences relatives à l’assistance judiciaire d’office dans les
+procédures de recours
+(art. 102m, al. 3, LAsi)
+
+Les personnes visées à l’art. 102m, al. 3, peuvent être habilitées à assurer l’assistance judiciaire d’office notamment lorsqu’elles réunissent les conditions suivantes:
+a.
+
+elles ont l’exercice des droits civils;
+
+b.
+
+elles ne font l’objet d’aucun acte de défaut de biens ni d’aucune condamnation pénale incompatible avec l’assistance judiciaire d’office;
+
+c.
+
+elles possèdent un diplôme universitaire en droit délivré par une université
+suisse ou un diplôme étranger équivalent;
+
+d.
+
+elles conseillent et assurent la représentation juridique des requérants d’asile
+à titre d’activité principale depuis au moins un an.
+
 Art. 53a
 
 Début du délai de recours en cas de décision prise à l’égard d’un
@@ -1445,66 +1851,64 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée103.
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée122.
+120
+
+Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+121 Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+122 [RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+
+27
+
+142.311
 Art. 55
+
+Migration
 
 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
-
-101
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-102 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-103 [RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-
-21
-
-142.311
-Art. 55bis 104
-
-Migration
+Art. 55bis 123
 
 Disposition transitoire de la modification du 4 septembre 2013
 
 Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à
 l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du
-12 décembre 2008105.
+12 décembre 2008124.
 Art. 56
 
-Entrée en vigueur et durée de validité106
+Entrée en vigueur et durée de validité125
 
 1 La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1er octobre
-
 1999.
 2 L’art. 21 entre en vigueur le 1er janvier 2000.
 3 La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre
 
-2015107, est prolongée jusqu’au 28 septembre 2019: art. 7a, al. 2 et 3, 12, al. 2, 16b,
-16c, 17, 18, 19, al. 1, 21, al. 3, 23 et 55bis.108
+2015126, est prolongée jusqu’au 28 septembre 2019: art. 7a, al. 2 et 3, 12, al. 2, 16b,
+16c, 17, 18, 19, al. 1, 21, al. 3, 23 et 55bis.127
 4 La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au
 
-28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.109
+28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.128
 
-Dispositions finales de la modification du 13 décembre 1999110
+Dispositions finales de la modification du 13 décembre 1999129
 En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
-8,6 % des requérants d’asile qui sont enregistrés dans les centres d’enregistrement et
-de procédure ou dans les aéroports suisses.
+8,6 % des requérants d’asile qui sont enregistrés dans les centres de la Confédération130 ou dans les aéroports suisses.
 
-104
-105
-106
-107
-108
-109
-110
+123
+124
+125
+126
+127
+128
+129
+130
 
-22
+28
 
-Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
+Introduit par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065). Nouvelle teneur selon le
+ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 RO 2008 5421
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
 (RO 2015 2049).
@@ -1514,28 +1918,30 @@ Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 20
 Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
 (RO 2015 2049).
 RO 2000 64
+Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
 
 O 1 sur l’asile
 
 142.311
-Annexe 1111
+Annexe 1131
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-111
-112
-113
-114
-115
+131
+132
+133
+134
+135
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)112;
+Etat membre ou en Suisse (AAD)132;
 
 b.
 
@@ -1543,21 +1949,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège113;
+d’asile introduite en Suisse, en Islande ou en Norvège133;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse114;
+présentée dans un Etat membre ou en Suisse134;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse115.
+Membre ou en Suisse135.
 
 Anciennement annexe. Introduite par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et
 Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
@@ -1566,13 +1972,13 @@ RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-23
+29
 
 142.311
 
 Migration
 
-Annexe 2116
+Annexe 2136
 (art. 2)
 
 Etats d’origine ou de provenance exempts de persécutions
@@ -1604,9 +2010,9 @@ Liechtenstein
 Lituanie
 Luxembourg
 
-116
+136
 
-24
+30
 
 Macédoine
 Malte
@@ -1628,3 +2034,84 @@ République tchèque
 
 Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1873).
+
+142.311
+
+O 1 sur l’asile
+
+Annexe 3137
+(art. 21, al. 3)
+
+Clé d’attribution proportionnelle à la population
+En pourcentage
+
+Zurich
+Berne
+Lucerne
+Uri
+Schwyz
+Obwald
+Nidwald
+Glaris
+Zoug
+Fribourg
+Soleure
+Bâle-Ville
+Bâle-Campagne
+
+137
+
+17,7
+12,2
+4,8
+0,4
+1,9
+0,4
+0,5
+0,5
+1,5
+3,7
+3,2
+2,3
+3,4
+
+En pourcentage
+
+Schaffhouse
+Appenzell Rhodes-Extérieures
+Appenzell Rhodes-Intérieures
+Saint-Gall
+Grisons
+Argovie
+Thurgovie
+Tessin
+Vaud
+Valais
+Neuchâtel
+Genève
+Jura
+
+1,0
+0,7
+0,2
+5,9
+2,3
+7,9
+3,2
+4,2
+9,3
+4,0
+2,1
+5,8
+0,9
+
+Introduite par le ch. II de l’O du 8 juin 2018 (RO 2018 2857). Nouvelle teneur selon le
+ch. I de l’O du 10 mai 2019, en vigueur depuis le 1er mars 2019 (RO 2019 1607).
+
+31
+
+142.311
+
+32
+
+Migration
