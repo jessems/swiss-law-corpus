@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2019-02-09"
-source: "https://www.lexfind.ch/tolv/92266/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/184453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18458"
 format: "pdf"
 ---
@@ -14,23 +14,20 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über den
 Wasserbau und den Schutz vor gravitativen Naturgefahren
 (WBSNV)
-vom 12. Dezember 2017 (Stand 9. Februar 2019)
+vom 12. Dezember 2017 (Stand 1. März 2019)
 
 1. Allgemeine Bestimmungen
 § 1
 Vollzug
-1 Das Departement für Bau und Umwelt führt die Aufsicht über den Vollzug des Ge setzes.
+1 Das Departement für Bau und Umwelt führt die Aufsicht über den Vollzug des Gesetzes.
 2 Das Amt für Umwelt vollzieht das Gesetz, diese Verordnung sowie das Bundesgesetz über die Stauanlagen1), soweit keine abweichenden Zuständigkeiten festgelegt
 sind.
-3 Die zuständigen Behörden berücksichtigen bei sämtlichen wasserbaulichen Massnahmen insbesondere die nachfolgenden öffentlichen Interessen: die Landwirtschaft
-und dabei insbesondere den haushälterischen Umgang mit Kulturland, den
-wirtschaftlichen Einsatz finanzieller Mittel, die Fischerei, den Wald, den Natur- und
-Landschaftsschutz, die Raumentwicklung, die Wasserwirtschaft und die Gewässernutzung sowie die Erholungsnutzung.
+3 … *
 § 2
 Grundlagen, Mitwirkung
 1 Das Departement erstellt die Grundlagen gemäss § 2 des Gesetzes. Sie werden mit
 der Genehmigung durch den Regierungsrat behördenverbindlich.
-1bis Nachführungen der Naturgefahrenkarten gemäss § 2 Absatz 1 Ziffer 5 des Geset zes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das
+1bis Nachführungen der Naturgefahrenkarten gemäss § 2 Absatz 1 Ziffer 5 des Gesetzes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das
 Departement behördenverbindlich. *
 2 Entwürfe sind den betroffenen Gemeinden zur Stellungnahme zu unterbreiten.
 § 3
@@ -39,6 +36,14 @@ Gewässerkataster
 1.
 die digitalen Daten zu den Fliessgewässern und den stehenden Gewässern im
 Massstab 1:5000;
+2.
+die Gewässerart;
+3.
+die räumliche Lage des Gewässers;
+4.
+das Hochwasserprofil beim Bodensee und Untersee sowie die Uferlinie bei
+den übrigen Seen und Weihern.
+
 1)
 
 SR 721.101
@@ -48,23 +53,15 @@ SR 721.101
 1
 
 721.11
-2.
-3.
-4.
 
 WBSNV
-
-die Gewässerart;
-die räumliche Lage des Gewässers;
-das Hochwasserprofil beim Bodensee und Untersee sowie die Uferlinie bei
-den übrigen Seen und Weihern.
 
 2. Wasserbau
 § 4
 Bachabgrenzung
 1 Das Departement entscheidet über die Abgrenzung zwischen Bach und Entwässerungsanlagen gemäss § 6 des Gesetzes.
 2 Hinweise für die Abgrenzung zwischen Bach und Entwässerungsanlage ergeben
-sich aus der Grösse des Einzugsgebietes, dem natürlichen Quellzufluss, den Angaben aus alten Plänen und Karten, der Beschaffenheit des Gerinnes sowie der Gesamtbetrachtung des Systems.
+sich aus der Grösse des Einzugsgebietes, dem natürlichen Quellzufluss, den Angaben aus alten Plänen und Karten, der Beschaffenheit des Gerinnes sowie der Ge samtbetrachtung des Systems.
 § 5
 Interkantonale Gewässer
 1 Der Regierungsrat ist zuständig für:
@@ -72,7 +69,7 @@ Interkantonale Gewässer
 den Abschluss von Verträgen über den Unterhalt und die Korrektion von Flüssen im Grenzbereich gemäss § 7 Absatz 1 des Gesetzes;
 2.
 die Genehmigung von Verträgen der Gemeinden mit ausserkantonalen Behörden über den Unterhalt und die Korrektion von Bächen im Grenzbereich gemäss § 7 Absatz 2 des Gesetzes.
-2 Die Genehmigung nach Absatz 1 Ziffer 2 erfolgt, wenn die Verträge den Grundlagen gemäss § 2 des Gesetzes entsprechen und die Interessen des Kantons angemes sen berücksichtigt sind.
+2 Die Genehmigung nach Absatz 1 Ziffer 2 erfolgt, wenn die Verträge den Grundlagen gemäss § 2 des Gesetzes entsprechen und die Interessen des Kantons angemessen berücksichtigt sind.
 § 6
 Unterhaltskonzept
 1 Das Departement ist zuständig für die Erstellung der Unterhaltskonzepte für Flüsse
@@ -85,13 +82,6 @@ Anforderungen von § 10 Absatz 1 des Gesetzes entsprechen.
 haben, sind im Unterhaltskonzept auszuweisen.
 4 Unterhaltskonzepte sind periodisch sowie in der Folge von Korrektionsprojekten
 zu überprüfen und bei erheblich veränderten Verhältnissen nötigenfalls anzupassen.
-
-2
-
-WBSNV
-
-721.11
-
 § 7
 Unterhalt und Korrektion der Flüsse
 1 Das Amt für Umwelt ist zuständig für den Unterhalt der Flüsse.
@@ -99,11 +89,23 @@ Unterhalt und Korrektion der Flüsse
 Flüsse.
 3 Der Regierungsrat gibt Korrektionsprojekte zur Durchführung des Verfahrens nach
 den §§ 18 und 19 des Gesetzes frei.
+
+2
+
+721.11
+
+WBSNV
+
 § 8
+
 Korrektion der Bäche
-1 Das Departement genehmigt Korrektionsprojekte für Bäche.
-2 Das Projekt und der Kostenteiler sind vor der öffentlichen Auflage dem Amt für
+
+Das Departement genehmigt Korrektionsprojekte für Bäche.
+Das Projekt und der Kostenteiler sind vor der öffentlichen Auflage dem Amt für
 Umwelt zur Vorprüfung einzureichen.
+1
+2
+
 § 9
 Gemeindeübergreifende Bachkorrektionen
 1 Für die Abwicklung von gemeindeübergreifenden Bachkorrektionen gemäss § 14
@@ -140,15 +142,7 @@ Risiken;
 Notfallplanung;
 5.
 Kostenvoranschlag;
-
-3
-
-721.11
-
-WBSNV
-
 6.
-
 Übersichts- und Situationspläne, Längen- und Querprofile (Technische- und
 Normalprofile) sowie Gestaltungsprofile;
 7.
@@ -161,7 +155,15 @@ Flächenanalyse in Bezug auf die Beanspruchung von Wald.
 1.
 Evaluation von Alternativen ohne oder mit weniger Beanspruchung von
 Fruchtfolgeflächen inklusive Kompensationsmöglichkeiten;
+
+3
+
+721.11
+
+WBSNV
+
 2.
+
 Enteignungsplan und Enteignungsliste, die die erforderlichen Angaben über
 die vom Projekt betroffenen Parzellen enthalten, insbesondere die Angaben zu
 Eigentumsverhältnisse, Flächen vor der Enteignung und Grösse der zu enteignenden Flächen.
@@ -169,7 +171,7 @@ Eigentumsverhältnisse, Flächen vor der Enteignung und Grösse der zu enteignen
 reduziert werden.
 § 11
 UVP-pflichtige Vorhaben
-1 Ist für ein Korrektionsprojekt eine Umweltverträglichkeitsprüfung nach Artikel 10a ff. des Bundesgesetzes über den Umweltschutz 1) erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und nach der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid betreffend die Umweltverträglichkeit des Vorhabens zu fällen und öffentlich bekannt zu machen.
+1 Ist für ein Korrektionsprojekt eine Umweltverträglichkeitsprüfung nach Artikel 10a ff. des Bundesgesetzes über den Umweltschutz1) erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und nach der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid betreffend die Umweltverträglichkeit des Vorhabens zu fällen und öffentlich bekannt zu machen.
 § 12
 Finanzierung
 1 Das Departement ist im Rahmen von Voranschlag und Finanzplan zuständig für:
@@ -182,21 +184,11 @@ Absatz 2, 44 und 45 des Gesetzes;
 den Entscheid über Beiträge Dritter und von Inhaberinnen und Inhabern von
 Anlagen an den Unterhalt und die Korrektion von Flüssen gemäss den §§ 27
 Absatz 1, 28 und 29 des Gesetzes.
-2 Das Amt für Umwelt ist im Rahmen von Voranschlag und Finanzplan zuständig für
-den Entscheid über Kantonsbeiträge gemäss § 25 des Gesetzes.
+2 Das Amt für Umwelt ist im Rahmen von Voranschlag und Finanzplan zuständig
+für den Entscheid über Kantonsbeiträge gemäss § 25 des Gesetzes.
 3 Für die Auszahlung des Kantonsbeitrages gemäss § 25 des Gesetzes sind dem Amt
 für Umwelt bis Ende August des Kalenderjahres die entsprechenden Nachweise und
 Pläne der in der Abrechnungsperiode durchgeführten Unterhaltsarbeiten einzureichen.
-1)
-
-4
-
-SR 814.01
-
-WBSNV
-
-721.11
-
 § 13
 Kosten
 1 Zu den beitragsberechtigten Kosten für den Unterhalt gemäss § 25 des Gesetzes gehören insbesondere:
@@ -208,7 +200,19 @@ die Projektierung und Bauleitung von Unterhaltsmassnahmen;
 Durchforstungsmassnahmen;
 4.
 die Reparatur von Schwellen, Rampen und Ufersicherungen;
+
+1)
+
+4
+
+SR 814.01
+
+WBSNV
+
+721.11
+
 5.
+
 die Behebung von Biberschäden, soweit dies für den Hochwasserschutz notwendig ist;
 6.
 das Öffnen des Profilquerschnitts inklusive Entfernen von grossen Auflandungen;
@@ -240,16 +244,9 @@ technische Installationen für die Alarmierung und Warnung.
 Beiträge des Kantons aufgrund anderer gesetzlicher Bestimmungen abgezogen.
 § 14
 Erhöhte Beiträge
-1 Wer erhöhte Beiträge gemäss § 26 Absatz 2 des Gesetzes in Anspruch nehmen will,
-hat im Technischen Bericht die Erfüllung erhöhter Anforderungen zum Nutzen von
-Natur und Landschaft darzulegen und zu begründen.
-
-5
-
-721.11
-
-WBSNV
-
+1 Wer erhöhte Beiträge gemäss § 26 Absatz 2 des Gesetzes in Anspruch nehmen
+will, hat im Technischen Bericht die Erfüllung erhöhter Anforderungen zum Nutzen
+von Natur und Landschaft darzulegen und zu begründen.
 § 15
 Beiträge der Gemeinden an die Kosten für die Korrektion von Flüssen
 1 Sind mehrere Gemeinden von einem Korrektionsprojekt betroffen, sind bei der
@@ -262,7 +259,13 @@ die Gemeindefläche innerhalb des Planungsperimeters;
 3.
 die Anstosslänge an das Gewässer;
 4.
-die Nutzen des Projektes für die betroffenen Gemeinden mit Bezug auf Öko logie, Erholungsnutzung und Siedlungsentwässerung.
+die Nutzen des Projektes für die betroffenen Gemeinden mit Bezug auf Ökologie, Erholungsnutzung und Siedlungsentwässerung.
+
+5
+
+721.11
+
+WBSNV
 
 3. Gewässerraum und Wasserbaupolizei
 § 16
@@ -290,17 +293,8 @@ Bauten und Anlagen im Gewässerraum gemäss § 35 Absatz 2 des Gesetzes.
 Hochwasserprofil
 1 Das Hochwasserprofil am Bodensee liegt auf 397.10 m.ü.M., am Untersee auf
 396.80 m.ü.M.
-
-6
-
-WBSNV
-
-721.11
-
-Bei den übrigen Gewässern wird das Hochwasserprofil nach den Kriterien von § 36
+2 Bei den übrigen Gewässern wird das Hochwasserprofil nach den Kriterien von § 36
 Absatz 1 des Gesetzes durch das Amt für Umwelt festgelegt.
-2
-
 § 21
 Wasserbaupolizeiliche Bewilligung, Pflichtstrecken
 1 Das Amt für Umwelt ist zuständig für:
@@ -310,6 +304,12 @@ wasserbauliche Anlagen gemäss § 37 Absatz 1 des Gesetzes;
 2.
 das Festlegen von Pflichtstrecken gemäss § 38 Absatz 1 des Gesetzes.
 
+6
+
+WBSNV
+
+721.11
+
 4. Gravitative Naturgefahren
 § 22
 Messstellen
@@ -317,7 +317,7 @@ Messstellen
 für Umwelt in Absprache mit den Gemeinden.
 § 23
 Uferbegehung
-1 Die Ufer der Flüsse und Bäche werden regelmässig durch Vertreterinnen und Vertreter des Kantons und der Gemeinden im Rahmen ihrer Zuständigkeit begangen.
+1 Die Ufer der Flüsse und Bäche werden regelmässig durch Vertreterinnen und Ver treter des Kantons und der Gemeinden im Rahmen ihrer Zuständigkeit begangen.
 2 Über die Begehung ist ein Protokoll zu erstellen, das mindestens die folgenden
 Punkte zu dokumentieren hat:
 1.
@@ -334,12 +334,6 @@ Schutzbauten.
 Kiesfänger
 1 Material aus Kiesfängern ist soweit möglich und zulässig in das gleiche Gewässersystem zurückzuführen.
 
-7
-
-721.11
-
-WBSNV
-
 5. Notarbeiten
 § 25
 Notfallplanung
@@ -349,9 +343,17 @@ und planerische Massnahmen, die zur Begrenzung von Schäden infolge von gravitat
 den Ereignisfall und die Nachsorge.
 3 Vorbehalten bleiben die Bestimmungen des Gesetzes über die Bewältigung von
 ausserordentlichen Lagen.
+
+7
+
+721.11
 § 26
+
+WBSNV
+
 Organisation
-1 Das Amt für Umwelt ist zuständig für:
+
+Das Amt für Umwelt ist zuständig für:
 1.
 die frühzeitige Erkennung von grossräumigen Hochwasserereignissen sowie
 das Betreiben eines Frühwarndienstes;
@@ -365,6 +367,8 @@ die Ereignisanalyse;
 das Einsetzen des Fachstabes Hochwasser;
 6.
 das Stellen von Anträgen an die Stabschefin oder den Stabschef des kantonalen Führungsstabes.
+1
+
 § 27
 Abwehr unmittelbarer Gefahren und Schwemmholz
 1 Das Amt für Umwelt ist zuständig für:
@@ -375,16 +379,6 @@ die Unterstützung der Gemeinden bei der Bewältigung ihrer Aufgaben gemäss
 § 43 Absatz 3 des Gesetzes;
 3.
 die Beseitigung von Schwemmholz gemäss § 46 des Gesetzes.
-
-1)
-
-8
-
-530.1
-
-WBSNV
-
-721.11
 
 6. Besondere Bestimmungen
 § 28
@@ -402,7 +396,19 @@ Erwerb von Rechten im Zuständigkeitsbereich des Kantons
 die Ermächtigung zur Einleitung des Enteignungsverfahrens gemäss § 49 Absatz 1 des Gesetzes;
 2.
 die Anordnung einer Landumlegung gemäss § 49 Absatz 2 des Gesetzes;
+
+1)
+
+8
+
+530.1
+
+WBSNV
+
+721.11
+
 3.
+
 den Abschluss von Verträgen über den vorsorglichen Landerwerb gemäss
 § 49 Absatz 3 des Gesetzes.
 2 Das Departement ist zuständig für:
@@ -425,13 +431,6 @@ Naturgefahrenkarten
 Übergangsrecht
 1 Bei Korrektionsprojekten, die vor dem 1. Januar 2018 öffentlich aufgelegt worden
 sind, richtet sich das Verfahren, die Finanzierung sowie die Kostenbeteiligung Dritter nach dem bisherigen Recht.
-
-9
-
-721.11
-
-WBSNV
-
 § 32
 Hängige Verfahren
 1 Bei Inkrafttreten der Gewässerraumlinien nach § 34 Absätze 1 und 3 des Gesetzes
@@ -439,7 +438,7 @@ hängige Gesuche für Bauten und Anlagen sind erstinstanzlich nach Massgabe des
 neuen Gewässerraumlinienplans zu beurteilen.
 2 Die Hängigkeit bestimmt sich bei Baugesuchen nach dem Zeitpunkt der Einreichung.
 
-10
+9
 
 721.11
 
@@ -448,22 +447,27 @@ WBSNV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 3
 § 2 Abs. 1bis
+
+10
 
 Beschluss
 12.12.2017
+26.02.2019
 05.02.2019
 
 Inkrafttreten
 01.01.2018
+01.03.2019
 09.02.2019
 
 Änderung
 Erstfassung
+aufgehoben
 eingefügt
 
 Amtsblatt
 50/2017
+9/2019
 6/2019
-
-11
