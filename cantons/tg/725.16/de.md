@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "725.16"
 title: "Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.16/versions/1256/show_as_json"
+version: "2019-03-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.16/versions/2391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17829"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte
 
-vom 09.10.1973 (Stand 01.06.2016)
+vom 09.10.1973 (Stand 01.03.2019)
 
 ###### § 1 Pflicht zur Offenhaltung
 
@@ -32,7 +32,7 @@ vom 09.10.1973 (Stand 01.06.2016)
 - 3. Lichte Höhe 5,20 m, Tragfähigkeit 90 t:
   -  Kantonsstrassen: Amriswil – Bischofszell.
 - 4. Lichte Höhe 4,80 m, Tragfähigkeit 90 t:
-  -  Kantonsstrassen: Bischofszell – Sulgen. Engwilen – Tägerwilen – Kreuzlingen. Eschlikon – Münchwilen – Wängi. Hüttwilen – Weiningen – Frauenfeld. Langrickenbach – Scherzingen – Bottighofen – Lengwil. Müllheim – Hasli (Wigoltingen). Pfyn – Steckborn. Amriswil: Romanshornerstrasse, Fehlwiesenstrasse. Horn: Seestrasse. Rickenbach: Umfahrungsstrasse.
+  -  Kantonsstrassen: Bischofszell – Sulgen. Engwilen – Tägerwilen – Kreuzlingen. Eschlikon – Münchwilen – Wängi. Hüttwilen – Weiningen – Frauenfeld. Langrickenbach – Scherzingen – Bottighofen – Lengwil. Müllheim – Hasli (Wigoltingen). Pfyn – Steckborn. Amriswil: Romanshornerstrasse, Fehlwiesenstrasse. Horn: Seestrasse. Rickenbach: Umfahrungsstrasse. Basadingen – Rheinklingen – Kantonsgrenze Schaffhausen.
   -  Gemeindestrassen: Arbon: St. Gallerstrasse, Bahnhofstrasse Süd, Zufahrt zum UW. Frauenfeld: Oststrasse, Langfeldstrasse, Hummelstrasse, Neuhofstrasse, Galgenholzstrasse. Kradolf-Schönenberg, Kreuzlingen, Müllheim, Münchwilen, Zihlschlacht-Sitterdorf, Steckborn, Sulgen, Tägerwilen, Wängi: Zufahrt zu den UW.
   -  Militärstrassen: Frauenfeld: Haubitzenstrasse, Waffenplatzstrasse.
 
@@ -101,6 +101,7 @@ keine Angabe
 | § 2 Abs. 1, 2., 2.2. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
 | § 2 Abs. 1, 3., 3.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
 | § 2 Abs. 1, 4., 4.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 4., 4.1. | 12.02.2019 | 01.03.2019 | geändert | 7/2019 |
 | § 2 Abs. 1, 4., 4.2. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
 | § 2 Abs. 1, 4., 4.3. | 03.05.2016 | 01.06.2016 | eingefügt | 19/2016 |
 | § 5 Abs. 1 | 18.11.1997 | 01.01.1998 | geändert | - |
