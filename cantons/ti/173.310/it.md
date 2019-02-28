@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2018-12-21"
-source: "https://www.lexfind.ch/tolv/115310/it"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/115314/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Responsabile del servizio d’ordine
 Addetto/a al servizio di accoglienza
 Addetto/a al servizio d’ordine
 Messaggero/a
-Gestore dell’informazione e della documentazione
+Gestore/trice dell’informazione e della documentazione
 SERVIZIO DELL’INFORMAZIONE E DELLA COMUNICAZIONE DEL
 CONSIGLIO DI STATO
 Collaboratore/trice scientifico/a I
@@ -170,7 +170,7 @@ Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 SEGRETERIA GENERALE
 Segretario/a generale Dipartimento delle istituzioni
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Capo ufficio III
 Capo ufficio V
 Capo progetto IA
@@ -211,7 +211,7 @@ Giurista I
 Collaboratore/trice scientifico/a II
 Aggiunto/a al capo ufficio
 Giurista II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Esperto/a della circolazione
 Segretario/a I
@@ -292,12 +292,14 @@ Dipartimenti / Funzioni
 Ufficio dello stato civile
 Capo sezione II
 Capo ufficio III
+Aggiunto/a al capo sezione I
 Giurista sostituto/a capo ufficio
 Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
 Collaboratore/trice tecnico/a
+Capo servizio I
 Ufficiale responsabile dello stato civile
 Capo servizio II
 Addetto/a alla vigilanza
@@ -313,7 +315,7 @@ Consulente telefonico/a
 Ufficiale dello stato civile IV
 DIVISIONE DELLA GIUSTIZIA
 Direttore/trice Divisione della giustizia
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Giurista I
 Giurista II
 Capo servizio I
@@ -341,32 +343,32 @@ Collaboratore/trice scientifico/a I
 Supplente ufficiale (Ufficio di esecuzione)
 Collaboratore/trice scientifico/a II
 Capo cancelleria
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Capo servizio III
 Cursore
 Segretario/a II
 Uffici dei fallimenti
 Ufficiale (Ufficio dei fallimenti)
-Collaboratore scientifico I
+Collaboratore/trice scientifico/a I
 Supplente ufficiale (Ufficio dei fallimenti)
-Collaboratore scientifico II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice scientifico/a II
+Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
-Gestore fallimentare I
+Gestore/trice fallimentare I
 Segretario/a II
-Gestore fallimentare II
+Gestore/trice fallimentare II
 Ufficio dell’incasso e delle pene alternative
 Capo ufficio V
 Esattore/trice I
-Segretario/a II
-Esattore/trice II
 
 Classe
 FD
 FD
+FD
 
 14
+12
 12
 11
 10
@@ -374,6 +376,7 @@ FD
 9
 9
 9
+8
 8
 7
 6
@@ -447,16 +450,16 @@ FD
 
 10
 5
-4
-3
 
 3
 
 173.310
 Dipartimenti / Funzioni
+Segretario/a II
+Esattore/trice II
 Strutture carcerarie
 Direttore/trice Strutture carcerarie
-Aggiunto/a e sostituto/a direttore
+Aggiunto/a e sostituto/a direttore/trice
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio I
@@ -472,9 +475,7 @@ Agente di custodia con specializzazione
 Tecnico/a informatico/a
 Agente di custodia
 Segretario/a II
-Capo cuochi/e
 Operatore/trice di centrale
-Cuoco/a
 Operaio/a
 Agente di custodia in formazione
 Operatore/trice di centrale in formazione
@@ -532,7 +533,8 @@ Capo materiale
 4
 
 Classe
-
+4
+3
 FD
 FD
 
@@ -554,8 +556,6 @@ FD
 4
 4
 3
-3
-2
 2
 Salario annuo
 Salario annuo
@@ -620,7 +620,7 @@ FD
 
 173.310
 Dipartimenti / Funzioni
-Agente di custodia armato
+Agente di custodia armato/a
 Segretario/a I
 Tecnico/a delle telecomunicazioni
 Caporale
@@ -632,7 +632,7 @@ Assistente di polizia II
 Operaio/a specialista
 Consulente telefonico/a
 Assistente di polizia III
-Agente di custodia armato in formazione
+Agente di custodia armato/a in formazione
 Aspirante gendarme
 Aspirante ispettore/trice
 Gendarme in formazione
@@ -643,7 +643,7 @@ Aggiunto/a al capo sezione I
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio I
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Istruttore/trice
 Responsabile amministrativo/a
 Segretario/a I
@@ -671,7 +671,7 @@ Ufficio dell’assicurazione invalidità
 Direttore/trice Istituto delle assicurazioni sociali
 Vicedirettore/trice Istituto delle assicurazioni sociali
 Capo ufficio Istituto delle assicurazioni sociali
-Sostituto Capoufficio e Capo servizio SMR
+Sostituto/a capoufficio e Capo servizio SMR
 Medico AI
 Capo servizio giuridico
 Capo servizio contabilità
@@ -785,7 +785,7 @@ FD
 Dipartimenti / Funzioni
 DIVISIONE DELLA SALUTE PUBBLICA
 Direttore/trice Divisione della salute pubblica
-Aggiunto/a al direttore II
+Aggiunto/a al direttore/trice II
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a II
@@ -950,7 +950,7 @@ Contratto speciale
 
 173.310
 Dipartimenti / Funzioni
-Cuoco responsabile
+Cuoco/a responsabile
 Assistente geriatrico/a
 Operatore/trice socioassistenziale
 Operaio/a specialista
@@ -972,7 +972,7 @@ Laboratorista
 Custode
 Istituto cantonale di patologia
 Direttore/trice Istituto di patologia
-Medico viceprimario di patologia e Vicedirettore/trice
+Medico viceprimario di patologia e vicedirettore/trice
 Medico assistente
 Medico capo clinica in patologia
 Medico capo servizio in patologia
@@ -994,12 +994,12 @@ Ufficio di sanità
 Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Segretario/a II
 DIVISIONE DELL’AZIONE SOCIALE E DELLE FAMIGLIE
 Direttore/trice Divisione dell’azione sociale e delle famiglie
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Capo progetto IA
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -1116,19 +1116,57 @@ Curatore/trice
 Operatore/trice sociale I
 Operatore/trice sociale II
 Segretario/a II
+Sezione del sostegno sociale
+Ufficio del sostegno sociale e dell’inserimento
+Ufficio dei richiedenti l’asilo e dei rifugiati
+Capo sezione II
+Capo ufficio III
+Responsabile di settore
+Giurista I
+Collaboratore/trice scientifico/a I
+Giurista II
+Collaboratore/trice scientifico/a II
+Capo servizio I
+Capo servizio II
+Controllore/a di gestione
+Ispettore/trice sociale
+Operatore/trice socio-amministrativo/a
+Esattore/trice I
+Consulente all’inserimento
+Segretario/a I
+Segretario/a II
+Esattore/trice II
+Ufficio degli anziani e delle cure a domicilio
+Capo ufficio III
+Capo settore I
+Capo settore II
+Operatore/trice sociale I
+Controllore/a di gestione
+Operatore/trice sociale II
+Ufficio degli invalidi
+Capo ufficio II
+Collaboratore/trice scientifico/a I
+Responsabile dell’accertamento professionale
+Collaboratore/trice scientifico/a II
+Capo struttura
+Capo servizio I
+Consulente per l’accertamento professionale
+Controllore/a di gestione
+Operatore/trice sociale I
+Operatore/trice sociale II
+Segretario/a II
+Capo cuochi/e
+Governante
+Vegliatore/trice
+Custode
+Cuoco/a
+Personale ai servizi alberghieri
 
 Classe
 7
 6
 5
 4
-
-Sezione del sostegno sociale
-Ufficio del sostegno sociale e dell’inserimento
-Ufficio dei richiedenti l’asilo e dei rifugiati
-
-Capo sezione II
-Capo ufficio III
 
 FD
 FD
@@ -1202,46 +1240,6 @@ FD
 9
 9
 
-Responsabile di settore
-Giurista I
-Collaboratore/trice scientifico/a I
-Giurista II
-Collaboratore/trice scientifico/a II
-Capo servizio I
-Capo servizio II
-Controllore/a di gestione
-Ispettore/trice sociale
-Operatore/trice socio-amministrativo/a
-Esattore/trice I
-Consulente all’inserimento
-Segretario/a I
-Segretario/a II
-Esattore/trice II
-Ufficio degli anziani e delle cure a domicilio
-Capo ufficio III
-Capo settore I
-Capo settore II
-Operatore/trice sociale I
-Controllore/a di gestione
-Operatore/trice sociale II
-Ufficio degli invalidi
-Capo ufficio II
-Collaboratore/trice scientifico/a I
-Responsabile dell’accertamento professionale
-Collaboratore/trice scientifico/a II
-Capo struttura
-Capo servizio I
-Consulente per l’accertamento professionale
-Controllore/a di gestione
-Operatore/trice sociale I
-Operatore/trice sociale II
-Segretario/a II
-Capo cuochi/e
-Governante
-Vegliatore/trice
-Custode
-Cuoco/a
-Personale ai servizi alberghieri
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA
 E DELLO SPORT
 Direzione e Segreteria
@@ -1282,7 +1280,7 @@ Assistente (casa dello studente)
 Segretario/a II
 Capo operai/e
 Capo cuochi/e
-Cuoco responsabile
+Cuoco/a responsabile
 Autista monitore/trice
 Responsabile della mescita
 Cuoco/a
@@ -1292,7 +1290,7 @@ DIVISIONE DELLA SCUOLA
 Ufficio dell’orientamento scolastico e professionale
 Centro di risorse didattiche e digitali
 Direttore/trice Divisione della scuola
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
 Capo sede ufficio orientamento
 Collaboratore/trice scientifico/a I
@@ -1318,7 +1316,7 @@ Segretario/a I
 Tecnico/a specialista
 Segretario/a II
 Operaio/a specialista
-Gestore dell’informazione e della documentazione
+Gestore/trice dell’informazione e della documentazione
 Sezione delle scuole comunali
 Ispettorati delle scuole comunali
 Capo sezione II
@@ -1485,7 +1483,7 @@ Corsi per adulti
 Istituto della transizione e del sostegno
 Istituto della formazione continua
 Direttore/trice Divisione della formazione professionale
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Capo ufficio III
 Direttore/trice di centro professionale con SSS
 Direttore/trice di centro professionale
@@ -1666,7 +1664,7 @@ Docente SP senza titolo
 Bibliotecario/a I
 Segretario/a II
 Custode
-Gestore dell’informazione e della documentazione
+Gestore/trice dell’informazione e della documentazione
 
 Classe
 4
@@ -1746,7 +1744,7 @@ Classe
 
 DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
 Direttore/trice Divisione della cultura e degli studi universitari
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -1766,7 +1764,7 @@ Bibliotecario/a I
 Fotografo/a
 Restauratore/trice
 Operaio/a
-Gestore dell’informazione e della documentazione
+Gestore/trice dell’informazione e della documentazione
 Archivio di Stato
 Direttore/trice Archivio diStato
 Responsabile di settore
@@ -1790,7 +1788,7 @@ Segretario/a II
 Restauratore/trice
 Custode
 Operaio/a
-Gestore dell’informazione e della documentazione
+Gestore/trice dell’informazione e della documentazione
 DIPARTIMENTO DEL TERRITORIO
 Direzione e Segreteria
 Coordinatore/trice dipartimentale
@@ -1806,7 +1804,7 @@ Ufficio di vigilanza sulle commesse pubbliche
 Ufficio delle domande di costruzione
 Ufficio dell’Aeroporto cantonale, Locarno
 Direttore/trice Servizi generali
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
 Delegato/a cantonale per l’aviazione civile
 Capo ufficio III
@@ -1907,7 +1905,7 @@ Delegato/a cantonale per la protezione antincendio II
 Capo campo
 Collaboratore/trice tecnico/a
 Capo servizio I
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Contabile revisore
 Tecnico/a assistente
 Segretario/a I
@@ -1927,7 +1925,7 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
 Segretario/a I
@@ -1936,14 +1934,14 @@ Disegnatore/trice
 Operaio/a
 DIVISIONE DELL’AMBIENTE
 Direttore/trice Divisione dell’ambiente
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Segretario/a II
 Ufficio del coordinamento e dell’informazione
 Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Specialista di produzione
 Operatore/trice di produzione
 Museo cantonale di storia naturale
@@ -1967,7 +1965,7 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice d’impianti
 Tecnico/a disegnatore/trice
 Tecnico/a assistente
@@ -2077,7 +2075,7 @@ Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Forestale
 Segretario/a II
 Capo operai/e
@@ -2092,7 +2090,7 @@ Capo circondario guarda caccia e pesca
 Guarda caccia e pesca
 DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA MOBILITÀ
 Direttore/trice Divisione dello sviluppo territoriale e della mobilità
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Segretario/a II
 Sezione della mobilità
 Ufficio della pianificazione e tecnica del traffico
@@ -2104,7 +2102,7 @@ Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
 Segretario/a II
@@ -2121,7 +2119,7 @@ Collaboratore/trice scientifico/a I
 Conservatore/trice capo servizio
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a disegnatore/trice
 Fotografo/a
 Segretario/a II
@@ -2132,7 +2130,7 @@ Piano dei trasporti del Luganese (PTL)
 Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Capo ufficio III
 
 14
@@ -2221,7 +2219,7 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Capo servizio II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
 Tecnico/a assistente
@@ -2245,7 +2243,7 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
 Tecnico/a disegnatore/trice
@@ -2265,7 +2263,7 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
@@ -2281,7 +2279,7 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
@@ -2388,7 +2386,7 @@ Collaboratore/trice scientifico/a I
 Capo centro manutenzione
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
 Tecnico/a assistente
@@ -2411,7 +2409,7 @@ Collaboratore/trice amministrativo/a
 DIVISIONE DELLE RISORSE
 Ufficio della difesa contro gli incendi
 Direttore/trice Divisione delle risorse
-Aggiunto/a al direttore II
+Aggiunto/a al/alla direttore/trice II
 Capo ufficio VI
 Collaboratore/trice scientifico/a I
 Giurista I
@@ -2428,7 +2426,7 @@ Segretario/a II
 Ufficio dell’energia
 Capo ufficio II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a disegnatore/trice
 Sezione delle finanze
 Ufficio dei controlli
@@ -2543,22 +2541,22 @@ Direttore/trice Centro Sistemi Informativi
 Capo area II
 Capo area III
 Relationship manager senior
-Informatico capo gruppo
+Informatico/a capo gruppo
 Consulente informatico/a I
-Informatico aziendale I
+Informatico/a aziendale I
 Pianificatore/trice di architetture I
 Progettista I
 Relationship manager I
 Sistemista I
 Perito/a organizzatore/trice I
 Consulente informatico/a II
-Informatico aziendale II
+Informatico/a aziendale II
 Pianificatore/trice di architetture II
 Progettista II
 Relationship manager II
 Sistemista II
 Perito/a organizzatore/trice II
-Informatico capo servizio
+Informatico/a capo servizio
 Analista programmatore/trice
 Consulente informatico/a III
 Perito/a organizzatore/trice III
@@ -2704,11 +2702,11 @@ Pianificatore/trice in logistica II
 Direttore/trice dei lavori
 Specialista in sicurezza
 Collaboratore/trice tecnico/a
-Gestore immobiliare
+Gestore/trice immobiliare
 Programmatore/trice in logistica
 Tecnico/a di manutenzione
 Consulente informatico/a III
-Collaboratore/trice tecnico amministrativo
+Collaboratore/trice tecnico amministrativo/a
 Capo servizio II
 Acquisitore/trice
 Capo servizio III
@@ -2756,7 +2754,7 @@ Esattore/trice II
 Segretario/a II
 DIVISIONE DELL’ECONOMIA
 Direttore/trice Divisione dell’economia
-Aggiunto/a al direttore I
+Aggiunto/a al/alla direttore/trice I
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a I
@@ -2766,7 +2764,7 @@ Capo ufficio I
 Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Segretario/a I
 Segretario/a II
 Ufficio dell’amministrazione e del controlling
@@ -2857,7 +2855,7 @@ FD
 Dipartimenti / Funzioni
 Economista I
 Economista II
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice amministrazione e controlling
 Segretario/a II
 Ufficio per la sorveglianza del mercato del lavoro
@@ -2872,7 +2870,7 @@ Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Ispettore/trice cantonale del lavoro I
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice cantonale del lavoro II
 Ispettore/trice cantonale del lavoro III
 Segretario/a II
@@ -2890,7 +2888,7 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Capo azienda
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a agricolo/a
 Segretario/a II
 Operaio/a specialista
@@ -2900,7 +2898,7 @@ Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Tecnico/a disegnatore/trice
 Segretario/a II
 Operaio/a
@@ -2910,7 +2908,7 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo sede regionale ufficio stima
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Estimatore/trice
 Segretario/a II
 Sezione del lavoro
@@ -2925,7 +2923,7 @@ Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
 Aggiunto/a al capo ufficio III
-Collaboratore/trice tecnico-amministrativo
+Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
 Capo gruppo consulenti del personale
 
@@ -3023,8 +3021,8 @@ CONTROLLO CANTONALE DELLE FINANZE DEL CANTONE TICINO
 Direttore/trice Controllo Cantonale delle Finanze
 Capo settore e aggiunto/a di direzione
 Capo settore (Controllo cantonale finanze)
-Perito revisore
-Revisore
+Perito/a revisore/a
+Revisore/a
 Segretario/a II
 SERVIZI DEL GRAN CONSIGLIO
 Segretario/a generale del Gran Consiglio
@@ -3220,7 +3218,7 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
-Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265; BU 2018, 409 e
-471.
+Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265; BU 2018, 409, 471
+e BU 2019, 66.
 
 21
