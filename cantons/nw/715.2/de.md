@@ -3,509 +3,289 @@ jurisdiction: "NW"
 number: "715.2"
 title: "Vollzugsverordnung über die Friedhöfe und Bestattungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64526/de"
+version: "2019-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/715.2/versions/751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12373"
-format: "pdf"
+format: "lexwork"
 ---
 
 715.2
-Vollzugsverordnung
-über die Friedhöfe und Bestattungen
+
+Vollzugsverordnung<br>über die Friedhöfe und Bestattungen
+
 (Friedhofs- und Bestattungsverordnung, FBV)
-vom 04. Dezember 20121
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 78
-des Gesetzes vom 30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)2,
-b e sch li e s st:
+vom 04.12.2012 (Stand 01.03.2019)
 
-I.
+Der Regierungsrat von Nidwalden,
 
-ALLGEMEINE BESTIMMUNGEN
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 78 des Gesetzes vom 30. Mai 2007 zur Erhaltung und Förderung der Gesundheit (Gesundheitsgesetz, GesG)[^1],
 
-§1
+beschliesst:
 
-Zuständigkeit
+# 1 Allgemeine Bestimmungen
 
-Die politischen Gemeinden bezeichnen die zuständige Bestattungsbehörde.
-1
+###### § 1 Zuständigkeit
 
-Die Friedhöfe und deren Anlagen sowie die Bestattungen stehen unter der Aufsicht des Gemeinderates.
-2
+<sup>1</sup> Die politischen Gemeinden bezeichnen die zuständige Bestattungsbehörde.
 
-§2
+<sup>2</sup> Die Friedhöfe und deren Anlagen sowie die Bestattungen stehen unter der Aufsicht des Gemeinderates.
 
-Friedhofsreglement
+###### § 2 Friedhofsreglement
 
-Die politischen Gemeinden erlassen ein Reglement, das insbesondere die Organisation der Bestattungen, die Anlage der Gräber sowie die
-Erhebung kommunaler Gebühren regelt.
-1
+<sup>1</sup> Die politischen Gemeinden erlassen ein Reglement, das insbesondere die Organisation der Bestattungen, die Anlage der Gräber sowie die Erhebung kommunaler Gebühren regelt.
 
-Kirch- oder Kapellgemeinden und Religionsgemeinschaften können
-von der politischen Gemeinde in der Gemeindeordnung oder im Reglement ermächtigt werden, Friedhöfe anzulegen und Friedhofsreglemente
-zu erlassen. Die Friedhofsreglemente bedürfen zu ihrer Gültigkeit der
-Genehmigung des Regierungsrates; vor der Genehmigung wird der
-Gemeinderat angehört.
-2
+<sup>2</sup> Kirch- oder Kapellgemeinden und Religionsgemeinschaften können von der politischen Gemeinde in der Gemeindeordnung oder im Reglement ermächtigt werden, Friedhöfe anzulegen und Friedhofsreglemente zu erlassen. Die Friedhofsreglemente bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates; vor der Genehmigung wird der Gemeinderat angehört.
 
-§3
+###### § 3 Bundesrecht
 
-Bundesrecht
+<sup>1</sup> Beim Vollzug des Bestattungswesens sind die Bestimmungen des Bundesrechts, insbesondere das Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^2], die Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland[^3] und die Zivilstandsverordnung (ZStV)[^4], zu beachten.
 
-Beim Vollzug des Bestattungswesens sind die Bestimmungen des Bundesrechts, insbesondere das Bundesgesetz über die Bekämpfung überStand: 1. Januar 2013
+# 2 Leichenschau, Obduktion, Aufbewahrung
 
-1
+###### § 4 Leichenschau
 
-715.2
+<sup>1</sup> Die Leichenschau darf nur von Ärztinnen oder Ärzten vorgenommen werden, die nicht gestützt auf die ZStV[^5] in den Ausstand zu treten haben.
 
-Friedhofs- und Bestattungsverordnung, FBV
+<sup>2</sup> Sofern die Leichenschau nicht bereits stattgefunden hat, ordnet die Zivilstandsbeamtin oder der Zivilstandsbeamte des Sterbeortes diese an.
 
-tragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)3, die
-Verordnung über Transport und Beisetzung ansteckungsgefährlicher
-Leichen sowie Transport von Leichen vom und ins Ausland4 und die
-Zivilstandsverordnung (ZStV)5, zu beachten.
+###### § 5 Todesbescheinigung
 
-II.
+<sup>1</sup> Hat die Ärztin oder der Arzt den Tod einwandfrei festgestellt, so erstellt sie oder er unter Verwendung eines vom Zivilstandsamt abgegebenen Formulars unverzüglich die Todesbescheinigung.
 
-LEICHENSCHAU, OBDUKTION, AUFBEWAHRUNG
+<sup>2</sup> Wenn keine Zweifel über die Todesursache bestehen und der Tod vermutungsweise weder durch Fahrlässigkeit noch durch Einwirkung Dritter verursacht wurde, nimmt die Ärztin oder der Arzt die entsprechende Eintragung in die Todesbescheinigung vor.
 
-§4
+###### § 6 Obduktion
 
-Leichenschau
+<sup>1</sup> Die Obduktion richtet sich nach Art. 63 des Gesundheitsgesetzes[^6].
 
-Die Leichenschau darf nur von Ärztinnen oder Ärzten vorgenommen
-werden, die nicht gestützt auf die ZStV5 in den Ausstand zu treten haben.
-1
+<sup>2</sup> Wer eine Obduktion verlangt, hat für die Kosten aufzukommen. Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-Sofern die Leichenschau nicht bereits stattgefunden hat, ordnet die
-Zivilstandsbeamtin oder der Zivilstandsbeamte des Sterbeortes diese
-an.
-2
+###### § 7 Aufbewahrung der Leiche
 
-§5
+<sup>1</sup> Die Bestattungsbehörde kann die sofortige Überführung des Leichnams in das Leichenhaus oder in einen zur Aufbewahrung geeigneten Raum verfügen, wenn:
 
-Todesbescheinigung
+- 1. die einsetzende Verwesung stark belästigenden Geruch verursacht; oder
+- 2. Ansteckungsgefahr besteht.
 
-Hat die Ärztin oder der Arzt den Tod einwandfrei festgestellt, so erstellt sie oder er unter Verwendung eines vom Zivilstandsamt abgegebenen Formulars unverzüglich die Todesbescheinigung.
-1
+<sup>2</sup> Die Ärztin oder der Arzt gemäss § 4 und das Bestattungsunternehmen sind verpflichtet, die Bestattungsbehörde darauf aufmerksam zu machen, wenn die Überführung des Leichnams notwendig ist.
 
-Wenn keine Zweifel über die Todesursache bestehen und der Tod
-vermutungsweise weder durch Fahrlässigkeit noch durch Einwirkung
-Dritter verursacht wurde, nimmt die Ärztin oder der Arzt die entsprechende Eintragung in die Todesbescheinigung vor.
-2
+# 3 Bestattung
 
-§6
-1
+## 3.1 Allgemeines
 
-Obduktion
+###### § 8 Menschenwürde
 
-Die Obduktion richtet sich nach Art. 63 des Gesundheitsgesetzes2.
+<sup>1</sup> Die politischen Gemeinden sorgen für eine würdige Bestattung.
 
-Wer eine Obduktion verlangt, hat für die Kosten aufzukommen. Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
-2
+<sup>2</sup> Niemandem darf die Bestattung wegen Glaubensansichten oder aus anderen Gründen auf einem öffentlichen Friedhof versagt werden.
 
-§7
+###### § 9 Totgeburten, Fehlgeburten
 
-Aufbewahrung der Leiche
+<sup>1</sup> Für Kinder, die ohne Lebenszeichen auf die Welt kommen, besteht ein Anspruch auf Bestattung.
 
-Die Bestattungsbehörde kann die sofortige Überführung des Leichnams in das Leichenhaus oder in einen zur Aufbewahrung geeigneten
-Raum verfügen, wenn:
-1. die einsetzende Verwesung stark belästigenden Geruch verursacht; oder
-2. Ansteckungsgefahr besteht.
-1
+###### § 10 Voraussetzungen für die Bestattung 1. Leichenschau, Anmeldung, Freigabe
 
-2
+<sup>1</sup> Die Bestattung und die Ausstellung eines Leichenpasses dürfen erst erfolgen, nachdem:
 
-Friedhofs- und Bestattungsverordnung, FBV
+- 1. die Leichenschau durchgeführt wurde; und
+- 2. das zuständige Zivilstandsamt die Anmeldung des Todesfalls schriftlich bestätigt hat.
 
-715.2
+<sup>2</sup> Die Bestattungsbehörde entscheidet über Ausnahmen von Abs. 1 und informiert unverzüglich das Zivilstandsamt.
 
-Die Ärztin oder der Arzt gemäss § 4 und das Bestattungsunternehmen sind verpflichtet, die Bestattungsbehörde darauf aufmerksam zu
-machen, wenn die Überführung des Leichnams notwendig ist.
-2
+<sup>3</sup> Musste eine Legalinspektion durchgeführt werden, so darf die Bestattung erst erfolgen, wenn die Staatsanwaltschaft den Leichnam zur Bestattung freigibt.
 
-III.
+###### § 11 2. Wartefrist
 
-BESTATTUNG
+<sup>1</sup> Der Leichnam soll frühestens 48 und spätestens 120 Stunden nach Eintritt des Todes bestattet werden.
 
-A.
+<sup>2</sup> Die Bestattung vor Ablauf der Minimalfrist ist zulässig, wenn:
 
-Allgemeines
+- 1. es sich um den Leichnam eines totgeborenen Kindes handelt; oder
+- 2. ärztlich bescheinigt ist, dass der Leichnam obduziert wurde.
 
-§8
-1
+<sup>3</sup> Die Bestattung vor Ablauf der Minimalfrist ist mit schriftlicher Zustimmung oder auf Anordnung der Kantonsärztin oder des Kantonsarztes zulässig bei epidemischen Krankheiten, wenn:
 
-Menschenwürde
+- 1. bei längerer Aufbewahrung des Leichnams die Umgebung gefährdet ist; und
+- 2. er weder in einem Leichenhaus noch sonst in geeigneter Weise aufbewahrt werden kann.
 
-Die politischen Gemeinden sorgen für eine würdige Bestattung.
+<sup>4</sup> Die Wartefrist von 120 Stunden darf ausnahmsweise um längstens 72 Stunden erstreckt werden, wenn:
 
-Niemandem darf die Bestattung wegen Glaubensansichten oder aus
-anderen Gründen auf einem öffentlichen Friedhof versagt werden.
-2
+- 1. der Leichnam in einem hierzu besonders eingerichteten und gekühlten Raum aufbewahrt wird; und
+- 2. die Ärztin oder der Arzt gemäss § 4 keine Einwendungen aus Gründen der öffentlichen Gesundheit erhebt.
 
-§9
+###### § 12 Einsargung 1. Grundsatz
 
-Totgeburten, Fehlgeburten
+<sup>1</sup> Jede Leiche ist in einem Sarg zu bestatten.
 
-Für Kinder, die ohne Lebenszeichen auf die Welt kommen, besteht ein
-Anspruch auf Bestattung.
-§ 10
+<sup>2</sup> Der Sarg darf nur eine Leiche enthalten. Das tote Kind kann mit seiner bei der Niederkunft gestorbenen Mutter im gleichen Sarg beigesetzt werden.
 
-Voraussetzungen für die Bestattung
-1. Leichenschau, Anmeldung, Freigabe
+###### § 13 2. Materialien
 
-Die Bestattung und die Ausstellung eines Leichenpasses dürfen erst
-erfolgen, nachdem:
-1. die Leichenschau durchgeführt wurde; und
-2. das zuständige Zivilstandsamt die Anmeldung des Todesfalls
-schriftlich bestätigt hat.
-1
+<sup>1</sup> Der Sarg hat aus leicht verrottbarem und umweltverträglichem Material wie Weichholz zu bestehen.
 
-Die Bestattungsbehörde entscheidet über Ausnahmen von Abs. 1
-und informiert unverzüglich das Zivilstandsamt.
-2
+<sup>2</sup> Die Leiche ist mit Stoffen einzukleiden, die sich im Boden abbauen.
 
-Musste eine Legalinspektion durchgeführt werden, so darf die Bestattung erst erfolgen, wenn die Staatsanwaltschaft den Leichnam zur Bestattung freigibt.
-3
+<sup>3</sup> Die Sargausstattung muss aus Material bestehen, das sich im Boden abbaut.
 
-§ 11
+<sup>4</sup> Das Bestattungspersonal vor Ort ist verantwortlich, dass bei der Einsargung verwesungstechnisch nicht geeignete Materialien entfernt und nicht verwendet werden.
 
-2. Wartefrist
+## 3.2 Bestattungsarten
 
-Der Leichnam soll frühestens 48 und spätestens 120 Stunden nach
-Eintritt des Todes bestattet werden.
-1
+###### § 14 Grundsatz
 
-Die Bestattung vor Ablauf der Minimalfrist ist zulässig, wenn:
-1. es sich um den Leichnam eines totgeborenen Kindes handelt; oder
-2. ärztlich bescheinigt ist, dass der Leichnam obduziert wurde.
-2
+<sup>1</sup> Als Bestattungsarten sind sowohl die Erdbestattung (Beisetzung der eingesargten Leiche in einem Erdgrab) als auch die Feuerbestattung (Einäscherung der eingesargten Leiche) zulässig.
 
-Stand: 1. Januar 2013
+###### § 15 Erdbestattung
 
-3
+<sup>1</sup> Erdbestattungen dürfen nur auf Friedhöfen erfolgen.
 
-715.2
+###### § 16 Feuerbestattung
 
-Friedhofs- und Bestattungsverordnung, FBV
+<sup>1</sup> Feuerbestattungen haben in einem Krematorium zu erfolgen.
 
-Die Bestattung vor Ablauf der Minimalfrist ist mit schriftlicher Zustimmung oder auf Anordnung der Kantonsärztin oder des Kantonsarztes
-zulässig bei epidemischen Krankheiten, wenn:
-1. bei längerer Aufbewahrung des Leichnams die Umgebung gefährdet ist; und
-2. er weder in einem Leichenhaus noch sonst in geeigneter Weise
-aufbewahrt werden kann.
-3
+<sup>2</sup> Der Feuerbestattung kann die Beisetzung der offenen oder in der Urne verwahrten Asche auf einem Friedhof folgen.
 
-Die Wartefrist von 120 Stunden darf ausnahmsweise um längstens
-72 Stunden erstreckt werden, wenn:
-1. der Leichnam in einem hierzu besonders eingerichteten und gekühlten Raum aufbewahrt wird; und
-2. die Ärztin oder der Arzt gemäss § 4 keine Einwendungen aus
-Gründen der öffentlichen Gesundheit erhebt.
-4
+<sup>3</sup> Das Verstreuen der Asche und die Beisetzung einer Urne ausserhalb eines Friedhofs sind gestattet, sofern dies auf pietätvolle Art erfolgt. Abweichende Bestimmungen des eidgenössischen und des kantonalen Rechts bleiben vorbehalten.
 
-§ 12
-1
+<sup>4</sup> Für die Urnenbeisetzung in der Erde dürfen nur Urnen aus leicht verrottbarem und umweltverträglichem Material verwendet werden.
 
-Einsargung
-1. Grundsatz
+###### § 17 Verfügungsrecht
 
-Jede Leiche ist in einem Sarg zu bestatten.
+<sup>1</sup> Die Bestattungsart richtet sich nach dem Willen der verstorbenen Person. Ist dieser nicht feststellbar, kann die nächste vertretungsberechtigte Person entscheiden, die innerhalb der Wartefrist erreichbar ist.
 
-Der Sarg darf nur eine Leiche enthalten. Das tote Kind kann mit seiner bei der Niederkunft gestorbenen Mutter im gleichen Sarg beigesetzt
-werden.
-2
+<sup>2</sup> Eine Feuerbestattung erfolgt, wenn:
 
-§ 13
+- 1. weder der Wille der verstorbenen Person feststellbar ist noch ein Entscheid der nächsten vertretungsberechtigten Person vorliegt; oder
+- 2. es aus gesundheitspolizeilichen Gründen notwendig ist.
 
-2. Materialien
+## 3.3 Gräber
 
-Der Sarg hat aus leicht verrottbarem und umweltverträglichem Material wie Weichholz zu bestehen.
-1
+###### § 18 Art des Grabes
 
-2
+<sup>1</sup> Für jeden Sarg und jede Urne ist in der Regel ein eigenes Grab herzurichten.
 
-Die Leiche ist mit Stoffen einzukleiden, die sich im Boden abbauen.
+<sup>2</sup> Die Gemeinde kann:
 
-Die Sargausstattung muss aus Material bestehen, das sich im Boden
-abbaut.
-3
+- 1. die Bestattung in Familien- und Hallengräbern sowie die Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben; und
+- 2. Gemeinschaftsgräber für die Beisetzung der Asche, in der Urne oder offen, bereitstellen.
 
-Das Bestattungspersonal vor Ort ist verantwortlich, dass bei der Einsargung verwesungstechnisch nicht geeignete Materialien entfernt und
-nicht verwendet werden.
-4
+###### § 19 Grabtiefe
 
-B.
-§ 14
+<sup>1</sup> Die Tiefe des Grabes hat bei Erdbestattungen mindestens 100 cm und höchstens 150 cm zu betragen.
 
-Bestattungsarten
-Grundsatz
+<sup>2</sup> Bei Urnenbeisetzungen hat die Grabtiefe mindestens 60 cm zu betragen.
 
-Als Bestattungsarten sind sowohl die Erdbestattung (Beisetzung der
-eingesargten Leiche in einem Erdgrab) als auch die Feuerbestattung
-(Einäscherung der eingesargten Leiche) zulässig.
-4
+<sup>3</sup> Eine tiefere Grabtiefe ist mit Bewilligung der Bestattungsbehörde zulässig.
 
-Friedhofs- und Bestattungsverordnung, FBV
+###### § 20 Bestattungsregister
 
-§ 15
+<sup>1</sup> Über die Bestattungen ist ein Register zu führen, das folgende Angaben enthalten muss:
 
-715.2
+- 1. den Namen und Vornamen, das Geburtsdatum, den Heimatort sowie den Wohnort der verstorbenen Person;
+- 2. das Datum des Todes und der Bestattung;
+- 3. die Art der Bestattung;
+- 4. die Nummer des Grabes;
+- 5. die Adresse des vertretungsberechtigten Angehörigen.
 
-Erdbestattung
+<sup>2</sup> Sind die Gräber nicht nummeriert, ist ein Belegungsplan zu führen, aus dem hervorgeht, welche Person wo beerdigt ist.
 
-Erdbestattungen dürfen nur auf Friedhöfen erfolgen.
-§ 16
-1
+## 3.4 Grabesruhe
 
-Feuerbestattung
+###### § 21 Grundsatz
 
-Feuerbestattungen haben in einem Krematorium zu erfolgen.
+<sup>1</sup> Die Grabesruhe beträgt bei Erdbestattung und bei Urnenbeisetzungen wenigstens 15 Jahre.
 
-Der Feuerbestattung kann die Beisetzung der offenen oder in der Urne verwahrten Asche auf einem Friedhof folgen.
-2
+<sup>2</sup> In den Friedhofsreglementen kann die Mindestdauer der Grabesruhe erhöht werden.
 
-Das Verstreuen der Asche und die Beisetzung einer Urne ausserhalb
-eines Friedhofs sind gestattet, sofern dies auf pietätvolle Art erfolgt.
-Abweichende Bestimmungen des eidgenössischen und des kantonalen
-Rechts bleiben vorbehalten.
-3
+<sup>3</sup> Ein Grab darf ausschliesslich vom Bestattungspersonal geöffnet oder geschlossen werden.
 
-Für die Urnenbeisetzung in der Erde dürfen nur Urnen aus leicht verrottbarem und umweltverträglichem Material verwendet werden.
-4
+###### § 22 Graböffnung vor Ablauf der Grabesruhe 1. Exhumierung
 
-§ 17
+<sup>1</sup> Die Exhumierung vor Ablauf der Grabesruhe ist nur mit Bewilligung des Gemeinderates gestattet.
 
-Verfügungsrecht
+<sup>2</sup> Anordnungen der Strafverfolgungsbehörden, der Kantonsärztin oder des Kantonsarztes bleiben vorbehalten.
 
-Die Bestattungsart richtet sich nach dem Willen der verstorbenen
-Person. Ist dieser nicht feststellbar, kann die nächste vertretungsberechtigte Person entscheiden, die innerhalb der Wartefrist erreichbar ist.
-1
+###### § 23 2. Voraussetzungen
 
-Eine Feuerbestattung erfolgt, wenn:
-1. weder der Wille der verstorbenen Person feststellbar ist noch ein
-Entscheid der nächsten vertretungsberechtigten Person vorliegt;
-oder
-2. es aus gesundheitspolizeilichen Gründen notwendig ist.
-2
+<sup>1</sup> Die vorzeitige Öffnung eines Grabes darf nur bewilligt werden, wenn:
 
-C.
-§ 18
+- 1. die Kantonsärztin oder der Kantonsarzt bestätigt, dass nicht Gründe der öffentlichen Gesundheit die Graböffnung verbieten; und
+- 2. die würdige Bestattung des exhumierten Leichnams gesichert ist.
 
-Gräber
-Art des Grabes
+###### § 24 3. Kosten
 
-Für jeden Sarg und jede Urne ist in der Regel ein eigenes Grab herzurichten.
-1
+<sup>1</sup> Die Kosten der Exhumation und der Wiederbestattung sind von den Gesuchstellerinnen und Gesuchstellern zu tragen. Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-Die Gemeinde kann:
-1. die Bestattung in Familien- und Hallengräbern sowie die Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben;
-und
-2. Gemeinschaftsgräber für die Beisetzung der Asche, in der Urne
-oder offen, bereitstellen.
-2
+###### § 25 Aufhebung der Gräber nach Ablauf der Grabesruhe 1. Veröffentlichung
 
-Stand: 1. Januar 2013
+<sup>1</sup> Die beabsichtigte Aufhebung von Gräbern nach Ablauf der gesetzlichen Grabesruhe ist im Amtsblatt bekanntzugeben und den vertretungsberechtigten Angehörigen mitzuteilen.
 
-5
+<sup>2</sup> In der Veröffentlichung sind die Hinterlassenen unter Einräumung einer genügenden Frist aufzufordern, die Grabfläche zu räumen. Grabmäler und Pflanzen, die während dieser Frist nicht entfernt worden sind, verfallen der Betreiberin oder dem Betreiber des Friedhofs.
 
-715.2
-§ 19
+<sup>3</sup> Die Veröffentlichung kann unterbleiben, wenn alle vertretungsberechtigten Angehörigen bekannt sind und schriftlich zur Räumung aufgefordert werden können.
 
-Friedhofs- und Bestattungsverordnung, FBV
+###### § 26 2. Räumung und Neubelegung von Grabstätten
 
-Grabtiefe
+<sup>1</sup> Kommen bei der Räumung und Neubelegung von Grabstätten Überreste von Leichen zum Vorschein, sind diese entweder in einem Sammelgrab oder im bisherigen Grab würdig beizusetzen.
 
-Die Tiefe des Grabes hat bei Erdbestattungen mindestens 100 cm
-und höchstens 150 cm zu betragen.
-1
+<sup>2</sup> Nicht verrottete Urnen und Urnen aus Urnennischen werden den Angehörigen zur Verfügung gestellt, wenn diese die Herausgabe wünschen. Anderenfalls erfolgt die Beisetzung der Asche im Gemeinschaftsgrab.
 
-Bei Urnenbeisetzungen hat die Grabtiefe mindestens 60 cm zu
-betragen.
-2
+# 4 Friedhöfe, Krematorien
 
-Eine tiefere Grabtiefe ist mit Bewilligung der Bestattungsbehörde zulässig.
-3
+###### § 27 Bau von Friedhöfen und Krematorien
 
-§ 20
+<sup>1</sup> Die Neuanlage und die Erweiterung eines Friedhofes bedürfen der Ermächtigung gemäss § 2 Abs. 2 und der Bewilligungen gemäss der weiteren Gesetzgebung.
 
-Bestattungsregister
+<sup>2</sup> Der Bau eines Krematoriums bedarf der Bewilligungen gemäss der weiteren Gesetzgebung.
 
-Über die Bestattungen ist ein Register zu führen, das folgende Angaben enthalten muss:
-1. den Namen und Vornamen, das Geburtsdatum, den Heimatort
-sowie den Wohnort der verstorbenen Person;
-2. das Datum des Todes und der Bestattung;
-3. die Art der Bestattung;
-4. die Nummer des Grabes;
-5. die Adresse des vertretungsberechtigten Angehörigen.
-1
+###### § 28 Aufhebung von Friedhöfen
 
-Sind die Gräber nicht nummeriert, ist ein Belegungsplan zu führen,
-aus dem hervorgeht, welche Person wo beerdigt ist.
-2
+<sup>1</sup> Vor Ablauf der Grabesruhe dürfen keine Friedhöfe oder Friedhofteile aufgehoben werden.
 
-D.
-§ 21
+<sup>2</sup> Aus wichtigen Gründen kann der Gemeinderat in Anwendung von § 22 f. Ausnahmen bewilligen.
 
-Grabesruhe
-Grundsatz
+# 5 Übergangs- und Schlussbestimmungen
 
-Die Grabesruhe beträgt bei Erdbestattung und bei Urnenbeisetzungen wenigstens 15 Jahre.
-1
+###### § 29 Aufhebung bisherigen Rechts
 
-In den Friedhofsreglementen kann die Mindestdauer der Grabesruhe
-erhöht werden.
-2
+<sup>1</sup> Die Verordnung vom 21. Februar 1901 über das Begräbniswesen[^7] wird aufgehoben.
 
-Ein Grab darf ausschliesslich vom Bestattungspersonal geöffnet oder
-geschlossen werden.
-3
+<sup>2</sup> Ziffer 6.8 des Anhangs der Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Gebührenverordnung)[^8] wird aufgehoben.
 
-§ 22
+###### § 30 Übergangsbestimmung
 
-Graböffnung vor Ablauf der Grabesruhe
-1. Exhumierung
+<sup>1</sup> Vom kantonalen Recht abweichende Bestimmungen in den Friedhofsreglementen sind nicht anwendbar.
 
-Die Exhumierung vor Ablauf der Grabesruhe ist nur mit Bewilligung
-des Gemeinderates gestattet.
-1
+<sup>2</sup> Die Friedhofsreglemente sind binnen zweier Jahre an das neue Recht anzupassen.
 
-Anordnungen der Strafverfolgungsbehörden, der Kantonsärztin oder
-des Kantonsarztes bleiben vorbehalten.
-2
+<sup>3</sup> Für Urnenbeisetzungen, die vor Inkrafttreten dieser Verordnung erfolgt sind, gilt für die Mindestdauer der Grabesruhe die Regelung im Zeitpunkt der Beisetzung. \*
 
-6
+###### § 31 Inkrafttreten
 
-Friedhofs- und Bestattungsverordnung, FBV
-
-§ 23
-
-715.2
-
-2. Voraussetzungen
-
-Die vorzeitige Öffnung eines Grabes darf nur bewilligt werden, wenn:
-1. die Kantonsärztin oder der Kantonsarzt bestätigt, dass nicht Gründe der öffentlichen Gesundheit die Graböffnung verbieten; und
-2. die würdige Bestattung des exhumierten Leichnams gesichert ist.
-§ 24
-
-3. Kosten
-
-Die Kosten der Exhumation und der Wiederbestattung sind von den
-Gesuchstellerinnen und Gesuchstellern zu tragen. Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
-§ 25
-
-Aufhebung der Gräber nach Ablauf der Grabesruhe
-1. Veröffentlichung
-
-Die beabsichtigte Aufhebung von Gräbern nach Ablauf der gesetzlichen Grabesruhe ist im Amtsblatt bekanntzugeben und den vertretungsberechtigten Angehörigen mitzuteilen.
-1
-
-In der Veröffentlichung sind die Hinterlassenen unter Einräumung einer genügenden Frist aufzufordern, die Grabfläche zu räumen. Grabmäler und Pflanzen, die während dieser Frist nicht entfernt worden sind,
-verfallen der Betreiberin oder dem Betreiber des Friedhofs.
-2
-
-Die Veröffentlichung kann unterbleiben, wenn alle vertretungsberechtigten Angehörigen bekannt sind und schriftlich zur Räumung aufgefordert werden können.
-3
-
-§ 26
-
-2. Räumung und Neubelegung von Grabstätten
-
-Kommen bei der Räumung und Neubelegung von Grabstätten Überreste von Leichen zum Vorschein, sind diese entweder in einem Sammelgrab oder im bisherigen Grab würdig beizusetzen.
-1
-
-Nicht verrottete Urnen und Urnen aus Urnennischen werden den Angehörigen zur Verfügung gestellt, wenn diese die Herausgabe wünschen. Anderenfalls erfolgt die Beisetzung der Asche im Gemeinschaftsgrab.
-2
-
-Stand: 1. Januar 2013
-
-7
-
-715.2
-IV.
-§ 27
-
-Friedhofs- und Bestattungsverordnung, FBV
-
-FRIEDHÖFE, KREMATORIEN
-Bau von Friedhöfen und Krematorien
-
-Die Neuanlage und die Erweiterung eines Friedhofes bedürfen der
-Ermächtigung gemäss § 2 Abs. 2 und der Bewilligungen gemäss der
-weiteren Gesetzgebung.
-1
-
-Der Bau eines Krematoriums bedarf der Bewilligungen gemäss der
-weiteren Gesetzgebung.
-2
-
-§ 28
-
-Aufhebung von Friedhöfen
-
-Vor Ablauf der Grabesruhe dürfen keine Friedhöfe oder Friedhofteile
-aufgehoben werden.
-1
-
-Aus wichtigen Gründen kann der Gemeinderat in Anwendung von
-§ 22 f. Ausnahmen bewilligen.
-2
-
-V.
-§ 29
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 21. Februar 1901 über das Begräbniswesen6
-wird aufgehoben.
-1
-
-Ziffer 6.8 des Anhangs der Vollzugsverordnung zum Gesetz über die
-amtlichen Kosten (Gebührenverordnung)7 wird aufgehoben.
-2
-
-§ 30
-
-Übergangsbestimmung
-
-Vom kantonalen Recht abweichende Bestimmungen in den Friedhofsreglementen sind nicht anwendbar.
-1
-
-Die Friedhofsreglemente sind binnen zweier Jahre an das neue
-Recht anzupassen.
-2
-
-§ 31
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-
-8
-
-Friedhofs- und Bestattungsverordnung, FBV
-
-715.2
-
-____________________
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 A 2012, 1883
-NG 711.1
-3
-SR 818.101
-4
-SR 818.61
-5
-SR 211.112.2
-6
-A 1901, 117
-7
-NG 265.51
-2
 
-Stand: 1. Januar 2013
+# Änderungstabelle - Nach Beschluss
 
-9
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | A 2012, 1883 |
+| 05.02.2019 | 01.03.2019 | § 30 Abs. 3 | geändert | A 2019, 262 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | A 2012, 1883 |
+| § 30 Abs. 3 | 05.02.2019 | 01.03.2019 | geändert | A 2019, 262 |
+
+[^1]: NG 711.1
+[^2]: SR 818.101
+[^3]: SR 818.61
+[^4]: SR 211.112.2
+[^5]: SR 211.112.2
+[^6]: NG 711.1
+[^7]: A 1901, 117
+[^8]: NG 265.51
