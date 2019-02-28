@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/7598/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/7600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2018)
+Vom 11. Juni 2013 (Stand 1. März 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20021),
@@ -145,9 +145,10 @@ Checks sind Leistungstests im Rahmen des Bildungsraums Nordwestschweiz. Sie dien
 Hinblick auf einen Übertrittsentscheid. Die Checks auf der Sekundarstufe I sind
 überdies Bestandteil des Abschlusszertifikats.
 2
-Die Checks finden im 3.und 6. Primarschuljahr sowie im 2. und 3. Sekundarschuljahr statt.
+Die Checks finden in der 3. und 5. Klasse Primarschule sowie in der 2. und 3.
+Klasse Sekundarschule statt. *
 3
-Die Checks sind obligatorisch. In den Schuljahren 2014/15 und 2015/16 entscheidet die Schulleitung über die Durchführung der Checks im 3. Primarschuljahr.
+Die Checks sind obligatorisch. *
 4
 Die Auswertung erfolgt durch eine unabhängige Stelle.
 5
@@ -159,6 +160,7 @@ Das Nähere regelt das Reglement.
 Leistungsbeurteilung im Zeugnis
 1
 Die Leistungsbeurteilung im Zeugnis erfolgt in Noten oder Prädikaten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -2248,6 +2250,26 @@ Inhalt geändert
 
 GS 2018.045
 
+19.02.2019
+
+01.03.2019
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2019.009
+
+19.02.2019
+
+01.03.2019
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2019.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -2286,6 +2308,26 @@ GS 38.0147
 geändert
 
 GS 2015.033
+
+§ 8 Abs. 2
+
+19.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.009
+
+§ 8 Abs. 3
+
+19.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.009
 
 § 8 Abs. 5
 
@@ -2627,6 +2669,23 @@ geändert
 
 GS 2016.016
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 47 Abs. 2, lit. b.
 
 19.06.2018
@@ -2646,23 +2705,6 @@ GS 2018.045
 geändert
 
 GS 2016.016
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 49 Abs. 1, lit. a.
 
@@ -3054,6 +3096,23 @@ aufgehoben
 
 GS 2015.015
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 63 Abs. 4
 
 10.03.2015
@@ -3073,23 +3132,6 @@ GS 2015.015
 geändert
 
 GS 2015.015
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-640.21
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 65 Abs. 1
 
