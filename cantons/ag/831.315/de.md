@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.315"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2012-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/2014/show_as_json"
+version: "2019-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.315/versions/2692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (ELKV-AG)
 
-Vom 17.11.2010 (Stand 01.09.2012)
+Vom 17.11.2010 (Stand 01.03.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -94,17 +94,23 @@ beschliesst:
 
 ###### § 10 Zahnärztliche Behandlungen
 
-<sup>1</sup> Zahnbehandlungskosten werden nur soweit berücksichtigt, als sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung entsprechen.
+<sup>1</sup> Zahnbehandlungskosten werden nur soweit vergütet, als \*
+
+- a) \* sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung entsprechen,
+- b) \* die Zahnärztin oder der Zahnarzt zur Berufsausübung zugelassen ist und
+- c) \* die behandelnde Zahnärztin oder der behandelnde Zahnarzt dem Tarifvertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft (SSO) und der Unfall-, Militär- und Invalidenversicherung beigetreten ist.
 
 <sup>2</sup> Ob eine einfache, wirtschaftliche und zweckmässige Behandlung vorliegt, bestimmt sich nach den Behandlungsempfehlungen der Vereinigung der Kantonszahnärztinnen und Kantonszahnärzte im Bereich Ergänzungsleistungen.
 
-<sup>3</sup> Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungstarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Bei im Ausland eingekauften zahntechnischen Arbeiten ist der ausländische Zahntechnikertarif massgebend, sofern er niedriger ist.
+<sup>3</sup> Für die Vergütung von Zahnbehandlungskosten sind die Bestimmungen gemäss Tarifvertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft (SSO) und der Unfall-, Militär- und Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher und zahntechnischer Leistungen massgebend. Bei im Ausland eingekauften zahntechnischen Arbeiten ist der ausländische Zahntechnikertarif massgebend, sofern er niedriger ist. \*
 
 <sup>4</sup> Liegen die Kosten einer Zahnbehandlung voraussichtlich höher als Fr. 2'000.–, ist der EL-Stelle vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen. Für eine Behandlung ohne vorgängig genehmigten Kostenvoranschlag werden maximal Fr. 2'000.– vergütet. Sofern die Behandlung nachweisbar einfach, wirtschaftlich und zweckmässig erfolgt ist, werden die Kosten übernommen.
 
 <sup>5</sup> Die Kosten für den Voranschlag werden dem Betrag für die Vergütung von Krankheits- und Behinderungskosten belastet.
 
 <sup>6</sup> Die Rechnung und der Kostenvoranschlag der Zahnärztin oder des Zahnarztes sowie des zahntechnischen Labors sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+
+<sup>7</sup> Die Vergütung kann um maximal 20 Prozent gekürzt werden, wenn die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe zurückzuführen ist und die Kürzung zumutbar und verhältnismässig erscheint. \*
 
 ###### § 11 Pflege zu Hause durch Organisationen der Krankenpflege
 
@@ -163,7 +169,7 @@ beschliesst:
 - a) nicht im gleichen Haushalt lebt oder
 - b) nicht durch eine gemäss § 38 VBOB bewilligte Organisation der Krankenpflege und Hilfe zu Hause eingesetzt wird.
 
-<sup>2</sup> Ist bei einem Ehepaar die Notwendigkeit der Hilfe zu Hause für beide Ehepartner ausgewiesen, werden pro Jahr höchstens Fr. 9’600.– vergütet.
+<sup>2</sup> Ist bei einem Ehepaar die Notwendigkeit der Hilfe zu Hause für beide Ehepartner ausgewiesen, werden pro Jahr höchstens Fr. 8’000.– vergütet. \*
 
 <sup>3</sup> Die EL-Stelle kann über Notwendigkeit und Umfang der hauswirtschaftlichen Leistungen Zusatzabklärungen veranlassen.
 
@@ -200,7 +206,7 @@ beschliesst:
 
 ###### § 19 Vorübergehender Heimaufenthalt
 
-<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim gelten die maximal anrechenbaren Tagestaxen gemäss § 2 Abs. 1 lit. a ELG-AG und § 11 der Pflegeverordnung (PflV) vom 21. November 2012[^10][^11]. Von der anrechenbaren Tagestaxe wird der Betrag für volle Verpflegung nach Art. 11 Abs. 2 AHVV in Abzug gebracht.
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim gelten die maximal anrechenbaren Tagestaxen gemäss § 2 Abs. 1 lit. a ELG-AG und § 42 Abs. 1 der Pflegeverordnung (PflV) vom 21. November 2012[^10][^11]. Von der anrechenbaren Tagestaxe wird der Betrag für volle Verpflegung gemäss Art. 11 Abs. 2 AHVV in Abzug gebracht. \*
 
 <sup>2</sup> Kosten von Aufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem Heim erfolgt.
 
@@ -211,13 +217,23 @@ beschliesst:
 - a) ärztlich angeordnete Badekuren in einem nach Art. 40 KVG anerkannten Heilbad,
 - b) ärztlich angeordnete Erholungskuren in einem geeigneten Kurhaus.
 
-<sup>2</sup> Die Kostenbegrenzung gemäss § 11 PflV gilt sinngemäss.
+<sup>2</sup> Die Kostenbegrenzung gemäss § 42 Abs. 1 PflV gilt sinngemäss. \*
 
 <sup>3</sup> Die Ergänzungsleistungen beziehende Person hat sich mit einem angemessenen Selbstbehalt an den Kosten zu beteiligen. Sie zahlt den Betrag für die volle Verpflegung nach Art. 11 Abs. 2 AHVV.
 
+<sup>4</sup> Ärztlich angeordnete Bade- und Erholungskuren werden für maximal 21 Tage pro Kalenderjahr vergütet. Pro Kalenderjahr beträgt die Vergütung maximal Fr. 1'000.–. \*
+
 ###### § 21 Diäten
 
-<sup>1</sup> Auslagen für ärztlich verordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Für ausgewiesene Mehrkosten wird ein jährlicher Pauschalbetrag von Fr. 2'100.– vergütet.
+<sup>1</sup> Auslagen für ärztlich verordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch in einem Spital leben, gelten als Krankheitskosten. Für ausgewiesene Mehrkosten wird ein jährlicher Pauschalbetrag von Fr. 600.– vergütet. \*
+
+<sup>2</sup> Nicht vergütet werden Diätkosten bei \*
+
+- a) Zöliakie,
+- b) Laktoseintoleranz,
+- c) Diabetes mellitus,
+- d) cholesterinarmer Diät und
+- e) Reduktionsdiät.
 
 ###### § 22 Transporte
 
@@ -295,6 +311,18 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.09.2012 | § 9 Abs. 3, lit. b) | geändert | 2012/5-12 |
 | 27.06.2012 | 01.09.2012 | § 9 Abs. 4 | geändert | 2012/5-12 |
 | 27.06.2012 | 01.09.2012 | § 9 Abs. 5 | geändert | 2012/5-12 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 1 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 1, lit. a) | eingefügt | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 1, lit. b) | eingefügt | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 1, lit. c) | eingefügt | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 3 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 10 Abs. 7 | eingefügt | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 16 Abs. 2 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 19 Abs. 1 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 20 Abs. 2 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 20 Abs. 4 | eingefügt | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 21 Abs. 1 | geändert | 2019/1-04 |
+| 16.01.2019 | 01.03.2019 | § 21 Abs. 2 | eingefügt | 2019/1-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -310,6 +338,18 @@ Dr. Grünenfelder
 | § 9 Abs. 3, lit. b) | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
 | § 9 Abs. 4 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
 | § 9 Abs. 5 | 27.06.2012 | 01.09.2012 | geändert | 2012/5-12 |
+| § 10 Abs. 1 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 10 Abs. 1, lit. a) | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
+| § 10 Abs. 1, lit. b) | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
+| § 10 Abs. 1, lit. c) | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
+| § 10 Abs. 3 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 10 Abs. 7 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
+| § 16 Abs. 2 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 19 Abs. 1 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 20 Abs. 2 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 20 Abs. 4 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
+| § 21 Abs. 1 | 16.01.2019 | 01.03.2019 | geändert | 2019/1-04 |
+| § 21 Abs. 2 | 16.01.2019 | 01.03.2019 | eingefügt | 2019/1-04 |
 
 [^1]: SAR 831.300
 [^2]: SR 831.30
