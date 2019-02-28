@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.4"
 title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/125740/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/125744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ d.13 zur gerichtlichen Beurteilung der fürsorgerischen Unterbringung
 in Fällen einer möglichen schwerwiegenden Fremdgefährdung
 durch Begehung von Straftaten gemäss Art. 10 Abs. 2 StGB10.
 
-1. 4. 15 - 88
+1. 4. 19 - 104
 
 1
 
@@ -59,15 +59,17 @@ Zivilverfahren ein. Diese besteht aus
 a. zwei Vertretungen der Gerichte, wovon mindestens eine des Obergerichts,
 b. einer Vertretung der Direktion der Justiz und des Innern,
 c. einer Vertretung der Strafverfolgungsbehörden,
-d. der Kantonsärztin oder dem Kantonsarzt,
-e. der Chefärztin oder dem Chefarzt des Psychiatrisch-Psychologischen Dienstes des Amtes für Justizvollzug,
-f. einer Vertretung des Institutes für Rechtsmedizin der Universität
+d.14 einer Vertretung des Geschäftsfeldes Medizin der Gesundheitsdirektion,
+e.14 einer Vertretung des Amtes für Justizvollzug,
+f.
+einer Vertretung des Institutes für Rechtsmedizin der Universität
 Zürich,
 g. zwei Vertretungen der ärztlichen Leitungen der forensisch-psychiatrischen Dienste der kantonalen psychiatrischen Kliniken,
 h. einer Ärztin oder einem Arzt und einer psychologischen Psychotherapeutin oder einem psychologischen Psychotherapeuten, je mit
 Bewilligung zur selbstständigen Berufsausübung und mehrjähriger
 Erfahrung in der Gutachtenserstellung,
-i. einer Vertretung der Anwaltschaft.
+i.
+einer Vertretung der Anwaltschaft.
 2 Es ist auf eine ausgewogene Berücksichtigung der Geschlechter
 zu achten.
 3 Die Mitglieder werden auf die Amtsdauer des Regierungsrates
@@ -126,7 +128,7 @@ a. Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken, namentlic
 stationären Massnahme im Sinne der Art. 64 und 59 Abs. 3 StGB10,
 3. wenn aufgrund der Aktenlage Anzeichen für eine besondere
 oder erhöhte Gemeingefährlichkeit der zu begutachtenden Person bestehen,
-1. 4. 15 - 88
+1. 4. 19 - 104
 
 3
 
@@ -204,7 +206,7 @@ unter Aufsicht aus. Sie weisen bei der Auftragsannahme auf die Aufsichtsperson h
 gilt insbesondere, wenn die besonderen Voraussetzungen im Sinne von
 § 12 Abs. 1 lit. b nachgewiesen sind.
 
-1. 4. 15 - 88
+1. 4. 19 - 104
 
 5
 
@@ -293,7 +295,7 @@ Kopie zu.
 ihr mitgeteilte Sachverhalte ab und lädt die betroffene Person zur Stellungnahme ein. Sie kann entsprechende Abklärungen auch von sich
 aus veranlassen.
 
-1. 4. 15 - 88
+1. 4. 19 - 104
 
 7
 
@@ -388,7 +390,7 @@ E. Gutachten des Instituts für Rechtsmedizin der Universität Zürich
 über einen Facharzttitel für Psychiatrie und Psychotherapie verfügen,
 können unabhängig von deren Eintragung im Sachverständigenverzeichnis Aufträge für Gutachten gemäss § 10 Abs. 2 lit. c erteilt werden.
 
-1. 4. 15 - 88
+1. 4. 19 - 104
 
 9
 
@@ -423,6 +425,8 @@ vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
 vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
 13 Fassung gemäss RRB vom 26. November 2014 und Beschluss des Obergerichts
 vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
+14 Fassung gemäss RRB vom 24. Oktober 2018 und Beschluss des Obergerichts
+vom 5. Dezember 2018 (OS 74, 92; ABl 2018-11-02). In Kraft seit 1. März 2019.
 2
 
 10
