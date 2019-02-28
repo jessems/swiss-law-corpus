@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20180301-it-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20190301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFGP
 sull’esecuzione della sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni
 (OE-SCPT)
-del 15 novembre 2017 (Stato 1° marzo 2018)
+del 15 novembre 2017 (Stato 1° marzo 2019)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visto l’articolo 31 capoverso 3 della legge federale del 18 marzo 20161 sulla
@@ -30,7 +30,7 @@ Art. 1
 
 Campo d’applicazione
 
-La presente ordinanza si applica al servizio di sorveglianza della corrispondenza
+La presente ordinanza si applica al Servizio Sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni (Servizio SCPT) e alle persone obbligate a collaborare secondo l’articolo 2 LSCPT.
 Art. 2
 
@@ -405,7 +405,6 @@ toché il fornitore non ha confermato l’attivazione mediante una ricevuta.
 2 Può annullare un mandato per l’esecuzione di una sorveglianza retroattiva fintan-
 
 toché il fornitore non ha trasmesso i dati.
-3 L’annullamento è eseguito nel modo seguente:
 
 6
 
@@ -413,6 +412,8 @@ Esecuzione della sorveglianza della corrispondenza postale
 e del traffico delle telecomunicazioni. O del DFGP
 
 780.117
+
+3 L’annullamento è eseguito nel modo seguente:
 
 a.
 
@@ -472,8 +473,6 @@ cambiamento.
 
 propri sistemi, nelle reti di trasferimento o nelle interfacce che può influire sul
 trasferimento dei dati o sulla disponibilità a informare e sorvegliare, non appena è
-noto il momento del cambiamento, ma al più tardi cinque giorni lavorativi prima del
-cambiamento.
 
 7
 
@@ -481,6 +480,8 @@ cambiamento.
 
 Misure di sorveglianza
 
+noto il momento del cambiamento, ma al più tardi cinque giorni lavorativi prima del
+cambiamento.
 3 I fornitori e il Servizio SCPT si informano reciprocamente sui possibili effetti e sul
 
 grado di priorità del cambiamento.
@@ -539,10 +540,7 @@ test relativi alle sorveglianze e alle informazioni.
 2 Se necessario, chiede ai fornitori di ripetere alcuni casi di test o di eseguire nuovi
 
 test.
-3 Se non è possibile concludere con successo i test entro il periodo previsto secondo
 
-l’articolo 22 capoverso 1, il Servizio SCPT può decidere di annullare i test e avviare
-una nuova procedura di verifica ai sensi dell’articolo 22.
 8
 
 Esecuzione della sorveglianza della corrispondenza postale
@@ -550,6 +548,10 @@ e del traffico delle telecomunicazioni. O del DFGP
 
 780.117
 
+3 Se non è possibile concludere con successo i test entro il periodo previsto secondo
+
+l’articolo 22 capoverso 1, il Servizio SCPT può decidere di annullare i test e avviare
+una nuova procedura di verifica ai sensi dell’articolo 22.
 4 Una volta che i test si sono conclusi con successo, conferma per scritto la disponi-
 
 bilità a informare e sorvegliare dei fornitori.
@@ -579,16 +581,16 @@ La presente ordinanza entra in vigore il 1° marzo 2018.
 Misure di sorveglianza
 
 Allegato 15
-(art. 7 cpv. 3 lett. a e art. 26)
+(art. 7 cpv. 3 lett. a e 26)
 
 Prescrizioni tecniche in materia di interfacce per l’esecuzione
-della sorveglianza delle telecomunicazioni (versione 1)
+della sorveglianza delle telecomunicazioni (versione 1.1)
 
 5
 
 10
 
-Il presente all. non è pubblicato nella RU. È reperibile gratuitamente su Internet
+Non pubblicato nella RU (RU 2019 571). Reperibile gratuitamente su Internet
 all’indirizzo www.li.admin.ch o presso il Servizio SCPT, Fellerstrasse 15, 3003 Berna.
 
 780.117
@@ -597,15 +599,15 @@ Esecuzione della sorveglianza della corrispondenza postale
 e del traffico delle telecomunicazioni. O del DFGP
 
 Allegato 26
-(art. 20 cpv. 4 e art. 26)
+(art. 20 cpv. 4 e 26)
 
 Prescrizioni tecniche in materia di reti di trasferimento
 per l’esecuzione della sorveglianza delle telecomunicazioni
-(versione 1)
+(versione 1.1)
 
 6
 
-Il presente all. non è pubblicato nella RU. È reperibile gratuitamente su Internet
+Non pubblicato nella RU (RU 2019 571). Reperibile gratuitamente su Internet
 all’indirizzo www.li.admin.ch o presso il Servizio SCPT, Fellerstrasse 15, 3003 Berna.
 
 11
