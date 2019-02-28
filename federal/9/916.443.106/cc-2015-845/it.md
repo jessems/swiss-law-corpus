@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190216-it-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 16 febbraio 2019)
+del 18 novembre 2015 (Stato 1° marzo 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -189,8 +189,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni
-di importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni di
+importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -246,9 +246,9 @@ gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 201
 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017
 6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 16 mag. 2018
 (RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 23 ago. 2018 (RU 2018 3043), del
-3 ott. 2018 (RU 2018 3317), dell’8 nov. 2018 (RU 2018 3909), del 29 nov. 2018 (RU
-2018 4291), del 21 gen. 2019 (RU 2019 347) e del 14 feb. 2019, in vigore dal 16 feb.
-2019 (RU 2019 617).
+3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU
+2019 347), del 14 feb. 2019 (RU 2019 617) e del 27 feb. 2019, in vigore dal 1° mar. 2019
+(RU 2019 763).
 
 4
 
@@ -466,21 +466,22 @@ Canada e recante modifica della decisione 2004/639/CE; pag. 34;
 modificato da ultimo dalla decisione di esecuzione 2011/630/UE,
 GU L 247 del 24.9.2011, pag. 32.
 
-33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
+33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del
 n. 2073/2005
-2005, sui criteri microbiologici applicabili ai prodotti alimentari,
-GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2017/1495, GU L 218 del 24.8.2017, pag. 1.
-34. Regolamento (CE) Regolamento (CE) n. 2074/2005 della Commissione, del
+15 novembre 2005, sui criteri microbiologici applicabili ai prodotti
+alimentari, GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal
+regolamento (UE) 2019/229, GU L 37 dell’8.2.2019, pag. 106.
+34. Regolamento (CE) Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre
 n. 2074/2005
-5 dicembre 2005, recante modalità di attuazione relative a taluni
-prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento
-europeo e del Consiglio e all’organizzazione di controlli ufficiali a
-norma dei regolamenti del Parlamento europeo e del Consiglio (CE)
-n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE)
-n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei
-regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del
-22.12.2005, pag. 27; modificato da ultimo dal regolamento (UE)
-2017/1980, GU L 285 dell’1.11.2017, pag. 8.
+2005, recante modalità di attuazione relative a taluni prodotti di cui al
+regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio
+e all’organizzazione di controlli ufficiali a norma dei regolamenti del
+Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n.
+882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento
+europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004
+e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da
+ultimo dal regolamento (UE) 2017/1980, GU L 285 dell’1.11.2017,
+pag. 8.
 35. Decisione
 2006/168/CE
 
@@ -626,7 +627,7 @@ zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2018/1650, GU L 275 del 6.11.2018, pag. 10.
+(UE) 2019/298, GU L 50 del 21.2.2019, pag. 20.
 50. Decisione
 2008/866/CE
 
