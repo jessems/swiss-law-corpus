@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6dda439d-727b-474e-8851-b3f04b159beb/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a1a9e070-21ef-4a16-9507-f6f7a8e4974b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "portal-html"
 ---
@@ -283,7 +283,7 @@ décrète
 
 ###### Art. 28 Conditions d'octroi[^33]
 
-<sup>1</sup> Les allocations sont versées aux familles qui réalisent les conditions cumulatives suivantes :
+<sup>1</sup> Les allocations sont versées aux familles domiciliées dans le canton de Vaud qui réalisent les conditions cumulatives suivantes :
 
 - a. l'enfant est âgé de moins de 18 ans et bénéficie d'une allocation pour impotent octroyée en application de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (ci-après : LAI)[^34] . A défaut d'une telle allocation, l'enfant doit présenter une atteinte à la santé et des limitations fonctionnelles analogues aux exigences de la LAI en matière d'allocation pour impotent ;
 - b. la charge d'aide et de soutien supplémentaire provoquée par la dépendance de l'enfant est déterminée par des critères spécifiques, notamment ceux appliqués en matière d'assurance-invalidité fédérale ;
@@ -292,6 +292,8 @@ décrète
   - aux limites fixées par la loi sur les PC à l'AVS/AI[^36] pour l'allocation de l'article 26, lettre b).
 
 <sup>2</sup> La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^28] est applicable en ce qui concerne le calcul du revenu déterminant et la composition de l'unité économique de référence.
+
+<sup>3</sup> Le Conseil d'Etat peut prévoir des dérogations aux conditions d'octroi afin de tenir compte de situations particulièrement pénibles et dignes d'intérêt, au titre de cas de rigueur.
 
 ###### Art. 29 Organe d'exécution
 
@@ -331,41 +333,29 @@ décrète
 
 ## Chapitre IV Aides du Fonds cantonal pour la famille
 
-###### Art. 31 Nature et but[^39]
+###### Art. 31 ...[^39]
 
-<sup>1</sup> Le Fonds cantonal pour la famille est une fondation de droit public dotée de la personnalité morale et placée sous la surveillance de l'Etat. Le règlement[^13] fixe son fonctionnement, le cercle des bénéficiaires et sa nature. Sa fortune est indépendante de celle de l'Etat.
+...
 
-<sup>2</sup> Les aides du Fonds cantonal pour la famille sont des prestations sociales en espèces, uniques ou périodiques, destinées à soutenir des familles en difficultés financières domiciliées dans le canton.
+###### Art. 32 ...[^40]
 
-###### Art. 32 Organes et procédure[^40]
+...
 
-<sup>1</sup> Le conseil de fondation est nommé par le Conseil d'Etat. Il comprend 5 à 7 membres dont un représentant du département en charge de l'action sociale , un représentant des organisations patronales et un représentant des organisations syndicales. Il est compétent pour décider de l'octroi des prestations.
+###### Art. 33 ...[^41]
 
-<sup>2</sup> Les décisions du Fonds cantonal pour la famille peuvent faire l'objet d'une opposition. L'opposition est adressée au Fonds cantonal pour la famille dans les trente jours dès la notification de la décision. Elle est sommairement motivée.
-
-<sup>3</sup> Le conseil de fondation réexamine la situation et rend une nouvelle décision. La procédure est gratuite ; il n'est pas alloué de dépens.
-
-<sup>4</sup> Les décisions rendues sur opposition sont susceptibles d'un recours au Tribunal cantonal.
-
-###### Art. 33 Financement[^41]
-
-<sup>1</sup> Les ressources du Fonds cantonal pour la famille proviennent :
-
-- a. de son capital ;
-- b. des versements opérés conformément à l'article 25, alinéa 1bis de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont[^42] ;
-- c. de dons et legs.
+...
 
 # Titre IV Organes d'exécution
 
-###### Art. 34 Surveillance et conventions intercantonales[^43]
+###### Art. 34 Surveillance et conventions intercantonales[^42]
 
 <sup>1</sup> Le Conseil d'Etat assure la surveillance de la CCAF. Il peut déléguer cette compétence au département en charge de l'action sociale (ci-après : le département) . Le règlement[^13] précise les modalités.
 
 <sup>2</sup> Le Conseil d'Etat est autorisé à passer avec d'autres cantons des conventions relatives aux mesures d'exécution de la présente loi.
 
-###### Art. 35 Caisse cantonale d'allocations familiales (CCAF)[^44]
+###### Art. 35 Caisse cantonale d'allocations familiales (CCAF)[^43]
 
-<sup>1</sup> La CCAF est un établissement de droit public doté de la personnalité morale. Son siège est à Vevey. Elle est gérée par la Caisse cantonale de compensation AVS conformément à l'article 2, alinéa 1 de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^45] .
+<sup>1</sup> La CCAF est un établissement de droit public doté de la personnalité morale. Son siège est à Vevey. Elle est gérée par la Caisse cantonale de compensation AVS conformément à l'article 2, alinéa 1 de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^44] .
 
 <sup>2</sup> Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droit de timbre, à l'exception :
 
@@ -373,24 +363,24 @@ décrète
 - b. du droit de mutation sur les transferts immobiliers ;
 - c. de l'impôt sur les gains immobiliers.
 
-###### Art. 36 Affiliation[^46]
+###### Art. 36 Affiliation[^45]
 
 <sup>1</sup> L'Etat et les communes sont affiliés à la CCAF.
 
 <sup>2</sup> …
 
-###### Art. 37 Attributions particulières[^47]
+###### Art. 37 Attributions particulières[^46]
 
 <sup>1</sup> La CCAF a notamment les attributions particulières suivantes :
 
 - a. gérer les allocations familiales des personnes sans activité lucrative ;
-- b. gérer le Fonds cantonal pour la famille ;
+- b. ...
 - c. appliquer le régime des allocations de maternité ou d'adoption ;
 - d. fonctionner comme organisme de liaison pour donner les renseignements dans le cadre de l'application des accords bilatéraux conclus entre la Suisse et l'Union européenne.
 
-###### Art. 38 Conseil d'administration[^48]
+###### Art. 38 Conseil d'administration[^47]
 
-<sup>1</sup> La CCAF est administrée par le Conseil d'administration de la CCAVS institué conformément à la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^45] .
+<sup>1</sup> La CCAF est administrée par le Conseil d'administration de la CCAVS institué conformément à la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^44] .
 
 <sup>2</sup> …
 
@@ -398,7 +388,7 @@ décrète
 
 <sup>4</sup> …
 
-###### Art. 39 Tâches du conseil d'administration[^49]
+###### Art. 39 Tâches du conseil d'administration[^48]
 
 <sup>1</sup> …
 
@@ -415,32 +405,58 @@ décrète
 
 <sup>5</sup> Il décide de l'emploi et du placement des fonds disponibles.
 
-###### Art. 40 Gestion[^50]
+###### Art. 40 Gestion[^49]
 
 <sup>1</sup> …
 
 <sup>2</sup> La direction de la CCAVS gère la CCAF conformément aux instructions et sous le contrôle du conseil d'administration de la CCAVS, dont elle exécute les décisions.
 
-###### Art. 41 Financement des tâches générales[^51]
+###### Art. 41 Financement des tâches générales[^50]
 
 <sup>1</sup> Les frais d'administration, y compris la rétribution des membres du conseil d'administration de la CCAVS, sont à la charge de la CCAF au prorata avec la CCAVS, dont la comptabilité est indépendante de celle de l'Etat.
 
 <sup>2</sup> Toutefois, les frais résultant de l'exécution de tâches générales confiées par la loi soit à la CCAF elle-même, soit au conseil d'administration de la CCAVS, sont à la charge de l'Etat.
 
-###### Art. 41a Tâches de contrôle[^52]
+###### Art. 41a Tâches de contrôle et de surveillance[^51]
 
-<sup>1</sup> Le département surveille et contrôle l'application générale de la loi. Il peut déléguer cette compétence au service en charge des assurances sociales.
+<sup>1</sup> Le département, par le service en charge des assurances sociales, surveille et contrôle l'application générale de la loi. Il peut déléguer à la CCAVS tout ou partie des tâches de surveillance et de contrôle.
 
 <sup>2</sup> Il est notamment compétent pour :
 
 - a. procéder à la reconnaissance des caisses professionnelles et interprofessionnelles, le cas échéant à la révocation de cette reconnaissance ;
-- b. vérifier l'application de la loi par les caisses au sens de l'article14, lettres a) et c) LAFam[^1] ;
+- b. vérifier l'application de la loi par les caisses au sens de l'article 14 LAFam ;
 - c. collecter les données nécessaires à la statistique fédérale ;
 - d. procéder à la révision des caisses et au contrôle des employeurs.
 
 <sup>3</sup> Le règlement[^13] précise les modalités y compris celles liées à l'établissement de conventions ou l'octroi de mandats en vue de réaliser la mission de contrôle du département.
 
-###### Art. 42 Reconnaissance des caisses professionnelles[^53]
+<sup>4</sup> Le département peut émettre des directives qui portent notamment sur les renseignements attendus au sens de l'alinéa 2.
+
+###### Art. 41b Révision des caisses[^52]
+
+<sup>1</sup> Chaque caisse de compensation pour allocations familiales doit être révisée au moins une fois par an, soit par le bureau de révision chargé d'effectuer la révision de la caisse de compensation AVS gérant la caisse de compensation pour allocations familiales, soit par un organe de révision neutre.
+
+<sup>2</sup> La révision doit s'étendre à la comptabilité, à la gestion et à l'application conforme des dispositions légales.
+
+<sup>3</sup> Les caisses fournissent au département, au plus tard au le 31 juillet de chaque année :
+
+- a. le rapport de révision de clôture ;
+- b. le rapport de droit matériel ;
+- c. le rapport d'activité ;
+- d. le pourcentage affecté à la couverture des frais de gestion ;
+- e. la masse salariale de l'exercice pour les affiliés dans le Canton, ainsi que le nombre et le genre d'allocations versées.
+
+<sup>4</sup> Si nécessaire, le département peut requérir, aux frais des caisses, des révisions complémentaires.
+
+###### Art. 41c Contrôle des employeurs[^53]
+
+<sup>1</sup> Les caisses doivent contrôler périodiquement le respect des dispositions légales par les employeurs affiliés à la caisse de compensation pour allocations familiales, conformément à l'article 68 LAVS.
+
+<sup>2</sup> Le rapport de l'organe de révision mentionne si la caisse de compensation pour allocations familiales a effectué le contrôle des employeurs conformément à la législation.
+
+<sup>3</sup> Les contrôles des employeurs doivent en particulier porter sur les salaires soumis à l'AVS, sur le prélèvement des cotisations ainsi que sur le paiement des allocations familiales.
+
+###### Art. 42 Reconnaissance des caisses professionnelles[^54]
 
 <sup>1</sup> Pour être reconnues, les caisses professionnelles de compensation pour allocations familiales au sens de l'article 14, lettre a) LAFam[^1] doivent être créées par des associations ou groupements professionnels et regrouper dans le Canton de Vaud au moins la majorité des employés d'une profession. Les conditions de reconnaissance des associations ou des groupements professionnels sont fixées par voie réglementaire.
 
@@ -450,7 +466,7 @@ décrète
 
 <sup>4</sup> Les caisses professionnelles sont tenues d'organiser le contrôle paritaire de leur gestion, lorsque le personnel de leurs affiliés participe au financement des allocations et lorsque les associations représentatives des travailleurs concernés le demandent.
 
-###### Art. 43 Reconnaissance des caisses interprofessionnelles[^54]
+###### Art. 43 Reconnaissance des caisses interprofessionnelles[^55]
 
 <sup>1</sup> Les caisses interprofessionnelles de compensation pour allocations familiales, au sens de l'article 14, lettre a) LAFam[^1] , reconnues dans le canton avant le 1er janvier 2009, restent reconnues. Aucune autre caisse interprofessionnelle ne peut être reconnue.
 
@@ -458,7 +474,7 @@ décrète
 
 <sup>3</sup> Les caisses interprofessionnelles sont tenues d'organiser le contrôle paritaire de leur gestion, lorsque le personnel de leurs affiliés participe au financement des allocations et lorsque les associations représentatives des travailleurs concernés le demandent.
 
-###### Art. 44 Obligations des caisses de compensation pour allocations familiales pro-fessionnelles et interprofessionnelles reconnues par le canton[^55]
+###### Art. 44 Obligations des caisses de compensation pour allocations familiales pro-fessionnelles et interprofessionnelles reconnues par le canton[^56]
 
 <sup>1</sup> Les caisses au sens de l'article 14, lettre a) LAFam[^1] doivent :
 
@@ -468,27 +484,42 @@ décrète
 - d. utiliser les cotisations de leurs membres exclusivement à la couverture des prestations, à la couverture des frais d'administration, à la constitution d'une réserve de couverture et à l'alimentation du Fonds de surcompensation prévu à l'article 7 ;
 - e. gérer le régime en faveur des personnes exerçant une activité lucrative indépendante ;
 - f. fournir au département les données nécessaires à la statistique fédérale selon les modalités prévues par le règlement ;
-- g. fournir leurs comptes détaillés et leur bilan.
+- g. fournir leurs comptes détaillés, leur bilan ainsi que les données requises aux termes de l'article 41b ;
+- h. effectuer le contrôle des employeurs, conformément à l'article 41c.
 
-###### Art. 45 Obligations des caisses de compensation pour allocations familiales gérées par des caisses de compensation AVS[^56]
+###### Art. 45 Obligations des caisses de compensation pour allocations familiales gérées par des caisses de compensation AVS[^57]
 
-<sup>1</sup> Les caisses au sens de l'article 14, lettre c) LAFam[^1] doivent respecter les dispositions de l'article 44, alinéa 1, lettres c) à g) de la présente loi.
+<sup>1</sup> Les caisses au sens de l'article 14, lettre c) LAFam doivent respecter les dispositions de l'article 44, alinéa 1, lettres c) à h) de la présente loi.
 
 <sup>2</sup> Elles doivent s'annoncer auprès du département en charge de l'action sociale en joignant la déclaration de satisfaire aux conditions de l'alinéa 1. L'annonce doit être effectuée au plus tard trois mois avant le début de leur activité.
 
 <sup>3</sup> Le département établit une décision de constatation valable tant que les conditions prévues à l'alinéa 1 sont remplies. Il peut révoquer sa décision si ces conditions ne sont pas respectées et si, après une mise en demeure préalable écrite du département et écoulement du délai imparti à cet effet, la situation n'est pas régularisée.
 
-###### Art. 46 Obligation de renseigner[^57]
+###### Art. 46 Obligation de renseigner[^58]
 
 <sup>1</sup> Les dispositions de la LPGA[^4] et celles de la LAVS[^7] s'appliquent par analogie à l'obligation de renseigner du bénéficiaire et à la communication des données entre autorités compétentes.
 
-<sup>2</sup> Les services de l'administration cantonale, les services communaux, les organes d'exécution, sont tenus de collaborer avec la CCAF et avec le département en fournissant notamment tous les renseignements utiles à l'exécution de leurs tâches.
+<sup>2</sup> Les services de l'administration cantonale, les services communaux, les organes d'exécution, les employeurs et les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement à l'OAI, la CCAF et au département les renseignements et pièces nécessaires à l'application de la présente loi et à l'exécution de leurs tâches.
+
+<sup>3</sup> La personne qui sollicite une prestation financière ou qui en bénéficie déjà fournit des renseignements complets sur sa situation personnelle et financière.
+
+<sup>4</sup> Elle signale sans retard tout changement de sa situation pouvant entraîner la réduction ou la suppression de ladite prestation.
+
+###### Art. 46a Obligation de collaborer pour l'octroi de prestations cantonales et sanctions[^59]
+
+<sup>1</sup> En sus des obligations énumérées à l'article 46, la personne qui sollicite l'aide autorise les personnes et instances qu'elle signale à l'autorité compétente, ainsi que les établissements bancaires ou postaux dans lesquels elle détient des avoirs, sous quelque forme que ce soit, les sociétés d'assurance avec lesquelles elle a contracté et les organismes d'assurances sociales qui lui octroient des prestations, celles détenant des informations relatives à sa situation financière, à fournir les renseignements et documents nécessaires à établir son droit à la prestation financière.
+
+<sup>2</sup> En cas de doute sur la situation financière de la personne qui sollicite une aide ou qui en bénéficie déjà, l'autorité compétente peut exiger de cette dernière qu'elle autorise des personnes ou instances nommément désignées à fournir tout renseignement relatif à établir son droit à la prestation financière.
+
+<sup>3</sup> Pour fixer la prestation financière, l'administration fiscale fournit au moyen d'une procédure d'appel à l'autorité compétente les renseignements nécessaires concernant la personne sollicitant une aide.
+
+<sup>4</sup> Un manque de collaboration du bénéficiaire peut donner lieu à une réduction des prestations financières. Une mise en demeure écrite l'avertissant des conséquences juridiques et lui impartissant un délai de réflexion convenable doit lui avoir été adressée.
 
 # Titre V Voies de droit, restitution et dispositions pénales
 
-###### Art. 47 Procédure[^58]
+###### Art. 47 Procédure[^60]
 
-<sup>1</sup> Les dispositions de la LPGA[^4] , à l'exception des articles 76, alinéa 2 et 78 s'appliquent par analogie aux prestations prévues par la présente loi qui ne relèvent pas de la LAFam[^1] , à l'exception des décisions du Fonds cantonal pour la famille.
+<sup>1</sup> Les dispositions de la LPGA, à l'exception des articles 76, alinéa 2 et 78 s'appliquent par analogie aux prestations prévues par la présente loi qui ne relèvent pas de la LAFam.
 
 ###### Art. 48 Contravention de droit cantonal
 
@@ -496,11 +527,11 @@ décrète
 
 # Titre VI Dispositions finales et transitoires
 
-###### 48a Dispositions transitoires de la loi du 11 décembre 2012
+###### 48a Dispositions transitoires de la loi du 11 décembre 2012[^61]
 
 <sup>1</sup> Les familles bénéficiant de l'allocation augmentée au sens de l'article 3, alinéa 1 ter de la loi, pour jeunes en formation et pour lesquelles, du fait de la modification du montant de l'allocation augmentée, le montant total des allocations familiales reçues serait diminué, restent au bénéfice du montant versé précédemment.
 
-###### 48b Dispositions transitoires de la loi du 29 septembre 2015
+###### 48b Dispositions transitoires de la loi du 29 septembre 2015[^62]
 
 <sup>1</sup> Le montant minimum de l'allocation pour enfant au sens de l'article 3, alinéa 1, de la loi s'élève à 230 francs jusqu'au 31 août 2016. Il est fixé à 250 francs du 1er septembre 2016 au 31 décembre 2018.
 
@@ -508,7 +539,7 @@ décrète
 
 <sup>3</sup> Le montant minimum de l'augmentation des allocations selon l'article 3, alinéa 1ter, de la loi s'élève à 140 francs jusqu'au 31 août 2016. Cette augmentation est fixée à 120 francs à compter du 1er septembre 2016 et à 80 francs du 1er janvier 2019 au 31 décembre 2021.
 
-###### 48c Dispositions transitoires de la loi du 29 septembre 2015
+###### 48c Dispositions transitoires de la loi du 29 septembre 2015[^63]
 
 <sup>1</sup> La charge financière en lien avec les hausses suivantes est supportée par l'Etat pour la période comprise entre le 1er septembre 2016 et le 31 décembre 2016 :
 
@@ -518,7 +549,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat fixe les modalités de prise en charge des montants correspondants.
 
-###### 48d Dispositions transitoires de la loi du 29 septembre 2015
+###### 48d Dispositions transitoires de la loi du 29 septembre 2015[^64]
 
 <sup>1</sup> Le montant total des allocations perçues par un ayant droit au 31 décembre 2021 ne sera pas réduit conformément aux nouvelles dispositions en vigueur dès le 1er janvier 2022, tant et aussi longtemps que le nombre d'enfants de la famille et le type d'allocations versées restent identiques.
 
@@ -562,38 +593,41 @@ décrète
 [^30]: Historique: Modif. 2 du 11.12.2012 (Introduction Art. 23a; entrée en vigueur au 01.01.2013)
 [^31]: Historique: Modif. 8 du 14.12.2021 (Introduction Art. 23, Al. 1, g; entrée en vigueur au 01.07.2021; Introduction Al. 3; entrée en vigueur au 01.07.2021)
 [^32]: Historique: Modif. 4 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 2; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019; Introduction Al. 3; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
+[^33]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 2; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019; Introduction Al. 3; entrée en vigueur au 01.03.2019)
 [^34]: Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 [^35]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^36]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
 [^37]: Historique: Modif. 2 du 11.12.2012 (Introduction Art. 29a; entrée en vigueur au 01.01.2013)
 [^38]: Historique: Modif. 2 du 11.12.2012 (Introduction Art. 29b; entrée en vigueur au 01.01.2013)
-[^39]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^40]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-4; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^41]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^42]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
-[^43]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^44]: Historique: Modif. 4 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^45]: Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
-[^46]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
-[^47]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation Al. 1, b; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^48]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2-4; entrée en vigueur au 01.01.2013)
-[^49]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1,2 b-d; entrée en vigueur au 01.01.2013; Modification Al. 3,4; entrée en vigueur au 01.01.2013)
-[^50]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1; entrée en vigueur au 01.01.2013; Modification Al. 2; entrée en vigueur au 01.01.2013)
-[^51]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
-[^52]: Historique: Modif. 2 du 11.12.2012 (Introduction Art. 41a; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Modification tArt; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019; Modification Al. 2, b; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^53]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
+[^39]: Historique: Modif. 5 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019)
+[^40]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-4; entrée en vigueur au 01.03.2019)
+[^41]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1; entrée en vigueur au 01.03.2019)
+[^42]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^43]: Historique: Modif. 4 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^44]: Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[^45]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
+[^46]: Historique: Modif. 5 du 11.12.2018 (Abrogation Al. 1, b; entrée en vigueur au 01.03.2019)
+[^47]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2-4; entrée en vigueur au 01.01.2013)
+[^48]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1,2 b-d; entrée en vigueur au 01.01.2013; Modification Al. 3,4; entrée en vigueur au 01.01.2013)
+[^49]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1; entrée en vigueur au 01.01.2013; Modification Al. 2; entrée en vigueur au 01.01.2013)
+[^50]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
+[^51]: Historique: Modif. 2 du 11.12.2012 (Introduction Art. 41a; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019; Modification Al. 2, b; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019)
+[^52]: Historique: Modif. 5 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019)
+[^53]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 41c; entrée en vigueur au 01.03.2019)
 [^54]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
-[^55]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 a,f; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Modification Al. 1, g; entrée en vigueur au 01.03.2019; Introduction Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^56]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^57]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Modification Al. 2; entrée en vigueur au 01.03.2019; Introduction Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^58]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019)
-[^59]: Code civil suisse du 10 décembre 1907, RS 210
-[^60]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^61]: Voir l'organigramme de l'Etat de Vaud
-[^62]: Correspond à l'article 3 de la loi modifiante du 29.09.2015
-[^63]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
-[^64]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^65]: Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
-[^66]: Correspond à l'article 2 de la loi modifiante du 29.09.2015
-[^67]: Correspond à l'article 4 de la loi modifiante du 29.09.2015
+[^55]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
+[^56]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 a,f; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Modification Al. 1, g; entrée en vigueur au 01.03.2019; Introduction Al. 1, h; entrée en vigueur au 01.03.2019)
+[^57]: Historique: Modif. 5 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
+[^58]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 5 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.03.2019; Introduction Al. 3-4; entrée en vigueur au 01.03.2019)
+[^59]: Historique: Modif. 5 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
+[^60]: Historique: Modif. 5 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
+[^61]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
+[^62]: Correspond à l'article 2 de la loi modifiante du 29.09.2015
+[^63]: Correspond à l'article 3 de la loi modifiante du 29.09.2015
+[^64]: Correspond à l'article 4 de la loi modifiante du 29.09.2015
+[^65]: Code civil suisse du 10 décembre 1907, RS 210
+[^66]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^67]: Voir l'organigramme de l'Etat de Vaud
+[^68]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^69]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^70]: Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
