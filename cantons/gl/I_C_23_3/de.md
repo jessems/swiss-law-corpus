@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/3/versions/1796/show_as_json"
+version: "2019-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20C/23/3/versions/2055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7502"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und
 
 (VO EG AuG/AsylG)
 
-Vom 03.07.2008 (Stand 01.07.2015)
+Vom 03.07.2008 (Stand 01.03.2019)
 
 Der Regierungsrat,
 
@@ -31,11 +31,11 @@ verordnet:
 
 ###### Art. 2 Departement Volkswirtschaft und Inneres
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres beaufsichtigt den Vollzug der Sozial- und Nothilfe (insbesondere Betreuung, Unterstützung) zugunsten der asylsuchenden Personen sowie die Arbeitsmarktbehörde. \*
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres beaufsichtigt den Vollzug der Sozialhilfe (insbesondere Betreuung, Unterstützung) zugunsten der asylsuchenden Personen sowie die Arbeitsmarktbehörde. \*
 
 ###### Art. 3 Abteilung Migration \*
 
-<sup>1</sup> Die Abteilung Migration ist die zuständige Behörde im Sinne von Artikel 3 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz. \*
+<sup>1</sup> Die Abteilung Migration ist die zuständige Behörde im Sinne von Artikel 3 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz und im Bereich des Vollzugs der Nothilfe. \*
 
 ###### Art. 3a \* Anmeldefrist
 
@@ -172,6 +172,8 @@ SBE XI/1 7
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 2 | geändert | SBE 2015 32 |
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 4 | geändert | SBE 2015 32 |
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 5 | geändert | SBE 2015 32 |
+| 13.11.2018 | 01.03.2019 | Art. 2 Abs. 1 | geändert | SBE 2018 36 |
+| 13.11.2018 | 01.03.2019 | Art. 3 Abs. 1 | geändert | SBE 2018 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,9 +184,11 @@ SBE XI/1 7
 | Ingress | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
 | Titel 1. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
 | Art. 2 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 2 Abs. 1 | 13.11.2018 | 01.03.2019 | geändert | SBE 2018 36 |
 | Art. 3 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
 | Art. 3 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 3 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 3 Abs. 1 | 13.11.2018 | 01.03.2019 | geändert | SBE 2018 36 |
 | Art. 3a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
 | Art. 5 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
