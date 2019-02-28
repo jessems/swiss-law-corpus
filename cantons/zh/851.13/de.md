@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/851.13-100.html"
+version: "2019-03-01"
+source: "https://zh.odat.ch/cc/851.13-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,7 +79,9 @@ Die Sicherheitsdirektion[^6] ist für die Aufsicht über die Betreuung, Unterbri
 
 ###### § 8[^7] Aufnahmequote
 
-Für ganz oder teilweise sozialhilfeabhängige Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl fest.
+<sup>1</sup> Für Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl fest.
+
+<sup>2</sup> Vorläufig Aufgenommene werden während sieben Jahren ab ihrer Einreise in die Schweiz an die Aufnahmequote angerechnet.
 
 ###### § 9 Verletzung der Aufnahmepflicht
 
@@ -197,8 +199,9 @@ Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläuf
 [^4]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^5]: Eingefügt durch RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
 [^6]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^7]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
+[^7]: Fassung gemäss RRB vom 22. August 2018 (OS 73, 442; ABl 2018-08-31). In Kraft seit 1. März 2019.
 [^8]: Fassung gemäss RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
 [^9]: SR 142.31.
 [^10]: SR 142.311.
 [^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^12]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
