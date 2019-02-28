@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2019-02-09"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/1594/show_as_json"
+version: "2019-03-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/1596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor
 
 (WBSNV)
 
-vom 12.12.2017 (Stand 09.02.2019)
+vom 12.12.2017 (Stand 01.03.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -25,7 +25,7 @@ vom 12.12.2017 (Stand 09.02.2019)
 
 <sup>2</sup> Das Amt für Umwelt vollzieht das Gesetz, diese Verordnung sowie das Bundesgesetz über die Stauanlagen[^1], soweit keine abweichenden Zuständigkeiten festgelegt sind.
 
-<sup>3</sup> Die zuständigen Behörden berücksichtigen bei sämtlichen wasserbaulichen Massnahmen insbesondere die nachfolgenden öffentlichen Interessen: die Landwirtschaft und dabei insbesondere den haushälterischen Umgang mit Kulturland, den wirtschaftlichen Einsatz finanzieller Mittel, die Fischerei, den Wald, den Natur- und Landschaftsschutz, die Raumentwicklung, die Wasserwirtschaft und die Gewässernutzung sowie die Erholungsnutzung.
+<sup>3</sup> … \*
 
 ###### § 2 Grundlagen, Mitwirkung
 
@@ -314,6 +314,7 @@ vom 12.12.2017 (Stand 09.02.2019)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | 50/2017 |
+| § 1 Abs. 3 | 26.02.2019 | 01.03.2019 | aufgehoben | 9/2019 |
 | § 2 Abs. 1<sup>bis</sup> | 05.02.2019 | 09.02.2019 | eingefügt | 6/2019 |
 
 [^1]: SR 721.101
