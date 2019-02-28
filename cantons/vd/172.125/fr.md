@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.125"
 title: "LOI sur la rémunération et les pensions des membres du Conseil d'Etat"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/57d22685-aa61-47c9-a26b-fc8a81e9b4a3/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.125?id=2ed9e5e8-1cc3-4f95-84e9-f842d5e85e19"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19470"
 format: "portal-html"
 ---
@@ -33,11 +33,17 @@ décrète
 
 <sup>3</sup> Les indemnités découlant de représentation de l'Etat dans des sociétés ou entreprises entrent dans la caisse de l'Etat.
 
-<sup>4</sup> Les frais de représentation et de voiture des membres du Conseil d'Etat sont prévus au budget.
+<sup>4</sup> ...
 
-###### Art. 2[^4]
+###### Art. 2 Allocations[^4]
 
-<sup>1</sup> Le président du Conseil d'Etat reçoit une indemnité de dix mille francs.
+<sup>1</sup> Un montant forfaitaire annuel est versé aux membres du Conseil d'Etat au titre de remboursement des frais de transport professionnel.
+
+<sup>2</sup> Un montant forfaitaire annuel est versé aux membres du Conseil d'Etat au titre de remboursement des frais de représentation.
+
+<sup>3</sup> Le président du Conseil d'Etat perçoit un supplément sous forme de montant forfaitaire annuel.
+
+<sup>4</sup> Le Conseil d'Etat fixe par arrêté les montants des forfaits prévus aux alinéas 1 à 3 et informe la Commission des finances.
 
 ###### Art. 2a Loi fédérale sur la prévoyance professionnelle[^5] {7}{9}[^6]
 
@@ -171,7 +177,7 @@ elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1)
 <sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
 [^1]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^2]: Historique: Modif. 1 du 08.12.1971 (Modification Al. 1 a; entrée en vigueur au 01.01.1972) / Modif. 2 du 27.11.1974 (Modification Al. 1 a; entrée en vigueur au 01.01.1975) / Modif. 4 du 26.02.1979 (Modification Al. 1 a; entrée en vigueur au 01.07.1979) / Modif. 6 du 17.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981) / Modif. 7 du 18.06.1984 (Modification Al. 2; entrée en vigueur au 01.01.1985) / Modif. 8 du 11.12.1989 (Modification Al. 1 a; entrée en vigueur au 01.01.1990) / Modif. 9 du 29.05.1990 (Modification Al. 1,3; entrée en vigueur au 01.04.1990) / Modif. 10 du 18.01.2005 (Modification Art. 1; entrée en vigueur au 01.03.2005) / Modif. 15 du 11.12.2018 (Abrogation Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 2, Al. 2-4; entrée en vigueur au 01.03.2019)
+[^2]: Historique: Modif. 1 du 08.12.1971 (Modification Al. 1 a; entrée en vigueur au 01.01.1972) / Modif. 2 du 27.11.1974 (Modification Al. 1 a; entrée en vigueur au 01.01.1975) / Modif. 4 du 26.02.1979 (Modification Al. 1 a; entrée en vigueur au 01.07.1979) / Modif. 6 du 17.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981) / Modif. 7 du 18.06.1984 (Modification Al. 2; entrée en vigueur au 01.01.1985) / Modif. 8 du 11.12.1989 (Modification Al. 1 a; entrée en vigueur au 01.01.1990) / Modif. 9 du 29.05.1990 (Modification Al. 1,3; entrée en vigueur au 01.04.1990) / Modif. 10 du 18.01.2005 (Modification Art. 1; entrée en vigueur au 01.03.2005) / Modif. 15 du 11.12.2018 (Abrogation Al. 4; entrée en vigueur au 01.03.2019)
 [^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^4]: Historique: Modif. 13 du 17.12.2008 (Modification Art. 2; entrée en vigueur au 01.01.2009) / Modif. 15 du 11.12.2018 (Modification tArt; entrée en vigueur au 01.03.2019; Modification Al. 1; entrée en vigueur au 01.03.2019; Introduction Al. 2-4; entrée en vigueur au 01.03.2019)
 [^5]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
