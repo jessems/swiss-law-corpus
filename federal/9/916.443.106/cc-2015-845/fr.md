@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190216-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 16 février 2019)
+du 18 novembre 2015 (Etat le 1er mars 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -253,8 +253,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du
 16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793), du 23 août 2018
-(RO 2018 3043), du 3 oct. 2018 (RO 2018 3317), du 8 nov. 2018 (RO 2018 3909), du
-29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347) et du 14 fév. 2019, en vigueur depuis le 16 fév. 2019 (RO 2019 617).
+(RO 2018 3043), du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du
+21 janv. 2019 (RO 2019 347) du 14 fév. 2019 (RO 2019 617) et du 27 févr. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 763).
 
 4
 
@@ -490,10 +490,9 @@ p. 34; modifié en dernier lieu par la décision d’exécution
 33. Règlement (CE)
 no 2073/2005
 
-Règlement (CE) no 2073/2005 de la Commission du 15 novembre
-2005 concernant les critères microbiologiques applicables aux denrées
-alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par
-le règlement (UE) 2017/1495, JO L 218 du 24.8.2017, p. 1.
+Règlement (CE) no 2073/2005 de la Commission du
+15 novembre 2005 concernant les critères microbiologiques applicables aux denrées alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2019/229, JO L 37
+du 8.2.2019, p. 106.
 
 34. Règlement (CE)
 no 2074/2005
@@ -648,7 +647,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2018/1650, JO L 275 du 6.11.2018, p. 10.
+(UE) 2019/298, JO L 50 du 21.2.2019, p. 20.
 
 50. Décision
 2008/866/CE
@@ -1226,8 +1225,8 @@ Tous
 ovine ou caprine
 Stéarine solaire, huile de saindoux, oléo-stéarine, Tous
 oléo-margarine et huile de suif
-Autres graisses et huiles animales et
 Tous
+Autres graisses et huiles animales et
 leurs fractions
 Tous
 Saucisses, saucissons et produits similaires,
