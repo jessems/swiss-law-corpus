@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20190101-fr-pdf-a-1.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -343,9 +343,8 @@ vité de la peine dont l’infraction est passible.
 2 Sont des crimes les infractions passibles d’une peine privative de
 
 liberté de plus de trois ans.
-3 Sont
+3 Sont des délits les infractions passibles d’une peine privative de
 
-des délits les infractions passibles d’une peine privative de
 liberté n’excédant pas trois ans ou d’une peine pécuniaire.
 Art. 11
 Commission par
@@ -381,6 +380,7 @@ qui reste passif en violation d’une obligation d’agir n’est
 punissable à raison de l’infraction considérée que si, compte tenu des
 circonstances, il encourt le même reproche que s’il avait commis cette
 infraction par un comportement actif.
+
 4 Le juge peut atténuer la peine.
 
 12
@@ -410,6 +410,7 @@ intentionnellement quiconque commet un crime ou un délit
 avec conscience et volonté. L’auteur agit déjà intentionnellement
 lorsqu’il tient pour possible la réalisation de l’infraction et l’accepte au
 cas où celle-ci se produirait.
+
 3 Agit
 
 par négligence quiconque, par une imprévoyance coupable,
@@ -417,6 +418,7 @@ commet un crime ou un délit sans se rendre compte des conséquences
 de son acte ou sans en tenir compte. L’imprévoyance est coupable
 quand l’auteur n’a pas usé des précautions commandées par les circonstances et par sa situation personnelle.
 Art. 13
+
 Erreur sur
 les faits
 
@@ -442,13 +444,13 @@ Légitime défense
 Quiconque, de manière contraire au droit, est attaqué ou menacé d’une
 attaque imminente a le droit de repousser l’attaque par des moyens
 proportionnés aux circonstances; le même droit appartient aux tiers.
-Art. 16
 
 Défense
 excusable
 
 1 Si l’auteur, en repoussant une attaque, a excédé les limites de la légi-
 
+Art. 16
 time défense au sens de l’art. 15, le juge atténue la peine.
 2 Si cet excès provient d’un état excusable d’excitation ou de saisisse-
 
@@ -492,7 +494,6 @@ déterminer d’après cette appréciation.
 que partiellement la faculté d’apprécier le caractère illicite de son acte
 ou de se déterminer d’après cette appréciation.
 3 Les mesures prévues aux art. 59 à 61, 63, 64, 67, 67b et 67e peuvent
-
 cependant être ordonnées.14
 4 Si l’auteur pouvait éviter l’irresponsabilité ou la responsabilité res-
 
@@ -512,7 +513,6 @@ l’illicéité
 
 Quiconque ne sait ni ne peut savoir au moment d’agir que son comportement est illicite n’agit pas de manière coupable. Le juge atténue
 la peine si l’erreur était évitable.
-Art. 22
 
 4. Degrés de
 réalisation
@@ -521,6 +521,7 @@ de la tentative
 
 1 Le juge peut atténuer la peine si l’exécution d’un crime ou d’un délit
 
+Art. 22
 n’est pas poursuivie jusqu’à son terme ou que le résultat nécessaire à
 la consommation de l’infraction ne se produit pas ou ne pouvait pas se
 produire.
@@ -716,12 +717,12 @@ Art. 32
 Indivisibilité
 
 Si un ayant droit a porté plainte contre un des participants à l’infraction, tous les participants doivent être poursuivis.
-Art. 33
 
 Retrait
 
 1 L’ayant droit peut retirer sa plainte tant que le jugement de deuxième
 
+Art. 33
 instance cantonale n’a pas été prononcé.
 18
 19
@@ -744,7 +745,6 @@ Code pénal suisse
 
 2 Quiconque a retiré sa plainte ne peut la renouveler.
 3 Le retrait de la plainte à l’égard d’un des prévenus profite à tous les
-
 autres.
 4 Le retrait ne s’applique pas au prévenu qui s’y oppose.
 
@@ -761,12 +761,11 @@ Art. 34
 pécuniaire
 Fixation
 
-1 Sauf
+1 Sauf disposition contraire, la peine pécuniaire est de trois jours-
 
-disposition contraire, la peine pécuniaire est de trois joursamende au moins et ne peut excéder 180 jours-amende.22 Le juge fixe
+amende au moins et ne peut excéder 180 jours-amende.22 Le juge fixe
 leur nombre en fonction de la culpabilité de l’auteur.
 2 En règle générale, le jour-amende est de 30 francs au moins et de
-
 3000 francs au plus. Il peut exceptionnellement, si la situation personnelle et économique de l’auteur l’exige, être réduit jusqu’à 10 francs.
 Le juge en fixe le montant selon la situation personnelle et économique de l’auteur au moment du jugement, notamment en tenant
 compte de son revenu et de sa fortune, de son mode de vie, de ses
@@ -776,6 +775,7 @@ vital.23
 
 autorités fédérales, cantonales et communales fournissent au
 juge les informations dont il a besoin pour fixer le montant du jouramende.
+
 4 Le jugement indique le nombre et le montant des jours-amende.
 
 Art. 35
@@ -785,9 +785,8 @@ Recouvrement
 
 à six mois.24 Elle peut autoriser le paiement par acomptes et, sur
 requête, prolonger les délais.
-2 Si l’autorité d’exécution a de sérieuses raisons de penser
+2 Si l’autorité d’exécution a de sérieuses raisons de penser que le
 
-que le
 condamné veut se soustraire à la peine pécuniaire, elle peut en exiger
 le paiement immédiat ou demander des sûretés.
 
@@ -842,7 +841,6 @@ liberté
 Durée
 
 1 La durée minimale de la peine privative de liberté est de trois jours;
-
 elle peut être plus courte si la peine privative de liberté est prononcée
 par conversion d’une peine pécuniaire (art. 36) ou d’une amende
 (art. 106) non payées.
@@ -963,9 +961,8 @@ Art. 44
 communes
 Délai d’épreuve
 
-1 Si le
+1 Si le juge suspend totalement ou partiellement l’exécution d’une
 
-juge suspend totalement ou partiellement l’exécution d’une
 peine, il impartit au condamné un délai d’épreuve de deux à cinq ans.
 2 Le juge peut ordonner une assistance de probation et imposer des
 
@@ -979,13 +976,13 @@ mise à l’épreuve
 
 Si le condamné a subi la mise à l’épreuve avec succès, il n’exécute pas
 la peine prononcée avec sursis.
-Art. 46
 
 Echec de la mise
 à l’épreuve
 
 1 Si, durant le délai d’épreuve, le condamné commet un crime ou un
 
+Art. 46
 délit et qu’il y a dès lors lieu de prévoir qu’il commettra de nouvelles
 infractions, le juge révoque le sursis ou le sursis partiel. Si la peine
 révoquée et la nouvelle peine sont du même genre, il fixe une peine
@@ -1080,7 +1077,6 @@ Effets de
 l’atténuation
 
 1 Le juge qui atténue la peine n’est pas lié par le minimum légal de la
-
 peine prévue pour l’infraction.
 2 Il peut prononcer une peine d’un genre différent de celui qui est
 
@@ -1180,13 +1176,13 @@ suite de son acte
 Si l’auteur a été directement atteint par les conséquences de son acte
 au point qu’une peine serait inappropriée, l’autorité compétente renonce à le poursuivre, à le renvoyer devant le juge ou à lui infliger une
 peine.
-Art. 55
 
 2. Dispositions
 communes
 
 1 Le juge ne révoque pas le sursis à l’exécution de la peine ou la libé-
 
+Art. 55
 ration conditionnelle si les conditions d’une exemption de peine sont
 réunies.
 2 Les cantons désignent des organes chargés de l’administration de la
@@ -1324,6 +1320,7 @@ sur les possibilités de faire exécuter la mesure.
 l’auteur a commis une infraction au sens de l’art. 64, al. 1,
 l’expertise doit être réalisée par un expert qui n’a pas traité l’auteur ni
 ne s’en est occupé d’une quelconque manière.
+
 4bis Si l’internement à vie au sens de l’art. 64, al. 1bis, est envisagé, le
 
 juge prend sa décision en se fondant sur les expertises réalisées par au
@@ -1449,6 +1446,7 @@ Code pénal suisse
 
 traitement s’effectue dans un établissement spécialisé ou, si
 besoin est, dans un hôpital psychiatrique. Il doit être adapté aux besoins particuliers de l’auteur et à l’évolution de son état.
+
 4 La privation de liberté entraînée par le traitement institutionnel ne
 
 peut en règle générale excéder trois ans. Si les conditions d’une libération conditionnelle ne sont pas réunies après trois ans et qu’il est à
@@ -1480,6 +1478,7 @@ il est à prévoir que cette mesure le détournera de nouvelles infractions en r
 
 établissements pour jeunes adultes doivent être séparés des
 autres établissements prévus par le présent code.
+
 3 Le placement doit favoriser l’aptitude de l’auteur à vivre de façon
 
 responsable et sans commettre d’infractions. Il doit notamment lui
@@ -1840,9 +1839,7 @@ relation avec l’infraction, il est sérieusement à craindre que
 l’auteur ne commette d’autres infractions du même genre et
 que la mesure prévue à l’art. 59 semble vouée à l’échec.
 
-1bis Le juge ordonne l’internement à vie si l’auteur a commis un assas-
-
-sinat, un meurtre, une lésion corporelle grave, un viol, un brigandage,
+1bis Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage,
 une contrainte sexuelle, une séquestration, un enlèvement, une prise
 d’otage ou un crime de disparition forcée, s’il s’est livré à la traite
 d’êtres humains, a participé à un génocide ou a commis un crime
@@ -1900,6 +1897,7 @@ mesures ou dans un établissement prévu à l’art. 76, al. 2. La sécurité
 publique doit être garantie. L’auteur est soumis, si besoin est, à une
 prise en charge psychiatrique.
 Art. 64a
+
 Levée et
 libération
 
@@ -2003,7 +2001,6 @@ conditionnelle
 28
 
 1 En cas d’internement à vie au sens de l’art. 64, al. 1bis, l’autorité
-
 compétente examine, d’office ou sur demande, si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur de
 manière qu’il ne représente plus de danger pour la collectivité. Elle
 prend sa décision en se fondant sur le rapport de la commission fédérale chargée de juger les possibilités de traiter les personnes internées
@@ -2037,6 +2034,7 @@ juge peut libérer conditionnellement de l’internement à vie
 l’auteur, qui, à cause de son âge, d’une maladie grave ou pour une
 autre raison, ne représente plus de danger pour la collectivité. La
 libération conditionnelle est régie par l’art. 64a.
+
 5 Le juge qui a ordonné l’internement à vie est compétent pour la levée
 
 de l’internement à vie et pour la libération conditionnelle. Il prend sa
@@ -2229,9 +2227,9 @@ les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt p
 de l’étranger à demeurer en Suisse. A cet égard, il tiendra compte de la
 situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
 3 Le juge peut également renoncer à l’expulsion si l’acte a été commis
-
 en état de défense excusable (art. 16, al. 1) ou de nécessité excusable
 (art. 18, al. 1).
+
 Art. 66abis 68
 b. Expulsion non
 obligatoire
@@ -2382,7 +2380,6 @@ activité professionnelle ou d’une activité non professionnelle organisée im
 personnes particulièrement vulnérables, le juge peut lui interdire
 l’exercice de cette activité pour une durée de un à dix ans.
 2bis Le juge peut prononcer à vie une interdiction au sens de l’al. 2 s’il
-
 est à prévoir qu’une durée de dix ans ne suffira pas pour que l’auteur
 ne représente plus de danger. A la demande des autorités d’exécution,
 il peut prolonger de cinq ans en cinq ans au plus une interdiction
@@ -2466,12 +2463,11 @@ vulnérable, ou
 était incapable de résistance ou de discernement ou dans
 un état de dépendance physique ou psychique l’empêchant de se défendre.78
 
-4bis Dans les cas de très peu de gravité, le juge peut exceptionnelle-
-
-ment renoncer à prononcer une interdiction d’exercer une activité au
+4bis Dans les cas de très peu de gravité, le juge peut exceptionnellement renoncer à prononcer une interdiction d’exercer une activité au
 sens des al. 3 ou 4 lorsqu’elle ne paraît pas nécessaire pour détourner
 l’auteur d’autres infractions passibles de cette même mesure. Il ne
 peut le faire si l’auteur:
+
 a.
 
 78
@@ -2644,6 +2640,7 @@ ou des quartiers déterminés.
 
 compétente peut ordonner l’utilisation d’un appareil
 technique fixé à l’auteur pour l’exécution de l’interdiction. Cet appareil peut notamment servir à localiser l’auteur.
+
 4 Le juge peut ordonner une assistance de probation pour la durée de
 
 l’interdiction.
@@ -2722,7 +2719,6 @@ plus nécessaire, l’autorité compétente présente un rapport au juge ou à
 l’autorité d’exécution. Le juge ou l’autorité d’exécution peut lever
 l’assistance de probation ou en ordonner une nouvelle.
 7bis L’autorité d’exécution peut ordonner une assistance de probation
-
 pour toute la durée de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.91
 8 Si le condamné se soustrait à l’assistance de probation durant le délai
 
@@ -2847,6 +2843,7 @@ restituées au lésé en rétablissement de ses droits.
 confiscation n’est pas prononcée lorsqu’un tiers a acquis les
 valeurs dans l’ignorance des faits qui l’auraient justifiée, et cela dans
 la mesure où il a fourni une contre-prestation adéquate ou si la confiscation se révèle d’une rigueur excessive.
+
 3 Le droit d’ordonner la confiscation de valeurs se prescrit par sept
 
 ans, à moins que la poursuite de l’infraction en cause ne soit soumise à
@@ -3058,7 +3055,6 @@ ordinaire
 
 En règle générale, le détenu travaille dans l’établissement et y passe
 ses heures de loisirs et de repos.
-Art. 77a
 
 Travail externe
 et logement
@@ -3066,6 +3062,7 @@ externe
 
 1 La peine privative de liberté est exécutée sous la forme de travail
 
+Art. 77a
 externe si le détenu a subi une partie de sa peine, en règle générale au
 moins la moitié, et s’il n’y a pas lieu de craindre qu’il ne s’enfuie ou
 ne commette de nouvelles infractions.
@@ -3116,6 +3113,7 @@ moins 20 heures par semaine.
 détenu continue son travail, sa formation ou son activité à
 l’extérieur de l’établissement de détention et passe ses heures de repos
 et de loisirs dans l’établissement.
+
 3 La semi-détention peut être exécutée dans la section spéciale d’un
 
 établissement de détention avant jugement, pour autant que l’accompagnement du condamné soit garanti.
@@ -3196,6 +3194,7 @@ un jour de peine privative de liberté de substitution en cas de contravention.
 d’exécution fixe un délai de deux ans au plus durant
 lequel le condamné est tenu d’accomplir le travail d’intérêt général.
 Lorsqu’il s’agit d’une amende, le délai est d’un an au plus.
+
 6 Si, malgré un avertissement, le condamné n’accomplit pas le travail
 
 d’intérêt général conformément aux conditions et charges fixées par
@@ -3293,6 +3292,7 @@ d’exécution des peines, mais dans un autre établissement approprié,
 est soumis aux règles de cet établissement à moins que l’autorité
 d’exécution n’en dispose autrement.
 Art. 81
+
 Travail
 
 1 Le détenu est astreint au travail. Ce travail doit correspondre, autant
@@ -3308,12 +3308,12 @@ continue
 
 Le détenu doit, autant que possible, pouvoir acquérir une formation et
 une formation continue correspondant à ses capacités.
-Art. 83
 
 Rémunération
 
 1 Le détenu reçoit pour son travail une rémunération en rapport avec
 
+Art. 83
 ses prestations et adaptée aux circonstances.
 2 Pendant l’exécution de la peine, le détenu ne peut disposer librement
 
@@ -3346,7 +3346,6 @@ contrôle des visites n’est pas autorisé si les intéressés n’en sont pas
 informés. Les mesures de procédure destinées à garantir la poursuite
 pénale sont réservées.
 3 Les ecclésiastiques, les médecins, les avocats, les notaires, les tuteurs
-
 ainsi que les personnes qui remplissent des tâches analogues peuvent
 être autorisés à communiquer librement avec les détenus dans les
 limites fixées par le règlement de l’établissement.
@@ -3365,7 +3364,6 @@ son comportement pendant l’exécution de la peine ne s’y oppose pas
 et qu’il n’y ait pas lieu de craindre qu’il ne s’enfuie ou ne commette
 d’autres infractions.
 6bis Aucun congé ou autre allégement dans l’exécution n’est accordé
-
 aux personnes internées à vie pendant l’exécution de la peine qui
 précède l’internement.101
 7 Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963
@@ -3463,7 +3461,6 @@ mise à l’épreuve
 
 commet un crime ou un délit, le juge qui connaît de la nouvelle infraction ordonne sa réintégration dans l’établissement.
 2 Si, malgré le crime ou le délit commis pendant le délai d’épreuve, il
-
 n’y a pas lieu de craindre que le condamné ne commette de nouvelles
 infractions, le juge renonce à la réintégration. Il peut adresser un avertissement au condamné et prolonger le délai d’épreuve de la moitié au
 plus de la durée fixée à l’origine par l’autorité compétente. Si la prolongation intervient après l’expiration du délai d’épreuve, elle court
@@ -3522,7 +3519,6 @@ mise en danger de tiers.
 Code pénal suisse
 
 2bis Les mesures prévues aux art. 59 à 61 et 64 peuvent être exécutées
-
 sous la forme du travail et du logement externes si l’on peut raisonnablement supposer qu’elles contribueront ainsi de manière décisive à
 atteindre le but poursuivi et qu’il n’y a pas lieu de craindre que la
 personne placée ne s’enfuie ou ne commette d’autres infractions.
@@ -3532,12 +3528,9 @@ L’art. 77a, al. 2 et 3, est applicable par analogie.103
 travailler pour autant que le traitement institutionnel ou les soins le
 requièrent ou le permettent. Dans ce cas, les art. 81 à 83 sont applicables par analogie.
 4 L’art. 84 est applicable par analogie aux relations de la personne
-
 concernée avec le monde extérieur, pour autant que les exigences du
 traitement institutionnel n’entraînent pas de restrictions complémentaires.
-4bis L’art. 75a est applicable par analogie au placement dans un éta-
-
-blissement ouvert et à l’octroi d’allégements dans l’exécution.104
+4bis L’art. 75a est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.104
 4ter Aucun congé ou autre allégement dans l’exécution n’est accordé
 
 durant l’internement à vie.105
@@ -3596,18 +3589,19 @@ cantons édictent des dispositions disciplinaires en matière
 d’exécution des peines et des mesures. Ces dispositions définissent les
 éléments constitutifs des infractions disciplinaires, la nature des sanctions et les critères de leur fixation ainsi que la procédure applicable.
 Art. 92
+
 Interruption de
 l’exécution
 
 L’exécution des peines et des mesures peut être interrompue pour un
 motif grave.
-Art. 92a108
 
 Droit à
 l’information
 
 1 Les victimes et les proches de la victime au sens de l’art. 1, al. 1 et 2,
 
+Art. 92a108
 de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)109 ainsi que
 les tiers, dans la mesure où ceux-ci ont un intérêt digne de protection,
 peuvent demander par écrit à l’autorité d’exécution qu’elle les informe:
@@ -3631,6 +3625,7 @@ condamné.
 
 peut refuser d’informer ou révoquer sa décision de le faire
 uniquement si un intérêt prépondérant du condamné le justifie.
+
 4 Si l’autorité d’exécution accepte la demande, elle rend son auteur
 
 attentif au caractère confidentiel des informations communiquées. Les
@@ -3663,9 +3658,9 @@ charge de la commission de nouvelles infractions, et favoriser leur
 intégration sociale. L’autorité chargée de l’assistance de probation
 apporte l’aide nécessaire directement ou en collaboration avec d’autres
 spécialistes.
-2 Les collaborateurs
 
-des services d’assistance de probation doivent
+2 Les collaborateurs des services d’assistance de probation doivent
+
 garder le secret sur leurs constatations. Ils ne peuvent communiquer à
 des tiers des renseignements sur la situation personnelle de la personne
 prise en charge qu’avec le consentement écrit de celle-ci ou de
@@ -3675,6 +3670,7 @@ l’autorité chargée de l’assistance de probation.
 autorités de l’administration pénale peuvent demander à
 l’autorité chargée de l’assistance de probation un rapport sur la personne prise en charge.
 Art. 94
+
 Règles de
 conduite
 
@@ -3682,13 +3678,13 @@ Les règles de conduite que le juge ou l’autorité d’exécution peuvent
 imposer au condamné pour la durée du délai d’épreuve portent en particulier sur son activité professionnelle, son lieu de séjour, la conduite
 de véhicules à moteur, la réparation du dommage ainsi que les soins
 médicaux et psychologiques.
-Art. 95
 
 Dispositions
 communes
 
 1 Avant de statuer sur l’assistance de probation ou les règles de con-
 
+Art. 95
 duite, le juge et l’autorité d’exécution peuvent demander un rapport à
 l’autorité chargée de l’assistance de probation, du contrôle des règles
 de conduite ou de l’exécution de l’interdiction d’exercer une activité,
@@ -4020,13 +4016,12 @@ contraventions, sous réserve des modifications résultant des articles
 suivants.
 Art. 105
 
-Restrictions dans
+Restrictions dans 1 Les dispositions sur le sursis et le sursis partiel (art. 42 et 43), sur
 l’application
-
-1 Les dispositions sur le sursis et le sursis partiel (art. 42 et 43), sur
 
 l’expulsion (art. 66a à 66d) et sur la responsabilité de l’entreprise
 (art. 102) ne s’appliquent pas en cas de contravention.122
+
 2 La tentative et la complicité ne sont punissables que dans les cas
 
 expressément prévus par la loi.
@@ -4065,7 +4060,6 @@ activité, l’interdiction de contact et l’interdiction géographique, en vig
 Code pénal suisse
 
 3 Le juge fixe l’amende et la peine privative de liberté de substitution
-
 en tenant compte de la situation de l’auteur afin que la peine corresponde à la faute commise.
 4 Le paiement ultérieur de l’amende entraîne une réduction propor-
 
@@ -4090,7 +4084,6 @@ Art. 110
 gistré, ses parents en ligne directe, ses frères et sœurs germains, consanguins ou utérins ainsi que ses parents, frères et sœurs et enfants
 adoptifs.126
 2 Les familiers d’une personne sont ceux qui font ménage commun
-
 avec elle.
 3 Par
 
@@ -4099,8 +4092,8 @@ d’une administration publique et de la justice ainsi que les personnes
 qui occupent une fonction publique à titre provisoire, ou qui sont
 employés à titre provisoire par une administration publique ou la
 justice ou encore qui exercent une fonction publique temporaire.
-3bis Lorsqu’une disposition fait référence à la notion de chose, elle
 
+3bis Lorsqu’une disposition fait référence à la notion de chose, elle
 s’applique également aux animaux.127
 4 Sont des titres tous les écrits destinés et propres à prouver un fait
 
@@ -4288,9 +4281,9 @@ demande écrite de la femme qui invoque qu’elle se trouve en situation
 de détresse, elle est pratiquée au cours des douze semaines suivant le
 début des dernières règles par un médecin habilité à exercer sa profession. Le médecin doit au préalable s’entretenir lui-même de manière
 approfondie avec la femme enceinte et la conseiller.
-3 Le
 
-consentement du représentant légal de la femme enceinte est
+3 Le consentement du représentant légal de la femme enceinte est
+
 requis si elle est incapable de discernement.
 4 Le canton désigne les cabinets et les établissements hospitaliers qui
 
@@ -4325,8 +4318,8 @@ commises par le
 médecin
 
 1 Sera puni d’une amende142 le médecin qui interrompt une grossesse
-
 en application de l’art. 119, al. 2, et omet avant l’intervention:
+
 a.
 
 d’exiger de la femme enceinte une requête écrite;
@@ -4445,7 +4438,7 @@ vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des
 infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004
 (RO 2004 1403; FF 2003 1750 1779).
-Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1 er juil. 2012
+Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2012 2575; FF 2010 5125 5151).
 
 311.0
@@ -4611,7 +4604,6 @@ la dignité humaine, sans présenter aucune valeur d’ordre culturel ou
 scientifique digne de protection, sera puni d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
 1bis Celui qui aura acquis, obtenu par voie électronique ou d’une autre
-
 manière ou possédé des objets ou des représentations visés à l’al. 1,
 dans la mesure où ils illustrent des actes de violence contre des êtres
 humains ou des animaux, sera puni d’une peine privative de liberté
@@ -4796,13 +4788,13 @@ Celui qui, sans droit, aura utilisé à son profit ou au profit d’un tiers des
 valeurs patrimoniales tombées en son pouvoir indépendamment de sa
 volonté sera, sur plainte, puni d’une peine privative de liberté de trois
 ans au plus ou d’une peine pécuniaire.
-Art. 142
 
 Soustraction
 d’énergie
 
 1 Celui qui, sans droit, aura soustrait de l’énergie à une installation ser-
 
+Art. 142
 vant à exploiter une force naturelle, notamment à une installation
 électrique, sera, sur plainte, puni d’une peine privative de liberté de
 trois ans au plus ou d’une peine pécuniaire.
@@ -4941,8 +4933,8 @@ liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 de liberté de dix ans au plus ou une peine pécuniaire de 90 joursamende au moins.
 3 L’utilisation frauduleuse d’un ordinateur au préjudice des proches ou
-
 des familiers ne sera poursuivie que sur plainte.
+
 Art. 148
 Abus de carteschèques et de
 cartes de crédit
@@ -5002,7 +4994,6 @@ aura accédé à une représentation, à une exposition ou à une manifestation 
 se sera servi d’un ordinateur ou d’un appareil automatique,
 sera, sur plainte, puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
-Art. 150bis 176
 
 Fabrication et
 mise sur le
@@ -5014,6 +5005,7 @@ services cryptés
 
 1 Celui qui aura fabriqué, importé, exporté, transporté, mis sur le mar-
 
+Art. 150bis 176
 ché ou installé des appareils dont les composants ou les programmes
 de traitement des données servent à décoder frauduleusement des programmes de télévision ou des services de télécommunication cryptés
 ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.177
@@ -5402,9 +5394,7 @@ Art. 171bis
 Révocation
 de la faillite
 
-1 Lorsque la faillite est révoquée (art. 195 LP183), l’autorité compé-
-
-tente pourra renoncer à une poursuite pénale, à un renvoi devant le
+1 Lorsque la faillite est révoquée (art. 195 LP183), l’autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le
 tribunal ou au prononcé d’une peine.
 2 Lorsqu’un concordat judiciaire a été conclu, l’al. 1 n’est applicable
 
@@ -5524,13 +5514,12 @@ commune
 
 A la diffamation et à la calomnie verbales sont assimilées la diffamation et la calomnie par l’écriture, l’image, le geste, ou par tout autre
 moyen.
-Art. 177
 
 Injure
 
-1 Celui qui,
+1 Celui qui, de toute autre manière, aura, par la parole, l’écriture,
 
-de toute autre manière, aura, par la parole, l’écriture,
+Art. 177
 l’image, le geste ou par des voies de fait, attaqué autrui dans son honneur sera, sur plainte, puni d’une peine pécuniaire de 90 jours-amende
 au plus.191
 2 Le juge pourra exempter le délinquant de toute peine si l’injurié a
@@ -5703,7 +5692,7 @@ Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). N
 teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
 (RO 2004 823; FF 2001 2502 5556)
 200 Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-201 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1 er mai 1969
+201 Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969
 (RO 1969 327; FF 1968 I 609).
 
 84
@@ -5801,13 +5790,13 @@ Celui qui, en usant de violence envers une personne ou en la menaçant
 d’un dommage sérieux, ou en l’entravant de quelque autre manière
 dans sa liberté d’action, l’aura obligée à faire, à ne pas faire ou à laisser faire un acte sera puni d’une peine privative de liberté de trois ans
 au plus ou d’une peine pécuniaire.
-Art. 181a208
 
 Mariage forcé,
 partenariat forcé
 
 1 Quiconque, en usant de violence envers une personne ou en la mena-
 
+Art. 181a208
 çant d’un dommage sérieux ou en l’entravant de quelque autre manière dans sa liberté d’action, l’oblige à conclure un mariage ou un
 partenariat enregistré est puni d’une peine privative de liberté de cinq
 ans au plus ou d’une peine pécuniaire.
@@ -5816,6 +5805,7 @@ ans au plus ou d’une peine pécuniaire.
 se trouve en Suisse et n’est pas extradé et commet
 l’infraction à l’étranger est punissable. L’art. 7, al. 4 et 5, est applicable.
 Art. 182209
+
 Traite d’êtres
 humains
 
@@ -5896,7 +5886,7 @@ Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er
 (RO 1982 1530; FF 1980 I 1216).
 211 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1530; FF 1980 I 1216).
-212 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1 er oct. 1982
+212 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1530; FF 1980 I 1216).
 213 Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
@@ -6069,7 +6059,6 @@ Celui qui, sachant qu’une personne est incapable de discernement ou
 de résistance, en aura profité pour commettre sur elle l’acte sexuel, un
 acte analogue ou un autre acte d’ordre sexuel, sera puni d’une peine
 privative de liberté de dix ans au plus ou d’une peine pécuniaire.
-Art. 192
 
 Actes d’ordre
 sexuel avec des
@@ -6080,6 +6069,7 @@ prévenues
 
 1 Celui qui, profitant d’un rapport de dépendance, aura déterminé une
 
+Art. 192
 personne hospitalisée, internée, détenue, arrêtée ou prévenue, à commettre ou à subir un acte d’ordre sexuel, sera puni d’une peine privative
 de liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Si la victime a contracté mariage ou conclu un partenariat enregistré
@@ -6219,7 +6209,6 @@ pour contenu des actes d’ordre sexuel effectifs avec des mineurs, la
 sanction est une peine privative de liberté de cinq ans au plus ou une
 peine pécuniaire.
 5 Quiconque consomme ou, pour sa propre consommation, fabrique,
-
 importe, prend en dépôt, acquiert, obtient par voie électronique ou
 d’une autre manière ou possède des objets ou représentations visés à
 l’al. 1, ayant comme contenu des actes d’ordre sexuel avec des animaux, des actes de violence entre adultes ou des actes d’ordre sexuel
@@ -6295,11 +6284,9 @@ Crimes ou délits contre la famille
 Art. 213232
 Inceste
 
-1 L’acte sexuel entre ascendants et
+1 L’acte sexuel entre ascendants et descendants, ou entre frères et
 
-descendants, ou entre frères et
 soeurs germains, consanguins ou utérins, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-
 231
 
 Ces disp. abrogées (à l’exception de l’art. 211) sont remplacées par les art. 195, 196, 197,
@@ -6394,6 +6381,7 @@ privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 le délinquant a agi par négligence, la peine pourra être une
 amende au lieu d’une peine privative de liberté ou d’une peine pécuniaire.240
+
 Art. 220241
 Enlèvement de
 mineur
@@ -7040,9 +7028,7 @@ Confiscation
 timbres officiels de valeur, les marques officielles, les mesures, poids,
 balances et autres instruments de mesure faux ou falsifiés, ainsi que
 les appareils servant à la falsification, seront confisqués et rendus inutilisables ou détruits.
-2 Les billets de banque, pièces de
-
-monnaie et timbres officiels de
+2 Les billets de banque, pièces de monnaie et timbres officiels de
 valeur qui auront été reproduits, imités ou fabriqués sans dessein de
 commettre un faux, mais qui créent un risque de confusion, seront
 également confisqués et rendus inutilisables ou détruits.
@@ -7190,9 +7176,7 @@ violence
 1 Celui qui aura provoqué publiquement à un crime sera puni d’une
 
 peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-1bis La
-
-provocation publique au génocide (art. 264) est punissable
+1bis La provocation publique au génocide (art. 264) est punissable
 même lorsqu’elle a lieu à l’étranger si tout ou partie du génocide
 devait être commis en Suisse. 261
 2 Celui qui aura provoqué publiquement à un délit impliquant la vio-
@@ -7245,7 +7229,7 @@ c.
 
 lésions corporelles graves (art. 122);
 
-cbis.263 mutilation d’organes génitaux féminins (art. 124);
+cbis.263mutilation d’organes génitaux féminins (art. 124);
 d.
 
 brigandage (art. 140);
@@ -7279,6 +7263,7 @@ crimes de guerre (art. 264c à 264h). 265
 
 qui, de son propre mouvement, aura renoncé à poursuivre
 jusqu’au bout son activité préparatoire, sera exempté de toute peine.
+
 3 Est également punissable celui qui commet les actes préparatoires à
 
 l’étranger lorsque les infractions doivent être commises en Suisse.
@@ -7628,7 +7613,6 @@ Les art. 264d à 264j sont applicables dans le contexte d’un conflit
 armé international, y compris en situation d’occupation, et, si la nature
 de l’infraction ne l’exclut pas, dans le contexte d’un conflit armé non
 international.
-Art. 264c
 
 2. Infractions
 graves aux
@@ -7637,6 +7621,7 @@ Genève
 
 1 Est puni d’une peine privative de liberté de cinq ans au moins qui-
 
+Art. 264c
 conque commet, dans le contexte d’un conflit armé international, une
 infraction grave aux conventions de Genève du 12 août 1949279, à
 savoir l’un des actes ci-après visant des personnes ou des biens protégés par une de ces conventions:
@@ -7702,25 +7687,19 @@ prononcer une peine privative de liberté à vie.
 
 peut prononcer une peine privative de liberté d’un an au moins.
 Art. 264d
-3. Autres crimes
-de guerre
+3. Autres crimes 1 Est puni d’une peine privative de liberté de trois ans au moins quide guerre
+conque, dans le contexte d’un conflit armé, dirige une attaque contre:
 a. Attaque contre
 des civils ou des
-biens de
+a. la population civile en tant que telle ou des civils qui ne partibiens de
 caractère civil
+cipent pas directement aux hostilités;
 
 280
 
 114
 
 RS 0.120
-
-1 Est puni d’une peine privative de liberté de trois ans au moins qui-
-
-conque, dans le contexte d’un conflit armé, dirige une attaque contre:
-a.
-
-la population civile en tant que telle ou des civils qui ne participent pas directement aux hostilités;
 
 b.
 
@@ -7752,6 +7731,7 @@ Code pénal suisse
 2 Dans
 
 les cas particulièrement graves d’attaques contre des personnes, le juge peut prononcer une peine privative de liberté à vie.
+
 3 Dans les cas de moindre gravité, le juge peut prononcer une peine
 
 privative de liberté d’un an au moins.
@@ -7988,13 +7968,13 @@ Le subordonné qui commet un des actes visés aux titres 12bis et 12ter
 sur ordre d’un supérieur ou en obéissant à des instructions le liant
 d’une manière similaire est punissable s’il a conscience, au moment
 des faits, du caractère punissable de son acte.
-Art. 264m
 
 Actes commis
 à l’étranger
 
 1 Quiconque commet à l’étranger un des actes visés aux titres 12bis et
 
+Art. 264m
 12ter ou à l’art. 264k est punissable s’il se trouve en Suisse et qu’il
 n’est pas extradé ni remis à un tribunal pénal international dont la
 compétence est reconnue par la Suisse.
@@ -8654,7 +8634,6 @@ l’autorité
 Celui qui ne se sera pas conformé à une décision à lui signifiée, sous
 la menace de la peine prévue au présent article, par une autorité ou un
 fonctionnaire compétents sera puni d’une amende.
-Art. 293
 
 Publication de
 débats officiels
@@ -8662,6 +8641,7 @@ secrets
 
 1 Celui qui aura livré à la publicité tout ou partie des actes, d’une
 
+Art. 293
 instruction ou des débats d’une autorité qui sont secrets en vertu de la
 loi ou d’une décision prise par l’autorité conformément à la loi, sera
 puni de l’amende.325
@@ -8888,7 +8868,6 @@ l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61,
 63 et 64335 sera puni d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
 1bis Encourra la même peine celui qui aura soustrait une personne à
-
 une poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine
 privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64
 prononcées à l’étranger pour un des crimes visés à l’art. 101.336
@@ -9014,9 +8993,9 @@ de la cause, après avoir été expressément invité par le juge à dire la
 vérité et rendu attentif aux suites pénales, une fausse déclaration constituant un moyen de preuve, sera puni d’une peine privative de liberté
 de trois ans au plus ou d’une peine pécuniaire.
 2 Si le déclarant a prêté serment ou s’il a promis solennellement de
-
 dire la vérité, la peine sera une peine privative de liberté de trois ans
 au plus ou une peine pécuniaire de 90 jours-amende au moins.350
+
 Art. 307
 Faux témoignage,
 faux rapport,
@@ -9030,9 +9009,9 @@ constat ou un rapport faux, ou fait une traduction fausse sera puni
 d’une peine privative de liberté de cinq ans au plus ou d’une peine
 pécuniaire.
 2 Si le déclarant a prêté serment ou s’il a promis solennellement de
-
 dire la vérité, la peine la peine sera une peine privative de liberté de
 six mois à cinq ans.351
+
 346
 347
 348
@@ -9433,7 +9412,7 @@ pour chaque partie du journal ou du périodique.
 
 Introduit par le ch. 2 de l’annexe à la LF du 30 avr. 1997 sur les télécommunications, en
 vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
-375 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1 er avr. 1998
+375 Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998
 (RO 1998 852; FF 1996 IV 533).
 376 Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en
 vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
@@ -9603,6 +9582,7 @@ relation avec son activité professionnelle ou commerciale et qui est
 contraire à ses devoirs ou dépend de son pouvoir d’appréciation est
 puni d’une peine privative de liberté de trois ans au plus ou d’une
 peine pécuniaire.
+
 2 Dans les cas de peu de gravité, l’infraction n’est poursuivie que sur
 
 plainte.
@@ -9773,7 +9753,7 @@ Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (Bail �
 à ferme), en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369 in fine, disp.
 fin. tit. VIII et VIIIbis).
 400 RS 220
-401 Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1 er janv. 2007
+401 Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007
 (RO 2006 3459; FF 1999 1787).
 
 144
@@ -9787,7 +9767,6 @@ Art. 326bis 402
 l’art. 325bis
 
 1 Si l’une des infractions prévues à l’art. 325bis est commise dans la
-
 gestion d’une personne morale, d’une société en nom collectif, d’une
 société en commandite ou d’une entreprise individuelle, ou de quelque
 autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.
@@ -10029,12 +10008,12 @@ abrogées
 Lorsqu’une prescription du droit fédéral renvoie à une disposition
 modifiée ou abrogée par le présent code, le renvoi s’applique à la
 disposition du présent code qui règle la matière.
-Art. 335
 
 Lois cantonales
 
 1 Les cantons conservent le pouvoir de légiférer sur les contraventions
 
+Art. 335
 de police qui ne sont pas l’objet de la législation fédérale.
 2 Ils peuvent édicter des sanctions pour les infractions au droit admi-
 
@@ -10502,7 +10481,6 @@ Nouvelle teneur selon le ch. II 8 de l’annexe 1 au CPP du 5 oct. 2007, en vigu
 Code pénal suisse
 
 2 La loi fédérale du 19 juin 1992 sur la protection des données434 régit
-
 les échanges d’informations opérés en vue de rechercher des personnes disparues et d’identifier des inconnus de même que ceux qui sont
 effectués à des fins administratives.
 3 L’Office
@@ -10512,13 +10490,13 @@ directement aux bureaux centraux nationaux d’autres pays si l’Etat
 destinataire est soumis aux prescriptions d’INTERPOL en matière de
 protection des données.
 Art. 353
+
 d. Aides
 financières et
 indemnités435
 
 La Confédération peut accorder à INTERPOL des aides financières et
 des indemnités.
-Art. 354
 
 3. Collaboration
 à des fins
@@ -10527,6 +10505,7 @@ de personnes436
 
 1 Le département compétent enregistre et répertorie les données signa-
 
+Art. 354
 létiques relevées et transmises par des autorités cantonales, fédérales
 ou étrangères dans le cadre de poursuites pénales ou dans l’accomplissement d’autres tâches légales. Afin d’identifier une personne
 recherchée ou inconnue, il compare ces données entre elles.
@@ -10737,6 +10716,7 @@ SIRENE
 
 fédéral de la police gère un service centralisé (bureau
 SIRENE455) responsable du N-SIS.
+
 2 Le bureau SIRENE est l’autorité de contact, de coordination et de
 
 consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des
@@ -11023,9 +11003,7 @@ d.
 une interdiction d’exercer une activité, une interdiction de
 contact ou une interdiction géographique (art. 16a DPMin).483
 
-3bis Les jugements concernant les mineurs ayant commis une contra-
-
-vention sont inscrits dans le casier judiciaire lorsqu’une interdiction
+3bis Les jugements concernant les mineurs ayant commis une contravention sont inscrits dans le casier judiciaire lorsqu’une interdiction
 d’exercer une activité, une interdiction de contact ou une interdiction
 géographique (art. 16a DPMin) a été prononcée.484
 4 Sont également mentionnées dans le casier judiciaire les personnes
@@ -11177,9 +11155,9 @@ vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Code pénal suisse
 
 2bis Les données personnelles relatives aux jugements visés à l’art.
-
 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités
 suivantes:
+
 a.
 
 le Groupement Défense500, pour les décisions de nonrecrutement ou d’admission au recrutement, les décisions
@@ -11213,7 +11191,6 @@ que la personne concernée est sous le coup de cette dernière. Si les
 délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux
 qui s’appliquent à la consultation.504
 2quater Afin de permettre au Groupement Défense d’accomplir les
-
 tâches visées à l’art. 365, al. 2, let. n à q, le service fédéral responsable
 du casier judiciaire lui communique régulièrement les données ciaprès, nouvellement enregistrées dans VOSTRA, relatives aux cons-
 
@@ -11264,11 +11241,9 @@ l’armée constate que la personne concernée est un conscrit ou un
 militaire, le service chargé du casier judiciaire transmet les données
 relatives aux peines prononcées.507
 2sexies La communication et le constat visés à l’al. 2quinquies peuvent
-
 être effectués par une interface entre le Système d’information sur le
 personnel de l’armée (SIPA) et le casier judiciaire.508
 2septies L’Office fédéral du sport peut consulter, sur demande écrite, les
-
 données personnelles relatives à des condamnations afin d’examiner la
 réputation d’une personne avant de lui attribuer ou de lui retirer un
 certificat de cadre «Jeunesse et sport».509
@@ -11439,9 +11414,7 @@ sens de l’art. 15, al. 2, DPMin;
 
 c.518 après sept ans en cas de placement en établissement ouvert ou
 chez des particuliers en vertu de l’art. 15, al. 1, DPMin. 519
-4bis Les jugements qui prononcent exclusivement un traitement ambu-
-
-latoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les
+4bis Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les
 jugements qui prononcent un traitement ambulatoire au sens de
 l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne
 s’appliquent pas au calcul du délai. 520
@@ -11483,17 +11456,14 @@ RS 321.0
 Code pénal suisse
 
 4quater Les jugements qui prononcent exclusivement une interdiction au
-
 sens des art. 67, al. 2 à 4, ou 67b du présent code ou des art. 50, al. 2 à
 4, ou 50b CPM sont éliminés d’office après dix ans.523
 4quinquies Les jugements qui prononcent exclusivement une interdiction
 
 au sens de l’art. 16a DPMin sont éliminés d’office après sept ans.524
 5 Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la
-
 peine.
 5bis Le jugement dans lequel une expulsion est prononcée reste inscrit
-
 au casier judiciaire jusqu’au décès de la personne concernée. Si cette
 personne ne séjourne pas en Suisse, le jugement est éliminé du casier
 judiciaire au plus tard 100 ans après sa naissance. Si elle acquiert la
@@ -11560,13 +11530,13 @@ al. 2 à 4, ou 67b du présent code, des art. 50, al. 2 à 4, ou 50b CPM529
 ou de l’art. 16a DPMin530 sont éliminés d’office dix ans après la fin de
 l’interdiction.531 Si les délais visés à l’art. 369 sont plus longs, ils sont
 appliqués.
-Art. 370
 
 Droit de
 consultation
 
 1 Toute personne a le droit de consulter dans son intégralité l’inscrip-
 
+Art. 370
 tion qui la concerne.
 2 Aucune copie ne peut être délivrée.
 
@@ -11632,7 +11602,6 @@ Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l�
 Code pénal suisse
 
 3bis Un jugement qui prononce une peine avec sursis ou sursis partiel
-
 n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné
 a subi la mise à l’épreuve avec succès.537
 4 Le jugement dans lequel est prononcée soit une mesure accompa-
@@ -11642,7 +11611,6 @@ l’extrait du casier judiciaire lorsque la moitié de la durée déterminante
 pour l’élimination de l’inscription en vertu de l’art. 369, al. 1 à 5 et 6,
 est écoulée.538
 4bis Le jugement dans lequel une expulsion est prononcée figure sur
-
 l’extrait du casier judiciaire pendant toute la durée de validité de
 l’expulsion. Si les délais visés aux al. 3 ou 4 sont plus longs, ce sont
 eux qui déterminent la durée pendant laquelle le jugement figure sur
@@ -11652,10 +11620,18 @@ l’extrait du casier judiciaire.539
 reste mentionné sur l’extrait du casier judiciaire si cet extrait contient
 un autre jugement pour lequel le délai appliqué n’est pas encore expiré.540
 Art. 371a541
+1 Peut demander un extrait spécial de son casier judiciaire:
 Extrait spécial
 du casier
 judiciaire destiné
+a. quiconque postule:
 à des particuliers
+
+1.
+
+2.
+
+b.
 
 537
 538
@@ -11670,24 +11646,17 @@ judiciaire destiné
 
 170
 
-1 Peut demander un extrait spécial de son casier judiciaire:
-
-a.
-
-quiconque postule:
-1. à une activité professionnelle ou non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables,
+à une activité professionnelle ou non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables,
 ou
-2. à une activité professionnelle ou non professionnelle organisée relevant du domaine de la santé qui implique des
+à une activité professionnelle ou non professionnelle organisée relevant du domaine de la santé qui implique des
 contacts directs avec des patients;
-
-b.
 
 quiconque exerce une activité au sens de la let. a.542
 
 Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et
 casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
 Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al.
-3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1 er oct. 2016
+3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016
 (RO 2016 2329; FF 2013 5373).
 Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6,
 Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016
@@ -11780,6 +11749,7 @@ Code pénal suisse
 assimilées aux jugements les décisions rendues en matière
 pénale par l’autorité de police ou par toute autre autorité compétente,
 ainsi que les ordonnances des autorités de mise en accusation.
+
 3 Les cantons garantissent l’exécution uniforme des sanctions.547
 
 Art. 373
@@ -11816,6 +11786,7 @@ d’intérêt général
 
 compétente détermine la nature et la forme du travail
 d’intérêt général à exécuter.
+
 3 Lors de l’accomplissement d’un travail d’intérêt général, le nombre
 
 maximum d’heures de travail fixé par la loi peut être dépassé. Les dispositions sur la sécurité du travail et sur la protection de la santé sont
@@ -11912,6 +11883,7 @@ cantons peuvent confier à des établissements gérés par des
 exploitants privés l’exécution des peines sous forme de semi-détention
 ou de travail externe ainsi que celle des mesures visées aux art. 59 à
 61 et 63.
+
 2 Ces établissements sont placés sous la surveillance des cantons.
 
 173
@@ -11956,9 +11928,8 @@ autorité décide de lever l’internement à vie ordonné
 contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des
 crimes visés à l’art. 64, al. 1bis, la collectivité publique dont relève
 l’autorité répond du dommage qui en résulte.
-2 Les dispositions du
 
-code des obligations553 sur les actes illicites
+2 Les dispositions du code des obligations553 sur les actes illicites
 s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
 3 L’action récursoire contre les membres de l’autorité est régie par le
 
@@ -12059,6 +12030,7 @@ préventives
 Confédération peut prendre des mesures d’information et
 d’éducation ou d’autres mesures visant à éviter les infractions et à
 prévenir la délinquance.
+
 2 Elle peut soutenir des projets visant le but mentionné à l’al. 1.
 3 Elle peut s’engager auprès d’organisations qui mettent en œuvre des
 
@@ -12202,6 +12174,7 @@ infraction qui ne pouvait être punie que sur plainte selon l’ancien
 droit, l’infraction commise avant l’entrée en vigueur du droit nouveau
 n’est punie que sur plainte.
 Art. 391
+
 4. Dispositions
 d’application
 cantonales
@@ -12282,6 +12255,7 @@ l’internement se poursuit conformément au nouveau droit.
 dispositions du nouveau droit relatives au casier judiciaire
 (art. 365 à 371) s’appliquent également aux jugements prononcés en
 vertu de l’ancien droit.
+
 2 Dans un délai de six mois à compter de l’entrée en vigueur du nou-
 
 veau droit, l’autorité compétente élimine d’office les inscriptions
@@ -12976,7 +12950,6 @@ d’un appareil de prise de vues
 Art. 179quater
 Enregistrements non punissables
 Art. 179quinquies
-
 Mise en circulation et réclame en faveur d’appareils d’écoute,
 de prise de son et de prise de vues
 Art. 179sexies
@@ -13589,8 +13562,7 @@ d. Aides financières et indemnités
 5. Collaboration avec Europol
 a. Echange de données
 b. Extension du mandat
-bis
-5 . Coopération dans le cadre des accords d’association à
+5bis. Coopération dans le cadre des accords d’association à
 Schengen.
 Droit applicable.
 5ter. …

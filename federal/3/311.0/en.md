@@ -4,8 +4,8 @@ sr: "311.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20190101-en-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20190301/en/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20190301-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Swiss Criminal Code
-of 21 December 1937 (Status as of 1 January 2019)
+of 21 December 1937 (Status as of 1 March 2019)
 
 The Federal Assembly the Swiss Confederation,
 based on Article 123 paragraphs 1 and 3 of the Federal Constitution1,2
@@ -175,9 +175,7 @@ imposed in Switzerland.
 Art. 6
 Offences
 committed
-abroad
-prosecuted in
-terms of an
+abroad prosecuted in terms of an
 international
 obligation
 
@@ -3325,7 +3323,7 @@ Book One: General Provisions
 2 Contact may be monitored and for the preservation of order and
 
 security in the penal institution it may be restricted or prohibited. The
-supervision of visits is not permitted without the knowledge of those
+monitoring of visits is not permitted without the knowledge of those
 concerned. The foregoing does not apply to procedural measures in
 order to secure evidence for the purposes of a prosecution.
 3 Clerics, doctors, attorneys, notaries and guardians as well as persons
@@ -5452,8 +5450,7 @@ are entitled to apply for prosecution.
 the deceased person has been dead or the missing person missing for
 more than 30 years.
 Art. 176
-General
-provision
+General provision
 
 Verbal defamation, whether wilful or not, is regarded as the equivalent
 of defamatory statements made in writing, in pictures, by gestures or
@@ -5660,13 +5657,13 @@ acts
 
 1 Any person who, in the exercise of express statutory powers, orders
 
-or carries out the surveillance of postal or telecommunications traffic
-of another or makes use of technical surveillance devices (Art. 179bis
-ff.) does not commit an offence provided that the consent of the appropriate court is obtained without delay.
-2 The requirements for the surveillance of postal or telecommunica-
+or carries out the surveillance of the post or telecommunications of
+another or makes use of technical surveillance devices (Art. 179bis ff.)
+does not commit an offence provided that the approval of the appropriate court is obtained without delay.
+2 The requirements for the surveillance of post or telecommunications
 
-tions traffic and the procedure therefor is governed by the Federal Act
-of 6 October 2000203 on the Surveillance of Postal and Telecommunications Traffic.
+and the procedure therefor is governed by the Federal Act of 6 October
+2000203 on the Surveillance of Post and Telecommunications.
 Art. 179novies 204
 Obtaining
 personal data
@@ -5686,6 +5683,7 @@ behaviour
 
 ing a serious threat is liable on complaint to a custodial sentence not
 exceeding three years or to a monetary penalty.
+2 The offender is prosecuted ex officio if he:
 
 200
 201
@@ -5707,8 +5705,6 @@ Annex No 2 of the Telecommunications Act of 30 April 1997, in force since 1 Jan.
 311.0
 
 Swiss Criminal Code
-
-2 The offender is prosecuted ex officio if he:
 
 a.
 
@@ -5750,35 +5746,42 @@ Art. 182208
 Trafficking in
 human beings
 
-205
-
 1 Any person who as a supplier, intermediary or customer engages in
 
 the trafficking of a human being for the purpose of sexual exploitation,
 exploitation of his or her labour or for the purpose of removing an
 organ is liable to a custodial sentence or to a monetary penalty. The
 soliciting of a person for these purposes is equivalent to trafficking.
+2 If the victim is a minor209 or if the offender acts for commercial gain,
+the penalty is a custodial sentence of not less than one year.
+
+205
+206
+
+207
+208
+
+209
+
+86
 
 Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since
 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-206 Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
+Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
 Registered Partnerships), in force since 1 April 2004
 (AS 2004 1403 1407; BBl 2003 1909 1937).
-207 Inserted by No I 6 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+Inserted by No I 6 of the FA of 15 June 2012 on Measures against Forced Marriages, in
 force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-208 Amended by Art. 2 No 1 of the Federal Decree of 24 March 2006 on the Approval and
+Amended by Art. 2 No 1 of the Federal Decree of 24 March 2006 on the Approval and
 Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights
 of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force
 since 1 Dec. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-
-86
+AS 2012 7501
 
 Book Two: Specific Provisions
 
 311.0
 
-2 If the victim is a minor209 or if the offender acts for commercial gain,
-the penalty is a custodial sentence of not less than one year.
 3 In every case, a monetary penalty must also be imposed.
 4 Any person who commits the act abroad is also guilty of an offence.
 
@@ -5817,11 +5820,13 @@ is liable to a custodial sentence of not less than one year .
 2. The penalty is a custodial sentence of not less than three years if the
 offender threatens to kill or seriously injure the victim or to treat the
 victim with cruelty.
+3. In particularly serious cases, and in particular if the act involves
+several victims, the offender is liable to a custodial sentence of life.
+4.213 If the offender abandons the coercion and releases the victim, a
+reduced penalty may be imposed (Art. 48a).
 
-209
 210
 
-AS 2012 7501
 Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530
 1534; BBl 1980 I 1241).
 211 Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530
@@ -5835,10 +5840,6 @@ Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 15
 
 Swiss Criminal Code
 
-3. In particularly serious cases, and in particular if the act involves
-several victims, the offender is liable to a custodial sentence of life.
-4.213 If the offender abandons the coercion and releases the victim, a
-reduced penalty may be imposed (Art. 48a).
 5. Any person who commits the offence abroad is also liable to the
 foregoing penalties provided he is arrested in Switzerland and not
 extradited. Article 7 paragraphs 4 and 5 apply.214
@@ -5865,28 +5866,12 @@ extradited. Article 7 paragraphs 4 and 5 apply.
 Art. 186
 Unlawful entry
 
-213
-
 Any person who, against the will of the lawful occupants enters a
 building, an apartment, a self-contained room within a building, an
 enclosed area, courtyard or garden forming a direct part of a building,
 or a clearly demarcated workplace or, despite requests from the lawful
 occupants to leave, remains in such a location, is liable on complaint to
 a custodial sentence not exceeding three years or to a monetary penalty.
-
-Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459
-3535; BBl 1999 1979).
-214 Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007
-(AS 2006 3459 3535; BBl 1999 1979).
-215 Inserted by Annex 2 No 1 of the Federal Decree of 18 Dec. 2015 on the Approval and
-Implementation of the International Convention for the Protection of All Persons from
-Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
-
-88
-
-Book Two: Specific Provisions
-
-311.0
 
 Title Five:216
 Offences against Sexual Integrity
@@ -5896,10 +5881,28 @@ the development
 of minors
 Sexual acts with
 children
+213
 
 1. Any person who engages in a sexual act with a child under 16 years
 of age, or,
 incites a child to commit such an activity, or
+
+Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459
+3535; BBl 1999 1979).
+214 Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007
+(AS 2006 3459 3535; BBl 1999 1979).
+215 Inserted by Annex 2 No 1 of the Federal Decree of 18 Dec. 2015 on the Approval and
+Implementation of the International Convention for the Protection of All Persons from
+Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
+216 Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670
+1678; BBl 1985 II 1009).
+
+88
+
+Book Two: Specific Provisions
+
+311.0
+
 involves a child in a sexual act,
 is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 2. No penalty may be imposed if the difference in age between the
@@ -5916,7 +5919,6 @@ three years or a monetary penalty.
 5. …218
 6. …219
 Art. 188
-
 Sexual acts with
 dependent
 persons
@@ -5927,12 +5929,13 @@ due to a relationship arising from the minor's education, care or employment or 
 any person who encourages such a minor to commit a sexual act by
 exploiting such a relationship,
 is liable to a custodial sentence not exceeding three years or to a monetary penalty.
+2.220 If the minor is the spouse or registered partner of the offender,
+the responsible authority may dispense with prosecution, referral to the
+court or the imposition of a penalty.
 
-216
+217
 
-Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670
-1678; BBl 1985 II 1009).
-217 Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
+Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
 Prohibition and Exclusion Orders, in force since 1 Jan. 2015
 (AS 2014 2055;
 BBl 2012 8819).
@@ -5942,6 +5945,8 @@ BBl 2012 8819).
 Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general
 and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002
 (AS 2002 2993; BBl 2000 2943).
+220 Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 89
 
@@ -5949,9 +5954,6 @@ and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002
 
 Swiss Criminal Code
 
-2.220 If the minor is the spouse or registered partner of the offender,
-the responsible authority may dispense with prosecution, referral to the
-court or the imposition of a penalty.
 Art. 189
 2. Offences
 against sexual
@@ -5970,9 +5972,9 @@ exceeding ten years or to a monetary penalty.
 an offensive weapon or any other dangerous object, the penalty is a
 custodial sentence of not less than three years.222
 Art. 190
-1 Any person who forces a person of the female sex by threats or
-
 Rape
+
+1 Any person who forces a person of the female sex by threats or
 
 violence, psychological pressure or by being made incapable of resistance to submit to sexual intercourse is liable to a custodial sentence
 of from one to ten years.
@@ -5986,16 +5988,7 @@ Sexual acts with
 persons incapable of judgement
 or resistance
 
-220
 221
-
-222
-
-223
-
-224
-
-90
 
 Any person who, in the knowledge that another person is incapable of
 judgement or resistance, has sexual intercourse with, or commits an act
@@ -6003,20 +5996,20 @@ similar to sexual intercourse or any other sexual act on that person is
 liable to a custodial sentence not exceeding ten years or to a monetary
 penalty.
 
-Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Repealed by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
 Registered Partnerships), with effect from 1 April 2004
 (AS 2004 1403 1407; BBl 2003 1909 1937).
-Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
+222 Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
 Registered Partnerships), in force since 1 April 2004
 (AS 2004 1403 1407; BBl 2003 1909 1937).
-Repealed by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
+223 Repealed by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
 Registered Partnerships), with effect from 1 April 2004
 (AS 2004 1403 1407; BBl 2003 1909 1937).
-Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
+224 Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or
 Registered Partnerships), in force since 1 April 2004
 (AS 2004 1403 1407; BBl 2003 1909 1937).
+
+90
 
 Book Two: Specific Provisions
 
@@ -6864,9 +6857,9 @@ Forgery of
 official marks
 
 Any person who forges or falsifies an official mark which the authorities affix to an object to confirm the result of an inspection or the
-granting of authorisation such as hallmarks, or marks stamped on
-goods by meat inspectors or customs officials, with the intention of
-passing the mark off as genuine,
+granting of approval such as hallmarks, or marks stamped on goods by
+meat inspectors or customs officials, with the intention of passing the
+mark off as genuine,
 any person who passes off such forged or falsified marks as genuine or
 non-falsified,
 is liable to a custodial sentence not exceeding three years or to a monetary penalty.
@@ -8980,7 +8973,7 @@ Exempted acts
 
 1 Any person who, as part of a covert investigation, produces, amends
 
-or uses documents with the authority of a court in order to construct or
+or uses documents with the approval of a court in order to construct or
 maintain his cover story or produces, amends or uses documents with
 the authorisation of the Federal Intelligence Service (FIS) under Article 17 of the Intelligence Service Act of 25 September 2015363 (IntelSA) or the authorisation of the Head of the Federal Department of
 358
@@ -9804,22 +9797,10 @@ Art. 339-348412
 
 Title Four: Administrative Assistance on Police Matters413
 Art. 349414
-1. …
-
-Art. 350
-1 The Federal Office of Police carries out the duties of a National
-2. Cooperation
-with INTERPOL
-Central Bureau in terms of the Constitution and General Regulations
-a. Jurisdiction415
-
-of the International Criminal Police Organization (INTERPOL).
-
-2 It is responsible for coordinating the exchange of information be-
-
-tween the federal and cantonal prosecution services on the one hand
-and the National Central Bureaus of other states and the General
-Secretariat of INTERPOL on the other.
+Art. 349a415
+1. Protection of
+personal data.
+a. Legal basis
 
 411
 412
@@ -9827,7 +9808,22 @@ Secretariat of INTERPOL on the other.
 414
 415
 
+416
+
 148
+
+The competent federal authorities may only disclose personal data if
+there is a legal basis for doing so under Article 7 of the Schengen Data
+Protection Act of 28 September 2018416 (SADP) or if:
+a.
+
+disclosure of personal data is required to protect the life or
+physical integrity of the person concerned or of a third party;
+
+b.
+
+the person concerned has made their personal data general accessible and has not expressly prohibited the disclosure of the
+data.
 
 Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect
 from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
@@ -9837,15 +9833,331 @@ Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in for
 since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information
 System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+SR 235.3
 
 Book Three: Introduction and Application of the Code
 
 311.0
 
+Art. 349b417
+b. Equal
+treatment
+
+1 For the disclosure of personal data to the competent authorities of
+
+states linked to Switzerland by one of the Schengen association
+agreements (Schengen States), no stricter data protection rules may
+apply than for the disclosure of personal data to Swiss criminal authorities.
+2 Special laws providing for stricter data protection rules for the dis-
+
+closure of personal data to the competent foreign authorities do not
+apply to disclosure to the competent authorities of the Schengen
+States.
+Art. 349c418
+1 Personal data may not be disclosed to the competent authority of a
+c. Disclosure of
+personal data to
+a third country or state which is not linked to Switzerland by one of the Schengen assoan international
+ciation agreements (third country), or to an international body if this
+body
+
+would seriously endanger the privacy of the data subjects, in particular
+due to a lack of adequate protection.
+
+2 Adequate protection shall be ensured by:
+
+a.
+
+the legislation of the third country, if the European Union has
+so provided in a in a resolution;
+
+b.
+
+an international treaty;
+
+c.
+
+specific guarantees.
+
+3 If the disclosing authority is a federal authority, it shall inform the
+
+Federal Data Protection and Information Commissioner (Commissioner) of the categories of disclosures of personal data made on the basis
+of specific guarantees pursuant to paragraph 2 letter c. Every disclosure is documented.
+4 By way of derogation from paragraph 1, personal data may be dis-
+
+closed to the competent authority of a third country or an international
+body if disclosure is necessary in a particular case:
+a.
+
+to protect the life or the physical integrity of the data subject or
+of a third party;
+
+417
+
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+418 Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+
+149
+
+311.0
+
+Swiss Criminal Code
+
+b.
+
+to prevent imminent serious danger threatening the public security of a Schengen or a third country;
+
+c.
+
+to prevent, detect or prosecute a criminal offence, provided
+that disclosure does not conflict with the overriding legitimate
+interests of the data subject;
+
+d.
+
+to exercise or enforce legal claims against an authority responsible for the prevention, detection or prosecution of a criminal
+offence, provided that disclosure does not conflict with the
+overriding legitimate interests of the data subject.
+
+5 If the disclosing authority is a federal authority, it shall inform the
+
+Commissioner of the disclosures pursuant to paragraph 4.
+Art. 349d419
+d. Disclosure of 1 Personal data transmitted or made available by a Schengen State may
+personal data by
+a Schengen State be disclosed to the competent authority of a third country or an interto a third country national body, only if:
+or an international body
+a. the disclosure is necessary to prevent, detect or prosecute a
+
+criminal offence;
+b.
+
+the Schengen State which transmitted or made available the
+personal data has given its prior consent to the disclosure; and
+
+c.
+
+the requirements under Article 349c are fulfilled.
+
+2 By way of derogation from paragraph 1 letter b, personal data may
+
+be disclosed in a particular case, if:
+a.
+
+the prior consent of the Schengen State not cannot be obtained
+in time; and
+
+b.
+
+disclosure is essential to prevent an imminent serious threat to
+the public security of a Schengen State or a third country or for
+safeguarding the essential interests of a Schengen State.
+
+3 The Schengen State shall be informed immediately of the disclosure
+
+referred to in paragraph 2.
+
+419
+
+150
+
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
+Art. 349e420
+e. Disclosure of
+personal data to
+a recipient
+established in a
+third country
+
+1 Where it is not possible, in particular in cases of emergency, to
+
+disclose personal data to the competent authority of a third country
+through the normal channels of police cooperation, the competent
+authority may exceptionally disclose them to a recipient established in
+that country, provided the following requirements are fulfilled:
+a.
+
+The disclosure is essential to fulfil a statutory task of the authority disclosing the data.
+
+b.
+
+No overriding interests of the data subject worthy of protection
+stand in the way of disclosure.
+
+2 The competent authority shall inform the recipient of the personal
+
+data at the time of disclosure that he may use the data only for the
+purposes specified by the authority.
+3 It shall inform the competent authority of the third country without
+
+delay of any disclosure of personal data, provided it considers this
+appropriate.
+4 If the responsible authority is a federal authority, it shall inform the
+Commissioner without delay of any disclosure pursuant to paragraph 1.
+5 It
+
+shall document each disclosure of personal data. The Federal
+Council shall regulate the details.
+Art. 349f421
+
+f. Accuracy of
+personal data
+
+1 The competent authority shall correct incorrect personal data without
+
+delay.
+2 It shall notify the authority which transmitted the data, made them
+
+available or disclosed them of the correction without delay.
+3 It shall inform the recipient whether the data it has disclosed are up-
+
+to-date and reliable.
+4 It shall also provide the recipient with any further information that
+
+can be used to distinguish:
+a.
+
+the different categories of data subjects;
+
+b.
+
+personal data based on facts and on personal assessments.
+
+420
+
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+421 Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+
+151
+
+311.0
+
+Swiss Criminal Code
+
+5 The obligation to inform the recipient ceases to apply if the infor-
+
+mation referred to in paragraphs 3 and 4 is clear from the personal data
+itself or from the circumstances.
+Art. 349g422
+g. Verification of 1 The data subject may request the Commissioner to check whether
+the legality of
+any data relating to the data subject is being processed lawfully if:
+the data processing
+
+a.
+
+the data subject’s right to information about the exchange of
+data about them is restricted or deferred (Art. 18a and 18b of
+the Federal Act of 19 June 1992423 on Data Protection);
+
+b.
+
+his or her right to information is denied, restricted or deferred
+(Art. 17 and 18 SADP424); or
+
+c.
+
+his or her right to request the rectification, destruction or deletion of data relating to him or her is partially or completely denied (Art. 19 para. 2 let. a SADP).
+
+2 Only a federal authority under the supervision of the Commissioner
+
+may be examined.
+3 The Commissioner shall complete the verification; he shall notify the
+
+data subject that either no data relating to him or her has been unlawfully processed, or that he has opened an investigation pursuant to
+Article 22 SADP in the case of errors in the processing of personal
+data.
+4 If the Commissioner finds errors in the processing of the data, he
+
+shall order the competent federal authority to correct them.
+5 The notification referred to in paragraph 3 shall always be worded in
+
+the same way and is not substantiated. It may not be contested.
+Art. 349h425
+h. Investigation
+
+1 If a data subject credibly demonstrates that an exchange of personal
+
+data concerning him or her could violate the provisions on the protec-
+
+422
+
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+423 SR 235.1
+424 SR 235.3
+425 Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+
+152
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
+tion of personal data, he or she may request the Commissioner to open
+an investigation pursuant to Article 22 SADP426.
+2 An investigation may only be opened against a federal authority that
+
+is under the supervision of the Commissioner.
+3 The parties are the data subject and the federal authority against
+
+which the investigation has been opened.
+4 Articles 23 and 24 SADP also apply.
+
+Art. 350
+1 The Federal Office of Police carries out the duties of a National
+2. Cooperation
+with INTERPOL
+Central Bureau in terms of the Constitution and General Regulations
+427
+a. Jurisdiction
+
+of the International Criminal Police Organization (INTERPOL).
+
+2 It is responsible for coordinating the exchange of information be-
+
+tween the federal and cantonal prosecution services on the one hand
+and the National Central Bureaus of other states and the General
+Secretariat of INTERPOL on the other.
 Art. 351
-b. Tasks416
+b. Tasks428
 
 1 The
 
@@ -9865,12 +10177,32 @@ Office of Police may receive and provide information from and to
 private individuals if this is in the interests of the persons concerned
 and their consent has been given or may be assumed in the circumstances.
 Art. 352
-c. Data protection417
+c. Data protection429
 
 1 The exchange of police information is governed by the principles of
 
-the Mutual Assistance Act of 20 March 1981418 as well as the Constitution and General Regulations of INTERPOL declared to be applicable by the Federal Council.
-2 The Federal Act of 19 June 1992419 on Data Protection applies to the
+the Mutual Assistance Act of 20 March 1981430 as well as the Consti-
+
+426
+427
+
+SR 235.3
+Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+428 Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+429 Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+430 SR 351.1
+
+153
+
+311.0
+
+Swiss Criminal Code
+
+tution and General Regulations of INTERPOL declared to be applicable by the Federal Council.
+2 The Federal Act of 19 June 1992431 on Data Protection applies to the
 
 exchange of information in connection with searches for missing
 persons and the identification of unknown persons and for administrative purposes.
@@ -9881,37 +10213,16 @@ INTERPOL data protection regulations.
 Art. 353
 d. Financial aid
 and other
-payments420
-
-416
-417
-418
-419
-420
+payments432
 
 The Confederation may provide financial aid and make payments to
 INTERPOL.
-
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 351.1
-SR 235.1
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-149
-
-311.0
-
-Swiss Criminal Code
-
 Art. 354
+
 3. Cooperation in 1 The responsible department registers and stores criminal records data
 connection with
 the identification recorded and transmitted to the department by cantonal, federal and
-of persons421
+of persons433
 foreign authorities in connection with criminal proceedings or in
 
 fulfilment of other statutory duties. This data may be used for comparison purposes to identify a wanted or unknown person.
@@ -9938,11 +10249,34 @@ the police authorities in the cantons.
 
 3 Personal data that relates to criminal records data in accordance with
 
-paragraph 1 is processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008422
+paragraph 1 is processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008434
 on Federal Police Information Systems, the Asylum Act of 26 June
-1998423 and the Federal Act of 16 December 2005424 on Foreign
+1998435 and the Federal Act of 16 December 2005436 on Foreign
+
+431
+432
+433
+434
+435
+436
+
+154
+
+SR 235.1
+Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 361
+SR 142.31
+SR 142.20
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
 Nationals. The DNA Profile Information System is subject to the
-provisions of the DNA Profiling Act of 20 June 2003425.426
+provisions of the DNA Profiling Act of 20 June 2003437.438
 4 The Federal Council:
 
 a.
@@ -9961,73 +10295,45 @@ regulates the procedural rights of the persons concerned, and in
 particular the right to inspect their data as well as to correct,
 archive or destroy such data.
 
-Art. 355427
+Art. 355439
 4. …
 
-421
-422
-423
-424
-425
-426
-427
-
-150
-
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 361
-SR 142.31
-SR 142.20
-SR 363
-Amended by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information
-System, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information
-System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
-Art. 355a428
+Art. 355a440
 5. Cooperation
 with Europol
 a. Exchange of
-data429
+data441
 
 1 The Federal Office of Police (fedpol) and the Federal Intelligence
 
 Service (FIS) may pass on personal data, including sensitive personal
-data and personality profiles to the European Police Office (Europol).430
+data and personality profiles to the European Police Office (Europol).442
 2 The passing on of such data is subject in particular to the require-
 
 ments of Articles 3 and 10–13 of the Agreement of 24 September
-2004431 between the Swiss Confederation and the European Police
+2004443 between the Swiss Confederation and the European Police
 Office.
 3 At the same time as passing on data, the Federal Office of Police
 
 shall notify Europol of the purpose for which the data is provided as
 well as of any restrictions with regard to its processing to which it is
 itself subject in accordance with federal or cantonal legislation.
-Art. 355b432
-b. Extension of
-mandate433
 
-428
+437
+438
+439
+440
 
-429
-430
+441
+442
 
-431
-432
+443
 
-433
-434
-
-The Federal Council is authorised to agree with Europol amendments
-to the scope of its mandate in accordance with Article 3 paragraph 3 of
-the Agreement of 24 September 2004434 between the Swiss Confederation and the European Police Office.
-
+SR 363
+Amended by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information
+System, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information
+System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
 Inserted by Art. 2 of the Federal Decree of 7 Oct. 2005 on the Approval and
 Implementation of the Agreement between Switzerland and Europol, in force since
 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
@@ -10037,20 +10343,26 @@ Amended by No I 3 of the Ordinance of 4 Dec. 2009 on the Amendment of Legislatio
 due to the Creation of the Federal Intelligence Service, in force since 1 Jan. 2010
 (AS 2009 6921).
 SR 0.360.268.2
-Inserted by Art. 2 of the Federal Decree of 7 Oct. 2005 on the Approval and
-Implementation of the Agreement between Switzerland and Europol, in force since
-1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
-Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
-since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 0.360.268.2
 
-151
+155
 
 311.0
 
 Swiss Criminal Code
 
-Art. 355c435
+4 The exchange of personal data with Europol is regarded as equivalent
+
+to an exchange with a competent authority of a Schengen State
+(Art. 349b).444
+Art. 355b445
+b. Extension of
+mandate446
+
+The Federal Council is authorised to agree with Europol amendments
+to the scope of its mandate in accordance with Article 3 paragraph 3 of
+the Agreement of 24 September 2004447 between the Swiss Confederation and the European Police Office.
+Art. 355c448
+
 5bis. Cooperation
 under the
 Schengen
@@ -10058,37 +10370,37 @@ Association
 Agreement.
 Jurisdiction
 
-The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement436 in accordance with
+The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement449 in accordance with
 domestic law.
-Art. 355d437
+Art. 355d450
 
 5ter. …
 
-Art. 355e438
-5quater. SIRENE
-Office
+444
 
-1 The Federal Office of Police maintains a central office (SIRENE
+445
 
-Office439) that is responsible for N-SIS.
-2 Das SIRENE Office is the contact, coordination and consultation
+446
+447
+448
 
-point for the exchange of information in connection with the alerts in
-the SIS. It reviews the formal admissibility of Swiss and foreign alerts
-in the SIS.
+449
 
-435
+450
 
-436
+156
 
-437
-
-438
-
-439
-
-152
-
+Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, in force since
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+Inserted by Art. 2 of the Federal Decree of 7 Oct. 2005 on the Approval and
+Implementation of the Agreement between Switzerland and Europol, in force since
+1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
+Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force
+since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+SR 0.360.268.2
 Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and
 Implementation of the Bilateral Agreements between Switzerland and the EU on the
 Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179;
@@ -10108,186 +10420,70 @@ Implementation of the Bilateral Agreements between Switzerland and the EU on the
 Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by
 Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with
 effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and
-Implementation of the Bilateral Agreements between Switzerland and the EU on the
-Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179;
-BBl 2004 5965).
-Supplementary Information REquest at the National Entry.
 
 Book Three: Introduction and Application of the Code
 
 311.0
 
-Art. 355f440
-5quinquies.
+Art. 355e451
+5quater. SIRENE
 
-Judicial cooperation under the
-SchengenAssociation
-Agreements:
-Disclosure of
-personal data
-a. To a third
-country or
-international
-body
+Office
 
-1 Personal data that has been transmitted or made available by a state,
+1 The Federal Office of Police maintains a central office (SIRENE
 
-bound by any of Schengen Association Agreements441 (a Schengen
-state) may be disclosed to the competent authority of a third state or to
-an international body if:
-a.
+Office452) that is responsible for N-SIS.
+2 Das SIRENE Office is the contact, coordination and consultation
 
-disclosure is required in order to prevent, detect or prosecute a
-criminal offence or to execute a criminal judgment;
-
-b.
-
-the receiving authority is responsible for the prevention, detection or prosecution of criminal offences or the execution of a
-criminal judgment;
-
-c.
-
-the Schengen state that has transmitted the personal data or
-made it available has given its prior consent to disclosure; and
-
-d.
-
-the third state or the international body provides adequate
-safeguards for the data.
-
-2 By way of derogation from paragraph 1 letter c, personal data may be
-
-disclosed in an individual case if:
-a.
-
-the prior consent of the Schengen states cannot be obtained in
-good time; and
-
-b.
-
-disclosure is essential for the prevention of an immediate and
-serious threat to the public security of a Schengen states or of a
-third state or to safeguard the essential interests of a Schengen
-state.
-
-440
-
-Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework
-Decision 2008/977/JHA on the protection of personal data processed in the framework of
-police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-441 The Schengen Association Agreements comprise:
-a. the Agreement of 26 October 2004 between the Swiss Confederation, the European Union
-and the European Community on the association of that State with the implementation,
-application and development of the Schengen Acquis (SR 0.362.31);
-b. the Agreement of 26 October 2004 in the form of an exchange of letters between the
-Council of the European Union and the Swiss Confederation on the Committees that assist
-the European Commission in the exercise of its executive powers (SR 0.362.1);
-c. the Agreement of 17 December 2004 between the Swiss Confederation, the Republic of
-Iceland and the Kingdom of Norway on the Implementation, Application and
-Development of the Schengen Acquis and on the Criteria and Procedure for determining
-the State responsible for examining an application for asylum lodged in Switzerland,
-Iceland or Norway (SR 0.362.32);
-d. the Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of
-Denmark on the implementation, application and development of those parts of the
-Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the
-European Community (SR 0.362.33);
-e. the Protocol of 28 February 2008 between the Swiss Confederation, the European Union,
-the European Community and the Principality of Liechtenstein on the accession of the
-Principality of Liechtenstein to the Agreement between the Swiss Confederation, the
-European Union and the European Community on the association of the Swiss
-Confederation with the implementation, application and development of the Schengen
-Acquis (SR 0.362.311).
-
-153
-
-311.0
-
-Swiss Criminal Code
-
-3 The competent authority shall give immediate notice of the disclo-
-
-sure of personal data under paragraph 2 to the Schengen state that has
-transmitted the personal data or made it available.
-4 By way of derogation from paragraph 1 letter d, personal data may
-
-be disclosed in an individual case if:
-a.
-
-this is required to protect prevailing legitimate interests of the
-person concerned or a third person;
-
-b.
-
-this is required to protect a prevailing public interest; or
-
-c.
-
-adequate guarantees suitable protection are provided.
-
-Art. 355g442
-b. To a natural or 1 Personal
-legal person
-
-data that has been transmitted or made available by a
-Schengen state may be disclosed to a natural or legal person in an
-individual case if:
-a.
-
-the specific legislation or an international agreement so provides;
-
-b.
-
-the Schengen state that has transmitted the personal data or
-made it available has given its prior consent to disclosure; and;
-
-c.
-
-no prevailing legitimate interests of the person concerned prevent disclosure; and
-
-d.
-
-disclosure is essential for:
-1. compliance with a statutory duty by the natural or legal
-person,
-2. the prevention, detection or prosecution of a criminal offence or the execution of a criminal judgment,
-3. the prevention of an immediate and serious threat to public security, or
-4. the prevention of a serious breach of third party rights.
-
-2 The competent authority shall disclose the data to the natural or legal
-
-person subject to the express condition that it is used exclusively for
-the purpose specified by the authority.
-Art. 356-361443
-
-442
-
-Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework
-Decision 2008/977/JHA on the protection of personal data processed in the framework of
-police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-443 Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect
-from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-154
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
-Art. 362444
+point for the exchange of information in connection with the alerts in
+the SIS. It reviews the formal admissibility of Swiss and foreign alerts
+in the SIS.
+Art. 355f–355g453
+Art. 356–361454
+Art. 362455
 6. Notification in
 relation to
 pornography
+
+451
+
+452
+453
+
+454
+455
 
 If an investigating authority establishes that pornographic articles
 (Art. 197 para. 4) have been produced in or imported from a foreign
 state, it shall immediately notify the Federal Central Office for Combating Pornography.
 
+Inserted by Art. 3 No 4 of the Federal Decree of 17 Dec. 2004 on the Adoption and
+Implementation of the Bilateral Agreements between Switzerland and the EU on the
+Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179;
+BBl 2004 5965).
+Supplementary Information Request at the National Entry.
+Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749).
+Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU)
+2016/680 on the protection of natural persons with regard to the processing of personal
+data by competent authorities for the purposes of the prevention, investigation, detection
+or prosecution of criminal offences or the execution of criminal penalties, with effect from
+1 March 2019 (AS 2019 625; BBl 2017 6941).
+Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect
+from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Amended by Annex No 1 of the Federal Decree of 27 Sept. 2013 (Lanzarote Convention),
+in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+
+157
+
+311.0
+
+Swiss Criminal Code
+
 Title Five: …
-Art. 363445
-Art. 364446
+Art. 363456
+Art. 364457
 
 Title Six: Register of Criminal Convictions
 Art. 365
@@ -10301,6 +10497,8 @@ profiles. The data on convictions and on applications for extracts from
 the register of convictions in connection with ongoing criminal proceedings are processed separately in the computerised register.
 2 The register serves to support the federal and cantonal authorities in
 the fulfilment of the following tasks:
+
+456
 
 a.
 
@@ -10321,37 +10519,40 @@ civilian and military security checks;
 e.
 
 the imposition and revocation of measures banning entry on
-foreign nationals under the Federal Act of 26 March 1931447
-
-444
-
-Amended by Annex No 1 of the Federal Decree of 27 Sept. 2013 (Lanzarote Convention),
-in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-445 Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect
-from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly
-Drafting Committee on 20 Feb. 2013 (AS 2013 845).
-446 Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from
-1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-
-155
-
-311.0
-
-Swiss Criminal Code
-
+foreign nationals under the Federal Act of 26 March 1931458
 on the Residence and Permanent Settlement of Foreign Nationals as well as the other forms of expulsion;
+
 f.
 
 the assessment of eligibility for asylum under the Asylum Act
-of 26 June 1998448;
+of 26 June 1998459;
 
 g.
 
 naturalisation procedures;
 
+Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect
+from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly
+Drafting Committee on 20 Feb. 2013 (AS 2013 845).
+457 Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from
+1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+458 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 No II
+11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2, 2002 685
+No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655
+No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197
+Annex No 3 3459 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437
+Annex No I]. See now the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20).
+459 SR 142.31
+
+158
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
 h.
 
-the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958449;
+the grant and revocation of full and provisional driving licences under the Road Traffic Act from 19 December 1958460;
 
 i.
 
@@ -10360,44 +10561,40 @@ conduct of consular protection measures;
 j.
 
 statistical processing under the Federal Statistics Act of
-9 October 1992450;
+9 October 1992461;
 
-k.451 the imposition or revocation of child or adult protection
+k.462 the imposition or revocation of child or adult protection
 measures;
-l.452 exclusion from the performance of alternative civilian service
+l.463 exclusion from the performance of alternative civilian service
 or prohibition from performing periods of service under the
-Civilian Service Act of 6 October 1995453;
-m.454 the assessment of good character for certain forms of work
+Civilian Service Act of 6 October 1995464;
+m.465 the assessment of good character for certain forms of work
 under the Civilian Service Act of 6 October 1995;
-n.455 the assessment of eligibility for recruitment, exclusion from
-the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995456 (ArmA);
-o.457 the assessment of suitability for promotion or appointment
+n.466 the assessment of eligibility for recruitment, exclusion from
+the armed forces, or readmission to the armed forces or demotion under the Armed Forces Act of 3 February 1995467 (ArmA);
+o.468 the assessment of suitability for promotion or appointment
 under the ArmA;
+p.469 the assessment of grounds for refusing to issue a personal
+weapon under the ArmA;
+q.470 the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002471;
+r.472 the early recognition and prevention of the threats to internal
+or external security in accordance with Article 6 paragraph 1
+IntelSA473;
+460
+461
+462
+463
 
-447
+464
+465
 
-448
-449
-450
-451
-452
+466
+467
+468
+469
+470
+471
 
-453
-454
-
-455
-456
-457
-
-156
-
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 No II
-11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2, 2002 685
-No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633 No I 1 4655
-No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18 No 1 2197
-Annex No 3 3459 Annex No 1 4745 Annex No 1, 2007 359 Annex No 1. AS 2007 5437
-Annex No I]. See now the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20).
-SR 142.31
 SR 741.01
 SR 431.01
 Amended by Annex No 14 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons
@@ -10414,22 +10611,23 @@ force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
 SR 510.10
 Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in
 force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in
+force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in
+force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+SR 520.1
 
-Book Three: Introduction and Application of the Code
+159
 
 311.0
 
-p.458 the assessment of grounds for refusing to issue a personal
-weapon under the ArmA;
-q.459 the assessment of exclusion from service under the Civil Protection and Civil Defence Act of 4 October 2002460;
-r.461 the early recognition and prevention of the threats to internal
-or external security in accordance with Article 6 paragraph 1
-IntelSA462;
-s.463 coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is
+Swiss Criminal Code
+
+s.474 coordinating the exchange of information with Europol in accordance with Article 355a, provided the data from Europol is
 required for purposes in accordance with letter r;
-t.464 reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005465 and the
+t.475 reviewing measures banning the entry of foreign nationals under the Foreign Nationals Act of 16 December 2005476 and the
 preparation of decisions on expulsion under Article 121 paragraph 2 of the Federal Constitution;
-u.466 procuring and passing on information to foreign security authorities in connection with the requests made under Article 12
+u.477 procuring and passing on information to foreign security authorities in connection with the requests made under Article 12
 paragraph 1 letter d IntelSA; where the passing on of data is
 not in the interests of the person concerned, such data may only be passed on with that person’s express consent.
 Art. 366
@@ -10440,16 +10638,6 @@ Content
 the Confederation, together with Swiss nationals who have been convicted abroad.
 2 The register also includes:
 
-458
-459
-460
-461
-462
-463
-464
-465
-466
-
 a.
 
 convictions for felonies and misdemeanours in cases where a
@@ -10459,28 +10647,6 @@ b.
 
 convictions for contraventions specified by ordinance of the
 Federal Council of this Code or any other Federal Act;
-
-Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in
-force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems, in
-force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-SR 520.1
-Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-SR 121
-Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-SR 142.20
-Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-
-157
-
-311.0
-
-Swiss Criminal Code
 
 c.
 
@@ -10495,9 +10661,20 @@ existing entries.
 3 Convictions of juveniles are included only if the following sentences
 
 were imposed:
+
+472
+473
+474
+475
+476
+477
+478
+
+160
+
 a.
 
-a custody order (Art. 25 JCLA467); or
+a custody order (Art. 25 JCLA478); or
 
 b.
 
@@ -10508,27 +10685,40 @@ c.
 
 out-patient treatment (Art. 14 JCLA); or
 
+Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 121
+Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 142.20
+Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+SR 311.1
+
+Book Three: Introduction and Application of the Code
+
 d.
 
-an activity prohibition order or a contact prohibition and exclusion order (Art. 16a JCLA).468
+311.0
+
+an activity prohibition order or a contact prohibition and exclusion order (Art. 16a JCLA).479
 
 3bis Convictions of juveniles for contraventions must be included if the
 penalty involves an activity prohibition order or a contact prohibition
-and exclusion order (Art. 16a JCLA).469
+and exclusion order (Art. 16a JCLA).480
 4 The register also lists persons in respect of whom proceedings for
 
-felonies and misdemeanours are pending in Switzerland.470
+felonies and misdemeanours are pending in Switzerland.481
 Art. 367
 Processing of
 and access to
 data
 
-467
-468
-
 1 The following authorities process personal data on convictions in the
 
-register in accordance with Article 366 paragraphs 1–3:471
+register in accordance with Article 366 paragraphs 1–3:482
 a.
 
 the Federal Office of Justice;
@@ -10552,28 +10742,20 @@ e.
 
 the cantonal coordination offices.
 
-SR 311.1
-Inserted by Art. 44 No 1 of the Juvenile Criminal Law Act of 20 June 2003
-(AS 2006 3545; BBl 1999 1979). Amended by No I 1 of the FA of 13 Dec. 2013 on
-Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since
-1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-469 Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
-Prohibition and Exclusion Orders, in force since 1 Jan. 2015
-(AS 2014 2055; BBl 2012 8819).
-470 Originally para. 3.
-471 Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
-(AS 2010 6015, 2011 487; BBl 2009 5917).
-
-158
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
 2 The following authorities may have online access to the personal data
 
 on convictions in accordance with Article 366 paragraphs 1, 2 and 3
-letters a and b:472:
+letters a and b:483:
+
+479
+
+480
+
+481
+482
+483
+484
+
 a.
 
 the authorities listed in paragraph 1;
@@ -10588,10 +10770,31 @@ the Federal Office of Police in the course of criminal investigations;
 
 d.
 
-the Defence Group473;
+the Defence Group484;
 
-e.474 the State Secretariat for Migration475;
-f.476 …
+Inserted by Art. 44 No 1 of the Juvenile Criminal Law Act of 20 June 2003
+(AS 2006 3545; BBl 1999 1979). Amended by No I 1 of the FA of 13 Dec. 2013 on
+Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since
+1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
+Prohibition and Exclusion Orders, in force since 1 Jan. 2015
+(AS 2014 2055; BBl 2012 8819).
+Originally para. 3.
+Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
+(AS 2010 6015, 2011 487; BBl 2009 5917).
+Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
+(AS 2010 6015, 2011 487; BBl 2009 5917).
+Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since
+1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+
+161
+
+311.0
+
+Swiss Criminal Code
+
+e.485 the State Secretariat for Migration486;
+f.487 …
 g.
 
 the cantonal immigration authorities;
@@ -10600,32 +10803,41 @@ h.
 
 the cantonal authorities responsible for road traffic matters;
 
-i.477 the federal authorities responsible for the conduct of personal
+i.488 the federal authorities responsible for the conduct of personal
 security checks in terms of Article 2 paragraph 2 letter a of the
-Federal Act of 21 March 1997478 on Measures to Safeguard Internal Security;
-j.479 the Federal Office for Civilian Service480;
-k.481 the cantonal authorities responsible for decisions on ineligibility for civil defence service;
-l.482 the Federal Witness Protection Agency in accordance with the
-Federal Act of 23 December 2011483 on Extra-Procedural Witness Protection in order to fulfil their tasks;
-472
-473
-474
+Federal Act of 21 March 1997489 on Measures to Safeguard Internal Security;
+j.490 the Federal Office for Civilian Service491;
+k.492 the cantonal authorities responsible for decisions on ineligibility for civil defence service;
+l.493 the Federal Witness Protection Agency in accordance with the
+Federal Act of 23 December 2011494 on Extra-Procedural Witness Protection in order to fulfil their tasks;
+m.495 the FIS.
+2bis The following authorities may also have online access to the personal data on convictions in accordance with Article 366 paragraphs 3
+letters c:
 
-475
-476
+a.
 
-477
-478
-479
-480
-481
-482
-483
+485
 
-Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
-(AS 2010 6015, 2011 487; BBl 2009 5917).
-Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since
-1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+486
+487
+
+488
+489
+490
+491
+492
+493
+494
+495
+496
+497
+
+162
+
+the Defence Group496 for the purposes of assessing eligibility
+for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the ArmA497, the
+assessment of grounds for refusing to issue a personal weapon
+
 Amended by No I 3 of the Ordinance of 3 Nov. 2004 on the Amendment of Statutory
 Provisions due to the Merger of the Federal Offices IMES and FOR, in force since
 1 Jan. 2005 (AS 2004 4655).
@@ -10646,25 +10858,18 @@ force since 1 Jan. 2010 (AS 2009 6617; BBl 2008 3213).
 Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness
 Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
 SR 312.2
+Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since
+1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+SR 510.10
 
-159
+Book Three: Introduction and Application of the Code
 
 311.0
 
-Swiss Criminal Code
-
-m.484 the FIS.
-2bis The following authorities may also have online access to the personal data on convictions in accordance with Article 366 paragraphs 3
-letters c:
-
-a.
-
-the Defence Group485 for the purposes of assessing eligibility
-for recruitment, exclusion from the armed forces, or readmission to the armed forces or demotion under the ArmA486, the
-assessment of grounds for refusing to issue a personal weapon
 under the ArmA, and the assessment of suitability for promotion or appointment under the;
-
-b.487 the federal authorities responsible for personnel security
+b.498 the federal authorities responsible for personnel security
 screening under Article 2 paragraph 2 letter a of the Federal
 Act of 21 March 1997 on Measures to Safeguard Internal Security;
 c.
@@ -10682,46 +10887,18 @@ e.
 
 the authorities responsible for the execution of sentences and
 measures in order to execute sentences and measures (Art. 365
-para. 2 let. c).488
+para. 2 let. c).499
 
 2ter Authorities in terms of paragraphs 2 letters c–l and 2septies may
 access judgements that include an expulsion order for as long as the
 person concerned is subject to that order. If the period under Article
-369 is longer, that period applies as the duration of access.489
+369 is longer, that period applies as the duration of access.500
 2quater In order to fulfil its duties under Article 365 paragraph 2 letters
 n–q, the federal office responsible for the register shall notify the
 Defence Group regularly of the following data newly recorded in
-
-484
-485
-486
-487
-488
-
-489
-
-160
-
-Inserted by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-Name in accordance with Annex No 2 of the FA of 18 March 2016, in force since
-1 Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-SR 510.10
-Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems
-(AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010,
-in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917).
-Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
-Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
 VOSTRA relating to persons eligible for military service, members of
-the armed forces and persons required to do civil defence service:490
+the armed forces and persons required to do civil defence service:501
+
 a.
 
 convictions for felonies or misdemeanours;
@@ -10732,45 +10909,85 @@ custodial measures;
 
 c.
 
-decisions on breaches of probation by persons subject to recruitment and members of the armed forces.491
+decisions on breaches of probation by persons subject to recruitment and members of the armed forces.502
 
 2quinquies Notice is given of the personal details of Swiss nationals over
 
 the age of 17 who are registered in accordance with paragraph 2quater. If
 the Armed Forces Joint Staff identifies a reported person as being
-subject to recruitment or as a member of the armed forces, the office
-responsible for the register also provides the data on the conviction
-and sentence.492
-2sexies Notice and identification in accordance with paragraph 2quinquies
-may be effected via an electronic interface between the Armed Forces
-Personnel Information System (PISA) and the register.493
-2septies For the purpose of carrying out background checks with a view
-to granting or withdrawing recognition as a "Youth and Sport" officer,
-the Federal Office of Sport may by written request inspect personal
-data relating to criminal convictions.494
-3 The Federal Council may, if the number of requests for information
+498
+499
 
-so justifies, after consulting the Federal Data Protection and Information Commissioner495 and until formal legislation on the relevant
-legal principles comes into force, extend the rights of inspection under
-paragraph 2 to additional federal and cantonal law enforcement and
-administrative authorities.
+500
 
-490
-491
+501
+502
 
-492
-
-493
-
-494
-495
-
+Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military Information Systems
+(AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the FA of 19 March 2010,
+in force since 1 Jan. 2013 (AS 2010 6015, 2011 487; BBl 2009 5917).
+Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
+Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
+offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2018
 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 Originally: para. 2ter. Inserted by Annex No 1 of the FA of 3 Oct. 2008 on Military
 Information Systems (AS 2009 6617; BBl 2008 3213). Amended by Annex No 2 of the
 FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487;
 BBl 2009 5917).
+
+163
+
+311.0
+
+Swiss Criminal Code
+
+subject to recruitment or as a member of the armed forces, the office
+responsible for the register also provides the data on the conviction
+and sentence.503
+2sexies Notice and identification in accordance with paragraph 2quinquies
+may be effected via an electronic interface between the Armed Forces
+Personnel Information System (PISA) and the register.504
+2septies For the purpose of carrying out background checks with a view
+to granting or withdrawing recognition as a "Youth and Sport" officer,
+the Federal Office of Sport may by written request inspect personal
+data relating to criminal convictions.505
+3 The Federal Council may, if the number of requests for information
+
+so justifies, after consulting the Federal Data Protection and Information Commissioner506 and until formal legislation on the relevant
+legal principles comes into force, extend the rights of inspection under
+paragraph 2 to additional federal and cantonal law enforcement and
+administrative authorities.
+4 Personal data in relation to pending criminal proceedings may only
+
+be processed by the authorities listed in paragraph 2 letters a–e, j, l
+and m.507
+4bis …508
+4ter For the purpose of carrying out background checks with a view to
+
+granting or suspending recognition as a "Youth and Sport" officer, the
+Federal Office of Sport may by written request inspect personal data
+relating to criminal convictions.509
+5 Each canton shall establish a coordination office for the processing of
+
+the data in the register.
+6 The Federal Council regulates the details, and in particular:
+
+503
+
+504
+
+505
+506
+507
+508
+
+509
+
+164
+
 Inserted by Annex No 2 of the FA of 19 March 2010
 (AS 2010 6015, 2011 487; BBl 2009 5917). Amended by No I 1 of the FA of 20 March
 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of
@@ -10783,27 +11000,17 @@ Originally: para. 2sexies. Inserted by Art. 34 No 1 of the Sport Promotion Act o
 17 June 2011, in force since 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
 The name of this administrative unit was amended by Art. 16 para. 3 of the Publications
 Ordinance of 17 Nov. 2004 (AS 2004 4937).
+Amended by Art. 87 of the Intelligence Service Act of 25 Sept. 2015, in force since
+1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093; BBl 2008 2707). Repealed
+by No II 1 of the FA of 25 Sept. 2015, with effect from 1 July 2016 (AS 2016 1883;
+BBl 2014 6741).
+Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since
+1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
 
-161
+Book Three: Introduction and Application of the Code
 
 311.0
-
-Swiss Criminal Code
-
-4 Personal data in relation to pending criminal proceedings may only
-
-be processed by the authorities listed in paragraph 2 letters a–e, j, l and
-m.496
-4bis …497
-4ter For the purpose of carrying out background checks with a view to
-
-granting or suspending recognition as a "Youth and Sport" officer, the
-Federal Office of Sport may by written request inspect personal data
-relating to criminal convictions.498
-5 Each canton shall establish a coordination office for the processing of
-
-the data in the register.
-6 The Federal Council regulates the details, and in particular:
 
 a.
 
@@ -10852,27 +11059,10 @@ Art. 369
 Removal of
 entries
 
-496
-
 1 Convictions that involve a custodial sentence are removed ex officio
 
 if the following periods have elapsed over and above the period of the
 sentence imposed by the court:
-
-Amended by Art. 87 of the Intelligence Service Act of 25 Sept. 2015, in force since
-1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-497 Inserted by No II 1 of the FA of 3 Oct. 2008 (AS 2009 1093; BBl 2008 2707). Repealed
-by No II 1 of the FA of 25 Sept. 2015, with effect from 1 July 2016 (AS 2016 1883;
-BBl 2014 6741).
-498 Inserted by Art. 34 No 1 of the Sport Promotion Act of 17 June 2011, in force since
-1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
-
-162
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
 a.
 
 20 years in the case of a custodial sentence of at least five
@@ -10887,8 +11077,8 @@ c.
 
 ten years in the case of custodial sentences of less than a year;
 
-d.499 ten years in the case of deprivation of liberty in accordance
-with Article 25 JCLA500.
+d.510 ten years in the case of deprivation of liberty in accordance
+with Article 25 JCLA511.
 2 In the event that a custodial sentence has already been entered in the
 
 register, the periods in accordance with paragraph 1 are extended by
@@ -10896,7 +11086,21 @@ the duration of that sentence.
 3 Convictions involving a suspended custodial sentence, a suspended
 
 custody order, a monetary penalty, community service or a fine as the
-main penalty are removed ex officio after ten years.501
+main penalty are removed ex officio after ten years.512
+510
+
+Inserted by Art. 44 No 1 of the Juvenile Criminal Law Act of 20 June 2003, in force since
+1 Jan. 2007 (AS 2006 3545; BBl 1999 1979).
+511 SR 311.1
+512 Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
+(AS 2010 6015, 2011 487; BBl 2009 5917).
+
+165
+
+311.0
+
+Swiss Criminal Code
+
 4 Convictions that involve an in-patient measure in addition to a sen-
 
 tence or an in-patient measure alone are removed ex officio after:
@@ -10904,35 +11108,47 @@ a.
 
 15 years in the case of measures under Articles 59–61 and 64;
 
-b.502 ten years in the case of secure placement in accordance with
+b.513 ten years in the case of secure placement in accordance with
 Article 15 paragraph 2 of the JCLA.
-c.503 seven years
-
-in the case of open placement in an institution or
+c.514 seven years in the case of open placement in an institution or
 with private persons in accordance with Article 15 paragraph 1
 JCLA.
-
 4bis Convictions that solely involve out-patient treatment in accordance
 with Article 63 are removed ex officio after ten years. Convictions that
 involve out-patient treatment in accordance with Article 14 JCLA are
 removed ex officio after five years unless it is possible to calculate the
-period in accordance with paragraphs 1–4.504
+period in accordance with paragraphs 1–4.515
 4ter Convictions that solely involve a measure under Article 66 para-
 
 graph 1, 67 paragraph 1 or 67e of this Code or under Articles 48, 50
+paragraph 1 or 50e of the Military Criminal Code516 are removed ex
+officio after ten years.517
+4quater Convictions that solely involve a prohibition order under Article 67 paragraphs 2–4 or under 67b of this Act or under Article 50
+paragraphs 2–4 or under 50b MCC are removed ex officio after
+ten years.518
+4quinquies Convictions
 
-499
-500
-501
-502
-503
-504
+that solely involve a prohibition order under
+Article 16a JCLA are removed ex officio after seven years.519
+5 The periods in accordance with paragraph 4 are extended by the
 
-Inserted by Art. 44 No 1 of the Juvenile Criminal Law Act of 20 June 2003, in force since
-1 Jan. 2007 (AS 2006 3545; BBl 1999 1979).
-SR 311.1
-Amended by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
-(AS 2010 6015, 2011 487; BBl 2009 5917).
+duration of the remainder of the sentence.
+5bis Convictions that include an expulsion order remain on the register
+
+until the death of the person concerned. If the person concerned is not
+resident in Switzerland, the conviction is removed from the register at
+513
+514
+515
+
+516
+517
+
+518
+519
+
+166
+
 Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
 Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 Inserted by Annex No 2 of the FA of 19 March 2010, in force since 1 Jan. 2013
@@ -10941,60 +11157,6 @@ Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions an
 Register of Convictions)(AS 2006 3539 3544; BBl 2005 4689). Amended by Annex No 2
 of the FA of 19 March 2010, in force since 1 Jan. 2013 (AS 2010 6015, 2011 487;
 BBl 2009 5917).
-
-163
-
-311.0
-
-Swiss Criminal Code
-
-paragraph 1 or 50e of the Military Criminal Code505 are removed ex
-officio after ten years.506
-4quater Convictions that solely involve a prohibition order under Article 67 paragraphs 2–4 or under 67b of this Act or under Article 50
-paragraphs 2–4 or under 50b MCC are removed ex officio after
-ten years.507
-4quinquies Convictions
-
-that solely involve a prohibition order under
-Article 16a JCLA are removed ex officio after seven years.508
-5 The periods in accordance with paragraph 4 are extended by the
-
-duration of the remainder of the sentence.
-5bis Convictions that include an expulsion order remain on the register
-
-until the death of the person concerned. If the person concerned is not
-resident in Switzerland, the conviction is removed from the register at
-the latest 100 years after his birth. If the person concerned acquires
-Swiss citizenship, he may apply to have the conviction removed in
-accordance with periods set out in paragraphs 1–5 eight years after
-naturalisation.509
-6 The period begins to run:
-
-a.510 in the case of convictions under paragraphs 1, 3 and 4ter, 4quater
-und 4quinquies: on the day on which the conviction becomes legally binding;
-b.
-
-in the case of convictions under paragraphs 4 and 4bis: on the
-day on which the measure is revoked or the person concerned
-receives his final discharge from the measure.511
-
-7 After removal, the entry may no longer be reconstructed. The re-
-
-moved conviction may no longer be cited against the person concerned.
-8 Data from the register of convictions must not be archived.
-
-505
-506
-
-507
-508
-509
-
-510
-511
-
-164
-
 SR 321.0
 Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
 Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
@@ -11005,19 +11167,31 @@ Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.)
 force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
 Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
 force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
-Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
-force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
-Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 Book Three: Introduction and Application of the Code
 
 311.0
 
-Art. 369a512
+the latest 100 years after his birth. If the person concerned acquires
+Swiss citizenship, he may apply to have the conviction removed in
+accordance with periods set out in paragraphs 1–5 eight years after
+naturalisation.520
+6 The period begins to run:
+
+a.521 in the case of convictions under paragraphs 1, 3 and 4ter, 4quater
+und 4quinquies: on the day on which the conviction becomes legally binding;
+b.
+
+in the case of convictions under paragraphs 4 and 4bis: on the
+day on which the measure is revoked or the person concerned
+receives his final discharge from the measure.522
+
+7 After removal, the entry may no longer be reconstructed. The re-
+
+moved conviction may no longer be cited against the person concerned.
+8 Data from the register of convictions must not be archived.
+
+Art. 369a523
 Removal of
 convictions
 involving an
@@ -11026,8 +11200,8 @@ contact prohibition and
 exclusion order
 
 Convictions that involve a prohibition order under Article 67 paragraphs 2–4 or 67b of this Code, under Article 50 paragraphs 2–4 or
-50b MCC513 or under Article 16a JCLA514shall be removed ex officio
-ten years after the expiry of the prohibition order.515 If the terms are
+50b MCC524 or under Article 16a JCLA525shall be removed ex officio
+ten years after the expiry of the prohibition order.526 If the terms are
 longer under Article 369, then these terms apply.
 
 Right to inspect
@@ -11037,9 +11211,40 @@ Right to inspect
 Art. 370
 2 No copy may be issued.
 
+520
+
+521
+522
+523
+
+524
+525
+526
+
+Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
+Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
+offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
+force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
+Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
+Prohibition and Exclusion Orders, in force since 1 Jan. 2015
+(AS 2014 2055; BBl 2012 8819).
+SR 321.0
+SR 311.1
+Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
+force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+
+167
+
+311.0
+
+Swiss Criminal Code
+
 Art. 371
 Extract for
-private individuals516
+private individuals527
 
 1 Any person may request the Swiss Central Register of Convictions to
 
@@ -11047,7 +11252,7 @@ issue a written extract from the register of criminal convictions relating
 to him. The extract lists convictions for felonies and misdemeanours;
 convictions for contraventions appear in the extract only if an activity
 prohibition order or a contact prohibition and exclusion order in accordance with Article 67 or 67b of this Code or under Article 50 or
-50b MCC517 or under Article 16a JCLA518was imposed.519
+50b MCC528 or under Article 16a JCLA529was imposed.530
 2 Juvenile convictions appear in the extract from the register of convictions only if the person concerned was convicted as an adult of additional offences that must be included in the extract from the register of
 convictions.
 3A
@@ -11055,31 +11260,38 @@ convictions.
 conviction containing a sentence is no longer included in the
 extract from the register of convictions if two thirds of the period
 required for removal in accordance with Article 369 paragraphs 1–5
-and 6 has elapsed.520
+and 6 has elapsed.531
 
-512
+3bis A conviction containing a suspended or partially suspended sentence is no longer included in the extract from the register of convictions if the offender was of good behaviour until the expiry of the
+probationary period.532
+4 A conviction containing a measure in addition to a sentence or a
 
-513
-514
-515
-516
+measure alone is no longer included in the extract from the register of
+convictions if half of the period required for removal in accordance
+with Article 369 paragraphs 1–5 and 6 has elapsed.533
+4bis A conviction that includes an expulsion order appears in the extract
+from the register of convictions for as long as the person concerned is
+subject to the order. If the period under paragraph 3 or 4 is longer, it
+determines how long the order appears in the private extract.534
 
-517
-518
-519
+527
 
-520
+528
+529
+530
 
-Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
-Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
-BBl 2012 8819).
-SR 321.0
-SR 311.1
-Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
-force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+531
+
+532
+533
+
+534
+
+168
+
 Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
-Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
-BBl 2012 8819).
+Prohibition and Exclusion Orders, in force since 1 Jan. 2015
+(AS 2014 2055; BBl 2012 8819).
 SR 321.0
 SR 311.1
 Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
@@ -11088,45 +11300,27 @@ BBl 2012 8819).
 Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
 offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
+Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
+Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
+offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
+Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
+offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
-165
+Book Three: Introduction and Application of the Code
 
 311.0
 
-Swiss Criminal Code
-
-3bis A conviction containing a suspended or partially suspended sentence is no longer included in the extract from the register of convictions if the offender was of good behaviour until the expiry of the
-probationary period.521
-4 A conviction containing a measure in addition to a sentence or a
-
-measure alone is no longer included in the extract from the register of
-convictions if half of the period required for removal in accordance
-with Article 369 paragraphs 1–5 and 6 has elapsed.522
-4bis A conviction that includes an expulsion order appears in the extract
-from the register of convictions for as long as the person concerned is
-subject to the order. If the period under paragraph 3 or 4 is longer, it
-determines how long the order appears in the private extract.523
 5 On expiry of the period in accordance with paragraphs 3, 4 and 4bis,
 
 the conviction remains in the extract from the register of convictions if
 it contains a conviction in respect of which the period has not yet
-expired.524
-Art. 371a525
+expired.535
+Art. 371a536
 Special private
 extract
-
-521
-522
-
-523
-
-524
-
-525
-
-526
-
-166
 
 1 The following persons may request a special private extract from the
 
@@ -11142,34 +11336,13 @@ activity in the health sector with direct contact with patients; or
 
 b.
 
-a person carrying on an activity under letter a.526
-
-Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
-Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
-Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
-Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
-Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
-Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
-BBl 2012 8819).
-Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
-force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-
-Book Three: Introduction and Application of the Code
-
-311.0
+a person carrying on an activity under letter a.537
 
 2 Along with the application, he must submit written confirmation in
 
 which the entity requesting him to provide the special private extract,
 be it the employer, the organisation or the competent authority for
-authorising the exercise of the activity, confirms that:527
+authorising the exercise of the activity, confirms that:538
 a.
 
 the applicant is applying to carry on or is carrying on the activity under paragraph 1; and
@@ -11181,17 +11354,46 @@ the new activity or of continuing existing activity.
 
 3 The special private extract displays:
 
-a.528 convictions that involve an activity prohibition order under Article 67 paragraphs 2–4 of this Code or under Article 50 paragraphs 2–4 MCC529;
+a.539 convictions that involve an activity prohibition order under Article 67 paragraphs 2–4 of this Code or under Article 50 paragraphs 2–4 MCC540;
 b.
+
+535
+
+536
+
+537
+538
+539
+540
 
 convictions that involve a contact prohibition and exclusion
 order under Article 67b of this Code or under Article 50b
+
+Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6
+Federal Constitution on the expulsion of foreign nationals convicted of certain criminal
+offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact
+Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
+BBl 2012 8819).
+Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
+force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
+force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
+force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+SR 321.0
+
+169
+
+311.0
+
+Swiss Criminal Code
+
 MCC, provided this prohibition order was imposed in order to
 protect minors or other especially vulnerable persons;
-
 c.
 
-convictions against juveniles that involve an activity prohibition order under Article 16a paragraph 1 JCLA530 or a contact
+convictions against juveniles that involve an activity prohibition order under Article 16a paragraph 1 JCLA541 or a contact
 prohibition and exclusion order under Article 16a paragraph 2
 JCLA that was imposed in order to protect minors or other especially vulnerable persons.
 
@@ -11209,29 +11411,13 @@ execute sentences and measures
 1 The cantons shall execute the judgments issued by their criminal
 
 courts on the basis of this Code. They are obliged to execute the judgments of the federal criminal justice authorities in return for the reimbursement of their costs.
-
-527
-
-Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
-force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-528 Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in
-force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-529 SR 321.0
-530 SR 311.1
-
-167
-
-311.0
-
-Swiss Criminal Code
-
 2 Decisions in criminal cases made by police authorities and other
 
 competent authorities and the decisions of prosecution services are
 deemed equivalent to court judgments.
 3 The cantons shall guarantee the uniform execution of criminal sanc-
 
-tions.531
+tions.542
 Art. 373
 2. Monetary
 penalties, fines,
@@ -11250,13 +11436,28 @@ Art. 374
 and the property and assets forfeited in accordance with this Code.
 2 The Confederation is entitled to the proceeds of the cases judged by
 
-the Criminal or Appeals Chamber of the Federal Criminal Court.532
+the Criminal or Appeals Chamber of the Federal Criminal Court.543
+
+541
+542
+
+170
+
+SR 311.1
+Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation
+and the Division of Tasks between the Confederation and the Cantons (NFA), in force
+since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
 3 The use of proceeds for the benefit of persons harmed in accordance
 
 with Article 73 is reserved.
-4 The provisions of the Federal Act of 19 March 2004533 on the Divi-
+4 The provisions of the Federal Act of 19 March 2004544 on the Divi-
 
-sion of Forfeited Assets are reserved.534
+sion of Forfeited Assets are reserved.545
 Art. 375
 3. Community
 service
@@ -11275,28 +11476,9 @@ Art. 376
 4. Probation
 assistance
 
-531
-
 1 The cantons organise the system of probation assistance. They may
 
 delegate this duty to private organisations.
-
-Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation
-and the Division of Tasks between the Confederation and the Cantons (NFA), in force
-since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-532 Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the
-Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,
-2016 6199).
-533 SR 312.4
-534 Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets,
-in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-
-168
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
 2 Probation assistance is normally the responsibility of the canton in
 
 which the probationer is resident.
@@ -11335,6 +11517,22 @@ receiving basic or advanced training.
 3 They shall establish and operate the institutions provided for in this
 
 Code for the execution of measures.
+
+543
+
+Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the
+Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,
+2016 6199).
+544 SR 312.4
+545 Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets,
+in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+
+171
+
+311.0
+
+Swiss Criminal Code
+
 4 They shall ensure that the regulations and the operation of the institu-
 
 tions and facilities comply with this Code.
@@ -11373,12 +11571,6 @@ costs
 1 The costs of the execution of sentences and measures are borne by
 
 the cantons.
-169
-
-311.0
-
-Swiss Criminal Code
-
 2 The offender shall contribute in an appropriate manner to the costs:
 
 a.
@@ -11391,14 +11583,25 @@ b.
 in accordance with his income or assets if he refuses to perform work assigned to him even though the work satisfies the
 requirements of Articles 81 or 90 paragraph 3; or
 
-c.535 by deduction of part of the income due to him as payment for
+c.546 by deduction of part of the income due to him as payment for
 an activity while in semi-detention, while subject to electronic
 monitoring, while on day release employment or while in external accommodation combined with day release employment.
 3 The cantons shall issue detailed regulations on offenders' contribu-
 
 tions to costs.
 
-Title 7a:536
+546
+
+172
+
+Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal
+Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
+Title 7a:547
 Liability in Cases of Discharge from Lifelong Incarceration
 Art. 380a
 1 If a person subject to lifelong incarceration is released on parole or
@@ -11409,36 +11612,20 @@ resultant injury and loss.
 2 In relation to rights of recourse against the offender and the time
 
 limits for filing claims for damages or satisfaction, the provisions of
-the Code of Obligations537 on unlawful acts apply.
+the Code of Obligations548 on unlawful acts apply.
 3 In relation to rights of recourse against the members of the authority
 
 issuing the order, cantonal law or the Government Liability Act of 14
-March 1958538 applies.
+March 1958549 applies.
 
 Title Eight: Pardons, Amnesties, Re-opening of Cases
 Art. 381
 1. Pardons
 Jurisdiction
 
-535
-
 The right to grant a pardon in relation to convictions based on this
 Code or any other federal act is exercised:
-
-Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal
-Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-536 Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely
-Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-537 SR 220
-538 SR 170.32
-
-170
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
-a.539 by the Federal Assembly in cases in which the Criminal or
+a.550 by the Federal Assembly in cases in which the Criminal or
 Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 b.
 
@@ -11450,10 +11637,34 @@ Pardon petition
 1 The petition for a pardon may be filed by the offender, his legal
 
 representative or, with consent of the offender, by his defence agent,
-spouse or registered partner.540
+spouse or registered partner.551
 2 In the case of political felonies and misdemeanours and in the case of
 
 offences connected with political felonies or misdemeanours, the
+
+547
+548
+549
+550
+
+551
+
+Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely
+Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+SR 220
+SR 170.32
+Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the
+Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,
+2016 6199).
+Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+173
+
+311.0
+
+Swiss Criminal Code
+
 Federal Council or the cantonal government is also entitled to initiate
 the pardon procedure.
 3 The pardons authority may stipulate that the petition for a pardon that
@@ -11487,24 +11698,10 @@ where important information or evidence comes to light that was not
 available to the court at the time of the earlier proceedings, the cantons
 must allow the re-opening of the case for the benefit of the offender.
 
-539
-
-Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the
-Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,
-2016 6199).
-540 Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-171
-
-311.0
-
-Swiss Criminal Code
-
 Title Nine:
 Preventive Measures, Supplementary Provisions and
 General Transitional Provisions
-Art. 386541
+Art. 386552
 1. Preventive
 measures
 
@@ -11519,8 +11716,19 @@ in paragraph 1 or establish and support such organisations.
 
 Federal Council regulates the nature, aims and form of the
 preventive measures.
-Art. 387
 
+552
+
+174
+
+In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005
+(AS 2005 5723)
+
+Book Three: Introduction and Application of the Code
+
+311.0
+
+Art. 387
 2. Supplementary provisions
 of the Federal
 Council
@@ -11554,7 +11762,7 @@ the wages paid to prison inmates in accordance with Article
 
 1bis The Federal Council enacts the required provisions on the establishment of the Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration (Art. 64c para. 1)
 relating to the appointment of members of the Commission and their
-remuneration, procedures and the organisation of the Commission.542
+remuneration, procedures and the organisation of the Commission.553
 2 The Federal Council may at the request of the responsible cantonal
 
 authority issue special provisions on the separation of the institutions
@@ -11562,19 +11770,6 @@ of the Canton of the Ticino.
 3 The Federal Council may provide that data removed from the register
 
 of criminal convictions be preserved for research purposes; if such
-541
-
-In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005
-(AS 2005 5723)
-542 Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely
-Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-
-172
-
-Book Three: Introduction and Application of the Code
-
-311.0
-
 data is preserved, the privacy of the persons concerned must be protected and the principles of data protection must be complied with.
 4 The Federal Council may by way of a trial and for limited time:
 
@@ -11595,6 +11790,17 @@ supervision of the cantons.
 and forms of execution and the execution of sentences by privately run
 institutions (para. 4) require the approval of the Confederation in order
 to be valid.
+553
+
+Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely
+Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+
+175
+
+311.0
+
+Swiss Criminal Code
+
 Art. 388
 1 Judgments issued in application of the previous law are executed in
 3. General
@@ -11633,13 +11839,6 @@ complaint
 
 period for filing a complaint is calculated in accordance with the law
 that applied at the time of the offence.
-
-173
-
-311.0
-
-Swiss Criminal Code
-
 2 If the new law requires a complaint to be filed in respect of an offence
 
 that was prosecuted ex officio under the previous law, the period for
@@ -11663,7 +11862,7 @@ Art. 392
 5. Commencement of this
 Code
 
-174
+176
 
 This Code comes into force on 1 January 1942.
 
@@ -11671,8 +11870,8 @@ Final Provisions of the Amendment of 18 March 1971
 
 311.0
 
-Final Provisions of the Amendment of 18 March 1971543
-Final Provisions of the Amendment of 13 December 2002544
+Final Provisions of the Amendment of 18 March 1971554
+Final Provisions of the Amendment of 13 December 2002555
 1. Execution of sentences
 1 Article 46 applies to the revocation of the suspended execution of a sentence
 
@@ -11680,16 +11879,16 @@ ordered under the previous law. The court may impose a monetary penalty (Art. 34
 36) or community service (Art. 37–39) instead of a custodial sentence.
 2 The secondary penalties imposed under the previous law of disqualification from
 
-holding public office (prev. Art. 51545), revocation of parental authority and placing
-under guardianship (prev. Art. 53546), expulsion due to conviction for an offence
-(prev. Art.. 55547), prohibition from entering premises licensed to sell alcohol (prev.
-Art.. 56548) are repealed when the new law comes into force.
+holding public office (prev. Art. 51556), revocation of parental authority and placing
+under guardianship (prev. Art. 53557), expulsion due to conviction for an offence
+(prev. Art.. 55558), prohibition from entering premises licensed to sell alcohol (prev.
+Art.. 56559) are repealed when the new law comes into force.
 3 The provisions of the new law on the execution of custodial sentences (Art. 74–85,
 
 91 and 92) and on probation assistance, conduct orders and the voluntary social
 supervision (Art. 93–96) also apply to offenders who were convicted under the
 previous law.
-2.549 Imposition and execution of measures
+2.560 Imposition and execution of measures
 1 The provisions of the new law on measures (Art. 56–65) and on the execution of
 
 measures (Art. 90) also apply to offenders who committed an offence or were
@@ -11704,7 +11903,7 @@ the previous law.
 b.
 
 The detention of young adults in a vocational training institution (Art. 100bis
-in its version of 18 March 1971550) and any measure for young adults (Art.
+in its version of 18 March 1971561) and any measure for young adults (Art.
 61) may not be for a period in excess of four years.
 
 2 Until twelve months at the latest after the new law comes into force, the court shall
@@ -11712,15 +11911,15 @@ in its version of 18 March 1971550) and any measure for young adults (Art.
 assess whether persons indefinitely incarcerated under Articles 42 or 43 number 1
 paragraph 2 of the previous law fulfil the requirements for imposing a therapeutic
 
-543
+554
 
-544
-545
-546
-547
-548
-549
-550
+555
+556
+557
+558
+559
+560
+561
 
 FA of 18 March 1971, in force since 1 July 1971 (AS 1971 777 807; BBl 1965 I 561) and
 for Art. 49 No 4 para. 2, 82–99, 370, 372, 373, 379 No 1 para. 2, 385 and 391 in force
@@ -11735,7 +11934,7 @@ Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and
 Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 AS 1971 777
 
-175
+177
 
 311.0
 
@@ -11751,7 +11950,7 @@ indefinite incarceration is continued in accordance with the new law.
 authority shall ex officio remove entries relating to:
 a.
 
-educative measures (Art. 91 in its version of 18 March 1971551), with the
+educative measures (Art. 91 in its version of 18 March 1971562), with the
 exception of those ordered on the basis of Article 91 number 2 in its version
 of 18 March 1971;
 
@@ -11761,53 +11960,53 @@ special treatment (Art. 92 in its version of 18 March 1971);
 
 c.
 
-the obligation to perform work (Art. 95 in its version of 18 March 1971).552
+the obligation to perform work (Art. 95 in its version of 18 March 1971).563
 
 3 Entries deleted under the previous law are no longer included in the extract from
 
-the register of convictions for private individuals.553
+the register of convictions for private individuals.564
 4. Institutions for the execution of measures
 The cantons shall establish institutions for the implementation of measures under
 Articles 59 paragraph 3 and 64 paragraph 3 within ten years at the latest of these
 amendments coming into force.
 
-Transitional Provision to the Amendment of 12 December 2014554
+Transitional Provision to the Amendment of 12 December 2014565
 Article 305bis does not apply to aggravated tax misdemeanours as defined in Article
 305bis number 1bis that were committed before the amendment of 12 December 2014
 comes into force.
 
-Transitional Provision to the Amendment of 26 September 2014555
+Transitional Provision to the Amendment of 26 September 2014566
 The right to information under Article 92a also applies to the execution of sentences
 and measures that was ordered under the previous law.
 
-551
-552
+562
+563
 
 AS 1971 777
 Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
 Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-553 Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
+564 Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the
 Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-554 AS 2015 1389; BBl 2014 605
-555 AS 2015 1623; BBl 2014 889 913
+565 AS 2015 1389; BBl 2014 605
+566 AS 2015 1623; BBl 2014 889 913
 
-176
+178
 
 Transitional Provision to the Amendment of 19 June 2015
 
 311.0
 
-Transitional Provision to the Amendment of 19 June 2015556
+Transitional Provision to the Amendment of 19 June 2015567
 If the offender was sentenced under the previous law to a monetary penalty of more
 than 180 daily penalty units within the five years prior to the offence the sentence
 may only be suspended (Art. 42 para. 1) where the circumstances are especially
 favourable.
 
-556
+567
 
 AS 2016 1249; BBl 2012 4721
 
-177
+179
 
 311.0
 
@@ -11881,7 +12080,7 @@ Art. 21
 Criminal liability for attempts
 Withdrawal and active repentance
 
-178
+180
 
 Art. 22
 Art. 23
@@ -11965,7 +12164,7 @@ Art. 44
 Art. 45
 Art. 46
 
-179
+181
 
 311.0
 
@@ -12042,7 +12241,7 @@ Art. 62d
 
 3. Out-patient treatment.
 Requirements and implementation
-180
+182
 
 Art. 63
 
@@ -12128,7 +12327,7 @@ Art. 72
 
 Art. 73
 
-181
+183
 
 311.0
 
@@ -12200,7 +12399,7 @@ Conduct orders
 General provisions
 Social assistance
 
-182
+184
 
 Art. 74
 
@@ -12280,7 +12479,7 @@ Art. 117
 Illegal abortion
 
 Art. 118
-183
+185
 
 311.0
 
@@ -12346,7 +12545,7 @@ Fraud
 Computer fraud
 Misuse of a cheque card or credit card
 
-184
+186
 
 Art. 137
 Art. 138
@@ -12439,7 +12638,7 @@ Art. 172
 Art. 172bis
 Art. 172ter
 
-185
+187
 
 311.0
 
@@ -12497,7 +12696,7 @@ Hostage taking
 Enforced disappearance
 Unlawful entry
 
-186
+188
 
 Art. 180
 Art. 181
@@ -12587,7 +12786,7 @@ Public Danger
 Arson
 
 Art. 221
-187
+189
 
 311.0
 
@@ -12645,7 +12844,7 @@ Disruption of public traffic
 Disruption of rail traffic
 Disruption of public services
 
-188
+190
 
 Art. 237
 Art. 238
@@ -12717,7 +12916,7 @@ Art. 260quater
 Financing terrorism
 Art. 260quinquies
 Attack on the freedom of faith and the freedom to worship Art. 261
-189
+191
 
 311.0
 
@@ -12767,7 +12966,7 @@ against a peace negotiator. Delayed repatriation of
 prisoners of war
 5. Other violations of international humanitarian law
 
-190
+192
 
 Art. 264b
 Art. 264c
@@ -12854,7 +13053,7 @@ Attacks on the right to vote
 
 Art. 279
 Art. 280
-191
+193
 
 311.0
 
@@ -12922,7 +13121,7 @@ Administration of Justice
 False accusation
 Misleading the judicial authorities
 
-192
+194
 
 Art. 303
 Art. 304
@@ -12995,7 +13194,7 @@ Art. 322ter
 Art. 322quater
 Art. 322quinquies
 Art. 322sexies
-193
+195
 
 311.0
 
@@ -13055,15 +13254,15 @@ Application of the General Provisions to other federal acts
 Reference to repealed provisions
 Cantonal acts
 
-194
+196
 
 Art. 333
 Art. 334
 Art. 335
 
-Table of contents
-
 311.0
+
+Table of contents
 
 Title Two: …
 Repealed
@@ -13077,20 +13276,35 @@ Art. 339–348
 
 Title Four:
 Administrative Assistance on Police Matters
-1. …
-2. Cooperation with INTERPOL.
+Repealed
+1. Protection of personal data
+a. Legal basis
+b. Equal treatment
+c. Disclosure of personal data to a third country or an
+international body
+d. Disclosure of personal data by a Schengen State to a third
+country or an international body
+e. Disclosure of personal data to a recipient established in a
+third country
+f. Accuracy of personal data
+g. Verification of the legality of the data processing
+h. Investigation
 
 Art. 349
+Art. 349a
+Art. 349b
+Art. 349c
+Art. 349d
+Art. 349e
+Art. 349f
+Art. 349g
+Art. 349h
 
+2. Cooperation with INTERPOL.
 a. Jurisdiction
 b. Tasks
 c. Data protection
 d. Financial aid and other payments
-
-Art. 350
-Art. 351
-Art. 352
-Art. 353
 
 3. Cooperation in connection with the identification of
 persons
@@ -13103,12 +13317,11 @@ b. Extension of mandate
 Agreement. Jurisdiction
 5ter. …
 5quater. SIRENE Office
-5quinquies. Judicial cooperation under the SchengenAssociation Agreements: Disclosure of personal data
-a. To a third country or international body
-b. To a natural or legal person
 
-Repealed
-6. Notification in relation to pornography
+Art. 350
+Art. 351
+Art. 352
+Art. 353
 
 Art. 354
 Art. 355
@@ -13119,10 +13332,21 @@ Art. 355c
 Art. 355d
 Art. 355e
 
-Art. 355f
-Art. 355g
+Repealed
+
+Art. 355f–355g
+
+Repealed
 
 Art. 356–361
+197
+
+311.0
+
+Swiss Criminal Code
+
+6. Notification in relation to pornography
+
 Art. 362
 
 Title Five: …
@@ -13133,16 +13357,6 @@ Art. 363–364
 Title Six: Register of Criminal Convictions
 Purpose
 Content
-
-Art. 365
-Art. 366
-
-195
-
-311.0
-
-Swiss Criminal Code
-
 Processing of and access to data
 Notice of information subject to registration
 Removal of entries
@@ -13150,6 +13364,8 @@ Right to inspect
 Extract from the register of convictions for private
 individuals
 
+Art. 365
+Art. 366
 Art. 367
 Art. 368
 Art. 369
@@ -13193,24 +13409,24 @@ Art. 380a
 Title Eight: Pardons, Amnesties, Re-opening of Cases
 1. Pardons.
 Jurisdiction
+198
+
+Art. 381
+
+Table of contents
+
 Pardon petition
 Effects
 
 2. Amnesties
 3. Re-opening of cases
 
-196
-
-Art. 381
+311.0
 Art. 382
 Art. 383
 
 Art. 384
 Art. 385
-
-Table of contents
-
-311.0
 
 Title Nine:
 Preventive Measures, Supplementary Provisions and
@@ -13246,10 +13462,10 @@ Transitional Provision to the Amendment of
 Transitional Provision to the Amendment of
 19 June 2015
 
-197
+199
 
 311.0
 
-198
+200
 
 Swiss Criminal Code
