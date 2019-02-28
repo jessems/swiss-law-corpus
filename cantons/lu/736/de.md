@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3314/show_as_json"
+version: "2019-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2019)
+vom 29.10.2013 (Stand 01.03.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 - a. Rückzonung von nicht überbautem Land mit der Qualität von Fruchtfolgeflächen in die Landwirtschaftszone,
 - b. Schaffung neuer Fruchtfolgeflächen durch Verbesserung von degradierten Böden, namentlich durch die Wiederverwertung des Bodenmaterials aus den beanspruchten Fruchtfolgeflächen,
-- c. Neuerhebung von Fruchtfolgeflächen mit entsprechender Qualität durch Bodenkartierung auf dem ganzen Gemeindegebiet.
+- c. \* …
 
 <sup>5</sup> Die gewählten Ersatzmassnahmen sind nach den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes auszuarbeiten und dem Kanton im Vorprüfungsverfahren zusammen mit den übrigen Unterlagen zur Ortsplanungsrevision einzureichen.
 
@@ -365,6 +365,14 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Wird das eingezonte Areal mit einer Sondernutzungsplanpflicht belegt, gilt der gesamte Mehrwert als durch die Einzonung verursacht, auch wenn der Sondernutzungsplan erst später erlassen wird.
 
+###### § 31g<sup>bis</sup> \* Kompensatorische Ein- und Auszonungen
+
+<sup>1</sup> Soweit sich zwar Kanton und Gemeinde bei kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG gütlich einigen, der von der Auszonung betroffene Grundeigentümer oder die betroffene Grundeigentümerin sich jedoch gegen die Auszonung zur Wehr setzt und ihm oder ihr im Schätzungsverfahren zulasten der Gemeinde eine Entschädigung zugesprochen wird, hat die Gemeinde ein Anrecht darauf, maximal im Umfang der aufgrund der Einzonung geschuldeten Abgabe eine Rückerstattung aus dem kantonalen Fonds zu verlangen.
+
+<sup>2</sup> Ist bei einer kompensatorischen Ein- und Auszonung der Grundeigentümer oder die Grundeigentümerin des eingezonten und des ausgezonten Grundstücks identisch, hat dieser oder diese die Mehrwertabgabe auf einem allfälligen Mehrwert des eingezonten gegenüber dem ausgezonten Grundstück zu entrichten.
+
+<sup>3</sup> Bei kompensatorischen Ein- und Auszonungen steht der Gemeinde eine Entschädigung für ihren Aufwand nach § 105e Absatz 5 PBG nur für denjenigen Teil des Abgabebetrags zu, der allenfalls in den Fonds einbezahlt wird.
+
 ###### § 31h \* Publikation
 
 <sup>1</sup> Der Status des Grundstücks bezüglich der Mehrwertabgabe, namentlich hinsichtlich Abgabepflicht, Veranlagung, Fälligkeit und Bezahlung, wird als öffentlich-rechtliche Eigentumsbeschränkung im kantonalen Datensatz für raumbezogene Daten erfasst.
@@ -433,11 +441,17 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ###### § 41 Aufzugsanlagen
 
-<sup>1</sup> Aufzugsanlagen haben den geltenden Sicherheitsstandards gemäss Schweizer Norm EN 81–80 (Ausgabe 2003) zu entsprechen.
+<sup>1</sup> Vor dem 1. August 2001 erstellte Aufzugsanlagen sind von den Gemeinden bei wesentlichen Änderungen an Gebäuden im Rahmen des Baubewilligungsverfahrens auf die Einhaltung einer genügenden Anhaltegenauigkeit, auf das Vorhandensein von Kabinenabschlusstüren und auf eine dauerhafte Zweiwegsprechverbindung zu einem Rettungsdienst zu überprüfen. \*
 
-<sup>2</sup> Vor dem 1. August 2001 erstellte Anlagen sind, soweit die Sicherheit es erfordert, den geltenden Sicherheitsstandards anzupassen.
+<sup>2</sup> Eine wesentliche Änderung an einem Gebäude im Sinn von Absatz 1 ist anzunehmen, wenn die Baukosten (ohne Kosten der Lifterneuerung) mehr als 1 Million Franken betragen. \*
 
-<sup>3</sup> Die Gemeinden ordnen die nötigen Massnahmen an.
+<sup>3</sup> Die Gemeinden ordnen die nötigen Massnahmen an und kontrollieren deren Umsetzung. \*
+
+###### § 41a \* Schiessanlagen
+
+<sup>1</sup> Der Bau, der Umbau und der Betrieb von Schiessanlagen, die nicht dem Schiesswesen ausser Dienst zur Verfügung stehen, sind vom eidgenössischen Schiessoffizier des Kantons Luzern auf die Zweckmässigkeit und Sicherheit sowie auf die technischen Anforderungen zu überprüfen und es ist dessen Stellungnahme einzuholen.
+
+<sup>2</sup> Der eidgenössische Schiessoffizier kann zudem für die Abnahme solcher Schiessanlagen und für Vollzugskontrollen beigezogen werden.
 
 ###### § 42 Gefahrenkarte
 
@@ -897,6 +911,7 @@ G 2013 523
 |---|---|---|---|---|
 | Erlass | 29.10.2013 | 01.01.2014 | Erstfassung | G 2013 523 |
 | Ingress | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
+| § 3 Abs. 4, c. | 12.02.2019 | 01.03.2019 | aufgehoben | G 2019-008 |
 | § 7 Abs. 1, f<sup>bis</sup>. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 7 Abs. 2 | 28.06.2016 | 01.08.2016 | geändert | G 2016 120 |
 | § 13 | 28.06.2016 | 01.08.2016 | Titel geändert | G 2016 120 |
@@ -920,7 +935,12 @@ G 2013 523
 | § 31e | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 31f | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 31g | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 31g<sup>bis</sup> | 12.02.2019 | 01.03.2019 | eingefügt | G 2019-008 |
 | § 31h | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 41 Abs. 1 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
+| § 41 Abs. 2 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
+| § 41 Abs. 3 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
+| § 41a | 12.02.2019 | 01.03.2019 | eingefügt | G 2019-008 |
 | § 42 Abs. 2 | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 42a | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 54 Abs. 2, b. | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
@@ -988,6 +1008,12 @@ G 2013 523
 | 25.09.2018 | 01.01.2019 | § 68 Abs. 1 | geändert | G 2018-056 |
 | 25.09.2018 | 01.01.2019 | § 68 Abs. 3 | eingefügt | G 2018-056 |
 | 25.09.2018 | 01.01.2019 | § A1-10 Abs. 2 | aufgehoben | G 2018-056 |
+| 12.02.2019 | 01.03.2019 | § 3 Abs. 4, c. | aufgehoben | G 2019-008 |
+| 12.02.2019 | 01.03.2019 | § 31g<sup>bis</sup> | eingefügt | G 2019-008 |
+| 12.02.2019 | 01.03.2019 | § 41 Abs. 1 | geändert | G 2019-008 |
+| 12.02.2019 | 01.03.2019 | § 41 Abs. 2 | geändert | G 2019-008 |
+| 12.02.2019 | 01.03.2019 | § 41 Abs. 3 | geändert | G 2019-008 |
+| 12.02.2019 | 01.03.2019 | § 41a | eingefügt | G 2019-008 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
