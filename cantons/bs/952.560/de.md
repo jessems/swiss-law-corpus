@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4534/show_as_json"
+version: "2019-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Parkraumbewirtschaftung \*
 
 (Parkraumbewirtschaftung, PRBV)
 
-Vom 19. August 2014 (Stand 1. Januar 2019)
+Vom 19. August 2014 (Stand 1. März 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Vorbehältlich anderer Signalisationen und unter Berücksichtigung der bundesrechtlichen Vorschriften ist das Parkieren von Motorwagen auf öffentlichen Verkehrsflächen grundsätzlich gebühren- und bewilligungspflichtig und kann zeitlich beschränkt werden.
 
-<sup>2</sup> Das Parkieren von Motorrädern ist an den hierfür speziell signalisierten Örtlichkeiten gebühren- und bewilligungspflichtig.
+<sup>2</sup> … \*
 
 <sup>3</sup> Parkierungsflächen können mittels Parkkarten, Parkscheiben, Parkuhren, Ticketsystemen oder anderer Kontrollmittel bewirtschaftet werden.
 
@@ -57,10 +57,10 @@ beschliesst:
 
 <sup>5</sup> Parkkarten können in physischer Form oder in Form einer elektronischen Berechtigung erteilt werden.
 
-<sup>6</sup> Physisch erteilte Parkkarten sind gut sichtbar anzubringen:
+<sup>6</sup> Physisch erteilte Parkkarten sind gut sichtbar hinter der Frontscheibe anzubringen: \*
 
-- a) bei Motorwagen hinter der Frontscheibe;
-- b) bei Motorrädern im Frontbereich.
+- a) \* …
+- b) \* …
 
 <sup>7</sup> Die Anzahl der Parkkarten kann generell oder für eine bestimmte Zone beschränkt werden.
 
@@ -73,7 +73,7 @@ beschliesst:
 <sup>1</sup> Es bestehen folgende Kategorien von Parkkarten:
 
 - a) Anwohnerinnen- und Anwohnerparkkarte für leichte Motorwagen;
-- b) Anwohnerinnen- und Anwohnerparkkarte für Motorräder;
+- b) \* …
 - c) Pendlerinnen- und Pendlerparkkarte;
 - d) Besucherinnen- und Besucherparkkarte;
 - e) Gewerbeparkkarte.
@@ -89,36 +89,22 @@ beschliesst:
 
 <sup>2</sup> Zum Bezug von Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen sind berechtigt:
 
-- a) schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen und Anwohner für jeden auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat;
+- a) \* schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen und Anwohner für einen auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat;
 - b) \* ansässige Geschäftsbetriebe für jeden auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat. Bei ansässigen oder ausserkantonalen Geschäftsbetrieben mit einem Lenkereintrag im Fahrzeugausweis gilt die im Eintrag genannte Lenkeradresse als Standort des Fahrzeuges;
-- c) \* andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene Personen für jeden auf ihren Namen eingetragenen leichten Motorwagen, welcher in dieser Zone seinen Standort hat. Als gleichermassen Betroffene gelten Personen, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
+- c) \* andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene Personen für einen auf ihren Namen eingetragenen leichten Motorwagen, welcher in dieser Zone seinen Standort hat. Als gleichermassen Betroffene gelten Personen, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
 
-<sup>3</sup> Für Fahrzeuge, welche von mehreren Personen mit verschiedenen Wohn- und/oder Geschäftssitzen benutzt werden, wird lediglich eine Anwohnerinnen- oder Anwohnerparkkarte für leichte Motorwagen erteilt. Als bezugsberechtigt gilt die oder der im Fahrzeugausweis eingetragene Halterin oder Halter.
+<sup>3</sup> Für Fahrzeuggemeinschaften dürfen Personen nach Abs. 2 lit. a und c für einen leichten Motorwagen Anwohnerinnen- und Anwohnerparkkarten auf ihre Wohnsitzadresse gemäss Abs. 4 beziehen, sofern der leichte Motorwagen auf ein Mitglied der Fahrzeuggemeinschaft eingelöst und keines der Mitglieder Halterin oder Halter eines weiteren leichten Motorwagens ist. Das Verfahren zur Anerkennung als Fahrzeuggemeinschaft regelt die Kantonspolizei, Abteilung Verkehr. \*
 
 <sup>4</sup> Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen können für folgende Parkkarten-Zonen bezogen werden:
 
-- a) für die Zone, in welcher das Fahrzeug seinen Standort hat;
+- a) \* für die Zone, in welcher das Fahrzeug seinen Standort oder bei Fahrzeuggemeinschaften das Mitglied der Fahrzeuggemeinschaft seinen Wohnsitz hat;
 - b) für eine angrenzende Zone, sofern diese auf derselben Rheinseite liegt.
 
 <sup>5</sup> Eine Anwohnerinnen- oder Anwohnerparkkarte für leichte Motorwagen kann höchstens für zwei Parkkarten-Zonen erteilt werden. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende Parkkarten-Zone erworben werden.
 
 <sup>6</sup> Für Inhaberinnen und Inhaber einer Gewerbeparkkarte kann ausnahmsweise eine Anwohnerinnen- oder Anwohnerparkkarte für einen schweren Motorwagen bewilligt werden, falls die Dimension des Fahrzeugs ein Parkieren im städtischen Raum zulässt.
 
-###### § 6 Anwohnerinnen- und Anwohnerparkkarten für Motorräder
-
-<sup>1</sup> Anwohnerinnen- und Anwohnerparkkarten für Motorräder werden im Gebiet der Gebührenpflicht für Motorräder erteilt. Das Gebiet ist unterteilt in die beiden Parkkarten-Zonen "Grossbasel" und "Kleinbasel". Das Gebiet ist im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012-01c vom 25. Juli 2013 dargestellt.
-
-<sup>2</sup> Im Gebiet der Gebührenpflicht für Motorräder berechtigt die Anwohnerinnen- und Anwohnerparkkarte für Motorräder zum Überschreiten der maximalen Parkdauer auf gebührenpflichtigen Parkflächen für Motorräder.
-
-<sup>3</sup> Zum Bezug von Anwohnerinnen- und Anwohnerparkkarten für Motorräder sind berechtigt:
-
-- a) schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen und Anwohner für jedes auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelöste Motorrad, sofern das Fahrzeug in dieser Zone seinen Standort hat;
-- b) \* ansässige Geschäftsbetriebe für jedes auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelöste Motorrad, sofern das Fahrzeug in dieser Zone seinen Standort hat. Bei ansässigen oder ausserkantonalen Geschäftsbetrieben mit einem Lenkereintrag im Fahrzeugausweis gilt die im Eintrag genannte Lenkeradresse als Standort des Fahrzeuges;
-- c) \* andere von der monetären Parkraumbewirtschaftung für Motorräder einer Parkkarten-Zone gleichermassen betroffene Personen für jedes auf ihren Namen eingetragene Motorrad, welches in dieser Zone seinen Standort hat. Als gleichermassen Betroffene gelten Personen, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
-
-<sup>4</sup> Für Fahrzeuge, welche von mehreren Personen mit verschiedenen Wohnsitzen benutzt werden, wird lediglich eine Anwohnerinnen- oder Anwohnerparkkarte für Motorräder erteilt. Als bezugsberechtigt gilt die oder der im Fahrzeugausweis eingetragene Halterin oder Halter.
-
-<sup>5</sup> Eine Anwohnerinnen- oder Anwohnerparkkarte für Motorräder kann nur für diejenige Zone erteilt werden, wo das Fahrzeug seinen Standort hat.
+###### § 6 \* …
 
 ###### § 7 Pendlerinnen- und Pendlerparkkarten[^4]
 
@@ -196,7 +182,7 @@ beschliesst:
 - c) auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten und länger zulassen, für maximal zwei Stunden;
 - d) in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften verboten ist, für maximal eine Stunde.
 
-<sup>2</sup> Zum Bezug von Ärztinnen- und Ärzteparkkarten berechtigt sind Ärztinnen und Ärzte, welche die ärztliche Grundversorgung sicherstellen und regelmässig Pikettdienste oder Hausbesuche bei im Kanton Basel-Stadt wohnhaften Patientinnen und Patienten vornehmen.
+<sup>2</sup> Zum Bezug von Ärztinnen- und Ärzteparkkarten berechtigt sind praktizierende Ärztinnen und Ärzte, welche regelmässig Pikettdienste oder Hausbesuche bei im Kanton Basel-Stadt wohnhaften Patientinnen und Patienten leisten. \*
 
 <sup>3</sup> Die Ärztinnen- und Ärzteparkkarte gilt nur für einen auf den Namen und Adresse der Ärztin oder des Arztes bzw. auf die Praxis eingelösten leichten Motorwagen und darf nur von der Ärztin oder dem Arzt im Pikettdienst oder während des Hausbesuches am Einsatzort verwendet werden.
 
@@ -226,6 +212,8 @@ beschliesst:
 
 <sup>2</sup> Es ist Sache der gesuchstellenden Person, die Bezugsberechtigung nach den Vorgaben der Behörde mit geeigneten Mitteln nachzuweisen. Sie hat dabei vollständige und wahre Angaben zu machen.
 
+<sup>3</sup> Zur Prüfung der Bezugsberechtigung von Parkkarten nach § 9<sup>quinquies</sup> kann die Abteilung Verkehr die medizinischen Dienste des Gesundheitsdepartements schriftlich oder mündlich und unter Vorlage von Gesuchsunterlagen konsultieren. \*
+
 ## IV. Gültigkeit
 
 ###### § 11 Gültigkeit von Parkkarten \*
@@ -234,7 +222,7 @@ beschliesst:
 
 <sup>2</sup> Das Datum für den Beginn der Gültigkeit von Parkkarten für Motorwagen ist frei wählbar. Ausgenommen hiervon ist die Marktparkkarte, welche für ein Kalenderjahr gilt. \*
 
-<sup>3</sup> Anwohnerinnen- und Anwohnerparkkarten für Motorräder gelten für ein Kalenderjahr.
+<sup>3</sup> … \*
 
 ###### § 12 Änderung und Wegfall der Bezugsvoraussetzungen
 
@@ -276,9 +264,7 @@ beschliesst:
   -  Fr. 70
   -  …
   -  …
-- d) Für die Besucherinnen- und Besucherparkkarte
-  -  Fr. 10
-  -  Fr. 6
+- d) \* …
 - e) Für die Gewerbeparkkarte
   -  Fr. 15
   -  …
@@ -306,6 +292,12 @@ beschliesst:
 
 <sup>3</sup> Wird eine Parkkarte vor Ablauf der Gültigkeit zurückgegeben, so wird die Nutzungsgebühr für ganze, nicht beanspruchte Monate, abzüglich einer Bearbeitungsgebühr von Fr. 20, zurückerstattet. Bei der Marktparkkarte ist eine Rückzahlung der Gebühr ausgeschlossen. \*
 
+###### § 15 <sup>bis</sup> \* Gebühren für Halbtages- und Tagesparkkarten
+
+<sup>1</sup> Für die Besucherinnen- und Besucherparkkarte wird eine Gebühr von Fr. 20 pro Tag und Fr. 12 pro Halbtag erhoben.
+
+<sup>2</sup> Pro Fahrzeug können pro Kalenderjahr bis zu 12 kontrollschildgebundene Besucherinnen- und Besucherparkkarten zum halben Preis bezogen werden.
+
 ## VI. Gewerbeparkkarten im Paket
 
 ###### § 16
@@ -332,13 +324,9 @@ beschliesst:
 
 <sup>3</sup> Der Kanton orientiert sich bei den Parkgebühren für gebührenpflichtige Parkplätze an Kantonsstrassen in den Landgemeinden an den Gebührentarifen der Gemeinden.
 
-<sup>4</sup> Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt.[^6]
+<sup>4</sup> Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01d vom 21.11.2017 dargestellt.[^6] \*
 
-###### § 19 Motorräder
-
-<sup>1</sup> Für das Parkieren gegen Gebühr während der ersten 30 Minuten werden Kontrollgebühren von Fr. 0.50 erhoben, für jede weitere Stunde ist eine Gebühr von Fr. 0.50 zu bezahlen.
-
-<sup>2</sup> Gebührenpflichtige Parkplätze werden im Gebiet mit hohem Parkierdruck durch Motorräder erstellt. Das Gebiet ist im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, BVD, Nr. 2012–01c vom 25.07.2013 dargestellt.[^7]
+###### § 19 \* …
 
 # D. Strafbestimmung
 
@@ -352,11 +340,11 @@ beschliesst:
 
 <sup>1</sup> Nach bisherigem Recht ausgestellte Parkkarten behalten ihre Gültigkeit bis zu ihrem Ablauf.
 
-<sup>2</sup> Bis zur tatsächlichen Umsetzung der neuen Verkehrsanordnungen (z.B. Signalisationen, Markierungen, Parkuhren) werden die Gebühren für das gebührenpflichtige Parkieren auch nach Inkrafttreten dieser Verordnung gemäss den bisherigen Vorschriften erhoben.
+<sup>2</sup> … \*
 
-Schlussbestimmung
+*Schlussbestimmung*
 
-Diese Änderung ist zu publizieren. Sie wird am 1. August 2016 wirksam.
+Diese Teilrevision ist zu publizieren. Sie wird mit Ausnahme von § 15 Abs. 1 lit. a – c und lit. e – j, Abs. 2 und Abs. 3 am 1. März 2019 in Kraft gesetzt. § 15 Abs. 1 lit. a – c und lit. e – j, Abs. 2 und Abs. 3 wird am 1. Januar 2019 in Kraft gesetzt.
 
 KB 23.08.2014
 
@@ -379,7 +367,6 @@ KB 23.08.2014
 | 21.06.2016 | 01.08.2016 | § 4 Abs. 1, lit. i) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 4 Abs. 1, lit. j) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 5 Abs. 2, lit. b) | geändert | KB 30.07.2016 |
-| 21.06.2016 | 01.08.2016 | § 5 Abs. 2, lit. c) | geändert | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 6 Abs. 3, lit. b) | geändert | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 6 Abs. 3, lit. c) | geändert | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 9 Abs. 1 | geändert | KB 30.07.2016 |
@@ -402,9 +389,22 @@ KB 23.08.2014
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 1, lit. h) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 1, lit. i) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 1, lit. j) | eingefügt | KB 30.07.2016 |
-| 21.06.2016 | 01.08.2016 | § 15 Abs. 3 | geändert | KB 30.07.2016 |
+| 30.10.2018 | 01.03.2019 | § 2 Abs. 2 | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 3 Abs. 6 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 3 Abs. 6, lit. a) | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 3 Abs. 6, lit. b) | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 4 Abs. 1, lit. b) | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 5 Abs. 2, lit. a) | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 5 Abs. 2, lit. c) | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 5 Abs. 3 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 5 Abs. 4, lit. a) | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 6 | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 9<sup>quinquies</sup> Abs. 2 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 10 Abs. 3 | eingefügt | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 11 Abs. 3 | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 | Titel geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 15 Abs. 1 | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a) | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a), 1. | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a), 2. | aufgehoben | KB 03.11.2018 |
@@ -414,6 +414,7 @@ KB 23.08.2014
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 1. | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 2. | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 15 Abs. 1, lit. d) | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 1. | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 2. | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 3. | aufgehoben | KB 03.11.2018 |
@@ -431,7 +432,13 @@ KB 23.08.2014
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. j), 2. | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. j), 3. | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 2 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 15 Abs. 2 | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.01.2019 | § 15 Abs. 3 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 15 Abs. 3 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 15 <sup>bis</sup> | eingefügt | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 18 Abs. 4 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 19 | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.03.2019 | § 21 Abs. 2 | aufgehoben | KB 03.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -440,17 +447,26 @@ KB 23.08.2014
 | Erlass | 19.08.2014 | 01.01.2015 | Erstfassung | KB 23.08.2014 |
 | Erlasstitel | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 1 Abs. 1 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
+| § 2 Abs. 2 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 3 Abs. 1 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 3 Abs. 2 | 21.06.2016 | 01.08.2016 | aufgehoben | KB 30.07.2016 |
 | § 3 Abs. 3 | 21.06.2016 | 01.08.2016 | aufgehoben | KB 30.07.2016 |
+| § 3 Abs. 6 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 3 Abs. 6, lit. a) | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
+| § 3 Abs. 6, lit. b) | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 3 Abs. 8 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 4 Abs. 1, lit. b) | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 4 Abs. 1, lit. f) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 4 Abs. 1, lit. g) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 4 Abs. 1, lit. h) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 4 Abs. 1, lit. i) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 4 Abs. 1, lit. j) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 5 Abs. 2, lit. a) | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
 | § 5 Abs. 2, lit. b) | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
-| § 5 Abs. 2, lit. c) | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
+| § 5 Abs. 2, lit. c) | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 5 Abs. 3 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 5 Abs. 4, lit. a) | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 6 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 6 Abs. 3, lit. b) | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 6 Abs. 3, lit. c) | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 7 Abs. 3<sup>bis</sup> | 17.03.2015 | 29.03.2015 | eingefügt | KB 28.03.2015 |
@@ -461,17 +477,21 @@ KB 23.08.2014
 | § 9<sup>ter</sup> | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 9<sup>quater</sup> | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 9<sup>quinquies</sup> | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 9<sup>quinquies</sup> Abs. 2 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
 | § 9<sup>sexies</sup> | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 10 Abs. 3 | 30.10.2018 | 01.03.2019 | eingefügt | KB 03.11.2018 |
 | § 11 | 21.06.2016 | 01.08.2016 | Titel geändert | KB 30.07.2016 |
 | § 11 Abs. 1 | 17.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
 | § 11 Abs. 1 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 11 Abs. 2 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
+| § 11 Abs. 3 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 13 Abs. 1 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
 | § 13 Abs. 2 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 13 Abs. 3 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 13 Abs. 4 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 15 | 30.10.2018 | 01.01.2019 | Titel geändert | KB 03.11.2018 |
 | § 15 Abs. 1 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. a) | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. a), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. a), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
@@ -481,6 +501,7 @@ KB 23.08.2014
 | § 15 Abs. 1, lit. c), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. c), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. c), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. d) | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. e), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. e), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. e), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
@@ -503,8 +524,13 @@ KB 23.08.2014
 | § 15 Abs. 1, lit. j), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. j), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 2 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
-| § 15 Abs. 3 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
+| § 15 Abs. 2 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 3 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 3 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 15 <sup>bis</sup> | 30.10.2018 | 01.03.2019 | eingefügt | KB 03.11.2018 |
+| § 18 Abs. 4 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
+| § 19 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
+| § 21 Abs. 2 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 
 [^1]: SG 724.100
 [^2]: SG 780.100.
@@ -512,4 +538,3 @@ KB 23.08.2014
 [^4]: § 7 Titel: Redaktionell berichtigt (Pendlerinnen- und Pendlerkarten in Pendlerinnen- und Pendlerparkkarten).
 [^5]: § 7 Abs. 3<sup>bis</sup>: Redaktionell berichtigt (Pendlerinnenkarten in Pendlerinnenparkkarten).
 [^6]: § 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-[^7]: § 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
