@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/66792/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/66794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 1998 (Stand 1. Januar 2015)
+vom 23. Juni 1998 (Stand 1. März 2019)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -34,7 +34,7 @@ Funktionswert
 Der Funktionswert einer Stelle ergibt sich aus der Summe der Einzelbewertungen.
 2
 
-Die Funktionswerte der Stellen sowie die Zuordnung zu den Funktionsstufen werden durch das Personalamt in einer Liste festgehalten.
+Die Funktionswerte der Stellen sowie die Zuordnung zu den Funktionsstufen werden in Anhang E zusammengefasst und durch das Personalamt in einer Liste festgehalten. *
 Art. 3
 
 Bewertung von Stellen
@@ -97,20 +97,46 @@ Rahmen für die individuelle leistungsgerechte Lohnentwicklung.
 
 Innerhalb der Leistungslohnbänder werden die Lohnleitlinien gemäss
 Anhang B festgelegt.
-2.2. Gesamtbeurteilung
-Art. 7
+Art. 6a *
 1
 
+Festlegung des Lohns
+
+Im Rahmen des Lohnminimums und -maximums des der Stelle zugeordneten Leistungslohnbandes wird der Lohn der Mitarbeitenden aufgrund
+folgender Kriterien festgelegt:
+a.
+individuelle Kriterien:
+1.
+Lage im Lohnband,
+2.
+Lebensalter,
+3.
+Leistung und Verhalten (wird bei der erstmaligen Lohnfestsetzung durch "für die Stelle erhebliche Berufserfahrung" ersetzt);
+
+2
+
+141.111
+b.
+
+Kriterien zur Systemsteuerung:
+1.
+Lohnleitlinien,
+2.
+Quervergleiche,
+3.
+zu Verfügung stehende Lohnsumme.
+
+2.2. Gesamtbeurteilung
+Art. 7
+
 Personalgespräch
+
+1
 
 Das Personalgespräch zur Leistungsbeurteilung ist rechtzeitig vor der
 jährlichen Berechnung der Lohnvorschläge, die nach der Verabschiedung
 des Staatsvoranschlages durch den Kantonsrat erfolgt, für das folgende
 Jahr zu führen.
-
-2
-
-141.111
 Art. 8
 
 Gesamtbeurteilung
@@ -135,6 +161,10 @@ zuständigen Stelle bestimmt werden.
 2
 
 Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im Hinblick auf die Lohngerechtigkeit im Quervergleich vor dem Personalgespräch mit den indirekten Vorgesetzten.
+
+3
+
+141.111
 Art. 9
 
 Berechnung der persönlichen Lohnentwicklung
@@ -149,18 +179,13 @@ Die persönliche Lohnentwicklung wird mittels einer Lohnentwicklungsmatrix gemä
 vom Regierungsrat den Ausprägungskombinationen der zwei unabhängigen Variablen (Position und Gesamtbeurteilung) Indexzahlen zugeordnet.
 Die Indexzahl 100 entspricht dabei dem Prozentsatz, den der Regierungsrat aufgrund des Voranschlags für leistungsbezogene Lohnanpassungen
 zur Verfügung stellt.
-
-3
-
-141.111
 3
 
 Für Angestellte, deren Lohn auf Grund einer aufsteigenden Lohnleitlinie
 zu berechnen ist, wird zusätzlich zum Ergebnis gemäss Absatz 2 das Ergebnis des Berechnungsfaktors addiert. Der Berechnungsfaktor bemisst
-sich einerseits an der Lohnentwicklungsmatrix, anderseits am Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für
-die individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist. Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis
-100 Prozent eingestellt werden. Der Regierungsrat legt fest, wie stark der
-Berechnungsfaktor gewichtet wird. *
+sich einerseits an der Lohnentwicklungsmatrix, anderseits am Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für die individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist.
+Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
+eingestellt werden. Der Regierungsrat legt fest, wie stark der Berechnungsfaktor gewichtet wird. *
 Art. 10
 
 Berechnung der Löhne für das Folgejahr
@@ -181,22 +206,21 @@ gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den 
 zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
 gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne
 werden auf zehn Franken gerundet.
+
+4
+
+141.111
 Art. 11
 
 Lohnanpassungen durch die Vorgesetzten *
 
 1
 
-Die vom Personalamt aufgrund von Art. 10 dieser Ausführungsbestimmungen berechneten Lohnvorschläge werden den Vorgesetzten
-schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen,
-sind dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme gebunden.
+Die vom Personalamt aufgrund von Art. 10 dieser Ausführungsbestimmungen berechneten Lohnvorschläge werden den Vorgesetzten schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen, sind dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme
+gebunden.
 2
 
 Die Lohnliste wird von den direkten und indirekten Vorgesetzten unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
-
-4
-
-141.111
 3. Prämien
 Art. 12
 
@@ -234,10 +258,14 @@ Leistungsprämien für besondere Gruppenleistungen
 Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
 nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
 aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft mit einer Gruppenleistungsprämie gewürdigt werden.
+5
+
+141.111
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
-Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung entscheidet der Departementsvorsteher oder die Departementsvorsteherin.
+Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung entscheidet
+der Departementsvorsteher oder die Departementsvorsteherin.
 Art. 15
 
 Anerkennungsprämien
@@ -246,9 +274,6 @@ Anerkennungsprämien
 
 Anerkennungsprämien für persönliche Leistungen im Einzelfall werden
 vom direkten Vorgesetzten gewährt, wenn kurzfristig besondere Leistungen erbracht und ausserordentliche Arbeitseinsätze geleistet wurden.
-5
-
-141.111
 2
 
 Anerkennungsprämien können über das Personalamt beschafft werden.
@@ -321,7 +346,9 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 - Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS
 2012, 73),
 - Nachtrag vom 22. September 2014, in Kraft seit 1. Januar 2015 (OGS
-2014, 41)
+2014, 41),
+- Nachtrag vom 22. Januar 2019, in Kraft seit 1. März 2019 (OGS 2019,
+14)
 
 7
 
@@ -403,6 +430,9 @@ geändert
 22.09.2014
 22.09.2014
 22.09.2014
+22.01.2019
+22.01.2019
+22.01.2019
 
 01.01.2003
 01.01.2009
@@ -411,6 +441,9 @@ geändert
 01.01.2015
 01.01.2015
 01.01.2015
+01.03.2019
+01.03.2019
+01.03.2019
 
 Art. 4
 Art. 4 Abs. 1
@@ -419,6 +452,9 @@ Art. 11
 Art. 9 Abs. 3
 Art. 10 Abs. 1
 Anhang 1
+Art. 2 Abs. 2
+Art. 6a
+Anhang 1
 
 totalrevidiert
 geändert
@@ -426,6 +462,9 @@ geändert
 Titel geändert
 geändert
 geändert
+Inhalt geändert
+geändert
+eingefügt
 Inhalt geändert
 
 OGS 2002,
@@ -437,6 +476,9 @@ OGS 2008, 99
 OGS 2014, 41
 OGS 2014, 41
 OGS 2014, 41
+OGS 2019, 14
+OGS 2019, 14
+OGS 2019, 14
 
 8
 
@@ -454,26 +496,31 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 2 Abs. 2
 Art. 4
 Art. 4 Abs. 1
 Art. 6 Abs. 2
 
 23.06.1998
+22.01.2019
 18.03.2003
 09.09.2008
 10.12.2002
 
 01.01.1999
+01.03.2019
 01.01.2003
 01.01.2009
 01.01.2003
 
 Erstfassung
+geändert
 totalrevidiert
 geändert
 geändert
 
 Art. 6 Abs. 2
+Art. 6a
 Art. 8 Abs. 1, c.
 Art. 9 Abs. 3
 Art. 9 Abs. 3
@@ -487,8 +534,10 @@ Art. 10 Abs. 2,
 b.
 Art. 11
 Anhang 1
+Anhang 1
 
 09.09.2008
+22.01.2019
 02.11.1999
 12.12.2000
 22.09.2014
@@ -497,6 +546,7 @@ Anhang 1
 02.11.1999
 
 01.01.2009
+01.03.2019
 01.01.2000
 01.01.2001
 01.01.2015
@@ -505,6 +555,7 @@ Anhang 1
 01.01.2000
 
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -513,11 +564,13 @@ geändert
 geändert
 
 OGS 1999, 33
+OGS 2019, 14
 OGS 2003, 14
 OGS 2008, 72
 OGS 2002,
 74/77
 OGS 2008, 72
+OGS 2019, 14
 OGS 1999, 109
 OGS 2000, 57
 OGS 2014, 41
@@ -543,460 +596,292 @@ OGS 1999, 109
 
 25.11.2008
 22.09.2014
+22.01.2019
 
 01.01.2009
 01.01.2015
+01.03.2019
 
 Titel geändert
+Inhalt geändert
 Inhalt geändert
 
 OGS 2008, 99
 OGS 2014, 41
+OGS 2019, 14
 
 9
 
 141.111
 
-Anhang A:
-Merkmalskatalog (BSG), Stand 23. Juni 1998
+Anhang A1:
+Merkmalskatalog (BSG)
 Merkmal für Bewertung
 
 Ausprägung und Bewertung
 
 A Ausbildung und Weiterbildung
 
-1: Minimale Schulbildung, kurze
-Einarbeitung
-2: Anerkannte Anlehre oder längere
-Einarbeitung
-3: Abgeschlossene Berufslehre, Handelsdiplom (auch Bürolehre und
-«Zweitberuf»)
-4: Mittelschule (Matura, Lehrerseminar)
-oder Berufsausbildung mit intensiver
-Weiterbildung
-5: Höhere Berufsbildung (HTL, HWV,
-eidg. Buchhalterdiplom,
-Sekundarlehrerdiplom)
-6: Hochschule, Universität
+1: Minimale Schulbildung, kurze Einarbeitung, Anlehre
+2: Eidgenössisches Berufsattest (EBA)
+3: Eidgenössisches Fähigkeitszeugnis (EFZ) und/oder Matura
+4: Höhere Berufsbildung (eidg. Fachausweis)
+5: Höhere Berufsbildung (eidg. Diplom) oder Hochschulabschluss (Bachelor)
+6: Hochschulabschluss (Master)
 
-B Praktische Erfahrung (soweit 1: Tage bis Wochen
-relevant für die Stelle)
-2: 1 – 2 Jahre Berufspraxis
-3: 3 – 5 Jahre Berufspraxis bzw.
-eingehende Erfahrung auf
-Spezialgebiet
-4: Eingehende Erfahrung auf einigen
-Gebieten
-C Geistige Beweglichkeit (evtl. 1: Nicht speziell, es stellen sich Routinebesondere manuaufgaben
-elle Geschicklichkeit)
-2: Mittel, bewährte Methoden stehen zur
-Verfügung
-3: Hoch, wenig Rückgriff auf bewährte
-Muster möglich
-4: Sehr hoch, innovative Probleme
-dominieren, hohe Kreativität verlangt
-D Körperliche Beanspruchung 1: Gering, wechselnde Positionen mit
-leichter Körperbelastung
-2: Arbeitsausführung
-oft
-stehend,
-dauernde mittlere Körperbelastung
-3: Erhebliche
-Körperbelastung
-über
+B Notwendige funktionsrelevante
+Erfahrung
+
+1: Funktionsrelevante Erfahrung erwünscht
+2: 2 bis 3 Jahre
+3: 4 bis 7 Jahre
+4: Langjährige Erfahrung (mehr als 7 Jahre)
+
+C Kommunikationsfähigkeit (Flexibilität
+der Kommunikation, Schwierigkeitsgrad der Botschaft, Sprachen)
+
+1: Keine speziellen Anforderungen
+2: Mittel, im Rahmen solider Berufspraxis
+3: Hohe Anforderungen
+4: Sehr hohe Anforderungen
+
+D Körperliche Beanspruchung
+
+1: Gering, wechselnde Positionen mit leichter Körperbelastung
+
+1
+
+Fassung Anhang A gemäss Nachtrag vom 22. Januar 2019
 
 141.111
 
-längere Zeit oder starke kurzzeitige
+2: Arbeitsausführung oft stehend, dauernde mittlere Körperbelastung
+3: Erhebliche Körperbelastung über längere Zeit oder starke kurzzeitige
 Belastung
-4: Starke Körperbelastung über längere
-Zeit
-E Vielfalt des Aufgabenbereichs
+4: Starke Körperbelastung über längere Zeit
+E Umfang, Vielfalt des Aufgabenbereichs 1: Gering, homogene Materie
+2: Mittel, innerhalb eines Berufsgebiets
+3: Hoch, heterogener Aufgabenkomplex
+4: Sehr hoch, verschiedenste Disziplinen
+F Bestimmtheit der Aufgabenerfüllung
 
-1: Gering, homogene Materie
-2: Mittel,
-noch
-im
-Rahmen
-der
-bewerteten Ausbildung
-3: Hoch, auch Zusatz- oder benachbarte
-Gebiete
-4: Sehr
-hoch,
-ausgesprochen
-heterogener Aufgabenkomplex
-
-F Bestimmtheit der Aufgabenerledigung/Problemlösung
-
-1: Arbeitsausführung
-nach
-klaren
-Vorgaben,
-eindeutige
-Handlungsabläufe
-2: Arbeitsausführung nach bekannten
-(Berufs-)Regeln
-3: Arbeitsausführung
-nach
-umfangreichen,
-vielfältigen
-Grundlagen bzw. Regeln
-4: Einzelfälle werden im Rahmen von
-groben Richtlinien und Usanzen
-selbständig bearbeitet
-5: Ziele sind bekannt, Zeitpunkt und Art
-der Massnahmen müssen selbständig
+1: Arbeitsausführung nach klaren Vorgaben, eindeutige Handlungsabläufe
+2: Arbeitsausführung nach bekannten Regeln und/oder Prozessen
+3: Arbeitsausführung nach generellen und/oder vielfältigen Grundlagen
+4: Im Rahmen von Richtlinien, Normen und Usanzen
+5: Ziele sind bekannt, Zeitpunkt und Art der Massnahmen müssen selbständig
 bestimmt werden
-6: Es liegen nur allgemeine Ziele vor.
-Teilziele und Massnahmen müssen
+6: Es liegen nur allgemeine Ziele vor. Teilziele und Massnahmen müssen
 selbständig abgeleitet werden
 
-GSchwierigkeitsgrad der
-Entscheidungen
+G Schwierigkeitsgrad der
+Entscheidungssituationen
 
-1: Keine eigentlichen Entscheide zu
-treffen
-2: Beurteilungskriterien und Folgen der
-Entscheide
-eindeutig.
-Entscheide
+1: Keine eigentlichen Entscheide zu treffen
+2: Beurteilungselemente und Folgen der Entscheide klar. Entscheide
 wiederholen sich häufig
-3: Beurteilungskriterien und Folgen der
-Entscheide gut zu bestimmen
-4: Entscheide basieren zum Teil auf
-ungewissen Annahmen. Erfahrungswerte bekannt. Entscheidungsfolgen
-bestimmbar
+3: Beurteilungselemente und Folgen der Entscheide gut zu bestimmen
+4: Entscheide basieren zum Teil auf ungewissen Annahmen. Erfahrungswerte
+bekannt.
 
 141.111
 
-5: Entscheide basieren wesentlich auf
-ungewissen
-Annahmen.
-Entscheidungsfolgen
-weitgehend
-bestimmbar
-6: Entscheide sind sehr komplex und
-risikoreich, Entscheidungsfolgen nur
-abschätzbar
-H Schwierigkeitsgrad der
-Realisierung
+5: Entscheide sind im allgemeinen komplex und häufig neuartig
+6: Entscheide sind sehr komplex und risikoreich
+H Schwierigkeitsgrad der Realisierung
 
-1: Realisierung
-erfordert
-keine
-besonderen Vorbereitungen
-2: Realisierung erfordert eine gute
-Arbeitsvorbereitung
-3: Realisierung erfordert eine gute
-dispositive Planung
-4: Realisierung erfordert Organisation
-und Planung
+1: Realisierung erfordert keine besonderen Vorbereitungen/Planung
+2: Realisierung erfordert eine gute Arbeitsvorbereitung
+3: Realisierung erfordert eine organisatorische Planung mit einem Zeithorizont
+von bis zu einigen Monaten
+4: Realisierung erfordert eine komplexe Planung mit einem Zeithorizont von
+einem bis mehreren Jahren
 
-I Ausführungsverantwortung («selber machen»)
+I
 
-1: Keine
-oder
-sehr
-geringe
-Verantwortung
-(unmittelbare
-Kontrollen durch Chef)
-2: Für Sorgfalt und/oder erhebliche
-Sachmittel (häufige Kontrollen)
-3: Für Richtigkeit und/oder erhebliche
-Finanzmittel (gelegentliche Kontrollen)
-4: Für hohe Leistungsqualität und/oder
-sehr grossen Nutzen (gelegentliche
-Kontrollen)
+1: Verantwortung für Sorgfalt und/oder benötigte Sachmittel mit geringem Wert.
+Häufige Kontrollen durch vorgesetzte Person
+2: Verantwortung für (formale) Richtigkeit und/oder Sachmittel mit erhöhtem
+finanziellen Wert. Gelegentliche Kontrollen durch vorgesetzte Person
+3: Verantwortung für fachliche Richtigkeit und/oder Finanz-/Sachmittel mit
+erheblichem finanziellen Wert oder Verantwortung für grosse Projekte
+4: Integrierte Qualitäts- und Finanz-/Ressourcenverantwortung für Leistungen
+mit zentraler Bedeutung für die gesamte Verwaltung
 
-J Führungsverantwortung (u.U. 1: Keine Verantwortung
-auch Durchset2: Teilweise vorhanden, als Stellvertreter
-zung nach aussen)
-3: Vorhanden, Folgen sofort feststellbar,
-wenige Unterstellte
-4: Mittel, gut überblickbar, mehrere
-Unterstellte
-5: Hoch, Überblick nicht leicht. Viele
-Unterstellte
-6: Sehr hoch, Überblick anspruchsvoll,
-Folgen nur längerfristig feststellbar
-K Eigenständige Fachbzw. Projektverantwortung (auch als Korrektiv)
+Ausführungsverantwortung
 
-1: Geringe
-oder
-nicht
-spezielle
-Verantwortung
-2: Mittel,
-im
-Berufsrahmen
-Chef
-vorhanden
+J Führungsverantwortung und
+Durchsetzung
+
+1: Keine Verantwortung
+2: Keine direkte Führungsverantwortung, lediglich indirekt als Stellvertreter
+3: Vorhanden, Folgen sofort feststellbar, wenige Unterstellte
+4: Mittel, gut überblickbar, mehrere Unterstellte
+5: Hoch, Überblick nicht leicht. Viele Unterstellte
+6: Sehr hoch, Überblick anspruchsvoll, komplexer Führungsbereich
 
 141.111
 
-3: Hoch, repräsentiert Fachgebiet
-4: Sehr hoch, steht für Fachgebiet
-«gerade»
-L Arbeitsbedingungen (Umwelt, 1: Gute Arbeitsbedingungen
-Stress)
+K Eigenständige Fach- bzw.
+Projektverantwortung
+
+1: Geringe, nicht spezielle Verantwortung, bekannte Problemlage
+2: Mittel, Anspruchsvolle Verantwortung/Problemlage
+3: Hoch, komplexe Verantwortung/Problemlage
+4: Sehr hoch, oft strategische/politische Problemlage
+
+L Arbeitsbedingungen: Umwelt,
+Arbeitszeit, Stresseinflüsse
+
+1: Im allgemeinen gute Arbeitsbedingungen
 2: Manchmal Beeinträchtigung
-3: Oft und länger Beeinträchtigung
-4: Dauernd Beeinträchtigung, manchmal
-Extrembedingungen
+3: Häufig starke Beeinträchtigung
+4: Dauernd starke Beeinträchtigung
 
 141.111
 
-Anhang B: 1
+Anhang B:2
 
 Funktionsstufen und Lohnleitlinien
 Lohnerhöhungen
 Funktionsstufe
-
-Funktionswert
-
-Startjahr
-
-Lohnminimum
-
 1
-
-15 - 17
-
-19
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
 
 2
 
+Funktionswert
+15 - 17
 18 - 21
-
-19
-
-3
-
 22 - 23
-
-4
-5
-
-Lohnmaximum
-
-1.-5.
-Jahr
-
-6.-10.
-Jahr
-
-11.-15.
-Jahr
-
-16.-20.
-Jahr
-
-3‘560
-
-2.5%
-
-2.0%
-
-2.0%
-
-1.5%
-
-5'696
-
-3‘920
-
-2.5%
-
-2.0%
-
-2.0%
-
-1.5%
-
-6'272
-
-20
-
-4‘310
-
-3.0%
-
-2.5%
-
-1.5%
-
-1.0%
-
-6'896
-
 24 - 25
-
-22
-
-4‘750
-
-3.0%
-
-2.5%
-
-1.5%
-
-1.0%
-
-7'600
-
 26 - 27
-
-22
-
-5'250
-
-3.0%
-
-2.5%
-
-1.5%
-
-1.0%
-
-8'400
-
-6
-
 28 - 29
-
-25
-
-5'810
-
-3.5%
-
-2.5%
-
-1.5%
-
-0.5%
-
-9'296
-
-7
-
 30 - 31
-
-25
-
-6'470
-
-3.5%
-
-2.5%
-
-1.5%
-
-0.5%
-
-10'352
-
-8
-
 32 - 33
-
-25
-
-7'130
-
-3.5%
-
-2.5%
-
-1.5%
-
-0.5%
-
-11'408
-
-9
-
 34 - 35
-
-28
-
-7'880
-
-4.0%
-
-3.0%
-
-1.0%
-
-0.0%
-
-12'608
-
-10
-
 36 - 37
-
-28
-
-8'690
-
-4.0%
-
-3.0%
-
-1.0%
-
-0.0%
-
-13'904
-
-11
-
 38 - 39
-
-28
-
-9'530
-
-4.0%
-
-3.0%
-
-1.0%
-
-0.0%
-
-15'248
-
-12
-
 40 - 41
 
+Startjahr
+
+19
+19
+20
+22
+22
+25
+25
+25
+28
+28
+28
 28
 
+Lohnminimum
+3‘560
+3‘920
+4‘310
+4‘750
+5'250
+5'810
+6'470
+7'130
+7'880
+8'690
+9'530
 10'470
 
+Lohnmaximum
+1.-5. Jahr
+2.5%
+2.5%
+3.0%
+3.0%
+3.0%
+3.5%
+3.5%
+3.5%
+4.0%
+4.0%
+4.0%
 4.0%
 
+Fassung von Anhang B gemäss Nachtrag vom 22. September 2014
+
+6.-10. Jahr
+2.0%
+2.0%
+2.5%
+2.5%
+2.5%
+2.5%
+2.5%
+2.5%
+3.0%
+3.0%
+3.0%
 3.0%
 
+11.-15. Jahr
+2.0%
+2.0%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.0%
+1.0%
+1.0%
 1.0%
 
+16.-20. Jahr
+1.5%
+1.5%
+1.0%
+1.0%
+1.0%
+0.5%
+0.5%
+0.5%
+0.0%
+0.0%
+0.0%
 0.0%
 
+5'696
+6'272
+6'896
+7'600
+8'400
+9'296
+10'352
+11'408
+12'608
+13'904
+15'248
 16'752
 
-Anhang C: 2
+141.111
+
+Anhang C:3
 Beispiel Lohnentwicklungsmatrix
 Gesamtbeurteilung
 
 Bandposition
-
-1
-2
 
 A
 
@@ -1068,13 +953,14 @@ e
 
 –125
 
-Fassung von Anhang B gemäss Nachtrag vom 22. September 2014
+Anhang D:4
+
+3
+4
+
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
+Aufgehoben durch Nachtrag vom 22. September 2014
 
 141.111
 
-Anhang D: 3
-
-3
-
-Aufgehoben durch Nachtrag vom 22. September 2014
+Anhang E: (Anhang E eingefügt durch Nachtrag vom 22. Januar 2019)
