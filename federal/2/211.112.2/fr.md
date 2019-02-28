@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20190101-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’état civil
 211.112.2
 
 (OEC)
-du 28 avril 2004 (Etat le 1er janvier 2019)
+du 28 avril 2004 (Etat le 1er mars 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 40, 43a, 44, al. 2, 45a, al. 3, 48, 103 et l’art. 6a, al. 1, titre final, du code
@@ -40,9 +40,7 @@ exécution de leurs tâches. Ce taux ne doit pas être inférieur à 40 %. Il es
 la base des opérations d’état civil uniquement.
 2 Dans les cas particulièrement fondés, le Département fédéral de justice et police
 (DFJP) peut, sur demande de l’autorité cantonale de surveillance de l’état civil
-(autorité de surveillance), accorder une dérogation pour le taux d’occupation
-minimal. L’autorité de surveillance statue sous sa seule responsabilité lorsque la
-demande porte uniquement sur le degré d’occupation d’un officier de l’état civil et
+(autorité de surveillance), accorder une dérogation pour le taux d’occupation minimal. L’autorité de surveillance statue sous sa seule responsabilité lorsque la demande porte uniquement sur le degré d’occupation d’un officier de l’état civil et
 qu’elle ne touche pas la dimension de l’arrondissement. L’exacte exécution des
 tâches doit toujours être assurée.
 3 Des arrondissements peuvent englober des communes issues de plusieurs cantons.
@@ -104,9 +102,7 @@ enregistrer des jugements ou des décisions des tribunaux ou des autorités
 administratives de leur canton;
 
 c.8 enregistrer des décisions administratives de la Confédération concernant des
-ressortissants de leur canton ou des jugements du Tribunal fédéral si la
-décision a été prise en première instance par un tribunal ou une autorité
-administrative de leur canton.9
+ressortissants de leur canton ou des jugements du Tribunal fédéral si la décision a été prise en première instance par un tribunal ou une autorité administrative de leur canton.9
 3 Ils peuvent également confier ces tâches aux offices de l’état civil ordinaires.
 4 Plusieurs cantons peuvent créer ensemble des offices de l’état civil spécialisés. Ils
 
@@ -277,9 +273,9 @@ Nouvelle teneur selon le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309).
-Nouvelle teneur selon le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
 d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
-1er fév. 2011 (RO 2018 89).
+1er fév. 2018 (RO 2018 89).
 
 211.112.2
 
@@ -490,8 +486,7 @@ Statut de vie;
 k.29 Protection de l’adulte:
 1. Constitution d’un mandat pour cause d’inaptitude et lieu de dépôt du
 mandat (art. 361, al. 3, CC),
-2. Curatelle de portée générale ou mandat pour cause d’inaptitude en
-raison d’une incapacité durable de discernement (art. 449c CC);
+2. Curatelle de portée générale ou mandat pour cause d’inaptitude en raison d’une incapacité durable de discernement (art. 449c CC);
 l.
 
 Parents:
@@ -891,10 +886,8 @@ Saisie dans le registre de l’état civil
 
 saisis au plus tard lorsqu’ils sont concernés par un fait d’état civil qui doit être
 enregistré en Suisse.
-2bis Un ressortissant étranger dont les données ne sont pas disponibles est également
-
-saisi lorsqu’il demande d’inscrire le fait qu’il a constitué un mandat pour cause
-d’inaptitude (art. 8, let. k, ch. 1).58
+2bis Un ressortissant étranger dont les données ne sont pas disponibles dans le système est également saisi lorsqu’il demande d’inscrire le fait qu’il a constitué un
+mandat pour cause d’inaptitude (art. 8, let. k, ch. 1).58
 3 Si la présentation des documents nécessaires à la saisie d’un ressortissant étranger
 
 dans le registre de l’état civil s’avère impossible ou ne peut être raisonnablement
@@ -962,23 +955,19 @@ code de procédure pénale61, de l’art. 73 de la procédure pénale militaire 
 d.
 
 les personnes dotées d’une identité d’emprunt en vertu de l’art. 14c de la loi
-fédérale du 21 mars 1997 instituant des mesures visant au maintien de la
-sûreté intérieure63;
+fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure63;
 
 e.
 
-les personnes qui recherchent et évaluent des informations sur l’étranger
-importantes en matière de politique de sécurité en vertu de l’art. 1, let. a, de
-la loi fédérale du 3 octobre 2008 sur le renseignement civil64 et qui recourent
-à cet effet à des papiers d’identité fictifs et des assertions trompeuses en vertu de l’art. 16, al. 1, de l’ordonnance du 4 décembre 2009 sur le Service de
-renseignement de la Confédération65.
+les personnes qui recherchent et évaluent des informations sur l’étranger importantes en matière de politique de sécurité en vertu de l’art. 1, let. a, de la
+loi fédérale du 3 octobre 2008 sur le renseignement civil64 et qui recourent à
+cet effet à des papiers d’identité fictifs et des assertions trompeuses en vertu
+de l’art. 16, al. 1, de l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération65.
 
-2 Les
+2 Les demandes de saisie d’une ou plusieurs identités supplémentaires dans le re-
 
-demandes de saisie d’une ou plusieurs identités supplémentaires dans le
-registre de l’état civil indiquent les données à saisir et les bases légales pertinentes.
+gistre de l’état civil indiquent les données à saisir et les bases légales pertinentes.
 Elles sont déposées dans leur version originale, sous forme écrite et signées.
-
 3 Les autorités fédérales déposent leurs demandes auprès de l’Unité Infostar (UIS)
 
 de l’Office fédéral de la justice (OFJ).66
@@ -1004,8 +993,7 @@ b.
 
 s’assure de l’identité et de la capacité civile des personnes concernées;
 
-c.69 vérifie que les données disponibles et les indications à enregistrer sont
-exactes, complètes et conformes à l’état actuel.
+c.69 vérifie que les données disponibles du système et les indications à enregistrer sont exactes, complètes et conformes à l’état actuel.
 
 61
 62
@@ -1045,7 +1033,7 @@ cas fondés.
 3 …70
 4 Il n’est pas nécessaire de produire des documents pour prouver des faits d’état civil
 
-qui sont disponibles.71
+qui sont disponibles dans le système.71
 5 L’autorité de l’état civil informe et conseille les personnes concernées, met en
 
 œuvre, au besoin, des recherches supplémentaires et peut exiger la collaboration des
@@ -1079,7 +1067,7 @@ lorsqu’il saisit un ressortissant étranger dans le registre de l’état civi
 
 b.
 
-lorsqu’il vérifie l’état des données disponibles.
+lorsqu’il vérifie l’état des données disponibles dans le système.
 
 2 Avant de recevoir la confirmation de l’exactitude des données, l’officier de l’état
 
@@ -1454,8 +1442,8 @@ une personne de nationalité suisse, l’office du canton d’origine de cette p
 
 b.
 
-à défaut, lorsque les données de la personne sont disponibles, l’office du
-canton de domicile ou du canton dans lequel une opération doit être effectuée;
+à défaut, lorsque les données de la personne sont disponibles dans le système, l’office du canton de domicile ou du canton dans lequel une opération
+doit être effectuée;
 
 c.
 
@@ -1655,8 +1643,17 @@ Art. 31
 
 Dépôt
 
-Les cantons veillent à ce que les pièces justificatives qui ont servi à l’enregistrement
-de données de l’état civil soient conservées de manière appropriée (art. 7).
+1 Les
+
+cantons veillent à ce que les pièces justificatives qui ont servi à
+l’enregistrement de données de l’état civil soient conservées de manière appropriée
+(art. 7).
+
+2 Les pièces justificatives visées à l’al. 1 qui sont transmises au Secrétariat d’État
+aux migrations en application de l’art. 2b de l’ordonnance 1 du 11 août 1999 sur
+l’asile relative à la procédure109 sont conservées par cette autorité. Elle les tient à la
+disposition des autorités de l’état civil.110
+
 Art. 32
 
 Durée de la conservation
@@ -1670,7 +1667,7 @@ Divulgation de données ressortant des pièces justificatives
 
 1 La divulgation de données ressortant des pièces justificatives est régie par les
 
-dispositions du chap. 6.109
+dispositions du chap. 6.111
 2 Les offices de l’état civil peuvent décider de restituer aux ayants droit les pièces
 
 justificatives. Celles-ci doivent être remplacées par des copies certifiées conformes à
@@ -1682,7 +1679,10 @@ l’original.
 Abrogés par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 Abrogé par le ch. II 2 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet
 au 1er janv. 2011 (RO 2010 3053).
-109 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+109 RS 142.311
+110 Introduit par le ch. III 1 de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019
+(RO 2018 2857).
+111 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
 
 23
@@ -1697,7 +1697,7 @@ Section 1
 Obligations d’annoncer
 Naissance et décès
 
-Art. 34110
+Art. 34112
 
 Naissances
 
@@ -1708,9 +1708,8 @@ si l’enfant naît dans un hôpital, dans une maison de naissance ou dans une
 institution similaire, la direction de l’établissement; celle-ci peut déléguer
 cette tâche, sous sa propre responsabilité, à un collaborateur;
 
-b.111 si les conditions de la let. a ne sont pas remplies, dans l’ordre suivant: le
-médecin, la sage-femme;
-bbis.112
+b.113 si les conditions de la let. a ne sont pas remplies, dans l’ordre suivant: le médecin, la sage-femme;
+bbis.114
 si les conditions des let. a et b ne sont pas remplies, dans l’ordre
 suivant: les auxiliaires du médecin ou de la sage-femme, toute autre personne présente, la mère;
 c.
@@ -1721,7 +1720,7 @@ d.
 
 si la naissance n’a pas été annoncée, toute autorité qui en a eu connaissance.
 
-Art. 34a113
+Art. 34a115
 
 Décès
 
@@ -1748,13 +1747,13 @@ personne d’annoncer le décès.
 3 Toute personne qui a assisté au décès ou découvert le corps d’une personne incon-
 
 nue est tenue d’en aviser immédiatement l’autorité de police. Celle-ci se charge de
-transmettre l’annonce à l’office de l’état civil.114
+transmettre l’annonce à l’office de l’état civil.116
 
-110
-111
 112
 113
 114
+115
+116
 
 24
 
@@ -1781,7 +1780,7 @@ Autorité compétente, forme de l’annonce et délai
 
 lement à l’office de l’état civil dans les deux jours qui suivent le décès ou dans les
 trois jours qui suivent la naissance. L’annonce du décès ou de la découverte du corps
-d’une personne inconnue doit se faire dans un délai de dix jours.115
+d’une personne inconnue doit se faire dans un délai de dix jours.117
 2 L’office de l’état civil reçoit également les annonces tardives. Si plus de trente
 
 jours se sont écoulés entre la naissance ou le décès d’une part et l’annonce d’autre
@@ -1793,13 +1792,13 @@ pas annoncé une naissance ou un décès en temps utile (art. 91, al. 2).
 
 à annoncer les décès à un service administratif de la commune du dernier domicile
 du défunt. Le service transmet sans délai à l’office de l’état civil compétent
-l’annonce du décès, signée par la personne qui était tenue de l’annoncer.116
+l’annonce du décès, signée par la personne qui était tenue de l’annoncer.118
 5 Toute annonce de décès ou d’enfant mort-né doit être accompagnée d’un certificat
 
 médical.
 6 L’office de l’état civil peut exiger un certificat médical attestant l’accouchement si
 
-la naissance est annoncée par une des personnes visées à l’art. 34, let. bbis.117
+la naissance est annoncée par une des personnes visées à l’art. 34, let. bbis.119
 Art. 36
 
 Inhumation
@@ -1815,7 +1814,7 @@ l’état civil sans délai.
 
 l’annonce à l’état civil et sans l’autorisation de l’autorité compétente, il ne peut être
 procédé à l’enregistrement du décès qu’avec l’autorisation de l’autorité de surveillance.
-Art. 37118
+Art. 37120
 
 Nom de l’enfant de parents mariés ensemble
 
@@ -1823,15 +1822,15 @@ Nom de l’enfant de parents mariés ensemble
 2 Si les parents portent des noms différents et qu’ils n’ont pas choisi, au moment du
 
 mariage, le nom que leurs enfants porteront, ils déclarent par écrit à l’officier de
-115
+117
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
-116 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+118 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-117 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+119 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2016 3925).
-118 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+120 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
 
 25
@@ -1853,7 +1852,7 @@ elle peut l’être à la représentation de la Suisse.
 5 Les signatures doivent être légalisées si la déclaration au sens de l’al. 3 est remise
 
 indépendamment de l’annonce de la naissance.
-Art. 37a119
+Art. 37a121
 
 Nom de l’enfant de parents non mariés ensemble
 
@@ -1862,12 +1861,10 @@ Nom de l’enfant de parents non mariés ensemble
 
 nière exclusive par l’un des parents (art. 298a, al. 5, 298b, al. 4, et 298c CC),
 l’enfant acquiert le nom de célibataire de ce parent.
-3 Lorsqu’à
+3 Lorsqu’à la naissance du premier enfant, l’autorité parentale est exercée de ma-
 
-la naissance du premier enfant, l’autorité parentale est exercée de
-manière conjointe, les parents déclarent par écrit avec l’annonce de la naissance à
+nière conjointe, les parents déclarent par écrit avec l’annonce de la naissance à
 l’officier de l’état civil, lequel de leur nom de célibataire leurs enfants porteront.
-
 4 La déclaration au sens de l’art. 270a, al. 2, CC est remise conjointement et par
 
 écrit.
@@ -1877,7 +1874,7 @@ elle peut l’être à la représentation de la Suisse.
 6 Les signatures doivent être légalisées lorsque la déclaration n’est pas remise avec
 
 l’annonce de la naissance.
-Art. 37b120
+Art. 37b122
 
 Consentement de l’enfant
 
@@ -1889,11 +1886,11 @@ consentement (art. 270b CC).
 donner auprès de tout officier de l’état civil. A l’étranger, il peut le donner auprès de
 la représentation de la Suisse.
 
-119
+121
 
 Introduit par le ch. I de l’O du 7 nov. 2012 (RO 2012 6463). Nouvelle teneur selon le ch. I
 de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
-120 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+122 Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
 
 26
@@ -1902,7 +1899,7 @@ de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1327).
 
 Etat civil. O
 
-Art. 37c121
+Art. 37c123
 
 Prénoms de l’enfant
 
@@ -1961,12 +1958,12 @@ c.
 
 le jugement déclaratif d’absence ou sa révocation;
 
-d.122 le
+d.124 le
 
 jugement prononçant le divorce (art. 111 ss CC) et le jugement
 d’annulation du mariage (art. 104 ss CC) avec l’indication, le cas échéant,
 
-121
+123
 
 Anciennement art. 37.
 
@@ -1999,10 +1996,10 @@ i.
 
 l’annulation de l’adoption (art. 269 ss CC);
 
-j.123 le changement de sexe et la modification du prénom rendue nécessaire;
-k.124 la constatation de l’état civil ainsi que la rectification et la radiation de données de l’état civil (art. 42 CC);
-l.125 le jugement constatant le partenariat;
-m.126 le jugement prononçant la dissolution (art. 29 ss. LPart) et le jugement
+j.125 le changement de sexe et la modification du prénom rendue nécessaire;
+k.126 la constatation de l’état civil ainsi que la rectification et la radiation de données de l’état civil (art. 42 CC);
+l.127 le jugement constatant le partenariat;
+m.128 le jugement prononçant la dissolution (art. 29 ss. LPart) et le jugement
 d’annulation (art. 9 ss. LPart) d’un partenariat enregistré.
 2 L’obligation de procéder à une communication officielle comprend également la
 
@@ -2020,19 +2017,19 @@ b.
 
 l’acquisition et la perte de la nationalité suisse;
 
-c.127 le changement de nom (art. 30, al. 1, CC);
-d.128 le changement de nom qui entraîne une modification du droit de cité
+c.129 le changement de nom (art. 30, al. 1, CC);
+d.130 le changement de nom qui entraîne une modification du droit de cité
 (art. 271, al. 2, CC).
-e.129 la constatation de la nationalité (art. 43, al. 1, de la loi du 20 juin 2014 sur la
-nationalité suisse130).
-122
-123
+e.131 la constatation de la nationalité (art. 43, al. 1, de la loi du 20 juin 2014 sur la
+nationalité suisse132).
 124
 125
 126
 127
 128
 129
+130
+131
 
 28
 
@@ -2064,7 +2061,7 @@ Autres cas
 
 1 L’autorité judiciaire ou administrative compétente d’après la législation cantonale
 
-communique les jugements ou décisions concernant:131
+communique les jugements ou décisions concernant:133
 a.
 
 l’adoption (art. 264 ss CC);
@@ -2073,11 +2070,8 @@ b.
 
 la reconnaissance testamentaire d’un enfant (art. 260, al. 3, CC);
 
-c.132 la constitution d’une curatelle de portée générale ou la constatation de la
-validité d’un mandat pour cause d’inaptitude concernant une personne
-durablement incapable de discernement (art. 449c CC) et la mainlevée de la
-curatelle (art. 399, al. 2, CC).
-d.133 l’opposition à la divulgation de données et sa levée (art. 46).
+c.134 la constitution d’une curatelle de portée générale ou la constatation de la validité d’un mandat pour cause d’inaptitude concernant une personne durablement incapable de discernement (art. 449c CC) et la mainlevée de la curatelle (art. 399, al. 2, CC).
+d.135 l’opposition à la divulgation de données et sa levée (art. 46).
 2 La communication prévue à l’al. 1, let. b, est faite par l’autorité ayant la compé-
 
 tence d’ouvrir le testament (art. 557, al. 1, CC); elle a lieu sous la forme d’un extrait
@@ -2089,7 +2083,7 @@ Autorité compétente, forme de la communication et délai
 1 La communication est adressée à l’autorité de surveillance, au siège de l’autorité
 
 judiciaire ou administrative. L’autorité de surveillance la transmet à l’office de l’état
-civil compétent pour enregistrement.134
+civil compétent pour enregistrement.136
 2 Les arrêts du Tribunal fédéral doivent être communiqués à l’autorité de surveil-
 
 lance, au siège de la première instance; les décisions de l’administration fédérale
@@ -2108,15 +2102,15 @@ autorité de protection de l’enfant du lieu de domicile des enfants mineurs
 
 b.
 
-autorité de protection de l’enfant du lieu de domicile de la mère à la naissance de l’enfant (art. 40, al. 1, let. f, et al. 2).135
+autorité de protection de l’enfant du lieu de domicile de la mère à la naissance de l’enfant (art. 40, al. 1, let. f, et al. 2).137
 
 5 La communication a lieu immédiatement après l’entrée en force de la décision.
-Elle se fait sous la forme d’un extrait qui doit indiquer l’état civil complet des inté130
-131
-132
+Elle se fait sous la forme d’un extrait qui doit indiquer l’état civil complet des inté132
 133
 134
 135
+136
+137
 
 RS 141.0
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
@@ -2137,10 +2131,10 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er
 Disp. complémentaires et d’exécution du CC
 
 ressés, établi sur la base d’actes de l’état civil, ainsi que le dispositif et la date
-d’entrée en force du jugement ou de la décision.136
+d’entrée en force du jugement ou de la décision.138
 6 Si l’autorité communique une copie d’un document, elle doit en certifier la con-
 
-formité à l’original.137
+formité à l’original.139
 
 Chapitre 6
 Section 1
@@ -2159,7 +2153,7 @@ service.
 2 La divulgation de données personnelles fondée sur des dispositions particulières
 
 est réservée.
-Art. 44a138
+Art. 44a140
 
 Compétence pour la divulgation des données
 
@@ -2167,6 +2161,8 @@ Compétence pour la divulgation des données
 
 guer d’office les données.
 2 L’établissement sur demande de documents d’état civil est réglé comme suit:
+
+138
 
 a.
 
@@ -2191,21 +2187,12 @@ d.
 les extraits tirés des registres tenus sur papier sont délivrés par l’office de
 l’état civil qui les détient (art. 92a, al. 1).
 
-Art. 45
-
-Conditions de la divulgation
-
-1 …139
-
-136
-
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2923).
-137 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+139 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-138 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+140 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-139 Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 
 30
 
@@ -2213,6 +2200,11 @@ Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1e
 
 Etat civil. O
 
+Art. 45
+
+Conditions de la divulgation
+
+1 …141
 2 Les données personnelles non encore enregistrées valablement (art. 28), celles qui
 
 doivent faire l’objet d’une modification (art. 29 et 30) ainsi que les données bloquées (art. 46) ne peuvent être divulguées qu’avec l’autorisation de l’autorité de surveillance.
@@ -2220,22 +2212,21 @@ Art. 46
 
 Opposition à la divulgation
 
-1 L’autorité de surveillance fait bloquer la divulgation des données personnelles:140
+1 L’autorité de surveillance fait bloquer la divulgation des données personnelles:142
 
 a.
 
 sur demande ou d’office, pour autant que la protection de la personne concernée l’exige ou que cela soit prévu par la loi;
 
-b.141 sur la base d’une décision judiciaire;
-c.142 à titre de mesure superprovisionnelle prise dans l’attente d’une décision
-judiciaire; le recours n’a pas d’effet suspensif.
+b.143 sur la base d’une décision judiciaire;
+c.144 à titre de mesure superprovisionnelle prise dans l’attente d’une décision judiciaire; le recours n’a pas d’effet suspensif.
 1bis A titre de mesure superprovisionnelle selon l’al. 1, let. c, l’autorité de surveillance fait notamment bloquer la divulgation lorsqu’une procédure d’annulation du
-mariage ou du partenariat est engagée.143
+mariage ou du partenariat est engagée.145
 2 Si les conditions de l’opposition ne sont plus données, elle fait procéder à sa levée.
-3 Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses
+3 Le droit de l’enfant adopté d’obtenir des données relatives à l’identité de ses pa-
 
-parents biologiques est réservé (art. 268c CC).
-Art. 46a144
+rents biologiques est réservé (art. 268c CC).
+Art. 46a146
 
 Blocage de l’utilisation
 
@@ -2246,21 +2237,15 @@ constatation fausse.
 2 Elle lève le blocage dès qu’elle peut exclure une utilisation abusive des données.
 
 l’état civil.
-Art. 47145
 
-Forme de la divulgation
-
-1 Les faits d’état civil et les données de l’état civil sont divulgués au moyen de la
-
-formule prévue à cet effet (art. 6), sous la forme d’un acte authentique.
-
-140
 141
 142
 143
 144
 145
+146
 
+Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
@@ -2271,16 +2256,19 @@ Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 
 (RO 2013 1045).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-Nouvelle teneur selon le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
-d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
-1er fév. 2011 (RO 2018 89).
 
 31
 
 211.112.2
+Art. 47147
 
 Disp. complémentaires et d’exécution du CC
 
+Forme de la divulgation
+
+1 Les faits d’état civil et les données de l’état civil sont divulgués au moyen de la
+
+formule prévue à cet effet (art. 6), sous la forme d’un acte authentique.
 2 En l’absence de formule ou lorsque son utilisation n’est pas adéquate, les données
 
 sont divulguées:
@@ -2314,7 +2302,7 @@ comme des archives au sens de l’art. 6a, al. 3.
 3 L’art. 43a, al. 4, CC régit l’accès en ligne aux données du registre de l’état civil par
 
 des autorités externes à l’état civil.
-Art. 47a146
+Art. 47a148
 
 Actes authentiques sur papier et légalisation de documents sur papier
 
@@ -2328,8 +2316,25 @@ divulgués sur le papier sécurisé défini par l’OFEC.
 3 Pour
 
 la légalisation, au sens de l’art. 18a, al. 2, des documents source,
-l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE)147 est applicable, notamment l’art. 17.
-Art. 47b148
+l’ordonnance du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE)149 est applicable, notamment l’art. 17.
+
+147
+
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+148 Introduit par le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
+authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+149 RS 211.435.1
+
+32
+
+211.112.2
+
+Etat civil. O
+
+Art. 47b150
 
 Actes authentiques électroniques et légalisations électroniques
 
@@ -2344,21 +2349,7 @@ rateurs à procéder électroniquement à la légalisation selon l’art. 18a, a
 
 ments d'état civil au sens de l’art. 92b, al. 1bis, y compris des actes authentiques et
 des documents légalisés.
-146
-
-Introduit par le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2011
-(RO 2018 89).
-147 RS 211.435.1
-148 Introduit par le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2011
-(RO 2018 89).
-
-32
-
-211.112.2
-
-Etat civil. O
-
-4 L’OAAE149 est applicable.
+4 L’OAAE151 est applicable.
 
 Art. 48
 
@@ -2369,14 +2360,14 @@ de données (registres de l’état civil et pièces justificatives) originaux.
 
 Section 2
 
-Divulgation d’office150
+Divulgation d’office152
 
-Art. 48a151
+Art. 48a153
 
 Délai de la divulgation
 
 Les données divulguées d’office le sont sans délai.
-Art. 49152
+Art. 49154
 
 A l’administration communale du domicile ou du lieu de séjour
 
@@ -2385,13 +2376,42 @@ A l’administration communale du domicile ou du lieu de séjour
 les données suivantes à l’administration communale du domicile ou du lieu de séjour
 actuel ou du dernier domicile ou lieu de séjour connu de la personne concernée, aux
 fins de tenir le registre du contrôle des habitants:
-a.153 la naissance, le décès, la déclaration d’absence et la levée de cette déclaration;
-b.154 toute modification du nom, de l’état civil, du droit de cité, de la filiation ou
+a.155 la naissance, le décès, la déclaration d’absence et la levée de cette déclaration;
+b.156 toute modification du nom, de l’état civil, du droit de cité, de la filiation ou
 du sexe;
+
+150
+
+151
+152
+153
+154
+155
+156
+
+Introduit par le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
+authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+RS 211.435.1
+Anciennement avant l’art. 49.
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+
+33
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 c.
 
-la rectification des données d’état civil, pour autant qu’elle produise des
-effets sur les données actuelles de la personne;
+la rectification des données d’état civil, pour autant qu’elle produise des effets sur les données actuelles de la personne;
 
 d.
 
@@ -2403,27 +2423,7 @@ personne durablement incapable de discernement (art. 42, al. 1, let. c).
 été attribué par la CdC (art. 8a).
 3 Les données sont livrées automatiquement et sous forme électronique.
 
-149
-150
-151
-
-RS 211.435.1
-Anciennement avant l’art. 49.
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-152 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-153 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
-154 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
-
-33
-
-211.112.2
-Art. 49a155
-
-Disp. complémentaires et d’exécution du CC
+Art. 49a157
 
 A l’office de l’état civil du lieu d’origine
 
@@ -2450,11 +2450,11 @@ toute modification des données personnelles.
 
 Art. 50
 
-A l’autorité de protection de l’enfant156
+A l’autorité de protection de l’enfant158
 
 1 L’office de l’état civil compétent pour l’enregistrement communique à l’autorité de
 
-protection de l’enfant:157
+protection de l’enfant:159
 a.
 
 la naissance d’un enfant dont les parents ne sont pas mariés ensemble ainsi
@@ -2463,15 +2463,32 @@ si la filiation avec le père n’est pas encore établie à ce moment-là;
 
 b.
 
-la naissance d’un enfant né dans les 300 jours qui suivent le décès ou la
-déclaration d’absence de l’époux de la mère;
+la naissance d’un enfant né dans les 300 jours qui suivent le décès ou la déclaration d’absence de l’époux de la mère;
 
 c.
 
 la reconnaissance d’un enfant mineur;
 
-cbis.158la déclaration concernant l’autorité parentale conjointe déposée en même
+cbis.160la déclaration concernant l’autorité parentale conjointe déposée en même
 temps que la reconnaissance et la convention sur l’attribution des bonifications pour tâches éducatives;
+
+157
+
+Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I
+de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+158 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+159 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+160 Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014; 2e partie
+en vigueur depuis le 1er janv. 2015 (RO 2014 1327).
+
+34
+
+211.112.2
+
+Etat civil. O
+
 d.
 
 le décès de l’un des parents exerçant l’autorité parentale;
@@ -2480,40 +2497,15 @@ e.
 
 la découverte d’un enfant;
 
-f.159 l’adoption d’un enfant à l’étranger.
-2 La communication est effectuée à l’autorité de protection de l’enfant:160
+f.161 l’adoption d’un enfant à l’étranger.
+2 La communication est effectuée à l’autorité de protection de l’enfant:162
 
 a.
 
-155
-156
-157
-158
-159
-160
-
-34
-
 du lieu de domicile de la mère au moment de la naissance de l’enfant (al. 1,
 let. a et c);
-Introduit par le ch. I de l’O du 9 déc. 2005 (RO 2005 5679). Nouvelle teneur selon le ch. I
-de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Introduite par le ch. I de l’O du 14 mai 2014, en vigueur depuis le 1er juil. 2014; 2e partie
-en vigueur depuis le 1er janv. 2015 (RO 2014 1327).
-Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
 
-211.112.2
-
-Etat civil. O
-
-b.161 au lieu de domicile de l’enfant (al. 1, let. b, d et f);
+b.163 au lieu de domicile de l’enfant (al. 1, let. b, d et f);
 c.
 
 au lieu de la découverte de l’enfant (al. 1, let. e).
@@ -2521,15 +2513,15 @@ au lieu de la découverte de l’enfant (al. 1, let. e).
 3 L’autorité de surveillance saisie d’une demande de reconnaissance d’un mariage
 
 contracté à l’étranger par un mineur communique ce fait à l’autorité de protection de
-l’enfant à son lieu de domicile.162
-Art. 51163
+l’enfant à son lieu de domicile.164
+Art. 51165
 
-Au Secrétariat d’Etat aux migrations164
+Au Secrétariat d’Etat aux migrations166
 
 1 L’office de l’état civil compétent pour enregistrer les données de l’état civil com-
 
 munique au Secrétariat d’État aux migrations les faits d’état civil suivants se rapportant à des personnes à protéger, qui demandent l’asile, dont la demande d’asile a été
-rejetée ou qui ont été admises provisoirement ou à des réfugiés admis provisoirement ou titulaires d’une autorisation de séjour ou d’établissement:165
+rejetée ou qui ont été admises provisoirement ou à des réfugiés admis provisoirement ou titulaires d’une autorisation de séjour ou d’établissement:167
 a.
 
 les naissances;
@@ -2550,24 +2542,20 @@ les décès.
 
 enregistré procède en outre aux communications prévues aux art. 67, al. 5, 74a, al. 6,
 let. b et c, et 7, 75f, al. 5, et 75m, al. 6, let. b et c, et 7.
-Art. 52
-
-A l’Office fédéral de la statistique
-
-1 L’Office fédéral de la statistique reçoit les données statistiques conformément à
-
-l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux166.
-2 La livraison des données se fait automatiquement et sous forme électronique.167
 
 161
 162
 163
 164
-
 165
 166
+
 167
 
+Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
@@ -2579,25 +2567,31 @@ l’art.16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309).
-RS 431.012.1
-Introduit par le ch. 2 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
-en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 
 35
 
 211.112.2
-Art. 52a168
+Art. 52
 
 Disp. complémentaires et d’exécution du CC
+
+A l’Office fédéral de la statistique
+
+1 L’Office fédéral de la statistique reçoit les données statistiques conformément à
+
+l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux168.
+2 La livraison des données se fait automatiquement et sous forme électronique.169
+
+Art. 52a170
 
 A l’Office fédéral de la police
 
 Le registre de l’état civil transmet automatiquement un signalement électronique à la
 banque de données RIPOL visée à l’art. 15 de la loi fédérale du 13 juin 2008 sur les
-systèmes d’information de police de la Confédération169, en cas de modification
+systèmes d’information de police de la Confédération171, en cas de modification
 d’une des données d’identité auxquelles l’Office fédéral de la police a accès selon le
 tableau figurant en annexe.
-Art. 53170
+Art. 53172
 
 Aux organes de l’AVS
 
@@ -2633,10 +2627,29 @@ niquées à leurs autorités nationales si cette communication est prévue par u
 
 que par les ayants droit (art. 59). Sont réservés des cas exceptionnels de transmission
 officielle d’extraits à la demande d’autorités étrangères (art. 61).
+
+168
+169
+
+RS 431.012.1
+Introduit par le ch. 2 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
+en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+170 Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le
+ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+171 RS 361
+172 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+36
+
+211.112.2
+
+Etat civil. O
+
 3 Les communications mentionnées à l’al. 1 sont transmises directement à l’UIS par
 
 l’office de l’état civil, à l’intention de la représentation étrangère, pour autant que la
-convention internationale n’en dispose pas autrement.171
+convention internationale n’en dispose pas autrement.173
 Art. 55
 
 Avis de décès aux représentations étrangères
@@ -2645,28 +2658,7 @@ Avis de décès aux représentations étrangères
 
 étrangers à la représentation de l’Etat d’origine dans la circonscription de laquelle le
 décès est intervenu (art. 37, let. a, de la conv. de Vienne du 24 avril 1963 sur les
-relations consulaires172).
-168
-169
-170
-171
-172
-
-36
-
-Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le
-ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-RS 361
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-RS 0.191.02
-
-211.112.2
-
-Etat civil. O
-
+relations consulaires174).
 2 L’avis est à notifier sans retard et contient, pour autant qu’elles soient disponibles,
 
 les indications suivantes:
@@ -2700,11 +2692,32 @@ peuvent avoir en vertu du droit fédéral ou cantonal sont réservées.
 2 Les personnes titulaires d’un droit de bourgeoisie ou de corporation sont désignées
 
 comme telles dans le registre, sur la base des indications fournies par les entités
-cantonales compétentes.173
+cantonales compétentes.175
 3 Les principes régissant l’observation du secret (art. 44) s’appliquent également aux
 
-autorités qui reçoivent les communications ou les avis.174
-Art. 57175
+autorités qui reçoivent les communications ou les avis.176
+Art. 57177
+
+173
+174
+175
+176
+177
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+RS 0.191.02
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5679).
+Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5679).
+Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
+
+37
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
 
 Section 3
 
@@ -2723,21 +2736,7 @@ A des particuliers
 
 La divulgation de données personnelles à des particuliers s’effectue lorsqu’un intérêt
 direct et digne de protection est établi et que l’obtention des données auprès des personnes concernées est impossible ou ne peut manifestement pas être exigée.
-
-173
-
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5679).
-174 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5679).
-175 Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
-
-37
-
-211.112.2
-Art. 60176
-
-Disp. complémentaires et d’exécution du CC
+Art. 60178
 
 A des chercheurs
 
@@ -2759,8 +2758,7 @@ l’officier de l’état civil;
 
 c.
 
-à garantir l’impossibilité d’identifier les personnes concernées en cas de
-publication des résultats.
+à garantir l’impossibilité d’identifier les personnes concernées en cas de publication des résultats.
 
 3 Si les données sont divulguées à des fins de recherche se rapportant à des per-
 
@@ -2776,6 +2774,10 @@ demande.
 2 La demande est à adresser à l’OFEC.
 3 La représentation étrangère doit prouver:
 
+178
+
+38
+
 a.
 
 qu’elle n’a pu, malgré des efforts appropriés, obtenir l’information désirée
@@ -2783,9 +2785,15 @@ de l’ayant droit (art. 59);
 
 b.
 
-que la personne légitimée refuse la divulgation des données, sans motifs
-valables, notamment en vue de se soustraire à une disposition légale suisse
-ou étrangère;
+que la personne légitimée refuse la divulgation des données, sans motifs valables, notamment en vue de se soustraire à une disposition légale suisse ou
+étrangère;
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+211.112.2
+
+Etat civil. O
 
 c.
 
@@ -2800,21 +2808,9 @@ qu’elle respecte le principe de la réciprocité.
 
 tent lorsque les preuves requises ont été apportées, à moins qu’il ne s’agisse d’un
 acte de décès sollicité par une autorité de l’Etat d’origine du défunt et que cet Etat
-soit partie à la convention de Vienne du 24 avril 1963 sur les relations consulaires177. L’office de l’état civil transmet directement le document à l’Office fédéral
+soit partie à la convention de Vienne du 24 avril 1963 sur les relations consulaires179. L’office de l’état civil transmet directement le document à l’Office fédéral
 à l’intention de la représentation étrangère.
 5 Il n’est pas perçu d’émolument.
-
-176
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-177 RS 0.191.02
-
-38
-
-211.112.2
-
-Etat civil. O
 
 Chapitre 7
 Section 1
@@ -2841,7 +2837,7 @@ fiancés ont leur domicile à l’étranger.
 3 Lorsque l’un des fiancés est en danger de mort, l’officier de l’état civil du lieu de
 
 séjour de ce fiancé peut, sur présentation d’une attestation médicale, exécuter la
-procédure préparatoire et célébrer le mariage.178
+procédure préparatoire et célébrer le mariage.180
 Art. 63
 
 Dépôt de la demande
@@ -2852,7 +2848,7 @@ l’office de l’état civil compétent.
 2 Les fiancés résidant à l’étranger peuvent présenter leur demande par l’entremise de
 
 la représentation compétente de la Suisse.
-Art. 64179
+Art. 64181
 
 Documents
 
@@ -2862,39 +2858,39 @@ a.
 
 un certificat relatif à leur domicile actuel;
 
+179
+180
+
+RS 0.191.02
+Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+181 Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+
+39
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 b.
 
 des documents relatifs à la naissance, au sexe, au nom, à la filiation, à l’état
 civil (pour les personnes qui ont déjà été mariées ou liées par un partenariat
 enregistré: date de la dissolution du mariage ou du partenariat) ainsi qu’aux
 lieux d’origine et à la nationalité, lorsque les données relatives aux fiancés
-n’ont pas encore été enregistrées ou que les données disponibles ne sont pas
-exactes, complètes ou conformes à l’état actuel;
+n’ont pas encore été enregistrées dans le système ou que les données disponibles ne sont pas exactes, complètes ou conformes à l’état actuel;
 
 c.
 
 des documents relatifs à la naissance, au sexe, au nom et à la filiation des
-enfants communs, lorsque le lien de filiation n’a pas encore été enregistré ou
-que les données disponibles ne sont pas exactes, complètes ou conformes à
-l’état actuel.
+enfants communs, lorsque le lien de filiation n’a pas encore été enregistré
+dans le système ou que les données disponibles ne sont pas exactes, complètes ou conformes à l’état actuel.
 
 2 Les fiancés qui ne sont pas citoyens suisses joignent en outre une pièce établissant
 
 la légalité de leur séjour en Suisse jusqu’au jour probable de la célébration.
-
-178
-
-Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-179 Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-
-39
-
-211.112.2
 Art. 65
-
-Disp. complémentaires et d’exécution du CC
 
 Déclarations
 
@@ -2905,18 +2901,22 @@ a.
 que les données figurant dans la demande et les documents présentés sont à
 jour, complets et exacts;
 
-b.180…
-c.181 qu’ils ne sont pas parents en ligne directe, ni frère et sœur germains, consanguins ou utérins, que la parenté repose sur la descendance ou l’adoption;
-d.182 qu’ils n’ont pas contracté de mariage ou de partenariat enregistré antérieurs
+b.182…
+c.183 qu’ils ne sont pas parents en ligne directe, ni frère et sœur germains, consanguins ou utérins, que la parenté repose sur la descendance ou l’adoption;
+d.184 qu’ils n’ont pas contracté de mariage ou de partenariat enregistré antérieurs
 non dissous.
 1bis L’officier de l’état civil rappelle aux fiancés qu’il ne peut célébrer le mariage s’il
-n’est pas l’expression de leur libre volonté.183
+n’est pas l’expression de leur libre volonté.185
 2 L’officier de l’état civil invite expressément les fiancés à dire la vérité et les rend
 
 attentifs aux conséquences pénales en cas de:
+
+182
+183
+
 a.
 
-mariage forcé (art. 181a du Code pénal184; CP);
+mariage forcé (art. 181a du Code pénal186; CP);
 
 b.
 
@@ -2933,11 +2933,26 @@ de faux dans les titres (art. 251 à 257 CP);
 e.
 
 d’infraction aux art. 115 à 122 de la loi fédérale du 16 décembre 2005 sur les
-étrangers et l’intégration (LEI)185.186
+étrangers et l’intégration (LEI)187.188
 
-2bis L’officier de l’état civil légalise les signatures.187
+Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5679).
+184 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+185 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+186 RS 311.0
+
+40
+
+211.112.2
+
+Etat civil. O
+
+2bis L’officier de l’état civil légalise les signatures.189
 3 Dans des cas fondés, la déclaration prévue à l’al. 1 peut être reçue ailleurs que dans
-les locaux officiels.188
+les locaux officiels.190
 
 Art. 66
 
@@ -2945,40 +2960,6 @@ Examen de la demande
 
 1 L’office de l’état civil effectue l’examen prévu à l’art. 16.
 2 Il examine, en outre:
-180
-181
-182
-183
-184
-185
-
-186
-187
-188
-
-40
-
-Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5679).
-Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-RS 311.0
-RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
-LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
-cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-211.112.2
-
-Etat civil. O
 
 a.
 
@@ -2988,40 +2969,23 @@ b.
 
 si les documents et déclarations nécessaires sont joints;
 
-c.189 si la capacité matrimoniale des deux fiancés est établie (art. 94 CC).
-d.190 si aucun empêchement au mariage n’existe (art. 95, 96 CC et 26 LPart:
-absence d’empêchements liés à la parenté ou à l’existence d’un mariage ou
+c.191 si la capacité matrimoniale des deux fiancés est établie (art. 94 CC).
+d.192 si aucun empêchement au mariage n’existe (art. 95, 96 CC et 26 LPart: absence d’empêchements liés à la parenté ou à l’existence d’un mariage ou
 d’un partenariat antérieurs non dissous);
-e.191 si les fiancés qui ne sont pas citoyens suisses ont établi la légalité de leur
-séjour en Suisse (art. 98, al. 4, CC);
-f.192 s’il n’existe aucun élément permettant de conclure que la demande n’est
-manifestement pas l’expression de la libre volonté des fiancés (art. 99, al. 1,
-ch. 3, CC).
+e.193 si les fiancés qui ne sont pas citoyens suisses ont établi la légalité de leur séjour en Suisse (art. 98, al. 4, CC);
+f.194 s’il n’existe aucun élément permettant de conclure que la demande n’est manifestement pas l’expression de la libre volonté des fiancés (art. 99, al. 1, ch.
+3, CC).
 3 L’office
 
 de l’état civil peut vérifier la légalité du séjour dans le système
 d’information central sur la migration. En cas de doute, il peut la faire vérifier par
 l’autorité cantonale compétente en matière d’étrangers du lieu de domicile ou de
 séjour de l’un des fiancés. Cette autorité est tenue de renseigner gratuitement l’office
-dans les meilleurs délais.193
+dans les meilleurs délais.195
 
-Art. 67194
+187
 
-Clôture de la procédure préparatoire
-
-1 L’officier de l’état civil constate le résultat de la procédure préparatoire.
-2 Si les conditions selon l’art. 66, al. 2, sont remplies, l’office de l’état civil commu-
-
-nique aux fiancés par écrit que le mariage peut être célébré. Il arrête avec eux les
-détails de la célébration ou les renvoie à cette fin devant l’office de l’état civil qu’ils
-ont choisi pour la célébration.195
-3 Si les conditions ne sont pas remplies ou que des doutes importants subsistent,
-
-l’office de l’état civil refuse de célébrer le mariage.196
-4 L’officier de l’état civil communique par écrit aux fiancés son refus de célébrer le
-
-mariage, en indiquant les voies de recours.
-
+188
 189
 190
 191
@@ -3029,8 +2993,16 @@ mariage, en indiquant les voies de recours.
 193
 194
 195
-196
 
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6463).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
@@ -3041,26 +3013,35 @@ Introduite par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil.
 (RO 2013 1045).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
 
 41
 
 211.112.2
+Art. 67196
 
 Disp. complémentaires et d’exécution du CC
 
+Clôture de la procédure préparatoire
+
+1 L’officier de l’état civil constate le résultat de la procédure préparatoire.
+2 Si les conditions selon l’art. 66, al. 2, sont remplies, l’office de l’état civil commu-
+
+nique aux fiancés par écrit que le mariage peut être célébré. Il arrête avec eux les
+détails de la célébration ou les renvoie à cette fin devant l’office de l’état civil qu’ils
+ont choisi pour la célébration.197
+3 Si les conditions ne sont pas remplies ou que des doutes importants subsistent,
+
+l’office de l’état civil refuse de célébrer le mariage.198
+4 L’officier de l’état civil communique par écrit aux fiancés son refus de célébrer le
+
+mariage, en indiquant les voies de recours.
 5 L’office de l’état civil communique l’identité des fiancés qui n’ont pas établi la
 
 légalité de leur séjour à l’autorité cantonale compétente en matière d’étrangers du
 lieu de séjour de la personne concernée.
 6 L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux
 
-mesures de protection.197
+mesures de protection.199
 Art. 68
 
 Délais
@@ -3074,7 +3055,7 @@ riage parce que l’un des deux fiancés est en danger de mort, l’officier de 
 de l’arrondissement qui a effectué la procédure préparatoire ou qui a été choisi pour
 la célébration du mariage peut, sur présentation d’une attestation médicale, abréger
 le délai ou célébrer le mariage immédiatement.
-Art. 69198
+Art. 69200
 
 Coopération d’autres autorités
 
@@ -3086,6 +3067,30 @@ notamment la déclaration prévue à l’art. 65, al. 1.
 2 Tout fiancé résidant à l’étranger peut faire la déclaration prévue à l’art. 65, al. 1,
 
 auprès d’une représentation de la Suisse. Dans des cas fondés, la déclaration peut,
+
+196
+197
+198
+199
+200
+
+42
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+211.112.2
+
+Etat civil. O
+
 exceptionnellement et avec l’autorisation de l’office de l’état civil, être reçue par un
 officier public étranger, qui légalise la signature.
 
@@ -3106,23 +3111,7 @@ démontrent que leur déplacement à la salle des mariages ne peut manifestement
 être exigé.
 3 Les fiancés présentent l’autorisation de célébrer le mariage lorsque la procédure
 
-préparatoire a été exécutée dans un autre arrondissement de l’état civil.199
-
-197
-
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-198 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-199 Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-
-42
-
-211.112.2
-
-Etat civil. O
-
+préparatoire a été exécutée dans un autre arrondissement de l’état civil.201
 Art. 71
 
 Forme de la célébration
@@ -3147,8 +3136,21 @@ manifestement pas l’expression de la libre volonté des fiancés, l’officier
 civil refuse la célébration et annule l’autorisation de mariage dans le cadre d’une
 décision écrite communiquée aux fiancés et à l’officier de l’état civil qui a mené la
 procédure préparatoire. Il dénonce les faits aux autorités de poursuites pénales
-(art. 16, al. 7).200
+(art. 16, al. 7).202
+
+201
+
+Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+202 Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+
+43
+
+211.112.2
 Art. 72
+
+Disp. complémentaires et d’exécution du CC
 
 Dispositions organisationnelles particulières
 
@@ -3174,34 +3176,23 @@ Domicile à l’étranger
 1 L’autorité de surveillance statue sur les demandes d’autorisation de mariage pré-
 
 sentées par les fiancés étrangers dont aucun n’est domicilié en Suisse (art. 43, al. 2,
-LDIP201).
+LDIP203).
 2 La demande doit être adressée à l’office de l’état civil où le mariage sera célébré,
 
 accompagnée:
-200
-
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-201 RS 291
-
-43
-
-211.112.2
 a.
-
-Disp. complémentaires et d’exécution du CC
 
 de l’attestation de reconnaissance du mariage par l’Etat de domicile ou l’Etat
 national des deux fiancés (art. 43, al. 2, LDIP); et
 
-b.202 des documents désignés à l’art. 64.
+b.204 des documents désignés à l’art. 64.
 3 L’autorité
 
 de surveillance statue sur cette demande en même temps que sur
-l’autorisation d’exécuter la procédure préparatoire en la forme écrite (art. 69).203
+l’autorisation d’exécuter la procédure préparatoire en la forme écrite (art. 69).205
 
-Art. 74204
-Art. 74a205
+Art. 74206
+Art. 74a207
 
 Abus lié à la législation sur les étrangers
 
@@ -3214,6 +3205,24 @@ séjour des étrangers (art. 97a CC).
 
 fiancés peuvent être entendus ensemble si cela paraît plus opportun pour établir les
 faits. Les fiancés ont la possibilité de déposer des pièces écrites.
+203
+204
+
+RS 291
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+205 Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+206 Abrogé par le ch. I de l’O du 27 mars 2013, avec effet au 1er juil. 2013 (RO 2013 1045).
+207 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5625).
+
+44
+
+211.112.2
+
+Etat civil. O
+
 3 L’officier de l’état civil requiert le dossier des autorités migratoires; il peut sollici-
 
 ter des renseignements auprès d’autres autorités et de tiers.
@@ -3237,42 +3246,18 @@ suisse;
 
 c.
 
-à l’autorité de surveillance du ou des cantons de domicile des fiancés.206
+à l’autorité de surveillance du ou des cantons de domicile des fiancés.208
 
 7 L’office de l’état civil communique à l’autorité cantonale compétente en matière
 
 d’étrangers du lieu de séjour de la personne concernée les faits indiquant que le
 mariage est prévu ou a été conclu dans le but de contourner les dispositions sur
-l’admission et le séjour des étrangers (art. 82a OASA207). Il communique en outre le
-202
-203
-204
-205
-206
-207
-
-44
-
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Abrogé par le ch. I de l’O du 27 mars 2013, avec effet au 1er juil. 2013 (RO 2013 1045).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5625).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-RS 142.201
-
-211.112.2
-
-Etat civil. O
-
+l’admission et le séjour des étrangers (art. 82a OASA209). Il communique en outre le
 résultat des investigations éventuellement menées, sa décision et, le cas échéant, le
-retrait de la demande.208
+retrait de la demande.210
 8 L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux
 
-mesures de protection.209
+mesures de protection.211
 
 Section 4
 
@@ -3287,9 +3272,31 @@ citoyenne suisse à l’étranger.
 
 Suisse (art. 62 à 67, 69 et 74a) s’appliquent par analogie à la compétence et à la
 procédure. A défaut de domicile en Suisse, l’office de l’état civil du lieu d’origine de
-la fiancée ou du fiancé est compétent.210
+la fiancée ou du fiancé est compétent.212
 
-Chapitre 7a211 Partenariat enregistré
+208
+209
+210
+211
+212
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+RS 142.201
+Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I
+de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+
+45
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
+Chapitre 7a213 Partenariat enregistré
 Section 1
 Procédure préliminaire
 Art. 75a
@@ -3306,36 +3313,14 @@ b.
 
 l’office de l’état civil où il est prévu d’enregistrer le partenariat, lorsque les
 deux partenaires ont leur domicile à l’étranger et que l’un d’eux ou l’une
-d’elles possède la nationalité suisse (art. 43 et 65a LDIP212).
+d’elles possède la nationalité suisse (art. 43 et 65a LDIP214).
 
 2 Un changement ultérieur de domicile ne modifie pas la compétence.
 3 Lorsque l’un ou l’une des partenaires est en danger de mort, l’officier de l’état civil
 
 du lieu de séjour de cette personne peut, sur présentation d’une attestation médicale,
 exécuter la procédure préliminaire et enregistrer le partenariat.
-
-208
-209
-210
-211
-212
-
-Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I
-de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-RS 291
-
-45
-
-211.112.2
 Art. 75b
-
-Disp. complémentaires et d’exécution du CC
 
 Dépôt de la demande
 
@@ -3362,14 +3347,30 @@ b.
 des documents relatifs à la naissance, au sexe, au nom, à la filiation, à l’état
 civil (pour les personnes qui ont déjà été liées par un partenariat enregistré
 ou mariées: date de la dissolution du partenariat ou du mariage) ainsi qu’aux
-lieux d’origine et à la nationalité, lorsque les données relatives aux partenaires n’ont pas encore été enregistrées ou que les données disponibles ne
-sont pas exactes, complètes ou conformes à l’état actuel.
+lieux d’origine et à la nationalité, lorsque les données relatives aux partenaires n’ont pas encore été enregistrées dans le système ou que les données
+disponibles ne sont pas exactes, complètes ou conformes à l’état actuel.
 
-2 …213
+2 …215
 3 Les partenaires qui ne sont pas citoyens suisses joignent en outre une pièce éta-
 
 blissant la légalité de leur séjour en Suisse jusqu’au jour probable de la conclusion
-du partenariat.214
+du partenariat.216
+
+213
+
+Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
+214 RS 291
+215 Abrogé par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
+216 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+46
+
+211.112.2
+
+Etat civil. O
+
 Art. 75d
 
 Déclarations
@@ -3381,7 +3382,7 @@ a.
 que les données figurant dans la demande et les documents présentés sont à
 jour, complets et exacts;
 
-b.215 …
+b.217 …
 c.
 
 ne pas être parents en ligne directe, ni frères ou sœurs germains, consanguins
@@ -3393,28 +3394,13 @@ ne pas avoir contracté de partenariat enregistré ou de mariage antérieurs non
 dissous.
 
 1bis L’officier de l’état civil rappelle aux partenaires qu’il ne peut enregistrer le
-partenariat s’il n’est pas l’expression de leur libre volonté.216
+partenariat s’il n’est pas l’expression de leur libre volonté.218
 2 L’officier de l’état civil invite expressément les partenaires à dire la vérité et les
 
 rend attentifs aux conséquences pénales en cas de:
 a.
-213
-214
 
-partenariat forcé (art. 181a CP217);
-
-Abrogé par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-215 Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
-216 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-46
-
-211.112.2
-
-Etat civil. O
+partenariat forcé (art. 181a CP219);
 
 b.
 
@@ -3430,11 +3416,11 @@ de faux dans les titres (art. 251 à 257 CP);
 
 e.
 
-d’infraction aux art. 115 à 122 LEI218.219
+d’infraction aux art. 115 à 122 LEI220.221
 
-2bis L’officier de l’état civil légalise les signatures.220
+2bis L’officier de l’état civil légalise les signatures.222
 3 Dans des cas fondés, la déclaration prévue à l’al. 1 peut être reçue ailleurs que dans
-les locaux officiels.221
+les locaux officiels.223
 
 Art. 75e
 
@@ -3451,19 +3437,8 @@ b.
 
 si les documents et déclarations nécessaires sont joints;
 
-c.222 si les conditions d’enregistrement du partenariat sont remplies et s’il n’existe
+c.224 si les conditions d’enregistrement du partenariat sont remplies et s’il n’existe
 aucun empêchement à son enregistrement (art. 3, 4 et 26 LPart);
-d.223 si les partenaires qui ne sont pas citoyens suisses ont établi la légalité de leur
-séjour en Suisse (art. 5, al. 4, LPart);
-e.224 s’il n’existe aucun élément permettant de conclure que la demande d’enregistrement n’est manifestement pas l’expression de la libre volonté des partenaires (art. 6, al. 1, LPart).
-3 L’office
-
-de l’état civil peut vérifier la légalité du séjour dans le système
-d’information central sur la migration. En cas de doute, il peut la faire vérifier par
-l’autorité cantonale compétente en matière d’étrangers du lieu de domicile ou de
-séjour de l’un des partenaires. Cette autorité est tenue de renseigner gratuitement
-l’office dans les meilleurs délais.225
-
 217
 218
 219
@@ -3471,9 +3446,10 @@ l’office dans les meilleurs délais.225
 221
 222
 223
-224
-225
 
+Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6463).
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
 RS 311.0
 RS 142.20
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
@@ -3482,32 +3458,35 @@ Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 
 (RO 2013 1045).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6463).
-Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Introduite par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
 
 47
 
 211.112.2
-Art. 75f226
 
 Disp. complémentaires et d’exécution du CC
+
+d.225 si les partenaires qui ne sont pas citoyens suisses ont établi la légalité de leur
+séjour en Suisse (art. 5, al. 4, LPart);
+e.226 s’il n’existe aucun élément permettant de conclure que la demande d’enregistrement n’est manifestement pas l’expression de la libre volonté des partenaires (art. 6, al. 1, LPart).
+3 L’office
+
+de l’état civil peut vérifier la légalité du séjour dans le système
+d’information central sur la migration. En cas de doute, il peut la faire vérifier par
+l’autorité cantonale compétente en matière d’étrangers du lieu de domicile ou de
+séjour de l’un des partenaires. Cette autorité est tenue de renseigner gratuitement
+l’office dans les meilleurs délais.227
+
+Art. 75f228
 
 Clôture de la procédure préliminaire
 
 1 L’officier de l’état civil constate le résultat de la procédure préliminaire.
-2 Si les conditions selon l’art. 75e, al. 2, sont remplies, l’office de l’état civil
-communique aux partenaires par écrit que le partenariat peut être enregistré. Il arrête
+2 Si les conditions selon l’art. 75e, al. 2, sont remplies, l’office de l’état civil communique aux partenaires par écrit que le partenariat peut être enregistré. Il arrête
 avec eux les détails de l’enregistrement ou les renvoie à cette fin devant l’office de
-l’état civil qu’ils ont choisi pour l’enregistrement.227
+l’état civil qu’ils ont choisi pour l’enregistrement.229
 3 Si les conditions ne sont pas remplies ou que des doutes importants subsistent,
 
-l’office de l’état civil refuse l’enregistrement.228
+l’office de l’état civil refuse l’enregistrement.230
 4 L’officier
 
 de l’état civil communique par écrit aux partenaires son refus
@@ -3519,14 +3498,47 @@ légalité de leur séjour à l’autorité cantonale compétente en matière d�
 lieu de séjour de la personne concernée.
 6 L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux
 
-mesures de protection.229
+mesures de protection.231
+
+224
+225
+226
+227
+228
+229
+230
+231
+
+48
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6463).
+Introduite par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Introduite par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
+
+211.112.2
+
+Etat civil. O
+
 Art. 75g
 
 Moment de l’enregistrement
 
 Le partenariat peut être enregistré immédiatement et au plus tard trois mois après la
 communication de la décision relative au résultat positif de la procédure préliminaire.
-Art. 75h230
+Art. 75h232
 
 Coopération d’autres autorités
 
@@ -3541,34 +3553,11 @@ al. 1, auprès d’une représentation de la Suisse. Dans des cas fondés, la d�
 peut, exceptionnellement et avec l’autorisation de l’office de l’état civil, être reçue
 par un officier public étranger, qui légalise la signature.
 
-226
-227
-228
-229
-230
-
-48
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-
-211.112.2
-
-Etat civil. O
-
 Section 2
 
-Conclusion du partenariat enregistré231
+Conclusion du partenariat enregistré233
 
-Art. 75i232
+Art. 75i234
 
 Lieu
 
@@ -3585,39 +3574,20 @@ partenaires présentent l’autorisation d’enregistrer le partenariat lorsque 
 procédure préliminaire a été exécutée dans un autre arrondissement de l’état civil.
 Art. 75k
 
-Forme de la conclusion233
+Forme de la conclusion235
 
 1 La réception de la déclaration de volonté de conclure un partenariat enregistré est
 
-publique.234
+publique.236
 2 L’officier de l’état civil reçoit la déclaration concordante des partenaires exprimant
-
 leur volonté de conclure un partenariat, leur fait signer l’acte de partenariat, puis
-l’enregistre.235
-3 Les signatures doivent être légalisées.
-4 S’il existe des éléments permettant de conclure que la demande d’enregistrement
+l’enregistre.237
 
-n’est manifestement pas l’expression de la libre volonté des partenaires, l’officier de
-l’état civil refuse l’enregistrement et annule l’autorisation d’enregistrement dans le
-cadre d’une décision écrite communiquée aux partenaires et à l’officier de l’état civil
-qui a mené la procédure préliminaire. Il dénonce les faits aux autorités de poursuites
-pénales (art. 16, al. 7).236
-Art. 75l237
-
-Dispositions organisationnelles particulières
-
-1 L’officier de l’état civil peut limiter le nombre de participants pour des motifs
-
-d’organisation. Quiconque perturbe la conclusion d’un partenariat est expulsé de la
-salle.
-
-231
 232
 233
 234
 235
 236
-237
 
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
@@ -3627,10 +3597,6 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1045).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 
@@ -3640,11 +3606,27 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 
 Disp. complémentaires et d’exécution du CC
 
+3 Les signatures doivent être légalisées.
+4 S’il existe des éléments permettant de conclure que la demande d’enregistrement
+
+n’est manifestement pas l’expression de la libre volonté des partenaires, l’officier de
+l’état civil refuse l’enregistrement et annule l’autorisation d’enregistrement dans le
+cadre d’une décision écrite communiquée aux partenaires et à l’officier de l’état civil
+qui a mené la procédure préliminaire. Il dénonce les faits aux autorités de poursuites
+pénales (art. 16, al. 7).238
+Art. 75l239
+
+Dispositions organisationnelles particulières
+
+1 L’officier de l’état civil peut limiter le nombre de participants pour des motifs
+
+d’organisation. Quiconque perturbe la conclusion d’un partenariat est expulsé de la
+salle.
 2 Aucun partenariat ne peut être conclu le dimanche ni un jour férié général au siège
 
 de l’office de l’état civil.
 
-Section 3238 Partenariat de ressortissants étrangers
+Section 3240 Partenariat de ressortissants étrangers
 Art. 75m
 1 L’officier de l’état civil appelé à exécuter la procédure préliminaire du partenariat
 
@@ -3667,36 +3649,16 @@ phone font l’objet d’un procès-verbal écrit.
 
 préliminaire du partenariat ou de recevoir la déclaration de volonté de conclure un
 partenariat aux personnes et autorités suivantes:
-a.
+237
 
-aux partenaires, en indiquant les voies de recours;
-
-b.
-
-à l’autorité de surveillance du canton d’origine, si un des partenaires est
-citoyen suisse;
-
-c.
-
-à l’autorité de surveillance du ou des cantons de domicile des partenaires.239
-
-7 L’office de l’état civil communique à l’autorité cantonale compétente en matière
-
-d’étrangers du lieu de séjour de la personne concernée les faits indiquant que le
-partenariat est prévu ou a été conclu dans le but de contourner les dispositions sur
-l’admission et le séjour des étrangers (art. 82a OASA240). Il communique en outre le
-résultat des investigations éventuellement menées, sa décision et, le cas échéant, le
-retrait de la demande.241
-
-238
-
-Introduite par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5625).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+238 Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1045).
 239 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
-240 RS 142.201
-241 Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I
-de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
+240 Introduite par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5625).
 
 50
 
@@ -3704,15 +3666,34 @@ de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 
 Etat civil. O
 
+a.
+
+aux partenaires, en indiquant les voies de recours;
+
+b.
+
+à l’autorité de surveillance du canton d’origine, si un des partenaires est citoyen suisse;
+
+c.
+
+à l’autorité de surveillance du ou des cantons de domicile des partenaires.241
+
+7 L’office de l’état civil communique à l’autorité cantonale compétente en matière
+
+d’étrangers du lieu de séjour de la personne concernée les faits indiquant que le
+partenariat est prévu ou a été conclu dans le but de contourner les dispositions sur
+l’admission et le séjour des étrangers (art. 82a OASA242). Il communique en outre le
+résultat des investigations éventuellement menées, sa décision et, le cas échéant, le
+retrait de la demande.243
 8 L’art. 16, al. 7, est applicable à la dénonciation des infractions constatées et aux
 
-mesures de protection.242
+mesures de protection.244
 
 Chapitre 8
 
-Système d’information central de personnes243
+Système d’information central de personnes245
 
-Art. 76244
+Art. 76246
 
 Organes responsables
 
@@ -3725,7 +3706,7 @@ sécurité des données.
 3 Les services qui utilisent le système sont responsables de la protection et de la
 
 sécurité des données dans leur domaine de compétence.
-Art. 77245
+Art. 77247
 
 Financement, prestations et émoluments
 
@@ -3736,32 +3717,23 @@ assure le fonctionnement de l’application et l’assistance technique aux cant
 2 Les cantons versent à la Confédération un émolument annuel de 600 000 francs
 
 pour l’utilisation du système dans le domaine de l’état civil. L’OFJ convient des
-modalités de paiement avec la Conférence des directrices et directeurs des départements cantonaux de justice et police (CCDJP) et envoie la facture annuelle aux
-cantons.
-3 Les cantons fournissent les prestations visées aux art. 78 à 78b sans être indemni-
+modalités de paiement avec la Conférence des directrices et directeurs des départe-
 
-sés par la Confédération.
-Art. 78246
-
-Participation des cantons au développement
-
-1 Les cantons participent au développement du système dans le domaine de l’état
-
-civil.
-2 Ils détachent des représentants au sein d’une commission technique et mettent des
-
-spécialistes à la disposition de la Confédération.
-
+241
 242
 243
 244
 245
 246
+247
 
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+RS 142.201
+Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 3061). Nouvelle teneur selon le ch. I
+de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4309).
 Introduit par le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1045).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
@@ -3772,9 +3744,25 @@ Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1e
 51
 
 211.112.2
-Art. 78a247
 
 Disp. complémentaires et d’exécution du CC
+
+ments cantonaux de justice et police (CCDJP) et envoie la facture annuelle aux
+cantons.
+3 Les cantons fournissent les prestations visées aux art. 78 à 78b sans être indemni-
+
+sés par la Confédération.
+Art. 78248
+
+Participation des cantons au développement
+
+1 Les cantons participent au développement du système dans le domaine de l’état
+
+civil.
+2 Ils détachent des représentants au sein d’une commission technique et mettent des
+
+spécialistes à la disposition de la Confédération.
+Art. 78a249
 
 Commission technique
 
@@ -3798,7 +3786,7 @@ traitement des questions techniques relatives à l’utilisation du système.
 4 L’OFJ peut fixer les modalités de l’organisation de la commission dans un règle-
 
 ment.
-Art. 78b248
+Art. 78b250
 
 Spécialistes
 
@@ -3806,6 +3794,8 @@ Spécialistes
 
 développement du système.
 2 Les spécialistes collaborent notamment aux tâches suivantes:
+
+248
 
 a.
 
@@ -3823,53 +3813,43 @@ d.
 
 élaborer la documentation relative au système.
 
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+249 Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+250 Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+
+52
+
+211.112.2
+
+Etat civil. O
+
 Art. 79
 
 Droits d’accès
 
 1 Les droits d’accès dépendent des droits et des obligations des autorités impliquées
 
-tels que fixés dans la présente ordonnance.249
+tels que fixés dans la présente ordonnance.251
 2 Ils sont mentionnés en annexe.
-3 L’accès est mis en place, modifié ou supprimé par l’UIS.250
+3 L’accès est mis en place, modifié ou supprimé par l’UIS.252
 4 Les
 
 demandes d’accès en ligne des autorités externes à l’état civil visées à
-l’art. 43a, al. 4, CC sont soumises à l’OFJ.251
+l’art. 43a, al. 4, CC sont soumises à l’OFJ.253
 
-247
-248
-249
-250
-251
-
-52
-
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-
-211.112.2
-
-Etat civil. O
-
-Art. 79a252
+Art. 79a254
 
 Sauvegarde des données
 
 L’OFJ est responsable de la sauvegarde des données du système.
-Art. 80253
+Art. 80255
 
 Caractères
 
-Les données sont saisies selon le jeu de caractères ISO 8859-15254.
+Les données sont saisies selon le jeu de caractères ISO 8859-15256.
 
 Chapitre 9
 
@@ -3884,9 +3864,40 @@ Droit d’être informé
 de survenance de l’événement ou de son lieu d’origine sur les données la concernant.
 2 Les renseignements sont fournis conformément à l’art. 47. Les frais sont facturés
 conformément à l’ordonnance du 27 octobre 1999 sur les émoluments en matière
-d’état civil255.256
+d’état civil257.258
 
+251
+252
+253
+254
+255
+256
+
+257
+258
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+La norme peut être obtenue auprès de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elle peut aussi être consultée sur le site Internet de l’Organisation internationale de normalisation (www.iso.org).
+RS 172.042.110
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
+
+53
+
+211.112.2
 Art. 82
+
+Disp. complémentaires et d’exécution du CC
 
 Sécurité des données
 
@@ -3904,32 +3915,7 @@ l’enregistrement en cas de défaillance du système.
 des données; ce faisant il se fonde sur les prescriptions du Conseil fédéral et du
 DFJP en matière de sécurité informatique; il veille à assurer la coordination avec les
 cantons.
-
-252
-253
-254
-
-255
-256
-
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-La norme peut être obtenue auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elle peut aussi être consultée sur le
-site Internet de l’Organisation internationale de normalisation (www.iso.org).
-RS 172.042.110
-Nouvelle teneur selon le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
-d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
-1er fév. 2011 (RO 2018 89).
-
-53
-
-211.112.2
 Art. 83
-
-Disp. complémentaires et d’exécution du CC
 
 Surveillance
 
@@ -3940,45 +3926,28 @@ sécurité des données, dans le cadre de leurs activités de surveillance et d�
 sécurité des données soient éliminées dans les meilleurs délais.
 2 L’OFEC peut se faire conseiller par le Préposé fédéral à la protection des données
 
-et à la transparence257 et par l’unité de stratégie informatique de la Confédération.
+et à la transparence259 et par l’unité de stratégie informatique de la Confédération.
 
 Chapitre 10
 Art. 84
 
-Surveillance et compétences des autorités fédérales258
+Surveillance et compétences des autorités fédérales260
 Autorités
 
-1 L’OFEC exerce la haute surveillance sur l’état civil suisse.259
+1 L’OFEC exerce la haute surveillance sur l’état civil suisse.261
 2 Les autorités de surveillance veillent à l’exacte exécution des tâches de l’état civil
 
 dans leur canton. Plusieurs cantons peuvent prévoir une répartition des tâches entre
 eux ou unir leurs autorités de surveillance. Ils s’entendent alors avec l’OFEC avant
 de passer les conventions nécessaires.
-3 L’OFEC est notamment chargé des tâches suivantes:260
+3 L’OFEC est notamment chargé des tâches suivantes:262
 
-a.261 l’élaboration d’instructions concernant la tenue des registres de l’état civil, la
-procédure préparatoire et la célébration du mariage, la procédure préliminaire et l’enregistrement du partenariat ainsi que la sauvegarde des registres
-et des pièces justificatives;
-b.
-
-l’inspection des offices de l’état civil, des autorités de surveillance et des
-archives cantonales de l’état civil;
-
-c.262 …
-4 Pour l’échange et l’obtention de documents d’état civil, il peut traiter directement
-
-avec les représentations de la Suisse à l’étranger ainsi qu’avec les autorités et services étrangers.
-5 L’OFJ263 peut conclure des traités internationaux de portée mineure dans le do-
-
-maine de l’échange et de l’obtention de données d’état civil.264
-257
-258
-259
+a.263 l’élaboration d’instructions concernant la tenue des registres de l’état civil, la
+procédure préparatoire et la célébration du mariage, la procédure prélimi259
 260
 261
 262
 263
-264
 
 54
 
@@ -3992,16 +3961,24 @@ Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1e
 (RO 2018 4309).
 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2923).
-Abrogée par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4309).
-Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
 
 211.112.2
 
 Etat civil. O
 
+naire et l’enregistrement du partenariat ainsi que la sauvegarde des registres
+et des pièces justificatives;
+b.
+
+l’inspection des offices de l’état civil, des autorités de surveillance et des archives cantonales de l’état civil;
+
+c.264 …
+4 Pour l’échange et l’obtention de documents d’état civil, il peut traiter directement
+
+avec les représentations de la Suisse à l’étranger ainsi qu’avec les autorités et services étrangers.
+5 L’OFJ265 peut conclure des traités internationaux de portée mineure dans le do-
+
+maine de l’échange et de l’obtention de données d’état civil.266
 6 L’UIS est responsable des aspects techniques de l’exploitation, du développement
 
 et de la formation ainsi que de l’assistance technique en relation avec le registre de
@@ -4024,7 +4001,7 @@ l’échange et l’obtention de documents d’état civil;
 
 e.
 
-l’harmonisation des registres en lien avec le numéro AVS.265
+l’harmonisation des registres en lien avec le numéro AVS.267
 
 Art. 85
 
@@ -4036,7 +4013,7 @@ ans au moins. Lorsqu’un office n’offre pas la garantie d’une exacte exécu
 tâches, elles organisent les inspections aussi souvent que nécessaire, afin de remédier immédiatement aux défauts constatés.
 2 Une fois par année, les autorités de surveillance présentent à l’OFEC un rapport
 
-portant sur:266
+portant sur:268
 a.
 
 l’accomplissement de leurs tâches (art. 45, al. 2, CC);
@@ -4054,18 +4031,36 @@ d.
 
 la jurisprudence essentielle en matière d’état civil;
 
+264
+265
+
+Abrogée par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4309).
+Nouvelle expression selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4309). Il a été tenu compte de cette mod. dans tout le texte.
+266 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+267 Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4309).
+268 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+
+55
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 e.
 
 l’accomplissement de tâches pour lesquelles l’obligation d’établir un rapport
-est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux
-mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc.
-2002 sur l’élimination des inégalités frappant les personnes handicapées267);
+est prévue spécialement, comme pour ce qui a trait au respect de la protection des données et à la garantie de la sécurité des données ainsi qu’aux mesures d’intégration des personnes handicapées (art. 18 de la LF du 13 déc.
+2002 sur l’élimination des inégalités frappant les personnes handicapées269);
 
 f.
 
 les résultats obtenus pour optimiser les tâches à effectuer.
 
-3 …268
+3 …270
 
 Art. 86
 
@@ -4075,25 +4070,9 @@ Intervention d’office
 
 lière des services qui leur sont subordonnés; elles prennent les mesures exigées par
 les circonstances, le cas échéant aux frais des communes, des districts ou du canton.
-
-265
-
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4309).
-266 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
-267 RS 151.3
-268 Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
-
-55
-
-211.112.2
-
-Disp. complémentaires et d’exécution du CC
-
 2 Le même droit appartient à l’OFEC si l’autorité cantonale de surveillance, invitée à
 
-prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.269
+prendre des mesures, n’agit pas ou a pris des mesures insuffisantes.271
 3 La procédure et les voies de droit sont régies par les art. 89 et 90.
 
 Art. 87
@@ -4107,7 +4086,7 @@ d’exercer sa fonction ou qui ne remplit plus les conditions d’éligibilité 
 l’art. 4, al. 3; le cas échéant, elle l’exclut d’une réélection.
 2 La procédure et les voies de droit sont régies par les art. 89 et 90.
 
-Art. 88270
+Art. 88272
 
 Chapitre 11 Procédure et voies de droit
 Art. 89
@@ -4116,11 +4095,29 @@ Principes de procédure
 
 1 La procédure devant les offices de l’état civil et les autorités cantonales est régie
 
-par le droit cantonal, pour autant que la Confédération ne règle pas la matière
-exhaustivement.
+par le droit cantonal, pour autant que la Confédération ne règle pas la matière exhaustivement.
 2 La procédure devant les autorités fédérales est régie par les dispositions générales
 
-de la procédure fédérale.271
+de la procédure fédérale.273
+269
+270
+271
+
+RS 151.3
+Abrogé par le ch. I de l’O du 26 oct. 2016, avec effet au 1er juil. 2017 (RO 2016 3925).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+272 Abrogé par le ch. II 1 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
+273 Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
+
+56
+
+211.112.2
+
+Etat civil. O
+
 3 Le personnel des offices de l’état civil et leurs auxiliaires, en particulier les inter-
 
 prètes qui interviennent lors d’opérations officielles, les traducteurs de documents
@@ -4129,11 +4126,7 @@ a.
 
 les concernent personnellement;
 
-b.272 concernent leur conjoint, leur partenaire enregistré ou une personne avec
-laquelle ils mènent de fait une vie de couple;
-
-269
-
+b.274 concernent leur conjoint, leur partenaire enregistré ou une personne avec laquelle ils mènent de fait une vie de couple;
 c.
 
 concernent un parent ou allié en ligne directe ou, jusqu’au troisième degré
@@ -4144,26 +4137,11 @@ d.
 concernent une personne qu’ils ont représentée ou assistée dans le cadre
 d’un mandat légal ou privé;
 
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
-270 Abrogé par le ch. II 1 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
-271 Nouvelle teneur selon le ch. II 17 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
-révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4705).
-272 Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 2923).
-
-56
-
-211.112.2
-
-Etat civil. O
-
 e.
 
 lorsque de toute autre manière, ils ne peuvent donner toutes les garanties
 d’indépendance et d’impartialité, notamment en raison d’une amitié étroite
-ou d’une inimitié personnelle.273
+ou d’une inimitié personnelle.275
 
 Art. 90
 
@@ -4171,10 +4149,10 @@ Voies de droit
 
 1 Les décisions de l’officier de l'état civil peuvent faire l’objet d'un recours devant
 
-l'autorité de surveillance.274
+l'autorité de surveillance.276
 2 Les décisions de l’autorité de surveillance peuvent être attaquées devant les autori-
 
-tés cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.275
+tés cantonales compétentes; il en va de même des décisions de l’autorité de surveillance rendues sur recours.277
 3 Les décisions des autorités fédérales ou des autorités cantonales de dernière ins-
 
 tance peuvent être attaquées conformément aux dispositions générales de l’organisation judiciaire fédérale; il en va de même des décisions sur recours rendues par ces
@@ -4182,30 +4160,22 @@ autorités.
 4 L’OFJ peut recourir contre les décisions prises dans le domaine de l’état civil
 
 devant les instances de recours cantonales et saisir le Tribunal fédéral d’un recours
-contre les décisions rendues en dernière instance cantonale.276
+contre les décisions rendues en dernière instance cantonale.278
 5 Les décisions cantonales rendues sur recours doivent être communiquées à l’OFEC
 
 à l’intention de l’OFJ. Les décisions rendues en première instance doivent également
-être communiquées à ces autorités si elles en font la demande.277
-
-Chapitre 12 Disposition pénale
-Art. 91
-1 Quiconque
-
-contrevient, intentionnellement ou par négligence, aux obligations
-d’annoncer prévues aux art. 34 à 39 sera puni d’une amende de 500 francs au plus.
-
-2 Les offices de l’état civil signalent les contraventions à l’autorité de surveillance.
-3 Les cantons désignent les autorités compétentes pour statuer sur les contraventions.
-
-273
+être communiquées à ces autorités si elles en font la demande.279
 274
 275
-
 276
-
 277
 
+278
+
+279
+
+Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2923).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5679).
 Cette mod. a été rejetée durant la consultation des offices (RO 2016 3925 5111).
@@ -4225,14 +4195,24 @@ révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 200
 
 Disp. complémentaires et d’exécution du CC
 
+Chapitre 12 Disposition pénale
+Art. 91
+1 Quiconque
+
+contrevient, intentionnellement ou par négligence, aux obligations
+d’annoncer prévues aux art. 34 à 39 sera puni d’une amende de 500 francs au plus.
+
+2 Les offices de l’état civil signalent les contraventions à l’autorité de surveillance.
+3 Les cantons désignent les autorités compétentes pour statuer sur les contraventions.
+
 Chapitre 13 Dispositions finales
-Art. 92278
+Art. 92280
 
 Utilisation des anciens moyens informatiques
 
 Après l’introduction du système d’enregistrement Infostar, plus aucun enregistrement n’est accompli par d’autres moyens informatiques. L’OFEC règle l’utilisation
 transitoire.
-Art. 92a279
+Art. 92a281
 
 Accès aux registres de l’état civil tenus sur papier
 
@@ -4262,47 +4242,38 @@ des copies lisibles sur microfilm.
 1bis L’OFEC a accès aux originaux des registres de l’état civil des représentations de
 
 la Suisse à l’étranger qui se sont vu attribuer des fonctions d’état civil par le DFJP
-pour les périodes visées à l’al. 1.280
+pour les périodes visées à l’al. 1.282
 3 Si les données peuvent être divulguées via l’accès à un support des données men-
 
 tionné à l’al. 2, les renvois mentionnés à l’art. 93, al. 1, et les modifications mentionnées à l’art. 98 ne doivent être mis à jour que dans la version électronique des
 registres.
-Art. 92b281
+
+280
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+281 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+282 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
+
+58
+
+211.112.2
+
+Etat civil. O
+
+Art. 92b283
 
 Divulgation des données tirées des registres de l’état civil tenus
 sur papier
 
 1 Les données tirées des registres de l’état civil tenus sur papier et des pièces justifi-
 
-catives sont divulguées sous la forme prévue aux art. 47 à 47b.282
-
-278
-279
-280
-281
-282
-
-58
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
-Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
-Nouvelle teneur selon le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
-d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
-1er fév. 2011 (RO 2018 89).
-
-211.112.2
-
-Etat civil. O
-
+catives sont divulguées sous la forme prévue aux art. 47 à 47b.284
 1bis Les données tirées des registres selon l’art. 92a, al. 1bis, sont divulguées par
 
-l’OFEC sous la forme prévue aux art. 47 à 47b.283
+l’OFEC sous la forme prévue aux art. 47 à 47b.285
 2 Avant de signer des documents d’état civil établis sur la base de données enregis-
 
 trées sur un support électronique, l’officier de l’état civil doit s’assurer de leur
@@ -4315,16 +4286,16 @@ plémentaire apposée sur le registre des naissances au moment de l’adoption.
 
 gistres tenus sur papier, ainsi que les pièces justificatives, si la divulgation ne peut
 manifestement pas être exigée sous une autre forme.
-Art. 92c284
+Art. 92c286
 
 Sécurité des registres tenus sur papier
 
 1 Les cantons veillent à ce que des copies lisibles sur microfilm soient établies au
 
-plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1er janvier 1929.285
+plus tard le 31 décembre 2020 pour garantir la sécurité définitive des données inscrites au registre des familles depuis le 1er janvier 1929.287
 1bis Ils peuvent remplacer les microfilms par des techniques de stockage numérique.
 Ils garantissent la lisibilité à long terme des données numérisées jusqu’au moment
-du transfert de ces données aux archives cantonales.286
+du transfert de ces données aux archives cantonales.288
 2 Ils s’assurent que les originaux qui ne sont plus détenus par les offices de l’état
 
 civil sont déposés en un lieu de conservation approprié et qu’ils sont protégés contre
@@ -4332,58 +4303,63 @@ tout accès, modification ou destruction non autorisés ainsi que contre toute s
 3 L’art. 32, al. 2, régit la sécurité des pièces justificatives relatives aux registres de
 
 l’état civil tenus sur papier.
-Art. 93
-
-Ressaisie de données personnelles
-
-1 Les données d’état civil figurant dans le registre des familles sont transférées dans
-
-la banque de données centrale Infostar.287
-2 L’OFEC édicte les directives nécessaires.
 
 283
-
 284
+
 285
+
 286
 287
+288
 
+Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement
+d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le
+1er fév. 2018 (RO 2018 89).
 Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 3925). Nouvelle teneur selon le
-ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2011 (RO 2018 89).
+ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
 Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2016 3925).
 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2016 3925).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925).
 
 59
 
 211.112.2
+Art. 93
 
 Disp. complémentaires et d’exécution du CC
 
-Art. 94288
+Ressaisie de données personnelles
+
+1 Les données d’état civil figurant dans le registre des familles sont transférées dans
+
+la banque de données centrale Infostar.289
+2 L’OFEC édicte les directives nécessaires.
+
+Art. 94290
 Art. 95
 
-Brevet fédéral289
+Brevet fédéral291
 
 1 Les officiers de l’état civil qui ont été nommés ou élus avant l’entrée en vigueur de
 
 la présente ordonnance doivent acquérir le brevet fédéral de capacité (art. 4, al. 3,
-let. c) s’ils sont entrés en service après le 30 juin 2001.290
+let. c) s’ils sont entrés en service après le 30 juin 2001.292
 2 Ils doivent obtenir le certificat fédéral de capacité dans un délai de trois ans à partir
 
 de l’entrée en vigueur de la présente ordonnance.
 3 L’autorité de surveillance peut exceptionnellement prolonger le délai mentionné à
 
-l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.291
+l’al. 2 dans des cas fondés si l’exacte exécution des tâches est garantie.293
 Art. 96
 
 Célébration du mariage et enregistrement du partenariat
-par un membre d’un exécutif communal292
+par un membre d’un exécutif communal294
 
 1 Le droit cantonal peut prévoir que certains membres d’un exécutif communal
 
@@ -4400,18 +4376,11 @@ si la formation et le perfectionnement de ces personnes sont garantis.
 
 1bis Les officiers de l’état civil extraordinaires enregistrent également les partena-
 
-riats.293
+riats.295
 2 L’autorité de surveillance informe l’OFEC des personnes qu’elle a nommées dans
 
-son rapport (art. 85, al. 2).294
-Art. 97295
-Art. 98296
+son rapport (art. 85, al. 2).296
 
-Mentions marginales et radiations
-
-1 Sont inscrits en marge du registre des naissances:
-
-288
 289
 290
 291
@@ -4423,6 +4392,8 @@ Mentions marginales et radiations
 
 60
 
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925).
 Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3061).
@@ -4432,17 +4403,21 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 (RO 2010 3061).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309).
-Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+Introduit par selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
 (RO 2016 3925).
-Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3061).
+
+211.112.2
 
 Etat civil. O
 
-211.112.2
+Art. 97297
+Art. 98298
+
+Mentions marginales et radiations
+
+1 Sont inscrits en marge du registre des naissances:
 
 a.
 
@@ -4527,24 +4502,27 @@ annulée.
 5 Les radiations mentionnées à l’al. 4 doivent être justifiées; les feuillets ainsi invali-
 
 dés sont supprimés.
+297
+298
+
+Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3061).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3061).
+
+61
+
+211.112.2
+
+Disp. complémentaires et d’exécution du CC
+
 6 L’office de l’état civil compétent pour enregistrer les données de l’état civil com-
 
 munique à l’office de l’état civil en charge de la mise à jour des registres tenus sur
 papier les faits mentionnés aux al. 1 à 4.
 7 Aucune mise à jour n’est effectuée dans les registres de l’état civil considérés
 
-comme des archives (art. 6a, al. 3).297
-297
-
-Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 3925 5111).
-
-61
-
-211.112.2
+comme des archives (art. 6a, al. 3).299
 Art. 99
-
-Disp. complémentaires et d’exécution du CC
 
 Abrogation et modification du droit en vigueur
 
@@ -4552,19 +4530,19 @@ Abrogation et modification du droit en vigueur
 
 1.
 
-l’ordonnance du 22 décembre 1980 sur l’acte d’origine298;
+l’ordonnance du 22 décembre 1980 sur l’acte d’origine300;
 
 2.
 
-l’ordonnance du 1er juin 1953 sur l’état civil299 à l’exception des art. 130 à
+l’ordonnance du 1er juin 1953 sur l’état civil301 à l’exception des art. 130 à
 132 (art. 100, al. 3). Les art. 130 à 132 de l’ordonnance du 1er juin 1953 sur
 l’état civil seront abrogés lors de l’entrée en vigueur des art. 22 et 43, al. 1 à
 3, de la nouvelle ordonnance du 28 avril 2004 sur l’état civil, fixée par le
 DFJP (art. 100, al. 3).
 
-2 …300
+2 …302
 
-Art. 99a301
+Art. 99a303
 
 Dispositions transitoires relatives à la modification du
 21 novembre 2007
@@ -4579,27 +4557,28 @@ est annoncée à la CdC.
 3 La procédure relative à l’attribution, à la vérification et à la communication du
 
 numéro d’assuré AVS est réglée par les art. 133bis et 134quater du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants302.
-Art. 99b303
+31 octobre 1947 sur l’assurance-vieillesse et survivants304.
+Art. 99b305
 
 Dispositions transitoires relatives à la modification du
 7 novembre 2012
 
 Si les conditions d’une livraison des données à l’administration communale du
 domicile ou du lieu de séjour de la personne concernée selon l’art. 49, al. 3, ne sont
-pas remplies, celles-ci sont communiquées sous forme papier encore jusqu’au
-31 décembre 2014.
 
-298
 299
 300
 301
-
 302
 303
 
+304
+305
+
 62
 
+Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3925 5111).
 [RO 1981 34, 2000 2028]
 [RO 1953 815, 1977 2065, 1987 285, 1988 2030, 1991 1594, 1994 1384, 1997 2006,
 1999 3028 3480 art. 17 ch. 3, 2001 3068, 2004 2915 art. 99 al. 1 ch. 2. RO 2005 1823]
@@ -4615,15 +4594,17 @@ Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2
 
 Etat civil. O
 
-Art. 99c304
+pas remplies, celles-ci sont communiquées sous forme papier encore jusqu’au
+31 décembre 2014.
+Art. 99c306
 
 Dispositions transitoires relatives à la modification du
 8 décembre 2017
 
 Les inscriptions dans le registre suisse des officiers publics (RegOP) au sens de
-l’art. 6, al. 2, OAAE305, doivent être effectuées dans les trois ans à compter de
+l’art. 6, al. 2, OAAE307, doivent être effectuées dans les trois ans à compter de
 l’entrée en vigueur de cette disposition.
-Art. 99d306
+Art. 99d308
 
 Disposition transitoire de la modification du 31 octobre 2018
 
@@ -4640,17 +4621,17 @@ Entrée en vigueur
 
 et 3.
 2 L’art. 9, al. 2, entre en vigueur le 1er janvier 2005.
-3 Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.307
+3 Le DFJP fixe la date de l’entrée en vigueur des art. 22 et 43, al. 1 à 3.309
 
-304
+306
 
-Introduit par le ch. I 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
+Introduit par le ch. II 2 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes
 authentiques électroniques et la légalisation électronique, en vigueur depuis le
 1er fév. 2018 (RO 2018 89).
-305 RS 211.435.1
-306 Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+307 RS 211.435.1
+308 Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4309 5447).
-307 Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du
+309 Les art. 22 et 43 al. 1 à 3 sont entrés en vigueur le 1er juil. 2005 (O du DFJP du
 11 avr. 2005; RO 2005 1823).
 
 63
@@ -4659,7 +4640,7 @@ authentiques électroniques et la légalisation électronique, en vigueur depuis
 
 Disp. complémentaires et d’exécution du CC
 
-Annexe308
+Annexe310
 (art. 79)
 
 Droits d’accès
@@ -4708,17 +4689,17 @@ civil, Etats, adresses)
 A
 E
 E
-A309
-
-A
-S
-S
-A310
-
-A
-A
-A
 A311
+
+A
+S
+S
+A312
+
+A
+A
+A
+A313
 
 A
 A
@@ -4813,14 +4794,14 @@ A
 A
 A
 
-308
+310
 
 Nouvelle teneur selon le ch. II de l’O du 28 juin 2006 (2006 2923). Mise à jour selon le
 ch. II de l’O du 7 nov. 2012 (RO 2012 6463) et l’erratum du 10 sept. 2013
 (RO 2013 3021).
-309 E pour les adresses enregistrées par les EC
-310 E pour les adresses enregistrées par les EC
-311 E pour les adresses enregistrées par les ACS
+311 E pour les adresses enregistrées par les EC
+312 E pour les adresses enregistrées par les EC
+313 E pour les adresses enregistrées par les ACS
 
 64
 
