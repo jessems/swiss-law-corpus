@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/82354/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/82360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
+in Ausführung der Bundesgesetzgebung über die Nutzbarmachung der Wasserkräfte und den Wasserbau, von Art. 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG)[^3] und von Art. 23 des Bundesgesetzes über die Stauanlagen vom 1. Oktober 2010 (Stauanlagengesetz, StAG)[^4], nach Einsicht in Bericht und Vorlage des Regierungsrates,[^5]
 
 beschliesst:
 
@@ -27,13 +27,13 @@ beschliesst:
 
 <sup>2</sup> Auf private Gewässer findet es Anwendung, soweit das ausdrücklich festgelegt wird.
 
-###### § 2 2. Öffentliche Gewässer
+###### § 2[^6] 2. Öffentliche Gewässer
 
 Öffentliche Gewässer sind:
 
 - a) die Seen, mit Ausnahme der Alpseen und der mit behördlicher Bewilligung künstlich angelegten Seen, sofern diese nicht ausdrücklich als öffentlich erklärt werden;
-- b) die Muota, die Steineraa, die Rigiaa, der Sisikonerbach, die Alp, die Sihl und die Wägitaleraa;
-- c) alle übrigen Flüsse und Bäche, soweit sie im Pflichtenkreis einer öffentlich subventionierten Verbauung liegen, oder sobald sie sonst mit öffentlichen Mitteln verbaut werden;
+- b) die Muota, die Steineraa, die Rigiaa, der Riemenstaldner Bach, die Alp, die Sihl und die Wägitaleraa;
+- c) alle übrigen Flüsse und Bäche, soweit sie im Pflichtenkreis einer öffentlich subventionierten Verbauung liegen, oder sobald der Gewässerabschnitt sonst über Verbauungen und oder Revitalisierungen verfügt, welche überwiegend mit öffentlichen Mitteln finanziert wurden;
 - d) alle Grundwasservorkommen.
 
 ###### § 3 3. Vorbehalt privater Rechte
@@ -46,17 +46,19 @@ Das private Quellenrecht und nachgewiesene Privatrechte an öffentlichen Gewäss
 
 <sup>2</sup> Die Hoheitsträger sind Eigentümer der öffentlichen Gewässer, soweit diese vermessen und als selbständige Grundstücke ins Grundbuch aufgenommen sind.
 
-###### § 5 5. Gemeingebrauch
+###### § 5[^7] 5. Stauanlagenaufsicht
 
-Innerhalb der Gesetzgebung ist jedermann berechtigt, öffentliche Gewässer zur Schiffahrt, zum Wasserschöpfen sowie zum Baden und Tränken zu benutzen. Jedoch darf dadurch die Beschaffenheit des Wassers nicht so verändert werden, dass Schaden für das öffentliche Wohl entsteht oder die allgemeine Benutzung erheblich beeinträchtigt wird.
+<sup>1</sup> Das zuständige Departement übt die Aufsicht über die dem Stauanlagengesetz unterstellten Stauanlagen aus, die nicht der direkten Bundesaufsicht unterstehen.
 
-###### § 6 6. Verzeichnis der öffentlichen Gewässer
+<sup>2</sup> Es erstattet dem Bund Bericht.
+
+###### § 6[^8] 6. Verzeichnis der öffentlichen Gewässer
 
 <sup>1</sup> Die zuständige Behörde führt ein Verzeichnis der in ihre Hoheit fallenden öffentlichen Gewässer.
 
 <sup>2</sup> Sie bestimmt, welche öffentlichen Flüsse und Bäche zu vermessen und ins Grundbuch aufzunehmen sind. Das Verfahren richtet sich nach den Vorschriften über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch sowie nach jenen über die Vermarkung und Vermessung.
 
-<sup>3</sup> Für die der Hoheit der Bezirke unterstellten öffentlichen Gewässer ist der Bezirksrat, für die übrigen das vom Regierungsrat bezeichnete Departement zuständig.
+<sup>3</sup> Für die der Hoheit der Bezirke unterstellten öffentlichen Gewässer ist der Bezirksrat, für die übrigen das vom Regierungsrat bezeichnete Amt zuständig.
 
 ###### § 7 7. Fortleitung von Quellwasser
 
@@ -66,32 +68,44 @@ Innerhalb der Gesetzgebung ist jedermann berechtigt, öffentliche Gewässer zur 
 
 <sup>3</sup> Die Bewilligung ist zu verweigern, wenn die Fortleitung dem öffentlichen Wohl entgegensteht.
 
-# 2. Nutzung von Wasser zu Trink- und Gebrauchszwecken
+# 2. Nutzung der Gewässer[^9]
 
-###### § 8 1. Nutzung privater Gewässer
+## A. Allgemeines[^10]
 
-Der Regierungsrat kann die Nutzung eines privaten Gewässers einschränken oder verbieten, wenn dadurch Menschen oder Sachen gefährdet werden, insbesondere auch, wenn Wasserverbauungsanlagen Nachteile drohen.
+###### § 8[^11] 1. Nutzung privater Gewässer
 
-###### § 9[^3] 2. Nutzung öffentlicher Gewässer – a) Verfügungsrecht
+Der Regierungsrat kann die Nutzung eines privaten Gewässers einschränken oder verbieten, wenn durch diese Menschen oder Sachen gefährdet werden, insbesondere wenn Hochwasserschutzbauten Nachteile drohen.
 
-<sup>1</sup> Wer ein öffentliches Gewässer als Trink- oder Brauchwasser nutzen will, bedarf einer Bewilligung oder einer Konzession.
+###### § 9[^12] 2. Nutzung öffentlicher Gewässer – a) Gemeingebrauch
 
-<sup>2</sup> Bewilligungs- und Verleihungsbehörde ist für alle öffentlichen Gewässer der Regierungsrat. Er kann seine Befugnisse für Wassernutzungen von geringerem Ausmass an ein Departement abtreten.
+<sup>1</sup> Die Nutzung der öffentlichen oberirdischen Gewässer im Rahmen des Gemeingebrauchs bedarf keiner Bewilligung.
 
-###### § 10 b) Konzessionsfreie Nutzung
+<sup>2</sup> Als Gemeingebrauch gelten insbesondere das Schöpfen von Wasser und die Entnahme von Geschiebe in geringen Mengen sowie die Schifffahrt und das Baden, soweit die polizeiliche Ordnung es zulässt.
 
-<sup>1</sup> Ohne Konzession sind gestattet:
+###### § 10[^13] b) Gesteigerter Gemeingebrauch
 
-- a) die Entnahme von Wasser aus einem öffentlichen Gewässer für den häuslichen und landwirtschaftlichen Eigenbedarf,
-- b) die Entnahme von Wasser aus einem öffentlichen Gewässer für den industriellen und gewerblichen Eigenbedarf bis zu dreissig Litern in der Minute.
+<sup>1</sup> Wer öffentliche Gewässer über den Gemeingebrauch hinaus, jedoch nicht im Umfang einer Sondernutzung nutzt, benötigt eine Bewilligung.
 
-<sup>2</sup> Wer ein öffentliches Gewässer zu einem der in Abs. 1 aufgeführten Zwecke nutzen will, hat lediglich eine Bewilligung einzuholen. Die Bewilligung wird erteilt, wenn die Anlage einwandfrei eingerichtet ist und das Wasser, soweit es zu Trinkwasser verwendet wird, der eidgenössischen Lebensmittelgesetzgebung entspricht.
+<sup>2</sup> Als gesteigerter Gemeingebrauch gelten insbesondere:
 
-###### § 11 c) Konzessionspflicht
+- a) die vorübergehende Entnahme von Wasser aus öffentlichen Gewässern bei Trockenheit oder während Bauarbeiten;
+- b) die Entnahme von Wasser aus öffentlichen Gewässern für den häuslichen, landwirtschaftlichen, gewerblichen und industriellen Eigenbedarf bis zu l 30 /min bei maximaler Förderleistung.
 
-Jede andere Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
+<sup>3</sup> Soweit dieses Gesetz nichts anderes bestimmt, erteilt das zuständige Amt die Bewilligung.
 
-###### § 12 d) Konzessionsverfahren – aa) Gesuch
+###### § 11[^14] c) Sondernutzung
+
+<sup>1</sup> Jede über den gesteigerten Gemeingebrauch hinausgehende Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
+
+<sup>2</sup> Konzessionspflichtig sind insbesondere:
+
+- a) die Wasserkraftnutzung inkl. Pumpspeicherwerke;
+- b) der Betrieb von Wärmepumpen; l
+- c) die Entnahme von Trink- oder Brauchwasser über 30 /min bei maximaler Förderleistung.
+
+<sup>3</sup> Soweit dieses Gesetz nichts anderes bestimmt, ist das zuständige Amt für die Verleihung von Konzessionen zuständig.
+
+###### § 12[^15] d) Konzessionsverfahren – aa) Gesuch
 
 <sup>1</sup> Der Bewerber hat der Verleihungsbehörde ein Gesuch einzureichen.
 
@@ -99,29 +113,32 @@ Jede andere Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
 
 - a) Name und Wohnort des Bewerbers;
 - b) die Bezeichnung des Ortes der Wasserentnahme, der Wassermenge, der Art der Nutzung und des Nutzungszweckes;
-- c) einen Grundbuchauszug, die Beschreibung, die Pläne, die Berechnungen und die Leistung der zur Wassernutzung geplanten Anlagen, Bauten und Einrichtungen.
+- c) einen Grundbuchauszug, die Beschreibung, die Pläne, die Berechnungen und die Leistung der zur Wassernutzung geplanten Anlagen, Bauten und Einrichtungen;
+- d) einen hydrogeologischen Bericht für Grundwasserentnahmen, sofern sich die Anlage in einem für die öffentliche Wasserversorgung relevanten Grundwasservorkommen befindet und ein solcher Bericht für das Bewilligungsverfahren unerlässlich ist;
+- e) die Angabe zur Anzahl der durch die Konzession zu versorgenden Wohneinheiten, wobei diese in der Regel mindestens vier betragen muss;
+- f) die Angabe betreffend die Wärmeleistung der Anlage in kW, wobei diese in der Regel mehr als 50 kW betragen muss, sofern nicht mindestens vier Wohneinheiten gemäss Bst. e versorgt werden.
 
-###### § 13[^4] bb) Öffentliche Auflage, Einspracheverfahren
+###### § 13[^16] bb) Öffentliche Auflage
 
 <sup>1</sup> Die Verleihungsbehörde legt die Konzessionsgesuche öffentlich auf und veröffentlicht die Auflage im Amtsblatt.
 
-<sup>2</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher Rechte gegen die nachgesuchte Konzession beim Regierungsrat Einsprache erhoben werden. Der Regierungsrat entscheidet über die Einsprachen.
+<sup>2</sup> Keine öffentliche Auflage benötigen Namensänderungen, Übertragungen sowie weitere geringfügige Anpassungen von Konzessionen.
 
-<sup>3</sup> Zivilrechtliche Ansprüche sind nach Massgabe der Schweizerischen Zivilprozessordnung[^5] geltend zu machen.
+<sup>3</sup> Die öffentliche Auflage ist soweit möglich mit einem allfällig zusammenhängenden Baugesuch zu koordinieren.
 
-###### § 14 cc) Konzessionsurkunde, Veröffentlichung
+###### § 14[^17] cc) Einspracheverfahren
 
-<sup>1</sup> Nach Erledigung der öffentlichrechtlichen Einsprachen entscheidet der Regierungsrat über das Konzessionsgesuch.
+<sup>1</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher Rechte gegen das Konzessionsgesuch öffentlich-rechtliche Einsprache erhoben werden.
 
-<sup>2</sup> Dem Konzessionär wird eine Konzessionsurkunde ausgestellt, welche Art und Umfang der Nutzungsrechte, das zu nutzende Gewässer, den Ort der Wasserentnahme und -Rückgabe, die nutzbare Wassermenge, Bestimmungen über Dauer, Übertragung und Verwirkung der Konzession, die einmaligen und periodischen Abgaben sowie allfällige Auflagen polizeiIicher Natur zum Gegenstand hat.
+<sup>2</sup> Diese ist nach Massgabe des Verwaltungsrechtspflegegesetzes[^18] bei der Verleihungsbehörde einzureichen.
 
-<sup>3</sup> Wo öffentliche Interessen des Naturschutzes und der Fischerei es erfordern, sind in der Konzessionsurkunde Bestimmungen über die dem auszunützenden Gewässer verbleibenden Mindestabflussmengen aufzunehmen.
+<sup>3</sup> Die Verleihungsbehörde entscheidet gleichzeitig über allfällige Einsprachen und die Konzessionsverleihung.
 
-<sup>4</sup> Die Konzessionserteilung ist im Amtsblatt zu veröffentlichen. Der Regierungsrat kann auch die gänzliche oder auszugsweise Veröffentlichung des Konzessionstextes anordnen.
+<sup>4</sup> Zivilrechtliche Ansprüche sind nach Massgabe der Schweizerischen Zivilprozessordnung[^19] geltend zu machen.
 
-###### § 15 dd) Rechte und Pflichten des Konzessionärs
+###### § 15[^20] dd) Rechte und Pflichten des Konzessionärs
 
-<sup>1</sup> Durch die Konzession erwirbt der Konzessionär das Recht, das Wasser nach den Bedingungen der Konzessionsurkunde zu nutzen.
+<sup>1</sup> Durch die Konzession erwirbt der Konzessionär das Recht, das Wasser nach deren Bedingungen sowie im Rahmen der gesetzlichen Bestimmungen zu nutzen.
 
 <sup>2</sup> Müssen ausschliesslich wegen der Wassernutzung vom Grundeigentümer Gewässerschutzmassnahmen verlangt werden, so hat der Konzessionär für die Kosten aufzukommen.
 
@@ -131,19 +148,19 @@ Jede andere Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
 
 <sup>2</sup> Ältere Nutzungsrechte und Privatrechte Dritter bleiben vorbehalten. Der Konzessionär hat sich mit den Berechtigten selbst auseinanderzusetzen.
 
-###### § 17 ff) Haftung
+###### § 17[^21] ff) Haftung
 
-<sup>1</sup> Der Konzessionär haftet für allen Schaden, der nachweisbar durch den Bau und den Betrieb der Anlagen entstanden ist, nach den Bestimmungen des Zivilrechts.
+<sup>1</sup> Der Konzessionär haftet für den Schaden, der durch den Bau und den Betrieb der Anlagen entstanden ist, nach den Bestimmungen des Zivilrechts.
 
 <sup>2</sup> Er ist auch zur Beseitigung der Ursachen des Schadens verpflichtet.
 
-###### § 18 gg) Prüfung und Unterhalt der Anlagen
+###### § 18[^22] gg) Prüfung und Unterhalt der Anlagen
 
-<sup>1</sup> Die Anlagen sind vor Aufnahme des Betriebes durch die Organe der Verleihungsbehörde zu prüfen.
+<sup>1</sup> Der Konzessionär ist verpflichtet, die Anlagen und Einrichtungen dauernd in betriebssicherem Zustand zu erhalten.
 
-<sup>2</sup> Der Konzessionär ist verpflichtet, die Anlagen und Einrichtungen dauernd in betriebssicherem Zustand zu erhalten. Er hat den Überwachungsorganen des Kantons jederzeit den Zutritt zu den Anlagen zu gewähren.
+<sup>2</sup> Er hat den zuständigen Behörden und den mit Kontrollen beauftragten Stellen jederzeit den Zutritt zu den Anlagen zu gewähren.
 
-###### § 19 hh) Beginn und Ende der Konzession
+###### § 19[^23] hh) Beginn und Ende der Konzession
 
 <sup>1</sup> Die Verleihungsbehörde setzt den Beginn und die Dauer der Konzession fest.
 
@@ -151,85 +168,106 @@ Jede andere Nutzung eines öffentlichen Gewässers bedarf einer Konzession.
 
 - a) nach Ablauf ihrer Dauer;
 - b) durch Verzicht des Konzessionärs;
-- c) durch Verwirkung, wenn die in der Konzessionsurkunde oder in Rechtssätzen aufgestellten Vorschriften in wesentlichen Punkten trotz Mahnung gröblich verletzt werden, oder wenn das verliehene Gewässer nach Erteilung der Konzession während fünf aufeinanderfolgenden Jahren nicht genutzt wird.
+- c) durch Verwirkung, wenn die in der Konzession oder in Rechtssätzen aufgestellten Vorschriften in wesentlichen Punkten trotz Mahnung gröblich verletzt werden, oder wenn das verliehene Gewässer nach Erteilung der Konzession während fünf aufeinanderfolgenden Jahren nicht genutzt wird.
 
-###### § 20 ii) Wiederherstellung des früheren Zustandes
+<sup>3</sup> Die Verwirkungsfrist nach Abs. 2 Bst. c beginnt zu laufen:
 
-<sup>1</sup> Nach Beendigung der Konzession hat der Konzessionär den früheren Zustand der Wasserentnahme- und -Rückgabestelle wieder herzustellen.
+- a) mit der Rechtskraft der Baubewilligung, sofern ein Baubewilligungsverfahren durchgeführt wurde;
+- b) mit der rechtskräftigen Ausscheidung von Grundwasserschutzzonen, sofern solche erforderlich waren.
+
+###### § 20[^24] ii) Wiederherstellung des früheren Zustandes
+
+<sup>1</sup> Nach Beendigung der Konzession hat der Konzessionär in der Regel den früheren Zustand der Wasserentnahme- und -rückgabestelle wieder herzustellen. Ausnahmsweise kann die Anlage weiter bestehen und ist so zu sichern, dass keine Gefährdung, insbesondere des öffentlichen Gewässers, erfolgen kann.
 
 <sup>2</sup> Der Konzessionär oder seine Rechtsnachfolger haben keinen Anspruch auf Rückerstattung von Beiträgen, die sie für Schutzbauten, Korrektions-, Unterhalts- und Gewässerschutzarbeiten am genutzten Gewässer geleistet haben.
 
-###### § 21 kk) Übertragung der Konzession
+###### § 21[^25] kk) Übertragung der Konzession
 
 <sup>1</sup> Die Konzession geht beim Tode des Inhabers auf seine Erben über. Bei juristischen Personen sind für die Rechtsnachfolge die einschlägigen gesetzlichen Vorschriften massgebend.
 
-<sup>2</sup> Rechtsgeschäftlich kann eine Konzession nur mit Bewilligung des Regierungsrates übertragen werden.
+<sup>2</sup> Rechtsgeschäftlich kann eine Konzession nur mit Bewilligung der Verleihungsbehörde übertragen werden.
 
-###### § 22 ll) Konzessionsabgaben
+###### § 21a[^26] e) Ehehafte Rechte
+
+<sup>1</sup> Das zuständige Departement kann ein ehehaftes Recht aufheben, wenn der Berechtigte jedes Interesse daran verloren hat.
+
+<sup>2</sup> Der Verlust des Interesses wird vermutet, wenn das Recht während zwanzig Jahren nicht mehr ausgeübt worden ist.
+
+<sup>3</sup> Soll eine Anlage, die aufgrund eines ehehaften Rechts erstellt wurde, derart verändert werden, dass eine Nutzungsveränderung oder eine erhebliche Mehrnutzung entsteht, ist dafür eine Konzession notwendig. Mit der Erteilung einer Konzession wird das ehehafte Recht aufgehoben.
+
+B) Nutzung von Wasser zu Trink- und Gebrauchszwecken[^27]
+
+###### § 22[^28] 1. Konzessionsabgaben
 
 <sup>1</sup> Für jede Konzessionserteilung wird eine einmalige Gebühr von Fr. 100.- bis Fr. 20 000.- erhoben.
 
-<sup>2</sup> Der jährliche Wasserzins beträgt einen Rappen für den Kubikmeter der genutzten Wassermenge. Nutzt der Konzessionär das Wasser nicht, oder lässt sich das Ausmass der Nutzung nicht feststellen, so beträgt der Wasserzins zehn Rappen für den Minutenliter der verliehenen Wassermenge.
+<sup>2</sup> Der jährliche Wasserzins beträgt einen Rappen für den Kubikmeter der genutzten Wassermenge. Nutzt der Konzessionär das Wasser nicht, oder lässt sich das Ausmass der Nutzung nicht feststellen, so beträgt der Wasserzins fünfzig Rappen für den Minutenliter der verliehenen Wassermenge.
 
-###### § 23 mm) Verwendung der Abgaben
+<sup>3</sup> Der Regierungsrat ist ermächtigt, die Abgaben der Teuerung gemäss dem Landesindex der Konsumentenpreise (Stand 31. Juli 2018: 101.8 Punkte, Basis-index Dezember 2015 = 100 Punkte) anzupassen, sofern sich dieser Index um mindestens fünf Prozent verändert.
 
-Die nach den §§ 22 und 26 dieses Gesetzes zu erhebenden Abgaben sind nach Abzug der Verwaltungskosten ausschliesslich zur Finanzierung von Gewässerschutzanlagen zu verwenden.
+<sup>4</sup> Vorbehalten bleibt die Erhebung von Gebühren nach der Gebührenordnung für die Verwaltung und Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^29].
 
-###### § 24 e) Besondere Nutzungsverhältnisse – aa) Trinkwasserversorgungen
+###### § 23[^30]
 
-<sup>1</sup> Der Kanton fördert durch eine vorsorgende Planung und durch die Koordination der Bestrebungen aller interessierten öffentlichen und privaten Körperschaften die ausreichende Wasserversorgung der Bevölkerung. Der Regierungsrat ist befugt, die Leistung von Beiträgen an öffentliche und private Wasserversorgungen, unabhängig vom Rechtstitel, unter welchem sie erfolgen, von der Ausrichtung auf eine langfristige kantonale Planung abhängig zu machen.
+###### § 24[^31] 2. Besondere Nutzungsverhältnisse – a) Trinkwasserversorgungen
+
+<sup>1</sup> Der Kanton fördert durch eine vorsorgende Planung und durch die Koordination der Bestrebungen aller interessierten öffentlichen und privaten Körperschaften die ausreichende Wasserversorgung der Bevölkerung.
 
 <sup>2</sup> Der Regierungsrat kann Wasserversorgungen, die öffentliche Zwecke erfüllen, zur Errichtung oder Erweiterungen ihrer Anlagen das Enteignungsrecht gewähren.
 
 <sup>3</sup> Wasserversorgungen gemäss Abs. 2 entrichten für die Nutzung öffentlicher Gewässer einen Fünftel der in § 22 dieses Gesetzes festgelegten Gebühren.
 
-###### § 25 bb) Wassernutzung für Pumpspeicherwerke
+###### § 25[^32] b) Wassernutzung für Pumpspeicherwerke
 
 <sup>1</sup> Wird Wasser aus einem öffentlichen Gewässer im Zusammenhang mit dem Betrieb eines Pumpspeicherwerkes genutzt, so bemessen sich die einmalige Konzessionsgebühr und der Wasserzins nach den §§ 38 und 39 dieses Gesetzes. Der Wasserzins darf höchstens drei Viertel der nach § 39 festgelegten Ansätze betragen.
 
-<sup>2</sup> Der Kanton verteilt einen Drittel des Wasserzinses nach Massgabe von § 40 Abs. 4 an die Gemeinden.
+<sup>2</sup> Der Kanton verteilt einen Drittel des Wasserzinses nach Massgabe von § 40 Abs. 2 an die Gemeinden.
 
 <sup>3</sup> Ein Fünftel fällt an die Gemeinden, in denen sich die Wasserwerkanlagen befinden. Mehrere beteiligte Gemeinden verständigen sich über ihre Anteile. Im Streitfall entscheidet der Regierungsrat.
 
-###### § 26 cc) Kieswäschereien
+###### § 26[^33]
 
-<sup>1</sup> Kieswäschereien, welche öffentliches Wasser zur Reinigung benützen, bedürfen einer Konzession. Für das Verfahren gelten die §§ 12 bis 21 dieses Gesetzes.
-
-<sup>2</sup> Nebst der einmaligen Konzessionsgebühr gemäss § 22 Abs. 1 dieses Gesetzes hat der Konzessionär eine jährliche Abgabe von 10 Rappen für den Kubikmeter des gewaschenen Materials zu entrichten.
-
-<sup>3</sup> Der Regierungsrat ist befugt, für eine längere Periode die pauschale Erhebung der Abgabe auf Grund einer Durchschnittsmenge des gewaschenen Materials anzuordnen und für Kieswäschereien mit eigenem Absetzbecken eine angemessene Reduktion der jährlichen Abgaben vorzunehmen.
-
-# 3. Nutzung der Wasserkraft
+## C. Nutzung der Wasserkraft[^34]
 
 ###### § 27 1. Anwendbares Recht
 
 Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesrecht und den nachfolgenden Vorschriften.
 
-###### § 28 2. Verleihungsbehörden – a) Öffentliche Flüsse
+###### § 28[^35] 2. Verleihungsbehörden – a) Öffentliche Flüsse
 
 <sup>1</sup> Das Recht zur eigenen Nutzung oder zur Erteilung von Konzessionen für die Nutzung der Wasserkraft der in § 2 Buchstaben b und c dieses Gesetzes aufgeführten Flüsse und Bäche steht den Bezirken zu.
 
-<sup>2</sup> Dieses Recht wird von den Stimmberechtigten der Bezirke ausgeübt.
+<sup>2</sup> Dieses Recht wird bei Kraftwerken mit einer Bruttoleistung bis zwei Megawatt vom Bezirksrat, in den übrigen Fällen von den Stimmberechtigten der Bezirke ausgeübt.
 
-###### § 29 b) Übrige öffentliche Gewässer
+###### § 29[^36] b) Übrige öffentliche Gewässer
 
-<sup>1</sup> Für die Nutzung der Wasserkraft der übrigen öffentlichen Gewässer erteilt der Kantonsrat die Konzession.
+<sup>1</sup> Für die Nutzung der Wasserkraft der übrigen öffentlichen Gewässer erteilt der Regierungsrat die Konzession.
 
-<sup>2</sup> Wird durch eine neue Konzession für ein Pumpspeicherwerk (§ 25) eine geltende Konzession abgeändert, so ist die Zustimmung des früheren Verleihers erforderlich.
+<sup>2</sup> Für die Nutzung von Wasser aus einem künstlich angelegten und öffentlich erklärten See, welche eine Konzession gemäss § 28 erfordert, ist keine zusätzliche Konzession gemäss Abs. 1 notwendig.
 
-###### § 30 3. Verfahren
+<sup>3</sup> Wird durch eine neue Konzession für ein Pumpspeicherwerk (§ 25) eine geltende Konzession abgeändert, so ist die Zustimmung des früheren Verleihers erforderlich.
+
+###### § 30[^37] 3. Verfahren – a) Anwendbare Bestimmungen
 
 <sup>1</sup> Für das Verleihungsverfahren gelten, soweit nicht das Bundesrecht etwas anderes vorschreibt, sinngemäss die §§ 12 bis 14 dieses Gesetzes.
 
-<sup>2</sup> Das in § 13 vorgeschriebene Auflage- und Einspracheverfahren wird, soweit es sich um von den Bezirken zu erteilende Konzessionen handelt, vom Bezirksrat, in den übrigen Fällen vom Regierungsrat durchgeführt. Entscheide des Bezirksrates sind nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weiterziehbar.
+<sup>2</sup> Das in den §§ 13 und 14 vorgeschriebene Auflage- und Einspracheverfahren wird, soweit es sich um von den Bezirken zu erteilende Konzessionen handelt, vom Bezirksrat, in den übrigen Fällen vom zuständigen Amt durchgeführt.
 
-###### § 31 4. Projektierungsbewilligung
+<sup>3</sup> Entscheide der Verleihungsbehörde sind nach dem Verwaltungsrechtspflegegesetz anfechtbar.
 
-<sup>1</sup> Vor der Bewerbung um ein verleihungsbedürftiges Nutzungsrecht an einem öffentlichen Gewässer ist beim zuständigen Departement die Bewilligung für die Projektierung der vorgesehenen Anlage nachzusuchen. Diese ist beförderlich zu erteilen, wenn keine Gründe des öffentlichen Wohls entgegenstehen. Sie ist zu befristen.
+###### § 30a[^38] b) Weiteres
+
+<sup>1</sup> Der Regierungsrat koordiniert ein allfälliges Beschwerdeverfahren gegen die Erteilung der Konzession mit dem Genehmigungsverfahren gemäss § 34.
+
+<sup>2</sup> Die betroffenen Bezirke oder Gemeinden sind im Rahmen des Konzessionsverfahrens anzuhören.
+
+###### § 31[^39] 4. Projektierungsbewilligung
+
+<sup>1</sup> Falls erforderlich, ist vor der Bewerbung um ein verleihungsbedürftiges Nutzungsrecht an einem öffentlichen Gewässer beim zuständigen Departement die Bewilligung für die Projektierung der vorgesehenen Anlage nachzusuchen. Diese ist beförderlich zu erteilen, wenn keine Gründe des öffentlichen Wohls entgegenstehen. Sie ist zu befristen.
 
 <sup>2</sup> Die Projektierungsbewilligung berechtigt den Inhaber, im Bereich des betreffenden Gewässers alle Projektierungsvorarbeiten, wie Messungen, Markierungen, Untersuchungen und dergleichen, vorzunehmen. Soweit Grundeigentum dafür in Anspruch genommen wird, hat der Eigentümer Anspruch auf volle Vergütung entstehender Schäden.
 
-<sup>3</sup> Die Ergebnisse der Sondierungen, Wassermessungen und allfälliger weiterer Untersuchungen sind dem zuständigen Departement abzuliefern.
+<sup>3</sup> Die Ergebnisse der Sondierungen, Wassermessungen und allfälliger weiterer Untersuchungen sind dem zuständigen Amt abzuliefern.
 
 ###### § 32 5. Vorzugs- oder Mitbeteiligungsrecht der öffentlichen Hand
 
@@ -241,23 +279,19 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 
 <sup>4</sup> Sofern mehrere der in Abs. 1 genannten Gemeinwesen das Vorzugs- oder das Mitbeteiligungsrecht ausüben, erfolgt die Beteiligung, wenn auf dem Verhandlungsweg keine andere Regelung getroffen wird, zu gleichen Teilen.
 
-###### § 33 6. Mitbenützung von Einrichtungen
+###### § 33[^40]
 
-<sup>1</sup> Die Eigentümer elektrischer Starkstromanlagen auf Kantonsgebiet haben dem Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwiegend öffentlicher Beteiligung die Mitbenützung ihrer Einrichtungen zur Übertragung elektrischer Energie auf Kantonsgebiet gegen billige Entschädigung zu gestatten, soweit sie über freie Transportkapazität verfügen.
+###### § 34[^41] 7. Genehmigung der Bezirkskonzessionen
 
-<sup>2</sup> Über Anstände entscheidet das Kantonsgericht als einzige Instanz.
+<sup>1</sup> Die von den Bezirken erteilten Konzessionen sind dem Regierungsrat zur Genehmigung vorzulegen.
 
-###### § 34 7. Genehmigung der Bezirkskonzessionen
+<sup>2</sup> Dieser erteilt die Genehmigung, wenn die Konzession mit dem Recht des Bundes und des Kantons übereinstimmt und keine wirtschaftlichen und öffentlichen Interessen des Kantons beeinträchtigt werden.
 
-<sup>1</sup> Die von den Bezirken erteilten Konzessionen sind dem Kantonsrat zur Genehmigung vorzulegen.
+<sup>3</sup> Ferner kann der Regierungsrat die Genehmigung davon abhängig machen, dass dem Kanton ein angemessenes Quantum Selbstkostenenergie zur Verfügung gestellt wird.
 
-<sup>2</sup> Der Kantonsrat erteilt die Genehmigung, wenn die Konzession mit dem Recht des Bundes und des Kantons übereinstimmt und keine wirtschaftlichen und öffentlichen Interessen des Kantons beeinträchtigt werden.
+###### § 35[^42] 8. Konzessionserteilung durch den Regierungsrat
 
-<sup>3</sup> Ferner kann der Kantonsrat die Genehmigung davon abhängig machen, dass dem Kanton ein angemessenes Quantum Selbstkostenenergie zur Verfügung gestellt wird.
-
-###### § 35 8. Konzessionserteilung durch den Kantonsrat
-
-<sup>1</sup> Erstreckt sich die Wasserkraftnutzung eines öffentlichen Flusses oder Baches auf mehr als einen Bezirk und können sich die beteiligten Bezirke über die Konzessionserteilung nicht einigen, so kann der Kantonsrat die Konzession anstelle der Bezirke erteilen. Dasselbe gilt für interkantonale Gewässerstrecken.
+<sup>1</sup> Erstreckt sich die Wasserkraftnutzung eines öffentlichen Flusses oder Baches auf mehr als einen Bezirk und können sich die beteiligten Bezirke über die Konzessionserteilung nicht einigen, so kann der Regierungsrat die Konzession anstelle der Bezirke erteilen. Dasselbe gilt für interkantonale Gewässerstrecken.
 
 <sup>2</sup> Über die Konzessionsbedingungen sind die Bezirke anzuhören.
 
@@ -269,6 +303,14 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 
 <sup>3</sup> Findet kein Heimfall statt, so gilt § 20 Abs. 1 dieses Gesetzes.
 
+###### § 36a[^43] 9a. Verzicht auf Heimfall
+
+<sup>1</sup> Bei Wasserkraftwerken mit einer Leistung bis zwei Megawatt, die mit privat genutzten Bauten verbunden sind, kann die Verleihungsbehörde auf das Heimfallrecht verzichten.
+
+<sup>2</sup> Voraussetzung für einen Verzicht ist die Zustimmung des Regierungsrates.
+
+<sup>3</sup> Bezirk und Kanton können sich einen allfälligen Verzicht auf die Ausübung des Heimfallrechts nach Ablauf der Konzession entschädigen lassen.
+
 ###### § 37 10. Enteignung
 
 <sup>1</sup> Wo das Bundesrecht eine Enteignung vorsieht, ist der Regierungsrat befugt, das Enteignungsrecht zu erteilen.
@@ -279,45 +321,119 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 
 Die Verleihungsbehörde setzt für jede Konzessionserteilung eine einmalige Konzessionsgebühr fest, deren Höhe nach der Bedeutung des zu erstellenden Werkes bemessen wird.
 
-###### § 39[^6] b) Wasserzins
+###### § 39[^44] b) Wasserzins
 
-Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
+<sup>1</sup> Der Wasserzins wird grundsätzlich entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
 
-###### § 40[^7] c) Anteile
+<sup>2</sup> Der Kantonsrat kann den Wasserzins jährlich anpassen.
 
-<sup>1</sup> Vom Wasserzins, den ein Bezirk erhebt, steht ein Drittel dem Kanton zu. Zwei Neuntel fallen an die Gemeinden, in denen die Gewässer von einem Kraftwerk genutzt werden. Vier Neuntel verbleiben dem Bezirk.
+###### § 40[^45] c) Anteile
 
-<sup>2</sup> Der Kanton verteilt bis zu einem Drittel seines Anteils am Wasserzins eines Kraftwerkes an Gemeinden, in denen die Gewässer zwar nicht genutzt werden, von deren Gebiet sie aber herkommen, oder an Gemeinden, die durch eine Wasserkraftnutzung besondere, nicht durch das Kraftwerk zu vergütende Nachteile erleiden. Der Regierungsrat entscheidet endgültig über die Höhe der Gemeindeanteile.
+<sup>1</sup> Die Wasserzinse für die Wasserkraftwerke werden nach Abzug des Beitrages gemäss Art. 49 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^46] wie folgt verteilt:
 
-# 4. Gewässerverbauung
+- a) [^4]/[^9] an den Bezirk, welcher die Konzession verleiht;
+- b) [^3]/[^9] an den Kanton;
+- c) [^2]/[^9] an die Gemeinden, in welchen Gewässer von einem Kraftwerk genutzt werden.
 
-###### § 41[^8] 1. Zuständigkeit – a) Bezirksrat
+<sup>2</sup> Der Kanton verteilt bis zu einem Drittel seines Anteils am Wasserzins eines Kraftwerkes an Gemeinden, die durch eine Wasserkraftnutzung besondere, nicht durch das Kraftwerk zu vergütende Nachteile erleiden.
+
+<sup>3</sup> Der Regierungsrat entscheidet über die Höhe der Gemeindeanteile.
+
+# 3. Hochwasserschutz und Renaturierung[^47]
+
+###### § 41[^48] 1. Zuständigkeit – a) Bezirksrat
 
 <sup>1</sup> Die Aufsicht über die Wasserbaupolizei an Bächen und Flüssen ist nach Massgabe der nachfolgenden Bestimmungen Sache des Bezirksrates.
 
-<sup>2</sup> Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an. Im Übrigen richtet sich bei baulichen Veränderungen oder technischen Eingriffen an Bächen und Flüssen das Verfahren nach den Bestimmungen des Planungs- und Baugesetzes.
+<sup>2</sup> Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an. Im Übrigen richtet sich das Verfahren bei baulichen Veränderungen oder technischen Eingriffen an Bächen und Flüssen nach den Bestimmungen des Planungs- und Baugesetzes.
 
-<sup>3</sup> Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbau- oder Perimeterkommission.
+<sup>3</sup> Der Bezirk ist zuständig für die Revitalisierung von verbauten oder korrigierten fliessenden Gewässern sowie die Umsetzung der Massnahmen zur Sanierung des Geschiebehaushalts, soweit nicht Kraftwerke betroffen sind. Er liefert dem Kanton die für die Berichterstattung an den Bund erforderlichen Unterlagen.
 
-###### § 42[^9] b) Regierungsrat
+###### § 41a[^49] b) Kommission und Verwaltung
+
+<sup>1</sup> Der Bezirksrat kann zur Vorbereitung, zum Vollzug oder zur selbständigen Erledigung der Geschäfte eine Kommission bestellen oder bestimmte Tätigkeiten der Verwaltung übertragen.
+
+<sup>2</sup> Gegen Verfügungen der Kommission kann Beschwerde an den Regierungsrat, gegen solche der Verwaltung beim Bezirksrat erhoben werden.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 41b[^50] c) Schutzbautenkataster
+
+<sup>1</sup> Die Bezirke führen den Kataster über Hochwasserschutzbauwerke nach den Vorgaben des zuständigen Amtes.
+
+<sup>2</sup> Soweit Wuhrkorporationen bestehen, können diese bei der Erhebung der erforderlichen Daten beigezogen werden.
+
+<sup>3</sup> Die Bezirke liefern dem Kanton die Daten über die Schutzbauten. Das zuständige Amt veröffentlicht den Schutzbautenkataster.
+
+###### § 42[^51] d) Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über das gesamte Wasserbauwesen aus.
 
 <sup>2</sup> Sofern die Bezirke ihre Aufgaben nicht oder ungenügend erfüllen, ordnet der Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls unter Kostenfolge für die Säumigen.
 
-<sup>3</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^10] zuständig.
+<sup>3</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^52] und des Gewässerschutzgesetzes vom 24. Januar 1991[^53] zuständig. Die Bezirke und Wuhrkorporationen stellen die erforderlichen Grundlagen zur Verfügung.
 
-###### § 43[^11] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+###### § 42a[^54] e) Amt
 
-<sup>1</sup> Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
+Das zuständige Amt:
 
-<sup>2</sup> Kanton und Bezirke unterstützen und fördern Massnahmen, die der Revitalisierung eines Fliessgewässers dienen oder einen naturnahen Hochwasserschutz darstellen.
+- a) erstellt und aktualisiert die Langfristplanung entsprechend dem Gewässerschutzgesetz und bezieht die Bezirke in die Projektorganisation mit ein;
+- b) erarbeitet die Massnahmenplanung für die Sanierung von Schwall-Sunk und den Geschiebehaushalt und erstattet dem Bund Bericht;
+- c) ist zuständig für die Revitalisierung von verbauten stehenden Gewässern;
+- d) erlässt die erforderlichen Verfügungen im Hinblick auf die Sanierung von Schwall-Sunk und des Geschiebehaushalts;
+- e) erstellt soweit erforderlich den Kataster für Schutzbauten an Seen.
 
-###### § 44 3. Sicherungsmassnahmen
+###### § 42b[^55] f) Bezirke und Gemeinden
 
-<sup>1</sup> Wo die Beibehaltung des natürlichen Zustandes von privaten und öffentlichen Gewässern die Gefahr von Überschwemmungen, Erdrutschen oder andern Schäden für die Allgemeinheit mit sich bringt, sind sie durch Korrektion, Verbauung oder Aufforstung zu sichern.
+<sup>1</sup> Bezirke und Gemeinden können, sofern sie auf ihrem Hoheitsgebiet den Grundsatz der Gleichbehandlung wahren:
 
-<sup>2</sup> Dabei ist dem öffentlichen Interesse an der Erhaltung der natürlichen Wasservorräte und des Gleichgewichts des Wasserhaushaltes sowie dem Schutz des Landschaftsbildes und des Fischbestandes angemessen Rechnung zu tragen.
+- a) die Aufgaben von Wuhrkorporationen übernehmen;
+- b) Beiträge an Projekte oder den Unterhalt ausrichten.
+
+<sup>2</sup> Übernimmt ein Bezirk oder eine Gemeinde die Aufgaben einer Wuhrkorporation gemäss Abs. 1 Bst. a und ist ein aktueller, rechtskräftig ausgeschiedener Perimeter vorhanden, so kann der Bezirk oder die Gemeinde die nicht subventionierten Restkosten eines Projekts und die Aufwendungen für den Gewässerunterhalt bei den Perimeterpflichtigen einziehen.
+
+###### § 42c[^56] g) Weitere Zuständigkeiten
+
+<sup>1</sup> Für die Umsetzung der Massnahmen zur Sanierung des Geschiebehaushalts und von Schwall-Sunk sind die bisherigen Betreiber der Anlagen zuständig.
+
+<sup>2</sup> Der Unterhalt und die Erneuerung von Brücken inkl. Widerlager und Durchlässen obliegen dem jeweiligen Verkehrsträger.
+
+<sup>3</sup> Vorbehalten bleiben anderweitige Vereinbarungen.
+
+###### § 43[^57] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+
+<sup>1</sup> Kanton, Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
+
+<sup>2</sup> Sie können Massnahmen unterstützen, die der Revitalisierung eines Gewässers dienen oder einen naturnahen Hochwasserschutz gewährleisten.
+
+<sup>3</sup> Soweit verhältnismässig und mit dem Hochwasserschutz vereinbar:
+
+- a) sind verbaute oder korrigierte Gewässer, unter Berücksichtigung des landwirtschaftlichen Kulturlanderhaltes, zu revitalisieren;
+- b) sind wesentliche Beeinträchtigungen durch Schwall-Sunk sowie des Geschiebehaushaltes und der Fischgängigkeit zu beseitigen;
+- c) sind Gewässer und Gewässerräume so zu gestalten, dass eine standortgerechte Ufervegetation gedeihen kann;
+- d) ist der Erholungsnutzen für die Bevölkerung zu berücksichtigen.
+
+###### § 44[^58] 3. Sicherungsmassnahmen
+
+<sup>1</sup> Wo die Beibehaltung des natürlichen Zustandes von privaten und öffentlichen Gewässern die Gefahr von Überschwemmungen, Erdrutschen oder andern Schäden für die Allgemeinheit mit sich bringt, sind sie in erster Linie durch raumplanerische Massnahmen und Gewässerunterhalt und, sofern dies nicht ausreicht, durch Korrektion, Verbauung oder Aufforstung zu sichern.
+
+<sup>2</sup> Bei baulichen Eingriffen in ein Gewässer ist dessen natürlichen Funktionen, der Erhaltung der natürlichen Wasservorräte, dem Schutz des Landschaftsbildes sowie dem Schutz der Flora und Fauna im und am Gewässer gebührend Rechnung zu tragen.
+
+###### § 44a[^59] 3a. Verfahren
+
+<sup>1</sup> Das Baubewilligungsverfahren für bauliche Veränderungen oder technische Eingriffe in Gewässer, die über den Unterhalt hinausgehen, richtet sich nach dem Planungs- und Baugesetz.
+
+<sup>2</sup> Die Bezirke und Gemeinden berücksichtigen Hochwasserschutzprojekte und Freihaltekorridore in ihren Richt- und Nutzungsplanungen.
+
+###### § 44b[^60] 3b. Gewässerraum
+
+<sup>1</sup> Im Rahmen des Baubewilligungsverfahrens für Hochwasserschutz- und Revitalisierungsprojekte kann der Gewässerraum ausnahmsweise ohne vorgängiges Zonenplanverfahren den neuen Gegebenheiten angepasst werden. Die betroffenen Grundeigentümer sind vorgängig anzuhören.
+
+<sup>2</sup> Die Gemeinden berücksichtigen die Anpassung des Gewässerraums im Rahmen der nächstfolgenden Zonenplanrevision.
+
+###### § 44c[^61] 3c. Ablagerungsstandorte für unverschmutztes Geschiebe
+
+Im Rahmen des Baubewilligungsverfahrens für Hochwasserschutz- und Revitalisierungsprojekte können Standorte bestimmt werden, in denen aus Geschiebesammlern anfallendes unverschmutztes Geschiebematerial gelagert werden kann, insbesondere nach ausserordentlichen Naturereignissen.
 
 ###### § 45 4. Lastenverteilung – a) Grundsatz
 
@@ -335,23 +451,21 @@ Die Ausführung von Massnahmen im Sinne von § 44 dieses Gesetzes und der Unterh
 
 <sup>2</sup> Für ein Grundstück, das in mehrere Bachperimeter einbezogen ist und deshalb im Verhältnis zu seinem Wert oder Ertrag unzumutbar belastet wird, ist die Schatzung in jedem Perimeter angemessen, jedoch höchstens auf die Hälfte, herabzusetzen.
 
-###### § 48 5. Verfahren – a) Technische Voruntersuchung
+###### § 48[^62]
 
-Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflichtenkreises ordnet der Regierungsrat auf Antrag des Bezirksrates eine technische Voruntersuchung an. Die Kosten trägt der Kanton.
+###### § 49[^63] 5. Verfahren – b) Entscheid über die Verbauung
 
-###### § 49[^12] b) Entscheid über die Verbauung
-
-<sup>1</sup> Der Regierungsrat entscheidet nach Vorlage eines Bauprojektes über die Ausführung von Verbauungen, welche in der Programmvereinbarung mit dem Bund enthalten sind, und sichert den finanziellen Beitrag zu.
+<sup>1</sup> Der Regierungsrat entscheidet in der Regel nach Vorlage eines rechtskräftig bewilligten Bauprojekts über die Ausführung von subventionsberechtigten Verbauungen, welche in der Programmvereinbarung mit dem Bund enthalten sind, und sichert den finanziellen Beitrag zu.
 
 <sup>2</sup> Der Regierungsrat kann auch die Ausführung von weitergehenden oder unvorhergesehenen Verbauungen, die nicht Bestandteil der Programmvereinbarung mit dem Bund sind, bewilligen und dafür finanzielle Beiträge zusichern.
 
-###### § 50 c) Festlegung des Pflichtenkreises, Veranlagung
+###### § 50[^64] b) Festlegung des Pflichtenkreises, Veranlagung
 
-<sup>1</sup> Die Festlegung des Pflichtenkreises, die Ausmittlung des einzubeziehenden Perimeterkapitals sowie die Veranlagung der Pflichtigen obliegen dem Bezirksrat. Er kann die Veranlagung der Wasserbau- oder Perimeterkommission übertragen.
+<sup>1</sup> Die Festlegung des Pflichtenkreises, die Ausmittlung des einzubeziehenden Perimeterkapitals sowie die Veranlagung der Pflichtigen obliegen dem Bezirksrat. Er kann die Veranlagung der Kommission oder der Verwaltung übertragen.
 
 <sup>2</sup> Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben. Der Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weitergezogen werden.
 
-###### § 51[^13] 6. Wuhrkorporationen – a) Errichtung
+###### § 51[^65] 6. Wuhrkorporationen – a) Errichtung
 
 <sup>1</sup> Die Perimeterpflichtigen eines Verbauungsprojektes bilden eine Wuhrkorporation.
 
@@ -363,7 +477,7 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>2</sup> Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsarbeiten durch. Für die Vergebung und Ausführung von Arbeits- und Lieferungsaufträgen gelten die kantonalen Submissionsvorschriften.
 
-###### § 53[^14] c) Ersatzvornahme
+###### § 53[^66] c) Ersatzvornahme
 
 <sup>1</sup> Kommt die Gründung einer Wuhrkorporation nicht zustande, oder verweigern die Organe einer Wuhrkorporation die ordnungsgemässe Erfüllung ihrer Pflichten, so übernimmt der Bezirksrat alle den Perimeterpflichtigen zufallenden Aufgaben, namentlich die Projektierung, die Krediterteilung, die Bauausführung und die Abrechnung.
 
@@ -379,86 +493,166 @@ Die gleichen Befugnisse hat der Bezirksrat im Einvernehmen mit dem Regierungsrat
 
 Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels einem Unternehmen zufallenden Verbauungs- oder Unterhaltspflichten werden durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
 
-###### § 56[^15] 8. Enteignung
+###### § 56[^67] 8. Enteignung
 
-<sup>1</sup> Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
+Wo Bundesrecht eine Enteignung vorsieht, richtet sich das Verfahren nach den kantonalen Vorschriften über die Enteignung. Die Hoheitsträger verfügen die Enteignung.
 
-<sup>2</sup> Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
-
-###### § 57[^16] 9. Bundes- und Kantonsbeiträge – a) an Wasserverbauungen und Behebung von Unwetterschäden
+###### § 57[^68] 9. Bundes- und Kantonsbeiträge – a) an Hochwasserschutzbauten und Sofortmassnahmen
 
 <sup>1</sup> Die Bundesbeiträge fallen an den Kanton.
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, im Rahmen des Voranschlagskredites für Gewässerverbauungen im Sinne von § 49 Kantonsbeiträge von 50 bis 56 % der Baukosten auszurichten, sofern der Bezirk, in dem das Projekt verwirklicht wird, ebenfalls einen Beitrag von 20 bis 26 % leistet.
+<sup>2</sup> Der Regierungsrat gewährt unter Vorbehalt der Beitragszusicherung des Bundes im Rahmen des Voranschlagskredites für Gewässerverbauungen im Sinne von § 49 dieses Gesetzes Kantonsbeiträge von 50 bis 56% der Baukosten, sofern der Bezirk, in dem das Projekt verwirklicht wird, einen Beitrag von 20 bis 26% leistet.
 
 <sup>3</sup> Bei der Festlegung der Beitragshöhe ist der Bedeutung und dem Umfang des Projektes, der Grösse des Pflichtenkreises und der Zumutbarkeit der Restbelastung der Perimeterpflichtigen angemessen Rechnung zu tragen.
 
-<sup>4</sup> Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
+<sup>4</sup> Bei Projekten Dritter werden über die Grundsubventionierung hinausgehende Beitragsprozente des Bundes für besonders wirksame Projekte weitergeleitet. Soweit der Kanton die zusätzlichen Leistungen erbringt, fallen die Beitragsprozente an den Kanton.
 
-###### § 58[^17] b) an Renaturierungen
+<sup>5</sup> Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
+
+###### § 58[^69] b) an Revitalisierungen von Oberflächengewässern
 
 <sup>1</sup> Allfällige Bundesbeiträge werden an die Subventionsberechtigten weitergeleitet.
 
-<sup>2</sup> Der Regierungsrat gewährt im Rahmen des Voranschlagskredites an die Renaturierung von Oberflächengewässern und an die Öffnung eingedolter Gewässer Kantonsbeiträge von 20 bis 26 % der Baukosten, sofern der Bezirk ebenfalls einen Beitrag in gleicher Höhe leistet.
+<sup>2</sup> Der Regierungsrat gewährt unter Vorbehalt der Beitragszusicherung des Bundes im Rahmen des Voranschlagskredites an die Revitalisierung von fliessenden Gewässern und an die Öffnung eingedolter Gewässer Kantonsbeiträge von 15 bis 21% der Baukosten, sofern der Bezirk einen Beitrag von 20 bis 26% leistet.
 
-# 5. Schlussbestimmungen
+<sup>3</sup> Der Regierungsrat gewährt im Rahmen des Voranschlagskredites an die Revitalisierung von stehenden Gewässern Beiträge von 20 bis 26% der Baukosten.
+
+<sup>4</sup> Übersteigen die Beiträge von Bund, Kanton und Bezirk zusammen 97.5%, so werden die Bezirks- und Kantonsbeiträge im gleichen Verhältnis entsprechend gekürzt.
+
+###### § 58a[^70] c) Kostentragung durch Private
+
+<sup>1</sup> Wenn ein öffentliches oder privates Gewässer aus planungs- oder baurechtlichen Gründen revitalisiert oder offengelegt werden muss, werden keine Subventionen ausgerichtet.
+
+<sup>2</sup> Werden Massnahmen des öffentlichen Hochwasserschutzes ganz oder teilweise durch Anlagen, Einrichtungen, Vorkehren oder Planungsmassnahmen Dritter ausgelöst, sind die daraus entstehenden Kosten anteilsmässig vom Verursacher zu tragen.
+
+<sup>3</sup> Sind Objektschutzmassnahmen zu ergreifen, trägt der Grundeigentümer der gefährdeten Baute oder Anlage die Kosten, sofern die Massnahmen nicht Bestandteil eines Hochwasserschutzprojektes sind.
+
+# 4. Straf-, Übergangs- und Schlussbestimmungen[^71]
 
 ###### § 59 1. Strandboden und Baggerungen
 
 Der Kantonsrat regelt durch Verordnung die Nutzung des öffentlichen Strandbodens sowie die Baggerungen und Materialentnahmen im Bereich von Gewässern.
 
+###### § 59a[^72] 1a. Strafbestimmungen
+
+<sup>1</sup> Mit Busse bis Fr. 20 000.-- wird bestraft,
+
+- a) wer ohne Bewilligung oder Konzession ein öffentliches Gewässer oder den Strandboden nutzt;
+- b) wer ohne Bewilligung oder Konzession und unter Vorbehalt von Gewässerunterhaltsmassnahmen Material aus einem öffentlichen Gewässer entnimmt;
+- c) wer ein Hochwasserschutzbauwerk beschädigt oder unerlaubt entfernt;
+- d) wer seiner Unterhaltspflicht trotz Aufforderung durch die zuständige Behörde nicht nachkommt.
+
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts und des übrigen kantonalen Rechts.
+
+<sup>3</sup> Widerrechtliche Gewinne und Vermögenswerte, die aus der Nutzung gemäss Abs. 1 Bst. a oder b stammen, werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
+
 ###### § 60 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
 
-- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^18]
-- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^19]
-- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^20]
-- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^21]
-- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^22]
-- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^23]
-- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^24]
-- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^25]
-- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^26]
+- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^73]
+- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^74]
+- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^75]
+- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^76]
+- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^77]
+- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^78]
+- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^79]
+- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^80]
+- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^81]
 
-###### § 61[^27] 3. Delegation
+###### § 61[^82] 3. Delegation
 
 Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
 
-###### § 62[^28] 4. Referendum, Publikation, Inkrafttreten
+###### § 62[^83] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^29]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^84]
 
-[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21-146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9l).
+[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591), vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21-146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9l) und vom 14. November 2018 (GS 25-44).
 [^2]: Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4429 Nein (Abl 2007 2188).
-[^3]: Abs. 3 aufgehoben am 19. April 2000.
-[^4]: Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 25. Oktober 2017.
-[^5]: SR 272.
-[^6]: Fassung vom 26. April 1989.
-[^7]: Fassung vom 26. April 1989.
-[^8]: Abs. 2 in der Fassung vom 19. September 2007.
-[^9]: Abs. 3 neu eingefügt am 28. März 2007.
-[^10]: SR 721.100.
-[^11]: Fassung vom 19. April 2000.
-[^12]: Abs. 1 und 2 in der Fassung vom 28. März 2007.
-[^13]: Abs. 2 in der Fassung vom 14. September 1978.
-[^14]: Abs. 3 neu eingefügt am 28. März 2007.
-[^15]: Abs. 1 in der Fassung vom 19. April 2000.
-[^16]: Fassung vom 28. März 2007; Abs. 3 und 4 neu.
-[^17]: Fassung vom 28. März 2007.
-[^18]: GS 5-594, 9-131, 14-480.
-[^19]: GS 13-116.
-[^20]: GS 9-272.
-[^21]: GS 14-351.
-[^22]: RGS II 323, GS 2-432.
-[^23]: GS 3-51, 11-272.
-[^24]: GS 6-335.
-[^25]: GS 5-603.
-[^26]: GS 10-251.
-[^27]: Abs. 1 aufgehoben am 25. September 2013.
-[^28]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^29]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
+[^3]: SR 814.20.
+[^4]: SR 721.101.
+[^5]: Ingress in der Fassung vom 14. November 2018.
+[^6]: Bst. c in der Fassung vom 14. November 2018.
+[^7]: Überschrift, Abs. 1 und 2 in der Fassung vom 14. November 2018.
+[^8]: Abs. 3 in der Fassung vom 14. November 2018.
+[^9]: Gliederungstitel in der Fassung vom 14. November 2018.
+[^10]: Untertitel in der Fassung vom 14. November 2018.
+[^11]: Fassung vom 14. November 2018.
+[^12]: Überschrift, Abs. 1 und 2 in der Fassung vom 14. November 2018; Abs. 3 aufgehoben am 19. April 2000.
+[^13]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. November 2018.
+[^14]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 14. November 2018.
+[^15]: Abs. 2 Bst. d, e und f neu eingefügt am 14. November 2018.
+[^16]: Überschrift, Abs. 2 und 3 in der Fassung vom 14. November 2018, Abs. 4 aufgehoben am 25. Oktober 2017.
+[^17]: Überschrift, Abs. 1, 2, 3 und 4 in der Fassung vom 14. November 2018.
+[^18]: SRSZ 234.100.
+[^19]: SR 272.
+[^20]: Abs. 1 in der Fassung vom 14. November 2018.
+[^21]: Abs. 1 in der Fassung vom 14. November 2018.
+[^22]: Abs. 1 und 2 in der Fassung vom 14. November 2018.
+[^23]: Abs. 2 Bst. c in der Fassung vom und Abs. 3 neu eingefügt am 14. November 2018.
+[^24]: Abs. 1 in der Fassung vom 14. November 2018.
+[^25]: Abs. 2 in der Fassung vom 14. November 2018.
+[^26]: Neu eingefügt am 14. November 2018.
+[^27]: Untertitel neu eingefügt am 14. November 2018.
+[^28]: Überschrift und Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 14. November 2018.
+[^29]: SRSZ 173.111.
+[^30]: Aufgehoben am 14. November 2018.
+[^31]: Überschrift und Abs.1 in der Fassung vom 14. November 2018.
+[^32]: Überschrift und Abs. 2 in der Fassung vom 14. November 2018.
+[^33]: Aufgehoben am 14. November 2018.
+[^34]: Untertitel in der Fassung vom 14. November 2018.
+[^35]: Abs. 2 in der Fassung vom 14. November 2018.
+[^36]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. November 2018.
+[^37]: Überschrift und Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. November 2018.
+[^38]: Neu eingefügt am 14. November 2018.
+[^39]: Abs. 1 und 3 in der Fassung vom 14. November 2018.
+[^40]: Aufgehoben am 14. November 2018.
+[^41]: Fassung vom 14. November 2018.
+[^42]: Überschrift und Abs. 1 in der Fassung vom 14. November 2018.
+[^43]: Neu eingefügt am 14. November 2018.
+[^44]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 14. November 2018.
+[^45]: Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 14. November 2018.
+[^46]: SR 721.80.
+[^47]: Gliederungstitel in der Fassung vom 14. November 2018.
+[^48]: Abs. 2 und 3 in der Fassung vom 14. November 2018.
+[^49]: Neu eingefügt am 14. November 2018.
+[^50]: Neu eingefügt am 14. November 2018.
+[^51]: Überschrift und Abs. 3 in der Fassung vom 14. November 2018.
+[^52]: SR 721.100.
+[^53]: SR 814.20.
+[^54]: Neu eingefügt am 14. November 2018.
+[^55]: Neu eingefügt am 14. November 2018.
+[^56]: Neu eingefügt am 14. November 2018.
+[^57]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. November 2018.
+[^58]: Fassung vom 14. November 2018.
+[^59]: Neu eingefügt am 14. November 2018.
+[^60]: Neu eingefügt am 14. November 2018.
+[^61]: Neu eingefügt am 14. November 2018.
+[^62]: Aufgehoben am 14. November 2018.
+[^63]: Überschrift und Abs. 1 in der Fassung vom 14. November 2018; Abs. 2 in der Fassung vom 28. März 2007.
+[^64]: Überschrift und Abs. 1 in der Fassung vom 14. November 2018.
+[^65]: Abs. 2 in der Fassung vom 14. September 1978.
+[^66]: Abs. 3 neu eingefügt am 28. März 2007.
+[^67]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 14. November 2018.
+[^68]: Überschrift, Abs. 2 und 4 in der Fassung vom und Abs. 5 neu eingefügt am 14. November 2018, bisheriger Abs. 4 wird zu Abs. 5; Abs. 3 in der Fassung vom 28. März 2007.
+[^69]: Überschrift und Abs. 2 in der Fassung vom, Abs. 3und 4 neu eingefügt am 14. November 2018; Abs. 1 in der Fassung vom 28. März 2007.
+[^70]: Neu eingefügt am 14. November 2018.
+[^71]: Gliederungstitel in der Fassung vom 14. November 2018.
+[^72]: Neu eingefügt am 14. November 2018.
+[^73]: GS 5-594, 9-131, 14-480.
+[^74]: GS 13-116.
+[^75]: GS 9-272.
+[^76]: GS 14-351.
+[^77]: RGS II 323, GS 2-432.
+[^78]: GS 3-51, 11-272.
+[^79]: GS 6-335.
+[^80]: GS 5-603.
+[^81]: GS 10-251.
+[^82]: Abs. 1 aufgehoben am 25. September 2013.
+[^83]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^84]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. November 2018 am 1. März 2019 (Abl 2019 371) in Kraft getreten.
