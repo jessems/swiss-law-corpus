@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Loi fédérale du 20 juin 2003 sur le système d'information commun aux domaines des étrangers et de l'asile (LDEA)"
 short: "LDEA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20180101-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers et de l’asile
 142.51
 
 (LDEA)
-du 20 juin 2003 (Etat le 1er janvier 2018)
+du 20 juin 2003 (Etat le 1er mars 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,
@@ -35,38 +35,35 @@ Objet
 1 La présente loi instaure un système d’information qui permet de traiter les données
 
 personnelles relevant des domaines des étrangers et de l’asile.
-2 Les art. 101, 102, 103, 104 à 107, 110 et 111a à 111i de la loi fédérale du
+2 Les
 
-16 décembre 2005 sur les étrangers (LEtr)3, les art. 96 à 99, 101 à 102abis et 102b à
-102g de la loi du 26 juin 1998 sur l’asile (LAsi)4 ainsi que l’art. 44 de la loi du
-20 juin 2014 sur la nationalité suisse (LN)5 sont réservés.6
+art. 101, 102, 103, 104 à 107, 110 et 111a à 111i de loi fédérale du
+16 décembre 2005 sur les étrangers et l’intégration (LEI)3, les art. 96 à 99, 102 à
+102abis et 102b à 102e de loi du 26 juin 1998 sur l’asile (LAsi)4, ainsi que l’art. 44
+de la loi du 20 juin 2014 sur la nationalité (LN)5 sont réservés.6
 Art. 27
 
 Gestion du système d’information
 
 Le Secrétariat d’Etat aux migrations (SEM)8 gère le système d’information pour
 accomplir ses tâches légales.
-Art. 3
 
-But du système d’information
-
-1 Le système d’information permet le traitement uniforme des données relatives à
-
-l’identité des étrangers, y compris ceux qui relèvent du domaine de l’asile.
 RO 2006 1931
 1
 RS 101
 2
 FF 2002 4367
 3
-RS 142.20
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
 4
 RS 142.31
 5
 RS 141.0
 6
-Nouvelle teneur selon le ch. II 2 de l’annexe à la L du 20 juin 2014 sur la nationalité
-suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 25 sept. 2015, en vigueur depuis le
+1er mars 2019 (RO 2016 3101, 2018 2855; FF 2014 7771).
 7
 Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
 la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
@@ -79,23 +76,26 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 
 1
 
 142.51
+Art. 3
 
 Migration
 
+But du système d’information
+
+1 Le système d’information permet le traitement uniforme des données relatives à
+
+l’identité des étrangers, y compris ceux qui relèvent du domaine de l’asile.
 2 Il aide le SEM à accomplir les tâches suivantes dans le domaine des étrangers:9
 
 a.
 
 la gestion des dossiers des personnes enregistrées;
 
-b.10
-
-l’établissement des titres de séjour destinés aux personnes enregistrées, y
+b.10 l’établissement des titres de séjour destinés aux personnes enregistrées, y
 compris les titres de séjour contenant des données biométriques;
-
 c.11 le contrôle des conditions d’entrée et de séjour des étrangers conformément
-aux dispositions de la LEtr12, de l’accord du 21 juin 1999 entre, d’une part,
-la Confédération suisse et, d’autre part, la Communauté européenne et ses
+aux dispositions de la LEI12, de l’accord du 21 juin 1999 entre, d’une part, la
+Confédération suisse et, d’autre part, la Communauté européenne et ses
 Etats membres, sur la libre circulation des personnes (accord sur la libre circulation des personnes)13, de l’accord du 21 juin 2001 amendant la convention instituant l’AELE14, des accords d’association à Schengen et des accords
 d’association à Dublin; les accords d’association à Schengen et à Dublin sont
 mentionnés dans l’annexe;
@@ -119,11 +119,14 @@ h.
 
 la saisie des données personnelles relatives aux mesures d’éloignement;
 
-i.16 la mise en œuvre de l’accord sur la libre circulation des personnes et de
+i.16
+
+la mise en œuvre de l’accord sur la libre circulation des personnes et de
 l’accord du 21 juin 2001 amendant la convention instituant l’AELE;
+
 j.17 l’allégement des procédures grâce à un accès électronique aux dossiers du
 domaine des étrangers du SEM;
-k.18 l’exécution des tâches définies par la loi du 8 octobre 1999 sur les travailleurs détachés19.
+
 9
 
 10
@@ -137,10 +140,6 @@ k.18 l’exécution des tâches définies par la loi du 8 octobre 1999 sur les t
 16
 
 17
-
-18
-
-19
 
 2
 
@@ -162,14 +161,12 @@ en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 744
 Introduite par le ch. I 2 de la LF du 18 juin 2010 portant sur l’adaptation de disp. relatives
 à la saisie de données dans le domaine migratoire, en vigueur depuis le 24 janv. 2011
 (RO 2011 95; FF 2010 51).
-Introduite par le ch. 2 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
-d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
-RS 823.20
 
 Système d’information commun aux domaines des étrangers et de l’asile. LF
 
 142.51
 
+k.18 l’exécution des tâches définies par la loi du 8 octobre 1999 sur les travailleurs détachés19.
 3 Il aide le SEM à accomplir les tâches suivantes dans le domaine de l’asile:20
 
 a.
@@ -206,9 +203,10 @@ i.25 l’allégement de la procédure d’asile grâce à un accès électroniqu
 4 Par ailleurs, le système d’information permet l’établissement de statistiques, le
 
 contrôle de la procédure et de l’exécution des renvois et la gestion de la comptabilité.
-4bis Pour établir des statistiques sur la révocation et la non-prolongation d’autorisations relevant du droit des étrangers et sur les expulsions prononcées à la suite de
-condamnations pénales exécutoires, des données sont saisies sur:
 
+18
+
+19
 20
 
 21
@@ -220,17 +218,9 @@ condamnations pénales exécutoires, des données sont saisies sur:
 
 25
 
-a.
-
-les infractions commises;
-
-b.
-
-le rapatriement volontaire ou sous contrainte;
-
-c.
-
-les Etats d’origine ou de provenance concernés.26
+Introduite par le ch. 2 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
+d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
+RS 823.20
 Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
 la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
@@ -254,6 +244,21 @@ Introduite par le ch. I 2 de la LF du 18 juin 2010 portant sur l’adaptation de
 142.51
 
 Migration
+
+4bis Pour établir des statistiques sur la révocation et la non-prolongation d’autorisations relevant du droit des étrangers et sur les expulsions prononcées à la suite de
+condamnations pénales exécutoires, des données sont saisies sur:
+
+a.
+
+les infractions commises;
+
+b.
+
+le rapatriement volontaire ou sous contrainte;
+
+c.
+
+les Etats d’origine ou de provenance concernés.26
 
 5 Le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
 
@@ -282,14 +287,6 @@ de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)33 peuv
 traités dans le système d’information pour autant que l’accomplissement des tâches
 mentionnées à l’art. 3 en dépende.
 
-Art. 5
-
-Responsabilité34
-
-1 Le SEM est responsable de la sécurité du système d’information et de la légalité du
-
-traitement des données personnelles.35
-2 …36
 26
 
 27
@@ -303,9 +300,6 @@ traitement des données personnelles.35
 32
 
 33
-34
-
-35
 
 4
 
@@ -328,18 +322,21 @@ Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptati
 la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
 RS 235.1
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
 
 Système d’information commun aux domaines des étrangers et de l’asile. LF
 
-Art. 637
+Art. 5
 
 142.51
+
+Responsabilité34
+
+1 Le SEM est responsable de la sécurité du système d’information et de la légalité du
+
+traitement des données personnelles.35
+2 …36
+
+Art. 637
 
 Droit d’accès et de rectification
 
@@ -369,17 +366,10 @@ ressortissants d’Etats tiers dans la Principauté du Liechtenstein ainsi que s
 collaboration dans le domaine de la police des étrangers42, les autorités compétentes
 de la Principauté du Liechtenstein sont assimilées, dans le domaine de la police des
 étrangers, à des autorités cantonales.
-4 Le Conseil fédéral détermine les données personnelles que les autorités visées à
+34
 
-l’al. 1 sont habilitées à traiter dans le système d’information.
-Art. 7a43
+35
 
-Traitement des données biométriques concernant les titres de séjour
-et accès à celles-ci
-
-1 Pour accomplir leurs tâches légales, les autorités et organes suivants sont habilités
-
-à introduire directement les données biométriques dans le système d’information:
 36
 
 37
@@ -391,8 +381,13 @@ et accès à celles-ci
 41
 
 42
-43
 
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
 Abrogé par le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite de
 la réunion des offices fédéraux IMES et ODR, avec effet au 29 mai 2006
 (RO 2006 1941).
@@ -408,9 +403,6 @@ Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptati
 la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
 RS 0.142.115.143
-Introduit par l’art. 2 ch. 2 de l’AF du 18 juin 2010 portant approbation et mise en oeuvre
-de l’échange de notes entre la Suisse et la CE concernant l’introduction des données biométriques dans les titres de séjour pour étrangers, en vigueur depuis le 24 janv. 2011
-(RO 2011 175; FF 2010 51).
 
 5
 
@@ -418,6 +410,17 @@ de l’échange de notes entre la Suisse et la CE concernant l’introduction de
 
 Migration
 
+4 Le Conseil fédéral détermine les données personnelles que les autorités visées à
+
+l’al. 1 sont habilitées à traiter dans le système d’information.
+Art. 7a43
+
+Traitement des données biométriques concernant les titres de séjour
+et accès à celles-ci
+
+1 Pour accomplir leurs tâches légales, les autorités et organes suivants sont habilités
+
+à introduire directement les données biométriques dans le système d’information:
 a.
 
 le SEM;
@@ -458,6 +461,26 @@ droit des étrangers et de droit d’asile transmettent régulièrement au SEM, 
 électronique, les données sur les recours déposés et sur la décision rendue.
 Art. 8a45
 
+43
+
+44
+
+45
+
+6
+
+Introduit par l’art. 2 ch. 2 de l’AF du 18 juin 2010 portant approbation et mise en oeuvre
+de l’échange de notes entre la Suisse et la CE concernant l’introduction des données biométriques dans les titres de séjour pour étrangers, en vigueur depuis le 24 janv. 2011
+(RO 2011 175; FF 2010 51).
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+Introduit par l’art. 18a. Abrogé par l’art. 2 ch. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre des échanges de note entre la Suisse et l’UE concernant la reprise
+du R et de la D relatifs au VIS, avec effet au 20 janv. 2014 (RO 2010 2063, 2014 1;
+FF 2009 3769).
+
+Système d’information commun aux domaines des étrangers et de l’asile. LF
+
 Section 3
 
 Accès au système d’information
@@ -466,35 +489,14 @@ Art. 9
 
 Accès en ligne
 
+142.51
+
 1 Le SEM peut permettre aux autorités ci-après d’accéder en ligne aux données
 
 relevant du domaine des étrangers qu’il a traitées ou fait traiter dans le système
 d’information: 46
 a.47 les autorités cantonales et communales chargées des questions relatives aux
 étrangers ainsi que les autorités cantonales et communales de police, les
-
-44
-
-45
-
-46
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Introduit par l’art. 18a. Abrogé par l’art. 2 ch. 2 de l’AF du 11 déc. 2009 portant approbation et mise en oeuvre des échanges de note entre la Suisse et l’UE concernant la reprise
-du R et de la D relatifs au VIS, avec effet au 20 janv. 2014 (RO 2010 2063, 2014 1;
-FF 2009 3769).
-Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
-de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
-2261).
-
-Système d’information commun aux domaines des étrangers et de l’asile. LF
-
-142.51
-
 autorités cantonales d’aide sociale et les autorités cantonales compétentes en
 matière d’emploi et de nationalité, pour qu’elles puissent accomplir les
 tâches qui leur incombent dans le domaine des étrangers; les autorités cantonales et communales de police, pour qu’elles puissent procéder à l’identification de personnes;
@@ -508,6 +510,8 @@ le trafic de stupéfiants et le crime organisé, du contrôle des pièces de lé
 dans le système de recherches informatisées visé à l’art. 15 de la loi fédérale
 du 13 juin 2008 sur les systèmes d’information de police de la Confédération
 (LSIP)50;
+
+46
 
 47
 
@@ -531,22 +535,9 @@ f.
 les représentations et les missions suisses à l’étranger, pour qu’elles puissent
 procéder à l’examen des demandes de visa et accomplir les tâches qui leur
 incombent en vertu du droit de la nationalité;
-
-g.
-
-le Secrétariat d’Etat et la Direction politique du Département fédéral des affaires étrangères, pour qu’ils puissent procéder à l’examen des demandes de
-visa relevant de la compétence du département fédéral des affaires étrangères;
-
-h.
-
-la Centrale de compensation, pour qu’elle puisse procéder à l’examen des
-demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros d’assurés AVS;
-
-i.
-
-les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
-liées au prélèvement de l’impôt à la source;
-
+Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
+de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
+2261).
 Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant sur l’adaptation de disp.
 relatives à la saisie de données dans le domaine migratoire, en vigueur depuis le
 24 janv. 2011 (RO 2011 95; FF 2010 51).
@@ -563,6 +554,21 @@ RS 361
 
 Migration
 
+g.
+
+le Secrétariat d’Etat et la Direction politique du Département fédéral des affaires étrangères, pour qu’ils puissent procéder à l’examen des demandes de
+visa relevant de la compétence du département fédéral des affaires étrangères;
+
+h.
+
+la Centrale de compensation, pour qu’elle puisse procéder à l’examen des
+demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros d’assurés AVS;
+
+i.
+
+les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
+liées au prélèvement de l’impôt à la source;
+
 j.51 les offices de l’état civil et leurs autorités de surveillance, à des fins
 d’identification des personnes en relation avec des événements d’état civil,
 en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
@@ -571,23 +577,17 @@ partenariat53;
 k.54 le Service de protection des témoins, en vertu de la loi fédérale du
 23 décembre 2011 sur la protection extraprocédurale des témoins55, pour
 l’exécution de ses tâches;
-1.56 le Service de renseignement de la Confédération, exclusivement pour qu’il
+l.56 le Service de renseignement de la Confédération, exclusivement pour qu’il
 puisse identifier des personnes en vue de déceler à temps et de prévenir des
 menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1,
 let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement
 (LRens)57 et accomplir ses tâches d’appréciation de la menace pour la sûreté
-intérieure ou extérieure au sens de l’art. 14, let. d, LN58, de la LEtr59 et de la
+intérieure ou extérieure au sens de l’art. 14, let. d, LN58, de la LEI59 et de la
 LAsi60.
 2 Le SEM peut permettre aux autorités ci-après d’accéder en ligne aux données
 
 relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le système
 d’information:61
-a.62 les autorités cantonales et communales chargées des questions relatives aux
-étrangers ainsi que les autorités cantonales et communales de police, les
-autorités cantonales d’aide sociale et les autorités cantonales compétentes en
-matière d’emploi, pour qu’elles puissent accomplir les tâches qui leur incombent dans le domaine de l’asile; les autorités cantonales et communales
-de police, pour qu’elles puissent procéder à l’identification de personnes;
-
 51
 
 52
@@ -601,8 +601,6 @@ de police, pour qu’elles puissent procéder à l’identification de personnes
 59
 60
 61
-
-62
 
 8
 
@@ -624,14 +622,16 @@ RS 142.31
 Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
 de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
 2261).
-Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant sur l’adaptation de disp.
-relatives à la saisie de données dans le domaine migratoire, en vigueur depuis le
-24 janv. 2011 (RO 2011 95; FF 2010 51).
 
 Système d’information commun aux domaines des étrangers et de l’asile. LF
 
 142.51
 
+a.62 les autorités cantonales et communales chargées des questions relatives aux
+étrangers ainsi que les autorités cantonales et communales de police, les
+autorités cantonales d’aide sociale et les autorités cantonales compétentes en
+matière d’emploi, pour qu’elles puissent accomplir les tâches qui leur incombent dans le domaine de l’asile; les autorités cantonales et communales
+de police, pour qu’elles puissent procéder à l’identification de personnes;
 b.63 …
 c.64 les autorités fédérales compétentes dans le domaine de la police.
 1. exclusivement pour qu’elles puissent procéder à l’identification de personnes dans le cadre de l’échange d’informations de police, des enquêtes de la police de sûreté ou de la police judiciaire, des procédures
@@ -639,8 +639,7 @@ d’extradition, de l’entraide judiciaire et de l’assistance administrative,
 de la délégation de la poursuite et de la répression d’une infraction, de
 la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le
 crime organisé, du contrôle des pièces de légitimation, des recherches
-de personnes disparues, du contrôle des entrées dans le système de
-recherches informatisées visé à l’art. 15 LSIP et de l’examen de l’indignité au sens de l’art. 53 LAsi,
+de personnes disparues, du contrôle des entrées dans le système de recherches informatisées visé à l’art. 15 LSIP et de l’examen de l’indignité au sens de l’art. 53 LAsi,
 2. pour qu’elles puissent accomplir les tâches qui leur incombent en vertu
 de l’art. 99 LAsi;
 d.
@@ -670,19 +669,16 @@ liées au prélèvement de l’impôt à la source;
 
 i.65 les offices de l’état civil et leurs autorités de surveillance, à des fins
 d’identification des personnes en relation avec des événements d’état civil,
-en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
-aux art. 97a, al. 1, du code civil et 6, al. 2, de la loi du 18 juin 2004 sur le
-partenariat;
-j.66 le Service de protection des témoins, en vertu de la loi fédérale du
-23 décembre 2011 sur la protection extraprocédurale des témoins, pour
-l’exécution de ses tâches;
+62
+
 63
 
 64
 65
 
-66
-
+Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant sur l’adaptation de disp.
+relatives à la saisie de données dans le domaine migratoire, en vigueur depuis le
+24 janv. 2011 (RO 2011 95; FF 2010 51).
 Abrogée par le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite
 de la réunion des offices fédéraux IMES et ODR, avec effet au 29 mai 2006
 (RO 2006 1941).
@@ -691,7 +687,6 @@ renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Introduite par le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas de
 séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
 2261).
-Introduite par le ch. 2 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
 
 9
 
@@ -699,14 +694,19 @@ Introduite par le ch. 2 de l’annexe à la LF du 23 déc. 2011 sur la protectio
 
 Migration
 
+en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
+aux art. 97a, al. 1, du code civil et 6, al. 2, de la loi du 18 juin 2004 sur le
+partenariat;
+j.66 le Service de protection des témoins, en vertu de la loi fédérale du
+23 décembre 2011 sur la protection extraprocédurale des témoins, pour
+l’exécution de ses tâches;
 k.67 les autorités compétentes en matière de visas, pour qu’elles puissent connaître l’existence d’une procédure d’asile concernant un demandeur de visa
 dans le cadre de l’examen de sa demande;
 l.68 le Service de renseignement de la Confédération, exclusivement pour qu’il
 puisse identifier des personnes en vue de déceler à temps et de prévenir des
 menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1,
-let. a, LRens et accomplir ses tâches d’appréciation de la menace pour la
-sûreté intérieure ou extérieure au sens de l’art. 14, let. d, LN, de la LEtr et de
-la LAsi.
+let. a, LRens et accomplir ses tâches d’appréciation de la menace pour la sûreté intérieure ou extérieure au sens de l’art. 14, let. d, LN, de la LEI et de la
+LAsi.
 Art. 10
 
 Octroi de l’accès aux autorités
@@ -724,15 +724,12 @@ Octroi de l’accès à des tiers mandatés
 
 1 Si le SEM ou l’une des autorités visées à l’art. 7, al. 1, délèguent l’accomplisse-
 
-ment de certaines tâches prévues par la LEtr70, la LAsi71 ou la LN72 à un tiers, sur la
+ment de certaines tâches prévues par la LEI70, la LAsi71 ou la LN72 à un tiers, sur la
 base d’une habilitation légale, l’office compétent en vertu de l’art. 3, al. 2 ou 3, peut
 accorder à ce tiers l’accès en ligne aux données personnelles traitées dans le système
 d’information dont il a besoin pour accomplir ces tâches.73
-2 Le SEM s’assure que les tiers mandatés respectent les prescriptions applicables en
 
-matière de protection des données et de sécurité informatique.74
-3 Le Conseil fédéral règle les modalités.
-
+66
 67
 
 68
@@ -742,10 +739,10 @@ matière de protection des données et de sécurité informatique.74
 71
 72
 73
-74
 
 10
 
+Introduite par le ch. 2 de l’annexe à la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
 Introduite par le ch. 2 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes
 d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277).
 Introduite par le ch. II 2 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en
@@ -758,11 +755,15 @@ RS 142.31
 RS 141.0
 Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers, en
 vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
 
 Système d’information commun aux domaines des étrangers et de l’asile. LF
+
+142.51
+
+2 Le SEM s’assure que les tiers mandatés respectent les prescriptions applicables en
+
+matière de protection des données et de sécurité informatique.74
+3 Le Conseil fédéral règle les modalités.
 
 Section 4
 
@@ -772,11 +773,9 @@ Art. 12
 
 Transfert des données
 
-142.51
-
 1 A des fins de rationalisation, le Département fédéral de justice et police peut auto-
 
-riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEtr75,
+riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEI75,
 de la LAsi76 ou de la LN77.78
 2 La demande doit être adressée au SEM.79
 
@@ -807,6 +806,7 @@ les tiers mandatés visés à l’art. 11.
 personnelles relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le
 système d’information aux autorités ou organisations ci-après pour qu’elles puissent
 accomplir les tâches qui leur incombent en vertu de la loi:82
+74
 
 75
 76
@@ -819,7 +819,30 @@ accomplir les tâches qui leur incombent en vertu de la loi:82
 81
 82
 
-83
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 142.20
+RS 142.31
+RS 141.0
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers, en
+vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 431.01
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+
+11
+
+142.51
+
+Migration
 
 a.
 
@@ -838,29 +861,6 @@ d.
 
 l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les
 tâches confiées en vertu de LAsi83 aux œuvres d’entraide autorisées;
-
-RS 142.20
-RS 142.31
-RS 141.0
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers, en
-vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-RS 431.01
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-RS 142.31
-
-11
-
-142.51
-
-Migration
 
 e.
 
@@ -886,7 +886,7 @@ Art. 1585
 Communication à des destinataires à l’étranger
 
 La communication de données à des destinataires à l’étranger est régie par les art. 6
-LPD86, les art. 105 à 107, 111a à 111d et 111i LEtr87 et par les art. 97, 98, 102abis 88,
+LPD86, les art. 105 à 107, 111a à 111d et 111i LEI87 et par les art. 97, 98, 102abis 88,
 102b et 102c89 LAsi90.
 
 Section 5
@@ -899,12 +899,7 @@ Devoir de surveillance de l’organe cantonal de contrôle
 
 Dans le cadre de son domaine de compétences, l’organe cantonal de contrôle
 (art. 37, al. 2, LPD91) veille au respect de la protection des données.
-Art. 17
-
-Dispositions d’exécution
-
-Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en particulier:
-
+83
 84
 
 85
@@ -918,6 +913,29 @@ Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en pa
 
 12
 
+RS 142.31
+Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
+la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin),
+en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+RS 235.1
+RS 142.20; voir l’art. 127 LEI.
+Voir RS 362, art. 3, ch. 2, et ch. V de la mod. du 16 déc. 2005 de la LAsi
+(RO 2006 4745).
+Voir RS 362, art. 3, ch. 2.
+RS 142.31
+RS 235.1
+
+Système d’information commun aux domaines des étrangers et de l’asile. LF
+
+Art. 17
+
+142.51
+
+Dispositions d’exécution
+
+Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en particulier:
 a.
 
 les catégories des données personnelles traitées et les droits d’accès (droit de
@@ -926,23 +944,6 @@ les consulter et droit de les traiter);
 b.
 
 les mesures de protection techniques et organisationnelles destinées à empêcher le traitement de données par un tiers non autorisé;
-
-Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à
-la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin),
-en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 235.1
-RS 142.20; voir l’art. 127 LEtr
-Voir RS 362, art. 3, ch. 2, et ch. V de la mod. du 16 déc. 2005 de la LAsi
-(RO 2006 4745).
-Voir RS 362, art. 3, ch. 2
-RS 142.31
-RS 235.1
-
-Système d’information commun aux domaines des étrangers et de l’asile. LF
-
-142.51
 
 c.
 
