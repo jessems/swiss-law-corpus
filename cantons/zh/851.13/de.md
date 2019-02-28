@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/124630/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/124633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörde
 § 4. Das kantonale Sozialamt vollzieht die dem Kanton in der Vollzug
 Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
 für Jugend und Berufsberatung gemäss § 13.
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 1
 
@@ -79,9 +79,10 @@ Einheit der Familie.
 
 Aufnahmequote
 
-§ 8.6 Für ganz oder teilweise sozialhilfeabhängige Asylsuchende
-legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden
-in Prozenten ihrer Bevölkerungszahl fest.
+§ 8.12 1 Für Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl
+fest.
+2 Vorläufig Aufgenommene werden während sieben Jahren ab ihrer
+Einreise in die Schweiz an die Aufnahmequote angerechnet.
 
 Verletzung
 der Aufnahmepflicht
@@ -133,7 +134,7 @@ den persönlichen Verhältnissen der Asylsuchenden unverzüglich zu
 melden. Sie haben dem Kanton die durch eine verspätete Meldung
 entstehenden Kosten zu ersetzen.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 3
 
@@ -221,7 +222,7 @@ Inkrafttreten
 Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläufig Aufgenommenen bis spätestens 30. April 2012
 weiterhin nach dieser Verordnung bemessen.
 
-1. 4. 18 - 100
+1. 4. 19 - 104
 
 5
 
@@ -258,6 +259,8 @@ In Kraft seit 1. Januar 2013.
 Kraft seit 1. März 2018.
 11 Fassung gemäss RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In
 Kraft seit 1. März 2018.
+12 Fassung gemäss RRB vom 22. August 2018 (OS 73, 442; ABl 2018-08-31). In
+Kraft seit 1. März 2019.
 2
 
 6
