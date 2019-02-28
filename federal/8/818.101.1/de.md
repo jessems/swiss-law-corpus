@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20160101-de-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20190301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101.1
 
 (Epidemienverordnung, EpV)
-vom 29. April 2015 (Stand am 1. Januar 2016)
+vom 29. April 2015 (Stand am 1. März 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Epidemiengesetz vom 28. September 20121 (EpG),
@@ -286,30 +286,38 @@ Meldungen von epidemiologischen Befunden
 
 Die Meldung von epidemiologischen Befunden von Ärztinnen und Ärzten, Spitälern
 und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens beinhaltet je nach Krankheitserreger die folgenden Angaben:
-a.
 
 4
+
+a.
 
 zu den therapieassoziierten Infektionen:
 1. Identifizierung des Krankheitserregers und allfällige Resistenzprofile,
 2. Anzahl der Infektionen pro Spitaltag beziehungsweise pro medizinischem Eingriff für jedes Spital über einen bestimmten Zeitraum,
 3. Prävalenz der Infektionen an bestimmten Tagen;
 
-Epidemienverordnung
-
-818.101.1
-
 b.
 
 zu den Ausbrüchen therapieassoziierter Infektionen:
-1. epidemiologische Merkmale (z. B. Krankheitserreger, Typisierungen),
-2. Anzahl der betroffenen Patientinnen und Patienten,
-3. wahrscheinlicher Übertragungsweg sowie Angaben zum Übertragungsrisiko,
-4. Datum der einzelnen Diagnosen,
-5. getroffene Massnahmen,
-6. Name und Adresse der betroffenen Einrichtung;
 
+Epidemienverordnung
+
+1.
+2.
+3.
+4.
+5.
+6.
 c.
+
+818.101.1
+
+epidemiologische Merkmale (z. B. Krankheitserreger, Typisierungen),
+Anzahl der betroffenen Patientinnen und Patienten,
+wahrscheinlicher Übertragungsweg sowie Angaben zum Übertragungsrisiko,
+Datum der einzelnen Diagnosen,
+getroffene Massnahmen,
+Name und Adresse der betroffenen Einrichtung;
 
 Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals
 nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des
@@ -352,18 +360,16 @@ Auskünfte zu meldepflichtigen Beobachtungen
 
 dem Kantonsarzt sowie dem BAG auf Anfrage Auskünfte zu meldepflichtigen
 Beobachtungen geben.
-
-5
-
-818.101.1
-
-Krankheitsbekämpfung
-
 2 Spitäler,
 
 andere öffentliche oder private Institutionen des Gesundheitswesens,
 Flughafenhalter und Betreiber von Hafenanlagen bezeichnen eine für die Erteilung
 der Auskünfte zuständige Stelle.
+5
+
+818.101.1
+
+Krankheitsbekämpfung
 
 3 Das BAG und die Kantonsärztinnen und Kantonsärzte beziehungsweise die Ober-
 
@@ -415,11 +421,8 @@ Aufgaben des BAG
 1 Das BAG gewährt den Kantonen auf Anfrage Unterstützung bei epidemiologi-
 
 schen Abklärungen, indem es Folgendes anbietet:
+
 6
-
-Epidemienverordnung
-
-818.101.1
 
 a.
 
@@ -428,6 +431,10 @@ fachliche Grundlagen wie Stichprobenziehung, Checklisten und weitere Erhebungsin
 b.
 
 personelle Unterstützung.
+
+Epidemienverordnung
+
+818.101.1
 
 2 Es stellt die Koordination mit anderen Bundesstellen, Fachexpertinnen und Fach-
 
@@ -489,17 +496,18 @@ c.
 
 sowohl positive als auch negative Untersuchungsergebnisse zu melden sind.
 
-7
-
-818.101.1
 Art. 20
-
-Krankheitsbekämpfung
 
 Verfügungen des BAG
 
 Wenn eine besondere Gefährdung der öffentlichen Gesundheit unmittelbar droht
 oder besteht, kann das BAG verfügen, dass:
+7
+
+818.101.1
+
+Krankheitsbekämpfung
+
 a.
 
 Meldungen Angaben zur Identifizierung von Personen enthalten müssen,
@@ -558,8 +566,6 @@ b.
 Verwaltung einer Referenzsammlung oder Sicherstellung des Zugangs zu
 einer solchen Sammlung;
 
-Epidemienverordnung
-
 c.
 
 Methodenentwicklung und Forschung;
@@ -568,13 +574,15 @@ d.
 
 Beratung und Schulung von Behörden und Fachpersonen;
 
-818.101.1
-
 e.
 
 internationale Zusammenarbeit und Vernetzung;
 
+Epidemienverordnung
+
 f.
+
+818.101.1
 
 Unterstützung des BAG bei der Erkennung und der Überwachung übertragbarer Krankheiten.
 
@@ -637,19 +645,18 @@ bei 134°C im gesättigten gespannten Wasserdampf 18 Minuten lang sterilisieren.
 onsverfahren Schaden nehmen, dürfen nicht wiederverwendet werden, wenn sie
 durch vergleichbare Medizinprodukte ersetzt werden können, die dem Verfahren
 standhalten.
-
-9
-
-818.101.1
-
-Krankheitsbekämpfung
-
 3 Andere Gesundheitseinrichtungen als Spitäler und Kliniken, insbesondere Arzt-
 
 praxen, müssen Medizinprodukte, die für neurochirurgische, ophthalmologische,
 otorhinolaryngologische oder kieferchirurgische Eingriffe verwendet wurden, nach
 den Absätzen 1 und 2 behandeln.
+
+9
+
+818.101.1
 Art. 26
+
+Krankheitsbekämpfung
 
 Verbot der Transplantation von Dura mater
 
@@ -691,9 +698,6 @@ Verhütungsmassnahmen in Institutionen des Gesundheitswesens
 
 Institutionen des Gesundheitswesens, insbesondere Spitäler, Heime und Arztpraxen,
 müssen folgende Verhütungsmassnahmen treffen:
-
-10
-
 a.
 
 Sie informieren die Angestellten und die Personen, die in diesen Betrieben
@@ -715,11 +719,7 @@ d.
 Sie treffen die notwendigen organisatorischen Massnahmen, um das Risiko
 von Krankheitsübertragungen zu verringern.
 
-Epidemienverordnung
-
 Art. 30
-
-818.101.1
 
 Verhütungsmassnahmen in Institutionen des Freiheitsentzugs
 
@@ -727,6 +727,12 @@ Verhütungsmassnahmen in Institutionen des Freiheitsentzugs
 
 gang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der
 Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.
+10
+
+Epidemienverordnung
+
+818.101.1
+
 Die epidemiologische Lage, der Gesundheitszustand und das Risikoverhalten der
 betroffenen Personen sowie die Aufenthaltsdauer und die Haftbedingungen sind
 angemessen zu berücksichtigen.
@@ -758,16 +764,22 @@ nach dem nationalen Impfplan erhalten.
 
 Art. 31
 
-Verhütungsmassnahmen in Empfangs- und Verfahrenszentren des
-Bundes und kantonalen Kollektivunterkünften für Asylsuchende
+Verhütungsmassnahmen in Zentren des Bundes und kantonalen
+Kollektivunterkünften für Asylsuchende2
 
-1 Die Betreiber von Empfangs- und Verfahrenszentren des Bundes und von kantona-
+1 Die Betreiber von Zentren des Bundes und von kantonalen Kollektivunterkünften
 
-len Kollektivunterkünften für Asylsuchende müssen allen Personen in ihrer Obhut
-den Zugang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.
-2 Die Betreiber von Empfangs- und Verfahrenszentren des Bundes und kantonalen
+für Asylsuchende müssen allen Personen in ihrer Obhut den Zugang zu geeigneten
+Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet
+sich nach den bestehenden Infektions- und Übertragungsrisiken.3
+2 Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für
 
-Kollektivunterkünften für Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:
+Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:4
+
+2
+3
+4
+
 a.
 
 nach dem Eintritt in die Unterkunft innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut
@@ -777,6 +789,14 @@ zur medizinischen Versorgung informiert werden;
 b.
 
 die geeigneten Mittel zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten, insbesondere Präservative, erhalten;
+
+Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2857).
+Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2857).
+Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2857).
+
 11
 
 818.101.1
@@ -795,8 +815,7 @@ zuständigen kantonalen Behörden die fachlichen und administrativen Abläufe fe
 und überprüft periodisch die Wirksamkeit der Verhütungsmassnahmen.
 4 Das BAG erlässt nach Absprache mit dem SEM Empfehlungen zu den Verhü-
 
-tungsmassnahmen in den Empfangs- und Verfahrenszentren des Bundes sowie in
-den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.
+tungsmassnahmen in den Zentren des Bundes sowie in den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.5
 
 2. Abschnitt: Impfungen
 Art. 32
@@ -836,10 +855,13 @@ nationalen Impfplans mit.
 2 Sie nehmen folgende Aufgaben wahr:
 
 a.
+5
 
 12
 
 Sie informieren basierend auf dem Impfstatus die von den Impfempfehlungen betroffenen Personen beziehungsweise die gesetzliche Vertretung über
+Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2857).
 
 Epidemienverordnung
 
@@ -848,12 +870,14 @@ Epidemienverordnung
 den nationalen Impfplan sowie über die Übertragungs- und Krankheitsrisiken für Personen, die nicht geimpft sind.
 b.
 
-Art. 34
-
 Sie stellen die offiziellen Informationsmittel des Bundes oder der Kantone
 den von den Impfempfehlungen betroffenen Personen beziehungsweise der
 gesetzlichen Vertretung zur Verfügung.
-Aufgaben von Apothekerinnen und Apothekern und weiteren Gesundheitsfachpersonen
+
+Art. 34
+
+Aufgaben von Apothekerinnen und Apothekern und weiteren
+Gesundheitsfachpersonen
 
 1 Apothekerinnen
 
@@ -1023,7 +1047,7 @@ Die Bewilligung erhält, wer:
 a.
 
 über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als
-Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 20062
+Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 20066
 (MedBG) verfügt; und
 
 b.
@@ -1066,7 +1090,7 @@ reichen.
 
 enthalten.
 
-2
+6
 
 SR 811.11
 
@@ -1096,7 +1120,7 @@ Sachlicher Umfang der Bewilligung
 
 Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen
 Gelbfieber nach Anlage 7 der Internationalen Gesundheitsvorschriften (2005) vom
-23. Mai 20053 (IGV) durchzuführen.
+23. Mai 20057 (IGV) durchzuführen.
 Art. 47
 
 Pflichten der Inhaberin oder des Inhabers der Bewilligung
@@ -1106,7 +1130,7 @@ Pflichten der Inhaberin oder des Inhabers der Bewilligung
 berimpfung ist verpflichtet:
 a.
 
-die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV4
+die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV8
 auszustellen, zu unterschreiben und mit dem amtlichen Stempel zu versehen;
 
 b.
@@ -1131,8 +1155,8 @@ Kontaktkarten
 Die Kontaktdaten und die Reiseroute, die bei der Einreise anzugeben sind, sind auf
 einer Kontaktkarte anzugeben. Diese umfasst folgende Angaben:
 
-3
-4
+7
+8
 
 16
 
@@ -1167,7 +1191,7 @@ Art. 50
 
 Impf- oder Prophylaxebescheinigung
 
-Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV5 zu
+Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV9 zu
 verwenden.
 Art. 51
 
@@ -1231,7 +1255,7 @@ Ergebnis der ärztlichen Untersuchung.
 
 2 Der Nachweis ist in einer Amtssprache des Bundes oder in Englisch vorzulegen.
 
-5
+9
 
 SR 0.818.103
 
@@ -1281,7 +1305,7 @@ Betriebliche Vorbereitung der Flughafenhalter
 1 Die Halter von Flughäfen mit internationalem Linien- und Charterverkehr sind
 
 verpflichtet, die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41 EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
-2 Die in Anlage 1 B IGV6 aufgeführten Kapazitäten sind von den Landesflughäfen
+2 Die in Anlage 1 B IGV10 aufgeführten Kapazitäten sind von den Landesflughäfen
 Zürich und Genf bereitzustellen.
 
 Art. 57
@@ -1309,7 +1333,7 @@ des BAG und des Bundesamtes für Zivilluftfahrt.
 3 Das Flughafennetzwerk erarbeitet für Flughäfen mit internationalem Linien- und
 
 Charterverkehr Leitlinien für die Erstellung von Notfallplänen.
-6
+10
 
 18
 
@@ -1584,7 +1608,7 @@ Schweiz beigetreten ist.
 
 aus Ländern, mit denen die Schweiz kein Abkommen nach
 Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen
-Abkommens vom 10. Februar 19377 über Leichenbeförderung. Dabei muss der in
+Abkommens vom 10. Februar 193711 über Leichenbeförderung. Dabei muss der in
 Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des
 Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser
 Vertretung ausgestellt werden.
@@ -1597,7 +1621,7 @@ Leichentransport ins Ausland
 über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 2 Bei Leichentransporten nach Ländern oder durch solche, mit denen kein besonde-
 
-rer Vertrag besteht, ist zusätzlich zum Leichenpass die Bewilligung der diplomati7
+rer Vertrag besteht, ist zusätzlich zum Leichenpass die Bewilligung der diplomati11
 
 22
 
@@ -1670,7 +1694,7 @@ Krankheitsbekämpfung
 a.
 
 ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin
-oder Arzt nach dem MedBG8; und
+oder Arzt nach dem MedBG12; und
 
 b.
 
@@ -1712,7 +1736,7 @@ Zusammensetzung des Koordinationsorgans Epidemiengesetz
 
 Das Koordinationsorgan Epidemiengesetz setzt sich zusammen aus:
 
-8
+12
 
 24
 
@@ -1943,7 +1967,7 @@ und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verord
 
 Krankheitsbekämpfung
 
-nung vom 16. Dezember 20099 über die militärischen Informationssysteme integriert.
+nung vom 16. Dezember 200913 über die militärischen Informationssysteme integriert.
 3 Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtun-
 
 gen.
@@ -1988,7 +2012,7 @@ Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächt
 sind oder die Krankheitserreger ausscheiden, sowie zu Personen, mit denen die
 betroffene Person Kontakt hatte:
 
-9
+13
 
 28
 
@@ -2124,7 +2148,7 @@ Art. 96
 
 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 199310 zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 199314 zum Bundesgesetz über den Datenschutz.
 Art. 97
 
 Protokollierung
@@ -2150,7 +2174,7 @@ Bearbeitung zu statistischen Zwecken
 
 Zwecken der Statistik bearbeiten:
 
-10
+14
 
 30
 
@@ -2284,7 +2308,7 @@ ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung,
 der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 2 Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen,
 
-damit die internationalen Verpflichtungen der Schweiz nach den IGV11 erfüllt
+damit die internationalen Verpflichtungen der Schweiz nach den IGV15 erfüllt
 werden.
 Art. 104
 
@@ -2327,22 +2351,20 @@ Zusammenarbeit des BAG mit anderen Behörden
 1 Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone
 
 zusammen bei:
+a.
 
-11
+15
 
 32
 
+der Überwachung von übertragbaren Krankheiten, die von Tieren oder Lebensmitteln stammen oder die durch Vektoren übertragen werden;
 SR 0.818.103
 
 Epidemienverordnung
 
-818.101.1
-
-a.
-
-der Überwachung von übertragbaren Krankheiten, die von Tieren oder Lebensmitteln stammen oder die durch Vektoren übertragen werden;
-
 b.
+
+818.101.1
 
 der Anordnung von Massnahmen.
 
@@ -2357,54 +2379,64 @@ Art. 107
 Aufhebung anderer Erlasse
 
 Folgende Verordnungen werden aufgehoben:
+1.
 
-12
-13
-14
-15
+Verordnung vom 20. November 200216 über die Prävention der CreutzfeldtJakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+
+2.
+
+Influenza-Pandemieverordnung vom 27. April 200517;
+
+3.
+
+Verordnung vom 17. Juni 197418 über den Grenzsanitätsdienst;
+
+4.
+
+Verordnung des EDI vom 9. Dezember 200519 über grenzsanitätsdienstliche
+Massnahmen;
+
+5.
+
+Verordnung des EDI vom 15. Dezember 200320 zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+
+6.
+
+Verordnung vom 22. Dezember 197621 über die kostenlosen Impfungen;
+
+7.
+
+Melde-Verordnung vom 13. Januar 199922;
+
+8.
+
+Verordnung vom 2. Dezember 198523 über Beiträge an die Bekämpfung von
+Krankheiten;
+
+9.
+
+Verordnung vom 17. Juni 197424 über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+
+Art. 108
+
+Übergangsbestimmungen
+
+1 Kantonsärztinnen und Kantonsärzte, die ihr Amt nach dem bisherigen Recht ausü-
+
+ben, sind dazu weiterhin berechtigt.
+2 Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis
+
+zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten
+dieser Verordnung gültig.
 16
 17
 18
 19
 20
-
-1.
-
-Verordnung vom 20. November 200212 über die Prävention der CreutzfeldtJakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-
-2.
-
-Influenza-Pandemieverordnung vom 27. April 200513;
-
-3.
-
-Verordnung vom 17. Juni 197414 über den Grenzsanitätsdienst;
-
-4.
-
-Verordnung des EDI vom 9. Dezember 200515 über grenzsanitätsdienstliche
-Massnahmen;
-
-5.
-
-Verordnung des EDI vom 15. Dezember 200316 zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-
-6.
-
-Verordnung vom 22. Dezember 197617 über die kostenlosen Impfungen;
-
-7.
-
-Melde-Verordnung vom 13. Januar 199918;
-
-8.
-
-Verordnung vom 2. Dezember 198519 über Beiträge an die Bekämpfung von
-Krankheiten;
-
-9.
-
-Verordnung vom 17. Juni 197420 über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+21
+22
+23
+24
 
 [AS 2002 3902]
 [AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9]
@@ -2419,20 +2451,9 @@ Verordnung vom 17. Juni 197420 über Transport und Beisetzung ansteckungsgefähr
 33
 
 818.101.1
-Art. 108
+Art. 109
 
 Krankheitsbekämpfung
-
-Übergangsbestimmungen
-
-1 Kantonsärztinnen und Kantonsärzte, die ihr Amt nach dem bisherigen Recht ausü-
-
-ben, sind dazu weiterhin berechtigt.
-2 Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis
-
-zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten
-dieser Verordnung gültig.
-Art. 109
 
 Inkrafttreten
 

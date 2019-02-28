@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20160101-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la lutte contre les maladies transmissibles de l’homme
 (Ordonnance sur les épidémies, OEp)
-du 29 avril 2015 (Etat le 1er janvier 2016)
+du 29 avril 2015 (Etat le 1er mars 2019)
 
 Le Conseil fédéral suisse,
 vu la loi sur les épidémies du 28 septembre 2012 (LEp)1,
@@ -51,9 +51,8 @@ Plans d’urgence
 1 L’Office fédéral de la santé publique (OFSP) et les cantons élaborent des plans
 
 d’urgence pour se préparer aux dangers particuliers touchant la santé publique.
-2 Les cantons se basent sur les plans de l’OFSP pour élaborer leurs plans. Ils coor-
 
-donnent leur planification avec les cantons voisins et, dans la mesure du possible,
+2 Les cantons se basent sur les plans de l’OFSP pour élaborer leurs plans. Ils coordonnent leur planification avec les cantons voisins et, dans la mesure du possible,
 avec les régions frontalières.
 3 L’OFSP et les cantons publient leurs plans sous une forme appropriée.
 4 Ils réexaminent régulièrement leur planification.
@@ -106,6 +105,7 @@ Objet de l’obligation de déclarer
 1 L’obligation de déclarer a pour objet les observations visées à l’art. 12, al. 6, LEp,
 
 qui sont faites dans l’exercice de la profession.
+
 2 Les hôpitaux et autres institutions du domaine de la santé publiques ou privées
 
 ainsi que les laboratoires sont tenus d’assurer la discipline de déclaration au sein de
@@ -223,29 +223,32 @@ d.
 
 mesures mises en œuvre;
 
+e.
+
+à propos de la personne concernée:
 3
 
 818.101.1
 
 Lutte contre les maladies
 
-e.
+1.
 
-à propos de la personne concernée:
-1. prénom, nom, adresse et numéro de téléphone si ces données sont nécessaires pour ordonner les mesures visées aux art. 15 et 33 à 38 LEp,
+prénom, nom, adresse et numéro de téléphone si ces données sont nécessaires pour ordonner les mesures visées aux art. 15 et 33 à 38 LEp,
 sinon uniquement les initiales du prénom et du nom et le lieu de domicile de la personne; si la personne n’est pas domiciliée en Suisse, le lieu
 de séjour,
-2. date de naissance,
-3. sexe;
+date de naissance,
+sexe;
 
+2.
+3.
 f.
+
+Art. 8
 
 coordonnées du médecin, de l’hôpital, de l’interlocuteur au sein de l’hôpital
 selon l’art. 12, al. 2 ou de l’institution du domaine de la santé publique ou
 privée.
-
-Art. 8
-
 Déclarations de résultats d’analyses de laboratoire
 
 1 La déclaration de résultats d’analyses de laboratoire par des laboratoires publics ou
@@ -295,20 +298,23 @@ Déclarations de résultats d’analyses épidémiologiques
 
 La déclaration de résultats d’analyses épidémiologiques par des médecins, des
 hôpitaux et d’autres institutions du domaine de la santé publiques ou privées contient selon l’agent pathogène les données suivantes:
+a.
 
 4
 
+à propos des infections liées aux soins:
+1. identification de l’agent pathogène et éventuels profils de résistance,
+
 O sur les épidémies
+
+2.
+3.
 
 818.101.1
 
-a.
-
-à propos des infections liées aux soins:
-1. identification de l’agent pathogène et éventuels profils de résistance,
-2. nombre d’infections par journée d’hospitalisation ou par intervention
+nombre d’infections par journée d’hospitalisation ou par intervention
 médicale pour chaque hôpital pendant une période déterminée,
-3. prévalence des infections pendant des jours déterminés;
+prévalence des infections pendant des jours déterminés;
 
 b.
 
@@ -338,6 +344,7 @@ Réception et contrôle des déclarations
 contrôlent l’exhaustivité des déclarations et requièrent les données demandées si
 nécessaire. Pour l’armée, le médecin en chef de l’armée réceptionne les déclarations
 et les contrôle.
+
 2 Si aucune déclaration concernant un résultat clinique (art. 6) n’a été faite après
 
 réception des résultats de laboratoire (art. 8), les médecins cantonaux ou le médecin
@@ -349,6 +356,7 @@ Transmission des déclarations
 1 Les médecins cantonaux transmettent les déclarations à l’OFSP dans les délais
 
 impartis et informent les médecins cantonaux d’autres cantons si nécessaire.
+
 2 Ils veillent à l’échange d’observations avec le chimiste cantonal, le vétérinaire
 
 cantonal et le pharmacien cantonal dans leur canton ainsi qu’avec d’autres autorités
@@ -362,6 +370,7 @@ Renseignements relatifs aux observations soumises à déclaration
 
 demande, fournir à l’OFSP des renseignements sur les observations soumises à
 déclaration.
+
 5
 
 818.101.1
@@ -372,7 +381,9 @@ Lutte contre les maladies
 
 les exploitants d’aéroports et de ports désignent un service chargé de fournir les
 informations.
+
 3 L’OFSP et les médecins cantonaux, ou le médecin en chef de l’armée, assurent
+
 l’échange réciproque d’informations.
 4 L’OFSP peut demander aux laboratoires de joindre un formulaire de déclaration
 
@@ -414,10 +425,9 @@ domaine de compétence, en particulier sur le type, la cause, la source d’infe
 la propagation d’une maladie identifiée ou présumée. Ils peuvent faire appel à
 l’OFSP.
 
-2 Si nécessaire, ils coordonnent leurs enquêtes avec le vétérinaire cantonal, le chi-
-
-miste cantonal, le pharmacien cantonal, d’autres autorités ou institutions cantonales
+2 Si nécessaire, ils coordonnent leurs enquêtes avec le vétérinaire cantonal, le chimiste cantonal, le pharmacien cantonal, d’autres autorités ou institutions cantonales
 concernées et avec d’autres cantons.
+
 Art. 16
 
 Tâches de l’OFSP
@@ -444,6 +454,7 @@ une aide en personnel.
 2 Il assure la coordination avec d’autres services fédéraux, des experts, des autorités
 
 étrangères et des organisations internationales.
+
 3 Si nécessaire, il coordonne les enquêtes surpracantonales.
 
 Art. 17
@@ -469,9 +480,9 @@ lorsque des mesures visant le transport international de personnes l’exigent.
 2 Il informe les médecins cantonaux de ses enquêtes épidémiologiques, en particulier
 
 des résultats obtenus et des mesures prises.
-3 Il peut confier à un médecin cantonal le soin d’effectuer une enquête épidémiolo-
 
-gique en cas de danger important pour la santé publique.
+3 Il peut confier à un médecin cantonal le soin d’effectuer une enquête épidémiologique en cas de danger important pour la santé publique.
+
 Art. 18
 
 Traitement des données soumises à déclaration
@@ -542,6 +553,7 @@ Evaluation
 gique ou de recherche qui lui ont été transmises sur la base d’une convention passée
 avec les médecins, les laboratoires, les hôpitaux et les autres institutions du domaine
 de la santé publiques ou privées et les exploite.
+
 2 Il précise dans la convention la manière dont les observations à la base des déclara-
 
 tions doivent être saisies. Il peut instituer à cet effet une commission de programme.
@@ -700,9 +712,9 @@ vaccination contre la rougeole et les mesures que les autorités cantonales sont
 d’accueil collectif ou commence l’école.
 2 L’al. 1 s’applique par analogie aux structures d’accueil pour enfants.
 3 Les écoles et les structures d’accueil pour enfants veillent à ce que le représentant
-
 légal reçoive des informations selon les al. 1 et 2 en cas de flambée de maladie dont
 les conséquences peuvent être aussi graves que celles de la rougeole.
+
 Art. 29
 
 Mesures de prévention dans les institutions du domaine de la santé
@@ -745,14 +757,14 @@ Mesures de prévention dans les établissements de privation de liberté
 
 1 Les établissements de privation de liberté doivent garantir à toutes les personnes
 
-dont elles ont la charge l’accès à des mesures de prévention appropriées.
-L’application des mesures se fonde sur les risques d’infection et de transmission
-existants. La situation épidémiologique, l’état de santé et le comportement à risque
-des personnes concernées ainsi que la durée du séjour et les conditions de détention
-doivent être pris en considération.
+dont ils ont la charge l’accès à des mesures de prévention appropriées. L’application
+des mesures se fonde sur les risques d’infection et de transmission existants. La
+situation épidémiologique, l’état de santé et le comportement à risque des personnes
+concernées ainsi que la durée du séjour et les conditions de détention doivent être
+pris en considération.
 2 Les établissements de privation de liberté doivent veiller en particulier à ce que les
+personnes dont ils ont la charge:
 
-personnes dont elles ont la charge:
 a.
 
 soient interrogées dans un délai approprié après leur arrivée dans l’institution, si possible par des professionnels de la santé, sur les risques d’exposition et les éventuels symptômes de maladies infectieuses, notamment le
@@ -780,25 +792,31 @@ plan national de vaccination.
 
 Art. 31
 
-Mesures de prévention dans les centres d’enregistrement et
-de procédure de la Confédération et les centres d’hébergement
-collectif cantonaux
+Mesures de prévention dans les centres de la Confédération et
+les centres d’hébergement collectif cantonaux2
 
-1 Les exploitants de centres d’enregistrement et de procédure de la Confédération
-ainsi que de centres d’hébergement collectif cantonaux pour requérants d’asile
-doivent garantir l’accès à des mesures de prévention appropriées à toutes les personnes dont ils ont la charge. L’application des mesures tient compte des risques
-d’infection et de transmission existants.
-2 Les exploitants de centres d’enregistrement et de procédure de la Confédération
-ainsi que de centres d’hébergement collectif cantonaux veillent en particulier à ce
-que ces personnes:
+1 Les exploitants de centres de la Confédération ainsi que de centres d’hébergement
+collectif cantonaux pour requérants d’asile doivent garantir l’accès à des mesures de
+prévention appropriées à toutes les personnes dont ils ont la charge. L’application
+des mesures tient compte des risques d’infection et de transmission existants.3
+2 Les exploitants de centres de la Confédération ainsi que de centres d’hébergement
+collectif cantonaux veillent en particulier à ce que ces personnes:4
 
 a.
+
+2
+3
+4
 
 soient informées dans un délai approprié après leur arrivée dans la structure
 d’hébergement et dans une langue qu’elles comprennent sur les maladies
 infectieuses et leurs éventuels symptômes, notamment le VIH/sida, d’autres
-maladies sexuellement transmissibles ou transmissibles par le sang et la
-tuberculose, ainsi que sur l’accès à des soins médicaux;
+Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2857).
+Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2857).
+Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2857).
 
 11
 
@@ -806,6 +824,8 @@ tuberculose, ainsi que sur l’accès à des soins médicaux;
 
 Lutte contre les maladies
 
+maladies sexuellement transmissibles ou transmissibles par le sang et la
+tuberculose, ainsi que sur l’accès à des soins médicaux;
 b.
 
 bénéficient de moyens permettant de prévenir des maladies sexuellement
@@ -817,14 +837,13 @@ aient accès à des soins médicaux appropriés et à des vaccinations selon le
 plan national de vaccination en prenant en considération les recommandations spécifiques de l’OFSP pour les requérants d’asile.
 
 3 La Confédération et les cantons coordonnent la mise en œuvre des mesures visées
-
 à l’al. 2. L’OFSP définit, avec le concours du Secrétariat d’Etat aux migrations
 (SEM) et des autorités cantonales compétentes, la marche à suivre aux plans technique et administratif et contrôle périodiquement l’efficacité des mesures de prévention.
 4 L’OFSP édicte, en accord avec le SEM, des directives relatives aux mesures de
 
-prévention dans les centres d’enregistrement et de procédure de la Confédération
-ainsi que dans les centres d’hébergement collectif cantonaux pour requérants d’asile.
-Il met à disposition le matériel d’information nécessaire à cet effet.
+prévention dans les centres de la Confédération ainsi que dans les centres
+d’hébergement collectif cantonaux pour requérants d’asile. Il fournit le matériel
+d’information nécessaire à cet effet.5
 
 Section 2
 
@@ -840,7 +859,6 @@ plan national de vaccination contient des recommandations de vaccination
 visant à protéger l’ensemble de la population, des groupes de personnes présentant
 un risque accru d’infection, de transmission ou de complications, ainsi qu’à protéger
 des individus.
-
 2 Les recommandations du plan national de vaccination:
 
 a.
@@ -860,6 +878,18 @@ comme susceptibles d’en retirer un bénéfice.
 3 Le plan national de vaccination est régulièrement adapté aux nouvelles connais-
 
 sances scientifiques et exigences en matière de santé publique.
+
+5
+
+12
+
+Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2857).
+
+O sur les épidémies
+
+818.101.1
+
 4 Il est publié une fois par an par l’OFSP.
 
 Art. 33
@@ -869,11 +899,6 @@ Devoirs des médecins
 1 Les médecins participent à la mise en œuvre du plan national de vaccination dans
 
 le cadre de leurs activités.
-12
-
-O sur les épidémies
-
-818.101.1
 
 2 Ils ont notamment pour tâches:
 
@@ -939,17 +964,17 @@ adolescents au moins deux fois, au début et en fin de scolarité obligatoire.
 vaccinés la vaccination selon le plan national de vaccination. Dans le cas
 d’adolescents pas complètement vaccinés, les recommandations s’adressent à la
 personne concernée ou au représentant légal.
-3 Elles renvoient les personnes qui décident de se faire vacciner ou dont le représen-
-
-tant légal en fait la demande à un centre de vaccination adéquat ou proposent ellesmêmes la vaccination. Elles s’assurent que la vaccination puisse être effectuée avec
-toutes les doses prévues selon le plan national de vaccination.
 
 13
 
 818.101.1
-Art. 37
 
 Lutte contre les maladies
+
+3 Elles renvoient les personnes qui décident de se faire vacciner ou dont le représentant légal en fait la demande à un centre de vaccination adéquat ou proposent ellesmêmes la vaccination. Elles s’assurent que la vaccination puisse être effectuée avec
+toutes les doses prévues selon le plan national de vaccination.
+
+Art. 37
 
 Vaccinations de masse
 
@@ -985,7 +1010,6 @@ pertinence et efficacité d’autres mesures pour enrayer le risque sanitaire et
 leur efficacité.
 
 2 Une obligation de vaccination pour des personnes exerçant certaines activités, en
-
 particulier dans le cadre d’établissements de soins, doit être limitée aux domaines
 dans lesquels il existe un risque accru de propagation de la maladie ou de mise en
 danger de personnes particulièrement vulnérables.
@@ -1018,8 +1042,11 @@ vaccinées
 
 Pour établir les pourcentages de personnes vaccinées, l’OFSP fixe, d’entente avec
 les cantons:
-
 14
+
+O sur les épidémies
+
+818.101.1
 
 a.
 
@@ -1034,8 +1061,6 @@ c.
 
 la méthode applicable;
 
-O sur les épidémies
-
 d.
 
 les échantillons représentatifs à relever;
@@ -1043,8 +1068,6 @@ les échantillons représentatifs à relever;
 e.
 
 la fréquence des relevés.
-
-818.101.1
 
 Section 3
 Régime de l’autorisation pour la vaccination contre la fièvre jaune
@@ -1061,7 +1084,7 @@ Conditions d’octroi de l’autorisation
 L’autorisation est accordée à tout médecin qui:
 a.
 
-est titulaire d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi du 23 juin 2006 sur les professions médicales (LPMéd)2; et
+est titulaire d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi du 23 juin 2006 sur les professions médicales (LPMéd)6; et
 
 b.
 
@@ -1098,34 +1121,35 @@ Demande d’autorisation ou de renouvellement de l’autorisation
 1 La demande d’autorisation ou de renouvellement de l’autorisation doit être adres-
 
 sée à l’OFSP.
-2 Elle doit fournir les données relatives aux exigences stipulées aux art. 42 ou 43.
-3 L’OFSP transmet la demande pour préavis au médecin cantonal concerné.
-4 L’office informe le canton de la décision d’autorisation.
-
-2
+6
 
 RS 811.11
 
 15
 
 818.101.1
-Art. 45
 
 Lutte contre les maladies
+
+2 Elle doit fournir les données relatives aux exigences stipulées aux art. 42 ou 43.
+3 L’OFSP transmet la demande pour préavis au médecin cantonal concerné.
+4 L’office informe le canton de la décision d’autorisation.
+
+Art. 45
 
 Durée de validité de l’autorisation
 
 1 L’autorisation est valable quatre ans.
 2 Elle peut être renouvelée sur demande. La demande de renouvellement doit être
-
 adressée à l’OFSP au plus tard six mois avant l’échéance de l’autorisation. Elle doit
 contenir ou confirmer les informations visées à l’art. 42 ou 43.
+
 Art. 46
 
 Etendue matérielle de l’autorisation
 
 Le titulaire de l’autorisation est habilité à administrer le vaccin contre la fièvre jaune
-selon l’annexe 7 du Règlement sanitaire international (2005) du 23 mai 20053 (RSI).
+selon l’annexe 7 du Règlement sanitaire international (2005) du 23 mai 20057 (RSI).
 Art. 47
 
 Devoirs du titulaire de l’autorisation
@@ -1135,7 +1159,7 @@ Devoirs du titulaire de l’autorisation
 a.
 
 d’établir le certificat international de vaccination conformément au modèle
-figurant à l’annexe 6 du RSI4, de le signer et de le munir du cachet officiel;
+figurant à l’annexe 6 du RSI8, de le signer et de le munir du cachet officiel;
 
 b.
 
@@ -1165,8 +1189,8 @@ Cartes de contact
 
 indiqués sur une carte de contact. Ils comprennent les informations suivantes:
 
-3
-4
+7
+8
 
 16
 
@@ -1177,6 +1201,13 @@ prénom, nom et date de naissance;
 b.
 
 adresse, numéro de téléphone et adresse électronique;
+
+RS 0.818.103
+RS 0.818.103
+
+O sur les épidémies
+
+818.101.1
 
 c.
 
@@ -1192,19 +1223,12 @@ e.
 
 en cas de voyage en avion: numéros de vol et de siège.
 
-RS 0.818.103
-RS 0.818.103
-
-O sur les épidémies
-
 Art. 50
-
-818.101.1
 
 Certificat de vaccination ou de prophylaxie
 
 Le certificat de vaccination ou de prophylaxie est établi sur la base du modèle de
-l’annexe 6 du RSI5.
+l’annexe 6 du RSI9.
 Art. 51
 
 Questionnaire relatif à l’état de santé
@@ -1275,12 +1299,17 @@ Art. 53
 Examen médical
 
 L’examen médical est pratiqué de manière non invasive. Il comprend en particulier:
-
-5
-
 a.
+9
 
 une mesure de la température;
+RS 0.818.103
+
+17
+
+818.101.1
+
+Lutte contre les maladies
 
 b.
 
@@ -1294,14 +1323,7 @@ d.
 
 un frottis pharyngé.
 
-RS 0.818.103
-
-17
-
-818.101.1
 Art. 54
-
-Lutte contre les maladies
 
 Ordonnance de l’office
 
@@ -1325,7 +1347,7 @@ pour mettre en œuvre les mesures visées à l’art. 41 LEp. Les dispositions s
 dans la limite des possibilités de l’exploitation.
 2 Les aéroports nationaux de Genève et de Zurich sont tenus de mettre à disposition
 
-les capacités requises à l’annexe 1B du RSI6.
+les capacités requises à l’annexe 1B du RSI10.
 Art. 57
 
 Réseau aéroportuaire
@@ -1352,19 +1374,8 @@ de l’OFSP et de l’Office fédéral de l’aviation civile.
 
 ligne et des charters internationaux des lignes directrices pour l’élaboration de plans
 d’urgence.
-Art. 58
 
-Médecin en charge du service sanitaire de frontière dans
-les aéroports
-
-1 L’OFSP affecte aux aéroports accueillant des vols de ligne et des charters interna-
-
-tionaux un médecin en charge du service sanitaire de frontière dans les aéroports.
-2 Le médecin en charge du service sanitaire de frontière dans les aéroports est com-
-
-pétent pour la réception des déclarations concernant des observations indiquant un
-
-6
+10
 
 18
 
@@ -1372,11 +1383,22 @@ RS 0.818.103
 
 O sur les épidémies
 
+Art. 58
+
 818.101.1
 
+Médecin en charge du service sanitaire de frontière dans
+les aéroports
+
+1 L’OFSP affecte aux aéroports accueillant des vols de ligne et des charters interna-
+
+tionaux un médecin en charge du service sanitaire de frontière dans les aéroports.
+
+2 Le médecin en charge du service sanitaire de frontière dans les aéroports est com-
+
+pétent pour la réception des déclarations concernant des observations indiquant un
 danger pour la santé publique (art. 12, al. 5, LEp), la transmission de ces déclarations à l’OFSP et la mise en œuvre des mesures ordonnées par l’OFSP.
 3 Il ordonne au cas par cas les mesures nécessaires selon l’art. 41, al. 2 à 4 LEp,
-
 lorsque des personnes qui entrent en Suisse ou qui en sortent sont malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes, ou pourvoit à leur transport vers un hôpital ou une autre institution appropriée.
 4 Il coordonne les mesures avec les services compétents de l’aéroport et le médecin
 
@@ -1391,6 +1413,7 @@ sonnes par train, par car, par bateau ou par avion, aux exploitants d’aéropor
 d’installations portuaires, de gares et de gares routières ainsi qu’aux organisateurs de
 voyages l’obligation d’informer les personnes qui entrent en Suisse ou qui en sortent
 sur les mesures permettant de prévenir et de combattre les maladies transmissibles.
+
 2 Il peut imposer aux entreprises assurant le transport transfrontalier de personnes
 
 par train, par car, par bateau ou par avion et aux exploitants d’aéroports l’obligation
@@ -1421,6 +1444,12 @@ Approvisionnement en produits thérapeutiques
 
 Le Conseil fédéral veille à ce que les produits thérapeutiques suivants, en particulier,
 soient disponibles:
+19
+
+818.101.1
+
+Lutte contre les maladies
+
 a.
 
 vaccin contre la grippe pandémique;
@@ -1440,12 +1469,8 @@ antitoxine botulinique;
 e.
 
 immunoglobuline antirabique.
-19
 
-818.101.1
 Art. 61
-
-Lutte contre les maladies
 
 Attribution des produits thérapeutiques
 
@@ -1457,6 +1482,7 @@ au moyen d’une liste de priorités.
 
 critères médicaux et éthiques reconnus. Les contraintes économiques et sociales
 doivent être prises en compte de manière appropriée.
+
 3 En particulier, les personnes suivantes peuvent être considérées en priorité:
 
 a.
@@ -1480,6 +1506,7 @@ Fixation des quantités de produits thérapeutiques
 1 L’OFSP fixe en concertation avec les cantons la quantité de produits thérapeu-
 
 tiques au sens de l’art. 60 à attribuer à chaque canton.
+
 2 Il tient compte du niveau de menace et des besoins effectifs des cantons.
 
 Art. 63
@@ -1489,12 +1516,15 @@ Transport et distribution des produits thérapeutiques
 1 La Pharmacie de l’armée pourvoit à la livraison des produits thérapeutiques visés à
 
 l’art. 60 aux cantons.
+
 2 Les cantons désignent des points de livraison cantonaux et les annoncent à la
 
 Confédération.
+
 3 Ils veillent à ce que les produits thérapeutiques livrés soient redistribués en temps
 
 utile.
+
 Art. 64
 
 Coûts du transport et de la distribution des produits thérapeutiques
@@ -1502,6 +1532,7 @@ Coûts du transport et de la distribution des produits thérapeutiques
 1 La Confédération prend en charge les coûts de la livraison des produits thérapeu-
 
 tiques visés à l’art. 60 aux cantons.
+
 2 Les cantons assument les coûts de redistribution à l’intérieur de leur territoire.
 
 20
@@ -1532,7 +1563,6 @@ qui peuvent être porteuses d’un agent pathogène.
 
 2 Les prescriptions doivent être limitées dans le temps.
 3 Le DFI peut confier l’exécution des mesures aux cantons ou à l’Administration
-
 fédérale des douanes.
 4 A la demande de l’OFSP, l’Administration fédérale des douanes lui fournit des
 
@@ -1567,19 +1597,19 @@ d’une solution désinfectante et déposé dans le cercueil. Le cercueil doit �
 sans délai.
 2 Le cadavre est embaumé si le pays de destination le prescrit.
 
+21
+
+818.101.1
 Art. 68
+
+Lutte contre les maladies
 
 Devoir d’information des médecins
 
 S’il est attesté ou probable que le décès d’une personne est en lien avec une maladie
 transmissible dangereuse, le médecin traitant ou le médecin qui constate le décès en
 informe le médecin cantonal concerné.
-21
-
-818.101.1
 Art. 69
-
-Lutte contre les maladies
 
 Dispositions applicables en cas de risque particulier
 
@@ -1628,7 +1658,7 @@ ment aux conventions internationales sur le transport des cadavres auxquelles la
 Suisse a adhéré.
 2 Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le
 
-transport des corps7 sont applicables aux transports de cadavres en provenance de
+transport des corps11 sont applicables aux transports de cadavres en provenance de
 pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas,
 le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par
 l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
@@ -1639,13 +1669,12 @@ Transport de cadavres vers l’étranger
 1 Le transport de cadavres vers l’étranger a lieu conformément aux conventions
 
 internationales sur le transport des cadavres auxquelles la Suisse a adhéré.
+
 2 Pour le transport de cadavres vers ou via des pays avec lesquels aucun accord
 
 particulier n’a été conclu, il faut obtenir, outre le laissez-passer mortuaire,
-l’autorisation de la représentation diplomatique ou consulaire du pays concerné ou
-un laissez-passer mortuaire établi par l’autorité compétente de ce pays.
 
-7
+11
 
 22
 
@@ -1653,9 +1682,11 @@ RS 0.818.61
 
 O sur les épidémies
 
-Art. 73
-
 818.101.1
+
+l’autorisation de la représentation diplomatique ou consulaire du pays concerné ou
+un laissez-passer mortuaire établi par l’autorité compétente de ce pays.
+Art. 73
 
 Autorités compétentes pour le contrôle des laissez-passer mortuaires
 
@@ -1663,6 +1694,7 @@ Autorités compétentes pour le contrôle des laissez-passer mortuaires
 
 incombe aux bureaux de douane; s’il s’agit d’une importation, le contrôle incombe
 en outre à l’autorité compétente pour la sépulture.
+
 2 En cas de doute, les bureaux de douane demandent l’avis de l’autorité compétente
 
 pour la sépulture.
@@ -1707,6 +1739,12 @@ Octroi d’aides financières
 
 droit public.
 
+23
+
+818.101.1
+
+Lutte contre les maladies
+
 Chapitre 6
 Section 1
 
@@ -1720,17 +1758,10 @@ Conditions requises
 1 Toute personne qui exerce la charge de médecin cantonal dans le cadre des tâches
 
 prévues par la loi sur les épidémies doit disposer:
-
-23
-
-818.101.1
-
-Lutte contre les maladies
-
 a.
 
 d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la
-LPMéd8; et
+LPMéd12; et
 
 b.
 
@@ -1778,14 +1809,17 @@ Art. 82
 Composition de l’organe de coordination de la loi sur les épidémies
 
 L’organe de coordination de la loi sur les épidémies se compose de:
-
-8
+a.
+12
 
 24
 
-a.
-
 deux représentants de l’OFSP;
+RS 811.11
+
+O sur les épidémies
+
+818.101.1
 
 b.
 
@@ -1806,11 +1840,6 @@ un représentant de l’Office fédéral de la protection de la population;
 f.
 
 un chimiste cantonal, un pharmacien cantonal et un vétérinaire cantonal;
-RS 811.11
-
-O sur les épidémies
-
-818.101.1
 
 g.
 
@@ -1869,6 +1898,12 @@ d.
 si nécessaire et au cas par cas, des spécialistes et des représentants d’autres
 institutions concernées.
 
+25
+
+818.101.1
+
+Lutte contre les maladies
+
 Section 3
 
 Commission fédérale pour les vaccinations
@@ -1888,11 +1923,6 @@ vaccinologie, immunologie;
 b.
 
 épidémiologie, santé publique;
-25
-
-818.101.1
-
-Lutte contre les maladies
 
 c.
 
@@ -1916,6 +1946,7 @@ dommage consécutif à une vaccination
 lien de causalité entre un vaccin et un dommage. Elle tient compte de critères scientifiques reconnus au niveau international et des critères de causalité utilisés par
 l’Institut suisse des produits thérapeutiques pour évaluer les effets indésirables des
 médicaments.
+
 2 Elle tient une liste accessible au public, comprenant notamment:
 
 a.
@@ -1943,9 +1974,16 @@ Organisation et secrétariat
 1 La CFV définit son organisation et son mode de fonctionnement dans un règle-
 
 ment.
+
 2 Elle est rattachée administrativement à l’OFSP. Celui-ci assure son secrétariat.
 
+26
+
+O sur les épidémies
+
 Section 4
+
+818.101.1
 
 Conservation de documents et de données
 
@@ -1959,13 +1997,6 @@ qu’ils ne sont plus utiles pour des mesures à prendre en application des art.
 
 après leur saisie électronique et le nettoyage des données, mais au plus tard après dix
 ans.
-
-26
-
-O sur les épidémies
-
-818.101.1
-
 3 Ils détruisent les documents et données suivants après leur évaluation, mais au plus
 tard après deux ans:
 
@@ -1996,9 +2027,7 @@ Responsabilité du système
 1 L’OFSP pourvoit à la gestion du système d’information visé à l’art. 60 LEp et
 
 garantit sa disponibilité.
-2 Il est responsable du système d’information. Il définit notamment dans un règle-
-
-ment relatif au traitement des données les mesures à prendre pour assurer la protection et la sécurité des données.
+2 Il est responsable du système d’information. Il définit notamment dans un règlement relatif au traitement des données les mesures à prendre pour assurer la protection et la sécurité des données.
 3 Les autorités d’exécution qui utilisent le système d’information sont responsables
 
 de l’exécution des mesures visées à l’al. 2 dans leur domaine. Les cantons prennent
@@ -2018,11 +2047,20 @@ b.
 
 du module «gestion des contacts».
 
+27
+
+818.101.1
+
+Lutte contre les maladies
+
 2 Le module «gestion des contacts» est un module autonome intégré dans le système
 
 d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de
-l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée9.
-3 Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
+l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée13.
+
+3 Le système «déclarations» contient les données relatives aux observations sou-
+
+mises à déclaration.
 4 Le module «gestion des contacts» contient les données relatives aux personnes
 
 malades, présumées malades, infectées, présumées infectées ou qui excrètent des
@@ -2034,19 +2072,11 @@ Saisie des données dans le système «déclarations»
 1 L’OFSP saisit dans le système «déclarations» toutes les données collectées et
 
 déclarées à l’OFSP en vertu des art. 6 à 8.
-9
-
-RS 510.911
-
-27
-
-818.101.1
-
-Lutte contre les maladies
 
 2 Il peut en outre y saisir les résultats des enquêtes épidémiologiques (art. 17) et les
 
 données relatives aux diagnostics de référence (art. 23 et 24).
+
 3 Les médecins cantonaux saisissent dans le système «déclarations» les données
 
 suivantes relatives aux personnes malades, présumées malades, infectées, présumées
@@ -2073,6 +2103,10 @@ les informations épidémiologiques et données suivantes relatives aux personne
 malades, présumées malades, infectées, présumées infectées ou qui excrètent des
 agents pathogènes ainsi que celles de personnes ayant été en contact avec elles:
 a.
+
+13
+
+28
 
 prénom et nom;
 
@@ -2106,6 +2140,12 @@ h.
 
 résultats d’analyses médicales;
 
+RS 510.911
+
+O sur les épidémies
+
+818.101.1
+
 i.
 
 contacts établis par l’autorité compétente et autres mesures prises;
@@ -2132,19 +2172,13 @@ c.
 la santé publique est menacée.
 
 Art. 93
-1 Les
 
 Accès au système «déclarations»
 
+1 Les
+
 personnes suivantes ont accès au système «déclarations» lorsque cela est
 nécessaire à l’accomplissement de leurs tâches selon la LEp:
-
-28
-
-O sur les épidémies
-
-818.101.1
-
 a.
 
 collaborateurs de la division Maladies transmissibles de l’OFSP;
@@ -2154,7 +2188,6 @@ b.
 accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 2 Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et
-
 effacer des données dans le système «déclarations».
 3 L’OFSP accorde les droits d’accès individuels et réglemente l’authentification y
 
@@ -2179,7 +2212,6 @@ c.
 accès en ligne: délégué du Conseil fédéral pour le Service sanitaire coordonné (SSC) et collaborateurs du bureau du SSC et du Service médico-militaire.
 
 2 Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et
-
 effacer des données dans le module «gestion des contacts».
 3 L’OFSP accorde les droits d’accès individuels et réglemente l’authentification y
 
@@ -2191,6 +2223,13 @@ Accès de tiers mandatés au système d’information
 1 Si l’autorité compétente délègue à des tiers l’exécution des tâches qui lui incom-
 
 bent en vertu de la LEp et confie le traitement de certaines données à des tiers,
+
+29
+
+818.101.1
+
+Lutte contre les maladies
+
 l’OFSP peut les autoriser à accéder en ligne aux données personnelles et aux données sur la santé dont ils ont besoin pour accomplir les tâches requises.
 2 Les droits d’accès et les mesures nécessaires pour garantir la protection des don-
 
@@ -2200,23 +2239,13 @@ Art. 96
 Sécurité des données
 
 La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données10.
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données14.
 Art. 97
 
 Journalisation
 
 Les accès au système d’information sont consignés en permanence dans des procèsverbaux. Les procès-verbaux sont conservés durant une année.
-
-10
-
-RS 235.11
-
-29
-
-818.101.1
 Art. 98
-
-Lutte contre les maladies
 
 Conservation des données nécessaires à l’identification
 des personnes
@@ -2238,6 +2267,11 @@ Traitement à des fins statistiques
 1 L’OFSP est habilité à traiter à des fins statistiques les données suivantes relatives à
 
 des personnes figurant dans le système «déclarations»:
+
+14
+
+30
+
 a.
 
 numéro de la commune enregistré par l’Office fédéral de la statistique;
@@ -2270,6 +2304,12 @@ h.
 
 pays d’origine.
 
+RS 235.11
+
+O sur les épidémies
+
+818.101.1
+
 2 Si la combinaison des données permet d’établir un lien avec l’identité de la per-
 
 sonne concernée, les données doivent être rendues anonymes dès que le but visé par
@@ -2292,13 +2332,6 @@ Informations et justificatifs nécessaires
 1 La demande doit contenir les informations et justificatifs nécessaires, soit notam-
 
 ment:
-
-30
-
-O sur les épidémies
-
-818.101.1
-
 a.
 
 un formulaire de demande dûment rempli et conforme à la vérité;
@@ -2350,7 +2383,12 @@ d.
 la liste de priorités pour l’attribution des produits thérapeutiques selon
 l’art. 61;
 
+31
+
+818.101.1
 e.
+
+Lutte contre les maladies
 
 les mesures d’hygiène selon l’art. 66.
 
@@ -2358,9 +2396,10 @@ les mesures d’hygiène selon l’art. 66.
 
 particulière selon l’art. 6 LEp ou en cas de situation extraordinaire selon l’art. 7 LEp,
 sauf si celui-ci en dispose autrement.
-3 Ils désignent les autorités et institutions compétentes pour exécuter la LEp et la
 
+3 Ils désignent les autorités et institutions compétentes pour exécuter la LEp et la
 présente ordonnance dans leur domaine de tâches.
+
 Art. 103
 
 Collaboration entre les autorités d’exécution cantonales et fédérales
@@ -2372,17 +2411,9 @@ transport international de personnes et la coopération internationale.
 2 La Confédération et les cantons prennent les dispositions organisationnelles néces-
 
 saires pour que la Suisse se conforme aux engagements internationaux découlant du
-RSI11.
-11
+RSI15.
 
-RS 0.818.103
-
-31
-
-818.101.1
 Art. 104
-
-Lutte contre les maladies
 
 Rapports
 
@@ -2390,8 +2421,8 @@ Rapports
 
 l’exécution de la LEp, l’apparition d’événements particuliers et la mise en œuvre des
 objectifs, stratégies et programmes nationaux.
-2 Il fixe l’échéance et le genre de rapports, et met les instruments correspondants à la
 
+2 Il fixe l’échéance et le genre de rapports, et met les instruments correspondants à la
 disposition des cantons sous la forme de questionnaires ou de tableaux.
 
 Section 2
@@ -2426,6 +2457,16 @@ Collaboration de l’OFSP avec d’autres autorités
 
 1 L’OFSP collabore avec les autorités fédérales et cantonales compétentes pour:
 
+15
+
+32
+
+RS 0.818.103
+
+O sur les épidémies
+
+818.101.1
+
 a.
 
 surveiller les maladies transmissibles d’origine animale ou alimentaire ou
@@ -2450,57 +2491,44 @@ Art. 107
 Abrogation d’autres actes
 
 Les ordonnances suivantes sont abrogées:
-
-12
-13
-
-32
-
 1.
 
-ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)12;
+ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)16;
 
 2.
 
-ordonnance du 27 avril 2005 sur la pandémie d’influenza13;
-
-[RO 2002 3902]
-[RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9]
-
-O sur les épidémies
-
-818.101.1
+ordonnance du 27 avril 2005 sur la pandémie d’influenza17;
 
 3.
 
-ordonnance du 17 juin 1974 sur le Service sanitaire de frontière14;
+ordonnance du 17 juin 1974 sur le Service sanitaire de frontière18;
 
 4.
 
 ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le
-Service sanitaire de frontière15;
+Service sanitaire de frontière19;
 
 5.
 
 ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction
-de nouvelles maladies infectieuses émergentes16;
+de nouvelles maladies infectieuses émergentes20;
 
 6.
 
-ordonnance du 22 décembre 1976 sur les vaccinations gratuites17;
+ordonnance du 22 décembre 1976 sur les vaccinations gratuites21;
 
 7.
 
-ordonnance du 13 janvier 1999 sur la déclaration18;
+ordonnance du 13 janvier 1999 sur la déclaration22;
 
 8.
 
 ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte
-contre les maladies19;
+contre les maladies23;
 
 9.
 
-ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger20.
+ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger24.
 
 Art. 108
 
@@ -2509,24 +2537,19 @@ Dispositions transitoires
 1 Les médecins cantonaux qui exercent leur charge en vertu de l’ancien droit restent
 
 habilités à le faire.
-2 Les autorisations de vaccination contre la fièvre jaune restent valables jusqu’à leur
 
-échéance, mais elles expirent au plus tard deux ans après l’entrée en vigueur de la
-présente ordonnance.
-Art. 109
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2016.
-
-14
-15
 16
 17
 18
 19
 20
+21
+22
+23
+24
 
+[RO 2002 3902]
+[RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9]
 [RO 1974 1102, 2003 4837]
 [RO 2005 6643]
 [RO 2003 4839, 2009 2805]
@@ -2539,6 +2562,16 @@ La présente ordonnance entre en vigueur le 1er janvier 2016.
 
 818.101.1
 
-34
-
 Lutte contre les maladies
+
+2 Les autorisations de vaccination contre la fièvre jaune restent valables jusqu’à leur
+
+échéance, mais elles expirent au plus tard deux ans après l’entrée en vigueur de la
+présente ordonnance.
+Art. 109
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2016.
+
+34
