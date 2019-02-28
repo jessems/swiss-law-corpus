@@ -4,16 +4,16 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Ordinanza della SEFRI del 16 agosto 2011 sulla formazione professionale di base Operatrice/Operatore per la promozione dell'attività fisica e della salute AFC con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-682-20130101-it-xml.xml"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.67
 
-Ordinanza della SEFRI**<sup>[^1]</sup>**<br>sulla formazione professionale di base <br>Operatrice/Operatore per la promozione <br>dell’attività fisica e della salute <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<sup>[^1]</sup><br>sulla formazione professionale di base <br>Operatrice/Operatore per la promozione <br>dell’attività fisica e della salute <br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2011 (Stato 1° gennaio 2013)
+del 16 agosto 2011 (Stato 1° marzo 2019)
 
 | 85701 | Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Assistante/Assistant en promotion de l’activité physique et de la santé CFC |
 |---|---|
@@ -53,13 +53,14 @@ Gli operatori per la promozione dell’attività fisica e della salutedi livello
 
 ###### Art. 4 Competenze operative
 
-La formazione comprende le seguenti competenze operative relative a ciascun campo di competenza:
+La formazione prevede, nei campi di competenze operative sotto indicati, le competenze operative seguenti:[^4]
 
 - a.
   Riconoscere e promuovere uno stile di vita sano:
   - 1. trasmettere ai clienti le conoscenze di base acquisite secondo le direttive,
   - 2. aiutare i clienti a raggiungere l’obiettivo personale stabilito,
-  - 3. rilevare le abitudini salienti dei clienti dal punto di vista della salute seguendo procedimenti standardizzati;
+  - 3. rilevare le abitudini salienti dei clienti dal punto di vista della salute seguendo procedimenti standardizzati,
+  - 4.[^5] offrire consulenza ai clienti in materia di alimentazione e aiutarli ad avere uno stile di vita equilibrato;
 - b.
   Rilevare dati, stabilire obiettivi e mettere a punto un programma:
   - 1. raccogliere dati personali rilevanti in funzione degli obiettivi,
@@ -138,78 +139,89 @@ La formazione comprende le seguenti competenze operative relative a ciascun camp
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 8 Piano di formazione
+###### Art. 8[^6] Piano di formazione
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalle competenti organizzazioni del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
-Il piano di formazione specifica le competenze operative di cui all’articolo 4 come segue:
+Il piano di formazione:
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+- a.
+  contiene il profilo di qualificazione, che comprende:
+  - 1. il profilo professionale,
+  - 2. la tabella delle competenze operative e dei relativi campi,
+  - 3. il livello richiesto per la professione;
+- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente;
+- c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione;
+- d. riporta la griglia delle lezioni della scuola professionale;
+- e. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
+- f. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
-Il piano di formazione stabilisce inoltre:
-
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
-
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione delle fonti.
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
-###### Art. 10 Requisiti professionali minimi richiesti ai formatori
+###### Art. 10 Requisiti professionali richiesti ai formatori[^9]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^10]
 
 - a. attestato federale di capacità di operatrice per la promozione dell’attività fisica e della salute AFC/operatore per la promozione dell’attività fisica e della saluteAFCcon almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. diploma di formazione professionale superiore in ambito pertinente;
 - c. diploma di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo accademico in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11 Numero massimo di persone in formazione
+###### Art. 11[^11] Numero massimo di persone in formazione in azienda
 
-<sup>1</sup>
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+# Sezione 7:[^12] Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^13]
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+###### Art. 12 Documentazione dell’apprendimento
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+<sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
-###### Art. 12 Formazione in azienda
+<sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+###### Art. 12a Rapporto di formazione
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per scritto.
 
-<sup>4</sup> Il formatore documenta le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze alla fine di ogni semestre (fatta eccezione per il sesto semestre).
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
 
-<sup>5</sup> I controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 17 capoverso 4.
+<sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per scritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 13 Formazione scolastica e formazione di base organizzata dalla scuola
+###### Art. 12b Documentazione delle prestazioni nella formazione professionale pratica
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+<sup>1</sup> Il formatore documenta le prestazioni della persona in formazione mediante controlli delle competenze alla fine di ogni semestre.
+
+<sup>2</sup> I controlli delle competenze sono espressi in note. Queste confluiscono nel calcolo della nota dei luoghi di formazione.
+
+<sup>3</sup> Nell’ultimo semestre della formazione professionale di base non sono documentati controlli delle competenze.
+
+###### Art. 13 Documentazione delle prestazioni nella scuola professionale
+
+La scuola professionale documenta le prestazioni della persona in formazione nei campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e le consegna una pagella alla fine di ogni semestre.
+
+###### Art. 13a Documentazione delle prestazioni nei corsi interaziendali
+
+<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze per i corsi IV, V e VI.
+
+<sup>2</sup> I controlli delle competenze sono espressi in note. Queste confluiscono nel calcolo della nota dei luoghi di formazione.
 
 # Sezione 8: Procedure di qualificazione
 
@@ -220,9 +232,9 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’operatore per la promozione dell’attività fisica e della salute AFC;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 16).
+  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+  - 2.[^14] ha svolto almeno tre anni di tale esperienza professionale nel campo dell’operatore per la promozione dell’attività fisica e della salute AFC, e
+  - 3.[^15] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 15 Oggetto
 
@@ -236,7 +248,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 8 a 16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -260,14 +272,17 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle note p
 
 <sup>3</sup>
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
+Per nota dei luoghi di formazione si intende la media arrotondata a un decimale della somma delle note sottoelencate con la ponderazione seguente:
 
-- a. formazione professionale pratica;
-- b. insegnamento professionale.
+- a. nota relativa alla formazione professionale pratica: 25 %;
+- b. nota relativa all’insegnamento professionale: 50 %;
+- c. nota relativa ai corsi interaziendali: 25 %.[^17]
 
-<sup>4</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata alla nota intera o alla mezza nota dei controlli delle competenze valutati.
+<sup>4</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei cinque controlli delle competenze.[^18]
 
-<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
+<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali.[^19]
+
+<sup>6</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto della somma delle note conseguite nei tre controlli delle competenze.[^20]
 
 ###### Art. 18 Ripetizioni
 
@@ -276,6 +291,8 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 <sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la formazione professionale pratica, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di formazione professionale pratica, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
 <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+
+<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^21]
 
 ###### Art. 19 Caso particolare
 
@@ -310,22 +327,29 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione degli operatori per la promozione dell’attività fisica e della salute AFC è composta da: [^22]
 
 - a. da cinque a otto rappresentanti dell’associazione Bewegung und Gesundheit – Dachverband der Verband der Bewegungsberufe;
 - b. da uno a due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+<sup>2</sup>
+
+Per la composizione della Commissione vale inoltre quanto segue:
+
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^23]
 
 <sup>3</sup> La Commissione si autocostituisce.
 
 <sup>4</sup>
 
-La Commissione ha i seguenti compiti:
+Essa svolge in particolare i compiti seguenti:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 8 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui all’articolo 4.
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^24]
 
 # Sezione 11: Disposizioni finali
 
@@ -333,14 +357,42 @@ La Commissione ha i seguenti compiti:
 
 I titolari di un certificato «QUALITOP» per le specialità fitness, ginnastica per la schiena e ginnastica per il pavimento pelvico e i titolari del «QUALITOP status ok» per il settore fitness sono autorizzati a svolgere attività di formazione per un massimo di sei anni dall’entrata in vigore della presente ordinanza se vantano almeno due anni di esperienza professionale nel campo d’insegnamento dell’operatore per la promozione dell’attività fisica e della salute AFC.
 
+###### Art. 22a[^25] Disposizioni transitorie relative alla modifica del 18 ottobre 2018 e prima applicazione di singole disposizioni
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di operatore per la promozione dell’attività fisica e della salute prima dell’entrata in vigore della modifica del 18 ottobre 2018 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2023.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per operatore per la promozione dell’attività fisica e della salute entro il 31 dicembre 2023 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
+<sup>3</sup> Le modifiche delle disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 14–20) si applicano dal 1° gennaio 2022.
+
 ###### Art. 23 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2012.
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 14–20) entrano in vigore il 1° gennaio 2015.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
+[^4]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^5]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^7]: Il piano del 16 agosto 2011 (Stato 1° mar. 2019) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: RS 412.101.241
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^16]: RS 412.101.241
+[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^20]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^21]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).
+[^25]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2018, in vigore dal 1° mar. 2019 (RU 2018 3921).

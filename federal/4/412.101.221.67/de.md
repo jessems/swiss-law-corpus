@@ -4,23 +4,23 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Verordnung des SBFI vom 16. August 2011 über die berufliche Grundbildung Fachfrau Bewegungs- und Gesundheitsförderung/Fachmann Bewegungs- und Gesundheitsförderung mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-682-20130101-de-xml.xml"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-de-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.67
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung <br>Fachfrau Bewegungs- und Gesundheitsförderung/<br>Fachmann Bewegungs- und Gesundheitsförderung <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI<sup>[^1]</sup><br>über die berufliche Grundbildung <br>Fachfrau Bewegungs- und Gesundheitsförderung/<br>Fachmann Bewegungs- und Gesundheitsförderung <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2011 (Stand am 1. Januar 2013)
+vom 16. August 2011 (Stand am 1. März 2019)
 
 | 85701 | Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Assistante/Assistant en promotion de l’activité physique et de la santé CFC Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV)
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV)
 
 verordnet:
 
@@ -59,7 +59,8 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   Gesunden Lebensstil erkennen und fördern:
   - 1. nach Vorgaben Kundinnen/Kunden den Transfer erworbener Grundkenntnisse ermöglichen,
   - 2. Kundinnen/Kunden zu persönlicher Zielerreichung verhelfen,
-  - 3. nach standardisiertem Vorgehen bei Kundinnen/Kunden gesundheitsrelevante Gewohnheiten erfragen;
+  - 3. nach standardisiertem Vorgehen bei Kundinnen/Kunden gesundheitsrelevante Gewohnheiten erfragen,
+  - 4.[^4] Kundinnen/Kunden in Ernährungsfragen beraten und bei einem ausgeglichenen Lebensstil unterstützen;
 - b.
   Daten erheben, Ziele ableiten und Vorgehenskonzept erstellen:
   - 1. relevante Personaldaten zielorientiert aufnehmen,
@@ -138,78 +139,89 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 8 Bildungsplan
+###### Art. 8[^5] Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
-Der Bildungsplan führt die beruflichen Handlungskompetenzen nach Artikel 4 wie folgt näher aus:
+Der Bildungsplan hat folgenden Inhalt:
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+- a.
+  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  - 1. dem Berufsbild;
+  - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
+  - 3. dem Anforderungsniveau des Berufes.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
+- c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- d. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- e. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- f. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup>
-
-Der Bildungsplan legt überdies fest:
-
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
-
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^8]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^9]
 
 - a. Fachfrau Bewegungs- und Gesundheitsförderung EFZ/Fachmann Bewegungs- und Gesundheitsförderung EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. einschlägiger Abschluss der höheren Berufsbildung;
 - c. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss einer universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11 Höchstzahl der Lernenden
+###### Art. 11[^10] Höchstzahl der Lernenden
 
-<sup>1</sup>
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
-
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+# 7. Abschnitt:[^11] Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
-###### Art. 12 Im Betrieb
+###### Art. 12 Lerndokumentation
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+<sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+###### Art. 12a Bildungsbericht
 
-<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis in der Form von Kompetenznachweisen am Ende jedes Semesters (mit Ausnahme des 6. Semesters).
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-<sup>5</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 17 Absatz 3.
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
 
-###### Art. 13 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+
+###### Art. 12b Leistungsdokumentation über die Bildung in beruflicher Praxis
+
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält die Leistungen der lernenden Person am Ende jedes Semesters in der Form von Kompetenznachweisen fest.
+
+<sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die Berechnung der Erfahrungsnote.
+
+<sup>3</sup> Im letzten Semester der beruflichen Grundbildung werden keine Kompetenznachweise dokumentiert.
+
+###### Art. 13 Leistungsdokumentation in der Berufsfachschule
+
+Die Berufsfachschule dokumentiert die Leistungen der lernenden Person in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellt ihr am Ende jedes Semesters ein Zeugnis aus.
+
+###### Art. 13a Leistungsdokumentation in den überbetrieblichen Kursen
+
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises für die Kurse IV, V und VI.
+
+<sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die Berechnung der Erfahrungsnote.
 
 # 8. Abschnitt: Qualifikationsverfahren
 
@@ -222,8 +234,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Fachfrau Bewegungs- und Gesundheitsförderung EFZ/des Fachmannes Bewegungs- und Gesundheitsförderung EFZ erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 16) gewachsen zu sein.
+  - 2.[^12] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Fachfrau Bewegungs- und Gesundheitsförderung EFZ und des Fachmannes Bewegungs- und Gesundheitsförderung EFZ erworben hat, und
+  - 3.[^13] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 15 Gegenstand der Qualifikationsverfahren
 
@@ -237,7 +249,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 8–16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^14] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -261,14 +273,17 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten N
 
 <sup>3</sup>
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-- a. die Bildung in beruflicher Praxis;
-- b. den berufskundlichen Unterricht.
+- a. Note für die Bildung in beruflicher Praxis: 25 %;
+- b. Note für den berufskundlichen Unterricht: 50 %;
+- c. Note für die überbetrieblichen Kurse: 25 %.[^15]
 
-<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der fünf benoteten Kompetenznachweise.[^16]
 
-<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.[^17]
+
+<sup>6</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^18]
 
 ###### Art. 18 Wiederholungen
 
@@ -277,6 +292,8 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 <sup>2</sup> Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt, so wird die bisherige Note beibehalten. Wird die Bildung in beruflicher Praxis während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
 <sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^19]
 
 ###### Art. 19 Spezialfall
 
@@ -311,22 +328,29 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau Bewegungs- und Gesundheitsförderung EFZ und Fachmann Bewegungs- und Gesundheitsförderung EFZ setzt sich zusammen aus:[^20]
 
 - a. 5–8 Vertreterinnen oder Vertretern der «OdA Bewegung und Gesundheit – Dachverband der Bewegungsberufe Schweiz;
 - b. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+<sup>2</sup>
+
+Für die Zusammensetzung gilt überdies:
+
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^21]
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
 <sup>4</sup>
 
-Die Kommission hat folgende Aufgaben:
+Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- a. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die beruflichen Handlungskompetenzen nach Artikel 4, betreffen.
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^22]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -334,14 +358,40 @@ Die Kommission hat folgende Aufgaben:
 
 Personen mit einer anerkannten QUALITOP-Zertifizierung in den Bereichen Fitness, Rückengymnastik und Beckenbodengymnastik und mit mindestens 2 Jahren beruflicher Erfahrung im Lehrgebiet der Fachleute Bewegungs- und Gesundheitsförderung EFZ sowie Personen mit dem anerkannten «QUALITOP-Status ok» für den Fitnesscenterbereich und mit mindestens 2 Jahren beruflicher Erfahrung im Lehrgebiet der Fachleute Bewegungs- und Gesundheitsförderung EFZ sind berechtigt, bis 6 Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.
 
+###### Art. 22a[^23] Übergangsbestimmungen zur Änderung vom 18. Oktober 2018 und erstmalige Anwendung einzelner Bestimmungen
+
+<sup>1</sup> Lernende, die ihre Bildung als Fachfrau Bewegungs- und Gesundheitsförderung oder Fachmann Bewegungs- und Gesundheitsförderung vor dem Inkrafttreten der Änderung vom 18. Oktober 2018 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Fachfrau Bewegungs- und Gesundheitsförderung oder Fachmann Bewegungs- und Gesundheitsförderung bis zum 31. Dezember 2023 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
+<sup>3</sup> Die Änderungen der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14−20) kommen ab dem 1. Januar 2022 zur Anwendung.
+
 ###### Art. 23 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20) treten am 1. Januar 2015 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^2]: SR 412.10
 [^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
+[^4]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^6]: Der Bildungsplan vom 16. August 2011 (Stand am 1. März 2019) ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^7]: SR 412.101.241
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^14]: SR 412.101.241
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^18]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^19]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
+[^23]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2018, in Kraft seit 1. März 2019 (AS 2018 3921).
