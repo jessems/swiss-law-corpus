@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/127020/fr"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/127023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.03.2018)
+du 18.10.1995 (état au 01.03.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -72,7 +72,7 @@ est responsable de l'ensemble du personnel de l'administration;
 m * est responsable des affaires interdirectionnelles dans les domaines de
 l’informatique, des télécommunications, du développement de l’organisation et des subventions cantonales;
 n * est responsable du suivi et du développement de la Nouvelle gestion publique (NOG) pour l’ensemble du canton;
-o * est responsable des tâches interdirectionnelles dans le domaine des marchés publics, à l’exception de la législation sur les marchés publics;
+o * est responsable des tâches interdirectionnelles dans le domaine des marchés publics;
 p * assure, dans son domaine d’activité, les relations avec les autorités fédérales et les organes de la collaboration intercantonale;
 q * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs, ainsi que de
@@ -789,6 +789,7 @@ Décision
 24.01.2018
 24.01.2018
 24.01.2018
+23.01.2019
 
 12
 Entrée en vigueur
@@ -832,6 +833,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
+01.03.2019
 
 Elément
 
@@ -879,6 +881,7 @@ Art. 11 al. 1, p
 Art. 11 al. 1, q
 Art. 11 al. 2
 Art. 11 al. 3
+Art. 1 al. 1, o
 
 modifié
 modifié
@@ -920,6 +923,7 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
 
 05-35
 05-35
@@ -961,6 +965,7 @@ introduit
 18-012
 18-012
 18-012
+19-004
 
 13
 
@@ -981,6 +986,7 @@ Art. 1 al. 1, h
 Art. 1 al. 1, i
 Art. 1 al. 1, m
 Art. 1 al. 1, n
+Art. 1 al. 1, o
 Art. 1 al. 1, o
 Art. 1 al. 1, p
 Art. 1 al. 1, q
@@ -1011,7 +1017,6 @@ Art. 8 al. 1, m
 Art. 8 al. 1, p
 Art. 9 al. 1, b
 Art. 9 al. 1, c
-Art. 9 al. 1, k
 
 18.10.1995
 20.10.2004
@@ -1024,6 +1029,7 @@ Art. 9 al. 1, k
 27.04.2005
 27.04.2005
 05.11.2014
+23.01.2019
 27.04.2005
 27.04.2005
 27.04.2005
@@ -1053,7 +1059,6 @@ Art. 9 al. 1, k
 05.11.2014
 27.04.2005
 27.04.2005
-27.04.2005
 
 Entrée en vigueur
 01.01.1996
@@ -1067,6 +1072,7 @@ Entrée en vigueur
 01.07.2005
 01.07.2005
 01.01.2015
+01.03.2019
 01.07.2005
 01.07.2005
 01.07.2005
@@ -1096,7 +1102,6 @@ Entrée en vigueur
 01.01.2015
 01.07.2005
 01.07.2005
-01.07.2005
 
 Modification
 
@@ -1113,6 +1118,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -1137,7 +1143,6 @@ modifié
 introduit
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -1155,6 +1160,7 @@ modifié
 05-35
 05-35
 14-109
+19-004
 05-35
 05-35
 05-35
@@ -1184,7 +1190,6 @@ modifié
 14-109
 05-35
 05-35
-05-35
 
 152.221.171
 
@@ -1194,6 +1199,7 @@ Elément
 
 Décision
 
+Art. 9 al. 1, k
 Art. 9 al. 1, k
 Art. 9 al. 1, n
 Art. 9 al. 1, o
@@ -1235,6 +1241,7 @@ Art. 13
 Art. 14 al. 1, c
 Annexe 1
 
+27.04.2005
 24.01.2018
 16.12.2009
 27.04.2005
@@ -1277,6 +1284,7 @@ Annexe 1
 27.04.2005
 
 Entrée en vigueur
+01.07.2005
 01.03.2018
 01.03.2010
 01.07.2005
@@ -1340,6 +1348,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1363,6 +1372,7 @@ abrogé
 modifié
 Contenu modifié
 
+05-35
 18-012
 10-8
 05-35

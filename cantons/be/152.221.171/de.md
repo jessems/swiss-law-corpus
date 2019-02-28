@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/127020/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/127023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.03.2018)
+vom 18.10.1995 (Stand 01.03.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -72,7 +72,7 @@ m * ist verantwortlich für die direktionsübergreifenden Belange im Bereich der
 Informatik, der Telekommunikation, der Organisationsentwicklung sowie
 des Staatsbeitragswesens;
 n * ist verantwortlich für die gesamtkantonale Betreuung und Weiterentwicklung der Neuen Verwaltungsführung (NEF);
-o * ist verantwortlich für die direktionsübergreifenden Aufgaben des öffentlichen Beschaffungswesens mit Ausnahme der Gesetzgebung über öffentliche Beschaffungen;
+o * ist verantwortlich für die direktionsübergreifenden Aufgaben des öffentlichen Beschaffungswesens;
 p * führt in ihrem Geschäftskreis den Verkehr mit den Bundesbehörden und
 den Organen der interkantonalen Zusammenarbeit;
 q * besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
@@ -743,6 +743,7 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+23.01.2019
 
 12
 Inkrafttreten
@@ -785,6 +786,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.03.2019
 
 Element
 Art. 10 Abs. 1, q
@@ -826,6 +828,7 @@ Art. 11 Abs. 1, p
 Art. 11 Abs. 1, q
 Art. 11 Abs. 2
 Art. 11 Abs. 3
+Art. 1 Abs. 1, o
 
 Änderung
 geändert
@@ -867,6 +870,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 05-35
@@ -908,6 +912,7 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+19-004
 
 13
 
@@ -925,6 +930,7 @@ Art. 1 Abs. 1, h
 Art. 1 Abs. 1, i
 Art. 1 Abs. 1, m
 Art. 1 Abs. 1, n
+Art. 1 Abs. 1, o
 Art. 1 Abs. 1, o
 Art. 1 Abs. 1, p
 Art. 1 Abs. 1, q
@@ -956,7 +962,6 @@ Art. 8 Abs. 1, p
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, k
-Art. 9 Abs. 1, k
 
 Beschluss
 18.10.1995
@@ -970,6 +975,7 @@ Beschluss
 27.04.2005
 27.04.2005
 05.11.2014
+23.01.2019
 27.04.2005
 27.04.2005
 27.04.2005
@@ -1000,7 +1006,6 @@ Beschluss
 27.04.2005
 27.04.2005
 27.04.2005
-24.01.2018
 
 Inkrafttreten
 01.01.1996
@@ -1014,6 +1019,7 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.01.2015
+01.03.2019
 01.07.2005
 01.07.2005
 01.07.2005
@@ -1044,7 +1050,6 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.07.2005
-01.03.2018
 
 Änderung
 Erstfassung
@@ -1058,6 +1063,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1082,7 +1088,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1102,6 +1107,7 @@ BAG-Fundstelle
 05-35
 05-35
 14-109
+19-004
 05-35
 05-35
 05-35
@@ -1132,10 +1138,10 @@ BAG-Fundstelle
 05-35
 05-35
 05-35
-18-012
 
 152.221.171
 Element
+Art. 9 Abs. 1, k
 Art. 9 Abs. 1, n
 Art. 9 Abs. 1, o
 Art. 9 Abs. 1, p
@@ -1178,6 +1184,7 @@ Anhang 1
 
 14
 Beschluss
+24.01.2018
 16.12.2009
 27.04.2005
 27.04.2005
@@ -1219,6 +1226,7 @@ Beschluss
 27.04.2005
 
 Inkrafttreten
+01.03.2018
 01.03.2010
 01.07.2005
 01.07.2005
@@ -1277,6 +1285,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1301,6 +1310,7 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+18-012
 10-8
 05-35
 05-35
