@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.01"
 title: "LOI d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2017-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5eaefc94-2acb-4afe-b65e-f14cf265b60d/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/96e0cd96-009c-4bcb-b0fe-0a594641d072/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21370"
 format: "portal-html"
 ---
@@ -75,9 +75,9 @@ décrète
 
 ###### Art. 5 La police[^3]
 
-<sup>1</sup> La police judiciaire est organisée par une loi spéciale[^4] . Ses attributions sont fixées par cette loi, par le Code de procédure pénale suisse[^1] et par les instructions générales que le département en charge de la sécurité lui donne après avoir consulté le procureur général.
+<sup>1</sup> La police judiciaire est organisée par une loi spéciale[^4] . Ses attributions sont fixées par cette loi, par le Code de procédure pénale suisse[^1] et par les instructions générales que le département en charge de la sécurité[^5] lui donne après avoir consulté le procureur général.
 
-<sup>2</sup> Sont compétents pour ordonner une surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^5] :
+<sup>2</sup> Sont compétents pour ordonner une surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^6] :
 
 - a. le commandant de la police cantonale ou son remplaçant ;
 - b. le commandant de la gendarmerie ou son remplaçant ;
@@ -87,7 +87,7 @@ décrète
 
 ###### Art. 6 Ministère public
 
-<sup>1</sup> L'organisation et les compétences du Ministère public sont régies par le Code de procédure pénale suisse[^1] et la loi sur le Ministère public[^6] .
+<sup>1</sup> L'organisation et les compétences du Ministère public sont régies par le Code de procédure pénale suisse[^1] et la loi sur le Ministère public[^7] .
 
 # Chapitre IV Autorités judiciaires de première instance
 
@@ -125,7 +125,7 @@ décrète
 
 ## Section II Tribunal des mesures de contrainte
 
-###### Art. 12 Tribunal des mesures de contrainte[^7]
+###### Art. 12 Tribunal des mesures de contrainte[^8]
 
 <sup>1</sup> Le Tribunal des mesures de contrainte ordonne la détention provisoire et la détention pour des motifs de sûreté ; il ordonne les autres mesures de contrainte prévues par le Code de procédure pénale suisse[^1] .
 
@@ -135,17 +135,17 @@ décrète
 
 <sup>4</sup> Le Tribunal des mesures de contrainte et son activité sont organisés par un règlement adopté par le Tribunal cantonal. Le Tribunal des mesures de contrainte peut être associé à l'élaboration de ce règlement. Il est consulté avant l'adoption ou la modification de celui-ci.
 
-<sup>5</sup> Le Tribunal des mesures de contrainte est compétent pour autoriser une surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^5] .
+<sup>5</sup> Le Tribunal des mesures de contrainte est compétent pour autoriser une surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^6] .
 
 # Chapitre V Autorités judiciaires de seconde instance
 
-###### Art. 13 Tribunal cantonal[^8] – a) Chambre des recours pénale
+###### Art. 13 Tribunal cantonal[^9] – a) Chambre des recours pénale
 
 <sup>1</sup> L'autorité de recours est la Chambre des recours pénale du Tribunal cantonal.
 
 <sup>2</sup> Un juge de la Chambre des recours pénale est compétent pour statuer sur les recours en tant que juge unique dans les cas prévus à l'article 395 CPP.
 
-<sup>3</sup> La Chambre des recours pénale du Tribunal cantonal est compétente pour statuer sur les recours en matière de surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^5] .
+<sup>3</sup> La Chambre des recours pénale du Tribunal cantonal est compétente pour statuer sur les recours en matière de surveillance en dehors d'une procédure pénale (recherche de nécessité), au sens de l'article 3 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^6] .
 
 ###### Art. 14 b) Cours d'appel pénale
 
@@ -159,9 +159,23 @@ décrète
 
 ###### Art. 15 Compétence
 
-<sup>1</sup> Le département en charge du recouvrement des créances judiciaires est l'autorité compétente pour recouvrer les frais de procédure pénale, amendes, peines pécuniaires et autres prestations financières dues à l'Etat en vertu d'un jugement pénal.
+<sup>1</sup> Le département en charge du recouvrement des créances judiciaires[^5] est l'autorité compétente pour recouvrer les frais de procédure pénale, amendes, peines pécuniaires et autres prestations financières dues à l'Etat en vertu d'un jugement pénal.
 
 <sup>2</sup> La compétence des communes en matière de sentences municipales est réservée.
+
+###### Art. 15a Procédure[^10]
+
+<sup>1</sup> Le département en charge du recouvrement des créances judiciaires détermine, par voie de décision, si et dans quelle mesure la situation financière de la personne condamnée à supporter les frais de procédure lui permet de rembourser l'indemnité versée à son défenseur d'office, conformément à l'article 135 CPP.
+
+<sup>2</sup> Si le département décide que tel est le cas, il peut, dans la même décision, prononcer la mainlevée de l'opposition formée à une éventuelle poursuite engagée en recouvrement de l'ensemble des frais de procédure et d'honoraires mis à la charge de la personne visée dans un même jugement.
+
+<sup>3</sup> Les décisions rendues conformément aux alinéas 1 et 2 peuvent faire l'objet d'un recours au Tribunal cantonal. La loi sur la procédure administrative est applicable.
+
+###### Art. 15b Devoir de collaboration[^11]
+
+<sup>1</sup> La personne condamnée à supporter les frais de procédure est tenue de collaborer à l'établissement de sa situation financière par le département.
+
+<sup>2</sup> Si, en raison du défaut de collaboration de cette personne, le département ne peut établir sa situation financière, celle-ci est présumée lui permettre de rembourser les avances fournies par l'Etat au titre de l'assistance judiciaire.
 
 # Chapitre VII Dispositions complémentaires de procédure
 
@@ -179,7 +193,7 @@ décrète
 
 <sup>4</sup> La décision intervient par un vote sans discussion, au scrutin secret.
 
-###### Art. 18 Crimes ou délits commis par un membre des autorités exécutives ou judiciaires (art. 7 CPP)[^9]
+###### Art. 18 Crimes ou délits commis par un membre des autorités exécutives ou judiciaires (art. 7 CPP)[^12]
 
 <sup>1</sup> L'ouverture d'une poursuite pénale contre un membre du Conseil d'Etat, un juge cantonal ou le procureur général, pour des crimes ou des délits commis dans l'exercice direct de ses fonctions, est subordonnée à l'autorisation du Bureau du Grand Conseil.
 
@@ -191,7 +205,7 @@ décrète
 
 <sup>5</sup> Le Ministère public peut prendre les mesures conservatoires nécessaires sans attendre la décision du Bureau du Grand Conseil ou du Conseil d'Etat.
 
-###### Art. 19 Droits et devoirs de communication (art. 75, al. 4 CPP)[^10]
+###### Art. 19 Droits et devoirs de communication (art. 75, al. 4 CPP)[^13]
 
 <sup>1</sup> Les autorités pénales ne peuvent communiquer à d'autres autorités fédérales ou cantonales, à l'exclusion des autorités de poursuite pénale, des informations sur les procédures pénales qu'elles conduisent que si l'intérêt public à ce que ces informations soient communiquées l'emporte sur l'intérêt des parties à voir leurs droits de la personnalité respectés.
 
@@ -236,7 +250,7 @@ décrète
 
 ###### Art. 24 Auditions des témoins par les membres des corps de police (art. 142 CPP)
 
-<sup>1</sup> Tout policier habilité à cet effet selon la loi sur la police cantonale[^11] peut, dans un cas d'espèce, être chargé par le Ministère public de procéder à des auditions de témoins.
+<sup>1</sup> Tout policier habilité à cet effet selon la loi sur la police cantonale[^14] peut, dans un cas d'espèce, être chargé par le Ministère public de procéder à des auditions de témoins.
 
 ###### Art. 25 Experts (art. 183, al. 2 CPP)
 
@@ -251,7 +265,7 @@ décrète
 - e. le chef de l'Institut universitaire de microbiologie ou ses collaborateurs principaux ;
 - f. les chimistes porteurs d'un diplôme universitaire, ainsi que les titulaires d'un diplôme universitaire de police scientifique ;
 - g. les médecins, les vétérinaires, les dentistes et les pharmaciens titulaires du diplôme fédéral ou autorisés à pratiquer leur art dans un canton suisse à titre indépendant ;
-- h. toute autre personne jugée apte et autorisée par le département en charge de la santé .
+- h. toute autre personne jugée apte et autorisée par le département en charge de la santé[^5] .
 
 <sup>3</sup> Peuvent seuls être appelés à faire des autopsies médico-légales :
 
@@ -278,7 +292,7 @@ décrète
 
 ###### Art. 28 Auditions du prévenu par les collaborateurs des autorités (art. 311 CPP)
 
-<sup>1</sup> Le procureur général peut autoriser des collaborateurs du Ministère public à procéder à des actes d'instructions selon la loi sur le Ministère public[^6] .
+<sup>1</sup> Le procureur général peut autoriser des collaborateurs du Ministère public à procéder à des actes d'instructions selon la loi sur le Ministère public[^7] .
 
 ###### Art. 29 Approbation des ordonnances de classement et opposition
 
@@ -292,7 +306,7 @@ décrète
 
 # Chapitre VIII Procédure applicable à la répression des infractions de droit cantonal
 
-###### Art. 30 Infractions de droit cantonal[^12]
+###### Art. 30 Infractions de droit cantonal[^15]
 
 <sup>1</sup> La procédure pénale régissant la poursuite et le jugement des infractions de droit fédéral s'applique par analogie aux infractions de droit cantonal.
 
@@ -300,11 +314,11 @@ décrète
 
 ###### Art. 31 Compétence
 
-<sup>1</sup> Les compétences et l'organisation du Juge d'application des peines sont régies par la loi sur l'exécution des condamnations pénales[^13] .
+<sup>1</sup> Les compétences et l'organisation du Juge d'application des peines sont régies par la loi sur l'exécution des condamnations pénales[^16] .
 
-# Chapitre X Frais et indemnités spéciales[^14]
+# Chapitre X Frais et indemnités spéciales[^17]
 
-###### Art. 32 Tarif du Tribunal cantonal[^15]
+###### Art. 32 Tarif du Tribunal cantonal[^18]
 
 <sup>1</sup> Les frais de procédure font l'objet d'un tarif arrêté par le Tribunal cantonal.
 
@@ -316,13 +330,13 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat fixe l'émolument relatif à la photocopie d'un dossier pénal.
 
-# Chapitre XI De la grâce[^16]
+# Chapitre XI De la grâce[^19]
 
-###### Art. 34 Demande de grâce[^17]
+###### Art. 34 Demande de grâce[^20]
 
 <sup>1</sup> Les peines prononcées par les autorités vaudoises peuvent faire l'objet d'une demande de grâce, à l'exception des sentences municipales.
 
-###### Art. 35 Dépôt et instruction[^18]
+###### Art. 35 Dépôt et instruction[^21]
 
 <sup>1</sup> La demande de grâce est adressée au département en charge des grâces (ci-après : le département), accompagnée du jugement et, le cas échéant, d'autres pièces nécessaires.
 
@@ -330,17 +344,17 @@ décrète
 
 <sup>3</sup> Le département peut déléguer les tâches qui lui sont confiées par la présente loi à l'un de ses services.
 
-###### Art. 36 Défenseur d'office[^19]
+###### Art. 36 Défenseur d'office[^22]
 
 <sup>1</sup> Sur demande du requérant, le département peut lui désigner un défenseur d'office, s'il est indigent et si les circonstances de la cause l'exigent.
 
-<sup>2</sup> La rémunération du défenseur d'office est fixée par le département. L'article 135 CPP[^20] est applicable par analogie.
+<sup>2</sup> La rémunération du défenseur d'office est fixée par le département. L'article 135 CPP[^23] est applicable par analogie.
 
-###### Art. 37 Recevabilité[^21]
+###### Art. 37 Recevabilité[^24]
 
 <sup>1</sup> Le département statue sur la recevabilité de la demande.
 
-###### Art. 38 Instruction[^22]
+###### Art. 38 Instruction[^25]
 
 <sup>1</sup> Si la demande est recevable, le département se fait remettre le dossier de la cause et requiert le préavis:
 
@@ -352,25 +366,25 @@ décrète
 
 <sup>3</sup> Le département transmet ensuite la cause au Conseil d'Etat.
 
-###### Art. 39 Préavis au Grand Conseil[^23]
+###### Art. 39 Préavis au Grand Conseil[^26]
 
 <sup>1</sup> Le Conseil d'Etat soumet le dossier de la demande de grâce avec son préavis au Grand Conseil.
 
-<sup>2</sup> La procédure à suivre devant le Grand Conseil est réglée par la loi sur le Grand Conseil[^24] .
+<sup>2</sup> La procédure à suivre devant le Grand Conseil est réglée par la loi sur le Grand Conseil[^27] .
 
-###### Art. 40 Réserve des droits de la partie civile et des mesures accessoires[^25]
+###### Art. 40 Réserve des droits de la partie civile et des mesures accessoires[^28]
 
 <sup>1</sup> La grâce ne porte aucun préjudice aux droits de la partie civile.
 
 <sup>2</sup> Elle n'a pas d'effet sur les restitutions, confiscations et autres mesures accessoires ordonnées par le tribunal de première instance ou le Ministère public, ni sur la condamnation aux frais du procès.
 
-# Chapitre XII Dispositions finales[^26]
+# Chapitre XII Dispositions finales[^29]
 
-###### Art. 41 Abrogation[^27]
+###### Art. 41 Abrogation[^30]
 
 <sup>1</sup> Le code de procédure pénale du 12 septembre 1967 est abrogé.
 
-###### Art. 42 Exécution[^28]
+###### Art. 42 Exécution[^31]
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
@@ -378,28 +392,30 @@ décrète
 [^2]: Historique: Modif. 2 du 09.11.2010 (Introduction Art. 4a; entrée en vigueur au 01.01.2011)
 [^3]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Modification Al. 2; entrée en vigueur au 01.08.2023; Introduction Al. 2, f; entrée en vigueur au 01.08.2023)
 [^4]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-[^5]: Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et télécommunication (RS 780.1)
-[^6]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-[^7]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Introduction Art. 5, Al. 2, f; entrée en vigueur au 01.08.2023; Modification Al. 5; entrée en vigueur au 01.08.2023)
-[^8]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Introduction Art. 5, Al. 2, f; entrée en vigueur au 01.08.2023; Modification Al. 3; entrée en vigueur au 01.08.2023)
-[^9]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 1-5; entrée en vigueur au 01.01.2023)
-[^10]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
-[^11]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
-[^12]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 30; entrée en vigueur au 01.01.2011)
-[^13]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
-[^14]: Historique: Modif. 4 du 17.01.2017 (Modification ; entrée en vigueur au 01.05.2017)
-[^15]: Historique: Modif. 4 du 17.01.2017 (Introduction Al. 2; entrée en vigueur au 01.05.2017)
-[^16]: Historique: Modif. 1 du 02.02.2010 (Introduction ; entrée en vigueur au 01.01.2011)
-[^17]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 34; entrée en vigueur au 01.01.2011)
-[^18]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 35; entrée en vigueur au 01.01.2011)
-[^19]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 36; entrée en vigueur au 01.01.2011)
-[^20]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^21]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 37; entrée en vigueur au 01.01.2011)
-[^22]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 38; entrée en vigueur au 01.01.2011)
-[^23]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 39; entrée en vigueur au 01.01.2011)
-[^24]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^25]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 40; entrée en vigueur au 01.01.2011)
-[^26]: Historique: Modif. 1 du 02.02.2010 (Modification ; entrée en vigueur au 01.01.2011)
-[^27]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 41; entrée en vigueur au 01.01.2011)
-[^28]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 42; entrée en vigueur au 01.01.2011)
-[^29]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et télécommunication (RS 780.1)
+[^7]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^8]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Introduction Art. 5, Al. 2, f; entrée en vigueur au 01.08.2023; Modification Al. 5; entrée en vigueur au 01.08.2023)
+[^9]: Historique: Modif. 3 du 11.09.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 7 du 02.05.2023 (Introduction Art. 5, Al. 2, f; entrée en vigueur au 01.08.2023; Modification Al. 3; entrée en vigueur au 01.08.2023)
+[^10]: Historique: Modif. 5 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 15a; entrée en vigueur au 01.03.2019)
+[^11]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 15b; entrée en vigueur au 01.03.2019)
+[^12]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 1-5; entrée en vigueur au 01.01.2023)
+[^13]: Historique: Modif. 6 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^14]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
+[^15]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 30; entrée en vigueur au 01.01.2011)
+[^16]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+[^17]: Historique: Modif. 4 du 17.01.2017 (Modification ; entrée en vigueur au 01.05.2017)
+[^18]: Historique: Modif. 4 du 17.01.2017 (Introduction Al. 2; entrée en vigueur au 01.05.2017)
+[^19]: Historique: Modif. 1 du 02.02.2010 (Introduction ; entrée en vigueur au 01.01.2011)
+[^20]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 34; entrée en vigueur au 01.01.2011)
+[^21]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 35; entrée en vigueur au 01.01.2011)
+[^22]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 36; entrée en vigueur au 01.01.2011)
+[^23]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^24]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 37; entrée en vigueur au 01.01.2011)
+[^25]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 38; entrée en vigueur au 01.01.2011)
+[^26]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 39; entrée en vigueur au 01.01.2011)
+[^27]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^28]: Historique: Modif. 1 du 02.02.2010 (Introduction Art. 40; entrée en vigueur au 01.01.2011)
+[^29]: Historique: Modif. 1 du 02.02.2010 (Modification ; entrée en vigueur au 01.01.2011)
+[^30]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 41; entrée en vigueur au 01.01.2011)
+[^31]: Historique: Modif. 1 du 02.02.2010 (Modification Art. 42; entrée en vigueur au 01.01.2011)
