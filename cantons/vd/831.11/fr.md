@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a75dc605-d871-44d3-b278-bae6bf4e2480/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.11?id=6665a30f-9a29-4a86-852b-6f8a0b5528c2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -27,7 +27,7 @@ décrète
 
 ###### Art. 1 Statut et tâche principale[^2]
 
-<sup>1</sup> La Caisse cantonale de compensation, ci-après dénommée «Caisse», est un établissement autonome de droit public au sens de l'article 61, alinéa 1, LAVS[^1] , doté de la personnalité morale, dont le siège est à Montreux.
+<sup>1</sup> La Caisse cantonale de compensation, ci-après dénommée «Caisse», est un établissement autonome de droit public au sens de l'article 61, alinéa 1 LAVS doté de la personnalité morale, dont le siège est à Vevey.
 
 <sup>2</sup> La Caisse est placée sous le contrôle du Conseil d'Etat.
 
@@ -43,28 +43,28 @@ décrète
 
 ###### Art. 3 Conseil d'administration[^3] – a) composition
 
-<sup>1</sup> La Caisse est administrée par 7 à 11 membres, nommés par le Conseil d'Etat dans l'année civile suivant la nouvelle législature, pour une durée de cinq ans. Les représentants du département en charge de l'action sociale sont rééligibles, les autres membres de la Caisse sont rééligibles au maximum deux fois, sans limite d'âge.
+<sup>1</sup> La Caisse est administrée par 7 à 11 membres, nommés par le Conseil d'Etat dans l'année civile suivant la nouvelle législature, pour une durée de cinq ans. Les représentants du département en charge de l'action sociale[^4] sont rééligibles, les autres membres de la Caisse sont rééligibles au maximum deux fois, sans limite d'âge.
 
 <sup>1bis</sup> En cas de remplacement d'un membre du conseil d'administration avant l'échéance ordinaire du mandat en cours (en cas de décès ou de démission notamment), son remplaçant est nommé pour la durée restante.
 
 <sup>2</sup> …
 
-###### Art. 4 b) présidence[^4]
+###### Art. 4 b) présidence[^5]
 
-<sup>1</sup> Le chef du département en charge de l'action sociale , qui est membre du conseil, préside le conseil d'administration. En son absence, le vice-président du Conseil d'administration de la CCAVS le remplace à la présidence.
+<sup>1</sup> Le chef du département en charge de l'action sociale[^4] , qui est membre du conseil, préside le conseil d'administration. En son absence, le vice-président du Conseil d'administration de la CCAVS le remplace à la présidence.
 
 ###### Art. 5 c) directeur
 
 <sup>1</sup> Le directeur de la Caisse, ou le remplaçant qu'il désigne, assiste avec voix consultative aux séances du conseil.
 
-###### Art. 6 d) compétences[^5]
+###### Art. 6 d) compétences[^6]
 
 <sup>1</sup> Le conseil d'administration :
 
 - a. donne son préavis au Conseil d'Etat sur les projets de décision et règles d'application fondés sur les articles 2 et 10, alinéa 2, de la présente loi ;
 - b. détermine les indemnités dues annuellement à la Caisse par les institutions en gérance, compte tenu des prescriptions arrêtées par l'autorité fédérale ;
 - c. engage, à tous les emplois, sauf à celui de directeur, dont la désignation, le statut et la fixation du salaire sont de la compétence du Conseil d'Etat ;
-- d. fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le personnel de l'Etat de Vaud[^6] étant applicable par analogie ;
+- d. fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le personnel de l'Etat de Vaud[^7] étant applicable par analogie ;
 - e. établit à l'intention du Conseil d'Etat, chaque année, un rapport général de gestion, auquel sont joints les rapports spéciaux concernant les diverses tâches de la Caisse ;
 - f. administre la caisse cantonale d'allocations familiales.
 
@@ -72,15 +72,15 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat désigne l'organe de révision prévu par l'article 68 LAVS[^1] . Sur la base du rapport de cet organe et des rapports prévus à l'article 6, litt. e, le Conseil d'Etat donne au conseil d'administration décharge de sa gestion.
 
-###### Art. 8 Pensions de retraite[^7]
+###### Art. 8 Pensions de retraite[^8]
 
 <sup>1</sup> Le directeur et les employés de la Caisse de compensation sont affiliés à la Caisse de pensions de l'Etat de Vaud.
 
-###### Art. 9 Agences d'assurances sociales[^8]
+###### Art. 9 Agences d'assurances sociales[^9]
 
 <sup>1</sup> Les agences d'assurances sociales (ci-après : les agences) collaborent avec la Caisse à l'application des dispositions fédérales et cantonales en matière d'assurance et de prestations sociales
 
-###### Art. 9a Subvention[^9]
+###### Art. 9a Subvention[^10]
 
 <sup>1</sup> Le département en charge de l'action médico-sociale peut accorder, par le Service des assurances sociales et de l'hébergement (ci-après : SASH), une subvention à titre d'aide financière, sous forme de prestation pécuniaire, à un organisme représentatif des agents d'assurances sociales, afin de contribuer à la formation des préposés des agences.
 
@@ -92,7 +92,7 @@ décrète
 
 <sup>5</sup> Le SASH est l'autorité compétente pour le suivi et le contrôle de la subvention. Il s'assure qu'elle est utilisée de façon conforme à son affectation et que le bénéficiaire respecte les modalités de la convention spécifique ou de la décision. A cet effet, il examine les comptes annuels ainsi que le rapport d'activité.
 
-<sup>6</sup> L'organisme subventionné est soumis à l'obligation de renseignement conformément à l'article 19 de la loi sur les subventions[^10] .
+<sup>6</sup> L'organisme subventionné est soumis à l'obligation de renseignement conformément à l'article 19 de la loi sur les subventions[^11] .
 
 <sup>7</sup> Le SASH supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions de l'article 29 de la loi sur les subventions.
 
@@ -104,13 +104,13 @@ décrète
 
 ###### Art. 11 Responsabilité civile
 
-<sup>1</sup> La Caisse répond du dommage causé à des tiers dans l'exécution de ses tâches; la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^11] est applicable par analogie.
+<sup>1</sup> La Caisse répond du dommage causé à des tiers dans l'exécution de ses tâches; la loi sur la responsabilité de l'Etat, des communes et de leurs agents[^12] est applicable par analogie.
 
 <sup>2</sup> L'article 70 LAVS[^1] est réservé.
 
-###### Art. 12 …[^12]
+###### Art. 12 …[^13]
 
-###### Art. 13 Amendes d'ordre[^13]
+###### Art. 13 Amendes d'ordre[^14]
 
 <sup>1</sup> En cas d'infractions aux prescriptions d'ordre et de contrôle, les amendes sont prononcées par la Caisse, conformément à l'article 91 LAVS[^1] .
 
@@ -131,14 +131,14 @@ décrète
 [^1]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^2]: Historique: Modif. 9 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
 [^3]: Historique: Modif. 1 du 20.05.1970 (Modification Al. 1; entrée en vigueur au 05.06.1970) / Modif. 4 du 21.03.2006 (Modification Al. 1; entrée en vigueur au 01.07.2006) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 1bis; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
-[^4]: Historique: Modif. 1 du 20.05.1970 (Modification Art. 4; entrée en vigueur au 05.06.1970) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^5]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 1 c-d; entrée en vigueur au 01.05.2005) / Modif. 8 du 11.12.2012 (Introduction Al. 1 f; entrée en vigueur au 01.01.2013)
-[^6]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^7]: Historique: Modif. 2 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985)
-[^8]: Historique: Modif. 7 du 09.12.2009 (Modification Art. 9; entrée en vigueur au 01.01.2010)
-[^9]: Historique: Modif. 7 du 09.12.2009 (Introduction Art. 9a; entrée en vigueur au 01.01.2010)
-[^10]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^11]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^12]: Historique: Modif. 6 du 19.05.2009 (Abrogation Art. 12; entrée en vigueur au 01.01.2011)
-[^13]: Historique: Modif. 5 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^14]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 1 du 20.05.1970 (Modification Art. 4; entrée en vigueur au 05.06.1970) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^6]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 1 c-d; entrée en vigueur au 01.05.2005) / Modif. 8 du 11.12.2012 (Introduction Al. 1 f; entrée en vigueur au 01.01.2013)
+[^7]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^8]: Historique: Modif. 2 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985)
+[^9]: Historique: Modif. 7 du 09.12.2009 (Modification Art. 9; entrée en vigueur au 01.01.2010)
+[^10]: Historique: Modif. 7 du 09.12.2009 (Introduction Art. 9a; entrée en vigueur au 01.01.2010)
+[^11]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^12]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^13]: Historique: Modif. 6 du 19.05.2009 (Abrogation Art. 12; entrée en vigueur au 01.01.2011)
+[^14]: Historique: Modif. 5 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
