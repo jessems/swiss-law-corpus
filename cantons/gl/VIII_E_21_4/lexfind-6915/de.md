@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/34122/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/34125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6915"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftliche Hilfe und den
 Zugang zum Arbeitsmarkt im Asyl- und
 Flüchtlingsbereich
 (Asyl- und Flüchtlingsverordnung, AFV)
-Vom 20. September 2016 (Stand 1. Januar 2018)
+Vom 20. September 2016 (Stand 1. März 2019)
 
 Der Regierungsrat,
 gestützt auf Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft1) und Artikel 43, 75 und 80 ff. des Asylgesetzes 2) sowie auf Artikel 24a Absatz 4 des Sozialhilfegesetzes 3),
@@ -145,8 +145,8 @@ Zuständigkeiten
 
 1
 
-Für die Gewährung wirtschaftlicher Hilfe ist unter Vorbehalt von Absatz 2
-die Fachstelle Asylwesen zuständig.
+Für die Gewährung wirtschaftlicher Hilfe ist die Fachstelle Asylwesen zuständig. Vorbehalten bleiben die Zuständigkeiten der Abteilung Migration im
+Bereich des Vollzugs der Nothilfe und gemäss Absatz 2. *
 2
 Für die Gewährung wirtschaftlicher Hilfe an vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt, vorläufig aufgenommene
 Flüchtlinge und Flüchtlinge ist die Abteilung Soziale Dienste zuständig.
@@ -173,6 +173,7 @@ Bewilligungspflicht
 1
 
 Die Aufnahme einer Erwerbstätigkeit ist bewilligungspflichtig.
+2
 Der Bewilligungspflicht unterliegen des Weiteren:
 a.
 Stellenwechsel;
@@ -180,8 +181,6 @@ b.
 Änderungen des Arbeitsumfangs;
 c.
 Verlängerungen der Anstellung bei demselben Arbeitgeber.
-2
-
 Art. 13
 
 Inländervorrang
@@ -209,7 +208,7 @@ Arbeitsbewilligung für Personen ohne Anspruch
 
 1
 
-Asyl suchende Personen, schutzbedürftige Personen und vorläufig aufgenommene Ausländer haben keinen Anspruch auf die Erteilung einer Arbeits bewilligung.
+Asyl suchende Personen, schutzbedürftige Personen und vorläufig aufgenommene Ausländer haben keinen Anspruch auf die Erteilung einer Arbeitsbewilligung.
 3
 
 VIII E/21/4
@@ -342,6 +341,16 @@ geändert
 
 SBE 2017 36
 
+13.11.2018
+
+01.03.2019
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2018 36
+
 6
 
 VIII E/21/4
@@ -356,6 +365,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 10 Abs. 1
+
+13.11.2018
+
+01.03.2019
+
+geändert
+
+SBE 2018 36
 
 Art. 14 Abs. 4
 
