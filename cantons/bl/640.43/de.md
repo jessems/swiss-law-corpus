@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.43"
 title: "Verordnung über die Privatschulen und die private Schulung"
 lang: "de"
-version: "2018-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/2263/show_as_json"
+version: "2019-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.43/versions/2381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Privatschulen und die private Schulung
 
-Vom 26.06.2018 (Stand 01.08.2018)
+Vom 26.06.2018 (Stand 01.03.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -93,9 +93,9 @@ beschliesst:
 
 ###### § 10 Teilnahme an Checks
 
-<sup>1</sup> Die Privatschulen verpflichten sich zur Teilnahme am Check im 3. Sekundarschuljahr (S3) gemäss § 8 der Verordnung vom 11. Juni 2013 über die schulische Laufbahn[^5].
+<sup>1</sup> Die Privatschulen verpflichten sich zur Teilnahme am Check in der 3. Klasse Sekundarschule (S3) gemäss § 8 der Verordnung vom 11. Juni 2013 über die schulische Laufbahn[^5]. \*
 
-<sup>2</sup> Privatschulen, die kein Angebot auf der Sekundarstufe I haben, verpflichten sich zur Teilnahme am Check im 6. Primarschuljahr (P6) gemäss § 8 Laufbahnverordnung [^6].
+<sup>2</sup> Privatschulen, die kein Angebot auf der Sekundarstufe I haben, verpflichten sich zur Teilnahme am Check in der 5. Klasse Primarschule (P5) gemäss § 8 Laufbahnverordnung [^6]. \*
 
 <sup>3</sup> Die Teilnahme an den Checks nach den Abs. 1 und 2 ist kostenlos. Die Teilnahme an den übrigen Checks ist freiwillig und kostenpflichtig.
 
@@ -185,7 +185,7 @@ beschliesst:
 
 <sup>3</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung bestehende unbefristete Bewilligungen sind innert nützlicher Frist nach den Bestimmungen dieser Verordnung zu überprüfen.
 
-<sup>4</sup> Die Teilnahme an den Checks S3 und P6 ist im Schuljahr 2018/19 noch freiwillig.
+<sup>4</sup> Die Teilnahme an den Checks S3 und P5 ist im Schuljahr 2018/19 noch freiwillig. \*
 
 GS 2018.049
 
@@ -194,12 +194,18 @@ GS 2018.049
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 26.06.2018 | 01.08.2018 | Erlass | Erstfassung | GS 2018.049 |
+| 19.02.2019 | 01.03.2019 | § 10 Abs. 1 | geändert | GS 2019.009 |
+| 19.02.2019 | 01.03.2019 | § 10 Abs. 2 | geändert | GS 2019.009 |
+| 19.02.2019 | 01.03.2019 | § 20 Abs. 4 | geändert | GS 2019.009 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 01.08.2018 | Erstfassung | GS 2018.049 |
+| § 10 Abs. 1 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
+| § 10 Abs. 2 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
+| § 20 Abs. 4 | 19.02.2019 | 01.03.2019 | geändert | GS 2019.009 |
 
 [^1]: GS 34.0637, SGS 640
 [^2]: SR 311.0
