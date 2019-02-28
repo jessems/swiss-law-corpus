@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b6e281a5-bc18-4715-ba89-b59451c2bcf4/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4fd0a28e-19b5-4f34-a66d-f9679378539f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "portal-html"
 ---
@@ -77,7 +77,52 @@ décrète
 
 <sup>2</sup> Les subventions accordées aux organismes favorisant le maintien à domicile au sens de la loi sont subsidiaires aux subventions fédérales en vigueur.
 
-###### Art. 7 Contrôle et surveillance[^15]
+###### Art. 6a Avance d'aide[^15]
+
+<sup>1</sup> L'aide financière individuelle peut être accordée à titre d'avance :
+
+- a. au bénéficiaire en attente des prestations d'assurances sociales ou de la contribution d'assistance au sens de la législation fédérale qu'il aura préalablement demandées ;
+- b. au bénéficiaire qui s'est engagé à rembourser l'aide individuelle notamment sur la base d'une reconnaissance de dette ou d'un titre hypothécaire.
+
+<sup>2</sup> Lorsqu'une prestation d'assurance sociale est octroyée rétroactivement ou que des montants sont perçus ensuite de la réalisation de titres ou de la vente d'un bien immobilier, le bénéficiaire doit rembourser les aides accordées à titre d'avance à concurrence des montants perçus.
+
+<sup>3</sup> Une obligation de remboursement incombe également aux héritiers, pour autant qu'ils tirent profit de la succession.
+
+<sup>4</sup> L'autorité compétente réclame, par voie de décision, le remboursement des avances octroyées.
+
+<sup>5</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
+
+###### Art. 6b Avances à des propriétaires[^16]
+
+<sup>1</sup> L'aide individuelle peut exceptionnellement être octroyée à des personnes propriétaires de biens immobiliers ou d'autres valeurs dont on ne peut exiger la réalisation.
+
+<sup>2</sup> Le remboursement de telles avances est en règle générale garanti par la mise en gage d'un bien immobilier, au profit de l'Etat. Peuvent être grevés de ce gage, les immeubles inscrits au registre foncier au nom du bénéficiaire ou de celui de son conjoint au sens de l'article 30, alinéa 1. L'inscription, de même que la radiation du gage ont lieu sur réquisition du service.
+
+<sup>3</sup> S'il s'agit de valeurs non réalisables, celles-ci doivent être données en garantie, par exemple par cession de créance ou nantissement.
+
+<sup>4</sup> Le remboursement peut être exigé dès que les avoirs sont réalisables.
+
+<sup>5</sup> Les conditions de l'article 6a s'appliquent pour le surplus.
+
+###### Art. 6c Dessaisissement[^17]
+
+<sup>1</sup> La personne qui se dessaisit de sa fortune, et qui doit de ce fait faire appel aux prestations des régimes sociaux, ne peut en principe pas bénéficier d'une aide financière individuelle.
+
+<sup>2</sup> L'aide individuelle peut cependant être accordée exceptionnellement dans les situations suivantes :
+
+- a. lorsque le remboursement de l'aide individuelle fait l'objet d'une reconnaissance de dette du tiers ayant bénéficié du dessaisissement ;
+- b. lorsque le remboursement de l'aide individuelle est garanti par titre hypothécaire ;
+- c. dans des cas de rigueur, lorsque les circonstances le justifient au regard des buts de la présente loi.
+
+<sup>3</sup> Le règlement fixe les modalités.
+
+###### Art. 6d Subrogation[^18]
+
+<sup>1</sup> Le bénéficiaire informe sans délai le département de toute demande de prestations d'assurances sociales déposée.
+
+<sup>2</sup> L'Etat qui a accordé une aide financière individuelle ou une avance d'aide est subrogé dans les droits du bénéficiaire envers les assurances sociales à concurrence des montants versés.
+
+###### Art. 7 Contrôle et surveillance[^19]
 
 <sup>1</sup> Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de prestations et organismes soumis à la loi, et de surveiller l'activité des organismes et établissements qu'il subventionne.
 
@@ -91,7 +136,7 @@ décrète
 
 ###### Art. 8 Répartition des dépenses et revenus
 
-<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus, engagés en vertu de la loi et relatifs à l'aide financière et aux subventions, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^16] .
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus, engagés en vertu de la loi et relatifs à l'aide financière et aux subventions, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^20] .
 
 ###### Art. 9 Obligation de renseigner
 
@@ -103,7 +148,7 @@ décrète
 
 ### Section I Maintien à domicile
 
-###### Art. 10 Prestations d'aide au maintien à domicile[^17]
+###### Art. 10 Prestations d'aide au maintien à domicile[^21]
 
 <sup>1</sup> Les prestations d'aide au maintien à domicile, au sens de la loi, sont celles qui permettent d'éviter, de retarder ou d'interrompre l'hébergement en EMS, en EPSM, en PPS, en HNM ou en structure d'accueil au sens de la LAIH[^5] .
 
@@ -140,31 +185,42 @@ décrète
 
 <sup>4</sup> Le règlement[^10] fixe les modalités.
 
-### Section II Centre d'accueil temporaire[^18]
+### Section II Centre d'accueil temporaire[^22]
 
-###### Art. 13 Définition[^19]
+###### Art. 13 Définition[^23]
 
 <sup>1</sup> Un centre d'accueil temporaire (ci-après : CAT) est une "structure de soins de jour ou de nuit", au sens de l'article 26h LPFES[^2] , reconnue d'intérêt public.
 
 <sup>2</sup> L'accueil temporaire est limité à une durée maximale de 48 heures consécutives.
 
-###### Art. 14 Prestations[^20]
+###### Art. 13a Autorisation d'exploiter[^24]
+
+<sup>1</sup> Pour obtenir une autorisation d'exploiter délivrée par le département, le CAT doit notamment répondre aux conditions cumulatives suivantes :
+
+- a. disposer de locaux adaptés et du personnel nécessaire ;
+- b. être exploité par un EMS ou un EPSM reconnus d'intérêt public, une OSAD reconnue ou un organisme favorisant le maintien à domicile ;
+- c. soumettre un projet de Centre d'accueil ainsi qu'un règlement portant sur les éléments principaux de l'organisation ;
+- d. appliquer un contrat entre l'usager et le CAT, dont le département fixe le contenu minimal.
+
+<sup>2</sup> Le règlement fixe en particulier les exigences de dotation et le niveau de formation du personnel dévolu à l'accompagnement socio-culturel et aux soins, et les modalités des contrôles y relatifs.
+
+###### Art. 14 Prestations[^25]
 
 <sup>1</sup> Le CAT dispense notamment des prestations socio-hôtelières, de transport, d'animation ou des prestations psycho-éducatives.
 
 <sup>1bis</sup> Le CAT assure, en coordination avec un EMS, un EPSM ou un organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées, handicapées ou souffrant de troubles psychiques vivant à domicile.
 
-<sup>2</sup> Le règlement[^21] définit le catalogue détaillé des prestations dispensées par le CAT.
+<sup>2</sup> Le règlement[^26] définit le catalogue détaillé des prestations dispensées par le CAT.
 
-###### Art. 15 Aide individuelle[^22]
+###### Art. 15 Aide individuelle[^27]
 
 <sup>1</sup> Une aide financière individuelle peut être octroyée aux bénéficiaires des prestations dispensées dans un CAT partie à une convention tarifaire.
 
-<sup>2</sup> Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes accueillies, sont fixées à l'article 20a de la loi et dans le règlement[^21] .
+<sup>2</sup> Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes accueillies, sont fixées à l'article 20a de la loi et dans le règlement[^26] .
 
-### Section III Logement protégé[^23]
+### Section III Logement protégé[^28]
 
-###### Art. 16 Définition[^24]
+###### Art. 16 Définition[^29]
 
 <sup>1</sup> Un logement protégé (al. 2) ou un logement supervisé (al. 2<sup>bis</sup>) est un appartement indépendant conçu pour permettre le maintien à domicile de personnes âgées, handicapées ou souffrant de troubles psychiques et dans lequel des prestations médico-sociales ou psycho-éducatives reconnues par la loi sont dispensées.
 
@@ -174,7 +230,7 @@ décrète
 
 <sup>3</sup> Le règlement[^10] fixe les modalités.
 
-###### Art. 17 Aide individuelle[^25]
+###### Art. 17 Aide individuelle[^30]
 
 <sup>1</sup> Une aide financière individuelle peut être octroyée à la personne résidant dans un logement protégé ou supervisé, dont les prestations médico-sociales, respectivement psycho-éducatives, sont gérées par une structure qui remplit cumulativement les conditions suivantes :
 
@@ -187,11 +243,11 @@ décrète
 
 <sup>3</sup> Elle est accordée sur la base d'un contrat conclu entre le résident et la structure gérant le logement protégé.
 
-<sup>4</sup> Le règlement[^26] précise les modalités.
+<sup>4</sup> Le règlement[^31] précise les modalités.
 
 ### Section IV Court séjour
 
-###### Art. 18 Définition[^27]
+###### Art. 18 Définition[^32]
 
 <sup>1</sup> Le court séjour est un hébergement temporaire pour des personnes nécessitant une prise en charge, des soins médico-sociaux ou un accompagnement psycho-éducatif en vue de favoriser le maintien ou le retour à domicile.
 
@@ -207,7 +263,7 @@ décrète
 
 ## Chapitre II Subventions aux organismes favorisant le maintien à domicile
 
-###### Art. 20 Subventions aux organismes favorisant le maintien à domicile[^28]
+###### Art. 20 Subventions aux organismes favorisant le maintien à domicile[^33]
 
 <sup>1</sup> Le département peut accorder une subvention aux organismes favorisant le maintien à domicile qui mettent en oeuvre des programmes permettant de réaliser les prestations prévues à l'article 10, alinéa 2, lettre b.
 
@@ -219,9 +275,9 @@ décrète
 - d. prévoir une évaluation des résultats;
 - e. passer une convention avec le département.
 
-<sup>3</sup> Le règlement[^21] précise les modalités.
+<sup>3</sup> Le règlement[^26] précise les modalités.
 
-###### Art. 20a Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile[^29]
+###### Art. 20a Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile[^34]
 
 <sup>1</sup> Le département peut accorder une subvention :
 
@@ -242,13 +298,13 @@ décrète
 
 ## Chapitre I Dispositions générales
 
-###### Art. 21 Etablissement médico-social et établissement psycho-social médicalisé[^30]
+###### Art. 21 Etablissement médico-social et établissement psycho-social médicalisé[^35]
 
 <sup>1</sup> Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu d'intérêt public sur la base de la LPFES[^2] .
 
 <sup>2</sup> Un EPSM, au sens de la présente loi, est un EMS reconnu d'intérêt public sur la base de la LPFES.
 
-###### Art. 21a Pension psycho-sociale[^31]
+###### Art. 21a Pension psycho-sociale[^36]
 
 <sup>1</sup> Une PPS est un lieu d'hébergement non médicalisé accueillant des personnes qui souffrent de difficultés psychiques et qui ne peuvent se suffire à elles-mêmes, sans nécessiter de soins continus. Elle propose des prestations psycho-éducatives ponctuelles.
 
@@ -256,11 +312,11 @@ décrète
 
 <sup>3</sup> La PPS bénéficie d'une participation de l'Etat à ses frais d'investissements et d'exploitation analogue à celle prévue par les articles 26 et 26 f LPFES[^2] en faveur des EMS reconnus d'intérêt public.
 
-###### Art. 22 Home non médicalisé[^32]
+###### Art. 22 Home non médicalisé[^37]
 
 <sup>1</sup> Un HNM est un home au bénéfice d'une autorisation d'exploiter au sens de l'article 23 et accueillant au minimum six personnes, en principe âgées, qui ne peuvent se suffire à elles-mêmes et sans nécessiter de soins continus. Il propose un accompagnement social et, le cas échéant, une aide pour effectuer certains actes de la vie quotidienne.
 
-###### Art. 23 Autorisation d'exploiter un HNM ou une PPS[^33]
+###### Art. 23 Autorisation d'exploiter un HNM ou une PPS[^38]
 
 <sup>1</sup> Pour obtenir une autorisation d'exploiter, un HNM ou une PPS doit répondre aux conditions cumulatives suivantes :
 
@@ -270,12 +326,17 @@ décrète
 - d. disposer du personnel qualifié pour assumer l'encadrement et l'animation ;
 - e. passer une convention tarifaire avec le département ;
 - f. appliquer les dispositions edictées par le Conseil d'Etat en matière de conditions de travail minimales.
+- g. présenter des garanties financières et en matière d'organisation, propres à assurer la pérennité du HNM ou de la PPS ;
+- h. appliquer les prix fixés par le département pour les prestations ordinaires supplémentaires et les prestations supplémentaires à choix ;
+- i. être géré par une structure constituée en association ou fondation.
 
 <sup>2</sup> L'autorisation d'exploiter est accordée pour une durée déterminée ; elle est renouvelable.
 
 <sup>3</sup> Le règlement précise les modalités et les conditions de l'autorisation d'exploiter.
 
-###### Art. 24 Soutien administratif aux résidents[^34]
+<sup>4</sup> Les dispositions de la LPFES concernant le barème et le calcul de la rémunération des directeurs d'EMS et celles relatives à la sous-traitance et à l'obligation de restitution de la participation financière s'appliquent par analogie.
+
+###### Art. 24 Soutien administratif aux résidents[^39]
 
 <sup>1</sup> Les EMS, les EPSM, les HNM et les PPS fournissent toutes informations utiles à leurs résidents et s'assurent que les démarches administratives nécessaires dans le cadre de l'hébergement soient accomplies, en particulier pour l'obtention de toutes les prestations sociales auxquelles ils peuvent prétendre.
 
@@ -283,7 +344,7 @@ décrète
 
 ## Chapitre II Prestations
 
-###### Art. 25 Long séjour[^35]
+###### Art. 25 Long séjour[^40]
 
 <sup>1</sup> Le long séjour est un hébergement de durée indéterminée en EMS, en EPSM, en PPS ou en HNM.
 
@@ -291,7 +352,7 @@ décrète
 
 <sup>1</sup> Dans le cadre du long séjour, le résident bénéficie de prestations dans les domaines hôtelier et social, fixées dans un standard dont les modalités sont précisées dans le règlement[^10] .
 
-###### Art. 26a Prestations socio-éducatives[^36]
+###### Art. 26a Prestations socio-éducatives[^41]
 
 <sup>1</sup> Dans le cadre du long séjour en EPSM ou en PPS, le résident bénéficie de prestations socio-éducatives, fixées dans un catalogue dont le standard et les modalités sont définies par le règlement.
 
@@ -301,13 +362,13 @@ décrète
 
 ## Chapitre III Aides individuelles
 
-###### Art. 28 Aide individuelle en cas de long séjour[^37]
+###### Art. 28 Aide individuelle en cas de long séjour[^42]
 
 <sup>1</sup> L'Etat accorde une aide financière aux personnes dont les ressources sont insuffisantes pour couvrir les frais dus à leur hébergement. Il verse le montant de l'aide à l'établissement dans lequel séjourne le bénéficiaire.
 
 <sup>2</sup> L'aide individuelle journalière correspond à la différence entre le coût des prestations fournies conformément aux articles 26 et 26a et le revenu déterminant au sens de l'article 29.
 
-###### Art. 28a Conditions d'octroi des aides individuelles pour les résidents en EPSM et en PPS[^38]
+###### Art. 28a Conditions d'octroi des aides individuelles pour les résidents en EPSM et en PPS[^43]
 
 <sup>1</sup> Le Conseil d'Etat définit dans le règlement les conditions d'octroi des aides financières individuelles pour les résidents en EPSM et en PPS.
 
@@ -317,47 +378,51 @@ décrète
 
 <sup>2</sup> Lorsque les circonstances le justifient, les ressources prises en compte peuvent s'écarter du revenu déterminant.
 
+###### Art. 29a Compléments pour cas de rigueur[^44]
+
+<sup>1</sup> Le Conseil d'Etat peut prévoir des dérogations aux conditions d'octroi d'une aide financière individuelle aux personnes hébergées au sens de l'article 25, afin de tenir compte de situations particulièrement pénibles et dignes d'intérêt.
+
 ###### Art. 30 Aide au couple
 
 <sup>1</sup> En cas de requête de personnes vivant durablement en ménage commun, dans une communauté économique dont l'un des membres demeure à domicile, l'aide accordée doit garantir à ce dernier le maintien d'un pouvoir d'achat raisonnable.
 
 <sup>2</sup> Le règlement[^10] fixe les modalités.
 
-###### Art. 31 Dessaisissement[^39]
+###### Art. 31 ...[^45]
 
-<sup>1</sup> La personne qui se dessaisit de sa fortune et qui doit de ce fait faire appel aux prestations des régimes sociaux, ne peut bénéficier d'une aide financière individuelle, sous réserve de l'alinéa 2.
+<sup>1</sup> ...
 
-<sup>2</sup> L'aide individuelle peut exceptionnellement être accordée dans les situations suivantes :
+<sup>2</sup> ...
 
-- a. lorsque le remboursement de l'aide individuelle est garanti par reconnaissance de dette ;
-- b. lorsque le remboursement de l'aide individuelle est garanti par titre hypothécaire ;
-- c. pour cas de rigueur, lorsque les circonstances le justifient au sens de la présente loi.
+- a. ...
+- b. ...
+- c. ...
 
-<sup>3</sup> Le règlement fixe les modalités.
+<sup>3</sup> ...
 
-###### Art. 32 Avances en attente de prestations[^40]
+###### Art. 32 ...[^46]
 
-<sup>1</sup> Le département peut octroyer une avance aux résidents en attente de prestations d'assurances sociales. Cette avance est remboursable dans tous les cas. Elle peut être compensée avec une aide octroyée en vertu de la présente loi.
+<sup>1</sup> ...
 
-<sup>2</sup> L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés.
+<sup>2</sup> ...
 
-###### Art. 33 Avances à des propriétaires d'avoirs non-réalisables[^41]
+###### Art. 33 ...[^47]
 
-<sup>1</sup> L'aide individuelle peut exceptionnellement être octroyée à des personnes propriétaires de biens immobiliers ou d'autres valeurs dont on ne peut exiger la réalisation.
+<sup>1</sup> ...
 
-<sup>2</sup> En principe, le bénéficiaire s'engage à rembourser l'aide touchée à ce titre dès que ses avoirs sont réalisables. En règle générale, le département exige que l'engagement du remboursement soit garanti par un gage.
+<sup>2</sup> ...
 
-<sup>3</sup> Les héritiers du bénéficiaire ont la même obligation, pour autant qu'ils tirent profit de la succession.
+<sup>3</sup> ...
 
 # Titre IV Voies de droit
 
-###### Art. 34 Réclamation et recours[^42]
+###### Art. 34 Réclamation et recours[^48]
 
 <sup>1</sup> Les décisions du département peuvent faire l'objet d'une réclamation. Les décisions de l'AVASAD fondées sur l'article 4 bis peuvent faire l'objet d'un recours auprès du Service en charge des assurances sociales et de l'hébergement.
 
-<sup>2</sup> La loi sur la procédure administrative[^43] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^49] est applicable.
 
-###### Art. 35 Recours[^44]
+###### Art. 35 Recours[^50]
 
 <sup>1</sup> Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal cantonal.
 
@@ -369,21 +434,47 @@ décrète
 
 <sup>2</sup> Les héritiers sont tenus à restitution de l'aide individuelle touchée indûment par le bénéficiaire défunt pour autant qu'ils tirent profit de la succession.
 
+###### Art. 36a Contrôle et modalités particulières de restitution des tarifs socio-hôteliers[^51]
+
+<sup>1</sup> S'il apparaît que l'élaboration d'un tarif socio-hôtelier s'est fondée sur des données erronées et que cela a mené à la fixation d'un tarif trop élevé, le département peut ordonner à l'EMS, l'EPSM, le HNM ou la PPS concerné de rembourser aux résidents la différence entre les montants payés et ceux qui auraient dû être payés si le tarif avait été fixé en fonction de données exactes.
+
+<sup>2</sup> Lorsque des frais socio-hôteliers à rembourser ont été payés à l'EMS, l'EPSM, le HNM ou la PPS par l'Etat, à titre d'aide individuelle au sens de la présente loi ou d'autres législations cantonales, leur remboursement se fait en mains de l'Etat. Le département peut aussi déduire les montants à rembourser des versements opérés en faveur de l'EMS, l'EPSM, le HNM ou la PPS pour le paiement des frais socio-hôteliers courants des résidents au bénéfice d'une aide individuelle.
+
+<sup>3</sup> Le droit d'ordonner un remboursement en application du présent article se prescrit par cinq ans ; si ce droit naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
+
 ###### Art. 37 Remise de l'obligation de restituer
 
 <sup>1</sup> Lorsqu'une personne tenue à restituer ou son représentant légal a cru de bonne foi avoir le droit de toucher l'aide individuelle, il peut lui être fait remise de l'obligation de restituer tout ou partie du montant indûment touché, si cette restitution est de nature à la mettre dans une situation financière difficile.
 
 <sup>2</sup> La demande de remise doit être motivée et adressée par écrit au département dans les 30 jours dès la notification de la décision de restitution. La décision de remise est prise par le chef du département et notifiée à la personne ayant présenté la demande.
 
-###### Art. 38 Prescription[^45]
+###### Art. 37a Compensation[^52]
+
+<sup>1</sup> L'Etat peut notamment compenser les avances octroyées, ainsi que les montants indûment perçus, avec des aides individuelles ou des subventions octroyées en vertu de la loi.
+
+###### Art. 38 Prescription[^53]
 
 <sup>1</sup> Le droit d'exiger la restitution d'une subvention ou d'une aide individuelle se prescrit par une année à compter du jour où l'Etat a eu connaissance du fait qu'elles ont été perçues indûment, mais au plus tard par cinq ans à compter du jour où la dernière subvention ou aide individuelle a été versée.
 
 <sup>2</sup> Si le droit d'exiger la restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
 
+###### Art. 38a Emoluments[^54]
+
+<sup>1</sup> Le service, de même que le département peuvent percevoir des émoluments, de frs 100.- à frs 10'000.-, pour toute opération ou décision prise en application de la présente loi.
+
+<sup>2</sup> L'émolument est calculé en fonction de l'importance du travail accompli.
+
+<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
+
+<sup>4</sup> Le montant des frais extraordinaires, tels que frais de recherche, d'expertise, d'enquête ou de publication, est perçu en sus.
+
+<sup>5</sup> En règle générale, les émoluments et les frais sont supportés par le requérant.
+
+<sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
+
 # Titre V Sanctions administratives et dispositions pénales
 
-###### Art. 39 Sanction administrative[^46]
+###### Art. 39 Sanction administrative[^55]
 
 <sup>1</sup> Le département peut prononcer une sanction administrative à l'encontre de celui qui enfreint la présente loi ou l'une de ses dispositions d'exécution, y compris les directives d'application, ainsi que contre celui qui exerce sans autorisation d'exploiter ou ne remplissant pas les conditions légales fixées par la présente loi.
 
@@ -403,11 +494,11 @@ décrète
 
 <sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers une aide financière individuelle ou une subvention au sens de la loi aura sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables, n'aura pas requis l'autorisation nécessaire ou aura gravement failli à ses obligations, est passible d'une amende de Fr. 500.- à Fr. 50'000.-.
 
-<sup>2</sup> La procédure est régie par la loi sur les contraventions[^47] .
+<sup>2</sup> La procédure est régie par la loi sur les contraventions[^56] .
 
 # Titre VI Dispositions transitoires et finales
 
-###### Art. 40a Dispositions transitoires de la loi du 07.11.2017
+###### Art. 40a Dispositions transitoires de la loi modifiante du 07.11.2017[^57]
 
 <sup>1</sup> Les EPSM et les PPS disposent d'un délai de 5 ans à compter de l'entrée en vigueur de la présente loi pour se mettre en conformité avec les dispositions les concernant.
 
@@ -433,44 +524,53 @@ décrète
 [^12]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 [^13]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [^14]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
-[^15]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1,2; entrée en vigueur au 01.10.2011; Abrogation Al. 4; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
-[^16]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^17]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^18]: Historique: Modif. 11 du 07.11.2017 (Modification ; entrée en vigueur au 01.01.2018)
-[^19]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^20]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 1bis; entrée en vigueur au 01.01.2018)
-[^21]: Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
-[^22]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 2; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^23]: Historique: Modif. 15 du 21.11.2023 (Modification ; entrée en vigueur au 01.07.2023)
-[^24]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Modification Al. 1,2,2bis; entrée en vigueur au 01.07.2023; Introduction Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
-[^25]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023; Modification Al. 1, a-b; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
-[^26]: Règlement du 10.07.1992 d’application de la loi du 11 décembre 1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
-[^27]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
-[^28]: Historique: Modif. 5 du 17.05.2011 (Modification Al. t; entrée en vigueur au 01.10.2011)
-[^29]: Historique: Modif. 5 du 17.05.2011 (Introduction Art. 20a; entrée en vigueur au 01.10.2011)
-[^30]: Historique: Modif. 11 du 07.11.2017 (Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018) / Modif. 16 du 03.06.2025 (Modification Al. 1; entrée en vigueur au 01.09.2025)
-[^31]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 21a; entrée en vigueur au 01.01.2018)
-[^32]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 10 du 08.12.2015 (Introduction Al. 1 f; entrée en vigueur au 01.01.2016) / Modif. 11 du 07.11.2017 (Modification Al. t,1; entrée en vigueur au 01.01.2018) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^34]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^35]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^36]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 26a; entrée en vigueur au 01.01.2018)
-[^37]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
-[^38]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 28a; entrée en vigueur au 01.01.2018)
-[^39]: Historique: Modif. 9 du 10.12.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^40]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^41]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^42]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 34; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^43]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^44]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Art. 35; entrée en vigueur au 01.01.2010)
-[^45]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
-[^46]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
-[^47]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^48]: Voir l'organigramme de l'Etat de Vaud
-[^49]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
-[^50]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
-[^51]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^52]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
-[^53]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^54]: Correspond à l'article 2 de la loi modifiante du 07.11.2017
-[^55]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^15]: Historique: Modif. 12 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-5; entrée en vigueur au 01.03.2019; Introduction Art. 6a; entrée en vigueur au 01.03.2019)
+[^16]: Historique: Modif. 12 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-5; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019)
+[^17]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6c; entrée en vigueur au 01.03.2019) / Modif. 14 du 08.12.2020 (Introduction Art. 2a; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 40b; entrée en vigueur au 01.03.2021)
+[^18]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6d; entrée en vigueur au 01.03.2019)
+[^19]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1,2; entrée en vigueur au 01.10.2011; Abrogation Al. 4; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
+[^20]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^21]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^22]: Historique: Modif. 11 du 07.11.2017 (Modification ; entrée en vigueur au 01.01.2018)
+[^23]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^24]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 13a; entrée en vigueur au 01.03.2019)
+[^25]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 1bis; entrée en vigueur au 01.01.2018)
+[^26]: Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
+[^27]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 2; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^28]: Historique: Modif. 15 du 21.11.2023 (Modification ; entrée en vigueur au 01.07.2023)
+[^29]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Modification Al. 1,2,2bis; entrée en vigueur au 01.07.2023; Introduction Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
+[^30]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023; Modification Al. 1, a-b; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
+[^31]: Règlement du 10.07.1992 d’application de la loi du 11 décembre 1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
+[^32]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
+[^33]: Historique: Modif. 5 du 17.05.2011 (Modification Al. t; entrée en vigueur au 01.10.2011)
+[^34]: Historique: Modif. 5 du 17.05.2011 (Introduction Art. 20a; entrée en vigueur au 01.10.2011)
+[^35]: Historique: Modif. 11 du 07.11.2017 (Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018) / Modif. 16 du 03.06.2025 (Modification Al. 1; entrée en vigueur au 01.09.2025)
+[^36]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 21a; entrée en vigueur au 01.01.2018)
+[^37]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^38]: Historique: Modif. 10 du 08.12.2015 (Introduction Al. 1 f; entrée en vigueur au 01.01.2016) / Modif. 11 du 07.11.2017 (Modification Al. t,1; entrée en vigueur au 01.01.2018) / Modif. 12 du 11.12.2018 (Introduction Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019)
+[^39]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^40]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^41]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 26a; entrée en vigueur au 01.01.2018)
+[^42]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
+[^43]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 28a; entrée en vigueur au 01.01.2018)
+[^44]: Historique: Modif. 12 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019)
+[^45]: Historique: Modif. 9 du 10.12.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 12 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019)
+[^46]: Historique: Modif. 12 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019)
+[^47]: Historique: Modif. 12 du 11.12.2018 (Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019)
+[^48]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 34; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^49]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^50]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Art. 35; entrée en vigueur au 01.01.2010)
+[^51]: Historique: Modif. 12 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019)
+[^52]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 37a; entrée en vigueur au 01.03.2019)
+[^53]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
+[^54]: Historique: Modif. 12 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-6; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
+[^55]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^56]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^57]: Correspond à l'article 2 de la loi modifiante du 07.11.2017
+[^58]: Voir l'organigramme de l'Etat de Vaud
+[^59]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
+[^60]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
+[^61]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^62]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^63]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^64]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
