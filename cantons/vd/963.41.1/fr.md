@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.41.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2016-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7f5e1397-84bf-4c3b-ba31-8e8b42371fe2/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.41.1?id=7d30f062-8584-404c-bd7a-d97461b9b210"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20188"
 format: "portal-html"
 ---
@@ -195,9 +195,9 @@ arrête
 
 ###### Art. 31[^15]
 
-<sup>1</sup> Le tarif d'assurance et les modalités de la perception des primes sont fixés par le conseil d'administration de l'Etablissement.
+<sup>1</sup> Le tarif des primes d'assurance, le montant des contributions aux frais de prévention et de défense contre l'incendie et les éléments naturels, ainsi que leurs modalités de perception sont fixés par le conseil d'administration de l'Etablissement.
 
-<sup>2</sup> A la fin de chaque année, le conseil d'administration de l'Etablissement définit, pour l'année suivante, les indices prévus aux articles 25 et 28 de la loi[^1] .
+<sup>2</sup> A la fin de chaque année, le conseil d'administration de l'Etablissement définit, pour l'année suivante, les indices prévus aux articles 25 et 28 de la loi, ainsi que le montant des contributions précitées.
 
 # Chapitre VI Fixation de l'indemnité
 
