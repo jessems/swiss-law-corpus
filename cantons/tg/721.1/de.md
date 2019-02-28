@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.1"
 title: "Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.1/versions/1490/show_as_json"
+version: "2019-03-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.1/versions/2209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren
 
 (WBSNG)
 
-vom 19.04.2017 (Stand 01.01.2018)
+vom 19.04.2017 (Stand 01.03.2019)
 
 # 1. Geltungsbereich und Grundlagen
 
@@ -46,6 +46,18 @@ vom 19.04.2017 (Stand 01.01.2018)
 <sup>2</sup> Der Schutz vor den schädlichen Einwirkungen des Wassers erfolgt in erster Linie durch Unterhalt und in zweiter Linie durch raumplanerische Massnahmen. Reicht dies nicht aus, sind Korrektionsmassnahmen zu treffen.
 
 <sup>3</sup> Die übrigen öffentlichen Interessen sowie die Interessen der Grundeigentümer und Anstösser sind angemessen zu berücksichtigen.
+
+<sup>4</sup> Zu den übrigen öffentlichen Interessen gehören insbesondere: \*
+
+- 1. der haushälterische Umgang mit Kulturland;
+- 2. der wirtschaftliche Einsatz finanzieller Mittel;
+- 3. die Landwirtschaft, insbesondere der Erhalt der landwirtschaftlichen Nutzfläche;
+- 4. die Fischerei;
+- 5. die Forstwirtschaft;
+- 6. der Natur- und Landschaftsschutz;
+- 7. die Raumentwicklung;
+- 8. die Wasserwirtschaft und Gewässernutzung;
+- 9. die Erholungsnutzung.
 
 ## 2.2. Flüsse und Bäche
 
@@ -95,9 +107,9 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 9 Zuständigkeit
 
-<sup>1</sup> Unter Vorbehalt der Absätze 2 und 3 obliegt der Unterhalt der Flüsse dem Kanton und der Unterhalt der Bäche der Gemeinde.
+<sup>1</sup> Unter Vorbehalt der Abs. 2 und Abs. 3 obliegt der Unterhalt der Flüsse dem Kanton und der Unterhalt der Bäche der Gemeinde.
 
-<sup>2</sup> Das Mähen der Uferböschungen und der Dämme ist Sache der Grundeigentümer oder Anstösser, bei revitalisierten Bächen im Sinne von Artikel 4 litera m des Bundesgesetzes über den Schutz der Gewässer[^2] Sache der Gemeinde.
+<sup>2</sup> Das Mähen der Uferböschungen und der Dämme ist Sache der Grundeigentümer oder Anstösser, bei revitalisierten Bächen im Sinne von Art. 4 lit. m des Bundesgesetzes über den Schutz der Gewässer[^2] Sache der Gemeinde.
 
 <sup>3</sup> Das Entfernen von Abfall aus Fliessgewässern ist Sache der Gemeinde.
 
@@ -115,7 +127,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 11 Informationspflicht
 
-<sup>1</sup> Die Unterhaltsmassnahmen werden Beitragspflichtigen gemäss §§ 27 und 38 sowie weiteren Betroffenen vor Beginn der Arbeiten mitgeteilt. Bei Unterhaltsmassnahmen des Kantons ergeht die Anzeige auch an die Gemeinden.
+<sup>1</sup> Die Unterhaltsmassnahmen werden Beitragspflichtigen gemäss § 27 und § 38 sowie weiteren Betroffenen vor Beginn der Arbeiten mitgeteilt. Bei Unterhaltsmassnahmen des Kantons ergeht die Anzeige auch an die Gemeinden.
 
 ### 2.2.3. Korrektion
 
@@ -128,7 +140,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 - 3. Erstellen oder Ändern von Uferverbauungen und Sohlensicherungen;
 - 4. Erstellen oder Ändern von Retentions- und Überschwemmungsgebieten;
 - 5. Unterhaltsarbeiten, die mit Eingriffen in die Sohle oder Böschung verbunden sind, die Entfernung von Ufervegetation vorsehen oder zeitlich beschränkte Änderungen des Wasserabflusses zur Folge haben;
-- 6. Revitalisierungen im Sinne von Artikel 4 litera m des Bundesgesetzes über den Schutz der Gewässer[^3].
+- 6. Revitalisierungen im Sinne von Art. 4 lit. m des Bundesgesetzes über den Schutz der Gewässer[^3].
 
 ###### § 13 Zuständigkeit
 
@@ -146,6 +158,10 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 <sup>1</sup> Für Korrektionen sind ein Projekt, ein Kostenteiler und wenn erforderlich ein Unterhaltskonzept zu erstellen.
 
+<sup>2</sup> Das Projekt hat die Interessenabwägung und dabei die angemessene Berücksichtigung der übrigen öffentlichen Interessen im Sinne von § 3 Abs. 3 und Abs. 4 dieses Gesetzes aufzuzeigen. \*
+
+<sup>3</sup> Die betroffenen Grundeigentümer und Anstösser sind frühzeitig in das Projekt einzubeziehen. \*
+
 ###### § 16 Genehmigung von Bachkorrektionen
 
 <sup>1</sup> Projekte für Bachkorrektionen bedürfen der Genehmigung durch den Kanton, soweit nicht § 14 zur Anwendung gelangt.
@@ -162,7 +178,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 18 Verfahren
 
-<sup>1</sup> Die zuständige Behörde legt das Projekt und den Kostenteiler während 20 Tagen öffentlich auf und macht die Auflage im Amtsblatt bekannt. Sie teilt die Auflage den betroffenen Grundeigentümern und den Beitragspflichtigen gemäss den §§ 28 und 38 schriftlich mit.
+<sup>1</sup> Die zuständige Behörde legt das Projekt und den Kostenteiler während 20 Tagen öffentlich auf und macht die Auflage im Amtsblatt bekannt. Sie teilt die Auflage den betroffenen Grundeigentümern und den Beitragspflichtigen gemäss § 28 und § 38 schriftlich mit.
 
 <sup>2</sup> Wer durch das Projekt oder den Kostenteiler berührt ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der für die Korrektion zuständigen Behörde Einsprache erheben.
 
@@ -170,7 +186,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 <sup>4</sup> Bei kleinen oder unbedeutenden Projektänderungen kann die öffentliche Auflage durch schriftliche Mitteilung an die Betroffenen ersetzt werden.
 
-<sup>5</sup> Bei Bachkorrektionen erfolgt die Mitteilung gemäss Absatz 4 auch an den Kanton.
+<sup>5</sup> Bei Bachkorrektionen erfolgt die Mitteilung gemäss Abs. 4 auch an den Kanton.
 
 <sup>6</sup> Im Einspracheverfahren werden keine Kosten erhoben.
 
@@ -190,7 +206,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 21 Flüsse
 
-<sup>1</sup> Der Kanton trägt unter Vorbehalt der §§ 22, 23, 27 und 28 die Kosten für den Unterhalt und die Korrektion der Flüsse.
+<sup>1</sup> Der Kanton trägt unter Vorbehalt von § 22, § 23, § 27 und § 28 die Kosten für den Unterhalt und die Korrektion der Flüsse.
 
 ###### § 22 Beiträge der Gemeinde an die Kosten für den Unterhalt
 
@@ -206,7 +222,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 24 Bäche
 
-<sup>1</sup> Die Gemeinde trägt unter Vorbehalt der §§ 25 – 28 die Kosten für den Unterhalt und die Korrektion der Bäche.
+<sup>1</sup> Die Gemeinde trägt unter Vorbehalt von § 25 bis § 28 die Kosten für den Unterhalt und die Korrektion der Bäche.
 
 ###### § 25 Beiträge des Kantons an die Kosten für den Unterhalt
 
@@ -234,7 +250,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 29 Anlagen
 
-<sup>1</sup> Erschweren Leitungen oder andere Anlagen im Hochwasserprofil, für die keine Pflichtstrecken nach § 38 festgelegt wurden, Unterhalt oder Korrektion von Flüssen oder Bächen, so haben sich die Inhaber dieser Anlagen an den Kosten der Massnahmen, die zur Behebung der Beeinträchtigung erforderlich sind, in angemessenem Umfang zu beteiligten. Vorbehalten bleibt Artikel 29 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^4].
+<sup>1</sup> Erschweren Leitungen oder andere Anlagen im Hochwasserprofil, für die keine Pflichtstrecken nach § 38 festgelegt wurden, Unterhalt oder Korrektion von Flüssen oder Bächen, so haben sich die Inhaber dieser Anlagen an den Kosten der Massnahmen, die zur Behebung der Beeinträchtigung erforderlich sind, in angemessenem Umfang zu beteiligten. Vorbehalten bleibt Art. 29 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^4].
 
 <sup>2</sup> Die Höhe der Kostenbeteiligung richtet sich insbesondere nach dem Ausmass der Beeinträchtigung von Unterhalt und Korrektion sowie nach dem Vorteil, der dem Inhaber aus der Behebung der Beeinträchtigung entsteht.
 
@@ -256,11 +272,11 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 32 Revitalisierungen
 
-<sup>1</sup> Revitalisierungen am Bodensee und Untersee im Sinne von Artikel 4 litera m des Bundesgesetzes über den Schutz der Gewässer[^5] obliegen den Gemeinden.
+<sup>1</sup> Revitalisierungen am Bodensee und Untersee im Sinne von Art. 4 lit. m des Bundesgesetzes über den Schutz der Gewässer[^5] obliegen den Gemeinden.
 
-<sup>2</sup> Die §§ 15, 16 und 18 sind anwendbar.
+<sup>2</sup> § 15, § 16 und § 18 sind anwendbar.
 
-<sup>3</sup> Der Kanton beteiligt sich in analoger Anwendung von § 26 Absätze 2 und 3 an den Kosten der Gemeinden für Revitalisierungen.
+<sup>3</sup> Der Kanton beteiligt sich in analoger Anwendung von § 26 Abs. 2 und Abs. 3 an den Kosten der Gemeinden für Revitalisierungen.
 
 <sup>4</sup> Die Beteiligung von Dritten an den Kosten von Revitalisierungen richtet sich nach § 28.
 
@@ -274,15 +290,15 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 34 Gewässerraumlinien
 
-<sup>1</sup> Zur Abgrenzung des Gewässerraumes im Sinne von Artikel 36a des Bundesgesetzes über den Schutz der Gewässer legen die Gemeinden auf Basis der Grundlagen gemäss § 2 Gewässerraumlinien fest.
+<sup>1</sup> Zur Abgrenzung des Gewässerraumes im Sinne von Art. 36a des Bundesgesetzes über den Schutz der Gewässer legen die Gemeinden auf Basis der Grundlagen gemäss § 2 Gewässerraumlinien fest.
 
-<sup>2</sup> Soweit keine überwiegenden Interessen entgegenstehen, wird bei eingedolten Gewässern in Landwirtschaftszonen auf die Festlegung des Gewässerraumes verzichtet. In den weiteren in Artikel 41a Absatz 5 und Artikel 41b Absatz 4 der Gewässerschutzverordnung[^6] genannten Fällen kann auf die Festlegung des Gewässerraumes verzichtet werden.
+<sup>2</sup> Soweit keine überwiegenden Interessen entgegenstehen, wird bei eingedolten Gewässern in Landwirtschaftszonen auf die Festlegung des Gewässerraumes verzichtet. In den weiteren in Art. 41a Abs. 5 und Art. 41b Abs. 4 der Gewässerschutzverordnung[^6] genannten Fällen kann auf die Festlegung des Gewässerraumes verzichtet werden.
 
-<sup>3</sup> Für das Verfahren zur Festlegung der Gewässerraumlinien gelten § 5 Absätze 2 – 5 sowie die §§ 6 und 29 – 31 des Planungs- und Baugesetzes[^7].
+<sup>3</sup> Für das Verfahren zur Festlegung der Gewässerraumlinien gelten § 5 Abs. 2 bis Abs. 5 sowie § 6 und § 29 bis § 31 des Planungs- und Baugesetzes[^7].
 
 ###### § 35 Gestaltung und Bewirtschaftung des Gewässerraumes
 
-<sup>1</sup> Die zulässige Gestaltung und Bewirtschaftung des Gewässerraumes richtet sich nach Artikel 41c der Gewässerschutzverordnung.
+<sup>1</sup> Die zulässige Gestaltung und Bewirtschaftung des Gewässerraumes richtet sich nach Art. 41c der Gewässerschutzverordnung.
 
 <sup>2</sup> Die Errichtung, Änderung oder Erweiterung von Bauten und Anlagen im Gewässerraum bedürfen der Zustimmung des Kantons, soweit sie nicht in einem anderen Verfahren nach diesem Gesetz beurteilt werden.
 
@@ -296,13 +312,13 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 <sup>1</sup> Eingriffe im Hochwasserprofil und in wasserbauliche Anlagen wie Hochwasserdämme, Uferverbauungen oder Sohlensicherungen bedürfen der Bewilligung des Kantons, soweit sie nicht in einem anderen Verfahren nach diesem Gesetz beurteilt werden.
 
-<sup>2</sup> Ausgenommen ist der Unterhalt nach den §§ 8 – 11 sowie das Entfernen von Abfall aus Seen und Weihern.
+<sup>2</sup> Ausgenommen ist der Unterhalt nach § 8 bis § 11 sowie das Entfernen von Abfall aus Seen und Weihern.
 
 <sup>3</sup> Die Bewilligung kann mit Bedingungen, Auflagen oder Befristungen verbunden werden. Diese sind im Grundbuch anzumerken, soweit es sich um öffentlich-rechtliche Eigentumsbeschränkungen mit länger dauernder Wirkung handelt.
 
 ###### § 38 Pflichtstrecken
 
-<sup>1</sup> Die wasserbaupolizeiliche Bewilligung sowie die Zustimmung nach § 35 Absatz 2 können mit der Bedingung verbunden werden, dass die Kosten für Unterhalt und Korrektion auf einer dem Einfluss und den Schutzbedürfnissen der Anlage angemessenen Strecke zu übernehmen sind.
+<sup>1</sup> Die wasserbaupolizeiliche Bewilligung sowie die Zustimmung nach § 35 Abs. 2 können mit der Bedingung verbunden werden, dass die Kosten für Unterhalt und Korrektion auf einer dem Einfluss und den Schutzbedürfnissen der Anlage angemessenen Strecke zu übernehmen sind.
 
 <sup>2</sup> Bei bestehenden Anlagen kann die Pflichtstrecke, soweit notwendig, angepasst oder festgesetzt werden.
 
@@ -330,9 +346,9 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 <sup>1</sup> Die Zuständigkeit zur Überwachung der Gefahrengebiete und zur Ergreifung der erforderlichen Massnahmen zum Schutz vor den übrigen gravitativen Naturgefahren liegt bei den Gemeinden.
 
-<sup>2</sup> Der Kanton leistet Beiträge an die Kosten für Massnahmen nach Absatz 1 im Umfang von 60 Prozent, soweit diese zweckmässig sind, den technischen, wirtschaftlichen und ökologischen Anforderungen genügen und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind.
+<sup>2</sup> Der Kanton leistet Beiträge an die Kosten für Massnahmen nach Abs. 1 im Umfang von 60 Prozent, soweit diese zweckmässig sind, den technischen, wirtschaftlichen und ökologischen Anforderungen genügen und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind.
 
-<sup>3</sup> Das Verfahren und die Kostenbeteiligung Dritter richten sich sinngemäss nach den §§ 15, 16, 18, 19, 28 und 30.
+<sup>3</sup> Das Verfahren und die Kostenbeteiligung Dritter richten sich sinngemäss nach § 15, § 16, § 18, § 19, § 28 und § 30.
 
 <sup>4</sup> Werden Massnahmen aufgrund eines Verhaltens Dritter erforderlich, so kann diesen ein angemessener Teil der Kosten überbunden werden.
 
@@ -354,7 +370,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 45 Ausserordentliche Beiträge
 
-<sup>1</sup> Der Kanton kann an die Kosten der Gemeinden zur Bewältigung von ausserordentlichen Lagen infolge von gravitativen Naturgefahren unabhängig der Bestimmungen von §§ 25 und 44 Beiträge leisten für notwendige Sofortmassnahmen, Interventionen und Räumungen.
+<sup>1</sup> Der Kanton kann an die Kosten der Gemeinden zur Bewältigung von ausserordentlichen Lagen infolge von gravitativen Naturgefahren unabhängig der Bestimmungen von § 25 und § 44 Beiträge leisten für notwendige Sofortmassnahmen, Interventionen und Räumungen.
 
 ###### § 46 Schwemmholz
 
@@ -414,9 +430,9 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 ###### § 54 Strafen
 
-<sup>1</sup> Wer als Grundeigentümer, Bauherr oder sonstiger Berechtigter, Projektverfasser, Unternehmer, Bauleiter oder für die Ausführung von Arbeiten Verantwortlicher vorsätzlich oder fahrlässig Eingriffe aller Art im Gewässerraum, im Hochwasserprofil, in wasserbauliche Anlagen und in die Ufervegetation vornimmt, ohne über eine Bewilligung nach § 35 Absatz 2 oder § 37 Absatz 1 zu verfügen, wird mit Busse bis zu 20 000 Franken bestraft.
+<sup>1</sup> Wer als Grundeigentümer, Bauherr oder sonstiger Berechtigter, Projektverfasser, Unternehmer, Bauleiter oder für die Ausführung von Arbeiten Verantwortlicher vorsätzlich oder fahrlässig Eingriffe aller Art im Gewässerraum, im Hochwasserprofil, in wasserbauliche Anlagen und in die Ufervegetation vornimmt, ohne über eine Bewilligung nach § 35 Abs. 2 oder § 37 Abs. 1 zu verfügen, wird mit Busse bis zu Fr. 20'000 bestraft.
 
-<sup>2</sup> In schweren Fällen oder bei Rückfall kann auf Busse bis 100 000 Franken erkannt werden. Wird die Widerhandlung aus Gewinnsucht begangen, ist die Höhe der Busse unbeschränkt.
+<sup>2</sup> In schweren Fällen oder bei Rückfall kann auf Busse bis Fr. 100'000 erkannt werden. Wird die Widerhandlung aus Gewinnsucht begangen, ist die Höhe der Busse unbeschränkt.
 
 <sup>3</sup> Die Verfolgungsverjährung beträgt drei Jahre.
 
@@ -426,7 +442,7 @@ vom 19.04.2017 (Stand 01.01.2018)
 
 <sup>1</sup> Die Gemeinden und der Kanton erstellen die Unterhaltskonzepte nach § 10 bis zum 31. Dezember 2018.
 
-<sup>2</sup> Bis zum Vorliegen des Unterhaltskonzeptes bedürfen Unterhaltsmassnahmen an Bächen der vorgängigen Bewilligung des Kantons. Die Bewilligung wird erteilt, wenn die Massnahmen den Grundsätzen von § 8 Absatz 1 entsprechen.
+<sup>2</sup> Bis zum Vorliegen des Unterhaltskonzeptes bedürfen Unterhaltsmassnahmen an Bächen der vorgängigen Bewilligung des Kantons. Die Bewilligung wird erteilt, wenn die Massnahmen den Grundsätzen von § 8 Abs. 1 entsprechen.
 
 ###### § 56 Naturgefahrenkarten
 
@@ -441,14 +457,17 @@ vom 19.04.2017 (Stand 01.01.2018)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 19.04.2017 | 01.01.2018 | Erstfassung | 17/2017 |
+| § 3 Abs. 4 | 24.01.2018 | 01.03.2019 | eingefügt | 13/2018 |
+| § 15 Abs. 2 | 24.01.2018 | 01.03.2019 | eingefügt | 13/2018 |
+| § 15 Abs. 3 | 24.01.2018 | 01.03.2019 | eingefügt | 13/2018 |
 
-[^1]: 721.8
+[^1]: RB 721.8
 [^2]: SR 814.20
 [^3]: SR 814.20
 [^4]: SR 746.1
 [^5]: SR 814.20
 [^6]: SR 814.201
-[^7]: 700
-[^8]: 530.1
-[^9]: 700
-[^10]: 170.1
+[^7]: RB 700
+[^8]: RB 530.1
+[^9]: RB 700
+[^10]: RB 170.1
