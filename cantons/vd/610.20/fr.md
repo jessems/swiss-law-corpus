@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.20"
 title: "LOI sur les participations de l'Etat et des communes à des personnes morales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9f1d4f9e-a923-4af4-9016-9e975bda638c/html"
+version: "2019-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/610.20?id=49753bea-763c-481e-9cb9-bd221e0f96d1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18993"
 format: "portal-html"
 ---
@@ -101,7 +101,7 @@ décrète
 
 ###### Art. 10 Durée et fin de la mission[^3]
 
-<sup>1</sup> Les représentants de l'Etat sont nommés pour la durée prévue par les dispositions applicables à la personne morale ou, à défaut, pour une durée de trois ans renouvelable. Ils sont relevés d'office de leur mission à la fin de l'année où ils atteignent septante ans, sauf s'ils sont membres du Conseil d'Etat. S'ils ont été désignés par le Conseil d'Etat à raison d'une fonction particulière, leur mission prend fin avec celle-ci.
+<sup>1</sup> Les représentants de l'Etat sont nommés pour la durée prévue par les dispositions applicables à la personne morale ou, à défaut, pour une durée de trois ans renouvelable, mais pour une durée maximale de 15 ans. S'ils ont été désignés par le Conseil d'Etat à raison d'une fonction particulière, leur mission prend fin avec celle-ci.
 
 <sup>2</sup> Le Conseil d'Etat peut relever ses représentants de leur mission en tout temps.
 
@@ -128,7 +128,7 @@ décrète
 
 ###### Art. 13 Liste des représentants et registre des lettres de missions ou d'avenants au cahier des charges[^5]
 
-<sup>1</sup> Le département en charge des finances tient à jour la liste des représentants de l'Etat au sein de la haute direction de personnes morales. Cette liste mentionne le département et le service concernés, elle est accessible au public.
+<sup>1</sup> Le département en charge des finances[^6] tient à jour la liste des représentants de l'Etat au sein de la haute direction de personnes morales. Cette liste mentionne le département et le service concernés, elle est accessible au public.
 
 <sup>2</sup> Sur la base des informations transmises par les départements, le département en charge des finances tient également à jour le registre des lettres de missions, respectivement des avenants aux cahiers des charges, de ces représentants.
 
@@ -164,13 +164,13 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat, respectivement les communes, donnent à leur représentant les instructions de vote pour l'assemblée générale. Le Conseil d'Etat peut déléguer cette compétence au chef de département concerné.
 
-<sup>2</sup> A l'issue de l'assemblée générale, le représentant fait rapport a l'autorité qui l'a désigné ainsi qu'au département en charge des finances.
+<sup>2</sup> A l'issue de l'assemblée générale, le représentant fait rapport a l'autorité qui l'a désigné ainsi qu'au département en charge des finances[^6].
 
 ###### Art. 17 Suivi financier de l'activité des personnes morales
 
 <sup>1</sup> Le Conseil d'Etat, respectivement les communes, suivent l'activité des personnes morales dont ils détiennent des participations.
 
-<sup>2</sup> Le département en charge des finances est chargé du suivi financier des participations de l'Etat aux personnes morales, ainsi que de l'évaluation des risques y relatifs. Le cas échéant, le département concerné et le département en charge des finances proposent au Conseil d'Etat les mesures correctives nécessaires. Le département chargé des finances peut édicter des directives relatives au suivi financier des participations.
+<sup>2</sup> Le département en charge des finances[^6] est chargé du suivi financier des participations de l'Etat aux personnes morales, ainsi que de l'évaluation des risques y relatifs. Le cas échéant, le département concerné et le département en charge des finances proposent au Conseil d'Etat les mesures correctives nécessaires. Le département chargé des finances peut édicter des directives relatives au suivi financier des participations.
 
 ###### Art. 18 Information au Grand Conseil
 
@@ -180,7 +180,7 @@ décrète
 
 ###### Art. 19 Exceptions
 
-<sup>1</sup> Sur demande motivée du département concerné ou d'une commune, le Conseil d'Etat, respectivement le département en charge de la surveillance des communes, peuvent autoriser des exceptions aux dispositions du présent chapitre.
+<sup>1</sup> Sur demande motivée du département concerné ou d'une commune, le Conseil d'Etat, respectivement le département en charge de la surveillance des communes[^6], peuvent autoriser des exceptions aux dispositions du présent chapitre.
 
 # Chapitre V Contrôle et révision
 
