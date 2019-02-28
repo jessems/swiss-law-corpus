@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20180301-de-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20190301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.117
 
 (VD-ÜPF)
-vom 15. November 2017 (Stand am 1. März 2018)
+vom 15. November 2017 (Stand am 1. März 2019)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf Artikel 31 Absatz 3 des Bundesgesetzes vom 18. März 20161
@@ -155,9 +155,8 @@ das Anschliessen von Testausrüstungen oder den Betrieb von Testauskünften und 
 1. die Konfiguration der Testauskünfte und Testschaltungen nach den
 Vorgaben des Diensts ÜPF und dessen Zugriff auf die angeschlossenen
 Testausrüstungen oder auf die mobilen Endgeräte,
-2. auf Verlangen des Dienstes ÜPF das Hosting der Testausrüstungen
-zusammen mit den zugehörigen Testauskünften und Testschaltungen
-bei der Anbieterin oder bei von dieser beauftragten Dritten,
+2. auf Verlangen des Dienstes ÜPF das Hosting der Testausrüstungen zusammen mit den zugehörigen Testauskünften und Testschaltungen bei
+der Anbieterin oder bei von dieser beauftragten Dritten,
 3. auf Verlangen des Dienstes ÜPF Internetzugänge.
 
 4 Die
@@ -294,15 +293,11 @@ Anbieterinnen von Fernmeldediensten, ausgenommen jene mit reduzierten
 wie folgt beantworten:
 a.
 
-Auskunftsgesuche gemäss den Artikeln 35–37 und 40–42 VÜPF sowie
-gemäss Artikel 27 in Verbindung mit den Artikeln 35, 40 und 42 VÜPF:
-innerhalb einer Stunde;
+Auskunftsgesuche gemäss den Artikeln 35–37 und 40–42 VÜPF sowie gemäss Artikel 27 in Verbindung mit den Artikeln 35, 40 und 42 VÜPF: innerhalb einer Stunde;
 
 b.
 
-Auskunftsgesuche gemäss den Artikeln 38, 39 und 43–48 VÜPF sowie
-gemäss Artikel 27 in Verbindung mit Artikel 43 VÜPF: innerhalb eines
-Arbeitstags.
+Auskunftsgesuche gemäss den Artikeln 38, 39 und 43–48 VÜPF sowie gemäss Artikel 27 in Verbindung mit Artikel 43 VÜPF: innerhalb eines Arbeitstags.
 
 3 Die Anbieterinnen von Fernmeldediensten mit reduzierten Überwachungspflichten,
 
@@ -602,15 +597,15 @@ Anhang 15
 (Art. 7 Abs. 3 Bst. a und 26)
 
 Technische Vorschriften für die Schnittstellen für
-die Durchführung der Fernmeldeüberwachung (Ausgabe 1)
+die Durchführung der Fernmeldeüberwachung (Ausgabe 1.1)
 
 5
 
 10
 
-Dieser Anhang wird in der AS nicht veröffentlicht. Er kann im Internet unter
-www.li.admin.ch kostenlos eingesehen oder beim Dienst ÜPF, Fellerstrasse 15,
-3003 Bern bezogen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 571). Er kann kostenlos im
+Internet unter www.li.admin.ch abgerufen oder beim Dienst ÜPF, Fellerstrasse 15,
+3003 Bern, bezogen werden.
 
 Durchführung der Überwachung des Post- und Fernmeldeverkehrs. V des EJPD
 
@@ -620,13 +615,13 @@ Anhang 26
 (Art. 20 Abs. 4 und 26)
 
 Technische Vorschriften für die Ausleitungsnetze für
-die Durchführung der Fernmeldeüberwachung (Ausgabe 1)
+die Durchführung der Fernmeldeüberwachung (Ausgabe 1.1)
 
 6
 
-Dieser Anhang wird in der AS nicht veröffentlicht. Er kann im Internet unter
-www.li.admin.ch kostenlos eingesehen oder beim Dienst ÜPF, Fellerstrasse 15,
-3003 Bern bezogen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 571). Er kann kostenlos im
+Internet unter www.li.admin.ch abgerufen oder beim Dienst ÜPF, Fellerstrasse 15,
+3003 Bern, bezogen werden.
 
 11
 

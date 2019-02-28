@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordonnance du DFJP du 15 novembre 2017 sur la mise en uvre de la surveillance de la correspondance par poste et télécommunication (OME-SCPT)"
 short: "OME-SCPT"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20180301-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-35-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFJP
 sur la mise en œuvre de la surveillance
 de la correspondance par poste et télécommunication
 (OME-SCPT)
-du 15 novembre 2017 (Etat le 1er mars 2018)
+du 15 novembre 2017 (Etat le 1er mars 2019)
 
 Le Département fédéral de justice et police (DFJP),
 vu l’art. 31, al. 3, de la loi fédérale du 18 mars 2016 sur la surveillance
@@ -32,8 +32,9 @@ Art. 1
 
 Champ d’application
 
-La présente ordonnance s’applique au Service de surveillance de la correspondance
-par poste et télécommunication (Service SCPT) et aux personnes obligées de collaborer selon l’art. 2 LSCPT.
+La présente ordonnance s’applique au Service Surveillance de la correspondance par
+poste et télécommunication (Service SCPT) et aux personnes obligées de collaborer
+selon l’art. 2 LSCPT.
 Art. 2
 
 Obligation d’informer du cadre légal
@@ -242,6 +243,11 @@ Recherche exacte et recherche flexible de nom
 
 caractères et les index de recherche sont préalablement normalisés selon les instructions qui suivent, avant que la recherche d’une correspondance exacte de la chaîne
 normalisée ne soit entreprise:
+
+4
+
+4
+
 a.
 
 tout caractère qui n’est ni une lettre, ni un chiffre est éliminé;
@@ -251,20 +257,11 @@ b.
 les lettres qui ne font pas partie des 26 lettres de l’alphabet latin (par ex.
 lettres comportant un signe diacritique) sont transcrites conformément à la
 colonne «translittération recommandée» de l’annexe 2 «Transcription des
-caractères spéciaux» de la directive du DFJP du 1er janvier 2012 sur la
-détermination et l’orthographe des noms de ressortissants étrangers4, et
+caractères spéciaux» de la directive du DFJP du 1er janvier 2012 sur la détermination et l’orthographe des noms de ressortissants étrangers4, et
 
 c.
 
 les minuscules sont transformées en majuscules.
-
-2 La recherche flexible selon l’art. 27, en relation avec les art. 35, 40, 42 et 43
-
-OSCPT, doit satisfaire à tous les critères suivants:
-
-4
-
-4
 
 La directive peut être téléchargée gratuitement à partir du site internet du Secrétariat
 d’État aux migrations: www.sem.admin.ch > Publications & services > Directives et circulaires > I. Domaine des étrangers > 3 Réglementation du séjour.
@@ -274,6 +271,9 @@ et télécommunication. O du DFJP
 
 780.117
 
+2 La recherche flexible selon l’art. 27, en relation avec les art. 35, 40, 42 et 43
+
+OSCPT, doit satisfaire à tous les critères suivants:
 a.
 
 elle est tolérante à l’erreur pour l’inversion, l’omission, l’ajout ou le remplacement de lettres ou de signes, par exemple les fautes d’orthographe;
@@ -343,16 +343,16 @@ c.
 
 les fournisseurs ou des tiers mandaté par eux exécutent le mandat;
 
+5
+
+780.117
 d.
+
+Mesures de surveillance
 
 ils confirment par voie électronique au Service SCPT l’exécution du mandat;
 ils indiquent le moment auquel la mesure a été activée ou désactivée ou le
 moment auquel les données ont été transmises.
-5
-
-780.117
-
-Mesures de surveillance
 
 2 Pour
 
@@ -411,10 +411,6 @@ tard dans un délai d’une heure suivant la réception des ordres, les mandats 
 2 Dans le cas de recherches d’urgence selon l’art. 67, let. a à c, OSCPT ou de sur-
 
 veillances en temps réel aux fins de la recherche de personnes condamnées selon
-l’art. 68, let. a ou b, OSCPT, les fournisseurs exécutent ou activent la surveillance
-dans les meilleurs délais, mais en règle générale au plus tard dans un délai d’une
-heure suivant la réception du mandat.
-
 6
 
 Mise en œuvre de la surveillance de la correspondance par poste
@@ -422,6 +418,9 @@ et télécommunication. O du DFJP
 
 780.117
 
+l’art. 68, let. a ou b, OSCPT, les fournisseurs exécutent ou activent la surveillance
+dans les meilleurs délais, mais en règle générale au plus tard dans un délai d’une
+heure suivant la réception du mandat.
 3 Dans le cas de recherches d’urgence selon l’art. 67, let. d, OSCPT ou de surveil-
 
 lances rétroactives aux fins de la recherche de personnes condamnées selon l’art. 68,
@@ -484,15 +483,15 @@ sont dispensés de cette obligation d’informer le Service SCPT.
 2 Les fournisseurs de services de télécommunication, à l’exception de ceux qui ont
 
 des obligations restreintes en matière de surveillance, et les fournisseurs de services
-de communication dérivés ayant des obligations étendues en matière de surveillance
-visés à l’art. 52 OSCPT informent le Service SCPT de leur disponibilité à surveiller
-les services qu’ils offrent et des modalités d’exécution, pour chacun de leurs services, des types de surveillance ayant fait l’objet d’une standardisation.
 7
 
 780.117
 
 Mesures de surveillance
 
+de communication dérivés ayant des obligations étendues en matière de surveillance
+visés à l’art. 52 OSCPT informent le Service SCPT de leur disponibilité à surveiller
+les services qu’ils offrent et des modalités d’exécution, pour chacun de leurs services, des types de surveillance ayant fait l’objet d’une standardisation.
 3 Le Service SCPT fixe, après avoir entendu les fournisseurs, les modalités concer-
 
 nant l’exécution du mandat et le réseau de transmission, et détermine pour chaque
@@ -633,12 +632,12 @@ Annexe 15
 
 Prescriptions techniques relatives aux interfaces pour la mise
 en œuvre de la surveillance de la correspondance par poste et
-télécommunications (1re version)
+télécommunications (version 1.1)
 
 5
 
-Cette annexe n’est pas publiée au RO. Elle peut être obtenue gratuitement sur le site
-www.li.admin.ch ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
+Cette annexe n’est pas publiée au RO (RO 2019 571). Elle peut être obtenue gratuitement
+sur le site www.li.admin.ch ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
 
 11
 
@@ -651,11 +650,11 @@ Annexe 26
 
 Prescriptions techniques relatives aux réseaux de transmission
 pour la mise en œuvre de la surveillance de la correspondance
-par poste et télécommunications (1re version)
+par poste et télécommunications (version 1.1)
 
 6
 
 12
 
-Cette annexe n’est pas publiée au RO. Elle peut être obtenue gratuitement sur le site
-www.li.admin.ch ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
+Cette annexe n’est pas publiée au RO (RO 2019 571). Elle peut être obtenue gratuitement
+sur le site www.li.admin.ch ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
