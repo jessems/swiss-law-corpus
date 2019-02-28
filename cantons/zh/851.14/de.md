@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.14"
 title: "Verordnung über die Gewährung von Nothilfe an Personen ohne Aufenthaltsrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/851.14-059.html"
+version: "2019-03-01"
+source: "https://zh.odat.ch/cc/851.14-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23522"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,6 +36,8 @@ Personen ohne Aufenthaltsrecht im Sinne von § 5 c des Sozialhilfegesetzes[^2] (
 - a. notwendig ist, um den geordneten Betrieb in den Unterkünften zu gewährleisten und unerwünschte Auswirkungen auf die Umgebung und die Nachbarschaft zu vermeiden oder
 - b. ihre besondere persönliche Situation verlangt.
 
+<sup>3</sup> In ausserordentlichen Situationen können den Personen besondere Leistungen für die Vorbereitung und Erleichterung der Rückkehr in ihre Heimat bereitgestellt werden.[^4]
+
 ###### § 3 Zuständigkeit und Abgeltung
 
 <sup>1</sup> Der Kanton entscheidet über die Gewährung von Nothilfe und richtet sie aus.
@@ -63,7 +65,7 @@ Personen ohne Aufenthaltsrecht im Sinne von § 5 c des Sozialhilfegesetzes[^2] (
 
 <sup>2</sup> Es kann die Wahl des Versicherers und des Leistungserbringers beschränken und die Person einem Versicherer zuteilen.
 
-<sup>3</sup> Es macht die Ansprüche auf Prämienübernahme gemäss § 18 des Einführungsgesetzes zum Krankenversicherungsgesetz[^4] geltend.
+<sup>3</sup> Es macht die Ansprüche auf Prämienübernahme gemäss § 18 des Einführungsgesetzes zum Krankenversicherungsgesetz[^5] geltend.
 
 <sup>4</sup> Es kann diese Aufgaben Dritten übertragen.
 
@@ -90,4 +92,5 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^1]: OS 62, 452; Begründung siehe ABl 2007, 2010.
 [^2]: LS 851.1.
 [^3]: SR 101.
-[^4]: LS 832.01.
+[^4]: Eingefügt durch RRB vom 22. August 2018 (OS 73, 443; ABl 2018-08-31). In Kraft seit 1. März 2019.
+[^5]: LS 832.01.
