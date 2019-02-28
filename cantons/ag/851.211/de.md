@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2018-04-08"
-source: "https://www.lexfind.ch/tolv/273/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 8. April 2018)
+Vom 28. August 2002 (Stand 1. März 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19 Abs. 1 und 5, 19b
@@ -24,8 +24,8 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 
-Mitwirkungs- und Meldepflicht sowie einzureichende Unterlagen (§ 2
-SPG)
+Mitwirkungs- und Meldepflicht sowie einzureichende Unterlagen
+(§ 2 SPG)
 1
 Die Mitwirkungs- und Meldepflicht umfasst sowohl die persönlichen als auch die
 wirtschaftlichen Verhältnisse.
@@ -134,10 +134,13 @@ Das Gesuch ist von der gesuchstellenden Person, bei nicht getrennt lebenden Ehep
 Besondere Umstände im Sinne von § 9 Abs. 2 SPG liegen insbesondere vor, wenn
 die materielle Hilfe beziehende Person keine genügende Gewähr für eine zweckkonforme Verwendung der erbrachten Leistungen bietet. Anstelle von Geldleistungen
 fallen insbesondere Direktzahlungen, Gutscheine oder Sachleistungen in Betracht.
+3bis
+Personen, die in verschiedenen Lebensbereichen Unterstützung bedürfen, können
+zur Umsetzung entsprechender Betreuungs- oder Integrationsmassnahmen einer
+Unterkunft zugewiesen werden. *
 4
 Erbringt die Gemeinde als Folge einer nicht zweckkonformen Verwendung der
 materiellen Hilfe Mehrleistungen, können diese unter Beachtung der Existenzsicherung im Sinne der §§ 3 Abs. 1 und 15 Abs. 2 dieser Verordnung mit künftigen Leistungen verrechnet werden.
-
 3
 
 851.211
@@ -166,7 +169,7 @@ bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu er
 § 10
 Bemessungsrichtlinien (§ 10 SPG)
 1
-Für die Bemessung der materiellen Hilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien vom April 2005 (4. Überarbeitete Ausgabe) für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien) mit
+Für die Bemessung der materiellen Hilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien vom April 2005 (4. überarbeitete Ausgabe) für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien) mit
 den bis zum 1. Januar 2017 ergangenen Änderungen, unter Vorbehalt der Absätze
 4–5 und soweit das SPG beziehungsweise dessen Ausführungserlasse keine weiteren
 Abweichungen enthalten, gemäss Anhang verbindlich. *
@@ -179,19 +182,19 @@ Abweichungen enthalten, gemäss Anhang verbindlich. *
 4
 Die Prämien der obligatorischen Krankenpflegeversicherung sind im Rahmen der
 materiellen Hilfe zu übernehmen.
+
+4
+
+851.211
 5
+
 Es gelten folgende Abweichungen von den SKOS-Richtlinien: *
 a)
 Die Finanzierung der Kosten von Urlaubs- oder Erholungsaufenthalten erfolgt
 in der Regel über Fonds und Stiftungen.
 b) * Die in den SKOS-Richtlinien vorgesehene automatische Teuerungsanpassung
 kommt nicht zur Anwendung.
-
-4
-
-851.211
 c)
-
 Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder krankheitsbedingt zwingend erforderlich ist, werden die Betriebskosten in Abzug gebracht. Liegen solche Gründe vor, entfällt der Abzug. Ein durch Dritte zur
 Verfügung gestelltes Motorfahrzeug gilt als Naturalleistung, die ohne Vorliegen der erwähnten zwingenden Gründe als eigene Mittel angerechnet wird.
 d) * …
@@ -225,14 +228,6 @@ Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt
 werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise
 angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen,
 angemessen Rechnung zu tragen.
-2
-Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
-a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
-b)
-ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
-c)
-auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
-anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 
 1)
 
@@ -241,6 +236,15 @@ SR 831.30
 5
 
 851.211
+2
+
+Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
+a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
+b)
+ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
+c)
+auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
+anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 § 13
 Entschädigung für die Haushaltsführung *
 1
@@ -272,6 +276,14 @@ vergüten. Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen
 verrechnet werden.
 3
 In begründeten Fällen kann vom Richtwert abgewichen werden.
+
+1)
+
+6
+
+SAR 837.211
+
+851.211
 § 15b * Wohnungsmietzins
 1
 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die
@@ -280,13 +292,6 @@ Grösse des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
 Die Richtlinien sind periodisch zu überprüfen.
 3
 In begründeten Fällen kann vom Richtwert abgewichen werden.
-1)
-
-6
-
-SAR 837.211
-
-851.211
 § 16
 Therapieeinrichtungen (§ 15 SPG); Kostengutspracheverfahren
 1
@@ -317,6 +322,10 @@ Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therap
 4
 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das
 Departement Gesundheit und Soziales.
+
+7
+
+851.211
 § 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den
 Zuständigkeiten gemäss § 17a SPG
 1
@@ -331,14 +340,12 @@ a)
 wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht haben,
 b)
 bei Personen, für welche die Unterbringung und Betreuung durch den Kanton
-aufgrund von in der Person liegenden Gründen zweckmässig ist.
-7
-
-851.211
+aufgrund von in der Person liegenden Gründen zweckmässig ist,
+c) * bei unbegleiteten minderjährigen vorläufig Aufgenommenen, sofern sie in
+geeigneten kantonalen Unterkünften untergebracht werden können.
 § 17b * Aufnahmepflicht
 1
-Die Aufnahmequote wird jeweils jährlich aufgrund der veröffentlichten Daten von
-Statistik Aargau festgelegt.
+Die Aufnahmequote wird jeweils jährlich aufgrund der von Statistik Aargau veröffentlichten Daten zur schweizerischen Wohnbevölkerung festgelegt. *
 2
 An die Aufnahmequote angerechnet werden auch Personen, die gestützt auf § 17a
 Abs. 1 in der betreffenden Gemeinde untergebracht sind.
@@ -353,12 +360,16 @@ Erfüllung ihrer Aufgaben erforderlichen Informationen erhalten. Dazu gehören i
 Mit der Zuweisung wird der Gemeinde eine Vorlaufzeit von mindestens 30 Tagen
 eingeräumt.
 3
-Die Zuweisungen erfolgen grundsätzlich mit Wirkung für ein Quartal. Bei Vorliegen wichtiger Gründe, insbesondere hohem Zuweisungsbedarf, können Zuweisungen auch innerhalb eines Quartals erfolgen.
+Die Zuweisungen erfolgen grundsätzlich mit Wirkung für sechs Monate. Bei Vorliegen wichtiger Gründe, insbesondere hohem Zuweisungsbedarf, können Zuweisungen auch in kürzeren Abständen erfolgen. *
 4
 In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
 § 17d * Kostenpauschale für Ersatzvornahmen
 1
-Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 110.– pro Person und Tag.
+Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 90.– pro Person und Tag. *
+
+8
+
+851.211
 § 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1
 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
@@ -374,12 +385,7 @@ hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet.
 4
 Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
-
-8
-
-851.211
 5
-
 Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
 1998 1) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt werden.
 6
@@ -403,6 +409,16 @@ für den Besuch von Beschäftigungsprogrammen,
 für die vom Kanton angebotenen Deutschkurse,
 3.
 zur Arbeitssuche und bei Erwerbstätigkeit für den Arbeitsweg.
+
+1)
+2)
+
+SR 142.31
+SR 832.10
+
+9
+
+851.211
 c) * eine Pauschale für allgemeine Erwerbsunkosten beziehungsweise eine Motivationsentschädigung:
 1. * Die Pauschale für allgemeine Erwerbsunkosten wird nach Massgabe
 des Arbeitspensums gewährt. Sie beträgt bei einer Vollzeitbeschäftigung Fr. 300.– pro Monat.
@@ -417,18 +433,7 @@ d) * einen Einkommensfreibetrag und eine Integrationszulage für vorläufig aufg
 20c.
 3
 Für weitere situationsbedingte Leistungen ist beim Kantonalen Sozialdienst vorgängig ein schriftliches Gesuch um Kostengutsprache einzureichen.
-
-1)
-2)
-
-SR 142.31
-SR 832.10
-
-9
-
-851.211
 4
-
 Der Kanton trägt die Kosten für
 a)
 vom zuständigen Organ beschlossene Heimunterbringungen, soweit sie nicht
@@ -445,6 +450,15 @@ b)
 die Restkosten der stationären Pflege gemäss den Bestimmungen der Pflegegesetzgebung,
 c)
 die Kosten der Mütter- und Väterberatung gemäss der zwischen dem Kantonalen Sozialdienst und der jeweiligen Trägerschaft der Mütter- und Väterberatungsstelle abgeschlossenen Vereinbarung.
+
+1)
+
+10
+
+SAR 428.511
+
+851.211
+
 § 17g * Entschädigung der Gemeinden
 1
 Für die von ihnen betreuten Personen erhalten die Gemeinden folgende Abgeltung
@@ -469,15 +483,6 @@ Hausordnungen und ordnet Sanktionen gemäss § 17i an.
 Er kann mittels Leistungsvereinbarung Dritte damit beauftragen.
 3
 Werden Dritte mit der Durchführung von Personen- und Effektenkontrollen beauftragt, müssen diese die Vorschriften über private Sicherheitsdienstleistungen erfüllen.
-
-1)
-
-10
-
-SAR 428.511
-
-851.211
-
 § 17i * Sanktionen
 1
 Sanktionen bei Widerhandlungen gegen die Hausordnung oder Anordnungen im
@@ -493,10 +498,16 @@ Tagesauszahlung der Unterstützung.
 § 18b * …
 § 18c * …
 § 19
-Zahlungen
 1
 …*
+
+Zahlungen
+
+11
+
+851.211
 2
+
 Für den Zahlungsverkehr gelten die Bundesvorschriften; die zuständige kantonale
 Stelle ist der Kantonale Sozialdienst.
 § 19a * Ausreisepflichtige Personen; Nothilfe
@@ -517,12 +528,7 @@ Daktyloskopie. Hievon kann nur abgesehen werden, wenn eine Person nicht handlung
 § 19c * Verfahren
 1
 Das Nothilfegesuch ist schriftlich beim Kantonalen Sozialdienst einzureichen. *
-
-11
-
-851.211
 2
-
 Wird das Gesuch bei einer unzuständigen kantonalen oder kommunalen Stelle
 eingereicht, so verweist diese die gesuchstellende Person an den Kantonalen Sozialdienst. Für nicht durch den Kantonalen Sozialdienst ausgerichtete Nothilfe leistet
 der Kanton keine Abgeltung.
@@ -538,7 +544,15 @@ Er trägt dabei den besonderen Bedürfnissen von Minderjährigen, die sich ohne
 gleichzeitige Anwesenheit einer Inhaberin oder eines Inhabers der elterlichen Sorge
 im Kanton aufhalten, angemessen Rechnung. Von diesem Grundsatz kann abgewichen werden, wenn von der Billigung des Aufenthalts in der Schweiz durch die Inhaberin oder den Inhaber der elterlichen Sorge ausgegangen werden kann oder wenn
 berechtigte Zweifel an der Altersangabe bestehen.
+1)
+
+12
+
+SR 142.31
+
+851.211
 3
+
 Der Kantonale Sozialdienst sorgt insbesondere für die Gewährung der medizinischen Notversorgung und veranlasst die Zuweisung in die geeignete medizinische
 Einrichtung. Er prüft den Abschluss einer Krankenversicherung.
 § 19e * Zusammenarbeit, Datenerhebung
@@ -560,16 +574,7 @@ Voraussetzungen, Umfang und Ausnahmen
 1
 Bessere wirtschaftliche Verhältnisse liegen vor, wenn Vermögen vorhanden ist,
 Vermögen gebildet wird oder Vermögen gebildet werden könnte.
-
-1)
-
-12
-
-SR 142.31
-
-851.211
 2
-
 Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens
 Fr. 15'000.– für eine Unterstützungseinheit gemäss § 32 Abs. 3 ist zu gewähren. Bei
 Leistungen aus Genugtuung und Integritätsentschädigungen ist eine Rückerstattung
@@ -583,6 +588,9 @@ Steuern, Unterhaltsverpflichtungen und Darlehenstilgung. *
 Die an Minderjährige und Volljährige in Ausbildung bis zum vollendeten
 20. Altersjahr ausgerichteten Leistungen unterliegen nicht der Rückerstattungspflicht. *
 
+13
+
+851.211
 4. Massnahmen der sozialen Prävention
 4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
 § 20a * Einkommensfreibetrag
@@ -604,10 +612,6 @@ an Arbeits- und Beschäftigungsprogrammen, regelmässige Einsätze in der Freiwi
 3
 Die Integrationszulage wird nach Massgabe des Arbeitspensums gewährt. Bei
 einer Vollzeitbeschäftigung beträgt sie Fr. 200.– pro Monat.
-
-13
-
-851.211
 § 20c * Obergrenze der kumulierten Integrationszulagen und Einkommensfreibeträge
 1
 Die Obergrenze der kumulierten Integrationszulagen und der Einkommensfreibeträge beträgt Fr. 550.– pro Unterstützungseinheit. Sind Personen gemäss § 20a
@@ -621,7 +625,11 @@ Abs. 3 Teil der Unterstützungseinheit, beträgt die Obergrenze Fr. 650.– pro 
 Anspruchsberechtigung; Einkünfte und Grenzbeträge (§ 27 SPG)
 1
 Für die Berechnung der voraussichtlichen Halbjahreseinkünfte gilt § 11 sinngemäss.
+14
+
+851.211
 2
+
 Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gelten die jeweils gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs der Ansatz des Ergänzungsleistungsgesetzes für den Lebensbedarf ab dem
 dritten Kind. *
 3
@@ -639,11 +647,6 @@ c)
 Angaben zu den familiären und persönlichen Verhältnissen der Anspruchsberechtigten;
 d)
 Angaben über die Betreuungssituation des Kindes.
-
-14
-
-851.211
-
 § 24
 Härtefall (§ 28 SPG)
 1
@@ -670,6 +673,9 @@ Information (§ 29 SPG)
 1
 Der Kantonale Sozialdienst stellt den Gemeinden das für die generelle und individuelle Information zweckdienliche Informationsmaterial zur Verfügung.
 
+15
+
+851.211
 4.3. Inkassohilfe
 § 26
 Kostenbeteiligung und Gebühr (§ 31 SPG)
@@ -685,9 +691,6 @@ geringfügig, kann die Gebühr angemessen reduziert werden. *
 3
 Die Kosten des betreibungsrechtlichen Verfahrens sind von der unterhaltsbeitragsberechtigten Person zu tragen.
 
-15
-
-851.211
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
 Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) *
@@ -709,7 +712,12 @@ deren Obhut steht
 für jedes unterhaltsberechtigte Kind, Fr. 10'465.– für jedes Kind des
 Eheteils beziehungsweise der Partnerin oder des Partners, wenn es unter
 dessen oder deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
+
+16
+
+851.211
 c)
+
 Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
 1. * Reinvermögen: Fr. 50'747.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind
 2. * Voraussichtliche Jahreseinkünfte: Fr. 31'397.– zuzüglich Fr. 10'465.–
@@ -720,12 +728,7 @@ Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Eltern
 2. * Voraussichtliche Jahreseinkünfte: Fr. 15'699.–
 2
 …*
-
-16
-
-851.211
 3
-
 Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der Konsumentenpreise des Bundesamtes für Statistik von 101,8 Punkten (Stand September 2015;
 Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per 1. Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der Konsumentenpreise
 des laufenden Jahres, wenn diese mindestens 1 % beträgt. Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge
@@ -745,13 +748,6 @@ zum Betrag, der zur Deckung des Kostgeldes einschliesslich der erforderlichen Ne
 Auf volljährige Kinder bis zum vollendeten 20. Altersjahr, die im Haushalt des
 nicht unterhaltsbeitragspflichtigen Elternteiles leben, finden Absatz 1 lit. a, b oder c
 Anwendung. *
-§ 28
-Höhe der Bevorschussung (§ 35 SPG)
-1
-Übersteigen die Jahreseinkünfte zuzüglich die aus einem Rechtstitel zu bevorschussenden Unterhaltsbeiträge den gemäss § 27 Abs. 1 dieser Verordnung massgebenden Grenzbetrag, so entspricht die Bevorschussung der Differenz zwischen dem
-Grenzbetrag und den Jahreseinkünften.
-2
-Im Übrigen gelten für die Teilbevorschussung die §§ 32–38 SPG sinngemäss.
 
 1)
 
@@ -762,7 +758,13 @@ lfe/AlimenteundInkassohilfe.jsp einsehbar.
 17
 
 851.211
-
+§ 28
+Höhe der Bevorschussung (§ 35 SPG)
+1
+Übersteigen die Jahreseinkünfte zuzüglich die aus einem Rechtstitel zu bevorschussenden Unterhaltsbeiträge den gemäss § 27 Abs. 1 dieser Verordnung massgebenden Grenzbetrag, so entspricht die Bevorschussung der Differenz zwischen dem
+Grenzbetrag und den Jahreseinkünften.
+2
+Im Übrigen gelten für die Teilbevorschussung die §§ 32–38 SPG sinngemäss.
 § 29
 Verfahren (§ 36 SPG)
 1
@@ -802,18 +804,18 @@ Beschäftigungsprogramme (§ 41 SPG)
 Die Finanzierung der Teilnahme an einem Beschäftigungsprogramm setzt voraus,
 dass es die Lebensqualität durch eine geordnete Tagesstruktur verbessert und ein
 erwünschtes soziales Verhalten unterstützt. Soweit möglich ist eine erneute berufliche Eingliederung anzustreben.
-2
-Von der Rückerstattungspflicht sind nebst den Programmkosten auch die Sozialversicherungsbeiträge und die während der Programmdauer als Lohn ausgerichtete
-Sozialhilfe ausgenommen.
-§ 30a * Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
-1
-Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in begründeten Ausnahmefällen für längstens zwölf Monate.
 
 18
 
 851.211
 2
 
+Von der Rückerstattungspflicht sind nebst den Programmkosten auch die Sozialversicherungsbeiträge und die während der Programmdauer als Lohn ausgerichtete
+Sozialhilfe ausgenommen.
+§ 30a * Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
+1
+Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in begründeten Ausnahmefällen für längstens zwölf Monate.
+2
 Die Einarbeitungszuschüsse betragen für den 1. und 2. Monat maximal 60 %, für
 den 3. und 4. Monat maximal 40 % und ab dem 5. Monat maximal 20 % des Bruttolohns.
 3
@@ -848,7 +850,6 @@ Der Kantonale Sozialdienst übernimmt diese Tätigkeiten nach Massgabe seiner
 Ressourcen. Er kann über den Zeitpunkt der Übernahme bestimmen.
 3
 Der Kantonale Sozialdienst schliesst mit der Gemeinde, welche einen entsprechenden Auftrag erteilt, eine Leistungsvereinbarung gegen kostendeckende Entschädigung ab.
-
 19
 
 851.211
@@ -1077,11 +1078,11 @@ PFIRTER
 
 24
 
-AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S.
-51, 73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
+AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996
+S. 51, 73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
 AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002 S.
-70 (SAR 301.151)
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
+S. 70 (SAR 301.151)
 
 851.211
 
@@ -1791,6 +1792,11 @@ Beschluss
 08.11.2017
 08.11.2017
 08.11.2017
+16.01.2019
+16.01.2019
+16.01.2019
+16.01.2019
+16.01.2019
 
 Inkrafttreten
 31.12.2017
@@ -1827,6 +1833,11 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2019
+01.03.2019
+01.03.2019
+01.03.2019
+01.03.2019
 
 Element
 § 32 Abs. 1
@@ -1863,6 +1874,11 @@ Element
 § 17f Abs. 2, lit. c), 3.
 § 17f Abs. 2, lit. c), 4.
 § 17f Abs. 2, lit. d)
+§ 8 Abs. 3bis
+§ 17a Abs. 2, lit. c)
+§ 17b Abs. 1
+§ 17c Abs. 3
+§ 17d Abs. 1
 
 Änderung
 geändert
@@ -1899,6 +1915,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2017/9-8
@@ -1935,6 +1956,11 @@ AGS 2017/9-26
 AGS 2017/9-26
 AGS 2017/9-26
 AGS 2017/9-26
+AGS 2019/1-05
+AGS 2019/1-06
+AGS 2019/1-06
+AGS 2019/1-06
+AGS 2019/1-06
 
 27
 
@@ -1950,6 +1976,7 @@ Ingress
 §7
 § 7 Abs. 1
 § 7 Abs. 2
+§ 8 Abs. 3bis
 § 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
@@ -1980,9 +2007,13 @@ Ingress
 § 15b
 § 17
 § 17a
+§ 17a Abs. 2, lit. c)
 § 17b
+§ 17b Abs. 1
 § 17c
+§ 17c Abs. 3
 § 17d
+§ 17d Abs. 1
 § 17e
 § 17e Abs. 1, lit. a)
 § 17e Abs. 1, lit. b)
@@ -1999,11 +2030,6 @@ Ingress
 § 18
 § 18 Abs. 1, lit. b)
 § 18 Abs. 2
-§ 18 Abs. 2bis
-§ 18 Abs. 5
-§ 18a
-§ 18a
-§ 18b
 
 28
 
@@ -2016,6 +2042,7 @@ Beschluss
 18.10.2017
 18.10.2017
 18.10.2017
+16.01.2019
 13.10.2004
 19.10.2016
 19.10.2016
@@ -2046,9 +2073,13 @@ Beschluss
 18.10.2017
 10.08.2005
 04.11.2015
+16.01.2019
 04.11.2015
+16.01.2019
 04.11.2015
+16.01.2019
 04.11.2015
+16.01.2019
 04.11.2015
 08.11.2017
 08.11.2017
@@ -2064,11 +2095,6 @@ Beschluss
 04.11.2015
 04.11.2015
 07.05.2008
-07.05.2008
-07.05.2008
-07.05.2008
-07.05.2008
-04.11.2015
 07.05.2008
 
 Inkrafttreten
@@ -2080,6 +2106,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2019
 01.01.2005
 01.01.2017
 01.01.2017
@@ -2110,9 +2137,13 @@ Inkrafttreten
 01.01.2018
 01.09.2005
 01.01.2016
+01.03.2019
 01.01.2016
+01.03.2019
 01.01.2016
+01.03.2019
 01.01.2016
+01.03.2019
 01.01.2016
 01.01.2018
 01.01.2018
@@ -2128,11 +2159,6 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.01.2016
 01.07.2008
 
 Änderung
@@ -2144,6 +2170,7 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2176,7 +2203,11 @@ totalrevidiert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2193,11 +2224,6 @@ eingefügt
 aufgehoben
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
 
 AGS Fundstelle
 AGS 2008 S. 137
@@ -2208,6 +2234,7 @@ AGS 2017/9-8
 AGS 2017/9-19
 AGS 2017/9-19
 AGS 2017/9-19
+AGS 2019/1-05
 AGS 2004 S. 287
 AGS 2016/7-25
 AGS 2016/7-25
@@ -2238,9 +2265,13 @@ AGS 2017/9-19
 AGS 2017/9-19
 AGS 2005 S. 447
 AGS 2015/6-23
+AGS 2019/1-06
 AGS 2015/6-23
+AGS 2019/1-06
 AGS 2015/6-23
+AGS 2019/1-06
 AGS 2015/6-23
+AGS 2019/1-06
 AGS 2015/6-23
 AGS 2017/9-26
 AGS 2017/9-26
@@ -2256,15 +2287,15 @@ AGS 2015/6-23
 AGS 2015/6-23
 AGS 2015/6-23
 AGS 2008 S. 137
-AGS 2008 S. 137
-AGS 2008 S. 137
-AGS 2008 S. 137
-AGS 2008 S. 137
-AGS 2015/6-23
 AGS 2008 S. 137
 
 851.211
 Element
+§ 18 Abs. 2bis
+§ 18 Abs. 5
+§ 18a
+§ 18a
+§ 18b
 § 18b
 § 18c
 § 18c
@@ -2327,13 +2358,13 @@ Element
 § 30a Abs. 7
 § 31a
 § 31a Abs. 1, lit. c)
-§ 32
-§ 32 Abs. 1
-§ 32 Abs. 1
-§ 32 Abs. 2
-§ 32 Abs. 3
 
 Beschluss
+07.05.2008
+07.05.2008
+07.05.2008
+04.11.2015
+07.05.2008
 04.11.2015
 07.05.2008
 04.11.2015
@@ -2396,13 +2427,13 @@ Beschluss
 18.10.2017
 25.05.2011
 16.11.2011
-21.06.2017
-30.05.2012
-21.06.2017
-21.06.2017
-21.06.2017
 
 Inkrafttreten
+01.07.2008
+01.07.2008
+01.07.2008
+01.01.2016
+01.07.2008
 01.01.2016
 01.07.2008
 01.01.2016
@@ -2465,13 +2496,13 @@ Inkrafttreten
 01.01.2018
 01.07.2011
 01.01.2012
-31.12.2017
-01.01.2013
-31.12.2017
-31.12.2017
-31.12.2017
 
 Änderung
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
@@ -2533,14 +2564,14 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2008 S. 137
+AGS 2008 S. 137
+AGS 2008 S. 137
+AGS 2015/6-23
+AGS 2008 S. 137
 AGS 2015/6-23
 AGS 2008 S. 137
 AGS 2015/6-23
@@ -2603,16 +2634,16 @@ AGS 2017/9-19
 AGS 2017/9-19
 AGS 2011/3-36
 AGS 2011/6-28
-AGS 2017/9-8
-AGS 2012/6-7
-AGS 2017/9-8
-AGS 2017/9-8
-AGS 2017/9-8
 
 29
 
 851.211
 Element
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
 § 33
 § 33 Abs. 1
 § 33 Abs. 2
@@ -2651,6 +2682,11 @@ Anhang 1
 
 Beschluss
 21.06.2017
+30.05.2012
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
 21.06.2017
 21.06.2017
 21.06.2017
@@ -2685,6 +2721,11 @@ Beschluss
 23.11.2016
 
 Inkrafttreten
+31.12.2017
+01.01.2013
+31.12.2017
+31.12.2017
+31.12.2017
 31.12.2017
 31.12.2017
 31.12.2017
@@ -2724,6 +2765,11 @@ Titel geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -2756,6 +2802,11 @@ Name und Inhalt
 geändert
 
 AGS Fundstelle
+AGS 2017/9-8
+AGS 2012/6-7
+AGS 2017/9-8
+AGS 2017/9-8
+AGS 2017/9-8
 AGS 2017/9-8
 AGS 2017/9-8
 AGS 2017/9-8
