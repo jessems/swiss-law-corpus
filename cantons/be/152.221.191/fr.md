@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/126694/fr"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/126696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics, des
 transports et de l'énergie (Ordonnance d'organisation TTE, OO TTE)
-du 18.10.1995 (état au 01.03.2017)
+du 18.10.1995 (état au 01.03.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 33 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -54,8 +54,8 @@ aménagement des eaux,
 construction des routes,
 énergie,
 transports publics,
-régale des mines,
-législation relative aux marchés publics.
+régale des mines.
+…
 
 RSB 152.01
 * Tableaux des modifications à la fin du document
@@ -713,6 +713,8 @@ Décision
 18.01.2017
 18.01.2017
 18.01.2017
+23.01.2019
+23.01.2019
 
 152.221.191
 Entrée en vigueur
@@ -731,6 +733,8 @@ Entrée en vigueur
 01.03.2017
 01.03.2017
 01.03.2017
+01.03.2019
+01.03.2019
 
 Elément
 
@@ -753,6 +757,8 @@ Art. 12 al. 1, h
 Art. 12 al. 1, i
 Art. 14 al. 1, a
 Art. 15 al. 2
+Art. 1 al. 1, l
+Art. 1 al. 1, m
 
 abrogé
 Contenu modifié
@@ -769,6 +775,8 @@ modifié
 introduit
 modifié
 introduit
+modifié
+abrogé
 
 14-100
 14-100
@@ -785,6 +793,8 @@ introduit
 17-004
 17-004
 17-004
+19-004
+19-004
 
 152.221.191
 
@@ -798,6 +808,8 @@ Décision
 Texte législatif
 Art. 1 al. 1, a
 Art. 1 al. 1, l
+Art. 1 al. 1, l
+Art. 1 al. 1, m
 Art. 1 al. 1, m
 Art. 2
 Art. 2 al. 1, b
@@ -834,13 +846,13 @@ Art. 10 al. 1, n
 Art. 11
 Art. 12
 Art. 12 al. 1, e
-Art. 12 al. 1, g
-Art. 12 al. 1, h
 
 18.10.1995
 29.10.2014
 17.12.2003
+23.01.2019
 05.11.2014
+23.01.2019
 02.07.1997
 26.10.2005
 26.01.2005
@@ -876,14 +888,14 @@ Art. 12 al. 1, h
 29.10.2008
 29.10.2008
 29.10.2014
-29.10.2014
-29.10.2014
 
 Entrée en vigueur
 01.01.1996
 01.01.2015
 01.03.2004
+01.03.2019
 01.01.2015
+01.03.2019
 01.01.1998
 01.01.2006
 01.04.2005
@@ -919,8 +931,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2015
-01.01.2015
-01.01.2015
 
 Modification
 
@@ -929,7 +939,9 @@ Référence ROB
 première version
 modifié
 introduit
+modifié
 introduit
+abrogé
 modifié
 modifié
 modifié
@@ -943,6 +955,7 @@ introduit
 abrogé
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -950,7 +963,6 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
 introduit
 modifié
 modifié
@@ -965,13 +977,13 @@ introduit
 abrogé
 modifié
 modifié
-modifié
-introduit
 
 95-96
 14-100
 04-4
+19-004
 14-109
+19-004
 97-54
 05-129
 05-11
@@ -1007,8 +1019,6 @@ introduit
 08-125
 08-124
 14-100
-14-100
-14-100
 
 13
 
@@ -1018,6 +1028,8 @@ Elément
 
 Décision
 
+Art. 12 al. 1, g
+Art. 12 al. 1, h
 Art. 12 al. 1, h
 Art. 12 al. 1, i
 Art. 13
@@ -1034,6 +1046,8 @@ Art. 16 al. 1, b
 Art. 16 al. 1, c
 Annexe 1
 
+29.10.2014
+29.10.2014
 18.01.2017
 18.01.2017
 29.10.2014
@@ -1051,6 +1065,8 @@ Annexe 1
 29.10.2014
 
 Entrée en vigueur
+01.01.2015
+01.01.2015
 01.03.2017
 01.03.2017
 01.01.2015
@@ -1074,6 +1090,8 @@ Référence ROB
 modifié
 introduit
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1087,6 +1105,8 @@ modifié
 modifié
 Contenu modifié
 
+14-100
+14-100
 17-004
 17-004
 14-100
