@@ -3,20 +3,19 @@ jurisdiction: "BL"
 number: "640.43"
 title: "Verordnung über die Privatschulen und die private Schulung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/17983/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/237748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4196"
 format: "pdf"
 ---
 
-640.43
-
 1
+
+640.43
 
 Verordnung
 über die Privatschulen und die private Schulung
-Vom 26. Juni 2018 (Stand 1. August 2018)
-
+Vom 26. Juni 2018 (Stand 1. März 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -31,7 +30,7 @@ Abweichende und ergänzende Regelungen in anderen Erlassen bleiben vorbehalten.
 § 2
 Private Schulung
 1
-Als «private Schulung» gilt die Beschulung der eigenen Kinder durch die Er ziehungsberechtigten oder eine von ihnen mit der Beschulung beauftragte
+Als «private Schulung» gilt die Beschulung der eigenen Kinder durch die Erziehungsberechtigten oder eine von ihnen mit der Beschulung beauftragte
 Drittperson in einer Gruppe von bis zu 8 Schülerinnen und Schülern.
 
 2 Voraussetzungen der Bewilligung
@@ -42,7 +41,7 @@ Die Bewilligung setzt die Einreichung eines Gesuchs an die Bildungs-, Kulturund 
 2
 Das Gesuch muss folgende Angaben enthalten:
 a.
-das Leitbild der Schule, das aufzeigt, wie das Bildungsziel erreicht werden soll und von welchen zentralen Werten, sich die Schule bzw. die Er ziehungsberechtigten leiten lassen;
+das Leitbild der Schule, das aufzeigt, wie das Bildungsziel erreicht werden soll und von welchen zentralen Werten, sich die Schule bzw. die Erziehungsberechtigten leiten lassen;
 
 1) GS 34.0637, SGS 640
 
@@ -56,15 +55,14 @@ GS 2018.049
 
 b.
 
-das organisatorische Konzept, das aufzeigt, wie die Schule organisiert
-ist, insbesondere wie der Schulbetrieb und die Zusammenarbeit mit allen
-Beteiligten funktioniert (z.B. Raum, Sicherheitskonzept, Personal, Umgang mit Absenzen, Schularzt, Kommunikation intern und extern);
+das organisatorische Konzept, das aufzeigt, wie die Schule organisiert ist,
+insbesondere wie der Schulbetrieb und die Zusammenarbeit mit allen Beteiligten funktioniert (z.B. Raum, Sicherheitskonzept, Personal, Umgang
+mit Absenzen, Schularzt, Kommunikation intern und extern);
 das pädagogische Konzept, das aufzeigt, wie und in welcher Form die
 Schule die Schülerinnen und Schüler ausbildet (z.B. pädagogisches Vorgehen, Stundentafel, Schulfächer, Anzahl Lektionen, Unterrichtszeiten);
 Angaben zur Qualitätssicherung und -entwicklung.
 
 c.
-
 d.
 
 § 4
@@ -93,7 +91,8 @@ Verbindungen der Trägerschaft zu ideellen Vereinigungen.
 2
 Änderungen müssen dem Amt für Volksschulen gemeldet werden.
 3
-Von den Personen gemäss Abs. 1 Bst. c sind zusätzlich Sonderprivatauszüge gemäss Art. 371a des Schweizerischen Strafgesetzbuchs vom 21. Dezember19371) vorzulegen.
+Von den Personen gemäss Abs. 1 Bst. c sind zusätzlich Sonderprivatauszüge
+gemäss Art. 371a des Schweizerischen Strafgesetzbuchs vom 21. Dezember19372) vorzulegen.
 4
 Es ist ein Businessplan mit Finanzierungsnachweis vorzulegen.
 § 6
@@ -103,7 +102,7 @@ Die Schule verpflichtet sich, zur Mehrheit Lehrpersonen anzustellen, die über
 eine fachliche und pädagogische Ausbildung für die entsprechende Schulstufe
 und ein von der Eidgenössischen Erziehungsdirektorenkonferenz anerkanntes
 und gleichwertiges Diplom verfügen.
-1) SR 311.0
+2) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -112,15 +111,16 @@ GS 2018.049
 640.43
 
 3
-2
 
 Die Schule verpflichtet sich weiter, von allen Personen, die regelmässig in
 Kontakt mit Schülerinnen und Schülern kommen, bei ihrer Anstellung einen
-Sonderprivatauszug gemäss Art. 371a Strafgesetzbuch1) einzuholen.
+Sonderprivatauszug gemäss Art. 371a Strafgesetzbuch3) einzuholen.
 3
 Bei der privaten Schulung müssen die Erziehungsberechtigten selber oder
 die von ihnen angestellten Lehrpersonen über die Ausbildung gemäss Abs. 1
 verfügen. Abs. 2 gilt sinngemäss.
+2
+
 § 7
 Räumlichkeiten
 1
@@ -138,25 +138,28 @@ Schulfächer, Stundentafel, Umfang der Unterrichtszeit, Lernstandorientierung
 usw.
 2
 Sie gewährleisten einen Volksschulabschluss gemäss § 7a Bildungsgesetz
-vom 6. Juni 20022) und die Anschlussfähigkeit an eine weiterführende Ausbildung.
+vom 6. Juni 20024) und die Anschlussfähigkeit an eine weiterführende Ausbildung.
 3
 Umfasst das Angebot einer Privatschule nur einen Teil der Volksschule,
 gewährleistet sie die Anschlussfähigkeit an die öffentliche Schule bei einer ordentlichen Beendigung der Privatschule.
 § 10
 Teilnahme an Checks
 1
-Die Privatschulen verpflichten sich zur Teilnahme am Check im 3. Sekundarschuljahr (S3) gemäss § 8 der Verordnung vom 11. Juni 2013 über die schulische Laufbahn3).
+Die Privatschulen verpflichten sich zur Teilnahme am Check in der 3. Klasse
+Sekundarschule (S3) gemäss § 8 der Verordnung vom 11. Juni 2013 über die
+schulische Laufbahn5). *
 2
 Privatschulen, die kein Angebot auf der Sekundarstufe I haben, verpflichten
-sich zur Teilnahme am Check im 6. Primarschuljahr (P6) gemäss § 8 Laufbahnverordnung 4).
+sich zur Teilnahme am Check in der 5. Klasse Primarschule (P5) gemäss § 8
+Laufbahnverordnung 6). *
 3
 Die Teilnahme an den Checks nach den Abs. 1 und 2 ist kostenlos. Die Teilnahme an den übrigen Checks ist freiwillig und kostenpflichtig.
 4
 Die Bestimmungen für die öffentlichen Schulen gelten sinngemäss.
-1)
-2)
 3)
 4)
+5)
+6)
 
 SR 311.0
 GS 34.0637, SGS 640
@@ -195,8 +198,8 @@ Antragstellung
 1
 Für die Bewilligung ist das Amt für Volksschulen zuständig.
 2
-Der Antrag ist dem Amt für Volksschulen bis spätestens Ende Oktober für
-das darauffolgende Schuljahr einzureichen.
+Der Antrag ist dem Amt für Volksschulen bis spätestens Ende Oktober für das
+darauffolgende Schuljahr einzureichen.
 § 14
 Erteilung der Bewilligung
 1
@@ -226,10 +229,9 @@ GS 2018.049
 
 640.43
 
-3
-
 Dies gilt auch, wenn eine Privatschule oder die Erziehungsberechtigten im
 Fall der privaten Schulung ihren Melde- und Mitwirkungspflichten nicht nachkommen.
+3
 
 4 Aufsicht
 § 16
@@ -246,7 +248,7 @@ Die Schulen sind verpflichtet, Einsicht in die notwendigen Unterlagen zu
 gewähren. Sie haben dem Amt für Volksschulen jederzeit Auskunft zu erteilen
 und Zutritt zu den Räumlichkeiten zu gewähren.
 3
-Das Amt für Volksschulen kann eine externe Evaluation der Privatschule an ordnen.
+Das Amt für Volksschulen kann eine externe Evaluation der Privatschule anordnen.
 § 18
 Aufsicht über private Schulung
 1
@@ -282,13 +284,12 @@ GS 2018.049
 Im Zeitpunkt des Inkrafttretens dieser Verordnung befristete Bewilligungen
 behalten ihre Gültigkeit bis zum zeitlichen Ablauf der Bewilligung.
 2
-Auf Antrag einer Privatschule kann eine befristete Bewilligung vorzeitig in
-eine unbefristete Bewilligung umgewandelt werden.
+Auf Antrag einer Privatschule kann eine befristete Bewilligung vorzeitig in eine unbefristete Bewilligung umgewandelt werden.
 3
 Im Zeitpunkt des Inkrafttretens dieser Verordnung bestehende unbefristete
 Bewilligungen sind innert nützlicher Frist nach den Bestimmungen dieser Verordnung zu überprüfen.
 4
-Die Teilnahme an den Checks S3 und P6 ist im Schuljahr 2018/19 noch freiwillig.
+Die Teilnahme an den Checks S3 und P5 ist im Schuljahr 2018/19 noch freiwillig. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -319,6 +320,36 @@ Erstfassung
 
 GS 2018.049
 
+19.02.2019
+
+01.03.2019
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2019.009
+
+19.02.2019
+
+01.03.2019
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2019.009
+
+19.02.2019
+
+01.03.2019
+
+§ 20 Abs. 4
+
+geändert
+
+GS 2019.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.049
@@ -347,6 +378,36 @@ Erlass
 Erstfassung
 
 GS 2018.049
+
+§ 10 Abs. 1
+
+19.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.009
+
+§ 10 Abs. 2
+
+19.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.009
+
+§ 20 Abs. 4
+
+19.02.2019
+
+01.03.2019
+
+geändert
+
+GS 2019.009
 
 * Änderungstabellen am Schluss des Erlasses
 
