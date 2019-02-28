@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20170415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20170415-it-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20190301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 15 aprile 2017)
+dell’11 agosto 1999 (Stato 1° marzo 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -97,19 +97,19 @@ banca dati Aiuto individuale al ritorno;
 h.9 ...
 i.
 
-sistema d’informazione per i centri di registrazione e di procedura e per gli
-alloggi negli aeroporti (MIDES);
+sistema d’informazione per i centri della Confederazione10 e per gli alloggi
+negli aeroporti (MIDES);
 
-j.10 sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 199911 concernente l’esecuzione dell’allontanamento e
+j.11 sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 199912 concernente l’esecuzione dell’allontanamento e
 dell’espulsione di stranieri
-k.12 banca dati sul pool d’interpreti (DOPO)
-Art. 1b13
+k.13 banca dati sul pool d’interpreti (DOPO)
+Art. 1b14
 
-Banca dati Kompass14
+Banca dati Kompass15
 
 1 Nella banca dati Kompass sono raccolti documenti contenenti informazioni sui
 
-Paesi d’origine dei richiedenti l’asilo.15
+Paesi d’origine dei richiedenti l’asilo.16
 2 Non vi figurano né dati personali particolarmente degni di protezione né profili
 
 della personalità. Se un documento proveniente da una fonte non pubblica contiene
@@ -119,7 +119,20 @@ nomi di persone, il documento è anonimizzato prima di essere registrato nel sis
 federale.
 4 La SEM può rendere accessibili le informazioni registrate in Kompass alle seguenti
 
-autorità mediante procedura di richiamo:16
+autorità mediante procedura di richiamo:17
+
+9
+10
+11
+12
+13
+14
+15
+16
+17
+
+2
+
 a.
 
 alle autorità cantonali degli stranieri;
@@ -134,24 +147,9 @@ c.
 alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali
 con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazioni sui Paesi.
 
-Art. 1c17
-
-Amministrazione dei prestiti
-
-1 L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
-9
-10
-11
-12
-13
-14
-15
-16
-17
-
-2
-
 Abrogata dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+Nuova espr. giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2889).
 La mod. giusta il n. I 6 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria,
 in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
 RS 142.281
@@ -164,30 +162,33 @@ Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017
 (RU 2017 2175).
 Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017
 (RU 2017 2175).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
 
 142.314
 
 O 3 sull’asilo
 
+Art. 1c18
+
+Amministrazione dei prestiti
+
+1 L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
 2 Hanno accesso ai dati i collaboratori della SEM che si occupano dell’ammini-
 
 strazione dei prestiti.
-Art. 1d18
-Art. 1e19
+Art. 1d19
+Art. 1e20
 
 Banca dati Finasi
 
 1 Nella banca dati Finasi sono registrati i dati necessari per il versamento delle
 
 somme forfettarie giusta gli articoli 20, 22, 24, 26, 28 e 31 dell’ordinanza 2
-dell’11 agosto 199920 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200721 sull’integrazione degli stranieri (OIntS).
+dell’11 agosto 199921 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200722 sull’integrazione degli stranieri (OIntS).
 2 La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone
 
 ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita,
 cittadinanza, attività lucrativa, numero personale, numero d’assicurato AVS e
-numero UST del Comune di domicilio.22
+numero UST del Comune di domicilio.23
 3 I dati sono registrati per motivi di controllo nella banca dati Finasi per una durata
 
 di tre anni. Trascorso questo termine i documenti designati dall’Archivio federale
@@ -195,7 +196,7 @@ come non degni di essere archiviati sono cancellati.
 4 Hanno accesso ai dati i collaboratori della SEM che si occupano del versamento
 
 delle somme forfettarie.
-Art. 1f23
+Art. 1f24
 
 Banca dati sui casi medici
 
@@ -203,17 +204,6 @@ Banca dati sui casi medici
 
 è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
 2 Hanno accesso ai dati i collaboratori della SEM che si occupano dei casi medici.
-
-Art. 1g24
-
-Banca dati Aiuto individuale al ritorno
-
-1 Nella banca dati Aiuto individuale al ritorno sono registrati i conteggi degli aiuti
-
-individuali al ritorno versati ai richiedenti l’asilo.
-2 Hanno accesso alla banca dati i collaboratori della SEM che si occupano del con-
-
-trollo e della valutazione dell’aiuto individuale al ritorno.
 
 18
 19
@@ -223,27 +213,37 @@ trollo e della valutazione dell’aiuto individuale al ritorno.
 23
 24
 
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421).
 Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
 RS 142.312
-RS 142.205
+[RU 2007 5551, 2013 5351, 2017 6543, 2018 745. RU 2018 3189 art. 30]. Vedi ora l’art.
+15 dell’O del 15 ago. 2018 (RS 142.205)
 Nuovo testo giusta il n. III dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
 (RU 2012 6951).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
 
 3
 
 142.314
+Art. 1g25
 
 Migrazione
 
-Art. 1h25
-Art. 1i26
+Banca dati Aiuto individuale al ritorno
+
+1 Nella banca dati Aiuto individuale al ritorno sono registrati i conteggi degli aiuti
+
+individuali al ritorno versati ai richiedenti l’asilo.
+2 Hanno accesso alla banca dati i collaboratori della SEM che si occupano del con-
+
+trollo e della valutazione dell’aiuto individuale al ritorno.
+Art. 1h26
+Art. 1i27
 
 Sistema d’informazione MIDES
 (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
@@ -258,13 +258,24 @@ portata dell’accesso e il diritto a trattare i dati.
 ve e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati
 e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei
 dati.
-Art. 1j27
+Art. 1j28
 
 Banca dati DOPO
 
 1 Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per
 
-la pianificazione e l’attuazione delle audizioni, segnatamente:28
+la pianificazione e l’attuazione delle audizioni, segnatamente:29
+
+25
+26
+27
+28
+29
+30
+31
+
+4
+
 a.
 
 generalità;
@@ -281,35 +292,10 @@ dati rilevanti per la retribuzione delle seguenti persone:
 3. specialista in materia di provenienza,
 4. esperto LINGUA,
 5. intervistatore LINGUA,
-6.29 valutatore di prestazioni d’interpretariato,
-7.30 incaricato dell’audizione nel pool degli auditori.
-
-2 Hanno accesso a questi dati i collaboratori della SEM che si occupano della piani-
-
-ficazione e dell’attuazione delle audizioni nonché della retribuzione secondo il
-capoverso 1 lettera c.
-3 Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
-
-25
-26
-27
-28
-29
-30
-
-4
-
-a.
-
-interprete;
-
-b.
-
-verbalista;
-
-c.
-
-specialista in materia di provenienza;
+6.30 valutatore di prestazioni d’interpretariato,
+7.31 incaricato dell’audizione nel pool degli auditori.
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421).
 Abrogata dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
 Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
@@ -323,6 +309,24 @@ Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 20
 
 O 3 sull’asilo
 
+2 Hanno accesso a questi dati i collaboratori della SEM che si occupano della piani-
+
+ficazione e dell’attuazione delle audizioni nonché della retribuzione secondo il
+capoverso 1 lettera c.
+3 Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
+
+a.
+
+interprete;
+
+b.
+
+verbalista;
+
+c.
+
+specialista in materia di provenienza;
+
 d.
 
 esperto LINGUA;
@@ -331,12 +335,9 @@ e.
 
 intervistatore LINGUA;
 
-f.31
-
-valutatore di prestazioni d’interpretariato;
-
-g.32 incaricato dell’audizione nel pool degli auditori;
-h.33 rappresentante legale.
+f.32 valutatore di prestazioni d’interpretariato;
+g.33 incaricato dell’audizione nel pool degli auditori;
+h.34 rappresentante legale.
 4 La banca dati DOPO presenta le seguenti interfacce:
 
 a.
@@ -350,7 +351,7 @@ b.
 
 con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c.
 
-Art. 234
+Art. 235
 
 Divieto di comunicare i dati
 (art. 97 cpv. 1 e 2 LAsi)
@@ -370,35 +371,31 @@ Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d�
 o di provenienza le impronte digitali della persona interessata, da tale trasmissione
 non deve trasparire che la persona interessata ha presentato una domanda d’asilo in
 Svizzera.
-Art. 435
 
-Collaborazione con le autorità preposte al perseguimento penale
-(art. 98a LAsi)
-
-La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
-commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195136 sullo statuto dei rifugiati.
-31
 32
 33
 34
 35
-36
 
 Introdotta dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
 Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
 Introdotta dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5611).
-RS 0.142.30
 
 5
 
 142.314
-Art. 537
+Art. 436
 
 Migrazione
+
+Collaborazione con le autorità preposte al perseguimento penale
+(art. 98a LAsi)
+
+La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
+commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195137 sullo statuto dei rifugiati.
+Art. 538
 
 Dati biometrici
 (art. 98b LAsi)
@@ -416,13 +413,13 @@ fotografie.
 
 2 L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del
 
-12 aprile 200638 concernente il sistema d’informazione centrale sulla migrazione
+12 aprile 200639 concernente il sistema d’informazione centrale sulla migrazione
 (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non
 contiene dati personali relativi agli interessati.
-Art. 639
+Art. 640
 
 Esame dei dati biometrici
-(art. 99 LAsi e art. 13 cpv. 2 LSISA40)
+(art. 99 LAsi e art. 13 cpv. 2 LSISA41)
 
 1 Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompa-
 
@@ -443,16 +440,9 @@ lo registra separatamente come modulo concernente l’asilo.
 
 5 La SEM può incaricare ditte private di rilevare e esaminare i dati biometrici nei
 
-centri di registrazione e di procedura41 e negli aeroporti, a condizione che tali ditte
-possano garantire l’osservanza delle disposizioni sulla protezione dei dati.
-6 Se necessario per chiarire reati, la SEM mette i dati biometrici a disposizione degli
-organi di polizia che eseguono indagini. Questi dati possono essere trasmessi dagli
-organi di polizia ad autorità estere soltanto con il consenso della SEM.
-7 Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli
-
-della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
-l’ammissibilità della trasmissione del risultato alle autorità estere.
-
+centri della Confederazione e negli aeroporti, a condizione che tali ditte possano
+garantire l’osservanza delle disposizioni sulla protezione dei dati.
+36
 37
 38
 39
@@ -463,18 +453,25 @@ l’ammissibilità della trasmissione del risultato alle autorità estere.
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
+RS 0.142.30
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5611).
 RS 142.513
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
 RS 142.51
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20
-cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° feb. 2014.
 
 142.314
 
 O 3 sull’asilo
 
+6 Se necessario per chiarire reati, la SEM mette i dati biometrici a disposizione degli
+organi di polizia che eseguono indagini. Questi dati possono essere trasmessi dagli
+organi di polizia ad autorità estere soltanto con il consenso della SEM.
+7 Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli
+
+della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
+l’ammissibilità della trasmissione del risultato alle autorità estere.
 Art. 6a42
 
 Comunicazione di dati personali a uno Stato non vincolato da
@@ -536,17 +533,11 @@ Comunicazione di dati a uno Stato Dublino
 
 quadro dell’applicazione degli Accordi d’associazione alla normativa di
 Dublino44, prima del trasferimento di un richiedente l’asilo nel competente Stato
-vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino),
-la SEM deve comunicare a detto Stato i seguenti dati:
-a.
 
 42
 43
 
 44
-45
-
-i dati personali di cui all’allegato VI del regolamento (CE) 1560/200345; e
 
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
@@ -554,18 +545,20 @@ Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze 
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
 (RU 2015 1849).
 Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
-Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
-applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda
-d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222
-del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014,
-GU L 39 dell’8.2.2014, pag. 1.
 
 7
 
 142.314
-b.
 
 Migrazione
+
+vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino),
+la SEM deve comunicare a detto Stato i seguenti dati:
+a.
+
+i dati personali di cui all’allegato VI del regolamento (CE) 1560/200345; e
+
+b.
 
 le informazioni riguardanti lo stato di salute fisica e mentale della persona
 interessata, di cui all’allegato IX del regolamento (CE) 1560/2003, laddove
@@ -600,7 +593,7 @@ Comunicazione di liste
 
 comunali nonché a organizzazioni private, se esse ne hanno bisogno per
 l’adempimento dei loro compiti legali e se il trattamento da parte dell’autorità richiedente è compatibile con lo scopo definito in materia dalla legge.
-2 La consegna di liste con dati personali a privati è vietata.
+45
 
 46
 
@@ -608,6 +601,11 @@ l’adempimento dei loro compiti legali e se il trattamento da parte dell’auto
 
 8
 
+Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
+applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda
+d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222
+del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014,
+GU L 39 dell’8.2.2014, pag. 1.
 Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
 per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
@@ -619,6 +617,8 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 142.314
 
 O 3 sull’asilo
+
+2 La consegna di liste con dati personali a privati è vietata.
 
 Art. 1148
 
@@ -669,11 +669,7 @@ strato i dati o con lo Stato che ha trasferito i dati all’unità centrale.
 
 della protezione dei dati e della trasparenza (IFPDT). Informa l’IFPDT in merito alle
 modalità secondo cui ha trattato le domande.
-4 Se una persona fa valere il proprio diritto di rettifica o di cancellazione di dati
 
-Eurodac che non sono stati registrati da autorità svizzere, la SEM contatta entro un
-termine adeguato gli Stati che hanno registrato i dati e trasmette loro la domanda. La
-SEM informa la persona interessata della trasmissione della domanda.
 48
 
 49
@@ -691,6 +687,11 @@ innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 201
 
 Migrazione
 
+4 Se una persona fa valere il proprio diritto di rettifica o di cancellazione di dati
+
+Eurodac che non sono stati registrati da autorità svizzere, la SEM contatta entro un
+termine adeguato gli Stati che hanno registrato i dati e trasmette loro la domanda. La
+SEM informa la persona interessata della trasmissione della domanda.
 5 La SEM tratta senza indugio le domande d’accesso, di rettifica o di cancellazione.
 6 Essa conferma per scritto e senza indugio alla persona interessata tutte le rettifiche
 
@@ -715,11 +716,6 @@ protezione dei dati; per quest’ultimo funge da referente nazionale.
 2 L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del
 
 regolamento (UE) 603/201353. Gli incombono i compiti definiti in tali articoli.
-Art. 1254
-
-Sicurezza dei dati
-
-La sicurezza dei dati è retta:
 
 50
 
@@ -728,20 +724,7 @@ La sicurezza dei dati è retta:
 
 53
 
-54
-
-55
-56
-
 10
-
-a.
-
-dall’ordinanza del 14 giugno 199355 relativa alla legge federale sulla protezione dei dati;
-
-b.
-
-dal capitolo dell’ordinanza del 9 dicembre 201156 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
 
 Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
@@ -756,20 +739,28 @@ apolide e per le richieste di confronto con i dati Eurodac presentate dalle auto
 (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT
 su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della
 GU L 180 del 29.6.2013, pag. 1.
-Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
-(RU 2015 1849).
-RS 235.11
-RS 172.010.58
 
 142.314
 
 O 3 sull’asilo
 
-dalle istruzioni del Consiglio federale del 14 agosto 201357 sulla sicurezza
-TIC nell’Amministrazione federale.
+Art. 1254
+
+Sicurezza dei dati
+
+La sicurezza dei dati è retta:
+a.
+
+dall’ordinanza del 14 giugno 199355 relativa alla legge federale sulla protezione dei dati;
+
+b.
+
+dal capitolo dell’ordinanza del 9 dicembre 201156 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
 
 c.
+
+dalle istruzioni del Consiglio federale del 14 agosto 201357 sulla sicurezza
+TIC nell’Amministrazione federale.
 
 Art. 13
 
@@ -794,10 +785,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
+54
+
+55
+56
 57
 
 58
 
+Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849).
+RS 235.11
+RS 172.010.58
 Le istruzioni possono essere consultate al seguente indirizzo Internet dell’Organo direzione informatica della Confederazione (ODIC): www.isb.admin.ch > Temi > Sicurezza >
 Basi per la sicurezza > Istruzioni sulla sicurezza informatica.
 Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
@@ -891,8 +891,8 @@ O 3 sull’asilo
 Allegato 566
 (art. 1i cpv. 2)
 
-Livelli d’accesso e autorizzazioni per il trattamento dei dati nel
-sistema d’informazione MIDES
+Livelli d’accesso e autorizzazioni per il trattamento dei dati
+nel sistema d’informazione MIDES
 Legenda
 Livelli d’accesso:
 A:
@@ -908,17 +908,15 @@ Vuoto:
 Nessun accesso
 
 Unità organizzative:
-AFIS:
-
-Collaboratori esterni che lavorano con AFIS-Lifescan
-
-Assistenza:
-
-Collaboratori esterni settore Assistenza
-
-PolAer
+Assistenza: Collaboratori esterni settore Assistenza
+PolAer:
 
 Polizia aeroportuale
+
+Cantone:
+
+Collaboratori dei centri cantonali e comunali di cui all’articolo 24d
+LAsi
 
 SEM:
 
@@ -934,15 +932,15 @@ Segreteria
 
 – III:
 
-Direzione Centri di registrazione e di procedura (CRP)
+Direzione Centri della Confederazione
 
 – IV:
 
-Ufficio di attribuzione
+Attribuzione/Assegnazione
 
 – V:
 
-Centrale CRP
+Centrale
 
 – VI:
 
@@ -950,7 +948,7 @@ Collaboratori specialisti in materia di asilo
 
 – VII:
 
-Settore Scambio di dati e identificazione
+Settore Identificazione
 
 – VIII:
 
@@ -962,13 +960,12 @@ Settore Analisi linguistiche
 
 Sicurezza:
 
-Collaboratori esterni settore Sicurezza
-
 66
 
-Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5775). Aggiornato dal n. I 4 dell’O
-del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti
-l’acquis di Dublino/Eurodac, in vigore dal 1° ott. 2015 (RU 2015 1849).
+Collaboratori esterni settore Sicurezza
+
+Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5775). Nuovo testo giusta il n. II
+dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2889).
 
 15
 
@@ -995,185 +992,169 @@ V
 
 VI
 
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
-A
-A
-A
-A
-A
-
 VII
 
-VIII IX
+VIII
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+IX
 
 PolAer
 
 Sicurezza
 
-Assistenza
-
-AFIS
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+Assistenza Cantone
 
 B
 B
@@ -1191,11 +1172,6 @@ B
 B
 B
 B
-A
-A
-A
-A
-A
 A
 A
 
@@ -1217,11 +1193,6 @@ B
 B
 A
 A
-B
-B
-A
-B
-B
 
 A
 A
@@ -1240,38 +1211,10 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
 A
 
 1. Dati di base
+
 Cognome
 Nome
 Data e ora del deposito della domanda d’asilo
@@ -1281,29 +1224,119 @@ Numero d’incarto Asilo
 Categoria d’asilo – statuto
 Numero di controllo personale (PCN)
 Identificazione
-Codice Dublino
+Richiedenti in procedura Dublino
 Data di nascita
 Sesso
 Nazionalità
-Lingua
+Lingua materna
 Seconda lingua
 Stato civile
 Rappresentante legale
 Persona di fiducia
-Tipo di persona (principale/secondaria)
-Tipo di relazione
-Statuto della persona
-Statuto della dattiloscopia
-Statuto provvedimenti sanitari di confine
-
 16
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 142.314
 
 O 3 sull’asilo
 
-2. Alloggio
-Pre-registrazione
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+B
+B
+
+A
+A
+A
+A
+A
+
 Data della pre-registrazione
 Data di conferma della pre-registrazione
 
@@ -1322,44 +1355,37 @@ A
 A
 A
 
-A
-A
+Prima accoglienza
+Caso medico (Flag)
+Nucleo familiare
 
 B
 B
 
-A
-A
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
 
 Entrata
-Data d’entrata CRP
+Data d’entrata centro della Confederazione
 Data della domanda d’asilo (avvio procedura)
 Entrata provvisoria
+Tipologia di alloggio
 
 B
 B
 B
-
-B
-B
 B
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
+B
 B
 B
 B
@@ -1367,6 +1393,145 @@ B
 A
 A
 A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+Tipo di persona (principale/secondaria)
+Tipo di relazione
+Statuto della persona
+Statuto della dattiloscopia
+Statuto provvedimenti medici
+Fotografia
+Impronte digitali
+
+IX
+
+PolAer
+
+Sicurezza
+
+Assistenza Cantone
+
+A
+A
+A
+A
+A
+B
+B
+
+B
+B
+A
+B
+B
+B
+B
+
+A
+A
+A
+A
+B
+A
+
+A
+A
+A
+B
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+2. Alloggio
+Pre-registrazione
+
+17
+
+A
+A
+
+142.314
+
+Migrazione
+
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
+Indirizzo dell’alloggio
+
+B
+
+B
 
 Trasferimento
 Data prevista per il trasferimento
@@ -1383,114 +1548,220 @@ B
 B
 B
 
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
 Disparizione
 Data della disparizione
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
 Partenza
 Data della partenza
 Osservazione al Cantone
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-17
-
-142.314
-
-Migrazione
-
 Cantone di partenza
 Ora d’arrivo nel Cantone
 3. Pratiche
 Collaboratore che effettua la registrazione (indicazione n. di
 identificazione/sigla)
 Collaboratore responsabile
+
+18
+
+IV
+
+V
+
+VI
+
+VII
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+B
+
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+
+VIII
+
+IX
+
+PolAer
+
+Sicurezza
+
+Assistenza Cantone
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+142.314
+
+O 3 sull’asilo
+
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
 Tipo di pratica
 Data di registrazione della pratica
 Data statistica della pratica
@@ -1507,39 +1778,6 @@ Osservazione sulla pratica
 Data dell’osservazione
 Titolo dell’osservazione
 
-18
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
 B
 B
 B
@@ -1571,7 +1809,6 @@ B
 B
 B
 B
-B
 
 A
 A
@@ -1588,68 +1825,6 @@ A
 A
 A
 A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-
-A
-A
-
-142.314
-
-O 3 sull’asilo
 
 4. Dati di riferimento
 Dati di riferimento
@@ -1661,142 +1836,115 @@ A
 5. Gestione delle uscite
 Cronologia delle uscite
 Divieto d’uscita
-Uscita straordinaria
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
 
 B
 B
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
 B
 B
 
-B
-B
-B
-B
-B
-B
-
-6. Decisioni di non entrata nel merito/gestione dei termini
-Data di notifica NEM
-B
-Ultimo termine di ricorso
-B
-Data della disparizione
-B
-Data d’entrata del ricorso al Tribunale amministrativo
-B
-federale (TAF)
-Termine per la sentenza del TAF
-B
-Passaggio in giudicato della sentenza del TAF
-B
-7. Verbale dell’audizione sulla persona
-Incaricato dell’audizione
-Data dell’audizione
-Lingua dell’audizione
-Inidicazioni sul foglio informativo
-Dati relativi alla rappresentanza legale
-Dati relativi all’interprete
 19
 
+A
+A
+
+IV
+
+V
+
+VI
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 B
 B
-B
-B
+
+VII
+
+VIII
+
+IX
+
+PolAer
+
+Sicurezza
+
+Assistenza Cantone
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 B
 B
 
 B
 B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
 B
 
 B
 B
-B
 
-B
-B
-B
-
-B
-B
-B
-
-B
 B
 B
 
@@ -1804,10 +1952,209 @@ B
 
 Migrazione
 
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
+B
+
+B
+
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+7. Verbale dell’audizione sulla persona
+Incaricato dell’audizione
+Data dell’audizione
+Lingua dell’audizione
+Inidicazioni sul foglio informativo
+Dati relativi alla rappresentanza legale
+Dati relativi all’interprete
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
 1. Identità
 Stirpe/tribù/casta
 Cognome da nubile
 Luogo di nascita
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+Uscita straordinaria
+6. Decisioni/gestione dei termini
+Data di notifica della decisione
+Ultimo termine di ricorso
+Data della disparizione
+Data d’entrata del ricorso al Tribunale amministrativo federale
+(TAF)
+Termine per la sentenza del TAF
+Passaggio in giudicato della sentenza del TAF
+
+20
+
+IV
+
+V
+
+VI
+
+B
+
+VII
+
+VIII
+
+B
+
+IX
+
+PolAer
+
+Sicurezza
+
+Assistenza Cantone
+
+B
+
+B
+
+B
+
+B
+
+142.314
+
+O 3 sull’asilo
+
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
 Etnia
 Seconda nazionalità
 Nazionalità alla nascita
@@ -1827,99 +2174,6 @@ Ultima attività svolta
 Mezzi disponibili in franchi svizzeri
 Mezzi disponibili in valute estere
 
-20
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
 B
 B
 B
@@ -1946,6 +2200,79 @@ B
 B
 B
 B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+2. Soggiorni
+Ultimo domicilio nello Stato d’origine
+
+B
+
+B
+
+21
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII
+
+IX
+
+PolAer
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 B
 B
 B
@@ -1960,46 +2287,58 @@ B
 B
 B
 B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+B
+
+B
+
+Sicurezza
+
+Assistenza Cantone
 
 142.314
 
-O 3 sull’asilo
+Migrazione
 
-2. Soggiorni
-Ultimo domicilio nello Stato d’origine
-Ultimo indirizzo ufficiale nello Stato d’origine
-Soggiorno anteriore in Svizzera
-Soggiorno anteriore all’estero (all’infuori della Svizzera)
-Domanda d’asilo anteriore in uno Stato terzo/rappresentanza
-Stato terzo
-Domanda d’asilo anteriore in Svizzera/rappresentanza
-svizzera
+Campi dati MIDES
 
-B
-B
-B
-B
-B
+SEM
 
-A
-A
-A
-A
-A
+Partner SEM
 
-A
-A
-A
-A
-A
+I
 
-A
-A
-A
-A
-A
+II
 
-B
+III
+
 B
 B
 B
@@ -2008,17 +2347,6 @@ B
 B
 B
 B
-B
-B
-
-B
-
-A
-
-A
-
-A
-
 B
 
 B
@@ -2031,55 +2359,6 @@ Relazioni in Stati terzi
 Dati relativi ai figli minorenni inclusi nella domanda d’asilo
 Dati relativi all’identità secondaria dei figli
 Documenti di legittimazione dei figli
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
 4. Itinerari
 Data di partenza dallo Stato d’origine
 Viaggio dallo Stato d’origine in Svizzera
@@ -2087,7 +2366,113 @@ Data dell’entrata in Svizzera
 Tipo d’entrata
 Luogo del deposito della domanda
 
+Ultimo indirizzo ufficiale nello Stato d’origine
+Soggiorno anteriore in Svizzera
+Soggiorno anteriore all’estero (all’infuori della Svizzera)
+Domanda d’asilo anteriore in uno Stato terzo/rappresentanza
+Stato terzo
+Domanda d’asilo anteriore in Svizzera/rappresentanza svizzera
+
+22
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII
+
+IX
+
+PolAer
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
 B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
 B
 B
 B
@@ -2105,12 +2490,6 @@ A
 A
 A
 
-A
-A
-A
-A
-A
-
 B
 B
 B
@@ -2123,21 +2502,27 @@ B
 B
 B
 
-21
+Sicurezza
+
+Assistenza Cantone
 
 142.314
 
-Migrazione
+O 3 sull’asilo
+
+Campi dati MIDES
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
 
 Questioni relative al Paese di provenienza
-
-B
-
-A
-
-A
-
-A
 
 B
 
@@ -2147,26 +2532,6 @@ B
 Partenza/motivi della domanda d’asilo
 Mezzi probatori
 Altri documenti
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
 
 B
 B
@@ -2185,11 +2550,55 @@ B
 B
 B
 
+23
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII
+
+IX
+
+PolAer
+
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+
 A
 A
 A
+
 A
 A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
 
 A
 A
@@ -2215,4 +2624,12 @@ B
 B
 B
 
-22
+Sicurezza
+
+Assistenza Cantone
+
+142.314
+
+24
+
+Migrazione
