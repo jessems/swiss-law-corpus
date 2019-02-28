@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/123592/de"
+version: "2019-03-01"
+source: "https://www.lexfind.ch/tolv/123595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 9
 
@@ -503,7 +503,7 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 11
 
@@ -601,7 +601,7 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 13
 
@@ -698,7 +698,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 15
 
@@ -784,7 +784,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 17
 
@@ -870,7 +870,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 19
 
@@ -968,7 +968,7 @@ seit 1. August 2011.
 Kraft seit 1. August 2011.
 2
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 21
 
@@ -1047,8 +1047,12 @@ seit 1. August 2018.
 In Kraft seit 1. Januar 2019.
 46 Fassung gemäss RRB vom 13. Dezember 2017 (OS 73, 528; ABl 2018-11-30).
 In Kraft seit 1. Januar 2019.
+47 Eingefügt durch RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07).
+In Kraft seit 1. März 2019.
+48 Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07).
+In Kraft seit 1. März 2019.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 23
 
@@ -1136,7 +1140,7 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 25
 
@@ -1239,7 +1243,7 @@ Berufs-, Studien- und Laufbahnberatung
 Ausbildungsbeiträge (Stipendien und Darlehen)
 Entwicklung, Produktion und Vertrieb von Lehrmitteln
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 27
 
@@ -1316,7 +1320,7 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 29
 
@@ -1380,7 +1384,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 31
 
@@ -1514,7 +1518,7 @@ personalrechtlichen Anordnungen.
 
 6.3 Volksschulamt
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
@@ -1536,7 +1540,7 @@ Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 c.
 
-6.4 Amt für Jugend und Berufsberatung
+6.448 Amt für Jugend und Berufsberatung
 
 Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005,
 d. Anordnungen im Zusammenhang mit der
@@ -1550,10 +1554,12 @@ g.32 Beitragsberechtigung von Sonderschulen
 und Schulheimen gemäss § 65 Abs. 1
 VSG,
 h.44 Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den
-Gemeinden gestützt auf § 73 VSG.
-a. Ausrichtung und Rückforderung von
-Ausbildungsbeiträgen,
-b. Aufsicht über die Adoptionsvermittlung.
+Gemeinden gestützt auf § 73 VSG,
+i.47 Anordnungen im Zusammenhang mit dem
+Schulort, der Kostenpflicht und der Höhe
+des Schulgeldes gestützt auf § 12 VSG.
+Anordnungen im Aufgabenbereich des
+Adoptionswesens.
 
 7. Baudirektion
 7.115, 20 Amt für Landschaft und Natur
