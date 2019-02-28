@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20170415-de-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20190301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 15. April 2017)
+vom 11. August 1999 (Stand am 1. März 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -90,19 +90,20 @@ g.
 Datenbank individuelle Rückkehrhilfe;
 
 h.9 …
+Informationssystem der Zentren des Bundes10 und der Unterkünfte an den
+Flughäfen (MIDES);
+
 i.
 
-Informationssystem der Empfangs- und Verfahrenszentren und der Unterkünfte an den Flughäfen (MIDES);
+j.11 Informationssystem AURORA nach Artikel 12 der Verordnung vom 11. August 199912 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen;
+k.13 Datenbank Dolmetscher Pool (DOPO).
+Art. 1b14
 
-j.10 Informationssystem AURORA nach Artikel 12 der Verordnung vom 11. August 199911 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen;
-k.12 Datenbank Dolmetscher Pool (DOPO).
-Art. 1b13
-
-Datenbank Kompass14
+Datenbank Kompass15
 
 1 In der Datenbank Kompass werden Dokumente mit Informationen über die Her-
 
-kunftsländer der Asylsuchenden erfasst.15
+kunftsländer der Asylsuchenden erfasst.16
 2 Es werden keine besonders schützenswerten Personendaten und Persönlichkeits-
 
 profile gespeichert. Enthält ein nicht aus öffentlicher Quelle stammendes Dokument
@@ -112,7 +113,7 @@ Personennamen, so werden diese vor dem Einlesen in das System anonymisiert.
 des Bundesverwaltungsgerichts.
 4 Das SEM kann die in Kompass gespeicherten Informationen folgenden Behörden
 
-mittels Abrufverfahren zugänglich machen:16
+mittels Abrufverfahren zugänglich machen:17
 
 9
 10
@@ -122,6 +123,7 @@ mittels Abrufverfahren zugänglich machen:16
 14
 15
 16
+17
 
 2
 
@@ -137,9 +139,10 @@ welche für die Erfüllung ihrer Arbeit auf Informationen über Herkunftsstaaten
 c.
 
 Partnerbehörden ausländischer Staaten sowie internationalen Organisationen, mit denen die Schweiz einen institutionalisierten Austausch von Länderinformationen pflegt.
-
 Aufgehoben durch Ziff. I der V vom 18. Sept. 2015, mit Wirkung seit 15. Okt. 2015
 (AS 2015 3729).
+Ausdruck gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2889). Die Änd. wurde im ganzen Text berücksichtigt.
 Fassung gemäss Ziff. I 6 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 SR 142.281
 Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 13. Juni 2012
@@ -155,7 +158,7 @@ Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
 
 Asylverordnung 3
 
-Art. 1c17
+Art. 1c18
 
 142.314
 
@@ -169,27 +172,27 @@ gewährten Darlehen verwaltet.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Darlehensverwaltung befasst sind.
-Art. 1d18
-Art. 1e19
+Art. 1d19
+Art. 1e20
 
 Datenbank Finanzierung Asyl (Finasi)
 
 1 In der Datenbank Finasi werden die Daten erfasst, die zur Auszahlung der Pau-
 
 schalen nach den Artikeln 20, 22, 24, 26, 28 und 31 der Asylverordnung 2 vom
-11. August 199920 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
-200721 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
+11. August 199921 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
+200722 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
 werden.
 2 Sie enthält folgende Personendaten von Asylsuchenden, vorläufig Aufgenomme-
 
-nen, Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit, Personennummer, AHV-Versichertennummer und BFSNummer ihrer Wohnsitzgemeinde.22
+nen, Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit, Personennummer, AHV-Versichertennummer und BFSNummer ihrer Wohnsitzgemeinde.23
 3 Die Daten werden zu Kontrollzwecken drei Jahre in Finasi gespeichert. Danach
 
 werden die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten gelöscht.
 4 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Auszahlung der Pauschalen befasst sind.
-Art. 1f23
+Art. 1f24
 
 Datenbank Medizinalfälle
 
@@ -200,14 +203,14 @@ fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen er
 
 Medizinalfällen befasst sind.
 
-17
 18
-
 19
+
 20
 21
 22
 23
+24
 
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
@@ -217,7 +220,8 @@ Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin)
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 SR 142.312
-SR 142.205
+[AS 2007 5551, 2013 5351, 2017 6543, 2018 745. AS 2018 3189 Art. 30]. Siehe heute:
+die V vom 15. Aug. 2018 (SR 142.205).
 Fassung gemäss Ziff. III der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
@@ -226,7 +230,7 @@ Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 3
 
 142.314
-Art. 1g24
+Art. 1g25
 
 Migration
 
@@ -238,8 +242,8 @@ Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
-Art. 1h25
-Art. 1i26
+Art. 1h26
+Art. 1i27
 
 Informationssystem MIDES
 (Art. 99a Abs. 3, 99b, 99c und 99d Abs. 1 AsylG)
@@ -254,7 +258,7 @@ und der Umfang des Zugriffs sowie die Berechtigung zur Datenbearbeitung festgele
 
 und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt
 die automatische Protokollierung der Datenbearbeitung und die Datensicherheit.
-Art. 1j27
+Art. 1j28
 
 Datenbank DOPO
 
@@ -262,12 +266,12 @@ Datenbank DOPO
 
 rung der Anhörung erforderlich sind, die folgenden Daten gespeichert:
 
-24
 25
-
 26
+
 27
 28
+29
 
 4
 
@@ -287,7 +291,7 @@ für die Entlöhnung der folgenden Personen relevante Daten:
 3. Herkunftsspezialistin oder Herkunftsspezialist,
 4. Expertin oder Experte LINGUA,
 5. Interviewerin oder Interviewer LINGUA,
-6.28 Bewerterin oder Bewerter von Dolmetschleistungen,
+6.29 Bewerterin oder Bewerter von Dolmetschleistungen,
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin)
@@ -304,7 +308,7 @@ Asylverordnung 3
 
 142.314
 
-7.29 Befragerin oder Befrager im Anhörungspool.
+7.30 Befragerin oder Befrager im Anhörungspool.
 2 Zugriff auf diese Daten haben diejenigen Mitarbeiterinnen und Mitarbeiter des
 
 SEM, die mit der Planung und Durchführung der Anhörungen sowie der Entlöhnung
@@ -332,9 +336,9 @@ e.
 
 Interviewerin oder Interviewer LINGUA;
 
-f.30 Bewerterin oder Bewerter von Dolmetschleistungen;
-g.31 Befragerin oder Befrager im Anhörungspool;
-h.32 Rechtsvertreterin oder Rechtsvertreter.
+f.31 Bewerterin oder Bewerter von Dolmetschleistungen;
+g.32 Befragerin oder Befrager im Anhörungspool;
+h.33 Rechtsvertreterin oder Rechtsvertreter.
 4 Die Datenbank DOPO weist die folgenden Schnittstellen auf:
 
 a.
@@ -348,7 +352,7 @@ b.
 zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach
 Absatz 1 Buchstabe c relevanten Daten zu übernehmen.
 
-Art. 233
+Art. 234
 
 Verbot der Datenbekanntgabe
 (Art. 97 Abs. 1 und 2 AsylG)
@@ -359,11 +363,11 @@ beim SEM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder e
 Nichteintretensentscheid verfügt wurde oder dass durch die Bekanntgabe weder die
 betroffene Person noch deren Angehörige gefährdet werden.
 
-29
 30
 31
 32
 33
+34
 
 Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
 (AS 2017 2175).
@@ -389,16 +393,16 @@ Datenbekanntgabe zwecks Beschaffung von Reisepapieren
 Ist es für den Vollzug einer Wegweisung notwendig, dem Heimat- oder Herkunftsstaat die Fingerabdrücke der betroffenen Person weiterzugeben, so darf aus dieser
 Weitergabe nicht erkenntlich sein, dass die betroffene Person in der Schweiz ein
 Asylgesuch eingereicht hat.
-Art. 434
+Art. 435
 
 Zusammenarbeit mit Strafverfolgungsbehörden
 (Art. 98a AsylG)
 
 Das SEM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und
 Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach
-Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195135 über
+Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195136 über
 die Rechtsstellung der Flüchtlinge bestehen.
-Art. 536
+Art. 537
 
 Biometrische Daten
 (Art. 98b AsylG)
@@ -416,12 +420,12 @@ Fotos.
 
 2 Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom
 
-12. April 200637 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
+12. April 200638 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
 enthält keine Angaben zur Person der Betroffenen.
-Art. 638
+Art. 639
 
 Abnahme und Auswertung von biometrischen Daten
-(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA39)
+(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA40)
 
 1 Von Kindern unter 14 Jahren in Begleitung eines Elternteils werden keine bio-
 
@@ -433,12 +437,12 @@ ben, wenn deren Auswertung Rückschlüsse auf ihre Identität zulässt.
 
 Kantonen sind die biometrische Daten von den dort zuständigen Behörden zu erstellen.
 
-34
 35
 36
 37
 38
 39
+40
 
 6
 
@@ -464,9 +468,8 @@ Bogen anschliessend zur separaten Speicherung als Asylbogen dem Fedpol.
 5 Das
 
 SEM kann private Unternehmen mit der Erhebung und Auswertung von
-biometrischen Daten in den Empfangs- und Verfahrenszentren40 und an Flughäfen
-beauftragen, sofern diese die Einhaltung der Datenschutzbestimmungen garantieren
-können.
+biometrischen Daten in den Zentren des Bundes und an Flughäfen beauftragen,
+sofern diese die Einhaltung der Datenschutzbestimmungen garantieren können.
 
 6 Das SEM stellt biometrische Daten den ermittelnden Polizeistellen zur Verfügung,
 
@@ -484,8 +487,6 @@ keines der Dublin-Assoziierungsabkommen gebunden ist
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer
 Bearbeitung Folgendes gewährleisten:
-
-40
 
 41
 
@@ -526,22 +527,20 @@ i.
 
 Die betroffene Person hat ein Recht auf Auskunft über die sie betreffenden
 Daten.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der
-Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Febr. 2014 angepasst.
+
+j.
+
+Die Datensicherheit ist gewährleistet.
+
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 
 7
 
 142.314
+k.
 
 Migration
-
-j.
-
-Die Datensicherheit ist gewährleistet.
-
-k.
 
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
@@ -911,7 +910,6 @@ SR 0.142.395.141
 Migration
 
 Anhang 565
-(Art. 1i Abs. 2)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
 im Informationssystem MIDES
@@ -930,13 +928,10 @@ Leer:
 kein Zugriff
 
 Organisationseinheiten:
-AFIS:
 
 65
 
 16
-
-Externe Mitarbeitende, die mit AFIS-Lifescan arbeiten
 
 Betreuung:
 
@@ -945,6 +940,10 @@ Externe Mitarbeitende Bereich Betreuung
 Flupo:
 
 Flughafenpolizei
+
+Kanton:
+
+Mitarbeitende in kantonalen und kommunalen Zentren nach Artikel 24d AsylG
 
 SEM:
 
@@ -960,15 +959,15 @@ Sekretariat
 
 – III:
 
-Leitung Empfangs- und Verfahrenszentren (EVZ)
+Leitung der Zentren des Bundes
 
 – IV:
 
-Verteilbüro
+Verteilung/Zuweisung
 
 – V:
 
-Zentrale EVZ
+Zentrale
 
 – VI:
 
@@ -976,7 +975,7 @@ Sachbearbeiter/innen im Asylbereich
 
 – VII:
 
-Bereich Datenaustausch und Identifikation
+Bereich Identifikation
 
 – VIII:
 
@@ -990,10 +989,8 @@ Sicherheit:
 
 Externe Mitarbeitende Bereich Sicherheit
 
-Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5775). Bereinigt gemäss
-Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von
-Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Okt. 2015
-(AS 2015 1849).
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5775). Fassung gemäss
+Ziff. II der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2889).
 
 142.314
 
@@ -1018,123 +1015,163 @@ V
 
 VI
 
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
-
 VII
 
-VIII IX
+VIII
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+IX
 
 Flupo
 
@@ -1142,24 +1179,7 @@ Sicherheit
 
 Betreuung
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+Kanton
 
 B
 B
@@ -1218,7 +1238,24 @@ A
 A
 A
 
-AFIS
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 1. Stammdaten
 
@@ -1231,35 +1268,16 @@ Asyl-Dossiernummer
 Asylkategorie – Status
 Persönliche Kontrollnummer (PCN)
 Identifikationsart
-Dublin-Code
+Gesuchsteller in Dublin-Prozess
 Geburtsdatum
 Geschlecht
 Nationalität
-Sprache
+Muttersprache
 Zweite Sprache
 Zivilstand
 Rechtsvertreter/in
 Vertrauensperson
 17
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 142.314
 
@@ -1283,6 +1301,12 @@ V
 
 VI
 
+VII
+
+VIII
+
+B
+B
 B
 B
 B
@@ -1294,6 +1318,16 @@ B
 B
 B
 B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -1312,6 +1346,15 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+A
+B
+B
 
 A
 A
@@ -1334,43 +1377,54 @@ A
 A
 A
 
+A
+A
+
+Voraufnahme
+Medizinalfall (Flag)
+Familienverband
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
 Eintritt
-Eintrittsdatum EVZ
+Eintrittsdatum Zentrum des Bundes
 Datum des Asylgesuchs (Eröffnung Verfahren)
 Provisorischer Eintritt
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-Transfer
-Vorgesehen für Transfer
-Transfer erfolgt
-Standort vor Transfer
-Transferdatum
-Ankunftsdatum Transfer
+Unterkunftsart
 
 B
 B
 B
 B
-B
 
-B
 B
 B
 B
 B
 
 A
+A
+A
+A
+
+A
+A
+A
+A
+
 A
 A
 A
@@ -1381,10 +1435,10 @@ Beziehungsart
 Personenstatus
 Status der Daktyloskopierung
 Status grenzsanitarische Massnahmen
+Fotografie
+Fingerabdrücke
 
-VII
-
-VIII IX
+IX
 
 Flupo
 
@@ -1392,54 +1446,20 @@ Sicherheit
 
 Betreuung
 
-A
-A
-A
-A
-A
+Kanton
 
 A
-A
-A
-A
-A
-
-B
-B
-A
-B
-B
-
 A
 A
 A
 A
 B
-
-A
-A
-
-A
-A
+B
 
 B
 B
-
 A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
+B
 B
 B
 B
@@ -1447,20 +1467,49 @@ B
 A
 A
 A
-
 A
-A
-A
-A
+B
 A
 
 A
 A
 A
+B
 A
 A
 
 A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+A
+A
+
 A
 A
 A
@@ -1470,9 +1519,12 @@ B
 B
 B
 B
-B
 
 A
+A
+A
+A
+
 A
 A
 A
@@ -1483,12 +1535,7 @@ Voreintritt
 
 18
 
-AFIS
-
 A
-A
-A
-B
 A
 
 142.314
@@ -1507,17 +1554,29 @@ II
 
 III
 
-Bemerkung Transfer
+Unterkunftsadresse
 
 B
 
+B
+
+Transfer
+Vorgesehen für Transfer
+Transfer erfolgt
+Standort vor Transfer
+Transferdatum
+Ankunftsdatum Transfer
+Bemerkung Transfer
+
+B
+B
+B
+B
+B
 B
 
 Verschwinden
 Datum des Verschwindens
-
-B
-
 Austritt
 Austrittsdatum
 Bemerkung an Kanton
@@ -1527,14 +1586,7 @@ Ankunftszeit Kanton
 Erfassender Sachbearbeiter/erfassende Sachbearbeiterin
 (Angabe Identifikationsnummer/Kürzel)
 Zuständiger Sachbearbeiter/zuständige Sachbearbeiterin
-Geschäftsart
-Datum Eröffnung des Geschäfts
-Statistik-Datum des Geschäfts
-Synchronisierung ZEMIS
-Mögliches ZEMIS-Geschäft
-Ereignisdatum (Interview)
-Erledigungsart
-Erledigungsdatum
+
 19
 
 IV
@@ -1543,38 +1595,59 @@ V
 
 VI
 
-A
-
-A
-
-B
-
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
 VII
 
-VIII IX
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+B
+
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+
+VIII
+
+IX
 
 Flupo
 
@@ -1582,6 +1655,110 @@ Sicherheit
 
 Betreuung
 
+Kanton
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -1596,105 +1773,7 @@ A
 
 A
 
-B
-
 A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFIS
 
 142.314
 
@@ -1712,6 +1791,14 @@ II
 
 III
 
+Geschäftsart
+Datum Eröffnung des Geschäfts
+Statistik-Datum des Geschäfts
+Synchronisierung ZEMIS
+Mögliches ZEMIS-Geschäft
+Ereignisdatum (Interview)
+Erledigungsart
+Erledigungsdatum
 Aufhebungsart
 Aufhebungsdatum
 Inaktivierung der Aufhebung
@@ -1727,6 +1814,14 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
 
 B
 B
@@ -1735,7 +1830,23 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
 
+A
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -1754,46 +1865,17 @@ A
 5. Ausgangsverwaltung
 Ausgangshistory
 Ausgangssperre
-Sonderausgang
 
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-6. Nichteintretensentscheide/Fristenverwaltung
-Eröffnungsdatum Nichteintretensentscheid
-Letzter Beschwerdetermin
-Datum des Verschwindens
-Beschwerdeeingang beim Bundesverwaltungsgericht (BVGer)
-Termin für Urteil BVGer
-
-B
-B
-B
 B
 B
 
 B
 B
-B
-B
-B
-
-A
-A
-A
-A
-A
 
 20
+
+A
+A
 
 IV
 
@@ -1808,18 +1890,9 @@ A
 A
 A
 A
-
 A
 A
 A
-A
-A
-A
-A
-
-B
-B
-B
 A
 A
 A
@@ -1831,10 +1904,25 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
 
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
 
@@ -1842,14 +1930,6 @@ Sicherheit
 
 Betreuung
 
-B
-B
-B
-
-B
-B
-B
-
 A
 A
 A
@@ -1857,21 +1937,47 @@ A
 A
 A
 A
-
-B
-B
-B
-
-B
-B
-B
+A
+A
+A
 A
 A
 A
 A
 A
 
-AFIS
+B
+B
+
+B
+B
+
+Kanton
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
 
 142.314
 
@@ -1889,11 +1995,63 @@ II
 
 III
 
+Sonderausgang
+
+B
+
+B
+
+A
+
+6. Entscheide/Fristenverwaltung
+Eröffnungsdatum Entscheid
+Letzter Beschwerdetermin
+Datum des Verschwindens
+Beschwerdeeingang beim Bundesverwaltungsgericht (BVGer)
+Termin für Urteil BVGer
 Rechtskraft Urteil BVGer
 
 B
+B
+B
+B
+B
+B
 
 B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 7. Protokoll Befragung zur Person
 Befrager/in
@@ -1910,18 +2068,26 @@ B
 B
 B
 
-1. Identität
-Sippe/Stamm/Kaste
-Ledigname
-Geburtsort
-Ethnie
-zweite Staatsangehörigkeit
-Staatsangehörigkeit bei Geburt
-Herkunftscode
-Zivilstand seit:
-Angaben zum Partner/zur Partnerin
-Religion
-Nebenidentität
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 B
 B
@@ -1929,8 +2095,39 @@ B
 B
 B
 B
+
 B
 B
+B
+B
+B
+B
+
+1. Identität
+Sippe/Stamm/Kaste
+Ledigname
+Geburtsort
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
 B
 B
 B
@@ -1943,120 +2140,31 @@ V
 
 VI
 
+B
+
 VII
 
-VIII IX
+VIII
+
+B
+
+IX
 
 Flupo
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
 
 Sicherheit
 
 Betreuung
 
-AFIS
+Kanton
+
+B
+
+B
+
+B
+
+B
 
 142.314
 
@@ -2074,6 +2182,14 @@ II
 
 III
 
+Ethnie
+zweite Staatsangehörigkeit
+Staatsangehörigkeit bei Geburt
+Herkunftscode
+Zivilstand seit:
+Angaben zum Partner/zur Partnerin
+Religion
+Nebenidentität
 Angaben zum Vater
 Angaben zur Mutter
 Weitere Sprachen genügend für die Anhörung
@@ -2095,38 +2211,39 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
 
+B
+B
+B
+B
+B
+B
+B
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 2. Aufenthalte
 Letzter Wohnort im Heimatstaat
-Letzte offizielle Adresse im Heimatstaat
-Früherer Aufenthalt in der Schweiz
-Früherer Aufenthalt im Ausland (ausser Schweiz)
-Früheres Asylgesuch in Drittstaat/Vertretung Drittstaat
-Früheres Asylgesuch in Schweiz/Schweizer Vertretung
 
 B
-B
-B
-B
-B
-B
 
-3. Beziehungen
-Im Heimatstaat
-In der Schweiz
-
-B
 B
 
 22
@@ -2139,7 +2256,9 @@ VI
 
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
 
@@ -2153,40 +2272,8 @@ A
 A
 A
 A
-
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
 A
 A
 A
@@ -2200,7 +2287,12 @@ A
 A
 A
 A
-
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -2214,11 +2306,180 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+B
+
+B
+
+Sicherheit
+
+Betreuung
+
+Kanton
+
+142.314
+
+Asylverordnung 3
+
+MIDES-Datenfelder
+
+Letzte offizielle Adresse im Heimatstaat
+Früherer Aufenthalt in der Schweiz
+Früherer Aufenthalt im Ausland (ausser Schweiz)
+Früheres Asylgesuch in Drittstaat/Vertretung Drittstaat
+Früheres Asylgesuch in Schweiz/Schweizer Vertretung
+3. Beziehungen
+Im Heimatstaat
+In der Schweiz
+Angaben zu Beziehungen in der Schweiz
+Beziehungen in Drittstaaten
+Angaben zu minderjährigen Kindern, die im Asylgesuch
+eingeschlossen sind
+Angaben zu den Nebenidentitäten der Kinder
+Ausweispapiere der Kinder
+4. Reiseweg
+Datum der Ausreise aus dem Heimatstaat
+Reise vom Heimatstaat bis in die Schweiz
+Datum der Einreise in die Schweiz
+Einreiseart
+Ort der Einreichung des Gesuchs
+
+23
+
+SEM
+
+SEM-Partner
+
+I
+
+II
+
+III
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+IV
+
+V
+
+VI
+
+VII
+
+VIII
+
+IX
+
+Flupo
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
 B
 B
 
@@ -2228,12 +2489,44 @@ A
 A
 A
 
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
 A
 A
 
 B
 B
+B
+B
+B
 
+B
+B
+B
 B
 B
 
@@ -2241,11 +2534,11 @@ Sicherheit
 
 Betreuung
 
-AFIS
+Kanton
 
 142.314
 
-Asylverordnung 3
+Migration
 
 MIDES-Datenfelder
 
@@ -2259,131 +2552,7 @@ II
 
 III
 
-V
-
-VI
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-Datum der Ausreise aus dem Heimatstaat
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-Reise vom Heimatstaat bis in die Schweiz
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-Datum der Einreise in die Schweiz
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-Einreiseart
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-Ort der Einreichung des Gesuchs
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
 Herkunfts- und Länderfragen
-
-B
-
-A
-
-A
-
-A
 
 B
 
@@ -2398,103 +2567,20 @@ B
 B
 B
 
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
 6. weitere Fragen
 Zusatzbemerkungen des Gesuchstellers/der Gesuchstellerin
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-Angaben zu Beziehungen in der Schweiz
-Beziehungen in Drittstaaten
-Angaben zu minderjährigen Kindern, die im Asylgesuch
-eingeschlossen sind
-Angaben zu den Nebenidentitäten der Kinder
-Ausweispapiere der Kinder
-
-IV
-
-VII
-
-VIII IX
-
-Flupo
-
-4. Reiseweg
-
-23
-
-Sicherheit
-
-Betreuung
-
-AFIS
-
-142.314
-
-Migration
-
-MIDES-Datenfelder
-
 Dolmetscher/in
 Dauer der Befragung
 Identitätskategorie
 Rückübersetzung des Protokolls, Sprache der Befragung
 
+B
+B
+B
+B
+B
+
 24
-
-SEM
-
-SEM-Partner
-
-I
-
-II
-
-III
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
 
 IV
 
@@ -2502,22 +2588,67 @@ V
 
 VI
 
-A
-A
-A
-A
-
-B
-B
-B
-B
-
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
 
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
 B
 B
 B
@@ -2527,4 +2658,4 @@ Sicherheit
 
 Betreuung
 
-AFIS
+Kanton

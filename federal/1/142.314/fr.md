@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20170415-fr-pdf-a.pdf"
+version: "2019-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20190301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 15 avril 2017)
+du 11 août 1999 (Etat le 1er mars 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -92,21 +92,22 @@ la banque de données «Aide au retour individuelle»;
 h.9 …
 i.
 
-le système d’information destiné aux centres d’enregistrement et de procédure et aux logements dans les aéroports (MIDES);
+le système d’information destiné aux centres de la Confédération10 et aux
+logements dans les aéroports (MIDES);
 
 j.
 
 le système d’information AURORA visé à l’art. 12 de l’ordonnance du
-11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers10;
+11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers11;
 
-k.11 la banque de données sur le pool d’interprètes (DOPO).
-Art. 1b12
+k.12 la banque de données sur le pool d’interprètes (DOPO).
+Art. 1b13
 
-Banque de données Kompass13
+Banque de données Kompass14
 
 1 La banque de données Kompass rassemble des documents contenant des informa-
 
-tions sur les pays de provenance des requérants d’asile.14
+tions sur les pays de provenance des requérants d’asile.15
 2 Elle ne comprend ni donnée sensible ni profil de la personnalité. Si un document
 
 ne provenant pas d’une source publique contient des noms de personnes, il est rendu
@@ -117,7 +118,7 @@ données.
 4 Le
 
 SEM peut rendre accessibles, par une procédure d’appel, les informations
-contenues dans Kompass:15
+contenues dans Kompass:16
 a.
 
 aux autorités cantonales de police des étrangers;
@@ -131,14 +132,11 @@ c.
 
 aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.
 
-Art. 1c16
+Art. 1c17
 
 Administration des prêts
 
 1 L’administration des prêts recense les prêts accordés aux réfugiés reconnus.
-2 Les collaborateurs du SEM chargés de l’administration des prêts ont accès aux
-
-données.
 
 9
 10
@@ -148,10 +146,13 @@ données.
 14
 15
 16
+17
 
 2
 
 Abrogée par le ch. I de l’O du 18 sept. 2015, avec effet au 15 oct. 2015 (RO 2015 3729).
+Nouvelle expression selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le
+1er mars 2019 (RO 2018 2889).
 RS 142.281
 Introduite par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 13 juin 2012
 (RO 2012 2903).
@@ -170,27 +171,30 @@ Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigue
 
 O 3 sur l’asile
 
-Art. 1d17
-Art. 1e18
+2 Les collaborateurs du SEM chargés de l’administration des prêts ont accès aux
+
+données.
+Art. 1d18
+Art. 1e19
 
 Banque de données Finasi
 
 1 La banque de données Finasi contient les données nécessaires au versement des
 
 forfaits conformément aux art. 20, 22, 24, 26, 28 et 31 de l’ordonnance 2 du 11 août
-1999 sur l’asile (OA 2)19 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
-l’intégration des étrangers (OIE)20.
+1999 sur l’asile (OA 2)20 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
+l’intégration des étrangers (OIE)21.
 2 Y figurent les données personnelles de requérants d’asile, de personnes admises à
 
 titre provisoire, de réfugiés et d’apatrides, à savoir leurs nom, prénom, date de
 naissance, nationalité, activité lucrative, numéro personnel, numéro d’assuré AVS et
-numéro OFS de leur commune de domicile.21
+numéro OFS de leur commune de domicile.22
 3 Ces données sont conservées pendant trois ans à des fins de contrôle. Ensuite,
 
 lorsque les Archives fédérales les jugent sans valeur archivistique, elles sont effacées.
 4 Les collaborateurs du SEM chargés du versement des forfaits ont accès aux données.
 
-Art. 1f22
+Art. 1f23
 
 Banque de données sur les cas médicaux
 
@@ -200,7 +204,7 @@ sions concernant les cas médicaux. Elle permet la mise en place d’une procéd
 uniforme pour le traitement des cas médicaux.
 2 Les collaborateurs du SEM chargés des cas médicaux ont accès aux données.
 
-Art. 1g23
+Art. 1g24
 
 Banque de données Aide au retour individuelle
 
@@ -210,8 +214,6 @@ sommes versées aux requérants au titre de l’aide au retour individuelle.
 2 Les collaborateurs du SEM chargés de la surveillance en matière d’aide au retour
 
 individuelle et de son évaluation ont accès à cette banque de données.
-Art. 1h24
-17
 18
 19
 20
@@ -225,22 +227,22 @@ le ch. I de l’O du 22 mars 2017, avec effet au 15 avr. 2017 (RO 2017 2175).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 RS 142.312
-RS 142.205
+[RO 2007 5551, 2013 5351, 2017 6543, 2018 745. RO 2018 3189 art. 30]. Voir actuellement l’art. 15 de l’O du 15 août 2018 (RS 142.205).
 Nouvelle teneur selon le ch. III de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
 (RO 2012 6951).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
-Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin; RO 2008 5421).
-Abrogé par le ch. I de l’O du 18 sept. 2015, avec effet au 15 oct. 2015 (RO 2015 3729).
 
 3
 
 142.314
-Art. 1i25
 
 Migration
+
+Art. 1h25
+Art. 1i26
 
 Système d’information MIDES
 (art. 99a, al. 3, 99b, 99c et 99d, al. 1, LAsi)
@@ -255,7 +257,7 @@ d’accès et les autorisations de traitement des données.
 tionnelles et techniques à prendre pour éviter le traitement non autorisé des données
 et règle la journalisation automatique du traitement des données et la sécurité des
 données.
-Art. 1j26
+Art. 1j27
 
 Banque de données DOPO
 
@@ -279,8 +281,8 @@ suivantes:
 3. les spécialistes des pays de provenance,
 4. les experts LINGUA, et
 5. les collaborateurs LINGUA chargés des auditions,
-6.27 les évaluateurs des prestations d’interprétation,
-7.28 les chargés d’audition dans le pool d’auditeurs.
+6.28 les évaluateurs des prestations d’interprétation,
+7.29 les chargés d’audition dans le pool d’auditeurs.
 
 2 Ont accès à ces données les collaborateurs du SEM qui sont chargés de planifier et
 
@@ -289,25 +291,16 @@ let. c.
 3 Les personnes suivantes peuvent accéder uniquement à leurs propres plans d’inter-
 
 vention:
-
 25
 26
 27
 28
+29
 
 4
 
-a.
-
-les interprètes;
-
-b.
-
-les procès-verbalistes;
-
-c.
-
-les spécialistes des pays de provenance;
+Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin; RO 2008 5421).
+Abrogé par le ch. I de l’O du 18 sept. 2015, avec effet au 15 oct. 2015 (RO 2015 3729).
 Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
 Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 13 juin 2012
@@ -321,6 +314,18 @@ Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 20
 
 O 3 sur l’asile
 
+a.
+
+les interprètes;
+
+b.
+
+les procès-verbalistes;
+
+c.
+
+les spécialistes des pays de provenance;
+
 d.
 
 les experts LINGUA;
@@ -329,12 +334,9 @@ e.
 
 les collaborateurs LINGUA chargés des auditions;
 
-f.29
-
-les évaluateurs des prestations d’interprétation;
-
-g.30 les chargés d’audition dans le pool d’auditeurs;
-h.31 les représentants légaux.
+f.30 les évaluateurs des prestations d’interprétation;
+g.31 les chargés d’audition dans le pool d’auditeurs;
+h.32 les représentants légaux.
 4 La banque de données DOPO dispose d’interfaces avec les systèmes suivants:
 
 a.
@@ -347,7 +349,7 @@ b.
 le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des
 rémunérations conformément à l’al. 1, let. c.
 
-Art. 232
+Art. 233
 
 Interdiction de communiquer des données
 (art. 97, al. 1 et 2 LAsi)
@@ -367,19 +369,11 @@ de voyage
 S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son
 Etat d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit
 pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
-Art. 433
 
-Collaboration avec des autorités de poursuite pénale
-(art. 98a LAsi)
-
-Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1,
-par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés34,
-29
 30
 31
 32
 33
-34
 
 Introduite par le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
 (RO 2015 3729).
@@ -389,19 +383,22 @@ Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2
 (RO 2017 2175).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5611).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5611).
-RS 0.142.30
 
 5
 
 142.314
+Art. 434
 
 Migration
 
+Collaboration avec des autorités de poursuite pénale
+(art. 98a LAsi)
+
+Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1,
+par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés35,
 le SEM transmet aux autorités de poursuite pénale compétentes les informations et
 les moyens de preuve dont il dispose.
-Art. 535
+Art. 536
 
 Données biométriques
 (art. 98b LAsi)
@@ -419,13 +416,13 @@ photographies.
 
 2 L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordon-
 
-nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)36. Les données biométriques sont enregistrées dans le Système
+nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)37. Les données biométriques sont enregistrées dans le Système
 automatique d’identification des empreintes digitales (AFIS), lequel ne contient
 aucune donnée sur la personne.
-Art. 637
+Art. 638
 
 Relevé et traitement des données biométriques
-(art. 99 LAsi et art. 13, al. 2, LDEA38)
+(art. 99 LAsi et art. 13, al. 2, LDEA39)
 
 1 Aucune donnée biométrique concernant des enfants de moins de 14 ans accompa-
 
@@ -444,12 +441,7 @@ numéro de contrôle de la procédure d’asile avant de le renvoyer à fedpol e
 enregistrement séparé comme formulaire d’asile.
 5 Le SEM peut charger des entreprises privées de relever et de traiter des données
 
-biométriques dans les centres d’enregistrement et de procédure39 et dans les aéroports, dans la mesure où ces entreprises peuvent garantir qu’elles respecteront les
-dispositions relatives à la protection des données.
-6 Le SEM met à la disposition des services de police chargés d’une enquête les
-
-données biométriques dont il dispose, si cela s’avère nécessaire pour élucider des
-
+biométriques dans les centres d’enregistrement et de procédure40 et dans les aéro34
 35
 36
 37
@@ -460,24 +452,30 @@ données biométriques dont il dispose, si cela s’avère nécessaire pour élu
 
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5611).
+RS 0.142.30
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5611).
 RS 142.513
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5611).
 RS 142.51
-La désignation de l’unité administrative a été adaptée au 1er fév. 2014 en application de
-l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989).
 
 142.314
 
 O 3 sur l’asile
 
+ports, dans la mesure où ces entreprises peuvent garantir qu’elles respecteront les
+dispositions relatives à la protection des données.
+6 Le SEM met à la disposition des services de police chargés d’une enquête les
+
+données biométriques dont il dispose, si cela s’avère nécessaire pour élucider des
 délits. Les services de police ne sont habilités à transmettre ces données à des autorités étrangères qu’avec l’accord du SEM.
 7 Lorsque les données biométriques relevées par des services de police étrangers
 
 (INTERPOL) concordent avec celles enregistrées par le SEM, ce dernier décide, en
 vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités
 étrangères.
-Art. 6a40
+Art. 6a41
 
 Communication de données personnelles à un Etat non lié par un des
 accords d’association à Dublin
@@ -489,6 +487,7 @@ portant sur les données transmises et leur traitement sont fournies sur les poi
 suivants:
 
 40
+41
 
 a.
 
@@ -535,26 +534,28 @@ k.
 la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière
 illicite.
 
+La désignation de l’unité administrative a été adaptée au 1er fév. 2014 en application de
+l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 
 7
 
 142.314
-Art. 6b41
+Art. 6b42
 
 Migration
 
 Communication de données à un Etat Dublin
 
-1 Dans le cadre de l’application des accords d’association à Dublin42, avant de
+1 Dans le cadre de l’application des accords d’association à Dublin43, avant de
 
 transférer un requérant d’asile vers l’Etat responsable lié par un de ces accords (Etat
 Dublin), le SEM doit transmettre à cet Etat les données suivantes:
 a.
 
 les données personnelles mentionnées à l’annexe VI du règlement (CE)
-n° 1560/200343; et
+n° 1560/200344; et
 
 b.
 
@@ -567,10 +568,10 @@ sionnels de la santé ou personnes soumises à un secret professionnel équivale
 seulement avec le consentement exprès de la personne concernée ou de son représentant. Si la personne concernée n’est pas en mesure de donner son consentement
 pour des raisons physiques ou légales, des données la concernant peuvent exceptionnellement être transmises sans son consentement exprès si la protection de ses
 intérêts vitaux ou de ceux d’un tiers l’exige.
-3 La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/201344 et les
+3 La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/201345 et les
 
 art. 8, par. 3, et 15a du règlement (CE) n° 1560/2003.
-Art. 7 et 845
+Art. 7 et 846
 Art. 9
 
 Communication dans des cas particuliers
@@ -583,14 +584,14 @@ ration, des cantons et des communes ainsi qu’à des organisations privées, le
 particuliers. A titre exceptionnel, l’adresse d’une personne peut être communiquée
 lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
 
-41
-
 42
-43
 
+43
 44
 
 45
+
+46
 
 8
 
@@ -624,7 +625,7 @@ l’objectif défini en la matière par la loi.
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 1146
+Art. 1147
 
 Expert en empreintes digitales
 (art. 102ater LAsi)
@@ -648,7 +649,7 @@ délai de trois jours ouvrables.
 
 5 Les Services AFIS ADN vérifient également les empreintes digitales:
 
-46
+47
 
 a.
 
@@ -670,7 +671,7 @@ raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depu
 9
 
 142.314
-Art. 11a47
+Art. 11a48
 
 Migration
 
@@ -703,26 +704,26 @@ fait connaître ses motifs.
 indications nécessaires à l’identification de la personne visées à l’al. 1,
 empreintes digitales comprises, sont effacées immédiatement après le traitement de
 la demande.
-Art. 11b48
+Art. 11b49
 
 Responsabilité en lien avec l’exploitation d’Eurodac
 
 La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la
-loi du 14 mars 1958 sur la responsabilité49, notamment par ses art. 19a à 19c, qui
+loi du 14 mars 1958 sur la responsabilité50, notamment par ses art. 19a à 19c, qui
 s’appliquent par analogie.
-Art. 11c50
+Art. 11c51
 
 Surveillance du traitement des données Eurodac
 
 1 Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de
 
 la protection des données; il est le point de contact national de ce dernier.
-47
-
 48
 
 49
+
 50
+51
 
 10
 
@@ -746,9 +747,9 @@ O 3 sur l’asile
 
 2 Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règle-
 
-ment (UE) n° 603/201351. Il est chargé de remplir les tâches définies dans ces
+ment (UE) n° 603/201352. Il est chargé de remplir les tâches définies dans ces
 articles.
-Art. 1252
+Art. 1253
 
 Sécurité des données
 
@@ -756,17 +757,17 @@ La sécurité des données est régie par:
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données53;
+données54;
 
 b.
 
 le chapitre de l’ordonnance du 9 décembre 2011 sur l’informatique dans
-l’administration fédérale54 relatif à la sécurité informatique;
+l’administration fédérale55 relatif à la sécurité informatique;
 
 c.
 
 les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des
-TIC dans l’administration fédérale55.
+TIC dans l’administration fédérale56.
 
 Art. 13
 
@@ -777,22 +778,22 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 …56
+1 …57
 2 Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
 
 qu’à des organisations privées des données personnelles à des fins relevant de la
 recherche et de la planification. Le nom des personnes concernées ne doit pas être
 fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être
 publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
-51
-
 52
 
 53
+
 54
 55
-
 56
+
+57
 
 Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif
 à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de
@@ -830,9 +831,9 @@ La présente ordonnance entre en vigueur le 1er octobre 1999.
 O 3 sur l’asile
 
 142.314
-Annexes 1 et 257
+Annexes 1 et 258
 
-57
+58
 
 Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
 central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
@@ -846,9 +847,9 @@ Migration
 Annexe 3
 
 Modification du droit en vigueur
-…58
+…59
 
-58
+59
 
 14
 
@@ -857,24 +858,24 @@ Les mod. peuvent être consultées au RO 1999 2351.
 O 3 sur l’asile
 
 142.314
-Annexe 459
+Annexe 460
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-59
 60
 61
 62
 63
+64
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)60;
+Etat membre ou en Suisse (AAD)61;
 
 b.
 
@@ -882,21 +883,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège61;
+d’asile introduite en Suisse, en Islande ou en Norvège62;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse62;
+présentée dans un Etat membre ou en Suisse63;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse63.
+Membre ou en Suisse64.
 
 Introduite par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -911,11 +912,11 @@ RS 0.142.395.141
 
 Migration
 
-Annexe 564
+Annexe 565
 (art. 1i al. 2)
 
-Niveaux d’accès et autorisations de traitement des données dans
-le système d’information MIDES
+Niveaux d’accès et autorisations de traitement des données
+dans le système d’information MIDES
 Légende
 Niveaux d’accès:
 A:
@@ -926,24 +927,29 @@ B:
 
 Traiter
 
-Vide: Pas d’accès
+Vide:
+
+Pas d’accès
+
 Unités organisationnelles:
-AFIS:
-
-Collaborateurs externes qui travaillent avec AFIS-Lifescan
-
 Encadrement: Collaborateurs externes du domaine Encadrement
+
+65
+
+16
+
 Flupo:
 
 Police aéroportuaire
 
-Sécurité:
+Canton:
 
-Collaborateurs externes du domaine Sécurité
+Collaborateurs des centres cantonaux ou communaux visés à
+l’art. 24d LAsi
 
 SEM:
 
-Secrétariat d’Etat aux migrations
+Secrétariat d’État aux migrations
 
 – I:
 
@@ -955,15 +961,15 @@ Secrétariat
 
 – III:
 
-Direction Centre d’enregistrement et de procédure (CEP)
+Direction des centres de la Confédération
 
 – IV:
 
-Bureau de répartition
+Répartition/attribution
 
 – V:
 
-Centrale CEP
+Centrale
 
 – VI:
 
@@ -971,7 +977,7 @@ Collaborateurs spécialisés du domaine de l’asile
 
 – VII:
 
-Domaine Echange de données et identification
+Domaine Identification
 
 – VIII:
 
@@ -981,13 +987,12 @@ Domaine Saisie et mise à jour des données
 
 Domaine Analyses linguistiques
 
-64
+Sécurité:
 
-16
+Collaborateurs externes du domaine Sécurité
 
-Introduite par le ch. II de l’O du 24 nov. 2010 (RO 2010 5775). Mise à jour selon le
-ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien
-avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er oct. 2015 (RO 2015 1849).
+Introduite par le ch. II de l’O du 24 nov. 2010 (RO 2010 5775). Nouvelle teneur selon le
+ch. II de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2889).
 
 142.314
 
@@ -996,27 +1001,6 @@ O 3 sur l’asile
 Catalogue des données MIDES
 Champs de données MIDES
 
-1. Données de base
-Nom
-Prénom
-Date et heure du dépôt de la demande d’asile
-No SYMIC
-No personnel MIDES
-No de dossier Asile
-Catégorie d’asile – statut
-No de contrôle personnel (PCN)
-Identification
-Code Dublin
-Date de naissance
-Sexe
-Nationalité
-Langue
-Deuxième langue
-Etat civil
-Représentant légal
-
-17
-
 SEM
 
 Partenaires du SEM
@@ -1033,27 +1017,155 @@ V
 
 VI
 
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
 VII
 
-VIII IX
+VIII
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+IX
 
 Flupo
 
@@ -1061,352 +1173,100 @@ Sécurité
 
 Encadrement
 
-AFIS
+Canton
 
+B
+B
+B
 A
+A
+A
+B
+A
+B
+A
+B
+B
+B
+B
+B
+B
 A
 
 B
 B
-
+B
+A
+A
+A
+B
+A
+A
+A
 B
 B
-
-A
-A
-
-A
-A
-
 B
-
 B
-
-A
-
-A
-
-A
-
 B
-
-A
-
 B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
 A
 
 A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
 A
-
 A
-
-B
-
-B
-
 A
-
 A
-
 A
-
-B
-
 A
-
-B
-
-B
-
 A
-
 A
-
-B
-
-B
-
 A
-
 A
-
 A
-
-B
-
 A
-
-B
-
-B
-
 A
-
 A
-
-B
-
-B
-
 A
-
 A
 
 A
-
-B
-
 A
-
-B
-
-B
-
 A
-
 A
-
-B
-
-B
-
 A
-
 A
-
 A
-
-B
-
 A
-
-B
-
-B
-
 A
-
 A
-
-B
-
-B
-
 A
-
 A
-
 A
-
 A
-
 A
-
 A
-
 A
 
-A
+1. Données de base
 
-A
+Nom
+Prénom
+Date et heure du dépôt de la demande d’asile
+N° SYMIC
+N° personnel MIDES
+N° de dossier Asile
+Catégorie d’asile – statut
+N° de contrôle personnel (PCN)
+Identification
+Requérant dans le processus Dublin
+Date de naissance
+Sexe
+Nationalité
+Langue maternelle
+Deuxième langue
+État civil
+Représentant juridique
+17
 
 142.314
 
@@ -1415,9 +1275,11 @@ Migration
 Champs de données MIDES
 
 SEM
-I
 
 Partenaires du SEM
+
+I
+
 II
 
 III
@@ -1430,149 +1292,73 @@ VI
 
 VII
 
-VIII IX
+VIII
 
-Flupo
-
-Sécurité
-
-Encadrement
-
-AFIS
-
+B
+B
+B
+B
+B
+B
+B
 B
 
 B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 B
-
+B
+B
+B
+B
+B
 B
 
 A
-
+A
+A
+A
+A
+A
+A
 A
 
 A
-
+A
+A
+A
+A
 A
 
 A
-
+A
+A
+A
+A
 A
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+B
 B
 
 A
-
+A
+A
+A
+A
 A
 
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-Pré-enregistrement
 Date du pré-enregistrement
 Date de confirmation du pré-enregistrement
 
@@ -1591,95 +1377,41 @@ A
 A
 A
 
-A
-A
+Accueil préliminaire
+Cas médical (drapeau)
+Organisation familiale
 
 B
 B
 
-A
-A
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
 
 Entrée
-Date d’entrée CEP
+Date d’entrée centre de la Confédération
 Date de la demande d’asile (ouverture procédure)
-Entrée provisoire
 
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-Transfert
-Date prévue pour le transfert
-Transfert effectué
-Lieu avant transfert
-Date du transfert
-
-B
-B
 B
 B
 
 B
 B
-B
-B
 
-A
-A
 A
 A
 
 A
 A
-A
-A
 
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
 A
 A
 
@@ -1688,10 +1420,103 @@ Type de personne (personne principale/personne secondaire)
 Type de relation
 Statut de la personne
 Statut de la dactyloscopie
-Statut mesures sanitaires à la frontière
+Statut mesures médicales
+Photographie
+Empreintes digitales
+
+IX
+
+Flupo
+
+Sécurité
+
+Encadrement
+
+Canton
+
+A
+A
+A
+A
+A
+A
+B
+B
+
+A
+B
+B
+A
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+B
+A
+
+A
+A
+A
+A
+B
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
 2. Hébergement
+Pré-enregistrement
 
 18
+
+A
+A
 
 142.314
 
@@ -1709,76 +1534,115 @@ II
 
 III
 
+Entrée provisoire
+Type d’hébergement
+Adresse de l‘hébergement
+
+B
+B
+B
+
+B
+B
+B
+
+Transfert
+Date prévue pour le transfert
+Transfert effectué
+Lieu avant transfert
+Date du transfert
 Date d’arrivée du transfert
 Remarque transfert
 
 B
 B
-
+B
+B
 B
 B
 
 Disparition
 Date de la disparition
 
+V
+
+VI
+
+VII
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
 B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+B
+
+A
 
 Départ
 Date de départ
 Remarque au canton
 Canton de départ
 Heure d’arrivée dans le canton
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
 3. Affaires
-Collaborateur chargé de la saisie (indication numéro d’identification/sigle)
-Collaborateur responsable
-Genre d’affaire
-Date d’enregistrement de l’affaire
-Date statistique de l’affaire
-Synchronisation SYMIC
-Possible affaire SYMIC
-Date de l’événement (audition)
-Genre de règlement
+Collaborateur chargé de la saisie (indication du numéro
+
+B
+
+B
+
 19
 
 IV
 
-V
+VIII
 
-VI
-
-A
-A
-
-A
-A
-
-B
-
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-VII
-
-VIII IX
+IX
 
 Flupo
 
@@ -1786,44 +1650,8 @@ Sécurité
 
 Encadrement
 
-A
-A
+Canton
 
-A
-A
-
-B
-B
-
-A
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -1831,29 +1659,29 @@ A
 B
 B
 B
-B
+
+A
+A
+A
+
+A
+A
+A
 
 A
 A
 A
 A
-
-B
-
+A
 A
 
 A
-
+A
+A
+A
+A
 A
 
-A
-
-A
-
-A
-
-B
-B
 B
 B
 B
@@ -1867,6 +1695,28 @@ A
 A
 A
 A
+
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+A
 A
 A
 
@@ -1874,6 +1724,7 @@ A
 A
 A
 A
+
 A
 A
 A
@@ -1883,21 +1734,35 @@ A
 A
 A
 A
-A
-A
-A
-A
+
+B
+B
+B
+B
 
 A
 A
 A
 A
-A
-A
-A
+
+B
+B
+B
+B
+
 A
 
-AFIS
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 142.314
 
@@ -1915,6 +1780,15 @@ II
 
 III
 
+d’identification ou sigle)
+Collaborateur responsable
+Genre d’affaire
+Date d’enregistrement de l’affaire
+Date statistique de l’affaire
+Synchronisation SYMIC
+Possible affaire SYMIC
+Date de l’événement (audition)
+Genre de règlement
 Date du règlement
 Type d’annulation
 Date de l’annulation
@@ -1932,7 +1806,6 @@ B
 B
 B
 B
-
 B
 B
 B
@@ -1942,6 +1815,31 @@ B
 B
 B
 
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -1956,44 +1854,6 @@ Données de référence
 
 B
 
-A
-
-5. Gestion des sorties
-Historique des sorties
-Interdiction de sortie
-Sortie extraordinaire
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-6. Décisions de non-entrée en matière/Gestion des délais
-Date de notification NEM
-Ultime délai de recours
-Date de la disparition
-Date d’entrée du recours au Tribunal administratif fédéral
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-A
-A
 A
 
 20
@@ -2012,7 +1872,6 @@ A
 A
 A
 A
-
 A
 A
 A
@@ -2022,14 +1881,18 @@ A
 A
 A
 
-B
-B
-B
 A
 A
 A
 A
-
+A
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -2037,21 +1900,34 @@ A
 
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 Sécurité
 
 Encadrement
 
-B
-B
-B
-
-B
-B
-B
+Canton
 
 A
 A
@@ -2061,20 +1937,14 @@ A
 A
 A
 A
-
-B
-B
-B
-
-B
-B
-B
 A
 A
 A
 A
-
-AFIS
+A
+A
+A
+A
 
 142.314
 
@@ -2092,22 +1962,79 @@ II
 
 III
 
-(TAF)
+5. Gestion des sorties
+Historique des sorties
+Interdiction de sortie
+Sortie extraordinaire
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+6. Décisions/Gestion des délais
+Date de notification décision
+Ultime délai de recours
+Date de la disparition
+Date d’entrée du recours au Tribunal administratif fédéral (TAF)
 Date pour l’arrêt du TAF
 Entrée en force de l’arrêt du TAF
 
 B
 B
+B
+B
+B
+B
 
 B
 B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 7. Procès-verbal de l’audition sur la personne
 Chargé d’audition
 Date de l’audition
 Langue de l’audition
 Indications sur la feuille d’information
-Indications sur la représentation légale
+Indications sur la représentation juridique
 Indications sur l’interprète
 
 B
@@ -2117,20 +2044,34 @@ B
 B
 B
 
-1. Identité
-Clan/tribu/caste
-Nom de jeune fille
-Lieu de naissance
-Ethnie
-Deuxième nationalité
-Nationalité à la naissance
-Code de provenance
-Etat civil depuis:
-Indications sur le partenaire
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 B
 B
 B
+B
+B
+B
+
 B
 B
 B
@@ -2146,114 +2087,43 @@ V
 
 VI
 
+B
+B
+B
+
 VII
 
-VIII IX
+VIII
+
+B
+B
+B
+
+IX
 
 Flupo
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
 
 Sécurité
 
 Encadrement
 
-AFIS
+Canton
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
 
 142.314
 
@@ -2261,6 +2131,16 @@ Migration
 
 Champs de données MIDES
 
+1. Identité
+Clan/tribu/caste
+Nom de jeune fille
+Lieu de naissance
+Ethnie
+Deuxième nationalité
+Nationalité à la naissance
+Code de provenance
+Etat civil depuis:
+Indications sur le partenaire
 Religion
 Identité secondaire
 Indications sur le père
@@ -2271,16 +2151,6 @@ Langues du père
 Langues de la mère
 Niveau scolaire/formation, métier
 Dernière activité exercée
-Moyens à disposition en francs suisses
-Moyens à disposition en devises étrangères
-2. Séjours
-Dernier lieu de domicile dans le pays d’origine
-Dernière adresse officielle dans le pays d’origine
-Séjour antérieur en Suisse
-Séjour antérieur à l’étranger (hors Suisse)
-Demande d’asile antérieure dans un pays tiers/ représentation pays tiers
-Demande d’asile antérieure en Suisse/représentation suisse
-
 22
 
 SEM
@@ -2305,7 +2175,67 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
 
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+IV
+
+V
+
+VI
+
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -2321,6 +2251,101 @@ A
 
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+VII
+
+VIII
+
+IX
+
+Flupo
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+Sécurité
+
+Encadrement
+
+Canton
+
+142.314
+
+O 3 sur l’asile
+
+Champs de données MIDES
+
+Moyens à disposition en francs suisses
+Moyens à disposition en devises étrangères
+2. Séjours
+Dernière adresse officielle dans le pays d’origine
+Séjour antérieur en Suisse
+Séjour antérieur à l’étranger (hors Suisse)
+Demande d’asile antérieure dans un pays tiers /
+représentation pays tiers
+Demande d’asile antérieure en Suisse/représentation suisse
+Dernière adresse officielle dans le pays d’origine
+3. Relations
+Dans le pays d’origine
+En Suisse
+Indications sur les relations en Suisse
+Relations dans des pays tiers
+Indications sur les mineurs inclus dans la demande d’asile
+Indications sur les identités secondaires des enfants
+Documents d’identité des enfants
+
+23
+
+SEM
+
+Partenaires du SEM
+
+I
+
+II
+
+III
+
+B
+B
+
+B
+B
+
 B
 B
 B
@@ -2334,15 +2359,83 @@ VI
 
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
 
 A
 A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+
 A
 A
 A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
 A
 A
 A
@@ -2358,17 +2451,7 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
 
-B
-B
-B
-B
-B
 B
 B
 B
@@ -2383,62 +2466,17 @@ B
 B
 B
 B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-B
-
 B
 
 Sécurité
 
 Encadrement
 
-AFIS
+Canton
 
 142.314
 
-O 3 sur l’asile
+Migration
 
 Champs de données MIDES
 
@@ -2451,31 +2489,6 @@ I
 II
 
 III
-
-3. Relations
-Dans le pays d’origine
-En Suisse
-Indications sur les relations en Suisse
-Relations dans des pays tiers
-Indications sur les mineurs inclus dans la demande d’asile
-Indications sur les identités secondaires des enfants
-Documents d’identité des enfants
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
 
 4. Itinéraire de voyage
 Date de départ du pays d’origine
@@ -2492,6 +2505,12 @@ B
 B
 B
 
+B
+B
+B
+B
+B
+
 5. Motifs de la demande d’asile
 Départ/motifs de la demande d’asile
 Moyens de preuve
@@ -2501,119 +2520,6 @@ B
 B
 B
 
-23
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII IX
-
-Flupo
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-Sécurité
-
-Encadrement
-
-AFIS
-
-142.314
-
-Migration
-
-Champs de données MIDES
-
 6. Autres questions
 Remarques complémentaires du requérant
 Interprète
@@ -2621,35 +2527,13 @@ Durée de l’audition
 Catégorie d’identité
 Retraduction du procès-verbal, langue de l’audition
 
+B
+B
+B
+B
+B
+
 24
-
-SEM
-
-Partenaires du SEM
-
-I
-
-II
-
-III
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
 
 IV
 
@@ -2657,23 +2541,85 @@ V
 
 VI
 
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
 VII
 
-VIII IX
+VIII
+
+IX
 
 Flupo
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
 
 B
 B
@@ -2685,4 +2631,4 @@ Sécurité
 
 Encadrement
 
-AFIS
+Canton
