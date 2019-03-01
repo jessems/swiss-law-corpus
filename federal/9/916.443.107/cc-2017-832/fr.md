@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2019-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190220-fr-pdf-a.pdf"
+version: "2019-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 20 février 2019)
+du 18 décembre 2017 (Etat le 2 mars 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -246,7 +246,7 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2019/246, JO L 40 du 12.2.2019, p. 78.
+(UE) 2019/315, JO L 51 du 22.2.2019, p. 53.
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États
 membres concernés dans les quatre parties ci-après en fonction du risque d’introduction du virus de la peste porcine africaine:
@@ -282,8 +282,9 @@ Lettonie
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 fév. 2019, en vigueur depuis le
-20 fév. 2019 (RO 2019 693).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 fév. 2019 (RO 2019 693). Mise à
+jour selon le ch. I de l’O de l’OSAV du 28 fév. 2019, en vigueur depuis le 2 mars 2019
+(RO 2019 765).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
