@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/211.1-100.html"
+version: "2019-03-04"
+source: "https://zh.odat.ch/cc/211.1-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1438,7 +1438,7 @@ Von einer Ordnungsbusse wird abgesehen und eine Verzeigung erstattet, wenn
 
 ###### § 199 Gebührenverordnungen
 
-<sup>1</sup> Das Obergericht erlässt eine Gebührenverordnung für die Gerichte und die Schlichtungsbehörden. Es legt die Verordnung dem Kantonsrat zur Genehmigung vor.
+<sup>1</sup> Das Obergericht erlässt Gebührenverordnungen für die Gerichte und die Schlichtungsbehörden sowie für die Aufgaben des Gemeindeammanns. Es legt die Verordnungen dem Kantonsrat zur Genehmigung vor.[^57]
 
 <sup>2</sup> Der Regierungsrat erlässt für die Oberstaatsanwaltschaft, die Staatsanwaltschaften, die Oberjugendanwaltschaft, die Jugendanwaltschaften und die Statthalterämter Gebührenverordnungen.
 
@@ -1606,5 +1606,6 @@ Wer im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2015 als Mitg
 [^54]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
 [^55]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
 [^56]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^57]: SR 741.03.
-[^58]: SR 741.031.
+[^57]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 148; ABl 2017-09-15). In Kraft seit 4. März 2019.
+[^58]: SR 741.03.
+[^59]: SR 741.031.
