@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/169819/fr"
+version: "2019-03-06"
+source: "https://www.lexfind.ch/tolv/169820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -187,7 +187,7 @@ c) l'office cantonal de la détention, auquel est rattaché le service des mesur
 d) l'office cantonal de la population et des migrations, qui comprend :
 1° le service Suisses,
 2° le service étrangers,
-3° le service asile et départ,
+3° le service protection, asile et retour, (6)
 4° le service état civil et légalisations;
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
 1° le service de la protection civile et des affaires militaires,
@@ -210,10 +210,11 @@ h) la direction générale de la santé, qui comprend :
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal;
-4° le service de la planification et du réseau de soins.
+4° le service du réseau de soins, (6)
+5° le service de la santé numérique, de l'économie de la santé et de la planification. (6)
+
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les offices communaux de l'état civil;
-
 b) le corps de musique officiel de Landwehr;
 c) la caisse cantonale genevoise de chômage;
 d) les établissements médico-sociaux (EMS);
@@ -311,9 +312,9 @@ f) l’office cantonal des systèmes d’information et du numérique, qui compr
 4° la direction des services transversaux.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
+
 b) la Compagnie générale de navigation sur le Lac Léman (CGN);
 c) la Fondation des parkings (FP);
-
 d) l’Aéroport international de Genève.(2)
 Art. 8 (5) Développement économique (DDE)
 1 Le département du développement économique comprend :
@@ -350,7 +351,7 @@ b) l'office de l'action, de l'insertion et de l'intégration sociales, qui compr
 5° le service des bourses et prêts d’études,
 6° le bureau de l'intégration des étrangers; (4)
 c) l’office cantonal de la culture et du sport; (3)
-d) le service de surveillance des communes. (5)
+d) le service des affaires communales. (6)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assurance-invalidité, allocations pour perte de gain; service cantonal d’allocations
@@ -422,8 +423,10 @@ Entrée en vigueur
 01.01.2019
 
 23.01.2019
+27.02.2019
 
 01.02.2019
+06.03.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -436,3 +439,4 @@ a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
 n.t. : 9/1b phr. 1, 9/2g;
 a. : 9/1d
 5. n. : 3/1g, 3/1h; n.t. : 1/1d, 1/1g, 5, 8, 9/1d
+6. n. : 5/1h 5°; n.t. : 5/1d 3°, 5/1h 4°, 9/1d
