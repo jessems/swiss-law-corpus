@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20180227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20180227-de-pdf-a.pdf"
+version: "2019-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20190307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20190307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 27. Februar 2018)
+vom 19. März 2002 (Stand am 7. März 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -304,18 +304,18 @@ und 280 mm beträgt und die nicht verändert wurden, um körperliche
 Schmerzen oder Leiden zu verursachen.
 11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
 
-5
+12
+
+Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
+Elektroschock-Schilden, Elektroschockern (Paralyser) und Elektroschock5
 
 946.209.2
-12
 
 Aussenhandel
 
-Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
+Pfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
-
 13
 
 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
@@ -357,8 +357,8 @@ richten
 15
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 757 1219 3283,
-2014 633, 2018 947). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
-Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2014 633, 2018 947, 2019 855). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 7
 
