@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2018-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20180227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20180227-fr-pdf-a.pdf"
+version: "2019-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20190307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20190307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 27 février 2018)
+du 19 mars 2002 (Etat le 7 mars 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -356,9 +356,11 @@ par les sanctions financières
 
 15
 
-Non publiée au RO (RO 2013 255 757 1219 3283, 2014 633, 2018 947). Le texte de
-l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
-Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 757 1219 3283, 2014 633, 2018 947, 2019 855). Le
+texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
+économique > Relations économiques > Contrôles à l’exportation et sanctions >
+Sanctions/Embargos > Sanctions de la Suisse
 
 7
 
