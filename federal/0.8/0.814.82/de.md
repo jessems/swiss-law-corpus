@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2018-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20181002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20181002-de-pdf-a.pdf"
+version: "2019-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2017
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 2. Oktober 2018)
+(Stand am 8. März 2019)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2294,7 +2294,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 2. Oktober 20188
+Geltungsbereich am 8. März 20198
 Vertragsstaaten
 
 Ratifikation
@@ -2325,6 +2325,7 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Eswatini
 Europäische Union*
 Finnland
 Frankreich
@@ -2332,6 +2333,7 @@ Gabun
 Gambia
 Ghana
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien*
@@ -2340,8 +2342,6 @@ Iran*
 Island
 Jamaika*
 Japan
-Jordanien
-Kanada*
 
 2. Mai
 2017 B
@@ -2383,6 +2383,7 @@ Kanada*
 2017 B
 21. Juni
 2017 B
+21. September 2016 B
 18. Mai
 2017
 1. Juni
@@ -2395,6 +2396,8 @@ Kanada*
 2017
 21. Oktober
 2014
+22. Oktober
+2018
 24. September 2014
 22. März
 2017
@@ -2409,9 +2412,6 @@ Kanada*
 2017
 2. Februar
 2016
-12. November 2015
-7. April
-2017
 
 16. August
 2017
@@ -2455,6 +2455,8 @@ Kanada*
 19. September 2017
 16. August
 2017
+16. August
+2017
 30. August
 2017
 13. September 2017
@@ -2466,6 +2468,8 @@ Kanada*
 2017
 16. August
 2017
+20. Januar
+2019
 16. August
 2017
 16. August
@@ -2479,15 +2483,10 @@ Kanada*
 2017
 16. August
 2017
-16. August
-2017
-16. August
-2017
 
 8
 
-AS 2017 3917 5133, 2018 1353 3439. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3917 5133, 2018 1353 3439, 2019 967. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 47
 
@@ -2502,6 +2501,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jordanien
+Kanada*
 Kiribati
 Kroatien
 Kuba*
@@ -2516,6 +2517,7 @@ Luxemburg
 Madagaskar
 Mali
 Malta
+Marshallinseln
 Mauretanien
 Mauritius*
 Mexiko
@@ -2539,15 +2541,15 @@ Rumänien
 Sambia
 Samoa
 São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
 Seychellen*
-Sierra Leone
-Singapur
-Slowakei
-Slowenien
 
+12. November 2015
+7. April
+2017
 28. Juli
 2017 B
 25. September 2017
@@ -2571,6 +2573,8 @@ Slowenien
 2016
 18. Mai
 2017
+29. Januar
+2019 B
 18. August
 2015
 21. September 2017
@@ -2610,6 +2614,8 @@ Slowenien
 24. September 2015
 30. August
 2018 B
+27. Februar
+2019 B
 18. Mai
 2017
 25. Mai
@@ -2618,13 +2624,11 @@ Slowenien
 2016
 13. Januar
 2015
-1. November 2016
-22. September 2017
-31. Mai
-2017
-23. Juni
-2017
 
+16. August
+2017
+16. August
+2017
 26. Oktober
 2017
 24. Dezember 2017
@@ -2649,6 +2653,8 @@ Slowenien
 2017
 16. August
 2017
+29. April
+2019
 16. August
 2017
 20. Dezember 2017
@@ -2685,6 +2691,8 @@ Slowenien
 16. August
 2017
 28. November 2018
+28. Mai
+2019
 16. August
 2017
 16. August
@@ -2693,12 +2701,6 @@ Slowenien
 2017
 16. August
 2017
-16. August
-2017
-21. Dezember 2017
-29. August
-2017
-21. September 2017
 
 48
 
@@ -2713,41 +2715,58 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
 Sri Lanka
 St. Kitts und Nevis
+St. Lucia
 Suriname*
-Swasiland
 Syrien
 Thailand*
 Togo
+Tonga
 Tschad
 Tschechische Republik*
 Ungarn
 Uruguay
+Vanuatu
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
 
+1. November 2016
+22. September 2017
+31. Mai
+2017
+23. Juni
+2017
 19. Juni
 2017
 24. Mai
 2017 B
+23. Januar
+2019 B
 2. August
 2018 B
-21. September 2016 B
 26. Juli
 2017
 22. Juni
 2017 B
 3. Februar
 2017
+22. Oktober
+2018 B
 24. September 2015
 19. Juni
 2017
 18. Mai
 2017
 24. September 2014
+16. Oktober
+2018 B
 27. April
 2015
 23. März
@@ -2756,18 +2775,26 @@ Vietnam
 23. Juni
 2017
 
+16. August
+2017
+21. Dezember 2017
+29. August
+2017
+21. September 2017
 17. September 2017
 22. August
 2017
+23. April
+2019
 31. Oktober
 2018
-16. August
-2017
 24. Oktober
 2017
 20. September 2017
 16. August
 2017
+20. Januar
+2019
 16. August
 2017
 17. September 2017
@@ -2775,6 +2802,8 @@ Vietnam
 2017
 16. August
 2017
+14. Januar
+2019
 16. August
 2017
 21. Juni
