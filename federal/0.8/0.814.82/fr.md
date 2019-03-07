@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2018-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20181002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20181002-fr-pdf-a.pdf"
+version: "2019-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,12 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 2017
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 2 octobre 2018)
+(Etat le 8 mars 2019)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
 mondiale vu sa propagation atmosphérique à longue distance, sa persistance dans
-l’environnement dès lors qu’il a été introduit par l’homme, son potentiel de bioaccumulation dans les écosystèmes et ses effets néfastes importants sur la santé
-humaine et l’environnement,
+l’environnement dès lors qu’il a été introduit par l’homme, son potentiel de bioaccumulation dans les écosystèmes et ses effets néfastes importants sur la santé humaine et l’environnement,
 rappelant la décision 25/5 adoptée le 20 février 2009 par le Conseil d’administration
 du Programme des Nations Unies pour l’environnement, demandant d’engager une
 action internationale pour gérer le mercure de manière efficiente, effective et cohérente,
@@ -120,8 +119,7 @@ Mercure. Conv. de Minamata
 dence sur l’environnement dans son ensemble, en tenant compte des paramètres économiques et techniques entrant en considération pour une Partie
 donnée ou une installation donnée située sur le territoire de cette Partie.
 Dans ce contexte:
-i) par «meilleures», on entend les techniques les plus efficaces pour
-atteindre un niveau général élevé de protection de l’environnement dans
+i) par «meilleures», on entend les techniques les plus efficaces pour atteindre un niveau général élevé de protection de l’environnement dans
 son ensemble,
 ii) par techniques «disponibles», on entend, s’agissant d’une Partie donnée
 et d’une installation donnée située sur le territoire de cette Partie, les
@@ -159,8 +157,7 @@ duquel la Convention est en vigueur;
 
 h)
 
-par «Parties présentes et votantes», on entend les Parties présentes qui
-expriment un vote affirmatif ou négatif à une réunion des Parties;
+par «Parties présentes et votantes», on entend les Parties présentes qui expriment un vote affirmatif ou négatif à une réunion des Parties;
 
 i)
 
@@ -196,9 +193,7 @@ d’au moins 95 % en poids, et
 
 b)
 
-le terme «composés du mercure» désigne le chlorure de mercure (I) ou
-calomel, l’oxyde de mercure (II), le sulfate de mercure (II), le nitrate de
-mercure (II), le cinabre et le sulfure de mercure.
+le terme «composés du mercure» désigne le chlorure de mercure (I) ou calomel, l’oxyde de mercure (II), le sulfate de mercure (II), le nitrate de mercure (II), le cinabre et le sulfure de mercure.
 
 2. Les dispositions du présent article ne s’appliquent pas:
 a)
@@ -208,9 +203,8 @@ aux quantités de mercure ou de composés du mercure destinées à être utilis�
 b)
 
 au mercure et aux composés du mercure naturellement présents à l’état de
-traces dans des produits tels que certains métaux, minerais ou produits minéraux sans mercure, dont le charbon, ou dans des produits dérivés de ces
-matériaux, ni aux quantités présentes non intentionnellement à l’état de
-traces dans des produits chimiques;
+traces dans des produits tels que certains métaux, minerais ou produits minéraux sans mercure, dont le charbon, ou dans des produits dérivés de ces matériaux, ni aux quantités présentes non intentionnellement à l’état de traces
+dans des produits chimiques;
 
 c)
 
@@ -244,13 +238,11 @@ Mercure. Conv. de Minamata
 
 0.814.82
 
-des opérations qui ne débouchent pas sur la récupération, le recyclage, la
-régénération, la réutilisation directe ou toute autre utilisation.
+des opérations qui ne débouchent pas sur la récupération, le recyclage, la régénération, la réutilisation directe ou toute autre utilisation.
 6. Chaque Partie fait en sorte qu’il n’y ait aucune exportation de mercure sauf:
 a)
 
-à destination d’une Partie qui a donné son consentement écrit à la Partie
-exportatrice, et uniquement en vue:
+à destination d’une Partie qui a donné son consentement écrit à la Partie exportatrice, et uniquement en vue:
 i) d’une utilisation permise à la Partie importatrice dans le cadre de la présente Convention, ou
 ii) d’un stockage provisoire écologiquement rationnel comme indiqué à
 l’art. 10, ou
@@ -285,7 +277,7 @@ recommandations à la Conférence des Parties, selon qu’il convient.
 10. Il est possible de recourir à la procédure visée au par. 9 jusqu’à la conclusion de
 la deuxième réunion de la Conférence des Parties. Après cette réunion, il ne sera
 plus possible de recourir à la procédure susmentionnée, à moins que la Conférence
-des Parties en décide autrement à la majorité simple des Parties présentes et
+des Parties en décide autrement à la majorité simple des Parties présentes et vo-
 
 5
 
@@ -293,8 +285,8 @@ des Parties en décide autrement à la majorité simple des Parties présentes e
 
 Protection de l’équilibre écologique
 
-votantes, sauf pour une Partie qui a fourni une notification au titre du par. 9 avant la
-fin de la deuxième réunion de la Conférence des Parties.
+tantes, sauf pour une Partie qui a fourni une notification au titre du par. 9 avant la fin
+de la deuxième réunion de la Conférence des Parties.
 11. Chaque Partie fait figurer dans ses rapports transmis conformément à l’art. 21
 des informations montrant que les exigences du présent article ont été respectées.
 12. La Conférence des Parties énonce, à sa première réunion, des orientations
@@ -423,8 +415,7 @@ composés du mercure provenant de ces installations;
 
 b)
 
-fait figurer dans les rapports qu’elle soumet conformément à l’art. 21 des
-informations sur les mesures prises en application du présent paragraphe, et
+fait figurer dans les rapports qu’elle soumet conformément à l’art. 21 des informations sur les mesures prises en application du présent paragraphe, et
 
 c)
 
@@ -540,8 +531,7 @@ procédés de remplacement qui ne font pas appel au mercure ou en consomment moi
 
 c)
 
-les activités prévues ou en cours pour stocker le mercure et éliminer les
-déchets de mercure d’une manière écologiquement rationnelle.
+les activités prévues ou en cours pour stocker le mercure et éliminer les déchets de mercure d’une manière écologiquement rationnelle.
 
 Une dérogation ne peut être prorogée qu’une fois par produit par date d’abandon
 définitif.
@@ -660,16 +650,14 @@ catégorie inscrite à l’Annexe D, dont la construction ou une modification
 importante a débuté au moins un an après:
 i) la date d’entrée en vigueur de la présente Convention à l’égard de la
 Partie concernée, ou
-ii) la date d’entrée en vigueur à l’égard de la Partie concernée d’un amendement à l’Annexe D si les dispositions de la présente Convention
-deviennent applicables à cette source uniquement en vertu dudit amendement;
+ii) la date d’entrée en vigueur à l’égard de la Partie concernée d’un amendement à l’Annexe D si les dispositions de la présente Convention deviennent applicables à cette source uniquement en vertu dudit amendement;
 
 d)
 
 par «modification importante», on entend une modification d’une source
 pertinente entraînant une augmentation notable des émissions, à l’exclusion
 de tout changement au niveau des émissions résultant de la récupération de
-sous-produits. Il revient à la Partie de déterminer si une modification est
-importante ou non;
+sous-produits. Il revient à la Partie de déterminer si une modification est importante ou non;
 
 e)
 
@@ -771,7 +759,6 @@ Rejets
 1. Le présent article porte sur le contrôle et, dans la mesure du possible, sur la
 réduction des rejets de mercure et composés du mercure, souvent exprimés en
 «quantité totale de mercure», dans le sol et l’eau par des sources ponctuelles pertinentes qui ne sont pas traitées dans d’autres dispositions de la présente Convention.
-2. Aux fins du présent article:
 
 13
 
@@ -779,6 +766,7 @@ réduction des rejets de mercure et composés du mercure, souvent exprimés en
 
 Protection de l’équilibre écologique
 
+2. Aux fins du présent article:
 a)
 
 par «rejets», on entend les rejets de mercure ou de composés du mercure
@@ -786,8 +774,7 @@ dans le sol ou l’eau;
 
 b)
 
-par «source pertinente», on entend toute source anthropique ponctuelle
-notable de rejets identifiée par une Partie, qui n’est pas traitée dans d’autres
+par «source pertinente», on entend toute source anthropique ponctuelle notable de rejets identifiée par une Partie, qui n’est pas traitée dans d’autres
 dispositions de la présente Convention;
 
 c)
@@ -826,8 +813,7 @@ application du présent paragraphe.
 suivantes:
 a)
 
-des valeurs limites de rejet pour contrôler et, dans la mesure du possible,
-réduire les rejets des sources pertinentes;
+des valeurs limites de rejet pour contrôler et, dans la mesure du possible, réduire les rejets des sources pertinentes;
 
 b)
 
@@ -845,7 +831,6 @@ d’autres mesures pour réduire les rejets des sources pertinentes.
 6. Chaque Partie établit, dès que possible et au plus tard cinq ans après la date
 d’entrée en vigueur de la Convention à son égard, un inventaire des rejets des
 sources pertinentes qu’elle tient à jour par la suite.
-7. La Conférence des Partie adopte, dès que possible, des orientations concernant:
 
 14
 
@@ -853,6 +838,7 @@ Mercure. Conv. de Minamata
 
 0.814.82
 
+7. La Conférence des Partie adopte, dès que possible, des orientations concernant:
 a)
 
 les meilleures techniques disponibles et les meilleures pratiques environnementales, en tenant compte des différences entre les nouvelles sources et les
@@ -902,16 +888,17 @@ substances ou objets:
 a)
 
 constitués de mercure ou de composés du mercure;
+15
+
+0.814.82
+
+Protection de l’équilibre écologique
 
 b)
 
 contenant du mercure ou des composés du mercure, ou
-15
 
-0.814.82
 c)
-
-Protection de l’équilibre écologique
 
 contaminés par du mercure ou des composés du mercure,
 
@@ -960,7 +947,6 @@ Sites contaminés
 2. Les actions visant à réduire les risques présentés par ces sites sont menées d’une
 manière écologiquement rationnelle comprenant, au besoin, une évaluation des
 risques pour la santé humaine et l’environnement posés par le mercure ou les composés du mercure qu’ils recèlent.
-
 16
 
 Mercure. Conv. de Minamata
@@ -1126,8 +1112,8 @@ Comité de mise en œuvre et du respect des obligations
 1. Il est institué par les présentes un mécanisme, comprenant un Comité ayant
 qualité d’organe subsidiaire de la Conférence des Parties, en vue de promouvoir la
 mise en œuvre et d’examiner le respect de toutes les dispositions de la présente
-Convention. Le mécanisme, y compris le Comité, est de nature facilitatrice et
-accorde une attention particulière à la situation et aux capacités nationales respectives des Parties.
+Convention. Le mécanisme, y compris le Comité, est de nature facilitatrice et accorde une attention particulière à la situation et aux capacités nationales respectives
+des Parties.
 2. Le Comité encourage la mise en œuvre et examine le respect de toutes les dispositions de la présente Convention. Il examine tant les questions individuelles que
 systémiques ayant trait à la mise en œuvre et au respect des dispositions et fait des
 recommandations à la Conférence des Parties, selon qu’il convient.
@@ -1162,8 +1148,7 @@ de demandes formulées par la Conférence des Parties.
 Conférence des Parties, à sa deuxième réunion; la Conférence des Parties peut
 ajouter des clauses supplémentaires au mandat du Comité.
 6. Le Comité met tout en œuvre pour adopter ses recommandations par consensus.
-Si tous les efforts en ce sens sont demeurés vains et qu’aucun consensus n’est
-atteint, les recommandations sont adoptées en dernier recours par vote à la majorité
+Si tous les efforts en ce sens sont demeurés vains et qu’aucun consensus n’est atteint, les recommandations sont adoptées en dernier recours par vote à la majorité
 des trois quarts des membres présents et votants, sur la base d’un quorum de deux
 tiers des membres.
 Art. 16
@@ -1177,8 +1162,7 @@ Aspects sanitaires
 a)
 
 promouvoir l’élaboration et la mise en œuvre de stratégies et de programmes
-visant à identifier et protéger les populations à risques, en particulier les
-populations vulnérables, qui pourraient comprendre l’adoption de directives
+visant à identifier et protéger les populations à risques, en particulier les populations vulnérables, qui pourraient comprendre l’adoption de directives
 sanitaires à caractère scientifique sur l’exposition au mercure et aux composés du mercure fixant des objectifs pour la réduction de l’exposition au mercure, le cas échéant, et l’éducation du public, avec la participation du secteur
 de la santé publique et d’autres secteurs concernés;
 
@@ -1214,8 +1198,7 @@ collaborer avec celles-ci, selon qu’il convient, et
 b)
 
 promouvoir la coopération et l’échange d’informations avec l’Organisation
-mondiale de la Santé, l’Organisation internationale du Travail et d’autres
-organisations intergouvernementales compétentes, selon qu’il convient.
+mondiale de la Santé, l’Organisation internationale du Travail et d’autres organisations intergouvernementales compétentes, selon qu’il convient.
 
 Art. 17
 
@@ -1289,9 +1272,8 @@ la présente Convention;
 b)
 
 l’éducation, la formation et la sensibilisation du public en ce qui concerne
-les effets de l’exposition au mercure et aux composés du mercure sur la
-santé humaine et l’environnement, en collaboration avec les organisations
-intergouvernementales et non gouvernementales compétentes et les populations vulnérables, le cas échéant.
+les effets de l’exposition au mercure et aux composés du mercure sur la santé humaine et l’environnement, en collaboration avec les organisations intergouvernementales et non gouvernementales compétentes et les populations
+vulnérables, le cas échéant.
 
 2. Chaque Partie utilise des mécanismes existants ou envisage d’élaborer des mécanismes, tels que des registres des rejets et transferts de polluants, s’il y a lieu, aux
 fins de la collecte et de la diffusion d’informations sur les estimations des quantités
@@ -1335,8 +1317,7 @@ e)
 
 l’information concernant le cycle environnemental, la propagation (notamment la propagation à longue distance et le dépôt), la transformation et le
 devenir du mercure et des composés du mercure dans différents écosystèmes, en tenant dûment compte de la distinction entre, d’une part, les émissions et rejets anthropiques et, d’autre part, les émissions et rejets naturels de
-mercure ainsi que de la remobilisation de mercure provenant de dépôts
-anciens;
+mercure ainsi que de la remobilisation de mercure provenant de dépôts anciens;
 
 f)
 
@@ -1345,8 +1326,7 @@ mercure, et de produits contenant du mercure ajouté, et
 
 g)
 
-l’information et la recherche concernant la disponibilité technique et économique de produits et procédés sans mercure, ainsi que les meilleures techniques disponibles et les meilleures pratiques environnementales pour
-réduire et surveiller les émissions et les rejets de mercure et de composés du
+l’information et la recherche concernant la disponibilité technique et économique de produits et procédés sans mercure, ainsi que les meilleures techniques disponibles et les meilleures pratiques environnementales pour réduire et surveiller les émissions et les rejets de mercure et de composés du
 mercure.
 
 2. Les Parties devraient, au besoin, s’appuyer sur les réseaux de surveillance et
@@ -1501,8 +1481,7 @@ aux fins de la mise en œuvre de la présente Convention;
 
 c)
 
-assurer la coordination, si besoin est, avec les secrétariats d’organismes
-internationaux compétents, en particulier avec ceux d’autres conventions sur
+assurer la coordination, si besoin est, avec les secrétariats d’organismes internationaux compétents, en particulier avec ceux d’autres conventions sur
 les produits chimiques et les déchets;
 
 25
@@ -1519,13 +1498,12 @@ mise en œuvre de la présente Convention;
 e)
 
 établir et mettre à la disposition des Parties des rapports périodiques fondés
-sur les informations reçues en vertu des art. 15 et 21 ainsi que d’autres
-informations disponibles;
+sur les informations reçues en vertu des art. 15 et 21 ainsi que d’autres informations disponibles;
 
 f)
 
-conclure, sous la supervision générale de la Conférence des Parties, les
-arrangements administratifs et contractuels qui pourraient lui être nécessaires pour s’acquitter efficacement de ses fonctions, et
+conclure, sous la supervision générale de la Conférence des Parties, les arrangements administratifs et contractuels qui pourraient lui être nécessaires
+pour s’acquitter efficacement de ses fonctions, et
 
 g)
 
@@ -1596,13 +1574,11 @@ signataires de la présente Convention et, à titre d’information, au Déposit
 3. Les Parties mettent tout en œuvre pour parvenir à un accord par consensus sur
 tout amendement proposé à la présente Convention. Si tous les efforts en ce sens
 sont demeurés vains et qu’aucun accord n’est intervenu, l’amendement est adopté en
-dernier recours par vote à la majorité des trois quarts des Parties présentes et
-votantes participant à la réunion.
+dernier recours par vote à la majorité des trois quarts des Parties présentes et votantes participant à la réunion.
 4. Le Dépositaire communique tout amendement adopté à toutes les Parties aux fins
 de ratification, d’acceptation ou d’approbation.
 5. La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
-écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en
-vigueur à l’égard des Parties ayant accepté d’être liées par ses dispositions le
+écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur à l’égard des Parties ayant accepté d’être liées par ses dispositions le
 quatre-vingt-dixième jour à compter de la date du dépôt des instruments de ratification, d’acceptation ou d’approbation par les trois quarts au moins des Parties qui
 étaient Parties au moment où l’amendement a été adopté. Par la suite, l’amendement
 entre en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour à compter de la date du dépôt par cette Partie de son instrument de ratification, d’acceptation ou d’approbation de l’amendement.
@@ -1633,8 +1609,7 @@ b)
 toute Partie qui ne peut accepter une annexe supplémentaire en informe le
 Dépositaire par notification écrite dans l’année qui suit la date de communication par le Dépositaire de l’adoption de cette annexe. Ce dernier informe
 sans délai toutes les Parties de toute notification reçue en ce sens. Une Partie
-peut à tout moment informer le Dépositaire par notification écrite qu’elle
-retire une notification antérieure de non-acceptation d’une annexe supplémentaire; l’annexe considérée entre alors en vigueur à l’égard de cette Partie
+peut à tout moment informer le Dépositaire par notification écrite qu’elle retire une notification antérieure de non-acceptation d’une annexe supplémentaire; l’annexe considérée entre alors en vigueur à l’égard de cette Partie
 sous réserve des dispositions de l’al. c) ci-après, et
 
 c)
@@ -1844,12 +1819,10 @@ d’abandon définitif)
 
 Mercure contenu dans les lampes fluorescentes à cathode
 froide et à électrodes externes pour affichages électroniques:
-a) de faible longueur (≤ 500 mm) à teneur en mercure
-supérieure à 3,5 mg par lampe;
+a) de faible longueur (≤ 500 mm) à teneur en mercure supérieure à 3,5 mg par lampe;
 b) de longueur moyenne (> 500 mm et ≤ 1500 mm)
 à teneur en mercure supérieure à 5 mg par lampe;
-c) de grande longueur (> 1500 mm) à teneur en mercure
-supérieure à 13 mg par lampe.
+c) de grande longueur (> 1500 mm) à teneur en mercure supérieure à 13 mg par lampe.
 
 2020
 
@@ -1895,8 +1868,7 @@ du mercure ajouté
 
 Dispositions
 
-Amalgames
-dentaires
+Amalgames dentaires
 
 Les mesures qu’une Partie doit prendre pour éliminer progressivement l’utilisation d’amalgames dentaires doivent tenir compte
 de sa situation nationale et des orientations internationales
@@ -1981,8 +1953,7 @@ Dispositions
 
 Production
 de chlorure
-de vinyle
-monomère
+de vinyle monomère
 
 Les mesures devant être prises par les Parties consistent, entre
 autres, à:
@@ -2037,17 +2008,13 @@ vi) faire rapport à la Conférence des Parties sur les efforts
 déployés pour développer et/ou identifier des solutions de
 remplacement et éliminer l’utilisation de mercure conformément à l’art. 21.
 
-Production de
-polyuréthane
-utilisant des
-catalyseurs
-contenant
-du mercure
-
 Les mesures devant être prises par les Parties consistent, entre
-autres, à:
-i) réduire l’utilisation de mercure dans le but de la faire cesser
+Production de
+polyuréthane utili- autres, à:
+sant des catalyseurs i) réduire l’utilisation de mercure dans le but de la faire cesser
+contenant
 le plus rapidement possible et au plus tard 10 ans après
+du mercure
 l’entrée en vigueur de la Convention;
 ii) réduire la dépendance à l’égard du mercure provenant
 de l’extraction primaire;
@@ -2100,14 +2067,11 @@ sur son territoire dans le secteur de l’extraction minière et de la transform
 
 e)
 
-des stratégies pour promouvoir la réduction des émissions et rejets de mercure et de l’exposition à cette substance dans le secteur de l’extraction
-minière et de la transformation artisanales et à petite échelle d’or et, en particulier, des méthodes ne faisant pas appel au mercure;
+des stratégies pour promouvoir la réduction des émissions et rejets de mercure et de l’exposition à cette substance dans le secteur de l’extraction minière et de la transformation artisanales et à petite échelle d’or et, en particulier, des méthodes ne faisant pas appel au mercure;
 
 f)
 
-des stratégies visant à gérer les échanges commerciaux et à empêcher le
-détournement de mercure et composés du mercure provenant de sources
-étrangères et nationales destinés à être utilisés pour l’extraction minière et la
+des stratégies visant à gérer les échanges commerciaux et à empêcher le détournement de mercure et composés du mercure provenant de sources étrangères et nationales destinés à être utilisés pour l’extraction minière et la
 transformation artisanales et à petite échelle d’or;
 
 g)
@@ -2123,8 +2087,7 @@ données sanitaires, la formation du personnel des services de santé et la sens
 
 i)
 
-des stratégies visant à prévenir l’exposition des populations vulnérables,
-notamment les enfants et les femmes en âge de procréer, en particulier les
+des stratégies visant à prévenir l’exposition des populations vulnérables, notamment les enfants et les femmes en âge de procréer, en particulier les
 femmes enceintes, au mercure utilisé dans l’extraction minière artisanale et à
 petite échelle d’or;
 
@@ -2377,7 +2340,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 2 octobre 20186
+Champ d’application le 8 mars 20196
 Etats parties
 
 Ratification
@@ -2386,6 +2349,7 @@ Adhésion (A)
 Afghanistan
 Allemagne*
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine*
 Arménie*
 Autriche*
@@ -2410,6 +2374,7 @@ El Salvador
 Emirats arabes unis
 Equateur
 Estonie
+Eswatini
 Etats-Unis*
 Finlande
 France
@@ -2417,15 +2382,14 @@ Gabon
 Gambie
 Ghana
 Guinée
+Guinée-Bissau
 Guyana
 Honduras
-Hongrie
-Inde*
-Indonésie
 
 2 mai
 15 septembre
 23 septembre
+27 février
 25 septembre
 13 décembre
 12 juin
@@ -2450,6 +2414,7 @@ Indonésie
 27 avril
 29 juillet
 21 juin
+21 septembre
 6 novembre
 1er juin
 15 juin
@@ -2457,11 +2422,9 @@ Indonésie
 7 novembre
 23 mars
 21 octobre
+22 octobre
 24 septembre
 22 mars
-18 mai
-18 juin
-22 septembre
 
 6
 
@@ -2472,6 +2435,7 @@ Entrée en vigueur
 2017 A
 2017
 2016 A
+2019 A
 2017
 2017
 2017
@@ -2496,6 +2460,7 @@ Entrée en vigueur
 2015
 2016
 2017 A
+2016 A
 2013
 2017
 2017
@@ -2503,15 +2468,14 @@ Entrée en vigueur
 2016
 2017
 2014
-2014
-2017
-2017
 2018
+2014
 2017
 
 16 août
 14 décembre
 16 août
+28 mai
 24 décembre
 13 mars
 10 septembre
@@ -2537,21 +2501,21 @@ Entrée en vigueur
 16 août
 19 septembre
 16 août
+16 août
 30 août
 13 septembre
 16 août
 16 août
 16 août
 16 août
+20 janvier
 16 août
 16 août
-16 août
-16 septembre
-21 décembre
 
 2017
 2017
 2017
+2019
 2017
 2018
 2017
@@ -2584,12 +2548,11 @@ Entrée en vigueur
 2017
 2017
 2017
+2019
 2017
-2017
-2018
 2017
 
-RO 2017 3917 5133, 2018 1353 3439.
+RO 2017 3917 5133, 2018 1353 3439, 2019 967.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2602,6 +2565,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie
+Îles Marshall
+Inde*
+Indonésie
 Iran*
 Islande
 Jamaïque*
@@ -2642,12 +2609,12 @@ Royaume-Uni
 Rwanda
 République tchèque*
 Saint-Kitts-et-Nevis
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Seychelles*
-Sierra Leone
+Sainte-Lucie
 
+18 mai
+29 janvier
+18 juin
+22 septembre
 16 juin
 3 mai
 19 juillet
@@ -2688,14 +2655,14 @@ Sierra Leone
 29 juin
 19 juin
 24 mai
-24 septembre
-30 août
-3 mars
-13 janvier
-1er novembre
+23 janvier
 
 Entrée en vigueur
 
+2017
+2019 A
+2018
+2017
 2017
 2018 A
 2017
@@ -2736,12 +2703,12 @@ Entrée en vigueur
 2017 A
 2017
 2017 A
-2015
-2018 A
-2016
-2015
-2016
+2019 A
 
+16 août
+29 avril
+16 septembre
+21 décembre
 14 septembre
 1er août
 17 octobre
@@ -2782,30 +2749,14 @@ Entrée en vigueur
 27 septembre
 17 septembre
 22 août
-16 août
-28 novembre
-16 août
-16 août
-16 août
+23 avril
 
 2017
+2019
 2018
 2017
 2017
-2017
-2017
-2017
-2017
-2017
-2017
 2018
-2017
-2018
-2017
-2017
-2017
-2017
-2017
 2017
 2017
 2017
@@ -2816,6 +2767,22 @@ Entrée en vigueur
 2017
 2018
 2017
+2018
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2017
+2018
+2017
 2017
 2017
 2018
@@ -2828,11 +2795,7 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2018
-2017
-2017
-2017
+2019
 45
 
 0.814.82
@@ -2844,6 +2807,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles*
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -2851,16 +2819,22 @@ Sri Lanka
 Suisse
 Suède
 Suriname*
-Swaziland
 Syrie
 Tchad
 Thaïlande*
 Togo
+Tonga
 Union européenne*
 Uruguay
+Vanuatu
 Vietnam
 Zambie
 
+24 septembre
+30 août
+3 mars
+13 janvier
+1er novembre
 22 septembre
 31 mai
 23 juin
@@ -2868,18 +2842,24 @@ Zambie
 25 mai
 18 mai
 2 août
-21 septembre
 26 juillet
 24 septembre
 22 juin
 3 février
+22 octobre
 18 mai
 24 septembre
+16 octobre
 23 juin
 11 mars
 
 Entrée en vigueur
 
+2015
+2018 A
+2016
+2015
+2016
 2017
 2017
 2017
@@ -2887,16 +2867,22 @@ Entrée en vigueur
 2016
 2017
 2018 A
-2016 A
 2017
 2015
 2017 A
 2017
+2018 A
 2017
 2014
+2018 A
 2017
 2016
 
+16 août
+28 novembre
+16 août
+16 août
+16 août
 21 décembre
 29 août
 21 septembre
@@ -2904,16 +2890,22 @@ Entrée en vigueur
 16 août
 16 août
 31 octobre
-16 août
 24 octobre
 16 août
 20 septembre
 16 août
+20 janvier
 16 août
 16 août
+14 janvier
 21 septembre
 16 août
 
+2017
+2018
+2017
+2017
+2017
 2017
 2017
 2017
@@ -2925,9 +2917,10 @@ Entrée en vigueur
 2017
 2017
 2017
+2019
 2017
 2017
-2017
+2019
 2017
 2017
 
