@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2018-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20181002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20181002-it-pdf-a.pdf"
+version: "2019-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20190308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20190308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 maggio 2017
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 2 ottobre 2018)
+(Stato 8 marzo 2019)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -2287,12 +2287,13 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione il 2 ottobre 20186
+Campo d’applicazione l’8 marzo 20196
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Arabia Saudita
 Afghanistan
 Antigua e Barbuda
 Argentina*
@@ -2321,6 +2322,7 @@ Ecuador
 El Salvador
 Emirati Arabi Uniti
 Estonia
+Eswatini
 Finlandia
 Francia
 Gabon
@@ -2330,9 +2332,8 @@ Ghana
 Giamaica*
 Giappone
 Gibuti
-Giordania
-Guinea
 
+27 febbraio
 2 maggio
 23 settembre
 25 settembre
@@ -2361,6 +2362,7 @@ Guinea
 20 giugno
 27 aprile
 21 giugno
+21 settembre
 1° giugno
 15 giugno
 24 settembre
@@ -2370,13 +2372,12 @@ Guinea
 19 luglio
 2 febbraio
 23 settembre
-12 novembre
-21 ottobre
 
 6
 
 Entrata in vigore
 
+2019 A
 2017 A
 2016 A
 2017
@@ -2405,6 +2406,7 @@ Entrata in vigore
 2017 A
 2015
 2017 A
+2016 A
 2017
 2017
 2014
@@ -2413,10 +2415,9 @@ Entrata in vigore
 2017
 2017
 2016
-2014
-2015
 2014
 
+28 maggio
 16 agosto
 16 agosto
 24 dicembre
@@ -2445,6 +2446,7 @@ Entrata in vigore
 18 settembre
 16 agosto
 19 settembre
+16 agosto
 30 agosto
 13 settembre
 16 agosto
@@ -2454,9 +2456,8 @@ Entrata in vigore
 17 ottobre
 16 agosto
 16 agosto
-16 agosto
-16 agosto
 
+2019
 2017
 2017
 2017
@@ -2481,7 +2482,6 @@ Entrata in vigore
 2018
 2017
 2018
-2017
 2017
 2017
 2017
@@ -2497,9 +2497,9 @@ Entrata in vigore
 2017
 2017
 
-RU 2017 3917 5133, 2018 1353 e 3439.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2017 3917 5133 e 2018 1353 3439 e 2019 967.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 43
 
@@ -2512,8 +2512,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Giordania
+Guinea
+Guinea-Bissau
 Guyana
 Honduras
 India*
@@ -2532,6 +2533,7 @@ Lussemburgo
 Madagascar
 Mali
 Malta
+Marshall, Isole
 Mauritania
 Maurizio*
 Messico
@@ -2554,86 +2556,107 @@ Romania
 Ruanda
 Saint Kitts e Nevis
 Samoa
-São Tomé e Príncipe
-Seicelle*
-Senegal
-Sierra Leone
-Singapore
+Santa Lucia
 
-24 settembre 2014
+12 novembre
+21 ottobre
+22 ottobre
+24 settembre
 22 marzo
-2017
 18 giugno
-2018
-22 settembre 2017
+22 settembre
 16 giugno
-2017
 3 maggio
-2018 A
 28 luglio
-2017 A
-3 dicembre 2015
-21 settembre 2017 A
-12 novembre 2014 A
+3 dicembre
+21 settembre
+12 novembre
 20 giugno
-2017
 13 ottobre
-2017 A
-1° febbraio 2017 A
+1° febbraio
 15 gennaio
-2018
-21 settembre 2017
+21 settembre
 13 maggio
-2015
 27 maggio
-2016
 18 maggio
-2017
+29 gennaio
 18 agosto
-2015
-21 settembre 2017
-29 settembre 2015
+21 settembre
+29 settembre
 20 giugno
-2017
-24 settembre 2014
-28 settembre 2015
-6 settembre 2017 A
+24 settembre
+28 settembre
+6 settembre
 29 ottobre
-2014
 9 giugno
-2017
-1° febbraio 2018
+1° febbraio
 12 maggio
-2017
 18 maggio
-2017
 21 giugno
-2017
-29 settembre 2015
+29 settembre
 26 giugno
-2018
 21 gennaio
-2016
 28 agosto
-2018 A
 23 marzo
-2018
 18 maggio
-2017
 29 giugno
-2017 A
 24 maggio
-2017 A
-24 settembre 2015
-30 agosto
-2018 A
-13 gennaio
-2015
-3 marzo
-2016
-1° novembre 2016
-22 settembre 2017
+24 settembre
+23 gennaio
 
+44
+
+Entrata in vigore
+
+2015
+2014
+2018
+2014
+2017
+2018
+2017
+2017
+2018 A
+2017 A
+2015
+2017 A
+2014 A
+2017
+2017 A
+2017 A
+2018
+2017
+2015
+2016
+2017
+2019 A
+2015
+2017
+2015
+2017
+2014
+2015
+2017 A
+2014
+2017
+2018
+2017
+2017
+2017
+2015
+2018
+2016
+2018 A
+2018
+2017
+2017 A
+2017 A
+2015
+2019 A
+
+16 agosto
+16 agosto
+20 gennaio
 16 agosto
 16 agosto
 16 settembre
@@ -2652,6 +2675,7 @@ Singapore
 16 agosto
 16 agosto
 16 agosto
+29 aprile
 16 agosto
 20 dicembre
 16 agosto
@@ -2674,26 +2698,15 @@ Singapore
 27 settembre
 22 agosto
 16 agosto
-28 novembre
-16 agosto
-16 agosto
-16 agosto
-21 dicembre
-
-44
+23 aprile
 
 2017
 2017
-2018
+2019
 2017
 2017
 2018
 2017
-2017
-2017
-2017
-2017
-2018
 2017
 2018
 2017
@@ -2701,23 +2714,19 @@ Singapore
 2017
 2017
 2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2018
-2017
-2017
-2017
-2017
 2018
 2017
 2018
-2018
+2017
+2017
+2017
+2017
+2019
+2017
+2017
+2017
+2017
+2017
 2017
 2017
 2017
@@ -2727,6 +2736,15 @@ Singapore
 2017
 2017
 2017
+2018
+2017
+2018
+2018
+2017
+2017
+2017
+2017
+2019
 
 0.814.82
 
@@ -2737,6 +2755,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+São Tomé e Príncipe
+Seicelle*
+Senegal
+Sierra Leone
+Singapore
 Siria
 Slovacchia
 Slovenia
@@ -2745,51 +2770,62 @@ Stati Uniti*
 Suriname*
 Svezia
 Svizzera
-Swaziland
 Thailandia*
 Togo
+Tonga
 Ungheria
 Unione europea*
 Uruguay
+Vanuatu
 Vietnam
 Zambia
 
-26 luglio
-31 maggio
-23 giugno
-19 giugno
-6 novembre
-2 agosto
-18 maggio
-25 maggio
-21 settembre
-22 giugno
-3 febbraio
-18 maggio
-18 maggio
-24 settembre
-23 giugno
-11 marzo
-
-Entrata in vigore
-
-2017
-2017
-2017
-2017
-2013
+30 agosto
 2018 A
-2017
+13 gennaio
+2015
+3 marzo
 2016
-2016 A
+1° novembre 2016
+22 settembre 2017
+26 luglio
+2017
+31 maggio
+2017
+23 giugno
+2017
+19 giugno
+2017
+6 novembre 2013
+2 agosto
+2018 A
+18 maggio
+2017
+25 maggio
+2016
+22 giugno
 2017 A
+3 febbraio
 2017
+22 ottobre
+2018 A
+18 maggio
 2017
+18 maggio
 2017
-2014
+24 settembre 2014
+16 ottobre
+2018 A
+23 giugno
 2017
+11 marzo
 2016
 
+28 novembre
+16 agosto
+16 agosto
+16 agosto
+21 dicembre
 24 ottobre
 29 agosto
 21 settembre
@@ -2798,20 +2834,16 @@ Entrata in vigore
 31 ottobre
 16 agosto
 16 agosto
-16 agosto
 20 settembre
 16 agosto
+20 gennaio
 16 agosto
 16 agosto
 16 agosto
+14 gennaio
 21 settembre
 16 agosto
 
-2017
-2017
-2017
-2017
-2017
 2018
 2017
 2017
@@ -2822,13 +2854,24 @@ Entrata in vigore
 2017
 2017
 2017
+2018
+2017
+2017
+2017
+2017
+2019
+2017
+2017
+2017
+2019
+2017
 2017
 
 * Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La convenzione non s’applica alla Groenlandia e alle Isole Feroe.
 b Per il Regno in Europa.
 
