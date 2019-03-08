@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2017-11-18"
-source: "https://www.lexfind.ch/tolv/170606/fr"
+version: "2019-03-09"
+source: "https://www.lexfind.ch/tolv/170607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -168,13 +168,12 @@ par pur idéal, les buts définis à l’article 1.
 
 Section 5 Acquisition par les communes et l’Etat
 Art. 24(11) Droit de préemption
-1 La commune du lieu de situation, subsidiairement l’Etat, bénéficie d’un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux.
-Mention de ce droit est faite au registre foncier.
+1 La commune du lieu de situation, subsidiairement le canton, bénéficie d’un droit de préemption légal sur les immeubles classés et les biens incamérés lorsque leur propriétaire
+entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier.(42)
 Procédure – Avis
 
-2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le
-
-Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.
+2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé ou un bien incaméré doit en aviser immédiatement la commune du
+lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte. (42)
 Droit d’être entendu
 
 3 Lorsque la commune ou le Conseil d’Etat envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
@@ -270,6 +269,7 @@ h) la circulation et le stationnement des véhicules;
 Aspect, caractère et accès
 
 i) tout acte ayant pour effet de modifier l’aspect, le caractère ou l’accessibilité d’un site, d’un point de vue ou secteur de vue.
+
 Contribution de remplacement
 
 3 Lorsque les circonstances le justifient, l’autorité compétente peut substituer aux conditions prévues une contribution de remplacement conformément à un tarif fixé par voie
@@ -374,7 +374,6 @@ Gestion
 3 Le Conseil d’Etat fixe, par voie réglementaire, les modalités de gestion du fonds.
 
 Section 2(26) Subvention à la restauration de bâtiments
-
 Art. 42A(26) Buts
 Les dispositions de la présente section ont pour but d’encourager la restauration de bâtiments dignes d’intérêt au sens de l’article 42C, principalement à vocation d’habitation sous
 forme de subventions à fonds perdus.
@@ -453,8 +452,8 @@ Art. 52 Surveillance et accès
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la présente loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
 Art. 53 Travaux d’office
-1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 
+1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de dommage imminent, l’autorité compétente prend immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti
 par lettre recommandée.
@@ -535,6 +534,7 @@ Art. 70(21) Immeubles classés selon la loi de 1920
 Sont et demeurent classés, en vertu de la présente loi, les monuments et les sites classés en vertu de la loi pour la conservation des monuments et la protection des sites, du 19 juin
 1920.
 Art. 71(21) Immeubles maintenus selon un plan de site
+
 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux
 exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.
 
@@ -655,6 +655,10 @@ Entrée en vigueur
 19.12.2015
 18.11.2017
 
+26.04.2018
+
+09.03.2019
+
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
 b. ad 46/2-3 : (entrée en vigueur différée)
@@ -711,3 +715,4 @@ a. : 39A
 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3
 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49;
 a. : 42E, 47/4
+42. n.t. : 24/1, 24/2
