@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/175918/fr"
+version: "2019-03-09"
+source: "https://www.lexfind.ch/tolv/175920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -199,12 +199,12 @@ Art. 19 Frais de justice
 couverture de leurs prestations. L'avance de ces frais de justice peut être exigée.
 2 Les frais correspondent aux coûts effectifs des actes concernés.
 3 Les émoluments forfaitaires sont calculés en fonction de la valeur litigieuse, s'il y a lieu, de l'ampleur et de la difficulté de la cause. Ils sont fixés en règle générale :
-a) entre 200 F et 5 000 F pour la juridiction gracieuse;
-b) entre 100 F et 200 F pour l'émolument de conciliation;
-c) entre 200 F et 10 000 F pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 F devant le
-Tribunal des prud’hommes et 50 000 F devant la chambre des prud’hommes de la Cour de justice;
-d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et
-200 000 F lorsque la valeur litigieuse excède ce montant.
+a) entre 200 francs et 5 000 francs pour la juridiction gracieuse;
+b) entre 100 francs et 200 francs pour l'émolument de conciliation;
+c) entre 200 francs et 10 000 francs pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 francs
+devant le Tribunal des prud’hommes et 50 000 francs devant la chambre des prud’hommes de la Cour de justice;
+d) entre 200 francs et 100 000 francs pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 de francs, respectivement entre
+100 000 francs et 200 000 francs lorsque la valeur litigieuse excède ce montant.
 4 Si des motifs particuliers le justifient, ces émoluments peuvent être majorés, mais au plus jusqu'au double de leurs montants.
 5 Une fois calculés, ces émoluments peuvent être supprimés ou réduits pour tenir compte des efforts des parties de régler leur différend à l'amiable ou si d'autres motifs particuliers le
 justifient.
@@ -213,8 +213,8 @@ Art. 20 Défraiement d'un représentant professionnel
 1 Dans les contestations portant sur des affaires pécuniaires, le défraiement d'un représentant professionnel est, en règle générale, proportionnel à la valeur litigieuse. Il est fixé, dans
 les limites figurant dans un règlement du Conseil d'Etat, d'après l'importance de la cause, ses difficultés, l'ampleur du travail et le temps employé.
 2 Lorsque la valeur litigieuse ne peut pas être chiffrée, le défraiement est fixé librement d'après les autres éléments d'appréciation mentionnés à l'alinéa 1.
-3 Si la contestation porte sur des affaires non pécuniaires, le défraiement est de 600 à 18 000 F en fonction de l'importance et de la difficulté de la cause ainsi que selon le travail
-effectué.
+3 Si la contestation porte sur des affaires non pécuniaires, le défraiement est de 600 francs à 18 000 francs en fonction de l'importance et de la difficulté de la cause ainsi que selon le
+travail effectué.
 4 Le Conseil d'Etat prévoit un tarif réduit ou spécial pour les procédures ne conduisant pas au prononcé d'un jugement à caractère final, pour les affaires judiciaires relevant de la loi
 fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, pour les procédures d'appel ou de recours, ou pour les procédures de révision, d'interprétation et de rectification
 d'une décision.
@@ -304,9 +304,9 @@ Art. 34 Signalement d’un mineur en danger dans son développement
 2 Toute personne qui, dans le cadre de l’exercice d’une profession, d’une charge ou d’une fonction en relation avec les mineurs, qu’elle soit exercée à titre principal, accessoire ou
 auxiliaire, a connaissance d’une situation d’un mineur dont le développement est menacé, doit la signaler au service de protection des mineurs. Les obligations relatives à la levée du
 secret professionnel par l’instance compétente demeurent réservées.
-3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités scolaires et ecclésiastiques, les
-professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les policiers(9), les travailleurs sociaux,
-les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes.
+3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités religieuses, les responsables des
+organisations religieuses, les professionnels de la santé, les enseignants, les intervenants dans les domaines religieux, du sport et des activités de loisirs, les employés des communes,
+les policiers, les travailleurs sociaux, les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes.(12)
 4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette obligation par le signalement au service de protection des mineurs.
 5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant. Les personnes astreintes à l’obligation de faire un signalement au sens
 des alinéas 2 et 3 l'adressent par voie écrite ou électronique.
@@ -398,7 +398,7 @@ de chacun d'eux.
 Art. 48 Délais et sanctions
 1 Le Tribunal de protection doit veiller à ce que le rapport soit dressé dans un délai approprié.
 2 En cas de refus infondé d'exécuter la mission, de négligence dans l'accomplissement de celle-ci ou de retard injustifié, le Tribunal de protection peut condamner l'expert à une
-amende jusqu'à 3 000 F.
+amende jusqu'à 3 000 francs.
 3 Le Tribunal de protection peut désigner un autre expert.
 Art. 49 Prolongation des délais – Extension de la mission – Nouveau rapport
 1 Si l'expert se heurte à des difficultés qui font obstacle à l'accomplissement de sa mission ou si une extension de celle-ci s'avère nécessaire, il en fait rapport au Tribunal de protection.
@@ -537,7 +537,7 @@ Art. 76 Requête
 Le Tribunal de protection est saisi de l’action concernant l’enfant mineur par une requête contenant l’exposé des faits et les conclusions, accompagnée des pièces justificatives et, le
 cas échéant, de la convention conclue entre les parents au sujet de la répartition des frais d’entretien de l’enfant.
 Art. 77 Avance de frais
-L’avance de frais qui peut être demandée aux parents et aux tiers ne dépasse pas 400 F.
+L’avance de frais qui peut être demandée aux parents et aux tiers ne dépasse pas 400 francs.
 
 Chapitre IV Mesures de protection de l’enfant (art. 134, al. 3 et 4, 306 à 314, 318 à 325 et 327a CC)
 Section 1 Généralités
@@ -556,8 +556,8 @@ Les dispositions du présent titre s’appliquent par analogie à l’exercice d
 Art. 81 Frais et indemnités
 1 La procédure est gratuite. Toutefois, les frais avancés par le greffe peuvent être mis à la charge des parties dans la mesure où elles disposent de ressources suffisantes. (7)
 2 En cas de placement, le Conseil d’Etat détermine par voie de règlement la part des frais à la charge des débiteurs de l’obligation d’entretien.
-3 Les autorités ayant qualité pour agir ne supportent pas de frais. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 F peut être
-mise à la charge de l’Etat.
+3 Les autorités ayant qualité pour agir ne supportent pas de frais. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 francs peut
+être mise à la charge de l’Etat.
 
 Section 2 Mise en œuvre des mandats de curatelle de surveillance des relations personnelles (art. 308, al. 2, CC)
 Art. 82 Principe
@@ -920,7 +920,7 @@ Sous-section 2 Hypothèques légales
 Art. 147 Enumération
 1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 CC :
 a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
-b) les droits d’enregistrement;(12)
+b) les droits d’enregistrement;(13)
 c) les droits de succession;
 d) les créances résultant, au profit de l'Etat, des communes et des particuliers :
 1° de la loi sur les routes, du 28 avril 1967 (art. 91),
@@ -945,7 +945,7 @@ f) les frais résultant des travaux d'office ordonnés par le géomètre cantona
 2 Les hypothèques prévues à l'alinéa 1, lettres a à d, prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours avec les autres
 hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le
 capital.
-3 Si des hypothèques légales dépassant 1 000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de
+3 Si des hypothèques légales dépassant 1 000 francs naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de
 l’exigibilité de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai
 d’inscription, aux tiers qui se sont fondés de bonne foi sur le registre foncier.
 4 Les hypothèques prévues à l'alinéa 1, lettres e et f, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date d'émission de la facture
@@ -1275,7 +1275,7 @@ ainsi que les frais à sa charge. Cette disposition n'est pas applicable aux col
 Art. 221 Portée de l'enchère
 Tout enchérisseur cesse d'être obligé dès que son enchère est couverte par une autre, à moins que celle-ci ne soit immédiatement déclarée nulle.
 Art. 222 Accroissement des enchères
-Les enchères doivent croître au moins de 100 F en 100 F jusqu'à 10 000 F et de 1 000 F en 1 000 F au-delà.
+Les enchères doivent croître au moins de 100 francs en 100 francs jusqu'à 10 000 francs et de 1 000 francs en 1 000 francs au-delà.
 Art. 223 Adjudication
 1 L'adjudication est prononcée à l'extinction des feux en faveur du plus fort enchérisseur.
 2 Aucune adjudication ne peut être faite après l'extinction de 3 bougies.
@@ -1315,7 +1315,7 @@ b) les mesures concernant les choses trouvées (art. 720 à 722 CC).
 3 Le département de l’emploi, des affaires sociales et de la santé (4) est compétent, en collaboration avec le département de la sécurité et de l’économie (4), pour recevoir les
 déclarations relatives aux chiens errants (art. 720a CC).
 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
-les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
+les choses dont la valeur excède manifestement 10 francs, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
 Art. 230 (1) Surveillance des fondations et des institutions de prévoyance
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des
 institutions de prévoyance, du 14 octobre 2011.
@@ -1359,7 +1359,7 @@ Art. 239 Responsabilité civile et pénale
 Le retrait du droit d'accès par connexion directe à la base de données de la direction de la mensuration officielle (5), ainsi que le non-respect de l'interdiction d'usage, ne dégagent en
 rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions commises.
 Art. 240 Amendes
-1 Est passible d'une amende administrative de 200 F à 100 000 F tout contrevenant :
+1 Est passible d'une amende administrative de 200 francs à 100 000 francs tout contrevenant :
 a) à la présente loi;
 b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci.
 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
@@ -1474,5 +1474,7 @@ a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap
 11. n. : 5/1x, ( d. : 5/3c-s >> 5/3f-u) 5/3c, 5/3d, 5/3e;
 01.03.2018 19.05.2018
 n.t. : 38/c, 231
-12. n.t. : 147/1b
+12. n.t. : 34/3
+26.04.2018 09.03.2019
+13. n.t. : 147/1b
 27.04.2018 01.01.2019
