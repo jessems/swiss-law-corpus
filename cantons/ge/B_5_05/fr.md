@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/174241/fr"
+version: "2019-03-09"
+source: "https://www.lexfind.ch/tolv/199522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ B 5 05
 
 Tableau historique
 du 4 décembre 1997
-(Entrée en vigueur : 1 er mars 1998)
+(Entrée en vigueur : 1er mars 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -48,7 +48,7 @@ Art. 2 (3) But – Autorité compétente
 4 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (12)
 5 Sont réservées les exceptions résultant de la présente loi. (12)
 Art. 2A (3) Principes généraux
-Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à
+1 Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à
 l'Hospice général :(12)
 a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou
 indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou
@@ -57,6 +57,8 @@ b) veiller à réaliser l’égalité entre femmes et hommes dans les faits;
 c) utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
 d) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et
 des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
+2 Les agents de l’Etat, soit ceux du canton, des communes et des personnes morales de droit public, observent une neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils
+sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. (30)
 Art. 2B (9) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
@@ -85,12 +87,12 @@ Art. 7 Auxiliaire
 2 Toutefois, la relation de service ne peut excéder une durée maximale de 3 ans. Cette limite ne s’applique pas à l’auxiliaire accomplissant des tâches intermittentes et de très courte
 durée.
 3 La durée d’engagement est prise en compte comme période probatoire en cas d’accès au statut d’employé.
+
 Art. 8 Agent spécialisé
 Est un agent spécialisé le membre du personnel engagé en cette qualité, en raison de ses connaissances particulières et de son expérience, pour accomplir une mission déterminée de
 durée limitée.
 Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
-
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
@@ -163,6 +165,7 @@ déploie un effet immédiat si l'intérêt public le commande.
 Chapitre II Fin des rapports de service
 Section 1 Généralités
 Art. 17 Autorité compétente
+
 1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service. (12)
 2 Le Conseil d’Etat peut déléguer cette compétence aux chefs de département et au chancelier d’Etat agissant d’entente avec l’office du personnel de l’Etat. (9)
 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire. (12)
@@ -171,7 +174,6 @@ Art. 17 Autorité compétente
 personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
-
 Art. 18 Non-licenciement d’une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 2 Les cas de licenciement avec effet immédiat sont réservés.
@@ -240,6 +242,7 @@ personne qui a les compétences requises. Il doit le faire dans les hypothèses 
 parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9)
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (9)
 6 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration statue à bref délai. (12)
+
 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière
 violation. La prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
 Art. 28 Suspension provisoire pour enquête
@@ -251,7 +254,6 @@ l'intéressé.(12)
 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
-
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
@@ -354,32 +356,6 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 18.03.2010
 16. n. : (d. : 25/2 >> 25/3) 25/2
 07.05.2010
-17. n.t. : rectification selon 216A/3a, B 1 01 (1)
-27.05.2010
-18. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1)
-31.08.2010
-19. n.t. : rectification selon 216A/3a, B 1 01 (27/2)
-02.09.2010
-20. a. : 2C
-28.11.2010
-21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6)
-01.01.2011
-22. n. : 1/1g
-18.03.2011
-23. n. : 1/2c
-29.08.2013
-24. n.t. : 1/1b
-09.09.2014
-25. n.t. : 1/1a
-23.01.2015
-26. n.t. : 1/2a
-17.09.2015
-27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
-16.10.2015
-28. n.t. : 1/1c
-03.11.2016
-29. n.t. : 1/1e
-22.09.2017
 
 01.01.2000
 16.08.2001
@@ -391,6 +367,69 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 30.01.2007
 31.05.2007
 
+17. n.t. : rectification selon 216A/3a, B 1 01 (1)
+
+27.05.2010
+
+01.06.2010
+
+18. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1)
+19. n.t. : rectification selon 216A/3a, B 1 01 (27/2)
+20. a. : 2C
+
+31.08.2010
+02.09.2010
+28.11.2010
+
+31.08.2010
+02.09.2010
+01.01.2011
+
+21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6)
+22. n. : 1/1g
+
+01.01.2011
+18.03.2011
+
+01.01.2011
+01.01.2012
+
+23. n. : 1/2c
+24. n.t. : 1/1b
+
+29.08.2013
+09.09.2014
+
+01.04.2014
+01.05.2016
+
+25. n.t. : 1/1a
+26. n.t. : 1/2a
+
+23.01.2015
+17.09.2015
+
+21.03.2015
+01.01.2016
+
+27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
+28. n.t. : 1/1c
+
+16.10.2015
+03.11.2016
+
+19.12.2015
+01.03.2017
+
+29. n.t. : 1/1e
+30. n. : 2A/2
+
+22.09.2017
+26.04.2018
+
+01.05.2018
+09.03.2019
+
 Modifications :
 
 17.03.2009
@@ -401,16 +440,3 @@ Modifications :
 16.02.2010
 01.06.2010
 06.07.2010
-01.06.2010
-31.08.2010
-02.09.2010
-01.01.2011
-01.01.2011
-01.01.2012
-01.04.2014
-01.05.2016
-21.03.2015
-01.01.2016
-19.12.2015
-01.03.2017
-01.05.2018
