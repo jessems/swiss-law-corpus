@@ -4,31 +4,31 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accordo del 10 maggio 1973 istitutivo del Laboratorio europeo di biologia molecolare (con All.)"
 lang: "it"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-it-pdf-a.pdf"
+version: "2019-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20190311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20190311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.421.091
 
-Traduzione1
+Traduzione
 
 Accordo
 istitutivo del Laboratorio europeo
 di biologia molecolare
 Conchiuso a Ginevra il 10 maggio 1973
-Approvato dall’Assemblea federale il 12 dicembre 19732
+Approvato dall’Assemblea federale il 12 dicembre 19731
 Istrumento di ratificazione depositato dalla Svizzera il 14 dicembre 1973
 Entrato in vigore per la Svizzera il 4 luglio 1974
 
-(Stato 26 settembre 2014)
+(Stato 11 marzo 2019)
 
 La Repubblica d’Austria, il Regno di Danimarca, la Repubblica francese,
 la Repubblica federale di Germania, lo Stato d’Israele, la Repubblica italiana,
 il Regno dei Paesi Bassi, il Regno di Svezia, la Confederazione svizzera, il Regno
 Unito di Gran Bretagna e d’Irlanda del Nord,
 partecipi dell’Accordo istitutivo della Conferenza europea di biologia molecolare
-(dappresso «la CEBM»), firmato a Ginevra il 13 febbraio 19693;
+(dappresso «la CEBM»), firmato a Ginevra il 13 febbraio 19692;
 considerando che la cooperazione internazionale in biologia molecolare dovrebbe
 essere potenziata mediante l’istituzione di un Laboratorio europeo di biologia molecolare, e prendendo atto delle proposte all’uopo sottoposte dall’Organizzazione
 europea di biologia molecolare (dappresso l’«OEBM»);
@@ -50,12 +50,10 @@ Istituzione del Laboratorio
 molecolare, come ente intergovernativo, denominato qui di seguito «il Laboratorio».
 (2) Sede del Laboratorio è Heidelberg, Repubblica federale di Germania.
 
-RU 1974 1332; FF 1973 II 29
 1
-Dall’originale francese.
 2
+
 RU 1974 1331
-3
 RS 0.421.09
 
 1
@@ -555,9 +553,9 @@ f)
 ogni recesso dal presente Accordo.
 
 (2) All’entrata in vigore del presente Accordo, il Governo svizzero lo fa registrare
-presso la Segreteria delle Nazioni Unite, conformemente all’articolo 102 della Carta4.
+presso la Segreteria delle Nazioni Unite, conformemente all’articolo 102 della Carta3.
 
-4
+3
 
 RS 0.120
 
@@ -585,6 +583,7 @@ delle spese effettive. Qualunque somma versata da uno Stato, oltre la propria qu
 definitiva così calcolata, è registrata a suo credito.
 In fede di che i plenipotenziari sottoscritti, debitamente autorizzati all’uopo, hanno
 firmato il presente Accordo.
+
 Fatto a Ginevra il 10 maggio 1973 nelle lingue tedesca, inglese e francese, i tre testi
 facendo parimente fede, in un esemplare originale unico che sarà depositato negli
 archivi del Governo svizzero il quale ne trasmetterà copie certificate conformi a tutti
@@ -599,8 +598,8 @@ Laboratorio europeo di biologia molecolare. Acc. istitutivo
 Allegato
 
 Scala dei contributi
-calcolata sulla base dei redditi nazionali medi, 1968–1970,
-pubblicati dall’Organizzazione delle Nazioni Unite
+calcolata sulla base dei redditi nazionali medi, 1968–1970, pubblicati
+dall’Organizzazione delle Nazioni Unite
 La scala qui sotto riprodotta vale esclusivamente ai fini del paragrafo (4) a)
 dell’Articolo XV dell’Accordo. Essa non pregiudica in nessun caso le decisioni che il
 Consiglio dovesse prendere giusta il paragrafo (1) dell’Articolo X e che dovessero
@@ -636,7 +635,7 @@ Svizzera
 
 Scienza e ricerca
 
-Campo d’applicazione il 26 settembre 20145
+Campo d’applicazione l’11 marzo 20194
 Stati partecipanti
 
 Ratifica
@@ -656,13 +655,18 @@ Islanda
 Israele
 Italia
 Lussemburgo
+Malta
+Montenegro
 Norvegia
 Paesi Bassi*
+Polonia
 Portogallo
 Regno Unito
+Slovacchia
 Spagna
 Svezia
 Svizzera
+Ungheria
 
 26 settembre
 12 ottobre
@@ -678,15 +682,24 @@ Svizzera
 17 aprile
 28 giugno
 25 ottobre
+15 marzo
+18 maggio
 8 ottobre
 13 marzo
+28 gennaio
 11 febbraio
 11 dicembre
+9 gennaio
 24 novembre
 15 febbraio
 14 dicembre
+13 aprile
 
 *
+
+4
+
+12
 
 Entrata in vigore
 
@@ -704,13 +717,18 @@ Entrata in vigore
 1974
 1976
 2007 A
+2016 A
+2018 A
 1986 A
 1974
+2019 A
 1999
 1973
+2018 A
 1987 A
 1974
 1973
+2017 A
 
 26 settembre
 12 ottobre
@@ -726,13 +744,18 @@ Entrata in vigore
 4 luglio
 28 giugno
 25 ottobre
+15 marzo
+18 maggio
 8 ottobre
 4 luglio
+28 gennaio
 11 febbraio
 4 luglio
+9 gennaio
 24 novembre
 4 luglio
 4 luglio
+13 aprile
 
 1975
 2010
@@ -748,32 +771,26 @@ Entrata in vigore
 1974
 1976
 2007
+2016
+2018
 1986
 1974
+2019
 1999
 1974
+2018
 1987
 1974
 1974
+2017
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Queste possono essere consultate
+sul sito www.dfae.admin.ch > Politica estera > Diritto internazionale pubblico > Trattati
+internazionali > Depositario > Altre convenzioni, oppure ottenute presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Riserve e dichiarazioni
-Paesi Bassi
-In occasione della firma, oggi stesso, dell’accordo istitutivo del Laboratorio europeo
-di biologia molecolare, mi onoro di dichiarare, in nome del Governo del Regno dei
-Paesi Bassi, che l’atto si applicherà provvisoriamente solo al territorio europeo del
-Regno, ancorché il predetto Governo, stante la parità di diritto pubblico tra i Paesi
-Bassi, il Surinam e le Antille Olandesi, si riservi la facoltà d’estenderne
-l’applicazione, su domanda del Governo del Surinam o del Governo delle Antille
-Olandesi, a questi Paesi, a decorrere dal deposito dello strumento di ratificazione da
-parte del Regno, oppure a decorrere da una successiva data.
-
-5
-
-12
-
-RU 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873
-e 2014 3203.
+RU 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873, 2014
+3203 e 2019 1037.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
