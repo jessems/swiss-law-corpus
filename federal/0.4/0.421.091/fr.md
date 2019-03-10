@@ -4,8 +4,8 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accord du 10 mai 1973 instituant le Laboratoire européen de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-fr-pdf-a.pdf"
+version: "2019-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20190311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20190311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 12 décembre 19731
 Instrument de ratification déposé par la Suisse le 14 décembre 1973
 Entré en vigueur pour la Suisse le 4 juillet 1974
 
-(Etat le 26
+(Etat le 11
 
-septembre 2014)
+mars 2019)
 
 La République fédérale d’Allemagne, la République d’Autriche, le Royaume de
 Danemark, la République française, l’Etat d’Israël, la République italienne,
@@ -69,10 +69,8 @@ Buts et moyens
 
 (1) Le Laboratoire encourage la coopération entre Etats européens dans la recherche
 fondamentale, la mise au point d’une instrumentation moderne et le développement
-de l’enseignement approfondi en biologie moléculaire ainsi que dans d’autres
-domaines de recherches essentiellement connexes; à cette fin, il concentre ses activités sur des tâches qui ne sont ni habituellement ni aisément effectuées dans les
-institutions nationales. Les résultats des travaux expérimentaux et théoriques du
-Laboratoire sont publiés ou, de toute autre façon, rendus généralement accessibles.
+de l’enseignement approfondi en biologie moléculaire ainsi que dans d’autres domaines de recherches essentiellement connexes; à cette fin, il concentre ses activités
+sur des tâches qui ne sont ni habituellement ni aisément effectuées dans les institutions nationales. Les résultats des travaux expérimentaux et théoriques du Laboratoire sont publiés ou, de toute autre façon, rendus généralement accessibles.
 (2) Pour l’accomplissement de ses buts, le Laboratoire exécute un programme
 prévoyant:
 a)
@@ -171,11 +169,10 @@ b)
 
 approuve un plan indicatif d’exécution du programme mentionné au par. (2)
 de l’Art. II du présent Accord, et en fixe la durée. En approuvant ce plan, le
-Conseil détermine, par un vote unanime des Etats membres présents et
-votants, une période minimum de participation audit programme et le montant maximum d’engagements et de dépenses pour la période précitée. Ni
-cette période ni ce montant ne peuvent être modifiés par la suite sans une
-décision du Conseil prise à l’unanimité des Etats membres présents et
-votants. A l’expiration de la période précitée le Conseil détermine de la mê-
+Conseil détermine, par un vote unanime des Etats membres présents et votants, une période minimum de participation audit programme et le montant
+maximum d’engagements et de dépenses pour la période précitée. Ni cette
+période ni ce montant ne peuvent être modifiés par la suite sans une décision
+du Conseil prise à l’unanimité des Etats membres présents et votants. A
 
 3
 
@@ -183,8 +180,8 @@ votants. A l’expiration de la période précitée le Conseil détermine de la 
 
 Science et recherche
 
-me façon le maximum de crédits destinés à une nouvelle période définie par
-le Conseil;
+l’expiration de la période précitée le Conseil détermine de la même façon le
+maximum de crédits destinés à une nouvelle période définie par le Conseil;
 c)
 
 adopte le budget annuel à la majorité des deux tiers des Etats membres présents et votants, sous réserve soit que l’ensemble des contributions des dits
@@ -233,8 +230,7 @@ la poursuite des buts du Laboratoire, tels qu’ils sont définis dans le prése
 Accord.
 
 (4) Le Conseil peut modifier le programme visé au par. (2) de l’Art. Il du présent
-Accord par voie de décision prise à l’unanimité dès Etats membres présents et
-votants.
+Accord par voie de décision prise à l’unanimité dès Etats membres présents et votants.
 Sessions
 (5) Le Conseil se réunit au moins une fois par an en session ordinaire. Il peut également se réunir en session extraordinaire. Les sessions ont lieu au siège du Laboratoire, sauf décision contraire du Conseil.
 Votes
@@ -277,8 +273,7 @@ La décision créant le Comité consultatif scientifique contient des dispositio
 c)
 
 La décision créant le Comité des finances ou d’autres organes subsidiaires
-contient des dispositions relatives à la composition et au mandat desdits
-organes.
+contient des dispositions relatives à la composition et au mandat desdits organes.
 
 d)
 
@@ -292,15 +287,12 @@ Directeur général et personnel
 un Directeur général pour une période déterminée et peut, à la même majorité, mettre fin à ses fonctions.
 b)
 
-Par la suite, en cas de vacance du poste, le Conseil peut différer la nomination du Directeur général pour telle période qu’il estime nécessaire. Le
-Conseil désigne alors, en lieu de Directeur général, une personne dont il
-détermine les pouvoirs et responsabilités.
+Par la suite, en cas de vacance du poste, le Conseil peut différer la nomination du Directeur général pour telle période qu’il estime nécessaire. Le Conseil désigne alors, en lieu de Directeur général, une personne dont il détermine les pouvoirs et responsabilités.
 
 (2) Le Directeur général est le fonctionnaire exécutif supérieur et le représentant
 légal du Laboratoire.
 (3) a) Le Directeur général présente au Conseil:
-i) le projet de plan indicatif visé au par. (3) b) de l’Art. VI du présent
-Accord;
+i) le projet de plan indicatif visé au par. (3) b) de l’Art. VI du présent Accord;
 ii) le budget et l’estimation provisoire visés au par. (3) c) et d) de l’Art. VI
 du présent Accord;
 iii) les comptes annuels contrôlés et le rapport annuel prévus au par. (3) f)
@@ -358,9 +350,9 @@ les contributions financières des Etats membres;
 
 b)
 
-tout don offert par les Etats membres en sus de leurs contributions financières, à moins que le Conseil ne décide, par un vote à la majorité des deux tiers
-des Etats membres présents et votants, qu’un tel don est incompatible avec
-les buts du Laboratoire, et
+tout don offert par les Etats membres en sus de leurs contributions financières, à moins que le Conseil ne décide, par un vote à la majorité des deux
+tiers des Etats membres présents et votants, qu’un tel don est incompatible
+avec les buts du Laboratoire, et
 
 c)
 
@@ -381,7 +373,8 @@ Art. X
 Contributions et vérification des comptes
 
 (1) Chaque Etat membre contribue annuellement aux dépenses en capital et aux
-dépenses courantes de fonctionnement du Laboratoire par le versement d’une somme globale en devises convertibles, selon un barème fixé tous les trois ans par le
+dépenses courantes de fonctionnement du Laboratoire par le versement d’une
+somme globale en devises convertibles, selon un barème fixé tous les trois ans par le
 Conseil à la majorité des deux tiers de tous les Etats membres, et fondé sur la
 moyenne du revenu national net au coût des facteurs de chaque Etat membre pendant les trois dernières années civiles pour lesquelles on dispose de statistiques.
 (2) Le Conseil peut décider à la majorité des deux tiers de tous les Etats membres de
@@ -391,15 +384,14 @@ habitant d’un Etat membre est inférieur à un montant qui sera déterminé pa
 Conseil à la majorité des deux tiers, ou est tel qu’un Etat membre est tenu de contribuer pour plus de trente pour cent du montant total des contributions établies par le
 Conseil conformément au barème mentionné au par. (1) du présent Article.
 (3) a) Les Etats, qui deviennent parties au présent Accord postérieurement au
-31 décembre de l’année de son entrée en vigueur, acquittent outre leur
-contribution aux dépenses futures en capital et aux dépenses courantes de
-fonctionnement, une contribution spéciale aux dépenses en capital précédemment encourues par le Laboratoire. Le montant de cette contribution
-spéciale est fixé par le Conseil à la majorité des deux tiers de tous les Etats
-membres.
+31 décembre de l’année de son entrée en vigueur, acquittent outre leur contribution aux dépenses futures en capital et aux dépenses courantes de fonctionnement, une contribution spéciale aux dépenses en capital précédemment
+encourues par le Laboratoire. Le montant de cette contribution spéciale est
+fixé par le Conseil à la majorité des deux tiers de tous les Etats membres.
 b)
 
-Toute contribution versée conformément aux dispositions de l’al. a) du présent paragraphe vient en déduction des contributions des autres Etats membres, sauf décision contraire du Conseil à la majorité des deux tiers de tous
-les Etats membres.
+Toute contribution versée conformément aux dispositions de l’al. a) du présent paragraphe vient en déduction des contributions des autres Etats
+membres, sauf décision contraire du Conseil à la majorité des deux tiers de
+tous les Etats membres.
 
 (4) Si, postérieurement à l’entrée en vigueur du présent Accord, un Etat devient
 partie ou cesse d’être partie audit Accord, le barème des contributions mentionné au
@@ -418,13 +410,13 @@ Statut juridique
 
 Le Laboratoire jouit de la personnalité juridique. Il possède notamment la capacité
 de contracter, d’acquérir et d’aliéner des biens mobiliers et immobiliers, et d’ester en
+justice. L’Etat sur le territoire duquel le Laboratoire est situé conclut avec ce dernier
 7
 
 0.421.091
 
 Science et recherche
 
-justice. L’Etat sur le territoire duquel le Laboratoire est situé conclut avec ce dernier
 un accord de siège, soumis à l’approbation du Conseil à la majorité des deux tiers de
 tous les Etats membres, et définissant tant le statut du Laboratoire que les privilèges
 et immunités du Laboratoire lui-même et de son personnel, nécessaires à la poursuite
@@ -434,20 +426,17 @@ Art. XII
 Règlement des différends
 
 Tout différend entre deux ou plusieurs Etats membres au sujet de l’interprétation ou
-de l’application du présent Accord, qui n’est pas réglé par les bons offices du
-Conseil, est, à la requête de l’une quelconque des parties au différend, soumis à la
-Cour Internationale de Justice, à moins que les Etats membres intéressés ne
-conviennent d’un autre mode de règlement dans un délai de trois mois courant à
-partir de la date à laquelle le Président du Conseil constate que le différend ne peut
-être réglé par les bons offices du Conseil.
+de l’application du présent Accord, qui n’est pas réglé par les bons offices du Conseil, est, à la requête de l’une quelconque des parties au différend, soumis à la Cour
+Internationale de Justice, à moins que les Etats membres intéressés ne conviennent
+d’un autre mode de règlement dans un délai de trois mois courant à partir de la date
+à laquelle le Président du Conseil constate que le différend ne peut être réglé par les
+bons offices du Conseil.
 Art. XIII
 
 Amendements
 
 (1) Toute proposition émanant d’un Etat membre tendant à amender le présent
-Accord est inscrite à l’ordre du jour de la session ordinaire du Conseil qui suit
-immédiatement le dépôt de la proposition auprès du Directeur général. Une telle
-proposition peut également faire l’objet d’une session extraordinaire.
+Accord est inscrite à l’ordre du jour de la session ordinaire du Conseil qui suit immédiatement le dépôt de la proposition auprès du Directeur général. Une telle proposition peut également faire l’objet d’une session extraordinaire.
 (2) Tout amendement à l’Accord exige l’acceptation unanime des Etats membres.
 Ils notifient leur acceptation par écrit au Gouvernement suisse.
 (3) Les amendements entrent en vigueur trente jours après le dépôt de la dernière
@@ -457,10 +446,13 @@ Art. XIV
 Dissolution
 
 Le Laboratoire est dissous si à une époque quelconque il y a moins de trois Etats
-membres. Sous réserve de tout accord qui pourrait être conclu entre les Etats membres au moment de la dissolution, l’Etat sur le territoire duquel le siège du Laboratoire est situé est chargé de la liquidation. Sauf décision contraire des Etats membres, l’actif est réparti entre les Etats qui sont membres du Laboratoire à l’époque de
-la dissolution, en proportion des paiements qu’ils ont effectués. S’il existe un passif,
-celui-ci est pris en charge par lesdits Etats membres au prorata de leurs contributions
-fixées pour l’exercice financier en cours.
+membres. Sous réserve de tout accord qui pourrait être conclu entre les Etats
+membres au moment de la dissolution, l’Etat sur le territoire duquel le siège du
+Laboratoire est situé est chargé de la liquidation. Sauf décision contraire des Etats
+membres, l’actif est réparti entre les Etats qui sont membres du Laboratoire à
+l’époque de la dissolution, en proportion des paiements qu’ils ont effectués. S’il
+existe un passif, celui-ci est pris en charge par lesdits Etats membres au prorata de
+leurs contributions fixées pour l’exercice financier en cours.
 Art. XV
 
 Signature, ratification, adhésion, entrée en vigueur
@@ -472,6 +464,7 @@ Article.
 instruments appropriés sont déposés auprès du Gouvernement suisse.
 (3) a) Tout Etat membre de la CEBM non signataire du présent Accord peut y
 adhérer à tout moment ultérieur.
+
 8
 
 Laboratoire européen de biologie moléculaire. Ac.
@@ -489,8 +482,7 @@ c)
 Les instruments d’adhésion sont déposés auprès du Gouvernement suisse.
 
 (4) a) Le présent Accord entrera en vigueur lorsqu’il aura été ratifié, accepté ou
-approuvé par la majorité des Etats énumérés au Préambule du présent
-Accord, y compris l’Etat sur le territoire duquel est situé le siège du Laboratoire, et sous réserve que l’ensemble des contributions desdits Etats représente au moins soixante-dix pour cent du total des contributions figurant au
+approuvé par la majorité des Etats énumérés au Préambule du présent Accord, y compris l’Etat sur le territoire duquel est situé le siège du Laboratoire, et sous réserve que l’ensemble des contributions desdits Etats représente au moins soixante-dix pour cent du total des contributions figurant au
 barème annexé au présent Accord.
 b)
 
@@ -575,8 +567,7 @@ Dispositions transitoires
 
 (1) Pour la période commençant à la date de l’entrée en vigueur du présent Accord
 et prenant fin le 31 décembre suivant, le Conseil prend des dispositions budgétaires
-et les dépenses sont couvertes par des contributions des Etats membres, fixées
-conformément aux deux paragraphes suivants.
+et les dépenses sont couvertes par des contributions des Etats membres, fixées conformément aux deux paragraphes suivants.
 (2) Les Etats parties au présent Accord à la date de son entrée en vigueur et les Etats
 qui en seront devenus parties avant le 31 décembre suivant, supporteront ensemble
 la totalité des dépenses prévues par les arrangements budgétaires que le Conseil
@@ -642,7 +633,7 @@ Suisse
 
 Science et recherche
 
-Champ d’application le 26 septembre 20144
+Champ d’application le 11 mars 20194
 Etats parties
 
 Ratification
@@ -657,16 +648,21 @@ Espagne
 Finlande
 France
 Grèce
+Hongrie
 Irlande
 Islande
 Israël
 Italie
 Luxembourg
+Malte
+Monténégro
 Norvège
 Pays-Bas*
+Pologne
 Portugal
 République tchèque
 Royaume-Uni
+Slovaquie
 Suède
 Suisse
 
@@ -679,16 +675,21 @@ Suisse
 19 juin
 4 juillet
 13 mai
+13 avril
 21 novembre
 26 février
 17 avril
 28 juin
 25 octobre
+15 mars
+18 mai
 8 octobre
 13 mars
+28 janvier
 11 février
 26 mai
 11 décembre
+9 janvier
 15 février
 14 décembre
 
@@ -703,16 +704,21 @@ Entrée en vigueur
 1985 A
 1974
 1985 A
+2017 A
 2003 A
 2007 A
 1974
 1976
 2007 A
+2016 A
+2018 A
 1986 A
 1974
+2019 A
 1999
 2014 A
 1973
+2018 A
 1974
 1973
 
@@ -725,16 +731,21 @@ Entrée en vigueur
 19 juin
 4 juillet
 13 mai
+13 avril
 21 novembre
 26 février
 4 juillet
 28 juin
 25 octobre
+15 mars
+18 mai
 8 octobre
 4 juillet
+28 janvier
 11 février
 26 mai
 4 juillet
+9 janvier
 4 juillet
 4 juillet
 
@@ -747,51 +758,38 @@ Entrée en vigueur
 1985
 1974
 1985
+2017
 2003
 2007
 1974
 1976
 2007
+2016
+2018
 1986
 1974
+2019
 1999
 2014
 1974
+2018
 1974
 1974
 
 *
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées
+à l’adresse www.dfae.admin.ch > Politique extérieure > Droit international public >
+Traités internationaux > Dépositaire > Autres conventions, ou obtenues auprès de la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
 
 4
 
 RO 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873,
-2014 3203.
+2014 3203, 2019 1037.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 12
-
-Laboratoire européen de biologie moléculaire. Ac.
-
-0.421.091
-
-Réserves et déclarations
-Pays-Bas
-A l’occasion de la signature, ce jour, de l’accord instituant le Laboratoire européen
-de biologie moléculaire, j’ai l’honneur de déclarer, au nom du Gouvernement du
-Royaume des Pays-Bas, que l’accord ne s’appliquera provisoirement qu’au territoire
-du Royaume situé en Europe, mais le Gouvernement du Royaume des Pays-Bas, vu
-l’égalité qui existe du point de vue du droit public entre les Pays-Bas, le Surinam et
-les Antilles Néerlandaises, se réserve le droit d’étendre, à la demande du Gouvernement du Surinam et/ou du Gouvernement des Antilles Néerlandaises, l’application
-de l’accord à ces Pays à la date du dépôt de l’instrument de ratification du Royaume
-ou à une date ultérieure.
-
-13
-
-0.421.091
-
-14
-
-Science et recherche
