@@ -4,8 +4,8 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Übereinkommen vom 10. Mai 1973 zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20140926/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20140926-de-pdf-a.pdf"
+version: "2019-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20190311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20190311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 12. Dezember 19731
 Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 1973
 In Kraft getreten für die Schweiz am 4. Juli 1974
 
-(Stand am 26. September 2014)
+(Stand am 11. März 2019)
 
 Das Königreich Dänemark, die Bundesrepublik Deutschland, die Französische
 Republik, der Staat Israel, die Italienische Republik, das Königreich der Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
@@ -237,10 +237,8 @@ Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 0.421.091
 
-satz (4) Buchstabe a) in Kraft getreten ist, ohne Stimmrecht auf
-Tagungen des Rates vertreten lassen und an seinen Arbeiten teilnehmen.
-iii) Ein Mitgliedstaat, der mit der Zahlung seiner Beiträge in Rückstand
-geraten ist, hat auf einer Tagung des Rates kein Stimmrecht, auf der der
+satz (4) Buchstabe a) in Kraft getreten ist, ohne Stimmrecht auf Tagungen des Rates vertreten lassen und an seinen Arbeiten teilnehmen.
+iii) Ein Mitgliedstaat, der mit der Zahlung seiner Beiträge in Rückstand geraten ist, hat auf einer Tagung des Rates kein Stimmrecht, auf der der
 Generaldirektor feststellt, dass der Betrag der Rückstände die Höhe der
 in den vorausgehenden zwei Rechnungsjahren füllig gewordenen Beiträge dieses Staates erreicht oder überschreitet.
 b)
@@ -254,8 +252,7 @@ c)
 Der Rat ist verhandlungs- und beschlussfähig, wenn auf der Tagung Delegierte der Mehrheit der Mitgliedstaaten anwesend sind.
 
 Nachgeordnete Gremien
-(7) a) Der Rat setzt durch Beschluss, der mit Zweidrittelmehrheit aller Mitgliedstaaten gefasst wird, einen Beratenden Wissenschaftsausschuss, einen
-Finanzausschuss und alle weiteren nachgeordneten Gremien ein, die sich als
+(7) a) Der Rat setzt durch Beschluss, der mit Zweidrittelmehrheit aller Mitgliedstaaten gefasst wird, einen Beratenden Wissenschaftsausschuss, einen Finanzausschuss und alle weiteren nachgeordneten Gremien ein, die sich als
 notwendig erweisen.
 b)
 
@@ -290,6 +287,7 @@ des Laboratoriums.
 (3) a) Der Generaldirektor unterbreitet dem Rat:
 i) den Entwurf des in Artikel VI Absatz (3) Buchstabe b) dieses Übereinkommens erwähnten Rahmenplans;
 ii) den in Artikel VI Absatz (3) Buchstaben c) und d) dieses Übereinkommens vorgesehenen Haushaltsplan und den vorläufigen Voranschlag;
+
 5
 
 0.421.091
@@ -365,8 +363,7 @@ Grundlage des durchschnittlichen Nettovolkseinkommens zu Faktorkosten eines
 jeden Mitgliedstaates während der letzten drei Kalenderjahre, für welche Statistiken
 vorliegen.
 (2) Der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, die
-besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser
-Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
+besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen Beitrag den Gegebenheiten anzupassen. Besondere Verhältnisse im Sinne dieser Bestimmung sind vor allem dann gegeben, wenn das Volkseinkommen je Kopf der
 Bevölkerung eines Mitgliedstaates niedriger ist als ein vom Rat mit der gleichen
 Mehrheit zu beschliessender Betrag, oder wenn ein Mitgliedstaat gehalten ist, mehr
 als dreissig Prozent der Gesamtsumme der vom Rat, nach dem in Absatz (1) dieses
@@ -412,8 +409,7 @@ Beilegung von Streitigkeiten
 
 Jede Streitigkeit zwischen zwei oder mehr Mitgliedstaaten über die Auslegung oder
 Anwendung dieses Übereinkommens, die nicht durch die guten Dienste des Rates
-beigelegt wird, ist auf Ersuchen einer der Streitparteien dem Internationalen
-Gerichtshof vorzulegen, sofern sich die betreffenden Mitgliedstaaten nicht innerhalb
+beigelegt wird, ist auf Ersuchen einer der Streitparteien dem Internationalen Gerichtshof vorzulegen, sofern sich die betreffenden Mitgliedstaaten nicht innerhalb
 von drei Monaten auf eine andere Art der Beilegung einigen, nachdem der Präsident
 des Rates festgestellt hat, dass die Streitigkeit nicht durch die guten Dienste des
 Rates beigelegt werden kann.
@@ -465,8 +461,7 @@ c)
 
 Die Beitrittsurkunden werden bei der schweizerischen Regierung hinterlegt.
 
-(4) a) Dieses Übereinkommen tritt in Kraft, sobald es von der Mehrheit der Staaten, die in der Präambel dieses Übereinkommens aufgeführt sind, einschliesslich des Staates, in dem sich der Sitz des Laboratoriums befindet,
-ratifiziert, angenommen oder genehmigt worden ist, vorausgesetzt, dass die
+(4) a) Dieses Übereinkommen tritt in Kraft, sobald es von der Mehrheit der Staaten, die in der Präambel dieses Übereinkommens aufgeführt sind, einschliesslich des Staates, in dem sich der Sitz des Laboratoriums befindet, ratifiziert, angenommen oder genehmigt worden ist, vorausgesetzt, dass die
 Summe der Beiträge dieser Staaten mindestens siebzig Prozent der gesamten
 Beiträge ausmacht, die in dem diesem Übereinkommen beigefügten Schlüssel angegeben sind.
 b)
@@ -483,25 +478,21 @@ d)
 
 i)
 
+ii)
+
 Dieses Übereinkommen bleibt zunächst sieben Jahre in Kraft. Danach
 bleibt es auf unbestimmte Zeit in Kraft, es sei denn, der Rat beschliesst
-spätestens ein Jahr vor Ablauf der Siebenjahresfrist mit Zweidrittelmehrheit aller Mitgliedstaaten, dieses Übereinkommen um eine
-bestimmte Zeit zu verlängern oder es zu beenden, vorausgesetzt, dass
-die Beiträge der dafür stimmenden Mitgliedstaaten mindestens zwei
-Drittel der gesamten Beiträge zu dem Haushalt des Laboratoriums ausmachen.
-
+spätestens ein Jahr vor Ablauf der Siebenjahresfrist mit Zweidrittelmehrheit aller Mitgliedstaaten, dieses Übereinkommen um eine bestimmte Zeit zu verlängern oder es zu beenden, vorausgesetzt, dass die
+Beiträge der dafür stimmenden Mitgliedstaaten mindestens zwei Drittel
+der gesamten Beiträge zu dem Haushalt des Laboratoriums ausmachen.
+Eine Beendigung des Übereinkommens zur Gründung der EKMB lässt
+die Geltung des vorliegenden Übereinkommens unberührt.
 9
 
 0.421.091
+Art. XVI
 
 Wissenschaft und Forschung
-
-ii)
-
-Eine Beendigung des Übereinkommens zur Gründung der EKMB lässt
-die Geltung des vorliegenden Übereinkommens unberührt.
-
-Art. XVI
 
 Kündigung
 
@@ -511,8 +502,8 @@ ein Vertragsstaat es vorbehaltlich des Artikels VI Absatz (3) Buchstabe b) diese
 wirksam.
 (2) Kommt ein Mitgliedstaat seinen Verpflichtungen aus diesem Übereinkommen
 nicht nach, so kann ihm seine Mitgliedschaft durch einen mit Zweidrittelmehrheit
-aller Mitgliedstaaten gefassten Beschluss des Rates entzogen werden. Diesen
-Beschluss notifiziert der Generaldirektor den Unterzeichnerstaaten und beigetretenen Staaten.
+aller Mitgliedstaaten gefassten Beschluss des Rates entzogen werden. Diesen Beschluss notifiziert der Generaldirektor den Unterzeichnerstaaten und beigetretenen
+Staaten.
 Art. XVII
 
 Notifikationen und Registrierung
@@ -553,8 +544,10 @@ durch Veranlagung der Mitgliedstaaten nach den Absätzen (2) und (3) gedeckt.
 (2) Die Staaten, die bei Inkrafttreten dieses Übereinkommens Vertragsparteien sind,
 und die Staaten, die bis zum darauffolgenden 31. Dezember Vertragsparteien werden, bestreiten gemeinsam die gesamten Ausgaben, die in den Haushaltsregelungen
 vorgesehen sind, die der Rat nach Absatz (1) dieses Artikels treffen kann.
-
-3
+(3) Die Veranlagung der Staaten nach Absatz (2) dieses Artikels wird vorläufig je
+nach den Erfordernissen und im Einklang mit Artikel X Absätze (1) und (2) dieses
+Übereinkommens vorgenommen. Nach Ablauf der in Absatz (1) dieses Artikels
+bezeichneten Frist wird auf der Grundlage der tatsächlichen Ausgaben eine endgül3
 
 10
 
@@ -564,10 +557,7 @@ Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 0.421.091
 
-(3) Die Veranlagung der Staaten nach Absatz (2) dieses Artikels wird vorläufig je
-nach den Erfordernissen und im Einklang mit Artikel X Absätze (1) und (2) dieses
-Übereinkommens vorgenommen. Nach Ablauf der in Absatz (1) dieses Artikels
-bezeichneten Frist wird auf der Grundlage der tatsächlichen Ausgaben eine endgültige Kostenteilung zwischen diesen Staaten vorgenommen. Zahlungen, die ein Staat
+tige Kostenteilung zwischen diesen Staaten vorgenommen. Zahlungen, die ein Staat
 über seinen auf diese Weise bestimmten endgültigen Anteil hinaus geleistet hat,
 werden ihm gutgeschrieben.
 Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
@@ -622,7 +612,7 @@ Gründung eines Europäischen Laboratoriums für Molekularbiologie. Übereink.
 
 0.421.091
 
-Geltungsbereich am 26. September 20144
+Geltungsbereich am 11. März 20194
 Vertragsstaaten
 
 Ratifikation
@@ -642,14 +632,19 @@ Israel
 Italien
 Kroatien
 Luxemburg
+Malta
+Montenegro
 Niederlande*
 Norwegen
 Österreich
+Polen
 Portugal
 Schweden
 Schweiz
+Slowakei
 Spanien
 Tschechische Republik
+Ungarn
 Vereinigtes Königreich
 
 12. Oktober
@@ -674,19 +669,29 @@ Vereinigtes Königreich
 2006 B
 25. Oktober
 2007 B
+15. März
+2016 B
+18. Mai
+2018 B
 13. März
 1974
 8. Oktober
 1986 B
 26. September 1975
+28. Januar
+2019 B
 11. Februar
 1999
 15. Februar
 1974
 14. Dezember 1973
+9. Januar
+2018 B
 24. November 1987 B
 26. Mai
 2014 B
+13. April
+2017 B
 11. Dezember 1973
 
 12. Oktober
@@ -712,41 +717,43 @@ Vereinigtes Königreich
 2006
 25. Oktober
 2007
+15. März
+2016
+18. Mai
+2018
 4. Juli
 1974
 8. Oktober
 1986
 26. September 1975
+28. Januar
+2019
 11. Februar
 1999
 4. Juli
 1974
 4. Juli
 1974
+9. Januar
+2018
 24. November 1987
 26. Mai
 2014
+13. April
+2017
 4. Juli
 1974
 
-*
-
-Vorbehalt und Erklärung siehe hiernach.
-
-Vorbehalt und Erklärung
-Niederlande
-Bei der am heutigen Tag erfolgten Unterzeichnung des Übereinkommens zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie beehre ich mich
-zu erklären, dass das Übereinkommen vorläufig nur auf das Gebiet des Königreichs
-in Europa Anwendung finden wird, mit Rücksicht auf das übereinstimmende öffentliche Recht in den Niederlanden, Surinam und den Niederländischen Antillen, die
-Regierung des Königreichs der Niederlande sich jedoch vorbehält, auf Begehren der
-Regierung von Surinam und/oder der Regierung der Niederländischen Antillen,
-anlässlich der Hinterlegung der Ratifikationsurkunde des Königreichs oder zu einem
-späteren Zeitpunkt, die Geltung des Übereinkommens auf diese Länder zu erweitern.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Diese können auf
+der Internetseite www.eda.admin.ch > Aussenpolitik > Völkerrecht > Internationale Verträge > Depositar > Andere Abkommen eingesehen, oder bei der Direktion für Völkerrecht
+(DV), Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 4
 
-AS 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873 und
-2014 3203. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1974 1332, 1978 1490, 1985 1339, 1987 801, 1989 131, 2004 4139, 2009 3873,
+2014 3203, 2019 1037. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
