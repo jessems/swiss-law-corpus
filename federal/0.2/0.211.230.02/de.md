@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-de-pdf-a.pdf"
+version: "2019-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20190312/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20190312-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19831
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 9. März 2018)
+(Stand am 12. März 2019)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -169,9 +169,10 @@ Der Antrag muss enthalten
 3
 
 0.211.230.02
-a)
 
 Personen-, Familien-, Erb- und Sachenrecht
+
+a)
 
 Angaben über die Identität des Antragstellers, des Kindes und der Person,
 die das Kind angeblich verbracht oder zurückgehalten hat;
@@ -760,8 +761,8 @@ Bundesamt für Justiz
 Fachbereich Internationales Privatrecht
 Bundesrain 20
 CH-3003 BERN
-Tel.: Sekretariat: +41 (31) 323 88 64
-Fax: +41 (31) 322 78 64
+Tel.: Sekretariat: +41 58 463 88 64
+Fax: +41 58 462 78 64
 E-Mail: kindesschutz@bj.admin.ch
 URL: http://www.ofj.admin.ch/ (for child abduction, see:
 http://www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_kindesentfu
@@ -781,7 +782,7 @@ werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 9. März 20185
+Geltungsbereich am 12. März 20195
 Vertragsstaaten
 
 Ratifikation
@@ -797,6 +798,7 @@ Bahamas a
 Belarus* a
 Belgien
 Belize* a
+Bolivien* a
 Bosnien und Herzegowina
 Brasilien* a
 Bulgarien* a
@@ -816,7 +818,7 @@ Estland* a
 Fidschi a
 Finnland*
 Frankreich*
-Georgien a
+Georgien* a
 Griechenland*
 Guatemala* a
 Guinea a
@@ -824,7 +826,6 @@ Honduras* a
 Irland
 Island* a
 Israel*
-Italien
 
 4. Mai
 6. April
@@ -835,6 +836,7 @@ Italien
 12. Januar
 9. Februar
 22. Juni
+13. Juli
 1. Oktober
 19. Oktober
 20. Mai
@@ -858,6 +860,7 @@ Inkrafttreten6
 1998 B
 1999
 1989 B
+2016 B
 1993 N
 1999 B
 2003 B
@@ -880,6 +883,8 @@ Inkrafttreten6
 1. Mai
 1999
 1. September 1992
+1. Oktober
+2018
 6. März
 1992
 1. November 2003
@@ -925,8 +930,6 @@ Inkrafttreten6
 14. August
 1996 B
 4. September 1991
-1995
-22. Februar
 
 1. September 1997
 20. Dezember 1999
@@ -959,18 +962,15 @@ Inkrafttreten6
 1. Mai
 1997
 1. Dezember 1991
-1. Mai
-1995
 
-AS 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073 und
-2018 1189. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073,
+2018 1189, 2019 1065. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
 
 Zivilrechtliche Aspekte internationaler Kindesentführung. Übereink.
 
 0.211.230.02
-
-Inkrafttreten6
 
 Vertragsstaaten
 
@@ -978,6 +978,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten6
+
+Italien
+Jamaika* a
 Japan*
 Kanada*
 Kasachstan* a
@@ -990,7 +994,6 @@ Luxemburg*
 Malta a
 Marokko a
 Mauritius* a
-Mazedonien
 Mexiko a
 Moldau* a
 Monaco* a
@@ -1000,13 +1003,14 @@ Nicaragua a
 Niederlande*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
+Nordmazedonien
 Norwegen*
-Österreich
+Österreich*
 Panama* a
 Paraguay a
 Peru a
 Polen* a
-Portugal
+Portugal*
 Rumänien a
 Russland* a
 San Marino*
@@ -1019,9 +1023,11 @@ Singapur* a
 Slowakei*
 Slowenien a
 Spanien
-Sri Lanka* a
-St. Kitts und Nevis* a
 
+22. Februar
+1995
+24. Februar
+2017 B
 24. Januar
 2014
 2. Juni
@@ -1043,7 +1049,6 @@ St. Kitts und Nevis* a
 2010 B
 23. März
 1993 B
-23. September 1993 N
 20. Juni
 1991 B
 10. April
@@ -1057,6 +1062,10 @@ St. Kitts und Nevis* a
 12. Juni
 1990
 
+1. Mai
+1995
+1. August
+2018
 1. April
 2014
 1. Dezember 1983
@@ -1078,7 +1087,6 @@ St. Kitts und Nevis* a
 2012
 1. Oktober
 1994
-1. Dezember 1991
 1. September 1992
 1. März
 2005
@@ -1091,8 +1099,9 @@ St. Kitts und Nevis* a
 2008
 1. September 1990
 
-2010
 18. Oktober
+2010
+23. September 1993 N
 9. Januar
 1989
 14. Juli
@@ -1126,12 +1135,10 @@ St. Kitts und Nevis* a
 1994 B
 16. Juni
 1987
-28. September 2001 B
-31. Mai
-1994 B
 
 1. Januar
 2011
+1. Dezember 1991
 1. April
 1989
 1. Oktober
@@ -1166,9 +1173,6 @@ St. Kitts und Nevis* a
 1. Oktober
 1994
 1. September 1987
-1. November 2003
-1. Mai
-1997
 19
 
 0.211.230.02
@@ -1183,10 +1187,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten6
 
+Sri Lanka* a
+St. Kitts und Nevis* a
 Südafrika* a
 Thailand* a
 Trinidad und Tobago a
 Tschechische Republik*
+Tunesien* a
 Türkei*
 Turkmenistan a
 Ukraine* a
@@ -1205,6 +1212,9 @@ Kaimaninseln
 Montserrat
 Zypern a
 
+28. September 2001 B
+31. Mai
+1994 B
 8. Juli
 1997 B
 14. August
@@ -1212,6 +1222,8 @@ Zypern a
 7. Juni
 2000 B
 15. Dezember 1997
+10. Juli
+2017 B
 31. Mai
 2000
 29. Dezember 1997 B
@@ -1222,8 +1234,8 @@ Zypern a
 16. November 1999 B
 31. Mai
 1999 B
-1996
 16. Oktober
+1996
 29. April
 1988
 20. Mai
@@ -1241,6 +1253,9 @@ Zypern a
 10. Dezember 1998
 4. November 1994 B
 
+1. November 2003
+1. Mai
+1997
 1. August
 1998
 1. November 2003
@@ -1248,6 +1263,8 @@ Zypern a
 2012
 1. März
 1998
+1. August
+2018
 1. August
 2000
 1. Februar
@@ -1283,11 +1300,10 @@ Zypern a
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-www.hcch.net/de/instruments/conventions/ eingesehen oder bei der
+www.hcch.net > de > instruments > conventions > 28 eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden
-Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
-Eine Übersicht der Vertragsbeziehungen zwischen einzelnen Vertragsstaaten kann auf der
-Internetseite der Haager Konferenz: www.hcch.net/index_de.php bezogen werden.
+Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten können auf der Internetseite der Haager Konferenz bezogen werden
+http://hcch.net > de > instruments > conventions > 28 > Annahme der Beitritte
 
 20

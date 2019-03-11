@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-it-pdf-a.pdf"
+version: "2019-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20190312/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20190312-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19831
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 9 marzo 2018)
+(Stato 12 marzo 2019)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
@@ -574,6 +574,7 @@ le denunzie indicate nell’articolo 44.
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
+
 Fatto all’Aja, il 25 ottobre 1980, in francese e inglese, entrambi i testi facendo
 egualmente fede, in unico esemplare che sarà depositato negli archivi del Governo del
 Regno dei Paesi Bassi e di cui sarà consegnata, per via diplomatica, una copia munita
@@ -584,9 +585,10 @@ sessione.
 
 12
 
+0.211.230.02
+
 Aspetti civili del rapimento internazionale di minori. Conv.
 
-0.211.230.02
 Appendice
 Formulario modello
 
@@ -594,10 +596,10 @@ Richiesta in vista del ritorno
 Convenzione dell’Aia del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale di minori
 Autorità centrale richiedente o
 richiedente
-Concerne il minore
 
 Autorità richiesta
 
+Concerne il minore
 che compirà 16 anni
 
 il
@@ -616,10 +618,8 @@ Minore
 cognome e nomi
 data e luogo di nascita
 dimora abituale prima del rapimento
-passaporto o carta d’identità n.
-(se del caso)
-connotati ed eventualmente fotografia
-(vedi allegati)
+passaporto o carta d’identità n. (se del caso)
+connotati ed eventualmente fotografia (vedi allegati)
 
 2
 2.1
@@ -630,59 +630,51 @@ data e luogo di nascita
 cittadinanza
 professione
 dimora abituale
-passaporto o carta d’identità n.
-(se del caso)
+passaporto o carta d’identità n. (se del caso)
 Padre: cognome e nomi
 data e luogo di nascita
 cittadinanza
 professione
 dimora abituale
-passaporto o carta d’identità n.
-(se del caso)
+passaporto o carta d’identità n. (se del caso)
 Data e luogo del matrimonio
 
 2.2
 
 2.3
-
-13
-
-0.211.230.02
-
 II.
 3
-
-III.
-4.1
-
-4.2
-
-Diritto delle persone, di famiglia e successorio. Diritti reali
 
 Parte richiedente: persona o istituzione
 (che esercitava di fatto la custodia prima del rapimento)
 cognome e nomi
 cittadinanza (se persona fisica)
+
+13
+
+0.211.230.02
+
+Diritto delle persone, di famiglia e successorio. Diritti reali
+
 professione (se persona fisica)
 indirizzo
-passaporto o carta d’identità n.
-(se del caso)
+passaporto o carta d’identità n. (se del caso)
 relazione col minore
-nome e indirizzo del consulente giuridico
-(se del caso)
+nome e indirizzo del consulente giuridico (se del caso)
+III.
+4.1
+
+4.2
+4.3
+
 Luogo in cui dovrebbe trovarsi il minore
 Informazioni riguardanti la persona che si sostiene abbia rapito o trattenuto il minore
 cognome e nomi
 professione
 ultima dimora nota
-passaporto o carta d’identità n.
-(se del caso)
-connotati ed eventualmente fotografia
-(vedi allegati)
+passaporto o carta d’identità n. (se del caso)
+connotati ed eventualmente fotografia (vedi allegati)
 Indirizzo del minore
-
-4.3
-
 Altre persone che possono che possono fornire altre informazioni atte a localizzare il
 minore
 
@@ -698,22 +690,23 @@ VI.
 
 Procedimenti civili in corso
 
-14
-
-Aspetti civili del rapimento internazionale di minori. Conv.
-
 VII.
 a.
-
-b.
-
-0.211.230.02
 
 Il minore dev’essere consegnato a
 cognome e nomi
 data e luogo di nascita
 indirizzo
 telefono
+
+14
+
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+b.
+
+0.211.230.02
+
 accomodamenti proposti per il ritorno
 
 VIII. Altre osservazioni
@@ -746,8 +739,8 @@ L’Ufficio federale di giustizia
 Settore Diritto internazionale privato
 Bundesrain 20
 CH-3003 BERNE
-Tel.: +41 (31) 323 88 64
-Faxe: +41 (31) 322 78 64
+Tel.: +41 58 463 88 64
+Faxe: +41 58 462 78 64
 E-mail: kindesschutz@bj.admin.ch
 URL: www.ofj.admin.ch/ (for child abduction, see:
 www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
@@ -762,11 +755,11 @@ RU 2009 5375. Gli elenchi integrali, in francese e in inglese, delle autorità c
 Stati parti alla Convenzione possono essere consultati nel sito Internet della conferenza
 dell’Aja: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
-Aspetti civili del rapimento internazionale di minori. Conv.
-
 0.211.230.02
 
-Campo d’applicazione il 9 marzo 20185
+Aspetti civili del rapimento internazionale di minori. Conv.
+
+Campo d’applicazione il 12 marzo 20195
 Entrata in vigore6
 
 Stati partecipanti
@@ -781,11 +774,12 @@ Andorra* a
 Argentina*
 Armenia* a
 Australia*
-Austria
+Austria*
 Bahamas a
 Belarus* a
 Belgio
 Belize* a
+Bolivia* a
 Bosnia e Erzegovina
 Brasile* a
 Bulgaria* a
@@ -810,8 +804,6 @@ Estonia* a
 Figia
 Finlandia*
 Francia*
-Georgia a
-Germania*
 
 4 maggio
 6 aprile
@@ -823,6 +815,7 @@ Germania*
 12 gennaio
 9 febbraio
 22 giugno
+13 luglio
 1° ottobre
 19 ottobre
 20 maggio
@@ -841,6 +834,7 @@ Germania*
 1998 A
 1999
 1989 A
+2016 A
 1993 S
 1999 A
 2003 A
@@ -863,6 +857,8 @@ Germania*
 1° maggio
 1999
 1° settembre 1992
+1° ottobre
+2018
 6 marzo
 1992
 1° novembre 2003
@@ -892,8 +888,6 @@ Germania*
 16 marzo
 25 maggio
 16 settembre
-24 luglio
-27 settembre
 
 1997
 1999
@@ -911,8 +905,6 @@ Germania*
 1999
 1994
 1982
-1997 A
-1990
 
 1° settembre 1997
 20 dicembre 1999
@@ -937,15 +929,13 @@ Germania*
 1° agosto
 1994
 1° dicembre 1983
-1° novembre 2003
-1° dicembre 1990
 
 5
 
 6
 
-RU 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073 e 2018
-1189.
+RU 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073, 2018
+1189 e 2019 1065.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 Data dell’entrata in vigore tra la Svizzera e questo Paese.
@@ -965,6 +955,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Georgia* a
+Germania*
+Giamaica* a
 Giappone*
 Grecia*
 Guatemala* a
@@ -978,7 +971,7 @@ Kazakistan* a
 Lettonia* a
 Lituania* a
 Lussemburgo*
-Macedonia
+Macedonia del Nord
 Malta a
 Marocco a
 Maurizio* a
@@ -994,7 +987,7 @@ Panama* a
 Paraguay a
 Perù a
 Polonia* a
-Portogallo
+Portogallo*
 Regno Unito*
 Paesi Bassi-Parte caraibica
 (Bonaire, Sant'Eustachio e
@@ -1006,9 +999,10 @@ San Marino* a
 Seicelle a
 Serbia
 Singapore* a
-Slovacchia*
-Slovenia a
 
+24 luglio
+27 settembre
+24 febbraio
 24 gennaio
 19 marzo
 6 febbraio
@@ -1041,6 +1035,9 @@ Slovenia a
 29 settembre
 20 maggio
 
+1997 A
+1990
+2017 A
 2014
 1993
 2002 A
@@ -1073,6 +1070,10 @@ Slovenia a
 1983
 1986
 
+1° novembre 2003
+1° dicembre 1990
+1° agosto
+2018
 1° aprile
 2014
 1° giugno
@@ -1132,8 +1133,6 @@ Slovenia a
 27 maggio
 26 aprile
 28 dicembre
-7 novembre
-22 marzo
 
 2010
 1992 A
@@ -1143,8 +1142,6 @@ Slovenia a
 2008 A
 2001 S
 2010 A
-2000
-1994 A
 
 1° gennaio
 1° ottobre
@@ -1154,8 +1151,6 @@ Slovenia a
 1° gennaio
 1° dicembre
 1° gennaio
-1° febbraio
-1° ottobre
 
 18
 
@@ -1167,8 +1162,8 @@ Slovenia a
 2012
 1991
 2012
-2001
-1994
+
+0.211.230.02
 
 Aspetti civili del rapimento internazionale di minori. Conv.
 
@@ -1179,6 +1174,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovacchia*
+Slovenia a
 Spagna
 Sri Lanka* a
 Stati Uniti*
@@ -1187,6 +1184,7 @@ Svezia*
 Svizzera
 Thailandia* a
 Trinidad e Tobago a
+Tunisia* a
 Turchia*
 Turkmenistan a
 Ucraina* a
@@ -1196,6 +1194,8 @@ Uzbekistan* a
 Venezuela*
 Zimbabwe* a
 
+7 novembre
+22 marzo
 16 giugno
 28 settembre
 29 aprile
@@ -1204,6 +1204,7 @@ Zimbabwe* a
 11 ottobre
 14 agosto
 7 giugno
+10 luglio
 31 maggio
 29 dicembre
 2 giugno
@@ -1213,10 +1214,14 @@ Zimbabwe* a
 16 ottobre
 4 aprile
 
-0.211.230.02
+*
+
+a
 
 Entrata in vigore
 
+2000
+1994 A
 1987
 2001 A
 1988
@@ -1225,6 +1230,7 @@ Entrata in vigore
 1983
 2002 A
 2000 A
+2017 A
 2000
 1997 A
 2006 A
@@ -1234,6 +1240,9 @@ Entrata in vigore
 1996
 1995 A
 
+1° febbraio 2001
+1° ottobre
+1994
 1° settembre 1987
 1° novembre 2003
 1° luglio
@@ -1246,6 +1255,8 @@ Entrata in vigore
 1° novembre 2003
 1° gennaio 2012
 1° agosto
+2018
+1° agosto
 2000
 1° febbraio 2001
 1° gennaio 2012
@@ -1256,15 +1267,15 @@ Entrata in vigore
 1° maggio
 1997
 
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aja
-www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
-Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date di
-entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può essere
-consultata sul sito Internet della Conferenza dell’Aja: www.hcch.net/index_fr.php
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza dell’Aja
+www.hcch.net > fr > instruments > conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli Stati
+contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date di entrata in
+vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può essere consultata
+nel sito internet della Conferenza dell’Aja
+www.hcch.net > fr > instruments > conventions > 28 > Acceptations d'adhésions
 
 19
 

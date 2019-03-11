@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20180309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20180309-fr-pdf-a.pdf"
+version: "2019-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20190312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20190312-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 9 mars 2018)
+(Etat le 12 mars 2019)
 
 Les Etats signataires de la présente
 profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -697,8 +697,8 @@ Office fédéral de la Justice
 Unité Droit international privé
 Bundesrain 20
 CH-3003 BERNE
-Tél. secrétariat: +41 (31) 323 88 64
-Fax: +41 (31) 322 78 64
+Tél. secrétariat: +41 58 463 88 64
+Fax: +41 58 462 78 64
 E-mail: kindesschutz@bj.admin.ch
 URL: www.ofj.admin.ch (for child abduction, see:
 www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
@@ -717,7 +717,7 @@ Aspects civils de l’enlèvement international d’enfants. Conv.
 
 0.211.230.02
 
-Champ d’application le 9 mars 20185
+Champ d’application le 12 mars 20195
 Entrée en vigueur6
 
 Etats parties
@@ -734,11 +734,12 @@ Andorre* a
 Argentine*
 Arménie* a
 Australie*
-Autriche
+Autriche*
 Bahamas a
 Bélarus* a
 Belgique
 Belize* a
+Bolivie* a
 Bosnie et Herzégovine
 Brésil* a
 Bulgarie* a
@@ -762,7 +763,6 @@ Estonie* a
 Etats-Unis*
 Fidji a
 Finlande*
-France*
 
 8 juillet
 4 mai
@@ -776,6 +776,7 @@ France*
 12 janvier
 9 février
 22 juin
+13 juillet
 1er octobre
 19 octobre
 20 mai
@@ -795,6 +796,7 @@ France*
 1998 A
 1999
 1989 A
+2016 A
 1993 S
 1999 A
 2003 A
@@ -814,6 +816,7 @@ France*
 1er février
 1er mai
 1er septembre
+1er octobre
 6 mars
 1er novembre
 1er mars
@@ -833,6 +836,7 @@ France*
 2001
 1999
 1992
+2018
 1992
 2003
 2005
@@ -856,7 +860,6 @@ France*
 29 avril
 16 mars
 25 mai
-16 septembre
 
 1997
 1999
@@ -874,7 +877,6 @@ France*
 1988
 1999 A
 1994
-1982
 
 1er septembre
 20 décembre
@@ -892,7 +894,6 @@ France*
 1er juillet
 1er novembre
 1er août
-1er décembre
 
 1997
 1999
@@ -910,14 +911,13 @@ France*
 1988
 2003
 1994
-1983
 
 5
 
 6
 
 RO 2004 3881, 2006 3259, 2008 1643, 2009 5375, 2012 97, 2014 961, 2015 1073,
-2018 1189.
+2018 1189, 2019 1065.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Date d’entrée en vigueur entre la Suisse et ce pays.
@@ -937,7 +937,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Géorgie a
+France*
+Géorgie* a
 Grèce*
 Guatemala* a
 Guinéea
@@ -947,12 +948,13 @@ Irlande
 Islande* a
 Israël*
 Italie
+Jamaïque* a
 Japon*
 Kazakhstan* a
 Lettonie* a
 Lituanie* a
 Luxembourg*
-Macédoine
+Macédoine du Nord
 Malte a
 Maroc a
 Maurice* a
@@ -971,16 +973,15 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)*
 Pérou a
 Pologne* a
-Portugal
+Portugal*
 République dominicaine a
 République tchèque*
 Roumanie a
 Royaume-Uni*
 Anguilla
 Bermudes
-Ile de Man
-Iles Cayman
 
+16 septembre
 24 juillet
 19 mars
 6 février
@@ -991,6 +992,7 @@ Iles Cayman
 14 août
 4 septembre
 22 février
+24 février
 24 janvier
 3 juin
 15 novembre
@@ -1012,6 +1014,7 @@ Iles Cayman
 13 mai
 12 juin
 
+1982
 1997 A
 1993
 2002 A
@@ -1022,6 +1025,7 @@ Iles Cayman
 1996 A
 1991
 1995
+2017 A
 2014
 2013 A
 2001 A
@@ -1043,6 +1047,7 @@ Iles Cayman
 1998 A
 1990
 
+1er décembre
 1er novembre
 1er juin
 1er novembre
@@ -1053,6 +1058,7 @@ Iles Cayman
 1er mai
 1er décembre
 1er mai
+1er août
 1er avril
 1er juin
 1er novembre
@@ -1074,6 +1080,7 @@ Iles Cayman
 1er novembre
 1er septembre
 
+1983
 2003
 1993
 2003
@@ -1084,6 +1091,7 @@ Iles Cayman
 1997
 1991
 1995
+2018
 2014
 2016
 2003
@@ -1115,8 +1123,6 @@ Iles Cayman
 20 mai
 13 juin
 21 décembre
-28 juin
-8 mai
 
 2010
 2001 A
@@ -1127,8 +1133,6 @@ Iles Cayman
 1992 A
 1986
 2007
-1998
-1991
 1998
 
 1er janvier
@@ -1141,8 +1145,6 @@ Iles Cayman
 1er août
 1er septembre
 1er mars
-1er septembre
-1er août
 
 2011
 2001
@@ -1154,8 +1156,6 @@ Iles Cayman
 1986
 2007
 1999
-1991
-1998
 
 18
 
@@ -1172,6 +1172,8 @@ succession (S)
 
 Entrée en vigueur6
 
+Ile de Man
+Iles Cayman
 Iles Falkland*
 Jersey
 Montserrat
@@ -1188,6 +1190,7 @@ Suède*
 Suisse
 Thaïlande* a
 Trinité-et-Tobago a
+Tunisie* a
 Turkménistan a
 Turquie*
 Ukraine* a
@@ -1195,6 +1198,10 @@ Uruguay a
 Venezuela*
 Zimbabwe* a
 
+28 juin
+1991
+8 mai
+1998
 26 mars
 1998
 19 décembre 2005
@@ -1221,6 +1228,8 @@ Zimbabwe* a
 2002 A
 7 juin
 2000 A
+10 juillet
+2017 A
 29 décembre 1997 A
 31 mai
 2000
@@ -1232,6 +1241,8 @@ Zimbabwe* a
 4 avril
 1995 A
 
+1er septembre
+1er août
 1er juin
 1er mars
 1er mars
@@ -1248,6 +1259,7 @@ Zimbabwe* a
 1er janvier
 1er novembre
 1er janvier
+1er août
 1er février
 1er août
 1er janvier
@@ -1255,6 +1267,8 @@ Zimbabwe* a
 1er janvier
 1er mai
 
+1991
+1998
 1998
 2006
 1999
@@ -1271,6 +1285,7 @@ Zimbabwe* a
 1984
 2003
 2012
+2018
 2001
 2000
 2012
@@ -1279,12 +1294,14 @@ Zimbabwe* a
 1997
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la
-Conférence de La Haye: www.hcch.net/fr/instruments/conventions ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
+www.hcch.net/fr/instruments/conventions ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 a En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’État adhérant et les
 États contractants qui auront déclaré accepter cette adhésion. Un tableau concernant les
-rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site Internet de la Conférence de La Haye www.hcch.net/
+rapports individuels d’entrée en vigueur entre les États parties à la convention est disponible à l’adresse du site Internet de la Conférence de La Haye
+http://hcch.net/ Français > Instruments > Conventions > ch. 28 > Acceptations d’adhésions.
 
 19
 
