@@ -1,31 +1,31 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Studiengang der Humanmedizin an der Universität Freiburg im akademischen Jahr 2018/19"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2019/20"
 lang: "fr"
-version: "2018-03-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.13/versions/5206/show_as_json"
+version: "2019-03-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.13/versions/5951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "lexwork"
 ---
 
 431.1.13
 
-Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour les voies d'études de médecine humaine à l'Université de Fribourg pour l'année académique 2018/19
+Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour le Bachelor of Medicine (BMed) à l'Université de Fribourg pour l'année académique 2019/20
 
-du 19.03.2018 (version entrée en vigueur le 19.03.2018)
+du 12.03.2019 (version entrée en vigueur le 12.03.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi du 19 novembre 1997 sur l'Université;
+Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 
 Considérant:
 
-Le 23 février 2018, la Conférence suisse des hautes écoles, après avoir constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de médecine humaine et dentaire.
+Le 21 février 2019, la Conférence suisse des hautes écoles, après avoir constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de médecine humaine et dentaire.
 
 Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la possibilité de poursuivre leurs études dans une autre université, étant donné qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
 
-Le Rectorat de l'Université de Fribourg, en sa séance du 12 mars 2018, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+Le Rectorat de l'Université de Fribourg, en sa séance du 11 février 2019, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -33,15 +33,15 @@ Arrête:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> La présente ordonnance règle la limitation de l'accès à la voie d'études de médecine humaine par le biais d'un test d'aptitudes.
+<sup>1</sup> La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine (BMed) par le biais d'un test d'aptitudes.
 
 ###### Art. 2 Capacité d'accueil
 
-<sup>1</sup> Pour l'année académique 2018/19, la capacité d'accueil a été fixée à 120 places pour la première année d'études de médecine humaine.
+<sup>1</sup> Pour l'année académique 2019/20, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 120 places.
 
 ###### Art. 3 Inscription aux études de médecine humaine
 
-<sup>1</sup> L'inscription aux études de médecine humaine doit se faire auprès de swissuniversities, dans les délais fixés.
+<sup>1</sup> L'inscription aux études de médecine humaine doit se faire dans les délais fixés, auprès de swissuniversities.
 
 ###### Art. 4 Test d'aptitudes
 
@@ -55,11 +55,11 @@ Arrête:
 
 <sup>1</sup> Les candidats et candidates doivent s'acquitter d'une participation de 200 francs aux frais liés au déroulement du test d'aptitudes.
 
-<sup>2</sup> Toute personne n'ayant pas versé ce montant jusqu'au 22 mai 2018 au plus tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
+<sup>2</sup> Toute personne n'ayant pas versé ce montant jusqu'au 21 mai 2019 au plus tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 
 ###### Art. 7 Date du test d'aptitudes
 
-<sup>1</sup> Conformément à la décision de la Conférence suisse des hautes écoles, le test d'aptitudes pour l'année académique 2018/19 est fixé au 6 juillet 2018.
+<sup>1</sup> Conformément à la décision de la Conférence suisse des hautes écoles, le test d'aptitudes pour l'année académique 2019/20 est fixé au 5 juillet 2019.
 
 ###### Art. 8 Irrégularités pendant le test d'aptitudes
 
@@ -105,7 +105,7 @@ Arrête:
 
 <sup>2</sup> Les étudiants et étudiantes qui désirent quitter la médecine dentaire pour la médecine humaine peuvent être admis dès la deuxième année d'études, à condition que les résultats obtenus au test d'aptitudes correspondent aux résultats exigés pour la volée d'études correspondante en médecine humaine. De surcroît, les autres conditions d'admission doivent être satisfaites et des places d'études doivent être disponibles.
 
-<sup>3</sup> Les étudiants et étudiantes qui, après des études de master réussies en médecine humaine, dentaire ou vétérinaire ou en chiropratique (M Med), souhaitent effectuer des études en médecine humaine peuvent être admis, dans la mesure où ils satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
+<sup>3</sup> Les étudiants et étudiantes qui, après des études de master réussies en médecine humaine, dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent effectuer des études en médecine humaine peuvent être admis, dans la mesure où ils satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
 
 <sup>4</sup> Les étudiants et étudiantes d'autres universités qui ont été admis aux études de médecine humaine sans passer le test d'aptitudes ainsi que ceux et celles qui sont issus d'autres branches d'études peuvent être admis aux études de médecine humaine, à condition qu'ils aient suivi la procédure fixée aux articles 4 et 5 de la présente ordonnance. De surcroît, les autres conditions d'admission doivent être satisfaites et des places d'études doivent être disponibles.
 
@@ -119,24 +119,16 @@ Arrête:
 
 <sup>2</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-###### Art. 16 Abrogation
-
-<sup>1</sup> L'ordonnance du 14 mars 2017 concernant la capacité d'accueil et le test d'aptitudes pour les voies d'études de médecine humaine à l'Université de Fribourg pour l'année académique 2017/18 (RSF 431.1.13) est abrogée.
-
-###### Art. 17 Entrée en vigueur
-
-<sup>1</sup> La présente ordonnance entre en vigueur immédiatement.
-
-2018_017
+2019_015
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 19.03.2018 | Acte | acte de base | 19.03.2018 | 2018_017 |
+| 12.03.2019 | Acte | acte de base | 12.03.2019 | 2019_015 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 19.03.2018 | 19.03.2018 | 2018_017 |
+| Acte | acte de base | 12.03.2019 | 12.03.2019 | 2019_015 |
