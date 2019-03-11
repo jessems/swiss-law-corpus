@@ -5,1524 +5,700 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/532"
 title: "Ordonnance du 29 août 2018 sur le travail dans les entreprises de transports publics (Ordonnance relative à la loi sur la durée du travail, OLDT)"
 short: "OLDT"
 lang: "fr"
-version: "2018-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/532/20181209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-532-20181209-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/532/20190312/fr/xml/fedlex-data-admin-ch-eli-cc-2018-532-20190312-fr-xml-5.xml"
+format: "akn"
 ---
 
 822.211
-Ordonnance
-sur le travail dans les entreprises de transports publics
+
+Ordonnance <br>sur le travail dans les entreprises de transports publics
+
 (Ordonnance relative à la loi sur la durée du travail, OLDT)
-du 29 août 2018 (Etat le 9 décembre 2018)
+
+du 29 août 2018 (État le 12 mars 2019)
 
 Le Conseil fédéral suisse,
-vu la loi du 8 octobre 1971 sur la durée du travail (LDT)1,
-vu l’art. 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)2,
+
+vu la loi du 8 octobre 1971 sur la durée du travail (LDT)[^1], <br>vu l’art. 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^2],
+
 arrête:
 
-Chapitre 1
-Services accessoires, services d’exploitation et d’administration,
-travailleurs
-Art. 1
+# Chapitre 1 Services accessoires, services d’exploitation et d’administration, travailleurs
 
-Services accessoires
+###### Art. 1 Services accessoires
 
-1 Les services accessoires ci-après sont assujettis à la LDT:
+<sup>1</sup>
 
-a.
+Les services accessoires ci-après sont assujettis à la LDT:
 
-entreprises de voitures-lits et de voitures-couchettes;
+- a. entreprises de voitures-lits et de voitures-couchettes;
+- b. services de restauration réguliers dans les trains;
+- c. installations et transports soumis à autorisation cantonale exploités par une entreprise visée à l’art. 1, al. 1, LDT;
+- d. services de sauvetage sur pistes et services chargés de la préparation, de la maintenance, de la surveillance et de l’exploitation d’installations de sport touristiques, qui sont exploités par une entreprise visée à l’art. 1, al. 1, LDT.
 
-b.
+<sup>2</sup> Lorsque la présente ordonnance fait état d’entreprises, les services accessoires au sens de l’al. 1 y sont inclus.
 
-services de restauration réguliers dans les trains;
+###### Art. 2 Services d’exploitation et d’administration
 
-c.
+<sup>1</sup> Une entreprise est subdivisée en services d’exploitation et en services d’administration.
 
-installations et transports soumis à autorisation cantonale exploités par une
-entreprise visée à l’art. 1, al. 1, LDT;
+<sup>2</sup>
 
-d.
+Les services d’exploitation incluent les unités de service chargées:
 
-services de sauvetage sur pistes et services chargés de la préparation, de la
-maintenance, de la surveillance et de l’exploitation d’installations de sport
-touristiques, qui sont exploités par une entreprise visée à l’art. 1, al. 1, LDT.
+- a. du transport et de la gestion des voyageurs ainsi que de la gestion des installations et véhicules destinés audit transport;
+- b. de la vente et du contrôle des titres de transport;
+- c. du change;
+- d. de la réception, du stockage, du transport, de la gestion et de la livraison de marchandises;
+- e. des travaux de nettoyage;
+- f. de la sécurité;
+- g. de la construction et de l’entretien des installations, des équipements, des véhicules et des composants;
+- h. de la production, de la conversion, de la gestion et du transport d’énergie dans les centrales électriques, les sous-stations ou les convertisseurs de l’entreprise;
+- i. des prestations de services accessoires visés à l’art. 1;
+- j. de la surveillance permanente des systèmes utilisés par les unités de service fournissant les prestations visées aux let. a à i.
 
-2 Lorsque la présente ordonnance fait état d’entreprises, les services accessoires au
+<sup>3</sup> Les services d’administration incluent la direction de l’entreprise et les services administratifs et techniques de l’entreprise et des services accessoires.
 
-sens de l’al. 1 y sont inclus.
-Art. 2
+###### Art. 3 Travailleurs au sens de l’art. 2, al. 1, LDT
 
-Services d’exploitation et d’administration
+<sup>1</sup> Les travailleurs sont considérés tenus à un service exclusivement personnel conformément à l’art. 2, al. 1, LDT lorsque, du fait de leurs rapports de service, ils ne sont habilités à déléguer leur travail ni partiellement ni intégralement à des tiers.
 
-1 Une entreprise est subdivisée en services d’exploitation et en services d’admi-
+<sup>2</sup>
 
-nistration.
-2 Les services d’exploitation incluent les unités de service chargées:
+Sont également considérés comme travailleurs au sens de l’art. 2, al. 1, LDT:
 
-a.
+- a. les apprentis, les stagiaires, les bénévoles et les autres personnes en formation au sein de l’entreprise;
+- b. les personnes qui exercent gratuitement leur activité au sein de l’entreprise.
 
-du transport et de la gestion des voyageurs ainsi que de la gestion des installations et véhicules destinés audit transport;
+<sup>3</sup> L’Office fédéral destransports (OFT) détermine dans quelle mesure la LDT est applicable aux travailleurs qui sont occupés dans une entreprise pour le compte d’un tiers.
 
-b.
+###### Art. 4 Travailleurs au sens de l’art. 2, al. 3, LDT
 
-de la vente et du contrôle des titres de transport;
+<sup>1</sup> Le temps de travail journalier visé à l’art. 2, al. 3, LDT est exclusivement le temps passé au service d’exploitation.
 
-c.
+<sup>2</sup>
 
-du change;
+Les dispositions suivantes sont applicables aux travailleurs visés par l’art. 2, al. 3, LDT:
 
-RO 2018 3287
-1
-RS 822.21
-2
-RS 832.20
+- a. le tour de repos avant le début du tour de service incluant un service d’exploitation doit durer au moins 12 heures;
+- b. le jour de travail incluant un service d’exploitation, les dispositions des art. 3 à 12 LDT relatives à la durée du travail et du repos doivent être respectées.
 
-1
+# Chapitre 2 Temps de travail et de repos
 
-822.211
-d.
+###### Art. 5 Durée du travail sans prestation de service visée à l’art. 4, al. 5, LDT
 
-Protection des travailleurs
+La durée du travail sans prestation de service visée à l’art. 4, al. 5, LDT est comptée dans la durée maximale du travail comme suit:
 
-de la réception, du stockage, du transport, de la gestion et de la livraison de
-marchandises;
+- a. le temps de déplacement sans prestation de service et la durée du trajet nécessaire pour exécuter le service de manière réglementaire;
+- b. le temps qui doit être passé sans prestation de service au poste attribué;
+- c. les interruptions de travail visées à l’art. 7, al. 4 et 5, LDT;
+- d. le temps de formation initiale ou continue accomplie sur ordre de l’entreprise ou de par la loi en raison de l’activité professionnelle.
 
-e.
+###### Art. 6 Extension de la durée maximale du travail
 
-des travaux de nettoyage;
+<sup>1</sup>
 
-f.
+La durée maximale du travail visée à l’art. 4, al. 3, LDT peut être prolongée comme suit du temps de déplacement sans prestation de service après un tour de service:
 
-de la sécurité;
+- a. pour se rendre à une réunion ou à une formation initiale ou continue: 120 minutes au plus;
+- b. pour des activités exercées, pour des motifs de service, en dehors du lieu de service attribué: 60 minutes au plus ou, moyennant convention avec les travailleurs ou leurs représentants, 120 minutes au plus.
 
-g.
+<sup>2</sup> Si la prolongation dépasse 60 minutes et est suivie d’un tour de repos, ce dernier doit durer au moins 11 heures.
 
-de la construction et de l’entretien des installations, des équipements, des
-véhicules et des composants;
+###### Art. 7 Bonification en temps pour le service entre 22 heures et 6 heures
 
-h.
+<sup>1</sup>
 
-de la production, de la conversion, de la gestion et du transport d’énergie
-dans les centrales électriques, les sous-stations ou les convertisseurs de
-l’entreprise;
+Le service entre 22 heures et 6 heures (art. 4*a* LDT) donne droit aux bonifications en temps suivantes:
 
-i.
+- a. au moins 10 % pour le service entre 22 heures et 24 heures;
+- b. au moins 30 % pour le service entre 24 heures et 4 heures et pour le service entre 4 heures et 5 heures, si le travailleur a commencé son service avant 4 heures.
 
-des prestations de services accessoires visés à l’art. 1;
+<sup>2</sup> La bonification en temps visée à l’al. 1, let. b, est de 40 % à partir du début de l’année civile au cours de laquelle le travailleur atteint l’âge de 55 ans.
 
-j.
+<sup>3</sup> Les bonifications en temps visées au présent article ne sont pas comptées dans la durée maximale du travail.
 
-de la surveillance permanente des systèmes utilisés par les unités de service
-fournissant les prestations visées aux let. a à i.
+<sup>4</sup> Les bonifications en temps doivent être compensées par des congés. Le type de la compensation fait l’objet d’une convention avec les travailleurs ou leurs représentants.
 
-3 Les services d’administration incluent la direction de l’entreprise et les services
+###### Art. 8 Jours de compensation
 
-administratifs et techniques de l’entreprise et des services accessoires.
-Art. 3
+<sup>1</sup> En règle générale, les jours de compensation sont attribués avec des jours de repos.
 
-Travailleurs au sens de l’art. 2, al. 1, LDT
+<sup>2</sup> Un jour de compensation compte au moins 24 heures consécutives.
 
-1 Les travailleurs sont considérés tenus à un service exclusivement personnel con-
+<sup>3</sup> Des dérogations aux al. 1 et 2 peuvent être convenues avec les travailleurs ou leurs représentants, mais le jour de compensation doit compter au moins 22 heures consécutives.
 
-formément à l’art. 2, al. 1, LDT lorsque, du fait de leurs rapports de service, ils ne
-sont habilités à déléguer leur travail ni partiellement ni intégralement à des tiers.
-2 Sont également considérés comme travailleurs au sens de l’art. 2, al. 1, LDT:
+<sup>4</sup> Si les conditions de l’exploitation le permettent, il y a lieu de respecter la semaine de cinq jours. Dans les autres cas, les jours de compensation sont attribués de manière à atteindre, autant que possible, une solution équivalente à la semaine de cinq jours.
 
-a.
+###### Art. 9 Calcul de la durée quotidienne moyenne du travail
 
-les apprentis, les stagiaires, les bénévoles et les autres personnes en formation au sein de l’entreprise;
+<sup>1</sup> La durée quotidienne moyenne du travail visée à l’art. 4, al. 1, LDT se calcule en divisant le temps de travail total fourni en 365 jours par le nombre de jours de travail et de compensation.
 
-b.
+<sup>2</sup> La structuration du temps de travail au sein de la période de 365 jours fait l’objet d’une convention écrite avec les travailleurs ou leurs représentants. Les travailleurs engagés sur la base d’un salaire horaire peuvent être exclus de la convention.
 
-les personnes qui exercent gratuitement leur activité au sein de l’entreprise.
+###### Art. 10 Attribution au service de piquet
 
-3 L’Office fédéral destransports (OFT) détermine dans quelle mesure la LDT est
+<sup>1</sup> Durant une période de 28 jours, un travailleur ne peut être attribué au service de piquet que pendant sept jours au maximum. Dès que ce chiffre est atteint, le travailleur ne peut plus être attribué au service de piquet pendant les quatorze jours qui suivent.
 
-applicable aux travailleurs qui sont occupés dans une entreprise pour le compte d’un
-tiers.
-Art. 4
+<sup>2</sup>
 
-Travailleurs au sens de l’art. 2, al. 3, LDT
+Durant une période de 28 jours, un travailleur peut être attribué au service de piquet pendant quatorze jours au maximum si, en raison de la taille ou de la structure de l’entreprise, il n’y a pas suffisamment de personnel pour le service de piquet selon l’al. 1 et si pour le travailleur:
 
-1 Le temps de travail journalier visé à l’art. 2, al. 3, LDT est exclusivement le temps
+- a. 20 périodes, au maximum, de l’année civile sont touchées par le service de piquet et si chacune de ces périodes est suivie d’au moins sept jours sans piquet, ou si
+- b. durant l’année civile, 90 jours au maximum sont touchés par le service de piquet.
 
-passé au service d’exploitation.
-2 Les dispositions suivantes sont applicables aux travailleurs visés par l’art. 2, al. 3,
+<sup>3</sup> Afin de faire face aux conditions hivernales, un travailleur peut être attribué au service de piquet durant 16 périodes sur une durée de six mois, mais pas durant plus de 20 périodes sur toute l’année civile et au plus pour 77 jours au total.
 
-LDT:
+<sup>4</sup> Les périodes visées à l’al. 2, let. a, et à l’al. 3 peuvent compter sept jours au plus.
 
-2
+<sup>5</sup> Lorsque les travailleurs ont des charges de famille, les modifications à court terme de la répartition pour les services de piquet ne peuvent être opérées que si elles ont été convenues.
 
-a.
+<sup>6</sup> Un travailleur ne peut être attribué au service de piquet ni pendant un jour de repos, ni pendant le temps de repos visé par l’art. 10, al. 4, LDT, ni le jour où il a un service de nuit.
 
-le tour de repos avant le début du tour de service incluant un service
-d’exploitation doit durer au moins 12 heures;
+###### Art. 11 Durée du travail en cas d’intervention durant le service de piquet
 
-b.
+<sup>1</sup> Lors d’une intervention durant le service de piquet, tout le temps de l’intervention, ainsi que la durée du trajet du et vers le lieu d’intervention sont considérés comme temps de travail. Les bonifications en temps selon les art. 7 et 17 sont accordées.
 
-le jour de travail incluant un service d’exploitation, les dispositions des art. 3
-à 12 LDT relatives à la durée du travail et du repos doivent être respectées.
+<sup>2</sup> Lorsqu’un tour de service est suivi d’une intervention durant le service de piquet, la durée de travail ininterrompue peut dépasser cinq heures.
 
-O relative à la loi sur la durée du travail
+<sup>3</sup> Si la durée maximale du temps de travail est dépassée à cause d’interventions durant le service de piquet, la compensation est régie par l’art. 5, al. 3, LDT.
 
-822.211
+###### Art. 12 Imputation des interventions durant le service de piquet
 
-Chapitre 2
+<sup>1</sup> Les interventions durant le service de piquet ne sont pas comptées dans le tour de service ni dans la journée de travail.
 
-Temps de travail et de repos
+<sup>2</sup> Une intervention durant le service de piquet lors d’un jour de compensation ne transforme pas celui-ci en jour de travail.
 
-Art. 5
+###### Art. 13 Tour de repos interrompu par une intervention durant le service de piquet
 
-Durée du travail sans prestation de service visée à l’art. 4, al. 5, LDT
+Le tour de repos peut être interrompu par des interventions durant le service de piquet. Le tour de repos restant avant et après les interventions doit en tout atteindre au moins onze heures, dont au moins six consécutives.
 
-La durée du travail sans prestation de service visée à l’art. 4, al. 5, LDT est comptée
-dans la durée maximale du travail comme suit:
-a.
+###### Art. 14 Travail supplémentaire
 
-le temps de déplacement sans prestation de service et la durée du trajet
-nécessaire pour exécuter le service de manière réglementaire;
+<sup>1</sup> Le travail supplémentaire fourni doit être attesté mensuellement et compensé par des congés de durée équivalente au cours des deux mois suivants. Ce délai peut être prolongé de dix mois au plus et porté à douze mois au plus moyennant convention avec les travailleurs ou leurs représentants.
 
-b.
+<sup>2</sup> Le moment de la compensation est convenu avec le travailleur.
 
-le temps qui doit être passé sans prestation de service au poste attribué;
+<sup>3</sup> En cas de faible dépassement du temps de travail prévu au tableau de service, une autre forme de compensation peut être convenue avec les travailleurs ou leurs représentants.
 
-c.
+<sup>4</sup> L’indemnité en espèces pour travail supplémentaire (art. 5, al. 2 et 3, LDT) est calculée sur la base du salaire horaire. Celui-ci est calculé sur la base de 2100 heures par année au plus.
 
-les interruptions de travail visées à l’art. 7, al. 4 et 5, LDT;
+<sup>5</sup> Si la durée maximale du travail est prolongée en vertu de l’art. 6, le temps de la prolongation ne compte pas comme heures de travail supplémentaire.
 
-d.
+###### Art. 15 Tour de service
 
-le temps de formation initiale ou continue accomplie sur ordre de l’entreprise ou de par la loi en raison de l’activité professionnelle.
+<sup>1</sup> Les jours de compensation qui sont attribués pour que la durée moyenne du travail prescrite soit atteinte ne sont pas pris en compte dans le calcul de la durée moyenne du tour de service.
 
-Art. 6
+<sup>2</sup>
 
-Extension de la durée maximale du travail
+Pour les travailleurs en service sur une des lignes ci-après, le tour de service peut être étendu, moyennant convention avec les travailleurs ou leurs représentants, à 13 heures au plus et une fois à 14 heures au plus entre deux jours sans service, à condition que la durée moyenne du tour de service ne dépasse pas treize heures sur 28 jours:
 
-1 La durée maximale du travail visée à l’art. 4, al. 3, LDT peut être prolongée
+- a. lignes à durée d’exploitation de plus de douze heures mais de quatorze heures au plus;
+- b. lignes sujettes à du trafic de pointe le matin et le soir;
+- c. lignes sans cadence horaire intégrale.
 
-comme suit du temps de déplacement sans prestation de service après un tour de
-service:
-a.
+<sup>3</sup>
 
-pour se rendre à une réunion ou à une formation initiale ou continue: 120
-minutes au plus;
+Moyennant convention avec les travailleurs ou leurs représentants, le tour de service peut être exceptionnellement prolongé jusqu’à quinze heures:
 
-b.
+- a. en cas de manque de personnel par suite de service militaire, de service civil ou de protection civile, de maladie ou d’accident;
+- b. afin d’accomplir des tâches extraordinaires ou passagères.
 
-pour des activités exercées, pour des motifs de service, en dehors du lieu de
-service attribué: 60 minutes au plus ou, moyennant convention avec les travailleurs ou leurs représentants, 120 minutes au plus.
+<sup>4</sup> Les bonifications en temps visées aux art. 7 et 17 ne sont pas prises en compte lors du calcul du tour de service.
 
-2 Si la prolongation dépasse 60 minutes et est suivie d’un tour de repos, ce dernier
+###### Art. 16 Pauses
 
-doit durer au moins 11 heures.
-Art. 7
+<sup>1</sup>
 
-Bonification en temps pour le service entre 22 heures et 6 heures
+Les pauses peuvent être réduites à moins d’une heure aux conditions suivantes:
 
-1 Le service entre 22 heures et 6 heures (art. 4a LDT) donne droit aux bonifications
+- a. les travailleurs ou leurs représentants ont été consultés: jusqu’à 45 minutes;
+- b. la réduction a été convenue avec les travailleurs ou leurs représentants: jusqu’à 30 minutes.
 
-en temps suivantes:
-a.
+<sup>2</sup> A la demande des travailleurs ou de leurs représentants, les pauses doivent être, si possible, portées à plus d’une heure et planifiées aux heures de repas usuelles.
 
-au moins 10 % pour le service entre 22 heures et 24 heures;
+<sup>3</sup> La durée de travail ininterrompue ne doit pas dépasser cinq heures. Entre deux jours sans service, la durée de travail ininterrompue peut être dépassée une seule fois et de dix minutes au plus. En cas de force majeure ou de perturbation de l’exploitation, de même que pour le temps de déplacement sans prestation de service après un tour de service visé à l’art. 6, la durée de travail ininterrompue peut dépasser cinq heures.
 
-b.
+<sup>4</sup> Deux pauses sont admissibles dans un tour de service. Moyennant convention avec les travailleurs ou leurs représentants, le nombre de pauses peut être porté à quatre.
 
-au moins 30 % pour le service entre 24 heures et 4 heures et pour le service
-entre 4 heures et 5 heures, si le travailleur a commencé son service avant
-4 heures.
+<sup>5</sup>
 
-2 La bonification en temps visée à l’al. 1, let. b, est de 40 % à partir du début de
+Pour les pauses qui ont intégralement lieu entre 22 heures et 6 heures, les conditions suivantes doivent être remplies:
 
-l’année civile au cours de laquelle le travailleur atteint l’âge de 55 ans.
-3 Les bonifications en temps visées au présent article ne sont pas comptées dans la
+- a. les pauses servent à respecter la durée de travail ininterrompue visée à l’al. 3 ou il existe une convention avec les travailleurs ou leurs représentants;
+- b. des locaux de pause pourvus de places de repos sont disponibles lorsqu’il n’est pas raisonnablement possible de passer la pause à domicile et que celle-ci dure plus de 90 minutes; en l’absence de place de repos, le temps de pause dépassant 60 minutes est compté comme bonification en temps.
 
-durée maximale du travail.
-4 Les bonifications en temps doivent être compensées par des congés. Le type de la
+<sup>6</sup> Est réputé lieu de service au sens de l’art. 7, al. 3, LDT, le lieu que l’entreprise assigne au travailleur. Moyennant convention avec les représentants des travailleurs, les entreprises où les rapports de travail sont régis par des conventions collectives ou par des contrats de droit public peuvent désigner plusieurs lieux de service.
 
-compensation fait l’objet d’une convention avec les travailleurs ou leurs représentants.
+###### Art. 17 Bonification en temps pour pauses
 
-3
+<sup>1</sup>
 
-822.211
-Art. 8
+Une bonification en temps d’au moins 30 % est accordée:
 
-Protection des travailleurs
+- a. lors d’un tour de service comprenant une ou deux pauses: pour le temps de pause passé en dehors du lieu de service et qui, au total, dépasse 60 minutes;
+- b. lors d’un tour de service comprenant plus de deux pauses: pour le temps de pause qui, au total, dépasse 60 minutes.
 
-Jours de compensation
+<sup>2</sup> Les bonifications en temps visées au présent article ne sont pas comptées dans la durée maximale du travail.
 
-1 En règle générale, les jours de compensation sont attribués avec des jours de repos.
-2 Un jour de compensation compte au moins 24 heures consécutives.
-3 Des dérogations aux al. 1 et 2 peuvent être convenues avec les travailleurs ou leurs
+<sup>3</sup> Les bonifications en temps doivent être compensées par des congés. Le type de la compensation est convenu avec les travailleurs ou leurs représentants.
 
-représentants, mais le jour de compensation doit compter au moins 22 heures consécutives.
-4 Si les conditions de l’exploitation le permettent, il y a lieu de respecter la semaine
-de cinq jours. Dans les autres cas, les jours de compensation sont attribués de manière à atteindre, autant que possible, une solution équivalente à la semaine de cinq
-jours.
+###### Art. 18 Tour de repos
 
-Art. 9
+<sup>1</sup> Les jours de compensation qui sont attribués pour que la durée moyenne du travail prescrite soit atteinte ne sont pas pris en compte dans le calcul du tour de repos moyen.
 
-Calcul de la durée quotidienne moyenne du travail
+<sup>2</sup>
 
-1 La durée quotidienne moyenne du travail visée à l’art. 4, al. 1, LDT se calcule en
+Moyennant convention avec les employés participants ou leurs représentants, le tour de repos peut, dans les cas suivants, être réduit jusqu’à neuf heures:
 
-divisant le temps de travail total fourni en 365 jours par le nombre de jours de travail
-et de compensation.
-2 La structuration du temps de travail au sein de la période de 365 jours fait l’objet
+- a.
+  une fois entre deux jours sans service lors du passage:
+  - 1. du service de nuit au service du milieu du jour ou du soir, si le service de nuit ne s’achève pas après 2 heures du matin,
+  - 2. du service du soir au service du matin, du milieu du jour ou du soir,
+  - 3. du service du milieu du jour au service du matin ou du milieu du jour, ou
+  - 4. du service du matin au service du matin;
+- b. en cas de tours de repos qui ne peuvent se dérouler ni au lieu de service ni au domicile;
+- c. en cas de manque de personnel par suite de service militaire, de service civil ou de protection civile, de maladie ou d’accident;
+- d. afin d’accomplir des tâches extraordinaires ou passagères.
 
-d’une convention écrite avec les travailleurs ou leurs représentants. Les travailleurs
-engagés sur la base d’un salaire horaire peuvent être exclus de la convention.
-Art. 10
+<sup>3</sup> Si le tour de repos est réduit en raison de force majeure ou de perturbation de l’exploitation, une convention n’est pas nécessaire.
 
-Attribution au service de piquet
+<sup>4</sup> Si la durée du tour de repos est inférieure à la durée minimale en vertu de l’art. 8, al. 2<sup>bis</sup>, LDT, le tour de repos doit durer au moins huit heures.
 
-1 Durant une période de 28 jours, un travailleur ne peut être attribué au service de
+<sup>5</sup> Si le tour de service est prolongé conformément à l’art. 15, al. 2, le tour de repos moyen peut être réduit à onze heures sur une période de 28 jours et être réduit une fois à dix heures entre deux jours sans service.
 
-piquet que pendant sept jours au maximum. Dès que ce chiffre est atteint, le travailleur ne peut plus être attribué au service de piquet pendant les quatorze jours qui
-suivent.
-2 Durant une période de 28 jours, un travailleur peut être attribué au service de
+<sup>6</sup> Si le tour de service est prolongé conformément à l’art. 15, al. 2, et le tour de repos réduit conformément à l’al. 2, le tour de repos et les trois tours de repos suivants doivent durer au moins douze heures en moyenne.
 
-piquet pendant quatorze jours au maximum si, en raison de la taille ou de la structure
-de l’entreprise, il n’y a pas suffisamment de personnel pour le service de piquet
-selon l’al. 1 et si pour le travailleur:
-a.
+###### Art. 19 Droit aux dimanches de repos
 
-20 périodes, au maximum, de l’année civile sont touchées par le service de
-piquet et si chacune de ces périodes est suivie d’au moins sept jours sans piquet, ou si
+<sup>1</sup> Au moins 20 jours de repos doivent être attribués un dimanche. Le jour du Nouvel An, l’Ascension, le jour de la fête nationale, le jour de Noël et jusqu’à sept jours fériés cantonaux assimilés à des dimanches. Les jours fériés cantonaux comptant comme un dimanche sont convenus avec les travailleurs ou leurs représentants.
 
-b.
+<sup>2</sup> Sur demande du travailleur, il peut être convenu que le nombre de dimanches de repos soit réduit à 16; cela étant, au moins un week-end sans service, constitué du samedi et du dimanche entiers, doit être attribué par mois civil.
 
-durant l’année civile, 90 jours au maximum sont touchés par le service de
-piquet.
+<sup>3</sup> Si tout ou partie du tour de service tombe sur un dimanche ou un jour férié, celui-ci ne compte pas comme dimanche de repos.
 
-3 Afin de faire face aux conditions hivernales, un travailleur peut être attribué au
+<sup>4</sup> Les dimanches et les jours fériés qui tombent sur les vacances ne comptent pas comme dimanches de repos.
 
-service de piquet durant 16 périodes sur une durée de six mois, mais pas durant plus
-de 20 périodes sur toute l’année civile et au plus pour 77 jours au total.
-4 Les périodes visées à l’al. 2, let. a, et à l’al. 3 peuvent compter sept jours au plus.
-5 Lorsque les travailleurs ont des charges de famille, les modifications à court terme
-de la répartition pour les services de piquet ne peuvent être opérées que si elles ont
-été convenues.
+###### Art. 20 Attribution des jours et dimanches de repos
 
-4
+<sup>1</sup> Au moins quatre jours de repos, dont un dimanche de repos, sont attribués par mois civil.
 
-O relative à la loi sur la durée du travail
+<sup>2</sup> Un jour de repos peut être suivi d’au plus treize jours sans jour de repos.
 
-822.211
+<sup>3</sup> Les jours et dimanches de repos doivent être attribués à l’avance dans le tableau de répartition des services.
 
-6 Un travailleur ne peut être attribué au service de piquet ni pendant un jour de
+<sup>4</sup> Les mêmes dimanches de repos et, si possible, les mêmes autres jours de repos, sont attribués aux époux, aux partenaires enregistrés et aux concubins travaillant dans la même entreprise, à condition qu’ils en fassent la demande.
 
-repos, ni pendant le temps de repos visé par l’art. 10, al. 4, LDT, ni le jour où il a un
-service de nuit.
-Art. 11
+###### Art. 21 Déplacement de jours de repos
 
-Durée du travail en cas d’intervention durant le service de piquet
+<sup>1</sup>
 
-1 Lors d’une intervention durant le service de piquet, tout le temps de l’intervention,
+Il est fait droit à la demande d’un travailleur visant à déplacer des jours de repos attribués, si:
 
-ainsi que la durée du trajet du et vers le lieu d’intervention sont considérés comme
-temps de travail. Les bonifications en temps selon les art. 7 et 17 sont accordées.
-2 Lorsqu’un tour de service est suivi d’une intervention durant le service de piquet,
+- a. le déplacement pour motifs de service est possible, et que
+- b. les dispositions sur l’attribution des jours de repos sont respectées.
 
-la durée de travail ininterrompue peut dépasser cinq heures.
-3 Si la durée maximale du temps de travail est dépassée à cause d’interventions
+<sup>2</sup> Si, pour des motifs de service attestés, des jours de repos fixés ne peuvent pas être accordés, ceux-ci seront remplacés conformément aux dispositions sur l’attribution des jours de repos et, si possible, compte tenu des préférences du travailleur.
 
-durant le service de piquet, la compensation est régie par l’art. 5, al. 3, LDT.
-Art. 12
+###### Art. 22 Jours de repos en cas d’absence
 
-Imputation des interventions durant le service de piquet
+<sup>1</sup>
 
-1 Les interventions durant le service de piquet ne sont pas comptées dans le tour de
+En cas d’absence du travailleur pour cause de maladie, d’accident, en cas de congé non payé ou de maternité, et en cas d’absence de plus de six jours consécutifs par suite de service militaire, de service civil ou de protection civile, son droit aux jours de repos est réduit comme suit:
 
-service ni dans la journée de travail.
-2 Une intervention durant le service de piquet lors d’un jour de compensation ne
+- a. d’un jour de repos pour chaque tranche de sept jours d’absence au cours de l’année civile; à partir de 33 jours d’absence au cours de l’année civile, ce droit est réduit d’un jour de repos supplémentaire pour chaque tranche de 33 jours d’absence;
+- b. les dimanches compris dans l’absence, ainsi que les jours fériés qui sont assimilés à des dimanches conformément à l’art. 19, al. 1, sont considérés comme jour de repos pris.
 
-transforme pas celui-ci en jour de travail.
-Art. 13
+<sup>2</sup> Il y a lieu de convenir avec les travailleurs ou leurs représentants si la réduction du droit aux jours de repos se fait en vertu de l’al. 1, let. a, ou de l’al. 1, let. b.
 
-Tour de repos interrompu par une intervention durant le service
-de piquet
+<sup>3</sup> Les entreprises où les rapports de travail sont régis par des conventions collectives ou par des contrats de droit public peuvent convenir d’autres solutions avec les représentants des travailleurs. La solution convenue doit être équivalente à celle de l’al. 1.
 
-Le tour de repos peut être interrompu par des interventions durant le service de
-piquet. Le tour de repos restant avant et après les interventions doit en tout atteindre
-au moins onze heures, dont au moins six consécutives.
-Art. 14
+###### Art. 23 Jours de repos en cas de changement des rapports de service
 
-Travail supplémentaire
+<sup>1</sup>
 
-1 Le travail supplémentaire fourni doit être attesté mensuellement et compensé par
+Pour les travailleurs entrant en service ou le quittant au cours de l’année civile, le droit aux jours de repos est réglé comme suit:
 
-des congés de durée équivalente au cours des deux mois suivants. Ce délai peut être
-prolongé de dix mois au plus et porté à douze mois au plus moyennant convention
-avec les travailleurs ou leurs représentants.
-2 Le moment de la compensation est est convenu avec le travailleur.
-3 En cas de faible dépassement du temps de travail prévu au tableau de service, une
+- a. le nombre des jours de repos est réduit compte tenu du temps passé au service de l’entreprise, ou
+- b. le nombre de jours de repos correspond au nombre de dimanches et de jours fériés assimilés aux dimanches conformément à l’art. 19, al. 1.
 
-autre forme de compensation peut être convenue avec les travailleurs ou leurs représentants.
-4 L’indemnité en espèces pour travail supplémentaire (art. 5, al. 2 et 3, LDT) est
+<sup>2</sup> Il y a lieu de convenir avec les travailleurs ou leurs représentants si le droit aux jours de repos est calculé selon l’al. 1, let. a, ou l’al. 1, let. b.
 
-calculée sur la base du salaire horaire. Celui-ci est calculé sur la base de 2100 heures
-par année au plus.
-5 Si la durée maximale du travail est prolongée en vertu de l’art. 6, le temps de la
+<sup>3</sup> Lorsque le travailleur quitte le service, les jours de repos pris en trop ne peuvent être comptés dans les vacances qui n’ont pas encore été prises que si le travailleur quitte l’entreprise de son propre gré ou si les rapports de travail sont résiliés du fait d’une faute du travailleur.
 
-prolongation ne compte pas comme heures de travail supplémentaire.
+<sup>4</sup> Les jours de repos pris en trop ne donnent pas lieu à une réduction du salaire.
 
-5
+###### Art. 24 Conducteurs de véhicules au sens de l’art. 11, al. 1, LDT
 
-822.211
-Art. 15
+<sup>1</sup> Le service des conducteurs de véhicules visés à l’art. 11, al. 1, LDT ne doit pas dépasser neuf heures par jour de travail.
 
-Protection des travailleurs
+<sup>2</sup> Il peut être prolongé d’une heure en cas de force majeure ou de perturbation de l’exploitation.
 
-Tour de service
+###### Art. 25 Tableaux de service
 
-1 Les jours de compensation qui sont attribués pour que la durée moyenne du travail
+<sup>1</sup>
 
-prescrite soit atteinte ne sont pas pris en compte dans le calcul de la durée moyenne
-du tour de service.
-2 Pour les travailleurs en service sur une des lignes ci-après, le tour de service peut
+Pour tous les services régis par la LDT, l’entreprise établit un tableau de service. Celui-ci indique:
 
-être étendu, moyennant convention avec les travailleurs ou leurs représentants, à 13
-heures au plus et une fois à 14 heures au plus entre deux jours sans service, à condition que la durée moyenne du tour de service ne dépasse pas treize heures sur 28
-jours:
-a.
+- a. l’heure du début et de la fin du travail;
+- b. la durée, le moment et le lieu des pauses et des interruptions de travail;
+- c. le lieu et le type d’activité;
+- d. le temps de travail;
+- e. les bonifications en temps;
+- f. la durée du tour de service.
 
-lignes à durée d’exploitation de plus de douze heures mais de quatorze
-heures au plus;
+<sup>2</sup> Les tableaux de service des unités de service dont le temps d’exploitation et d’intervention dépasse douze heures par jour doivent présenter le service récurrent sous forme graphique.
 
-b.
+<sup>3</sup>
 
-lignes sujettes à du trafic de pointe le matin et le soir;
+Les tours de service sont répartis comme suit:
 
-c.
+- a. service du matin: tour de service qui commence entre 4 heures et 6 heures;
+- b. service du milieu du jour: tour de service qui commence et s’achève entre 6 heures et 20 heures;
+- c. service du soir: tour de service qui s’achève entre 20 et 24 heures;
+- d. service de nuit: tour de service qui commence ou s’achève entièrement ou partiellement entre 24 heures et 4 heures.
 
-lignes sans cadence horaire intégrale.
+<sup>4</sup> Le projet de tableau de service doit être communiqué aux travailleurs ou à leurs représentants au moins 21 jours avant son application.
 
-3 Moyennant
+<sup>5</sup> Lorsque le service permet une répartition autonome du temps de travail, des périodes fixes ou des modèles similaires peuvent être convenus par écrit avec les représentants des travailleurs. La convention doit être valable pour toute l’entreprise et également régler les heures de compensation et les heures de travail supplémentaire.
 
-convention avec les travailleurs ou leurs représentants, le tour de
-service peut être exceptionnellement prolongé jusqu’à quinze heures:
-a.
+###### Art. 26 Répartition des services
 
-en cas de manque de personnel par suite de service militaire, de service civil
-ou de protection civile, de maladie ou d’accident;
+<sup>1</sup>
 
-b.
+L’entreprise établit une répartition annuelle des services. Cette répartition indique:
 
-afin d’accomplir des tâches extraordinaires ou passagères.
+- a. le nom du travailleur;
+- b. les dates des jours de repos, des dimanches de repos et des jours de compensation attribués;
+- c. les dates des jours de travail à fournir.
 
-4 Les bonifications en temps visées aux art. 7 et 17 ne sont pas prises en compte lors
+<sup>2</sup> Le projet de répartition annuelle des services doit être communiqué aux travailleurs au moins quatorze jours avant le début de l’année civile ou de l’année d’horaire.
 
-du calcul du tour de service.
-Art. 16
+<sup>3</sup> Dans la répartition annuelle des services, les tours de service peuvent être planifiés, moyennant convention avec les travailleurs ou leurs représentants, sous forme de périodes de douze heures au plus au lieu de travail à fournir.
 
-Pauses
+<sup>4</sup> Les jours auxquels il n’est pas possible d’attribuer des services dans la répartition annuelle pour des motifs de service doivent être attestés comme jours de travail.
 
-1 Les pauses peuvent être réduites à moins d’une heure aux conditions suivantes:
+<sup>5</sup> Sur demande écrite du travailleur et moyennant convention, il peut être renoncé à une répartition annuelle des services. Le travailleur peut demander la répartition annuelle des services pour le début de l’année civile ou de l’année d’horaire.
 
-a.
+<sup>6</sup> Lorsque le type de service empêche une répartition annuelle des services, celle-ci n’est pas obligatoire.
 
-les travailleurs ou leurs représentants ont été consultés: jusqu’à 45 minutes;
+<sup>7</sup>
 
-b.
+Dans les cas visés aux al. 3 à 6, les indications ci-après sont communiquées aux travailleurs dans les délais suivants:
 
-la réduction a été convenue avec les travailleurs ou leurs représentants:
-jusqu’à 30 minutes.
+- a. le nombre de jours de repos et de dimanches de repos pour l’année entière: avant le début de l’année civile ou de l’année d’horaire;
+- b.
+  les indications visées à l’al. 1, let. b et c, sous forme de répartition des services par mois:
+  - 1. 10 jours avant le début du mois civil, ou
+  - 2. en cas de planification permanente, 28 jours à l’avance.
 
-2 A la demande des travailleurs ou de leurs représentants, les pauses doivent être, si
+<sup>8</sup> Les dates des vacances doivent être communiquées aux travailleurs trois mois à l’avance, mais au plus tard lors de la communication de la répartition annuelle des services ou, à défaut de répartition annuelle, le 31 décembre de l’année précédente.
 
-possible, portées à plus d’une heure et planifiées aux heures de repas usuelles.
-3 La durée de travail ininterrompue ne doit pas dépasser cinq heures. Entre deux
+<sup>9</sup> Les entreprises à services du matin, du milieu du jour, du soir et de nuit veillent à une alternance appropriée des services entre les travailleurs. La présente disposition n’est pas applicable aux travailleurs engagés exclusivement pour le travail de nuit ou avec lesquels d’autres modalités ont été convenues.
 
-jours sans service, la durée de travail ininterrompue peut être dépassée une seule fois
-et de dix minutes au plus. En cas de force majeure ou de perturbation de
-l’exploitation, de même que pour le temps de déplacement sans prestation de service
-après un tour de service visé à l’art. 6, la durée de travail ininterrompue peut dépasser cinq heures.
-4 Deux pauses sont admissibles dans un tour de service. Moyennant convention avec
-les travailleurs ou leurs représentants, le nombre de pauses peut être porté à quatre.
-5 Pour les pauses qui ont intégralement lieu entre 22 heures et 6 heures, les condi-
+<sup>10</sup> Dans les entreprises où les rapports de travail sont régis par des conventions collectives ou par des contrats de droit public, des délais différents de ceux visés aux al. 2, 7 et 8 peuvent être convenus.
 
-tions suivantes doivent être remplies:
-a.
+# Chapitre 3 Vacances
 
-6
+###### Art. 27 Droit aux vacances
 
-les pauses servent à respecter la durée de travail ininterrompue visée à l’al. 3
-ou il existe une convention avec les travailleurs ou leurs représentants;
+Le droit des travailleurs à au moins quatre semaines de vacances payées par année civile augmente à:
 
-O relative à la loi sur la durée du travail
+- a. cinq semaines par année civile jusqu’à l’année au cours de laquelle il atteint l’âge de 20 ans;
+- b. cinq semaines par année civile à partir de l’année au cours de laquelle il atteint l’âge de 50 ans;
+- c. six semaines par année civile à partir de l’année au cours de laquelle il atteint l’âge de 60 ans.
 
-b.
+###### Art. 28 Jouissance des vacances
 
-822.211
+<sup>1</sup> Les travailleurs doivent pouvoir prendre leurs vacances dans les différentes saisons. Ils doivent être entendus avant la fixation des vacances et il doit être tenu compte de leurs préférences dans la mesure du possible. Pendant les périodes d’intense trafic, ils ne peuvent cependant faire valoir leur droit aux vacances que dans la mesure où les motifs de service le permettent.
 
-des locaux de pause pourvus de places de repos sont disponibles lorsqu’il
-n’est pas raisonnablement possible de passer la pause à domicile et que
-celle-ci dure plus de 90 minutes; en l’absence de place de repos, le temps de
-pause dépassant 60 minutes est compté comme bonification en temps.
+<sup>2</sup> Au moins deux semaines de vacances doivent être prises consécutivement. Sur demande du travailleur, une des autres semaines de vacances peut être répartie en jours entiers et en demi-jours, dans la mesure où les motifs de service le permettent.
 
-6 Est réputé lieu de service au sens de l’art. 7, al. 3, LDT, le lieu que l’entreprise
+<sup>3</sup> Lorsque le travailleur entre en service ou quitte le service au cours de l’année civile, ses vacances sont proportionnelles à la période d’activité. Lorsqu’il quitte le service, les jours de vacances pris en trop peuvent être compensés par des jours de repos qu’il n’a pas encore pris ou par une retenue sur son salaire uniquement si les rapports de travail sont résiliés par la faute du travailleur.
 
-assigne au travailleur. Moyennant convention avec les représentants des travailleurs,
-les entreprises où les rapports de travail sont régis par des conventions collectives ou
-par des contrats de droit public peuvent désigner plusieurs lieux de service.
-Art. 17
+<sup>4</sup> Sur demande, les époux, les partenaires enregistrés et les concubins travaillant dans la même entreprise doivent, dans la mesure du possible, pouvoir prendre leurs vacances ensemble.
 
-Bonification en temps pour pauses
+###### Art. 29 Vacances en fonction des absences
 
-1 Une bonification en temps d’au moins 30 % est accordée:
+<sup>1</sup>
 
-a.
+Le droit aux vacances est réduit en proportion de la durée de l’absence du service si, en une année civile, le travailleur est absent au total:
 
-lors d’un tour de service comprenant une ou deux pauses: pour le temps de
-pause passé en dehors du lieu de service et qui, au total, dépasse 60 minutes;
+- a. plus de 90 jours par suite de maladie, d’accident, de service militaire, de service civil ou de protection civile; pour la réduction des vacances, les 90 premiers jours d’absence n’entrent pas en ligne de compte;
+- b. plus de 30 jours de congé non payé.
 
-b.
+<sup>2</sup> Si l’absence visée à l’al. 1, let. a, dure une année civile, le droit aux vacances peut être supprimé intégralement pour cette année.
 
-lors d’un tour de service comprenant plus de deux pauses: pour le temps de
-pause qui, au total, dépasse 60 minutes.
+# Chapitre 4 Protection de la santé et prévention des accidents
 
-2 Les bonifications en temps visées au présent article ne sont pas comptées dans la
+###### Art. 30
 
-durée maximale du travail.
-3 Les bonifications en temps doivent être compensées par des congés. Le type de la
+<sup>1</sup> Les entreprises et leurs travailleurs sont soumis à l’art. 6 de la loi du 13 mars 1964 sur le travail (LTr)[^3] et à l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail[^4]. Les travailleurs engagés exclusivement pour le travail de nuit sont en outre soumis aux art. 17*c* et 17*d* LTr et aux art. 43 à 45 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^5].
 
-compensation est convenu avec les travailleurs ou leurs représentants.
-Art. 18
+<sup>2</sup> Les entreprises sont tenues de mettre à la disposition des travailleurs qui ne peuvent pas prendre les pauses ou les tours de repos à leur domicile des locaux chauffables pourvus d’installations permettant de préparer des aliments dans la mesure où le besoin s’en fait sentir. Les locaux de séjour et appartements de service doivent répondre aux exigences de la protection de la santé et du confort moderne.
 
-Tour de repos
+<sup>3</sup> Les entreprises sont tenues de communiquer de façon appropriée aux travailleurs les prescriptions fédérales concernant la protection de la santé ainsi que la prévention des accidents et des maladies professionnelles.
 
-1 Les jours de compensation qui sont attribués pour que la durée moyenne du travail
+# Chapitre 5 Dispositions exceptionnelles
 
-prescrite soit atteinte ne sont pas pris en compte dans le calcul du tour de repos
-moyen.
-2 Moyennant convention avec les employés participants ou leurs représentants, le
+## Section 1 Entreprises d’automobiles
 
-tour de repos peut, dans les cas suivants, être réduit jusqu’à neuf heures:
-a.
+###### Art. 31
 
-une fois entre deux jours sans service lors du passage:
-1. du service de nuit au service du milieu du jour ou du soir, si le service
-de nuit ne s’achève pas après 2 heures du matin,
-2. du service du soir au service du matin, du milieu du jour ou du soir,
-3. du service du milieu du jour au service du matin ou du milieu du jour,
-ou
-4. du service du matin au service du matin;
+<sup>1</sup>
 
-b.
+Les entreprises d’automobiles concessionnaires et les entreprises d’automobiles au sens de l’art. 1, al. 1, let. f, LDT peuvent réduire le nombre de dimanches de repos de 20 à seize pour:
 
-en cas de tours de repos qui ne peuvent se dérouler ni au lieu de service ni au
-domicile;
+- a. les unités de service dont l’effectif fixe de travailleurs ne dépasse pas trois postes à temps plein, ou
+- b. les travailleurs fixes d’une unité de service à exploitation saisonnière.
 
-c.
+<sup>2</sup> Est considéré comme unité de service à exploitation saisonnière une unité de service qui doit fournir, au moins 20 week-ends par année, un net surcroît de trafic par rapport au trafic habituel.
 
-en cas de manque de personnel par suite de service militaire, de service civil
-ou de protection civile, de maladie ou d’accident;
+## Section 2 Entreprises de transport à câbles
 
-d.
+###### Art. 32 Durée de travail ininterrompue
 
-afin d’accomplir des tâches extraordinaires ou passagères.
+Les entreprises de transport à câbles concessionnaires peuvent porter de cinq heures à au plus cinq heures et 30 minutes la durée de travail ininterrompue, moyennant convention avec les travailleurs ou leurs représentants.
 
-3 Si le tour de repos est réduit en raison de force majeure ou de perturbation de
-
-l’exploitation, une convention n’est pas nécessaire.
-
-7
-
-822.211
-
-Protection des travailleurs
-
-4 Si la durée du tour de repos est inférieure à la durée minimale en vertu de l’art. 8,
-
-al. 2bis, LDT, le tour de repos doit durer au moins huit heures.
-5 Si le tour de service est prolongé conformément à l’art. 15, al. 2, le tour de repos
-
-moyen peut être réduit à onze heures sur une période de 28 jours et être réduit une
-fois à dix heures entre deux jours sans service.
-6 Si le tour de service est prolongé conformément à l’art. 15, al. 2, et le tour de repos
-
-réduit conformément à l’al. 2, le tour de repos et les trois tours de repos suivants
-doivent durer au moins douze heures en moyenne.
-Art. 19
-
-Droit aux dimanches de repos
-
-1 Au moins 20 jours de repos doivent être attribués un dimanche. Le jour du Nouvel
-
-An, l’Ascension, le jour de la fête nationale, le jour de Noël et jusqu’à sept jours
-fériés cantonaux assimilés à des dimanches. Les jours fériés cantonaux comptant
-comme un dimanche sont convenus avec les travailleurs ou leurs représentants.
-2 Sur demande du travailleur, il peut être convenu que le nombre de dimanches de
-
-repos soit réduit à 16; cela étant, au moins un week-end sans service, constitué du
-samedi et du dimanche entiers, doit être attribué par mois civil.
-3 Si tout ou partie du tour de service tombe sur un dimanche ou un jour férié, celui-ci
-
-ne compte pas comme dimanche de repos.
-4 Les dimanches et les jours fériés qui tombent sur les vacances ne comptent pas
-
-comme dimanches de repos.
-Art. 20
-
-Attribution des jours et dimanches de repos
-
-1 Au moins quatre jours de repos, dont un dimanche de repos, sont attribués par mois
-
-civil.
-2 Un jour de repos peut être suivi d’au plus treize jours sans jour de repos.
-3 Les jours et dimanches de repos doivent être attribués à l’avance dans le tableau de
-
-répartition des services.
-4 Les mêmes dimanches de repos et, si possible, les mêmes autres jours de repos,
-
-sont attribués aux époux, aux partenaires enregistrés et aux concubins travaillant
-dans la même entreprise, à condition qu’ils en fassent la demande.
-Art. 21
-
-Déplacement de jours de repos
-
-1 Il est fait droit à la demande d’un travailleur visant à déplacer des jours de repos
-
-attribués, si:
-a.
-
-le déplacement pour motifs de service est possible, et que
-
-b.
-
-les dispositions sur l’attribution des jours de repos sont respectées.
-
-2 Si, pour des motifs de service attestés, des jours de repos fixés ne peuvent pas être
-
-accordés, ceux-ci seront remplacés conformément aux dispositions sur l’attribution
-des jours de repos et, si possible, compte tenu des préférences du travailleur.
-
-8
-
-O relative à la loi sur la durée du travail
-
-Art. 22
-
-822.211
-
-Jours de repos en cas d’absence
-
-1 En cas d’absence du travailleur pour cause de maladie, d’accident, en cas de congé
-
-non payé ou de maternité, et en cas d’absence de plus de six jours consécutifs par
-suite de service militaire, de service civil ou de protection civile, son droit aux jours
-de repos est réduit comme suit:
-a.
-
-d’un jour de repos pour chaque tranche de sept jours d’absence au cours de
-l’année civile; à partir de 33 jours d’absence au cours de l’année civile, ce
-droit est réduit d’un jour de repos supplémentaire pour chaque tranche de 33
-jours d’absence;
-
-b.
-
-les dimanches compris dans l’absence, ainsi que les jours fériés qui sont assimilés à des dimanches conformément à l’art. 19, al. 1, sont considérés
-comme jour de repos pris.
-
-2 Il y a lieu de convenir avec les travailleurs ou leurs représentants si la réduction du
-
-droit aux jours de repos se fait en vertu de l’al. 1, let. a, ou de l’al. 1, let. b.
-3 Les entreprises où les rapports de travail sont régis par des conventions collectives
-
-ou par des contrats de droit public peuvent convenir d’autres solutions avec les
-représentants des travailleurs. La solution convenue doit être équivalente à celle de
-l’al. 1.
-Art. 23
-
-Jours de repos en cas de changement des rapports de service
-
-1 Pour les travailleurs entrant en service ou le quittant au cours de l’année civile, le
-
-droit aux jours de repos est réglé comme suit:
-a.
-
-le nombre des jours de repos est réduit compte tenu du temps passé au service de l’entreprise, ou
-
-b.
-
-le nombre de jours de repos correspond au nombre de dimanches et de jours
-fériés assimilés aux dimanches conformément à l’art. 19, al. 1.
-
-2 Il y a lieu de convenir avec les travailleurs ou leurs représentants si le droit aux
-
-jours de repos est calculé selon l’al. 1, let. a, ou l’al. 1, let. b.
-3 Lorsque le travailleur quitte le service, les jours de repos pris en trop ne peuvent
-
-être comptés dans les vacances qui n’ont pas encore été prises que si le travailleur
-quitte l’entreprise de son propre gré ou si les rapports de travail sont résiliés du fait
-d’une faute du travailleur.
-4 Les jours de repos pris en trop ne donnent pas lieu à une réduction du salaire.
-
-Art. 24
-
-Conducteurs de véhicules au sens de l’art. 11, al. 1, LDT
-
-1 Le service des conducteurs de véhicules visés à l’art. 11, al. 1, LDT ne doit pas
-
-dépasser neuf heures par jour de travail.
-2 Il peut être prolongé d’une heure en cas de force majeure ou de perturbation de
-
-l’exploitation.
-
-9
-
-822.211
-Art. 25
-
-Protection des travailleurs
-
-Tableaux de service
-
-1 Pour tous les services régis par la LDT, l’entreprise établit un tableau de service.
-
-Celui-ci indique:
-a.
-
-l’heure du début et de la fin du travail;
-
-b.
-
-la durée, le moment et le lieu des pauses et des interruptions de travail;
-
-c.
-
-le lieu et le type d’activité;
-
-d.
-
-le temps de travail;
-
-e.
-
-les bonifications en temps;
-
-f.
-
-la durée du tour de service.
-
-2 Les
-
-tableaux de service des unités de service dont le temps d’exploitation et
-d’intervention dépasse douze heures par jour doivent présenter le service récurrent
-sous forme graphique.
-3 Les tours de service sont répartis comme suit:
-
-a.
-
-service du matin: tour de service qui commence entre 4 heures et 6 heures;
-
-b.
-
-service du milieu du jour: tour de service qui commence et s’achève entre 6
-heures et 20 heures;
-
-c.
-
-service du soir: tour de service qui s’achève entre 20 et 24 heures;
-
-d.
-
-service de nuit: tour de service qui commence ou s’achève entièrement ou
-partiellement entre 24 heures et 4 heures.
-
-4 Le projet de tableau de service doit être communiqué aux travailleurs ou à leurs
-représentants au moins 21 jours avant son application.
-5 Lorsque le service permet une répartition autonome du temps de travail, des pé-
-
-riodes fixes ou des modèles similaires peuvent être convenus par écrit avec les
-représentants des travailleurs. La convention doit être valable pour toute l’entreprise
-et également régler les heures de compensation et les heures de travail supplémentaire.
-Art. 26
-
-Répartition des services
-
-1 L’entreprise établit une répartition annuelle des services. Cette répartition indique:
-
-a.
-
-le nom du travailleur;
-
-b.
-
-les dates des jours de repos, des dimanches de repos et des jours de compensation attribués;
-
-c.
-
-les dates des jours de travail à fournir.
-
-2 Le projet de répartition annuelle des services doit être communiqué aux travailleurs
-
-au moins quatorze jours avant le début de l’année civile ou de l’année d’horaire.
-3 Dans la répartition annuelle des services, les tours de service peuvent être planifiés,
-
-moyennant convention avec les travailleurs ou leurs représentants, sous forme de
-périodes de douze heures au plus au lieu de travail à fournir.
-
-10
-
-O relative à la loi sur la durée du travail
-
-822.211
-
-4 Les jours auxquels il n’est pas possible d’attribuer des services dans la répartition
-annuelle pour des motifs de service doivent être attestés comme jours de travail.
-5 Sur demande écrite du travailleur et moyennant convention, il peut être renoncé à
-
-une répartition annuelle des services. Le travailleur peut demander la répartition
-annuelle des services pour le début de l’année civile ou de l’année d’horaire.
-6 Lorsque le type de service empêche une répartition annuelle des services, celle-ci
-
-n’est pas obligatoire.
-7 Dans les cas visés aux al. 3 à 6, les indications ci-après sont communiquées aux
-
-travailleurs dans les délais suivants:
-a.
-
-le nombre de jours de repos et de dimanches de repos pour l’année entière:
-avant le début de l’année civile ou de l’année d’horaire;
-
-b.
-
-les indications visées à l’al. 1, let. b et c, sous forme de répartition des services par mois:
-1. 10 jours avant le début du mois civil, ou
-2. en cas de planification permanente, 28 jours à l’avance.
-
-8 Les dates des vacances doivent être communiquées aux travailleurs trois mois à
-l’avance, mais au plus tard lors de la communication de la répartition annuelle des
-services ou, à défaut de répartition annuelle, le 31 décembre de l’année précédente.
-9 Les entreprises à services du matin, du milieu du jour, du soir et de nuit veillent à
-
-une alternance appropriée des services entre les travailleurs. La présente disposition
-n’est pas applicable aux travailleurs engagés exclusivement pour le travail de nuit ou
-avec lesquels d’autres modalités ont été convenues.
-10 Dans les entreprises où les rapports de travail sont régis par des conventions
-
-collectives ou par des contrats de droit public, des délais différents de ceux visés aux
-al. 2, 7 et 8 peuvent être convenus.
-
-Chapitre 3
-
-Vacances
-
-Art. 27
-
-Droit aux vacances
-
-Le droit des travailleurs à au moins quatre semaines de vacances payées par année
-civile augmente à:
-a.
-
-cinq semaines par année civile jusqu’à l’année au cours de laquelle il atteint
-l’âge de 20 ans;
-
-b.
-
-cinq semaines par année civile à partir de l’année au cours de laquelle il atteint l’âge de 50 ans;
-
-c.
-
-six semaines par année civile à partir de l’année au cours de laquelle il atteint l’âge de 60 ans.
-
-11
-
-822.211
-Art. 28
-
-Protection des travailleurs
-
-Jouissance des vacances
-
-1 Les travailleurs doivent pouvoir prendre leurs vacances dans les différentes sai-
-
-sons. Ils doivent être entendus avant la fixation des vacances et il doit être tenu
-compte de leurs préférences dans la mesure du possible. Pendant les périodes
-d’intense trafic, ils ne peuvent cependant faire valoir leur droit aux vacances que
-dans la mesure où les motifs de service le permettent.
-2 Au moins deux semaines de vacances doivent être prises consécutivement. Sur
-
-demande du travailleur, une des autres semaines de vacances peut être répartie en
-jours entiers et en demi-jours, dans la mesure où les motifs de service le permettent.
-3 Lorsque le travailleur entre en service ou quitte le service au cours de l’année
-
-civile, ses vacances sont proportionnelles à la période d’activité. Lorsqu’il quitte le
-service, les jours de vacances pris en trop peuvent être compensés par des jours de
-repos qu’il n’a pas encore pris ou par une retenue sur son salaire uniquement si les
-rapports de travail sont résiliés par la faute du travailleur.
-4 Sur demande, les époux, les partenaires enregistrés et les concubins travaillant dans
-la même entreprise doivent, dans la mesure du possible, pouvoir prendre leurs vacances ensemble.
-
-Art. 29
-
-Vacances en fonction des absences
-
-1 Le droit aux vacances est réduit en proportion de la durée de l’absence du service
-
-si, en une année civile, le travailleur est absent au total:
-a.
-
-plus de 90 jours par suite de maladie, d’accident, de service militaire, de service civil ou de protection civile; pour la réduction des vacances, les 90 premiers jours d’absence n’entrent pas en ligne de compte;
-
-b.
-
-plus de 30 jours de congé non payé.
-
-2 Si l’absence visée à l’al. 1, let. a, dure une année civile, le droit aux vacances peut
-
-être supprimé intégralement pour cette année.
-
-Chapitre 4
-
-Protection de la santé et prévention des accidents
-
-Art. 30
-1 Les entreprises et leurs travailleurs sont soumis à l’art. 6 de la loi du 13 mars 1964
-
-sur le travail (LTr)3 et à l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail4. Les travailleurs engagés exclusivement pour le travail de nuit sont en outre
-soumis aux art. 17c et 17d LTr et aux art. 43 à 45 de l’ordonnance 1 du 10 mai 2000
-relative à la loi sur le travail5.
-2 Les entreprises sont tenues de mettre à la disposition des travailleurs qui ne peu-
-
-vent pas prendre les pauses ou les tours de repos à leur domicile des locaux chauf3
-4
-5
-
-12
-
-RS 822.11
-RS 822.113
-RS 822.111
-
-O relative à la loi sur la durée du travail
-
-822.211
-
-fables pourvus d’installations permettant de préparer des aliments dans la mesure où
-le besoin s’en fait sentir. Les locaux de séjour et appartements de service doivent
-répondre aux exigences de la protection de la santé et du confort moderne.
-3 Les entreprises sont tenues de communiquer de façon appropriée aux travailleurs
-
-les prescriptions fédérales concernant la protection de la santé ainsi que la prévention des accidents et des maladies professionnelles.
-
-Chapitre 5
-Section 1
-
-Dispositions exceptionnelles
-Entreprises d’automobiles
-
-Art. 31
-1 Les entreprises d’automobiles concessionnaires et les entreprises d’automobiles au
-
-sens de l’art. 1, al. 1, let. f, LDT peuvent réduire le nombre de dimanches de repos
-de 20 à seize pour:
-a.
-
-les unités de service dont l’effectif fixe de travailleurs ne dépasse pas trois
-postes à temps plein, ou
-
-b.
-
-les travailleurs fixes d’une unité de service à exploitation saisonnière.
-
-2 Est considéré comme unité de service à exploitation saisonnière une unité de
-
-service qui doit fournir, au moins 20 week-ends par année, un net surcroît de trafic
-par rapport au trafic habituel.
-
-Section 2
-
-Entreprises de transport à câbles
-
-Art. 32
-
-Durée de travail ininterrompue
-
-Les entreprises de transport à câbles concessionnaires peuvent porter de cinq heures
-à au plus cinq heures et 30 minutes la durée de travail ininterrompue, moyennant
-convention avec les travailleurs ou leurs représentants.
-Art. 33
-
-Interruptions de travail
+###### Art. 33 Interruptions de travail
 
 Moyennant convention avec les travailleurs ou leurs représentants, il peut être renoncé à accorder une pause lorsque:
-a.
 
-le tour de service n’excède pas dix heures;
+- a. le tour de service n’excède pas dix heures;
+- b. le temps de travail ininterrompu n’excède pas cinq heures, et que
+- c.
+  des interruptions de travail sont accordées comme suit aux travailleurs afin qu’ils puissent prendre une collation:
+  - 1. au moins deux interruptions lorsqu’un tour de service ne dépasse pas neuf heures et 30 minutes,
+  - 2. au moins trois interruptions lorsqu’un tour de service ne dépasse pas dix heures.
 
-b.
+###### Art. 34 Nombre de jours de repos et de dimanches de repos
 
-le temps de travail ininterrompu n’excède pas cinq heures, et que
+<sup>1</sup> Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par suite de service militaire, de service civil ou de protection civile, de maladie ou d’accident.
 
-c.
+<sup>2</sup> Pour les travailleurs des entreprises de transport à câbles dont les installations sont en exploitation au moins 46 dimanches par an, le nombre de dimanches de repos peut être réduit de 20 à seize.
 
-des interruptions de travail sont accordées comme suit aux travailleurs afin
-qu’ils puissent prendre une collation:
-1. au moins deux interruptions lorsqu’un tour de service ne dépasse pas
-neuf heures et 30 minutes,
-2. au moins trois interruptions lorsqu’un tour de service ne dépasse pas
-dix heures.
-13
+###### Art. 35 Exceptions durant les saisons estivales et hivernales
 
-822.211
-Art. 34
+Pour assurer la saison estivale du 1<sup>er</sup> mai au 31 octobre ou la saison hivernale du 1<sup>er</sup> novembre au 30 avril, des conventions écrites peuvent être conclues avec les représentants des travailleurs, selon lesquelles, pour le personnel concerné, durant une saison sur deux:
 
-Protection des travailleurs
+- a. la durée maximale du travail lors d’un tour de service peut être portée de dix heures à treize heures au plus; toutefois, sur une durée de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au total; durant la saison concernée, il ne peut pas être fait usage de la possibilité de renoncer à l’octroi d’une pause conformément à l’art. 33;
+- b. le tour de service peut être prolongé de douze heures à quinze heures au plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+- c. si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, le tour de repos, avec les quatre tours de repos suivants, doit atteindre au moins douze heures en moyenne;
+- d. le nombre de dimanches de repos par mois civil peut être réduit de un à zéro à condition qu’au moins quatre dimanches de repos soient attribués durant la saison concernée et au moins 20 dimanches de repos durant l’année civile; durant l’année civile concernée, il ne peut pas être fait usage de la possibilité réduire à seize le nombre de dimanches de repos conformément à l’art. 34, al. 2.
 
-Nombre de jours de repos et de dimanches de repos
+###### Art. 36 Services accessoires d’entreprises de transport à câbles
 
-1 Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de
+<sup>1</sup> Dans les services accessoires des entreprises de transport à câbles et moyennant convention avec les représentants des travailleurs, en cas de chute de neige et afin de préparer les pistes, le tour de service des conducteurs de véhicules d’entretien des pistes peut être porté à 17 heures au plus et le tour de repos subséquent réduit à sept heures, à condition qu’une pause d’au moins cinq heures soit accordée et qu’un local de pause pourvu de places de repos soit mis à disposition.
 
-quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par
-suite de service militaire, de service civil ou de protection civile, de maladie ou
-d’accident.
-2 Pour les travailleurs des entreprises de transport à câbles dont les installations sont
+<sup>2</sup>
 
-en exploitation au moins 46 dimanches par an, le nombre de dimanches de repos
-peut être réduit de 20 à seize.
-Art. 35
+Moyennant convention avec les travailleurs chargés exclusivement de l’enneigement artificiel, ceux-ci peuvent être affectés au service 24 heures sur 24 durant au plus quatre semaines consécutives aux conditions suivantes:
 
-Exceptions durant les saisons estivales et hivernales
+- a. la moitié du temps des tours de repos passés sur place est comptée comme bonification en temps;
+- b. le tour de repos résiduel avant et après les interventions totalise au moins onze heures, dont six heures consécutives;
+- c. la durée maximale du travail lors d’un tour de service peut être portée de dix heures à treize heures au plus; la durée maximale du travail ne doit cependant pas dépasser 72 heures au total sur sept jours de travail consécutifs.
 
-Pour assurer la saison estivale du 1er mai au 31 octobre ou la saison hivernale du
-1er novembre au 30 avril, des conventions écrites peuvent être conclues avec les
-représentants des travailleurs, selon lesquelles, pour le personnel concerné, durant
-une saison sur deux:
-a.
+###### Art. 37 Autres exceptions
 
-la durée maximale du travail lors d’un tour de service peut être portée de dix
-heures à treize heures au plus; toutefois, sur une durée de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au
-total; durant la saison concernée, il ne peut pas être fait usage de la possibilité de renoncer à l’octroi d’une pause conformément à l’art. 33;
+Dans les entreprises de transport à câbles concessionnaires et dans leurs services accessoires, des dérogations aux dispositions de la LDT et de la présente ordonnance qui concernent la durée du travail, les tours de service, les tours de repos et l’attribution des dimanches de repos sont admissibles au plus huit jours de travail par an. Ces dérogations doivent avoir été convenues à l’avance avec les représentants des travailleurs et approuvées par l’OFT. La durée maximale du travail lors d’un tour de service ne doit en aucun cas dépasser quinze heures par jour.
 
-b.
+## Section 3 Chemins de fer exclusivement à crémaillère
 
-le tour de service peut être prolongé de douze heures à quinze heures au
-plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+###### Art. 38 Durée de travail ininterrompue
 
-c.
+Au sein des entreprises de chemins de fer concessionnaires exclusivement à crémaillère, la durée de travail ininterrompue de cinq heures peut être portée à cinq heures et 30 minutes moyennant convention avec les travailleurs ou leurs représentants.
 
-si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, le tour de
-repos, avec les quatre tours de repos suivants, doit atteindre au moins douze
-heures en moyenne;
+###### Art. 39 Nombre de jours de repos
 
-d.
+Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par suite de service militaire, de service civil ou de protection civile, de maladie ou d’accident.
 
-le nombre de dimanches de repos par mois civil peut être réduit de un à zéro
-à condition qu’au moins quatre dimanches de repos soient attribués durant la
-saison concernée et au moins 20 dimanches de repos durant l’année civile;
-durant l’année civile concernée, il ne peut pas être fait usage de la possibilité
-réduire à seize le nombre de dimanches de repos conformément à l’art. 34,
-al. 2.
+###### Art. 40 Exceptions durant les saisons estivales et hivernales
 
-Art. 36
+Pour assurer la saison estivale du 1<sup>er</sup> mai au 31 octobre ou la saison hivernale du 1<sup>er</sup> novembre au 30 avril, des conventions écrites peuvent être conclues avec les représentants des travailleurs, selon lesquelles, pour le personnel concerné, durant une saison sur deux:
 
-Services accessoires d’entreprises de transport à câbles
+- a. la durée maximale du travail lors d’un tour de service peut être portée de dix heures à treize heures au plus; toutefois, sur une durée de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au total;
+- b. le tour de service peut être prolongé de douze heures à quinze heures au plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+- c. si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, le tour de repos, avec les quatre tours de repos suivants, doit atteindre au moins douze heures en moyenne.
 
-1 Dans les services accessoires des entreprises de transport à câbles et moyennant
+###### Art. 41 Autres exceptions
 
-convention avec les représentants des travailleurs, en cas de chute de neige et afin de
-préparer les pistes, le tour de service des conducteurs de véhicules d’entretien des
-pistes peut être porté à 17 heures au plus et le tour de repos subséquent réduit à sept
-heures, à condition qu’une pause d’au moins cinq heures soit accordée et qu’un local
-de pause pourvu de places de repos soit mis à disposition.
-2 Moyennant convention avec les travailleurs chargés exclusivement de l’enneige-
+Des dérogations aux dispositions de la LDT et de la présente ordonnance qui concernent la durée du travail, les tours de service, les tours de repos et l’attribution des dimanches de repos sont admissibles huit jours de travail par an. Ces dérogations doivent avoir été convenues à l’avance avec les représentants des travailleurs et approuvées par l’OFT. La durée maximale du travail lors d’un tour de service ne doit en aucun cas dépasser quinze heures par jour.
 
-ment artificiel, ceux-ci peuvent être affectés au service 24 heures sur 24 durant au
-plus quatre semaines consécutives aux conditions suivantes:
+## Section 4 Entreprises de navigation
 
-14
+###### Art. 42 Durée de travail ininterrompue
 
-O relative à la loi sur la durée du travail
+Au sein des entreprises de navigation, la durée de travail ininterrompue de cinq heures peut être prolongée à cinq heures et 30 minutes moyennant convention avec les travailleurs ou leurs représentants.
 
-822.211
+###### Art. 43 Pauses à bord
 
-a.
+Moyennant convention avec les travailleurs ou leurs représentants, des pauses à bord totalisant une heure au plus peuvent être accordées durant un tour de service afin de permettre aux travailleurs de prendre un repas principal.
 
-la moitié du temps des tours de repos passés sur place est comptée comme
-bonification en temps;
+###### Art. 44 Nombre de jours de repos
 
-b.
+Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par suite de service militaire, de service civil ou de protection civile, de maladie ou d’accident.
 
-le tour de repos résiduel avant et après les interventions totalise au moins
-onze heures, dont six heures consécutives;
+###### Art. 45 Exceptions durant la saison estivale
 
-c.
+Pour assurer la saison estivale du 1<sup>er</sup> avril au 31 octobre, des conventions écrites peuvent être conclues avec les représentants des travailleurs, selon lesquelles, pour le personnel concerné, pendant au plus six mois de suite:[^6]
 
-la durée maximale du travail lors d’un tour de service peut être portée de
-dix heures à treize heures au plus; la durée maximale du travail ne doit cependant pas dépasser 72 heures au total sur sept jours de travail consécutifs.
+- a. la durée maximale du travail lors d’un tour de service peut être portée de dix heures à treize heures au plus; toutefois, sur une durée de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au total;
+- b. le tour de service peut être prolongé de douze heures à quinze heures au plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+- c. si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, il doit, avec les quatre tours de repos suivants, durer en moyenne au moins douze heures;
+- d. le nombre de dimanches de repos par mois civil peut être réduit de un à zéro à condition qu’au moins quatre dimanches de repos soient attribués durant la saison estivale et au moins 20 dimanches de repos durant l’année civile.
 
-Art. 37
+###### Art. 46 Autres exceptions
 
-Autres exceptions
+Des dérogations aux dispositions de la LDT et de la présente ordonnance qui concernent la durée du travail, les tours de service, les tours de repos et l’attribution des dimanches de repos sont admissibles huit jours de travail par an. Ces dérogations doivent avoir été convenues à l’avance avec les représentants des travailleurs et approuvées par l’OFT. La durée maximale du travail lors d’un tour de service ne doit en aucun cas dépasser quinze heures par jour.
 
-Dans les entreprises de transport à câbles concessionnaires et dans leurs services
-accessoires, des dérogations aux dispositions de la LDT et de la présente ordonnance
-qui concernent la durée du travail, les tours de service, les tours de repos et
-l’attribution des dimanches de repos sont admissibles au plus huit jours de travail par
-an. Ces dérogations doivent avoir été convenues à l’avance avec les représentants
-des travailleurs et approuvées par l’OFT. La durée maximale du travail lors d’un
-tour de service ne doit en aucun cas dépasser quinze heures par jour.
+## Section 5 Services de restauration réguliers dans les trains
 
-Section 3
+###### Art. 47 Durée du travail
 
-Chemins de fer exclusivement à crémaillère
+Lors d’un tour de service, la durée maximale du travail quotidien des travailleurs employés dans les services de restauration réguliers dans les trains peut être portée de dix à treize heures au plus, à condition que la durée moyenne du travail quotidien calculée sur toute l’année soit respectée.
 
-Art. 38
+###### Art. 48 Tour de service
 
-Durée de travail ininterrompue
+Le tour de service peut être porté de douze heures à 17 heures au plus, à condition de ne pas dépasser douze heures en moyenne calculée sur toute l’année.
 
-Au sein des entreprises de chemins de fer concessionnaires exclusivement à crémaillère, la durée de travail ininterrompue de cinq heures peut être portée à cinq heures
-et 30 minutes moyennant convention avec les travailleurs ou leurs représentants.
-Art. 39
+###### Art. 49 Nombre de dimanches de repos
 
-Nombre de jours de repos
+Le nombre de dimanches de repos peut être abaissé de 20 à seize ou, moyennant convention avec les travailleurs, à douze.
 
-Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de
-quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par
-suite de service militaire, de service civil ou de protection civile, de maladie ou
-d’accident.
-Art. 40
+## Section 6 Entreprises de voitures-lits et de voitures-couchettes
 
-Exceptions durant les saisons estivales et hivernales
+###### Art. 50
 
-Pour assurer la saison estivale du 1er mai au 31 octobre ou la saison hivernale du
-1er novembre au 30 avril, des conventions écrites peuvent être conclues avec les
-représentants des travailleurs, selon lesquelles, pour le personnel concerné, durant
-une saison sur deux:
-a.
+Les dispositions de la LDT sur la durée maximale du travail (art. 4, al. 3, LDT) et sur les tours de service (art. 6 LDT) ne s’appliquent pas au personnel d’accompagnement des voitures-lits et des voitures-couchettes.
 
-la durée maximale du travail lors d’un tour de service peut être portée de
-dix heures à treize heures au plus; toutefois, sur une durée de sept jours de
-travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures
-au total;
+## Section 7 Services de construction
 
-15
+###### Art. 51 Tour de repos
 
-822.211
+Dans les services de construction, le tour de repos en dehors des passages visés à l’art. 18, al. 2, let. a, peut, entre deux jours sans service, être réduit une fois à dix heures, moyennant convention avec les travailleurs ou leurs représentants.
 
-Protection des travailleurs
+###### Art. 52 Travail de nuit
 
-b.
+Pour les travaux de construction ou d’entretien de constructions qui ne peuvent être effectués que pendant la nuit pour des raisons d’exploitation, les travailleurs peuvent être affectés au travail de nuit pendant plus de quinze jours sur une période de 28 jours aux conditions suivantes:
 
-le tour de service peut être prolongé de douze heures à quinze heures au
-plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+- a. chaque semaine, un jour de repos précédé ou suivi d’un jour de compensation leur sont attribués;
+- b. les travailleurs sont informés, au moins trois semaines avant le premier tour de service de nuit, du début et de la fin présumée du travail de nuit prolongé, et
+- c. les travailleurs qui accomplissent un service de nuit prolongé ne sont pas affectés au travail de nuit pendant les quatorze jours qui suivent le service prolongé.
 
-c.
+###### Art. 53 Charge de travail extraordinaire
 
-si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, le tour de
-repos, avec les quatre tours de repos suivants, doit atteindre au moins douze
-heures en moyenne.
+<sup>1</sup>
 
-Art. 41
+La durée moyenne du travail de neuf heures par jour durant sept jours consécutifs peut être dépassée les 28 premiers jours d’une période de 56 jours si:
 
-Autres exceptions
+- a. les travailleurs en ont été informés au moins cinq jours à l’avance, à moins qu’un délai plus court n’ait été convenu avec le travailleur;
+- b. la durée maximale du travail lors d’un tour de service ne dépasse pas dix heures, et si
+- c. un jour de compensation et un jour de repos sont attribués après cinq jours de travail.
 
-Des dérogations aux dispositions de la LDT et de la présente ordonnance qui concernent la durée du travail, les tours de service, les tours de repos et l’attribution des
-dimanches de repos sont admissibles huit jours de travail par an. Ces dérogations
-doivent avoir été convenues à l’avance avec les représentants des travailleurs et
-approuvées par l’OFT. La durée maximale du travail lors d’un tour de service ne
-doit en aucun cas dépasser quinze heures par jour.
+<sup>2</sup> Le temps de travail dépassant la durée moyenne de travail de neuf heures durant sept jours consécutifs compte comme heures de travail supplémentaire. Il doit être compensé par un congé de durée équivalente dans les 28 jours qui suivent la période de charge de travail extraordinaire.
 
-Section 4
+###### Art. 54 Compensation des heures de travail supplémentaire
 
-Entreprises de navigation
+Si des raisons impérieuses telles qu’un cas de force majeure ou une perturbation de l’exploitation imposent un dépassement de plus de deux heures de la durée maximale du travail visée à l’art. 4, al. 3, LDT, la période dans laquelle doit avoir lieu la compensation par un congé peut être prolongée à sept jours de travail.
 
-Art. 42
+###### Art. 55 Nombre de dimanches de repos pour les travailleurs affectés à la construction et à l’entretien des tunnels de base ferroviaires à travers les Alpes
 
-Durée de travail ininterrompue
+Pour les travailleurs affectés principalement à la construction et à l’entretien des tunnels de base ferroviaires à travers les Alpes, moyennant convention avec leurs représentants, le nombre de dimanches de repos peut être réduit de 20 à douze si au moins un week-end, constitué du samedi et du dimanche entiers, leur est attribué par mois civil.
 
-Au sein des entreprises de navigation, la durée de travail ininterrompue de cinq
-heures peut être prolongée à cinq heures et 30 minutes moyennant convention avec
-les travailleurs ou leurs représentants.
-Art. 43
+## Section 8 Ateliers de construction et d’entretien de véhicules
 
-Pauses à bord
+###### Art. 56
 
-Moyennant convention avec les travailleurs ou leurs représentants, des pauses à bord
-totalisant une heure au plus peuvent être accordées durant un tour de service afin de
-permettre aux travailleurs de prendre un repas principal.
-Art. 44
+<sup>1</sup>
 
-Nombre de jours de repos
+En cas de charge extraordinaire de travail dans les ateliers de construction et d’entretien de véhicules, la durée moyenne du travail de neuf heures par jour durant sept jours consécutifs peut être dépassée les 28 premiers jours d’une période de 56 jours si:
 
-Dans un mois civil par année civile, le nombre de jours de repos peut être réduit de
-quatre à trois si des motifs de service l’exigent et en cas de manque de personnel par
-suite de service militaire, de service civil ou de protection civile, de maladie ou
-d’accident.
-Art. 45
+- a. les travailleurs en ont été informés cinq jours à l’avance, à moins qu’un délai plus court n’ait été convenu avec le travailleur;
+- b. la durée maximale du travail lors d’un tour de service ne dépasse pas dix heures, et si
+- c. un jour de compensation et un jour de repos sont attribués après cinq jours de travail.
 
-Exceptions durant la saison estivale
+<sup>2</sup> Le temps de travail dépassant la durée moyenne du travail de neuf heures durant sept jours consécutifs compte comme heures de travail supplémentaire. Il doit être compensé par un congé de durée équivalente dans les 28 jours qui suivent la période de charge de travail extraordinaire.
 
-Pour assurer la saison estivale du 1er mai au 31 octobre, des conventions écrites
-peuvent être conclues avec les représentants des travailleurs, selon lesquelles, pour
-le personnel concerné, pendant au plus six mois de suite:
-a.
+## Section 9 Centres d’intervention et de coordination en cas de perturbations de l’exploitation
 
-16
+###### Art. 57
 
-la durée maximale du travail lors d’un tour de service peut être portée de
-dix heures à treize heures au plus; toutefois, sur une durée de sept jours de
-travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures
-au total;
+<sup>1</sup> Dans les centres d’intervention et de coordination en cas de perturbations de l’exploitation, la durée maximale du travail de dix heures lors d’un tour de service peut être prolongée du temps qui doit être passé sans prestation de service au poste attribué (art. 5, let. b).
 
-O relative à la loi sur la durée du travail
+<sup>2</sup> La prolongation de la durée maximale du travail doit faire l’objet d’une convention écrite avec les représentants des travailleurs. La convention doit indiquer le temps de présence passé sans prestation de service à compter comme temps de travail.
 
-822.211
+<sup>3</sup> Le temps de présence sans prestation de service comptant comme temps de travail n’est pas comptabilisé lors du calcul du tour de service.
 
-b.
+## Section 10 Manifestations sportives et grandes manifestations
 
-le tour de service peut être prolongé de douze heures à quinze heures au
-plus; avec les quatre jours de travail suivants, le tour de service ne doit toutefois pas dépasser douze heures en moyenne;
+###### Art. 58 Manifestations sportives
 
-c.
+Pour les organes de sécurité visés à l’art. 2 de la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^7] (organes de sécurité) et pour le personnel d’accompagnement de train affecté au transport de personnes à des manifestations sportives, des conventions écrites peuvent être conclues avec les représentants des travailleurs, selon lesquelles:
 
-si le tour de repos est réduit conformément à l’art. 18, al. 2, let. a, il doit,
-avec les quatre tours de repos suivants, durer en moyenne au moins douze
-heures;
+- a. la durée de travail ininterrompue peut être portée de cinq heures à sept heures au plus;
+- b. la durée maximale du travail lors d’un tour de service peut être portée de dix heures à quatorze heures et 30 minutes au plus; toutefois, sur une durée de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au total;
+- c. le tour de service entre deux jours sans service peut être porté de treize heures à quinze heures au plus.
 
-d.
+###### Art. 59 Grandes manifestations.
 
-le nombre de dimanches de repos par mois civil peut être réduit de un à zéro
-à condition qu’au moins quatre dimanches de repos soient attribués durant la
-saison estivale et au moins 20 dimanches de repos durant l’année civile.
+<sup>1</sup>
 
-Art. 46
+Pour les organes de sécurité affectés, lors de grandes manifestations, au service d’ordre destiné à la sécurisation de l’accès au périmètre ferroviaire et à la protection des personnes:
 
-Autres exceptions
+- a. la durée maximale de travail lors d’un tour de service de dix heures peut être prolongée de quatre heures de voyage sans prestation de service; la compensation est régie par l’art. 5, al. 2, LDT;
+- b. le tour de service peut être porté de douze heures à quinze heures au plus.
 
-Des dérogations aux dispositions de la LDT et de la présente ordonnance qui concernent la durée du travail, les tours de service, les tours de repos et l’attribution des
-dimanches de repos sont admissibles huit jours de travail par an. Ces dérogations
-doivent avoir été convenues à l’avance avec les représentants des travailleurs et
-approuvées par l’OFT. La durée maximale du travail lors d’un tour de service ne
-doit en aucun cas dépasser quinze heures par jour.
+<sup>2</sup> Il est convenu avec les représentants des travailleurs quelles grandes manifestations sont régies par le présent article.
 
-Section 5
+## Section 11 Communication des exceptions autorisées par l’OFT
 
-Services de restauration réguliers dans les trains
+###### Art. 60
 
-Art. 47
-
-Durée du travail
-
-Lors d’un tour de service, la durée maximale du travail quotidien des travailleurs
-employés dans les services de restauration réguliers dans les trains peut être portée
-de dix à treize heures au plus, à condition que la durée moyenne du travail quotidien
-calculée sur toute l’année soit respectée.
-Art. 48
-
-Tour de service
-
-Le tour de service peut être porté de douze heures à 17 heures au plus, à condition de
-ne pas dépasser douze heures en moyenne calculée sur toute l’année.
-Art. 49
-
-Nombre de dimanches de repos
-
-Le nombre de dimanches de repos peut être abaissé de 20 à seize ou, moyennant
-convention avec les travailleurs, à douze.
-
-Section 6
-
-Entreprises de voitures-lits et de voitures-couchettes
-
-Art. 50
-Les dispositions de la LDT sur la durée maximale du travail (art. 4, al. 3, LDT) et
-sur les tours de service (art. 6 LDT) ne s’appliquent pas au personnel d’accompagnement des voitures-lits et des voitures-couchettes.
-17
-
-822.211
-
-Protection des travailleurs
-
-Section 7
-
-Services de construction
-
-Art. 51
-
-Tour de repos
-
-Dans les services de construction, le tour de repos en dehors des passages visés à
-l’art. 18, al. 2, let. a, peut, entre deux jours sans service, être réduit une fois à
-dix heures, moyennant convention avec les travailleurs ou leurs représentants.
-Art. 52
-
-Travail de nuit
-
-Pour les travaux de construction ou d’entretien de constructions qui ne peuvent être
-effectués que pendant la nuit pour des raisons d’exploitation, les travailleurs peuvent
-être affectés au travail de nuit pendant plus de quinze jours sur une période de 28
-jours aux conditions suivantes:
-a.
-
-chaque semaine, un jour de repos précédé ou suivi d’un jour de compensation leur sont attribués;
-
-b.
-
-les travailleurs sont informés, au moins trois semaines avant le premier tour
-de service de nuit, du début et de la fin présumée du travail de nuit prolongé,
-et
-
-c.
-
-les travailleurs qui accomplissent un service de nuit prolongé ne sont pas affectés au travail de nuit pendant les quatorze jours qui suivent le service prolongé.
-
-Art. 53
-
-Charge de travail extraordinaire
-
-1 La durée moyenne du travail de neuf heures par jour durant sept jours consécutifs
-
-peut être dépassée les 28 premiers jours d’une période de 56 jours si:
-a.
-
-les travailleurs en ont été informés au moins cinq jours à l’avance, à moins
-qu’un délai plus court n’ait été convenu avec le travailleur;
-
-b.
-
-la durée maximale du travail lors d’un tour de service ne dépasse pas
-dix heures, et si
-
-c.
-
-un jour de compensation et un jour de repos sont attribués après cinq jours
-de travail.
-
-2 Le temps de travail dépassant la durée moyenne de travail de neuf heures durant
-
-sept jours consécutifs compte comme heures de travail supplémentaire. Il doit être
-compensé par un congé de durée équivalente dans les 28 jours qui suivent la période
-de charge de travail extraordinaire.
-Art. 54
-
-Compensation des heures de travail supplémentaire
-
-Si des raisons impérieuses telles qu’un cas de force majeure ou une perturbation de
-l’exploitation imposent un dépassement de plus de deux heures de la durée maximale du travail visée à l’art. 4, al. 3, LDT, la période dans laquelle doit avoir lieu la
-compensation par un congé peut être prolongée à sept jours de travail.
-
-18
-
-O relative à la loi sur la durée du travail
-
-Art. 55
-
-822.211
-
-Nombre de dimanches de repos pour les travailleurs affectés à la
-construction et à l’entretien des tunnels de base ferroviaires à travers
-les Alpes
-
-Pour les travailleurs affectés principalement à la construction et à l’entretien des
-tunnels de base ferroviaires à travers les Alpes, moyennant convention avec leurs
-représentants, le nombre de dimanches de repos peut être réduit de 20 à douze si au
-moins un week-end, constitué du samedi et du dimanche entiers, leur est attribué par
-mois civil.
-
-Section 8
-
-Ateliers de construction et d’entretien de véhicules
-
-Art. 56
-1 En cas de charge extraordinaire de travail dans les ateliers de construction et
-
-d’entretien de véhicules, la durée moyenne du travail de neuf heures par jour durant
-sept jours consécutifs peut être dépassée les 28 premiers jours d’une période de
-56 jours si:
-a.
-
-les travailleurs en ont été informés cinq jours à l’avance, à moins qu’un délai
-plus court n’ait été convenu avec le travailleur;
-
-b.
-
-la durée maximale du travail lors d’un tour de service ne dépasse pas
-dix heures, et si
-
-c.
-
-un jour de compensation et un jour de repos sont attribués après cinq jours
-de travail.
-
-2 Le temps de travail dépassant la durée moyenne du travail de neuf heures durant
-
-sept jours consécutifs compte comme heures de travail supplémentaire. Il doit être
-compensé par un congé de durée équivalente dans les 28 jours qui suivent la période
-de charge de travail extraordinaire.
-
-Section 9
-Centres d’intervention et de coordination en cas de perturbations
-de l’exploitation
-Art. 57
-1 Dans
-
-les centres d’intervention et de coordination en cas de perturbations de
-l’exploitation, la durée maximale du travail de dix heures lors d’un tour de service
-peut être prolongée du temps qui doit être passé sans prestation de service au poste
-attribué (art. 5, let. b).
-
-2 La prolongation de la durée maximale du travail doit faire l’objet d’une convention
-
-écrite avec les représentants des travailleurs. La convention doit indiquer le temps de
-présence passé sans prestation de service à compter comme temps de travail.
-3 Le temps de présence sans prestation de service comptant comme temps de travail
-n’est pas comptabilisé lors du calcul du tour de service.
-
-19
-
-822.211
-
-Protection des travailleurs
-
-Section 10
-
-Manifestations sportives et grandes manifestations
-
-Art. 58
-
-Manifestations sportives
-
-Pour les organes de sécurité visés à l’art. 2 de la loi fédérale du 18 juin 2010 sur les
-organes de sécurité des entreprises de transports publics6 (organes de sécurité) et
-pour le personnel d’accompagnement de train affecté au transport de personnes à des
-manifestations sportives, des conventions écrites peuvent être conclues avec les
-représentants des travailleurs, selon lesquelles:
-a.
-
-la durée de travail ininterrompue peut être portée de cinq heures à sept
-heures au plus;
-
-b.
-
-la durée maximale du travail lors d’un tour de service peut être portée de
-dix heures à quatorze heures et 30 minutes au plus; toutefois, sur une durée
-de sept jours de travail consécutifs, la durée maximale de travail ne peut dépasser 72 heures au total;
-
-c.
-
-le tour de service entre deux jours sans service peut être porté de treize
-heures à quinze heures au plus.
-
-Art. 59
-
-Grandes manifestations.
-
-1 Pour les organes de sécurité affectés, lors de grandes manifestations, au service
-
-d’ordre destiné à la sécurisation de l’accès au périmètre ferroviaire et à la protection
-des personnes:
-a.
-
-la durée maximale de travail lors d’un tour de service de dix heures peut être
-prolongée de quatre heures de voyage sans prestation de service; la compensation est régie par l’art. 5, al. 2, LDT;
-
-b.
-
-le tour de service peut être porté de douze heures à quinze heures au plus.
-
-2 Il est convenu avec les représentants des travailleurs quelles grandes manifesta-
-
-tions sont régies par le présent article.
-
-Section 11
-
-Communication des exceptions autorisées par l’OFT
-
-Art. 60
 Les entreprises communiquent aux travailleurs les exceptions autorisées par l’OFT.
 
-6
+# Chapitre 6 Commission fédérale de la loi sur la durée du travail
 
-20
+###### Art. 61
 
-RS 745.2
+<sup>1</sup> La Commission fédérale de la loi sur la durée du travail est une commission extraparlementaire au sens des art. 57*a* à 57*g* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^8].
 
-O relative à la loi sur la durée du travail
+<sup>2</sup>
 
-Chapitre 6
+Elle se compose:
 
-822.211
+- a. du président;
+- b. de six représentants des entreprises assujetties à la LDT;
+- c. de six représentants des travailleurs;
+- d. de six membres suppléants des représentants des entreprises et de six membres suppléants des représentants des travailleurs.
 
-Commission fédérale de la loi sur la durée du travail
+<sup>3</sup> Elle peut édicter un règlement sur son organisation.
 
-Art. 61
-1 La Commission fédérale de la loi sur la durée du travail est une commission extra-
+# Chapitre 7 Dispositions finales
 
-parlementaire au sens des art. 57a à 57g de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration7.
-2 Elle se compose:
+###### Art. 62 Surveillance et exécution
 
-a.
+<sup>1</sup> L’exécution de la LDT et de la présente ordonnance ainsi que la surveillance des entreprises incombent à l’OFT.
 
-du président;
+<sup>2</sup> L’OFT peut vérifier en tout temps que la LDT et la présente ordonnance sont respectées. Les contrôles peuvent être effectués sur place. Ils peuvent porter sur les cinq dernières années.
 
-b.
+<sup>3</sup> L’OFT peut consulter les autorités fédérales et cantonales compétentes pour l’exécution de la législation sur le travail dans l’industrie, l’artisanat et le commerce ainsi que de l’ordonnance du 19 juin 1995 sur les chauffeurs[^9].
 
-de six représentants des entreprises assujetties à la LDT;
+###### Art. 63 Abrogation d’un autre acte
 
-c.
+L’ordonnance du 26 janvier 1972 relative à la loi sur la durée du travail[^10] est abrogée.
 
-de six représentants des travailleurs;
-
-d.
-
-de six membres suppléants des représentants des entreprises et de six
-membres suppléants des représentants des travailleurs.
-
-3 Elle peut édicter un règlement sur son organisation.
-
-Chapitre 7
-
-Dispositions finales
-
-Art. 62
-
-Surveillance et exécution
-
-1 L’exécution de la LDT et de la présente ordonnance ainsi que la surveillance des
-
-entreprises incombent à l’OFT.
-2 L’OFT peut vérifier en tout temps que la LDT et la présente ordonnance sont
-
-respectées. Les contrôles peuvent être effectués sur place. Ils peuvent porter sur les
-cinq dernières années.
-3 L’OFT
-
-peut consulter les autorités fédérales et cantonales compétentes pour
-l’exécution de la législation sur le travail dans l’industrie, l’artisanat et le commerce
-ainsi que de l’ordonnance du 19 juin 1995 sur les chauffeurs8.
-Art. 63
-
-Abrogation d’un autre acte
-
-L’ordonnance du 26 janvier 1972 relative à la loi sur la durée du travail9 est abrogée.
-Art. 64
-
-Entrée en vigueur
+###### Art. 64 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 9 décembre 2018.
 
-7
-8
-9
-
-RS 172.010
-RS 822.221
-[RO 1972 615, 1981 1122, 1983 1968 art. 106 al. 2, 1984 1045, 1987 738, 1993 2918,
-1996 2685 appendice 3 ch. 6, 2002 4228, 2004 4175, 2005 5039, 2006 4545, 2008 5093
-5403, 2009 5959 ch. I 9 6077, 2010 4797, 2013 1031, 2014 3261]
-
-21
-
-822.211
-
-22
-
-Protection des travailleurs
+[^1]: RS 822.21
+[^2]: RS 832.20
+[^3]: RS 822.11
+[^4]: RS 822.113
+[^5]: RS 822.111
+[^6]: Erratum du 12 mars 2019 (RO 2019 903).
+[^7]: RS 745.2
+[^8]: RS 172.010
+[^9]: RS 822.221
+[^10]: [RO 1972 615; 1981 1122; 1983 1968 art. 106 al. 2; 1984 1045; 1987 738; 1993 2918; 1996 2685 appendice 3 ch. 6, 2002 4228; 2004 4175; 2005 5039; 2006 4545; 2008 5093, 5403; 2009 5959 ch. I 9 6077; 2010 4797; 2013 1031; 2014 3261]
