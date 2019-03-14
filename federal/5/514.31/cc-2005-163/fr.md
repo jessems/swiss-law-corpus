@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-fr-pdf-a.pdf"
+version: "2019-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20190315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20190315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les véhicules automobiles de la Confédération
 et leurs conducteurs
 (OVCC)
-du 23 février 2005 (Etat le 1er janvier 2018)
+du 23 février 2005 (Etat le 15 mars 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -301,9 +301,9 @@ leurs employés.
 2 Ils informent les conducteurs de leurs obligations conformément à la présente
 
 ordonnance et édictent les directives concernant l’utilisation des véhicules.
-3 Dans des cas exceptionnels et motivés, les véhicules de l’administration peuvent
+3 Dans des cas exceptionnels et justifiés, les véhicules de l’administration peuvent
 
-être remis à des tiers pour autant qu’il y ait un contrat écrit et qu’il existe un lien
+être remis à des tiers pour autant qu’il y ait un accord écrit et qu’il existe un lien
 intrinsèque avec l’exécution des tâches de la Confédération.19
 4 L’attribution de véhicules de service personnels est régie par la législation sur le
 
@@ -317,14 +317,16 @@ Remise de véhicules militaires
 ainsi qu’à des tiers, dans la mesure où ces véhicules et leurs équipements satisfont
 aux prescriptions et aux exigences techniques en vigueur pour les véhicules civils.
 Ces conditions ne s’appliquent pas à la remise de véhicules à des unités administratives du Groupement Défense et d’armasuisse.20
+2 Si la remise à des services externes au Groupement Défense et à armasuisse dé-
 
+passe 30 jours, lesdits services doivent munir les véhicules militaires de plaques de
 19
 20
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1871).
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019
+(RO 2019 771).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1871).
 
@@ -332,12 +334,10 @@ Véhicules automobiles de la Confédération et leurs conducteurs. O
 
 514.31
 
-2 Si
-
-la remise à des services externes au Groupement Défense et à armasuisse
-dépasse 30 jours, lesdits services doivent munir les véhicules militaires de plaques
-de contrôle civiles.21
-
+contrôle civiles cantonales. Le chef de la Base logistique de l’armée peut autoriser la
+remise à des tiers de véhicules militaires munis de plaques de contrôle militaires
+pour une durée supérieure à 30 jours à condition qu’il y ait un accord écrit et qu’il
+existe un lien intrinsèque avec l’exécution des tâches de la Confédération.21
 3 La remise de véhicules de combat et de systèmes au contenu sensible ou classifié
 
 requiert l’autorisation préalable du chef de l’armée.
@@ -382,15 +382,14 @@ Contrôle des courses
 1 Le conducteur doit tenir à jour un carnet de contrôle des courses et y inscrire
 
 quotidiennement le kilométrage.
-
 21
 22
 23
 24
 25
 
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1871).
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2019, en vigueur depuis le 15 mars 2019
+(RO 2019 771).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1871).
 RS 0.741.621
