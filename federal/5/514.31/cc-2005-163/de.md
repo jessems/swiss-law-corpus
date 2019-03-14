@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-de-pdf-a.pdf"
+version: "2019-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20190315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20190315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 1. Januar 2018)
+vom 23. Februar 2005 (Stand am 15. März 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -275,8 +275,7 @@ dieser Verordnung aufmerksam und erlassen die Weisungen für die Verwendung der
 Fahrzeuge.
 3 In begründeten Ausnahmefällen können Verwaltungsfahrzeuge an Dritte abgege-
 
-ben werden, wenn ein schriftlicher Vertrag vorliegt und ein Sachzusammenhang mit
-der Aufgabenerfüllung des Bundes besteht.19
+ben werden, wenn eine schriftliche Vereinbarung vorliegt und ein Sachzusammenhang mit der Aufgabenerfüllung des Bundes besteht.19
 4 Die Zuteilung von persönlichen Dienstfahrzeugen richtet sich nach dem Bundes-
 
 personalrecht.
@@ -293,23 +292,25 @@ Voraussetzungen nicht.20
 2 Überschreitet die Abgabedauer an Stellen ausserhalb der Gruppe Verteidigung und
 
 der Armasuisse 30 Tage, so müssen diese Stellen die Militärfahrzeuge mit zivilen
-Kontrollschildern versehen.21
+kantonalen Kontrollschildern versehen. Der Chef oder die Chefin der Logistikbasis
+der Armee kann die Abgabe von Militärfahrzeugen mit Militärkontrollschildern an
+Dritte über die Frist von 30 Tagen hinaus bewilligen, wenn eine schriftliche Vereinbarung vorliegt und ein Sachzusammenhang mit der Aufgabenerfüllung der Armee
+besteht. 21
 3 Die Abgabe von Kampffahrzeugen und Systemen mit sensiblem oder klassifizier-
 
 tem Inhalt bedarf einer Bewilligung durch den Chef der Armee.
-
 19
 20
 21
 
 4
 
+Fassung gemäss Ziff. III der V vom 13. Febr. 2019, in Kraft seit 15. März 2019
+(AS 2019 771).
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1871).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1871).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1871).
+Fassung gemäss Ziff. III der V vom 13. Febr. 2019, in Kraft seit 15. März 2019
+(AS 2019 771).
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen. V
 
