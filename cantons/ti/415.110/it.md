@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.110"
 title: "Regolamento delle scuole professionali"
 lang: "it"
-version: "2019-02-15"
-source: "https://www.lexfind.ch/tolv/102222/it"
+version: "2019-03-15"
+source: "https://www.lexfind.ch/tolv/102227/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19834"
 format: "pdf"
 ---
@@ -46,29 +46,28 @@ Principio
 Art. 1
 professionali del 2 ottobre 1996 compete al Consiglio di Stato, che la esercita per mezzo del
 Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento).
-2Nell’ambito del Dipartimento, la sezione della formazione industriale, agraria, artigianale e
-artistica, la sezione della formazione commerciale e dei servizi e la sezione della formazione
-sanitaria e sociale (di seguito uffici di formazione) della Divisione della formazione professionale
-(di seguito Divisione) svolgono in particolare le seguenti funzioni:
+2Nell’ambito del Dipartimento, la sezione della formazione industriale, agraria, artigianale e artistica,
+la sezione della formazione commerciale e dei servizi e la sezione della formazione sanitaria e
+sociale (di seguito uffici di formazione) della Divisione della formazione professionale (di seguito
+Divisione) svolgono in particolare le seguenti funzioni:
 a) sovrintendono all’insegnamento nelle scuole e nei luoghi di formazione di loro competenza;
 b) curano i rapporti con gli uffici e i servizi della Segreteria di Stato per la formazione, la ricerca e
-l’innovazione (di seguito SEFRI), con le organizzazioni del mondo del lavoro e i datori di
-lavoro delle persone in formazione;
-c) vigilano sull’insegnamento, in particolare tramite le direzioni di istituto e gli esperti di materia,
-e sulla formazione in azienda attraverso gli ispettori di tirocinio;
+l’innovazione (di seguito SEFRI), con le organizzazioni del mondo del lavoro e i datori di lavoro
+delle persone in formazione;
+c) vigilano sull’insegnamento, in particolare tramite le direzioni di istituto e gli esperti di materia, e
+sulla formazione in azienda attraverso gli ispettori di tirocinio;
 d) studiano ed esaminano i problemi generali dell’insegnamento e della vita scolastica e
 promuovono iniziative e innovazioni;
-e) assicurano il coordinamento con gli altri ordini di scuola tramite le rispettive unità
-dipartimentali;
+e) assicurano il coordinamento con gli altri ordini di scuola tramite le rispettive unità dipartimentali;
 f) elaborano proposte per la formazione di base e continua dei docenti;
 g) formulano al Dipartimento il preavviso sulle proposte di nomina, incarico e trasferimento dei
 docenti di loro spettanza e su ogni richiesta concernente i loro rapporti d’impiego.1
-3Le competenze di cui ai cpv. 1 e 2 si applicano anche ai corsi di maturità professionale per
-quanto non definito dal regolamento della maturità professionale del 1° luglio 2015.
-4Le disposizioni sulle scuole specializzate superiori sono subordinate alle prescrizioni
-dell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca
-concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi
-postdiploma delle scuole specializzate superiori (SSS), dell’11 marzo 2005.
+3Le competenze di cui ai cpv. 1 e 2 si applicano anche ai corsi di maturità professionale per quanto
+non definito dal regolamento della maturità professionale del 1° luglio 2015.
+4Le disposizioni sulle scuole specializzate superiori sono subordinate alle prescrizioni dell’ordinanza
+del Dipartimento federale dell’economia, della formazione e della ricerca concernente le esigenze
+minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole
+specializzate superiori (SSS), dell’11 marzo 2005.
 Capitolo secondo
 Centri professionali e scuole
 
@@ -78,7 +77,6 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 1
 
 415.110
-
 Definizione e tipologia
 1Le scuole professionali del Cantone sono di regola riunite in centri professionali.
 Art. 2
@@ -86,8 +84,8 @@ Art. 2
 del 1. febbraio 1990; ad esso fanno riferimento le relative scuole affiliate.
 3I centri professionali del Cantone sono di tipo tecnico, agrario, artistico, commerciale e
 sociosanitario.
-4Le scuole professionali che non sono affiliate ai centri professionali costituiscono un singolo
-istituto scolastico; sono tali:
+4Le scuole professionali che non sono affiliate ai centri professionali costituiscono un singolo istituto
+scolastico; sono tali:
 a) l’Istituto della transizione e del sostegno (ITS);
 b) la Scuola specializzata superiore alberghiera e del turismo (SSSAT);
 c) la Scuola specializzata superiore di economia (SSSE);
@@ -110,9 +108,9 @@ e artistico
 1Il centro professionale agrario, denominato Centro professionale del verde (CPV), ha
 Art. 45
 sede a Coldrerio-Mezzana. Al CPV è affiliata la SPAI delle professioni della natura.
-2Il centro professionale artistico, denominato Centro scolastico per le industrie artistiche (CSIA),
-ha sede a Lugano. Al CSIA sono affiliate la SPAI artistica, la Scuola d’arte applicata (SAA), la
-Scuola cantonale d’arte (SCA) e la SSS di arte applicata (SSSAA).
+2Il centro professionale artistico, denominato Centro scolastico per le industrie artistiche (CSIA), ha
+sede a Lugano. Al CSIA sono affiliate la SPAI artistica, la Scuola d’arte applicata (SAA), la Scuola
+cantonale d’arte (SCA) e la SSS di arte applicata (SSSAA).
 Sedi e contenuti dei centri professionali commerciali
 1I centri professionali commerciali (CPC) hanno sede a Bellinzona, Chiasso, Locarno,
 Art. 5
@@ -121,9 +119,9 @@ Lugano e Tenero, quest’ultimo sotto la denominazione di Scuola professionale p
 2I CPC comprendono la Scuola professionale commerciale (SPC) e la Scuola media di commercio
 (SMC). La SPSE offre i medesimi percorsi formativi delle SMC.6
 Sedi e contenuti dei Centri professionali sociosanitari
-1I centri professionali sociosanitari (CPS) hanno sede a Bellinzona, Giubiasco,
+1I centri professionali sociosanitari (CPS) hanno sede a Bellinzona, Giubiasco, Locarno,
 Art. 6
-Locarno, Lugano e Mendrisio.
+Lugano e Mendrisio.
 2Ad essi sono affiliate le seguenti scuole:
 a) al CPS infermieristico di Bellinzona/Lugano, la Scuola specializzata superiore in cure
 infermieristiche (SSSCI);
@@ -132,22 +130,20 @@ b) al CPS di Giubiasco/Canobbio, la Scuola specializzata per le professioni sani
 c) al CPS medico-tecnico di Locarno, la Scuola medico-tecnica (SMT) e la SSS medico-tecnica
 (SSSMT);
 d) al CPS medico-tecnico di Lugano, la SMT e la SSSMT;
-
+e) al CPS di Mendrisio, la Scuola per operatori sociosanitari (SCOS) e la SSS per educatori
+dell’infanzia.7
 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 4 Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 5 Art. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 6 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+7 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 2
 3
 
 2
 
 415.110
-e)
-
-al CPS di Mendrisio, la Scuola per operatori sociosanitari (SCOS) e la SSS per educatori
-dell’infanzia.7
 
 Professioni insegnate e comprensori
 Art. 7
@@ -166,16 +162,16 @@ d) delle scuole specializzate superiori.
 Compiti
 1I collegi dei direttori trattano gli aspetti generali dell’insegnamento del loro settore di
 Art. 98
-competenza e coordinano le attività degli istituti d’intesa con le sezioni di formazione, la Divisione
-e il Dipartimento.
+competenza e coordinano le attività degli istituti d’intesa con le sezioni di formazione, la Divisione e
+il Dipartimento.
 2I collegi svolgono in particolare le seguenti funzioni:
 a) formulano alle sezioni di formazione proposte o preavvisi d’ordine pedagogico-didattico,
 organizzativo e amministrativo;
 b) preavvisano o decidono, secondo i casi, le modalità di applicazione delle disposizioni della
 SEFRI, del Consiglio di Stato e del Dipartimento;
 c) curano l’informazione reciproca sui problemi dei singoli istituti;
-d) coordinano l’apertura dei concorsi per l’assunzione dei docenti e le proposte di incarico,
-nomina e trasferimento dei docenti all’attenzione delle sezioni di formazione;
+d) coordinano l’apertura dei concorsi per l’assunzione dei docenti e le proposte di incarico, nomina
+e trasferimento dei docenti all’attenzione delle sezioni di formazione;
 e) esaminano le proposte concernenti la formazione di base e continua dei docenti;
 f) esaminano i problemi di coordinamento tra i vari ordini di scuola.
 Presidente e segretario
@@ -197,25 +193,22 @@ Capitolo quarto
 Esperti di materia
 
 Designazione
-1Per ogni disciplina fondamentale prevista dai percorsi formativi di maturità
+1Per ogni disciplina fondamentale prevista dai percorsi formativi di maturità professionale
 Art. 14
-professionale e dove necessario il Consiglio di Stato incarica uno o più esperti di materia a
-dipendenza dei problemi posti dall’insegnamento. Un esperto può assumere l’incarico per più
-istituti.
-Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+e dove necessario il Consiglio di Stato incarica uno o più esperti di materia a dipendenza dei
+problemi posti dall’insegnamento. Un esperto può assumere l’incarico per più istituti.
+2Gli esperti di materia sono di regola docenti di scuola universitaria professionale oppure operatori
+che svolgono la loro attività professionale in settori inerenti alla disciplina d’insegnamento.
+Funzioni e compiti
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-9 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 10 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-7
 8
+9
 
 3
 
 415.110
-2Gli esperti di materia sono di regola docenti di scuola universitaria professionale oppure operatori
-che svolgono la loro attività professionale in settori inerenti alla disciplina d’insegnamento.
-
-Funzioni e compiti
 Art. 15
 Gli esperti di materia, nell’ambito della disciplina di loro competenza, svolgono le
 seguenti funzioni:
@@ -232,11 +225,10 @@ Capitolo primo
 Diritti, doveri e frequenza delle scuole
 Diritti
 Art. 1711 1Nello spirito e nelle forme istituzionali e organizzative previste dalle leggi e dai
-regolamenti, le scuole professionali si preoccupano di fornire alla persona in formazione le
-adeguate conoscenze e competenze in campo culturale e professionale, l’acquisizione di un
-metodo di studio, la capacità di giudizio critico, la partecipazione attiva e l’indispensabile
-esperienza educativa nell’ambito delle sezioni, dei gruppi di lavoro e dell’intera comunità
-scolastica.
+regolamenti, le scuole professionali si preoccupano di fornire alla persona in formazione le adeguate
+conoscenze e competenze in campo culturale e professionale, l’acquisizione di un metodo di studio,
+la capacità di giudizio critico, la partecipazione attiva e l’indispensabile esperienza educativa
+nell’ambito delle sezioni, dei gruppi di lavoro e dell’intera comunità scolastica.
 2La persona in formazione ha il diritto al rispetto della propria personalità, di essere informata su
 tutto quanto concerne la sua situazione scolastica, di ottenere una valutazione equa e motivata del
 suo profitto, nonché di chiedere alla direzione di istituto di intervenire nel caso in cui le sia stato
@@ -266,33 +258,32 @@ esami di idoneità o di graduatoria.
 6La sezione della formazione di riferimento, mediante decisione motivata, può escludere
 dall’ammissione o iscrizione i candidati che risultano inidonei alla formazione, segnatamente:
 a) a seguito di una condanna penale per reati non compatibili con la stessa;
+b) a seguito dello scioglimento, nell’arco degli ultimi tre anni, di un contratto di tirocinio per gravi
+inadempienze inconciliabili con le finalità della formazione.14
+Obbligo di frequenza
 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 13 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+14 Cpv. modificato dal R 13.2.2019; in vigore dal 15.2.2019 - BU 2019, 51.
 11
 12
 
 4
 
 415.110
-b)
-
-a seguito dello scioglimento, nell’arco degli ultimi tre anni, di un contratto di tirocinio per gravi
-inadempienze inconciliabili con le finalità della formazione.14
-
-Obbligo di frequenza
-1La persona in formazione è tenuta a frequentare regolarmente le lezioni e le
+1La persona in formazione è tenuta a frequentare regolarmente le lezioni e le procedure
 Art. 20
-procedure di qualificazione previste dai vari cicli di studio delle scuole.
-2Nelle scuole professionali di base, in casi particolari, la direzione di istituto può concedere
-l’esonero dalla frequenza delle lezioni in determinate discipline, fermo restando l’obbligo di
-effettuare le verifiche decise dai docenti.
+di qualificazione previste dai vari cicli di studio delle scuole.
+2Nelle scuole professionali di base, in casi particolari, la direzione di istituto può concedere l’esonero
+dalla frequenza delle lezioni in determinate discipline, fermo restando l’obbligo di effettuare le
+verifiche decise dai docenti.
 3All’esonero parziale dalla procedura di qualificazione è applicabile per analogia l’art. 57 del
 regolamento sulla formazione professionale e continua del 1° luglio 2014.
+
 Assenze
-1Le assenze devono essere annunciate il più presto possibile e giustificate per iscritto
+1Le assenze devono essere annunciate il più presto possibile e giustificate per iscritto al
 Art. 21
-al rientro alla direzione di istituto. La direzione stabilisce un termine entro il quale la giustificazione
+rientro alla direzione di istituto. La direzione stabilisce un termine entro il quale la giustificazione
 deve essere consegnata; trascorso questo termine, la direzione può decidere di considerare le
 assenze arbitrarie con un abbassamento della nota di condotta.
 2Le assenze dovute a malattia vanno attestate con un certificato medico conformemente alle
@@ -305,10 +296,10 @@ assenze ripetute o prolungate. Quando lo ritiene necessario egli informa il Cons
 richiede l’intervento della direzione di istituto.
 2La frequenza irregolare delle lezioni può essere motivo di sanzione disciplinare.
 3In caso di frequenza insufficiente delle lezioni dispensate in una disciplina nel corso dell’anno
-scolastico, fatte salve disposizioni particolari riguardanti le SSS, la direzione di istituto può
-segnalare l’inadempienza alla Divisione che, a sua volta, può escludere la persona in formazione
-dalle procedure di qualificazione o, nel caso di classi intermedie, decidere la mancata promozione
-alla classe successiva.15
+scolastico, fatte salve disposizioni particolari riguardanti le SSS, la direzione di istituto può segnalare
+l’inadempienza alla Divisione che, a sua volta, può escludere la persona in formazione dalle
+procedure di qualificazione o, nel caso di classi intermedie, decidere la mancata promozione alla
+classe successiva.15
 Capitolo secondo
 Sanzioni disciplinari
 Procedura prima della sanzione
@@ -326,31 +317,30 @@ a) l’ammonimento;
 b) la sospensione dall’insegnamento fino a 10 giorni effettivi. Durante le giornate di sospensione
 la persona in formazione può essere tenuta a svolgere attività di carattere educativo secondo
 le disposizioni della direzione di istituto.
-2In casi particolarmente gravi, rispettivamente di indisciplina ripetuta dopo aver fatto ricorso a
-quanto stabilito dal cpv. 1, la Divisione sentito il parere del consiglio di classe e della direzione di
-istituto può adottare, secondo la gravità, una delle seguenti ulteriori sanzioni disciplinari:
+2In casi particolarmente gravi, rispettivamente di indisciplina ripetuta dopo aver fatto ricorso a quanto
+stabilito dal cpv. 1, la Divisione sentito il parere del consiglio di classe e della direzione di istituto
+può adottare, secondo la gravità, una delle seguenti ulteriori sanzioni disciplinari:
 a) l’esclusione dalle procedure di qualificazione;
 b) l’esclusione dalla scuola e/o la rescissione del contratto di tirocinio con la conseguente
 esclusione dalla scuola.
 3Le sanzioni disciplinari sono comunicate per iscritto alla persona in formazione, ai rappresentanti
 legali se essa è minorenne e, se del caso, al datore di lavoro. Esse sono annotate sul registro della
 scuola e sulla pagella.
-14
-15
-
-Cpv. modificato dal R 13.2.2019; in vigore dal 15.2.2019 - BU 2019, 51.
-Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
-5
-
-415.110
 4L’adozione di una sanzione disciplinare implica un abbassamento della nota di condotta, quando
 prevista.
 5La persona in formazione esclusa da una scuola non può essere iscritta in nessun altro istituto
 scolastico cantonale senza il consenso del Dipartimento.
+
+15
+
+Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
+5
+
+415.110
 6Ai casi di azioni illecite durante le procedure di qualificazione nelle scuole professionali di base è
+
 applicabile per analogia l’art. 61 del regolamento sulla formazione professionale e continua del 1°
 luglio 2014.
-
 TITOLO III
 Funzionamento dell’istituto scolastico
 Capitolo primo
@@ -361,28 +351,39 @@ Art. 25
 Dipartimento.
 2Esso è diviso di regola in due semestri di durata equivalente.
 3Il Dipartimento può autorizzare le scuole che prevedono dei periodi di formazione pratica esterna
-(stage) ad organizzare autonomamente il calendario scolastico (periodi di scuola, periodi di stage
-e periodi di vacanza).16
+(stage) ad organizzare autonomamente il calendario scolastico (periodi di scuola, periodi di stage e
+periodi di vacanza).16
 Durata dell’ora-lezione
 Art. 26
-La durata delle ore-lezione e la loro articolazione sono adattate alla specificità del
-singolo istituto o di gruppi di scuole affini e sono decise dalla Divisione.
+La durata delle ore-lezione e la loro articolazione sono adattate alla specificità del singolo
+istituto o di gruppi di scuole affini e sono decise dalla Divisione.
 Composizione delle sezioni
 1Le sezioni sono di regola formate da un massimo di 24 persone in formazione per
 Art. 27
 indirizzo di studio.
-2Le sezioni della formazione professionale di base biennali sono formate di regola da 12 persone
-in formazione al massimo.
+2Le sezioni della formazione professionale di base biennali sono formate di regola da 12 persone in
+formazione al massimo.
 3Alla SPSE le sezioni sono formate di regola da un massimo di 18 persone in formazione.
 4Nelle sezioni con 10 o meno persone in formazione, di regola l’insegnamento avviene nella forma
 delle multiclassi oppure destinando alla singola sezione un numero inferiore di ore d’insegnamento
 fino ad un massimo del 50%, completato dallo studio individuale.
+Attività di non insegnamento
+Art. 27a17 1La Divisione, sentiti i direttori di istituto, attribuisce annualmente le ore di non
+insegnamento destinate all’organizzazione degli insegnamenti e delle attività previsti dal presente
+regolamento e dai regolamenti degli studi di cui all’art. 34.
+2La somma di tali ore di non insegnamento non supera il 3.6% del totale delle ore di insegnamento.
+Docente di classe e docente mediatore
+Art. 27b18 Ogni istituto della formazione di base dispone del riconoscimento dei seguenti sgravi
+orari settimanali:
+a) fino a 1 ora-lezione per sezione a tempo pieno e 0.5 ore-lezione per sezione della formazione
+duale per la funzione di docente di classe;
+b) 1 ora-lezione ogni 60 persone in formazione per la funzione di docente mediatore.
 Orario settimanale e assegnazione delle lezioni
 1Nella distribuzione delle lezioni e delle discipline nell’arco della settimana in base ai
 Art. 28
 piani di studio, la direzione di istituto tiene conto prioritariamente delle esigenze didattiche.
-2Nell’assegnazione delle sezioni e dei gruppi di lavoro ai docenti, la direzione di istituto sente i
-gruppi disciplinari e garantisce nel limite del possibile la continuità didattica.
+2Nell’assegnazione delle sezioni e dei gruppi di lavoro ai docenti, la direzione di istituto sente i gruppi
+disciplinari e garantisce nel limite del possibile la continuità didattica.
 3L’orario settimanale delle lezioni è comunicato ai docenti e agli allievi.
 Uscite culturali o sportive
 1Con lo scopo di integrare la normale attività di insegnamento, possono essere
@@ -391,6 +392,15 @@ organizzate uscite culturali o sportive della durata massima complessiva di 5 gi
 classe e per anno scolastico.
 2Il programma delle uscite culturali o sportive viene presentato per approvazione dal docente
 responsabile alla direzione di istituto, corredato delle necessarie informazioni.
+Cpv. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+Art. introdotto dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
+18 Art. introdotto dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
+16
+17
+
+6
+
+415.110
 3La direzione di istituto autorizza le uscite culturali o sportive sulla base della loro attinenza con il
 piano di studio o della particolare rilevanza culturale e tenendo conto dei crediti disponibili per le
 indennità ai docenti accompagnatori.
@@ -402,24 +412,17 @@ d) limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
 e) numero dei docenti accompagnatori;
 f) presentazione di un rapporto consuntivo.
 
-16
-
-6
-
-Cpv. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-
-415.110
 Formazione pratica
-Art. 29a17 1Se la formazione prevede periodi di formazione pratica (stage pratici) presso aziende,
+Art. 29a19 1Se la formazione prevede periodi di formazione pratica (stage pratici) presso aziende,
 istituti o organizzazioni terze, essi sono assegnati dalla direzione di istituto alle persone in
 formazione e possono svolgersi nel Cantone, in Svizzera o all’estero.
 2I dettagli della collaborazione fra la scuola e l’ente presso il quale si svolge la formazione pratica
 sono definiti in una convenzione sottoscritta dalle parti.
 3Durante la formazione pratica l’orario settimanale delle persone in formazione non può essere
-superiore all’orario dei professionisti. L’ente presso il quale si svolge la formazione pratica
-provvede ad assicurare le persone in formazione per i rischi di responsabilità civile.
+superiore all’orario dei professionisti. L’ente presso il quale si svolge la formazione pratica provvede
+ad assicurare le persone in formazione per i rischi di responsabilità civile.
 Retribuzione nel settore sociosanitario
-Art. 29b18 1Le persone in formazione che frequentano scuole specializzate superiori del settore
+Art. 29b20 1Le persone in formazione che frequentano scuole specializzate superiori del settore
 sociosanitario percepiscono dalla scuola le indennità mensili definite dal Consiglio di Stato.
 2Il Cantone recupera dagli istituti di formazione pratica il salario riconosciuto alle persone in
 formazione durante i periodi di formazione pratica.
@@ -431,12 +434,11 @@ termina o abbandona la formazione pratica e la scuola.
 Capitolo secondo
 Attività didattica e valutazione
 Programmazione dell’insegnamento
-1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il
+1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il proprio
 Art. 30
-proprio piano alle persone in formazione all’inizio dell’anno scolastico.
-2In qualsiasi momento dell’anno scolastico il docente deve essere in grado di documentare lo
-stato raggiunto nello svolgimento del programma, nonché gli elementi di valutazione di cui
-dispone.
+piano alle persone in formazione all’inizio dell’anno scolastico.
+2In qualsiasi momento dell’anno scolastico il docente deve essere in grado di documentare lo stato
+raggiunto nello svolgimento del programma, nonché gli elementi di valutazione di cui dispone.
 Coordinamento dell’insegnamento
 1Allo scopo di coordinare l’attività didattica fra i docenti della stessa disciplina, vengono
 Art. 31
@@ -454,9 +456,19 @@ valutazione sia frutto della collaborazione di più persone, il docente deve ess
 accertare l’apporto individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
 valutato, per il quale si tiene anche conto dei progressi della persona in formazione.
+
+19
+20
+
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+7
+
+415.110
 4Ogni valutazione viene comunicata con chiarezza alla persona in formazione. In particolare essa
-deve essere espressa sotto forma di nota tra l’1 e il 6, dove la nota 6 rappresenta il meglio e la
-nota 4 la sufficienza; sono ammessi i quarti e i mezzi punti.19
+
+deve essere espressa sotto forma di nota tra l’1 e il 6, dove la nota 6 rappresenta il meglio e la nota
+4 la sufficienza; sono ammessi i quarti e i mezzi punti.21
 5La persona in formazione deve conoscere i motivi della valutazione e ricevere indicazioni utili per
 migliorare il proprio profitto.
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
@@ -464,29 +476,20 @@ tempo utile perché le persone in formazione possano tenerne conto prima delle s
 di verifica. Il testo dell’elaborato scritto resta in consegna alla persona in formazione.
 7Le prove scritte e le interrogazioni orali che comportano il riesame di interi capitoli della disciplina
 sono annunciate alle persone in formazione con sufficiente anticipo; vengono adeguatamente
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-19 Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
-17
-18
-
-7
-
-415.110
-programmate nell’arco del periodo di valutazione considerato, d’intesa con esse e con i colleghi
-del consiglio di classe, in modo che non si verifichi per quanto possibile la concomitanza di più
-prove nello stesso giorno e che l’impegno globale richiesto sia comunque compatibile con le
-esigenze di una preparazione adeguata.
+programmate nell’arco del periodo di valutazione considerato, d’intesa con esse e con i colleghi del
+consiglio di classe, in modo che non si verifichi per quanto possibile la concomitanza di più prove
+nello stesso giorno e che l’impegno globale richiesto sia comunque compatibile con le esigenze di
+una preparazione adeguata.
 Note e pagelle nelle scuole professionali di base
-Art. 3320 1Le note vengono assegnate alla fine di ogni semestre o periodo di formazione.
-2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso
-l’uso dei mezzi punti.
-3Se un docente non assegna una nota al termine di un semestre in una disciplina obbligatoria
-deve motivarlo per iscritto.
+Art. 3322 1Le note vengono assegnate alla fine di ogni semestre o periodo di formazione.
+2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso l’uso
+dei mezzi punti.
+3Se un docente non assegna una nota al termine di un semestre in una disciplina obbligatoria deve
+motivarlo per iscritto.
 4In caso di mancata assegnazione della nota dei semestri dispari, il docente deve accertare che la
-persona in formazione abbia recuperato la disciplina per poter assegnare la nota di fine anno.
-Nelle discipline obbligatorie trattate solo nei semestri dispari, la nota semestrale viene considerata
-quale nota di fine anno.
+persona in formazione abbia recuperato la disciplina per poter assegnare la nota di fine anno. Nelle
+discipline obbligatorie trattate solo nei semestri dispari, la nota semestrale viene considerata quale
+nota di fine anno.
 5Le note sono concordate quando l’insegnamento è impartito da più docenti o formatori in un
 contesto interdisciplinare o di formazione pratica integrata.
 6Le note relative al semestre o periodo di formazione, le assenze, le eventuali osservazioni e la
@@ -500,10 +503,10 @@ Studi professionali
 Capitolo primo
 Generalità
 Regolamenti degli studi
-1Le norme inerenti ai percorsi formativi di base e superiori non contemplate dal
+1Le norme inerenti ai percorsi formativi di base e superiori non contemplate dal presente
 Art. 34
-presente regolamento sono definite in appositi regolamenti degli studi elaborati per singole scuole
-o gruppi di scuole approvati dal Dipartimento.
+regolamento sono definite in appositi regolamenti degli studi elaborati per singole scuole o gruppi di
+scuole approvati dal Dipartimento.
 2Esse sono conformi ai piani quadro e di formazione nazionali emanati dalla SEFRI.
 3Gli istituti scolastici si dotano di regolamenti interni di conduzione in conformità alla legge della
 scuola del 1° febbraio 1990.
@@ -517,29 +520,28 @@ all’organizzazione, agli obiettivi e ai contenuti della formazione;
 b) organo di vigilanza sull’andamento generale dei corsi.
 3La composizione delle diverse commissioni è stabilita dai regolamenti degli studi, fatte salve le
 disposizioni previste da specifiche convenzioni.
-4Le commissioni comprendono tra i loro membri il capo della sezione della formazione di
-riferimento e persone rappresentative delle organizzazioni del mondo del lavoro; i direttori delle
-scuole partecipano alle riunioni senza diritto di voto.21
-5Le commissioni si riuniscono almeno una volta l’anno e quando ve ne sia bisogno; esse possono
-essere convocate dal presidente, da una maggioranza dei loro membri, dalla Divisione o dal
-Dipartimento.
-Proprietà dei lavori
-1I lavori svolti dalle persone in formazione durante il ciclo formativo e il materiale
-Art. 36
-didattico sviluppato dai docenti sono di proprietà dello Stato, riservate le norme sulla proprietà
-intellettuale.
 
-20
 21
+22
 
 8
 
+Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 
 415.110
-2Nelle scuole specializzate superiori le persone in formazione si impegnano a cedere all’istituto
+4Le commissioni comprendono tra i loro membri il capo della sezione della formazione di riferimento
+e persone rappresentative delle organizzazioni del mondo del lavoro; i direttori delle scuole
+partecipano alle riunioni senza diritto di voto.23
+5Le commissioni si riuniscono almeno una volta l’anno e quando ve ne sia bisogno; esse possono
+essere convocate dal presidente, da una maggioranza dei loro membri, dalla Divisione o dal
+Dipartimento.
 
+Proprietà dei lavori
+1I lavori svolti dalle persone in formazione durante il ciclo formativo e il materiale didattico
+Art. 36
+sviluppato dai docenti sono di proprietà dello Stato, riservate le norme sulla proprietà intellettuale.
+2Nelle scuole specializzate superiori le persone in formazione si impegnano a cedere all’istituto
 scolastico, a titolo esclusivo, i diritti d’autore e gli eventuali profitti derivanti da lavori semestrali o di
 diploma. Possono essere previste eccezioni nei casi in cui i lavori siano stati realizzati e finanziati
 dalle aziende o per evitare possibilità di spionaggio industriale.
@@ -552,18 +554,18 @@ applicabili.
 2Nelle scuole a tempo pieno la scuola stipula un contratto di tirocinio con la persona in formazione
 o il suo rappresentante legale; le direzioni di istituto, d’intesa con le sezioni della formazione di
 riferimento, sono responsabili della determinazione del periodo di prova previsto dal contratto di
-tirocinio, nel rispetto delle normative federali applicabili.22
+tirocinio, nel rispetto delle normative federali applicabili.24
 Ammissione delle persone in formazione
 1L’ammissione a un anno scolastico dei cicli formativi avviene nel rispetto delle norme
 Art. 38
 federali e cantonali applicabili.
 2Le condizioni di ammissione ai curricoli di maturità professionale sono definite dal regolamento
 della maturità professionale del 1° luglio 2015.
-3Per l’ammissione al primo anno delle scuole a tempo pieno è richiesta di regola la licenza di
-scuola media.
+3Per l’ammissione al primo anno delle scuole a tempo pieno è richiesta di regola la licenza di scuola
+media.
 4In caso di necessità la sezione della formazione di riferimento, sentito il collegio dei direttori, può
 limitare il numero massimo di persone in formazione in determinati curricoli e disporre eventuali
-esami di idoneità o di graduatoria.23
+esami di idoneità o di graduatoria.25
 5Possono inoltre essere pretesi una media qualificata e particolari requisiti di idoneità indicati nei
 regolamenti degli studi; in difetto della media qualificata le scuole possono prevedere esami
 integrativi e/o attitudinali anch’essi precisati nei regolamenti degli studi.
@@ -571,42 +573,41 @@ integrativi e/o attitudinali anch’essi precisati nei regolamenti degli studi.
 prima dell’inizio dell’anno scolastico.
 Ammissioni particolari e cambiamenti
 di percorso formativo
-1La Divisione, sulla base del preavviso della direzione di istituto, decide la riduzione
+1La Divisione, sulla base del preavviso della direzione di istituto, decide la riduzione della
 Art. 39
-della durata dei contratti di tirocinio, sentito la sezione di formazione di riferimento. A tale fine è
-analizzato il dossier del candidato e, se necessario, è prescritto il superamento di esami
-integrativi.24
-2La Divisione decide, sulla base del preavviso della direzione di istituto, anche sul passaggio da
-una scuola a tempo pieno a una con pratica professionale in azienda, dopo avere esaminato la
-specifica situazione scolastica o professionale della persona in formazione.
-3La direzione di istituto decide sull’ammissione dal secondo anno nelle scuole professionali a
-tempo pieno, compresi eventuali cambiamenti di percorso formativo.
+durata dei contratti di tirocinio, sentito la sezione di formazione di riferimento. A tale fine è analizzato
+il dossier del candidato e, se necessario, è prescritto il superamento di esami integrativi.26
+2La Divisione decide, sulla base del preavviso della direzione di istituto, anche sul passaggio da una
+scuola a tempo pieno a una con pratica professionale in azienda, dopo avere esaminato la specifica
+situazione scolastica o professionale della persona in formazione.
+3La direzione di istituto decide sull’ammissione dal secondo anno nelle scuole professionali a tempo
+pieno, compresi eventuali cambiamenti di percorso formativo.
 Promozione
 1La promozione alla fine del periodo di formazione è definita dalle norme federali e dai
 Art. 40
 piani di formazione specifici.
-2Nelle formazioni con pratica professionale in azienda, per casi segnalati dalla direzione di istituto,
-la decisione sulla continuazione o sul prolungamento del tirocinio compete alla sezione di
-formazione di riferimento. In tali casi, per la sua decisione, la sezione tiene conto del rapporto
-della direzione di istituto, del parere dell’azienda di formazione, nonché dell’opinione della persona
-in formazione o del suo rappresentante legale se questa è minorenne.25
-Limite alle ripetizioni
-
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-24 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 25 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-22
+26 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 23
+24
 
 9
 
 415.110
-Art. 4126 1La ripetizione dell’anno scolastico nelle scuole professionali di base a tempo pieno è
+2Nelle formazioni con pratica professionale in azienda, per casi segnalati dalla direzione di istituto,
+
+la decisione sulla continuazione o sul prolungamento del tirocinio compete alla sezione di
+formazione di riferimento. In tali casi, per la sua decisione, la sezione tiene conto del rapporto della
+direzione di istituto, del parere dell’azienda di formazione, nonché dell’opinione della persona in
+formazione o del suo rappresentante legale se questa è minorenne.27
+Limite alle ripetizioni
+Art. 4128 1La ripetizione dell’anno scolastico nelle scuole professionali di base a tempo pieno è
 consentita una sola volta su tutto il curricolo; l’anno scolastico abbandonato è considerato non
 superato.
-2Una seconda ripetizione può essere consentita in casi eccezionali dalla direzione di istituto,
-sentito il Consiglio di classe.
+2Una seconda ripetizione può essere consentita in casi eccezionali dalla direzione di istituto, sentito
+il Consiglio di classe.
 3Il limite alle ripetizioni vale per lo stesso tipo di percorso formativo; l’allievo promosso non può
 ripetere l’anno scolastico.
 4La decisione che impedisce una nuova iscrizione a seguito del superamento del limite alle
@@ -619,21 +620,21 @@ Procedure di qualificazione
 Art. 42
 base si svolgono nel rispetto delle vigenti disposizioni federali e cantonali.
 2Gli art. 54 e segg. del regolamento della formazione professionale e continua del 1° luglio 2014
-sono direttamente applicabili alle procedure di qualificazione al termine di una scuola
-professionale di base con pratica professionale in azienda.
+sono direttamente applicabili alle procedure di qualificazione al termine di una scuola professionale
+di base con pratica professionale in azienda.
 3Per le procedure di qualificazione al termine di una scuola professionale di base a tempo pieno e
 per quelle che si concludono con il rilascio di una maturità professionale o di una maturità
-specializzata, le norme richiamate al cpv. 2 sono applicabili per analogia, ritenuto che è la
-direzione di istituto a fungere da autorità d’esame.
-4Le procedure di qualificazione si svolgono, di regola, alla fine della formazione, nel periodo
-fissato dall’autorità d’esame, dove possibile in modo coordinato e uniforme; la Divisione può
-autorizzare, se opportuno e conforme ai piani cantonali di formazione, esami finali anticipati.
+specializzata, le norme richiamate al cpv. 2 sono applicabili per analogia, ritenuto che è la direzione
+di istituto a fungere da autorità d’esame.
+4Le procedure di qualificazione si svolgono, di regola, alla fine della formazione, nel periodo fissato
+dall’autorità d’esame, dove possibile in modo coordinato e uniforme; la Divisione può autorizzare,
+se opportuno e conforme ai piani cantonali di formazione, esami finali anticipati.
 Titoli rilasciati
 1Il Dipartimento rilascia gratuitamente i certificati di formazione pratica, gli attestati
 Art. 43
-federali di capacità, i certificati di maturità professionale, i diplomi di scuola specializzata e i
-diplomi di maturità specializzata. Su richiesta e dietro pagamento di una tassa di fr. 200.– possono
-essere rilasciati in forma calligrafica degli attestati cantonali che ne confermano il conseguimento.
+federali di capacità, i certificati di maturità professionale, i diplomi di scuola specializzata e i diplomi
+di maturità specializzata. Su richiesta e dietro pagamento di una tassa di fr. 200.– possono essere
+rilasciati in forma calligrafica degli attestati cantonali che ne confermano il conseguimento.
 2Nei percorsi che lo prevedono, l’istituto rilascia certificazioni supplementari che attestano la
 frequenza della formazione organizzata dalla scuola stessa.
 3Duplicati sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di una tassa di fr.
@@ -641,15 +642,25 @@ frequenza della formazione organizzata dalla scuola stessa.
 Capitolo terzo
 Scuole specializzate superiori
 Istituzione di cicli diformazione
-1Il Consiglio di Stato istituisce cicli di formazione di scuola specializzata superiore o
+1Il Consiglio di Stato istituisce cicli di formazione di scuola specializzata superiore o cicli
 Art. 44
-cicli di studio postdiploma sulla base dell’ordinanza del Dipartimento federale dell’economia, della
+di studio postdiploma sulla base dell’ordinanza del Dipartimento federale dell’economia, della
 formazione e della ricerca concernente le esigenze minime per il riconoscimento dei cicli di
 formazione e degli studi postdiploma delle scuole specializzate superiori dell’11 marzo 2005, su
 proposta della Divisione e tenendo conto delle esigenze del mondo del lavoro.
 2Il singolo ciclo di formazione può essere attivato se vi sono al minimo 10 candidati provvisti dei
 requisiti per l’ammissione, a meno che particolari esigenze del mercato del lavoro richiedano
 diversamente.
+
+27
+28
+
+10
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
+
+415.110
 Tassa d’iscrizione
 Art. 45
 L’importo delle tasse scolastiche è deciso mediante decreto esecutivo dal Consiglio di
@@ -659,14 +670,6 @@ Titoli rilasciati
 Art. 46
 formazione e di studio postdiploma sulla base dell’ordinanza del Dipartimento federale
 dell’economia, della formazione e della ricerca concernente le esigenze minime per il
-
-26
-
-10
-
-Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
-
-415.110
 riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori
 dell’11 marzo 2005 e relativi allegati, nonché di particolari disposizioni della SEFRI.
 2Duplicati sono rilasciati previa istanza scritta dietro pagamento di una tassa.
@@ -690,11 +693,11 @@ il regolamento della Scuola specializzata superiore alberghiera e sul turismo de
 Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato di modifica di altri regolamenti è
 Art. 48
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra in
-vigore il 1° agosto 2015.
-2Fino all’adozione da parte del Dipartimento dei regolamenti degli studi elaborati per singole
-scuole o gruppi di scuole, ma al massimo fino al 31 luglio 2016, è applicabile a titolo suppletivo il
-diritto previgente, sempre che non sia in contrasto con il presente regolamento.
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore
+il 1° agosto 2015.
+2Fino all’adozione da parte del Dipartimento dei regolamenti degli studi elaborati per singole scuole
+o gruppi di scuole, ma al massimo fino al 31 luglio 2016, è applicabile a titolo suppletivo il diritto
+previgente, sempre che non sia in contrasto con il presente regolamento.
 
 Pubblicato nel BU 2015, 384.
 
