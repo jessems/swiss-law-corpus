@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20180101-it-pdf-a.pdf"
+version: "2019-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20190315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20190315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i loro conducenti
 514.31
 
 (OVCC)
-del 23 febbraio 2005 (Stato 1° gennaio 2018)
+del 23 febbraio 2005 (Stato 15 marzo 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge federale del 21 marzo 19971 sull’organizzazione
@@ -296,7 +296,7 @@ ai propri impiegati.
 presente ordinanza ed emanano istruzioni per l’impiego dei loro veicoli.
 3 In casi eccezionali e per giustificati motivi, i veicoli dell’amministrazione possono
 
-essere affidati a terzi, a condizione che esista un contratto scritto e che intercorra un
+essere affidati a terzi, a condizione che esista un accordo scritto e che intercorra un
 nesso oggettivo con l’adempimento di compiti della Confederazione.19
 4 L’attribuzione di veicoli di servizio personali è retta dalla normativa applicabile al
 personale federale.
@@ -312,23 +312,24 @@ alla consegna alle unità amministrative dell’Aggruppamento Difesa e ad armasu
 2 Se i veicoli militari vengono consegnati a servizi esterni all’Aggruppamento Difesa
 
 e ad armasuisse per una durata superiore ai 30 giorni, tali servizi devono munirli di
-targhe civili.21
+targhe civili cantonali. Il capo della Base logistica dell’esercito può autorizzare la
+consegna a terzi di veicoli militari con targhe militari per una durata superiore ai
+30 giorni, a condizione che esista un accordo scritto e che intercorra un nesso oggettivo con l’adempimento di compiti dell’esercito.21
 3 La consegna di veicoli da combattimento e di sistemi a contenuto sensibile o
 
 classificato dev’essere autorizzata dal capo dell’esercito.
-
 19
 20
 21
 
 4
 
+Nuovo testo giusta il n. III dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019
+(RU 2019 771).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1871).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1871).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1871).
+Nuovo testo giusta il n. III dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019
+(RU 2019 771).
 
 Veicoli della Confederazione e loro conducenti. O
 
