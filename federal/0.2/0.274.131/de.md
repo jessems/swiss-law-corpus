@@ -4,12 +4,12 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang)"
 lang: "de"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140220-de-pdf-a.pdf"
+version: "2019-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20190318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20190318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.274.131
 
@@ -18,11 +18,11 @@ format: "pdf"
 aussergerichtlicher Schriftstücke im Ausland
 in Zivil- oder Handelssachen
 Abgeschlossen in Den Haag am 15. November 1965
-Von der Bundesversammlung genehmigt am 9. Juni 19942
+Von der Bundesversammlung genehmigt am 9. Juni 19941
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 20. Februar 2014)
+(Stand am 18. März 2019)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, durch geeignete Massnahmen sicherzustellen, dass gerichtliche und
@@ -31,6 +31,7 @@ rechtzeitig zur Kenntnis gelangen,
 in der Absicht, dafür die gegenseitige Rechtshilfe zu verbessern, indem das Verfahren vereinfacht und beschleunigt wird,
 haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und haben
 die folgenden Bestimmungen vereinbart:
+
 Art. 1
 Dieses Übereinkommen ist in Zivil- oder Handelssachen in allen Fällen anzuwenden, in denen ein gerichtliches oder aussergerichtliches Schriftstück zum Zweck der
 Zustellung ins Ausland zu übermitteln ist.
@@ -46,9 +47,6 @@ Jeder Staat richtet die zentrale Behörde nach Massgabe seines Rechts ein.
 
 AS 1994 2809, 1995 934; BBl 1993 III 1261
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 1
@@ -155,7 +153,8 @@ Artikeln vorgesehenen Übermittlungswege zuzulassen, insbesondere den unmittelba
 Art. 12
 Für Zustellungen gerichtlicher Schriftstücke aus einem Vertragsstaat darf die Zahlung oder Erstattung von Gebühren und Auslagen für die Tätigkeit des ersuchten
 Staates nicht verlangt werden.
-Die ersuchende Stelle hat jedoch die Auslagen zu zahlen oder zu erstatten, die dadurch entstehen,
+Die ersuchende Stelle hat jedoch die Auslagen zu zahlen oder zu erstatten, die
+dadurch entstehen,
 a)
 
 dass bei der Zustellung ein Justizbeamter oder eine nach dem Recht des Bestimmungsstaats zuständige Person mitwirkt,
@@ -327,7 +326,7 @@ jede Änderung der vorstehend erwähnten Behördenbezeichnungen, Widersprüche u
 
 Art. 22
 Dieses Übereinkommen tritt zwischen den Staaten, die es ratifiziert haben, an die
-Stelle der Artikel 1–7 der am 17. Juli 19053 und am 1. März 19544 in Den Haag
+Stelle der Artikel 1–7 der am 17. Juli 19052 und am 1. März 19543 in Den Haag
 unterzeichneten Übereinkünfte betreffend Zivilprozessrecht, soweit diese Staaten
 Vertragsparteien jener Übereinkünfte sind.
 Art. 23
@@ -336,9 +335,13 @@ Dieses Übereinkommen berührt weder die Anwendung des Artikels 23 der am
 Diese Artikel sind jedoch nur anwendbar, wenn die in diesen Übereinkünften vorgesehenen Übermittlungswege benutzt werden.
 Art. 24
 Zusatzvereinbarungen zu den Übereinkünften von 1905 und 1954, die Vertragsstaaten geschlossen haben, sind auch auf das vorliegende Übereinkommen anzuwenden, es sei denn, dass die beteiligten Staaten etwas anderes vereinbaren.
+Art. 25
+Unbeschadet der Artikel 22 und 24 berührt dieses Übereinkommen nicht die Übereinkommen, denen die Vertragsstaaten angehören oder angehören werden und die
+Bestimmungen über Rechtsgebiete enthalten, die durch dieses Übereinkommen
+geregelt sind.
 
+2
 3
-4
 
 [BS 12 277. AS 2009 7101]
 SR 0.274.12
@@ -349,10 +352,6 @@ SR 0.274.12
 
 Zivilprozess und Rechtshilfe
 
-Art. 25
-Unbeschadet der Artikel 22 und 24 berührt dieses Übereinkommen nicht die Übereinkommen, denen die Vertragsstaaten angehören oder angehören werden und die
-Bestimmungen über Rechtsgebiete enthalten, die durch dieses Übereinkommen
-geregelt sind.
 Art. 26
 Dieses Übereinkommen liegt für die auf der Zehnten Tagung der Haager Konferenz
 für Internationales Privatrecht vertretenen Staaten zur Unterzeichnung auf.
@@ -378,6 +377,9 @@ erstreckt, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung
 wird wirksam, sobald das Übereinkommen für den Staat in Kraft tritt, der sie abgegeben hat.
 Jede spätere Erstreckung dieser Art wird dem Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert.
 Das Übereinkommen tritt für Hoheitsgebiete, auf die es erstreckt wird, am sechzigsten Tag nach der in Absatz 2 erwähnten Notifikation in Kraft.
+Art. 30
+Dieses Übereinkommen gilt für die Dauer von fünf Jahren, vom Tag seines Inkrafttretens nach Artikel 27 Absatz 1 an gerechnet, und zwar auch für die Staaten, die es
+später ratifizieren oder ihm später beitreten.
 
 8
 
@@ -386,9 +388,6 @@ im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.131
 
-Art. 30
-Dieses Übereinkommen gilt für die Dauer von fünf Jahren, vom Tag seines Inkrafttretens nach Artikel 27 Absatz 1 an gerechnet, und zwar auch für die Staaten, die es
-später ratifizieren oder ihm später beitreten.
 Die Geltungsdauer des Übereinkommens verlängert sich, ausser im Fall der Kündigung, stillschweigend um jeweils fünf Jahre.
 Die Kündigung wird spätestens sechs Monate vor Ablauf der fünf Jahre dem Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert.
 Sie kann sich auf bestimmte Hoheitsgebiete beschränken, für die das Übereinkommen gilt.
@@ -447,11 +446,10 @@ Schriftstücks im Ausland
 Demande
 aux fins de signification ou de notification à l’étranger d’un acte
 judiciaire ou extrajudiciaire
-Übereinkommen über die Zustellung gerichtlicher und aussergerichtlicher
-Schriftstücke im Ausland in Zivil- oder Handelssachen,
+Übereinkommen über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen,
 unterzeichnet in Den Haag am 15. November 1965
-Convention relative à la signification et à la notification à l’étranger des actes
-judiciaires et extrajudiciaires en matière civile ou commerciale,
+Convention relative à la signification et à la notification à l’étranger des
+actes judiciaires et extrajudiciaires en matière civile ou commerciale,
 signée à La Haye, le 15 novembre 1965
 Bezeichnung und Adresse
 der ersuchenden Stelle
@@ -480,7 +478,7 @@ im Ausland in Zivil- oder Handelssachen. Übereink.
 
 a)
 
-in einer der gesetzlichen Formen (Art. 5 Abs. 1 Bst. a)5.
+in einer der gesetzlichen Formen (Art. 5 Abs. 1 Bst. a)4.
 selon les formes légales (art. 5, alinéa premier, let. a5.
 
 b)
@@ -508,7 +506,7 @@ Fait à
 Unterschrift und/oder Stempel
 Signature et/ou cachet
 
-5
+4
 
 Unzutreffendes streichen
 Rayer les mentions inutiles
@@ -521,6 +519,7 @@ Zivilprozess und Rechtshilfe
 
 Rückseite des Ersuchens
 Verso de la demande
+
 Zustellungszeugnis
 Attestation
 Die unterzeichnete Behörde beehrt sich, nach Artikel 6 des Übereinkommens zu
@@ -528,50 +527,43 @@ bescheinigen,
 L’autorité soussignée a l’honneur d’attester conformément à l’art. 6 de ladite Convention,
 1.
 
-dass das Ersuchen erledigt worden ist6
+dass das Ersuchen erledigt worden ist5
 que la demande a été exécutée6
-–
-–
-
-am (Datum)
-le (date)
-
-–
-–
-
-in (Ort, Strasse, Nummer)
-à (localité, rue, numéro)
-
-–
-–
-
-in einer der folgenden Formen nach Artikel 5:
-dans une des formes suivantes prévues à l’art. 5:
+– am (Datum)
+– le (date)
+– in (Ort, Strasse, Nummer)
+– à (localité, rue, numéro)
+– in einer der folgenden Formen nach Artikel 5:
+– dans une des formes suivantes prévues à l’art. 5:
 a) in einer der gesetzlichen Formen (Art. 5 Abs. 1 Bst. a)6.
 selon les formes légales (art. 5, alinéa premier, let. a)6.
 b) in der folgenden besonderen Form6:
 selon la forme particulière suivante6:
 c) durch einfache Übergabe6.
 par remise simple6.
-
 Die in dem Ersuchen erwähnten Schriftstücke sind übergeben worden an:
 Les documents mentionnés dans la demande ont été remis à:
+– (Name und Stellung der Person)
+(identité et qualité de la personne)
+– Verwandtschafts-, Arbeits- oder sonstiges Verhältnis zum Zustellungsempfänger:
+liens de parenté, de subordination ou autres, avec le destinataire de l’acte:
 
+2.
+
+dass das Ersuchen aus folgenden Gründen nicht erledigt werden konnte6:
+que la demande n’a pas été exécutée, en raison des faits suivants7:
+
+Nach Artikel 12 Absatz 2 des Übereinkommens wird die ersuchende Stelle gebeten,
+die Auslagen, die in der beiliegenden Aufstellung im einzelnen angegeben sind, zu
+zahlen oder zu erstatten7
+
+5
 6
 
 12
 
-–
-
-(Name und Stellung der Person)
-(identité et qualité de la personne)
-
-–
-
-Verwandtschafts-, Arbeits- oder sonstiges Verhältnis zum Zustellungsempfänger:
-liens de parenté, de subordination ou autres, avec le destinataire de
-l’acte:
-
+Unzutreffendes streichen
+Rayer les mentions inutiles
 Unzutreffendes streichen
 Rayer les mentions inutiles
 
@@ -580,14 +572,6 @@ Rayer les mentions inutiles
 Zustellung gerichtlicher und aussergerichtlicher Schriftstücke
 im Ausland in Zivil- oder Handelssachen. Übereink.
 
-2.
-
-dass das Ersuchen aus folgenden Gründen nicht erledigt werden konnte7:
-que la demande n’a pas été exécutée, en raison des faits suivants7:
-
-Nach Artikel 12 Absatz 2 des Übereinkommens wird die ersuchende Stelle gebeten,
-die Auslagen, die in der beiliegenden Aufstellung im einzelnen angegeben sind, zu
-zahlen oder zu erstatten7
 Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer
 ou de rembourser les frais dont de détail figure au mémoire ci-joint7.
 Beilagen
@@ -605,11 +589,6 @@ Fait à
 Unterschrift und/oder Stempel
 Signature et/ou cachet
 
-7
-
-Unzutreffendes streichen
-Rayer les mentions inutiles
-
 13
 
 0.274.131
@@ -618,20 +597,23 @@ Zivilprozess und Rechtshilfe
 
 Angaben über den wesentlichen Inhalt des zuzustellenden Schriftstücks
 Eléments essentiels de l’acte
-Übereinkommen über die Zustellung gerichtlicher und aussergerichtlicher
-Schriftstücke im Ausland in Zivil- oder Handelssachen, unterzeichnet
+Übereinkommen über die Zustellung gerichtlicher und
+aussergerichtlicher Schriftstücke im Ausland in Zivil- oder
+Handelssachen, unterzeichnet
 in Den Haag am 15. November 1965
 (Art. 5 Abs. 4)
-Convention relative à la signification et à la notification à l’étranger des actes
-judiciaires et extrajudiciaires en matière civile ou commerciale,
+
+Convention relative à la signification et à la notification à l’étranger des
+actes judiciaires et extrajudiciaires en matière civile ou commerciale,
 signée à La Haye, le 15 novembre 1965
 (art. 5, al. 4)
+
 Bezeichnung und Adresse der ersuchenden Stelle:
 Nom et adresse de l’autorité requérante:
-Bezeichnung der Parteien8:
+Bezeichnung der Parteien7:
 Identité des parties8:
 
-Gerichtliches Schriftstück9
+Gerichtliches Schriftstück8
 Acte judiciaire9
 Art und Gegenstand des Schriftstücks:
 Nature et objet de l’acte:
@@ -641,9 +623,10 @@ Nature et objet de l’instance, le cas échéant, le montant du litige:
 Termin und Ort für die Einlassung auf das Verfahren9:
 Date et lieu de la comparution9:
 
-8
+Gericht, das die Entscheidung erlassen hat9:
+7
 
-9
+8
 
 14
 
@@ -658,7 +641,6 @@ im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.131
 
-Gericht, das die Entscheidung erlassen hat10:
 Juridiction qui a rendu la décision10:
 Datum der Entscheidung10:
 Date de la décision10:
@@ -672,7 +654,7 @@ Nature et objet de l’acte:
 Im Schriftstück vermerkte Fristen10:
 Indication des délais figurant dans l’acte10:
 
-10
+9
 
 Unzutreffendes streichen
 Rayer les mentions inutiles
@@ -683,17 +665,15 @@ Rayer les mentions inutiles
 
 Zivilprozess und Rechtshilfe
 
-Geltungsbereich am 20. Februar 201411
+Geltungsbereich am 18. März 201910
 Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
 
 Ägypten*
 12. Dezember
 Albanien*
 1. November
+Andorra*
+26. April
 Antigua und Barbuda*
 17. Mai
 Argentinien*
@@ -739,6 +719,8 @@ Hongkong* a
 16. Juni
 Macau* b
 10. Dezember
+Costa Rica
+16. März
 Dänemark*
 2. August
 Deutschland*
@@ -761,17 +743,19 @@ Israel*
 14. August
 Italien*
 25. November
-Japan*
-28. Mai
-
-11
+10
 
 16
 
 Inkrafttreten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 1968
 2006 B
+2017 B
 1985 N
 2001 B
 2012 B
@@ -780,6 +764,7 @@ Inkrafttreten
 
 10. Februar
 1. Juli
+1. Dezember
 1. November
 1. Dezember
 1. Februar
@@ -788,6 +773,7 @@ Inkrafttreten
 
 1969
 2007
+2017
 1981
 2001
 2013
@@ -822,6 +808,7 @@ Inkrafttreten
 1991 B
 1997
 1999
+2016 B
 1969
 1979
 1996 B
@@ -833,7 +820,6 @@ Inkrafttreten
 2008 B
 1972
 1981
-1970
 
 1. November
 1. November
@@ -849,6 +835,7 @@ Inkrafttreten
 1. Juli
 20. Dezember
 1. Oktober
+1. Oktober
 26. Juni
 1. Oktober
 10. November
@@ -859,7 +846,6 @@ Inkrafttreten
 1. Juli
 13. Oktober
 24. Januar
-27. Juli
 
 2010
 2010
@@ -874,6 +860,7 @@ Inkrafttreten
 1992
 1997
 1999
+2016
 1969
 1979
 1996
@@ -885,11 +872,10 @@ Inkrafttreten
 2009
 1972
 1982
-1970
 
-AS 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397 und 581.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397 581, 2019 1137.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.274.131
 
@@ -902,9 +888,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Japan*
 Kanada*
+Kasachstan*
 Kolumbien*
 Korea (Süd-)*
 Kroatien*
@@ -915,13 +901,13 @@ Luxemburg*
 Malawi*
 Malta* c
 Marokko*
-Mazedonien*
 Mexiko*
 Monaco*
 Moldau*
 Montenegro*
 Niederlande*
 Aruba*
+Nordmazedonien*
 Norwegen*
 Pakistan*
 Polen*
@@ -939,15 +925,15 @@ Spanien**
 Sri Lanka*
 St. Vincent und die Grenadinen*
 Tschechische Republik*
+Tunesien*
 Türkei*
 Ukraine*
 Ungarn*
 Venezuela*
-Vereinigte Staaten*
-Commonwealth der
-Nördlichen Marianen
 
+28. Mai
 10. April
+15. Oktober
 10. April
 13. Januar
 28. Februar
@@ -958,13 +944,13 @@ Nördlichen Marianen
 25. November
 24. Februar
 24. März
-23. Dezember
 30. Mai
 1. März
 4. Juli
 16. Januar
 3. November
 28. Mai
+23. Dezember
 2. August
 6. Juli
 13. Februar
@@ -982,13 +968,17 @@ Nördlichen Marianen
 30. August
 6. Januar
 28. Januar
+10. Juli
 28. Februar
 1. Februar
 13. Juli
 29. Oktober
-24. August
 
+Inkrafttreten
+
+1970
 1989 B
+2015 B
 2013 B
 2000 B
 2006 B
@@ -999,13 +989,13 @@ Nördlichen Marianen
 1972 B
 2011 B
 2011 B
-2008 B
 2000 B
 2007 B
 2012 B
 2012 B
 1975
 1986
+2008 B
 1969
 1989 B
 1996 B
@@ -1023,13 +1013,15 @@ Nördlichen Marianen
 2000 B
 2005 N
 1993 N
+2017 B
 1972
 2001 B
 2004 B
 1993 B
-1967
 
+27. Juli
 1. Mai
+1. Juni
 1. November
 1. August
 1. November
@@ -1038,25 +1030,15 @@ Nördlichen Marianen
 1. Juni
 7. September
 1. Dezember
-
-1989
-2013
-2000
-2006
-2002
-1995
-2001
-1975
-1972
-
+1. Oktober
 1. November
-1. September
 1. Juni
 1. November
 1. Februar
 1. September
 2. Januar
 27. Juli
+1. September
 1. Oktober
 1. August
 1. September
@@ -1074,20 +1056,32 @@ Nördlichen Marianen
 1. Juni
 27. Oktober
 1. Januar
+1. Februar
 28. April
 1. Dezember
 1. April
 1. Juli
-10. Februar
 
+1970
+1989
+2016
+2013
+2000
+2006
+2002
+1995
+2001
+1975
+1972
 2011
-2009
+2011
 2000
 2007
 2013
 2012
 1976
 1986
+2009
 1969
 1989
 1996
@@ -1105,18 +1099,10 @@ Nördlichen Marianen
 2001
 1979
 1993
+2018
 1972
 2001
 2005
-1994
-1969
-
-31. März
-
-1994
-
-30. Mai
-
 1994
 
 17
@@ -1125,12 +1111,17 @@ Nördlichen Marianen
 
 Zivilprozess und Rechtshilfe
 
+Inkrafttreten
+
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigte Staaten*
+Commonwealth der
+Nördlichen Marianen
 Vereinigtes Königreich*
 Anguilla
 Bermudas
@@ -1149,8 +1140,18 @@ Pitcairn)
 St. Helena
 St. Vincent
 Turks- und Caicosinseln
+Vietnam*
 Zypern*
 
+24. August
+
+1967
+
+10. Februar
+
+1969
+
+31. März
 17. November
 30. Juli
 20. Mai
@@ -1164,6 +1165,7 @@ Zypern*
 20. Mai
 20. Mai
 
+1994
 1967
 1982
 1970
@@ -1177,6 +1179,7 @@ Zypern*
 1970
 1970
 
+30. Mai
 10. Februar
 28. September
 19. Juli
@@ -1190,6 +1193,7 @@ Zypern*
 19. Juli
 19. Juli
 
+1994
 1969
 1982
 1970
@@ -1207,59 +1211,52 @@ Zypern*
 20. Mai
 20. Mai
 20. Mai
+16. März
 15. Mai
 
 1970
 1970
 1970
 1970
+2016 B
 1983 B
 
 19. Juli
 19. Juli
 19. Juli
 19. Juli
+1. Oktober
 1. Juni
 
 1970
 1970
 1970
 1970
+2016
 1983
 
-*
-**
-
-a
-
-b
-
-c
+* Vorbehalte und Erklärungen
+** Einwendungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Haager Konferenz: http://www.hcch.net/index_de.php eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
+des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong
+Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesisch-britischen Erklärung vom 19. Dezember 1984 bleiben diejenigen Abkommen,
+welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren,
+auch in der SAR anwendbar.
+b Vom 11. Februar 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20.
+Dezember 1999 auch in der SAR Macau anwendbar.
+c Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
+Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege,
+welcher Malta ermächtige, dem Übereinkommen beizutreten. Am 10. März 2016 dieser Beschluss gefasst ist, Malta hat dem Depositar das Datum mitteilt, ab 18. Juli 2018 das erwähnte Übereinkommen für Malta anwendbar ist.
 
 18
-
-Inkrafttreten
-
-Vorbehalte und Erklärungen
-Einwendungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://www.hcch.net/index_de.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
-des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet
-Hong Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesisch-britischen Erklärung vom 19. Dezember 1984 bleiben
-diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in
-Hong Kong anwendbar waren, auch in der SAR anwendbar.
-Vom 11. Februar 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
-20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
-Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege,
-welcher Malta ermächtige, dem Übereinkommen beizutreten. Sobald dieser Beschluss
-gefasst sei, werde Malta dem Depositar das Datum mitteilen, ab welchem das erwähnte
-Übereinkommen für Malta anwendbar wird.
 
 Zustellung gerichtlicher und aussergerichtlicher Schriftstücke
 im Ausland in Zivil- oder Handelssachen. Übereink.
@@ -1267,7 +1264,7 @@ im Ausland in Zivil- oder Handelssachen. Übereink.
 0.274.131
 
 Vorbehalte und Erklärungen
-Schweiz12
+Schweiz11
 1. Zu Artikel 1
 Bezugnehmend auf Artikel 1 erachtet die Schweiz das Übereinkommen unter den
 Vertragsstaaten als ausschliesslich anwendbar. Sie betrachtet insbesondere die
@@ -1294,7 +1291,7 @@ Gemäss Artikel 21 Absatz 1 Buchstabe c bezeichnet die Schweiz als Behörden, di
 Schriftstücke entgegennehmen, welche nach Artikel 9 des Übereinkommens auf
 konsularischem Weg übermittelt werden, die kantonalen Zentralbehörden.
 
-12
+11
 
 Art. 1 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
 
@@ -1304,7 +1301,7 @@ Art. 1 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 Zivilprozess und Rechtshilfe
 
-Liste der schweizerischen Behörden13
+Liste der schweizerischen Behörden12
 a) kantonale Zentralbehörden
 Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im Internet an folgender Adresse abrufbar:
 http://www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
@@ -1312,9 +1309,9 @@ b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern
 
-13
+12
 
 20
 
 Die Liste wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom
-17. Nov. 2004 (SR 170.512.1) angepasst.
+17. Nov. 2004 (AS 2004 4937) angepasst.
