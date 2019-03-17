@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe)"
 lang: "fr"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140220-fr-pdf-a.pdf"
+version: "2019-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20190318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20190318-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Texte original
 
 Convention
 relative à la signification et la notification à l’étranger
-des actes judiciaires et extrajudiciaires
-en matière civile ou commerciale
+des actes judiciaires et extrajudiciaires en matière civile
+ou commerciale
 Conclue à La Haye le 15 novembre 1965
 Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 20 février 2014)
+(Etat le 18 mars 2019)
 
 Les Etats signataires de la présente Convention,
 désirant créer les moyens appropriés pour que les actes judiciaires et extrajudiciaires
@@ -30,8 +30,9 @@ qui doivent être signifiés ou notifiés à l’étranger soient connus de leur
 en temps utile,
 soucieux d’améliorer à cette fin l’entraide judiciaire mutuelle en simplifiant et en
 accélérant la procédure,
-ont résolu de conclure une Convention à ces effets et sont convenus des dispositions
-suivantes:
+ont résolu de conclure une Convention à ces effets et
+sont convenus des dispositions suivantes:
+
 Art. 1
 La présente Convention est applicable, en matière civile ou commerciale, dans tous
 les cas où un acte judiciaire ou extrajudiciaire doit être transmis à l’étranger pour y
@@ -96,7 +97,8 @@ L’attestation est directement adressée au requérant.
 
 2
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
@@ -136,15 +138,16 @@ procéder à des significations ou notifications d’actes judiciaires directeme
 par les soins des officiers ministériels, fonctionnaires ou autres personnes
 compétents de l’Etat de destination.
 
+Art. 11
+La présente Convention ne s’oppose pas à ce que des Etats contractants s’entendent
+pour admettre, aux fins de signification ou de notification des actes judiciaires,
+
 3
 
 0.274.131
 
 Procédure civile et entraide judiciaire
 
-Art. 11
-La présente Convention ne s’oppose pas à ce que des Etats contractants s’entendent
-pour admettre, aux fins de signification ou de notification des actes judiciaires,
 d’autres voies de transmission que celles prévues par les articles qui précédent et
 notamment la communication directe entre leurs autorités respectives.
 Art. 12
@@ -174,18 +177,12 @@ l’étranger aux fins de signification ou de notification, selon les dispositio
 présente Convention, et que le défendeur ne comparaît pas, le juge est tenu de surseoir à statuer aussi longtemps qu’il n’est pas établi:
 a)
 
-4
-
 ou bien que l’acte a été signifié ou notifié selon les formes prescrites par la
 législation de l’Etat requis pour la signification ou la notification des actes
 dressés dans ce pays et qui sont destinés aux personnes se trouvant sur son
 territoire,
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
-
 b)
-
-0.274.131
 
 ou bien que l’acte a été effectivement remis au défendeur ou à sa demeure
 selon un autre procédé prévu par la présente Convention,
@@ -193,6 +190,13 @@ selon un autre procédé prévu par la présente Convention,
 et que, dans chacune de ces éventualités, soit la signification ou la notification, soit
 la remise a eu lieu en temps utile pour que le défendeur ait pu se défendre.
 Chaque Etat contractant a la faculté de déclarer que ses juges, nonobstant les dispositions de l’alinéa premier, peuvent statuer si les conditions suivantes sont réunies,
+4
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
+
+0.274.131
+
 bien qu’aucune attestation constatant soit la signification ou la notification, soit la
 remise n’ait été reçue:
 a)
@@ -233,17 +237,17 @@ elle est formée après l’expiration d’un délai qu’il précisera dans sa 
 pourvu que ce délai ne soit pas inférieur à un an à compter du prononcé de la décision.
 Le présent article ne s’applique pas aux décisions concernant l’état des personnes.
 
-5
-
-0.274.131
-
-Procédure civile et entraide judiciaire
-
 Chapitre II Actes extrajudiciaires
 Art. 17
 Les actes extrajudiciaires émanant des autorités et officiers ministériels d’un Etat
 contractant peuvent être transmis aux fins de signification ou de notification dans un
 autre Etat contractant selon les modes et aux conditions prévus par la présente Convention.
+
+5
+
+0.274.131
+
+Procédure civile et entraide judiciaire
 
 Chapitre III Dispositions générales
 Art. 18
@@ -261,7 +265,8 @@ La présente Convention ne s’oppose pas à ce que des Etats contractants s’e
 pour déroger:
 a)
 
-à l’art. 3, al. 2, en ce qui concerne l’exigence du double exemplaire des pièces transmises;
+à l’art. 3, al. 2, en ce qui concerne l’exigence du double exemplaire des
+pièces transmises;
 
 b)
 
@@ -278,9 +283,6 @@ d)
 Art. 21
 Chaque Etat contractant notifiera au Ministère des Affaires Etrangères des Pays-Bas
 soit au moment du dépôt de son instrument de ratification ou d’adhésion, soit ultérieurement:
-
-6
-
 a)
 
 la désignation des autorités prévues aux art. 2 et 18,
@@ -290,16 +292,15 @@ b)
 la désignation de l’autorité compétente pour établir l’attestation prévue à
 l’art. 6,
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
-
 c)
-
-0.274.131
 
 la désignation de l’autorité compétente pour recevoir les actes transmis par la
 voie consulaire selon l’art. 9.
 
 Il notifiera, le cas échéant, dans les mêmes conditions:
+
+6
+
 a)
 
 son opposition à l’usage des voies de transmission prévues aux art. 8 et 10,
@@ -312,6 +313,11 @@ c)
 
 toute modification des désignations, opposition et déclarations mentionnées
 ci-dessus.
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
+
+0.274.131
 
 Art. 22
 La présente Convention remplacera dans les rapports entre les Etats qui l’auront
@@ -334,6 +340,10 @@ La présente Convention est ouverte à la signature des Etats représentés à l
 session de la Conférence de La Haye de droit international privé.
 Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
 des Affaires Etrangères des Pays-Bas.
+Art. 27
+La présente Convention entrera en vigueur le soixantième jour après le dépôt du
+troisième instrument de ratification prévu par l’art. 26, al. 2.
+La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 
 2
 3
@@ -347,10 +357,6 @@ RS 0.274.12
 
 Procédure civile et entraide judiciaire
 
-Art. 27
-La présente Convention entrera en vigueur le soixantième jour après le dépôt du
-troisième instrument de ratification prévu par l’art. 26, al. 2.
-La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 Art. 28
 Tout Etat non représenté à la Dixième session de la Conférence de La Haye de droit
 international privé pourra adhérer à la présente Convention après son entrée en
@@ -379,17 +385,13 @@ La dénonciation sera, au moins six mois avant l’expiration du délai de cinq 
 notifiée au Ministère des Affaires Etrangères des Pays-Bas.
 Elle pourra se limiter à certains des territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
-
-8
-
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
-
-0.274.131
-
 Art. 31
 Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
 l’art. 26, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
 l’art. 28:
+
+8
+
 a)
 
 les signatures et ratifications visées à l’art. 26;
@@ -398,6 +400,11 @@ b)
 
 la date à laquelle la présente Convention entrera en vigueur conformément
 aux dispositions de l’art. 27, al. 1;
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
+
+0.274.131
 
 c)
 
@@ -434,8 +441,7 @@ Demande
 aux fins de signification ou de notification à l’étranger
 d’un acte judiciaire ou extrajudiciaire
 Convention relative à la signification et à la notification à l’étranger des actes
-judiciaires et extrajudiciaires en matière civile ou commerciale,
-signée à La Haye, le 15 novembre 1965
+judiciaires et extrajudiciaires en matière civile ou commerciale, signée à La Haye, le 15 novembre 1965
 Identité et adresse du requérant
 
 Adresse de l’autorité destinataire
@@ -467,9 +473,10 @@ Signature et/ou cachet
 
 Rayer les mentions inutiles.
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
-
 0.274.131
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
 
 Verso de la demande
 Attestation
@@ -477,33 +484,18 @@ L’autorité soussignée a l’honneur d’attester conformément à l’art. 6
 1.
 
 que la demande a été exécutée5
-–
-
-le (date)
-
-–
-
-à (localité, rue, numéro)
-
-–
-
-dans une des formes suivantes prévues à l’art. 5:
+– le (date)
+– à (localité, rue, numéro)
+– dans une des formes suivantes prévues à l’art. 5:
 a) selon les formes légales (art. 5, al. 1, let. a)7.
 b) selon la forme particulière suivante7:
 c) par remise simple7.
-
 Les documents mentionnés dans la demande ont été remis à:
+– (identité et qualité de la personne)
+– liens de parenté, de subordination ou autres, avec le destinataire de
+l’acte:
 
 2.
-
-–
-
-(identité et qualité de la personne)
-
-–
-
-liens de parenté, de subordination ou autres, avec le destinataire de
-l’acte:
 
 que la demande n’a pas été exécutée, en raison des faits suivants7:
 
@@ -553,21 +545,20 @@ Indication des délais figurant dans l’acte9:
 S’il y a lieu, identité et adresse de la personne intéressée à la transmission de l’acte.
 Rayer les mentions inutiles.
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
-Champ d’application le 20 février 20148
+Champ d’application le 18 mars 20198
 Etats parties
-
-Ratification
-Adhésion (A)
-Succession (S)
 
 Albanie*
 1er novembre
 Allemagne*
 27 avril
+Andorre*
+26 avril
 Antigua-et-Barbuda*
 17 mai
 Argentine*
@@ -623,6 +614,8 @@ Colombie*
 10 avril
 Corée (Sud)*
 13 janvier
+Costa Rica
+16 mars
 Croatie*
 28 février
 Danemark*
@@ -633,17 +626,17 @@ Espagne* **
 4 juin
 Estonie*
 2 février
-Etats-Unis*
-24 août
-Commonwealth des Iles
-Mariannes du Nord
-31 mars
 8
 
 Entrée en vigueur
 
+Ratification
+Adhésion (A)
+Succession (S)
+
 2006 A
 1979
+2017 A
 1985 S
 2001 A
 2012 A
@@ -655,6 +648,7 @@ Entrée en vigueur
 
 1er juillet
 26 juin
+1er décembre
 1er novembre
 1er décembre
 1er février
@@ -666,6 +660,7 @@ Entrée en vigueur
 
 2007
 1979
+2017
 1981
 2001
 2013
@@ -703,12 +698,12 @@ Entrée en vigueur
 1983 A
 2013 A
 2000 A
+2016 A
 2006 A
 1969
 1968
 1987
 1996 A
-1967
 
 1er novembre
 1er février
@@ -726,12 +721,12 @@ Entrée en vigueur
 1er juin
 1er novembre
 1er août
+1er octobre
 1er novembre
 1er octobre
 10 février
 3 août
 1er octobre
-10 février
 
 2010
 1998
@@ -749,20 +744,14 @@ Entrée en vigueur
 1983
 2013
 2000
+2016
 2006
 1969
 1969
 1987
 1996
-1969
 
-1994
-
-30 mai
-
-1994
-
-RO 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397, 581.
+RO 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397 581, 2019 1137.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -770,76 +759,51 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.274.131
 
-Etats parties
-
 Procédure civile et entraide judiciaire
+
+Entrée en vigueur
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Succession (S)
 
+Etats-Unis*
+Commonwealth des Iles
+Mariannes du Nord
 Finlande*
-11 septembre
 France*
-3 juillet
 Grèce*
-20 juillet
 Hongrie*
-13 juillet
 Inde*
-23 novembre
 Irlande*
-5 avril
 Islande*
-10 novembre
 Israël*
-14 août
 Italie*
-25 novembre
 Japon*
-28 mai
+Kazakhstan*
 Koweït*
-8 mai
 Lettonie*
-28 mars
 Lituanie*
-2 août
 Luxembourg*
-9 juillet
-Macédoine*
-23 décembre
+Macédoine du Nord*
 Malawi
-25 novembre
 Malte* c
-24 février
 Maroc*
-24 mars
 Mexique*
-30 mai
 Moldova*
-4 juillet
 Monaco*
-1er mars
 Monténégro*
-16 janvier
 Norvège*
-2 août
 Pakistan*
-6 juillet
 Pays-Bas*
-3 novembre
 Aruba*
-28 mai
 Pologne*
-13 février
 Portugal*
-27 décembre
 République tchèque*
-28 janvier
 Roumanie*
-21 août
 Royaume-Uni*
-17 novembre
 Jersey, Guernesey,
 Ile de Man, Bermudes,
 Iles Vierges britanniques,
@@ -847,21 +811,53 @@ Iles Cayman, Iles Falkland,
 Gibraltar, Montserrat,
 Iles Pitcairn, Sainte-Hélène,
 Iles Turques et Caïques
-20 mai
 Anguilla
-30 juillet
 Russie*
-1er mai
-Saint-Marin*
-15 avril
-Saint-Vincent-et-les Grenadines* 6 janvier
-Serbie*
-2 juillet
-Seychelles*
-18 juin
-14
 
-Entrée en vigueur
+24 août
+31 mars
+
+1967
+1994
+
+10 février
+30 mai
+
+1969
+1994
+
+11 septembre
+3 juillet
+20 juillet
+13 juillet
+23 novembre
+5 avril
+10 novembre
+14 août
+25 novembre
+28 mai
+15 octobre
+8 mai
+28 mars
+2 août
+9 juillet
+23 décembre
+25 novembre
+24 février
+24 mars
+30 mai
+4 juillet
+1er mars
+16 janvier
+2 août
+6 juillet
+3 novembre
+28 mai
+13 février
+27 décembre
+28 janvier
+21 août
+17 novembre
 
 1969
 1972
@@ -873,6 +869,7 @@ Entrée en vigueur
 1972
 1981
 1970
+2015 A
 2002 A
 1995 A
 2000 A
@@ -905,30 +902,14 @@ Entrée en vigueur
 13 octobre
 24 janvier
 27 juillet
+1er juin
 1er décembre
 1er novembre
 1er juin
 7 septembre
 1er septembre
 1er décembre
-
-1969
-1972
-1983
-2005
-2007
-1994
-2009
-1972
-1982
-1970
-2002
-1995
-2001
-1975
-2009
-1972
-
+1er octobre
 1er novembre
 1er juin
 1er février
@@ -944,6 +925,24 @@ Entrée en vigueur
 1er avril
 10 février
 
+1969
+1972
+1983
+2005
+2007
+1994
+2009
+1972
+1982
+1970
+2016
+2002
+1995
+2001
+1975
+2009
+1972
+2011
 2011
 2000
 2013
@@ -959,119 +958,134 @@ Entrée en vigueur
 2004
 1969
 
+20 mai
+30 juillet
+1er mai
+
 1970
 1982
 2001 A
-2002 A
-2005 S
-2010 A
-1981 A
 
 19 juillet
 28 septembre
 1er décembre
-1er novembre
-27 octobre
-1er février
-1er juillet
 
 1970
 1982
 2001
-2002
-1979
-2011
-1981
 
-Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
+14
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
 
 Etats parties
+
+Entrée en vigueur
 
 Ratification
 Adhésion (A)
 Succession (S)
 
+Saint-Marin*
+15 avril
+Saint-Vincent-et-les Grenadines* 6 janvier
+Serbie*
+2 juillet
+Seychelles*
+18 juin
 Slovaquie*
-Slovénie*
-Sri Lanka*
-Suède*
-Suisse*
-Turquie*
-Ukraine*
-Venezuela*
-
 26 avril
+Slovénie*
 18 septembre
+Sri Lanka*
 30 août
+Suède*
 2 août
+Suisse*
 2 novembre
+Tunisie*
+10 juillet
+Turquie*
 28 février
+Ukraine*
 1er février
+Venezuela*
 29 octobre
-
-*
-**
-
-a
-
-b
-
-c
+Vietnam*
+16 mars
 
 0.274.131
 
-Entrée en vigueur
-
+2002 A
+2005 S
+2010 A
+1981 A
 1993 S
 2000 A
 2000 A
 1969
 1994
+2017 A
 1972
 2001 A
 1993 A
+2016 A
 
+1er novembre
+27 octobre
+1er février
+1er juillet
 1er janvier
 1er juin
 1er juin
 1er octobre
 1er janvier
+1er février
 28 avril
 1er décembre
 1er juillet
+1er octobre
 
+2002
+1979
+2011
+1981
 1993
 2001
 2001
 1969
 1995
+2018
 1972
 2001
 1994
+2016
 
-Réserves et déclarations.
-Objection.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
-les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS.
-Du 11 fév. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+* Réserves et déclarations.
+** Objection.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
+réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+www.hcch.net/fr/instruments/conventions ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+a Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 avril 1987, la convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
-Le 1er août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective
-qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et,
-en particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la
-Convention. Lorsque cette décision aura été adoptée, Malte notifiera au dépositaire la date
-à laquelle ladite Convention s’appliquera à Malte.
+En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent
+applicables à la RAS.
+b Du 11 fév. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 13 avril 1987, la convention est également applicable à
+la RAS Macao à partir du 20 déc. 1999.
+c Le 1er août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective
+qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et, en
+particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la Convention. Le 10 mars 2016 cette décision a été adoptée, Malte a notifié au dépositaire la date du
+18 juillet 2018 à laquelle ladite Convention s’applique à Malte.
+
+15
+
+0.274.131
+
+Procédure civile et entraide judiciaire
 
 Réserves et déclarations
 Suisse9
@@ -1082,22 +1096,12 @@ le destinataire effectif est domicilié à l’étranger ne sauraient être noti
 à une entité juridique non autorisée à les recevoir dans le pays où ils ont été dressés
 sans déroger notamment aux art. 1 et 15, al. 1, let. b, de la convention.
 
-9
-
-Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
-
-15
-
-0.274.131
-
-Procédure civile et entraide judiciaire
-
 2. Ad art. 2 et 18
 Conformément à l’art. 21, al. 1, let. a, la Suisse désigne les autorités cantonales
-énumérées ci-après en tant qu’autorités centrales au sens des art. 2 et 18 de la
-convention. Les demandes en vue de signification ou de notification d’actes pourront
+énumérées ci-après en tant qu’autorités centrales au sens des art. 2 et 18 de la convention. Les demandes en vue de signification ou de notification d’actes pourront
 également être adressées au Département fédéral de justice et police à Berne, qui se
 chargera de les transmettre aux autorités centrales compétentes.
+
 3. Ad art. 5, al. 3
 La Suisse déclare que lorsque le destinataire n’accepte pas volontairement la remise
 de l’acte, celui-ci ne pourra lui être signifié ou notifié formellement, conformément à
@@ -1105,29 +1109,50 @@ l’art. 5, al. 1, que s’il est rédigé dans la langue de l’autorité requi
 langue allemande, française ou italienne, ou accompagné d’une traduction dans l’une
 de ces langues, en fonction de la région de Suisse dans laquelle l’acte doit être
 signifié ou notifié (cf. Liste des autorités suisses ci-après).
+
 4. Ad art. 6
 Pour l’établissement de l’attestation prévue à l’art. 6, la Suisse, conformément à
 l’art. 21, al. 1, let. b, désigne le tribunal cantonal compétent ou l’autorité centrale
 cantonale.
+
 5. Ad art. 8 et 10
 Conformément à l’art. 21, al. 2, lettre a, la Suisse déclare s’opposer à l’usage, sur
 son territoire, des voies de transmission prévues aux art. 8 et 10.
+
 6. Ad art. 9
 Conformément à l’art. 21, al. 1, let. c, la Suisse désigne les autorités centrales cantonales en tant qu’autorités compétentes pour recevoir les actes transmis par la voie
 consulaire selon l’art. 9 de la convention.
+
+9
+
+16
+
+Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
+
+Signification et notification à l’étranger des actes judiciaires et
+extrajudiciaires en matière civile ou commerciale. Conv.
+
+0.274.131
 
 Liste des autorités suisses10
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
 être consultée en ligne à l’adresse suivante:
-http://www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+
 b) Autorités fédérales
 Département fédéral de Justice et Police, DFJP, Office fédéral de la justice, 3003
 Berne
 
 10
 
-16
-
 La liste a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les
-publications officielles (RS 170.512.1).
+publications officielles (RO 2004 4937).
+
+17
+
+0.274.131
+
+18
+
+Procédure civile et entraide judiciaire
