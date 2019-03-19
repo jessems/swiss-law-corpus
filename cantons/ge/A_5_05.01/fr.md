@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2018-12-22"
-source: "https://www.lexfind.ch/tolv/172989/fr"
+version: "2019-03-20"
+source: "https://www.lexfind.ch/tolv/172990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -268,6 +268,7 @@ Art. 14D(12) Dépouillement de l’urne électronique
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
 4 La commission électorale centrale vérifie que le résultat obtenu dans l’urne de contrôle correspond à ce qui a été protocolé.
 5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la fin du scrutin.
+Art. 14E (a)
 
 Chapitre VII Aménagement des locaux de vote
 Art. 15 Personnel des locaux de vote
@@ -276,8 +277,8 @@ Contrôle
 
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon déroulement des opérations.
 Art. 16(14) Transmission du matériel électoral
-1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
 
+1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
 2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire privé.
 3 En dérogation à l’alinéa 1, les employés de la Ville de Genève cherchent le matériel destiné à leur commune auprès du service.
 Art. 17 Urnes rouges et jaunes
@@ -362,8 +363,8 @@ Art. 25B(23) Destruction du matériel de vote incomplet
 Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont immédiatement détruits par la
 présidence du local de vote.
 Art. 26 Procès-verbal
-1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un exemplaire est transmis
 
+1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un exemplaire est transmis
 au service et l’autre reste en main du président du local de vote jusqu’à la validation de l’opération électorale.
 Votations
 
@@ -433,7 +434,7 @@ f) indemnité pour un juré de dépouillement délégué par le service dans un 
 
 Section 2 Elections au système proportionnel
 Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
-1 Si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés.
+1 Si lors d'une élection cantonale ou communale un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés. (31)
 2 La radiation s’opère :
 a) si les noms sont tous numérotés, en commençant par rayer le nom qui a le numéro le plus élevé;
 b) si les noms ne sont pas tous numérotés, selon l’ordre suivant :
@@ -542,11 +543,11 @@ Art. 36(11) Dispositions transitoires
 2 Les groupements au sens de l’article 29A, alinéa 5, de la loi remplissent les exigences des articles 4A, 4B et 4D du présent règlement à partir de la votation du 11 mars 2012.
 
 ANNEXES
-ANNEXE 1 (11)
+ANNEXE 1 (31)
 
 Modèle de bilan pour les partis politiques
 
-ANNEXE 2 (11)
+ANNEXE 2 (31)
 
 Modèle de compte de fonctionnement pour les partis politiques
 
@@ -596,10 +597,7 @@ Céligny
 
 Pregny-Chambésy
 
-Chêne-Bougeries
-
-Presinge
-
+Chêne-Bougeries Presinge
 Chêne-Bourg
 
 Puplinge
@@ -612,10 +610,7 @@ Collex-Bossy
 
 Satigny
 
-Collonge-Bellerive
-
-Soral
-
+Collonge-Bellerive Soral
 Cologny
 
 Thônex
@@ -642,41 +637,41 @@ Veyrier
 
 Grand-Saconnex
 
-ANNEXE 5(28)
+ANNEXE 5(31)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-261 353
+264 730
 
 3%
 
-7 840
+7 941
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-261 353
+264 730
 
 2%
 
-5 227
+5 294
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
 Nombre d’électeurs Pourcentage Nombre de signatures
-261 353
+264 730
 
 2%
 
-5 227
+5 294
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2017 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
+Le nombre des électrices et électeurs au 31 décembre 2018 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
 les suivants :
 Communes
 
@@ -688,47 +683,47 @@ Nombre de signatures
 
 Aire-la-Ville
 
-824
+844
 
 16%
 
-131
+135
 
 Anières
 
-1 567
+1 586
 
 16%
 
-250
+253
 
 Avully
 
-1 305
+1 283
 
 16%
 
-208
+205
 
 Avusy
 
-1 068
+1 074
 
 16%
 
-170
+171
 
 Bardonnex
 
-1 627
+1 654
 
 16%
 
-260
+264
 
 Bellevue
 
-1 956
+1 950
 
 16%
 
@@ -736,7 +731,7 @@ Bellevue
 
 Bernex
 
-7 321
+7 409
 
 8%, mais au minimum 800
 
@@ -744,39 +739,39 @@ Bernex
 
 Carouge
 
-15 086
+15 215
 
 8%, mais au minimum 800
 
-1 206
+1 217
 
 Cartigny
 
-662
+670
 
 16%
 
-105
+107
 
 Céligny
 
-510
+528
 
 16%
 
-81
+84
 
 Chancy
 
-1 103
+1 128
 
 16%
 
-176
+180
 
 Chêne-Bougeries
 
-7 950
+8 181
 
 8%, mais au minimum 800
 
@@ -784,7 +779,7 @@ Chêne-Bougeries
 
 Chêne-Bourg
 
-5 934
+5 947
 
 8%, mais au minimum 800
 
@@ -792,15 +787,15 @@ Chêne-Bourg
 
 Choulex
 
-827
+832
 
 16%
 
-132
+133
 
 Collex-Bossy
 
-1 053
+1 055
 
 16%
 
@@ -808,7 +803,7 @@ Collex-Bossy
 
 Collonge-Bellerive
 
-5 555
+5 625
 
 8%, mais au minimum 800
 
@@ -816,39 +811,39 @@ Collonge-Bellerive
 
 Cologny
 
-3 704
+3 738
 
 16%
 
-592
+598
 
 Confignon
 
-3 299
+3 335
 
 16%
 
-527
+533
 
 Corsier
 
-1 463
+1 502
 
 16%
 
-234
+240
 
 Dardagny
 
-1 285
+1 292
 
 16%
 
-205
+206
 
 Genève
 
-122 715
+123 310
 
 4%, mais au minimum 2 400 et au maximum 3 200
 
@@ -856,15 +851,15 @@ Genève
 
 Genthod
 
-1 759
+1 787
 
 16%
 
-281
+285
 
 Grand-Saconnex
 
-7 018
+7 109
 
 8%, mais au minimum 800
 
@@ -872,79 +867,79 @@ Grand-Saconnex
 
 Gy
 
-337
+326
 
 16%
 
-53
+52
 
 Hermance
 
-706
+699
 
 16%
 
-112
+111
 
 Jussy
 
-938
+911
 
 16%
 
-150
+145
 
 Laconnex
 
-525
+542
 
 16%
 
-84
+86
 
 Lancy
 
-21 991
+22 473
 
 8%, mais au minimum 800
 
-1 759
+1 797
 
 Meinier
 
-1 526
+1 551
 
 16%
 
-244
+248
 
 Meyrin
 
-15 389
+15 942
 
 8%, mais au minimum 800
 
-1 231
+1 275
 
 Onex
 
-13 396
+13 439
 
 8%, mais au minimum 800
 
-1 071
+1 075
 
 Perly-Certoux
 
-2 216
+2 221
 
 16%
 
-354
+355
 
 Plan-les-Ouates
 
-7 534
+7 549
 
 8%, mais au minimum 800
 
@@ -952,31 +947,31 @@ Plan-les-Ouates
 
 Pregny-Chambésy
 
-1 938
+1 966
 
 16%
 
-310
+314
 
 Presinge
 
-492
+525
 
 16%
 
-78
+84
 
 Puplinge
 
-1 770
+1 738
 
 16%
 
-283
+278
 
 Russin
 
-396
+397
 
 16%
 
@@ -984,23 +979,23 @@ Russin
 
 Satigny
 
-2 722
+2 771
 
 16%
 
-435
+443
 
 Soral
 
-605
+630
 
 16%
 
-96
+100
 
 Thônex
 
-9 983
+9 945
 
 8%, mais au minimum 800
 
@@ -1008,31 +1003,31 @@ Thônex
 
 Troinex
 
-1 704
+1 781
 
 16%
 
-272
+284
 
 Vandœuvres
 
-1 735
+1 729
 
 16%
 
-277
+276
 
 Vernier
 
-23 555
+23 430
 
 8%, mais au minimum 800
 
-1 884
+1 874
 
 Versoix
 
-8 207
+8 193
 
 8%, mais au minimum 800
 
@@ -1040,7 +1035,7 @@ Versoix
 
 Veyrier
 
-7 963
+8 005
 
 8%, mais au minimum 800
 
@@ -1607,10 +1602,14 @@ R d’application de la loi sur l’exercice des droits politiques
 05.05.2018
 
 19.12.2018
+13.03.2019
+13.03.2019
 
 22.12.2018
+20.03.2019
+—
 
-Modifications :
+Modifications et commentaire :
 1. n.t. : 8
 2. n.t. : 7/1, 20/3, 21/1
 3. n.t. : 7/2
@@ -1656,115 +1655,276 @@ a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 29. n. : (d. : 33/6 >> 33/7) 33/6;
 n.t. : 33/7 (sous-note)
 30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
+31. n.t. : 27/1, annexe 1, annexe 2, annexe 5
+a. ad 14E : (soumis à l’approbation de la Confédération; entrée en vigueur après la décision de l’autorité fédérale)
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
 ACTIF
 
-Exercice 2011 Exercice 2010
+Exercice
+année
+écoulée
+
+Exercice
+année
+précédente
 
 PASSIF
 
 I. - Actif circulant
-Liquidités et titres
-Créances
-Stocks
-Comptes de régularisation actif
 
 I. - Fonds étrangers
+
+Liquidités et titres
+
 Dettes financières
+
+Créances
+
 Autres dettes
+
+Stocks
+
 Comptes de régularisation passif
 
+Comptes de régularisation actif
 II. - Actif immobilisé
 Immobilisations incorporelles
-Immobilisations corporelles
-Immobilisations financières
-Total de l'actif
 
 II. - Fonds propres
 Capital
+
+Immobilisations corporelles
+
 Réserves
+
+Immobilisations financières
+
 Résultat de l'exercice
+
+Total de l'actif
+
 Total du passif
 
-Exercice 2011 Exercice 2010
+Exercice
+année
+écoulée
+
+Exercice
+année
+précédente
 
 ANNEXE 2 : MODELE DE COMPTE DE FONCTIONNEMENT POUR LES PARTIS POLITIQUES
+
 CHARGES
+
+Exercice
+année
+écoulée
+
+Exercice année
+précédente
+
 I. Frais politiques
 Propagande et communication
 - dont campagnes de votation
+
+TOTAL
+SS TOTAL
+
+TOTAL
+SS TOTAL
+
 - dont campagnes d'élection
+
+SS TOTAL
+
+SS TOTAL
+
 - dont initiatives et référendums
 - dont organisation d'évènements
 - dont dépenses d'affichage
+
+SS TOTAL
+SS TOTAL
+SS TOTAL
+
+SS TOTAL
+SS TOTAL
+SS TOTAL
+
 - dont dépenses de publicité et communication
+
+SS TOTAL
+
 - dont frais de publication de journaux
+
+SS TOTAL
+
 Aides financières aux candidats
+
+PRODUITS
+I. Financements reçus
+Cotisations des adhérents
+Contributions des élus
+
+Exercice
+année
+écoulée
+
+Exercice année
+précédente
+
+TOTAL
+TOTAL
+
+TOTAL
+TOTAL
+
+- dont conseillers nationaux et conseillers aux Etats
+
+SS TOTAL
+
+SS TOTAL
+
+- dont conseillers d'Etat
+- dont députés au Grand Conseil
+- dont magistrats du pouvoir judiciaire
+
+SS TOTAL
+SS TOTAL
+SS TOTAL
+
+SS TOTAL
+SS TOTAL
+SS TOTAL
+
+SS TOTAL
+
+- dont élus communaux
+
+SS TOTAL
+
+SS TOTAL
+
+SS TOTAL
+
+- dont membres de commissions officielles (jetons)
+
+SS TOTAL
+
+SS TOTAL
+
+TOTAL
+
+TOTAL
+
+- dont autres contributions versées par les élus
+
+SS TOTAL
+
+SS TOTAL
+
 - dont versées aux candidats
+
+SS TOTAL
+
+SS TOTAL
+
+Contributions reçues d’autres formations politiques
+
+TOTAL
+
+TOTAL
+
 - dont prise en charge directe des dépenses électorales
+
+SS TOTAL
+
+SS TOTAL
+
+Contribution de l'Etat
+
+TOTAL
+
+TOTAL
+
+TOTAL
+
+TOTAL
+
+Dons et legs
+
+TOTAL
+
+TOTAL
+
+SS TOTAL
+
+SS TOTAL
+
+SS TOTAL
+
+SS TOTAL
+
+TOTAL
+SS TOTAL
+
+TOTAL
+SS TOTAL
+
+TOTAL
+TOTAL
+
+TOTAL
+TOTAL
+
+SS TOTAL
+
+SS TOTAL
+
+Refacturation à des tiers
+
+TOTAL
+
+TOTAL
+
+SS TOTAL
+TOTAL
+SS TOTAL
+SS TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+
+SS TOTAL
+TOTAL
+SS TOTAL
+SS TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+
+Dissolution de provisions
+Autres produits d’exploitation
+Produits financiers
+
+TOTAL
+TOTAL
+TOTAL
+
+TOTAL
+TOTAL
+TOTAL
+
 Autres aides financières
 - dont versées à d’autres formations politiques
 - dont versées à d’autres organismes
-
-Exercice Exercice
-2011
-2010
-TOTAL
-TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-TOTAL
-TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-TOTAL
-TOTAL
-SS TOTAL SS TOTAL
-SS TOTAL SS TOTAL
-
-PRODUITS
-
-Exercice Exercice
-2011
-2010
-
-I. Financements reçus
-Cotisations des adhérents
-TOTAL
-TOTAL
-Contributions des élus
-TOTAL
-TOTAL
-- dont conseillers nationaux et conseillers aux Etats SS TOTAL SS TOTAL
-- dont conseillers d'Etat
-SS TOTAL SS TOTAL
-- dont députés au Grand Conseil
-SS TOTAL SS TOTAL
-- dont magistrats du pouvoir judiciaire
-SS TOTAL SS TOTAL
-- dont membres de l'Assemblée constituante
-SS TOTAL SS TOTAL
-- dont élus communaux
-SS TOTAL SS TOTAL
-- dont membres de commissions officielles (jetons) SS TOTAL SS TOTAL
-- dont autres contributions versées par les élus
-SS TOTAL SS TOTAL
-TOTAL
-Contributions reçues d’autres formations politiques TOTAL
-TOTAL
-TOTAL
-Contribution de l'Etat
-TOTAL
-TOTAL
-Dons et legs
-
 II. Frais généraux
 Charges externes
 - dont loyers
@@ -1779,55 +1939,19 @@ Impôts et taxes
 Autres charges d’exploitation
 Charges financières
 
-TOTAL
-TOTAL II. Autres produits
-SS TOTAL SS TOTAL
+II. Autres produits
 Produits de publication de journaux
-SS TOTAL SS TOTAL
 Produits de manifestations et colloques
-SS TOTAL SS TOTAL
-Refacturation à des tiers
-TOTAL
-TOTAL
-Dissolution de provisions
-SS TOTAL SS TOTAL
-Autres produits d’exploitation
-SS TOTAL SS TOTAL
-Produits financiers
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
+
 Total des charges
-Total des produits
 Résultat d'ensemble (excédent)
-Résultat d'ensemble (perte)
-Total
 Total
 
 Les rubriques constituent le minimum obligatoire; les états financiers peuvent être plus détaillés.
 
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
+Total des produits
+Résultat d'ensemble (perte)
+Total
 
 ANNEXE 3 : MODELE DE COMPTE DE FONCTIONNEMENT POUR LES GROUPEMENTS
 CHARGES
