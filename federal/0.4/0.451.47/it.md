@@ -4,12 +4,12 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2016-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20160212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20160212-it-pdf-a.pdf"
+version: "2019-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20190321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20190321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.451.47
 
@@ -17,21 +17,21 @@ Accordo
 sulla conservazione degli uccelli acquatici migratori
 dell’Africa-Eurasia
 Concluso all’Aia il 15 agosto 1996
-Firmato dalla Svizzera il 15 ottobre 19962
+Firmato dalla Svizzera il 15 ottobre 19961
 Entrato in vigore per la Svizzera il 1° novembre 1999
 
-(Stato 12 febbraio 2016)
+(Stato 21 marzo 2019)
 
 Le Parti contraenti
 ricordando che la Convenzione sulla conservazione delle specie migratrici della
-fauna selvatica, 19793, promuove le misure di cooperazione internazionale in vista
+fauna selvatica, 19792, promuove le misure di cooperazione internazionale in vista
 della conservazione delle specie migratrici;
 ricordando inoltre che nella prima sessione della Conferenza delle Parti alla Convenzione, tenutasi a Bonn nell’ottobre 1985, il Segretariato della Convenzione è
 stato incaricato di adottare misure appropriate per l’elaborazione di un Accordo sugli
 Anatidi del Paleartico occidentale;
 considerando che gli uccelli acquatici migratori costituiscono una parte importante
 della diversità biologica mondiale e, conformemente allo spirito della Convenzione
-sulla diversità biologica, 19924, e dell’Agenda 21, dovrebbero essere conservati a
+sulla diversità biologica, 19923, e dell’Agenda 21, dovrebbero essere conservati a
 beneficio delle generazioni presenti e future;
 consce dei vantaggi economici, sociali, culturali e ricreativi derivanti dai prelievi di
 alcune specie di uccelli acquatici migratori e del valore ambientale, ecologico,
@@ -44,25 +44,24 @@ consce che gli uccelli acquatici migratori sono particolarmente vulnerabili poic
 loro migrazione avviene su lunghe distanze e sono dipendenti dalle reti di zone
 umide, la cui superficie diminuisce e che si degradano a causa delle attività umane
 non conformi al principio dell’utilizzazione sostenibile, come sottolinea la Convenzione sulle zone umide d’importanza internazionale segnatamente come habitat degli
-uccelli acquatici e palustri, 19715;
+uccelli acquatici e palustri, 19714;
 riconoscendo la necessità di adottare misure immediate per metter fine alla progressiva scomparsa di specie di uccelli acquatici migratori e dei loro habitat all’interno
+
 RU 2004 3249
 1
-Dal testo originale francese.
-2
 Senza riserva di ratifica.
-3
+2
 RS 0.451.46
-4
+3
 RS 0.451.43
-5
+4
 RS 0.451.45
 
 1
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 dello spazio geografico nel quale si iscrivono i sistemi di migrazione degli uccelli
 acquatici dell’Africa-Eurasia;
@@ -150,7 +149,7 @@ protezione a tali specie in simili situazioni, sia alla preparazione di direttiv
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 aventi come obiettivo di aiutare ciascuna delle Parti contraenti interessate a
 far fronte a simili situazioni;
@@ -251,7 +250,7 @@ migratori.
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 4. Le Parti contraenti sono invitate a fornire un sostegno in materia di formazione
 nonché un aiuto tecnico e finanziario alle altre Parti su una base multilaterale o
@@ -340,7 +339,7 @@ secondo una ripartizione geografica equilibrata;
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 (b) un rappresentante dell’Unione internazionale per la conservazione della
 natura e delle sue risorse (UICN), dell’Ufficio internazionale per le ricerche
@@ -423,8 +422,8 @@ obiettivi;
 dell’Accordo oppure dalla Conferenza delle Parti.
 Art. IX
 
-Relazioni con gli organismi internazionali che si occupano
-degli uccelli acquatici migratori e dei loro habitat
+Relazioni con gli organismi internazionali che si occupano degli
+uccelli acquatici migratori e dei loro habitat
 
 Il Segretariato dell’Accordo consulta:
 (a) periodicamente il Segretariato della Convenzione e, all’occorrenza, gli organi incaricati delle funzioni di segretariato in virtù degli accordi conclusi in
@@ -433,15 +432,15 @@ applicazione dell’articolo IV paragrafi 3 e 4 della Convenzione e attinenti
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 agli uccelli acquatici migratori, nonché ai sensi della Convenzione sulle zone
 umide d’importanza internazionale segnatamente come habitat degli uccelli
 acquatici e palustri, 1971, della Convenzione sul commercio internazionale
-delle specie di fauna e di flora selvatiche minacciate di estinzione, 19736,
+delle specie di fauna e di flora selvatiche minacciate di estinzione, 19735,
 della Convenzione africana sulla conservazione della natura e delle sue
 risorse naturali, 1968, della Convenzione relativa alla conservazione della
-vita selvatica e dell’ambiente in Europa, 19797 e della Convenzione sulla
+vita selvatica e dell’ambiente in Europa, 19796 e della Convenzione sulla
 diversità biologica, 1992, affinché la Conferenza delle Parti cooperi con le
 Parti a dette Convenzioni per quanto riguarda tutte le questioni di interesse
 comune e segnatamente per quanto attiene all’elaborazione e all’applicazione del Piano d’azione;
@@ -471,8 +470,8 @@ uno strumento d’approvazione dopo la data in cui i due terzi delle Parti hanno
 maggioranza dei due terzi delle Parti contraenti presenti e votanti ed entrano in
 vigore per tutte le Parti il novantesimo giorno dopo la loro adozione da parte della
 
+5
 6
-7
 
 10
 
@@ -492,8 +491,8 @@ nuovo allegato o l’emendamento entra allora in vigore per detta Parte contraen
 trentesimo giorno dopo la data del ritiro della riserva.
 Art. XI
 
-Ripercussioni dell’Accordo su convenzioni internazionali
-e altri atti normativi
+Ripercussioni dell’Accordo su convenzioni internazionali e altri atti
+normativi
 
 1. Le disposizioni del presente Accordo non pregiudicano affatto i diritti e gli obblighi contratti da qualsiasi Parte contraente in forza di trattati, convenzioni o accordi
 internazionali preesistenti.
@@ -533,7 +532,7 @@ depositati presso il Depositario del presente Accordo.
 0.451.47
 Art. XIV
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Entrata in vigore
 
@@ -586,7 +585,7 @@ Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 presente Accordo, nonché al Segretariato dell’Accordo dopo che sarà stato costituito.
 2. Non appena il presente Accordo entrerà in vigore, il Depositario ne trasmetterà
 copia certificata conforme al Segretariato delle Nazioni Unite per la registrazione e
-la pubblicazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite8.
+la pubblicazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite7.
 3. Il Depositario informerà ogni Stato e ogni organizzazione d’integrazione economica regionale firmatari del presente Accordo o che vi hanno aderito, nonché il
 Segretariato dell’Accordo per quanto concerne:
 (a) le firme;
@@ -603,7 +602,7 @@ In fede di che i sottoscritti, debitamente autorizzati a tal fine, hanno firmato
 Fatto all’Aia il quindici agosto millenovecentonovantasei.
 (Seguono le firme)
 
-8
+7
 
 RS 0.120
 
@@ -611,7 +610,7 @@ RS 0.120
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Allegato 1
 
@@ -634,21 +633,20 @@ cerchio massimo attraverso la Siberia centrale fino alla costa dell’Oceano Art
 carta geografica della pagina seguente fornisce una rappresentazione della zona
 dell’Accordo.
 
-Area coperta dall’Accordo9
+Area coperta dall’Accordo8
 
-9
+8
 
 14
 
 La carta non è pubblicata nella RU.
 
-0.451.47
-
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
-Allegato 210
+0.451.47
+Allegato 29
 
-Specie di uccelli alle quali si applica il presente Accordo11
+Specie di uccelli alle quali si applica il presente Accordo
 Famiglia ANATIDAE (Anatre, oche, cigni)
 Dendrocygna viduata
 Dendrocygna bicolor
@@ -685,8 +683,10 @@ Sarkidiornis melanotos
 Nettapus auritus
 Marmaronetta angustirostris
 Netta rufina
-10
-11
+Netta erythrophthalma
+Aythya ferina
+Aythya nyroca
+9
 
 Anatra fischiatrice facciabianca
 Anatra fischiatrice fulva
@@ -723,20 +723,19 @@ Oca dal bernoccolo
 Oca pigmea africana
 Anatra marmorizzata
 Fistione turco
+Fistione meridionale
+Moriglione
+Moretta tabaccata
 
-Nuovo testo giusta l'em. adottato il 14 nov. 2015, in vigore dal 12 feb. 2016
-(RU 2017 2485).
-Con la risoluzione 6.1 della MoP6 2015 è stata ripresa la classificazione tassonomica
-basata sul «Handbook of the Birds of the World» (2014). Questo comporta modifiche
-sostanziali delle denominazioni scientifiche. Gli allegati 2 e 3 nonché la tabella 1 sono
-stati adeguati di conseguenza.
+Nuovo testo giusta l’em. dell’8 dic. 2019, in vigore dal 9 mar. 2019
+(RU 2019 1139).
 
 15
 
 0.451.47
-Netta erythrophthalma
-Aythya ferina
-Aythya nyroca
+
+Protezione della natura, del paesaggio degli animali
+
 Aythya fuligula
 Aythya marila
 Spatula querquedula
@@ -751,11 +750,6 @@ Anas erythrorhyncha
 Anas acuta
 Anas crecca
 
-Protezione della natura e del paesaggio
-
-Fistione meridionale
-Moriglione
-Moretta tabaccata
 Moretta
 Moretta grigia
 Marzaiola
@@ -813,6 +807,9 @@ Zapornia parva
 Zapornia pusilla
 Amaurornis marginalis
 Porphyrio alleni
+Gallinula chloropus
+Gallinula angulata
+Fulica cristata
 16
 
 Schiribilla macchiefulve
@@ -828,19 +825,16 @@ Schiribilla
 Schiribilla grigiata
 Schiribilla striata
 Pollo sultano di Allen
+Gallinella d’acqua
+Gallinella d’acqua minore
+Folaga crestata
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
-Gallinula chloropus
-Gallinula angulata
-Fulica cristata
 Fulica atra
 
 0.451.47
 
-Gallinella d’acqua
-Gallinella d’acqua minore
-Folaga crestata
 Folaga
 
 Famiglia GRUIDAE (Gru)
@@ -913,6 +907,9 @@ Ixobrychus sturmii
 Nycticorax nycticorax
 Ardeola ralloides
 Ardeola idae
+Ardeola rufiventris
+Bubulcus ibis
+Ardea cinerea
 
 Tarabuso
 Tarabusino
@@ -920,12 +917,15 @@ Tarabusino nano africano
 Nitticora
 Sgarza ciuffetto
 Sgarza del Madagascar
+Sgarza rufiventre
+Airone guardabuoi
+Airone cenerino
 17
 
 0.451.47
-Ardeola rufiventris
-Bubulcus ibis
-Ardea cinerea
+
+Protezione della natura, del paesaggio degli animali
+
 Ardea melanocephala
 Ardea purpurea
 Ardea alba
@@ -935,11 +935,6 @@ Egretta vinaceigula
 Egretta garzetta
 Egretta gularis
 
-Protezione della natura e del paesaggio
-
-Sgarza rufiventre
-Airone guardabuoi
-Airone cenerino
 Airone testanera
 Airone rosso
 Airone bianco maggiore
@@ -983,6 +978,7 @@ Sula mascherata
 Famiglia PHALACROCORACIDAE (Cormorani)
 Microcarbo coronatus
 Microcarbo pygmaeus
+Phalacrocorax aristotelis
 Phalacrocorax carbo
 Phalacrocorax capensis
 Phalacrocorax nigrogularis
@@ -990,6 +986,7 @@ Phalacrocorax neglectus
 
 Cormorano coronato
 Marangone minore
+Marangone dal ciuffo
 Cormorano comune
 Cormorano del Capo
 Cormorano di Socotra
@@ -1007,17 +1004,16 @@ Guardiano dei coccodrilli
 
 Famiglia HAEMATOPODIDAE (Beccacce di mare)
 Haematopus moquini
+Haematopus ostralegus
+
 18
 
 Beccaccia di mare nera africana
+Beccaccia di mare
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
-Haematopus ostralegus
-
 0.451.47
-
-Beccaccia di mare
 
 Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia)
 Recurvirostra avosetta
@@ -1093,6 +1089,7 @@ Calidris falcinellus
 Calidris ferruginea
 Calidris temminckii
 Calidris alba
+Calidris alpina
 
 Chiurlo piccolo
 Chiurlottello
@@ -1107,10 +1104,10 @@ Gambecchio frullino
 Piovanello
 Gambecchio nano
 Piovanello tridattilo
+Piovanello pancianera
 19
 
 0.451.47
-Calidris alpina
 Calidris maritima
 Calidris minuta
 Scolopax rusticola
@@ -1129,9 +1126,8 @@ Tringa totanus
 Tringa glareola
 Tringa stagnatilis
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
-Piovanello pancianera
 Piovanello violetto
 Gambecchio
 Beccaccia
@@ -1185,6 +1181,7 @@ Larus hemprichii
 Larus leucopthalmus
 Larus audouinii
 Larus canus
+Larus dominicanus
 20
 
 Sterna stolida bruna
@@ -1204,10 +1201,10 @@ Gabbiano di Hemprich
 Gabbiano occhibianchi
 Gabbiano corso
 Gavina
+Zafferano meridionale
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
-Larus dominicanus
 Larus fuscus
 Larus argentatus
 Larus armenicus
@@ -1238,7 +1235,6 @@ Thalasseus bergii
 
 0.451.47
 
-Zafferano meridionale
 Zafferano
 Gabbiano reale nordico
 Gabbiano di Armenia
@@ -1293,9 +1289,9 @@ Uria comune
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
-Allegato 312
+Allegato 310
 
 Piano d’azione
 1
@@ -1336,19 +1332,18 @@ prodotto facilmente identificabile di tali uccelli e delle loro uova.
 In deroga, per le popolazioni figuranti nelle categorie 2 e 3 della colonna A e
 contrassegnate con un asterisco, e per le popolazioni figuranti nella categoria
 4 della colonna A, la caccia può continuare sulla base di un’utilizzazione
-sostenibile13. Detta utilizzazione sostenibile deve essere praticata
+sostenibile11. Detta utilizzazione sostenibile deve essere praticata
 nell’ambito di un piano d’azione internazionale stabilito per specie, mediante il quale le Parti contraenti tenteranno di realizzare i principi di gestione
-adattativa dei prelievi14. Tale utilizzazione deve perlomeno sottostare alle
+adattativa dei prelievi12. Tale utilizzazione deve perlomeno sottostare alle
+
+10
+11
 
 12
-13
-
-14
 
 22
 
-Nuovo testo giusta l'em. adottato il 14 nov. 2015, in vigore dal 12 feb. 2016
-(RU 2017 2485).
+Nuovo testo giusta l'em. dell’8 dic. 2018, in vigore dal 9 mar. 2019 (RU 2019 1139).
 Per «utilizzo sostenibile» si intende l’utilizzo delle componenti della diversità biologica in
 modo e in misura tali che a lungo termine non causi il declino della biodiversità e che
 consenta quindi al suo potenziale di soddisfare le esigenze e le aspirazioni delle generazioni attuali e future.
@@ -1402,7 +1397,7 @@ c) stabilisce limiti di prelievo quando risulti opportuno e istituisce controlli
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 d)
 
@@ -1523,7 +1518,7 @@ nella tabella 1.
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 3.2
 
@@ -1607,7 +1602,7 @@ Le Parti contraenti si impegnano a sopprimere l’utilizzazione dei pallini di
 piombo per la caccia nelle zone umide, al più presto e conformemente a
 calendari che si saranno autoimposte e che avranno provveduto a pubblicare.
 
-4.1.515 ......
+4.1.513 ......
 4.1.6
 
 Le Parti contraenti elaborano e applicano misure per ridurre e, nella misura
@@ -1657,15 +1652,15 @@ Le Parti contraenti si impegnano a riunire informazioni sui differenti danni
 causati, segnatamente alle colture e alle peschiere, dalle popolazioni che
 figurano nella tabella 1 e trasmettono al Segretariato dell’Accordo un rapporto sui risultati ottenuti.
 
-15
+13
 
-Nuovo tenore secondo le modifiche adottate il 18.5.2012, in vigore dal 16.8.2012.
+Nuovo tenore secondo le mod. adottate il 18.5.2012, in vigore dal 16.8.2012.
 
 27
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 4.3.3
 
@@ -1706,7 +1701,7 @@ sarebbe vietato al pubblico.
 Le Parti contraenti sono esortate ad adottare misure appropriate a livello
 nazionale o nell’ambito delle Organizzazioni regionali per la gestione della
 pesca (ORGP) e delle organizzazioni internazionali competenti, al fine di
-minimizzare l’impatto della pesca16 sugli uccelli acquatici migratori, nonché
+minimizzare l’impatto della pesca14 sugli uccelli acquatici migratori, nonché
 a collaborare, ove possibile, all’interno di questi forum per diminuire la mortalità nelle aree interne ed esterne alla giurisdizione nazionale. Misure specifiche vanno adottate in merito all’uccisione e alla cattura accidentali di uccelli acquatici migratori causate dalle attrezzature per la pesca, fra cui le reti
 da imbrocco, da traino e i palangari.
 
@@ -1719,7 +1714,7 @@ di minimizzare l’impatto della pesca sugli uccelli acquatici migratori, e in
 particolare l’impatto prodotto da pratiche di pesca non sostenibili che determinano un impoverimento delle risorse alimentari destinate agli uccelli
 acquatici migratori.
 
-16
+14
 
 28
 
@@ -1782,7 +1777,7 @@ dette popolazioni.
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 5.4
 
@@ -1897,7 +1892,7 @@ loro ibridi.
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 7.5
 
@@ -1929,7 +1924,7 @@ l’attuazione del Piano d’azione e sottopone un rapporto in merito alla Confe
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
-Tabella 117
+Tabella 115
 
 Stato delle popolazioni di uccelli acquatici migratori
 Spiegazioni relative alla classificazione
@@ -1954,10 +1949,10 @@ sono considerate minacciate in ragione:
 (a) di una concentrazione su un numero esiguo di siti a uno stadio
 qualunque del loro ciclo annuale;
 (b) della dipendenza da un tipo di habitat gravemente minacciato;
-(c) della manifestazione di un declino significativo a lungo termine;
-oppure
+(c) della manifestazione di un declino a lungo termine;
 (d) di forti fluttuazioni nell’importanza della loro popolazione o
-tendenza in tal senso.
+tendenza in tal senso; oppure
+(e) della manifestazione di un rapido declino a breve termine.
 
 Categoria 4:
 
@@ -1969,16 +1964,16 @@ opportuna un’azione internazionale.
 
 Per le specie che figurano nelle summenzionate categorie 2, 3 e 4, cfr. il paragrafo 2.1.1 del Piano d’azione di cui all’Allegato 3 dell’Accordo.
 
-17
+15
 
 La tabella 1 «Stato delle popolazioni di uccelli acquatici migratori» è parte integrante del
-piano d’azione secondo l’allegato 3 del presente Accordo.
+piano d’azione secondo l’all. 3 del presente Acc.
 
 33
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Colonna B
 Categoria 1:
@@ -1994,10 +1989,10 @@ considerate come bisognose di un’attenzione particolare in ragione:
 (a) di una concentrazione su un numero esiguo di siti a uno stadio
 qualunque del loro ciclo annuale;
 (b) della dipendenza da un tipo di habitat gravemente minacciato;
-(c) della manifestazione di un declino significativo a lungo termine;
-oppure
+(c) della manifestazione di un declino a lungo termine;
 (d) di forti fluttuazioni nell’importanza della loro popolazione o
-tendenza in tal senso.
+tendenza in tal senso; oppure
+(e) della manifestazione di un rapido declino a breve termine.
 
 Colonna C
 Categoria 1:
@@ -2016,8 +2011,8 @@ di ripartizione
 Occorre ricordare che le aree di ripartizione degli uccelli acquatici conoscono frontiere biologiche ma non politiche e che la corrispondenza perfetta fra entità biologiche e politiche è estremamente rara. Le descrizioni delle aree di ripartizione utilizzate non hanno alcun significato politico e sono fornite solo quale indicazione di
 ordine generale. Per rilevamenti sintetici e cartografati delle aree di ripartizione
 degli uccelli acquatici si rimanda allo strumento della Rete dei siti critici
-(http://wow.wetlands.org/informationflyway/criticalsitenetworktool/tabid/1349/
-language/en-US/Default.aspx).
+(http://wow.wetlands.org/informationflyway/criticalsitenetworktool/tabid/1349/lang
+uage/en-US/Default.aspx).
 
 34
 
@@ -2031,7 +2026,7 @@ Algeria, Egitto, Libia, Marocco, Tunisia.
 
 Africa occidentale
 
-Benin, Burkina Faso, Camerun, Capo Verde, Ciad,
+Benin, Burkina Faso, Camerun, Cabo Verde, Ciad,
 Costa d’Avorio, Gambia, Ghana, Guinea, GuineaBissau, Liberia, Mali, Mauritania, Niger, Nigeria,
 Senegal, Sierra Leone, Togo.
 
@@ -2052,8 +2047,7 @@ del Sud.
 
 Africa meridionale
 
-Angola, Botswana, Lesotho, Malawi, Mozambico,
-Namibia, Sudafrica, Swaziland, Zambia, Zimbabwe.
+Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambico, Namibia, Sudafrica, Zambia, Zimbabwe.
 
 Africa centrale
 
@@ -2066,8 +2060,8 @@ Tutti gli Stati africani a sud del Sahara.
 
 Africa tropicale
 
-Africa subsahariana esclusi Lesotho, Namibia, Sudafrica,
-Swaziland.
+Africa subsahariana esclusi Eswatini, Lesotho, Namibia,
+Sudafrica.
 
 Paleartico occidentale
 
@@ -2114,14 +2108,13 @@ San Marino, Spagna.
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Europa sud-orientale
 
 Albania, Armenia, Bosnia-Erzegovina, Bulgaria, Cipro,
-Croazia, Georgia, Grecia, Montenegro, ex Repubblica
-jugoslava di Macedonia, Repubblica di Moldova,
-Romania, Serbia, Turchia.
+Croazia, Georgia, Grecia, Montenegro, Macedonia del
+Nord, Repubblica di Moldova, Romania, Serbia, Turchia.
 
 Europa meridionale
 
@@ -2138,7 +2131,7 @@ Svalbard.
 Atlantico orientale
 
 Litorale atlantico dell’Europa e dell’Africa settentrionale
-dalla Norvegia settentrionale al Marocco.
+dal nord dalla Norvegia settentrionale al Marocco.
 
 Siberia occidentale
 
@@ -2157,8 +2150,8 @@ Mediterraneo orientale
 
 Albania, Bosnia-Erzegovina, Cipro, Croazia, Egitto,
 Grecia, Israele, Libano, Libia, Montenegro, Repubblica
-Araba Siriana, ex Repubblica jugoslava di Macedonia,
-Serbia, Slovenia, Turchia.
+Araba Siriana, Macedonia del Nord, Serbia, Slovenia,
+Turchia.
 
 Mar Nero
 
@@ -2256,7 +2249,7 @@ della colonna A e contrassegnate con un asterisco possono continuare a
 essere cacciate sulla base di un’utilizzazione sostenibile. Detta utilizzazione
 sostenibile deve essere eseguita nel quadro delle disposizioni speciali di un
 piano d’azione internazionale stabilito per specie che cercherà di realizzare
-i principi di gestione adattativa dei prelievi (cfr. paragrafo 2.1.2 dell’Allegato 3 dell’Accordo).
+i principi di gestione adattativa dei prelievi (cfr. paragrafo 2.1.1 dell’Allegato 3 dell’Accordo).
 
 Note
 1. I dati relativi alle popolazioni utilizzati nella tabella 1 corrispondono, nella
@@ -2275,9 +2268,9 @@ obblighi previsti dal Piano d’azione si riferiscono alla categoria più rigida
 
 0.451.47
 
-Popolazioni
+Protezione della natura, del paesaggio degli animali
 
-Protezione della natura e del paesaggio
+Popolazioni
 
 A
 
@@ -2299,7 +2292,7 @@ Dendrocygna bicolor (Anatra fischiatrice fulva)
 – Africa E e S
 
 1
-(1)
+2c
 
 Thalassornis leuconotus leuconotus (Anatra dorso
 bianco)
@@ -2313,8 +2306,8 @@ Oxyura maccoa (Gobbo maccoa)
 – Africa E
 – Africa S
 
-1c
-1c
+1b/1c
+1b/1c
 
 Oxyura leucocephala (Gobbo rugginoso)
 – Mediterraneo O (Spagna e Marocco)
@@ -2332,7 +2325,7 @@ Cygnus olor (Cigno reale)
 
 1
 1
-2a/2d
+1
 
 Cygnus cygnus (Cigno selvatico)
 – Islanda/Regno Unito e Irlanda
@@ -2362,7 +2355,7 @@ Branta bernicla hrota (Oca colombaccio)
 38
 
 2b
-1c
+2
 3a
 
 0.451.47
@@ -2385,7 +2378,7 @@ B
 1
 3a
 1
-1a/1b/3a/3c
+1a/1b/3a
 
 Anser anser anser (Oca selvatica)
 – Islanda/Regno Unito e Irlanda
@@ -2423,7 +2416,7 @@ Anser brachyrhynchus (Oca zamperosse)
 – Groenlandia E e Islanda/Regno Unito
 – Svalbard/Europa NO
 
-2a
+1
 1
 
 Anser albifrons albifrons (Oca lombardella)
@@ -2432,7 +2425,10 @@ Anser albifrons albifrons (Oca lombardella)
 – Siberia O/Mar Nero e Turchia
 – Siberia N/Mar Caspio e Iraq
 
-2
+1
+1
+1
+1
 
 Anser albifrons flavirostris (Oca lombardella)
 – Groenlandia/Irlanda e Regno Unito
@@ -2447,7 +2443,7 @@ Anser erythropus (Oca lombardella minore)
 1a/1b/1c
 
 Clangula hyemalis (Moretta codona)
-– Islanda e Groenlandia (Br)18
+– Islanda e Groenlandia (Br)
 – Siberia O/Europa N (Br)
 
 1b
@@ -2455,23 +2451,16 @@ Clangula hyemalis (Moretta codona)
 
 Somateria spectabilis (Re degli edredoni)
 – Groenlandia E, Europa NE e Siberia O
-18
 
 C
 
 1
-1
-1
-
-1
-
-Durante la stagione invernale esistono sovrapposizioni significative fra le popolazioni.
 
 39
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Popolazioni
 
@@ -2481,8 +2470,13 @@ Somateria mollissima mollissima (Edredone)
 – Baltico, Danimarca e Paesi Bassi
 – Norvegia e Russia
 
-1
-1
+4
+4
+
+Somateria mollissima borealis (Edredone)
+– Svalbard e Terra di Francesco Giuseppe (rip)
+
+4
 
 Polysticta stelleri (Edredone di Steller)
 – Siberia O/Europa NE
@@ -2499,6 +2493,47 @@ Melanitta fusca (Orco marino)
 Melanitta nigra (Orchetto marino)
 – Siberia O ed Europa N/Europa O e Africa NO
 
+1
+1
+1
+1
+1
+2
+1
+
+Mergus merganser merganser (Smergo maggiore)
+– Europa NO ed Europa centrale (svern)
+– Europa NE/Mar Nero
+– Siberia O/Mar Caspio
+
+2
+2
+
+Mergus serrator (Smergo minore)
+– Europa NO e centrale (svern)
+– Europa NE/Mar Nero e Mediterraneo
+– Siberia O/Asia SO e Asia centrale
+
+3c
+3c
+1c
+
+Alopochen aegyptiaca (Oca egiziana)
+– Africa O
+– Africa E e S
+Tadorna tadorna (Volpoca)
+– Europa NO
+– Mar Nero e Mediterraneo
+– Asia O e Mar Caspio/Iran e Iraq
+Tadorna ferruginea (Casarca)
+– Africa NO
+– Mediterraneo E e Mar Nero/Africa NE
+– Westasien und Kaspisches Meer/Iran und Irak
+
+40
+
+C
+
 2a
 
 Bucephala clangula clangula (Quattrocchi)
@@ -2506,60 +2541,6 @@ Bucephala clangula clangula (Quattrocchi)
 – Europa NE/Adriatico
 – Siberia O ed Europa NE
 – Siberia O/Mar Caspio
-
-Mergus merganser merganser (Smergo maggiore)
-– Europa NO ed Europa centrale (svern)
-– Europa NE/Mar Nero
-– Siberia O/Mar Caspio
-Mergus serrator (Smergo minore)
-– Europa NO e centrale (svern)
-– Europa NE/Mar Nero e Mediterraneo
-– Siberia O/Asia SO e Asia centrale
-Alopochen aegyptiaca (Oca egiziana)
-– Africa O
-– Africa E e S
-
-1
-1
-1
-1
-3a
-2
-1
-1
-2
-2
-3c
-1
-1c
-1c
-1
-
-Tadorna tadorna (Volpoca)
-– Europa NO
-– Mar Nero e Mediterraneo
-– Asia O e Mar Caspio/Iran e Iraq
-
-3c
-
-Tadorna ferruginea (Casarca)
-– Africa NO
-– Mediterraneo E e Mar Nero/Africa NE
-– Westasien und Kaspisches Meer/Iran und Irak
-
-1c
-2
-3c
-
-40
-
-C
-
-2c/2d
-
-Somateria mollissima borealis (Edredone)
-– Svalbard e Terra di Francesco Giuseppe (rip)
-
 Mergellus albellus (Pesciaiola)
 – Europa NO ed Europa centrale (svern)
 – Europa NE/Mar Nero e Mediterraneo E
@@ -2567,8 +2548,16 @@ Mergellus albellus (Pesciaiola)
 
 B
 
+1
+
+1c
+1
 2a
 1
+3c
+1c
+1
+3c
 
 0.451.47
 
@@ -2581,23 +2570,25 @@ A
 Tadorna cana (Casarca sudafricana)
 – Africa S
 
-3c
+B
+
+C
+
+1
 
 Plectropterus gambensis gambensis (Oca dello
 sperone)
 – Africa O
 – Africa E (dal Sudan allo Zambia)
 
-B
-
-C
-
 1
 1
 
 Plectropterus gambensis niger (Oca dello sperone)
 – Africa S
-3c
+
+(1)
+
 Sarkidiornis melanotos (Oca dal bernoccolo)
 – Africa O
 – Africa S ed E
@@ -2610,7 +2601,7 @@ Nettapus auritus (Oca pigmea africana)
 
 1c
 
-1
+(2c)
 
 (1)
 
@@ -2625,12 +2616,13 @@ Netta rufina (Fistione turco)
 – Europa SO ed Europa centrale/Mediterraneo O
 – Mar Nero e Mediterraneo E
 – Asia O e centrale/Asia SO
-Netta erythrophthalma brunnea (Fistione meridionale)
-– Africa S ed E
 
 1
-3c
+1
 2c
+
+Netta erythrophthalma brunnea (Fistione meridionale)
+– Africa S ed E
 
 3c
 
@@ -2638,41 +2630,52 @@ Aythya ferina (Moriglione)
 – Europa NE/Europa NO
 – Europa centrale e NE/Mar Nero e Mediterraneo
 – Siberia O/Asia SO
+
+1b
+1b16
+1b
+
 Aythya nyroca (Moretta tabaccata)
 – Mediterraneo O/Africa N e O
 – Europa E/Mediterraneo E e Africa saheliana
 – Asia O/Asia SO e Africa NE
+
+1a/1c
+1a
+1a
+
 Aythya fuligula (Moretta)
 – Europa NO (svern)
 – Europa centrale, Mar Nero e Mediterraneo
 (svern)
 – Siberia O/Asia SO e Africa NE
-Aythya marila marila (Moretta grigia)
-– Europa N/Europa O
-– Siberia O/Mar Nero e Mar Caspio
+16
 
-2c
-2c
-2c
-1a/1c
-1a/4
-1a/3c
+1
 1
 2c
-2c
-2c
-1
+
+Il 18 feb. 2019 la Svizzera ha presentato una riserva secondo l’art. X dell’Acc. poiché la
+procedura interna d’approvazione per questo emendamento, quale è stata adottata alla settima Conferenza delle Parti, non è stata conclusa.
+
 41
 
 0.451.47
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio degli animali
 
 Popolazioni
 
 A
 
+Aythya marila marila (Moretta grigia)
+– Europa N/Europa O
+– Siberia O/Mar Nero e Mar Caspio
+
 B
+
+2c
+2c
 
 Spatula querquedula (Marzaiola)
 – Siberia O ed Europa/Africa O
@@ -2681,6 +2684,8 @@ Spatula hottentota (Anatra ottentotta)
 – Bacino del lago Ciad
 – Africa E (da sud allo Zambia N)
 – Africa S (da nord allo Zambia S)
+
+C
 
 1
 (1)
@@ -2695,7 +2700,7 @@ Spatula clypeata (Mestolone)
 
 1
 1
-2c
+1
 
 Mareca strepera strepera (Canapiglia)
 – Europa NO
@@ -2708,11 +2713,12 @@ Mareca strepera strepera (Canapiglia)
 
 Mareca penelope (Fischione)
 – Siberia O ed Europa NE/Europa NO
-– Siberia O ed Europa NE/Mar Nero e Mediterraneo
+– Siberia O ed Europa NE/Mar Nero
+e Mediterraneo
 – Siberia O/Asia SO e Africa NE
 
-1
-1
+2c
+2c
 2c
 
 Anas undulata undulata (Anatra ondulata)
@@ -2725,6 +2731,12 @@ Anas platyrhynchos platyrhynchos (Germano reale)
 – Europa N/Mediterraneo O
 – Europa E/Mar Nero e Mediterraneo E
 – Siberia O/Asia SO
+
+1
+1
+1
+1
+
 Anas capensis (Alzavola del capo)
 – Africa E (Rift Valley)
 – Bacino del lago Ciad
@@ -2733,28 +2745,15 @@ Anas erythrorhyncha (Anatra beccorosso)
 – Africa S
 – Africa E
 – Madagascar
-Anas acuta (Codone)
-– Europa NO
-– Siberia O, Europa NE ed E/Europa S e Africa O
-– Siberia O/Asia SO e Africa E
 
 42
 
-C
-
-1
-1
-2c
-2c
 1c
 1c
 1
 1
 1
 2
-1
-1
-2c
 
 0.451.47
 
@@ -2764,14 +2763,24 @@ Popolazioni
 
 A
 
-Anas crecca crecca (Alzavola)
+Anas acuta (Codone)
 – Europa NO
-– Siberia O ed Europa NE/Mar Nero e Mediterraneo
-– Siberia O/Asia SO e Africa NE
+– Siberia O, Europa NE ed E/Europa S e Africa O
+– Siberia O/Asia SO e Africa E
 
 B
 
 C
+
+1
+1
+2c
+
+Anas crecca crecca (Alzavola)
+– Europa NO
+– Siberia O ed Europa NE/Mar Nero
+e Mediterraneo
+– Siberia O/Asia SO e Africa NE
 
 1
 1
@@ -2787,7 +2796,7 @@ Podiceps grisegena grisegena (Svasso collorosso)
 
 1
 1
-3c
+1
 2
 
 Podiceps cristatus cristatus (Svasso maggiore)
@@ -2809,22 +2818,39 @@ Podiceps auritus auritus (Svasso cornuto)
 – Europa NE (becco piccolo)
 – Mar Caspio e Asia S (svern)
 
-1c
-2
-1c
-
-1
-1
+1b/1c
+1b/2
+1b/1c
 
 Podiceps nigricollis nigricollis (Svasso piccolo)
 – Europa/Europa S e O e Africa N
 – Asia O/Asia SO e S
+
+3c
+
 Podiceps nigricollis gurneyi (Svasso piccolo)
 – Africa S
 
-1
-1
 2
+
+1
+1
+
+1
+
+43
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
+B
+
+C
 
 Famiglia PHOENICOPTERIDAE (Fenicotteri)
 Phoenicopterus roseus (Fenicottero)
@@ -2834,36 +2860,20 @@ Phoenicopterus roseus (Fenicottero)
 – Mediterraneo O
 – Mediterraneo E
 – Asia SO e S
-
-3a
-3a
-2a
-2a
-2a
-2a
-
-43
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
 Phoeniconaias minor (Fenicottero minore)
 – Africa O
 – Africa E
 – Africa S (fino al Madagascar)
 
-2
-4
 3a
-
-B
-
-C
+3a/3c
+2a
+2a
+2a
+2a
+3a
+(3c)
+4
 
 Famiglia PHAETHONTIDAE (Fetonti)
 Phaethon aetherus aethereus (Fetonte beccorosso)
@@ -2876,7 +2886,8 @@ Phaethon aetherus indicus (Fetonte beccorosso)
 
 1c
 
-Phaethon rubricauda rubricauda (Fetonte codarossa)
+Phaethon rubricauda rubricauda (Fetonte
+codarossa)
 – Oceano Indiano
 
 1
@@ -2914,7 +2925,21 @@ Sarothrura ayresi (Schiribilla alibianche)
 Rallus aquaticus aquaticus (Porciglione)
 – Europa e Africa N
 
-2c
+44
+
+(1)
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
+
+B
+
+C
 
 Rallus aquaticus korejewi (Porciglione)
 – Siberia O/Asia SO
@@ -2936,24 +2961,10 @@ Crex crex (Re di quaglie)
 
 1
 
-44
-
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
-
-A
-
 Porzana porzana (Voltolino)
 – Europa/Africa
 
-B
-
-C
-
-2d
+1
 
 Zapornia flavirostra (Schiribilla nera africana)
 – Africa subsahariana
@@ -2978,7 +2989,7 @@ Amaurornis marginalis (Schiribilla striata)
 Porphyrio alleni (Pollo sultano di Allen)
 – Africa subsahariana
 
-(1)
+(2c)
 
 Gallinula chloropus chloropus (Gallinella d’acqua)
 – Europa e Africa N
@@ -3015,11 +3026,21 @@ grigia)
 
 1b/1c
 
+45
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
 Balearica regulorum gibbericeps (Gru coronata
 grigia)
 – Africa E (dal Kenya al Mozambico)
 
-1b/3c
+1b/2c
 
 Balearica pavonina pavonina (Gru pavonina)
 – Africa O (dal Senegal al Ciad)
@@ -3036,16 +3057,6 @@ Leucogeranus leucogeranus (Gru siberiana)
 
 1a/1b/1c
 
-45
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
 Bugeranus carunculatus (Gru caruncolata)
 – Africa centrale e S
 
@@ -3054,17 +3065,17 @@ Bugeranus carunculatus (Gru caruncolata)
 Anthropoides paradiseus (Gru del Paradiso)
 – Estremità Africa S
 
-1b/3c
+1b
 
 Anthropoides virgo (Gru damigella)
 – Mar Nero (Ucraina)/Africa NE
-– Turchia (rip)
+
+1c
+
 – Kalmykia/Africa NE
 
 C
 
-1c
-1c
 1
 
 Grus grus grus (Gru)
@@ -3087,14 +3098,10 @@ Famiglia GAVIIDAE (Strolaghe)
 Gavia stellata (Strolaga minore)
 – Europa NO (svern)
 – Mar Caspio, Mar Nero e Mediterraneo E (svern) 1c
-
-2c
-
 Gavia arctica arctica (Strolaga mezzana)
 – Europa N e Siberia O/Europa
 – Siberia centrale/Mar Caspio
 
-2c
 1c
 
 Gavia immer (Strolaga maggiore)
@@ -3107,12 +3114,30 @@ Gavia adamsii (Strolaga beccogiallo)
 
 1c
 
+46
+
+(1)
+
+2c
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
+
+B
+
+C
+
 Famiglia SPHENISCIDAE (Pinguini)
 Spheniscus demersus (Pinguino africano; pinguino
 del Capo)
 – Africa S
 
-1b
+1b/3c
 
 Famiglia CICONIIDAE (Cigogne)
 Leptoptilos crumenifer (Marabù africano)
@@ -3125,27 +3150,17 @@ Mycteria ibis (Tantalo africano)
 
 1
 
-46
-
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
-
-A
-
-B
-
 Anastomus lamelligerus lamelligerus (Anastomo
 africano)
 – Africa subsahariana
+
+1
+
 Ciconia nigra (Cicogna nera)
 – Africa S
 – Europa SO/Africa O
 – Europa centrale ed E/Africa subsahariana
 
-1
 1c
 1c
 1
@@ -3165,8 +3180,6 @@ Ciconia ciconia ciconia (Cicogna bianca)
 – Europa O e Africa NO/Africa subsahariana
 – Europa centrale ed E/Africa subsahariana
 – Asia O/Asia SO
-
-C
 
 1c
 2b
@@ -3198,6 +3211,18 @@ Platalea leucorodia archeri (Spatola)
 
 1c
 
+2
+
+47
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
 Threskiornis aethiopicus (Ibis sacro)
 – Africa subsahariana
 – Iraq e Iran
@@ -3211,45 +3236,28 @@ Geronticus eremita (Ibis eremita)
 1a/1b/1c
 1a/1b/1c
 
+B
+
+C
+
+1
+
 Plegadis falcinellus (Mignattaio)
 – Africa subsahariana (rip)
 – Mar Nero e Mediterraneo/Africa O
 – Asia SO/Africa E
 
-2
-
 1
-
 1
-3c
 (1)
 
-47
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
-B
-
+Famiglia ARDEIDAE (Aironi, tarabusi, nitticore)
 Botaurus stellaris stellaris (Tarabuso)
 – Europa O, Africa NO (rip)
 1c
 – Europa centrale ed E/Mar Nero e Mediterraneo E
 (rip)
 – Asia SO (svern)
-
-2c
-1
-
-C
-
-Famiglia ARDEIDAE (Aironi, tarabusi, nitticore)
-
 Botaurus stellaris capensis (Tarabuso)
 – Africa S
 Ixobrychus minutus minutus (Tarabusino)
@@ -3257,9 +3265,12 @@ Ixobrychus minutus minutus (Tarabusino)
 – Europa centrale ed E, Mar Nero e Mediterraneo E/Africa sub sahariana
 – Asia O e SO/Africa sub sahariana
 
+1
+1
+
 1c
 2
-2c
+1
 (1)
 
 Ixobrychus minutus payesii (Tarabusino)
@@ -3289,34 +3300,17 @@ Ardeola ralloides ralloides (Sgarza ciuffetto)
 
 (1)
 
+Ardeola ralloides paludivaga (Sgarza ciuffetto)
+– Africa subsahariana e Madagascar
+48
+
 1
 1
 
 1c
 3c
 
-Ardeola ralloides paludivaga (Sgarza ciuffetto)
-– Africa subsahariana e Madagascar
-Ardeola idae (Sgarza del Madagascar)
-– Madagascar e Aldabra/Africa centrale ed E
-Ardeola rufiventris (Sgarza rufiventre)
-– Africa centrale, E e S
-Bubulcus ibis ibis (Airone guardabuoi)
-– Africa S
-– Africa tropicale
-– Europa SO
-– Africa NO
-– Mediterraneo E e Asia SO
-48
-
 (1)
-1a/1b/1c
-(1)
-1
-1
-1
-1
-1
 
 0.451.47
 
@@ -3326,18 +3320,41 @@ Popolazioni
 
 A
 
+Ardeola idae (Sgarza del Madagascar)
+– Madagascar e Aldabra/Africa centrale ed E
+
+1a/1b/1c
+
+Ardeola rufiventris (Sgarza rufiventre)
+– Africa centrale, E e S
+
+B
+
+(1)
+
+Bubulcus ibis ibis (Airone guardabuoi)
+– Africa S
+– Africa tropicale
+– Europa SO
+– Africa NO
+– Mediterraneo E e Asia SO
+
+2c
+(1)
+1
+1
+1
+
 Ardea cinerea cinerea (Airone cenerino)
 – Africa subsahariana
 – Europa N e O
 – Europa centrale ed E
 – Asia O e SO (rip)
 
-B
-
 1
 1
 1
-1
+(1)
 
 Ardea melanocephala (Airone testanera)
 – Africa subsahariana
@@ -3346,18 +3363,21 @@ Ardea purpurea purpurea (Airone rosso)
 – Europa O e Mediterraneo O/Africa O
 – Europa E, Mar Nero e Mediterraneo O/Africa
 subsahariana
+– Asia SO
+
+(1)
+(3c)
+1
+2c
+(2)
+
 Ardea alba alba (Airone bianco maggiore)
 – Europa O, Europa centrale e SE/Mar Nero e
 Mediterraneo
 – Asia O/Asia SO
 
-(1)
 1
-3c
-(2c)
-
 1
-3c
 
 Ardea alba melanorhynchos (Airone bianco
 maggiore)
@@ -3377,21 +3397,28 @@ Egretta ardesiaca (Airone nero)
 
 Egretta vinaceigula (Garzetta collobruno)
 – Africa centro-S
-
-C
-
-1b/1c
-
 Egretta garzetta garzetta (Garzetta comune)
 – Africa subsahariana
 – Europa O, Africa NO
 – Europa centrale ed E, Mar Nero, Mediterraneo E
 – Asia O/Asia SO, Africa NE ed E
 
+C
+
+1b/1c
 (1)
 1
 1
 (1)
+49
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
 
 Egretta gularis gularis (Airone schistaceo)
 – Africa O
@@ -3410,16 +3437,6 @@ Egretta gularis dimorpha (Airone schistaceo)
 
 2
 
-49
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
 B
 
 C
@@ -3435,11 +3452,14 @@ Pelecanus crispus (Pellicano riccio)
 – Mar Nero e Mediterraneo (svern)
 – Asia SO e Asia S (svern)
 
-1a/1b/1c
-1a/1b/1c
+1a/1c
+1a/2
 
 Pelecanus rufescens (Pellicano rossiccio)
 – Africa tropicale e Arabia SO
+
+1
+
 Pelecanus onocrotalus (Pellicano comune)
 – Africa S
 – Africa O
@@ -3448,9 +3468,10 @@ Pelecanus onocrotalus (Pellicano comune)
 
 1
 1
-1
 2c
-1a/3c
+1
+
+1a
 
 Famiglia FREGATIDAE (Fregate)
 Fregata ariel iredalei (Fregata ariel)
@@ -3479,21 +3500,7 @@ Sula dactylatra melanops (Sula mascherata)
 
 3c
 
-Famiglia PHALACROCORACIDAE (Cormorani)
-Microcarbo coronatus (Cormorano coronato)
-– Africa costiera SO
-Microcarbo pygmaeus (Marangone minore)
-– Mar Nero e Mediterraneo
-– Asia SO
-Phalacrocorax carbo carbo (Cormorano comune)
-– Europa NO
-
 50
-
-1c
-1
-1
-1
 
 0.451.47
 
@@ -3504,6 +3511,31 @@ Popolazioni
 A
 
 B
+
+C
+
+Famiglia PHALACROCORACIDAE (Cormorani)
+Microcarbo coronatus (Cormorano coronato)
+– Africa costiera SO
+
+1c
+
+Microcarbo pygmaeus (Marangone minore)
+– Mar Nero e Mediterraneo
+– Asia SO
+Phalacrocorax aristotelis desmarestii (Marangone
+dal ciuffo)
+– Mediterraneo O (Croazia, Mare Adriatico) (rip)
+
+1
+1
+
+1c
+
+Phalacrocorax carbo carbo (Cormorano comune)
+– Europa NO
+
+1
 
 Phalacrocorax carbo sinensis (Cormorano comune)
 – Europa N e Europa centrale
@@ -3521,8 +3553,6 @@ Phalacrocorax carbo lucidus (Cormorano comune)
 2
 Phalacrocorax capensis (Cormorano del Capo)
 – Africa costeria S
-
-C
 
 1
 1
@@ -3546,7 +3576,7 @@ Burhinus senegalensis (Occhione del Senegal)
 – Africa NE ed E
 
 1
-1
+(3c)
 
 Famiglia PLUVIANIDAE (Guardiano dei coccodrilli)
 Pluvianus aegyptius (Guardiano dei coccodrilli)
@@ -3557,6 +3587,20 @@ Pluvianus aegyptius (Guardiano dei coccodrilli)
 (1)
 1c
 1c
+
+51
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
+B
+
+C
 
 Famiglia HAEMATOPODIDAE (Beccacce di mare)
 Haematopus moquini (Beccaccia di mare nera
@@ -3569,27 +3613,11 @@ Haematopus ostralegus ostralegus (Beccaccia di
 mare)
 – Europa/Europa S e O e Africa NO
 
-2c
+4
 
 Haematopus ostralegus longipes (Beccaccia di mare)
 – Europa SE e Asia O/Asia SO e Africa NE
-
-2c
-
-51
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
-B
-
-C
-
+4
 Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia)
 Recurvirostra avosetta (Avocetta)
 – Africa S
@@ -3620,8 +3648,8 @@ Africa N
 (1)
 
 Famiglia CHARADRIIDAE (Pivieri, pavoncelle)
-Pluvialis squatarola (Pivieressa)
-– Siberia O e Canada/Europa O e Africa O
+Pluvialis squatarola squatarola (Pivieressa)
+– Siberia O/Europa O e Africa O
 – Siberia E e centrale/Asia SO, Africa E e S
 
 1
@@ -3647,17 +3675,34 @@ Africa NE
 
 (1)
 
+52
+
+1
+1
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
+
 Eudromias morinellus (Piviere tortolino)
 – Europa/Africa NO
 – Asia/Medio Oriente
+
+3c
+
+B
+
+C
+
+(1)
+
 Charadrius hiaticula hiaticula (Corriere grosso)
 – Europa N/Europa e Africa N
 
-1
-1
-
-3c
-(1)
 1
 
 Charadrius hiaticula psammodromus (Corriere
@@ -3671,18 +3716,6 @@ Charadrius hiaticula tundrae (Corriere grosso)
 
 (1)
 
-52
-
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
-
-A
-
-B
-
 Charadrius dubius curonicus (Corriere piccolo)
 – Europa e Africa NO/Africa O
 – Asia O e SO/Africa E
@@ -3695,24 +3728,27 @@ Charadrius pecuarius (Corriere di Kittlitz)
 – Africa O
 
 (1)
-(1)
 
 Charadrius tricollaris (Corriere dei tre collari)
 – Africa S ed E
 
 1
 
+(1)
+
 Charadrius forbesi (Corriere di Forbes)
 – Africa O e centrale
 
 2
 
-Charadrius marginatus hesperius (Corriere marginato)
+Charadrius marginatus hesperius (Corriere
+marginato)
 – Africa O
 
 2
 
-Charadrius marginatus mechowi (Corriere marginato)
+Charadrius marginatus mechowi (Corriere
+marginato)
 – Africa interna E e centrale
 
 2
@@ -3721,8 +3757,6 @@ Charadrius alexandrinus alexandrinus (Fratino)
 – Europa O e Mediterraneo O/Africa O
 – Mar Nero e Mediterraneo E/Sahel E
 – Asia centrale e SO/Asia SO e Africa NE
-
-C
 
 1
 3c
@@ -3737,14 +3771,24 @@ Charadrius pallidus venustus (Corriere delle sabbie)
 Charadrius mongolus pamirensis (Corriere della
 Mongolia)
 – Asia centrale, Asia O/Asia SO e Africa E
-
-1
-
 Charadrius leschenaultii leschenaultii (Corriere
 di Leschenault)
 – Asia centrale/Africa O e S
 
+1
+
 (1)
+53
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
+B
 
 Charadrius leschenaultii columbinus (Corriere
 di Leschenault)
@@ -3752,25 +3796,18 @@ di Leschenault)
 Charadrius leschenaultii scythicus (Corriere
 di Leschenault)
 – Mar Caspio e Asia SO/Arabia e Africa NE
+
+(1)
+
 Charadrius asiaticus (Corriere asiatico)
 – Europa SE e Asia O/Africa E e centro-S
+
+3c
+
 Vanellus vanellus (Pavoncella)
 – Europa/Asia O/Europa, Africa N e Asia SO
 
-(1)
-3c
-1
-53
-
-0.451.47
-
-Popolazioni
-
-Protezione della natura e del paesaggio
-
-A
-
-B
+4
 
 Vanellus spinosus (Pavoncella spinosa)
 – Mar Nero e Mediterraneo (rip)
@@ -3810,7 +3847,7 @@ Vanellus senegallus lateralis (Pavoncella
 del Senegal)
 – Africa E e SO
 
-1
+(3c)
 
 Vanellus superciliosus (Pavoncella pettobruno)
 – Africa centrale e O
@@ -3818,22 +3855,32 @@ Vanellus superciliosus (Pavoncella pettobruno)
 (1c)
 
 Vanellus gregarius (Pavoncella gregaria)
-– Europa SE e Asia O/Africa NE
-– Repubbliche centro-asiatiche/India NO
+– Asia centrale/S, Asia SO, Africa NE
 
 1a/1b/2
-1a/1b/1c
 
 Vanellus leucurus (Pavoncella codabianca)
-– Asia SO/Asia SO e Africa NE
-– Repubbliche centro-asiatiche/Asia S
+– Asia centrale & Asia SO/Africa NE, Asia SO & S
 
-C
+54
+
+(2c)
 
 1
 
-2
-(1)
+C
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
+
+B
+
+C
 
 Famiglia SCOLOPACIDAE (Beccacce, beccaccini, piovanelli, falaropi e affini)
 Numenius phaeopus phaeopus (Chiurlo piccolo)
@@ -3849,22 +3896,17 @@ Numenius phaeopus islandicus (Chiurlo piccolo)
 1
 
 Numenius phaeopus alboaxillaris (Chiurlo piccolo)
-– Asia SO/Africa E
+– N-Mar Caspio/Africa E
 1c
+Numenius phaeopus rogachevae (Chiurlo piccolo)
+– Siberia centrale (rip)
+
+(1)
+
 Numenius tenuirostris (Chiurlottello)
 – Siberia centrale/Mediterraneo e Asia SO
 
-54
-
 1a/1b/1c
-
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
-
-A
 
 Numenius arquata arquata (Chiurlo maggiore)
 – Europa/Europa, Africa N e O
@@ -3879,22 +3921,28 @@ Numenius arquata suschkini (Chiurlo maggiore)
 Numenius arquata orientalis (Chiurlo maggiore)
 – Siberia O/Asia SO, Africa E e S
 
-3c
+4
 
 Limosa lapponica lapponica (Pittima minore)
 – Europa N/Europa O
 
-2a/2c
-(1)
+4
+
+Limosa lapponica taymyrensis (Pittima minore)
+– Siberia O/Africa O e SO
+– Siberia centrale/Asia S e SO e Africa E
+
+4
+4
 
 Limosa limosa limosa (Pittima reale)
 – Europa O/Africa NO e O
 – Europa E/Africa N
 – Asia centrale e O/Asia SO e Africa E
 
-4
 3c
-4
+3c
+3c
 
 Limosa limosa islandica (Pittima reale)
 – Islanda/Europa O
@@ -3904,41 +3952,39 @@ Limosa limosa islandica (Pittima reale)
 Arenaria interpres interpres (Voltapietre)
 – Canada NE e Groenlandia/Europa O e Africa NO
 – Europa N/Africa O
+3c
 – Siberia O e centrale/Asia SO, Africa E e S
+Calidris tenuirostris (Piovanello beccosottile)
+– Siberia E/Asia SO e Asia meridionale O
 
-1
-1
-(1)
 1a/1b/1c
 
 Calidris canutus canutus (Piovanello maggiore)
 – Siberia N/Africa O e S
 
-2a/2c
+4
+
+1
+(2c)
+
+55
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
 
 Calidris canutus islandica (Piovanello maggiore)
 – Canada NE e Groenlandia/Europa O
 
-2a
+4
 
 Calidris pugnax (Combattente)
 – Europa N e Siberia O/Africa O
 – Siberia N/Asia SO, Africa E e S
-
-2c
-1
-
-Calidris falcinellus falcinellus (Gambecchio frullino)
-– Europa N/Asia SO e Africa
-
-2c
-
-Calidris ferruginea (Piovanello)
-– Siberia O/Africa O
-– Siberia centrale/Asia SO, Africa E e S
-
-2c
-2c
 
 Calidris temminckii (Gambecchio nano)
 – Fennoscandia/Africa N e O
@@ -3946,33 +3992,22 @@ Calidris temminckii (Gambecchio nano)
 
 C
 
-2a
+2c
+1
 
-Limosa lapponica taymyrensis (Pittima minore)
-– Siberia O/Africa O e SO
-– Siberia centrale/Asia S e SO e Africa E
-
-Calidris tenuirostris (Piovanello beccosottile)
-– Siberia E/Asia SO e Asia meridionale O
+Calidris falcinellus falcinellus (Gambecchio frullino)
+– Europa N/Asia SO e Africa
+Calidris ferruginea (Piovanello)
+– Siberia O/Africa O
+– Siberia centrale/Asia SO, Africa E e S
 
 B
 
+2c
+4
+4
 3c
 (1)
-
-55
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
-B
-
-C
 
 Calidris alba alba (Piovanello tridattilo)
 – Europa dell’Atlantico E, Africa O e S (svern)
@@ -4032,15 +4067,28 @@ Gallinago stenura (Beccaccino strenuo)
 Gallinago media (Croccolone)
 – Scandinavia/probabilmente Africa O
 – Siberia O ed Europa NE/Africa SE
+56
 
-2
 4
+4
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
 
 Gallinago gallinago gallinago (Beccaccino)
 – Europa/Europa S e O e Africa NO
 – Siberia O/Asia SO e Africa
 
-1
+B
+
+C
+
+2c
 1
 
 Gallinago gallinago faeroeensis (Beccaccino)
@@ -4051,66 +4099,47 @@ Gallinago gallinago faeroeensis (Beccaccino)
 Lymnocryptes minimus (Frullino)
 – Europa N/Europa S e O e Africa O
 – Siberia O/Asia SO e Africa NE
-– Europa E e Siberia O/Africa centrale, E e S
 
-2b
+1
+1
 
 Phalaropus lobatus (Falaropo beccosottile)
 – Eurasia O/Mare Arabico
-Phalaropus fulicarius (Falaropo beccolargo)
-– Canada e Groenlandia/costa atlantica dell’Africa
-56
 
 1
-1
-(1)
-1
+
+Phalaropus fulicarius (Falaropo beccolargo)
+– Canada e Groenlandia/costa atlantica dell’Africa
 
 2c
 
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
-
-A
-
-B
-
 Xenus cinereus (Piro-piro terek)
 – Europa NE e Siberia O/Asia SO, Africa E e S
-
-C
 
 1
 
 Actitis hypoleucos (Piro-piro piccolo)
 – Europa O e centrale/Africa O
+– Europa E e Siberia O/Africa centrale, E e S
 
 2c
+(1)
 
 Tringa ochropus (Piro-piro culbianco)
 – Europa N/Europa S e O, Africa O
 – Siberia O/Asia SO, Africa NE ed E
-
-1
-(1)
-
 Tringa erythropus (Totano moro)
 – Europa N/Europa S, Africa N e O
 – Siberia O/Asia SO, Africa NE ed E
 
-(1)
+1
+(2c)
+3c
 (1)
 
 Tringa nebularia (Pantana)
 – Europa N/ Europa SO, Africa NO e O
 – Siberia O/Asia SO, Africa E e S
-
-1
-(1)
-
 Tringa totanus totanus (Pettegola)
 – Europa N (rip)
 – Europa centrale ed E (rip)
@@ -4119,6 +4148,8 @@ Francia
 3c
 
 1
+(1)
+2c
 2c
 
 Tringa totanus robusta (Pettegola)
@@ -4138,12 +4169,26 @@ Tringa glareola (Piro-piro boschereccio)
 1
 (1)
 
+57
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
 Tringa stagnatilis (Albastrello)
 – Europa E/Africa O e centrale
 – Asia O/Asia SO, Africa E e S
 
+B
+
+C
+
 (1)
-3c
+1
 
 Famiglia DROMADIDAE (Dromas)
 Dromas ardeola (Droma)
@@ -4163,19 +4208,6 @@ Glareola nordmanni (Pernice di mare orientale)
 2
 (1)
 4
-57
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
-B
-
-C
 
 Glareola ocularis (Pernice di mare del Madagascar)
 – Madagascar/Africa E
@@ -4204,52 +4236,22 @@ Anous stolidus plumbeigularis (Sterna stolida bruna)
 Anous tenuirostris tenuirostris (Sterna stolida
 minore)
 – dalle isole dell’Oceano Indiano all’Africa E
+
+1
+
 Rynchops flavirostris (Becco a cesoie africano;
 becco a forbice africano)
 – Africa costiera O e Africa centrale
 – Africa E e S
+
+1c
+1c
+
 Hydrocoloeus minutus (Gabbianello)
 – Europa centrale ed E/Europa SO e Mediterraneo O
-– Asia O/Mediterraneo E, Mar Nero e Mar Caspio
-
-1
-
-1c
-1c
-
-1
-(1)
-
-Xema sabini sabini (Xema; gabbiano di Sabine)
-– Canada e Groenlandia/Atlantico SE
-
-(1)
-
-Rissa tridactyla tridactyla (Gabbiano tridattilo)
-
-2c
-
-Larus genei (Gabbiano roseo)
-– Africa O (rip)
-– Mar Nero e Mediterraneo (rip)
-– Asia O, SO e S (rip)
-
-1
-2a
-
-Larus ridibundus (Gabbiano comune)
-– Europa O/Europa O, Mediterraneo O, Africa O
-– Europa E/Mar Nero e Mediterraneo E
-– Asia O/Asia SO e Africa NE
-Larus hartlaubii (Gabbiano di Hartlaub)
-– Africa costiera SO
-
+– Asia O/Mediterraneo E, Mar Nero e Mar Caspio (3c)
 58
 
-1
-2c
-1
-(1)
 1
 
 0.451.47
@@ -4260,14 +4262,47 @@ Popolazioni
 
 A
 
+B
+
+Xema sabini sabini (Xema; gabbiano di Sabine)
+– Canada e Groenlandia/Atlantico SE
+Rissa tridactyla tridactyla (Gabbiano tridattilo)
+– Artico, dal Canada NE a Novaja Zemlja/
+N Atlantico
+
+(1)
+
+1b
+
+Larus genei (Gabbiano roseo)
+– Africa O (rip)
+– Mar Nero e Mediterraneo (rip)
+– Asia O, SO e S (rip)
+
+1
+2/(2c)
+1
+
+Larus ridibundus (Gabbiano comune)
+– Europa O/Europa O, Mediterraneo O, Africa O
+– Europa E/Mar Nero e Mediterraneo E
+– Asia O/Asia SO e Africa NE
+
+2c
+1
+(1)
+
+Larus hartlaubii (Gabbiano di Hartlaub)
+– Africa costiera SO
+
+1
+
 Larus cirrocephalus poiocephalus (Gabbiano
 testagrigia)
 – Africa O
 – Africa centrale ed E e S
 Larus ichthyaetus (Gabbiano di Pallas)
 – Mar Nero e Mar Caspio/Asia SO
-
-B
 
 C
 
@@ -4295,8 +4330,6 @@ Larus audouinii (Gabbiano corso)
 
 1a/3a
 
-1
-
 Larus canus canus (Gavina)
 – Europa NO e centrale/costa atlantica e
 Mediterraneo
@@ -4320,6 +4353,20 @@ Larus fuscus fuscus (Zafferano)
 3c
 
 1
+
+59
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
+B
+
+C
 
 Larus fuscus graellsii (Zafferano)
 – Europa O/Mediterraneo e Africa O
@@ -4346,31 +4393,17 @@ Larus argentatus argentatus (Gabbiano reale
 nordico)
 – Europa N e NO
 
-1
+2c
 
 Larus argentatus argenteus (Gabbiano reale)
 – Islanda ed Europa O
 
 2c
 
-59
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
 Larus armenicus (Gabbiano di Armenia)
 – Arménia, Turchia E e Iran NO
 
-3a
-
-B
-
-C
+3/3c
 
 Larus michahellis (Gabbiano reale)
 – Mediterraneo, Penisola Iberica e Marocco
@@ -4402,7 +4435,7 @@ Larus marinus (Mugnaiaccio)
 
 1
 
-Onychoprion fuscus nubilosa (Sterna scura)
+Onychoprion fuscatus nubilosa (Sterna scura)
 – Mar Rosso, Golfo di Aden, da E al Pacifico
 
 2a
@@ -4421,6 +4454,18 @@ Arabico all’India O
 
 2
 
+60
+
+1
+
+0.451.47
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+
+Popolazioni
+
+A
+
 Sternula albifrons albifrons (Fraticello)
 – Europa N, Mediterraneo (rip)
 – Mediterraneo O/Africa O (rip)
@@ -4428,7 +4473,7 @@ Sternula albifrons albifrons (Fraticello)
 – Mar Caspio (rip)
 
 2
-3b
+3b/3c
 3b/3c
 2
 
@@ -4447,17 +4492,7 @@ Sternula balaenarum (Sterna di Damara)
 – Namibia e Sudafrica/costa atlantica fino al
 Ghana
 
-1c
-
-60
-
-1
-
-0.451.47
-
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
-
-Popolazioni
+1b/1c
 
 Gelochelidon nilotica nilotica (Sterna zampenere)
 – Westeuropa/Westafrika
@@ -4470,35 +4505,20 @@ Hydroprogne caspia (Sterna maggiore)
 – Mar Nero (rip)
 – Mar Caspio (rip)
 
-A
-
-B
-
-C
-
-1
 3c
 2
 1c
 1
-1c
+1
 1c
 2
-
-Chlidonias hybrida hybrida (Mignattino piombato)
-– Europa O e Africa NO (rip)
-– Mar Nero e Mediterraneo E (rip)
-– Mar Caspio (rip)
-
 1
 (1)
 (1)
 
-Chlidonias hybrida delalandii (Mignattino piombato)
-– Africa E (Kenya e Tanzania)
 2
-– Africa S (da Malawi e Zambia al Sudafrica)
-(2)
+1c
+
 Chlidonias leucopterus (Mignattino alibianche)
 – Europa E e Asia O/Africa
 
@@ -4506,27 +4526,50 @@ Chlidonias leucopterus (Mignattino alibianche)
 
 Chlidonias niger niger (Mignattino)
 – Europa e Asia O/costa atlantica dell’Africa
-
-2c
-
 Sterna dougallii dougallii (Sterna del Dougall)
-– Africa S
+– Africa S & Madagascar
 – Africa E
 – Europa (rip)
 
+C
+
+1
+
+Chlidonias hybrida hybrida (Mignattino piombato)
+– Europa O e Africa NO (rip)
+– Mar Nero e Mediterraneo E (rip)
+– Mar Caspio (rip)
+Chlidonias hybrida delalandii (Mignattino piombato)
+– Africa E (Kenya e Tanzania)
+– Africa S (da Malawi e Zambia al Sudafrica)
+
+B
+
+2c
 1c
 2
 1c
 
-Sterna dougallii arideensis (Sterna del Dougall)
-– Madagascar, Seychelles e Mascarene
+61
 
-2
+0.451.47
 
-Sterna dougallii bangsi (Sterna del Dougall)
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
+
+A
+
+Sterna dougallii gracilis (Sterna del Dougall)
+– Seychelles e Mascarene
 – Mare Arabico N (Oman)
 
 1c
+1c
+
+B
+
+C
 
 Sterna hirundo hirundo (Sterna comune)
 – Europa S e O (rip)
@@ -4548,16 +4591,6 @@ Sterna paradisaea (Sterna codalunga)
 
 1
 
-61
-
-0.451.47
-
-Protezione della natura e del paesaggio
-
-Popolazioni
-
-A
-
 Sterna vittata vittata (Sterna antartica)
 – Isole Prince Edward, Marion, Crozet e
 Kerguelen/Sudafrica
@@ -4569,7 +4602,10 @@ Sterna vittata tristanensis (Sterna antartica)
 
 1c
 
-B
+Sterna vittata sanctipauli (Sterna antartica)
+– Amsterdam e St Paul/Africa S
+
+1c
 
 Thalasseus bengalensis bengalensis
 (Sterna di Rüppell)
@@ -4578,8 +4614,6 @@ Thalasseus bengalensis bengalensis
 Thalasseus bengalensis emigratus
 (Sterna di Rüppell)
 – Mediterraneo S/coste dell’Africa NO e O
-
-C
 
 1
 1
@@ -4602,8 +4636,10 @@ Thalasseus maximus albidorsalis (Sterna)
 
 Thalasseus bergii bergii (Beccapesci di Berg)
 – Africa S (Angola–Mozambico)
+– Madagascar e Mozambico/Africa S
 
 2
+1c
 
 Thalasseus bergii velox (Beccapesci di Berg)
 – Mar Rosso e Africa NE
@@ -4613,33 +4649,8 @@ Thalasseus bergii velox (Beccapesci di Berg)
 Thalasseus bergii thalassinus (Beccapesci di Berg)
 – Africa E e Seychelles
 1c
-Thalasseus bergii enigma (Beccapesci di Berg)
-– Madagascar e Mozambico/Africa S
-
-1c
-
-Famiglia STERCORARIIDAE (Stercorari)
-Stercorarius longicaudus longicaudus (Labbo
-codalunga)
-
-1
-
-Catharacta skua (Stercorario maggiore)
-
-1
-
-Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini)
-Fratercula arctica (Pulcinella di mare)
-– Dalla Baia di Hudson e dal Maine E fino alla
-Groenlandia S, Islanda, isola di Bear, dalla
-Norvegia alla Nuova Zemlya S
-– Canada NE, Groenlandia N fino a Jan Mayen,
-Svalbard, Nuova Zemlya N
 
 62
-
-1
-3a
 
 0.451.47
 
@@ -4651,15 +4662,36 @@ A
 
 B
 
-– Faeroer, Norvegia e Svezia S, Gran Bretagna,
-Irlanda, Francia NO
+C
+
+Famiglia STERCORARIIDAE (Stercorari)
+Stercorarius longicaudus longicaudus (Labbo
+codalunga)
+– Europa N & Siberia O/Atlantico S
 
 1
 
+Catharacta skua (Stercorario maggiore)
+– Europa N/Atlantico N
+
+1
+
+Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini)
+Fratercula arctica (Pulcinella di mare)
+– Dalla Baia di Hudson e dal Maine E fino alla
+Groenlandia S, Islanda, isola di Bear, dalla
+Norvegia alla Nuova Zemlya S
+– Canada NE, Groenlandia N fino a Jan Mayen,
+Svalbard, Nuova Zemlya N
+– Faeroer, Norvegia e Svezia S, Gran Bretagna,
+Irlanda, Francia NO
 Cepphus grylle grylle (Uria nera)
 – Mar Baltico
 
-1
+1b
+1b
+1b
+3°
 
 Cepphus grylle mandtii (Uria nera)
 – Artico E-America settentrionale fino alla
@@ -4671,43 +4703,54 @@ attraverso la Siberia fino all’Alaska
 Cepphus grylle arcticus (Uria nera)
 – America N, Groenlandia S, Gran Bretagna,
 Irlanda, Scandinavia, Mar Bianco
+
+1
+
 Cepphus grylle islandicus (Uria nera)
 – Islanda
+
+3c
+
 Cepphus grylle faeroeensis (Uria nera)
 – Isole Faeroer
 
-C
-
-1
-3c
-1
+(1)
 
 Alca torda torda (Gazza marina)
 – America settentrionale E, Groenlandia, da E fino
 al Mar Baltico e al Mar Bianco
-
-1
-
+4
 Alca torda islandica (Gazza marina)
 – Islanda, Faeroer, Gran Bretagna, Irlanda,
 Helgoland, Francia NO
 
-1
+4
 
 Alle alle alle (Gazza marina minore)
 – Alto Artico, Isola di Baffin – Nuova Zemlya
-
-1
-
 Uria lomvia lomvia (Uria di Bruennich)
 – O-Nordamerika, Grönland, östlich von Severnaja
 Semlja
 
+1
+
 2c
+63
+
+0.451.47
+
+Protezione della natura, del paesaggio degli animali
+
+Popolazioni
 
 Uria aalge aalge (Uria comune)
-– America settentrionale E, Groenlandia, Islanda,
-Faeroer, Scozia, Norvegia S, Baltico
+– Islanda, Faeroer, Scozia, Norvegia S, Baltico
+
+A
+
+B
+
+C
 
 2c
 
@@ -4722,13 +4765,13 @@ Uria aalge hyperborea (Uria comune)
 
 1
 
-63
+64
+
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
 0.451.47
 
-Protezione della natura e del paesaggio
-
-Campo d’applicazione il 5 aprile 201719
+Campo d’applicazione il 21 marzo 201917
 Stati partecipanti
 
 Ratifica
@@ -4741,6 +4784,7 @@ Algeria
 Belarus*
 Belgio
 Benin
+Botswana
 Bulgaria*
 Burkina Faso
 Burundi
@@ -4752,6 +4796,7 @@ Costa d’Avorio
 Croazia
 Danimarca a
 Egitto
+Estawini
 Estonia*
 Etiopia
 Finlandia*
@@ -4772,14 +4817,13 @@ Israele
 Italia
 Kenya
 Lettonia*
-Libano
-Libia
 
 20 giugno
 4 luglio
 15 gennaio
 3 marzo
 26 ottobre
+22 agosto
 23 novembre
 1° luglio
 25 luglio
@@ -4791,6 +4835,7 @@ Libia
 26 giugno
 29 ottobre
 4 marzo
+23 ottobre
 1° agosto
 3 novembre
 29 ottobre
@@ -4811,12 +4856,8 @@ Libia
 1° giugno
 9 marzo
 21 ottobre
-30 settembre
-31 marzo
 
-19
-
-64
+17
 
 Entrata in vigore
 
@@ -4825,6 +4866,7 @@ Entrata in vigore
 2016 A
 2006
 1999 F
+2017 A
 1999
 2013 A
 2014 A
@@ -4836,6 +4878,7 @@ Entrata in vigore
 2000 A
 1999
 1999
+2012 A
 2008 A
 2009 A
 1999
@@ -4856,8 +4899,6 @@ Entrata in vigore
 2006 A
 2001 A
 2005 A
-2002 A
-2005 A
 
 1° settembre 2001
 1° ottobre
@@ -4867,6 +4908,7 @@ Entrata in vigore
 1° giugno
 2006
 1° gennaio 2000
+1° novembre 2017
 1° febbraio 2000
 1° ottobre
 2013
@@ -4881,6 +4923,7 @@ Entrata in vigore
 1° settembre 2000
 1° gennaio 2000
 1° novembre 1999
+1° gennaio 2013
 1° novembre 2008
 1° febbraio 2010
 1° gennaio 2000
@@ -4907,17 +4950,17 @@ Entrata in vigore
 1° giugno
 2001
 1° gennaio 2006
-1° dicembre 2002
-1° giugno
-2005
 
-RU 2004 3249, 2006 807 3335, 2009 1131, 2011 6329, 2013 1389 e 2017 2485. Una
-versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 2004 3249, 2006 807 3335, 2009 1131, 2011 6329, 2013 1389, 2017 2537 e 2019
+1139.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
-Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
+65
 
 0.451.47
+
+Protezione della natura, del paesaggio degli animali
 
 Stati partecipanti
 
@@ -4928,9 +4971,11 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Libano
+Libia
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Mali
 Marocco
@@ -4944,16 +4989,18 @@ Nigeria
 Norvegia
 Paesi Bassi
 Portogallo
-Regno Unito*
+Regno Unito
 Gibilterra
 Guernesey
 Isola di Man
 Jersey
 Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha)
+Rep. Centrafricana
 Romania
 Ruanda
 Senegal
+Serbia
 Siria
 Slovacchia*
 Slovenia
@@ -4961,16 +5008,16 @@ Spagna
 Sudafrica
 Sudan
 Svezia*
-Svizzera
-Swaziland
+Svizzera*
 Tanzania
 Togo
 Tunisia
 Ucraina
 Uganda
-Ungheria*
-Unione europea
 
+30 settembre 2002 A
+31 marzo
+2005 A
 23 agosto
 2004 A
 12 settembre 2003
@@ -5010,6 +5057,9 @@ Unione europea
 22 febbraio
 1999
 
+1° dicembre 2002
+1° giugno
+2005
 1° novembre 2004
 1° dicembre 2003
 1° febbraio 2000
@@ -5037,9 +5087,11 @@ Unione europea
 1° novembre 1999
 
 22 febbraio
+15 ottobre
 4 luglio
 11 giugno
 27 aprile
+13 dicembre
 30 maggio
 23 aprile
 23 luglio
@@ -5048,20 +5100,20 @@ Unione europea
 31 dicembre
 5 ottobre
 15 ottobre
-23 ottobre
 31 agosto
 22 marzo
 26 aprile
 18 ottobre
 22 settembre
-17 dicembre
-27 luglio
 
 1° novembre 1999
+1° gennaio 2019
 1° ottobre
 2000
 1° settembre 2014
 1° novembre 1999
+1° marzo
+2019
 1° agosto
 2003
 1° luglio
@@ -5074,22 +5126,21 @@ Unione europea
 1° novembre 1999
 1° novembre 1999
 1° novembre 1999
-1° gennaio 2013
 1° novembre 1999
 1° novembre 1999
 1° luglio
 2005
 1° gennaio 2003
 1° dicembre 2000
-1° marzo
-2003
-1° ottobre
-2005
+
+66
 
 1999
+2018 A
 2000
 2014 A
 1999 F
+2018 A
 2003 A
 2001 A
 2003 A
@@ -5098,20 +5149,13 @@ Unione europea
 1996 F
 1998 F
 1996 F
-2012 A
 1999
 1999
 2005 A
 2002
 2000 A
-2002 A
-2005
 
-65
-
-0.451.47
-
-Protezione della natura e del paesaggio
+Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia. Acc.
 
 Stati partecipanti
 
@@ -5120,20 +5164,32 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Ungheria*
+Unione europea
 Uzbekistan
 Zimbabwe
 
+17 dicembre
+27 luglio
 30 gennaio
 8 marzo
 
+0.451.47
+
 Entrata in vigore
 
+2002 A
+2005
 2004 A
 2012 A
 
+1° marzo
+1° ottobre
 1° aprile
 1° giugno
 
+2003
+2005
 2004
 2012
 
@@ -5143,4 +5199,10 @@ essere consultati sul sito Internet del Ministero degli Affari esteri dei Paesi 
 https://treatydatabase.overheid.nl/ oppure ottenuti (in francese e inglese) presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Con una riserva riguardante la Groenlandia.
 
-66
+67
+
+0.451.47
+
+68
+
+Protezione della natura, del paesaggio degli animali
