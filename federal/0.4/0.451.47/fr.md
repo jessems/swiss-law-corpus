@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "2016-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20160212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20160212-fr-pdf-a.pdf"
+version: "2019-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20190321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20190321-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à la Haye le 15 août 1996
 Signé par la Suisse le 15 octobre 19961
 Entré en vigueur pour la Suisse le 1er novembre 1999
 
-(Etat le 12 février 2016)
+(Etat le 21 mars 2019)
 
 Les Parties contractantes,
 rappelant que la Convention sur la conservation des espèces migratrices appartenant
@@ -46,6 +46,7 @@ souligne la Convention relative aux zones humides d’importance internationale,
 particulièrement comme habitats des oiseaux d’eau4, 1971;
 reconnaissant la nécessité de prendre des mesures immédiates pour mettre un terme
 au déclin d’espèces d’oiseaux d’eau migrateurs et de leurs habitats dans l’espace
+
 RO 2004 3249
 1
 Sans réserve de ratification.
@@ -60,7 +61,7 @@ RS 0.451.45
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 géographique dans lequel se déroulent les systèmes de migration des oiseaux d’eau
 d’Afrique-Eurasie;
@@ -149,7 +150,7 @@ indigènes d’oiseaux d’eau, et prennent toutes les mesures appropriées pour
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 prévenir la libération accidentelle de telles espèces si cette introduction ou
 libération nuit au statut de conservation de la flore et de la faune sauvages;
@@ -241,7 +242,7 @@ une session de la Réunion des Parties un an au plus tard après la date à laqu
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 présent Accord est entré en vigueur. Par la suite, le secrétariat de l’accord convoque,
 en consultation avec le Secrétariat de la Convention, des sessions ordinaires de la
@@ -323,7 +324,7 @@ internationales spécialisées, gouvernementales et non gouvernementales.
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2. A moins que la réunion des Parties n’en décide autrement, les réunions du comité
 technique sont convoquées par le secrétariat de l’accord; ces réunions sont tenues à
@@ -416,7 +417,7 @@ RS 0.455
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 habitats, ainsi que dans les domaines de la recherche, de l’éducation et de la
 sensibilisation.
@@ -518,7 +519,7 @@ sans réserve ou, le cas échéant, l’ont ratifié, accepté ou approuvé, le 
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 entrera en vigueur le premier jour du troisième mois suivant la signature sans réserve
 ou le dépôt, par ledit Etat ou par ladite organisation, de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -588,7 +589,7 @@ Fait à la Haye le quinze août mille neuf cent quatre-vingt-seize.
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Annexe 1
 
@@ -702,12 +703,15 @@ Nette rousse
 Nette brune
 Fuligule milouin
 
-Nouvelle teneur selon les Am. adoptés le 14 nov. 2015, en vigueur depuis le 12 fév. 2016
-(RO 2017 2485).
+Nouvelle teneur selon les Am. adoptés le 8 déc. 2018, en vigueur depuis le 9 mars 2019
+(RO 2019 1139).
 
 15
 
 0.451.47
+
+Protection de la nature, du paysage et des animaux
+
 Aythya nyroca
 Aythya fuligula
 Aythya marila
@@ -722,8 +726,6 @@ Anas capensis
 Anas erythrorhyncha
 Anas acuta
 Anas crecca
-
-Protection de la nature et du paysage
 
 Fuligule nyroca
 Fuligule morillon
@@ -897,6 +899,9 @@ Héron garde-bœufs
 17
 
 0.451.47
+
+Protection de la nature, du paysage et des animaux
+
 Ardea cinerea
 Ardea melanocephala
 Ardea purpurea
@@ -906,8 +911,6 @@ Egretta ardesiaca
 Egretta vinaceigula
 Egretta garzetta
 Egretta gularis
-
-Protection de la nature et du paysage
 
 Héron cendré
 Héron mélanocéphale
@@ -952,6 +955,7 @@ Fou masqué
 Famille des PHALACROCORACIDAE (cormorans)
 Microcarbo coronatus
 Microcarbo pygmaeus
+Phalacrocorax aristotelis
 Phalacrocorax carbo
 Phalacrocorax capensis
 Phalacrocorax nigrogularis
@@ -959,6 +963,7 @@ Phalacrocorax neglectus
 
 Cormoran couronné
 Cormoran pygmée
+Cormoran huppé
 Grand Cormoran
 Cormoran du Cap
 Cormoran de Socotra
@@ -1098,7 +1103,7 @@ Tringa totanus
 Tringa glareola
 Tringa stagnatilis
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Bécasseau variable
 Bécasseau violet
@@ -1261,7 +1266,7 @@ Guillemot de Toïl
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Annexe 310
 
@@ -1314,12 +1319,11 @@ L’utilisation durable doit être menée dans le cadre d’un plan d’action i
 
 22
 
-Nouvelle teneur selon les Am. adoptés le 14 nov. 2015, en vigueur depuis le 12 fév. 2016
-(RO 2017 2485).
-L’«utilisation durable» signifie l’utilisiation des composantes de la diversité biologique
-de façon et dans des proportions ne menant pas au déclin à long-terme de la biodiversité,
-et maintenant ainsi son potentiel à répondre aux besoins et aspirations des générations
-actuelles et futures.
+Nouvelle teneur selon les Am. adoptés le 8 déc. 2018, en vigueur depuis le 9 mars 2019
+(RO 2019 1139).
+L’«utilisation durable» signifie l’utilisation des composantes de la diversité biologique de
+façon et dans des proportions ne menant pas au déclin à long-terme de la biodiversité, et
+maintenant ainsi son potentiel à répondre aux besoins et aspirations des générations actuelles et futures.
 La gestion adaptative des prélèvements correspond à la procédure périodique de mise en
 place de réglementations sur la chasse, basées sur un système de suivi des populations et
 des habitats, un suivi des niveaux de prélèvement, une analyse des données et la définition d’options réglementaires.
@@ -1333,19 +1337,16 @@ demandé au par. 2.1.2 ci-dessous.
 2.1.2
 
 Les Parties ayant des populations figurant au tableau 1 réglementent le
-prélèvement d’oiseaux et d’œufs de toutes les populations inscrites à la
-colonne B du tableau 1. L’objet de cette réglementation est de maintenir ou
-de contribuer à la restauration de ces populations en un état de conservation
-favorable et de s’assurer, sur la base des meilleures connaissances disponibles sur la dynamique des populations, que tout prélèvement ou toute autre
-utilisation de ces oiseaux ou de ces œufs est durable. Cette réglementation,
-en particulier, et sous réserve des dispositions du par. 2.1.3 ci-dessous:
+prélèvement d’oiseaux et d’œufs de toutes les populations inscrites à la colonne B du tableau 1. L’objet de cette réglementation est de maintenir ou de
+contribuer à la restauration de ces populations en un état de conservation favorable et de s’assurer, sur la base des meilleures connaissances disponibles
+sur la dynamique des populations, que tout prélèvement ou toute autre utilisation de ces oiseaux ou de ces œufs est durable. Cette réglementation, en
+particulier, et sous réserve des dispositions du par. 2.1.3 ci-dessous:
 a) interdira le prélèvement des oiseaux appartenant aux populations concernées durant les différentes phases de la reproduction et de l’élevage
 des jeunes et pendant leur retour vers les lieux de reproduction dans la
 mesure où ledit prélèvement a un effet défavorable sur l’état de conservation de la population concernée;
-b) réglementera les modes de prélèvements et interdira notamment
-l’utilisation de tous les modes de prélèvement systématique et
-l’utilisation de tous les moyens capables d’engendrer des destructions
-massives, ainsi que la disparition locale ou des perturbations significatives des populations d’une espèce, incluant:
+b) réglementera les modes de prélèvements et interdira notamment l’utilisation de tous les modes de prélèvement systématique et l’utilisation de
+tous les moyens capables d’engendrer des destructions massives, ainsi
+que la disparition locale ou des perturbations significatives des populations d’une espèce, incluant:
 – collets,
 – gluaux,
 – hameçons,
@@ -1364,8 +1365,7 @@ amplificateur d’image électronique pour tir de nuit,
 – appâts empoisonnés ou anesthésiants,
 – armes semi-automatiques ou automatiques dont le chargeur peut
 contenir plus de deux cartouches,
-– la chasse à partir d’avions, de véhicules à moteur ou de bateaux
-allant à une vitesse de plus de 5 km/heure (18 km/heure en haute
+– la chasse à partir d’avions, de véhicules à moteur ou de bateaux allant à une vitesse de plus de 5 km/heure (18 km/heure en haute
 mer),
 les Parties peuvent accorder des dérogations aux interdictions établies
 au par. 2.1.2 (b) pour permettre l’utilisation pour des besoins de subsistance, à condition que cette utilisation soit durable;
@@ -1374,7 +1374,7 @@ au par. 2.1.2 (b) pour permettre l’utilisation pour des besoins de subsistance
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 c)
 
@@ -1395,13 +1395,12 @@ ci-après:
 a) pour prévenir les dommages importants aux cultures, aux eaux et aux
 pêcheries;
 b) dans l’intérêt de la sécurité aérienne, de la santé et de la sécurité publique, ou pour d’autres raisons impératives d’intérêt public, y compris
-celles de nature sociale ou économique, ou ayant des conséquences
-bénéfiques primordiales pour l’environnement;
+celles de nature sociale ou économique, ou ayant des conséquences bénéfiques primordiales pour l’environnement;
 c) à des fins de recherche et d’enseignement, de rétablissement, ainsi que
 pour l’élevage nécessaire à ces fins;
 d) pour permettre, dans des conditions strictement contrôlées, de manière
 sélective et dans une mesure limitée, le prélèvement et la détention ou
-toute autre utilisation judicieuse de certains oiseaux en petites quantités;
+toute autre utilisation judicieuse de certains oiseaux en petites quantités,
 et
 e) dans le but d’améliorer la propagation ou la survie des populations concernées.
 Ces dérogations seront précises quant à leur contenu et limitées dans
@@ -1416,8 +1415,7 @@ Plans d’action par espèce
 2.2.1
 
 Les Parties coopèrent en vue d’élaborer et de mettre en œuvre des plans
-d’action internationaux par espèce, pour des populations figurant dans la
-catégorie 1 de la colonne A du tableau 1, en priorité, ainsi que pour les populations signalées par un astérisque dans la colonne A du tableau 1. Le secrétariat de l’Accord coordonne l’élaboration, l’harmonisation et la mise en
+d’action internationaux par espèce, pour des populations figurant dans la catégorie 1 de la colonne A du tableau 1, en priorité, ainsi que pour les populations signalées par un astérisque dans la colonne A du tableau 1. Le secrétariat de l’Accord coordonne l’élaboration, l’harmonisation et la mise en
 œuvre de ces plans.
 
 2.2.2
@@ -1425,9 +1423,8 @@ catégorie 1 de la colonne A du tableau 1, en priorité, ainsi que pour les popu
 Les Parties préparent et mettent en œuvre des plans d’action nationaux par
 espèce pour améliorer l’état de conservation général des populations figurant
 dans la colonne A du tableau 1. De tels plans comprennent des dispositions
-spéciales portant sur les populations signalées par un astérisque. Lorsque
-cela est approprié, le problème de la mise à mort accidentelle d’oiseaux par
-des chasseurs suite à une identification incorrecte devrait être considéré.
+spéciales portant sur les populations signalées par un astérisque. Lorsque cela est approprié, le problème de la mise à mort accidentelle d’oiseaux par des
+chasseurs suite à une identification incorrecte devrait être considéré.
 
 24
 
@@ -1439,8 +1436,7 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 Mesures d’urgence
 Les Parties élaborent et appliquent des mesures d’urgence pour les populations figurant au tableau 1, lorsque des conditions exceptionnellement défavorables ou dangereuses se manifestent en quelque lieu que ce soit dans la
-zone de l’Accord, en coopération les unes avec les autres chaque fois que
-cela est possible et pertinent.
+zone de l’Accord, en coopération les unes avec les autres chaque fois que cela est possible et pertinent.
 
 2.4
 
@@ -1449,8 +1445,7 @@ Les Parties font preuve de la plus grande vigilance lorsque des populations
 figurant au tableau 1 sont rétablies dans des parties de leur aire de répartition
 traditionnelle d’où elles ont disparu. Les Parties s’efforcent d’élaborer et de
 suivre un plan de rétablissement détaillé basé sur des études scientifiques
-appropriées. Les plans de rétablissement devraient constituer une partie intégrante des plans d’action nationaux et, le cas échéant, des plans d’action
-internationaux par espèce. Un plan de rétablissement devrait comporter une
+appropriées. Les plans de rétablissement devraient constituer une partie intégrante des plans d’action nationaux et, le cas échéant, des plans d’action internationaux par espèce. Un plan de rétablissement devrait comporter une
 étude de l’impact sur l’environnement; il fait l’objet d’une large diffusion.
 Les Parties informent le secrétariat de l’Accord, à l’avance, de tout programme de rétablissement pour des populations figurant au tableau 1.
 
@@ -1466,9 +1461,7 @@ d’oiseaux d’eau migrateurs figurant au tableau 1.
 2.5.2
 
 Les Parties s’assurent que des précautions appropriées sont prises pour éviter
-que s’échappent accidentellement des animaux captifs appartenant à des
-espèces non indigènes pouvant être nuisibles aux populations figurant au
-tableau 1.
+que s’échappent accidentellement des animaux captifs appartenant à des espèces non indigènes pouvant être nuisibles aux populations figurant au tableau 1.
 
 2.5.3
 
@@ -1505,7 +1498,7 @@ Conservation des espaces
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 3.2.1
 
@@ -1516,15 +1509,13 @@ et d’élaborer et d’appliquer des plans de gestion pour ces aires.
 3.2.2
 
 Les Parties s’efforcent d’assurer une protection spéciale aux zones humides
-qui répondent aux critères d’importance internationale acceptés au niveau
-international.
+qui répondent aux critères d’importance internationale acceptés au niveau international.
 
 3.2.3
 
 Les Parties s’efforcent d’utiliser de manière rationnelle et durable toutes les
 zones humides de leur territoire. Elles s’efforcent en particulier d’éviter la
-dégradation et la perte d’habitats abritant des populations figurant au
-tableau 1, par l’adoption de réglementations, normes et mesures de contrôle
+dégradation et la perte d’habitats abritant des populations figurant au tableau 1, par l’adoption de réglementations, normes et mesures de contrôle
 appropriées. Elles s’efforcent notamment de:
 a) faire en sorte que soient en place des mesures réglementaires adéquates,
 conformes à toute norme internationalement acceptée, portant sur
@@ -1540,8 +1531,7 @@ vie sauvage.
 3.2.4
 
 Les Parties s’efforcent d’élaborer des stratégies fondées sur les écosystèmes
-pour la conservation des habitats de toutes les populations figurant au
-tableau 1, y compris les habitats des populations qui sont dispersées.
+pour la conservation des habitats de toutes les populations figurant au tableau 1, y compris les habitats des populations qui sont dispersées.
 
 3.3
 
@@ -1638,20 +1628,18 @@ Les Parties s’efforcent de réunir des informations sur les différents dommag
 
 13
 
-Nouvelle teneur selon les amendements adoptés le 18 mai 2012, en vigueur depuis le
-16 août 2012.
+Nouvelle teneur selon les Am. adoptés le 18 mai 2012, en vigueur depuis le 16 août 2012.
 
 27
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 4.3.3
 
-Les Parties coopèrent afin d’identifier les techniques appropriées pour
-réduire à un niveau minimal ou atténuer les effets des dommages causés,
-notamment aux cultures et à la pêche, par les populations figurant au tableau 1, en faisant appel à l’expérience acquise ailleurs dans le monde.
+Les Parties coopèrent afin d’identifier les techniques appropriées pour réduire à un niveau minimal ou atténuer les effets des dommages causés, notamment aux cultures et à la pêche, par les populations figurant au tableau 1,
+en faisant appel à l’expérience acquise ailleurs dans le monde.
 
 4.3.4
 
@@ -1673,8 +1661,7 @@ les populations concernées.
 
 Au cas où les perturbations humaines menacent l’état de conservation des
 populations d’oiseaux d’eau figurant au tableau 1, les Parties s’efforcent de
-prendre des mesures pour réduire la menace. Une attention particulière
-devrait être accordée aux perturbations causées par l’activité humaine sur les
+prendre des mesures pour réduire la menace. Une attention particulière devrait être accordée aux perturbations causées par l’activité humaine sur les
 lieux de reproduction des colonies d’oiseaux d’eau nidifiant collectivement,
 en particulier lorsque ceux-ci se situent dans des endroits populaires pour la
 pratique d’activités récréatives de plein air. Les mesures appropriées pourraient comporter, entre autres, à l’intérieur de zones protégées, la création de
@@ -1688,8 +1675,7 @@ national ou dans le contexte des organismes régionaux de gestion de pêche
 l’impact de la pêche14 sur les oiseaux d’eau migrateurs et, si possible, coopèrent au sein de ces forums pour diminuer la mortalité dans les zones situées
 dans et au-delà de la juridiction nationale. Des mesures appropriées visent
 particulièrement la mise à mort accidentelle et les captures accidentelles
-dans les équipements de pêche, y compris la pêche au filet maillant, à la
-palangre et au chalut.
+dans les équipements de pêche, y compris la pêche au filet maillant, à la palangre et au chalut.
 
 4.3.8
 
@@ -1701,7 +1687,7 @@ pour les oiseaux d’eau migrateurs.
 
 4.3.9
 
-Les Parties mettent en place et renforcent des mesures réglementaires adéquates pour le contrôle de la pollution, conformes à toute norme internationalement acceptée et aux accords juridiques, en particulier en ce qui
+Les Parties mettent en place et renforcent des mesures réglementaires adéquates pour le contrôle de la pollution, conformes à toute norme internationalement acceptée et aux accords juridiques, en particulier en ce qui con-
 
 14
 
@@ -1713,17 +1699,15 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 0.451.47
 
-concerne les marées noires, la décharge et l’immersion des déchets, afin de
-minimiser leurs impacts sur les populations figurant au tableau 1.
+cerne les marées noires, la décharge et l’immersion des déchets, afin de minimiser leurs impacts sur les populations figurant au tableau 1.
 4.3.10 Les Parties mettent en place des mesures appropriées, de façon idéale pour
 éliminer, sinon pour atténuer la menace que constituent les prédateurs terrestres non indigènes pour les oiseaux d’eau migrateurs se reproduisant sur
 des îles et îlots. Ces mesures devraient faire référence aux plans d’urgence
 pour prévenir les invasions, aux réponses d’urgence pour éliminer les prédateurs introduits et aux programmes de restauration pour les îles où les populations de prédateurs sont déjà établies.
 4.3.11 Les Parties sont exhortées à mettre en place des mesures appropriées pour
 s’attaquer aux menaces que représente l’aquaculture pour les oiseaux d’eau
-migrateurs, y compris les études d’impact environnemental relatives aux
-développements constituant une menace importante pour les oiseaux d’eau,
-en particulier lorsqu’il s’agit d’installations nouvelles ou de l’élargissement
+migrateurs, y compris les études d’impact environnemental relatives aux développements constituant une menace importante pour les oiseaux d’eau, en
+particulier lorsqu’il s’agit d’installations nouvelles ou de l’élargissement
 d’installations existantes, et impliquant des questions telles que la pollution
 (p. ex. les résidus des traitements pharmaceutiques utilisés en aquaculture ou
 l’eutrophisation), la perte d’habitat, les risques d’enchevêtrement et l’introduction d’espèces non indigènes et potentiellement envahissantes.
@@ -1766,7 +1750,7 @@ disponibles sur les répartitions de ces populations en périodes de reproduc-
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 tion et en dehors de ces périodes, ainsi que sur les résultats de dénombrements, et en participant à des programmes coordonnés de baguage.
 5.5
@@ -1779,8 +1763,7 @@ gestion.
 5.6
 
 Les Parties s’efforcent de réaliser des études sur les effets de la disparition et
-de la dégradation des zones humides ainsi que des perturbations sur la capacité d’accueil des zones humides utilisées par les populations figurant au
-tableau 1, ainsi que sur les habitudes (patrons) de migration de ces populations.
+de la dégradation des zones humides ainsi que des perturbations sur la capacité d’accueil des zones humides utilisées par les populations figurant au tableau 1, ainsi que sur les habitudes (patrons) de migration de ces populations.
 
 5.7
 
@@ -1799,9 +1782,7 @@ Education et information
 
 6.1
 
-Les Parties, lorsque cela s’avère nécessaire, mettent en place des programmes de formation pour faire en sorte que le personnel chargé de
-l’application du Plan d’action ait des connaissances suffisantes pour
-l’appliquer efficacement.
+Les Parties, lorsque cela s’avère nécessaire, mettent en place des programmes de formation pour faire en sorte que le personnel chargé de l’application du Plan d’action ait des connaissances suffisantes pour l’appliquer efficacement.
 
 6.2
 
@@ -1848,14 +1829,10 @@ conservation le moins favorable.
 7.3
 
 Le secrétariat de l’Accord, en coordination avec le comité technique et avec
-l’assistance d’experts d’Etats de l’aire de répartition, coordonne
-l’élaboration de lignes directrices de conservation, conformément à l’art. IV
-(4) de l’Accord, pour aider les Parties dans l’application du Plan d’action. Le
-secrétariat de l’Accord fait en sorte, lorsque cela s’avère possible, d’assurer
-la cohérence de ces lignes directrices avec celles approuvées aux termes
-d’autres instruments internationaux. Les lignes directrices de conservation
-visent à introduire le principe d’utilisation durable. Elles portent, entre
-autres, sur:
+l’assistance d’experts d’Etats de l’aire de répartition, coordonne l’élaboration de lignes directrices de conservation, conformément à l’art. IV (4) de
+l’Accord, pour aider les Parties dans l’application du Plan d’action. Le secrétariat de l’Accord fait en sorte, lorsque cela s’avère possible, d’assurer la cohérence de ces lignes directrices avec celles approuvées aux termes d’autres
+instruments internationaux. Les lignes directrices de conservation visent à
+introduire le principe d’utilisation durable. Elles portent, entre autres, sur:
 a) les plans d’action par espèce;
 b) les mesures d’urgence;
 c) la préparation des inventaires de sites et des méthodes de gestion des
@@ -1869,8 +1846,7 @@ h) un protocole de surveillance des oiseaux d’eau.
 7.4
 
 En coordination avec le Comité technique et les Parties, le secrétariat de
-l’Accord prépare une série d’études internationales nécessaires pour
-l’application de ce Plan d’action, notamment sur:
+l’Accord prépare une série d’études internationales nécessaires pour l’application de ce Plan d’action, notamment sur:
 a) l’état des populations et leurs tendances;
 b) les lacunes dans les renseignements provenant d’enquêtes de terrain;
 c) les réseaux de sites utilisés par chaque population, y compris l’examen
@@ -1889,18 +1865,16 @@ au par. 7.4 soient mises en œuvre aux intervalles suivants:
 a) chaque session de la Réunion des Parties;
 b) chaque deuxième session de la Réunion des Parties;
 c) chaque deuxième session de la Réunion des Parties;
-
+d) chaque troisième session de la Réunion des Parties;
 31
 
 0.451.47
-d)
 e)
 f)
 g)
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
-chaque troisième session de la Réunion des Parties;
 chaque deuxième session de la Réunion des Parties;
 chaque troisième session de la Réunion des Parties;
 chaque deuxième session de la Réunion des Parties.
@@ -1929,7 +1903,6 @@ Etat des populations d’oiseaux d’eau migrateurs
 Explication de la classification
 La classification suivante constitue le fondement de la mise en œuvre du Plan
 d’action.
-
 Colonne A
 Catégorie 1:
 
@@ -1951,9 +1924,10 @@ populations comptant approximativement entre 25 000 et
 l’autre de leur cycle annuel;
 (b) leur dépendance par rapport à un type d’habitat gravement
 menacé;
-(c) signes importants de leur déclin à long terme;
+(c) signes de leur déclin à long terme;
 (d) vastes fluctuations de la taille de la population, ou tendance
-allant dans ce sens.
+allant dans ce sens, ou
+(e) signes de leur déclin rapide à court terme.
 
 Catégorie 4:
 
@@ -1973,7 +1947,7 @@ contenu en Annexe 3 de l’Accord.
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Colonne B
 Catégorie 1:
@@ -1985,15 +1959,16 @@ dans la colonne A ci-dessus.
 Catégorie 2:
 
 populations comptant plus de 100 000 individus, ne remplissant pas
-les conditions pour figurer dans la colonne A et considérées comme
+les conditions pour figurer dans la colonne A, et considérées comme
 nécessitant une attention particulière en raison de:
 (a) leur concentration sur un petit nombre de sites à un stade ou
 l’autre de leur cycle annuel;
 (b) leur dépendance à l’égard d’un type d’habitat qui est gravement
 menacé;
-(c) signes importants de leur déclin à long terme;
+(c) signes de leur déclin à long terme;
 (d) vastes fluctuations de la taille de la population, ou tendance
-allant dans ce sens.
+allant dans ce sens, ou
+(e) signes de leur déclin rapide à court terme.
 
 Colonne C
 Catégorie 1:
@@ -2030,7 +2005,7 @@ Algérie, Egypte, Lybie, Maroc, Tunisie.
 
 Afrique de l’Ouest
 
-Bénin, Burkina Faso, Cameroun, Cap-Vert,
+Bénin, Burkina Faso, Cameroun, Cabo Verde,
 Côte d’Ivoire, Gambie, Ghana, Guinée, Guinée-Bissau,
 Liberia, Mali, Mauritanie, Niger, Nigeria, Sénégal,
 Sierra Leone, Tchad, Togo.
@@ -2052,14 +2027,13 @@ Soudan du Sud.
 
 Afrique australe
 
-Afrique du Sud, Angola, Botswana, Lesotho, Malawi,
-Mozambique, Namibie, Swaziland, Zambie, Zimbabwe.
+Afrique du Sud, Angola, Botswana, Eswatini, Lesotho,
+Malawi, Mozambique, Namibie, Zambie, Zimbabwe.
 
 Afrique centrale
 
-Cameroun, Congo, Gabon, Guinée équatoriale,
-République centrafricaine, République démocratique du
-Congo, Sao Tomé et Principe.
+Cameroun, Congo, Gabon, Guinée équatoriale, République centrafricaine, République démocratique du
+Congo, Sao Tomé-et-Principe.
 
 Afrique sub-saharienne
 
@@ -2067,8 +2041,8 @@ Tous les Etats africains au sud du Sahara.
 
 Afrique tropicale
 
-Afrique sub-saharienne à l’exclusion du Lesotho, de la
-Namibie, de l’Afrique du Sud et du Swaziland.
+Afrique sub-saharienne à l’exclusion de l’Afrique du
+Sud, de l’Eswatini, du Lesotho et de la Namibie.
 
 Paléarctique occidental
 
@@ -2111,19 +2085,19 @@ tchèque, Slovaquie, Suisse.
 
 Europe du Sud-Ouest
 
-Espagne, France méditerranéenne, Italie, Malte,
-Portugal, Saint Marin.
+Espagne, France méditerranéenne, Italie, Malte, Portugal, Saint Marin.
 
 35
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Europe du Sud-Est
 
-Albanie, Arménie, Bosnie -Herzégovine, Bulgarie,
-Chypre, Croatie, Géorgie, Grèce, Ex-République yougoslave de Macédoine, République de Moldavie, Monténégro, Roumanie, Serbie, Slovénie et Turquie.
+Albanie, Arménie, Bosnie-Herzégovine, Bulgarie,
+Chypre, Croatie, Géorgie, Grèce, Macédoine du Nord,
+République de Moldavie, Monténégro, Roumanie, Serbie, Slovénie et Turquie.
 
 Europe du Sud
 
@@ -2139,26 +2113,25 @@ Grande Bretagne et d’Irlande du Nord, Svalbard.
 Atlantique Est
 
 Rivage européen de l’Atlantique et de l’Afrique du Nord,
-de la Norvège au Maroc.
+du nord de la Norvège au Maroc.
 
 Sibérie occidentale
 
-Fédération de Russie à l’est de l’Oural jusqu’au fleuve
-Ienisseï et au sud de la frontière du Kazakhstan.
+Fédération de Russie de l’est de l’Oural au fleuve Ienisseï et au sud jusqu’à la frontière du Kazakhstan.
 
 Sibérie centrale
 
-Fédération de Russie du fleuve Ienisseï jusqu’à la frontière orientale de la péninsule de Taïmyr et au sud de
+Fédération de Russie, du fleuve Ienisseï à la frontière
+orientale de la péninsule de Taïmyr et au sud jusqu’à
 l’Altaï.
 
 Méditerranée occidentale Algérie, Espagne, France, Italie, Malte, Maroc, Monaco,
-Portugal, Saint Marin, Tunisie.
+Portugal, Saint-Marin, Tunisie.
 Méditerranée orientale
 
-Albanie, Bosnie -Herzégovine, Chypre, Croatie, Egypte,
-Grèce, Israël, Lybie, Liban, Ex-République yougoslave
-de Macédoine, Monténégro, République arabe syrienne,
-Serbie, Slovénie, Turquie.
+Albanie, Bosnie-Herzégovine, Chypre, Croatie, Egypte,
+Grèce, Israël, Lybie, Liban, Macédoine du Nord, Monténégro, République arabe syrienne, Serbie, Slovénie,
+Turquie.
 
 Mer Noire
 
@@ -2175,14 +2148,12 @@ Asie du Sud-Ouest
 
 Arabie Saoudite, Bahreïn, Emirats arabes unis, Irak,
 Israël, Jordanie, Kazakhstan, Koweït, Liban, Oman,
-Ouzbékistan, Qatar, République arabe syrienne,
-République islamique d’Iran, Turkménistan, Turquie
-orientale, Yémen.
+Ouzbékistan, Qatar, République arabe syrienne, République islamique d’Iran, Turkménistan, Turquie orientale, Yémen.
 
 Golfe
 
-Le golfe Persique, le golfe d’Oman et la mer d’Oman à
-l’Ouest du golfe d’Aden.
+Le golfe Persique, golfe d’Oman et mer d’Arabie
+jusqu’au golfe d’Aden à l’ouest.
 
 Asie occidentale
 
@@ -2260,7 +2231,7 @@ A titre exceptionnel, les populations figurant dans les catégories 2 et 3 de la
 colonne A et marquées d’un astérisque peuvent continuer à être chassées sur
 une base durable. Cette utilisation durable doit trouver place dans le cadre
 des dispositions spéciales d’un plan d’action international par espèce, qui
-devra chercher à mettre en œuvre les principes de gestion adaptive des prélèvements (voir le par. 2.1.2 de l’Annexe 3 de l’Accord).
+devra chercher à mettre en œuvre les principes de gestion adaptive des prélèvements (voir le par. 2.1.1 de l’Annexe 3 de l’Accord).
 
 Remarques
 1. Les données relatives aux populations utilisées dans le tableau 1 correspondent,
@@ -2270,7 +2241,7 @@ meilleures estimations de populations disponibles et publiées.
 2. Les abréviations (rep) ou (hiv) utilisées dans le tableau servent uniquement aux
 fins d’identification des populations. Elles n’indiquent pas de restrictions saisonnières aux actions menées au regard de ces populations dans le cadre de l’Accord et
 du Plan d’action.
-3. Les descriptions brèves utilisées pour l’identification des populations reproduisent celles de l’édition la plus récente de WaterbirdPopulation Estimates.
+3. Les descriptions brèves utilisées pour l’identification des populations reproduisent celles de l’édition la plus récente de Waterbird Population Estimates.
 4. Les barres obliques (/) qui sont employées séparent les zones de reproduction des
 zones d’hivernage.
 5. Lorsque la population d’une espèce figure au tableau 1 sous plusieurs catégories,
@@ -2280,7 +2251,7 @@ les obligations à prendre en compte au titre du Plan d’action sont celles qui
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
 
@@ -2303,10 +2274,9 @@ Dendrocygna bicolor (Dendrocygne fauve)
 – Afrique de l’Est & Afrique australe
 
 1
-(1)
+2c
 
-Thalassornis leuconotus leuconotus
-(Dendrocygne à dos blanc)
+Thalassornis leuconotus leuconotus (Dendrocygne à dos blanc)
 – Afrique de l’Ouest
 – Afrique de l’Est & Afrique australe
 
@@ -2317,8 +2287,8 @@ Oxyura maccoa (Érismature maccoa)
 – Afrique de l’Est
 – Afrique australe
 
-1c
-1c
+1b/1c
+1b/1c
 
 Oxyura leucocephala (Érismature à tête blanche)
 – Méditerranée occidentale (Espagne & Maroc)
@@ -2337,16 +2307,19 @@ Cygnus olor (Cygne tuberculé)
 
 1
 1
-2a/2d
+1
 
 Cygnus cygnus (Cygne chanteur)
 – Islande/R-U & Irlande
 – Nord-Ouest du continent européen
 – N Europe & O Sibérie/mer Noire & E méditerranéen
-2
 – Sibérie occidentale & centrale/mer Caspienne
+
 2
-Cygnus columbianus bewickii (Cygne de Bewick)
+2
+
+Cygnus columbianus bewickii (Cygne siffleur,
+Cygne de Bewick)
 – Sibérie occidentale & NE Europe/Europe du
 Nord-Ouest
 – Sibérie du Nord/mer Caspienne
@@ -2354,22 +2327,20 @@ Nord-Ouest
 2
 1c
 
-Branta bernicla bernicla (Bernache cravant,
-Bernache cravant à ventre sombre)
-– Sibérie occidentale/Europe occidentale
-Branta bernicla hrota (Bernache cravant, Bernache
-cravant à ventre pâle)
-– Svalbard, Danemark & R-U
-1c
-– Canada & Groenland/Irlande
-3a
+1
+1
 
+Branta bernicla bernicla (Bernache cravant, Bernache cravant à ventre sombre)
+– Sibérie occidentale/Europe occidentale
+Branta bernicla hrota (Bernache cravant, Bernache cravant à ventre pâle)
+– Svalbard, Danemark & R-U
+– Canada & Groenland/Irlande
 38
 
-1
-1
-
 2b
+
+2
+3a
 
 0.451.47
 
@@ -2393,7 +2364,7 @@ C
 1
 3a
 1
-1a/1b/3a/3c
+1a/1b/3a
 
 Anser anser anser (Oie cendrée)
 – Islande/R-U & Irlande
@@ -2411,8 +2382,8 @@ Anser anser rubrirostris (Oie cendrée)
 1
 1
 
-Anser fabalis fabalis (Oie des moissons, Oie des
-moissons de la taïga)
+Anser fabalis fabalis (Oie des moissons,
+Oie des moissons de la taïga)
 – Europe du Nord-Est/Europe du Nord-Ouest
 
 3c*
@@ -2423,8 +2394,8 @@ Anser fabalis johanseni (Oie des moissons)
 
 1c
 
-Anser fabalis rossicus (Oie des moissons, Oie
-des moissons de la toundra)
+Anser fabalis rossicus (Oie des moissons,
+Oie des moissons de la toundra)
 – Sibérie occidentale & centrale/NE & SO Europe
 
 (1)
@@ -2433,7 +2404,7 @@ Anser brachyrhynchus (Oie à bec court)
 – Groenland de l’Est & Islande/R-U
 – Svalbard/Europe du Nord-Ouest
 
-2a
+1
 1
 
 Anser albifrons albifrons (Oie rieuse)
@@ -2441,7 +2412,12 @@ Anser albifrons albifrons (Oie rieuse)
 – Sibérie occidentale/Europe centrale
 – Sibérie occidentale/mer Noire & Turquie
 – Sibérie du Nord/mer Caspienne & Irak
-2
+
+1
+1
+1
+1
+
 Anser albifrons flavirostris (Oie rieuse, Oie rieuse
 du Groenland)
 – Groenland/Irlande & R-U
@@ -2456,26 +2432,22 @@ mer Caspienne
 1a/1b/2
 1a/1b/1c
 
-1
-1
-1
+Clangula hyemalis (Harelde boréale)
+– Islande & Groenland (rep)
+– Sibérie occidentale/Europe du Nord (rep)
+
+1b
+1b
 
 39
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
 
 A
-
-Clangula hyemalis (Harelde boréale)
-– Islande & Groenland (rep)16
-– Sibérie occidentale/Europe du Nord (rep)
-
-1b
-1b
 
 B
 
@@ -2489,13 +2461,13 @@ Somateria mollissima mollissima (Eider à duvet)
 – Mer Baltique, Danemark & Pays-Bas
 – Norvège & Russie
 
-2c/2d
-1
+4
+4
 
 Somateria mollissima borealis (Eider à duvet)
 – Svalbard & Franz Joseph (rep)
 
-1
+4
 
 Polysticta stelleri (Eider de Steller)
 – Sibérie occidentale/Europe du Nord-Est
@@ -2503,8 +2475,7 @@ Polysticta stelleri (Eider de Steller)
 1a/1b
 
 Melanitta fusca (Macreuse brune)
-– Sibérie occidentale & Europe du Nord/ NO
-Europe
+– Sibérie occidentale & Europe du Nord/ NO Europe
 – Mer Noire/mer Caspienne
 
 1b
@@ -2534,8 +2505,9 @@ Mergus serrator (Harle huppé)
 – Europe du Nord-Est/mer Noire & Méditerranée
 – Sibérie occidentale/Asie du Sud-Ouest & Asie
 centrale
-
-16
+Alopochen aegyptiaca (Ouette d’Égypte)
+– Afrique de l’Ouest
+– Afrique de l’Est & Afrique australe
 
 40
 
@@ -2545,17 +2517,17 @@ C
 1
 1
 1
-3a
+1
 2
 1
 1
 2
 2
 3c
-1
+3c
 1c
-
-Il y a une superposition importante des populations en hiver.
+1c
+1
 
 0.451.47
 
@@ -2565,107 +2537,89 @@ Populations
 
 A
 
-Alopochen aegyptiaca (Ouette d’Égypte)
-– Afrique de l’Ouest
-– Afrique de l’Est & Afrique australe
-
-1c
-
+Tadorna tadorna (Tadorne de Belon)
+– Europe du Nord-Ouest
+– Mer Noire & Méditerranée
+– Asie de l’Ouest/mer Caspienne & Moyen-Orient 3c
 Tadorna ferruginea (Tadorne casarca)
 – Afrique du Nord-Ouest
-– Méditerranée orientale & mer Noire/Afrique du
-Nord-Est
+– Méditerranée orientale & mer Noire/Afrique
+du Nord-Est
 – Asie de l’Ouest & mer Caspienne/Iran & Irak
 
-2
+B
+
+C
+
+2a
+1
+
+1c
+1
 3c
 
 Tadorna cana (Tadorne à tête grise)
 – Afrique australe
 
-3c
-
 1
-
-3c
-3c
-
-Nettapus auritus (Anserelle naine)
-– Westafrika
-– Südliches Afrika und Ostafrika
-
-1c
-
-Netta erythrophthalma brunnea (Nette brune)
-– Afrique australe & Afrique de l’Est
-
-1
-
-1
-
-Sarkidiornis melanotos (Canard à bosse)
-– Afrique de l’Ouest
-– Afrique australe & Afrique de l’Est
-
-Netta rufina (Nette rousse)
-– Europe du Sud-Ouest & Europe centrale/
-Méditerranée occidentale
-– Mer Noire &Méditerranée orientale
-– Asie de l’Ouest & Asie centrale/Asie du
-Sud-Ouest
-
-2a
-
-1c
 
 Plectropterus gambensis gambensis (Oie-armée
 de Gambie)
 – Afrique de l’Ouest
 – Afrique de l’Est (Soudan à la Zambie)
 
-Marmaronetta angustirostris (Marmaronette
-marbrée)
-– Méditerranée occidentale/Méditerranée
-occidentale &Afrique de l’Ouest
-– Méditerranée orientale
-– Asie du Sud-Ouest
-
-C
-
 1
-
-Tadorna tadorna (Tadorne de Belon)
-– Europe du Nord-Ouest
-– Mer Noire & Méditerranée
-– Asie de l’Ouest/mer Caspienne & Moyen-Orient 3c
+1
 
 Plectropterus gambensis niger (Oie-armée
 de Gambie)
 – Afrique australe
 
-B
+(1)
 
-1
+Sarkidiornis melanotos (Canard à bosse)
+– Afrique de l’Ouest
+– Afrique australe & Afrique de l’Est
+
+3c
+
+Nettapus auritus (Anserelle naine)
+– Afrique de l’Ouest
+– Afrique australe & Afrique de l’Est
+
+1c
+
+(2c)
 
 (1)
 
+Marmaronetta angustirostris (Marmaronette marbrée)
+– Méditerranée occidentale/Méditerranée occidentale &Afrique de l’Ouest
 1a/1b/1c
+– Méditerranée orientale
 1a/1b/1c
+– Asie du Sud-Ouest
 1a/1b/3c
+Netta rufina (Nette rousse)
+– Europe du Sud-Ouest & Europe centrale/ Méditerranée occidentale
+– Mer Noire &Méditerranée orientale
+– Asie de l’Ouest & Asie centrale/Asie du
+Sud-Ouest
+Netta erythrophthalma brunnea (Nette brune)
+– Afrique australe & Afrique de l’Est
 
 1
-3c
+1
 2c
 3c
+
 41
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
-
-A
 
 Aythya ferina (Fuligule milouin)
 – Europe du Nord-Est/Europe du Nord-Ouest
@@ -2679,23 +2633,23 @@ de l’Ouest
 Afrique sahélienne
 – Asie de l’Ouest/SO Asie & NE Afrique
 
+A
+
 B
 
-2c
-2c
-2c
+1b
+1b16
+1b
 
 1a/1c
-1a/4
-1a/3c
+1a
+1a
 
 Aythya fuligula (Fuligule morillon)
 – Europe du Nord-Ouest (hiv)
 – Europe central, mer Noire & Méditerranée (hiv)
 – Sibérie occidentale/SO Asie & NE Afrique
 
-1
-2c
 2c
 
 Aythya marila marila (Fuligule milouinan)
@@ -2703,6 +2657,9 @@ Aythya marila marila (Fuligule milouinan)
 – Sibérie occidentale/mer Noire & mer Caspienne
 
 2c
+(2c)
+
+1
 1
 
 Spatula querquedula (Sarcelle d’été)
@@ -2723,10 +2680,8 @@ Mareca strepera strepera (Canard chipeau)
 – Europe du Nord-Ouest
 – Europe du Nord-Est/mer Noire & Méditerranée
 – Sibérie occidentale/SO Asie & NE Afrique
-Mareca penelope (Canard siffleur)
-– Sibérie occidentale & NE Europe/NO Europe
-– O Sibérie & NE Europe/mer Noire & Méditerranée
-– Sibérie occidentale/SO Asie & NE Afrique
+
+16
 
 42
 
@@ -2739,13 +2694,15 @@ C
 1
 1
 1
-2c
+1
 1
 1
 (2c)
-1
-1
-2c
+
+Le 18 février 2019 la Suisse a présenté une réserve conformément à l’art. X de
+l’Accord dans l’attente de l’accomplissement des procédures internes d’approbation
+concernant cet amendement, tel qu’accepté lors de la 7e session de la réunion des Parties à
+l’Accord.
 
 0.451.47
 
@@ -2755,7 +2712,16 @@ Populations
 
 A
 
+Mareca penelope (Canard siffleur)
+– Sibérie occidentale & NE Europe/NO Europe
+– O Sibérie & NE Europe/mer Noire & Méditerranée
+– Sibérie occidentale/SO Asie & NE Afrique
+
 B
+
+2c
+2c
+2c
 
 Anas undulata undulata (Canard à bec jaune)
 – Afrique australe
@@ -2765,8 +2731,7 @@ Anas undulata undulata (Canard à bec jaune)
 Anas platyrhynchos platyrhynchos (Canard colvert)
 – Europe du Nord-Ouest
 – Europe du Nord/Méditerranée occidentale
-– Europe de l’Est/mer Noire & Méditerranée
-orientale
+– Europe de l’Est/mer Noire & Méditerranée orientale
 – Sibérie occidentale/Asie du Sud-Ouest
 Anas capensis (Canard du Cap)
 – Afrique de l’Est (Vallée du Rift)
@@ -2781,8 +2746,8 @@ C
 
 1
 1
-2c
-2c
+1
+1
 1c
 1c
 1
@@ -2819,8 +2784,18 @@ Podiceps grisegena grisegena (Grèbe jougris)
 
 1
 1
-3c
+1
 2
+
+43
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
 
 Podiceps cristatus cristatus (Grèbe huppé)
 – Europe du Nord-Ouest et occidentale
@@ -2836,41 +2811,30 @@ Podiceps cristatus infuscatus (Grèbe huppé)
 1c
 1c
 
-1
-1
-
-43
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
 Podiceps auritus auritus (Grèbe esclavon)
 – Europe du Nord-Ouest (grand bec)
 – Europe du Nord-Est (petit bec)
 – Mer Caspienne & Asie du Sud (hiv)
 
-1c
-2
-1c
+1b/1c
+1b/2
+1b/1c
+
+B
+
+1
+1
 
 Podiceps nigricollis nigricollis (Grèbe à cou noir)
 – Europe/Europe du Sud & occidentale & Afrique
 du Nord
 – Asie de l’Ouest/Asie du Sud-Ouest & du Sud
+3c
 Podiceps nigricollis gurneyi (Grèbe à cou noir)
 – Afrique australe
 
-B
-
-C
-
 1
-1
+
 2
 
 Famille des PHOENICOPTERIDAE (flamants)
@@ -2887,14 +2851,14 @@ Phoeniconaias minor (Flamant nain)
 – Afrique australe (à Madagascar)
 
 3a
+3a/3c
+2a
+2a
+2a
+2a
 3a
-2a
-2a
-2a
-2a
-2
+(3c)
 4
-3a
 
 Famille des PHAETHONTIDAE (phaétons)
 Phaethon aethereus aethereus (Phaéton à bec rouge)
@@ -2916,6 +2880,22 @@ Phaethon lepturus lepturus (Phaéton à bec jaune)
 
 1
 
+44
+
+C
+
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
+B
+
+C
+
 Famille des RALLIDAE (râles, gallinules et apparentés)
 Sarothrura elegans reichenovi (Râle ponctué)
 – S SO Afrique à l’Afrique centrale
@@ -2926,16 +2906,6 @@ Sarothrura elegans elegans (Râle ponctué)
 – NE, Afrique orientale & australe
 
 (1)
-
-44
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
-A
 
 Sarothrura boehmi (Râle de Böhm)
 – Afrique centrale
@@ -2952,11 +2922,7 @@ Sarothrura ayresi (Râle à miroir)
 Rallus aquaticus aquaticus (Râle d’eau)
 – Europe & Afrique du Nord
 
-B
-
-C
-
-2c
+(1)
 
 Rallus aquaticus korejewi (Râle d’eau)
 – Sibérie occidentale/Asie du Sud-Ouest
@@ -2981,7 +2947,7 @@ Crex crex (Râle des genêts)
 Porzana porzana (Marouette ponctuée)
 Europe/Afrique
 
-2d
+1
 
 Zapornia flavirostra (Marouette à bec jaune)
 – Afrique sub-saharienne
@@ -2998,13 +2964,11 @@ Zapornia pusilla intermedia (Marouette de Baillon)
 1c
 Amaurornis marginalis (Râle rayé)
 – Afrique sub-saharienne
-
-(2)
-
 Porphyrio alleni (Talève d’Allen)
 – Afrique sub-saharienne
 
-(1)
+(2)
+(2c)
 
 Gallinula chloropus chloropus (Gallinule pouled’eau)
 – Europe & Afrique du Nord
@@ -3017,32 +2981,32 @@ Gallinula angulata (Gallinule africaine)
 – Afrique sub-saharienne
 
 (1)
-
-Fulica cristata (Foulque à crête)
-– Afrique sub-saharienne
-– Espagne & Maroc
-
-1
-1c
-
 45
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
 
 A
 
-Fulica atra atra (Foulque macroule)
-– Europe du Nord-Ouest (hiv)
-– Mer Noire & Méditerranée (hiv)
-– Asie du Sud-Ouest (hiv)
+Fulica cristata (Foulque à crête)
+– Afrique sub-saharienne
+– Espagne & Maroc
+
+1c
 
 B
 
 C
+
+1
+
+Fulica atra atra (Foulque macroule)
+– Europe du Nord-Ouest (hiv)
+– Mer Noire & Méditerranée (hiv)
+– Asie du Sud-Ouest (hiv)
 
 2c
 1
@@ -3059,7 +3023,7 @@ Balearica regulorum gibbericeps (Grue royale,
 Grue royale d’Afrique de l’Est)
 – Afrique de l’Est (Kenya au Mozambique)
 
-1b/3c
+1b/2
 
 Balearica pavonina pavonina (Grue couronnée)
 – Afrique de l’Ouest (Sénégal au Tchad)
@@ -3084,14 +3048,12 @@ Bugeranus carunculatus (Grue caronculée)
 Anthropoides paradiseus (Grue de paradis)
 – Extrême de l’Afrique australe
 
-1b/3c
+1b
 
 Anthropoides virgo (Grue demoiselle)
 – Mer Noire (Ukraine)/Afrique du Nord-Est
-– Turquie (rep)
 – Kalmykie/Afrique du Nord-Est
 
-1c
 1c
 1
 
@@ -3128,11 +3090,8 @@ C
 Famille des GAVIIDAE (plongeons)
 Gavia stellata (Plongeon catmarin)
 – Europe du Nord-Ouest (hiv)
-– Mer Caspienne, mer Noire & Méditerranée
-orientale (hiv)
-
+– Mer Caspienne, mer Noire & Méditerranée orientale (hiv)
 1c
-
 Gavia arctica arctica (Plongeon arctique)
 – Europe du Nord & Sibérie occidentale/Europe
 – Sibérie centrale/mer Caspienne
@@ -3149,7 +3108,7 @@ Gavia adamsii (Plongeon à bec blanc)
 
 1c
 
-2c
+(1)
 
 2c
 
@@ -3157,7 +3116,7 @@ Famille des SPHENISCIDAE (manchots)
 Spheniscus demersus (Manchot du Cap)
 – Afrique australe
 
-1b
+1b/3c
 
 Famille des CICONIIDAE (cigognes et apparentés)
 Leptoptilos crumenifer (Marabout d’Afrique)
@@ -3166,13 +3125,12 @@ Leptoptilos crumenifer (Marabout d’Afrique)
 1
 
 Mycteria ibis (Tantale ibis)
-– Afrique sub-saharienne (non compris
-Madagascar)
+– Afrique sub-saharienne (non compris Madagascar)
 
 1
 
-Anastomus lamelligerus lamelligerus (Bec-ouvert
-africain)
+Anastomus lamelligerus lamelligerus
+(Bec-ouvert africain)
 – Afrique sub-saharienne
 
 1
@@ -3196,35 +3154,32 @@ Ciconia microscelis (Cigogne à pattes noires)
 
 (1)
 
-Ciconia ciconia ciconia (Cigogne blanche)
-– Afrique australe
-– O Europe& Afrique du Nord-Ouest/Afrique
-sub-saharienne
-
-1c
-2b
-
 47
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
 
-A
-
+Ciconia ciconia ciconia (Cigogne blanche)
+– Afrique australe
+– O Europe& Afrique du Nord-Ouest/Afrique
+sub-saharienne
 – Europe centrale & de l’Est/Afrique
 sub-saharienne
 – Asie de l’Ouest/Asie du Sud-Ouest
 
-3c
+A
 
 B
 
 C
 
+1c
+2b
 1
+3c
 
 Famille des THRESKIORNITHIDAE (ibis, spatules)
 Platalea alba (Spatule d’Afrique)
@@ -3265,17 +3220,17 @@ Geronticus eremita (Ibis chauve)
 1a/1b/1c
 1a/1b/1c
 
+2
+
+1
+
 Plegadis falcinellus (Ibis falcinelle)
 – Afrique sub-saharienne (rep)
 – Mer Noire & Méditerranée/Afrique de l’Ouest
 – Asie du Sud-Ouest/Afrique de l’Est
 
-2
-
 1
-
 1
-3c
 (1)
 
 Famille des ARDEIDAE (hérons, aigrettes et apparentés)
@@ -3286,20 +3241,13 @@ Botaurus stellaris stellaris (Butor étoilé)
 – Asie du Sud-Ouest (hiv)
 Botaurus stellaris capensis (Butor étoilé)
 – Afrique australe
-Ixobrychus minutus minutus (Blongios nain)
-– O Europe, NO Afrique/Afrique sub-saharienne
-– C & E Europe, mer Noire & E Méditerranée/
-Afrique sub-saharienne
-– Asie de l’Ouest & du Sud-Ouest/Afrique subsaharienne
+
 48
 
-2c
-1
-
 1c
-2
-2c
-(1)
+
+1
+1
 
 0.451.47
 
@@ -3307,9 +3255,20 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 Populations
 
+Ixobrychus minutus minutus (Blongios nain)
+– O Europe, NO Afrique/Afrique sub-saharienne
+– C & E Europe, mer Noire & E Méditerranée/
+Afrique sub-saharienne
+– Asie de l’Ouest & du Sud-Ouest/Afrique
+sub-saharienne
+
 A
 
 B
+
+2
+1
+(1)
 
 Ixobrychus minutus payesii (Blongios nain)
 – Afrique sub-saharienne
@@ -3332,27 +3291,24 @@ Nycticorax nycticorax nycticorax (Bihoreau gris)
 
 Ardeola ralloides ralloides (Crabier chevelu)
 – SO Europe, NO Afrique (rep)
-1c
-– C & E Europe, mer Noire & E Méditerranée (rep) 3c
-– Asie de l’Ouest & du Sud-Ouest/Afrique subsaharienne
+– C & E Europe, mer Noire & E Méditerranée
+(rep)
+– Asie de l’Ouest & du Sud-Ouest/Afrique
+sub-saharienne
 
 (1)
 
 1
 1
+
+1c
+3c
 
 Ardeola ralloides paludivaga (Crabier chevelu)
 – Afrique sub-saharienne & Madagascar
 Ardeola idae (Crabier blanc)
 – Madagascar & Aldabra/Afrique centrale &
 de l’Est
-
-C
-
-(1)
-
-1a/1b/1c
-
 Ardeola rufiventris (Crabier à ventre roux)
 – Afrique centrale, de l’Est & australe
 Bubulcus ibis ibis (Héron garde-bœufs)
@@ -3366,51 +3322,54 @@ Ardea cinerea cinerea (Héron cendré)
 – Europe du Nord & occidentale
 – Europe centrale & de l’Est
 – Asie de l’Ouest & du Sud-Ouest (rep)
-
-(1)
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
 Ardea melanocephala (Héron mélanocéphale)
 – Afrique sub-saharienne
-Ardea purpurea purpurea (Héron pourpré)
-– Afrique tropicale
-– Europe occidentale & Méditerranée occidentale/
-Afrique de l’Ouest
-3c
-– Europe de l’Est, Mer Noire & Méditerranée
-occidentale /Afrique sub-saharienne
+
+C
 
 (1)
+
+1a/1b/1c
+(1)
+2c
+(1)
 1
-
-(2c)
-
+1
+1
+1
+1
+1
+(1)
+(1)
 49
 
 0.451.47
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Populations
 
 A
 
+Ardea purpurea purpurea (Héron pourpré)
+– Afrique tropicale
+(3c)
+– Europe occidentale & Méditerranée occidentale/
+Afrique de l’Ouest
+– Europe de l’Est, Mer Noire & Méditerranée
+occidentale /Afrique sub-saharienne
+– Asie du Sud-Ouest
+(2)
 Ardea alba alba (Grande Aigrette)
 – O, C & SE Europe/Mer Noire & Méditerranée
 – Asie de l’Ouest/Asie du Sud-Ouest
 
-3c
-
 B
 
+1
+2c
+
+1
 1
 
 Ardea alba melanorhynchos (Grande Aigrette)
@@ -3461,22 +3420,11 @@ Famille des BALAENICIPITIDAE (bec-en-sabot)
 Balaeniceps rex (Bec-en-sabot du Nil)
 – Afrique tropicale centrale
 
-1b/1c
-
-Famille des PELECANIDAE (pélicans)
-Pelecanus crispus (Pélican frisé)
-– Mer Noire & Méditerranée (hiv)
-– Asie du Sud-Ouest & Asie du Sud (hiv)
-Pelecanus rufescens (Pélican gris)
-– Afrique tropicale & Arabie du Sud-Ouest
-
 50
 
 C
 
-1a/1b/1c
-1a/1b/1c
-1
+1b/1c
 
 0.451.47
 
@@ -3484,22 +3432,37 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 Populations
 
-Pelecanus onocrotalus (Pélican blanc)
-– Afrique australe
-– Afrique de l’Ouest
-– Afrique de l’Est
-– Europe & Asie de l’Ouest (rep)
-
 A
 
 B
 
 C
 
+Famille des PELECANIDAE (pélicans)
+Pelecanus crispus (Pélican frisé)
+– Mer Noire & Méditerranée (hiv)
+– Asie du Sud-Ouest & Asie du Sud (hiv)
+
+1a/1c
+1a/2
+
+Pelecanus rufescens (Pélican gris)
+– Afrique tropicale & Arabie du Sud-Ouest
+
+1
+
+Pelecanus onocrotalus (Pélican blanc)
+– Afrique australe
+– Afrique de l’Ouest
+– Afrique de l’Est
+– Europe & Asie de l’Ouest (rep)
+
 1
 1
 2c
-1a/3c
+1
+
+1a
 
 Famille des FREGATIDAE (frégates)
 Fregata ariel iredalei (Frégate ariel)
@@ -3541,10 +3504,27 @@ Microcarbo pygmeus (Cormoran pygmée)
 1
 1
 
+Phalacrocorax aristotelis desmarestii (Cormorant
+huppé)
+– Méditerranée orientale (Croatie, mer Adriatique)
+(rep)
+1c
 Phalacrocorax carbo carbo (Grand Cormoran)
 – Europe du Nord-Ouest
 
 1
+
+51
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
+B
 
 Phalacrocorax carbo sinensis (Grand Cormoran)
 – Europe du Nord & Europe centrale
@@ -3571,20 +3551,6 @@ Phalacrocorax capensis (Cormoran du Cap)
 1
 1
 
-51
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
-B
-
-C
-
 Phalacrocorax nigrogularis (Cormoran de Socotra)
 – Côtes de l’Arabie
 1b
@@ -3601,7 +3567,7 @@ Burhinus senegalensis (Œdicnème du Sénégal)
 – Afrique du Nord-Est & Afrique de l’Est
 
 1
-1
+(3c)
 
 Famille des PLUVIANIDAE (pluvian)
 Pluvianus aegyptius (Pluvian fluviatile)
@@ -3623,12 +3589,28 @@ Haematopus ostralegus ostralegus (Huîtrier pie)
 – Europe/Europe du Sud & de l’Ouest &
 NO Afrique
 
-2c
+4
 
 Haematopus ostralegus longipes (Huîtrier pie)
 – SE Eur & O Asie/SO Asie & NE Afrique
 
-2c
+4
+
+52
+
+C
+
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
+B
+
+C
 
 Famille des RECURVIROSTRIDAE (avocettes, échasses)
 Recurvirostra avosetta (Avocette élégante)
@@ -3644,8 +3626,9 @@ blanche)
 – Afrique australe
 – SO Europe & Afrique du Nord-Ouest/Afrique
 de l’Ouest
-
-52
+– Europe centrale & Méditerranée orientale/
+Afrique du Nord-Afrique centrale
+– O, C & SO Asie/SO Asie & NE Afrique
 
 (1)
 1
@@ -3654,31 +3637,13 @@ de l’Ouest
 (1)
 2
 1
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
-A
-
-– Europe centrale & Méditerranée orientale/
-Afrique du Nord-Afrique centrale
-– O, C & SO Asie/SO Asie & NE Afrique
-
-B
-
-C
-
 1
 (1)
 
 Famille des CHARADRIIDAE (vanneaux, pluviers, gravelots)
-Pluvialis squatarola (Pluvier argenté)
-– O Sibérie & Canada/O Europe & O Afrique
-– C & E Sibérie/SO Asie, Afrique de l’Est &
-australe
+Pluvialis squatarola squatarola (Pluvier argenté)
+– O Sibérie/O Europe & O Afrique
+– C & E Sibérie/SO Asie, Afrique de l’Est & australe
 
 1
 
@@ -3706,23 +3671,33 @@ SO Asie, NE Afrique
 Eudromias morinellus (Pluvier guignard)
 – Europe/Afrique du Nord-Ouest
 – Asie/Moyen-Orient
+Charadrius hiaticula hiaticula (Grand Gravelot)
+– Europe du Nord/Europe & Afrique du Nord
+Charadrius hiaticula psammodromus
+(Grand Gravelot)
+– Canada, Groenland & Islande/O & S Afrique
 
 1
 1
 
 3c
 (1)
-
-Charadrius hiaticula hiaticula (Grand Gravelot)
-– Europe du Nord/Europe & Afrique du Nord
-
 1
 
-Charadrius hiaticula psammodromus (Grand
-Gravelot)
-– Canada, Groenland & Islande/O & S Afrique
-
 (1)
+53
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
+B
+
+C
 
 Charadrius hiaticula tundrae (Grand Gravelot)
 – NE Europe & Sibérie/SO Asie, E & S Afrique
@@ -3742,24 +3717,18 @@ Charadrius pecuarius (Gravelot pâtre)
 – Afrique de l’Ouest
 
 (1)
-(1)
 
 Charadrius tricollaris (Gravelot à triple collier)
 – Afrique australe & orientale
+
+1
+
+(1)
+
 Charadrius forbesi (Pluvier de Forbes)
 – Afrique de l’Ouest & centrale
 
-1
 2
-53
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
 
 Charadrius marginatus hesperius (Pluvier à front
 blanc)
@@ -3791,8 +3760,6 @@ Charadrius pallidus venustus (Pluvier élégant)
 
 1c
 
-B
-
 1
 (1)
 
@@ -3809,26 +3776,38 @@ Charadrius leschenaultii columbinus (Gravelot
 de Leschenault)
 – Turquie & SO Asie/Méditerranée orientale &
 mer Rouge
+54
 
 (1)
 
 1c
 
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
 Charadrius leschenaultii scythicus (Gravelot de
 Leschenault)
 – mer Caspienne & SO Asie/Arabie & NE Afrique
+
+B
+
+(1)
+
 Charadrius asiaticus (Pluvier asiatique)
 – SE Europe & Asie de l’Ouest/E Afrique &
 Afrique australe centrale
-
-(1)
 
 3c
 
 Vanellus vanellus (Vanneau huppé)
 – Europe/O Asie/Europe, N Afrique & SO Asie
 
-1
+4
 
 Vanellus spinosus (Vanneau à éperons)
 – Mer Noire & Méditerranée (rep)
@@ -3840,72 +3819,49 @@ Vanellus albiceps (Vanneau à tête blanche)
 
 (1)
 
-54
-
-C
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
-A
-
 Vanellus lugubris (Vanneau terne)
 – Partie méridionale de l’Afrique de l’Ouest
 – Afrique centrale & de l’Est
-
-2
-
 Vanellus melanopterus minor (Vanneau à ailes
 noires)
 – Afrique australe
 
-B
-
 C
 
+2
 1
 
 1c
 
 Vanellus coronatus coronatus (Vanneau couronné)
-– Afrique de l'Est & Afrique australe
+– Afrique de l’Est & Afrique australe
 – Afrique centrale
 (1c)
 – Afrique du Sud-Ouest
 
 (1)
 
-Vanellus senegallus senegallus (Vanneau du
-Sénégal)
+Vanellus senegallus senegallus (Vanneau
+du Sénégal)
 – Afrique de l’Ouest
 
 (1)
 
+(2c)
+
 Vanellus senegallus lateralis (Vanneau du Sénégal)
 – Afrique de l’Est & du Sud-Ouest
-
-1
-
-1
-
+(3c)
 Vanellus superciliosus (Vanneau à poitrine châtaine)
 – Afrique de l’Ouest & centrale
 (1c)
 Vanellus gregarius (Vanneau sociable)
-– SE Europe & Asie de l’Ouest/Afrique du
-Nord-Est
-– Républiques d’Asie centrale/NO Inde
+– Asie centrale/S, SO Asie, NE Afrique
 Vanellus leucurus (Vanneau à queue blanche)
-– SO Asie/SO Asie & Afrique du Nord-Est
-– Républiques d’Asie centrale/Asie du Sud
+– C & SO Asie/NE Afrique, SO & S Asie
 
 1a/1b/2
-1a/1b/1c
-2
-(1)
+1
 
 Famille des SCOLOPACIDAE (bécasseaux, bécassines, phalaropes
 et apparentés)
@@ -3916,15 +3872,30 @@ Numenius phaeopus phaeopus (Courlis corlieu)
 (1)
 (1)
 
+55
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
+B
+
 Numenius phaeopus islandicus (Courlis corlieu)
 – Islande/Féroé & Écosse/Afrique de l’Ouest
+Numenius phaeopus alboaxillaris (Courlis corlieu)
+– Nord de la mer Caspienne/Afrique de l’Est
 
 1
-
-Numenius phaeopus alboaxillaris (Courlis corlieu)
-– Asie du Sud-Ouest/Afrique de l’Est
-
 1c
+
+Numenius phaeopus rogachevae (Courlis corlieu)
+– C Sibérie (rep)
+
+(1)
 
 Numenius tenuirostris (Courlis à bec grêle)
 – Sibérie centrale/Méditerranée & SO Asie
@@ -3940,89 +3911,25 @@ Numenius arquata suschkini (Courlis cendré)
 – Europe du Sud-Est & Asie du Sud-Ouest (rep)
 
 1c
-55
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
 
 Numenius arquata orientalis (Courlis cendré)
 – Sibérie occidentale/SO Asie, E & S Afrique
 
-3c
+4
 
 Limosa lapponica lapponica (Barge rousse)
 – Europe du Nord/Europe occidentale
 
-Limosa limosa islandica (Barge à queue noire)
-– Islande/Europe occidentale
-
-2a/2c
-(1)
-
 4
-3c
-4
-4
-
-Arenaria interpres interpres (Tournepierre à collier)
-– NE Canada & Groenland/O Europe &
-NO Afrique
-– Europe du Nord/Afrique de l’Ouest
-– Sibérie occidentale & centrale/SO Asie,
-E & S Afrique
-Calidris tenuirostris (Bécasseau de l’Anadyr)
-– Sibérie orientale/SO Asie & partie occidentale
-de l’Asie du Sud
-Calidris canutus canutus (Bécasseau maubèche)
-– Sibérie du nord/Afrique de l'Ouest & Afrique
-australe
-Calidris canutus islandica (Bécasseau maubèche)
-– NE Canada & Groenland/Europe occidentale
-Calidris pugnax (Combattant varié)
-– Europe du Nord & Sibérie occidentale/Afrique
-de l’Ouest
-– Sibérie du Nord/SO Asie, E & S Afrique
-
-1
-1
-(1)
-
-1a/1b/1c
-2a/2c
-
-2a
-
-2c
-1
-
-Calidris falcinellus falcinellus (Bécasseau falcinelle)
-– Europe du Nord/SO Asie & Afrique
-
-2c
-
-Calidris ferruginea (Bécasseau cocorli)
-– Sibérie occidentale/Afrique de l’Ouest
-– Sibérie centrale/SO Asie, E & S Afrique
-
-2c
-2c
-
-56
-
-C
-
-2a
 
 Limosa lapponica taymyrensis (Barge rousse)
 – Sibérie occidentale/Afrique de l’Ouest &
 du Sud-Ouest
 – Sibérie centrale/Asie du Sud & SO Asie &
 Afrique orientale
+
+4
+
 Limosa limosa limosa (Barge à queue noire)
 – Europe occidentale, NO Afrique & Afrique
 de l’Ouest
@@ -4030,7 +3937,36 @@ de l’Ouest
 – Asie de l’Ouest et centrale/SO Asie & Afrique
 de l’Est
 
-B
+3c
+3c
+
+Limosa limosa islandica (Barge à queue noire)
+– Islande/Europe occidentale
+
+4
+
+3c
+4
+
+Arenaria interpres interpres (Tournepierre à collier)
+– NE Canada & Groenland/O Europe &
+NO Afrique
+– Europe du Nord/Afrique de l’Ouest
+3c
+– Sibérie occidentale & centrale/SO Asie,
+E & S Afrique
+Calidris tenuirostris (Bécasseau de l’Anadyr)
+– Sibérie orientale/SO Asie & partie occidentale
+de l’Asie du Sud
+
+56
+
+C
+
+1a/1b/1c
+
+1
+(2c)
 
 0.451.47
 
@@ -4038,15 +3974,45 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 Populations
 
+A
+
+Calidris canutus canutus (Bécasseau maubèche)
+– Sibérie du nord/Afrique de l’Ouest & Afrique
+australe
+
+4
+
+Calidris canutus islandica (Bécasseau maubèche)
+– NE Canada & Groenland/Europe occidentale
+
+4
+
+Calidris pugnax (Combattant varié)
+– Europe du Nord & Sibérie occidentale/Afrique
+de l’Ouest
+– Sibérie du Nord/SO Asie, E & S Afrique
+
 Calidris temminckii (Bécasseau de Temminck)
 – Fennoscandie/Afrique du Nord & de l’Ouest
 – NE Europe & O Sibérie/SO Asie & Afrique
 de l’Est
 
-A
+C
+
+2c
+1
+
+Calidris falcinellus falcinellus (Bécasseau falcinelle)
+– Europe du Nord/SO Asie & Afrique
+Calidris ferruginea (Bécasseau cocorli)
+– Sibérie occidentale/Afrique de l’Ouest
+– Sibérie centrale/SO Asie, E & S Afrique
 
 B
 
+2c
+4
+4
 3c
 (1)
 
@@ -4057,10 +4023,12 @@ Afrique australe (hiv)
 (hiv)
 
 1
-1
 
 Calidris alpina alpina (Becasseau variable)
 – E Europe & NO Sibérie/O Europe & NO Afrique
+
+1
+
 Calidris alpina arctica (Bécasseau variable)
 – NE Groenland/Afrique de l’Ouest
 Calidris alpina schinzii (Bécasseau variable)
@@ -4071,6 +4039,7 @@ NO Afrique
 – Mer Baltique/SO Europe & NO Afrique
 
 1
+
 3a
 
 1
@@ -4087,10 +4056,22 @@ Calidris maritima (Bécasseau violet)
 1
 2
 
+57
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
 Calidris minuta (Bécasseau minute)
 – N Europe/S Europe, Afrique du Nord & de
 l’Ouest
 – Sibérie occidentale/SO Asie, E & S Afrique
+
+B
 
 (2c)
 (1)
@@ -4110,34 +4091,19 @@ Gallinago media (Bécassine double)
 – Scandinavie/probablement Afrique de l’Ouest
 – Sibérie occidentale & NE Europe/Afrique
 du Sud-Est
-
-C
-
-(1)
-2
-4
-
-57
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
-B
-
-C
-
-Gallinago gallinago gallinago (Bécassine des
-marais)
+Gallinago gallinago gallinago (Bécassine
+des marais)
 – Europe/Europe du Sud & de l’Ouest &
 NO Afrique
 – Sibérie occidentale/Asie du Sud-Ouest & Afrique
 
-1
+C
+
+(1)
+4
+4
+
+2c
 1
 
 Gallinago gallinago faeroeensis (Bécassine
@@ -4150,12 +4116,9 @@ Lymnocryptes minimus (Bécassine sourde)
 – Europe du Nord/S & O Europe & Afrique
 de l’Ouest
 – Sibérie occidentale/SO Asie & NE Afrique
-– E Europe & O Sibérie/Afrique centrale,
-E & S Afrique
 
-2b
-
-(1)
+1
+1
 
 Phalaropus lobatus (Phalarope à bec étroit)
 – Eurasie occidentale/mer d’Oman
@@ -4169,30 +4132,42 @@ Phalaropus fulicarius (Phalarope à bec large)
 
 Xenus cinereus (Chevalier bargette)
 – NE Europe & O Sibérie/SO Asie, E & S Afrique
-
-1
-
 Actitis hypoleucos (Chevalier guignette)
 – Europe occidentale et centrale/Afrique de l’Ouest
+– E Europe & O Sibérie/Afrique centrale, E & S
+Afrique
 
+58
+
+1
 2c
+(1)
 
-Tringa ochropus (Chevalier culblanc)
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
+Tringa ochropus (Chevalier cul-blanc)
 – Europe du Nord/S & O Europe, Afrique
 de l’Ouest
 – Sibérie occidentale/SO Asie, NE Afrique &
 Afrique de l’Est
-
-1
-(1)
-
 Tringa erythropus (Chevalier arlequin)
 – N Europe/Europe du Sud, Afrique du Nord et
 de l’Ouest
 – Sibérie occidentale/SO Asie, NE Afrique &
 Afrique de l’Est
 
-(1)
+B
+
+1
+(2c)
+
+3c
 (1)
 
 Tringa nebularia (Chevalier aboyeur)
@@ -4204,35 +4179,20 @@ Tringa totanus totanus (Chevalier gambette)
 – Grande-Bretagne & Irlande/Grande-Bretagne,
 Irlande, France
 
-58
-
-1
-1
+C
 
 1
 (1)
-1
+2c
 2c
 3c
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
-A
-
-B
-
-C
 
 Tringa totanus robusta (Chevalier gambette)
 – Islande & Féroe/Europe occidentale
 
 1
 
-Tringa totanus ussuriensis (Chevalier gambette
+Tringa totanus ussuriensis (Chevalier gambette)
 – Asie de l’Ouest/SO Asie & NE Afrique &
 Afrique de l’Est
 
@@ -4240,8 +4200,7 @@ Afrique de l’Est
 
 Tringa glareola (Chevalier sylvain)
 – Europe du Nord-Ouest/Afrique de l’Ouest
-– NE Europe & O Sibérie/Afrique de l’Est et
-australe
+– NE Europe & O Sibérie/Afrique de l’Est et australe
 Tringa stagnatilis (Chevalier stagnatile)
 – Europe de l’Est/Afrique de l’Ouest & centrale
 – Asie de l’Ouest/SO Asie, Afrique orientale et
@@ -4250,7 +4209,7 @@ australe
 1
 (1)
 (1)
-3c
+1
 
 Famille des DROMADIDAE (drome)
 Dromas ardeola (Drome ardéole)
@@ -4258,6 +4217,20 @@ Dromas ardeola (Drome ardéole)
 Golfe
 
 1
+
+59
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
+B
+
+C
 
 Famille des GLAREOLIDAE (courvites, glaréoles)
 Glareola pratincola pratincola (Glaréole à collier)
@@ -4294,20 +4267,6 @@ Glareola cinerea (Glaréole grise)
 1
 (2)
 
-59
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
-B
-
-C
-
 Famille des LARIDAE (goélands, mouettes et apparentés)
 Anous stolidus plumbeigularis (Noddi brun)
 – Mer Rouge & Golfe d’Aden
@@ -4316,76 +4275,34 @@ Anous stolidus plumbeigularis (Noddi brun)
 
 Anous tenuirostris tenuirostris (Noddi marianne)
 – Îles de l’océan Indien à l’Afrique de l’Est
-Rynchops flavirostris (Bec-en-ciseaux d’Afrique)
-– Littoral de l’Afrique de l’Ouest & Afrique
-centrale
-– Afrique de l’Est & Afrique australe
 
 1
+
+Rynchops flavirostris (Bec-en-ciseaux d’Afrique)
+– Littoral de l’Afrique de l’Ouest & Afrique centrale
+– Afrique de l’Est & Afrique australe
 
 1c
 1c
 
 Hydrocoloeus minutus (Mouette pygmée)
-– Europe centrale & E Europe/SO Europe &
-Méditerranée occidentale
+– Europe centrale & E Europe/SO Europe & Méditerranée occidentale
 – O Asie/Méditerranée orientale, mer noire &
 mer Caspienne
-
-1
-(1)
-
+(3c)
 Xema sabini sabini (Mouette de Sabine)
 – Canada & Groenland/SE Atlantique
-
-(1)
-
 Rissa tridactyla tridactyla (Mouette tridactyle)
-
-2c
-
-Larus genei (Goéland railleur)
-– Afrique de l’Ouest (rep)
-– Mer Noire & Méditerranée (rep)
-– Asie de l’Ouest, du Sud-Ouest et du Sud (rep)
-
-1
-2a
-
-Larus ridibundus (Mouette rieuse)
-– O Europe/O Europe, Méditerranée occidentale,
-Afrique de l’Ouest
-– Europe de l’Est/mer Noire & Méditerranée
-orientale
-– Asie de l’Ouest/SO Asie & NE Afrique
-Larus hartlaubii (Mouette de Hartlaub)
-– Littoral de l’Afrique du Sud-Ouest
-Larus cirrocephalus poiocephalus (Mouette à tête
-grise)
-– Afrique de l’Ouest
-– Afrique centrale, orientale et australe
-
-1
-
-2c
-1
-(1)
-1
-
-(1)
-(1)
-
-Larus ichthyaetus (Goéland ichthyaète)
-– Mer Noire & mer Caspienne/Asie du Sud-Ouest 3a
-Larus melanocephalus (Mouette mélanocéphale)
-– O Europe, Méditerranée & NO Afrique
-Larus hemprichii (Goéland de Hemprich)
-– Mer Rouge, Golfe, Arabie & Afrique de l’Est
+– Arctique de NE Canada à Novaya Zemlya/N
+Atlantique
 
 60
 
-2a
 1
+
+(1)
+
+1b
 
 0.451.47
 
@@ -4395,25 +4312,66 @@ Populations
 
 A
 
+Larus genei (Goéland railleur)
+– Afrique de l’Ouest (rep)
+– Mer Noire & Méditerranée (rep)
+– Asie de l’Ouest, du Sud-Ouest et du Sud (rep)
+
 B
+
+C
+
+1
+2a/(2c)
+1
+
+Larus ridibundus (Mouette rieuse)
+– O Europe/O Europe, Méditerranée occidentale,
+Afrique de l’Ouest
+– Europe de l’Est/mer Noire & Méditerranée orientale
+– Asie de l’Ouest/SO Asie & NE Afrique
+
+2c
+1
+(1)
+
+Larus hartlaubii (Mouette de Hartlaub)
+– Littoral de l’Afrique du Sud-Ouest
+
+1
+
+Larus cirrocephalus poiocephalus (Mouette à tête
+grise)
+– Afrique de l’Ouest
+– Afrique centrale, orientale et australe
+
+(1)
+(1)
+
+Larus ichthyaetus (Goéland ichthyaète)
+– Mer Noire & mer Caspienne/Asie du Sud-Ouest 3a
+Larus melanocephalus (Mouette mélanocéphale)
+– O Europe, Méditerranée & NO Afrique
+
+2a
+
+Larus hemprichii (Goéland de Hemprich)
+– Mer Rouge, Golfe, Arabie & Afrique de l’Est
+
+1
 
 Larus leucophthalmus (Goéland à iris blanc)
 – Mer Rouge & côtes avoisinantes
 
 1a
 
-1
-
 Larus audouinii (Goéland d’Audouin)
 – Méditerrannée/côtes N & O de l’Afrique
 
 1a/3a
 
-C
-
 Larus canus canus (Goéland cendré)
-– Europe NO & centrale/Côte Atlantique &
-Méditerrannée
+– NO & C Europe/côte Atlantique & Méditerrannée
 
 1
 
@@ -4427,16 +4385,27 @@ Larus dominicanus vetula (Goéland dominicain)
 – Littoral de l’Afrique australe
 – Littoral de l’Afrique de l’Ouest
 
+1
 1c
 
-Larus fuscus fuscus (Goéland brun, Goéland de la
-Baltique)
-– NE Europe/mer Noire, SO Asie & Afrique
-orientale
-
+Larus fuscus fuscus (Goéland brun, Goéland de
+la Baltique)
+– NE Europe/mer Noire, SO Asie & Afrique orientale
 3c
 
-1
+61
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
+
+B
+
+C
 
 Larus fuscus graellsii (Goéland brun)
 – Europe occidentale/Méditerranée & Afrique
@@ -4445,8 +4414,7 @@ de l’Ouest
 1
 
 Larus fuscus intermedius (Goéland brun)
-– S Scandinavie, Pays-Bas, delta de l’Ebre,
-Espagne
+– S Scandinavie, Pays-Bas, delta de l’Ebre, Espagne
 
 1
 
@@ -4465,39 +4433,28 @@ de Baraba)
 Larus argentatus argentatus (Goéland argenté)
 – Europe du Nord et du Nord-Ouest
 
-1
+2c
 
 Larus argentatus argenteus (Goéland argenté)
 – Islande & Europe occidentale
+
+2c
+
 Larus armenicus (Goéland d’Arménie)
 – Arménie, Turquie orientale & NO Iran
 
-2c
-3a
+3a/3c
 
 Larus michahellis (Goéland leucophée)
 – Méditerranée, péninsule Ibérique & Maroc
 
 1
 
-Larus cachinnans (Goéland pontique) (Caspian Gull)
+Larus cachinnans (Goéland pontique)
 – Mer Noire & Asie de l’Ouest/SO Asie,
 NE Afrique
 
 1
-61
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
-B
-
-C
 
 Larus glaucoides glaucoides (Goéland ailes
 blanches)
@@ -4526,9 +4483,21 @@ Onychoprion anaethetus melanopterus (Sterne
 bridée)
 – O Afrique
 
+62
+
 2a
 
 1c
+
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
+B
 
 Onychoprion anaethetus antarcticus (Sterne bridée)
 – Mer Rouge, E Afrique, golfe Persique,
@@ -4542,7 +4511,7 @@ Sternula albifrons albifrons (Sterne naine)
 – Mer Caspienne (rep)
 
 2
-3b
+3b/3c
 3b/3c
 2
 
@@ -4552,8 +4521,8 @@ Sternula albifrons guineae (Sterne naine)
 1c
 
 Sternula saundersi (Sterne de Saunders)
-– O Asie du Sud, mer Rouge, Golfe & Afrique de
-l’Est
+– O Asie du Sud, mer Rouge, Golfe & Afrique
+de l’Est
 
 2
 
@@ -4561,7 +4530,7 @@ Sternula balaenarum (Sterne des baleiniers)
 – Namibie & Afrique du Sud/côte atlantique
 du Ghana
 
-1c
+1b/1c
 
 Gelochelidon nilotica nilotica (Sterne hansel)
 – Europe occidentale/Afrique de l’Ouest
@@ -4569,21 +4538,6 @@ Gelochelidon nilotica nilotica (Sterne hansel)
 orientale
 – Asie de l’Ouest & Asie centrale/Asie
 du Sud-Ouest
-
-62
-
-1
-
-1
-3c
-2
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
 Hydroprogne caspia (Sterne caspienne)
 – Afrique australe (rep)
 – Afrique de l’Ouest (rep)
@@ -4591,13 +4545,17 @@ Hydroprogne caspia (Sterne caspienne)
 – Mer Noire (rep)
 – Mer Caspienne (rep)
 
-A
+Chlidonias leucopterus (Guifette leucoptère)
+– Europe orientale & Asie de l’Ouest/Afrique
 
-C
+1
 
+1
+3c
+2
 1c
 1
-1c
+1
 1c
 2
 
@@ -4611,27 +4569,37 @@ Chlidonias hybrida delalandii (Guifette moustac)
 – Afrique australe (Malawi & Zambie à l’Afrique
 du Sud)
 
-B
+C
 
 1
 (1)
 (1)
 2
-(2)
-
-Chlidonias leucopterus (Guifette leucoptère)
-– Europe orientale & Asie de l’Ouest/Afrique
-
+1c
 (1)
+
+63
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
 
 Chlidonias niger niger (Guifette noire)
 – Europe & Asie occidentale/côte atlantique
 de l’Afrique
 
+B
+
+C
+
 2c
 
 Sterna dougallii dougallii (Sterne de Dougall)
-– Afrique australe
+– Afrique australe & Madagascar
 – Afrique de l’Est
 – Europe (rep)
 
@@ -4639,14 +4607,11 @@ Sterna dougallii dougallii (Sterne de Dougall)
 2
 1c
 
-Sterna dougallii arideensis (Sterne de Dougall)
-– Madagascar, Seychelles & Mascareignes
-
-2
-
-Sterna dougallii bangsi (Sterne de Dougall)
+Sterna dougallii gracilis (Sterne de Dougall)
+– Seychelles & Mascareignes
 – Nord de la mer d’Oman (Oman)
 
+1c
 1c
 
 Sterna hirundo hirundo (Sterne pierregarin)
@@ -4673,57 +4638,63 @@ Sterna vittata vittata (Sterne couronnée)
 – P. Edward, Marion, Crozet & Kerguelen/Afrique
 du Sud
 1c
-
-63
-
-0.451.47
-
-Protection de la nature et du paysage
-
-Populations
-
-A
-
 Sterna vittata tristanensis (Sterne couronnée)
 – Tristan da Cunha & Gough/Afrique du Sud
 
 1c
 
-B
+Sterna vittata sanctipauli (Sterne couronnée)
+– Amsterdam et St Paul/Afrique du Sud
 
-Thalasseus bengalensis bengalensis (Sterne
-voyageuse)
+1c
+
+Thalasseus bengalensis bengalensis
+(Sterne voyageuse)
 – Golfe/Asie du Sud
 – Mer Rouge/Afrique orientale
 
-C
-
 1
 1
 
-Thalasseus bengalensis emigratus (Sterne
-voyageuse)
+Thalasseus bengalensis emigratus
+(Sterne voyageuse)
 – S méditerranéen/côtes NO & Afrique de l’Ouest 1c
-Thalasseus sandvicensis sandvicensis (Sterne
-caugek)
+Thalasseus sandvicensis sandvicensis
+(Sterne caugek)
 – Europe occidentale/Afrique de l’Ouest
 – Mer Noire & Méditerranée (rep)
 – Asie de l’Ouest & Asie centrale/Asie du
 Sud-Ouest & du Sud
 
+64
+
 1
 2a
 1
 
+0.451.47
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+
+Populations
+
+A
+
 Thalasseus maximus albidorsalis (Sterne royale)
 – Afrique de l’Ouest (rep)
+
+B
+
+C
 
 2a
 
 Thalasseus bergii bergii (Sterne huppée)
 – Afrique australe (Angola-Mozambique)
+– Madagascar & Mozambique/Afrique australe
 
 2
+1c
 
 Thalasseus bergii velox (Sterne huppée)
 – Mer Rouge & Afrique du Nord-Est
@@ -4735,50 +4706,31 @@ Thalasseus bergii thalassinus (Sterne huppée)
 
 1c
 
-Thalasseus bergii enigma (Sterne huppée)
-– Madagascar & Mozambique/Afrique australe
-
-1c
-
 Famille des STERCORARIIDAE (labbes)
 Stercorarius longicaudus longicaudus (Labbe à
 longue queue)
+– N Europe & O Sibérie/S Atlantique
 
 1
 
 Catharacta skua (Grande Labbe)
+– N Europe/N Atlantique
 
 1
 
 Famille des ALCIDAE (guillemots, pingouins et apparentés)
 Fratercula arctica (Macareux moine)
 – Baie d’Hudson & Maine E au S Groenland,
-Islande, île Bear, Norvège au S Novaya Zemlya
-– NE du Canada, N Groenland à Jan Mayen,
-Svalbard, N Novaya Zemlya
+Islande, île Bear, Norvège au S Novaya Zemlya 1b
+– NE du Canada, N Groenland à Jan Mayen, Svalbard, N Novaya Zemlya
+1b
 – Féroé, S Norvège & Suède, Grande-Bretagne,
 Irlande, NO France
-
-64
-
-1
-3a
-1
-
-0.451.47
-
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
-
-Populations
-
-A
-
-B
-
+1b
 Cepphus grylle grylle (Guillemot à miroir)
 – Mer Baltique
 
-1
+3c
 
 Cepphus grylle mandtii (Guillemot à miroir)
 – Arctique E Amérique du Nord au Groenland,
@@ -4790,29 +4742,40 @@ Jan Mayen et Svalbard E en passant par la Sibérie
 Cepphus grylle arcticus (Guillemot à miroir)
 – N Amérique, S Groenland, Grande-Bretagne,
 Irlande, Scandinavie, mer Blanche
+
+1
+
 Cepphus grylle islandicus (Guillemot à miroir)
 – Islande
 Cepphus grylle faeroeensis (Guillemot à miroir)
 – Féroé
 
-C
-
-1
 3c
-1
+(1)
+
+65
+
+0.451.47
+
+Protection de la nature, du paysage et des animaux
+
+Populations
+
+A
 
 Alca torda torda (Pingouin torda)
 – E Amérique du Nord, Groenland, E à la mer
 Baltique & mer Blanche
 
-1
+4
+
+B
+
+C
 
 Alca torda islandica (Pingouin torda)
-– Islande, Féroé, Grande-Bretagne, Irlande,
-Helgoland, NO France
-
-1
-
+– Islande, Féroé, Grande-Bretagne, Irlande, Helgoland, NO France
+4
 Alle alle alle (Mergule nain)
 – Haut arctique, île de Baffin – Novaya Zemlya
 
@@ -4825,8 +4788,7 @@ Zemlya
 2c
 
 Uria aalge aalge (Guillemot de Troïl)
-– E Amérique du Nord, Groenland, Islande, Féroé,
-Écosse, S Norvège, mer Baltique
+– Islande, Féroé, Écosse, S Norvège, mer Baltique
 
 2c
 
@@ -4841,13 +4803,13 @@ Uria aalge hyperborea (Guillemot de Troïl)
 
 1
 
-65
+66
+
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 0.451.47
 
-Protection de la nature et du paysage
-
-Champ d’application le 5 avril 201717
+Champ d’application le 21 mars 201917
 Etats parties
 
 Ratification
@@ -4863,6 +4825,7 @@ Allemagne
 Bélarus*
 Belgique
 Bénin
+Botswana
 Bulgarie*
 Burkina Faso
 Burundi
@@ -4875,6 +4838,7 @@ Djibouti
 Egypte
 Espagne
 Estonie*
+Eswatini
 Ethiopie
 Finlande*
 France
@@ -4891,8 +4855,6 @@ Islande*
 Israël
 Italie
 Jordanie
-Kenya
-Lettonie*
 
 1er janvier
 20 juin
@@ -4901,6 +4863,7 @@ Lettonie*
 15 janvier
 3 mars
 26 octobre
+22 août
 23 novembre
 1er juillet
 25 juillet
@@ -4913,6 +4876,7 @@ Lettonie*
 4 mars
 30 mars
 1er août
+23 octobre
 3 novembre
 29 octobre
 30 septembre
@@ -4929,12 +4893,8 @@ Lettonie*
 14 août
 1er juin
 12 mars
-9 mars
-21 octobre
 
 17
-
-66
 
 Entrée en vigueur
 
@@ -4945,6 +4905,7 @@ Entrée en vigueur
 2016 A
 2006
 1999 Si
+2017 A
 1999
 2013 A
 2014 A
@@ -4957,6 +4918,7 @@ Entrée en vigueur
 1999
 1999
 2008 A
+2012 A
 2009 A
 1999
 2003
@@ -4973,8 +4935,6 @@ Entrée en vigueur
 2002 A
 2006 A
 1997 Si
-2001 A
-2005 A
 
 1er avril
 1er septembre
@@ -4983,6 +4943,7 @@ Entrée en vigueur
 1er avril
 1er juin
 1er janvier
+1er novembre
 1er février
 1er octobre
 1er octobre
@@ -4995,6 +4956,7 @@ Entrée en vigueur
 1er novembre
 1er novembre
 1er novembre
+1er janvier
 1er février
 1er janvier
 1er décembre
@@ -5011,8 +4973,6 @@ Entrée en vigueur
 1er novembre
 1er septembre
 1er novembre
-1er juin
-1er janvier
 
 2002
 2001
@@ -5021,6 +4981,7 @@ Entrée en vigueur
 2016
 2006
 2000
+2017
 2000
 2013
 2014
@@ -5033,6 +4994,7 @@ Entrée en vigueur
 1999
 1999
 2008
+2013
 2010
 2000
 2003
@@ -5049,16 +5011,16 @@ Entrée en vigueur
 2002
 2006
 1999
-2001
-2006
 
-RO 2006 807 3335, 2009 1131, 2011 6329, 2017 2485.
+RO 2006 807 3335, 2009 1131, 2011 6329, 2013 1389, 2017 2485, 2019 1139.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
+67
 
 0.451.47
+
+Protection de la nature, du paysage et des animaux
 
 Etats parties
 
@@ -5070,11 +5032,13 @@ réserve de ratification
 
 Entrée en vigueur
 
+Kenya
+Lettonie*
 Liban
 Libye
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Mali
 Maurice
@@ -5090,9 +5054,10 @@ Ouganda
 Ouzbékistan
 Pays-Bas
 Portugal
+République centrafricaine
 République tchèque*
 Roumanie
-Royaume-Uni*
+Royaume-Uni
 Gibraltar
 Guernesey
 Ile de Man
@@ -5101,19 +5066,18 @@ Sainte-Hélène et dépendances
 Ascension et Tristan da Cunha)
 Rwanda
 Sénégal
+Serbie
 Slovaquie*
 Slovénie
 Soudan
 Suède*
 Suisse
-Swaziland
 Syrie
 Tanzanie
 Tchad
-Togo
-Tunisie
-Ukraine
 
+9 mars
+21 octobre
 30 septembre
 31 mars
 23 août
@@ -5134,6 +5098,7 @@ Ukraine
 30 janvier
 15 août
 11 décembre
+15 octobre
 23 juin
 4 juillet
 22 février
@@ -5142,6 +5107,8 @@ Ukraine
 22 février
 22 février
 
+2001 A
+2005 A
 2002 A
 2005 A
 2004 A
@@ -5162,6 +5129,7 @@ Ukraine
 2004 A
 1996 Si
 2003 A
+2018 A
 2006 A
 2000
 1999
@@ -5170,6 +5138,8 @@ Ukraine
 1999
 1999
 
+1er juin
+1er janvier
 1er décembre
 1er juin
 1er novembre
@@ -5190,6 +5160,7 @@ Ukraine
 1er avril
 1er novembre
 1er mars
+1er janvier
 1er septembre
 1er octobre
 1er novembre
@@ -5198,6 +5169,8 @@ Ukraine
 1er novembre
 1er novembre
 
+2001
+2006
 2002
 2005
 2004
@@ -5218,6 +5191,7 @@ Ukraine
 2004
 1999
 2004
+2019
 2006
 2000
 1999
@@ -5229,71 +5203,58 @@ Ukraine
 22 février
 11 juin
 27 avril
+13 décembre
 23 avril
 23 juillet
 31 décembre
 5 octobre
 15 octobre
-23 octobre
 30 mai
 31 août
 1er août
-22 mars
-26 avril
-18 octobre
 
 1999
 2014 A
 1999 Si
+2018 A
 2001 A
 2003 A
 1996 Si
 1998 Si
 1996 Si
-2012 A
 2003 A
 1999
 2011 A
-1999
-2005 A
-2002
 
 1er novembre
 1er septembre
 1er novembre
+1er mars
 1er juillet
 1er octobre
 1er novembre
 1er novembre
 1er novembre
-1er janvier
 1er août
 1er novembre
 1er novembre
-1er novembre
-1er juillet
-1er janvier
 
 1999
 2014
 1999
+2019
 2001
 2003
 1999
 1999
 1999
-2013
 2003
 1999
 2011
-1999
-2005
-2003
-67
 
-0.451.47
+68
 
-Protection de la nature et du paysage
+Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie. Ac.
 
 Etats parties
 
@@ -5303,20 +5264,37 @@ Signature sans
 réserve de ratification
 (Si)
 
+Togo
+Tunisie
+Ukraine
 Union européenne (CE/UE/CEE)
 Zimbabwe
 
+22 mars
+26 avril
+18 octobre
 27 juillet
 8 mars
 
+0.451.47
+
 Entrée en vigueur
 
+1999
+2005 A
+2002
 2005
 2012 A
 
+1er novembre
+1er juillet
+1er janvier
 1er octobre
 1er juin
 
+1999
+2005
+2003
 2005
 2012
 
@@ -5327,4 +5305,10 @@ https://treatydatabase.overheid.nl/ ou obtenus (en français et en anglais) à l
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Avec une réserve concernant le Groenland.
 
-68
+69
+
+0.451.47
+
+70
+
+Protection de la nature, du paysage et des animaux
