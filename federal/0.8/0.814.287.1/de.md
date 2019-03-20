@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protokoll von 1996 vom 7. November 1996 zum Übereinkommen von 1972 über die Verhütung der Meeresverschmutzung durch das Einbringen von Abfällen und anderen Stoffen (mit Anlagen)"
 lang: "de"
-version: "2016-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20161103/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20161103-de-xml-2.xml"
+version: "2019-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20190321/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20190321-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 8. September 2000
 
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 3. November 2016)
+(Stand am 21. März 2019)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -575,7 +575,7 @@ Die Streitparteien erleichtern die Arbeit des Gerichts und werden insbesondere n
 
 Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es sei denn, es erachtet es als notwendig, die Frist zu verlängern, wobei die Verlängerungsfrist fünf Monate nicht überschreiten darf. Dem Spruch des Gerichts ist eine Begründung beizugeben. Der Spruch ist rechtsgültig und kann nicht angefochten werden; er wird dem Generalsekretär übermittelt, der die Vertragsparteien unterrichtet. Die Streitparteien führen den Spruch sofort aus.
 
-Geltungsbereich am 3. November 2016
+Geltungsbereich am 21. März 2019
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -592,9 +592,13 @@ Geltungsbereich am 3. November 2016
 | Grönland | 29. Oktober | 1997 | 24. März | 2006 |
 | Deutschland | 16. Oktober | 1998 | 24. März | 2006 |
 | Estland* | 10. Juli | 2013 B | 9. August | 2013 |
+| Finnland | 9. Oktober | 2017 | 9. November | 2017 |
 | Frankreich | 7. Januar | 2004 B | 24. März | 2006 |
 | Georgien | 18. April | 2000 B | 24. März | 2006 |
 | Ghana | 2. Juni | 2010 B | 2. Juli | 2010 |
+| Guatemala | 25. Februar | 2019 B | 27. Februar | 2019 |
+| Guyana | 20. Februar | 2019 B | 22. März | 2019 |
+| Iran | 23. November | 2016 B | 23. Dezember | 2016 |
 | Irland | 26. April | 2001 B | 24. März | 2006 |
 | Island | 21. Mai | 2003 | 24. März | 2006 |
 | Italien | 13. Oktober | 2006 | 12. November | 2006 |
@@ -605,6 +609,7 @@ Geltungsbereich am 3. November 2016
 | Kongo (Kinshasa) | 19. Mai | 2014 B | 18. Juni | 2014 |
 | Korea (Süd-)* | 22. Januar | 2009 B | 21. Februar | 2009 |
 | Luxemburg | 21. November | 2005 B | 24. März | 2006 |
+| Madagaskar | 27. Juli | 2017 B | 27. Oktober | 2017 |
 | Marokko | 25. Februar | 2016 | 26. März | 2016 |
 | Marshallinseln | 9. Mai | 2008 B | 8. Juni | 2008 |
 | Mexiko | 22. Februar | 2006 B | 24. März | 2006 |
@@ -613,6 +618,7 @@ Geltungsbereich am 3. November 2016
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Nigeria | 1. Oktober | 2010 B | 10. Oktober | 2010 |
 | Norwegen* | 16. Dezember | 1999 | 24. März | 2006 |
+| Peru* | 31. Oktober | 2018 B | 30. November | 2019 |
 | Philippinen | 9. Mai | 2012 B | 8. Juni | 2012 |
 | Saudi-Arabien | 2. Februar | 2006 B | 24. März | 2006 |
 | Schweden* | 16. Oktober | 2000 | 24. März | 2006 |
@@ -637,7 +643,7 @@ Geltungsbereich am 3. November 2016
 | Kaimaninseln | 15. Dezember | 1998 | 24. März | 2006 |
 | Montserrat | 15. Dezember | 1998 | 24. März | 2006 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
-| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Macao. |  |  |  |  |
 | <sup>b</sup> Das Protokoll gilt nicht für die Färöer. |  |  |  |  |
 
