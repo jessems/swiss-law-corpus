@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190301-de-pdf-a.pdf"
+version: "2019-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190322/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190322-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. März 2019)
+vom 18. November 2015 (Stand am 22. März 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -244,10 +244,10 @@ vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 
 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
 vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
-(AS 2018 997), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793),
-vom 23. Aug. 2018 (AS 2018 3043), vom 3. Okt. 2018 (AS 2018 3317), vom
-29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019
-(AS 2019 617) und vom 27. Febr. 2019, in Kraft seit 1. März 2019 (AS 2019 763).
+(AS 2018 997), vom 16. Mai 2018 (AS 2018 1863), vom 23. Aug. 2018 (AS 2018 3043),
+vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom
+21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019
+(AS 2019 763) und vom 20. März 2019, in Kraft seit 22. März 2019 (AS 2019 973).
 
 4
 
@@ -318,7 +318,7 @@ Nr. 999/2001
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
 und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2018/969, ABl. L 174 vom 10.7.2018, S. 12.
+Verordnung (EU) 2019/319, ABl. L 61 vom 28.2.2019, S. 1.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -796,13 +796,13 @@ Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Du
 64. Verordnung (EU)
 Nr. 142/2011
 
-Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar
-2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des
-Europäischen Parlaments und des Rates mit Hygienevorschriften für
-nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates
-hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54
-vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
-2017/893, ABl. L 138 vom 25.5.2017, S. 92.
+Verordnung (EU) Nr. 142/2011 der Kommission vom
+25. Februar 2011 zur Durchführung der Verordnung (EG)
+Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
+tierische Nebenprodukte sowie zur Durchführung der Richtlinie
+97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
+Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2019/319, ABl. L 61 vom 28.2.2019, S. 1.
 
 65. Beschluss
 2011/163/EU
@@ -863,11 +863,11 @@ Nr. 577/2013
 Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom
 28. Juni 2013 zu den Muster-Identifizierungsdokumenten für die
 Verbringung von Hunden, Katzen und Frettchen zu anderen als
-Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout und
-Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter
-Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013, S 109;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1219/2014, ABl. L 329 vom 14.11.2014, S. 23.
+Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout
+und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des
+Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013,
+S. 109; zuletzt geändert durch Durchführungsverordnung (EU)
+2016/561, ABl. L 96 vom 12.4.2016, S. 26.
 
 71. Durchführungsverordnung (EU)
 Nr. 743/2013

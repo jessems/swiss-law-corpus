@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190301-fr-pdf-a.pdf"
+version: "2019-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190322/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190322-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er mars 2019)
+du 18 novembre 2015 (Etat le 22 mars 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -252,9 +252,10 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du
-16 mai 2018 (RO 2018 1863), du 25 juil. 2018 (RO 2018 2793), du 23 août 2018
-(RO 2018 3043), du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du
-21 janv. 2019 (RO 2019 347) du 14 fév. 2019 (RO 2019 617) et du 27 févr. 2019, en vigueur depuis le 1er mars 2019 (RO 2019 763).
+16 mai 2018 (RO 2018 1863), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018
+(RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du
+14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763) et du 20 mars 2019,
+en vigueur depuis le 22 mars 2019 (RO 2019 973).
 
 4
 
@@ -319,7 +320,7 @@ no 999/2001
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil
 du 22 mai 2001 fixant des règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2018/969, JO L 174 du 10.7.2018, p. 12.
+règlement (UE) 2019/319, JO L 61 du 28.2.2019, p. 1.
 
 14. Règlement (CE)
 no 178/2002
@@ -795,7 +796,7 @@ sous-produits animaux et produits dérivés non destinés à la consommation hum
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
-règlement (UE) 2017/893, JO L 138 du 25.5.2017, p. 92.
+règlement (UE) 2019/319, JO L 61 du 28.2.2019, p. 1.
 
 65. Décision
 2011/163/UE
@@ -851,9 +852,11 @@ Règlement d’exécution (UE) no 577/2013 de la Commission du
 relatifs aux mouvements non commerciaux de chiens, de chats et de
 furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
-applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier
-lieu par le règlement d’exécution (UE) no 1219/2014, JO L 329 du
-14.11.2014, p. 23
+applicables aux déclarations attestant la conformité à certaines
+conditions prévues par le règlement (UE) no 576/2013 du Parlement
+européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en
+dernier lieu par le règlement d’exécution (UE) 2016/561, JO L 96 du
+12.4.2016, p. 26.
 
 11
 
@@ -1225,8 +1228,8 @@ Tous
 ovine ou caprine
 Stéarine solaire, huile de saindoux, oléo-stéarine, Tous
 oléo-margarine et huile de suif
-Tous
 Autres graisses et huiles animales et
+Tous
 leurs fractions
 Tous
 Saucisses, saucissons et produits similaires,
