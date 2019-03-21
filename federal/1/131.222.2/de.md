@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2018-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20180917/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20180917-de-pdf-a.pdf"
+version: "2019-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20190322/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20190322-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Landschaft
 
 131.222.2
 
-vom 17. Mai 1984 (Stand am 17. September 2018)1
+vom 17. Mai 1984 (Stand am 22. März 2019)1
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt,
@@ -1425,9 +1425,9 @@ Kanton Basel-Landschaft. Verfassung
 
 131.222.2
 
-2 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
+2 Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversamm-
 
-angehören.
+lung angehören.43
 § 73
 
 Planung
@@ -1437,8 +1437,8 @@ Planung
 delns. Er plant und koordiniert die staatlichen Tätigkeiten.
 2 Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und berichtet am
 
-Ende der Amtsperiode über dessen Umsetzung.43
-3 Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans.44
+Ende der Amtsperiode über dessen Umsetzung.44
+3 Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans.45
 4 Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
 
 § 74
@@ -1458,11 +1458,17 @@ ausführender Bestimmungen ermächtigt ist.
 
 henden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen sind sofort durch den Landrat genehmigen
 zu lassen. Sie fallen spätestens ein Jahr nach Inkrafttreten dahin.
-§ 7545
+§ 7546
 
 Finanzbeschlüsse
 
 Der Regierungsrat:
+
+43
+44
+45
+46
+
 a.
 
 beschliesst über neue einmalige Ausgaben bis eine Million Franken sowie
@@ -1484,17 +1490,8 @@ e.
 
 erstellt die Jahresrechnung.
 
-§ 76
-
-Leitung und Verwaltung
-
-1 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die ande-
-
-ren Träger öffentlicher Aufgaben.
-43
-44
-45
-
+Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Nov. 2018.
+Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 5, 2018 7741).
 Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018.
 Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
 Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018.
@@ -1505,9 +1502,15 @@ Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
 21
 
 131.222.2
+§ 76
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
+Leitung und Verwaltung
+
+1 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die ande-
+
+ren Träger öffentlicher Aufgaben.
 2 Er sorgt für eine rechtmässige und wirksame Verwaltungstätigkeit und bestimmt im
 
 Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
@@ -1565,19 +1568,14 @@ dem Regierungspräsidenten übertragen werden.
 
 Kantonale Verwaltung
 
-1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.46
+1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.47
 2 Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 3 Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 4 Das
 
 Gesetz bezeichnet diejenigen Verwaltungsorgane, in welche alle Stimmberechtigten im Nebenamt wählbar sind.
-§ 80
 
-Andere Träger öffentlicher Aufgaben
-
-1 Durch Gesetz können selbständige Verwaltungsbetriebe gebildet werden.
-
-46
+47
 
 22
 
@@ -1586,8 +1584,13 @@ Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931)
 
 Kanton Basel-Landschaft. Verfassung
 
+§ 80
+
 131.222.2
 
+Andere Träger öffentlicher Aufgaben
+
+1 Durch Gesetz können selbständige Verwaltungsbetriebe gebildet werden.
 2 Der Kanton kann sich zur Erfüllung seiner Aufgaben an Zweckverbänden sowie an
 
 öffentlichen und gemischtwirtschaftlichen Institutionen beteiligen.
@@ -1608,7 +1611,7 @@ a.
 die Grundzüge der Organisation des Regierungsrates und der kantonalen
 Verwaltung;
 
-b.47 die Grundzüge des Personalrechts;
+b.48 die Grundzüge des Personalrechts;
 c.
 
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
@@ -1627,8 +1630,8 @@ Stellung und Unabhängigkeit
 hängig.
 2 Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von Ausfüh-
 
-rungsbestimmungen ermächtigt werden.48
-3 Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.49
+rungsbestimmungen ermächtigt werden.49
+3 Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.50
 
 § 83
 
@@ -1640,9 +1643,8 @@ a.
 
 die Friedensrichter;
 
-b.50 die Zivilkreisgerichte;
+b.51 die Zivilkreisgerichte;
 
-47
 48
 49
 50
@@ -1653,8 +1655,6 @@ Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002
 Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
 Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
 Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
 
 23
 
@@ -1662,13 +1662,13 @@ Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931)
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
-c.51 das Kantonsgericht.
+c.52 das Kantonsgericht.
 2 Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
 3 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
 
 Schiedsgerichtsurteile können nach Massgabe des Gesetzes an kantonale Gerichte
 weitergezogen werden.
-§ 8452
+§ 8453
 
 Strafrechtspflege
 
@@ -1696,7 +1696,7 @@ anwaltschaft.
 3 Das Gesetz regelt die Befugnis von Verwaltungsstellen und Gemeindebehörden,
 
 Bussen auszusprechen.
-§ 8553
+§ 8554
 
 Verwaltungsgerichtsbarkeit
 
@@ -1718,7 +1718,7 @@ d.
 
 das Kantonsgericht;
 
-e.54 das Zwangsmassnahmengericht
+e.55 das Zwangsmassnahmengericht
 2 Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht
 
 entscheidet das Kantonsgericht.
@@ -1726,16 +1726,18 @@ entscheidet das Kantonsgericht.
 
 Verfassungsgerichtsbarkeit
 
-1 Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.55
-
+1 Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.56
 51
 52
 53
 54
 55
+56
 
 24
 
+Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
 Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
 Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
@@ -1751,7 +1753,7 @@ Kanton Basel-Landschaft. Verfassung
 
 131.222.2
 
-2 Das Kantonsgericht beurteilt als Verfassungsgericht:56
+2 Das Kantonsgericht beurteilt als Verfassungsgericht:57
 
 a.
 
@@ -1788,16 +1790,16 @@ Organisation und Verfahren
 1 Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Ver-
 
 fahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss
-gewährleistet sein.57
+gewährleistet sein.58
 2 Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbar-
 
 keiten eingesetzt werden.
 3 Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet
 
-dem Landrat jährlich Bericht.58
+dem Landrat jährlich Bericht.59
 4 Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausser-
 
-ordentlichen Mitgliedern der Gerichte.59
+ordentlichen Mitgliedern der Gerichte.60
 
 5. Ombudsman
 § 88
@@ -1811,10 +1813,10 @@ keit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
 3 Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewer-
 
 bes oder einer leitenden Stellung in einer politischen Partei.
-56
 57
 58
 59
+60
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
 Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
@@ -1843,7 +1845,7 @@ und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
 3 Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er
 
 unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden
-oder Mitarbeiterinnen und Mitarbeiter.60
+oder Mitarbeiterinnen und Mitarbeiter.61
 4 Er erstattet dem Landrat mindestens jährlich Bericht.
 
 Sechster Abschnitt: Öffentliche Aufgaben
@@ -1874,7 +1876,7 @@ Katastrophenvorsorge
 
 Kanton und Gemeinden treffen Massnahmen zur Katastrophenvorsorge und zur Aufrechterhaltung der wichtigen Staatsfunktionen in Notlagen.
 
-60
+61
 
 26
 
@@ -2044,34 +2046,34 @@ Invalidenhilfe die berufliche und soziale Eingliederung der Behinderten.
 
 Wohnung
 
-1 Kanton und Gemeinden können Mietzinserleichterungen gewähren.61
+1 Kanton und Gemeinden können Mietzinserleichterungen gewähren.62
 2 Die Gemeinden sind Wohnungsuchenden behilflich und betreuen die Obdachlosen.
 3 Der Kanton unterhält eine Schlichtungsstelle für Mietstreitigkeiten.
 
-§ 106a62
+§ 106a63
 
-Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus63
+Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus64
 
 1 Der Kanton fördert den Wohnungsbau, den Erwerb von Wohneigentum, das von
 
 natürlichen Personen selbst genutzt wird, sowie die Bereitstellung von Wohnraum
 durch gemeinnützige Wohnbauträger. Dabei richtet er sich nach dem Grundsatz der
 haushälterischen Nutzung des Bodens durch verdichtetes Bauen und fördert das
-altersgerechte Wohnen.64
+altersgerechte Wohnen.65
 2 Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für Anreize
 
 zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und
-Umweltschutzbereich.65
+Umweltschutzbereich.66
 3 Er erlässt insbesondere Vorschriften über Erleichterungen bei erstmaligem Erwerb
 
 von selbst genutztem Wohneigentum im Kanton sowie Erleichterungen für selbst
 nutzende Wohneigentümer, deren übrige Einkünfte und das nicht in die Liegenschaft
 investierte Vermögen in einem dauerhaften Missverhältnis zu den LiegenschaftsUnterhaltskosten und den Schuldzinsen stehen.
-61
 62
 63
 64
 65
+66
 
 Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
 Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
@@ -2094,10 +2096,10 @@ Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 reize zur Bildung von gebundenen Sparrücklagen, die dem erstmaligen entgeltlichen
 Erwerb von Wohneigentum im Kanton sowie der Finanzierung von Energiespar- und
-Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.66
+Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.67
 5 Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigenmiet-
 
-werte.67
+werte.68
 § 107
 
 Familie, Jugend, Alter
@@ -2142,8 +2144,8 @@ nen und mit Privaten Vorkehren zur Erhaltung und Wiederherstellung der Gesundhei
 2 Er führt medizinische Anstalten, beaufsichtigt die privaten Kliniken und koordi-
 
 niert das Spitalwesen.
-66
 67
+68
 
 30
 
@@ -2221,7 +2223,7 @@ enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbar
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
-anlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.68
+anlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.69
 3 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen
 
 und nötigenfalls solche Anlagen selbst erstellen und betreiben.
@@ -2264,11 +2266,11 @@ wirken überdies bei der Bereinigung mit.
 3 Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte
 
 Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die
-Gebührenerhebung.69
-
-68
+Gebührenerhebung.70
 
 69
+
+70
 
 32
 
@@ -2358,7 +2360,7 @@ die Kreditbeschaffung und das Versicherungswesen.
 33
 
 131.222.2
-§ 12470
+§ 12471
 
 Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
@@ -2396,7 +2398,7 @@ Kantonalbank
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und
 der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-§ 127a71
+§ 127a72
 
 Rheinhäfen
 
@@ -2411,8 +2413,8 @@ Versicherungswesen
 Rahmen bei einer Anstalt des Kantons zu versichern.
 2 Der Kanton kann durch Gesetz weitere Sachversicherungen obligatorisch erklären.
 
-70
 71
+72
 
 34
 
@@ -2432,11 +2434,11 @@ Finanzhaushalt und Finanzplanung
 
 1 Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen.
 
-...72
-1bis Die Erfolgsrechnung ist mittelfristig auszugleichen.73
+...73
+1bis Die Erfolgsrechnung ist mittelfristig auszugleichen.74
 1ter Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der Fehlbe-
 
-trag mittelfristig zu beseitigen.74
+trag mittelfristig zu beseitigen.75
 2 Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 
 Finanzplanung.
@@ -2478,9 +2480,9 @@ Kantonale Steuern
 
 1 Der Kanton erhebt:
 
-72
 73
 74
+75
 
 a.
 
@@ -2521,8 +2523,8 @@ Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Motorfahrzeugsteuern;
 
-h.75 Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-i.76 Gasttaxen.
+h.76 Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
+i.77 Gasttaxen.
 2 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -2596,8 +2598,8 @@ das selbstgenutzte Wohnungseigentum.
 
 fen.
 
-75
 76
+77
 
 36
 
@@ -2608,7 +2610,7 @@ Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723)
 
 Kanton Basel-Landschaft. Verfassung
 
-§ 133a77
+§ 133a78
 
 131.222.2
 
@@ -2669,7 +2671,7 @@ Zugehörigkeit zu einer Landeskirche, Stimm- und Wahlrecht
 1 Kantonseinwohner gehören der Landeskirche ihrer Konfession an, wenn sie die in
 
 der Kirchenverfassung genannten Erfordernisse erfüllen.
-77
+78
 
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
 Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
@@ -2792,7 +2794,7 @@ durch die Bundesversammlung am darauffolgenden 1. Januar in Kraft.
 
 Aufhebung bisherigen Rechts
 
-1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189278 ist aufge-
+1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189279 ist aufge-
 
 hoben.
 2 Bestimmungen,
@@ -2800,7 +2802,7 @@ hoben.
 welche der vorliegenden Verfassung inhaltlich widersprechen,
 treten ausser Kraft.
 
-78
+79
 
 [GS 14 177]
 
@@ -2875,7 +2877,7 @@ Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsm
 
 Kanton Basel-Landschaft. Verfassung
 
-§ 15579
+§ 15580
 
 131.222.2
 
@@ -2883,7 +2885,7 @@ Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem
 Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
-§ 15680
+§ 15681
 
 Verkürzung der Amtsperiode infolge Umstellung auf das
 Staatsanwaltschaftsmodell
@@ -2898,19 +2900,19 @@ b.
 
 Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-§ 15781
+§ 15782
 
 Amtsperiode des Verfahrensgerichts in Strafsachen
 
 Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne
-von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung82 abgeschlossen
+von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung83 abgeschlossen
 sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des
 Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-79
 80
 81
 82
+83
 
 Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
 Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
