@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190301-it-pdf-a.pdf"
+version: "2019-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190322/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190322-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° marzo 2019)
+del 18 novembre 2015 (Stato 22 marzo 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -245,10 +245,10 @@ gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 201
 1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago.
 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017
 6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 16 mag. 2018
-(RU 2018 1863), del 25 lug. 2018 (RU 2018 2793), del 23 ago. 2018 (RU 2018 3043), del
-3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU
-2019 347), del 14 feb. 2019 (RU 2019 617) e del 27 feb. 2019, in vigore dal 1° mar. 2019
-(RU 2019 763).
+(RU 2018 1863), del 23 ago. 2018 (RU 2018 3043), del 3 ott. 2018 (RU 2018 3317), del
+29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU
+2019 617), del 27 feb. 2019 (RU 2019 763) e del 20 mar. 2019, in vigore dal 1° apr. 2019
+(RU 2019 974).
 
 4
 
@@ -315,11 +315,11 @@ che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazion
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
 
-13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
-siglio, del 22 maggio 2001, recante disposizioni per la prevenzione,
-il controllo e l’eradicazione di alcune encefalopatie spongiformi
+13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del
+n. 999/2001
+Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi
 trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo
-dal regolamento (UE) 2018/969, GU L 174 del 10.7.2018, pag. 12.
+dal regolamento (UE) 2019/319, GU L 61 del 28.2.2019, pag. 1.
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
@@ -749,16 +749,15 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
-64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
+64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del
 n. 142/2011
-2011, recante disposizioni di applicazione del regolamento (CE)
-n. 1069/2009 del Parlamento europeo e del Consiglio recante norme
-sanitarie relative ai sottoprodotti di origine animale e ai prodotti
-derivati non destinati al consumo umano, e della direttiva 97/78/CE
-del Consiglio per quanto riguarda taluni campioni e articoli non
-sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
-pag. 1, modificato da ultimo dal regolamento (UE) 2017/893,
-GU L 138 del 25.5.2017, pag. 92.
+25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio
+recante norme sanitarie relative ai sottoprodotti di origine animale e
+ai prodotti derivati non destinati al consumo umano, e della direttiva
+97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
+non sottoposti a controlli veterinari alla frontiera, GU L 54 del
+26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+2019/319, GU L 61 del 28.2.2019, pag. 1.
 65. Decisione
 2011/163/UE
 
@@ -812,7 +811,7 @@ alla definizione di elenchi di territori e paesi terzi, e ai requisiti relativi
 al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il
 rispetto di determinate condizioni di cui al regolamento (UE)
 n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178 del
-28.6.2013, pag. 109; modificato da ultimo dal regolamento di esecuzione (UE) n. 1219/2014, GU L 329 del 14.11.2014, pag. 23.
+28.6.2013, pag. 109; modificato da ultimo dal regolamento di esecuzione (UE) 2016/561, GU L 96 del 12.4.2016, pag. 26.
 
 71. Regolamento di
 esecuzione (UE)
