@@ -4,1387 +4,1057 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872"
 lang: "de"
-version: "2018-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20180606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20180606-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20190322/de/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20190322-de-xml-1.xml"
+format: "akn"
 ---
 
-Verfassung
-für den Eidgenössischen Stand Appenzell I. Rh.
-
 131.224.2
 
-vom 24. Wintermonat 1872 (Stand am 6. Juni 2018)1
+Verfassung<br>für den Eidgenössischen Stand Appenzell I. Rh.
 
-I. Abschnitt: Allgemeine Bestimmungen
-Art. 1
-1 Die Verfassung ist diejenige eines Volksstaates und Bundesgliedes der schweizeri-
+vom 24. Wintermonat 1872 (Stand am 22. März 2019)[^1]
 
-schen Eidgenossenschaft. Die Staatsgewalt ruht wesentlich im Volke und wird von
-demselben an der Landsgemeinde ausgeübt.
-2 Das Volk gibt sich seine Verfassung, entscheidet über Annahme oder Verwerfung
+# I. Abschnitt: Allgemeine Bestimmungen
 
-der Gesetze und nimmt die der Landsgemeinde zustehenden Wahlen vor.
-3 Der Grosse Rat regelt das Erforderliche durch Verordnung.2
+###### Art. 1
 
-Art. 2
-1 Durch die Verfassung ist grundsätzlich volle Freiheit anerkannt, und es sind fol-
+<sup>1</sup> Die Verfassung ist diejenige eines Volksstaates und Bundesgliedes der schweizerischen Eidgenossenschaft. Die Staatsgewalt ruht wesentlich im Volke und wird von demselben an der Landsgemeinde ausgeübt.
 
-gende Rechte von selbst gewährleistet: die Gleichheit der Bürger und Gleichberechtigten vor dem Gesetze und die persönliche Freiheit; ferner nach Massgabe der allgemeinen Rechtsbestimmungen die freie Meinungsäusserung durch Wort und
-Schrift, sowie das Vereins- und Versammlungsrecht; auch ist die Unverletzlichkeit
-des Hausrechtes ausgesprochen.
-2 Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der ein-
+<sup>2</sup> Das Volk gibt sich seine Verfassung, entscheidet über Annahme oder Verwerfung der Gesetze und nimmt die der Landsgemeinde zustehenden Wahlen vor.
 
-schlagenden Bestimmungen gesichert.
-3 Das Lotteriemonopol steht, soweit es nicht von Bundesrechts wegen eingeschränkt
+<sup>3</sup> Der Grosse Rat regelt das Erforderliche durch Verordnung.[^2]
 
-ist, dem Kanton zu.3
+###### Art. 2
 
-Angenommen in der ausserordentlichen Landsgemeinde vom 24. Nov. 1872, in Kraft
-seit 27. April 1873. Gewährleistungsbeschluss vom 23. Dez. 1872 (AS XI 78;
-BBl 1872 III 842).
-1
-Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
-im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-2
-Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013.
-Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
-3
-Angenommen an der Landsgemeinde vom 30. April 2000, in Kraft seit 30. April 2000.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+<sup>1</sup> Durch die Verfassung ist grundsätzlich volle Freiheit anerkannt, und es sind folgende Rechte von selbst gewährleistet: die Gleichheit der Bürger und Gleichberechtigten vor dem Gesetze und die persönliche Freiheit; ferner nach Massgabe der allgemeinen Rechtsbestimmungen die freie Meinungsäusserung durch Wort und Schrift, sowie das Vereins- und Versammlungsrecht; auch ist die Unverletzlichkeit des Hausrechtes ausgesprochen.
 
-1
+<sup>2</sup> Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einschlagenden Bestimmungen gesichert.
 
-131.224.2
+<sup>3</sup> Das Lotteriemonopol steht, soweit es nicht von Bundesrechts wegen eingeschränkt ist, dem Kanton zu.[^3]
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+###### Art. 3[^4]
 
-Art. 34
-Die römisch-katholische und die evangelisch-reformierte Kirche sind als Körperschaften öffentlichen Rechts anerkannt. Sie regeln ihre inneren Angelegenheiten
-selbständig.
-Art. 4
-1 Das Eigentum jeder Art, gehöre es Privaten, Gesellschaften, vom Staate anerkann-
+Die römisch-katholische und die evangelisch-reformierte Kirche sind als Körperschaften öffentlichen Rechts anerkannt. Sie regeln ihre inneren Angelegenheiten selbständig.
 
-ten Korporationen und Stiftungen oder Gemeinden, ist unverletzlich.
-2 Für Zwecke, die im Interesse des Kantons oder einer Landesgegend liegen, kann
+###### Art. 4
 
-gegen volle Entschädigung die Abtretung oder die Belastung von Eigentum verlangt
-werden. Die Enteignung ist jedoch nur zulässig, sofern und soweit sie zur Erreichung des Zweckes erforderlich und eine gütliche Einigung nicht oder nur unter unverhältnismässigem Kostenaufwand möglich ist.5
-3 Nähere Bestimmungen trifft die Gesetzgebung.6
-4 …7
+<sup>1</sup> Das Eigentum jeder Art, gehöre es Privaten, Gesellschaften, vom Staate anerkannten Korporationen und Stiftungen oder Gemeinden, ist unverletzlich.
 
-Art. 5
-1 Der Staat gewährleistet die Sicherheit des korporativen geistlichen Vermögens und
+<sup>2</sup> Für Zwecke, die im Interesse des Kantons oder einer Landesgegend liegen, kann gegen volle Entschädigung die Abtretung oder die Belastung von Eigentum verlangt werden. Die Enteignung ist jedoch nur zulässig, sofern und soweit sie zur Erreichung des Zweckes erforderlich und eine gütliche Einigung nicht oder nur unter unverhältnismässigem Kostenaufwand möglich ist.[^5]
 
-dessen stiftungsgemässe Besorgung und Verwendung.
-2 Die Verwaltung des den Klöstern zustehenden Vermögens steht nach bisheriger
+<sup>3</sup> Nähere Bestimmungen trifft die Gesetzgebung.[^6]
 
-Weise unter Schutz des Staates.8
-3 …9
+<sup>4</sup> …[^7]
 
-Art. 610
-1 Niemand darf seinem verfassungsmässigen Richter entzogen werden.
-2 Es ist den Parteien unbenommen, in beidseitigem Einverständnis für den Entscheid
+###### Art. 5
 
-von Rechtsstreitigkeiten Schiedsgerichte anzurufen.
+<sup>1</sup> Der Staat gewährleistet die Sicherheit des korporativen geistlichen Vermögens und dessen stiftungsgemässe Besorgung und Verwendung.
 
-4
-5
-6
-7
-8
-9
-10
+<sup>2</sup> Die Verwaltung des den Klöstern zustehenden Vermögens steht nach bisheriger Weise unter Schutz des Staates.[^8]
 
-2
+<sup>3</sup> …[^9]
 
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960.
-Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960.
-Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-Aufgehoben an der Landsgemeinde vom 24. April 1960, mit Wirkung seit 24. April 1960.
-Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949.
-Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+###### Art. 6[^10]
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>1</sup> Niemand darf seinem verfassungsmässigen Richter entzogen werden.
 
-131.224.2
+<sup>2</sup> Es ist den Parteien unbenommen, in beidseitigem Einverständnis für den Entscheid von Rechtsstreitigkeiten Schiedsgerichte anzurufen.
 
-Art. 711
-Alle Kantonseinwohner sowie Genossenschaften und Ortskreise haben das Recht, an
-die Orts- und Kantonsbehörden ihre Wünsche und Verlangen zu stellen.
-Art. 7bis 12
-1 Jeder Stimmberechtigte kann durch Einreichung einer Initiative nach Massgabe der
-folgenden Bestimmungen die Abänderung der Verfassung sowie den Erlass, die
-Abänderung oder die Aufhebung von Gesetzen beantragen.
-2 Die Initiative kann als allgemeine Anregung oder, wenn dadurch nicht die Total-
+###### Art. 7[^11]
 
-revision der Verfassung verlangt wird, als ausgearbeiteter Entwurf eingebracht werden. Sie darf sich nur auf ein bestimmtes Sachgebiet beziehen. Genügt sie dieser
-Anforderung nicht, so sind die einzelnen in ihr enthaltenen Sachgebiete getrennt zu
-behandeln.
-3 Mit der Initiative darf nichts verlangt werden, was dem Bundesrecht oder, soweit
+Alle Kantonseinwohner sowie Genossenschaften und Ortskreise haben das Recht, an die Orts- und Kantonsbehörden ihre Wünsche und Verlangen zu stellen.
 
-sie nicht deren Abänderung zum Gegenstand hat, der Kantonsverfassung widerspricht.
-4 Erfolgt die Initiative in der Form der allgemeinen Anregung und ist der Grosse Rat
+###### Art. 7<sup>bis</sup>[^12]
 
-mit derselben einverstanden, so arbeitet er einen entsprechenden Entwurf aus und
-unterbreitet diesen der Landsgemeinde zur Annahme oder Verwerfung. Lehnt der
-Grosse Rat die allgemeine Anregung ab, so legt er diese samt einem allfälligen
-Gegenvorschlag der Landsgemeinde vor. Stimmt die Landsgemeinde der Initiative
-oder dem Gegenvorschlag zu, so arbeitet der Grosse Rat einen Entwurf im Sinne des
-Landsgemeindebeschlusses aus und unterbreitet diesen der Landsgemeinde zur
-Annahme oder Verwerfung.
-5 Die Initiative in der Form des ausgearbeiteten Entwurfes ist der Landsgemeinde zu
+<sup>1</sup> Jeder Stimmberechtigte kann durch Einreichung einer Initiative nach Massgabe der folgenden Bestimmungen die Abänderung der Verfassung sowie den Erlass, die Abänderung oder die Aufhebung von Gesetzen beantragen.
 
-unterbreiten. Der Grosse Rat kann ihr einen Gegenvorschlag gegenüberstellen, der
-gleichzeitig mit der Initiative zur Abstimmung zu bringen ist.
-6 Initiativen sind bis 1. Oktober schriftlich dem Grossen Rat zur Prüfung und Begut-
+<sup>2</sup> Die Initiative kann als allgemeine Anregung oder, wenn dadurch nicht die Totalrevision der Verfassung verlangt wird, als ausgearbeiteter Entwurf eingebracht werden. Sie darf sich nur auf ein bestimmtes Sachgebiet beziehen. Genügt sie dieser Anforderung nicht, so sind die einzelnen in ihr enthaltenen Sachgebiete getrennt zu behandeln.
 
-achtung einzureichen. Sie sind der nächsten ordentlichen Landsgemeinde vorzulegen; Entwürfe, die der Grosse Rat aufgrund einer Vorabstimmung im Sinne von
-Absatz 4 auszuarbeiten hat, sind der auf die Vorabstimmung folgenden ordentlichen
-Landsgemeinde zu unterbreiten. Diese Fristen kann der Grosse Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder höchstens um zwei Jahre verlängern, wenn
-es besondere Umstände erfordern, wie die Ausarbeitung neuer Gesetze oder grösserer Revisionen von Verfassung oder Gesetzen oder grösserer Gegenvorschläge.
-7 Das weitere Verfahren für die Ausübung des Initiativrechtes kann durch Erlass des
+<sup>3</sup> Mit der Initiative darf nichts verlangt werden, was dem Bundesrecht oder, soweit sie nicht deren Abänderung zum Gegenstand hat, der Kantonsverfassung widerspricht.
 
-Grossen Rates geregelt werden.
+<sup>4</sup> Erfolgt die Initiative in der Form der allgemeinen Anregung und ist der Grosse Rat mit derselben einverstanden, so arbeitet er einen entsprechenden Entwurf aus und unterbreitet diesen der Landsgemeinde zur Annahme oder Verwerfung. Lehnt der Grosse Rat die allgemeine Anregung ab, so legt er diese samt einem allfälligen Gegenvorschlag der Landsgemeinde vor. Stimmt die Landsgemeinde der Initiative oder dem Gegenvorschlag zu, so arbeitet der Grosse Rat einen Entwurf im Sinne des Landsgemeindebeschlusses aus und unterbreitet diesen der Landsgemeinde zur Annahme oder Verwerfung.
 
-11
-12
+<sup>5</sup> Die Initiative in der Form des ausgearbeiteten Entwurfes ist der Landsgemeinde zu unterbreiten. Der Grosse Rat kann ihr einen Gegenvorschlag gegenüberstellen, der gleichzeitig mit der Initiative zur Abstimmung zu bringen ist.
 
-Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+<sup>6</sup> Initiativen sind bis 31. Mai schriftlich dem Grossen Rat zur Prüfung und Begutachtung einzureichen.[^13] Sie sind der nächsten ordentlichen Landsgemeinde vorzulegen; Entwürfe, die der Grosse Rat aufgrund einer Vorabstimmung im Sinne von Absatz 4 auszuarbeiten hat, sind der auf die Vorabstimmung folgenden ordentlichen Landsgemeinde zu unterbreiten. Diese Fristen kann der Grosse Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder höchstens um zwei Jahre verlängern, wenn es besondere Umstände erfordern, wie die Ausarbeitung neuer Gesetze oder grösserer Revisionen von Verfassung oder Gesetzen oder grösserer Gegenvorschläge.
 
-3
+<sup>7</sup> Das weitere Verfahren für die Ausübung des Initiativrechtes kann durch Erlass des Grossen Rates geregelt werden.
 
-131.224.2
+###### Art. 7<sup>ter</sup>[^14]
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+<sup>1</sup> Freie Beschlüsse des Grossen Rates über einmalige Ausgaben von wenigstens 1 000 000 Franken oder während mindestens 4 Jahren wiederkehrende Leistungen von wenigstens 250 000 Franken unterstehen dem obligatorischen Referendum.[^15]
 
-Art. 7ter 13
-1 Freie Beschlüsse des Grossen Rates über einmalige Ausgaben von wenigstens
+<sup>2</sup> 200 stimmberechtigte Kantonseinwohner können über einen freien Grossratsbeschluss den Entscheid der Landsgemeinde verlangen, wenn der Beschluss zulasten des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens 500 000 Franken oder eine während mindestens 4 Jahren wiederkehrende Leistung von wenigstens 125 000 bewirkt. Ausgaben für die Besoldung des Staatspersonals sind dem fakultativen Referendum entzogen.[^16]
 
-1 000 000 Franken oder während mindestens 4 Jahren wiederkehrende Leistungen
-von wenigstens 250 000 Franken unterstehen dem obligatorischen Referendum.14
-2 200
+<sup>3</sup> Ein referendumsfähiger Beschluss erwächst in Rechtskraft, wenn nicht innert 30 Tagen seit dessen amtlicher Publikation ein rechtsgültiges Begehren auf Herbeiführung eines Entscheids der Landsgemeinde zuhanden der Standeskommission eingereicht worden ist.
 
-stimmberechtigte Kantonseinwohner können über einen freien Grossratsbeschluss den Entscheid der Landsgemeinde verlangen, wenn der Beschluss zulasten
-des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von wenigstens 500 000 Franken oder eine während mindestens 4 Jahren wiederkehrende
-Leistung von wenigstens 125 000 bewirkt. Ausgaben für die Besoldung des Staatspersonals sind dem fakultativen Referendum entzogen.15
+<sup>4</sup> Ausgabenbeschlüsse des Grossen Rates unterstehen dem Referendum nicht, wenn der Vollzug keinen Aufschub erträgt. Über die Dringlichkeit entscheidet der Grosse Rat in geheimer Abstimmung. Der Beschluss bedarf einer Mehrheit von zwei Dritteln der Anwesenden.
 
-3 Ein
+<sup>5</sup> Das weitere Verfahren betreffend die Ausübung des fakultativen Referendums wird durch Erlass des Grossen Rates geregelt.
 
-referendumsfähiger Beschluss erwächst in Rechtskraft, wenn nicht innert
-30 Tagen seit dessen amtlicher Publikation ein rechtsgültiges Begehren auf Herbeiführung eines Entscheids der Landsgemeinde zuhanden der Standeskommission eingereicht worden ist.
+<sup>6</sup> …[^17]
 
-4 Ausgabenbeschlüsse des Grossen Rates unterstehen dem Referendum nicht, wenn
+###### Art. 8
 
-der Vollzug keinen Aufschub erträgt. Über die Dringlichkeit entscheidet der Grosse
-Rat in geheimer Abstimmung. Der Beschluss bedarf einer Mehrheit von zwei Dritteln der Anwesenden.
-5 Das weitere Verfahren betreffend die Ausübung des fakultativen Referendums
+Jeder Kantonsbürger, sowie jeder im Kanton niedergelassene Schweizer ist nach Inhalt der Bundesbestimmungen wehrpflichtig.
 
-wird durch Erlass des Grossen Rates geregelt.
-6 …16
+###### Art. 9[^18]
 
-Art. 8
-Jeder Kantonsbürger, sowie jeder im Kanton niedergelassene Schweizer ist nach
-Inhalt der Bundesbestimmungen wehrpflichtig.
-Art. 917
 Änderungen des Steuersystems kommen einzig der Landsgemeinde zu.
 
-13
-14
-15
-16
-17
+###### Art. 10
 
-4
+<sup>1</sup> …[^19]
 
-Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
-Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
-Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+<sup>2</sup> Der Staat hält eingehende Aufsicht über die Behörden in ihrer Tätigkeit und Haushaltung in den verschiedenen Zweigen des Gemeindelebens.[^20]
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>3</sup> Demselben steht daher in Fällen, wo das Wohl der einzelnen Landesteile oder des Landes es erfordert, das Recht zu, in die Gemeindeangelegenheiten einzugreifen.
 
-131.224.2
+<sup>4</sup> Namentlich steht ihm auch das Recht zu, die Verteilung der Güter der Nutzungsgenossenschaften unter die einzelnen Nutzungsteilhaber zu verhindern.
 
-Art. 10
-1 …18
-2 Der Staat hält eingehende Aufsicht über die Behörden in ihrer Tätigkeit und Haus-
+###### Art. 11
 
-haltung in den verschiedenen Zweigen des Gemeindelebens.19
-3 Demselben steht daher in Fällen, wo das Wohl der einzelnen Landesteile oder des
+<sup>1</sup> Die Verwaltung des Staatshaushaltes ist insoweit öffentlich, dass die Amtsrechnungen je nach Jahresschluss bekannt gemacht werden müssen.
 
-Landes es erfordert, das Recht zu, in die Gemeindeangelegenheiten einzugreifen.
-4 Namentlich steht ihm auch das Recht zu, die Verteilung der Güter der Nutzungs-
+<sup>2</sup> … [^21]
 
-genossenschaften unter die einzelnen Nutzungsteilhaber zu verhindern.
-Art. 11
-1 Die Verwaltung des Staatshaushaltes ist insoweit öffentlich, dass die Amtsrech-
+<sup>3</sup> Alle Gesetze und Verordnungen, sowie auch amtliche Beschlussesnahmen, welche von allgemeinem Interesse sind, werden in angemessener Weise veröffentlicht.
 
-nungen je nach Jahresschluss bekannt gemacht werden müssen.
-2 … 20
-3 Alle Gesetze und Verordnungen, sowie auch amtliche Beschlussesnahmen, welche
+<sup>4</sup> …[^22]
 
-von allgemeinem Interesse sind, werden in angemessener Weise veröffentlicht.
-4 …21
+###### Art. 12
 
-Art. 12
-1 Das öffentliche Unterrichtswesen ist nach Massgabe eingehender Bestimmungen
+<sup>1</sup> Das öffentliche Unterrichtswesen ist nach Massgabe eingehender Bestimmungen Sache des Staates.[^23]
 
-Sache des Staates.22
-2 Der öffentliche obligatorische Volksschulunterricht ist unentgeltlich. Die entspre-
+<sup>2</sup> Der öffentliche obligatorische Volksschulunterricht ist unentgeltlich. Die entsprechenden Kosten haben die Schulgemeinden unter angemessener Beihilfe des Staates zu tragen, welcher die Vervollkommnung des Volksschulwesens im Auge hat.[^24]
 
-chenden Kosten haben die Schulgemeinden unter angemessener Beihilfe des Staates
-zu tragen, welcher die Vervollkommnung des Volksschulwesens im Auge hat.23
-Art. 1324
+###### Art. 13[^25]
+
 Über den Erwerb des Landrechtes entscheidet der Grosse Rat.
 
-18
-19
-20
-21
-22
-23
-24
+###### Art. 14
 
-Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003.
-Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 4, 2003 8087).
-Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 25. April 2004, in Kraft seit 25. April 2004.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2;
-1993 IV 465).
-
-5
-
-131.224.2
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
-Art. 14
 Das Niederlassungswesen wird im Sinne der Bundesbestimmungen behandelt.
 
-II. Abschnitt: Landeseinteilung
-Art. 15
-1 Der eidgenössische Stand Appenzell Innerrhoden teilt sich in sechs Bezirke:
+# II. Abschnitt: Landeseinteilung
 
-Appenzell,
+###### Art. 15
 
-Schlatt-Haslen,
+<sup>1</sup> Der eidgenössische Stand Appenzell Innerrhoden teilt sich in sechs Bezirke:
 
-Schwende,
+| Appenzell, | Schlatt-Haslen, |
+|---|---|
+| Schwende, | Gonten, |
+| Rüte, | Oberegg. |
 
-Gonten,
+<sup>2</sup> Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden.
 
-Rüte,
+# III. Abschnitt: Öffentliche Rechte und Pflichten des Einzelnen
 
-Oberegg.
+###### Art. 16[^26]
 
-2 Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden.
+<sup>1</sup> An Landsgemeinden und an Gemeindeversammlungen sind alle im Kanton wohnhaften Schweizerbürgerinnen und Schweizerbürger stimmberechtigt, sofern sie das 18. Altersjahr vollendet haben und im Stimmregister eingetragen sind.
 
-III. Abschnitt: Öffentliche Rechte und Pflichten des Einzelnen
-Art. 1625
-1 An Landsgemeinden und an Gemeindeversammlungen sind alle im Kanton wohn-
+<sup>1bis</sup> Die Kirchgemeinden können das Stimm- und Wahlrecht für ausländische Gemeindemitglieder mit Niederlassungsbewilligung einführen.[^27]
 
-haften Schweizerbürgerinnen und Schweizerbürger stimmberechtigt, sofern sie das
-18. Altersjahr vollendet haben und im Stimmregister eingetragen sind.
-1bis Die Kirchgemeinden können das Stimm- und Wahlrecht für ausländische Gemeindemitglieder mit Niederlassungsbewilligung einführen.26
-2 Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter
+<sup>2</sup> Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird.[^28]
 
-umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird.27
-3 In Gemeindeangelegenheiten üben die Stimmberechtigten ihre Rechte am politischen Wohnsitz aus.
+<sup>3</sup> In Gemeindeangelegenheiten üben die Stimmberechtigten ihre Rechte am politischen Wohnsitz aus.
 
-Art. 17
-Jeder Stimmberechtigte ist nicht bloss berechtigt, sondern auch verpflichtet, an allen
-Landsgemeinden und verfassungsmässigen öffentlichen Versammlungen teilzunehmen.
+###### Art. 17
 
-25
-26
-27
+Jeder Stimmberechtigte ist nicht bloss berechtigt, sondern auch verpflichtet, an allen Landsgemeinden und verfassungsmässigen öffentlichen Versammlungen teilzunehmen.
 
-6
+###### Art. 18
 
-Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 8 II 180).
-Angenommen an der Landsgemeinde vom 30. April 2017, in Kraft seit 30. April 2017.
-Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 3 1207).
-Angenommen an der Landsgemeinde vom 26. April 2015, in Kraft seit 26. April 2015.
-Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. b, 2015 7615).
+<sup>1</sup> Jeder Stimmberechtigte ist pflichtig, bis zum erfüllten 65. Altersjahr eine Wahl in die Standeskommission oder das Kantonsgericht, sowie Ämter, welche ihm durch den Grossen Rat, die Standeskommission, die Bezirks-, Kirchen- oder Schulgemeinde, ferner durch ein Gericht, den Bezirks-, Kirchen- oder Schulrat übertragen werden, anzunehmen.[^29]
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>2</sup> Von dieser Pflicht ist schon vor der Erfüllung des 65. Altersjahres befreit, wer während zusammen mindestens acht Jahren Mitglied einer in Absatz 1 genannten Behörde war. Auch ist niemand verpflichtet, eine dieser Beamtungen während mehr als vier Jahren zu übernehmen.[^30]
 
-131.224.2
+<sup>3</sup> Der Grosse Rat ist Rekursbehörde.[^31]
 
-Art. 18
-1 Jeder Stimmberechtigte ist pflichtig, bis zum erfüllten 65. Altersjahr eine Wahl in
+# IV. Abschnitt: Gesetzgebende Behörde
 
-die Standeskommission oder das Kantonsgericht, sowie Ämter, welche ihm durch
-den Grossen Rat, die Standeskommission, die Bezirks-, Kirchen- oder Schulgemeinde, ferner durch ein Gericht, den Bezirks-, Kirchen- oder Schulrat übertragen werden, anzunehmen.28
-2 Von dieser Pflicht ist schon vor der Erfüllung des 65. Altersjahres befreit, wer
+###### Art. 19
 
-während zusammen mindestens acht Jahren Mitglied einer in Absatz 1 genannten
-Behörde war. Auch ist niemand verpflichtet, eine dieser Beamtungen während mehr
-als vier Jahren zu übernehmen.29
-3 Der Grosse Rat ist Rekursbehörde.30
+<sup>1</sup> Die oberste Behörde des Landes ist die Landsgemeinde.
 
-IV. Abschnitt: Gesetzgebende Behörde
-Art. 19
-1 Die oberste Behörde des Landes ist die Landsgemeinde.
-2 Sie versammelt sich regelmässig je am letzten Sonntag im April, ausserordentli-
+<sup>2</sup> Sie versammelt sich regelmässig je am letzten Sonntag im April, ausserordentlicherweise auf Beschluss des Grossen Rates hin.
 
-cherweise auf Beschluss des Grossen Rates hin.
-3 Fällt Ostern auf den letzten Sonntag im April, findet die Landsgemeinde am ersten
+<sup>3</sup> Fällt Ostern auf den letzten Sonntag im April, findet die Landsgemeinde am ersten Sonntag im Mai statt.[^32]
 
-Sonntag im Mai statt.31
-Art. 20
-1 Die Landsgemeinde ist die gesetzgebende Behörde und oberste Wahlbehörde.
-2 Sie wählt alljährlich:
+###### Art. 20
 
-1.32 Die Standeskommission, bestehend aus sieben Mitgliedern:
-– dem regierenden Landammann, der als solcher nach zweijähriger Amtsdauer auf das folgende Jahr nicht wieder wählbar ist,
-– dem stillstehenden Landammann,
-– sowie Statthalter, Säckelmeister, Landeshauptmann, Bauherr und Landesfähndrich;
+<sup>1</sup> Die Landsgemeinde ist die gesetzgebende Behörde und oberste Wahlbehörde.
 
-28
-29
-30
-31
-32
+<sup>2</sup>
 
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+Sie wählt alljährlich:
 
-7
+- [tab]
+  1.[^33] Die *Standeskommission*, bestehend aus sieben Mitgliedern:
+  - – dem regierenden Landammann, der als solcher nach zweijähriger Amtsdauer auf das folgende Jahr nicht wieder wählbar ist,
+  - – dem stillstehenden Landammann,
+  - – sowie Statthalter, Säckelmeister, Landeshauptmann, Bauherr und Landesfähndrich;
+- 2. das *Kantonsgericht,* bestehend aus einem Präsidenten und zwölf Mitgliedern, wobei jeder Bezirk mit einem Mitglied vertreten sein muss;
+- 3. …[^34]
 
-131.224.2
+###### Art. 20<sup>bis</sup>[^35]
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+Die ordentliche Landsgemeinde wählt in den Jahren der Gesamterneuerung des Nationalrates den Vertreter des Kantons im schweizerischen Ständerat.
 
-2.
+###### Art. 21
 
-das Kantonsgericht, bestehend aus einem Präsidenten und zwölf Mitgliedern, wobei jeder Bezirk mit einem Mitglied vertreten sein muss;
-
-3.
-
-…33
-
-Art. 20bis 34
-Die ordentliche Landsgemeinde wählt in den Jahren der Gesamterneuerung des
-Nationalrates den Vertreter des Kantons im schweizerischen Ständerat.
-Art. 21
 Über die Landsgemeinde gelten im weitern noch folgende Bestimmungen:
-1.35 sie nimmt einen Bericht über die kantonalen Amtsverwaltungen entgegen;
-2.36 ausserordentlich einberufene Landsgemeinden können nur über den oder die
-Gegenstände, wegen deren die Einberufung geschehen ist, abstimmen.
-
-V. Abschnitt: Verwaltende Behörden
-1. Kantonsbehörden
-a. Grosser Rat
-Art. 2237
-1 Der Grosse Rat hat 50 Sitze.
-2 Jedem der sechs Bezirke werden zunächst vier Sitze zugewiesen, unter jeweiliger
-
-Anrechnung von 4/50 der Gesamteinwohnerzahl. Die restlichen 26 Sitze werden
-proportional zu den Restbevölkerungszahlen zugewiesen, unter Abrundung von
-Bruchteilen. Restmandate werden den Bezirken der Grösse der abgerundeten Bruchteile nach zugewiesen, bei Gleichheit entscheidet das Los.
-3 Grundlage
 
-für die Zuweisung bildet die Bevölkerungszahl gemäss kantonaler
-Einwohnerkontrolle am letzten Tag des Vorjahres zum Erneuerungswahljahr.
+- 1.[^36] sie nimmt einen Bericht über die kantonalen Amtsverwaltungen entgegen;
+- 2.[^37] ausserordentlich einberufene Landsgemeinden können nur über *den* oder *die* Gegenstände, wegen deren die Einberufung geschehen ist, abstimmen.
 
-4 Die Standeskommission weist den Bezirken die Sitze zu. Über Anstände entschei-
+# V. Abschnitt: Verwaltende Behörden
 
-det der Grosse Rat endgültig.
-
-33
-34
-35
-
-36
-37
+## 1. Kantonsbehörden
 
-8
+### a. Grosser Rat
 
-Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Ursprünglich Ziff. 2. Die ursprüngliche Ziff. 1 wurde aufgehoben an der Landsgemeinde
-vom 25. April 1993, mit Wirkung seit 25. April 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465).
-Ursprünglich Ziff. 3.
-Angenommen an der Landsgemeinde vom 1. Mai 2011, in Kraft seit 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
+###### Art. 22[^38]
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>1</sup> Der Grosse Rat hat 50 Sitze.
 
-131.224.2
+<sup>2</sup> Jedem der sechs Bezirke werden zunächst vier Sitze zugewiesen, unter jeweiliger Anrechnung von 4/50 der Gesamteinwohnerzahl. Die restlichen 26 Sitze werden proportional zu den Restbevölkerungszahlen zugewiesen, unter Abrundung von Bruchteilen. Restmandate werden den Bezirken der Grösse der abgerundeten Bruchteile nach zugewiesen, bei Gleichheit entscheidet das Los.
 
-Art. 2338
-1 Der Grosse Rat versammelt sich ordentlicherweise fünfmal im Jahr.
-2 Er versammelt sich ausserordentlicherweise, wenn der Präsident des Grossen Rates
-
-oder die Standeskommission dies für notwendig erachten oder wenn zehn Mitglieder
-des Grossen Rates dies verlangen.
-3 Sitzungsort ist Appenzell. Der Rat kann einen anderen Sitzungsort fallweise be-
-
-schliessen.
-Art. 2439
-1 Die Einberufung zur ersten Sitzung einer neuen Amtsdauer erfolgt durch die Stan-
-
-deskommission. Bis zur Wahl der Präsidenten des Grossen Rates leitet das älteste
-Mitglied desselben die Verhandlungen.
-2 Die Sitzungen des Grossen Rates sind in der Regel öffentlich. Geheime Sitzungen
-
-finden statt bei der Behandlung von Begnadigungsgesuchen und in besonderen Fällen auf Beschluss des Rates.
-3 Der Grosse Rat erlässt auf dem Verordnungsweg ein Geschäftsreglement.
-
-Art. 2540
-Die Mitglieder der Standeskommission haben bei den Verhandlungen des Grossen
-Rates beratende Stimme und Antragsrecht.
-Art. 2641
-1 Der Grosse Rat bestimmt die Geschäftsordnung der Landsgemeinde.
-2 Er legt derselben Verfassungs- und Gesetzesentwürfe vor, ferner prüft er die An-
-
-träge, welche von der Standeskommission, von andern Behörden oder einzelnen
-Stimmfähigen, sei es zur Erledigung durch den Rat oder zur Vorlage an die Landsgemeinde, vorgebracht werden.
-3 Landsgemeindevorlagen sind dem Grossen Rat spätestens auf die drittletzte ordentliche Session vor der Landsgemeinde zu unterbreiten. Für dringliche oder einfache
-Vorlagen kann der Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder eine
-Ausnahme beschliessen.
-
-38
-39
-40
-41
+<sup>3</sup> Grundlage für die Zuweisung bildet die Bevölkerungszahl gemäss kantonaler Einwohnerkontrolle am letzten Tag des Vorjahres zum Erneuerungswahljahr.
 
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+<sup>4</sup> Die Standeskommission weist den Bezirken die Sitze zu. Über Anstände entscheidet der Grosse Rat endgültig.
 
-9
+###### Art. 23[^39]
 
-131.224.2
+<sup>1</sup> Der Grosse Rat versammelt sich ordentlicherweise fünfmal im Jahr.
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+<sup>2</sup> Er versammelt sich ausserordentlicherweise, wenn der Präsident des Grossen Rates oder die Standeskommission dies für notwendig erachten oder wenn zehn Mitglieder des Grossen Rates dies verlangen.
 
-Art. 2742
-1 Der Grosse Rat erlässt Verordnungen und Reglemente zum Vollzug der Gesetzge-
+<sup>3</sup> Sitzungsort ist Appenzell. Der Rat kann einen anderen Sitzungsort fallweise beschliessen.
 
-bung des Kantons, in untergeordneten Fällen auch des Bundes.
-2 Er legt die Grenzen der Bezirke und Gemeinden fest.43
-3 Er beschliesst über den Beitritt zu Konkordaten, entscheidet über deren Abände-
+###### Art. 24[^40]
 
-rung und deren Kündigung und kann den Vollzug regeln.44
-4 Er entscheidet, ob namens des Kantons das Referendum (Art. 141 Abs. 1 BV45)
+<sup>1</sup> Die Einberufung zur ersten Sitzung einer neuen Amtsdauer erfolgt durch die Standeskommission. Bis zur Wahl der Präsidenten des Grossen Rates leitet das älteste Mitglied desselben die Verhandlungen.
 
-oder die Initiative (Art. 160 Abs. 1 BV) ergriffen werden soll.46
-Art. 2847
-1 Der Grosse Rat entscheidet über Gesuche um Begnadigung in den vom Gesetz vor-
+<sup>2</sup> Die Sitzungen des Grossen Rates sind in der Regel öffentlich. Geheime Sitzungen finden statt bei der Behandlung von Begnadigungsgesuchen und in besonderen Fällen auf Beschluss des Rates.
 
-gesehenen Fällen.
-2 Er erteilt das Landrecht.
+<sup>3</sup> Der Grosse Rat erlässt auf dem Verordnungsweg ein Geschäftsreglement.
 
-Art. 2948
-1 Der Grosse Rat überwacht den Geschäftsgang aller Behörden. Er kann die Rechte
+###### Art. 25[^41]
 
-und Pflichten der kantonalen Behörden und Angestellten regeln sowie die kantonale
-Verwaltungsorganisation festlegen, einschliesslich des Gebührenwesens. Er regelt
-für die kantonale Versicherungskasse das Erforderliche.49
-2 Er nimmt die durch die Standeskommission und das Kantonsgericht einzulegenden
+Die Mitglieder der Standeskommission haben bei den Verhandlungen des Grossen Rates beratende Stimme und Antragsrecht.
 
-sowie die übrigen in der Gesetzgebung vorgesehenen Jahresberichte in Empfang.
-3 Er entscheidet über das Mass der Steueranlagen.
-4 Er setzt den Voranschlag über Einnahmen und Ausgaben sämtlicher kantonaler
+###### Art. 26[^42]
 
-Verwaltungen und Gerichte auf je ein Verwaltungsjahr fest.50
+<sup>1</sup> Der Grosse Rat bestimmt die Geschäftsordnung der Landsgemeinde.
 
-42
-43
-44
+<sup>2</sup> Er legt derselben Verfassungs- und Gesetzesentwürfe vor, ferner prüft er die Anträge, welche von der Standeskommission, von andern Behörden oder einzelnen Stimmfähigen, sei es zur Erledigung durch den Rat oder zur Vorlage an die Landsgemeinde, vorgebracht werden.
 
-45
-46
+<sup>3</sup> Landsgemeindevorlagen sind dem Grossen Rat spätestens auf die drittletzte ordentliche Session vor der Landsgemeinde zu unterbreiten. Für dringliche oder einfache Vorlagen kann der Rat mit einer Mehrheit von zwei Dritteln seiner Mitglieder eine Ausnahme beschliessen.
 
-47
-48
-49
-50
+###### Art. 27[^43]
 
-10
+<sup>1</sup> Der Grosse Rat erlässt Verordnungen und Reglemente zum Vollzug der Gesetzgebung des Kantons, in untergeordneten Fällen auch des Bundes.
 
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-Ursprünglich Abs. 2. Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft
-seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6
-Bst. a, 2015 7615).
-SR 101
-Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft
-seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1
-Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013.
-Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+<sup>2</sup> Er legt die Grenzen der Bezirke und Gemeinden fest.[^44]
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>3</sup> Er beschliesst über den Beitritt zu Konkordaten, entscheidet über deren Abänderung und deren Kündigung und kann den Vollzug regeln.[^45]
 
-131.224.2
+<sup>4</sup> Er entscheidet, ob namens des Kantons das Referendum (Art. 141 Abs. 1 BV[^46]) oder die Initiative (Art. 160 Abs. 1 BV) ergriffen werden soll.[^47]
 
-5 Er prüft und genehmigt alljährlich die Staatsrechnung.51
+###### Art. 28[^48]
 
-Art. 29bis 52
-1 Der Grosse Rat wählt auf einjährige Dauer:
+<sup>1</sup> Der Grosse Rat entscheidet über Gesuche um Begnadigung in den vom Gesetz vorgesehenen Fällen.
 
-a.
+<sup>2</sup> Er erteilt das Landrecht.
 
-den Präsidenten, den Vizepräsidenten und drei Stimmenzähler;
+###### Art. 29[^49]
 
-b.
+<sup>1</sup> Der Grosse Rat überwacht den Geschäftsgang aller Behörden. Er kann die Rechte und Pflichten der kantonalen Behörden und Angestellten regeln sowie die kantonale Verwaltungsorganisation festlegen, einschliesslich des Gebührenwesens. Er regelt für die kantonale Versicherungskasse das Erforderliche.[^50]
 
-seine Kommissionen.
+<sup>2</sup> Er nimmt die durch die Standeskommission und das Kantonsgericht einzulegenden sowie die übrigen in der Gesetzgebung vorgesehenen Jahresberichte in Empfang.
 
-2 Er wählt den Präsidenten der Bezirksgerichte und erlässt für diesen eine Anstel-
+<sup>3</sup> Er entscheidet über das Mass der Steueranlagen.
 
-lungsordnung.
-3 Weitere Wahlen nimmt er vor, soweit er nach Gesetz oder Verordnung zuständig
+<sup>4</sup> Er setzt den Voranschlag über Einnahmen und Ausgaben sämtlicher kantonaler Verwaltungen und Gerichte auf je ein Verwaltungsjahr fest.[^51]
 
-ist.
+<sup>5</sup> Er prüft und genehmigt alljährlich die Staatsrechnung.[^52]
 
-b. Standeskommission
-Art. 30
-1 Die Standeskommission besteht aus den in Artikel 20 Ziffer 1 bezeichneten und
+###### Art. 29<sup>bis</sup>[^53]
 
-durch die Landsgemeinde gewählten Mitgliedern, die weder dem Grossen Rat noch
-einem Bezirksrat noch einem Gericht oder einer Ortsbehörde angehören dürfen.53
-2 Sie verteilt die Regierungsgeschäfte unter ihre Mitglieder.
-3 Sie vollzieht die Gesetze und Beschlüsse der Landsgemeinde sowie die Verord-
+<sup>1</sup>
 
-nungen und Beschlüsse des Grossen Rates.54
-4 Sie besorgt den diplomatischen Verkehr.
-5 Sie erledigt alle Geschäfte, die einer Regierung als solcher zufallen und nicht aus-
+Der Grosse Rat wählt auf einjährige Dauer:
 
-drücklich einer andern verfassungsmässigen Behörde zugewiesen sind.
-6 Sie erlässt die nötigen Bestimmungen über das Niederlassungs- und Aufenthalts-
+- a. den Präsidenten, den Vizepräsidenten und drei Stimmenzähler;
+- b. seine Kommissionen.
 
-wesen.
-7 Sie überwacht insbesondere das Kirchenwesen sowie die Verwaltung der genos-
+<sup>2</sup> Er wählt den Präsidenten der Bezirksgerichte und erlässt für diesen eine Anstellungsordnung.
 
-senschaftlichen Nutzungsgüter.55
+<sup>3</sup> Weitere Wahlen nimmt er vor, soweit er nach Gesetz oder Verordnung zuständig ist.
 
-51
-52
-53
-54
-55
+### b. Standeskommission
 
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 25. April 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
-Ursprünglich Abs. 8. Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft
-seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1
-Ziff. 5, I 1301). Der ursprüngliche Abs. 7 wurde aufgehoben durch Art. 209 Ziff. 1 des
-Einführungsgesetzes vom 30. April 1911 zum ZGB.
+###### Art. 30
 
-11
+<sup>1</sup> Die Standeskommission besteht aus den in Artikel 20 Ziffer 1 bezeichneten und durch die Landsgemeinde gewählten Mitgliedern, die weder dem Grossen Rat noch einem Bezirksrat noch einem Gericht oder einer Ortsbehörde angehören dürfen.[^54]
 
-131.224.2
+<sup>2</sup> Sie verteilt die Regierungsgeschäfte unter ihre Mitglieder.
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+<sup>3</sup> Sie vollzieht die Gesetze und Beschlüsse der Landsgemeinde sowie die Verordnungen und Beschlüsse des Grossen Rates.[^55]
 
-8 Sie sorgt für beförderliche Erledigung der nach Massgabe der Gesetzgebung an sie
+<sup>4</sup> Sie besorgt den diplomatischen Verkehr.
 
-gerichteten Beschwerden bezüglich die Rechtspflege und die Tätigkeit der Ortsbehörden.56
-9 Sie schliesst Programmvereinbarungen mit dem Bund ab. Übersteigen die mit einer
+<sup>5</sup> Sie erledigt alle Geschäfte, die einer Regierung als solcher zufallen und nicht ausdrücklich einer andern verfassungsmässigen Behörde zugewiesen sind.
 
-Programmvereinbarung einzugehenden finanziellen Verpflichtungen die Beträge
-von Artikel 7ter der Kantonsverfassung oder macht der Abschluss einer Vereinbarung Verfassungs-, Gesetzes- oder Verordnungsänderungen notwendig, ist diese
-dem Grossen Rat bzw. der Landsgemeinde vorzulegen. Der Grosse Rat ist in diesen
-Fällen in die Verhandlungen miteinzubeziehen.57
-10 In die Standeskommission und die Gerichte können nicht zugleich Einsitz nehmen:
+<sup>6</sup> Sie erlässt die nötigen Bestimmungen über das Niederlassungs- und Aufenthaltswesen.
 
-–
+<sup>7</sup> Sie überwacht insbesondere das Kirchenwesen sowie die Verwaltung der genossenschaftlichen Nutzungsgüter.[^56]
 
-zwei Personen, die miteinander verheiratet, in eingetragener Partnerschaft
-leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der
-Ehe bzw. der eingetragenen Partnerschaft hebt den Ausschliessungsgrund
-nicht auf;
+<sup>8</sup> Sie sorgt für beförderliche Erledigung der nach Massgabe der Gesetzgebung an sie gerichteten Beschwerden bezüglich die Rechtspflege und die Tätigkeit der Ortsbehörden.[^57]
 
-–
+<sup>9</sup> Sie schliesst Programmvereinbarungen mit dem Bund ab. Übersteigen die mit einer Programmvereinbarung einzugehenden finanziellen Verpflichtungen die Beträge von Artikel 7<sup>ter</sup> der Kantonsverfassung oder macht der Abschluss einer Vereinbarung Verfassungs-, Gesetzes- oder Verordnungsänderungen notwendig, ist diese dem Grossen Rat bzw. der Landsgemeinde vorzulegen. Der Grosse Rat ist in diesen Fällen in die Verhandlungen miteinzubeziehen.[^58]
 
-verwandt in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
+<sup>10</sup>
 
-–
+In die Standeskommission und die Gerichte können nicht zugleich Einsitz nehmen:
 
-verschwägert in gerader Linie.58
+- – zwei Personen, die miteinander verheiratet, in eingetragener Partnerschaft leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der Ehe bzw. der eingetragenen Partnerschaft hebt den Ausschliessungsgrund nicht auf;
+- – verwandt in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
+- – verschwägert in gerader Linie.[^59]
 
-11 In wichtigeren Fällen können die regierenden oder sämtliche Hauptleute der
-Bezirke beigezogen werden.59
+<sup>11</sup> In wichtigeren Fällen können die regierenden oder sämtliche Hauptleute der Bezirke beigezogen werden.[^60]
 
-Art. 31
-1 Sie versammelt sich, so oft es der regierende Landammann oder drei Mitglieder
+###### Art. 31
 
-der Behörde als nötig erachten.
-2 Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforder-
+<sup>1</sup> Sie versammelt sich, so oft es der regierende Landammann oder drei Mitglieder der Behörde als nötig erachten.
 
-lich.60
+<sup>2</sup> Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforderlich.[^61]
 
-c. Der Landammann
-Art. 32
-1 Der regierende Landammann führt das Präsidium der Landsgemeinde und der
+### c. Der Landammann
 
-Standeskommission.61
-56
-57
-58
-59
-60
-61
+###### Art. 32
 
-12
+<sup>1</sup> Der regierende Landammann führt das Präsidium der Landsgemeinde und der Standeskommission.[^62]
 
-Ursprünglich Abs. 9. Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft
-seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
-Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-Angenommen an der Landsgemeinde vom 30. April 2006, in Kraft seit 1. Jan. 2007.
-Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 4 629).
-Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949.
-Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
-Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+<sup>2</sup> Er unterzeichnet die von diesen Behörden ausgehenden Akten und bewahrt das Standessiegel auf.
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>3</sup> Die Ratskanzlei ist seinen Anordnungen unmittelbar untergeben; er wacht über die Ausführung der von der Standeskommission gefassten Beschlüsse.[^63]
 
-131.224.2
+<sup>4</sup> In Verhinderungsfällen wird er durch den stillstehenden Landammann vertreten.
 
-2 Er unterzeichnet die von diesen Behörden ausgehenden Akten und bewahrt das
-
-Standessiegel auf.
-3 Die Ratskanzlei ist seinen Anordnungen unmittelbar untergeben; er wacht über die
-
-Ausführung der von der Standeskommission gefassten Beschlüsse.62
-4 In Verhinderungsfällen wird er durch den stillstehenden Landammann vertreten.
+## 2. Bezirksbehörden
 
-2. Bezirksbehörden
-a. Bezirksgemeinde63
-Art. 3364
-1 Die Bezirksgemeinde besteht aus allen im Bezirk wohnhaften, nach Artikel 16
-stimmberechtigten Kantons- und Schweizerbürgern.65
-2 Sie findet alljährlich eine Woche nach der ordentlichen Landsgemeinde statt.66
-3 Sie wählt den regierenden und den stillstehenden Hauptmann, die übrigen Mitglie-
+### a. Bezirksgemeinde[^64]
 
-der des Bezirksrates sowie ein Mitglied des Bezirksgerichts.67
-4 Sie nimmt in den Jahren der Gesamterneuerungswahlen des Nationalrates die Wahl
+###### Art. 33[^65]
 
-der dem Bezirk zustehenden Mitglieder des Grossen Rates gemäss Artikel 22 vor.
-5 In Bezirken mit Urnenabstimmung finden die vorstehenden Wahlen spätestens am
+<sup>1</sup> Die Bezirksgemeinde besteht aus allen im Bezirk wohnhaften, nach Artikel 16 stimmberechtigten Kantons- und Schweizerbürgern.[^66]
 
-dritten Sonntag im Mai statt.
-6 Ausscheidende Mitglieder des Grossen Rates sind sobald als möglich zu ersetzen.
+<sup>2</sup> Sie findet alljährlich eine Woche nach der ordentlichen Landsgemeinde statt.[^67]
 
-Das neu gewählte Mitglied tritt in die Amtsdauer des ausscheidenden Mitgliedes ein.
-7 Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksge-
+<sup>3</sup> Sie wählt den regierenden und den stillstehenden Hauptmann, die übrigen Mitglieder des Bezirksrates sowie ein Mitglied des Bezirksgerichts.[^68]
 
-richts und der Vermittler sowie deren Stellvertreter eine höchstens vierjährige
-Amtsdauer beschliessen.68
-8 …69
+<sup>4</sup> Sie nimmt in den Jahren der Gesamterneuerungswahlen des Nationalrates die Wahl der dem Bezirk zustehenden Mitglieder des Grossen Rates gemäss Artikel 22 vor.
 
-62
-63
-64
-65
-66
-67
-68
-69
+<sup>5</sup> In Bezirken mit Urnenabstimmung finden die vorstehenden Wahlen spätestens am dritten Sonntag im Mai statt.
 
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-Angenommen an der Landsgemeinde vom 29. April 2007. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663). Aufgehoben an der Landsgemeinde vom 29. April 2012, mit Wirkung seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
-
-13
+<sup>6</sup> Ausscheidende Mitglieder des Grossen Rates sind sobald als möglich zu ersetzen. Das neu gewählte Mitglied tritt in die Amtsdauer des ausscheidenden Mitgliedes ein.
 
-131.224.2
+<sup>7</sup> Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksgerichts und der Vermittler sowie deren Stellvertreter eine höchstens vierjährige Amtsdauer beschliessen.[^69]
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+<sup>8</sup> …[^70]
 
-Art. 34
-Sie fasst alle wichtigeren Beschlussesnahmen, die nach Massgabe dieser Verfassung
-im Interesse des Gemeindewesens liegen.
-Art. 35
-Bei etwaigen in verschiedenen Wahlkreisen vorgekommenen Wahlen von Verwandten, die nach Artikel 30 von gleichzeitiger Wahlfähigkeit ausgeschlossen sind, hat
-der im Range folgende Kreis eine Neuwahl zu treffen.
+###### Art. 34
 
-b. Hauptleute und Räte
-Art. 3670
-1 Der Bezirksrat muss mindestens fünf Mitglieder zählen.
-2 Die Bezirksgemeinde kann die weiteren Zuständigkeiten im Rahmen eines Regle-
+Sie fasst alle wichtigeren Beschlussesnahmen, die nach Massgabe dieser Verfassung im Interesse des Gemeindewesens liegen.
 
-ments festlegen.71
-Art. 3772
-Hauptleute und Räte sorgen für die Ausführung der hoheitlichen Verfügungen, die
-Vollstreckung der durch die Bezirksgemeinde ergangenen Beschlüsse sowie die
-Vorberatung der von der Behörde selbst oder von einzelnen an die Bezirksgemeinde
-zu bringenden Vorlagen.
+###### Art. 35
 
-VI. Abschnitt:73 Richterliche Behörden
-Art. 38
-In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksversammlung wählt für
-eine Amtsdauer von zwei Jahren einen Vermittler und einen Stellvertreter. Nicht
-wählbar sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Parteivertreter. Das Nähere über Organisation, Geschäftsführung und Funktion des Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt.
+Bei etwaigen in verschiedenen Wahlkreisen vorgekommenen Wahlen von Verwandten, die nach Artikel 30 von gleichzeitiger Wahlfähigkeit ausgeschlossen sind, hat der im Range folgende Kreis eine Neuwahl zu treffen.
 
-70
-71
-72
-73
+### b. Hauptleute und Räte
 
-14
+###### Art. 36[^71]
 
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949.
-Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+<sup>1</sup> Der Bezirksrat muss mindestens fünf Mitglieder zählen.
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>2</sup> Die Bezirksgemeinde kann die weiteren Zuständigkeiten im Rahmen eines Reglements festlegen.[^72]
 
-131.224.2
-
-Art. 3974
-1 Das Bezirksgericht ist das Gericht erster Instanz in den seiner Beurteilung unter-
-
-stellten Straf- und Zivilsachen nach Massgabe der Gesetzgebung.
-2 Die Bildung von besonderen Abteilungen zur Erledigung der Geschäfte wird durch
-
-die Gesetzgebung geordnet.
-Art. 4075
-1 Das Kantonsgericht ist als Zivil- und Strafgericht Berufungsinstanz gegen Erkennt-
-
-nisse der Bezirksgerichte.
-2 Das Kantonsgericht ist als Verwaltungsgericht Beschwerdeinstanz gegen Verfü-
-
-gungen von Verwaltungsbehörden des Kantons auf dem Gebiete des Staats-, Verwaltungs- und Sozialversicherungsrechts.
-3 Die Organisation des Kantonsgerichts wird durch das Gesetz bestimmt.
-
-Art. 41 und 4276
-Art. 43
-1 Die Verhandlungen der Gerichte und die Urteilseröffnung sind öffentlich, soweit
-
-die Gesetzgebung nichts anderes bestimmt.77
-2 Die Beschlussfähigkeit der Gerichte wird durch die Gesetzgebung geregelt.
-3 Die Protokollführung und der Kanzleidienst bei den Gerichten werden durch die
-
-Gesetzgebung geregelt.
-Art. 44
-1 Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer ordentlichen
-
-Gerichtsbehörde im Kanton angehören.
-2 Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte
-
-können den Gerichten nicht angehören.78
-
-74
-75
-76
-77
-78
-
-Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
-Angenommen an der Landsgemeinde vom 26. April 1998, in Kraft seit 26. April 1998.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
-Aufgehoben an der Landsgemeinde vom 26. April 1998, mit Wirkung seit 26. April 1998.
-Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
-Angenommen an der Landsgemeinde vom 27. April 1986, in Kraft seit 27. April 1986.
-Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 II 964 Art. 1 Ziff. 3, I 1).
-Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995.
-Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
-
-15
-
-131.224.2
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
-
-Art. 45
-1 Die gesamte Organisation der bürgerlichen, der Straf- und Verwaltungsrechtspfle-
-
-ge und das Verfahren wird im Übrigen im Rahmen der Verfassung durch die Gesetzgebung geregelt. Diese kann auch ergänzende Bestimmungen aufstellen, soweit
-diese mit der Verfassung nicht in Widerspruch stehen.
-2 Die Beurteilung von Zivil- und Strafrechtsfällen (Übertretungen) kann durch die
-
-Gesetzgebung auch nicht richterlichen Behörden oder Amtsstellen übertragen werden.
-
-VII. Abschnitt: Ortsbehörden, Kirchen- und Schulwesen
-Art. 46
-1 Die Kirch- und Schulgemeinden bestehen aus den nach Artikel 16 Stimmfähigen.79
-2 Sie versammeln sich ordentlicherweise einmal im Jahr; ausserordentlicherweise
+###### Art. 37[^73]
 
-auf Einberufung ihrer Kirchen- und Schulräte hin.80
-3 Sie wählen die Kirchen- und Schulräte.81
-4 Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.82
-5 Die Kirchgemeinden nehmen einen Jahresbericht über die Rechnungsführung ihrer
+Hauptleute und Räte sorgen für die Ausführung der hoheitlichen Verfügungen, die Vollstreckung der durch die Bezirksgemeinde ergangenen Beschlüsse sowie die Vorberatung der von der Behörde selbst oder von einzelnen an die Bezirksgemeinde zu bringenden Vorlagen.
 
-Verwaltungen entgegen. Sie bestimmen ohne Angriff der Fonds über die Deckung
-der Ausgaben, welche aus den Einnahmen nicht bestritten werden können, ebenso
-über die Vornahme von wichtigeren Bauten.83
-6 Durch Konkordat mit einem anderen Kanton kann bestimmt werden, dass die
-
-Einwohner der beiden Kantone, welche sich zur römisch-katholischen bzw. zur
-evangelisch-reformierten Konfession bekennen, von Kirchgemeinden im anderen
-Kanton als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen anerkannt werden.84
-
-79
-80
-81
-82
-83
-84
+# VI. Abschnitt:[^74] Richterliche Behörden
 
-16
+###### Art. 38
 
-Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979.
-Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
-Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979.
-Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
-Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
-Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003.
-Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Ursprünglich Abs. 2.
-Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2008, in Kraft
-seit 27. April 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1
-Ziff. 2 1191).
+In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksversammlung wählt für eine Amtsdauer von zwei Jahren einen Vermittler und einen Stellvertreter. Nicht wählbar sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Parteivertreter. Das Nähere über Organisation, Geschäftsführung und Funktion des Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt.
 
-Kanton Appenzell I.Rh. Verfassung
+###### Art. 39[^75]
 
-131.224.2
+<sup>1</sup> Das Bezirksgericht ist das Gericht erster Instanz in den seiner Beurteilung unterstellten Straf- und Zivilsachen nach Massgabe der Gesetzgebung.
 
-Art. 47
-Den Kirchen- und Schulräten steht die Leitung der ihnen anheim gestellten Verwaltungen zu, besonders die gedeihliche Förderung der in diesen liegenden Zwecke.85
+<sup>2</sup> Die Bildung von besonderen Abteilungen zur Erledigung der Geschäfte wird durch die Gesetzgebung geordnet.
 
-VIII. Abschnitt: Abänderung der Verfassung
-Art. 4886
-1 Die Verfassung kann jederzeit ganz oder teilweise abgeändert werden.
-2 Der Grosse Rat kann von sich aus der Landsgemeinde Entwürfe für Teilrevisionen
+###### Art. 40[^76]
 
-vorlegen. Bei solchen ist über die einzelnen Sachgebiete, die nicht miteinander
-zusammenhängen, getrennt abzustimmen.
-3 Für Initiativen auf Teilrevision gelten die Bestimmungen von Artikel 7bis sinngemäss.
-4 Wird eine Totalrevision vom Grossen Rat oder auf dem Initiativwege beantragt, so
-hat die Landsgemeinde zunächst zu entscheiden, ob eine solche vorzunehmen sei
-oder nicht. Beschliesst die Landsgemeinde die Totalrevision, so arbeitet der Grosse
-Rat eine neue Verfassung aus und unterbreitet sie spätestens der dritten auf die Vorabstimmung folgenden ordentlichen Landsgemeinde. Diese Frist kam an der zweiten
-auf die Vorabstimmung folgenden ordentlichen Landsgemeinde angemessen verlängert werden.
-5 Total- und Teilrevisionen der Verfassung sind vom Grossen Rat in zwei Lesungen
-zu behandeln.
+<sup>1</sup> Das Kantonsgericht ist als Zivil- und Strafgericht Berufungsinstanz gegen Erkenntnisse der Bezirksgerichte.
 
-Übergangsbestimmungen
-Art. 1
-1 Vorliegende Verfassung tritt an der ordentlichen Landsgemeinde 1873, sonntags,
+<sup>2</sup> Das Kantonsgericht ist als Verwaltungsgericht Beschwerdeinstanz gegen Verfügungen von Verwaltungsbehörden des Kantons auf dem Gebiete des Staats-, Verwaltungs- und Sozialversicherungsrechts.
 
-den 27. April, in Kraft.
-2 Alle kantonalen Gesetze, Verordnungen und weiteren Erlasse mit rechtssetzendem
+<sup>3</sup> Die Organisation des Kantonsgerichts wird durch das Gesetz bestimmt.
 
-allgemeinverbindlichem Inhalt sind in die Gesetzessammlungen aufzunehmen. Sie
-gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.87
-85
+###### Art. 41 und 42[^77]
 
-86
-87
+###### Art. 43
 
-Ursprünglich Abs. 1. Der Inhalt des ursprünglichen Abs. 2 wurde aufgehoben an der
-Landsgemeinde vom 25. April 2004, mit Wirkung seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
-Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft
-seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1
-Ziff. 2; 1993 IV 465). Der ursprüngliche Abs. 2 wurde aufgehoben an der Landsgemeinde
-vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom
-14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+<sup>1</sup> Die Verhandlungen der Gerichte und die Urteilseröffnung sind öffentlich, soweit die Gesetzgebung nichts anderes bestimmt.[^78]
 
-17
+<sup>2</sup> Die Beschlussfähigkeit der Gerichte wird durch die Gesetzgebung geregelt.
 
-131.224.2
+<sup>3</sup> Die Protokollführung und der Kanzleidienst bei den Gerichten werden durch die Gesetzgebung geregelt.
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+###### Art. 44
 
-…88
-Art. 289
-Art. 390
+<sup>1</sup> Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer ordentlichen Gerichtsbehörde im Kanton angehören.
 
-88
+<sup>2</sup> Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte können den Gerichten nicht angehören.[^79]
 
-89
+###### Art. 45
 
-90
+<sup>1</sup> Die gesamte Organisation der bürgerlichen, der Straf- und Verwaltungsrechtspflege und das Verfahren wird im Übrigen im Rahmen der Verfassung durch die Gesetzgebung geregelt. Diese kann auch ergänzende Bestimmungen aufstellen, soweit diese mit der Verfassung nicht in Widerspruch stehen.
 
-18
+<sup>2</sup> Die Beurteilung von Zivil- und Strafrechtsfällen (Übertretungen) kann durch die Gesetzgebung auch nicht richterlichen Behörden oder Amtsstellen übertragen werden.
 
-Der ursprüngliche Abs. 4 wurde aufgehoben an der Landsgemeinde vom 27. April 2003,
-mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005
-(BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
-Angenommen an der Landsgemeinde vom 1. Mai 2011. Gewährleistungsbeschluss vom
-11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513). Nach Vollzug aufgehoben
-durch Beschluss der Standeskommission vom 12. Mai 2015.
-Angenommen an der Landsgemeinde vom 29. April 2012. Gewährleistungsbeschluss
-vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195). Nach Vollzug aufgehoben durch
-Beschluss der Standeskommission vom 18. Aug. 2014.
+# VII. Abschnitt: Ortsbehörden, Kirchen- und Schulwesen
 
-131.224.2
+###### Art. 46
 
-Kanton Appenzell I.Rh. Verfassung
+<sup>1</sup> Die Kirch- und Schulgemeinden bestehen aus den nach Artikel 16 Stimmfähigen.[^80]
 
-Sachregister
+<sup>2</sup> Sie versammeln sich ordentlicherweise einmal im Jahr; ausserordentlicherweise auf Einberufung ihrer Kirchen- und Schulräte hin.[^81]
+
+<sup>3</sup> Sie wählen die Kirchen- und Schulräte.[^82]
+
+<sup>4</sup> Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.[^83]
+
+<sup>5</sup> Die Kirchgemeinden nehmen einen Jahresbericht über die Rechnungsführung ihrer Verwaltungen entgegen. Sie bestimmen ohne Angriff der Fonds über die Deckung der Ausgaben, welche aus den Einnahmen nicht bestritten werden können, ebenso über die Vornahme von wichtigeren Bauten.[^84]
+
+<sup>6</sup> Durch Konkordat mit einem anderen Kanton kann bestimmt werden, dass die Einwohner der beiden Kantone, welche sich zur römisch-katholischen bzw. zur evangelisch-reformierten Konfession bekennen, von Kirchgemeinden im anderen Kanton als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen anerkannt werden.[^85]
+
+###### Art. 47
+
+Den Kirchen- und Schulräten steht die Leitung der ihnen anheim gestellten Verwaltungen zu, besonders die gedeihliche Förderung der in diesen liegenden Zwecke.[^86]
+
+# VIII. Abschnitt: Abänderung der Verfassung
+
+###### Art. 48[^87]
+
+<sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise abgeändert werden.
+
+<sup>2</sup> Der Grosse Rat kann von sich aus der Landsgemeinde Entwürfe für Teilrevisionen vorlegen. Bei solchen ist über die einzelnen Sachgebiete, die nicht miteinander zusammenhängen, getrennt abzustimmen.
+
+<sup>3</sup> Für Initiativen auf Teilrevision gelten die Bestimmungen von Artikel 7<sup>bis</sup> sinngemäss.
+
+<sup>4</sup> Wird eine Totalrevision vom Grossen Rat oder auf dem Initiativwege beantragt, so hat die Landsgemeinde zunächst zu entscheiden, ob eine solche vorzunehmen sei oder nicht. Beschliesst die Landsgemeinde die Totalrevision, so arbeitet der Grosse Rat eine neue Verfassung aus und unterbreitet sie spätestens der dritten auf die Vorabstimmung folgenden ordentlichen Landsgemeinde. Diese Frist kam an der zweiten auf die Vorabstimmung folgenden ordentlichen Landsgemeinde angemessen verlängert werden.
+
+<sup>5</sup> Total- und Teilrevisionen der Verfassung sind vom Grossen Rat in zwei Lesungen zu behandeln.
+
+# Übergangsbestimmungen
+
+###### Art. 1
+
+<sup>1</sup> Vorliegende Verfassung tritt an der ordentlichen Landsgemeinde 1873, sonntags, den 27. April, in Kraft.
+
+<sup>2</sup> Alle kantonalen Gesetze, Verordnungen und weiteren Erlasse mit rechtssetzendem allgemeinverbindlichem Inhalt sind in die Gesetzessammlungen aufzunehmen. Sie gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.[^88]
+
+…[^89]
+
+###### Art. 2[^90]
+
+###### Art. 3[^91]
+
+# Sachregister
+
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
-Abstimmung s. Volksabstimmung
+**Abstimmung** s. Volksabstimmung
+
 Alter
-– als Voraussetzung zur Stimmberechtigung 16
-– obere Altersgrenze für Amtszwang 18
+
+- – als Voraussetzung zur Stimmberechtigung 16
+- – obere Altersgrenze für Amtszwang 18
+
 Amt
-– Amtsdauer
-– Standeskommission 202, 30
-– Grosser Rat 241, 29bis
-– Bezirksbehörden 33
-– Verwandtschaft zwischen Mitgliedern der
-Standeskommission, der Gerichte 30, 35
-– Amtsrechnungen 111
-– Amtszwang 18
-– Unvereinbarkeiten 38, 44
-Aufsicht (Oberaufsicht, Überwachung)
-– des Grossen Rates
-– Behörden 29
-– der Standeskommission
-– Kirchenwesen 30
-– Genossenschaftliche Nutzungsgüter
-30
-– des Landammanns, Ausführung der Beschlüsse 32
-– des Staates
-– Behörden 10
+
+- – Amtsdauer
+  - – Standeskommission 20<sup>2</sup>, 30
+  - – Grosser Rat 24<sup>1</sup>, 29<sup>bis</sup>
+  - – Bezirksbehörden 33
+- – Verwandtschaft zwischen Mitgliedern der Standeskommission, der Gerichte 30, 35
+- – Amtsrechnungen 11<sup>1</sup>
+- – Amtszwang 18
+- – Unvereinbarkeiten 38, 44
+
+**Aufsicht** (Oberaufsicht, Überwachung)
+
+- – des Grossen Rates
+  - – Behörden 29
+- – der Standeskommission
+  - – Kirchenwesen 30
+  - – Genossenschaftliche Nutzungsgüter 30
+- – des Landammanns, Ausführung der Beschlüsse 32
+- – des Staates
+  - – Behörden 10
+
 Ausgaben
-– Finanzreferendum, fakultatives 7ter
-– Kompetenz des Grossen Rates 29
+
+- – Finanzreferendum, fakultatives 7<sup>ter</sup>
+- – Kompetenz des Grossen Rates 29
+
 Beamte
-– Wahl 20
-Begnadigung Kompetenz des Grossen Rates
-281
+
+- – Wahl 20
+
+**Begnadigung** Kompetenz des Grossen Rates 28<sup>1</sup>
+
 Behörden
-– Staatsaufsicht 10
-– Verwandtschaft zwischen Mitgliedern
-derselben Behörde 30
-– Unvereinbarkeit 38, 44
-– Staatsbehörden
-– Landsgemeinde (gesetzgebende Behörde) 19–21
-– Grosser Rat 22–29bis
-– Standeskommission 30, 31
-– Landammann 32
-– Bezirksbehörden
-– Bezirksgemeinde 33–35
-– Bezirksgerichte 39
-– Hauptleute und Räte 37
-– Vermittler 38
-– Gerichtsbehörden 38–45
-– Ortsbehörden 46, 47
+
+- – Staatsaufsicht 10
+- – Verwandtschaft zwischen Mitgliedern derselben Behörde 30
+- – Unvereinbarkeit 38, 44
+- – Staatsbehörden
+  - – Landsgemeinde (gesetzgebende Behörde) 19–21
+  - – Grosser Rat 22–29<sup>bis</sup>
+  - – Standeskommission 30, 31
+  - – Landammann 32
+- – Bezirksbehörden
+  - – Bezirksgemeinde 33–35
+  - – Bezirksgerichte 39
+  - – Hauptleute und Räte 37
+  - – Vermittler 38
+- – Gerichtsbehörden 38–45
+- – Ortsbehörden 46, 47
 
 Bericht
-– der Standeskommission
-– Prüfung durch den Grossen Rat 292
-– Entgegennahme durch die Landsgemeinde 21 1
-– der Kirchgemeinden 46
+
+- – der Standeskommission
+  - – Prüfung durch den Grossen Rat 29<sup>2</sup>
+  - – Entgegennahme durch die Landsgemeinde 21 <sup>1</sup>
+- – der Kirchgemeinden 46
+
 Beschlüsse
-– des Grossen Rates s. Gesetze
-– der Standeskommission, Vollziehung 32
-– Beschlussfähigkeit
-– der Standeskommission 31
-– der Gerichte 43
+
+- – des Grossen Rates s. Gesetze
+- – der Standeskommission, Vollziehung 32
+- – Beschlussfähigkeit
+  - – der Standeskommission 31
+  - – der Gerichte 43
+
 Bezirke
-– Einteilung des Kantons 15
-– Bezirksbehörden s. Behörden
-– Bezirksgemeinde
-– Datum der 332
-– Begriff 33
-– als Wahlbehörde 33, 35
-– Obliegenheiten 33–35
-– Bezirksgericht 39
-– Präsident 29bis
-– Wahl 333
-– Bezirksrat 36
-Budget s. Voranschlag
+
+- – Einteilung des Kantons 15
+- – Bezirksbehörden s. Behörden
+- – Bezirksgemeinde
+  - – Datum der 33<sup>2</sup>
+  - – Begriff 33
+  - – als Wahlbehörde 33, 35
+  - – Obliegenheiten 33–35
+- – Bezirksgericht 39
+  - – Präsident 29<sup>bis</sup>
+  - – Wahl 33<sup>3</sup>
+- – Bezirksrat 36
+
+**Budget** s. Voranschlag
+
 Bund
-– Bundesglied der schweizerischen
-Eidgenossenschaft 1
+
+- – Bundesglied der schweizerischen<br> Eidgenossenschaft 1
+
 Bürger
-– Gleichheit vor dem Gesetz 2
-– Stimmberechtigung 16
-– Bürgerpflicht 17
-– Wählbarkeit. Amtszwang 18
-– Niederlassung
-– Allgemeines 14
-– als Voraussetzung zur Stimmberechtigung 16
-– Kompetenz der Standeskommission
-30
-– Schweizer Bürger
-– Stimmberechtigung 16
-– Erwerb des Kantonsbürgerrechtes
-(Landrecht) 13
-Datum
-– der Landsgemeinde 193
-– der Bezirksgemeinde 332
-Eigentum Garantie 4
-Enteignung 4
+
+- – Gleichheit vor dem Gesetz 2
+- – Stimmberechtigung 16
+- – Bürgerpflicht 17
+- – Wählbarkeit. Amtszwang 18
+- – Niederlassung
+  - – Allgemeines 14
+  - – als Voraussetzung zur Stimmberechtigung 16
+  - – Kompetenz der Standeskommission 30
+- – Schweizer Bürger
+  - – Stimmberechtigung 16
+  - – Erwerb des Kantonsbürgerrechtes (Landrecht) 13
+
+**Datum**
+
+- – der Landsgemeinde 19<sup>3</sup>
+- – der Bezirksgemeinde 33<sup>2</sup>
+
+**Eigentum** Garantie 4
+
+**Enteignung** 4
+
 Entschädigung
-– bei Zwangsabtretungen 4
 
-19
+- – bei Zwangsabtretungen 4
 
-131.224.2
+**Expropriation** 4
 
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+**Finanzreferendum** fakultatives 7<sup>ter</sup>
 
-Expropriation 4
-Finanzreferendum fakultatives 7ter
-Gebührenwesen 291
+**Gebührenwesen** 29<sup>1</sup>
+
 Gemeinden
-– Staatsaufsicht 10
-– Kirchgemeinden
-– Stimmberechtigung 16, 46
-– Allgemeines 46, 47
-– Schulgemeinden
-– Allgemeines 46, 47
-– Stimmberechtigung 46
-– Unterhalt der Volksschule 12
-– Urnenabstimmung 33
+
+- – Staatsaufsicht 10
+- – Kirchgemeinden
+  - – Stimmberechtigung 16, 46
+  - – Allgemeines 46, 47
+- – Schulgemeinden
+  - – Allgemeines 46, 47
+  - – Stimmberechtigung 46
+  - – Unterhalt der Volksschule 12
+- – Urnenabstimmung 33
+
 Gerichte
-– Allgemeines 38–45
-– Gerichtsbehörden s. Behörden
-– Bezirksgericht 39
-– Präsident 29bis
-– Wahl 333
-– Kantonsgericht
-– Allgemeines 40
-– als Berufungsinstanz gegen bezirksgerichtliche Entscheide 40
-– als Verwaltungsgericht 40
-– Wahl 202
-– Wählbarkeit. Amtszwang 18
-– Vermittleramt 38
-– Verwandtschaft zwischen Mitgliedern
-derselben Gerichtsbehörde 30, 35
-– Schiedsgericht 6
+
+- – Allgemeines 38–45
+- – Gerichtsbehörden s. Behörden
+- – Bezirksgericht 39
+  - – Präsident 29<sup>bis</sup>
+  - – Wahl 33<sup>3</sup>
+- – Kantonsgericht
+  - – Allgemeines 40
+  - – als Berufungsinstanz gegen bezirksgerichtliche Entscheide 40
+  - – als Verwaltungsgericht 40
+  - – Wahl 20<sup>2</sup>
+  - – Wählbarkeit. Amtszwang 18
+- – Vermittleramt 38
+- – Verwandtschaft zwischen Mitgliedern derselben Gerichtsbehörde 30, 35
+- – Schiedsgericht 6
+
 Gesetze
-– Gleichheit vor dem Gesetz 2
-– Gesetzesinitiative 7bis, 26
-– Kompetenz des Volkes 1
-– gesetzgebende Behörde 20
-– Vollziehung 30
-– Veröffentlichung 11
-– Gesetzessammlung UeB 12
+
+- – Gleichheit vor dem Gesetz 2
+- – Gesetzesinitiative 7<sup>bis</sup>, 26
+- – Kompetenz des Volkes 1
+- – gesetzgebende Behörde 20
+- – Vollziehung 30
+- – Veröffentlichung 11
+- – Gesetzessammlung UeB 1<sup>2</sup>
+
 Gewaltenteilungsprinzip
-– Trennung von Standeskommission,
-grossem Rat, Bezirksrat und Gerichten
-301, 442
-Gewerbefreiheit 2
-Gleichheit vor dem Gesetze 2
-Grenzbeschriebe 272
+
+- – Trennung von Standeskommission,<br> grossem Rat, Bezirksrat und Gerichten 30<sup>1</sup>, 44<sup>2</sup>
+
+**Gewerbefreiheit** 2
+
+**Gleichheit** vor dem Gesetze 2
+
+Grenzbeschriebe 27<sup>2</sup>
+
 Grosser Rat
-– Allgemeines 22–29bis
-– Kompetenz bei Gesetzesinitiativen, fakultatives Referendum 7bis, 7ter
-– Öffentlichkeit der Sitzungen 242
-– Erteilung des Landrechts 13
-– als Rekursbehörde 18
-– Einberufung der Landsgemeinde 19
-– Präsidium 29bis
-– Wahl 22, 33
 
-20
+- – Allgemeines 22–29<sup>bis</sup>
+- – Kompetenz bei Gesetzesinitiativen, fakultatives Referendum 7<sup>bis</sup>, 7<sup>ter</sup>
+- – Öffentlichkeit der Sitzungen 24<sup>2</sup>
+- – Erteilung des Landrechts 13
+- – als Rekursbehörde 18
+- – Einberufung der Landsgemeinde 19
+- – Präsidium 29<sup>bis</sup>
+- – Wahl 22, 33
+- – Übergangsbestimmungen
 
-– Übergangsbestimmungen
-Handels- und Gewerbefreiheit 2
-Hauptleute und Räte 37
-Hauptort des Kantons 15
-Hausrecht 2
+**Handels**- und Gewerbefreiheit 2
+
+**Hauptleute** und Räte 37
+
+**Hauptort** des Kantons 15
+
+**Hausrecht** 2
+
 Initiative
-– Volksinitiative
-– Verfassungsrevision 48
-– Gesetzesinitiative 7bis
-– des Kantons 273
-– des Grossen Rates
-– Verfassungsrevision und Gesetzesinitiative 26
-– Einberufung der Landsgemeinde 19
-– der Standeskommission
-– Einberufung des Grossen Rates 232,
-241
-– des Landammanns
-– zur Versammlung der Standeskommission 31
-Jahresbericht s. Berichte
+
+- – Volksinitiative
+  - – Verfassungsrevision 48
+  - – Gesetzesinitiative 7<sup>bis</sup>
+- – des Kantons 27<sup>3</sup>
+- – des Grossen Rates
+  - – Verfassungsrevision und Gesetzesinitiative 26
+  - – Einberufung der Landsgemeinde 19
+- – der Standeskommission
+  - – Einberufung des Grossen Rates 23<sup>2</sup>, 24<sup>1</sup>
+- – des Landammanns
+  - – zur Versammlung der Standeskommission 31
+
+**Jahresbericht** s. Berichte
+
 Kanton
-– Einteilung in Bezirke 15
-– kantonale Versicherungskasse 291
-– Kantonshauptort 15
-– Kantonsbürger s. Bürger
-– Kantonsgericht s. Gerichte
-– Referendum und Initiative des Kantons
-273
-– Verwaltungsorganisation 291
+
+- – Einteilung in Bezirke 15
+- – kantonale Versicherungskasse 29<sup>1</sup>
+- – Kantonshauptort 15
+- – Kantonsbürger s. Bürger
+- – Kantonsgericht s. Gerichte
+- – Referendum und Initiative des Kantons 27<sup>3</sup>
+- – Verwaltungsorganisation 29<sup>1</sup>
+
 Kirchen 3
-– Aufsicht der Standeskommission 30
-– Kirchenwesen 46
-– Kirchgemeinden s. Gemeinden
-– Klöster, Staatsschutz 5
-Konfession 466
-Konkordate 272, 466
-Körperschaften 3
+
+- – Aufsicht der Standeskommission 30
+- – Kirchenwesen 46
+- – Kirchgemeinden s. Gemeinden
+- – Klöster, Staatsschutz 5
+
+**Konfession** 46<sup>6</sup>
+
+**Konkordate** 27<sup>2</sup>, 46<sup>6</sup>
+
+**Körperschaften** 3
+
 Korporationen
-– Korporationsvermögen 41,5
-Landammann, regierender und stillstehender
-– Wahl 202
-– Obliegenheiten und Befugnisse 32
-– Einberufung der Standeskommission 31
-Landeshauptmann, Landesfähnrich Wahl
-202
-Landrecht (Kantonsbürgerrecht) 13
+
+- – Korporationsvermögen 4<sup>1</sup>,5
+
+**Landammann,** regierender und stillstehender
+
+- – Wahl 20<sup>2</sup>
+- – Obliegenheiten und Befugnisse 32
+- – Einberufung der Standeskommission 31
+
+**Landeshauptmann**, Landesfähnrich Wahl 20<sup>2</sup>
+
+**Landrecht** (Kantonsbürgerrecht) 13
+
 Landsgemeinde
-– Allgemeines 19–21
-– Anträge an die Landsgemeinde 7
-– Ausübung der Staatsgewalt 1
-– Datum der 193
 
-Kanton Appenzell I.Rh. Verfassung
+- – Allgemeines 19–21
+- – Anträge an die Landsgemeinde 7
+- – Ausübung der Staatsgewalt 1
+- – Datum der 19<sup>3</sup>
+- – Geschäftsordnung 26
+- – Kompetenz
+  - – bei Initiativen 7<sup>bis</sup>, 7<sup>ter</sup>
+  - – im Steuerwesen 9
+  - – zur Verfassungsrevision 48
+- – Präsidium 32
+- – Stimmfähigkeit 16
+- – Teilnahmepflicht 17
 
-– Geschäftsordnung 26
-– Kompetenz
-– bei Initiativen 7bis, 7ter
-– im Steuerwesen 9
-– zur Verfassungsrevision 48
-– Präsidium 32
-– Stimmfähigkeit 16
-– Teilnahmepflicht 17
-Lotteriemonopol 23
-Meinungsäusserung freie 2
+Lotteriemonopol 2<sup>3</sup>
+
+**Meinungsäusserung** freie 2
+
 Militär
-– Wehrpflicht, allgemeine 8
+
+- – Wehrpflicht, allgemeine 8
+
 Niederlassung
-– Allgemeines 14
-– als Voraussetzung zur Stimmberechtigung 16
-– Kompetenz der Standeskommission 30
+
+- – Allgemeines 14
+- – als Voraussetzung zur Stimmberechtigung 16
+- – Kompetenz der Standeskommission 30
+
 Nutzungsgenossenschaften
-– Allgemeines 10
-– Überwachung durch die Standeskommission 30
+
+- – Allgemeines 10
+- – Überwachung durch die Standeskommission 30
+
 Öffentlichkeit
-– der Grossratssitzungen 242
-– der Gerichtsverhandlungen 43
-– der Verwaltung des Staatshaushaltes 11
-Partnerschaft, eingetragene 309
-persönliche Freiheit 2
-Petitionsrecht 7
-Pflichten
-– Amtszwang 18
-– Teilnahme an der der Landsgemeinde 17
-politische Rechte s. Rechte
-Pressefreiheit 2
-Programmvereinbarungen, Abschluss 309
-Proportionalwahl des Grossen Rates 22, 33
+
+- – der Grossratssitzungen 24<sup>2</sup>
+- – der Gerichtsverhandlungen 43
+- – der Verwaltung des Staatshaushaltes 11
+
+**Partnerschaft**, eingetragene 30<sup>9</sup>
+
+**persönliche** Freiheit 2
+
+**Petitionsrecht** 7
+
+**Pflichten**
+
+- – Amtszwang 18
+- – Teilnahme an der der Landsgemeinde 17
+
+**politische** Rechte s. Rechte
+
+**Pressefreiheit** 2
+
+**Programmvereinbarungen**, Abschluss 30<sup>9</sup>
+
+**Proportionalwahl** des Grossen Rates 22, 33
+
 Ratskanzlei
-– Aufsicht durch den Landammann 323
+
+- – Aufsicht durch den Landammann 32<sup>3</sup>
+
 Rechte
-– politische
-– Stimmrecht 16
-– Vorschlagsrecht s. Initiative
-– Wahlen an der Landsgemeinde 20,
-20bis
-– Wahl des Grossen Rates 22, 33
-– verfassungsmässige
-– Rechtsgleichheit 2
-– persönliche Freiheit 2
-– Meinungsäusserung, freie 2
-– Vereins- und Versammlungsrecht 2
-– Hausrecht 2
-– Handels- und Gewerbefreiheit 2
-– Eigentum, Garantie 4
-– Petitionsrecht 7
 
-131.224.2
-– Recht auf verfassungsmässigen Richter 6
-Rechtspflege s. auch Gerichte
-– Allgemeines 38–45
-– Schiedsgerichte 6
-– Beschwerden, Kompetenz der Standeskommission 30
+- – politische
+  - – Stimmrecht 16
+  - – Vorschlagsrecht s. Initiative
+  - – Wahlen an der Landsgemeinde 20, 20<sup>bis</sup>
+  - – Wahl des Grossen Rates 22, 33
+- – verfassungsmässige
+  - – Rechtsgleichheit 2
+  - – persönliche Freiheit 2
+  - – Meinungsäusserung, freie 2
+  - – Vereins- und Versammlungsrecht 2
+  - – Hausrecht 2
+  - – Handels- und Gewerbefreiheit 2
+  - – Eigentum, Garantie 4
+  - – Petitionsrecht 7
+  - – Recht auf verfassungsmässigen Richter 6
+
+**Rechtspflege** s. auch Gerichte
+
+- – Allgemeines 38–45
+- – Schiedsgerichte 6
+- – Beschwerden, Kompetenz der Standeskommission 30
+
 Referendum
-– des Kantons 273
-– Referendum = Volksabstimmung in der
-Landsgemeinde
-– obligatorisches 1, 7bis, 7ter
-– fakultatives 7ter
-– Referendumsbegehren
-– Anträge an die Landsgemeinde 7
-– Finanzreferendum 7ter
+
+- – des Kantons 27<sup>3</sup>
+- – Referendum = Volksabstimmung in der Landsgemeinde
+  - – obligatorisches 1, 7<sup>bis</sup>, 7<sup>ter</sup>
+  - – fakultatives 7<sup>ter</sup>
+- – Referendumsbegehren
+  - – Anträge an die Landsgemeinde 7
+- – Finanzreferendum 7<sup>ter</sup>
+
 Revision
-– der Kantonsverfassung (Partialrevision,
-Totalrevision) 48
-– der Gesetze, Anträge an die Landsgemeinde 7bis
+
+- – der Kantonsverfassung (Partialrevision, Totalrevision) 48
+- – der Gesetze, Anträge an die Landsgemeinde 7<sup>bis</sup>
+
 Richter
-– Allgemeines s. Gerichte
-– verfassungsmässiger Richter 6
-Schiedsgerichte 6
-Schulwesen (Unterrichtswesen)
-– Allgemeines 12.
-– Schulgemeinden s. Gemeinden
-Schweizer Bürger s. Bürger
+
+- – Allgemeines s. Gerichte
+- – verfassungsmässiger Richter 6
+
+**Schiedsgerichte** 6
+
+**Schulwesen** (Unterrichtswesen)
+
+- – Allgemeines 12.
+- – Schulgemeinden s. Gemeinden
+
+**Schweizer** Bürger s. Bürger
+
 Staat
-– Staatsgewalt, Ausübung 1
-– Staatsrechnung
-– Entgegennahme durch den Grossen
-Rat 295
-– Veröffentlichung 11
-– Staatsschutz
-– Korporationsvermögen 41
-– Staatsaufsicht s. Aufsicht
-– Staatshaushalt 11
-– Staatsausgaben s. Ausgaben
-Ständerat Wahl 20bis
+
+- – Staatsgewalt, Ausübung 1
+- – Staatsrechnung
+  - – Entgegennahme durch den Grossen Rat 29<sup>5</sup>
+  - – Veröffentlichung 11
+- – Staatsschutz
+  - – Korporationsvermögen 4<sup>1</sup>
+- – Staatsaufsicht s. Aufsicht
+- – Staatshaushalt 11
+- – Staatsausgaben s. Ausgaben
+
+**Ständerat** Wahl 20<sup>bis</sup>
+
 Standeskommission
-– Allgemeines 30, 31
-– Amtszwang 18
-– Antragsrecht im Grossen Rat 25
-– Aufstellung des Jahresberichtes 292
-– Einberufung des Grossen Rates 232, 241
-– Präsidium 32
-– Unvereinbarkeiten 38, 44
-– Wahl 202
-Statthalter Wahl 202
+
+- – Allgemeines 30, 31
+- – Amtszwang 18
+- – Antragsrecht im Grossen Rat 25
+- – Aufstellung des Jahresberichtes 29<sup>2</sup>
+- – Einberufung des Grossen Rates 23<sup>2</sup>, 24<sup>1</sup>
+- – Präsidium 32
+- – Unvereinbarkeiten 38, 44
+- – Wahl 20<sup>2</sup>
+
+**Statthalter** Wahl 20<sup>2</sup>
+
 Steuern
-– Kompetenz der Landsgemeinde 9
-– Kompetenz des Grossen Rates 293
 
-21
-
-131.224.2
-
-Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+- – Kompetenz der Landsgemeinde 9
+- – Kompetenz des Grossen Rates 29<sup>3</sup>
 
 Stimmrecht
-– Allgemeines 16
-– Ausschluss von d. Stimmberechtigung 16
-Strafwesen s. Rechtspflege
-Unterrichtswesen s. Schulwesen
-Unvereinbarkeit
-– Standeskommission und Vermittler 38
-– Standeskommission, Grosser Rat, Bezirksrat und richterliche Behörden 301,
-44
-Vereins- und Versammlungsrecht 2
-Verfassung
-– Volksabstimmung 1
-– Verfassungsrevision 7bis, 48
-Verhältniswahl des Grossen Rates 22, 33
-Vermittleramt 38
-Veröffentlichung der Gesetze und Verordnungen 11
-Verordnungen
-– Erlass durch den Grossen Rat 271
-– Veröffentlichung 11
-– Vollziehung 30
-Versammlungsrecht 2
-Verwaltung
-– Verwaltungsbeamte s. Beamte
-– Verwaltungsgericht 402
-– Verwaltungsorganisation 291
-Verwandtschaft
-– zwischen Mitgliedern der Standeskommission, der Gerichtsbehörden 30
-– Neuwahlen 35
 
-22
+- – Allgemeines 16
+- – Ausschluss von d. Stimmberechtigung 16
+
+**Strafwesen** s. Rechtspflege
+
+**Unterrichtswesen** s. Schulwesen
+
+Unvereinbarkeit
+
+- – Standeskommission und Vermittler 38
+- – Standeskommission, Grosser Rat, Bezirksrat und richterliche Behörden 30<sup>1</sup>, 44
+
+**Vereins**- und Versammlungsrecht 2
+
+Verfassung
+
+- – Volksabstimmung 1
+- – Verfassungsrevision 7<sup>bis</sup>, 48
+
+**Verhältniswahl** des Grossen Rates 22, 33
+
+**Vermittleramt**38
+
+**Veröffentlichung** der Gesetze und Verordnungen 11
+
+Verordnungen
+
+- – Erlass durch den Grossen Rat 27<sup>1</sup>
+- – Veröffentlichung 11
+- – Vollziehung 30
+
+Versammlungsrecht 2
+
+Verwaltung
+
+- – Verwaltungsbeamte s. Beamte
+- – Verwaltungsgericht 40<sup>2</sup>
+- – Verwaltungsorganisation 29<sup>1</sup>
+
+Verwandtschaft
+
+- – zwischen Mitgliedern der Standeskommission, der Gerichtsbehörden 30
+- – Neuwahlen 35
 
 Volk
-– Allgemeines 1
-– Gesamtheit, Rechte 1
-– Volksabstimmung
-– in der Landsgemeinde 16, 20
-– in der Bezirksgemeinde 33–35
-– Volksbegehren s. Initiative
-– Volkswahlen s. Wahlen
+
+- – Allgemeines 1
+- – Gesamtheit, Rechte 1
+- – Volksabstimmung
+  - – in der Landsgemeinde 16, 20
+  - – in der Bezirksgemeinde 33–35
+- – Volksbegehren s. Initiative
+- – Volkswahlen s. Wahlen
+
 Vollziehung
-– vollziehende Behörde 30
-– der Gesetze und Beschlüsse 30
-– durch Hauptleute und Räte 373
-Voranschlag (Budget)
-– Festsetzung durch den Grossen Rat 294
-Vorschlagsrecht s. Initiative
+
+- – vollziehende Behörde 30
+- – der Gesetze und Beschlüsse 30
+- – durch Hauptleute und Räte 37<sup>3</sup>
+
+**Voranschlag** (Budget)
+
+- – Festsetzung durch den Grossen Rat 29<sup>4</sup>
+
+**Vorschlagsrecht** s. Initiative
+
 Wählbarkeit
-– Allgemeines, Amtszwang 18
-– Unwählbarkeit von Verwandten 30
+
+- – Allgemeines, Amtszwang 18
+- – Unwählbarkeit von Verwandten 30
+
 Wahlen
-– Volkswahlen
-– an der Landsgemeinde 1, 20, 20bis
-– an der Bezirksgemeinde 33, 35, 38
-– Grosser Rat 22, 33
-– Ständerat 20bis
-– Wahlen durch den Grossen Rat
-– Allgemeines 29bis
-– Wahlen durch die Kirch- und Schulgemeinden 46
-– Übergangsbestimmungen
-Wehrpflicht allgemeine 8
-Zwangsabtretung 4
+
+- – Volkswahlen
+  - – an der Landsgemeinde 1, 20, 20<sup>bis</sup>
+  - – an der Bezirksgemeinde 33, 35, 38
+  - – Grosser Rat 22, 33
+  - – Ständerat 20<sup>bis</sup>
+- – Wahlen durch den Grossen Rat
+  - – Allgemeines 29<sup>bis</sup>
+- – Wahlen durch die Kirch- und Schulgemeinden 46
+- – Übergangsbestimmungen
+
+**Wehrpflicht** allgemeine 8
+
+**Zwangsabtretung** 4
+
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
+[^3]: Angenommen an der Landsgemeinde vom 30. April 2000, in Kraft seit 30. April 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+[^4]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^5]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
+[^6]: Angenommen an der Landsgemeinde vom 24. April 1960, in Kraft seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
+[^7]: Aufgehoben an der Landsgemeinde vom 24. April 1960, mit Wirkung seit 24. April 1960. Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 224 4).
+[^8]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^9]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^10]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+[^11]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+[^12]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+[^13]: Angenommen an der Landsgemeinde vom 29. April 2018, in Kraft seit 1. Mai 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 6, 2018 7741).
+[^14]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+[^15]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
+[^16]: Angenommen an der Landsgemeinde vom 27. April 2014, in Kraft seit 27. April 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 7, 2014 9091).
+[^17]: Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+[^18]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^19]: Aufgehoben an der Landsgemeinde vom 30. April 1995, mit Wirkung seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+[^20]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+[^21]: Aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 4, 2003 8087).
+[^22]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^23]: Angenommen an der Landsgemeinde vom 25. April 2004, in Kraft seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^24]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^25]: Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465).
+[^26]: Angenommen an der Landsgemeinde vom 26. April 1992, in Kraft seit 26. April 1992. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 8 II 180).
+[^27]: Angenommen an der Landsgemeinde vom 30. April 2017, in Kraft seit 30. April 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 3 1207).
+[^28]: Angenommen an der Landsgemeinde vom 26. April 2015, in Kraft seit 26. April 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. b, 2015 7615).
+[^29]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^30]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^31]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^32]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^33]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+[^34]: Aufgehoben an der Landsgemeinde vom 24. April 1994, mit Wirkung seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^35]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^36]: Ursprünglich Ziff. 2. Die ursprüngliche Ziff. 1 wurde aufgehoben an der Landsgemeinde vom 25. April 1993, mit Wirkung seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465).
+[^37]: Ursprünglich Ziff. 3.
+[^38]: Angenommen an der Landsgemeinde vom 1. Mai 2011, in Kraft seit 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
+[^39]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^40]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^41]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^42]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^43]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^44]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^45]: Ursprünglich Abs. 2. Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
+[^46]: SR 101
+[^47]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^48]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^49]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^50]: Angenommen an der Landsgemeinde vom 28. April 2013, in Kraft seit 28. April 2013. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 6 Bst. a, 2015 7615).
+[^51]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^52]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^53]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
+[^54]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^55]: Angenommen an der Landsgemeinde vom 25. April 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513).
+[^56]: Ursprünglich Abs. 8. Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301). Der ursprüngliche Abs. 7 wurde aufgehoben durch Art. 209 Ziff. 1 des Einführungsgesetzes vom 30. April 1911 zum ZGB.
+[^57]: Ursprünglich Abs. 9. Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+[^58]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^59]: Angenommen an der Landsgemeinde vom 30. April 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 4 629).
+[^60]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+[^61]: Angenommen an der Landsgemeinde vom 30. April 1995, in Kraft seit 1. Jan. 1997. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 5, I 1301).
+[^62]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^63]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^64]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^65]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^66]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^67]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
+[^68]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
+[^69]: Angenommen an der Landsgemeinde vom 29. April 2012, in Kraft seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
+[^70]: Angenommen an der Landsgemeinde vom 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663). Aufgehoben an der Landsgemeinde vom 29. April 2012, mit Wirkung seit 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195).
+[^71]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^72]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^73]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^74]: Angenommen an der Landsgemeinde vom 24. April 1949, in Kraft seit 24. April 1949. Gewährleistungsbeschluss vom 29. Sept. 1949 (BBl 1949 II 587 353).
+[^75]: Angenommen an der Landsgemeinde vom 24. April 2005, in Kraft seit 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 3 2813).
+[^76]: Angenommen an der Landsgemeinde vom 26. April 1998, in Kraft seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+[^77]: Aufgehoben an der Landsgemeinde vom 26. April 1998, mit Wirkung seit 26. April 1998. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 5, 2000 5255).
+[^78]: Angenommen an der Landsgemeinde vom 27. April 1986, in Kraft seit 27. April 1986. Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 II 964 Art. 1 Ziff. 3, I 1).
+[^79]: Angenommen an der Landsgemeinde vom 24. April 1994, in Kraft seit 30. April 1995. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 3 I 969).
+[^80]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
+[^81]: Angenommen an der Landsgemeinde vom 29. April 1979, in Kraft seit 29. April 1979. Gewährleistungsbeschluss vom 13. Dez. 1979 (BBl 1979 III 1153 Art. 1 Ziff. 2 854).
+[^82]: Angenommen an der Landsgemeinde vom 29. April 2007, in Kraft seit 29. April 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 6, 2007 7663).
+[^83]: Angenommen an der Landsgemeinde vom 27. April 2003, in Kraft seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^84]: Ursprünglich Abs. 2.
+[^85]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 27. April 2008, in Kraft seit 27. April 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 2 1191).
+[^86]: Ursprünglich Abs. 1. Der Inhalt des ursprünglichen Abs. 2 wurde aufgehoben an der Landsgemeinde vom 25. April 2004, mit Wirkung seit 25. April 2004. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^87]: Angenommen an der Landsgemeinde vom 25. April 1982, in Kraft seit 25. April 1982. Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 3 765).
+[^88]: Ursprünglich Abs. 3. Angenommen an der Landsgemeinde vom 25. April 1993, in Kraft seit 25. April 1993. Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 2; 1993 IV 465). Der ursprüngliche Abs. 2 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^89]: Der ursprüngliche Abs. 4 wurde aufgehoben an der Landsgemeinde vom 27. April 2003, mit Wirkung seit 27. April 2003. Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 3, 2004 5629).
+[^90]: Angenommen an der Landsgemeinde vom 1. Mai 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 2, 2012 8513). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 12. Mai 2015.
+[^91]: Angenommen an der Landsgemeinde vom 29. April 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2 195). Nach Vollzug aufgehoben durch Beschluss der Standeskommission vom 18. Aug. 2014.
