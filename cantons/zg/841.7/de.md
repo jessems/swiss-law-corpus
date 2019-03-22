@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "841.7"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103269/de"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/103272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19929"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Einführungsgesetz zum Bundesgesetz über
 Ergänzungsleistungen zur Alters­, Hinterlassenen­ und
 Invalidenversicherung
 (EG ELG)
-Vom 8. Mai 2008 (Stand 1. Januar 2018)
+Vom 8. Mai 2008 (Stand 23. März 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 2, 10 Abs. 2, 11 Abs. 2 und 14 des Bundesgesetzes vom 6.
@@ -245,9 +245,9 @@ Die Gemeinden tragen die Verwaltungskosten ihrer AHV­Zweigstellen.
 2)
 
 BGS 154.11
-Delegation an die Volkswirtschaftsdirektion für die Genehmigung der die Durchführung der
-Ergänzungsleistungen betreffenden Verwaltungskosten sowie Veranlassung ihrer Vergü­
-tung an die Ausgleichskasse Zug (§ 6 Abs. 1 Ziff. 7 der Delegationsverordnung (DelV) vom
+Delegation an die Gesundheitsdirektion für die Genehmigung der die Durchführung der Er­
+gänzungsleistungen betreffenden Verwaltungskosten sowie Veranlassung ihrer Vergütung
+an die Ausgleichskasse Zug (§ 9 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom
 28. November 2017, BGS 153.3).
 
 5
@@ -317,6 +317,7 @@ Inkrafttreten
 31.08.2017
 31.08.2017
 28.11.2017
+12.03.2019
 
 01.01.2011
 01.01.2011
@@ -327,6 +328,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+23.03.2019
 
 Element
 Erlass
@@ -347,6 +349,7 @@ d)
 § 7 Abs. 3
 Ingress
 § 2 Abs. 4
+§ 15
 § 15
 
 Änderung
@@ -380,6 +383,7 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
 
 GS 31, 95
 GS 31, 95
@@ -390,6 +394,7 @@ GS 31, 95
 GS 2017/064
 GS 2017/064
 GS 2017/075
+GS 2019/020
 
 7
 
@@ -412,6 +417,7 @@ Ingress
 § 7 Abs. 2
 § 7 Abs. 3
 § 15
+§ 15
 
 8
 
@@ -431,6 +437,7 @@ Beschluss
 27.01.2011
 27.01.2011
 28.11.2017
+12.03.2019
 
 Inkrafttreten
 01.01.2008
@@ -448,6 +455,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2018
+23.03.2019
 
 Änderung
 Erstfassung
@@ -464,6 +472,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+Titel geändert
 Titel geändert
 
 GS Fundstelle
@@ -482,3 +491,4 @@ GS 31, 95
 GS 31, 95
 GS 31, 95
 GS 2017/075
+GS 2019/020
