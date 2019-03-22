@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "841.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109553/de"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/109555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20560"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Einführungsgesetz zu den Bundesgesetzen über die Alters­
 und Hinterlassenenversicherung und die
 Invalidenversicherung
-Vom 28. Januar 1993 (Stand 1. Januar 2018)
+Vom 28. Januar 1993 (Stand 23. März 2019)
 
 Der Kantonsrat des Kantons Zug,
 in Ausführung von Art. 197 Ziffern 2 und 4 der Bundesverfassung vom
@@ -104,8 +104,8 @@ c) regelt die Zeichnungsberechtigung des Personals;
 
 2
 
-Delegation an die Volkswirtschaftsdirektion für die Kenntnisnahme der Jahresrechnung der
-Ausgleichskasse und der IV­Stelle (§ 6 Abs. 1 Ziff. 20 Bst. a der Delegationsverordnung
+Delegation an die Gesundheitsdirektion für die Kenntnisnahme der Jahresrechnung der
+Ausgleichskasse und der IV­Stelle (§ 9 Abs. 1 Ziff. 3 Bst. a der Delegationsverordnung
 (DelV) vom 28. November 2017, BGS 153.3).
 BGS 154.21
 
@@ -307,6 +307,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 
+12.03.2019
+
+23.03.2019
+
 Element
 Erlass
 § 12 Abs. 1
@@ -316,6 +320,8 @@ Ingress
 § 10 Abs. 2
 § 11 Abs. 1
 Ingress
+§ 3 Abs. 2,
+a)
 § 3 Abs. 2,
 a)
 
@@ -341,6 +347,10 @@ GS 30, 673
 GS 2017/075
 GS 2017/075
 
+geändert
+
+GS 2019/020
+
 7
 
 841.1
@@ -350,6 +360,7 @@ Element
 Erlass
 Ingress
 Ingress
+§ 3 Abs. 2, a)
 § 3 Abs. 2, a)
 § 10 Abs. 2
 § 11
@@ -364,6 +375,7 @@ Beschluss
 05.07.2007
 28.11.2017
 28.11.2017
+12.03.2019
 30.08.2007
 05.07.2007
 26.08.2010
@@ -375,6 +387,7 @@ Inkrafttreten
 01.01.2008
 01.01.2018
 01.01.2018
+23.03.2019
 01.01.2008
 01.01.2008
 01.01.2011
@@ -383,6 +396,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -397,6 +411,7 @@ GS 24, 237
 GS 29, 335
 GS 2017/075
 GS 2017/075
+GS 2019/020
 GS 29, 380
 GS 29, 335
 GS 30, 673
