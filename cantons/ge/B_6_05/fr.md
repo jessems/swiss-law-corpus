@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/176025/fr"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/176026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -28,13 +28,11 @@ Ville de Genève
 
 Collex-Bossy
 
-Onex
-
 Aire-la-Ville
 
-Collonge-Bellerive
+Collonge-Bellerive Perly-Certoux
 
-Perly-Certoux
+Onex
 
 Anières
 
@@ -68,9 +66,7 @@ Russin
 
 Bernex
 
-Grand-Saconnex
-
-Satigny
+Grand-Saconnex Satigny
 
 Carouge
 
@@ -96,9 +92,7 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries
-
-Lancy
+Chêne-Bougeries Lancy
 
 Vernier
 
@@ -619,7 +613,8 @@ Sous la dénomination de groupement intercommunal (ci-après : groupement), deux
 déterminées relevant de leurs compétences.
 Art. 52 Constitution
 1 Le groupement est régi par les statuts élaborés par les communes intéressées.
-2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux.
+2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. Lorsque le groupement compte 30 communes ou plus, les modifications des statuts doivent
+être approuvées par au moins deux tiers des communes membres.(56)
 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
 Art. 53 Personnalité juridique
 L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
@@ -642,14 +637,15 @@ b) les autres organes prévus par les statuts.
 Art. 57 Financement
 1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être couvertes par des contributions financières correspondantes des communes
 membres.
-2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres.
+2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. Lorsque le groupement compte 30 communes ou plus, le recours à l’emprunt
+doit être approuvé par au moins deux tiers des communes membres. (56)
 3 Le groupement peut percevoir des taxes pour ses prestations.
 4 Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
 Art. 58 Adhésion
 La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
+
 Art. 59 Retrait
 La commune qui entend se retirer du groupement doit faire approuver sa décision par le conseil municipal.
-
 Art. 60 Dissolution
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
 2 La liquidation est faite par les organes du groupement.
@@ -727,9 +723,9 @@ d’électeurs requis dans cette commune pour demander un référendum municipal
 Art. 72(46) Dispositions comptables et sur le contrôle
 Les dispositions comptables et sur le contrôle de la présente loi et de son règlement d'application s’appliquent aux communautés de communes.
 Art. 73(46) Incompatibilités
+
 Les dispositions de l’article 47 sont applicables par analogie aux membres du conseil et du bureau.
 Art. 74(46) Retrait d'une commune
-
 1 La commune qui entend se retirer de la communauté doit faire approuver sa décision par une délibération du conseil municipal, prise à la majorité absolue des membres présents.
 2 Elle doit respecter les modalités prévues sur ce point dans les statuts.
 3 Elle reste responsable de sa part aux engagements pris par la communauté, dans la mesure prévue par les statuts.
@@ -802,10 +798,10 @@ Chapitre II Contrôle des délibérations
 Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
 2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
+
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
-
 b) en violation des lois et règlements en vigueur.
 Art. 90(46) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
@@ -887,8 +883,8 @@ f) pour infraction grave aux lois et règlements.
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
-Art. 100 (49) Délibérations
 
+Art. 100 (49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
@@ -976,7 +972,6 @@ Art. 111 (49) Transmission au département
 2 Un exemplaire des comptes annuels, approuvé par le Conseil d'Etat ou le département, est remis à la commune pour être conservé dans ses archives.
 
 Chapitre III(49) Budget, crédits budgétaires et plan d'investissement
-
 Art. 112 (49) Présentation du budget
 1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget.
 2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits budgétaires et du plan d’investissement.
@@ -1054,7 +1049,6 @@ b) la base légale repose sur le droit de rang supérieur, mais que celui-ci lai
 4 Les fonds formés par des legs ou donations de tiers avec conditions desdits tiers sont rattachés au capital de tiers.
 
 Chapitre VII(49) Disposition sur le contrôle et système de contrôle interne
-
 Art. 125 (49) Définition
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne, adopté par leur organe
 exécutif, adapté à leurs missions et à leur structure, sous réserve des dispositions particulières qui leur sont applicables.
@@ -1182,7 +1176,7 @@ a. : 27
 a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
 03.04.2009 09.06.2009
-a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
+a. rectification selon 7B/3, B 2 05 (ad 86A, erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
 —
 —
 31. a. : 49/2
@@ -1247,3 +1241,5 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 04.09.2018 04.09.2018
 55. n.t. : 30A/3a
 12.10.2018 08.12.2018
+56. n.t. : 52/2, 57/2
+25.01.2019 23.03.2019
