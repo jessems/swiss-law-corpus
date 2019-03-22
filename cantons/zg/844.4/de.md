@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "844.4"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/114268/de"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/114273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21040"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Einführungsgesetz zum Bundesgesetz über die
 Familienzulagen
 (FamZG)
-Vom 30. April 2009 (Stand 1. Januar 2018)
+Vom 30. April 2009 (Stand 23. März 2019)
 
 Der Kantonsrat des Kantons Zug,
 in Ausführung des Bundesgesetzes über die Familienzulagen vom 24. März
@@ -145,8 +145,8 @@ gleichskassen.
 2)
 
 BGS 841.1
-Delegation an die Volkswirtschaftsdirektion für die Kenntnisnahme der Jahresrechnung der
-Familienausgleichskasse (§ 6 Abs. 1 Ziff. 20 Bst. b der Delegationsverordnung (DelV) vom
+Delegation an die Gesundheitsdirektion für die Kenntnisnahme der Jahresrechnung der Fa­
+milienausgleichskasse (§ 9 Abs. 1 Ziff. 3 Bst. b der Delegationsverordnung (DelV) vom
 28. November 2017, BGS 153.3).
 
 3
@@ -392,12 +392,14 @@ Inkrafttreten
 30.08.2012
 28.11.2017
 28.11.2017
+12.03.2019
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2018
 01.01.2018
+23.03.2019
 
 Element
 Erlass
@@ -419,6 +421,7 @@ b)
 § 17 Abs. 2
 Ingress
 § 5 Abs. 2
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
@@ -455,12 +458,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS 31, 637
 GS 31, 637
 GS 31, 637
 GS 2017/075
 GS 2017/075
+GS 2019/020
 
 844.4
 
@@ -470,6 +475,7 @@ Erlass
 Ingress
 § 3 Abs. 1
 § 3 Abs. 2
+§ 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 3
 § 6 Abs. 1
@@ -490,6 +496,7 @@ Beschluss
 30.08.2012
 30.08.2012
 28.11.2017
+12.03.2019
 30.08.2012
 30.08.2012
 30.08.2012
@@ -509,6 +516,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2018
+23.03.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -524,6 +532,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -547,6 +556,7 @@ GS 2017/075
 GS 31, 637
 GS 31, 637
 GS 2017/075
+GS 2019/020
 GS 31, 637
 GS 31, 637
 GS 31, 637
