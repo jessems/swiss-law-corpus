@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.12"
 title: "Kantonsratsbeschluss über das Strassenbauprogramm 2014–2022 (erstreckt bis 2026)"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101577/de"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/101579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19781"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Kantonsratsbeschluss über das Strassenbauprogramm
 2014–2022 (erstreckt bis 2026) *
-Vom 28. August 2014 (Stand 1. Januar 2018)
+Vom 28. August 2014 (Stand 23. März 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1) und auf § 12 des
@@ -81,9 +81,10 @@ der Baudirektion übertragen.2) *
 2
 
 BGS 751.14
-Delegation an die Baudirektion für die Kreditfreigabe bis 1,5 Millionen Franken (inkl. 8 %
-MWST), mit Ausnahme der allgemeinen Projektierungen (§ 7 Abs. 1 Ziff. 11 der Delegati­
-onsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+Delegation an die Baudirektion für die Kreditfreigabe und Zeichnungsberechtigung für Ver­
+träge bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Ausnahme der allgemeinen
+Projektierungen (§ 7 Abs. 1 Ziff. 11 der Delegationsverordnung (DelV) vom 28. November
+2017, BGS 153.3).
 
 751.12
 
@@ -94,6 +95,7 @@ Beschluss
 07.06.2016
 06.07.2017
 28.11.2017
+12.03.2019
 
 Inkrafttreten
 08.11.2014
@@ -101,11 +103,13 @@ Inkrafttreten
 18.06.2016
 01.01.2018
 01.01.2018
+23.03.2019
 
 Element
 Erlass
 Erlasstitel
 § 1 Abs. 2
+§ 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 3
 
@@ -115,6 +119,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 
 GS Fundstelle
 GS 2014/059
@@ -122,6 +127,7 @@ GS 2016/019
 GS 2016/019
 GS 2017/036
 GS 2017/075
+GS 2019/020
 
 3
 
@@ -134,6 +140,7 @@ Erlasstitel
 § 1 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 3
+§ 3 Abs. 3
 
 4
 
@@ -143,6 +150,7 @@ Beschluss
 07.06.2016
 06.07.2017
 28.11.2017
+12.03.2019
 
 Inkrafttreten
 08.11.2014
@@ -150,12 +158,14 @@ Inkrafttreten
 18.06.2016
 01.01.2018
 01.01.2018
+23.03.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
@@ -164,3 +174,4 @@ GS 2016/019
 GS 2016/019
 GS 2017/036
 GS 2017/075
+GS 2019/020
