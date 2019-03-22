@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/113767/de"
+version: "2019-03-23"
+source: "https://www.lexfind.ch/tolv/113771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über die Organisation und die Verwaltung der
 Gemeinden *
 (Gemeindegesetz, GG)
-Vom 4. September 1980 (Stand 1. Januar 2018)
+Vom 4. September 1980 (Stand 23. März 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Abs. 1 Bst. b und § 76 der Kantonsverfassung1), *
@@ -710,7 +710,7 @@ BGS 153.3).
 
 Eine Änderung des Verbandszweckes oder der Zusammensetzung der Ver­
 bandsorgane bedarf der Zustimmung aller Vertragsparteien. Entsprechende
-Beschlüsse bedürfen der Genehmigung des Regierungsrates.
+Beschlüsse bedürfen der Genehmigung des Regierungsrates. 1) *
 § 47
 Mittelbeschaffung und Haushalt
 1
@@ -739,7 +739,7 @@ Reglemente und Entscheide *
 Der Zweckverband erlässt die zur Erfüllung seiner Aufgabe notwendigen
 Reglemente und trifft die entsprechenden Entscheide. *
 2
-Das Verwaltungsrechtspflegegesetz1) ist sinngemäss anwendbar.
+Das Verwaltungsrechtspflegegesetz2) ist sinngemäss anwendbar.
 § 50
 Anschluss weiterer Gemeinden
 1
@@ -749,19 +749,27 @@ Der Regierungsrat kann dem Zweckverband weitere Gemeinden an­
 schliessen, wenn der angestrebte Zweck ohne den Anschluss nicht oder nur
 schwer erreicht werden kann. Der Beschluss des Regierungsrates bedarf der
 Genehmigung des Kantonsrates.
+1)
+
+2)
+
+14
+
+Delegation an diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmäs­
+sig fällt betreffend Änderung des Verbandszweckes oder der Zusammensetzung der Ver­
+bandsorgane, die der Zustimmung aller Vertragsparteien bedarf. Sofern die Direktion er­
+wägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu ver­
+binden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen (§ 3 Abs. 1 Ziff. 2
+der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+BGS 162.1
+
+171.1
 3
+
 Können sich der Zweckverband und die zwangsweise angeschlossene
 Gemeinde über die Teilung der finanziellen Lasten oder die Zusammenset­
 zung und die Wahl der Organe nicht einigen, entscheidet das Verwaltungs­
 gericht unter Berücksichtigung der bisherigen Verbandsordnung.
-
-1)
-
-14
-
-BGS 162.1
-
-171.1
 § 51
 Beschränkung des Austrittes
 1
@@ -804,7 +812,12 @@ Verantwortlichkeit
 Eine Gemeinde, die für eine andere eine Aufgabe übernimmt, handelt in
 eigenem Namen und ist gegenüber den Angehörigen der anderen Gemeinde
 verantwortlich.
+
+15
+
+171.1
 2
+
 Die Aufsicht über gemeinsame Verwaltungsstellen und Einrichtungen
 wird von den beteiligten Gemeinden gemeinsam geführt. Gegenüber den
 Angehörigen einer Gemeinde ist deren Gemeinderat verantwortlich.
@@ -813,9 +826,6 @@ Bei der Benützung von Einrichtungen und der Beanspruchung von Perso­
 nal einer anderen Gemeinde bleibt die auftraggebende Gemeinde verant­
 wortlich.
 
-15
-
-171.1
 2. Die Einwohnergemeinden
 2.1. Allgemeine Bestimmungen
 2.1.1. Bestand sowie Aufenthalt und Niederlassung von Schweizern
@@ -856,6 +866,13 @@ nen (§ 70 Kantonsverfassung)1).
 …*
 3
 …*
+1)
+
+16
+
+BGS 111.1
+
+171.1
 § 57a *
 Meldepflicht
 1
@@ -864,15 +881,7 @@ tigem Wohnsitz, länger als drei Monate aufhalten will, hat sich innert 14
 Tagen nach Ankunft bei der Einwohnerkontrolle anzumelden. Der Umzug
 innerhalb der Gemeinde oder des Gebäudes ist ebenfalls innert 14 Tagen zu
 melden.
-1)
-
-16
-
-BGS 111.1
-
-171.1
 2
-
 Angemeldete Personen haben sich innert 14 Tagen nach Beendigung der
 Niederlassung oder des Aufenthalts abzumelden.
 3
@@ -909,10 +918,6 @@ einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
 c) Logisgebende über die in ihrem Haushalt wohnhaften Personen;
 d) Verwaltung der Stockwerkeigentümerinnen und Stockwerkeigentü­
 mer.
-2
-Die Auskunftspflicht umfasst die gemäss dem Registerharmonisierungsge­
-setz zu erfassenden Daten.
-
 1)
 
 SR 431.02
@@ -920,11 +925,15 @@ SR 431.02
 17
 
 171.1
+2
+
+Die Auskunftspflicht umfasst die gemäss dem Registerharmonisierungsge­
+setz zu erfassenden Daten.
 § 57d *
 Strafbestimmung
 1
 Wer der Melde­ und Auskunftspflicht nicht nachkommt oder trotz Auffor­
-derung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz2)
+derung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz1)
 bestraft. *
 § 57e *
 Einwohnerkontrolle
@@ -963,7 +972,7 @@ hat die interessierte Person selber beizubringen.
 1
 2
 
-2)
+1)
 
 18
 
@@ -3058,6 +3067,7 @@ Beschluss
 28.11.2017
 28.11.2017
 28.11.2017
+12.03.2019
 
 48
 
@@ -3086,6 +3096,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+23.03.2019
 
 Element
 § 101 Abs. 1, 2.
@@ -3112,6 +3123,7 @@ Erlasstitel
 § 39 Abs. 1
 § 39 Abs. 2
 § 45 Abs. 2
+§ 46 Abs. 2
 
 Änderung
 geändert
@@ -3137,6 +3149,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -3164,6 +3177,7 @@ GS 2017/075
 GS 2017/075
 GS 2017/075
 GS 2017/075
+GS 2019/020
 
 171.1
 
@@ -3570,6 +3584,7 @@ GS 2017/075
 
 171.1
 Element
+§ 46 Abs. 2
 § 49
 § 49 Abs. 1
 § 57 Abs. 2
@@ -3608,9 +3623,9 @@ Element
 § 66 Abs. 4
 § 66 Abs. 5
 § 67
-§ 69 Abs. 1, 1.
 
 Beschluss
+12.03.2019
 23.05.2013
 23.05.2013
 30.10.2008
@@ -3649,9 +3664,9 @@ Beschluss
 28.09.2006
 23.05.2013
 28.09.2006
-23.05.2013
 
 Inkrafttreten
+23.03.2019
 03.08.2013
 03.08.2013
 01.01.2009
@@ -3690,9 +3705,9 @@ Inkrafttreten
 16.12.2006
 03.08.2013
 16.12.2006
-03.08.2013
 
 Änderung
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -3731,9 +3746,9 @@ geändert
 geändert
 geändert
 totalrevidiert
-aufgehoben
 
 GS Fundstelle
+GS 2019/020
 GS 2013/042
 GS 2013/042
 GS 30, 31
@@ -3772,12 +3787,12 @@ GS 2013/042
 GS 28, 904
 GS 2013/042
 GS 28, 904
-GS 2013/042
 
 51
 
 171.1
 Element
+§ 69 Abs. 1, 1.
 § 69 Abs. 1, 1a.
 § 69 Abs. 1, 4.
 § 69 Abs. 1, 10a.
@@ -3816,11 +3831,11 @@ Element
 § 94 Abs. 1, 2.
 § 94 Abs. 2
 § 94 Abs. 3
-§ 94 Abs. 4
 
 52
 
 Beschluss
+23.05.2013
 29.09.2016
 23.05.2013
 23.05.2013
@@ -3859,9 +3874,9 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-23.05.2013
 
 Inkrafttreten
+03.08.2013
 10.12.2016
 03.08.2013
 03.08.2013
@@ -3900,9 +3915,9 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-03.08.2013
 
 Änderung
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -3939,11 +3954,11 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2013/042
 GS 2016/048
 GS 2013/042
 GS 2013/042
@@ -3982,10 +3997,10 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 2013/042
 
 171.1
 Element
+§ 94 Abs. 4
 § 96 Abs. 1
 § 96 Abs. 1
 § 96 Abs. 2
@@ -4013,6 +4028,7 @@ Titel 2.2.9.
 
 Beschluss
 23.05.2013
+23.05.2013
 06.07.2017
 23.05.2013
 06.07.2017
@@ -4039,6 +4055,7 @@ Beschluss
 
 Inkrafttreten
 03.08.2013
+03.08.2013
 01.01.2018
 03.08.2013
 01.01.2018
@@ -4064,6 +4081,7 @@ Inkrafttreten
 03.08.2013
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -4090,6 +4108,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2013/042
 GS 2013/042
 GS 2017/036
 GS 2013/042
