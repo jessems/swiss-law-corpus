@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocole facultatif du 19 décembre 2011 à la Convention relative aux droits de l'enfant établissant une procédure de présentation de communications"
 lang: "fr"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-fr-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20190325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20190325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 20161
 Instrument d’adhésion déposé par la Suisse le 24 avril 2017
 Entré en vigueur pour la Suisse le 24 juillet 2017
 
-(Etat le 20 juin 2018)
+(Etat le 25 mars 2019)
 
 Les Etats parties au présent Protocole,
 considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -520,7 +520,7 @@ certifiée conforme du présent Protocole à tous les Etats.
 
 Procédure de présentation de communications. Prot. facultatif
 
-Champ d’application le 20 juin 20186
+Champ d’application le 25 mars 20196
 Etats parties
 
 Ratification
@@ -535,16 +535,18 @@ Bolivie
 Bosnie et Herzégovine
 Brésil
 Chili*
-Chypre
+Chypre**
 Costa Rica
 Croatie
 Danemark a
 El Salvador
+Equateur
 Espagne
 Finlande*
 France
 Gabon
 Géorgie
+Iles Marshall
 Irlande
 Italie*
 Liechtenstein*
@@ -557,12 +559,12 @@ Paraguay
 Portugal*
 Pérou
 République tchèque*
+Saint-Marin
 Samoa
 Slovaquie*
 Slovénie*
 Suisse*
 Thaïlande
-Turquie*
 
 29 mai
 28 février
@@ -578,11 +580,13 @@ Turquie*
 18 avril
 7 octobre
 9 février
+19 septembre
 3 juin
 12 novembre
 7 janvier
 25 septembre
 19 septembre
+29 janvier
 24 septembre
 4 février
 25 janvier
@@ -595,12 +599,12 @@ Turquie*
 24 septembre
 6 janvier
 2 décembre
+26 septembre
 29 avril
 3 décembre
 25 mai
 24 avril
 25 septembre
-26 décembre
 
 6
 
@@ -620,11 +624,13 @@ Entrée en vigueur
 2017
 2015 A
 2015
+2018
 2013
 2015
 2016
 2012 A
 2016 A
+2019 A
 2014
 2016
 2017
@@ -637,12 +643,12 @@ Entrée en vigueur
 2013
 2016
 2015
+2018 A
 2016 A
 2013
 2018
 2017 A
 2012
-2017
 
 14 avril
 14 avril
@@ -658,11 +664,13 @@ Entrée en vigueur
 18 juillet
 7 janvier
 9 mai
+19 décembre
 14 avril
 12 février
 7 avril
 14 avril
 19 décembre
+29 avril
 24 décembre
 4 mai
 25 avril
@@ -675,12 +683,12 @@ Entrée en vigueur
 14 avril
 6 avril
 2 mars
+26 décembre
 29 juillet
 14 avril
 25 août
 24 juillet
 14 avril
-26 mars
 
 2014
 2014
@@ -696,11 +704,13 @@ Entrée en vigueur
 2017
 2016
 2015
+2018
 2014
 2016
 2016
 2014
 2016
+2019
 2014
 2016
 2017
@@ -713,14 +723,14 @@ Entrée en vigueur
 2014
 2016
 2016
+2018
 2016
 2014
 2018
 2017
 2014
-2018
 
-RO 2017 3239, 2018 2547.
+RO 2017 3239, 2018 2547, 2019 1063.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -735,26 +745,39 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Tunisie
+Turquie*
 Ukraine*
 Uruguay
 
-2 septembre 2016
+14 décembre
+26 décembre
+2 septembre
 23 février
+
+Entrée en vigueur
+
+2018 A
+2017
+2016
 2015
 
+14 mars
+26 mars
 2 décembre
 23 mai
 
+2019
+2018
 2016
 2015
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
-Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
+réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
 a Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé.
 
 Déclaration
