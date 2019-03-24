@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Fakultativprotokoll vom 19. Dezember 2011 zum Übereinkommen über die Rechte des Kindes betreffend ein Mitteilungsverfahren"
 lang: "de"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-de-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20190325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20190325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 20162
 Beitrittsurkunde von der Schweiz hinterlegt am 24. April 2017
 In Kraft getreten für die Schweiz am 24. Juli 2017
 
-(Stand am 20. Juni 2018)
+(Stand am 25. März 2019)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer
@@ -506,13 +506,54 @@ der Vereinten Nationen hinterlegt.
 
 Mitteilungsverfahren. Fakultativprotokoll
 
-Geltungsbereich am 20. Juni 20187
+Geltungsbereich am 25. März 20197
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Inkrafttreten
+
+Albanien*
+Andorra
+Argentinien
+Belgien*
+Bolivien
+Bosnien und Herzegowina
+Brasilien
+Chile*
+Costa Rica
+Deutschland*
+Dänemark a
+Ecuador
+El Salvador
+Finnland*
+Frankreich
+Gabun
+Georgien
+Irland
+Italien*
+Kroatien
+Liechtenstein*
+Luxemburg
+Marshallinseln
+Monaco*
+Mongolei
+Montenegro
+Panama
+Paraguay
+Peru
+Portugal*
+Samoa
+San Marino
+Schweiz*
+Slowakei*
+Slowenien*
+Spanien
+Thailand
+Türkei*
+Tschechische Republik*
+Tunesien
 
 29. Mai
 2013
@@ -533,6 +574,7 @@ Inkrafttreten
 2013
 7. Oktober
 2015 B
+19. September 2018
 9. Februar
 2015
 12. November 2015
@@ -549,6 +591,8 @@ Inkrafttreten
 2017
 12. Februar
 2016
+29. Januar
+2019 B
 24. September 2014 B
 28. September 2015
 24. September 2013
@@ -561,6 +605,7 @@ Inkrafttreten
 24. September 2013
 29. April
 2016 B
+26. September 2018 B
 24. April
 2017 B
 3. Dezember 2013
@@ -571,7 +616,7 @@ Inkrafttreten
 25. September 2012
 26. Dezember 2017
 2. Dezember 2015
-2. September 2016
+14. Dezember 2018 B
 
 14. April
 2014
@@ -592,6 +637,7 @@ Inkrafttreten
 2014
 7. Januar
 2016
+19. Dezember 2018
 9. Mai
 2015
 12. Februar
@@ -610,6 +656,8 @@ Inkrafttreten
 2017
 12. Mai
 2016
+29. April
+2019
 24. Dezember 2014
 28. Dezember 2015
 14. April
@@ -624,6 +672,7 @@ Inkrafttreten
 2014
 29. Juli
 2016
+26. Dezember 2018
 24. Juli
 2017
 14. April
@@ -638,50 +687,13 @@ Inkrafttreten
 2018
 2. März
 2016
-2. Dezember 2016
-
-Albanien*
-Andorra
-Argentinien
-Belgien*
-Bolivien
-Bosnien und Herzegowina
-Brasilien
-Chile*
-Costa Rica
-Deutschland*
-Dänemark a
-El Salvador
-Finnland*
-Frankreich
-Gabun
-Georgien
-Irland
-Italien*
-Kroatien
-Liechtenstein*
-Luxemburg
-Monaco*
-Mongolei
-Montenegro
-Panama
-Paraguay
-Peru
-Portugal*
-Samoa
-Schweiz*
-Slowakei*
-Slowenien*
-Spanien
-Thailand
-Türkei*
-Tschechische Republik*
-Ukraine*
+14. März
+2019
 
 7
 
-AS 2017 3239, 2018 2547. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3239, 2018 2547, 2019 1063. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -696,23 +708,27 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ukraine*
 Uruguay
-Zypern
+Zypern**
 
+2. September 2016
 23. Februar
 2015
 11. September 2017
 
+2. Dezember 2016
 23. Mai
-11. Oktober
-
 2015
+11. Oktober
 2017
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 a Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.
 
 Erklärung
