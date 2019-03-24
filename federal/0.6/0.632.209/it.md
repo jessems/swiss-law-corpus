@@ -4,34 +4,36 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accordo del 30 novembre 1999 che istituisce il Centro di consulenza giuridica sulla legislazione dell'OMC (con all.)"
 lang: "it"
-version: "2014-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-it-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20190325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20190325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.632.209
 
-Traduzione1
+Traduzione
 
 Accordo
 che istituisce il Centro di consulenza giuridica
 sulla legislazione dell’OMC
 Concluso a Seattle il 30 novembre 1999
-Approvato dall’Assemblea federale il 21 marzo 20032
+Approvato dall’Assemblea federale il 21 marzo 20031
 Strumento d’adesione depositato dalla Svizzera il 5 novembre 2004
 Entrato in vigore per la Svizzera il 5 dicembre 2004
 
-(Stato 5 maggio 2014)
+(Stato 25 marzo 2019)
 
 Le Parti al presente Accordo,
-prendendo atto che l’Accordo che istituisce l’Organizzazione mondiale del commercio (di seguito «OMC») ha costituito un sistema giuridico e procedure complesse per
-la risoluzione delle controversie;
+prendendo atto che l’Accordo che istituisce l’Organizzazione mondiale del
+commercio (di seguito «OMC») ha costituito un sistema giuridico e procedure
+complesse per la risoluzione delle controversie;
 prendendo altresì atto che i Paesi in sviluppo, in particolare i meno progrediti tra di
 essi, e le economie in transizione hanno una perizia limitata della legislazione
 dell’OMC e della gestione di controversie commerciali complesse e che la loro
 capacità di acquisire la suddetta perizia è limitata da rigide costrizioni finanziarie e
 istituzionali;
-riconoscendo che vi potrà essere un giusto equilibrio tra i diritti e gli obblighi risultanti dall’Accordo 3 che istituisce l’OMC solamente se tutti i Membri dell’OMC
+riconoscendo che vi potrà essere un giusto equilibrio tra i diritti e gli obblighi
+risultanti dall’Accordo2 che istituisce l’OMC solamente se tutti i Membri dell’OMC
 comprendono i diritti e gli obblighi che ne risultano e se hanno le stesse possibilità di
 ricorrere alle procedure di risoluzione delle controversie dell’OMC;
 riconoscendo inoltre che la credibilità e l’accettabilità delle procedure di risoluzione
@@ -41,6 +43,7 @@ risoluti, di conseguenza, a costituire una fonte di formazione, di perizia e di 
 giuridici sulla legislazione dell’OMC facilmente accessibile ai Paesi in sviluppo, in
 particolare ai meno progrediti tra di essi, e alle economie in transizione;
 hanno convenuto quanto segue:
+
 Art. 1
 
 Istituzione del Centro di consulenza giuridica sulla legislazione
@@ -51,11 +54,8 @@ dell’OMC (di seguito denominato il «Centro»).
 
 RS 2005 771; FF 2003 977
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
 RU 2005 769
-3
+2
 RS 0.632.20
 
 1
@@ -282,16 +282,15 @@ chiedere che l’assistenza nelle procedure di risoluzione delle controversie de
 sia fornita in una qualsiasi delle tre lingue ufficiali dell’OMC.
 Art. 8
 
-Priorità nella ripartizione dell’assistenza fornita nelle procedure
-di risoluzione delle controversie dell’OMC
+Priorità nella ripartizione dell’assistenza fornita nelle procedure di
+risoluzione delle controversie dell’OMC
 
-Se due Paesi aventi diritto a un’assistenza nelle procedure di risoluzione delle
-controversie dell’OMC sono interessati da una medesima procedura, l’aiuto è fornito
-in funzione delle seguenti priorità: in primo luogo, i Paesi meno progrediti; in
-secondo luogo, i Membri che hanno accettato il presente Accordo; in terzo luogo, i
-Membri che hanno aderito al presente Accordo. L’Assemblea generale adotta regole,
-relative alla ripartizione dell’assistenza fornita nelle procedure di risoluzione delle
-controversie dell’OMC, che rispecchiano queste priorità.
+Se due Paesi aventi diritto a un’assistenza nelle procedure di risoluzione delle controversie dell’OMC sono interessati da una medesima procedura, l’aiuto è fornito in
+funzione delle seguenti priorità: in primo luogo, i Paesi meno progrediti; in secondo
+luogo, i Membri che hanno accettato il presente Accordo; in terzo luogo, i Membri che
+hanno aderito al presente Accordo. L’Assemblea generale adotta regole, relative alla
+ripartizione dell’assistenza fornita nelle procedure di risoluzione delle controversie
+dell’OMC, che rispecchiano queste priorità.
 Art. 9
 
 Cooperazione con altre organizzazioni internazionali
@@ -306,14 +305,14 @@ contratti, di acquistare e di alienare beni mobili e immobili nonché di intenta
 procedimento legale.
 2. Il Centro ha sede a Ginevra, Svizzera.
 3. Il Centro si adopera per concludere un accordo con la Confederazione Svizzera
-sullo statuto, sui privilegi e sulle immunità del Centro 4 . L’accordo potrà essere
+sullo statuto, sui privilegi e sulle immunità del Centro 3 . L’accordo potrà essere
 firmato dal presidente dell’Assemblea generale, con riserva di approvazione da parte
 di quest’ultima. L’accordo può stipulare che la Confederazione Svizzera concederà al
 Centro, al Direttore generale e al personale lo statuto, i privilegi e le immunità che
 essa accorda alle rappresentanze diplomatiche permanenti e ai loro membri o alle
 organizzazioni internazionali e al loro personale.
 
-4
+3
 
 RS 0.192.122.632.12
 
@@ -443,11 +442,11 @@ Tariffe doganali
 Deposito e registrazione
 
 1. Il presente Accordo sarà depositato presso il Governo del Regno dei Paesi Bassi.
-2. Il presente Accordo sarà registrato conformemente alle disposizioni dell’articolo 102 della Carta delle Nazioni Unite5.
+2. Il presente Accordo sarà registrato conformemente alle disposizioni dell’articolo 102 della Carta delle Nazioni Unite4.
 Fatto a Seattle, il trenta novembre millenovecentonovantanove, in un unico esemplare, nelle lingue francese, inglese e spagnola, i tre testi facenti parimenti fede.
 (Seguono le firme)
 
-5
+4
 
 8
 
@@ -467,8 +466,7 @@ Australia
 Austria
 Belgio
 Canada
-Comunità
-europee
+Comunità europee
 Danimarca
 Finlandia
 Francia
@@ -527,8 +525,8 @@ Tariffe doganali
 
 Allegato II
 
-Contributi minimi dei Paesi in sviluppo Membri e dei Membri
-la cui economia è in transizione
+Contributi minimi dei Paesi in sviluppo Membri e dei Membri la
+cui economia è in transizione
 Criterio
 
 > 1,5 %
@@ -780,9 +778,8 @@ Zimbabwe
 0,03
 Paesi meno progrediti enumerati nell’Allegato III che hanno
 accettato il presente Accordo.
-< 0,15%
 
-*
+< 0,15%
 
 Contributo alla
 dotazione di
@@ -829,7 +826,7 @@ US$ 50 000
 US$ 50 000
 US$ 50 000
 
-In attesa del deposito dello strumento d’accettazione
+* In attesa del deposito dello strumento d’accettazione
 
 11
 
@@ -968,9 +965,7 @@ Zambia
 0,03
 0,03
 
-*
-
-In corso d’accesso all’OMC.
+* In corso d’accesso all’OMC.
 
 Nota: se le Nazioni Unite designano un Paese che non figura nel presente Allegato come facente
 parte dei Paesi meno progrediti, il Consiglio di direzione aggiunge questo Paese al presente
@@ -1007,9 +1002,9 @@ US$ 300
 US$ 250
 
 Aiuto nelle procedure di risoluzione delle controversie dell’OMC
-– I costi sono fatturati all’ora o per singolo caso. Qualora siano fatturati per singolo caso,
-sono proposti preventivi per ciascuna fase della procedura (in particolare per la fase del
-gruppo speciale, la fase d’appello ecc.).
+– I costi sono fatturati all’ora o per singolo caso. Qualora siano fatturati per singolo caso, sono
+proposti preventivi per ciascuna fase della procedura (in particolare per la fase del gruppo
+speciale, la fase d’appello ecc.).
 – Quando due Membri o un Membro e un Paese meno progredito chiedono i servizi del Centro,
 e qualora sia necessario subappaltare consultazioni giuridiche esterne, i costi delle due Parti
 sono maggiorati del 20 per cento.
@@ -1054,22 +1049,22 @@ Servizio
 
 Costo (tassa oraria)
 
-Seminari sulla giurisprudenza e
-altre attività di formazione
+Seminari sulla giurisprudenza e altre attività di
+formazione
 
 Gratuiti per i Membri.
 
 Stage
 – Paesi meno progrediti
 
-Con riserva di patrocinio. Il Centro
-prende a carico i costi e il salario.
+Con riserva di patrocinio. Il Centro prende
+a carico i costi e il salario.
 
 – Membri
 
 I costi e il salario sono a carico del
-Governo dello stagista, salvo in caso
-di patrocinio.
+Governo dello stagista, salvo in caso di
+patrocinio.
 
 Nota: questa tariffa può essere modificata dall’Assemblea generale su proposta del Consiglio di
 direzione per tenere conto delle modifiche dell’indice svizzero dei prezzi al consumo.
@@ -1080,7 +1075,9 @@ direzione per tenere conto delle modifiche dell’indice svizzero dei prezzi al 
 
 Tariffe doganali
 
-Campo d’applicazione il 5 maggio 20146
+Campo d’applicazione il 25 marzo 20195
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1092,6 +1089,7 @@ Canada
 Cina
 Hong Kong
 Colombia
+Costa d’Avorio
 Costa Rica
 Cuba
 Danimarca
@@ -1099,6 +1097,7 @@ Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Filippine
 Finlandia
 Giordania
@@ -1109,6 +1108,7 @@ Indonesia
 Irlanda
 Italia
 Kenya
+Marocco
 Maurizio
 Nicaragua
 Norvegia
@@ -1121,10 +1121,7 @@ Perù
 Regno Unito
 Seicelle
 Sri Lanka
-Svezia
-Svizzera
-Tailandia
-Taiwan (Taipei cinese)
+Sudafrica
 
 28 giugno
 30 settembre
@@ -1144,6 +1141,7 @@ Taiwan (Taipei cinese)
 
 1° dicembre
 25 luglio
+13 dicembre
 31 marzo
 4 ottobre
 31 ottobre
@@ -1151,6 +1149,7 @@ Taiwan (Taipei cinese)
 22 maggio
 3 giugno
 4 agosto
+22 aprile
 1° dicembre
 24 maggio
 21 dicembre
@@ -1161,6 +1160,7 @@ Taiwan (Taipei cinese)
 6 novembre
 3 gennaio
 15 giugno
+25 luglio
 12 maggio
 7 giugno
 6 dicembre
@@ -1173,13 +1173,11 @@ Taiwan (Taipei cinese)
 18 maggio
 25 febbraio
 22 ottobre
-1° dicembre
-5 novembre
-31 ottobre
-13 aprile
+3 aprile
 
 1999
 2002
+2016 A
 2009 A
 2013
 2000
@@ -1187,6 +1185,7 @@ Taiwan (Taipei cinese)
 2001
 2003
 2004 A
+2016 A
 1999
 2000
 2001 A
@@ -1197,6 +1196,7 @@ Taiwan (Taipei cinese)
 2000
 2001
 2001
+2017 A
 2003 A
 2001
 2000
@@ -1209,13 +1209,11 @@ Taiwan (Taipei cinese)
 2001
 2014
 2008 A
-1999
-2004 A
-2000
-2004 A
+2017 A
 
 15 luglio
 24 agosto
+12 gennaio
 30 aprile
 4 novembre
 15 luglio
@@ -1223,6 +1221,7 @@ Taiwan (Taipei cinese)
 15 luglio
 3 luglio
 3 settembre
+22 maggio
 15 luglio
 15 luglio
 20 gennaio
@@ -1233,6 +1232,7 @@ Taiwan (Taipei cinese)
 15 luglio
 15 luglio
 15 luglio
+24 agosto
 11 giugno
 15 luglio
 15 luglio
@@ -1245,13 +1245,11 @@ Taiwan (Taipei cinese)
 15 luglio
 27 marzo
 21 novembre
-15 luglio
-5 dicembre
-15 luglio
-13 maggio
+3 maggio
 
 2001
 2002
+2017
 2009
 2013
 2001
@@ -1259,6 +1257,7 @@ Taiwan (Taipei cinese)
 2001
 2003
 2004
+2016
 2001
 2001
 2002
@@ -1269,6 +1268,7 @@ Taiwan (Taipei cinese)
 2001
 2001
 2001
+2017
 2003
 2001
 2001
@@ -1281,18 +1281,13 @@ Taiwan (Taipei cinese)
 2001
 2014
 2008
-2001
-2004
-2001
-2004
+2017
 
-6
+5
 
 16
 
-Entrata in vigore
-
-RU 2005 771, 2011 2299 e 2014 1195.
+RU 2005 771, 2011 2299, 2014 1195, 2019 1193.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -1306,12 +1301,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia
+Svizzera
+Tailandia
+Taiwan (Taipei cinese)
 Tunisia
 Turchia
 Uruguay
 Venezuela
 Vietnam
 
+1° dicembre
+5 novembre
+31 ottobre
+13 aprile
 19 ottobre
 18 luglio
 25 settembre
@@ -1320,18 +1323,30 @@ Vietnam
 
 Entrata in vigore
 
+1999
+2004 A
+2000
+2004 A
 2001
 2003 A
 2002
 2002
 2009 A
 
+15 luglio
+5 dicembre
+15 luglio
+13 maggio
 18 novembre
 17 agosto
 25 ottobre
 5 giugno
 25 settembre
 
+2001
+2004
+2001
+2004
 2001
 2003
 2002
