@@ -4,26 +4,26 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Übereinkommen vom 30. November 1999 zur Errichtung des Beratungszentrums für WTO-Recht (mit Anhängen)"
 lang: "de"
-version: "2014-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-de-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20190325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20190325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.632.209
 
-Übersetzung1
+Übersetzung
 
 Übereinkommen
 zur Errichtung des Beratungszentrums für WTO-Recht
 Abgeschlossen in Seattle am 30. November 1999
-Von der Bundesversammlung genehmigt am 21. März 20032
+Von der Bundesversammlung genehmigt am 21. März 20031
 Beitrittsurkunde von der Schweiz hinterlegt am 5. November 2004
 In Kraft getreten für die Schweiz am 5. Dezember 2004
 
-(Stand am 5. Mai 2014)
+(Stand am 25. März 2019)
 
 Die Vertragsparteien des vorliegenden Abkommens,
-in Anbetracht dessen, dass das Abkommen zur Errichtung der Welthandelsorganisation3 (nachstehend «WTO») ein Rechtssystem sowie komplexe Verfahren für die
+in Anbetracht dessen, dass das Abkommen zur Errichtung der Welthandelsorganisation2 (nachstehend «WTO») ein Rechtssystem sowie komplexe Verfahren für die
 Regelung von Meinungsverschiedenheiten geschaffen hat;
 und im Bewusstsein, dass die Entwicklungsländer, insbesondere die ärmsten Länder
 unter ihnen, und die Transitionsländer wenig Erfahrung mit der Gesetzgebung der
@@ -39,6 +39,7 @@ Mitglieder der WTO daran vollumfänglich teilnehmen können;
 entschlossen, ein Ausbildungs-, Gutachter- und Beratungszentrum für das WTORecht zu schaffen, das für die Entwicklungsländer, insbesondere die ärmsten unter
 ihnen, und für die Transitionsländer leicht zugänglich ist;
 kommen hiermit wie folgt überein:
+
 Art. 1
 
 Errichtung des Beratungszentrums für WTO-Recht
@@ -48,11 +49,8 @@ das vorliegende Abkommen errichtet.
 
 AS 2005 771; BBl 2003 1074
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 2005 769
-3
+2
 SR 0.632.20
 
 1
@@ -283,14 +281,14 @@ sich vertraglich zu verpflichten, Immobilien und Mobilien zu erwerben und zu
 veräussern und gerichtliche Verfolgungen aufzunehmen.
 2. Das Zentrum wird in Genf, Schweiz, eingerichtet.
 3. Das Zentrum wird sich dafür einsetzen, mit der Schweizerischen Eidgenossenschaft ein Abkommen über die Rechtsstellung, Privilegien und Immunitäten des
-Zentrums4 abzuschliessen. Dieses Abkommen kann vom Präsidenten der Generalversammlung unterzeichnet werden, vorbehältlich der Genehmigung durch die
+Zentrums3 abzuschliessen. Dieses Abkommen kann vom Präsidenten der Generalversammlung unterzeichnet werden, vorbehältlich der Genehmigung durch die
 Generalversammlung. Das Abkommen kann verlangen, dass die Schweizerische
 Eidgenossenschaft dem Zentrum, dem Exekutivdirektor und dem Personal die
 Rechtsstellung und Privilegien und Immunitäten einräumt, welche die Schweizerische Eidgenossenschaft üblicherweise den ständigen diplomatischen Vertretungen
 und ihren Mitgliedern oder den internationalen Organisationen und derem Personal
 gewährt.
 
-4
+3
 
 SR 0.192.122.632.12
 
@@ -418,13 +416,13 @@ Hinterlegung und Registrierung
 
 1. Der vorliegende Bericht wird bei der Regierung des Königsreichs der Niederlande hinterlegt.
 2. Der vorliegende Bericht wird gemäss den Bestimmungen von Artikel 102 der
-Charta der Vereinten Nationen5 registriert.
+Charta der Vereinten Nationen4 registriert.
 Geschehen zu Seattle, am dreissigsten November neunzehnhundertneunundneunzig
 in einer einzigen Fassung in französischer, englischer und spanischer Sprache,
 wobei jeder Text gleichermassen verbindlich ist.
 (Es folgen die Unterschriften)
 
-5
+4
 
 8
 
@@ -746,7 +744,7 @@ Sri Lanka
 Surinam
 0,03
 0,03
-Swaziland
+Swasiland
 Tunesien
 0,14
 Zimbabwe
@@ -1056,7 +1054,9 @@ geändert werden, um ihn an die Entwicklung des Schweizerischen Indexes der Kons
 
 Zolltarife
 
-Geltungsbereich am 5. Mai 20146
+Geltungsbereich am 25. März 20195
+Inkrafttreten
+
 Vertragsstaaten
 
 Ratifikation
@@ -1068,6 +1068,7 @@ Bolivien
 China
 Hongkong
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Dominikanische Republik
 Ecuador
@@ -1084,6 +1085,7 @@ Kanada
 Kenia
 Kolumbien
 Kuba
+Marokko
 Mauritius
 Nicaragua
 Niederlande
@@ -1098,10 +1100,8 @@ Schweden
 Schweiz
 Seychellen
 Sri Lanka
+Südafrika
 Taiwan (Chinesisches Taipei)
-Thailand
-Tunesien
-Türkei
 
 3. Juni
 28. Juni
@@ -1121,6 +1121,7 @@ Türkei
 
 1. Dezember
 31. März
+13. Dezember
 31. Oktober
 1. Juni
 22. Mai
@@ -1137,6 +1138,7 @@ Türkei
 15. Juni
 25. Juli
 4. Oktober
+25. Juli
 12. Mai
 7. Juni
 30. September
@@ -1151,13 +1153,12 @@ Türkei
 5. November
 25. Februar
 22. Oktober
+3. April
 13. April
-31. Oktober
-19. Oktober
-18. Juli
 
 1999
 2009 B
+2016 B
 2000
 2001
 2001
@@ -1174,6 +1175,7 @@ Türkei
 2001
 2002
 2013
+2017 B
 2003 B
 2001
 2000
@@ -1188,13 +1190,12 @@ Türkei
 2004 B
 2014
 2008 B
+2017 B
 2004 B
-2000
-2001
-2003 B
 
 15. Juli
 30. April
+12. Januar
 15. Juli
 15. Juli
 15. Juli
@@ -1211,6 +1212,7 @@ Türkei
 15. Juli
 24. August
 4. November
+24. August
 11. Juni
 15. Juli
 15. Juli
@@ -1225,13 +1227,12 @@ Türkei
 5. Dezember
 27. März
 21. November
+3. Mai
 13. Mai
-15. Juli
-18. November
-17. August
 
 2001
 2009
+2017
 2001
 2001
 2001
@@ -1248,6 +1249,7 @@ Türkei
 2001
 2002
 2013
+2017
 2003
 2001
 2001
@@ -1262,18 +1264,14 @@ Türkei
 2004
 2014
 2008
+2017
 2004
-2001
-2001
-2003
 
-6
+5
 
 16
 
-Inkrafttreten
-
-AS 2005 771, 2011 2299 und 2014 1195. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2005 771, 2011 2299, 2014 1195, 2019 1193. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.632.209
 
@@ -1284,30 +1282,50 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Thailand
+Tunesien
+Türkei
 Uruguay
 Venezuela
+Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 
+31. Oktober
+19. Oktober
+18. Juli
 25. September
 6. Mai
+22. April
 18. Mai
 26. August
 
 Inkrafttreten
 
+2000
+2001
+2003 B
 2002
 2002
+2016 B
 2001
 2009 B
 
+15. Juli
+18. November
+17. August
 25. Oktober
 5. Juni
+22. Mai
 15. Juli
 25. September
 
+2001
+2001
+2003
 2002
 2002
+2016
 2001
 2009
 

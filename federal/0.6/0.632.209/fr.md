@@ -4,8 +4,8 @@ sr: "0.632.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/97"
 title: "Accord du 30 novembre 1999 instituant le Centre consultatif sur la législation de l'OMC (avec annexes)"
 lang: "fr"
-version: "2014-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20140505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20140505-fr-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/97/20190325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-97-20190325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 21 mars 20031
 Instrument d’adhésion déposé par la Suisse le 5 novembre 2004
 Entré en vigueur pour la Suisse le 5 décembre 2004
 
-(Etat le 5
+(Etat le 25
 
-mai 2014)
+mars 2019)
 
 Les Parties au présent Accord,
 prenant note que l’Accord instituant l’Organisation mondiale du commerce2
@@ -38,6 +38,7 @@ l’OMC peuvent y participer avec efficacité;
 résolues, par conséquent, à créer une source de formation, d’expertise et d’avis juridiques sur la législation de l’OMC aisément accessible aux pays en développement,
 en particulier aux moins avancés d’entre eux, et aux économies en transition;
 sont convenues de ce qui suit:
+
 Art. 1
 
 Institution du Centre consultatif sur la législation de l’OMC
@@ -575,7 +576,7 @@ Slovénie
 Thaïlande
 Turquie
 Venezuela
-ou Revenu moyen supérieurAntigua-et-Barbuda
+ou Revenu moyen supérieur Antigua-et-Barbuda
 Bahreïn
 Barbade
 Gabon
@@ -753,6 +754,7 @@ Zimbabwe
 0,03
 Pays les moins avancés énumérés à l’Annexe III qui ont accepté
 le présent Accord.
+
 < 0,15 %
 
 *
@@ -974,10 +976,10 @@ d’heures maximum à déterminer par
 le Conseil de direction.
 
 – Pays en développement non Membres du Centre:
-Catégorie A
 US$ 350
-US$ 300
+Catégorie A
 Catégorie B
+US$ 300
 Catégorie C
 US$ 250
 Aide dans les procédures de règlement des différends de l’OMC
@@ -1052,12 +1054,15 @@ Note: Ce tarif peut être modifié par l’Assemblée générale sur proposition
 
 Tarifs douaniers
 
-Champ d’application le 5 mai 20145
+Champ d’application le 25 mars 20195
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud
 Australie
 Bolivie
 Canada
@@ -1065,10 +1070,12 @@ Chine
 Hong Kong
 Colombie
 Costa Rica
+Côte d’Ivoire
 Cuba
 Danemark
 Egypte
 El Salvador
+Emirats arabes unis
 Equateur
 Finlande
 Guatemala
@@ -1079,6 +1086,7 @@ Irlande
 Italie
 Jordanie
 Kenya
+Maroc
 Maurice
 Nicaragua
 Norvège
@@ -1093,23 +1101,23 @@ République dominicaine
 Royaume-Uni
 Seychelles
 Sri Lanka
-Suède
-Suisse
-Taiwan (Taipei chinois)
-Thaïlande
 
+3 avril
 28 juin
 30 septembre
 1er décembre
 
+2017 A
 2011 A
 2002
 1999
 
+3 mai
 28 juillet
 30 octobre
 15 juillet
 
+2017
 2011
 2002
 2001
@@ -1117,10 +1125,12 @@ Thaïlande
 1er décembre
 25 juillet
 31 mars
+13 décembre
 4 octobre
 31 octobre
 3 juin
 4 août
+22 avril
 22 mai
 24 mai
 27 août
@@ -1131,6 +1141,7 @@ Thaïlande
 3 janvier
 21 décembre
 15 juin
+25 juillet
 12 mai
 7 juin
 6 décembre
@@ -1145,18 +1156,16 @@ Thaïlande
 18 mai
 25 février
 22 octobre
-1er décembre
-5 novembre
-13 avril
-31 octobre
 
 1999
 2002
 2009 A
+2016 A
 2013
 2000
 2003
 2004 A
+2016 A
 2001
 2000
 2002
@@ -1167,6 +1176,7 @@ Thaïlande
 2001
 2001 A
 2001
+2017 A
 2003 A
 2001
 2000
@@ -1181,18 +1191,16 @@ Thaïlande
 2001
 2014
 2008 A
-1999
-2004 A
-2004 A
-2000
 
 15 juillet
 24 août
 30 avril
+12 janvier
 4 novembre
 15 juillet
 3 juillet
 3 septembre
+22 mai
 15 juillet
 15 juillet
 26 septembre
@@ -1203,6 +1211,7 @@ Thaïlande
 15 juillet
 20 janvier
 15 juillet
+24 août
 11 juin
 15 juillet
 15 juillet
@@ -1217,18 +1226,16 @@ Thaïlande
 15 juillet
 27 mars
 21 novembre
-15 juillet
-5 décembre
-13 mai
-15 juillet
 
 2001
 2002
 2009
+2017
 2013
 2001
 2003
 2004
+2016
 2001
 2001
 2002
@@ -1239,6 +1246,7 @@ Thaïlande
 2001
 2002
 2001
+2017
 2003
 2001
 2001
@@ -1253,18 +1261,12 @@ Thaïlande
 2001
 2014
 2008
-2001
-2004
-2004
-2001
 
 5
 
 16
 
-Entrée en vigueur
-
-RO 2005 771, 2011 2299, 2014 1195.
+RO 2005 771, 2011 2299, 2014 1195, 2019 1193.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1277,12 +1279,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède
+Suisse
+Taiwan (Taipei chinois)
+Thaïlande
 Tunisie
 Turquie
 Uruguay
 Venezuela
 Vietnam
 
+1er décembre
+5 novembre
+13 avril
+31 octobre
 19 octobre
 18 juillet
 25 septembre
@@ -1291,18 +1301,30 @@ Vietnam
 
 Entrée en vigueur
 
+1999
+2004 A
+2004 A
+2000
 2001
 2003 A
 2002
 2002
 2009 A
 
+15 juillet
+5 décembre
+13 mai
+15 juillet
 18 novembre
 17 août
 25 octobre
 5 juin
 25 septembre
 
+2001
+2004
+2004
+2001
 2001
 2003
 2002
