@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocollo facoltativo del 19 dicembre 2011 alla Convenzione sui diritti del fanciullo che istituisce una procedura per la presentazione di comunicazioni"
 lang: "it"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-it-pdf-a.pdf"
+version: "2019-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20190325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20190325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 16 dicembre 20161
 Strumento di adesione depositato dalla Svizzera il 24 aprile 2017
 Entrato in vigore per la Svizzera il 24 luglio 2017
 
-(Stato 20 giugno 2018)
+(Stato 25 marzo 2019)
 
 Gli Stati parte al presente Protocollo,
 considerato che, in conformità con i principi proclamati nello Statuto delle Nazioni
@@ -494,7 +494,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 20 giugno 20186
+Campo d’applicazione il 25 marzo 20196
 Stati parte
 
 Ratifica
@@ -508,10 +508,11 @@ Bolivia
 Bosnia ed Erzegovina
 Brasile
 Cile*
-Cipro
+Cipro**
 Costa Rica
 Croazia
 Danimarca a
+Ecuador
 El Salvador
 Finlandia*
 Francia
@@ -522,6 +523,7 @@ Irlanda
 Italia*
 Liechtenstein*
 Lussemburgo
+Marshall, Isole
 Monaco*
 Mongolia
 Montenegro
@@ -531,12 +533,13 @@ Perù
 Portogallo*
 Repubblica Ceca*
 Samoa
+San Marino
 Slovacchia*
 Slovenia*
 Spagna
 Svizzera*
 Thailandia
-Turchia*
+Tunisia
 
 29 maggio
 25 settembre
@@ -550,6 +553,7 @@ Turchia*
 14 gennaio
 18 aprile
 7 ottobre
+19 settembre
 9 febbraio
 12 novembre
 7 gennaio
@@ -560,6 +564,7 @@ Turchia*
 4 febbraio
 25 gennaio
 12 febbraio
+29 gennaio
 24 settembre
 28 settembre
 24 settembre
@@ -569,12 +574,13 @@ Turchia*
 24 settembre
 2 dicembre
 29 aprile
+26 settembre
 3 dicembre
 25 maggio
 3 giugno
 24 aprile
 25 settembre
-26 dicembre
+14 dicembre
 
 6
 
@@ -594,6 +600,7 @@ Entrata in vigore
 2014
 2017
 2015 A
+2018
 2015
 2015
 2016
@@ -604,6 +611,7 @@ Entrata in vigore
 2016
 2017
 2016
+2019 A
 2014 A
 2015
 2013
@@ -613,12 +621,13 @@ Entrata in vigore
 2013
 2015
 2016 A
+2018 A
 2013
 2018
 2013
 2017 A
 2012
-2017
+2018 A
 
 14 aprile
 25 dicembre
@@ -632,6 +641,7 @@ Entrata in vigore
 14 aprile
 18 luglio
 7 gennaio
+19 dicembre
 9 maggio
 12 febbraio
 7 aprile
@@ -642,6 +652,7 @@ Entrata in vigore
 4 maggio
 25 aprile
 12 maggio
+29 aprile
 24 dicembre
 28 dicembre
 14 aprile
@@ -651,16 +662,17 @@ Entrata in vigore
 14 aprile
 2 marzo
 29 luglio
+26 dicembre
 14 aprile
 25 agosto
 14 aprile
 24 luglio
 14 aprile
-26 marzo
+14 marzo
 
-RU 2017 3239 e 2018 2547.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2017 3239, 2018 2547 e 2019 1063.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2014
 2014
@@ -674,6 +686,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2017
 2016
+2018
 2015
 2016
 2016
@@ -684,6 +697,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2017
 2016
+2019
 2014
 2015
 2014
@@ -693,12 +707,13 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2016
+2018
 2014
 2018
 2014
 2017
 2014
-2018
+2019
 
 0.107.3
 
@@ -709,28 +724,33 @@ Stati parte
 Ratifica
 Adesione (A)
 
+Turchia*
 Ucraina*
 Uruguay
 
+26 dicembre
 2 settembre
 23 febbraio
 
 Entrata in vigore
 
+2017
 2016
 2015
 
+26 marzo
 2 dicembre
 23 maggio
 
+2018
 2016
 2015
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet delle Nazioni unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle
+riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato
+sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer.
 
 Dichiarazione
