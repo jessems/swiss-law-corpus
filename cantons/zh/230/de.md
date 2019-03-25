@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123115/de"
+version: "2019-03-26"
+source: "https://www.lexfind.ch/tolv/123116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 1
 
@@ -117,7 +117,7 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9 e und 10 b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 3
 
@@ -174,7 +174,7 @@ EG ZGB
 15.39 für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB20),
 17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR23).
-§ 45.65 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG2).
+§ 45.79 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 176 GOG2).
 §§ 45 a und 46.53
 
 F. Öffentliche Bekanntmachungen52
@@ -193,7 +193,7 @@ Erster Abschnitt: Personenrecht
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 5
 
@@ -261,7 +261,7 @@ PartG22).59
 § 70.74
 § 71.53
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 7
 
@@ -329,7 +329,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 9
 
@@ -396,7 +396,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 11
 
@@ -470,7 +470,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 13
 
@@ -542,7 +542,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 15
 
@@ -608,7 +608,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 17
 
@@ -677,7 +677,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 19
 
@@ -755,7 +755,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 21
 
@@ -820,7 +820,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 23
 
@@ -883,7 +883,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 25
 
@@ -960,7 +960,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 27
 
@@ -1026,7 +1026,7 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 29
 
@@ -1094,7 +1094,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 31
 
@@ -1173,7 +1173,7 @@ LS 211.1.
 4 LS 242.
 2
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 33
 
@@ -1275,7 +1275,7 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 
-1. 1. 18 - 99
+1. 4. 19 - 104
 
 35
 
@@ -1320,5 +1320,7 @@ Kraft seit 1. November 2013.
 77 Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft
 seit 1. April 2016.
 78 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+79 Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit
+26. März 2019.
 
 36
