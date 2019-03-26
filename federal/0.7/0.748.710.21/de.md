@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Zusatzprotokoll vom 10. September 2010 zum Übereinkommen zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20180101-de-pdf-a.pdf"
+version: "2019-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20190327/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20190327-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 20141
 Ratifikationsurkunde von der Schweiz hinterlegt am 11. Dezember 2014
 In Kraft getreten für die Schweiz am 1. Januar 2018
 
-(Stand am 1. Januar 2018)
+(Stand am 27. März 2019)
 
 Die Vertragsstaaten dieses Protokolls,
 tief besorgt über die weltweite Eskalation widerrechtlicher Handlungen gegen die
@@ -382,7 +382,7 @@ Zusatzprotokoll
 
 0.748.710.21
 
-Geltungsbereich am 10. Januar 20185
+Geltungsbereich am 27. März 20195
 Vertragsstaaten
 
 Ratifikation
@@ -394,9 +394,13 @@ Bahrain
 Benin
 Côte d’Ivoire*
 Dominikanische Republik
+Eswatini
 Frankreich
 Gambia
+Ghana
 Guyana
+Indien
+Kasachstan
 Kongo (Brazzaville)
 Kuba*
 Kuwait
@@ -408,11 +412,15 @@ Niederlande*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)*
 Panama
+Paraguay
+Portugal
+Rumänien
+Schweden*
 Schweiz
 Sierra Leone
 St. Lucia*
-Swasiland
 Tschechische Republik*
+Türkei*
 Uganda
 
 26. Oktober
@@ -423,10 +431,17 @@ Uganda
 2015 B
 22. März
 2013
+23. November 2016 B
 15. Dezember 2016
 30. November 2015
+4. Juni
+2018 B
 26. Februar
 2013 B
+30. Januar
+2019
+14. Februar
+2019 B
 1. Oktober
 2014 B
 20. Dezember 2012 B
@@ -448,6 +463,10 @@ Uganda
 1. Januar
 1. Januar
 1. Januar
+1. August
+1. Januar
+1. März
+1. April
 1. Januar
 1. Januar
 1. Januar
@@ -456,44 +475,63 @@ Uganda
 1. Januar
 1. Januar
 1. Januar
-
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
-2018
 
 17. März
 2016
 9. Oktober
 2015
+3. August
+2018
+22. Januar
+2019
+22. Juni
+2018
+12. Juli
+2018 B
 11. Dezember 2014 B
 25. November 2015
 12. September 2012
-23. November 2016 B
 2. Juli
 2013
+31. Mai
+2018
 28. November 2017
 
 1. Januar
+2018
 1. Januar
+2018
+1. Oktober
+2018
+1. März
+2019
+1. August
+2018
+1. September 2018
 1. Januar
+2018
 1. Januar
+2018
 1. Januar
+2018
 1. Januar
+2018
+1. Juli
+2018
 1. Januar
-1. Januar
+2018
 
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2018
+2019
+2019
 2018
 2018
 2018
@@ -510,8 +548,8 @@ Zivilluftfahrtsorganisation: www.icao.int eingesehen oder bei der Direktion für
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2018 259, 2019 1195. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
