@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172624/fr"
+version: "2019-03-27"
+source: "https://www.lexfind.ch/tolv/172625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ d) autoriser la suppression des pièces justificatives au bout de 10 ans si elle
 e) conserver les dossiers de mariage de tous les arrondissements du canton célébrés avant le 1 er janvier 2006 ou leurs microfilms (art. 31, OEC); (3)
 f) conserver les anciens registres des légitimations et en délivrer des extraits sur demande justifiée;
 g) veiller à ce que les arrondissements soient en possession d'originaux lisibles des registres tenus dans leur arrondissement depuis au moins 120 ans (art. 92, al. 4, OEC); (3)
-h) publier les décès dans la Feuille d'avis officielle de la République et canton de Genève; (3)
+h) (14)
 i) mettre à jour les anciens livrets de famille;
 j) inspecter les arrondissements tous les 2 ans au moins (art. 85, al. 1, OEC); (3)
 k) présenter tous les 2 ans à l’Office fédéral de l’état civil un rapport sur sa propre activité, ainsi que celle des offices de l’état civil (art. 85, al. 2, OEC); (3)
@@ -83,7 +83,8 @@ département est compétent pour nommer les officiers de l'état civil, selon le
 supérieur à 40% en ce qui concerne les tâches relatives à l'état civil (art. 1, al. 1, OEC).(3)
 3 S'il y a plusieurs officiers de l'état civil dans un arrondissement, l'un d'eux est désigné comme chef de l'arrondissement. (3)
 4 Un officier de l’état civil peut être désigné officier de l’état civil d’un arrondissement voisin.
-5 Les magistrats des communes peuvent être désignés comme officiers de l’état civil extraordinaires, exclusivement pour la célébration du mariage (art. 96, OEC).
+5 Les magistrats des communes peuvent être désignés comme officiers de l’état civil extraordinaires, exclusivement pour la célébration du mariage et l'enregistrement des partenariats
+(art. 96, OEC).(14)
 6 Les conditions de nomination sont soumises aux dispositions de l’article 4, OEC. L’article 4, alinéa 3, lettre c, OEC ne s’applique pas aux magistrats désignés comme officiers de
 l’état civil extraordinaires.
 Art. 9 (6) Officiers de l'état civil nommés pour l'ensemble des arrondissements
@@ -91,10 +92,10 @@ Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement so
 les officiers d'un autre arrondissement sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
 Art. 10 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
-2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
 
 (12) et, avec son autorisation,
 
+2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
 Art. 11 Organisation des arrondissements
 1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel. (3)
 2 Ils doivent être accessibles aux heures officielles fixées.
@@ -220,8 +221,10 @@ vigueur
 01.01.2015
 
 04.09.2018
+20.03.2019
 
 04.09.2018
+27.03.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
@@ -241,3 +244,4 @@ a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
 12. n.t. : Remplacement de « service de l’état civil » par « service état civil et légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a, 7/c, 7/d, 7/e, 9, 12/1, 13/2a, 13/2h, 13/2i, 14,
 16/3, 17/1a, 19/2
 13. n.t. : rectification selon 7C/1, B 2 05 (4)
+14. n.t. : 8/5; a. : 6/h
