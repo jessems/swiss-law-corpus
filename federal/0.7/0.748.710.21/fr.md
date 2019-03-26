@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Protocole additionnel du 10 septembre 2010 à la Convention pour la répression de la capture illicite d'aéronefs"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20180101-fr-pdf-a.pdf"
+version: "2019-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20190327/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20190327-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 20 juin 20141
 Instrument d’adhésion déposé par la Suisse le 11 décembre 2014
 Entré en vigueur pour la Suisse le 1er janvier 2018
 
-(Etat le 1er janvier 2018)
+(Etat le 27 mars 2019)
 
 Les Etats parties au présent Protocole,
 profondément préoccupés par l’escalade mondiale des actes illicites contre l’aviation
@@ -365,7 +365,7 @@ copies certifiées conformes à tous les Etats contractants au présent Protocol
 
 Aviation
 
-Champ d’application le 10 janvier 2018
+Champ d’application le 27 mars 20195
 Entrée en vigueur
 
 Etats parties
@@ -378,9 +378,13 @@ Bénin
 Congo (Brazzaville)
 Cuba*
 Côte d’Ivoire*
+Eswatini
 France
 Gambie
+Ghana
 Guyana
+Inde
+Kazakhstan
 Koweït
 Mali
 Malte
@@ -388,24 +392,32 @@ Mozambique
 Myanmar
 Ouganda
 Panama
+Paraguay
 Pays-Bas*
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)*
+Portugal
 République dominicaine
 République tchèque*
+Roumanie
 Sainte-Lucie*
 Sierra Leone
+Suède*
 Suisse
-Swaziland
+Turquie*
 
 26 octobre
 27 octobre
 1er octobre
 20 décembre
 20 mars
+23 novembre
 15 décembre
 30 novembre
+4 juin
 26 février
+30 janvier
+14 février
 28 juillet
 14 novembre
 26 septembre
@@ -413,6 +425,7 @@ Swaziland
 20 mars
 28 novembre
 9 octobre
+3 août
 17 mars
 
 2017 A
@@ -420,9 +433,13 @@ Swaziland
 2014 A
 2012 A
 2015 A
+2016 A
 2016
 2015
+2018 A
 2013 A
+2019
+2019 A
 2014 A
 2012
 2016 A
@@ -430,6 +447,7 @@ Swaziland
 2013 A
 2017
 2015
+2018
 2016
 
 1er janvier
@@ -440,6 +458,10 @@ Swaziland
 1er janvier
 1er janvier
 1er janvier
+1er août
+1er janvier
+1er mars
+1er avril
 1er janvier
 1er janvier
 1er janvier
@@ -447,6 +469,7 @@ Swaziland
 1er janvier
 1er janvier
 1er janvier
+1er octobre
 1er janvier
 
 2018
@@ -456,6 +479,11 @@ Swaziland
 2018
 2018
 2018
+2018
+2018
+2018
+2019
+2019
 2018
 2018
 2018
@@ -467,29 +495,41 @@ Swaziland
 2018
 
 17 mars
+22 janvier
 22 mars
 2 juillet
+22 juin
 12 septembre
 25 novembre
+12 juillet
 11 décembre
-23 novembre
+31 mai
 
 2016
+2019
 2013
 2013
+2018
 2012
 2015
+2018 A
 2014 A
-2016 A
+2018
 
 1er janvier
+1er mars
 1er janvier
 1er janvier
+1er août
 1er janvier
 1er janvier
+1er septembre
 1er janvier
-1er janvier
+1er juillet
 
+2018
+2019
+2018
 2018
 2018
 2018
@@ -499,9 +539,15 @@ Swaziland
 2018
 
 * Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
-de l’aviation civile internationale (OACI): www.icao.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
+internationale (OACI): www.icao.int ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+
+5
 
 10
+
+RO 2018 259, 2019 1195.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
