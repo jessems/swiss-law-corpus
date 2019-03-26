@@ -4,8 +4,8 @@ sr: "0.748.710.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/42"
 title: "Protocollo addizionale del 10 settembre 2010 alla Convenzione per la repressione della cattura illecita di aeromobili"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20180101-it-pdf-a.pdf"
+version: "2019-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/42/20190327/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-42-20190327-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 giugno 20141
 Strumento di adesione depositato dalla Svizzera l’11 dicembre 2014
 Entrato in vigore per la Svizzera il 1° gennaio 2018
 
-(Stato 1° gennaio 2018)
+(Stato 27 marzo 2019)
 
 Gli Stati Parte al presente Protocollo,
 profondamente preoccupati per l’intensificazione, nel mondo intero, di atti illeciti
@@ -341,6 +341,7 @@ tutti gli Stati che firmeranno o aderiranno al presente Protocollo della data di
 firma, della data del deposito di ogni strumento di ratifica, approvazione, accettazione o adesione, della data di entrata in vigore del presente Protocollo e di altre informazioni pertinenti.
 In fede di che i plenipotenziari sottoscritti, debitamente autorizzati, hanno firmato il
 presente Protocollo.
+
 Fatto a Pechino il 10 settembre 2010, nelle lingue francese, inglese, araba, cinese,
 spagnola e russa, tutti i testi facenti ugualmente fede dopo la verifica da parte del
 Segretariato della Conferenza, sotto l’egida del Presidente della Conferenza, entro
@@ -356,7 +357,7 @@ depositario a tutti gli Stati Parte al presente Protocollo.
 
 Aviazione
 
-Campo d’applicazione il 10 gennaio 2018
+Campo d’applicazione il 27 marzo 20195
 Stati partecipanti
 
 Ratifica
@@ -368,12 +369,16 @@ Bahrein
 Benin
 Ceca, Repubblica*
 Congo (Brazzaville)
-Cuba*
 Côte d’Ivoire*
+Cuba*
 Dominicana, Repubblica
+Eswatini
 Francia
 Gambia
+Ghana
 Guyana
+India
+Kazakistan
 Kuwait
 Mali
 Malta
@@ -383,22 +388,30 @@ Paesi Bassi*
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)*
 Panama
+Paraguay
+Portogallo
+Romania
 Saint Lucia*
 Sierra Leone
+Svezia*
 Svizzera
-Swaziland
+Turchia*
 Uganda
 
 26 ottobre
 27 ottobre
 2 luglio
 1° ottobre
-20 dicembre
 20 marzo
+20 dicembre
 22 marzo
+23 novembre
 15 dicembre
 30 novembre
+4 giugno
 26 febbraio
+30 gennaio
+14 febbraio
 28 luglio
 14 novembre
 26 settembre
@@ -410,12 +423,16 @@ Uganda
 2017
 2013
 2014 A
-2012 A
 2015 A
+2012 A
 2013
+2016 A
 2016
 2015
+2018 A
 2013 A
+2019
+2019 A
 2014 A
 2012
 2016 A
@@ -433,6 +450,10 @@ Uganda
 1° gennaio
 1° gennaio
 1° gennaio
+1° agosto
+1° gennaio
+1° marzo
+1° aprile
 1° gennaio
 1° gennaio
 1° gennaio
@@ -450,6 +471,10 @@ Uganda
 2018
 2018
 2018
+2018
+2018
+2019
+2019
 2018
 2018
 2018
@@ -459,28 +484,44 @@ Uganda
 
 17 marzo
 9 ottobre
+3 agosto
+22 gennaio
+22 giugno
 12 settembre
 25 novembre
+12 luglio
 11 dicembre
-23 novembre
+31 maggio
 28 novembre
 
 2016
 2015
+2018
+2019
+2018
 2012
 2015
+2018 A
 2014 A
-2016 A
+2018
 2017
 
 1° gennaio
 1° gennaio
+1° ottobre
+1° marzo
+1° agosto
 1° gennaio
 1° gennaio
+1° settembre
 1° gennaio
-1° gennaio
+1° luglio
 1° gennaio
 
+2018
+2018
+2018
+2019
 2018
 2018
 2018
@@ -490,7 +531,15 @@ Uganda
 2018
 
 * Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale
+www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+5
 
 10
+
+RU 2018 259, 2019 1195.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
