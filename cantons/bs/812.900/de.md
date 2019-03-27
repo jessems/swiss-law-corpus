@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "812.900"
 title: "Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.900/versions/3894/show_as_json"
+version: "2019-03-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.900/versions/4638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4558"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
-Vom 2. Dezember 2003 (Stand 1. Juli 2016)
+Vom 2. Dezember 2003 (Stand 28. März 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -43,23 +43,23 @@ beschliesst gestützt auf das Bundesgesetz über die in die Schweiz entsandten A
 
 <sup>2</sup> Die Verfügung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-###### § 4 a \*
+###### § 4 a
 
-<sup>1</sup> Für Handlungen der tripartiten Kommission oder des Amtes für Wirtschaft und Arbeit (AWA) im Zusammenhang mit einer Betriebskontrolle werden folgende Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen das Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer festgestellt wird:
+<sup>1</sup> Für Handlungen der tripartiten Kommission oder des Amtes für Wirtschaft und Arbeit (AWA) im Zusammenhang mit einer Betriebskontrolle werden folgende Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen das Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer festgestellt wird: \*
 
 - a) Für jede geleistete Arbeitsstunde wird eine Gebühr von CHF 100 berechnet. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber hinaus die volle Gebühr.
 - b) Für die Verwendung kantonseigener oder privater Personenwagen wird eine Grundgebühr von CHF 60 sowie eine Gebühr von CHF 1 pro gefahrenem Kilometer berechnet.
 - c) Für die Herstellung von Fotokopien wird eine Gebühr von CHF 1 pro Seite berechnet.
 - d) Weitere Auslagen, wie insbesondere Reiseentschädigungen, Honorare für Dolmetscherinnen und Dolmetscher sowie Sachverständige oder Post-, Fax- und Telefontaxen, werden gemäss Aufwand belastet.
 
-<sup>2</sup> Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der tripartiten Kommission.
+<sup>2</sup> Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der tripartiten Kommission. \*
 
-<sup>3</sup> Das Amt für Wirtschaft und Arbeit (AWA) berechnet seinen Aufwand für die Tätigkeit als besonderes Kontrollorgan gemäss Art. 6 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 nach Zeitaufwand mit einem Stundenansatz von CHF 100.
+<sup>3</sup> Das Amt für Wirtschaft und Arbeit (AWA) berechnet seinen Aufwand für die Tätigkeit als besonderes Kontrollorgan gemäss Art. 6 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 nach Zeitaufwand mit einem Stundenansatz von CHF 100. \*
 
-<sup>4</sup> Das Amt für Wirtschaft und Arbeit (AWA) erhebt eine nach Aufwand berechnete Gebühr von
+<sup>4</sup> Das Amt für Wirtschaft und Arbeit (AWA) erhebt eine nach Aufwand berechnete Gebühr von \*
 
-- a) maximal CHF 500 für die Anordnung oder das Androhen einer Verwaltungsbusse gemäss Art. 9 Abs. 2 lit. a EntsG;
-- b) CHF 200 bis CHF 2'000 für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9 Abs. 2 lit. b EntsG.
+- a) \* maximal CHF 500 für die Anordnung oder das Androhen einer Verwaltungsbusse gemäss Art. 9 Abs. 2 lit. a, lit. b Ziff. 1, lit. d Ziff. 1 und lit. f EntsG;
+- b) \* CHF 200 bis CHF 2'000 für die Auferlegung eines Dienstleistungsverbotes gemäss Art. 9 Abs. 2 lit. b Ziff. 2, lit. c, lit. d Ziff. 2 und lit. e EntsG.
 
 ###### § 5
 
@@ -116,17 +116,27 @@ KB 10.12.2003
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.12.2003 | 01.12.2003 | Erlass | Erstfassung | KB 10.12.2003 |
-| 25.01.2005 | 30.01.2005 | § 4 a | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 1 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 2 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 3 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 4 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 7 Abs. 4 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 10 | totalrevidiert | - |
 | 28.06.2016 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 02.07.2016 |
+| 19.03.2019 | 28.03.2019 | § 4 a Abs. 4, lit. a) | geändert | KB 23.03.2019 |
+| 19.03.2019 | 28.03.2019 | § 4 a Abs. 4, lit. b) | geändert | KB 23.03.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2003 | 01.12.2003 | Erstfassung | KB 10.12.2003 |
-| § 4 a | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 1 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 2 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 3 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 4 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 4, lit. a) | 19.03.2019 | 28.03.2019 | geändert | KB 23.03.2019 |
+| § 4 a Abs. 4, lit. b) | 19.03.2019 | 28.03.2019 | geändert | KB 23.03.2019 |
 | § 6 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 7 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 10 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
