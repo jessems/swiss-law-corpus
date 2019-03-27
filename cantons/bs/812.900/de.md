@@ -3,226 +3,147 @@ jurisdiction: "BS"
 number: "812.900"
 title: "Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/19729/de"
+version: "2019-03-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.900/versions/4638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4558"
-format: "pdf"
+format: "lexwork"
 ---
 
-Entsendeverordnung
-
 812.900
 
-Verordnung zum Bundesgesetz über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer
-Vom 2. Dezember 2003 (Stand 1. Juli 2016)
+Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+
+Vom 2. Dezember 2003 (Stand 28. März 2019)
+
 Der Regierungsrat des Kantons Basel-Stadt
-beschliesst gestützt auf das Bundesgesetz über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer vom 8. Oktober
-1999 1), Art. 360a ff. Obligationenrecht vom 30. März 1911 2) und die
-Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen
-und Arbeitnehmer (EntsV) vom 21. Mai 2003 3) folgende Verordnung:
 
-I. Entsandte Arbeitnehmerinnen und Arbeitnehmer
-§ 1
+beschliesst gestützt auf das Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer vom 8. Oktober 1999[^1], Art. 360a ff. Obligationenrecht vom 30. März 1911[^2] und die Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003[^3] folgende Verordnung:
 
-Vollzugsbehörden (Art. 7 Abs. 1 lit. d EntsG)
+# I. Entsandte Arbeitnehmerinnen und Arbeitnehmer
 
-Als zuständige kantonale Behörde gemäss Art. 7 Abs. 1 lit. d des
-Bundesgesetzes wird das Amt für Wirtschaft und Arbeit (AWA) bezeichnet.
-1
+###### § 1 Vollzugsbehörden (Art. 7 Abs. 1 lit. d EntsG)
 
-§ 2
-Die Kontrollorgane gemäss Art. 7 des Bundesgesetzes sowie die involvierten kantonalen Amtsstellen koordinieren ihre Tätigkeiten und
-arbeiten insbesondere auch mit den Kontrollorganen und Amtsstellen
-anderer Kantone zusammen. Es sind namentlich einheitliche Erhebungen und Beschaffung von Unterlagen, Informationen und Statistiken anzustreben.
-2
-Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
-1
+<sup>1</sup> Als zuständige kantonale Behörde gemäss Art. 7 Abs. 1 lit. d des Bundesgesetzes wird das Amt für Wirtschaft und Arbeit (AWA) bezeichnet.
 
-§ 3
+###### § 2
 
-Finanzierung der paritätischen Kommission (Art. 7 Abs.
-5 EntsG)
+<sup>1</sup> Die Kontrollorgane gemäss Art. 7 des Bundesgesetzes sowie die involvierten kantonalen Amtsstellen koordinieren ihre Tätigkeiten und arbeiten insbesondere auch mit den Kontrollorganen und Amtsstellen anderer Kantone zusammen. Es sind namentlich einheitliche Erhebungen und Beschaffung von Unterlagen, Informationen und Statistiken anzustreben.
 
-Der Kanton übernimmt die Mehrkosten, die den Vertragsparteien
-für einen vom Kanton allgemein verbindlich erklärten Gesamtarbeitsvertrag entstehen. Als Mehrkosten gelten diejenigen Verwaltungsaufwendungen, die sich aus dem Vollzug des Bundesgesetzes im Vergleich zum üblichen Vollzug des Gesamtarbeitsvertrages ergeben.
-2
-Der Regierungsrat legt die Höhe der Entschädigung in Absprache
-mit den Sozialpartnern fest.
-1
+<sup>2</sup> Sie tauschen untereinander die erforderlichen Auskünfte und Unterlagen aus.
 
-SR 823.20.
-SR 220.
-3)
-SR 823.201.
-1)
-2)
+###### § 3 Finanzierung der paritätischen Kommission (Art. 7 Abs. 5 EntsG)
 
-1
+<sup>1</sup> Der Kanton übernimmt die Mehrkosten, die den Vertragsparteien für einen vom Kanton allgemein verbindlich erklärten Gesamtarbeitsvertrag entstehen. Als Mehrkosten gelten diejenigen Verwaltungsaufwendungen, die sich aus dem Vollzug des Bundesgesetzes im Vergleich zum üblichen Vollzug des Gesamtarbeitsvertrages ergeben.
 
-812.900
-§ 4
+<sup>2</sup> Der Regierungsrat legt die Höhe der Entschädigung in Absprache mit den Sozialpartnern fest.
 
-Arbeitnehmerschutz
+###### § 4 Verfahren und Rechtsmittel bei Sanktionen (Art. 9 EntsG)
 
-Verfahren und Rechtsmittel bei Sanktionen (Art. 9
-EntsG)
+<sup>1</sup> Sanktionen gemäss Art. 9 des Bundesgesetzes werden den Parteien schriftlich in Form einer Verfügung eröffnet.
 
-Sanktionen gemäss Art. 9 des Bundesgesetzes werden den Parteien
-schriftlich in Form einer Verfügung eröffnet.
-2
-Die Verfügung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
-1
+<sup>2</sup> Die Verfügung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-§ 4 a 4)
-Für Handlungen der tripartiten Kommission oder des Amtes für
-Wirtschaft und Arbeit (AWA) im Zusammenhang mit einer Betriebskontrolle werden folgende Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen das Bundesgesetz über die in
-die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer festgestellt wird:
-a)
-Für jede geleistete Arbeitsstunde wird eine Gebühr von
-CHF 100 berechnet. Für angebrochene Stunden wird bis 30
-Minuten die Hälfte davon berechnet, darüber hinaus die volle
-Gebühr.
-b)
-Für die Verwendung kantonseigener oder privater Personenwagen wird eine Grundgebühr von CHF 60 sowie eine Gebühr von CHF 1 pro gefahrenem Kilometer berechnet.
-c)
-Für die Herstellung von Fotokopien wird eine Gebühr von
-CHF 1 pro Seite berechnet.
-d)
-Weitere Auslagen, wie insbesondere Reiseentschädigungen,
-Honorare für Dolmetscherinnen und Dolmetscher sowie
-Sachverständige oder Post-, Fax- und Telefontaxen, werden
-gemäss Aufwand belastet.
-2
-Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt
-jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der tripartiten
-Kommission.
-3
-Das Amt für Wirtschaft und Arbeit (AWA) berechnet seinen Aufwand für die Tätigkeit als besonderes Kontrollorgan gemäss Art. 6 des
-Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 nach Zeitaufwand mit einem Stundenansatz von CHF 100.
-4
-Das Amt für Wirtschaft und Arbeit (AWA) erhebt eine nach Aufwand berechnete Gebühr von
-a)
-maximal CHF 500 für die Anordnung oder das Androhen einer Verwaltungsbusse gemäss Art. 9 Abs. 2 lit. a EntsG;
-b)
-CHF 200 bis CHF 2'000 für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9 Abs. 2 lit. b EntsG.
-1
+###### § 4 a
 
-4)
+<sup>1</sup> Für Handlungen der tripartiten Kommission oder des Amtes für Wirtschaft und Arbeit (AWA) im Zusammenhang mit einer Betriebskontrolle werden folgende Gebühren beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen das Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer festgestellt wird: \*
 
-2
+- a) Für jede geleistete Arbeitsstunde wird eine Gebühr von CHF 100 berechnet. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon berechnet, darüber hinaus die volle Gebühr.
+- b) Für die Verwendung kantonseigener oder privater Personenwagen wird eine Grundgebühr von CHF 60 sowie eine Gebühr von CHF 1 pro gefahrenem Kilometer berechnet.
+- c) Für die Herstellung von Fotokopien wird eine Gebühr von CHF 1 pro Seite berechnet.
+- d) Weitere Auslagen, wie insbesondere Reiseentschädigungen, Honorare für Dolmetscherinnen und Dolmetscher sowie Sachverständige oder Post-, Fax- und Telefontaxen, werden gemäss Aufwand belastet.
 
-§ 4a eingefügt durch RRB vom 25. 1. 2005 (wirksam seit 30. 1. 2005).
+<sup>2</sup> Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen, sowie die Behandlung des Verstosses an den Sitzungen der tripartiten Kommission. \*
 
-Entsendeverordnung
+<sup>3</sup> Das Amt für Wirtschaft und Arbeit (AWA) berechnet seinen Aufwand für die Tätigkeit als besonderes Kontrollorgan gemäss Art. 6 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 nach Zeitaufwand mit einem Stundenansatz von CHF 100. \*
 
-812.900
+<sup>4</sup> Das Amt für Wirtschaft und Arbeit (AWA) erhebt eine nach Aufwand berechnete Gebühr von \*
 
-§ 5
-Gegen Verfügungen der zuständigen Behörde kann innert 10 Tagen
-seit Eröffnung beim zuständigen Departement Rekurs angemeldet
-werden. Innert 30 Tagen vom gleichen Zeitpunkt an gerechnet, ist die
-Rekursbegründung einzureichen.
-2
-Gegen Verfügungen des zuständigen Departementes kann innert der
-gleichen Fristen an den Regierungsrat rekurriert werden.
-3
-Das verwaltungsinterne Rekursverfahren richtet sich nach dem Organisationsgesetz und dem Gesetz über die Verwaltungsgebühren, das
-verwaltungsgerichtliche Rekursverfahren nach dem Gesetz über die
-Verwaltungsrechtspflege 5).
-1
+- a) \* maximal CHF 500 für die Anordnung oder das Androhen einer Verwaltungsbusse gemäss Art. 9 Abs. 2 lit. a, lit. b Ziff. 1, lit. d Ziff. 1 und lit. f EntsG;
+- b) \* CHF 200 bis CHF 2'000 für die Auferlegung eines Dienstleistungsverbotes gemäss Art. 9 Abs. 2 lit. b Ziff. 2, lit. c, lit. d Ziff. 2 und lit. e EntsG.
 
-§ 6
+###### § 5
 
-Strafbestimmungen (Art. 12 EntsG)
+<sup>1</sup> Gegen Verfügungen der zuständigen Behörde kann innert 10 Tagen seit Eröffnung beim zuständigen Departement Rekurs angemeldet werden. Innert 30 Tagen vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen.
 
-Die Zuständigkeit zur Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens
-bei Vergehen und Übertretungen vom 21. Dezember 2010. 6)
-1
+<sup>2</sup> Gegen Verfügungen des zuständigen Departementes kann innert der gleichen Fristen an den Regierungsrat rekurriert werden.
 
-II. Tripartite Kommission
-§ 7
+<sup>3</sup> Das verwaltungsinterne Rekursverfahren richtet sich nach dem Organisationsgesetz und dem Gesetz über die Verwaltungsgebühren, das verwaltungsgerichtliche Rekursverfahren nach dem Gesetz über die Verwaltungsrechtspflege[^4].
 
-Wahl und Organisation (Art. 360b OR)
+###### § 6 Strafbestimmungen (Art. 12 EntsG)
 
-Die tripartite Kommission besteht aus neun ordentlichen Mitgliedern, die sich aus je drei Vertreterinnen und Vertretern der Organisationen der Arbeitgebenden und Arbeitnehmenden sowie des Kantons
-zusammensetzt.
-2
-Der Regierungsrat wählt zu Beginn jeder Legislaturperiode die Mitglieder aus dem Kreis der von repräsentativen Organisationen der
-Arbeitgebenden und Arbeitnehmenden vorgeschlagenen Personen,
-sofern diese von ihrem Vorschlagsrecht Gebrauch gemacht haben.
-Ferner wählt der Regierungsrat die Mitglieder des Kantons sowie die
-notwendigen Ersatzmitglieder.
-3
-Die Kommission konstituiert sich selbst. Sie erlässt ein Reglement,
-das die Details ihrer Organisation und namentlich ihrer eigenen Kompetenzen sowie derjenigen der Subkommissionen, der Mitglieder und
-des Präsidiums festhält. Das Reglement unterliegt der Genehmigung
-des zuständigen Departements.
-4
-Die tripartite Kommission untersteht administrativ der Aufsicht des
-Departements für Wirtschaft, Soziales und Umwelt. 7)
-5
-Das Sekretariat der Kommission wird vom Amt für Wirtschaft und
-Arbeit (AWA) geführt.
-1
+<sup>1</sup> Die Zuständigkeit zur Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010. \*
 
-§ 5 Abs. 3: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VPRG).
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-7)
-§ 7 Abs. 4 geändert durch § 3 Ziff. 103 der Zuständigkeitsverordnung vom 9.
-12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-5)
+# II. Tripartite Kommission
 
-6)
+###### § 7 Wahl und Organisation (Art. 360b OR)
 
-3
+<sup>1</sup> Die tripartite Kommission besteht aus neun ordentlichen Mitgliedern, die sich aus je drei Vertreterinnen und Vertretern der Organisationen der Arbeitgebenden und Arbeitnehmenden sowie des Kantons zusammensetzt.
 
-812.900
-§ 8
+<sup>2</sup> Der Regierungsrat wählt zu Beginn jeder Legislaturperiode die Mitglieder aus dem Kreis der von repräsentativen Organisationen der Arbeitgebenden und Arbeitnehmenden vorgeschlagenen Personen, sofern diese von ihrem Vorschlagsrecht Gebrauch gemacht haben. Ferner wählt der Regierungsrat die Mitglieder des Kantons sowie die notwendigen Ersatzmitglieder.
 
-Arbeitnehmerschutz
+<sup>3</sup> Die Kommission konstituiert sich selbst. Sie erlässt ein Reglement, das die Details ihrer Organisation und namentlich ihrer eigenen Kompetenzen sowie derjenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement unterliegt der Genehmigung des zuständigen Departements.
 
-Expertinnen und Experten
+<sup>4</sup> Die tripartite Kommission untersteht administrativ der Aufsicht des Departements für Wirtschaft, Soziales und Umwelt. \*
 
-Die tripartite Kommission kann Expertinnen und Experten beiziehen. Sie kann zur Abklärung von besonderen Fragen Gruppen oder
-Ausschüsse bilden.
-1
+<sup>5</sup> Das Sekretariat der Kommission wird vom Amt für Wirtschaft und Arbeit (AWA) geführt.
 
-§ 9
+###### § 8 Expertinnen und Experten
 
-Finanzierung
+<sup>1</sup> Die tripartite Kommission kann Expertinnen und Experten beiziehen. Sie kann zur Abklärung von besonderen Fragen Gruppen oder Ausschüsse bilden.
 
-Die aus der Tätigkeit der tripartiten Kommission erwachsenden
-Kosten gehen zu Lasten des Staates.
-2
-Der Regierungsrat regelt die Entschädigung der Mitglieder der tripartiten Kommission.
-1
+###### § 9 Finanzierung
 
-§ 10 8)
+<sup>1</sup> Die aus der Tätigkeit der tripartiten Kommission erwachsenden Kosten gehen zu Lasten des Staates.
 
-Durchführung von Untersuchungen
+<sup>2</sup> Der Regierungsrat regelt die Entschädigung der Mitglieder der tripartiten Kommission.
 
-Das Departement für Wirtschaft, Soziales und Umwelt entscheidet
-im Streitfall, welche Unterlagen für die Durchführung von Untersuchungen gemäss Art. 360b Abs. 5 OR notwendig sind.
-1
+###### § 10 \* Durchführung von Untersuchungen
 
-III. Änderung bisherigen Rechts, Übergangs- und
-Schlussbestimmungen
-§ 11
-Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 wird wie folgt geändert: 9)
-1
+<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt entscheidet im Streitfall, welche Unterlagen für die Durchführung von Untersuchungen gemäss Art. 360b Abs. 5 OR notwendig sind.
 
-Diese Verordnung ist zu publizieren. Die §§ 7–9 werden auf den 1. Dezember 2003 10), die §§ 1–6 und 10 sowie die Änderung der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren auf
-den 1. Juni 2004 wirksam.
+# III. Änderung bisherigen Rechts, Übergangs- und Schlussbestimmungen
 
-§ 10 geändert durch § 3 Ziff. 103 der Zuständigkeitsverordnung vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-§ 11: Diese Änderung wird hier nicht abgedruckt.
-10)
-Publiziert am 10. 12. 2003.
-8)
+###### § 11
 
-9)
+<sup>1</sup> Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 wird wie folgt geändert:[^5]
 
-4
+Diese Verordnung ist zu publizieren. Die §§ 7–9 werden auf den 1. Dezember 2003[^6], die §§ 1–6 und 10 sowie die Änderung der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren auf den 1. Juni 2004 wirksam.
+
+KB 10.12.2003
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.12.2003 | 01.12.2003 | Erlass | Erstfassung | KB 10.12.2003 |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 1 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 2 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 3 | eingefügt | - |
+| 25.01.2005 | 30.01.2005 | § 4 a Abs. 4 | eingefügt | - |
+| 09.12.2008 | 01.01.2009 | § 7 Abs. 4 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 10 | totalrevidiert | - |
+| 28.06.2016 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 02.07.2016 |
+| 19.03.2019 | 28.03.2019 | § 4 a Abs. 4, lit. a) | geändert | KB 23.03.2019 |
+| 19.03.2019 | 28.03.2019 | § 4 a Abs. 4, lit. b) | geändert | KB 23.03.2019 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2003 | 01.12.2003 | Erstfassung | KB 10.12.2003 |
+| § 4 a Abs. 1 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 2 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 3 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 4 | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 4 a Abs. 4, lit. a) | 19.03.2019 | 28.03.2019 | geändert | KB 23.03.2019 |
+| § 4 a Abs. 4, lit. b) | 19.03.2019 | 28.03.2019 | geändert | KB 23.03.2019 |
+| § 6 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 7 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 10 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+
+[^1]: SR 823.20.
+[^2]: SR 220.
+[^3]: SR 823.201.
+[^4]: § 5 Abs. 3: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VPRG).
+[^5]: § 11: Diese Änderung wird hier nicht abgedruckt.
+[^6]: Publiziert am 10. 12. 2003.
