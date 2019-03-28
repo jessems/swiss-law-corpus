@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190322/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190322-fr-pdf-a.pdf"
+version: "2019-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190329-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 22 mars 2019)
+du 18 novembre 2015 (Etat le 29 mars 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -251,11 +251,11 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
-(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997), du
-16 mai 2018 (RO 2018 1863), du 23 août 2018 (RO 2018 3043), du 3 oct. 2018
-(RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du
-14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763) et du 20 mars 2019,
-en vigueur depuis le 22 mars 2019 (RO 2019 973).
+(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
+du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019
+(RO 2019 347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du
+20 mars 2019 (RO 2019 973) et du 27 mars 2019, en vigueur depuis le 29 mars 2019
+(RO 2019 1049).
 
 4
 
@@ -751,10 +751,10 @@ no 605/2010
 Règlement (UE) no 605/2010 de la Commission du 2 juillet 2010
 arrêtant les conditions sanitaires et de police sanitaire ainsi que les
 exigences en matière de certification vétérinaire pour l’introduction
-dans l’Union européenne de lait cru et de produits laitiers destinés à
-la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié en
-dernier lieu par le règlement d’exécution (UE) 2018/1120, JO L 204
-du 13.8.2018, p. 31.
+dans l’Union européenne de lait cru et de produits laitiers destinés
+à la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié
+en dernier lieu par le règlement d’exécution (UE) 2019/633, JO L 65
+du 6.3.2019, p. 1.
 
 61. Décision
 2010/381/UE
@@ -997,15 +997,7 @@ Décision d’exécution (UE) 2018/320 de la Commission du
 applicables aux échanges et à l’introduction de salamandres dans
 l’Union en ce qui concerne le champignon Batrachochytrium salamandrivorans, version du JO L 62 du 5.3.2018, p. 18.
 
-87. Règlement
-d’exécution (UE)
-2018/700
-
-Règlement d’exécution (UE) 2018/700 de la Commission du 8 mai
-2018 modifiant la liste des établissements des pays tiers en provenance desquels les importations de certains produits d’origine animale
-sont autorisées, pour ce qui concerne certains établissements situés
-au Brésil, version du JO L 118 du 14.5.2018, p. 1.
-
+87. …
 88. Règlement
 d’exécution (UE)
 2018/659

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190322/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190322-de-pdf-a.pdf"
+version: "2019-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 22. März 2019)
+vom 18. November 2015 (Stand am 29. März 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -244,10 +244,10 @@ vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 
 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
 vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
-(AS 2018 997), vom 16. Mai 2018 (AS 2018 1863), vom 23. Aug. 2018 (AS 2018 3043),
-vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom
-21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019
-(AS 2019 763) und vom 20. März 2019, in Kraft seit 22. März 2019 (AS 2019 973).
+(AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291),
+vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
+27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973) und vom
+27. März 2019, in Kraft seit 29. März 2019 (AS 2019 1049).
 
 4
 
@@ -491,33 +491,27 @@ Verordnung (EG) Nr. 2073/2005 der Kommission vom
 ABl. L 338 vom 22.12.2005, S. 1; zuletzt geändert durch Verordnung
 (EU) 2019/229, ABl. L 37 vom 8.2.2019, S. 106.
 
+34. Verordnung (EG)
+Nr. 2074/2005
+
+Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen
+Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen
+Parlaments und des Rates und zur Änderung der Verordnungen (EG)
+Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005,
+S. 27; zuletzt geändert durch Verordnung (EU) 2017/1980,
+
 7
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 EU-Grunderlass
+
+Landwirtschaftliche Produktion
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-34. Verordnung (EG)
-Nr. 2074/2005
-
-Verordnung (EG) Nr. 2074/2005 der Kommission vom
-5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für
-bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen
-Parlaments und des Rates fallende Erzeugnisse und für die in den
-Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und
-des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und
-des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von
-der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und
-des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004
-und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27; zuletzt
-geändert durch Verordnung (EU) 2017/1980, ABl. L 285 vom
-1.11.2017, S. 8.
-
+ABl. L 285 vom 1.11.2017, S. 8.
 35. Entscheidung
 2006/168/EG
 
@@ -578,18 +572,6 @@ pathogene Aviäre Influenza und zur Regelung der Verbringung von
 Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
 werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1687, ABl. L 279 vom 9.11.2018, S. 36.
 
-8
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 42. Entscheidung
 2007/82/EG
 
@@ -606,6 +588,18 @@ Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder
 Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
 S. 84; zuletzt geändert durch Durchführungsbeschluss (EU)
 2017/1396, ABl. L 197 vom 28.7.2017, S. 9.
+
+8
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 44. Entscheidung
 2007/642/EG
@@ -672,17 +666,6 @@ zur Durchführung der Richtlinie 2006/88/EG des Rates in Bezug auf
 Quarantänevorschriften für Tiere in Aquakultur, Fassung gemäss ABl.
 L 337 vom 16.12.2008, S. 94.
 
-9
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 52. Verordnung (EG)
 Nr. 1251/2008
 
@@ -693,6 +676,17 @@ für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von
 Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste von Überträgerarten, ABl. L 337 vom 16.12.2008,
 S. 41; zuletzt geändert durch Durchführungsverordnung (EU)
 2016/1096, ABl. L 182 vom 7.7.2016, S. 28.
+
+9
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 53. Verordnung (EG)
 Nr. 1252/2008
@@ -746,8 +740,6 @@ S. 105.
 59. Verordnung (EU)
 Nr. 206/2010
 
-10
-
 Verordnung (EU) Nr. 206/2010 der Kommission vom 12. März 2010
 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon,
 aus denen das Verbringen bestimmter Tiere und bestimmten frischen
@@ -755,6 +747,18 @@ Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
 (EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
+
+60. Verordnung (EU)
+Nr. 605/2010
+
+Verordnung (EU) Nr. 605/2010 der Kommission vom 2. Juli 2010 zur
+Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
+für das Verbringen von Milcherzeugnissen und Rohmilch zum
+menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
+10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
+(EU) 2019/366, ABl. L 65 vom 6.3.2019, S. 1.
+
+10
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -765,16 +769,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-60. Verordnung (EU)
-Nr. 605/2010
-
-Verordnung (EU) Nr. 605/2010 der Kommission vom 2. Juli 2010 zur
-Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
-für das Verbringen von Milcherzeugnissen und Rohmilch zum
-menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
-10.7.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2018/1120, ABl. L 204 vom 13.8.2018, S. 31.
 
 61. Beschluss
 2010/381/EU
@@ -837,6 +831,15 @@ ABl. L 108 vom 26.4.2017, S. 7.
 Durchführungsbeschluss 2012/137/EU der Kommission vom 1. März
 2012 über die Einfuhr von Samen von Hausschweinen in die Europäische Union, Fassung gemäss ABl. L 64 vom 3.3.2012, S. 29.
 
+69. Durchführungsverordnung (EU)
+Nr. 139/2013
+
+Durchführungsverordnung (EU) Nr. 139/2013 der Kommission vom
+7. Januar 2013 zur Festlegung der Veterinärbedingungen für die
+Einfuhr bestimmter Vogelarten in die Union sowie der dafür geltenden
+Quarantänebedingungen, Fassung gemäss ABl. L 47 vom 20.2.2013,
+S. 1.
+
 11
 
 916.443.106
@@ -847,15 +850,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-69. Durchführungsverordnung (EU)
-Nr. 139/2013
-
-Durchführungsverordnung (EU) Nr. 139/2013 der Kommission vom
-7. Januar 2013 zur Festlegung der Veterinärbedingungen für die
-Einfuhr bestimmter Vogelarten in die Union sowie der dafür geltenden
-Quarantänebedingungen, Fassung gemäss ABl. L 47 vom 20.2.2013,
-S. 1.
 
 70. Durchführungsverordnung (EU)
 Nr. 577/2013
@@ -913,8 +907,18 @@ Sendungen mit lebenden Tieren und tierischen Erzeugnissen aus
 Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 2003/56/EG, Fassung gemäss ABl. L 277 vom 22.10.2015, S. 32.
 80. …
+81. Durchführungsverordnung (EU)
+2016/6
 
 12
+
+Durchführungsverordnung (EU) 2016/6 der Kommission vom
+5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
+Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
+nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 322/2014, ABl. L 3 vom
+6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung (EU)
+2017/2058, ABl. L 294 vom 11.11.2017, S. 29.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -925,17 +929,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-81. Durchführungsverordnung (EU)
-2016/6
-
-Durchführungsverordnung (EU) 2016/6 der Kommission vom
-5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
-Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
-nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
-der Durchführungsverordnung (EU) Nr. 322/2014, ABl. L 3 vom
-6.1.2016, S. 5; zuletzt geändert durch Durchführungsverordnung (EU)
-2017/2058, ABl. L 294 vom 11.11.2017, S. 29.
 
 82. Durchführungsverordnung (EU)
 2016/759
@@ -982,15 +975,7 @@ und bei der Verbringung solcher Tiere in die Union im Hinblick auf
 den Pilz Batrachochytrium salamandrivorans, Fassung gemäss
 ABl. L 62 vom 5.3.2018, S. 18.
 
-87. Durchführungsverordnung (EU)
-2018/700
-
-Durchführungsverordnung (EU) 2018/700 der Kommission vom
-8. Mai 2018 zur Änderung der Listen der Betriebe aus Drittländern,
-aus denen bestimmte Erzeugnisse tierischen Ursprungs eingeführt
-werden dürfen, im Hinblick auf bestimmte Betriebe aus Brasilien,
-Fassung gemäss ABl. L 118 vom 14.5.2018, S. 1.
-
+87. …
 88. Durchführungsverordnung (EU)
 2018/659
 
