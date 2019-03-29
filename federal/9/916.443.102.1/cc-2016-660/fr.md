@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20181130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20181130-fr-pdf-a.pdf"
+version: "2019-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 30 novembre 2018)
+du 21 novembre 2016 (Etat le 30 mars 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -330,10 +330,10 @@ Décision d’exécution
 
 Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
-l’apparition de foyers d’influenza aviaire hautement pathogène dans
-certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2018/1842, JO L 298
-du 23.11.2018, p. 65.
+l’apparition de foyers d’influenza aviaire hautement pathogène
+dans certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée
+en dernier lieu par la décision d’exécution (UE) 2019/490, JO L 84
+du 26.3.2019, p. 37.
 
 Dans son annexe, la décision d’exécution (UE) 2017/247 énumère les zones de protection, les zones de surveillance et les autres zones réglementées comme suit:
 Partie A
@@ -352,8 +352,8 @@ Pour le moment, aucun des États membres n’a d’autres zones réglementées.
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 28 nov. 2018, en vigueur depuis le
-30 nov. 2018 (RO 2018 4285).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 29 mars 2019, en vigueur depuis le
+30 mars 2019 (RO 2019 1051).
 
 5
 

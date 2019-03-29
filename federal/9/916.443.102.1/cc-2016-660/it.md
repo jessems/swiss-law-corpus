@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20181130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20181130-it-pdf-a.pdf"
+version: "2019-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190330/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 30 novembre 2018)
+del 21 novembre 2016 (Stato 30 marzo 2019)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -207,8 +207,8 @@ Art. 2e12
 
 Certificato sanitario
 
-Le partite di pulcini di un giorno e di uova da cova importate secondo gli articoli
-2–2d devono riportare nel certificato sanitario di cui all’articolo 20 e all’allegato IV
+Le partite di pulcini di un giorno e di uova da cova importate secondo gli articoli 2–
+2d devono riportare nel certificato sanitario di cui all’articolo 20 e all’allegato IV
 della direttiva 2009/158/CE13 la seguente indicazione:
 
 9
@@ -313,11 +313,11 @@ Bulgaria
 
 2
 
-Zone di protezione, zone di sorveglianza e ulteriori zone
-di restrizione negli Stati membri dell’UE colpiti
+Zone di protezione, zone di sorveglianza e ulteriori zone di
+restrizione negli Stati membri dell’UE colpiti
 
-Gli Stati membri dell’Unione europea colpiti e le zone di protezione, le zone di
-sorveglianza e le ulteriori zone di restrizione sono stabiliti nella decisione di esecuzione seguente:
+Gli Stati membri dell’Unione europea colpiti e le zone di protezione, le zone di sorveglianza e le ulteriori zone di restrizione sono stabiliti nella decisione di esecuzione
+seguente:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
@@ -328,8 +328,8 @@ Decisione di esecuzione Decisione di esecuzione (UE) 2017/247 della Commissione,
 del 9 febbraio 2017, relativa a misure di protezione contro i focolai
 di influenza aviaria ad alta patogenicità in alcuni Stati membri,
 GU L 36 dell’11.2.2017, pag. 62; modificata da ultimo dalla
-decisione di esecuzione (UE) 2018/1842, GU L 298 del 23.11.2018,
-pag. 65.
+decisione di esecuzione (UE) 2019/490, GU L 84 del 26.3.2019,
+pag. 37.
 
 L’allegato della decisione di esecuzione (UE) 2017/247 elenca le zone di protezione,
 le zone di sorveglianza e le ulteriori zone di restrizione come segue:
@@ -349,8 +349,8 @@ Al momento non vi sono Stati membri con ulteriori zone di restrizione.
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 28 nov. 2018, in vigore dal 30 nov. 2018
-(RU 2018 4285).
+Nuovo testo giusta il n. I dell’O dell’USAV del 29 mar. 2019, in vigore dal 30 mar. 2019
+(RU 2019 1051).
 
 5
 
