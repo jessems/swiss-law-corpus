@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20181130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20181130-de-pdf-a.pdf"
+version: "2019-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20190330/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20190330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 30. November 2018)
+vom 21. November 2016 (Stand am 30. März 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -318,8 +318,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/1842, ABl. L 298 vom
-23.11.2018, S. 65.
+durch Durchführungsbeschluss (EU) 2019/490, ABl. L 84 vom
+26.3.2019, S. 37.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -339,8 +339,8 @@ Zurzeit gibt es keine Mitgliedstaaten mit weiteren Restriktionsgebieten.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 28. Nov. 2018, in Kraft seit 30. Nov. 2018
-(AS 2018 4285).
+Fassung gemäss Ziff. I der V des BLV vom 29. März 2019, in Kraft seit 30. März 2019
+(AS 2019 1051).
 
 5
 
