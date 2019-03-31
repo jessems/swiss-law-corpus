@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52078/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/52081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Gesetz über die Gebäudeversicherung im
 Kanton Graubünden (VO zum
 Gebäudeversicherungsgesetz, VOzGebVG)
-Vom 26. Oktober 2010 (Stand 1. Januar 2018)
+Vom 26. Oktober 2010 (Stand 1. April 2019)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -47,6 +47,24 @@ BR 110.100
 1
 
 830.110
+Art. 2a *
+Versicherte Gefahren in der Elementarschadenversicherung
+1
+Schäden die aufgrund einer permanenten Rutschung entstanden sind, werden entschädigt, wenn:
+a)
+die Rutschgeschwindigkeit des betroffenen Gebiets sich erhöht;
+b)
+die Bewegungsrate der permanenten Rutschung eine starke Intensität aufweist;
+c)
+das Gebiet der roten Gefahrenzone für Gleitprozesse zugeordnet wird oder
+bleibt;
+d)
+das Gebäude einen Totalschaden erlitten hat;
+e)
+das Gebäude abgebrochen ist; und
+f)
+das Gebäude nicht in einer roten Gefahrenzone wiederhergestellt wird.
+
 3. Gegenstand und Umfang der Versicherung
 Art. 3
 
@@ -67,7 +85,7 @@ Art. 4
 1
 Nicht mit dem Gebäude versichert sind:
 a)
-betriebliche Einrichtungen gewerblicher und industrieller Anlagen einschliesslich der zugehörigen baulichen Einrichtungen, die mit den betrieblichen Einrichtungen ein zusammenhängendes Ganzes bilden, unabhängig davon, ob
+betriebliche Einrichtungen gewerblicher und industrieller Anlagen einschliesslich der zugehörigen baulichen Einrichtungen, die mit den betrieblichen Ein richtungen ein zusammenhängendes Ganzes bilden, unabhängig davon, ob
 und wie die betrieblichen und die zugehörigen Einrichtungen eingebaut sind;
 b)
 betriebliche Elektroinstallationen;
@@ -80,6 +98,10 @@ Aushub-, Grab- und Erdbohrarbeiten, Planierungs- und Umgebungsarbeiten,
 Arbeiten zur Verstärkung des Baugrundes, Spezialfundationen, bauliche Anlagen und Leitungen ausserhalb des Gebäudes, Anschlussgebühren.
 2
 Die Gebäudeversicherung regelt die Einzelheiten der Zugehörigkeit der Gebäudeteile, Einrichtungen und Ausbauten zur Gebäude- oder zur Fahrhabeversicherung.
+
+2
+
+830.110
 Art. 5
 Nicht versicherte Gebäude
 1
@@ -100,10 +122,6 @@ Art. 7
 Selbstbehalt
 1
 Ein Selbstbehalt ist nach folgender Skala wählbar:
-
-2
-
-830.110
 Selbstbehalt
 
 Prämienrabatt
@@ -165,7 +183,11 @@ In besonderen Fällen mit erheblicher Gefahr kann der Ausschluss sofort verfügt
 werden.
 3
 Gebäude mit einem Zeitwert von 30 Prozent und weniger werden von den Elementarschadengefahren Sturmwind und Schneedruck ausgeschlossen.
+3
+
+830.110
 4
+
 …*
 
 4. Versicherungsverhältnis
@@ -176,10 +198,6 @@ Die Erneuerung eines Gebäudes ist wesentlich, wenn sich dadurch der Versicherun
 2
 Der Gebäudewert hat sich wesentlich vermindert, wenn der Versicherungswert um
 mehr als 20 Prozent gesunken ist.
-
-3
-
-830.110
 Art. 11
 Ausnahmen von der Neuwertversicherung
 1
@@ -188,7 +206,7 @@ a) * wenn ein Gebäude nicht den Bauvorschriften, den Brandschutzvorschriften
 oder den anerkannten Regeln der Baukunde entspricht;
 b)
 wenn das Gebäude nach einem Totalschaden nicht wieder aufgebaut wird;
-c) * wenn ein Gebäude nicht mehr im Sinne seines Zwecks genutzt oder die In standhaltung des Gebäudes vernachlässigt wird.
+c) * wenn ein Gebäude nicht mehr im Sinne seines Zwecks genutzt oder die Instandhaltung des Gebäudes vernachlässigt wird.
 Art. 12
 Datenermittlung
 1
@@ -212,19 +230,17 @@ Massgebend für die Anpassung der Versicherungswerte an die Entwicklung der
 Baukosten ist der Schweizerische Baupreisindex, Bereich Hochbau, Grossregion
 Ostschweiz.
 Art. 15 *
+4
 
 …
 
+830.110
 4a. Elementarschadenprävention *
 Art. 15a *
 Elementarschadengefahr
 1
-Als wahrscheinlich gilt eine Elementarschadengefahr bei Gebäuden in den Gefah renzonen 1 (rote Gefahrenzone) und 2 (blaue Gefahrenzone) sowie in Gebieten mit
+Als wahrscheinlich gilt eine Elementarschadengefahr bei Gebäuden in den Gefahrenzonen 1 (rote Gefahrenzone) und 2 (blaue Gefahrenzone) sowie in Gebieten mit
 beträchtlichen Elementarschäden (gelbe Gebiete in den Gefahrenkarten).
-
-4
-
-830.110
 Art. 15b *
 Präventionsmassnahmen
 1
@@ -233,7 +249,7 @@ wenn die Erweiterung mindestens 30 Kubikmeter beträgt.
 2
 Ein Umbau ist umfassend, wenn sich der Versicherungswert des Gebäudes um mindestens 20 Prozent erhöht.
 3
-Ein Schaden ist beträchtlich, wenn er mindestens 20 Prozent des Versicherungs wertes des Gebäudes beträgt.
+Ein Schaden ist beträchtlich, wenn er mindestens 20 Prozent des Versicherungswertes des Gebäudes beträgt.
 4
 Verhältnismässig sind Massnahmen, die technisch geeignet sind, einen Schaden zu
 verhindern. Die Kosten der Massnahme dürfen nicht mehr als 75 Prozent der Kosten
@@ -260,23 +276,24 @@ Art. 16
 Gebäudeklassen
 1. Einteilung
 1
-Die Gebäude werden im Rahmen der amtlichen Bewertung hinsichtlich des Scha denrisikos in die Gebäudeklassen A oder B eingeteilt. *
+Die Gebäude werden im Rahmen der amtlichen Bewertung hinsichtlich des Schadenrisikos in die Gebäudeklassen A oder B eingeteilt. *
 a) * …
 b) * …
 c) * …
+5
+
+830.110
 2
-…*
 3
+
 …*
+…*
+
 Art. 17
 2. Gebäudeklasse A *
 1
 Zur Gebäudeklasse A gehören alle Gebäude, deren tragende Umfassungswände zu
 maximal einem Drittel brennbar sind. *
-
-5
-
-830.110
 Art. 18
 3. Gebäudeklasse B *
 1
@@ -311,6 +328,10 @@ b) * für die Gebäudeklasse B: 49 Rappen
 c) * …
 2
 In der Grundprämie ist eine Präventionsabgabe von zehn Rappen je tausend Franken Versicherungssumme enthalten.
+
+6
+
+830.110
 Art. 23
 3. Zuschlagsprämie
 1
@@ -325,11 +346,9 @@ c) * …
 4
 …*
 Art. 24 *
-6
 
 …
 
-830.110
 Art. 25 *
 
 …
@@ -351,7 +370,7 @@ Art. 28
 Prämie für die Bauzeitversicherung
 1
 Die Prämie für die Bauzeit einschliesslich der Präventionsabgabe ist ab Baubeginn
-bis Bauende zu entrichten. Sie wird nach Vorliegen der amtlichen Bewertung festge legt. Als Bauende gilt der Zeitpunkt, ab dem das Gebäude bezugsbereit ist. *
+bis Bauende zu entrichten. Sie wird nach Vorliegen der amtlichen Bewertung festgelegt. Als Bauende gilt der Zeitpunkt, ab dem das Gebäude bezugsbereit ist. *
 2
 Sie wird auf zwei Dritteln des Versicherungswertes berechnet.
 3
@@ -360,10 +379,16 @@ für das Bestimmen des Neu- und Zeitwertes für das sich im Bau befindende Gebä
 4
 …*
 Art. 29
-Prämienschuldnerin beziehungsweise Prämienschuldner *
 1
 …*
+
+Prämienschuldnerin beziehungsweise Prämienschuldner *
+
+7
+
+830.110
 2
+
 Gehört das Gebäude mehreren Personen, bezeichnen diese eine für die Rechnungsstellung zuständige Vertretung. Bei Unterlassung bezeichnet die Gebäudeversicherung die Vertretung. *
 3
 …*
@@ -375,14 +400,9 @@ Ermittlung des Schadens
 Ist ein Gebäude zu mindestens der Hälfte beschädigt, wird der Schaden anhand der
 brauchbaren Überreste ermittelt. Bei der Bewertung der brauchbaren Überreste ist
 massgebend, inwieweit die Überreste für den Wiederaufbau eines gleichartigen Gebäudes verwendet werden könnten.
-
-7
-
-830.110
 2
-
 Das Amt für Immobilienbewertung unterstützt die Gebäudeversicherung bei mittleren und grossen Schadenereignissen. Es nimmt Meldungen von versicherten Schäden von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte. Die Entschädigung für den von der
-Gebäudeversicherung organisierten oder bewilligten ersten Aus- oder Weiterbildungstag der Mitarbeitenden des Amts für Immobilienbewertung beträgt 350 Franken. Jeder weitere Aus- oder Weiterbildungstag wird nach den Verrechnungsansät zen für Dienstleistungen der kantonalen Verwaltung an Dritte entschädigt. *
+Gebäudeversicherung organisierten oder bewilligten ersten Aus- oder Weiterbildungstag der Mitarbeitenden des Amts für Immobilienbewertung beträgt 350 Franken. Jeder weitere Aus- oder Weiterbildungstag wird nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte entschädigt. *
 Art. 31
 Nichtwiederherstellung und Zweckänderung
 1
@@ -406,17 +426,15 @@ Die Verzinsung wird vom Tage der Schadenmeldung der Eigentümerin oder des
 Eigentümers an bis zur Auszahlung der Entschädigung maximal jedoch für drei Jahre geleistet. *
 3
 Der Zinsfuss entspricht dem Referenzzinssatz des Bundesamtes für das Wohnungswesen.
+8
 
+830.110
 7. Schlussbestimmungen
 Art. 34
 Übergangsrecht
 1
 Die auf Grund der bisherigen Ausführungsbestimmungen erfolgte Einteilung der
 Gebäude in Gebäudeklassen und die Belegung der Gebäude mit einer Elementarrisikoprämie gelten bis zu einer Risikoneubeurteilung durch die Gebäudeversicherung. *
-
-8
-
-830.110
 Art. 34a *
 Übergangsbestimmung zur Teilrevision vom 25. November 2014
 1
@@ -426,7 +444,7 @@ Art. 34b *
 1
 …*
 2
-Gebäude, die vor Inkrafttreten dieser Teilrevision nicht obligatorisch versichert wa ren sowie Gebäudebestandteile, die neu in die Versicherung eingeschlossen sind,
+Gebäude, die vor Inkrafttreten dieser Teilrevision nicht obligatorisch versichert waren sowie Gebäudebestandteile, die neu in die Versicherung eingeschlossen sind,
 sind versichert ab:
 a)
 Antragstellung an die Gebäudeversicherung;
@@ -797,6 +815,7 @@ Beschluss
 26.09.2017
 26.09.2017
 26.09.2017
+06.08.2019
 
 Inkrafttreten
 01.01.2018
@@ -827,6 +846,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 
 Element
 Art. 13
@@ -857,6 +877,7 @@ Art. 33 Abs. 2
 Art. 34 Abs. 1
 Art. 34b Abs. 1
 Art. 35 Abs. 2
+Art. 2a
 
 Änderung
 Titel geändert
@@ -887,6 +908,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 2017-033
@@ -917,6 +939,7 @@ AGS Fundstelle
 2017-033
 2017-033
 2017-033
+2019-016
 
 11
 
@@ -926,6 +949,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 2 Abs. 1, a)
+Art. 2a
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
@@ -984,13 +1008,13 @@ Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 1, c)
 Art. 23 Abs. 2
-Art. 23 Abs. 3
 
 12
 
 Beschluss
 26.10.2010
 26.09.2017
+06.08.2019
 26.09.2017
 30.06.2015
 30.06.2015
@@ -1023,7 +1047,6 @@ Beschluss
 26.09.2017
 25.11.2014
 26.09.2017
-25.11.2014
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1054,6 +1077,7 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2016
 01.01.2016
@@ -1086,7 +1110,6 @@ Inkrafttreten
 01.01.2018
 01.01.2015
 01.01.2018
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1117,6 +1140,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1171,7 +1195,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1179,6 +1202,7 @@ aufgehoben
 
 AGS Fundstelle
 2017-033
+2019-016
 2017-033
 2015-020
 2015-020
@@ -1211,7 +1235,6 @@ AGS Fundstelle
 2017-033
 2014-032
 2017-033
-2014-032
 2014-032
 2014-032
 2014-032
@@ -1241,6 +1264,7 @@ AGS Fundstelle
 
 830.110
 Element
+Art. 23 Abs. 3
 Art. 23 Abs. 4
 Art. 24
 Art. 25
@@ -1273,6 +1297,7 @@ Art. 35 Abs. 2
 Beschluss
 25.11.2014
 25.11.2014
+25.11.2014
 26.09.2017
 26.09.2017
 26.09.2017
@@ -1301,6 +1326,7 @@ Beschluss
 26.09.2017
 
 Inkrafttreten
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2018
@@ -1334,6 +1360,7 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -1361,6 +1388,7 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2014-032
 2014-032
 2014-032
 2017-033
