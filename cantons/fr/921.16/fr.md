@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28913/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/28914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -12,21 +12,21 @@ format: "pdf"
 921.16
 Ordonnance concernant les subventions cantonales aux
 forêts et à la protection contre les catastrophes naturelles
-du 30.03.2004 (version entrée en vigueur le 01.01.2012)
+du 30.03.2004 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi fédérale du 4 octobre 1991 sur les forêts et son ordonnance d'exé cution du 30 novembre 1992;
-Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) et son règlement d'exécution du 11 décembre
-2001 (RFCN);
-Vu la loi du 17 novembre 1999 sur les subventions et son règlement d'exé cution du 22 août 2000;
+Vu la loi fédérale du 4 octobre 1991 sur les forêts et son ordonnance d'exécution du 30 novembre 1992;
+Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
+naturelles (LFCN) et son règlement d'exécution du 11 décembre 2001
+(RFCN);
+Vu la loi du 17 novembre 1999 sur les subventions et son règlement d'exécution du 22 août 2000;
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
 Art. 1
 Objet (art. 64 LFCN)
 1
-La présente ordonnance fixe les modes, le calcul et les critères destinés à
-arrêter le montant des subventions cantonales aux forêts et à la protection
+La présente ordonnance fixe les modes, le calcul et les critères destinés à arrêter le montant des subventions cantonales aux forêts et à la protection
 contre les catastrophes naturelles.
 2
 La législation sur les subventions est applicable, au surplus, pour les questions qui ne sont pas réglées dans la présente ordonnance.
@@ -53,8 +53,8 @@ Forêts et protection contre les catastrophes naturelles, subventions – O
 Art. 3
 Montant maximal des dépenses subventionnables
 1
-Le montant maximal des dépenses subventionnables est fixé à l'avance
-pour chaque engagement par l'autorité compétente pour accorder les subventions.
+Le montant maximal des dépenses subventionnables est fixé à l'avance pour
+chaque engagement par l'autorité compétente pour accorder les subventions.
 2
 Il est déterminé compte tenu des méthodes de travail les plus rationnelles.
 Art. 4
@@ -66,10 +66,10 @@ Pour les engagements globaux, le montant minimal des dépenses subventionnables 
 Art. 5
 Restitution en cas de changement d'affectation
 1
-En cas de changement d'affectation du bien subventionné dans les vingt
-ans à compter du versement du solde de la subvention, l'autorité compétente
-pour accorder les subventions peut exiger la restitution totale ou partielle de
-la subvention.
+En cas de changement d'affectation du bien subventionné dans les vingt ans
+à compter du versement du solde de la subvention, l'autorité compétente pour
+accorder les subventions peut exiger la restitution totale ou partielle de la
+subvention.
 Art. 6
 Promotion des unités de gestion (art. 10 et 11 LFCN)
 1
@@ -77,21 +77,23 @@ Les subventions pour les bâtiments d'exploitation (annexe 1, ch. 2.4) sont
 réservées aux unités de gestion rationnelles.
 Art. 7
 
-Mesures subventionnées, taux cantonaux maximaux et critères
-de calcul des subventions
+Mesures subventionnées, taux cantonaux maximaux et critères de
+calcul des subventions
 1
-Les mesures qui peuvent être subventionnées, les taux cantonaux maximaux des subventions ainsi que les critères permettant d'arrêter le montant
-de la subvention sont fixés dans l'annexe 1 à la présente ordonnance.
+Les mesures qui peuvent être subventionnées, les taux cantonaux maximaux
+des subventions ainsi que les critères permettant d'arrêter le montant de la
+subvention sont fixés dans l'annexe 1 à la présente ordonnance.
 2
 Lorsque, parmi d'autres critères, le montant de la subvention dépend aussi
-de la capacité financière des bénéficiaires de la subvention, l'autorité compétente pour accorder les subventions s'inspire aussi des critères de calcul
-fixés aux articles 8 et 9 de la présente ordonnance.
+de la capacité financière des bénéficiaires de la subvention, l'autorité compétente pour accorder les subventions s'inspire aussi des critères de calcul fixés
+aux articles 8 et 9 de la présente ordonnance.
 Art. 8
 
-Critères de calcul de la capacité financière des communes et
-des autres personnes morales (art. 66 al. 2 let. c LFCN)
+Critères de calcul de la capacité financière des communes et des
+autres personnes morales (art. 66 al. 2 let. c LFCN)
 1
-L'échelonnement du taux de la subvention (ci-dessous: le taux) est déterminé sur la base du taux cantonal maximal prévu dans l'annexe 1 (ci-des sous: le taux maximal).
+L'échelonnement du taux de la subvention (ci-dessous: le taux) est déterminé sur la base du taux cantonal maximal prévu dans l'annexe 1 (ci-dessous: le
+taux maximal).
 
 2
 
@@ -99,10 +101,8 @@ Forêts et protection contre les catastrophes naturelles, subventions – O
 
 921.16
 
-2
-
-La capacité financière des communes est donnée par leur indice du potentiel fiscal. Lorsque la capacité financière des communes est le seul critère
-permettant d'arrêter le montant de la subvention, le taux doit être échelonné
+La capacité financière des communes est donnée par leur indice du potentiel
+fiscal. Lorsque la capacité financière des communes est le seul critère permettant d'arrêter le montant de la subvention, le taux doit être échelonné
 comme il suit:
 a) indice du potentiel fiscal ≤ 60: 100 % du taux maximal;
 b) 60 < indice du potentiel fiscal ≤ 75: 80 % du taux maximal;
@@ -112,33 +112,33 @@ e) 105 < indice du potentiel fiscal ≤ 20: 20 % du taux maximal;
 f)
 120 < indice du potentiel fiscal: pas de subvention.
 3
-Lorsque la subvention est destinée à une association de communes et que
-la capacité financière est le seul critère permettant d'arrêter le montant de la
-subvention, le taux doit être échelonné au prorata de l'indice du potentiel
-fiscal de chacune des communes.
+Lorsque la subvention est destinée à une association de communes et que la
+capacité financière est le seul critère permettant d'arrêter le montant de la
+subvention, le taux doit être échelonné au prorata de l'indice du potentiel fiscal de chacune des communes.
 4
-Pour les corporations de triage (art. 10 et 11 LFCN) et les syndicats d'amé liorations forestières (art. 13 LFCN; art. 8 let. a et 21 ss de la loi du 30 mai
-1990 sur les améliorations foncières), lorsque la capacité financière est le
-seul critère permettant d'arrêter le montant de la subvention, le taux doit en
-tout cas correspondre à la moitié du taux cantonal maximal prévu dans l'an nexe 1.
+Pour les corporations de triage (art. 10 et 11 LFCN) et les syndicats d'améliorations forestières (art. 13 LFCN; art. 8 let. a et 21 ss de la loi du 30 mai
+1990 sur les améliorations foncières), lorsque la capacité financière est le seul
+critère permettant d'arrêter le montant de la subvention, le taux doit en tout
+cas correspondre à la moitié du taux cantonal maximal prévu dans l'annexe 1.
 5
 Pour les autres personnes morales, lorsque la capacité financière est le seul
 critère permettant d'arrêter le montant de la subvention, le taux doit correspondre à la moitié du taux cantonal maximal prévu dans l'annexe 1.
+2
+
 Art. 9
 
 Critères de calcul de la capacité financière des personnes physiques (art. 66 al. 2 let. c LFCN)
 1
-L'échelonnement du taux de la subvention (ci-dessous: le taux) est déterminé sur la base du taux cantonal maximal prévu dans l'annexe 1 (ci-des sous: le taux maximal).
+L'échelonnement du taux de la subvention (ci-dessous: le taux) est déterminé sur la base du taux cantonal maximal prévu dans l'annexe 1 (ci-dessous: le
+taux maximal).
 2
-La capacité financière des personnes physiques est donnée, d'une part, par
-le revenu annuel net ressortant du dernier avis de taxation entré en force
-(code 4.91) les concernant et, d'autre part, par les actifs mentionnés dans
-leur dernière déclaration d'impôt (art. 53 à 59 de la loi du 6 juin 2000 sur les
-impôts cantonaux directs).
+La capacité financière des personnes physiques est donnée, d'une part, par le
+revenu annuel net ressortant du dernier avis de taxation entré en force (code
+4.91) les concernant et, d'autre part, par les actifs mentionnés dans leur dernière déclaration d'impôt (art. 53 à 59 de la loi du 6 juin 2000 sur les impôts
+cantonaux directs).
 3
 Les personnes physiques dont le revenu net ou les actifs excèdent 130'000
-francs de revenu ou 1 million de francs de fortune n'ont pas droit à une subvention si la capacité financière est le seul critère permettant d'arrêter le
-montant de la subvention.
+francs de revenu ou 1 million de francs de fortune n'ont pas droit à une subvention si la capacité financière est le seul critère permettant d'arrêter le montant de la subvention.
 
 3
 
@@ -146,26 +146,24 @@ Forêts et protection contre les catastrophes naturelles, subventions – O
 
 921.16
 
-4
-
-Lorsque la capacité financière est le seul critère permettant d'arrêter le
-montant de la subvention, le taux doit être échelonné comme il suit:
+Lorsque la capacité financière est le seul critère permettant d'arrêter le montant de la subvention, le taux doit être échelonné comme il suit:
 a) revenu net ≤ 50'000 francs: 100 % du taux maximal;
 b) 50'000 francs < revenu net ≤ 70'000 francs: 80 % du taux maximal;
 c) 70'000 francs < revenu net ≤ 90'000 francs: 60 % du taux maximal;
 d) 90'000 francs < revenu net ≤ 110'000 francs: 40 % du taux maximal;
 e) 110'000 francs < revenu net ≤ 130'000 francs: 20 % du taux maximal.
+4
+
 Art. 10
 Directives techniques d'application
 1
-Le Service des forêts et de la faune émet les directives techniques nécessaires à l'application des mesures d'encouragement.
+Le Service des forêts et de la nature émet les directives techniques nécessaires à l'application des mesures d'encouragement.
 2
-Conformément à l'article 64 al. 3 du règlement du 11 décembre 2001 sur
-les forêts et la protection contre les catastrophes naturelles, ces directives
-sont mises en consultation auprès de la Direction des finances. En cas de
-désaccord, les points litigieux sont soumis au Conseil d'Etat pour décision.
+Conformément à l'article 64 al. 3 du règlement du 11 décembre 2001 sur les
+forêts et la protection contre les catastrophes naturelles, ces directives sont
+mises en consultation auprès de la Direction des finances. En cas de désaccord, les points litigieux sont soumis au Conseil d'Etat pour décision.
 3
-Ces directives sont approuvées par la Direction des institutions, de l'agri culture et des forêts.
+Ces directives sont approuvées par la Direction des institutions, de l'agriculture et des forêts.
 Art. 11
 Modifications
 1
@@ -179,7 +177,7 @@ La présente ordonnance est applicable aux demandes de subventions pendantes lor
 Art. 13
 Entrée en vigueur
 1
-Cette ordonnance entre en vigueur le 1 er avril 2004.
+Cette ordonnance entre en vigueur le 1er avril 2004.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -208,6 +206,7 @@ Elément touché
 23.08.2011
 23.08.2011
 23.08.2011
+02.04.2019
 
 Acte
 Annexe 1
@@ -221,6 +220,7 @@ Art. 8
 Art. 2
 Art. 10
 Annexe 1
+Art. 10 al. 1
 
 Type de
 modification
@@ -236,6 +236,7 @@ modifié
 modifié
 modifié
 contenu modifié
+modifié
 
 Entrée en
 vigueur
@@ -251,6 +252,7 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -265,6 +267,7 @@ vigueur
 01.01.2011
 01.01.2008
 01.01.2012
+01.04.2019
 01.01.2005
 01.01.2008
 01.01.2012
@@ -283,6 +286,7 @@ Source (ROF depuis 2002)
 2011_070
 2011_070
 2011_070
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -295,6 +299,7 @@ Art. 6
 Art. 8
 Art. 10
 Art. 10
+Art. 10 al. 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -302,6 +307,7 @@ Annexe 1
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -324,6 +330,7 @@ Adoption
 04.10.2010
 25.11.2008
 23.08.2011
+02.04.2019
 07.12.2004
 25.11.2008
 23.08.2011
@@ -339,6 +346,7 @@ Adoption
 2010_101
 2008_137
 2011_070
+2019_023
 2004_151
 2008_137
 2011_070
