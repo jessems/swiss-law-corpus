@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2519/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.01.2019)
+vom 25.10.2010 (Stand 01.04.2019)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -78,7 +78,7 @@ als Statut:[^2]
 
 ###### Art. 5 Institute, Forschungsstellen und Zentren
 
-<sup>1</sup> Wissenschaftliche Institute, Forschungsstellen und Zentren sind gesondert geleitete und verwaltete Lehr- und Forschungsstätten der Universität. Sie haben keine eigene Rechtspersönlichkeit.
+<sup>1</sup> Wissenschaftliche Institute, Forschungsstellen, Institute mit gesamtuniversitären Aufgaben oder besonderem Auftrag sowie Zentren sind gesondert geleitete und verwaltete Lehr- und Forschungsstätten der Universität. Sie haben keine eigene Rechtspersönlichkeit.\*
 
 <sup>2</sup> Sie betätigen sich in Lehre, Forschung sowie Weiterbildung und erbringen Dienstleistungen.
 
@@ -93,6 +93,8 @@ als Statut:[^2]
 ###### Art. 7 Grundsatz
 
 <sup>1</sup> Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und Politikwissenschaften.
+
+<sup>1<sup>bis</sup></sup> Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.\*
 
 <sup>2</sup> Sie fördert das persönliche und gesellschaftliche Verantwortungsbewusstsein der Universitätsangehörigen und bereitet die Studierenden darauf vor, in Beruf und Öffentlichkeit nach wissenschaftlichen Methoden und Erkenntnissen sowie nach ethischen Grundsätzen zu handeln.
 
@@ -142,7 +144,7 @@ als Statut:[^2]
 
 ###### Art. 15 Grundsatz
 
-<sup>1</sup> Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen.
+<sup>1</sup> Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen und Humanmedizin.\*
 
 ###### Art. 16 Ausbildungsstufen
 
@@ -172,9 +174,9 @@ als Statut:[^2]
 
 <sup>1</sup> Die Universität kann in den angebotenen Studienschwerpunkten und Programmen folgende Grade verleihen:
 
-- a) Bachelor (B. A. HSG in..);
-- b) Master (M. A. HSG in..);
-- c) Doktorin oder Doktor (Dr.; Doctor of Philosophy, PhD);
+- a)\* Bachelor;
+- b)\* Master;
+- c)\* Doktorin oder Doktor;
 - d) Privatdozentin oder Privatdozent.
 
 <sup>2</sup> Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und didaktische Eignung verfügt, kann habilitiert werden und den Grad einer Privatdozentin oder eines Privatdozenten erlangen.
@@ -251,7 +253,7 @@ als Statut:[^2]
 
 - a) die Rektorin oder der Rektor oder eine von ihr oder ihm bestimmte Prorektorin oder ein Prorektor;
 - b) die Präsidentin oder der Präsident, die oder der aus dem Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren stammt;
-- c) eine Vertreterin oder ein Vertreter jeder Abteilung, die oder der aus dem Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren stammt;
+- c)\* eine Vertreterin oder ein Vertreter jeder Abteilung, die oder der aus dem Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren oder der Assoziierten Professorinnen und Professoren stammt;
 - d) eine Angehörige oder ein Angehöriger des Mittelbaus;
 - e) eine Studierende oder ein Studierender der Doktoratsstufe.
 
@@ -287,6 +289,7 @@ als Statut:[^2]
 - b) die Mitglieder des Lehrkörpers;
 - c) die weiteren Wissenschaftlichen Mitarbeitenden;
 - d) die immatrikulierten Studierenden;
+- d<sup>bis</sup>)\* die an einer anderen Hochschule im Rahmen eines Joint Programms mit der Universität immatrikulierten Studierenden;
 - e) die übrigen Teilnehmenden an Lehrveranstaltungen;
 - f) die Mitarbeitenden der Universitätsverwaltung.
 
@@ -337,7 +340,11 @@ als Statut:[^2]
   -  Ständigen Dozierenden;
 - b) Lehrbeauftragten.
 
-<sup>2</sup> Die Mitglieder des Lehrkörpers gehören einer Abteilung an. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet der Senatsausschuss.
+<sup>2</sup> Die Mitglieder des Lehrkörpers gehören an:\*
+
+- a)\* vorbehältlich von Bst. c dieser Bestimmung einer Abteilung. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet der Senatsausschuss;
+- b)\* zusätzlich der School of Medicine, wenn sie auch in der Ausbildung in Humanmedizin tätig sind;
+- c)\* nur der School of Medicine, wenn sie ausschliesslich in der Ausbildung in Humanmedizin tätig sind.
 
 ###### Art. 39 Aufgaben
 
@@ -439,13 +446,13 @@ als Statut:[^2]
 
 ###### Art. 50 b) Lehre
 
-<sup>1</sup> Die Dozierenden bilden die Studierenden aus. Sie bemühen sich um eine hohe Qualität der Lehre, die dem Stand der Forschung in dem Fachgebiet Rechnung trägt.
+<sup>1</sup> Die Dozierenden und die Lehrbeauftragten bilden die Studierenden aus. Sie bemühen sich um eine hohe Qualität der Lehre, die dem Stand der Forschung in dem Fachgebiet Rechnung trägt.\*
 
 <sup>2</sup> Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss Lehrplan durch, nehmen die vorgeschriebenen Prüfungen ab und beurteilen die in ihrem Lehr- und Forschungsgebiet eingereichten wissenschaftlichen Arbeiten.
 
-<sup>3</sup> Ordentliche Professorinnen und Ordentliche Professoren und weitere Dozierende, die habilitiert sind oder eine gleichwertige wissenschaftliche Leistung aufweisen, betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.\*
+<sup>3</sup> Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinnen und Assoziierte Professoren und weitere zu bezeichnende Dozierende, betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.\*
 
-<sup>4</sup> Die Ordentlichen Professorinnen und Ordentlichen Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt statt.
+<sup>4</sup> Die Ordentlichen Professorinnen und Ordentlichen Professoren sowie die Assoziierten Professorinnen und Assoziierten Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt statt.\*
 
 <sup>5</sup> Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatdozentinnen und Privatdozenten vorsehen.
 
@@ -617,15 +624,25 @@ als Statut:[^2]
 
 <sup>3</sup> Der Senatsausschuss erlässt Vollzugsbestimmungen.
 
-###### Art. 70 b) Master-Stufe
+###### Art. 70 b) Master-Stufe 1. Grundsatz\*
 
 <sup>1</sup> Die Zulassung zur Master-Stufe ist in der Prüfungs- und Studienordnung der Master-Stufe geregelt.
+
+###### Art. 70a\* 2. Ausbildung in Humanmedizin
+
+<sup>1</sup> Die Zulassung zur Ausbildung in Humanmedizin ist in der Prüfungs- und Studienordnung des Studiengangs Humanmedizin geregelt.
+
+<sup>2</sup> Die Anordnungen von Zulassungsbeschränkungen setzt voraus, dass:
+
+- a) die Universität geeignete Massnahmen zur Vermeidung der Beschränkung ergriffen hat und
+- b) die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen und
+- c) die Koordination mit anderen Hochschulen gewährleistet ist.
 
 ###### Art. 71 c) Doktorats-Stufe
 
 <sup>1</sup> Die Zulassung zum Doktorat richtet sich nach der Promotionsordnung für das Doktorat.
 
-###### Art. 72 d) Ausländerzahlbeschränkung
+###### Art. 72 d) Ausländerzahlbeschränkung 1. Grundsatz\*
 
 <sup>1</sup> Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden mit Wohnsitz im Ausland ist beschränkt.
 
@@ -634,6 +651,12 @@ als Statut:[^2]
 <sup>3</sup> Die Prüfungen im Rahmen des Zulassungsverfahrens sind grundsätzlich durch Mitglieder des Lehrkörpers abzunehmen. Ausnahmsweise können auch Wissenschaftliche Mitarbeitende und qualifizierte Personen aus der Praxis mit dieser Aufgabe betraut werden.
 
 <sup>4</sup> Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
+
+###### Art. 72a\* 2. Ausbildung in Humanmedizin
+
+<sup>1</sup> Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden mit Wohnsitz im Ausland zur Ausbildung in Humanmedizin ist beschränkt.
+
+<sup>2</sup> Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
 
 ###### Art. 73 Exmatrikulation
 
@@ -807,6 +830,7 @@ als Statut:[^2]
 - a) die Rektorin oder der Rektor als Vorsitzende oder Vorsitzender;
 - b) die Prorektorinnen und die Prorektoren;
 - c) die Abteilungsvorstehenden;
+- c<sup>bis</sup>)\* die Leiterin oder der Leiter der School of Medicine;
 - d) die Verwaltungsdirektorin oder der Verwaltungsdirektor;
 - e) die Präsidentinnen oder Präsidenten des Mittelbaus und der Studentenschaft.
 
@@ -978,7 +1002,7 @@ als Statut:[^2]
 
 <sup>1</sup> Akademische Kommissionen wie Berufungskommissionen, Programmkommissionen, Weiterbildungskommission, Forschungskommission und Kommission für die Gleichstellung von Frauen und Männern nehmen Aufgaben wahr, die ihnen durch Gesetz, Statut oder ergangene Erlasse zugewiesen sind.
 
-###### Art. 109 Kommission für Gleichstellung: Aufgaben
+###### Art. 109 Kommission für Gleichstellung a) Aufgaben\*
 
 <sup>1</sup> Die Kommission für die Gleichstellung von Frauen und Männern vertritt die Chancengleichheit an der Universität und nimmt zu Gleichstellungsanliegen Stellung.
 
@@ -987,11 +1011,11 @@ als Statut:[^2]
 - a) berät sie die Angehörigen der Universität in Gleichstellungsfragen und fördert konkrete Massnahmen zur Verringerung von Ungleichheit;
 - b) ist sie bei Entscheidungen und Erlassen, welche Gleichstellungsanliegen betreffen, anzuhören und kann dazu einen Antrag stellen.
 
-###### Art. 110 Zusammensetzung
+###### Art. 110 b) Zusammensetzung\*
 
 <sup>1</sup> Der Kommission für Gleichstellung gehören an:
 
-- a) eine Ordentliche Professorin oder ein Ordentlicher Professor je Abteilung;
+- a)\* eine Ordentliche oder Assoziierte Professorin bzw. ein Ordentlicher oder Assoziierter Professor je Abteilung;
 - b) je zwei Angehörige von Mittelbau und Studentenschaft.
 
 <sup>2</sup> Den Vorsitz führt in der Regel ein Senatsmitglied.
@@ -1026,7 +1050,8 @@ als Statut:[^2]
 <sup>1</sup> Der Disziplinarkommission gehören an:
 
 - a) eine Präsidentin oder ein Präsident, die oder der weder zur Universität in einem Dienstverhältnis steht noch immatrikuliert ist;
-- b) zwei Ordentliche Professorinnen oder Ordentliche Professoren und je eine Angehörige oder ein Angehöriger des Mittelbaus wie der Studentenschaft als Mitglieder sowie eine vom Universitätsrat bestimmte Anzahl Ersatzmitglieder.
+- b)\* zwei Ordentliche Professorinnen oder Ordentliche Professoren und je eine Angehörige oder ein Angehöriger des Mittelbaus wie der Studentenschaft als Mitglieder;
+- c)\* wenigstens zwei Ersatzmitglieder, die vom Universitätsrat bestimmt werden. Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin.
 
 <sup>2</sup> Die Disziplinarkommission wird vom Universitätsrat gewählt. Sie entscheidet stets in ordentlicher Besetzung.
 
@@ -1047,7 +1072,7 @@ als Statut:[^2]
 - a) vier Ordentliche Professorinnen und Ordentliche Professoren als Mitglieder, davon eine oder einer als Präsidentin oder Präsident;
 - b) je eine Vertreterin oder ein Vertreter des Mittelbaus und der Studentenschaft als Mitglieder.
 
-<sup>2</sup> Für jede Mitgliederkategorie wird eine gleiche Anzahl Ersatzmitglieder bestimmt. Die Rekurskommission entscheidet in ordentlicher Besetzung. Die Präsidentin oder der Präsident hat den Stichentscheid.
+<sup>2</sup> Für jede Mitgliederkategorie wird eine gleiche Anzahl Ersatzmitglieder bestimmt. Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin. Die Rekurskommission entscheidet in ordentlicher Besetzung. Die Präsidentin oder der Präsident hat den Stichentscheid.\*
 
 <sup>3</sup> Die Rekurskommission entscheidet in erster Instanz Rekurse gegen Verfügungen von Universitätsorganen, die sich auf Studien- oder Prüfungsvorschriften stützen.
 
@@ -1100,7 +1125,7 @@ als Statut:[^2]
 
 <sup>1</sup> Die Verwaltungssprache ist deutsch. Offizielle schriftliche oder elektronische Veröffentlichungen können zusätzlich in einer anderen Landessprache oder in Englisch erfolgen.
 
-# (5.) V. Wissenschaftliche Institute, Forschungsstellen, Institute mit gesamtuniversitären Aufgaben und Zentren
+# (5.) V. Wissenschaftliche Institute, Forschungsstellen, Institute mit gesamtuniversitären Aufgaben oder besonderem Auftrag sowie Zentren\*
 
 ## (5.1.) 1. Wissenschaftliche Institute und Forschungsstellen
 
@@ -1112,7 +1137,7 @@ als Statut:[^2]
 
 ###### Art. 125 Leitung
 
-<sup>1</sup> Die Leitung der wissenschaftlichen Institute und Forschungsstellen obliegt in der Regel den Ordentlichen Professorinnen und Ordentlichen Professoren.
+<sup>1</sup> Die Leitung der wissenschaftlichen Institute und Forschungsstellen obliegt in der Regel den Ordentlichen oder Assoziierten Professorinnen bzw. Ordentlichen oder Assoziierten Professoren.\*
 
 <sup>2</sup> Der Universitätsrat wählt auf Antrag des Senats die Präsidentin oder den Präsidenten des Geschäftsleitenden Ausschusses und die Direktorinnen und Direktoren. Die übrigen leitenden und beratenden Organe werden durch die Satzung bestimmt.
 
@@ -1132,7 +1157,7 @@ als Statut:[^2]
 
 <sup>3</sup> Sie kann im Rahmen der gesamtuniversitären Vorgaben Richtlinien für die Personaladministration erlassen.
 
-## (5.2.) 2. Institute mit gesamtuniversitären Aufgaben
+## (5.2.) 2. Institute mit gesamtuniversitären Aufgaben oder besonderem Auftrag\*
 
 ###### Art. 128 Stellung und Aufgaben der Executive School
 
@@ -1145,6 +1170,24 @@ als Statut:[^2]
 <sup>4</sup> Zweck, Aufgaben und Leitungsorganisation werden in der Satzung festgelegt und deren Umsetzung in einer jährlichen Leistungsvereinbarung mit der Rektorin oder dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
 
 <sup>5</sup> Die Weiterbildungskommission der Universität erfüllt die Aufgabe als Geschäftsleitender Ausschuss der Executive School.
+
+###### Art. 128a\* School of Medicine a) Stellung und Aufgabe
+
+<sup>1</sup> Die Universität führt eine School of Medicine (Med-HSG).
+
+<sup>2</sup> Die School of Medicine besteht als Institut mit besonderem Auftrag. Sie stellt in Zusammenarbeit mit den Kooperationspartnern Universität Zürich und Kantonsspital St.Gallen die Ausbildung in Humanmedizin sicher.
+
+<sup>3</sup> Die Stellung der School of Medicine richtet sich nach den Bestimmungen für die wissenschaftlichen Institute und Forschungsstellen. Die Satzung kann abweichende Bestimmungen enthalten. Vorbehalten bleiben besondere durch den Universitätsrat erlassene Vorschriften.
+
+<sup>4</sup> Zweck, Aufgaben und Leitungsorganisation werden in der Satzung festgelegt und deren Umsetzung in einer jährlichen Leistungsvereinbarung mit der Rektorin oder dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
+
+###### Art. 128b\* b) Zusammenarbeit mit Kooperationspartnern
+
+<sup>1</sup> Die Zusammenarbeit der Universität mit der Universität Zürich und dem Kantonsspital St.Gallen ist in Kooperationsvereinbarungen geregelt.
+
+<sup>2</sup> Die School of Medicine stellt die Koordination der Ausbildung in Humanmedizin mit der Universität Zürich und dem Kantonsspital St.Gallen über eine gemeinsame Koordinationskommission sicher.
+
+<sup>3</sup> Die Zusammensetzung und die Aufgaben der Koordinationskommission richten sich nach der Kooperationsvereinbarung zwischen der Universität und der Universität Zürich.
 
 ## (5.3.) 3. Zentren
 
@@ -1181,7 +1224,15 @@ als Statut:[^2]
 
 <sup>1</sup> HSG Alumni ist die Ehemaligen-Organisation der Universität St.Gallen.
 
-<sup>2</sup> HSG Alumni hat eigene Rechtspersönlichkeit.
+<sup>2</sup> Sie hat eigene Rechtspersönlichkeit.\*
+
+<sup>3</sup> Sie fördert die Vernetzung unter den Ehemaligen und sorgt für die Bindung der Ehemaligen an die Universität.\*
+
+###### Art. 133a\* Datenweitergabe an HSG Alumni
+
+<sup>1</sup> Zur Förderung der Bindung der Ehemaligen an die Universität kann HSG Alumni von der Universität diejenigen Daten der Studierenden, Absolventinnen und Absolventen erhalten, welche für die Kontaktaufnahme erforderlich sind.
+
+<sup>2</sup> Einzelheiten werden in einem Vertrag zwischen HSG Alumni und der Universität geregelt. Der Vertrag wird vom Senatsausschuss abgeschlossen.
 
 ###### Art. 134 Übergangsbestimmungen
 
@@ -1204,8 +1255,20 @@ nGS 46–4
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–4 | 25.10.2010 | 01.01.2011 |
+| Art. 5, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 15, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 19, Abs. 1, a) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 19, Abs. 1, b) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 19, Abs. 1, c) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 29, Abs. 1, c) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 32, Abs. 1, d<sup>bis</sup>) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 33, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 38, Abs. 1, a), 1<sup>bis</sup>. | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 38, Abs. 2 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 38, Abs. 2, a) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 38, Abs. 2, b) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 38, Abs. 2, c) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 39a | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 40, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 40, Abs. 3 | aufgehoben | 2017-035 | 13.03.2017 | 01.06.2017 |
@@ -1217,10 +1280,32 @@ nGS 46–4
 | Art. 44, Abs. 3<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 45, Abs. 2 | eingefügt | 2019-022 | 10.12.2018 | 01.01.2019 |
 | Art. 46, Abs. 2 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 50, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 50, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 50, Abs. 3 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 50, Abs. 4 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 60, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 61, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 70 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 70a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 72 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 72a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 92, Abs. 1, c<sup>bis</sup>) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 109 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 110 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 110, Abs. 1, a) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 114, Abs. 1, b) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 114, Abs. 1, c) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 116, Abs. 2 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Gliederungstitel 5. | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 125, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Gliederungstitel 5.2. | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 128a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 128b | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 133, Abs. 2 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 133, Abs. 3 | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 133a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 134<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -1246,6 +1331,40 @@ nGS 46–4
 | 13.03.2017 | 01.06.2017 | Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 |
 | 13.03.2017 | 01.06.2017 | Art. 134<sup>bis</sup> | eingefügt | 2017-035 |
 | 10.12.2018 | 01.01.2019 | Art. 45, Abs. 2 | eingefügt | 2019-022 |
+| 14.01.2019 | 01.04.2019 | Art. 5, Abs. 1 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 15, Abs. 1 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 19, Abs. 1, a) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 19, Abs. 1, b) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 19, Abs. 1, c) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 29, Abs. 1, c) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 32, Abs. 1, d<sup>bis</sup>) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 38, Abs. 2 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 38, Abs. 2, a) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 38, Abs. 2, b) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 38, Abs. 2, c) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 50, Abs. 1 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 50, Abs. 3 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 50, Abs. 4 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 70 | Artikeltitel geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 70a | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 72 | Artikeltitel geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 72a | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 92, Abs. 1, c<sup>bis</sup>) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 109 | Artikeltitel geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 110 | Artikeltitel geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 110, Abs. 1, a) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 114, Abs. 1, b) | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 114, Abs. 1, c) | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 116, Abs. 2 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Gliederungstitel 5. | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 125, Abs. 1 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Gliederungstitel 5.2. | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 128a | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 128b | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 133, Abs. 2 | geändert | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 133, Abs. 3 | eingefügt | 2019-033 |
+| 14.01.2019 | 01.04.2019 | Art. 133a | eingefügt | 2019-033 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
