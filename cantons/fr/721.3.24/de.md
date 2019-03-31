@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.24"
 title: "Verordnung über das Waldreservat «Petit e-Sarine» in den Gemeinden Arconciel, Rossens und Treyvaux"
 lang: "de"
-version: "2015-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.24/versions/5365/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.24/versions/5976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6577"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat «Petite-Sarine» in den Gemeinden Arconciel, Rossens und Treyvaux
 
-vom 25.08.2015 (Fassung in Kraft getreten am 01.09.2015)
+vom 25.08.2015 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Wald in den Gemeinden Arconciel, Rossens und Treyvaux, der sich im Perimeter des am 19. November 2014 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:6000 befindet, wird zum Waldreservat erklärt.
+<sup>1</sup> Der Wald in den Gemeinden Arconciel, Rossens und Treyvaux, der sich im Perimeter des am 19. November 2014 vom Amt für Wald und Natur erstellten Plans im Massstab 1:6000 befindet, wird zum Waldreservat erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Das Waldreservat bleibt für die Dauer von 50 Jahren bestehen.
 
@@ -55,9 +55,9 @@ beschliesst:
 
 <sup>2</sup> Folgende Eingriffe und Tätigkeiten sind jedoch weiterhin möglich:
 
-- a) waldbauliche Massnahmen, um die Bevölkerung und die Anlagen zu schützen; diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden; das Holz wird vorzugsweise liegengelassen;
+- a) waldbauliche Massnahmen, um die Bevölkerung und die Anlagen zu schützen; diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden; das Holz wird vorzugsweise liegengelassen;
 - b) waldbauliche Massnahmen, um die Sicherheit bestehender Fusswege zu gewährleisten;
-- c) Eingriffe im Falle einer drohenden Massenvermehrung von Waldschädlingen (z.B. Borkenkäfer), die Folgen für die angrenzenden Waldbestände haben könnte. Diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden; das Holz wird nach der Entastung und Entrindung vorzugsweise liegengelassen;
+- c) Eingriffe im Falle einer drohenden Massenvermehrung von Waldschädlingen (z.B. Borkenkäfer), die Folgen für die angrenzenden Waldbestände haben könnte. Diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden; das Holz wird nach der Entastung und Entrindung vorzugsweise liegengelassen;
 - d) Beseitigung von Bäumen oder Ästen, die auf Landwirtschaftsland gestürzt sind oder zu stürzen drohen; diese Bäume und Äste werden im Wald belassen;
 - e) Eingriffe, um die Sichtbarkeit eines Messpunkts der Groupe E auf der rechten Talseite zu gewährleisten;
 - f) Eingriffe, um Waldränder ökologisch aufzuwerten;
@@ -75,9 +75,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 25.08.2015 | Erlass | Grunderlass | 01.09.2015 | 2015_079 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, a) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, c) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.08.2015 | 01.09.2015 | 2015_079 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, a) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

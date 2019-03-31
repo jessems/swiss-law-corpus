@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.24"
 title: "Verordnung über das Waldreservat «Petit e-Sarine» in den Gemeinden Arconciel, Rossens und Treyvaux"
 lang: "fr"
-version: "2015-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.24/versions/5365/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.24/versions/5976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6577"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière Petite-Sarine, sur le territoire des communes d'Arconciel, de Rossens et de Treyvaux
 
-du 25.08.2015 (version entrée en vigueur le 01.09.2015)
+du 25.08.2015 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,9 +41,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière le territoire situé sur les communes d'Arconciel, de Rossens et de Treyvaux compris dans le périmètre figurant sur le plan au 1:6000 établi le 19 novembre 2014 par le Service des forêts et de la faune.
+<sup>1</sup> Est déclaré réserve forestière le territoire situé sur les communes d'Arconciel, de Rossens et de Treyvaux compris dans le périmètre figurant sur le plan au 1:6000 établi le 19 novembre 2014 par le Service des forêts et de la nature.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La réserve est constituée pour une durée de cinquante ans.
 
@@ -55,9 +55,9 @@ Arrête:
 
 <sup>2</sup> Les interventions et activités suivantes restent cependant possibles:
 
-- a) les interventions sylvicoles nécessaires visant à protéger la population, ainsi que les installations; ces interventions exceptionnelles doivent être ordonnées par le Service des forêts et de la faune; le bois est de préférence laissé sur place;
+- a) les interventions sylvicoles nécessaires visant à protéger la population, ainsi que les installations; ces interventions exceptionnelles doivent être ordonnées par le Service des forêts et de la nature; le bois est de préférence laissé sur place;
 - b) les interventions sylvicoles visant à assurer la sécurité des sentiers pédestres existants;
-- c) les interventions nécessaires en cas de danger phytosanitaire (pullulation du bostryche p. ex.) pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve forestière; ces interventions doivent être ordonnées par le Service des forêts et de la faune; le bois est de préférence laissé sur place après ébranchage et écorçage;
+- c) les interventions nécessaires en cas de danger phytosanitaire (pullulation du bostryche p. ex.) pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve forestière; ces interventions doivent être ordonnées par le Service des forêts et de la nature; le bois est de préférence laissé sur place après ébranchage et écorçage;
 - d) l'enlèvement d'arbres versés sur les prés et zones cultivées et l'abattage d'arbres secs sur pied en lisière et gênant les prés et zones cultivées (chutes de branches, cime, tronc); ces arbres sont laissés en forêt;
 - e) l'entretien ciblé d'un point de mesure de Groupe E afin d'en garantir sa visibilité sur la rive droite;
 - f) les interventions visant à améliorer la valeur écologique des lisières de forêt;
@@ -75,9 +75,17 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 25.08.2015 | Acte | acte de base | 01.09.2015 | 2015_079 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, a) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, c) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 25.08.2015 | 01.09.2015 | 2015_079 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, a) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
