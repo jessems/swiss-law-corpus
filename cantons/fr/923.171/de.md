@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.171"
 title: "Verordnung ILFD über die den Fischereivereinen für die Aufzucht zur Verfügung gestellten Wasserläufe für die Jahre 2016–2021"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.171/versions/5720/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.171/versions/6009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die den Fischereivereinen für die Aufzucht zur Verfügung gestellten Wasserläufe für die Jahre 2016–2021
 
-vom 02.11.2015 (Fassung in Kraft getreten am 01.01.2016)
+vom 02.11.2015 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 6 Vertrag
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei, Sektor Aquatische Fauna und Fischerei (das Amt), teilt die Zuchtbäche für den Zeitraum 2016–2021 einzeln zu. Diese Zuteilung und die Einzelheiten der Bewirtschaftung werden in Verträgen, die mit jedem bewirtschaftenden Verein einzeln abgeschlossen werden, geregelt.
+<sup>1</sup> Das Amt für Wald und Natur, Sektor Aquatische Fauna und Fischerei (das Amt), teilt die Zuchtbäche für den Zeitraum 2016–2021 einzeln zu. Diese Zuteilung und die Einzelheiten der Bewirtschaftung werden in Verträgen, die mit jedem bewirtschaftenden Verein einzeln abgeschlossen werden, geregelt.
 
 <sup>2</sup> Das Amt wacht über die Einhaltung der Verträge.
 
@@ -144,9 +144,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.11.2015 | Erlass | Grunderlass | 01.01.2016 | 2015_107 |
+| 02.04.2019 | Art. 6 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.11.2015 | 01.01.2016 | 2015_107 |
+| Art. 6 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
