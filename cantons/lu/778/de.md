@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/59315/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/237137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug des
 Strassenverkehrsamtes
-vom 30. Oktober 2001 (Stand 1. Januar 2018)
+vom 30. Oktober 2001 (Stand 1. April 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941, Artikel 62 des Bundesgesetzes über
@@ -34,7 +34,7 @@ im Bereich der Zulassung von Personen und Fahrzeugen zum Strassen- und Schiffsve
 2
 
 Für Amtshandlungen, die in der Verordnung nicht ausdrücklich erwähnt sind, gilt der
-Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 6.
+Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 19826.
 
 1
 2
@@ -287,7 +287,8 @@ Abmeldung, wegen fehlender Ausweise, wegen nicht vorschriftsgemässen Prüfungsf
 
 2
 
-Eine Abmeldung gilt als verspätet, wenn sie nicht spätestens 7 Tage vor dem Prüfungstermin schriftlich erfolgt. *
+Eine Abmeldung gilt als verspätet, wenn sie dem Strassenverkehrsamt nicht spätestens
+7 Tage vor dem Prüfungstermin schriftlich vorliegt. *
 
 3 Zulassungsgebühren
 § 17 *
@@ -304,8 +305,7 @@ c.
 das Ausstellen eines Schiffsführerausweises oder eines internationalen Führerausweises
 Fr. 50.–
 d.
-den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat)
-oder Änderungen irgendwelcher Art
+den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art
 Fr. 30.–
 e. * das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK)
 Fr. 45.–
@@ -379,16 +379,25 @@ Fr. 18.–
 3
 Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und
 schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von
-§ 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 19868 beträgt
-100 Franken. *
-1
-
+§ 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 19868 beträgt: *
+a. * bei bis zu 5 Fahrzeugen pro Übertragung
+Fr. 70.–
+b. * für jedes weitere Fahrzeug pro Übertragung
+Fr. 40.–
+3bis
+In folgenden Fällen ist die Übertragung von Kontrollschildern gemäss Absatz 3 gebührenfrei: *
+a.
+Namensänderungen natürlicher Personen,
+b.
+Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
+c.
+Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne
+Änderung der Rechtsform.
 4
-
 Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und
 schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge
-gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt
-eine Zusatzgebühr, welche sich an der Nachfrage orientiert. *
+gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. *
+1
 
 § 20 *
 
@@ -398,12 +407,6 @@ a.
 die Bearbeitung eines Gesuchs um die erstmalige oder zusätzliche Erteilung eines
 Kollektivfahrzeugausweises oder eines Kollektivschiffsausweises in Verbindung
 mit Händlerschildern,
-b.
-den Entzug der Händlerschilder bei nachträglichem Fehlen der Voraussetzungen,
-c.
-die Durchführung von periodischen Inspektionen.
-2
-Der Stundenansatz beträgt 130 Franken.
 1
 
 8
@@ -412,9 +415,16 @@ SRL Nr. 777
 
 Nr. 778
 
-§ 21 *
-
 7
+
+b.
+den Entzug der Händlerschilder bei nachträglichem Fehlen der Voraussetzungen,
+c.
+die Durchführung von periodischen Inspektionen.
+2
+Der Stundenansatz beträgt 130 Franken.
+
+§ 21 *
 
 Verschiedene Gebühren
 Die Gebühren betragen für
@@ -432,14 +442,16 @@ Fr. 30.–
 f.
 Adressnachforschungen bei unbekanntem Wohnort
 Fr. 30.–
-g.
-schriftliche Halterauskünfte gemäss Artikel 126 VZV 9
-1.
+g. * schriftliche Auskünfte gemäss Artikel 89g des Strassenverkehrsgesetzes (SVG)9
 pro Anfrage
+1. * bis 10 Halter oder Fahrzeuge
 Fr. 10.–
-2.
-für jeden weiteren Halter
-Fr. 2.–
+2. * bis 30 Halter oder Fahrzeuge
+Fr. 20.–
+3. * bis 50 Halter oder Fahrzeuge
+Fr. 30.–
+4. * ab 51 Haltern oder Fahrzeugen
+Fr. 40.–
 h.
 Auskünfte an Versicherer (pro Fahrzeug)
 Fr. 8.–
@@ -455,8 +467,7 @@ Fr. 40.–
 l.
 das Ausstellen von ADR/SDR-Zulassungsbescheinigungen
 Fr. 40.–
-m.
-die Verlängerung von ADR/SDR-Zulassungsbescheinigungen
+m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen
 Fr. 20.–
 n. * das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre
 und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
@@ -472,6 +483,14 @@ Fr. 50.–
 Für die nicht ausdrücklich genannten Bewilligungen und Bescheinigungen kann das
 Strassenverkehrsamt eine Gebühr bis 50 Franken erheben.
 
+9
+
+SR 741.01
+
+8
+
+Nr. 778
+
 4 Bewilligungen
 § 22 *
 
@@ -482,30 +501,30 @@ Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewil
 beträgt 50 bis 500 Franken.
 1
 
-9
-
-Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 778
-
 § 23
 
-Selbstabnahmebewilligung
+Bewilligung zur Selbstabnahme und zum Ausstellen von Bremsprotokollen *
 Für das Erteilen der Selbstabnahmebewilligung von typengeprüften neuen Fahrzeugen
 oder Schiffen wird folgende Gebühr erhoben:
-a.
-erstmalige Erteilung der Bewilligung für Motorwagen und Schiffe inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals
-Fr. 300.–
-b.
-erstmalige Erteilung der Bewilligung für Motorräder inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals Fr. 200.–
+a. * erstmalige Erteilung der Bewilligung inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals
+Fr. 250.–
+b. * …
 c. * Änderungen der Bewilligung (andere Fahrzeugmarken, andere Berechtigte)
 Fr. 20.– bis Fr. 100.–
 2
 Die Gebühr für die Kontrolle der abnahmeberechtigten Betriebe wird nach Aufwand
 erhoben. Der Stundenansatz beträgt 130 Franken. *
 1
+
+3
+
+Für die Erteilung der Bewilligung zum Ausstellen von Bremsprotokollen inklusive
+Prüfung des Gesuchs und Instruktion des Abnahmepersonals wird eine Gebühr von 300
+Franken erhoben. *
+4
+
+Werden die Instruktionen nach den Absätzen 1a und 3 ausserhalb des Strassenverkehrsamtes durchgeführt, wird zusätzlich zur Gebühr ein Wegzuschlag von 10 bis 200
+Franken erhoben. *
 
 § 24 *
 
@@ -527,20 +546,31 @@ a.
 die Bewilligung von Standplätzen, Versuchsfahrten, Sondertransporten, Landungen mit Wasserflugzeugen, zum Anbringen von Schifffahrtszeichen sowie von
 Ausnahmen nach Artikel 163 BSV10
 Fr. 50.– bis Fr. 500.–
-b. * die Bewilligung für Zugschiffe zum Wasserskifahren auf dem Sempachersee (§ 32
-Verordnung über die Schifffahrt11)
-Fr. 50.–
-c. * …
+1
+
+10
+
+Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
+
+Nr. 778
+b. *
+c. *
 d.
+e.
+f.
+
+9
+
+die Bewilligung für Zugschiffe zum Wasserskifahren auf dem Sempachersee (§
+32 Verordnung über die Schifffahrt11)
+Fr. 50.–
+…
 die Bewilligung von Personentransporten auf Güterschiffen
 Fr. 100.–
-e.
 die befristete Zulassung ausserkantonaler Schiffe (inkl. Vignette)
 Fr. 40.–
-f.
 die befristete Zulassung ausländischer Schiffe (inkl. Schiffskontrolle und Ausweis)
 Fr. 100.–
-1
 
 § 26
 
@@ -555,20 +585,7 @@ Fr. 50.–
 c.
 die Erteilung einer generellen Ersatzfahrzeugbewilligung
 Fr. 50.–
-1
-
-10
-11
-
-Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
-SRL Nr. 787
-
-Nr. 778
-
-9
-
 d.
-
 die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder
 Fr. 20.–
 e.
@@ -589,6 +606,7 @@ Fr. 25.–
 l. * …
 m. * die Bescheinigung zur Befreiung von der Gurtentragpflicht
 Fr. 25.–
+1
 
 5 Weitere Gebühren
 § 27 *
@@ -597,7 +615,15 @@ Fr. 25.–
 Die Gebühren für die Anordnung oder Aufhebung von Administrativmassnahmen (namentlich Verweigerung, Verwarnung, Entzug oder Aberkennung des Lernfahr-, Führeroder Schiffsführerausweises und Wiedererteilung von Ausweisen) sowie für die Anordnung des Besuchs von Verkehrsunterricht betragen 50 bis 800 Franken.
 2
 
+11
+
 Die Gebühr für den Besuch des Verkehrsunterrichts wird nach Aufwand festgesetzt.
+
+SRL Nr. 787
+
+10
+
+Nr. 778
 
 2bis
 
@@ -617,16 +643,13 @@ Die Gebühr für den Auftrag zum polizeilichen Einzug von Ausweisen oder Kontrol
 Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt
 10 bis 50 Franken. *
 6
-7
 
 Die Gebühr für den Rückzug eines Betreibungsbegehrens beträgt 30 Franken. *
 
+7
+
 Für weitere Massnahmen und Dienstleistungen kann je nach Aufwand eine Gebühr von
 20 bis 300 Franken erhoben werden. *
-
-10
-
-Nr. 778
 
 6 Schlussbestimmungen
 § 28
@@ -643,7 +666,7 @@ a.
 Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November
 198912,
 b.
-Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989 13.
+Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 198913.
 1
 
 § 30
@@ -686,6 +709,7 @@ Erlass
 § 15 Abs. 2
 § 16
 § 16 Abs. 2
+§ 16 Abs. 2
 § 17
 § 17 Abs. 1
 § 17 Abs. 1, a.
@@ -711,19 +735,18 @@ Erlass
 § 19 Abs. 2, f.
 § 19 Abs. 3
 § 19 Abs. 3
+§ 19 Abs. 3
+§ 19 Abs. 3, a.
+§ 19 Abs. 3, b.
+§ 19 Abs. 3bis
 § 19 Abs. 4
 § 20
 § 21
 § 21 Abs. 1, b.
 § 21 Abs. 1, c.
-§ 21 Abs. 1, n.
-§ 21 Abs. 1, n.
-§ 21 Abs. 1, o.
-§ 21 Abs. 2
-§ 22
-§ 23 Abs. 1, c.
-§ 23 Abs. 2
-§ 24
+§ 21 Abs. 1, g.
+§ 21 Abs. 1, g., 1.
+§ 21 Abs. 1, g., 2.
 
 Beschlussdatum
 30.10.2001
@@ -748,6 +771,7 @@ Beschlussdatum
 30.05.2017
 15.12.2009
 06.12.2011
+19.03.2019
 07.12.2004
 28.11.2006
 26.11.2013
@@ -773,19 +797,18 @@ Beschlussdatum
 18.11.2014
 18.11.2014
 12.12.2017
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
 02.12.2005
 07.12.2004
 07.12.2004
 11.12.2007
 15.12.2009
-06.12.2011
-30.05.2017
-06.12.2011
-02.12.2005
-28.11.2006
-07.12.2004
-07.12.2004
-16.12.2003
+19.03.2019
+19.03.2019
+19.03.2019
 
 Inkrafttreten
 01.01.2002
@@ -810,6 +833,7 @@ Inkrafttreten
 01.07.2017
 01.01.2010
 01.01.2012
+01.04.2019
 01.01.2005
 01.01.2007
 01.01.2014
@@ -835,19 +859,18 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.01.2006
 01.01.2005
 01.01.2005
 01.01.2008
 01.01.2010
-01.01.2012
-01.07.2017
-01.01.2012
-01.01.2006
-01.01.2007
-01.01.2005
-01.01.2005
-01.01.2004
+01.04.2019
+01.04.2019
+01.04.2019
 
 Änderung
 Erstfassung
@@ -879,15 +902,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 aufgehoben
 geändert
@@ -896,18 +910,27 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
-aufgehoben
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
-eingefügt
 geändert
 geändert
 
@@ -934,6 +957,7 @@ G 2017-061
 G 2017-061
 G 2009 464
 G 2011 393
+G 2019-011
 G 2004 583
 G 2006 356
 G 2013 618
@@ -959,22 +983,36 @@ G 2014 389
 G 2014 389
 G 2014 389
 G 2017-115
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
 G 2005 481
 G 2004 583
 G 2004 583
 G 2007 542
 G 2009 464
-G 2011 393
-G 2017-061
-G 2011 393
-G 2005 481
-G 2006 356
-G 2004 583
-G 2004 583
-G 2003 425
+G 2019-011
+G 2019-011
+G 2019-011
 
 12
 Element
+§ 21 Abs. 1, g., 3.
+§ 21 Abs. 1, g., 4.
+§ 21 Abs. 1, n.
+§ 21 Abs. 1, n.
+§ 21 Abs. 1, o.
+§ 21 Abs. 2
+§ 22
+§ 23
+§ 23 Abs. 1, a.
+§ 23 Abs. 1, b.
+§ 23 Abs. 1, c.
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 23 Abs. 4
+§ 24
 § 25
 § 25 Abs. 1, b.
 § 25 Abs. 1, c.
@@ -994,6 +1032,21 @@ Element
 
 Nr. 778
 Beschlussdatum
+19.03.2019
+19.03.2019
+06.12.2011
+30.05.2017
+06.12.2011
+02.12.2005
+28.11.2006
+19.03.2019
+19.03.2019
+19.03.2019
+07.12.2004
+07.12.2004
+19.03.2019
+19.03.2019
+16.12.2003
 07.12.2004
 18.02.2011
 18.02.2011
@@ -1012,6 +1065,21 @@ Beschlussdatum
 09.12.2015
 
 Inkrafttreten
+01.04.2019
+01.04.2019
+01.01.2012
+01.07.2017
+01.01.2012
+01.01.2006
+01.01.2007
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2005
+01.01.2005
+01.04.2019
+01.04.2019
+01.01.2004
 01.01.2005
 01.03.2011
 01.03.2011
@@ -1030,6 +1098,21 @@ Inkrafttreten
 01.02.2016
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -1048,6 +1131,21 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2019-011
+G 2019-011
+G 2011 393
+G 2017-061
+G 2011 393
+G 2005 481
+G 2006 356
+G 2019-011
+G 2019-011
+G 2019-011
+G 2004 583
+G 2004 583
+G 2019-011
+G 2019-011
+G 2003 425
 G 2004 583
 G 2011 87
 G 2011 87
@@ -1398,6 +1496,21 @@ Beschlussdatum
 30.05.2017
 12.12.2017
 12.12.2017
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
+19.03.2019
 
 Nr. 778
 Inkrafttreten
@@ -1417,6 +1530,21 @@ Inkrafttreten
 01.07.2017
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Element
 § 8 Abs. 1, d.
@@ -1435,6 +1563,21 @@ Element
 § 27 Abs. 2bis
 § 5 Abs. 1
 § 19 Abs. 3
+§ 16 Abs. 2
+§ 19 Abs. 3
+§ 19 Abs. 3, a.
+§ 19 Abs. 3, b.
+§ 19 Abs. 3bis
+§ 21 Abs. 1, g.
+§ 21 Abs. 1, g., 1.
+§ 21 Abs. 1, g., 2.
+§ 21 Abs. 1, g., 3.
+§ 21 Abs. 1, g., 4.
+§ 23
+§ 23 Abs. 1, a.
+§ 23 Abs. 1, b.
+§ 23 Abs. 3
+§ 23 Abs. 4
 
 Änderung
 geändert
@@ -1453,6 +1596,21 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2015 365
@@ -1471,3 +1629,18 @@ G 2017-061
 G 2017-061
 G 2017-115
 G 2017-115
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
+G 2019-011
