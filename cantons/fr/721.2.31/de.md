@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.31"
 title: "Reglement betreffend das Naturschutzgebiet des Pérolles-Sees"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.31/versions/5351/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.31/versions/6279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4708"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Naturschutzgebiet des Pérolles-Sees
 
-vom 31.05.1983 (Fassung in Kraft getreten am 01.07.2014)
+vom 31.05.1983 (Fassung in Kraft getreten am 01.04.2019)
 
 Einleitung
 
@@ -80,7 +80,7 @@ Reglement
 
 <sup>1</sup> Eine beratende Kommission des Schutzgebietes legt Vorschläge für die Anwendung des vorliegenden Reglementes vor. Sie ist für die Erschliessung, den Unterhalt und die Überwachung des Reservates besorgt. Die Kompetenzen der zuständigen staatlichen Organe bleiben vorbehalten.
 
-<sup>2</sup> Sie setzt sich aus je einem Vertreter des Amtes für Wald, Wild und Fischerei, der kantonalen Naturschutzkommission, der Eigentümer und von Pro Natura Freiburg zusammen.
+<sup>2</sup> Sie setzt sich aus je einem Vertreter des Amtes für Wald und Natur, der kantonalen Naturschutzkommission, der Eigentümer und von Pro Natura Freiburg zusammen.
 
 ###### Art. 8 …
 
@@ -105,13 +105,14 @@ BL/AGS 1983 f 509 / d 513
 | 11.12.2001 | Ingress | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 7 | geändert | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 8 | geändert | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 9 | geändert | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 9 | geändert | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 9 | geändert | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 8 | aufgehoben | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 9 | aufgehoben | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 7 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -121,7 +122,8 @@ BL/AGS 1983 f 509 / d 513
 | Ingress | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 8 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 9 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
