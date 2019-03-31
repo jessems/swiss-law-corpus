@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "819.31.1"
 title: "RÈGLEMENT de prévention des accidents dus aux chantiers"
 lang: "fr"
-version: "2003-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eeff9f7a-ffd5-49bf-bf61-42db288c9af9/html"
+version: "2019-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/819.31.1?id=812afea5-ef17-4fff-bede-38c411cdac5d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21862"
 format: "portal-html"
 ---
@@ -306,17 +306,21 @@ arrête
 
 <sup>2</sup> Le recours ne suspend pas l'exécution de la décision attaquée, sauf décision contraire du magistrat instructeur.
 
-###### Art. 33 Commission consultative[^14]
+###### Art. 33 Commission consultative cantonale de la prévention des accidents dus aux chantiers[^14]
 
-<sup>1</sup> La Commission consultative cantonale de la prévention des accidents dus aux chantiers est composée, d'une part, de représentants du Département des infrastructures, du Service cantonal de la formation professionnelle et de l'Union des communes vaudoises et, d'autre part, de représentants des organisations professionnelles intéressées.
+<sup>1</sup> Au début de chaque législature, le Conseil d'Etat nomme une commission consultative en matière de prévention des accidents dus aux chantiers composée de sept à douze membres rééligibles. La désignation s'effectue sur proposition du service en charge de l'aménagement du territoire[^15], après consultation des membres de la commission.
 
-<sup>2</sup> Cette commission de sept à onze membres a pour mission d'examiner :
+<sup>2</sup> Cette commission a pour mission d'examiner
 
 - a. les méthodes et mesures propres à améliorer la prévention des accidents dus aux chantiers du bâtiment et du génie civil;
 - b. les méthodes et mesures propres à améliorer la formation et l'enseignement ayant trait à la sécurité;
 - c. les mesures de propagande en faveur de la sécurité.
 
-<sup>3</sup> Les membres sont nommés par le Conseil d'Etat pour quatre ans. Leur mandat est renouvelable.
+<sup>3</sup> Elle est composée de représentants des services de l'Etat en charge de l'aménagement du territoire, de la mobilité et des routes, de la formation professionnelle, des immeubles et du patrimoine ainsi que des associations de défense des intérêts des communes vaudoises, des organisations professionnelles intéressées, des syndicats et d'organismes actifs en matière de prévention des accidents.
+
+<sup>4</sup> Elle est présidée par un représentant d'une organisation professionnelle. Elle s'organise librement pour le surplus.
+
+<sup>5</sup> Elle se réunit au minimum une fois par année.
 
 # Chapitre VIII Responsabilité -Sanctions
 
@@ -336,7 +340,7 @@ arrête
 
 ###### Art. 36 Contraventions
 
-<sup>1</sup> Les contraventions au présent règlement et aux décisions d'espèce rendues en exécution de ce règlement seront poursuivies en application de l'article 130 de la loi sur l'aménagement du territoire et les constructions[^1] (LATC) ; la poursuite a lieu conformément à la loi sur les contraventions[^15] .
+<sup>1</sup> Les contraventions au présent règlement et aux décisions d'espèce rendues en exécution de ce règlement seront poursuivies en application de l'article 130 de la loi sur l'aménagement du territoire et les constructions[^1] (LATC) ; la poursuite a lieu conformément à la loi sur les contraventions[^16] .
 
 <sup>2</sup> Sont réservées les dispositions pénales de la législation fédérale et cantonale.
 
@@ -364,8 +368,8 @@ arrête
 [^10]: Directive sur la gestion des eaux et des déchets de chantiers ( DCPE 872)
 [^11]: Directives de la Commission fédérale de coordination pour la sécurité au travail, no 6510: "Formation de grutier, cours de base et examen", et 6511: "Vérification et contrôle des camions grues et grues à tour pivotante"
 [^12]: Le Questionnaire particulier 67 (CAMAC) inclut la demande d'autorisation, adressée à l'OFAC via le Service des transports
-[^13]: Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
+[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^14]: Historique: Modif. 1 du 27.03.2019 (Modification tArt; entrée en vigueur au 01.04.2019; Modification Al. 1-3; entrée en vigueur au 01.04.2019; Introduction Al. 4-5; entrée en vigueur au 01.04.2019)
-[^15]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^16]: Voir l'organigramme de l'Etat de Vaud
-[^17]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^15]: Voir l'organigramme de l'Etat de Vaud
+[^16]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^17]: Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
