@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.2.1"
 title: "Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "fr"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/5129/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/6011/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la loi fédérale sur le droit foncier rural
 
 (LALDFR)
 
-du 28.09.1993 (version entrée en vigueur le 01.03.2007)
+du 28.09.1993 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -56,7 +56,7 @@ Décrète:
 - c) requérir les mentions prévues à l'article 86 LDFR;
 - d) estimer la valeur de rendement ou approuver l'estimation de la valeur de rendement (art. 87 LDFR).
 
-<sup>2<sup>bis</sup></sup> Lorsque l'aliénation d'une forêt publique ou le partage d'une forêt est soumis à autorisation en vertu de la LDFR, l'Autorité foncière cantonale prend le préavis du Service des forêts et de la faune.
+<sup>2<sup>bis</sup></sup> Lorsque l'aliénation d'une forêt publique ou le partage d'une forêt est soumis à autorisation en vertu de la LDFR, l'Autorité foncière cantonale prend le préavis du Service des forêts et de la nature.
 
 <sup>3</sup> Le président est compétent lorsque l'objet soumis à l'Autorité foncière cantonale est de peu d'importance ou que les conditions d'une autorisation ou d'une approbation sont manifestement réalisées.
 
@@ -142,6 +142,7 @@ BL/AGS 1993 f 442 / d 445
 | 14.11.2002 | Art. 11 | modifié | 01.01.2003 | 2002_120 |
 | 03.10.2006 | Art. 4 | modifié | 01.03.2007 | 2006_111 |
 | 03.10.2006 | Art. 8 | abrogé | 01.03.2007 | 2006_111 |
+| 02.04.2019 | Art. 4 al. 2<sup>bis</sup> | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -152,6 +153,7 @@ BL/AGS 1993 f 442 / d 445
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 4 al. 2<sup>bis</sup> | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.2.1"
 title: "Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/5129/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.2.1/versions/6011/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
 
 (AGBGBB)
 
-vom 28.09.1993 (Fassung in Kraft getreten am 01.03.2007)
+vom 28.09.1993 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -56,7 +56,7 @@ beschliesst:
 - c) die Anmerkungen nach Artikel 86 BGBB zu verlangen;
 - d) den Ertragswert zu schätzen oder die Schätzung des Ertragswerts zu genehmigen (Art. 87 BGBB).
 
-<sup>2<sup>bis</sup></sup> Ist die Veräusserung eines öffentlichen Waldes oder die Teilung eines Waldes einer Bewilligung gemäss dem BGBB unterstellt, so holt die Kantonale Behörde für Grundstückverkehr die Stellungnahme des Amtes für Wald, Wild und Fischerei ein.
+<sup>2<sup>bis</sup></sup> Ist die Veräusserung eines öffentlichen Waldes oder die Teilung eines Waldes einer Bewilligung gemäss dem BGBB unterstellt, so holt die Kantonale Behörde für Grundstückverkehr die Stellungnahme des Amtes für Wald und Natur ein.
 
 <sup>3</sup> Der Präsident entscheidet in eigener Kompetenz, wenn das der Kantonalen Behörde für Grundstückverkehr unterbreitete Geschäft von geringer Bedeutung ist oder die für eine Bewilligung oder eine Genehmigung erforderlichen Bedingungen offensichtlich erfüllt sind.
 
@@ -142,6 +142,7 @@ BL/AGS 1993 f 442 / d 445
 | 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
 | 03.10.2006 | Art. 4 | geändert | 01.03.2007 | 2006_111 |
 | 03.10.2006 | Art. 8 | aufgehoben | 01.03.2007 | 2006_111 |
+| 02.04.2019 | Art. 4 Abs. 2<sup>bis</sup> | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -152,6 +153,7 @@ BL/AGS 1993 f 442 / d 445
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 4 Abs. 2<sup>bis</sup> | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
