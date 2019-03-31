@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121443/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/121446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das bäuerliche Boden- und Pachtrecht (BPG)
-vom 21.06.1995 (Stand 01.01.2013)
+vom 21.06.1995 (Stand 01.04.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 5, 56, 58 Absatz 2 und Artikel 90 des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht 1) (BGBB) und Artikel
@@ -31,16 +31,17 @@ Minimale Betriebsgrösse landwirtschaftlicher Gewerbe
 1
 Landwirtschaftliche Betriebe im Berg- und Hügelgebiet gemäss Artikel 1 Absatz 5 der eidgenössischen Verordnung vom 7. Dezember 1998 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung)3), welche die Voraussetzungen von Artikel 7
 BGBB hinsichtlich der Standardarbeitskraft (SAK) nicht erfüllen, sind den Bestimmungen über die landwirtschaftlichen Gewerbe unterstellt, wenn für ihre
-Bewirtschaftung mindestens 0,75 SAK nötig sind.
+Bewirtschaftung mindestens 0,6 SAK nötig sind. *
+1a
+
+Alle übrigen landwirtschaftlichen Betriebe, welche die Voraussetzungen von
+Artikel 7 BGBB hinsichtlich der SAK nicht erfüllen, sind den Bestimmungen
+über die landwirtschaftlichen Gewerbe unterstellt, wenn für ihre Bewirtschaftung mindestens 0,85 SAK nötig sind. *
 2
 
-Ein landwirtschaftlicher Betrieb wird gemäss Absatz 1 dem Hügel- und Berggebiet zugeteilt, wenn der Hauptteil seiner landwirtschaftlich genutzten Fläche
-in diesem Gebiet liegt.
-Art. 2
-Vorkaufsrecht der Alpgenossenschaft
-1
-Der Alpgenossenschaft, die Eigentümerin der Alp ist, steht beim Verkauf von
-selbständigen Anteils- und Nutzungsrechten an geseyeten Alpen ein Vorkaufsrecht zu.
+Ein landwirtschaftlicher Betrieb wird gemäss Absatz 1 dem Berg- und Hügelgebiet zugeteilt, wenn der Hauptteil seiner landwirtschaftlich genutzten Fläche
+in diesem Gebiet liegt. *
+
 1)
 
 SR 211.412.11
@@ -52,8 +53,14 @@ SR 912.1
 2)
 
 215.124.1
+
 2
 
+Art. 2
+Vorkaufsrecht der Alpgenossenschaft
+1
+Der Alpgenossenschaft, die Eigentümerin der Alp ist, steht beim Verkauf von
+selbständigen Anteils- und Nutzungsrechten an geseyeten Alpen ein Vorkaufsrecht zu.
 2
 
 Dieses Vorkaufsrecht entfällt
@@ -85,18 +92,12 @@ Die oder der mit der Beurkundung eines Vertrags über den bewilligungspflichtige
 von Artikel 61 ff. BGBB3) beauftragte Notarin oder Notar ist mit Zustimmung der
 Vertragsparteien berechtigt, bei der zuständigen Stelle der Volkswirtschaftsdirektion die vorhandenen Daten über die interessierenden Betriebsverhältnisse
 einzusehen.
-Art. 5a *
-Abgabefreiheit
-1
-Bei Grenzverbesserungen gemäss Artikel 57 BGBB 4) sowie beim Tausch zum
-Zwecke der Arrondierung landwirtschaftlicher Grundstücke werden keine öffentlichen Abgaben wie Handänderungssteuern, Grundbuchgebühren und dergleichen erhoben.
+
 1)
 2)
 3)
-4)
 
 BSG 913.1
-SR 211.412.11
 SR 211.412.11
 SR 211.412.11
 
@@ -104,6 +105,11 @@ SR 211.412.11
 
 215.124.1
 
+Art. 5a *
+Abgabefreiheit
+1
+Bei Grenzverbesserungen gemäss Artikel 57 BGBB 1) sowie beim Tausch zum
+Zwecke der Arrondierung landwirtschaftlicher Grundstücke werden keine öffentlichen Abgaben wie Handänderungssteuern, Grundbuchgebühren und dergleichen erhoben.
 2
 
 Hinsichtlich der Vermögenssteuerpflicht gelten die Vorschriften des Steuerrechts über den Steueraufschub.
@@ -141,18 +147,12 @@ Die zuständige Stelle der Finanzdirektion ist die Behörde für die vorläufige
 Schätzung sowie für die Schätzung oder Genehmigung des Ertragswertes im
 Sinne von Artikel 87 BGBB4).
 
-2 Pachtrecht
-2.1 Allgemeine Bestimmungen
-Art. 9
-Geltungsbereich
-1
-Die Bestimmungen über die landwirtschaftliche Pacht gelten nicht
-a
+1)
 2)
 3)
 4)
 
-für Rebgrundstücke unter neun Aren,
+SR 211.412.11
 SR 211.412.11
 SR 211.412.11
 SR 211.412.11
@@ -161,9 +161,17 @@ SR 211.412.11
 
 4
 
+2 Pachtrecht
+2.1 Allgemeine Bestimmungen
+Art. 9
+Geltungsbereich
+1
+Die Bestimmungen über die landwirtschaftliche Pacht gelten nicht
+a*
 b
 c
 
+für Rebgrundstücke unter 15 Aren,
 für Grundstücke ohne Gebäude unter 25 Aren sowie
 für die Verpachtung von weniger als fünf Anteils- oder Nutzungsrechten
 an einer Alp.
@@ -177,7 +185,7 @@ Vorpachtrecht der Nachkommen
 1. Vorpachtberechtigung
 1
 Wird ein Gewerbe verpachtet, das ganz oder dessen wertvollerer Teil im
-Kanton Bern liegt, haben die Nachkommen der Verpächterin oder des Verpächters ein Vorpachtrecht im Sinne von Artikel 5 LPG1)
+Kanton Bern liegt, haben die Nachkommen der Verpächterin oder des Verpächters ein Vorpachtrecht im Sinne von Artikel 5 LPG3)
 2
 
 Die vorpachtberechtigte Person tritt in den Pachtvertrag ein, wie dieser mit
@@ -202,11 +210,8 @@ in Kenntnis zu setzen.
 Will die vorpachtberechtigte Person die Pacht übernehmen, muss sie das
 Vorpachtrecht innert 30 Tagen seit Kenntnis von Abschluss und Inhalt des Vertrags bei der Verpächterin oder dem Verpächter schriftlich geltend machen,
 spätestens aber drei Monate nach dem Antritt der Pacht durch die Drittperson.
-3
 
-Machen mehrere Nachkommen ihr Vorpachtrecht geltend, kann die Verpächterin oder der Verpächter denjenigen bezeichnen, der in den Pachtvertrag eintreten soll.
-
-1)
+3)
 
 SR 221.213.2
 
@@ -214,6 +219,9 @@ SR 221.213.2
 
 215.124.1
 
+3
+
+Machen mehrere Nachkommen ihr Vorpachtrecht geltend, kann die Verpächterin oder der Verpächter denjenigen bezeichnen, der in den Pachtvertrag eintreten soll.
 Art. 12
 3. Anerkennung, Bestreitung, Klage
 1
@@ -250,9 +258,6 @@ Die zuständige Stelle der Volkswirtschaftsdirektion
 a
 b
 c
-d*
-e
-f
 
 1)
 
@@ -261,18 +266,20 @@ passt auf Antrag die Pachtzinse den veränderten Verhältnissen gemäss
 Artikel 10 ff. LPG1) an;
 erteilt die Bewilligung zur parzellenweisen Verpachtung von Gewerben
 oder von Teilen davon;
-…
-erteilt die Pachtzinsbewilligung für Gewerbe und
-entscheidet über Einsprachen gegen den vereinbarten Pachtzins für einzelne Grundstücke.
-
 SR 221.213.2
 
 215.124.1
 
 6
 
-2
+d*
+e
+f
 
+…
+erteilt die Pachtzinsbewilligung für Gewerbe und
+entscheidet über Einsprachen gegen den vereinbarten Pachtzins für einzelne Grundstücke.
+2
 In Verfahren gemäss Absatz 1 Buchstaben b, e und f kann sie die zuständige
 Stelle der Finanzdirektion beiziehen.
 3
@@ -308,11 +315,7 @@ Für zivilrechtliche Streitigkeiten gelten die Vorschriften über die Zivilrecht
 
 Die Beurteilung von Streitigkeiten über die Zustimmung gemäss Artikel 40 Absatz 2 BGBB1) erfolgt nach den Verfahrensvorschriften betreffend die Ermächtigung des Ehegatten bei Rechtsgeschäften über die Wohnung der Familie beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners
 bei Rechtsgeschäften über die gemeinsame Wohnung. *
-Art. 19
-Verwaltungsrechtspflege
-1
-Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
-unter Vorbehalt von Absatz 2 bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
+
 1)
 
 SR 211.412.11
@@ -321,6 +324,11 @@ SR 211.412.11
 
 215.124.1
 
+Art. 19
+Verwaltungsrechtspflege
+1
+Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
+unter Vorbehalt von Absatz 2 bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
 2
 
 Gegen Verfügungen der zuständigen Stelle der Finanzdirektion im Sinne von
@@ -347,8 +355,8 @@ Folgende Erlasse werden geändert
 2.
 
 Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
-Zivilgesetzbuches (EG ZGB): 1)
-Gesetz vom 13. November 1978 über Bodenverbesserungen und landwirtschaftliche Hochbauten2) (Meliorationsgesetz):
+Zivilgesetzbuches (EG ZGB): 2)
+Gesetz vom 13. November 1978 über Bodenverbesserungen und landwirtschaftliche Hochbauten3) (Meliorationsgesetz):
 
 Art. 22
 Aufhebung bisherigen Rechts
@@ -362,8 +370,8 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 21. Juni 1995
 
-1)
 2)
+3)
 
 Im Namen des Grossen Rates
 Der Präsident: Emmenegger
@@ -399,6 +407,10 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
 
 Inkrafttreten
 01.01.1996
@@ -414,6 +426,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Element
 Erlass
@@ -429,6 +445,10 @@ Art. 3 Abs. 1
 Art. 14 Abs. 1
 Art. 15 Abs. 1, d
 Art. 15 Abs. 3
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
+Art. 1 Abs. 2
+Art. 9 Abs. 1, a
 
 Änderung
 Erstfassung
@@ -443,6 +463,10 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -459,6 +483,10 @@ BAG-Fundstelle
 12-29
 12-29
 12-29
+19-011
+19-011
+19-011
+19-011
 
 215.124.1
 
@@ -468,10 +496,14 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
+Art. 1 Abs. 2
 Art. 2 Abs. 3
 Art. 3 Abs. 1
 Art. 5a
 Art. 6 Abs. 1
+Art. 9 Abs. 1, a
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
@@ -483,10 +515,14 @@ Art. 19 Abs. 3
 Beschluss
 21.06.1995
 23.11.2011
+05.09.2018
+05.09.2018
+05.09.2018
 16.06.1997
 23.11.2011
 16.06.1997
 28.03.2006
+05.09.2018
 23.11.2011
 16.06.1997
 28.03.2006
@@ -498,10 +534,14 @@ Beschluss
 Inkrafttreten
 01.01.1996
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
 01.01.1998
 01.01.2013
 01.01.1998
 01.01.2010
+01.04.2019
 01.01.2013
 01.01.1998
 01.01.2010
@@ -514,8 +554,12 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -528,10 +572,14 @@ aufgehoben
 BAG-Fundstelle
 95-109
 12-29
+19-011
+19-011
+19-011
 97-128
 12-29
 97-128
 08-134
+19-011
 12-29
 97-126
 08-134
