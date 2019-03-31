@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2018-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a4ebf78a-4fe3-4dde-a53e-573aa9559185/html"
+version: "2019-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/36b61fc7-8d26-40d1-9000-43607705e895/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -202,8 +202,8 @@ arrête
   - 17. ...
   - 18. ...
   - 19. Légalisation
-    - a. actes de naissance, de mariage, de décès, de mœurs, de domicile et de certificat médical : Fr. 15.-
-    - b. autres pièces : Fr. 25.-
+    - a. tous documents : Fr. 30.-
+    - b. ...
   - 20. ...
   - 21. ...
   - 22. ...
