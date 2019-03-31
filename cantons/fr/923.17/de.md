@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.17"
 title: "Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2016-2021"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22140/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5052"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 923.17
 Verordnung über die Wasserläufe für die Aufzucht von
 Fischen in den Jahren 2016–2021 (AufzuchtV)
-vom 12.10.2015 (Fassung in Kraft getreten am 01.01.2016)
+vom 12.10.2015 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 des Bundesgesetzes vom 21. Juni 1991 über die Fischerei;
-gestützt auf die Artikel 5, 6 und 9 Bst. e des Gesetzes vom 15. Mai 1979
-über die Fischerei;
+gestützt auf die Artikel 5, 6 und 9 Bst. e des Gesetzes vom 15. Mai 1979 über
+die Fischerei;
 auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
@@ -30,14 +30,15 @@ Die Direktion der Institutionen und der Land- und Forstwirtschaft legt die
 Einzelheiten der Bewirtschaftung für die Wasserläufe, die den Fischereivereinen zur Verfügung gestellt werden, fest.
 Art. 2
 1
-Als Fischereivereine gelten der Verband der Freiburgischen Fischereiverei ne (VFFV) selbst, ein dem VFFV angeschlossener Fischereiverein oder ein
+Als Fischereivereine gelten der Verband der Freiburgischen Fischereivereine (VFFV) selbst, ein dem VFFV angeschlossener Fischereiverein oder ein
 dem VFFV nicht angeschlossener Fischereiverein.
 Art. 3
 1
-Die Wasserläufe, die vom Amt für Wald, Wild und Fischerei (das Amt) für
-die Aufzucht bewirtschaftet werden, sind in Anhang 2 dieser Verordnung
-aufgeführt. Das Amt kann weitere Wasserläufe bewirtschaften. Es kann insbesondere die Bewirtschaftung nicht mehr benutzter Zuchtbäche wieder
-aufnehmen oder Wiederbevölkerungs- oder Aufzuchtsversuche in Wasserläufen durchführen, die nicht für die Fischzucht benutzt werden.
+Die Wasserläufe, die vom Amt für Wald und Natur (das Amt) für die Aufzucht bewirtschaftet werden, sind in Anhang 2 dieser Verordnung aufgeführt.
+Das Amt kann weitere Wasserläufe bewirtschaften. Es kann insbesondere die
+Bewirtschaftung nicht mehr benutzter Zuchtbäche wieder aufnehmen oder
+Wiederbevölkerungs- oder Aufzuchtsversuche in Wasserläufen durchführen,
+die nicht für die Fischzucht benutzt werden.
 
 1
 
@@ -59,8 +60,8 @@ Verzeichnis der Wasserläufe, die den Fischereivereinen 2016–
 2021 für die Aufzucht zur Verfügung gestellt werden (Art. 1
 Abs. 1)
 Verzeichnis der Wasserläufe, die 2016–2021 vom Amt für
-Wald, Wild und Fischerei als Aufzuchtbäche bewirtschaftet
-werden (Art. 3 Abs. 1)
+Wald und Natur als Aufzuchtbäche bewirtschaftet werden (Art.
+3 Abs. 1)
 
 2
 
@@ -68,32 +69,56 @@ werden (Art. 3 Abs. 1)
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 12.10.2015
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
+geändert
+Titel und Inhalt geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2016
+01.04.2019
+01.04.2019
+
+Quelle (ASF seit 2002)
 2015_103
+2019_023
+2019_023
+
+Inkrafttreten
+01.01.2016
+01.04.2019
+01.04.2019
+
+Quelle (ASF seit 2002)
+2015_103
+2019_023
+2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
+geändert
+Titel und Inhalt geändert
 
 Beschluss
 12.10.2015
+02.04.2019
+02.04.2019
 
 3
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2016
-2015_103
 
 Wasserläufe für die Aufzucht von Fischen – V
 
@@ -302,13 +327,13 @@ Porsel–Vauderens
 
 4
 
-Wasserläufe für die Aufzucht von Fischen – V
-
 923.17
 
+Wasserläufe für die Aufzucht von Fischen – V
+
 ANHANG 2
-Verzeichnis der Wasserläufe, die 2016–2021 vom Amt für Wald, Wild
-und Fischerei als Aufzuchtbäche bewirtschaftet werden (Art. 3 Abs. 1)
+Verzeichnis der Wasserläufe, die 2016–2021 vom Amt für Wald und
+Natur als Aufzuchtbäche bewirtschaftet werden (Art. 3 Abs. 1)
 
 Saanebezirk
 Le ruisseau d’Autigny
@@ -352,9 +377,9 @@ De l’embouchure du Diron jusqu’à la limite inférieure de la forêt,
 
 1
 
-Wasserläufe für die Aufzucht von Fischen – V
-
 923.17
+
+Wasserläufe für die Aufzucht von Fischen – V
 
 Seebezirk
 Löwenbergbach

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.17"
 title: "Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2016-2021"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22140/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5052"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 923.17
 Ordonnance déterminant les cours d'eau affectés à l'élevage
 pour la période 2016–2021 (OElevage)
-du 12.10.2015 (version entrée en vigueur le 01.01.2016)
+du 12.10.2015 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 de la loi fédérale du 21 juin 1991 sur la pêche;
@@ -25,18 +25,20 @@ Art. 1
 Les cours d'eau affectés à l'élevage et mis à la disposition de sociétés de
 pêche sont énumérés dans l'annexe 1 de la présente ordonnance.
 2
-La Direction des institutions, de l'agriculture et des forêts fixe les modalités d'exploitation des cours d'eau d'élevage mis à la disposition de sociétés
-de pêche.
+La Direction des institutions, de l'agriculture et des forêts fixe les modalités
+d'exploitation des cours d'eau d'élevage mis à la disposition de sociétés de
+pêche.
 Art. 2
 1
 Sont considérées comme sociétés de pêche la Fédération fribourgeoise des
-sociétés de pêche (ci-après: la FFSP) elle-même, une société de pêche affiliée à la FFSP ou une société de pêche non affiliée.
+sociétés de pêche (ci-après: la FFSP) elle-même, une société de pêche affiliée
+à la FFSP ou une société de pêche non affiliée.
 Art. 3
 1
-Les cours d'eau exploités par le Service des forêts et de la faune (ci-après:
+Les cours d'eau exploités par le Service des forêts et de la nature (ci-après:
 le Service) pour l'élevage sont énumérés dans l'annexe 2 de la présente ordonnance. Toutefois, le Service peut exploiter encore d'autres cours d'eau. Il
-peut notamment reprendre des ruisseaux d'élevage abandonnés ou procéder
-à des essais de repeuplement ou d'élevage dans des cours d'eau non affectés.
+peut notamment reprendre des ruisseaux d'élevage abandonnés ou procéder à
+des essais de repeuplement ou d'élevage dans des cours d'eau non affectés.
 Art. 4
 1
 Toute contravention aux dispositions d'application de la présente ordonnance est, sous réserve des autres sanctions prévues par la loi, punie de
@@ -46,18 +48,17 @@ l'amende.
 923.17
 Art. 5
 1
-Cette ordonnance entre en vigueur le 1 er janvier 2016 et porte effet jusqu'au 31 décembre 2021.
+Cette ordonnance entre en vigueur le 1 er janvier 2016 et porte effet jusqu'au
+31 décembre 2021.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
-
 Annexe 2:
 
-Liste des cours d’eau affectés à l’élevage et mis à la disposition de sociétés de pêche pour la période 2016–2021 (art. 1 al.
-1)
-Liste des cours d’eau exploités par le Service des forêts et de
-la faune pour l’élevage durant la période 2016–2021 (art. 3 al.
-1)
+Liste des cours d’eau affectés à l’élevage et mis à la disposition
+de sociétés de pêche pour la période 2016–2021 (art. 1 al. 1)
+Liste des cours d’eau exploités par le Service des forêts et de la
+nature pour l’élevage durant la période 2016–2021 (art. 3 al. 1)
 
 2
 
@@ -68,41 +69,61 @@ Adoption
 Elément touché
 
 12.10.2015
+02.04.2019
+02.04.2019
 
 Acte
+Art. 3 al. 1
+Annexe 2
 
 Type de
 modification
 acte de base
+modifié
+titre et contenu modifiés
 
 Entrée en
 vigueur
 01.01.2016
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2016
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 2015_103
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 1
+Annexe 2
 
 Type de
 modification
 acte de base
+modifié
+titre et contenu modifiés
 
 Adoption
 12.10.2015
+02.04.2019
+02.04.2019
 
 3
 
 2015_103
+2019_023
+2019_023
 
 923.17
 
@@ -316,7 +337,7 @@ Porsel–Vauderens
 Cours d'eau affectés à l'élevage – O
 
 ANNEXE 2
-Liste des cours d’eau exploités par le Service des forêts et de la faune
+Liste des cours d’eau exploités par le Service des forêts et de la nature
 pour l’élevage durant la période 2016–2021 (art. 3 al. 1)
 
 District de la Sarine
