@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Ordonnance du 30 avril 2014 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190101-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.02
 
 (Ordonnance sur les banques, OB)
-du 30 avril 2014 (Etat le 1er janvier 2019)
+du 30 avril 2014 (Etat le 1er avril 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 8 novembre 1934 sur les banques (LB)1,
@@ -214,8 +214,8 @@ les emprunts par obligations et les autres obligations émises sous une forme
 standardisée et diffusées en grand nombre ou les droits ayant la même fonction (droits-valeurs), lorsque les créanciers sont informés de manière équivalente aux prescriptions prévues par l’art. 1156 du code des obligations
 (CO)10;
 
-c.11 les soldes en compte de clients auprès auprès de négociants en valeurs mobilières ou en métaux précieux, auprès de gérants de fortune ou d’entreprises
-analogues qui servent uniquement à exécuter des opérations de clients si:
+c.11 les soldes en compte de clients auprès de négociants en valeurs mobilières
+ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients si:
 1. aucun intérêt n’est versé sur les comptes, et
 
 9
@@ -265,7 +265,7 @@ au public pour obtenir des dépôts, même si le nombre de dépôts obtenus est 
 à 20, agit à titre professionnel au sens de la LB.
 2 Celui qui, sur une longue période, accepte plus de 20 dépôts du public ou fait appel
 
-au public pour les obtenir n’agit pas à titre professionnel au sens de la LB:
+au public pour obtenir des dépôts n’agit pas à titre professionnel au sens de la LB:
 a.
 
 s’il accepte des dépôts du public d’un montant total de 1 million de francs au
@@ -273,19 +273,16 @@ maximum;
 
 b.
 
-s’il n’investit ni ne rémunère ces dépôts, et
+s’il n’effectue pas d’opérations d’intérêts, et
 
 c.
 
-s’il informe les déposants, par écrit ou par tout autre moyen permettant d’en
-établir la preuve par un texte, avant que ceux-ci n’effectuent le dépôt:
+s’il informe les déposants, en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, avant que ceux-ci n’effectuent le
+dépôt:
 1. qu’il n’est pas surveillé par la FINMA, et
-2. que le dépôt n’est pas couvert par la garantie des dépôts.
+2. que le dépôt n’est pas couvert par la garantie des dépôts.14
 
-3 Celui qui remplit les conditions de l’al. 2, let. a et c, n’agit pas non plus à titre
-professionnel au sens de la LB s’il exerce une activité artisanale et industrielle
-comme activité principale et qu’il utilise les dépôts du public pour financer cette
-activité.
+3 … 15
 4 Celui qui dépasse le montant indiqué à l’al. 2, let. a, doit l’annoncer dans les 10
 jours à la FINMA et lui présenter dans les 30 jours une demande d’autorisation
 conformément aux dispositions de la LB. Si le but de protection de la LB l’exige, la
@@ -294,12 +291,17 @@ qu’elle ait rendu sa décision.
 
 12
 13
+14
+15
 
 4
 
 RS 831.40
 Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3823).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er avr. 2019
+(RO 2018 5229).
+Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er avr. 2019 (RO 2018 5229).
 
 952.02
 
@@ -312,7 +314,7 @@ Publicité
 
 Celui qui a l’interdiction d’accepter des dépôts du public à titre professionnel ne
 peut, de quelque manière que ce soit, faire de la publicité à cet effet.
-Art. 7a14
+Art. 7a16
 
 Obligation d’informer incombant aux personnes visées à l’art. 1b LB
 (art. 1b LB)
@@ -348,11 +350,11 @@ tant de stocker des informations et de les reproduire à l’identique.
 Chapitre 2 Autorisations
 Section 1
 Indications sur les personnes et les détenteurs de participations
-dans la demande d’autorisation et modification des faits15
+dans la demande d’autorisation et modification des faits17
 Art. 8
 
 Indications sur les personnes et les détenteurs de participations
-(art. 1b et 3, al. 2, let. c et cbis, al. 5 et 6, LB)16
+(art. 1b et 3, al. 2, let. c et cbis, al. 5 et 6, LB)18
 
 1 Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent conte-
 
@@ -360,9 +362,9 @@ nir notamment les indications et documents suivants sur les personnes chargées
 d’administrer et de gérer la banque ou la personne visée à l’art. 1b LB au sens de
 l’art. 3, al. 2, let. c, LB, et sur les détenteurs de participations qualifiées au sens de
 l’art. 3, al. 2, let. cbis, LB:
-14
-15
 16
+17
+18
 
 Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5229).
@@ -402,7 +404,7 @@ actionnaires détenant des participations qualifiées doivent déclarer à la
 FINMA s’ils acquièrent la participation pour leur propre compte ou à titre fiduciaire
 pour le compte de tiers et s’ils ont accordé sur celle-ci des options ou autres droits de
 même nature.
-Art. 8a17
+Art. 8a19
 
 Modification des faits
 (art. 1b et 3, al. 1, 2 et 3, LB)
@@ -416,7 +418,7 @@ avant de poursuivre leur activité.
 
 Section 2
 
-Organisation des banques18
+Organisation des banques20
 
 Art. 9
 
@@ -430,8 +432,8 @@ activités dans ses statuts, ses contrats de société ou ses règlements.
 
 ressources financières et à l’organisation administrative de la banque.
 
-17
-18
+19
+20
 
 6
 
@@ -460,17 +462,17 @@ Organes
 1 Si la nature ou l’ampleur des opérations exige la création d’un organe responsable
 
 de la haute direction, de la surveillance et du contrôle, il se composera d’au moins
-trois membres.19
+trois membres.21
 2 Aucun membre de l’organe responsable de la haute direction, de la surveillance et
 
-du contrôle d’une banque ne peut faire partie de l’organe responsable de la gestion.20
+du contrôle d’une banque ne peut faire partie de l’organe responsable de la gestion.22
 3 Dans certains cas, la FINMA peut accorder une exception à une banque en la
 
 subordonnant à certaines conditions.
 Art. 12
 
 Séparation des fonctions et gestion des risques
-(art. 3, al. 2, let. a, 3f et 3g LB)21
+(art. 3, al. 2, let. a, 3f et 3g LB)23
 
 1 La banque veille sur le plan interne à une séparation efficace des fonctions entre
 les crédits, le négoce, la gestion de fortune et l’exécution des transactions. La
@@ -484,13 +486,13 @@ limiter et contrôler les risques de crédit, les risques de pertes, les risques
 marché, à l’exécution des transactions et au manque de liquidités, les risques opérationnels et juridiques, ainsi que les risques susceptibles de ternir sa réputation.
 2bis La banque veille, à l’échelon de chaque établissement comme à celui du groupe,
 à ne conclure de nouveaux contrats ou des modifications des contrats existants
-soumis à un droit ou à un for étranger que lorsque la contrepartie reconnaît un ajournement de la résiliation des contrats au sens de l’art. 30a LB.22
+soumis à un droit ou à un for étranger que lorsque la contrepartie reconnaît un ajournement de la résiliation des contrats au sens de l’art. 30a LB.24
 
-19
-20
 21
-
 22
+23
+
+24
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5229).
@@ -513,7 +515,7 @@ relatives aux affaires comportant des risques doit être conçue de façon à pe
 la société d’audit d’apprécier correctement les activités.
 4 La banque veille à mettre en place un système de contrôle interne efficace. Elle
 
-institue notamment un organe interne de révision indépendant de l’organe responsable de la gestion.23 La FINMA peut, dans des cas dûment motivés, exempter une
+institue notamment un organe interne de révision indépendant de l’organe responsable de la gestion.25 La FINMA peut, dans des cas dûment motivés, exempter une
 banque de l’obligation d’instituer un organe interne de révision.
 Art. 13
 
@@ -540,7 +542,7 @@ Banquiers privés
 Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un
 règlement les dispositions afférentes à l’organisation de leur établissement.
 
-Section 2a24 Organisation des personnes visées à l’art. 1b LB
+Section 2a26 Organisation des personnes visées à l’art. 1b LB
 Art. 14a
 
 Forme juridique, siège et administration effective
@@ -563,8 +565,8 @@ société à responsabilité limitée.
 
 2 Elles doivent avoir leur siège et leur administration effective en Suisse.
 
-23
-24
+25
+26
 
 8
 
@@ -682,7 +684,7 @@ l’art. 1b LB;
 b.
 
 en tant qu’actifs liquides de haute qualité de la catégorie 1, visés à l’art. 15a
-de l’ordonnance du 30 novembre 2012 sur les liquidités (OLiq)25.
+de l’ordonnance du 30 novembre 2012 sur les liquidités (OLiq)27.
 
 3 Ils doivent être gardés dans la monnaie dans laquelle les clients peuvent exercer
 
@@ -703,7 +705,7 @@ de services ou exclure les désavantages qui pourraient résulter de ces conflit
 les clients.
 2 Si un désavantage des clients ne peut être exclu, il doit leur être communiqué.
 
-25
+27
 
 10
 
@@ -730,12 +732,12 @@ Art. 16
 
 Capital minimum en cas de transformation d’une entreprise
 en banque
-(art. 3, al. 2, let. b, LB)26
+(art. 3, al. 2, let. b, LB)28
 
 1 En cas de transformation d’une entreprise en banque, le capital entièrement libéré
 
 peut être inférieur à 10 millions de francs si le total des fonds propres de base durs
-selon l’art. 21 OFR27 atteint ce montant, compte tenu des corrections selon les
+selon l’art. 21 OFR29 atteint ce montant, compte tenu des corrections selon les
 art. 31 à 40 OFR. La FINMA statue dans chaque cas d’espèce.
 2 L’art. 15, al. 2 s’applique par analogie aux apports en nature.
 
@@ -760,7 +762,7 @@ c.
 lorsque la direction de l’organisme central visé à la let. a peut donner des
 instructions obligatoires aux banques affiliées.
 
-Art. 17a28
+Art. 17a30
 
 Capital minimum des personnes visées à l’art. 1b LB
 (art. 1b, al. 3, let. c, et 3, al. 2, let. b, LB)
@@ -774,9 +776,9 @@ qui leur sont proches, ni être investi dans des participations que ces détente
 personnes détiennent à titre majoritaire.
 2 La FINMA arrête les modalités et peut, dans certains cas particuliers, soumettre le
 
-26
-27
 28
+29
+30
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5229).
@@ -792,7 +794,7 @@ Banques et caisses d’épargne
 
 capital minimum à des exigences plus élevées, si cela est nécessaire au vu des
 risques liés aux activités concernées.
-3 Les dispositions de l’OFR29 et de l’OLiq30 ne s’appliquent pas aux personnes
+3 Les dispositions de l’OFR31 et de l’OLiq32 ne s’appliquent pas aux personnes
 
 visées à l’art. 1b LB.
 
@@ -843,8 +845,8 @@ Communication relative au début de l’activité à l’étranger
 la FINMA avant d’être active à l’étranger doit contenir toutes les informations et la
 documentation nécessaires à l’appréciation de cette activité, notamment:
 
-29
-30
+31
+32
 
 12
 
@@ -971,7 +973,7 @@ d.
 est dirigé par des personnes qui donnent toutes les garanties d’une activité
 irréprochable;
 
-e.31 respecte la séparation entre le personnel de l’organe responsable de la gestion et celui de l’organe responsable de la haute direction, de la surveillance
+e.33 respecte la séparation entre le personnel de l’organe responsable de la gestion et celui de l’organe responsable de la haute direction, de la surveillance
 et du contrôle selon l’art. 11;
 f.
 
@@ -994,7 +996,7 @@ dispose d’une société d’audit reconnue, indépendante et compétente.
 2 La FINMA peut déroger à l’al. 1 en ce qui concerne les conglomérats financiers
 
 afin de tenir compte des particularités des activités dans le domaine des assurances.
-Art. 24a32
+Art. 24a34
 
 Personnes visées à l’art. 1b LB
 (art. 1b LB)
@@ -1011,8 +1013,8 @@ du groupe.
 
 opérationnels sont sensiblement différents.
 
-31
-32
+33
+34
 
 14
 
@@ -1049,7 +1051,7 @@ b.
 à en refléter l’état réel selon le principe de l’image fidèle (comptes individuels statutaires conformes au principe de l’image fidèle).
 
 2 Dans les comptes individuels statutaires établis selon le principe de l’image fidèle,
-les dispositions du CO33 relatives aux objets suivants ne s’appliquent pas:
+les dispositions du CO35 relatives aux objets suivants ne s’appliquent pas:
 
 a.
 
@@ -1091,7 +1093,7 @@ si les titres de participation ne sont pas cotés en bourse.
 annuels selon le principe de l’image fidèle en l’absence de comptes consolidés
 établis par la banque selon les art. 33 à 41 ou selon un standard comptable international reconnu par la FINMA.
 
-33
+35
 
 RS 220
 
@@ -1108,7 +1110,7 @@ Règles fondamentales et principes
 
 1 Les règles fondamentales relatives à l’établissement des comptes annuels sont le
 
-principe de continuité de l’exploitation (art. 958a CO34) ainsi que la délimitation
+principe de continuité de l’exploitation (art. 958a CO36) ainsi que la délimitation
 périodique et le rattachement des charges aux produits (art. 958b, al. 1, CO).
 2 Les comptes annuels se fondent en particulier sur les principes suivants:
 
@@ -1158,7 +1160,7 @@ Evaluation et enregistrement
 
 faite des amortissements ou des corrections de valeur, et les engagements à leur
 valeur nominale. La FINMA détermine les postes du bilan qui sont inscrits d’une
-autre manière. Les réserves de fluctuation selon l’art. 960b, al. 2, CO35 ne sont pas
+autre manière. Les réserves de fluctuation selon l’art. 960b, al. 2, CO37 ne sont pas
 autorisées.
 2 Les actifs, les engagements et les opérations hors bilan sont en règle générale
 
@@ -1176,10 +1178,10 @@ Art. 29
 Rapport annuel
 (art. 6, al. 1, let. b, 6b, al. 1, LB)
 
-Le rapport annuel de la banque se fonde sur l’art. 961c CO36.
-34
-35
+Le rapport annuel de la banque se fonde sur l’art. 961c CO38.
 36
+37
+38
 
 16
 
@@ -1390,7 +1392,7 @@ b.
 
 dans quelle mesure la publication de comptes intermédiaires consolidés libère de l’obligation de publier les comptes intermédiaires individuels.
 
-4 Les personnes mentionnées à l’art. 961d, al. 2, CO37 peuvent exiger:
+4 Les personnes mentionnées à l’art. 961d, al. 2, CO39 peuvent exiger:
 
 a.
 
@@ -1411,8 +1413,8 @@ Art. 38
 
 Rapport annuel consolidé
 
-Le rapport annuel consolidé se fonde sur l’art. 961c CO38.
-37
+Le rapport annuel consolidé se fonde sur l’art. 961c CO40.
+39
 
 RS 220
 
@@ -1461,7 +1463,7 @@ Art. 42
 La FINMA précise les dispositions en matière d’établissement des comptes de la
 présente ordonnance, notamment en ce qui concerne:
 
-38
+40
 
 20
 
@@ -1487,7 +1489,7 @@ O sur les banques
 
 Chapitre 5
 
-Garantie des dépôts gardés par les banques39
+Garantie des dépôts gardés par les banques41
 
 Art. 43
 
@@ -1540,7 +1542,7 @@ banque ou la personne visée à l’art. 1b LB.
 3 Les avoirs qui, en raison de la liquidation d’une banque ou d’une personne visée à
 
 l’art. 1b LB, sont transférés à une autre banque ou une autre personne visée à
-l’art. 1b LB, sont réputés en déshérence avant l’expiration du délai de dix ans lors39
+l’art. 1b LB, sont réputés en déshérence avant l’expiration du délai de dix ans lors41
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5229).
@@ -1885,16 +1887,16 @@ prend les mesures nécessaires à cet effet.
 qu’elle est à même de remplir ses obligations selon l’al. 1, 1re phrase, conformément
 à l’expérience générale et en l’état actuel des connaissances.
 3 Dans les trois ans suivant la constatation de leur importance systémique par la
-BNS, les banques d’importance systémique qui ne sont pas actives au niveau international au sens de l’art. 124a OFR40 doivent établir un plan d’urgence suisse applicable. La FINMA peut prolonger ce délai dans des cas justifiés. Les mesures du plan
+BNS, les banques d’importance systémique qui ne sont pas actives au niveau international au sens de l’art. 124a OFR42 doivent établir un plan d’urgence suisse applicable. La FINMA peut prolonger ce délai dans des cas justifiés. Les mesures du plan
 d’urgence doivent être appliquées à titre préparatoire si cela est nécessaire à la
-poursuite sans interruption des fonctions d’importance systémique.41
+poursuite sans interruption des fonctions d’importance systémique.43
 4 La
 
 banque d’importance systémique doit actualiser le plan d’urgence chaque
 année, avant la fin du deuxième trimestre, et le remettre à la FINMA. Des actualisations doivent également être remises si des modifications impliquent un remaniement du document ou si la FINMA le demande.
 
-40
-41
+42
+43
 
 26
 
@@ -1952,7 +1954,7 @@ le plan d’urgence est compatible avec les lois et les exigences de surveillanc
 
 2 La capacité globale de liquidation fait partie de l’examen du plan d’urgence suisse
 
-pour autant qu’elle soit déterminante pour la mise en œuvre de ce plan.42
+pour autant qu’elle soit déterminante pour la mise en œuvre de ce plan.44
 Art. 62
 
 Correction des lacunes et mesures ordonnées
@@ -1965,7 +1967,7 @@ banque un délai adéquat pour corriger les lacunes constatées. Elle peut à ce
 faire des propositions concrètes.
 2 Si la banque ne comble pas ces lacunes dans le délai imparti, la FINMA lui accorde un délai supplémentaire. Lorsque les lacunes ne sont toujours pas corrigées à
 
-42
+44
 
 Introduit par le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
@@ -2006,7 +2008,7 @@ garantir les fonctions d’importance systémique.
 2 Une banque d’importance systémique ne satisfait pas aux exigences en matière de
 
 fonds propres selon l’art. 25, al. 1, LB:
-a.43 lorsque les fonds propres de base durs pris en compte sont inférieurs à 5 %
+a.45 lorsque les fonds propres de base durs pris en compte sont inférieurs à 5 %
 des positions pondérées en fonction des risques, ou
 b.
 
@@ -2034,7 +2036,7 @@ cet effet.
 tions relatives à la stabilisation, à l’assainissement et à la liquidation émises par les
 autorités de surveillance et les banques centrales étrangères.
 
-43
+45
 
 28
 
@@ -2053,20 +2055,20 @@ de liquidation. Les mêmes documents doivent être remis si des modifications im
 
 visent à améliorer la capacité d’assainissement et de liquidation en Suisse et à
 l’étranger qu’elle a prévues ou déjà réalisées.
-Art. 6544
+Art. 6546
 
 Remises sur les fonds supplémentaires destinés à absorber les pertes
 (art. 10, al. 3, LB)
 
 1 La FINMA accorde des remises sur les fonds supplémentaires visés aux art. 132 et
 
-133 OFR45 si la banque d’importance systémique améliore très vraisemblablement
+133 OFR47 si la banque d’importance systémique améliore très vraisemblablement
 sa capacité d’assainissement et de liquidation en Suisse et à l’étranger grâce à des
 mesures selon l’art. 66. Pour ce faire, elle tient compte du degré d’application de ces
 mesures en Suisse et à l’étranger.
 2 L’al. 1 ne s’applique pas au respect des exigences énoncées à l’art. 9, al. 2, let. d,
 
-LB46.
+LB48.
 Art. 66
 
 Mesures visant à améliorer la capacité d’assainissement et
@@ -2085,16 +2087,16 @@ entities),
 en créant une structure de conduite indépendante,
 4. réduction des asymétries géographiques ou bilancielles;
 
-b.47 décentralisations financières pour limiter les risques de contagion:
+b.49 décentralisations financières pour limiter les risques de contagion:
 1. réduction des participations en capital entre entités juridiques de même
 niveau,
 2. limitation de l’octroi de crédits et de garanties sans sûretés entre entités
 juridiques de même niveau au sein du groupe financier,
 3. création d’une structure incitative en vue d’un financement interne aussi proche que possible du marché;
-44
-45
 46
 47
+48
+49
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
 1er juil. 2016 (RO 2016 1725).
@@ -2125,7 +2127,7 @@ Art. 67
 
 Abrogation d’un autre acte
 
-L’ordonnance du 17 mai 1972 sur les banques48 est abrogée.
+L’ordonnance du 17 mai 1972 sur les banques50 est abrogée.
 Art. 68
 
 Modification d’autres actes
@@ -2147,19 +2149,19 @@ tard le 1er janvier 2020. Les pertes non réalisées et non enregistrées doiven
 dans l’annexe aux comptes annuels.
 3 Les banques d’importance systémique qui sont actives au niveau international au
 
-sens de l’art. 124a OFR49 ont jusqu’au 31 décembre 2019 pour appliquer à titre
+sens de l’art. 124a OFR51 ont jusqu’au 31 décembre 2019 pour appliquer à titre
 préparatoire les mesures du plan d’urgence suisse visé à l’art. 60, al. 3, si cela est
 nécessaire à la poursuite sans interruption des fonctions d’importance systémique.
-La FINMA peut prolonger ce délai dans des cas justifiés.50
+La FINMA peut prolonger ce délai dans des cas justifiés.52
 4 L’établissement et la publication des comptes intermédiaires de 2015 peuvent être
 
 effectués selon le droit actuel, à l’exception de la règle au sens de l’art. 23b, al. 1, du
 droit antérieur.
 
-48
-
-49
 50
+
+51
+52
 
 30
 
@@ -2175,7 +2177,7 @@ O sur les banques
 
 5 La FINMA peut accorder des délais appropriés aux banques pour la mise en œuvre
 
-des mesures au sens de l’art. 12, al. 2bis.51
+des mesures au sens de l’art. 12, al. 2bis.53
 Art. 70
 
 Entrée en vigueur
@@ -2186,7 +2188,7 @@ Entrée en vigueur
 des comptes figurant au chapitre 4 à l’exercice précédant l’entrée en vigueur de la
 présente ordonnance.
 
-51
+53
 
 Introduit par le ch. 11 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 
@@ -2549,8 +2551,8 @@ Banques et caisses d’épargne
 23.
 24.
 
-52
-53
+54
+55
 
 36
 
@@ -2580,8 +2582,8 @@ Indication des créances et engagements envers les parties liées,
 Indication des participants significatifs,
 Indications relatives aux propres parts du capital et à la composition du
 capital propre,
-Indications selon l’ordonnance du 20 novembre 2013 contre les rémunérations abusives dans les sociétés anonymes cotées en bourse52 et
-l’art. 663c, al. 3, CO53 applicables aux banques dont les titres de participation sont cotés,
+Indications selon l’ordonnance du 20 novembre 2013 contre les rémunérations abusives dans les sociétés anonymes cotées en bourse54 et
+l’art. 663c, al. 3, CO55 applicables aux banques dont les titres de participation sont cotés,
 Présentation de la structure des échéances des instruments financiers,
 Présentation des actifs et passifs répartis entre la Suisse et l’étranger selon le principe du domicile,
 
@@ -2637,9 +2639,9 @@ Annexe 2
 
 Modification d’autres actes
 Les ordonnances suivantes sont modifiées comme suit:
-…54
+…56
 
-54
+56
 
 38
 
@@ -2649,7 +2651,7 @@ Les mod. peuvent être consultées au RO 2014 1269.
 
 O sur les banques
 
-Annexe 355
+Annexe 357
 (art. 2, al. 2 et 3)
 
 Classification des banques
@@ -2692,7 +2694,7 @@ Actifs sous gestion
 Dépôts privilégiés
 Fonds propres minimaux
 
-55
+57
 
 >
 >
