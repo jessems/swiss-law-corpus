@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2019, 2020 und 2021"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/22969/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
 
 923.12
-Reglement
-vom 13. November 2018
+Reglement über die Ausübung der Patentfischerei in den
+Jahren 2019, 2020 und 2021 (FischR)
+vom 13.11.2018 (Fassung in Kraft getreten am 01.04.2019)
 
-über die Ausübung der Patentfischerei in den Jahren 2019,
-2020 und 2021 (FischR)
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei und die
 dazugehörige Verordnung vom 24. November 1993;
@@ -41,23 +40,23 @@ Aufzucht dienen, der Wasserläufe, die nicht für die Fischerei bestimmt
 sind, sowie des Murten- und des Neuenburgersees geregelt.
 2 In ihm wird ebenfalls der Fang von Köderfischen und von Krebsen in
 diesen Gewässern geregelt.
+3 Die für die Fischerei namentlich aus Gründen der öffentlichen Gesundheit
+nicht offenen Gewässer gelten als nicht für die Fischerei bestimmte
 
 1
 
-Ausübung der Patentfischerei – R
-
 923.12
 
-3 Die für die Fischerei namentlich aus Gründen der öffentlichen Gesundheit
+Ausübung der Patentfischerei – R
 
-nicht offenen Gewässer gelten als nicht für die Fischerei bestimmte
 Gewässer. Die Nutzung dieser Gewässer untersteht insbesondere dem
 Gesetz über die öffentlichen Sachen.
-
 2. KAPITEL
 Verleihung des Fischereirechts
 Art. 2
+
 Fischerei ohne Patent
+
 Die Fischerei ohne Patent ist in den für die Patentfischerei offenen
 Gewässern erlaubt:
 
@@ -104,8 +103,13 @@ Aufsichtsperson, die ebenfalls ein Fischereipatent besitzt;
 ausserhalb der Zeiten nach Kapitel 6 dieses Reglements;
 
 –
+–
 
 vom Ufer oder von einem Wasserfahrzeug aus;
+mit den nach Kapitel 8 dieses Reglements
+Fanggeräten.
+
+zugelassenen
 2
 
 Ausübung der Patentfischerei – R
@@ -114,9 +118,7 @@ Ausübung der Patentfischerei – R
 
 –
 
-mit den nach Kapitel 8 dieses Reglements zugelassenen
-Fanggeräten.
-– Die oder der Erwachsene darf gleichzeitig nicht mehr als drei
+Die oder der Erwachsene darf gleichzeitig nicht mehr als drei
 Minderjährige unter 16 Jahren unter seiner Aufsicht haben.
 – Die Minderjährigen und ihre Aufsichtsperson dürfen zusammen pro
 Tag nicht mehr Fische fangen als eine einzige Fischerin oder
@@ -165,9 +167,18 @@ Seen aus.
 
 Patent D,
 
+–
+
+Patent E,
+
 berechtigt die Inhaberin oder den Inhaber des
 Patents A oder C, mit der Schleppangel und mit
 der Angel von einem absichtlich oder nicht
+absichtlich getriebenen Wasserfahrzeug aus im
+Greyerzer-, im Montsalvens-, im Schiffenen- und
+im Schwarzsee zu fischen;
+berechtigt die Inhaberin oder den Inhaber des
+Patents A oder C, mit der Angel von einem nicht
 absichtlich getriebenen Wasserfahrzeug aus im
 Greyerzer-, im Montsalvens-, im Schiffenen- und
 im Schwarzsee zu fischen;
@@ -178,23 +189,18 @@ Ausübung der Patentfischerei – R
 
 –
 
-Patent E,
-
-–
-
 Patent F,
 
 –
 
 Patent G,
 
+–
+
+Kollektivpatente
+
 923.12
 
-berechtigt die Inhaberin oder den Inhaber des
-Patents A oder C, mit der Angel von einem nicht
-absichtlich getriebenen Wasserfahrzeug aus im
-Greyerzer-, im Montsalvens-, im Schiffenen- und
-im Schwarzsee zu fischen;
 berechtigt nur zur Angelfischerei vom Ufer aus,
 und zwar im unteren Lauf der Bibera flussabwärts
 von der Brücke der Kantonsstrasse Sugiez–Ins und
@@ -234,22 +240,18 @@ Fischereipatents fischen.
 Die Patentinhaberin oder der Patentinhaber und
 der Gast dürfen pro Jahr und pro Tag nicht mehr
 Fische fangen, als die Patentinhaberin oder der
-4
-
-Ausübung der Patentfischerei – R
-
-–
-
-Kollektivpatente
-
-Art. 4
-
-923.12
-
 Patentinhaber selber behalten darf (Art. 24 dieses
 Reglements).
 Kollektivpatente werden vom Amt für Wald und
 Natur ausgestellt.
+
+4
+
+Ausübung der Patentfischerei – R
+
+Art. 4
+
+923.12
 
 Dauer und Gültigkeit der Patente
 
@@ -293,17 +295,17 @@ Fischer werden in Anhang 1 festgehalten. Dasselbe gilt für im Kanton
 Waadt wohnhafte Fischerinnen und Fischer.
 2 Personen, die am Tag, an dem sie das Patent lösen, eine AHV-Rente oder
 eine volle IV-Rente beziehen und im Kanton Freiburg oder im Kanton
+Waadt wohnen, erhalten das Patent A, B oder C zum halben Preis unter der
+Bedingung, dass sie die Zusatzpatente D oder E nicht lösen. Die
+entsprechenden Preise werden in Anhang 2 festgehalten.
+3 Für ausserhalb des Kantons wohnhafte Fischerinnen und Fischer, mit
+Ausnahme der Fischerinnen und Fischer, die im Kanton Waadt wohnen,
 5
 
 Ausübung der Patentfischerei – R
 
 923.12
 
-Waadt wohnen, erhalten das Patent A, B oder C zum halben Preis unter der
-Bedingung, dass sie die Zusatzpatente D oder E nicht lösen. Die
-entsprechenden Preise werden in Anhang 2 festgehalten.
-3 Für ausserhalb des Kantons wohnhafte Fischerinnen und Fischer, mit
-Ausnahme der Fischerinnen und Fischer, die im Kanton Waadt wohnen,
 wird der Preis bestimmter Patente verdoppelt. Die entsprechenden Preise
 werden in Anhang 3 festgehalten.
 4 Fischerinnen und Fischer, die am Tag, an dem sie das Patent lösen,
@@ -315,11 +317,8 @@ Die Wiederbevölkerungstaxe wird für die Finanzierung der
 Wiederbevölkerung, die Überwachung der Fischbestände und die
 Verbesserung der Biotope verwendet.
 Art. 8
-
 Wiederbevölkerungstaxe – Erhebung
-
 1 Wer ein Jahres- oder Halbjahrespatent A, B, C oder F löst, aber für das
-
 laufende Jahr nicht nachweisen kann, dass er Mitglied eines Vereins ist, der
 bei der Bewirtschaftung der kantonalen Fischgewässer mitwirkt, muss zum
 Patentpreis zusätzlich eine Wiederbevölkerungstaxe nach Anhang 4
@@ -341,6 +340,10 @@ dieses Reglements in Papierform oder elektronischer Form.
 2 Alle Bezügerinnen und Bezüger eines Jahres- oder Halbjahrespatents A, B
 oder C erhalten ein Kontrollheft gegen Hinterlegung eines Depots von 50
 Franken.
+3 Dieses Depotgeld wird zurückerstattet, wenn die Fischerin oder der
+Fischer das Kontrollheft vorschriftsgemäss ausgefüllt dem Amt, welches
+das Patent ausgestellt hat, spätestens bis 31. März des folgenden Jahres
+zurückgibt.
 
 6
 
@@ -348,15 +351,10 @@ Franken.
 
 Ausübung der Patentfischerei – R
 
-Dieses Depotgeld wird zurückerstattet, wenn die Fischerin oder der
-Fischer das Kontrollheft vorschriftsgemäss ausgefüllt dem Amt, welches
-das Patent ausgestellt hat, spätestens bis 31. März des folgenden Jahres
-zurückgibt.
 4 Die Bezügerinnen und Bezüger eines Tages- oder Wochenpatents A sowie
+
 die Bezügerinnen und Bezüger eines Patents F erhalten kein Kontrollheft.
 Sie sind aber verpflichtet, ihre Fänge in den Statistikbogen einzutragen.
-3
-
 Art. 10
 
 Ausstellung der Patente
@@ -387,6 +385,9 @@ a) Broyekanal
 b) Bibera
 c) Broye
 
+d) Kleine Glane
+e) Arbogne
+
 zwischen La Monnaie und dem Murtensee;
 von der Einmündung in den Broyekanal bis
 zur Brücke der Kantonsstrasse Sugiez–Ins
@@ -401,25 +402,22 @@ der
 Kantonsstrasse
 Vaulruz–
 Semsales);
-
+von der Kantonsgrenze bei Nuvilly bis zur
+Kantonsgrenze bei der Strasse Payerne–
+Grandcour;
+von der Einmündung des Creux-de-la-ChettaBachs bis 120 m flussabwärts ab dem
+Zusammenfluss mit dem Pelons-Bach;
 7
 
 923.12
 
 Ausübung der Patentfischerei – R
 
-d) Kleine Glane
-e) Arbogne
 f) Parimbot
 g) Tatrel
 h) Corjon
 i) Dâ
 
-von der Kantonsgrenze bei Nuvilly bis zur
-Kantonsgrenze bei der Strasse Payerne–
-Grandcour;
-von der Einmündung des Creux-de-la-ChettaBachs bis 120 m flussabwärts ab dem
-Zusammenfluss mit dem Pelons-Bach;
 von der Einmündung in die Broye bis zur
 Kantonsgrenze;
 von der Einmündung in die Broye bis ChâtelSaint-Denis;
@@ -455,26 +453,7 @@ der Schleusen des Stauwehrs der
 Magerau am linken Ufer und bis zum
 Tennisplatz der Magerau am rechten
 Ufer,
-
-m) Châtel-Vivisbach
-n) Saane
-
-8
-
-923.12
-
-Ausübung der Patentfischerei – R
-
-–
-
-o) Sonnaz
-p) Glane
-q) Neirigue
-r) Glâney
-s) Ärgera
-t) Sionge
-
-von der Pérolles-Brücke bis zum
+– von der Pérolles-Brücke bis zum
 Auffangbecken am Fusse der Staumauer
 von
 Rossens
@@ -493,7 +472,29 @@ der rechten Uferseite ab dem Fuss der
 Felswand (Koord.: 2 578 245/ 1 181 950)
 und der grossen Insel (Koord.:
 2 577 800 / 1 182 160),
-– flussaufwärts von der Brücke von Morlon
+
+m) Châtel-Vivisbach
+n) Saane
+
+8
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+–
+
+o) Sonnaz
+p) Glane
+q) Neirigue
+r) Glâney
+s) Ärgera
+t) Sionge
+u) Trême
+
+v) Hongrin
+
+flussaufwärts von der Brücke von Morlon
 bis zum Auffangbecken unter der
 Staumauer des Lessoc-Sees (MontbovonSee), Artikel 18 Bst. b dieses Reglements
 bleibt vorbehalten,
@@ -520,31 +521,33 @@ Ausnahme ihrer Zuflüsse und der Kanäle;
 von der letzten Brücke (Vuippens) vor der
 Einmündung in den Greyerzersee bis zur
 Einmündung des Diron in Vuadens;
-
-9
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 von der Einmündung in die Saane bis zu
 ihren Quellen mitsamt ihren Zuflüssen, mit
 Ausnahme der Albeuve und des sogenannten
 «Ruisseau du Monte-Pente» zwischen dem
 ehemaligen Kloster Part-Dieu und Bulle;
 von der Einmündung in den Lessoc-See
-v) Hongrin
 (Montbovon-See)
 bis
 zur
 Brücke
 flussabwärts von Allières;
-– von
+
+9
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+w) Jaunbach
+
+–
+
+von
 der
 Brücke,
 die
 zum
-w) Jaunbach
 Wasserkraftwerk
 in
 Broc
@@ -576,41 +579,42 @@ Zollhaus bis zum Schwarzsee.
 2 Das Patent F berechtigt die Inhaberin oder den Inhaber, in folgenden
 Wasserläufen auf Freiburger Boden ausschliesslich vom Ufer aus zu
 fischen:
-u) Trême
-
 a) Broyekanal
-b) Bibera
 
 zwischen La Monnaie und dem Murtensee;
 von der Einmündung in den Broyekanal bis
 zur Brücke der Strasse Sugiez–Ins.
 
-10
-
-Ausübung der Patentfischerei – R
+b) Bibera
 
 Art. 12
-
-923.12
-
 Grenzflüsse mit dem Kanton Bern
-
 Die Patente A und B berechtigen die Inhaberin oder den Inhaber, von
 beiden Ufern aus in folgenden Flussabschnitten zu fischen:
 von der Einmündung der Sense bis zur
 a) Saane
 Kantonsgrenze in Niederbösingen;
-von der Einmündung in die Saane bei Laupen
+
+10
+
+923.12
+
+Ausübung der Patentfischerei – R
+
 b) Sense
+
+c) Kalte Sense
+
+Art. 13
+
+von der Einmündung in die Saane bei Laupen
 bis zum Zusammenfluss der Warmen und der
 Kalten Sense in Zollhaus, einschliesslich des
 Abschnitts auf dem Gebiet der Berner
 Gemeinde Albligen;
 von der Einmündung in die Sense bei
-c) Kalte Sense
 Zollhaus bis zum Zusammenfluss mit der
 Muscherensense in Sangernboden.
-Art. 13
 
 Grenzflüsse mit dem Kanton Waadt
 
@@ -1106,13 +1110,17 @@ Schiffenensee, im Greyerzersee, im Broyekanal, im Abschnitt der
 Saane, der an den Kanton Bern grenzt, in der Kalten Sense und im
 Abschnitt der Sense, der an den Kanton Bern grenzt, ist das Fischen
 während der folgenden Tageszeiten gestattet:
+
 2 Im
 
 a) während der Sommerzeit: von 5 bis 24 Uhr;
 b) während der Winterzeit: von 6 bis 20 Uhr.
-3 Eine halbe Stunde nach Ende bis eine halbe Stunde vor Beginn der
+halbe Stunde nach Ende bis eine halbe Stunde vor Beginn der
 Fischfangzeiten ist es verboten, Fanggeräte auf dem Wasserfahrzeug oder
 am Ufer montiert zu haben.
+
+3 Eine
+
 7. KAPITEL
 Fangmasse und Höchstfangzahl
 Art. 23
@@ -1540,11 +1548,8 @@ werden kann.
 5
 
 Art. 35
-
 Fische, die wieder ins Wasser ausgesetzt werden
-
 1 Fische und Krebse, die den Schonbestimmungen nicht entsprechen und
-
 von den Fischerinnen und Fischern als nicht mehr lebensfähig beurteilt
 werden, müssen sofort getötet und wieder ins Wasser ausgesetzt werden.
 Werden sie als lebensfähig beurteilt, so dürfen sie nicht getötet werden und
@@ -1557,6 +1562,7 @@ Fischerin oder der Fischer verpflichtet, die Angelschnur in der Nähe des
 Mauls abzuschneiden.
 10. KAPITEL
 Ausübung der Fischerei
+
 Art. 36
 
 Patent und Kontrollheft
@@ -2605,3 +2611,71 @@ in Regalgewässern (Art. 35 FischG)
 150.–
 
 37
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+13.11.2018
+07.12.2018
+02.04.2019
+02.04.2019
+
+Berührtes Element
+Erlass
+Art.20
+Art.3
+Art.10
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.04.2019
+01.04.2019
+
+Quelle (ASF seit 2002)
+2018_098
+2018_098a
+2019_023
+2019_023
+
+Beschluss
+13.11.2018
+02.04.2019
+02.04.2019
+07.12.2018
+
+Inkrafttreten
+01.01.2019
+01.04.2019
+01.04.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_098
+2019_023
+2019_023
+2018_098a
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art.3
+Art.10
+Art.20
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+38
