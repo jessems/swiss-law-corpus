@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.25"
 title: "Verordnung über das Waldreservat «Hongrin» in der Gemeinde Haut-Intyamon"
 lang: "de"
-version: "2016-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.25/versions/5366/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.25/versions/5977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat «Hongrin» in der Gemeinde Haut-Intyamon
 
-vom 29.02.2016 (Fassung in Kraft getreten am 01.03.2016)
+vom 29.02.2016 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Wald in der Gemeinde Haut-Intyamon im Perimeter des Plans im Massstab 1:5000, der am 2. November 2015 vom Amt für Wald, Wild und Fischerei erstellt wurde, wird zum Waldreservat erklärt.
+<sup>1</sup> Der Wald in der Gemeinde Haut-Intyamon im Perimeter des Plans im Massstab 1:5000, der am 2. November 2015 vom Amt für Wald und Natur erstellt wurde, wird zum Waldreservat erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Das Waldreservat bleibt für die Dauer von 50 Jahren bestehen.
 
@@ -58,7 +58,7 @@ beschliesst:
 - a) Beseitigung von Bäumen, die auf Landwirtschaftsland oder auf einen Weg gestürzt sind; diese Bäume werden im Wald belassen;
 - b) Nutzung von Bäumen für den Eigengebrauch vor Ort (Brennholz für die Alphütten und Holz für Zaunpfähle für Alpweiden in unmittelbarer Nachbarschaft des Waldreservats);
 - c) Nutzung von Bäumen für den Unterhalt der Gebäude und der Zufahrtswege in unmittelbarer Nachbarschaft des Waldreservats;
-- d) Eingriffe im Falle einer drohenden Massenvermehrung von Borkenkäfern, die Folgen für die angrenzenden Waldbestände haben könnte; diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden; das Holz wird nach der Entastung und eventueller Entrindung liegengelassen;
+- d) Eingriffe im Falle einer drohenden Massenvermehrung von Borkenkäfern, die Folgen für die angrenzenden Waldbestände haben könnte; diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden; das Holz wird nach der Entastung und eventueller Entrindung liegengelassen;
 - e) der Durchgang des Viehs zwischen den beiden Alpweiden von Bonaudon, die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
 
 ###### Art. 3
@@ -72,9 +72,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 29.02.2016 | Erlass | Grunderlass | 01.03.2016 | 2016_030 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, d) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.02.2016 | 01.03.2016 | 2016_030 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

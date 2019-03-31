@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.25"
 title: "Verordnung über das Waldreservat «Hongrin» in der Gemeinde Haut-Intyamon"
 lang: "fr"
-version: "2016-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.25/versions/5366/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.25/versions/5977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6640"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière de l'Hongrin, sur le territoire de la commune de Haut-Intyamon
 
-du 29.02.2016 (version entrée en vigueur le 01.03.2016)
+du 29.02.2016 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,9 +41,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière le territoire situé sur la commune de Haut-Intyamon compris dans le périmètre figurant sur le plan au 1:5000 établi le 2 novembre 2015 par le Service des forêts et de la faune.
+<sup>1</sup> Est déclaré réserve forestière le territoire situé sur la commune de Haut-Intyamon compris dans le périmètre figurant sur le plan au 1:5000 établi le 2 novembre 2015 par le Service des forêts et de la nature.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La réserve est constituée pour une durée de cinquante ans.
 
@@ -58,7 +58,7 @@ Arrête:
 - a) les interventions sylvicoles visant à éliminer les arbres versés sur les pâturages ou les chemins; ces arbres sont laissés sur place;
 - b) l'exploitation des arbres nécessaires à l'exploitation de l'alpage (bois de feu, piquets pour les clôtures des pâturages jouxtant le périmètre de la réserve);
 - c) l'exploitation des arbres nécessaires à l'entretien des bâtiments et des accès aux abords immédiats du périmètre de la réserve;
-- d) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve; ces interventions doivent être ordonnées par le Service des forêts et de la faune; le bois est laissé sur place après ébranchage et éventuel écorçage;
+- d) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve; ces interventions doivent être ordonnées par le Service des forêts et de la nature; le bois est laissé sur place après ébranchage et éventuel écorçage;
 - e) le passage du bétail entre les deux alpages de Bonaudon, l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière.
 
 ###### Art. 3
@@ -72,9 +72,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 29.02.2016 | Acte | acte de base | 01.03.2016 | 2016_030 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, d) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.02.2016 | 01.03.2016 | 2016_030 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
