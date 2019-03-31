@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2295/show_as_json"
+version: "2019-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.14/versions/2384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Finanzierung von Pflegeleistungen
 
-Vom 22.02.2011 (Stand 01.01.2019)
+Vom 22.02.2011 (Stand 01.04.2019)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 
@@ -40,11 +40,11 @@ beschliesst:
 
 ###### § 1<sup>bis</sup> \* Erhöhter Pflegebedarf
 
-<sup>1</sup> Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit CHF 77.85 pro Stunde abgegolten. \*
+<sup>1</sup> Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit CHF 77.85 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte der Mittel- und Gegenständeliste[^3] übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. \*
 
 <sup>2</sup> Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags des Krankenversicherers und der versicherten Person. \*
 
-<sup>3</sup> Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu lassen.
+<sup>3</sup> Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. \*
 
 <sup>4</sup> … \*
 
@@ -134,6 +134,8 @@ GS 37.0396
 | 13.11.2018 | 01.01.2019 | § 1 Abs. 1, Bst. k. | geändert | GS 2018.072 |
 | 13.11.2018 | 01.01.2019 | § 1 Abs. 1, Bst. l. | geändert | GS 2018.072 |
 | 13.11.2018 | 01.01.2019 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2018.072 |
+| 19.03.2019 | 01.04.2019 | § 1<sup>bis</sup> Abs. 1 | geändert | GS 2019.013 |
+| 19.03.2019 | 01.04.2019 | § 1<sup>bis</sup> Abs. 3 | geändert | GS 2019.013 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -183,7 +185,9 @@ GS 37.0396
 | § 1<sup>bis</sup> Abs. 1 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
 | § 1<sup>bis</sup> Abs. 1 | 22.05.2018 | 01.01.2018 | geändert | GS 2018.035 |
 | § 1<sup>bis</sup> Abs. 1 | 13.11.2018 | 01.01.2019 | geändert | GS 2018.072 |
+| § 1<sup>bis</sup> Abs. 1 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 2 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| § 1<sup>bis</sup> Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | GS 2019.013 |
 | § 1<sup>bis</sup> Abs. 4 | 20.03.2018 | 01.01.2018 | aufgehoben | GS 2018.020 |
 | § 1a | 11.12.2012 | 01.01.2013 | eingefügt | GS 37.1211 |
 | § 1a Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015.078 |
@@ -195,3 +199,4 @@ GS 37.0396
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 32.474, SGS 362
+[^3]: Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31).
