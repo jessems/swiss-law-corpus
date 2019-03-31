@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41304/it"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/187941/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge concernente l'Assicurazione fabbricati nel Cantone
 dei Grigioni (Legge sull'Assicurazione fabbricati, LAFab)
-del 15 giugno 2010 (stato 1 gennaio 2018)
+del 15 giugno 2010 (stato 1 aprile 2019)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 e 85 cpv. 4 della Costituzione cantonale2),
 visto il messaggio del Governo del 2 marzo 20103),
 decide:
@@ -134,7 +134,7 @@ della commissione amministrativa.
 Art. 7
 Direzione
 1
-La direzione si occupa degli affari correnti e attua le decisioni degli organi sovraor dinati.
+La direzione si occupa degli affari correnti e attua le decisioni degli organi sovraordinati.
 2
 Essa rappresenta l'Assicurazione fabbricati verso l'esterno ed è competente per tutti
 gli affari che non sono delegati a un altro organo.
@@ -209,6 +209,8 @@ ripetute;
 b)
 prevedibili e la cui insorgenza avrebbe potuto essere evitata tramite misure
 tempestive tali da poter essere pretese.
+3
+Il Governo viene autorizzato a definire come assicurati danni riconducibili ad azioni ripetute conformemente al capoverso 2 lettera a, se i criteri generalmente riconosciuti per l'assunzione del danno sono soddisfatti e il sinistro è riassicurato. *
 Art. 12
 Rischi esclusi
 1
@@ -280,7 +282,7 @@ fabbricati assicura il fabbricato fissando aliquote di premio più elevate.
 Se il valore attuale di un fabbricato si è ridotto al 30 percento o meno del valore a
 nuovo, il fabbricato viene escluso da singoli rischi di danni della natura.
 4
-In caso di esclusione totale o parziale, i diritti dei creditori ipotecari conformemen te all'articolo 43 rimangono garantiti per una durata di al massimo un anno
+In caso di esclusione totale o parziale, i diritti dei creditori ipotecari conformemente all'articolo 43 rimangono garantiti per una durata di al massimo un anno
 dall'esclusione.
 
 5
@@ -299,7 +301,7 @@ Inizio e fine dell'assicurazione
 1
 Nuove costruzioni, costruzioni annesse, ampliamenti e trasformazioni importanti di
 fabbricati assicurati presso l'Assicurazione fabbricati, nonché rinnovamenti importanti di tali fabbricati sono assicurati dopo il rilascio della licenza edilizia dall'inizio
-dei lavori di costruzione a un valore crescente in funzione dell'avanzamento dei la vori. I comuni informano senza indugio l'Assicurazione fabbricati in merito al rilascio della licenza edilizia e l'Ufficio per le valutazioni immobiliari in merito al col laudo. *
+dei lavori di costruzione a un valore crescente in funzione dell'avanzamento dei la vori. I comuni informano senza indugio l'Assicurazione fabbricati in merito al rila scio della licenza edilizia e l'Ufficio per le valutazioni immobiliari in merito al col laudo. *
 2
 Costruzioni non soggette ad autorizzazione o realizzate senza licenza edilizia sono
 assicurate a partire dalla conferma di copertura dell'Assicurazione fabbricati o dalla
@@ -362,12 +364,12 @@ Art. 21
 Trasmissione di dati
 1
 I comuni, gli uffici del registro fondiario e gli uffici cantonali sono tenuti a mettere
-gratuitamente a disposizione dell'Assicurazione fabbricati i dati dei fabbricati relativi a persone, fondi e misurazioni che necessita per adempiere ai suoi compiti.
+gratuitamente a disposizione dell'Assicurazione fabbricati i dati dei fabbricati relati vi a persone, fondi e misurazioni che necessita per adempiere ai suoi compiti.
 2
 L'Assicurazione fabbricati comunica gratuitamente ai comuni, agli uffici del registro fondiario e agli uffici cantonali i dati che necessitano per adempiere ai loro
 compiti.
 3
-L'Assicurazione fabbricati rende accessibili all'Ufficio per le valutazioni immobi liari e agli organi elencati nel capoverso 2 tramite procedura di richiamo i dati necessari per l'adempimento del mandato. *
+L'Assicurazione fabbricati rende accessibili all'Ufficio per le valutazioni immobiliari e agli organi elencati nel capoverso 2 tramite procedura di richiamo i dati necessari per l'adempimento del mandato. *
 Art. 22
 Obblighi degli assicurati
 1
@@ -406,7 +408,7 @@ misure di protezione dei fabbricati devono garantire un livello di protezione eq
 Art. 23
 Principio
 1
-L'Assicurazione fabbricati si procura i mezzi necessari riscuotendo dei premi e del le tasse di prevenzione dagli assicurati e garantisce la sua capacità a lungo termine
+L'Assicurazione fabbricati si procura i mezzi necessari riscuotendo dei premi e delle tasse di prevenzione dagli assicurati e garantisce la sua capacità a lungo termine
 tramite accantonamenti, riserve e riassicurazioni.
 2
 I mezzi dell'Assicurazione fabbricati possono essere usati solo per adempiere al suo
@@ -556,7 +558,9 @@ Art. 37
 1
 Se un fabbricato non viene ripristinato nello stesso luogo entro tre anni dal sinistro,
 viene indennizzato il valore attuale; l'Assicurazione fabbricati può autorizzare una
-ricostruzione in un luogo diverso all'interno del Cantone. *
+ricostruzione in un luogo diverso all'interno del Cantone oppure l'acquisto di un fabbricato esistente. Per l'acquisto di un fabbricato esistente viene computato il suo valore attuale. L'acquisto di un fabbricato esistente e gli investimenti a ciò associati
+vengono indennizzati fino a un importo massimo pari al valore di assicurazione del
+fabbricato distrutto. *
 1bis
 Su domanda, l'Assicurazione fabbricati può prorogare il termine per il ripristino o
 la ricostruzione due volte per al massimo tre anni per volta. Il periodo è sospeso du rante procedure di impugnazione pendenti concernenti il progetto di costruzione. *
@@ -571,6 +575,10 @@ Art. 38
 1
 Fabbricati destinati alla demolizione vengono indennizzati al massimo al valore di
 demolizione, anche se sono assicurati per un altro valore e vengono ripristinati.
+
+11
+
+830.100
 Art. 39
 5. Prestazioni accessorie
 1
@@ -583,17 +591,12 @@ le spese per misure volte a ridurre il danno, nella misura in cui queste non
 sono evidentemente inadeguate;
 c)
 le spese per misure necessarie a tutelare parti del fabbricato ancora esistenti;
-11
-
-830.100
 d)
-e)
-
 il danno insorto nel corso della lotta al sinistro, nella misura in cui riguardi un
 altro fabbricato assicurato;
+e)
 il danno insorto nel corso della lotta al sinistro accusato da altre parti
 dell'immobile come alberi, colture e recinzioni, tuttavia al massimo il 20 percento del valore di assicurazione.
-
 Art. 40
 Franchigia generale
 1
@@ -609,7 +612,7 @@ Altri pagamenti avvengono in ragione dell'avanzamento dei lavori.
 3
 Il Governo definisce l'indennizzo soggetto a interessi, nonché l'ammontare e la durata degli interessi sull'indennizzo.
 4
-Premi, tasse di prevenzione, tasse nonché interessi di mora arretrati dovuti dai proprietari possono essere compensati con l'indennizzo del danno. *
+Premi, tasse di prevenzione, tasse nonché interessi di mora arretrati dovuti dai pro prietari possono essere compensati con l'indennizzo del danno. *
 Art. 42
 Perenzione e riduzione
 1
@@ -625,7 +628,12 @@ Diritti dei creditori ipotecari
 In caso di sinistro, l'Assicurazione fabbricati risponde nei confronti dei creditori
 ipotecari fino all'ammontare del risarcimento, anche nel caso in cui il proprietario
 perda il diritto a un indennizzo conformemente all'articolo 42.
+
+12
+
+830.100
 2
+
 Il proprietario deve rimborsare all'Assicurazione fabbricati la prestazione che
 quest'ultima ha fornito ai creditori ipotecari conformemente al capoverso 1.
 Art. 44
@@ -636,9 +644,7 @@ dell'assicurato passano all'Assicurazione fabbricati, se essa ha versato un inde
 2
 Gli assicurati sono responsabili nei confronti dell'Assicurazione fabbricati per ogni
 azione che riduce questo diritto di regresso.
-12
 
-830.100
 8. Rimedi legali
 Art. 45
 
@@ -676,6 +682,15 @@ a partire dalla presentazione della richiesta di valutazione ufficiale all'Uffic
 per le valutazioni immobiliari;
 c)
 a partire dalla prossima stima di revisione da parte dell'Ufficio per le valutazioni immobiliari.
+
+13
+
+830.100
+Art. 47b *
+Disposizione transitoria della revisione parziale del 3 dicembre 2019
+1
+L'articolo 37 capoverso 1 e capoverso 1bis trovano applicazione ai sinistri per cui è
+in corso un procedimento e che non sono conclusi.
 Art. 48
 
 Modifica di atti normativi1)
@@ -684,27 +699,21 @@ Art. 49
 Abrogazione di atti normativi
 1
 Con l'entrata in vigore della presente legge è abrogata la legge concernente l'assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 2).
-
-1)
-2)
-
-Le modifiche del diritto previgente non vengono indicate.
-AGS 1970, 374
-
-13
-
-830.100
 Art. 50
 Referendum, entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce la data dell'entrata in vigore 1) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore 3) della presente legge.
 
 1)
+2)
+3)
 
 14
 
+Le modifiche del diritto previgente non vengono indicate.
+AGS 1970, 374
 Il termine di referendum è scaduto inutilizzato il 22 settembre 2010. Posta in vigore il 1°
 gennaio 2011 con DG del 26 ottobre 2010
 
@@ -749,6 +758,9 @@ Decisione
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
+03.12.2019
+03.12.2019
 
 Entrata in vigore
 01.01.2011
@@ -788,6 +800,9 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
 
 Elemento
 atto normativo
@@ -827,6 +842,9 @@ Art. 37 cpv. 1bis
 Art. 41 cpv. 4
 Art. 42 cpv. 3
 Art. 47a
+Art. 11 cpv. 3
+Art. 37 cpv. 1
+Art. 47b
 
 Cambiamento
 prima versione
@@ -866,6 +884,9 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+modifica
+introduzione
 
 Rimando AGS
 2017-032
@@ -904,6 +925,9 @@ Rimando AGS
 2017-032
 2017-032
 2017-032
+2020-022
+2020-022
+2020-022
 
 15
 
@@ -917,6 +941,7 @@ Art. 4 cpv. 1, a)
 Art. 6a
 Art. 8a
 Art. 11 cpv. 1, f)
+Art. 11 cpv. 3
 Art. 13 cpv. 1
 Art. 13 cpv. 3, a)
 Art. 14 cpv. 1
@@ -944,10 +969,12 @@ Art. 33 cpv. 1
 Art. 36 cpv. 1
 Art. 36 cpv. 2
 Art. 37 cpv. 1
+Art. 37 cpv. 1
 Art. 37 cpv. 1bis
 Art. 41 cpv. 4
 Art. 42 cpv. 3
 Art. 47a
+Art. 47b
 
 16
 
@@ -958,6 +985,7 @@ Decisione
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 07.12.2016
 07.12.2016
 07.12.2016
@@ -985,10 +1013,12 @@ Decisione
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 07.12.2016
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 
 Entrata in vigore
 01.01.2011
@@ -997,6 +1027,7 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1024,10 +1055,12 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 
 Cambiamento
 prima versione
@@ -1036,6 +1069,7 @@ modifica
 introduzione
 introduzione
 modifica
+introduzione
 modifica
 abrogazione
 abrogazione
@@ -1063,6 +1097,8 @@ modifica
 modifica
 introduzione
 modifica
+modifica
+introduzione
 introduzione
 introduzione
 introduzione
@@ -1074,6 +1110,7 @@ Rimando AGS
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
@@ -1101,7 +1138,9 @@ Rimando AGS
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
 2017-032
+2020-022
