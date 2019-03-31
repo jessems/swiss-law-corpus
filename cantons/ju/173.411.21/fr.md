@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/51221/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/51223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -1048,6 +1048,12 @@ Directeur-trice d’école IIIb
 
 22
 
+6.05.0510)
+
+Vice-directeur-trice d'école
+
+20
+
 6.06.01
 
 Formateur-trice
@@ -1164,10 +1170,11 @@ humaines à l'adresse suivante : www.jura.ch/srh.
 5) Les descriptions de tâches particulières ne sont pas publiées dans le Recueil systématique
 du droit jurassien, mais peuvent être consultées sur le site internet du Service des
 ressources humaines à l'adresse suivante : www.jura.ch/srh.
-6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1er août 2017
+6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-9) Introduite par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1er août 2018
+9) Introduite par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
+10) Introduite par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
 2)
 
 12
