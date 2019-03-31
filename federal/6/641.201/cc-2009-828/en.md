@@ -4,8 +4,8 @@ sr: "641.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20190101-en-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20190401/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20190401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Value Added Tax
 (Value Added Tax Ordinance, VAT Ordinance)
-of 27 November 2009 (Status as of 1 January 2019)
+of 27 November 2009 (Status as of 1 April 2019)
 
 The Swiss Federal Council,
 based on the Value Added Tax Act of 12 June 20091 (VAT Act),
@@ -1419,17 +1419,12 @@ authorised ready-to-use medicinal products and premixed veterinary medicinal pro
 Products Act of 15 December 200040 (TPA) and the related finished Galenic
 products;
 
-b.
-
-ready-to-use medicinal products that do not require authorisation under Article 9 paragraph 2 TPA, with the exception of human and animal whole
-blood;
-
-c.
-
-ready-to-use medicinal products that have been authorised for a limited period under Article 9 paragraph 4 TPA;
-
-d.41 non-authorised ready-to-use medicinal products under Articles 48 and 49
-paragraphs 1–4 of the Medicinal Products Licensing Ordinance of 14 November 201842 and Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 200443.
+b.41 ready-to-use medicinal products that do not require authorisation under Article 9 paragraphs 2 and 2ter TPA, with the exception of human and animal
+whole blood;
+c. 42 ready-to-use medicinal products that have been temporarily authorised under
+Article 9a TPA or temporarily licensed under Article 9b TPA;
+d.43 non-authorised ready-to-use medicinal products under Articles 48 and 49
+paragraphs 1–4 of the Medicinal Products Licensing Ordinance of 14 November 201844 and Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 200445.
 Art. 50
 
 Newspapers and magazines without advertising character
@@ -1443,6 +1438,8 @@ fulfils the following conditions:
 41
 42
 43
+44
+45
 
 20
 
@@ -1473,6 +1470,8 @@ they are not made up predominantly of space for entering text or other material.
 
 Amended by No I of the O of 18 June 2010, in force since 1 Jan. 2010 (AS 2010 2833).
 SR 812.21
+Amended by No I of the O of 8 March 2019, in force since 1 April 2019 (AS 2019 911).
+Amended by No I of the O of 8 March 2019, in force since 1 April 2019 (AS 2019 911).
 Amended by Annex 8 No II 1 of the Medicinal Products Licensing Ordinance of
 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5029).
 SR 812.212.1
@@ -1480,7 +1479,7 @@ SR 812.212.27
 
 Value Added Tax Ordinance
 
-Art. 50a44
+Art. 50a46
 
 641.201
 
@@ -1536,15 +1535,15 @@ they are not designed to be written in or to store pictures for collection, with
 the exception of school and instruction books and certain children’s books,
 such as exercise books with illustrations and supplementary text and drawing and painting books with designs and instructions.
 
-Art. 51a45
+Art. 51a47
 
 Electronic books without advertising character
 (Art. 25 para. 2 let. abis VAT Act)
 
 1 Electronic books without advertising character are electronic products that:
 
-44
-45
+46
+47
 
 a.
 
@@ -1571,7 +1570,7 @@ Taxes
 2 Electronic books without advertising character also include audiobooks whose
 content largely corresponds to that of the original work.
 
-Art. 5246
+Art. 5248
 
 Advertising character
 (Art. 25 para. 2 let. a no 9 VAT Act)
@@ -1599,7 +1598,7 @@ Art. 53
 Preparation on the premises and food service
 (Art. 25 para. 3 VAT Act)
 
-1 Preparation is the cooking, heating, mixing, preparation and blending of food47.
+1 Preparation is the cooking, heating, mixing, preparation and blending of food49.
 The mere maintaining of the temperature of food ready for consumption is not
 considered preparation.
 2 Food service is in particular the arrangement of food on plates, the setting up of
@@ -1632,8 +1631,8 @@ the premises.
 2 The following do not constitute consumption installations:
 
 a.
-46
-47
+48
+49
 
 22
 
@@ -1727,7 +1726,7 @@ supply that the supplier has demanded payment of the VAT from it.
 
 demanded. If, however, it knows that the person that has transferred the tax is not
 registered as a taxable person, an input tax deduction is not permitted.
-Art. 6048
+Art. 6050
 Art. 61
 
 Input tax deduction for gold coins and fine gold
@@ -1736,7 +1735,7 @@ Input tax deduction for gold coins and fine gold
 The tax on supplies of goods and on supplies of services which are used for turnovers under Article 44 and imports under Article 113 let. g may be deducted as input
 tax.
 
-Section 249
+Section 251
 
 Deduction of Notional Input Tax
 
@@ -1745,7 +1744,7 @@ Art. 62
 Precious metals and gemstones
 (Art. 28a para. 1 let. a VAT Act)
 
-Precious metals with tariff numbers 7106–711250 and gemstones with tariff numbers
+Precious metals with tariff numbers 7106–711252 and gemstones with tariff numbers
 7102–7105 are not individualisable moveable goods.
 Art. 63
 
@@ -1754,7 +1753,7 @@ Right to deduct notional input tax
 
 1 Where exclusively individualisable moveable goods are purchased for a total price,
 
-notional input tax may be deducted.51
+notional input tax may be deducted.53
 2 The deduction of notional input tax is not permitted if the total price covers any
 
 collectors’ items (Art. 48a) or non-individualisable moveable goods and the share of
@@ -1762,10 +1761,10 @@ the purchase price attributable to goods referred to in Article 28a VAT Act cann
 be estimated.
 3 The deduction of notional input tax is not permitted where:
 
-48
-49
 50
 51
+52
+53
 
 24
 
@@ -2024,7 +2023,7 @@ Calculation and Constitution of the Tax Claim
 Annual Accounts
 (Art. 34 para. 3 VAT Act)
 
-Art. 7652
+Art. 7654
 
 Section 2
 
@@ -2040,7 +2039,7 @@ Principles
 in assessing whether the conditions under Article 37 VAT Act are fulfilled.
 2 The net tax rate method may not be chosen by taxable persons who:
 
-52
+54
 
 28
 
@@ -2068,15 +2067,15 @@ Value Added Tax Ordinance
 
 641.201
 
-e.53 generate more than 50 per cent of their turnovers from taxable supplies to
+e.55 generate more than 50 per cent of their turnovers from taxable supplies to
 another taxable person who reports using the effective method where the
 persons involved are under the same management;
-f.54 make supplies on Swiss territory based on Article 7 paragraph 3 VAT Act.
+f.56 make supplies on Swiss territory based on Article 7 paragraph 3 VAT Act.
 3 Taxable persons who report using the net tax rate method may not opt for the
 
 taxation of supplies under Article 21 paragraph 2 numbers 1–24, 27, 29 and 30 VAT
 Act. If the tax is nevertheless invoiced, the tax charged must be paid to the FTA with
-reservation of Article 27 paragraph 2 VAT Act.55
+reservation of Article 27 paragraph 2 VAT Act.57
 Art. 78
 
 Submission to the net tax rate method on commencement
@@ -2096,7 +2095,7 @@ Article 37 paragraph 1 VAT Act.
 report for at least three years using the effective reporting method before it may
 submit to the net tax rate method. An earlier change of the reporting method is
 possible at the time of any adjustment to the net tax rate that is not due to a change
-in the rates of taxation under Articles 25 and 55 VAT Act.56
+in the rates of taxation under Articles 25 and 55 VAT Act.58
 4 Paragraphs 1–3 also apply to retroactive entries analogously.
 5 The VAT chargeable on the stock of goods, the operating material and the fixed
 
@@ -2115,10 +2114,10 @@ the change is effective for the beginning of the subsequent tax period.
 2 The FTA shall approve the use of the net tax rate method if in the prior tax period
 neither of the thresholds in Article 37 paragraph 1 VAT Act was exceeded.
 
-53
-54
 55
 56
+57
+58
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Inserted by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
@@ -2136,7 +2135,7 @@ Taxes
 corrections or changes shall be made to the stock of goods, the operating material
 and the fixed assets. The foregoing does not apply to a correction under Article 93
 where immovable goods are used after the change to a negligible extent for an
-activity entitling the input tax deduction to be made.57
+activity entitling the input tax deduction to be made.59
 4 If simultaneously with submission to the net tax rate method the manner of report-
 
 ing under Article 39 VAT Act is also changed, the following corrections must be
@@ -2186,7 +2185,7 @@ the beginning of the following tax period. If the thresholds are exceeded in the
 
 of all or part of the assets under the notification procedure, the taxable person may
 decide whether it wishes to change to the effective reporting method retroactively to
-57
+59
 
 30
 
@@ -2204,7 +2203,7 @@ no corrections to the stock of goods, the operating material and the fixed asset
 foregoing does not apply to a subsequent input tax deduction under Article 32 VAT
 Act if the stock of goods, the operating material and the fixed assets are used to a
 greater extent after the change for an activity entitling the input tax deduction to be
-made.58
+made.60
 6 If at the same time as the change to the effective reporting method the manner of
 
 reporting under Article 39 VAT Act is also changed, the following corrections must
@@ -2234,20 +2233,20 @@ being removed from the VAT Register, the work in progress and, if reporting acco
 approved net tax rates.
 2 On the date of removal from the VAT Register, the tax must be reported on the fair
 
-value of immoveable goods at the standard rate applicable at that time, provided:59
+value of immoveable goods at the standard rate applicable at that time, provided:61
 a.
 
 the good was purchased, constructed or converted by the taxable person
 when it used the effective method and it has claimed the input tax deduction;
 
-b.60 the good was purchased by the taxable person under the notification procedure from a taxable person reporting using the effective method.
+b.62 the good was purchased by the taxable person under the notification procedure from a taxable person reporting using the effective method.
 3 In determining the fair value of immovable goods, for every year expired one
 
 twentieth is reduced on a straight line basis.
 
-58
-59
 60
+61
+62
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
@@ -2266,7 +2265,7 @@ Takeover of assets under the notification procedure
 1 If, from the date of the takeover, a taxable person reporting under the net tax rate
 
 method does not use all or part of the assets taken over using the notification procedure under Article 38 VAT Act or uses such assets only to a lesser extent than the
-seller of a business entitled to deduct input tax, the procedure is as follows:61
+seller of a business entitled to deduct input tax, the procedure is as follows:63
 a.
 
 if the seller reports under the net tax rate method, no corrections are made;
@@ -2315,11 +2314,11 @@ a.
 it carries on two or more business activities for which the net tax rates laid
 down by the FTA differ; and
 
-b.62 at least two of these business activities each has a share of more than 10 per
+b.64 at least two of these business activities each has a share of more than 10 per
 cent of the total turnover from taxable supplies.
 
-61
-62
+63
+64
 
 32
 
@@ -2396,9 +2395,9 @@ at the lower approved rate in the other cases.
 reported at the approved net rate tax applicable to the majority of the supply. However, if the supplies are all subject to the same tax rate under Article 25 VAT Act,
 the entire consideration must be reported at the higher approved net rate tax unless
 the taxable person can show which parts of the consideration apply to the individual
-supplies.63
+supplies.65
 
-63
+65
 
 Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 
@@ -2433,7 +2432,7 @@ industry.
 
 business activities usually ancillary to a branch of the industry for which under the
 FTA’s ordinance the same net tax rate would apply exceed 50 per cent of the turnover of the taxable main business and the taxable business usually ancillary to an
-industry.64
+industry.66
 4 The 50 per cent threshold is calculated:
 
 a.
@@ -2467,7 +2466,7 @@ with VAT being charged;
 b.
 
 supplies to beneficiaries under Article 2 of the Host State Act of 22 June
-200765 (HSA), provided the place of supply lies on Swiss territory and for
+200767 (HSA), provided the place of supply lies on Swiss territory and for
 supplies of goods that the goods are self-manufactured or purchased with
 VAT being charged.
 
@@ -2477,8 +2476,8 @@ isable moveable goods without openly transferred tax may use the procedure made
 available by the FTA to compensate the notional input tax. The procedure does not
 apply to used automobiles with an overall weight not exceeding 3,500 kg or to
 goods:
-64
-65
+66
+67
 
 34
 
@@ -2506,9 +2505,9 @@ that the taxable person acquired exempt from the tax on Swiss territory; or
 d.
 
 that the taxable person accepted as part of a claim settlement, provided the
-payments made exceed the actual value of the good at the time of acceptance.66
+payments made exceed the actual value of the good at the time of acceptance.68
 
-2bis The procedure under paragraph 2 applies in an analogous manner when collectors’ items (Art. 48a) are sold.67
+2bis The procedure under paragraph 2 applies in an analogous manner when collectors’ items (Art. 48a) are sold.69
 3 For businesses and events under Article 55 paragraph 3, the FTA provides for a flat
 
 rate arrangement for the approximate division of the turnovers between the two net
@@ -2537,21 +2536,21 @@ Corrections of immovable goods
 
 person or is used newly for a business activity exempted from the tax without credit
 under Article 21 paragraph 2 VAT Act, the tax must be charged on the fair value at
-the standard rate at that time provided:68
+the standard rate at that time provided:70
 a.
 
 the good was purchased, constructed or converted by the taxable person
 when the person used the effective reporting method and claimed the input
 tax deduction;
 
-b.69 the good was purchased by the taxable person under the notification procedure from a taxable person applying the effective reporting method.
+b.71 the good was purchased by the taxable person under the notification procedure from a taxable person applying the effective reporting method.
 2 To determine the fair value of the immovable goods, for every completed year the
 
 value is reduced by one twentieth on a straight line basis.
-66
-67
 68
 69
+70
+71
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
@@ -2566,16 +2565,16 @@ Art. 94
 Taxes
 
 Supplies to closely related persons and employees
-(Art. 37 para. 1–4 VAT Act)70
+(Art. 37 para. 1–4 VAT Act)72
 
 1 Supplies to closely related persons are, subject to Article 93, reported as follows
 when reporting using net tax rates:
 
-a. and b.71
+a. and b.73
 
 …
 
-c.72
+c.74
 
 goods and services are reported using the approved net tax rate at a value
 equal to the consideration paid, but at least at the amount that would be
@@ -2595,12 +2594,12 @@ b.
 
 if reporting is done using two net tax rates and the supply cannot be allocated to a business activity, the higher rate is used.
 
-3 For closely related persons who are also employees, paragraph 2 applies.73
+3 For closely related persons who are also employees, paragraph 2 applies.75
 4 Supplies that must be included in the salary certificate for direct tax purposes
 
 always constitute supplies for consideration. The tax must be calculated on the
-amount that is also applicable for direct tax purposes.74
-Art. 9575
+amount that is also applicable for direct tax purposes.76
+Art. 9577
 
 Sales of equipment and fixed assets
 (Art. 37 para. 1–4 VAT Act)
@@ -2620,12 +2619,12 @@ rate, the person must, in addition to the VAT calculated at the net tax rate, al
 the difference between the tax calculated using the tax rate disclosed and the tax
 calculated using the tax rate under Article 25 VAT Act. The consideration is regarded as including VAT.
 
-70
-71
 72
 73
 74
 75
+76
+77
 
 36
 
@@ -2657,16 +2656,16 @@ nursing homes, seniors residences, charitable businesses, such as disabled works
 subsidised by public authorities, cantonal building insurers, water cooperatives,
 public transport businesses, private law forest corporations subsidised by public
 authorities, organisers of non-recurring cultural and sports events, associations under
-Articles 60–79 of the Civil Code76 (CC) and foundations under Articles 80–89bis CC.
+Articles 60–79 of the Civil Code78 (CC) and foundations under Articles 80–89bis CC.
 2 There are no monetary thresholds for the use of the flat tax rate method.
 3 Taxable persons who report using the flat tax rate method may not opt for the
 taxation of supplies under Article 21 paragraph 2 numbers 1–25, 27 and 29 VAT
 Act. If the tax is nevertheless invoiced, the tax charge must be paid to the FTA with
-reservation of Article 27 paragraph 2 VAT Act.77
+reservation of Article 27 paragraph 2 VAT Act.79
 
 4 Autonomous agencies under Article 12 paragraph 1 VAT Act that merge to form a
 
-single taxable entity (Art. 12 para. 2 VAT Act) may apply the flat rate tax method.78
+single taxable entity (Art. 12 para. 2 VAT Act) may apply the flat rate tax method.80
 Art. 98
 
 Submission to the flat tax rate method and change of the reporting
@@ -2681,17 +2680,17 @@ to report using the flat tax rate method must notify the FTA in writing.
 ble person elects for the effective reporting method, the person may change to the
 flat tax rate method at the earliest after ten years. An earlier change of the reporting
 method is possible at the time of any adjustment to the flat tax rate that is not due to
-a change in the rates of taxation under Articles 25 and 55 VAT Act.79
+a change in the rates of taxation under Articles 25 and 55 VAT Act.81
 3 Changes to the reporting method are possible at the beginning of a tax period. They
 
 must be notified to the FTA in writing at the latest 60 days after the beginning of the
 tax period from which the change is to be made. If the notification is late, the change
 is effective at the beginning of the subsequent tax period.
 
-76
-77
 78
 79
+80
+81
 
 SR 210
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
@@ -2719,7 +2718,7 @@ method.
 3 The taxable person must report each of its business activities with the appropriate
 
 flat tax rate. The number of applicable flat tax rates is not limited.
-Art. 99a80
+Art. 99a82
 
 Reporting the acquisition tax
 (Art. 37 para. 5 VAT Act)
@@ -2760,7 +2759,7 @@ Invoice
 
 If the notification procedure is used, this must be stated on the invoice.
 
-80
+82
 
 38
 
@@ -2836,13 +2835,13 @@ Art. 107
 
 Change in the form of reporting when reporting under the net tax
 rate method or the flat rate tax method
-(Art. 39 VAT Act)81
+(Art. 39 VAT Act)83
 
 1 On changing from reporting on the basis of the collected considerations to report-
 
 ing on the basis of the agreed considerations, the taxable person must report the
 
-81
+83
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 
@@ -2852,7 +2851,7 @@ Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 63
 
 Taxes
 
-claims existing at the time of change at the approved net tax rates or, where applicable, flat tax rates in the reporting period following the change.82
+claims existing at the time of change at the approved net tax rates or, where applicable, flat tax rates in the reporting period following the change.84
 2 On changing from reporting on the basis of the agreed considerations to reporting
 
 on the basis of the collected considerations, the taxable person must deduct the
@@ -2873,7 +2872,7 @@ Title 3
 
 Acquisition Tax
 
-Art. 109 und 11083
+Art. 109 und 11085
 Art. 111
 
 Data storage media without market value
@@ -2906,8 +2905,8 @@ without market value, provided the goods are acquired by the customer as a resul
 an independent legal transaction:
 a.
 
-82
-83
+84
+85
 
 40
 
@@ -2968,12 +2967,12 @@ Exemption from import tax
 
 Exempt from the import tax are:
 
-84
+86
 
 a.
 
 goods for heads of state and for diplomatic, consular and international organisations and their members which are duty free under Article 6 of the
-Customs Ordinance dated 1 November 200684 (CustO);
+Customs Ordinance dated 1 November 200686 (CustO);
 
 b.
 
@@ -3038,12 +3037,12 @@ reliefs
 
 1 The amount of the security for conditional tax claims or in cases, in which payment
 
-reliefs under Article 76 paragraph 1 CustA85 are granted:
+reliefs under Article 76 paragraph 1 CustA87 are granted:
 a.
 
 100 per cent on storage of bulk goods;
 
-abis.86 a maximum of 10 per cent for the authorised economic operator (AEO)
+abis.88 a maximum of 10 per cent for the authorised economic operator (AEO)
 under Article 42a CustA;
 b.
 
@@ -3061,8 +3060,8 @@ Subsequent adjustment of the considerations
 
 following information:
 
-85
-86
+87
+88
 
 42
 
@@ -3137,7 +3136,7 @@ c.
 
 keeps a detailed import, inventory and export control for these goods;
 
-d.87
+d.89
 
 in its periodic tax returns with the FTA regularly reports input tax surpluses
 on imports and exports of goods under letter b of more than 10,000 francs
@@ -3159,7 +3158,7 @@ If any of the conditions for authorisation under Article 118 paragraph 1 letters
 are no longer fulfilled, the taxable person must inform the FTA in writing without
 delay.
 
-87
+89
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 
@@ -3185,7 +3184,7 @@ VAT Act.
 
 Title 5
 Chapter 1
-Section 188
+Section 190
 
 Procedural Law for Domestic and Acquisition Tax
 Rights and Obligations of the Taxable Person
@@ -3201,19 +3200,19 @@ exempt from tax under Article 10 paragraph 2 letter b VAT Act.
 Section1a
 
 Paperless Receipts
-(Art. 70 para. 4 VAT Act)89
+(Art. 70 para. 4 VAT Act)91
 
-Art. 12290
+Art. 12292
 For the transmission and retention of paperless receipts, Articles 957–958f of the
-Code of Obligations91 and the Accounts Ordinance of 24 April 200292 apply.
-Art. 123–12593
+Code of Obligations93 and the Accounts Ordinance of 24 April 200294 apply.
+Art. 123–12595
 
-88
-89
 90
 91
 92
 93
+94
+95
 
 44
 
@@ -3241,7 +3240,7 @@ Effective reporting method
 
 to the FTA record the following figures in a suitable manner:
 
-94
+96
 
 a.
 
@@ -3250,7 +3249,7 @@ the considerations for:
 1. taxed supplies, classified by tax rates,
 2. supplies that are taxed voluntarily under Article 22 VAT Act (Option),
 3. supplies that are exempt from the tax under Article 23 VAT Act,
-4. supplies to beneficiaries under Article 2 HSA94 that are exempt from
+4. supplies to beneficiaries under Article 2 HSA96 that are exempt from
 the VAT under Article 143 of this Ordinance,
 5. supplies for which the notification procedure under Article 38 VAT Act
 was used,
@@ -3319,7 +3318,7 @@ the total of all considerations subject to Swiss tax; this includes in particula
 the considerations for:
 1. taxed supplies, classified by net tax rates or flat tax rates,
 2. supplies that are exempt from the tax under Article 23 VAT Act,
-3. supplies to beneficiaries under Article 2 HSA95 that are exempt from
+3. supplies to beneficiaries under Article 2 HSA97 that are exempt from
 VAT under Article 143 of this Ordinance,
 4. supplies for which the notification procedure under Article 38 VAT Act
 was used,
@@ -3358,7 +3357,7 @@ from the tax without credit under Article 21 paragraph 2 VAT Act.
 
 reporting form or refrain from requiring them in the periodic reporting.
 
-95
+97
 
 46
 
@@ -3495,9 +3494,9 @@ Chapter 3
 Section 1
 
 Rights and Obligations of the Authorities
-Data Protection96
+Data Protection98
 
-Art. 13197
+Art. 13199
 
 Data protection advice
 (Art. 76 para. 1 VAT Act)
@@ -3515,15 +3514,15 @@ racy and complete transfer of the gathered data onto data carriers.
 Art. 132
 
 Processing of the data
-(Art. 76 para. 2 VAT Act)98
+(Art. 76 para. 2 VAT Act)100
 
 1 Data are processed for purposes of fulfilling the legally prescribed tasks exclusive-
 
 ly by employees of the FTA or by qualified staff under the control of the FTA.
 
-96
-97
 98
+99
+100
 
 48
 
@@ -3538,16 +3537,16 @@ Value Added Tax Ordinance
 2 The FTA may compile and store data that it itself collects or consolidates or re-
 
 ceives from persons involved in procedures, third parties or authorities electronically
-or in another form.99
-3 …100
+or in another form.101
+3 …102
 
-Art. 133101
+Art. 133103
 
 Responsibility for the information system
 (Art. 76a para. 1 and 76d let. a VAT Act)
 
 The FTA is responsible for the secure operation and the maintenance of the information system and for the legality of the data processing.
-Art. 134102
+Art. 134104
 
 Data categories
 (Art. 76a para. 1 and 3 as well as 76d let. b and c VAT Act)
@@ -3555,10 +3554,10 @@ Data categories
 The data that the FTA may process under Article 76a paragraph 3 VAT Act are as
 follows:
 
-99
-100
 101
 102
+103
+104
 
 a.
 
@@ -3614,7 +3613,7 @@ h.
 information about any suspicion of violations, about offences, seized goods
 and evidence and about criminal proceedings: justified suspicion of violations, seized goods and evidence, offences and the resulting sanctions and
 additional tax claims under Article 12 of the Federal Act of 22 March
-1974103 on Administrative Criminal Law;
+1974105 on Administrative Criminal Law;
 
 i.
 
@@ -3626,7 +3625,7 @@ j.
 
 information about administrative and mutual assistance proceedings: requesting authority, date and subject matter of the application, persons concerned, outcome of the procedure and the nature of the measures.
 
-Art. 135104
+Art. 135106
 
 Statistics
 (Art. 76 para. 2 VAT Act)
@@ -3640,11 +3639,19 @@ performance of its statutory tasks.
 
 with data for statistical purposes, provided they are anonymised and permit no
 inferences as to the persons in question. Article 10 paragraphs 4 and 5 of the Federal
-Statistics Act of 9 October 1992105 are reserved.
+Statistics Act of 9 October 1992107 are reserved.
 3 Non-anonymised data may be used for internal business audits and for internal
 
 business planning.
-Art. 136106
+Art. 135a108
+
+Disclosure of data to the Federal Statistical Office
+(Art. 76b and 76d let. d VAT Act)
+
+The FTA may make the VAT returns available online to the Federal Statistical
+Office (FSO) in order to carry out statistical surveys provided the taxable person has
+consented to the FSO obtaining the data from the FTA.
+Art. 136109
 
 Disclosure of data to the FCA
 (Art. 76b para. 2 VAT Act)
@@ -3653,7 +3660,26 @@ The FTA shall make the data under Article 134 accessible online to the persons i
 the FCA responsible for the imposition and collection of value added tax to the
 extent that these data are required for the correct and complete assessment of the
 import tax or for the conduct of criminal or administrative proceedings.
-Art. 137107
+
+105
+106
+107
+108
+109
+
+50
+
+SR 313.0
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+SR 431.01
+Inserted by No I of the O of 8 March 2019, in force since 1 April 2019 (AS 2019 911).
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+
+Value Added Tax Ordinance
+
+Art. 137110
+
+641.201
 
 Retention period, destruction and archiving of the data
 (Art. 76c para. 1 and 76d let. e and f VAT Act)
@@ -3662,29 +3688,10 @@ Retention period, destruction and archiving of the data
 
 Article 70 paragraphs 2 and 3 VAT Act and in Article 105 VAT Act. Excepted are
 data that are repeatedly required for the imposition of the VAT.
-
-103
-104
-105
-106
-107
-
-50
-
-SR 313.0
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-SR 431.01
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-
-Value Added Tax Ordinance
-
-641.201
-
 2 Prior to destroy the data shall be offered to the Federal Archives in accordance
 
-with the Archiving Act of 26 June 1998108 for archiving.
-Art. 138109
+with the Archiving Act of 26 June 1998111 for archiving.
+Art. 138112
 
 Evaluation of the FTA’s internet service
 (Art. 76d VAT Act)
@@ -3695,7 +3702,7 @@ who make use of this service (log files).
 2 The data may be processed only for this analysis and only as long as necessary.
 
 After the evaluation they must be destroyed or anonymised.
-Art. 139110
+Art. 139113
 
 Section 2
 
@@ -3717,20 +3724,15 @@ Appeal procedures
 (Art. 81 VAT Act)
 
 The FTA is entitled within the meaning of Article 89 paragraph 2 letter a of the
-Federal Supreme Court Act of 17 June 2005111 to appeal to the Federal Court.
-Art. 142
+Federal Supreme Court Act of 17 June 2005114 to appeal to the Federal Court.
 
-Enforcement costs
-(Art. 86 VAT Act)
-
-If the debt enforcement claim under Article 86 paragraph 9 VAT Act is withdrawn,
-the taxable person bears the enforcement costs incurred.
-
-108
-109
 110
 111
+112
+113
+114
 
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 SR 152.1
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6307).
@@ -3739,8 +3741,15 @@ SR 173.110
 51
 
 641.201
+Art. 142
 
 Taxes
+
+Enforcement costs
+(Art. 86 VAT Act)
+
+If the debt enforcement claim under Article 86 paragraph 9 VAT Act is withdrawn,
+the taxable person bears the enforcement costs incurred.
 
 Title 6
 Relief from VAT for Beneficiaries who are exempt from VAT
@@ -3755,7 +3764,7 @@ Entitlement to claim tax relief
 
 a.
 
-beneficiaries under Article 2 paragraph 1 HSA112 who are exempt from the
+beneficiaries under Article 2 paragraph 1 HSA115 who are exempt from the
 indirect taxes in accordance with public international law, an agreement
 concluded with the Federal Council for exemption from the indirect taxes or
 a decision of the Federal Department of Foreign Affairs (FDFA) under Article 26 paragraph 3 HSA;
@@ -3766,6 +3775,10 @@ beneficiaries under Article 2 paragraph 1 HSA domiciled abroad, to the extent th
 public international law agreements.
 
 3 Individual beneficiaries are:
+
+115
+
+52
 
 a.
 
@@ -3795,21 +3808,15 @@ e.
 
 persons carrying out an international mandate under Article 2 paragraph 2
 letter b HSA, who enjoy diplomatic status on Swiss territory and are exempt
-from the indirect taxes on the basis of a decision of the Federal Council and
-the persons in their entourage, provided such enjoy the same diplomatic status.
-
-4 Swiss citizens have no claim to tax relief.
-
-112
-
-52
-
 SR 192.12
 
 Value Added Tax Ordinance
 
 641.201
 
+from the indirect taxes on the basis of a decision of the Federal Council and
+the persons in their entourage, provided such enjoy the same diplomatic status.
+4 Swiss citizens have no claim to tax relief.
 5 Relief from VAT is effected by tax exemption at source under Articles 144 and
 
 145 and, in exceptional cases, by refund under Article 146.
@@ -3824,7 +3831,7 @@ a.
 
 supplies of goods and services on Swiss territory by taxable persons to institutional and individual beneficiaries;
 
-b.113 the acquisition of supplies from businesses with their place of business
+b.116 the acquisition of supplies from businesses with their place of business
 abroad by institutional and individual beneficiaries.
 2 The tax exemption applies only to supplies of goods and supplies of services:
 
@@ -3861,18 +3868,13 @@ to telecommunications and electronic services under Article 10 and for supplies 
 water in pipes, gas and electricity by utility companies.
 4 The conditions under paragraphs 1–3 for claiming tax exemption do not apply to
 acquisitions of motor fuel for which the institutional or the individual beneficiary
-may claim exemption from the mineral oil tax based on Articles 26–28 of the Mineral Oil Tax Ordinance of 20 November 1996114, on Articles 30 and 31 of the Ordinance of 23 August 1989115 on the Customs Privileges of Diplomatic Missions in
-Bern and Consular Posts on Swiss territory and of Articles 28 and 29 of the Ordinance of 13 November 1985116 on the Customs Privileges of International Organisa-
+may claim exemption from the mineral oil tax based on Articles 26–28 of the Mineral Oil Tax Ordinance of 20 November 1996117, on Articles 30 and 31 of the Ordi-
 
-113
-114
-115
 116
+117
 
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 SR 641.611
-SR 631.144.0
-SR 631.145.0
 
 53
 
@@ -3880,7 +3882,8 @@ SR 631.145.0
 
 Taxes
 
-tions, of States in their relations with such Organisations and of Special Missions of
+nance of 23 August 1989118 on the Customs Privileges of Diplomatic Missions in
+Bern and Consular Posts on Swiss territory and of Articles 28 and 29 of the Ordinance of 13 November 1985119 on the Customs Privileges of International Organisations, of States in their relations with such Organisations and of Special Missions of
 Foreign States. In this case the supplier must be able to prove that the FCA has not
 levied the mineral oil tax or has refunded it.
 Art. 146
@@ -3929,19 +3932,24 @@ Subsequent tax collection and offences
 subsequently not fulfilled, in cases of tax exemption under Article 144 paragraph 1
 letter a the institutional or the individual beneficiary is obliged to pay the taxable
 person an amount equivalent to the tax due. If this amount is not paid, it is due by
-the taxable person, to the extent this person is at fault. Institutional and individual
-beneficiaries are obliged to pay the tax subsequently on the acquisition of supplies of
-services from businesses with their place of business abroad.
+118
+119
 
 54
+
+SR 631.144.0
+SR 631.145.0
 
 Value Added Tax Ordinance
 
 641.201
 
-2 The provisions of the Vienna Conventions dated 18 April 1961117 on Diplomatic
+the taxable person, to the extent this person is at fault. Institutional and individual
+beneficiaries are obliged to pay the tax subsequently on the acquisition of supplies of
+services from businesses with their place of business abroad.
+2 The provisions of the Vienna Conventions dated 18 April 1961120 on Diplomatic
 
-Relations and dated 24 April 1963118 on Consular Relations and of the Headquarters
+Relations and dated 24 April 1963121 on Consular Relations and of the Headquarters
 Agreement are reserved.
 Art. 150
 
@@ -3968,7 +3976,7 @@ Persons entitled to claim
 1 The right to a refund of the taxes incurred under Article 28 paragraph 1 letter a and
 
 c VAT Act shall be granted to persons who import goods or have supplies made on
-the territory of the Swiss Confederation against a consideration provided they also:119
+the territory of the Swiss Confederation against a consideration provided they also:122
 a.
 
 have their domicile, place of business or permanent establishment abroad;
@@ -3989,15 +3997,12 @@ their place of business or of the permanent establishment.
 2 The entitlement to a tax refund remains intact if the person is exempt from tax
 
 liability under Article 10 paragraph 2 letter b VAT Act and does not waive this
-exemption.120
-3 Refund of the tax is conditional on the state of residence or of place of business or
-of the permanent establishment of the applicant business granting a corresponding
-reciprocal right.
+exemption.123
 
-117
-118
-119
 120
+121
+122
+123
 
 SR 0.191.01
 SR 0.191.02
@@ -4007,9 +4012,14 @@ Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 63
 55
 
 641.201
-Art. 152
 
 Taxes
+
+3 Refund of the tax is conditional on the state of residence or of place of business or
+of the permanent establishment of the applicant business granting a corresponding
+reciprocal right.
+
+Art. 152
 
 Reciprocal right
 (Art. 107 para. 1 let. b VAT Act)
@@ -4047,16 +4057,29 @@ Scope of the tax refund
 
 deduction under Articles 28–30 and 33 paragraph 2 VAT Act. A refund is made at a
 rate of tax that is no higher than the statutory maximum rate for the supply concerned. Value added tax paid on supplies that are not subject to or exempt from tax
-under the VAT Act is not refunded.121
+under the VAT Act is not refunded.124
 2 Travel agents and organisers of events with their place of business abroad are not
 
 entitled to refunds of the taxes which have been invoiced to them on the territory of
 the Swiss Confederation for the acquisition of supplies of goods and supplies of
-services that they charge on to customers.122
+services that they charge on to customers.125
 3 Repayable taxes are refunded only if their amount in a calendar year reaches at
 
 least 500 francs.
-Art. 154123
+
+124
+125
+
+56
+
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+
+Value Added Tax Ordinance
+
+Art. 154126
+
+641.201
 
 Refund period
 (Art. 107 para. 1 let. b VAT Act)
@@ -4069,21 +4092,7 @@ was issued for the supply made.
 
 application for a tax refund for this period must be submitted with the first VAT
 return.
-121
-122
-123
-
-56
-
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-Amended by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
-
-Value Added Tax Ordinance
-
 Art. 155
-
-641.201
 
 Procedure
 (Art. 107 para. 1 let. b VAT Act)
@@ -4110,16 +4119,32 @@ day until payment, provided the relevant state grants reciprocal rights.
 
 Title 8
 
-Value Added Tax Consultative Commission124
+Value Added Tax Consultative Commission127
 
-Art. 157125
+Art. 157128
 
 Status
 (Art. 109 VAT Act)
 
 The Value Added Tax Consultative Commission (Consultative Commission) is an
-extra-parliamentary commission under Article 57a of the Government and Administrative Organisation Act of 21 March 1997126.
-Art. 158127
+extra-parliamentary commission under Article 57a of the Government and Administrative Organisation Act of 21 March 1997129.
+
+126
+127
+128
+129
+
+Amended by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
+Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
+Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
+SR 172.010
+
+57
+
+641.201
+Art. 158130
+
+Taxes
 
 Composition of the Consultative Commission
 (Art. 109 VAT Act)
@@ -4135,30 +4160,12 @@ Method of work and secretariat
 chairperson.
 1bis The FTA attends the meetings of the Consultative Commissions in an advisory
 
-capacity.128
-124
-125
-126
-127
-128
-
-Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
-Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
-SR 172.010
-Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-
-57
-
-641.201
-
-Taxes
-
+capacity.131
 2 The FTA performs the administrative secretarial work and takes the minutes; the
 
 minutes shall include the recommendations of the Consultative Commissions and
-any majority and minority opinions.129
-Art. 160130
+any majority and minority opinions.132
+Art. 160133
 
 Comments and recommendations
 (Art. 109 VAT Act)
@@ -4171,9 +4178,9 @@ Power of decision
 (Art. 109 VAT Act)
 
 1 The Consultative Commission has no power of decision.
-2 The decision to establish practice lies with the FTA.131
+2 The decision to establish practice lies with the FTA.134
 
-Art. 162132
+Art. 162135
 
 Public information
 (Art. 109 VAT Act)
@@ -4181,41 +4188,44 @@ Public information
 1 The discussions and the documents laid before or drawn up by the Consultative
 
 Commission are confidential. This does not include drafts of established practice by
-the FTA; these are published electronically on the FTA website133 at the same time
+the FTA; these are published electronically on the FTA website136 at the same time
 that the invitation to the meeting of the Consultative Commission at which they are
 expected to be discussed is sent.
 2 With the consent of the FTA, the Consultative Commission may provide the public
 
 with information about its business.
 
-Title 9
-Chapter 1
-
-Final Provisions
-Repeal and Amendment of Current Law
-
-Art. 163
-The Ordinance of 29 March 2000134 to the Federal Act on Value Added Tax is
-repealed.
-
-129
 130
 131
 132
 133
 134
+135
+136
 
 58
 
+Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 www.estv.admin.ch > Mehrwertsteuer > Fachinformationen > Konsultativgremium.
-[AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 2353 4705 No II 45, 2007 1469
-Annex 4 No 24 6657 Annex No 9]
 
 Value Added Tax Ordinance
+
+Title 9
+Chapter 1
+
+641.201
+
+Final Provisions
+Repeal and Amendment of Current Law
+
+Art. 163
+The Ordinance of 29 March 2000137 to the Federal Act on Value Added Tax is
+repealed.
 
 Chapter 2
 
@@ -4224,9 +4234,6 @@ Transitional Provisions
 Art. 164
 
 Subsidiary liability on assignment
-
-641.201
-
 (Art. 15 para. 4 VAT Act)
 
 The assignee is liable only for the VAT on receivables which it acquires under a
@@ -4237,13 +4244,13 @@ Subsequent input tax deduction
 (Art. 32 VAT Act)
 
 The provisions concerning subsequent input tax deduction do not apply to:
-a.135 flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act),
+a.138 flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act),
 which after the new law comes into force no longer result in a reduction of
 the input tax deduction under Article 33 paragraph 2 VAT Act;
 b.
 
 own supplies taxed as own use for construction purposes under Article 9
-paragraph 2 of the VAT Act dated 2 September 1999136.
+paragraph 2 of the VAT Act dated 2 September 1999139.
 
 Art. 166
 
@@ -4261,8 +4268,23 @@ vices versa begin to run again.
 3 Where Article 114 paragraph 2 VAT Act provides for a notice period of 90 days,
 
 this notice period takes precedence over the 60-day notice period under Articles 79,
-81 and 98 of this Ordinance.137
-Art. 166a138
+81 and 98 of this Ordinance.140
+
+137
+
+[AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 2353 4705 No II 45, 2007 1469
+Annex 4 No 24 6657 Annex No 9]
+138 Amended by No I of the O of 18 June 2010, in force since 1 Jan. 2010
+(AS 2010 2833).
+139 [AS 2000 1300]
+140 Amended by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
+
+59
+
+641.201
+Art. 166a141
+
+Taxes
 
 Transitional provision to the Amendment of 18 October 2017
 (Art. 10 para. 1 let. a VAT Act)
@@ -4274,23 +4296,9 @@ they have reached the turnover threshold under Article 10 paragraph 2 letter a o
 VAT Act for supplies on Swiss territory and abroad that are not exempt from the tax
 without credit and it must be assumed that they will also provide taxable supplies on
 Swiss territory in the twelve months following this Ordinance coming into force. If
-135
-
-Amended by No I of the O of 18 June 2010, in force since 1 Jan. 2010
-(AS 2010 2833).
-136 [AS 2000 1300]
-137 Amended by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
-138 Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-
-59
-
-641.201
-
-Taxes
-
 the supplies were not made for the entire twelve months before this Ordinance
 comes into force, the turnover must be extrapolated to a full year.
-Art. 166b139
+Art. 166b142
 
 Transitional provision to the Amendment of 15 August 2018
 (Art. 7 para. 3 let. b VAT Act)
@@ -4311,8 +4319,10 @@ Art. 167
 2010.
 2 Article 76 comes into force at a later date.
 
-139
+141
+142
 
 60
 
+Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 Inserted by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
