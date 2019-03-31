@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "fr"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/5453/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/6304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la protection des sols
 
-du 20.08.2002 (version entrée en vigueur le 01.03.2007)
+du 20.08.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -38,7 +38,7 @@ Arrête:
 - c) le Service de l'environnement (SEn);
 - d) le Service de l'agriculture (SAgri);
 - e) l'Institut agricole de l'Etat de Fribourg, à Grangeneuve (IAG);
-- f) le Service des forêts et de la faune (SFF);
+- f) le Service des forêts et de la nature (SFN);
 - g) …
 - h) le Service des constructions et de l'aménagement (SeCa).
 
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>1</sup> La Direction des institutions, de l'agriculture et des forêts prend les décisions prévues à l'article 6 al. 2, à l'article 8 al. 3 et 4, à l'article 9 al. 2 et à l'article 10 OSol pour les sols forestiers; elle fait de même pour les sols agricoles lors d'atteintes physiques ou d'atteintes chimiques d'origine agricole.
 
-<sup>2</sup> Elle peut déléguer certaines décisions au SAgri ou au SFF pour les cas cités à l'alinéa 1.
+<sup>2</sup> Elle peut déléguer certaines décisions au SAgri ou au SFN pour les cas cités à l'alinéa 1.
 
 ###### Art. 5 Tâches du SEn
 
@@ -88,9 +88,9 @@ Arrête:
 
 <sup>3</sup> Il contrôle les bilans de fumure pour les surfaces nécessaires à l'épandage des engrais provenant de matières organiques recyclées, notamment dans le cadre des demandes de permis de construire pour les installations d'élevage d'animaux de rente.
 
-###### Art. 8 Tâches du SFF
+###### Art. 8 Tâches du SFN
 
-<sup>1</sup> Le SFF assume les tâches de prévention des atteintes portées aux sols à l'intérieur des surfaces forestières, notamment celles qui sont prévues à l'article 6 OSol.
+<sup>1</sup> Le SFN assume les tâches de prévention des atteintes portées aux sols à l'intérieur des surfaces forestières, notamment celles qui sont prévues à l'article 6 OSol.
 
 <sup>2</sup> De plus, il est l'organe d'exécution de l'article 4 al. 1 et 3, de l'article 5, de l'article 8 al. 1 et 2 et de l'article 9 al. 1 OSol pour les sols forestiers.
 
@@ -102,7 +102,7 @@ Arrête:
 
 ###### Art. 11 Coordination
 
-<sup>1</sup> Le groupe de coordination pour le sol est composé de représentants du SEn, de l'IAG, du SAgri, du SeCA et du SFF. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal et selon les résultats du réseau de surveillance.
+<sup>1</sup> Le groupe de coordination pour le sol est composé de représentants du SEn, de l'IAG, du SAgri, du SeCA et du SFN. Il établit le concept cantonal de protection des sols, selon les buts et principes fixés dans le plan directeur cantonal et selon les résultats du réseau de surveillance.
 
 <sup>2</sup> Le coordinateur Sol, rattaché au SEn, est chargé de la coordination générale en matière de protection qualitative et quantitative des sols, qui prend en compte les relations nécessaires avec les autres cantons et les instances fédérales.
 
@@ -123,12 +123,12 @@ Arrête:
 | 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 5 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 11 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 (f) |
 | 08.04.2003 | Art. 1 | modifié | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 4 | modifié | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 6 | modifié | 01.01.2003 | 2003_054 |
@@ -137,6 +137,11 @@ Arrête:
 | 27.03.2007 | Art. 6 | modifié | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 9 | abrogé | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 11 | modifié | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 1 al. 1, f) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 4 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 | titre modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 11 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -146,18 +151,23 @@ Arrête:
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 al. 1, f) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 4 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 6 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | abrogé | 27.03.2007 | 01.03.2007 | 2007_044 |
-| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 11 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 11 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

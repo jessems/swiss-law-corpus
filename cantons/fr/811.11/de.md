@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "de"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/5453/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/6304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Bodenschutz
 
-vom 20.08.2002 (Fassung in Kraft getreten am 01.03.2007)
+vom 20.08.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -38,7 +38,7 @@ beschliesst:
 - c) das Amt für Umwelt;
 - d) das Amt für Landwirtschaft (LwA);
 - e) das Landwirtschaftliche Institut des Kantons Freiburg;
-- f) das Amt für Wald, Wild und Fischerei;
+- f) das Amt für Wald und Natur;
 - g) …
 - h) das Bau- und Raumplanungsamt.
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft trifft die Entscheide gemäss Artikel 6 Abs. 2, Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche Böden bei physikalischen oder chemischen Belastungen, die auf die landwirtschaftliche Nutzung zurückzuführen sind.
 
-<sup>2</sup> Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem Amt für Landwirtschaft oder dem Amt für Wald, Wild und Fischerei delegieren.
+<sup>2</sup> Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem Amt für Landwirtschaft oder dem Amt für Wald und Natur delegieren.
 
 ###### Art. 5 Aufgaben des Amts für Umwelt
 
@@ -88,9 +88,9 @@ beschliesst:
 
 <sup>3</sup> Es kontrolliert die Düngerbilanzen für diejenigen Flächen, die für die Ausbringung des aus rezykliertem organischem Material bestehenden Düngers notwendig sind, namentlich im Rahmen der Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
 
-###### Art. 8 Aufgaben des Amts für Wald, Wild und Fischerei
+###### Art. 8 Aufgaben des Amts für Wald und Natur
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei übernimmt die Aufgaben zur Vermeidung von Bodenbelastungen im Wald, insbesondere die im Artikel 6 VBBo erwähnten Aufgaben.
+<sup>1</sup> Das Amt für Wald und Natur übernimmt die Aufgaben zur Vermeidung von Bodenbelastungen im Wald, insbesondere die im Artikel 6 VBBo erwähnten Aufgaben.
 
 <sup>2</sup> Es vollzieht ausserdem die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die Waldböden.
 
@@ -102,7 +102,7 @@ beschliesst:
 
 ###### Art. 11 Koordination
 
-<sup>1</sup> In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, das Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald, Wild und Fischerei vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des Bodenbeobachtungsnetzes.
+<sup>1</sup> In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, das Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald und Natur vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des Bodenbeobachtungsnetzes.
 
 <sup>2</sup> Der dem Amt für Umwelt angegliederte Koordinator für den Boden sorgt für die allgemeine Koordination des qualitativen und quantitativen Bodenschutzes, welche die notwendigen Beziehungen zu den anderen Kantonen und den Bundesbehörden umfasst.
 
@@ -123,12 +123,12 @@ beschliesst:
 | 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 (f) |
 | 08.04.2003 | Art. 1 | geändert | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 4 | geändert | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 6 | geändert | 01.01.2003 | 2003_054 |
@@ -137,6 +137,11 @@ beschliesst:
 | 27.03.2007 | Art. 6 | geändert | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 9 | aufgehoben | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 11 | geändert | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 1 Abs. 1, f) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 4 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 | Titel geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 11 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -146,18 +151,23 @@ beschliesst:
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 Abs. 1, f) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 4 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 6 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
-| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | Titel geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | aufgehoben | 27.03.2007 | 01.03.2007 | 2007_044 |
-| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 11 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 11 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
