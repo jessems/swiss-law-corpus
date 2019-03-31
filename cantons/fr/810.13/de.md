@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5438/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Chemikalienverordnung
 
 (KChemV)
 
-vom 21.11.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 21.11.2017 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 
 - a) das Amt für Umwelt;
 - b) das Amt für Lebensmittelsicherheit und Veterinärwesen;
-- c) das Amt für Wald, Wild und Fischerei;
+- c) das Amt für Wald und Natur;
 - d) das Landwirtschaftliche Institut des Kantons Freiburg;
 - e) das Amt für den Arbeitsmarkt oder das zuständige Vollzugsorgan nach dem Gesetz über die Unfallversicherung;
 - f) das Kantonsarztamt;
@@ -64,9 +64,9 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Lebensmittelsicherheit und Veterinärwesen stellt sicher, dass alle Bestimmungen über die Kontrolle des Inverkehrbringens von Chemikalien und über die Meldungen von Diebstahl, Verlust oder irrtümlichem Inverkehrbringen von Chemikalien angewendet werden.
 
-###### Art. 5 Amt für Wald, Wild und Fischerei
+###### Art. 5 Amt für Wald und Natur
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei stellt sicher, dass alle Bestimmungen in Zusammenhang mit der Verwendung von Chemikalien im Wald angewendet werden.
+<sup>1</sup> Das Amt für Wald und Natur stellt sicher, dass alle Bestimmungen in Zusammenhang mit der Verwendung von Chemikalien im Wald angewendet werden.
 
 ###### Art. 6 Landwirtschaftliches Institut des Kantons Freiburg
 
@@ -142,9 +142,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.11.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_093 |
+| 02.04.2019 | Art. 2 Abs. 1, c) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 | Titel geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.11.2017 | 01.01.2018 | 2017_093 |
+| Art. 2 Abs. 1, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 | Titel geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
