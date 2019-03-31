@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49396/rm"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/185595/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer1) * (LItCCS)
-dals 12-06-1994 (versiun dals 01-01-2018)
+dals 12-06-1994 (versiun dals 01-04-2019)
 
 acceptada dal pievel ils 12 da zercladur 19942)
 
@@ -165,7 +165,7 @@ artitgel 30 alinea 1, permissiun da midadas da nums3);
 artitgel 57 alinea 3, artitgel 78 ed artitgel 89 alinea 1, plant da dissoluziun
 d'ina persuna giuridica;
 3. * artitgel 106 alinea 1, plant sin nunvalaivladad da la lètg4);
-4. * artitgel 9 alinea 2 LPart5), plant sin nunvalaivladad dal partenadi registrà 6);
+4. * artitgel 9 alinea 2 LPart5), plant sin nunvalaivladad dal partenadi registrà6);
 5.
 artitgel 882, surveglianza, sch'i vegn tratg la sort tar brevs da rendita;
 6.
@@ -205,7 +205,7 @@ Entrà en vigur il 1. da schaner 2009.
 artitgel 43 alinea 2 e 3 LDIP1), permissiun da maridar per persunas estras2).
 2
 La regenza è autorisada d'attribuir la liquidaziun da fatschentas dal gener menziunà
-a singuls departaments u a singuls uffizis. 3) *
+a singuls departaments u a singuls uffizis.3) *
 3
 Cunter decisiuns da la regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir appellà
 tar la dretgira chantunala tenor il cudesch da procedura civila 4). Il medem vala per
@@ -895,8 +895,8 @@ Art. 53
 3. relaschada
 1
 L'instituziun decida davart la relaschada en cas d'in plazzament tras il medi fin a 6
-emnas sco er en cas singuls, sche l'autoritad per la protecziun d'uffants e da
-creschids l'ha surdada la cumpetenza da relaschar la persuna pertutgada.
+emnas sco er en cas singuls, sche l'autoritad per la protecziun d'uffants e da creschids
+l'ha surdada la cumpetenza da relaschar la persuna pertutgada.
 2
 Sche l'autoritad per la protecziun d'uffants e da creschids è cumpetenta per la
 relaschada, sto l'instituziun far ina dumonda motivada, uschespert che las premissas
@@ -1605,9 +1605,9 @@ quest scumond da parcellaziun.
 Bains immobigliars ch'èn vegnids assegnads en la procedura d'arrundaziun dal
 terren na dastgan betg pli vegnir parcellads.
 4
-Il departament da l'intern e da l'economia publica 1) po permetter excepziuns, sch'igl
+Il Departament da l'intern e da l'economia publica 1) po permetter excepziuns, sch'i
 èn avant maun motivs impurtants. Per permetter la partiziun da guaud è cumpetent il
-departament da construcziun, traffic e selvicultura.
+Departament d'infrastructura, energia e mobilitad.
 5
 Contracts da cumpra, da barat e da partiziun sco er dumondas da parcellaziun che
 cuntrafan al scumond da parcellaziun èn – sch'i n'è betg avant maun ina permissiun
@@ -1632,7 +1632,7 @@ Art. 92 *
 
 1)
 
-ussa: departament d'economia publica e fatgs socials
+ussa: Departament d'economia publica e fatgs socials
 
 27
 
@@ -1698,7 +1698,6 @@ IX. Mirs-spartafieu
 1
 Sche construcziuns autas vegnan construidas en moda serrada, ston vegnir
 installads mirs-spartafieu.
-
 28
 
 210.100
@@ -1908,7 +1907,7 @@ IV. Archivs publics *
 2
 …*
 3
-Tras in'ordinaziun 2) po la regenza reglar l'administraziun d'archivs publics. Ella è
+Tras in'ordinaziun2) po la regenza reglar l'administraziun d'archivs publics. Ella è
 autorisada da prender mesiras per render accessibels ils archivs da vischnancas, da
 corporaziuns e d'instituziuns da dretg public a la perscrutaziun.
 4
@@ -2103,7 +2102,7 @@ Art. 127
 III. Dretg dad ir per sternim da guaud
 1
 Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il rom da las
-prescripziuns da la polizia forestala 3).
+prescripziuns da la polizia forestala3).
 2
 Per cumprar liber quest dretg è applitgabel l'artitgel 126 da questa lescha confurm
 al senn.
@@ -2178,7 +2177,9 @@ sin ils bains immobigliars;
 2. * per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor
 l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel 84 alinea 3 e
 tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il
-chantun Grischun2).
+chantun Grischun2);
+3. * per las taxas da plivalur fixadas da las vischnancas sin basa da l'artitgel 19m
+da la lescha davart la planisaziun dal territori per il chantun Grischun.
 2
 In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn exista:
 1. * per las premias da l'institut d'assicuranza d'edifizis che vegnan debitadas dal
@@ -2190,7 +2191,7 @@ construcziun e.u.v.) che crodan sin immobiglias e sin edifizis, exceptà las
 taxas periodicas da diever;
 3.
 per las contribuziuns che vegnan debitadas dal proprietari dal bain
-immobigliar tenor l'artitgel 33 da la lescha da meglieraziun 3).
+immobigliar tenor l'artitgel 33 da la lescha da meglieraziun3).
 
 1)
 2)
@@ -2715,7 +2716,7 @@ ordinaziuns ch'èn vegnidas relaschadas en quest connex.
 Art. 163 *
 III. Midada da relaschs
 1
-La midada da leschas vegn reglada en l'agiunta 3).
+La midada da leschas vegn reglada en l'agiunta3).
 2
 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da
 l'artitgel 32 alinea 1 da la constituziun chantunala 4) e cuntrafan a la revisiun parziala
@@ -3360,6 +3361,8 @@ Conclus
 20-10-2015
 20-10-2015
 02-09-2016
+25-10-2018
+25-10-2018
 
 50
 
@@ -3403,6 +3406,8 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2018
+01-04-2019
+01-04-2019
 
 Element
 Art. 147d
@@ -3444,6 +3449,8 @@ Art. 152 al. 1
 Art. 153 al. 1
 Art. 153a al. 1
 Art. 63b
+Art. 131 al. 1, 2.
+Art. 131 al. 1, 3.
 
 Modificaziun
 integraziun
@@ -3485,6 +3492,8 @@ midada
 midada
 midada
 integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -3522,6 +3531,8 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2017-023
+2019-001
+2019-001
 
 210.100
 
@@ -3882,8 +3893,8 @@ Art. 117
 Art. 128 al. 5
 Art. 130 al. 2
 Art. 131 al. 1, 2.
-Art. 131 al. 2, 1.
-Art. 131 al. 2, 2.
+Art. 131 al. 1, 2.
+Art. 131 al. 1, 3.
 
 52
 
@@ -3952,8 +3963,8 @@ Conclus
 31-08-2006
 10-03-1996
 06-12-2004
-26-11-2000
-06-12-2004
+25-10-2018
+25-10-2018
 
 Entrada en vigur
 01-07-2007
@@ -4020,8 +4031,8 @@ Entrada en vigur
 01-01-2007
 01-01-1997
 01-11-2005
-01-01-2001
-01-11-2005
+01-04-2019
+01-04-2019
 
 Modificaziun
 midada dal titel
@@ -4089,7 +4100,7 @@ midada
 midada
 midada
 midada
-midada
+integraziun
 
 Publicaziun en la CUL
 2010, 2483
@@ -4134,10 +4145,13 @@ Publicaziun en la CUL
 2016-001
 2010, 2483
 2006, 3311
--
+2019-001
+2019-001
 
 210.100
 Element
+Art. 131 al. 2, 1.
+Art. 131 al. 2, 2.
 Art. 132 al. 1
 Art. 135
 Art. 137
@@ -4179,6 +4193,8 @@ Art. 160a
 Art. 163
 
 Conclus
+26-11-2000
+06-12-2004
 15-06-2010
 26-11-2000
 11-06-2014
@@ -4220,6 +4236,8 @@ Conclus
 07-12-2011
 
 Entrada en vigur
+01-01-2001
+01-11-2005
 01-01-2011
 01-01-2001
 01-01-2015
@@ -4261,6 +4279,8 @@ Entrada en vigur
 01-01-2013
 
 Modificaziun
+midada
+midada
 midada
 aboliziun
 revisiun totala
