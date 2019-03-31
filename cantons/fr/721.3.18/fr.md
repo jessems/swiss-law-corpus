@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.18"
 title: "Verordnung über das Waldreservat Galm Süd, auf dem Gebiet der Gemeinden Gurmels, Jeuss und des Staatswalds Galm"
 lang: "fr"
-version: "2003-12-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.18/versions/5359/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.18/versions/5969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6405"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière Galm Sud, sur le territoire des communes de Gurmels et de Jeuss et sur celui du Staatswald Galm
 
-du 16.12.2003 (version entrée en vigueur le 16.12.2003)
+du 16.12.2003 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> Est déclaré réserve forestière Galm Sud le territoire situé sur les communes de Gurmels et de Jeuss et sur le Staatswald Galm compris dans le périmètre figurant sur le plan au 1:7500 établi le 22 octobre 2003 par le Bureau Nouvelle Forêt, à Fribourg.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 3 décembre 2003 passée entre les propriétaires de la forêt en question et la Direction des institutions, de l'agriculture et des forêts est approuvée.
 
@@ -55,7 +55,7 @@ Arrête:
 
 - a) les coupes de sécurité le long des chemins et sentiers;
 - b) les interventions sylvicoles visant à éliminer les arbres versés ou risquant de tomber sur les terrains agricoles;
-- c) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
+- c) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
 - d) l'entretien des places de pique-nique et de feu en lisière ouest (commune de Jeuss) et en lisière sud (commune de Gurmels);
 - e) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière;
 - f) au courant de la première année suivant l'entrée en vigueur de la présente ordonnance, les interventions sylvicoles dans les perchis comprenant une part d'épicéas dépassant 80 %;
@@ -75,11 +75,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.12.2003 | Acte | acte de base | 16.12.2003 | 2003_189 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, c) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.12.2003 | 16.12.2003 | 2003_189 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.98 jusqu'au 14.09.2010.
