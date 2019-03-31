@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190301-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. März 2019)
+vom 29. September 1995 (Stand am 1. April 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -2507,8 +2507,8 @@ erworben werden, kann in der Liste eine Vergütung an die Kosten für die notwen
 
 169
 
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Mittel- und Gegenständeliste (MiGeL)
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Mittel- und Gegenständeliste (MiGeL)
 170 Die Liste kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern bezogen werden.
 171 Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6487).
@@ -2565,8 +2565,8 @@ gen werden im Internet des Bundesamtes für Gesundheit publiziert175. Eine Gesam
 SR 832.10
 Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2546).
-175 www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Analysenliste (AL)
+175 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Analysenliste (AL)
 176 Die Liste kann beim BBL, Verkauf Bundespublikationen, 3003 Bern bezogen werden.
 177 Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6487).
@@ -4056,8 +4056,7 @@ Herzkatheterismus; Angiokardiographie einschliesslich Kontrastmittel; Unterkühl
 Verwendung einer Herz-Lungen-Maschine;
 Verwendung eines Cardioverters als Pacemaker,
 Defibrillator oder
-Monitor; Blutkonserven und Frischblut; Einsetzen einer künstlichen Herzklappe einschliesslich
-Prothese; Implantation eines Pacemakers
+Monitor; Blutkonserven und Frischblut; Einsetzen einer künstlichen Herzklappe einschliesslich Prothese; Implantation eines Pacemakers
 einschliesslich Gerät.
 1.1.2002
 Alle Patienten und Patientinnen, die für eine
@@ -4179,10 +4178,12 @@ Tonsillen, arthroskopischen Eingriffen am
 Knie, diagnostischen
 und therapeutischen
 Eingriffen am Uterus
-gemäss Referenzdokument des BAG «Liste
-ambulant durchzuführender elektiver Eingriffe» Version 1.0
-vom 23. November
-2017281
+gemäss Referenzdokument des BAG
+«Liste ambulant
+durchzuführender
+elektiver Eingriffe»
+Version 1.0 vom
+23. November 2017281
 
 281
 
@@ -4222,8 +4223,9 @@ allfälliger Komplikationen sowie die Leistungen
 nach Artikel 14 Absätze 1 und 2 des Transplantationsgesetzes vom 8. Oktober 2004282 und
 nach Artikel 12 der Transplantationsverordnung
 vom 16. März 2007283.
-Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin beim
-allfälligen Tod des Spenders oder der Spenderin.
+Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin
+beim allfälligen Tod des Spenders oder der
+Spenderin.
 Isolierte
 Ja
 Bei schweren, unheilbaren Herzkrankheiten wie
@@ -4253,8 +4255,9 @@ de Genève.
 Eingeschlossen ist die Operation beim Spender
 oder der Spenderin samt der Behandlung allfälliger Komplikationen sowie die Leistungen
 nach Artikel 14 Absätze 1 und 2 des Transplantationsgesetzes und nach Artikel 12 der Transplantationsverordnung.
-Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin beim
-allfälligen Tod des Spenders oder der Spenderin.
+Ausgeschlossen ist eine Haftung des Versicherers des Empfängers oder der Empfängerin
+beim allfälligen Tod des Spenders oder der
+Spenderin.
 In folgenden Zentren: Universitätsspital Zürich,
 Kombinierte (simul- Ja
 Hôpital cantonal universitaire de Genève.
@@ -4301,16 +4304,17 @@ SR 810.211
 
 832.112.31
 
-Massnahmen
-
 Kranken- und Unfallversicherung
+
+Massnahmen
 
 Leistungspflicht
 
 Voraussetzungen
 
-Isolierte Pankreastrans- Ja
-plantation
+Isolierte Pankreastransplantation
+
+Ja
 
 In folgenden Zentren: Universitätsspital Zürich,
 Hôpitaux Universitaires de Genève.
@@ -4390,8 +4394,7 @@ der gesamten Körperoberfläche
 Durch Fachärzte und Fachärztinnen für Plasti1.8.2016/
 1.7.2018
 sche, Rekonstruktive und Ästhetische Chirurgie.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 In Evaluation
 1.7.2018 bis
 30.06.2023
@@ -4493,8 +4496,7 @@ Zur Behandlung von posttraumatischen Knorpelläsionen am Kniegelenk. Massgebend 
 31.12.2019
 die Indikationen und Kontraindikationen der
 MTK vom 26. Oktober 2011 gemäss Faktenblatt 2016.131.725.01-1.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 1.7.2002/
 1.1.2003/
 1.1.2004/
@@ -5018,21 +5020,20 @@ gültig ab
 1.1.2013/
 1.1.2018 bis
 31.12.2022
-In prospektiven kontrollierten klinischen Multi1.1.2002/
+In prospektiven kontrollierten klinischen
+1.1.2002/
 1.1.2008/
-zenterstudien:
+Multizenterstudien:
 – bei Autoimmunerkrankungen ausser syste1.1.2013/
-mischer Sklerose, Multipler Sklerose, Mor1.1.2018
-bis
+mischer Sklerose, Multipler Sklerose, Mor- 1.1.2018 bis
 bus Crohn, Diabetes Mellitus
-Kostenübernahme nur auf vorgängige besondere 31.12.2022
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+31.12.2022
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Nach erfolgloser konventioneller Therapie
 oder bei Progression der Erkrankung.
-1.7.2018
+1.7.2018 bis
 In Evaluation
 – bei Multipler Sklerose
-bis
 30.6.2024
 Am Universitätsspital Zürich im Rahmen einer
 Registerstudie.
@@ -5089,8 +5090,9 @@ Sichelzellanämie
 – bei lymphatischen Krankheiten
 (Hodgkin’s, Non-Hodgkin’s,
 chronisch lymphatische Leukämie).
-In prospektiven kontrollierten klinischen Multi1.1.2002/
-zenterstudien:
+In prospektiven kontrollierten klinischen
+1.1.2002/
+Multizenterstudien:
 1.1.2008/
 – bei Autoimmunerkrankungen.
 1.1.2013/
@@ -5394,8 +5396,7 @@ tum Treitz bis zur Ileozökalklappe bei
 des Dünndarms.
 Nach vorgängig durchgeführter negativer
 Gastroskopie und Kolonoskopie.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Beim kutanen T-Zell-Lymphom
 1.1.1997
 (Sézary-Syndrom).
@@ -5751,8 +5752,8 @@ Headache Society (International classification
 of headache disorders, 2nd edition, Cephalalgia
 2004 (suppl 1) IHS ICHD-II code 1.5.1).297
 
-Periphere Nervenstimu-Ja
-lation der Okzipitalnerven
+Periphere Nervensti- Ja
+mulation der Okzipitalnerven
 
 297
 
@@ -6206,11 +6207,11 @@ Voraussetzungen
 
 gültig ab
 
-Qualifiziertes Zentrum mit enger interdisziplinärer Kooperation zwischen Fachärzten und
-Fachärztinnen für Urologie, Radio-Onkologie
-und Medizin-Physikern und -Physikerinnen.
-In Evaluation
+Qualifiziertes Zentrum mit enger interdisziplinärer Kooperation zwischen Fachärzten
+und Fachärztinnen für Urologie, RadioOnkologie und Medizin-Physikern und
+-Physikerinnen.
 1.1.2011/
+In Evaluation
 1.1.2015/
 Indikation:
 1.1.2019 bis
@@ -6232,19 +6233,19 @@ muss dieses den Voraussetzungen IVDD
 Gynäkologie, Geburtshilfe
 Vorbehalten bleibt Artikel 13 Buchstabe b KLV 23.3.1972/
 Ultraschalldiagnostik Ja
-für Ultraschallkontrollen während der Schwanin der Geburtshilfe und
-1.1.1997
+für Ultraschallkontrollen während der Schwan1.1.1997
+in der Geburtshilfe und
 gerschaft.
 Gynäkologie
 1.1.2001
-Künstliche
 Ja
 Mittels intrauteriner Insemination.
+Künstliche
 Insemination
 Höchstens drei Behandlungszyklen pro
 Schwangerschaft.
-In-vitro-Fertilisation Nein
 1.4.1994
+In-vitro-Fertilisation Nein
 zur Abklärung der
 Sterilität
 28.8.1986/
@@ -6252,9 +6253,9 @@ In-Vitro-Fertilisation Nein
 1.4.1994
 und Embryotransfer
 Sterilisation:
+11.12.1980
 Ja
 Im Rahmen der ärztlichen Behandlung einer
-11.12.1980
 – bei der Frau
 Frau in gebärfähigem Alter ist die Sterilisation
 eine Pflichtleistung, wenn eine Schwangerschaft
@@ -6264,7 +6265,6 @@ zu einer voraussichtlich dauernden gesundheitlichen Schädigung der Patientin
 führen müsste und andere Methoden der
 Schwangerschaftsverhütung aus medizinischen
 Gründen (im Sinne weitherziger Interpretation)
-nicht in Betracht kommen.
 298
 299
 
@@ -6281,20 +6281,14 @@ Massnahmen
 
 Leistungspflicht
 
-Voraussetzungen
-
 – beim Ehemann
 
 Ja
 
-Wo die zu vergütende Sterilisation der Frau
-nicht möglich oder vom Ehepaar nicht erwünscht ist, hat der Versicherer der Frau für die
-Kosten der Sterilisation des Ehemannes aufzukommen.
-
-Laser bei CervixJa
-Carcinom in situ
-Nicht chirurgische
 Ja
+Laser bei CervixCarcinom in situ
+Ja
+Nicht chirurgische
 Ablation des
 Endometriums
 Papanicolau-Test zur Ja
@@ -6318,6 +6312,7 @@ minimal invasive
 Mammaeingriffe
 
 Schlingenoperation
+Ja
 zur Behandlung der
 Stressinkontinenz bei
 der Frau
@@ -6327,7 +6322,12 @@ der Frau
 
 90
 
-Ja
+Voraussetzungen
+
+nicht in Betracht kommen.
+Wo die zu vergütende Sterilisation der Frau
+nicht möglich oder vom Ehepaar nicht erwünscht ist, hat der Versicherer der Frau für die
+Kosten der Sterilisation des Ehemannes aufzukommen.
 
 gültig ab
 
@@ -6546,12 +6546,11 @@ teleangiectaticus
 acuminata
 – Aknenarben
 – Keloid
-
-Ja
-
 Klimatherapie am
 Toten Meer
 Ambulante BalneoPhototherapie
+
+Ja
 
 Ja
 
@@ -6688,8 +6687,7 @@ Für die Behandlung chronischer Wunden.
 Bei Auftreten der Gesichtslipoatrophie nach
 einer medikamentösen Behandlung oder im
 Rahmen einer Erkrankung.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 
 1.7.2013
 
@@ -6745,9 +6743,9 @@ Dilatation von TräJa
 nengangsstenosen
 mittels Ballonkatheter
 
-832.112.31
-
 Voraussetzungen
+
+832.112.31
 
 gültig ab
 
@@ -6761,11 +6759,9 @@ durch Brillengläser nicht korrigierbare Anisometropie von mehr als 3 Dioptrien 
 dauerhafte Kontaktlinsenunverträglichkeit
 vorliegt; zur Korrektur eines Auges auf durch
 Brillen korrigierbare Werte.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Leistungspflicht ausschliesslich bei Anisometropie von mehr als 10 Dioptrien in Kombination mit Keratotomie.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 
 1.1.1993
 1.1.1993
@@ -6873,10 +6869,9 @@ Atemwege
 – Zungenresektion
 Cochlea-Implantat
 Ja
-Kostenübernahme nur auf vorgängige besondere
-zur Behandlung beidGutsprache des Versicherers, der die Empfehseitiger Taubheit ohne
-lung des Vertrauensarztes oder der Vertrauensnutzbare Hörreste
-ärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondezur Behandlung beidre Gutsprache des Versicherers, der die Empseitiger Taubheit ohne
+fehlung des Vertrauensarztes oder der Vertraunutzbare Hörreste
+ensärztin berücksichtigt.
 Bei peri- und postlingual ertaubten Kindern und
 spät ertaubten Erwachsenen.
 In folgenden Zentren: Hôpital cantonal universitaire de Genève, Universitätsspitäler Basel,
@@ -7301,7 +7296,8 @@ kardiologischen Implantaten;
 der SGNM, Kapitel 1.0, vom
 28. April 2011311 zu FDG-PET.
 3. in der Neurologie:
-– präoperativ bei therapieresistenter fokaler Epilepsie,
+– präoperativ bei therapieresistenter
+fokaler Epilepsie,
 – zur Abklärung von Demenz:
 als weiterführende Untersuchung in
 unklaren Fällen, nach Vorabklärung
@@ -7406,13 +7402,15 @@ Staging und Restaging differenzierter
 neuroendokriner Tumore.
 h) Mittels H215O, nur bei folgender Indikation:
 1.7.2018
-Zur Perfusionsmessung vor und nach zerebralen Revaskularisationseingriffen bei Moyamoya-Krankheit.
+Zur Perfusionsmessung vor und nach
+zerebralen Revaskularisationseingriffen bei
+Moyamoya-Krankheit.
 1.1.2013/
 a) Mittels 18F-Fluorid
 1.7.2014/
 b) Mittels 18F-Florbetapir
 1.1.2015/
-c) Mit anderen Isotopen als F-2-Fluoro-Deoxy- 1.1.2011/
+c) Mit anderen Isotopen als F-2-Fluoro-Deoxy1.1.2011/
 Glucose (FDG), 18F-Fluorocholin, N-131.1.2016/
 Ammoniak, 82-Rubidium oder 18F-Ethyl1.7.2017/
 Thyrosin (FET), Gallium-68-PSMA-11
@@ -7736,6 +7734,34 @@ Phytotherapie
 
 Ja
 
+Voraussetzungen
+
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+
+Störfeldtherapie (Neu- Nein
+raltherapie nach Huneke)
+
 11
 Rehabilitation
 Stationäre Rehabilitati- Ja
@@ -7746,50 +7772,21 @@ oder Diabetes
 
 106
 
-Voraussetzungen
-
 gültig ab
 
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.1.2012/
-1.8.2017
 1.7.1999/
-1.1.2005/
-1.7.2005/
 1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
-
-1.1.2003
+1.7.2012
 Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die
 Empfehlung des Vertrauensarztes oder der
 Vertrauensärztin berücksichtigt.
-Kostenübernahme nur auf vorgängige besondere 12.5.1977/
-Gutsprache des Versicherers, der die Empfeh1.1.1997/
-lung des Vertrauensarztes oder der Vertrauens1.1.2000/
-ärztin berücksichtigt.
-1.1.2003/
-1.1.2009/
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
 Die Rehabilitation bei Hauptdiagnose periphere
-1.7.2009/
 arterielle Verschlusskrankheit (PAVK) und
-1.1.2010/
-Diabetes erfolgt ambulant. Die kardiale Rehabi1.7.2011/
-litation kann ambulant oder stationär durchge1.1.2013
-führt werden. Eher für eine stationäre Rehabilitation sprechen:
+Diabetes erfolgt ambulant. Die kardiale Rehabilitation kann ambulant oder stationär durchgeführt werden. Eher für eine stationäre Rehabilitation sprechen:
 – erhöhtes kardiales Risiko
 – verminderte Leistung des Myokards
 – Komorbidität (Diabetes mellitus, COPD
@@ -7797,11 +7794,19 @@ usw.).
 Die Dauer eines ambulanten Rehabilitationsprogramms beträgt je nach Intensität des
 Behandlungsangebotes zwischen zwei und
 sechs Monaten.
-Die Rehabilitation wird in einer ärztlich geleiteten Institution durchgeführt, welche bezüglich
-Programmablauf, Personal und Infrastruktur den
-nachfolgenden Vorgaben entspricht:
-Kardiale Rehabilitation: Anforderungsprofil
-der Schweizerischen Arbeitsgruppe für kardiale Rehabilitation (SAKR) der Schweizerischen
+Die Rehabilitation wird in einer ärztlich geleite-
+
+1.1.2003
+
+12.5.1977/
+1.1.1997/
+1.1.2000/
+1.1.2003/
+1.1.2009/
+1.7.2009/
+1.1.2010/
+1.7.2011/
+1.1.2013
 
 Krankenpflege-Leistungsverordnung
 
@@ -7821,10 +7826,14 @@ tion
 312
 313
 314
-315
 
 Voraussetzungen
 
+ten Institution durchgeführt, welche bezüglich
+Programmablauf, Personal und Infrastruktur den
+nachfolgenden Vorgaben entspricht:
+Kardiale Rehabilitation: Anforderungsprofil
+der Schweizerischen Arbeitsgruppe für kardiale Rehabilitation (SAKR) der Schweizerischen
 Gesellschaft für Kardiologie für von der SAKR
 offiziell anerkannte RehabilitationsKliniken/Institutionen vom 15. März 2011312.
 Rehabilitation bei PAVK: Anforderungsprofil
@@ -7854,11 +7863,7 @@ Programme für Patienten und Patientinnen mit
 schweren chronischen Lungenkrankheiten.
 Die Therapie kann ambulant oder stationär in
 einer ärztlich geleiteten Institution durchgeführt
-werden. Programmablauf, Personal und Infrastruktur müssen dem Anforderungsprofil der
-Schweizerischen Gesellschaft für Pneumologie,
-Kommission für Pulmonale Rehabilitation und
-Patientenschulung von 2003315 entsprechen.
-Der Leiter oder die Leiterin des Programms
+werden. Programmablauf, Personal und Infra-
 
 832.112.31
 
@@ -7870,7 +7875,6 @@ gültig ab
 
 1.1.2005
 
-Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
@@ -7887,14 +7891,22 @@ Leistungspflicht
 
 Voraussetzungen
 
+struktur müssen dem Anforderungsprofil der
+Schweizerischen Gesellschaft für Pneumologie,
+Kommission für Pulmonale Rehabilitation und
+Patientenschulung von 2003315 entsprechen.
+Der Leiter oder die Leiterin des Programms
 muss durch die Schweizerische Gesellschaft für
 Pneumologie, Kommission für Pulmonale
 Rehabilitation und Patientenschulung, anerkannt sein.
 Kostenübernahme maximal 1 mal pro Jahr.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+Kostenübernahme nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.
+
+315
 
 108
+
+Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 
 gültig ab
 
@@ -8385,19 +8397,18 @@ Arzneimittelliste mit Tarif
 321
 
 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755
-5837, 2011 2669 6487, 2012 3553 6587, 2013 1925 5329, 2014 1251 4393, 2015 2197
-5125, 2016 2537 4639, 2017 3487 7151, 2018 2361 2375 5085).
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755 5837, 2011 2669
+6487, 2012 3553 6587, 2013 1925 5329, 2014 1251 4393, 2015 2197 5125, 2016 2537
+4639, 2017 3487 7151, 2018 2361 2375 5085, 2019 439).
 322 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
-6487, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125,
-2016 2537 4639, 2017 3487 7151, 2018 2361 5085, 2019 439).
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 6487, 2012
+3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125, 2016 2537
+4639, 2017 3487 7151, 2018 2361 5085, 2019 439).
 323 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Arzneimittel. Diese Liste gilt in der Fassung vom 1. Juli 2005
-(AS 2005 2875).
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Arzneimittel. Diese Liste gilt in der Fassung vom 1. Juli 2005 (AS 2005 2875).
 
 115
 
