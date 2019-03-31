@@ -3,144 +3,84 @@ jurisdiction: "FR"
 number: "721.3.20"
 title: "Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve"
 lang: "fr"
-version: "2010-03-02"
-source: "https://www.lexfind.ch/tolv/30948/fr"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.20/versions/5971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6403"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.3.20
-Ordonnance concernant la réserve forestière des îles de
-Villeneuve, sur le territoire de la commune de Villeneuve
-du 02.03.2010 (version entrée en vigueur le 02.03.2010)
 
-Le Conseil d'Etat du canton de Fribourg 1)
-Vu la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage;
+Ordonnance concernant la réserve forestière des îles de Villeneuve, sur le territoire de la commune de Villeneuve
+
+du 02.03.2010 (version entrée en vigueur le 01.04.2019)
+
+Le Conseil d'Etat du canton de Fribourg[^1]
+
+Vu la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage;
+
 Vu la loi fédérale du 4 octobre 1991 sur les forêts;
+
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles;
-Vu la convention de servitude du 1er décembre 2009 concernant la réserve
-forestière des îles de Villeneuve;
+
+Vu la convention de servitude du 1<sup>er</sup> décembre 2009 concernant la réserve forestière des îles de Villeneuve;
+
 Considérant:
-Les forêts des îles de Villeneuve, d'une surface de 38,61 ha en rive gauche
-de la Broye, sur le territoire de la commune de Villeneuve (FR), présentent
-une grande valeur du point de vue écologique par leur situation dans une
-zone alluviale d'importance nationale, la présence d'associations végétales
-rares (hêtraie à pulmonaire typique, hêtraie à gouet, frênaie à orme avec lis tère, forêt riveraine en transition, frênaie à orme, variante en transition, fo rêt riveraine à saule blanc, aulnaie noire marécageuse à laîches), la compo sition des peuplements relativement proches de la nature et la tranquillité du
-site.
-Au milieu du XIXe siècle, le tracé de la Broye était déjà corrigé et recti ligne. Les peuplements se sont donc en grande partie déconnectés du cours
-d'eau, à part ceux qui sont proches du niveau de la nappe phréatique dépendant de la Broye. En 2003, une partie du périmètre a fait l'objet d'un aména gement afin de permettre un débordement de la Broye dans la forêt en cas
-de crue. De futurs aménagements visant à la revitalisation de la zone alluviale resteront possibles avec la mise en réserve des forêts.
-Tout le périmètre fait l'objet d'une réserve forestière intégrale, c'est-à-dire
-que le but visé est de favoriser l'évolution naturelle de cette forêt alluviale
-de plaine.
-Une convention de servitude pour une durée de cinquante ans a été signée
-entre le propriétaire de la forêt en question et la Direction des institutions,
-1)
 
-Acte classé sous 721.3.11 jusqu'au 14.09.2010.
+Les forêts des îles de Villeneuve, d'une surface de 38,61 ha en rive gauche de la Broye, sur le territoire de la commune de Villeneuve (FR), présentent une grande valeur du point de vue écologique par leur situation dans une zone alluviale d'importance nationale, la présence d'associations végétales rares (hêtraie à pulmonaire typique, hêtraie à gouet, frênaie à orme avec listère, forêt riveraine en transition, frênaie à orme, variante en transition, forêt riveraine à saule blanc, aulnaie noire marécageuse à laîches), la composition des peuplements relativement proches de la nature et la tranquillité du site.
 
-1
+Au milieu du XIXe siècle, le tracé de la Broye était déjà corrigé et rectiligne. Les peuplements se sont donc en grande partie déconnectés du cours d'eau, à part ceux qui sont proches du niveau de la nappe phréatique dépendant de la Broye. En 2003, une partie du périmètre a fait l'objet d'un aménagement afin de permettre un débordement de la Broye dans la forêt en cas de crue. De futurs aménagements visant à la revitalisation de la zone alluviale resteront possibles avec la mise en réserve des forêts.
 
-721.3.20
+Tout le périmètre fait l'objet d'une réserve forestière intégrale, c'est-à-dire que le but visé est de favoriser l'évolution naturelle de cette forêt alluviale de plaine.
 
-Réserve forestière des îles de Villeneuve – O
+Une convention de servitude pour une durée de cinquante ans a été signée entre le propriétaire de la forêt en question et la Direction des institutions, de l'agriculture et des forêts.
 
-de l'agriculture et des forêts.
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
-Art. 1
-1
-Est déclaré réserve forestière des îles de Villeneuve le territoire situé dans
-le périmètre figurant sur le plan au 1:7500 établi le 1 er décembre 2009 par le
-bureau Nouvelle Forêt, à Fribourg.
-2
-Le plan du périmètre fait partie intégrante de la présente ordonnance et
-peut être consulté au Service des forêts et de la faune.
-3
-La convention de servitude du 1er décembre 2009, passée entre le propriétaire de la forêt en question et la Direction des institutions, de l'agriculture
-et des forêts, est approuvée.
-Art. 2
-1
-A l'intérieur de la réserve, toute intervention sylvicole ainsi que toute im plantation de constructions ou d'installations est interdite.
-2
-Les interventions et activités suivantes restent cependant possibles:
-a) les interventions d'entretien ou de réparation des digues de la rive
-gauche de la Broye, en utilisant les accès qui existent à travers la ré serve forestière;
-b) les interventions d'entretien ou de réparation des aménagements réalisés dans la partie sud-ouest de la réserve, qui permettent un débordement de la Broye en cas de crue, puis un reflux de l'eau dans la Broye;
-c) les interventions visant à une revitalisation de la dynamique alluviale
-de la Broye ainsi que les aménagements sur les affluents traversant la
-réserve forestière et les plans d'eau existants;
-d) les interventions sylvicoles visant à éliminer les arbres versés ou me naçant de chuter sur les surfaces agricoles;
-e) les coupes de sécurité le long du chemin pédestre, de la route cantonale et de la ligne téléphonique;
-f)
-l'entretien du chemin pédestre et l'éventuelle création d'un sentier didactique ou la pose de panneaux explicatifs concernant la réserve forestière;
-g) l'exercice de la chasse, la cueillette des champignons et la randonnée
-pédestre, sous réserve de la législation applicable en la matière;
-2
 
-721.3.20
+###### Art. 1
 
-Réserve forestière des îles de Villeneuve – O
+<sup>1</sup> Est déclaré réserve forestière des îles de Villeneuve le territoire situé dans le périmètre figurant sur le plan au 1:7500 établi le 1<sup>er</sup> décembre 2009 par le bureau Nouvelle Forêt, à Fribourg.
 
-h)
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
-i)
+<sup>3</sup> La convention de servitude du 1<sup>er</sup> décembre 2009, passée entre le propriétaire de la forêt en question et la Direction des institutions, de l'agriculture et des forêts, est approuvée.
 
-d'éventuels sondages et, si nécessaire, l'assainissement d'un secteur
-ayant servi temporairement de décharge et figurant à l'inventaire des
-sites contaminés;
-l'accès à la Broye pour des pompages temporaires d'eau en faveur des
-exploitations agricoles bordant la réserve.
+###### Art. 2
 
-Art. 3
-1
-Cette ordonnance entre en vigueur immédiatement.
+<sup>1</sup> A l'intérieur de la réserve, toute intervention sylvicole ainsi que toute implantation de constructions ou d'installations est interdite.
 
-3
+<sup>2</sup> Les interventions et activités suivantes restent cependant possibles:
 
-721.3.20
+- a) les interventions d'entretien ou de réparation des digues de la rive gauche de la Broye, en utilisant les accès qui existent à travers la réserve forestière;
+- b) les interventions d'entretien ou de réparation des aménagements réalisés dans la partie sud-ouest de la réserve, qui permettent un débordement de la Broye en cas de crue, puis un reflux de l'eau dans la Broye;
+- c) les interventions visant à une revitalisation de la dynamique alluviale de la Broye ainsi que les aménagements sur les affluents traversant la réserve forestière et les plans d'eau existants;
+- d) les interventions sylvicoles visant à éliminer les arbres versés ou menaçant de chuter sur les surfaces agricoles;
+- e) les coupes de sécurité le long du chemin pédestre, de la route cantonale et de la ligne téléphonique;
+- f) l'entretien du chemin pédestre et l'éventuelle création d'un sentier didactique ou la pose de panneaux explicatifs concernant la réserve forestière;
+- g) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière;
+- h) d'éventuels sondages et, si nécessaire, l'assainissement d'un secteur ayant servi temporairement de décharge et figurant à l'inventaire des sites contaminés;
+- i) l'accès à la Broye pour des pompages temporaires d'eau en faveur des exploitations agricoles bordant la réserve.
 
-Réserve forestière des îles de Villeneuve – O
+###### Art. 3
 
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-02.03.2010
-
-Acte
-
-Type de
-modification
-acte de base
-
-Entrée en
-vigueur
-02.03.2010
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-02.03.2010
-
-Source (ROF depuis 2002)
+<sup>1</sup> Cette ordonnance entre en vigueur immédiatement.
 
 2010_030
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 02.03.2010 | Acte | acte de base | 02.03.2010 | 2010_030 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
-Adoption
-02.03.2010
+# Tableau des modifications – Par article
 
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 02.03.2010 | 02.03.2010 | 2010_030 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
-2010_030
+[^1]: Acte classé sous 721.3.11 jusqu'au 14.09.2010.
