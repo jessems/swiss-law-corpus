@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190201-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Februar 2019)
+vom 26. Oktober 2011 (Stand am 1. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8112,29 +8112,29 @@ brutto
 0.70
 3.70
 0.00
-0.70
-0.70
-0.70 *
-1.40
+1.00 *
+1.00 *
+0.80 *
+1.85 *
 42.00
 0.00
 10.00
-10.00
-10.00
+11.00 *
+11.00 *
 0.20
-10.00
+11.00 *
 3.00
-0.20
+0.30 *
 57.00
-10.00
-18.00
-13.00 *
-17.00
-16.00 *
-15.00
+11.00 *
+21.00 *
+14.00 *
+20.00 *
+17.00 *
+18.00 *
 14.00
-22.00
-3.00
+22.65 *
+0.00 *
 
 4.70
 7.00
@@ -8156,25 +8156,25 @@ brutto
 40.00
 55.00
 51.50
-10.00
+11.00 *
 0.00
 43.00
 1.00
 0.00
 0.00
-10.00
+11.00 *
 0.00
 0.10
-10.00
-10.00
-7.00
-23.55
 11.00 *
-15.00
+11.00 *
+10.00 *
+23.55
+12.00 *
+18.00 *
 13.00
-14.00
+17.00 *
 20.00
-15.00
+18.00 *
 26.95
 
 0.00
@@ -8193,30 +8193,30 @@ brutto
 0.00
 0.00
 0.00
-10.00
-10.00
-10.00
-3.00
-6.00
-10.00
+11.00 *
+11.00 *
+11.00 *
+4.00 *
+8.00 *
+11.00 *
 2.50
-10.00
-10.00
-10.00
+11.00 *
+11.00 *
+11.00 *
 3.00
 0.00
-10.00
-7.00
-8.00
-0.20
+11.00 *
+10.00 *
+11.00 *
+0.30 *
 16.00
 1.70
 17.00
 20.00
-13.00 *
-15.00
+14.00 *
+18.00 *
 20.00
-15.00
+18.00 *
 
 3.70
 10.00
@@ -8234,33 +8234,33 @@ brutto
 0.00
 0.00
 3.70
-7.00
-7.00
-7.00 *
-0.20
-0.90
+10.00 *
+10.00 *
+8.00 *
+0.25 *
+1.20 *
 0.00
-10.00
+11.00 *
 0.00
 0.00
 7.00
 0.10
-10.00
-7.00
-0.20
-0.80
-14.00
-19.00
-18.00
+11.00 *
+10.00 *
+0.30 *
+1.10 *
+17.00 *
+22.00 *
+21.00 *
 25.00
 0.00
-14.00
-15.00
+17.00 *
+17.00 *
 13.00
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Jan. 2019, in Kraft seit 1. Febr. 2019
-(AS 2019 351).
+Fassung gemäss Ziff. I der V des BLW vom 18. März 2019, in Kraft seit 1. April 2019
+(AS 2019 1025).
 
 916.01
 
@@ -8510,7 +8510,7 @@ brutto
 1513.2991
 1514.9910
 
-22.00
+22.65 *
 2.70
 9.00
 1.70
@@ -8565,7 +8565,7 @@ brutto
 0.00
 0.00
 
-14.00
+16.00 *
 0.00
 0.00
 1.70
@@ -8620,7 +8620,7 @@ brutto
 0.00
 0.00
 
-13.00
+16.00 *
 8.70
 19.70
 1.70
@@ -8843,7 +8843,7 @@ brutto
 0.00
 0.00
 0.00
-1.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8868,7 +8868,7 @@ brutto
 0.00
 0.00
 1.00
-161.10
+161.25 *
 11.70
 0.00
 
@@ -8880,14 +8880,14 @@ brutto
 0.00
 0.00
 0.00
-0.00 *
+4.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-4.65 *
+5.95 *
 17.70
 
 0.00
@@ -8898,14 +8898,14 @@ brutto
 9.00
 0.00
 0.00
-1.00 *
+5.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-4.65 *
-4.65 *
+5.95 *
+5.95 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190201-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er février 2019)
+du 26 octobre 2011 (Etat le 1er avril 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1069,10 +1069,10 @@ communiquer des données concernant la situation du marché.
 16
 
 RS 631.0
-Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
+Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 979).
 RS 631.0
-Abrogé par l’annexe à l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
 
 O sur les importations agricoles
 
@@ -1252,9 +1252,9 @@ PGI. Les dérogations sont réglées à l’art. 31 de l’ordonnance du 31 octo
 l’élevage (OE; RS 916.310).
 50
 
-Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe à l’O du
-2 avr. 2014 (RO 2014 979 1201), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001), le
-ch. 11 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes (RO 2016 2445),
+Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe de l’O
+du 2 avr. 2014 (RO 2014 979 1201), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001),
+l’annexe 3 ch. 11 de l’O du 10 juin 2016 modifiant le tarif des douanes (RO 2016 2445),
 le ch. I de l’O du DEFR du 16 sept. 2016 (RO 2016 3319), le ch. II de l’O du 26 oct. 2016
 (RO 2016 4083), le ch. I de l’O de l’OFAG du 19 mai 2017 (RO 2017 3235), le ch. I de
 l’O du DEFR du 9 juin 2017 (RO 2017 3499), le ch. II des O du 18 oct. 2017
@@ -7911,26 +7911,26 @@ douane par tarifaire
 0.70
 3.70
 0.00
-0.70
-0.70
-0.70 *
-1.40
+1.00 *
+1.00 *
+0.80 *
+1.85 *
 42.00
 0.00
 10.00
-10.00
-10.00
+11.00 *
+11.00 *
 0.20
-10.00
+11.00 *
 3.00
-0.20
+0.30 *
 57.00
-10.00
-18.00
-13.00 *
-17.00
-16.00 *
-15.00
+11.00 *
+21.00 *
+14.00 *
+20.00 *
+17.00 *
+18.00 *
 14.00
 
 0508.0091
@@ -7998,23 +7998,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-10.00
+11.00 *
 0.00
 43.00
 1.00
 0.00
 0.00
-10.00
+11.00 *
 0.00
 0.10
-10.00
-10.00
-7.00
-23.55
 11.00 *
-15.00
+11.00 *
+10.00 *
+23.55
+12.00 *
+18.00 *
 13.00
-14.00
+17.00 *
 20.00
 
 0511.9110
@@ -8078,28 +8078,28 @@ douane par tarifaire
 0.00
 0.00
 0.00
-10.00
-10.00
-10.00
-3.00
-6.00
-10.00
+11.00 *
+11.00 *
+11.00 *
+4.00 *
+8.00 *
+11.00 *
 2.50
-10.00
-10.00
-10.00
+11.00 *
+11.00 *
+11.00 *
 3.00
 0.00
-10.00
-7.00
-8.00
-0.20
+11.00 *
+10.00 *
+11.00 *
+0.30 *
 16.00
 1.70
 17.00
 20.00
-13.00 *
-15.00
+14.00 *
+18.00 *
 
 0511.9911
 0712.9070
@@ -8162,31 +8162,31 @@ douane par
 0.00
 0.00
 3.70
-7.00
-7.00
-7.00 *
-0.20
-0.90
+10.00 *
+10.00 *
+8.00 *
+0.25 *
+1.20 *
 0.00
-10.00
+11.00 *
 0.00
 0.00
 7.00
 0.10
-10.00
-7.00
-0.20
-0.80
-14.00
-19.00
-18.00
+11.00 *
+10.00 *
+0.30 *
+1.10 *
+17.00 *
+22.00 *
+21.00 *
 25.00
 0.00
-14.00
-15.00
+17.00 *
+17.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 janv. 2019, en vigueur depuis le
-1er fév. 2019 (RO 2019 351).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mars 2019, en vigueur depuis le
+1er avr. 2019 (RO 2019 1025).
 
 916.01
 
@@ -8256,9 +8256,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.00
-3.00
-22.00
+22.65 *
+0.00 *
+22.65 *
 2.70
 9.00
 1.70
@@ -8372,9 +8372,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-15.00
+18.00 *
 26.95
-14.00
+16.00 *
 0.00
 0.00
 1.70
@@ -8489,8 +8489,8 @@ douane par tarifaire
 [1]
 
 20.00
-15.00
-13.00
+18.00 *
+16.00 *
 8.70
 19.70
 1.70
@@ -8706,7 +8706,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-1.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8760,7 +8760,7 @@ douane par tarifaire
 0.00
 0.00
 1.00
-161.10
+161.25 *
 11.70
 0.00
 
@@ -8800,14 +8800,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
+4.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-4.65 *
+5.95 *
 17.70
 
 1513.2991
@@ -8846,14 +8846,14 @@ douane par
 9.00
 0.00
 0.00
-1.00 *
+5.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-4.65 *
-4.65 *
+5.95 *
+5.95 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9547,7 +9547,7 @@ Annexe 554
 
 54
 
-Abrogée par l’annexe à l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+Abrogée par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
 
 71
 
