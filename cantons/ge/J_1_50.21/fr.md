@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.21"
 title: "Arrêté étendant le champ d'application de la convention collective de travail des bureaux d'ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/180004/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/190600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31891"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ J 1 50.21
 
 Tableau historique
 du 9 novembre 2011
-(Entrée en vigueur : 1 er janvier 2012)
+(Entrée en vigueur : 1er janvier 2012)
 
 LE CONSEIL D’ÉTAT,
 vu la loi fédérale permettant d’étendre le champ d’application de la con-vention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
@@ -79,8 +79,8 @@ Approuvé par le Département fédéral de l’économie le 7 décembre 2011.
 Arrêté à fin de prorogation de l’arrêté du Conseil d’Etat étendant le champ d’application de la convention
 collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment, conclue à
 Genève le 28 septembre 2006
-du 16 octobre 2013 (1)
-(Entrée en vigueur : 1 er janvier 2014)
+du 16 octobre 2013(1)
+(Entrée en vigueur : 1er janvier 2014)
 
 LE CONSEIL D’ÉTAT,
 vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
@@ -93,12 +93,12 @@ considérant qu’aucune opposition n’a été formée contre cette demande dan
 considérant que les conditions de la loi fédérale précitée sont remplies;
 sur la proposition du département de la solidarité et de l’emploi,
 arrête :
+
 Art. 1
 L’arrêté du Conseil d’Etat du 9 novembre 2011 étendant le champ d’application de la convention collective de travail des bureaux d'ingénieurs de la construction et des techniques du
 bâtiment, conclue à Genève le 28 septembre 2006, est prorogé jusqu’au 31 décembre 2015.
 Art. 2
 Le présent arrêté s'applique à tout le territoire du canton de Genève.
-
 Art. 3
 Les clauses étendues s’appliquent aux rapports de travail entre,
 d’une part :
@@ -140,8 +140,8 @@ Approuvé par le Département fédéral de l’économie, de la formation et de 
 Arrêté à fin de remise en vigueur et de diverses modifications de l’arrêté du Conseil d’Etat étendant le
 champ d’application de la convention collective de travail des bureaux d’ingénieurs de la construction et
 des techniques du bâtiment conclue à Genève le 28 septembre 2006
-du 27 juillet 2016 (2)
-(Entrée en vigueur : 1 er octobre 2016)
+du 27 juillet 2016(2)
+(Entrée en vigueur : 1er octobre 2016)
 
 LE CONSEIL D’ÉTAT,
 vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
@@ -177,6 +177,7 @@ Les dispositions étendues de la convention collective de travail (CCT) relative
 travailleurs détachés, du 8 octobre 1999 (Ldét – RS 823.20), et des articles 1, 2 et 8d de son ordonnance, du 21 mai 2003 (Odét – 823.201), sont également applicables aux employeurs
 ayant leur siège en Suisse, mais à l’extérieur du canton de Genève, ainsi qu’à leurs employés, pour autant qu’ils exécutent un travail dans le canton de Genève. La Commission
 paritaire des bureaux d’ingénieurs de Genève est compétente pour effectuer le contrôle de ces dispositions étendues.
+
 Art. 6
 Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l’office cantonal de l’inspection et des relations du travail. Ces comptes
 doivent être complétés par le rapport d’une institution de révision reconnue. L’office susmentionné peut en outre requérir la consultation d’autres pièces et demander des
@@ -186,6 +187,57 @@ Art. 7
 défaut, l'entrée en vigueur de l’arrêté est reportée au 1er du mois d'après. Il porte effet jusqu’au 31 décembre 2018.
 2 Le présent arrêté est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l’économie, de la formation et de la recherche (DEFR) le 30 août 2016.
+
+Arrêté à fin de remise en vigueur et de diverses modifications des arrêtés du Conseil d’Etat étendant le
+champ d’application de la convention collective de travail des bureaux d’ingénieurs de la construction et
+des techniques du bâtiment conclue à Genève le 28 septembre 2006
+du 30 janvier 2019(3)
+(Entrée en vigueur : 1er avril 2019)
+
+LE CONSEIL D’ÉTAT,
+vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+vu l’arrêté du 9 novembre 2011 étendant le champ d’application de la convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue
+à Genève le 28 septembre 2006 (ci‑après : convention collective);
+vu l’arrêté du 27 juillet 2016 étendant, jusqu’au 31 décembre 2018, le champ d’application de ladite convention collective en y apportant diverses modifications;
+vu la requête présentée le 14 septembre 2018 par la Commission paritaire des bureaux d’ingénieurs de Genève, au nom des parties contractantes, sollicitant la remise en vigueur,
+jusqu’au 31 décembre 2021, de ses arrêtés des 9 novembre 2011 et 27 juillet 2016, étendant le champ d’application de la convention collective, ainsi que l’extension du champ
+d’application de diverses modifications;
+vu la publication de la requête dans la Feuille d’avis officielle du canton de Genève du 18 décembre 2018, publication signalée dans la Feuille officielle suisse du commerce du 20
+décembre 2018;
+considérant qu’aucune opposition n’a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de l’emploi et de la santé,
+arrête :
+Art. 1
+Les arrêtés du Conseil d’Etat des 9 novembre 2011 et 27 juillet 2016, étendant le champ d’application de la convention collective de travail des bureaux d’ingénieurs de la construction
+et des techniques du bâtiment, sont remis en vigueur jusqu’au 31 décembre 2021.
+Art. 2
+Le champ d’application des clauses reproduites en annexe, qui modifient la convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment,
+est étendu à l’exception des passages imprimés en caractères italiques.
+Art. 3
+Le présent arrêté s’applique à tout le territoire du canton de Genève.
+Art. 4
+Les clauses étendues s'appliquent aux rapports de travail entre,
+d’une part :
+tous les bureaux d’ingénieurs (respectivement des départements d’ingénieurs dans les entreprises) qui exécutent à titre principal ou accessoire des prestations dans le domaine de la
+construction et des techniques du bâtiment, ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+et, d’autre part :
+tous les travailleurs employés dans les entreprises précitées, y compris les stagiaires, à l’exception des apprentis.
+Art. 5
+Les dispositions étendues de la convention collective de travail relatives aux conditions minimales de travail et de salaire, au sens de l’article 2 de la loi fédérale sur les travailleurs
+détachés, du 8 octobre 1999 (Ldét – RS 823.20), et des articles 1, 2 et 8d de son ordonnance, du 21 mai 2003 (Odét – RS 823.201), sont également applicables aux employeurs ayant
+leur siège en Suisse, mais à l’extérieur du canton de Genève, ainsi qu’à leurs employés, pour autant qu’ils exécutent un travail dans le canton de Genève. La Commission paritaire des
+bureaux d’ingénieurs de Genève est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 6
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l’office cantonal de l’inspection et des relations du travail. Ces comptes
+doivent être complétés par le rapport d’une institution de révision. L’office susmentionné peut en outre requérir la consultation d’autres pièces et demander des renseignements
+complémentaires.
+Art. 7
+1 Le présent arrêté entre en vigueur le 1 er du mois suivant son approbation par la Confédération, pour autant que cette approbation intervienne au plus tard le 15 du mois précédent. A
+défaut, l'entrée en vigueur est reportée au 1er du mois d'après. Il porte effet jusqu’au 31 décembre 2021.
+2 Le présent arrêté est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l’économie, de la formation et de la recherche (DEFR) le 18 février 2019.
 
 RSG
 
@@ -206,3 +258,7 @@ Modifications :
 des techniques du bâtiment, conclue à Genève le 28 septembre 2006
 2. arrêté à fin de remise en vigueur et de diverses modifications de l’arrêté du Conseil d’Etat étendant le champ d’application de la convention collective de travail des bureaux 27.07.2016 01.10.2016
 d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006
+3. arrêté à fin de remise en vigueur et de diverses modifications des arrêtés du Conseil d’Etat étendant le champ d’application de la convention collective de travail des
+bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006
+
+30.01.2019 01.04.2019
