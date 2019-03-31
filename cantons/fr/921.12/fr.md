@@ -3,30 +3,30 @@ jurisdiction: "FR"
 number: "921.12"
 title: "Verordnung über die Bekämpfung des Borkenkäfers"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/20908/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/20911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4781"
 format: "pdf"
 ---
 
 921.12
 Ordonnance concernant la lutte contre le bostryche
-du 14.03.2005 (version entrée en vigueur le 01.03.2005)
+du 14.03.2005 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 4 octobre 1991 sur les forêts (LFo);
 Vu l'ordonnance fédérale du 30 novembre 1992 sur les forêts (OFo), notamment les articles 28, 29, 44 et 45;
-Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN), notamment les articles 5 al. 2, 58, 64 al. 1 et 66;
-Vu le règlement du 11 décembre 2001 sur les forêts et la protection contre
-les catastrophes naturelles (RFCN), notamment les articles 53 et 65;
-Vu l'ordonnance du 30 mars 2004 concernant les subventions cantonales
-aux forêts et à la protection contre les catastrophes naturelles;
+Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
+naturelles (LFCN), notamment les articles 5 al. 2, 58, 64 al. 1 et 66;
+Vu le règlement du 11 décembre 2001 sur les forêts et la protection contre les
+catastrophes naturelles (RFCN), notamment les articles 53 et 65;
+Vu l'ordonnance du 30 mars 2004 concernant les subventions cantonales aux
+forêts et à la protection contre les catastrophes naturelles;
 Considérant:
 La prolifération du bostryche typographe est de nature à mettre en danger la
 conservation de la forêt. Des mesures de lutte doivent être entreprises dans
 les forêts de montagne qui correspondent aux forêts protectrices et à la zone
-tampon qui les entoure, selon la terminologie fédérale. Les mesures ordonnées sont indemnisées par la Confédération et le canton. La Direction des
-institutions, de l'agriculture et des forêts peut décider d'octroyer une aide financière cantonale pour les mesures de lutte conseillées dans les autres forêts.
+tampon qui les entoure, selon la terminologie fédérale. Les mesures ordonnées sont indemnisées par la Confédération et le canton. La Direction des institutions, de l'agriculture et des forêts peut décider d'octroyer une aide financière cantonale pour les mesures de lutte conseillées dans les autres forêts.
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
@@ -46,17 +46,16 @@ Elle fixe en outre les mesures qui peuvent être subventionnées.
 921.12
 
 Lutte contre le bostryche – O
-3
 
 Elle s'applique aux forêts de montagne situées à l'est de la limite suivante:
-l'autoroute Vevey–Bulle, depuis la limite cantonale jusqu'au croisement
-avec la voie de chemin de fer au sud de Vaulruz; la voie de chemin de fer
-Vaulruz–Bulle–Gruyères jusqu'au croisement avec la route cantonale Pringy–Epagny; la route cantonale Epagny–Broc–Corbières–La Roche–Le
-Mouret–St. Silvester; la route secondaire reliant St. Silvester à Plasselb, en
-passant par le pont du Roggeli sur la Gérine, jusqu'au croisement avec la
-route cantonale Plasselb–Plaffeien; la route cantonale Plasselb–Plaffeien–
-Zollhaus jusqu'à la limite cantonale à la confluence de la Singine chaude et
-de la Singine froide.
+l'autoroute Vevey–Bulle, depuis la limite cantonale jusqu'au croisement avec
+la voie de chemin de fer au sud de Vaulruz; la voie de chemin de fer Vaulruz–Bulle–Gruyères jusqu'au croisement avec la route cantonale Pringy–Epagny; la route cantonale Epagny–Broc–Corbières–La Roche–Le Mouret–St.
+Silvester; la route secondaire reliant St. Silvester à Plasselb, en passant par le
+pont du Roggeli sur la Gérine, jusqu'au croisement avec la route cantonale
+Plasselb–Plaffeien; la route cantonale Plasselb–Plaffeien–Zollhaus jusqu'à la
+limite cantonale à la confluence de la Singine chaude et de la Singine froide.
+3
+
 2
 
 Mesures de lutte
@@ -75,31 +74,26 @@ Art. 3
 Exploitation des bois
 1
 L'exploitation des bois doit être planifiée et exécutée de manière à pouvoir
-répondre à l'objectif de la lutte contre les bostryches qui est de préserver,
-autant que faire se peut, les peuplements sains.
+répondre à l'objectif de la lutte contre les bostryches qui est de préserver, autant que faire se peut, les peuplements sains.
 Art. 4
 Exploitation obligatoire dans les forêts de montagne
 1
-Dans les forêts de montagne, les propriétaires ont l'obligation d'exploiter
-les épicéas colonisés par des bostryches. Cette obligation ne s'applique pas
-dans les forêts d'un périmètre sans subventions au sens de l'article 8 al. 3 et
-4.
+Dans les forêts de montagne, les propriétaires ont l'obligation d'exploiter les
+épicéas colonisés par des bostryches. Cette obligation ne s'applique pas dans
+les forêts d'un périmètre sans subventions au sens de l'article 8 al. 3 et 4.
 2
-Ils prennent toutes les mesures utiles à la lutte contre la prolifération du
-bostryche, à savoir:
+Ils prennent toutes les mesures utiles à la lutte contre la prolifération du bostryche, à savoir:
 a) l'abattage des arbres colonisés par des bostryches;
 b) l'ébranchage des arbres colonisés par des bostryches;
 c) l'écorçage en forêt des arbres colonisés par des bostryches;
-d) le nettoiement des assiettes de coupes des arbres colonisés par des
-bostryches et la destruction des insectes, par brûlage ou déchiquetage
-des cimes, des déchets ligneux en écorce et de l'écorce.
+d) le nettoiement des assiettes de coupes des arbres colonisés par des bostryches et la destruction des insectes, par brûlage ou déchiquetage des
+cimes, des déchets ligneux en écorce et de l'écorce.
 
 2
 
 921.12
 
 Lutte contre le bostryche – O
-3
 
 Il est permis de renoncer à l'écorçage en forêt des arbres colonisés par des
 bostryches, pour autant que:
@@ -109,33 +103,34 @@ l'ingénieur forestier ou l'ingénieure forestière d'arrondissement, et
 b) l'écorce de ces arbres adhère au bois.
 4
 Les travaux décrits ci-avant doivent être achevés dans les plus brefs délais,
-mais à tout le moins avant l'envol des bostryches adultes. Ils doivent être
-réalisés tout en ayant soin de préserver le sol forestier, le rajeunissement
-existant et le peuplement sain.
+mais à tout le moins avant l'envol des bostryches adultes. Ils doivent être réalisés tout en ayant soin de préserver le sol forestier, le rajeunissement existant
+et le peuplement sain.
 5
 Les dispositions relatives à l'autorisation d'abattage des arbres sont réservées.
 6
-L'ingénieur forestier ou l'ingénieure forestière d'arrondissement peut intimer aux propriétaires des fonds voisins d'un peuplement colonisé par des
-bostryches de tolérer le passage nécessaire à l'accès audit peuplement ou à
-la sortie des bois, si le propriétaire forestier ne dispose pas d'une autre issue
-suffisante ou s'il en résultait des coûts disproportionnés autrement. Le propriétaire forestier indemnisera le propriétaire cédant pour les dégâts causés
-à son fonds.
+L'ingénieur forestier ou l'ingénieure forestière d'arrondissement peut intimer
+aux propriétaires des fonds voisins d'un peuplement colonisé par des bostryches de tolérer le passage nécessaire à l'accès audit peuplement ou à la sortie des bois, si le propriétaire forestier ne dispose pas d'une autre issue suffisante ou s'il en résultait des coûts disproportionnés autrement. Le propriétaire
+forestier indemnisera le propriétaire cédant pour les dégâts causés à son
+fonds.
+3
+
 Art. 5
 Exécution aux frais du propriétaire
 1
 Lorsqu'un propriétaire forestier n'obtempère pas à l'obligation que lui fait
-l'article 4, l'ingénieur forestier ou l'ingénieure forestière d'arrondissement
-ordonne l'exécution des travaux par un tiers aux frais de l'obligé, si:
-a) des mesures de lutte ont été prises durant l'année précédente par les
-propriétaires du secteur géographique concerné, et
-b) les nouvelles mesures de lutte ont des chances de succès pour le secteur géographique concerné, et
+l'article 4, l'ingénieur forestier ou l'ingénieure forestière d'arrondissement ordonne l'exécution des travaux par un tiers aux frais de l'obligé, si:
+a) des mesures de lutte ont été prises durant l'année précédente par les propriétaires du secteur géographique concerné, et
+b) les nouvelles mesures de lutte ont des chances de succès pour le secteur
+géographique concerné, et
 c) les nouvelles mesures de lutte sont financées à raison d'au moins 80 %
 par les subventions octroyées et la vente des bois.
 Art. 6
 Zones prioritaires en cas de catastrophe forestière
 1
-En cas de catastrophe forestière, en particulier après le passage d'un oura gan ou lors d'une forte prolifération des bostryches, la Direction des institutions, de l'agriculture et des forêts peut délimiter des secteurs géographiques
-dans lesquels les mesures de lutte devront être exécutées en priorité.
+En cas de catastrophe forestière, en particulier après le passage d'un ouragan
+ou lors d'une forte prolifération des bostryches, la Direction des institutions,
+de l'agriculture et des forêts peut délimiter des secteurs géographiques dans
+lesquels les mesures de lutte devront être exécutées en priorité.
 
 3
 
@@ -143,34 +138,31 @@ dans lesquels les mesures de lutte devront être exécutées en priorité.
 
 Lutte contre le bostryche – O
 
-3
-
-Subventionnement
-
+3 Subventionnement
 Art. 7
 Principe
 1
 Sous réserve des dispositions qui suivent, l'indemnisation des mesures de
-lutte contre le bostryche est régie par l'ordonnance concernant les subven tions cantonales aux forêts et à la protection contre les catastrophes natu relles.
+lutte contre le bostryche est régie par l'ordonnance concernant les subventions
+cantonales aux forêts et à la protection contre les catastrophes naturelles.
 Art. 8
 Délimitations
 1
-Les subventions fédérales et cantonales destinées à la lutte contre le bostryche sont octroyées pour les mesures réalisées dans les forêts de montagne. Les mesures subventionnées doivent être ordonnées par le Service
-des forêts et de la faune.
+Les subventions fédérales et cantonales destinées à la lutte contre le bostryche sont octroyées pour les mesures réalisées dans les forêts de montagne.
+Les mesures subventionnées doivent être ordonnées par le Service des forêts
+et de la nature.
 2
-Les mesures réalisées dans les forêts incluses dans un projet de sylviculture B/C (forêts protectrices) sont en principe subventionnées dans le cadre
-dudit projet.
+Les mesures réalisées dans les forêts incluses dans un projet de sylviculture
+B/C (forêts protectrices) sont en principe subventionnées dans le cadre dudit
+projet.
 3
-Aucune indemnité n'est allouée en faveur des mesures visant à prévenir ou
-à réparer les dégâts aux réserves forestières totales.
+Aucune indemnité n'est allouée en faveur des mesures visant à prévenir ou à
+réparer les dégâts aux réserves forestières totales.
 4
-La Direction des institutions, de l'agriculture et des forêts peut décider de
-renoncer au subventionnement des mesures dans certaines forêts de montagne. Celles-ci sont indiquées sur une carte géographique publiée sur le site
-Internet du Service des forêts et de la faune.
+La Direction des institutions, de l'agriculture et des forêts peut décider de renoncer au subventionnement des mesures dans certaines forêts de montagne.
+Celles-ci sont indiquées sur une carte géographique publiée sur le site Internet du Service des forêts et de la nature.
 5
-La Direction des institutions, de l'agriculture et des forêts peut décider
-d'octroyer une subvention cantonale pour les mesures de lutte dans les
-autres forêts.
+La Direction des institutions, de l'agriculture et des forêts peut décider d'octroyer une subvention cantonale pour les mesures de lutte dans les autres forêts.
 Art. 9
 Limites budgétaires
 1
@@ -210,45 +202,64 @@ La présente ordonnance entre en vigueur avec effet rétroactif au 1 er mars
 921.12
 
 Lutte contre le bostryche – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 14.03.2005
+02.04.2019
+02.04.2019
 
 Acte
+Art. 8 al. 1
+Art. 8 al. 4
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 01.03.2005
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.03.2005
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 2005_023
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 8 al. 1
+Art. 8 al. 4
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 14.03.2005
+02.04.2019
+02.04.2019
 
 6
 
 2005_023
+2019_023
+2019_023
