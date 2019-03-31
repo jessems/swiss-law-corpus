@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/5456/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/5987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung
 
-vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2009)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -34,7 +34,7 @@ beschliesst:
 - a) der Staatsrat,
 - b) die Raumplanungs-, Umwelt- und Baudirektion (die Direktion),
 - c) das Amt für Umwelt (das Amt),
-- c<sup>bis</sup> ) das Amt für Wald, Wild und Fischerei,
+- c<sup>bis</sup> ) das Amt für Wald und Natur,
 - c<sup>ter</sup> ) das Landwirtschaftliche Institut des Kantons Freiburg (LIG),
 - d) die Gemeinden.
 
@@ -66,7 +66,7 @@ beschliesst:
 
 ###### Art. 4b
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei ist die zuständige Behörde für das Verbrennen von Waldabfällen. Es stellt die entsprechenden Kontrollen sicher und kann im Einzelfall Bewilligungen nach Artikel 26b LRV erteilen.
+<sup>1</sup> Das Amt für Wald und Natur ist die zuständige Behörde für das Verbrennen von Waldabfällen. Es stellt die entsprechenden Kontrollen sicher und kann im Einzelfall Bewilligungen nach Artikel 26b LRV erteilen.
 
 <sup>2</sup> Als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung ordnet das LIG die Verbrennung von Feld- und Gartenabfällen an, wenn diese Abfälle aus Sicht des Pflanzenschutzes nicht anders beseitigt werden können (Art. 26b Abs. 2 LRV).
 
@@ -111,6 +111,8 @@ BL/AGS 1992 f 263 / d 263
 | 30.09.2008 | Art. 3 | geändert | 01.01.2009 | 2008_104 |
 | 30.09.2008 | Art. 4a | geändert | 01.01.2009 | 2008_104 |
 | 30.09.2008 | Art. 4b | eingefügt | 01.01.2009 | 2008_104 |
+| 02.04.2019 | Art. 1 Abs. 1, c<sup>bis</sup> ) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 4b Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -122,6 +124,7 @@ BL/AGS 1992 f 263 / d 263
 | Art. 1 | geändert | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 Abs. 1, c<sup>bis</sup> ) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 30.09.2008 | 01.01.2009 | 2008_104 |
 | Art. 4 | geändert | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
@@ -130,4 +133,5 @@ BL/AGS 1992 f 263 / d 263
 | Art. 4a | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4a | geändert | 30.09.2008 | 01.01.2009 | 2008_104 |
 | Art. 4b | eingefügt | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 4b Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 7 | aufgehoben | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
