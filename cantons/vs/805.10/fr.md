@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2063/show_as_json"
+version: "2019-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la planification et le financement des soins de longue durée
 
-du 15.10.2014 (état 01.01.2015)
+du 15.10.2014 (état 01.04.2019)
 
 Le Conseil d'Etat du canton du Valais,
 
@@ -64,7 +64,7 @@ ordonne:
 - a) la détermination des coûts facturables, au sens de l'article 22 de la présente ordonnance;
 - b) la séparation des coûts relevant de la LAMal et des coûts des autres prestations;
 - c) la gestion comptable et financière des EMS, des CMS et des autres organisations de soins à domicile;
-- d) die administrativen, finanziellen und analytischen Statistiken der Leistungserbringer, die einen Restbeitrag, einen Anteil der öffentlichen Hand an der Akut- und Übergangspflege, einen Beitrag des Kantons an die Wartebetten im Spital sowie Subventionen erhalten, die auf der kantonalen Gesetzgebung beruhen;
+- d) les statistiques administratives, financières et analytiques des fournisseurs de soins bénéficiant de la contribution résiduelle, de la part des pouvoirs publics aux soins aigus et de transition, de contribution du canton pour les lits d’attente hospitaliers ainsi que des subventions basées sur la législation cantonale;
 - e) le paiement des contributions résiduelles aux infirmières et infirmiers admis et aux autres organisations de soins et d'aide à domicile en veillant au respect des dispositions sur la protection des données;
 - f) le subventionnement des établissements et institutions sanitaires dispensant des soins de longue durée;
 - g) la détermination des frais retenus au subventionnement cantonal pour les investissements;
@@ -203,6 +203,8 @@ ordonne:
 ###### Art. 18 Modification notable de la fortune
 
 <sup>1</sup> En cas de modification notable de la fortune déterminant son taux de participation durant le séjour, une demande motivée de réévaluation de la participation peut être adressée au fournisseur de soins par l'assuré ou son représentant légal. On entend par modification notable un écart de plus de 20 pour cent de la fortune déterminant la participation.
+
+L'assuré dispose d'une année depuis l'entrée en force de la nouvelle taxation pour faire valoir son droit. \*
 
 <sup>2</sup> La détermination peut faire l'objet d'une réclamation dans les 30 jours dès sa notification auprès du Service de la santé publique. Le Service de la santé publique rend sa décision sur réclamation qui peut faire l'objet d'un recours auprès du Conseil d'Etat dans un délai de 30 jours dès sa notification.
 
@@ -488,9 +490,11 @@ RCV BO/Abl. 43/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 15.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 43/2014 |
+| 03.04.2019 | 01.04.2019 | Art. 18 al. 1 | modifié | RO/AGS 2019-039 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.10.2014 | 01.01.2015 | première version | BO/Abl. 43/2014 |
+| Art. 18 al. 1 | 03.04.2019 | 01.04.2019 | modifié | RO/AGS 2019-039 |

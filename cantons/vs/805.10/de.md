@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2063/show_as_json"
+version: "2019-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Planung und die Finanzierung der Langzeitpflege
 
-vom 15.10.2014 (Stand 01.01.2015)
+vom 15.10.2014 (Stand 01.04.2019)
 
 Der Staatsrat des Kantons Wallis,
 
@@ -203,6 +203,8 @@ verordnet:
 ###### Art. 18 Erhebliche Änderung des Vermögens
 
 <sup>1</sup> Die versicherte Person oder ihr gesetzlicher Vertreter kann beim Leistungserbringer einen begründeten Antrag auf Neueinschätzung der Beteiligung stellen, falls sich das für den Beteiligungssatz massgebende Vermögen während dem Aufenthalt erheblich verändert. Unter einer erheblichen Änderung des Vermögens wird eine Abweichung von mehr als 20 Prozent des für die Beteiligung massgebenden Vermögens verstanden.
+
+Die versicherte Person hat ein Jahr nach dem Inkrafttreten der neuen Besteuerung Zeit, sein Recht geltend zu machen. \*
 
 <sup>2</sup> Die Bestimmung kann innerhalb 30 Tage nach dessen Bekanntgabe bei der Dienststelle für Gesundheitswesen beanstandet werden. Die Dienststelle für Gesundheitswesen entscheidet über die Beanstandung. Gegen diesen Entscheid kann innerhalb 30 nach dessen Bekanntgabe Tage beim Staatsrat Einsprache erhoben werden.
 
@@ -488,9 +490,11 @@ CSW BO/Abl. 43/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 43/2014 |
+| 03.04.2019 | 01.04.2019 | Art. 18 Abs. 1 | geändert | RO/AGS 2019-039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 43/2014 |
+| Art. 18 Abs. 1 | 03.04.2019 | 01.04.2019 | geändert | RO/AGS 2019-039 |
