@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.14"
 title: "Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.14/versions/5355/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.14/versions/6282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6408"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney
 
-vom 14.05.2002 (Fassung in Kraft getreten am 01.07.2014)
+vom 14.05.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -37,9 +37,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:7000 liegt, wird zum Totalreservat En Biffé erklärt.
+<sup>1</sup> Das Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney, das innerhalb des Perimeters des am 23. Januar 2002 vom Amt für Wald und Natur erstellten Plans im Massstab 1:7000 liegt, wird zum Totalreservat En Biffé erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der am 7. März 2002 zwischen den betroffenen Waldeigentümern und der Direktion des Innern und der Landwirtschaft[^2] abgeschlossene Dienstbarkeitsvertrag wird genehmigt.
 
@@ -53,13 +53,13 @@ beschliesst:
 - b) Eingriffe im Rutschgebiet von Villarbeney zur Sanierung oder Stabilisierung der Rutschung;
 - c) waldbauliche Eingriffe im Hinblick auf die Umwandlung der standortfremden Bestände (Pflanzungen) in einen standortgerechten Wald;
 - d) waldbauliche Eingriffe entlang den Wanderwegen zur Gewährleistung ihrer Sicherheit;
-- e) Pflegemassnahmen in artenreichen Bestandeslücken, die im Einverständnis mit dem Amt für Natur und Landschaft festgelegt werden;
+- e) Pflegemassnahmen in artenreichen Bestandeslücken;
 - f) das Schlagen von Brennholz für den Bedarf der Hütten auf den Artikeln 24 und 56a des Grundbuchs von Villarbeney;
 - g) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
 
 ###### Art. 3
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieser Verordnung beauftragt, die am 1. Juni 2002 in Kraft tritt.
+<sup>1</sup> Das Amt für Wald und Natur wird mit dem Vollzug dieser Verordnung beauftragt, die am 1. Juni 2002 in Kraft tritt.
 
 2002_041
 
@@ -68,18 +68,26 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.05.2002 | Erlass | Grunderlass | 01.06.2002 | 2002_041 |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
 | 27.05.2014 | Art. 2 | geändert | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, e) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.05.2002 | 01.06.2002 | 2002_041 |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 2 Abs. 2, e) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.94 eingeordnet.
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
