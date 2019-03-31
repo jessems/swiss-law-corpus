@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Verordnung vom 26. Januar 2011 über die Unternehmens-Identifikationsnummer (UIDV)"
 short: "UIDV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20180101-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 431.031
 
 (UIDV)
-vom 26. Januar 2011 (Stand am 1. Januar 2018)
+vom 26. Januar 2011 (Stand am 1. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. Juni 20101 über die
@@ -115,6 +115,9 @@ werden.
 3 Das BFS prüft, ob die Daten vollständig sind und ob keine Dublette vorliegt. Liegt
 
 eine Dublette vor, so meldet es den betroffenen UID-Stellen die bestehende UID.
+4 Es kann Angaben über Mutationen in den Registern nach Artikel 3 Absatz 1 bear-
+
+beiten, soweit dies für die einwandfreie Identifizierung von UID-Einheiten erforderlich ist. Der Zugriff auf die Daten des Mehrwertsteuerregisters erfolgt mittels Ab-
 
 5
 6
@@ -131,6 +134,9 @@ SR 832.20
 Unternehmens-Identifikationsnummer. V
 
 431.031
+
+rufverfahren. Daten, die nicht in Artikel 9 aufgeführt sind, werden nicht ins
+UID-Register aufgenommen.8
 
 2. Abschnitt: UID und UID-Ergänzung
 Art. 5
@@ -159,7 +165,7 @@ Zuweisung der UID
 1 Das BFS weist die UID unverzüglich der neuen UID-Einheit zu.
 2 Das BFS oder eine von ihm bezeichnete UID-Stelle teilt der UID-Einheit die ihr
 
-zugewiesene UID mit und informiert sie über deren Bedeutung und die damit zusammenhängenden Rechte und Pflichten.8
+zugewiesene UID mit und informiert sie über deren Bedeutung und die damit zusammenhängenden Rechte und Pflichten.9
 Art. 7
 
 Weiterführung der UID
@@ -181,6 +187,9 @@ UID-Ergänzung
 
 1 Die UID-Ergänzung für das Handelsregister lautet:
 
+8
+9
+
 a.
 
 deutsch «HR»;
@@ -192,6 +201,17 @@ französisch «RC»;
 c.
 
 italienisch «RC».
+
+Eingefügt durch Ziff. II 1 der V vom 8. März 2019, in Kraft seit 1. April 2019
+(AS 2019 911).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6651).
+
+3
+
+431.031
+
+Statistik
 
 2 Die UID-Ergänzung für das Mehrwertsteuerregister lautet:
 
@@ -208,18 +228,6 @@ c.
 italienisch «IVA».
 
 3 Die UID-Ergänzung wird der UID nachgestellt.
-
-8
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6651).
-
-3
-
-431.031
-
-Statistik
-
 4 Die Führung der UID-Ergänzung in den Datensammlungen der UID-Stellen ist
 
 freiwillig.
@@ -227,7 +235,7 @@ freiwillig.
 
 Ergänzung durch die UID-Einheiten freiwillig.
 
-2a. Abschnitt:9 Einheitliche internationale Identifikationsnummer
+2a. Abschnitt:10 Einheitliche internationale Identifikationsnummer
 Art. 8a
 
 Aufbau der einheitlichen internationalen Identifikationsnummer
@@ -279,12 +287,7 @@ Kosten
 jährlich in Abhängigkeit des vom BFS zu bezahlenden Jahresbeitrags an die GLEIF,
 der Anzahl LEI-Zuweisungs- und Erneuerungsgesuche und der Betriebskosten des
 Systems.
-2 Die Summe der jährlich vom BFS erhobenen Einnahmen ohne Mehrwertsteuer für
-
-die Zuweisung und die Erneuerung der LEI muss der Summe der jährlichen Beitragszahlung an die GLEIF und der Betriebskosten des Systems des BFS entsprechen.
-3 Das BFS publiziert die Ansätze auf seiner Internetseite.
-
-9
+10
 
 4
 
@@ -294,6 +297,11 @@ Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
 Unternehmens-Identifikationsnummer. V
 
 431.031
+
+2 Die Summe der jährlich vom BFS erhobenen Einnahmen ohne Mehrwertsteuer für
+
+die Zuweisung und die Erneuerung der LEI muss der Summe der jährlichen Beitragszahlung an die GLEIF und der Betriebskosten des Systems des BFS entsprechen.
+3 Das BFS publiziert die Ansätze auf seiner Internetseite.
 
 3. Abschnitt: UID-Register
 Art. 9
@@ -315,7 +323,7 @@ c.
 
 Kategorie der UID-Einheit;
 
-d.10
+d.11
 
 die folgenden Identifikationsnummern:
 1. Authorised Economic Operator (AEO),
@@ -359,7 +367,7 @@ UID-Stellen, die Daten zur UID-Einheit gemeldet haben;
 m. massgebende UID einer gelöschten Dublette.
 2 Als Systemmerkmale werden im UID-Register geführt:
 
-10
+11
 
 a.
 
@@ -372,8 +380,15 @@ UID und Bezeichnung der für die Meldung massgebenden UID-Stelle;
 c.
 
 Datum der letzten Änderung im UID-Register;
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3675).
 
+5
+
+431.031
 d.
+
+Statistik
 
 UID-Stelle, die die letzte Änderung von Daten der UID-Einheit gemeldet
 hat;
@@ -389,15 +404,6 @@ UID-Stelle, die eine UID-Einheit zur Löschung angemeldet hat;
 g.
 
 Sperrung des Zugangs zu den UID-Daten;
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
-(AS 2014 3675).
-
-5
-
-431.031
-
-Statistik
 
 h.
 
@@ -464,6 +470,12 @@ die AHV-Ausgleichskassen.
 
 an die in ihren Registern geführten Einheiten beantragen, wenn sie diese Nummern
 für die Registerführung benötigen.
+6
+
+Unternehmens-Identifikationsnummer. V
+
+431.031
+
 3 Die UID-Stellen geben dem BFS mindestens Name, Firma oder Bezeichnung und
 
 Adresse der Administrativeinheit an.
@@ -473,13 +485,6 @@ Umwandlung einer Administrativeinheit in eine UID-Einheit
 (Art. 4 Abs. 1 UIDG)
 
 1 Eine Administrativeinheit kann in eine UID-Einheit umgewandelt werden.
-
-6
-
-Unternehmens-Identifikationsnummer. V
-
-431.031
-
 2 Dabei wird ihr eine aus dem Präfix «CHE» und dem numerischen Teil der bishe-
 
 rigen Administrativnummer gebildete UID zugewiesen.
@@ -528,7 +533,13 @@ zuständigen kantonalen Handelsregister anmelden.
 4 Die Administrativeinheiten können Auskunft über ihre Daten und deren Berichti-
 
 gung bei der UID-Stelle verlangen, deren Register ihre Daten enthält.
+
+7
+
+431.031
 Art. 18
+
+Statistik
 
 Einsichtsrecht der UID-Einheiten
 
@@ -538,13 +549,7 @@ UID-Einheiten nach Artikel 11 Absatz 3 UIDG einsehen.
 2 Sie können ihre eigenen UID-Daten über einen gesicherten Internetzugang einse-
 
 hen.
-
-7
-
-431.031
 Art. 19
-
-Statistik
 
 Einsichtsrecht der UID-Stellen
 
@@ -553,7 +558,7 @@ Einsichtsrecht der UID-Stellen
 sehen.
 2 Die UID-Stelle des Fürstentums Liechtenstein hat lediglich Zugriff auf die Daten
 
-der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.11
+der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.12
 Art. 20
 
 Bekanntgabe der UID bei Sammelabfragen
@@ -572,7 +577,7 @@ Einheiten bereits in ihren Datensammlungen führen.
 öffentlich zugänglich sind.
 5 Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich
 
-nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 200312 über die Gebühren
+nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 200313 über die Gebühren
 und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des
 Bundes.
 Art. 21
@@ -591,19 +596,9 @@ len zur Verfügung.
 
 Daten werden nach den technischen und organisatorischen Vorgaben des
 Bundes übermittelt.
-Art. 22
 
-Aufbewahrung von Daten zu gelöschten UID-Einheiten und
-Administrativeinheiten
-(Art. 12 UIDG)
-
-1 Daten von als gelöscht gekennzeichneten UID-Einheiten und Administrativeinhei-
-
-ten werden vom Zeitpunkt der Löschung an höchstens 30 Jahre aufbewahrt. Das
-Einsichtsrecht der UID-Stellen bleibt während der Aufbewahrungsdauer bestehen.
-
-11
 12
+13
 
 8
 
@@ -613,8 +608,18 @@ SR 431.09
 
 Unternehmens-Identifikationsnummer. V
 
+Art. 22
+
 431.031
 
+Aufbewahrung von Daten zu gelöschten UID-Einheiten und
+Administrativeinheiten
+(Art. 12 UIDG)
+
+1 Daten von als gelöscht gekennzeichneten UID-Einheiten und Administrativeinhei-
+
+ten werden vom Zeitpunkt der Löschung an höchstens 30 Jahre aufbewahrt. Das
+Einsichtsrecht der UID-Stellen bleibt während der Aufbewahrungsdauer bestehen.
 2 Das BFS bietet die zur Vernichtung vorgesehenen Daten dem Bundesarchiv zur
 
 Archivierung an und vernichtet die Daten anschliessend.
@@ -679,6 +684,13 @@ Art. 25
 Die kantonale Koordinationsstelle nach Artikel 18 UIDG nimmt Informations-,
 Koordinations- und Planungsaufgaben wahr und berichtet dem BFS über den Stand
 der Einführung.
+
+9
+
+431.031
+
+Statistik
+
 Art. 26
 
 Übergangsbestimmungen zur Änderung der Handelsregisternummer
@@ -690,13 +702,6 @@ die UID aufgrund der im Betriebs- und Unternehmensregister registrierten Daten z
 2 Es meldet die UID den zuständigen kantonalen Handelsregisterämtern, dem Eid-
 
 genössischen Amt für das Handelsregister und dem Schweizerischen Handelsamtsblatt.
-
-9
-
-431.031
-
-Statistik
-
 3 Das Schweizerische Handelsamtsblatt publiziert die UID der aktiven im Handels-
 
 register eingetragenen Rechtseinheiten ausschliesslich in elektronischer Form. Es
@@ -717,9 +722,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…13
+…14
 
-13
+14
 
 Die Änderungen können unter AS 2011 533 konsultiert werden.
 
