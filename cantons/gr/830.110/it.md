@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52078/it"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/52081/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza relativa alla legge concernente l'Assicurazione
 fabbricati nel Cantone dei Grigioni (O relativa alla legge
 sull'Assicurazione fabbricati, OLAFab)
-del 26 ottobre 2010 (stato 1 gennaio 2018)
+del 26 ottobre 2010 (stato 1 aprile 2019)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -35,12 +35,9 @@ a) * pressione della montagna, effetto dell'umidità, cattivo terreno di costruz
 scivolamento permanente, assestamento del terreno, scorrimento della neve;
 b)
 canalizzazioni di dimensioni insufficienti, ristagno nelle canalizzazioni
-all'interno e all'esterno del fabbricato, rotture di condotte all'interno e all'ester no del fabbricato, infiltrazioni di acqua attraverso tetti e pareti perimetrali, acque freatiche, riflussi di acqua, danni causati dal gelo, formazione di ghiaccio
+all'interno e all'esterno del fabbricato, rotture di condotte all'interno e all'esterno del fabbricato, infiltrazioni di acqua attraverso tetti e pareti perimetrali, acque freatiche, riflussi di acqua, danni causati dal gelo, formazione di ghiaccio
 sui tetti;
-c)
-movimenti del terreno provocati dall'intervento umano oppure altri effetti
-umani diretti o indiretti, lavoro o costruzione difettosi, fondamenta inadeguate, manutenzione lacunosa del fabbricato, scivolamento di neve e ghiaccio da
-tetti privi di appropriate strutture di trattenuta.
+
 1)
 
 CSC 110.100
@@ -50,6 +47,31 @@ CSC 110.100
 1
 
 830.110
+c)
+
+movimenti del terreno provocati dall'intervento umano oppure altri effetti
+umani diretti o indiretti, lavoro o costruzione difettosi, fondamenta inadeguate, manutenzione lacunosa del fabbricato, scivolamento di neve e ghiaccio da
+tetti privi di appropriate strutture di trattenuta.
+
+Art. 2a *
+Rischi assicurati nell'assicurazione contro i danni della natura
+1
+Danni dovuti a uno scivolamento permanente vengono indennizzati se:
+a)
+la velocità di scivolamento nell'area interessata aumenta;
+b)
+la velocità di movimento dello scivolamento permanente presenta un'intensità
+elevata;
+c)
+l'area viene attribuita alla zona di pericolo rossa per processi di scivolamento
+o rimane attribuita ad essa;
+d)
+il fabbricato ha subito un danno totale;
+e)
+il fabbricato è stato demolito; e
+f)
+il fabbricato non viene ripristinato in una zona di pericolo rossa.
+
 3. Oggetto ed estensione dell'assicurazione
 Art. 3
 
@@ -77,8 +99,13 @@ i beni mobili;
 d)
 le spese addizionali causate da una ricostruzione accelerata dovuta a ragioni
 d'esercizio;
+
+2
+
+830.110
 e)
-i lavori di estrazione, di scavo e di trivellazione, di pianificazione e di sistema zione dei dintorni, di rafforzamento del terreno, le fondamenta speciali, gli impianti edili e le condotte all'esterno del fabbricato, le tasse d'allacciamento.
+
+i lavori di estrazione, di scavo e di trivellazione, di pianificazione e di sistemazione dei dintorni, di rafforzamento del terreno, le fondamenta speciali, gli impianti edili e le condotte all'esterno del fabbricato, le tasse d'allacciamento.
 2
 L'Assicurazione fabbricati disciplina i dettagli dell'appartenenza delle parti di fabbricato, delle installazioni e delle attrezzature all'assicurazione fabbricati o all'assicurazione per beni mobili.
 Art. 5
@@ -94,11 +121,8 @@ Art. 6
 1
 …*
 
-2
-
 Oggetti simili a fabbricati
 
-830.110
 Art. 7
 Franchigia
 1
@@ -153,15 +177,18 @@ Art. 8 *
 
 …
 
+3
+
+830.110
 Art. 9
 Esclusione
 1
 Se si può pretendere dal proprietario l'eliminazione di una minaccia particolarmente grave, l'esclusione può essere decisa solo dopo che il proprietario è stato invitato
 senza successo a porre rimedio alla situazione di rischio entro un termine adeguato. *
 2
-In casi particolari con rischio importante l'esclusione può essere decisa immediata mente.
+In casi particolari con rischio importante l'esclusione può essere decisa immediatamente.
 3
-Fabbricati con un valore attuale del 30 percento e inferiore vengono esclusi dai rischi di danni causati da vento tempestoso e pressione della neve.
+Fabbricati con un valore attuale del 30 percento e inferiore vengono esclusi dai ri schi di danni causati da vento tempestoso e pressione della neve.
 4
 …*
 
@@ -173,10 +200,6 @@ Il rinnovo di un fabbricato è sostanziale se in seguito a ciò il valore di ass
 2
 Il valore del fabbricato è sostanzialmente diminuito se il valore di assicurazione è
 diminuito di oltre il 20 percento.
-
-3
-
-830.110
 Art. 11
 Eccezioni all'assicurazione del valore a nuovo
 1
@@ -200,6 +223,10 @@ Determinazione del valore di assicurazione senza valutazione ufficiale *
 Senza valutazione ufficiale possono essere ammessi all'assicurazione i seguenti
 fabbricati o possono essere stabiliti i relativi nuovi valori di assicurazione: *
 a) * …
+
+4
+
+830.110
 b) * costruzioni annesse, trasformazioni, rinnovi o ampliamenti con costi incrementanti il valore pari ad al massimo 100 000 franchi, indipendentemente dal
 valore del fabbricato;
 c) * costruzioni annesse, trasformazioni, rinnovi o ampliamenti con costi incrementanti il valore pari ad al massimo 500 000 franchi, nella misura in cui i costi non superino il 20 per cento del valore a nuovo indicizzato dell'ultima valutazione ufficiale.
@@ -219,9 +246,6 @@ Rischio di danni della natura
 Un rischio di danni della natura è considerato probabile per fabbricati nelle zone di
 pericolo 1 (zona di pericolo rossa) e 2 (zona di pericolo blu), nonché in regioni con
 danni della natura considerevoli (zone gialle nelle carte dei pericoli).
-4
-
-830.110
 Art. 15b *
 Misure di prevenzione
 1
@@ -241,7 +265,12 @@ Contributi per misure di prevenzione facoltative
 Sono computabili le spese che corrispondono a quanto previsto dalle opere specialistiche "Wegleitung Objektschutz gegen gravitative Naturgefahren" e "Wegleitung
 Objektschutz gegen meteorologische Naturgefahren" dell'associazione delle Assicurazioni fabbricati cantonali nonché alle regole riconosciute dell'arte edilizia e che
 sono economiche.
+
+5
+
+830.110
 2
+
 Sono economiche le misure i cui costi ammontano al massimo al 75 per cento dei
 costi legati al danno che si può verificare nell'ubicazione del fabbricato. La verifica
 dell'economicità di una misura viene effettuata in base al metodo "prevent building"
@@ -268,10 +297,6 @@ Art. 17
 1
 Fanno parte della classe A tutti i fabbricati le cui pareti perimetrali portanti sono
 combustibili per al massimo un terzo. *
-
-5
-
-830.110
 Art. 18
 3. classe dei fabbricati B *
 1
@@ -293,6 +318,10 @@ c) * …
 2
 L'Assicurazione fabbricati indica nelle disposizioni complementari all'ordinanza i
 fabbricati gravati da un premio per il rischio elementare. *
+
+6
+
+830.110
 Art. 21
 
 Premi
@@ -325,11 +354,9 @@ c) * …
 4
 …*
 Art. 24 *
-6
 
 …
 
-830.110
 Art. 25 *
 
 …
@@ -346,6 +373,10 @@ Scadenza
 Il premio deve essere corrisposto entro 30 giorni a decorrere dalla data di emissione della fattura, compresa la tassa di prevenzione.
 2
 In caso di ritardo nel pagamento l'Assicurazione fabbricati può addebitare un interesse di mora, nonché tasse di sollecito e di incasso conformemente alle aliquote stabilite dal Dipartimento delle finanze e dei comuni. *
+
+7
+
+830.110
 Art. 28
 Premio per l'assicurazione di fabbricati in costruzione
 1
@@ -364,7 +395,7 @@ Debitore del premio *
 1
 …*
 2
-Se il fabbricato è di proprietà di più persone, queste ultime nominano un rappresentante competente per la fatturazione. In caso di omissione sarà l'Assicurazione fab bricati a nominare un rappresentante. *
+Se il fabbricato è di proprietà di più persone, queste ultime nominano un rappresentante competente per la fatturazione. In caso di omissione sarà l'Assicurazione fabbricati a nominare un rappresentante. *
 3
 …*
 
@@ -373,12 +404,8 @@ Art. 30
 Accertamento del danno
 1
 Se almeno la metà di un fabbricato è danneggiata, il danno viene accertato sulla
-base dei resti ancora utilizzabili. Nella valutazione dei resti utilizzabili è determinan te la misura in cui questi potrebbero essere utilizzati per la ricostruzione di un fabbricato dello stesso genere.
-7
-
-830.110
+base dei resti ancora utilizzabili. Nella valutazione dei resti utilizzabili è determinante la misura in cui questi potrebbero essere utilizzati per la ricostruzione di un fabbricato dello stesso genere.
 2
-
 L'Ufficio per le valutazioni immobiliari sostiene l'Assicurazione fabbricati in caso
 di sinistri medi e gravi. Esso accetta notifiche dall'Assicurazione fabbricati per danni
 assicurati, le verifica ed elabora i sinistri. L'indennizzo si conforma alle aliquote di
@@ -391,8 +418,12 @@ Art. 31
 Mancato ripristino e modifica della destinazione
 1
 In caso di sinistro, l'Assicurazione fabbricati può adeguare il valore attuale del fabbricato al deprezzamento, se l'ultima valutazione ufficiale risale a più di tre anni prima. *
+8
+
+830.110
 2
-Un fabbricato è considerato ricostruito all'incirca nelle stesse dimensioni se vengo no ricostruiti almeno i tre quarti della cubatura.
+
+Un fabbricato è considerato ricostruito all'incirca nelle stesse dimensioni se vengono ricostruiti almeno i tre quarti della cubatura.
 Art. 32
 Franchigia generale
 1
@@ -416,10 +447,6 @@ Diritto transitorio
 La suddivisione dei fabbricati in classi di fabbricati avvenuta sulla base delle di sposizioni esecutive di diritto previgente e l'attribuzione di un premio per il rischio
 elementare ai fabbricati rimangono valide fino a nuova valutazione del rischio da
 parte dell'Assicurazione fabbricati. *
-
-8
-
-830.110
 Art. 34a *
 
 Regolamentazione transitoria relativa alla revisione parziale del 25
@@ -445,18 +472,21 @@ c)
 dalla prossima stima di revisione.
 2
 
+9
+
+830.110
 Art. 35
 Abrogazione del diritto previgente
 1
-La presente ordinanza entra in vigore insieme alla legge concernente l'assicurazio ne fabbricati nel Cantone dei Grigioni del 15 giugno 20101).
+La presente ordinanza entra in vigore insieme alla legge concernente l'assicurazione fabbricati nel Cantone dei Grigioni del 15 giugno 20101).
 2
 …*
 
 1)
 
-CSC 830.100; 1° gennaio 2011
+10
 
-9
+CSC 830.100; 1° gennaio 2011
 
 830.110
 
@@ -524,8 +554,6 @@ Decisione
 26.09.2017
 26.09.2017
 
-10
-
 Entrata in vigore
 01.01.2011
 01.01.2015
@@ -764,157 +792,6 @@ Rimando AGS
 2015-020
 2015-020
 2015-020
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-
-830.110
-Decisione
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-26.09.2017
-
-Entrata in vigore
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Elemento
-Art. 13
-Art. 13 cpv. 1
-Art. 13 cpv. 1, a)
-Art. 13 cpv. 1, b)
-Art. 13 cpv. 1, c)
-Art. 15
-Titolo 4a.
-Art. 15a
-Art. 15b
-Art. 15c
-Art. 16 cpv. 1
-Art. 25
-Art. 26
-Art. 27 cpv. 2
-Art. 28 cpv. 1
-Art. 28 cpv. 3
-Art. 28 cpv. 4
-Art. 29
-Art. 29 cpv. 1
-Art. 29 cpv. 3
-Art. 30 cpv. 2
-Art. 31 cpv. 1
-Art. 32 cpv. 1
-Art. 33 cpv. 1
-Art. 33 cpv. 2
-Art. 34 cpv. 1
-Art. 34b cpv. 1
-Art. 35 cpv. 2
-
-Cambiamento
-modifica titolo
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-abrogazione
-modifica titolo
-modifica
-modifica
-modifica
-abrogazione
-modifica titolo
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-
-Rimando AGS
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
 2017-033
 2017-033
 2017-033
@@ -931,11 +808,170 @@ Rimando AGS
 11
 
 830.110
+Decisione
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+26.09.2017
+06.08.2019
+
+12
+
+Entrata in vigore
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.04.2019
+
+Elemento
+Art. 13
+Art. 13 cpv. 1
+Art. 13 cpv. 1, a)
+Art. 13 cpv. 1, b)
+Art. 13 cpv. 1, c)
+Art. 15
+Titolo 4a.
+Art. 15a
+Art. 15b
+Art. 15c
+Art. 16 cpv. 1
+Art. 25
+Art. 26
+Art. 27 cpv. 2
+Art. 28 cpv. 1
+Art. 28 cpv. 3
+Art. 28 cpv. 4
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 3
+Art. 30 cpv. 2
+Art. 31 cpv. 1
+Art. 32 cpv. 1
+Art. 33 cpv. 1
+Art. 33 cpv. 2
+Art. 34 cpv. 1
+Art. 34b cpv. 1
+Art. 35 cpv. 2
+Art. 2a
+
+Cambiamento
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+introduzione
+
+Rimando AGS
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2019-016
+
+830.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 2 cpv. 1, a)
+Art. 2a
 Art. 3 cpv. 1, a)
 Art. 3 cpv. 1, b)
 Art. 3 cpv. 1, c)
@@ -994,13 +1030,11 @@ Art. 23 cpv. 1, a)
 Art. 23 cpv. 1, b)
 Art. 23 cpv. 1, c)
 Art. 23 cpv. 2
-Art. 23 cpv. 3
-
-12
 
 Decisione
 26.10.2010
 26.09.2017
+06.08.2019
 26.09.2017
 30.06.2015
 30.06.2015
@@ -1033,7 +1067,6 @@ Decisione
 26.09.2017
 25.11.2014
 26.09.2017
-25.11.2014
 25.11.2014
 25.11.2014
 25.11.2014
@@ -1064,6 +1097,7 @@ Decisione
 Entrata in vigore
 01.01.2011
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2016
 01.01.2016
@@ -1096,7 +1130,6 @@ Entrata in vigore
 01.01.2018
 01.01.2015
 01.01.2018
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1127,6 +1160,7 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+introduzione
 modifica
 modifica
 introduzione
@@ -1181,7 +1215,6 @@ modifica
 modifica
 abrogazione
 modifica
-abrogazione
 abrogazione
 abrogazione
 abrogazione
@@ -1189,6 +1222,7 @@ abrogazione
 
 Rimando AGS
 2017-033
+2019-016
 2017-033
 2015-020
 2015-020
@@ -1221,7 +1255,6 @@ Rimando AGS
 2017-033
 2014-032
 2017-033
-2014-032
 2014-032
 2014-032
 2014-032
@@ -1249,8 +1282,11 @@ Rimando AGS
 2014-032
 2014-032
 
+13
+
 830.110
 Elemento
+Art. 23 cpv. 3
 Art. 23 cpv. 4
 Art. 24
 Art. 25
@@ -1280,7 +1316,10 @@ Art. 34b
 Art. 34b cpv. 1
 Art. 35 cpv. 2
 
+14
+
 Decisione
+25.11.2014
 25.11.2014
 25.11.2014
 26.09.2017
@@ -1313,6 +1352,7 @@ Decisione
 Entrata in vigore
 01.01.2015
 01.01.2015
+01.01.2015
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1341,6 +1381,7 @@ Entrata in vigore
 01.01.2018
 
 Cambiamento
+abrogazione
 abrogazione
 abrogazione
 abrogazione
@@ -1373,6 +1414,7 @@ abrogazione
 Rimando AGS
 2014-032
 2014-032
+2014-032
 2017-033
 2017-033
 2017-033
@@ -1399,5 +1441,3 @@ Rimando AGS
 2015-020
 2017-033
 2017-033
-
-13
