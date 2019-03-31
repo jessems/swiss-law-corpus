@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/5456/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/5987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'exécution de dispositions fédérales sur la protection de l'air
 
-du 23.06.1992 (version entrée en vigueur le 01.01.2009)
+du 23.06.1992 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -34,7 +34,7 @@ Arrête:
 - a) le Conseil d'Etat,
 - b) la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction),
 - c) le Service de l'environnement (ci-après: le Service),
-- c<sup>bis</sup> ) le Service des forêts et de la faune,
+- c<sup>bis</sup> ) le Service des forêts et de la nature,
 - c<sup>ter</sup> ) l'Institut agricole de l´Etat de Fribourg (IAG),
 - d) les communes.
 
@@ -66,7 +66,7 @@ Arrête:
 
 ###### Art. 4b
 
-<sup>1</sup> Le Service des forêts et de la faune est compétent pour ce qui a trait à l'incinération de déchets naturels provenant des forêts. Il en assure le contrôle et peut délivrer des autorisations au sens de l'article 26b OPair.
+<sup>1</sup> Le Service des forêts et de la nature est compétent pour ce qui a trait à l'incinération de déchets naturels provenant des forêts. Il en assure le contrôle et peut délivrer des autorisations au sens de l'article 26b OPair.
 
 <sup>2</sup> L'IAG, qui fait office de service phytosanitaire cantonal au sens de la législation fédérale, ordonne l'incinération de déchets naturels provenant des champs et jardins lorsque aucun autre mode d'élimination n'est admissible d'un point de vue phytosanitaire (art. 26b al. 2 OPair).
 
@@ -111,6 +111,8 @@ BL/AGS 1992 f 263 / d 263
 | 30.09.2008 | Art. 3 | modifié | 01.01.2009 | 2008_104 |
 | 30.09.2008 | Art. 4a | modifié | 01.01.2009 | 2008_104 |
 | 30.09.2008 | Art. 4b | introduit | 01.01.2009 | 2008_104 |
+| 02.04.2019 | Art. 1 al. 1, c<sup>bis</sup> ) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 4b al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -122,6 +124,7 @@ BL/AGS 1992 f 263 / d 263
 | Art. 1 | modifié | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 al. 1, c<sup>bis</sup> ) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
 | Art. 4 | modifié | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
@@ -130,4 +133,5 @@ BL/AGS 1992 f 263 / d 263
 | Art. 4a | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4a | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
 | Art. 4b | introduit | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 4b al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 7 | abrogé | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
