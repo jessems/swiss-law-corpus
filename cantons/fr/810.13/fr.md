@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5438/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.13/versions/5983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les produits chimiques
 
 (OCChim)
 
-du 21.11.2017 (version entrée en vigueur le 01.01.2018)
+du 21.11.2017 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
 
 - a) le Service de l'environnement;
 - b) le Service de la sécurité alimentaire et des affaires vétérinaires;
-- c) le Service des forêts et de la faune;
+- c) le Service des forêts et de la nature;
 - d) l'Institut agricole de l'Etat de Fribourg;
 - e) le Service public de l'emploi ou l'organe d'exécution compétent au sens de la loi sur l'assurance-accidents;
 - f) le Service du médecin cantonal;
@@ -64,9 +64,9 @@ Arrête:
 
 <sup>1</sup> Le Service de la sécurité alimentaire et des affaires vétérinaires assure l'application de toutes les dispositions relatives au contrôle de la mise sur le marché et aux annonces en cas de vol, de perte ou de mise sur le marché par erreur de produits chimiques.
 
-###### Art. 5 Service des forêts et de la faune
+###### Art. 5 Service des forêts et de la nature
 
-<sup>1</sup> Le Service des forêts et de la faune assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
+<sup>1</sup> Le Service des forêts et de la nature assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
 
 ###### Art. 6 Institut agricole de l'Etat de Fribourg
 
@@ -142,9 +142,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.11.2017 | Acte | acte de base | 01.01.2018 | 2017_093 |
+| 02.04.2019 | Art. 2 al. 1, c) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 | titre modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.11.2017 | 01.01.2018 | 2017_093 |
+| Art. 2 al. 1, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
