@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/102677/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/102685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2019)
+du 02.11.2011 (état au 01.04.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -78,6 +78,11 @@ la prévoyance sociale (SAP) autorise par voie de décision une commune à porte
 
 L’autorisation est en général établie pour une durée de quatre ans.
 
+3
+
+L’admission à la compensation des charges des dépenses encourues pour
+les prestations d’accueil extrafamilial selon le système des bons de garde fait
+l’objet d’une autorisation unique. *
 Art. 4
 2. Adaptation et révocation
 1
@@ -354,7 +359,7 @@ les enfants requérant un encadrement particulier. *
 Art. 20
 Organisations d’accueil familial de jour
 1
-Les organisations d’accueil familial de jour assurent la prise en charge régu lière d’enfants au sein des familles d’accueil qu’elles emploient et garantissent
+Les organisations d’accueil familial de jour assurent la prise en charge régulière d’enfants au sein des familles d’accueil qu’elles emploient et garantissent
 un accompagnement professionnel à ces dernières.
 2
 
@@ -407,7 +412,18 @@ des cours de perfectionnement sont organisés à l’intention des personnes
 s’occupant de la coordination ainsi que des familles d’accueil et qu’ils sont
 suivis par ces dernières.
 
-2.3 Emoluments
+2.3 Emoluments et bons de garde *
+Art. 20a *
+1
+Les articles 8 à 11 ne s’appliquent au système des bons de garde que s’il y
+est explicitement fait référence.
+2
+
+Les dispositions de la sous-section 2.3.1 ne s’appliquent à celles de la soussection 2.3.2 que s'il y est explicitement fait référence.
+3
+
+L’accueil extrafamilial est subventionné par les pouvoirs publics, soit par le
+système des émoluments, soit par celui des bons de garde.
 Art. 21
 Principe
 1
@@ -442,7 +458,13 @@ a
 
 du ou des parents vivant sous le même toit que l’enfant pris en charge
 ainsi que des enfants envers lesquels il ou ils ont une obligation d’entretien et
+
+9
+
+860.113
+
 b
+
 des enfants ne vivant pas sous le même toit que leurs parents dès lors
 que la déduction au sens de l’article 40, alinéas 3 et 4 de la loi du 21 mai
 2000 sur les impôts (LI)1) leur est applicable.
@@ -450,15 +472,6 @@ que la déduction au sens de l’article 40, alinéas 3 et 4 de la loi du 21 mai
 Le ou la partenaire d’un des parents au sens de l’article 24, alinéas 2 et 3 est
 également considérée comme membre de la famille dès lors que son revenu
 est pris en compte pour le calcul du tarif.
-
-1)
-
-RSB 661.11
-
-9
-
-860.113
-
 Art. 24
 
 Revenu déterminant
@@ -490,18 +503,28 @@ ou laquelle il est marié, lié par un partenariat enregistré ou vit en concubi
 Le revenu et la fortune du concubin ou de la concubine sont pris en compte si
 les partenaires ont des enfants en commun ou si leur relation dure depuis plus
 de cinq ans.
+
+2.3.1 Emoluments *
 Art. 25
 2. Déductions
 1
 Les contributions d’entretien versées ainsi qu’une somme forfaitaire par
 membre de la famille sont déduites du revenu imputable à hauteur de *
-a * 3840 francs pour une famille de trois personnes,
-b * 6020 francs pour une famille de quatre personnes,
-c * 7110 francs pour une famille de cinq personnes,
-d * 7660 francs pour une famille de six personnes ou plus.
+a * 3800 francs pour une famille de trois personnes,
+b * 6000 francs pour une famille de quatre personnes,
+c * 7000 francs pour une famille de cinq personnes,
+d * 7700 francs pour une famille de six personnes ou plus.
 2
 Le montant des forfaits déductibles est déterminé par la taille actuelle de la
 famille. *
+1)
+
+RSB 661.11
+
+860.113
+
+10
+
 Art. 26
 3. Attestation
 1
@@ -514,11 +537,6 @@ des pièces justificatives afin de contrôler l’exactitude des données.
 
 Conformément à l’article 8c, alinéa 3 LASoc, ils peuvent vérifier l’exactitude
 des données auprès des autorités fiscales.
-
-860.113
-
-10
-
 4
 
 Si les contrôles révèlent des différences par rapport aux données indiquées
@@ -538,10 +556,9 @@ Le revenu imputable et le montant des déductions pour les contributions d’ent
 l’année civile ayant précédé l’établissement du tarif selon l’alinéa 1. *
 3
 
-Si le revenu déterminant de l’année civile en cours sans déduction liée à la
-taille de la famille est inférieur de plus de 20 pour cent au revenu déterminant
-pour le tarif actuellement appliqué sans ladite déduction, le calcul est effectué
-sur la base de ce changement à partir du début du mois suivant sa survenance, pour autant que les parents en fassent la demande. *
+Si le revenu déterminant de l’année civile en cours sans déduction forfaitaire
+liée à la taille de la famille est inférieur de plus de 20 pour cent au revenu dé terminant pour l’année civile précédente sans ladite déduction, le calcul est effectué sur cette base, pour autant que les parents en fassent la demande.
+L’adaptation est effective le mois suivant la remise de l’ensemble des justificatifs. *
 4
 
 En cas de réduction ou d'augmentation de la famille, les émoluments sont
@@ -556,22 +573,22 @@ d’accueil.
 
 Les émoluments sont dus même si le nombre de jours ou d’heures de présence de l’enfant est, pour des motifs imputables à l’enfant ou à ses parents,
 inférieur au nombre convenu.
-Art. 29
-Tarifs minimal et maximal
-1
-Le tarif minimal est facturé jusqu'à un revenu déterminant de 43'400 francs. Il
-se monte à 0,77 franc par heure de prise en charge en garderie et en famille
-d'accueil. *
-2
-
-Le tarif maximal est facturé à partir d'un revenu déterminant de 161'880
-francs. Il se monte à 12,15 francs par heure en garderie et à 9,34 francs par
-heure en famille d'accueil. *
 
 11
 
 860.113
 
+Art. 29
+Tarifs minimal et maximal
+1
+Le tarif minimal est facturé jusqu'à un revenu déterminant de 43'000 francs. Il
+se monte à 0,77 franc par heure de prise en charge en garderie et en famille
+d'accueil. *
+2
+
+Le tarif maximal est facturé à partir d'un revenu déterminant de 160'000
+francs. Il se monte à 12,15 francs par heure en garderie et à 9,34 francs par
+heure en famille d'accueil. *
 Art. 30
 Calcul du tarif
 1
@@ -612,6 +629,11 @@ d’heures effectif ou convenu.
 2
 
 L’organisation d’accueil familial de jour choisit le mode de facturation au moment de la conclusion du contrat de prise en charge.
+
+860.113
+
+12
+
 Art. 33
 Exigibilité et intérêts moratoires
 1
@@ -621,10 +643,6 @@ payés dans les 30 jours.
 
 Un intérêt moratoire de cinq pour cent est dû dès le 31e jour.
 
-860.113
-
-12
-
 Art. 34
 Adaptation des tarifs
 1
@@ -632,12 +650,472 @@ La SAP peut adapter les tarifs déterminants pour le calcul des émoluments
 selon les articles 25 et 29 avec effet au 1 er août à hauteur de l’augmentation
 des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
 
+2.3.2 Bons de garde *
+Art. 34a * Définition
+1
+Un bon de garde est une prestation financière accordée aux parents afin de
+réduire les frais d’accueil extrafamilial.
+2
+
+Les bons de garde peuvent être utilisés auprès du fournisseur de leur choix
+(garderie ou organisation d’accueil familial de jour), pour autant que celui-ci soit
+admis dans le système des bons de garde.
+3
+
+a
+b
+
+Ils sont destinés
+en principe aux enfants d’âge préscolaire et scolaire jusqu’à la fin de
+l’école enfantine,
+aux enfants d’âge scolaire ayant terminé l’école enfantine si la prise en
+charge est assurée par une famille d’accueil conformément à l’article 9,
+alinéa 2, lettre c.
+
+Art. 34b * Principes
+1
+Les bons de garde sont accordés aux parents
+a
+
+qui ont besoin d'une prise en charge extrafamiliale conformément à l’article 34d;
+b
+qui atteignent le taux d’activité minimal requis visé à l’article 34e;
+c
+dont la commune de domicile dispose de l’autorisation visée à l’article 3,
+alinéa 3.
+2
+Seuls les frais effectifs de la prise en charge pour le taux de prise en charge
+subventionné visé à l’article 34f sont couverts par le bon de garde si ce dernier
+est d’un montant plus élevé.
+3
+
+Une contribution minimale des parents est prévue pour les frais de prise en
+charge extrafamiliale.
+
+13
+
+860.113
+
+Art. 34c * Limitation des bons de garde
+1
+La commune de domicile peut limiter les bons de garde
+a
+b
+
+selon les moyens disponibles au budget,
+pour les enfants d’âge scolaire.
+2
+La commune qui limite les bons de garde selon l’alinéa 1, lettre a est tenue
+d’établir une liste d’attente.
+3
+
+Elle doit annoncer la limitation des bons avant le début d’une nouvelle période
+tarifaire.
+Art. 34d * Besoin
+1
+Ont besoin d'une prise en charge extrafamiliale les parents
+a
+b
+c
+d
+e
+
+qui exercent une activité lucrative;
+qui recherchent un emploi et sont aptes au placement et au travail;
+qui suivent une formation ou un perfectionnement professionnels;
+qui participent à un programme d’occupation et d’insertion qualifiant;
+dont l’aptitude à la prise en charge au sein de la famille est durablement
+limitée pour des raisons de santé ou
+f
+dont les enfants présentent des besoins sociaux ou linguistiques en vue
+de leur entrée à l’école obligatoire.
+2
+Les parents remplissant au moins l’une des conditions énumérées à l’alinéa
+1, lettres a à e reçoivent un bon de garde uniquement s’ils atteignent le taux
+d’activité minimal exigé. Des exceptions sont possibles dans des cas particuliers justifiés.
+3
+
+Un besoin supplémentaire est reconnu aux parents dont les enfants présentent des besoins particuliers entraînant des frais de prise en charge extraordinaires.
+4
+
+La SAP définit les conditions requises en matière de besoin au sens des alinéas 1 et 3 par voie d’ordonnance de Direction.
+Art. 34e * Taux d’activité minimal requis
+1
+En cas de besoin au sens de l’article 34d, alinéa 1, lettres a à e, le taux d’activité minimal requis pour un couple se monte à
+a
+b
+
+120 pour cent pour les enfants d’âge préscolaire,
+140 pour cent pour les enfants d’âge scolaire.
+
+860.113
+
+14
+
+2
+
+En cas de besoin au sens de l’article 34d, alinéa 1, lettres a à e, le taux d’activité minimal requis pour une personne élevant seule ses enfants se monte à
+a
+b
+
+20 pour cent pour les enfants d’âge préscolaire,
+40 pour cent pour les enfants d’âge scolaire.
+3
+En cas de besoin au sens de l’article 34d, alinéa 1, lettre f, aucun taux d’activité minimal n’est exigé.
+4
+
+La SAP définit par voie d’ordonnance de Direction les règles servant à déterminer le taux d’activité minimal requis.
+Art. 34f * Taux de prise en charge subventionné
+1
+Le taux de prise en charge subventionné correspond à la durée de prise en
+charge par mois subventionnée par un bon de garde.
+2
+
+Il est calculé en fonction du taux de prise en charge accordé au sens des articles 34g ss et du taux de prise en charge convenu avec le fournisseur de
+prestations.
+3
+
+Si l’enfant présente un besoin au sens de l’article 34d, alinéa 1, lettre f, le
+taux de prise en charge subventionné correspond au taux de prise en charge
+accordé visé à l’article 34i.
+Art. 34g *
+
+Taux de prise en charge accordé
+1. En général
+1
+Le taux de prise en charge accordé désigne la durée maximale de prise en
+charge par mois subventionnée par un bon de garde.
+2
+
+Le taux de prise en charge accordé en raison d’un besoin au sens de l’article
+34d, alinéa 1, lettre f ne peut en règle générale pas être cumulé avec le taux
+accordé en raison d’un autre besoin.
+Art. 34h *
+
+2. En raison d’un besoin au sens de l’article 34d, alinéa 1, lettres
+aàe
+1
+Le taux de prise en charge accordé en raison d’un besoin au sens de l’article
+34d, alinéa 1, lettres a à e se monte
+a
+
+pour un couple: au taux d’activité effectif, déduction faite de 100 pour cent
+et avec majoration de 20 pour cent,
+b
+pour une personne élevant seule ses enfants: au taux d’activité effectif,
+avec majoration de 20 pour cent.
+2
+La commune de domicile peut lier plus étroitement le taux de prise en charge
+accordé au taux d’activité effectif.
+
+15
+
+860.113
+
+Art. 34i * 3. En raison d’un besoin au sens de l’article 34d, alinéa 1, lettre f
+1
+Le taux de prise en charge accordé en raison d’un besoin au sens de l’article
+34d, alinéa 1, lettre f se monte à
+a
+b
+
+20 à 60 pour cent en cas de besoin social,
+40 pour cent en cas de besoin linguistique.
+2
+Il est fixé sur la base d’une évaluation et d’une recommandation d’un service
+spécialisé.
+3
+
+Les taux de prise en charge accordés visés à l’alinéa 1, lettres a et b ne
+peuvent pas être cumulés. Le taux de prise en charge accordé correspond au
+plus élevé des deux pourcentages.
+Art. 34k * Subvention par unité de prise en charge
+1
+La subvention par unité de prise en charge est fixée de manière linéaire en
+fonction du revenu déterminant des parents au sens des articles 24 et 25 et de
+la subvention maximale par unité de prise en charge selon les formules A1 indiquées à l’annexe 1a.
+2
+
+La subvention maximale par unité de prise en charge est accordée jusqu’à un
+revenu déterminant de 43'000 francs au sens des articles 24 et 25. Aucune
+subvention n’est accordée à partir d’un revenu déterminant de 160'000 francs.
+3
+
+Un besoin au sens de l’article 34d, alinéa 3 est subventionné au moyen d’un
+forfait indépendamment du revenu des parents.
+4
+
+La SAP définit par voie d’ordonnance de Direction l’unité de prise en charge
+en garderie et en famille d’accueil ainsi que le montant du forfait visé à l’alinéa
+3.
+Art. 34l * Subvention maximale par unité de prise en charge
+1
+La subvention maximale suivante est accordée aux parents d’enfants d’âge
+préscolaire de moins de douze mois:
+a
+
+150 francs pour 20 pour cent de prise en charge hebdomadaire en garderie,
+b
+12,75 francs par heure de prise en charge en famille d’accueil.
+2
+La subvention maximale suivante est accordée aux parents d’enfants d’âge
+préscolaire de douze mois ou plus:
+a
+b
+
+100 francs pour 20 pour cent de prise en charge hebdomadaire en garderie,
+8,50 francs par heure de prise en charge en famille d’accueil.
+
+860.113
+
+16
+
+3
+
+La subvention maximale suivante est accordée aux parents d’enfants d’âge
+scolaire à partir de l’entrée à l’école enfantine:
+a
+
+75 francs pour 20 pour cent de prise en charge hebdomadaire en garderie,
+b
+8,50 francs par heure de prise en charge en famille d’accueil.
+4
+La subvention maximale par unité de prise en charge est accordée aux parents bénéficiaires de l’aide sociale.
+Art. 34m * Base de calcul
+1
+Le revenu imputable au sens de l’article 24 et le montant des déductions pour
+les contributions d’entretien sont déterminés sur la base de la situation financière de l’année civile ayant précédé la nouvelle période tarifaire visée à l’article 34o, alinéa 3.
+2
+
+Si le revenu déterminant de l’année civile en cours sans déduction forfaitaire
+liée à la taille de la famille est inférieur de plus de 20 pour cent au revenu dé terminant pour l’année civile précédente sans ladite déduction, le calcul est effectué sur cette base, pour autant que les parents en fassent la demande.
+Art. 34n * Contribution minimale des parents
+1
+Les parents assument une contribution minimale
+a
+
+de 7 francs pour 20 pour cent de prise en charge hebdomadaire en garderie,
+b
+de 0,70 franc par heure de prise en charge en famille d’accueil.
+2
+Si les frais pour le taux de prise en charge subventionné ne dépassent pas ou
+pas entièrement la contribution minimale des parents visée à l’alinéa 1 après
+déduction du bon, la commune de domicile déduit la différence du montant du
+bon de garde.
+Art. 34o * Procédure
+1
+Les parents soumettent une demande d’octroi de bons de garde à leur commune de domicile.
+2
+
+Après examen de la demande, la commune statue par voie de décision sur le
+droit aux bons de garde et sur leur montant.
+3
+
+Le bon de garde est établi pour une durée déterminée et au maximum pour la
+durée de la période tarifaire. Cette dernière s’étend du 1er août au 31 juillet.
+
+17
+
+860.113
+
+4
+
+La commune de domicile établit le bon de garde pour le mois suivant le dépôt
+d’une demande complète et à partir du début de la prise en charge. Elle peut le
+faire plus tôt à titre exceptionnel, dans des cas particuliers justifiés.
+5
+
+La SAP peut régler les détails par voie d'ordonnance de Direction.
+
+Art. 34p * Obligation de collaborer
+1
+Les parents communiquent dans une déclaration spontanée les données nécessaires au calcul du montant du bon de garde et présentent les justificatifs
+requis.
+2
+
+Ils doivent en particulier fournir des informations sur
+
+a
+b
+c
+d
+e
+f
+g
+
+le besoin de prise en charge au sens de l’article 34d,
+le revenu déterminant au sens des articles 24 et 25,
+la taille de la famille au sens de l’article 23,
+l’âge de l’enfant,
+le fournisseur de prestations,
+le taux de prise en charge convenu et
+les frais pour le taux de prise en charge convenu.
+3
+La commune de domicile peut vérifier les informations fournies par les parents conformément à l’article 8c, alinéa 3 LASoc auprès des autorités fiscales
+et par l’intermédiaire de la plate-forme des systèmes des registres communaux
+(GERES) en accédant aux données requises selon la loi du 28 novembre 2006
+sur l’harmonisation des registres officiels (LReg)1).
+Art. 34q * Changement de situation
+1
+Les parents communiquent sans délai à leur commune de domicile tout changement de situation survenu après l’émission du bon de garde.
+2
+
+a
+b
+c
+d
+e
+f
+1)
+
+Le bon de garde est modifié
+si le taux de prise en charge accordé change;
+si le taux de prise en charge subventionné change;
+si les frais de prise en charge changent;
+si le revenu déterminant sans déduction forfaitaire liée à la taille de la famille change suite à une demande approuvée au sens de l’alinéa 3 ou de
+l’article 34m, alinéa 2;
+si la taille de la famille change;
+lorsque l’enfant atteint son premier anniversaire;
+RSB 152.05
+
+860.113
+
+18
+
+g
+
+si les parents changent de fournisseur de prestations ou se séparent de
+l’un d’eux;
+h
+si un contrat avec un deuxième fournisseur de prestations est conclu;
+i
+s’il existe un besoin de prise en charge supplémentaire au sens de l’article 34d, alinéa 3;
+k
+si la déclaration spontanée visée à l’article 34p, alinéa 3 est rectifiée;
+l
+si des prestations d’aide matérielle sont perçues conformément aux dispositions de la LASoc.
+3
+Si le revenu déterminant sans déduction forfaitaire liée à la taille de la famille
+durant l’année civile en cours est inférieur d’au moins 20 pour cent au revenu
+déterminant pour le tarif actuellement appliqué sans ladite déduction, les parents peuvent demander que le montant du bon soit recalculé en raison du
+changement de leur situation.
+Art. 34r * Exécution de l’adaptation
+1
+Si le changement donne lieu à une augmentation du bon, l’adaptation est effective le mois suivant la remise de l’ensemble des justificatifs requis.
+2
+
+Si le changement conduit à une diminution du bon, l’adaptation est effective le
+mois suivant sa survenance.
+3
+
+Le bon peut être adapté plus tôt dans des cas exceptionnels.
+
+4
+
+En cas de changement du taux de prise en charge subventionné dans le
+cadre du taux de prise en charge accordé, le bon de garde est adapté au moment du changement, après remise de l’ensemble des justificatifs requis.
+5
+
+Les changements visés à l’alinéa 4 peuvent être regroupés. Ils doivent avoir
+lieu au plus tard à la fin de la période tarifaire.
+Art. 34s * Suppression du bon de garde
+1
+En l’absence de besoin au sens de l’article 34d ou en cas de déménagement
+des parents hors de la commune, le bon de garde est supprimé pour la fin du
+mois.
+Art. 34t * Versement et décompte de la contribution minimale des parents
+1
+La commune de domicile verse aux fournisseurs de prestations le montant
+des bons accordés, déduction faite d’une éventuelle contribution minimale des
+parents au sens de l’article 34n, alinéa 1 pour le mois en cours.
+
+19
+
+860.113
+
+2
+
+Les fournisseurs de prestations facturent aux parents le solde des frais de
+prise en charge après déduction du montant versé par la commune de domicile.
+Art. 34u * Interruption du versement
+1
+Si l’enfant pris en charge est absent pour une durée de 30 journées civiles
+consécutives ou plus, le versement du bon de garde est interrompu.
+2
+
+Une absence pour cause de maladie ou d’accident ne justifie pas une interruption du versement.
+3
+
+Les journées civiles durant lesquelles l’enfant ne peut pas être pris en charge
+pour des raisons incombant au fournisseur de prestations ne sont pas comptabilisées comme des absences au sens de l’alinéa 1.
+4
+
+Les fournisseurs de prestations communiquent à la commune les absences
+d’enfants bénéficiant d’un bon de garde qui sont d’une durée supérieure à 30
+journées civiles consécutives.
+Art. 34v * Décompte
+1
+Les fournisseurs de prestations communiquent à la commune de domicile le
+taux de prise en charge facturé aux parents chaque mois, les frais de prise en
+charge ainsi que l’éventuelle contribution minimale des parents.
+2
+
+La commune de domicile et les fournisseurs de prestations procèdent au
+moins à un décompte à la fin de la période tarifaire et à un décompte à la fin de
+l’année civile. Les éventuels paiements compensatoires doivent être effectués
+avant que la commune porte les coûts des bons de garde à la compensation
+des charges.
+Art. 34w * Remboursement
+1
+Les contributions accordées à tort à des parents ou versées à tort à des fournisseurs de prestations parce que des données incorrectes ou incomplètes ont
+été fournies ou que des faits ont été dissimulés doivent être remboursées à la
+commune de domicile et des intérêts moratoires sont perçus.
+Art. 34x * Admission dans le système
+1
+Pour être admises dans le système des bons de garde, les offres des fournisseurs de prestations doivent
+a
+b
+
+être accessibles à tous;
+respecter la neutralité confessionnelle et politique;
+
+860.113
+
+20
+
+c
+
+prévoir une réglementation uniforme sans différence de tarif entre les enfants bénéficiant ou non d’un bon de garde;
+d
+accueillir des enfants présentant des besoins particuliers;
+e
+accepter dans la mesure de leurs possibilités les cas d’urgence sociale
+jusqu’à ce qu’une place soit trouvée dans une structure régulière et
+f
+observer les directives de l’autorité chargée d’assurer la surveillance.
+2
+Outre les conditions fixées à l’alinéa 1, les organisations d’accueil familial de
+jour doivent satisfaire aux exigences visées à l’article 20.
+3
+
+L’admission dans le système est accordée par l’OAS sur demande et après
+remise des justificatifs requis.
+4
+
+Aucun émolument n’est perçu pour la procédure d’admission dans le système.
+5
+
+Si les conditions visées à l’alinéa 1 ne sont plus remplies, l’OAS suspend l’admission dans le système.
+
 2.4 Dépenses admises à la compensation des charges
 Art. 35
 Principe
 1
 Sont admises à la compensation des charges les subventions imputables allouées aux fournisseurs de prestations par les communes, déduction faite
 d’une franchise au sens de l’article 41. *
+2
+
+Le calcul des dépenses admises à la compensation des charges dans le système des bons de garde est régi par l’article 43a. *
 Art. 36
 Subventions imputables
 1
@@ -659,6 +1137,11 @@ Coûts normatifs
 Sont considérés comme imputables les coûts normatifs fixés pour les places
 ou les heures de prise en charge consignées dans l’autorisation d’admission à
 la compensation des charges et réellement occupées ou effectuées.
+
+21
+
+860.113
+
 2
 
 Les coûts normatifs par heure et par enfant se montent, pour un maximum de
@@ -673,11 +1156,6 @@ moins 235 jours par année.
 
 Si les structures d’accueil ont des horaires réduits, les coûts normatifs sont
 abaissés au prorata des heures d’ouverture.
-
-13
-
-860.113
-
 Art. 38
 Recettes
 1
@@ -712,6 +1190,11 @@ Forfait pour la couverture du risque en cas d’occupation incomplète
 Les subventions imputables pour la couverture du risque en cas d’occupation
 incomplète se montent à cinq pour cent au maximum des coûts normatifs pour
 les places non occupées.
+
+860.113
+
+22
+
 2
 
 Le forfait pour la couverture du risque est accordé uniquement si, déduction
@@ -726,11 +1209,6 @@ Elle est calculée sur la base du produit moyen des émoluments perçus par
 jour ou par heure de prise en charge pour toutes les prestations fournies dans
 le canton et non pas en fonction du produit effectif des émoluments résultant
 des prestations proposées par chaque commune.
-
-860.113
-
-14
-
 3
 
 L’OAS détermine chaque année le produit moyen des émoluments et le communique aux communes pour le décompte de compensation des charges de
@@ -749,6 +1227,26 @@ Adaptation du montant des rémunérations
 La SAP peut adapter le montant des rémunérations au sens de l’article 37,
 alinéa 2 et de l’article 39 avec effet au début d’une année à hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel
 cantonal.
+Art. 43a * Franchise dans le système des bons de garde
+1
+Sont admises à la compensation des charges les dépenses encourues par
+les communes pour les bons de garde émis, déduction faite d’une franchise.
+2
+
+La franchise se monte à 20 pour cent des dépenses.
+
+3
+
+Elle est calculée sur la base des dépenses moyennes encourues dans le canton pour un taux de prise en charge subventionné de 100 pour cent.
+4
+
+L’OAS détermine chaque année la franchise en se fondant sur les dépenses
+de l’année précédente et la communique aux communes pour le décompte de
+compensation des charges de l’exercice suivant.
+
+23
+
+860.113
 
 3 Animation de jeunesse
 3.1 Généralités
@@ -781,11 +1279,6 @@ Groupe cible
 1
 L’animation de jeunesse est destinée en premier lieu à tous les enfants et
 adolescents de six à 20 ans, à des groupes d’enfants et d’adolescents non institutionnalisés ainsi qu’à leur entourage.
-
-15
-
-860.113
-
 Art. 47
 Prestations du canton
 1
@@ -804,6 +1297,10 @@ le développement de l’animation de jeunesse,
 le travail de relations publiques,
 la mise sur pied de prestations suprarégionales à l’intention des enfants et
 des adolescents.
+
+860.113
+
+24
 
 3.2 Exigences
 Art. 48
@@ -839,11 +1336,6 @@ Le domaine de prestations Animation et accompagnement recouvre l’organisation 
 
 Elles sont mises en œuvre en appliquant des méthodes de travail en groupe,
 d’action communautaire et d’approche de l’espace social.
-
-860.113
-
-16
-
 Art. 51
 3. Information et conseil
 1
@@ -855,6 +1347,11 @@ Art. 52
 Le domaine de prestations Promotion et sensibilisation concerne en premier
 lieu les institutions, les autorités et les collectivités publiques. Il vise à promouvoir un environnement et des structures adaptés aux besoins et aux intérêts
 des enfants et des adolescents.
+
+25
+
+860.113
+
 Art. 53
 Collaboration
 1
@@ -885,10 +1382,6 @@ Sites, locaux
 1
 Les sites et les locaux où sont proposées les prestations d’animation de jeu nesse doivent être adaptés aux besoins des enfants et des adolescents.
 
-17
-
-860.113
-
 3.3 Dépenses des communes admises à la compensation des charges
 Art. 57
 Principe
@@ -900,6 +1393,11 @@ cent.
 
 Les communes doivent assumer 20 pour cent des subventions imputables à
 titre de franchise.
+
+860.113
+
+26
+
 Art. 58
 Subventions imputables
 1
@@ -935,15 +1433,9 @@ d’un autre montant supplémentaire destiné à compenser des charges sociales 
 2
 Le calcul des montants supplémentaires est établi selon les formules B et C
 indiquées en annexe.
-
-860.113
-
-18
-
 3
 
-Le montant de base est réduit d’un franc par année d’âge pour lequel aucune
-prestation n’est proposée dans le bassin de population considéré.
+Le montant de base est réduit d’un franc par année d’âge pour laquelle aucune prestation n’est proposée dans le bassin de population considéré.
 4
 
 La SAP peut adapter le montant de base selon l’alinéa 1, lettre a avec effet au
@@ -952,6 +1444,10 @@ Conseil-exécutif pour le personnel cantonal.
 Art. 60 *
 
 …
+
+27
+
+860.113
 
 3.4 Procédure
 Art. 61
@@ -993,10 +1489,6 @@ Les autorisations en vigueur restent valables jusqu’à l’établissement d’
 nouvelle autorisation conformément à la présente ordonnance, mais au plus
 tard jusqu’au 31 décembre 2012.
 
-19
-
-860.113
-
 5 Dispositions finales
 Art. 64
 Abrogation d’un acte législatif
@@ -1006,6 +1498,10 @@ L’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS)
 2
 
 Les articles 35 à 49 sont abrogés le 1er août 2012.
+
+860.113
+
+28
 
 Art. 65
 Entrée en vigueur
@@ -1030,18 +1526,56 @@ tard.
 T2 Disposition transitoire de la modification du 06.02.2017 *
 Art. T2-1 *
 1
-Les modifications des articles 25 et 29 s’appliquent à partir du 1er août 2017.
+Les modifications des articles 25 et 29 s’appliquent à partir du 1 er août 2017.
 
 T3 Disposition transitoire de la modification du 09.02.2018 *
 Art. T3-1 *
 1
 Les modifications des articles 25 et 29 s'appliquent à partir du 1 er août 2018.
 
-Berne, le 2 novembre 2011
+T4 Dispositions transitoires de la modification du 13.02.2019 *
+Art. T4-1 * Changement de système
+1
+Le passage au système des bons de garde est définitif pour la commune
+concernée.
+2
+
+Les communes peuvent intégrer le système des bons de garde à compter du
+1er août 2019.
+3
+
+Les prestations proposées par les communes pour les enfants d’âge scolaire
+à partir de la première année primaire en vertu de l’article 9, alinéa 2, lettre b
+continuent d’être régies par les dispositions applicables au système des émoluments.
 
 1)
 
 RSB 103.1
+
+29
+
+860.113
+
+Art. T4-2 * Surveillance
+1
+Si une commune passe au système des bons de garde, elle reste compétente
+pour les garderies qui étaient placées sous sa surveillance en vertu des articles
+5 et 11, alinéa 1.
+Art. T4-3 * Réglementation tarifaire
+1
+L’article 34x, alinéa 1, lettre c ne s’applique pas aux places subventionnées
+selon le système des émoluments en vertu de la présente ordonnance.
+Art. T4-4 * Calcul de la franchise
+1
+Au cours de la période pendant laquelle le système des émoluments et celui
+des bons de garde coexistent dans le canton, la franchise est calculée selon
+les articles 41 et 43a en tenant compte des dépenses engendrées dans le
+cadre des deux systèmes.
+Art. T4-5 *
+1
+Les modifications des articles 25 et 29 s’appliquent à partir du 1 er août 2019.
+
+Berne, le 2 novembre 2011
 
 Au nom du Conseil-exécutif,
 le président: Pulver
@@ -1049,7 +1583,7 @@ le chancelier: Nuspliger
 
 860.113
 
-20
+30
 
 Tableau des modifications par date de décision
 Décision
@@ -1270,7 +1804,7 @@ introduit
 16-083
 16-083
 
-21
+31
 Décision
 16.11.2016
 06.02.2017
@@ -1300,6 +1834,22 @@ Décision
 08.02.2019
 08.02.2019
 08.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 860.113
 Entrée en vigueur
@@ -1331,6 +1881,22 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Elément
 
@@ -1366,6 +1932,22 @@ Art. T3-1
 Art. 37 al. 2, a
 Art. 37 al. 2, b
 Art. 59 al. 1, a
+Art. 3 al. 3
+Titre 2.3
+Art. 20a
+Titre 2.3.1
+Art. 25 al. 1, a
+Art. 25 al. 1, b
+Art. 25 al. 1, c
+Art. 25 al. 1, d
+Art. 27 al. 3
+Art. 29 al. 1
+Art. 29 al. 2
+Titre 2.3.2
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
 
 introduit
 modifié
@@ -1395,6 +1977,22 @@ introduit
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 16-083
 17-014
@@ -1424,10 +2022,181 @@ modifié
 19-005
 19-005
 19-005
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 860.113
+Décision
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
-22
+32
+Entrée en vigueur
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34e
+Art. 34f
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Art. 34m
+Art. 34n
+Art. 34o
+Art. 34p
+Art. 34q
+Art. 34r
+Art. 34s
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 35 al. 2
+Art. 43a
+Titre T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Annexe 1a
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+
+33
+
+860.113
 
 Tableau des modifications par disposition
 Elément
@@ -1435,9 +2204,13 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 3
 Art. 16 al. 2
 Art. 19a
 Art. 19a al. 1
+Titre 2.3
+Art. 20a
+Titre 2.3.1
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1
@@ -1446,6 +2219,8 @@ Art. 25 al. 1, a
 Art. 25 al. 1, a
 Art. 25 al. 1, a
 Art. 25 al. 1, a
+Art. 25 al. 1, a
+Art. 25 al. 1, b
 Art. 25 al. 1, b
 Art. 25 al. 1, b
 Art. 25 al. 1, b
@@ -1454,6 +2229,8 @@ Art. 25 al. 1, c
 Art. 25 al. 1, c
 Art. 25 al. 1, c
 Art. 25 al. 1, c
+Art. 25 al. 1, c
+Art. 25 al. 1, d
 Art. 25 al. 1, d
 Art. 25 al. 1, d
 Art. 25 al. 1, d
@@ -1463,23 +2240,19 @@ Art. 27
 Art. 27 al. 1
 Art. 27 al. 2
 Art. 27 al. 3
+Art. 27 al. 3
 Art. 27 al. 4
 Art. 29 al. 1
 Art. 29 al. 1
-Art. 29 al. 1
-Art. 29 al. 1
-Art. 29 al. 1
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 29 al. 2
-Art. 29 al. 2
-Art. 29 al. 2
-Art. 29 al. 2
 
 02.11.2011
+13.02.2019
 16.11.2016
 16.11.2016
 21.06.2017
+13.02.2019
+13.02.2019
+13.02.2019
 27.03.2012
 16.09.2012
 03.03.2014
@@ -1488,41 +2261,41 @@ Art. 29 al. 2
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 16.11.2016
 16.11.2016
 16.11.2016
 16.11.2016
 16.11.2016
+13.02.2019
 16.11.2016
 27.03.2012
 03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
-27.03.2012
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
 
 Entrée en vigueur
 01.01.2012
+01.04.2019
 01.01.2017
 01.01.2017
 01.08.2017
+01.04.2019
+01.04.2019
+01.04.2019
 01.08.2012
 01.08.2012
 01.08.2014
@@ -1531,43 +2304,47 @@ Entrée en vigueur
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2019
 01.01.2017
 01.08.2012
 01.08.2014
-01.08.2015
-01.08.2016
-01.01.2017
-01.01.2018
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2016
-01.01.2017
 
 Modification
 
 Référence ROB
 
 première version
+introduit
 modifié
 introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1594,23 +2371,19 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
 11-133
+19-009
 16-083
 16-083
 17-030
+19-009
+19-009
+19-009
 12-32
 12-76
 14-33
@@ -1619,37 +2392,271 @@ modifié
 16-010
 17-014
 18-017
+19-009
 15-38
 16-010
 17-014
 18-017
+19-009
 15-38
 16-010
 17-014
 18-017
+19-009
 15-38
 16-010
 17-014
 18-017
+19-009
 16-083
 16-083
 16-083
 16-083
 16-083
+19-009
 16-083
+12-32
+14-33
+
+860.113
+
+34
+
+Elément
+
+Décision
+
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 29 al. 2
+Titre 2.3.2
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Art. 34m
+Art. 34n
+Art. 34o
+Art. 34p
+Art. 34q
+Art. 34r
+Art. 34s
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 36 al. 1, c
+Art. 37 al. 2
+Art. 37 al. 2
+Art. 37 al. 2
+Art. 37 al. 2, a
+Art. 37 al. 2, a
+
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+13.02.2019
+27.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+16.11.2016
+13.02.2019
+16.11.2016
+17.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+
+Entrée en vigueur
+01.08.2015
+01.08.2016
+01.01.2017
+01.01.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2016
+01.01.2017
+01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2017
+01.04.2019
+01.01.2017
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+15-38
+16-010
+17-014
+18-017
+19-009
 12-32
 14-33
 15-38
 16-010
 17-014
 18-017
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+16-083
+19-009
+16-083
 12-32
 14-33
 15-38
 16-010
 17-014
 
-23
+35
 
 860.113
 
@@ -1657,20 +2664,13 @@ Elément
 
 Décision
 
-Art. 29 al. 2
-Art. 35 al. 1
-Art. 36 al. 1, c
-Art. 37 al. 2
-Art. 37 al. 2
-Art. 37 al. 2
-Art. 37 al. 2, a
-Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
+Art. 43a
 Art. 47 al. 1, c
 Art. 59 al. 1
 Art. 59 al. 1, a
@@ -1685,21 +2685,21 @@ Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
+Titre T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Annexe 1a
 
 09.02.2018
-16.11.2016
-16.11.2016
-17.03.2012
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
 08.02.2019
 25.01.2016
 06.02.2017
 09.02.2018
 08.02.2019
+13.02.2019
 16.11.2016
 03.03.2014
 27.04.2015
@@ -1714,22 +2714,22 @@ Art. T3-1
 06.02.2017
 09.02.2018
 09.02.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 Entrée en vigueur
 01.01.2018
-01.01.2017
-01.01.2017
-01.01.2012
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
 01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
+01.04.2019
 01.01.2017
 01.01.2014
 01.01.2015
@@ -1744,6 +2744,13 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Modification
 
@@ -1751,18 +2758,11 @@ Référence ROB
 
 modifié
 modifié
-abrogé
 modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -1771,6 +2771,13 @@ modifié
 modifié
 modifié
 abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -1779,19 +2786,12 @@ introduit
 introduit
 
 18-017
-16-083
-16-083
-12-32
-14-33
-15-38
-16-010
-17-014
-18-017
 19-005
 16-010
 17-014
 18-017
 19-005
+19-009
 16-083
 14-33
 15-38
@@ -1806,6 +2806,13 @@ introduit
 17-014
 18-017
 18-017
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 1
 
@@ -1829,6 +2836,54 @@ Revdétmax = Revenu déterminant maximal
 Revdétmin = Revenu déterminant minimal
 Revdét
 = Revenu déterminant
+
+1
+
+860.113-A1a
+
+Annexe 1a à l’article 34k, alinéa 1: formules A1
+(état au 01.04.2019)
+
+La subvention par unité de prise en charge est calculée selon la formule
+suivante:
+
+Le montant du bon de garde dans une garderie est calculé selon la formule suivante:
+
+Le montant du bon de garde dans une organisation d’accueil familial de
+jour est calculé selon la formule suivante:
+
+BG
+
+Bon de garde par mois
+
+Sub
+
+Subvention par unité de prise en charge
+
+Submax
+
+Subvention maximale par unité de prise en charge
+
+Revdétmin
+
+Revenu déterminant minimal
+
+Revdétmax
+
+Revenu déterminant maximal
+
+Revdét
+
+Revenu déterminant
+
+F
+
+Forfait pour frais de garde extraordinaire
+
+Tpcsub
+
+Taux de prise en charge subventionné (en pour cent ou en
+heures)
 
 1
 
