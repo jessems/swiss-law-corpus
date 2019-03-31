@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/52078/rm"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/52081/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis, OAE)
-dals 26-10-2010 (versiun dals 01-01-2018)
+dals 26-10-2010 (versiun dals 01-04-2019)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -54,6 +54,24 @@ DG 110.100
 1
 
 830.110
+Art. 2a *
+Privels assicurads tras l'assicuranza cunter donns elementars
+1
+Donns ch'èn resultads pervia d'ina bova permanenta vegnan indemnisads, sche:
+a)
+la sveltezza da la bova en il territori pertutgà s'augmenta;
+b)
+la rata da moviment da la bova permanenta ha ina gronda intensitad;
+c)
+il territori vegn u resta attribuì a la zona da privel cotschna per process
+glischnants;
+d)
+l'edifizi è vegnì donnegià totalmain;
+e)
+l'edifizi è spazzà; e
+f)
+l'edifizi na vegn betg reconstruì en ina zona da privel cotschna.
+
 3. Object e dimensiun da l'assicuranza
 Art. 3
 
@@ -93,6 +111,10 @@ architectonics e conducts ordaifer l'edifizi sco er taxas da colliaziun.
 L'assicuranza d'edifizis regla ils detagls davart l'appartegnientscha da las parts dals
 edifizis, dals indrizs e da las cumplettaziuns a l'assicuranza d'edifizis u a
 l'assicuranza da bains movibels.
+
+2
+
+830.110
 Art. 5
 Edifizis betg assicurads
 1
@@ -107,11 +129,8 @@ Art. 6
 1
 …*
 
-2
-
 Objects sumegliants ad edifizis
 
-830.110
 Art. 7
 Resalva persunala
 1
@@ -181,7 +200,9 @@ Edifizis cun ina valur actuala da 30 pertschient e main vegnan exclus dals prive
 da donns elementars "orcan" e "pais da la naiv".
 4
 …*
+3
 
+830.110
 4. Relaziun d'assicuranza
 Art. 10
 Cumenzament e fin da l'assicuranza
@@ -191,10 +212,6 @@ tras quai per almain 5 pertschient.
 2
 La valur da l'edifizi è sa reducida considerablamain, sche la valur d'assicuranza è sa
 diminuida per passa 20 pertschient.
-
-3
-
-830.110
 Art. 11
 Excepziuns da l'assicuranza da la valur da nov
 1
@@ -233,6 +250,10 @@ Indexaziun
 Decisiv per adattar la valur d'assicuranza al svilup dals custs da construcziun è
 l'index dals custs da construcziun svizzer, sectur construcziuns autas, da la regiun
 gronda da la Svizra orientala.
+
+4
+
+830.110
 Art. 15 *
 
 …
@@ -244,9 +265,6 @@ Privel da donns elementars
 In privel da donns elementars è probabel tar edifizis en las zonas da privel 1 (zona
 da privel cotschna) e 2 (zona da privel blaua) sco er en territoris cun donns
 elementars considerabels (territoris mellens en las chartas da privels).
-4
-
-830.110
 Art. 15b *
 Mesiras da prevenziun
 1
@@ -287,6 +305,9 @@ Classas d'edifizis
 En il rom da la valitaziun uffiziala vegnan ils edifizis dividids areguard il privel da
 donns en las classas d'edifizis A u B. *
 a) * …
+5
+
+830.110
 b) * …
 c) * …
 2
@@ -298,10 +319,6 @@ Art. 17
 1
 Tar la classa d'edifizis A tutgan tut ils edifizis, nua che las paraids da sustegn
 exteriuras da l'edifizi èn combustiblas per maximalmain in terz. *
-
-5
-
-830.110
 Art. 18
 3. classa d'edifizis B *
 1
@@ -341,6 +358,10 @@ c) * …
 2
 En la premia da basa è cuntegnida ina taxa da prevenziun da 10 raps per mintga
 1000 francs da la summa d'assicuranza.
+
+6
+
+830.110
 Art. 23
 3. premia supplementara
 1
@@ -356,11 +377,9 @@ c) * …
 4
 …*
 Art. 24 *
-6
 
 …
 
-830.110
 Art. 25 *
 
 …
@@ -397,10 +416,16 @@ l'edifizi en construcziun. *
 4
 …*
 Art. 29
-Debitura u debitur da las premias *
 1
 …*
+
+Debitura u debitur da las premias *
+
+7
+
+830.110
 2
+
 Sch'in edifizi è en proprietad da pliras persunas, designeschan quellas ina
 represchentanza ch'è cumpetenta per la facturaziun. En cas che quai vegn tralaschà,
 designescha l'assicuranza d'edifizis la represchentanza. *
@@ -414,12 +439,7 @@ Stimaziun dal donn
 Sche almain la mesadad d'in edifizi è donnegià, vegn il donn stimà a maun da las
 restanzas duvrablas. Per valitar las restanzas duvrablas èsi decisiv, quant enavant che
 las restanzas pudessan vegnir utilisadas per reconstruir in edifizi da medem gener.
-
-7
-
-830.110
 2
-
 L'uffizi per la valitaziun d'immobiglias sustegna l'assicuranza d'edifizis en cas da
 donns mesauns e gronds. El prenda encunter annunzias da donns assicurads da
 l'assicuranza d'edifizis, eruescha quels ed elavurescha ils cas da donns.
@@ -455,6 +475,9 @@ dentant per 3 onns. *
 3
 Il tschains correspunda al tschains da referenza da l'uffizi federal d'abitaziuns.
 
+8
+
+830.110
 7. Disposiziuns finalas
 Art. 34
 Dretg transitoric
@@ -463,7 +486,7 @@ La divisiun dals edifizis en classas d'edifizis tenor las disposiziuns executiva
 vertentas e l'incassament d'ina premia da ristga elementara per edifizi valan fin che
 l'assicuranza d'edifizis fa in nov giudicament da las ristgas. *
 
-8
+9
 
 830.110
 Art. 34a *
@@ -503,9 +526,9 @@ d'edifizis dal chantun Grischun dals 15 da zercladur 20101).
 
 1)
 
-1. da schaner 2011
+10
 
-9
+1. da schaner 2011
 
 830.110
 
@@ -573,8 +596,6 @@ Conclus
 26-09-2017
 26-09-2017
 
-10
-
 Entrada en vigur
 01-01-2011
 01-01-2015
@@ -813,157 +834,6 @@ Publicaziun en la CUL
 2015-020
 2015-020
 2015-020
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-
-830.110
-Conclus
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-26-09-2017
-
-Entrada en vigur
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-01-01-2018
-
-Element
-Art. 13
-Art. 13 al. 1
-Art. 13 al. 1, a)
-Art. 13 al. 1, b)
-Art. 13 al. 1, c)
-Art. 15
-Titel 4a.
-Art. 15a
-Art. 15b
-Art. 15c
-Art. 16 al. 1
-Art. 25
-Art. 26
-Art. 27 al. 2
-Art. 28 al. 1
-Art. 28 al. 3
-Art. 28 al. 4
-Art. 29
-Art. 29 al. 1
-Art. 29 al. 3
-Art. 30 al. 2
-Art. 31 al. 1
-Art. 32 al. 1
-Art. 33 al. 1
-Art. 33 al. 2
-Art. 34 al. 1
-Art. 34b al. 1
-Art. 35 al. 2
-
-Modificaziun
-midada dal titel
-midada
-aboliziun
-midada
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-aboliziun
-midada dal titel
-midada
-midada
-midada
-aboliziun
-midada dal titel
-aboliziun
-aboliziun
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-aboliziun
-
-Publicaziun en la CUL
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
-2017-033
 2017-033
 2017-033
 2017-033
@@ -980,11 +850,170 @@ Publicaziun en la CUL
 11
 
 830.110
+Conclus
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+26-09-2017
+06-08-2019
+
+12
+
+Entrada en vigur
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
+01-04-2019
+
+Element
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 1, a)
+Art. 13 al. 1, b)
+Art. 13 al. 1, c)
+Art. 15
+Titel 4a.
+Art. 15a
+Art. 15b
+Art. 15c
+Art. 16 al. 1
+Art. 25
+Art. 26
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 28 al. 3
+Art. 28 al. 4
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 3
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 34 al. 1
+Art. 34b al. 1
+Art. 35 al. 2
+Art. 2a
+
+Modificaziun
+midada dal titel
+midada
+aboliziun
+midada
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+aboliziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada dal titel
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+integraziun
+
+Publicaziun en la CUL
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2017-033
+2019-016
+
+830.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 2 al. 1, a)
+Art. 2a
 Art. 3 al. 1, a)
 Art. 3 al. 1, b)
 Art. 3 al. 1, c)
@@ -1043,13 +1072,11 @@ Art. 23 al. 1, a)
 Art. 23 al. 1, b)
 Art. 23 al. 1, c)
 Art. 23 al. 2
-Art. 23 al. 3
-
-12
 
 Conclus
 26-10-2010
 26-09-2017
+06-08-2019
 26-09-2017
 30-06-2015
 30-06-2015
@@ -1082,7 +1109,6 @@ Conclus
 26-09-2017
 25-11-2014
 26-09-2017
-25-11-2014
 25-11-2014
 25-11-2014
 25-11-2014
@@ -1113,6 +1139,7 @@ Conclus
 Entrada en vigur
 01-01-2011
 01-01-2018
+01-04-2019
 01-01-2018
 01-01-2016
 01-01-2016
@@ -1145,7 +1172,6 @@ Entrada en vigur
 01-01-2018
 01-01-2015
 01-01-2018
-01-01-2015
 01-01-2015
 01-01-2015
 01-01-2015
@@ -1176,6 +1202,7 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+integraziun
 midada
 midada
 integraziun
@@ -1230,7 +1257,6 @@ midada
 midada
 aboliziun
 midada
-aboliziun
 aboliziun
 aboliziun
 aboliziun
@@ -1238,6 +1264,7 @@ aboliziun
 
 Publicaziun en la CUL
 2017-033
+2019-016
 2017-033
 2015-020
 2015-020
@@ -1270,7 +1297,6 @@ Publicaziun en la CUL
 2017-033
 2014-032
 2017-033
-2014-032
 2014-032
 2014-032
 2014-032
@@ -1298,8 +1324,11 @@ Publicaziun en la CUL
 2014-032
 2014-032
 
+13
+
 830.110
 Element
+Art. 23 al. 3
 Art. 23 al. 4
 Art. 24
 Art. 25
@@ -1329,7 +1358,10 @@ Art. 34b
 Art. 34b al. 1
 Art. 35 al. 2
 
+14
+
 Conclus
+25-11-2014
 25-11-2014
 25-11-2014
 26-09-2017
@@ -1362,6 +1394,7 @@ Conclus
 Entrada en vigur
 01-01-2015
 01-01-2015
+01-01-2015
 01-01-2018
 01-01-2018
 01-01-2018
@@ -1390,6 +1423,7 @@ Entrada en vigur
 01-01-2018
 
 Modificaziun
+aboliziun
 aboliziun
 aboliziun
 aboliziun
@@ -1422,6 +1456,7 @@ aboliziun
 Publicaziun en la CUL
 2014-032
 2014-032
+2014-032
 2017-033
 2017-033
 2017-033
@@ -1448,5 +1483,3 @@ Publicaziun en la CUL
 2015-020
 2017-033
 2017-033
-
-13
