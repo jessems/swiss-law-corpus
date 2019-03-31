@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.4"
 title: "Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84412/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/238129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17084"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die soziale Sicherung und Integration von Menschen mit
 Behinderung
-vom 7. August 2012 (Stand 1. Januar 2015)
+vom 7. August 2012 (Stand 1. April 2019)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 10. Januar 20121 Kenntnis genommen
@@ -37,8 +37,8 @@ Begriffe
 In diesem Erlass bedeuten:
 a) Mensch mit Behinderung: Person nach Art. 2 Abs. 1 des eidgenössischen Behindertengleichstellungsgesetzes vom 13. Dezember 20026;
 b) Leistungsnutzende: Personen, die nach Art. 8 des Bundesgesetzes über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 20007
-als invalid gelten;
+Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober
+20007 als invalid gelten;
 c) Organisation: juristische Person, die ambulante Leistungen für Menschen mit
 Behinderung erbringt;
 1
@@ -239,8 +239,8 @@ Art. 12
 
 Grundsatz
 
-Der Kanton stellt ein bedarfsgerechtes Leistungsangebot nach den Bestimmungen
-des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 20069 sicher.
+Der Kanton stellt ein bedarfsgerechtes Leistungsangebot nach den Bestimmungen des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von
+invaliden Personen (IFEG) vom 6. Oktober 20069 sicher.
 1
 
 Art. 13
@@ -372,8 +372,13 @@ Die Leistungsnutzenden beteiligen sich durch Pensionstaxen und Hilflosenentschä
 19. Juni 195913 an der Leistungsabgeltung.
 1
 
-Die Pensionstaxe der Leistungsnutzenden dient der Deckung von Verwaltungskosten und Aufwendungen für Grundbetreuung, Verpflegung und Unterkunft. Die
-Regierung kann durch Verordnung für bestimmte Leistungen die Kostenbeteiligung der Leistungsnutzenden beschränken.
+Flüchtlinge und vorläufig aufgenommene Personen beteiligen sich in sachgemässer Anwendung von Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 200214 im Umfang der Beiträge Unterhaltspflichtiger, wenn kein Anspruch auf eine ordentliche Rente nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 195915 besteht. Bei fehlender
+Leistungsfähigkeit trägt die politische Gemeinde am Unterstützungswohnsitz der
+betroffenen Person das anrechenbare Kostgeld.*
+1bis
+
+Die Pensionstaxe der Leistungsnutzenden dient der Deckung von Verwaltungskosten und Aufwendungen für Grundbetreuung, Verpflegung und Unterkunft.
+Die Regierung kann durch Verordnung für bestimmte Leistungen die Kostenbeteiligung der Leistungsnutzenden beschränken.
 2
 
 3
@@ -394,6 +399,19 @@ Leistungsvereinbarung erzielten Betriebsergebnisses verwendet.
 Bei Entzug der Anerkennung fällt das Kapital des Schwankungsfonds dem allgemeinen Haushalt des Kantons zu.
 3
 
+12
+13
+14
+15
+
+SR 831.10.
+SR 831.20.
+sGS 381.31.
+SR 831.20.
+
+7
+
+381.4
 Art. 22
 
 Darlehen und Bürgschaften für Investitionen
@@ -408,15 +426,6 @@ Das Darlehen und die Bürgschaft decken je für sich oder zusammen höchstens
 80 Prozent der anrechenbaren Investitionskosten.
 2
 
-12
-13
-
-SR 831.10.
-SR 831.20.
-
-7
-
-381.4
 Art. 23
 
 b) Rückzahlung von Darlehen
@@ -444,7 +453,7 @@ Art. 25
 d) Zuständigkeit
 
 Die Regierung beschliesst im Rahmen der bewilligten Kredite über Darlehen und
-Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums14
+Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums16
 1
 
 4. Zugang zu anerkannten Einrichtungen
@@ -466,6 +475,13 @@ Die anerkannte Einrichtung und die oder der Leistungsnutzende oder deren oder
 dessen gesetzliche Vertretung schliessen einen Betreuungsvertrag ab.
 1
 
+16
+
+8
+
+Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
+
+381.4
 Kommt keine Einigung über den Betreuungsvertrag zustande, kann das zuständige Departement von der oder dem Leistungsnutzenden, von ihrer oder seiner
 gesetzlichen Vertretung oder der anerkannten Einrichtung angerufen werden.
 2
@@ -474,13 +490,6 @@ Das zuständige Departement kann anerkannte Einrichtungen zur Betreuung von
 Leistungsnutzenden verpflichten.
 3
 
-14
-
-8
-
-Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
-
-381.4
 5. Ombudsstelle
 Art. 28
 
@@ -490,7 +499,7 @@ Zuständigkeit
 
 Die Regierung bezeichnet die kantonale Ombudsstelle nach dem Bundesgesetz
 über die Institutionen zur Förderung der Eingliederung von invaliden Personen
-(IFEG) vom 6. Oktober 200615
+(IFEG) vom 6. Oktober 200617
 1
 
 Sie kann die Aufgaben mit Leistungsvereinbarung einer privaten Person oder einer Organisation übertragen.
@@ -529,6 +538,14 @@ Kosten für die Tätigkeit der Ombudsstelle IFEG im Einzelfall.
 Das zuständige Departement entscheidet auf Gesuch hin über Kostenbefreiungen.
 2
 
+17
+
+SR 831.26.
+
+9
+
+381.4
+
 IV. Schlussbestimmungen
 Art. 32
 
@@ -539,15 +556,6 @@ Verordnung
 Die Regierung regelt durch Verordnung:
 a) Voraussetzungen und Verfahren für Ausrichtung von Kantonsbeiträgen an
 ambulante Leistungen von Organisationen;
-1
-
-15
-
-SR 831.26.
-
-9
-
-381.4
 b) Beaufsichtigung der Erfüllung von ambulanten Leistungen durch Organisationen;
 c) Voraussetzungen und Verfahren für Erteilung und Entzug von Betriebsbewilligungen für Einrichtungen;
 d) Aufsicht über Einrichtungen;
@@ -560,26 +568,41 @@ i) Darlehenshöhe, Zinssätze und weitere Voraussetzungen für die Darlehensgew�
 j) Voraussetzungen für die Bürgschaftsgewährung;
 k) Äufnung und Verwendung des Kapitals des Schwankungsfonds sowie Organisation und Verfahren für seine Verwaltung;
 l) Verfahren der Ombudsstelle IFEG und Kostenbeteiligung der Leistungsnutzenden und Einrichtungen für die Tätigkeit der Ombudsstelle im Einzelfall.
+1
+
 Art. 33
 
-16
+18
 
 Art. 34
 
-17
+19
 
 Art. 35
 
-18
+20
 
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 197119
+Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 197121
 wird aufgehoben.
 1
 
+18
+19
+20
+21
+
+10
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 19–63 (sGS 353.7).
+
+381.4
 Art. 37
 
 Übergangsbestimmungen
@@ -588,24 +611,9 @@ a) Kantonsbeiträge
 
 Kantonsbeiträge an die Betriebskosten für Aufenthaltsjahre vor Vollzugsbeginn
 dieses Erlasses werden nach bisherigem Recht ausgerichtet, soweit eine Kostenübernahmegarantie nach den Bestimmungen der Interkantonalen Vereinbarung
-über soziale Einrichtungen IVSE vom 20. September 200220 vorliegt.
+über soziale Einrichtungen IVSE vom 20. September 200222 vorliegt.
 1
 
-16
-17
-18
-19
-20
-
-10
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 19–63 (sGS 353.7).
-sGS 381.31.
-
-381.4
 Art. 38
 
 2. Investitionsbeiträge
@@ -622,7 +630,7 @@ b) Betriebsbewilligung
 
 Bei Vollzugsbeginn dieses Erlasses bestehende Betriebsbewilligungen nach Art. 1
 des Kantonsratsbeschlusses über Einrichtungen für Menschen mit Behinderung
-vom 10. Januar 200221 behalten ihre Gültigkeit.
+vom 10. Januar 200223 behalten ihre Gültigkeit.
 1
 
 Art. 40
@@ -643,12 +651,25 @@ Art. 41
 c) Unterstellung nach der Interkantonalen Vereinbarung über soziale
 Einrichtungen IVSE
 
-Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 200222 unterstellten Einrichtungen gelten bis
-zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
+Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale
+Einrichtungen IVSE vom 20. September 200224 unterstellten Einrichtungen gelten
+bis zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
 1
 
+22
+23
+24
+
+sGS 381.31.
+sGS 387.4.
+sGS 381.31.
+
+11
+
+381.4
 Die Einrichtungen reichen der zuständigen Stelle bis zum 30. September 2013 das
-Gesuch um Anerkennung ein. Die Anerkennung verliert ihre Gültigkeit mit Wirkung ab 31. Dezember 2013, wenn kein Gesuch eingereicht oder dieses rechtskräftig abgelehnt wurde.
+Gesuch um Anerkennung ein. Die Anerkennung verliert ihre Gültigkeit mit Wirkung ab 31. Dezember 2013, wenn kein Gesuch eingereicht oder dieses
+rechtskräftig abgelehnt wurde.
 2
 
 Art. 42
@@ -658,52 +679,60 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-21
-22
-
-sGS 387.4.
-sGS 381.31.
-
-11
+12
 
 381.4
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 20, Abs. 1bis
 Art. 20, Abs. 3
 
 Änderungstyp
 Grunderlass
+eingefügt
 aufgehoben
 
 nGS-Fundstelle
 47-139
+2019-024
 2014-061
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 07.08.2012
-01.01.2013
+29.01.2019
 19.11.2013
+
+Vollzugsbeginn
+01.01.2013
+01.04.2019
 01.01.2015
+
+Änderungstyp
+Grunderlass
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+47-139
+2014-061
+2019-024
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 07.08.2012
-01.01.2013
 19.11.2013
-01.01.2015
+29.01.2019
 
-12
+Vollzugsbeginn
+01.01.2013
+01.01.2015
+01.04.2019
 
 Bestimmung
 Erlass
 Art. 20, Abs. 3
+Art. 20, Abs. 1bis
 
-Änderungstyp
-Grunderlass
-aufgehoben
-
-nGS-Fundstelle
-47-139
-2014-061
+13
