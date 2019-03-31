@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/2278/show_as_json"
+version: "2019-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/3693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Raumplanungs- und Baugesetz
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.10.2018)
+Vom 08.01.1998 (Stand 01.04.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 63 Absatz 1, § 116 und § 119 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 63 Abs. 1, § 116 und § 119 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:[^2]
 
@@ -152,11 +152,13 @@ beschliesst:[^2]
 
 <sup>1</sup> Dem Kanton obliegt es, den Gewässerraum gemäss der Gewässerschutzgesetzgebung des Bundes in der Form kantonaler Nutzungspläne auszuscheiden.
 
-<sup>2</sup> Die in Bauzonen ausgeschiedenen kommunalen Uferschutzzonen, Gewässerbaulinien oder die gesetzlichen Abstandsvorschriften an öffentlichen Gewässern gelten grundsätzlich als vom Kanton ausgeschiedener Gewässerraum. Seine Erweiterung durch kantonale Nutzungspläne aus Gründen des Hochwasserschutzes bleibt vorbehalten.
+<sup>2</sup> Der Gewässerraum innerhalb des Siedlungsgebietes und in Bauzonen ausserhalb des Siedlungsgebietes wird von den Gemeinden im Rahmen ihrer Nutzungsplanung ausgeschieden. Vorbehalten bleiben die Perimeter von kantonalen Nutzungsplänen. Bei Schnittstellen können sich der Kanton und die Gemeinde einvernehmlich auf die Planungshoheit einigen. \*
 
 <sup>3</sup> Die kommunalen Uferschutzzonen werden vom Gewässerraum, wie er in der kantonalen Nutzungsplanung festgelegt wird, überlagert.
 
 <sup>4</sup> Die kommunalen Uferschutzvorschriften bleiben in Kraft, soweit sie den eidgenössischen Vorschriften über den Gewässerraum nicht widersprechen.
+
+<sup>5</sup> Wo eine Gemeinde den Gewässerraum rechtskräftig ausgeschieden hat, geht dieser der Abstandsbestimmung von § 95 Abs. 1 Bst. d dieses Gesetzes vor, ebenso jeder Gewässerbaulinie, sofern diese innerhalb des Gewässerraums liegt. \*
 
 ###### § 13 Verfahren
 
@@ -169,10 +171,10 @@ beschliesst:[^2]
 <sup>4</sup> Innerhalb der Auflagefrist können bei der Bau- und Umweltschutzdirektion schriftlich und begründet Einsprache erheben:
 
 - a. die Gemeinden;
-- b. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben.
-- c. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen, und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen;
+- b. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben;
+- c. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen.
 
-<sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^3] kostenlos. \*
+<sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^3] kostenlos. \*
 
 ## 1.3 Ortsplanung
 
@@ -239,7 +241,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
 
-<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt. \*
+<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung wird mit der Überbauungs-, Grünflächen- und/oder der Ausnützungsziffer bestimmt. \*
 
 <sup>4</sup> Die Zonenreglemente können im Interesse eines harmonischen Strassen-, Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den ökologischen Ausgleich und den Biotopverbund enthalten.
 
@@ -368,10 +370,10 @@ benötigt werden.
 
 <sup>2</sup> Innerhalb der Auflagefrist können beim Gemeinderat schriftlich und begründet Einsprache erheben:
 
-- a. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben.
-- b. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen, und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen.
+- a. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben;
+- b. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen.
 
-<sup>3</sup> Die Einsprachen sind vom Gemeinderat so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^4] kostenlos. \*
+<sup>3</sup> Die Einsprachen sind vom Gemeinderat so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^4] kostenlos. \*
 
 <sup>4</sup> Die Gemeinden reichen mit dem Antrag zur Genehmigung der Zonenvorschriften den nach Bundesrecht vorgeschriebenen Bericht ein.
 
@@ -621,7 +623,7 @@ benötigt werden.
 
 <sup>2</sup> Der Umlegungsperimeter ist während 30 Tagen öffentlich aufzulegen. Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschriebenem Brief auf die Auflage hingewiesen.
 
-<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^6] kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. \*
+<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^6] kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. \*
 
 <sup>4</sup> Bleibt der Umlegungsperimeter unangefochten, erklärt der Gemeinderat die Baulandumlegung als beschlossen.
 
@@ -705,7 +707,7 @@ benötigt werden.
 
 <sup>3</sup> Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind.
 
-<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission so weit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^8] kostenlos. \*
+<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission so weit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^8] kostenlos. \*
 
 ###### § 70 Genehmigung und Eintrag im Grundbuch
 
@@ -1069,7 +1071,7 @@ benötigt werden.
 
 ###### § 104b \* Solaranlagen
 
-<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Art. 18a Absatz 2 Buchstabe a des Bundesgesetzes vom 22. Juni 1979[^12] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
+<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Art. 18a Abs. 2 Bst. a des Bundesgesetzes vom 22. Juni 1979[^12] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
 
 <sup>2</sup> Bewilligungspflichtig sind Solaranlagen, die in Kernzonen, in Ortsbildschutzzonen oder in Denkmalschutzzonen errichtet werden sollen. Solche Solaranlagen müssen auf Dächern genügend angepasst sein.
 
@@ -1091,11 +1093,11 @@ benötigt werden.
 
 <sup>1</sup> Wahl- und Abstimmungsplakate für kantonale sowie eidgenössische Wahlen und Abstimmungen dürfen frühestens 6 Wochen vor dem Urnengang aufgestellt werden und müssen spätestens 1 Woche nach dem Urnengang vollständig entfernt sein.
 
-<sup>2</sup> Bei Widerhandlungen gegen Absatz 1 können die Wahl- und Abstimmungsplakate von der zuständigen Gemeindebehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation entfernt werden.
+<sup>2</sup> Bei Widerhandlungen gegen Abs. 1 können die Wahl- und Abstimmungsplakate von der zuständigen Gemeindebehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation entfernt werden.
 
 <sup>3</sup> Für kommunale Wahlen und Abstimmungen können die Gemeinden eigene Regelungen über die Aushangdauer von Wahl- und Abstimmungsplakaten erlassen.
 
-<sup>4</sup> Verzichten die Gemeinden auf den Erlass eigener Regelungen, gelten die Absätze 1 und 2 sinngemäss auch für kommunale Wahlen und Abstimmungen.
+<sup>4</sup> Verzichten die Gemeinden auf den Erlass eigener Regelungen, gelten die Abs. 1 und 2 sinngemäss auch für kommunale Wahlen und Abstimmungen.
 
 ## 4.5 Ausstattung der Bauten und Anlagen
 
@@ -1129,7 +1131,7 @@ benötigt werden.
 
 <sup>2</sup> In Mehrfamilienhäusern mit mehr als 6 Wohnungen sind die Wohnungen im Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
 
-<sup>3</sup> Für Bauten, die Arbeitsplätze enthalten, gilt Absatz 2 sinngemäss.
+<sup>3</sup> Für Bauten, die Arbeitsplätze enthalten, gilt Abs. 2 sinngemäss.
 
 <sup>4</sup> Bei Umbauten und bei Nutzungsänderungen kann auf eine behindertengerechte Bauweise verzichtet werden, wenn der Aufwand und die Mehrkosten unverhältnismässig wären oder denkmalpflegerische Gründe dagegen sprechen.
 
@@ -1322,7 +1324,7 @@ benötigt werden.
 
 <sup>1</sup> Wer gegen ein Bauvorhaben Einwendungen hat, kann Einsprache erheben.
 
-<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis CHF 3'000 erheben.
+<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis CHF 3'000.– erheben.
 
 <sup>3</sup> Der Gemeinderat ist verpflichtet, Einsprache zu erheben, wenn Bau- und Planungsvorschriften verletzt sind.
 
@@ -1434,7 +1436,7 @@ benötigt werden.
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bestraft. \*
 
-<sup>2</sup> In schweren Fällen kann die Busse auf CHF 100'000 erhöht werden. \*
+<sup>2</sup> In schweren Fällen kann die Busse auf CHF 100'000.– erhöht werden. \*
 
 <sup>3</sup> Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
 
@@ -1444,7 +1446,7 @@ benötigt werden.
 
 <sup>2</sup> Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar.
 
-<sup>3</sup> Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, wird unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes angeordnet. Zuständig ist \*
+<sup>3</sup> Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, wird unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes angeordnet. Zuständig ist: \*
 
 - a. die Bau- und Umweltschutzdirektion bei Bauten und Anlagen ausserhalb der Bauzonen;
 - b. die Baubewilligungsbehörde in allen anderen Fällen.
@@ -1543,14 +1545,14 @@ benötigt werden.
 
 ###### § 153 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^42].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^42]
 
 GS 33.0289
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3690)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3691)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17138)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17139)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1613,6 +1615,10 @@ GS 33.0289
 | 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
 | 30.11.2017 | 01.10.2018 | § 135 Abs. 1 | geändert | GS 2018.051 |
 | 30.11.2017 | 01.10.2018 | Anhang 1 | Inhalt geändert | GS 2018.051 |
+| 08.11.2018 | 01.04.2019 | § 12a Abs. 2 | geändert | GS 2019.006 |
+| 08.11.2018 | 01.04.2019 | § 12a Abs. 5 | eingefügt | GS 2019.006 |
+| 08.11.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2019.006 |
+| 08.11.2018 | 01.04.2019 | Anhang 2 | Inhalt geändert | GS 2019.006 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1622,6 +1628,8 @@ GS 33.0289
 | Titel 1.2.2 | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.267 |
 | § 11a | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.267 |
 | § 12a | 27.06.2013 | 01.10.2013 | eingefügt | GS 38.257 |
+| § 12a Abs. 2 | 08.11.2018 | 01.04.2019 | geändert | GS 2019.006 |
+| § 12a Abs. 5 | 08.11.2018 | 01.04.2019 | eingefügt | GS 2019.006 |
 | § 13 Abs. 2 | 27.06.2013 | 01.10.2013 | geändert | GS 38.257 |
 | § 13 Abs. 4, Bst. b. | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 13 Abs. 5 | 10.06.2004 | 01.01.2005 | geändert | GS 35.302 |
@@ -1674,25 +1682,27 @@ GS 33.0289
 | Anhang 1 | 12.01.2017 | 01.01.2018 | Inhalt geändert | GS 2017.042 |
 | Anhang 1 | 12.01.2017 | 01.01.2018 | Inhalt geändert | GS 2017.043 |
 | Anhang 1 | 30.11.2017 | 01.10.2018 | Inhalt geändert | GS 2018.051 |
+| Anhang 1 | 08.11.2018 | 01.04.2019 | Inhalt geändert | GS 2019.006 |
 | Anhang 2 | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
+| Anhang 2 | 08.11.2018 | 01.04.2019 | Inhalt geändert | GS 2019.006 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: In der Volksabstimmung vom 15. März 1998 angenommen.
-[^3]: GS 29.677, SGS 175
-[^4]: GS 29.677, SGS 175
+[^3]: SGS 175
+[^4]: SGS 175
 [^5]: Vom Bund genehmigt am 22. Juni 1998.
-[^6]: GS 29.677, SGS 175
+[^6]: SGS 175
 [^7]: Vom Bund genehmigt am 22. Juni 1998.
-[^8]: GS 29.677, SGS 175
-[^9]: SR 843, WEG, Art. 7 bis 11
+[^8]: SGS 175
+[^9]: WEG, SR 843, Art. 7–11
 [^10]: Vom Bund genehmigt am 22. Juni 1998.
 [^11]: Vom Bund genehmigt am 22. Juni 1998.
 [^12]: SR 700
 [^13]: Vom Bund genehmigt am 22. Juni 1998.
-[^14]: GS 33.0340, SGS 400.11
-[^15]: GS 29.677, SGS 175
+[^14]: SGS 400.11
+[^15]: SGS 175
 [^16]: GS 33.331
-[^17]: GS 31.847, SGS 271
+[^17]: SGS 271
 [^18]: GS 33.331
 [^19]: GS 33.333
 [^20]: GS 16.104, SGS 211
@@ -1701,17 +1711,17 @@ GS 33.0289
 [^23]: GS 33.334
 [^24]: GS 25.653, SGS 445
 [^25]: GS 33.335
-[^26]: GS 30.787, SGS 780
+[^26]: SGS 780
 [^27]: GS 33.335
-[^28]: GS 27.476, SGS 334
+[^28]: SGS 334
 [^29]: GS 33.335
 [^30]: GS 22.34, SGS 221
 [^31]: GS 33.336
-[^32]: GS 24.293, SGS 180
+[^32]: SGS 180
 [^33]: GS 33.336
-[^34]: GS 29.252, SGS 430
+[^34]: SGS 430
 [^35]: GS 33.336
-[^36]: GS 31.323, SGS 421
+[^36]: SGS 421
 [^37]: GS 33.338
 [^38]: GS 23.607, SGS 400
 [^39]: GS 24.22, SGS 400.1
