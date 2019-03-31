@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.12"
 title: "Verordnung über die Bekämpfung des Borkenkäfers"
 lang: "fr"
-version: "2005-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.12/versions/5708/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.12/versions/5993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4781"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la lutte contre le bostryche
 
-du 14.03.2005 (version entrée en vigueur le 01.03.2005)
+du 14.03.2005 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -99,13 +99,13 @@ Arrête:
 
 ###### Art. 8 Délimitations
 
-<sup>1</sup> Les subventions fédérales et cantonales destinées à la lutte contre le bostryche sont octroyées pour les mesures réalisées dans les forêts de montagne. Les mesures subventionnées doivent être ordonnées par le Service des forêts et de la faune.
+<sup>1</sup> Les subventions fédérales et cantonales destinées à la lutte contre le bostryche sont octroyées pour les mesures réalisées dans les forêts de montagne. Les mesures subventionnées doivent être ordonnées par le Service des forêts et de la nature.
 
 <sup>2</sup> Les mesures réalisées dans les forêts incluses dans un projet de sylviculture B/C (forêts protectrices) sont en principe subventionnées dans le cadre dudit projet.
 
 <sup>3</sup> Aucune indemnité n'est allouée en faveur des mesures visant à prévenir ou à réparer les dégâts aux réserves forestières totales.
 
-<sup>4</sup> La Direction des institutions, de l'agriculture et des forêts peut décider de renoncer au subventionnement des mesures dans certaines forêts de montagne. Celles-ci sont indiquées sur une carte géographique publiée sur le site Internet du Service des forêts et de la faune.
+<sup>4</sup> La Direction des institutions, de l'agriculture et des forêts peut décider de renoncer au subventionnement des mesures dans certaines forêts de montagne. Celles-ci sont indiquées sur une carte géographique publiée sur le site Internet du Service des forêts et de la nature.
 
 <sup>5</sup> La Direction des institutions, de l'agriculture et des forêts peut décider d'octroyer une subvention cantonale pour les mesures de lutte dans les autres forêts.
 
@@ -136,9 +136,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.03.2005 | Acte | acte de base | 01.03.2005 | 2005_023 |
+| 02.04.2019 | Art. 8 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 al. 4 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2005 | 01.03.2005 | 2005_023 |
+| Art. 8 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 al. 4 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

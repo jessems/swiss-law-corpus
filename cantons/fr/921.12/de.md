@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.12"
 title: "Verordnung über die Bekämpfung des Borkenkäfers"
 lang: "de"
-version: "2005-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.12/versions/5708/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.12/versions/5993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4781"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bekämpfung des Borkenkäfers
 
-vom 14.03.2005 (Fassung in Kraft getreten am 01.03.2005)
+vom 14.03.2005 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -99,13 +99,13 @@ beschliesst:
 
 ###### Art. 8 Abgrenzungen
 
-<sup>1</sup> Die Beiträge von Bund und Kanton für die Borkenkäferbekämpfung werden für Massnahmen in den Bergwäldern gewährt. Die subventionierten Massnahmen müssen vom Amt für Wald, Wild und Fischerei angeordnet werden.
+<sup>1</sup> Die Beiträge von Bund und Kanton für die Borkenkäferbekämpfung werden für Massnahmen in den Bergwäldern gewährt. Die subventionierten Massnahmen müssen vom Amt für Wald und Natur angeordnet werden.
 
 <sup>2</sup> Massnahmen in den Wäldern eines Waldbauprojekts oder eines Schutzwaldpflegeprojekts B/C werden grundsätzlich im Rahmen des entsprechenden Projekts unterstützt.
 
 <sup>3</sup> Für Massnahmen zur Verhütung oder Behebung von Schäden in Vollreservaten wird keine Entschädigung ausgerichtet.
 
-<sup>4</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie auf die Subventionierung von Massnahmen in bestimmten Bergwäldern verzichtet. Diese sind auf einer auf der Website des Amts für Wald, Wild und Fischerei veröffentlichten Karte angegeben.
+<sup>4</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie auf die Subventionierung von Massnahmen in bestimmten Bergwäldern verzichtet. Diese sind auf einer auf der Website des Amts für Wald und Natur veröffentlichten Karte angegeben.
 
 <sup>5</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie einen kantonalen Beitrag für Bekämpfungsmassnahmen in den anderen Wäldern gewährt.
 
@@ -136,9 +136,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.03.2005 | Erlass | Grunderlass | 01.03.2005 | 2005_023 |
+| 02.04.2019 | Art. 8 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2005 | 01.03.2005 | 2005_023 |
+| Art. 8 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
