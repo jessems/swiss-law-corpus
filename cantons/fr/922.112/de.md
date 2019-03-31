@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.112"
 title: "Verordnung ILFD über die Grenzen der Wildsektoren"
 lang: "de"
-version: "2004-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.112/versions/5713/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.112/versions/5999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Grenzen der Wildsektoren
 
-vom 11.02.2004 (Fassung in Kraft getreten am 01.01.2004)
+vom 11.02.2004 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Grenzen der Wildsektoren sind auf der topografischen Jagdkarte des Kantons Freiburg eingezeichnet, die vom Amt für Wald, Wild und Fischerei herausgegeben wird.
+<sup>1</sup> Die Grenzen der Wildsektoren sind auf der topografischen Jagdkarte des Kantons Freiburg eingezeichnet, die vom Amt für Wald und Natur herausgegeben wird.
 
 ###### Art. 2
 
@@ -40,9 +40,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 11.02.2004 | Erlass | Grunderlass | 01.01.2004 | 2004_034 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.02.2004 | 01.01.2004 | 2004_034 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
