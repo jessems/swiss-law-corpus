@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/22407/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "pdf"
 ---
 
 214.6.11
 Reglement über die amtliche Vermessung (AVR)
-vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2017)
+vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. November 2003 über die amtliche Vermessung (AVG);
@@ -37,7 +37,8 @@ Amt für Vermessung und Geomatik (Art. 5 AVG)
 Das spezialisierte Amt auf dem Gebiet der amtlichen Vermessung ist das
 Amt für Vermessung und Geomatik (das Amt).
 2
-Das Amt kann im Rahmen seiner Aufsichtsfunktion von den Geometerinnen und Geometern die Herausgabe aller mit der amtlichen Vermessung zusammenhängenden Dokumente verlangen und bei Bedarf Büroinspektionen
+Das Amt kann im Rahmen seiner Aufsichtsfunktion von den Geometerinnen
+und Geometern die Herausgabe aller mit der amtlichen Vermessung zusammenhängenden Dokumente verlangen und bei Bedarf Büroinspektionen
 durchführen.
 3
 Das Amt sorgt für die Einheitlichkeit der für die amtliche Vermessung verwendeten EDV-Systeme und trifft die für die dauerhafte Datenverwaltung
@@ -52,18 +53,19 @@ Die Rekurskommission für die Ersterhebung und die Nomenklaturkommissionen haben
 214.6.11
 
 Amtliche Vermessung – R
-2
 
-Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission für die Ersterhebung und der Nomenklaturkommissionen werden gemäss
-der Verordnung über die Entschädigung der Mitglieder der Kommissionen
-des Staates entschädigt.
+Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission
+für die Ersterhebung und der Nomenklaturkommissionen werden gemäss der
+Verordnung über die Entschädigung der Mitglieder der Kommissionen des
+Staates entschädigt.
 3
 …
 4
-Die Auszahlung der Entschädigung an die Betroffenen wird vom Amt
-angeordnet.
+Die Auszahlung der Entschädigung an die Betroffenen wird vom Amt angeordnet.
 5
 Die Rekurskommission für die Ersterhebung und die Nomenklaturkommissionen legen der Finanzdirektion jedes Jahr einen Bericht über ihre Geschäftsführung vor.
+2
+
 1.3
 
 Gemeinsame Bestimmungen für die Ersterhebung und den
@@ -83,8 +85,8 @@ Grenzzeichen
 
 Art. 5
 
-Grenzfeststellung und Anbringen von Grenzzeichen (Art. 19
-und 20 AVG)
+Grenzfeststellung und Anbringen von Grenzzeichen (Art. 19 und
+20 AVG)
 1
 Die Fixpunkte werden mit standardisierten Grenzzeichen (Stein, Bolzen,
 Kreuz) versichert.
@@ -94,8 +96,8 @@ Grenzzeichen verzichtet werden, wenn:
 a) es sich um natürliche Grenzen handelt, namentlich bei Flüssen und
 Seen;
 b) die Grenzen Bauwerken folgen;
-c) die Grenzen identisch sind mit Strassen- und Wegrändern mit besonderen Rändern oder sich in vorwiegend landwirtschaftlichen Gebieten
-und ausserhalb der Bauzone befinden;
+c) die Grenzen identisch sind mit Strassen- und Wegrändern mit besonderen Rändern oder sich in vorwiegend landwirtschaftlichen Gebieten und
+ausserhalb der Bauzone befinden;
 d) es sich um Büro- (Art. 84 AVG) oder Projektmutationen (Art. 85 AVG)
 handelt.
 
@@ -104,22 +106,22 @@ handelt.
 214.6.11
 
 Amtliche Vermessung – R
-3
 
 Wenn die betroffenen Grundeigentümerinnen und Grundeigentümer die
-Versicherung der Grenzpunkte nicht ausdrücklich verlangen, unterbleibt
-diese, namentlich wenn:
+Versicherung der Grenzpunkte nicht ausdrücklich verlangen, unterbleibt diese, namentlich wenn:
 a) die Grenze aufgrund natürlicher Gegebenheiten dauernd und gut erkennbar ist;
 b) die Grenze festen baulichen Anlagen folgt, die im Plan für das Grundbuch dargestellt werden;
 c) es sich um eine Ersterhebung handelt (Art. 56 AVG).
 4
 Sind keine Grenzzeichen angebracht worden, so wird dies im Verbal vermerkt.
+3
+
 Art. 6
 Gemeindegrenzen – Im Allgemeinen (Art. 21 AVG)
 1
 Eine Gemeinde kann die Kennzeichnung der Gemeindegrenze mit besonderen Grenzzeichen (kommunale Grenzzeichen) beschliessen.
 2
-Kann sie sich mit der Nachbargemeinde nicht einigen, so muss sie die ent sprechenden Mehrkosten allein tragen.
+Kann sie sich mit der Nachbargemeinde nicht einigen, so muss sie die entsprechenden Mehrkosten allein tragen.
 3
 Die kommunalen Grenzzeichen von besonderem Interesse werden in ein
 vom Amt geführtes Inventar aufgenommen.
@@ -128,16 +130,16 @@ Art. 7
 Gemeindegrenzen – Übereinstimmung von Gemeinde- und
 Kantonsgrenzen (Art. 22 AVG)
 1
-Bildet die Gemeindegrenze gleichzeitig auch eine Kantonsgrenze, so ist
-der Änderungsentwurf dem Amt zu unterbreiten, das die notwendigen
-Schritte auf Kantonsebene in die Wege leitet.
+Bildet die Gemeindegrenze gleichzeitig auch eine Kantonsgrenze, so ist der
+Änderungsentwurf dem Amt zu unterbreiten, das die notwendigen Schritte
+auf Kantonsebene in die Wege leitet.
 2
 Die Finanzdirektion kann im Einvernehmen mit dem Nachbarkanton beschliessen, dass die Kantonsgrenze mit besonderen Grenzzeichen (kantonale
 Grenzzeichen) gekennzeichnet wird; die entsprechenden Mehrkosten trägt
 der Kanton.
 3
-Die kantonalen Grenzzeichen von besonderem Interesse werden in ein
-vom Amt geführtes Inventar aufgenommen.
+Die kantonalen Grenzzeichen von besonderem Interesse werden in ein vom
+Amt geführtes Inventar aufgenommen.
 1.3.3
 
 Parzellarvermessung
@@ -145,7 +147,7 @@ Parzellarvermessung
 Art. 8
 Plan für das Grundbuch (Art. 23 AVG)
 1
-Das Amt ist für die Erstellung und Nachführung des Plans für das Grund buch verantwortlich.
+Das Amt ist für die Erstellung und Nachführung des Plans für das Grundbuch verantwortlich.
 2
 Der Plan für das Grundbuch wird nach Artikel 7 der Verordnung vom 18.
 November 1992 über die amtliche Vermessung (VAV) sowie nach den vom
@@ -155,7 +157,6 @@ Amt erlassenen technischen Vorschriften erstellt.
 214.6.11
 
 Amtliche Vermessung – R
-3
 
 Das Amt legt in technischen Vorschriften fest:
 a) die Art und Weise, wie die Dienstbarkeiten nach Artikel 19 Abs. 1 Bst
@@ -164,14 +165,18 @@ b) das Format und die Anordnung des Titels und die Planbeschriftung.
 4
 Sind die Daten als EDV-Daten verfügbar, so gilt ferner Folgendes:
 a) Die Pläne für das Grundbuch werden durch eine Bildschirmanzeige ersetzt.
-b) Die Kopie für die Gemeindeschreiberei wird durch einen gebührenfreien Zugang zur Datenbank (Herunterladen, Bildschirmanzeige) ersetzt. Die notwendige Informatikausrüstung und das Erstellen von Papierkopien gehen zu Lasten der Gemeinde.
+b) Die Kopie für die Gemeindeschreiberei wird durch einen gebührenfreien Zugang zur Datenbank (Herunterladen, Bildschirmanzeige) ersetzt.
+Die notwendige Informatikausrüstung und das Erstellen von Papierkopien gehen zu Lasten der Gemeinde.
 c) ...
+3
+
 Art. 9
 Öffentliche Bäche und Fusswege
 1
 ...
 2
-Die Geometerinnen und Geometer melden die nicht aufgenommenen Bäche und öffentlichen Fusswege zur Anmerkung an.
+Die Geometerinnen und Geometer melden die nicht aufgenommenen Bäche
+und öffentlichen Fusswege zur Anmerkung an.
 Art. 10
 Liegenschaftskataster – Führung und Zugang (Art. 24 AVG)
 1
@@ -193,9 +198,8 @@ Art. 12
 Nummerierung der Grundstücke (Art. 24 AVG)
 1
 Die für die Nummerierung der Grundstücke verfügbaren Nummern werden
-von der Datenbank der Liegenschaftsbeschreibungen zugewiesen. Die für
-die Nummerierung der Stockwerkeigentumsanteile verfügbaren Nummern
-werden jedoch vom Grundbuchamt vergeben.
+von der Datenbank der Liegenschaftsbeschreibungen zugewiesen. Die für die
+Nummerierung der Stockwerkeigentumsanteile verfügbaren Nummern werden jedoch vom Grundbuchamt vergeben.
 
 4
 
@@ -239,10 +243,9 @@ Art. 17a Haftpflicht (Art. 32 AVG)
 1
 Die amtlichen Geometerinnen und Geometer müssen mit mindestens einer
 Million Franken gegen Haftungsansprüche versichert sein.
-2
+2 Ersterhebung
 2.1
 
-Ersterhebung
 Allgemeine Bestimmungen
 
 Art. 18
@@ -270,7 +273,8 @@ Art. 19
 Versammlung der Eigentümerinnen und Eigentümer (Art. 49
 AVG) – Im Allgemeinen
 1
-Entscheidet sich die Gemeinde für eine Versammlung der Eigentümerinnen und Eigentümer, so ist diese mindestens zwei Wochen im Voraus anzukündigen.
+Entscheidet sich die Gemeinde für eine Versammlung der Eigentümerinnen
+und Eigentümer, so ist diese mindestens zwei Wochen im Voraus anzukündigen.
 2
 Das Amt gibt die erforderlichen Informationen.
 Art. 20
@@ -279,8 +283,7 @@ Versammlung der Eigentümerinnen und Eigentümer (Art. 49
 AVG) – Im Falle einer Güterzusammenlegung (Art. 49 AVG)
 1
 Wird eine Ersterhebung im Anschluss an eine Güterzusammenlegung ausgeführt, so können die Eigentümerinnen und Eigentümer im Einvernehmen
-mit dem Gemeinderat an einer ordentlichen Genossenschaftsversammlung
-informiert werden.
+mit dem Gemeinderat an einer ordentlichen Genossenschaftsversammlung informiert werden.
 2
 Muss über ein Gebiet mit wenigen Eigentümerinnen und Eigentümern, das
 nicht zum Zusammenlegungsperimeter gehört, ebenfalls eine Ersterhebung
@@ -295,7 +298,8 @@ Die Weisungen über die Form des Inventarplans der öffentlichen Gebiete
 und der öffentlichen Durchgänge werden im Einvernehmen mit den betroffenen Amtsstellen festgelegt.
 2
 Durch die Gegenzeichnung des Inventarplans bestätigen der Gemeinderat,
-das Amt für Umwelt und das Tiefbauamt, dass die Bezeichnung des öffentli chen Gebietes und der öffentlichen Durchgänge ihres Zuständigkeitsbereichs der rechtlichen Lage entspricht.
+das Amt für Umwelt und das Tiefbauamt, dass die Bezeichnung des öffentlichen Gebietes und der öffentlichen Durchgänge ihres Zuständigkeitsbereichs
+der rechtlichen Lage entspricht.
 Art. 22
 Übergangskataster (Art. 57 AVG)
 1
@@ -304,8 +308,8 @@ Form auf; das Amt erstellt im Einvernehmen mit dem Grundbuch die entsprechende V
 2
 Der Übergangskataster umfasst im Besonderen:
 a) die Übereinstimmung zwischen den alten und den neuen Grundstücknummern;
-b) den Wortlaut der bestehenden Dienstbarkeiten und Grundlasten und
-die Vorschläge zur Behandlung der Dienstbarkeiten.
+b) den Wortlaut der bestehenden Dienstbarkeiten und Grundlasten und die
+Vorschläge zur Behandlung der Dienstbarkeiten.
 
 6
 
@@ -321,7 +325,8 @@ Auflage (Art. 59 und 60 AVG)
 1
 Die Auflageakten umfassen neben den in Artikel 59 Abs. 1 AVG aufgeführten Dokumenten folgende Unterlagen:
 a) einen erläuternden Bericht der Geometerin oder des Geometers;
-b) die Vereinbarungen über die Grenzverbesserungen und -bereinigungen, versehen mit der in Artikel 33 Abs. 2 AVG vorgesehenen Genehmigung;
+b) die Vereinbarungen über die Grenzverbesserungen und -bereinigungen,
+versehen mit der in Artikel 33 Abs. 2 AVG vorgesehenen Genehmigung;
 c) den rechtsgültigen Katasterplan;
 d) einen Plan des Ersterhebungsperimeters;
 e) die Akten der Strassennamen und der geografischen Namen der amtlichen Vermessung;
@@ -330,23 +335,21 @@ einen Plan mit den Gewässern, deren Grenzen Gegenstand der Auflage
 gemäss Artikel 60 AVG bilden.
 2
 Die Einsicht in die Auflageakten wird nur gewährt, wenn ein berechtigtes
-Interesse nachgewiesen wird; die in Absatz 1 Bst. b genannten Vereinbarun gen können nur von den betroffenen Eigentümerinnen und Eigentümern und
+Interesse nachgewiesen wird; die in Absatz 1 Bst. b genannten Vereinbarungen können nur von den betroffenen Eigentümerinnen und Eigentümern und
 Inhaberinnen und Inhabern dinglicher Rechte eingesehen werden.
 3
 Die Akten werden vor der Auflage dem Amt zur Kontrolle unterbreitet.
 Art. 24
 Erledigung (Art. 63 AVG)
 1
-Die Einigung, die durch Rückzug der Einsprache oder durch einen Vergleich zustande gekommen ist, wird in einem Protokoll festgehalten, das
-von der Geometerin oder vom Geometer, von der Einsprecherin oder vom
-Einsprecher und von den anderen Betroffenen unterzeichnet wird.
+Die Einigung, die durch Rückzug der Einsprache oder durch einen Vergleich zustande gekommen ist, wird in einem Protokoll festgehalten, das von
+der Geometerin oder vom Geometer, von der Einsprecherin oder vom Einsprecher und von den anderen Betroffenen unterzeichnet wird.
 2
 Die Einigungsprotokolle und die Entscheide der Geometerinnen und Geometer werden in das Verzeichnis der Einsprachen aufgenommen.
 Art. 25
 Beschwerden (Art. 64 AVG)
 1
-Die Rekurskommission für die Ersterhebung kann in den Fällen, die im
-Gesetz über die Verwaltungsrechtspflege vorgesehen sind, einen Kostenvorschuss verlangen.
+Die Rekurskommission für die Ersterhebung kann in den Fällen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen sind, einen Kostenvorschuss verlangen.
 Art. 26
 Abschluss der Auflage (Art. 69 AVG)
 1
@@ -357,16 +360,19 @@ Nach Erledigung der Einsprachen erstattet die Geometerin oder der Geometer dem G
 214.6.11
 
 Amtliche Vermessung – R
-2
 
 Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen dem Amt für Landwirtschaft und diejenigen der Flurbereinigungen
-der Forstwirtschaft dem Amt für Wald, Wild und Fischerei zur Genehmigung unterbreitet werden.
+der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
+2
+
 Art. 27
 Inkrafttreten (Art. 71 AVG)
 1
 Im Anschluss an das Anerkennungsverfahren gemäss der Gesetzgebung
-über das Grundbuch informiert das Grundbuchamt im Einvernehmen mit
-den Geometerinnen und Geometern das Amt über Änderungen, Ergänzungen oder Berichtigungen, die in den Dokumenten der Ersterhebung vorzunehmen sind.
+über das Grundbuch informiert das Grundbuchamt im Einvernehmen mit den
+Geometerinnen und Geometern das Amt über Änderungen, Ergänzungen
+oder Berichtigungen, die in den Dokumenten der Ersterhebung vorzunehmen
+sind.
 2
 Die Geometerinnen und Geometer führen diese innert kürzester Frist aus
 und übergeben die Dokumente anschliessend dem Amt.
@@ -386,13 +392,10 @@ a) die Kosten der Behörden und des Verwaltungspersonals aus Aufgaben,
 die ihnen durch die Gesetzgebung über die amtliche Vermessung übertragen werden, und
 b) die Kosten der Veröffentlichung der Auflagen.
 2
-Als jeweilige Grundeigentümerin oder jeweiliger Grundeigentümer im
-Sinne von Artikel 72 Abs. 2 AVG gilt, wer zum Zeitpunkt der Übergabe der
-Dokumente an das Grundbuchamt im Grundbuch eingetragen ist.
+Als jeweilige Grundeigentümerin oder jeweiliger Grundeigentümer im Sinne von Artikel 72 Abs. 2 AVG gilt, wer zum Zeitpunkt der Übergabe der Dokumente an das Grundbuchamt im Grundbuch eingetragen ist.
 Art. 29
 
-Kostenverteilung (Art.72 AVG) – Kosten zu Lasten der
-Gemeinde
+Kostenverteilung (Art.72 AVG) – Kosten zu Lasten der Gemeinde
 1
 Die Gemeinde nimmt in ihr Budget die Kosten auf, die zu ihren Lasten gehen, namentlich:
 a) die Kosten für die Bestimmung und Ausarbeitung des öffentlichen Gebiets und der öffentlichen Durchgänge (Art. 50 Abs. 2 AVG) und die
@@ -409,12 +412,12 @@ b)
 c)
 
 die Kosten für die Annahme der Strassennamen und der Gebäudenummerierung (Art. 52 AVG);
-ihren Anteil an den Kosten, die sie als Gemeinwesen oder als Privatei gentümerin zu tragen hat (Art. 72 AVG).
+ihren Anteil an den Kosten, die sie als Gemeinwesen oder als Privateigentümerin zu tragen hat (Art. 72 AVG).
 
 Art. 30
 Verteilungskriterien (Art. 73 AVG) – Im Allgemeinen
 1
-Die von den einzelnen Beteiligten zu tragenden Kosten werden nach Lie genschaften unter Berücksichtigung der Kriterien Eigentümerinnen und
+Die von den einzelnen Beteiligten zu tragenden Kosten werden nach Liegenschaften unter Berücksichtigung der Kriterien Eigentümerinnen und
 Eigentümer, Grundstücke, Gebäude und Flächen verteilt, wobei pro Eigentümerin bzw. Eigentümer 5 Punkte, pro Grundstück 2 Punkte, pro Gebäudeeinheit 3 Punkte und pro Flächenanteil von 1000 m² 1 Punkt berechnet werden.
 2
 Eine Gebäudeeinheit hat bis zu acht Ecken. Für eine Gruppe von einer bis
@@ -437,8 +440,8 @@ Massgebend ist die zum Zeitpunkt der Anerkennung durch den Bund geltende Abgrenz
 Art. 32
 Verteilungskriterien (Art. 73 AVG) – Öffentliches Gebiet
 1
-Die öffentlichen Grundstücke der Gemeinde und des Staates werden bei
-der Verteilung der Kosten unter den einzelnen Beteiligten nicht berücksichtigt.
+Die öffentlichen Grundstücke der Gemeinde und des Staates werden bei der
+Verteilung der Kosten unter den einzelnen Beteiligten nicht berücksichtigt.
 3
 3.1
 
@@ -462,8 +465,8 @@ Grenzen von Liegenschaften oder Dienstbarkeiten
 Art. 38
 Mutationsverbal (Art. 81 AVG)
 1
-Das Verbal wird auf der Grundlage des Liegenschaftskatasters und der
-vom Grundbuchamt mitgeteilten Dienstbarkeiten, Vormerkungen und Anmerkungen erstellt.
+Das Verbal wird auf der Grundlage des Liegenschaftskatasters und der vom
+Grundbuchamt mitgeteilten Dienstbarkeiten, Vormerkungen und Anmerkungen erstellt.
 2
 Wird eine Grenzänderung vorgenommen, um einen Teil einer Liegenschaft
 auf die Nachbarliegenschaft zu übertragen, so kann dieser Teil auf dem Mutationsverbal mit einer provisorischen Nummer bezeichnet werden («blaue
@@ -471,8 +474,7 @@ Nummer»).
 Art. 39
 Kontrolle durch das Amt (Art. 81 AVG)
 1
-Grundsätzlich müssen die Verbale vor ihrer Hinterlegung beim Grundbuchamt dem Amt zur Kontrolle unterbreitet werden. Nach der Kontrolle
-ihrer Übereinstimmung mit den Vorschriften über die amtliche Vermessung
+Grundsätzlich müssen die Verbale vor ihrer Hinterlegung beim Grundbuchamt dem Amt zur Kontrolle unterbreitet werden. Nach der Kontrolle ihrer Übereinstimmung mit den Vorschriften über die amtliche Vermessung
 versieht sie das Amt mit seinem Visum.
 2
 Das Amt kann von den Geometerinnen und Geometern zusätzliche, für die
@@ -481,20 +483,19 @@ Kontrolle notwendige Dokumente verlangen.
 Die Verbale werden in der Reihenfolge ihrer Dringlichkeit kontrolliert und
 innert zehn Tagen nach ihrer Übergabe zurückgegeben; diese Frist kann ausnahmsweise verlängert werden, namentlich wenn es sich um die Kontrolle
 von Verbalen mit zahlreichen Parzellen handelt. Die zehntägige Frist fängt
-von dem Zeitpunkt an zu laufen, in dem das Amt im Besitz sämtlicher für
-die Kontrolle notwendiger Dokumente ist.
+von dem Zeitpunkt an zu laufen, in dem das Amt im Besitz sämtlicher für die
+Kontrolle notwendiger Dokumente ist.
 4
 Die Verweigerung eines Visums ist zu begründen. Fehlt das Visum, so wird
 die Anmeldung von der Grundbuchverwalterin oder vom Grundbuchverwalter abgewiesen.
 Art. 40
 Projektmutation (Art. 85 AVG)
 1
-Die im Verbal festgelegte Grenze weicht vom Bau ab, wenn die Ungenau igkeit mehr als 10 cm beträgt.
+Die im Verbal festgelegte Grenze weicht vom Bau ab, wenn die Ungenauigkeit mehr als 10 cm beträgt.
 2
-Die Punkte und Grenzen der Ebenen «Bodenbedeckung» und «Grundeigentum» müssen genau übereinstimmen. Muss eine Ebene über die andere
-angepasst werden, so wird die Ebene privilegiert, die aus einer Vermessung
-resultiert.
+Die Punkte und Grenzen der Ebenen «Bodenbedeckung» und «Grundeigentum» müssen genau übereinstimmen. Muss eine Ebene über die andere angepasst werden, so wird die Ebene privilegiert, die aus einer Vermessung resultiert.
 3
+
 ...
 
 10
@@ -559,16 +560,15 @@ Amtliche Vermessung – R
 Art. 44
 Übergriff (Art. 86 AVG)
 1
-Stellen die Geometerinnen oder Geometer bei einer Katastererstellung
-fest, dass ein Gebäude auf ein benachbartes Grundstück übergreift, so teilen
-sie dies den betroffenen Eigentümerinnen und Eigentümern per Lettre signature mit und machen sie auf die Bestimmungen der Artikel 673 – 675
-ZGB aufmerksam.
+Stellen die Geometerinnen oder Geometer bei einer Katastererstellung fest,
+dass ein Gebäude auf ein benachbartes Grundstück übergreift, so teilen sie
+dies den betroffenen Eigentümerinnen und Eigentümern per Lettre signature
+mit und machen sie auf die Bestimmungen der Artikel 673 – 675 ZGB aufmerksam.
 Art. 45
 Bezug (Art. 88 AVG)
 1
 Das Amt kann den betroffenen Eigentümerinnen und Eigentümern die
-Rechnung für die Katastererstellung der Gebäude gleich nach Erhalt des
-Gebäudeaufnahmedossiers zustellen.
+Rechnung für die Katastererstellung der Gebäude gleich nach Erhalt des Gebäudeaufnahmedossiers zustellen.
 2
 Jeweilige Eigentümerin bzw. jeweiliger Eigentümer im Sinne von Artikel
 88 AVG ist, wer zum Zeitpunkt der Rechnungstellung im Grundbuch eingetragen ist.
@@ -588,7 +588,8 @@ Die Gemeinde beauftragt die Geometerinnen und Geometer oder andere
 Vermessungsfachleute mit der Katastererstellung von Änderungen nach Artikel 89 Abs. 1 Bst b AVG, sobald sie über die Erteilung der Baubewilligung
 informiert wird.
 2
-Sie verfährt in gleicher Weise, wenn sie erfährt, dass bewilligungspflichti ge Arbeiten ohne Baubewilligung ausgeführt wurden.
+Sie verfährt in gleicher Weise, wenn sie erfährt, dass bewilligungspflichtige
+Arbeiten ohne Baubewilligung ausgeführt wurden.
 Art. 47
 Katastererstellung (Art. 89 und 90 AVG)
 1
@@ -596,9 +597,11 @@ Nehmen die Geometerinnen und Geometer die Katastererstellung von Änderungen in 
 so setzen sie die Betroffenen davon in Kenntnis.
 2
 In den in Artikel 90 Abs. 1 AVG vorgesehenen Fällen sind die Kosten der
-Katastererstellung in den Erstellungskosten des Verbals inbegriffen. Wird
-die Katastererstellung jedoch bei der Erstellung eines Gebäudeaufnahmedossiers vorgenommen, so werden die sich nicht darauf beziehenden Kosten
-von den Eigentümerinnen und Eigentümern getragen, denen die Geometerinnen und Geometer die Rechnung direkt zustellen.
+Katastererstellung in den Erstellungskosten des Verbals inbegriffen. Wird die
+Katastererstellung jedoch bei der Erstellung eines Gebäudeaufnahmedossiers
+vorgenommen, so werden die sich nicht darauf beziehenden Kosten von den
+Eigentümerinnen und Eigentümern getragen, denen die Geometerinnen und
+Geometer die Rechnung direkt zustellen.
 
 12
 
@@ -611,10 +614,7 @@ Periodische Nachführung (Art. 91 AVG)
 1
 Die Arbeiten der periodischen Nachführung sind Gegenstand eines Vertrages zwischen den beauftragten Geometerinnen und Geometern und dem
 Staat.
-3.2.4
-
-Nachführung der Dokumente
-
+3.2.4 Nachführung der Dokumente
 Art. 49
 Mitteilung an das Amt (Art. 92 AVG)
 1
@@ -629,8 +629,7 @@ Artikel 94 AVG vorgesehene Frist aufmerksam.
 2
 Das Gesuch um Fristverlängerung muss spätestens zwei Monate vor Fristablauf eingereicht werden.
 3
-Für Arbeiten, die vom Amt in Zusammenhang mit letztlich nicht eingetragenen Verbalen ausgeführt werden, wird eine nach den effektiven Kosten
-berechnete Gebühr erhoben. Die Geometerkosten bleiben vorbehalten.
+Für Arbeiten, die vom Amt in Zusammenhang mit letztlich nicht eingetragenen Verbalen ausgeführt werden, wird eine nach den effektiven Kosten berechnete Gebühr erhoben. Die Geometerkosten bleiben vorbehalten.
 Art. 51
 
 Wiederherstellung der Grenzzeichen bei der Erstellung eines
@@ -645,8 +644,8 @@ Erneuerung
 
 Art. 52
 1
-Die Arbeiten einer Erneuerung werden in einem Vertrag zwischen den beauftragten Geometerinnen und Geometern und dem Staat geregelt, auch
-wenn die Erneuerung von der Gemeinde beschlossen wird.
+Die Arbeiten einer Erneuerung werden in einem Vertrag zwischen den beauftragten Geometerinnen und Geometern und dem Staat geregelt, auch wenn
+die Erneuerung von der Gemeinde beschlossen wird.
 
 13
 
@@ -665,15 +664,15 @@ Die Abgabe ist die Aushändigung von Auszügen und Auswertungen eines
 Datensatzes der amtlichen Vermessung. Sie ist mit dem Abgabedatum und
 der Identifikationsnummer der oder des Abgebenden versehen.
 2
-Die Zurverfügungstellung besteht für die Benutzerinnen und Benutzer in
-der Möglichkeit, gewisse Daten der amtlichen Vermessung auf Papier oder
-als interaktive Karten am Bildschirm einsehen oder beziehen zu können.
+Die Zurverfügungstellung besteht für die Benutzerinnen und Benutzer in der
+Möglichkeit, gewisse Daten der amtlichen Vermessung auf Papier oder als
+interaktive Karten am Bildschirm einsehen oder beziehen zu können.
 Art. 54
 Benutzerinnen und Benutzer
 1
-Dauerbenutzerinnen und -benutzer müssen für die Nutzung der Daten
-einen entsprechenden Vertrag mit dem Amt abschliessen. Die Mindestdauer
-des Vertrags beträgt fünf Jahre.
+Dauerbenutzerinnen und -benutzer müssen für die Nutzung der Daten einen
+entsprechenden Vertrag mit dem Amt abschliessen. Die Mindestdauer des
+Vertrags beträgt fünf Jahre.
 2
 Die kantonalen Dienststellen, die Gemeinden und die Dauerbenutzerinnen
 und -benutzer müssen den Anschluss an die kantonale Datenbank beim Amt
@@ -681,8 +680,7 @@ beantragen; das Amt kann ihnen eine Identifikationsnummer zuteilen.
 3
 Die amtlichen Geometerinnen und Geometer sind von Amts wegen an die
 Datenbank angeschlossen; sie erhalten gegen eine Pauschalgebühr (Art. 59
-Abs. 4) eine Identifikationsnummer, die sie berechtigt, Datenauszüge zu
-machen und diese abzugeben.
+Abs. 4) eine Identifikationsnummer, die sie berechtigt, Datenauszüge zu machen und diese abzugeben.
 Art. 55
 Benutzungsmodalitäten – Abgabe
 1
@@ -694,10 +692,10 @@ Die Bewilligung kann mit der Auflage erteilt werden, dass die Quelle der
 Daten angegeben wird.
 3
 Ist die Pauschalgebühr (Art. 59 Abs. 4) bezahlt, so erhalten die amtlichen
-Geometerinnen und Geometer eine Identifikationsnummer, die sie berech tigt, Auszüge von Daten zu machen und abzugeben.
+Geometerinnen und Geometer eine Identifikationsnummer, die sie berechtigt,
+Auszüge von Daten zu machen und abzugeben.
 4
-Die Bewilligungen der Eidgenössischen Vermessungsdirektion bleiben
-vorbehalten.
+Die Bewilligungen der Eidgenössischen Vermessungsdirektion bleiben vorbehalten.
 
 14
 
@@ -721,8 +719,8 @@ Gebühren – Grundsätze
 1
 Für die Abgabe wird eine Gebühr erhoben.
 2
-Diese Gebühr setzt sich zusammen aus den Bearbeitungs- und Betriebskosten (Art. 58 Abs. 1) und einem Teil der Investitionskosten (Art. 58 Abs.
-2). Bei der Abgabe in grafischer Form werden nur die Bearbeitungs- und
+Diese Gebühr setzt sich zusammen aus den Bearbeitungs- und Betriebskosten (Art. 58 Abs. 1) und einem Teil der Investitionskosten (Art. 58 Abs. 2).
+Bei der Abgabe in grafischer Form werden nur die Bearbeitungs- und
 Betriebskosten in Rechnung gestellt.
 3
 Die Gebühr der Dauerbenutzerinnen und -benutzer berechnet sich nach der
@@ -735,9 +733,8 @@ Für die Einsichtnahme wird keine Gebühr erhoben.
 Art. 58
 Gebühren – Berechnungsgrundlagen
 1
-Die Bearbeitungs- und Betriebskosten beruhen auf dem Honorartarif für
-die Nachführung der Grundbuchvermessung; die Finanzdirektion setzt den
-Anwendungsfaktor fest.
+Die Bearbeitungs- und Betriebskosten beruhen auf dem Honorartarif für die
+Nachführung der Grundbuchvermessung; die Finanzdirektion setzt den Anwendungsfaktor fest.
 2
 Der Anteil der Investitionskosten variiert je nach Dichte der abgegebenen
 Informationen. Er bemisst sich nach den in Artikel 3 TVAV definierten Toleranzstufen.
@@ -767,30 +764,27 @@ Betrag der Gebühr
 Mit Ausnahme der Kopien nach Artikel 56 Abs. 1 beträgt der Preis für eine
 Abgabe mindestens 50 Franken.
 2
-Der für den Anteil an den Investitionskosten erhobene Betrag für eine ge legentliche Abgabe ist nur für eine Abgabe von 50 Hektaren und mehr ge schuldet. Er wird wie folgt berechnet:
+Der für den Anteil an den Investitionskosten erhobene Betrag für eine gelegentliche Abgabe ist nur für eine Abgabe von 50 Hektaren und mehr geschuldet. Er wird wie folgt berechnet:
 a) für die Toleranzstufen TS 1 und TS 2 (Stadtgebiete, überbaute Gebiete
 und Bauzonen): 20 Franken pro Hektare;
 b) für die Toleranzstufe TS 3 (intensiv genutzte Landwirtschafts- und
 Forstwirtschaftsgebiete): 4 Franken pro Hektare;
 c) für die Toleranzstufen TS 4 und TS 5 (extensiv genutzte Landwirtschafts- und Forstwirtschaftsgebiete, Sömmerungsgebiete und unproduktive Gebiete): 40 Rappen pro Hektare.
 3
-Die jährliche Gebühr für Dauerbenutzerinnen und -benutzer entspricht
-50 % der in Absatz 2 genannten Beträge, höchstens jedoch 50'000 Franken.
+Die jährliche Gebühr für Dauerbenutzerinnen und -benutzer entspricht 50 %
+der in Absatz 2 genannten Beträge, höchstens jedoch 50'000 Franken.
 4
-Der jährliche Pauschalbetrag pro amtliche Geometerin oder amtlicher
-Geometer beträgt 5000 Franken. Sind mehrere amtliche Geometerinnen und
-Geometer bei der gleichen Gesellschaft angestellt oder Teilhaberinnen und
-Teilhaber einer Gesellschaft, so wird dieser Betrag für die zweite Geomete rin bzw. den zweiten Geometer um 1000 Franken und für die weiteren Geometerinnen und Geometer um je 2000 Franken gekürzt.
+Der jährliche Pauschalbetrag pro amtliche Geometerin oder amtlicher Geometer beträgt 5000 Franken. Sind mehrere amtliche Geometerinnen und Geometer bei der gleichen Gesellschaft angestellt oder Teilhaberinnen und Teilhaber einer Gesellschaft, so wird dieser Betrag für die zweite Geometerin
+bzw. den zweiten Geometer um 1000 Franken und für die weiteren Geometerinnen und Geometer um je 2000 Franken gekürzt.
 5
-Betrifft die Abgabe den Übersichtsplan, so beträgt die Gebühr 4 Rappen
-pro Hektare.
+Betrifft die Abgabe den Übersichtsplan, so beträgt die Gebühr 4 Rappen pro
+Hektare.
 Art. 60
 Befreiung
 1
 Die Benutzung von Vermessungsdaten für schulische oder wissenschaftliche Zwecke ist gebührenfrei.
 2
-Von Gebühren, mit Ausnahme der Gebühren für die Informationsebene
-Höhen (Art. 58 Abs. 3), sind befreit:
+Von Gebühren, mit Ausnahme der Gebühren für die Informationsebene Höhen (Art. 58 Abs. 3), sind befreit:
 a) die Dienststellen der allgemeinen Bundesverwaltung;
 b) die Dienststellen des Staates, die Gemeinden und Gemeindeverbände,
 sofern die Auswertungen oder Auszüge für ihre eigenen Zwecke bestimmt sind, und
@@ -801,7 +795,6 @@ sofern die Auswertungen oder Auszüge für ihre eigenen Zwecke bestimmt sind, un
 Amtliche Vermessung – R
 
 c)
-
 4
 4.1
 
@@ -813,8 +806,8 @@ Art. 61
 Plan für das Grundbuch (Art. 23 AVG)
 1
 Die Papierkopie des Planes wird beibehalten, solange es technisch nicht
-möglich ist, sie durch eine Bildschirmanzeige nach Artikel 8 Abs. 4 Bst. a
-zu ersetzen.
+möglich ist, sie durch eine Bildschirmanzeige nach Artikel 8 Abs. 4 Bst. a zu
+ersetzen.
 Art. 62
 Katastererstellung des öffentlichen Grundes (Art. 107 AVG)
 1
@@ -831,12 +824,10 @@ Amtet eine Geometerin oder ein Geometer vorübergehend weiterhin als
 Aufbewahrungsgeometerin oder -geometer, so sind für das Verhältnis zwischen dieser Person, dem Amt und den anderen Geometerinnen und Geometern die Artikel 33–37 des Reglements im Wortlaut, der vor der Änderung
 vom 21. Februar 2017 galt, massgebend.
 Art. 64
-4.2
 
 ...
 
-Schlussbestimmungen
-
+4.2 Schlussbestimmungen
 Art. 65
 Aufhebung bisherigen Rechts
 1
@@ -856,8 +847,7 @@ Amtliche Vermessung – R
 c)
 
 der Ausführungsbeschluss vom 15. Januar 1996 zu den Bestimmungen
-des Bundes über die Abgabe von Auszügen und Auswertungen der
-amtlichen Vermessung (SGF 214.6.13).
+des Bundes über die Abgabe von Auszügen und Auswertungen der amtlichen Vermessung (SGF 214.6.13).
 
 Art. 66
 
@@ -869,8 +859,8 @@ Art. 67
 
 Änderung bisherigen Rechts – Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte
 1
-Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über
-die Nutzbarmachung der Wasserkräfte (SGF 773.11) wird wie folgt geändert:
+Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
+Nutzbarmachung der Wasserkräfte (SGF 773.11) wird wie folgt geändert:
 ...
 Art. 68
 
@@ -883,8 +873,8 @@ Art. 69
 Änderung bisherigen Rechts – Reglement über den Wald und
 den Schutz vor Naturereignissen
 1
-Das Reglement vom 11. Dezember 2001 über den Wald und den Schutz
-vor Naturereignissen (SGF 921.11) wird wie folgt geändert:
+Das Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
+Naturereignissen (SGF 921.11) wird wie folgt geändert:
 ...
 Art. 70
 Inkrafttreten
@@ -896,7 +886,6 @@ Dieses Reglement tritt am 1. April 2005 in Kraft.
 214.6.11
 
 Amtliche Vermessung – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 22.03.2005
@@ -941,6 +930,7 @@ Beschluss
 21.02.2017
 21.02.2017
 21.02.2017
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -985,6 +975,7 @@ Art. 52
 Art. 63
 Art. 63a
 Art. 64
+Art. 26 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1029,6 +1020,9 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+
+19
 
 Inkrafttreten
 01.04.2005
@@ -1073,6 +1067,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.04.2019
 
 Quelle (ASF seit 2002)
 2005_036
@@ -1117,27 +1112,14 @@ Quelle (ASF seit 2002)
 2017_018
 2017_018
 2017_018
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Beschluss
-22.03.2005
-
-19
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2005
-2005_036
+2019_023
 
 214.6.11
 
 Amtliche Vermessung – R
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
 Art. 3
 Art. 3
 Abschnitt 1.3
@@ -1160,6 +1142,7 @@ Art. 22
 Art. 23
 Art. 25
 Art. 26
+Art. 26 Abs. 2
 Art. 27
 Art. 30
 Abschnitt 3.1
@@ -1181,6 +1164,7 @@ Art. 63a
 Art. 64
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -1196,6 +1180,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1224,6 +1209,7 @@ eingefügt
 aufgehoben
 
 Beschluss
+22.03.2005
 16.11.2010
 21.02.2017
 21.02.2017
@@ -1246,6 +1232,7 @@ Beschluss
 21.02.2017
 21.02.2017
 27.03.2007
+02.04.2019
 21.02.2017
 21.02.2017
 21.02.2017
@@ -1269,6 +1256,7 @@ Beschluss
 20
 
 Inkrafttreten
+01.04.2005
 01.01.2012
 01.04.2017
 01.04.2017
@@ -1291,6 +1279,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.03.2007
+01.04.2019
 01.04.2017
 01.04.2017
 01.04.2017
@@ -1312,6 +1301,7 @@ Inkrafttreten
 01.04.2017
 
 Quelle (ASF seit 2002)
+2005_036
 2010_127
 2017_018
 2017_018
@@ -1334,6 +1324,7 @@ Quelle (ASF seit 2002)
 2017_018
 2017_018
 2007_044
+2019_023
 2017_018
 2017_018
 2017_018
