@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "de"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/5455/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/5986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewässerreglement
 
 (GewR)
 
-vom 21.06.2011 (Fassung in Kraft getreten am 01.05.2016)
+vom 21.06.2011 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -391,7 +391,7 @@ beschliesst:
 
 <sup>2</sup> Er hilft bei einer Verschmutzung und berät bei der Wahl der Massnahmen gegen die Umweltverschmutzung und der Sofortmassnahmen zur Abfallentsorgung.
 
-<sup>3</sup> Bei Gewässerverschmutzungen ohne Einsatz eines StP oder der Ortsfeuerwehr legen der UDV und das Amt für Wald, Wild und Fischerei die notwendigen Massnahmen fest.
+<sup>3</sup> Bei Gewässerverschmutzungen ohne Einsatz eines StP oder der Ortsfeuerwehr legen der UDV und das Amt für Wald und Natur die notwendigen Massnahmen fest.
 
 ###### Art. 43 Verschmutzung auf den Nationalstrassen
 
@@ -749,6 +749,7 @@ beschliesst:
 | 12.09.2016 | Art. 55 | geändert | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 57 | geändert | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 60 | geändert | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 42 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -758,6 +759,7 @@ beschliesst:
 | Art. 4 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 5 | aufgehoben | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 11a | eingefügt | 15.12.2014 | 01.01.2015 | 2014_110 |
+| Art. 42 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 48 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 52 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 55 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
