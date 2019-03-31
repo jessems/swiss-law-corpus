@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19688/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/19689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 813.11
 Ausführungsbeschluss zur Bundesgesetzgebung über die
 Luftreinhaltung
-vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2009)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -30,12 +30,12 @@ Vollziehende Behörden im Sinne der Bundesgesetzgebung sind:
 a) der Staatsrat,
 b) die Raumplanungs-, Umwelt- und Baudirektion (die Direktion),
 c) das Amt für Umwelt (das Amt),
-cbis ) das Amt für Wald, Wild und Fischerei,
+cbis ) das Amt für Wald und Natur,
 cter ) das Landwirtschaftliche Institut des Kantons Freiburg (LIG),
 d) die Gemeinden.
 2
-Der Vollzug durch die im Beschluss betreffend die obligatorische Kontrolle gewisser Heizungs- und Warmwasseraufbereitungsanlagen vorgesehenen
-Organe bleibt vorbehalten.
+Der Vollzug durch die im Beschluss betreffend die obligatorische Kontrolle
+gewisser Heizungs- und Warmwasseraufbereitungsanlagen vorgesehenen Organe bleibt vorbehalten.
 Art. 2
 1
 Der Staatsrat vollzieht die Massnahmen gegen übermässige Immissionen
@@ -65,23 +65,26 @@ Art. 4a
 1
 Die Gemeinden behandeln die Klagen über schädliche und lästige Einwirkungen; sie bemühen sich dabei um eine Schlichtung. Erweist sich eine Sanierungsverfügung als notwendig, so überweisen sie die Akten der Direktion.
 2
-Sie kontrollieren die Einhaltung der Artikel 26a und 26b Abs. 1 LRV in
-Bezug auf das Verbrennen von Feld- und Gartenabfällen.
+Sie kontrollieren die Einhaltung der Artikel 26a und 26b Abs. 1 LRV in Bezug auf das Verbrennen von Feld- und Gartenabfällen.
 3
-In Anwendung von Artikel 10 Abs. 1 Bst. d des Gesetzes vom 13. Novem ber 1996 über die Abfallbewirtschaftung (ABG) und von Artikel 26b Abs. 3
+In Anwendung von Artikel 10 Abs. 1 Bst. d des Gesetzes vom 13. November 1996 über die Abfallbewirtschaftung (ABG) und von Artikel 26b Abs. 3
 LRV können sie das Verbrennen von Feld- und Gartenabfällen ausserhalb
 von Anlagen innerhalb eines bestimmten Perimeters einschränken oder verbieten, wenn übermässige Immissionen zu erwarten sind.
 Art. 4b
 1
-Das Amt für Wald, Wild und Fischerei ist die zuständige Behörde für das
-Verbrennen von Waldabfällen. Es stellt die entsprechenden Kontrollen sicher und kann im Einzelfall Bewilligungen nach Artikel 26b LRV erteilen.
+Das Amt für Wald und Natur ist die zuständige Behörde für das Verbrennen
+von Waldabfällen. Es stellt die entsprechenden Kontrollen sicher und kann
+im Einzelfall Bewilligungen nach Artikel 26b LRV erteilen.
 2
-Als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung
-ordnet das LIG die Verbrennung von Feld- und Gartenabfällen an, wenn diese Abfälle aus Sicht des Pflanzenschutzes nicht anders beseitigt werden können (Art. 26b Abs. 2 LRV).
+Als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung ordnet das LIG die Verbrennung von Feld- und Gartenabfällen an, wenn diese
+Abfälle aus Sicht des Pflanzenschutzes nicht anders beseitigt werden können
+(Art. 26b Abs. 2 LRV).
 Art. 5
 1
-Die LRV wird bei neuen stationären Anlagen sowie bei Verkehrsanlagen
-im Rahmen des Bewilligungs- oder Genehmigungsverfahrens für diese Anlagen vollzogen.
+Die LRV wird bei neuen stationären Anlagen sowie bei Verkehrsanlagen im
+Rahmen des Bewilligungs- oder Genehmigungsverfahrens für diese Anlagen
+vollzogen.
+
 2
 
 813.11
@@ -112,7 +115,6 @@ Verkehr, Energie und Kommunikation genehmigt worden.
 813.11
 
 Luftreinhaltung – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.06.1992
@@ -130,6 +132,8 @@ Beschluss
 30.09.2008
 30.09.2008
 30.09.2008
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -147,6 +151,8 @@ Art. 1
 Art. 3
 Art. 4a
 Art. 4b
+Art. 1 Abs. 1, cbis )
+Art. 4b Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -164,6 +170,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 Inkrafttreten
 01.07.1992
@@ -181,6 +189,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 263 / d 263
@@ -198,6 +208,8 @@ BL/AGS 1998 f 218 / d 218
 2008_104
 2008_104
 2008_104
+2019_023
+2019_023
 
 Inkrafttreten
 01.07.1992
@@ -206,6 +218,7 @@ Inkrafttreten
 01.05.1998
 01.01.2003
 01.01.2009
+01.04.2019
 01.01.2003
 01.01.2009
 01.05.1998
@@ -214,6 +227,7 @@ Inkrafttreten
 01.01.2003
 01.01.2009
 01.01.2009
+01.04.2019
 01.05.1998
 
 Quelle (ASF seit 2002)
@@ -223,6 +237,7 @@ BL/AGS 1998 f 218 / d 218
 BL/AGS 1998 f 218 / d 218
 2002_120
 2008_104
+2019_023
 2002_120
 2008_104
 BL/AGS 1998 f 218 / d 218
@@ -231,6 +246,7 @@ BL/AGS 1998 f 218 / d 218
 2002_120
 2008_104
 2008_104
+2019_023
 BL/AGS 1998 f 218 / d 218
 
 Änderungstabelle – Nach Artikel
@@ -241,6 +257,7 @@ Ingress
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1, cbis )
 Art. 3
 Art. 3
 Art. 4
@@ -249,6 +266,7 @@ Art. 4a
 Art. 4a
 Art. 4a
 Art. 4b
+Art. 4b Abs. 1
 Art. 7
 
 Änderungstyp
@@ -262,10 +280,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 
 Beschluss
@@ -275,6 +295,7 @@ Beschluss
 28.04.1998
 14.11.2002
 30.09.2008
+02.04.2019
 14.11.2002
 30.09.2008
 28.04.1998
@@ -283,6 +304,7 @@ Beschluss
 14.11.2002
 30.09.2008
 30.09.2008
+02.04.2019
 28.04.1998
 
 4
