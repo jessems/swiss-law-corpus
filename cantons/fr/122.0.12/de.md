@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2017-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/4993/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/6027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.06.2017)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -107,6 +107,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - o) den Tierschutz;
 - p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das Wild;
 - q) die Staatsreben,
+- r) den Natur- und Landschaftsschutz und die Begleitung der Natur-pärke,
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
@@ -190,7 +191,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - a<sup>ter</sup>) die Umsetzung der Agglomerationspolitik des Bundes;
 - b) den Umweltschutz;
 - c) den Gewässerschutz;
-- d) den Natur- und Landschaftsschutz und die Begleitung der Naturpärke;
+- d) …
 - e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
 - f) den Wasserbau;
 - g) die öffentlichen Sachen des Kantons;
@@ -290,6 +291,8 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 29.02.2016 | Art. 9a | eingefügt | 01.03.2016 | 2016_032 |
 | 08.11.2016 | Art. 9 | geändert | 01.01.2017 | 2016_149 |
 | 15.05.2017 | Art. 9 | geändert | 01.06.2017 | 2017_041 |
+| 02.04.2019 | Art. 4 Abs. 1, r) | eingefügt | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 1, d) | aufgehoben | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -313,6 +316,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 3 | geändert | 06.03.2012 | 01.04.2012 | 2012_021 |
 | Art. 4 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 4 Abs. 1, r) | eingefügt | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 5 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 5 | geändert | 14.12.2015 | 01.01.2015 | 2015_136 |
@@ -325,6 +329,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 8 | geändert | 13.04.2010 | 01.05.2010 | 2010_047 |
 | Art. 8 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 8 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 8 Abs. 1, d) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | geändert | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
 | Art. 9 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2017-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/4993/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/6027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.06.2017)
+du 12.03.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -106,7 +106,8 @@ et les autres tâches placées dans sa compétence.
 - n) l'assurance des animaux de rente;
 - o) la protection des animaux;
 - p) les forêts, les mesures de protection contre les catastrophes naturelles et la faune;
-- q) les vignes de l'Etat,
+- q) les vignes de l'Etat;
+- r) la protection de la nature et du paysage et l'accompagnement des parcs naturels,
 
 et les autres tâches placées dans sa compétence.
 
@@ -190,7 +191,7 @@ et les autres tâches placées dans sa compétence.
 - a<sup>ter</sup>) la mise en œuvre de la politique fédérale des agglomérations;
 - b) la protection de l'environnement;
 - c) la protection des eaux;
-- d) la protection de la nature et du paysage et l'accompagnement des parcs naturels;
+- d) …
 - e) la coordination en matière de protection contre les dangers naturels;
 - f) l'aménagement des cours d'eau;
 - g) le domaine public cantonal;
@@ -290,6 +291,8 @@ et les autres tâches placées dans sa compétence.
 | 29.02.2016 | Art. 9a | introduit | 01.03.2016 | 2016_032 |
 | 08.11.2016 | Art. 9 | modifié | 01.01.2017 | 2016_149 |
 | 15.05.2017 | Art. 9 | modifié | 01.06.2017 | 2017_041 |
+| 02.04.2019 | Art. 4 al. 1, r) | introduit | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 al. 1, d) | abrogé | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -313,6 +316,7 @@ et les autres tâches placées dans sa compétence.
 | Art. 3 | modifié | 06.03.2012 | 01.04.2012 | 2012_021 |
 | Art. 4 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 4 al. 1, r) | introduit | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | modifié | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 5 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 5 | modifié | 14.12.2015 | 01.01.2015 | 2015_136 |
@@ -325,6 +329,7 @@ et les autres tâches placées dans sa compétence.
 | Art. 8 | modifié | 13.04.2010 | 01.05.2010 | 2010_047 |
 | Art. 8 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 8 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 8 al. 1, d) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
 | Art. 9 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
