@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.17"
 title: "Beschluss über den Fonds für forstliche Investitionskredite"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.17/versions/5710/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.17/versions/6328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5112"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté portant création d'un fonds d'investissement forestier
 
-du 20.11.1995 (version entrée en vigueur le 01.01.2003)
+du 20.11.1995 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -65,7 +65,7 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Le fonds est géré par l'Administration des finances. La gestion administrative relève du Service des forêts et de la faune.
+<sup>1</sup> Le fonds est géré par l'Administration des finances. La gestion administrative relève du Service des forêts et de la nature.
 
 ###### Art. 6
 
@@ -75,25 +75,25 @@ Arrête:
 
 ###### Art. 7
 
-<sup>1</sup> Le requérant ou la requérante adresse sa demande à l'ingénieur forestier ou à l'ingénieure forestière d'arrondissement qui l'instruit et la transmet, avec son préavis, au Service des forêts et de la faune.
+<sup>1</sup> Le requérant ou la requérante adresse sa demande à l'ingénieur forestier ou à l'ingénieure forestière d'arrondissement qui l'instruit et la transmet, avec son préavis, au Service des forêts et de la nature.
 
 ###### Art. 8
 
-<sup>1</sup> Les prêts ainsi que leurs modalités font l'objet d'une décision du Service des forêts et de la faune.
+<sup>1</sup> Les prêts ainsi que leurs modalités font l'objet d'une décision du Service des forêts et de la nature.
 
-<sup>2</sup> Le Service des forêts et de la faune est également habilité à statuer sur la restitution d'un prêt.
+<sup>2</sup> Le Service des forêts et de la nature est également habilité à statuer sur la restitution d'un prêt.
 
 ###### Art. 9
 
 <sup>1</sup> Celui ou celle qui requiert l'aide prévue dans le présent arrêté est tenu/e de fournir tout renseignement en rapport avec l'objet de l'aide ainsi que sur sa situation financière.
 
-<sup>2</sup> Si l'obligation de renseigner est enfreinte, le Service des forêts et de la faune peut refuser l'aide ou exiger la restitution des montants déjà versés.
+<sup>2</sup> Si l'obligation de renseigner est enfreinte, le Service des forêts et de la nature peut refuser l'aide ou exiger la restitution des montants déjà versés.
 
-<sup>3</sup> Lorsque le Service des forêts et de la faune est induit en erreur par des affirmations inexactes ou par dissimulation, l'aide est supprimée ou refusée. Les montants versés sont restitués, et un intérêt sur les prêts accordés est perçu.
+<sup>3</sup> Lorsque le Service des forêts et de la nature est induit en erreur par des affirmations inexactes ou par dissimulation, l'aide est supprimée ou refusée. Les montants versés sont restitués, et un intérêt sur les prêts accordés est perçu.
 
 ###### Art. 10
 
-<sup>1</sup> Le ou la bénéficiaire informe le Service des forêts et de la faune lorsque le but de l'aide est modifié et que, de ce fait, il ne correspond plus aux objectifs du présent arrêté.
+<sup>1</sup> Le ou la bénéficiaire informe le Service des forêts et de la nature lorsque le but de l'aide est modifié et que, de ce fait, il ne correspond plus aux objectifs du présent arrêté.
 
 <sup>2</sup> Les montants versés sont restitués.
 
@@ -121,10 +121,17 @@ BL/AGS 1995 f 595 / d 594
 | 11.12.2001 | Art. 10 | modifié | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 5 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
+| 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 9 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 9 al. 3 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 10 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -133,12 +140,19 @@ BL/AGS 1995 f 595 / d 594
 | Acte | acte de base | 20.11.1995 | 01.11.1995 | BL/AGS 1995 f 595 / d 594 |
 | Art. 5 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 9 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
