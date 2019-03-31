@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2343/show_as_json"
+version: "2019-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.01.2019)
+Vom 22.02.2001 (Stand 01.04.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -332,22 +332,22 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 31 Zuständigkeit für Wahlen
 
-<sup>1</sup> Das Volk wählt:
+<sup>1</sup> Das Volk wählt die Friedensrichterinnen und Friedensrichter. \*
 
-- a. \* die Präsidien und die Mitglieder der Zivilkreisgerichte;
-- b. die Friedensrichterinnen und Friedensrichter.
+- a. \* …
+- b. \* …
 
 <sup>2</sup> Der Landrat wählt:
 
 - a. \* die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
 - b. \* aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
-- c. \* die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
+- c. \* die Präsidien, die Vizepräsidien und die Mitglieder des Strafgerichts, des Steuer- und Enteignungsgerichts und der Zivilkreisgerichte sowie die Mitglieder des Jugendgerichts;
 - d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte;
 - e. \* auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
 
 <sup>3</sup> ... \*
 
-<sup>4</sup> Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer einer Amtsperiode. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Landrat regelt das Nähere über die Wahlen durch den Landrat. \*
 
@@ -701,7 +701,7 @@ GS 34.0161
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4111)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5037)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -820,8 +820,13 @@ GS 34.0161
 | 17.05.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 13 Abs. 4 | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 22 Abs. 3 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1, Bst. a. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1, Bst. b. | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. a. | geändert | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. b. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 2, Bst. c. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 4 | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 5 | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31a | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 32 Abs. 1, Bst. a. | geändert | GS 2018.069 |
@@ -903,13 +908,18 @@ GS 34.0161
 | § 28 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 29 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 30 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
+| § 31 Abs. 1 | 17.05.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 31 Abs. 1, Bst. a. | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
+| § 31 Abs. 1, Bst. a. | 17.05.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
+| § 31 Abs. 1, Bst. b. | 17.05.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
 | § 31 Abs. 2, Bst. a. | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 31 Abs. 2, Bst. b. | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 31 Abs. 2, Bst. c. | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
+| § 31 Abs. 2, Bst. c. | 17.05.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 31 Abs. 2, Bst. e. | 03.11.2005 | 01.01.2006 | eingefügt | GS 35.881 |
 | § 31 Abs. 3 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 31 Abs. 4 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
+| § 31 Abs. 4 | 17.05.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
 | § 31 Abs. 5 | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 31a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 32 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.98 |
