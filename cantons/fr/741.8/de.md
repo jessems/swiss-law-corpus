@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.8"
 title: "Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen"
 lang: "de"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.8/versions/5381/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.8/versions/7183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5902"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen
 
 (AGNSG)
 
-vom 14.02.1961 (Fassung in Kraft getreten am 01.03.2007)
+vom 14.02.1961 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 6 Grundstückkommission für Nationalstrassen
 
-<sup>1</sup> Der Staatsrat bestellt eine Grundstückkommission für Nationalstrassen. Das Autobahnamt, das Amt für Landwirtschaft, das Amt für Vermessung und Geomatik und das Amt für Wald, Wild und Fischerei stellen je ein Mitglied.
+<sup>1</sup> Der Staatsrat bestellt eine Grundstückkommission für Nationalstrassen. Das Autobahnamt, das Amt für Landwirtschaft, das Amt für Vermessung und Geomatik und das Amt für Wald und Natur stellen je ein Mitglied.
 
 ###### Art. 7 Befugnisse der Kommission Im Allgemeinen
 
@@ -255,6 +255,7 @@ BL/AGS 1961 f 15 / d 14
 | 27.03.2007 | Art. 7 | geändert | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 20 | geändert | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 22 | geändert | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 6 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -269,6 +270,7 @@ BL/AGS 1961 f 15 / d 14
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 6 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 6 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -289,5 +291,5 @@ BL/AGS 1961 f 15 / d 14
 | Art. 24 | geändert | 30.05.1990 | 01.01.1991 | BL/AGS 1990 f 241 / d 242 |
 | Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Promulgierung durch Beschluss vom 31.03.1961.
