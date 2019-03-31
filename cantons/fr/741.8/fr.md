@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.8"
 title: "Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.8/versions/5381/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.8/versions/7183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5902"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la loi fédérale du 8 mars 1960 sur les routes nationales
 
 (LARN)
 
-du 14.02.1961 (version entrée en vigueur le 01.03.2007)
+du 14.02.1961 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -69,7 +69,7 @@ Décrète:
 
 ###### Art. 6 Commission foncière des routes nationales
 
-<sup>1</sup> Le Conseil d'Etat institue une commission foncière des routes nationales. Le Service des autoroutes, le Service de l'agriculture, le Service du cadastre et de la géomatique et le Service des forêts et de la faune y sont représentés, chacun, par un membre.
+<sup>1</sup> Le Conseil d'Etat institue une commission foncière des routes nationales. Le Service des autoroutes, le Service de l'agriculture, le Service du cadastre et de la géomatique et le Service des forêts et de la nature y sont représentés, chacun, par un membre.
 
 ###### Art. 7 Attributions de la commission En général
 
@@ -255,6 +255,7 @@ BL/AGS 1961 f 15 / d 14
 | 27.03.2007 | Art. 7 | modifié | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 20 | modifié | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 22 | modifié | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 6 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -269,6 +270,7 @@ BL/AGS 1961 f 15 / d 14
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 6 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 6 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -289,5 +291,5 @@ BL/AGS 1961 f 15 / d 14
 | Art. 24 | modifié | 30.05.1990 | 01.01.1991 | BL/AGS 1990 f 241 / d 242 |
 | Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^2]: Promulgation par arrêté du 31.03.1961.
