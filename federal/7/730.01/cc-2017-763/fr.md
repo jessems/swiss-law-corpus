@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20180101-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’énergie
 730.01
 
 (OEne)
-du 1er novembre 2017 (Etat le 1er janvier 2018)
+du 1er novembre 2017 (Etat le 1er avril 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 30 septembre 2016 sur l’énergie (LEne)1,
@@ -51,8 +51,7 @@ les garanties pour la géothermie et les contributions à la recherche de ressou
 
 f.
 
-l’indemnisation des mesures d’assainissement dans le cas d’installations
-hydroélectriques;
+l’indemnisation des mesures d’assainissement dans le cas d’installations hydroélectriques;
 
 g.
 
@@ -110,14 +109,11 @@ b.
 ne sont raccordées ni directement ni indirectement au réseau d’électricité
 (installations isolées);
 
-c.
-
-ont une puissance de raccordement de 30 kVA au plus, ou
-
+c.2 ont une puissance nominale côté courant alternatif de 30 kVA au plus, ou
 d.
 
 sont classifiées conformément à l’ordonnance du 4 juillet 2007 concernant la
-protection des informations de la Confédération2.
+protection des informations de la Confédération3.
 
 Art. 3
 
@@ -152,22 +148,28 @@ Marquage de l’électricité
 
 Art. 4
 1 Le marquage de l’électricité en vertu de l’art. 9, al. 3, let. b, LEne doit être effectué
+
 chaque année au moyen de garanties d’origine pour chaque kilowattheure fourni à
-des consommateurs finaux.
-2 L’entreprise soumise à l’obligation de marquage doit procéder au marquage pour
+des consommateurs finaux. En ce qui concerne les chemins de fer, les entreprises
 
-tous ses consommateurs finaux comme suit:
+2
+3
 
 2
 
-2
-
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
 RS 510.411
 
 730.01
 
 Energie. O
 
+ferroviaires considérées font office de consommateurs finaux pour le marquage de
+l’électricité.4
+2 L’entreprise soumise à l’obligation de marquage doit procéder au marquage pour
+
+tous ses consommateurs finaux comme suit:
 a.
 
 pour l’ensemble de l’électricité fournie à tous les consommateurs finaux
@@ -180,10 +182,10 @@ fournie (mix du produit).
 
 3 Indépendamment du type de marquage, elle doit publier son mix du fournisseur et
 
-la quantité totale d’électricité fournie à ses clients finaux, au plus tard à la fin de
-l’année civile suivante. La publication se fait notamment par le biais de l’adresse
-Internet «Marquage de l’électricité»3, gérée par toutes les entreprises soumises à
-l’obligation de marquage et librement accessible.
+la quantité totale d’électricité fournie à ses consommateurs finaux, au plus tard à la
+fin du mois de juin de l’année civile suivante. La publication se fait notamment par
+le biais de l’adresse Internet www.stromkennzeichnung.ch, gérée par toutes les
+entreprises soumises à l’obligation de marquage et librement accessible.5
 4 Quiconque fournit moins de 500 MWh par an à des consommateurs finaux est
 
 exempté de l’obligation de publier le marquage de l’électricité.
@@ -226,6 +228,21 @@ les exigences auxquelles doit répondre le marquage de l’électricité.
 
 l’Union européenne et de l’Association des organismes émetteurs (Association of
 Issuing Bodies, AIB).
+
+4
+5
+
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+
+3
+
+730.01
+
+Energie en général
+
 Art. 6
 
 Obligation d’annoncer
@@ -235,20 +252,10 @@ chaque trimestre à l’organe d’exécution la quantité d’électricité pro
 producteur dans une installation qui ne dispose:
 a.
 
-3
-4
-
 ni d’un système de mesure intelligent au sens de l’art. 8a de l’ordonnance du
-14 mars 2008 sur l’approvisionnement en électricité (OApEl)4;
-www.marquage-electricite.ch
-RS 734.71
+14 mars 2008 sur l’approvisionnement en électricité (OApEl)6;
 
-3
-
-730.01
 b.
-
-Energie en général
 
 ni d’un dispositif de mesure de la courbe de charge avec transmission automatique des données au sens de l’art. 8, al. 5, de l’ordonnance sur l’approvisionnement en électricité dans sa version du 14 mars 2008.
 
@@ -304,7 +311,19 @@ une production moyenne attendue d’au moins 5 GWh par an et au moins
 
 3 Si la production moyenne attendue des nouvelles installations hydroélectriques se
 
-situe entre 10 et 20 GWh par an et si la production moyenne attendue des installations hydroélectriques existantes se situe entre 5 et 10 GWh par an, l’exigence
+situe entre 10 et 20 GWh par an et si la production moyenne attendue des installa-
+
+6
+
+4
+
+RS 734.71
+
+730.01
+
+Energie. O
+
+tions hydroélectriques existantes se situe entre 5 et 10 GWh par an, l’exigence
 concernant la capacité de retenue diminue de façon linéaire.
 4 Les centrales à pompage-turbinage revêtent un intérêt national si elles atteignent
 
@@ -317,12 +336,6 @@ Eoliennes présentant un intérêt national
 
 lations peuvent être prises en compte ensemble si elles sont disposées à proximité les
 unes des autres sur un site commun (parc éolien). Tel est le cas:
-4
-
-730.01
-
-Energie. O
-
 a.
 
 si les installations se trouvent dans la même zone d’énergie éolienne définie
@@ -377,8 +390,15 @@ la rétribution.
 de production d’énergie au point de raccordement au réseau le plus avantageux
 techniquement et économiquement, de manière à garantir l’injection et le prélèvement d’énergie. Les coûts de mise en place des lignes de desserte nécessaires
 jusqu’au point de raccordement au réseau et les éventuels coûts de transformation
+
+5
+
+730.01
+
+Energie en général
+
 requis sont à la charge du producteur. La compensation des coûts du renforcement
-nécessaire du réseau est régie par l’art. 22, al. 3, OApEl5.
+nécessaire du réseau est régie par l’art. 22, al. 3, OApEl7.
 Art. 11
 
 Electricité à reprendre et à rétribuer
@@ -387,20 +407,11 @@ Electricité à reprendre et à rétribuer
 
 a.
 
-5
-
 la production excédentaire proposée au gestionnaire de réseau, dans le cas
 d’un producteur consommant lui-même une partie de l’électricité produite
 sur le lieu de la production (art. 15) ou cédant sur le lieu de la production
-RS 734.71
-
-5
-
-730.01
-
-Energie en général
-
 une partie de l’énergie produite à un ou plusieurs tiers à des fins de consommation (consommation propre);
+
 b.
 
 la production nette, dans le cas d’un producteur vendant au gestionnaire de
@@ -409,8 +420,7 @@ réseau toute l’électricité produite;
 c.
 
 la production excédentaire ou la production nette déduction faite de l’énergie
-de réglage, dans le cas d’un producteur qui vend l’électricité à la société
-nationale du réseau de transport comme énergie de réglage.
+de réglage, dans le cas d’un producteur qui vend l’électricité à la société nationale du réseau de transport comme énergie de réglage.
 
 2 La production excédentaire correspond à l’électricité effectivement injectée dans le
 réseau du gestionnaire de réseau. La production nette correspond à l’électricité
@@ -442,23 +452,24 @@ Puissance de l’installation
 1 La puissance d’une installation photovoltaïque est calculée en fonction de la puis-
 
 sance DC (courant continu) maximale normée du générateur d’électricité solaire.
-2 La puissance d’une installation hydroélectrique se rapporte à la puissance théo-
 
-rique moyenne. Elle est calculée en se fondant sur l’art. 51 de la loi du 22 décembre
-1916 sur l’utilisation des forces hydrauliques6.
-3 La puissance des installations de biomasse, des éoliennes et des installations de
-
-géothermie est calculée en fonction de la puissance nominale du générateur d’électricité.
+7
 
 6
 
-6
-
-RS 721.80
+RS 734.71
 
 730.01
 
 Energie. O
+
+2 La puissance d’une installation hydroélectrique se rapporte à la puissance théo-
+
+rique moyenne. Elle est calculée en se fondant sur l’art. 51 de la loi du 22 décembre
+1916 sur l’utilisation des forces hydrauliques8.
+3 La puissance des installations de biomasse, des éoliennes et des installations de
+
+géothermie est calculée en fonction de la puissance nominale du générateur d’électricité.
 
 Section 2
 
@@ -474,50 +485,80 @@ de production.
 2 Les terrains contigus dont au moins un est adjacent à la propriété sur laquelle se
 
 trouve l’installation de production sont également considérés comme le lieu de la
-production.
+production. Les terrains qui ne sont séparés que par une rue, une voie ferrée ou un
+cours d’eau sont également considérés comme contigus, moyennant l’accord du
+propriétaire concerné.9
 3 Seule
 
 l’électricité qui n’utilise pas le réseau du gestionnaire de réseau entre
 l’installation de production et la consommation est considérée comme faisant l’objet
 d’une consommation propre sur le lieu de production.
-Art. 15
+Art. 1510
 
 Condition du regroupement dans le cadre de la consommation propre
 
-Le regroupement dans le cadre de la consommation propre est permis, pour autant
+1 Le regroupement dans le cadre de la consommation propre est permis, pour autant
+
 que la puissance de production de l’installation ou des installations soit au moins de
-10 % de la puissance de raccordement du regroupement.
+10% de la puissance de raccordement du regroupement.
+2 Les installations qui ne sont exploitées que 500 heures par an au maximum ne sont
+
+pas prises en compte dans le calcul de la puissance de production.
+3 Si le regroupement dans le cadre de la consommation propre ne remplit ultérieu-
+
+rement plus la condition énoncée à l’al. 1, il ne peut perdurer que si les motifs du
+changement relèvent de ses participants existants.
 Art. 16
 
 Participation de locataires et de preneurs à bail au regroupement
 
 1 Le propriétaire foncier met à la charge des différents locataires et preneurs à bail
 
-les coûts suivants effectivement occasionnés pour l’électricité produite au niveau
-interne et l’électricité soutirée à l’extérieur, sur la base de la consommation et déduction faite des recettes provenant de l’électricité injectée:
+les coûts suivants, déduction faite des recettes provenant de l’électricité injectée:
 a.
 
-les coûts de capital imputables de l’installation;
+8
+9
+10
 
-b.
+pour l’électricité produite en interne:
+1. les coûts de capital imputables de l’installation,
+RS 721.80
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+
+7
+
+730.01
+
+Energie en général
+
+2.
 
 les coûts d’exploitation et d’entretien de l’installation;
 
+b.
+
+les coûts pour l’électricité soutirée à l’extérieur, et
+
 c.
 
-les coûts pour l’électricité prélevée à l’extérieur, et
+les coûts pour la mesure interne, la mise à disposition des données, l’administration et la facturation.11
 
-d.
-
-les coûts internes pour la mesure interne, la mise à disposition des données,
-l’administration et la facturation.
-
+1bis Les coûts visés à l’al. 1, let. a et b, sont facturés sur la base de la consommation
+et ceux visés à l’al. 1, let. c, sont facturés sur la base de la consommation ou à parts
+égales.12
 2 Les coûts de capital imputables ne doivent pas dépasser le taux approprié pour les
 
 intérêts et l’amortissement de l’investissement.
-3 Dans le cas de l’électricité produite et consommée en interne, les coûts facturés par
+3 Les coûts internes visés à l’al. 1, let. a et c, qui sont facturés au locataire ne doivent
 
-kilowattheure ne doivent pas dépasser les coûts par kilowattheure du produit électrique soutiré à l’extérieur.
+pas dépasser les coûts par kilowattheure du produit électrique soutiré à l’extérieur. Si
+ces coûts internes sont inférieurs aux coûts du produit électrique soutiré à l’extérieur,
+le propriétaire foncier peut facturer en plus, au maximum, la moitié des économies
+réalisées.13
 4 En cas de regroupement dans le cadre de la consommation propre, il convient au
 
 moins de préciser par écrit:
@@ -534,12 +575,6 @@ c.
 
 le produit électrique qui doit être soutiré à l’extérieur ainsi que les modalités
 pour un changement de ce produit.
-
-7
-
-730.01
-
-Energie en général
 
 5 Les locataires et les preneurs à bail peuvent seulement mettre fin à la participation
 au regroupement à partir du moment où:
@@ -560,7 +595,27 @@ l’avance, par écrit et avec indication des motifs.
 7 Les propriétaires fonciers auxquels incombe l’approvisionnement en électricité de
 
 locataires et de preneurs à bail sont libérés de l’obligation de publier les tarifs et de
-tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl7.
+tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl14.
+
+11
+12
+13
+14
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+RS 734.71
+
+730.01
+
+Energie. O
+
 Art. 17
 
 Utilisation d’accumulateurs électriques s’agissant de regroupements
@@ -578,7 +633,7 @@ conditions techniques qu’un producteur ou un consommateur final comparable.
 réseau de distribution, soit en injectent uniquement dans ce dernier ne doivent pas
 être mesurés séparément.
 4 Le gestionnaire de réseau doit exploiter les appareils de mesure au point de mesure
-visé à l’art. 2, al. 1, let. c, OApEl8 en cumulant toutes les phases.
+visé à l’art. 2, al. 1, let. c, OApEl15 en cumulant toutes les phases.
 
 Art. 18
 
@@ -599,34 +654,36 @@ la dissolution d’un regroupement;
 
 c.
 
-l’utilisation d’un accumulateur et la nature de cette utilisation.
+l’utilisation d’un accumulateur et la nature de cette utilisation;
 
+d.16 la non-atteinte de la valeur prescrite à l’art. 15, al. 1.
 2 Les propriétaires fonciers doivent aviser immédiatement le gestionnaire de réseau
 
 de la fin de la participation d’un locataire ou d’un preneur à bail au regroupement.
 Le gestionnaire de réseau doit intégrer le locataire ou le preneur à bail en question
 dans un délai de trois mois dans l’approvisionnement de base visé aux art. 6 ou 7 de
-la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)9.
-7
-8
-9
-
-8
-
-RS 734.71
-RS 734.71
-RS 734.7
-
-730.01
-
-Energie. O
-
+la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)17.
 3 Si le propriétaire foncier n’est pas en mesure d’approvisionner en électricité les
 
 membres et les participants du regroupement, le gestionnaire de réseau doit immédiatement assurer l’approvisionnement.
 4 Le propriétaire foncier doit supporter les coûts correspondants du gestionnaire de
 
 réseau en vertu des al. 2 et 3.
+
+15
+16
+17
+
+RS 734.71
+Introduite par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+RS 734.7
+
+9
+
+730.01
+
+Energie en général
 
 Chapitre 5
 Appels d’offres publics pour les mesures d’efficacité, les contributions
@@ -682,18 +739,19 @@ soit il n’est versé aucune aide, soit l’aide est versée de manière propor
 
 ments peuvent avoir lieu avant que les mesures aient été intégralement mises en
 œuvre pour autant que les objectifs intermédiaires préalablement fixés aient été
-9
-
-730.01
-
-Energie en général
-
 atteints. Si un objectif intermédiaire n’est pas atteint, des aides supplémentaires
 peuvent être refusées.
 3 Si les mesures ne sont pas intégralement mises en œuvre après le versement de
 
 l’aide ou si la mise en œuvre s’avère insuffisante, l’OFEN peut exiger la restitution
 complète de l’aide ou sa restitution en proportion des économies d’énergie effectivement réalisées par rapport à celles qui étaient attendues.
+
+10
+
+730.01
+
+Energie. O
+
 4 Tout bénéficiaire d’une aide doit mettre à la disposition de l’OFEN et des tiers
 
 chargés de l’exécution les données nécessaires à la vérification du gain d’efficacité
@@ -750,17 +808,18 @@ Examen de la demande et décision
 
 du projet composé de six spécialistes au plus. Par ailleurs, le canton concerné peut
 déléguer un représentant au sein du groupe d’experts.
-10
-
-730.01
-
-Energie. O
-
 2 Le groupe d’experts évalue les demandes et émet à l’intention de l’OFEN une
 
 recommandation pour l’appréciation du projet. Le représentant cantonal ne peut se
 prononcer sur la recommandation à l’intention de l’OFEN. Le groupe d’experts peut
 faire appel à des spécialistes supplémentaires afin de remplir ses tâches.
+
+11
+
+730.01
+
+Energie en général
+
 3 Pour les contributions à la recherche de ressources géothermiques, la procédure est
 régie par l’annexe 1, ch. 3 et 4, et pour les garanties pour la géothermie, par l’annexe 2, ch. 3.
 4 Si les conditions d’octroi d’une contribution à la recherche de ressources géother-
@@ -800,7 +859,7 @@ Restitution
 
 1 Les
 
-art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)10
+art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)18
 s’appliquent par analogie à la restitution des contributions à la recherche de ressources géothermiques et des garanties pour la géothermie.
 
 2 L’OFEN peut au demeurant demander la restitution des contributions à la re-
@@ -813,15 +872,9 @@ ner par décision la restitution complète ou partielle des contributions à la 
 de ressources géothermiques et des garanties pour la géothermie qui ont été versées.
 4 Avant une éventuelle modification d’utilisation ou une cession, il convient d’indiquer à l’OFEN:
 
-10
+18
 
-RS 616.1
-
-11
-
-730.01
-
-Energie en général
+12
 
 a.
 
@@ -835,6 +888,12 @@ c.
 
 les gains éventuellement réalisés, et leur importance.
 
+RS 616.1
+
+730.01
+
+Energie. O
+
 Section 3
 Indemnisation de mesures d’assainissement dans le cas d’installations
 hydroélectriques
@@ -844,12 +903,12 @@ Demande
 
 1 Pour des mesures prises conformément à l’art. 83a de la loi du 24 janvier 1991 sur
 
-la protection des eaux (LEaux)11 ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche
-(LFSP)12, le détenteur d’une installation hydroélectrique peut adresser une demande
+la protection des eaux (LEaux)19 ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche
+(LFSP)20, le détenteur d’une installation hydroélectrique peut adresser une demande
 de remboursement des coûts à l’autorité cantonale compétente.
 2 Cette demande doit être présentée avant le début des travaux de construction ou la
 
-préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu13).
+préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu21).
 3 Les conditions requises sont régies par l’annexe 3, ch. 1.
 
 Art. 29
@@ -891,21 +950,6 @@ ch. 2 et 3, et la transmet, assortie de son avis, à l’OFEV.
 3 Si la demande n’est pas complète, elle en informe immédiatement l’OFEV. Dès
 
 que les documents nécessaires pour que la demande soit complète lui ont été transmis, elle en informe également l’OFEV.
-
-11
-12
-13
-
-12
-
-RS 814.20
-RS 923.0
-RS 616.1
-
-730.01
-
-Energie. O
-
 Art. 30
 
 Octroi de l’indemnisation
@@ -916,6 +960,21 @@ ch. 2 et 3, et coordonne son évaluation avec l’autorité cantonale.
 2 Si les conditions d’indemnisation sont remplies, l’OFEV accorde l’indemnisation
 
 au détenteur de l’installation hydroélectrique et en fixe le montant probable.
+
+19
+20
+21
+
+RS 814.20
+RS 923.0
+RS 616.1
+
+13
+
+730.01
+
+Energie en général
+
 3 Si le détenteur de l’installation hydroélectrique constate après l’octroi de l’indemnisation qu’il doit faire face à des frais supplémentaires, il en informe immédiatement l’autorité cantonale et l’OFEV. Si les frais supplémentaires sont considérables,
 la procédure visée aux al. 1 et 2 est applicable par analogie.
 
@@ -964,17 +1023,21 @@ transmet, assorties de son avis, à l’OFEV.
 3 L’OFEV examine les demandes de paiements partiels, coordonne son évaluation
 
 avec l’autorité cantonale et procède aux paiements.
-
-13
-
-730.01
 Art. 34
-
-Energie en général
 
 Applicabilité de la loi sur les subventions
 
-Pour le reste, le chap. 3 LSu14 est applicable par analogie.
+Pour le reste, le chap. 3 LSu22 est applicable par analogie.
+
+22
+
+14
+
+RS 616.1
+
+730.01
+
+Energie. O
 
 Chapitre 6
 Section 1
@@ -987,9 +1050,12 @@ Art. 35
 Prélèvement
 
 1 Le supplément s’élève à 2,3 centimes/kWh.
-2 L’organe d’exécution prélève le supplément au moins une fois par trimestre et le
+2 L’organe d’exécution facture le supplément au moins une fois par trimestre aux
 
-verse immédiatement dans le fonds alimenté par le supplément.
+gestionnaires de réseau et aux consommateurs finaux directement raccordés au
+réseau de transport, en fonction de la quantité d’énergie électrique soutirée par les
+consommateurs finaux, et le verse immédiatement dans le fonds alimenté par le
+supplément.23
 3 Si la réglementation de l’art. 38 LEne entraîne une modification des besoins finan-
 
 ciers d’au moins 0,05 centime/kWh, le DETEC soumet au Conseil fédéral une
@@ -1026,17 +1092,18 @@ l’art. 39, al. 3, LEne est déterminée en fonction du rendement.
 2 Les grandes installations de recherche pour lesquelles le remboursement du sup-
 
 plément peut être demandé en vertu de l’art. 39, al. 3, 2e phrase, LEne sont énumérées à l’annexe 4. Le DETEC peut adapter ladite annexe.
-14
 
-14
+23
 
-RS 616.1
+Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+
+15
 
 730.01
-
-Energie. O
-
 Art. 38
+
+Energie en général
 
 Période déterminante
 
@@ -1101,11 +1168,11 @@ Adaptation de la convention d’objectifs
 1 L’OFEN examine sur demande ou d’office l’adaptation de la convention d’objec-
 
 tifs.
-15
+16
 
 730.01
 
-Energie en général
+Energie. O
 
 2 Il examine l’adaptation dans tous les cas:
 
@@ -1117,17 +1184,15 @@ considérée, et
 b.
 
 si une modification significative des faits sur lesquels repose la convention
-d’objectifs est à l’origine de l’écart par rapport à l’objectif d’efficacité énergétique, cette modification n’étant pas seulement de nature provisoire,
-notamment en cas de modification significative et durable de la structure ou
-de l’activité commerciale du consommateur final.
+d’objectifs est à l’origine de l’écart par rapport à l’objectif d’efficacité énergétique, cette modification n’étant pas seulement de nature provisoire, notamment en cas de modification significative et durable de la structure ou de
+l’activité commerciale du consommateur final.
 
 3 Le consommateur final doit informer sans tarder l’OFEN en cas de modification
 
 des faits sur lesquels repose la convention d’objectifs.
-4 Une
+4 Une éventuelle adaptation de la convention d’objectifs intervient avec effet ré-
 
-éventuelle adaptation de la convention d’objectifs intervient avec effet
-rétroactif au début de l’année où la modification a déployé ses effets.
+troactif au début de l’année où la modification a déployé ses effets.
 
 Section 3
 
@@ -1164,8 +1229,7 @@ demande doit, par dérogation à l’al. 2, comporter ce qui suit:
 
 a.
 
-la preuve de la quantité d’électricité soutirée pendant le dernier exercice clôturé dans le cadre de l’exploitation des grandes installations de recherche
-visées à l’annexe 4, et
+la preuve de la quantité d’électricité soutirée pendant le dernier exercice clôturé dans le cadre de l’exploitation des grandes installations de recherche visées à l’annexe 4, et
 
 b.
 
@@ -1181,19 +1245,19 @@ Valeur ajoutée brute
 1 La valeur ajoutée brute doit être établie sur la base des comptes annuels soumis à
 
 un contrôle ordinaire des entreprises dans l’obligation de tenir une comptabilité et de
-16
+17
 
 730.01
 
-Energie. O
+Energie en général
 
 présenter des comptes conformément à l’art. 957, al. 1, du code des obligations
-(CO)15. Elle est calculée en vertu de l’annexe 5, ch. 1.
+(CO)24. Elle est calculée en vertu de l’annexe 5, ch. 1.
 2 Dans la mesure où il y a obligation de dresser des états financiers selon une norme
 
 reconnue conformément à l’art. 962 CO, la valeur ajoutée brute doit être établie sur
 la base de ces comptes. Une attestation d’un expert-réviseur agréé en vertu de l’art. 4
-de la loi du 16 décembre 2005 sur la surveillance de la révision16 confirmant que la
+de la loi du 16 décembre 2005 sur la surveillance de la révision25 confirmant que la
 valeur ajoutée brute a été calculée correctement doit en outre être fournie.
 3 Les entreprises qui ne répondent pas aux exigences de la révision ordinaire selon
 
@@ -1239,17 +1303,17 @@ Versement annuel
 
 sement en déduisant d’éventuels versements mensuels.
 
-15
-16
+24
+25
+
+18
 
 RS 220
 RS 221.302
 
-17
-
 730.01
 
-Energie en général
+Energie. O
 
 2 En cas de remboursement partiel, le montant se calcule conformément à l’an-
 
@@ -1290,8 +1354,7 @@ en cas de modification des paramètres sur lesquels repose leur calcul;
 
 b.
 
-lorsque la consommation d’électricité du consommateur final durant l’exercice en cours diverge considérablement de la consommation d’électricité
-durant le dernier exercice clôturé.
+lorsque la consommation d’électricité du consommateur final durant l’exercice en cours diverge considérablement de la consommation d’électricité durant le dernier exercice clôturé.
 
 5 En cas de modification des paramètres visés à l’al. 4, notamment de la quantité
 
@@ -1318,13 +1381,12 @@ Recours à des tiers
 
 a.
 
-18
-
 élaboration de la proposition de convention d’objectifs avec les consommateurs finaux;
+19
 
 730.01
 
-Energie. O
+Energie en général
 
 b.
 
@@ -1332,8 +1394,7 @@ examen de la proposition de convention d’objectifs;
 
 c.
 
-aide au consommateur final dans le cadre de l’établissement du rapport
-annuel concernant la mise en œuvre de la convention d’objectifs;
+aide au consommateur final dans le cadre de l’établissement du rapport annuel concernant la mise en œuvre de la convention d’objectifs;
 
 d.
 
@@ -1388,11 +1449,11 @@ cantonales sur les conventions d’objectifs passées avec les grands consommate
 conformément à l’art. 46, al. 3, LEne.
 4 L’OFEN peut charger des tiers des tâches visées à l’al. 2.
 
-19
+20
 
 730.01
 
-Energie en général
+Energie. O
 
 Chapitre 8
 Section 1
@@ -1482,22 +1543,20 @@ de démonstration
 
 a.
 
-20
-
 les installations et les projets pilotes:
 1. qui servent à l’expérimentation technique de systèmes, de méthodes ou
 de concepts énergétiques, et
-
-Energie. O
+21
 
 730.01
 
+Energie en général
+
 2.
+b.
 
 qui sont construits à une échelle permettant l’acquisition de données
 scientifiques, techniques, économiques ou sociales;
-
-b.
 
 les installations et les projets de démonstration:
 1. qui servent à prouver la capacité de fonctionnement dans des conditions
@@ -1557,6 +1616,9 @@ de conseil ainsi que de formation et de formation continue
 Dans le cadre de l’encouragement des programmes cantonaux d’information et de
 conseil (art. 47 LEne) ainsi que de formation et de formation continue (art. 48
 LEne), des contributions globales peuvent notamment être accordées:
+
+22
+
 a.
 
 pour la documentation et le travail de relations publiques;
@@ -1577,12 +1639,11 @@ e.
 
 pour les analyses.
 
-21
-
 730.01
-Art. 57
 
-Energie en général
+Energie. O
+
+Art. 57
 
 Contributions globales aux programmes cantonaux visant à
 encourager l’utilisation de l’énergie et des rejets de chaleur
@@ -1625,9 +1686,6 @@ d’un rapport de conseil se fondent sur des normes techniques reconnues.
 3 Pour l’encouragement des mesures de construction suivantes, un CECB Plus n’est
 
 pas nécessaire pour autant que les mesures de construction ne soient pas encouragées avec d’autres mesures pour lesquelles un CECB Plus est une condition préalable à une contribution:
-
-22
-
 a.
 
 assainissement de l’isolation thermique pour lequel une contribution de
@@ -1662,12 +1720,12 @@ constructions nouvelles;
 h.
 
 projets de réseau de chaleur.
+23
 
 730.01
-
-Energie. O
-
 Art. 59
+
+Energie en général
 
 Rapport
 
@@ -1741,11 +1799,12 @@ ments pendant dix ans.
 le domaine du soutien aux mesures visant à encourager l’utilisation de
 l’énergie et des rejets de chaleur (art. 50 LEne), ils procèdent à des contrôles par
 sondage sur place.
-23
+
+24
 
 730.01
 
-Energie en général
+Energie. O
 
 4 L’OFEN contrôle par sondage:
 
@@ -1827,9 +1886,6 @@ de chaleur
 
 Des aides financières pour des projets d’utilisation de l’énergie et des rejets de
 chaleur (art. 50 LEne) sont uniquement accordées aux projets:
-
-24
-
 a.
 
 qui sont conformes à la politique énergétique de la Confédération et à l’état
@@ -1839,9 +1895,11 @@ b.
 
 qui réduisent les atteintes à l’environnement dues à l’exploitation de l’énergie ou qui encouragent une utilisation économe et efficace de l’énergie;
 
+25
+
 730.01
 
-Energie. O
+Energie en général
 
 c.
 
@@ -1915,6 +1973,9 @@ Choix effectué au moyen d’une procédure d’appel d’offres public
 
 Si une mesure est choisie dans le cadre d’une procédure d’appel d’offres public en
 vertu de l’art. 49, al. 4, LEne, la mise au concours comprend au moins les indications suivantes:
+
+26
+
 a.
 
 la description thématique de l’objet du soutien;
@@ -1923,11 +1984,9 @@ b.
 
 le délai de dépôt des demandes;
 
-25
-
 730.01
 
-Energie en général
+Energie. O
 
 c.
 
@@ -1966,7 +2025,7 @@ Art. 68
 1 Le DETEC est autorisé à conclure des traités internationaux de portée mineure au
 
 sens de l’art. 7a, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration17 en matière de coopération en recherche énergétique dans le
+et de l’administration26 en matière de coopération en recherche énergétique dans le
 cadre de l’Agence internationale de l’énergie et de l’Agence pour l’énergie nucléaire
 de l’Organisation de coopération et de développement économiques.
 2 Il peut déléguer cette compétence à l’OFEN et à l’Inspection fédérale de la sécurité
@@ -1977,15 +2036,15 @@ nucléaire.
 des garanties d’origine lors de la collaboration avec les autorités partenaires concernées, en particulier auprès de l’Association des organismes émetteurs (Association
 of Issuing Bodies, AIB).
 
-17
-
 26
 
 RS 172.010
 
+27
+
 730.01
 
-Energie. O
+Energie en général
 
 Chapitre 10
 Art. 69
@@ -2021,8 +2080,7 @@ les atteintes à l’environnement dues à l’exploitation de l’énergie;
 
 g.
 
-les développements technologiques et internationaux importants dans le
-domaine de l’énergie;
+les développements technologiques et internationaux importants dans le domaine de l’énergie;
 
 h.
 
@@ -2057,11 +2115,11 @@ la présente ordonnance ne confie cette compétence à une autre unité administ
 accord avec l’OFEN, d’autres offices fédéraux peuvent accorder les aides
 visées aux art. 53 à 55.
 
-27
+28
 
 730.01
 
-Energie en général
+Energie. O
 
 Chapitre 12
 Art. 72
@@ -2109,26 +2167,25 @@ Art. 75
 Présentation des comptes
 
 1 L’exercice comptable correspond à l’année civile.
-2 Les comptes annuels doivent être établis conformément aux dispositions du CO18
+2 Les comptes annuels doivent être établis conformément aux dispositions du CO27
 
 relatives à la comptabilité commerciale et à la présentation des comptes ainsi que
 conformément aux «Recommandations relatives à la présentation des comptes»
-(Swiss GAAP RPC)19 de la Fondation pour les recommandations relatives à la
+(Swiss GAAP RPC)28 de la Fondation pour les recommandations relatives à la
 présentation des comptes.
 
-18
-19
-
+27
 28
 
 RS 220
 www.fer.ch
 
+29
+
 730.01
-
-Energie. O
-
 Art. 76
+
+Energie en général
 
 Rapport
 
@@ -2159,6 +2216,9 @@ première fois à l’année de livraison 2018. Les dispositions de l’ancien d
 
 marquage de l’électricité pour les contrats pluriannuels conclus avant le
 1er novembre 2017 peut être effectué jusqu’à l’année de livraison 2020, conformément à l’ancien droit.
+3 Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à
+
+fin 2019 pour l’année de livraison 2018.29
 Art. 80
 
 Disposition transitoire concernant le remboursement du supplément
@@ -2175,9 +2235,14 @@ La présente ordonnance entre en vigueur le 1er janvier 2018.
 
 29
 
+30
+
+Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 913).
+
 730.01
 
-Energie en général
+Energie. O
 
 Annexe 1
 (art. 23 et 24)
@@ -2235,11 +2300,11 @@ g. pour l’accompagnement géologique, l’analyse des données et l’interpr�
 Les coûts survenant dans le cadre de démarches administratives dans le
 contexte de la recherche de ressources géothermiques ne sont pas imputables.
 
-30
-
-Energie. O
+31
 
 730.01
+
+Energie en général
 
 3
 
@@ -2253,9 +2318,8 @@ projet, notamment sur:
 a. l’état actuel des connaissances sur la zone de recherche de ressources
 géothermiques fondé sur une mise à jour de toutes les géodonnées existantes, sur des analyses et des interprétations;
 b. les prospections géoscientifiques prévues qui servent à déterminer les
-emplacements et les cibles des forages, à trouver et à caractériser un
-réservoir géothermique ainsi qu’à déterminer l’augmentation attendue
-de la probabilité de trouver un tel réservoir;
+emplacements et les cibles des forages, à trouver et à caractériser un réservoir géothermique ainsi qu’à déterminer l’augmentation attendue de
+la probabilité de trouver un tel réservoir;
 c. les concepts d’utilisation possibles en cas de prospection réussie ainsi
 que les calculs provisoires de rentabilité;
 d. les calendriers et les estimations de coûts détaillés présentant des écarts
@@ -2291,19 +2355,21 @@ Si le groupe d’experts évalue positivement le projet, il émet notamment une
 recommandation à l’intention de l’OFEN concernant:
 a. l’accroissement présumé de la probabilité de trouver un réservoir géothermique;
 b. les délais pour les étapes du projet;
-31
+
+32
+
+Energie. O
 
 730.01
 
-Energie en général
-
 c.
 d.
-3.3
 
 le montant de la contribution à la prospection à accorder;
 l’institution d’un représentant de swisstopo comme accompagnateur du
 projet.
+
+3.3
 
 Contrat
 Si la prospection fait l’objet d’une contribution, le contrat règle alors en
@@ -2341,18 +2407,17 @@ Procédure en vue d’obtenir une contribution à l’exploration
 
 Une demande de contribution à l’exploration peut uniquement être présentée:
 a. si une prospection a été réalisée au préalable dans la zone concernée:
-b. si un rapport de prospection concernant la probabilité de trouver un
-réservoir géothermique présumé a été établi, et
+b. si un rapport de prospection concernant la probabilité de trouver un réservoir géothermique présumé a été établi, et
 c. s’il est vraisemblable que les exigences minimales de l’annexe 1.4,
 ch. 3 de l’ordonnance du 1er novembre 2017 sur l’encouragement de la
 
-32
+33
 
 730.01
 
-Energie. O
+Energie en général
 
-production d’électricité issue d’énergies renouvelables20 seront remplies.
+production d’électricité issue d’énergies renouvelables30 seront remplies.
 4.2
 
 Demande
@@ -2370,8 +2435,7 @@ prévues pour réduire ces risques à un niveau aussi faible et raisonnablement 
 g. les innovations prévues pour faire de la prospection de réservoirs géothermiques de manière fiable et prometteuse en Suisse;
 h. l’importance des travaux d’exploration pour la recherche des ressources
 géothermiques du sous-sol suisse en vue de trouver des réservoirs géothermiques;
-i. la forme juridique prévue et le nom ou la raison de commerce de la
-société d’exploitation;
+i. la forme juridique prévue et le nom ou la raison de commerce de la société d’exploitation;
 j. le financement et les coûts administratifs du projet du forage d’exploration et le financement des phases ultérieures de réalisation des installations géothermiques, de développement, d’exploitation et de démantèlement.
 
 4.3
@@ -2387,17 +2451,24 @@ indépendant, en particulier pour l’évaluation des composantes géoscientifiq
 
 Le groupe d’experts examine et évalue la demande sur la base des renseignements fournis conformément au ch. 4.2 et notamment:
 
-20
+30
+
+34
 
 RS 730.03
 
-33
+Energie. O
 
 730.01
 
-Energie en général
-
 a.
+
+les propriétés attendues du réservoir géothermique, notamment la température dans le puits au niveau du réservoir et ses propriétés de transport;
+l’état d’avancement technique et qualitatif des travaux prévus et le caractère innovant;
+la plus-value pour la recherche des ressources géothermiques du soussol suisse en vue de trouver des réservoirs géothermiques;
+la gestion des risques pour la santé, la sécurité au travail, la sécurité de
+l’exploitation et l’environnement.
+
 b.
 c.
 d.
@@ -2405,17 +2476,9 @@ d.
 
 4.4
 
-les propriétés attendues du réservoir géothermique, notamment la température dans le puits au niveau du réservoir et ses propriétés de transport;
-l’état d’avancement technique et qualitatif des travaux prévus et le
-caractère innovant;
-la plus-value pour la recherche des ressources géothermiques du soussol suisse en vue de trouver des réservoirs géothermiques;
-la gestion des risques pour la santé, la sécurité au travail, la sécurité de
-l’exploitation et l’environnement.
-
 Si le groupe d’experts évalue positivement le projet, il émet notamment une
 recommandation à l’intention de l’OFEN concernant:
-a. la température attendue du réservoir géothermique dans le puits au
-niveau du réservoir et ses propriétés de transport;
+a. la température attendue du réservoir géothermique dans le puits au niveau du réservoir et ses propriétés de transport;
 b. les délais pour les étapes du projet;
 c. le montant du soutien à accorder;
 d. le recours à un spécialiste indépendant en qualité d’accompagnateur du
@@ -2455,11 +2518,11 @@ groupe d’experts.
 Si les étapes et les délais visés au ch. 4.4, let. a, ne sont pas respectés,
 l’OFEN peut résilier le contrat immédiatement.
 
-34
-
-Energie. O
+35
 
 730.01
+
+Energie en général
 
 4.5.4
 
@@ -2481,8 +2544,8 @@ d’implantation, au plus tard six mois après leur relevé, les géodonnées co
 
 5.2
 
-swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation21 et de l’ordonnance du
-21 mai 2008 sur la géologie nationale22; les cantons d’implantation peuvent
+swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation31 et de l’ordonnance du
+21 mai 2008 sur la géologie nationale32; les cantons d’implantation peuvent
 le faire conformément à leur propre réglementation cantonale.
 
 5.3
@@ -2490,18 +2553,17 @@ le faire conformément à leur propre réglementation cantonale.
 Il met les géodonnées primaires et les géodonnées primaires traitées à la
 disposition du public au plus tard 24 mois après l’achèvement de la prospection et dans les 12 mois suivant l’achèvement de l’exploration.
 
-21
-22
+31
+32
+
+36
 
 RS 510.62
 RS 510.624
 
-35
+Energie. O
 
 730.01
-
-Energie en général
-
 Annexe 2
 (art. 23, 24 et 26)
 
@@ -2512,7 +2574,7 @@ Exigences minimales
 Les garanties pour la géothermie peuvent seulement être accordées si
 l’installation planifiée satisfait vraisemblablement aux exigences minimales
 de l’annexe 1.4, ch. 3, de l’ordonnance du 1er novembre 2017 sur
-l’encouragement de la production d’électricité issue d’énergies renouvelables23.
+l’encouragement de la production d’électricité issue d’énergies renouvelables33.
 
 2
 
@@ -2544,13 +2606,15 @@ Les coûts survenant dans le cadre de démarches administratives dans le
 contexte de la recherche de ressources géothermiques et de la réalisation
 d’installations géothermiques ne sont pas imputables.
 
-23
-
-36
+33
 
 RS 730.03
 
-Energie. O
+37
+
+730.01
+
+Energie en général
 
 3
 
@@ -2559,9 +2623,6 @@ Procédure
 3.1
 
 Demande
-
-730.01
-
 La demande doit renseigner sur les aspects techniques, économiques, juridiques, relevant de la sécurité, de l’environnement et organisationnels du
 projet, notamment sur:
 a. les prospections géoscientifiques qui servent ou ont servi à déterminer
@@ -2592,12 +2653,14 @@ p. le financement et les coûts administratifs du projet durant la phase de
 recherche de ressources géothermiques, de réalisation d’installations
 géothermiques et de développement, ainsi que durant l’exploitation et
 tout le démantèlement.
-37
 
-730.01
+38
+
+Energie. O
+
 3.2
 
-Energie en général
+730.01
 
 Examen de la demande
 
@@ -2635,11 +2698,11 @@ des pertes ou des gains éventuels visés à l’art. 27;
 f. les raisons entraînant la dissolution du contrat;
 g. d’autres charges.
 
-38
-
-Energie. O
+39
 
 730.01
+
+Energie en général
 
 3.4
 
@@ -2670,8 +2733,7 @@ géothermie.
 
 Sur demande, l’OFEN établit si le projet est un succès, une réussite partielle
 ou un échec et fixe le cas échéant par décision le montant à verser sur la base
-de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères
-recommandés par le groupe d’experts et sur le rapport de celui-ci.
+de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères recommandés par le groupe d’experts et sur le rapport de celui-ci.
 
 3.5
 
@@ -2687,7 +2749,7 @@ entrées et sorties de trésorerie escomptées.
 
 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’art. 66
 de l’ordonnance du 1er novembre 2017 sur l’encouragement de la production
-d’électricité issue d’énergies renouvelables24.
+d’électricité issue d’énergies renouvelables34.
 
 4
 
@@ -2700,26 +2762,27 @@ d’implantation, au plus tard six mois après leur relevé, les géodonnées co
 
 4.2
 
-swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation 25 et de l’ordonnance
-du 21 mai 2008 sur la géologie nationale26; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation35 et de l’ordonnance du
+21 mai 2008 sur la géologie nationale36; les cantons d’implantation peuvent
+le faire conformément à leur propre réglementation cantonale.
 
 4.3
 
 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
-24
-25
-26
+34
+35
+36
+
+40
 
 RS 730.03
 RS 510.62
 RS 510.624
 
-39
-
 730.01
 
-Energie en général
+Energie. O
 
 Annexe 3
 (art. 28 à 30 et 32)
@@ -2759,21 +2822,21 @@ c. de planifications de mesures d’assainissement se révélant disproportionn�
 Critères d’évaluation de la demande
 L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction
 des critères suivants:
-a. le respect des exigences selon les art. 39a et 43a LEaux27 et selon
-l’art. 10 LFSP28;
+a. le respect des exigences selon les art. 39a et 43a LEaux37 et selon
+l’art. 10 LFSP38;
 b. le caractère économique des mesures.
 
-27
-28
-
-40
+37
+38
 
 RS 814.20
 RS 923.0
 
-Energie. O
+41
 
 730.01
+
+Energie en général
 
 3
 
@@ -2801,11 +2864,11 @@ c. les coûts de mesures pour lesquelles le détenteur d’une installation hydr
 d. les coûts récurrents, pour autant qu’ils interviennent plus de 40 ans
 après le début de la réalisation des mesures.
 
-41
+42
 
 730.01
 
-Energie en général
+Energie. O
 
 Annexe 4
 (art. 37, al. 2)
@@ -2842,11 +2905,11 @@ Grandes installations de recherche de l’Ecole polytechnique fédérale de
 Lausanne
 TCV Tokamak (Tokamak à Configuration Variable)
 
-42
+43
 
 730.01
 
-Energie. O
+Energie en général
 
 Annexe 5
 (art. 43, al. 1 et 3)
@@ -2855,7 +2918,7 @@ Calcul de la valeur ajoutée brute
 1
 
 Calcul de la valeur ajoutée brute en cas de révision ordinaire
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO29 (art. 43, al. 1), la valeur ajoutée brute est
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO39 (art. 43, al. 1), la valeur ajoutée brute est
 calculée comme suit:
 a. Selon l’approche de la production:
 +
@@ -2898,17 +2961,17 @@ Selon l’approche des revenus (compte de contrôle):
 +/– impôts
 =
 
-29
+39
 
-valeur ajoutée brute
+44
 
 RS 220
 
-43
+valeur ajoutée brute
 
 730.01
 
-Energie en général
+Energie. O
 
 2
 
@@ -2929,6 +2992,8 @@ a. En cas de décompte avec déduction de l’impôt préalable (méthode effect
 +
 –
 
+chiffre d’affaires brut
+taxe sur la valeur ajoutée
 chiffre d’affaires net
 prestations préalables (impôt préalable déductible ÷ taux normal)
 prestations de services acquises à l’étranger
@@ -2955,11 +3020,6 @@ b.
 En cas de décompte avec taxation nette:
 
 +
-
-44
-
-chiffre d’affaires brut
-taxe sur la valeur ajoutée
 
 chiffre d’affaires brut
 chiffre d’affaires brut · part du chiffre d’affaires taux 1 de la dette
@@ -2997,20 +3057,21 @@ total des prestations préalables sans investissements
 
 valeur ajoutée brute (approximation)
 
-Energie. O
-
-2.2
+45
 
 730.01
+2.2
+
+46
+
+Energie en général
 
 Les taux applicables à l’exercice pour lequel le remboursement est demandé
 sont déterminants pour la taxe sur la valeur ajoutée comme pour la dette fiscale nette.
 
-45
-
 730.01
 
-Energie en général
+Energie. O
 
 Annexe 6
 (art. 46, al. 2, et 47, al. 2)
@@ -3023,8 +3084,7 @@ de remboursement partiel du supplément
 Le montant du remboursement en cas de remboursement partiel du supplément conformément à l’art. 39, al. 2, de la loi est calculé sur la base de la
 formule suivante:
 Remboursement en francs = [(I – 5 %) · a + T] · S
-I: intensité électrique en % (rapport entre les coûts d’électricité et la
-valeur ajoutée brut)
+I: intensité électrique en % (rapport entre les coûts d’électricité et la valeur ajoutée brut)
 a: 14 (pente de la droite entre le remboursement partiel de 30 % en cas
 d’intensité électrique de 5 % et le remboursement complet en cas
 d’intensité électrique de 10 %)
@@ -3048,24 +3108,27 @@ En cas de remboursement intégral conformément à l’art. 39, al. 1, de la loi
 le taux de remboursement est de 100 %. En cas de remboursement partiel
 conformément à l’art. 39, al. 2, de la loi, le taux de remboursement ressortant du ch. 1 est déterminant.
 
-46
-
-Energie. O
+47
 
 730.01
+
+Energie en général
+
 Annexe 7
 (art. 78)
 
 Abrogation et modification d’autres actes législatifs
 I
-L’ordonnance du 7 décembre 1998 sur l’énergie30 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie40 est abrogée.
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…31
+…41
 
-30
+40
 
-31
+41
+
+48
 
 [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2,
 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125
@@ -3073,11 +3136,3 @@ ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 ann
 ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781,
 2016 2479 ch. II 2729 2871 4617]
 Les mod. peuvent être consultées au RO 2017 6889.
-
-47
-
-730.01
-
-48
-
-Energie en général
