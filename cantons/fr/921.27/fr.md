@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "921.27"
-title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
+title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5711/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
 
 921.27
 
-Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune
+Règlement relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature
 
-du 09.07.1991 (version entrée en vigueur le 01.07.2014)
+du 09.07.1991 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,7 +35,7 @@ Arrête:
 
 <sup>1</sup> Les forestiers-bûcherons et forestières-bûcheronnes et les travailleurs et travailleuses de forêt travaillant en montagne bénéficient d'une indemnité pour tenir compte des conditions de travail plus pénibles.
 
-<sup>2</sup> Le Service des forêts et de la faune désigne les unités domaniales situées en montagne qui donnent droit à l'indemnité.
+<sup>2</sup> Le Service des forêts et de la nature désigne les unités domaniales situées en montagne qui donnent droit à l'indemnité.
 
 <sup>3</sup> L'ingénieur forestier ou l'ingénieure forestière d'arrondissement détermine les ayants droit à l'indemnité.
 
@@ -119,7 +119,7 @@ Arrête:
 
 ###### Art. 10b Montant et versement
 
-<sup>1</sup> Le montant de l'indemnité est fixé par le Service des forêts et de la faune, sur la base d'une directive approuvée par le Service de l'informatique et des télécommunications. Le montant de l'indemnité est notamment fonction de la configuration et de la fréquence d'utilisation de l'équipement et de son éventuelle utilisation simultanée à d'autres fins.
+<sup>1</sup> Le montant de l'indemnité est fixé par le Service des forêts et de la nature, sur la base d'une directive approuvée par le Service de l'informatique et des télécommunications. Le montant de l'indemnité est notamment fonction de la configuration et de la fréquence d'utilisation de l'équipement et de son éventuelle utilisation simultanée à d'autres fins.
 
 <sup>2</sup> L'indemnité est versée chaque année, en décembre.
 
@@ -221,6 +221,9 @@ BL/AGS 1991 f 332 / d 338
 | 14.12.2010 | Art. 11 | modifié | 01.01.2011 | 2010_142 |
 | 14.12.2010 | Art. 11a | modifié | 01.01.2011 | 2010_142 |
 | 23.06.2014 | Art. 11b | modifié | 01.07.2014 | 2014_056 |
+| 02.04.2019 | Titre de l'acte | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 10b al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -228,10 +231,12 @@ BL/AGS 1991 f 332 / d 338
 |---|---|---|---|---|
 | Acte | acte de base | 09.07.1991 | 01.01.1991 | BL/AGS 1991 f 332 / d 338 |
 | Titre de l'acte | modifié | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
+| Titre de l'acte | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Préambule | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 1 | introduit | 09.07.1991 | 01.10.1991 | BL/AGS 1991 f 332 / d 338 |
 | Art. 1 | modifié | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | introduit | 09.07.1991 | 01.10.1991 | BL/AGS 1991 f 332 / d 338 |
 | Art. 2 | modifié | 21.01.1997 | 01.01.1997 | BL/AGS 1997 f 40 / d 40 |
 | Art. 2 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
@@ -263,6 +268,7 @@ BL/AGS 1991 f 332 / d 338
 | Section 5a | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 10a | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 10b | introduit | 17.02.2004 | 01.01.2004 | 2004_031 |
+| Art. 10b al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Section 6 | modifié | 10.01.2000 | 01.01.2000 | BL/AGS 2000 f 10 / d 10 |
 | Art. 11 | modifié | 10.01.2000 | 01.01.2000 | BL/AGS 2000 f 10 / d 10 |
 | Art. 11 | modifié | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
