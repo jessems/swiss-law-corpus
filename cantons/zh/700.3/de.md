@@ -3,41 +3,41 @@ jurisdiction: "ZH"
 number: "700.3"
 title: "Sondergebrauchsverordnung"
 lang: "de"
-version: "2013-06-01"
-source: "https://zh.odat.ch/cc/700.3-081.html"
+version: "2019-04-01"
+source: "https://zh.odat.ch/cc/700.3-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23148"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Sondergebrauchsverordnung[^1]
+Sondergebrauchsverordnung (SGV)[^1]
 
 (vom 24. Mai 1978)[^2]
 
 Der Regierungsrat,
 
-gestützt auf § 359 Abs. 1 lit. g des Planungs- und Baugesetzes vom 7. September 1975[^3][^1]
+gestützt auf § 359 Abs. 1 lit. g des Planungs- und Baugesetzes vom 7. September 1975[^3][^4]
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Inanspruchnahme öffentlichen kantonalen[^1] Grundes mit Einschluss seines Erdreichs und seines Luftraums zu privaten Zwecken.[^4]
+<sup>1</sup> Diese Verordnung regelt die Inanspruchnahme öffentlichen kantonalen[^4] Grundes mit Einschluss seines Erdreichs und seines Luftraums zu privaten Zwecken.[^5]
 
 <sup>2</sup> Vorbehalten bleiben die besonderen wasserrechtlichen Bestimmungen über Wasserbenützungsanlagen und Materialentnahmen.
 
-###### § 2[^4] Öffentlicher Grund
+###### § 2[^5] Öffentlicher Grund
 
-Öffentlicher kantonaler[^1]
+Öffentlicher kantonaler[^4]
 
 Grund im Sinne dieser Verordnung sind:
 
 - a. Staatsstrassen,
-- b. sonstiger kantonaler[^1] Grund im Gemeingebrauch mit Ausnahme der Gewässer.
+- b. sonstiger kantonaler[^4] Grund im Gemeingebrauch mit Ausnahme der Gewässer.
 
 ###### § 3 Bewilligung – A. Pflicht
 
-<sup>1</sup> Die Inanspruchnahme öffentlichen kantonalen[^1] Grundes, die dessen Zweckbestimmung widerspricht oder dessen gleichzeitigen bestimmungsgemässen oder erlaubten Gebrauch durch andere erheblich erschwert oder ihn verunmöglicht, bedarf einer Bewilligung (Gebrauchsbewilligung oder Konzession); gleiches gilt für Änderungen erlaubter Inanspruchnahmen.
+<sup>1</sup> Die Inanspruchnahme öffentlichen kantonalen[^4] Grundes, die dessen Zweckbestimmung widerspricht oder dessen gleichzeitigen bestimmungsgemässen oder erlaubten Gebrauch durch andere erheblich erschwert oder ihn verunmöglicht, bedarf einer Bewilligung (Gebrauchsbewilligung oder Konzession); gleiches gilt für Änderungen erlaubter Inanspruchnahmen.
 
 <sup>2</sup> Weniger weit gehende, im Rahmen des Gemeingebrauchs liegende Inanspruchnahmen stehen jedermann unter Vorbehalt der polizeilichen Ordnung oder besonderer gesetzlicher Bestimmungen frei und unentgeltlich zu.
 
@@ -68,7 +68,7 @@ Grund im Sinne dieser Verordnung sind:
 
 ###### § 6 Ausübung des Gebrauchs – A. Allgemein
 
-<sup>1</sup> Die private Inanspruchnahme öffentlichen kantonalen[^1] Grundes darf weder polizeiliche Interessen verletzen, Dritte schädigen noch über das erlaubte Mass den öffentlichen Grund beeinträchtigen oder dessen Sicherheit vermindern noch sonstwie dem Kanton[^1] Schäden oder Nachteile zufügen.
+<sup>1</sup> Die private Inanspruchnahme öffentlichen kantonalen[^4] Grundes darf weder polizeiliche Interessen verletzen, Dritte schädigen noch über das erlaubte Mass den öffentlichen Grund beeinträchtigen oder dessen Sicherheit vermindern noch sonstwie dem Kanton[^4] Schäden oder Nachteile zufügen.
 
 <sup>2</sup> Für Schäden haftet der Bewilligungsnehmer.
 
@@ -76,9 +76,9 @@ Grund im Sinne dieser Verordnung sind:
 
 <sup>1</sup> Der Bewilligungsnehmer hat die ihm bewilligten Anlagen fachgerecht zu erstellen, zu unterhalten und soweit erforderlich zu erneuern.
 
-<sup>2</sup> Die Ausführungsprojekte sind vor Baubeginn dem kantonalen Tiefbauamt zur Genehmigung zu unterbreiten; Abweichungen sind nur im Einvernehmen mit dem Tiefbauamt zulässig.[^4]
+<sup>2</sup> Die Ausführungsprojekte sind vor Baubeginn dem kantonalen Tiefbauamt zur Genehmigung zu unterbreiten; Abweichungen sind nur im Einvernehmen mit dem Tiefbauamt zulässig.[^5]
 
-<sup>3</sup> Unmittelbar nach Vollendung der Anlage ist diese dem zuständigen Fachamt zur Abnahme zu melden und es sind, soweit notwendig, Pläne einzureichen, aus denen insbesondere die Lage unterirdischer Anlagen genau hervorgeht. Die kantonalen[^1] Organe sind jederzeit berechtigt, den fachgerechten Bau und Unterhalt der Anlage zu überprüfen.
+<sup>3</sup> Unmittelbar nach Vollendung der Anlage ist diese dem zuständigen Fachamt zur Abnahme zu melden und es sind, soweit notwendig, Pläne einzureichen, aus denen insbesondere die Lage unterirdischer Anlagen genau hervorgeht. Die kantonalen[^4] Organe sind jederzeit berechtigt, den fachgerechten Bau und Unterhalt der Anlage zu überprüfen.
 
 ###### § 8 II. Anpassungen
 
@@ -86,27 +86,27 @@ Grund im Sinne dieser Verordnung sind:
 
 <sup>2</sup> Die Eigentümer bewilligter Anlagen sind verpflichtet, deren Mitbenützung durch Dritte gegen entsprechende Kostenbeteiligung zu dulden, sofern nicht der Zweck der Anlage oder ihr störungsfreier Betrieb eine Mitbenützung ausschliesst.
 
-<sup>3</sup> Können sich die Bewilligungsnehmer über die Kostenbeteiligung nicht einigen, wird darüber auf Begehren des Mitbenützers im Verfahren nach dem Gesetz betreffend die Abtretung von Privatrechten[^5] befunden; doch hemmt diese Auseinandersetzung die rechtskräftig bewilligte Inanspruchnahme nur dann, wenn der Mitbenützer die vom Obmann der Schätzungskommission festzusetzende Sicherheit nicht leistet.
+<sup>3</sup> Können sich die Bewilligungsnehmer über die Kostenbeteiligung nicht einigen, wird darüber auf Begehren des Mitbenützers im Verfahren nach dem Gesetz betreffend die Abtretung von Privatrechten[^6] befunden; doch hemmt diese Auseinandersetzung die rechtskräftig bewilligte Inanspruchnahme nur dann, wenn der Mitbenützer die vom Obmann der Schätzungskommission festzusetzende Sicherheit nicht leistet.
 
 ###### § 9 C. Mehrkosten
 
-Mehrkosten, die dem Kanton[^1] bei Veränderungen, Erweiterungen oder Unterhaltsarbeiten am öffentlichen Grund aus der privaten Inanspruchnahme entstehen, sind vom Bewilligungsnehmer zu ersetzen.
+Mehrkosten, die dem Kanton[^4] bei Veränderungen, Erweiterungen oder Unterhaltsarbeiten am öffentlichen Grund aus der privaten Inanspruchnahme entstehen, sind vom Bewilligungsnehmer zu ersetzen.
 
 ###### § 10 D. Beanspruchung kantonaler Einrichtungen
 
-Der Bewilligungsnehmer hat dem Kanton[^1]
+Der Bewilligungsnehmer hat dem Kanton[^4]
 
 Aufwendungen für dauerhafte Einrichtungen zu ersetzen, welche die Inanspruchnahme des öffentlichen Grundes für private Zwecke ermöglichen oder erleichtern.
 
 ###### § 11 E. Vorbehalt besonderer Bestimmungen
 
-Erfordert die Wahrnehmung der kantonalen[^1]
+Erfordert die Wahrnehmung der kantonalen[^4]
 
 Interessen im Einzelfall abweichende oder zusätzliche Bestimmungen über den Gebrauch der Sache, sind diese in der Bewilligung als Nebenbestimmungen ausdrücklich festzuhalten.
 
 ###### § 12 Benützungsgebühr – A. Gebührenpflicht
 
-<sup>1</sup> Bewilligungspflichtige Inanspruchnahmen öffentlichen kantonalen[^1] Grundes sind unter Vorbehalt von § 231 Abs. 2 PBG[^3] nur gegen Entrichtung einer Benützungsgebühr zulässig; deren Höhe wird in der Bewilligung festgesetzt.
+<sup>1</sup> Bewilligungspflichtige Inanspruchnahmen öffentlichen kantonalen[^4] Grundes sind unter Vorbehalt von § 231 Abs. 2 PBG[^3] nur gegen Entrichtung einer Benützungsgebühr zulässig; deren Höhe wird in der Bewilligung festgesetzt.
 
 <sup>2</sup> Auf die Erhebung einer Gebühr kann ganz oder zum Teil verzichtet werden, wenn die Inanspruchnahme auch öffentlichen Interessen dient.
 
@@ -116,7 +116,7 @@ Interessen im Einzelfall abweichende oder zusätzliche Bestimmungen über den Ge
 
 <sup>2</sup> Hängt die Intensität der erlaubten Nutzung vom Geschäftsgang des vom Bewilligungsnehmer betriebenen Gewerbes ab, können neben einer Grundgebühr für die übliche Nutzung variable Abgaben festgesetzt werden, die in ihrer Höhe von dem die Nutzung beeinflussenden wirtschaftlichen Sachverhalt abhängig zu machen sind.
 
-###### § 14[^6] C. Bezug
+###### § 14[^7] C. Bezug
 
 Vorübergehende oder untergeordnete Inanspruchnahmen, wie Leitungen, Schaukästen, Baugrubenumschliessungen und Erdanker, werden in der Regel durch eine einmalige Gebühr, lang andauernde und intensive Inanspruchnahmen, wie Überbauungen von Strassengebiet, durch jährlich wiederkehrende Gebühren abgegolten.
 
@@ -124,7 +124,7 @@ Vorübergehende oder untergeordnete Inanspruchnahmen, wie Leitungen, Schaukäste
 
 Jährlich wiederkehrende Gebühren können von Amtes wegen oder auf Verlangen des Bewilligungsnehmers in Revision gezogen werden, sofern sich die für die seinerzeitige Festsetzung der Gebührenhöhe massgebenden Grundlagen wesentlich geändert haben.
 
-###### § 15a[^7] E. Zahlungsfrist
+###### § 15a[^8] E. Zahlungsfrist
 
 Gebühren sind innert 30 Tagen seit der Zustellung der Rechnung zu bezahlen. Der Gebührenschuldner wird nach Ablauf der Zahlungsfrist gemahnt; er schuldet ab dem Datum der Mahnung einen Verzugszins von 5%.
 
@@ -148,7 +148,7 @@ Bewilligungen können entzogen oder beschränkt werden, insbesondere wenn
 
 <sup>1</sup> Der Bewilligungsnehmer hat nach Beendigung der Bewilligung den öffentlichen Grund auf seine Kosten in den Zustand zurückzuversetzen, in dem er angetreten worden ist.
 
-<sup>2</sup> Übernimmt der Kanton[^1] die bewilligte Anlage in sein Eigentum, hat der Bewilligungsnehmer Anspruch auf angemessene Entschädigung.
+<sup>2</sup> Übernimmt der Kanton[^4] die bewilligte Anlage in sein Eigentum, hat der Bewilligungsnehmer Anspruch auf angemessene Entschädigung.
 
 <sup>3</sup> Vorbehalten bleiben abweichende Nebenbestimmungen zur Bewilligung.
 
@@ -166,7 +166,7 @@ Bereits erhobene oder festgesetzte Gebühren sind anteilmässig zurückzuerstatt
 
 <sup>2</sup> Wird die Inanspruchnahme einer bestimmten Fläche oder die Bewilligung baulicher Vorkehren begehrt, ist in der Regel eine Kopie des Grundbuchplanes mit Eintrag dieser Fläche oder ein Projektplan in dem für die Beurteilung nötigen Massstab, mindestens 1: 500, im Doppel beizulegen.
 
-###### § 22[^1] B. Zuständigkeit
+###### § 22[^4] B. Zuständigkeit
 
 Das kantonale Tiefbauamt entscheidet über Bewilligungen im Anwendungsbereich dieser Verordnung, insbesondere über
 
@@ -177,9 +177,9 @@ Das kantonale Tiefbauamt entscheidet über Bewilligungen im Anwendungsbereich di
 
 <sup>1</sup> Der Entscheid setzt fest, ob die Bewilligung unbefristet, auf Zeit und/oder unter dem Vorbehalt der freien Widerrufbarkeit erteilt wird.
 
-<sup>2</sup> Er setzt insbesondere die im Zusammenhang mit der Bewilligung zum Schutze des öffentlichen Grundes und sonstiger öffentlicher Interessen gebotenen Nebenbestimmungen fest. Er kann ferner regeln, welche der erlaubten Anlagen nach Beendigung der Bewilligung in das Eigentum des Kantons[^1] übergehen sollen.
+<sup>2</sup> Er setzt insbesondere die im Zusammenhang mit der Bewilligung zum Schutze des öffentlichen Grundes und sonstiger öffentlicher Interessen gebotenen Nebenbestimmungen fest. Er kann ferner regeln, welche der erlaubten Anlagen nach Beendigung der Bewilligung in das Eigentum des Kantons[^4] übergehen sollen.
 
-###### § 24[^8]
+###### § 24[^9]
 
 ###### § 25 Inkraftsetzung
 
@@ -197,15 +197,15 @@ gemäss §§ 12–15 der Verordnung wird wie folgt berechnet:
 
 # 1. Langandauernde und intensive Inanspruchnahme 1.1 Grundsatz
 
-<sup>1</sup> Für bewilligungspflichtige langandauernde und intensive Inanspruchnahme öffentlichen kantonalen[^1] Grundes, insbesondere zu baulichen Zwecken und zur Errichtung von dauernden Strassencafés oder Verkaufsständen und dergleichen, ist eine jährliche Gebühr in der Höhe des Zinsfusses der Zürcher Kantonalbank für 1. Hypotheken im Zeitpunkt der Erteilung der Bewilligung, bezogen auf den Grundwert, zu entrichten.
+<sup>1</sup> Für bewilligungspflichtige langandauernde und intensive Inanspruchnahme öffentlichen kantonalen[^4] Grundes, insbesondere zu baulichen Zwecken und zur Errichtung von dauernden Strassencafés oder Verkaufsständen und dergleichen, ist eine jährliche Gebühr in der Höhe des Zinsfusses der Zürcher Kantonalbank für 1. Hypotheken im Zeitpunkt der Erteilung der Bewilligung, bezogen auf den Grundwert, zu entrichten.
 
 <sup>2</sup> Wird der öffentliche Grund nicht gemäss den baurechtlichen Möglichkeiten für das bei der Gebührenbemessung massgebliche Land ausgenützt, ist die Gebühr entsprechend zu reduzieren.
 
-<sup>3</sup> Der Grundwert entspricht dem Landwert der beanspruchten Fläche öffentlichen Grundes zuzüglich allfälliger wertvermehrender Aufwendungen des Kantons[^1].
+<sup>3</sup> Der Grundwert entspricht dem Landwert der beanspruchten Fläche öffentlichen Grundes zuzüglich allfälliger wertvermehrender Aufwendungen des Kantons[^4].
 
 <sup>4</sup> Für die beanspruchte Fläche sind die der Bewilligung zugrundeliegenden Pläne massgebend. Vorbehalten bleibt die Ausdehnung der Gebührenpflicht auf die tatsächlich beanspruchte Fläche.
 
-<sup>5</sup> Der Landwert berechnet sich nach dem Verkehrswert nahegelegener Grundstücke, die sich für die betreffende Nutzung eignen.[^6]
+<sup>5</sup> Der Landwert berechnet sich nach dem Verkehrswert nahegelegener Grundstücke, die sich für die betreffende Nutzung eignen.[^7]
 
 <sup>6</sup> Bei den bestimmungsgemässen Gebrauch ausschliessender oder denselben stark beeinträchtigender Beanspruchung ist die volle nach Ziffer 1.1 bemessene Gebühr zu entrichten.
 
@@ -213,15 +213,15 @@ gemäss §§ 12–15 der Verordnung wird wie folgt berechnet:
 
 # 1.2 Besondere Fälle 1.2.1 Leitungen
 
-<sup>1</sup> Für Leitungen ist eine einmalige Benützungsgebühr zu entrichten. Sie beträgt[^9]
+<sup>1</sup> Für Leitungen ist eine einmalige Benützungsgebühr zu entrichten. Sie beträgt[^1]
 
 - für unterirdische Leitungen
-- bis zu einer Lichtweite von 20 cm Fr. 24 pro Laufmeter,
-- bei Lichtweiten von 21–50 cm Fr. 32 pro Laufmeter,
-- bei Lichtweiten von 51–80 cm Fr. 40 pro Laufmeter,
-- bei Lichtweiten von 81–120 cm Fr. 48 pro Laufmeter,
-- bei Lichtweiten über 120 cm Fr. 72 pro Laufmeter,
-- für oberirdische, aus einem Draht oder Drähtepaar bestehende Leitungen Fr. 10 pro Laufmeter Leitung. Für jedes weitere Drähtepaar oder jeden weiteren Draht an denselben Stangen wird ein Fünftel der Gebühr zugeschlagen.
+- bis zu einer Lichtweite von 20 cm Fr. 30 pro Laufmeter,
+- bei Lichtweiten von 21–50 cm Fr. 41 pro Laufmeter,
+- bei Lichtweiten von 51–80 cm Fr. 51 pro Laufmeter,
+- bei Lichtweiten von 81–120 cm Fr. 61 pro Laufmeter,
+- bei Lichtweiten über 120 cm Fr. 91 pro Laufmeter,
+- für oberirdische, aus einem Draht oder Drähtepaar bestehende Leitungen Fr. 13 pro Laufmeter Leitung. Für jedes weitere Drähtepaar oder jeden weiteren Draht an denselben Stangen wird ein Fünftel der Gebühr zugeschlagen.
 
 <sup>2</sup> Dieser Gebührentarif findet Anwendung auf sämtliche Leitungen, die nicht innerhalb eines Monats wieder entfernt werden.
 
@@ -231,41 +231,35 @@ gemäss §§ 12–15 der Verordnung wird wie folgt berechnet:
 
 # 1.2.2 Geleise
 
-<sup>1</sup> Für Geleise wird eine jährliche Benützungsgebühr von Fr. 250 pro Laufmeter verrechnet.11
+<sup>1</sup> Für Geleise wird eine jährliche Benützungsgebühr von Fr. 279 pro Laufmeter verrechnet.15
 
 <sup>2</sup> Die volle Gebühr ist auch für jenes Jahr zu entrichten, in welchem das Geleise wieder entfernt wird.
 
-# 1.2.3[^9] Erdanker
+# 1.2.3[^1] Erdanker
 
-<sup>1</sup> Für Erdanker im öffentlichen Grund, die eine bleibende tragende Funktion erfüllen, ist eine einmalige Benützungsgebühr von Fr. 50 pro Laufmeter zu entrichten.
+<sup>1</sup> Für Erdanker im öffentlichen Grund, die eine bleibende tragende Funktion erfüllen, ist eine einmalige Benützungsgebühr von Fr. 63 pro Laufmeter zu entrichten.
 
-<sup>2</sup> Für provisorische Erdanker wird eine Benützungsgebühr von Fr. 25 pro Laufmeter erhoben.
+<sup>2</sup> Für provisorische Erdanker wird eine Benützungsgebühr von Fr. 32 pro Laufmeter erhoben.
 
 # 1.2.4[^10] . . .
 
 # 2. Vorübergehende und untergeordnete Inanspruchnahme 2.1 Ablagerung von Materialien
 
-<sup>1</sup> Für die Inanspruchnahme öffentlichen Grundes zur Ablagerung von Materialien oder zur Abstützung von Baugerüsten und dergleichen wird in Bauzonen eine Benützungsgebühr von Fr. 5/m<sup>2</sup>
+<sup>1</sup> Für die Inanspruchnahme öffentlichen Grundes zur Ablagerung von Materialien oder zur Abstützung von Baugerüsten und dergleichen wird in Bauzonen eine Benützungsgebühr von Fr. 6/m<sup>2</sup>
 
-und Monat, in den übrigen Fällen von Fr. 3 erhoben.[^9]
+und Monat, in den übrigen Fällen von Fr. 4 erhoben.[^1]
 
 <sup>2</sup> Die Gebühren werden bis zur Abmeldung bzw. bis zur gänzlich vollzogenen Räumung und Reinigung des beanspruchten Gebietes berechnet.
 
-# 2.2[^9] Inanspruchnahme zu gewerblichen Zwecken
+# 2.2[^1] Inanspruchnahme zu gewerblichen Zwecken
 
-Bei vorübergehender Inanspruchnahme öffentlichen Grundes zu Sonderzwecken gewerblicher Art, wie Errichtung und Betrieb von Verkaufsständen, Schaustellungen und dergleichen, ist eine Benützungsgebühr von Fr. 12.50/m<sup>2</sup>
+Bei vorübergehender Inanspruchnahme öffentlichen Grundes zu Sonderzwecken gewerblicher Art, wie Errichtung und Betrieb von Verkaufsständen, Schaustellungen und dergleichen, ist eine Benützungsgebühr von Fr. 16/m<sup>2</sup>
 
 und Monat zu entrichten.
 
-# 2.3[^11] Gewerblicher Plakataushang
+# 2.3[^1] Gewerblicher Plakataushang
 
-<sup>1</sup> Für gewerblichen Plakataushang wird eine Gebühr von Fr. 300/m<sup>2</sup>
-
-Plakatfläche und Jahr verrechnet; in den Städten Zürich und Winterthur (Nationalstrassengebiet) beträgt diese Gebühr Fr. 400/m<sup>2</sup>
-
-Plakatfläche und Jahr.
-
-<sup>2</sup> Beim Abschluss von Rahmenverträgen kann die Gebühr auf höchstens Fr. 500/m2 Plakatfläche und Jahr festgesetzt werden.13
+Die Plakatierungsstellen für gewerblichen Plakataushang werden durch das zuständige Amt öffentlich ausgeschrieben. Es können Rahmenkonzessionen vergeben werden.
 
 # 3. Dauerparkierung
 
@@ -273,25 +267,26 @@ Plakatfläche und Jahr.
 
 <sup>2</sup> Die Gebührenhöhe wird einheitlich durch die Gemeinde festgesetzt.
 
-<sup>3</sup> Die Bewilligung zur Benützung der Staatsstrassen und zur Gebührenerhebung erteilt das kantonale Tiefbauamt auf Ersuchen der Gemeinde. Die Gebührenaufteilung zwischen Kanton und Gemeinde erfolgt nach Massgabe des Staatsstrassenanteiles, der zur Dauerparkierung offensteht.[^1]
+<sup>3</sup> Die Bewilligung zur Benützung der Staatsstrassen und zur Gebührenerhebung erteilt das kantonale Tiefbauamt auf Ersuchen der Gemeinde. Die Gebührenaufteilung zwischen Kanton und Gemeinde erfolgt nach Massgabe des Staatsstrassenanteiles, der zur Dauerparkierung offensteht.[^4]
 
 ## B. Staats- und Schreibgebühren
 
-Neben der Benützungsgebühr werden Staats- und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^12] erhoben.
+Neben der Benützungsgebühr werden Staats- und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^11] erhoben.
 
-## C.[^13]
+## C.[^12]
 
-[^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 593; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^1]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 73, 585; ABl 2018-11-09). In Kraft seit 1. April 2019.
 [^2]: OS 46, 818 und GS V, 100.
 [^3]: LS 700.1.
-[^4]: Fassung gemäss RRB vom 21. Oktober 1992 (OS 52, 286). In Kraft seit 1. Januar 1993.
-[^5]: LS 781.
-[^6]: Fassung gemäss RRB vom 11. März 1981 (OS 48, 76).
-[^7]: Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 350). In Kraft seit 1. Juni 1996.
-[^8]: Aufgehoben durch RRB vom 21. Oktober 1992 (OS 52, 286). In Kraft seit 1. Januar 1993.
-[^9]: Fassung gemäss RRB vom 9. Januar 1991 (OS 51, 368). In Kraft seit 1. März 1991.
+[^4]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 593; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^5]: Fassung gemäss RRB vom 21. Oktober 1992 (OS 52, 286). In Kraft seit 1. Januar 1993.
+[^6]: LS 781.
+[^7]: Fassung gemäss RRB vom 11. März 1981 (OS 48, 76).
+[^8]: Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 350). In Kraft seit 1. Juni 1996.
+[^9]: Aufgehoben durch RRB vom 21. Oktober 1992 (OS 52, 286). In Kraft seit 1. Januar 1993.
 [^10]: Aufgehoben durch RRB vom 11. März 1981 (OS 48, 76).
-[^11]: Eingefügt durch RRB vom 9. Januar 1991 (OS 51, 368). In Kraft seit 1. März 1991.
-[^12]: LS 682.
-[^13]: Aufgehoben durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
-[^14]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^11]: LS 682.
+[^12]: Aufgehoben durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^13]: Eingefügt durch RRB vom 9. Januar 1991 (OS 51, 368). In Kraft seit 1. März 1991.
+[^14]: Fassung gemäss RRB vom 9. Januar 1991 (OS 51, 368). In Kraft seit 1. März 1991.
+[^15]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 195; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
