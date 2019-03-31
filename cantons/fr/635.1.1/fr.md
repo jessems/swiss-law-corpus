@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/5306/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les droits de mutation et les droits sur les gages immobiliers
 
 (LDMG)
 
-du 01.05.1996 (version entrée en vigueur le 01.01.2016)
+du 01.05.1996 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -108,7 +108,7 @@ Décrète:
 - i) la transformation d'une forme de propriété collective immobilière en une autre forme, sans que les personnes ni les parts changent;
 - j) la conversion d'un droit d'usufruit en un droit d'habitation équivalent ou inversement;
 - k) les transferts juridiques d'immeubles d'une société immobilière, si et dans la mesure où, pour les personnes physiques qui en détiennent directement ou indirectement les droits de participation, un nouveau prélèvement constituerait économiquement une double imposition en raison d'un prélèvement déjà opéré en application de l'article 4 let. e; sont par ailleurs exonérés les transferts juridiques d'immeubles d'une société immobilière à un détenteur de droits de participation revêtant la qualité de personne physique, en proportion de ses droits et en cas de liquidation totale de la société;
-- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service en charge des améliorations foncières[^1] ou le Service des forêts et de la faune ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites dictées par des raisons cadastrales;
+- l) les transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service en charge des améliorations foncières[^1] ou le Service des forêts et de la nature ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites dictées par des raisons cadastrales;
 - m) les cas expressément prévus par d'autres dispositions légales.
 
 <sup>2</sup> Les partenaires enregistrés ont le même statut que les époux.
@@ -589,12 +589,12 @@ BL/AGS 1996 f 185 / d 187
 | 06.06.2000 | Art. 64 | modifié | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 24 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 28 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 29 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 30 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 42 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 43 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 27 | modifié | 01.01.2003 | 2002_120 + 2003_156 |
+| 14.11.2002 | Art. 28 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 29 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 30 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 42 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 43 | modifié | 01.01.2003 | 2002_120 |
+| 05.11.2003 | Art. 27 | modifié | 01.01.2003 | 2003_156 |
 | 18.11.2004 | Art. 9 | modifié | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 12 | modifié | 01.01.2005 | 2004_140 |
 | 26.06.2006 | Art. 9 | modifié | 01.01.2007 | 2006_058 |
@@ -610,8 +610,8 @@ BL/AGS 1996 f 185 / d 187
 | 14.09.2007 | Art. 44 | modifié | 01.01.2008 | 2007_090 |
 | 14.09.2007 | Art. 46 | modifié | 01.01.2008 | 2007_090 |
 | 14.09.2007 | Art. 63 | modifié | 01.01.2008 | 2007_090 |
-| 14.11.2007 | Art. 37 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
-| 07.03.2008 | Art. 46 | modifié | 01.01.2008 | 2007_090a (d) |
+| 08.01.2008 | Art. 37 | modifié | 01.01.2008 | 2008_001 |
+| 07.03.2008 | Art. 46 | modifié | 01.01.2008 | 2007_090a |
 | 09.10.2008 | Art. 9 | modifié | 01.01.2009 | 2008_120 |
 | 09.10.2008 | Art. 26 | modifié | 01.01.2009 | 2008_120 |
 | 09.10.2008 | Art. 32 | modifié | 01.01.2009 | 2008_120 |
@@ -627,6 +627,7 @@ BL/AGS 1996 f 185 / d 187
 | 08.10.2013 | Art. 67 | modifié | 01.01.2014 | 2013_084 |
 | 15.12.2015 | Art. 37 | modifié | 01.01.2016 | 2015_147 |
 | 15.12.2015 | Art. 46 | modifié | 01.01.2016 | 2015_147 |
+| 02.04.2019 | Art. 9 al. 1, l) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -638,6 +639,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 9 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
+| Art. 9 al. 1, l) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 11 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | modifié | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -647,30 +649,30 @@ BL/AGS 1996 f 185 / d 187
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 26 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
-| Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 + 2003_156 |
-| Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 27 | modifié | 05.11.2003 | 01.01.2003 | 2003_156 |
+| Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 29 | modifié | 10.02.1999 | 01.01.1997 | FO/ABl 1999/7 |
 | Art. 29 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
-| Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 30 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 30 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 32 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 32 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 33 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 33 | modifié | 09.10.2008 | 01.01.2009 | 2008_120 |
-| Art. 37 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 37 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 37 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 41 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 42 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
-| Art. 42 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 42 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 42 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
-| Art. 43 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 43 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 43 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 44 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 44 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 44 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 46 | modifié | 14.09.2007 | 01.01.2008 | 2007_090 |
-| Art. 46 | modifié | 07.03.2008 | 01.01.2008 | 2007_090a (d) |
+| Art. 46 | modifié | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 46 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | abrogé | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 58 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
