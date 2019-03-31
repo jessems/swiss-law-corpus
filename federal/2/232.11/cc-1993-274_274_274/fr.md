@@ -5,2310 +5,1071 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20190401-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la protection des marques et des indications
-de provenance
-
 232.11
+
+Loi fédérale<br>sur la protection des marques et des indications<br>de provenance
 
 (Loi sur la protection des marques, LPM)
-du 28 août 1992 (Etat le 1er janvier 2017)
+
+du 28 août 1992 (Etat le 1<sup>er</sup> avril 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 122 de la Constitution1,2
-vu le message du Conseil fédéral du 21 novembre 19903,
+
+vu l’art. 122 de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 21 novembre 1990[^3],
+
 arrête:
 
-Titre 1
-Chapitre 1
-Section 1
+# Titre 1 Marques
 
-Marques
-Dispositions générales
-Protection des marques
+## Chapitre 1 Dispositions générales
 
-Art. 1
+### Section 1 Protection des marques
 
-Définition
+###### Art. 1 Définition
 
-1 La marque est un signe propre à distinguer les produits ou les services d’une entre-
+<sup>1</sup> La marque est un signe propre à distinguer les produits ou les services d’une entreprise de ceux d’autres entreprises.
 
-prise de ceux d’autres entreprises.
-2 Les mots, les lettres, les chiffres, les représentations graphiques, les formes en trois
+<sup>2</sup> Les mots, les lettres, les chiffres, les représentations graphiques, les formes en trois dimensions, seuls ou combinés entre eux ou avec des couleurs, peuvent en particulier constituer des marques.
 
-dimensions, seuls ou combinés entre eux ou avec des couleurs, peuvent en particulier constituer des marques.
-Art. 2
-
-Motifs absolus d’exclusion
+###### Art. 2 Motifs absolus d’exclusion
 
 Sont exclus de la protection:
-a.
 
-les signes appartenant au domaine public, sauf s’ils se sont imposés comme
-marques pour les produits ou les services concernés;
+- a. les signes appartenant au domaine public, sauf s’ils se sont imposés comme marques pour les produits ou les services concernés;
+- b. les formes qui constituent la nature même du produit et les formes du produit ou de l’emballage qui sont techniquement nécessaires;
+- c. les signes propres à induire en erreur;
+- d. les signes contraires à l’ordre public, aux bonnes mœurs ou au droit en vigueur.
 
-b.
+###### Art. 3 Motifs relatifs d’exclusion
 
-les formes qui constituent la nature même du produit et les formes du produit
-ou de l’emballage qui sont techniquement nécessaires;
+<sup>1</sup>
 
-c.
+Sont en outre exclus de la protection:
 
-les signes propres à induire en erreur;
+- a. les signes identiques à une marque antérieure et destinés à des produits ou services identiques;
+- b. les signes identiques à une marque antérieure et destinés à des produits ou services similaires, lorsqu’il en résulte un risque de confusion;
+- c. les signes similaires à une marque antérieure et destinés à des produits ou services identiques ou similaires, lorsqu’il en résulte un risque de confusion.
 
-d.
+<sup>2</sup>
 
-les signes contraires à l’ordre public, aux bonnes mœurs ou au droit en
-vigueur.
+Par marques antérieures, on entend:
 
-RO 1993 274
-1
-RS 101
-2
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-3
-FF 1991 I 1
+- a. les marques déposées ou enregistrées qui donnent naissance à un droit de priorité au sens de la présente loi (art. 6 à 8);
+- b. les marques qui, au moment du dépôt du signe tombant sous le coup de l’al. 1, sont notoirement connues en Suisse au sens de l’art. 6<sup>bis</sup> de la Convention de Paris du 20 mars 1883[^4] pour la protection de la propriété industrielle (Convention de Paris).
 
-1
+<sup>3</sup> Seul le titulaire de la marque antérieure peut invoquer les motifs de refus en vertu du présent article.
 
-232.11
+###### Art. 4 Enregistrement en faveur d’un utilisateur autorisé
 
-Propriété industrielle
+Les marques enregistrées sans le consentement du titulaire au nom d’un agent, d’un représentant ou d’un autre utilisateur autorisé ne sont pas protégées; il en va de même des marques qui n’ont pas été radiées du registre, bien que le titulaire ait révoqué son consentement.
 
-Art. 3
+### Section 2 Naissance du droit à la marque; priorités
 
-Motifs relatifs d’exclusion
-
-1 Sont en outre exclus de la protection:
-
-a.
-
-les signes identiques à une marque antérieure et destinés à des produits ou
-services identiques;
-
-b.
-
-les signes identiques à une marque antérieure et destinés à des produits ou
-services similaires, lorsqu’il en résulte un risque de confusion;
-
-c.
-
-les signes similaires à une marque antérieure et destinés à des produits ou
-services identiques ou similaires, lorsqu’il en résulte un risque de confusion.
-
-2 Par marques antérieures, on entend:
-
-a.
-
-les marques déposées ou enregistrées qui donnent naissance à un droit de
-priorité au sens de la présente loi (art. 6 à 8);
-
-b.
-
-les marques qui, au moment du dépôt du signe tombant sous le coup de
-l’al. 1, sont notoirement connues en Suisse au sens de l’art. 6bis de la Convention de Paris du 20 mars 18834 pour la protection de la propriété industrielle (Convention de Paris).
-
-3 Seul le titulaire de la marque antérieure peut invoquer les motifs de refus en vertu
-
-du présent article.
-Art. 4
-
-Enregistrement en faveur d’un utilisateur autorisé
-
-Les marques enregistrées sans le consentement du titulaire au nom d’un agent, d’un
-représentant ou d’un autre utilisateur autorisé ne sont pas protégées; il en va de
-même des marques qui n’ont pas été radiées du registre, bien que le titulaire ait
-révoqué son consentement.
-
-Section 2
-
-Naissance du droit à la marque; priorités
-
-Art. 5
-
-Naissance du droit à la marque
+###### Art. 5 Naissance du droit à la marque
 
 Le droit à la marque prend naissance par l’enregistrement.
-Art. 6
 
-Priorité découlant du dépôt
+###### Art. 6 Priorité découlant du dépôt
 
 Le droit à la marque appartient à celui qui la dépose le premier.
-Art. 7
 
-Priorité au sens de la Convention de Paris
+###### Art. 7 Priorité au sens de la Convention de Paris
 
-1 Lorsqu’une marque a été légalement déposée pour la première fois dans un autre
+<sup>1</sup> Lorsqu’une marque a été légalement déposée pour la première fois dans un autre Etat membre de la Convention de Paris[^5] ou que le dépôt a effet dans l’un de ces Etats, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour déposer la même marque en Suisse, à condition que le dépôt en Suisse ait lieu dans les six mois qui suivent le premier dépôt.
 
-Etat membre de la Convention de Paris5 ou que le dépôt a effet dans l’un de ces
-Etats, le déposant ou son ayant cause peut revendiquer la date du premier dépôt pour
+<sup>2</sup> Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les mêmes effets que le premier dépôt dans un Etat membre de la Convention de Paris.
 
-4
-5
+###### Art. 8 Priorité découlant d’une exposition
 
-2
+Quiconque présente un produit ou des services désignés par une marque dans une exposition, officielle ou officiellement reconnue au sens de la Convention du 22 novembre 1928[^6] concernant les expositions internationales, organisée dans un Etat membre de la Convention de Paris[^7] peut se prévaloir de la date de l’ouverture de l’exposition, à condition que la marque soit déposée dans les six mois qui suivent cette date.
 
-RS 0.232.01/.04
-RS 0.232.01/.04
+###### Art. 9 Déclaration de priorité
 
-L sur la protection des marques
+<sup>1</sup> Quiconque revendique le droit de priorité découlant de la Convention de Paris[^8] ou d’une exposition doit produire une déclaration de priorité à l’Institut fédéral de la propriété intellectuelle (IPI). Ce dernier peut exiger la remise d’un document de priorité.[^9]
 
-232.11
+<sup>2</sup> Le droit de priorité s’éteint lorsque les délais et les formalités fixés dans l’ordonnance ne sont pas respectés.
 
-déposer la même marque en Suisse, à condition que le dépôt en Suisse ait lieu dans
-les six mois qui suivent le premier dépôt.
-2 Le premier dépôt dans un Etat accordant la réciprocité à la Suisse déploie les
+<sup>3</sup> L’inscription d’une priorité ne constitue qu’une présomption en faveur du titulaire de la marque.
 
-mêmes effets que le premier dépôt dans un Etat membre de la Convention de Paris.
-Art. 8
+### Section 3 Existence du droit à la marque
 
-Priorité découlant d’une exposition
+###### Art. 10 Durée de validité et prolongation de l’enregistrement
 
-Quiconque présente un produit ou des services désignés par une marque dans une
-exposition, officielle ou officiellement reconnue au sens de la Convention du
-22 novembre 19286 concernant les expositions internationales, organisée dans un
-Etat membre de la Convention de Paris7 peut se prévaloir de la date de l’ouverture
-de l’exposition, à condition que la marque soit déposée dans les six mois qui suivent
-cette date.
-Art. 9
+<sup>1</sup> L’enregistrement est valable pendant dix ans à compter de la date de dépôt.
 
-Déclaration de priorité
+<sup>2</sup> L’enregistrement est prolongé, sur demande, par périodes de dix ans, à condition que les taxes prévues à cet effet par l’ordonnance soient payées.[^10]
 
-1 Quiconque revendique le droit de priorité découlant de la Convention de Paris8 ou
+<sup>3</sup> La demande de prolongation doit être présentée auprès de l’IPI dans les douze mois qui précèdent l’échéance de l’enregistrement, ou au plus tard dans les six mois qui la suivent.[^11]
 
-d’une exposition doit produire une déclaration de priorité à l’Institut fédéral de la
-propriété intellectuelle (IPI). Ce dernier peut exiger la remise d’un document de
-priorité.9
-2 Le droit de priorité s’éteint lorsque les délais et les formalités fixés dans l’ordon-
+<sup>4</sup> …[^12]
 
-nance ne sont pas respectés.
-3 L’inscription d’une priorité ne constitue qu’une présomption en faveur du titulaire
+###### Art. 11 Usage de la marque
 
-de la marque.
+<sup>1</sup> La protection est accordée pour autant que la marque soit utilisée en relation avec les produits ou les services enregistrés.
 
-Section 3
+<sup>2</sup> L’usage d’une forme de la marque ne divergeant pas essentiellement de la marque enregistrée et l’usage pour l’exportation sont assimilés à l’usage de la marque.
 
-Existence du droit à la marque
+<sup>3</sup> L’usage de la marque auquel le titulaire consent est assimilé à l’usage par le titulaire.
 
-Art. 10
+###### Art. 12 Conséquences du non-usage
 
-Durée de validité et prolongation de l’enregistrement
+<sup>1</sup> Si, à compter de l’échéance du délai d’opposition ou, en cas d’opposition, de la fin de la procédure d’opposition, le titulaire n’a pas utilisé la marque en relation avec les produits ou les services enregistrés, pendant une période ininterrompue de cinq ans, il ne peut plus faire valoir son droit à la marque, à moins que le défaut d’usage ne soit dû à un juste motif.
 
-1 L’enregistrement est valable pendant dix ans à compter de la date de dépôt.
-2 L’enregistrement est prolongé, sur demande, par périodes de dix ans, à condition
+<sup>2</sup> Si l’usage ou la reprise de l’utilisation de la marque intervient après plus de cinq ans, le droit à la marque est restitué avec effet à la date de la priorité d’origine, à condition que personne n’ait invoqué le défaut d’usage en vertu de l’al. 1 avant la date du premier usage ou de la reprise de l’utilisation.
 
-que les taxes prévues à cet effet par l’ordonnance soient payées.10
-3 La
+<sup>3</sup> Quiconque invoque le défaut d’usage doit le rendre vraisemblable; la preuve de l’usage incombe alors au titulaire.
 
-demande de prolongation doit être présentée auprès de l’IPI dans les
-douze mois qui précèdent l’échéance de l’enregistrement, ou au plus tard dans les
-six mois qui la suivent.11
+### Section 4 Droits conférés par la marque
 
-6
-7
-8
-9
-10
-11
+###### Art. 13 Droit absolu
 
-RS 0.945.11
-RS 0.232.01/.04
-RS 0.232.01/.04
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les
-tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+<sup>1</sup> Le droit à la marque confère au titulaire le droit exclusif de faire usage de la marque pour distinguer les produits ou les services enregistrés et d’en disposer.
 
-3
+<sup>2</sup>
 
-232.11
+Le titulaire peut interdire à des tiers l’usage des signes dont la protection est exclue en vertu de l’art. 3, al. 1; il peut en particulier interdire à des tiers:[^13]
 
-Propriété industrielle
+- a. d’apposer le signe concerné sur des produits ou des emballages;
+- b. de l’utiliser pour offrir des produits, les mettre dans le commerce ou les détenir à cette fin;
+- c. de l’utiliser pour offrir ou fournir des services;
+- d.[^14] de l’utiliser pour importer, exporter ou faire transiter des produits;
+- e. de l’apposer sur des papiers d’affaires, de l’utiliser à des fins publicitaires ou d’en faire usage de quelqu’autre manière dans les affaires.
 
-4 …12
+<sup>2bis</sup> Le titulaire peut faire valoir les droits prévus à l’al. 2, let. d, même si l’importation, l’exportation ou le transit de produits de fabrication industrielle sont effectués à des fins privées.[^15]
 
-Art. 11
+<sup>3</sup> Le titulaire peut faire valoir ces droits à l’encontre de tout utilisateur autorisé au sens de l’art. 4.
 
-Usage de la marque
+###### Art. 14 Restriction concernant les signes utilisés antérieurement
 
-1 La protection est accordée pour autant que la marque soit utilisée en relation avec
+<sup>1</sup> Le titulaire ne peut pas interdire à un tiers de poursuivre l’usage, dans la même mesure que jusque-là, d’un signe que ce tiers utilisait déjà avant le dépôt.
 
-les produits ou les services enregistrés.
-2 L’usage d’une forme de la marque ne divergeant pas essentiellement de la marque
+<sup>2</sup> Ce droit de poursuivre l’usage n’est transmissible qu’avec l’entreprise.
 
-enregistrée et l’usage pour l’exportation sont assimilés à l’usage de la marque.
-3 L’usage de la marque auquel le titulaire consent est assimilé à l’usage par le titu-
+###### Art. 15 Marque de haute renommée
 
-laire.
-Art. 12
+<sup>1</sup> Le titulaire d’une marque de haute renommée peut interdire à des tiers l’usage de cette marque pour tous les produits ou les services pour autant qu’un tel usage menace le caractère distinctif de la marque, exploite sa réputation ou lui porte atteinte.
 
-Conséquences du non-usage
+<sup>2</sup> Les droits acquis avant que la marque ne gagne sa haute renommée sont réservés.
 
-1 Si, à compter de l’échéance du délai d’opposition ou, en cas d’opposition de la fin
+###### Art. 16 Reproduction de marques dans les dictionnaires et autres ouvrages de référence
 
-de la procédure d’opposition, le titulaire n’a pas utilisé la marque en relation avec les
-produits ou les services enregistrés, pendant une période ininterrompue de cinq ans,
-il ne peut plus faire valoir son droit à la marque, à moins que le défaut d’usage ne
-soit dû à un juste motif.
-2 Si l’usage ou la reprise de l’utilisation de la marque intervient après plus de cinq
+Si une marque est reproduite dans un dictionnaire, un autre ouvrage de référence ou un ouvrage similaire sans indication du fait qu’il s’agit d’une marque enregistrée, le titulaire peut exiger de l’éditeur ou du distributeur que la reproduction de la marque soit complétée, au plus tard lors d’une nouvelle impression.
 
-ans, le droit à la marque est restitué avec effet à la date de la priorité d’origine, à
-condition que personne n’ait invoqué le défaut d’usage en vertu de l’al. 1 avant la
-date du premier usage ou de la reprise de l’utilisation.
-3 Quiconque invoque le défaut d’usage doit le rendre vraisemblable; la preuve de
+### Section 5 Modification du droit à la marque
 
-l’usage incombe alors au titulaire.
+###### Art. 17 Transfert
 
-Section 4
+<sup>1</sup> Le titulaire de la marque peut la transférer pour tout ou partie des produits ou des services enregistrés.
 
-Droits conférés par la marque
+<sup>2</sup> Le transfert n’est valable qu’en la forme écrite. Il n’a d’effet à l’égard des tiers de bonne foi qu’après son enregistrement.
 
-Art. 13
+<sup>3</sup> Les actions prévues dans la présente loi peuvent être intentées contre l’ancien titulaire jusqu’à l’enregistrement du transfert.
 
-Droit absolu
+<sup>4</sup> Sauf convention contraire, le transfert de l’entreprise implique le transfert du droit à la marque.
 
-1 Le droit à la marque confère au titulaire le droit exclusif de faire usage de la mar-
+###### Art. 17a[^16] Division de la demande ou de l’enregistrement
 
-que pour distinguer les produits ou les services enregistrés et d’en disposer.
-2 Le titulaire peut interdire à des tiers l’usage des signes dont la protection est exclue
+<sup>1</sup> Le titulaire de la marque peut requérir en tout temps la division de l’enregistrement ou de la demande d’enregistrement.[^17]
 
-en vertu de l’art. 3, al. 1; il peut en particulier interdire à des tiers:13
+<sup>2</sup> Les produits et services sont répartis entre les demandes ou enregistrements divisionnaires.
 
-12
-13
+<sup>3</sup> Les demandes ou enregistrements divisionnaires conservent la date de dépôt et la date de priorité de la demande ou de l’enregistrement d’origine.
 
-4
+###### Art. 18 Licence
 
-a.
+<sup>1</sup> Le titulaire de la marque peut autoriser des tiers à l’utiliser sur l’ensemble ou sur une partie du territoire suisse pour tout ou partie des produits ou des services enregistrés.
 
-d’apposer le signe concerné sur des produits ou des emballages;
+<sup>2</sup> A la demande d’une partie, la licence est inscrite au registre. Elle devient ainsi opposable à tout droit à la marque acquis postérieurement.
 
-b.
+###### Art. 19 Usufruit et droit de gage; exécution forcée
 
-de l’utiliser pour offrir des produits, les mettre dans le commerce ou les
-détenir à cette fin;
+<sup>1</sup> La marque peut être l’objet d’un usufruit et d’un droit de gage ainsi que de mesures d’exécution forcée.
 
-c.
+<sup>2</sup> A l’égard des tiers de bonne foi, l’usufruit et le droit de gage n’ont d’effet qu’après leur enregistrement.
 
-de l’utiliser pour offrir ou fournir des services;
+### Section 6 Traités internationaux
 
-Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de
-l’IPI, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+###### Art. 20
 
-L sur la protection des marques
+<sup>1</sup> …[^18]
 
-232.11
+<sup>2</sup> Les traités internationaux auxquels la Suisse est partie qui accordent des droits plus étendus que ceux prévus dans la présente loi s’appliquent aussi aux ressortissants suisses.
 
-d.14 de l’utiliser pour importer, exporter ou faire transiter des produits;
-e.
+## Chapitre 2 Marque de garantie et marque collective
 
-de l’apposer sur des papiers d’affaires, de l’utiliser à des fins publicitaires ou
-d’en faire usage de quelqu’autre manière dans les affaires.
+###### Art. 21 Marque de garantie
 
-2bis Le titulaire peut faire valoir les droits prévus à l’al. 2, let. d, même si
-l’importation, l’exportation ou le transit de produits de fabrication industrielle sont
-effectués à des fins privées.15
-3 Le titulaire peut faire valoir ces droits à l’encontre de tout utilisateur autorisé au
+<sup>1</sup> La marque de garantie est un signe utilisé par plusieurs entreprises sous le contrôle de son titulaire, dans le but de garantir la qualité, la provenance géographique, le mode de fabrication ou d’autres caractéristiques communes de produits ou de services de ces entreprises.
 
-sens de l’art. 4.
-Art. 14
+<sup>2</sup> L’usage de la marque de garantie est interdit pour les produits ou les services du titulaire de la marque ou d’une entreprise qui est étroitement liée à celui-ci sur le plan économique.
 
-Restriction concernant les signes utilisés antérieurement
+<sup>3</sup> Moyennant une rémunération adéquate, le titulaire doit autoriser l’usage de la marque de garantie pour les produits ou les services qui présentent les caractéristiques communes garanties par le règlement de la marque.
 
-1 Le titulaire ne peut pas interdire à un tiers de poursuivre l’usage, dans la même
+###### Art. 22 Marque collective
 
-mesure que jusque-là, d’un signe que ce tiers utilisait déjà avant le dépôt.
-2 Ce droit de poursuivre l’usage n’est transmissible qu’avec l’entreprise.
+La marque collective est le signe d’un groupement d’entreprises de production, de commerce ou de services; elle sert à distinguer les produits ou les services des membres du groupement de ceux d’autres entreprises.
 
-Art. 15
+###### Art. 23 Règlement de la marque
 
-Marque de haute renommée
+<sup>1</sup> Le déposant d’une marque de garantie ou d’une marque collective doit remettre à l’IPI[^19] un règlement concernant l’usage de la marque.
 
-1 Le titulaire d’une marque de haute renommée peut interdire à des tiers l’usage de
+<sup>2</sup> Le règlement de la marque de garantie fixe les caractéristiques communes des produits ou des services que celle-ci doit garantir; il prévoit également un contrôle efficace de l’usage de la marque et des sanctions adéquates.
 
-cette marque pour tous les produits ou les services pour autant qu’un tel usage
-menace le caractère distinctif de la marque, exploite sa réputation ou lui porte
-atteinte.
-2 Les droits acquis avant que la marque ne gagne sa haute renommée sont réservés.
+<sup>3</sup> Le règlement de la marque collective désigne le cercle des entreprises habilitées à utiliser celle-ci.
 
-Art. 16
+<sup>4</sup> Le règlement ne doit pas contrevenir à l’ordre public, aux bonnes mœurs ou au droit en vigueur.
 
-Reproduction de marques dans les dictionnaires et autres ouvrages
-de référence
+###### Art. 24 Approbation du règlement
 
-Si une marque est reproduite dans un dictionnaire, un autre ouvrage de référence ou
-un ouvrage similaire sans indication du fait qu’il s’agit d’une marque enregistrée, le
-titulaire peut exiger de l’éditeur ou du distributeur que la reproduction de la marque
-soit complétée, au plus tard lors d’une nouvelle impression.
+Le règlement doit être approuvé par l’IPI, qui accordera son approbation si les conditions prévues à l’art. 23 sont remplies.
 
-Section 5
+###### Art. 25 Règlement illicite
 
-Modification du droit à la marque
+Si le règlement ne remplit pas ou plus les conditions prévues à l’art. 23 et que le titulaire de la marque ne remédie pas à cet état de fait dans le délai fixé par le juge, l’enregistrement de la marque est nul à l’échéance de ce délai.
 
-Art. 17
+###### Art. 26 Usage contraire au règlement
 
-Transfert
+Si le titulaire tolère, contrairement aux dispositions essentielles du règlement, un usage réitéré de sa marque de garantie ou de sa marque collective, et qu’il ne remédie pas à cet état de fait dans le délai fixé par le juge, l’enregistrement de la marque est nul à l’échéance de ce délai.
 
-1 Le titulaire de la marque peut la transférer pour tout ou partie des produits ou des
+###### Art. 27 Transfert et licence
 
-services enregistrés.
-2 Le transfert n’est valable qu’en la forme écrite. Il n’a d’effet à l’égard des tiers de
+Pour être valables, le transfert de la marque de garantie ou de la marque collective ainsi que l’octroi d’une licence concernant une marque collective doivent être inscrits au registre.
 
-bonne foi qu’après son enregistrement.
+## Chapitre 2a[^20] Marque géographique
 
-14
-15
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-
-5
-
-232.11
-
-Propriété industrielle
-
-3 Les actions prévues dans la présente loi peuvent être intentées contre l’ancien titu-
-
-laire jusqu’à l’enregistrement du transfert.
-4 Sauf convention contraire, le transfert de l’entreprise implique le transfert du droit
-
-à la marque.
-Art. 17a16
-
-Division de la demande ou de l’enregistrement
-
-1 Le titulaire de la marque peut requérir en tout temps la division de l’enregistrement
-
-ou de la demande d’enregistrement.17
-2 Les produits et services sont répartis entre les demandes ou enregistrements divi-
-
-sionnaires.
-3 Les demandes ou enregistrements divisionnaires conservent la date de dépôt et la
-
-date de priorité de la demande ou de l’enregistrement d’origine.
-Art. 18
-
-Licence
-
-1 Le titulaire de la marque peut autoriser des tiers à l’utiliser sur l’ensemble ou sur
-
-une partie du territoire suisse pour tout ou partie des produits ou des services enregistrés.
-2 A la demande d’une partie, la licence est inscrite au registre. Elle devient ainsi
-
-opposable à tout droit à la marque acquis postérieurement.
-Art. 19
-
-Usufruit et droit de gage; exécution forcée
-
-1 La marque peut être l’objet d’un usufruit et d’un droit de gage ainsi que de mesures
-
-d’exécution forcée.
-2 A l’égard des tiers de bonne foi, l’usufruit et le droit de gage n’ont d’effet qu’après
-
-leur enregistrement.
-
-Section 6
-
-Traités internationaux
-
-Art. 20
-1 …18
-2 Les traités internationaux auxquels la Suisse est partie qui accordent des droits plus
-
-étendus que ceux prévus dans la présente loi s’appliquent aussi aux ressortissants
-suisses.
-
-16
-17
-18
-
-6
-
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 1028; FF 1996 II 1393).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-
-L sur la protection des marques
-
-Chapitre 2
-
-Marque de garantie et marque collective
-
-Art. 21
-
-Marque de garantie
-
-232.11
-
-1 La marque de garantie est un signe utilisé par plusieurs entreprises sous le contrôle
-
-de son titulaire, dans le but de garantir la qualité, la provenance géographique, le
-mode de fabrication ou d’autres caractéristiques communes de produits ou de services de ces entreprises.
-2 L’usage de la marque de garantie est interdit pour les produits ou les services du
-
-titulaire de la marque ou d’une entreprise qui est étroitement liée à celui-ci sur le
-plan économique.
-3 Moyennant une rémunération adéquate, le titulaire doit autoriser l’usage de la mar-
-
-que de garantie pour les produits ou les services qui présentent les caractéristiques
-communes garanties par le règlement de la marque.
-Art. 22
-
-Marque collective
-
-La marque collective est le signe d’un groupement d’entreprises de production, de
-commerce ou de services; elle sert à distinguer les produits ou les services des membres du groupement de ceux d’autres entreprises.
-Art. 23
-
-Règlement de la marque
-
-1 Le déposant d’une marque de garantie ou d’une marque collective doit remettre à
-
-l’IPI19 un règlement concernant l’usage de la marque.
-2 Le règlement de la marque de garantie fixe les caractéristiques communes des pro-
-
-duits ou des services que celle-ci doit garantir; il prévoit également un contrôle efficace de l’usage de la marque et des sanctions adéquates.
-3 Le règlement de la marque collective désigne le cercle des entreprises habilitées à
-
-utiliser celle-ci.
-4 Le règlement ne doit pas contrevenir à l’ordre public, aux bonnes mœurs ou au
-
-droit en vigueur.
-Art. 24
-
-Approbation du règlement
-
-Le règlement doit être approuvé par l’IPI, qui accordera son approbation si les
-conditions prévues à l’art. 23 sont remplies.
-
-19
-
-Nouvelle expression selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans
-tout le texte.
-
-7
-
-232.11
-
-Propriété industrielle
-
-Art. 25
-
-Règlement illicite
-
-Si le règlement ne remplit pas ou plus les conditions prévues à l’art. 23 et que le
-titulaire de la marque ne remédie pas à cet état de fait dans le délai fixé par le juge,
-l’enregistrement de la marque est nul à l’échéance de ce délai.
-Art. 26
-
-Usage contraire au règlement
-
-Si le titulaire tolère, contrairement aux dispositions essentielles du règlement, un
-usage réitéré de sa marque de garantie ou de sa marque collective, et qu’il ne remédie pas à cet état de fait dans le délai fixé par le juge, l’enregistrement de la marque
-est nul à l’échéance de ce délai.
-Art. 27
-
-Transfert et licence
-
-Pour être valables, le transfert de la marque de garantie ou de la marque collective
-ainsi que l’octroi d’une licence concernant une marque collective doivent être inscrits au registre.
-
-Chapitre 2a20
-Art. 27a
-
-Marque géographique
-
-Objet
+###### Art. 27a Objet
 
 En dérogation à l’art. 2, let. a, une marque géographique peut être enregistrée pour:
-a.
 
-une appellation d’origine ou une indication géographique enregistrée conformément à l’art. 16 de la loi du 29 avril 1998 sur l’agriculture (LAgr)21 ou
-une indication géographique enregistrée conformément à l’art. 50a de la présente loi;
+- a. une appellation d’origine ou une indication géographique enregistrée conformément à l’art. 16 de la loi du 29 avril 1998 sur l’agriculture (LAgr)[^21] ou une indication géographique enregistrée conformément à l’art. 50*a* de la présente loi;
+- b. une appellation d’origine contrôlée protégée conformément à l’art. 63 LAgr ou une appellation viticole étrangère conforme aux exigences de l’art. 63 LAgr;
+- c. une indication de provenance faisant l’objet d’une ordonnance du Conseil fédéral édictée en vertu de l’art. 50, al. 2, ou une indication de provenance étrangère fondée sur une réglementation étrangère équivalente.
 
-b.
-
-une appellation d’origine contrôlée protégée conformément à l’art. 63 LAgr
-ou une appellation viticole étrangère conforme aux exigences de l’art. 63
-LAgr;
-
-c.
-
-une indication de provenance faisant l’objet d’une ordonnance du Conseil
-fédéral édictée en vertu de l’art. 50, al. 2, ou une indication de provenance
-étrangère fondée sur une réglementation étrangère équivalente.
-
-Art. 27b
-
-Déposants
+###### Art. 27b Déposants
 
 L’enregistrement d’une marque géographique peut être demandé par:
-a.
 
-20
-21
+- a. le groupement ayant obtenu l’enregistrement d’une appellation d’origine ou d’une indication géographique ou, s’il n’existe plus, un groupement représentatif s’occupant de la protection de l’appellation d’origine ou de l’indication géographique;
+- b. le canton suisse protégeant une appellation d’origine contrôlée, l’autorité étrangère responsable de la réglementation des appellations viticoles conformes aux exigences de l’art. 63 LAgr[^22] ou le groupement ayant obtenu la protection d’une appellation viticole étrangère;
+- c. l’organisation faîtière du secteur économique, si le Conseil fédéral a édicté une ordonnance en vertu de l’art. 50, al. 2, ou si elle se fonde sur une réglementation étrangère équivalente.
 
-8
+###### Art. 27c Règlement
 
-le groupement ayant obtenu l’enregistrement d’une appellation d’origine ou
-d’une indication géographique ou, s’il n’existe plus, un groupement représentatif s’occupant de la protection de l’appellation d’origine ou de l’indication géographique;
-Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-RS 910.1
+<sup>1</sup> Le déposant d’une marque géographique remet à l’IPI un règlement concernant l’usage de la marque.
 
-L sur la protection des marques
+<sup>2</sup> Le règlement doit correspondre au cahier des charges ou à la réglementation applicable; il ne peut prévoir de rémunération pour l’usage de la marque géographique.
 
-232.11
+###### Art. 27d Droits
 
-b.
+<sup>1</sup> Une marque géographique peut être utilisée par toute personne respectant les conditions prévues dans le règlement.
 
-le canton suisse protégeant une appellation d’origine contrôlée, l’autorité
-étrangère responsable de la réglementation des appellations viticoles conformes aux exigences de l’art. 63 LAgr22 ou le groupement ayant obtenu la
-protection d’une appellation viticole étrangère;
+<sup>2</sup> Le titulaire d’une marque géographique peut interdire à un tiers d’en faire usage dans les affaires pour des produits identiques ou comparables, lorsque cet usage est contraire au règlement.
 
-c.
+###### Art. 27e Dispositions non applicables
 
-l’organisation faîtière du secteur économique, si le Conseil fédéral a édicté
-une ordonnance en vertu de l’art. 50, al. 2, ou si elle se fonde sur une réglementation étrangère équivalente.
+<sup>1</sup> En dérogation aux art. 17 et 18, la marque géographique ne peut être transférée ni faire l’objet d’une licence.
 
-Art. 27c
+<sup>2</sup> En dérogation à l’art. 31, le titulaire d’une marque géographique ne peut former opposition contre l’enregistrement d’une marque.
 
-Règlement
+<sup>3</sup> Les dispositions des art. 11 et 12 relatives à l’usage de la marque et aux conséquences du non-usage ne sont pas applicables.
 
-1 Le déposant d’une marque géographique remet à l’IPI un règlement concernant
+## Chapitre 3 Enregistrement des marques
 
-l’usage de la marque.
-2 Le règlement doit correspondre au cahier des charges ou à la réglementation appli-
+### Section 1 Procédure d’enregistrement
 
-cable; il ne peut prévoir de rémunération pour l’usage de la marque géographique.
-Art. 27d
+###### Art. 28 Dépôt
 
-Droits
+<sup>1</sup> Chacun peut faire enregistrer une marque.
 
-1 Une
+<sup>2</sup>
 
-marque géographique peut être utilisée par toute personne respectant les
-conditions prévues dans le règlement.
+Quiconque veut déposer une marque doit remettre à l’IPI:
 
-2 Le titulaire d’une marque géographique peut interdire à un tiers d’en faire usage
+- a. la demande d’enregistrement avec indication du nom ou de la raison de commerce du déposant;
+- b. la reproduction de la marque;
+- c. la liste des produits ou des services auxquels la marque est destinée.
 
-dans les affaires pour des produits identiques ou comparables, lorsque cet usage est
-contraire au règlement.
-Art. 27e
+<sup>3</sup> Pour le dépôt, les taxes prévues à cet effet par l’ordonnance sont dues.[^23]
 
-Dispositions non applicables
+<sup>4</sup> …[^24]
 
-1 En dérogation aux art. 17 et 18, la marque géographique ne peut être transférée ni
+###### Art. 29 Date du dépôt
 
-faire l’objet d’une licence.
-2 En dérogation à l’art. 31, le titulaire d’une marque géographique ne peut former
+<sup>1</sup> La marque est déposée dès que les pièces visées à l’art. 28, al. 2, ont été remises.
 
-opposition contre l’enregistrement d’une marque.
-3 Les dispositions des art. 11 et 12 relatives à l’usage de la marque et aux consé-
+<sup>2</sup> Lorsque, après le dépôt, une marque est remplacée ou modifiée de manière essentielle ou que la liste des produits ou des services est étendue, la date de dépôt est celle du jour où ces modifications sont déposées.
 
-quences du non-usage ne sont pas applicables.
+###### Art. 30 Décision et enregistrement
 
-Chapitre 3
-Section 1
+<sup>1</sup> L’IPI déclare la demande irrecevable si les conditions de dépôt prévues à l’art. 28, al. 2, ne sont pas remplies.
 
-Enregistrement des marques
-Procédure d’enregistrement
+<sup>2</sup>
 
-Art. 28
+Il rejette la demande d’enregistrement dans les cas suivants:[^25]
 
-Dépôt
+- a. le dépôt ne satisfait pas aux conditions formelles prévues par la présente loi et par l’ordonnance y relative;
+- b. les taxes prescrites n’ont pas été payées;
+- c. il existe des motifs absolus d’exclusion;
+- d. la marque de garantie ou la marque collective ne remplit pas les exigences prévues aux art. 21 à 23;
+- e.[^26] la marque géographique ne remplit pas les exigences prévues aux art. 27*a* à 27*c*.
 
-1 Chacun peut faire enregistrer une marque.
-2 Quiconque veut déposer une marque doit remettre à l’IPI:
+<sup>3</sup> Il enregistre la marque lorsqu’il n’y a aucun motif de refus.
 
-a.
+### Section 2 Procédure d’opposition
 
-22
+###### Art. 31 Opposition
 
-la demande d’enregistrement avec indication du nom ou de la raison de commerce du déposant;
+<sup>1</sup> Le titulaire d’une marque antérieure peut former opposition contre un nouvel enregistrement en se fondant sur l’art. 3, al. 1.
 
-RS 910.1
+<sup>1bis</sup> Il ne peut former opposition contre l’enregistrement d’une marque géographique.[^27]
 
-9
+<sup>2</sup> L’opposition doit être motivée par écrit auprès de l’IPI dans les trois mois qui suivent la publication de l’enregistrement. La taxe d’opposition doit également être payée dans ce délai.
 
-232.11
+###### Art. 32 Vraisemblance de l’usage
 
-Propriété industrielle
+Si le défendeur invoque le non-usage de la marque antérieure en vertu de l’art. 12, al. 1, l’opposant doit rendre vraisemblable l’usage de sa marque ou l’existence de justes motifs pour son non-usage.
 
-b.
+###### Art. 33 Décision concernant l’opposition
 
-la reproduction de la marque;
+Si l’opposition est fondée, l’enregistrement est révoqué en tout ou en partie; dans le cas contraire, l’opposition est rejetée.
 
-c.
+###### Art. 34 Dépens
 
-la liste des produits ou des services auxquels la marque est destinée.
+L’IPI décide, en statuant sur l’opposition elle-même, si et dans quelle mesure les frais de la partie qui obtient gain de cause seront supportés par celle qui succombe.
 
-3 Pour le dépôt, les taxes prévues à cet effet par l’ordonnance sont dues.23
-4 …24
+### Section 3 Radiation
 
-Art. 29
+###### Art. 35 Conditions[^28]
 
-Date du dépôt
+L’IPI radie en tout ou en partie l’enregistrement de la marque dans les cas suivants:[^29]
 
-1 La marque est déposée dès que les pièces visées à l’art. 28, al. 2, ont été remises.
-2 Lorsque, après le dépôt, une marque est remplacée ou modifiée de manière essen-
+- a. le titulaire demande la radiation;
+- b. l’enregistrement n’est pas prolongé;
+- c. l’enregistrement est déclaré nul par un jugement entré en force;
+- d.[^30] l’appellation d’origine protégée ou l’indication géographique protégée sur laquelle se fonde une marque géographique est radiée;
+- e.[^31] une demande de radiation est acceptée.
 
-tielle ou que la liste des produits ou des services est étendue, la date de dépôt est
-celle du jour où ces modifications sont déposées.
-Art. 30
+###### Art. 35a[^32] Demande de radiation
 
-Décision et enregistrement
+<sup>1</sup> Toute personne peut déposer auprès de l’IPI une demande de radiation de la marque pour défaut d’usage au sens de l’art. 12, al. 1.
 
-1 L’IPI déclare la demande irrecevable si les conditions de dépôt prévues à l’art. 28,
+<sup>2</sup>
 
-al. 2, ne sont pas remplies.
-2 Il rejette la demande d’enregistrement dans les cas suivants:25
+La demande peut être déposée au plus tôt:
 
-a.
+- a. en l’absence d’opposition, cinq ans après l’échéance du délai d’opposition;
+- b. en cas d’opposition, cinq ans après la fin de la procédure d’opposition.
 
-le dépôt ne satisfait pas aux conditions formelles prévues par la présente loi
-et par l’ordonnance y relative;
+<sup>3</sup> La demande est considérée comme déposée dès lors que la taxe a été payée.
 
-b.
+###### Art. 35b[^33] Décision
 
-les taxes prescrites n’ont pas été payées;
+<sup>1</sup>
 
-c.
+L’IPI rejette la demande dans les cas suivants:
 
-il existe des motifs absolus d’exclusion;
+- a. le requérant ne rend pas vraisemblable le défaut d’usage;
+- b. le titulaire de la marque rend vraisemblable l’usage de la marque ou un juste motif du défaut d’usage.
 
-d.
+<sup>2</sup> Si le requérant rend vraisemblable le défaut d’usage pour une partie des produits et services, l’IPI accepte la demande pour cette partie uniquement.
 
-la marque de garantie ou la marque collective ne remplit pas les exigences
-prévues aux art. 21 à 23;
+<sup>3</sup> L’IPI décide, en statuant sur la demande, si et dans quelle mesure les frais de la partie qui obtient gain de cause sont supportés par celle qui succombe.
 
-e.26 la marque géographique ne remplit pas les exigences prévues aux art. 27a
-à 27c.
-3 Il enregistre la marque lorsqu’il n’y a aucun motif de refus.
-
-Section 2
-
-Procédure d’opposition
-
-Art. 31
-
-Opposition
-
-1 Le
-
-titulaire d’une marque antérieure peut former opposition contre un nouvel
-enregistrement en se fondant sur l’art. 3, al. 1.
-
-23
-24
-25
-26
-
-10
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les
-tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de l’IPI,
-avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-
-L sur la protection des marques
-
-232.11
-
-1bis Il ne peut former opposition contre l’enregistrement d’une marque géographique.27
-2 L’opposition doit être motivée par écrit auprès de l’IPI dans les trois mois qui
-
-suivent la publication de l’enregistrement. La taxe d’opposition doit également être
-payée dans ce délai.
-Art. 32
-
-Vraisemblance de l’usage
-
-Si le défendeur invoque le non-usage de la marque antérieure en vertu de l’art. 12,
-al. 1, l’opposant doit rendre vraisemblable l’usage de sa marque ou l’existence de
-justes motifs pour son non-usage.
-Art. 33
-
-Décision concernant l’opposition
-
-Si l’opposition est fondée, l’enregistrement est révoqué en tout ou en partie; dans le
-cas contraire, l’opposition est rejetée.
-Art. 34
-
-Dépens
-
-L’IPI décide, en statuant sur l’opposition elle-même, si et dans quelle mesure les
-frais de la partie qui obtient gain de cause seront supportés par celle qui succombe.
-
-Section 3
-
-Radiation
-
-Art. 35
-
-Conditions28
-
-L’IPI radie en tout ou en partie l’enregistrement de la marque dans les cas suivants:29
-a.
-
-le titulaire demande la radiation;
-
-b.
-
-l’enregistrement n’est pas prolongé;
-
-c.
-
-l’enregistrement est déclaré nul par un jugement entré en force;
-
-d.30 l’appellation d’origine protégée ou l’indication géographique protégée sur
-laquelle se fonde une marque géographique est radiée;
-e.31 une demande de radiation est acceptée.
-
-27
-28
-29
-30
-31
-
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-
-11
-
-232.11
-
-Propriété industrielle
-
-Art. 35a32
-
-Demande de radiation
-
-1 Toute personne peut déposer auprès de l’IPI une demande de radiation de la
-
-marque pour défaut d’usage au sens de l’art. 12, al. 1.
-2 La demande peut être déposée au plus tôt:
-
-a.
-
-en l’absence d’opposition, cinq ans après l’échéance du délai d’opposition;
-
-b.
-
-en cas d’opposition, cinq ans après la fin de la procédure d’opposition.
-
-3 La demande est considérée comme déposée dès lors que la taxe a été payée.
-
-Art. 35b33
-
-Décision
-
-1 L’IPI rejette la demande dans les cas suivants:
-
-a.
-
-le requérant ne rend pas vraisemblable le défaut d’usage;
-
-b.
-
-le titulaire de la marque rend vraisemblable l’usage de la marque ou un juste
-motif du défaut d’usage.
-
-2 Si le requérant rend vraisemblable le défaut d’usage pour une partie des produits et
-
-services, l’IPI accepte la demande pour cette partie uniquement.
-3 L’IPI décide, en statuant sur la demande, si et dans quelle mesure les frais de la
-
-partie qui obtient gain de cause sont supportés par celle qui succombe.
-Art. 35c34
-
-Procédure
+###### Art. 35c[^34] Procédure
 
 Le Conseil fédéral règle les modalités de la procédure.
 
-Section 435
+### Section 4 …
 
-…
+###### Art. 36[^35]
 
-Art. 36
+### Section 5 Registre, publications et communication électronique avec les autorités[^36]
 
-32
-33
-34
-35
-
-12
-
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Abrogée par le ch. 21 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-
-L sur la protection des marques
-
-232.11
-
-Section 5
-Registre, publications et communication électronique avec les
-autorités36
-Art. 37
-
-Tenue du registre
+###### Art. 37 Tenue du registre
 
 L’IPI tient le registre des marques.
-Art. 38
 
-Publication
+###### Art. 38 Publication
 
-1l’IPI publie:
+<sup>1</sup>
 
-a.
+l’IPI publie:
 
-l’enregistrement de la marque (art. 30, al. 3);
+- a. l’enregistrement de la marque (art. 30, al. 3);
+- b. la prolongation de l’enregistrement (art. 10, al. 2);
+- c. la révocation de l’enregistrement (art. 33);
+- d. la radiation de l’enregistrement (art. 35).
 
-b.
+<sup>2</sup> Le Conseil fédéral fixe les autres inscriptions au registre qui doivent être publiées.
 
-la prolongation de l’enregistrement (art. 10, al. 2);
+<sup>3</sup> L’IPI détermine l’organe de publication.[^37]
 
-c.
+###### Art. 39 Publicité du registre et consultation des pièces
 
-la révocation de l’enregistrement (art. 33);
+<sup>1</sup> Chacun peut consulter le registre, demander des renseignements sur son contenu et en obtenir des extraits.
 
-d.
+<sup>2</sup> Chacun dispose en outre du droit de consulter le dossier des marques enregistrées.
 
-la radiation de l’enregistrement (art. 35).
+<sup>3</sup> Le Conseil fédéral détermine les cas dans lesquels le dossier peut être consulté avant l’enregistrement de la marque.
 
-2 Le Conseil fédéral fixe les autres inscriptions au registre qui doivent être publiées.
-3 L’IPI détermine l’organe de publication.37
+###### Art. 40[^38] Communication électronique avec les autorités
 
-Art. 39
+<sup>1</sup> Le Conseil fédéral peut autoriser l’IPI à réglementer les communications par voie électronique dans le cadre des dispositions générales de la procédure fédérale.
 
-Publicité du registre et consultation des pièces
+<sup>2</sup> Les dossiers peuvent être tenus et conservés sous forme électronique.
 
-1 Chacun peut consulter le registre, demander des renseignements sur son contenu et
+<sup>3</sup> Le registre des marques peut être tenu sous forme électronique.
 
-en obtenir des extraits.
-2 Chacun dispose en outre du droit de consulter le dossier des marques enregistrées.
-3 Le Conseil fédéral détermine les cas dans lesquels le dossier peut être consulté
+<sup>4</sup> L’IPI peut rendre ses données accessibles aux tiers, notamment en ligne; il peut exiger une rémunération pour ce service.
 
-avant l’enregistrement de la marque.
-Art. 4038
+<sup>5</sup> Les publications de l’IPI peuvent être présentées sous forme électronique; la version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
 
-Communication électronique avec les autorités
+### Section 6 Poursuite de la procédure
 
-1 Le Conseil fédéral peut autoriser l’IPI à réglementer les communications par voie
+###### Art. 41
 
-électronique dans le cadre des dispositions générales de la procédure fédérale.
-2 Les dossiers peuvent être tenus et conservés sous forme électronique.
-3 Le registre des marques peut être tenu sous forme électronique.
-4 L’IPI peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
-exiger une rémunération pour ce service.
-5 Les publications de l’IPI peuvent être présentées sous forme électronique; la ver-
+<sup>1</sup> Le déposant ou le titulaire qui n’a pas observé un délai devant être tenu à l’égard de l’IPI peut requérir de celui-ci la poursuite de la procédure. L’art. 24, al. 1 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^39] est réservé.[^40]
 
-sion électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
-36
-37
-38
+<sup>2</sup> La requête doit être présentée dans les deux mois à compter du moment où le requérant a eu connaissance de l’expiration du délai, mais au plus tard dans les six mois suivant l’expiration du délai non observé; dans le même délai, le requérant doit accomplir intégralement l’acte omis et s’acquitter des taxes prévues à cet effet par l’ordonnance.[^41]
 
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 5 oct. 2001 sur les designs,
-en vigueur depuis le 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+<sup>3</sup> L’acceptation de la requête a pour effet de rétablir la situation qui eût résulté de l’accomplissement de l’acte en temps utile.
 
-13
+<sup>4</sup>
 
-232.11
+La poursuite de la procédure est exclue en cas d’inobservation:
 
-Propriété industrielle
+- a. du délai pour requérir la poursuite de la procédure (al. 2);
+- b. des délais pour revendiquer une priorité au sens des art. 7 et 8;
+- c. du délai pour former opposition au sens de l’art. 31, al. 2;
+- d.[^42] du délai pour présenter la demande de prolongation au sens de l’art. 10, al. 3;
+- e.[^43] des délais de la procédure de radiation visée aux art. 35*a* à 35*c*.
 
-Section 6
+### Section 7 Représentation
 
-Poursuite de la procédure
+###### Art. 42[^44]
 
-Art. 41
-1 Le déposant ou le titulaire qui n’a pas observé un délai devant être tenu à l’égard
+<sup>1</sup> Quiconque participe à une procédure administrative prévue dans la présente loi sans avoir de domicile ou de siège en Suisse doit élire un domicile de notification en Suisse, à moins que le droit international ou l’autorité étrangère compétente n’autorise la notification directe dans l’Etat considéré.
 
-de l’IPI peut requérir de celui-ci la poursuite de la procédure. L’art. 24, al. 1 de la loi
-fédérale du 20 décembre 1968 sur la procédure administrative39 est réservé.40
-2 La requête doit être présentée dans les deux mois à compter du moment où le
+<sup>2</sup> L’IPI est autorisé à remettre à l’autorité étrangère compétente une déclaration indiquant que, dans le domaine de la propriété intellectuelle, la Suisse autorise la notification directe sur son territoire si la réciprocité lui est accordée.
 
-requérant a eu connaissance de l’expiration du délai, mais au plus tard dans les six
-mois suivant l’expiration du délai non observé; dans le même délai, le requérant doit
-accomplir intégralement l’acte omis et s’acquitter des taxes prévues à cet effet par
-l’ordonnance.41
-3 L’acceptation de la requête a pour effet de rétablir la situation qui eût résulté de
+### Section 8 Taxes
 
-l’accomplissement de l’acte en temps utile.
-4 La poursuite de la procédure est exclue en cas d’inobservation:
+###### Art. 43
 
-a.
+<sup>1</sup> Outre les taxes prévues par la présente loi, des taxes doivent être acquittées pour les prestations de l’IPI à la suite de requêtes particulières.
 
-du délai pour requérir la poursuite de la procédure (al. 2);
+<sup>2</sup> …[^45]
 
-b.
+## Chapitre 4 Enregistrement international des marques
 
-des délais pour revendiquer une priorité au sens des art. 7 et 8;
+###### Art. 44[^46] Droit applicable
 
-c.
+<sup>1</sup> Le présent chapitre s’applique aux enregistrements internationaux au sens de l’Arrangement de Madrid du 14 juillet 1967[^47] concernant l’enregistrement international des marques (Arrangement de Madrid) et du Protocole à l’Arrangement de Madrid concernant l’enregistrement international des marques du 27 juin 1989[^48] (Protocole de Madrid) effectués par l’intermédiaire de l’IPI ou ayant effet en Suisse.
 
-du délai pour former opposition au sens de l’art. 31, al. 2;
+<sup>2</sup> Les autres dispositions de la présente loi sont applicables à moins que l’Arrangement de Madrid ou le Protocole de Madrid et le présent chapitre n’en disposent autrement.
 
-d.42 du délai pour présenter la demande de prolongation au sens de l’art. 10, al. 3;
-e.43 des délais de la procédure de radiation visée aux art. 35a à 35c.
+###### Art. 45[^49] Demandes d’enregistrement au registre international
 
-Section 7
+<sup>1</sup>
 
-Représentation
+Il est possible de requérir par l’intermédiaire de l’IPI:
 
-Art. 4244
-Quiconque participe à une procédure administrative prévue dans la présente loi sans
-avoir de domicile ou de siège en Suisse doit indiquer un domicile de notification en
-Suisse.
+- a. l’enregistrement international d’une marque lorsque la Suisse est le pays d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid[^50] ou de l’art. 2, al. 1, du Protocole de Madrid[^51];
+- b. la modification d’un enregistrement international lorsque la Suisse est le pays du titulaire de la marque au sens de l’Arrangement de Madrid ou du Protocole de Madrid;
+- c. l’enregistrement international d’une demande lorsque la Suisse est le pays d’origine au sens de l’art. 2, al. 1, du Protocole de Madrid.
 
-39
-40
-41
-42
-43
-44
+<sup>2</sup> L’enregistrement international d’une marque, d’une demande d’enregistrement, ou la modification d’un enregistrement international donnent lieu au paiement des taxes prescrites par l’Arrangement de Madrid, le Protocole de Madrid et l’ordonnance.
 
-14
+###### Art. 46 Effet de l’enregistrement international en Suisse
 
-RS 172.021
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les
-tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 20 mars 2009 sur les conseils en
-brevets, en vigueur depuis le 1er juil. 2011 (RO 2011 2259; FF 2008 327).
+<sup>1</sup> L’enregistrement international prévoyant une protection en Suisse déploie les mêmes effets que le dépôt effectué auprès de l’IPI et l’inscription au registre suisse.[^52]
 
-L sur la protection des marques
+<sup>2</sup> Lorsque la protection pour la Suisse est refusée à la marque ayant fait l’objet d’un enregistrement international, celui-ci est réputé n’avoir jamais eu effet.
 
-Section 8
+###### Art. 46a[^53] Transformation d’un enregistrement international en demande d’enregistrement national
 
-232.11
+<sup>1</sup>
 
-Taxes
+L’enregistrement international peut être transformé en demande d’enregistrement national lorsque:
 
-Art. 43
-1 Outre les taxes prévues par la présente loi, des taxes doivent être acquittées pour
-les prestations de l’IPI à la suite de requêtes particulières.
-2 …45
+- a. la demande est déposée auprès de l’IPI dans un délai de trois mois à dater de la radiation de l’enregistrement international;
+- b. l’enregistrement international et la demande d’enregistrement national concernent la même marque;
+- c. les produits et services mentionnés dans la demande sont couverts de fait par l’enregistrement international ayant effet en Suisse;
+- d. la demande d’enregistrement national remplit toutes les conditions prescrites par la présente loi.
 
-Chapitre 4
+<sup>2</sup> Les oppositions formées contre l’enregistrement de marques qui ont été déposées au sens de l’al. 1 sont irrecevables.
 
-Enregistrement international des marques
+# Titre 2 Indications de provenance
 
-Art. 4446
+###### Art. 47 Principe
 
-Droit applicable
+<sup>1</sup> Par indication de provenance, on entend toute référence directe ou indirecte à la provenance géographique des produits ou des services, y compris la référence à des propriétés ou à la qualité, en rapport avec la provenance.
 
-1 Le présent chapitre s’applique aux enregistrements internationaux au sens de l’Ar-
+<sup>2</sup> Ne sont pas des indications de provenance au sens de l’al. 1 les noms ou signes géographiques qui ne sont pas considérés par les milieux intéressés comme une référence à la provenance des produits ou services.
 
-rangement de Madrid du 14 juillet 196747 concernant l’enregistrement international
-des marques (Arrangement de Madrid) et du Protocole à l’Arrangement de Madrid
-concernant l’enregistrement international des marques du 27 juin 198948 (Protocole
-de Madrid) effectués par l’intermédiaire de l’IPI ou ayant effet en Suisse.
-2 Les autres dispositions de la présente loi sont applicables à moins que l’Arrange-
+<sup>3</sup>
 
-ment de Madrid ou le Protocole de Madrid et le présent chapitre n’en disposent
-autrement.
-Art. 4549
+Est interdit l’usage:
 
-Demandes d’enregistrement au registre international
+- a. d’indications de provenance inexactes;
+- b. de désignations susceptibles d’être confondues avec une indication de provenance inexacte;
+- c.[^54] d’un nom, d’une raison de commerce, d’une adresse ou d’une marque en rapport avec des produits ou des services d’une autre provenance lorsqu’il crée un risque de tromperie.
 
-1 Il est possible de requérir par l’intermédiaire de l’IPI:
+<sup>3bis</sup> Les indications de provenance accompagnées d’expressions telles que «genre», «type», «style» ou «imitation» doivent également satisfaire aux conditions requises pour les indications de provenance utilisées sans ces expressions.[^55]
 
-a.
+<sup>3ter</sup> Les indications relatives à la recherche, au design ou à d’autres activités spécifiques en rapport avec le produit peuvent être utilisées à condition que l’intégralité de l’activité en question se déroule au lieu indiqué.[^56]
 
-l’enregistrement international d’une marque lorsque la Suisse est le pays
-d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid50 ou de
-l’art. 2, al. 1, du Protocole de Madrid51;
+<sup>4</sup> Les indications de provenance régionales ou locales s’appliquant à des services sont considérées comme exactes si ces services remplissent les critères de provenance propres à l’ensemble du pays.
 
-b.
+###### Art. 48[^57] Indication de provenance des produits
 
-la modification d’un enregistrement international lorsque la Suisse est le
-pays du titulaire de la marque au sens de l’Arrangement de Madrid ou du
-Protocole de Madrid;
+<sup>1</sup> L’indication de provenance d’un produit est exacte si les exigences prévues aux art. 48*a* à 48*c* sont remplies.
 
-c.
+<sup>2</sup> Les éventuelles exigences supplémentaires, telles que l’observation de principes de fabrication ou de transformation ou d’exigences de qualité usuels ou prescrits au lieu de provenance, doivent également être remplies.
 
-l’enregistrement international d’une demande lorsque la Suisse est le pays
-d’origine au sens de l’art. 2, al. 1, du Protocole de Madrid.
+<sup>3</sup> Toutes les exigences doivent être définies au cas par cas, en fonction de la compréhension des milieux intéressés et, le cas échéant, de l’influence qu’elles exercent sur la renommée des produits.
 
-2 L’enregistrement international d’une marque, d’une demande d’enregistrement, ou
+<sup>4</sup> En ce qui concerne les produits naturels et les denrées alimentaires, sont considérés comme lieu de provenance ou de transformation pour les indications de provenance suisses le territoire suisse et les enclaves douanières étrangères. Le Conseil fédéral peut définir les zones frontalières qui sont, à titre exceptionnel, aussi considérées comme lieu de provenance ou de transformation pour les indications de provenance suisses.
 
-la modification d’un enregistrement international donnent lieu au paiement des taxes
-prescrites par l’Arrangement de Madrid, le Protocole de Madrid et l’ordonnance.
-45
-46
-47
-48
-49
-50
-51
+<sup>5</sup> Une indication de provenance étrangère est exacte si les exigences de la législation du pays correspondant sont remplies. L’éventuelle tromperie des consommateurs en Suisse est réservée.
 
-Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de l’IPI,
-avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 1028; FF 1996 II 1393).
-RS 0.232.112.3
-RS 0.232.112.4
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 1028; FF 1996 II 1393).
-RS 0.232.112.3
-RS 0.232.112.4
-
-15
-
-232.11
-
-Propriété industrielle
-
-Art. 46
-
-Effet de l’enregistrement international en Suisse
-
-1 L’enregistrement
-
-international prévoyant une protection en Suisse déploie les
-mêmes effets que le dépôt effectué auprès de l’IPI et l’inscription au registre
-suisse.52
-
-2 Lorsque la protection pour la Suisse est refusée à la marque ayant fait l’objet d’un
-
-enregistrement international, celui-ci est réputé n’avoir jamais eu effet.
-Art. 46a53
-
-Transformation d’un enregistrement international en demande
-d’enregistrement national
-
-1 L’enregistrement international peut être transformé en demande d’enregistrement
-
-national lorsque:
-a.
-
-la demande est déposée auprès de l’IPI dans un délai de trois mois à dater de
-la radiation de l’enregistrement international;
-
-b.
-
-l’enregistrement international et la demande d’enregistrement national concernent la même marque;
-
-c.
-
-les produits et services mentionnés dans la demande sont couverts de fait par
-l’enregistrement international ayant effet en Suisse;
-
-d.
-
-la demande d’enregistrement national remplit toutes les conditions prescrites
-par la présente loi.
-
-2 Les oppositions formées contre l’enregistrement de marques qui ont été déposées
-
-au sens de l’al. 1 sont irrecevables.
-
-Titre 2
-
-Indications de provenance
-
-Art. 47
-
-Principe
-
-1 Par indication de provenance, on entend toute référence directe ou indirecte à la
-
-provenance géographique des produits ou des services, y compris la référence à des
-propriétés ou à la qualité, en rapport avec la provenance.
-2 Ne sont pas des indications de provenance au sens de l’al. 1 les noms ou signes
-
-géographiques qui ne sont pas considérés par les milieux intéressés comme une
-référence à la provenance des produits ou services.
-3 Est interdit l’usage:
-
-52
-53
-
-16
-
-a.
-
-d’indications de provenance inexactes;
-
-b.
-
-de désignations susceptibles d’être confondues avec une indication de provenance inexacte;
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 1028; FF 1996 II 1393).
-Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997
-(RO 1997 1028; FF 1996 II 1393).
-
-L sur la protection des marques
-
-232.11
-
-c.54 d’un nom, d’une raison de commerce, d’une adresse ou d’une marque en
-rapport avec des produits ou des services d’une autre provenance lorsqu’il
-crée un risque de tromperie.
-3bis Les indications de provenance accompagnées d’expressions telles que «genre»,
-«type», «style» ou «imitation» doivent également satisfaire aux conditions requises
-pour les indications de provenance utilisées sans ces expressions.55
-3ter Les indications relatives à la recherche, au design ou à d’autres activités spéci-
-
-fiques en rapport avec le produit peuvent être utilisées à condition que l’intégralité
-de l’activité en question se déroule au lieu indiqué.56
-4 Les indications de provenance régionales ou locales s’appliquant à des services
-
-sont considérées comme exactes si ces services remplissent les critères de provenance propres à l’ensemble du pays.
-Art. 4857
-
-Indication de provenance des produits
-
-1 L’indication de provenance d’un produit est exacte si les exigences prévues aux
-
-art. 48a à 48c sont remplies.
-2 Les éventuelles exigences supplémentaires, telles que l’observation de principes de
-
-fabrication ou de transformation ou d’exigences de qualité usuels ou prescrits au lieu
-de provenance, doivent également être remplies.
-3 Toutes les exigences doivent être définies au cas par cas, en fonction de la compré-
-
-hension des milieux intéressés et, le cas échéant, de l’influence qu’elles exercent sur
-la renommée des produits.
-4 En ce qui concerne les produits naturels et les denrées alimentaires, sont considérés
-
-comme lieu de provenance ou de transformation pour les indications de provenance
-suisses le territoire suisse et les enclaves douanières étrangères. Le Conseil fédéral
-peut définir les zones frontalières qui sont, à titre exceptionnel, aussi considérées
-comme lieu de provenance ou de transformation pour les indications de provenance
-suisses.
-5 Une indication de provenance étrangère est exacte si les exigences de la législation
-du pays correspondant sont remplies. L’éventuelle tromperie des consommateurs en
-Suisse est réservée.
-
-Art. 48a58
-
-Produits naturels
+###### Art. 48a[^58] Produits naturels
 
 La provenance d’un produit naturel correspond:
-54
-55
-56
-57
-58
 
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
+- a. au lieu de l’extraction, pour les produits minéraux;
+- b. au lieu de la récolte, pour les produits végétaux;
+- c. au lieu où les animaux ont passé la majeure partie de leur existence, pour la viande qui en est issue;
+- d. au lieu de la détention des animaux, pour les autres produits qui en sont issus;
+- e. au lieu de la chasse ou de la pêche, pour les produits qui en sont tirés;
+- f. au lieu de l’élevage, pour les poissons d’élevage.
 
-17
+###### Art. 48b[^59] Denrées alimentaires
 
-232.11
+<sup>1</sup> La présente disposition s’applique aux denrées alimentaires au sens de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAI)[^60] à l’exception des produits naturels visés à l’art. 48*a* de la présente loi. Le Conseil fédéral règle les modalités de la distinction.
 
-Propriété industrielle
+<sup>2</sup> La provenance d’une denrée alimentaire correspond au lieu d’où proviennent au moins 80 % du poids des matières premières qui la composent. Pour le lait et les produits laitiers, cette proportion s’élève à 100 % du poids du lait qui les composent.
 
-a.
+<sup>3</sup>
 
-au lieu de l’extraction, pour les produits minéraux;
+Ne sont pas pris en compte dans le calcul visé à l’al. 2:
 
-b.
+- a. les produits naturels qui ne peuvent être produits au lieu de provenance en raison des conditions naturelles;
+- b. les produits naturels qui ne sont temporairement pas disponibles en quantité suffisante au lieu de provenance.
 
-au lieu de la récolte, pour les produits végétaux;
+<sup>4</sup> Sont obligatoirement prises en compte dans le calcul prévu à l’al. 2 toutes les matières premières pour lesquelles le taux d’auto-approvisionnement en Suisse est d’au moins 50 %. Les matières premières pour lesquelles ce taux se situe entre 20 et 49,9 % ne sont prises en compte que pour moitié. Les matières premières pour lesquelles le taux d’auto-approvisionnement est inférieur à 20 % peuvent être exclues du calcul. Le Conseil fédéral fixe les modalités.
 
-c.
+<sup>5</sup> L’indication de provenance doit en outre correspondre au lieu de la transformation qui a conféré à la denrée alimentaire ses caractéristiques essentielles.
 
-au lieu où les animaux ont passé la majeure partie de leur existence, pour la
-viande qui en est issue;
+###### Art. 48c[^61] Autres produits, notamment industriels
 
-d.
+<sup>1</sup> La provenance des autres produits, notamment industriels, correspond au lieu où sont générés au moins 60 % de leur coût de revient.
 
-au lieu de la détention des animaux, pour les autres produits qui en sont
-issus;
+<sup>2</sup>
 
-e.
+Sont pris en compte dans le calcul visé à l’al. 1:
 
-au lieu de la chasse ou de la pêche, pour les produits qui en sont tirés;
+- a. les coûts de fabrication et d’assemblage;
+- b. les coûts de recherche et de développement;
+- c. les coûts liés à l’assurance de la qualité et à la certification prescrites par la loi ou réglementées de façon homogène à l’échelle d’une branche.
 
-f.
+<sup>3</sup>
 
-au lieu de l’élevage, pour les poissons d’élevage.
+Ne sont pas pris en compte dans le calcul visé à l’al. 1:
 
-Art. 48b59
+- a. les coûts des produits naturels qui ne peuvent être produits au lieu de provenance en raison des conditions naturelles;
+- b. les coûts des matières premières qui, pour des raisons objectives, ne sont pas disponibles en quantité suffisante au lieu de provenance conformément à une ordonnance édictée en vertu de l’art. 50, al. 2;
+- c. les coûts d’emballage;
+- d les frais de transport;
+- e. les frais de commercialisation, tels que les frais de promotion et les coûts du service après-vente.
 
-Denrées alimentaires
+<sup>4</sup> L’indication de provenance doit en outre correspondre au lieu où s’est déroulée l’activité qui a conféré au produit ses caractéristiques essentielles. Dans tous les cas, une étape significative de la fabrication du produit doit y avoir été effectuée.
 
-1 La présente disposition s’applique aux denrées alimentaires au sens de la loi du
+###### Art. 48d[^62] Exceptions
 
-9 octobre 1992 sur les denrées alimentaires (LDAI)60 à l’exception des produits
-naturels visés à l’art. 48a de la présente loi. Le Conseil fédéral règle les modalités de
-la distinction.
-2 La provenance d’une denrée alimentaire correspond au lieu d’où proviennent au
+Les exigences prévues aux art. 48*a* à 48*c* ne sont pas applicables dans les cas suivants:
 
-moins 80 % du poids des matières premières qui la composent. Pour le lait et les
-produits laitiers, cette proportion s’élève à 100 % du poids du lait qui les composent.
-3 Ne sont pas pris en compte dans le calcul visé à l’al. 2:
+- a. une indication géographique a été enregistrée conformément à l’art. 16 LAgr[^63] avant l’entrée en vigueur de la présente disposition;
+- b. un producteur démontre que l’indication de provenance utilisée correspond à la compréhension des milieux intéressés.
 
-a.
+###### Art. 49[^64] Indication de provenance des services
 
-les produits naturels qui ne peuvent être produits au lieu de provenance en
-raison des conditions naturelles;
+<sup>1</sup>
 
-b.
+L’indication de provenance d’un service est exacte si les exigences suivantes sont remplies:
 
-les produits naturels qui ne sont temporairement pas disponibles en quantité
-suffisante au lieu de provenance.
+- a. elle correspond au siège de la personne qui fournit le service;
+- b. un réel site administratif de cette personne est sis dans le même pays.
 
-4 Sont obligatoirement prises en compte dans le calcul prévu à l’al. 2 toutes les
+<sup>2</sup> Si une société mère remplit l’exigence visée à l’al. 1, let. a, et que soit elle-même soit une de ses filiales réellement contrôlée par elle et domiciliée dans le même pays remplit l’exigence visée à l’al. 1, let. b, l’indication de provenance est également exacte pour les services de même nature fournis par les filiales et succursales étrangères de la société mère.
 
-matières premières pour lesquelles le taux d’auto-approvisionnement en Suisse est
-d’au moins 50 %. Les matières premières pour lesquelles ce taux se situe entre 20 et
-49,9 % ne sont prises en compte que pour moitié. Les matières premières pour
-lesquelles le taux d’auto-approvisionnement est inférieur à 20 % peuvent être
-exclues du calcul. Le Conseil fédéral fixe les modalités.
-5 L’indication de provenance doit en outre correspondre au lieu de la transformation
+<sup>3</sup> Les éventuelles exigences supplémentaires, telles que l’observation de principes usuels ou prescrits pour les prestations de services considérées ou le lien traditionnel du prestataire de services avec le pays de provenance, doivent également être remplies.
 
-qui a conféré à la denrée alimentaire ses caractéristiques essentielles.
-Art. 48c61
+<sup>4</sup> Une indication de provenance étrangère est exacte si les exigences de la législation du pays correspondant sont remplies. L’éventuelle tromperie des consommateurs en Suisse est réservée.
 
-Autres produits, notamment industriels
+###### Art. 49a[^65] Indication de provenance dans le domaine de la publicité
 
-1 La provenance des autres produits, notamment industriels, correspond au lieu où
+Dans le domaine de la publicité, l’indication de provenance est exacte si tous les produits et services concernés par la publicité satisfont aux exigences de provenance définies aux art. 48 à 49.
 
-sont générés au moins 60 % de leur coût de revient.
-2 Sont pris en compte dans le calcul visé à l’al. 1:
+###### Art. 50[^66] Dispositions particulières
 
-59
-60
-61
+<sup>1</sup> Dans l’intérêt des consommateurs, de l’économie en général ou de secteurs particuliers, le Conseil fédéral peut préciser les exigences prévues aux art. 48, al. 2, et 48*a* à 49.
 
-18
+<sup>2</sup> Il peut, notamment lorsqu’une branche économique en fait la demande sur la base d’un avant-projet, préciser les conditions auxquelles une indication de provenance suisse peut être utilisée pour des produits ou des services déterminés.
 
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-RS 817.0
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
+<sup>3</sup> Il entend au préalable les cantons, les associations professionnelles ou économiques et les organisations de consommateurs intéressés.
 
-L sur la protection des marques
+###### Art. 50a[^67] Registre des indications géographiques
 
-232.11
+<sup>1</sup> Le Conseil fédéral établit un registre des indications géographiques pour les produits, à l’exception des produits agricoles, des produits agricoles transformés, des vins, des produits sylvicoles et des produits sylvicoles transformés.
 
-a.
+<sup>2</sup>
 
-les coûts de fabrication et d’assemblage;
+Il règle notamment:
 
-b.
+- a. les qualités exigées du requérant;
+- b. les conditions de l’enregistrement, en particulier les exigences du cahier des charges;
+- c. les procédures d’enregistrement et d’opposition;
+- d. le contrôle.
 
-les coûts de recherche et de développement;
+<sup>3</sup> Des taxes sont perçues pour les décisions et les prestations liées au registre.
 
-c.
+<sup>4</sup> L’indication géographique enregistrée ne peut devenir un nom générique. Un nom générique ne peut être enregistré comme indication géographique.
 
-les coûts liés à l’assurance de la qualité et à la certification prescrites par la
-loi ou réglementées de façon homogène à l’échelle d’une branche.
+<sup>5</sup>
 
-3 Ne sont pas pris en compte dans le calcul visé à l’al. 1:
+Quiconque utilise une indication géographique enregistrée pour un produit identique ou comparable doit remplir les exigences du cahier des charges. Cette obligation ne s’applique pas à l’utilisation des marques qui sont identiques ou similaires à une indication géographique inscrite au registre et qui ont été déposées ou enregistrées de bonne foi ou acquises par une utilisation de bonne foi:
 
-a.
+- a. avant le 1<sup>er</sup> janvier 1996;
+- b. avant que la dénomination de l’indication géographique enregistrée ait été protégée dans le pays d’origine, lorsque la marque n’encourt pas les motifs de nullité ou de déchéance prévus par la présente loi.
 
-les coûts des produits naturels qui ne peuvent être produits au lieu de provenance en raison des conditions naturelles;
+<sup>6</sup> Lorsqu’une demande d’enregistrement d’une indication géographique a été déposée et qu’une marque contenant une indication géographique identique ou similaire est déposée pour un produit identique ou comparable, la procédure d’examen de la marque est suspendue jusqu’à l’entrée en force de la décision relative à la demande d’enregistrement de l’indication géographique.
 
-b.
+<sup>7</sup> Une fois l’indication géographique enregistrée, la marque ne peut être enregistrée que pour des produits identiques ou comparables. Les produits doivent être limités à la provenance géographique telle qu’elle est définie dans le cahier des charges.
 
-les coûts des matières premières qui, pour des raisons objectives, ne sont pas
-disponibles en quantité suffisante au lieu de provenance conformément à une
-ordonnance édictée en vertu de l’art. 50, al. 2;
+<sup>8</sup>
 
-c.
+Les indications géographiques enregistrées sont protégées en particulier contre:
 
-les coûts d’emballage;
+- a. toute utilisation commerciale pour d’autres produits exploitant le renom de la désignation protégée;
+- b. toute usurpation, contrefaçon ou imitation.
 
-d
+###### Art. 51 Signe d’identification du producteur
 
-les frais de transport;
+Lorsque les intérêts d’un secteur économique l’exigent, le Conseil fédéral peut instituer l’obligation d’apposer un signe d’identification du producteur sur les produits de ce secteur.
 
-e.
+# Titre 3 Voies de droit
 
-les frais de commercialisation, tels que les frais de promotion et les coûts du
-service après-vente.
+## Chapitre 1 Droit civil
 
-4 L’indication de provenance doit en outre correspondre au lieu où s’est déroulée
-
-l’activité qui a conféré au produit ses caractéristiques essentielles. Dans tous les cas,
-une étape significative de la fabrication du produit doit y avoir été effectuée.
-Art. 48d62
-
-Exceptions
-
-Les exigences prévues aux art. 48a à 48c ne sont pas applicables dans les cas suivants:
-a.
-
-une indication géographique a été enregistrée conformément à l’art. 16
-LAgr63 avant l’entrée en vigueur de la présente disposition;
-
-b.
-
-un producteur démontre que l’indication de provenance utilisée correspond à
-la compréhension des milieux intéressés.
-
-Art. 4964
-
-Indication de provenance des services
-
-1 L’indication de provenance d’un service est exacte si les exigences suivantes sont
-
-remplies:
-a.
-
-elle correspond au siège de la personne qui fournit le service;
-
-b.
-
-un réel site administratif de cette personne est sis dans le même pays.
-
-2 Si une société mère remplit l’exigence visée à l’al. 1, let. a, et que soit elle-même
-
-soit une de ses filiales réellement contrôlée par elle et domiciliée dans le même pays
-remplit l’exigence visée à l’al. 1, let. b, l’indication de provenance est également
-
-62
-63
-64
-
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-RS 910.1
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-
-19
-
-232.11
-
-Propriété industrielle
-
-exacte pour les services de même nature fournis par les filiales et succursales étrangères de la société mère.
-3 Les éventuelles exigences supplémentaires, telles que l’observation de principes
-
-usuels ou prescrits pour les prestations de services considérées ou le lien traditionnel
-du prestataire de services avec le pays de provenance, doivent également être remplies.
-4 Une indication de provenance étrangère est exacte si les exigences de la législation
-du pays correspondant sont remplies. L’éventuelle tromperie des consommateurs en
-Suisse est réservée.
-
-Art. 49a65
-
-Indication de provenance dans le domaine de la publicité
-
-Dans le domaine de la publicité, l’indication de provenance est exacte si tous les
-produits et services concernés par la publicité satisfont aux exigences de provenance
-définies aux art. 48 à 49.
-Art. 5066
-
-Dispositions particulières
-
-1 Dans l’intérêt des consommateurs, de l’économie en général ou de secteurs parti-
-
-culiers, le Conseil fédéral peut préciser les exigences prévues aux art. 48, al. 2, et
-48a à 49.
-2 Il peut, notamment lorsqu’une branche économique en fait la demande sur la base
-
-d’un avant-projet, préciser les conditions auxquelles une indication de provenance
-suisse peut être utilisée pour des produits ou des services déterminés.
-3 Il entend au préalable les cantons, les associations professionnelles ou écono-
-
-miques et les organisations de consommateurs intéressés.
-Art. 50a67
-
-Registre des indications géographiques
-
-1 Le Conseil fédéral établit un registre des indications géographiques pour les pro-
-
-duits, à l’exception des produits agricoles, des produits agricoles transformés, des
-vins, des produits sylvicoles et des produits sylvicoles transformés.
-2 Il règle notamment:
-
-65
-66
-67
-
-20
-
-a.
-
-les qualités exigées du requérant;
-
-b.
-
-les conditions de l’enregistrement, en particulier les exigences du cahier des
-charges;
-
-c.
-
-les procédures d’enregistrement et d’opposition;
-
-d.
-
-le contrôle.
-
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
-
-L sur la protection des marques
-
-232.11
-
-3 Des taxes sont perçues pour les décisions et les prestations liées au registre.
-4 L’indication géographique enregistrée ne peut devenir un nom générique. Un nom
-générique ne peut être enregistré comme indication géographique.
-5 Quiconque utilise une indication géographique enregistrée pour un produit iden-
-
-tique ou comparable doit remplir les exigences du cahier des charges. Cette obligation ne s’applique pas à l’utilisation des marques qui sont identiques ou similaires à
-une indication géographique inscrite au registre et qui ont été déposées ou enregistrées de bonne foi ou acquises par une utilisation de bonne foi:
-a.
-
-avant le 1er janvier 1996;
-
-b.
-
-avant que la dénomination de l’indication géographique enregistrée ait été
-protégée dans le pays d’origine, lorsque la marque n’encourt pas les motifs
-de nullité ou de déchéance prévus par la présente loi.
-
-6 Lorsqu’une demande d’enregistrement d’une indication géographique a été dépo-
-
-sée et qu’une marque contenant une indication géographique identique ou similaire
-est déposée pour un produit identique ou comparable, la procédure d’examen de la
-marque est suspendue jusqu’à l’entrée en force de la décision relative à la demande
-d’enregistrement de l’indication géographique.
-7 Une fois l’indication géographique enregistrée, la marque ne peut être enregistrée
-
-que pour des produits identiques ou comparables. Les produits doivent être limités à
-la provenance géographique telle qu’elle est définie dans le cahier des charges.
-8 Les indications géographiques enregistrées sont protégées en particulier contre:
-
-a.
-
-toute utilisation commerciale pour d’autres produits exploitant le renom de
-la désignation protégée;
-
-b.
-
-toute usurpation, contrefaçon ou imitation.
-
-Art. 51
-
-Signe d’identification du producteur
-
-Lorsque les intérêts d’un secteur économique l’exigent, le Conseil fédéral peut instituer l’obligation d’apposer un signe d’identification du producteur sur les produits
-de ce secteur.
-
-Titre 3
-Chapitre 1
-
-Voies de droit
-Droit civil
-
-Art. 51a68
-
-Renversement du fardeau de la preuve
+###### Art. 51a[^68] Renversement du fardeau de la preuve
 
 L’utilisateur d’une indication de provenance doit prouver que celle-ci est exacte.
 
-68
+###### Art. 52 Action en constatation
 
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017
-(RO 2015 3631; FF 2009 7711).
+A qualité pour intenter une action en constatation d’un droit ou d’un rapport juridique prévu par la présente loi toute personne qui établit qu’elle a un intérêt juridique à une telle constatation.
 
-21
+###### Art. 53 Action en cession du droit à la marque
 
-232.11
+<sup>1</sup> Au lieu de faire constater la nullité de l’enregistrement, le demandeur peut intenter une action en cession du droit à la marque que le défendeur a usurpée.
 
-Propriété industrielle
+<sup>2</sup> L’action se périme par deux ans à compter de la publication de l’enregistrement ou, dans les cas visés à l’art. 4, à compter du moment où le titulaire a révoqué son consentement.
 
-Art. 52
+<sup>3</sup> Si le juge ordonne la cession, les licences ou autres droits accordés dans l’intervalle à des tiers tombent; ceux-ci ont toutefois droit à l’octroi d’une licence non exclusive lorsqu’ils ont déjà, de bonne foi, utilisé la marque professionnellement en Suisse ou s’ils ont fait des préparatifs particuliers à cette fin.[^69]
 
-Action en constatation
+<sup>4</sup> Les demandes en dommages-intérêts sont réservées.[^70]
 
-A qualité pour intenter une action en constatation d’un droit ou d’un rapport juridique prévu par la présente loi toute personne qui établit qu’elle a un intérêt juridique
-à une telle constatation.
-Art. 53
+###### Art. 54[^71] Communication des décisions
 
-Action en cession du droit à la marque
+L’autorité qui statue communique ses décisions gratuitement et en version intégrale à l’IPI dès qu’elles ont été rendues, y compris les décisions provisionnelles et les décisions de rayer l’affaire du rôle.
 
-1 Au lieu de faire constater la nullité de l’enregistrement, le demandeur peut intenter
+###### Art. 55 Action en exécution d’une prestation
 
-une action en cession du droit à la marque que le défendeur a usurpée.
-2 L’action se périme par deux ans à compter de la publication de l’enregistrement
+<sup>1</sup>
 
-ou, dans les cas visés à l’art. 4, à compter du moment où le titulaire a révoqué son
-consentement.
-3 Si
+La personne qui subit ou risque de subir une violation de son droit à la marque ou à une indication de provenance peut demander au juge:
 
-le juge ordonne la cession, les licences ou autres droits accordés dans
-l’intervalle à des tiers tombent; ceux-ci ont toutefois droit à l’octroi d’une licence
-non exclusive lorsqu’ils ont déjà, de bonne foi, utilisé la marque professionnellement
-en Suisse ou s’ils ont fait des préparatifs particuliers à cette fin.69
+- a. de l’interdire, si elle est imminente;
+- b. de la faire cesser, si elle dure encore;
+- c.[^72] d’exiger du défendeur qu’il indique la provenance et la quantité des objets sur lesquels la marque ou l’indication de provenance ont été illicitement apposées et qui se trouvent en sa possession et qu’il désigne les destinataires et la quantité des objets qui ont été remis à des acheteurs commerciaux.
 
-4 Les demandes en dommages-intérêts sont réservées.70
+<sup>2</sup> Sont réservées les actions intentées en vertu du code des obligations[^73] qui tendent au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise du gain en vertu des dispositions sur la gestion d’affaires.
 
-Art. 5471
+<sup>2bis</sup> L’action en exécution d’une prestation ne peut être intentée qu’une fois la marque enregistrée au registre. Le demandeur peut faire valoir un dommage rétroactivement à partir du moment où le défendeur a eu connaissance du contenu de la demande d’enregistrement.[^74]
 
-Communication des décisions
+<sup>3</sup> L’emploi d’une marque de garantie ou d’une marque collective en violation du règlement constitue aussi une atteinte au droit à la marque.
 
-L’autorité qui statue communique ses décisions gratuitement et en version intégrale
-à l’IPI dès qu’elles ont été rendues, y compris les décisions provisionnelles et les
-décisions de rayer l’affaire du rôle.
-Art. 55
+<sup>4</sup> La personne qui dispose d’une licence exclusive peut intenter une action indépendamment de l’inscription de la licence au registre, pour autant que le contrat de licence ne l’exclue pas explicitement. Tout preneur de licence peut intervenir dans une procédure en contrefaçon pour faire valoir le dommage qu’il a subi.[^75]
 
-Action en exécution d’une prestation
+###### Art. 56[^76] Qualité pour agir des associations, des organisations de consommateurs et des autorités
 
-1 La personne qui subit ou risque de subir une violation de son droit à la marque ou à
+<sup>1</sup>
 
-une indication de provenance peut demander au juge:
-a.
+Les actions en constatation (art. 52) et en exécution d’une prestation (art. 55, al. 1) peuvent en outre être intentées en matière d’indications de provenance par:
 
-de l’interdire, si elle est imminente;
+- a. les associations professionnelles ou économiques que leurs statuts autorisent à défendre les intérêts économiques de leurs membres;
+- b. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
+- c. l’IPI, contre l’usage d’indications telles que «Suisse», «suisse» ou de tout autre symbole ou indication faisant référence au territoire géographique de la Confédération suisse au sens de l’art. 48, al. 4;
+- d. le canton concerné, contre l’usage de son nom ou de tout autre symbole ou indication faisant référence à son territoire géographique.
 
-b.
+<sup>2</sup> Les associations et les organisations visées à l’al. 1, let. a et b, ont également qualité pour intenter l’action prévue à l’art. 52 lorsqu’elle porte sur une marque de garantie (art. 21, al. 1) ou sur une marque collective (art. 22).
 
-de la faire cesser, si elle dure encore;
+<sup>3</sup> Les cantons désignent l’autorité habilitée à intenter l’action visée à l’al. 1, let. d.
 
-c.72 d’exiger du défendeur qu’il indique la provenance et la quantité des objets
-sur lesquels la marque ou l’indication de provenance ont été illicitement
-apposées et qui se trouvent en sa possession et qu’il désigne les destinataires
-et la quantité des objets qui ont été remis à des acheteurs commerciaux.
+###### Art. 57 Confiscation en procédure civile
 
-69
-70
-71
-72
+<sup>1</sup> Le juge peut ordonner la confiscation des objets sur lesquels une marque ou une indication de provenance ont été illicitement apposées, ou des instruments, de l’outillage et des autres moyens destinés principalement à leur fabrication.[^77]
 
-22
+<sup>2</sup> Il décide si la marque ou l’indication de provenance doivent être rendues méconnaissables ou si les objets doivent être mis hors d’usage, détruits ou utilisés d’une façon particulière.
 
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
+###### Art. 58[^78]
 
-L sur la protection des marques
+###### Art. 59[^79] Mesures provisionnelles
 
-232.11
+Toute personne qui demande des mesures provisionnelles peut en particulier requérir du juge qu’il les ordonne dans l’un des buts suivants:
 
-2 Sont réservées les actions intentées en vertu du code des obligations73 qui tendent
-au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
-du gain en vertu des dispositions sur la gestion d’affaires.
-2bis L’action en exécution d’une prestation ne peut être intentée qu’une fois la
-marque enregistrée au registre. Le demandeur peut faire valoir un dommage rétroactivement à partir du moment où le défendeur a eu connaissance du contenu de la
-demande d’enregistrement.74
-3 L’emploi d’une marque de garantie ou d’une marque collective en violation du
-règlement constitue aussi une atteinte au droit à la marque.
-4 La personne qui dispose d’une licence exclusive peut intenter une action indépen-
+- a. assurer la conservation des preuves;
+- b. déterminer la provenance des objets portant illicitement la marque ou l’indication de provenance;
+- c. préserver l’état de fait;
+- d. assurer à titre provisoire la prévention ou la cessation du trouble.
 
-damment de l’inscription de la licence au registre, pour autant que le contrat de
-licence ne l’exclue pas explicitement. Tout preneur de licence peut intervenir dans
-une procédure en contrefaçon pour faire valoir le dommage qu’il a subi.75
-Art. 5676
+###### Art. 60 Publication du jugement
 
-Qualité pour agir des associations, des organisations de
-consommateurs et des autorités
+Sur requête de la partie qui obtient gain de cause, le juge peut ordonner la publication du jugement aux frais de l’autre partie. Il détermine le mode et l’étendue de la publication.
 
-1 Les actions en constatation (art. 52) et en exécution d’une prestation (art. 55, al. 1)
+## Chapitre 2 Dispositions pénales
 
-peuvent en outre être intentées en matière d’indications de provenance par:
-a.
+###### Art. 61[^80] Violation du droit à la marque
 
-les associations professionnelles ou économiques que leurs statuts autorisent
-à défendre les intérêts économiques de leurs membres;
+<sup>1</sup>
 
-b.
+Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui, intentionnellement, viole le droit à la marque d’autrui:
 
-les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
+- a. en usurpant, contrefaisant ou imitant ladite marque;
+- b.[^81] en utilisant la marque usurpée, contrefaite ou imitée pour offrir ou mettre en circulation des produits, fournir des services, importer, exporter ou faire transiter des produits, les entreposer en vue de leur mise en circulation ou faire de la publicité en leur faveur ou offrir des services ou faire de la publicité en leur faveur.
 
-c.
+<sup>2</sup> Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la provenance et la quantité des objets se trouvant en sa possession et sur lesquels la marque a été apposée illicitement et de désigner les destinataires et la quantité des objets qui ont été remis à des acheteurs commerciaux.
 
-l’IPI, contre l’usage d’indications telles que «Suisse», «suisse» ou de tout
-autre symbole ou indication faisant référence au territoire géographique de la
-Confédération suisse au sens de l’art. 48, al. 4;
+<sup>3</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-d.
+###### Art. 62[^82] Usage frauduleux
 
-le canton concerné, contre l’usage de son nom ou de tout autre symbole ou
-indication faisant référence à son territoire géographique.
+<sup>1</sup>
 
-2 Les associations et les organisations visées à l’al. 1, let. a et b, ont également
+Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui:
 
-qualité pour intenter l’action prévue à l’art. 52 lorsqu’elle porte sur une marque de
-garantie (art. 21, al. 1) ou sur une marque collective (art. 22).
-3 Les cantons désignent l’autorité habilitée à intenter l’action visée à l’al. 1, let. d.
+- a. désigne illicitement des produits ou des services par la marque d’un tiers en vue de tromper autrui, faisant croire ainsi qu’il s’agissait de produits ou de services originaux;
+- b. offre ou met en circulation comme originaux des produits désignés illicitement par la marque d’un tiers ou offre ou fournit comme originaux des services désignés par la marque d’un tiers.
 
-73
-74
-75
-76
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-RS 220
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+<sup>3</sup> …[^83]
 
-23
+###### Art. 63 Usage d’une marque de garantie ou d’une marque collective contraire au règlement
 
-232.11
+<sup>1</sup> Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui, intentionnellement, utilise une marque de garantie ou une marque collective de manière à contrevenir aux dispositions du règlement.[^84]
 
-Propriété industrielle
+<sup>2</sup> Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la provenance des objets sur lesquels une marque de garantie ou une marque collective est apposée de manière à contrevenir au règlement et qui se trouvent en sa possession.[^85]
 
-Art. 57
+<sup>3</sup> Lorsqu’il ne s’agit que de dispositions peu importantes du règlement, le juge peut renoncer à toute peine.
 
-Confiscation en procédure civile
+<sup>4</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^86]
 
-1 Le juge peut ordonner la confiscation des objets sur lesquels une marque ou une
+###### Art. 64[^87] Usage d’indications de provenance inexactes
 
-indication de provenance ont été illicitement apposées, ou des instruments, de
-l’outillage et des autres moyens destinés principalement à leur fabrication.77
-2 Il décide si la marque ou l’indication de provenance doivent être rendues mécon-
+<sup>1</sup>
 
-naissables ou si les objets doivent être mis hors d’usage, détruits ou utilisés d’une
-façon particulière.
-Art. 5878
-Art. 5979
+Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui, intentionnellement:
 
-Mesures provisionnelles
+- a. utilise une indication de provenance inexacte;
+- b. utilise une désignation susceptible d’être confondue avec une indication de provenance inexacte;
+- c. crée un risque de tromperie en utilisant un nom, une raison de commerce, une adresse ou une marque en rapport avec des produits ou des services d’une autre provenance.
 
-Toute personne qui demande des mesures provisionnelles peut en particulier requérir
-du juge qu’il les ordonne dans l’un des buts suivants:
-a.
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-assurer la conservation des preuves;
+<sup>3</sup> L’IPI peut dénoncer une infraction auprès des autorités de poursuite pénale compétentes et faire valoir les droits d’une partie plaignante dans la procédure.
 
-b.
-
-déterminer la provenance des objets portant illicitement la marque ou
-l’indication de provenance;
-
-c.
-
-préserver l’état de fait;
-
-d.
-
-assurer à titre provisoire la prévention ou la cessation du trouble.
-
-Art. 60
-
-Publication du jugement
-
-Sur requête de la partie qui obtient gain de cause, le juge peut ordonner la publication du jugement aux frais de l’autre partie. Il détermine le mode et l’étendue de la
-publication.
-
-Chapitre 2
-
-Dispositions pénales
-
-Art. 6180
-
-Violation du droit à la marque
-
-1 Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou
-
-d’une peine pécuniaire celui qui, intentionnellement, viole le droit à la marque
-d’autrui:
-a.
-
-77
-78
-79
-80
-
-24
-
-en usurpant, contrefaisant ou imitant ladite marque;
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Abrogé par le ch. II 10 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
-1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. II 10 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
-depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-
-L sur la protection des marques
-
-232.11
-
-b.81 en utilisant la marque usurpée, contrefaite ou imitée pour offrir ou mettre en
-circulation des produits, fournir des services, importer, exporter ou faire
-transiter des produits, les entreposer en vue de leur mise en circulation ou
-faire de la publicité en leur faveur ou offrir des services ou faire de la publicité en leur faveur.
-2 Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la prove-
-
-nance et la quantité des objets se trouvant en sa possession et sur lesquels la marque
-a été apposée illicitement et de désigner les destinataires et la quantité des objets qui
-ont été remis à des acheteurs commerciaux.
-3 Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une
-
-peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de
-peine privative de liberté, une peine pécuniaire est également prononcée.
-Art. 6282
-
-Usage frauduleux
-
-1 Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou
-
-d’une peine pécuniaire celui qui:
-a.
-
-désigne illicitement des produits ou des services par la marque d’un tiers en
-vue de tromper autrui, faisant croire ainsi qu’il s’agissait de produits ou de
-services originaux;
-
-b.
-
-offre ou met en circulation comme originaux des produits désignés illicitement par la marque d’un tiers ou offre ou fournit comme originaux des services désignés par la marque d’un tiers.
-
-2 Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une
-
-peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de
-peine privative de liberté, une peine pécuniaire est également prononcée.
-3 …83
-
-Art. 63
-
-Usage d’une marque de garantie ou d’une marque collective
-contraire au règlement
-
-1 Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou
-
-d’une peine pécuniaire celui qui, intentionnellement, utilise une marque de garantie
-ou une marque collective de manière à contrevenir aux dispositions du règlement.84
-
-81
-82
-83
-84
-
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2017 (RO 2015 3631;
-FF 2009 7711).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-
-25
-
-232.11
-
-Propriété industrielle
-
-2 Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la prove-
-
-nance des objets sur lesquels une marque de garantie ou une marque collective est
-apposée de manière à contrevenir au règlement et qui se trouvent en sa possession.85
-3 Lorsqu’il ne s’agit que de dispositions peu importantes du règlement, le juge peut
-
-renoncer à toute peine.
-4 Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une
-
-peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de
-peine privative de liberté, une peine pécuniaire est également prononcée.86
-Art. 6487
-
-Usage d’indications de provenance inexactes
-
-1 Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
-
-celui qui, intentionnellement:
-a.
-
-utilise une indication de provenance inexacte;
-
-b.
-
-utilise une désignation susceptible d’être confondue avec une indication de
-provenance inexacte;
-
-c.
-
-crée un risque de tromperie en utilisant un nom, une raison de commerce,
-une adresse ou une marque en rapport avec des produits ou des services
-d’une autre provenance.
-
-2 Si l’auteur de l’infraction agit par métier, la peine est une peine privative de liberté
-de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une
-peine pécuniaire est également prononcée.
-3 L’IPI peut dénoncer une infraction auprès des autorités de poursuite pénale compé-
-
-tentes et faire valoir les droits d’une partie plaignante dans la procédure.
-Art. 6588
-
-Infractions relatives au signe d’identification du producteur
+###### Art. 65[^88] Infractions relatives au signe d’identification du producteur
 
 Est puni d’une amende de 20 000 francs au plus celui qui, intentionnellement, contrevient aux dispositions relatives au signe d’identification du producteur.
-Art. 65a89
 
-Actes non punissables
+###### Art. 65a[^89] Actes non punissables
 
-Les actes visés à l’art. 13, al. 2bis ne sont pas punissables.
+Les actes visés à l’art. 13, al. 2<sup>bis</sup> ne sont pas punissables.
 
-85
-86
-87
-88
-89
+###### Art. 66 Suspension de la procédure
 
-26
+<sup>1</sup> Le juge peut suspendre la procédure pénale si le prévenu invoque la nullité de l’enregistrement dans une procédure civile.
 
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
+<sup>2</sup> Si le prévenu soulève l’exception de nullité de l’enregistrement dans la procédure pénale, le juge peut lui impartir un délai convenable pour intenter l’action en nullité.
 
-L sur la protection des marques
+<sup>3</sup> La prescription est suspendue pendant la suspension de la procédure.
 
-Art. 66
+###### Art. 67 Infractions commises dans la gestion d’une entreprise
 
-232.11
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^90] s’appliquent aux infractions commises dans la gestion d’une entreprise, par un subordonné, un mandataire ou un représentant.
 
-Suspension de la procédure
+###### Art. 68[^91] Confiscation lors de la procédure pénale
 
-1 Le juge peut suspendre la procédure pénale si le prévenu invoque la nullité de
+L’art. 69 du code pénal[^92] est applicable; le juge peut ordonner la confiscation de tout l’objet sur lequel une marque ou une indication de provenance a été illicitement apposée.
 
-l’enregistrement dans une procédure civile.
-2 Si le prévenu soulève l’exception de nullité de l’enregistrement dans la procédure
-
-pénale, le juge peut lui impartir un délai convenable pour intenter l’action en nullité.
-3 La prescription est suspendue pendant la suspension de la procédure.
-
-Art. 67
-
-Infractions commises dans la gestion d’une entreprise
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif90
-s’appliquent aux infractions commises dans la gestion d’une entreprise, par un
-subordonné, un mandataire ou un représentant.
-Art. 6891
-
-Confiscation lors de la procédure pénale
-
-L’art. 69 du code pénal92 est applicable; le juge peut ordonner la confiscation de tout
-l’objet sur lequel une marque ou une indication de provenance a été illicitement
-apposée.
-Art. 69
-
-Compétences des autorités cantonales
+###### Art. 69 Compétences des autorités cantonales
 
 La poursuite pénale incombe aux cantons.
 
-Chapitre 3
+## Chapitre 3 Intervention de l’Administration des douanes
 
-Intervention de l’Administration des douanes
+###### Art. 70[^93] Dénonciation d’envois suspects
 
-Art. 7093
+<sup>1</sup> L’Administration des douanes est habilitée à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^94]
 
-Dénonciation d’envois suspects
+<sup>2</sup> Dans ce cas, elle est habilitée à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour intenter une action en vertu de l’art. 56 de déposer une demande conformément à l’art. 71.
 
-1 L’Administration des douanes est habilitée à informer le titulaire d’une marque,
+###### Art. 71 Demande d’intervention
 
-l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter
-une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction
-dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication
-de provenance a été illicitement apposée ou leur sortie sont imminentes.94
-2 Dans ce cas, elle est habilitée à retenir les produits pendant trois jours ouvrables
+<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’Administration des douanes de refuser la mainlevée de ces produits.[^95]
 
-afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour
-intenter une action en vertu de l’art. 56 de déposer une demande conformément à
-l’art. 71.
+<sup>2</sup> Le requérant fournira à l’Administration des douanes toutes les indications dont il dispose et dont celle-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
 
-90
-91
-92
-93
-94
+<sup>3</sup> L’administration statue définitivement. Elle peut percevoir un émolument pour couvrir les frais administratifs.
 
-RS 313.0
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-RS 311.0
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+###### Art. 72[^96] Rétention des produits
 
-27
+<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’Administration des douanes a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^97]
 
-232.11
-Art. 71
+<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, elle retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
 
-Propriété industrielle
+<sup>3</sup> Si les circonstances le justifient, elle peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
 
-Demande d’intervention
+###### Art. 72a[^98] Echantillons
 
-1 Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir,
+<sup>1</sup> Sur demande, l’Administration des douanes est habilitée, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
 
-l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter
-une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que
-l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou
-l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes,
-ils peuvent demander par écrit à l’Administration des douanes de refuser la mainlevée de ces produits.95
-2 Le requérant fournira à l’Administration des douanes toutes les indications dont il
+<sup>2</sup> Les échantillons sont prélevés et envoyés aux frais du requérant.
 
-dispose et dont celle-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
-3 L’administration statue définitivement. Elle peut percevoir un émolument pour
-couvrir les frais administratifs.
+<sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-Art. 7296
+###### Art. 72b[^99] Protection des secrets de fabrication ou d’affaires
 
-Rétention des produits
+<sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1 l’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
 
-1 Lorsque,
+<sup>2</sup> Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-à la suite d’une demande d’intervention au sens de l’art. 71, al. 1,
-l’Administration des douanes a des raisons fondées de soupçonner l’introduction
-dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre
-part.97
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’Administration des douanes peut refuser la remise d’échantillons.
 
-2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, elle retient
+###### Art. 72c[^100] Demande de destruction des produits
 
-les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
-3 Si les circonstances le justifient, elle peut retenir les produits en cause pendant une
-durée supplémentaire de dix jours ouvrables au plus.
+<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut demander par écrit à l’Administration des douanes la destruction des produits.
 
-Art. 72a98
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’Administration des douanes en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 72, al. 1.
 
-Echantillons
+<sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 72, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-1 Sur demande, l’Administration des douanes est habilitée, pendant la durée de la
+###### Art. 72d[^101] Approbation
 
-rétention des produits, à remettre ou à envoyer au requérant des échantillons à des
-fins d’examen ou à le laisser examiner sur place les produits retenus.
-2 Les échantillons sont prélevés et envoyés aux frais du requérant.
-3 Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour
+<sup>1</sup> La destruction des produits requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
-autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont
-soumis aux dispositions de la législation douanière.
-95
-96
-97
-98
+<sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 72, al. 2 et 3.
 
-28
+###### Art. 72e[^102] Moyens de preuve
 
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
-1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-L sur la protection des marques
+###### Art. 72f[^103] Dommages-intérêts
 
-Art. 72b99
+<sup>1</sup> Si la destruction des produits se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
-232.11
+<sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-Protection des secrets de fabrication ou d’affaires
+###### Art. 72g[^104] Coûts
 
-1 En même temps que la communication visée à l’art. 72, al. 1 l’Administration des
+<sup>1</sup> Le requérant supporte les frais liés à la destruction des produits.
 
-douanes informe le déclarant, le possesseur ou le propriétaire des produits de la
-possibilité, prévue à l’art. 72a, al. 1, de remettre des échantillons au requérant ou de
-le laisser examiner sur place les produits retenus.
-2 Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister
+<sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 72*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72*f*, al. 1.
 
-à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
-3 Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits,
+###### Art. 72h[^105] Déclaration de responsabilité et dommages-intérêts
 
-l’Administration des douanes peut refuser la remise d’échantillons.
-Art. 72c100
+<sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’Administration des douanes peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, elle peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
-Demande de destruction des produits
+<sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
 
-1 Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut deman-
+# Titre 4 Dispositions finales
 
-der par écrit à l’Administration des douanes la destruction des produits.
-2 Lorsqu’une demande de destruction est déposée, l’Administration des douanes en
+## Chapitre 1 Exécution
 
-informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de
-l’information visée à l’art. 72, al. 1.
-3 La demande de destruction ne donne pas lieu à une prolongation des délais prévus
+###### Art. 73
 
-à l’art. 72, al. 2 et 3 pour l’obtention de mesures provisionnelles.
-Art. 72d101
-
-Approbation
-
-1 La destruction des produits requiert l’approbation du déclarant, du possesseur ou
-
-du propriétaire.
-2 L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le pro-
-
-priétaire des produits ne s’oppose pas expressément à leur destruction dans les délais
-prévus à l’art. 72, al. 2 et 3.
-Art. 72e102
-
-Moyens de preuve
-
-Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en
-dommages-intérêts.
-
-99
-
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-100 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-101 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-102 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-
-29
-
-232.11
-Art. 72f103
-
-Propriété industrielle
-
-Dommages-intérêts
-
-1 Si la destruction des produits se révèle infondée, le requérant répond seul du dom-
-
-mage qui en résulte.
-2 Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation
-
-par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant
-ne peut être tenu de verser des dommages-intérêts.
-Art. 72g104
-
-Coûts
-
-1 Le requérant supporte les frais liés à la destruction des produits.
-2 La question des coûts liés au prélèvement et à la conservation des échantillons au
-
-sens de l’art. 72e est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72f, al. 1.
-Art. 72h105
-
-Déclaration de responsabilité et dommages-intérêts
-
-1 Si la rétention des produits risque d’occasionner un dommage, l’Administration
-
-des douanes peut la subordonner à la condition que le requérant lui fournisse une
-déclaration de responsabilité. Si les circonstances le justifient, elle peut, en lieu et
-place, exiger du requérant qu’il fournisse des sûretés adéquates.
-2 Le requérant est tenu de réparer le dommage causé par la rétention des produits et
-
-par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été
-ordonnées ou si elles se sont révélées infondées.
-
-Titre 4
-Chapitre 1
-
-Dispositions finales
-Exécution
-
-Art. 73
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-Chapitre 2
+## Chapitre 2 Abrogation et modification de lois fédérales
 
-Abrogation et modification de lois fédérales
+###### Art. 74 Abrogation du droit en vigueur
 
-Art. 74
+La loi fédérale du 26 septembre 1890[^106] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
 
-Abrogation du droit en vigueur
+###### Art. 75 Modification du droit en vigueur
 
-La loi fédérale du 26 septembre 1890106 concernant la protection des marques de
-fabrique et de commerce, des indications de provenance et des mentions de récom103
+<sup>1.</sup> et 2. …[^107]
 
-Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-104 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-105 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-106 [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
+<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^108]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
 
-30
+## Chapitre 3 Dispositions transitoires
 
-L sur la protection des marques
+###### Art. 76 Marques déposées ou enregistrées
 
-232.11
+<sup>1</sup> Les marques déjà déposées et les marques encore enregistrées au jour de l’entrée en vigueur de la présente loi sont régies dès cette date par le nouveau droit.
 
-penses industrielles est abrogée. Cependant, l’art. 16bis, al. 2, reste applicable
-jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
-Art. 75
+<sup>2</sup>
 
-Modification du droit en vigueur
+Les dispositions suivantes dérogent à l’al. 1:
 
-1. et 2. …107
-3. Dans tous les actes législatifs, l’expression «marque de fabrique et de commerce»
-est remplacée par l’expression «marque», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931108 pour la protection des armoiries publiques et autres signes
-publics. Les actes législatifs concernés seront adaptés à la prochaine occasion.
+- a. la priorité est régie par l’ancien droit;
+- b. les motifs justifiant le rejet des demandes d’enregistrement, à l’exception des motifs absolus d’exclusion, sont régis par l’ancien droit;
+- c. les oppositions à l’enregistrement de marques déjà déposées lors de l’entrée en vigueur de la présente loi sont irrecevables;
+- d. la validité de l’enregistrement prend fin à l’échéance du délai prévu par l’ancien droit; jusque-là, l’enregistrement peut être prolongé en tout temps;
+- e. la première prolongation de l’enregistrement d’une marque collective est soumise quant à la forme aux mêmes prescriptions qu’un dépôt.
 
-Chapitre 3
+###### Art. 77 Marques exclues de l’enregistrement par l’ancien droit
 
-Dispositions transitoires
+Si les demandes d’enregistrement concernant des marques exclues de l’enregistrement par l’ancien droit et non par le nouveau sont pendantes lors de l’entrée en vigueur de la présente loi, le jour de l’entrée en vigueur de celle-ci est réputé date du dépôt.
 
-Art. 76
+###### Art. 78 Priorité découlant de l’usage
 
-Marques déposées ou enregistrées
+<sup>1</sup> Celui qui, avant l’entrée en vigueur de la présente loi, a le premier utilisé une marque sur des produits ou leur emballage ou pour des services jouit d’un droit qui prime celui du premier déposant, à condition de déposer la marque dans les deux ans suivant l’entrée en vigueur de la présente loi et d’indiquer le moment à partir duquel la marque a été utilisée.
 
-1 Les marques déjà déposées et les marques encore enregistrées au jour de l’entrée
+<sup>2</sup> …[^109]
 
-en vigueur de la présente loi sont régies dès cette date par le nouveau droit.
-2 Les dispositions suivantes dérogent à l’al. 1:
+###### Art. 78a[^110] Qualité pour agir des preneurs de licence
 
-a.
+Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.
 
-la priorité est régie par l’ancien droit;
+## Chapitre 4 Référendum et entrée en vigueur
 
-b.
+###### Art. 79
 
-les motifs justifiant le rejet des demandes d’enregistrement, à l’exception des
-motifs absolus d’exclusion, sont régis par l’ancien droit;
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-c.
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-les oppositions à l’enregistrement de marques déjà déposées lors de l’entrée
-en vigueur de la présente loi sont irrecevables;
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^111]
 
-d.
+Art. 36: 1<sup>er</sup> janvier 1994[^112]
 
-la validité de l’enregistrement prend fin à l’échéance du délai prévu par
-l’ancien droit; jusque-là, l’enregistrement peut être prolongé en tout temps;
-
-e.
-
-la première prolongation de l’enregistrement d’une marque collective est
-soumise quant à la forme aux mêmes prescriptions qu’un dépôt.
-
-Art. 77
-
-Marques exclues de l’enregistrement par l’ancien droit
-
-Si les demandes d’enregistrement concernant des marques exclues de l’enregistrement par l’ancien droit et non par le nouveau sont pendantes lors de l’entrée en
-vigueur de la présente loi, le jour de l’entrée en vigueur de celle-ci est réputé date du
-dépôt.
-Art. 78
-
-Priorité découlant de l’usage
-
-1 Celui qui, avant l’entrée en vigueur de la présente loi, a le premier utilisé une mar-
-
-que sur des produits ou leur emballage ou pour des services jouit d’un droit qui
-prime celui du premier déposant, à condition de déposer la marque dans les deux ans
-
-107
-108
-
-Ces mod. peuvent être consultées au RO 1993 274.
-RS 232.21
-
-31
-
-232.11
-
-Propriété industrielle
-
-suivant l’entrée en vigueur de la présente loi et d’indiquer le moment à partir duquel
-la marque a été utilisée.
-2 …109
-
-Art. 78a110
-
-Qualité pour agir des preneurs de licence
-
-Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licence conclus
-ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la
-présente loi.
-
-Chapitre 4
-
-Référendum et entrée en vigueur
-
-Art. 79
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er avril 1993111
-Art. 36: 1er janvier 1994112
-
-109
-
-Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle
-du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-110 Introduit par le ch. 3 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juil. 2008 (RO 2008 2551; FF 2006 1).
-111 ACF du 23 déc. 1992
-112 O du 26 avr. 1993 (RO 1993 1839)
-
-32
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^3]: FF 1991 I 1
+[^4]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^5]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^6]: RS 0.945.11
+[^7]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^8]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^9]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^12]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^14]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^15]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^16]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 1028; FF 1996 II 1393).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^18]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^19]: Nouvelle expression selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^21]: RS 910.1
+[^22]: RS 910.1
+[^23]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^24]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^26]: Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^27]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^28]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^30]: Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^31]: Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^32]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^33]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^34]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^35]: Abrogé par l’annexe ch. 21 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^36]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^37]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 5 oct. 2001 sur les designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1456; FF 2000 2587).
+[^38]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^39]: RS 172.021
+[^40]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^41]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, en vigueur depuis le 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^42]: Introduite par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^43]: Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^44]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 28 sept. 2018 portant approbation et mise en œuvre de la convention no 94 du Conseil de l’Europe sur la notification à l’étranger des documents en matière administrative, en vigueur depuis le 1er avr. 2019 (RO 2019 975; FF 2017 5589).
+[^45]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 1995 sur le statut et les tâches de l’IPI, avec effet au 1er janv. 1996 (RO 1995 5050; FF 1994 III 951).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 1028; FF 1996 II 1393).
+[^47]: RS 0.232.112.3
+[^48]: RS 0.232.112.4
+[^49]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 1028; FF 1996 II 1393).
+[^50]: RS 0.232.112.3
+[^51]: RS 0.232.112.4
+[^52]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 1028; FF 1996 II 1393).
+[^53]: Introduit par le ch. I de la LF du 4 oct. 1996, en vigueur depuis le 1er mai 1997 (RO 1997 1028; FF 1996 II 1393).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^55]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^56]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^58]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^59]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^60]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la LF du 20 juin 2014 (RS 817.0).
+[^61]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^62]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^63]: RS 910.1
+[^64]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^65]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^67]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^68]: Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^69]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^70]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^71]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^72]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^73]: RS 220
+[^74]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^75]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^76]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^77]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^78]: Abrogé par l’annexe 1 ch. II 10 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^79]: Nouvelle teneur selon l’annexe 1 ch. II 10 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^80]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^81]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^82]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^83]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^84]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^85]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^86]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^87]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^88]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^89]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^90]: RS 313.0
+[^91]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^92]: RS 311.0
+[^93]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^94]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^95]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^96]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^98]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^99]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^100]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^101]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^102]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^103]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^104]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^105]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^106]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
+[^107]: Ces mod. peuvent être consultées au RO 1993 274.
+[^108]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
+[^109]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^110]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^111]: ACF du 23 déc. 1992
+[^112]: O du 26 avr. 1993 (RO 1993 1839)
