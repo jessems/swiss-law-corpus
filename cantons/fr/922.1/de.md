@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.1"
 title: "Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/26695/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5811"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.1
 Gesetz über die Jagd sowie den Schutz wildlebender
 Säugetiere und Vögel und ihrer Lebensräume (JaG)
-vom 14.11.1996 (Fassung in Kraft getreten am 01.07.2015)
+vom 14.11.1996 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -65,7 +65,7 @@ Staatsrat
 1
 Der Staatsrat hat folgende Befugnisse:
 a) Er übt die Oberaufsicht über die durch dieses Gesetz geregelten Bereiche aus.
-b) Er erlässt die für den Vollzug dieses Gesetzes erforderlichen Bestim mungen.
+b) Er erlässt die für den Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 c) Er ernennt die Mitglieder der Konsultativkommission für die Jagd und
 das Wild sowie die Mitglieder ihres Büros.
 d) Er trifft alle zweckdienlichen Massnahmen, um die interkantonale Zusammenarbeit zu gewährleisten.
@@ -75,18 +75,21 @@ Direktion
 Die für das Wild zuständige Direktion 1) (die Direktion) hat folgende Befugnisse:
 a) Sie wacht über die einheitliche Anwendung dieses Gesetzes.
 b) Sie übt alle weiteren Befugnisse aus, die dieses Gesetz oder die Ausführungsgesetzgebung nicht ausdrücklich einer anderen Behörde überträgt.
-c) Sie ergreift alle Massnahmen zur Förderung der Zusammenarbeit unter den Jägern für die rationelle und wirtschaftliche Verwirklichung
-der Ziele dieses Gesetzes.
+c) Sie ergreift alle Massnahmen zur Förderung der Zusammenarbeit unter
+den Jägern für die rationelle und wirtschaftliche Verwirklichung der
+Ziele dieses Gesetzes.
 Art. 5
 Amt
 1
-Das Amt für Wald, Wild und Fischerei (das Amt) ist die kantonale Jagdbehörde im Sinne der Bundesgesetzgebung.
+Das Amt für Wald und Natur (das Amt) ist die kantonale Jagdbehörde im
+Sinne der Bundesgesetzgebung.
 2
 Der Dienst sorgt insbesondere:
 a) für den Schutz des Wildes;
 b) für die Aufsicht über die Jagd;
 c) für den Unterhalt und die Erhaltung der Lebensräume, den Schutz und
 die Regulierung der Bestände;
+d) für die Verhütung von Wildschäden;
 1)
 
 Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
@@ -97,10 +100,8 @@ Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Jagd – G
 
-d)
 e)
 
-für die Verhütung von Wildschäden;
 für das Beschaffen von Informationen über die wildlebenden Tiere und
 die Lebensräume sowie für die Information der Bevölkerung;
 f)
@@ -126,17 +127,16 @@ Konsultativkommission für die Jagd und das Wild – Organisation
 1
 Die Kommission ist administrativ der Direktion angegliedert.
 2
-Das Büro der Kommission setzt sich aus dem Präsidenten und vier Kom missionsmitgliedern zusammen. Es nimmt zum Entzug und zur Verweigerung der Jagdberechtigung (Art. 20), zur Ablegung einer neuen Prüfung
-(Art. 19 Abs. 2) und zu dringenden Fällen Stellung.
+Das Büro der Kommission setzt sich aus dem Präsidenten und vier Kommissionsmitgliedern zusammen. Es nimmt zum Entzug und zur Verweigerung der Jagdberechtigung (Art. 20), zur Ablegung einer neuen Prüfung (Art.
+19 Abs. 2) und zu dringenden Fällen Stellung.
 3
 Der Staatsrat erlässt die Bestimmungen über die Arbeitsweise der Kommission.
 Art. 8
 Konsultativkommission für die Jagd und das Wild – Befugnisse
 1
 Die Kommission hat folgende Befugnisse:
-a) Sie nimmt zuhanden der durch dieses Gesetz bezeichneten Behörden
-zu Problemen der Jagd und des Schutzes wildlebender Säugetiere und
-Vögel Stellung.
+a) Sie nimmt zuhanden der durch dieses Gesetz bezeichneten Behörden zu
+Problemen der Jagd und des Schutzes wildlebender Säugetiere und Vögel Stellung.
 b) Sie wirkt bei der Verwaltung des Fonds für das Wild (Art. 39–41) mit.
 
 3
@@ -145,21 +145,18 @@ b) Sie wirkt bei der Verwaltung des Fonds für das Wild (Art. 39–41) mit.
 
 Jagd – G
 
-3
-
-Schutz des Wildes und der Lebensräume
-
+3 Schutz des Wildes und der Lebensräume
 Art. 9
 Schutzpflicht
 1
 Bei der Wahrnehmung ihrer Aufgaben müssen der Staat, die Gemeinden
-und die übrigen öffentlich-rechtlichen Körperschaften sowie die Privatpersonen dafür sorgen, dass die wildlebenden Tiere und ihre Lebensräume
-nicht beeinträchtigt werden.
+und die übrigen öffentlich-rechtlichen Körperschaften sowie die Privatpersonen dafür sorgen, dass die wildlebenden Tiere und ihre Lebensräume nicht
+beeinträchtigt werden.
 Art. 10
 Artenschutz – Massnahmen
 1
-Der Staatsrat trifft die notwendigen Massnahmen, um die optimale Entwicklung der wildlebenden Säugetiere und Vögel, ihre Vielfalt, ihren Schutz
-vor Störung und die Erhaltung und Verbesserung ihrer Lebensräume zu
+Der Staatsrat trifft die notwendigen Massnahmen, um die optimale Entwicklung der wildlebenden Säugetiere und Vögel, ihre Vielfalt, ihren Schutz vor
+Störung und die Erhaltung und Verbesserung ihrer Lebensräume zu
 gewährleisten.
 2
 Das Gleichgewicht der wildlebenden Tiere ist aktiv zu gewährleisten:
@@ -170,12 +167,12 @@ c) durch die Erhaltung eines angemessenen Prozentsatzes von Räubern.
 Art. 11
 Artenschutz – Veranstaltungen und Projekte
 1
-Die Durchführung von Veranstaltungen, die negative Auswirkungen auf
-die wildlebenden Tiere und ihre Lebensräume haben, bedarf der Bewilli gung des Amtes.
+Die Durchführung von Veranstaltungen, die negative Auswirkungen auf die
+wildlebenden Tiere und ihre Lebensräume haben, bedarf der Bewilligung des
+Amtes.
 2
 Bei der Planung und Ausführung von Bauten und Anlagen, die den Schutz
-der wildlebenden Tiere beeinträchtigen können, muss das Amt angehört
-werden. Dieses zieht das Bundesamt für Umwelt, Wald und Landschaft bei,
+der wildlebenden Tiere beeinträchtigen können, muss das Amt angehört werden. Dieses zieht das Bundesamt für Umwelt, Wald und Landschaft bei,
 wenn es sich um Vorhaben handelt, die die Schutzgebiete nationaler oder internationaler Bedeutung beeinträchtigen können.
 3
 Der Staatsrat legt fest, welche Veranstaltungen eine Bewilligung erfordern
@@ -183,12 +180,12 @@ und für welche Projekte eine Stellungnahme notwendig ist.
 Art. 12
 Schutzgebiete
 1
-Der Staatsrat scheidet die Schutzgebiete aus, die den Schutz und die Erhal tung der wildlebenden Tiere gewährleisten.
+Der Staatsrat scheidet die Schutzgebiete aus, die den Schutz und die Erhaltung der wildlebenden Tiere gewährleisten.
 2
-Er kann Massnahmen zur Regulierung der Bestände der wildlebenden Tiere in diesen Gebieten treffen.
+Er kann Massnahmen zur Regulierung der Bestände der wildlebenden Tiere
+in diesen Gebieten treffen.
 3
-Er gewährleistet die Koordination zwischen diesen Gebieten und den in
-Anwendung der Gesetzgebung über den Naturschutz unter Schutz gestellten
+Er gewährleistet die Koordination zwischen diesen Gebieten und den in Anwendung der Gesetzgebung über den Naturschutz unter Schutz gestellten
 Biotopen.
 4
 
@@ -200,10 +197,9 @@ Art. 13
 Aussetzen von Tierarten
 1
 Das Aussetzen von Tierarten wird nur im Rahmen der Massnahmen zur
-Wiederbevölkerung bedrohter oder ausgestorbener Tierarten und gemäss
-den Bedingungen des Bundesgesetzes bewilligt.
+Wiederbevölkerung bedrohter oder ausgestorbener Tierarten und gemäss den
+Bedingungen des Bundesgesetzes bewilligt.
 Art. 14
-
 Wildlebende Tiere – Einfangen, Halten, Züchten und Ausmerzen
 1
 Der Bewilligung des Amtes bedürfen:
@@ -215,8 +211,7 @@ d) das Einfangen und Erlegen verletzter, geschwächter oder kranker Tiere;
 e) das Einfangen und Erlegen entwichener oder verwilderter Tiere, die
 nicht ausgesetzt werden dürfen.
 2
-Der Staatsrat legt die Einzelheiten für die Ausführung dieser Aufgaben
-fest.
+Der Staatsrat legt die Einzelheiten für die Ausführung dieser Aufgaben fest.
 3
 Die eidgenössische und kantonale Tierschutzgesetzgebung bleibt vorbehalten.
 Art. 15
@@ -225,12 +220,12 @@ Wildlebende Tiere – Tot aufgefundene Tiere
 Es ist verboten, sich ein tot aufgefundenes wildlebendes Tier oder einen
 Teil davon anzueignen.
 2
-Der Staatsrat legt die Fälle fest, in denen keine Bewilligung erforderlich
-ist.
+Der Staatsrat legt die Fälle fest, in denen keine Bewilligung erforderlich ist.
 Art. 16
 Präparieren von geschützten Tieren
 1
-Für das Präparieren von geschützten Tieren im Sinne der Bundesverordnung ist das Amt die zuständige Behörde.
+Für das Präparieren von geschützten Tieren im Sinne der Bundesverordnung
+ist das Amt die zuständige Behörde.
 4
 
 Jagdberechtigung
@@ -238,8 +233,12 @@ Jagdberechtigung
 Art. 17
 Jagdregal
 1
-Die Jagd ist ein Hoheitsrecht des Staates, der die Jagdberechtigung in den
-in diesem Gesetz vorgesehenen Formen verleiht.
+Die Jagd ist ein Hoheitsrecht des Staates, der die Jagdberechtigung in den in
+diesem Gesetz vorgesehenen Formen verleiht.
+Art. 18
+Jagdsystem
+1
+Die Jagd erfolgt nach dem Patentsystem.
 
 5
 
@@ -247,16 +246,12 @@ in diesem Gesetz vorgesehenen Formen verleiht.
 
 Jagd – G
 
-Art. 18
-Jagdsystem
-1
-Die Jagd erfolgt nach dem Patentsystem.
-2
-Niemand darf jagen oder sich aktiv an der Jagd beteiligen, ohne Inhaber
-eines allgemeinen Patentes für die laufende Jagdsaison zu sein.
+Niemand darf jagen oder sich aktiv an der Jagd beteiligen, ohne Inhaber eines allgemeinen Patentes für die laufende Jagdsaison zu sein.
 3
 Die Erteilung von Sonderbewilligungen zur Verhütung von Schäden nach
 den Artikeln 31 und 32 bleibt vorbehalten.
+2
+
 Art. 19
 Bedingungen für die Erteilung der Jagdberechtigung
 1
@@ -281,29 +276,34 @@ Art. 20
 Entzug und Verweigerung der Jagdberechtigung
 1
 Einer Person, die die Bedingungen zur Erlangung des Jagdpatentes nicht
-mehr erfüllt, entzieht die Direktion nach Anhören des Büros der Kommission die Jagdberechtigung.
+mehr erfüllt, entzieht die Direktion nach Anhören des Büros der Kommission
+die Jagdberechtigung.
 2
 Die Direktion kann die Jagdberechtigung nach Anhören des Büros der
-Kommission für mindestens ein Jahr und höchstens fünf Jahre entziehen
-oder verweigern, wenn eine Person:
-a) die Jagdberechtigung innerhalb der letzten fünf Jahre auf betrügerische Weise erhalten hat, obwohl sie die Bedingungen nicht erfüllte;
+Kommission für mindestens ein Jahr und höchstens fünf Jahre entziehen oder
+verweigern, wenn eine Person:
+a) die Jagdberechtigung innerhalb der letzten fünf Jahre auf betrügerische
+Weise erhalten hat, obwohl sie die Bedingungen nicht erfüllte;
+b) vorsätzlich gegen die Vorschriften dieses Gesetzes verstossen hat.
+
 6
 
 922.1
 
 Jagd – G
 
-b) vorsätzlich gegen die Vorschriften dieses Gesetzes verstossen hat.
-3
-Die Beamten der Wildhut können das Jagdpatent eines Jägers, den sie in
-flagranti bei einem Verstoss gegen Artikel 17 des Bundesgesetzes oder gegen die kantonalen Bestimmungen über die Abschussbeschränkung für die
-darin aufgeführten Tiere ertappen, an Ort und Stelle beschlagnahmen.
+Die Beamten der Wildhut können das Jagdpatent eines Jägers, den sie in flagranti bei einem Verstoss gegen Artikel 17 des Bundesgesetzes oder gegen
+die kantonalen Bestimmungen über die Abschussbeschränkung für die darin
+aufgeführten Tiere ertappen, an Ort und Stelle beschlagnahmen.
 4
-Das beschlagnahmte Patent wird unverzüglich der Direktion übermittelt,
-die nach Anhören des Büros der Kommission entscheidet. Bis ein endgültiger Entscheid vorliegt, hat die Beschlagnahmung dieselben Wirkungen wie
-der Entzug der Jagdberechtigung.
+Das beschlagnahmte Patent wird unverzüglich der Direktion übermittelt, die
+nach Anhören des Büros der Kommission entscheidet. Bis ein endgültiger
+Entscheid vorliegt, hat die Beschlagnahmung dieselben Wirkungen wie der
+Entzug der Jagdberechtigung.
 5
 Der Entzug der Jagdberechtigung durch die Gerichtsbehörde bleibt vorbehalten.
+3
+
 Art. 21
 Jagdpatent – Grundsätze
 1
@@ -323,8 +323,8 @@ Jagdpatent – Gebühren
 Der Staatsrat legt den Preis der Patente für die verschiedenen Jagdarten sowie die in Artikel 40a Abs. 1 Bst. b vorgesehene Taxe unter Berücksichtigung des Wohnsitzes des Inhabers, der durch das Patent gewährten Rechte
 und der mit der Jagdbewirtschaftung verbundenen Kosten fest.
 2
-Für Personen, die im Kanton wohnhaft sind, beträgt der Preis eines Paten tes zwischen 50 und 1500 Franken. Die Taxe beträgt mindestens 50 und
-höchstens 500 Franken.
+Für Personen, die im Kanton wohnhaft sind, beträgt der Preis eines Patentes
+zwischen 50 und 1500 Franken. Die Taxe beträgt mindestens 50 und höchstens 500 Franken.
 3
 Der Patentpreis und die Taxe werden verdreifacht, wenn eine Person zum
 Zeitpunkt der Ausstellung des Patentes weniger als sechs Monate im Kanton
@@ -337,18 +337,18 @@ Art. 23
 Falknerei
 1
 Die Falknerei bedarf der Bewilligung des Amtes.
+2
+Es ist verboten, fremde oder hybride Vogelarten für die Jagd zu verwenden.
 7
 
 922.1
 
 Jagd – G
-2
-
-Es ist verboten, fremde oder hybride Vogelarten für die Jagd zu verwen den.
 3
-Der Staatsrat legt die übrigen Bedingungen fest.
+
 5
 
+Der Staatsrat legt die übrigen Bedingungen fest.
 Ausübung der Jagd
 
 Art. 24
@@ -361,13 +361,12 @@ die an landwirtschaftlichen Kulturen und am Wald angerichteten Wildschäden, die
 Er ist insbesondere zuständig:
 a) die Jagdorte, -saisons, -tage und -zeiten zu bestimmen;
 b) die für die Jagd erlaubten Waffen- und Munitionsarten und ihre Verwendung festzulegen;
-c) die Verwendung von Methoden und Hilfsmitteln zu untersagen, die
-aufgrund des Bundesrechts nicht verboten sind;
+c) die Verwendung von Methoden und Hilfsmitteln zu untersagen, die aufgrund des Bundesrechts nicht verboten sind;
 d) Vorschriften über den Gebrauch von Transportmitteln zu erlassen.
 3
 Der Staatsrat kann interkantonale Vereinbarungen über die in den Absätzen
 1 und 2 erwähnten Bereiche genehmigen oder kündigen. Ausserdem kann er
-Vollzugsbestimmungen der vom Grossen Rat bereits verabschiedeten Ver einbarungen ändern.
+Vollzugsbestimmungen der vom Grossen Rat bereits verabschiedeten Vereinbarungen ändern.
 Art. 25
 Vorbehaltenes Recht
 1
@@ -380,26 +379,24 @@ Das Betreten fremden Eigentums zur Ausübung der Jagd ist nach Artikel
 2
 Dieses Recht ist so auszuüben, dass der Eigentümer und alle anderen Berechtigten möglichst wenig gestört werden.
 3
-Das Befahren von Feldern mit Autos ist nur mit dem Einverständnis des
-Bewirtschafters gestattet.
+Das Befahren von Feldern mit Autos ist nur mit dem Einverständnis des Bewirtschafters gestattet.
 Art. 27
 Hunde
 1
-Der Staatsrat legt fest, welche Hundetypen und -gruppen für die verschie denen Jagdarten verwendet werden dürfen, und erlässt Vorschriften für ihren
+Der Staatsrat legt fest, welche Hundetypen und -gruppen für die verschiedenen Jagdarten verwendet werden dürfen, und erlässt Vorschriften für ihren
 Einsatz.
+2
+Der Staat fördert die Ausbildung von Hunden für die Nachsuche von verletzten oder toten Tieren.
 8
 
 922.1
 
 Jagd – G
-2
 
-Der Staat fördert die Ausbildung von Hunden für die Nachsuche von verletzten oder toten Tieren.
 Art. 28
 Hilfe bei der Jagd
 1
-Den Personen, die nicht Inhaber eines allgemeinen Jagdpatentes für die
-laufende Jagdsaison sind, ist jede Hilfe bei der Jagd untersagt.
+Den Personen, die nicht Inhaber eines allgemeinen Jagdpatentes für die laufende Jagdsaison sind, ist jede Hilfe bei der Jagd untersagt.
 2
 Der Staatsrat legt die Handlungen fest, die als Hilfe bei der Jagd gelten.
 3
@@ -412,12 +409,13 @@ Die Tiere müssen so abgeschossen werden, dass niemand gefährdet wird
 und keine Schäden an den Gütern Dritter verursacht werden. Es sind geeignete Geschosse zu verwenden, so dass der Tod unverzüglich eintritt und das
 Tier so wenig wie möglich leidet.
 2
-Der Staatsrat legt die maximalen Schussdistanzen fest und erlässt die Bestimmungen über die Nachsuche der verletzten Tiere und die Behandlung
-der erlegten Tiere.
+Der Staatsrat legt die maximalen Schussdistanzen fest und erlässt die Bestimmungen über die Nachsuche der verletzten Tiere und die Behandlung der
+erlegten Tiere.
 Art. 30
 Statistik und Kontrolle
 1
-Jeder Jäger muss die Statistik- und Kontrollformulare vollständig ausfül len. Er muss die Kontrollmarken korrekt anbringen.
+Jeder Jäger muss die Statistik- und Kontrollformulare vollständig ausfüllen.
+Er muss die Kontrollmarken korrekt anbringen.
 6
 
 Wildschaden
@@ -425,15 +423,19 @@ Wildschaden
 Art. 31
 Verhütung – Allgemeine Massnahmen
 1
-Die Eigentümer und ihre Berechtigten sind gehalten, die erforderlichen
-vorbeugenden Massnahmen gegen allfällige Wildschäden zu treffen, um die
-Liegenschaften, die landwirtschaftlichen Kulturen, die Wälder und die
-Nutztiere im Rahmen des Möglichen zu schützen.
+Die Eigentümer und ihre Berechtigten sind gehalten, die erforderlichen vorbeugenden Massnahmen gegen allfällige Wildschäden zu treffen, um die Liegenschaften, die landwirtschaftlichen Kulturen, die Wälder und die Nutztiere
+im Rahmen des Möglichen zu schützen.
 2
-Der Staatsrat bestimmt die Massnahmen, die gegen gewisse geschützte
-oder jagdbare Tiere getroffen werden können; er berücksichtigt dabei die
-vom Bundesrecht festgesetzten Bedingungen. Solche Massnahmen werden
-jedoch nur in Ausnahmefällen getroffen. Sie werden von den WildhüternFischereiaufsehern und den Jägern ausgeführt.
+Der Staatsrat bestimmt die Massnahmen, die gegen gewisse geschützte oder
+jagdbare Tiere getroffen werden können; er berücksichtigt dabei die vom
+Bundesrecht festgesetzten Bedingungen. Solche Massnahmen werden jedoch
+nur in Ausnahmefällen getroffen. Sie werden von den Wildhütern-Fischereiaufsehern und den Jägern ausgeführt.
+Art. 32
+Verhütung – Selbsthilfemassnahme
+1
+Das Amt kann das punktuelle Einfangen oder Ausmerzen von jagdbaren
+Tieren bewilligen, um die Nutztiere, die Liegenschaften, die landwirtschaftlichen Kulturen, die Gebäude, die Einrichtungen und die beweglichen Sachen
+zu schützen.
 
 9
 
@@ -441,16 +443,9 @@ jedoch nur in Ausnahmefällen getroffen. Sie werden von den WildhüternFischerei
 
 Jagd – G
 
-Art. 32
-Verhütung – Selbsthilfemassnahme
-1
-Das Amt kann das punktuelle Einfangen oder Ausmerzen von jagdbaren
-Tieren bewilligen, um die Nutztiere, die Liegenschaften, die landwirtschaft lichen Kulturen, die Gebäude, die Einrichtungen und die beweglichen Sachen zu schützen.
-2
 Das Amt kann das punktuelle Einfangen oder Ausmerzen von Tieren der in
 der Bundesverordnung aufgeführten geschützten Arten bewilligen, um die
-Nutztiere, die Liegenschaften und die landwirtschaftlichen Kulturen zu
-schützen.
+Nutztiere, die Liegenschaften und die landwirtschaftlichen Kulturen zu schützen.
 3
 Der Inhaber der Bewilligung muss die Bedingungen nach Artikel 19 Abs. 1
 Bst. a, b, d und f erfüllen.
@@ -459,6 +454,8 @@ Die Bewilligung ist befristet. Sie gibt die zu verwendenden Methoden und
 die betroffenen Orte an.
 5
 Die Bewilligung bedarf der Stellungnahme des Oberamtmanns.
+2
+
 Art. 33
 Entschädigung – Fälle
 1
@@ -472,22 +469,15 @@ d) Schäden, die Wildschweine an den Wiesen anrichten;
 e) erhebliche und regelmässige Schäden, die Hirsche und Gemsen an den
 Sommerweiden in den Bergen anrichten.
 2
-Entschädigungen werden nur so weit geleistet, als es sich nicht um Baga tellschäden handelt und die Eigentümer und übrigen Berechtigten die zumutbaren Massnahmen zur Verhütung von Wildschäden getroffen haben.
+Entschädigungen werden nur so weit geleistet, als es sich nicht um Bagatellschäden handelt und die Eigentümer und übrigen Berechtigten die zumutbaren Massnahmen zur Verhütung von Wildschäden getroffen haben.
 Art. 34
 Entschädigung – Verfahren
 1
 Das Entschädigunsgesuch ist innert einem Monat seit der Feststellung des
-Schadens, jedoch spätestens sechs Monate nach dem Eintritt des Schadens
-an das Amt zu richten.
+Schadens, jedoch spätestens sechs Monate nach dem Eintritt des Schadens an
+das Amt zu richten.
 2
 Das Amt entscheidet über die Entschädigungsgesuche.
-
-10
-
-922.1
-
-Jagd – G
-
 7
 
 Information, Ausbildung, Forschung und Statistik
@@ -495,7 +485,13 @@ Information, Ausbildung, Forschung und Statistik
 Art. 35
 Information
 1
-Der Staat informiert die Bevölkerung über die im Bundesrecht vorgesehe nen Bereiche sowie über die Jagdpraxis.
+Der Staat informiert die Bevölkerung über die im Bundesrecht vorgesehenen Bereiche sowie über die Jagdpraxis.
+10
+
+922.1
+
+Jagd – G
+
 Art. 36
 Ausbildung
 1
@@ -503,8 +499,7 @@ Der Staatsrat trifft Massnahmen, um die Berufsausbildung und die Weiterbildung d
 Art. 37
 Forschung
 1
-Der Staatsrat trifft Massnahmen, um die Erforschung der wildlebenden
-Tiere und ihrer Lebensräume zu fördern.
+Der Staatsrat trifft Massnahmen, um die Erforschung der wildlebenden Tiere und ihrer Lebensräume zu fördern.
 2
 Die Aktionen zur Markierung der jagdbaren Tierarten werden vom Amt organisiert oder bedürfen dessen Bewilligung.
 Art. 38
@@ -519,8 +514,8 @@ Art. 39
 Zweck
 1
 Es wird ein Fonds für das Wild geschaffen, dessen Mittel verwendet werden:
-a) für die Erhaltung der wildlebenden Tiere, wobei die regelmässige Fütterung, einschliesslich der regelmässigen Ablenkfütterung, ausgenommen bleibt, und für die Erhaltung und Schaffung von geeigneten
-Lebensräumen;
+a) für die Erhaltung der wildlebenden Tiere, wobei die regelmässige Fütterung, einschliesslich der regelmässigen Ablenkfütterung, ausgenommen
+bleibt, und für die Erhaltung und Schaffung von geeigneten Lebensräumen;
 b) für die Verhütung von Wildschäden und die Entschädigung der Schadensfälle nach Artikel 33;
 c) für die Weiterbildung der Jäger.
 2
@@ -528,6 +523,15 @@ Der Fonds für das Wild dient dazu, die Kosten und Entschädigungen ganz
 oder teilweise zu übernehmen oder Beiträge auszurichten.
 3
 Der Staatsrat erlässt ein Reglement über den Fonds für das Wild.
+Art. 40
+Mittel – Einlagen aus dem Voranschlag
+1
+Der Staat spricht dem Fonds für das Wild durch das Voranschlagsverfahren
+jährlich eine finanzielle Beteiligung zu.
+2
+Die Beteiligung des Staates deckt die Finanzierung der Entschädigungen für
+die Schadensverhütung und für die Schäden nach Artikel 33 (Art. 39 Abs. 1
+Bst. b).
 
 11
 
@@ -535,15 +539,6 @@ Der Staatsrat erlässt ein Reglement über den Fonds für das Wild.
 
 Jagd – G
 
-Art. 40
-Mittel – Einlagen aus dem Voranschlag
-1
-Der Staat spricht dem Fonds für das Wild durch das Voranschlagsverfahren
-jährlich eine finanzielle Beteiligung zu.
-2
-Die Beteiligung des Staates deckt die Finanzierung der Entschädigungen
-für die Schadensverhütung und für die Schäden nach Artikel 33 (Art. 39
-Abs. 1 Bst. b).
 Art. 40a Mittel – Weitere Einlagen
 1
 Der Fonds für das Wild wird ausserdem gespeist durch:
@@ -557,7 +552,7 @@ f)
 die Kapitalzinsen;
 g) allfällige weitere finanzielle Mittel.
 2
-Diese Einlagen sind insbesondere für die Deckung der Kosten in Zusam menhang mit der Erhaltung der wildlebenden Tiere und der Weiterbildung
+Diese Einlagen sind insbesondere für die Deckung der Kosten in Zusammenhang mit der Erhaltung der wildlebenden Tiere und der Weiterbildung
 der Jäger bestimmt (Art. 39 Abs. 1 Bst. a und c).
 Art. 41
 Verwaltung
@@ -574,14 +569,7 @@ Beamte der Wildhut sind:
 a) die Wildhüter-Fischereiaufseher und das vereidigte Verwaltungspersonal des Amtes;
 b) die Beamten der Kantonspolizei.
 2
-Die Beamten der Wildhut haben die Eigenschaft von Beamten der gericht lichen Polizei. Sie haben das Recht, bei ihrem Dienst bewaffnet zu sein.
-
-12
-
-922.1
-
-Jagd – G
-
+Die Beamten der Wildhut haben die Eigenschaft von Beamten der gerichtlichen Polizei. Sie haben das Recht, bei ihrem Dienst bewaffnet zu sein.
 Art. 43
 Vereidigung
 1
@@ -589,18 +577,23 @@ Die Wildhüter-Fischereiaufseher leisten den Eid oder das feierliche Versprechen
 Art. 44
 Aufgaben
 1
-Die Beamten der Wildhut sind beauftragt, Widerhandlungen gegen die Gesetzgebung über die Jagd sowie den Schutz wildlebender Säugetiere und
-Vögel und ihrer Lebensräume zu verhüten, festzustellen und anzuzeigen.
+Die Beamten der Wildhut sind beauftragt, Widerhandlungen gegen die Gesetzgebung über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume zu verhüten, festzustellen und anzuzeigen.
+12
+
+922.1
+
+Jagd – G
+
+Der Staatsrat erlässt ein Dienstreglement für die Wildhüter-Fischereiaufseher.
 2
-Der Staatsrat erlässt ein Dienstreglement für die Wildhüter-Fischereiaufse her.
+
 Art. 45
 Befugnisse – Grundsätze
 1
-Die folgenden Bestimmungen legen die Fälle fest, in denen die Beamten
-der Wildhut ermächtigt sind, von sich aus Zwangsmassnahmen zu ergreifen.
+Die folgenden Bestimmungen legen die Fälle fest, in denen die Beamten der
+Wildhut ermächtigt sind, von sich aus Zwangsmassnahmen zu ergreifen.
 2
-Andere Zwangsmassnahmen dürfen nur auf Anordnung der zuständigen
-Behörde getroffen werden.
+Andere Zwangsmassnahmen dürfen nur auf Anordnung der zuständigen Behörde getroffen werden.
 3
 Die Massnahmen müssen in jedem Fall dem Grundsatz der Verhältnismässigkeit entsprechen.
 Art. 46
@@ -618,30 +611,28 @@ d) die Vorweisung der Jagdpatente und der Statistik- und Kontrollformulare verla
 e) die Vorweisung von gefangenen oder erlegten Tieren und der Jagdausrüstung verlangen;
 f)
 Grundstücke Dritter betreten;
-
+g) Gegenstände und Tiere vorläufig beschlagnahmen, wenn Anzeichen
+vermuten lassen, dass diese von einer strafbaren Handlung stammen, zu
+einer strafbaren Handlung gedient haben oder dienen werden.
+2
+Kann die Identität einer kontrollierten Person mit keinem Mittel an Ort und
+Stelle festgestellt werden, so kann die Person zur Identifizierung auf einen
+Polizeiposten geführt werden. Die Identifizierung ist ohne Verzug zu Ende zu
+führen.
+Art. 47
+Befugnisse – Körperlicher Zwang und Waffengebrauch
+1
+Stehen keine anderen Mittel zur Verfügung, so können die Beamten der
+Wildhut körperlichen Zwang anwenden.
 13
 
 922.1
 
 Jagd – G
 
-g)
-
-Gegenstände und Tiere vorläufig beschlagnahmen, wenn Anzeichen
-vermuten lassen, dass diese von einer strafbaren Handlung stammen,
-zu einer strafbaren Handlung gedient haben oder dienen werden.
-2
-Kann die Identität einer kontrollierten Person mit keinem Mittel an Ort
-und Stelle festgestellt werden, so kann die Person zur Identifizierung auf
-einen Polizeiposten geführt werden. Die Identifizierung ist ohne Verzug zu
-Ende zu führen.
-Art. 47
-Befugnisse – Körperlicher Zwang und Waffengebrauch
-1
-Stehen keine anderen Mittel zur Verfügung, so können die Beamten der
-Wildhut körperlichen Zwang anwenden.
-2
 Die Beamten der Wildhut dürfen von der Schusswaffe nur Gebrauch machen, um ihre eigene Sicherheit zu gewährleisten.
+2
+
 Art. 48
 Ausweis
 1
@@ -651,12 +642,12 @@ aus.
 Sie haben zu diesem Zweck einen Dienstausweis, den sie in Zivilkleidung
 unaufgefordert und in Uniform auf Verlangen vorweisen.
 3
-Wer von einer Amtshandlung betroffen wurde, kann vom WildhüterFischereiaufseher verlangen, dass er ihm seinen Namen bekannt gibt.
+Wer von einer Amtshandlung betroffen wurde, kann vom Wildhüter-Fischereiaufseher verlangen, dass er ihm seinen Namen bekannt gibt.
 Art. 49
 Aufsichtsbeschwerde
 1
-Wer Grund hat, sich über eine Massnahme eines Wildhüters-Fischereiaufsehers oder über eine Handlung im Zusammenhang damit zu beschweren,
-kann sich innert zehn Tagen an die Direktion wenden.
+Wer Grund hat, sich über eine Massnahme eines Wildhüters-Fischereiaufsehers oder über eine Handlung im Zusammenhang damit zu beschweren, kann
+sich innert zehn Tagen an die Direktion wenden.
 2
 Diese entscheidet über die Begründetheit der Aufsichtsbeschwerde.
 3
@@ -670,38 +661,34 @@ Ausrüstung
 1
 Die Wildhüter-Fischereiaufseher erhalten vom Staat die für die Erfüllung
 ihrer Aufgaben erforderliche Bekleidung, Ausrüstung und Bewaffnung.
-
+Art. 52
+Vorbehaltenes Recht
+1
+Der Ausweis, die Aufsichtsbeschwerde und die Ausrüstung (Art. 48–51) der
+Beamten der Kantonspolizei richten sich nach dem Gesetz über die Kantonspolizei.
+Art. 53
+Hilfsaufseher
+1
+Die Direktion kann Hilfsaufseher ernennen.
+2
+Die Hilfsaufseher wirken ehrenamtlich bei der Erfüllung gewisser Aufgaben
+der Wildhüter-Fischereiaufseher mit. Sie dürfen die Zwangsmassnahmen
+nach den Artikeln 45–47 nicht ergreifen. Sie tragen keine Waffe zur persönlichen Verteidigung.
+3
+Die Hilfsaufseher unterstehen den Artikeln 43, 48, 49 und 50 dieses Gesetzes.
+4
+Der Staatsrat erlässt für die Hilfsaufseher ein Dienstreglement.
 14
 
 922.1
 
 Jagd – G
 
-Art. 52
-Vorbehaltenes Recht
-1
-Der Ausweis, die Aufsichtsbeschwerde und die Ausrüstung (Art. 48–51)
-der Beamten der Kantonspolizei richten sich nach dem Gesetz über die
-Kantonspolizei.
-Art. 53
-Hilfsaufseher
-1
-Die Direktion kann Hilfsaufseher ernennen.
-2
-Die Hilfsaufseher wirken ehrenamtlich bei der Erfüllung gewisser Aufgaben der Wildhüter-Fischereiaufseher mit. Sie dürfen die Zwangsmassnahmen nach den Artikeln 45–47 nicht ergreifen. Sie tragen keine Waffe zur
-persönlichen Verteidigung.
-3
-Die Hilfsaufseher unterstehen den Artikeln 43, 48, 49 und 50 dieses Gesetzes.
-4
-Der Staatsrat erlässt für die Hilfsaufseher ein Dienstreglement.
-10
-
-Strafbestimmungen
-
+10 Strafbestimmungen
 Art. 54
 Übertretungen
 1
-Mit Busse bis zu 3000 Franken wird bestraft, wer vorsätzlich oder fahrläs sig:
+Mit Busse bis zu 3000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
 a) gegen die Bestimmungen der Artikel 9, 11, 14 und 18 dieses Gesetzes
 verstösst;
 b) gegen die Bestimmungen der Ausführungsgesetzgebung verstösst.
@@ -711,25 +698,18 @@ Bundesgesetzes, so sind diese anwendbar.
 3
 Versuch und Gehilfenschaft sind strafbar.
 4
-Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben
+vorbehalten.
 Art. 54a Ordnungsbussen – Grundsatz
 1
 Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit
-Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag
-dieser Bussen fest.
+Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
 2
 Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
-
-15
-
-922.1
-
-Jagd – G
-
 Art. 54b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
 1
-Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird
-eine Gesamtbusse auferlegt.
+Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird eine
+Gesamtbusse auferlegt.
 Art. 54c Ordnungsbussen – Zuständigkeit und Art der Strafe
 1
 Das Aufsichtspersonal des Amts stellt die Übertretungen fest.
@@ -737,22 +717,30 @@ Das Aufsichtspersonal des Amts stellt die Übertretungen fest.
 Gegebenenfalls verhängt es Ordnungsbussen mit offiziellem Formular.
 Art. 54d Ordnungsbussen – Bezahlung oder Anzeige
 1
-Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
+Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse
+sofort oder innert 30 Tagen bezahlen.
 2
 Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
 3
 Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt,
 so wird die Widerhandlung dem Oberamtmann angezeigt, der gemäss dem
 Justizgesetz entscheidet.
+
+15
+
+922.1
+
+Jagd – G
+
 Art. 55
 Verfahren
 1
 Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz
 verfolgt und beurteilt.
 2
-Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes
-oder der Ausführungsbestimmungen gefällt hat, wird dem Amt mitgeteilt,
-sobald er vollstreckbar ist.
+Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder
+der Ausführungsbestimmungen gefällt hat, wird dem Amt mitgeteilt, sobald
+er vollstreckbar ist.
 Art. 56
 Schadenersatz
 1
@@ -763,22 +751,13 @@ Staatsrat festgesetzt.
 Art. 57
 Einziehung
 1
-Die Gerichtsbehörde verfügt die Einziehung der verbotenen Hilfsmittel
-und der für die Jagd verbotenen Hilfsmittel.
-11
-
-Schlussbestimmungen
-
+Die Gerichtsbehörde verfügt die Einziehung der verbotenen Hilfsmittel und
+der für die Jagd verbotenen Hilfsmittel.
+11 Schlussbestimmungen
 Art. 58
 Aufhebung bisherigen Rechts
 1
 Das Jagdgesetz vom 7. Februar 1951 (SGF 922.1) wird aufgehoben.
-16
-
-922.1
-
-Jagd – G
-
 Art. 59
 Änderung bisherigen Rechts
 1
@@ -786,24 +765,23 @@ Das Gesetz vom 11. November 1982 betreffend die Hundesteuer (SGF
 635.5.1) wird wie folgt geändert:
 ...
 2
-Das Gesetz vom 7. Dezember 1967 betreffend Änderung des Tarifs, des
-Bezuges und der Verteilung der Bussen (SGF 31.6) wird wie folgt geändert:
+Das Gesetz vom 7. Dezember 1967 betreffend Änderung des Tarifs, des Bezuges und der Verteilung der Bussen (SGF 31.6) wird wie folgt geändert:
 ...
 Art. 60
 Inkrafttreten
 1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt; er bestimmt den Zeitpunkt des Inkrafttretens. 2)
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt; er bestimmt
+den Zeitpunkt des Inkrafttretens. 2)
 
 2)
 
 Datum des Inkrafttretens: 1. Juli 1997 (StRB 18.3.1997).
 
-17
+16
 
 922.1
 
 Jagd – G
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.11.1996
@@ -833,7 +811,7 @@ Beschluss
 11.09.2007
 11.09.2007
 11.09.2007
-14.11.2007
+08.01.2008
 31.05.2010
 02.11.2011
 02.11.2011
@@ -849,6 +827,7 @@ Beschluss
 19.12.2014
 19.12.2014
 19.12.2014
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -894,6 +873,7 @@ Art. 54c
 Art. 54d
 Art. 55
 Art. 57
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -939,8 +919,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
-18
+17
 
 Inkrafttreten
 01.07.1997
@@ -986,21 +967,22 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 651 / d 660
 ABL 1997/12
 2002_120
 2002_120
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
 2002_149
 2002_149
 2003_188
@@ -1015,7 +997,7 @@ ABL 1997/12
 2007_084
 2007_084
 2007_084
-2007_107 + 2008_001
+2008_001
 2010_066
 2011_112
 2011_112
@@ -1031,17 +1013,18 @@ ABL 1997/12
 2014_103
 2014_103
 2014_103
+2019_023
 
 922.1
 
 Jagd – G
-
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 4
 Art. 5
 Art. 5
+Art. 5 Abs. 1
 Art. 6
 Art. 11
 Art. 11
@@ -1084,6 +1067,7 @@ Art. 57
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -1132,6 +1116,7 @@ Beschluss
 14.11.2002
 14.11.2002
 11.09.2007
+02.04.2019
 16.12.2003
 14.11.2002
 02.11.2011
@@ -1157,7 +1142,7 @@ Beschluss
 16.12.2003
 16.12.2003
 16.12.2003
-14.11.2007
+08.01.2008
 11.12.2002
 16.12.2003
 11.12.2002
@@ -1172,13 +1157,14 @@ Beschluss
 19.12.2014
 19.12.2014
 
-19
+18
 
 Inkrafttreten
 01.07.1997
 01.01.2003
 01.01.2003
 01.01.2008
+01.04.2019
 01.01.2004
 01.01.2003
 01.01.2012
@@ -1224,32 +1210,33 @@ BL/AGS 1996 f 651 / d 660
 2002_120
 2002_120
 2007_084
+2019_023
 2003_188
-2002_120 (d)
+2002_120
 2011_112
 2012_084
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
 2007_084
 2011_112
 2011_112
 2007_084
 2003_188
-2002_120 (d)
+2002_120
 ABL 1997/12
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
+2002_120
 2011_112
 2011_112
 2011_112
-2002_120 (d)
+2002_120
 2003_188
 2003_188
 2003_188
 2003_188
 2003_188
-2007_107 + 2008_001
+2008_001
 2002_149
 2003_188
 2002_149
@@ -1259,7 +1246,7 @@ ABL 1997/12
 2014_103
 2014_103
 2014_103
-2002_120 (d)
+2002_120
 2010_066
 2014_103
 2014_103

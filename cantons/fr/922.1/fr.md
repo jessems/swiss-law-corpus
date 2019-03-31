@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.1"
 title: "Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/26695/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5811"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 922.1
 Loi sur la chasse et la protection des mammifères, des
 oiseaux sauvages et de leurs biotopes (LCha)
-du 14.11.1996 (version entrée en vigueur le 01.07.2015)
+du 14.11.1996 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages;
-Vu l'ordonnance du 29 février 1988 sur la chasse et la protection des mam mifères et oiseaux sauvages;
+Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages;
+Vu l'ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages;
 Vu le message du Conseil d'Etat du 19 mars 1996;
 Sur la proposition de cette autorité,
 
@@ -29,17 +29,18 @@ Art. 1
 Objet
 1
 La présente loi a pour objet:
-a) de réaliser les objectifs définis par la loi fédérale sur la chasse et la
-protection des mammifères et oiseaux sauvages (ci-après: la loi fédérale), à savoir:
+a) de réaliser les objectifs définis par la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages (ci-après: la loi fédérale), à
+savoir:
 1.
-de conserver et de préserver la diversité des espèces et de pro mouvoir celle des biotopes des mammifères et des oiseaux indigènes et migrateurs vivant à l'état sauvage,
+de conserver et de préserver la diversité des espèces et de promouvoir celle des biotopes des mammifères et des oiseaux indigènes
+et migrateurs vivant à l'état sauvage,
 2.
 de préserver les espèces animales menacées,
 3.
 de réduire à une proportion supportable les dégâts causés par la
 faune sauvage aux forêts et aux cultures,
 4.
-de gérer de façon équilibrée, par la chasse, les populations de gi bier;
+de gérer de façon équilibrée, par la chasse, les populations de gibier;
 b) de réglementer et d'organiser la chasse;
 c) de désigner les autorités d'application et de fixer leurs compétences.
 
@@ -52,8 +53,8 @@ Chasse – L
 Art. 2
 Champ d'application
 1
-La présente loi s'applique aux animaux vivant à l'état sauvage (ci-après:
-les animaux sauvages) visés par la loi fédérale.
+La présente loi s'applique aux animaux vivant à l'état sauvage (ci-après: les
+animaux sauvages) visés par la loi fédérale.
 2
 
 Autorités d'application
@@ -65,28 +66,29 @@ Le Conseil d'Etat exerce les attributions suivantes:
 a) il exerce la haute surveillance dans les domaines régis par la présente
 loi;
 b) il arrête les dispositions nécessaires à l'exécution de la présente loi;
-c) il nomme les membres de la Commission consultative de la chasse et
-de la faune ainsi que les membres de son bureau;
+c) il nomme les membres de la Commission consultative de la chasse et de
+la faune ainsi que les membres de son bureau;
 d) il prend toute mesure utile pour assurer la collaboration intercantonale.
 Art. 4
 Direction
 1
 La Direction en charge de la faune 1) (ci-après: la Direction) exerce les attributions suivantes:
 a) elle veille à une application uniforme de la présente loi;
-b) elle exerce toutes les attributions qui ne sont pas expressément dévolues à une autre autorité par la présente loi ou sa réglementation d'exécution;
-c) elle prend toute mesure propre à promouvoir la collaboration des chasseurs en vue de la réalisation rationnelle et économique des objectifs
-de la présente loi.
+b) elle exerce toutes les attributions qui ne sont pas expressément dévolues
+à une autre autorité par la présente loi ou sa réglementation d'exécution;
+c) elle prend toute mesure propre à promouvoir la collaboration des chasseurs en vue de la réalisation rationnelle et économique des objectifs de
+la présente loi.
 Art. 5
 Service
 1
-Le Service des forêts et de la faune (ci-après: le Service) est l'autorité cantonale de la chasse au sens de la législation fédérale.
+Le Service des forêts et de la nature (ci-après: le Service) est l'autorité cantonale de la chasse au sens de la législation fédérale.
 2
 Le Service pourvoit notamment:
 a) à la protection de la faune;
 b) à la surveillance de la chasse;
-c) à l'entretien et à la conservation des biotopes, à la sauvegarde et à la
-régulation des espèces;
+c) à l'entretien et à la conservation des biotopes, à la sauvegarde et à la régulation des espèces;
 d) à la prévention des dommages causés par les animaux sauvages;
+
 1)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
@@ -99,14 +101,17 @@ Chasse – L
 
 e)
 
-à la récolte d'informations sur la faune et les biotopes et à l'informa tion de la population;
+à la récolte d'informations sur la faune et les biotopes et à l'information
+de la population;
 f)
-à l'organisation de l'examen d'aptitude pour chasseurs et à la déli vrance des permis de chasse;
+à l'organisation de l'examen d'aptitude pour chasseurs et à la délivrance
+des permis de chasse;
 g) à la mise en valeur des animaux séquestrés et accidentés;
-h) à autoriser l'appropriation d'un animal sauvage trouvé mort ou une
-partie de celui-ci.
+h) à autoriser l'appropriation d'un animal sauvage trouvé mort ou une partie de celui-ci.
 3
-Dans l'exécution de ses tâches, le Service collabore avec les autres services et organismes concernés, la Fédération cantonale des chasseurs fribourgeois et les organisations de protection de la nature.
+Dans l'exécution de ses tâches, le Service collabore avec les autres services
+et organismes concernés, la Fédération cantonale des chasseurs fribourgeois
+et les organisations de protection de la nature.
 Art. 6
 
 Commission consultative de la chasse et de la faune – Composition
@@ -115,7 +120,7 @@ La Commission consultative de la chasse et de la faune (ci-après: la Commission
 Conseil d'Etat.
 2
 Les milieux cynégétiques, agricoles et forestiers ainsi que les milieux de
-protection de la nature et des animaux et les gardes-faune doivent être re présentés.
+protection de la nature et des animaux et les gardes-faune doivent être représentés.
 Art. 7
 
 Commission consultative de la chasse et de la faune – Organisation
@@ -124,11 +129,11 @@ La Commission est rattachée administrativement à la Direction.
 2
 Le bureau de la Commission est formé du président et de quatre membres
 de la Commission. Il donne son avis sur les retraits et les refus du droit de
-chasser (art. 20), sur l'imposition d'un nouvel examen (art. 19 al. 2) et sur
-les cas urgents.
+chasser (art. 20), sur l'imposition d'un nouvel examen (art. 19 al. 2) et sur les
+cas urgents.
 3
-Le Conseil d'Etat arrête les dispositions concernant le fonctionnement de
-la Commission.
+Le Conseil d'Etat arrête les dispositions concernant le fonctionnement de la
+Commission.
 Art. 8
 
 Commission consultative de la chasse et de la faune – Attributions
@@ -151,16 +156,20 @@ Protection de la faune et des biotopes
 Art. 9
 Devoir de protection
 1
-Dans l'exercice de leurs activités, l'Etat, les communes et les autres corpo rations de droit public ainsi que les particuliers doivent veiller à ne pas por ter atteinte aux animaux sauvages et à leurs biotopes.
+Dans l'exercice de leurs activités, l'Etat, les communes et les autres corporations de droit public ainsi que les particuliers doivent veiller à ne pas porter
+atteinte aux animaux sauvages et à leurs biotopes.
 Art. 10
 Protection des espèces – Mesures
 1
-Le Conseil d'Etat arrête les mesures nécessaires à assurer le développement optimal des mammifères et oiseaux sauvages, leur diversité, leur pro tection contre les dérangements ainsi que la conservation et l'amélioration
-de leurs biotopes.
+Le Conseil d'Etat arrête les mesures nécessaires à assurer le développement
+optimal des mammifères et oiseaux sauvages, leur diversité, leur protection
+contre les dérangements ainsi que la conservation et l'amélioration de leurs
+biotopes.
 2
 L'équilibre des animaux sauvages doit être assuré activement:
 a) par la protection des espèces rares et de leurs biotopes;
-b) par un plan de tir établi en fonction des populations animales et exécu té au moyen d'une chasse appropriée;
+b) par un plan de tir établi en fonction des populations animales et exécuté
+au moyen d'une chasse appropriée;
 c) par le maintien des prédateurs en proportion convenable.
 Art. 11
 Protection des espèces – Manifestations et projets
@@ -168,8 +177,8 @@ Protection des espèces – Manifestations et projets
 L'organisation de manifestations qui ont un effet négatif sur les animaux
 sauvages et leurs biotopes est soumise à l'autorisation du Service.
 2
-Lors de l'élaboration et de la réalisation de projets pouvant compromettre
-la protection des animaux sauvages, le Service doit être consulté. Celui-ci
+Lors de l'élaboration et de la réalisation de projets pouvant compromettre la
+protection des animaux sauvages, le Service doit être consulté. Celui-ci
 consulte l'Office fédéral de l'environnement, des forêts et du paysage s'il
 s'agit de projets pouvant affecter des zones protégées d'importance nationale
 ou internationale.
@@ -185,9 +194,9 @@ conservation des animaux sauvages.
 Il peut fixer des mesures de régulation des populations d'animaux sauvages
 dans ces zones.
 3
-Il veille à assurer une bonne coordination entre la délimitation de ces
-zones et la mise sous protection des biotopes décidée en application de la
-législation sur la protection de la nature.
+Il veille à assurer une bonne coordination entre la délimitation de ces zones
+et la mise sous protection des biotopes décidée en application de la législation
+sur la protection de la nature.
 
 4
 
@@ -198,8 +207,8 @@ Chasse – L
 Art. 13
 Lâcher d'espèces animales
 1
-Le lâcher d'espèces animales est autorisé uniquement dans le cadre de mesures de repeuplement de populations animales menacées ou disparues et
-aux conditions fixées par la loi fédérale.
+Le lâcher d'espèces animales est autorisé uniquement dans le cadre de mesures de repeuplement de populations animales menacées ou disparues et aux
+conditions fixées par la loi fédérale.
 Art. 14
 Animaux sauvages – Capture, détention, élevage et élimination
 1
@@ -209,24 +218,24 @@ didactiques ou de sauvegarde;
 b) l'élevage d'oiseaux sauvages protégés;
 c) la capture et l'élimination d'animaux sauvages pour des raisons d'hygiène;
 d) la capture et le tir d'animaux sauvages blessés, affaiblis ou malades;
-e) la capture et le tir d'animaux dont le lâcher est interdit, échappés ou
-retournés à l'état sauvage.
+e) la capture et le tir d'animaux dont le lâcher est interdit, échappés ou re tournés à l'état sauvage.
 2
 Le Conseil d'Etat fixe les modalités d'exécution de ces tâches.
 3
-Les législations fédérale et cantonale sur la protection des animaux sont
-réservées.
+Les législations fédérale et cantonale sur la protection des animaux sont réservées.
 Art. 15
 Animaux sauvages – Animaux trouvés morts
 1
-Il est interdit de s'approprier un animal sauvage trouvé mort ou une partie
-de celui-ci.
+Il est interdit de s'approprier un animal sauvage trouvé mort ou une partie de
+celui-ci.
 2
 le Conseil d'Etat fixe les cas où une autorisation n'est pas nécessaire.
 Art. 16
 Naturalisation d'animaux protégés
 1
-Le Service est l'autorité compétente en matière de naturalisation d'ani maux protégés au sens de l'ordonnance fédérale sur la chasse et la protection des mammifères et oiseaux sauvages (ci-après: l'ordonnance fédérale).
+Le Service est l'autorité compétente en matière de naturalisation d'animaux
+protégés au sens de l'ordonnance fédérale sur la chasse et la protection des
+mammifères et oiseaux sauvages (ci-après: l'ordonnance fédérale).
 4
 
 Droit de chasser
@@ -246,12 +255,14 @@ Le régime de la chasse est celui de la chasse à permis.
 922.1
 
 Chasse – L
-2
 
-Nul ne peut chasser ou prendre une part active à la chasse sans être titulaire d'un permis de chasse général pour la saison en cours.
+Nul ne peut chasser ou prendre une part active à la chasse sans être titulaire
+d'un permis de chasse général pour la saison en cours.
 3
 L'octroi d'autorisations spéciales en vue de prévenir des dommages, selon
 les articles 31 et 32, demeure réservé.
+2
+
 Art. 19
 Conditions d'obtention de l'exercice du droit de chasser
 1
@@ -275,8 +286,8 @@ la pratique de la chasse est manifestement insuffisante.
 Art. 20
 Retrait et refus du droit de chasser
 1
-La Direction, après consultation du bureau de la Commission, retire le
-droit de chasser à celui qui cesse de remplir les conditions d'obtention.
+La Direction, après consultation du bureau de la Commission, retire le droit
+de chasser à celui qui cesse de remplir les conditions d'obtention.
 2
 La Direction, après consultation du bureau de la Commission, peut refuser
 ou retirer le droit de chasser, pour une année au minimum et cinq ans au
@@ -285,21 +296,22 @@ a) a obtenu frauduleusement, au cours des cinq années précédentes, le
 droit de chasser alors qu'il ne remplissait pas les conditions;
 b) a contrevenu intentionnellement aux prescriptions de la présente loi.
 3
-Les agents de la police de la faune peuvent saisir sur-le-champ le permis
-de chasse de tout chasseur qu'ils prennent en flagrant délit d'infraction à l'article 17 de la loi fédérale ou aux dispositions cantonales limitant le tir des
-animaux qui y sont énumérés.
+Les agents de la police de la faune peuvent saisir sur-le-champ le permis de
+chasse de tout chasseur qu'ils prennent en flagrant délit d'infraction à l'article
+17 de la loi fédérale ou aux dispositions cantonales limitant le tir des animaux
+qui y sont énumérés.
 6
 
 922.1
 
 Chasse – L
-4
 
-Le permis saisi est immédiatement transmis à la Direction qui, après
-consultation du bureau de la Commission, rend une décision. Jusqu'à droit
-connu, la saisie a les mêmes effets qu'un retrait du droit de chasser.
+Le permis saisi est immédiatement transmis à la Direction qui, après consultation du bureau de la Commission, rend une décision. Jusqu'à droit connu, la
+saisie a les mêmes effets qu'un retrait du droit de chasser.
 5
 Le retrait du droit de chasser par l'autorité judiciaire demeure réservé.
+4
+
 Art. 21
 Permis de chasse – Principes
 1
@@ -309,25 +321,25 @@ Des personnes qui se préparent à passer l'examen ainsi que des hôtes
 peuvent obtenir une autorisation de chasse limitée à quelques jours. Les
 conditions sont fixées par le règlement d'exécution.
 3
-Le titulaire d'un permis de chasse doit pouvoir le présenter en tout temps
-sur réquisition d'un agent de la police de la faune.
+Le titulaire d'un permis de chasse doit pouvoir le présenter en tout temps sur
+réquisition d'un agent de la police de la faune.
 4
 Le Conseil d'Etat fixe les genres de permis.
 Art. 22
 Permis de chasse – Taxes
 1
 Le Conseil d'Etat fixe le prix des permis pour les différentes chasses ainsi
-que la taxe prévue à l'article 40a al. 1 let. b en tenant compte du domicile
-du bénéficiaire, des droits concédés par le permis et des charges afférentes à
-la gestion de la chasse.
+que la taxe prévue à l'article 40a al. 1 let. b en tenant compte du domicile du
+bénéficiaire, des droits concédés par le permis et des charges afférentes à la
+gestion de la chasse.
 2
 Pour les personnes domiciliées dans le canton, le prix d'un permis n'est pas
 inférieur à 50 francs et n'excède pas 1500 francs. La taxe n'est pas inférieure
 à 50 francs et n'excède pas 500 francs.
 3
 Le prix du permis et la taxe sont triplés pour les personnes qui, au moment
-de la délivrance du permis, ne sont pas domiciliées depuis six mois au
-moins dans le canton.
+de la délivrance du permis, ne sont pas domiciliées depuis six mois au moins
+dans le canton.
 4
 Le titulaire d'un permis de chasse n'a droit au remboursement du prix payé
 et de la taxe que s'il prouve qu'il n'a pu faire aucun usage de son permis.
@@ -347,27 +359,25 @@ Le Conseil d'Etat fixe les autres conditions.
 
 Chasse – L
 
-5
-
-Exercice de la chasse
-
+5 Exercice de la chasse
 Art. 24
 Principes
 1
 Le Conseil d'Etat réglemente l'exercice de la chasse en tenant compte de
 l'équilibre des espèces, des sexes et des âges des animaux, des dégâts causés
-aux cultures et aux forêts par les animaux sauvages, des exigences de la
-protection de la nature et des conditions locales.
+aux cultures et aux forêts par les animaux sauvages, des exigences de la protection de la nature et des conditions locales.
 2
 Il est notamment compétent pour:
 a) fixer les lieux, les périodes, les jours et les heures de chasse;
 b) fixer les types d'armes et de munitions autorisés pour la chasse et leur
 mode d'utilisation;
-c) interdire l'utilisation d'autres méthodes et engins que ceux dont l'em ploi est prohibé par le droit fédéral;
+c) interdire l'utilisation d'autres méthodes et engins que ceux dont l'emploi
+est prohibé par le droit fédéral;
 d) arrêter des prescriptions relatives à l'utilisation de moyens de transport.
 3
-Le Conseil d'Etat est habilité à approuver ou à dénoncer des conventions
-intercantonales portant sur les objets mentionnés aux alinéas 1 et 2 ci-des sus. Il est aussi habilité à modifier des dispositions d'exécution de conven tions déjà approuvées par le Grand Conseil.
+Le Conseil d'Etat est habilité à approuver ou à dénoncer des conventions intercantonales portant sur les objets mentionnés aux alinéas 1 et 2 ci-dessus. Il
+est aussi habilité à modifier des dispositions d'exécution de conventions déjà
+approuvées par le Grand Conseil.
 Art. 25
 Droit réservé
 1
@@ -375,13 +385,12 @@ Les concordats relatifs à l'exercice de la chasse demeurent réservés.
 Art. 26
 Droit d'accès
 1
-Chacun a libre accès sur le fonds d'autrui pour chasser, conformément à
-l'article 699 du code civil suisse.
+Chacun a libre accès sur le fonds d'autrui pour chasser, conformément à l'article 699 du code civil suisse.
 2
 Ce droit doit s'exercer de la manière la moins incommodante possible pour
 le propriétaire et pour tout autre ayant droit.
 3
-Le passage des voitures sur les champs est autorisé uniquement avec l'ac cord des exploitants.
+Le passage des voitures sur les champs est autorisé uniquement avec l'accord des exploitants.
 Art. 27
 Chiens
 1
@@ -389,7 +398,8 @@ Le Conseil d'Etat détermine les groupes et les types de chiens qui peuvent
 être utilisés pour les différentes chasses et les prescriptions concernant leur
 usage.
 2
-L'Etat encourage la formation de chiens pour la recherche d'animaux blessés ou morts.
+L'Etat encourage la formation de chiens pour la recherche d'animaux blessés
+ou morts.
 
 8
 
@@ -405,19 +415,21 @@ d'un permis de chasse général pour la saison en cours.
 2
 Le Conseil d'Etat définit les actes qui constituent une aide à la chasse.
 3
-Le Conseil d'Etat peut prévoir des exceptions à l'obligation du permis en
-faveur de personnes inscrites aux examens d'aptitude pour chasseurs.
+Le Conseil d'Etat peut prévoir des exceptions à l'obligation du permis en faveur de personnes inscrites aux examens d'aptitude pour chasseurs.
 Art. 29
 Tir des animaux
 1
-Le tir des animaux doit être accompli sans mettre en danger autrui ni cau ser des dommages aux biens d'autrui. Il doit être effectué au moyen de projectiles appropriés, de façon que la mort de l'animal intervienne sans retard
-et avec le moins de souffrance possible.
+Le tir des animaux doit être accompli sans mettre en danger autrui ni causer
+des dommages aux biens d'autrui. Il doit être effectué au moyen de projectiles
+appropriés, de façon que la mort de l'animal intervienne sans retard et avec le
+moins de souffrance possible.
 2
-Le Conseil d'Etat fixe les distances maximales de tir et arrête les disposi tions concernant la recherche des animaux blessés et le traitement des animaux abattus.
+Le Conseil d'Etat fixe les distances maximales de tir et arrête les dispositions concernant la recherche des animaux blessés et le traitement des animaux abattus.
 Art. 30
 Statistique et contrôle
 1
-Tout chasseur est tenu de remplir avec exactitude les formules de statistique et de contrôle. Il doit apposer correctement les marques de contrôle.
+Tout chasseur est tenu de remplir avec exactitude les formules de statistique
+et de contrôle. Il doit apposer correctement les marques de contrôle.
 6
 
 Dommages causés par les animaux sauvages
@@ -426,12 +438,14 @@ Art. 31
 Prévention – Mesures générales
 1
 Les propriétaires et leurs ayants droit sont tenus de prendre, dans toute la
-mesure du possible, les précautions nécessaires pour protéger les biensfonds, les cultures, les forêts et les animaux de rente contre les dommages
-que les animaux sauvages sont susceptibles de leur causer.
+mesure du possible, les précautions nécessaires pour protéger les biens-fonds,
+les cultures, les forêts et les animaux de rente contre les dommages que les
+animaux sauvages sont susceptibles de leur causer.
 2
 Aux conditions fixées par le droit fédéral, le Conseil d'Etat détermine les
-mesures qui peuvent être prises contre certains animaux protégés ou pouvant être chassés. Toutefois, ces mesures gardent un caractère exceptionnel.
-Elles sont exécutées par les gardes-faune et par les chasseurs.
+mesures qui peuvent être prises contre certains animaux protégés ou pouvant
+être chassés. Toutefois, ces mesures gardent un caractère exceptionnel. Elles
+sont exécutées par les gardes-faune et par les chasseurs.
 Art. 32
 Prévention – Mesures individuelles
 1
@@ -440,37 +454,38 @@ bâtiments, les installations et les biens mobiliers, le Service peut autoriser 
 capture ou l'élimination ponctuelle d'animaux pouvant être chassés.
 2
 En vue de protéger les animaux de rente, les biens-fonds et les cultures, le
-Service peut autoriser la capture ou l'élimination ponctuelle d'animaux des
-espèces protégées désignées par l'ordonnance fédérale.
+Service peut autoriser la capture ou l'élimination ponctuelle d'animaux des espèces protégées désignées par l'ordonnance fédérale.
 9
 
 922.1
 
 Chasse – L
-3
 
-Le bénéficiaire de l'autorisation doit remplir les conditions fixées à l'ar ticle 19 al. 1 let. a, b, d, e et f.
+Le bénéficiaire de l'autorisation doit remplir les conditions fixées à l'article
+19 al. 1 let. a, b, d, e et f.
 4
-L'autorisation est de durée limitée. Elle précise les moyens utilisables et
-les lieux concernés.
+L'autorisation est de durée limitée. Elle précise les moyens utilisables et les
+lieux concernés.
 5
 L'autorisation est soumise au préavis du préfet.
+3
+
 Art. 33
 Indemnisation – Cas
 1
 Sont indemnisés:
-a) les dommages causés aux cultures, dont les produits ne sont pas essentiellement destinés à la consommation personnelle, par les espèces
-pouvant être chassées et par les animaux protégés;
+a) les dommages causés aux cultures, dont les produits ne sont pas essentiellement destinés à la consommation personnelle, par les espèces pouvant être chassées et par les animaux protégés;
 b) les dommages causés à la forêt, dans la mesure où ils portent préjudice
-à sa conservation, à son rendement soutenu ou à sa régénération par
-des essences adaptées à la station, s'ils sont le fait d'espèces pouvant
-être chassées ou d'animaux protégés;
-c) les dommages causés aux animaux de rente par les carnassiers protégés et par les rapaces;
+à sa conservation, à son rendement soutenu ou à sa régénération par des
+essences adaptées à la station, s'ils sont le fait d'espèces pouvant être
+chassées ou d'animaux protégés;
+c) les dommages causés aux animaux de rente par les carnassiers protégés
+et par les rapaces;
 d) les dommages causés aux prairies par les sangliers;
-e) les dommages importants et réguliers causés aux estivages en montagne par les cerfs et les chamois.
+e) les dommages importants et réguliers causés aux estivages en montagne
+par les cerfs et les chamois.
 2
-Les indemnités ne sont versées que pour autant qu'il ne s'agisse pas de
-dommages insignifiants et que des mesures individuelles de prévention raisonnables aient été prises par les propriétaires et les autres ayants droit.
+Les indemnités ne sont versées que pour autant qu'il ne s'agisse pas de dommages insignifiants et que des mesures individuelles de prévention raisonnables aient été prises par les propriétaires et les autres ayants droit.
 Art. 34
 Indemnisation – Procédure
 1
@@ -520,7 +535,8 @@ Art. 39
 But
 1
 Il est institué un fonds de la faune dont les ressources sont affectées:
-a) à la conservation des animaux sauvages, à l'exception de leur affouragement régulier, y compris l'affouragement de dissuasion régulier, ainsi qu'à la conservation et la création de biotopes qui leur sont favorables;
+a) à la conservation des animaux sauvages, à l'exception de leur affouragement régulier, y compris l'affouragement de dissuasion régulier, ainsi
+qu'à la conservation et la création de biotopes qui leur sont favorables;
 b) à la prévention des dommages ainsi qu'à l'indemnisation des cas de
 dommages prévus à l'article 33;
 c) à la formation continue des chasseurs.
@@ -532,8 +548,7 @@ Le Conseil d'Etat arrête un règlement concernant le fonds de la faune.
 Art. 40
 Ressources – Apports budgétaires
 1
-L'Etat verse annuellement, par le biais de la procédure budgétaire, une
-participation financière au fonds de la faune.
+L'Etat verse annuellement, par le biais de la procédure budgétaire, une participation financière au fonds de la faune.
 2
 La participation de l'Etat couvre le financement des indemnités octroyées
 pour la prévention des dommages ainsi que pour l'indemnisation des cas de
@@ -563,7 +578,7 @@ chasseurs (art. 39 al. 1 let. a et c).
 Art. 41
 Gestion
 1
-Le fonds de la faune est géré par le Service, en collaboration avec la Com mission.
+Le fonds de la faune est géré par le Service, en collaboration avec la Commission.
 9
 
 Police de la faune
@@ -575,7 +590,8 @@ Ont qualité d'agents de la police de la faune:
 a) les gardes-faune et le personnel administratif assermenté du Service;
 b) les agents de la Police cantonale.
 2
-Les agents de la police de la faune ont qualité de fonctionnaires de la po lice judiciaire. Ils ont le droit d'être armés pour leur service.
+Les agents de la police de la faune ont qualité de fonctionnaires de la police
+judiciaire. Ils ont le droit d'être armés pour leur service.
 Art. 43
 Prestation de serment
 1
@@ -584,9 +600,7 @@ préfet.
 Art. 44
 Tâches
 1
-Les agents de la police de la faune ont la tâche de prévenir, constater et
-dénoncer les infractions à la législation sur la chasse et la protection des
-mammifères, des oiseaux sauvages et de leurs biotopes.
+Les agents de la police de la faune ont la tâche de prévenir, constater et dénoncer les infractions à la législation sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 2
 Le Conseil d'Etat arrête un règlement de service concernant les gardesfaune.
 12
@@ -598,64 +612,63 @@ Chasse – L
 Art. 45
 Pouvoirs – Principes
 1
-Les dispositions suivantes déterminent les cas dans lesquels les agents de
-la police de la faune sont habilités à recourir, de leur chef, à des mesures de
+Les dispositions suivantes déterminent les cas dans lesquels les agents de la
+police de la faune sont habilités à recourir, de leur chef, à des mesures de
 contrainte.
 2
-D'autres mesures de contraintes ne peuvent être prises que sur ordre du
-magistrat compétent.
+D'autres mesures de contraintes ne peuvent être prises que sur ordre du magistrat compétent.
 3
 Dans tous les cas, les mesures doivent obéir au principe de la proportionnalité.
 Art. 46
 Pouvoirs – Mesures
 1
-Lorsque l'accomplissement de leurs tâches l'exige, les agents de la police
-de la faune peuvent:
-a) inviter toute personne à justifier de son identité, lorsque des indices
-fondés font présumer qu'elle a commis ou se prépare à commettre une
-infraction ou lorsque des recherches sont organisées à la suite de la
-commission d'une infraction grave;
+Lorsque l'accomplissement de leurs tâches l'exige, les agents de la police de
+la faune peuvent:
+a) inviter toute personne à justifier de son identité, lorsque des indices fondés font présumer qu'elle a commis ou se prépare à commettre une infraction ou lorsque des recherches sont organisées à la suite de la commission d'une infraction grave;
 b) intercepter un véhicule;
 c) procéder à la fouille d'un véhicule et des effets personnels, lorsque des
 indices font présumer que la personne dissimule des objets provenant
-d'une infraction ou des objets ayant servi ou pouvant servir à commettre une infraction;
-d) exiger la présentation des permis de chasse et des formules de statis tique et de contrôle;
-e) exiger la présentation des animaux capturés ou abattus et du matériel
-de chasse;
+d'une infraction ou des objets ayant servi ou pouvant servir à commettre
+une infraction;
+d) exiger la présentation des permis de chasse et des formules de statistique et de contrôle;
+e) exiger la présentation des animaux capturés ou abattus et du matériel de
+chasse;
 f)
 pénétrer sur les fonds d'autrui;
 g) séquestrer provisoirement des objets et des animaux, lorsque des indices font présumer que ceux-ci proviennent d'une infraction, ont servi
 à la commettre ou vont servir à commettre une infraction.
 2
 Si l'identité de la personne interpellée ne peut être établie sur place par un
-quelconque moyen, cette personne peut être conduite dans un poste de police pour y être identifiée. L'identification doit être menée à terme sans délai.
+quelconque moyen, cette personne peut être conduite dans un poste de police
+pour y être identifiée. L'identification doit être menée à terme sans délai.
 Art. 47
 Pouvoirs – Contrainte physique et usage des armes
 1
 Lorsqu'il n'existe pas d'autres moyens d'agir, les agents de la police de la
 faune peuvent recourir à la contrainte physique.
-
+2
+Les agents de la police de la faune ne peuvent faire usage des armes que
+pour assurer leur propre sécurité.
 13
 
 922.1
 
 Chasse – L
-2
 
-Les agents de la police de la faune ne peuvent faire usage des armes que
-pour assurer leur propre sécurité.
 Art. 48
 Légitimation
 1
 Les gardes-faune se légitiment lors de leurs interventions.
 2
-Ils sont munis à cet effet d'une carte de légitimation qu'ils présentent d'office s'ils sont en tenue civile et sur demande s'ils sont en uniforme.
+Ils sont munis à cet effet d'une carte de légitimation qu'ils présentent d'office
+s'ils sont en tenue civile et sur demande s'ils sont en uniforme.
 3
 La personne qui a fait l'objet d'une intervention peut demander au gardefaune qu'il lui indique son nom.
 Art. 49
 Plainte
 1
-Toute personne qui a sujet de se plaindre d'une mesure prise par un gardefaune ou d'un acte qui s'y rapporte peut, dans un délai de dix jours, s'adres ser à la Direction.
+Toute personne qui a sujet de se plaindre d'une mesure prise par un gardefaune ou d'un acte qui s'y rapporte peut, dans un délai de dix jours, s'adresser
+à la Direction.
 2
 Celle-ci se prononce sur le bien-fondé de la plainte.
 3
@@ -667,22 +680,23 @@ Art. 50
 Art. 51
 Equipement
 1
-Les gardes-faune reçoivent de l'Etat l'habillement, l'équipement et l'arme ment nécessaires à l'accomplissement de leurs tâches.
+Les gardes-faune reçoivent de l'Etat l'habillement, l'équipement et l'armement nécessaires à l'accomplissement de leurs tâches.
 Art. 52
 Droit réservé
 1
-La loi sur la Police cantonale règle la légitimation, la plainte et l'équipement (art. 48 à 51) des agents de la Police cantonale.
+La loi sur la Police cantonale règle la légitimation, la plainte et l'équipement
+(art. 48 à 51) des agents de la Police cantonale.
 Art. 53
 Gardes auxiliaires
 1
 La Direction peut nommer des gardes auxiliaires.
 2
-Les gardes auxiliaires collaborent bénévolement à l'accomplissement de
-certaines tâches des gardes-faune. Ils ne peuvent pas recourir aux mesures
-de contrainte prévues aux articles 45 à 47. Ils ne portent pas d'arme de dé fense personnelle.
+Les gardes auxiliaires collaborent bénévolement à l'accomplissement de certaines tâches des gardes-faune. Ils ne peuvent pas recourir aux mesures de
+contrainte prévues aux articles 45 à 47. Ils ne portent pas d'arme de défense
+personnelle.
 3
-Les gardes auxiliaires sont soumis aux dispositions des articles 43, 48, 49
-et 50 de la présente loi.
+Les gardes auxiliaires sont soumis aux dispositions des articles 43, 48, 49 et
+50 de la présente loi.
 4
 Le Conseil d'Etat arrête, pour le surplus, un règlement de service pour les
 gardes auxiliaires.
@@ -700,25 +714,25 @@ Dispositions pénales
 Art. 54
 Contraventions
 1
-Est passible d'une amende de 3000 francs au plus celui qui, intentionnelle ment ou par négligence, aura enfreint:
+Est passible d'une amende de 3000 francs au plus celui qui, intentionnellement ou par négligence, aura enfreint:
 a) les dispositions des articles 9, 11, 14 et 18 de la présente loi;
 b) les dispositions énumérées par la réglementation d'exécution.
 2
-Toutefois, si les faits reprochés tombent sous le coup des dispositions pé nales de la loi fédérale, celles-ci sont seules applicables.
+Toutefois, si les faits reprochés tombent sous le coup des dispositions pénales de la loi fédérale, celles-ci sont seules applicables.
 3
 La tentative et la complicité sont punissables.
 4
 Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
 Art. 54a Amendes d'ordre – Principes
 1
-Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu
-d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces amendes.
+Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le
+montant forfaitaire de ces amendes.
 2
-La limite supérieure du montant des amendes d'ordre correspond à celle
-qui est prévue par la loi fédérale sur les amendes d'ordre.
+La limite supérieure du montant des amendes d'ordre correspond à celle qui
+est prévue par la loi fédérale sur les amendes d'ordre.
 Art. 54b Amendes d'ordre – Concours de plusieurs contraventions
 1
-En cas de contraventions à une ou plusieurs dispositions réprimées par plu sieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
+En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
 globale.
 Art. 54c Amendes d'ordre – Compétence et mode de sanction
 1
@@ -745,9 +759,9 @@ Procédure
 1
 La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
 2
-Toute décision prise par une autorité pénale en application de la présente
-loi ou de ses dispositions d'exécution est communiquée au Service dès
-qu'elle est exécutoire.
+Toute décision prise par une autorité pénale en application de la présente loi
+ou de ses dispositions d'exécution est communiquée au Service dès qu'elle est
+exécutoire.
 Art. 56
 Dommages-intérêts
 1
@@ -776,7 +790,8 @@ La loi du 11 novembre 1982 relative à l'impôt sur les chiens (RSF 635.5.1)
 est modifiée comme il suit:
 ...
 2
-La loi du 7 décembre 1967 concernant la modification du tarif, la percep tion et la répartition des amendes (RSF 31.6) est modifiée comme il suit:
+La loi du 7 décembre 1967 concernant la modification du tarif, la perception
+et la répartition des amendes (RSF 31.6) est modifiée comme il suit:
 ...
 Art. 60
 Entrée en vigueur
@@ -793,7 +808,6 @@ Date d'entrée en vigueur: 1er juillet 1997 (ACE 18.03.1997).
 922.1
 
 Chasse – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -826,7 +840,7 @@ Elément touché
 11.09.2007
 11.09.2007
 11.09.2007
-14.11.2007
+08.01.2008
 31.05.2010
 02.11.2011
 02.11.2011
@@ -842,6 +856,7 @@ Elément touché
 19.12.2014
 19.12.2014
 19.12.2014
+02.04.2019
 
 Acte
 Art. 33
@@ -886,6 +901,7 @@ Art. 54c
 Art. 54d
 Art. 55
 Art. 57
+Art. 5 al. 1
 
 Type de
 modification
@@ -930,6 +946,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 modifié
 modifié
 
@@ -980,21 +997,22 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.04.2019
 
 Source (ROF depuis 2002)
 BL/AGS 1996 f 651 / d 660
 ABL 1997/12
 2002_120
 2002_120
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
 2002_149
 2002_149
 2003_188
@@ -1009,7 +1027,7 @@ ABL 1997/12
 2007_084
 2007_084
 2007_084
-2007_107 + 2008_001
+2008_001
 2010_066
 2011_112
 2011_112
@@ -1025,17 +1043,18 @@ ABL 1997/12
 2014_103
 2014_103
 2014_103
+2019_023
 
 922.1
 
 Chasse – L
-
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4
 Art. 5
 Art. 5
+Art. 5 al. 1
 Art. 6
 Art. 11
 Art. 11
@@ -1100,6 +1119,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1127,6 +1147,7 @@ Adoption
 14.11.2002
 14.11.2002
 11.09.2007
+02.04.2019
 16.12.2003
 14.11.2002
 02.11.2011
@@ -1152,7 +1173,7 @@ Adoption
 16.12.2003
 16.12.2003
 16.12.2003
-14.11.2007
+08.01.2008
 11.12.2002
 16.12.2003
 11.12.2002
@@ -1175,6 +1196,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2008
+01.04.2019
 01.01.2004
 01.01.2003
 01.01.2012
@@ -1220,32 +1242,33 @@ BL/AGS 1996 f 651 / d 660
 2002_120
 2002_120
 2007_084
+2019_023
 2003_188
-2002_120 (d)
+2002_120
 2011_112
 2012_084
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
 2007_084
 2011_112
 2011_112
 2007_084
 2003_188
-2002_120 (d)
+2002_120
 ABL 1997/12
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
+2002_120
 2011_112
 2011_112
 2011_112
-2002_120 (d)
+2002_120
 2003_188
 2003_188
 2003_188
 2003_188
 2003_188
-2007_107 + 2008_001
+2008_001
 2002_149
 2003_188
 2002_149
@@ -1255,7 +1278,7 @@ ABL 1997/12
 2014_103
 2014_103
 2014_103
-2002_120 (d)
+2002_120
 2010_066
 2014_103
 2014_103
