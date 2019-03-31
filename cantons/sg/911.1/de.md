@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/2469/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/2524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EG-ZGB)
 
-vom 03.07.1911 (Stand 01.01.2019)
+vom 03.07.1911 (Stand 01.04.2019)
 
 Der Grosse Rat des Kantons St.Gallen,
 
@@ -495,9 +495,9 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 57<sup>bis</sup>\* …
 
-###### Art. 58\* g) Kosten der Unterbringung (ZGB 310)
+###### Art. 58\* g) Kosten bei Unterbringung (ZGB 293)\*
 
-<sup>1</sup> Die Kosten der Unterbringung von Kindern in den Fällen von Art. 310 ZGB sind, wenn weder die Eltern noch das Kind sie bezahlen können, unter Vorbehalt der Unterstützungspflicht der Verwandten[^28], nach den Vorschriften des Sozialhilfegesetzes vom 27. September 1998[^29] zu tragen.
+<sup>1</sup> Die Kosten bei Unterbringung von Kindern sind, wenn weder die Eltern noch das Kind sie bezahlen können, unter Vorbehalt der Unterstützungspflicht der Verwandten[^28], nach den Bestimmungen in Art. 40a ff. des Sozialhilfegesetzes vom 27. September 1998[^29] zu tragen.\*
 
 ###### Art. 58<sup>bis</sup>\* III<sup>bis</sup>. Kinder- und Jugendhilfe (Art. 302 Abs. 3, und Art. 317 ZGB) 1. Politische Gemeinde
 
@@ -1321,6 +1321,8 @@ nGS GS 17, 429
 | Art. 57 | aufgehoben | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 57<sup>bis</sup> | aufgehoben | 31–53 | 11.01.1996 | *keine Angabe* |
 | Art. 58 | geändert | 39–63 | 01.04.2004 | *keine Angabe* |
+| Art. 58 | Artikeltitel geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 58, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 58<sup>bis</sup> | eingefügt | 33–104 | 27.09.1998 | *keine Angabe* |
 | Art. 58<sup>bis</sup> | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 58<sup>ter</sup> | eingefügt | 33–104 | 27.09.1998 | *keine Angabe* |
@@ -1873,6 +1875,8 @@ nGS GS 17, 429
 | 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 2. | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 5. | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 6. | eingefügt | 2018-062 |
+| 29.01.2019 | 01.04.2019 | Art. 58 | Artikeltitel geändert | 2019-024 |
+| 29.01.2019 | 01.04.2019 | Art. 58, Abs. 1 | geändert | 2019-024 |
 
 [^1]: Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^2]: ABl 1910 II, 353.
