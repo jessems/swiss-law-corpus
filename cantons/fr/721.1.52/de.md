@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.52/versions/5349/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.52/versions/5961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz
 
-vom 14.12.2009 (Fassung in Kraft getreten am 01.07.2014)
+vom 14.12.2009 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>2</sup> Das gegenwärtige Reservat und die ehemaligen Versuchsflächen bleiben der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL) für Forschungsarbeiten jederzeit zugänglich.
 
-<sup>3</sup> Für andere Forschungsarbeiten, die von Organisationen oder Privatpersonen im Reservat oder auf den ehemaligen Versuchsflächen durchgeführt werden, ist eine Sonderbewilligung des Amts für Wald, Wild und Fischerei erforderlich.
+<sup>3</sup> Für andere Forschungsarbeiten, die von Organisationen oder Privatpersonen im Reservat oder auf den ehemaligen Versuchsflächen durchgeführt werden, ist eine Sonderbewilligung des Amts für Wald und Natur erforderlich.
 
 ###### Art. 3 …
 
@@ -80,12 +80,14 @@ beschliesst:
 | 11.12.2012 | Art. 4 | geändert | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 3 | aufgehoben | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 4 | aufgehoben | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2009 | 01.01.2010 | 2009_139 |
+| Art. 2 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 4 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 4 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
