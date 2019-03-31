@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "fr"
-version: "2017-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/5929/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la zone de tranquillité de La Berra
 
-du 11.11.2013 (version entrée en vigueur le 01.12.2017)
+du 11.11.2013 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -53,7 +53,7 @@ Arrête:
 
 ###### Art. 5 Organisation de réunions sportives, de manifestations touristiques ou d'autres manifestations collectives
 
-<sup>1</sup> Pour la période du 1<sup>er</sup> décembre au 30 juin, une autorisation du Service des forêts et de la faune (ci-après: le Service) est nécessaire pour les courses pédestres et les courses d'orientation, pour les courses cyclistes, équestres, à skis ou en raquettes ainsi que pour les autres rassemblements festifs ou sportifs réunissant plus de 50 participants et qui se déroulent en tout ou en partie dans le périmètre de la zone de tranquillité.
+<sup>1</sup> Pour la période du 1<sup>er</sup> décembre au 30 juin, une autorisation du Service des forêts et de la nature (ci-après: le Service) est nécessaire pour les courses pédestres et les courses d'orientation, pour les courses cyclistes, équestres, à skis ou en raquettes ainsi que pour les autres rassemblements festifs ou sportifs réunissant plus de 50 participants et qui se déroulent en tout ou en partie dans le périmètre de la zone de tranquillité.
 
 <sup>2</sup> De telles manifestations ne peuvent être admises que si elles se déroulent sur les itinéraires autorisés et si elles ne compromettent pas les buts de protection de la zone de tranquillité.
 
@@ -114,7 +114,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Périmètre de la zone de tranquillité de la Berra et réseau d’itinéraires autorisés pour les activités de loisirs (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/125)
+- [Annexe 1: Périmètre de la zone de tranquillité de la Berra et réseau d’itinéraires autorisés pour les activités de loisirs (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/651)
 - [Annexe 2: ...](#)
 - [Annexe 3: ...](#)
 
@@ -134,6 +134,7 @@ Arrête:
 | 28.11.2017 | Annexe 1 | contenu modifié | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Annexe 2 | abrogé | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Annexe 3 | abrogé | 01.12.2017 | 2017_105 |
+| 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -143,6 +144,7 @@ Arrête:
 | Art. 2 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 3 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 5 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12 | modifié | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12a | introduit | 28.11.2017 | 01.12.2017 | 2017_105 |
