@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/79870/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/79872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Gesetz über die Gebäudeversicherung,
 Brandverhütung, Feuerwehr und
 Elementarschadenhilfe
 (Gebäudeversicherungsgesetz)
-Vom 24. September 1972 (Stand 1. Januar 2018)
+Vom 24. September 1972 (Stand 1. April 2019)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 71 der Kantonsverfassung vom 23. Oktober 1887 1)
+gestützt auf Artikel 71 der Kantonsverfassung vom 23. Oktober 18871)
 nach Kenntnisnahme von Bericht und Antrag des Regierungsrates vom
 24. August 19712)
 beschliesst:
@@ -38,7 +38,6 @@ Die Direktion3) der Gebäudeversicherung wird, soweit dieses Gesetz nicht
 Ausnahmen vorsieht, von der übrigen Staatsverwaltung unabhängig geführt.
 § 3
 Mittel
-1
 Die Leistungen der Gebäudeversicherung werden bestritten aus:*
 a)
 Versicherungsprämien;
@@ -52,6 +51,9 @@ e)
 Zuwendungen;
 f)
 wenn nötig aus der Deckungsreserve.
+
+1
+
 1)
 2)
 3)
@@ -65,13 +67,14 @@ GS 85, 945
 1
 
 618.111
-2
-
-Die Mittel der Gebäudeversicherung sind zur Erfüllung der gesetzlich vorgeschriebenen Zwecke und für die Abgabe an den Staat zu verwenden.*
+Die Mittel der Gebäudeversicherung sind zur Erfüllung der gesetzlich
+vorgeschriebenen Zwecke und für die Abgabe an den Staat zu verwenden.*
 3
 Für die Verbindlichkeiten haftet ausschliesslich das Vermögen der Gebäudeversicherung.
 4
 Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen.
+2
+
 § 4
 Anstaltsorgane
 1
@@ -88,7 +91,6 @@ die Schätzungskommissionen.
 Soweit die Befugnisse der Organe nicht durch Gesetz oder durch Verordnung festgelegt sind, werden sie in einem Geschäftsreglement geregelt.
 § 5
 Verwaltungskommission
-1
 Der Regierungsrat ernennt unter Berücksichtigung der interessierten
 Kreise eine Verwaltungskommission von 9 Mitgliedern. Den Vorsitz führt
 der Vorsteher des vom Regierungsrat bezeichneten Departements beziehungsweise dessen Stellvertreter.
@@ -99,13 +101,15 @@ zu, soweit sie nicht einem anderen Anstaltsorgan übertragen werden.*
 3
 Die Verwaltungskommission stellt dem Regierungsrat für alle ihm durch
 das Gesetz zugewiesenen Aufgaben und für Wahlen von Beamten mit
-leitender Funktion Antrag. Sie erlässt die für die Geschäftsführung der Gebäudeversicherung erforderlichen Reglemente.*
+leitender Funktion Antrag. Sie erlässt die für die Geschäftsführung der
+Gebäudeversicherung erforderlichen Reglemente.*
 4
 Der Direktor nimmt an den Sitzungen mit beratender Stimme teil und ist
 für die Protokollierung der Verhandlungen besorgt. Er hat das Recht, Anträge zu stellen.*
+1
+
 § 6
 Direktion*
-1
 Dem Direktor obliegt die Geschäftsführung. Er vertritt die Gebäudeversicherung und trifft Verfügungen nach diesem Gesetz und dem Geschäftsreglement oder nach Anordnung der Verwaltungskommission. Die Unterschriftenberechtigung wird durch die Verwaltungskommission geregelt.
 Bei Fragen von grundsätzlicher Bedeutung hat der Direktor die Stellungnahme der Verwaltungskommission einzuholen.
 2
@@ -114,12 +118,8 @@ Der Regierungsrat teilt dem Direktor das nötige technische und kaufmännische P
 Der Direktor und das Personal unterstehen dem Gesetz über das Staatspersonal.
 4
 …*
-§ 7
-Kontrollstelle
 1
-Kontrollstelle ist die kantonale Finanzkontrolle. Sie prüft die Kassen- und
-Buchführung zuhanden der Verwaltungskommission nach den für die
-Staatsrechnung massgebenden Vorschriften.
+
 1)
 
 2
@@ -127,9 +127,14 @@ Staatsrechnung massgebenden Vorschriften.
 Bezeichnung im ganzen Erlass vom 7. Februar 1999.
 
 618.111
+§ 7
+Kontrollstelle
+1
+Kontrollstelle ist die kantonale Finanzkontrolle. Sie prüft die Kassen- und
+Buchführung zuhanden der Verwaltungskommission nach den für die
+Staatsrechnung massgebenden Vorschriften.
 § 8*
 Schätzungskommissionen
-1
 Die Schätzungskommissionen bestehen aus einem Schätzungspräsidenten
 der Gebäudeversicherung und 2 Schätzern. Jeder Schätzungspräsident
 kann mehreren Schätzungskommissionen vorstehen und in allen als Stellvertreter amten.
@@ -146,7 +151,9 @@ die Schadenabschätzung (§ 41);
 c)
 die Ablehnung des Entschädigungsanspruches.
 4
-In Bagatellfällen ist ein Schätzungspräsident zur Stellung des Antrages allein zuständig.
+In Bagatellfällen ist ein Schätzungspräsident zur Stellung des Antrages
+allein zuständig.
+1
 
 1.2. Rechtsschutz und Aufsicht*
 § 9*
@@ -154,7 +161,6 @@ In Bagatellfällen ist ein Schätzungspräsident zur Stellung des Antrages allei
 …
 
 § 10* Rechtsmittel
-1
 Gegen Verfügungen der Direktion kann der Eigentümer innert 10 Tagen
 schriftlich Verwaltungsgerichtsbeschwerde oder Beschwerde erheben.*
 2
@@ -173,14 +179,16 @@ Die Verwaltungskommission entscheidet über Beschwerden gegen alle
 4
 Entscheide der Verwaltungskommission können nach den Vorschriften
 des Verwaltungsrechtspflegegesetzes an das Verwaltungsgericht weitergezogen werden.
+1
+
 § 11
 Aufsichtsorgane
-1
 Die Gebäudeversicherung untersteht der Aufsicht des Regierungsrates.
 2
 Dem Kantonsrat ist jährlich mit dem Antrag des Regierungsrates der Geschäftsbericht zur Genehmigung zu unterbreiten.
 3
 Das Verwaltungsjahr fällt mit dem Kalenderjahr zusammen.
+1
 
 3
 
@@ -188,7 +196,6 @@ Das Verwaltungsjahr fällt mit dem Kalenderjahr zusammen.
 1.3. Versicherungsleistungen
 § 12
 Ersatzleistungen bei Gebäudeschäden
-1
 Die Gebäudeversicherung leistet Ersatz für Schäden, die an versicherten
 Gebäuden entstehen durch:
 a)*
@@ -208,6 +215,8 @@ Löscharbeiten oder andere Massnahmen, die von zuständigen Organen zur Verhinde
 g)
 Luftfahrzeuge und andere Flugkörper, soweit eine gesetzliche oder
 vertragliche Haftpflicht nicht in Anspruch genommen werden kann.
+1
+
 § 13
 Weitere Entschädigungen
 1
@@ -218,7 +227,8 @@ Räumung von Gebäudeschutt oder von eingedrungenem Schutt im
 Innern des Gebäudes und, allenfalls zusammen mit weiteren Interessierten, für Schutzmassnahmen zur Verhütung weiteren Schadens
 (Notdach, Stützen usw.) zu übernehmen;
 b)
-in Notlagen auf Gesuch hin Ersatz zu leisten für Schäden, die ein Gebäudeeigentümer während einer Dauer von längstens einem Jahr
+in Notlagen auf Gesuch hin Ersatz zu leisten für Schäden, die ein
+Gebäudeeigentümer während einer Dauer von längstens einem Jahr
 dadurch erleidet, dass er eigene Wohnräume wegen eines Ereignisses nach § 12 ganz oder teilweise nicht mehr benützen kann;
 c)
 Ersatz zu leisten für die durch Lösch-, Rettungs- oder Sicherungsmassnahmen an unbeweglichen Sachen (Kulturen, Gartensockeln,
@@ -226,9 +236,8 @@ Geländern usw.) entstehenden Sachschäden. Angemessen vergütet
 werden auch die Rettungskosten zum Schutze des versicherten Gebäudes und Gebäudeareals;
 d)
 bei den unter § 12 litera e erwähnten Schadenereignissen und bei
-Brand auch die Schäden und Räumungskosten auf dem Gebäudeareal bis auf eine Distanz von 8 Metern von der Aussenwand des versicherten Gebäudes zu entschädigen. Ausgenommen sind Schäden
-wegen Frost, Hagel, Schneelast, Schneerutschung, Nässe, Trockenheit
-oder Sturmwind.
+Brand auch die Schäden und Räumungskosten auf dem Gebäudeareal bis auf eine Distanz von 8 Metern von der Aussenwand des
+versicherten Gebäudes zu entschädigen. Ausgenommen sind Schäden wegen Frost, Hagel, Schneelast, Schneerutschung, Nässe, Trockenheit oder Sturmwind.
 
 4
 
@@ -236,7 +245,8 @@ oder Sturmwind.
 § 14
 Nicht ersatzpflichtige Elementarschäden
 1
-Ausgeschlossen sind Elementarschäden nach den §§ 12 litera e und 13 litera d, die unmittelbar oder mittelbar zurückzuführen sind auf:
+Ausgeschlossen sind Elementarschäden nach den §§ 12 litera e und 13
+litera d, die unmittelbar oder mittelbar zurückzuführen sind auf:
 a)
 erkennbar schlechten Baugrund, ungenügende Fundamente, fehlerhafte Ausführung, mangelhaften Unterhalt der Gebäude und künstlich hervorgerufene Grundwasser- und Erdbewegungen;
 b)
@@ -259,23 +269,26 @@ oder teilweise in die Versicherung einzubeziehen.*
 1.4. Versicherungspflicht
 § 16
 Obligatorium
-1
 Für Gebäude auf dem Gebiet des Kantons Solothurn ist die Versicherung
 obligatorisch.
+
+1
+
 § 17
 Gebäudebegriff
-1
 Als Gebäude im Sinne dieses Gesetzes ist jedes nicht bewegliche Erzeugnis der Bautätigkeit zu betrachten, das einen gedeckten und benützbaren
 Raum birgt und zum Zwecke des dauernden Verbleibens erstellt ist. Die
 Vollzugsverordnung regelt die Versicherung von gebäudeähnlichen Bauten. Vorbehalten bleibt § 18.
 2
 Zu versichern sind in Form einer Bauversicherung zum steigenden Wert
 auch sämtliche Neubauten sowie Um- oder Anbauten an bestehenden Gebäuden mit baulicher Wertvermehrung.
-§ 18* Nichtaufnahme in die Versicherung
 1
+
+§ 18* Nichtaufnahme in die Versicherung
 In die Versicherung werden nicht aufgenommen:
 a)
-Bauten, die ohne Absicht bleibender. Verbindung mit dem Boden erstellt worden sind (Hütten, Buden, Baracken usw.);
+Bauten, die ohne Absicht bleibender. Verbindung mit dem Boden
+erstellt worden sind (Hütten, Buden, Baracken usw.);
 b)
 Gebäude unter einem von der Verwaltungskommission festgesetzten Versicherungswert.
 2
@@ -283,12 +296,13 @@ Gegen Verfügungen der Direktion über Aufnahme oder Nichtaufnahme
 von Bauten in die Versicherung kann innert 10 Tagen Beschwerde an die
 Verwaltungskommission erhoben werden.
 
+1
+
 5
 
 618.111
 § 19
 Ausschluss von der Versicherung
-1
 Versicherte Gebäude können von der Versicherung ausgeschlossen werden, wenn Mängel irgendwelcher Art, die eine wesentliche Erhöhung der
 Schadengefahr einschliessen, auf erfolgte Aufforderung nicht behoben
 werden.
@@ -303,9 +317,10 @@ innert 10 Tagen seit Zustellung der Verfügung das Beschwerderecht an die
 Verwaltungskommission.
 5
 Die Versicherung erlischt nach eingetretener Rechtskraft der Ausschlussverfügung. Grundpfandgläubigern gegenüber bleibt die Gebäudeversicherung jedoch noch während weiteren 2 Jahren zur Ausrichtung der Entschädigung im Schadenfalle verpflichtet.
+1
+
 § 20
 Ausschluss der Doppelversicherung
-1
 Gebäude, die obligatorisch versichert werden müssen, dürfen gegen die
 in § 12 bezeichneten Gefahren nicht mehrfach versichert werden.
 2
@@ -316,28 +331,37 @@ der Grundpfandgläubiger, soweit sie nicht aus einer anderweitigen Versicherung 
 Bei den in § 13 aufgezeichneten Risiken haftet die Gebäudeversicherung
 subsidiär.
 
+1
+
 1.5. Schätzung und Versicherung der Gebäude
 § 21
 Gegenstand der Schätzung und Versicherung
 1
 Gegenstand der Schätzung und Versicherung sind alle Gebäudebestandteile und alle dem Gebäudeeigentümer gehörenden, in der Vollzugsverordnung näher zu umschreibenden Gegenstände und Einrichtungen, die,
-ohne einen notwendigen Bestandteil des Gebäudes zu bilden, doch zu seinem Ausbau gehören und ohne grösseren Wertverlust oder bauliche Beschädigung nicht entfernt werden können.
+ohne einen notwendigen Bestandteil des Gebäudes zu bilden, doch zu
+seinem Ausbau gehören und ohne grösseren Wertverlust oder bauliche
+Beschädigung nicht entfernt werden können.
+2
+Im Rahmen der Gebäudeschätzung erarbeiten die Schätzungskommissionen auch die Gebäudedaten für die Katasterschätzung. Die Gebäudeversicherung schliesst zu diesem Zweck mit dem Kantonalen Steueramt eine
+Leistungsvereinbarung ab, die durch den Kantonsrat zu genehmigen ist.*
 § 22
 Versicherung während dem Bau
 1
 Ein im Bau, Umbau oder Anbau befindliches Gebäude ist zur Kostenvoranschlagssumme der versicherten Gebäudebestandteile und Gegenstände
 zu versichern.
-
 6
 
 618.111
+Die örtlichen Baukommissionen haben der Gebäudeversicherung alle
+Baubewilligungen mitzuteilen. Die Direktion fordert hierauf den Bauherrn
+zum Abschluss einer Bauversicherung auf. Der an die Gebäudeversicherung
+zu richtenden schriftlichen Anmeldung sind genaue Pläne, eine Kostenzusammenstellung und eine Eigentumsbescheinigung beizulegen. Im Unterlassungsfall kann die Direktion die Bauversicherungssumme durch den
+Präsidenten der Schätzungskommission schätzen lassen.
+3
+Das fertig erstellte Gebäude ist durch den Eigentümer zur definitiven
+Versicherung anzumelden.
 2
 
-Die örtlichen Baukommissionen haben der Gebäudeversicherung alle Baubewilligungen mitzuteilen. Die Direktion fordert hierauf den Bauherrn
-zum Abschluss einer Bauversicherung auf. Der an die Gebäudeversicherung
-zu richtenden schriftlichen Anmeldung sind genaue Pläne, eine Kostenzusammenstellung und eine Eigentumsbescheinigung beizulegen. Im Unterlassungsfall kann die Direktion die Bauversicherungssumme durch den Präsidenten der Schätzungskommission schätzen lassen.
-3
-Das fertig erstellte Gebäude ist durch den Eigentümer zur definitiven Versicherung anzumelden.
 § 23* Gebäudeschätzung
 1
 Nach erfolgter Meldung nach § 22 Absatz 3 nimmt die Schätzungskommission unter Benachrichtigung des Gebäudeeigentümers die definitive
@@ -355,14 +379,16 @@ a) Arten
 1
 Im Schätzungsverfahren sind der Neuwert und der Zeitwert des versicherten Gebäudes auf einheitlicher Grundlage festzustellen.
 2
-Als Neuwert gelten die Kosten, die für die Neuerstellung des einzuschätzenden Gebäudes zur Zeit der Schätzung (inbegriffen Architekten- und Ingenieurhonorar) erforderlich wären.
+Als Neuwert gelten die Kosten, die für die Neuerstellung des einzuschätzenden Gebäudes zur Zeit der Schätzung (inbegriffen Architekten- und
+Ingenieurhonorar) erforderlich wären.
 3
 Als Zeitwert gilt der Neuwert unter Abzug der seit der Erstellung wegen
 Alters, Abnützung oder anderer Gründe eingetretenen Wertverminderung.
 § 25
 b) Bei Teilabbruch oder Teilschäden
-1
 Hat sich der Wert eines Gebäudes nach der Schätzung wegen Teilabbruches oder Teilschadens wesentlich vermindert, werden die Versicherungswerte verhältnismässig herabgesetzt.
+1
+
 § 26
 c) Bei Änderung der Baukosten
 1
@@ -387,11 +413,8 @@ das Gebäude zum Abbruch bestimmt ist.
 7
 
 618.111
-2
-
-Die bei Inkrafttreten dieses Gesetzes bereits eingeschätzten Gebäude gelten unter Vorbehalt von Absatz 1 mit der bisherigen Versicherungssumme
-als zum Neuwert versichert, sofern der Eigentümer auf eine Neuschätzung
-verzichtet.
+Die bei Inkrafttreten dieses Gesetzes bereits eingeschätzten Gebäude
+gelten unter Vorbehalt von Absatz 1 mit der bisherigen Versicherungssumme als zum Neuwert versichert, sofern der Eigentümer auf eine Neuschätzung verzichtet.
 3
 Fehlen die Voraussetzungen zu einer Neuwertversicherung, so unterliegen die versicherten Gebäude der Zeitwertversicherung.
 4
@@ -399,23 +422,29 @@ Die nach Inkrafttreten dieses Gesetzes eingeschätzten Neuwertversicherungen dü
 werden.
 5
 …*
+2
+
 § 28
-Inkrafttreten der Versicherung
+Beginn der Versicherung*
 1
-Die Haftung der Gebäudeversicherung beginnt:
-a)
-mit dem Eintreffen der Anmeldung des Schätzungsbegehrens:
-1.
-bei der Bauversicherung;
-2.
-bei einer vom Eigentümer wegen baulicher Wertvermehrung
-verlangten Erhöhung der Versicherung;
-3.
-bei einer vom Eigentümer verlangten Überprüfung auf Neuwertversicherung ;
-4.
-bei Neubauten.
-b)
-In allen übrigen Fällen nach vollzogener Schätzung.
+Die Versicherung beginnt:*
+a)*
+bei Vorliegen einer Baubewilligung mit Baubeginn;
+1.*
+…
+2.*
+…
+3.*
+…
+4.*
+…
+b)*
+für nicht bewilligte oder nicht bewilligungspflichtige Bauten oder
+bauliche Änderungen mit der Anmeldung;
+c)*
+mit der Einreichung eines Schätzungsbegehrens;
+d)*
+in den übrigen Fällen mit vollzogener Schätzung.
 § 29* Verwaltungsgerichtsbeschwerde
 1
 Der Eigentümer kann gegen die Einschätzungsverfügung der Direktion
@@ -426,27 +455,30 @@ erstinstanzliche Schätzung.
 § 30
 Ausstand der Schätzungsorgane
 1
-Die Ausstands- und Ablehnungsgründe des Gesetzes über die Gerichtsorganisation sind massgebend. Ausserdem hat sich ein Mitglied einer Schätzungskommission in Ausstand zu begeben, wenn es am Bau oder an der Finanzierung der zu schätzenden Objekte beteiligt war.
-§ 31
-Gebäudenummerierung
-1
-Der Eigentümer hat das versicherte Gebäude nach Weisung der Gebäudeversicherung und der Gemeinde zu nummerieren.*
-2
-Die Nummerierung steht unter der Kontrolle der Anstaltsorgane und
-Gemeindebehörden.
-3
-Die Gebäudeversicherung übernimmt bei neu aufgenommenen Gebäuden die Kosten für die Nummernschilder.*
-§ 32* Meldung an das Grundbuchamt
-1
+Die Ausstands- und Ablehnungsgründe des Gesetzes über die Gerichtsorganisation sind massgebend. Ausserdem hat sich ein Mitglied einer Schätzungskommission in Ausstand zu begeben, wenn es am Bau oder an der
+Finanzierung der zu schätzenden Objekte beteiligt war.
+§ 31*
+
+…
+
+§ 32* Meldung an das Grundbuchamt und die Einwohnergemeinden*
 Die Gebäudeversicherung meldet dem Grundbuchamt den Versicherungswert.
+2
+Sie teilt die eingeschätzten Gebäudeversicherungssummen oder deren
+Erhöhung infolge wertvermehrender Änderungen den Einwohnergemeinden mit, welche Gebühren auf dieser Basis erheben.*
+
+1
+
+§ 33
+Schätzungskosten
+Das Schätzungsverfahren ist kostenlos. Für das Rekursschätzungsverfahren sind die Grundsätze des Verwaltungsgerichtsverfahrens sinngemäss
+anwendbar (§§ 37ff. Verwaltungsrechtspflegegesetz).
+
+1
 
 8
 
 618.111
-§ 33
-Schätzungskosten
-1
-Das Schätzungsverfahren ist kostenlos. Für das Rekursschätzungsverfahren sind die Grundsätze des Verwaltungsgerichtsverfahrens sinngemäss anwendbar (§§ 37ff. Verwaltungsrechtspflegegesetz).
 § 34
 Pflichten des Versicherungsnehmers
 1
@@ -461,21 +493,21 @@ Vorschriften über die Brandverhütung beachten.
 1.6. Prämien und Reservefonds
 § 35
 Prämienpflicht
-1
 Der Versicherungsnehmer hat der Gebäudeversicherung für jedes Kalenderjahr vom zutreffenden Versicherungswert inklusive Anpassung nach
 § 26 Prämien zu entrichten. Die Verwaltungskommission kann eine Mindestprämie festsetzen. Besteht die Versicherung nur während eines Teils
-des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken entsteht kein Anspruch auf Prämienreduktion.*
+des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken
+entsteht kein Anspruch auf Prämienreduktion.*
 2
 Zahlungspflichtig ist, wer zur Zeit der Fälligkeit der Prämie Eigentümer
-ist. Wechselt dieser vor Bezahlung der Prämie, hat der neue Eigentümer
-den ganzen laufenden Jahresbetrag zu bezahlen. Gehört das Gebäude
-mehreren Personen, haften sie solidarisch. Bei Stockwerkeigentum ist die
-Gemeinschaft der Stockwerkeigentümer Prämienschuldnerin.
+ist. Wechseln die Eigentumsverhältnisse vor Bezahlung, können die ausstehenden Prämien auch von der neuen Eigentümerschaft eingefordert werden. Gehört das Gebäude mehreren Personen, haften sie solidarisch. Bei
+Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer Prämienschuldnerin.*
 3
 Ist die Pflicht zur Anzeige von Gefahrenerhöhungen vorsätzlich verletzt
 worden, werden die der Gebäudeversicherung entgangenen Prämien,
 höchstens 5 Jahresprämien, nachgefordert. Bei Gefahrenverminderung ist
-die bisherige Prämie bis zu dem Zeitpunkt zu entrichten, in dem der Ver sicherungsnehmer der Gebäudeversicherung die Änderung schriftlich anzeigt.*
+die bisherige Prämie bis zu dem Zeitpunkt zu entrichten, in dem der Versicherungsnehmer der Gebäudeversicherung die Änderung schriftlich anzeigt.*
+1
+
 § 35bis* Monopolabgabe
 1
 Die Gebäudeversicherung leistet jährlich eine Abgabe an die Staatskasse.
@@ -485,22 +517,24 @@ Diese beträgt 2% des Prämienertrages des Geschäftsvorjahres.
 Die Gebäudeversicherung beschafft sich die notwendigen Mittel vor allem durch Prämien und Beiträge an die Schadenverhütung und Schadenbekämpfung.*
 2
 Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um
-sämtliche Schäden zu vergüten, die Kosten für die Rückversicherung zu bezahlen, die erforderlichen Reserven zu äufnen und die Verwaltungskosten
-sowie die Abgabe an den Kanton zu decken.*
+sämtliche Schäden zu vergüten, die Kosten für die Rückversicherung zu
+bezahlen, die erforderlichen Reserven zu äufnen und die Verwaltungskosten sowie die Abgabe an den Kanton zu decken.*
 3
 Für Bauversicherungen, Kirchen und Kapellen wird eine reduzierte
 Grundprämie erhoben.
+
 9
 
 618.111
-4
-
 Die Verwaltungskommission erlässt einen Prämientarif nach anerkannten
 versicherungstechnischen Grundsätzen. Der Tarif berücksichtigt insbesondere Bauart und Zweckbestimmung der Gebäude, sowie den Schadenverlauf der einzelnen Gebäudekategorien und die Brandverhütungsmassnahmen.
 5
 Die Gebäudeeigentümer entrichten neben den Prämien zweckgebundene
 Beiträge an die Schadenverhütung und Schadenbekämpfung. Die Beiträge
-werden mit der Prämienrechnung erhoben und jährlich von der Verwaltungskommission festgelegt.*
+werden mit der Prämienrechnung erhoben und jährlich von der Verwaltungskommission festgelegt. Die Zahlungspflicht und Durchsetzung der
+Beitragsforderung richten sich nach §§ 35 und 39.*
+4
+
 § 37* Reservefonds
 1
 Die Gebäudeversicherung hat die ihren Verpflichtungen entsprechenden
@@ -509,61 +543,74 @@ im Maximum 4,5 Promille des Versicherungsbestandes betragen.
 § 38* Festsetzung des Prämiensatzes im Einzelfall
 1
 Die Festsetzung der Prämiensätze für die einzelnen Gebäude erfolgt
-durch die Direktion. Gegen ihre Verfügung kann nach § 10 bei der Verwal tungskommission Beschwerde eingereicht werden.
+durch die Direktion. Gegen ihre Verfügung kann nach § 10 bei der Verwaltungskommission Beschwerde eingereicht werden.
 § 39
-Fälligkeit der Prämie Prämienbezug Gesetzliches Pfandrecht
+Durchsetzung*
 1
-Die Teilprämie wird mit dem Beginn der Haftung der Gebäudeversicherung fällig; die Jahresprämie wird fällig mit dem Beginn des Versicherungsjahres (1. Januar).
+Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30
+Tagen zu bezahlen.*
 2
-Der Prämienbezug erfolgt durch die Direktion
+Der Prämienbezug erfolgt durch die Direktion.*
 3
-Die Prämienrechnungen, welche auf rechtskräftigen Einschätzungen und
-Prämienfestsetzungen beruhen, sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.
+Die rechtskräftige Prämienrechnung gilt als vollstreckbare Verfügung im
+Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 18891).*
 4
-Für die letzte verfallene Jahresprämie und für die Prämie des laufenden
-Jahres besteht ein allen eingetragenen Belastungen vorgehendes gesetzliches Pfandrecht.
+Für die Prämien besteht am Grundstück zugunsten der Gebäudeversicherung ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht im Sinne
+von Artikel 283 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19542).*
 
 1.7. Schadenermittlung
 § 40
 Anzeigepflicht Untersuchungsmassnahmen
-1
-Der Eigentümer oder sein Bevollmächtigter ist verpflichtet, den Eintritt eines Schadenereignisses sofort der Kantonspolizei oder der Gebäudeversicherung anzuzeigen. Werden Anzeigen aus Verschulden nach mehr als 5
+Der Eigentümer oder sein Bevollmächtigter ist verpflichtet, den Eintritt
+eines Schadenereignisses sofort der Kantonspolizei oder der Gebäudeversicherung anzuzeigen. Werden Anzeigen aus Verschulden nach mehr als 5
 Tagen seit Entdeckung des Schadens eingereicht, ist die Direktion zur Ablehnung des Entschädigungsanspruches berechtigt.
 2
 Nach Ablauf eines Jahres seit dem Schadenereignis werden keine Anzeigen mehr entgegengenommen und die Haftung der Gebäudeversicherung
 erlischt in jedem Fall.
 
+1
+
+1)
+2)
+
 10
 
+SR 281.1.
+BGS 211.1.
+
 618.111
+Die Polizeiorgane ordnen von Amtes wegen im Einvernehmen mit der
+Gebäudeversicherung und - so fern notwendig - unter Beizug von Fachleuten der Gebäudeversicherung oder von anerkannten wissenschaftlichen
+Fachorganen die erforderliche Untersuchung an. Besteht Verdacht eines
+Verbrechens, ist die Staatsanwaltschaft sofort zu benachrichtigen. Die Kosten der Untersuchung trägt die Gebäudeversicherung; in einem Strafverfahren gelten die Vorschriften der Strafprozessordnung. Über das Ergebnis
+der Untersuchung ist der Gebäudeversicherung Bericht zu erstatten.*
+
 3
 
-Die Polizeiorgane ordnen von Amtes wegen im Einvernehmen mit der
-Gebäudeversicherung und - so fern notwendig - unter Beizug von Fachleuten der Gebäudeversicherung oder von anerkannten wissenschaftlichen Fachorganen die erforderliche Untersuchung an. Besteht Verdacht eines Verbrechens, ist die Staatsanwaltschaft sofort zu benachrichtigen. Die Kosten
-der Untersuchung trägt die Gebäudeversicherung; in einem Strafverfahren
-gelten die Vorschriften der Strafprozessordnung. Über das Ergebnis der
-Untersuchung ist der Gebäudeversicherung Bericht zu erstatten.*
 § 41
 Schadenabschätzung; Verwaltungsgerichtsbeschwerde*
 1
 Die Schadenabschätzung ist kostenlos.
 2
 Gegen Verfügungen der Direktion betreffend Schadenabschätzungen
-kann der Eigentümer innert 10 Tagen Verwaltungsgerichtsbeschwerde erheben.*
+kann der Eigentümer innert 10 Tagen Verwaltungsgerichtsbeschwerde
+erheben.*
 § 42
 Nachträgliche Schäden
-1
 Wird ein Schaden festgestellt, der bei der Abschätzung nicht bemerkt
 worden ist, kann innert 30 Tagen seit Feststellung des Schadens, spätestens
 innert einem Jahr seit dem Schadenereignis, eine nochmalige Abschätzung
 verlangt werden.
+1
+
 § 43
 Verbot der Veränderung am Schadenobjekt
 1
 Bevor der Schaden ermittelt ist, darf an den beschädigten Objekten keine
 Veränderung vorgenommen werden, welche die Feststellung des Schadens
 oder seiner Ursache erschweren könnte, es sei denn, dass die Veränderung
-zur Verhütung weiteren Schadens oder aus Sicherheitsgründen von den zuständigen Organen angeordnet worden ist.
+zur Verhütung weiteren Schadens oder aus Sicherheitsgründen von den
+zuständigen Organen angeordnet worden ist.
 § 44
 
 Schadenermittlung
@@ -575,13 +622,13 @@ Unterliegt das Gebäude nicht der Neuwertversicherung, bemisst sich der
 Schaden nach dem Zeitwert.
 3
 Als Grundlage gelten die für die Prämienerhebung massgebenden Werte.
-Der Wert noch brauchbarer Brandüberreste ist zu mässigem Anschlag
-abzuziehen.
+Der Wert noch brauchbarer Brandüberreste ist zu mässigem Anschlag abzuziehen.
 4
 Bei Gebäuden, die zum Abbruch bestimmt waren, gilt der Abbruchwert
 als Grundlage der Schadenermittlung.
 5
-Beträgt der Zustandswert des Gebäudes oder einzelner Gebäudebestandteile bei Eintritt des Schadenfalles wegen Verwahrlosung, umweltbedingter Alterung und Schwächung des Materials oder Verwendung nicht geeigneter Materialien offensichtlich weniger als 50% des Neuwertes, beziehungsweise weniger als der eingeschätzte Zeitwert, wird der wirkliche Zustandswert entschädigt.*
+Beträgt der Zustandswert des Gebäudes oder einzelner Gebäudebestandteile bei Eintritt des Schadenfalles wegen Verwahrlosung, umweltbedingter Alterung und Schwächung des Materials oder Verwendung nicht geeigneter Materialien offensichtlich weniger als 50% des Neuwertes, beziehungsweise weniger als der eingeschätzte Zeitwert, wird der wirkliche
+Zustandswert entschädigt.*
 6
 Vollständig abgeschätzte Gebäudeteile dürfen nicht mehr verwendet
 werden .
@@ -595,27 +642,27 @@ den Schaden nachzuweisen.
 618.111
 § 46
 c) bei Teilschäden
-1
-Bei Teilschäden ist der Schaden nach dem Verhältnis des beschädigten Teiles zum gesamten Gebäude und dessen Schätzungssumme auszumitteln.
-Beträgt die Schadensumme weniger als 1/5 der Schätzungssumme, ist sie
-nach den Wiederherstellungskosten zu berechnen. Die Entschädigung ist
-bei einer Zeitwertversicherung um den sich durch die Wiederherstellung
+Bei Teilschäden ist der Schaden nach dem Verhältnis des beschädigten
+Teiles zum gesamten Gebäude und dessen Schätzungssumme auszumitteln. Beträgt die Schadensumme weniger als 1/5 der Schätzungssumme, ist
+sie nach den Wiederherstellungskosten zu berechnen. Die Entschädigung
+ist bei einer Zeitwertversicherung um den sich durch die Wiederherstellung
 ergebenden Mehrwert zu kürzen.
 2
 Sind die Wiederherstellungskosten im Vergleich zum entstandenen Schaden unverhältnismässig hoch, kann die Gebäudeversicherung im Einverständnis mit dem Eigentümer eine Minderwertentschädigung ausrichten
 und auf die Wiederherstellung verzichten.*
+1
 
 1.8. Schadenvergütung
 § 47
 Grundsatz Teuerungszuschläge
-1
 Soweit das Gesetz nichts anderes bestimmt, vergütet die Gebäudeversicherung den ermittelten Schaden.
 2
-Werden die Wiederherstellungskosten nicht von Gesetzes wegen vergütet
-(§ 46), wird zur Schadensumme für einen Teuerungsanstieg vom Beginn
+Werden die Wiederherstellungskosten nicht von Gesetzes wegen vergütet (§ 46), wird zur Schadensumme für einen Teuerungsanstieg vom Beginn
 des Schadenjahres bis zum Schadeneintritt ein prozentualer Zuschlag ausgerichtet. Dieser wird berechnet aus der Differenz der im Schadenjahr und
 der im folgenden Jahr in den Versicherungswerten erfassten Baukostenteuerung (§ 26), pro rata der massgebenden Zeit und aufgerundet auf
 ganze Monate.
+1
+
 § 48* Bemessung der weiteren Entschädigungen
 1
 Als Räumungskosten nach § 13 litera a sind die ausgewiesenen Kosten zu
@@ -633,7 +680,8 @@ Weitere Entschädigungen nach § 13 werden angemessen festgesetzt.
 Verlust des Schadenersatzanspruches
 1
 Ist gerichtlich festgestellt, dass der Eigentümer den Schaden durch eine
-als Verbrechen bezeichnete Handlung verursacht hat oder als Anstifter, Gehilfe oder Begünstiger beteiligt gewesen ist, hat er den Entschädigungsanspruch verwirkt.
+als Verbrechen bezeichnete Handlung verursacht hat oder als Anstifter,
+Gehilfe oder Begünstiger beteiligt gewesen ist, hat er den Entschädigungsanspruch verwirkt.
 2
 Dies gilt auch dann, wenn die strafrechtliche Verfolgung nicht möglich
 ist.
@@ -647,7 +695,9 @@ sein Verhalten erwachsenen Auslagen.
 § 50
 Kürzung der Entschädigung
 1
-Die Direktion ist berechtigt, die Entschädigungssumme in einem dem Grade des Verschuldens des Eigentümers entsprechenden Verhältnis, höchstens aber um 2/3 zu kürzen, wenn:
+Die Direktion ist berechtigt, die Entschädigungssumme in einem dem
+Grade des Verschuldens des Eigentümers entsprechenden Verhältnis,
+höchstens aber um 2/3 zu kürzen, wenn:
 a)
 der Eigentümer den Schaden grobfahrlässig verursacht oder die zu
 seiner Minderung geeigneten Massnahmen grobfahrlässig unterlassen hat;
@@ -668,15 +718,20 @@ der Schaden durch unbefugtes Eingreifen in die elektrischen Anlagen oder durch n
 festgesetzten Frist entstanden ist.
 § 51
 Schutz der Pfandgläubiger
-1
 Die teilweise oder gänzliche Verwirkung des Entschädigungsanspruches
 gilt nicht gegenüber dem Grundpfandgläubiger.
 2
 Im Falle der Zahlungsleistung gehen die Rechte des Grundpfandgläubigers auf die Gebäudeversicherung über.
+1
+
 § 52
 Keine Kürzung bei leichter Fahrlässigkeit
+Hat sich der Eigentümer einer leichten Fahrlässigkeit im Sinne des § 50
+litera b schuldig gemacht, oder hat eine der übrigen dort aufgeführten
+Personen den Schaden leichtfahrlässig verursacht, wird die Entschädigungssumme nicht gekürzt.
+
 1
-Hat sich der Eigentümer einer leichten Fahrlässigkeit im Sinne des § 50 li tera b schuldig gemacht, oder hat eine der übrigen dort aufgeführten Per sonen den Schaden leichtfahrlässig verursacht, wird die Entschädigungssumme nicht gekürzt.
+
 § 53*
 
 …
@@ -692,9 +747,12 @@ a)
 allfällig beanstandete Baumängel behoben sind;
 b)
 bei Total- oder Teilschäden über 1/5 des Versicherungswertes die
-Wiederherstellung mindestens in der Höhe des bisherigen Versicherungswertes erfolgt ist. Die Wiederherstellung ist in der Regel
-vom Eigentümer oder dessen Erben vorzunehmen. Wenn sie innerhalb des Kantons nicht am selben Standort erfolgt, ist das beschädigte Gebäude zuerst vollständig abzubrechen und zu entfernen. In
-der Höhe des Zeitwertes erfolgt die Auszahlung, wenn der Schadenplatz bis auf den Gebäudeüberrest geräumt ist;
+Wiederherstellung mindestens in der Höhe des bisherigen Versicherungswertes erfolgt ist. Die Wiederherstellung ist in der Regel vom
+Eigentümer oder dessen Erben vorzunehmen. Wenn sie innerhalb
+des Kantons nicht am selben Standort erfolgt, ist das beschädigte
+Gebäude zuerst vollständig abzubrechen und zu entfernen. In der
+Höhe des Zeitwertes erfolgt die Auszahlung, wenn der Schadenplatz
+bis auf den Gebäudeüberrest geräumt ist;
 
 13
 
@@ -731,8 +789,9 @@ nicht gelöschten Pfandschulden geht der Anspruch auf den nächstfolgenden über
 § 56
 Rückgriff
 1
-Drittpersonen sind der Gebäudeversicherung nach den zivilrechtlichen Bestimmungen des Obligationenrechtes und des Versicherungsvertragsgesetzes haftbar. Bei besonders leichtem Verschulden kann auf einen Rückgriff
-verzichtet werden.
+Für die ausgerichtete Entschädigung kann die Gebäudeversicherung auf
+die für den Schaden Verantwortlichen Rückgriff nehmen. Sie tritt im Umfang und zum Zeitpunkt ihrer Leistungen in die Rechte der versicherten
+Person ein.*
 § 57
 Rückforderung
 1
@@ -745,21 +804,22 @@ Schadenersatzleistung.
 1.9. Leistungen zur Schadenverhütung
 § 58
 Ausrichtung von Beiträgen
-1
 Zur Förderung der Brandverhütung, des Feuerwehrwesens und zur Unterstützung von Massnahmen, mit denen für versicherte Gebäude eine dauernde Verminderung der Feuers- und Elementarschadensgefahr bezweckt
 wird, richtet die Gebäudeversicherung Beiträge aus. Ausgenommen sind
 Beiträge an Uferschutzbauten.
 2
 …*
 
+1
+
 14
 
 618.111
-3
-
 Die Beitragsberechtigung und die Höhe der Beiträge werden durch die
 Vollzugsverordnung geregelt. Die Erfordernisse der Raumplanung sind zu
 beachten.
+
+3
 
 2. Brandverhütung und Feuerungsanlagen*
 2.1. Brandverhütung*
@@ -776,8 +836,9 @@ Allgemeine Pflicht im Umgang mit Feuer und Licht
 Jedermann hat im Umgang mit Feuer und Licht, beim Gebrauche feuerund explosionsgefährlicher Stoffe und bei der Verwendung von Apparaten, Maschinen, Motoren, elektrischen und anderen Einrichtungen die zur
 Vermeidung eines Brandausbruches oder einer Explosion notwendige Vorsicht walten zu lassen.
 2
-Familienvorstände, Vorsteher von Anstalten und Leiter von Betrieben haben für die Beachtung der Vorschriften über die Brandverhütung durch die
-ihnen unterstellten Personen zu sorgen.
+Familienvorstände, Vorsteher von Anstalten und Leiter von Betrieben
+haben für die Beachtung der Vorschriften über die Brandverhütung durch
+die ihnen unterstellten Personen zu sorgen.
 3
 In den Schulen sind die Kinder über die bestehenden Feuersgefahren und
 die notwendigen Verhaltungsmassnahmen aufzuklären.
@@ -791,7 +852,6 @@ Der Regierungsrat erlässt dem Stande der Technik angepasste Vorschriften über 
 Fachinstanzen ganz oder teilweise als verbindlich erklären.
 § 62
 Elektrische Installationen
-1
 Für die Erstellung, den Betrieb und die Instandhaltung elektrischer Einrichtungen jeder Art in den bei der Gebäudeversicherung versicherten Gebäuden gelten die einschlägigen bundesrechtlichen Bestimmungen und
 die sich darauf stützenden Vorschriften der Vollzugsverordnung.
 2
@@ -799,21 +859,28 @@ Die Direktion wacht darüber, dass die Kontrolle der Hausinstallationen
 durch die Energielieferanten ordnungsgemäss die Brandverhütung nach
 den bundesrechtlichen Bestimmungen umfasst.
 3
-Die Direktion überprüft ihrerseits die bei ihr versicherten elektrischen Einrichtungen auf das Bestehen von Brandgefahren.
+Die Direktion überprüft ihrerseits die bei ihr versicherten elektrischen
+Einrichtungen auf das Bestehen von Brandgefahren.
+
+1
+
 § 63
 Blitzschutzvorrichtungen
+Die Gebäudeversicherung prüft Gebäudeblitzschutzvorrichtungen und
+erlässt die notwendigen Verfügungen.
+
 1
-Die Gebäudeversicherung prüft Gebäudeblitzschutzvorrichtungen und erlässt die notwendigen Verfügungen.
+
 15
 
 618.111
 2
-
 Gebäudeblitzschutzvorrichtungen dürfen nur von fachkundigen Personen
 erstellt und instand gehalten werden, die von der Direktion hiezu ermächtigt worden sind.
 3
 Blitzeinschläge sind vom Gebäudeeigentümer der Gebäudeversicherung
 zu melden, auch wenn sie keinen Schaden angerichtet haben.
+
 § 64* Feuerschau
 1
 Die Gebäudeversicherung regelt die Feuerschau in den Gemeinden.
@@ -827,7 +894,6 @@ Der Eigentümer ist berechtigt, innert 10 Tagen seit Eröffnung der Verfügung z
 schriftlich Beschwerde einzureichen.
 § 66
 Zwangsweise Behebung der Mängel
-1
 Wird die Verfügung innert der festgesetzten Frist nicht befolgt, wird sie
 nach den §§ 83 ff. des Verwaltungsrechtspflegegesetzes vollstreckt.
 2
@@ -836,6 +902,7 @@ steht hiefür ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht
 zu, das jeder eingetragenen Belastung vorgeht.
 3
 Der Kostenentscheid ist einem Gerichtsurteil gleichgestellt.
+1
 
 2.2. Feuerungsanlagen*
 § 67
@@ -851,7 +918,8 @@ sind.*
 § 68* Sicherheitstechnische Wartung*
 1
 Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der
-Technik zu erfolgen. Sie besteht aus der Kontrolle und wenn nötig der Reinigung der Feuerungsanlage.*
+Technik zu erfolgen. Sie besteht aus der Kontrolle und wenn nötig der
+Reinigung der Feuerungsanlage.*
 2
 Mit der sicherheitstechnischen Wartung sollen Personensicherheit und
 Brandschutz garantiert werden.*
@@ -880,9 +948,7 @@ Anspruch auf Erteilung einer Zulassung.
 3
 Die zugelassenen Fachpersonen sind verpflichtet:
 a)
-zur Übernahme der sicherheitstechnischen Wartung im ganzen
-Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen
-Kosten;
+zur Übernahme der sicherheitstechnischen Wartung im ganzen Kanton, auch in abgelegenen Gebieten, zu verhältnismässigen Kosten;
 b)
 zur regelmässigen Aus- und Weiterbildung.
 4
@@ -894,7 +960,9 @@ Die Gebäudeversicherung führt eine öffentliche Liste der zugelassenen
 Fachpersonen.
 § 69ter* Dokumentations-, Mitwirkungs- und Meldepflicht
 1
-Die Anlageneigentümer müssen die sicherheitstechnische Wartung in geeigneter Weise dokumentieren und bei Bedarf belegen können. Sie werden dabei von der Fachperson unterstützt.
+Die Anlageneigentümer müssen die sicherheitstechnische Wartung in
+geeigneter Weise dokumentieren und bei Bedarf belegen können. Sie
+werden dabei von der Fachperson unterstützt.
 2
 Die Gebäudeversicherung kann die Einhaltung der Unterhaltspflicht prüfen und im Unterlassungsfall Massnahmen anordnen.
 3
@@ -917,7 +985,6 @@ Die Oberaufsicht über das gesamte Feuerwehrwesen übt der Regierungsrat aus.
 618.111
 § 71
 Orts- und Regionalfeuerwehren
-1
 Jede Gemeinde hat eine Feuerwehr zu organisieren und zu unterhalten.
 Sie hat für genügende und zweckdienliche Einrichtungen aufzukommen.
 Insbesondere hat sie dafür zu sorgen, dass die persönliche Ausrüstung und
@@ -931,13 +998,12 @@ Regierungsrates.
 Der Regierungsrat ist befugt, zur Erhöhung der Feuerwehrbereitschaft
 für mehrere Gemeinden die Schaffung von Regionalfeuerwehren oder
 andere Massnahmen anzuordnen und die von den Gemeinden zu erfüllenden Bedingungen festzulegen.
+1
+
 § 72
 Betriebsfeuerwehren
-1
-Die Verwaltungskommission kann einem privaten oder öffentlichen
-Betrieb die Organisation einer eigenen Feuerwehr gestatten.Wo es die
-Verhältnisse rechtfertigen, kann ein Betrieb verpflichtet werden, Feuerschutzvorkehren zu treffen oder eine eigene Feuerwehr zu organisieren
-und zu unterhalten.*
+Die Verwaltungskommission kann einem privaten oder öffentlichen Betrieb die Organisation einer eigenen Feuerwehr gestatten.Wo es die Verhältnisse rechtfertigen, kann ein Betrieb verpflichtet werden, Feuerschutzvorkehren zu treffen oder eine eigene Feuerwehr zu organisieren und zu
+unterhalten.*
 2
 Die Betriebsfeuerwehr ist in der Regel der Ortsfeuerwehr unterstellt und
 hat, wenn nötig, auch ausserhalb des Betriebes mitzuwirken. Die Verwaltungskommission entscheidet über Ausnahmefälle.*
@@ -945,12 +1011,15 @@ hat, wenn nötig, auch ausserhalb des Betriebes mitzuwirken. Die Verwaltungskomm
 Die Angehörigen der Betriebsfeuerwehr sind nach Möglichkeit aus dem
 Betriebsort zu rekrutieren. In Streitfällen entscheidet die Verwaltungskommission. Bei der Betriebsfeuerwehr eingeteilte Personen sind von der
 Dienstpflicht bei der Ortsfeuerwehr befreit.*
+1
+
 § 73
 Aufgabe der Feuerwehr
 1
 Die Feuerwehr hat bei Bränden, Explosionen, Hochwasser, Erdbeben,
 anderen Elementarereignissen, Katastrophen und dergleichen unverzüglich Hilfe zu leisten. Sie kann von der Gemeinde auch für den Einsatz bei
-Herznotfällen, für Bewachungsaufgaben und zur Unterstützung von Polizeiaktionen (Verkehrspolizei usw.) eingesetzt werden. Die Mitwirkung aufgrund anderer Gesetze bleibt vorbehalten.*
+Herznotfällen, für Bewachungsaufgaben und zur Unterstützung von Polizeiaktionen (Verkehrspolizei usw.) eingesetzt werden. Die Mitwirkung
+aufgrund anderer Gesetze bleibt vorbehalten.*
 2
 Die Hilfeleistung und der Einsatz bei Herznotfällen durch die Feuerwehr
 sind unentgeltlich. Bei Bewachungsaufgaben können die Dienstleistungskosten dem Veranstalter belastet werden.*
@@ -958,7 +1027,6 @@ sind unentgeltlich. Bei Bewachungsaufgaben können die Dienstleistungskosten dem
 Die Pflicht zur Hilfeleistung in andern Gemeinden und der Entschädigungsanspruch werden durch die Verwaltungskommission geregelt.
 § 74
 Beanspruchung von Sachen
-1
 Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken Liegenschaften, Gebäude und andere Sachen Dritter benützen.
 2
 Die Eigentümer der beanspruchten Sachen sind im Übungsfalle vorgängig
@@ -966,6 +1034,8 @@ und im Ernstfall so rasch wie möglich vom Feuerwehrkommandanten zu
 orientieren.
 3
 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
+
+1
 
 18
 
@@ -977,7 +1047,8 @@ Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche
 rechtswidrige Handlung oder Unterlassung nötig gemacht oder veranlasst
 haben, kann für alle Auslagen aus dem Einsatz Rückgriff genommen werden.
 2
-Die Gemeinde kann festlegen, dass die Kosten weiterer notwendiger Einsätze gedeckt werden durch:*
+Die Gemeinde kann festlegen, dass die Kosten weiterer notwendiger
+Einsätze gedeckt werden durch:*
 a)
 Personen, denen mit dem Einsatz bei Unglücksfällen (ausgenommen
 Brand-, Explosions- und Elementarereignisse sowie Katastrophen
@@ -1004,12 +1075,14 @@ Dienstpflicht
 Männer und Frauen sind in der Wohnsitzgemeinde feuerwehrdienstpflichtig.*
 2
 Die Feuerwehrdienstpflicht besteht in der persönlichen Leistung des Feuerwehrdienstes oder in der Bezahlung der Ersatzabgabe. Über die Art der
-Dienstpflicht entscheiden die für die Aushebung und Einteilung der Dienstpflichtigen zuständigen Gemeindebehörden. Für Dienstleistungen in einer
-Betriebsfeuerwehr gilt § 72 Absatz 3.
+Dienstpflicht entscheiden die für die Aushebung und Einteilung der
+Dienstpflichtigen zuständigen Gemeindebehörden. Für Dienstleistungen in
+einer Betriebsfeuerwehr gilt § 72 Absatz 3.
 § 77
 Dauer der Dienstpflicht
-1
-Die Feuerwehrdienstpflicht beginnt in dem Jahre, in welchem das 21. Altersjahr vollendet wird, und hört mit dem Jahre auf, in welchem das 42. Altersjahr vollendet wird.
+Die Feuerwehrdienstpflicht beginnt in dem Jahre, in welchem das 21.
+Altersjahr vollendet wird, und hört mit dem Jahre auf, in welchem das 42.
+Altersjahr vollendet wird.
 2
 Wo die Verhältnisse es erfordern, kann der Regierungsrat auf Antrag der
 Gemeinde die Dienstpflicht auf jüngere oder ältere Personen erstrecken.*
@@ -1018,16 +1091,19 @@ Ist die Einsatzbereitschaft der Feuerwehr nicht mehr gewährleistet, kann
 der Regierungsrat die geltende Dienstpflicht nach Anhörung der Gemeinde auf jüngere oder ältere Personen erstrecken.*
 4
 Für selbständige Betriebsfeuerwehren gelten die Absätze 1-3 sinngemäss.*
-§ 77bis* Befreiung von der Dienstpflicht
 1
+
+§ 77bis* Befreiung von der Dienstpflicht
 Von der persönlichen Feuerwehrdienstleistung und von der Bezahlung
 der Ersatzabgabe sind befreit:
 a)
 Schwangere;
 b)
 diejenige Person, die mindestens ein im eigenen Haushalt lebendes
-Kind bis zum vollendeten 15. Altersjahr allein oder vorwiegend
-betreut;
+Kind bis zum vollendeten 15. Altersjahr allein oder vorwiegend betreut;
+
+1
+
 19
 
 618.111
@@ -1044,12 +1120,13 @@ Der Regierungsrat kann Personen, die bei Brandfällen in die Lage kommen, amtlic
 Wer im Verlaufe eines Jahres von der Dienstpflicht befreit wird, hat die
 Ersatzabgabe für das ganze Jahr zu bezahlen, erhält sie jedoch anteilsmässig von der Gemeinde zurückerstattet.
 § 77ter* Befreiung vom persönlichen Feuerwehrdienst
-1
 Die Gemeinde kann in ihrem Feuerwehrreglement weitere Personen von
 der Leistung des persönlichen Feuerwehrdienstes, hingegen nicht von der
 Bezahlung der Ersatzabgabe befreien.
-§ 78* Ersatzpflicht
+
 1
+
+§ 78* Ersatzpflicht
 Wer nicht in einer Orts- oder anerkannten Betriebsfeuerwehr eingeteilt
 ist, hat, solange eine Dienstpflicht besteht, eine von der Gemeinde festzusetzende Ersatzabgabe zu bezahlen. Diese beträgt jährlich einen Prozentsatz der rechtskräftig eingeschätzten ganzen Staatssteuer. Gesondert veranlagte Staatssteuern sind dabei nicht zu berücksichtigen.
 1bis
@@ -1059,7 +1136,7 @@ abgabepflichtige Person am 31. Dezember ihren Wohnsitz hat.*
 …*
 2
 Die Ersatzabgabe beträgt im Minimum 10 Franken, im Maximum 150
-Franken. Die Verwaltungskommission kann das Minimum und das Maximum dem Stande der Teuerung anpassen. 1)*
+Franken. Die Verwaltungskommission kann das Minimum und das Maximum dem Stande der Teuerung anpassen.1)*
 3
 Ein ganzer oder teilweiser Erlass der Staatssteuer hat eine entsprechende
 Reduktion der Ersatzabgabe zur Folge.
@@ -1074,6 +1151,8 @@ eigenen Wohnsitz haben, schuldet jeder am Wohnsitz eine halbe Ersatzabgabe.*
 6
 Feuerwehrdienstpflichtige, die mit einem Partner, der nicht mehr dienstpflichtig oder nach § 77bis von der Dienstpflicht befreit ist, in ungetrennter
 Ehe oder eingetragener Partnerschaft leben, bezahlen eine halbe Ersatzabgabe.*
+1
+
 § 79*
 
 1)
@@ -1102,28 +1181,28 @@ Sämtliche Funktionsbezeichnungen gelten in gleicher Weise für Männer
 und Frauen.*
 § 81
 Kurse
-1
 Zur Förderung des Feuerwehrwesens organisiert die Gebäudeversicherung Kurse. Art und Dauer der Kurse werden in der Vollzugsverordnung
 geregelt.
+
+1
 
 4. Elementarschadenhilfe
 § 82
 Katastrophenhilfe
 1
 Für die bei Katastrophen zu treffenden Massnahmen sowie für die Deckung der daraus entstehenden Kosten gelten die Bestimmungen des Gesetzes über vorsorgliche Massnahmen für den Fall von Katastrophen und
-kriegerischen Ereignissen (Katastrophengegesetz) vom 5. März 1972 1).
+kriegerischen Ereignissen (Katastrophengegesetz) vom 5. März 19721).
 § 83
 Elementarschadenfonds
 1
-Der Gebäudeversicherung wird ein von ihr zu verwaltender Fonds für Hilfe bei nicht versicherbaren Elementarschäden angeschlossen, wofür jährlich separat Rechnung abzulegen ist. An diesen Fonds haben sich der Staat
-mit 50%, die Gebäudeversicherung mit 25% und die Einwohnergemeinden
-mit 25% zu beteiligen. Der Anteil der einzelnen Gemeinden wird vom Regierungsrat nach Finanzausgleichsgrundsätzen festgelegt.
+Der Gebäudeversicherung wird ein von ihr zu verwaltender Fonds für
+Hilfe bei nicht versicherbaren Elementarschäden angeschlossen, wofür
+jährlich separat Rechnung abzulegen ist. An diesen Fonds haben sich der
+Staat mit 50%, die Gebäudeversicherung mit 25% und die Einwohnergemeinden mit 25% zu beteiligen. Der Anteil der einzelnen Gemeinden wird
+vom Regierungsrat nach Finanzausgleichsgrundsätzen festgelegt.
 2
 Der Fonds ist durch entsprechende Beiträge der Beteiligten zu äufnen.
-Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Franken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen
-Höhe zu entrichten. Erreicht der Fonds einen Bestand von über 600000
-Franken, kann der Regierungsrat nach Anhören der beteiligten Kreise die
-weitere Beitragsleistung reduzieren oder vorübergehend aufheben.
+Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Franken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen Höhe zu entrichten. Erreicht der Fonds einen Bestand von über 600000 Franken, kann der Regierungsrat nach Anhören der beteiligten Kreise die weitere Beitragsleistung reduzieren oder vorübergehend aufheben.
 3
 Ergeben sich wegen ausserordentlicher Katastrophenfälle Fehlbeträge, ist
 der Regierungsrat berechtigt, seitens des Staates Vorschüsse an den Fonds
@@ -1138,12 +1217,10 @@ BGS 122.151.
 618.111
 § 84
 Leistungen des Fonds
-1
 Der Fonds leistet Beiträge zur Linderung von Elementarschäden, soweit
 sie nicht versichert werden können. Es werden Schäden am Besitz natürlicher Personen sowie von Alp- und ähnlichen Genossenschaften, die der
 gemeinsamen Nutzung des Bodens dienen, berücksichtigt. Es können auch
-Schadenentschädigungen an private Anstalten gemeinnütziger Art
-gewährt werden.
+Schadenentschädigungen an private Anstalten gemeinnütziger Art gewährt werden.
 2
 Berücksichtigt werden auch Schadenfälle, deren Versicherung möglich
 wäre, für deren Nichtversicherung jedoch sehr triftige Gründe bestehen.
@@ -1153,6 +1230,8 @@ Die Leistungen des Fonds erfolgen in der Regel als Zuschuss zu den vom
 1 und 2 vorhanden sind.
 4
 Die Beitragsberechtigung und die obere und untere Grenze des anrechenbaren Schadens (Selbstbehalt und Franchise) regelt ein vom Regierungsrat zu erlassendes Reglement.
+1
+
 § 85
 Schadenursache
 1
@@ -1160,18 +1239,21 @@ Berücksichtigt werden die Schäden, die durch Hochwasser, Überschwemmungen, Uf
 ausserordentlichen Schneedruck und Sturmwind verursacht werden. Ausgenommen sind Schäden, die Frost, Hagel, Nässe, Trockenheit oder Schädlinge an Kulturen anrichten.
 § 86
 Beitragsberechtigte Objekte
-1
 Berücksichtigt werden nicht versicherbare Elementarschäden an Boden,
-Kulturen, Einfriedigungen, Durchlässen, Bodenleitungen, Stützmauern sowie an Wegen, Brücken, Ufern und Wasserversorgungen, soweit nicht der
-Kanton, Gemeinden oder Weggenossenschaften Werkträger sind. Schäden,
-die nach § 13 literae a-d von der Gebäudeversicherung entschädigt werden, sind ausgeschlossen. Ebenso werden Waldschäden nicht einbezogen.
+Kulturen, Einfriedigungen, Durchlässen, Bodenleitungen, Stützmauern
+sowie an Wegen, Brücken, Ufern und Wasserversorgungen, soweit nicht
+der Kanton, Gemeinden oder Weggenossenschaften Werkträger sind.
+Schäden, die nach § 13 literae a-d von der Gebäudeversicherung entschädigt werden, sind ausgeschlossen. Ebenso werden Waldschäden nicht einbezogen.
 2
 Die §§ 14 und 34 Absatz 2 sind sinngemäss anwendbar.
+1
+
 § 87
 Anmeldung der Schäden
-1
 Nicht versicherbare Elementarschäden sind zuhanden des «Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden» und des
 kantonalen Elementarschadenfonds im gleichen Verfahren wie die versicherten Elementarschäden an Gebäuden zu melden.
+1
+
 § 88
 Abschätzung der Schäden
 1
@@ -1180,36 +1262,30 @@ Fonds. Das Abschätzungsverfahren wird im Reglement des Regierungsrates
 geregelt.
 § 89
 Festlegung der Beitragsleistungen
-1
 Die Verwaltungskommission der Gebäudeversicherung setzt die Beiträge
 an die Geschädigten aufgrund der Abschätzungsergebnisse fest. Die Beiträge dürfen unter Anrechnung der Beiträge Dritter und des Schweizerischen Fonds 80% des effektiven Schadens nicht übersteigen.
+1
 
 22
 
-5. Strafbestimmungen
-
 618.111
-
+5. Strafbestimmungen
 § 90
 Straftatbestände und Strafandrohungen
-1
 Auf Antrag der Direktion ist zu bestrafen:
 a)
-wer
-als
-Gebäudeeigentümer
-Doppelversicherungsverträge
-abschliesst, mit einer Busse von 20-500 Franken;
+wer als Gebäudeeigentümer Doppelversicherungsverträge abschliesst, mit einer Busse von 20-500 Franken;
 b)
 wer die ihm obliegende Gebäudenummerierung nicht oder nicht
 weisungsgemäss vornimmt, mit einer Busse von 20-50 Franken;
 c)
-wer ein Schadenereignis nicht innert der vorgeschriebenen Frist meldet, mit einer Busse von 20-100 Franken;
+wer ein Schadenereignis nicht innert der vorgeschriebenen Frist
+meldet, mit einer Busse von 20-100 Franken;
 d)
 wer dem Verbot der Veränderung am Schadenobjekt zuwiderhandelt, mit einer Busse von 100-600 Franken;
 e)
 wer den Vorschriften des § 60 Absatz 1 über die allgemeine Pflicht
-im Umgang mit Feuer und Licht und des § 61 Absatz 1 über die Er stellung und den Unterhalt des Gebäudes zuwiderhandelt, mit einer
+im Umgang mit Feuer und Licht und des § 61 Absatz 1 über die Erstellung und den Unterhalt des Gebäudes zuwiderhandelt, mit einer
 Busse von 30-400 Franken;
 f)
 wer den §§ 62 und 63 über die elektrischen Installationen und die
@@ -1223,13 +1299,14 @@ h)
 wer sich weigert, die notwendigen Russungen vornehmen zu lassen,
 mit einer Busse von 20-100 Franken;
 i)
-wer vorsätzlich einem Aufgebot zum Besuch eines von der Gebäudeversicherung organisierten Feuerwehrkurses nicht Folge leistet, mit
-einer Busse von 20-100 Franken.
+wer vorsätzlich einem Aufgebot zum Besuch eines von der Gebäudeversicherung organisierten Feuerwehrkurses nicht Folge leistet,
+mit einer Busse von 20-100 Franken.
+
+1
 
 6. Schlussbestimmungen
 § 91
 Aufhebungsbestimmungen
-1
 Durch dieses Gesetz werden aufgehoben:
 a)
 das Gesetz über die Gebäudeversicherung und Feuerpolizei vom
@@ -1237,14 +1314,17 @@ das Gesetz über die Gebäudeversicherung und Feuerpolizei vom
 Vollzugs- und Ausführungsbestimmungen;
 b)
 allfällige weitere Bestimmungen anderer Gesetze und Verordnungen, die mit diesem Gesetz in Widerspruch stehen.
+
+1
+
 § 92
 Gemeindereglemente
-1
 In Ausführung dieses Gesetzes haben die Gemeinden die erforderlichen
 Reglemente zu erlassen oder die bestehenden zu revidieren.
 2
 Die Gemeindereglemente und die Reglemente der Betriebsfeuerwehren
 unterliegen der Genehmigung durch das zuständige Departement.*
+1
 
 1)
 
@@ -1255,20 +1335,24 @@ GS 77, 231.
 618.111
 § 93
 Vollzugsverordnung
-1
 Der Regierungsrat erlässt eine Vollzugsverordnung.
+
+1
+
 § 94* Übergangsbestimmungen
 1
 Bei Bedarf erlässt der Regierungsrat weitere Übergangsbestimmungen.
 2
-Für die Schadenvergütung gilt das im Zeitpunkt der Entdeckung des Schadens geltende Recht.
+Für die Schadenvergütung gilt das im Zeitpunkt der Entdeckung des
+Schadens geltende Recht.
 3
 Bei Inkrafttreten des Gesetzes bereits erhobene Rechtsmittel sind von der
 nach bisherigem Recht zuständigen Instanz zu beurteilen.
 § 95
 Inkrafttreten
-1
 Das Gesetz tritt nach Annahme durch das Volk am 1. Januar 1973 in Kraft.
+
+1
 
 24
 
@@ -1338,7 +1422,6 @@ Element
 11.04.2000
 05.11.2003
 24.06.2004
-24.06.2004
 
 01.01.1987
 01.01.1987
@@ -1381,7 +1464,6 @@ Element
 01.08.2000
 01.08.2000
 01.08.2000
-01.08.2005
 01.08.2005
 01.08.2005
 
@@ -1428,7 +1510,6 @@ Titel 1.2.
 § 78 Abs. 2
 § 40 Abs. 3
 §9
-§ 10 Abs. 1
 
 Änderung
 geändert
@@ -1480,7 +1561,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 GS Fundstelle
 -
@@ -1492,13 +1572,16 @@ Beschluss
 24.06.2004
 24.06.2004
 24.06.2004
+24.06.2004
 
 Inkrafttreten
 01.08.2005
 01.08.2005
 01.08.2005
+01.08.2005
 
 Element
+§ 10 Abs. 1
 § 10 Abs. 2
 § 29
 § 41
@@ -1630,20 +1713,27 @@ Titel 2.2.
 10.05.2017
 10.05.2017
 10.05.2017
+20.03.2019
+20.03.2019
 
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
 
 § 69 Abs. 1
 § 69 Abs. 2
 § 69bis
 § 69ter
+§ 21 Abs. 2
+§ 28
 
 26
 
 Änderung
+geändert
 geändert
 totalrevidiert
 Sachüberschrift
@@ -1693,6 +1783,9 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+Sachüberschrift
+geändert
 
 GS Fundstelle
 GS 2017, 22
@@ -1711,6 +1804,149 @@ GS 2017, 22
 GS 2017, 22
 GS 2017, 22
 GS 2017, 22
+GS 2019, 7
+GS 2019, 7
+
+618.111
+Beschluss
+20.03.2019
+20.03.2019
+20.03.2019
+
+Inkrafttreten
+01.04.2019
+01.04.2019
+01.04.2019
+
+20.03.2019
+
+01.04.2019
+
+20.03.2019
+
+01.04.2019
+
+20.03.2019
+
+01.04.2019
+
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Element
+§ 28 Abs. 1
+§ 28 Abs. 1, a)
+§ 28 Abs. 1, a),
+1.
+§ 28 Abs. 1, a),
+2.
+§ 28 Abs. 1, a),
+3.
+§ 28 Abs. 1, a),
+4.
+§ 28 Abs. 1, b)
+§ 28 Abs. 1, c)
+§ 28 Abs. 1, d)
+§ 31
+§ 32
+
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+§ 32 Abs. 2
+§ 35 Abs. 2
+§ 36 Abs. 5
+§ 39
+
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39 Abs. 4
+§ 56 Abs. 1
+
+Änderung
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+
+aufgehoben
+
+GS 2019, 7
+
+aufgehoben
+
+GS 2019, 7
+
+aufgehoben
+
+GS 2019, 7
+
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+eingefügt
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+
+27
 
 618.111
 * Änderungstabelle - Nach Artikel
@@ -1753,122 +1989,82 @@ Titel 1.2.
 § 12 Abs. 1, e)
 § 15 Abs. 2
 § 18
+§ 21 Abs. 2
 § 23
 § 27 Abs. 5
+§ 28
+
+07.12.1986
+07.12.1986
+26.06.2007
+07.12.1986
+24.06.2004
+07.12.1986
+24.06.2004
+24.06.2004
+07.12.1986
+25.08.2010
+07.02.1999
+07.12.1986
+20.03.2019
+07.12.1986
+07.12.1986
+20.03.2019
+
+01.01.1987
+01.01.1987
+01.07.2007
+01.01.1987
+01.08.2005
+01.01.1987
+01.08.2005
+01.08.2005
+01.01.1987
+01.01.2011
+01.08.1999
+01.01.1987
+01.04.2019
+01.01.1987
+01.01.1987
+01.04.2019
+
+§ 28 Abs. 1
+§ 28 Abs. 1, a)
+§ 28 Abs. 1, a),
+1.
+§ 28 Abs. 1, a),
+2.
+§ 28 Abs. 1, a),
+3.
+§ 28 Abs. 1, a),
+4.
+§ 28 Abs. 1, b)
+§ 28 Abs. 1, c)
+§ 28 Abs. 1, d)
 § 29
+§ 31
 § 31 Abs. 1
 § 31 Abs. 3
 § 32
+§ 32
+
+20.03.2019
+20.03.2019
+20.03.2019
+
+§ 32 Abs. 2
 § 35 Abs. 1
+§ 35 Abs. 2
 § 35 Abs. 3
-§ 35bis
-§ 36
-§ 36
 
-07.12.1986
-07.12.1986
-26.06.2007
-07.12.1986
-24.06.2004
-07.12.1986
-24.06.2004
-24.06.2004
-07.12.1986
-25.08.2010
-07.02.1999
-07.12.1986
-07.12.1986
-07.12.1986
-24.06.2004
-26.06.2007
-26.06.2007
-07.02.1999
-07.12.1986
-07.12.1986
-15.12.1998
-07.12.1986
-25.08.2010
+28
 
-01.01.1987
-01.01.1987
-01.07.2007
-01.01.1987
-01.08.2005
-01.01.1987
-01.08.2005
-01.08.2005
-01.01.1987
-01.01.2011
-01.08.1999
-01.01.1987
-01.01.1987
-01.01.1987
-01.08.2005
-01.07.2007
-01.07.2007
-01.08.1999
-01.01.1987
-01.01.1987
-01.01.1999
-01.01.1987
-01.01.2011
+GS Fundstelle
+-
 
-§ 36 Abs. 1
-§ 36 Abs. 2
-§ 36 Abs. 5
-§ 37
-§ 38
-§ 40 Abs. 3
-§ 41
-
-25.08.2010
-25.08.2010
-25.08.2010
-07.12.1986
-07.02.1999
-05.11.2003
-24.06.2004
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.1987
-01.08.1999
-01.08.2005
-01.08.2005
-
-§ 41 Abs. 2
-§ 44 Abs. 5
-§ 46 Abs. 2
-§ 48
-§ 53
-§ 54 Abs. 1
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 54 Abs. 4
-§ 54 Abs. 5
-
-24.06.2004
-26.06.2007
-07.12.1986
-07.12.1986
-07.12.1986
-26.06.2007
-07.12.1986
-26.06.2007
-26.06.2007
-26.06.2007
-
-01.08.2005
-01.07.2007
-01.01.1987
-01.01.1987
-01.01.1987
-01.07.2007
-01.01.1987
-01.07.2007
-01.07.2007
-01.07.2007
+01.04.2019
+01.04.2019
+01.04.2019
 
 Änderung
 geändert
@@ -1891,44 +2087,172 @@ geändert
 geändert
 geändert
 totalrevidiert
+eingefügt
 totalrevidiert
 aufgehoben
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
 Sachüberschrift
 geändert
 geändert
 geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
 aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 
-GS Fundstelle
+20.03.2019
+
+01.04.2019
+
+aufgehoben
+
+GS 2019, 7
+
+20.03.2019
+
+01.04.2019
+
+aufgehoben
+
+GS 2019, 7
+
+20.03.2019
+
+01.04.2019
+
+aufgehoben
+
+GS 2019, 7
+
+20.03.2019
+20.03.2019
+20.03.2019
+24.06.2004
+20.03.2019
+26.06.2007
+26.06.2007
+07.02.1999
+20.03.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.08.2005
+01.04.2019
+01.07.2007
+01.07.2007
+01.08.1999
+01.04.2019
+
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+
+20.03.2019
+07.12.1986
+20.03.2019
+07.12.1986
+
+01.04.2019
+01.01.1987
+01.04.2019
+01.01.1987
+
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+
+GS 2019, 7
+GS 2019, 7
 -
-
-27
 
 618.111
 Element
+§ 35bis
+§ 36
+§ 36
+
+Beschluss
+15.12.1998
+07.12.1986
+25.08.2010
+
+Inkrafttreten
+01.01.1999
+01.01.1987
+01.01.2011
+
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 36 Abs. 5
+§ 36 Abs. 5
+§ 37
+§ 38
+§ 39
+
+25.08.2010
+25.08.2010
+25.08.2010
+20.03.2019
+07.12.1986
+07.02.1999
+20.03.2019
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.04.2019
+01.01.1987
+01.08.1999
+01.04.2019
+
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39 Abs. 4
+§ 40 Abs. 3
+§ 41
+
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
+05.11.2003
+24.06.2004
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.08.2005
+01.08.2005
+
+§ 41 Abs. 2
+§ 44 Abs. 5
+§ 46 Abs. 2
+§ 48
+§ 53
+§ 54 Abs. 1
+§ 54 Abs. 2
+§ 54 Abs. 3
+§ 54 Abs. 4
+§ 54 Abs. 5
+§ 56 Abs. 1
 § 57 Abs. 1
 § 58 Abs. 2
 Titel 2.
@@ -1937,7 +2261,17 @@ Titel 2.1.
 Titel 2.2.
 § 67
 
-Beschluss
+24.06.2004
+26.06.2007
+07.12.1986
+07.12.1986
+07.12.1986
+26.06.2007
+07.12.1986
+26.06.2007
+26.06.2007
+26.06.2007
+20.03.2019
 26.06.2007
 07.12.1986
 10.05.2017
@@ -1946,7 +2280,17 @@ Beschluss
 10.05.2017
 10.05.2017
 
-Inkrafttreten
+01.08.2005
+01.07.2007
+01.01.1987
+01.01.1987
+01.01.1987
+01.07.2007
+01.01.1987
+01.07.2007
+01.07.2007
+01.07.2007
+01.04.2019
 01.07.2007
 01.01.1987
 01.01.2018
@@ -1995,6 +2339,102 @@ Inkrafttreten
 § 69 Abs. 2
 § 69bis
 § 69ter
+
+10.05.2017
+10.05.2017
+10.05.2017
+10.05.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderung
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2019, 7
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+GS 2017, 22
+
+29
+
+618.111
+Element
 § 72 Abs. 1
 § 72 Abs. 2
 § 72 Abs. 3
@@ -2021,10 +2461,9 @@ Inkrafttreten
 § 92 Abs. 2
 § 94
 
-10.05.2017
-10.05.2017
-10.05.2017
-10.05.2017
+30
+
+Beschluss
 11.04.2000
 11.04.2000
 11.04.2000
@@ -2051,10 +2490,7 @@ Inkrafttreten
 07.12.1986
 07.12.1986
 
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+Inkrafttreten
 01.08.2000
 01.08.2000
 01.08.2000
@@ -2080,34 +2516,8 @@ Inkrafttreten
 01.01.1994
 01.01.1987
 01.01.1987
-
-28
 
 Änderung
-geändert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -2135,20 +2545,4 @@ geändert
 totalrevidiert
 
 GS Fundstelle
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
-GS 2017, 22
 -
