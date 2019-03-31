@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/1302/show_as_json"
+version: "2019-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.1/versions/1604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Krankenversicherung
 
-vom 25.10.1995 (Stand 01.01.2014)
+vom 25.10.1995 (Stand 01.04.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -75,15 +75,15 @@ vom 25.10.1995 (Stand 01.01.2014)
 
 <sup>4</sup> Bezugsberechtigt für Kinder ist die prämienzahlende Person.
 
-<sup>5</sup> Der Regierungsrat regelt die Berechtigung von Ausländern mit besonderem Status, insbesondere von Saisonniers oder Asylbewerbern.
+<sup>5</sup> Der Regierungsrat regelt die Berechtigung von Ausländern mit besonderem Status, insbesondere von Niedergelassenen, Jahres- und Kurzaufenthaltern sowie Grenzgängern und Asylbewerbern. \*
 
 ###### § 5 Bemessung
 
 <sup>1</sup> Die Prämienverbilligung wird für versicherte Personen in bescheidenen wirtschaftlichen Verhältnissen, die das 18. Altersjahr vollendet haben, nach Massgabe der einfachen Steuer zu 100 % zu folgenden Bruchteilen ausgerichtet: \*
 
-- 1. bis zum Steuerbetrag von 400.– Franken vier Viertel;
-- 2. bis zum Steuerbetrag von 600.– Franken drei Viertel;
-- 3. bis zum Steuerbetrag von 800.– Franken zwei Viertel.
+- 1. \* bis zum Steuerbetrag von 400 Franken vier Viertel;
+- 2. \* bis zum Steuerbetrag von 600 Franken drei Viertel;
+- 3. \* bis zum Steuerbetrag von 800 Franken zwei Viertel.
 
 <sup>2</sup> Bemessungsgrundlage ist in der Regel die letzte rechtskräftige Einschätzung.
 
@@ -95,6 +95,8 @@ vom 25.10.1995 (Stand 01.01.2014)
 - 2. \* bis zum Steuerbetrag von 1 600.– Franken 50 %.
 
 <sup>5</sup> Für Kinder, deren Eltern ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. \*
+
+<sup>6</sup> Für junge Erwachsene, die sich am Ende des Jahres, für welches die Prämienverbilligung geltend gemacht wird, in einer Ausbildung im Sinne des kantonalen Steuerrechts befunden haben, beträgt die Prämienverbilligung nach Massgabe der einfachen Steuer zu 100 % bis zu einem Steuerbetrag von 800 Franken 50 % der effektiven Prämie, maximal jedoch 50 % der vom EDI festgelegten Durchschnittsprämie für junge Erwachsene. \*
 
 ###### § 6 Sozialhilfe, Ergänzungsleistungen
 
@@ -126,7 +128,7 @@ vom 25.10.1995 (Stand 01.01.2014)
 
 ###### § 11 Kantons- und Gemeindebeiträge
 
-<sup>1</sup> Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und Gemeinden entsprechen 75 % der Bundesbeiträge. Sie können unter Berücksichtigung der Finanzlage des Kantons mit dem Beschluss über den Voranschlag auf höchstens 65 % gekürzt werden. \*
+<sup>1</sup> Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und Gemeinden werden jährlich vom Regierungsrat festgelegt und entsprechen 50 % bis 75 % der Bundesbeiträge. \*
 
 <sup>2</sup> Die Beiträge für die Prämienverbilligung werden je hälftig vom Kanton und den Gemeinden aufgebracht. \*
 
@@ -365,11 +367,17 @@ vom 25.10.1995 (Stand 01.01.2014)
 | § 2a | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | Titel 2.1. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
 | Titel 2.2. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
+| § 4 Abs. 5 | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
 | § 5 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | 26/2004 |
+| § 5 Abs. 1 | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
+| § 5 Abs. 1, 1. | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
+| § 5 Abs. 1, 2. | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
+| § 5 Abs. 1, 3. | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
 | § 5 Abs. 4 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 5 Abs. 4, 1. | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | § 5 Abs. 4, 2. | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | § 5 Abs. 5 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
+| § 5 Abs. 6 | 05.12.2018 | 01.04.2019 | eingefügt | 50/2018 |
 | § 6 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 6 Abs. 2 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
 | § 6 Abs. 3 | 12.06.2013 | 01.01.2014 | eingefügt | 25/2013 |
@@ -381,6 +389,7 @@ vom 25.10.1995 (Stand 01.01.2014)
 | § 9 Abs. 5 | 17.12.1997 | 01.01.1998 | aufgehoben | 51/1997 |
 | § 10 | 12.06.2013 | 01.01.2014 | aufgehoben | 25/2013 |
 | § 11 Abs. 1 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
+| § 11 Abs. 1 | 05.12.2018 | 01.04.2019 | geändert | 50/2018 |
 | § 11 Abs. 2 | 12.06.2013 | 01.01.2014 | geändert | 25/2013 |
 | § 12 | 17.12.1997 | 01.01.1998 | Titel geändert | 51/1997 |
 | Titel 2.3. | 15.09.2010 | 01.01.2011 | eingefügt | 38/2010 |
@@ -437,6 +446,6 @@ vom 25.10.1995 (Stand 01.01.2014)
 [^9]: SR 832.10
 [^10]: aufgehoben; jetzt Artikel 59a KVG.
 [^11]: SR 832.10
-[^12]: Änderung bisherigen Rechtes, ABl. 2011, Seite 1557.
+[^12]: Änderung bisherigen Rechtes, vgl. ABl. 27/2011 S. 1557.
 [^13]: 810.1
 [^14]: In Kraft gesetzt auf den 1. Januar 1996.
