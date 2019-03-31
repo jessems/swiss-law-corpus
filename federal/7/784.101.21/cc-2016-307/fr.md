@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2018-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 9 août 2018)
+du 26 mai 2016 (Etat le 1er avril 2019)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -375,28 +375,6 @@ RIR0104
 RIR0105
 RIR0201
 RIR0203
-RIR0301
-RIR0302
-RIR0501
-RIR0503
-RIR0504
-RIR0506
-RIR0507
-RIR0510
-RIR0601
-RIR0603
-RIR0604
-RIR0702
-RIR0703
-RIR0705
-RIR0806
-RIR0808
-RIR0809
-RIR1001
-RIR1002
-RIR1003
-RIR1004
-RIR1005
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -405,7 +383,8 @@ Surveillance aéronautique
 Systèmes de détresse aéronautique
 Télémétrie/télécommandes aéronautiques
 Emetteurs de radiodiffusion terrestre
-Installations auxiliaires à la radiodiffusion (SAP/SAB et ENG/OB)
+Services pour réalisation de programmes et d’événements spéciaux
+(PMSE)
 Faisceaux hertziens point à multipoint
 Faisceaux hertziens point à point
 Téléphonie digitale cellulaire
@@ -426,27 +405,47 @@ Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
 Applications ferroviaires
 Recherche, suivi et acquisition de données
-Radiorepérage
-Applications inductives
+
+RIR0301
+RIR0302
+RIR0501
+RIR0503
+RIR0504
+RIR0506
+RIR0507
+RIR0510
+RIR0601
+RIR0603
+RIR0604
+RIR0702
+RIR0703
+RIR0705
+RIR0806
+RIR0808
+RIR0809
+RIR1001
+RIR1002
+RIR1003
 
 11
+
 12
 
 Edition
 
 9
-7
+8
 7
 6
 3
 2
-12
-18
+13
+19
 9
 23
-15
-7
-9
+16
+8
+10
 8
 17
 5
@@ -454,24 +453,23 @@ Edition
 8
 9
 6
-6
+7
 5
 12
-13
+14
 3
 11
 10
 14
-13
-12
 
-Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018, en vigueur depuis
-le 1er août 2018 (RO 2018 2685).
-Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
-fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou
-consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales
-> Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques
-d’interface (RIR).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018 (RO 2018 2685).
+Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019, en vigueur depuis le
+1er avr. 2019 (RO 2019 985).
+Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de
+l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou
+consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM >
+Bases légales > Pratique en matière d’exécution > Appareils et installations >
+Prescriptions techniques d’interface (RIR).
 
 7
 
@@ -483,6 +481,8 @@ No
 
 Titre du document
 
+RIR1004
+RIR1005
 RIR1006
 RIR1007
 RIR1008
@@ -497,6 +497,8 @@ RIR1101
 RIR1102
 RIR1108
 
+Radiorepérage
+Applications inductives
 Applications sans fil dans le domaine de la santé
 Télécommandes de modèles réduits
 Applications à courte portée non spécifiques
@@ -515,17 +517,19 @@ Radiolocalisation (civil)
 
 Edition
 
-15
+14
+12
+16
 8
 17
-22
+23
 14
 10
 12
-14
+15
 11
 9
-11
+12
 8
 8
 
@@ -686,17 +690,17 @@ PTA 5.1
 (art. 6)
 
 Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des
-courants porteurs en ligne (CPL).
+courants porteurs en ligne (CPL)
 Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
 la sécurité publique par des autorités: installations perturbatrices dans
-les établissements d’exécution des peines.
+les établissements d’exécution des peines
 Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
 la sécurité publique par des autorités: installations perturbatrices
-mobiles pour les autorités de police et d’exécution des peines.
+mobiles pour les autorités de police et d’exécution des peines
 Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
 la sécurité publique par des autorités: installations de localisation, de
 surveillance et de communication exploitées par les autorités de
-police et de poursuite pénale.
+police et de poursuite pénale
 
 PTA 5.2
 (art. 4, al. 2)
@@ -713,18 +717,19 @@ PTA 5.4
 Edition
 
 4
-1
+2
+
+2
 
 1
 
-1
-
-Mise à jour selon le ch. I al. 2 de l’O de l’OFCOM du 3 juil. 2018, en vigueur depuis le
-1er août 2018 (RO 2018 2685).
-Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
-fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou consultées
-sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique
-en matière d’exécution > Appareils et installations > Autres prescriptions.
+Nouvelle teneur selon le ch. I al. 2 de l’O de l’OFCOM du 12 mars 2019, en vigueur
+depuis le 1er avr. 2019 (RO 2019 985).
+Ces prescriptions techniques et administratives peuvent être obtenues gratuitement auprès
+de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne,
+ou consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM
+> Bases légales > Pratique en matière d’exécution > Appareils et installations > Autres
+prescriptions.
 
 Installations de télécommunication. O de l’OFCOM
 

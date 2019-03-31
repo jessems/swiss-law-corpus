@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2018-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 9. August 2018)
+vom 26. Mai 2016 (Stand am 1. April 2019)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -344,9 +344,10 @@ Fassung gemäss ABl. L 225 vom
 
 6
 
+784.101.21
+
 Fernmeldeanlagen. V des BAKOM
 
-784.101.21
 Anhang 211
 (Art. 2 Abs. 1)
 
@@ -364,6 +365,38 @@ RIR0104
 RIR0105
 RIR0201
 RIR0203
+
+Schnittstellen-Anforderungen: Basisdokument
+Flugfunk
+Flugnavigation
+Überwachungssysteme Luftverkehr
+Alarmsysteme Luftverkehr
+Flugtelemetrie/Flugfernwirken
+Terrestrische Rundfunksender
+Funkanwendungen für Programmerstellung und bei Veranstaltungen
+(PMSE)
+Punkt-zu-Multipunkt-Richtfunkanlagen
+Punkt-zu-Punkt-Richtfunkanlagen
+Digitale zellulare Telefonie
+Drahtlose Telefone
+Funkanlagen für Notfalldienste
+Personensuchanlagen (Pager)
+Betriebsfunkanlagen PMR/PAMR
+Intelligente Transportsysteme (ITS)
+Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
+Maritime Kommunikation
+Maritime Radionavigation
+Wettersonden
+Wetterradar
+Wind-Profiler
+Terrestrische stationäre Satellitenfunkanlagen (FSS)
+Terrestrische bewegliche Satellitenfunkanlagen (MSS)
+Satellitennavigationssysteme (RNSS)
+Alarmanlagen
+Eisenbahnanwendungen
+Suchen, Verfolgen und Erfassen von Daten
+Funkortung
+
 RIR0301
 RIR0302
 RIR0501
@@ -385,59 +418,25 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
-RIR1005
-RIR1006
-
-Schnittstellen-Anforderungen: Basisdokument
-Flugfunk
-Flugnavigation
-Überwachungssysteme Luftverkehr
-Alarmsysteme Luftverkehr
-Flugtelemetrie/Flugfernwirken
-Terrestrische Rundfunksender
-Zusatzanlagen für Rundfunksender (SAP/SAB und ENG/OB)
-Punkt-zu-Multipunkt-Richtfunkanlagen
-Punkt-zu-Punkt-Richtfunkanlagen
-Digitale zellulare Telefonie
-Drahtlose Telefone
-Funkanlagen für Notfalldienste
-Personensuchanlagen (Pager)
-Betriebsfunkanlagen PMR/PAMR
-Intelligente Transportsysteme (ITS)
-Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
-Maritime Kommunikation
-Maritime Radionavigation
-Wettersonden
-Wetterradar
-Wind-Profiler
-Terrestrische stationäre Satellitenfunkanlagen (FSS)
-Terrestrische bewegliche Satellitenfunkanlagen (MSS)
-Satellitennavigationssysteme (RNSS)
-Alarmanlagen
-Eisenbahnanwendungen
-Suchen, verfolgen und erfassen von Daten
-Funkortung
-Induktive Anwendungen
-Drahtlose Anwendungen im Gesundheitswesen
-
 11
+
 12
 
 Ausgabe
 
 9
-7
+8
 7
 6
 3
 2
-12
-18
+13
+19
 9
 23
-15
-7
-9
+16
+8
+10
 8
 17
 5
@@ -445,20 +444,19 @@ Ausgabe
 8
 9
 6
-6
+7
 5
 12
-13
+14
 3
 11
 10
 14
-13
-12
-15
+14
 
-Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018, in Kraft seit
-1. Aug. 2018 (AS 2018 2685).
+Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018 (AS 2018 2685).
+Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019, in Kraft seit
+1. April 2019 (AS 2019 985).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -473,6 +471,8 @@ Nr.
 
 Titel der technischen Anforderung
 
+RIR1005
+RIR1006
 RIR1007
 RIR1008
 RIR1009
@@ -486,6 +486,8 @@ RIR1101
 RIR1102
 RIR1108
 
+Induktive Anwendungen
+Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
@@ -503,16 +505,18 @@ Funkortung (zivil)
 
 Ausgabe
 
+12
+16
 8
 17
-22
+23
 14
 10
 12
-14
+15
 11
 9
-11
+12
 8
 8
 
@@ -671,15 +675,15 @@ Titel der technischen Anforderung17
 TAV 5.1
 (Art. 6)
 
-Technische und administrative Vorschriften betreffend die leitungsgebundenen Fernmeldeanlagen mit Powerline-CommunicationTechnologie (PLC).
+Technische und administrative Vorschriften betreffend die leitungsgebundenen Fernmeldeanlagen mit Powerline-CommunicationTechnologie (PLC)
 Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit
-von Behörden betrieben zu werden: Störende Anlagen in Vollzugsanstalten.
+von Behörden betrieben zu werden: Störende Anlagen in Vollzugsanstalten
 Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit
 von Behörden betrieben zu werden: Mobile störende Anlagen für
-Polizei- und Strafvollzugsbehörden.
+Polizei- und Strafvollzugsbehörden
 Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit
 von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen für Polizei- und
-Strafverfolgungsbehörden.
+Strafverfolgungsbehörden
 
 TAV 5.2
 (Art. 4 Abs. 2)
@@ -696,16 +700,17 @@ TAV 5.4
 Ausgabe
 
 4
-1
+2
+
+2
 
 1
 
-1
-
-Bereinigt gemäss Ziff. I Abs. 2 der V des BAKOM vom 3. Juli 2018, in Kraft seit
-1. Aug. 2018 (AS 2018 2685).
-Die technischen und administrativen Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen
-> Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
+Fassung gemäss Ziff. I Abs. 2 der V des BAKOM vom 12. März 2019, in Kraft seit
+1. April 2019 (AS 2019 985).
+Die technischen und administrativen Vorschriften können kostenlos bezogen werden
+beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder im Internet unter: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis
+> Geräte und Anlagen > Andere Anforderungen.
 
 Fernmeldeanlagen. V des BAKOM
 

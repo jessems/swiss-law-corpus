@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2018-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 9 agosto 2018)
+del 26 maggio 2016 (Stato 1° aprile 2019)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -392,7 +392,6 @@ RIR1002
 RIR1003
 RIR1004
 RIR1005
-RIR1006
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
@@ -401,7 +400,7 @@ Sorveglianza aeronautica
 Sistemi d’emergenza aeronautica
 Telemetria/telecomando aeronautica
 Emittenti di radiodiffusione terrestre
-Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
+Servizi per realizzazione di programmi e di eventi speciali (PMSE)
 Ponti radio punto a multipunto
 Ponti radio punto a punto
 Telefonia digitale cellulare
@@ -424,26 +423,26 @@ Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
 Applicazioni induttive
-Applicazioni senza filo nel settore sanitario
 
 10
+
 11
 
 Edizione
 
 9
-7
+8
 7
 6
 3
 2
-12
-18
+13
+19
 9
 23
-15
-7
-9
+16
+8
+10
 8
 17
 5
@@ -451,20 +450,20 @@ Edizione
 8
 9
 6
-6
+7
 5
 12
-13
+14
 3
 11
 10
 14
-13
+14
 12
-15
 
-Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018, in vigore dal 1° ago.
-2018 (RU 2018 2685).
+Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018 (RU 2018 2685).
+Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019, in vigore dal
+1° apr. 2019 (RU 2019 985).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -480,6 +479,7 @@ N.
 
 Titolo del documento
 
+RIR1006
 RIR1007
 RIR1008
 RIR1009
@@ -493,6 +493,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
 Microfoni senza filo
@@ -510,16 +511,17 @@ Radiolocalizzazione (civile)
 
 Edizione
 
+16
 8
 17
-22
+23
 14
 10
 12
-14
+15
 11
 9
-11
+12
 8
 8
 
@@ -678,19 +680,19 @@ PTA 5.1
 (art. 6)
 
 Prescrizioni tecniche e amministrative concernenti gli impianti
-terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL).
+terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL)
 Prescrizioni tecniche e amministrative applicabili agli impianti di
 radiocomunicazione previsti per garantire la sicurezza pubblica da
-parte delle autorità: impianti che provocano interferenze nei penitenziari.
+parte delle autorità: impianti che provocano interferenze nei penitenziari
 Prescrizioni tecniche e amministrative applicabili agli impianti di
 radiocomunicazione previsti per garantire la sicurezza pubblica da
 parte delle autorità: impianti mobili che provocano interferenze
-esercitati dalle autorità di polizia e di esecuzione delle pene.
+esercitati dalle autorità di polizia e di esecuzione delle pene
 Prescrizioni tecniche e amministrative applicabili agli impianti di
 radiocomunicazione previsti per garantire la sicurezza pubblica da
 parte delle autorità: impianti di localizzazione, di sorveglianza e di
 comunicazione esercitati dalle autorità di polizia e di perseguimento
-penale.
+penale
 
 PTA 5.2
 (art. 4 cpv. 2)
@@ -706,19 +708,18 @@ PTA 5.4
 
 Edizione
 
+Nuovo testo giusta il n. I cpv. 2 dell’O dell’UFCOM del 12 mar. 2019, in vigore dal
+1° apr. 2019 (RU 2019 985).
+Queste prescrizioni tecniche e amministrative sono ottenibili gratuitamente presso
+l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili gratuitamente in rete all’indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
+d’esecuzione > Apparecchi e impianti > Altre prescrizioni.
+
 4
-1
+2
+
+2
 
 1
-
-1
-
-Aggiornato dal n. I cpv. 2 dell’O dell’UFCOM del 3 lug. 2018, in vigore dal 1° ago. 2018
-(RU 2018 2685).
-Queste prescrizioni tecniche e amministrative sono ottenibili presso l’UFCOM, rue de
-l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo:
-www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti
-> Altre prescrizioni.
 
 Impianti di telecomunicazione. O dell’UFCOM
 
