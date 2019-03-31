@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/23139/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/23141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Reglement über das Staatspersonal (StPR)
-vom 17.12.2002 (Fassung in Kraft getreten am 01.07.2018)
+vom 17.12.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
@@ -33,19 +33,16 @@ b) auf das Personal der Anstalten mit eigener Rechtspersönlichkeit, unter
 Vorbehalt besonderer Bestimmungen;
 c) auf das Personal der übrigen den Direktionen administrativ zugewiesenen Einheiten, unter Vorbehalt besonderer Bestimmungen.
 2
-Dieses Reglement enthält die notwendigen ergänzenden oder vom StPG
-abweichenden Bestimmungen für das Personal, das für einen Zeitraum von
-weniger als zwei Jahren oder im Stundenlohn angestellt ist.
+Dieses Reglement enthält die notwendigen ergänzenden oder vom StPG abweichenden Bestimmungen für das Personal, das für einen Zeitraum von weniger als zwei Jahren oder im Stundenlohn angestellt ist.
 3
-Im Stundenlohn angestellt werden kann nur Personal, das für einen Zeit raum von weniger als drei Monaten angestellt wird, oder Personal, dessen
+Im Stundenlohn angestellt werden kann nur Personal, das für einen Zeitraum von weniger als drei Monaten angestellt wird, oder Personal, dessen
 durchschnittlicher jährlicher Beschäftigungsgrad aufgrund erheblicher und
 unvorhersehbarer Arbeitsschwankungen nicht bestimmt werden kann.
 Art. 2
 Anstalten mit eigener Rechtspersönlichkeit (Art. 2 Abs. 2 StPG)
 1
 Unter Vorbehalt besonderer Bestimmungen in den entsprechenden
-Spezialgesetzen untersteht diesem Reglement das Personal der folgenden
-Anstalten:
+Spezialgesetzen untersteht diesem Reglement das Personal der folgenden Anstalten:
 a) Universität;
 1
 
@@ -65,7 +62,6 @@ j)
 k)
 l)
 2
-2.1
 
 Kantonale Lehrmittelverwaltung;
 Freiburger Strafanstalt;
@@ -79,8 +75,8 @@ Pensionskasse des Staatspersonals;
 Fachhochschule Westschweiz//Freiburg;
 Pädagogische Hochschule Freiburg.
 Allgemeine Zuständigkeitsordnung
-Behörden
 
+2.1 Behörden
 Art. 3
 Anstellungsbehörden (Art. 8 und 9 StPG)
 1
@@ -89,52 +85,51 @@ a) der Staatsrat für die Staatskanzlerin oder den Staatskanzler, die Vizekanzle
 Anstalten mit eigener Rechtspersönlichkeit (Anstalten) sowie für die
 Chefinnen und Chefs der zentralen Dienste;
 b) das Kantonsgericht für das Personal der Gerichtsschreibereien;
-c) die Direktionen, die Anstalten, die Staatskanzlei und das Sekretariat
-des Grossen Rates für die übrigen Personalkategorien, unter Vorbehalt
-der folgenden Buchstaben;
+c) die Direktionen, die Anstalten, die Staatskanzlei und das Sekretariat des
+Grossen Rates für die übrigen Personalkategorien, unter Vorbehalt der
+folgenden Buchstaben;
 d) die Chefin oder der Chef des Hochbauamtes (Kantonsarchitektin oder
 Kantonsarchitekt) für das für weniger als zwei Jahre angestellte Personal für Reinigungsarbeiten;
 e) die Chefin oder der Chef des Tiefbauamtes (Kantonsingenieurin oder
 Kantonsingenieur) für das für weniger als zwei Jahre angestellte Personal für den Strassenunterhalt;
 f)
-die Chefin oder der Chef des Amtes für Wald, Wild und Fischerei für
-das für weniger als zwei Jahre angestellte Personal für die Waldbewirtschaftung;
+die Chefin oder der Chef des Amtes für Wald und Natur für das für weniger als zwei Jahre angestellte Personal für die Waldbewirtschaftung;
+g)
 
+die Verwalterin oder der Verwalter der Staatsreben für das Betriebspersonal der Staatsreben;
 2
 
 122.70.11
 
 Staatspersonal – R
 
-g)
+h)
 
-die Verwalterin oder der Verwalter der Staatsreben für das Betriebspersonal der Staatsreben;
-h) die Chefin oder der Chef der Kantonalen Steuerverwaltung für das für
+die Chefin oder der Chef der Kantonalen Steuerverwaltung für das für
 weniger als zwei Jahre angestellte Personal für die Datenerfassung und
 -ablage;
 i)
-die Chefin oder der Chef des Amtes für Archäologie für das für weni ger als zwei Jahre angestellte Personal für Ausgrabungsarbeiten;
+die Chefin oder der Chef des Amtes für Archäologie für das für weniger
+als zwei Jahre angestellte Personal für Ausgrabungsarbeiten;
 j)
 die Primarschulleiterinnen und Primarschulleiter, die Schuldirektorinnen und Schuldirektoren sowie die Abteilungsleiterinnen und Abteilungsleiter der Pädagogischen Hochschule für das für weniger als ein
 Jahr angestellte Lehrpersonal;
-k) die Dienstchefinnen und Dienstchefs, die aufgrund von Artikel 9
-Abs. 3 StPG Anstellungsbefugnis haben.
+k) die Dienstchefinnen und Dienstchefs, die aufgrund von Artikel 9 Abs. 3
+StPG Anstellungsbefugnis haben.
 2
 Die Spezialgesetze bleiben im Übrigen vorbehalten.
 Art. 4
 Dienstchefinnen und Dienstchefs (Art. 10 StPG)
 1
-Die Chefinnen und Chefs von Verwaltungseinheiten, die direkt einer Direktion unterstellt sind, werden nach diesem Reglement als Dienstchefin
-oder Dienstchef bezeichnet und haben die entsprechenden Befugnisse inne.
+Die Chefinnen und Chefs von Verwaltungseinheiten, die direkt einer Direktion unterstellt sind, werden nach diesem Reglement als Dienstchefin oder
+Dienstchef bezeichnet und haben die entsprechenden Befugnisse inne.
 2
 Eine Anstalt kann im Einvernehmen mit der Direktion, der sie zugewiesen
-ist, und nach Stellungnahme des Amtes für Personal und Organisation die
-für eine ihr direkt unterstellte Organisationseinheit verantwortliche Person
-als Dienstchefin oder Dienstchef bezeichnen.
+ist, und nach Stellungnahme des Amtes für Personal und Organisation die für
+eine ihr direkt unterstellte Organisationseinheit verantwortliche Person als
+Dienstchefin oder Dienstchef bezeichnen.
 3
-Eine Direktion oder Anstalt kann, nach Stellungnahme des Amtes für Personal und Organisation, einer Person, die für eine einer Dienstchefin oder
-einem Dienstchef unterstellte Organisationseinheit verantwortlich ist, die
-Befugnisse einer Dienstchefin oder eines Dienstchefs übertragen.
+Eine Direktion oder Anstalt kann, nach Stellungnahme des Amtes für Personal und Organisation, einer Person, die für eine einer Dienstchefin oder einem Dienstchef unterstellte Organisationseinheit verantwortlich ist, die Befugnisse einer Dienstchefin oder eines Dienstchefs übertragen.
 Art. 5
 Höhere Kader
 1
@@ -148,7 +143,6 @@ b) die Chefinnen und Chefs der untergeordneten oder administrativ zugewiesenen V
 122.70.11
 
 Staatspersonal – R
-2
 
 Die Direktionen und Anstalten bezeichnen ihre eigenen höheren Kader auf
 der Grundlage von Richtlinien des Amtes für Personal und Organisation, die
@@ -168,19 +162,18 @@ zuständig sind, angehört werden. Sie absolvieren besondere Leitungs- und
 Managementausbildungen. Je nach Geschäft können alle oder ein Teil von
 ihnen vom Staatsrat, einer Direktion oder einer Anstalt zu einer Konferenz
 einberufen werden.
+2
+
 Art. 6
 Fachstellen (Art. 13 StPG) – Organisation und Aufgaben
 1
 Fachstellen sind die gemäss Artikel 13 StPG in den Direktionen und Anstalten geschaffenen und organisierten Fachstellen für die Personalbewirtschaftung.
 2
-Die Aufgaben der einzelnen Fachstellen werden in einer Vereinbarung
-zwischen der Direktion, zu der sie gehören, und dem Amt für Personal und
-Organisation geregelt. Die Vereinbarungen werden vom Staatsrat genehmigt.
+Die Aufgaben der einzelnen Fachstellen werden in einer Vereinbarung zwischen der Direktion, zu der sie gehören, und dem Amt für Personal und Organisation geregelt. Die Vereinbarungen werden vom Staatsrat genehmigt.
 3
-Solange die Fachstelle noch nicht gebildet und noch nicht im Stande ist,
-die ihr nach Vereinbarung zugewiesenen Aufgaben zu erfüllen, hat das Amt
-für Personal und Organisation die der Fachstelle nach diesem Reglement
-zugewiesenen Befugnisse inne.
+Solange die Fachstelle noch nicht gebildet und noch nicht im Stande ist, die
+ihr nach Vereinbarung zugewiesenen Aufgaben zu erfüllen, hat das Amt für
+Personal und Organisation die der Fachstelle nach diesem Reglement zugewiesenen Befugnisse inne.
 Art. 7
 Fachstellen (Art. 13 StPG) – Fachstellenkonferenz
 1
@@ -190,20 +183,18 @@ Fachstellen in einer Fachstellenkonferenz zusammen.
 Die Ziele der Fachstellenkonferenz sind:
 a) die Koordination der Tätigkeiten in organisatorischer und finanzieller
 Hinsicht sowie im Bereich der Informatik;
-
+b) die Zusammenarbeit bei der Entwicklung von Instrumenten zur Personalführung und -bewirtschaftung und der Erarbeitung von entsprechenden Handbüchern;
 4
 
 122.70.11
 
 Staatspersonal – R
 
-b)
+c)
 
-die Zusammenarbeit bei der Entwicklung von Instrumenten zur Personalführung und -bewirtschaftung und der Erarbeitung von entsprechenden Handbüchern;
-c) die Mitarbeit beim Verfassen von Berichten, Stellungnahmen und Vorschlägen des Amtes für Personal und Organisation zuhanden des
-Staatsrates, sofern sie von gemeinsamem Interesse sind.
+die Mitarbeit beim Verfassen von Berichten, Stellungnahmen und Vorschlägen des Amtes für Personal und Organisation zuhanden des Staatsrates, sofern sie von gemeinsamem Interesse sind.
 3
-Die Teilnahme der Verantwortlichen der Fachstellen an der Fachstellen konferenz ist obligatorisch.
+Die Teilnahme der Verantwortlichen der Fachstellen an der Fachstellenkonferenz ist obligatorisch.
 2.2
 
 Allgemeine Aufgaben
@@ -215,13 +206,12 @@ Das Amt für Personal und Organisation ist zuständig für die Ausarbeitung
 von reglementarischen Bestimmungen, die das Personal betreffen.
 2
 Bestimmungen, die lediglich das Personal einer Verwaltungseinheit oder
-spezifische Personalkategorien betreffen, werden von der zuständigen Direktion oder Anstalt auf Antrag der Fachstelle in Zusammenarbeit mit dem
-Amt für Personal und Organisation ausgearbeitet.
+spezifische Personalkategorien betreffen, werden von der zuständigen Direktion oder Anstalt auf Antrag der Fachstelle in Zusammenarbeit mit dem Amt
+für Personal und Organisation ausgearbeitet.
 3
-Die ständige beratende Kommission für Personalfragen wirkt bei der Ausarbeitung von Bestimmungen mit, die das gesamte Personal betreffen. Sie
-kann vom Staatsrat aufgefordert werden, bei der Erarbeitung spezifischer
-Bestimmungen für eine bestimmte Personalkategorie mitzuwirken, sofern
-die Zahl der betroffenen Mitarbeiterinnen und Mitarbeiter und die Tragwei te der Bestimmungen dies rechtfertigen.
+Die ständige beratende Kommission für Personalfragen wirkt bei der Ausarbeitung von Bestimmungen mit, die das gesamte Personal betreffen. Sie kann
+vom Staatsrat aufgefordert werden, bei der Erarbeitung spezifischer Bestimmungen für eine bestimmte Personalkategorie mitzuwirken, sofern die Zahl
+der betroffenen Mitarbeiterinnen und Mitarbeiter und die Tragweite der Bestimmungen dies rechtfertigen.
 4
 Das Personal wird gemäss den Artikeln 123 und 128 StPG konsultiert.
 Art. 9
@@ -229,9 +219,15 @@ Art. 9
 Von diesem Reglement abweichende besondere Bestimmungen
 (Art. 8 und 9 StPG)
 1
-Die Befugnis, von diesem Reglement abweichende besondere Bestimmungen zu erlassen, obliegt dem Staatsrat. Handelt es sich dabei jedoch um Be stimmungen über die Arbeitszeit, werden diese von der betreffenden Direktion oder Anstalt erlassen. Der Staatsrat genehmigt diese Bestimmungen
-nach Stellungnahme des Amtes für Personal und Organisation. Das Recht
-des Personals auf Konsultation bleibt vorbehalten.
+Die Befugnis, von diesem Reglement abweichende besondere Bestimmungen zu erlassen, obliegt dem Staatsrat. Handelt es sich dabei jedoch um Bestimmungen über die Arbeitszeit, werden diese von der betreffenden Direktion oder Anstalt erlassen. Der Staatsrat genehmigt diese Bestimmungen nach
+Stellungnahme des Amtes für Personal und Organisation. Das Recht des Personals auf Konsultation bleibt vorbehalten.
+Art. 10
+Richtlinien (Art. 12 und 13 StPG)
+1
+Die Befugnis, Richtlinien für die Personalbewirtschaftung zu erlassen, obliegt dem Amt für Personal und Organisation. Die Fachstellen können jedoch
+Richtlinien für das Personal erlassen, mit dessen Verwaltung sie betraut sind,
+unter Vorbehalt der Stellungnahme des Amtes für Personal und Organisation
+und der Genehmigung der Direktion oder der Anstalt.
 
 5
 
@@ -239,20 +235,14 @@ des Personals auf Konsultation bleibt vorbehalten.
 
 Staatspersonal – R
 
-Art. 10
-Richtlinien (Art. 12 und 13 StPG)
-1
-Die Befugnis, Richtlinien für die Personalbewirtschaftung zu erlassen, obliegt dem Amt für Personal und Organisation. Die Fachstellen können jedoch Richtlinien für das Personal erlassen, mit dessen Verwaltung sie
-betraut sind, unter Vorbehalt der Stellungnahme des Amtes für Personal und
-Organisation und der Genehmigung der Direktion oder der Anstalt.
 Art. 11
 Stellungnahme (Art. 12 und 13 StPG)
 1
-Das Amt für Personal und Organisation gibt seine Stellungnahme ab zu
-den von den Anstellungsbehörden getroffenen Entscheiden, die eine Mitarbeiterin oder einen Mitarbeiter betreffen, sowie in allen in diesem Reglement ausdrücklich vorgesehenen Fällen.
+Das Amt für Personal und Organisation gibt seine Stellungnahme ab zu den
+von den Anstellungsbehörden getroffenen Entscheiden, die eine Mitarbeiterin
+oder einen Mitarbeiter betreffen, sowie in allen in diesem Reglement ausdrücklich vorgesehenen Fällen.
 2
-Dem Amt für Personal und Organisation wird eine Kopie der Entscheide
-zugestellt.
+Dem Amt für Personal und Organisation wird eine Kopie der Entscheide zugestellt.
 3
 Die mit einer Fachstelle, namentlich der Fachstelle einer Anstalt, gemäss
 Artikel 6 abgeschlossene Vereinbarung kann vorsehen, dass die in Absatz 1
@@ -265,7 +255,7 @@ Information des Personals (Art. 123 StPG)
 1
 Informationen, die das gesamte Personal betreffen, werden vom Amt für
 Personal und Organisation per Internet/Intranet, per Postversand oder per
-Rundschreiben an die Fachstellen übermittelt. Bei Information per Rundschreiben übermitteln die Fachstellen die Informationen an die Verwal tungseinheiten, die für die Weiterleitung an das Personal sorgen.
+Rundschreiben an die Fachstellen übermittelt. Bei Information per Rundschreiben übermitteln die Fachstellen die Informationen an die Verwaltungseinheiten, die für die Weiterleitung an das Personal sorgen.
 2
 Die Berufsverbände und die Gewerkschaften werden ebenfalls informiert.
 Art. 13
@@ -275,20 +265,17 @@ Das Amt für Personal und Organisation kann bei der Wahrnehmung seiner
 Aufgaben direkt mit einer Mitarbeiterin oder einem Mitarbeiter in Kontakt
 treten. Dies gilt auch für die Fachstellen für das sie betreffende Personal.
 2
-Jede Mitarbeiterin und jeder Mitarbeiter kann sich zu Informations- und
-Beratungszwecken an das Amt für Personal und Organisation oder an die
-entsprechende Fachstelle wenden und gegebenenfalls um eine Unterredung
-ersuchen, insbesondere im Falle der Auflösung des Dienstverhältnisses.
+Jede Mitarbeiterin und jeder Mitarbeiter kann sich zu Informations- und Beratungszwecken an das Amt für Personal und Organisation oder an die entsprechende Fachstelle wenden und gegebenenfalls um eine Unterredung ersuchen, insbesondere im Falle der Auflösung des Dienstverhältnisses.
+3
+Die Verordnung über Mobbing und zwischenmenschliche Probleme am
+Arbeitsplatz sowie die Bestimmungen über den Sozialfonds bleiben im Übrigen vorbehalten.
 
 6
 
 122.70.11
 
 Staatspersonal – R
-3
 
-Die Verordnung über Mobbing und zwischenmenschliche Probleme am
-Arbeitsplatz sowie die Bestimmungen über den Sozialfonds bleiben im Übrigen vorbehalten.
 3
 
 Anstellungsverfahren
@@ -301,20 +288,22 @@ erfolgen, wenn die zu besetzende Stelle im Voranschlag vorgesehen ist oder
 wenn sie sowohl in finanzieller Hinsicht als auch durch den Stellenbestand
 gemäss der Verordnung über die Stellenbewirtschaftung abgedeckt ist.
 2
-Ist eine Stelleninhaberin oder ein Stelleninhaber wegen Krankheit oder
-Unfall arbeitsabwesend, kann die Anstellung einer Stellvertreterin oder eines Stellvertreters auch dann erfolgen, wenn die Stellvertretung in finanziel ler Hinsicht oder über den Stellenbestand nicht abgedeckt ist. Grundsätzlich
-ist dafür eine Stellenvakanz von zwei Monaten einzuhalten.
+Ist eine Stelleninhaberin oder ein Stelleninhaber wegen Krankheit oder Unfall arbeitsabwesend, kann die Anstellung einer Stellvertreterin oder eines
+Stellvertreters auch dann erfolgen, wenn die Stellvertretung in finanzieller
+Hinsicht oder über den Stellenbestand nicht abgedeckt ist. Grundsätzlich ist
+dafür eine Stellenvakanz von zwei Monaten einzuhalten.
 3
-Die besonderen Bestimmungen für das Lehrpersonal und das Pflegepersonal bleiben vorbehalten.
+Die besonderen Bestimmungen für das Lehrpersonal und das Pflegepersonal
+bleiben vorbehalten.
 Art. 15
 Stellenausschreibung (Art. 25 StPG) – Im Allgemeinen
 1
 Die offenen Stellen werden grundsätzlich intern und extern ausgeschrieben.
 2
-Die Anstellungsbehörde kann auf der Grundlage von Verwaltungsrichtlinien oder auf Antrag des Amtes für Personal und Organisation auf die externe
-Ausschreibung verzichten, wenn eine offene Stelle voraussichtlich über
-einen internen Stellenwechsel oder eine interne Beförderung besetzt wird.
-In diesem Fall kann die interne Ausschreibung auf die betreffenden Verwal tungseinheiten beschränkt werden.
+Die Anstellungsbehörde kann auf der Grundlage von Verwaltungsrichtlinien
+oder auf Antrag des Amtes für Personal und Organisation auf die externe
+Ausschreibung verzichten, wenn eine offene Stelle voraussichtlich über einen
+internen Stellenwechsel oder eine interne Beförderung besetzt wird. In diesem Fall kann die interne Ausschreibung auf die betreffenden Verwaltungseinheiten beschränkt werden.
 3
 Bei offenen Stellen, die für weniger als ein Jahr zu besetzen sind, kann die
 Anstellungsbehörde ganz auf die Ausschreibung verzichten.
@@ -322,33 +311,33 @@ Art. 16
 
 Stellenausschreibung (Art. 25 StPG) – Rückgriff auf Personalvermittlungsunternehmen
 1
-Das Amt für Personal und Organisation erstellt eine Liste der Personalver mittlungsunternehmen, deren Dienste die Anstellungsbehörden gemäss Absatz 2 in Anspruch nehmen können; es legt im Einvernehmen mit diesen
-Unternehmen die Bedingungen fest.
+Das Amt für Personal und Organisation erstellt eine Liste der Personalvermittlungsunternehmen, deren Dienste die Anstellungsbehörden gemäss Absatz 2 in Anspruch nehmen können; es legt im Einvernehmen mit diesen Unternehmen die Bedingungen fest.
+2
+Will eine Anstellungsbehörde die Dienste eines Personalvermittlungsunternehmens in Anspruch nehmen, so hat sie dazu die Stellungnahme des Amtes
+für Personal und Organisation einzuholen. Nimmt eine Anstellungsbehörde
+regelmässig die Dienste eines bestimmten Vermittlungsunternehmens in Anspruch, zu dem das Amt für Personal und Organisation bereits Stellung genommen hat, genügt es, das Amt jeweils darüber zu informieren.
 
 7
 
 122.70.11
 
 Staatspersonal – R
-2
 
-Will eine Anstellungsbehörde die Dienste eines Personalvermittlungsunternehmens in Anspruch nehmen, so hat sie dazu die Stellungnahme des Amtes
-für Personal und Organisation einzuholen. Nimmt eine Anstellungsbehörde
-regelmässig die Dienste eines bestimmten Vermittlungsunternehmens in Anspruch, zu dem das Amt für Personal und Organisation bereits Stellung genommen hat, genügt es, das Amt jeweils darüber zu informieren.
-3
 Für besondere Funktionen erstellen die betreffenden Anstellungsbehörden
-selbst die Liste der Personalvermittlungsunternehmen, mit denen sie zusammenarbeiten und legen auch die Bedingungen fest. Sie übermitteln diese
-Listen dem Amt für Personal und Organisation.
+selbst die Liste der Personalvermittlungsunternehmen, mit denen sie zusammenarbeiten und legen auch die Bedingungen fest. Sie übermitteln diese Listen dem Amt für Personal und Organisation.
 4
 Die Mehrkosten gehen zu Lasten des Budgets der Anstellungsbehörde.
+3
+
 Art. 17
 Stellenausschreibung (Art. 25 StPG) – Ausschreibung
 1
-Eine Stelle wird ausgeschrieben, sobald der Zeitpunkt bestimmt ist, ab
-dem sie frei ist.
+Eine Stelle wird ausgeschrieben, sobald der Zeitpunkt bestimmt ist, ab dem
+sie frei ist.
 2
 Die Ausschreibung erfolgt in Form eines Inserates, das insbesondere die zu
-besetzende Stelle, die Anforderungen der Stelle und die Bewerbungsfrist erwähnt. Das Amt für Personal und Organisation erlässt Verwaltungsrichtlini en für das Verfassen des Inserattextes.
+besetzende Stelle, die Anforderungen der Stelle und die Bewerbungsfrist erwähnt. Das Amt für Personal und Organisation erlässt Verwaltungsrichtlinien
+für das Verfassen des Inserattextes.
 3
 Unter Vorbehalt besonderer Bestimmungen für die Anstalten und gewisse
 Personalkategorien übermittelt die Anstellungsbehörde die Stellenanzeige
@@ -356,52 +345,59 @@ dem Amt für Personal und Organisation, das prüft, ob die Stelle gemäss Artike
 Art. 18
 Stellenausschreibung (Art. 25 StPG) – Veröffentlichung
 1
-Die externe Stellenausschreibung wird auf dem Internet auf der Website
-des Amtes für Personal und Organisation oder der Website der betreffenden
-Anstalt oder der betreffenden Verwaltungseinheit publiziert und als Sammelinserat im Amtsblatt veröffentlicht. Die externe Stellenausschreibung
-kann jedoch auch nur auf dem Internet veröffentlicht werden bei Funktionen, die regelmässig immer wieder ausgeschrieben werden, oder wenn bei
-besonderen Funktionen mit der Ausschreibung im Amtsblatt keine Bewerbungen zu erwarten sind.
+Die externe Stellenausschreibung wird auf dem Internet auf der Website des
+Amtes für Personal und Organisation oder der Website der betreffenden Anstalt oder der betreffenden Verwaltungseinheit publiziert und als Sammelinserat im Amtsblatt veröffentlicht. Die externe Stellenausschreibung kann jedoch auch nur auf dem Internet veröffentlicht werden bei Funktionen, die regelmässig immer wieder ausgeschrieben werden, oder wenn bei besonderen
+Funktionen mit der Ausschreibung im Amtsblatt keine Bewerbungen zu erwarten sind.
 2
-Die externe Stellenausschreibung kann je nach Art der zu besetzenden
-Stelle und der Arbeitsmarktlage auf weitere Zeitungen oder auf Fachzeit schriften ausgedehnt werden. Die Zeitungen werden nach ihrer geografischen Abdeckung, dem Kreis der Leserinnen und Leser, der Erscheinungshäufigkeit und den Kosten ausgewählt.
+Die externe Stellenausschreibung kann je nach Art der zu besetzenden Stelle und der Arbeitsmarktlage auf weitere Zeitungen oder auf Fachzeitschriften
+ausgedehnt werden. Die Zeitungen werden nach ihrer geografischen Abdeckung, dem Kreis der Leserinnen und Leser, der Erscheinungshäufigkeit und
+den Kosten ausgewählt.
+3
+Die interne Stellenausschreibung, die sich an das gesamte Personal richtet,
+erfolgt über Internet/Intranet und per Rundschreiben. Ist die interne Stellenausschreibung auf eine oder mehrere spezifische Verwaltungseinheiten beschränkt, so werden alle Mitarbeiterinnen und Mitarbeiter der betreffenden
+Verwaltungseinheiten über die Stellenausschreibung informiert.
 
 8
 
 122.70.11
 
 Staatspersonal – R
-3
 
-Die interne Stellenausschreibung, die sich an das gesamte Personal richtet,
-erfolgt über Internet/Intranet und per Rundschreiben. Ist die interne Stellenausschreibung auf eine oder mehrere spezifische Verwaltungseinheiten beschränkt, so werden alle Mitarbeiterinnen und Mitarbeiter der betreffenden
-Verwaltungseinheiten über die Stellenausschreibung informiert.
 Art. 19
 Stellenausschreibung (Art. 25 StPG) – Bewerbungen
 1
-Die Bewerbungen sind an die jeweilige Anstellungsbehörde oder ihre
-Fachstelle zu richten. Die jeweilige Empfängerin erstellt eine Liste der Bewerbungen.
+Die Bewerbungen sind an die jeweilige Anstellungsbehörde oder ihre Fachstelle zu richten. Die jeweilige Empfängerin erstellt eine Liste der Bewerbungen.
 2
-Über Internet/Intranet eingereichte Bewerbungen werden nur dann berücksichtigt, wenn diese Möglichkeit im Inserattext ausdrücklich angegeben
-wurde. Die Risiken des elektronischen Postversands trägt in jedem Fall die
-Absenderin oder der Absender.
+Über Internet/Intranet eingereichte Bewerbungen werden nur dann berücksichtigt, wenn diese Möglichkeit im Inserattext ausdrücklich angegeben wurde. Die Risiken des elektronischen Postversands trägt in jedem Fall die Absenderin oder der Absender.
 Art. 20
 Prüfung der Bewerbungen – Im Allgemeinen (Art. 26 StPG)
 1
 Die Anstellungsbehörde prüft die eingegangenen Bewerbungen oder lässt
 sie von der Dienstchefin oder vom Dienstchef prüfen.
 2
-Das Amt für Personal und Organisation erlässt Richtlinien für die Bearbei tung der Bewerbungen und die Eignungsbeurteilung der Bewerberinnen und
+Das Amt für Personal und Organisation erlässt Richtlinien für die Bearbeitung der Bewerbungen und die Eignungsbeurteilung der Bewerberinnen und
 Bewerber. Die Richtlinien tragen den Grundsätzen der Personalpolitik hinsichtlich der Förderung der Chancengleichheit von Frau und Mann und der
 Förderung der Zweisprachigkeit Rechnung. Das Amt für Personal und Organisation stellt ausserdem Instrumente zur Umschreibung der Anforderungen
 der ausgeschriebenen Stelle und zur Eignungsbeurteilung der Bewerberin
-oder des Bewerbers zur Verfügung. Es kann für die Prüfung der Bewerbun gen beigezogen werden.
+oder des Bewerbers zur Verfügung. Es kann für die Prüfung der Bewerbungen beigezogen werden.
 3
 Die Dienstchefin oder der Dienstchef, die oder der Verantwortliche der
 Fachstelle und die oder der direkte Vorgesetzte wirken bei der Auswahl mit.
 Sie nehmen dazu Stellung.
 4
 Werden die Dienste eines Unternehmens in Anspruch genommen, das auf
-die Auswahl von Bewerberinnen und Bewerbern spezialisiert ist, findet Arti kel 16 sinngemäss Anwendung.
+die Auswahl von Bewerberinnen und Bewerbern spezialisiert ist, findet Artikel 16 sinngemäss Anwendung.
+Art. 21
+
+Prüfung der Bewerbungen – Höhere Kader und besondere Funktionen (Art. 26 StPG)
+1
+Bei der Prüfung einer Bewerbung für eine höhere Kaderfunktion werden ein
+zusätzlicher Eignungstest (beispielsweise Persönlichkeitstest) sowie eine Sicherheitskontrolle vorgenommen. Das Amt für Personal und Organisation erlässt die Richtlinien für den Ablauf des zusätzlichen Eignungstests und für
+die Sicherheitskontrolle, die die Grundsätze des Datenschutzes einhalten
+müssen.
+2
+Zusätzlich zu den in Absatz 1 vorgesehenen Fällen kann die Anstellungsbehörde nach Stellungnahme des Amtes für Personal und Organisation bei der
+Prüfung der Bewerbung einen Eignungstest vornehmen, wenn es die Funktion erfordert.
 
 9
 
@@ -409,54 +405,37 @@ die Auswahl von Bewerberinnen und Bewerbern spezialisiert ist, findet Arti kel 1
 
 Staatspersonal – R
 
-Art. 21
-
-Prüfung der Bewerbungen – Höhere Kader und besondere
-Funktionen (Art. 26 StPG)
-1
-Bei der Prüfung einer Bewerbung für eine höhere Kaderfunktion werden
-ein zusätzlicher Eignungstest (beispielsweise Persönlichkeitstest) sowie eine
-Sicherheitskontrolle vorgenommen. Das Amt für Personal und Organisation
-erlässt die Richtlinien für den Ablauf des zusätzlichen Eignungstests und für
-die Sicherheitskontrolle, die die Grundsätze des Datenschutzes einhalten
-müssen.
-2
-Zusätzlich zu den in Absatz 1 vorgesehenen Fällen kann die Anstellungsbehörde nach Stellungnahme des Amtes für Personal und Organisation bei
-der Prüfung der Bewerbung einen Eignungstest vornehmen, wenn es die
-Funktion erfordert.
-3
-Zusätzlich zu den in Absatz 1 vorgesehenen Fällen wird bei der Prüfung
-der Bewerbungen für eine Funktion, die bezüglich Staatssicherheit oder in
-finanzieller Hinsicht besonderen Risiken ausgesetzt ist, eine Sicherheitskontrolle vorgenommen.
+Zusätzlich zu den in Absatz 1 vorgesehenen Fällen wird bei der Prüfung der
+Bewerbungen für eine Funktion, die bezüglich Staatssicherheit oder in finanzieller Hinsicht besonderen Risiken ausgesetzt ist, eine Sicherheitskontrolle
+vorgenommen.
 4
 Erklärt sich eine Person, für deren Funktion die Durchführung eines Tests
 oder eine Kontrolle im Sinne der Absätze 1 bis 3 vorgesehen ist, damit nicht
-einverstanden, so wird ihre Bewerbung nicht berücksichtigt. Die im Rahmen dieser Tests und Kontrollen gesammelten Daten werden der Bewerberin oder dem Bewerber mitgeteilt.
+einverstanden, so wird ihre Bewerbung nicht berücksichtigt. Die im Rahmen
+dieser Tests und Kontrollen gesammelten Daten werden der Bewerberin oder
+dem Bewerber mitgeteilt.
 5
-Das Amt für Personal und Organisation stellt den Anstellungsbehörden
-eine Liste der Unternehmen zur Verfügung, die befähigt sind, einen Eig nungstest entsprechend der Art der Funktion durchzuführen.
+Das Amt für Personal und Organisation stellt den Anstellungsbehörden eine
+Liste der Unternehmen zur Verfügung, die befähigt sind, einen Eignungstest
+entsprechend der Art der Funktion durchzuführen.
+3
+
 Art. 22
 
 Prüfung der Bewerbungen – Kontrolle durch das Amt für Personal und Organisation und Abschluss des Anstellungsverfahrens
 (Art. 12 StPG)
 1
-Die Anstellungsbehörde übermittelt dem Amt für Personal und Organisation die Liste der Bewerbungen und den Namen der ausgewählten Person.
-Für Anstellungen in der Lohnklasse 25 und höher legt sie einen kurzen Bericht über die getroffene Wahl bei.
+Die Anstellungsbehörde übermittelt dem Amt für Personal und Organisation
+die Liste der Bewerbungen und den Namen der ausgewählten Person. Für
+Anstellungen in der Lohnklasse 25 und höher legt sie einen kurzen Bericht
+über die getroffene Wahl bei.
 2
 Das Amt für Personal und Organisation prüft die Korrektheit des Verfahrens und gibt seine Stellungnahme ab. Die Stellungnahme kann nur negativ
 sein, wenn:
 a) das Amt für Personal und Organisation Unregelmässigkeiten im Verfahren erkannt oder festgestellt hat, dass seine Richtlinien nicht eingehalten wurden, oder
 b) das Profil der Bewerberin oder des Bewerbers offensichtlich nicht dem
 Anforderungsprofil der Stelle entspricht, oder
-10
-
-122.70.11
-
-Staatspersonal – R
-
-c)
-
-bei der Auswahl der Bewerberin oder des Bewerbers diskriminierende
+c) bei der Auswahl der Bewerberin oder des Bewerbers diskriminierende
 Gründe mitgespielt haben, oder
 d) das von der Anstellungsbehörde beantragte Gehalt nicht gesetzeskonform ist.
 3
@@ -464,21 +443,28 @@ Bei negativer Stellungnahme informiert das Amt für Personal und Organisation de
 4
 Mit der Zustimmung der betroffenen Personen übermittelt die Anstellungsbehörde dem Amt für Personal und Organisation die Bewerbungsunterlagen
 von höchstens drei der abgewiesenen Personen, die für den Staat als Arbeitgeber von Interesse sein könnten.
-5
-Nach Abschluss des Anstellungsverfahrens informiert die Anstellungsbehörde oder ihre Fachstelle die nicht berücksichtigten Bewerberinnen und
-Bewerber.
+
+10
+
+122.70.11
+
+Staatspersonal – R
+
+Nach Abschluss des Anstellungsverfahrens informiert die Anstellungsbehörde oder ihre Fachstelle die nicht berücksichtigten Bewerberinnen und Bewerber.
 6
 Die Befugnisse der Fachstellen in Anwendung der Artikel 6 und 11 Abs. 3
-sowie die besonderen Bestimmungen für gewisse Personalkategorien blei ben vorbehalten.
+sowie die besonderen Bestimmungen für gewisse Personalkategorien bleiben
+vorbehalten.
+5
+
 Art. 23
 Vertragsabschluss (Art. 30 StPG)
 1
-Der schriftliche Vertrag wird vom Amt für Personal und Organisation er stellt. Er wird von der Anstellungsbehörde unterschrieben und der angestellten Person in drei Exemplaren zugestellt, mit Beilage eines Exemplars der
-gesetzlichen und reglementarischen Bestimmungen sowie des Pflichtenhef tes.
+Der schriftliche Vertrag wird vom Amt für Personal und Organisation erstellt. Er wird von der Anstellungsbehörde unterschrieben und der angestellten Person in drei Exemplaren zugestellt, mit Beilage eines Exemplars der
+gesetzlichen und reglementarischen Bestimmungen sowie des Pflichtenheftes.
 2
-Die angestellte Person schickt ein von ihr unterschriebenes Exemplar an
-die Anstellungsbehörde und eines an die für die Gehaltszahlung zuständige
-Fachstelle.
+Die angestellte Person schickt ein von ihr unterschriebenes Exemplar an die
+Anstellungsbehörde und eines an die für die Gehaltszahlung zuständige Fachstelle.
 3
 In Anwendung von Artikel 6 kann der Vertrag von der Fachstelle auf der
 Grundlage von Verwaltungsrichtlinien des Amtes für Personal und Organisation erstellt werden.
@@ -494,65 +480,54 @@ Der schriftliche Vertrag führt namentlich auf:
 a) die ausgeübte Funktion und die Dienststelle, der die Mitarbeiterin oder
 der Mitarbeiter zugeteilt ist;
 b) den Beschäftigungsgrad;
+c) gegebenenfalls den Hinweis, dass die Stelle gemäss Artikel 33 Abs. 1
+nicht oder nur teilweise garantiert ist;
+d) das Datum des Stellenantritts;
+e) die Gehaltsklasse und -stufe;
+f)
+das Ferienguthaben für das laufende Jahr;
+g) die Dauer der Probezeit und das Datum der Gewährung der nächsten
+jährlichen Gehaltserhöhung;
+
 11
 
 122.70.11
 
 Staatspersonal – R
 
-c)
-d)
-e)
-f)
-g)
 h)
 
 i)
 j)
 k)
 
-gegebenenfalls den Hinweis, dass die Stelle gemäss Artikel 33 Abs. 1
-nicht oder nur teilweise garantiert ist;
-das Datum des Stellenantritts;
-die Gehaltsklasse und -stufe;
-das Ferienguthaben für das laufende Jahr;
-die Dauer der Probezeit und das Datum der Gewährung der nächsten
-jährlichen Gehaltserhöhung;
-die Verpflichtung, den Gesundheitsfragebogen auszufüllen und sich
-gegebenenfalls einer ergänzenden ärztlichen Untersuchung zu unterziehen, sowie den Vorbehalt der Folgen der Ergebnisse des Fragebogens und des Befundes der ergänzenden ärztlichen Untersuchung;
+die Verpflichtung, den Gesundheitsfragebogen auszufüllen und sich gegebenenfalls einer ergänzenden ärztlichen Untersuchung zu unterziehen, sowie den Vorbehalt der Folgen der Ergebnisse des Fragebogens
+und des Befundes der ergänzenden ärztlichen Untersuchung;
 die Adresse der für die Gehaltsabrechnung der angestellten Person zuständigen Fachstelle;
 den Anschluss an die Pensionskasse des Staatspersonals;
-gegebenenfalls die besonderen Anstellungsbedingungen, namentlich
-die Kündigungsfristen für Personal mit befristeter Anstellung oder mit
-einer Anstellung ohne Stellengarantie.
+gegebenenfalls die besonderen Anstellungsbedingungen, namentlich die
+Kündigungsfristen für Personal mit befristeter Anstellung oder mit einer Anstellung ohne Stellengarantie.
 
 Art. 25
 Ärztliche Untersuchung (Art. 28 StPG) – Fragebogen
 1
-Die ärztliche Untersuchung ist obligatorisch, wenn die Bewerberin oder
-der Bewerber für eine Dauer von mindestens einem Jahr angestellt wird.
+Die ärztliche Untersuchung ist obligatorisch, wenn die Bewerberin oder der
+Bewerber für eine Dauer von mindestens einem Jahr angestellt wird.
 2
 Sie erfolgt auf der Grundlage eines von der Pensionskasse des Staatspersonals (die Pensionskasse) erstellten Gesundheitsfragebogens, der der Bewerberin oder dem Bewerber spätestens mit dem Anstellungsvertrag zugestellt
 wird.
 Art. 26
 Ärztliche Untersuchung (Art. 28 StPG) – Durchführung
 1
-Die angestellte Person füllt den Gesundheitsfragebogen aus und schickt
-ihn dann an die Vertrauensärztin oder den Vertrauensarzt des Staates.
+Die angestellte Person füllt den Gesundheitsfragebogen aus und schickt ihn
+dann an die Vertrauensärztin oder den Vertrauensarzt des Staates.
 2
 Die Vertrauensärztin oder der Vertrauensarzt bestimmt innert Monatsfrist
-nach Erhalt des Fragebogens, ob eine ergänzende ärztliche Untersuchung
-erforderlich ist und ob die angestellte Person die vorgesehene Tätigkeit ausüben kann. Sie oder er teilt den Befund der Anstellungsbehörde, der Pensi onskasse und der angestellten Person mit.
+nach Erhalt des Fragebogens, ob eine ergänzende ärztliche Untersuchung erforderlich ist und ob die angestellte Person die vorgesehene Tätigkeit ausüben kann. Sie oder er teilt den Befund der Anstellungsbehörde, der Pensionskasse und der angestellten Person mit.
 3
 Eine allfällige ergänzende ärztliche Untersuchung erfolgt bei einer Ärztin
-oder einem Arzt für Allgemeinmedizin, Innere Medizin oder Chirurgie frei er Wahl mit einer Bewilligung zur Berufsausübung im Kanton Freiburg.
-
-12
-
-122.70.11
-
-Staatspersonal – R
-
+oder einem Arzt für Allgemeinmedizin, Innere Medizin oder Chirurgie freier
+Wahl mit einer Bewilligung zur Berufsausübung im Kanton Freiburg.
 Art. 27
 
 Ärztliche Untersuchung (Art. 28 StPG) – Unzureichender Gesundheitszustand
@@ -561,20 +536,27 @@ Erlaubt es der Gesundheitszustand der angestellten Person nicht, die vorgesehene
 2
 Die Anstellungsbehörde informiert die angestellte Person umgehend auf
 schriftlichem Wege.
-3
+
+12
+
+122.70.11
+
+Staatspersonal – R
+
 Die Wirkungen der Anstellung erlöschen nach Erhalt dieser Mitteilung
 oder, falls die angestellte Person ihre Stelle bereits angetreten hat, am Ende
 der auf den Erhalt der Mitteilung folgenden Woche.
 4
 Eine Falschangabe zum Gesundheitszustand gilt als wichtiger Entlassungsgrund im Sinne von Artikel 44 StPG und von Artikel 32 dieses Reglements.
+3
+
 4
 
 Dienstverhältnis
 
 Art. 28
 
-Offizielle Anerkennung der besonderen Eigenschaft als Mitarbeiterin oder Mitarbeiter des öffentlichen Dienstes (Art. 32
-StPG)
+Offizielle Anerkennung der besonderen Eigenschaft als Mitarbeiterin oder Mitarbeiter des öffentlichen Dienstes (Art. 32 StPG)
 1
 Die offizielle Anerkennung der besonderen Eigenschaft als Mitarbeiterin
 oder Mitarbeiter des öffentlichen Dienstes erfolgt in einer schriftlichen, vom
@@ -584,44 +566,46 @@ Die Anstellungsbehörde übergibt diese offizielle Anerkennung den betreffenden 
 3
 Für das für weniger als zwei Jahre und das im Stundenlohn angestellte Personal erfolgt keine offizielle Anerkennung.
 4
-Für Personal, dessen Gehalt unterhalb der der Funktion zugeordneten
-Klassen festgesetzt ist, erfolgt keine offizielle Anerkennung. Diese Mitarbeiterinnen und Mitarbeiter können jedoch frühestens nach drei Dienstjah ren offiziell anerkannt werden, wenn ihre Leistungen den Anforderungen
-der Stelle entsprechen und von ihnen keine Zusatzausbildung verlangt wurde.
+Für Personal, dessen Gehalt unterhalb der der Funktion zugeordneten Klassen festgesetzt ist, erfolgt keine offizielle Anerkennung. Diese Mitarbeiterinnen und Mitarbeiter können jedoch frühestens nach drei Dienstjahren offiziell
+anerkannt werden, wenn ihre Leistungen den Anforderungen der Stelle entsprechen und von ihnen keine Zusatzausbildung verlangt wurde.
 Art. 29
 Ordentliche Kündigung (Art. 37–41 StPG) – Verfahren
 1
 Das Kündigungsverfahren kann erst dann eingeleitet werden, wenn aus einer vorangehenden Personalbeurteilung der Mitarbeiterin oder des Mitarbeiters im Sinne von Artikel 22 StPG eine Unzulänglichkeit in einem der auf
 dem Beurteilungsblatt aufgeführten Hauptkriterien hervorgeht.
-
-13
-
-122.70.11
-
-Staatspersonal – R
 2
-
 Im Anschluss an diese Personalbeurteilung oder gegebenenfalls deren Wiedererwägung ergeht eine schriftliche Verwarnung an die Mitarbeiterin oder
 den Mitarbeiter. Diese kann von der Dienstchefin oder dem Dienstchef oder
 von der Anstellungsbehörde erteilt werden. Die schriftliche Verwarnung
 führt klar die festgestellten Mängel auf und setzt eine angemessene Frist für
 deren Behebung. Wurden im Anschluss an die Personalbeurteilung Begleitmassnahmen oder Massnahmen zur Ausbildung der Mitarbeiterin oder des
 Mitarbeiters getroffen, so wird dies in der Verwarnung erwähnt.
-3
-Nach Ablauf der in der Verwarnung gesetzten Frist wird eine neue Perso nalbeurteilung durchgeführt. Zeigt sich dabei, dass die festgestellten Mängel weiter bestehen, so leitet die Anstellungsbehörde das Kündigungsverfahren ein.
+
+13
+
+122.70.11
+
+Staatspersonal – R
+
+Nach Ablauf der in der Verwarnung gesetzten Frist wird eine neue Personalbeurteilung durchgeführt. Zeigt sich dabei, dass die festgestellten Mängel
+weiter bestehen, so leitet die Anstellungsbehörde das Kündigungsverfahren
+ein.
 4
 Die Anstellungsbehörde oder die gemäss Artikel 40 Abs. 2 StPG bezeichnete Person hört die betroffene Person mündlich an. Sie kann weitere Ermittlungen zur Vervollständigung des Dossiers durchführen.
 5
-Nach der Anhörung und gegebenenfalls den weiteren Ermittlungen setzt
-die Anstellungsbehörde oder die von ihr bezeichnete Person der betreffen den Mitarbeiterin oder dem betreffenden Mitarbeiter eine Frist, innerhalb
-der sie oder er das Dossier einsehen und Bemerkungen dazu anbringen
-kann.
+Nach der Anhörung und gegebenenfalls den weiteren Ermittlungen setzt die
+Anstellungsbehörde oder die von ihr bezeichnete Person der betreffenden
+Mitarbeiterin oder dem betreffenden Mitarbeiter eine Frist, innerhalb der sie
+oder er das Dossier einsehen und Bemerkungen dazu anbringen kann.
+3
+
 Art. 30
 Ordentliche Kündigung (Art. 37–41 StPG) – Entscheid
 1
 Nach Ablauf der Frist für die Einsichtnahme fällt die Anstellungsbehörde
 ihren Entscheid. Der Entscheid kann bestehen:
-a) in einer Kündigung mit einer Kündigungsfrist von drei Monaten auf
-das Ende eines Monats gemäss Artikel 37 StPG;
+a) in einer Kündigung mit einer Kündigungsfrist von drei Monaten auf das
+Ende eines Monats gemäss Artikel 37 StPG;
 b) in einer Versetzung im Sinne von Artikel 34 Abs. 1 Bst. d StPG;
 c) in der Zustellung einer erneuten Verwarnung;
 d) im Verzicht auf das Ergreifen einer Massnahme.
@@ -632,57 +616,55 @@ Ordentliche Kündigung (Art. 37–41 StPG) – Besondere Fälle
 1
 Das Dienstverhältnis des Personals mit befristeter Anstellung endet von
 Rechts wegen mit dem Ablauf des Vertrags.
+2
+Sieht der Vertrag eine vorzeitige Kündigung vor und ist er für eine Dauer
+von weniger als zwei Jahren abgeschlossen, so kann das Dienstverhältnis
+vom Arbeitgeber jederzeit aufgelöst werden, und zwar unter Einhaltung einer
+einwöchigen Kündigungsfrist auf das Ende einer Woche in den ersten drei
+Monaten, einer einmonatigen Kündigungsfrist auf das Ende eines Monats bis
+zum Ende des ersten Dienstjahres und einer zweimonatigen Kündigungsfrist
+auf das Ende eines Monats im folgenden Jahr.
+3
+Wird der Vertrag für eine Dauer von zwei Jahren oder mehr abgeschlossen,
+so ist die vorzeitige ordentliche Kündigung nur dann möglich, wenn dies im
+Vertrag ausdrücklich vorgesehen ist und die Kündigung gemäss den Artikeln
+29 und 30 erfolgt.
 
 14
 
 122.70.11
 
 Staatspersonal – R
-2
 
-Sieht der Vertrag eine vorzeitige Kündigung vor und ist er für eine Dauer
-von weniger als zwei Jahren abgeschlossen, so kann das Dienstverhältnis
-vom Arbeitgeber jederzeit aufgelöst werden, und zwar unter Einhaltung einer einwöchigen Kündigungsfrist auf das Ende einer Woche in den ersten
-drei Monaten, einer einmonatigen Kündigungsfrist auf das Ende eines Monats bis zum Ende des ersten Dienstjahres und einer zweimonatigen Kündi gungsfrist auf das Ende eines Monats im folgenden Jahr.
-3
-Wird der Vertrag für eine Dauer von zwei Jahren oder mehr abgeschlossen,
-so ist die vorzeitige ordentliche Kündigung nur dann möglich, wenn dies im
-Vertrag ausdrücklich vorgesehen ist und die Kündigung gemäss den Artikeln
-29 und 30 erfolgt.
-4
 Das Dienstverhältnis des Personals im Stundenlohn endet automatisch zum
 im Vertrag vereinbarten Zeitpunkt. Bei einem ausnahmsweise für eine unbefristete Dauer abgeschlossenen Vertrag gemäss Artikel 1 Abs. 3 in fine kann
 das Dienstverhältnis unter Einhaltung der Kündigungsfristen nach Absatz 2
 jederzeit aufgelöst werden. Ab dem 10. Dienstjahr kann mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats gekündigt werden.
 5
-Das Dienstverhältnis des für eine unbefristete Dauer angestellten Personals, dessen Gehalt unterhalb der der Funktion zugeordneten Klassen festgesetzt ist, kann unter Einhaltung der Kündigungsfristen nach Absatz 2 jeder zeit aufgelöst werden. Vorbehalten bleibt der Fall, in dem die Person gemäss Artikel 28 Abs. 4, 2. Satz, offiziell in der besonderen Eigenschaft als
-Mitarbeiterin oder Mitarbeiter des öffentlichen Dienstes anerkannt wurde.
+Das Dienstverhältnis des für eine unbefristete Dauer angestellten Personals,
+dessen Gehalt unterhalb der der Funktion zugeordneten Klassen festgesetzt
+ist, kann unter Einhaltung der Kündigungsfristen nach Absatz 2 jederzeit aufgelöst werden. Vorbehalten bleibt der Fall, in dem die Person gemäss Artikel
+28 Abs. 4, 2. Satz, offiziell in der besonderen Eigenschaft als Mitarbeiterin
+oder Mitarbeiter des öffentlichen Dienstes anerkannt wurde.
+4
+
 Art. 32
 Verfahren bei Entlassung aus wichtigen Gründen (Art. 44 StPG)
 1
 Das Entlassungsverfahren kann eingeleitet werden, sobald ernst zu nehmende Hinweise für einen Entlassungsgrund vorhanden sind.
 2
-Je nach Art des vermuteten Grundes und wenn das Vertrauensverhältnis
-mit der Mitarbeiterin oder dem Mitarbeiter nicht unwiderruflich gestört ist,
-stellt die Anstellungsbehörde der betreffenden Mitarbeiterin oder dem
-betreffenden Mitarbeiter eine schriftliche Verwarnung zu gemäss Artikel 29
-Abs. 2. In diesem Fall richtet sich das Verfahren nach Artikel 29 Abs. 3–5.
+Je nach Art des vermuteten Grundes und wenn das Vertrauensverhältnis mit
+der Mitarbeiterin oder dem Mitarbeiter nicht unwiderruflich gestört ist, stellt
+die Anstellungsbehörde der betreffenden Mitarbeiterin oder dem betreffenden
+Mitarbeiter eine schriftliche Verwarnung zu gemäss Artikel 29 Abs. 2. In diesem Fall richtet sich das Verfahren nach Artikel 29 Abs. 3–5.
 3
-Ist der vermutete Grund besonders schwer wiegender Art und stellt er
-einen unwiderruflichen Bruch des Vertrauensverhältnisses dar, so geht die
-Anstellungsbehörde direkt gemäss Artikel 29 Abs. 4 und 5 vor.
+Ist der vermutete Grund besonders schwer wiegender Art und stellt er einen
+unwiderruflichen Bruch des Vertrauensverhältnisses dar, so geht die Anstellungsbehörde direkt gemäss Artikel 29 Abs. 4 und 5 vor.
 4
-Ist der Grund nach Absatz 3 von Anfang an erwiesen (z.B. wenn jemand
-auf frischer Tat ertappt wird) oder gesteht die Mitarbeiterin oder der Mitarbeiter den erhobenen Tatbestand ein, so spricht die Anstellungsbehörde die
-Entlassung unmittelbar nach Anhören der Mitarbeiterin oder des Mitarbei ters aus.
-
-15
-
-122.70.11
-
-Staatspersonal – R
+Ist der Grund nach Absatz 3 von Anfang an erwiesen (z.B. wenn jemand auf
+frischer Tat ertappt wird) oder gesteht die Mitarbeiterin oder der Mitarbeiter
+den erhobenen Tatbestand ein, so spricht die Anstellungsbehörde die Entlassung unmittelbar nach Anhören der Mitarbeiterin oder des Mitarbeiters aus.
 5
-
 Die Entlassung wird nach Erhalt des Entscheids durch die Mitarbeiterin
 oder den Mitarbeiter rechtskräftig.
 Art. 33
@@ -690,11 +672,18 @@ Abschaffung einer Stelle (Art. 47 StPG)
 1
 Als Abschaffung einer Stelle gilt:
 a) die vollständige oder teilweise Abschaffung einer im Anstellungsvertrag garantierten Stelle;
-b) die dauerhafte und wesentliche Änderung des Pflichtenhefts der Inhaberin oder des Inhabers einer im Anstellungsvertrag garantierten Stel le;
+b) die dauerhafte und wesentliche Änderung des Pflichtenhefts der Inhaberin oder des Inhabers einer im Anstellungsvertrag garantierten Stelle;
 c) die Abschaffung einer nicht garantierten Stelle, wenn sie nach sieben
-aufeinander folgenden, von der Inhaberin oder vom Inhaber dieser
-Stelle geleisteten Dienstjahren erfolgt;
-d) die Verringerung der Zahl der Unterrichtseinheiten einer Lehrerin oder
+aufeinander folgenden, von der Inhaberin oder vom Inhaber dieser Stelle geleisteten Dienstjahren erfolgt;
+15
+
+122.70.11
+
+Staatspersonal – R
+
+d)
+
+die Verringerung der Zahl der Unterrichtseinheiten einer Lehrerin oder
 eines Lehrers gegenüber der im Anstellungsvertrag garantierten Zahl
 von Unterrichtseinheiten;
 e) die erhebliche Verringerung der Zahl der Unterrichtseinheiten, die im
@@ -703,10 +692,9 @@ sind, gegenüber der durchschnittlichen Zahl von Unterrichtseinheiten,
 die regelmässig während sieben aufeinander folgenden Schuljahren
 übernommen wurden.
 2
-Spätestens wenn die Abschaffung einer Stelle beschlossen ist, leitet die
-Anstellungsbehörde das Dossier der betroffenen Person an die Fachstelle
-und wenn nötig an das Amt für Personal und Organisation weiter, die das
-Dossier im Hinblick auf eine Neuanstellung in Zirkulation setzen.
+Spätestens wenn die Abschaffung einer Stelle beschlossen ist, leitet die Anstellungsbehörde das Dossier der betroffenen Person an die Fachstelle und
+wenn nötig an das Amt für Personal und Organisation weiter, die das Dossier
+im Hinblick auf eine Neuanstellung in Zirkulation setzen.
 3
 Sechs Monate bevor die Stelle tatsächlich abgeschafft wird, wird das
 Dienstverhältnis bedingt aufgelöst, wenn der betroffenen Person nicht schon
@@ -720,45 +708,59 @@ Bei teilweiser Abschaffung der Stelle bezieht sich die Auflösung des
 Dienstverhältnisses nur auf den abgeschafften Teil der Stelle.
 6
 Die für das Lehrpersonal geltenden Vorschriften, insbesondere bei Teilzeitanstellung, bleiben vorbehalten.
+Art. 34
 
+Entschädigung bei Stellenabschaffung (Art. 47 StPG) – Unbefristeter Vertrag
+1
+Die Entschädigung bei Stellenabschaffung beträgt bei einer Kündigung:
+a) ein Wochengehalt (einschliesslich 13. Monatsgehalt), sofern die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung weniger als 30 Jahre alt ist oder weniger als 3 Dienstjahre geleistet hat;
+b) das dreifache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
+die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung zwischen dem vollendeten 30. und dem 40. Altersjahr steht;
+c) das fünffache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
+die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung zwischen dem vollendeten 40. und dem 50. Altersjahr steht;
+d) das sechsfache Monatsgehalt, sofern die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung das 50. Altersjahr vollendet hat.
 16
 
 122.70.11
 
 Staatspersonal – R
 
-Art. 34
-
-Entschädigung bei Stellenabschaffung (Art. 47 StPG) – Unbefristeter Vertrag
-1
-Die Entschädigung bei Stellenabschaffung beträgt bei einer Kündigung:
-a) ein Wochengehalt (einschliesslich 13. Monatsgehalt), sofern die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung
-weniger als 30 Jahre alt ist oder weniger als 3 Dienstjahre geleistet
-hat;
-b) das dreifache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
-die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung zwischen dem vollendeten 30. und dem 40. Altersjahr steht;
-c) das fünffache Monatsgehalt (einschliesslich 13. Monatsgehalt), sofern
-die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung zwischen dem vollendeten 40. und dem 50. Altersjahr steht;
-d) das sechsfache Monatsgehalt, sofern die Mitarbeiterin oder der Mitarbeiter zum Zeitpunkt der Stellenabschaffung das 50. Altersjahr vollendet hat.
-2
-Der in Absatz 1 vorgesehene Betrag wird pro geleistete vier Dienstjahre
-um ein Monatsgehalt (einschliesslich 13. Monatsgehalt) erhöht.
+Der in Absatz 1 vorgesehene Betrag wird pro geleistete vier Dienstjahre um
+ein Monatsgehalt (einschliesslich 13. Monatsgehalt) erhöht.
 3
-Bei Versetzung an Stelle der Entlassung hat die Mitarbeiterin oder der Mit arbeiter Anspruch auf eine Entschädigung, die entsprechend den Absätzen 1
-und 2 und auf der Grundlage der Differenz zwischen dem alten und dem
-neuen Gehalt berechnet wird.
+Bei Versetzung an Stelle der Entlassung hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Entschädigung, die entsprechend den Absätzen 1
+und 2 und auf der Grundlage der Differenz zwischen dem alten und dem neuen Gehalt berechnet wird.
 4
 Der Artikel 38 bleibt vorbehalten.
+2
+
 Art. 35
 
 Entschädigung bei Stellenabschaffung (Art. 47 StPG) – Befristeter Vertrag
 1
-Mitarbeiterinnen und Mitarbeiter mit befristetem Vertrag haben keinen
-Entschädigungsanspruch bei Abschaffung ihrer Stelle, wenn diese zum vertraglich vereinbarten Zeitpunkt erfolgt.
+Mitarbeiterinnen und Mitarbeiter mit befristetem Vertrag haben keinen Entschädigungsanspruch bei Abschaffung ihrer Stelle, wenn diese zum vertraglich vereinbarten Zeitpunkt erfolgt.
 2
 Bei Abschaffung einer Stelle vor Vertragsende und ohne vertraglich vorgesehene vorzeitige Kündigungsmöglichkeit wird die Entschädigung gemäss
 Artikel 34 gewährt. Sie darf jedoch nicht über dem Gehalt liegen, das die
-Mitarbeiterin oder der Mitarbeiter bis zum vertraglich vereinbarten Zeitpunkt hätte beziehen können.
+Mitarbeiterin oder der Mitarbeiter bis zum vertraglich vereinbarten Zeitpunkt
+hätte beziehen können.
+Art. 36
+Dauernde Arbeitsunfähigkeit (Art. 48 StPG)
+1
+Bei dauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall informiert
+die Fachstelle zwei Monate vor Ablauf der 365 Ganztages- oder Teilabwesenheiten wegen Arbeitsunfähigkeit die Mitarbeiterin oder den Mitarbeiter
+darüber, dass das Dienstverhältnis von Rechts wegen beendet wird. Der Artikel 84 bleibt im Übrigen vorbehalten.
+Art. 37
+Freiwillige Pensionierung (Art. 50 StPG) – Grundsatz
+1
+Im Einverständnis mit der Anstellungsbehörde kann die Mitarbeiterin oder
+der Mitarbeiter teilweise in den Ruhestand treten, sofern der Mindestbeschäftigungsgrad beim Staat weiterhin 40 % beträgt. Die Teilpensionierung kann
+in zwei Schritten erfolgen, wobei jedoch der Mindestbeschäftigungsgrad einzuhalten ist. Im Interesse des Arbeitgebers kann im Einvernehmen mit der
+Mitarbeiterin oder dem Mitarbeiter ein Mindestbeschäftigungsgrad von weniger als 40 % vereinbart werden.
+2
+Bei vollständiger Pensionierung oder von der Anstellungsbehörde genehmigter Teilpensionierung beteiligt sich der Staat an der Rückerstattung des
+von der Pensionskasse des Staatspersonals gewährten AHV-Vorschusses, sofern die Mitarbeiterin oder der Mitarbeiter mindestens 13 Jahre im Dienst des
+Staates tätig war und ihr oder sein Verhalten den Anforderungen der ausgeübten Funktion entsprach.
 
 17
 
@@ -766,54 +768,28 @@ Mitarbeiterin oder der Mitarbeiter bis zum vertraglich vereinbarten Zeitpunkt h�
 
 Staatspersonal – R
 
-Art. 36
-Dauernde Arbeitsunfähigkeit (Art. 48 StPG)
-1
-Bei dauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall informiert
-die Fachstelle zwei Monate vor Ablauf der 365 Ganztages- oder Teilabwe senheiten wegen Arbeitsunfähigkeit die Mitarbeiterin oder den Mitarbeiter
-darüber, dass das Dienstverhältnis von Rechts wegen beendet wird. Der Artikel 84 bleibt im Übrigen vorbehalten.
-Art. 37
-Freiwillige Pensionierung (Art. 50 StPG) – Grundsatz
-1
-Im Einverständnis mit der Anstellungsbehörde kann die Mitarbeiterin oder
-der Mitarbeiter teilweise in den Ruhestand treten, sofern der Mindestbeschäftigungsgrad beim Staat weiterhin 40 % beträgt. Die Teilpensionierung
-kann in zwei Schritten erfolgen, wobei jedoch der Mindestbeschäftigungsgrad einzuhalten ist. Im Interesse des Arbeitgebers kann im Einvernehmen
-mit der Mitarbeiterin oder dem Mitarbeiter ein Mindestbeschäftigungsgrad
-von weniger als 40 % vereinbart werden.
-2
-Bei vollständiger Pensionierung oder von der Anstellungsbehörde genehmigter Teilpensionierung beteiligt sich der Staat an der Rückerstattung des
-von der Pensionskasse des Staatspersonals gewährten AHV-Vorschusses, sofern die Mitarbeiterin oder der Mitarbeiter mindestens 13 Jahre im Dienst
-des Staates tätig war und ihr oder sein Verhalten den Anforderungen der
-ausgeübten Funktion entsprach.
-3
 Wurde die Arbeitstätigkeit beim Staat mehr als zehn Jahre lang unterbrochen, so werden die vor dem Unterbruch geleisteten Arbeitsjahre nicht berücksichtigt.
+3
+
 Art. 37a
 
 Freiwillige Pensionierung (Art. 50 StPG) – Höhe und Berechnung der Beteiligung des Staates
 1
-Die Beteiligung des Staates entspricht höchstens 90 % der monatlichen
-maximalen AHV-Altersrente multipliziert mit 60 Monaten.
+Die Beteiligung des Staates entspricht höchstens 90 % der monatlichen maximalen AHV-Altersrente multipliziert mit 60 Monaten.
 2
-Bei vollständiger Pensionierung ab dem vollendeten 60. Altersjahr ent spricht die Beteiligung des Staates 90 % der maximalen AHV-Altersrente.
+Bei vollständiger Pensionierung ab dem vollendeten 60. Altersjahr entspricht die Beteiligung des Staates 90 % der maximalen AHV-Altersrente.
 Sie wird bis zu dem Zeitpunkt ausbezahlt, in dem das AHV-Rentenalter erreicht ist oder ein Anspruch auf eine IV-Rente entsteht.
 3
 Erfolgt die Pensionierung vor dem vollendeten 60. Altersjahr, so wird der
 Höchstbetrag nach Absatz 1 pro vorgezogenen Monat anteilsmässig gekürzt.
 4
-Bei Teilpensionierung wird die Beteiligung des Staates nach den Absätzen
-2 und 3 dem Pensionierungsgrad angepasst.
-
-18
-
-122.70.11
-
-Staatspersonal – R
+Bei Teilpensionierung wird die Beteiligung des Staates nach den Absätzen 2
+und 3 dem Pensionierungsgrad angepasst.
 5
-
 Massgebend für die anteilige Berechnung der Beteiligung des Staates ist
 ausserdem der durchschnittliche Beschäftigungsgrad der Mitarbeiterin oder
-des Mitarbeiters in den letzten 7 Arbeitsjahren beim Staat. Fällt die Berech nung bei Berücksichtigung der letzten 13 Jahre für die Mitarbeiterin oder
-den Mitarbeiter vorteilhafter aus, werden jedoch diese berücksichtigt.
+des Mitarbeiters in den letzten 7 Arbeitsjahren beim Staat. Fällt die Berechnung bei Berücksichtigung der letzten 13 Jahre für die Mitarbeiterin oder den
+Mitarbeiter vorteilhafter aus, werden jedoch diese berücksichtigt.
 6
 Die Zahlungsmodalitäten für die Beteiligung an der Rückerstattung des
 AHV-Vorschusses an die Pensionskasse des Staates werden in der Gesetzgebung über die Pensionskasse des Staatspersonals festgelegt.
@@ -829,60 +805,71 @@ Betrag gekürzt, welcher der vor der Wiederanstellung festgelegten Beteiligung d
 Art. 38
 Höchstalter (Art. 51 StPG)
 1
-Das Höchstalter für die Pensionierung beträgt 65 Jahre. Der Absatz 2
-bleibt vorbehalten.
-2
-Die Mitarbeiterin oder der Mitarbeiter kann beantragen, über das Höchstalter von 65 Jahren hinaus bis zum 67. Altersjahr im Dienst zu verbleiben.
-Der Antrag muss mindestens sechs Monate vor Vollendung des 65. Altersjahres bei der Anstellungsbehörde eingereicht werden. Die Anstellungsbehörde kann ihre Zustimmung verweigern, wenn sie der Auffassung ist, dass
-die Weiterbeschäftigung für den Dienstbetrieb oder die Weiterentwicklung
-dessen Tätigkeiten ungünstig ist.
+Das Höchstalter für die Pensionierung beträgt 65 Jahre. Der Absatz 2 bleibt
+vorbehalten.
+
+18
+
+122.70.11
+
+Staatspersonal – R
+
+Die Mitarbeiterin oder der Mitarbeiter kann beantragen, über das Höchstalter von 65 Jahren hinaus bis zum 67. Altersjahr im Dienst zu verbleiben. Der
+Antrag muss mindestens sechs Monate vor Vollendung des 65. Altersjahres
+bei der Anstellungsbehörde eingereicht werden. Die Anstellungsbehörde
+kann ihre Zustimmung verweigern, wenn sie der Auffassung ist, dass die
+Weiterbeschäftigung für den Dienstbetrieb oder die Weiterentwicklung dessen Tätigkeiten ungünstig ist.
 3
 Die besonderen Bestimmungen für Personalkategorien, für die ein tieferes
 oder höheres Höchstalter festgelegt wird, bleiben vorbehalten.
+2
+
 Art. 39
 Versetzung in den Ruhestand (Art. 52–54 StPG)
 1
 Es kann eine teilweise Versetzung in den Ruhestand zu höchstens 60 %
 oder die vollständige Versetzung in den Ruhestand erfolgen.
-
-19
-
-122.70.11
-
-Staatspersonal – R
 2
-
-Der Staat richtet den in den Ruhestand versetzten Mitarbeiterinnen und
-Mitarbeitern unter Vorbehalt von Absatz 4 folgende Leistungen aus:
+Der Staat richtet den in den Ruhestand versetzten Mitarbeiterinnen und Mitarbeitern unter Vorbehalt von Absatz 4 folgende Leistungen aus:
 a) bei Versetzung in den Ruhestand vor Erreichen des gesetzlichen AHVAlters eine Beteiligung an der Rückerstattung des AHV-Vorschusses
 nach Artikel 37a;
 b) bei Versetzung in den Ruhestand vor dem vollendeten 60. Altersjahr
 den Auskauf der versicherungstechnischen Kürzung nach dem Gesetz
 über die Pensionskasse des Staatspersonals.
 3
-Ist die Versetzung in den Ruhestand die Folge eines Fehlverhaltens, so
-können die Leistungen des Staates gekürzt oder gestrichen werden.
+Ist die Versetzung in den Ruhestand die Folge eines Fehlverhaltens, so können die Leistungen des Staates gekürzt oder gestrichen werden.
 4
 Bei Versetzung in den Ruhestand wegen Stellenabschaffung richtet der
 Staat die gleichen Leistungen aus wie nach Absatz 2. Die Beteiligung an der
 Rückerstattung des AHV-Vorschusses beträgt bei einer Vollzeitstelle jedoch
-100 % der maximalen AHV-Rente. Diese Leistungen ersetzen die Entschä digung nach Artikel 34.
+100 % der maximalen AHV-Rente. Diese Leistungen ersetzen die Entschädigung nach Artikel 34.
 5
 Bei teilweiser Versetzung in den Ruhestand werden die Leistungen des
 Staates in jedem Fall im Verhältnis zum entsprechenden Prozentsatz angepasst.
 5
-5.1
 
 Arbeitszeit und Arbeitsabwesenheit
+
+5.1
+
 Arbeitsdauer (Art. 58 StPG)
 
 Art. 40
 1
+
 Die wöchentliche Arbeitsdauer beträgt 42 Stunden.
-2
+
+19
+
+122.70.11
+
+Staatspersonal – R
+
 Die Bestimmungen über die Arbeitszeitmodelle im Reglement über die
 Arbeitszeit des Staatspersonals sowie die besonderen Bestimmungen für
 gewisse Personalkategorien bleiben vorbehalten.
+2
+
 5.2
 
 Ordentliche Arbeitszeit
@@ -892,29 +879,20 @@ Art. 41
 1
 Die wöchentliche Arbeitszeit wird auf fünf Tage verteilt.
 2
-Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
-vorbehalten.
+Die besonderen Bestimmungen für gewisse Personalkategorien bleiben vorbehalten.
 Art. 42
 Wöchentliche freie Tage (Art. 58 StPG)
 1
 Die wöchentlichen freien Tage sind der Samstag und der Sonntag.
-
-20
-
-122.70.11
-
-Staatspersonal – R
 2
-
 Wenn die Funktion der Mitarbeiterin oder des Mitarbeiters es erfordert und
-das Pflichtenheft es vorsieht, können andere, in der Regel aufeinander folgende Wochentage zu freien Tagen bestimmt werden; mindestens einmal
-pro Monat muss darunter der Sonntag sein.
+das Pflichtenheft es vorsieht, können andere, in der Regel aufeinander folgende Wochentage zu freien Tagen bestimmt werden; mindestens einmal pro
+Monat muss darunter der Sonntag sein.
 Art. 43
 Dienstfreie Tage (Art. 58 StPG) – Begriff
 1
 Dienstfreie Tage im Sinne dieses Reglements sind:
-a) die gesetzlichen Feiertage, nämlich Neujahr, Karfreitag, Auffahrt,
-Fronleichnam, Mariä Himmelfahrt, der 1. August, Allerheiligen, Mariä Unbefleckte Empfängnis und Weihnachten;
+a) die gesetzlichen Feiertage, nämlich Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, der 1. August, Allerheiligen, Mariä Unbefleckte Empfängnis und Weihnachten;
 b) der 2. Januar, der Ostermontag, der Pfingstmontag, der 26. Dezember
 und die Nachmittage des 1. Mais und des 24. Dezembers.
 2
@@ -926,11 +904,18 @@ Art. 44
 
 Dienstfreie Tage (Art. 58 StPG) – Arbeit während der dienstfreien Tage
 1
-Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und deren Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer
-ordentlichen Arbeitszeit während der dienstfreien Tage zu leisten.
+Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und deren
+Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer ordentlichen Arbeitszeit während der dienstfreien Tage zu leisten.
 2
 Die während einem ganzen oder halben dienstfreien Tag geleistete Arbeit
 wird mit Urlaub von gleicher Dauer ausgeglichen.
+
+20
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 45
 Tägliche Arbeitszeit (Art. 58 StPG) – Frei wählbare Arbeitszeit
 1
@@ -938,21 +923,14 @@ Die Verwaltungseinheiten richten elektronische oder mechanische
 Zeiterfassungsgeräte ein.
 2
 Die Arbeitszeit setzt sich aus einer obligatorischen und einer von der Mitarbeiterin oder vom Mitarbeiter bestimmten Präsenzzeit zusammen. Die von
-der Mitarbeiterin oder vom Mitarbeiter bestimmbare Präsenzzeit kann täglich wechseln (gleitende Arbeitszeit).
+der Mitarbeiterin oder vom Mitarbeiter bestimmbare Präsenzzeit kann täglich
+wechseln (gleitende Arbeitszeit).
 3
 Bei den Dienststellen, die noch nicht über elektronische oder mechanische
-Zeiterfassungsgeräte verfügen, muss die von der Mitarbeiterin oder vom
-Mitarbeiter bestimmbare Präsenzzeit für eine längere Zeitdauer und zudem
-so gewählt werden, dass die Kontrolle erleichtert wird (feste Arbeitszeit).
+Zeiterfassungsgeräte verfügen, muss die von der Mitarbeiterin oder vom Mitarbeiter bestimmbare Präsenzzeit für eine längere Zeitdauer und zudem so
+gewählt werden, dass die Kontrolle erleichtert wird (feste Arbeitszeit).
 4
 Die Bestimmungen über die gleitende und die feste Arbeitszeit sind Gegenstand eines besonderen Reglements.
-
-21
-
-122.70.11
-
-Staatspersonal – R
-
 Art. 46
 
 Tägliche Arbeitszeit (Art. 58 StPG) – Vorgeschriebene Arbeitszeit
@@ -963,8 +941,8 @@ werden.
 Art. 47
 Nachtdienst (Art. 58 StPG)
 1
-Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und deren Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer
-ordentlichen Arbeitszeit als Nachtdienst zu leisten.
+Die Mitarbeiterinnen und Mitarbeiter, deren Funktion es erfordert und deren
+Pflichtenheft es vorsieht, können verpflichtet werden, einen Teil ihrer ordentlichen Arbeitszeit als Nachtdienst zu leisten.
 2
 Als Nachtdienst wird jene Arbeit bezeichnet, die zwischen 20 Uhr und 6
 Uhr geleistet wird. Artikel 47a bleibt vorbehalten.
@@ -973,12 +951,18 @@ Der Wechsel zwischen Tages- und Nachtarbeit wird in Übereinstimmung
 mit den bundesgesetzlichen Vorschriften festgelegt und tritt schrittweise in
 Kraft, und zwar bis spätestens am 1. Januar 2012.
 4
-Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
-vorbehalten.
+Die besonderen Bestimmungen für gewisse Personalkategorien bleiben vorbehalten.
 Art. 47a Kompensation des Nachtdienstes (Art. 58 StPG)
 1
 Die nachts zwischen 23 Uhr und 6 Uhr geleistete Arbeit wird zu 115 %
 kompensiert.
+
+21
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 48
 
 Entschädigung für Nachtdienst, Sonntagsdienst oder Dienst an
@@ -999,24 +983,16 @@ Als Überstunden gelten die Arbeitsstunden, die auf Anordnung oder mit
 dem ausdrücklichen Einverständnis der oder des Vorgesetzten zusätzlich zur
 ordentlichen Arbeitszeit geleistet werden.
 2
-Das Reglement über die gleitende und die feste Arbeitszeit legt für die
-Mitarbeiterinnen und Mitarbeiter mit frei wählbarer Arbeitszeit fest, was als
-ordentliche Arbeitszeit und was als Überstundenarbeit gilt.
-22
-
-122.70.11
-
-Staatspersonal – R
-
+Das Reglement über die gleitende und die feste Arbeitszeit legt für die Mitarbeiterinnen und Mitarbeiter mit frei wählbarer Arbeitszeit fest, was als ordentliche Arbeitszeit und was als Überstundenarbeit gilt.
 Art. 50
 Grenzen (Art. 59 StPG)
 1
-Keine Mitarbeiterin und kein Mitarbeiter kann verpflichtet werden, mehr
-als 120 Überstunden pro Kalenderjahr zu leisten.
+Keine Mitarbeiterin und kein Mitarbeiter kann verpflichtet werden, mehr als
+120 Überstunden pro Kalenderjahr zu leisten.
 2
 Die Überstundenarbeit kann nur mit dem Einverständnis der Mitarbeiterin
-oder des Mitarbeiters oder sofern es das Pflichtenheft vorsieht auf die
-Nacht, den Sonntag oder einen dienstfreien Tag ausgedehnt werden.
+oder des Mitarbeiters oder sofern es das Pflichtenheft vorsieht auf die Nacht,
+den Sonntag oder einen dienstfreien Tag ausgedehnt werden.
 Art. 51
 
 Ausgleich und Vergütung (Art. 59 und 91 StPG) – Im Allgemeinen
@@ -1029,10 +1005,15 @@ erhöhten Monatsgehalts.
 Die nachts und an Sonntagen und dienstfreien Tagen geleisteten Überstunden geben ferner Anspruch auf eine Entschädigung, deren Betrag in Anhang
 3 dieses Reglements aufgeführt ist.
 4
-Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
-vorbehalten.
-Art. 52
+Die besonderen Bestimmungen für gewisse Personalkategorien bleiben vorbehalten.
 
+22
+
+122.70.11
+
+Staatspersonal – R
+
+Art. 52
 Ausgleich und Vergütung (Art. 59 und 91 StPG) – Höhere Kader
 1
 Den höheren Kadern, die in Klasse 28 oder höher eingereiht sind, werden
@@ -1042,60 +1023,54 @@ pro Jahr vergütet.
 Die Auszahlung der Überstunden muss von der vorgesetzten Behörde genehmigt werden. Nach Auszahlung der Überstunden werden die restlichen
 Überstunden gestrichen.
 3
-Werden die Überstunden nicht bezahlt, so können die höheren Kader sie
-innerhalb des laufenden Jahres ausgleichen. Sie können sie auch auf das folgende Jahr übertragen. Werden mehr als 100 Überstunden übertragen, so
+Werden die Überstunden nicht bezahlt, so können die höheren Kader sie innerhalb des laufenden Jahres ausgleichen. Sie können sie auch auf das folgende Jahr übertragen. Werden mehr als 100 Überstunden übertragen, so
 braucht es dazu jedoch die Zustimmung der vorgesetzten Behörde.
 4
 Im Einvernehmen mit der vorgesetzten Behörde kann ein Ausgleichsplan
 für die Überstunden erstellt werden, der über ein Jahr hinausgeht. In diesem
 Fall wird nach Ablauf der Ausgleichsperiode ein allfälliger, zwischen 100
-und 300 Überstunden liegender Saldo von nicht ausgeglichenen Überstunden vergütet und die restlichen Überstunden werden gestrichen.
+und 300 Überstunden liegender Saldo von nicht ausgeglichenen Überstunden
+vergütet und die restlichen Überstunden werden gestrichen.
 5
-In jedem Fall, auch bei Auflösung des Dienstverhältnisses, können höchsten 200 Überstunden vergütet werden.
+In jedem Fall, auch bei Auflösung des Dienstverhältnisses, können höchsten
+200 Überstunden vergütet werden.
 6
 Artikel 51 Abs. 3 ist nicht anwendbar.
+7
+Ausgleich und Vergütung der Überstunden der Direktorinnen und Direktoren der Anstalten mit eigener Rechtspersönlichkeit können in einer Vereinbarung mit strengeren Vorschriften als denjenigen nach den vorangehenden Absätzen geregelt werden.
+Art. 53
+
+Ausgleich und Vergütung (Art. 59 und 91 StPG) – Teilzeitbeschäftigtes Personal
+1
+Überstunden von teilzeitbeschäftigtem Personal, für die innerhalb von sechs
+Monaten kein Ausgleich erfolgt, geben bis zum Erreichen von 100 % einer
+Vollzeitbeschäftigung Anspruch auf eine Vergütung zum Stundenansatz, erhöht um das 13. Monatsgehalt und den Ferienanspruch. Sie sind bei der Pensionskasse versichert.
+2
+Für Überstunden, die über 100 % einer Vollzeitbeschäftigung hinausgehen,
+gelten die Artikel 50–52.
+5.4 Besondere Dienstzeiten (Art. 59 StPG)
+Art. 54
+Begriffe – Pikettdienst
+1
+Falls die Funktion es erfordert und das Pflichtenheft es vorsieht, können die
+Mitarbeiterinnen und Mitarbeiter dazu verpflichtet werden, über die ordentliche Arbeitszeit hinaus Pikettdienst zu leisten.
 23
 
 122.70.11
 
 Staatspersonal – R
-7
 
-Ausgleich und Vergütung der Überstunden der Direktorinnen und Direktoren der Anstalten mit eigener Rechtspersönlichkeit können in einer Vereinbarung mit strengeren Vorschriften als denjenigen nach den vorangehenden
-Absätzen geregelt werden.
-Art. 53
-
-Ausgleich und Vergütung (Art. 59 und 91 StPG) – Teilzeitbeschäftigtes Personal
-1
-Überstunden von teilzeitbeschäftigtem Personal, für die innerhalb von
-sechs Monaten kein Ausgleich erfolgt, geben bis zum Erreichen von 100 %
-einer Vollzeitbeschäftigung Anspruch auf eine Vergütung zum Stundenansatz, erhöht um das 13. Monatsgehalt und den Ferienanspruch. Sie sind bei
-der Pensionskasse versichert.
+Während des Pikettdienstes stehen die Mitarbeiterinnen und Mitarbeiter zur
+Verfügung, damit sie im Bedarfsfall zum Einsatz kommen können. Zu diesem Zweck müssen sie erreichbar sein und den Arbeitsort unverzüglich aufsuchen können.
 2
-Für Überstunden, die über 100 % einer Vollzeitbeschäftigung hinausgehen,
-gelten die Artikel 50–52.
-5.4
 
-Besondere Dienstzeiten (Art. 59 StPG)
-
-Art. 54
-Begriffe – Pikettdienst
-1
-Falls die Funktion es erfordert und das Pflichtenheft es vorsieht, können
-die Mitarbeiterinnen und Mitarbeiter dazu verpflichtet werden, über die ordentliche Arbeitszeit hinaus Pikettdienst zu leisten.
-2
-Während des Pikettdienstes stehen die Mitarbeiterinnen und Mitarbeiter
-zur Verfügung, damit sie im Bedarfsfall zum Einsatz kommen können. Zu
-diesem Zweck müssen sie erreichbar sein und den Arbeitsort unverzüglich
-aufsuchen können.
 Art. 55
 Begriffe – Präsenzdienst
 1
-Falls die Funktion es erfordert und das Pflichtenheft es vorsieht, können
-die Mitarbeiterinnen und Mitarbeiter dazu verpflichtet werden, über die ordentliche Arbeitszeit hinaus Präsenzdienst zu leisten.
+Falls die Funktion es erfordert und das Pflichtenheft es vorsieht, können die
+Mitarbeiterinnen und Mitarbeiter dazu verpflichtet werden, über die ordentliche Arbeitszeit hinaus Präsenzdienst zu leisten.
 2
-Während des Präsenzdienstes stehen sie am Arbeitsplatz zur Verfügung,
-damit sie im Bedarfsfall zum Einsatz kommen können.
+Während des Präsenzdienstes stehen sie am Arbeitsplatz zur Verfügung, damit sie im Bedarfsfall zum Einsatz kommen können.
 Art. 56
 Grenzen
 1
@@ -1104,24 +1079,17 @@ Die Mitarbeiterinnen und Mitarbeiter können nicht für mehr als acht aufeinande
 Die Mitarbeiterinnen und Mitarbeiter können nicht für mehr als zwei aufeinander folgende Tage oder Nächte zum Präsenzdienst verpflichtet werden.
 Sie können ferner nicht für mehr als ein Wochenende im Monat zu diesem
 Präsenzdienst verpflichtet werden.
-24
-
-122.70.11
-
-Staatspersonal – R
 3
-
 Ausnahmsweise kann im Notfall oder bei ausserordentlichem Arbeitsanfall
 von den Einschränkungen nach den Absätzen 1 und 2 abgewichen werden.
 4
-Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
-vorbehalten.
+Die besonderen Bestimmungen für gewisse Personalkategorien bleiben vorbehalten.
 Art. 57
 Entschädigung für den Pikettdienst
 1
-Wer Pikettdienst leistet, hat Anspruch auf eine Entschädigung nach Anhang 3 dieses Reglements; vorbehalten bleibt die Berücksichtigung der mit
-dem Pikettdienst verbundenen Belastung in der Funktionsbewertung durch
-Evalfri.
+Wer Pikettdienst leistet, hat Anspruch auf eine Entschädigung nach Anhang
+3 dieses Reglements; vorbehalten bleibt die Berücksichtigung der mit dem
+Pikettdienst verbundenen Belastung in der Funktionsbewertung durch Evalfri.
 2
 Der Artikel 138 bleibt vorbehalten.
 Art. 58
@@ -1130,14 +1098,21 @@ Ausgleich und Entschädigung für den Präsenzdienst
 Wer Präsenzdienst leistet, hat Anspruch auf eine Kompensation in Urlaubsstunden und, unter Vorbehalt der Berücksichtigung der mit dem Präsenzdienst verbundenen Belastung in der Funktionsbewertung durch Evalfri, auf
 Präsenzdienstentschädigungen.
 2
-Der Präsenzdienst zählt vollumfänglich als Arbeitszeit. Der nachts geleis tete Präsenzdienst wird zudem gemäss Artikel 47a kompensiert.
-3
-Die Beträge der Präsenzdienstentschädigungen sind in Anhang 3 dieses
-Reglements aufgeführt. Für die in der Nacht vor einem Sonntag oder einem
+Der Präsenzdienst zählt vollumfänglich als Arbeitszeit. Der nachts geleistete
+Präsenzdienst wird zudem gemäss Artikel 47a kompensiert.
+
+24
+
+122.70.11
+
+Staatspersonal – R
+
+Die Beträge der Präsenzdienstentschädigungen sind in Anhang 3 dieses Reglements aufgeführt. Für die in der Nacht vor einem Sonntag oder einem
 dienstfreien Tag geleisteten Arbeitsstunden werden die Entschädigungen kumuliert.
 4
-Die besonderen Bestimmungen für gewisse Personalkategorien bleiben
-vorbehalten.
+Die besonderen Bestimmungen für gewisse Personalkategorien bleiben vorbehalten.
+3
+
 Art. 59
 Einsatz
 1
@@ -1153,31 +1128,20 @@ Ferien (Art. 117 StPG)
 Art. 60
 Dauer – Im Allgemeinen
 1
-Die Mitarbeiterinnen und Mitarbeiter haben pro Kalenderjahr Anspruch
-auf bezahlte Ferien von:
+Die Mitarbeiterinnen und Mitarbeiter haben pro Kalenderjahr Anspruch auf
+bezahlte Ferien von:
 a) 25 Tagen (fünf Wochen) bis zum vollendeten 49. Altersjahr;
-
-25
-
-122.70.11
-
-Staatspersonal – R
-
-b)
-c)
-2
-
-28 Tagen (fünf Wochen und drei Tage) vom Beginn des Kalenderjah res an, in dem sie das 50. Altersjahr vollenden;
-30 Tagen (sechs Wochen) vom Beginn des Kalenderjahres an, in dem
+b) 28 Tagen (fünf Wochen und drei Tage) vom Beginn des Kalenderjahres
+an, in dem sie das 50. Altersjahr vollenden;
+c) 30 Tagen (sechs Wochen) vom Beginn des Kalenderjahres an, in dem
 sie das 58. Altersjahr vollenden.
-
+2
 …
-
 Art. 61
 Dauer – Unvollständiges Jahr
 1
-Bei Stellenantritt oder -austritt im Laufe des Jahres wird die Feriendauer
-im Verhältnis zur Dauer der Dienstzeit berechnet.
+Bei Stellenantritt oder -austritt im Laufe des Jahres wird die Feriendauer im
+Verhältnis zur Dauer der Dienstzeit berechnet.
 2
 Sie wird nach der Tabelle in Anhang 1 dieses Reglements berechnet.
 Art. 62
@@ -1188,30 +1152,31 @@ die Ferien der Mitarbeiterinnen und Mitarbeiter fallen, werden nicht als Ferient
 2
 Die Ferien werden aufgeschoben, wenn sie wegen Krankheit oder Unfall
 mehr als drei Tage unterbrochen wurden und ein Arztzeugnis dies bestätigt.
-Die Mitarbeiterin oder der Mitarbeiter teilt dies unverzüglich der Dienstche fin oder dem Dienstchef mit. Die besonderen Bestimmungen für das Lehrpersonal bleiben vorbehalten.
-Art. 63
-Kürzung
-1
-Die Feriendauer wird gekürzt, wenn die Mitarbeiterin oder der Mitarbeiter
-im Laufe des Jahres insgesamt während mehr als zwei Monaten an der
-Arbeit verhindert war. In diesem Fall werden die zwei ersten Abwesenheitsmonate bei der Berechnung der Kürzung nicht berücksichtigt.
-2
-Die Kürzung der Feriendauer erfolgt erst nach einer Abwesenheit von insgesamt drei Monaten, wenn die Abwesenheit durch Berufsunfall oder
-Berufskrankheit oder durch die Leistung obligatorischen Militärdienstes bedingt ist; als solcher gilt auch ein Beförderungsdienst, wenn er im Einver ständnis mit der Anstellungsbehörde geleistet wird. In diesem Fall werden
-die drei ersten Monate der Abwesenheit zur Berechnung der Kürzung nicht
-in Betracht gezogen.
-3
-Bei Abwesenheit wegen Mutterschaftsurlaub erfolgt die Kürzung der Feriendauer erst nach sechzehn Wochen, wobei diese Zeit für die Berechnung
-der Kürzung nicht in Betracht fällt.
-4
-Die Kürzung der Feriendauer erfolgt im Verhältnis zur Dauer der Abwesenheit gemäss der Tabelle in Anhang 1 dieses Reglements. Bei ununterbro chener Abwesenheit während 12 Monaten hat jedoch die Mitarbeiterin oder
-der Mitarbeiter keinen Ferienanspruch.
-26
+Die Mitarbeiterin oder der Mitarbeiter teilt dies unverzüglich der Dienstchefin oder dem Dienstchef mit. Die besonderen Bestimmungen für das Lehrpersonal bleiben vorbehalten.
+25
 
 122.70.11
 
 Staatspersonal – R
 
+Art. 63
+Kürzung
+1
+Die Feriendauer wird gekürzt, wenn die Mitarbeiterin oder der Mitarbeiter
+im Laufe des Jahres insgesamt während mehr als zwei Monaten an der Arbeit
+verhindert war. In diesem Fall werden die zwei ersten Abwesenheitsmonate
+bei der Berechnung der Kürzung nicht berücksichtigt.
+2
+Die Kürzung der Feriendauer erfolgt erst nach einer Abwesenheit von insgesamt drei Monaten, wenn die Abwesenheit durch Berufsunfall oder Berufskrankheit oder durch die Leistung obligatorischen Militärdienstes bedingt ist;
+als solcher gilt auch ein Beförderungsdienst, wenn er im Einverständnis mit
+der Anstellungsbehörde geleistet wird. In diesem Fall werden die drei ersten
+Monate der Abwesenheit zur Berechnung der Kürzung nicht in Betracht gezogen.
+3
+Bei Abwesenheit wegen Mutterschaftsurlaub erfolgt die Kürzung der Feriendauer erst nach sechzehn Wochen, wobei diese Zeit für die Berechnung der
+Kürzung nicht in Betracht fällt.
+4
+Die Kürzung der Feriendauer erfolgt im Verhältnis zur Dauer der Abwesenheit gemäss der Tabelle in Anhang 1 dieses Reglements. Bei ununterbrochener Abwesenheit während 12 Monaten hat jedoch die Mitarbeiterin oder der
+Mitarbeiter keinen Ferienanspruch.
 Art. 64
 Zeitpunkt
 1
@@ -1223,18 +1188,27 @@ Die Ferien können aufgeteilt werden, müssen aber mindestens zwei zusammenhäng
 3
 Die Mitarbeiterin oder der Mitarbeiter kann im Einvernehmen mit der
 Dienstchefin oder dem Dienstchef höchstens die Hälfte der Ferien eines
-Jahres auf das folgende Jahr übertragen. In keinem Fall können mehr als
-vier Wochen übertragen werden.
+Jahres auf das folgende Jahr übertragen. In keinem Fall können mehr als vier
+Wochen übertragen werden.
 4
-Ausnahmsweise kann die Anstellungsbehörde in Notfällen und bei ausserordentlichem Arbeitsanfall in einem Jahr bewilligen, dass mehr als die Hälf te der Ferien auf das folgende Jahr übertragen wird. In diesem Fall besteht
-für den über die Hälfte der Ferien hinausgehenden Teil ein Anspruch auf
-Ausgleich oder auf finanzielle Abgeltung bei Auflösung des Dienstverhältnisses gemäss Artikel 65.
-5
+Ausnahmsweise kann die Anstellungsbehörde in Notfällen und bei ausserordentlichem Arbeitsanfall in einem Jahr bewilligen, dass mehr als die Hälfte
+der Ferien auf das folgende Jahr übertragen wird. In diesem Fall besteht für
+den über die Hälfte der Ferien hinausgehenden Teil ein Anspruch auf Ausgleich oder auf finanzielle Abgeltung bei Auflösung des Dienstverhältnisses
+gemäss Artikel 65.
+
+26
+
+122.70.11
+
+Staatspersonal – R
+
 Die Bewilligung, mehr als die Hälfte der Ferien auf das folgende Jahr zu
 übertragen, muss im Voraus und schriftlich nach Stellungnahme der Fachstelle erteilt werden.
 6
-Für die Anwendung der Absätze 3, 4 und 5 bleiben die Vereinbarungen
-über die Arbeitszeitflexibilisierung vorbehalten.
+Für die Anwendung der Absätze 3, 4 und 5 bleiben die Vereinbarungen über
+die Arbeitszeitflexibilisierung vorbehalten.
+5
+
 Art. 65
 Finanzielle Abgeltung
 1
@@ -1252,8 +1226,24 @@ Art. 66
 Grundsatz
 1
 Wer die Arbeit aus einem anderen Grund als Ferien, Krankheit, Unfall,
-Schwangerschaft, Mutterschaft oder Militärdienst aussetzen will, muss
-einen Urlaub beantragen.
+Schwangerschaft, Mutterschaft oder Militärdienst aussetzen will, muss einen
+Urlaub beantragen.
+Art. 67
+Bezahlter Kurzurlaub (Art. 118 StPG) – Ordentlicher Urlaub
+1
+Die Dienstchefin oder der Dienstchef gewährt bezahlten Urlaub für folgende Ereignisse:
+a) Heirat oder Eintragung der Partnerschaft der Mitarbeiterin oder des
+Mitarbeiters: 3 Tage;
+b) Heirat oder Eintragung der Partnerschaft eines Kindes, des Bruders, der
+Schwester, des Vaters oder der Mutter der Mitarbeiterin oder des Mitarbeiters: 1 Tag;
+c) …
+d) Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder
+des eingetragenen Partners, eines Kindes oder einer mit der Mitarbeiterin oder dem Mitarbeiter im gemeinsamen Haushalt lebenden Person: 5
+Tage;
+e) Tod des Vaters oder der Mutter der Mitarbeiterin oder des Mitarbeiters:
+3 Tage;
+f)
+Tod des Bruders oder der Schwester der Mitarbeiterin oder des Mitarbeiters: 2 Tage;
 
 27
 
@@ -1261,23 +1251,9 @@ einen Urlaub beantragen.
 
 Staatspersonal – R
 
-Art. 67
-Bezahlter Kurzurlaub (Art. 118 StPG) – Ordentlicher Urlaub
-1
-Die Dienstchefin oder der Dienstchef gewährt bezahlten Urlaub für folgen de Ereignisse:
-a) Heirat oder Eintragung der Partnerschaft der Mitarbeiterin oder des
-Mitarbeiters: 3 Tage;
-b) Heirat oder Eintragung der Partnerschaft eines Kindes, des Bruders,
-der Schwester, des Vaters oder der Mutter der Mitarbeiterin oder des
-Mitarbeiters: 1 Tag;
-c) …
-d) Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin
-oder des eingetragenen Partners, eines Kindes oder einer mit der Mitarbeiterin oder dem Mitarbeiter im gemeinsamen Haushalt lebenden
-Person: 5 Tage;
-e) Tod des Vaters oder der Mutter der Mitarbeiterin oder des Mitarbei ters: 3 Tage;
-f)
-Tod des Bruders oder der Schwester der Mitarbeiterin oder des Mitarbeiters: 2 Tage;
-g) Beisetzung einer oder eines anderen Verwandten, einer Arbeitskollegin
+g)
+
+Beisetzung einer oder eines anderen Verwandten, einer Arbeitskollegin
 oder eines Arbeitskollegen oder einer anderen, der Mitarbeiterin oder
 dem Mitarbeiter nahe stehenden Person, je nach Entfernung: ½ bis 1
 Tag;
@@ -1297,16 +1273,8 @@ Teilnahme als Mitglied an den Generalversammlungen von Berufsverbänden oder Gew
 2
 Mitarbeiterinnen und Mitarbeiter, die gewerkschaftliche oder genossenschaftliche Verantwortung übernehmen, haben für die mit diesem Amt verbundenen Aufgaben Anspruch auf einen von der Dienstchefin oder vom
 Dienstchef gewährten bezahlten Urlaub von höchstens fünf Tagen pro Jahr.
-
-28
-
-122.70.11
-
-Staatspersonal – R
 3
-
-Ausser im Falle der Heirat oder der Eintragung der Partnerschaft der Mitarbeiterin oder des Mitarbeiters kann der Urlaub nur im Zeitpunkt des
-betreffenden Ereignisses und an den darauf folgenden Tagen bezogen werden.
+Ausser im Falle der Heirat oder der Eintragung der Partnerschaft der Mitarbeiterin oder des Mitarbeiters kann der Urlaub nur im Zeitpunkt des betreffenden Ereignisses und an den darauf folgenden Tagen bezogen werden.
 Art. 68
 Bezahlter Kurzurlaub (Art. 118 StPG) – Weitere Fälle
 1
@@ -1315,15 +1283,24 @@ Artikel 67 vorgesehenen Gründen sind:
 a) die Dienstchefinnen und Dienstchefs für Urlaub bis zu einem Tag pro
 Jahr für Verpflichtungen, denen die Mitarbeiterin oder der Mitarbeiter
 unmöglich ausserhalb der Arbeitszeit nachkommen kann;
-b) die Fachstellen nach Stellungnahme der betroffenen Dienststelle für
-Urlaub von höchstens 5 Tagen;
+b) die Fachstellen nach Stellungnahme der betroffenen Dienststelle für Urlaub von höchstens 5 Tagen;
 c) die Direktionen und Anstalten nach Stellungnahme der Fachstelle für
 bezahlten Urlaub von 6 bis 15 Tagen;
 d) die Direktionen und Anstalten nach Stellungnahme des Amts für Personal und Organisation für bezahlten Urlaub von mehr als 15 Tagen.
 Die Verordnung über die Weiterbildung des Staatspersonals bleibt vorbehalten.
+
+28
+
+122.70.11
+
+Staatspersonal – R
+
+Das Amt für Personal und Organisation kann Richtlinien für die Gewährung
+von Urlaub für bestimmte Zwecke (z.B. Jugend-und-Sport-Kurse) erlassen.
+Für die Gewährung von Urlaub im Rahmen dieser Richtlinien sind die
+Dienstchefinnen und Dienstchefs zuständig.
 2
-Das Amt für Personal und Organisation kann Richtlinien für die Gewährung von Urlaub für bestimmte Zwecke (z.B. Jugend-und-Sport-Kurse) erlassen. Für die Gewährung von Urlaub im Rahmen dieser Richtlinien sind
-die Dienstchefinnen und Dienstchefs zuständig.
+
 Art. 69
 
 …
@@ -1332,27 +1309,16 @@ Art. 70
 Unbezahlter Urlaub (Art. 120 StPG)
 1
 Zuständig für die Gewährung von unbezahltem Urlaub sind:
-a) die Dienstchefinnen und Dienstchefs für Urlaub von weniger als 10
-Tagen;
-b) die Fachstellen nach Stellungnahme der betroffenen Dienststelle für
-Urlaub von 11 bis 20 Tagen;
+a) die Dienstchefinnen und Dienstchefs für Urlaub von weniger als 10 Tagen;
+b) die Fachstellen nach Stellungnahme der betroffenen Dienststelle für Urlaub von 11 bis 20 Tagen;
 c) die Direktionen und Anstalten nach Stellungnahme der Fachstelle für
 Urlaub von mehr als 20 Tagen.
 2
 Ein unbezahlter Urlaub kann höchstens zwei Jahre dauern, ausser in Ausnahmefällen, über die der Staatsrat entscheidet.
-
-29
-
-122.70.11
-
-Staatspersonal – R
-
 Art. 71
 Vorgängige Mitteilung
 1
-Mitarbeiterinnen und Mitarbeiter, die ihre Arbeitstätigkeit urlaubshalber
-unterbrechen werden, setzen ihre direkte Vorgesetzte oder ihren direkten
-Vorgesetzten frühzeitig davon in Kenntnis.
+Mitarbeiterinnen und Mitarbeiter, die ihre Arbeitstätigkeit urlaubshalber unterbrechen werden, setzen ihre direkte Vorgesetzte oder ihren direkten Vorgesetzten frühzeitig davon in Kenntnis.
 5.7
 
 Öffentliches Amt (Art. 119 StPG)
@@ -1361,20 +1327,28 @@ Art. 72
 Zuständigkeit für die Urlaubsgewährung und Dauer des Urlaubs
 1
 Die Direktionen und Anstalten sind dafür zuständig, nach Stellungnahme
-der Fachstelle einer Mitarbeiterin oder einem Mitarbeiter die Ausübung ei nes öffentlichen Amtes zu erlauben und dafür bezahlten Urlaub zu gewähren.
+der Fachstelle einer Mitarbeiterin oder einem Mitarbeiter die Ausübung eines
+öffentlichen Amtes zu erlauben und dafür bezahlten Urlaub zu gewähren.
 2
-Das Amt für Personal und Organisation erstellt eine Liste der als öffentli che Ämter anerkannten Funktionen und erlässt Richtlinien für die Dauer des
-bezahlten Urlaubs. Diese darf für alle von einer Mitarbeiterin oder einem
-Mitarbeiter übernommenen Ämter zusammen in keinem Fall 15 Arbeitstage
-pro Kalenderjahr übersteigen.
+Das Amt für Personal und Organisation erstellt eine Liste der als öffentliche
+Ämter anerkannten Funktionen und erlässt Richtlinien für die Dauer des bezahlten Urlaubs. Diese darf für alle von einer Mitarbeiterin oder einem Mitarbeiter übernommenen Ämter zusammen in keinem Fall 15 Arbeitstage pro
+Kalenderjahr übersteigen.
 Art. 73
 Zusätzliche Abwesenheit
 1
 Übersteigt die Abwesenheit die Dauer des bezahlten Urlaubs, so sind die
 überzähligen Tage als Ferien anzurechnen oder es muss dafür unbezahlter
 Urlaub beantragt werden.
+
+29
+
+122.70.11
+
+Staatspersonal – R
+
+Als Ferien können sie höchstens bis zur Hälfte des Ferienanspruchs angerechnet werden. Vorbehalten bleibt die Verringerung des Beschäftigungsgrads nach Artikel 119 StPG.
 2
-Als Ferien können sie höchstens bis zur Hälfte des Ferienanspruchs ange rechnet werden. Vorbehalten bleibt die Verringerung des Beschäftigungsgrads nach Artikel 119 StPG.
+
 Art. 74
 Vorgängige Mitteilung
 1
@@ -1387,20 +1361,15 @@ Dienstjahre (Art. 47 Abs. 4 StPG)
 
 Art. 75
 1
-Als Dienstjahre anerkannt werden alle diejenigen Jahre, in denen die Mit arbeiterin oder der Mitarbeiter während mindestens sechs Monaten gearbeitet und dafür ein Monatsgehalt bezogen hat.
+Als Dienstjahre anerkannt werden alle diejenigen Jahre, in denen die Mitarbeiterin oder der Mitarbeiter während mindestens sechs Monaten gearbeitet
+und dafür ein Monatsgehalt bezogen hat.
 2
 Wird die Arbeitstätigkeit jedoch für mehr als zwei Jahre unterbrochen, so
-werden die vor dem Unterbruch geleisteten Arbeitsjahre nicht als Dienstjahre anerkannt. Die Übergangsbestimmungen bleiben vorbehalten.
-30
-
-122.70.11
-
-Staatspersonal – R
-
-6
+werden die vor dem Unterbruch geleisteten Arbeitsjahre nicht als Dienstjahre
+anerkannt. Die Übergangsbestimmungen bleiben vorbehalten.
+6 Soziale Sicherheit
 6.1
 
-Soziale Sicherheit
 Krankheit und Unfall (Art. 108 und 109 StPG)
 
 Art. 76
@@ -1408,17 +1377,22 @@ Art. 76
 Feststellung der nicht beruflich bedingten Krankheit – Bei Abwesenheit
 1
 Bei Abwesenheit wegen einer nicht beruflich bedingten Krankheit hat die
-Mitarbeiterin oder der Mitarbeiter ab dem vierten aufeinander folgenden
-Tag der Dienstchefin oder dem Dienstchef ein Arztzeugnis zuzustellen, das
-der Vertrauensärztin oder dem Vertrauensarzt des Staates zur Beurteilung
-unterbreitet werden kann.
+Mitarbeiterin oder der Mitarbeiter ab dem vierten aufeinander folgenden Tag
+der Dienstchefin oder dem Dienstchef ein Arztzeugnis zuzustellen, das der
+Vertrauensärztin oder dem Vertrauensarzt des Staates zur Beurteilung unterbreitet werden kann.
 2
 Bei lang dauernder Abwesenheit oder im Falle wiederholter kurzer Abwesenheit können die Direktion, die Anstalt oder das Amt für Personal und Organisation jederzeit ein Arztzeugnis oder eine Untersuchung der Mitarbeiterin oder des Mitarbeiters durch die Vertrauensärztin oder den Vertrauensarzt
 des Staates verlangen.
 3
-Die Auszahlung des Gehalts wird ausgesetzt, falls die Mitarbeiterin oder
-der Mitarbeiter trotz Mahnung das Arztzeugnis nicht vorlegt oder sich der
-verlangten Untersuchung nicht unterzieht.
+Die Auszahlung des Gehalts wird ausgesetzt, falls die Mitarbeiterin oder der
+Mitarbeiter trotz Mahnung das Arztzeugnis nicht vorlegt oder sich der verlangten Untersuchung nicht unterzieht.
+
+30
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 77
 
 Feststellung der nicht beruflich bedingten Krankheit – Beeinträchtigte Arbeitsleistung
@@ -1437,13 +1411,6 @@ Art. 78
 Prämie der obligatorischen Unfallversicherung (UVG)
 1
 Der UVG-Prämienanteil für Nichtberufsunfälle geht zu Lasten des Personals. Er wird direkt vom Gehalt abgezogen.
-
-31
-
-122.70.11
-
-Staatspersonal – R
-
 Art. 79
 Feststellung des Unfalls oder der Berufskrankheit
 1
@@ -1460,12 +1427,16 @@ c) die betroffenen Haftpflichtigen und Versicherungen.
 Art. 80
 Lohngarantie
 1
-Der Anspruch auf Gehaltsfortzahlung und die Verwaltung der krankheitsund unfallbedingten Abwesenheiten sind in der Verordnung vom 16. September 2003 über die Lohngarantie des Staatspersonals bei Krankheit und
-Unfall geregelt.
-6.2
+Der Anspruch auf Gehaltsfortzahlung und die Verwaltung der krankheitsund unfallbedingten Abwesenheiten sind in der Verordnung vom 16. September 2003 über die Lohngarantie des Staatspersonals bei Krankheit und Unfall
+geregelt.
 
-Schwangerschaft und Mutterschaft (Art. 112–116 StPG)
+31
 
+122.70.11
+
+Staatspersonal – R
+
+6.2 Schwangerschaft und Mutterschaft (Art. 112–116 StPG)
 Art. 81
 Anwendung der Bundesbestimmungen
 1
@@ -1474,50 +1445,51 @@ namentlich:
 a) bei hauptsächlich stehend zu verrichtender Tätigkeit ab dem vierten
 Schwangerschaftsmonat: Gewährung von zehnminütigen Kurzpausen
 nach jeder zweiten Stunde;
-b) ab dem sechsten Schwangerschaftsmonat: Beschränkung stehender
-Tätigkeiten auf insgesamt vier Stunden pro Tag;
-c) Nachtarbeitsverbot während den acht Wochen vor der voraussichtlichen Niederkunft;
-d) die Möglichkeit zur Tagesarbeit für Frauen, die während ihrer
-Schwangerschaft keine Nachtarbeit leisten wollen; besteht diese Möglichkeit nicht, Zahlung des Gehalts zu 80 %.
+b) ab dem sechsten Schwangerschaftsmonat: Beschränkung stehender Tätigkeiten auf insgesamt vier Stunden pro Tag;
+c) Nachtarbeitsverbot während den acht Wochen vor der voraussichtlichen
+Niederkunft;
+d) die Möglichkeit zur Tagesarbeit für Frauen, die während ihrer Schwangerschaft keine Nachtarbeit leisten wollen; besteht diese Möglichkeit
+nicht, Zahlung des Gehalts zu 80 %.
 Art. 82
 Mutterschaftsurlaub – Personal mit unbefristeter Anstellung
 1
 Unter Vorbehalt von Absatz 2 kann der Mutterschaftsurlaub zum Teil vor
-und zum Teil nach oder vollumfänglich nach der Niederkunft bezogen wer den. Der Teil des nach der Niederkunft bezogenen Mutterschaftsurlaubs
-kann nicht weiter aufgeteilt werden.
-32
-
-122.70.11
-
-Staatspersonal – R
+und zum Teil nach oder vollumfänglich nach der Niederkunft bezogen werden. Der Teil des nach der Niederkunft bezogenen Mutterschaftsurlaubs kann
+nicht weiter aufgeteilt werden.
 2
-
-Die Mitarbeiterin kann bis zu zwei Wochen ihres bezahlten Mutterschafts urlaubs vor dem voraussichtlichen Zeitpunkt der Niederkunft beziehen.
-Reicht der Rest des bezahlten Mutterschaftsurlaubs nicht aus, um die 16
-Wochen nach der Niederkunft abzudecken, kann die Mitarbeiterin die fehlenden Wochen auf Gesuch hin als unbezahlten Urlaub beziehen. Die Mitarbeiterin darf in keinem Fall in den auf die Niederkunft folgenden 8 Wochen
-die Arbeit wieder aufnehmen.
+Die Mitarbeiterin kann bis zu zwei Wochen ihres bezahlten Mutterschaftsurlaubs vor dem voraussichtlichen Zeitpunkt der Niederkunft beziehen.
+Reicht der Rest des bezahlten Mutterschaftsurlaubs nicht aus, um die 16 Wochen nach der Niederkunft abzudecken, kann die Mitarbeiterin die fehlenden
+Wochen auf Gesuch hin als unbezahlten Urlaub beziehen. Die Mitarbeiterin
+darf in keinem Fall in den auf die Niederkunft folgenden 8 Wochen die
+Arbeit wieder aufnehmen.
 3
 In Anwendung von Artikel 113 Abs. 2 StPG wird an der Kürzung des bezahlten Mutterschaftsurlaubs im ersten Dienstjahr festgehalten, wenn die
 Mitarbeiterin am Ende des bezahlten Mutterschaftsurlaubs von 12 Wochen
 unbezahlten Urlaub von mehr als 6 Monaten bezieht.
 4
 Ist eine Mitarbeiterin wegen ihrer Schwangerschaft offenbar nicht mehr in
-der Lage, ihre Funktion auszuüben, so kann die Dienstchefin oder der
-Dienstchef im Einvernehmen mit der Fachstelle sie dazu verpflichten, bis
-zu 6 Wochen bezahlten Mutterschaftsurlaub vor dem voraussichtlichen Zeitpunkt der Niederkunft zu beziehen. Bestreitet die Mitarbeiterin ihre Arbeitsunfähigkeit, so muss sie sich von der Vertrauensärztin oder dem Vertrauens arzt des Staates untersuchen lassen.
+der Lage, ihre Funktion auszuüben, so kann die Dienstchefin oder der Dienstchef im Einvernehmen mit der Fachstelle sie dazu verpflichten, bis zu 6 Wochen bezahlten Mutterschaftsurlaub vor dem voraussichtlichen Zeitpunkt der
+Niederkunft zu beziehen. Bestreitet die Mitarbeiterin ihre Arbeitsunfähigkeit,
+so muss sie sich von der Vertrauensärztin oder dem Vertrauensarzt des Staates untersuchen lassen.
+32
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 83
 Mutterschaftsurlaub – Personal mit befristeter Anstellung
 1
 Der Mutterschaftsurlaub endet spätestens bei Vertragsablauf.
 2
-Bei einer Anstellungsdauer von weniger als einem Jahr hat die Mitarbeite rin Anspruch auf 8 Wochen bezahlten Mutterschaftsurlaub. War die Mitarbeiterin jedoch zum Zeitpunkt der Anstellung bereits schwanger, so beträgt
-der bezahlte Mutterschaftsurlaub 4 Wochen. Absatz 1 bleibt vorbehalten.
+Bei einer Anstellungsdauer von weniger als einem Jahr hat die Mitarbeiterin
+Anspruch auf 8 Wochen bezahlten Mutterschaftsurlaub. War die Mitarbeiterin jedoch zum Zeitpunkt der Anstellung bereits schwanger, so beträgt der
+bezahlte Mutterschaftsurlaub 4 Wochen. Absatz 1 bleibt vorbehalten.
 Art. 84
 Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft
 1
 Schwangere Frauen und stillende Mütter dürfen nicht über die vereinbarte
-ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden,jedoch
-keinesfalls über 9 Stunden hinaus.
+ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden,jedoch keinesfalls über 9 Stunden hinaus.
 2
 Stillenden Müttern werden die für das Stillen oder für das Abpumpen von
 Milch erforderlichen Zeiten freigegeben. Davon wird im ersten Lebensjahr
@@ -1525,13 +1497,6 @@ des Kindes als bezahlte Arbeitszeit angerechnet:
 a) bei einer täglichen Arbeitszeit bis 4 Stunden: 30 Minuten;
 b) bei einer täglichen Arbeitszeit von mehr als 4 Stunden: 60 Minuten;
 c) bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten.
-
-33
-
-122.70.11
-
-Staatspersonal – R
-
 Art. 85
 
 Beendigung des Dienstverhältnisses am Ende des Mutterschaftsurlaubs
@@ -1540,17 +1505,22 @@ Kündigt eine schwangere Mitarbeiterin das Dienstverhältnis auf den Zeitpunkt d
 Ende der in Artikel 113 StPG vorgesehenen Dauer des bezahlten Urlaubs
 aufgeschoben.
 2
-Will eine Mitarbeiterin ihren Beschäftigungsgrad nach dem Mutterschaftsurlaub herabsetzen, so stellt sie vor Beginn des Mutterschaftsurlaubs ein
-entsprechendes Gesuch. Wird das Gesuch bewilligt, so wird ihr Vertrag mit
-einem Nachtrag abgeändert, in dem der neue Beschäftigungsgrad festgesetzt
+Will eine Mitarbeiterin ihren Beschäftigungsgrad nach dem Mutterschaftsurlaub herabsetzen, so stellt sie vor Beginn des Mutterschaftsurlaubs ein entsprechendes Gesuch. Wird das Gesuch bewilligt, so wird ihr Vertrag mit einem Nachtrag abgeändert, in dem der neue Beschäftigungsgrad festgesetzt
 ist. Wird das Gesuch aus Gründen des Dienstbetriebs abgelehnt, so arbeitet
 die Mitarbeiterin entweder nach dem Mutterschaftsurlaub zum gleichen Beschäftigungsgrad weiter wie vorher, oder sie kündigt ihre Stelle. Die Mitarbeiterin hat in keinem Fall Anspruch auf eine Änderung des Beschäftigungsgrades.
 Art. 86
 Pensionskassenbeiträge
 1
 Während einer unbezahlten Abwesenheit wegen Schwangerschaft oder
-Mutterschaft und bis nach Ablauf der sechzehn Wochen nach der Nieder kunft entrichtet der Staat weiterhin den der Pensionskasse geschuldeten
+Mutterschaft und bis nach Ablauf der sechzehn Wochen nach der Niederkunft entrichtet der Staat weiterhin den der Pensionskasse geschuldeten
 Arbeitgeberbeitrag.
+
+33
+
+122.70.11
+
+Staatspersonal – R
+
 6.2a
 
 Vaterschaftsurlaub (Art. 114a StPG)
@@ -1560,16 +1530,9 @@ Art. 86a Vaterschaftsurlaub
 Der Mitarbeiter hat gegen Vorweisen der Geburtsurkunde oder eines anderen amtlichen Dokuments Anspruch auf einen Vaterschaftsurlaub von fünf
 Arbeitstagen.
 2
-Der Vaterschaftsurlaub kann aufgeteilt oder auf einmal bezogen werden.
-Er muss spätestens innert einem Jahr nach der Geburt bezogen werden. Es
-gilt Artikel 71.
-
-34
-
-122.70.11
-
-Staatspersonal – R
-
+Der Vaterschaftsurlaub kann aufgeteilt oder auf einmal bezogen werden. Er
+muss spätestens innert einem Jahr nach der Geburt bezogen werden. Es gilt
+Artikel 71.
 6.3
 
 Militär , Zivil oder Zivilschutzdienst (Art. 111 StPG)
@@ -1580,12 +1543,14 @@ Dauer der Gehaltsfortzahlung
 Die in Artikel 111 Abs. 1 StPG vorgesehene Dauer der Gehaltsfortzahlung
 gilt pro Kalenderjahr. Besucht jedoch die Mitarbeiterin oder der Mitarbeiter
 im Einvernehmen mit der Dienstchefin oder dem Dienstchef innerhalb eines
-Jahres zwei obligatorische Dienste, so kann die Dauer der Gehaltsfortzah lung auf höchstens zwei Monate verlängert werden. Verlässt die Mitarbeiterin oder der Mitarbeiter den Staatsdienst im darauf folgenden Jahr, so muss
-der zu viel ausbezahlte Gehaltsanteil pro rata temporis zurückerstattet werden.
+Jahres zwei obligatorische Dienste, so kann die Dauer der Gehaltsfortzahlung
+auf höchstens zwei Monate verlängert werden. Verlässt die Mitarbeiterin
+oder der Mitarbeiter den Staatsdienst im darauf folgenden Jahr, so muss der
+zu viel ausbezahlte Gehaltsanteil pro rata temporis zurückerstattet werden.
 Art. 88
 Vorgängige Mitteilung
 1
-Muss eine Mitarbeiterin oder ein Mitarbeiter die Arbeit wegen Militär-, Zivil- oder Zivilschutzdienst unterbrechen, so hat sie oder er die direkte Vor gesetzte oder den direkten Vorgesetzten frühzeitig zu benachrichtigen.
+Muss eine Mitarbeiterin oder ein Mitarbeiter die Arbeit wegen Militär-, Zivil- oder Zivilschutzdienst unterbrechen, so hat sie oder er die direkte Vorgesetzte oder den direkten Vorgesetzten frühzeitig zu benachrichtigen.
 7
 7.1
 
@@ -1597,17 +1562,24 @@ Struktur der Gehaltsskalen (Art. 80 StPG)
 1
 Die allgemeine Gehaltsskala umfasst 36 Gehaltsklassen.
 2
-Die Anzahl Klassen der Sondergehaltsskala wird entsprechend der Einrei hung der betroffenen Funktionen festgesetzt.
+Die Anzahl Klassen der Sondergehaltsskala wird entsprechend der Einreihung der betroffenen Funktionen festgesetzt.
 3
-Die einzelnen Gehaltsklassen sind in je 20 Gehaltsstufen unterteilt. Die
-Gehaltsstufen können in halbe Stufen unterteilt werden.
+Die einzelnen Gehaltsklassen sind in je 20 Gehaltsstufen unterteilt. Die Gehaltsstufen können in halbe Stufen unterteilt werden.
+
+34
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 90
 Veröffentlichung (Art. 79 StPG)
 1
-Der Staatsrat legt die allgemeine Gehaltsskala und die Sondergehaltsskala
-in einer Verordnung fest.
+Der Staatsrat legt die allgemeine Gehaltsskala und die Sondergehaltsskala in
+einer Verordnung fest.
 2
-Er legt die ausserordentlichen Gehaltsskalen in den besonderen Regelungen für die betreffenden Personalkategorien fest.
+Er legt die ausserordentlichen Gehaltsskalen in den besonderen Regelungen
+für die betreffenden Personalkategorien fest.
 Art. 91
 Teuerungsanpassung (Art. 81 StPG)
 1
@@ -1615,17 +1587,10 @@ Der Staatsrat entscheidet jedes Jahr über die Anpassung der Gehaltsskalen
 und ausserordentlichen Gehaltsskalen an die Teuerung.
 2
 Für die Berechnung der Teuerung stützt sich der Staatsrat auf den Landesindex der Konsumentenpreise vom November.
-35
-
-122.70.11
-
-Staatspersonal – R
 3
-
-Der Staatsrat vollzieht die Anpassung der Gehaltsskalen und ausserordent lichen Gehaltsskalen gemäss Artikel 81 Abs. 3 StPG erstmals mit Wirkung
-auf den 1. Januar 2007. Die Anpassung entspricht höchstens der Differenz
-zwischen dem Landesindex der Konsumentenpreise vom November 2006
-und dem zu diesem Zeitpunkt tatsächlich auf die Gehaltsskalen angewende ten Index.
+Der Staatsrat vollzieht die Anpassung der Gehaltsskalen und ausserordentlichen Gehaltsskalen gemäss Artikel 81 Abs. 3 StPG erstmals mit Wirkung auf
+den 1. Januar 2007. Die Anpassung entspricht höchstens der Differenz zwischen dem Landesindex der Konsumentenpreise vom November 2006 und
+dem zu diesem Zeitpunkt tatsächlich auf die Gehaltsskalen angewendeten Index.
 Art. 92
 
 Anpassung an die Reallohnentwicklung – Im Allgemeinen (Art.
@@ -1639,45 +1604,43 @@ die eidgenössischen Lohnstatistiken, die vom Bundesamt für Statistik, namentli
 herausgegeben werden. Der Staat beteiligt sich selber an Lohnerhebungen.
 Der Staatsrat bestimmt auf diesen Grundlagen und nach Anhören des Personals die massgebende Wachstumsrate (massgebende Wachstumsrate der Reallöhne).
 3
-Die Lohnentwicklung beim Staatspersonal berechnet sich aus der Lohnsummendifferenz zwischen zwei aufeinander folgenden Jahren, bei gleichem Personalbestand und gleicher Teuerung (Wachstumsrate der Reallöhne
-des Staatspersonals). Die Einreihungsänderungen als Folge von Funktionsbewertungen gemäss Evalfri, die Einzel- und Gruppenprämien sowie die
-Beförderungen werden jedoch bei der Berechnung nicht berücksichtigt.
-4
-Der Staatsrat vollzieht die Anpassung der Gehaltsskalen und ausserordent lichen Gehaltsskalen gemäss Artikel 81 Abs. 4 StPG erstmals im Jahr 2006,
-mit Wirkung auf den 1. Januar 2007. Die Anpassung entspricht höchstens
-der Differenz zwischen der nach Absatz 2 ermittelten massgebenden Wachstumsrate (massgebende Wachstumsrate der Reallöhne) und der nach Absatz
-3 ermittelten Lohnentwicklung (Wachstumsrate der Reallöhne des Staatspersonals).
-Art. 93
-7.2
+Die Lohnentwicklung beim Staatspersonal berechnet sich aus der Lohnsummendifferenz zwischen zwei aufeinander folgenden Jahren, bei gleichem Personalbestand und gleicher Teuerung (Wachstumsrate der Reallöhne des
+Staatspersonals). Die Einreihungsänderungen als Folge von Funktionsbewertungen gemäss Evalfri, die Einzel- und Gruppenprämien sowie die Beförderungen werden jedoch bei der Berechnung nicht berücksichtigt.
 
-...
-
-Begriffsbestimmungen
-
-Art. 94
-Referenzgehalt
-1
-Das Referenzgehalt entspricht dem Gehalt beim Indexstand 100 (Mai
-2000) der Konsumentenpreise. Die Anpassungen an die Reallohnentwicklung werden in das Referenzgehalt integriert.
-
-36
+35
 
 122.70.11
 
 Staatspersonal – R
 
+Der Staatsrat vollzieht die Anpassung der Gehaltsskalen und ausserordentlichen Gehaltsskalen gemäss Artikel 81 Abs. 4 StPG erstmals im Jahr 2006,
+mit Wirkung auf den 1. Januar 2007. Die Anpassung entspricht höchstens der
+Differenz zwischen der nach Absatz 2 ermittelten massgebenden Wachstumsrate (massgebende Wachstumsrate der Reallöhne) und der nach Absatz 3 ermittelten Lohnentwicklung (Wachstumsrate der Reallöhne des Staatspersonals).
+4
+
+Art. 93
+
+...
+
+7.2 Begriffsbestimmungen
+Art. 94
+Referenzgehalt
+1
+Das Referenzgehalt entspricht dem Gehalt beim Indexstand 100 (Mai 2000)
+der Konsumentenpreise. Die Anpassungen an die Reallohnentwicklung werden in das Referenzgehalt integriert.
 Art. 95
 Grundgehalt
 1
-Das Grundgehalt entspricht dem an die Teuerung angepassten Referenzge halt.
+Das Grundgehalt entspricht dem an die Teuerung angepassten Referenzgehalt.
 7.3
 
 Dreizehntes Monatsgehalt (Art. 83 StPG)
 
 Art. 96
-1
 Das dreizehnte Monatsgehalt wird halbjährlich ausbezahlt, und zwar zu
 50 % Ende Juni und zu 50 % Ende Dezember.
+1
+
 7.4
 
 Arbeitsmarktzulage
@@ -1685,25 +1648,55 @@ Arbeitsmarktzulage
 Art. 97
 Individuelle Ausrichtung – Grundsatz (Art. 84 StPG)
 1
-Die Arbeitsmarktzulage kann individuell ausgerichtet werden, wenn die
-folgenden Bedingungen kumulativ erfüllt sind:
+Die Arbeitsmarktzulage kann individuell ausgerichtet werden, wenn die folgenden Bedingungen kumulativ erfüllt sind:
 a) Nach den ordentlichen geltenden Besoldungsvorschriften ist es nicht
-möglich, die Mitarbeiterin oder den Mitarbeiter anzustellen oder zu
-halten.
+möglich, die Mitarbeiterin oder den Mitarbeiter anzustellen oder zu halten.
 b) Die Mitarbeiterin oder der Mitarbeiter verfügt über besondere Fähigkeiten, die zur Erfüllung der ihr oder ihm übertragenen Aufgaben erforderlich sind.
+
+36
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 98
 
-Individuelle Ausrichtung – Ausrichtung in Form zusätzlicher
-Gehaltsstufen (Art. 84 und 88 Abs. 2 StPG)
+Individuelle Ausrichtung – Ausrichtung in Form zusätzlicher Gehaltsstufen (Art. 84 und 88 Abs. 2 StPG)
 1
 Die Anstellungsbehörde kann im Einvernehmen mit dem Amt für Personal
 und Organisation als Arbeitsmarktzulage einige zusätzliche Gehaltsstufen
-gewähren, höchstens jedoch bis zur Höhe der letzten Gehaltsstufe der Ge haltsklasse, die der Funktion zugeordnet ist.
+gewähren, höchstens jedoch bis zur Höhe der letzten Gehaltsstufe der Gehaltsklasse, die der Funktion zugeordnet ist.
 2
 Die der Arbeitsmarktzulage entsprechende Anzahl Gehaltsstufen wird im
-Anstellungsvertrag festgelegt. Dieser kann für eine bestimmte Zeit ein festes Gehalt ohne Erhöhung der Gehaltsstufe vorsehen.
+Anstellungsvertrag festgelegt. Dieser kann für eine bestimmte Zeit ein festes
+Gehalt ohne Erhöhung der Gehaltsstufe vorsehen.
 3
-Das Amt für Personal und Organisation übermittelt dem Staatsrat peri odisch einen Bericht über die in Anwendung der Absätze 1 und 2 getroffe nen Entscheide und fügt diesem Bericht seine Stellungnahme bei.
+Das Amt für Personal und Organisation übermittelt dem Staatsrat periodisch
+einen Bericht über die in Anwendung der Absätze 1 und 2 getroffenen Entscheide und fügt diesem Bericht seine Stellungnahme bei.
+Art. 99
+
+Individuelle Ausrichtung (Art. 84 StPG) – Ausrichtung in Form
+einer Gehaltszulage (Art. 84 StPG)
+1
+Die Arbeitsmarktzulage kann in Form einer Gehaltszulage gewährt werden,
+die maximal 20 % des für die Funktion vorgesehenen Höchstgehalts einschliesslich dreizehntes Monatsgehalt betragen darf.
+2
+Der Staatsrat entscheidet auf Antrag der Anstellungsbehörde und nach Stellungnahme des Amtes für Personal und Organisation über die Gewährung
+und die Höhe der Arbeitsmarktzulage.
+3
+Die Beibehaltung, Kürzung oder Aufhebung der Arbeitsmarktzulage ist Gegenstand eines regelmässigen Berichts der Anstellungsbehörde zuhanden des
+Staatsrates. Das Amt für Personal und Organisation nimmt dazu Stellung.
+Art. 100 Ausrichtung an eine ganze Personalkategorie (Art. 84 StPG)
+1
+Die Arbeitsmarktzulage kann einer Gruppe von Mitarbeiterinnen und Mitarbeitern ausgerichtet werden, die dieselbe Funktion ausüben, wenn es nach
+den ordentlichen geltenden Vorschriften über die Besoldung und aufgrund
+der Funktionseinreihung nicht möglich ist, die der betreffenden Personalkategorie angehörenden Mitarbeiterinnen und Mitarbeiter anzustellen oder zu halten.
+2
+Der Staatsrat entscheidet nach Stellungnahme des Amtes für Personal und
+Organisation über die Gewährung und die Höhe der Arbeitsmarktzulage.
+3
+Nach Durchführung einer Arbeitsmarktanalyse und gestützt auf Lohnerhebungen schlägt das Amt für Personal und Organisation dem Staatsrat regelmässig die Beibehaltung, Kürzung oder Aufhebung der Arbeitsmarktzulage
+vor.
 
 37
 
@@ -1711,47 +1704,12 @@ Das Amt für Personal und Organisation übermittelt dem Staatsrat peri odisch ei
 
 Staatspersonal – R
 
-Art. 99
-
-Individuelle Ausrichtung (Art. 84 StPG) – Ausrichtung in Form
-einer Gehaltszulage (Art. 84 StPG)
-1
-Die Arbeitsmarktzulage kann in Form einer Gehaltszulage gewährt werden, die maximal 20 % des für die Funktion vorgesehenen Höchstgehalts
-einschliesslich dreizehntes Monatsgehalt betragen darf.
-2
-Der Staatsrat entscheidet auf Antrag der Anstellungsbehörde und nach
-Stellungnahme des Amtes für Personal und Organisation über die Gewährung und die Höhe der Arbeitsmarktzulage.
-3
-Die Beibehaltung, Kürzung oder Aufhebung der Arbeitsmarktzulage ist
-Gegenstand eines regelmässigen Berichts der Anstellungsbehörde zuhanden
-des Staatsrates. Das Amt für Personal und Organisation nimmt dazu Stellung.
-Art. 100 Ausrichtung an eine ganze Personalkategorie (Art. 84 StPG)
-1
-Die Arbeitsmarktzulage kann einer Gruppe von Mitarbeiterinnen und Mitarbeitern ausgerichtet werden, die dieselbe Funktion ausüben, wenn es nach
-den ordentlichen geltenden Vorschriften über die Besoldung und aufgrund
-der Funktionseinreihung nicht möglich ist, die der betreffenden Personalkategorie angehörenden Mitarbeiterinnen und Mitarbeiter anzustellen oder zu
-halten.
-2
-Der Staatsrat entscheidet nach Stellungnahme des Amtes für Personal und
-Organisation über die Gewährung und die Höhe der Arbeitsmarktzulage.
-3
-Nach Durchführung einer Arbeitsmarktanalyse und gestützt auf Lohnerhebungen schlägt das Amt für Personal und Organisation dem Staatsrat regelmässig die Beibehaltung, Kürzung oder Aufhebung der Arbeitsmarktzulage
-vor.
 Art. 101 Gemeinsame Bestimmung (Art. 84 StPG)
 1
-Die Arbeitsmarktzulage wird der Teuerung angepasst und es werden die
-gesetzlichen Sozialversicherungsbeiträge erhoben, namentlich die Beiträge
-an die Pensionskasse des Staatspersonals, und zwar bis zur Höhe der gesetz lichen Höchstbeträge.
+Die Arbeitsmarktzulage wird der Teuerung angepasst und es werden die gesetzlichen Sozialversicherungsbeiträge erhoben, namentlich die Beiträge an
+die Pensionskasse des Staatspersonals, und zwar bis zur Höhe der gesetzlichen Höchstbeträge.
 2
-Sofern die Arbeitsmarktzulage nicht in zusätzlichen Gehaltsstufen nach
-Artikel 98 besteht, wird sie für die Auszahlung von Überstunden nicht be rücksichtigt.
-
-38
-
-122.70.11
-
-Staatspersonal – R
-
+Sofern die Arbeitsmarktzulage nicht in zusätzlichen Gehaltsstufen nach Artikel 98 besteht, wird sie für die Auszahlung von Überstunden nicht berücksichtigt.
 7.5
 
 Gehaltszahlung nach geleisteten Arbeitsstunden
@@ -1759,26 +1717,34 @@ Gehaltszahlung nach geleisteten Arbeitsstunden
 Art. 102
 1
 Unter Vorbehalt der für gewisse Personalkategorien geltenden besonderen
-Bestimmungen entspricht der Stundenlohn dem monatlichen Grundgehalt
-geteilt durch 182.
+Bestimmungen entspricht der Stundenlohn dem monatlichen Grundgehalt geteilt durch 182.
 2
-Der Stundenlohn wird erhöht um einen Zuschlag von 8,33 % zur Abgeltung des dreizehnten Monatslohns, um einen Zuschlag zur Abgeltung des
-Ferienanspruchs und einen Zuschlag von 4 % für das Verwaltungspersonal
-und 2 % für das Lehrpersonal zur Abgeltung der dienstfreien Tage.
+Der Stundenlohn wird erhöht um einen Zuschlag von 8,33 % zur Abgeltung
+des dreizehnten Monatslohns, um einen Zuschlag zur Abgeltung des Ferienanspruchs und einen Zuschlag von 4 % für das Verwaltungspersonal und 2 %
+für das Lehrpersonal zur Abgeltung der dienstfreien Tage.
 7.6
 
 Jährliche Gehaltserhöhung
 
-Art. 103 Betrag und Zeitpunkt (Art. 88 StPG)
-1
+Art. 103
+
+Betrag und Zeitpunkt (Art. 88 StPG)
+
 Die massgebende jährliche Gehaltserhöhung für die in den Gehaltsskalen
 eingereihten Gehälter beträgt eine Gehaltsstufe.
 2
-Die jährliche Gehaltserhöhung wird jedes Jahr zu Beginn des Kalenderjah res gewährt. Die erste jährliche Gehaltserhöhung wird jedoch erst am Ende
-der Probezeit gewährt, sofern im Anstellungsvertrag kein anderes Datum
-vorgesehen wurde.
+Die jährliche Gehaltserhöhung wird jedes Jahr zu Beginn des Kalenderjahres gewährt. Die erste jährliche Gehaltserhöhung wird jedoch erst am Ende
+der Probezeit gewährt, sofern im Anstellungsvertrag kein anderes Datum vorgesehen wurde.
 3
-Die massgebende jährliche Gehaltserhöhung für die in den ausserordentli chen Gehaltsskalen eingereihten Gehälter sowie der Zeitpunkt der Gewährung sind in den für die betreffenden Personalkategorien geltenden besonderen Bestimmungen geregelt.
+Die massgebende jährliche Gehaltserhöhung für die in den ausserordentlichen Gehaltsskalen eingereihten Gehälter sowie der Zeitpunkt der Gewährung sind in den für die betreffenden Personalkategorien geltenden besonderen Bestimmungen geregelt.
+1
+
+38
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 104
 
 Gewährung einer ausserordentlichen Gehaltserhöhung (Art. 88
@@ -1794,87 +1760,83 @@ Verweigerung oder Aufschub bei ungenügenden Leistungen
 Die Verweigerung oder der Aufschub der jährlichen Gehaltserhöhung kann
 nur im Anschluss an eine Personalbeurteilung beschlossen werden. Aus dieser Beurteilung muss hervorgehen, dass die Anforderungen der Stelle nicht
 erfüllt sind.
+2
+Sind die Anforderungen hinsichtlich der Fähigkeiten nur zum Teil erfüllt, so
+wird eine Teilerhöhung gewährt, die einer halben Gehaltsstufe entspricht. Die
+zweite Hälfte der Gehaltsstufe kann mit Wirkung auf den 1. Juli gewährt
+werden, wenn eine erneute Personalbeurteilung aufzeigt, dass sich die Leistungen verbessert haben und vollumfänglich den Anforderungen der Stelle
+entsprechen.
+3
+Vorbehalten bleibt das allfällige Verfahren zur Auflösung des Dienstverhältnisses nach den Artikeln 26 und 27.
+Art. 106 Nichtgewährung aus anderen Gründen (Art. 88 und 89 StPG)
+1
+Die jährliche Gehaltserhöhung wird in den folgenden Fällen nicht gewährt:
+a) Das Gehalt ist unterhalb der der Funktion zugeordneten Klasse festgesetzt, unter Vorbehalt von Absatz 2.
+b) Die Mitarbeiterin oder der Mitarbeiter ist noch in der Probezeit.
+c) Die Abwesenheiten im Vorjahr aus anderen Gründen als Ferien, Krankheit, Berufsunfall oder Mutterschaftsurlaub betrugen mehr als 6 Monate.
+d) Im Anstellungsvertrag ist wegen vorübergehender Anstellung für weniger als zwei Jahre ein festes Gehalt vorgesehen.
+e) Der Anstellungsvertrag ist aus Arbeitsmarktgründen auf der Grundlage
+eines festen Gehalts für eine bestimmte Dauer ausgehandelt worden.
+2
+Bleibt das Gehalt dauerhaft in einer unterhalb der der Funktion zugeordneten Klasse festgesetzt, so kann die jährliche Gehaltserhöhung auf Entscheid
+der Anstellungsbehörde hin gewährt werden.
 
 39
 
 122.70.11
 
 Staatspersonal – R
-2
 
-Sind die Anforderungen hinsichtlich der Fähigkeiten nur zum Teil erfüllt,
-so wird eine Teilerhöhung gewährt, die einer halben Gehaltsstufe entspricht.
-Die zweite Hälfte der Gehaltsstufe kann mit Wirkung auf den 1. Juli
-gewährt werden, wenn eine erneute Personalbeurteilung aufzeigt, dass sich
-die Leistungen verbessert haben und vollumfänglich den Anforderungen der
-Stelle entsprechen.
-3
-Vorbehalten bleibt das allfällige Verfahren zur Auflösung des Dienstver hältnisses nach den Artikeln 26 und 27.
-Art. 106 Nichtgewährung aus anderen Gründen (Art. 88 und 89 StPG)
-1
-Die jährliche Gehaltserhöhung wird in den folgenden Fällen nicht gewährt:
-a) Das Gehalt ist unterhalb der der Funktion zugeordneten Klasse festgesetzt, unter Vorbehalt von Absatz 2.
-b) Die Mitarbeiterin oder der Mitarbeiter ist noch in der Probezeit.
-c) Die Abwesenheiten im Vorjahr aus anderen Gründen als Ferien,
-Krankheit, Berufsunfall oder Mutterschaftsurlaub betrugen mehr als 6
-Monate.
-d) Im Anstellungsvertrag ist wegen vorübergehender Anstellung für weniger als zwei Jahre ein festes Gehalt vorgesehen.
-e) Der Anstellungsvertrag ist aus Arbeitsmarktgründen auf der Grundlage
-eines festen Gehalts für eine bestimmte Dauer ausgehandelt worden.
-2
-Bleibt das Gehalt dauerhaft in einer unterhalb der der Funktion zugeordne ten Klasse festgesetzt, so kann die jährliche Gehaltserhöhung auf Entscheid
-der Anstellungsbehörde hin gewährt werden.
-3
 Die Vertragsbedingungen in Bezug auf den Anspruch und die Abfolge der
 jährlichen Gehaltserhöhungen für Mitarbeiterinnen und Mitarbeiter, deren
 Gehalt in der Sondergehaltsskala eingereiht ist, bleiben vorbehalten.
-7.7
+3
 
-Beförderung und Stellenwechsel
-
+7.7 Beförderung und Stellenwechsel
 Art. 107 Beförderung ohne Funktionswechsel
 1
 Die Beförderung ohne Funktionswechsel besteht in einem Aufstieg von einer Gehaltsklasse in eine andere ohne Änderung der Referenzfunktion gemäss dem vom Staatsrat beschlossenen Einreihungsverzeichnis.
 2
 Die Beförderung wird von der Anstellungsbehörde im Einvernehmen mit
-dem Amt für Personal und Organisation im vorgesehenen Budgetrahmen
-und unter einer der folgenden Voraussetzungen beschlossen:
+dem Amt für Personal und Organisation im vorgesehenen Budgetrahmen und
+unter einer der folgenden Voraussetzungen beschlossen:
 a) Die Anforderungen der Arbeitsstelle haben sich geändert.
-
-40
-
-122.70.11
-
-Staatspersonal – R
-
-b)
-
-Die Mitarbeiterin oder der Mitarbeiter hat eine weiterführende Ausbildung oder mehr Erfahrung vorzuweisen.
+b) Die Mitarbeiterin oder der Mitarbeiter hat eine weiterführende Ausbildung oder mehr Erfahrung vorzuweisen.
 3
-Die Beförderung kann in jedem Fall erst dann erfolgen, wenn eine formel le Personalbeurteilung gezeigt hat, dass die Mitarbeiterin oder der Mitarbei ter den Anforderungen der Stelle vollumfänglich entspricht.
+Die Beförderung kann in jedem Fall erst dann erfolgen, wenn eine formelle
+Personalbeurteilung gezeigt hat, dass die Mitarbeiterin oder der Mitarbeiter
+den Anforderungen der Stelle vollumfänglich entspricht.
 4
 Das neue Gehalt entspricht mindestens dem bisherigen Gehalt erhöht um
 den Betrag einer Gehaltsstufe der neuen Gehaltsklasse.
 Art. 108 Beförderung mit Funktionswechsel
 1
 Die Beförderung mit Funktionswechsel besteht in der Versetzung an eine
-Stelle, der eine hierarchisch höhere Referenzfunktion als die bisher ausgeübte entspricht.
+Stelle, der eine hierarchisch höhere Referenzfunktion als die bisher ausgeübte
+entspricht.
 2
 Die Beförderung wird von der Anstellungsbehörde im Einvernehmen mit
-dem Amt für Personal und Organisation im vorgesehenen Budgetrahmen
-und unter einer der folgenden Voraussetzungen beschlossen:
+dem Amt für Personal und Organisation im vorgesehenen Budgetrahmen und
+unter einer der folgenden Voraussetzungen beschlossen:
 a) Es handelt sich um die Wiederbesetzung einer offenen Stelle.
 b) Das Stellenprofil hat eine Änderung erfahren, die zu einer Neuzuordnung zu einer anderen Referenzfunktion führt.
 3
-Die Beförderung kann in jedem Fall erst dann erfolgen, wenn eine formel le Personalbeurteilung gezeigt hat, dass die Leistungen der Mitarbeiterin
-oder des Mitarbeiters in allen Punkten über den Minimalanforderungen der
-bisherigen Stelle liegen.
+Die Beförderung kann in jedem Fall erst dann erfolgen, wenn eine formelle
+Personalbeurteilung gezeigt hat, dass die Leistungen der Mitarbeiterin oder
+des Mitarbeiters in allen Punkten über den Minimalanforderungen der bisherigen Stelle liegen.
 4
 Das neue Gehalt wird gemäss Artikel 87 StPG festgesetzt. Es entspricht
 mindestens dem bisherigen Gehalt erhöht um den Betrag einer Gehaltsstufe
 der neuen Gehaltsklasse.
+40
+
+122.70.11
+
+Staatspersonal – R
 5
+
 Vorbehalten sind die Fälle nach den Artikeln 34 und 35 StPG.
+
 Art. 109 Stellenwechsel
 1
 Der Stellenwechsel besteht in der Versetzung an eine andere Stelle, der:
@@ -1886,13 +1848,6 @@ Das neue Gehalt wird gemäss Artikel 87 StPG festgesetzt. Das bisherige
 Gehalt ist nicht garantiert.
 3
 Vorbehalten sind die Fälle nach den Artikeln 34 und 35 StPG.
-
-41
-
-122.70.11
-
-Staatspersonal – R
-
 7.8
 
 Arbeitgeberzulage für Kinder (Art. 96 StPG)
@@ -1907,32 +1862,34 @@ Die Zulage wird im Verhältnis zum Beschäftigungsgrad der Mitarbeiterin
 oder des Mitarbeiters ausgerichtet. Der Artikel 112 bleibt vorbehalten.
 Art. 111 Entstehung und Erlöschen des Anspruchs
 1
-Ein Anspruch auf die Zulage besteht nur dann, wenn auch ein Anspruch
-auf ein Monatsgehalt besteht.
+Ein Anspruch auf die Zulage besteht nur dann, wenn auch ein Anspruch auf
+ein Monatsgehalt besteht.
 2
 Die Zulage wird ab dem Monat gewährt, in dem die Bedingungen von Artikel 96 StPG eintreten, und bis zum Ende des Monates, in dem diese Bedingungen erlöschen.
 3
-Der Anspruch auf die Zulage muss von der Mitarbeiterin oder vom Mitarbeiter geltend gemacht werden. Hat die Mitarbeiterin oder der Mitarbeiter
-aus Nachlässigkeit es versäumt, den Anspruch rechtzeitig geltend zu machen, so wird die Zulage rückwirkend höchstens für zwei Jahre ausbezahlt.
+Der Anspruch auf die Zulage muss von der Mitarbeiterin oder vom Mitarbeiter geltend gemacht werden. Hat die Mitarbeiterin oder der Mitarbeiter aus
+Nachlässigkeit es versäumt, den Anspruch rechtzeitig geltend zu machen, so
+wird die Zulage rückwirkend höchstens für zwei Jahre ausbezahlt.
 Art. 112 Aufteilung der Zulage
 1
 Können zwei Personen einen Anspruch auf Arbeitgeberzulage für das gleiche Kind geltend machen, so wird die Zulage jener Person ausbezahlt, die
 vollzeitbeschäftigt ist. Sind beide Personen vollzeitbeschäftigt, wird jeder
 Person die Hälfte der Zulage ausbezahlt.
-2
-Sind beide Personen teilzeitbeschäftigt, so wird die Zulage im Verhältnis
-zu ihrem Beschäftigungsgrad ausbezahlt, sie kann aber den Betrag einer
-vollen Zulage insgesamt nicht übersteigen. Gegebenenfalls wird der ausbezahlte Betrag anteilsmässig gekürzt.
-3
-Arbeitet eine der beiden Personen beim Staat und die andere bei einer subventionierten Institution, so wird die vom Staat ausbezahlte Zulage im Verhältnis zum Beschäftigungsgrad beim Staat festgesetzt. Die von der subventionierten Institution ausbezahlte Zulage wird in Ergänzung zur staatlichen
-Zulage bis zur Höhe einer vollen Zulage festgesetzt, und zwar im Verhältnis
-des Beschäftigungsgrads der bei der subventionierten Institution beschäftigten Person.
 
-42
+41
 
 122.70.11
 
 Staatspersonal – R
+
+Sind beide Personen teilzeitbeschäftigt, so wird die Zulage im Verhältnis zu
+ihrem Beschäftigungsgrad ausbezahlt, sie kann aber den Betrag einer vollen
+Zulage insgesamt nicht übersteigen. Gegebenenfalls wird der ausbezahlte Betrag anteilsmässig gekürzt.
+3
+Arbeitet eine der beiden Personen beim Staat und die andere bei einer subventionierten Institution, so wird die vom Staat ausbezahlte Zulage im Verhältnis zum Beschäftigungsgrad beim Staat festgesetzt. Die von der subventionierten Institution ausbezahlte Zulage wird in Ergänzung zur staatlichen
+Zulage bis zur Höhe einer vollen Zulage festgesetzt, und zwar im Verhältnis
+des Beschäftigungsgrads der bei der subventionierten Institution beschäftigten Person.
+2
 
 7.9
 
@@ -1940,13 +1897,12 @@ Dienstaltersgeschenk (Art. 98 StPG)
 
 Art. 113 Wert und Form
 1
-Das Dienstaltersgeschenk entspricht dem Wert eines Monatsgehalts oder
-eines bezahlten Urlaubs von einem Monat (20 Arbeitstage). Es wird im Verhältnis des im Anstellungsvertrag festgelegten Beschäftigungsgrads oder für
+Das Dienstaltersgeschenk entspricht dem Wert eines Monatsgehalts oder eines bezahlten Urlaubs von einem Monat (20 Arbeitstage). Es wird im Verhältnis des im Anstellungsvertrag festgelegten Beschäftigungsgrads oder für
 das Lehrpersonal im Verhältnis des durchschnittlichen Beschäftigungsgrads
 im vergangenen Schuljahr berechnet.
 2
-Die anspruchsberechtigte Person kann sich für eine Kombination von Barauszahlung und bezahltem Urlaub entscheiden. Sie hat dabei die Wahl zwischen folgenden Aufteilungsmöglichkeiten: 1/4 und 3/4, 1/2 und 1/2
-oder 3/4 und 1/4.
+Die anspruchsberechtigte Person kann sich für eine Kombination von Barauszahlung und bezahltem Urlaub entscheiden. Sie hat dabei die Wahl zwischen folgenden Aufteilungsmöglichkeiten: 1/4 und 3/4, 1/2 und 1/2 oder 3/4
+und 1/4.
 3
 Die anspruchsberechtigte Person informiert die Anstellungsbehörde spätestens zwei Monate vor der Fälligkeit des Anspruchs über die gewählte Form.
 Art. 114 Barauszahlung
@@ -1956,33 +1912,32 @@ Dienstaltersgeschenk vollständig ausbezahlt.
 Art. 115 Modalitäten des Bezugs von bezahltem Urlaub
 1
 Der bezahlte Urlaub kann in einem Mal bezogen oder aufgeteilt werden.
-Der Zeitpunkt des Bezugs wird auf Antrag der Mitarbeiterin oder des Mitar beiters von der Dienstchefin oder vom Dienstchef nach Massgabe der Be dürfnisse der Dienststelle festgesetzt.
+Der Zeitpunkt des Bezugs wird auf Antrag der Mitarbeiterin oder des Mitarbeiters von der Dienstchefin oder vom Dienstchef nach Massgabe der Bedürfnisse der Dienststelle festgesetzt.
 2
-Die Mitarbeiterin oder der Mitarbeiter kann den bezahlten Urlaub ganz
-oder teilweise kurz vor der Pensionierung beziehen.
+Die Mitarbeiterin oder der Mitarbeiter kann den bezahlten Urlaub ganz oder
+teilweise kurz vor der Pensionierung beziehen.
+
+42
+
+122.70.11
+
+Staatspersonal – R
+
+Bei Aufgabe der Arbeitstätigkeit wird der fällig gewordene, aber nicht bezogene Urlaub auf der Grundlage des letzten Monatsgehalts im entsprechenden
+Verhältnis ausbezahlt.
 3
-Bei Aufgabe der Arbeitstätigkeit wird der fällig gewordene, aber nicht bezogene Urlaub auf der Grundlage des letzten Monatsgehalts im entsprechenden Verhältnis ausbezahlt.
+
 Art. 116 Aufschub des Dienstaltersgeschenks
 1
 Erfüllt die Mitarbeiterin oder der Mitarbeiter die Anforderungen der Stelle
 nicht vollumfänglich, so kann die Anstellungsbehörde im Anschluss an eine
 Personalbeurteilung die Ausrichtung des Dienstaltersgeschenks um ein Jahr
 aufschieben. Die Ausrichtung des Dienstaltersgeschenks im folgenden Jahr
-setzt eine erneute Personalbeurteilung voraus, die aufzeigt, dass die Mitar beiterin oder der Mitarbeiter die Anforderungen der Stelle vollumfänglich
-erfüllt. Die Artikel 26 und 27 bleiben im Übrigen vorbehalten.
-
-43
-
-122.70.11
-
-Staatspersonal – R
-
+setzt eine erneute Personalbeurteilung voraus, die aufzeigt, dass die Mitarbeiterin oder der Mitarbeiter die Anforderungen der Stelle vollumfänglich erfüllt. Die Artikel 26 und 27 bleiben im Übrigen vorbehalten.
 8
-
-Verschiedene Entschädigungen
-
 8.1
 
+Verschiedene Entschädigungen
 Vertretungsentschädigung (Art. 99 StPG)
 
 Art. 117
@@ -1992,7 +1947,8 @@ Ein Anspruch auf eine Vertretungsentschädigung besteht nur bei Vertretungen mit
 Die Entschädigung entspricht der Hälfte der Differenz zwischen dem Gehalt, das die Mitarbeiterin oder der Mitarbeiter aufgrund einer Beförderung
 gemäss Artikel 108 in diese Funktion erhalten hätte, und dem Gehalt der ursprünglichen Funktion. Sie entspricht mindestens einer Gehaltsstufe.
 3
-Die Anstellungsbehörde entscheidet über die Gewährung der Entschädigung nach Stellungnahme des Amtes für Personal und Organisation.
+Die Anstellungsbehörde entscheidet über die Gewährung der Entschädigung
+nach Stellungnahme des Amtes für Personal und Organisation.
 8.2
 
 Umzugsentschädigung (Art. 102 StPG)
@@ -2003,18 +1959,25 @@ Die Umzugsentschädigung umfasst die Transport- und Einrichtungskosten.
 2
 Die Transportkosten gehen zu Lasten des Staates.
 3
-Die Einrichtungskosten werden mit einem Betrag vergütet, der in Anhang
-3 dieses Reglements aufgeführt ist.
-8.3
+Die Einrichtungskosten werden mit einem Betrag vergütet, der in Anhang 3
+dieses Reglements aufgeführt ist.
+
+43
+
+122.70.11
+
+Staatspersonal – R
+
+8.3 Entschädigung für Dienstreisen (Art. 101 StPG)
 8.3.1
 
-Entschädigung für Dienstreisen (Art. 101 StPG)
 Allgemeine Bedingungen
 
 Art. 119 Anspruch auf Vergütung
 1
-Jede von der zuständigen vorgesetzten Person angeordnete Dienstreise einer Mitarbeiterin oder eines Mitarbeiters gibt Anspruch auf Vergütung der
-damit verbundenen Auslagen.
+Jede von der zuständigen vorgesetzten Person angeordnete Dienstreise einer
+Mitarbeiterin oder eines Mitarbeiters gibt Anspruch auf Vergütung der damit
+verbundenen Auslagen.
 2
 Für die Anordnung einer Dienstreise sind zuständig:
 a) die Dienstchefinnen oder Dienstchefs für Dienstreisen innerhalb der
@@ -2023,14 +1986,7 @@ b) die Direktion oder Anstalt für Dienstreisen ins Ausland.
 Art. 120 Vergütete Kosten
 1
 Die Reisekosten sind auf das Notwendige zu beschränken.
-
-44
-
-122.70.11
-
-Staatspersonal – R
 2
-
 Nur die der Mitarbeiterin oder dem Mitarbeiter tatsächlich entstandenen
 Auslagen werden vergütet.
 3
@@ -2040,7 +1996,7 @@ Art. 121 Abrechnung und Auszahlung
 1
 Die Entschädigung wird in der Regel Ende Monat zusammen mit dem Gehalt aufgrund einer Abrechnung ausbezahlt, die die Mitarbeiterin oder der
 Mitarbeiter der Dienstchefin oder dem Dienstchef zustellt. Diese oder dieser
-überprüft und unterschreibt die Abrechnung und stellt sie dann der betref fenden Fachstelle zu.
+überprüft und unterschreibt die Abrechnung und stellt sie dann der betreffenden Fachstelle zu.
 8.3.2
 
 Vergütung der Fahrkosten
@@ -2049,35 +2005,36 @@ Art. 122 Grundsatz
 1
 Die Benützung eines öffentlichen Verkehrsmittels oder eines Privatfahrzeuges für eine Dienstreise gibt Anspruch auf Vergütung der Fahrkosten.
 2
-Die Benützung eines Privatfahrzeuges muss bewilligt worden sein; andern falls wird nur der Gegenwert der Fahrkosten der öffentlichen Verkehrsmittel
+Die Benützung eines Privatfahrzeuges muss bewilligt worden sein; andernfalls wird nur der Gegenwert der Fahrkosten der öffentlichen Verkehrsmittel
 vergütet.
 3
 Die Fahrkosten vom Wohnort zum Arbeitsort werden nicht vergütet, selbst
 wenn die Fahrt aus dienstlichen Gründen unterbrochen wird.
-4
-Besitzen Mitarbeiterinnen oder Mitarbeiter eine Bewilligung für die Benützung eines Privatfahrzeuges, so können sie dazu angehalten werden,
-andere Mitarbeitende, Dritte oder Material unentgeltlich zu befördern.
-Art. 123 Benützung eines Privatfahrzeuges – Allgemeine Bedingungen
-1
-Die Benützung eines Privatfahrzeuges kann allgemein oder von Fall zu
-Fall bewilligt werden, wenn:
-a) damit eine erhebliche Zeit- oder Kosteneinsparung erzielt werden
-kann;
-b) der Bestimmungsort mit öffentlichen Verkehrsmitteln nicht erreichbar
-ist.
-2
-Für die Bewilligungen von Fall zu Fall für die Benützung eines Privatfahrzeuges ist die Dienstchefin oder der Dienstchef zuständig. Für die allgemeine Bewilligung der Benützung eines Privatfahrzeugs ist die Direktion oder
-Anstalt zuständig.
 
-45
+44
 
 122.70.11
 
 Staatspersonal – R
 
+Besitzen Mitarbeiterinnen oder Mitarbeiter eine Bewilligung für die Benützung eines Privatfahrzeuges, so können sie dazu angehalten werden, andere
+Mitarbeitende, Dritte oder Material unentgeltlich zu befördern.
+4
+
+Art. 123 Benützung eines Privatfahrzeuges – Allgemeine Bedingungen
+1
+Die Benützung eines Privatfahrzeuges kann allgemein oder von Fall zu Fall
+bewilligt werden, wenn:
+a) damit eine erhebliche Zeit- oder Kosteneinsparung erzielt werden kann;
+b) der Bestimmungsort mit öffentlichen Verkehrsmitteln nicht erreichbar
+ist.
+2
+Für die Bewilligungen von Fall zu Fall für die Benützung eines Privatfahrzeuges ist die Dienstchefin oder der Dienstchef zuständig. Für die allgemeine
+Bewilligung der Benützung eines Privatfahrzeugs ist die Direktion oder Anstalt zuständig.
 Art. 124 Benützung eines Privatfahrzeuges – Allgemeine Bewilligung
 1
-Die allgemeine Bewilligung wird Mitarbeiterinnen oder Mitarbeitern er teilt, wenn ihre Funktion häufige Reisen erfordert.
+Die allgemeine Bewilligung wird Mitarbeiterinnen oder Mitarbeitern erteilt,
+wenn ihre Funktion häufige Reisen erfordert.
 2
 Die Mitarbeiterin oder der Mitarbeiter muss eine Privathaftpflichtversicherung mit unbegrenzter Deckungssumme sowie eine Teilkaskoversicherung
 für Diebstahl, Feuer und Glasbruch abgeschlossen haben.
@@ -2095,28 +2052,30 @@ Für Dienstreisen mit der Bahn besteht Anspruch auf Vergütung des Preises
 für Billette zweiter Klasse. Indessen haben Anspruch auf die Rückerstattung
 des Preises für ein Billett erster Klasse:
 a) die höheren Kader;
-b) die Mitarbeiterinnen und Mitarbeiter, die eine in dieser Klasse reisen de Person begleiten müssen.
-3
-Ist abzusehen, dass sich bei häufigen Dienstreisen mit öffentlichen Verkehrsmitteln ein Halbtax-Abonnement der SBB lohnen würde, berechnet die
-Mitarbeiterin oder der Mitarbeiter, die oder der ein Halbtax-Abonnement
-besitzt, den vollen Fahrpreis für die jeweiligen Dienstreisen, bis die Abonnementskosten gedeckt sind. Dazu ist eine Abrechnung aufzustellen.
-Art. 126 Vergüteter Betrag – Privatfahrzeuge
-1
-Ist einer Mitarbeiterin oder einem Mitarbeiter die Benützung des eigenen
-Fahrzeugs für eine Dienstreise bewilligt worden, so erhält sie oder er eine
-Kilometerentschädigung gemäss der Tabelle in Anhang 2 dieses Reglements.
-2
-Für Mitarbeiterinnen und Mitarbeiter, die aufgrund der Art ihrer Tätigkeit
-regelmässig auf Dienstreise sind und grundsätzlich mehr als 10'000 km pro
-Jahr zurücklegen, kann die in Absatz 1 vorgesehene Kilometerentschädigung durch eine Pauschalentschädigung ersetzt werden.
+b) die Mitarbeiterinnen und Mitarbeiter, die eine in dieser Klasse reisende
+Person begleiten müssen.
 
-46
+45
 
 122.70.11
 
 Staatspersonal – R
+
+Ist abzusehen, dass sich bei häufigen Dienstreisen mit öffentlichen Verkehrsmitteln ein Halbtax-Abonnement der SBB lohnen würde, berechnet die
+Mitarbeiterin oder der Mitarbeiter, die oder der ein Halbtax-Abonnement
+besitzt, den vollen Fahrpreis für die jeweiligen Dienstreisen, bis die Abonnementskosten gedeckt sind. Dazu ist eine Abrechnung aufzustellen.
 3
 
+Art. 126 Vergüteter Betrag – Privatfahrzeuge
+1
+Ist einer Mitarbeiterin oder einem Mitarbeiter die Benützung des eigenen
+Fahrzeugs für eine Dienstreise bewilligt worden, so erhält sie oder er eine Kilometerentschädigung gemäss der Tabelle in Anhang 2 dieses Reglements.
+2
+Für Mitarbeiterinnen und Mitarbeiter, die aufgrund der Art ihrer Tätigkeit
+regelmässig auf Dienstreise sind und grundsätzlich mehr als 10'000 km pro
+Jahr zurücklegen, kann die in Absatz 1 vorgesehene Kilometerentschädigung
+durch eine Pauschalentschädigung ersetzt werden.
+3
 Die Pauschalentschädigung wird von der Anstellungsbehörde nach Stellungnahme des Amtes für Personal und Organisation gewährt. Diese wird so
 berechnet, dass sie die durchschnittlich auf das Jahr aufgerechneten Fixkosten deckt, und sie wird monatlich ausbezahlt. Die variablen Kosten werden
 nach der Kilometerzahl gemäss Anhang 2 dieses Reglements bezahlt.
@@ -2137,90 +2096,81 @@ Art. 128 Anspruch auf Vergütung
 Jede Dienstreise, die eine Mitarbeiterin oder einen Mitarbeiter daran hindert, die Mahlzeiten am gewohnten Ort einzunehmen oder dort zu übernachten, gibt Anspruch auf eine Verpflegungs- bzw. Unterkunftsentschädigung.
 2
 Als Hinderungsgrund für die Einnahme der Mahlzeit zu Hause gilt eine
-Dienstreise mit einer Mindestdauer von vier Stunden, die sich ganz über
-mindestens eine der folgenden Zeitspannen erstreckt:
+Dienstreise mit einer Mindestdauer von vier Stunden, die sich ganz über mindestens eine der folgenden Zeitspannen erstreckt:
 a) von 6 Uhr bis 9 Uhr,
 b) von 11.30 Uhr bis 14 Uhr;
-c) von 18.30 Uhr bis 21 Uhr.
+46
+
+122.70.11
+
+Staatspersonal – R
+
+c)
+
+von 18.30 Uhr bis 21 Uhr.
+
 Art. 129 Vergüteter Betrag
 1
 Die Verpflegungskosten werden mit Pauschalbeträgen nach dem Anhang 3
 dieses Reglements vergütet.
 2
-Ist der Pauschalbetrag für die Deckung der von der Direktion oder der Anstalt anerkannten tatsächlichen und begründeten Kosten nicht ausreichend,
-so kann ein Zuschlag bewilligt werden.
+Ist der Pauschalbetrag für die Deckung der von der Direktion oder der Anstalt anerkannten tatsächlichen und begründeten Kosten nicht ausreichend, so
+kann ein Zuschlag bewilligt werden.
 3
 Gelangt jedoch die Mitarbeiterin oder der Mitarbeiter bei regelmässigen
 Dienstreisen oder solchen von längerer Dauer in den Genuss ermässigter
 Preise, so wird der Pauschalbetrag entsprechend gekürzt.
-
-47
-
-122.70.11
-
-Staatspersonal – R
 4
-
 Die Unterkunftsentschädigung hat die angemessenen tatsächlichen Kosten
 für die Übernachtungen einer Mitarbeiterin oder eines Mitarbeiters auf einer
 Dienstreise zu decken.
-8.3a
-
-Entschädigungen für Haupt- und Zwischenmahlzeiten am
+8.3a Entschädigungen für Haupt- und Zwischenmahlzeiten am
 Arbeitsort
-
 Art. 129a Entschädigung bei Tagesarbeit
 1
 Mitarbeiterinnen und Mitarbeiter, die aufgrund eines mobilen Arbeitsortes
-(z.B. Baustelle) nicht zu Hause essen können, haben Anspruch auf eine Ent schädigung für ein Mittagessen nach Anhang 3 dieses Reglements.
+(z.B. Baustelle) nicht zu Hause essen können, haben Anspruch auf eine Entschädigung für ein Mittagessen nach Anhang 3 dieses Reglements.
 2
-Die Mindestpause von 3/4 Stunden, in der die Mahlzeit eingenommen
-wird, zählt nicht als Arbeitszeit.
+Die Mindestpause von 3/4 Stunden, in der die Mahlzeit eingenommen wird,
+zählt nicht als Arbeitszeit.
 Art. 129b Entschädigungen bei Nachtarbeit
 1
-Mitarbeiterinnen und Mitarbeiter, die in der Nacht zwischen 20.00 Uhr
-und 6.00 Uhr arbeiten müssen, haben Anspruch auf eine Entschädigung für
-eine Haupt- oder Zwischenmahlzeit nach Anhang 3 dieses Reglements.
+Mitarbeiterinnen und Mitarbeiter, die in der Nacht zwischen 20.00 Uhr und
+6.00 Uhr arbeiten müssen, haben Anspruch auf eine Entschädigung für eine
+Haupt- oder Zwischenmahlzeit nach Anhang 3 dieses Reglements.
 2
-Die Zwischenmahlzeiten werden nur dann vergütet, wenn die Mitarbeite rin oder der Mitarbeiter zwischen 20.00 Uhr und 6.00 Uhr mindestens drei
-aufeinanderfolgende Stunden, aber weniger als sieben Stunden gearbeitet
-hat.
+Die Zwischenmahlzeiten werden nur dann vergütet, wenn die Mitarbeiterin
+oder der Mitarbeiter zwischen 20.00 Uhr und 6.00 Uhr mindestens drei aufeinanderfolgende Stunden, aber weniger als sieben Stunden gearbeitet hat.
 3
 Die Hauptmahlzeiten werden nur dann vergütet, wenn die Mitarbeiterin
 oder der Mitarbeiter zwischen 20.00 Uhr und 6.00 Uhr mindestens sieben
 Stunden gearbeitet hat.
 4
 Die Entschädigungen für Haupt- und Zwischenmahlzeiten sind nicht kumulierbar.
-5
-Sorgt die Dienststelle oder Anstalt für eine den Bedürfnissen der Mitarbei tenden mit Nachtarbeit angemessene Verpflegung, so wird die Entschädi gung für Haupt- und Zwischenmahlzeiten entweder durch diese Verpflegung
-ersetzt, oder der gewährte Betrag entspricht dem Selbstkostenpreis der
-angebotenen Verpflegung.
-6
-Die Zeit, in der die Haupt- oder Zwischenmahlzeit eingenommen wird,
-zählt als Arbeitszeit.
 
-48
+47
 
 122.70.11
 
 Staatspersonal – R
 
-8.4
+Sorgt die Dienststelle oder Anstalt für eine den Bedürfnissen der Mitarbeitenden mit Nachtarbeit angemessene Verpflegung, so wird die Entschädigung
+für Haupt- und Zwischenmahlzeiten entweder durch diese Verpflegung ersetzt, oder der gewährte Betrag entspricht dem Selbstkostenpreis der angebotenen Verpflegung.
+6
+Die Zeit, in der die Haupt- oder Zwischenmahlzeit eingenommen wird,
+zählt als Arbeitszeit.
+5
 
-Entschädigung im Schadensfall (Art. 101 StPG)
-
+8.4 Entschädigung im Schadensfall (Art. 101 StPG)
 Art. 130 Schaden am Fahrzeug der Mitarbeiterin oder des Mitarbeiters
 1
-Wurde einer Mitarbeiterin oder einem Mitarbeiter die Bewilligung zur Benützung eines Privatfahrzeugs erteilt und erleidet sie oder er mit diesem
-Fahrzeug im Dienst einen Unfall, so kommt der Staat nach Abzug eines
-Selbstbehalts von 200 Franken ganz oder teilweise für den Schaden am
-Fahrzeug auf.
+Wurde einer Mitarbeiterin oder einem Mitarbeiter die Bewilligung zur Benützung eines Privatfahrzeugs erteilt und erleidet sie oder er mit diesem Fahrzeug im Dienst einen Unfall, so kommt der Staat nach Abzug eines Selbstbehalts von 200 Franken ganz oder teilweise für den Schaden am Fahrzeug auf.
 2
-Liegt kein Verschulden vor, so wird kein Selbstbehalt abgezogen. Bei grobem Verschulden der Mitarbeiterin oder des Mitarbeiters entfällt indessen
-die Beteiligung des Staates.
+Liegt kein Verschulden vor, so wird kein Selbstbehalt abgezogen. Bei grobem Verschulden der Mitarbeiterin oder des Mitarbeiters entfällt indessen die
+Beteiligung des Staates.
 3
 Für die Anwendung dieser Bestimmung ist die betroffene Direktion oder
-Anstalt im Einvernehmen mit dem Amt für Personal und Organisation zu ständig.
+Anstalt im Einvernehmen mit dem Amt für Personal und Organisation zuständig.
 Art. 131
 
 Schaden an den persönlichen Gegenständen der Mitarbeiterin
@@ -2230,89 +2180,82 @@ Erleidet eine Mitarbeiterin oder ein Mitarbeiter in Ausübung der Funktion
 Schaden an den Kleidern oder an anderen persönlichen Gegenständen, so
 kann der Staat für den Schaden ganz oder teilweise aufkommen.
 2
-Bei grober Fahrlässigkeit der Mitarbeiterin oder des Mitarbeiters entfällt
-indessen jegliche Beteiligung des Staates.
+Bei grober Fahrlässigkeit der Mitarbeiterin oder des Mitarbeiters entfällt indessen jegliche Beteiligung des Staates.
 3
 Über die Anwendung dieser Bestimmung entscheidet die Direktion oder
 Anstalt im Einvernehmen mit dem Amt für Personal und Organisation.
+
+48
+
+122.70.11
+
+Staatspersonal – R
+
 8.4a
 
 Vertretungsentschädigungen
 
 Art. 131a
 1
-Mitarbeiterinnen und Mitarbeiter, die den Staat oder andere kantonale Interessen in einem Verwaltungs- oder Stiftungsrat oder anderen Exekutivorganen von juristischen Personen des Privatrechts oder des öffentlichen
-Rechts vertreten, verzichten zugunsten des Staates vollumfänglich auf die
-dafür vorgesehenen Entschädigungen (feste Entschädigungen, Sitzungsgelder und sonstige geldwerte Vorteile oder Vorteile in Form von Beteiligungen).
+Mitarbeiterinnen und Mitarbeiter, die den Staat oder andere kantonale Interessen in einem Verwaltungs- oder Stiftungsrat oder anderen Exekutivorganen
+von juristischen Personen des Privatrechts oder des öffentlichen Rechts vertreten, verzichten zugunsten des Staates vollumfänglich auf die dafür vorgesehenen Entschädigungen (feste Entschädigungen, Sitzungsgelder und sonstige geldwerte Vorteile oder Vorteile in Form von Beteiligungen).
 2
-Spesen (Reiseentschädigungen, Entschädigungen für Mahlzeiten, Übernachtungen und Material in Zusammenhang mit der Amtsausübung) sind jedoch von der Rückerstattungspflicht ausgenommen.
-
-49
-
-122.70.11
-
-Staatspersonal – R
+Spesen (Reiseentschädigungen, Entschädigungen für Mahlzeiten, Übernachtungen und Material in Zusammenhang mit der Amtsausübung) sind jedoch
+von der Rückerstattungspflicht ausgenommen.
 3
-
 Die betroffenen Mitarbeiterinnen und Mitarbeiter sorgen dafür, dass die
-Entschädigungen nach Absatz 1 mit Angabe der Person und des betreffen den Mandats direkt auf das Bankkonto des Staates überwiesen werden. Die
-Finanzverwaltung verbucht die so eingenommenen Beträge in den Konten
-der Einheit, in der die betroffene Mitarbeiterin oder der betroffene Mitarbei ter die Funktion ausübt.
+Entschädigungen nach Absatz 1 mit Angabe der Person und des betreffenden
+Mandats direkt auf das Bankkonto des Staates überwiesen werden. Die Finanzverwaltung verbucht die so eingenommenen Beträge in den Konten der
+Einheit, in der die betroffene Mitarbeiterin oder der betroffene Mitarbeiter die
+Funktion ausübt.
 4
 Die obigen Bestimmungen gelten für die Entschädigung der Mitglieder der
 in Anwendung des Bundesrechts eingesetzten Exekutivorgane, soweit die
-Freiburger Behörden für diese Entschädigung zuständig sind, und in den
-Fällen, in denen das kantonale Recht vorschreibt, dass eine bestimmte
-Funktion mit der Eigenschaft als Mitglied der genannten Organe verbunden
-ist.
+Freiburger Behörden für diese Entschädigung zuständig sind, und in den Fällen, in denen das kantonale Recht vorschreibt, dass eine bestimmte Funktion
+mit der Eigenschaft als Mitglied der genannten Organe verbunden ist.
 8.5
 
 Anpassung der Entschädigungen
 
 Art. 132
 1
-Die Beträge der in den Artikeln 48, 51, 57, 58 und 136–138 dieses Reglements vorgesehenen Entschädigungen werden alle zwei Jahre an den
-Landesindex der Konsumentenpreise angepasst, sofern dieser um mindestens 10 % gestiegen ist. Es kann jedoch nach Konsultation des Personals im
-Sinne von Artikel 123 StPG entschieden werden, dass der Teuerungsausgleich unter Berücksichtigung der Wirtschaftslage und der Finanzlage des
-Kantons nur teilweise gewährt wird.
+Die Beträge der in den Artikeln 48, 51, 57, 58 und 136–138 dieses Reglements vorgesehenen Entschädigungen werden alle zwei Jahre an den Landesindex der Konsumentenpreise angepasst, sofern dieser um mindestens 10 %
+gestiegen ist. Es kann jedoch nach Konsultation des Personals im Sinne von
+Artikel 123 StPG entschieden werden, dass der Teuerungsausgleich unter Berücksichtigung der Wirtschaftslage und der Finanzlage des Kantons nur teilweise gewährt wird.
 2
 Die in den Artikeln 118 und 129 vorgesehenen Beträge werden seit dem
 1. Januar 2000 alle drei Jahre angepasst, und zwar auf der Grundlage von
-Marktstudien in den betroffenen Bereichen und nach Konsultation des Personals im Sinne von Artikel 123 StPG. Die Beträge nach den Artikeln 129a
-und 129b werden nach denselben Modalitäten ab dem 1. Januar 2007 alle
-drei Jahre angepasst.
-3
+Marktstudien in den betroffenen Bereichen und nach Konsultation des Personals im Sinne von Artikel 123 StPG. Die Beträge nach den Artikeln 129a und
+129b werden nach denselben Modalitäten ab dem 1. Januar 2007 alle drei
+Jahre angepasst.
+
+49
+
+122.70.11
+
+Staatspersonal – R
+
 Der Betrag der Kilometerentschädigung (Art. 126) bezieht sich auf die
 durchschnittlichen Kosten für die Benützung eines Personenwagens mit einem Hubraum von 1600cm³ am 1. Januar 2000. Er wird regelmässig der
 Kostenentwicklung angepasst.
+3
+
 8.6
 
 Dienstwohnung
 
 Art. 133
 1
-Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu benützende Dienstwohnung wird vom Hochbauamt aufgrund der Marktpreise
-und mit Rücksicht auf allfällige dienstliche Vor- und Nachteile festgesetzt.
+Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu benützende Dienstwohnung wird vom Hochbauamt aufgrund der Marktpreise und
+mit Rücksicht auf allfällige dienstliche Vor- und Nachteile festgesetzt.
 2
 Er wird alle zwei Jahre der Marktpreisentwicklung angepasst.
-50
-
-122.70.11
-
-Staatspersonal – R
-
-8.7
-
-Leistung bei Todesfall durch Berufsunfall oder Berufskrankheit
-
+8.7 Leistung bei Todesfall durch Berufsunfall oder Berufskrankheit
 Art. 134
 1
-Der Staat übernimmt die Beerdigungskosten der Mitarbeiterin oder des
-Mitarbeiters, die oder der Opfer eines Berufsunfalls oder einer Berufskrankheit geworden ist.
-9
-
-Besondere Bestimmungen für gewisse Personalkategorien
-
+Der Staat übernimmt die Beerdigungskosten der Mitarbeiterin oder des Mitarbeiters, die oder der Opfer eines Berufsunfalls oder einer Berufskrankheit
+geworden ist.
+9 Besondere Bestimmungen für gewisse Personalkategorien
 Art. 135 Geltungsbereich
 1
 Dieser Abschnitt betrifft nur diejenigen Personalkategorien, für die keine
@@ -2322,9 +2265,16 @@ Art. 136 Fachleute für Justizvollzug in den Gefängnissen
 Die Fachleute für Justizvollzug, die am 1. Januar 1992 im Dienste des
 Zentralgefängnisses standen, erhalten eine monatliche Dienstentschädigung
 nach Anhang 3 dieses Reglements. Die punktuellen Entschädigungen nach
-Artikel 48 für den im Rahmen der ordentlichen Arbeitszeit geleisteten
-Nachtdienst, Dienst an Sonntagen oder dienstfreien Tagen werden den Fachleuten für Justizvollzug nur in dem Betrag ausgerichtet, der die monatliche
+Artikel 48 für den im Rahmen der ordentlichen Arbeitszeit geleisteten Nachtdienst, Dienst an Sonntagen oder dienstfreien Tagen werden den Fachleuten
+für Justizvollzug nur in dem Betrag ausgerichtet, der die monatliche
 Pauschalentschädigung übersteigt.
+
+50
+
+122.70.11
+
+Staatspersonal – R
+
 Art. 137
 
 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher
@@ -2339,8 +2289,32 @@ Reglements.
 Art. 138 Pflegepersonal und medizinisch-technisches Personal
 1
 Die Direktion oder Anstalt kann einer ihr angegliederten Personalkategorie
-den Pikettdienst mit Urlaub statt mit der in Artikel 57 vorgesehenen Ent schädigung vergüten, wobei fünf Stunden Pikettdienst einer Stunde Urlaub
-entsprechen.
+den Pikettdienst mit Urlaub statt mit der in Artikel 57 vorgesehenen Entschädigung vergüten, wobei fünf Stunden Pikettdienst einer Stunde Urlaub entsprechen.
+Art. 139 Landwirtschaftliches Personal
+1
+Die Direktion oder Anstalt kann die Arbeitsdauer einer ihr angegliederten
+Personalkategorie bis zur Arbeitsdauer festlegen, die im Normalarbeitsvertrag des Kantons Freiburg für die Landwirtschaft vorgesehen ist.
+Art. 140
+
+Strassenwärterinnen und Strassenwärter sowie Arbeiterinnen und
+Arbeiter für den Strassenunterhalt – Arbeitszeit und Überstunden
+1
+Die Arbeitszeit, die Sonderdienste sowie die Entschädigungen für Strassenwärterinnen und Strassenwärter sowie Arbeiterinnen und Arbeiter sind in den
+Dienstreglementen für das Unterhaltspersonal der National- und Kantonsstrassen geregelt.
+2
+Die Strassenwärterinnen und Strassenwärter sowie die Arbeiterinnen und
+Arbeiter können verpflichtet werden, bis zu 50 Überstunden pro Monat, jedoch nicht mehr als 220 Überstunden pro Jahr zu leisten.
+3
+Bei ausserordentlichen Verhältnissen (Winterdienst, Felsstürze, Erdrutsche
+usw.) können die Mitarbeiterinnen und Mitarbeiter verpflichtet werden, ausnahmsweise über die in Absatz 2 festgelegten Höchstgrenzen hinaus Überstunden zu leisten.
+4
+Überstunden, die unter den in Absatz 3 vorgesehenen ausserordentlichen
+Umständen geleistet werden, sind mit eineinhalb Stunden Urlaub pro Stunde
+Arbeit auszugleichen.
+5
+Die in Absatz 3 genannten Überstunden, die nicht ausgeglichen werden
+konnten, werden zum Stundenansatz des um 50 % erhöhten Monatsgehalts
+entschädigt.
 
 51
 
@@ -2348,32 +2322,6 @@ entsprechen.
 
 Staatspersonal – R
 
-Art. 139 Landwirtschaftliches Personal
-1
-Die Direktion oder Anstalt kann die Arbeitsdauer einer ihr angegliederten
-Personalkategorie bis zur Arbeitsdauer festlegen, die im Normalarbeitsvertrag des Kantons Freiburg für die Landwirtschaft vorgesehen ist.
-Art. 140
-
-Strassenwärterinnen und Strassenwärter sowie Arbeiterinnen
-und Arbeiter für den Strassenunterhalt – Arbeitszeit und Überstunden
-1
-Die Arbeitszeit, die Sonderdienste sowie die Entschädigungen für
-Strassenwärterinnen und Strassenwärter sowie Arbeiterinnen und Arbeiter
-sind in den Dienstreglementen für das Unterhaltspersonal der National- und
-Kantonsstrassen geregelt.
-2
-Die Strassenwärterinnen und Strassenwärter sowie die Arbeiterinnen und
-Arbeiter können verpflichtet werden, bis zu 50 Überstunden pro Monat, jedoch nicht mehr als 220 Überstunden pro Jahr zu leisten.
-3
-Bei ausserordentlichen Verhältnissen (Winterdienst, Felsstürze, Erdrutsche
-usw.) können die Mitarbeiterinnen und Mitarbeiter verpflichtet werden, ausnahmsweise über die in Absatz 2 festgelegten Höchstgrenzen hinaus Über stunden zu leisten.
-4
-Überstunden, die unter den in Absatz 3 vorgesehenen ausserordentlichen
-Umständen geleistet werden, sind mit eineinhalb Stunden Urlaub pro Stunde Arbeit auszugleichen.
-5
-Die in Absatz 3 genannten Überstunden, die nicht ausgeglichen werden
-konnten, werden zum Stundenansatz des um 50 % erhöhten Monatsgehalts
-entschädigt.
 Art. 141
 9a
 
@@ -2383,17 +2331,9 @@ Rechtsmittel
 
 Art. 141a
 1
-Die Schlichtungskommission für die Gleichstellung der Geschlechter im
-Erwerbsleben kann ersucht werden, zu einer Beschwerde gegen einen erstinstanzlichen Entscheid Stellung zu nehmen, der ein öffentlich-rechtliches
+Die Schlichtungskommission für die Gleichstellung der Geschlechter im Erwerbsleben kann ersucht werden, zu einer Beschwerde gegen einen erstinstanzlichen Entscheid Stellung zu nehmen, der ein öffentlich-rechtliches
 Arbeitsverhältnis betrifft und eine von der beschwerdeführenden Partei geltend gemachte Diskriminierung im Sinne des Bundesgesetzes vom 24. März
 1995 über die Gleichstellung von Frau und Mann enthält.
-
-52
-
-122.70.11
-
-Staatspersonal – R
-
 10
 10.1
 
@@ -2405,57 +2345,55 @@ Art. 142
 Nach dem Gesetz vom 22. Mai 1975 über das Dienstverhältnis
 des Staatspersonals (altes StPG) ernanntes Personal
 1
-Die Mitarbeiterinnen und Mitarbeiter, die vor dem 1. Januar 2003 zu Beamtinnen und Beamten ernannt wurden, sind ab diesem Datum offiziell als
-Mitarbeiterinnen und Mitarbeiter des öffentlichen Dienstes anerkannt.
+Die Mitarbeiterinnen und Mitarbeiter, die vor dem 1. Januar 2003 zu Beamtinnen und Beamten ernannt wurden, sind ab diesem Datum offiziell als Mitarbeiterinnen und Mitarbeiter des öffentlichen Dienstes anerkannt.
 2
 Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
-Dienstverhältnisses vor Inkrafttreten des neuen StPG gemäss den Artikeln
-8g Abs. 2, 26, 55, 56, 58b oder 58d altes StPG; in diesem Fall richtet sich
-das Verfahren auch nach Inkrafttreten des neuen StPG nach den Vorschriften
-des alten StPG.
+Dienstverhältnisses vor Inkrafttreten des neuen StPG gemäss den Artikeln 8g
+Abs. 2, 26, 55, 56, 58b oder 58d altes StPG; in diesem Fall richtet sich das
+Verfahren auch nach Inkrafttreten des neuen StPG nach den Vorschriften des
+alten StPG.
 3
-Wer im Sinne der Artikel 8f Abs. 4 oder 57 Abs. 2 altes StPG verwarnt
-worden ist, wird nicht offiziell als Mitarbeiterin oder Mitarbeiter des öffent lichen Dienstes anerkannt. In diesem Fall wird die Anerkennung frühestens
-nach Ablauf der mit der Verwarnung gesetzten Frist gewährt. Zeigt sich zu
-diesem Zeitpunkt nach einer Personalbeurteilung, dass die festgestellten
-Mängel weiter bestehen, so wird das Dienstverhältnis unter Einhaltung einer
-Kündigungsfrist von drei Monaten aufgelöst.
-Art. 143
+Wer im Sinne der Artikel 8f Abs. 4 oder 57 Abs. 2 altes StPG verwarnt worden ist, wird nicht offiziell als Mitarbeiterin oder Mitarbeiter des öffentlichen
+Dienstes anerkannt. In diesem Fall wird die Anerkennung frühestens nach
+Ablauf der mit der Verwarnung gesetzten Frist gewährt. Zeigt sich zu diesem
+Zeitpunkt nach einer Personalbeurteilung, dass die festgestellten Mängel weiter bestehen, so wird das Dienstverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten aufgelöst.
 
-Nach dem alten StPG öffentlich-rechtlich angestelltes Personal
-– Seit einem Jahr und länger im Staatsdienst
-1
-Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im Staatsdienst tätig sind, werden auf den 1. Januar 2003 offiziell als Mitarbeiterinnen und Mitarbeiter des öffentlichen Dienstes anerkannt, sofern sie zuvor
-einer Personalbeurteilung unterzogen worden sind, die ergeben hat, dass sie
-den Anforderungen der Stelle entsprechen.
-2
-Ist das Ergebnis der Beurteilung ungenügend, so wird die offizielle Anerkennung auf einen von der Anstellungsbehörde festgesetzten Zeitpunkt verschoben, mit vorheriger Neubeurteilung. In diesem Zeitraum kann das
-Dienstverhältnis von jeder Partei mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats gekündigt werden.
-3
-Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
-Dienstverhältnisses gemäss Artikel 60 altes StPG vor dem Inkrafttreten des
-neuen StPG; in diesem Fall richtet sich das Verfahren auch nach Inkrafttreten des neuen StPG nach den Vorschriften des alten StPG.
-
-53
+52
 
 122.70.11
 
 Staatspersonal – R
 
+Art. 143
+
+Nach dem alten StPG öffentlich-rechtlich angestelltes Personal –
+Seit einem Jahr und länger im Staatsdienst
+1
+Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im Staatsdienst tätig sind, werden auf den 1. Januar 2003 offiziell als Mitarbeiterinnen
+und Mitarbeiter des öffentlichen Dienstes anerkannt, sofern sie zuvor einer
+Personalbeurteilung unterzogen worden sind, die ergeben hat, dass sie den
+Anforderungen der Stelle entsprechen.
+2
+Ist das Ergebnis der Beurteilung ungenügend, so wird die offizielle Anerkennung auf einen von der Anstellungsbehörde festgesetzten Zeitpunkt verschoben, mit vorheriger Neubeurteilung. In diesem Zeitraum kann das
+Dienstverhältnis von jeder Partei mit einer Kündigungsfrist von drei Monaten
+auf das Ende eines Monats gekündigt werden.
+3
+Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
+Dienstverhältnisses gemäss Artikel 60 altes StPG vor dem Inkrafttreten des
+neuen StPG; in diesem Fall richtet sich das Verfahren auch nach Inkrafttreten
+des neuen StPG nach den Vorschriften des alten StPG.
 Art. 144
 
-Nach dem alten StPG öffentlich-rechtlich angestelltes Personal
-– Seit weniger als einem Jahr im Staatsdienst
+Nach dem alten StPG öffentlich-rechtlich angestelltes Personal –
+Seit weniger als einem Jahr im Staatsdienst
 1
 Die Mitarbeiterinnen und Mitarbeiter, die seit weniger als einem Jahr im
 Staatsdienst tätig sind, befinden sich ab dem 1. Januar 2003 in der Probezeit
 im Sinne von Artikel 31 neues StPG.
 2
-Befindet sich die Mitarbeiterin oder der Mitarbeiter am 31. Dezember
-2002 in der Probezeit, so gilt ab dem 1. Januar 2003 eine Kündigungsfrist
-von einem Monat. Befindet sie oder er sich am 31. Dezember 2002 nicht
-mehr in der Probezeit nach altem StPG, so gilt ab dem 1. Januar 2003 eine
-Kündigungsfrist von drei Monaten.
+Befindet sich die Mitarbeiterin oder der Mitarbeiter am 31. Dezember 2002
+in der Probezeit, so gilt ab dem 1. Januar 2003 eine Kündigungsfrist von einem Monat. Befindet sie oder er sich am 31. Dezember 2002 nicht mehr in
+der Probezeit nach altem StPG, so gilt ab dem 1. Januar 2003 eine Kündigungsfrist von drei Monaten.
 3
 Nach Ablauf eines Dienstjahres seit Eintritt in den Staatsdienst, frühestens
 jedoch am 1. Juli 2003, wird die Mitarbeiterin oder der Mitarbeiter nach den
@@ -2463,48 +2401,50 @@ Voraussetzungen von Artikel 32 neues StPG offiziell als Mitarbeiterin oder
 Mitarbeiter des öffentlichen Dienstes anerkannt.
 Art. 145
 
-Dem Reglement über das Dienstverhältnis des Hilfspersonal
-und des vorübergehend angestellten Personals (HPR) unterstelltes Personal – Seit einem Jahr und länger im Staatsdienst
+Dem Reglement über das Dienstverhältnis des Hilfspersonal und
+des vorübergehend angestellten Personals (HPR) unterstelltes
+Personal – Seit einem Jahr und länger im Staatsdienst
 1
-Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im Staatsdienst tätig sind, werden auf den 1. Januar 2003 offiziell als Mitarbeiterinnen und Mitarbeiter des öffentlichen Dienstes anerkannt, sofern sie zuvor
-einer Personalbeurteilung unterzogen worden sind, die ergeben hat, dass sie
-den Anforderungen der Stelle entsprechen.
-2
+Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im Staatsdienst tätig sind, werden auf den 1. Januar 2003 offiziell als Mitarbeiterinnen
+und Mitarbeiter des öffentlichen Dienstes anerkannt, sofern sie zuvor einer
+Personalbeurteilung unterzogen worden sind, die ergeben hat, dass sie den
+Anforderungen der Stelle entsprechen.
+
+53
+
+122.70.11
+
+Staatspersonal – R
+
 Ist das Ergebnis der Beurteilung ungenügend, so wird die offizielle Anerkennung auf einen von der Anstellungsbehörde festgesetzten Zeitpunkt verschoben, mit vorheriger Neubeurteilung. In diesem Zeitraum kann das
-Dienstverhältnis von jeder Partei mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats gekündigt werden.
+Dienstverhältnis von jeder Partei mit einer Kündigungsfrist von drei Monaten
+auf das Ende eines Monats gekündigt werden.
 3
 Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
 Dienstverhältnisses gemäss Artikel 49 ff. HPR vor Inkrafttreten des neuen
 StPG; in diesem Fall richtet sich das Verfahren nach den Vorschriften des
 HPR, auch nach Inkrafttreten des neuen StPG.
-Art. 146
-
-Dem Reglement über das Dienstverhältnis des Hilfspersonal
-und des vorübergehend angestellten Personals (HPR) unterstelltes Personal – Seit weniger als einem Jahr im Staatsdienst
-1
-Mitarbeiterinnen und Mitarbeiter, die seit weniger als einem Jahr im
-Staatsdienst tätig sind, befinden sich ab dem 1. Januar 2003 in der Probezeit
-im Sinne von Artikel 31 neues StPG. Ab dem 1. Januar 2003 gilt jedoch in
-jedem Fall eine Kündigungsfrist von einem Monat.
-
-54
-
-122.70.11
-
-Staatspersonal – R
 2
 
+Art. 146
+
+Dem Reglement über das Dienstverhältnis des Hilfspersonal und
+des vorübergehend angestellten Personals (HPR) unterstelltes
+Personal – Seit weniger als einem Jahr im Staatsdienst
+1
+Mitarbeiterinnen und Mitarbeiter, die seit weniger als einem Jahr im Staatsdienst tätig sind, befinden sich ab dem 1. Januar 2003 in der Probezeit im
+Sinne von Artikel 31 neues StPG. Ab dem 1. Januar 2003 gilt jedoch in jedem Fall eine Kündigungsfrist von einem Monat.
+2
 Nach Ablauf eines Dienstjahres seit Eintritt in den Staatsdienst, frühestens
 jedoch am 1. Juli 2003, wird die Mitarbeiterin oder der Mitarbeiter nach den
 Voraussetzungen von Artikel 32 neues StPG offiziell als Mitarbeiterin oder
 Mitarbeiter des öffentlichen Dienstes anerkannt.
-Art. 147
-
-Personal mit befristeter Anstellung und Personal im Stundenlohn
+Art. 147 Personal mit befristeter Anstellung und Personal im Stundenlohn
 1
-Mitarbeiterinnen und Mitarbeiter, die dem alten StPG oder dem HPR unterstellt und mit befristetem Vertrag für weniger als zwei Jahre seit dem Inkrafttreten des neuen StPG angestellt sind, sowie die im Stundenlohn angestellten Mitarbeiterinnen und Mitarbeiter werden nicht auf den 1. Januar
-2003 offiziell als Mitarbeiterinnen oder Mitarbeiter des öffentlichen Dienstes anerkannt. Die in der vor Inkrafttreten des neuen StPG gültigen Anstellungsverfügung oder im Vertrag vorgesehenen Kündigungsfristen und das
-Ende des Dienstverhältnisses bleiben in Kraft.
+Mitarbeiterinnen und Mitarbeiter, die dem alten StPG oder dem HPR unterstellt und mit befristetem Vertrag für weniger als zwei Jahre seit dem Inkrafttreten des neuen StPG angestellt sind, sowie die im Stundenlohn angestellten
+Mitarbeiterinnen und Mitarbeiter werden nicht auf den 1. Januar 2003 offiziell als Mitarbeiterinnen oder Mitarbeiter des öffentlichen Dienstes anerkannt.
+Die in der vor Inkrafttreten des neuen StPG gültigen Anstellungsverfügung
+oder im Vertrag vorgesehenen Kündigungsfristen und das Ende des Dienstverhältnisses bleiben in Kraft.
 2
 Die Vertragsverlängerung richtet sich nach den Bestimmungen des neuen
 StPG, insbesondere nach den Artikeln 30 und 36.
@@ -2513,68 +2453,66 @@ Art. 148 Personal in einem besonderen Dienstverhältnis
 Die Artikel 143 und 144 beziehungsweise 145, 146 und 147 für das zu weniger als 50 % oder mit befristetem Vertrag angestellte Personal gelten auch
 für das in einem besonderen Dienstverhältnis stehende Personal, wie
 Assistentinnen und Assistenten an der Universität oder Assistenzärztinnen
-und Assistenzärzte. Im Übrigen bleiben die Spezialbestimmungen vorbehal ten.
-10.2
+und Assistenzärzte. Im Übrigen bleiben die Spezialbestimmungen vorbehalten.
+54
 
-Berechnung der Dienstjahre für den Zeitraum vor dem 1. Januar
+122.70.11
+
+Staatspersonal – R
+
+10.2 Berechnung der Dienstjahre für den Zeitraum vor dem 1. Januar
 2003
-
 Art. 149
 1
 Die Dienstjahre, die das nach dem alten StPG angestellte Personal vor dem
 1. Januar 2003 geleistet hat, werden gemäss altem StPG berechnet. Der Absatz 3 bleibt vorbehalten.
 2
-Für die Berechnung der Dienstjahre des Personals, das nicht nach dem alten StPG angestellt wurde, werden alle Dienstjahre berücksichtigt, die seit
-dem 1. Januar 1994 ohne Unterbrechung von mehr als zwei Monaten geleistet wurden.
+Für die Berechnung der Dienstjahre des Personals, das nicht nach dem alten
+StPG angestellt wurde, werden alle Dienstjahre berücksichtigt, die seit dem
+1. Januar 1994 ohne Unterbrechung von mehr als zwei Monaten geleistet
+wurden.
+3
+Hat die Mitarbeiterin oder der Mitarbeiter, die oder der dem alten StPG unterstellt ist, per 31. Dezember 2002 weniger als neun anerkannte Dienstjahre
+geleistet, so werden die seit dem 1. Januar 1994 ohne Unterbrechung von
+mehr als zwei Monaten in einem anderen Dienstverhältnis geleisteten Dienstjahre den bereits anerkannten Dienstjahren hinzugerechnet. Sie begründen jedoch keinen Anspruch auf die Treueprämie.
+10.3 Stellengarantie
+Art. 150
+1
+Die Stellengarantie im Sinne von Artikel 33 entspricht dem in der Ernennungsurkunde aufgeführten Beschäftigungsgrad.
+2
+Dem nicht ernannten oder nicht dem alten StPG unterstellten Personal wird
+keine Stellengarantie gewährt. Bei künftiger Abschaffung einer Stelle wird
+die Anstellungsbehörde jedoch abklären, ob die Mitarbeiterin oder der Mitarbeiter in den Genuss der Stellengarantie hätte kommen können, wenn sie oder
+er nach dem 1. Januar 2003 angestellt worden wäre. Gegebenenfalls kommen
+die Artikel 33 und 34 zur Anwendung.
+3
+Das teilzeitbeschäftigte Lehrpersonal hat in keinem Fall Anspruch auf eine
+Beibehaltung der Unterrichtszeit über das laufende Schuljahr hinaus. Artikel
+33 Abs. 1 Bst. d und e ist anwendbar.
 
 55
 
 122.70.11
 
 Staatspersonal – R
-3
 
-Hat die Mitarbeiterin oder der Mitarbeiter, die oder der dem alten StPG
-unterstellt ist, per 31. Dezember 2002 weniger als neun anerkannte Dienstjahre geleistet, so werden die seit dem 1. Januar 1994 ohne Unterbrechung
-von mehr als zwei Monaten in einem anderen Dienstverhältnis geleisteten
-Dienstjahre den bereits anerkannten Dienstjahren hinzugerechnet. Sie begründen jedoch keinen Anspruch auf die Treueprämie.
-10.3
-
-Stellengarantie
-
-Art. 150
-1
-Die Stellengarantie im Sinne von Artikel 33 entspricht dem in der Ernennungsurkunde aufgeführten Beschäftigungsgrad.
-2
-Dem nicht ernannten oder nicht dem alten StPG unterstellten Personal
-wird keine Stellengarantie gewährt. Bei künftiger Abschaffung einer Stelle
-wird die Anstellungsbehörde jedoch abklären, ob die Mitarbeiterin oder der
-Mitarbeiter in den Genuss der Stellengarantie hätte kommen können, wenn
-sie oder er nach dem 1. Januar 2003 angestellt worden wäre. Gegebenenfalls kommen die Artikel 33 und 34 zur Anwendung.
-3
-Das teilzeitbeschäftigte Lehrpersonal hat in keinem Fall Anspruch auf eine
-Beibehaltung der Unterrichtszeit über das laufende Schuljahr hinaus. Artikel
-33 Abs. 1 Bst. d und e ist anwendbar.
 10.4
 
 Wechsel von der BVG-Vorsorgeregelung zur PensionsVorsorgeregelung
 
 Art. 151
 1
-Die in der BVG-Vorsorgeregelung versicherten Mitarbeiterinnen und Mitarbeiter, deren Anstellung nicht auf ein Datum vor dem 1. Januar 2004 befristet ist und die nicht vor dem 1. Januar 2003 gekündigt haben, werden auf
-den 1. Januar 2003 in die Pensions-Vorsorgeregelung überführt.
+Die in der BVG-Vorsorgeregelung versicherten Mitarbeiterinnen und Mitarbeiter, deren Anstellung nicht auf ein Datum vor dem 1. Januar 2004 befristet
+ist und die nicht vor dem 1. Januar 2003 gekündigt haben, werden auf den
+1. Januar 2003 in die Pensions-Vorsorgeregelung überführt.
 2
 Die Mitarbeiterinnen und Mitarbeiter müssen sich nach den Artikeln 25ff.
 ärztlich untersuchen lassen.
 3
-Die Mitarbeiterinnen und Mitarbeiter, die sich nach Artikel 42 des Geset zes über die Pensionskasse des Staatspersonals in die Pensionskasse einkaufen müssen, können in der BVG-Vorsorgeregelung bleiben. Die Pensionskasse teilt der Mitarbeiterin oder dem Mitarbeiter die Höhe der obligatori schen Einkaufssumme mit und setzt ihr oder ihm eine Bedenkfrist.
-
-56
-
-122.70.11
-
-Staatspersonal – R
-
+Die Mitarbeiterinnen und Mitarbeiter, die sich nach Artikel 42 des Gesetzes
+über die Pensionskasse des Staatspersonals in die Pensionskasse einkaufen
+müssen, können in der BVG-Vorsorgeregelung bleiben. Die Pensionskasse
+teilt der Mitarbeiterin oder dem Mitarbeiter die Höhe der obligatorischen Einkaufssumme mit und setzt ihr oder ihm eine Bedenkfrist.
 10.5
 
 Wechsel zum neuen Gehaltssystem
@@ -2582,45 +2520,46 @@ Wechsel zum neuen Gehaltssystem
 Art. 152 Festsetzung des Gehalts in der neuen allgemeinen Gehaltsskala
 1
 Am 1. Januar 2004 erfolgt der Wechsel von der alten Gehaltsskala zur neuen allgemeinen Gehaltsskala nach den folgenden Grundsätzen:
-a) War das bisherige Gehalt in der Funktionsklasse festgesetzt, so wird
-das neue Gehalt in der neuen allgemeinen Gehaltsskala in der entsprechenden Klasse (identische Klassenzahl) festgesetzt, und zwar auf der
-dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
+a) War das bisherige Gehalt in der Funktionsklasse festgesetzt, so wird das
+neue Gehalt in der neuen allgemeinen Gehaltsskala in der entsprechenden Klasse (identische Klassenzahl) festgesetzt, und zwar auf der dem
+bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
 b) War das bisherige Gehalt in der Anfangsklasse oder in der Selektionsklasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen
 Gehaltsskala in der Klasse festgesetzt, die der bisherigen Funktionsklasse entspricht, und zwar auf der dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
 c) War das bisherige Gehalt unterhalb der der Funktion zugeordneten
 Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen
-Gehaltsskala in der entsprechenden Klasse festgesetzt, und zwar auf
-der dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
+Gehaltsskala in der entsprechenden Klasse festgesetzt, und zwar auf der
+dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
 2
 Die Gewährung der jährlichen Gehaltserhöhung gemäss den Artikeln 103–
 106 StPR erfolgt nach dem Wechsel gemäss Absatz 1.
-Art. 153 Festsetzung des Gehalts in der neuen Sondergehaltsskala
-1
-Am 1. Januar 2004 erfolgt der Wechsel von der bisherigen Besoldung ausser Klasse zur neuen Sondergehaltsskala nach den folgenden Grundsätzen:
-a) War das bisherige Gehalt in der ordentlichen für die Funktion vorgese henen Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen Gehaltsskala in der entsprechenden Klasse festgesetzt, und
-zwar auf der dem bisherigen Gehalt am nächsten liegenden höheren
-Gehaltsstufe.
-b) War das bisherige Gehalt in der für das Anfangsgehalt vorgesehenen
-Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen
-Gehaltsskala in der ordentlichen für die Funktion vorgesehenen Klasse
-festgesetzt, und zwar auf der dem bisherigen Gehalt am nächsten lie genden höheren Gehaltsstufe.
-2
-Sieht der Anstellungsvertrag einen Anspruch auf jährliche Gehaltserhöhung vor, so wird diese nach dem Wechsel gemäss Absatz 1 nach den Artikeln 103–106 dieses Reglements gewährt.
 
-57
+56
 
 122.70.11
 
 Staatspersonal – R
 
+Art. 153 Festsetzung des Gehalts in der neuen Sondergehaltsskala
+1
+Am 1. Januar 2004 erfolgt der Wechsel von der bisherigen Besoldung ausser Klasse zur neuen Sondergehaltsskala nach den folgenden Grundsätzen:
+a) War das bisherige Gehalt in der ordentlichen für die Funktion vorgesehenen Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen Gehaltsskala in der entsprechenden Klasse festgesetzt, und zwar
+auf der dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
+b) War das bisherige Gehalt in der für das Anfangsgehalt vorgesehenen
+Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen
+Gehaltsskala in der ordentlichen für die Funktion vorgesehenen Klasse
+festgesetzt, und zwar auf der dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
+2
+Sieht der Anstellungsvertrag einen Anspruch auf jährliche Gehaltserhöhung
+vor, so wird diese nach dem Wechsel gemäss Absatz 1 nach den Artikeln
+103–106 dieses Reglements gewährt.
 Art. 154
 
 Personen mit Anspruch auf die Funktionsklasse oder Selektionsklasse im Jahr 2004
 1
 Für Mitarbeiterinnen und Mitarbeiter, die gemäss Gesetz vom 26. Februar
-1987 über die Besoldungen des Staatspersonals Anspruch auf den Übertritt
-in die Funktionsklasse oder die Selektionsklasse per 1. Januar 2004 gehabt
-hätten, erfolgt der Übertritt auf den 31. Dezember 2003 gemäss den zu diesem Zeitpunkt geltenden Regeln.
+1987 über die Besoldungen des Staatspersonals Anspruch auf den Übertritt in
+die Funktionsklasse oder die Selektionsklasse per 1. Januar 2004 gehabt hätten, erfolgt der Übertritt auf den 31. Dezember 2003 gemäss den zu diesem
+Zeitpunkt geltenden Regeln.
 2
 Personen, die gemäss Gesetz vom 26. Februar 1987 über die Besoldungen
 des Staatspersonals Anspruch auf den Übertritt in die Funktionsklasse per
@@ -2631,48 +2570,34 @@ Der Wechsel in die neuen Gehaltsklassen erfolgt gemäss den Artikeln 152
 und 153.
 Art. 155 Treueprämie (Art. 137 StPG)
 1
-Der Betrag der am 31. Dezember 2003 einer Mitarbeiterin oder einem
-Mitarbeiter geschuldeten Treueprämie wird auf diesem Stand eingefroren.
+Der Betrag der am 31. Dezember 2003 einer Mitarbeiterin oder einem Mitarbeiter geschuldeten Treueprämie wird auf diesem Stand eingefroren.
 2
 Dieser Betrag wird jedes Jahr im Dezember ausbezahlt, und zwar in Abhängigkeit vom durchschnittlichen jährlichen Beschäftigungsgrad.
 3
 Solange das Gehalt jedes Jahr nach Artikel 93 dieses Reglements erhöht
 wird, wird der Betrag der Treueprämie um die Hälfte des Betrags der Erhöhung gekürzt. Die Kürzung wird im Verhältnis zum Beschäftigungsgrad der
 Mitarbeiterin oder des Mitarbeiters berechnet.
-11
-
-Schlussbestimmungen
-
-Art. 156 Aufhebung bisherigen Rechts
-1
-Das Reglement vom 10. Juli 1985 für das Staatspersonal (altes StPR; SGF
-122.70.11) wird aufgehoben, unter Vorbehalt der folgenden Bestimmungen:
-die Artikel 135–145 gelten weiter bis zum Inkrafttreten der Verordnungen
-über die Weiterbildung und über die Einführung eines Systems zur Förde rung von Erfindungen und Vorschlägen des Personals. 1)
-2
-Aufgehoben werden auch:
-a) das Reglement vom 23. April 1991 über das Dienstverhältnis des
-Hilfspersonals und des vorübergehend angestellten Personals (SGF
-122.70.42);
-
-1)
-
-Siehe Art. 32 Abs. 2 der Verordnung vom 30.05.2012 über die Weiterbildung des Staatspersonals (SGF 122.70.13).
-
-58
+57
 
 122.70.11
 
 Staatspersonal – R
 
-b)
-
-c)
-
-der Beschluss vom 23. April 1991 über die Zuständigkeit für die Anstellung des Personals, das dem Gesetz über das Dienstverhältnis des
+11 Schlussbestimmungen
+Art. 156 Aufhebung bisherigen Rechts
+1
+Das Reglement vom 10. Juli 1985 für das Staatspersonal (altes StPR; SGF
+122.70.11) wird aufgehoben, unter Vorbehalt der folgenden Bestimmungen:
+die Artikel 135–145 gelten weiter bis zum Inkrafttreten der Verordnungen
+über die Weiterbildung und über die Einführung eines Systems zur Förderung
+von Erfindungen und Vorschlägen des Personals. 1)
+2
+Aufgehoben werden auch:
+a) das Reglement vom 23. April 1991 über das Dienstverhältnis des Hilfspersonals und des vorübergehend angestellten Personals (SGF
+122.70.42);
+b) der Beschluss vom 23. April 1991 über die Zuständigkeit für die Anstellung des Personals, das dem Gesetz über das Dienstverhältnis des
 Staatspersonals nicht unterstellt ist (SGF 122.70.41);
-der Beschluss vom 17. November 1981 über das privatrechtlich angestellte Reinigungspersonal (SGF 122.70.53).
-
+c) der Beschluss vom 17. November 1981 über das privatrechtlich angestellte Reinigungspersonal (SGF 122.70.53).
 Art. 157 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2003 in Kraft, mit Ausnahme der Artikel 36 und 76–157, die am 1. Januar 2004 in Kraft treten.
@@ -2683,14 +2608,17 @@ Anhang 2:
 Anhang 3:
 Anhang 4:
 
+1)
+
 Berechnungstabelle für die Feriendauer (Art. 61 Abs. 2)
-Berechnungstabelle für die Kilometerentschädigung (Art.
-126)
+Berechnungstabelle für die Kilometerentschädigung (Art. 126)
 Verschiedene Entschädigungen
 Bestimmungen des Reglements vom 10. Juli 1985 für das
 Staatspersonal über die Erfindungen und Verbesserungsvorschläge (Art. 156 Abs. 1)
 
-59
+Siehe Art. 32 Abs. 2 der Verordnung vom 30.05.2012 über die Weiterbildung des Staatspersonals (SGF 122.70.13).
+
+58
 
 122.70.11
 
@@ -2852,7 +2780,7 @@ geändert
 eingefügt
 geändert
 
-60
+59
 
 Inkrafttreten
 01.01.2003
@@ -3123,7 +3051,7 @@ eingefügt
 eingefügt
 eingefügt
 
-61
+60
 
 Inkrafttreten
 01.01.2004
@@ -3398,7 +3326,7 @@ geändert
 eingefügt
 eingefügt
 
-62
+61
 
 Inkrafttreten
 01.01.2004
@@ -3537,6 +3465,7 @@ Beschluss
 08.05.2018
 08.05.2018
 08.05.2018
+02.04.2019
 
 Berührtes Element
 Art. 38
@@ -3564,6 +3493,7 @@ Art. 67
 Art. 84
 Art. 93
 Art. 141
+Art. 3 Abs. 1, f)
 
 Änderungstyp
 geändert
@@ -3591,6 +3521,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2012
@@ -3618,6 +3549,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2019
 
 Quelle (ASF seit 2002)
 2011_065
@@ -3645,6 +3577,7 @@ Quelle (ASF seit 2002)
 2018_029
 2018_029
 2018_029
+2019_023
 
 Inkrafttreten
 01.01.2003
@@ -3655,6 +3588,7 @@ Inkrafttreten
 01.06.2005
 01.01.2008
 01.03.2016
+01.04.2019
 01.07.2012
 01.01.2014
 01.07.2016
@@ -3665,8 +3599,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2010
-01.01.2013
-01.01.2013
 
 Quelle (ASF seit 2002)
 2003_008
@@ -3677,6 +3609,7 @@ Quelle (ASF seit 2002)
 2005_049
 2007_107 + 2008_001
 2016_036
+2019_023
 2012_060
 2013_119
 2015_140
@@ -3687,8 +3620,6 @@ Quelle (ASF seit 2002)
 2011_065
 2011_065
 2009_148
-2012_126
-2012_126a
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3700,6 +3631,7 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3
+Art. 3 Abs. 1, f)
 Art. 5
 Art. 10
 Art. 13
@@ -3709,8 +3641,6 @@ Art. 37a
 Art. 37b
 Art. 38
 Art. 39
-Art. 47
-Art. 47
 Art. 47
 
 Änderungstyp
@@ -3727,10 +3657,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3744,6 +3673,7 @@ Beschluss
 18.05.2005
 14.11.2007
 14.03.2016
+02.04.2019
 07.07.2012
 03.12.2013
 14.12.2015
@@ -3754,15 +3684,15 @@ Beschluss
 28.06.2011
 28.06.2011
 22.12.2009
-11.12.2012
-15.01.2013
 
-63
+62
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Art. 47
+Art. 47
 Art. 47a
 Art. 47a
 Art. 47a
@@ -3813,10 +3743,10 @@ Art. 95
 Abschnitt 7.3
 Art. 96
 Abschnitt 7.4
-Art. 97
-Art. 98
 
 Änderungstyp
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3867,10 +3797,10 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
 
 Beschluss
+11.12.2012
+15.01.2013
 22.12.2009
 11.12.2012
 15.01.2013
@@ -3921,20 +3851,20 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-11.11.2003
 
-64
+63
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2010
 01.01.2013
 01.01.2013
 01.07.2012
 01.01.2003
 01.01.2010
-01.01.2011
 01.01.2009
+01.01.2011
 01.01.2009
 01.01.2009
 01.01.2007
@@ -3977,10 +3907,10 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
 
 Quelle (ASF seit 2002)
+2012_126
+2012_126a
 2009_148
 2012_126
 2012_126a
@@ -4031,13 +3961,13 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
-2003_162
-2003_162
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Art. 97
+Art. 98
 Art. 99
 Art. 100
 Art. 101
@@ -4088,25 +4018,17 @@ Art. 129b
 Abschnitt 8.4
 Art. 130
 Art. 131
-Abschnitt 8.4a
-Art. 131a
 
 Änderungstyp
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4114,6 +4036,14 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4142,10 +4072,10 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 Beschluss
+11.11.2003
+11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
@@ -4196,10 +4126,8 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
-07.03.2017
-07.03.2017
 
-65
+64
 
 Inkrafttreten
 01.01.2004
@@ -4246,16 +4174,18 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2004
+01.01.2004
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2004
 01.01.2004
 01.01.2004
-01.07.2017
-01.07.2017
 
 Quelle (ASF seit 2002)
+2003_162
+2003_162
 2003_162
 2003_162
 2003_162
@@ -4306,13 +4236,13 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
-2017_021
-2017_021
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Abschnitt 8.4a
+Art. 131a
 Abschnitt 8.5
 Art. 132
 Art. 132
@@ -4363,10 +4293,10 @@ Anhang 2
 Anhang 2
 Anhang 3
 Anhang 3
-Anhang 3
-Anhang 3
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4417,10 +4347,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
+07.03.2017
+07.03.2017
 11.11.2003
 11.11.2003
 12.12.2006
@@ -4471,12 +4401,12 @@ Beschluss
 14.12.2010
 16.12.2003
 07.11.2006
-12.12.2006
-12.12.2006
 
-66
+65
 
 Inkrafttreten
+01.07.2017
+01.07.2017
 01.01.2004
 01.01.2004
 01.01.2007
@@ -4527,10 +4457,10 @@ Inkrafttreten
 01.01.2011
 01.01.2004
 01.01.2007
-01.01.2007
-01.01.2017
 
 Quelle (ASF seit 2002)
+2017_021
+2017_021
 2003_162
 2003_162
 2006_166
@@ -4581,13 +4511,13 @@ Quelle (ASF seit 2002)
 2010_142
 2003_188
 2006_140
-2007_022
-2006_166
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
@@ -4596,20 +4526,28 @@ Anhang 4
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+12.12.2006
+12.12.2006
 18.12.2007
 14.12.2015
 30.05.2012
 
-67
+66
 
 Inkrafttreten
+01.01.2007
+01.01.2017
 01.01.2008
 01.01.2016
 01.01.2013
 
 Quelle (ASF seit 2002)
+2007_022
+2006_166
 2007_145
 2015_139
 2012_047
