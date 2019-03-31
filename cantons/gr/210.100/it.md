@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49396/it"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/185595/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
 
 210.100
 
-Legge d'introduzione al Codice civile svizzero 1) * (LICC)
-del 12 giugno 1994 (stato 1 gennaio 2018)
+Legge d'introduzione al Codice civile svizzero1) * (LICC)
+del 12 giugno 1994 (stato 1 aprile 2019)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -114,8 +114,7 @@ per:
 2. * Art. 9 cpv. 2 LUD, azione di nullità dell'unione domestica registrata;
 3.
 Art. 259 cpv. 2 cifra 3, 260a cpv. 1, impugnazione di un riconoscimento;
-4. * Art. 550, istanza ufficiale per la dichiarazione di scomparsa giusta l'artico lo 6 capoverso 3 della presente legge.
-
+4. * Art. 550, istanza ufficiale per la dichiarazione di scomparsa giusta l'articolo 6 capoverso 3 della presente legge.
 1)
 
 2
@@ -128,7 +127,7 @@ RS 211.112.2
 La sovrastanza dell'ultimo comune di domicilio del convenuto è autorità competente per le azioni di paternità ai sensi dell'articolo 261 capoverso 2.
 4
 La sovrastanza comunale o il servizio da questa designato nel luogo di domicilio
-della persona avente diritto è competente per l'aiuto all'incasso giusta l'artico lo 131 capoverso 1 e l'articolo 290. *
+della persona avente diritto è competente per l'aiuto all'incasso giusta l'articolo 131 capoverso 1 e l'articolo 290. *
 5
 La sovrastanza comunale o l'ufficio da essa designato è competente per la conservazione di testamenti e contratti successori (art. 504, 505). *
 6
@@ -183,7 +182,7 @@ CSC 613.000
 Art. 16
 II. Procedura
 1
-La procedura si conforma alle disposizioni della legge sulla giustizia amministrati va. *
+La procedura si conforma alle disposizioni della legge sulla giustizia amministrativa. *
 2
 …*
 3
@@ -202,12 +201,14 @@ Art. 17 *
 Art. 18
 I. Mezzi di pubblicazione
 1
-Le pubblicazioni, gli avvisi pubblici, le diffide e notifiche prescritte dal CC 4) e dalla presente legge vengono effettuate sul Foglio Ufficiale Cantonale, se non è prescritto diversamente mediante legge o ordinanza del Gran Consiglio.
+Le pubblicazioni, gli avvisi pubblici, le diffide e notifiche prescritte dal CC 4) e dalla
+presente legge vengono effettuate sul Foglio Ufficiale Cantonale, se non è prescritto
+diversamente mediante legge o ordinanza del Gran Consiglio.
 2
 La pubblicazione concernente un oggetto trovato manifestamente di poco valore
 (art. 720) può avvenire in altro modo adeguato.
 3
-Resta riservato il diritto dell'autorità competente di provvedere ad altre pubblicazioni adeguate, come pure alla pubblicazione sul Foglio Ufficiale Svizzero di Commercio prescritta dal CC.
+Resta riservato il diritto dell'autorità competente di provvedere ad altre pubblica zioni adeguate, come pure alla pubblicazione sul Foglio Ufficiale Svizzero di Commercio prescritta dal CC.
 Art. 19
 II. Pubblicazione ripetuta
 1
@@ -238,7 +239,7 @@ RS 210
 
 Art. 595, grida per liquidazione d'ufficio;
 Art. 662, avviso in caso di prescrizione acquisitiva straordinaria;
-Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di diritti rea li.
+Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di diritti reali.
 
 2. Parte speciale
 2.1. DEL DIRITTO DELLE PERSONE
@@ -296,7 +297,7 @@ V. Rimedi giuridici
 1
 Contro le decisioni dell'Ufficio può essere presentato ricorso al Dipartimento.
 2
-Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile 2) dinanzi al Tribunale cantonale. *
+Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile2) dinanzi al Tribunale cantonale. *
 
 2.1.2. Fondazioni
 Art. 21
@@ -319,26 +320,23 @@ Il Governo emana un'ordinanza concernente la vigilanza sulle fondazioni del diri
 privato e pubblico3). *
 4
 …*
-Art. 21a *
-II. Vigilanza sulle fondazioni di previdenza a favore del personale
-1
-Per fondazioni di previdenza a favore del personale fanno stato la Convenzione in tercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale 4) e la legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-(LPP)5).
+
 1)
 2)
 3)
-4)
-5)
 
 6
 
 RS 211.112.2
 RS 272
 CSC 219.100
-CSC 219.160
-RS 831.40
 
 210.100
+Art. 21a *
+II. Vigilanza sulle fondazioni di previdenza a favore del personale
+1
+Per fondazioni di previdenza a favore del personale fanno stato la Convenzione in tercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale 1) e la legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+(LPP)2).
 Art. 22
 III. Vigilanza sulle fondazioni delle Chiese di Stato *
 1
@@ -373,10 +371,23 @@ Art. 25 *
 Art. 25a *
 VI. Rimedi legali *
 1
-In virtù della legge sulla giustizia amministrativa 1) le decisioni dell'autorità di vigilanza e di modificazione possono essere impugnate dinanzi al Dipartimento preposto. *
+In virtù della legge sulla giustizia amministrativa 3) le decisioni dell'autorità di vigilanza e di modificazione possono essere impugnate dinanzi al Dipartimento preposto. *
 2
-Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile 2) dinanzi al Tribunale cantonale. *
+Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile4) dinanzi al Tribunale cantonale. *
 
+1)
+2)
+3)
+4)
+
+CSC 219.160
+RS 831.40
+CSC 370.100
+RS 272
+
+7
+
+210.100
 2.1.3. Consorzi di almende e simili enti
 Art. 26
 I. Personalità giuridica
@@ -384,16 +395,6 @@ I. Personalità giuridica
 Hanno personalità giuridica senza iscrizione nel registro di commercio i consorzi di
 almende, di alpi, i consorzi rurali, di boschi, di fontane, d'irrigazione e simili
 (art. 59 cpv. 3).
-
-1)
-2)
-
-CSC 370.100
-RS 272
-
-7
-
-210.100
 Art. 27
 II. Diritto coattivo e dispositivo
 1
@@ -433,16 +434,18 @@ VI. Disposizione del patrimonio sociale e dei diritti a quota
 I membri del consorzio con diritto a quote sul patrimonio sociale hanno la facoltà
 di disporne liberamente. Gli statuti devono stabilire in quale misura i diritti a quota
 possano essere suddivisi in frazioni.
-2
-I soci non possono chiedere alcuna divisione del patrimonio sociale.
-3
-Il consorzio come tale ha il diritto di prendere decisioni concernenti l'amministra zione e l'uso, come pure il cambiamento, la costituzione in pegno e l'alienazione del
-patrimonio sociale. Per l'alienazione è richiesta, per legge, la maggioranza di due
-terzi dei soci rispettivamente dei diritti a quota.
 
 8
 
 210.100
+2
+
+I soci non possono chiedere alcuna divisione del patrimonio sociale.
+Il consorzio come tale ha il diritto di prendere decisioni concernenti l'amministra zione e l'uso, come pure il cambiamento, la costituzione in pegno e l'alienazione del
+patrimonio sociale. Per l'alienazione è richiesta, per legge, la maggioranza di due
+terzi dei soci rispettivamente dei diritti a quota.
+3
+
 Art. 32
 VII. Trattamento delle quote agli effetti del registro fondiario
 1
@@ -456,7 +459,7 @@ Se ci sono quote date in pegno, il consorzio può costituire in pegno i beni imm
 solo con l'autorizzazione del Dipartimento competente per il registro fondiario. Questa può essere concessa specialmente se la costituzione in pegno avviene per esegui re bonifiche, come miglioramenti del suolo, costruzioni e miglioramenti di edifici e
 strade. Il Dipartimento può subordinare la concessione dell'autorizzazione all'osservanza di un piano di ammortamento. *
 4
-L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte costituti va del registro fondiario, verranno regolati da un'ordinanza 1) del Governo.
+L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte costituti va del registro fondiario, verranno regolati da un'ordinanza1) del Governo.
 5
 Il Dipartimento, quale autorità di vigilanza sul registro fondiario, decide in caso di
 controversia se un consorzio è soggetto a quest'articolo. *
@@ -477,7 +480,6 @@ X. Riserva di diritto pubblico
 1
 Per i consorzi che servono a scopi pubblici restano riservati il diritto pubblico e la
 vigilanza dello Stato.
-
 1)
 2)
 3)
@@ -672,13 +674,13 @@ protezione dei minori e degli adulti, che avrà voto consultivo.
 Art. 49
 4. Gestione
 1
-Il responsabile dirige l'ufficio dei curatori professionali dal punto di vista del personale, dell'esercizio e specialistico. Egli vigila sull'intera attività e rappresenta l'uffi cio dei curatori professionali verso l'esterno.
+Il responsabile dirige l'ufficio dei curatori professionali dal punto di vista del personale, dell'esercizio e specialistico. Egli vigila sull'intera attività e rappresenta l'ufficio dei curatori professionali verso l'esterno.
 Art. 50
 
 III. Direzione degli uffici dei curatori professionali
 1. In generale
 1
-I curatori professionali si occupano di curatele che l'autorità di protezione dei mi nori e degli adulti non delega a terzi.
+I curatori professionali si occupano di curatele che l'autorità di protezione dei minori e degli adulti non delega a terzi.
 2
 Le disposizioni sulla gestione delle curatele valgono per analogia per il settore della protezione dei minori.
 
@@ -998,7 +1000,7 @@ chi detiene l'autorità parentale o del genitore tenuto al mantenimento.
 3
 In presenza di circostanze particolari, si può rinunciare a riscuotere spese procedurali, se la procedura non è stata avviata in modo temerario o sconsiderato.
 4
-In procedimenti dinanzi all'autorità di protezione dei minori e degli adulti non ven gono di norma concesse ripetibili.
+In procedimenti dinanzi all'autorità di protezione dei minori e degli adulti non vengono di norma concesse ripetibili.
 5
 Per il resto, la riscossione di spese procedurali si conforma alla legislazione
 sull'amministrazione della giustizia civile.
@@ -1124,7 +1126,7 @@ lo richiedono.
 Art. 72 *
 4. Apertura
 1
-Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente giudice unico presso il tribunale regionale per l'apertu ra, non appena è venuto a conoscenza del decesso del testatore. *
+Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente giudice unico presso il tribunale regionale per l'apertura, non appena è venuto a conoscenza del decesso del testatore. *
 2
 Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi al
 tribunale regionale per l'apertura del testamento o del contratto successorio. L'aper tura deve essere annotata nel registro. *
@@ -1258,8 +1260,6 @@ I. Valore di attribuzione dei fondi
 Se gli eredi non riescono a trovare un'intesa sul valore di attribuzione dei fondi ai
 sensi dell'articolo 618, il giudice unico presso il tribunale regionale è competente per
 la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
-2
-L'impugnazione si conforma al Codice di procedura civile. *
 1)
 
 24
@@ -1267,6 +1267,10 @@ L'impugnazione si conforma al Codice di procedura civile. *
 CSC 219.300
 
 210.100
+2
+
+L'impugnazione si conforma al Codice di procedura civile. *
+
 Art. 85
 II. Azione di divisione dell'eredità
 1
@@ -1334,7 +1338,7 @@ I fondi assegnati nella procedura di raggruppamento dei terreni non possono esse
 nuovamente suddivisi in altre parcelle.
 4
 Il Dipartimento dell'interno e dell'economia pubblica 1) può autorizzare eccezioni
-per motivi importanti. Per l'autorizzazione al frazionamento della foresta è compe tente il Dipartimento costruzioni, trasporti e foreste.
+per motivi importanti. Per l'autorizzazione al frazionamento della foresta è competente il Dipartimento infrastrutture, energia e mobilità.
 5
 I contratti di compra-vendita, di permuta e di divisione nonché le proposte di suddivisione particellare che contraddicono questo divieto di frazionamento sono, qualora non ci sia alcuna autorizzazione d'eccezione, nulli e non possono essere iscritti a
 registro fondiario.
@@ -1444,7 +1448,7 @@ il vicino costruisce a ridosso del nuovo muro, dovrà pagare il rispettivo impor
 Se le esigenze di una nuova costruzione o di una trasformazione lo richiedono, il
 proprietario che costruisce può demolire il muro tagliafuoco esistente e sostituirlo
 con uno nuovo. Egli dovrà assumersi da solo le spese e usare all'occorrenza sul proprio fondo il suolo necessario per lo spessore maggiore del muro. Egli deve risarcire
-al vicino il danno arrecato dalla costruzione. Se il muro era difettoso o non corrispondeva alle norme legali, il vicino dovrà pagare un contributo proporzionato alle
+al vicino il danno arrecato dalla costruzione. Se il muro era difettoso o non corri spondeva alle norme legali, il vicino dovrà pagare un contributo proporzionato alle
 spese.
 3
 Da nessuna parte si potranno fare nel muro divisorio tagliafuoco modifiche edilizie
@@ -1517,7 +1521,7 @@ equivalente.
 5
 Il diritto non può essere esercitato se il fondo attiguo è coltivato o coperto con erba
 alta. Se non si è fatto ancora il raccolto e se il proprietario del fondo è molto in ritar do con il raccolto, la sovrastanza comunale può su domanda fissargli un termine
-adeguato per fare il raccolto. Se egli non osserva tale termine, la sovrastanza comu nale disporrà le necessarie misure per l'esercizio dei diritti di passaggio per l'aratura.
+adeguato per fare il raccolto. Se egli non osserva tale termine, la sovrastanza comunale disporrà le necessarie misure per l'esercizio dei diritti di passaggio per l'aratura.
 Restano riservate le disposizioni penali dei regolamenti campestri comunali.
 6
 Chi esercita i diritti di passaggio per arare violando le disposizioni del presente articolo, è tenuto a risarcire il danno cagionato.
@@ -1536,7 +1540,7 @@ Art. 106
 XVI. Sentieri campestri c forestali
 1
 Se la costruzione di un sentiero campestre e forestale viene decisa in base alla mag gioranza per persone e superficie del terreno interessato all'opera, ognuno di esse è
-tenuto a mettere a disposizione, contro indennizzo, il terreno necessario, sia mediante cessione della proprietà per formare uno speciale fondo per il sentiero da demar care, sia mediante costituzione di una servitù di passaggio.
+tenuto a mettere a disposizione, contro indennizzo, il terreno necessario, sia mediante cessione della proprietà per formare uno speciale fondo per il sentiero da demarcare, sia mediante costituzione di una servitù di passaggio.
 2
 I diritti sul nuovo sentiero costruito competono ai proprietari secondo le disposizioni concernenti la comproprietà e sono vincolati alla proprietà dei fondi con i quali i
 proprietari partecipano alla costruzione. Altri proprietari di fondi possono acquistare
@@ -1588,7 +1592,7 @@ IV. Archivi pubblici *
 2
 …*
 3
-Il Governo può regolare mediante ordinanza 2)) l'amministrazione degli archivi pubblici. Esso è autorizzato ad adottare misure allo scopo di rendere accessibili alla ri cerca gli archivi dei comuni nonché degli enti e delle istituzioni di diritto pubblico.
+Il Governo può regolare mediante ordinanza2)) l'amministrazione degli archivi pubblici. Esso è autorizzato ad adottare misure allo scopo di rendere accessibili alla ri cerca gli archivi dei comuni nonché degli enti e delle istituzioni di diritto pubblico.
 4
 …*
 
@@ -1618,7 +1622,7 @@ II. Deviazione di sorgenti, di altre acque private e di acqua freatica
 La deviazione o il cambiamento del deflusso di una sorgente o di un altro corso
 d'acqua privato, come pure dell'acqua freatica necessita dell'autorizzazione del Governo nei seguenti casi:
 1.
-se e in quanto l'acqua sia stata usata finora e sia necessaria per necessità agri cole, domestiche o artigianali degli abitanti di una città, di un paese o casale
+se e in quanto l'acqua sia stata usata finora e sia necessaria per necessità agricole, domestiche o artigianali degli abitanti di una città, di un paese o casale
 oppure di un numero considerevole di confinanti;
 2.
 se l'acqua è indispensabile per mantenere la fecondità del suolo in una zona
@@ -1659,7 +1663,6 @@ II. Oggetti naturali senza padrone e antichità
 L'attribuzione di rarità naturali e antichità senza padrone e di rilevante pregio
 scientifico si conforma alle disposizioni della legge cantonale sulla protezione della
 natura e del paesaggio (articolo 724).
-
 32
 
 210.100
@@ -1732,7 +1735,7 @@ Se un comune o un consorzio ha un diritto di pascolo sul terreno appartenente a 
 altro comune o consorzio, la corporazione a cui spetta questo diritto è tenuta a permettere il riscatto solo contro cessione in proprietà di una corrispondente porzione
 dell'immobile gravato.
 2
-Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisogna no di un rifugio contro la neve per il loro bestiame.
+Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisognano di un rifugio contro la neve per il loro bestiame.
 Art. 125
 
 II. Diritto di far legna
@@ -1752,7 +1755,7 @@ Sono riservate le disposizioni della legislazione forestale.
 Art. 127
 III. Diritto di raccogliere strame
 1
-I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale. 2)
+I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale.2)
 2
 Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della presente
 legge.
@@ -1820,7 +1823,9 @@ Un'ipoteca legale sussiste:
 per le imposte relative ai fondi sull'incremento del valore, sul trapasso di pro prietà e su quella fondiaria del Cantone, dei comuni e delle ulteriori corporazioni i diritto pubblico;
 2. * per le spese dei provvedimenti sostitutivi del comune e del Cantone ai sensi
 dell'articolo 73 capoverso 3, articolo 79 capoverso 4, articolo 84 capoverso 3 e
-articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale 1).
+articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale 1);
+3. * per le tasse sul plusvalore determinate dai comuni in virtù dell'articolo 19m
+della legge cantonale sulla pianificazione territoriale.
 2
 Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
 1. * per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
@@ -1851,7 +1856,6 @@ Detta decisione deve essere brevemente motivata e deve designare in modo partico
 compresi gli interessi e le spese, il debitore del credito di diritto pubblico, le basi su
 cui il credito è stato calcolato e deve contenere un'istruzione sui rimedi legali;
 all'occorrenza va disposta l'iscrizione a registro fondiario.
-
 1)
 2)
 
@@ -1888,7 +1892,7 @@ Art. 136
 Il Gran Consiglio è competente per emanare un'ordinanza concernente i pegni sul
 bestiame, in cui vengono designati i circoli e i funzionari.
 2
-Il Governo è competente per emanare un'ordinanza sull'esercizio del prestito a pe gno e del mestiere di rigattiere.
+Il Governo è competente per emanare un'ordinanza sull'esercizio del prestito a pegno e del mestiere di rigattiere.
 
 2.4.10. Del registro fondiario
 Art. 137 *
@@ -1914,7 +1918,7 @@ L'organo di vigilanza e il servizio specializzato possono impartire istruzioni n
 210.100
 3
 
-Il servizio specializzato sottopone a regolari ispezioni la tenuta del registro fondia rio da parte degli uffici del registro fondiario, a spese di questi ultimi.
+Il servizio specializzato sottopone a regolari ispezioni la tenuta del registro fondiario da parte degli uffici del registro fondiario, a spese di questi ultimi.
 Art. 139 *
 3. Ufficiale del registro fondiario
 1
@@ -1952,7 +1956,7 @@ Art. 142 *
 a) Diritto procedurale
 1
 Fatte salve disposizioni diverse, per la procedura di impugnazione vale la legge
-sulla giustizia amministrativa 2).
+sulla giustizia amministrativa2).
 Art. 143 *
 b) Impugnazione di decisioni dell'ufficio del registro fondiario
 1
@@ -2005,10 +2009,10 @@ I fogli del libro mastro e i documenti giustificativi devono essere digitalizzat
 protetti in forma elettronica.
 Art. 145c * 4. Procedura di aggiornamento pubblica
 1
-L'organo di vigilanza ordina su richiesta dell'ufficio del registro fondiario la proce dura di aggiornamento pubblica e definisce l'area interessata.
+L'organo di vigilanza ordina su richiesta dell'ufficio del registro fondiario la procedura di aggiornamento pubblica e definisce l'area interessata.
 2
 L'ufficio del registro fondiario verifica insieme agli interessati l'attuale rilevanza
-giuridica e di fatto delle servitù, nonché delle annotazioni e delle menzioni e allestisce per ogni fondo un elenco delle servitù, delle annotazioni e delle menzioni che
+giuridica e di fatto delle servitù, nonché delle annotazioni e delle menzioni e allesti sce per ogni fondo un elenco delle servitù, delle annotazioni e delle menzioni che
 vengono mantenute, con aggiornamenti o senza variazioni, nonché di quelle che
 vanno cancellate.
 
@@ -2025,7 +2029,7 @@ Art. 146 *
 III. Registro fondiario informatizzato
 1. Ammissione
 1
-La tenuta del registro fondiario su supporti informatici (registro fondiario informa tizzato) è ammessa.
+La tenuta del registro fondiario su supporti informatici (registro fondiario informatizzato) è ammessa.
 Art. 146a * 2. Disponibilità dei dati
 1
 I circondari del registro fondiario mettono a disposizione i loro dati del registro
@@ -2102,7 +2106,7 @@ di fallimento della procedura di conciliazione, la commissione chiede all'organo
 vigilanza l'attribuzione del ruolo di parte attrice per il procedimento civile.
 Art. 147c * 4. Verifica, entrata in vigore
 1
-L'ufficio del registro fondiario comunica il completamento dell'impianto del regi stro fondiario al servizio specializzato, che ne verifica la correttezza.
+L'ufficio del registro fondiario comunica il completamento dell'impianto del registro fondiario al servizio specializzato, che ne verifica la correttezza.
 2
 Su richiesta del servizio specializzato, l'organo di vigilanza pone in vigore il registro fondiario federale.
 41
@@ -2181,7 +2185,7 @@ del coniuge o di uno dei figli, possono chiedere al giudice unico presso il trib
 regionale la revoca della comunione dei beni. Se tale revoca viene pretesa dai creditori di un figlio, gli altri interessati possono chiedere che detto figlio si ritiri dalla comunione dei beni. *
 Art. 153a * II. Uffici dei curatori professionali
 1
-Gli uffici dei curatori professionali possono continuare a essere gestiti da una corporazione regionale per al massimo due anni dopo l'entrata in vigore della suddivi sione del Cantone in regioni. *
+Gli uffici dei curatori professionali possono continuare a essere gestiti da una corporazione regionale per al massimo due anni dopo l'entrata in vigore della suddivisione del Cantone in regioni. *
 
 43
 
@@ -2265,13 +2269,13 @@ II. Abrogazioni
 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge,
 segnatamente la legge del 5 marzo 19442) d'introduzione al codice civile (LICC).
 2
-Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate dalla presen te legge, vengono applicate le relative disposizioni della presente legge o dell'ordi nanza emanata con la stessa.
+Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate dalla presente legge, vengono applicate le relative disposizioni della presente legge o dell'ordi nanza emanata con la stessa.
 Art. 163 *
 III. Modifica di atti normativi
 1
 La modifica di leggi è disciplinata nell'appendice 3).
 2
-Se ordinanze del Gran Consiglio che non corrispondono alle prescrizioni dell'arti colo 32 capoverso 1 della Costituzione cantonale non si trovano in accordo con la
+Se ordinanze del Gran Consiglio che non corrispondono alle prescrizioni dell'articolo 32 capoverso 1 della Costituzione cantonale non si trovano in accordo con la
 revisione parziale del Codice civile svizzero del 19 dicembre 2008 (Protezione degli
 adulti, diritto delle persone e diritto della filiazione), il Gran Consiglio le può modificare tramite ordinanza.
 1)
@@ -2910,6 +2914,8 @@ Decisione
 20.10.2015
 20.10.2015
 02.09.2016
+25.10.2018
+25.10.2018
 
 48
 
@@ -2953,6 +2959,8 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2018
+01.04.2019
+01.04.2019
 
 Elemento
 Art. 147d
@@ -2994,6 +3002,8 @@ Art. 152 cpv. 1
 Art. 153 cpv. 1
 Art. 153a cpv. 1
 Art. 63b
+Art. 131 cpv. 1, 2.
+Art. 131 cpv. 1, 3.
 
 Cambiamento
 introduzione
@@ -3035,6 +3045,8 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+introduzione
 
 Rimando AGS
 2015-005
@@ -3072,6 +3084,8 @@ Rimando AGS
 2016-001
 2016-001
 2017-023
+2019-001
+2019-001
 
 210.100
 
@@ -3432,8 +3446,8 @@ Art. 117
 Art. 128 cpv. 5
 Art. 130 cpv. 2
 Art. 131 cpv. 1, 2.
-Art. 131 cpv. 2, 1.
-Art. 131 cpv. 2, 2.
+Art. 131 cpv. 1, 2.
+Art. 131 cpv. 1, 3.
 
 50
 
@@ -3502,8 +3516,8 @@ Decisione
 31.08.2006
 10.03.1996
 06.12.2004
-26.11.2000
-06.12.2004
+25.10.2018
+25.10.2018
 
 Entrata in vigore
 01.07.2007
@@ -3570,8 +3584,8 @@ Entrata in vigore
 01.01.2007
 01.01.1997
 01.11.2005
-01.01.2001
-01.11.2005
+01.04.2019
+01.04.2019
 
 Cambiamento
 modifica titolo
@@ -3639,7 +3653,7 @@ modifica
 modifica
 modifica
 modifica
-modifica
+introduzione
 
 Rimando AGS
 2010, 2483
@@ -3684,10 +3698,13 @@ Rimando AGS
 2016-001
 2010, 2483
 2006, 3311
--
+2019-001
+2019-001
 
 210.100
 Elemento
+Art. 131 cpv. 2, 1.
+Art. 131 cpv. 2, 2.
 Art. 132 cpv. 1
 Art. 135
 Art. 137
@@ -3729,6 +3746,8 @@ Art. 160a
 Art. 163
 
 Decisione
+26.11.2000
+06.12.2004
 15.06.2010
 26.11.2000
 11.06.2014
@@ -3770,6 +3789,8 @@ Decisione
 07.12.2011
 
 Entrata in vigore
+01.01.2001
+01.11.2005
 01.01.2011
 01.01.2001
 01.01.2015
@@ -3811,6 +3832,8 @@ Entrata in vigore
 01.01.2013
 
 Cambiamento
+modifica
+modifica
 modifica
 abrogazione
 revisione totale
