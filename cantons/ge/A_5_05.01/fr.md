@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-03-20"
-source: "https://www.lexfind.ch/tolv/172990/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/172991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -268,16 +268,20 @@ Art. 14D(12) Dépouillement de l’urne électronique
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
 4 La commission électorale centrale vérifie que le résultat obtenu dans l’urne de contrôle correspond à ce qui a été protocolé.
 5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la fin du scrutin.
-Art. 14E (a)
+Art. 14E (a) Publication du code source
+1 La publication du code source est limitée uniquement à la console n'ayant aucune connexion réseau, soit le module qui déchiffre l'urne électronique contenant les bulletins
+électroniques.
+2 Toute personne qui le souhaite peut accéder à la partie publiée du code source mentionné à l'alinéa 1.
+3 Le code source, dans son étendue fixée à l'alinéa 1, est publié sur une plateforme dédiée.
 
 Chapitre VII Aménagement des locaux de vote
 Art. 15 Personnel des locaux de vote
+
 1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux convoqués et des jurés électoraux volontaires. (5)
 Contrôle
 
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon déroulement des opérations.
 Art. 16(14) Transmission du matériel électoral
-
 1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
 2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire privé.
 3 En dérogation à l’alinéa 1, les employés de la Ville de Genève cherchent le matériel destiné à leur commune auprès du service.
@@ -359,11 +363,11 @@ fin du scrutin.(23)
 4 Le service responsable du dépouillement prend toutes les mesures utiles pour empêcher l'accès aux données. (23)
 Art. 25A(23) Bulletins nuls (art. 64, al. 1, lettre h, de la loi)
 Si plusieurs bulletins ont été introduits dans une enveloppe de vote, un seul bulletin est comptabilisé dans les bulletins nuls.
+
 Art. 25B(23) Destruction du matériel de vote incomplet
 Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont immédiatement détruits par la
 présidence du local de vote.
 Art. 26 Procès-verbal
-
 1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un exemplaire est transmis
 au service et l’autre reste en main du président du local de vote jusqu’à la validation de l’opération électorale.
 Votations
@@ -457,10 +461,10 @@ d) blancs;
 e) nuls.
 
 Chapitre XI Participation de l’Etat aux frais électoraux
+
 Art. 32(12) Montants
 1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
 la loi, est fixée comme suit :
-
 a) élection du Grand Conseil
 
 10 000 francs
@@ -543,11 +547,11 @@ Art. 36(11) Dispositions transitoires
 2 Les groupements au sens de l’article 29A, alinéa 5, de la loi remplissent les exigences des articles 4A, 4B et 4D du présent règlement à partir de la votation du 11 mars 2012.
 
 ANNEXES
-ANNEXE 1 (31)
+ANNEXE 1 (11)
 
 Modèle de bilan pour les partis politiques
 
-ANNEXE 2 (31)
+ANNEXE 2 (11)
 
 Modèle de compte de fonctionnement pour les partis politiques
 
@@ -598,6 +602,7 @@ Céligny
 Pregny-Chambésy
 
 Chêne-Bougeries Presinge
+
 Chêne-Bourg
 
 Puplinge
@@ -1607,7 +1612,7 @@ R d’application de la loi sur l’exercice des droits politiques
 
 22.12.2018
 20.03.2019
-—
+01.04.2019
 
 Modifications et commentaire :
 1. n.t. : 8
@@ -1656,7 +1661,7 @@ a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 n.t. : 33/7 (sous-note)
 30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
 31. n.t. : 27/1, annexe 1, annexe 2, annexe 5
-a. ad 14E : (soumis à l’approbation de la Confédération; entrée en vigueur après la décision de l’autorité fédérale)
+a. ad 14E : (entrée en vigueur différée)
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
