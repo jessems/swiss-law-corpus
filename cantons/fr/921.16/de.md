@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28913/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/28914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 921.16
 Verordnung über die Kantonsbeiträge für den Wald und
 den Schutz vor Naturereignissen
-vom 30.03.2004 (Fassung in Kraft getreten am 01.01.2012)
+vom 30.03.2004 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald und die
 dazugehörige Ausführungsverordnung vom 30. November 1992;
-gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz
-vor Naturereignissen (WSG) und das dazugehörige Ausführungsreglement
-vom 11. Dezember 2001 (WSR);
+gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
+Naturereignissen (WSG) und das dazugehörige Ausführungsreglement vom
+11. Dezember 2001 (WSR);
 gestützt auf das Subventionsgesetz vom 17. November 1999 und das dazugehörige Ausführungsreglement vom 22. August 2000;
 auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
@@ -27,9 +27,8 @@ beschliesst:
 Art. 1
 Zweck (Art. 64 WSG)
 1
-Diese Verordnung legt die Beitragsarten sowie die Berechnung und die
-Kriterien für die Festsetzung der Kantonsbeiträge für den Wald und den
-Schutz vor Naturereignissen fest.
+Diese Verordnung legt die Beitragsarten sowie die Berechnung und die Kriterien für die Festsetzung der Kantonsbeiträge für den Wald und den Schutz
+vor Naturereignissen fest.
 2
 Für Fragen, die nicht in dieser Verordnung geregelt sind, gilt die Subventionsgesetzgebung.
 Art. 2
@@ -37,10 +36,7 @@ Berechnungsart und Verträge über die Gewährung der Beiträge
 1
 Die Beiträge werden in Form von Pauschalen oder als Prozentsatz des Betrags der anrechenbaren Ausgaben festgesetzt.
 2
-Die anrechenbaren Ausgaben werden grundsätzlich aufgrund von
-Pauschalbeträgen festgelegt. In Ermangelung von Pauschalbeträgen werden
-sie aufgrund tatsächlicher Ausgaben berechnet. Ein oder mehrere Indikatoren werden zur quantitativen Festlegung der subventionierten Leistung und
-als Referenz bestimmt.
+Die anrechenbaren Ausgaben werden grundsätzlich aufgrund von Pauschalbeträgen festgelegt. In Ermangelung von Pauschalbeträgen werden sie aufgrund tatsächlicher Ausgaben berechnet. Ein oder mehrere Indikatoren werden zur quantitativen Festlegung der subventionierten Leistung und als Referenz bestimmt.
 3
 Die Beiträge werden grundsätzlich aufgrund eines schriftlichen Vertrags
 zwischen dem Kanton und dem Leistungserbringer gewährt.
@@ -55,20 +51,21 @@ Art. 3
 Höchstbetrag der anrechenbaren Ausgaben
 1
 Der Höchstbetrag der anrechenbaren Ausgaben wird für jedes Vorhaben
-von der für die Erteilung von Beiträgen zuständigen Behörde im Voraus be stimmt.
+von der für die Erteilung von Beiträgen zuständigen Behörde im Voraus bestimmt.
 2
-Bei der Festlegung werden die rationellsten Arbeitsmethoden berücksich tigt.
+Bei der Festlegung werden die rationellsten Arbeitsmethoden berücksichtigt.
 Art. 4
 Mindestbetrag der anrechenbaren Ausgaben
 1
-Für Einzelvorhaben beträgt der Mindestbetrag der anrechenbaren Ausgaben 10'000 Franken.
+Für Einzelvorhaben beträgt der Mindestbetrag der anrechenbaren Ausgaben
+10'000 Franken.
 2
-Für Einzelabrechnungen im Rahmen von Vorhaben beträgt der Mindestbe trag der anrechenbaren Ausgaben 500 Franken.
+Für Einzelabrechnungen im Rahmen von Vorhaben beträgt der Mindestbetrag der anrechenbaren Ausgaben 500 Franken.
 Art. 5
 Rückerstattung im Fall einer Zweckänderung
 1
-Erfährt das subventionierte Objekt innert zwanzig Jahren seit der Auszahlung der letzten Beitragsrate eine Zweckänderung, so kann die für die Ertei lung von Beiträgen zuständige Behörde verlangen, dass der Beitrag ganz
-oder teilweise zurückerstattet wird.
+Erfährt das subventionierte Objekt innert zwanzig Jahren seit der Auszahlung der letzten Beitragsrate eine Zweckänderung, so kann die für die Erteilung von Beiträgen zuständige Behörde verlangen, dass der Beitrag ganz oder
+teilweise zurückerstattet wird.
 Art. 6
 Förderung von Betriebseinheiten (Art. 10 und 11 WSG)
 1
@@ -79,11 +76,11 @@ Art. 7
 Subventionierte Massnahmen, kantonale Höchstsätze und Kriterien für die Berechnung der Beiträge
 1
 Die Massnahmen, die subventioniert werden können, die kantonalen
-Höchstbeitragssätze und die Kriterien für die Festlegung der Beiträge wer den im Anhang 1 zu dieser Verordnung festgelegt.
+Höchstbeitragssätze und die Kriterien für die Festlegung der Beiträge werden
+im Anhang 1 zu dieser Verordnung festgelegt.
 2
 Wenn die Höhe des Beitrags nebst anderen Kriterien von der Finanzkraft
-der Beitragsempfänger abhängt, so richtet sich die für die Erteilung von
-Beiträgen zuständige Behörde auch nach den in den Artikeln 8 und 9 festgelegten Berechnungskriterien.
+der Beitragsempfänger abhängt, so richtet sich die für die Erteilung von Beiträgen zuständige Behörde auch nach den in den Artikeln 8 und 9 festgelegten Berechnungskriterien.
 Art. 8
 
 Berechnungskriterium Finanzkraft der Gemeinden und anderer
@@ -98,10 +95,7 @@ Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 
 921.16
 
-2
-
-Die Finanzkraft der Gemeinden wird durch ihren Steuerpotenzialindex bestimmt. Ist die Finanzkraft der Gemeinden das einzige Kriterium für die
-Festlegung des Beitrags, so muss der Satz wie folgt abgestuft werden:
+Die Finanzkraft der Gemeinden wird durch ihren Steuerpotenzialindex bestimmt. Ist die Finanzkraft der Gemeinden das einzige Kriterium für die Festlegung des Beitrags, so muss der Satz wie folgt abgestuft werden:
 a) Steuerpotenzialindex ≤60: 100 % des Höchstsatzes;
 b) 60< Steuerpotenzialindex ≤75: 80 % des Höchstsatzes;
 c) 75< Steuerpotenzialindex ≤90: 60 % des Höchstsatzes;
@@ -115,14 +109,16 @@ das einzige Kriterium für die Festlegung des Beitrags, so muss der Satz im
 Verhältnis zum Steuerpotenzialindex jeder einzelnen Gemeinde abgestuft
 werden.
 4
-Ist für die Revierkörperschaften (Art. 10 und 11 WSG) und Waldverbesse rungskörperschaften (Art. 13 WSG; Art. 8 Bst. a und 21 ff des Gesetzes vom
+Ist für die Revierkörperschaften (Art. 10 und 11 WSG) und Waldverbesserungskörperschaften (Art. 13 WSG; Art. 8 Bst. a und 21 ff des Gesetzes vom
 30. Mai 1990 über die Bodenverbesserungen) die Finanzkraft das einzige
-Kriterium für die Festlegung des Beitrags, so muss der Satz auf jeden Fall
-der Hälfte des im Anhang 1 vorgesehenen kantonalen Höchstsatzes entsprechen.
+Kriterium für die Festlegung des Beitrags, so muss der Satz auf jeden Fall der
+Hälfte des im Anhang 1 vorgesehenen kantonalen Höchstsatzes entsprechen.
 5
 Für andere juristische Personen muss der Satz der Hälfte des im Anhang 1
 vorgesehenen kantonalen Höchstsatzes entsprechen, wenn die Finanzkraft
 das einzige Kriterium für die Festlegung des Beitrags ist.
+2
+
 Art. 9
 
 Berechnungskriterium Finanzkraft natürlicher Personen (Art. 66
@@ -133,16 +129,18 @@ vorgesehenen kantonalen Höchstsatzes (Höchstsatz) festgelegt.
 2
 Die Finanzkraft natürlicher Personen wird einerseits bestimmt durch das
 Nettojahreseinkommen der letzten in Kraft getretenen Veranlagungsanzeige
-(Code 4.91) und andererseits durch die in ihrer letzten Steuererklärung auf geführten Vermögenswerte (Art. 53–59 des Gesetzes vom 6. Juni 2000 über
-die direkten Kantonssteuern).
+(Code 4.91) und andererseits durch die in ihrer letzten Steuererklärung aufgeführten Vermögenswerte (Art. 53–59 des Gesetzes vom 6. Juni 2000 über die
+direkten Kantonssteuern).
 3
 Natürliche Personen, deren Nettoeinkommen 130'000 Franken oder deren
 Vermögenswerte 1 Million Franken übersteigen, haben kein Anrecht auf
-einen Beitrag, wenn die Finanzkraft das einzige Kriterium für die Festlegung des Beitrags ist.
+einen Beitrag, wenn die Finanzkraft das einzige Kriterium für die Festlegung
+des Beitrags ist.
 4
-Ist die Finanzkraft das einzige Kriterium für die Festlegung des Beitrags,
-so muss der Satz wie folgt abgestuft werden:
+Ist die Finanzkraft das einzige Kriterium für die Festlegung des Beitrags, so
+muss der Satz wie folgt abgestuft werden:
 a) Nettoeinkommen ≤50'000 Fr.: 100 % des Höchstsatzes;
+
 3
 
 Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
@@ -162,11 +160,12 @@ e)
 Art. 10
 Technische Ausführungsweisungen
 1
-Das Amt für Wald, Wild und Fischerei erlässt die nötigen technischen Weisungen zur Ausführung der Förderungsmassnahmen.
+Das Amt für Wald und Natur erlässt die nötigen technischen Weisungen zur
+Ausführung der Förderungsmassnahmen.
 2
 Entsprechend Artikel 64 Abs. 3 des Reglements vom 11. Dezember 2001
-über den Wald und den Schutz vor Naturereignissen werden diese Weisungen der Finanzdirektion zur Stellungnahme unterbreitet. Kann dabei keine
-Einigung erreicht werden, entscheidet der Staatsrat.
+über den Wald und den Schutz vor Naturereignissen werden diese Weisungen
+der Finanzdirektion zur Stellungnahme unterbreitet. Kann dabei keine Einigung erreicht werden, entscheidet der Staatsrat.
 3
 Die Weisungen werden von der Direktion der Institutionen und der Landund Forstwirtschaft genehmigt.
 Art. 11
@@ -208,6 +207,7 @@ Beschluss
 23.08.2011
 23.08.2011
 23.08.2011
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -222,6 +222,7 @@ Art. 8
 Art. 2
 Art. 10
 Anhang 1
+Art. 10 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -236,6 +237,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 
 Inkrafttreten
 01.04.2004
@@ -250,6 +252,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.04.2019
 
 Quelle (ASF seit 2002)
 2004_046
@@ -264,6 +267,7 @@ Quelle (ASF seit 2002)
 2011_070
 2011_070
 2011_070
+2019_023
 
 Inkrafttreten
 01.04.2004
@@ -275,6 +279,7 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2012
+01.04.2019
 01.01.2005
 01.01.2008
 01.01.2012
@@ -289,6 +294,7 @@ Quelle (ASF seit 2002)
 2010_101
 2008_137
 2011_070
+2019_023
 2004_151
 2008_137
 2011_070
@@ -304,12 +310,14 @@ Art. 6
 Art. 8
 Art. 10
 Art. 10
+Art. 10 Abs. 1
 Anhang 1
 Anhang 1
 Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -332,6 +340,7 @@ Beschluss
 04.10.2010
 25.11.2008
 23.08.2011
+02.04.2019
 07.12.2004
 25.11.2008
 23.08.2011
