@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "fr"
-version: "2014-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/5368/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.11/versions/5978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la protection des animaux
 
 (RCPA)
 
-du 03.12.2012 (version entrée en vigueur le 01.09.2014)
+du 03.12.2012 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -94,7 +94,7 @@ Arrête:
 - a) les communes;
 - b) les préfets;
 - c) le Service de l'agriculture;
-- d) le Service des forêts et de la faune, pour l'intervention des gardes-faune;
+- d) le Service des forêts et de la nature pour l'intervention des gardes-faune;
 - e) le pharmacien ou la pharmacienne cantonal-e;
 - f) le Musée d'histoire naturelle.
 
@@ -162,7 +162,7 @@ Arrête:
 
 <sup>3</sup> Le Service peut exiger du requérant ou de la requérante tous les documents nécessaires à une évaluation.
 
-<sup>4</sup> Les dispositions des législations fédérale et cantonale sur la chasse relatives à la détention d'animaux sauvages protégés ainsi que les compétences du Service des forêts et de la faune (SFF) demeurent réservées. Le SFF et le Service coordonnent leurs procédures.
+<sup>4</sup> Les dispositions des législations fédérale et cantonale sur la chasse relatives à la détention d'animaux sauvages protégés ainsi que les compétences du Service des forêts et de la nature (SFN) demeurent réservées. Le SFN et le Service coordonnent leurs procédures.
 
 ###### Art. 16 Demandes d'autorisation – Communication d'autorisations
 
@@ -170,7 +170,7 @@ Arrête:
 
 - a) aux autorités de la commune sur le territoire de laquelle sont détenus les animaux;
 - b) à la préfecture concernée;
-- c) au Service des forêts et de la faune.
+- c) au Service des forêts et de la nature.
 
 ###### Art. 17 Demandes d'autorisation – Modification des conditions de détention
 
@@ -308,12 +308,18 @@ Arrête:
 | 08.04.2014 | Art. 23 | modifié | 01.05.2014 | 2014_039 |
 | 08.04.2014 | Art. 25 | modifié | 01.05.2014 | 2014_039 |
 | 19.08.2014 | Art. 25 | modifié | 01.09.2014 | 2014_064 |
+| 02.04.2019 | Art. 7 al. 1, d) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 15 al. 4 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 16 al. 1, c) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 7 al. 1, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 15 al. 4 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 16 al. 1, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Section 2.6 | modifié | 08.04.2014 | 01.05.2014 | 2014_039 |
 | Art. 23 | modifié | 08.04.2014 | 01.05.2014 | 2014_039 |
 | Art. 25 | modifié | 08.04.2014 | 01.05.2014 | 2014_039 |
