@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Ordinanza del 30 aprile 2014 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR)"
 short: "OBCR"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190101-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.02
 
 (Ordinanza sulle banche, OBCR)
-del 30 aprile 2014 (Stato 1° gennaio 2019)
+del 30 aprile 2014 (Stato 1° aprile 2019)
 
 Il Consiglio federale svizzero,
 vista la legge dell’8 novembre 19341 sulle banche (LBCR)
@@ -148,7 +148,7 @@ Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 
 (RU 2016 1725).
 Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1725).
-Nuova espressione giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+Nuova espr. giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5229). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella
 RU.
 Introdotto dal n. 11 dell’all. 1 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
@@ -267,20 +267,16 @@ un milione di franchi;
 
 b.
 
-non investe i depositi del pubblico né corrisponde interessi sugli stessi; e
+non effettua operazioni sulle differenze di interesse; e
 
 c.
 
 prima che effettuino il deposito, informa i depositanti per scritto o in un’altra
 forma che consenta la prova per testo che:
 1. egli non soggiace alla vigilanza della FINMA, e
-2. il deposito non è incluso nella garanzia dei depositi.
+2. il deposito non è incluso nella garanzia dei depositi.15
 
-3 Non agisce a titolo professionale ai sensi della LBCR anche chi, oltre a soddisfare
-
-le condizioni di cui al capoverso 2 lettere a e c, esercita un’attività commerciale o
-industriale come attività principale e utilizza i depositi del pubblico per finanziare
-tale attività.
+3 ...16
 4 Chiunque superi il valore soglia di cui al capoverso 2 lettera a deve notificarlo alla
 
 FINMA entro dieci giorni e presentarle una domanda di autorizzazione secondo le
@@ -293,19 +289,7 @@ Pubblicità
 (art. 1 cpv. 2, 6a cpv. 3 LBCR)
 
 Le persone che non sono legittimate ad accettare depositi del pubblico a titolo professionale non possono fare pubblicità a tale scopo in nessuna forma.
-
-14
-
-4
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3823).
-
-952.02
-
-O sulle banche
-
-Art. 7a15
+Art. 7a17
 
 Obbligo di informazione delle persone di cui all’articolo 1b LBCR
 (art. 1b LBCR)
@@ -313,6 +297,24 @@ Obbligo di informazione delle persone di cui all’articolo 1b LBCR
 1 Le persone di cui all’articolo 1b LBCR informano i propri clienti in modo com-
 
 prensibile e completo, per scritto o in un’altra forma che consenta la prova per testo:
+14
+15
+16
+17
+
+4
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3823).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° apr. 2019
+(RU 2018 5229).
+Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° apr. 2019 (RU 2018 5229).
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+
+952.02
+
+O sulle banche
+
 a.
 
 dei rischi inerenti al proprio modello aziendale, alle proprie prestazioni di
@@ -339,28 +341,36 @@ mezzo che consenta la memorizzazione e la riproduzione inalterata di un’inform
 Capitolo 2: Autorizzazioni
 Sezione 1:
 Indicazioni su persone e titolari di partecipazioni nella domanda
-di autorizzazione e mutamento dei fatti16
+di autorizzazione e mutamento dei fatti18
 Art. 8
 
 Indicazioni su persone e titolari di partecipazioni
-(art. 1b, 3 cpv. 2 lett. c e cbis , 5 e 6 LBCR)17
+(art. 1b, 3 cpv. 2 lett. c e cbis , 5 e 6 LBCR)19
 
 1 La domanda di autorizzazione per l’apertura di una nuova banca o persona di cui
 
 all’articolo 1b LBCR deve contenere in particolare le seguenti indicazioni e i seguenti documenti sulle persone incaricate dell’amministrazione e della direzione
 giusta l’articolo 3 capoverso 2 lettera c LBCR nonché sui titolari di partecipazioni
 qualificate conformemente all’articolo 3 capoverso 2 lettera cbis LBCR:
-a.
 
-15
-16
-17
+18
+19
+
+a.
 
 per le persone fisiche:
 1. indicazioni riguardanti nazionalità, domicilio, partecipazioni qualificate
 ad altre società, procedimenti giudiziari e amministrativi pendenti,
 2. un curriculum vitae firmato dalla persona interessata,
-Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+3. referenze,
+4. un estratto del casellario giudiziale;
+
+b.
+
+per le società:
+1. gli statuti,
+2. un estratto del registro di commercio o un’attestazione corrispondente,
+
 Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5229).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
@@ -374,23 +384,16 @@ Banche e casse di risparmio
 
 3.
 4.
-b.
 
-referenze,
-un estratto del casellario giudiziale;
-
-per le società:
-1. gli statuti,
-2. un estratto del registro di commercio o un’attestazione corrispondente,
-3. una descrizione dell’attività, della situazione finanziaria e, all’occorrenza, della struttura del gruppo,
-4. indicazioni su procedimenti giudiziari e amministrativi conclusi o pendenti.
+una descrizione dell’attività, della situazione finanziaria e, all’occorrenza, della struttura del gruppo,
+indicazioni su procedimenti giudiziari e amministrativi conclusi o pendenti.
 
 2 Le persone che detengono una partecipazione qualificata devono consegnare alla
 
 FINMA una dichiarazione nella quale precisano se detengono la partecipazione per
 proprio conto o a titolo fiduciario per conto di terzi e se su questa partecipazione
 hanno concesso opzioni o diritti simili.
-Art. 8a18
+Art. 8a20
 
 Mutamento dei fatti
 (art. 1b e 3 cpv. 1, 2 e 3 LBCR)
@@ -402,7 +405,7 @@ mutamento dei fatti su cui si fonda l’autorizzazione.
 
 devono ottenere previamente l’autorizzazione della FINMA.
 
-Sezione 2: Organizzazione delle banche19
+Sezione 2: Organizzazione delle banche21
 Art. 9
 
 Campo di attività
@@ -423,9 +426,18 @@ La direzione effettiva della banca deve situarsi in Svizzera. Sono fatte salve l
 istruzioni generali e le decisioni riguardanti la vigilanza sui gruppi, sempre che la
 banca faccia parte di un gruppo operante nel settore finanziario sottoposto ad
 un’adeguata vigilanza su base consolidata da parte delle autorità estere di vigilanza.
+Art. 11
 
-18
-19
+Organi
+(art. 3 cpv. 2 lett. a LBCR)
+
+1 Se lo scopo sociale o l’importanza degli affari esige l’istituzione di un organo
+
+responsabile della direzione superiore, della vigilanza e del controllo, quest’ultimo
+deve constare di almeno 3 membri.
+
+20
+21
 
 6
 
@@ -437,15 +449,6 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 201
 
 O sulle banche
 
-Art. 11
-
-Organi
-(art. 3 cpv. 2 lett. a LBCR)
-
-1 Se lo scopo sociale o l’importanza degli affari esige l’istituzione di un organo
-
-responsabile della direzione superiore, della vigilanza e del controllo, quest’ultimo
-deve constare di almeno 3 membri.
 2 Nessun membro dell’organo responsabile della direzione superiore, della vigilanza
 
 e del controllo di una banca può far parte dell’organo al quale è affidata la direzione.
@@ -456,7 +459,7 @@ Art. 12
 
 Separazione delle funzioni e gestione dei rischi
 
-(art. 3 cpv. 2 lett. a, 3f e 3g LBCR)20
+(art. 3 cpv. 2 lett. a, 3f e 3g LBCR)22
 
 1 La banca provvede ad una efficace separazione interna tra operazioni di credito,
 
@@ -468,7 +471,7 @@ rischio. Essa deve in particolare rilevare, limitare e sorvegliare i rischi di m
 credito, di insolvenza, di liquidazione, di liquidità e di immagine, nonché i rischi
 operativi e giuridici.
 2bis La banca garantisce, sia a livello di singolo istituto sia a livello di gruppo, che
-siano conclusi nuovi contratti o apportate modifiche a contratti esistenti che sottostanno al diritto estero o prevedono un foro estero soltanto se la controparte riconosce il differimento della disdetta di contratti di cui all’articolo 30a LBCR.21
+siano conclusi nuovi contratti o apportate modifiche a contratti esistenti che sottostanno al diritto estero o prevedono un foro estero soltanto se la controparte riconosce il differimento della disdetta di contratti di cui all’articolo 30a LBCR.23
 3 La documentazione interna della banca riguardante le decisioni e la sorveglianza
 
 relative agli affari a rischio deve essere allestita in modo tale da consentire alla
@@ -486,9 +489,15 @@ Obbligo di notifica dei titolari di partecipazioni qualificate
 1 Entro 60 giorni dalla chiusura dell’esercizio, la banca inoltra alla FINMA un
 
 elenco dei titolari di partecipazioni qualificate al proprio capitale.
+2 L’elenco contiene indicazioni sull’identità dei titolari di partecipazioni qualificate e
 
-20
-21
+sulla quota detenuta il giorno di chiusura dell’esercizio, nonché eventuali cambiamenti rispetto all’anno precedente.
+3 Le indicazioni e i documenti secondo l’articolo 8 devono essere forniti inoltre per i
+
+titolari di partecipazioni qualificate che non erano stati notificati in precedenza.
+
+22
+23
 
 Nuovo testo del rimando giusta il n. 11 dell’all. 1 dell’O del 25 nov. 2015
 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
@@ -501,11 +510,6 @@ vigore dal 1° gen. 2016 (RU 2015 5413).
 
 Banche e casse di risparmio
 
-2 L’elenco contiene indicazioni sull’identità dei titolari di partecipazioni qualificate e
-sulla quota detenuta il giorno di chiusura dell’esercizio, nonché eventuali cambiamenti rispetto all’anno precedente.
-3 Le indicazioni e i documenti secondo l’articolo 8 devono essere forniti inoltre per i
-
-titolari di partecipazioni qualificate che non erano stati notificati in precedenza.
 Art. 14
 
 Banchieri privati
@@ -514,7 +518,7 @@ Banchieri privati
 I banchieri privati devono inserire nel contratto di società o in un regolamento
 interno le disposizioni concernenti l’organizzazione della loro banca.
 
-Sezione 2a:22 Organizzazione delle persone di cui all’articolo 1b LBCR
+Sezione 2a:24 Organizzazione delle persone di cui all’articolo 1b LBCR
 Art. 14a
 
 Forma giuridica, sede e attività principale
@@ -560,17 +564,6 @@ Svizzera.
 2 Le persone incaricate della direzione devono avere il loro domicilio in un luogo dal
 
 quale possono esercitare effettivamente la gestione.
-
-22
-
-8
-
-Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-
-952.02
-
-O sulle banche
-
 Art. 14d
 
 Organi
@@ -583,6 +576,16 @@ vigilanza e del controllo, quest’ultimo deve constare di almeno tre membri.
 2 Almeno un terzo dei membri dell’organo responsabile della direzione superiore,
 
 della vigilanza e del controllo deve essere indipendente dalla direzione.
+24
+
+8
+
+Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+
+952.02
+
+O sulle banche
+
 3 Le persone fisiche e giuridiche che partecipano a una persona di cui all’articolo 1b
 
 LBCR con almeno il 10 per cento dei diritti di voto o del capitale oppure che possono influenzarne notevolmente in altro modo l’attività (titolari di partecipazioni
@@ -633,12 +636,7 @@ a.
 custodire separatamente dai fondi propri i depositi del pubblico che hanno
 accettato; o
 
-9
-
-952.02
 b.
-
-Banche e casse di risparmio
 
 registrare nelle loro scritture contabili tali depositi in modo tale da poterli
 presentare in ogni tempo separatamente dai loro fondi propri; in questo caso,
@@ -651,9 +649,14 @@ a.
 quali depositi a vista presso una banca o una persona di cui all’articolo 1b
 LBCR;
 
+9
+
+952.02
 b.
 
-quali attività liquide di elevata qualità della categoria 1 di cui all’articolo 15a dell’ordinanza del 30 novembre 201223 sulla liquidità (OLiq).
+Banche e casse di risparmio
+
+quali attività liquide di elevata qualità della categoria 1 di cui all’articolo 15a dell’ordinanza del 30 novembre 201225 sulla liquidità (OLiq).
 
 3 Tali depositi devono essere custoditi nella valuta in cui i clienti possono esercitare
 
@@ -690,16 +693,25 @@ Art. 16
 
 Capitale minimo in caso di trasformazione di un’impresa
 in una banca
-(art. 3 cpv. 2 lett. b LBCR) 24
+(art. 3 cpv. 2 lett. b LBCR) 26
 
 1 In caso di trasformazione di un’impresa in una banca, il capitale interamente libe-
 
 rato può essere inferiore a 10 milioni di franchi se i fondi propri di base di qualità
-primaria ai sensi dell’articolo 21 OFoP25 raggiungono questo importo, tenuto conto
+primaria ai sensi dell’articolo 21 OFoP27 raggiungono questo importo, tenuto conto
+delle correzioni di cui agli articoli 31–40 OFoP. La FINMA decide al riguardo di
+caso in caso.
+2 Ai conferimenti in natura si applica per analogia l’articolo 15 capoverso 2.
 
-23
-24
+Art. 17
+
+Eccezioni alle prescrizioni in materia di capitale minimo
+
+In casi particolari la FINMA può autorizzare eccezioni alle prescrizioni in materia di
+capitale minimo di cui agli articoli 15 e 16, segnatamente se:
 25
+26
+27
 
 10
 
@@ -712,16 +724,6 @@ RS 952.03
 
 O sulle banche
 
-delle correzioni di cui agli articoli 31–40 OFoP. La FINMA decide al riguardo di
-caso in caso.
-2 Ai conferimenti in natura si applica per analogia l’articolo 15 capoverso 2.
-
-Art. 17
-
-Eccezioni alle prescrizioni in materia di capitale minimo
-
-In casi particolari la FINMA può autorizzare eccezioni alle prescrizioni in materia di
-capitale minimo di cui agli articoli 15 e 16, segnatamente se:
 a.
 
 la banca è affiliata a un’organizzazione centrale che ne garantisce gli impegni;
@@ -737,7 +739,7 @@ c.
 la direzione dell’organizzazione centrale di cui alla lettera a può impartire
 alle banche affiliate istruzioni vincolanti.
 
-Art. 17a26
+Art. 17a28
 
 Capitale minimo di persone di cui all’articolo 1b LBCR
 (art. 1b cpv. 3 lett. c e 3 cpv. 2 lett. b LBCR)
@@ -752,7 +754,7 @@ giuridiche ad essi correlate, né investito in partecipazioni dominate da queste
 
 di capitale minimo, se questo appare giustificato in virtù dei rischi collegati
 all’attività.
-3 Le disposizioni dell’OFoP27 e dell’OLiq28 non si applicano alle persone di cui
+3 Le disposizioni dell’OFoP29 e dell’OLiq30 non si applicano alle persone di cui
 all’articolo 1b LBCR.
 
 Sezione 4: Fattispecie transfrontaliere
@@ -764,26 +766,16 @@ Autorizzazione suppletiva
 Le domande di autorizzazione suppletiva presentate da banche o persone di cui
 all’articolo 1b LBCR sotto dominio straniero ai sensi dell’articolo 3ter LBCR devono
 contenere le indicazioni di cui all’articolo 8.
-
-26
-27
-28
-
-Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-RS 952.03
-RS 952.06
-
-11
-
-952.02
 Art. 19
-
-Banche e casse di risparmio
 
 Reciprocità in caso di istituti sotto dominio straniero
 (art. 3bis cpv. 1 lett. a LBCR)
 
 1 La reciprocità è garantita in particolare se:
+
+28
+29
+30
 
 a.
 
@@ -795,6 +787,16 @@ b.
 le banche o persone di cui all’articolo 1b LBCR aperte nello Stato estero non
 soggiacciono, nella loro attività, a disposizioni manifestamente più restrittive
 di quelle applicate alle banche estere in Svizzera.
+
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+RS 952.03
+RS 952.06
+
+11
+
+952.02
+
+Banche e casse di risparmio
 
 2 Nel caso di una rappresentanza permanente di una banca estera giusta l’articolo 3bis
 
@@ -847,8 +849,6 @@ mente o indirettamente con oltre la metà dei diritti di voto o del capitale all
 imprese o se le domina in altro modo.
 2 Un obbligo di assistenza può risultare in particolare a motivo:
 
-12
-
 a.
 
 di interrelazioni personali o finanziarie;
@@ -856,10 +856,6 @@ di interrelazioni personali o finanziarie;
 b.
 
 dell’utilizzazione della medesima ditta;
-
-952.02
-
-O sulle banche
 
 c.
 
@@ -876,6 +872,13 @@ Società di gruppo
 
 Le società di gruppo sono imprese legate da un’unità economica o da un obbligo di
 assistenza.
+
+12
+
+952.02
+
+O sulle banche
+
 Art. 23
 
 Portata della vigilanza sui gruppi e sui conglomerati
@@ -939,16 +942,10 @@ i.
 
 dispone di una società di audit riconosciuta, indipendente e competente.
 
-13
-
-952.02
-
-Banche e casse di risparmio
-
 2 Per la vigilanza su base consolidata sui conglomerati finanziari, la FINMA può
 
 prescindere dal capoverso 1 per tener conto delle peculiarità del settore assicurativo.
-Art. 24a29
+Art. 24a31
 
 Persone di cui all’articolo 1b LBCR
 (art. 1b LBCR)
@@ -957,6 +954,16 @@ Persone di cui all’articolo 1b LBCR
 
 ticolo 22, il valore soglia di 100 milioni di franchi previsto per depositi del pubblico
 secondo l’articolo 1b LBCR deve essere calcolato per l’intero gruppo.
+31
+
+Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
+
+13
+
+952.02
+
+Banche e casse di risparmio
+
 2 Se sono palesemente indipendenti dalle altre società del gruppo, la FINMA può
 
 considerare esterne al gruppo singole persone di cui all’articolo 1b LBCR.
@@ -986,7 +993,7 @@ veritiera e corretta (chiusura singola statutaria secondo il principio della rap
 
 2 Nell’ambito della chiusura singola statutaria secondo il principio della rappresenta-
 
-zione veritiera e corretta non si applicano le disposizioni del CO30 riguardanti:
+zione veritiera e corretta non si applicano le disposizioni del CO32 riguardanti:
 a.
 
 l’effettuazione di ammortamenti e rettifiche di valore supplementari nonché
@@ -1006,24 +1013,16 @@ cpv. 4 CO).
 
 3 Il conto annuale si compone del bilancio, del conto economico, del prospetto delle
 variazioni del capitale proprio, del conto dei flussi di tesoreria e dell’allegato. Le
-
-29
-30
-
-14
-
-Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5229).
-RS 220
-
-952.02
-
-O sulle banche
-
 banche che allestiscono una chiusura singola statutaria con presentazione attendibile
 sono dispensate dall’allestimento di un conto dei flussi di tesoreria.
 4 L’articolo 962 capoverso 1 numero 2 CO non si applica alle società cooperative a
 
 condizione che:
+
+32
+
+14
+
 a
 
 la società cooperativa sia affiliata a un’organizzazione centrale che ne garantisce gli impegni;
@@ -1033,6 +1032,12 @@ b.
 l’organizzazione centrale di cui alla lettera a allestisca e pubblichi un conto
 di gruppo, ai sensi degli articoli 33–41 o secondo una norma contabile internazionale riconosciuta dalla FINMA, che integra tutte le società cooperative
 affiliate; e
+
+RS 220
+
+952.02
+
+O sulle banche
 
 c.
 
@@ -1050,7 +1055,7 @@ Fondamenti e principi
 
 1 I fondamenti per l’allestimento del conto annuale sono i principi della continuità di
 
-esercizio (art. 958a CO31) e della correlazione temporale e materiale (art. 958b cpv.
+esercizio (art. 958a CO33) e della correlazione temporale e materiale (art. 958b cpv.
 1 CO).
 2 L’allestimento del conto annuale è retto in particolare dai seguenti principi:
 
@@ -1098,19 +1103,8 @@ Valutazione e registrazione
 1 Gli attivi sono di norma iscritti a bilancio al loro costo di acquisto dedotti gli
 
 ammortamenti o le rettifiche di valore; i debiti sono iscritti al loro valore nominale.
-
-31
-
-RS 220
-
-15
-
-952.02
-
-Banche e casse di risparmio
-
 La FINMA stabilisce quali poste di bilancio possono essere iscritte in deroga. Non
-sono ammesse riserve di fluttuazione ai sensi dell’articolo 960b capoverso 2 CO32.
+sono ammesse riserve di fluttuazione ai sensi dell’articolo 960b capoverso 2 CO34.
 2 Gli attivi, i debiti e le operazioni fuori bilancio sono di norma valutati singolar-
 
 mente, in quanto siano essenziali e non siano abitualmente valutati per gruppi a
@@ -1122,12 +1116,24 @@ Articolazione minima
 (art. 6 cpv. 3, 6b cpv. 3 LBCR)
 
 L’articolazione del conto annuale è retta dall’allegato 1.
+
+33
+34
+
+RS 220
+RS 220
+
+15
+
+952.02
 Art. 29
+
+Banche e casse di risparmio
 
 Relazione annuale
 (art. 6 cpv. 1 lett. b, 6b cpv. 1 LBCR)
 
-La relazione annuale della banca è retta dall’articolo 961c CO33.
+La relazione annuale della banca è retta dall’articolo 961c CO35.
 Art. 30
 
 Contenuto del rapporto di gestione
@@ -1161,19 +1167,6 @@ a disposizione in forma stampata.
 La FINMA disciplina nelle disposizioni di esecuzione il numero di esemplari, le
 modalità e il termine di inoltro del rapporto di gestione e delle chiusure intermedie.
 3 La FINMA può prorogare i termini su richiesta della banca.
-
-32
-33
-
-16
-
-RS 220
-RS 220
-
-952.02
-
-O sulle banche
-
 4 I banchieri privati sono esonerati dall’obbligo di pubblicazione se la loro pubblicità
 
 si riferisce unicamente all’attività di amministratori di beni o di commercianti di
@@ -1190,6 +1183,16 @@ Conto di gruppo
 veritiera (art. 25 cpv. 1 lett. b) e si compone del bilancio, del conto economico, del
 prospetto delle variazioni del capitale proprio, del conto dei flussi di tesoreria e
 dell’allegato.
+35
+
+16
+
+RS 220
+
+952.02
+
+O sulle banche
+
 2 Al conto di gruppo si applicano i fondamenti e i principi dell’articolo 26. Deve
 
 inoltre essere allestito secondo il metodo del consolidamento integrale.
@@ -1247,12 +1250,7 @@ b.
 beneficiari del vantaggio derivante dall’attività dell’impresa controllata sono
 terzi indipendenti, i quali si assumono i rischi in forma esclusiva;
 
-17
-
-952.02
 c.
-
-Banche e casse di risparmio
 
 la remunerazione monetaria o non monetaria che le perviene dal rapporto
 con tale impresa controllata è conforme al mercato e corrisponde alla prestazione di servizi.
@@ -1275,6 +1273,11 @@ b.
 
 le partecipazioni significative, ma assunte senza intenzioni strategiche, che
 la banca può dimostrare di rivendere o liquidare entro 12 mesi.
+17
+
+952.02
+
+Banche e casse di risparmio
 
 2 Le partecipazioni di cui al capoverso 1 lettera b devono essere riportate nell’alle-
 
@@ -1318,8 +1321,6 @@ condizioni di cui alla lettera a.
 zione della banca sono quotati in borsa.
 3 La FINMA stabilisce nelle disposizioni di esecuzione:
 
-18
-
 a.
 
 quali indicazioni possono essere omesse nel conto annuale se viene allestito
@@ -1331,11 +1332,7 @@ in quale misura la pubblicazione di una chiusura intermedia a livello di
 gruppo esonera dalla pubblicazione della chiusura intermedia a livello di
 società singola.
 
-952.02
-
-O sulle banche
-
-4 Le persone ai sensi dell’articolo 961d capoverso 2 CO34 possono chiedere:
+4 Le persone ai sensi dell’articolo 961d capoverso 2 CO36 possono chiedere:
 
 a.
 
@@ -1351,11 +1348,22 @@ Articolazione minima
 
 Nelle disposizioni di esecuzione la FINMA stabilisce le prescrizioni particolari
 riguardanti l’articolazione del conto di gruppo. Al riguardo, tiene conto delle particolarità dell’attività bancaria.
+
+36
+
+18
+
+RS 220
+
+952.02
+
+O sulle banche
+
 Art. 38
 
 Relazione annuale di gruppo
 
-La relazione annuale di gruppo è retta dall’articolo 961c CO35.
+La relazione annuale di gruppo è retta dall’articolo 961c CO37.
 Art. 39
 
 Contenuto del rapporto di gestione
@@ -1387,24 +1395,15 @@ Pubblicazione
 La pubblicazione del rapporto di gestione e della chiusura intermedia è retta
 dall’articolo 32.
 
-34
-35
-
-RS 220
-RS 220
-
-19
-
-952.02
-
-Banche e casse di risparmio
-
 Sezione 3:
 Disposizioni di esecuzione relative alla presentazione dei conti
 Art. 42
 (art. 6b cpv. 3 e 4 LBCR)
 
 La FINMA precisa le disposizioni della presente ordinanza in materia di presentazione dei conti, in particolare riguardo:
+
+37
+
 a.
 
 alla composizione e alla valutazione delle poste del conto annuale e del conto di gruppo;
@@ -1418,7 +1417,15 @@ c.
 alla pubblicazione di indicazioni non previste dalla norma contabile internazionale applicata dalla banca e riconosciuta dalla FINMA, ma necessarie alla
 valutazione della situazione economica.
 
-Capitolo 5: Garanzia dei depositi delle banche36
+RS 220
+
+19
+
+952.02
+
+Banche e casse di risparmio
+
+Capitolo 5: Garanzia dei depositi delle banche38
 Art. 43
 
 Piano di pagamento
@@ -1448,17 +1455,6 @@ dell’articolo 37i capoverso 2 LBCR.
 
 di pagamento, i singoli importi sono versati proporzionalmente.
 
-36
-
-20
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 5229).
-
-952.02
-
-O sulle banche
-
 Capitolo 6: Averi non rivendicati
 Sezione 1: Definizione
 Art. 45
@@ -1477,6 +1473,18 @@ all’articolo 1b LBCR.
 
 della liquidazione di una banca banca o persona di cui all’articolo 1b LBCR si
 considerano non rivendicati già prima della scadenza dei 10 anni se la banca o
+
+38
+
+20
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5229).
+
+952.02
+
+O sulle banche
+
 persona di cui all’articolo 1b LBCR trasferente fornisce la prova di avere intrapreso
 tutti i passi necessari al ripristino del contatto con l’avente diritto.
 
@@ -1521,12 +1529,6 @@ assuntrice
 
 1 La banca o persona di cui all’articolo 1b LBCR assuntrice deve:
 
-21
-
-952.02
-
-Banche e casse di risparmio
-
 a.
 
 disporre di un’organizzazione adeguata per la custodia e l’amministrazione
@@ -1549,7 +1551,13 @@ notifica alla FINMA.
 
 non rivendicati (banca dati), la banca assuntrice o la persona di cui all’articolo 1b
 LBCR vi annota il trasferimento e vi indica la propria ditta.
+
+21
+
+952.02
 Art. 48
+
+Banche e casse di risparmio
 
 Obbligo della banca o persona di cui all’articolo 1b LBCR
 trasferente
@@ -1588,15 +1596,9 @@ non appaiano sufficienti per identificare l’avente diritto.
 
 a.
 
-22
-
 alle condizioni di cui all’articolo 53 capoverso 3, la banca o persona di cui
 all’articolo 1b LBCR può fatturare alla persona che fa valere una pretesa i
 costi risultanti dalla verifica della comunicazione;
-
-952.02
-
-O sulle banche
 
 b.
 
@@ -1618,6 +1620,13 @@ organizzata e gestita.
 
 altro mezzo di comunicazione se le circostanze del singolo caso fanno ritenere che,
 per rintracciare gli aventi diritto, sia opportuna la pubblicazione anche su tale mezzo.
+
+22
+
+952.02
+
+O sulle banche
+
 4 Essa tiene conto al riguardo dell’ultimo domicilio, luogo di soggiorno o sede
 
 conosciuti della persona avente diritto.
@@ -1658,13 +1667,6 @@ che la pretesa è fondata, gli averi corrispondenti non sono più considerati no
 3 La banca o persona di cui all’articolo 1b LBCR può esigere dalla persona che fa
 valere una pretesa il rimborso dei costi risultanti dalla verifica della comunicazione
 se la pretesa è manifestamente infondata e la persona non può far valere alcun collegamento con gli averi rivendicati.
-
-23
-
-952.02
-
-Banche e casse di risparmio
-
 4 La banca o persona di cui all’articolo 1b LBCR documenta i risultati delle sue
 
 verifiche in maniera da garantirne la tracciabilità.
@@ -1685,6 +1687,11 @@ termine di comunicazione;
 b.
 
 in presenza di una comunicazione, al più tardi due anni dopo la constatazione dell’infondatezza delle pretese avanzate.
+23
+
+952.02
+
+Banche e casse di risparmio
 
 2 La banca o persona di cui all’articolo 1b LBCR offre di consegnare alla Confede-
 
@@ -1740,13 +1747,6 @@ Ricavato della liquidazione e conclusione della liquidazione
 1 I costi della liquidazione sono coperti anzitutto con il ricavato della stessa.
 2 Almeno una volta all’anno la banca o persona di cui all’articolo 1b LBCR versa il
 ricavato netto della liquidazione all’Amministrazione federale delle finanze.
-
-24
-
-952.02
-
-O sulle banche
-
 3 Con questo versamento la liquidazione è considerata conclusa.
 4 Le pretese degli aventi diritto si estinguono con la conclusione della liquidazione.
 
@@ -1766,6 +1766,12 @@ Conservazione degli atti
 
 La banca o persona di cui all’articolo 1b LBCR liquidante conserva conformemente
 alle disposizioni legali applicabili la documentazione relativa all’assunzione e alla
+24
+
+952.02
+
+O sulle banche
+
 liquidazione degli averi nonché al versamento del ricavato della liquidazione alla
 Confederazione.
 Art. 59
@@ -1802,17 +1808,10 @@ conoscenze, di adempiere gli obblighi di cui al capoverso 1 primo periodo.
 3 Entro tre anni dalla constatazione della loro rilevanza sistemica da parte della BNS,
 
 le banche di rilevanza sistemica non attive a livello internazionale secondo
-
-25
-
-952.02
-
-Banche e casse di risparmio
-
-l’articolo 124a OFoP37 devono elaborare un piano svizzero d’emergenza attuabile.
+l’articolo 124a OFoP39 devono elaborare un piano svizzero d’emergenza attuabile.
 In casi motivati la FINMA può prorogare tale termine. Le misure del piano
 d’emergenza devono essere applicate a titolo preliminare in quanto sia necessario
-per mantenere senza interruzione le funzioni di rilevanza sistemica.38
+per mantenere senza interruzione le funzioni di rilevanza sistemica.40
 4 La banca di rilevanza sistemica deve aggiornare il piano d’emergenza entro la fine
 
 del secondo trimestre di ogni anno e presentarlo alla FINMA. Gli aggiornamenti
@@ -1825,14 +1824,21 @@ Verifica del piano d’emergenza
 
 1 La FINMA verifica le misure del piano d’emergenza in merito alla loro efficacia in
 
-caso di rischio d’insolvenza della banca. Al riguardo tiene conto del grado di applicazione preliminare delle misure ai sensi dell’articolo 60 capoverso 3. Verifica
+caso di rischio d’insolvenza della banca. Al riguardo tiene conto del grado di appli39
+40
+
+RS 952.03
+Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
+1° lug. 2016 (RU 2016 1725).
+
+25
+
+952.02
+
+Banche e casse di risparmio
+
+cazione preliminare delle misure ai sensi dell’articolo 60 capoverso 3. Verifica
 segnatamente se:
-
-37
-38
-
-26
-
 a.
 
 il mantenimento delle funzioni di rilevanza sistemica è garantito sul piano
@@ -1873,18 +1879,10 @@ g.
 il piano d’emergenza è compatibile con le più importanti leggi ed esigenze
 in materia di vigilanza all’estero.
 
-RS 952.03
-Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
-1° lug. 2016 (RU 2016 1725).
-
-952.02
-
-O sulle banche
-
 2 La
 
 capacità globale di liquidazione fa parte della verifica del piano svizzero
-d’emergenza se è determinante per la sua attuazione.39
+d’emergenza se è determinante per la sua attuazione.41
 Art. 62
 
 Eliminazione delle lacune e adozione di misure
@@ -1901,7 +1899,17 @@ termine suppletivo. Se le lacune non sono eliminate entro questo secondo termine
 FINMA può in particolare ordinare le seguenti misure:
 a.
 
+41
+
+26
+
 costituzione in Svizzera di un soggetto giuridico indipendente al quale possano essere trasferite le funzioni di rilevanza sistemica;
+Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+
+952.02
+
+O sulle banche
 
 b.
 
@@ -1927,25 +1935,11 @@ insolvenza previste dal capo undicesimo della LBCR che sono necessarie per garan
 2 Una banca di rilevanza sistemica non adempie le prescrizioni relative ai fondi
 propri ai sensi dell’articolo 25 capoverso 1 LBCR:
 
-a.40 se i fondi propri di base di qualità primaria computabili scendono sotto il
+a.42 se i fondi propri di base di qualità primaria computabili scendono sotto il
 5 per cento delle posizioni ponderate in funzione del rischio; o
 b.
 
-39
-40
-
 nel caso dell’articolo 42 capoverso 4 OFoP.
-
-Introdotto dal n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
-1° lug. 2016 (RU 2016 1725).
-
-27
-
-952.02
-
-Banche e casse di risparmio
 
 Sezione 2:
 Miglioramento delle possibilità di risanamento e di liquidazione
@@ -1970,24 +1964,36 @@ stabilizzazione, risanamento e liquidazione.
 4 La banca di rilevanza sistemica presenta alla FINMA, entro la fine del secondo
 
 trimestre di ogni anno, il piano di stabilizzazione e le informazioni necessarie al
+
+42
+
+Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
+1° lug. 2016 (RU 2016 1725).
+
+27
+
+952.02
+
+Banche e casse di risparmio
+
 piano di liquidazione. Tali documenti vanno presentati anche qualora intervengano
 modifiche che comportano una rielaborazione o su richiesta della FINMA.
 5 Al momento della presentazione, la banca descrive le misure volte a migliorare le
 
 possibilità di risanamento e liquidazione in Svizzera e all’estero secondo l’articolo 66 già attuate o previste.
-Art. 6541
+Art. 6543
 
 Sconti sui fondi supplementari in grado di assorbire le perdite
 (art. 10 cpv. 3 LBCR)
 
 1 La FINMA concede sconti sui fondi supplementari secondo gli articoli 132 e 133
 
-OFoP42 in quanto la banca di rilevanza sistemica migliori con grande probabilità le
+OFoP44 in quanto la banca di rilevanza sistemica migliori con grande probabilità le
 sue possibilità di risanamento e liquidazione in Svizzera e all’estero mediante le
 misure di cui all’articolo 66. Al riguardo la FINMA tiene conto del grado di applicazione delle misure in Svizzera e all’estero.
 2 Ciò non si applica per il rispetto delle esigenze secondo l’articolo 9 capoverso 2
 
-lettera d LBCR43.
+lettera d LBCR45.
 Art. 66
 
 Misure volte a migliorare le possibilità di risanamento e liquidazione
@@ -1995,21 +2001,6 @@ Misure volte a migliorare le possibilità di risanamento e liquidazione
 
 Le misure volte a migliorare le possibilità di risanamento e liquidazione della banca
 possono comprendere in particolare:
-41
-42
-43
-
-28
-
-Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
-1° lug. 2016 (RU 2016 1725).
-RS 952.03
-RS 952.0
-
-952.02
-
-O sulle banche
-
 a.
 
 miglioramenti e decentramento strutturali:
@@ -2018,7 +2009,7 @@ miglioramenti e decentramento strutturali:
 3. soppressione o attenuazione dell’obbligo di fatto di assistenza, in particolare mediante la creazione di una struttura direttiva autonoma,
 4. riduzione delle asimmetrie geografiche o di bilancio;
 
-b.44 decentramento finanziario per limitare i rischi di contagio:
+b.46 decentramento finanziario per limitare i rischi di contagio:
 1. riduzione delle partecipazioni al capitale tra le unità giuridiche dello
 stesso livello,
 2. limitazione della concessione di crediti e garanzie non garantiti tra unità
@@ -2027,18 +2018,41 @@ giuridiche dello stesso livello all’interno del gruppo finanziario,
 al gruppo possibilmente vicino al mercato;
 c.
 
+43
+44
+45
+46
+
+28
+
 decentramento operativo per la protezione dei dati e il mantenimento di importanti prestazioni dell’esercizio:
-1. garanzia dell’accesso a e dell’utilizzazione di raccolte di dati, banche
+
+Nuovo testo giusta il n. 1 dell’appendice all’O dell’11 mag. 2015, in vigore dal
+1° lug. 2016 (RU 2016 1725).
+RS 952.03
+RS 952.0
+Nuovo testo giusta il n. 11 dell’all. 1 dell’Acc. del 25 nov. 2015, in vigore dal 1° gen.
+2016 (RU 2015 5413).
+
+952.02
+
+O sulle banche
+
+1.
+2.
+3.
+
+garanzia dell’accesso a e dell’utilizzazione di raccolte di dati, banche
 dati e mezzi informatici,
-2. separazione o trasferimento sostenibile delle funzioni essenziali,
-3. accesso ai sistemi essenziali per l’esercizio dell’attività e la loro ulteriore utilizzazione.
+separazione o trasferimento sostenibile delle funzioni essenziali,
+accesso ai sistemi essenziali per l’esercizio dell’attività e la loro ulteriore utilizzazione.
 
 Capitolo 8: Disposizioni finali
 Art. 67
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 17 maggio 197245 sulle banche è abrogata.
+L’ordinanza del 17 maggio 197247 sulle banche è abrogata.
 Art. 68
 
 Modifica di altri atti normativi
@@ -2052,22 +2066,6 @@ Disposizioni transitorie
 
 banche possono iscrivere globalmente tra gli attivi come posta negativa le rettifiche
 di valore ai sensi dell’articolo 27 capoverso 1 sotto forma di importo totale o parziale. La FINMA disciplina i dettagli.
-
-44
-45
-
-Nuovo testo giusta il n. 11 dell’all. 1 dell’Acc. del 25 nov. 2015, in vigore dal 1° gen.
-2016 (RU 2015 5413).
-[RU 1972 752, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 n. 1, 1998 16 2828,
-2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 all. 7 n. 1, 2008 1199 5363 all. n. 7,
-2009 5279, 2011 931, 2012 5435 5441 all. 6 n. 2 7251 art. 32]
-
-29
-
-952.02
-
-Banche e casse di risparmio
-
 2 La valutazione singola ai sensi dell’articolo 27 capoverso 2 delle partecipazioni,
 
 delle immobilizzazioni materiali e dei valori immateriali deve essere effettuata al più
@@ -2075,19 +2073,39 @@ tardi entro il 1° gennaio 2020. Le perdite non realizzate e non registrate devo
 essere pubblicate nell’allegato al conto annuale.
 3 Le banche di rilevanza sistemica attive a livello internazionale secondo l’arti-
 
-colo 124a OFoP46 devono applicare a titolo preliminare le misure del piano svizzero
+colo 124a OFoP48 devono applicare a titolo preliminare le misure del piano svizzero
 d’emergenza secondo l’articolo 60 capoverso 3 entro il 31 dicembre 2019 in quanto
 sia necessario per mantenere senza interruzione le funzioni di rilevanza sistemica. In
-casi motivati la FINMA può prorogare tale termine.47
+casi motivati la FINMA può prorogare tale termine.49
 4 L’allestimento e la pubblicazione della chiusura intermedia del 2015 sono consen-
 
 titi secondo il diritto anteriore, tranne quanto stabilito dall’articolo 23b capoverso 1
 del diritto anteriore.
 5 Per l’attuazione delle misure ai sensi dell’articolo 12 capoverso 2bis la FINMA può
 accordare alle banche termini adeguati tenendo conto degli standard internazionali
-riconosciuti.48
+riconosciuti.50
 
+47
+
+48
+49
+50
+
+[RU 1972 752, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 n. 1, 1998 16 2828,
+2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 all. 7 n. 1, 2008 1199 5363 all. n. 7,
+2009 5279, 2011 931, 2012 5435 5441 all. 6 n. 2 7251 art. 32]
+RS 952.03
+Nuovo testo giusta il n. III 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Introdotto dal n. 11 dell’all. 1 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5413).
+
+29
+
+952.02
 Art. 70
+
+Banche e casse di risparmio
 
 Entrata in vigore
 
@@ -2097,17 +2115,7 @@ Entrata in vigore
 presentazione dei conti conformemente al capitolo 4 per l’esercizio che inizia prima
 dell’entrata in vigore della presente ordinanza.
 
-46
-47
-48
-
 30
-
-RS 952.03
-Nuovo testo giusta il n. III 1 dell’O dell’11 mag. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Introdotto dal n. 11 dell’all. 1 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
-vigore dal 1° gen. 2016 (RU 2015 5413).
 
 O sulle banche
 
@@ -2455,8 +2463,8 @@ O sulle banche
 23.
 24.
 
-49
-50
+51
+52
 
 952.02
 
@@ -2486,8 +2494,8 @@ dei collaboratori,
 indicazione dei crediti e degli impegni nei confronti delle parti correlate,
 indicazione dei titolari di partecipazioni significative,
 indicazioni sulle proprie quote del capitale e sulla composizione del capitale proprio,
-indicazioni ai sensi dell’ordinanza del 20 novembre 201349 contro le retribuzioni abusive nelle società anonime quotate in borsa e dell’articolo
-663c capoverso 3 CO50 per le banche i cui titoli di partecipazione sono
+indicazioni ai sensi dell’ordinanza del 20 novembre 201351 contro le retribuzioni abusive nelle società anonime quotate in borsa e dell’articolo
+663c capoverso 3 CO52 per le banche i cui titoli di partecipazione sono
 quotati,
 presentazione della struttura delle scadenze degli strumenti finanziari,
 presentazione degli attivi e dei passivi, suddivisi in attivi e passivi nazionali ed esteri secondo il principio della localizzazione,
@@ -2543,9 +2551,9 @@ Allegato 2
 
 Modifica di altri atti legislativi
 Le ordinanze qui appresso sono modificate come segue:
-...51
+...53
 
-51
+53
 
 Le mod. possono essere consultate alla RU 2014 1269.
 
@@ -2555,7 +2563,7 @@ Le mod. possono essere consultate alla RU 2014 1269.
 
 Banche e casse di risparmio
 
-Allegato 352
+Allegato 354
 (art. 2 cpv. 2 e 3)
 
 Categorizzazione delle banche
@@ -2598,7 +2606,7 @@ Patrimoni gestiti
 Depositi privilegiati
 Fondi propri minimi
 
-52
+54
 
 38
 
