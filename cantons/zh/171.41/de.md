@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.41"
 title: "Verordnung über das kantonale Jugendparlament"
 lang: "de"
-version: "2017-05-01"
-source: "https://zh.odat.ch/cc/171.41-097.html"
+version: "2019-04-01"
+source: "https://zh.odat.ch/cc/171.41-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24044"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,7 +79,10 @@ Das Jugendparlament ist berechtigt, mindestens zweimal jährlich den grossen Rat
 
 ###### § 8 c. finanzielle Unterstützung
 
-<sup>1</sup> Die Direktion kann dem Jugendparlament Subventionen bis Fr. 10 000 pro Jahr ausrichten.
+<sup>1</sup> Die Direktion kann dem Jugendparlament Subventionen ausrichten:[^5]
+
+- a. für Projekte des Jugendparlaments bis Fr. 10 000,
+- b. für ein Sekretariat zur administrativen Unterstützung bis Fr. 15 000.
 
 <sup>2</sup> Das Jugendparlament erstattet der Direktion Bericht über die Verwendung der Subventionen.
 
@@ -97,3 +100,4 @@ Betreffen Rechtsänderungen die Anliegen von Jugendlichen im besonderen Mass, wi
 [^2]: Inkrafttreten: 1. Mai 2017.
 [^3]: LS 171.1.
 [^4]: LS 101.
+[^5]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 89; ABl 2019-01-11). In Kraft seit 1. April 2019.
