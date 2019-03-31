@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.53/versions/5350/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.53/versions/6278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du Höllbach
 
-du 12.10.1999 (version entrée en vigueur le 01.07.2014)
+du 12.10.1999 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -59,7 +59,7 @@ Arrête:
 
 ###### Art. 6
 
-<sup>1</sup> Le Service des forêts et de la faune est chargé de l'exécution du présent arrêté.
+<sup>1</sup> Le Service des forêts et de la nature est chargé de l'exécution du présent arrêté.
 
 <sup>2</sup> Cet arrêté entre en vigueur le 1<sup>er</sup> janvier 2000.
 
@@ -73,13 +73,14 @@ BL/AGS 1999 f 389 / d 396
 |---|---|---|---|---|
 | 12.10.1999 | Acte | acte de base | 01.01.2000 | BL/AGS 1999 f 389 / d 396 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 4 | modifié | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 5 | modifié | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 5 | modifié | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 5 | modifié | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 4 | abrogé | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 5 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 6 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -93,4 +94,5 @@ BL/AGS 1999 f 389 / d 396
 | Art. 5 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 5 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 5 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
-| Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

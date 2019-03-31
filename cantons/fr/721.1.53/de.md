@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.53/versions/5350/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.53/versions/6278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach
 
-vom 12.10.1999 (Fassung in Kraft getreten am 01.07.2014)
+vom 12.10.1999 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses Beschlusses beauftragt.
+<sup>1</sup> Das Amt für Wald und Natur wird mit dem Vollzug dieses Beschlusses beauftragt.
 
 <sup>2</sup> Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
 
@@ -73,13 +73,14 @@ BL/AGS 1999 f 389 / d 396
 |---|---|---|---|---|
 | 12.10.1999 | Erlass | Grunderlass | 01.01.2000 | BL/AGS 1999 f 389 / d 396 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 4 | geändert | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 5 | geändert | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 5 | geändert | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 5 | geändert | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 4 | aufgehoben | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 5 | aufgehoben | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 6 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -93,4 +94,5 @@ BL/AGS 1999 f 389 / d 396
 | Art. 5 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 5 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 5 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
-| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
