@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190101-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2019)
+du 4 avril 2007 (Etat le 1er avril 2019)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -133,7 +133,7 @@ c.
 
 la justification économique détaillée;
 
-Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
@@ -345,8 +345,7 @@ moins que la DGD n’ait autorisé une période de décompte différente.
 10
 11
 
-Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 Nouvelle teneur selon le ch. I de l’O du DFF du 4 août 2010, en vigueur depuis le
 1er sept. 2010 (RO 2010 3503).
@@ -803,9 +802,8 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
 Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
 (RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
 (RO 2016 4035), du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
-(RO 2017 6665), de la DGD du 23 août 2018 (RO 2018 3139 3141), du 24 oct. 2018
-(RO 2018 3813), du 22 nov. 2018 (RO 2018 4331) et du 4 déc. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4947).
+(RO 2017 6665), du 24 oct. 2018 (RO 2018 3813), du 4 déc. 2018 (RO 2018 4947) et du
+19 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 983).
 
 11
 
@@ -1216,21 +1214,21 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
@@ -1329,13 +1327,13 @@ exempt
 
 1.50
 
-3.50
+5.––
 
-3.50
+5.––
 
-4.––
+5.50
 
-3.50
+5.––
 
 20.—
 20.—
@@ -1530,9 +1528,9 @@ l’affouragement
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
-pour la fabrication de
-denrées alimentaires avec
-résidus pour
+pour la fabrication
+de denrées alimentaires
+avec résidus pour
 l’affouragement
 pour l’alimentation
 humaine sans résidus pour
@@ -1631,7 +1629,7 @@ Fr. par 100 kg
 brut
 
 10.—
-8.40
+9.60
 
 10.80
 10.—
@@ -3572,6 +3570,8 @@ Désignation de la marchandise
 
 6006.
 
+—.10
+
 21 00
 29 00
 
@@ -3619,6 +3619,8 @@ ration des métaux précieux
 Articles de bijouterie ou de joaillerie
 et leurs parties, en argent
 
+8.—
+
 11 90
 
 Articles de bijouterie ou de joaillerie
@@ -3626,6 +3628,17 @@ et leurs parties, en autres métaux
 précieux
 Articles d’orfèvrerie et leurs parties,
 en argent
+
+pour la fonte et la récupération des métaux précieux
+pour la fonte et la récupération des métaux précieux
+
+pour la fonte et la récupération des métaux précieux
+Articles d’orfèvrerie et leurs parties, pour la fonte et la récupération des méen autres métaux précieux
+taux précieux
+Autres ouvrages en argent, même doré pour la fonte et la récupéou platiné
+ration des métaux précieux
+
+8.—
 
 6210.
 6307.
@@ -3667,8 +3680,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-—.10
-
 40.—
 40.—
 40.—
@@ -3678,19 +3689,6 @@ brut
 8.—
 8.—
 8.—
-8.—
-
-pour la fonte et la récupération des métaux précieux
-pour la fonte et la récupération des métaux précieux
-
-8.—
-
-pour la fonte et la récupération des métaux précieux
-Articles d’orfèvrerie et leurs parties, pour la fonte et la récupération des méen autres métaux précieux
-taux précieux
-Autres ouvrages en argent, même doré pour la fonte et la récupéou platiné
-ration des métaux précieux
-
 8.—
 
 8.—
