@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.111"
 title: "Verordnung ILFD über die Planung der Jagdsaison 2018"
 lang: "fr"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.111/versions/5652/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.111/versions/5998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance DIAF concernant la planification de la chasse pour la saison 2018
 
 (OPlan 2018)
 
-du 29.06.2018 (version entrée en vigueur le 01.07.2018)
+du 29.06.2018 (version entrée en vigueur le 01.04.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -79,7 +79,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> La chasse du chamois est autorisée du 17 au 29 septembre 2018 ainsi que durant trois samedis supplémentaires (15 septembre, 6 octobre et 13 octobre 2018) (art. 59 OCha).
 
-<sup>2</sup> Le Service des forêts et de la faune (ci-après: le Service) désigne, par tirage au sort, les chasseurs et chasseuses autorisés à participer à la chasse du chamois (permis A). La procédure de désignation des chasseurs et chasseuses autorisés à participer à la chasse spéciale selon l'article 60 OCha s'applique.
+<sup>2</sup> Le Service des forêts et de la nature (ci-après: le Service) désigne, par tirage au sort, les chasseurs et chasseuses autorisés à participer à la chasse du chamois (permis A). La procédure de désignation des chasseurs et chasseuses autorisés à participer à la chasse spéciale selon l'article 60 OCha s'applique.
 
 <sup>3</sup> La période de chasse spéciale du chamois et la procédure de désignation des participants sont définies à l'article 60 OCha.
 
@@ -425,9 +425,11 @@ Dans cette réserve partielle, seule la chasse du sanglier est autorisée, penda
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 29.06.2018 | Acte | acte de base | 01.07.2018 | 2018_052 |
+| 02.04.2019 | Art. 6 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.06.2018 | 01.07.2018 | 2018_052 |
+| Art. 6 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

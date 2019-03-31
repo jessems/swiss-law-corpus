@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.111"
 title: "Verordnung ILFD über die Planung der Jagdsaison 2018"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.111/versions/5652/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.111/versions/5998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung ILFD über die Planung der Jagdsaison 2018
 
 (PlanV 2018)
 
-vom 29.06.2018 (Fassung in Kraft getreten am 01.07.2018)
+vom 29.06.2018 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Die Jagd auf die Gämse ist vom 17. bis 29. September 2018 sowie an drei zusätzlichen Samstagen (15. September, 6. Oktober und 13. Oktober 2018) erlaubt (Art. 59 JaV).
 
-<sup>2</sup> Das Amt für Wald, Wild und Fischerei (das Amt) bestimmt durch Auslosung die Jägerinnen und Jäger, die an der Jagd auf die Gämse teilnehmen dürfen (Patent A). Das Verfahren zur Bestimmung der Jägerinnen und Jäger, die an der Spezialjagd nach Artikel 60 JaV teilnehmen dürfen, wird angewendet.
+<sup>2</sup> Das Amt für Wald und Natur (das Amt) bestimmt durch Auslosung die Jägerinnen und Jäger, die an der Jagd auf die Gämse teilnehmen dürfen (Patent A). Das Verfahren zur Bestimmung der Jägerinnen und Jäger, die an der Spezialjagd nach Artikel 60 JaV teilnehmen dürfen, wird angewendet.
 
 <sup>3</sup> Der Zeitraum für die Spezialjagd auf die Gämse und das Bezeichnungsverfahren der Teilnehmer werden in Artikel 60 JaV festgelegt.
 
@@ -423,9 +423,11 @@ In diesem Teilschutzgebiet ist nur die Jagd auf das Wildschwein während der Jag
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 29.06.2018 | Erlass | Grunderlass | 01.07.2018 | 2018_052 |
+| 02.04.2019 | Art. 6 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.06.2018 | 01.07.2018 | 2018_052 |
+| Art. 6 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
