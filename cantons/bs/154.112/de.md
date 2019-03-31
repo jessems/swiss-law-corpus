@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.112"
 title: "Personalreglement der Gerichte"
 lang: "de"
-version: "2018-06-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/4451/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/4762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalreglement der Gerichte
 
-Vom 15. Mai 2017 (Stand 21. Juni 2018)
+Vom 15. Mai 2017 (Stand 1. April 2019)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Grundsatz
 
-<sup>1</sup> Die personalrechtlichen Erlasse des Regierungsrats gelten auch für das Gerichtspersonal, sofern nicht besondere Regelungen des Gerichtsrats oder der einzelnen Gerichte bestehen. Dasselbe gilt für die Reglemente, Richtlinien und Weisungen etc. des Zentralen Personaldienstes.
+<sup>1</sup> Die personalrechtlichen Erlasse des Regierungsrats gelten auch für das Gerichtspersonal, sofern nicht besondere Regelungen des Gerichtsrats oder der einzelnen Gerichte bestehen. Dasselbe gilt für die Reglemente, Richtlinien und Weisungen etc. des Zentralen Personaldienstes[^3].
 
 ###### § 3 Sozialpartnerschaftliche Zusammenarbeit
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### § 6 Personaladministration
 
-<sup>1</sup> Der Gerichtsrat sorgt dafür, dass die Personaladministration für die Gerichte durch eine departementale Personalabteilung der Verwaltung in Zusammenarbeit mit dem Zentralen Personaldienst übernommen wird.
+<sup>1</sup> Der Gerichtsrat sorgt dafür, dass die Personaladministration für die Gerichte durch eine departementale Personalabteilung der Verwaltung in Zusammenarbeit mit dem Zentralen Personaldienst[^4] übernommen wird.
 
 <sup>2</sup> Die departementale Personalabteilung hat ausserdem die Aufgaben gemäss §§ 11 und 12 Abs. 1 Satz 1 der Verordnung über die Personaldienste des Kantons Basel-Stadt (Human Resources Management-Verordnung) vom 25. Januar 2005. Für die Einhaltung der personalrechtlichen Regeln sind die einzelnen Gerichte verantwortlich.
 
@@ -81,6 +81,18 @@ beschliesst:
 
 <sup>1</sup> Die Präsidentinnen und Präsidenten, die Richterinnen und Richter, Gerichtsschreiberinnen und Gerichtsschreiber sowie weitere an der Beratung des Gerichts beteiligte Personen wie insbesondere Volontärinnen und Volontäre haben sich in Verhandlungen und bei der Eröffnung von Entscheiden in Anwesenheit der Parteien oder der Öffentlichkeit dem Tragen sichtbarer religiöser Symbole zu enthalten.
 
+###### § 8b \* Beschäftigung im Stundenlohn
+
+<sup>1</sup> Ohne festes Pensum und Beschäftigungsanspruch unregelmässig beschäftigte Mitarbeiterinnen und Mitarbeiter werden auf der Basis der geleisteten Stunden entschädigt.
+
+<sup>2</sup> Der Ansatz richtet sich nach der Einreihung der ausgeübten Funktion und der Erfahrung der Mitarbeiterin oder des Mitarbeiters, wobei dem fehlenden Beschäftigungsanspruch mit einem angemessenen Zuschlag Rechnung getragen wird. Ferienentschädigung und 13. Monatslohn werden pro rata temporis entrichtet.
+
+<sup>3</sup> Die Gerichte legen die Ansätze mit einer vom Gerichtsrat zu genehmigenden Richtlinie fest.
+
+###### § 8c \* Protokollführende Personen an Sitzungen der Einzelrichterinnen oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht
+
+<sup>1</sup> Das Appellationsgericht legt die Entschädigung der protokollführenden Personen an den Sitzungen der Einzelrichterinnen oder Einzelrichter für Zwangsmassnahmen im Ausländerrecht sowie die Entschädigung für einen entsprechenden Bereitschaftsdienst mit einer vom Gerichtsrat zu genehmigenden Richtlinie fest.
+
 # 4. Instanzenzug
 
 ###### § 9 Anfechtung von Verfügungen
@@ -101,6 +113,8 @@ KB 07.10.2017
 | 16.04.2018 | 21.06.2018 | § 1 Abs. 2 | geändert | KB 16.06.2018 |
 | 16.04.2018 | 21.06.2018 | Titel 3. | eingefügt | KB 16.06.2018 |
 | 16.04.2018 | 21.06.2018 | § 8a | eingefügt | KB 16.06.2018 |
+| 25.02.2019 | 01.04.2019 | § 8b | eingefügt | KB 27.03.2019 |
+| 25.02.2019 | 01.04.2019 | § 8c | eingefügt | KB 27.03.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -110,6 +124,10 @@ KB 07.10.2017
 | § 1 Abs. 2 | 16.04.2018 | 21.06.2018 | geändert | KB 16.06.2018 |
 | Titel 3. | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
 | § 8a | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
+| § 8b | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
+| § 8c | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
 
 [^1]: SG 154.100.
 [^2]: SG 162.100.
+[^3]: § 2: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^4]: § 6 Abs. 1: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
