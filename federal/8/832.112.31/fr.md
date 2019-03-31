@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190301-fr-xml-1.xml"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> mars 2019)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> avril 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1618,6 +1618,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 | Pharmacothérapie de la médecine traditionnelle chinoise | Oui |  | 1.7.1999/ 1.1.2005/ 1.7.2005/ 1.1.2012/ 1.8.2016/ 1.8.2017 |
 | Homéopathie classique uniciste | Oui |  | 1.7.1999/ 1.1.2005/ 1.7.2005/ 1.1.2012/ 1.8.2016/ 1.8.2017 |
 | Phytothérapie | Oui |  | 1.7.1999/ 1.1.2005/ 1.7.2005/ 1.1.2012/ 1.8.2017 |
+| Thérapie neurale selon Huneke | Non |  | 1.7.1999/ 1.1.2005/ 1.7.2005/ 1.7.1999/ 1.1.2012/ 1.7.2012 |
 | 11 Réadaptation |  |  |  |
 | Réadaptation hospitalière | Oui | Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. | 1.1.2003 |
 | Réadaptation des patients souffrant de maladies cardio-vasculaires ou de diabète |  | Prise en charge uniquement si l’assureur-maladie a donné préalablement une garantie spéciale après avoir consulté le médecin-conseil. La réadaptation en cas de diagnostic principal d’une maladie artérielle périphérique (MAP) et de diabète a lieu sous forme ambulatoire. La rééducation cardio-vasculaire peut faire l’objet d’un traitement ambulatoire ou hospitalier. Les critères suivants plaident en faveur d’un traitement hospitalier:– un risque cardiaque élevé– une insuffisance myocardique– une comorbidité (diabète sucré, COPD, etc.). La durée du traitement ambulatoire est de 2 à 6 mois selon l’intensité du traitement requis. La durée du traitement hospitalier est en règle générale de 4 semaines, mais peut être, dans des cas simples, réduite à 2 ou 3 semaines. La réadaptation est pratiquée dans une institution dirigée par un médecin. Le déroulement du programme, le personnel et l’infrastructure doivent correspondre aux exigences suivantes: Réadaptation cardiaque: profil indiqué par le Groupe de travail pour la réhabilitation cardiaque de la Société suisse de cardiologie (GSRC, pour des cliniques de réhabilitation /institutions reconnues officiellement par le GSRC) le 15 mars 2011[^311]. Réadaptation en cas de MAP: profil indiqué par la Société suisse d’angiologie le 5 mars 2009[^312]. Réadaptation en cas de diabète: profil indiqué par la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010[^313]. | 12.5.1977/ 1.1.1997/ 1.1.2000/ 1.1.2003/ 1.1.2009/ 1.7.2009/ 1.1.2010/ 1.7.2011 1.1.2013 |
@@ -1981,14 +1982,14 @@ Annexe 4
 [^160]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
 [^161]: Introduit par le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3581).
 [^162]: RS 832.10
-[^163]: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et tarifs > Liste des moyens et appareils (LiMA).
+[^163]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des moyens et appareils (LiMA).
 [^164]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne.
 [^165]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
 [^166]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 3581).
 [^167]: Nouvelle teneur selon le ch. I de l’O du DFI du 3 juil. 1996, en vigueur depuis le 1er oct. 1996 (RO 1996 2430).
 [^168]: RS 832.10
 [^169]: Nouvelle teneur selon le ch. I de l’O du DFI du 10 juil. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2546).
-[^170]: www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
+[^170]: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
 [^171]: La liste peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne
 [^172]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6487).
 [^173]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
