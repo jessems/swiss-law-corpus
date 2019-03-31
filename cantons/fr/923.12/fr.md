@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2019, 2020 und 2021"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/22969/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
 
 923.12
-Règlement
-du 13 novembre 2018
+Règlement concernant l’exercice de la pêche concédé par
+permis en 2019, 2020 et 2021 (RPêche)
+du 13.11.2018 (version entrée en vigueur le 01.04.2019)
 
-concernant l’exercice de la pêche concédé par permis en
-2019, 2020 et 2021 (RPêche)
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 21 juin 1991 sur la pêche et son ordonnance
 d’exécution du 24 novembre 1993 ;
@@ -43,6 +42,9 @@ affectés à l’élevage, de ceux sans affectation à la pêche ainsi que des l
 de Morat et de Neuchâtel.
 2 Il régit également la capture, dans ces eaux, des poissons destinés à servir
 d’appâts ainsi que des écrevisses.
+3 Les eaux dans lesquelles la pêche n’est pas ouverte pour des raisons de
+santé publique sont des eaux sans affectation à la pêche. L’usage de ces
+eaux est notamment soumis à la loi sur le domaine public.
 
 1
 
@@ -50,10 +52,6 @@ Exercice de la pêche concédé par permis – R
 
 923.12
 
-3 Les eaux dans lesquelles la pêche n’est pas ouverte pour des raisons de
-
-santé publique sont des eaux sans affectation à la pêche. L’usage de ces
-eaux est notamment soumis à la loi sur le domaine public.
 CHAPITRE 2
 Concession du droit de pêche
 Art. 2
@@ -104,6 +102,11 @@ hors des périodes définies par le Chapitre 6 du présent règlement ;
 de la rive ou d’une embarcation ;
 au moyen des engins autorisés selon le Chapitre 8 du présent
 règlement ;
+l’adulte ne peut avoir simultanément sous sa surveillance plus de
+trois personnes mineures de moins de 16 ans ;
+
+–
+
 2
 
 Exercice de la pêche concédé par permis – R
@@ -112,9 +115,7 @@ Exercice de la pêche concédé par permis – R
 
 –
 
-l’adulte ne peut avoir simultanément sous sa surveillance plus de
-trois personnes mineures de moins de 16 ans ;
-– le groupe ainsi formé ne peut capturer, par jour, plus de poissons
+le groupe ainsi formé ne peut capturer, par jour, plus de poissons
 que la personne adulte n’est elle-même autorisée à conserver
 (art. 24 du présent règlement) ;
 – ce groupe ne peut pêcher qu’avec le nombre d’engins autorisés au
@@ -1064,14 +1065,12 @@ de 08 h 00 à 17 h 00.
 
 Sarine limitrophe du canton de Berne, la Singine froide et la Singine
 limitrophe du canton de Berne, les heures de pêche sont les suivantes :
-
 a) durant la période de l’heure d’été : de 5 à 24 heures ;
+
 b) durant la période de l’heure d’hiver : de 6 à 20 heures.
-une demi-heure après la fermeture jusqu’à une demi-heure avant
+3 Dès une demi-heure après la fermeture jusqu’à une demi-heure avant
 l’ouverture de la pêche, il est interdit d’avoir des engins montés sur
 l’embarcation ou sur la rive.
-3 Dès
-
 CHAPITRE 7
 Tailles de capture et limitation du nombre des captures
 Art. 23
@@ -1613,11 +1612,8 @@ Les personnes qui ont acquis de 2004 à 2008 un permis annuel ou un demipermis s
 ou pêcheuses ayant acquis les connaissances suffisantes (SaNa) en vertu de
 l’article 5a OLFP.
 Art. 45
-
 Contamination aux PCB (PolyChloroBiphényles)
-
 1 Les directives et recommandations en matière de santé publique et de
-
 consommation émanant de la Direction de la santé et des affaires sociales et
 de la Direction des institutions, de l’agriculture et des forêts relatives à la
 remise à des tiers de poissons et à leur consommation demeurent réservées
@@ -2520,3 +2516,76 @@ dans les eaux (art. 35 LPêche)
 150.–
 
 37
+
+923.12
+
+Exercice de la pêche concédé par permis – R
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+Type de modification
+
+13.11.2018
+07.12.2018
+02.04.2019
+02.04.2019
+
+Acte
+Art.20
+Art.3
+Art.10
+
+acte de base
+modifié
+modifié
+modifié
+
+Entrée en
+vigueur
+01.01.2019
+01.01.2019
+01.04.2019
+01.04.2019
+
+Source (ROF depuis 2002)
+2018_098
+2018_098a
+2019_023
+2019_023
+
+Tableau des modifications – Par article
+Elément touché
+
+Type de modification Adoption
+
+Acte
+Art.3
+Art.10
+Art.20
+
+acte de base
+modifié
+modifié
+modifié
+
+13.11.2018
+02.04.2019
+02.04.2019
+07.12.2018
+
+Entrée en
+vigueur
+01.01.2019
+01.04.2019
+01.04.2019
+01.01.2019
+
+Source (ROF depuis 2002)
+2018_098
+2019_023
+2019_023
+2018_098a
+
+38
