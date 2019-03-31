@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Ordinanza del 22 marzo 2017 sugli aiuti finanziari per la cartella informatizzata del paziente (OFCIP)"
 short: "OFCIP"
 lang: "it"
-version: "2017-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del paziente
 816.12
 
 (OFCIP)
-del 22 marzo 2017 (Stato 16 maggio 2017)
+del 22 marzo 2017 (Stato 1° aprile 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22 capoverso 3 della legge federale del 19 giugno 20151
@@ -166,12 +166,12 @@ paziente.
 2 Le comunità nonché le comunità di riferimento che non soddisfano le condizioni
 
 del capoverso 1 ricevono un importo massimo di 300 000 franchi.
-Art. 9
+Art. 93
 
 Componente variabile
 
 Le comunità di riferimento di cui all’articolo 8 capoverso 1 ricevono, oltre all’importo di cui all’articolo 8 capoverso 1, due franchi per ogni abitante nel loro bacino
-di utenza, ma al massimo quattro milioni di franchi.
+di utenza, ma al massimo otto milioni di franchi.
 Art. 10
 
 Ordine di priorità
@@ -186,6 +186,9 @@ Art. 11
 Domanda
 
 La domanda di aiuto finanziario deve contenere le seguenti indicazioni:
+
+3
+
 a.
 
 la prevista composizione della comunità o della comunità di riferimento;
@@ -207,6 +210,9 @@ finanziamento per i primi sei anni di esercizio della comunità o della comunit�
 e.
 
 una prova dell’importo del cofinanziamento concesso o assicurato dai Cantoni o da terzi.
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore il 1° apr. 2019
+(RU 2019 939).
 
 3
 
@@ -291,7 +297,7 @@ sull’organizzazione strutturale e funzionale e i documenti per la formazione i
 alla costituzione e la rispettiva infrastruttura;
 1.1.4 la formazione dei professionisti della salute sull’impiego della cartella informatizzata del paziente nonché la costituzione di un servizio di
 assistenza per i professionisti della salute;
-1.1.5 la costituzione del sistema di gestione della protezione e della sicurezza dei dati (art. 12 dell’O del 22 marzo 20173 sulla cartella informatizzata del paziente).
+1.1.5 la costituzione del sistema di gestione della protezione e della sicurezza dei dati (art. 12 dell’O del 22 marzo 20174 sulla cartella informatizzata del paziente).
 
 1.2
 
@@ -315,7 +321,7 @@ d’identificazione del paziente;
 2.1.2 dell’elenco dei professionisti della salute che sono autorizzati a trattare i dati della cartella informatizzata del paziente;
 2.1.3 del punto di accesso per la comunicazione intercomunitaria;
 
-3
+4
 
 RS 816.11
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Verordnung vom 22. März 2017 über die Finanzhilfen für das elektronische Patientendossier (EPDFV)"
 short: "EPDFV"
 lang: "de"
-version: "2017-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Patientendossier
 816.12
 
 (EPDFV)
-vom 22. März 2017 (Stand am 16. Mai 2017)
+vom 22. März 2017 (Stand am 1. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 Absatz 3 des Bundesgesetzes vom 19. Juni 20151
@@ -170,13 +170,13 @@ Patientendossier zu eröffnen.
 
 Betrag von höchstens 300 000 Franken erhalten Gemeinschaften sowie
 Stammgemeinschaften, die die Voraussetzungen nach Absatz 1 nicht erfüllen.
-Art. 9
+Art. 93
 
 Variable Komponente
 
 Stammgemeinschaften nach Artikel 8 Absatz 1 erhalten zusätzlich zum Betrag nach
 Artikel 8 Absatz 1 pro Einwohnerin und Einwohner in ihrem Einzugsgebiet zwei
-Franken, höchstens aber vier Millionen Franken.
+Franken, höchstens aber acht Millionen Franken.
 Art. 10
 
 Prioritätenliste
@@ -192,6 +192,9 @@ Art. 11
 Gesuch
 
 Das Gesuch um Finanzhilfen muss folgende Angaben enthalten:
+
+3
+
 a.
 
 die geplante Zusammensetzung der Gemeinschaft oder Stammgemeinschaft;
@@ -211,16 +214,19 @@ d.
 eine detaillierte Darstellung der Kosten für den Aufbau und ein Finanzierungskonzept für die ersten sechs Betriebsjahre der Gemeinschaft oder
 Stammgemeinschaft;
 
-e.
+Fassung gemäss Ziff. I der V vom 8. März 2019, in Kraft seit 1. April 2019
+(AS 2019 939).
 
-einen Nachweis über die Höhe der geleisteten oder zugesicherten Mitfinanzierung durch die Kantone oder Dritte.
 3
 
 816.12
+e.
+
 Art. 12
 
 Patientendossier
 
+einen Nachweis über die Höhe der geleisteten oder zugesicherten Mitfinanzierung durch die Kantone oder Dritte.
 Behandlung der Gesuche
 
 1 Das BAG kann verlangen, dass Gesuche mit anderen Vorhaben koordiniert wer-
@@ -300,7 +306,7 @@ Stammgemeinschaft wichtigen Grundlagen, namentlich Dokumentation der Aufbau- und
 oder Stammgemeinschaft, insbesondere für das zum Aufbau notwendige Personal sowie die entsprechende Infrastruktur;
 1.1.4 die Schulung von Gesundheitsfachpersonen im Umgang mit dem
 elektronischen Patientendossier sowie den Aufbau einer Kontaktstelle für Gesundheitsfachpersonen;
-1.1.5 den Aufbau des Datenschutz- und Datensicherheitsmanagementsystems (Art. 12 der V vom 22. März 20173 über das elektronische
+1.1.5 den Aufbau des Datenschutz- und Datensicherheitsmanagementsystems (Art. 12 der V vom 22. März 20174 über das elektronische
 Patientendossier).
 
 1.2
@@ -324,7 +330,7 @@ den Primärsystemen verwendeten lokalen Identifikatoren eines Patienten oder ein
 2.1.2 des Verzeichnisses der Gesundheitsfachpersonen, die Daten des
 elektronischen Patientendossiers bearbeiten dürfen;
 
-3
+4
 
 SR 816.11
 
