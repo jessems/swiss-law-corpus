@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "903.1"
 title: "Gesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31601/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/31603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6501"
 format: "pdf"
 ---
 
 903.1
 Gesetz über die wirtschaftliche Landesversorgung (WLG)
-vom 09.02.2012 (Fassung in Kraft getreten am 01.01.2013)
+vom 09.02.2012 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche
@@ -29,8 +29,8 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Dieses Gesetz will im Kanton die Anwendung der Massnahmen des Bundes im Bereich der Landesversorgung mit lebenswichtigen Gütern und
-Dienstleistungen sicherstellen.
+Dieses Gesetz will im Kanton die Anwendung der Massnahmen des Bundes
+im Bereich der Landesversorgung mit lebenswichtigen Gütern und Dienstleistungen sicherstellen.
 2
 Es regelt namentlich die Organisation, die Ausbildung und den Einsatz der
 Struktur, die errichtet wird, um die Versorgung des Kantons sicherzustellen,
@@ -62,7 +62,7 @@ Staatskanzlei
 Die Staatskanzlei informiert die Bevölkerung über die vom kantonalen Organ getroffenen Massnahmen und stützt sich dabei auf die Angaben, die sie
 von diesem Organ erhält.
 2
-Um eine möglichst flächendeckende Information zu gewährleisten, übermittelt die Staatskanzlei die Informationen über die üblichen Kommunikati onskanäle auch an die Medien, die Gemeinden und die Dienststellen der
+Um eine möglichst flächendeckende Information zu gewährleisten, übermittelt die Staatskanzlei die Informationen über die üblichen Kommunikationskanäle auch an die Medien, die Gemeinden und die Dienststellen der
 Kantonsverwaltung.
 3
 Im Übrigen gilt die kantonale Gesetzgebung über die Information der Öffentlichkeit.
@@ -72,11 +72,11 @@ Gemeinden
 Die Gemeinden sind für die lokale Ausführung der Weisungen des Bundes
 und des Kantons im Bereich der wirtschaftlichen Landesversorgung zuständig.
 2
-Sie errichten eine Gemeindestelle für wirtschaftliche Landesversorgung.
-Sie ernennen eine verantwortliche Person und eine Stellvertreterin oder
-einen Stellvertreter.
+Sie errichten eine Gemeindestelle für wirtschaftliche Landesversorgung. Sie
+ernennen eine verantwortliche Person und eine Stellvertreterin oder einen
+Stellvertreter.
 3
-Die Gemeinden können in den von der Gemeindegesetzgebung vorgesehe nen Formen mit anderen Gemeinden zusammenarbeiten.
+Die Gemeinden können in den von der Gemeindegesetzgebung vorgesehenen Formen mit anderen Gemeinden zusammenarbeiten.
 Art. 6
 Partner
 1
@@ -88,8 +88,9 @@ d) Kantonsarztamt;
 e) Amt für Bevölkerungsschutz und Militär;
 f)
 Amt für Landwirtschaft;
-g) Amt für Wald, Jagd und Fischerei;
-h) Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin oder Kantonstierarzt;
+g) Amt für Wald und Natur;
+h) Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin
+oder Kantonstierarzt;
 i)
 Amt für Umwelt;
 j)
@@ -113,8 +114,7 @@ Art. 7
 Bevölkerungsschutz
 1
 Die Aufgaben des Kantons und der Gemeinden im Falle von Katastrophen,
-Not- oder Unfällen und grossen Schadenfällen werden in der kantonalen
-Gesetzgebung über den Bevölkerungsschutz geregelt.
+Not- oder Unfällen und grossen Schadenfällen werden in der kantonalen Gesetzgebung über den Bevölkerungsschutz geregelt.
 2
 
 Kantonales Organ für die wirtschaftliche Landesversorgung
@@ -124,7 +124,8 @@ Leitung und Zusammensetzung
 1
 Die Leiterin oder der Leiter des kantonalen Organs wird vom Staatsrat ernannt und regelt die Organisation der wirtschaftlichen Landesversorgung.
 2
-Diese Person bezeichnet anschliessend einen Führungsstab, der sie bei ihren Aufgaben unterstützt. Sie ernennt ausserdem eine Person, die dem Führungsstab vorsteht und die gegebenenfalls ihre Stellvertretung übernimmt.
+Diese Person bezeichnet anschliessend einen Führungsstab, der sie bei ihren
+Aufgaben unterstützt. Sie ernennt ausserdem eine Person, die dem Führungsstab vorsteht und die gegebenenfalls ihre Stellvertretung übernimmt.
 3
 Der Staatsrat bezeichnet die Dienststellen, die Teil des kantonalen Organs
 sind, sowie deren Vertreterinnen und Vertreter.
@@ -132,11 +133,12 @@ Art. 9
 Aufgaben
 1
 Das kantonale Organ hat insbesondere folgende Aufgaben:
-a) Es sorgt für eine ständige Bereitschaft und eine Organisation, mit de nen die wirtschaftliche Landesversorgung garantiert werden kann.
+a) Es sorgt für eine ständige Bereitschaft und eine Organisation, mit denen
+die wirtschaftliche Landesversorgung garantiert werden kann.
 b) Es stellt die Ausbildung der kantonalen Partner und der verantwortlichen Personen in den Gemeinden sicher.
-c) Es sorgt dafür, dass die erforderlichen Strukturen in den Gemeinden
-geschaffen werden.
-d) Es führt auf kantonaler Ebene die Massnahmen des Bundes im Bereich der wirtschaftlichen Landesversorgung aus.
+c) Es sorgt dafür, dass die erforderlichen Strukturen in den Gemeinden geschaffen werden.
+d) Es führt auf kantonaler Ebene die Massnahmen des Bundes im Bereich
+der wirtschaftlichen Landesversorgung aus.
 e) Es koordiniert und überwacht die Tätigkeit der Dienststellen der
 Kantonsverwaltung und der betroffenen Partner.
 f)
@@ -144,7 +146,7 @@ Es schlägt dem Staatsrat Massnahmen vor, mit denen die Massnahmen
 des Bundes besser ausgeführt werden können.
 2
 In normaler Lage trifft sich das kantonale Organ mindestens ein Mal pro
-Jahr. In ausserordentlicher Lage kann es zum ständigen Organ werden, dessen Funktionen bis zur Wiederherstellung der normalen Lage bestehen blei ben können.
+Jahr. In ausserordentlicher Lage kann es zum ständigen Organ werden, dessen Funktionen bis zur Wiederherstellung der normalen Lage bestehen bleiben können.
 3
 
 903.1
@@ -154,27 +156,27 @@ Wirtschaftliche Landesversorgung – G
 Art. 10
 Mittel
 1
-Der Staatsrat stellt dem kantonalen Organ alle notwendigen personellen
-und materiellen Mittel zur Verfügung, damit es seinen Auftrag erfüllen
-kann.
+Der Staatsrat stellt dem kantonalen Organ alle notwendigen personellen und
+materiellen Mittel zur Verfügung, damit es seinen Auftrag erfüllen kann.
 2
 Falls es die Situation verlangt, kann das kantonale Organ bewegliches oder
 unbewegliches Vermögen requirieren. Die Entschädigung der Anspruchsberechtigten richtet sich nach der einschlägigen Gesetzgebung des Bundes.
 3
-Das kantonale Organ kann die Hilfe anderer Kantone oder des Bundes annehmen oder anfordern, falls der Kanton die Krisensituation nicht alleine
-mit den zur Verfügung stehenden Mitteln bewältigen kann und soweit dies
-vom Bundesrecht vorgesehen ist.
+Das kantonale Organ kann die Hilfe anderer Kantone oder des Bundes annehmen oder anfordern, falls der Kanton die Krisensituation nicht alleine mit
+den zur Verfügung stehenden Mitteln bewältigen kann und soweit dies vom
+Bundesrecht vorgesehen ist.
 Art. 11
 Ausbildung
 1
-Die Mitglieder des kantonalen Organs sind verpflichtet, an Weiterbildun gen teilzunehmen, insbesondere an jenen, die von den zuständigen Bundesorganen erteilt werden.
+Die Mitglieder des kantonalen Organs sind verpflichtet, an Weiterbildungen
+teilzunehmen, insbesondere an jenen, die von den zuständigen Bundesorganen erteilt werden.
 Art. 12
 Finanzierung
 1
 In normaler Lage wird die Finanzierung, die zur Ausführung dieses Gesetzes benötigt wird, über das ordentliche Budget sichergestellt.
 2
-Zur Bewältigung einer Krisensituation kann der Staatsrat auf Sonderkredite zurückgreifen. Die Kosten werden definitiv auf Antrag der Direktion mit
-einem Staatsratsbeschluss beglichen.
+Zur Bewältigung einer Krisensituation kann der Staatsrat auf Sonderkredite
+zurückgreifen. Die Kosten werden definitiv auf Antrag der Direktion mit einem Staatsratsbeschluss beglichen.
 3
 
 Rechtsmittel und Strafverfolgung
@@ -185,8 +187,7 @@ Rechtsmittel
 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege angefochten
 werden.
 2
-Für Entscheide, die in ausserordentlichen Situationen getroffen werden,
-beträgt die Beschwerdefrist jedoch zehn Tage und die Beschwerde hat keine
+Für Entscheide, die in ausserordentlichen Situationen getroffen werden, beträgt die Beschwerdefrist jedoch zehn Tage und die Beschwerde hat keine
 aufschiebende Wirkung. Die Direktion entscheidet als letzte kantonale Instanz.
 3
 Die Beschwerde an die zuständige Bundesbehörde bleibt vorbehalten.
@@ -195,23 +196,21 @@ Strafverfolgung
 1
 Strafbare Handlungen gemäss der Bundesgesetzgebung werden nach dem
 Justizgesetz verfolgt und beurteilt.
+
 4
 
 903.1
 
 Wirtschaftliche Landesversorgung – G
 
-4
-
-Schlussbestimmung
-
+4 Schlussbestimmung
 Art. 15
 Inkrafttreten und Referendum
 1
 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 2)
 2
-Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-dem Finanzreferendum.
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
+Finanzreferendum.
 
 2)
 
@@ -222,43 +221,56 @@ Datum des Inkrafttretens: 1. Mai 2012 (StRB 03.04.2012).
 903.1
 
 Wirtschaftliche Landesversorgung – G
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.02.2012
 03.12.2012
+02.04.2019
 
 Berührtes Element
 Erlass
 Art. 6
+Art. 6 Abs. 1, g)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.05.2012
-2012_015
 01.01.2013
+01.04.2019
+
+Quelle (ASF seit 2002)
+2012_015
 2012_115
+2019_023
+
+Inkrafttreten
+01.05.2012
+01.01.2013
+01.04.2019
+
+Quelle (ASF seit 2002)
+2012_015
+2012_115
+2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 6
+Art. 6 Abs. 1, g)
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 
 Beschluss
 09.02.2012
 03.12.2012
+02.04.2019
 
 6
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.05.2012
-2012_015
-01.01.2013
-2012_115
