@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.17"
 title: "Beschluss über den Fonds für forstliche Investitionskredite"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.17/versions/5710/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.17/versions/6328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5112"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über den Fonds für forstliche Investitionskredite
 
-vom 20.11.1995 (Fassung in Kraft getreten am 01.01.2003)
+vom 20.11.1995 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Der Fonds wird von der Finanzverwaltung verwaltet. Die Federführung liegt beim Amt für Wald, Wild und Fischerei.
+<sup>1</sup> Der Fonds wird von der Finanzverwaltung verwaltet. Die Federführung liegt beim Amt für Wald und Natur.
 
 ###### Art. 6
 
@@ -75,25 +75,25 @@ beschliesst:
 
 ###### Art. 7
 
-<sup>1</sup> Der Gesuchsteller oder die Gesuchstellerin reicht das Gesuch bei der Forstkreisingenieurin oder dem Forstkreisingenieur ein; diese oder dieser prüft es und leitet es mit einer Stellungnahme an das Amt für Wald, Wild und Fischerei weiter.
+<sup>1</sup> Der Gesuchsteller oder die Gesuchstellerin reicht das Gesuch bei der Forstkreisingenieurin oder dem Forstkreisingenieur ein; diese oder dieser prüft es und leitet es mit einer Stellungnahme an das Amt für Wald und Natur weiter.
 
 ###### Art. 8
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei fällt den Entscheid über die Darlehensgewährung und deren Bedingungen.
+<sup>1</sup> Das Amt für Wald und Natur fällt den Entscheid über die Darlehensgewährung und deren Bedingungen.
 
-<sup>2</sup> Das Amt für Wald, Wild und Fischerei ist ebenfalls zuständig, ein Darlehen zurückzufordern.
+<sup>2</sup> Das Amt für Wald und Natur ist ebenfalls zuständig, ein Darlehen zurückzufordern.
 
 ###### Art. 9
 
 <sup>1</sup> Wer die in diesem Beschluss vorgesehene Hilfe begehrt, muss alle Auskünfte über den Gegenstand der Hilfe und über seine finanziellen Verhältnisse geben.
 
-<sup>2</sup> Wenn die Auskunftspflicht nicht eingehalten wird, kann das Amt für Wald, Wild und Fischerei die Hilfe verweigern oder bereits ausbezahlte Darlehen zurückfordern.
+<sup>2</sup> Wenn die Auskunftspflicht nicht eingehalten wird, kann das Amt für Wald und Natur die Hilfe verweigern oder bereits ausbezahlte Darlehen zurückfordern.
 
-<sup>3</sup> Wird das Amt für Wald, Wild und Fischerei durch ungenaue Angaben oder Verheimlichung irregeführt, so wird die Hilfe aufgehoben oder verweigert. Die ausbezahlten Beträge müssen samt einem Zins auf dem gewährten Darlehen zurückbezahlt werden.
+<sup>3</sup> Wird das Amt für Wald und Natur durch ungenaue Angaben oder Verheimlichung irregeführt, so wird die Hilfe aufgehoben oder verweigert. Die ausbezahlten Beträge müssen samt einem Zins auf dem gewährten Darlehen zurückbezahlt werden.
 
 ###### Art. 10
 
-<sup>1</sup> Die Empfängerin oder der Empfänger benachrichtigt das Amt für Wald, Wild und Fischerei, wenn sich der Zweck der Hilfe verändert hat und demzufolge nicht mehr mit der Zielsetzung dieses Beschlusses übereinstimmt.
+<sup>1</sup> Die Empfängerin oder der Empfänger benachrichtigt das Amt für Wald und Natur, wenn sich der Zweck der Hilfe verändert hat und demzufolge nicht mehr mit der Zielsetzung dieses Beschlusses übereinstimmt.
 
 <sup>2</sup> Die ausbezahlten Beträge müssen zurückbezahlt werden.
 
@@ -121,10 +121,17 @@ BL/AGS 1995 f 595 / d 594
 | 11.12.2001 | Art. 10 | geändert | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
+| 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 9 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 9 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 10 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -133,12 +140,19 @@ BL/AGS 1995 f 595 / d 594
 | Erlass | Grunderlass | 20.11.1995 | 01.11.1995 | BL/AGS 1995 f 595 / d 594 |
 | Art. 5 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 9 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
