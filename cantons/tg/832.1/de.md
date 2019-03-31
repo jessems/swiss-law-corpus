@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/90085/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/90087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.1
 
 Gesetz über die Krankenversicherung
-vom 25. Oktober 1995 (Stand 1. Januar 2014)
+vom 25. Oktober 1995 (Stand 1. April 2019)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -94,18 +94,15 @@ Krankenversicherungsgesetz (TG KVG)
 832.1
 
 Der Regierungsrat regelt die Berechtigung von Ausländern mit besonderem Status,
-insbesondere von Saisonniers oder Asylbewerbern.
+insbesondere von Niedergelassenen, Jahres- und Kurzaufenthaltern sowie Grenzgängern und Asylbewerbern. *
 5
 
 § 5
 Bemessung
 1 Die Prämienverbilligung wird für versicherte Personen in bescheidenen wirtschaftlichen Verhältnissen, die das 18. Altersjahr vollendet haben, nach Massgabe der einfachen Steuer zu 100 % zu folgenden Bruchteilen ausgerichtet: *
-1.
-bis zum Steuerbetrag von 400.– Franken vier Viertel;
-2.
-bis zum Steuerbetrag von 600.– Franken drei Viertel;
-3.
-bis zum Steuerbetrag von 800.– Franken zwei Viertel.
+1. * bis zum Steuerbetrag von 400 Franken vier Viertel;
+2. * bis zum Steuerbetrag von 600 Franken drei Viertel;
+3. * bis zum Steuerbetrag von 800 Franken zwei Viertel.
 2 Bemessungsgrundlage ist in der Regel die letzte rechtskräftige Einschätzung.
 3 Für quellensteuerpflichtige Personen wird der Quellensteuerbetrag entsprechend
 umgerechnet.
@@ -115,6 +112,8 @@ festgelegten Durchschnittsprämie für Kinder ausgerichtet: *
 1. * bis zum Steuerbetrag von 800.– Franken 80 %;
 2. * bis zum Steuerbetrag von 1 600.– Franken 50 %.
 5 Für Kinder, deren Eltern ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. *
+6 Für junge Erwachsene, die sich am Ende des Jahres, für welches die Prämienverbilligung geltend gemacht wird, in einer Ausbildung im Sinne des kantonalen Steuerrechts befunden haben, beträgt die Prämienverbilligung nach Massgabe der einfachen Steuer zu 100 % bis zu einem Steuerbetrag von 800 Franken 50 % der effekti ven Prämie, maximal jedoch 50 % der vom EDI festgelegten Durchschnittsprämie
+für junge Erwachsene. *
 § 6
 Sozialhilfe, Ergänzungsleistungen
 1 Personen, die das 18. Altersjahr vollendet haben und Sozialhilfe erhalten, wird eine
@@ -123,13 +122,6 @@ von § 5 Absatz 1 Ziffer 1 entspricht. *
 2 Versicherten Kindern bis zum vollendeten 18. Altersjahr, die Sozialhilfe erhalten,
 werden 80 % der Thurgauer Durchschnittsprämie für Kinder gemäss Verordnung des
 EDI entrichtet. *
-3 Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1) sowie deren Ausführungsbestimmungen ausgerichtet. *
-§ 7
-Ansätze
-1 Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligung fest. *
-1)
-
-SR 831.30
 
 3
 
@@ -137,6 +129,12 @@ SR 831.30
 
 Krankenversicherungsgesetz (TG KVG)
 
+Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1) sowie deren Ausführungsbestimmungen ausgerichtet. *
+3
+
+§ 7
+Ansätze
+1 Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligung fest. *
 § 8
 Höchstbetrag
 1 Die Prämienverbilligung wird höchstens bis zum Betrag der jährlich vom EDI für
@@ -157,22 +155,28 @@ zugunsten der Berechtigten. *
 § 11
 Kantons- und Gemeindebeiträge
 1 Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und
-Gemeinden entsprechen 75 % der Bundesbeiträge. Sie können unter Berücksichtigung der Finanzlage des Kantons mit dem Beschluss über den Voranschlag auf
-höchstens 65 % gekürzt werden. *
+Gemeinden werden jährlich vom Regierungsrat festgelegt und entsprechen 50 % bis
+75 % der Bundesbeiträge. *
 2 Die Beiträge für die Prämienverbilligung werden je hälftig vom Kanton und den
 Gemeinden aufgebracht. *
 § 12
 Rückforderung *
 1 Zu Unrecht ausgerichtete Beiträge für die Prämienverbilligung können zurückgefordert werden.
-2 Die Rückforderung verjährt innert zwei Jahren vom Zeitpunkt an gerechnet, in dem
-die zuständige Stelle vom Sachverhalt Kenntnis erhalten hat, spätestens nach fünf
-Jahren.
+
+1)
 
 4
+
+SR 831.30
 
 Krankenversicherungsgesetz (TG KVG)
 
 832.1
+
+Die Rückforderung verjährt innert zwei Jahren vom Zeitpunkt an gerechnet, in dem
+die zuständige Stelle vom Sachverhalt Kenntnis erhalten hat, spätestens nach fünf
+Jahren.
+2
 
 2.3. Rechtspflege *
 § 13
@@ -201,14 +205,6 @@ Kosten- und Leistungsausweis der Pflegeheime, Fakturierung
 Kosten für Leistungen der Akut- und Übergangspflege;
 2.
 Kosten für Pflegeleistungen;
-3.
-Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial;
-4.
-Kosten für Unterkunft und Verpflegung (Hotellerie);
-5.
-Kosten für Betreuung;
-6.
-Kosten für weitere Leistungen.
 
 1)
 
@@ -220,11 +216,18 @@ Kosten für weitere Leistungen.
 
 Krankenversicherungsgesetz (TG KVG)
 
-Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
+3.
+
+Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial;
+4.
+Kosten für Unterkunft und Verpflegung (Hotellerie);
+5.
+Kosten für Betreuung;
+6.
+Kosten für weitere Leistungen.
+2 Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
 und Rechnungsstellung sowie die Datenerhebung und Datenveröffentlichung.
 Betriebsbezogene Daten dürfen in nicht anonymisierter Form veröffentlicht werden.
-2
-
 § 17 *
 Restfinanzierung der Kosten für Pflegeleistungen
 1 Die Restfinanzierung gemäss Artikel 25a Absatz 5 KVG erfolgt in Form pauschalierter Normkostenbeiträge. Der Regierungsrat legt die Normkostenbeiträge differenziert nach dem Pflegebedarf fest. Für spezialisierte Leistungsangebote mit erhöhten Anforderungen an die Pflege kann er Zuschläge vorsehen.
@@ -490,7 +493,7 @@ in Kraft4).
 12
 
 SR 832.10
-Änderung bisherigen Rechtes, ABl. 2011, Seite 1557.
+Änderung bisherigen Rechtes, vgl. ABl. 27/2011 S. 1557.
 810.1
 In Kraft gesetzt auf den 1. Januar 1996.
 
@@ -508,11 +511,17 @@ Titel 2.
 § 2a
 Titel 2.1.
 Titel 2.2.
+§ 4 Abs. 5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 1, 1.
+§ 5 Abs. 1, 2.
+§ 5 Abs. 1, 3.
 § 5 Abs. 4
 § 5 Abs. 4, 1.
 § 5 Abs. 4, 2.
 § 5 Abs. 5
+§ 5 Abs. 6
 § 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
@@ -523,6 +532,7 @@ Titel 2.2.
 § 9 Abs. 4
 § 9 Abs. 5
 § 10
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 2
 § 12
@@ -536,13 +546,6 @@ Titel 3.1.
 § 19
 § 20
 § 21
-Titel 3.2.
-§ 22
-§ 23
-§ 24
-§ 25
-§ 26
-§ 27
 
 Beschluss
 25.10.1995
@@ -553,11 +556,17 @@ Beschluss
 12.06.2013
 15.09.2010
 15.09.2010
+05.12.2018
 30.06.2004
+05.12.2018
+05.12.2018
+05.12.2018
+05.12.2018
 12.06.2013
 12.06.2013
 12.06.2013
 12.06.2013
+05.12.2018
 12.06.2013
 12.06.2013
 12.06.2013
@@ -569,15 +578,9 @@ Beschluss
 17.12.1997
 12.06.2013
 12.06.2013
+05.12.2018
 12.06.2013
 17.12.1997
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
-15.09.2010
 15.09.2010
 15.09.2010
 15.09.2010
@@ -598,11 +601,17 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.01.2011
+01.04.2019
 01.01.2005
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -614,15 +623,9 @@ Inkrafttreten
 01.01.1998
 01.01.2014
 01.01.2014
+01.04.2019
 01.01.2014
 01.01.1998
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -645,6 +648,12 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -658,6 +667,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 Titel geändert
@@ -671,13 +681,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 Amtsblatt
 44/1995 6/1996
@@ -688,11 +691,17 @@ Amtsblatt
 25/2013
 38/2010
 38/2010
+50/2018
 26/2004
+50/2018
+50/2018
+50/2018
+50/2018
 25/2013
 25/2013
 25/2013
 25/2013
+50/2018
 25/2013
 25/2013
 25/2013
@@ -704,15 +713,9 @@ Amtsblatt
 51/1997
 25/2013
 25/2013
+50/2018
 25/2013
 51/1997
-38/2010
-38/2010
-38/2010
-38/2010
-38/2010
-38/2010
-38/2010
 38/2010
 38/2010
 38/2010
@@ -728,6 +731,13 @@ Amtsblatt
 
 832.1
 Element
+Titel 3.2.
+§ 22
+§ 23
+§ 24
+§ 25
+§ 26
+§ 27
 Titel 4.
 Titel 4.
 Titel 4.1.
@@ -760,6 +770,13 @@ Krankenversicherungsgesetz (TG KVG)
 
 Beschluss
 15.09.2010
+15.09.2010
+15.09.2010
+15.09.2010
+15.09.2010
+15.09.2010
+15.09.2010
+15.09.2010
 29.06.2011
 29.06.2011
 15.09.2010
@@ -786,6 +803,13 @@ Beschluss
 29.06.2011
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2012
 01.01.2012
@@ -814,6 +838,13 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -840,6 +871,13 @@ eingefügt
 eingefügt
 
 Amtsblatt
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
 38/2010
 27/2011
 27/2011
