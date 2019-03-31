@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "903.1"
 title: "Gesetz über die wirtschaftliche Landesversorgung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/903.1/versions/5663/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/903.1/versions/6014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6501"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'approvisionnement économique du pays
 
 (LAE)
 
-du 09.02.2012 (version entrée en vigueur le 01.01.2013)
+du 09.02.2012 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -75,7 +75,7 @@ Décrète:
 - d) le Service du médecin cantonal;
 - e) le Service de la protection de la population et des affaires militaires;
 - f) le Service de l'agriculture;
-- g) le Service des forêts et de la faune;
+- g) le Service des forêts et de la nature;
 - h) le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la vétérinaire cantonal-e;
 - i) le Service de l'environnement;
 - j) l'Office de la circulation et de la navigation;
@@ -159,6 +159,7 @@ Décrète:
 |---|---|---|---|---|
 | 09.02.2012 | Acte | acte de base | 01.05.2012 | 2012_015 |
 | 03.12.2012 | Art. 6 | modifié | 01.01.2013 | 2012_115 |
+| 02.04.2019 | Art. 6 al. 1, g) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -166,6 +167,7 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 09.02.2012 | 01.05.2012 | 2012_015 |
 | Art. 6 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 6 al. 1, g) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Actuellement: Direction de l'économie et de l'emploi.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> mai 2012 (ACE 03.04.2012).
