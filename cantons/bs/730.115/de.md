@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/19237/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/19240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 Ausführungsbestimmungen zur Bau- und
 Planungsverordnung 1) (ABPV)
-Vom 29. März 2018 (Stand 1. Mai 2018)
+Vom 29. März 2018 (Stand 1. April 2019)
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19.
-Dezember 2000 2)
+Dezember 2000 2),
 beschliesst:
 
 1. Zweck und Zuständigkeit
@@ -50,8 +50,7 @@ dem Bau- und Gastgewerbeinspektorat bezüglich der Ausnahmebewilligungserteilung
 Zuständigkeit
 
 Das Bau- und Gastgewerbeinspektorat koordiniert und leitet das
-Baubewilligungsverfahren sowie die Überwachung der Bauausführung
-bis zur Freigabe.
+Baubewilligungsverfahren sowie die Überwachung der Bauausführung bis zur Freigabe.
 2
 Das Bau- und Gastgewerbeinspektorat nimmt dabei insbesondere
 die folgenden Aufgaben wahr:
@@ -61,8 +60,7 @@ b)
 es nimmt die Baubegehren entgegen und prüft die Unterlagen auf Vollständigkeit;
 c)
 es entscheidet über die Art des Baubewilligungsverfahrens
-und über eine Publikation sowie die Art der Bekanntmachung
-der Baubegehren;
+und über eine Publikation sowie die Art der Bekanntmachung der Baubegehren;
 1
 
 1)
@@ -171,7 +169,9 @@ a)
 Beseitigung von Bauten und Anlagen, die nicht Gebäude
 oder Gebäudeteile sind;
 b)
-bauliche Änderungen im Gebäudeinneren, welche nicht zu einer Veränderung der brandschutzrelevanten baulichen Massnahmen sowie bei Wohnbauten nicht zu einer Verschlechterung der Belichtung und Belüftung führen;
+bauliche Änderungen im Gebäudeinneren, welche nicht zu
+einer Veränderung der brandschutzrelevanten baulichen
+Massnahmen sowie bei Wohnbauten nicht zu einer Verschlechterung der Belichtung und Belüftung führen;
 c)
 Unterhaltsarbeiten an Fassaden, Fenstern, Türen und Dächern sowie wärmetechnische Dachsanierungen in der Stadtund Dorfbild-Schutz- und Schonzone sowie an im Denkmalverzeichnis eingetragenen Bauten;
 d)
@@ -192,9 +192,7 @@ h)
 Solaranlagen auf Dächern in der Nummernzone, in der Zone
 für Nutzungen im öffentlichen Interesse, der Schonzone sowie von inventarisierten Objekten, wenn sie die Dachfläche
 im rechten Winkel um höchstens 20 cm überragen, von vorne
-und von oben gesehen nicht über die Dachfläche hinausragen,
-reflexionsarm ausgeführt werden und als kompakte Fläche
-zusammenhängen;
+und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
 i)
 Sonnenstoren in Schon- und Schutzzonen;
 j)
@@ -215,8 +213,7 @@ dass dem Vorhaben nichts entgegenstehe oder,
 b)
 dass die Voraussetzungen für das Meldeverfahren nicht erfüllt seien und für das Vorhaben ein Baubegehren einzureichen sei.
 3
-Sollte das Vorhaben Bedingungen und Auflagen erfordern, sind diese
-mittels Verfügung zu eröffnen.
+Sollte das Vorhaben Bedingungen und Auflagen erfordern, sind diese mittels Verfügung zu eröffnen.
 4
 Die Meldeformulare sind dem Bau- und Gastgewerbeinspektorat
 einschliesslich der notwendigen Planunterlagen einzureichen. Sind die
@@ -308,8 +305,8 @@ offene, nicht gewerbliche Schwimmbecken;
 g)
 Einfriedungen gemäss § 7 BPV über 1,20 m Höhe;
 h)
-Velounterstände und Kleinbauten in Vorgärten und innerhalb
-des Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit sie nicht gemäss § 14 dieser Bestimmungen bewilligungsfrei erstellt werden können;
+Velounterstände und Kleinbauten in Vorgärten und innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit sie nicht gemäss § 14 dieser Bestimmungen
+bewilligungsfrei erstellt werden können;
 i)
 Aushub und Terrainveränderungen bis 100 m² und 1,00 m
 Höhe in Bereichen mit geschützten Bäumen.
@@ -399,8 +396,7 @@ r)
 
 Kleinstbauten bis 1,00 m³ Rauminhalt;
 Fahnenmasten und Fahnen, die nicht zu Werbezwecken verwendet werden;
-Sonnenstoren an Gebäuden in Nummernzonen oder in Zonen
-im öffentlichen Interesse, sofern sie nicht mehr als 1,50 m
+Sonnenstoren an Gebäuden in Nummernzonen oder in Zonen im öffentlichen Interesse, sofern sie nicht mehr als 1,50 m
 über Allmend ragen;
 gemäss den Vorschriften von § 55 BPG in Vorgärten erstellte
 Velounterstände mit einer maximalen Grundfläche von 10 m²
@@ -462,9 +458,10 @@ Das Bau- und Gastgewerbeinspektorat führt eine Liste mit Berufen,
 welche es gemäss Abs. 2 hiervor anerkennt. Es macht sie öffentlich
 zugänglich und gibt sie auf Nachfrage ab.
 4
-Bei einem Wechsel während des Baubewilligungsverfahrens oder der
-Bauausführung hat die neue Projektverfasserin oder der neue Projektverfasser das Baubegehrensformular sowie die Eingabepläne zu unterzeichnen. Ab dem Zeitpunkt der Unterschrift mit Datumsangabe
-geht die damit verbundene Verantwortung auf die unterzeichnete Person über.
+Bei einem Wechsel während des Baubewilligungsverfahrens oder
+der Bauausführung hat die neue Projektverfasserin oder der neue
+Projektverfasser das Baubegehrensformular sowie die Eingabepläne
+zu unterzeichnen. Ab dem Zeitpunkt der Unterschrift mit Datumsangabe geht die damit verbundene Verantwortung auf die unterzeichnete Person über.
 1
 
 § 17
@@ -472,11 +469,13 @@ geht die damit verbundene Verantwortung auf die unterzeichnete Person über.
 Verantwortliche Fachpersonen
 
 Die Projektverfasserin oder der Projektverfasser übernimmt als verantwortliche Fachperson mit der Einreichung des Baubegehrens auch
-die Verantwortung für die Bauausführung, sofern dem Bau- und Gastgewerbeinspektorat nicht ausdrücklich etwas anderes mitgeteilt wird.
+die Verantwortung für die Bauausführung, sofern dem Bau- und
+Gastgewerbeinspektorat nicht ausdrücklich etwas anderes mitgeteilt
+wird.
 2
 Die Bauarbeiten sind durch eine einzige verantwortliche Fachperson
-zu leiten (§ 57 BPV). Die verantwortliche Fachperson trägt die Verantwortung für die Ausführung des bewilligten Vorhabens gemäss den
-Regeln der Baukunde.
+zu leiten (§ 57 BPV). Die verantwortliche Fachperson trägt die Verantwortung für die Ausführung des bewilligten Vorhabens gemäss
+den Regeln der Baukunde.
 3
 Bei einem Wechsel der verantwortlichen Fachperson gelten die Vorschriften wie bei einem Wechsel der Projektverfasserin oder des
 Projektverfassers gemäss § 16 Abs. 4 hiervor.
@@ -546,8 +545,9 @@ Bauten und Anlagen ist nur von der Bauherrschaft zu unterzeichnen.
 Besteht ein Baurecht an einem Grundstück, so ist die Unterschrift
 der Baurechtsnehmerin oder des Baurechtsnehmers erforderlich.
 3
-Besteht an einem Grundstück Stockwerkeigentum, verlangt das Bauund Gastgewerbeinspektorat einen Nachweis der Verwaltung, ob es
-sich um gemeinschaftliche Bauteile oder Einrichtungen handelt.
+Besteht an einem Grundstück Stockwerkeigentum, verlangt das
+Bau- und Gastgewerbeinspektorat einen Nachweis der Verwaltung,
+ob es sich um gemeinschaftliche Bauteile oder Einrichtungen handelt.
 Betrifft ein Baubegehren gemeinschaftliche Bauteile oder Einrichtungen, so muss das Baubegehren von einer von der Versammlung der
 Gemeinschaft der Stockwerkeigentümer ernannten bevollmächtigten
 Person oder allen Stockwerkeigentümern unterzeichnet sein. Das
@@ -565,14 +565,22 @@ Hochbauten
 
 Situationsgrundlagen
 
-Dem Baubegehren ist das Dokument «Situationsgrundlagen für Baugehren» des Grundbuch- und Vermessungsamtes im Original, Ausdruck maximal 3 Monate alt, beizulegen. Auf diesem Dokument dürfen keine Eintragungen vorgenommen werden.
+Dem Baubegehren ist das Dokument «Situationsgrundlagen für
+Baugehren» des Grundbuch- und Vermessungsamtes im Original,
+Ausdruck maximal 3 Monate alt, beizulegen. Auf diesem Dokument
+dürfen keine Eintragungen vorgenommen werden.
 2
-Neue Hausnummern sind im Grundbuchplan durch das Tiefbauamt,
-Abteilung Allmendverwaltung, eintragen zu lassen.
+… 4)
 3
-Hausnummern sind vor der Eingabe des Baubegehrens durch das
-Tiefbauamt, Abteilung Allmendverwaltung, auf einem Situationsplan
-zu bestätigen.
+Neue Hausnummerierungen und Änderungen von Hausnummern
+sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. 5)
+4
+Änderungen von Hausnummern aufgrund von Projektänderungen,
+Unterteilungen oder Zusammenlegungen von Bauten sowie aufgrund
+von Grenzmutationen und Strassenumbenennungen kann das Grundbuch- und Vermessungsamt anordnen. 6)
+5
+Die Grundeigentümerinnen und Grundeigentümer tragen die
+Kosten für die von ihnen verursachten Änderungen der Hausnummerierung. 7)
 1
 
 § 24
@@ -610,23 +618,32 @@ Raumaufteilung, die vorgesehenen Baustoffe, die Nutzungen und allfällige Zweck�
 und Neubepflanzungen, Energie- und Schallisolation und alle zur Beurteilung erforderliche Masse ersichtlich sein.
 1
 
-§ 26
-
-Massstab der Pläne
-
-Wenn nichts anderes bestimmt ist, sind alle Pläne im Massstab 1:100
-oder 1:50 einzureichen. Für Grundriss-, Schnitt- und Fassadenpläne ist
-der gleiche Massstab zu verwenden. Das Bau- und Gastgewerbeinspektorat kann bei besonders grossen oder kleinen Objekten andere
-Massstäbe zulassen oder vorschreiben.
-1
+Aufgehoben am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
+Fassung vom 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
+6)
+Eingefügt am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
+7)
+Eingefügt am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
+4)
+5)
 
 10
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-§ 27
+§ 26
 
 730.115
+
+Massstab der Pläne
+
+Wenn nichts anderes bestimmt ist, sind alle Pläne im Massstab 1:100
+oder 1:50 einzureichen. Für Grundriss-, Schnitt- und Fassadenpläne
+ist der gleiche Massstab zu verwenden. Das Bau- und Gastgewerbeinspektorat kann bei besonders grossen oder kleinen Objekten andere
+Massstäbe zulassen oder vorschreiben.
+1
+
+§ 27
 
 Format und Beschriftungen der Pläne
 
@@ -650,7 +667,6 @@ und dem Datum des Bauentscheides zu bezeichnen.
 Darstellungen der Bauteile und Pläne
 
 Die Eingabepläne sind gemäss der SIA-Norm 400 darzustellen.
-2
 Auf allen Plänen sind die nachfolgenden Bauteile und Beschriftungen wie folgt hervorzuheben:
 a)
 Bestehendes, das erhalten werden soll: mit grauer Farbe oder
@@ -660,20 +676,19 @@ Bestehendes, das entfernt werden soll: mit gelber Farbe;
 c)
 neue Bauteile oder Nutzungen: mit roter Farbe;
 d)
-in Austauschplänen sind zudem die Abweichungen gegenüber
-den Eingabeplänen mit blauer Farbe hervorzuheben.
+in Austauschplänen sind zudem die Abweichungen gegenüber den Eingabeplänen mit blauer Farbe hervorzuheben.
 3
 Bei Nutzungsänderungen ist die frühere Nutzung anzugeben.
 1
+2
 
 § 29
 
 Notwendige Angaben in Plänen
 
 Auf allen Plänen sind die Räume zu vermassen und ihre bestehende
-und neue Nutzung zu bezeichnen. Aus den Plänen müssen die Abmessungen namentlich von Aussenwänden und Trennbauteilen, Decken,
-Treppen, Korridoren, Dächern, Kaminen, Antennen sowie das lichte
-Mass der Türen mit Öffnungsrichtung ersichtlich sein.
+und neue Nutzung zu bezeichnen. Aus den Plänen müssen die Abmessungen namentlich von Aussenwänden und Trennbauteilen, Decken, Treppen, Korridoren, Dächern, Kaminen, Antennen sowie das
+lichte Mass der Türen mit Öffnungsrichtung ersichtlich sein.
 2
 Für alle Räume, die gesetzliches Licht benötigen, ist zusätzlich die
 Grundfläche und die Fläche der anrechenbaren Fenster anzugeben.
@@ -684,10 +699,6 @@ Grundfläche und die Fläche der anrechenbaren Fenster anzugeben.
 Angaben in den Schnitt- und Fassadenplänen
 
 In den Schnittplänen sind die Höhenkoten und das Profil der entsprechenden Zone sowie die Lichteinfallswinkel einzutragen.
-2
-In den Schnitt- und Fassadenplänen ist das gewachsene Terrain gestrichelt und das neue Terrain mit ausgezogenen Linien anzugeben.
-Beide Terrains sind mit Höhenkoten zu versehen. Die Terrainkoten
-müssen sich auf einen Höhenfixpunkt beziehen.
 1
 
 11
@@ -696,6 +707,10 @@ müssen sich auf einen Höhenfixpunkt beziehen.
 
 Hochbauten
 
+In den Schnitt- und Fassadenplänen ist das gewachsene Terrain gestrichelt und das neue Terrain mit ausgezogenen Linien anzugeben.
+Beide Terrains sind mit Höhenkoten zu versehen. Die Terrainkoten
+müssen sich auf einen Höhenfixpunkt beziehen.
+3
 In den Fassadenplänen sind die Anschlussfassaden der Nachbargebäude mindestens über die erste Fensterachse hinaus einzuzeichnen.
 Auf Antrag mitwirkender Behörden kann das Bau- und Gastgewerbeinspektorat die Angaben der vollständigen Nachbarfassaden verlangen.
 4
@@ -706,7 +721,7 @@ Bau- und Strassenlinien und an allen Parzellengrenzen sowie die Umgebungsgestalt
 5
 Für die Umgebungsgestaltung (Wege, Parkplätze, Grünflächen)
 kann auch ein separater Plan eingereicht werden.
-3
+2
 
 § 31
 
@@ -747,18 +762,19 @@ sowie der eventuelle Mutationsplan einzureichen.
 Wenn für Bauvorhaben Nachbargrundstücke dauerhaft baulich in
 Anspruch genommen werden, insbesondere bei Aussenwärmedämmungen, unwesentlichen Bauteilen sowie Erdankern ist das schriftliche Einverständnis der betroffenen Grundeigentümerin oder des
 betroffenen Grundeigentümers einzuholen.
-3
-Bei Anbauten bei Gebäudegruppen in der Zone 2a (§ 31 Abs. 2
-BPG) ist das schriftliche Einverständnis der entsprechenden Eigentümerin oder des entsprechenden Eigentümers einzuholen.
 1
 
 12
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-§ 35
-
 730.115
+
+Bei Anbauten bei Gebäudegruppen in der Zone 2a (§ 31 Abs. 2
+BPG) ist das schriftliche Einverständnis der entsprechenden Eigentümerin oder des entsprechenden Eigentümers einzuholen.
+3
+
+§ 35
 
 Ausführungspläne
 
@@ -775,11 +791,10 @@ Bei Neubauten sind die Bestimmungen der Tragwerksnormen SIA
 2
 Bei Neubauten, die der Verordnung über den Schutz von Störfällen
 (Störfallverordnung StFV) vom 27. Februar 1991 unterstehen, müssen
-Abweichungen von der Bauwerksklasse (BWK) III begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden
-nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261
-betreffend sekundärer Bauteile, Installationen und Einrichtungen, von
-denen eine Gefährdung für Personen und der Umwelt ausgeht, sind
-einzuhalten.
+Abweichungen von der Bauwerksklasse (BWK) III begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261
+betreffend sekundärer Bauteile, Installationen und Einrichtungen,
+von denen eine Gefährdung für Personen und der Umwelt ausgeht,
+sind einzuhalten.
 3
 Die Überprüfung bestehender Gebäude bezüglich Erdbeben erfolgt
 nach SIA-Norm 269/8.
@@ -823,7 +838,7 @@ Hochbauten
 Publikation
 
 Das Bau- und Gastgewerbeinspektorat publiziert die Baubegehren
-im Kantonsblatt und auf der Internetseite des Bau- und Gastgewerbeinspektorates 4).
+im Kantonsblatt und auf der Internetseite des Bau- und Gastgewerbeinspektorates 8).
 2
 Massgeblich für die Dauer der Einsprachefrist ist die Publikation im
 Kantonsblatt.
@@ -886,7 +901,7 @@ Antrag einer mitwirkenden Behörde verlangen, dass ein Modell eingereicht und je
 erstellt wird.
 1
 
-4)
+8)
 
 www.bgi.bs.ch
 
@@ -915,7 +930,9 @@ Akteneinsicht nach Ablauf der Einsprachefrist
 Nach Ablauf der Auflage- resp. Einsprachefrist haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden
 Behörden ist vor dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
 2
-Bis zur Baufreigabe haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht in das gesamte Dossier. Vorbehalten bleibt die Einschränkung durch besondere Geheimhaltungsinteressen der Bauherrin oder des Bauherrn. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
+Bis zur Baufreigabe haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht in das
+gesamte Dossier. Vorbehalten bleibt die Einschränkung durch besondere Geheimhaltungsinteressen der Bauherrin oder des Bauherrn.
+Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
 3
 Besondere Geheimhaltungsinteressen sind von den Verfahrensbeteiligten darzulegen. In solchen Fällen ist nach Möglichkeit eine Trennung der Unterlagen vorzunehmen.
 1
@@ -960,11 +977,10 @@ Hochbauten
 Zwischenberichte
 
 Wird bei der Prüfung des Baubegehrens festgestellt, dass aufgrund
-von Anträgen mitwirkender Behörden zusätzliche Unterlagen erforderlich sind oder das Baubegehren überarbeitet werden muss, so kann
-das Bau- und Gastgewerbeinspektorat der Projektverfasserin oder
-dem Projektverfasser in einem Zwischenbericht die Mängel bekannt
-geben. Die entsprechenden gesetzlichen Grundlagen sind von den
-mitwirkenden Behörden anzugeben.
+von Anträgen mitwirkender Behörden zusätzliche Unterlagen erforderlich sind oder das Baubegehren überarbeitet werden muss, so
+kann das Bau- und Gastgewerbeinspektorat der Projektverfasserin
+oder dem Projektverfasser in einem Zwischenbericht die Mängel bekannt geben. Die entsprechenden gesetzlichen Grundlagen sind von
+den mitwirkenden Behörden anzugeben.
 2
 Die Projektverfasserin oder der Projektverfasser hat das Baubegehren innerhalb von drei Monaten zu ergänzen oder zu überarbeiten.
 Geht innerhalb dieser Frist keine Stellungnahme ein, entscheidet das
@@ -980,8 +996,10 @@ Inhalt des Bauentscheids
 
 Durch Bedingungen und Auflagen im Bauentscheid können Detailänderungen vorgeschrieben werden.
 2
-Das Bau- und Gastgewerbeinspektorat und die mitwirkenden Behörden können Beanstandungen und präzisierende Anforderungen mit
-grüner Farbe in den Plänen, Beilagen und Nachweisen des Baubegehrens bezeichnen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt, sie bilden Bestandteil des Bauentscheides. Massgebend sind jedoch die Auflagen im Bauentscheid und gehen den Plankorrekturen vor.
+Das Bau- und Gastgewerbeinspektorat und die mitwirkenden Behörden können Beanstandungen und präzisierende Anforderungen
+mit grüner Farbe in den Plänen, Beilagen und Nachweisen des Baubegehrens bezeichnen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt, sie bilden Bestandteil des Bauentscheides.
+Massgebend sind jedoch die Auflagen im Bauentscheid und gehen
+den Plankorrekturen vor.
 3
 Soll die Festsetzung einer allfälligen Mehrwertabgabe erst nach Erteilung der Baubewilligung erfolgen, so wird ein diesbezüglicher Vorbehalt in den Bauentscheid aufgenommen. Die Zahlung der Mehrwertabgabe muss spätestens bis zur Bauvollendung resp. definitiven
 Nutzungsfreigabe erfolgt sein.
@@ -1014,7 +1032,8 @@ Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 730.115
 
-Der Einzahlungsschein für die Gebührenrechnung wird der Bauherrschaft mit einer Kopie des Bauentscheides zugestellt, wenn die Bauherrschaft im Baubegehren nicht ausdrücklich anderes bestimmt.
+Der Einzahlungsschein für die Gebührenrechnung wird der Bauherrschaft mit einer Kopie des Bauentscheides zugestellt, wenn die
+Bauherrschaft im Baubegehren nicht ausdrücklich anderes bestimmt.
 3
 Ein vollständiges Baubegehrensdossier mit Originalplänen- und unterlagen bleibt bei den Akten des Bau- und Gastgewerbeinspektorates.
 4
@@ -1061,9 +1080,9 @@ abschliesst.
 
 Verlängerung von Provisorien
 
-Sollen Bauten und Anlagen, die nur als Provisorien bewilligt wurden,
-über die bewilligte Dauer hinaus bestehen bleiben, so muss die Bauherrschaft mindestens drei Monate vor Ablauf bzw. rechtzeitig beim
-Bau- und Gastgewerbeinspektorat ein neues Baubegehren einreichen.
+Sollen Bauten und Anlagen, die nur als Provisorien bewilligt wurden, über die bewilligte Dauer hinaus bestehen bleiben, so muss die
+Bauherrschaft mindestens drei Monate vor Ablauf bzw. rechtzeitig
+beim Bau- und Gastgewerbeinspektorat ein neues Baubegehren einreichen.
 1
 
 17
@@ -1101,8 +1120,7 @@ relevante Auflagen von Fachinstanzen müssen vor dem vorzeitigen Baubeginn erfü
 
 Baubeginn
 
-Als Baubeginn gilt der Beginn von Abbruch-, Aushub-, Umbau- oder
-Montagearbeiten auf der Baustelle.
+Als Baubeginn gilt der Beginn von Abbruch-, Aushub-, Umbauoder Montagearbeiten auf der Baustelle.
 2
 Der Baubeginn ist dem Bau- und Gastgewerbeinspektorat schriftlich
 mit dem entsprechenden Baubeginnsanzeigeformular zu melden.
@@ -1149,8 +1167,7 @@ Absteckung erforderlichen Schnurgerüsts an und beauftragt das
 Grundbuch- und Vermessungsamt, folgende Absteckungen vorzunehmen:
 a)
 die Grundstücksgrenzen und Servitutlinien sowie die
-Strassen-, Bau- und Fussweglinien, sofern diese von Bauteilen
-betroffen sind;
+Strassen-, Bau- und Fussweglinien, sofern diese von Bauteilen betroffen sind;
 b)
 die gesetzlich zulässigen Gebäudetiefen, sofern diese voll in
 Anspruch genommen werden.
@@ -1159,15 +1176,16 @@ Die verantwortliche Fachperson beauftragt eine Vermessungsfachperson, folgende A
 a)
 die Baufluchten;
 b)
-den Höhenbezugspunkt, der vom Höhenfixpunktnetz der amtlichen Vermessung abzuleiten ist.
+den Höhenbezugspunkt, der vom Höhenfixpunktnetz der
+amtlichen Vermessung abzuleiten ist.
 1
 
 § 62
 
 Kontrollen des Grundbuch- und Vermessungsamtes
 
-Erfolgt die Absteckung der Baufluchten nicht durch das Grundbuchund Vermessungsamt, ist dieses mit der Kontrolle der Gebäudeumfassungswände, die einen gesetzlich vorgeschriebenen Abstand von einer
-Grenze einzuhalten haben, zu beauftragen.
+Erfolgt die Absteckung der Baufluchten nicht durch das Grundbuchund Vermessungsamt, ist dieses mit der Kontrolle der Gebäudeumfassungswände, die einen gesetzlich vorgeschriebenen Abstand von
+einer Grenze einzuhalten haben, zu beauftragen.
 1
 
 § 63
@@ -1185,7 +1203,8 @@ Vollendung des Rohbaues
 Die Vollendung des Rohbaues ist mit dem entsprechenden Formular
 dem Bau- und Gastgewerbeinspektorat zu melden, sobald das bewilligte Gebäudevolumen errichtet ist.
 2
-Wird bereits vor Vollendung des Rohbaues mit dem Innenausbau begonnen und sind die entsprechenden Auflagen bereits erfüllt, ist die
+Wird bereits vor Vollendung des Rohbaues mit dem Innenausbau
+begonnen und sind die entsprechenden Auflagen bereits erfüllt, ist die
 Meldung gemäss Abs. 1 hiervor zu diesem Zeitpunkt einzureichen.
 1
 
@@ -1200,9 +1219,7 @@ Die Vollendung der Baute oder Anlage ist dem Bau- und Gastgewerbeinspektorat anz
 
 Abnahmen
 
-Nach Fertigstellung der Bauten und Anlagen erfolgen die Abnahmen
-durch die zuständigen Behörden zusammen mit der verantwortlichen
-Fachperson.
+Nach Fertigstellung der Bauten und Anlagen erfolgen die Abnahmen durch die zuständigen Behörden zusammen mit der verantwortlichen Fachperson.
 2
 Das Bau- und Gastgewerbeinspektorat kann jederzeit Teilabnahmen
 anordnen.
@@ -1225,12 +1242,13 @@ Bau- und Gastgewerbeinspektorat über das Erteilen der Freigabe.
 
 Provisorische und definitive Nutzungsfreigabe
 
-Weist die Baute oder die Anlage keine wesentlichen Sicherheitsmängel auf und entspricht sie den Anforderungen des Umwelt- und Gesundheitsschutzes, so erteilt das Bau- und Gastgewerbeinspektorat
+Weist die Baute oder die Anlage keine wesentlichen Sicherheitsmängel auf und entspricht sie den Anforderungen des Umwelt- und
+Gesundheitsschutzes, so erteilt das Bau- und Gastgewerbeinspektorat
 dem Bau oder der Anlage die provisorische Nutzungsfreigabe.
 2
 Wenn keinerlei Mängel vorliegen und sämtliche Vorschriften und
-Auflagen des Entscheides des Bau- und Gastgewerbeinspektorates erfüllt sind, spricht das Bau- und Gastgewerbeinspektorat dem Bau oder
-der Anlage die definitive Nutzungsfreigabe aus.
+Auflagen des Entscheides des Bau- und Gastgewerbeinspektorates erfüllt sind, spricht das Bau- und Gastgewerbeinspektorat dem Bau
+oder der Anlage die definitive Nutzungsfreigabe aus.
 3
 Mit der definitiven Nutzungsfreigabe ist das Baubewilligungsverfahren des betreffenden Baubegehrens abgeschlossen.
 1
@@ -1241,7 +1259,8 @@ Mit der definitiven Nutzungsfreigabe ist das Baubewilligungsverfahren des betref
 
 Messweisen
 
-Das gewachsene Terrain ist der bei Einreichung des Baugesuches bestehende Verlauf des Bodens. Kleine Geländeunebenheiten im Bereich des Gebäudegrundrisses werden vernachlässigt.
+Das gewachsene Terrain ist der bei Einreichung des Baugesuches
+bestehende Verlauf des Bodens. Kleine Geländeunebenheiten im Bereich des Gebäudegrundrisses werden vernachlässigt.
 2
 Auf frühere Verhältnisse ist zurückzugreifen, wenn das Terrain im
 Hinblick auf das Bauvorhaben verändert worden ist.
@@ -1257,8 +1276,9 @@ Definition
 Eigenreklamen werben für Firmen, Betriebe, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in
 einem örtlichen Zusammenhang stehen.
 2
-Fremdreklamen werben für Firmen, Betriebe, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in
-keinem örtlichen Zusammenhang stehen. Nicht als örtlicher Zusammenhang gilt die Bewerbung von Produkten an der Liegenschaft.
+Fremdreklamen werben für Firmen, Betriebe, Dienstleistungen,
+Veranstaltungen und dergleichen, die mit dem Standort der Reklame
+in keinem örtlichen Zusammenhang stehen. Nicht als örtlicher Zusammenhang gilt die Bewerbung von Produkten an der Liegenschaft.
 1
 
 20
@@ -1282,7 +1302,7 @@ Stand der Technik und der Baukunde
 Das Bau- und Gastgewerbeinspektorat führt eine Liste der Normen
 und Richtlinien, die es als dem Stand der Technik und der Baukunde
 entsprechend anerkennt. Diese Liste kann auf der Internetseite des
-Bau- und Gastgewerbeinspektorates 5) eingesehen werden. Sämtliche
+Bau- und Gastgewerbeinspektorates 9) eingesehen werden. Sämtliche
 Bauten und Anlagen sind gemäss den vom Bau- und Gastgewerbeinspektorat anerkannten Normen und Richtlinien zu planen, auszuführen und zu unterhalten.
 2
 Soweit Normen fehlen, sind die Bauten und Anlagen fachgerecht zu
@@ -1303,10 +1323,10 @@ Planungsverordnung, Bebauungsplänen sowie der Parkplatzverordnung zuständig. V
 
 Schlussbestimmung
 Diese Ausführungsbestimmungen sind zu publizieren; sie treten am 1.
-Mai 2018 in Kraft und bedürfen der Genehmigung durch das Bau- und
-Verkehrsdepartement. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen zur Bau- und Planungsverordnung (ABPV)
-vom 15. Januar 2009 aufgehoben.
-5)
+Mai 2018 in Kraft und bedürfen der Genehmigung durch das Bauund Verkehrsdepartement. Auf den gleichen Zeitpunkt werden die
+Ausführungsbestimmungen zur Bau- und Planungsverordnung
+(ABPV) vom 15. Januar 2009 aufgehoben.
+9)
 
 www.bgi.bs.ch
 
