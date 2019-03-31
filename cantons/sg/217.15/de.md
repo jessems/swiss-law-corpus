@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/74984/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/74985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.15
 
 Universitätsstatut
-vom 25. Oktober 2010 (Stand 1. Januar 2019)
+vom 25. Oktober 2010 (Stand 1. April 2019)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -108,8 +108,10 @@ Art. 5
 
 Institute, Forschungsstellen und Zentren
 
-Wissenschaftliche Institute, Forschungsstellen und Zentren sind gesondert geleitete und verwaltete Lehr- und Forschungsstätten der Universität. Sie haben keine
-eigene Rechtspersönlichkeit.
+Wissenschaftliche Institute, Forschungsstellen, Institute mit gesamtuniversitären
+Aufgaben oder besonderem Auftrag sowie Zentren sind gesondert geleitete und
+verwaltete Lehr- und Forschungsstätten der Universität. Sie haben keine eigene
+Rechtspersönlichkeit.*
 1
 
 Sie betätigen sich in Lehre, Forschung sowie Weiterbildung und erbringen
@@ -142,6 +144,9 @@ Grundsatz
 Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und
 Politikwissenschaften.
 1
+
+Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.*
+1bis
 
 Sie fördert das persönliche und gesellschaftliche Verantwortungsbewusstsein der
 Universitätsangehörigen und bereitet die Studierenden darauf vor, in Beruf und
@@ -184,6 +189,9 @@ Der Universitätsrat erlässt auf Antrag des Rektorats und des Senatsausschusses
 eine mehrjährige Aufgaben- und Finanzplanung.
 1
 
+3
+
+217.15
 Art. 11
 
 Leistungsauftrag
@@ -192,9 +200,6 @@ Ein Leistungsauftrag der Regierung an die Universität legt die Schwerpunkte und
 Ziele der Universität während der Leistungsperiode fest.
 1
 
-3
-
-217.15
 Der Leistungsauftrag legt fest, nach welchen Methoden und Kriterien die Erreichung der einzelnen Ziele überprüft wird.
 2
 
@@ -238,7 +243,7 @@ Art. 15
 
 Grundsatz
 
-Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen.
+Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen und Humanmedizin.*
 1
 
 Art. 16
@@ -249,13 +254,13 @@ Ausbildungsstufen sind:
 a) Bachelor-Stufe, bestehend aus:
 1. Assessmentjahr;
 2. Bachelor-Ausbildung;
-b) Master-Stufe;
-c) Doktorats-Stufe.
 1
 
 4
 
 217.15
+b) Master-Stufe;
+c) Doktorats-Stufe.
 Art. 17
 
 Studienschwerpunkte und Programme
@@ -293,9 +298,9 @@ Art. 19
 Grade
 
 Die Universität kann in den angebotenen Studienschwerpunkten und Programmen folgende Grade verleihen:
-a) Bachelor (B. A. HSG in..);
-b) Master (M. A. HSG in..);
-c) Doktorin oder Doktor (Dr.; Doctor of Philosophy, PhD);
+a)* Bachelor;
+b)* Master;
+c)* Doktorin oder Doktor;
 d) Privatdozentin oder Privatdozent.
 1
 
@@ -441,9 +446,9 @@ a) Zusammensetzung
 Die Forschungskommission wird vom Senat eingesetzt. Ihr gehören an:
 a) die Rektorin oder der Rektor oder eine von ihr oder ihm bestimmte Prorektorin oder ein Prorektor;
 b) die Präsidentin oder der Präsident, die oder der aus dem Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren stammt;
-c) eine Vertreterin oder ein Vertreter jeder Abteilung, die oder der aus dem
-Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren
-stammt;
+c)* eine Vertreterin oder ein Vertreter jeder Abteilung, die oder der aus dem
+Kreis der Ordentlichen Professorinnen und Ordentlichen Professoren oder
+der Assoziierten Professorinnen und Professoren stammt;
 d) eine Angehörige oder ein Angehöriger des Mittelbaus;
 e) eine Studierende oder ein Studierender der Doktoratsstufe.
 1
@@ -502,18 +507,13 @@ a) die Mitglieder des Universitätsrats;
 (3.1.)
 
 217.15
-b)
-c)
-d)
-e)
-f)
-
-die Mitglieder des Lehrkörpers;
-die weiteren Wissenschaftlichen Mitarbeitenden;
-die immatrikulierten Studierenden;
-die übrigen Teilnehmenden an Lehrveranstaltungen;
-die Mitarbeitenden der Universitätsverwaltung.
-
+b) die Mitglieder des Lehrkörpers;
+c) die weiteren Wissenschaftlichen Mitarbeitenden;
+d) die immatrikulierten Studierenden;
+dbis)* die an einer anderen Hochschule im Rahmen eines Joint Programms mit der
+Universität immatrikulierten Studierenden;
+e) die übrigen Teilnehmenden an Lehrveranstaltungen;
+f) die Mitarbeitenden der Universitätsverwaltung.
 Art. 33
 
 Mitwirkungsrecht
@@ -601,7 +601,11 @@ a) Dozierenden, nämlich die:
 b) Lehrbeauftragten.
 1
 
-Die Mitglieder des Lehrkörpers gehören einer Abteilung an. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet der Senatsausschuss.
+Die Mitglieder des Lehrkörpers gehören an:*
+a)* vorbehältlich von Bst. c dieser Bestimmung einer Abteilung. Über die Zugehörigkeit zu mehreren Abteilungen sowie in Zweifelsfällen entscheidet der Senatsausschuss;
+b)* zusätzlich der School of Medicine, wenn sie auch in der Ausbildung in Humanmedizin tätig sind;
+c)* nur der School of Medicine, wenn sie ausschliesslich in der Ausbildung in
+Humanmedizin tätig sind.
 2
 
 Art. 39
@@ -615,6 +619,9 @@ Hauptverantwortung in Lehre und Forschung in ihrem Fachgebiet.
 Die Mitglieder des Lehrkörpers erfüllen neben ihrer Tätigkeit in Lehre und Forschung weitere Aufgaben zugunsten der Universität. Sie wirken in der Selbstverwaltung mit.
 2
 
+10
+
+217.15
 Art. 39a*
 
 Besetzung von Dozierendenstellen
@@ -623,9 +630,6 @@ Die Besetzung einer Dozierendenstelle nach Art. 38 Abs. 1 Bst. a dieses Erlasses
 erfolgt in der Regel in einem wettbewerblichen Verfahren.
 1
 
-10
-
-217.15
 Für Dozierende, die durch Berufung auf eine Assoziierte Professur, eine
 Assistenzprofessur oder eine Ständige Dozentur gewählt wurden, ist eine spätere
 Wahl auf eine Ordentliche Professur oder eine Assoziierte Professur durch Beförderung möglich.
@@ -667,6 +671,15 @@ während der Amtsdauer entlassen werden. Im Übrigen werden die Bestimmungen
 des Staatsverwaltungsgesetzes 4 in der Fassung vor der Änderung durch das Personalgesetz vom 25. Januar 20115 über die Auflösung des Beamtenverhältnisses sachgemäss angewendet.
 3
 
+4
+5
+
+Art. 77 ff. StVG, nGS 43–110 (sGS 140.1); aufgehoben durch Art. 92 PersG, sGS 143.1.
+sGS 143.1.
+
+11
+
+217.15
 Art. 42
 
 Lehrstuhlvertretung
@@ -677,15 +690,6 @@ insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte
 Abwesenheit und der unbezahlte Urlaub.*
 1
 
-4
-5
-
-Art. 77 ff. StVG, nGS 43–110 (sGS 140.1); aufgehoben durch Art. 92 PersG, sGS 143.1.
-sGS 143.1.
-
-11
-
-217.15
 Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und die Vertretungen. Er erteilt auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreterin nen und Lehrstuhlvertreter und die Vertreterinnen und Vertreter tragen ihren
 angestammten Titel.
 2
@@ -731,6 +735,9 @@ Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren
 kann längstens zehn Jahre dauern.
 5
 
+12
+
+217.15
 Art. 45
 
 Altersgrenze
@@ -740,9 +747,6 @@ in dem sie das 65. Lebensjahr vollenden. Für den Eintritt in den vorzeitigen Ru
 Lebensjahr Lehraufträge erteilt werden.
 1
 
-12
-
-217.15
 Im Hinblick auf die Übernahme oder Weiterführung des Amtes als Rektorin
 oder Rektor oder als Prorektorin oder Prorektor können Ordentliche Professorinnen und Ordentliche Professoren auch für die Zeit nach dem vollendeten 65.
 Lebensjahr gewählt oder wiedergewählt werden. Die Amtsdauer endet spätestens
@@ -790,6 +794,9 @@ Die Auswahl und der Einsatz der Lehrkräfte in den Weiterbildungsprogrammen
 und -veranstaltungen obliegt dem jeweiligen Veranstalter.
 6
 
+13
+
+217.15
 2. Anstellung
 Art. 48
 
@@ -801,9 +808,6 @@ Die Anstellungsbedingungen der Dozierenden sind im jeweiligen Wahlbeschluss
 festgelegt. Sie richten sich nach den Regelungen in diesem Statut, sofern der Universitätsrat keine besonderen Vorschriften erlassen hat. Im Übrigen sind die Bestimmungen für das Staatspersonal des Kantons St.Gallen anwendbar.
 1
 
-13
-
-217.15
 Für die Besoldung gilt die Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften.6
 2
 
@@ -829,24 +833,16 @@ Art. 50
 
 b) Lehre
 
-Die Dozierenden bilden die Studierenden aus. Sie bemühen sich um eine hohe
-Qualität der Lehre, die dem Stand der Forschung in dem Fachgebiet Rechnung
-trägt.
+Die Dozierenden und die Lehrbeauftragten bilden die Studierenden aus. Sie bemühen sich um eine hohe Qualität der Lehre, die dem Stand der Forschung in
+dem Fachgebiet Rechnung trägt.*
 1
 
 Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss Lehrplan durch, nehmen die vorgeschriebenen Prüfungen ab und beurteilen die in ihrem Lehr- und Forschungsgebiet eingereichten wissenschaftlichen Arbeiten.
 2
 
-Ordentliche Professorinnen und Ordentliche Professoren und weitere Dozierende, die habilitiert sind oder eine gleichwertige wissenschaftliche Leistung aufweisen, betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen
-Dozierenden übertragen.*
+Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinnen und Assoziierte Professoren und weitere zu bezeichnende Dozierende,
+betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.*
 3
-
-Die Ordentlichen Professorinnen und Ordentlichen Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach
-Amtsantritt statt.
-4
-
-Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatdozentinnen und Privatdozenten vorsehen.
-5
 
 6
 
@@ -855,6 +851,13 @@ Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatd
 sGS 217.31.
 
 217.15
+Die Ordentlichen Professorinnen und Ordentlichen Professoren sowie die Assoziierten Professorinnen und Assoziierten Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt
+statt.*
+4
+
+Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatdozentinnen und Privatdozenten vorsehen.
+5
+
 Art. 51
 
 c) Forschung
@@ -899,6 +902,9 @@ Die Dozierenden und Lehrbeauftragten unterstützen die periodische Überprüfung
 und -verbesserung bei.
 1
 
+15
+
+217.15
 Art. 55
 
 Urheberrechtlich geschützte Werke
@@ -912,9 +918,6 @@ In jedem Fall behalten die Universitätsangehörigen das Recht, als Urheberin od
 Urheber genannt zu werden.
 2
 
-15
-
-217.15
 Einkünfte aus der Verwertung der Urheberrechte stehen der Urheberin oder dem
 Urheber zu. Bei der Verwertung von Werken, deren Rechte der Universität zustehen, ist die Urheberin oder der Urheber angemessen zu beteiligen.
 3
@@ -955,15 +958,15 @@ sind grundsätzlich berechtigt, innerhalb von jeweils sieben Jahren besoldet wä
 Selbstverwaltung befreit zu werden, um sich vermehrt wissenschaftlichen Aufgaben zu widmen.
 1
 
+16
+
+217.15
 Die Übernahme der Funktion als Rektorin oder Rektor, Prorektorin oder Prorektor oder Abteilungsvorstehende oder Abteilungsvorstehender berechtigt nach einer Amtsdauer von vier Jahren zum Bezug eines zusätzlichen Forschungssemesters, nach einer Amtsdauer von acht Jahren zum Bezug eines weiteren Forschungssmesters.
 2
 
 Der Universitätsrat kann zur Förderung der Forschung die Gewährung ausserplanmässiger Forschungssemester vorsehen oder die Berechtigung zu einem Forschungssemester von den gezeigten Lehr- und Forschungsanstrengungen abhängig machen.
 3
 
-16
-
-217.15
 Bei der zeitlichen Festsetzung der Forschungssemester ist auf die Interessen der
 Universität Rücksicht zu nehmen.
 4
@@ -1002,6 +1005,9 @@ a) die Rektorin oder der Rektor bis 2 Monate;
 b) der Universitätsrat über 2 Monate.
 3
 
+17
+
+217.15
 3. Titel
 Art. 60
 
@@ -1019,9 +1025,6 @@ e) Honorarprofessorin oder Honorarprofessor;
 f) Lehrbeauftragte oder Lehrbeauftragter.
 1
 
-17
-
-217.15
 Art. 61
 
 Erwerb, Aberkennung und Wirkung
@@ -1060,6 +1063,9 @@ Altersgrenze als Dozierende ausgeschieden sind, können mit Wirkung auf Lebensze
 besondere Gründe die Belassung des Titels rechtfertigen.
 2
 
+18
+
+217.15
 Zu Honorarprofessorinnen und Honorarprofessoren können auch Persönlichkeiten ernannt werden, die einen langjährigen und erfolgreichen ausseruniversitären Leistungsausweis in Wirtschaft, Politik, Justiz, Verwaltung oder Kultur vorweisen können und
 a) in ihrer Tätigkeit einen wissenschaftlichen Bezug aufweisen und an der HSG
 eine längerfristige Lehrtätigkeit übernehmen, oder
@@ -1071,9 +1077,6 @@ Wird die Tätigkeit an der HSG für mehr als zwei Jahre unterbrochen, fällt der
 Tätigkeit ununterbrochen mehr als acht Jahre gedauert hat.
 4
 
-18
-
-217.15
 Art. 64
 
 Titularprofessorin oder Titularprofessor
@@ -1113,6 +1116,9 @@ den Titel «Lehrbeauftragte oder Lehrbeauftragter Weiterbildung HSG» oder
 «Lehrbeauftragte oder Lehrbeauftragter ... (Programmname)» tragen.
 2
 
+19
+
+217.15
 C. Weiteres Personal (Institute und Verwaltung)
 Art. 67
 
@@ -1129,9 +1135,6 @@ Mitgliedern des Lehrkörpers in Lehre und Forschung zur Seite und werden von
 diesen in ihrer Ausbildung gefördert.
 2
 
-19
-
-217.15
 Das Dienstverhältnis der Assistierenden, der Wissenschaftlichen Mitarbeitenden
 sowie des Verwaltungspersonals richtet sich nach den Bestimmungen für das
 Staatspersonal des Kantons St.Gallen, soweit dieses Statut nichts anderes bestimmt.
@@ -1172,6 +1175,9 @@ oder pädagogischen Hochschule;
 b) im Einzelfall Bewerbende durch Entscheid der Rektorin oder des Rektors.
 1
 
+20
+
+217.15
 Für Bewerbende mit nur teilweise als gleichwertig im Sinn von
 Art. 69 Abs. 2 Bst. a Ziff. 1–3 anerkanntem schweizerischem oder ausländischem
 Ausweis kann die Zulassung vom Bestehen einer Aufnahmeprüfung (Vorbereitungskurse für das Hochschulstudium in der Schweiz) abhängig gemacht werden.
@@ -1182,16 +1188,28 @@ Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
 
 Der Senatsausschuss erlässt Vollzugsbestimmungen.
 
-20
-
-217.15
 Art. 70
 
 b) Master-Stufe
+1. Grundsatz*
 
 Die Zulassung zur Master-Stufe ist in der Prüfungs- und Studienordnung der
 Master-Stufe geregelt.
 1
+
+Art. 70a*
+
+2. Ausbildung in Humanmedizin
+
+Die Zulassung zur Ausbildung in Humanmedizin ist in der Prüfungs- und Studienordnung des Studiengangs Humanmedizin geregelt.
+1
+
+Die Anordnungen von Zulassungsbeschränkungen setzt voraus, dass:
+a) die Universität geeignete Massnahmen zur Vermeidung der Beschränkung ergriffen hat und
+b) die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit
+der Universität nicht zulassen und
+c) die Koordination mit anderen Hochschulen gewährleistet ist.
+2
 
 Art. 71
 
@@ -1204,6 +1222,7 @@ Doktorat.
 Art. 72
 
 d) Ausländerzahlbeschränkung
+1. Grundsatz*
 
 Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden
 mit Wohnsitz im Ausland ist beschränkt.
@@ -1219,6 +1238,21 @@ Mitglieder des Lehrkörpers abzunehmen. Ausnahmsweise können auch Wissenschaftl
 3
 
 4
+
+Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
+
+21
+
+217.15
+Art. 72a*
+
+2. Ausbildung in Humanmedizin
+
+Die Zahl der neu zur Immatrikulation zugelassenen ausländischen Studierenden
+mit Wohnsitz im Ausland zur Ausbildung in Humanmedizin ist beschränkt.
+1
+
+2
 
 Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
 
@@ -1245,9 +1279,6 @@ Der Studienbetrieb wird durch die Studienvorschriften geregelt. Die Studienplän
 besuchen sind.
 1
 
-21
-
-217.15
 Art. 75
 
 Prüfungen
@@ -1277,6 +1308,9 @@ Der Besuch von Lehrveranstaltungen und die Absolvierung von Prüfungen anderer H
 gleichwertige Voraussetzungen erfüllt sind.
 1
 
+22
+
+217.15
 Studienordnungen und Prüfungsordnungen regeln die Einzelheiten. Der Senatsausschuss erlässt Richtlinien.
 2
 
@@ -1306,9 +1340,6 @@ Hospitierende
 Der Studiensekretär kann nicht immatrikulierte Teilnehmende an einzelne nichtöffentliche Lehrveranstaltungen als Hospitanten zulassen, soweit sie über die nötige Vorbildung verfügen.
 1
 
-22
-
-217.15
 2
 
 Hospitanten können keine Prüfungen ablegen.
@@ -1331,6 +1362,10 @@ Besucherinnen und Besucher öffentlicher Lehrveranstaltungen
 Öffentliche Lehrveranstaltungen stehen jedermann offen, soweit die Zulassung
 nicht aus organisatorischen Gründen beschränkt ist.
 1
+
+23
+
+217.15
 
 IV. Organisation
 
@@ -1371,9 +1406,6 @@ d) regelt er ausgewählte Fragen allgemeinverbindlich oder im Einzelfall;
 e) erlässt er Vorschriften über die Evaluation von Lehre und Forschung.
 2
 
-23
-
-217.15
 Entscheidet der Universitätsrat in wichtigen Sachgeschäften ohne entsprechenden Antrag, holt er vorgängig die Stellungnahme des Senats oder der Rektorin
 oder des Rektors ein.
 3
@@ -1394,6 +1426,9 @@ Forschungsstellen, Veranstaltungen und Prüfungen.
 
 Der Universitätsrat stellt der Regierung Antrag in Universitätsangelegenheiten.
 
+24
+
+217.15
 B. Akademische Organe
 Art. 84
 
@@ -1435,9 +1470,6 @@ Die Rektorin oder der Rektor kann einen Angehörigen eines Akademischen Organs, 
 von der Amtsausübung suspendieren.
 2
 
-24
-
-217.15
 1. Senat
 Art. 87
 
@@ -1458,6 +1490,9 @@ oder der Generalsekretär das Sekretariat. Verwaltungsdirektorin oder Verwaltung
 Stimme.
 2
 
+25
+
+217.15
 Der Senat wird einberufen:
 a) von der Rektorin oder vom Rektor;
 b) auf Antrag von wenigstens sechs Mitgliedern.
@@ -1485,9 +1520,6 @@ h) erlässt die Studienvorschriften und Studienpläne;
 i) kann Reglemente in den im Universitätsstatut vorgesehenen Fällen erlassen.
 1
 
-25
-
-217.15
 Der Universitätsrat kann den Senat mit der Wahrnehmung weiterer Aufgaben
 beauftragen.
 2
@@ -1511,6 +1543,9 @@ Der Senat stimmt über den Antrag auf Wahl von Rektorin oder Rektor und Pro rekt
 Fall geheim ab.
 2
 
+26
+
+217.15
 Art. 91
 
 b) Besondere Vorschriften
@@ -1533,6 +1568,7 @@ Dem Senatsausschuss gehören an:
 a) die Rektorin oder der Rektor als Vorsitzende oder Vorsitzender;
 b) die Prorektorinnen und die Prorektoren;
 c) die Abteilungsvorstehenden;
+cbis)* die Leiterin oder der Leiter der School of Medicine;
 d) die Verwaltungsdirektorin oder der Verwaltungsdirektor;
 e) die Präsidentinnen oder Präsidenten des Mittelbaus und der Studentenschaft.
 1
@@ -1547,9 +1583,6 @@ gewählte Vertreterin oder der gewählte Vertreter an dessen Stelle. Die Rektori
 oder der Rektor ist rechtzeitig zu orientieren.
 3
 
-26
-
-217.15
 Art. 93
 
 Aufgaben
@@ -1568,6 +1601,9 @@ g) entscheidet über die Entziehung akademischer Grade und Titel der Mitglieder
 des Lehrkörpers, unter Vorbehalt der Zuständigkeit des Universitätsrates.
 1
 
+27
+
+217.15
 Der Senatsausschuss erfüllt im Übrigen die Aufgaben, die nicht in den Verantwortungsbereich eines anderen Organs fallen.
 2
 
@@ -1593,11 +1629,6 @@ die Universität;
 e) vollzieht sie oder er Beschlüsse des Universitätsrates, des Senats und des Senatsausschusses, soweit diese Aufgabe nicht anderen Organen übertragen ist;
 f) orientiert sie oder er Universitätsrat, Senat und Senatsausschuss über wichtige
 Belange der Universität; er informiert die Angehörigen der Universität;
-2
-
-27
-
-217.15
 g) erarbeitet und überprüft sie oder er periodisch, unter Einbezugnahme des Senats, die Vision und das Leitbild der Universität zuhanden des Universitätsrates, betreibt gestützt darauf die mehrjährige Aufgaben- und Finanzplanung,
 bereitet den Voranschlag vor und verfasst den Rechenschaftsbericht zuhanden
 des Universitätsrates;
@@ -1612,6 +1643,11 @@ den Stellenplan der Universität und stellt Antrag in Personalgeschäften, sowei
 l) nimmt sie oder er Schenkungen an, soweit damit Bedingungen und Auflagen
 von akademischer Bedeutung verbunden sind, konsultiert sie oder er vorgängig den Senatsausschuss. Vorbehalten ist die Zustimmung des Universitätsrates, wenn die Schenkungen mit erheblichen Bedingungen und Auflagen verbunden sind;
 m) übt sie oder er das Hausrecht aus.
+2
+
+28
+
+217.15
 Die Rektorin oder der Rektor kann bestimmte Bereiche der ihr oder ihm in diesem Statut zugewiesenen Aufgaben an Mitarbeitende der Universitätsverwaltung
 delegieren und Dozierende zur Erfüllung von Aufgaben beiziehen.
 3
@@ -1640,9 +1676,6 @@ Die Rektorin oder der Rektor kann weitere Angehörige der Universität zu den
 Rektoratssitzungen beiziehen.
 2
 
-28
-
-217.15
 Der Universitätsrat bestimmt die Zahl der Prorektorinnen und Prorektoren. Die
 Rektorin oder der Rektor bestimmt ihre oder seine Stellvertretung aus ihrem
 Kreis.
@@ -1673,6 +1706,9 @@ Sie organisieren sich selbst im Rahmen der Bestimmungen von Gesetz und Statut
 und gestützt darauf ergangener Erlasse.
 3
 
+29
+
+217.15
 Art. 99
 
 Grundauftrag und Zielvereinbarung
@@ -1711,9 +1747,6 @@ Dauer
 
 abgeschlossen.
 
-29
-
-217.15
 Die Abteilungen erstatten der Rektorin oder dem Rektor jährlich Bericht über die
 Erfüllung der Leistungsvereinbarung und die Verwendung der Mittel.
 3
@@ -1748,6 +1781,9 @@ Abteilungsvorstehende oder Abteilungsvorstehender
 
 Die Abteilungsvorstehende oder der Abteilungsvorstehende leitet die Abteilung.
 
+30
+
+217.15
 Insbesondere:
 a) verantwortet sie oder er die Erarbeitung, Umsetzung und Erfüllung der Zielvereinbarung und der Leistungsvereinbarungen sowie der mittelfristigen Aufgaben- und Finanzplanung der Abteilung;
 b) bestimmt sie oder er im Rahmen der Abteilungsbeschlüsse über die der Abteilung zur Verfügung stehenden Ressourcen und beaufsichtigt deren Verwendung;
@@ -1768,16 +1804,13 @@ a) Zusammensetzung
 
 Der Abteilungsversammlung gehören an:
 a) die Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
-1
-
-30
-
-217.15
 abis)* die Assoziierten Professorinnen und Assoziierten Professoren der Abteilung;
 b) eine angemessene Vertretung des Mittelbaus und der Studentenschaft. Die
 Geschäftsordnung der Abteilung legt die Zahl der jeweiligen Vertreterinnen
 und Vertreter fest. Sie entspricht mindestens 10 Prozent der Zahl der Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
 c) weitere Mitglieder, gemäss Geschäftsordnung der Abteilung.
+1
+
 Die Abteilungsversammlung kann weitere Angehörige der Universität mit beratender Stimme beiziehen.
 2
 
@@ -1791,6 +1824,11 @@ b) regelt die Verwendung der ihr zur Verfügung stehenden Mittel;
 c) wählt die Abteilungsvorstehende oder den Abteilungsvorstehenden und deren
 Stellvertreterin oder dessen Stellvertreter aus dem Kreis der Ordentlichen
 Professorinnen und Ordentlichen Professoren der Universität; der Senat genehmigt die Wahl;
+1
+
+31
+
+217.15
 d) stellt für die Abteilung Anträge an den Senat;
 e) überweist dem Senat die Wahlvorschläge der Berufungskommissionen, die
 nicht mit mehr als zwei Dritteln der Stimmen abgelehnt worden sind;
@@ -1800,8 +1838,6 @@ stellt dem Senat Antrag;
 h) bestimmt die Lehrprogramme;
 i) nimmt eine Gesamtevaluation der Forschungsleistung vor;
 j) behandelt allgemeine Fragen der Abteilung.
-1
-
 Art. 106
 
 Geschäftsordnung
@@ -1823,9 +1859,6 @@ Die Studienschwerpunkte und Programme sind einer Abteilung zugeordnet.
 Wahl und Kompetenzen der Programmverantwortlichen werden von der Abteilung in der Geschäftsordnung festgelegt. Es können Programmkommissionen vorgesehen werden.
 2
 
-31
-
-217.15
 Ist in der Geschäftsordnung nichts festgelegt oder wird keine Programmverantwortliche oder kein Programmverantwortlicher gewählt, amtet der Abteilungsvorstand als Programmverantwortlicher.
 3
 
@@ -1843,12 +1876,16 @@ durch Gesetz, Statut oder ergangene Erlasse zugewiesen sind.
 
 Art. 109
 
-Kommission für Gleichstellung: Aufgaben
+Kommission für Gleichstellung
+a) Aufgaben*
 
 Die Kommission für die Gleichstellung von Frauen und Männern vertritt die
 Chancengleichheit an der Universität und nimmt zu Gleichstellungsanliegen Stellung.
 1
 
+32
+
+217.15
 Im Rahmen des akademischen Betriebs:
 a) berät sie die Angehörigen der Universität in Gleichstellungsfragen und fördert
 konkrete Massnahmen zur Verringerung von Ungleichheit;
@@ -1858,10 +1895,10 @@ betreffen, anzuhören und kann dazu einen Antrag stellen.
 
 Art. 110
 
-Zusammensetzung
+b) Zusammensetzung*
 
 Der Kommission für Gleichstellung gehören an:
-a) eine Ordentliche Professorin oder ein Ordentlicher Professor je Abteilung;
+a)* eine Ordentliche oder Assoziierte Professorin bzw. ein Ordentlicher oder Assoziierter Professor je Abteilung;
 b) je zwei Angehörige von Mittelbau und Studentenschaft.
 1
 
@@ -1882,15 +1919,13 @@ fest.
 1
 
 Art. 112
-1
 
 Ombudsstelle
 
+1
+
 Der Senat wählt eine Ombudsstelle.
 
-32
-
-217.15
 2
 
 Er legt im Rahmen dieses Statuts deren Stellung und Aufgaben fest.
@@ -1915,6 +1950,13 @@ Das Verfahren vor den Rechtspflegeorganen richtet sich nach dem Gesetz über
 die Verwaltungsrechtspflege.7
 3
 
+7
+
+sGS 951.1
+
+33
+
+217.15
 Art. 114
 
 Disziplinarkommission
@@ -1922,9 +1964,11 @@ a) Zusammensetzung und Aufgaben
 
 Der Disziplinarkommission gehören an:
 a) eine Präsidentin oder ein Präsident, die oder der weder zur Universität in einem Dienstverhältnis steht noch immatrikuliert ist;
-b) zwei Ordentliche Professorinnen oder Ordentliche Professoren und je eine
+b)* zwei Ordentliche Professorinnen oder Ordentliche Professoren und je eine
 Angehörige oder ein Angehöriger des Mittelbaus wie der Studentenschaft als
-Mitglieder sowie eine vom Universitätsrat bestimmte Anzahl Ersatzmitglieder.
+Mitglieder;
+c)* wenigstens zwei Ersatzmitglieder, die vom Universitätsrat bestimmt werden.
+Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin.
 1
 
 Die Disziplinarkommission wird vom Universitätsrat gewählt. Sie entscheidet
@@ -1950,13 +1994,6 @@ wenn wichtige öffentliche oder private Interessen dies erfordern.
 Das Verfahren kann wieder aufgenommen werden, wenn die Betroffenen innerhalb von zwei Jahren mit der Universität wieder in Beziehung treten.
 3
 
-7
-
-sGS 951.1
-
-33
-
-217.15
 Art. 116
 
 Rekurskommission
@@ -1969,10 +2006,13 @@ als Mitglieder.
 1
 
 Für jede Mitgliederkategorie wird eine gleiche Anzahl Ersatzmitglieder bestimmt.
-Die Rekurskommission entscheidet in ordentlicher Besetzung. Die Präsidentin
-oder der Präsident hat den Stichentscheid.
+Zu den Ersatzmitgliedern gehören je eine Lehrbeauftragte oder ein Lehrbeauftragter und eine immatrikulierte Studentin oder ein immatrikulierter Student der Ausbildung in Humanmedizin. Die Rekurskommission entscheidet in ordentlicher
+Besetzung. Die Präsidentin oder der Präsident hat den Stichentscheid.*
 2
 
+34
+
+217.15
 Die Rekurskommission entscheidet in erster Instanz Rekurse gegen Verfügungen
 von Universitätsorganen, die sich auf Studien- oder Prüfungsvorschriften stützen.
 3
@@ -2014,9 +2054,6 @@ beträgt ein Jahr und beginnt am 1. Juni.
 Die Körperschaft wählt ihre Vertreterinnen und Vertreter selbst. Für die Disziplinarkommission macht sie dem Universitätsrat einen Wahlvorschlag.
 3
 
-34
-
-217.15
 Ist in einem Akademischen Organ nur die Einsitznahme einer Vertreterin oder
 eines Vertreters von Mittelbau oder Studentenschaft vorgesehen, kann die Körperschaft, die keine Vertreterin oder keinen Vertreter stellt, eine Stellvertreterin oder
 einen Stellvertreter wählen.
@@ -2034,6 +2071,9 @@ Rechtmässigkeit.
 
 Oberstes Organ ist jeweils die Gesamtheit der Mitglieder.
 
+35
+
+217.15
 Art. 121
 
 Finanzen
@@ -2071,12 +2111,9 @@ Veröffentlichungen können zusätzlich in einer anderen Landessprache oder in
 Englisch erfolgen.
 1
 
-35
-
-217.15
-
 V. Wissenschaftliche Institute, Forschungsstellen, Institute mit
-gesamtuniversitären Aufgaben und Zentren
+gesamtuniversitären Aufgaben oder besonderem Auftrag sowie
+Zentren*
 1. Wissenschaftliche Institute und Forschungsstellen
 Art. 124
 
@@ -2092,12 +2129,16 @@ Betriebsmittel regelt für jedes Institut und jede Forschungsstelle eine vom Uni
 Die wissenschaftlichen Institute und Forschungsstellen sind langfristig selbsttragend zu führen. Der Universitätsrat kann Beiträge sprechen und diese mit Auflagen verbinden.
 2
 
+36
+
+217.15
 Art. 125
 
 Leitung
 
 Die Leitung der wissenschaftlichen Institute und Forschungsstellen obliegt in der
-Regel den Ordentlichen Professorinnen und Ordentlichen Professoren.
+Regel den Ordentlichen oder Assoziierten Professorinnen bzw. Ordentlichen oder
+Assoziierten Professoren.*
 1
 
 Der Universitätsrat wählt auf Antrag des Senats die Präsidentin oder den Präsidenten des Geschäftsleitenden Ausschusses und die Direktorinnen und Direktoren. Die übrigen leitenden und beratenden Organe werden durch die Satzung bestimmt.
@@ -2132,16 +2173,11 @@ Die Konferenz wählt ihre Präsidentin oder ihren Präsidenten für eine Amtsdau
 von zwei Jahren.
 2
 
-36
-
-217.15
 Sie kann im Rahmen der gesamtuniversitären Vorgaben Richtlinien für die Personaladministration erlassen.
 3
 
-2. Institute mit gesamtuniversitären Aufgaben
+2. Institute mit gesamtuniversitären Aufgaben oder besonderem Auftrag* (5.2.)
 Art. 128
-
-(5.2.)
 
 Stellung und Aufgaben der Executive School
 
@@ -2153,6 +2189,9 @@ Die Executive School besteht als Institut mit besonderen gesamtuniversitären
 Aufgaben. Sie erbringt Finanzierungsbeiträge an den Gesamthaushalt der Universität.
 2
 
+37
+
+217.15
 Die Stellung der Executive School richtet sich nach den Bestimmungen für die
 wissenschaftlichen Institute und Forschungsstellen. Die Satzung kann abweichende Bestimmungen enthalten. Vorbehalten bleiben besondere durch den Universitätsrat erlassene Vorschriften.
 3
@@ -2165,6 +2204,39 @@ dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
 Die Weiterbildungskommission der Universität erfüllt die Aufgabe als Geschäftsleitender Ausschuss der Executive School.
 5
 
+Art. 128a* School of Medicine
+a) Stellung und Aufgabe
+1
+
+Die Universität führt eine School of Medicine (Med-HSG).
+
+Die School of Medicine besteht als Institut mit besonderem Auftrag. Sie stellt in
+Zusammenarbeit mit den Kooperationspartnern Universität Zürich und Kantonsspital St.Gallen die Ausbildung in Humanmedizin sicher.
+2
+
+Die Stellung der School of Medicine richtet sich nach den Bestimmungen für die
+wissenschaftlichen Institute und Forschungsstellen. Die Satzung kann abweichende Bestimmungen enthalten. Vorbehalten bleiben besondere durch den Universitätsrat erlassene Vorschriften.
+3
+
+Zweck, Aufgaben und Leitungsorganisation werden in der Satzung festgelegt und
+deren Umsetzung in einer jährlichen Leistungsvereinbarung mit der Rektorin oder
+dem Rektor konkretisiert. Art. 11 Abs. 2 findet sinngemässe Anwendung.
+4
+
+Art. 128b* b) Zusammenarbeit mit Kooperationspartnern
+Die Zusammenarbeit der Universität mit der Universität Zürich und dem Kantonsspital St.Gallen ist in Kooperationsvereinbarungen geregelt.
+1
+
+Die School of Medicine stellt die Koordination der Ausbildung in Humanmedizin mit der Universität Zürich und dem Kantonsspital St.Gallen über eine gemeinsame Koordinationskommission sicher.
+2
+
+Die Zusammensetzung und die Aufgaben der Koordinationskommission richten
+sich nach der Kooperationsvereinbarung zwischen der Universität und der Universität Zürich.
+3
+
+38
+
+217.15
 3. Zentren
 Art. 129
 
@@ -2191,18 +2263,10 @@ Die Universität finanziert ihre Ausgaben über: 8
 a) Gebühren;
 b) Vermögenserträge;
 c) besondere Einnahmen;
-1
-
-8
-
-vgl. Art. 47 Universitätsgesetz
-
-37
-
-217.15
 d) Fonds;
 e) Bundes- und andere Beiträge;
 f) Kantonsbeitrag.
+1
 
 VII. Schlussbestimmungen
 Art. 131
@@ -2234,7 +2298,29 @@ HSG Alumni ist die Ehemaligen-Organisation der Universität St.Gallen.
 
 2
 
-HSG Alumni hat eigene Rechtspersönlichkeit.
+Sie hat eigene Rechtspersönlichkeit.*
+
+Sie fördert die Vernetzung unter den Ehemaligen und sorgt für die Bindung der
+Ehemaligen an die Universität.*
+3
+
+8
+9
+
+vgl. Art. 47 Universitätsgesetz
+sGS 217.15 (nGS 39-32).
+
+39
+
+217.15
+Art. 133a* Datenweitergabe an HSG Alumni
+Zur Förderung der Bindung der Ehemaligen an die Universität kann HSG
+Alumni von der Universität diejenigen Daten der Studierenden, Absolventinnen
+und Absolventen erhalten, welche für die Kontaktaufnahme erforderlich sind.
+1
+
+Einzelheiten werden in einem Vertrag zwischen HSG Alumni und der Universität geregelt. Der Vertrag wird vom Senatsausschuss abgeschlossen.
+2
 
 Art. 134
 
@@ -2255,18 +2341,6 @@ Nachtrags gewählt worden sind, richten sich weiter nach jener Bestimmung sowie
 nach den vom Senat gestützt darauf erlassenen Richtlinien 11.
 1
 
-9
-10
-11
-
-38
-
-sGS 217.15 (nGS 39-32).
-sGS 217.15.
-Richtlinien des Senates über das Tenure-Track-Verfahren an der Universität St.Gallen vom
-22. August 2007 (mit Nachtrag vom 6. Dezember 2010).
-
-217.15
 Art. 135
 
 Vollzugsbeginn
@@ -2275,15 +2349,34 @@ Dieses Statut wird nach Genehmigung durch die Regierung ab 1. Januar 2011
 angewendet.
 1
 
-39
+10
+11
+
+40
+
+sGS 217.15.
+Richtlinien des Senates über das Tenure-Track-Verfahren an der Universität St.Gallen vom
+22. August 2007 (mit Nachtrag vom 6. Dezember 2010).
 
 217.15
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 5, Abs. 1
+Art. 7, Abs. 1bis
+Art. 15, Abs. 1
+Art. 19, Abs. 1, a)
+Art. 19, Abs. 1, b)
+Art. 19, Abs. 1, c)
+Art. 29, Abs. 1, c)
+Art. 32, Abs. 1, dbis)
 Art. 33, Abs. 1
 Art. 38, Abs. 1, a), 1bis.
+Art. 38, Abs. 2
+Art. 38, Abs. 2, a)
+Art. 38, Abs. 2, b)
+Art. 38, Abs. 2, c)
 Art. 39a
 Art. 40, Abs. 1
 Art. 40, Abs. 3
@@ -2295,15 +2388,33 @@ Art. 44, Abs. 1
 Art. 44, Abs. 3bis
 Art. 45, Abs. 2
 Art. 46, Abs. 2
+Art. 50, Abs. 1
 Art. 50, Abs. 3
+Art. 50, Abs. 3
+Art. 50, Abs. 4
 Art. 60, Abs. 1, abis)
 Art. 61, Abs. 1
-Art. 104, Abs. 1, abis)
-Art. 134bis
+Art. 70
+Art. 70a
+Art. 72
+Art. 72a
+Art. 92, Abs. 1, cbis)
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2317,15 +2428,33 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
+Artikeltitel geändert
+eingefügt
+Artikeltitel geändert
 eingefügt
 eingefügt
 
 nGS-Fundstelle
 46–4
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
 2017-035
 2017-035
+2019-033
+2019-033
+2019-033
+2019-033
 2017-035
 2017-035
 2017-035
@@ -2336,8 +2465,20 @@ nGS-Fundstelle
 
 Erlassdatum
 25.10.2010
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
 13.03.2017
 13.03.2017
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
 13.03.2017
 13.03.2017
 13.03.2017
@@ -2348,8 +2489,20 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2011
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.06.2017
 01.06.2017
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.06.2017
 01.06.2017
 01.06.2017
@@ -2362,30 +2515,151 @@ Vollzugsbeginn
 2017-035
 2019-022
 2017-035
+2019-033
+2017-035
+2019-033
+2019-033
 2017-035
 2017-035
-2017-035
-2017-035
-2017-035
+2019-033
 
 13.03.2017
 13.03.2017
 10.12.2018
 13.03.2017
+14.01.2019
+13.03.2017
+14.01.2019
+14.01.2019
 13.03.2017
 13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
+14.01.2019
 
 01.06.2017
 01.06.2017
 01.01.2019
 01.06.2017
+01.04.2019
+01.06.2017
+01.04.2019
+01.04.2019
 01.06.2017
 01.06.2017
+01.04.2019
+
+2019-033
+2019-033
+
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+
+2019-033
+2019-033
+
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+
+41
+
+217.15
+Bestimmung
+Art. 104, Abs. 1, abis)
+Art. 109
+Art. 110
+Art. 110, Abs. 1, a)
+Art. 114, Abs. 1, b)
+Art. 114, Abs. 1, c)
+Art. 116, Abs. 2
+Gliederungstitel 5.
+Art. 125, Abs. 1
+Gliederungstitel 5.2.
+Art. 128a
+Art. 128b
+Art. 133, Abs. 2
+Art. 133, Abs. 3
+Art. 133a
+Art. 134bis
+
+Änderungstyp
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2017-035
+2019-033
+
+Erlassdatum Vollzugsbeginn
+13.03.2017
 01.06.2017
-01.06.2017
+14.01.2019
+01.04.2019
+
+2019-033
+
+14.01.2019
+
+01.04.2019
+
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2017-035
+
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+13.03.2017
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.06.2017
 
 * Änderungstabelle - Nach Erlassdatum
@@ -2430,20 +2704,35 @@ Art. 44
 13.03.2017
 13.03.2017
 13.03.2017
+13.03.2017
+13.03.2017
+13.03.2017
+10.12.2018
+14.01.2019
 
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.01.2019
+01.04.2019
 
 Art. 44, Abs. 1
 Art. 44, Abs. 3bis
 Art. 46, Abs. 2
 Art. 50, Abs. 3
 Art. 60, Abs. 1, abis)
+Art. 61, Abs. 1
+Art. 104, Abs. 1, abis)
+Art. 134bis
+Art. 45, Abs. 2
+Art. 5, Abs. 1
 
-40
+42
 
 Änderungstyp
 Grunderlass
@@ -2461,6 +2750,11 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 nGS-Fundstelle
 46–4
@@ -2478,36 +2772,198 @@ nGS-Fundstelle
 2017-035
 2017-035
 2017-035
-
-217.15
-Erlassdatum
-13.03.2017
-13.03.2017
-13.03.2017
-10.12.2018
-
-Vollzugsbeginn
-01.06.2017
-01.06.2017
-01.06.2017
-01.01.2019
-
-Bestimmung
-Art. 61, Abs. 1
-Art. 104, Abs. 1, abis)
-Art. 134bis
-Art. 45, Abs. 2
-
-Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-nGS-Fundstelle
 2017-035
 2017-035
 2017-035
 2019-022
+2019-033
 
-41
+217.15
+Erlassdatum
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+
+Vollzugsbeginn
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Bestimmung
+Art. 7, Abs. 1bis
+Art. 15, Abs. 1
+Art. 19, Abs. 1, a)
+Art. 19, Abs. 1, b)
+Art. 19, Abs. 1, c)
+Art. 29, Abs. 1, c)
+Art. 32, Abs. 1, dbis)
+Art. 38, Abs. 2
+Art. 38, Abs. 2, a)
+Art. 38, Abs. 2, b)
+Art. 38, Abs. 2, c)
+Art. 50, Abs. 1
+Art. 50, Abs. 3
+Art. 50, Abs. 4
+Art. 70
+
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+
+Art. 70a
+Art. 72
+
+14.01.2019
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+
+Art. 72a
+Art. 92, Abs. 1, cbis)
+Art. 109
+
+14.01.2019
+
+01.04.2019
+
+Art. 110
+
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Art. 110, Abs. 1, a)
+Art. 114, Abs. 1, b)
+Art. 114, Abs. 1, c)
+Art. 116, Abs. 2
+Gliederungstitel 5.
+Art. 125, Abs. 1
+Gliederungstitel 5.2.
+Art. 128a
+Art. 128b
+Art. 133, Abs. 2
+Art. 133, Abs. 3
+Art. 133a
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Artikeltitel geändert
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+
+43
