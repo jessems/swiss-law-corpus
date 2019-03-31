@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.212"
 title: "Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei"
 lang: "de"
-version: "2009-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.212/versions/5716/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.212/versions/6004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei
 
-vom 26.03.2009 (Fassung in Kraft getreten am 01.07.2009)
+vom 26.03.2009 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Perimeter der Regionen sind auf der topographischen Karte des Amts für Wald, Wild und Fischerei eingezeichnet. Diese Karte ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>1</sup> Die Perimeter der Regionen sind auf der topographischen Karte des Amts für Wald und Natur eingezeichnet. Diese Karte ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 ###### Art. 3
 
@@ -40,9 +40,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 26.03.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_033 |
+| 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.03.2009 | 01.07.2009 | 2009_033 |
+| Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
