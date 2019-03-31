@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.636"
 title: "Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-09-01"
-source: "https://zh.odat.ch/cc/415.636-074.html"
+version: "2019-04-01"
+source: "https://zh.odat.ch/cc/415.636-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23818"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ Die Philosophische Fakultät der Universität Zürich verleiht gemeinsam mit der
 
 <sup>2</sup> Einzelne Module oder Teile davon können weiteren psychologischen Fachpersonen zugänglich gemacht werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
 
-<sup>3</sup> Pro Modul werden maximal 24 Weiterbildungsstudierende zugelassen. Diese werden an der Philosophischen Fakultät der Universität Zürich immatrikuliert bzw. registriert.
+<sup>3</sup> Pro Modul werden maximal 30 Weiterbildungsstudierende zugelassen. Diese werden an der Philosophischen Fakultät der Universität Zürich immatrikuliert.[^3]
 
 <sup>4</sup> Es besteht kein Anspruch auf Zulassung.
 
@@ -70,7 +70,7 @@ Die Philosophische Fakultät der Universität Zürich verleiht gemeinsam mit der
 - b. Wahl der Mitglieder der Studienleitung sowie der Studienleitungskoordinatorin bzw. des Studienleitungskoordinators,
 - c. Genehmigung des Budgets und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
 - d. Entscheid über die Annahme und die Vergabe von privaten Institutionen gestifteter Stipendien unter Berücksichtigung der Leitlinien der Stipendiengeber,
-- e. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- e. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^4],
 - f. Genehmigung des jährlichen Rechenschaftsberichts,
 - g. Antrag an die Trägerfakultäten zur Verleihung des Titels «Master of Advanced Studies UZH UniFr in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche»,
 - h. Wahl der Mitglieder des Beirats.
@@ -177,11 +177,9 @@ Die Philosophische Fakultät der Universität Zürich verleiht gemeinsam mit der
 
 <sup>4</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-###### § 15 Benotung
+###### § 15[^3] Benotung
 
-<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden mit den Noten 1–6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
-
-<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
+Die Leistungsnachweise sowie die Abschlussarbeit werden mit «bestanden» oder «nicht bestanden» bewertet.
 
 ###### § 16 Diploma Supplement
 
@@ -195,17 +193,17 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 
 # IV. Studienabschluss
 
-###### § 18 Master of Advanced Studies UZH UniFr in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche (MAS UZH UniFr in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche)
+###### § 18 Master of Advanced Studies UZH UniFr in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche
 
 <sup>1</sup> Der MAS-Studiengang umfasst 60 bis 90 Studientage sowie eine MAS-Abschlussarbeit und dauert 8 Semester.
 
 <sup>2</sup> Der MAS-Titel wird verliehen, wenn mindestens 60 ECTS Credits erworben sind, die MAS-Abschlussarbeit und Schlussprüfung mit Erfolg bestanden wurden, die Bestätigung über die Supervision und Selbsterfahrung und die notwendige Anzahl Fallberichte vorliegen sowie die Studiengebühren vollumfänglich geleistet wurden.
 
-<sup>3</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis oder gegebenenfalls ein Diplom oder Zertifikat über die erbrachten Leistungen.
+<sup>3</sup> Studierende, denen der MAS-Titel nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.[^3]
 
 ###### § 19 MAS-Abschlussarbeit
 
-<sup>1</sup> Die MAS-Abschlussarbeit besteht in der Regel aus einer fallbezogenen Dokumentation mit ergänzender Literaturarbeit. Sie ergibt 4 ECTS Credits.
+<sup>1</sup> Die MAS-Abschlussarbeit besteht in der Regel aus einer Falldokumentation mit ergänzender Literaturarbeit oder zwei Falldokumentationen. Sie ergibt 4 ECTS Credits.[^3]
 
 <sup>2</sup> Die MAS-Abschlussarbeit wird entweder angenommen oder, falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal sechs Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
 
@@ -243,7 +241,7 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 
 <sup>6</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel und der Kosten für die interne und externe Supervision sowie für die Selbsterfahrung sämtliche Gebühren eingeschlossen.
 
-<sup>7</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
+<sup>7</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^4].
 
 ###### § 23 Rücktritt
 
@@ -253,4 +251,5 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 
 [^1]: OS 66, 452; Begründung siehe ABl 2011, 1658.
 [^2]: Inkrafttreten: 1. September 2011.
-[^3]: LS 415.112.
+[^3]: Fassung gemäss B vom 4. März 2019 (OS 74, 239; ABl 2019-03-15). In Kraft seit 1. April 2019.
+[^4]: LS 415.112.
