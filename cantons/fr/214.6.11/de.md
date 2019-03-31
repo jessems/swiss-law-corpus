@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "de"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/5134/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/5959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die amtliche Vermessung
 
 (AVR)
 
-vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2017)
+vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -236,7 +236,7 @@ beschliesst:
 
 <sup>1</sup> Nach Erledigung der Einsprachen erstattet die Geometerin oder der Geometer dem Gemeinderat und dem Amt darüber Bericht.
 
-<sup>2</sup> Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen dem Amt für Landwirtschaft und diejenigen der Flurbereinigungen der Forstwirtschaft dem Amt für Wald, Wild und Fischerei zur Genehmigung unterbreitet werden.
+<sup>2</sup> Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen dem Amt für Landwirtschaft und diejenigen der Flurbereinigungen der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
 
 ###### Art. 27 Inkrafttreten (Art. 71 AVG)
 
@@ -611,6 +611,7 @@ beschliesst:
 | 21.02.2017 | Art. 63 | geändert | 01.04.2017 | 2017_018 |
 | 21.02.2017 | Art. 63a | eingefügt | 01.04.2017 | 2017_018 |
 | 21.02.2017 | Art. 64 | aufgehoben | 01.04.2017 | 2017_018 |
+| 02.04.2019 | Art. 26 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -639,6 +640,7 @@ beschliesst:
 | Art. 23 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 25 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 26 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 26 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 27 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 30 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Abschnitt 3.1 | aufgehoben | 21.02.2017 | 01.04.2017 | 2017_018 |
