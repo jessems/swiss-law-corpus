@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/2147/show_as_json"
+version: "2019-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/2345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.01.2018)
+Vom 07.09.1981 (Stand 01.04.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -236,8 +236,8 @@ beschliesst:[^2]
 - b. des Verfassungsrates,
 - c. des Regierungsrates,
 - d. des Mitglieds des Ständerates,
-- e. \* der Präsidien und der Mitglieder der Zivilkreisgerichte,
-- f. der Friedensrichter und deren Stellvertreter.
+- e. \* …
+- f. \* der Friedensrichterinnen und Friedensrichter.
 - g. \* ...
 
 ###### § 23 Gemeindewahlen
@@ -278,8 +278,8 @@ beschliesst:[^2]
 
 - a. der Regierungsrat,
 - b. das Mitglied des Ständerats,
-- c. \* die Präsidien und die Mitglieder der Zivilkreisgerichte,
-- d. die Friedensrichter und deren Stellvertreter,
+- c. \* …
+- d. \* die Friedensrichterinnen und Friedensrichter,
 - e. die Behörden der Einwohnergemeinde gemäss Gemeindeordnung,
 - f. die Behörden der Bürgergemeinde (Gemeindegesetz § 142 Absatz 2).
 - g. \* ...
@@ -302,7 +302,7 @@ beschliesst:[^2]
 
 ###### § 30 Stille Wahl
 
-<sup>1</sup> Die Stille Wahl ist möglich bei der Wahl der Präsidien und der Mitglieder der Zivilkreisgerichte sowie der Friedensrichterinnen, Friedensrichter und deren Stellvertretungen. \*
+<sup>1</sup> Die Stille Wahl ist möglich bei der Wahl der Friedensrichterinnen und Friedensrichter. \*
 
 <sup>2</sup> Für welche Gemeindewahlen die Stille Wahl möglich ist, bestimmen die Gemeinden in der Gemeindeordnung.
 
@@ -898,7 +898,7 @@ GS 27.820
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4105)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4107)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1037,6 +1037,12 @@ GS 27.820
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.041 |
 | 28.09.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 17.05.2018 | 01.04.2019 | § 22 Abs. 1, Bst. e. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 22 Abs. 1, Bst. f. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 27 Abs. 1, Bst. c. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 27 Abs. 1, Bst. d. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 30 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1080,6 +1086,8 @@ GS 27.820
 | § 19 Abs. 2<sup>bis</sup> | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
 | § 20 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 22 Abs. 1, Bst. e. | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
+| § 22 Abs. 1, Bst. e. | 17.05.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
+| § 22 Abs. 1, Bst. f. | 17.05.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 22 Abs. 1, Bst. g. | 26.06.1997 | 01.01.1998 | aufgehoben | GS 32.929 |
 | § 24 Abs. 3 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 24 Abs. 4 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
@@ -1089,9 +1097,12 @@ GS 27.820
 | § 26 Abs. 3 | 05.03.2015 | 01.01.2016 | geändert | GS 2015.057 |
 | § 26 Abs. 4 | 05.03.2015 | 01.01.2016 | eingefügt | GS 2015.057 |
 | § 27 Abs. 1, Bst. c. | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
+| § 27 Abs. 1, Bst. c. | 17.05.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
+| § 27 Abs. 1, Bst. d. | 17.05.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 27 Abs. 1, Bst. g. | 26.06.1997 | 01.01.1998 | aufgehoben | GS 32.929 |
 | § 28 Abs. 5 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 30 Abs. 1 | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
+| § 30 Abs. 1 | 17.05.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 30 Abs. 3 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934) bzw. Berichtigung vom 14.08.2006 (GS 35.953 |
 | § 31 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 32 Abs. 2 | 21.11.1994 | 01.07.1995 | aufgehoben | GS 32.75 |
@@ -1175,6 +1186,7 @@ GS 27.820
 | Anhang 1 | 05.03.2015 | 01.01.2016 | Name und Inhalt geändert | GS 2015.057 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
+| Anhang 1 | 17.05.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 29. November 1981 angenommen.
