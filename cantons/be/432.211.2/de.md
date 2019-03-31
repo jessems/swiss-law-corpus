@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/131463/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/131467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2018)
+vom 28.05.2008 (Stand 01.04.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -240,7 +240,9 @@ Vorjahrs zu berücksichtigen.
 3
 
 Wenn das Einkommen des laufenden Jahres voraussichtlich um mehr als 20
-Prozent tiefer ist als das Vorjahreseinkommen, ist auf Antrag der Eltern ab Eintritt der Änderung auf das reduzierte Einkommen abzustellen.
+Prozent tiefer ist als das Vorjahreseinkommen, ist auf Antrag der Eltern auf das
+reduzierte Einkommen abzustellen. Die Anpassung erfolgt auf den Folgemonat
+nach Einreichung aller Belege. *
 4
 
 Vom massgebenden Einkommen abzuziehen sind Unterhaltsbeiträge, an geschiedene, gerichtlich oder tatsächlich getrennt lebende Ehegatten sowie die
@@ -261,10 +263,10 @@ Art. 14
 Abzüge *
 1
 Vom massgebenden Einkommen abgezogen werden kann pro Familienmitglied ein Pauschalbetrag von *
-a * 3840 Franken bei einer Familiengrösse von drei Personen,
-b * 6020 Franken bei einer Familiengrösse von vier Personen,
-c * 7110 Franken bei einer Familiengrösse von fünf Personen,
-d * 7660 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a * 3800 Franken bei einer Familiengrösse von drei Personen,
+b * 6000 Franken bei einer Familiengrösse von vier Personen,
+c * 7000 Franken bei einer Familiengrösse von fünf Personen,
+d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
 3
@@ -272,7 +274,6 @@ Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (
 Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie
 der Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom
 21. Mai 2000 (StG1)) zulässig ist.
-
 1)
 
 BSG 661.11
@@ -295,7 +296,7 @@ b*
 12.15 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
 6.07 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
-Bis zu einem massgebenden Einkommen von 43'400 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 161'880 Franken wird der Maximalansatz erhoben. *
+Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
 4
 
 Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimalund dem Maximalansatz entsprechend dem massgebenden Einkommen unter
@@ -344,6 +345,11 @@ Art. 21
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2008 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 13.02.2019 *
+Art. T1-1 *
+1
+Die Änderung der Artikel 14 und 15 werden erst ab 1. August 2019 anwendbar.
 
 Bern, 28. Mai 2008
 
@@ -605,6 +611,14 @@ Beschluss
 30.01.2018
 30.01.2018
 30.01.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 432.211.2
 Inkrafttreten
@@ -629,6 +643,14 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Element
 Art. 15 Abs. 3
@@ -652,6 +674,14 @@ Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 3
+Art. 12 Abs. 3
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, d
+Art. 15 Abs. 3
+Titel T1
+Art. T1-1
 
 Änderung
 geändert
@@ -675,6 +705,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 16-015
@@ -698,6 +736,14 @@ BAG-Fundstelle
 18-022
 18-022
 18-022
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 432.211.2
 
@@ -724,6 +770,7 @@ Art. 9 Abs. 1
 Art. 9 Abs. 3
 Art. 11 Abs. 3
 Art. 12
+Art. 12 Abs. 3
 Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1
@@ -732,6 +779,8 @@ Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
@@ -742,10 +791,7 @@ Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
-Art. 14 Abs. 1, d
-Art. 14 Abs. 1, d
-Art. 14 Abs. 1, d
-Art. 14 Abs. 1, d
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 
 Beschluss
@@ -768,6 +814,7 @@ Beschluss
 18.01.2012
 18.01.2012
 18.01.2012
+13.02.2019
 18.01.2012
 03.09.2008
 18.01.2012
@@ -776,21 +823,20 @@ Beschluss
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
 
 Inkrafttreten
 01.08.2008
@@ -812,6 +858,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.04.2019
 01.08.2012
 01.08.2008
 01.08.2012
@@ -820,21 +867,20 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
 
 Änderung
 Erstfassung
@@ -856,6 +902,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -864,21 +911,20 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 08-64
@@ -900,6 +946,7 @@ BAG-Fundstelle
 12-20
 12-20
 12-20
+19-009
 12-20
 08-98
 12-20
@@ -908,24 +955,28 @@ BAG-Fundstelle
 16-015
 17-016
 18-022
+19-009
 12-20
 14-30
 16-015
 17-016
 18-022
+19-009
 12-20
 14-30
 16-015
 17-016
 18-022
+19-009
 12-20
-14-30
-16-015
-17-016
-18-022
 
 11
 Element
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, d
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 1
@@ -945,11 +996,19 @@ Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 15 Abs. 3
 Art. 18 Abs. 1
+Titel T1
+Art. T1-1
 Anhang 1
 
 432.211.2
 Beschluss
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
@@ -969,10 +1028,18 @@ Beschluss
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
+13.02.2019
+13.02.2019
 18.01.2012
 
 Inkrafttreten
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
@@ -992,7 +1059,10 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
+01.04.2019
+01.04.2019
 01.08.2012
 
 Änderung
@@ -1016,9 +1086,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+14-30
+16-015
+17-016
+18-022
+19-009
 12-20
 14-30
 16-015
@@ -1038,7 +1121,10 @@ BAG-Fundstelle
 16-015
 17-016
 18-022
+19-009
 12-20
+19-009
+19-009
 12-20
 
 1

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/131463/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/131467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2018)
+du 28.05.2008 (état au 01.04.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -249,7 +249,8 @@ Le revenu déterminant est calculé en prenant en compte la situation financièr
 
 S’il est probable que le revenu de l’année en cours soit inférieur de plus de 20
 pour cent à celui de l’année précédente, le calcul est effectué sur cette base
-pour autant que les parents en fassent la demande dès la survenance du changement.
+pour autant que les parents en fassent la demande. L’adaptation est effective
+le mois suivant la remise de l’ensemble des justificatifs requis. *
 4
 
 Les contributions d’entretien versées à des conjoints divorcés ou à des
@@ -276,10 +277,10 @@ Déductions *
 1
 Une somme forfaitaire par membre de la famille peut être déduite du revenu
 déterminant à hauteur de *
-a * 3840 francs pour une famille de trois personnes,
-b * 6020 francs pour une famille de quatre personnes,
-c * 7110 francs pour une famille de cinq personnes,
-d * 7660 francs pour une famille de six personnes ou plus.
+a * 3800 francs pour une famille de trois personnes,
+b * 6000 francs pour une famille de quatre personnes,
+c * 7000 francs pour une famille de cinq personnes,
+d * 7700 francs pour une famille de six personnes ou plus.
 2
 Est déterminant le nombre de personnes vivant sous le même toit (parents et
 enfants envers lesquels ils ont une obligation d’entretien).
@@ -304,8 +305,8 @@ a*
 b * 6,07 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
-Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'400 francs; le
-tarif maximal est facturé à partir d’un revenu déterminant de 161'880 francs. *
+Le tarif minimal est facturé jusqu’à un revenu déterminant de 43'000 francs; le
+tarif maximal est facturé à partir d’un revenu déterminant de 160'000 francs. *
 4
 
 Le tarif par heure de prise en charge est fixé de manière linéaire entre le tarif
@@ -374,9 +375,16 @@ Abrogée par O du 2.11.2011 sur les prestations d'insertion sociale (OPIS); RSB 
 Abrogée par O du 2.11.2011 sur les prestations d'insertion sociale (OPIS); RSB 860.113
 
 432.211.2
-Berne, le 28 mai 2008
 
 8
+
+T1 Disposition transitoire de la modification du 13.02.2019 *
+Art. T1-1 *
+1
+La modification des articles 14 et 15 s’applique à partir du 1 er août 2019.
+
+Berne, le 28 mai 2008
+
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -628,6 +636,14 @@ Décision
 30.01.2018
 30.01.2018
 30.01.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 10
 Entrée en vigueur
@@ -653,6 +669,14 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Elément
 
@@ -682,6 +706,14 @@ Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 3
+Art. 12 al. 3
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 15 al. 3
+Titre T1
+Art. T1-1
 
 modifié
 modifié
@@ -705,6 +737,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 
 16-015
 16-015
@@ -728,6 +768,14 @@ modifié
 18-022
 18-022
 18-022
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 11
 
@@ -757,6 +805,7 @@ Art. 9 al. 1
 Art. 9 al. 3
 Art. 11 al. 3
 Art. 12
+Art. 12 al. 3
 Art. 14
 Art. 14 al. 1
 Art. 14 al. 1
@@ -765,6 +814,8 @@ Art. 14 al. 1, a
 Art. 14 al. 1, a
 Art. 14 al. 1, a
 Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b
@@ -775,10 +826,7 @@ Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
-Art. 14 al. 1, d
-Art. 14 al. 1, d
-Art. 14 al. 1, d
-Art. 14 al. 1, d
+Art. 14 al. 1, c
 
 28.05.2008
 22.04.2009
@@ -799,6 +847,7 @@ Art. 14 al. 1, d
 18.01.2012
 18.01.2012
 18.01.2012
+13.02.2019
 18.01.2012
 03.09.2008
 18.01.2012
@@ -807,20 +856,19 @@ Art. 14 al. 1, d
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
+13.02.2019
 
 Entrée en vigueur
 01.08.2008
@@ -842,6 +890,7 @@ Entrée en vigueur
 01.08.2012
 01.08.2012
 01.08.2012
+01.04.2019
 01.08.2012
 01.08.2008
 01.08.2012
@@ -850,20 +899,19 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
+01.04.2019
 
 Modification
 
@@ -888,6 +936,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -896,17 +945,16 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -930,6 +978,7 @@ modifié
 12-20
 12-20
 12-20
+19-009
 12-20
 08-98
 12-20
@@ -938,20 +987,19 @@ modifié
 16-015
 17-016
 18-022
+19-009
 12-20
 14-30
 16-015
 17-016
 18-022
+19-009
 12-20
 14-30
 16-015
 17-016
 18-022
-12-20
-14-30
-16-015
-17-016
+19-009
 
 432.211.2
 
@@ -961,6 +1009,11 @@ Elément
 
 Décision
 
+Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 15
 Art. 15 al. 1
@@ -981,10 +1034,18 @@ Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
+Art. 15 al. 3
 Art. 18 al. 1
+Titre T1
+Art. T1-1
 Annexe 1
 
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
@@ -1004,11 +1065,19 @@ Annexe 1
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
 18.01.2012
+13.02.2019
+13.02.2019
 18.01.2012
 
 Entrée en vigueur
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
@@ -1028,13 +1097,17 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
 01.08.2012
+01.04.2019
+01.04.2019
 01.08.2012
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 modifié
@@ -1056,9 +1129,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 Contenu modifié
 
+12-20
+14-30
+16-015
+17-016
 18-022
+19-009
 12-20
 14-30
 16-015
@@ -1078,7 +1163,10 @@ Contenu modifié
 16-015
 17-016
 18-022
+19-009
 12-20
+19-009
+19-009
 12-20
 
 1
