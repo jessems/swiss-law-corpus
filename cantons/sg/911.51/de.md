@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/2325/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/2530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
 
 (GIVU)
 
-vom 28.06.1979 (Stand 01.01.2018)
+vom 28.06.1979 (Stand 01.04.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -46,7 +46,7 @@ als Gesetz:[^4]
 
 <sup>1</sup> Das Kind hat für die Dauer der Unterhaltspflicht der Eltern, längstens bis zum vollendeten 25. Altersjahr, Anspruch auf Vorschüsse für elterliche Unterhaltsbeiträge, wenn diese:
 
-- a)\* in einem vollstreckbaren Urteil oder in einem Unterhaltsvertrag nach Art. 287 des Schweizerischen Zivilgesetzbuches festgesetzt sind;
+- a)\* in einem vollstreckbaren Urteil nach Art. 285 des Schweizerischen Zivilgesetzbuches oder in einem Unterhaltsvertrag nach Art. 287 des Schweizerischen Zivilgesetzbuches festgesetzt sind. Der Unterhaltsbeitrag umfasst Bar- und Betreuungsunterhalt;
 - b) trotz angemessener Inkassoversuche nicht rechtzeitig eingehen.
 
 <sup>2</sup> Bevorschusst werden Unterhaltsbeiträge, die:
@@ -166,6 +166,7 @@ nGS 34–118
 | Art. 1 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 2 | geändert | 26–25 | 10.01.1991 | *keine Angabe* |
 | Art. 2, Abs. 1, a) | geändert | 33–104 | 27.09.1998 | *keine Angabe* |
+| Art. 2, Abs. 1, a) | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 2, Abs. 3 | geändert | 47–149 | 24.04.2012 | *keine Angabe* |
 | Art. 3, Abs. 1, c) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
 | Art. 3, Abs. 1, e) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
@@ -202,6 +203,7 @@ nGS 34–118
 | 24.04.2012 | *keine Angabe* | Art. 2, Abs. 3 | geändert | 47–149 |
 | 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, g) | geändert | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, h) | eingefügt | 2017-064 |
+| 29.01.2019 | 01.04.2019 | Art. 2, Abs. 1, a) | geändert | 2019-024 |
 
 [^1]: ABl 1978, 1135.
 [^2]: Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
