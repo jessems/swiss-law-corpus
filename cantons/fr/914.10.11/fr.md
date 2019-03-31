@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "fr"
-version: "2014-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/5953/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/5990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les épizooties
 
 (OEpiz)
 
-du 08.04.2014 (version entrée en vigueur le 01.09.2014)
+du 08.04.2014 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -154,7 +154,7 @@ Arrête:
 
 ###### Art. 14 Collaboration
 
-<sup>1</sup> Les agents ou agentes de la police des épizooties, dans l'exécution de leurs missions, peuvent obtenir l'appui des unités administratives cantonales, en particulier celui de la Police cantonale, du Service de la protection de la population et des affaires militaires, du Service de la santé publique, du Service du médecin cantonal, du Service de l'environnement, du Service des forêts et de la faune et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
+<sup>1</sup> Les agents ou agentes de la police des épizooties, dans l'exécution de leurs missions, peuvent obtenir l'appui des unités administratives cantonales, en particulier celui de la Police cantonale, du Service de la protection de la population et des affaires militaires, du Service de la santé publique, du Service du médecin cantonal, du Service de l'environnement, du Service des forêts et de la nature et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
 
 <sup>2</sup> En présence d'une situation extraordinaire au sens de la législation sur la protection de la population, ils peuvent également obtenir l'appui des Organes communaux de conduite (ORCOC) dans le cadre de l'exécution de leurs missions sur le plan communal.
 
@@ -426,12 +426,14 @@ Arrête:
 | 19.08.2014 | Art. 35 | modifié | 01.09.2014 | 2014_064 |
 | 19.08.2014 | Section 8 | modifié | 01.09.2014 | 2014_064 |
 | 19.08.2014 | Art. 38 | modifié | 01.09.2014 | 2014_064 |
+| 02.04.2019 | Art. 14 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 08.04.2014 | 01.05.2014 | 2014_039 |
+| Art. 14 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 35 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Section 8 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 38 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
