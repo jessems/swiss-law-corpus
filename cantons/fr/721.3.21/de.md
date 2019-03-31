@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.21"
 title: "Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey"
 lang: "de"
-version: "2010-05-26"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.21/versions/5362/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.21/versions/5972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6400"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey
 
-vom 26.05.2010 (Fassung in Kraft getreten am 26.05.2010)
+vom 26.05.2010 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Der ganze Wald auf den Parzellen 647, 648, 670, 952, 1174, 1297, 1302a und 1302b auf dem Gebiet der Gemeinde Charmey wird zum Waldreservat Le Lapé erklärt. Der Perimeter wird auf dem Plan im Massstab 1:7500, der am 4. Dezember 2009 vom Büro Nouvelle Forêt Sàrl, Freiburg, erstellt wurde, ausgewiesen.
 
-<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der am 4. Dezember 2009 zwischen den betreffenden Waldeigentümern und der Direktion der Institutionen und der Land- und Forstwirtschaft abgeschlossene Dienstbarkeitsvertrag wird genehmigt.
 
@@ -55,7 +55,7 @@ beschliesst:
 
 - a) das Beweiden durch Rinder auf den wenigen Lichtungen und bestehenden Öffnungen im Wald, sofern die Rinderart und die Belastung der Situation bei der Unterzeichnung der Dienstbarkeitsvertrag vergleichbar bleiben;
 - b) das Schlagen von Holz zur Herstellung von Pflöcken zur Einzäunung der Weiden, die neben dem Perimeter des Reservats liegen;
-- c) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers, die Folgen für die angrenzenden Waldbestände haben könnte. Diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet und bezahlt werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
+- c) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers, die Folgen für die angrenzenden Waldbestände haben könnte. Diese Eingriffe müssen vom Amt für Wald und Natur angeordnet und bezahlt werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
 - d) waldbauliche Eingriffe zur Gewährleistung der Sicherheit der markierten Fusswege;
 - e) das Fällen von dürren Bäumen, die Alpweiden beeinträchtigen, von stehenden dürren Bäumen am Rand der Weide oder die Beseitigung von auf Weiden gestürzten Bäumen;
 - f) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
@@ -71,11 +71,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 26.05.2010 | Erlass | Grunderlass | 26.05.2010 | 2010_063 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, c) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.05.2010 | 26.05.2010 | 2010_063 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.3.12 eingeordnet.
