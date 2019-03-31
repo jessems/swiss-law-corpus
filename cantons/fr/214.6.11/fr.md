@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "fr"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/5134/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/5959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la mensuration officielle
 
 (RMO)
 
-du 22.03.2005 (version entrée en vigueur le 01.04.2017)
+du 22.03.2005 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -236,7 +236,7 @@ Arrête:
 
 <sup>1</sup> Lorsque les réclamations sont liquidées, les géomètres font rapport au conseil communal et au Service.
 
-<sup>2</sup> Conformément à l'article 149 de la loi du 30 mai 1990 sur les améliorations foncières (LAF), les documents relatifs aux groupements parcellaires agricoles sont soumis à l'approbation du Service de l'agriculture et ceux qui sont relatifs aux groupements parcellaires forestiers, à celle du Service des forêts et de la faune.
+<sup>2</sup> Conformément à l'article 149 de la loi du 30 mai 1990 sur les améliorations foncières (LAF), les documents relatifs aux groupements parcellaires agricoles sont soumis à l'approbation du Service de l'agriculture et ceux qui sont relatifs aux groupements parcellaires forestiers, à celle du Service des forêts et de la nature.
 
 ###### Art. 27 Mise en vigueur (art. 71 LMO)
 
@@ -611,6 +611,7 @@ Arrête:
 | 21.02.2017 | Art. 63 | modifié | 01.04.2017 | 2017_018 |
 | 21.02.2017 | Art. 63a | introduit | 01.04.2017 | 2017_018 |
 | 21.02.2017 | Art. 64 | abrogé | 01.04.2017 | 2017_018 |
+| 02.04.2019 | Art. 26 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -639,6 +640,7 @@ Arrête:
 | Art. 23 | modifié | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 25 | modifié | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 26 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 26 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 27 | modifié | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 30 | modifié | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Section 3.1 | abrogé | 21.02.2017 | 01.04.2017 | 2017_018 |
