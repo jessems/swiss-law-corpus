@@ -3,21 +3,21 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "fr"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/27833/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "pdf"
 ---
 
 922.12
 Règlement concernant l'examen d'aptitude pour chasseurs
-du 10.05.1999 (version entrée en vigueur le 01.02.2015)
+du 10.05.1999 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages;
-Vu le concordat du 22 mai 1978 sur l'exercice et la surveillance de la
-chasse;
-Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammi fères, des oiseaux sauvages et de leurs biotopes (la loi);
+Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages;
+Vu le concordat du 22 mai 1978 sur l'exercice et la surveillance de la chasse;
+Vu la loi du 14 novembre 1996 sur la chasse et la protection des mammifères,
+des oiseaux sauvages et de leurs biotopes (la loi);
 Sur la proposition de la Direction de l'intérieur et de l'agriculture,
 
 Arrête:
@@ -53,17 +53,16 @@ Examen d'aptitude pour chasseurs – R
 Art. 3
 Examen complémentaire
 1
-Sont soumis à l'examen complémentaire tous les chasseurs (y compris
-ceux qui ont été titulaires d'un permis de chasse fribourgeois antérieur à
-1962) qui veulent chasser avec l'arme à canon rayé mais qui n'ont jamais
-subi avec succès cet examen ou qui n'ont jamais été titulaires d'un permis
-pour la chasse avec l'arme à canon rayé dans les territoires de montagne.
+Sont soumis à l'examen complémentaire tous les chasseurs (y compris ceux
+qui ont été titulaires d'un permis de chasse fribourgeois antérieur à 1962) qui
+veulent chasser avec l'arme à canon rayé mais qui n'ont jamais subi avec succès cet examen ou qui n'ont jamais été titulaires d'un permis pour la chasse
+avec l'arme à canon rayé dans les territoires de montagne.
 Art. 4
 Nouvel examen
 1
 En cas d'application de l'article 19 al. 2 de la loi, les personnes soumises à
 un nouvel examen d'aptitude sont soumises à toutes les épreuves et activités
-mentionnées à l'article 2 et, le cas échéant, à l'article 3 du présent règle ment.
+mentionnées à l'article 2 et, le cas échéant, à l'article 3 du présent règlement.
 2
 
 Organisation de l'examen
@@ -71,25 +70,27 @@ Organisation de l'examen
 Art. 5
 Commission d'examen
 1
-Il est institué une commission d'examen dont les compétences et attribu tions sont fixées par le présent règlement et ses dispositions d'application.
+Il est institué une commission d'examen dont les compétences et attributions
+sont fixées par le présent règlement et ses dispositions d'application.
 2
-La commission d'examen est composée d'un représentant du Service des
-forêts et de la faune (ci-après: le Service), qui la préside, et de cinq autres
+La commission d'examen est composée d'un représentant du Service des forêts et de la nature (ci-après: le Service), qui la préside, et de cinq autres
 membres représentant les chasseurs, les formateurs des candidats et les
-gardes-faune, qui sont nommés par la Direction des institutions, de l'agricul ture et des forêts (ci-après: la Direction).
+gardes-faune, qui sont nommés par la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
 3
 Les membres de la commission d'examen touchent les indemnités fixées
 pour les membres des commissions de l'administration de l'Etat. Ils sont liés
-par le secret de fonction, notamment en ce qui concerne l'examen et les can didats; cette obligation subsiste après la cessation de fonction.
+par le secret de fonction, notamment en ce qui concerne l'examen et les candidats; cette obligation subsiste après la cessation de fonction.
 Art. 6
 Fonds d'examen
 1
 Il est constitué un fonds d'examen (ci-après: le fonds), géré par le Service.
 2
-Le fonds est alimenté par le fonds existant au moment de l'entrée en vi gueur du présent règlement, par les taxes d'inscription à l'examen et, si nécessaire, par des versements de l'Etat.
+Le fonds est alimenté par le fonds existant au moment de l'entrée en vigueur
+du présent règlement, par les taxes d'inscription à l'examen et, si nécessaire,
+par des versements de l'Etat.
 3
 Le fonds est destiné à couvrir les frais relatifs aux examens tels que les
-achats de matériel d'examen, la location de stands de tir et d'autres installa tions, les indemnités dues aux personnes qui organisent l'examen.
+achats de matériel d'examen, la location de stands de tir et d'autres installations, les indemnités dues aux personnes qui organisent l'examen.
 
 2
 
@@ -107,12 +108,11 @@ Admission
 Sont admises aux épreuves d'examen les personnes qui:
 a) sont âgées de 18 ans révolus le 1er août de l'année où a lieu la dernière
 épreuve;
-b) sont domiciliées dans le canton de Fribourg, dans un canton dont
-l'examen n'est pas reconnu dans le canton de Fribourg ou à l'étranger;
+b) sont domiciliées dans le canton de Fribourg, dans un canton dont l'examen n'est pas reconnu dans le canton de Fribourg ou à l'étranger;
 c) ne tombent pas sous le coup de l'article 19 al. 1 let. b, e ou f de la loi.
 2
-Sont réservés les articles 3 à 5 du concordat du 22 mai 1978 sur l'exercice
-et la surveillance de la chasse.
+Sont réservés les articles 3 à 5 du concordat du 22 mai 1978 sur l'exercice et
+la surveillance de la chasse.
 Art. 8
 Inscription
 1
@@ -130,21 +130,21 @@ c) pour l'examen complémentaire: 120 francs.
 2
 Les délais de versement des émoluments sont fixés par le Service.
 3
-Les émoluments versés sont restitués si le candidat n'est pas admis à l'examen, s'il renonce à s'y présenter et en informe le Service au moins huit jours
-à l'avance ou s'il en est empêché pour cause de force majeure dûment éta blie.
+Les émoluments versés sont restitués si le candidat n'est pas admis à l'examen, s'il renonce à s'y présenter et en informe le Service au moins huit jours à
+l'avance ou s'il en est empêché pour cause de force majeure dûment établie.
 4
 Les émoluments qui ne sont pas restitués sont acquis au fonds.
 5
 Quel que soit le résultat des épreuves, les émoluments ne sont pas restitués.
-4
-
-Epreuves de l'examen
-
+4 Epreuves de l'examen
 Art. 10
 Examen de base – Epreuves pratiques
 1
 Les épreuves pratiques comprennent, en règle générale, les disciplines suivantes:
-a) l'identification d'animaux;
+a)
+
+l'identification d'animaux;
+
 3
 
 922.12
@@ -156,8 +156,8 @@ c)
 d)
 e)
 
-l'estimation de distances pour la chasse avec l'arme à canon lisse et
-avec l'arme à canon rayé;
+l'estimation de distances pour la chasse avec l'arme à canon lisse et avec
+l'arme à canon rayé;
 la connaissance des armes à canon lisse et à canon rayé ainsi que des
 instruments optiques;
 le maniement de l'arme à canon lisse et les mesures de sécurité;
@@ -169,9 +169,8 @@ Examen de base – Activités de protection
 Les activités de protection doivent donner aux candidats des connaissances
 pratiques, notamment dans les domaines suivants: conservation et entretien
 de biotopes, connaissance de la forêt et de l'équilibre sylvocynégétique, protection des espèces rares ou menacées, sauvegarde des jeunes animaux, prévention des accidents dont les animaux sauvages sont victimes, prévention
-des dégâts causés par les animaux sauvages, méthodes de chasse, effets du
-tir sur le gibier, recherche du gibier blessé, soin au gibier abattu, relations
-publiques en matière de chasse.
+des dégâts causés par les animaux sauvages, méthodes de chasse, effets du tir
+sur le gibier, recherche du gibier blessé, soin au gibier abattu, relations publiques en matière de chasse.
 2
 Le Service organise et contrôle cette activité en collaboration avec les associations de chasseurs et de protection de la nature.
 Art. 12
@@ -183,16 +182,15 @@ a) les législations fédérale et cantonale sur la chasse;
 b) les animaux sauvages: détermination, biologie, milieux, mœurs, maladies, protection, dégâts et prévention des dégâts;
 c) les armes et munitions autorisées ou interdites pour la chasse, balistique, mesures de sécurité, instruments optiques;
 d) les chiens de chasse: races, biologie, maladies, emploi;
-e) l'exercice de la chasse: modes de chasse, us et coutumes, éthique,
-comportement du chasseur, recherche du gibier blessé ou péri, soins
-au gibier abattu, vocabulaire cynégétique.
+e) l'exercice de la chasse: modes de chasse, us et coutumes, éthique, comportement du chasseur, recherche du gibier blessé ou péri, soins au gibier abattu, vocabulaire cynégétique.
 Art. 13
 Examen de base – Admission aux épreuves
 1
 Sont admis aux activités de protection les candidats dont l'inscription a été
 acceptée.
 2
-Sont admis aux épreuves pratiques les candidats qui ont accompli le programme des activités de protection et qui ont payé l'émolument fixé à l'ar ticle 9 al. 1 let. a du présent règlement.
+Sont admis aux épreuves pratiques les candidats qui ont accompli le programme des activités de protection et qui ont payé l'émolument fixé à l'article
+9 al. 1 let. a du présent règlement.
 
 4
 
@@ -205,18 +203,17 @@ Examen de base – Organisation
 1
 L'examen de base est organisé, en principe, tous les deux ans.
 2
-Le Service, après consultation de la commission d'examen, organise l'exa men de base et en fixe les dates et les lieux.
+Le Service, après consultation de la commission d'examen, organise l'examen de base et en fixe les dates et les lieux.
 Art. 15
 Examen complémentaire – Admission
 1
-Sont admis aux épreuves de l'examen complémentaire les candidats qui
-ont réussi l'examen de base, dont l'inscription a été acceptée et qui ont payé
+Sont admis aux épreuves de l'examen complémentaire les candidats qui ont
+réussi l'examen de base, dont l'inscription a été acceptée et qui ont payé
 l'émolument fixé à l'article 9 al. 1 let. c.
 Art. 16
 Examen complémentaire – Epreuves
 1
-L'examen complémentaire comprend, en règle générale, les disciplines
-suivantes:
+L'examen complémentaire comprend, en règle générale, les disciplines suivantes:
 a) le tir avec l'arme à canon rayé;
 b) le maniement de l'arme à canon rayé et les mesures de sécurité.
 Art. 17
@@ -224,12 +221,11 @@ Examen complémentaire – Organisation
 1
 L'examen complémentaire est organisé, en principe, tous les deux ans.
 2
-Le Service, après consultation de la commission d'examen, organise l'exa men complémentaire et en fixe les dates et les lieux.
+Le Service, après consultation de la commission d'examen, organise l'examen complémentaire et en fixe les dates et les lieux.
 Art. 18
 Ordonnance de la Direction
 1
-La Direction, après consultation de la commission d'examen, édicte une
-ordonnance portant sur les différentes épreuves et sur les conditions de réussite.
+La Direction, après consultation de la commission d'examen, édicte une ordonnance portant sur les différentes épreuves et sur les conditions de réussite.
 5
 
 Résultats et certificat
@@ -238,11 +234,11 @@ Art. 19
 Appréciation
 1
 L'appréciation des épreuves pratiques prévues par l'article 10 ainsi que de
-l'examen complémentaire prévu par l'article 16 du présent règlement est
-faite par le Service; celui-ci transmet sa décision au candidat.
+l'examen complémentaire prévu par l'article 16 du présent règlement est faite
+par le Service; celui-ci transmet sa décision au candidat.
 2
-L'appréciation de l'activité de protection et des épreuves théoriques est
-faite par la commission d'examen; celle-ci transmet sa décision au candidat.
+L'appréciation de l'activité de protection et des épreuves théoriques est faite
+par la commission d'examen; celle-ci transmet sa décision au candidat.
 
 5
 
@@ -255,7 +251,8 @@ Conditions de réussite
 1
 Le candidat réussit l'examen de base s'il obtient le minimum de points fixé
 par la Direction pour les épreuves pratiques, d'une part, et pour les épreuves
-théoriques, d'autre part, et s'il a accompli le programme complet des activités de protection.
+théoriques, d'autre part, et s'il a accompli le programme complet des activités
+de protection.
 2
 Le candidat réussit l'examen complémentaire s'il obtient le minimum de
 points fixé par la Direction pour cet examen.
@@ -274,7 +271,7 @@ Le candidat qui, sans motif suffisant, ne se présente pas ou abandonne les
 Art. 21
 Recours
 1
-Les décisions prises en application du présent règlement sont sujettes à re cours conformément au code de procédure et de juridiction administrative.
+Les décisions prises en application du présent règlement sont sujettes à recours conformément au code de procédure et de juridiction administrative.
 2
 Toutefois, les décisions prises en application de l'article 19 sont sujettes à
 réclamation préalable, dans les dix jours, auprès de l'autorité qui a statué.
@@ -318,7 +315,6 @@ Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 922.12
 
 Examen d'aptitude pour chasseurs – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -342,10 +338,10 @@ Elément touché
 08.04.2003
 08.04.2003
 08.04.2003
-08.04.2003
 16.12.2003
 20.01.2015
 20.01.2015
+02.04.2019
 
 Acte
 Art. 1
@@ -363,12 +359,12 @@ Art. 6
 Art. 8
 Art. 9
 Art. 11
-Art. 14
 Art. 17
 Art. 19
 Art. 5
 Art. 9
 Art. 12
+Art. 5 al. 2
 
 Type de
 modification
@@ -415,10 +411,10 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
 01.01.2004
 01.02.2015
 01.02.2015
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -431,6 +427,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2004
+01.04.2019
 01.01.2003
 01.01.2003
 26.04.2000
@@ -440,7 +437,6 @@ vigueur
 01.01.2003
 01.02.2015
 26.04.2000
-01.01.2003
 26.04.2000
 26.04.2000
 
@@ -458,16 +454,16 @@ BL/AGS 2000 f 216 / d 223
 BL/AGS 2000 f 216 / d 223
 2002_120
 2003_054
-2003_054 (d)
-2003_054 (d)
-2003_054 (d)
-2003_054 (d)
-2003_054 (d)
-2003_054 (d)
-2003_054 (d)
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
 2003_188
 2015_008
 2015_008
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -478,6 +474,7 @@ Art. 3
 Art. 5
 Art. 5
 Art. 5
+Art. 5 al. 2
 Art. 6
 Art. 8
 Art. 9
@@ -487,7 +484,6 @@ Art. 10
 Art. 11
 Art. 12
 Art. 13
-Art. 14
 Art. 15
 Art. 16
 
@@ -521,6 +517,7 @@ Adoption
 14.11.2002
 08.04.2003
 16.12.2003
+02.04.2019
 08.04.2003
 08.04.2003
 26.04.2000
@@ -530,7 +527,6 @@ Adoption
 08.04.2003
 20.01.2015
 26.04.2000
-08.04.2003
 26.04.2000
 26.04.2000
 
@@ -543,16 +539,16 @@ BL/AGS 2000 f 216 / d 223
 2002_120
 2003_054
 2003_188
-2003_054 (d)
-2003_054 (d)
+2019_023
+2003_054
+2003_054
 BL/AGS 2000 f 216 / d 223
-2003_054 (d)
+2003_054
 2015_008
 BL/AGS 2000 f 216 / d 223
-2003_054 (d)
+2003_054
 2015_008
 BL/AGS 2000 f 216 / d 223
-2003_054 (d)
 BL/AGS 2000 f 216 / d 223
 BL/AGS 2000 f 216 / d 223
 
@@ -584,6 +580,6 @@ vigueur
 26.04.2000
 
 Source (ROF depuis 2002)
-2003_054 (d)
-2003_054 (d)
+2003_054
+2003_054
 BL/AGS 2000 f 216 / d 223
