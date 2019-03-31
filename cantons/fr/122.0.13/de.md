@@ -3,1122 +3,359 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/29519/de"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/6206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.0.13
-Verordnung zur Bezeichnung der Verwaltungseinheiten der
-Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.01.2018)
+
+Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
+
+vom 09.07.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
-vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG),
+
+gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG),
 
 beschliesst:
-Art. 1
-Direktion für Erziehung, Kultur und Sport (EKSD)
-1
-Der Direktion für Erziehung, Kultur und Sport sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-EKSD);
-b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
-c) das Amt für deutschsprachigen obligatorischen Unterricht (DOA);
-d) das Amt für Sonderpädagogik (SoA);
-e) das Amt für Unterricht der Sekundarstufe 2 (S2);
-f)
-das Amt für Universitätsfragen (UFA);
-g) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
-h) das Amt für Ausbildungsbeiträge (ABBA);
-i)
-das Amt für Sport (SpA);
-j)
-das Amt für Kultur (KA);
-k) das Amt für Archäologie (AAFR);
-l)
-das Amt für Kulturgüter (KGA);
-m) das Amt für Ressourcen (RA).
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) die Universität (Uni);
-b) die Pädagogische Hochschule (PH);
-c) …
-1
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+###### Art. 1 Direktion für Erziehung, Kultur und Sport (EKSD)
 
-d)
-e)
+<sup>1</sup> Der Direktion für Erziehung, Kultur und Sport sind folgende Verwaltungseinheiten unterstellt:
 
-122.0.13
+- a) das Generalsekretariat (GS-EKSD);
+- b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
+- c) das Amt für deutschsprachigen obligatorischen Unterricht (DOA);
+- d) das Amt für Sonderpädagogik (SoA);
+- e) das Amt für Unterricht der Sekundarstufe 2 (S2);
+- f) das Amt für Universitätsfragen (UFA);
+- g) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
+- h) das Amt für Ausbildungsbeiträge (ABBA);
+- i) das Amt für Sport (SpA);
+- j) das Amt für Kultur (KA);
+- k) das Amt für Archäologie (AAFR);
+- l) das Amt für Kulturgüter (KGA);
+- m) das Amt für Ressourcen (RA).
 
-…
-die Kantonale Lehrmittelverwaltung (KLV).
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-Art. 2
-Sicherheits- und Justizdirektion (SJD)
-1
-Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
-unterstellt:
-a) das Generalsekretariat (GS-SJD);
-b) die Kantonspolizei (Pol);
-c) das Amt für Bevölkerungsschutz und Militär (BSMA);
-d) das Amt für Bevölkerung und Migration (BMA);
-e) das Amt für Gewerbepolizei (GePoA);
-f)
-das Amt für Justiz (AJ);
-g) das Amt für Justizvollzug und Bewährungshilfe (JVBHA);
-gbis) ...
-h) …
-i)
-…
-j)
-…
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) das Amt für Strassenverkehr und Schifffahrt (ASS);
-b) die Kantonale Gebäudeversicherung (KGV);
-c) …
-d) die Freiburger Strafanstalt (FRSA);
-e) …
-Art. 3
+- a) die Universität (Uni);
+- b) die Pädagogische Hochschule (PH);
+- c) …
+- d) …
+- e) die Kantonale Lehrmittelverwaltung (KLV).
 
-Direktion der Institutionen und der Land- und Forstwirtschaft
-(ILFD)
-1
-Der Direktion der Institutionen und der Land- und Forstwirtschaft sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-ILFD);
-b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA);
-c) das Amt für Gemeinden (GemA);
-d) das Amt für Landwirtschaft (LwA);
-e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
-2
+###### Art. 2 Sicherheits- und Justizdirektion (SJD)
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+<sup>1</sup> Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten unterstellt:
 
-122.0.13
+- a) das Generalsekretariat (GS-SJD);
+- b) die Kantonspolizei (Pol);
+- c) das Amt für Bevölkerungsschutz und Militär (BSMA);
+- d) das Amt für Bevölkerung und Migration (BMA);
+- e) das Amt für Gewerbepolizei (GePoA);
+- f) das Amt für Justiz (AJ);
+- g) das Amt für Justizvollzug und Bewährungshilfe (JVBHA);
+- g<sup>bis</sup>) ...
+- h) …
+- i) …
+- j) …
 
-f)
-…
-g) das Amt für Wald, Wild und Fischerei (WaldA).
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) die Oberämter;
-b) …
-c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
-d) die Nutztierversicherungsanstalt (Sanima);
-e) …
-Art. 4
-Volkswirtschaftsdirektion (VWD)
-1
-Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-VWD);
-b) die Wirtschaftsförderung Kanton Freiburg (WIF);
-c) das Amt für den Arbeitsmarkt (AMA);
-d) das Handelsregisteramt (HRA);
-e) das Amt für Berufsbildung (BBA);
-f)
-das Amt für Energie (AfE);
-g) das Amt für Statistik (StatA);
-h) das Wohnungsamt (WA).
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) die Öffentliche Arbeitslosenkasse (ÖALK);
-b) die Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
-Art. 5
-Direktion für Gesundheit und Soziales (GSD)
-1
-Der Direktion für Gesundheit und Soziales sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-GSD);
-b) das Amt für Gesundheit (GesA);
-c) das Kantonsarztamt (KAA);
-d) der Schulzahnpflegedienst (SZPD);
-e) …
-f)
-…
-g) …
-3
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+- a) das Amt für Strassenverkehr und Schifffahrt (ASS);
+- b) die Kantonale Gebäudeversicherung (KGV);
+- c) …
+- d) die Freiburger Strafanstalt (FRSA);
+- e) …
 
-122.0.13
+###### Art. 3 Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
 
-h) …
-i)
-das Sozialvorsorgeamt (SVA);
-j)
-das Kantonale Sozialamt (KSA);
-k) das Jugendamt (JA);
-l)
-…
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) das freiburger spital (HFR);
-b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
-(FPN);
-c) die Kantonale Sozialversicherungsanstalt (KSVA);
-d) das Büro für die Gleichstellung von Frau und Mann und für Familien fragen (GFB).
-Art. 6
-Finanzdirektion (FIND)
-1
-Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-FIND);
-b) die Finanzverwaltung (FinV);
-c) die Kantonale Steuerverwaltung (KSTV);
-d) …
-e) das Amt für Personal und Organisation (POA);
-f)
-das Amt für Informatik und Telekommunikation (ITA);
-g) das Amt für Vermessung und Geomatik (VGA);
-h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee,
-GBGl, GBBr, GBVi).
-2
-Folgende Einheiten sind ihr administrativ zugewiesen:
-a) das Finanzinspektorat (FI);
-b) die Pensionskasse des Staatspersonals (PKSPF).
-Art. 7
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-1
-Der Raumplanungs-, Umwelt und Baudirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
-c) das Amt für Umwelt (AfU);
-4
+<sup>1</sup> Der Direktion der Institutionen und der Land- und Forstwirtschaft sind folgende Verwaltungseinheiten unterstellt:
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+- a) das Generalsekretariat (GS-ILFD);
+- b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA);
+- c) das Amt für Gemeinden (GemA);
+- d) das Amt für Landwirtschaft (LwA);
+- e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
+- f) …
+- g) das Amt für Wald und Natur (WNA).
 
-cbis)
-d)
-e)
-f)
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-122.0.13
+- a) die Oberämter;
+- b) …
+- c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
+- d) die Nutztierversicherungsanstalt (Sanima);
+- e) …
 
-das Amt für Mobilität (MobA);
-das Tiefbauamt (TBA);
-das Amt für Natur und Landschaft (ANL);
-das Hochbauamt (HBA).
+###### Art. 4 Volkswirtschaftsdirektion (VWD)
 
-Art. 8
-Staatskanzlei (SK)
-1
-Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
-a) das Amt für Gesetzgebung (GeGA);
-b) das Amt für Drucksachen und Material (DMA);
-c) das Staatsarchiv (StAF).
-2
-Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale Mediator
-administrativ zugewiesen.
-Art. 9
-Zentrale Dienste
-1
-Folgende Verwaltungseinheiten sind zentrale Dienste im Sinne von Artikel
-51 SVOG:
-a) das Amt für Gesetzgebung;
-b) die Finanzverwaltung;
-c) das Amt für Personal und Organisation;
-d) das Amt für Informatik und Telekommunikation;
-e) das Hochbauamt;
-f)
-das Amt für Drucksachen und Material;
-g) das Staatsarchiv.
-Art. 10
-Organigramme
-1
-Die offiziellen Organigramme der Direktionen und der Staatskanzlei werden im Anhang 1 zu dieser Verordnung aufgeführt.
-2
-Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
-a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
-b) Darstellung der Organigramme der Verwaltungseinheiten nach den
-Regeln des Corporate Design des Staates;
-5
+<sup>1</sup> Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten unterstellt:
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+- a) das Generalsekretariat (GS-VWD);
+- b) die Wirtschaftsförderung Kanton Freiburg (WIF);
+- c) das Amt für den Arbeitsmarkt (AMA);
+- d) das Handelsregisteramt (HRA);
+- e) das Amt für Berufsbildung (BBA);
+- f) das Amt für Energie (AfE);
+- g) das Amt für Statistik (StatA);
+- h) das Wohnungsamt (WA).
 
-c)
-d)
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-122.0.13
+- a) die Öffentliche Arbeitslosenkasse (ÖALK);
+- b) die Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
 
-Erstellungs- und Nachführungsprozess der Organigramme;
-Grundsätze der Veröffentlichung der Organigramme auf den Websites
-des Staates und in anderen Publikationen.
+###### Art. 5 Direktion für Gesundheit und Soziales (GSD)
 
-Art. 11
-Vollzug und Inkrafttreten
-1
-Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
-die am 1. Januar 2003 in Kraft tritt.
+<sup>1</sup> Der Direktion für Gesundheit und Soziales sind folgende Verwaltungseinheiten unterstellt:
 
-ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
-Anhang 1:
+- a) das Generalsekretariat (GS-GSD);
+- b) das Amt für Gesundheit (GesA);
+- c) das Kantonsarztamt (KAA);
+- d) der Schulzahnpflegedienst (SZPD);
+- e) …
+- f) …
+- g) …
+- h) …
+- i) das Sozialvorsorgeamt (SVA);
+- j) das Kantonale Sozialamt (KSA);
+- k) das Jugendamt (JA);
+- l) …
 
-Organigramme (Art. 10)
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-6
+- a) das freiburger spital (HFR);
+- b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit (FPN);
+- c) die Kantonale Sozialversicherungsanstalt (KSVA);
+- d) das Büro für die Gleichstellung von Frau und Mann und für Familienfragen (GFB).
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+###### Art. 6 Finanzdirektion (FIND)
 
-122.0.13
+<sup>1</sup> Der Finanzdirektion sind folgende Verwaltungseinheiten unterstellt:
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-09.07.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-21.12.2004
-21.12.2004
-18.05.2005
-28.06.2005
-12.12.2006
-12.12.2006
-27.03.2007
-27.03.2007
-03.07.2007
-03.07.2007
-04.09.2007
-04.09.2007
-10.12.2007
-10.12.2007
-10.12.2007
-11.02.2008
-11.02.2008
-19.05.2009
-19.05.2009
-15.09.2009
-15.09.2009
-15.09.2009
-29.06.2010
-29.06.2010
-30.11.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-06.12.2011
-06.12.2011
-06.12.2011
-20.12.2011
-28.02.2012
-28.02.2012
-13.03.2012
+- a) das Generalsekretariat (GS-FIND);
+- b) die Finanzverwaltung (FinV);
+- c) die Kantonale Steuerverwaltung (KSTV);
+- d) …
+- e) das Amt für Personal und Organisation (POA);
+- f) das Amt für Informatik und Telekommunikation (ITA);
+- g) das Amt für Vermessung und Geomatik (VGA);
+- h) die Grundbuchämter (nach Bezirk: GBSa, GBSense, GBGr, GBSee, GBGl, GBBr, GBVi).
 
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 1
-Art. 2
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 2
-Art. 5
-Art. 8
-Art. 2
-Art. 2
-Anhang 1
-Art. 3
-Anhang 1
-Art. 2
-Anhang 1
-Art. 1
-Anhang 1
-Art. 3
-Art. 5
-Anhang 1
-Art. 5
-Anhang 1
-Art. 5
-Anhang 1
-Art. 3
-Art. 5
-Anhang 1
-Art. 2
-Anhang 1
-Art. 2
-Art. 2
-Art. 2
-Art. 8
-Art. 8
-Anhang 1
-Anhang 1
-Art. 4
-Art. 7
-Anhang 1
-Art. 2
-Art. 5
-Anhang 1
-Art. 10
+<sup>2</sup> Folgende Einheiten sind ihr administrativ zugewiesen:
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
+- a) das Finanzinspektorat (FI);
+- b) die Pensionskasse des Staatspersonals (PKSPF).
 
-7
+###### Art. 7 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2005
-01.06.2005
-01.07.2005
-01.01.2007
-01.01.2007
-01.03.2007
-01.03.2007
-01.07.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2009
-01.06.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.07.2010
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-15.03.2012
+<sup>1</sup> Der Raumplanungs-, Umwelt und Baudirektion sind folgende Verwaltungseinheiten unterstellt:
 
-Quelle (ASF seit 2002)
+- a) das Generalsekretariat (GS-RUBD);
+- b) das Bau- und Raumplanungsamt (BRPA);
+- c) das Amt für Umwelt (AfU);
+- c<sup>bis</sup>) das Amt für Mobilität (MobA);
+- d) das Tiefbauamt (TBA);
+- e) …
+- f) das Hochbauamt (HBA).
+
+###### Art. 8 Staatskanzlei (SK)
+
+<sup>1</sup> Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
+
+- a) das Amt für Gesetzgebung (GeGA);
+- b) das Amt für Drucksachen und Material (DMA);
+- c) das Staatsarchiv (StAF).
+
+<sup>2</sup> Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale Mediator administrativ zugewiesen.
+
+###### Art. 9 Zentrale Dienste
+
+<sup>1</sup> Folgende Verwaltungseinheiten sind zentrale Dienste im Sinne von Artikel 51 SVOG:
+
+- a) das Amt für Gesetzgebung;
+- b) die Finanzverwaltung;
+- c) das Amt für Personal und Organisation;
+- d) das Amt für Informatik und Telekommunikation;
+- e) das Hochbauamt;
+- f) das Amt für Drucksachen und Material;
+- g) das Staatsarchiv.
+
+###### Art. 10 Organigramme
+
+<sup>1</sup> Die offiziellen Organigramme der Direktionen und der Staatskanzlei werden im Anhang 1 zu dieser Verordnung aufgeführt.
+
+<sup>2</sup> Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
+
+- a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
+- b) Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
+- c) Erstellungs- und Nachführungsprozess der Organigramme;
+- d) Grundsätze der Veröffentlichung der Organigramme auf den Websites des Staates und in anderen Publikationen.
+
+###### Art. 11 Vollzug und Inkrafttreten
+
+<sup>1</sup> Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt, die am 1. Januar 2003 in Kraft tritt.
+
 2002_078
-2002_132 (d)
-2002_132
-2002_131
-2002_131
-2002_132 (d)
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2004_166
-2004_166
-2005_049
-2005_070
-2006_161
-2006_161
-2007_044
-2007_044
-2007_072
-2007_072
-2007_082
-2007_082
-2007_126
-2007_126
-2007_126
-2008_016
-2008_016
-2009_057
-2009_057
-2009_102
-2009_102
-2009_102
-2010_075
-2010_075
-2010_153
-2010_144
-2010_138
-2010_138
-2010_144
-2010_144
-2010_138
-2011_135
-2011_135
-2011_135
-2011_148
-2012_017
-2012_017
-2012_023
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-Beschluss
-13.03.2012
-03.12.2012
-27.05.2014
-27.05.2014
-04.11.2014
-16.03.2015
-16.03.2015
-16.06.2015
-16.06.2015
-07.12.2015
-07.12.2015
-07.12.2015
-14.12.2015
-14.12.2015
-14.12.2015
-08.11.2016
-08.11.2016
-05.12.2017
-05.12.2017
-
-Berührtes Element
-Anhang 1
-Art. 3
-Art. 7
-Anhang 1
-Art. 5
-Art. 3
-Anhang 1
-Art. 6
-Anhang 1
-Art. 8
-Art. 9
-Anhang 1
-Art. 1
-Art. 4
-Anhang 1
-Art. 8
-Anhang 1
-Art. 2
-Anhang 1
-
-Änderungstyp
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-geändert
-Inhalt geändert
-
-122.0.13
-
-Inkrafttreten
-15.03.2012
-01.01.2013
-01.07.2014
-01.07.2014
-01.01.2015
-01.04.2015
-01.04.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2018
-01.01.2018
-
-Quelle (ASF seit 2002)
-2012_023
-2012_115
-2014_052
-2014_052
-2014_080
-2015_025
-2015_025
-2015_054
-2015_054
-2015_134
-2015_134
-2015_134
-2015_137
-2015_137
-2015_137
-2016_149
-2016_149
-2017_107
-2017_107
-
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2018
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.01.2003
-01.01.2012
-
-Quelle (ASF seit 2002)
-2002_078
-2002_132 (d)
-2002_132
-2002_131
-2007_082
-2015_137
-2002_132 (d)
-2002_131
-2004_166
-2005_070
-2006_161
-2007_072
-2010_075
-2010_153
-2010_144
-2010_138
-2011_148
-2017_107
-2002_131
-2007_044
-2007_126
-2009_102
-2012_115
-2015_025
-2002_131
-2011_135
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 1
-Art. 1
-Art. 1
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 4
-Art. 4
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-09.07.2002
-03.12.2002
-03.12.2002
-03.12.2002
-04.09.2007
-14.12.2015
-03.12.2002
-03.12.2002
-21.12.2004
-28.06.2005
-12.12.2006
-03.07.2007
-29.06.2010
-30.11.2010
-14.12.2010
-14.12.2010
-20.12.2011
-05.12.2017
-03.12.2002
-27.03.2007
-10.12.2007
-15.09.2009
-03.12.2012
-16.03.2015
-03.12.2002
-06.12.2011
-
-8
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-Berührtes Element
-Art. 4
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 6
-Art. 6
-Art. 7
-Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 10
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-14.12.2015
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
-28.02.2012
-04.11.2014
-03.12.2002
-16.06.2015
-03.12.2002
-06.12.2011
-27.05.2014
-03.12.2002
-18.05.2005
-14.12.2010
-14.12.2010
-07.12.2015
-08.11.2016
-07.12.2015
-13.03.2012
-12.12.2006
-27.03.2007
-03.07.2007
-04.09.2007
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
-29.06.2010
-14.12.2010
-14.12.2010
-06.12.2011
-28.02.2012
-13.03.2012
-27.05.2014
-16.03.2015
-16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
-05.12.2017
-
-9
-
-Inkrafttreten
-01.01.2015
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.01.2012
-01.01.2015
-01.01.2003
-01.01.2016
-01.01.2003
-01.01.2012
-01.07.2014
-01.01.2003
-01.06.2005
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2017
-01.01.2016
-15.03.2012
-01.01.2007
-01.03.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-15.03.2012
-01.07.2014
-01.04.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
-01.01.2018
-
-122.0.13
-Quelle (ASF seit 2002)
-2015_137
-2002_131
-2004_166
-2007_126
-2008_016
-2009_057
-2009_102
-2012_017
-2014_080
-2002_131
-2015_054
-2002_131
-2011_135
-2014_052
-2002_131
-2005_049
-2010_138
-2010_144
-2015_134
-2016_149
-2015_134
-2012_023
-2006_161
-2007_044
-2007_072
-2007_082
-2007_126
-2008_016
-2009_057
-2009_102
-2010_075
-2010_144
-2010_138
-2011_135
-2012_017
-2012_023
-2014_052
-2015_025
-2015_054
-2015_134
-2015_137
-2016_149
-2017_107
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-ANHANG 1
-Organigramme (Art. 10)
-Direktion für Erziehung, Kultur und Sport (EKSD)
-
-1
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-Sicherheits- und Justizdirektion (SJD)
-
-2
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-122.0.13
-
-Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
-
-3
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-Volkswirtschaftsdirektion (VWD)
-
-4
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-122.0.13
-
-Direktion für Gesundheit und Soziales (GSD)
-
-Direktion
-
-Direktion für Gesundheit
-und Soziales
-(GSD)
-
-Generalsekretariat
-
-Generalsekretariat
-(GS-GSD)
-
-Unterstellte
-Verwaltungseinheit
-
-Amt für Gesundheit
-(GesA)
-
-Kantonsarztamt
-(KAA)
-
-Schulzahnpflegedienst
-(SZPD)
-
-Sozialvorsorgeamt
-(SVA)
-
-Kantonales Sozialamt
-(KSA)
-
-Jugendamt
-(JA)
-
-freiburger spital
-(HFR)
-
-Freiburger Netzwerk für
-die Pflege im Bereich
-psychische Gesundheit
-(FPN)
-
-Kantonale Sozialversicherungsanstalt
-(KSVA)
-
-Administrativ
-zugewiesene Einheit
-
-Büro für die Gleichstellung
-von Frau und Mann
-und für Familienfragen
-(GFB)
-
-5
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-Finanzdirektion (FIND)
-
-6
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-
-7
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
-Staatskanzlei (SK)
-
-8
-
-122.0.13
+# ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+
+- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/1144)
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 09.07.2002 | Erlass | Grunderlass | 01.01.2003 | 2002_078 |
+| 03.12.2002 | Art. 1 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 2 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 3 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 4 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 5 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 6 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 7 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 8 | geändert | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Erlasstitel | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 1 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 2 | geändert | 01.01.2003 | 2002_132 |
+| 21.12.2004 | Art. 2 | geändert | 01.01.2005 | 2004_166 |
+| 21.12.2004 | Art. 5 | geändert | 01.01.2005 | 2004_166 |
+| 18.05.2005 | Art. 8 | geändert | 01.06.2005 | 2005_049 |
+| 28.06.2005 | Art. 2 | geändert | 01.07.2005 | 2005_070 |
+| 12.12.2006 | Art. 2 | geändert | 01.01.2007 | 2006_161 |
+| 12.12.2006 | Anhang 1 | Inhalt geändert | 01.01.2007 | 2006_161 |
+| 27.03.2007 | Art. 3 | geändert | 01.03.2007 | 2007_044 |
+| 27.03.2007 | Anhang 1 | Inhalt geändert | 01.03.2007 | 2007_044 |
+| 03.07.2007 | Art. 2 | geändert | 01.07.2007 | 2007_072 |
+| 03.07.2007 | Anhang 1 | Inhalt geändert | 01.07.2007 | 2007_072 |
+| 04.09.2007 | Art. 1 | geändert | 01.01.2008 | 2007_082 |
+| 04.09.2007 | Anhang 1 | Inhalt geändert | 01.01.2008 | 2007_082 |
+| 10.12.2007 | Art. 3 | geändert | 01.01.2008 | 2007_126 |
+| 10.12.2007 | Art. 5 | geändert | 01.01.2008 | 2007_126 |
+| 10.12.2007 | Anhang 1 | Inhalt geändert | 01.01.2008 | 2007_126 |
+| 11.02.2008 | Art. 5 | geändert | 01.01.2008 | 2008_016 |
+| 11.02.2008 | Anhang 1 | Inhalt geändert | 01.01.2008 | 2008_016 |
+| 19.05.2009 | Art. 5 | geändert | 01.06.2009 | 2009_057 |
+| 19.05.2009 | Anhang 1 | Inhalt geändert | 01.06.2009 | 2009_057 |
+| 15.09.2009 | Art. 3 | geändert | 01.01.2010 | 2009_102 |
+| 15.09.2009 | Art. 5 | geändert | 01.01.2010 | 2009_102 |
+| 15.09.2009 | Anhang 1 | Inhalt geändert | 01.01.2010 | 2009_102 |
+| 29.06.2010 | Art. 2 | geändert | 01.07.2010 | 2010_075 |
+| 29.06.2010 | Anhang 1 | Inhalt geändert | 01.07.2010 | 2010_075 |
+| 30.11.2010 | Art. 2 | geändert | 01.01.2011 | 2010_153 |
+| 14.12.2010 | Art. 2 | geändert | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Art. 8 | geändert | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Anhang 1 | Inhalt geändert | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Art. 2 | geändert | 01.01.2011 | 2010_144 |
+| 14.12.2010 | Art. 8 | geändert | 01.01.2011 | 2010_144 |
+| 14.12.2010 | Anhang 1 | Inhalt geändert | 01.01.2011 | 2010_144 |
+| 06.12.2011 | Art. 4 | geändert | 01.01.2012 | 2011_135 |
+| 06.12.2011 | Art. 7 | geändert | 01.01.2012 | 2011_135 |
+| 06.12.2011 | Anhang 1 | Inhalt geändert | 01.01.2012 | 2011_135 |
+| 20.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_148 |
+| 28.02.2012 | Art. 5 | geändert | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Anhang 1 | Inhalt geändert | 01.01.2012 | 2012_017 |
+| 13.03.2012 | Art. 10 | geändert | 15.03.2012 | 2012_023 |
+| 13.03.2012 | Anhang 1 | Inhalt geändert | 15.03.2012 | 2012_023 |
+| 03.12.2012 | Art. 3 | geändert | 01.01.2013 | 2012_115 |
+| 27.05.2014 | Art. 7 | geändert | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Anhang 1 | Inhalt geändert | 01.07.2014 | 2014_052 |
+| 04.11.2014 | Art. 5 | geändert | 01.01.2015 | 2014_080 |
+| 16.03.2015 | Art. 3 | geändert | 01.04.2015 | 2015_025 |
+| 16.03.2015 | Anhang 1 | Inhalt geändert | 01.04.2015 | 2015_025 |
+| 16.06.2015 | Art. 6 | geändert | 01.01.2016 | 2015_054 |
+| 16.06.2015 | Anhang 1 | Inhalt geändert | 01.01.2016 | 2015_054 |
+| 07.12.2015 | Art. 8 | geändert | 01.01.2016 | 2015_134 |
+| 07.12.2015 | Art. 9 | geändert | 01.01.2016 | 2015_134 |
+| 07.12.2015 | Anhang 1 | Inhalt geändert | 01.01.2016 | 2015_134 |
+| 14.12.2015 | Art. 1 | geändert | 01.01.2015 | 2015_137 |
+| 14.12.2015 | Art. 4 | geändert | 01.01.2015 | 2015_137 |
+| 14.12.2015 | Anhang 1 | Inhalt geändert | 01.01.2015 | 2015_137 |
+| 08.11.2016 | Art. 8 | geändert | 01.01.2017 | 2016_149 |
+| 08.11.2016 | Anhang 1 | Inhalt geändert | 01.01.2017 | 2016_149 |
+| 05.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_107 |
+| 05.12.2017 | Anhang 1 | Inhalt geändert | 01.01.2018 | 2017_107 |
+| 02.04.2019 | Art. 3 Abs. 1, g) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 Abs. 1, e) | aufgehoben | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Anhang 1 | Titel und Inhalt geändert | 01.04.2019 | 2019_023 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 09.07.2002 | 01.01.2003 | 2002_078 |
+| Erlasstitel | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 1 | geändert | 04.09.2007 | 01.01.2008 | 2007_082 |
+| Art. 1 | geändert | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Art. 2 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 2 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 2 | geändert | 21.12.2004 | 01.01.2005 | 2004_166 |
+| Art. 2 | geändert | 28.06.2005 | 01.07.2005 | 2005_070 |
+| Art. 2 | geändert | 12.12.2006 | 01.01.2007 | 2006_161 |
+| Art. 2 | geändert | 03.07.2007 | 01.07.2007 | 2007_072 |
+| Art. 2 | geändert | 29.06.2010 | 01.07.2010 | 2010_075 |
+| Art. 2 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 2 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 2 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 2 | geändert | 20.12.2011 | 01.01.2012 | 2011_148 |
+| Art. 2 | geändert | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 3 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 3 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Art. 3 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 3 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 3 | geändert | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Art. 3 Abs. 1, g) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 4 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 4 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 4 | geändert | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 5 | geändert | 21.12.2004 | 01.01.2005 | 2004_166 |
+| Art. 5 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Art. 5 | geändert | 11.02.2008 | 01.01.2008 | 2008_016 |
+| Art. 5 | geändert | 19.05.2009 | 01.06.2009 | 2009_057 |
+| Art. 5 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 5 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 5 | geändert | 04.11.2014 | 01.01.2015 | 2014_080 |
+| Art. 6 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 6 | geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 7 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 7 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 Abs. 1, e) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 | geändert | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 8 | geändert | 18.05.2005 | 01.06.2005 | 2005_049 |
+| Art. 8 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 8 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 8 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 8 | geändert | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Art. 9 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 10 | geändert | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Anhang 1 | Inhalt geändert | 12.12.2006 | 01.01.2007 | 2006_161 |
+| Anhang 1 | Inhalt geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Anhang 1 | Inhalt geändert | 03.07.2007 | 01.07.2007 | 2007_072 |
+| Anhang 1 | Inhalt geändert | 04.09.2007 | 01.01.2008 | 2007_082 |
+| Anhang 1 | Inhalt geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Anhang 1 | Inhalt geändert | 11.02.2008 | 01.01.2008 | 2008_016 |
+| Anhang 1 | Inhalt geändert | 19.05.2009 | 01.06.2009 | 2009_057 |
+| Anhang 1 | Inhalt geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Anhang 1 | Inhalt geändert | 29.06.2010 | 01.07.2010 | 2010_075 |
+| Anhang 1 | Inhalt geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Anhang 1 | Inhalt geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Anhang 1 | Inhalt geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Anhang 1 | Inhalt geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Anhang 1 | Inhalt geändert | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Anhang 1 | Inhalt geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Anhang 1 | Inhalt geändert | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Anhang 1 | Inhalt geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Anhang 1 | Inhalt geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Anhang 1 | Inhalt geändert | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Anhang 1 | Inhalt geändert | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Anhang 1 | Inhalt geändert | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Anhang 1 | Titel und Inhalt geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
