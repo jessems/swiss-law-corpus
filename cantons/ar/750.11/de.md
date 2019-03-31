@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7180/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/191430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1990"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Energiegesetz
 (Energieverordnung; kEnV)
-vom 18. Dezember 2001 (Stand 1. Januar 2016)
+vom 18. Dezember 2001 (Stand 1. April 2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 24 des Energiegesetzes vom 24. September 20011),
@@ -44,15 +44,14 @@ i) *
 Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe
 1999;
 Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009;
-Norm SIA 416/1 «Kennzahlen für die Gebäudetechnik - Bauteilabmessungen, Bezugsgrössen und Kennzahlen für Bauphysik, Energie- und
-Gebäudetechnik», Ausgabe 2007;
+Norm SIA 416/1 «Kennzahlen für die Gebäudetechnik - Bauteilabmessungen, Bezugsgrössen und Kennzahlen für Bauphysik, Energieund Gebäudetechnik», Ausgabe 2007;
 Norm SIA 382/1 «Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen», Ausgabe 2007;
 Norm SIA 384/1 «Zentralheizungen», Ausgabe 2009;
 Norm SIA 384/201 «Heizungsanlagen in Gebäuden - Verfahren zur
 Berechnung der Norm-Heizlast», Ausgabe 2003;
-Merkblatt SIA 2024 «Standard-Nutzungsbedingungen für Energie- und
-Gebäudetechnik», Ausgabe 2006;
-EnFK Vollzugshilfe EN-7 «Beheizte Gewächshäuser», Ausgabe 2003;
+Merkblatt SIA 2024 «Standard-Nutzungsbedingungen für Energieund Gebäudetechnik», Ausgabe 2006;
+EnFK Vollzugshilfe EN-7 «Beheizte Gewächshäuser», Ausgabe
+2003;
 EnFK Vollzugshilfe EN-8 «Beheizte Traglufthallen», Ausgabe 2007;
 
 1)
@@ -67,13 +66,12 @@ Lf. Nr. / Abl. 762
 j) *
 k) *
 
+Art. 2
+
 Ausserrhodische Gesetzessammlung
 
 Norm SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe 2006;
 Merkblatt SIA 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2008.
-
-Art. 2
-
 Begriffe
 
 1
@@ -87,31 +85,39 @@ Darüber hinaus bedeuten:
 
 a)
 
-Bauten/Gebäude: Im Erdboden eingelassene oder darauf stehende,
-künstlich geschaffene, auf Dauer angelegte bauliche Einrichtungen,
-die einen Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliessen. Darunter fallen auch Fahrnisbauten, sofern sie
-über einen längeren Zeitraum ortsfest verwendet werden.
 b)
-Einem Neubau gleichzustellende Umbauten und Anbauten: Darunter
-fallen insbesondere Auskernungen von Gebäuden und dergleichen sowie das Anfügen von Gebäuden an bestehende Gebäude.
+
 c)
-Anlagen: Künstlich geschaffene und auf Dauer angelegte Einrichtungen, die in fester Beziehung zum Erdboden stehen und keine Baute
-darstellen.
+
 d)
-Ausstattungen und Ausrüstungen (Haustechnik): Energierelevante Installationen, die in Zusammenhang mit einer Baute oder Anlage stehen.
+
 e)
-Energierelevante Umbauten: Ein energierelevanter Umbau liegt vor,
-wenn bauliche Änderungen am Wärmedämmperimeter vorgenommen
-werden. Oberflächenauffrischungs- oder Reparaturarbeiten sind ausgenommen.
+
 f)
-Energierelevante Umnutzungen: Eine energierelevante Umnutzung
-liegt vor, wenn durch sie die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
-g) * Probelauf von geringer Dauer: Als Probelauf von geringer Dauer gilt
-ein Zeitraum von höchstens 50 Stunden pro Jahr.
+
+g) *
 
 1)
 
 2
+
+Bauten/Gebäude: Im Erdboden eingelassene oder darauf stehende,
+künstlich geschaffene, auf Dauer angelegte bauliche Einrichtungen,
+die einen Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliessen. Darunter fallen auch Fahrnisbauten, sofern sie
+über einen längeren Zeitraum ortsfest verwendet werden.
+Einem Neubau gleichzustellende Umbauten und Anbauten: Darunter
+fallen insbesondere Auskernungen von Gebäuden und dergleichen
+sowie das Anfügen von Gebäuden an bestehende Gebäude.
+Anlagen: Künstlich geschaffene und auf Dauer angelegte Einrichtungen, die in fester Beziehung zum Erdboden stehen und keine Baute
+darstellen.
+Ausstattungen und Ausrüstungen (Haustechnik): Energierelevante Installationen, die in Zusammenhang mit einer Baute oder Anlage stehen.
+Energierelevante Umbauten: Ein energierelevanter Umbau liegt vor,
+wenn bauliche Änderungen am Wärmedämmperimeter vorgenommen werden. Oberflächenauffrischungs- oder Reparaturarbeiten sind
+ausgenommen.
+Energierelevante Umnutzungen: Eine energierelevante Umnutzung
+liegt vor, wenn durch sie die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
+Probelauf von geringer Dauer: Als Probelauf von geringer Dauer gilt
+ein Zeitraum von höchstens 50 Stunden pro Jahr.
 
 EnV (SR 730.01)
 
@@ -166,21 +172,17 @@ Kein Nachweis ist erforderlich:
 a)
 b)
 
-wenn das Amt für Umwelt bestätigt, dass der MINERGIE-Standard eingehalten wird;
+wenn das Amt für Umwelt bestätigt, dass der MINERGIE-Standard
+eingehalten wird;
 bei baurechtlich nicht bewilligungspflichtigen Massnahmen.
 
 2. Abschnitt: Private Kontrolle1)
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
-
-1)
 
 (2.)
+
+Art. 3–4 * …
+
+1)
 
 Art. 6 Abs. 3 kant. EnG
 
@@ -208,31 +210,19 @@ nach den bewilligten Plänen ausgeführt worden ist und nach Fertigstellung vors
 Die Gemeinde überprüft wenigstens zehn Prozent der Nachweise und der
 Bestätigungen auf deren Rechtmässigkeit. Sie meldet Unregelmässigkeiten
 unverzüglich dem Amt für Umwelt.
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
+Art. 6–7 * …
 
 3. Abschnitt: Energiesparmassnahmen
 I. Wärme- und Kälteschutz von Bauten *
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10
-
-Winterlicher Wärmeschutz *
 
 (3.)
 
 (3.1.)
+
+Art. 8–9 * …
+Art. 10
+
+Winterlicher Wärmeschutz *
 
 1
 
@@ -243,23 +233,28 @@ sich nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe
 
 Der Nachweis eines ausreichenden winterlichen Wärmeschutzes erfolgt
 durch: *
-a) * Einzelbauteilnachweis (Einhaltung der Einzelanforderungen an die
+a) *
+
+4
+
+Einzelbauteilnachweis (Einhaltung der Einzelanforderungen an die
 Wärmedämmung der einzelnen Teile der Gebäudehülle):
 1.
 für Neubauten und für neue Bauteile bei Umbauten und Umnutzungen gelten die Anforderungen gemäss Anhang 6a;
-4
+2.
+für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten die Anforderungen gemäss Anhang 6b; oder
 
 Ausserrhodische Gesetzessammlung
 
+b) *
+
 750.11
 
-2.
-
-für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten die Anforderungen gemäss Anhang 6b; oder
-b) * Systemnachweis (Einhaltung einer Systemanforderung in Form eines
+Systemnachweis (Einhaltung einer Systemanforderung in Form eines
 spezifischen Heizwärmebedarfs):
 1.
 Berechnung und Anforderungen gemäss Anhang 6c.
+
 3
 
 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
@@ -307,14 +302,15 @@ Erleichterungen und Befreiung von den Anforderungen *
 Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz
 nach Art. 10 können gewährt werden bei: *
 a)
-
-Bauten, die auf weniger als 10 °C aktiv beheizt werden, ausgenommen
-Kühlräume;
 b)
-Kühlräume, die nicht auf unter 8 °C aktiv gekühlt werden;
 c)
+d) *
+
+Bauten, die auf weniger als 10 °C aktiv beheizt werden, ausgenommen Kühlräume;
+Kühlräume, die nicht auf unter 8 °C aktiv gekühlt werden;
 Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten);
-d) * …
+…
+
 2
 
 Von den Anforderungen an den winterlichen Wärmeschutz nach Art. 10 befreit sind Umnutzungen, wenn damit keine Erhöhung oder Absenkung der
@@ -346,14 +342,18 @@ Kühlräume *
 Wird ein Raum auf unter 8 °C gekühlt, darf der mittlere Wärmezufluss
 durch die umschliessenden Bauteile pro Temperaturzone 5 W/m² nicht überschreiten. Für die Berechnung massgebend sind die Auslegungstemperatur
 des gekühlten Raums und die Umgebungstemperaturen. Als Umgebungstemperatur gilt gegen: *
-a) * beheizte Räume:
-Auslegungstemperatur für die Beheizung;
-b) * Aussenklima:
-20 °C;
-c) * Erdreich oder unbeheizte Räume:
-10 °C.
+a) *
+b) *
+c) *
 
 6
+
+beheizte Räume:
+Auslegungstemperatur für die Beheizung;
+Aussenklima:
+20 °C;
+Erdreich oder unbeheizte Räume:
+10 °C.
 
 Ausserrhodische Gesetzessammlung
 
@@ -448,19 +448,22 @@ Fussbodenheizungen höchstens 35 °C betragen. Ausgenommen sind Hallenheizungen 
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
 Dämmstärken gemäss Anhang 2 gegen Wärmeverluste zu dämmen:
-a) * Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
-b) * Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
+a) *
+b) *
+
 c)
-Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
 d)
-Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
 3
+
+Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
+Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
+Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
+Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
 
 In begründeten Fällen wie etwa bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen,
 Pumpen etc. können die Dämmstärken reduziert werden. Die angegebenen
 Dämmstärken gelten für Betriebstemperaturen bis 90 °C, bei höheren
 Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
-
 8
 
 Ausserrhodische Gesetzessammlung
@@ -618,7 +621,8 @@ a)
 b)
 
 weniger als 50 m² beträgt; oder
-höchstens 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 m² beträgt.
+höchstens 20 Prozent der Energiebezugsfläche des bestehenden
+Gebäudeteils und nicht mehr als 1000 m² beträgt.
 
 Ic. Elektrizitätsbedarf für Beleuchtung und Belüftung *
 
@@ -701,23 +705,23 @@ Ausnahmen von der Ausrüstungs- und Abrechnungspflicht *
 1
 
 Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten und Gebäudegruppen, *
-a) * deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
-als 20 W/m² Energiebezugsfläche beträgt;
-b) * …
+a) *
+b) *
 c)
-die den MINERGIE-Standard einhalten.
-III. Anlagen zur Kühlung oder Befeuchtung
-Art. 23 *
 
+deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
+als 20 W/m² Energiebezugsfläche beträgt;
 …
+die den MINERGIE-Standard einhalten.
 
-Art. 24 *
+III. Anlagen zur Kühlung oder Befeuchtung
+Art. 23–24 *
+
+(3.3.)
 
 …
 
 IV. Thermische Elektrizitätserzeugungsanlagen *
-
-(3.3.)
 
 (3.4.)
 
@@ -736,12 +740,14 @@ b)
 
 c)
 
-Elektrizitätserzeugungsanlagen, wenn sie zur Notstromerzeugung einschliesslich Probeläufe von geringer Dauer betrieben werden;
+Elektrizitätserzeugungsanlagen, wenn sie zur Notstromerzeugung
+einschliesslich Probeläufe von geringer Dauer betrieben werden;
 mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen,
 wenn eine Verbindung zum öffentlichen Elektrizitätsverteilnetz weder
 besteht, noch mit verhältnismässigem Aufwand hergestellt werden
 kann;
-mit erneuerbaren gasförmigen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn nur ein beschränkter Anteil nichtlandwirtschaftliches Grüngut verwertet wird und eine Verbindung zum öffentlichen Gasverteilnetz weder besteht, noch mit verhältnismässigem Aufwand hergestellt werden kann.
+mit erneuerbaren gasförmigen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn nur ein beschränkter Anteil nichtlandwirtschaftliches Grüngut verwertet wird und eine Verbindung zum öffentlichen Gasverteilnetz weder besteht, noch mit verhältnismässigem
+Aufwand hergestellt werden kann.
 
 13
 
@@ -827,10 +833,10 @@ k)
 750.11
 
 Höchstanteil an nicht erneuerbaren Energien7);
-Wärmenutzung bei thermischen Elektrizitätserzeugungsanlagen8);
-Grenzwerte für den Elektrizitätsbedarf9);
-ortsfeste Heizung im Freien10);
-beheizte Freiluftbäder11).
+Wärmenutzung bei thermischen Elektrizitätserzeugungsanlagen2);
+Grenzwerte für den Elektrizitätsbedarf3);
+ortsfeste Heizung im Freien4);
+beheizte Freiluftbäder5).
 
 Art. 24f *
 
@@ -850,7 +856,7 @@ Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Umwelt.
 Art. 24g * Gebäudeenergieausweis
 1
 
-Die Ausstellung von Gebäudeenergieausweisen richtet sich nach den Vorgaben der Konferenz kantonaler Energiedirektoren und des eidgenössischen Energiegesetzes12).
+Die Ausstellung von Gebäudeenergieausweisen richtet sich nach den Vorgaben der Konferenz kantonaler Energiedirektoren und des eidgenössischen Energiegesetzes6).
 
 4. Abschnitt: Förderung
 Art. 25
@@ -877,14 +883,14 @@ Voraussetzungen für die Gewährung von Beiträgen;
 Art. 10 kEnG; Art. 18, 19, 19b und Anhang 4 kEnV
 Art. 12a Abs. 1 lit. a und Art. 12b kEnG
 Art. 19b kEnV
-10)
+4)
 Art. 12a Abs. 1 lit. c und Art. 12d kEnG
-11)
+5)
 Art. 12a Abs. 1 lit. d und Art. 12e kEnG
-12)
+6)
 EnG (SR 730.0)
-8)
-9)
+2)
+3)
 
 15
 
@@ -912,20 +918,17 @@ Einreichung der Gesuche; Entscheid
 Gesuche sind vor Inangriffnahme eines Vorhabens zusammen mit den notwendigen Unterlagen dem Amt für Umwelt einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten. *
 2
 
-Das Departement Bau und Volkswirtschaft entscheidet über die Gesuche in
-Form einer anfechtbaren Beitragszusicherung. Es kann die Zusicherung an
-Auflagen und Bedingungen knüpfen. *
+Das Amt für Umwelt entscheidet über die Gesuche in Form einer anfechtbaren Beitragszusicherung. Es kann die Zusicherung an Auflagen und Bedingungen knüpfen. *
 3
 
 Werden auch Förderungsbeiträge durch Dritte ausgerichtet, wird der kantonale Beitrag entsprechend gekürzt. Davon ausgenommen sind Förderungsbeiträge der Gemeinden. Die gesuchstellende Person ist verpflichtet, auf allfällige Förderungsbeiträge von Dritten hinzuweisen. *
 Art. 27
+1
 
 Ausrichtung der Förderungsbeiträge
 
-1
+…*
 
-Der Förderungsbeitrag wird nicht ausgerichtet, wenn mit der Realisierung
-des Vorhabens vor Rechtskraft der Beitragszusicherung begonnen wird.
 2
 
 Förderungsbeiträge werden nur im Rahmen der zur Verfügung stehenden
@@ -938,24 +941,22 @@ Stellt sich heraus, dass bei der Realisierung des Vorhabens geringfügig
 vom Gesuch abgewichen wurde, wird der zugesicherte Förderungsbeitrag
 entsprechend angepasst. Bei weitergehenden Abweichungen entfällt der
 Beitrag.
-
-16
-
-Ausserrhodische Gesetzessammlung
-
 Art. 28
-
-750.11
+1
 
 Rückzahlung des Förderungsbeitrages
-
-1
 
 Fallen innerhalb von fünf Jahren nach Auszahlung des Beitrages eine oder
 mehrere Voraussetzungen für die Gewährung von Beiträgen weg, oder wird
 die Anlage oder Einrichtung innert dieser Frist entfernt, zweckentfremdet
-oder ausser Betrieb gesetzt, kann das Departement Bau und Volkswirtschaft
-von der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer die Rückzahlung des Beitrages verlangen. *
+oder ausser Betrieb gesetzt, kann das Amt für Umwelt von der jeweiligen
+Eigentümerin oder dem jeweiligen Eigentümer die Rückzahlung des Beitrages verlangen. *
+16
+
+Ausserrhodische Gesetzessammlung
+
+750.11
+
 2
 
 Der Förderungsbeitrag ist durch die jeweilige Eigentümerin oder den jeweiligen Eigentümer in jedem Fall dann zurückzubezahlen, wenn er durch
@@ -1315,6 +1316,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+12.03.2019
 
 Inkrafttreten
 01.01.2012
@@ -1370,6 +1372,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2019
 
 Element
 Art. 14
@@ -1425,6 +1428,7 @@ Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 28 Abs. 1
 Art. 30 Abs. 1
+Art. 26 Abs. 2
 
 Änderung
 Titel geändert
@@ -1475,6 +1479,7 @@ geändert
 Inhalt geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1536,12 +1541,38 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1376 / 2019, S. 332
 
 19
 
 750.11
+Beschluss
+12.03.2019
+12.03.2019
+
+20
 
 Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.04.2019
+01.04.2019
+
+Element
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+
+Änderung
+aufgehoben
+geändert
+
+Lf. Nr. / Abl.
+1376 / 2019, S. 332
+1376 / 2019, S. 332
+
+Ausserrhodische Gesetzessammlung
+
+750.11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1595,8 +1626,6 @@ Art. 13 Abs. 2
 Titel 3.1a.
 Art. 14
 
-20
-
 Beschluss
 11.12.2007
 06.12.2011
@@ -1801,8 +1830,9 @@ Lf. Nr. / Abl.
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
 
-Ausserrhodische Gesetzessammlung
+21
 
+750.11
 Element
 Art. 14 Abs. 3
 Art. 14a
@@ -1851,12 +1881,17 @@ Art. 24g
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 26 Abs. 2
+Art. 26 Abs. 2
 Art. 26 Abs. 3
+Art. 27 Abs. 1
+Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 30 Abs. 1
 Anhang 4
-Anhang 6
-Anhang 7
+
+22
+
+Ausserrhodische Gesetzessammlung
 
 Beschluss
 06.12.2011
@@ -1906,11 +1941,12 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+12.03.2019
 06.12.2011
+12.03.2019
 11.05.2015
+12.03.2019
 11.05.2015
-06.12.2011
-06.12.2011
 06.12.2011
 
 Inkrafttreten
@@ -1961,11 +1997,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2019
 01.01.2012
+01.04.2019
 01.01.2016
+01.04.2019
 01.01.2016
-01.01.2012
-01.01.2012
 01.01.2012
 
 Änderung
@@ -2018,12 +2055,12 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 Inhalt geändert
-eingefügt
-eingefügt
 
-750.11
 Lf. Nr. / Abl.
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
@@ -2072,20 +2109,38 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1376 / 2019, S. 332
 1197 / 2011, S. 1422
+1376 / 2019, S. 332
 1287 / 2015, S. 588
+1376 / 2019, S. 332
 1287 / 2015, S. 588
 1197 / 2011, S. 1422
-1197 / 2011, S. 1422
-1197 / 2011, S. 1422
-
-21
-
-750.11
-
-22
 
 Ausserrhodische Gesetzessammlung
+
+Element
+Anhang 6
+Anhang 7
+
+Beschluss
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+
+Änderung
+eingefügt
+eingefügt
+
+750.11
+Lf. Nr. / Abl.
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+
+23
 
 750.11
 
