@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "921.27"
-title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
+title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5711/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
 
 921.27
 
-Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei
+Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur
 
-vom 09.07.1991 (Fassung in Kraft getreten am 01.07.2014)
+vom 09.07.1991 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die Forstwartinnen und -warte und die Waldarbeiterinnen und Waldarbeiter, die im Gebirge tätig sind, erhalten eine Zulage, die den erschwerten Arbeitsbedingungen Rechnung trägt.
 
-<sup>2</sup> Das Amt für Wald, Wild und Fischerei bezeichnet die im Gebirge gelegenen Staatswälder, die Anrecht auf eine Zulage geben.
+<sup>2</sup> Das Amt für Wald und Natur bezeichnet die im Gebirge gelegenen Staatswälder, die Anrecht auf eine Zulage geben.
 
 <sup>3</sup> Die Forstkreisingenieurin oder der Forstkreisingenieur bestimmt, wer Anspruch auf eine Zulage hat.
 
@@ -119,7 +119,7 @@ beschliesst:
 
 ###### Art. 10b Betrag und Ausrichtung
 
-<sup>1</sup> Die Höhe der Entschädigung wird vom Amt für Wald, Wild und Fischerei aufgrund einer vom Amt für Informatik und Telekommunikation genehmigten Weisung festgelegt. Die Höhe der Entschädigung hängt vor allem von der Art sowie der Häufigkeit der Benutzung der Informatikausrüstung und davon ab, ob sie möglicherweise gleichzeitig zu anderen Zwecken genutzt werden kann.
+<sup>1</sup> Die Höhe der Entschädigung wird vom Amt für Wald und Natur aufgrund einer vom Amt für Informatik und Telekommunikation genehmigten Weisung festgelegt. Die Höhe der Entschädigung hängt vor allem von der Art sowie der Häufigkeit der Benutzung der Informatikausrüstung und davon ab, ob sie möglicherweise gleichzeitig zu anderen Zwecken genutzt werden kann.
 
 <sup>2</sup> Die Entschädigung wird jedes Jahr im Dezember ausgerichtet.
 
@@ -221,6 +221,9 @@ BL/AGS 1991 f 332 / d 338
 | 14.12.2010 | Art. 11 | geändert | 01.01.2011 | 2010_142 |
 | 14.12.2010 | Art. 11a | geändert | 01.01.2011 | 2010_142 |
 | 23.06.2014 | Art. 11b | geändert | 01.07.2014 | 2014_056 |
+| 02.04.2019 | Erlasstitel | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 10b Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -228,10 +231,12 @@ BL/AGS 1991 f 332 / d 338
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.07.1991 | 01.01.1991 | BL/AGS 1991 f 332 / d 338 |
 | Erlasstitel | geändert | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
+| Erlasstitel | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Ingress | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 1 | eingefügt | 09.07.1991 | 01.10.1991 | BL/AGS 1991 f 332 / d 338 |
 | Art. 1 | geändert | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
 | Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | eingefügt | 09.07.1991 | 01.10.1991 | BL/AGS 1991 f 332 / d 338 |
 | Art. 2 | geändert | 21.01.1997 | 01.01.1997 | BL/AGS 1997 f 40 / d 40 |
 | Art. 2 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
@@ -263,6 +268,7 @@ BL/AGS 1991 f 332 / d 338
 | Abschnitt 5a | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 10a | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 10b | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
+| Art. 10b Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Abschnitt 6 | geändert | 10.01.2000 | 01.01.2000 | BL/AGS 2000 f 10 / d 10 |
 | Art. 11 | geändert | 10.01.2000 | 01.01.2000 | BL/AGS 2000 f 10 / d 10 |
 | Art. 11 | geändert | 11.09.2001 | 01.01.2001 | BL/AGS 2001 f 363 / d 367 |
