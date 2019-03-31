@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/5953/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/5990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tierseuchenverordnung
 
 (TiersV)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.09.2014)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ###### Art. 14 Zusammenarbeit
 
-<sup>1</sup> Die Organe der Tierseuchenpolizei können bei der Ausübung ihres Auftrags Unterstützung von den kantonalen Verwaltungseinheiten, insbesondere der Kantonspolizei, des Amts für Bevölkerungsschutz und Militär, des Amts für Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald, Wild und Fischerei und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder eine Ausbreitung der Seuche zu verhindern. Sie können zudem die örtlichen Landwirtschaftsverantwortlichen beiziehen und die Unterstützung der Oberämter und der Gemeinden anfordern.
+<sup>1</sup> Die Organe der Tierseuchenpolizei können bei der Ausübung ihres Auftrags Unterstützung von den kantonalen Verwaltungseinheiten, insbesondere der Kantonspolizei, des Amts für Bevölkerungsschutz und Militär, des Amts für Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald und Natur und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder eine Ausbreitung der Seuche zu verhindern. Sie können zudem die örtlichen Landwirtschaftsverantwortlichen beiziehen und die Unterstützung der Oberämter und der Gemeinden anfordern.
 
 <sup>2</sup> In ausserordentlichen Situationen im Sinne der Gesetzgebung über den Bevölkerungsschutz können sie zudem Unterstützung der kommunalen Führungsorgane (GFO) im Rahmen der Ausübung ihres Auftrags auf Gemeindeebene erhalten.
 
@@ -426,12 +426,14 @@ beschliesst:
 | 19.08.2014 | Art. 35 | geändert | 01.09.2014 | 2014_064 |
 | 19.08.2014 | Abschnitt 8 | geändert | 01.09.2014 | 2014_064 |
 | 19.08.2014 | Art. 38 | geändert | 01.09.2014 | 2014_064 |
+| 02.04.2019 | Art. 14 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.04.2014 | 01.05.2014 | 2014_039 |
+| Art. 14 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 35 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Abschnitt 8 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 38 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
