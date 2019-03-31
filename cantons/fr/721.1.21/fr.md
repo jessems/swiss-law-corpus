@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.21/versions/5348/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.21/versions/5960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif à la protection des escargots
 
-du 24.03.1981 (version entrée en vigueur le 01.07.2014)
+du 24.03.1981 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Le Service des forêts et de la faune peut, pour les besoins de l'enseignement ou de la science, accorder des dérogations à cette disposition.
+<sup>1</sup> Le Service des forêts et de la nature peut, pour les besoins de l'enseignement ou de la science, accorder des dérogations à cette disposition.
 
 ###### Art. 3 …
 
@@ -68,6 +68,7 @@ BL/AGS 1981 f 78 / d 77
 | 11.12.2012 | Art. 4 | modifié | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 3 | abrogé | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 4 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -75,6 +76,7 @@ BL/AGS 1981 f 78 / d 77
 |---|---|---|---|---|
 | Acte | acte de base | 24.03.1981 | 01.04.1981 | BL/AGS 1981 f 78 / d 77 |
 | Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 3 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 4 | modifié | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |

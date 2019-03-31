@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.21/versions/5348/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.21/versions/5960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über den Schutz von Weinbergschnecken
 
-vom 24.03.1981 (Fassung in Kraft getreten am 01.07.2014)
+vom 24.03.1981 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei kann zu wissenschaftlichen oder Unterrichtszwecken Ausnahmen von diesem Verbot gestatten.
+<sup>1</sup> Das Amt für Wald und Natur kann zu wissenschaftlichen oder Unterrichtszwecken Ausnahmen von diesem Verbot gestatten.
 
 ###### Art. 3 …
 
@@ -68,6 +68,7 @@ BL/AGS 1981 f 78 / d 77
 | 11.12.2012 | Art. 4 | geändert | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 3 | aufgehoben | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 4 | aufgehoben | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -75,6 +76,7 @@ BL/AGS 1981 f 78 / d 77
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.03.1981 | 01.04.1981 | BL/AGS 1981 f 78 / d 77 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 3 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 4 | geändert | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
