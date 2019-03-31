@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/71050/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/71052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "pdf"
 ---
@@ -15,13 +15,14 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
-vom 28. Juni 1979 (Stand 1. Januar 2018)
+vom 28. Juni 1979 (Stand 1. April 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. Juli 19781 Kenntnis genommen
 und
 erlässt
-in Anwendung von Art. 131 Abs. 12 sowie Art. 290 und Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19073*
+in Anwendung von Art. 131 Abs. 12 sowie Art. 290 und Art. 293 Abs. 2 des
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 19073*
 als Gesetz:4
 
 I. Inkassohilfe
@@ -51,8 +52,8 @@ Die politischen Gemeinden können das Inkasso gemeinsam durchführen oder es
 5
 
 ABl 1978, 1135.
-Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in Kraft
-ab 1. Januar 2000 (AS 1999, 1118 ff.).
+Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in
+Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
 SR 210.
 Abgekürzt GIVU. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1. Januar 1980.
 Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
@@ -71,8 +72,9 @@ a) Grundsatz
 
 Das Kind hat für die Dauer der Unterhaltspflicht der Eltern, längstens bis zum
 vollendeten 25. Altersjahr, Anspruch auf Vorschüsse für elterliche Unterhaltsbeiträge, wenn diese:
-a)* in einem vollstreckbaren Urteil oder in einem Unterhaltsvertrag nach Art. 287
-des Schweizerischen Zivilgesetzbuches festgesetzt sind;
+a)* in einem vollstreckbaren Urteil nach Art. 285 des Schweizerischen Zivilgesetzbuches oder in einem Unterhaltsvertrag nach Art. 287 des Schweizerischen
+Zivilgesetzbuches festgesetzt sind. Der Unterhaltsbeitrag umfasst Bar- und
+Betreuungsunterhalt;
 b) trotz angemessener Inkassoversuche nicht rechtzeitig eingehen.
 1
 
@@ -294,6 +296,7 @@ Ingress
 Art. 1
 Art. 2
 Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, a)
 Art. 2, Abs. 3
 Art. 3, Abs. 1, c)
 Art. 3, Abs. 1, e)
@@ -310,6 +313,7 @@ Art. 7bis
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -334,6 +338,7 @@ nGS-Fundstelle
 42–55
 26–25
 33–104
+2019-024
 47–149
 26–25
 26–25
@@ -354,6 +359,7 @@ Erlassdatum
 23.01.2007
 10.01.1991
 27.09.1998
+29.01.2019
 24.04.2012
 10.01.1991
 10.01.1991
@@ -374,6 +380,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -482,22 +489,29 @@ Art. 4ter
 Art. 2, Abs. 3
 
 911.51
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 25.04.2017
-01.01.2018
 25.04.2017
+29.01.2019
+
+Vollzugsbeginn
 01.01.2018
+01.01.2018
+01.04.2019
 
 Bestimmung
 Art. 3, Abs. 1, g)
 Art. 3, Abs. 1, h)
+Art. 2, Abs. 1, a)
 
 Änderungstyp
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 2017-064
 2017-064
+2019-024
 
 7
