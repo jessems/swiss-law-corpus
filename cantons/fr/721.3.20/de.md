@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.20"
 title: "Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve"
 lang: "de"
-version: "2010-03-02"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.20/versions/5361/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.20/versions/5971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6403"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve
 
-vom 02.03.2010 (Fassung in Kraft getreten am 02.03.2010)
+vom 02.03.2010 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Das Gebiet, das im Perimeter des am 1. Dezember 2009 vom Büro Nouvelle Forêt Sàrl, Freiburg, erstellten Plans im Massstab 1:7500 liegt, wird zum Waldreservat Iles de Villeneuve erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der Dienstbarkeitsvertrag, der am 1. Dezember 2009 zwischen dem betreffenden Waldeigentümer und der Direktion der Institutionen und der Land- und Forstwirtschaft abgeschlossen wurde, wird genehmigt.
 
@@ -74,11 +74,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.03.2010 | Erlass | Grunderlass | 02.03.2010 | 2010_030 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.03.2010 | 02.03.2010 | 2010_030 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.3.11 eingeordnet.
