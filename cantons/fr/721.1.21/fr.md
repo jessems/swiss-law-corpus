@@ -3,179 +3,84 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/23564/fr"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.21/versions/5960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.1.21
+
 Arrêté relatif à la protection des escargots
-du 24.03.1981 (version entrée en vigueur le 01.07.2014)
+
+du 24.03.1981 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 19, 20 et 24 de la loi fédérale du 1 er juillet 1966 sur la protection de la nature et du paysage et l'article 25 de son ordonnance d'exécution
-du 27 décembre 1966;
+
+Vu les articles 19, 20 et 24 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage et l'article 25 de son ordonnance d'exécution du 27 décembre 1966;
+
 Vu l'arrêté du 2 juillet 1968 concernant l'exécution de la loi précitée;
-Vu le préavis de la Commission cantonale pour la protection de la nature et
-du paysage;
+
+Vu le préavis de la Commission cantonale pour la protection de la nature et du paysage;
+
 Considérant:
-Les arrêtés des 21 mars 1972, 18 février 1975 et 11 avril 1978 relatifs à la
-protection des escargots ont interdit le ramassage des escargots sur tout le
-territoire du canton pendant les années 1972 à 1980. Cette interdiction visait
-à permettre le repeuplement de l'espèce, menacée de disparition par un ramassage toujours plus intensif.
-La Commission cantonale pour le protection de la nature et du paysage a
-apprécié le résultat de cette interdiction. Elle conclut, néanmoins, que la du rée en est encore trop brève pour avoir permis une multiplication suffisante.
+
+Les arrêtés des 21 mars 1972, 18 février 1975 et 11 avril 1978 relatifs à la protection des escargots ont interdit le ramassage des escargots sur tout le territoire du canton pendant les années 1972 à 1980. Cette interdiction visait à permettre le repeuplement de l'espèce, menacée de disparition par un ramassage toujours plus intensif.
+
+La Commission cantonale pour le protection de la nature et du paysage a apprécié le résultat de cette interdiction. Elle conclut, néanmoins, que la durée en est encore trop brève pour avoir permis une multiplication suffisante.
+
 Afin que l'effectif des escargots augmente encore et atteigne un niveau mettant l'espèce hors de danger de disparition, il est justifié de proroger l'interdiction pour une durée indéterminée.
-Sur la proposition de la Direction de l'agriculture, de la police et des affaires
-militaires,
+
+Sur la proposition de la Direction de l'agriculture, de la police et des affaires militaires,
 
 Arrête:
-Art. 1
-1
-Le ramassage des escargots est interdit sur tout le territoire du canton.
-Art. 2
-1
-Le Service des forêts et de la faune peut, pour les besoins de l'enseignement ou de la science, accorder des dérogations à cette disposition.
 
-1
+###### Art. 1
 
-721.1.21
-Art. 3
+<sup>1</sup> Le ramassage des escargots est interdit sur tout le territoire du canton.
 
-…
+###### Art. 2
 
-Art. 4
+<sup>1</sup> Le Service des forêts et de la nature peut, pour les besoins de l'enseignement ou de la science, accorder des dérogations à cette disposition.
 
-…
+###### Art. 3 …
 
-Art. 5
-1
-Le présent arrêté entre en vigueur le 1er avril 1981.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+###### Art. 4 …
 
-2
+###### Art. 5
 
-721.1.21
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> avril 1981.
 
-Elément touché
-
-24.03.1981
-16.11.1998
-08.04.2003
-16.12.2003
-20.06.2005
-30.11.2010
-11.12.2012
-27.05.2014
-27.05.2014
-
-Acte
-Art. 4
-Art. 2
-Art. 3
-Art. 4
-Art. 4
-Art. 4
-Art. 3
-Art. 4
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-
-Entrée en
-vigueur
-01.04.1981
-01.12.1998
-01.01.2003
-01.01.2004
-01.07.2005
-01.01.2011
-01.01.2013
-01.07.2014
-01.07.2014
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.04.1981
-01.01.2003
-01.01.2004
-01.07.2014
-01.12.1998
-01.07.2005
-01.01.2011
-01.01.2013
-01.07.2014
-
-Source (ROF depuis 2002)
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
 BL/AGS 1981 f 78 / d 77
-BL/AGS 1998 f 505 / d 512
-2003_054
-2003_188
-2005_059
-2010_153
-2012_122
-2014_052
-2014_052
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 2
-Art. 3
-Art. 3
-Art. 4
-Art. 4
-Art. 4
-Art. 4
-Art. 4
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 24.03.1981 | Acte | acte de base | 01.04.1981 | BL/AGS 1981 f 78 / d 77 |
+| 16.11.1998 | Art. 4 | modifié | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| 08.04.2003 | Art. 2 | modifié | 01.01.2003 | 2003_054 |
+| 16.12.2003 | Art. 3 | modifié | 01.01.2004 | 2003_188 |
+| 20.06.2005 | Art. 4 | modifié | 01.07.2005 | 2005_059 |
+| 30.11.2010 | Art. 4 | modifié | 01.01.2011 | 2010_153 |
+| 11.12.2012 | Art. 4 | modifié | 01.01.2013 | 2012_122 |
+| 27.05.2014 | Art. 3 | abrogé | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Art. 4 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
-Adoption
-24.03.1981
-08.04.2003
-16.12.2003
-27.05.2014
-16.11.1998
-20.06.2005
-30.11.2010
-11.12.2012
-27.05.2014
+# Tableau des modifications – Par article
 
-3
-
-BL/AGS 1981 f 78 / d 77
-2003_054
-2003_188
-2014_052
-BL/AGS 1998 f 505 / d 512
-2005_059
-2010_153
-2012_122
-2014_052
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 24.03.1981 | 01.04.1981 | BL/AGS 1981 f 78 / d 77 |
+| Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 3 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 4 | modifié | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
+| Art. 4 | modifié | 20.06.2005 | 01.07.2005 | 2005_059 |
+| Art. 4 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 4 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
+| Art. 4 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
