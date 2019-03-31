@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/29519/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/29524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.01.2018)
+du 09.07.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -24,8 +24,8 @@ Art. 1
 Direction de l'instruction publique, de la culture et du sport
 (DICS)
 1
-La Direction de l'instruction publique, de la culture et du sport comprend
-les unités administratives subordonnées suivantes:
+La Direction de l'instruction publique, de la culture et du sport comprend les
+unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DICS);
 b) le Service de l'enseignement obligatoire de langue française (SEnOF);
 c) le Service de l'enseignement obligatoire de langue allemande (SEnOA);
@@ -33,8 +33,8 @@ d) le Service de l'enseignement spécialisé et des mesures d'aide (SESAM);
 e) le Service de l'enseignement secondaire du deuxième degré (S2);
 f)
 le Service des affaires universitaires (SAfU);
-g) le Service de l'orientation professionnelle et de la formation des
-adultes (SOPFA);
+g) le Service de l'orientation professionnelle et de la formation des adultes
+(SOPFA);
 h) le Service des subsides de formation (SSF);
 i)
 le Service du sport (SSpo);
@@ -47,18 +47,18 @@ m) le Service des ressources (SRess).
 2
 Lui sont rattachées administrativement les unités suivantes:
 a) l'Université (Uni);
+b) la Haute Ecole pédagogique (HEP);
+
 1
 
 Unités administratives des Directions et de la Chancellerie – O
 
-b)
 c)
 d)
 e)
 
 122.0.13
 
-la Haute Ecole pédagogique (HEP);
 …
 …
 l'Office cantonal du matériel scolaire (OCMS).
@@ -66,7 +66,7 @@ l'Office cantonal du matériel scolaire (OCMS).
 Art. 2
 Direction de la sécurité et de la justice (DSJ)
 1
-La Direction de la sécurité et de la justice comprend les unités administra tives subordonnées suivantes:
+La Direction de la sécurité et de la justice comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DSJ);
 b) la Police cantonale (Pol);
 c) le Service de la protection de la population et des affaires militaires
@@ -94,11 +94,11 @@ e) …
 Art. 3
 Direction des institutions, de l'agriculture et des forêts (DIAF)
 1
-La Direction des institutions, de l'agriculture et des forêts comprend les
-unités administratives subordonnées suivantes:
+La Direction des institutions, de l'agriculture et des forêts comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DIAF);
 b) le Service des affaires institutionnelles, des naturalisations et de l'état
 civil (SAINEC);
+c) le Service des communes (SCom);
 
 2
 
@@ -106,17 +106,11 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-c)
-d)
-e)
-
-le Service des communes (SCom);
-le Service de l'agriculture (SAgri);
-le Service de la sécurité alimentaire et des affaires vétérinaires
-(SAAV);
+d) le Service de l'agriculture (SAgri);
+e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 f)
 …
-g) le Service des forêts et de la faune (SFF).
+g) le Service des forêts et de la nature (SFN).
 2
 Lui sont rattachées administrativement les unités suivantes:
 a) les Préfectures;
@@ -140,21 +134,22 @@ h) le Service du logement (SLog).
 2
 Lui sont rattachées administrativement les unités suivantes:
 a) la Caisse publique de chômage (CPCh);
-b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HESSO//FR).
+b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//
+FR).
 Art. 5
 Direction de la santé et des affaires sociales (DSAS)
 1
-La Direction de la santé et des affaires sociales comprend les unités admi nistratives subordonnées suivantes:
+La Direction de la santé et des affaires sociales comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DSAS);
 b) le Service de la santé publique (SSP);
+c) le Service du médecin cantonal (SMC);
+d) le Service dentaire scolaire (SDS);
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-c) le Service du médecin cantonal (SMC);
-d) le Service dentaire scolaire (SDS);
 e) …
 f)
 …
@@ -176,7 +171,8 @@ d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).
 Art. 6
 Direction des finances (DFIN)
 1
-La Direction des finances comprend les unités administratives subordonnées suivantes:
+La Direction des finances comprend les unités administratives subordonnées
+suivantes:
 a) le Secrétariat général (SG-DFIN);
 b) l'Administration des finances (AFin);
 c) le Service cantonal des contributions (SCC);
@@ -200,8 +196,7 @@ Unités administratives des Directions et de la Chancellerie – O
 
 Art. 7
 
-Direction de l'aménagement, de l'environnement et des
-constructions (DAEC)
+Direction de l'aménagement, de l'environnement et des constructions (DAEC)
 1
 La Direction de l'aménagement, de l'environnement et des constructions
 comprend les unités administratives subordonnées suivantes:
@@ -210,7 +205,7 @@ b) le Service des constructions et de l'aménagement (SeCA);
 c) le Service de l'environnement (SEn);
 cbis) le Service de la mobilité (SMo);
 d) le Service des ponts et chaussées (SPC);
-e) le Service de la nature et du paysage (SNP);
+e) …
 f)
 le Service des bâtiments (SBat).
 Art. 8
@@ -247,20 +242,17 @@ Unités administratives des Directions et de la Chancellerie – O
 Art. 10
 Organigrammes
 1
-Les organigrammes officiels des Directions du Conseil d'Etat et de la
-Chancellerie d'Etat figurent dans l'annexe 1 de la présente ordonnance.
+Les organigrammes officiels des Directions du Conseil d'Etat et de la Chancellerie d'Etat figurent dans l'annexe 1 de la présente ordonnance.
 2
-Le Service du personnel et d'organisation édicte des directives relatives
-aux organigrammes, soumises à l'approbation du Conseil d'Etat et portant
-notamment sur:
-a) les aspects complémentaires relatifs à la présentation graphique des
-organigrammes des Directions, en vue de la diffusion de ces derniers
-sur Internet et dans d'autres publications;
+Le Service du personnel et d'organisation édicte des directives relatives aux
+organigrammes, soumises à l'approbation du Conseil d'Etat et portant notamment sur:
+a) les aspects complémentaires relatifs à la présentation graphique des organigrammes des Directions, en vue de la diffusion de ces derniers sur
+Internet et dans d'autres publications;
 b) la présentation des organigrammes des unités administratives soumises
 aux règles de l'identité visuelle de l'Etat;
 c) les processus d'établissement et de mise à jour des organigrammes;
-d) les principes de publication des organigrammes sur les sites Internet
-de l'Etat et dans d'autres publications.
+d) les principes de publication des organigrammes sur les sites Internet de
+l'Etat et dans d'autres publications.
 Art. 11
 Exécution et entrée en vigueur
 1
@@ -269,7 +261,7 @@ La Direction des finances est chargée de l'exécution de la présente ordonnanc
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
-Organigramme (art. 10)
+Organigrammes (art. 10)
 
 6
 
@@ -489,11 +481,11 @@ vigueur
 
 Source (ROF depuis 2002)
 2002_078
-2002_132 (d)
+2002_132
 2002_132
 2002_131
+2002_132
 2002_131
-2002_132 (d)
 2002_131
 2002_131
 2002_131
@@ -527,10 +519,10 @@ Source (ROF depuis 2002)
 2010_153
 2010_144
 2010_138
-2010_138
-2010_144
 2010_144
 2010_138
+2010_138
+2010_144
 2011_135
 2011_135
 2011_135
@@ -565,6 +557,9 @@ Elément touché
 08.11.2016
 05.12.2017
 05.12.2017
+02.04.2019
+02.04.2019
+02.04.2019
 
 Art. 10
 Annexe 1
@@ -585,6 +580,9 @@ Annexe 1
 Art. 8
 Annexe 1
 Art. 2
+Annexe 1
+Art. 3 al. 1, g)
+Art. 7 al. 1, e)
 Annexe 1
 
 Type de
@@ -609,6 +607,9 @@ modifié
 contenu modifié
 modifié
 contenu modifié
+modifié
+abrogé
+titre et contenu modifiés
 
 Entrée en
 vigueur
@@ -632,6 +633,9 @@ vigueur
 01.01.2017
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -656,10 +660,6 @@ vigueur
 01.01.2012
 01.01.2018
 01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
 
 Source (ROF depuis 2002)
 
@@ -683,6 +683,9 @@ Source (ROF depuis 2002)
 2016_149
 2017_107
 2017_107
+2019_023
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -705,18 +708,10 @@ Art. 2
 Art. 2
 Art. 2
 Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -756,21 +751,17 @@ Adoption
 20.12.2011
 05.12.2017
 03.12.2002
-27.03.2007
-10.12.2007
-15.09.2009
-03.12.2012
 
 8
 
 2002_078
-2002_132 (d)
+2002_132
 2002_132
 2002_131
 2007_082
 2015_137
-2002_132 (d)
 2002_131
+2002_132
 2004_166
 2005_070
 2006_161
@@ -782,16 +773,17 @@ Adoption
 2011_148
 2017_107
 2002_131
-2007_044
-2007_126
-2009_102
-2012_115
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
 Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3 al. 1, g)
 Art. 4
 Art. 4
 Art. 4
@@ -808,6 +800,7 @@ Art. 6
 Art. 7
 Art. 7
 Art. 7
+Art. 7 al. 1, e)
 Art. 8
 Art. 8
 Art. 8
@@ -816,7 +809,6 @@ Art. 8
 Art. 8
 Art. 9
 Art. 10
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -862,10 +854,15 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
-contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -888,7 +885,12 @@ contenu modifié
 contenu modifié
 
 Adoption
+27.03.2007
+10.12.2007
+15.09.2009
+03.12.2012
 16.03.2015
+02.04.2019
 03.12.2002
 06.12.2011
 14.12.2015
@@ -905,6 +907,7 @@ Adoption
 03.12.2002
 06.12.2011
 27.05.2014
+02.04.2019
 03.12.2002
 18.05.2005
 14.12.2010
@@ -933,13 +936,17 @@ Adoption
 07.12.2015
 14.12.2015
 08.11.2016
-05.12.2017
 
 9
 
 Entrée en
 vigueur
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
 01.04.2015
+01.04.2019
 01.01.2003
 01.01.2012
 01.01.2015
@@ -956,6 +963,7 @@ vigueur
 01.01.2003
 01.01.2012
 01.07.2014
+01.04.2019
 01.01.2003
 01.06.2005
 01.01.2011
@@ -984,10 +992,14 @@ vigueur
 01.01.2016
 01.01.2015
 01.01.2017
-01.01.2018
 
 Source (ROF depuis 2002)
+2007_044
+2007_126
+2009_102
+2012_115
 2015_025
+2019_023
 2002_131
 2011_135
 2015_137
@@ -1004,6 +1016,7 @@ Source (ROF depuis 2002)
 2002_131
 2011_135
 2014_052
+2019_023
 2002_131
 2005_049
 2010_138
@@ -1032,7 +1045,33 @@ Source (ROF depuis 2002)
 2015_134
 2015_137
 2016_149
+
+122.0.13
+
+Unités administratives des Directions et de la Chancellerie – O
+Elément touché
+Annexe 1
+Annexe 1
+
+Type de
+modification
+contenu modifié
+titre et contenu modifiés
+
+Adoption
+05.12.2017
+02.04.2019
+
+10
+
+Entrée en
+vigueur
+01.01.2018
+01.04.2019
+
+Source (ROF depuis 2002)
 2017_107
+2019_023
 
 Unités administratives des Directions et de la Chancellerie – O
 
