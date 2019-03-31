@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "de"
-version: "2017-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/5929/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.31/versions/6005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Wildruhezone La Berra
 
-vom 11.11.2013 (Fassung in Kraft getreten am 01.12.2017)
+vom 11.11.2013 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 5 Durchführung von Sportanlässen, touristischen Anlässen oder von anderen gesellschaftlichen Veranstaltungen
 
-<sup>1</sup> Wett- und Orientierungsläufe, Rad-, Pferde-, Ski- und Schneeschuhrennen sowie andere Feste und Sportanlässe mit mehr als 50 Teilnehmern, die ganz oder teilweise im Gebiet der Wildruhezone stattfinden, bedürfen für die Zeit vom 1. Dezember bis zum 30. Juni einer Bewilligung des Amts für Wald, Wild und Fischerei (das Amt).
+<sup>1</sup> Wett- und Orientierungsläufe, Rad-, Pferde-, Ski- und Schneeschuhrennen sowie andere Feste und Sportanlässe mit mehr als 50 Teilnehmern, die ganz oder teilweise im Gebiet der Wildruhezone stattfinden, bedürfen für die Zeit vom 1. Dezember bis zum 30. Juni einer Bewilligung des Amts für Wald und Natur (das Amt).
 
 <sup>2</sup> Derartige Anlässe können nur bewilligt werden, wenn sie auf den erlaubten Routen stattfinden und die Schutzziele der Wildruhezone nicht gefährden.
 
@@ -114,7 +114,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Perimeter der Wildruhezone La Berra und erlaubtes Routennetz für Freizeitaktivitäten (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/126)
+- [Anhang 1: Perimeter der Wildruhezone La Berra und erlaubtes Routennetz für Freizeitaktivitäten (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/652)
 - [Anhang 2: ...](#)
 - [Anhang 3: ...](#)
 
@@ -134,6 +134,7 @@ beschliesst:
 | 28.11.2017 | Anhang 1 | Inhalt geändert | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Anhang 2 | aufgehoben | 01.12.2017 | 2017_105 |
 | 28.11.2017 | Anhang 3 | aufgehoben | 01.12.2017 | 2017_105 |
+| 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -143,6 +144,7 @@ beschliesst:
 | Art. 2 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 3 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 5 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
+| Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12 | geändert | 28.11.2017 | 01.12.2017 | 2017_105 |
 | Art. 12a | eingefügt | 28.11.2017 | 01.12.2017 | 2017_105 |
