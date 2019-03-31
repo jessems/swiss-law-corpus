@@ -5,1005 +5,500 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Verordnung vom 22. März 2017 über das elektronische Patientendossier (EPDV)"
 short: "EPDV"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20180301-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2017-204-20190401-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über das elektronische Patientendossier
-
 816.11
+
+Verordnung<br>über das elektronische Patientendossier
 
 (EPDV)
-vom 22. März 2017 (Stand am 1. März 2018)
+
+vom 22. März 2017 (Stand am 1. April 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Bundesgesetz vom 19. Juni 20151 über das elektronische
-Patientendossier (EPDG),
+
+gestützt auf das Bundesgesetz vom 19. Juni 2015[^1] über das elektronische Patientendossier (EPDG),
+
 verordnet:
 
-1. Kapitel: Vertraulichkeitsstufen und Zugriffsrechte
-Art. 1
+# 1. Kapitel: Vertraulichkeitsstufen und Zugriffsrechte
 
-Vertraulichkeitsstufen
+###### Art. 1 Vertraulichkeitsstufen
 
-1 Die Patientin oder der Patient kann die medizinischen Daten des elektronischen
+<sup>1</sup>
 
-Patientendossiers einer der folgenden drei Vertraulichkeitsstufen zuordnen:
-a.
+Die Patientin oder der Patient kann die medizinischen Daten des elektronischen Patientendossiers einer der folgenden drei Vertraulichkeitsstufen zuordnen:
 
-normal zugänglich;
+- a. normal zugänglich;
+- b. eingeschränkt zugänglich;
+- c. geheim.
 
-b.
+<sup>2</sup> Nimmt die Patientin oder der Patient keine Zuordnung vor, so werden neu eingestellte Daten der Vertraulichkeitsstufe «normal zugänglich» zugeordnet, es sei denn, die Gesundheitsfachperson ordnet sie der Vertraulichkeitsstufe «eingeschränkt zugänglich» zu.
 
-eingeschränkt zugänglich;
+###### Art. 2 Zugriffsrechte
 
-c.
+<sup>1</sup> Die Patientin oder der Patient kann Gesundheitsfachpersonen oder Gruppen von Gesundheitsfachpersonen entweder das Zugriffsrecht auf die Vertraulichkeitsstufe «normal zugänglich» oder das Zugriffsrecht auf die Vertraulichkeitsstufen «normal zugänglich» und «eingeschränkt zugänglich» erteilen.
 
-geheim.
+<sup>2</sup> In medizinischen Notfallsituationen können auch Gesundheitsfachpersonen, denen die Patientin oder der Patient kein Zugriffsrecht erteilt hat, auf die Daten der Vertraulichkeitsstufe «normal zugänglich» zugreifen. Die Patientin oder der Patient wird innert angemessener Frist über den Notfallzugriff informiert.
 
-2 Nimmt die Patientin oder der Patient keine Zuordnung vor, so werden neu einge-
+<sup>3</sup> Tritt eine Gesundheitsfachperson einer Gruppe bei, so erhält sie das der Gruppe erteilte Zugriffsrecht. Verlässt eine Gesundheitsfachperson eine Gruppe, so wird ihr dieses Zugriffsrecht entzogen.
 
-stellte Daten der Vertraulichkeitsstufe «normal zugänglich» zugeordnet, es sei denn,
-die Gesundheitsfachperson ordnet sie der Vertraulichkeitsstufe «eingeschränkt
-zugänglich» zu.
-Art. 2
+###### Art. 3 Dauer der Zugriffsrechte
 
-Zugriffsrechte
+<sup>1</sup> Die Zugriffsrechte für Gesundheitsfachpersonen gelten bis zum Entzug durch die Patientin oder den Patienten.
 
-1 Die Patientin oder der Patient kann Gesundheitsfachpersonen oder Gruppen von
+<sup>2</sup> Die Zugriffsrechte für Gruppen von Gesundheitsfachpersonen müssen von der Patientin oder dem Patienten befristet werden.
 
-Gesundheitsfachpersonen entweder das Zugriffsrecht auf die Vertraulichkeitsstufe
-«normal zugänglich» oder das Zugriffsrecht auf die Vertraulichkeitsstufen «normal
-zugänglich» und «eingeschränkt zugänglich» erteilen.
-2 In medizinischen Notfallsituationen können auch Gesundheitsfachpersonen, denen
-
-die Patientin oder der Patient kein Zugriffsrecht erteilt hat, auf die Daten der Vertraulichkeitsstufe «normal zugänglich» zugreifen. Die Patientin oder der Patient
-wird innert angemessener Frist über den Notfallzugriff informiert.
-3 Tritt eine Gesundheitsfachperson einer Gruppe bei, so erhält sie das der Gruppe
-
-erteilte Zugriffsrecht. Verlässt eine Gesundheitsfachperson eine Gruppe, so wird ihr
-dieses Zugriffsrecht entzogen.
-
-AS 2017 2211
-1
-SR 816.1
-
-1
-
-816.11
-Art. 3
-
-Patientendossier
-
-Dauer der Zugriffsrechte
-
-1 Die Zugriffsrechte für Gesundheitsfachpersonen gelten bis zum Entzug durch die
-
-Patientin oder den Patienten.
-2 Die Zugriffsrechte für Gruppen von Gesundheitsfachpersonen müssen von der
-
-Patientin oder dem Patienten befristet werden.
-Art. 4
-
-Optionen der Patientinnen und Patienten
+###### Art. 4 Optionen der Patientinnen und Patienten
 
 Die Patientin oder der Patient kann:
-a.
 
-festlegen, welcher Vertraulichkeitsstufe neu eingestellte medizinische Daten
-zugeordnet werden;
+- a. festlegen, welcher Vertraulichkeitsstufe neu eingestellte medizinische Daten zugeordnet werden;
+- b. einzelne Gesundheitsfachpersonen vom Zugriff auf ihr oder sein elektronisches Patientendossier ausschliessen;
+- c. festlegen, dass sie oder er über den Eintritt von Gesundheitsfachpersonen in Gruppen, denen sie oder er ein Zugriffsrecht erteilt hat, informiert wird;
+- d. die Zugriffsrechte für Gesundheitsfachpersonen nach eigenem Ermessen befristen;
+- e. das Zugriffsrecht bei medizinischen Notfallsituationen auf die Vertraulichkeitsstufe «eingeschränkt zugänglich» erweitern oder den Zugriff ausschliessen;
+- f. eine Stellvertretung benennen;
+- g. Gesundheitsfachpersonen ihrer oder seiner Stammgemeinschaft ermächtigen, die ihnen erteilten Zugriffsrechte höchstens im gleichen Umfang an weitere Gesundheitsfachpersonen oder Gruppen von Gesundheitsfachpersonen zu übertragen.
 
-b.
+# 2. Kapitel: Patientenidentifikationsnummer
 
-einzelne Gesundheitsfachpersonen vom Zugriff auf ihr oder sein elektronisches Patientendossier ausschliessen;
+###### Art. 5 Format
 
-c.
+<sup>1</sup> Die Patientenidentifikationsnummer besteht aus einer Basisnummer, einer Identifikationsnummer und einer Prüfziffer. Sie darf keinerlei Rückschlüsse auf die Patientin oder den Patienten zulassen.
 
-festlegen, dass sie oder er über den Eintritt von Gesundheitsfachpersonen in
-Gruppen, denen sie oder er ein Zugriffsrecht erteilt hat, informiert wird;
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) legt die Vorgaben für den Aufbau der Patientenidentifikationsnummer und für die Berechnung der Prüfziffer fest.
 
-d.
+###### Art. 6 Antrag auf Vergabe
 
-die Zugriffsrechte für Gesundheitsfachpersonen nach eigenem Ermessen befristen;
+<sup>1</sup> Die Patientenidentifikationsnummer wird auf Antrag einer Stammgemeinschaft durch die Zentrale Ausgleichsstelle (ZAS) vergeben.
 
-e.
+<sup>2</sup>
 
-das Zugriffsrecht bei medizinischen Notfallsituationen auf die Vertraulichkeitsstufe «eingeschränkt zugänglich» erweitern oder den Zugriff ausschliessen;
+Die Stammgemeinschaft stellt der ZAS folgende Daten für die Vergabe der Patientenidentifikationsnummer zur Verfügung:
 
-f.
+- a. den Namen;
+- b. die Vornamen;
+- c. das Geschlecht;
+- d. das Geburtsdatum;
+- e. die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^2] über die Alters- und Hinterlassenenversicherung.
 
-eine Stellvertretung benennen;
+<sup>3</sup> Reichen die zur Verfügung gestellten Daten für die Vergabe nicht aus, so kann die ZAS bei der Stammgemeinschaft zusätzliche Daten verlangen.
 
-g.
+###### Art. 7 Abfrage und Erfassung
 
-Gesundheitsfachpersonen ihrer oder seiner Stammgemeinschaft ermächtigen, die ihnen erteilten Zugriffsrechte höchstens im gleichen Umfang an
-weitere Gesundheitsfachpersonen oder Gruppen von Gesundheitsfachpersonen zu übertragen.
+<sup>1</sup> Gemeinschaften und Stammgemeinschaften können die Patientenidentifikationsnummer bei der ZAS über ein elektronisches Abrufverfahren abfragen.
 
-2. Kapitel: Patientenidentifikationsnummer
-Art. 5
+<sup>2</sup> Die Patientenidentifikationsnummer darf nur manuell erfasst werden, wenn eine Kontrolle der Prüfziffer durchgeführt wird.
 
-Format
+###### Art. 8 Annullierung
 
-1 Die Patientenidentifikationsnummer besteht aus einer Basisnummer, einer Identifi-
+<sup>1</sup> Wird ein elektronisches Patientendossier aufgehoben, so wird die entsprechende Patientenidentifikationsnummer in der Identifikationsdatenbank der ZAS annulliert.
 
-kationsnummer und einer Prüfziffer. Sie darf keinerlei Rückschlüsse auf die Patientin oder den Patienten zulassen.
-2 Das Eidgenössische Departement des Innern (EDI) legt die Vorgaben für den
+<sup>2</sup> Die ZAS informiert die Gemeinschaften und Stammgemeinschaften über die Annullierung der Patientenidentifikationsnummer.
 
-Aufbau der Patientenidentifikationsnummer und für die Berechnung der Prüfziffer
-fest.
-Art. 6
-1 Die
+<sup>3</sup> Eine annullierte Patientenidentifikationsnummer darf nicht erneut vergeben werden.
 
-Antrag auf Vergabe
+# 3. Kapitel: Gemeinschaften und Stammgemeinschaften
 
-Patientenidentifikationsnummer wird auf Antrag einer Stammgemeinschaft
-durch die Zentrale Ausgleichsstelle (ZAS) vergeben.
+## 1. Abschnitt: Gemeinschaften
 
-2
+###### Art. 9 Objektidentifikator und Verwaltung
 
-Elektronisches Patientendossier. V
+<sup>1</sup> Gemeinschaften müssen beim Dienst zur Abfrage der Objektindentifikatoren (OID) nach Artikel 42 für sich sowie für die ihnen angehörenden Gesundheitseinrichtungen einen OID beantragen.
 
-816.11
+<sup>2</sup>
 
-2 Die Stammgemeinschaft stellt der ZAS folgende Daten für die Vergabe der Patien-
+Sie müssen die ihnen angehörenden Gesundheitseinrichtungen, Gesundheitsfachpersonen und Gruppen von Gesundheitsfachpersonen verwalten. Dazu müssen sie insbesondere:
 
-tenidentifikationsnummer zur Verfügung:
-a.
+- a. deren Eintritt und deren Austritt regeln;
+- b. die Gesundheitsfachpersonen identifizieren und deren berufliche Qualifikation überprüfen;
+- c. für Gruppen von Gesundheitsfachpersonen einen OID vergeben, der auf dem OID der Gesundheitseinrichtung basiert;
+- d. die Aktualisierung der Daten im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen nach Artikel 41 sicherstellen;
+- e. sicherstellen, dass Gesundheitsfachpersonen sich für den Zugriff auf das elektronische Patientendossier mit Identifikationsmitteln authentifizieren, die von einem nach Artikel 31 zertifizierten Herausgeber herausgegeben wurden;
+- f. die Patientinnen und Patienten auf deren Verlangen über Eintritte von Gesundheitsfachpersonen in Gruppen von Gesundheitsfachpersonen informieren.
 
-den Namen;
+###### Art. 10 Datenhaltung und Datenübertragung
 
-b.
+<sup>1</sup>
 
-die Vornamen;
+Gemeinschaften müssen sicherstellen, dass:
 
-c.
+- a. die Artikel 1 und 2 Absatz 2 umgesetzt werden;
+- b. medizinische Daten des elektronischen Patientendossiers von anderen Datenbeständen getrennt gespeichert werden;
+- c. für die Speicherung und Übertragung der Daten Verschlüsselungsverfahren nach aktuellem Stand der Technik verwendet werden;
+- d. die von den Gesundheitsfachpersonen im elektronischen Patientendossier erfassten medizinischen Daten nach 20 Jahren vernichtet werden;
+- e. bei einer Aufhebung des elektronischen Patientendossiers nach Artikel 21 sämtliche Daten vernichtet werden.
 
-das Geschlecht;
+<sup>2</sup>
 
-d.
+Auf Verlangen der Patientin oder des Patienten müssen sie zudem sicherstellen, dass:
 
-das Geburtsdatum;
+- a. bestimmte auf diese oder diesen bezogene medizinische Daten im elektronischen Patientendossier nicht erfasst werden;
+- b. Daten von der Vernichtung nach Absatz 1 Buchstabe d ausgenommen werden;
+- c. bestimmte auf diese oder diesen bezogene medizinische Daten aus dem elektronischen Patientendossier vernichtet werden.
 
-e.
+<sup>3</sup>
 
-die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19462 über die Alters- und Hinterlassenenversicherung.
+Das EDI legt die technischen und organisatorischen Vorgaben für die Datenhaltung und die Datenübertragung fest. Es regelt insbesondere:
 
-3 Reichen die zur Verfügung gestellten Daten für die Vergabe nicht aus, so kann die
+- a. die zu verwendenden Metadaten;
+- b. die zu verwendenden Austauschformate;
+- c. die zu verwendenden Integrationsprofile;
+- d. die Vorgaben betreffend die Protokolldaten.
 
-ZAS bei der Stammgemeinschaft zusätzliche Daten verlangen.
-Art. 7
+<sup>4</sup> Es kann bestimmen, dass die Vorgaben nach Absatz 3 in der Originalsprache veröffentlicht werden und auf eine Übersetzung in die Amtssprachen verzichtet werden kann.
 
-Abfrage und Erfassung
+<sup>5</sup> Es kann das Bundesamt für Gesundheit (BAG) ermächtigen, die Vorgaben nach Absatz 3 dem Stand der Technik anzupassen.
 
-1 Gemeinschaften und Stammgemeinschaften können die Patientenidentifikations-
+###### Art. 11 Zugangsportal für Gesundheitsfachpersonen
 
-nummer bei der ZAS über ein elektronisches Abrufverfahren abfragen.
-2 Die Patientenidentifikationsnummer darf nur manuell erfasst werden, wenn eine
+Das EDI legt die Anforderungen an das Zugangsportal für Gesundheitsfachpersonen fest, insbesondere in Bezug auf die Bereitstellung und den Abruf von Daten sowie auf die Barrierefreiheit.
 
-Kontrolle der Prüfziffer durchgeführt wird.
-Art. 8
+###### Art. 12 Datenschutz und Datensicherheit
 
-Annullierung
+<sup>1</sup>
 
-1 Wird ein elektronisches Patientendossier aufgehoben, so wird die entsprechende
+Gemeinschaften müssen ein risikogerechtes Datenschutz- und Datensicherheitsmanagementsystem betreiben. Dieses muss insbesondere folgende Elemente umfassen:
 
-Patientenidentifikationsnummer in der Identifikationsdatenbank der ZAS annulliert.
-2 Die
+- a. ein System zur Erkennung von und zum Umgang mit Sicherheitsvorfällen;
+- b. ein Inventar der Informatikmittel und Datensammlungen;
+- c. die Datenschutz- und Datensicherheitsanforderungen an die angeschlossenen Gesundheitseinrichtungen und Dritte.
 
-ZAS informiert die Gemeinschaften und Stammgemeinschaften über die
-Annullierung der Patientenidentifikationsnummer.
+<sup>2</sup> Die Gemeinschaften bezeichnen eine Datenschutz- und Datensicherheitsverantwortliche oder einen Datenschutz- und Datensicherheitsverantwortlichen.
 
-3 Eine annullierte Patientenidentifikationsnummer darf nicht erneut vergeben wer-
+<sup>3</sup> Sie müssen die im Datenschutz- und Datensicherheitsmanagementsystem als sicherheitsrelevant eingestuften Vorfälle dem BAG melden.
 
-den.
+<sup>4</sup> Das EDI legt die technischen und organisatorischen Anforderungen in Bezug auf Datenschutz und Datensicherheit fest.
 
-3. Kapitel: Gemeinschaften und Stammgemeinschaften
-1. Abschnitt: Gemeinschaften
-Art. 9
+<sup>5</sup> Die Datenspeicher müssen sich in der Schweiz befinden und dem Schweizer Recht unterstehen.
 
-Objektidentifikator und Verwaltung
-
-1 Gemeinschaften
-
-müssen beim Dienst zur Abfrage der Objektindentifikatoren
-(OID) nach Artikel 42 für sich sowie für die ihnen angehörenden Gesundheitseinrichtungen einen OID beantragen.
-
-2 Sie müssen die ihnen angehörenden Gesundheitseinrichtungen, Gesundheitsfach-
-
-personen und Gruppen von Gesundheitsfachpersonen verwalten. Dazu müssen sie
-insbesondere:
-a.
-
-2
-
-deren Eintritt und deren Austritt regeln;
-
-SR 831.10
-
-3
-
-816.11
-
-Patientendossier
-
-b.
-
-die Gesundheitsfachpersonen identifizieren und deren berufliche Qualifikation überprüfen;
-
-c.
-
-für Gruppen von Gesundheitsfachpersonen einen OID vergeben, der auf dem
-OID der Gesundheitseinrichtung basiert;
-
-d.
-
-die Aktualisierung der Daten im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen nach Artikel 41 sicherstellen;
-
-e.
-
-sicherstellen, dass Gesundheitsfachpersonen sich für den Zugriff auf das
-elektronische Patientendossier mit Identifikationsmitteln authentifizieren,
-die von einem nach Artikel 31 zertifizierten Herausgeber herausgegeben
-wurden;
-
-f.
-
-die Patientinnen und Patienten auf deren Verlangen über Eintritte von Gesundheitsfachpersonen in Gruppen von Gesundheitsfachpersonen informieren.
-
-Art. 10
-
-Datenhaltung und Datenübertragung
-
-1 Gemeinschaften müssen sicherstellen, dass:
-
-a.
-
-die Artikel 1 und 2 Absatz 2 umgesetzt werden;
-
-b.
-
-medizinische Daten des elektronischen Patientendossiers von anderen Datenbeständen getrennt gespeichert werden;
-
-c.
-
-für die Speicherung und Übertragung der Daten Verschlüsselungsverfahren
-nach aktuellem Stand der Technik verwendet werden;
-
-d.
-
-die von den Gesundheitsfachpersonen im elektronischen Patientendossier
-erfassten medizinischen Daten nach 20 Jahren vernichtet werden;
-
-e.
-
-bei einer Aufhebung des elektronischen Patientendossiers nach Artikel 21
-sämtliche Daten vernichtet werden.
-
-2 Auf Verlangen der Patientin oder des Patienten müssen sie zudem sicherstellen,
-
-dass:
-a.
-
-bestimmte auf diese oder diesen bezogene medizinische Daten im elektronischen Patientendossier nicht erfasst werden;
-
-b.
-
-Daten von der Vernichtung nach Absatz 1 Buchstabe d ausgenommen werden;
-
-c.
-
-bestimmte auf diese oder diesen bezogene medizinische Daten aus dem
-elektronischen Patientendossier vernichtet werden.
-
-3 Das EDI legt die technischen und organisatorischen Vorgaben für die Datenhal-
-
-tung und die Datenübertragung fest. Es regelt insbesondere:
-
-4
-
-a.
-
-die zu verwendenden Metadaten;
-
-b.
-
-die zu verwendenden Austauschformate;
-
-c.
-
-die zu verwendenden Integrationsprofile;
-
-d.
-
-die Vorgaben betreffend die Protokolldaten.
-
-Elektronisches Patientendossier. V
-
-816.11
-
-4 Es kann bestimmen, dass die Vorgaben nach Absatz 3 in der Originalsprache
-
-veröffentlicht werden und auf eine Übersetzung in die Amtssprachen verzichtet
-werden kann.
-5 Es kann das Bundesamt für Gesundheit (BAG) ermächtigen, die Vorgaben nach
-
-Absatz 3 dem Stand der Technik anzupassen.
-Art. 11
-
-Zugangsportal für Gesundheitsfachpersonen
-
-Das EDI legt die Anforderungen an das Zugangsportal für Gesundheitsfachpersonen
-fest, insbesondere in Bezug auf die Bereitstellung und den Abruf von Daten sowie
-auf die Barrierefreiheit.
-Art. 12
-
-Datenschutz und Datensicherheit
-
-1 Gemeinschaften müssen ein risikogerechtes Datenschutz- und Datensicherheits-
-
-managementsystem betreiben. Dieses muss insbesondere folgende Elemente umfassen:
-a.
-
-ein System zur Erkennung von und zum Umgang mit Sicherheitsvorfällen;
-
-b.
-
-ein Inventar der Informatikmittel und Datensammlungen;
-
-c.
-
-die Datenschutz- und Datensicherheitsanforderungen an die angeschlossenen
-Gesundheitseinrichtungen und Dritte.
-
-2 Die
-
-Gemeinschaften bezeichnen eine Datenschutz- und Datensicherheitsverantwortliche oder einen Datenschutz- und Datensicherheitsverantwortlichen.
-
-3 Sie
-
-müssen die im Datenschutz- und Datensicherheitsmanagementsystem als
-sicherheitsrelevant eingestuften Vorfälle dem BAG melden.
-
-4 Das EDI legt die technischen und organisatorischen Anforderungen in Bezug auf
-
-Datenschutz und Datensicherheit fest.
-5 Die Datenspeicher müssen sich in der Schweiz befinden und dem Schweizer Recht
-
-unterstehen.
-Art. 13
-
-Kontaktstelle für Gesundheitsfachpersonen
+###### Art. 13 Kontaktstelle für Gesundheitsfachpersonen
 
 Die Gemeinschaften müssen eine Kontaktstelle bezeichnen, die die Gesundheitsfachpersonen im Umgang mit dem elektronischen Patientendossier unterstützt.
 
-2. Abschnitt: Stammgemeinschaften
-Art. 14
+## 2. Abschnitt: Stammgemeinschaften
 
-Zusätzliche Anforderungen für Stammgemeinschaften
+###### Art. 14 Zusätzliche Anforderungen für Stammgemeinschaften
 
-Stammgemeinschaften müssen in Ergänzung zum 1. Abschnitt die Vorgaben dieses
-Abschnitts einhalten.
+Stammgemeinschaften müssen in Ergänzung zum 1. Abschnitt die Vorgaben dieses Abschnitts einhalten.
 
-5
+###### Art. 15 Information der Patientin oder des Patienten
 
-816.11
+<sup>1</sup>
 
-Patientendossier
+Vor der Eröffnung eines elektronischen Patientendossiers muss die Stammgemeinschaft die Patientin oder den Patienten insbesondere über folgende Punkte informieren:
 
-Art. 15
+- a. den Zweck des elektronischen Patientendossiers;
+- b. die Datenbearbeitung;
+- c. die Folgen der Einwilligung und die Möglichkeit sowie die Folgen des Widerrufs;
+- d. die Erteilung der Zugriffsrechte.
 
-Information der Patientin oder des Patienten
+<sup>2</sup> Sie muss der Patientin oder dem Patienten Datenschutz- und Datensicherheitsmassnahmen empfehlen.
 
-1 Vor der Eröffnung eines elektronischen Patientendossiers muss die Stammgemein-
+###### Art. 16 Einwilligung
 
-schaft die Patientin oder den Patienten insbesondere über folgende Punkte informieren:
-a.
+Die Stammgemeinschaft hat von der Patientin oder dem Patienten die Einwilligung zur Führung eines elektronischen Patientendossiers einzuholen. Diese muss von der Patientin oder vom Patienten unterzeichnet sein.
 
-den Zweck des elektronischen Patientendossiers;
+###### Art. 17 Verwaltung
 
-b.
+<sup>1</sup>
 
-die Datenbearbeitung;
+Stammgemeinschaften müssen:
 
-c.
+- a. die Eröffnung, die Verwaltung und die Aufhebung des elektronischen Patientendossiers regeln;
+- b. die Patientin oder den Patienten identifizieren;
+- c. sicherstellen, dass Patientinnen und Patienten und deren Stellvertretung sich für den Zugriff auf das elektronische Patientendossier mit Identifikationsmitteln authentifizieren, die von einem nach Artikel 31 zertifizierten Herausgeber herausgegeben wurden;
+- d. eine Patientenidentifikationsnummer anfordern;
+- e. Prozesse zum Wechsel der Stammgemeinschaft vorsehen.
 
-die Folgen der Einwilligung und die Möglichkeit sowie die Folgen des Widerrufs;
+<sup>2</sup> Sie müssen die Umsetzung von Artikel 2 Absätze 1 und 3 sowie Artikel 3 und 4 sicherstellen.
 
-d.
-
-die Erteilung der Zugriffsrechte.
-
-2 Sie muss der Patientin oder dem Patienten Datenschutz- und Datensicherheits-
-
-massnahmen empfehlen.
-Art. 16
-
-Einwilligung
-
-Die Stammgemeinschaft hat von der Patientin oder dem Patienten die Einwilligung
-zur Führung eines elektronischen Patientendossiers einzuholen. Diese muss von der
-Patientin oder vom Patienten unterzeichnet sein.
-Art. 17
-
-Verwaltung
-
-1 Stammgemeinschaften müssen:
-
-a.
-
-die Eröffnung, die Verwaltung und die Aufhebung des elektronischen Patientendossiers regeln;
-
-b.
-
-die Patientin oder den Patienten identifizieren;
-
-c.
-
-sicherstellen, dass Patientinnen und Patienten und deren Stellvertretung sich
-für den Zugriff auf das elektronische Patientendossier mit Identifikationsmitteln authentifizieren, die von einem nach Artikel 31 zertifizierten Herausgeber herausgegeben wurden;
-
-d.
-
-eine Patientenidentifikationsnummer anfordern;
-
-e.
-
-Prozesse zum Wechsel der Stammgemeinschaft vorsehen.
-
-2 Sie müssen die Umsetzung von Artikel 2 Absätze 1 und 3 sowie Artikel 3 und 4
-
-sicherstellen.
-Art. 18
-
-Zugangsportal für Patientinnen und Patienten
+###### Art. 18 Zugangsportal für Patientinnen und Patienten
 
 Das EDI legt die Anforderungen an das Zugangsportal für Patientinnen und Patienten fest, insbesondere in Bezug auf:
 
-6
+- a. die Umsetzung der Artikel 1–4, namentlich die Darstellung der Zusammensetzung der Gruppen von Gesundheitsfachpersonen;
+- b. die Darstellung der Protokolldaten;
+- c. die Erfassung und den Abruf von Daten;
+- d. die Barrierefreiheit.
 
-a.
+###### Art. 19 Von Patientinnen und Patienten erfasste Daten
 
-die Umsetzung der Artikel 1–4, namentlich die Darstellung der Zusammensetzung der Gruppen von Gesundheitsfachpersonen;
+Das EDI legt die Anforderungen an den Umgang mit den von Patientinnen und Patienten erfassten medizinischen Daten fest.
 
-b.
+###### Art. 20 Kontaktstelle für Patientinnen und Patienten
 
-die Darstellung der Protokolldaten;
+Stammgemeinschaften müssen eine Kontaktstelle bezeichnen, die die Patientinnen und Patienten im Umgang mit ihrem elektronischen Patientendossier unterstützt.
 
-c.
+###### Art. 21 Aufhebung des elektronischen Patientendossiers
 
-die Erfassung und den Abruf von Daten;
+<sup>1</sup> Ein elektronisches Patientendossier wird von der Stammgemeinschaft aufgehoben, wenn die Patientin oder der Patient die Einwilligung widerruft. Die Widerrufserklärung ist während zehn Jahren aufzubewahren.
 
-d.
+<sup>2</sup> Die Stammgemeinschaft darf ein elektronisches Patientendossier frühestens zwei Jahre nach dem Tod eines Patienten oder einer Patientin aufheben.
 
-die Barrierefreiheit.
+<sup>3</sup> Wird ein elektronisches Patientendossier aufgehoben, so muss die Stammgemeinschaft innert angemessener Frist sämtliche Zugriffsrechte auf das Patientendossier entziehen und die ZAS sowie alle Gemeinschaften informieren.
 
-Elektronisches Patientendossier. V
+## 3. Abschnitt: Evaluation und Forschung
 
-Art. 19
+###### Art. 22
 
-816.11
+<sup>1</sup> Gemeinschaften und Stammgemeinschaften müssen dem BAG regelmässig Daten für die Evaluation nach Artikel 18 EPDG in pseudonymisierter Form zur Verfügung stellen.
 
-Von Patientinnen und Patienten erfasste Daten
+<sup>2</sup> Das EDI legt die zu liefernden Daten und die Fristen fest.
 
-Das EDI legt die Anforderungen an den Umgang mit den von Patientinnen und
-Patienten erfassten medizinischen Daten fest.
-Art. 20
+<sup>3</sup> Das BAG kann die Daten der Abfragedienste nach Artikel 39 zu Evaluations- und Forschungszwecken bearbeiten.
 
-Kontaktstelle für Patientinnen und Patienten
+<sup>4</sup> Es kann von den Zertifizierungsstellen und von den zertifizierten Stellen die für die Zertifizierung oder Rezertifizierung relevanten Unterlagen einfordern.
 
-Stammgemeinschaften müssen eine Kontaktstelle bezeichnen, die die Patientinnen
-und Patienten im Umgang mit ihrem elektronischen Patientendossier unterstützt.
-Art. 21
+# 4. Kapitel: Identifikationsmittel
 
-Aufhebung des elektronischen Patientendossiers
-
-1 Ein elektronisches Patientendossier wird von der Stammgemeinschaft aufgehoben,
-
-wenn die Patientin oder der Patient die Einwilligung widerruft. Die Widerrufserklärung ist während zehn Jahren aufzubewahren.
-2 Die Stammgemeinschaft darf ein elektronisches Patientendossier frühestens zwei
-Jahre nach dem Tod eines Patienten oder einer Patientin aufheben.
-3 Wird ein elektronisches Patientendossier aufgehoben, so muss die Stammgemein-
-
-schaft innert angemessener Frist sämtliche Zugriffsrechte auf das Patientendossier
-entziehen und die ZAS sowie alle Gemeinschaften informieren.
-
-3. Abschnitt: Evaluation und Forschung
-Art. 22
-1 Gemeinschaften und Stammgemeinschaften müssen dem BAG regelmässig Daten
-
-für die Evaluation nach Artikel 18 EPDG in pseudonymisierter Form zur Verfügung
-stellen.
-2 Das EDI legt die zu liefernden Daten und die Fristen fest.
-3 Das BAG kann die Daten der Abfragedienste nach Artikel 39 zu Evaluations- und
-
-Forschungszwecken bearbeiten.
-4 Es kann von den Zertifizierungsstellen und von den zertifizierten Stellen die für die
-
-Zertifizierung oder Rezertifizierung relevanten Unterlagen einfordern.
-
-4. Kapitel: Identifikationsmittel
-Art. 23
-
-Anforderungen
+###### Art. 23 Anforderungen
 
 Das Identifikationsmittel muss:
-a.
-3
 
-der Vertrauensstufe 3 der Norm ISO/IEC 29115:2013(E)3 entsprechen;
-Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV,
-www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157,
-3003 Bern kostenlos eingesehen werden.
+- a. der Vertrauensstufe 3 der Norm ISO/IEC 29115:2013(E)[^3] entsprechen;
+- b. so aufgebaut sein, dass es nur von der berechtigten Person verwendet werden kann;
+- c. ein Authentifizierungsverfahren nach dem aktuellen Stand der Technik mit mindestens zwei Authentifizierungsfaktoren verwenden; und
+- d. eine Gültigkeitsdauer von höchstens fünf Jahren aufweisen.
 
-7
+###### Art. 24 Identitätsprüfung
 
-816.11
+<sup>1</sup> Der Herausgeber des Identifikationsmittels muss die Identität der antragstellenden Person überprüfen. Diese muss sich mit einem Ausweis nach dem Ausweisgesetz vom 22. Juni 2001[^4] oder einem Ausweis nach den Artikeln 41–41*b* des Ausländer- und Integrationsgesetzes[^5] vom 16. Dezember 2005[^6] ausweisen oder einen mit einer qualifizierten elektronischen Signatur nach dem Bundesgesetz vom 18. März 2016[^7] über die elektronische Signatur signierten Antrag auf elektronischem Weg einreichen.
 
-Patientendossier
+<sup>2</sup> Die Prüfung der Identität der antragstellenden Person kann an Dritte delegiert werden.
 
-b.
+###### Art. 25 Daten
 
-so aufgebaut sein, dass es nur von der berechtigten Person verwendet werden kann;
+<sup>1</sup> Der Herausgeber des Identifikationsmittels weist der antragstellenden Person einen eindeutigen Identifikator zu.
 
-c.
+<sup>2</sup>
 
-ein Authentifizierungsverfahren nach dem aktuellen Stand der Technik mit
-mindestens zwei Authentifizierungsfaktoren verwenden; und
+Er ordnet anhand des Identitätsnachweises nach Artikel 24 Absatz 1 der antragstellenden Person die folgenden Daten zu:
 
-d.
+- a. den Namen;
+- b. die Vornamen;
+- c. das Geschlecht;
+- d. das Geburtsdatum;
+- e. die Nummer des Identitätsnachweises.
 
-eine Gültigkeitsdauer von höchstens fünf Jahren aufweisen.
+<sup>3</sup>
 
-Art. 24
+Soll das Identifikationsmittel auch als Nachweis der beruflichen Qualifikation einer Gesundheitsfachperson verwendet werden, so muss er diesem zusätzlich folgende Daten zuordnen:
 
-Identitätsprüfung
+- a. die eindeutige Identifikationsnummer (GLN[^8]);
+- b. die durch einen Abgleich mit einem eidgenössischen oder kantonalen Register überprüfte berufliche Qualifikation.
 
-1 Der Herausgeber des Identifikationsmittels muss die Identität der antragstellenden
+<sup>4</sup> Er kann die Angaben nach den Absätzen 1, 2 Buchstaben a–d und 3 zur Identifizierung an Gemeinschaften und Stammgemeinschaften übermitteln.
 
-Person überprüfen. Diese muss sich mit einem Ausweis nach dem Ausweisgesetz
-vom 22. Juni 20014 oder einem Ausweis nach den Artikeln 41–41b des Ausländergesetzes vom 16. Dezember 20055 ausweisen oder einen mit einer qualifizierten
-elektronischen Signatur nach dem Bundesgesetz vom 18. März 20166 über die
-elektronische Signatur signierten Antrag auf elektronischem Weg einreichen.
-2 Die Prüfung der Identität der antragstellenden Person kann an Dritte delegiert
+<sup>5</sup> Er informiert die antragstellende Person über die Sicherheitsvorkehrungen, die sie im Umgang mit dem Identifikationsmittel treffen muss.
 
-werden.
-Art. 25
+<sup>6</sup> Er speichert die Daten auf Datenspeichern, die sich in der Schweiz befinden und dem Schweizer Recht unterstehen.
 
-Daten
+###### Art. 26 Erneuerung
 
-1 Der Herausgeber des Identifikationsmittels weist der antragstellenden Person einen
+<sup>1</sup> Das Identifikationsmittel kann vor Ablauf seiner Gültigkeitsdauer erneuert werden.
 
-eindeutigen Identifikator zu.
-2 Er ordnet anhand des Identitätsnachweises nach Artikel 24 Absatz 1 der antragstel-
+<sup>2</sup> Der Herausgeber überprüft bei der Erneuerung des Identifikationsmittels die Identität der antragstellenden Person.
 
-lenden Person die folgenden Daten zu:
-a.
-
-den Namen;
-
-b.
-
-die Vornamen;
-
-c.
-
-das Geschlecht;
-
-d.
-
-das Geburtsdatum;
-
-e.
-
-die Nummer des Identitätsnachweises.
-
-3 Soll
-
-das Identifikationsmittel auch als Nachweis der beruflichen Qualifikation
-einer Gesundheitsfachperson verwendet werden, so muss er diesem zusätzlich
-folgende Daten zuordnen:
-a.
-
-die eindeutige Identifikationsnummer (GLN7);
-
-b.
-
-die durch einen Abgleich mit einem eidgenössischen oder kantonalen Register überprüfte berufliche Qualifikation.
-
-4 Er kann die Angaben nach den Absätzen 1, 2 Buchstaben a–d und 3 zur Identifizie-
-
-rung an Gemeinschaften und Stammgemeinschaften übermitteln.
-
-4
-5
-6
-7
-
-8
-
-SR 143.1
-SR 142.20
-SR 943.03
-GLN steht für Global Location Number
-
-Elektronisches Patientendossier. V
-
-816.11
-
-5 Er informiert die antragstellende Person über die Sicherheitsvorkehrungen, die sie
-
-im Umgang mit dem Identifikationsmittel treffen muss.
-6 Er speichert die Daten auf Datenspeichern, die sich in der Schweiz befinden und
-
-dem Schweizer Recht unterstehen.
-Art. 26
-
-Erneuerung
-
-1 Das Identifikationsmittel kann vor Ablauf seiner Gültigkeitsdauer erneuert werden.
-2 Der Herausgeber überprüft bei der Erneuerung des Identifikationsmittels die Iden-
-
-tität der antragstellenden Person.
-Art. 27
-
-Sperrung
+###### Art. 27 Sperrung
 
 Die Inhaberin oder der Inhaber kann das Identifikationsmittel jederzeit vorübergehend oder unwiderruflich sperren lassen.
 
-5. Kapitel: Akkreditierung
-Art. 28
+# 5. Kapitel: Akkreditierung
 
-Anforderungen
+###### Art. 28 Anforderungen
 
-1 Stellen, die Gemeinschaften, Stammgemeinschaften und Zugangsportale zertifizie-
+<sup>1</sup>
 
-ren, müssen für die Auditierung und Zertifizierung von Managementsystemen
-akkreditiert sein durch:
-a.
+Stellen, die Gemeinschaften, Stammgemeinschaften und Zugangsportale zertifizieren, müssen für die Auditierung und Zertifizierung von Managementsystemen akkreditiert sein durch:
 
-die Schweizerische Akkreditierungsstelle (SAS) nach der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 19968;
+- a. die Schweizerische Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^9];
+- b. eine ausländische Akkreditierungsstelle, die Mitglied der European co-operation for Accreditation ist; oder
+- c. eine von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.[^10]
 
-b.
+<sup>2</sup> Stellen, die Herausgeber von Identifikationsmitteln zertifizieren, müssen für die Auditierung und Zertifizierung von Produkten, Prozessen und Dienstleistungen akkreditiert sein durch eine Stelle nach Absatz 1 Buchstabe a, b oder c.[^11]
 
-eine ausländische Akkreditierungsstelle, die Mitglied der European cooperation for Accreditation ist; oder
+<sup>3</sup>
 
-c.
+Die Zertifizierungsstellen müssen über eine festgelegte Organisation und ein festgelegtes Kontrollverfahren verfügen. Darin müssen insbesondere geregelt sein:
 
-eine von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.9
+- a. die Kriterien, nach denen die Einhaltung der Zertifizierungsvoraussetzungen überprüft werden;
+- b. der Ablauf des Verfahrens, insbesondere das Vorgehen bei festgestellten Unregelmässigkeiten.
 
-2 Stellen, die Herausgeber von Identifikationsmitteln zertifizieren, müssen für die
+<sup>4</sup> Die Zertifizierungsstellen müssen für die Prüfung der Datenübertragung zwischen Gemeinschaften und Stammgemeinschaften das vom BAG zur Verfügung gestellte Zertifizierungstestsystem verwenden.
 
-Auditierung und Zertifizierung von Produkten, Prozessen und Dienstleistungen
-akkreditiert sein durch eine Stelle nach Absatz 1 Buchstabe a, b oder c.10
-3 Die
+<sup>5</sup> Das EDI legt die Mindestanforderungen an die Qualifikation des Personals, das Zertifizierungen durchführt, fest.
 
-Zertifizierungsstellen müssen über eine festgelegte Organisation und ein
-festgelegtes Kontrollverfahren verfügen. Darin müssen insbesondere geregelt sein:
+###### Art. 29 Verfahren
 
-8
-9
-10
+Die Schweizerische Akkreditierungsstelle zieht für das Akkreditierungsverfahren und die Nachkontrolle sowie für die Sistierung oder den Entzug einer Akkreditierung das BAG bei.
 
-a.
+# 6. Kapitel: Zertifizierung
 
-die Kriterien, nach denen die Einhaltung der Zertifizierungsvoraussetzungen
-überprüft werden;
+## 1. Abschnitt: Voraussetzungen
 
-b.
+###### Art. 30 Gemeinschaften und Stammgemeinschaften
 
-der Ablauf des Verfahrens, insbesondere das Vorgehen bei festgestellten
-Unregelmässigkeiten.
+<sup>1</sup> Gemeinschaften werden zertifiziert, wenn sie die Vorgaben der Artikel 9–13 erfüllen, Stammgemeinschaften, wenn sie die Vorgaben der Artikel 9–21 erfüllen.
 
-SR 946.512
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 717).
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 717).
+<sup>2</sup> Das EDI konkretisiert die Zertifizierungsvoraussetzungen nach den Artikeln 9–21.
 
-9
+<sup>3</sup> Es kann das BAG ermächtigen, die Vorgaben nach Absatz 2 dem Stand der Technik anzupassen.
 
-816.11
+###### Art. 31 Herausgeber von Identifikationsmitteln
 
-Patientendossier
+<sup>1</sup>
 
-4 Die Zertifizierungsstellen müssen für die Prüfung der Datenübertragung zwischen
+Herausgeber von Identifikationsmitteln werden zertifiziert, wenn sie:
 
-Gemeinschaften und Stammgemeinschaften das vom BAG zur Verfügung gestellte
-Zertifizierungstestsystem verwenden.
-5 Das EDI legt die Mindestanforderungen an die Qualifikation des Personals, das
+- a. in der Lage sind, Identifikationsmittel gemäss den Anforderungen nach den Artikeln 23–27 herauszugeben und zu verwalten;
+- b. sicherstellen, dass das Personal über die erforderlichen Fachkenntnisse, Erfahrungen und Qualifikationen verfügt;
+- c. Informatiksysteme und -produkte verwenden, die vertrauenswürdig sind und zuverlässig betrieben werden;
+- d. Datenschutz und Datensicherheit mit geeigneten organisatorischen und technischen Massnahmen gewährleisten und die entsprechenden Kontrollen sicherstellen.
 
-Zertifizierungen durchführt, fest.
-Art. 29
+<sup>2</sup> Das EDI konkretisiert die Zertifizierungsvoraussetzungen nach den Artikel 23–27.
 
-Verfahren
+<sup>3</sup> Es kann das BAG ermächtigen, die Vorgaben nach Absatz 2 dem Stand der Technik anzupassen.
 
-Die Schweizerische Akkreditierungsstelle zieht für das Akkreditierungsverfahren
-und die Nachkontrolle sowie für die Sistierung oder den Entzug einer Akkreditierung das BAG bei.
+## 2. Abschnitt: Zertifizierungsverfahren
 
-6. Kapitel: Zertifizierung
-1. Abschnitt: Voraussetzungen
-Art. 30
+###### Art. 32 Ablauf
 
-Gemeinschaften und Stammgemeinschaften
+<sup>1</sup> Die Zertifizierungsstelle prüft die Unterlagen darauf hin, ob die antragstellende Person auf das Zertifizierungsaudit vorbereitet ist.
 
-1 Gemeinschaften
+<sup>2</sup> Im Zertifizierungsaudit überprüft sie, ob die Zertifizierungsvoraussetzungen erfüllt sind.
 
-werden zertifiziert, wenn sie die Vorgaben der Artikel 9–13
-erfüllen, Stammgemeinschaften, wenn sie die Vorgaben der Artikel 9–21 erfüllen.
+<sup>3</sup> Sie erteilt das Zertifikat, wenn die Gemeinschaft, die Stammgemeinschaft oder der Herausgeber von Identifikationsmitteln die jeweiligen Anforderungen erfüllt.
 
-2 Das EDI konkretisiert die Zertifizierungsvoraussetzungen nach den Artikeln 9–21.
-3 Es kann das BAG ermächtigen, die Vorgaben nach Absatz 2 dem Stand der Tech-
+<sup>4</sup> Vor Ablauf der Geltungsdauer des Zertifikats ist wiederum ein Zertifizierungsaudit nach Vorgabe von Absatz 2 durchzuführen (Rezertifizierung).
 
-nik anzupassen.
-Art. 31
+###### Art. 33 Meldung und Veröffentlichung der Zertifikate
 
-Herausgeber von Identifikationsmitteln
+<sup>1</sup> Die Zertifizierungsstelle teilt dem BAG jedes erteilte und erneuerte Zertifikat sowie Sistierungen oder Entzüge von Zertifikaten mit und stellt die für den Eintrag in den Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften nach Artikel 40 notwendigen Daten zur Verfügung.
 
-1 Herausgeber von Identifikationsmitteln werden zertifiziert, wenn sie:
+<sup>2</sup> Das BAG veröffentlicht ein Verzeichnis der erteilten Zertifikate.
 
-a.
+###### Art. 34 Überprüfung
 
-in der Lage sind, Identifikationsmittel gemäss den Anforderungen nach den
-Artikeln 23–27 herauszugeben und zu verwalten;
+<sup>1</sup> Die Zertifizierungsstelle hat jährlich zu überprüfen, ob die Zertifizierungsvoraussetzungen weiterhin erfüllt sind.
 
-b.
+<sup>2</sup> Stellt sie dabei wesentliche Abweichungen von den Zertifizierungsvoraussetzungen fest, insbesondere betreffend die Erfüllung von Bedingungen oder Auflagen, so informiert sie das BAG.
 
-sicherstellen, dass das Personal über die erforderlichen Fachkenntnisse, Erfahrungen und Qualifikationen verfügt;
-
-c.
-
-Informatiksysteme und -produkte verwenden, die vertrauenswürdig sind und
-zuverlässig betrieben werden;
-
-d.
-
-Datenschutz und Datensicherheit mit geeigneten organisatorischen und technischen Massnahmen gewährleisten und die entsprechenden Kontrollen sicherstellen.
-
-2 Das EDI konkretisiert die Zertifizierungsvoraussetzungen nach den Artikel 23–27.
-3 Es kann das BAG ermächtigen, die Vorgaben nach Absatz 2 dem Stand der Tech-
-
-nik anzupassen.
-
-10
-
-Elektronisches Patientendossier. V
-
-816.11
-
-2. Abschnitt: Zertifizierungsverfahren
-Art. 32
-
-Ablauf
-
-1 Die Zertifizierungsstelle prüft die Unterlagen darauf hin, ob die antragstellende
-
-Person auf das Zertifizierungsaudit vorbereitet ist.
-2 Im Zertifizierungsaudit überprüft sie, ob die Zertifizierungsvoraussetzungen erfüllt
-
-sind.
-3 Sie erteilt das Zertifikat, wenn die Gemeinschaft, die Stammgemeinschaft oder der
-
-Herausgeber von Identifikationsmitteln die jeweiligen Anforderungen erfüllt.
-4 Vor Ablauf der Geltungsdauer des Zertifikats ist wiederum ein Zertifizierungsaudit
-
-nach Vorgabe von Absatz 2 durchzuführen (Rezertifizierung).
-Art. 33
-
-Meldung und Veröffentlichung der Zertifikate
-
-1 Die
-
-Zertifizierungsstelle teilt dem BAG jedes erteilte und erneuerte Zertifikat
-sowie Sistierungen oder Entzüge von Zertifikaten mit und stellt die für den Eintrag
-in den Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften nach
-Artikel 40 notwendigen Daten zur Verfügung.
-
-2 Das BAG veröffentlicht ein Verzeichnis der erteilten Zertifikate.
-
-Art. 34
-
-Überprüfung
-
-1 Die Zertifizierungsstelle hat jährlich zu überprüfen, ob die Zertifizierungsvoraus-
-
-setzungen weiterhin erfüllt sind.
-2 Stellt sie dabei wesentliche Abweichungen von den Zertifizierungsvoraussetzun-
-
-gen fest, insbesondere betreffend die Erfüllung von Bedingungen oder Auflagen, so
-informiert sie das BAG.
-Art. 35
-
-Geltungsdauer
+###### Art. 35 Geltungsdauer
 
 Das Zertifikat wird für jeweils drei Jahre ausgestellt.
-Art. 36
 
-Meldung wesentlicher technischer oder organisatorischer
-Anpassungen
+###### Art. 36 Meldung wesentlicher technischer oder organisatorischer Anpassungen
 
-1 Gemeinschaften, Stammgemeinschaften und Herausgeber von Identifikationsmit-
+<sup>1</sup> Gemeinschaften, Stammgemeinschaften und Herausgeber von Identifikationsmitteln müssen der Zertifizierungsstelle wesentliche technische oder organisatorische Anpassungen melden.
 
-teln müssen der Zertifizierungsstelle wesentliche technische oder organisatorische
-Anpassungen melden.
-2 Die Zertifizierungsstelle entscheidet, ob diese Anpassung durch eine Überprüfung,
+<sup>2</sup> Die Zertifizierungsstelle entscheidet, ob diese Anpassung durch eine Überprüfung, eine Rezertifizierung oder eine ausserordentliche Rezertifizierung geprüft wird.
 
-eine Rezertifizierung oder eine ausserordentliche Rezertifizierung geprüft wird.
-Art. 37
+###### Art. 37 Schutzklausel
 
-Schutzklausel
+<sup>1</sup>
 
-1 Liegt eine schwerwiegende Gefährdung des Schutzes oder der Sicherheit der Daten
+Liegt eine schwerwiegende Gefährdung des Schutzes oder der Sicherheit der Daten des elektronischen Patientendossiers vor, so kann das BAG:
 
-des elektronischen Patientendossiers vor, so kann das BAG:
-11
+- a. Gemeinschaften und Stammgemeinschaften vorübergehend den Zugang zum elektronischen Patientendossier verweigern;
+- b. den Gebrauch bestimmter elektronischer Identifikationsmittel für den Zugriff auf das elektronische Patientendossier verbieten;
+- c. eine ausserordentliche Rezertifizierung anordnen.
 
-816.11
+<sup>2</sup> Das BAG kann von der Zertifizierungsstelle und von der zertifizierten Stelle die für die Zertifizierung oder Rezertifizierung notwendigen Unterlagen einfordern.
 
-Patientendossier
+## 3. Abschnitt: Sanktionen
 
-a.
+###### Art. 38
 
-Gemeinschaften und Stammgemeinschaften vorübergehend den Zugang zum
-elektronischen Patientendossier verweigern;
+<sup>1</sup>
 
-b.
+Die Zertifizierungsstelle kann die Gültigkeit eines Zertifikats aussetzen oder ein Zertifikat entziehen, wenn sie im Rahmen der Überprüfung nach Artikel 34 schwere Mängel feststellt. Ein schwerer Mangel liegt insbesondere vor, wenn:
 
-den Gebrauch bestimmter elektronischer Identifikationsmittel für den Zugriff auf das elektronische Patientendossier verbieten;
+- a. wesentliche Voraussetzungen der Zertifizierung nicht mehr erfüllt sind; oder
+- b. ein Zertifikat in irreführender oder missbräuchlicher Art und Weise verwendet wird.
 
-c.
+<sup>2</sup> Bei Streitigkeiten über die Sistierung oder den Entzug richten sich die Beurteilung und das Verfahren nach den zivilrechtlichen Bestimmungen, die anwendbar sind auf das Vertragsverhältnis zwischen Zertifizierungsstelle und zertifizierter Gemeinschaft oder Stammgemeinschaft oder zertifiziertem Herausgeber von Identifikationsmitteln.
 
-eine ausserordentliche Rezertifizierung anordnen.
+<sup>3</sup> Besteht der begründete Verdacht, dass eine zertifizierte Gemeinschaft oder Stammgemeinschaft oder ein zertifizierter Herausgeber von Identifikationsmitteln die Zertifizierungsvoraussetzungen nicht einhält, so kann das BAG eine Überprüfung durch die Zertifizierungsstelle anordnen.
 
-2 Das BAG kann von der Zertifizierungsstelle und von der zertifizierten Stelle die
+# 7. Kapitel: Abfragedienste
 
-für die Zertifizierung oder Rezertifizierung notwendigen Unterlagen einfordern.
+## 1. Abschnitt: Allgemeines
 
-3. Abschnitt: Sanktionen
-Art. 38
-1 Die Zertifizierungsstelle kann die Gültigkeit eines Zertifikats aussetzen oder ein
-Zertifikat entziehen, wenn sie im Rahmen der Überprüfung nach Artikel 34 schwere
-Mängel feststellt. Ein schwerer Mangel liegt insbesondere vor, wenn:
+###### Art. 39
 
-a.
-
-wesentliche Voraussetzungen der Zertifizierung nicht mehr erfüllt sind; oder
-
-b.
-
-ein Zertifikat in irreführender oder missbräuchlicher Art und Weise verwendet wird.
-
-2 Bei Streitigkeiten über die Sistierung oder den Entzug richten sich die Beurteilung
-
-und das Verfahren nach den zivilrechtlichen Bestimmungen, die anwendbar sind auf
-das Vertragsverhältnis zwischen Zertifizierungsstelle und zertifizierter Gemeinschaft
-oder Stammgemeinschaft oder zertifiziertem Herausgeber von Identifikationsmitteln.
-3 Besteht
-
-der begründete Verdacht, dass eine zertifizierte Gemeinschaft oder
-Stammgemeinschaft oder ein zertifizierter Herausgeber von Identifikationsmitteln
-die Zertifizierungsvoraussetzungen nicht einhält, so kann das BAG eine Überprüfung durch die Zertifizierungsstelle anordnen.
-
-7. Kapitel: Abfragedienste
-1. Abschnitt: Allgemeines
-Art. 39
 Das BAG betreibt Dienste zur Abfrage:
 
-12
+- a. der Gemeinschaften und Stammgemeinschaften;
+- b. der Gesundheitseinrichtungen und der Gesundheitsfachpersonen, die Daten des elektronischen Patientendossiers bearbeiten dürfen;
+- c. der Metadaten (Art. 10 Abs. 3 Bst. a);
+- d. der für das elektronische Patientendossier registrierten OID.
 
-a.
+## 2. Abschnitt: Inhalt
 
-der Gemeinschaften und Stammgemeinschaften;
+###### Art. 40 Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften
 
-b.
+<sup>1</sup>
 
-der Gesundheitseinrichtungen und der Gesundheitsfachpersonen, die Daten
-des elektronischen Patientendossiers bearbeiten dürfen;
+Der Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften enthält für jede Gemeinschaft und Stammgemeinschaft die folgenden Daten:
 
-c.
+- a. die Bezeichnung;
+- b. den OID;
+- c. die Zertifikate zur sicheren Authentifizierung gegenüber anderen Gemeinschaften und Stammgemeinschaften;
+- d. die Internetadresse des Zugangspunkts.
 
-der Metadaten (Art. 10 Abs. 3 Bst. a);
+<sup>2</sup> Das BAG trägt die nach Artikel 33 Absatz 1 gelieferten Daten im Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften ein.
 
-d.
+###### Art. 41 Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen
 
-der für das elektronische Patientendossier registrierten OID.
+<sup>1</sup>
 
-Elektronisches Patientendossier. V
+Gemeinschaften und Stammgemeinschaften tragen im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen folgende Daten ein:
 
-816.11
+- a.
+  zu Gesundheitseinrichtungen und Gruppen von Gesundheitsfachpersonen:
+  - 1. die Bezeichnung und die Adresse,
+  - 2. den OID,
+  - 3.[^12] ...
+- b.
+  zu Gesundheitsfachpersonen:
+  - 1. die Personalien,
+  - 2.[^13] die GLN,
+  - 3. die Bezeichnung und die Adresse der Gesundheitseinrichtungen oder der Gruppen von Gesundheitsfachpersonen, der sie angehört.
 
-2. Abschnitt: Inhalt
-Art. 40
+<sup>2</sup> Das EDI kann weitere Daten bestimmen, die Gemeinschaften und Stammgemeinschaften im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen eintragen müssen.
 
-Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften
+###### Art. 42 Dienst zur Abfrage der OID
 
-1 Der Dienst zur Abfrage der Gemeinschaften und Stammgemeinschaften enthält für
+Der Dienst zur Abfrage der OID verwaltet die OID der Gemeinschaften und Stammgemeinschaften und der ihnen angehörenden Gesundheitseinrichtungen.
 
-jede Gemeinschaft und Stammgemeinschaft die folgenden Daten:
-a.
+###### Art. 43 Gebühren
 
-die Bezeichnung;
+<sup>1</sup> Das BAG erhebt von den Gemeinschaften und Stammgemeinschaften pauschal eine jährliche Gebühr von 40 000 Franken für die Bereitstellung der Abfragedienste.
 
-b.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^14].
 
-den OID;
+# 8. Kapitel: Inkrafttreten
 
-c.
+###### Art. 44
 
-die Zertifikate zur sicheren Authentifizierung gegenüber anderen Gemeinschaften und Stammgemeinschaften;
-
-d.
-
-die Internetadresse des Zugangspunkts.
-
-2 Das BAG trägt die nach Artikel 33 Absatz 1 gelieferten Daten im Dienst zur Ab-
-
-frage der Gemeinschaften und Stammgemeinschaften ein.
-Art. 41
-
-Dienst zur Abfrage der Gesundheitseinrichtungen und
-Gesundheitsfachpersonen
-
-1 Gemeinschaften
-
-und Stammgemeinschaften tragen im Dienst zur Abfrage der
-Gesundheitseinrichtungen und Gesundheitsfachpersonen folgende Daten ein:
-a.
-
-zu Gesundheitseinrichtungen und Gruppen von Gesundheitsfachpersonen:
-1. die Bezeichnung und die Adresse,
-2. den OID,
-3. die Identifikationsnummer nach Artikel 3 Absatz 2 Buchstabe c der
-Verordnung vom 30. Juni 199311 über das Betriebs- und Unternehmensregister (BUR-Nummer);
-
-b.
-
-zu Gesundheitsfachpersonen:
-1. die Personalien,
-2.12 die GLN,
-3. die Bezeichnung und die Adresse der Gesundheitseinrichtungen oder
-der Gruppen von Gesundheitsfachpersonen, der sie angehört.
-
-2 Das EDI kann weitere Daten bestimmen, die Gemeinschaften und Stammgemein-
-
-schaften im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen eintragen müssen.
-Art. 42
-
-Dienst zur Abfrage der OID
-
-Der Dienst zur Abfrage der OID verwaltet die OID der Gemeinschaften und
-Stammgemeinschaften und der ihnen angehörenden Gesundheitseinrichtungen.
-
-11
-12
-
-SR 431.903
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 717).
-
-13
-
-816.11
-Art. 43
-
-Patientendossier
-
-Gebühren
-
-1 Das BAG erhebt von den Gemeinschaften und Stammgemeinschaften pauschal
-
-eine jährliche Gebühr von 40 000 Franken für die Bereitstellung der Abfragedienste.
-2 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-
-8. September 200413.
-
-8. Kapitel: Inkrafttreten
-Art. 44
 Diese Verordnung tritt am 15. April 2017 in Kraft.
 
-13
-
-14
-
-SR 172.041.1
+[^1]: SR 816.1
+[^2]: SR 831.10
+[^3]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV, www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+[^4]: SR 143.1
+[^5]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^6]: SR 142.20
+[^7]: SR 943.03
+[^8]: GLN steht für Global Location Number
+[^9]: SR 946.512
+[^10]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^11]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^12]: Aufgehoben durch Ziff. I der V vom 8. März 2019, mit Wirkung seit 1. April 2019 (AS 2019 937).
+[^13]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^14]: SR 172.041.1
