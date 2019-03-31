@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/5665/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'agriculture
 
 (RAgri)
 
-du 27.03.2007 (version entrée en vigueur le 01.07.2014)
+du 27.03.2007 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -155,7 +155,7 @@ Arrête:
 
 ###### Art. 14 Contributions à la biodiversité (art. 73 LAgr) – En général
 
-<sup>1</sup> Les exigences cantonales pour les projets de mise en réseau sont édictées conjointement par la Direction des institutions, de l'agriculture et des forêts et par la Direction de l'aménagement, de l'environnement et des constructions.
+<sup>1</sup> Les exigences cantonales pour les projets de mise en réseau sont édictées par la Direction des institutions, de l'agriculture et des forêts.
 
 ###### Art. 14a Contributions à la biodiversité (art. 73 LAgr) – Commission consultative pour la mise en réseau
 
@@ -164,7 +164,7 @@ Arrête:
 - a) des milieux de protection de la nature (deux membres);
 - b) des milieux agricoles (deux membres);
 - c) du Service (un membre);
-- d) du Service de la nature et du paysage (un membre);
+- d) du Service des forêts et de la nature (un membre);
 - e) de l'IAG (un membre).
 
 <sup>2</sup> La Commission est présidée par le membre représentant l'IAG, qui en assure également le secrétariat.
@@ -175,7 +175,7 @@ Arrête:
 
 ###### Art. 14b Contributions à la biodiversité (art. 73 LAgr) – Approbation des projets de mise en réseau
 
-<sup>1</sup> Les projets de mise en réseau font l'objet d'une approbation conjointe du Service et du Service de la nature et du paysage, sur le préavis de la Commission.
+<sup>1</sup> Les projets de mise en réseau font l'objet d'une approbation du Service, sur le préavis de la Commission.
 
 <sup>2</sup> Le refus d'approbation peut faire l'objet d'une réclamation auprès du Service, conformément à l'article 41 LAgri.
 
@@ -193,9 +193,7 @@ Arrête:
 
 <sup>4</sup> L'article 42 est réservé.
 
-###### Art. 17 Contrôles – Contestation des contrôles
-
-<sup>1</sup> En cas de contestation des faits établis lors d'un contrôle, un nouveau contrôle est effectué, dans les délais prévus par la législation fédérale, par un nouveau contrôleur ou une nouvelle contrôleuse, le cas échéant en présence de la personne qui a effectué le contrôle contesté.
+###### Art. 17 …
 
 ###### Art. 18 Contrôles – Surveillance des contrôles
 
@@ -205,7 +203,7 @@ Arrête:
 
 <sup>1</sup> Le Service détermine si le requérant ou la requérante a droit aux paiements directs ou à la contribution requise et, le cas échéant, en fixe le montant.
 
-<sup>2</sup> Les Directives sur la réduction des paiements directs, établies par la Conférence des directeurs cantonaux de l'agriculture, sont applicables lorsque le Service doit prononcer des mesures administratives ou un versement proportionnel des paiements directs ou des contributions. Le Service veille à ce que, dans son résultat, le montant de la réduction soit conforme, notamment, au principe de la proportionnalité.
+<sup>2</sup> …
 
 <sup>3</sup> En cas de demande abusive, ou lorsque le traitement de la demande a nécessité des démarches administratives particulières, du fait notamment d'indications inexactes ou incomplètes dans les formules ad hoc, ou de retard dans le dépôt de celles-ci, le Service peut percevoir un émolument allant jusqu'à 500 francs.
 
@@ -324,7 +322,7 @@ Arrête:
 
 - a) le Service de l'agriculture;
 - b) le Service de l'environnement;
-- c) le Service des forêts et de la faune;
+- c) le Service des forêts et de la nature;
 - d) le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la chimiste cantonal-e;
 - e) l'IAG;
 - f) les milieux agricoles.
@@ -347,11 +345,11 @@ Arrête:
 - d) il coordonne l'activité des autres unités administratives de l'administration cantonale, dans la mesure où elles sont concernées par les mesures envisagées;
 - e) il est habilité à prendre toutes les mesures utiles prescrites par la législation fédérale ou cantonale pour détecter, prévenir ou lutter contre une contamination ou une infection, notamment par des enquêtes, contrôles, prises d'échantillons et mises sous séquestre.
 
-<sup>3</sup> Avant de prendre les mesures prévues sous la lettre e ci-dessus, il consulte au besoin:
+<sup>3</sup> Avant de prendre les mesures prévues à l'alinéa 2 let. e, il consulte au besoin:
 
 - a) le Service de l'environnement;
-- b) le Service des forêts et de la faune;
-- c) le Service de la nature et du paysage;
+- b) le Service des forêts et de la nature;
+- c) …
 - d) la CPV.
 
 ### 2.6.2. Moyens de production (art. 158ss LAgr)
@@ -955,6 +953,15 @@ Arrête:
 | 27.05.2014 | Art. 14a | introduit | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 14b | introduit | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 37 | modifié | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 14 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14a al. 1, d) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14b al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 17 | abrogé | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 19 al. 2 | abrogé | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 36 al. 1, c) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 al. 3 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 al. 3, b) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 al. 3, c) | abrogé | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -966,11 +973,20 @@ Arrête:
 | Art. 11 | modifié | 05.10.2009 | 01.10.2009 | 2009_108 |
 | Art. 12 | modifié | 05.10.2009 | 01.10.2009 | 2009_108 |
 | Art. 14 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 14a | introduit | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14a al. 1, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 14b | introduit | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14b al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 17 | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 19 al. 2 | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 29 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 36 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 36 al. 1, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 37 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 37 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 37 al. 3, b) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 37 al. 3, c) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 52 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 54 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 56 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |

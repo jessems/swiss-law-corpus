@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/5665/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsreglement
 
 (LandwR)
 
-vom 27.03.2007 (Fassung in Kraft getreten am 01.07.2014)
+vom 27.03.2007 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### Art. 14 Biodiversitätsbeiträge (Art. 73 LwG) – Allgemein
 
-<sup>1</sup> Die kantonalen Anforderungen an Vernetzungsprojekte werden gemeinsam von der Direktion der Institutionen und der Land- und Forstwirtschaft und der Raumplanungs-, Umwelt- und Baudirektion erlassen.
+<sup>1</sup> Die kantonalen Anforderungen an Vernetzungsprojekte werden von der Direktion der Institutionen und der Land- und Forstwirtschaft erlassen.
 
 ###### Art. 14a Biodiversitätsbeiträge (Art. 73 LwG) – Konsultativkommission für die Vernetzung
 
@@ -164,7 +164,7 @@ beschliesst:
 - a) die Naturschutzorganisationen (zwei Vertreter/innen);
 - b) die Landwirtschaft (zwei Vertreter/innen);
 - c) das Amt (ein/e Vertreter/in);
-- d) das Amt für Natur und Landschaft (ein/e Vertreter/in);
+- d) das Amt für Wald und Natur (ein/e Vertreter/in);
 - e) das LIG (ein/e Verteter/in).
 
 <sup>2</sup> Die Vertreterin oder der Vertreter des LIG präsidiert die Kommission und führt ihr Sekretariat.
@@ -175,7 +175,7 @@ beschliesst:
 
 ###### Art. 14b Biodiversitätsbeiträge (Art. 73 LwG) – Genehmigung der Vernetzungsprojekte
 
-<sup>1</sup> Die Vernetzungsprojekte werden unter Einbezug des Gutachtens der Kommission gemeinsam vom Amt und vom Amt für Natur und Landschaft genehmigt.
+<sup>1</sup> Die Vernetzungsprojekte werden unter Einbezug des Gutachtens der Kommission vom Amt genehmigt.
 
 <sup>2</sup> Gegen einen ablehnenden Entscheid kann gemäss Artikel 41 LandwG Einsprache erhoben werden.
 
@@ -193,9 +193,7 @@ beschliesst:
 
 <sup>4</sup> Artikel 42 bleibt vorbehalten.
 
-###### Art. 17 Kontrollen – Anfechtung der Kontrollen
-
-<sup>1</sup> Werden die im Rahmen einer Kontrolle festgestellten Tatsachen bestritten, so wird innerhalb der von der Bundesgesetzgebung vorgesehenen Frist von einer anderen Kontrollperson eine neue Kontrolle vorgenommen, gegebenenfalls in Anwesenheit der Person, die die angefochtene Kontrolle vorgenommen hat.
+###### Art. 17 …
 
 ###### Art. 18 Kontrollen – Überwachung der Kontrollen
 
@@ -205,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt entscheidet, ob die Gesuchstellerin oder der Gesuchsteller Anspruch auf eine Direktzahlung oder einen Beitrag hat, und legt gegebenenfalls den Betrag fest.
 
-<sup>2</sup> Muss das Amt Verwaltungsmassnahmen oder eine anteilsmässige Ausrichtung der Direktzahlungen oder Beiträge verfügen, so wendet es die Richtlinie der Landwirtschaftsdirektorenkonferenz zur Kürzung der Direktzahlungen an. Es achtet darauf, dass der gekürzte Betrag im Ergebnis insbesondere dem Grundsatz der Verhältnismässigkeit entspricht.
+<sup>2</sup> …
 
 <sup>3</sup> Ist ein Gesuch missbräuchlich oder macht die Bearbeitung des Gesuchs besondere administrative Schritte erforderlich, namentlich weil das amtliche Formular ungenaue oder unvollständige Angaben enthält oder zu spät eingereicht wird, so kann das Amt eine Gebühr von bis zu 500 Franken erheben.
 
@@ -324,7 +322,7 @@ beschliesst:
 
 - a) des Amts für Landwirtschaft;
 - b) des Amts für Umwelt;
-- c) des Amts für Wald, Wild und Fischerei;
+- c) des Amts für Wald und Natur;
 - d) des Amts für Lebensmittelsicherheit und Veterinärwesen / Kantonschemikerin oder Kantonschemiker;
 - e) des LIG;
 - f) der landwirtschaftlichen Kreise.
@@ -347,11 +345,11 @@ beschliesst:
 - d) Es koordiniert die Aktivitäten der anderen administrativen Einheiten der Kantonsverwaltung, sofern diese von den vorgesehenen Massnahmen betroffen sind.
 - e) Es ergreift alle sachdienlichen, von der eidgenössischen oder kantonalen Gesetzgebung vorgeschriebenen Massnahmen zur Aufdeckung, Vorbeugung oder Bekämpfung von Verseuchungen oder Infektionen. Es kann namentlich Umfragen, Kontrollen, Probenahmen und Beschlagnahmungen durchführen.
 
-<sup>3</sup> Bevor es die Massnahmen nach Buchstabe e ergreift, konsultiert es wenn nötig:
+<sup>3</sup> Bevor es die Massnahmen nach Absatz 2 Bst. e ergreift, konsultiert es wenn nötig:
 
 - a) das Amt für Umwelt;
-- b) das Amt für Wald, Wild und Fischerei;
-- c) das Amt für Natur und Landschaft;
+- b) das Amt für Wald und Natur;
+- c) …
 - d) die PSK.
 
 ### 2.6.2. Produktionsmittel (Art. 158 ff. LwG)
@@ -955,6 +953,15 @@ beschliesst:
 | 27.05.2014 | Art. 14a | eingefügt | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 14b | eingefügt | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 37 | geändert | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 14 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14a Abs. 1, d) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14b Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 17 | aufgehoben | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 19 Abs. 2 | aufgehoben | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 36 Abs. 1, c) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 Abs. 3, b) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 37 Abs. 3, c) | aufgehoben | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -966,11 +973,20 @@ beschliesst:
 | Art. 11 | geändert | 05.10.2009 | 01.10.2009 | 2009_108 |
 | Art. 12 | geändert | 05.10.2009 | 01.10.2009 | 2009_108 |
 | Art. 14 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 14a | eingefügt | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14a Abs. 1, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 14b | eingefügt | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 14b Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 17 | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 19 Abs. 2 | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 29 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 36 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 36 Abs. 1, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 37 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 37 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 37 Abs. 3, b) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 37 Abs. 3, c) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 52 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 54 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 56 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
