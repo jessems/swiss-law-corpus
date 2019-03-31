@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/5893/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/6206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.01.2018)
+du 09.07.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,7 +81,7 @@ Arrête:
 - d) le Service de l'agriculture (SAgri);
 - e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
 - f) …
-- g) le Service des forêts et de la faune (SFF).
+- g) le Service des forêts et de la nature (SFN).
 
 <sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
@@ -160,7 +160,7 @@ Arrête:
 - c) le Service de l'environnement (SEn);
 - c<sup>bis</sup>) le Service de la mobilité (SMo);
 - d) le Service des ponts et chaussées (SPC);
-- e) le Service de la nature et du paysage (SNP);
+- e) …
 - f) le Service des bâtiments (SBat).
 
 ###### Art. 8 Chancellerie d'Etat (CHA)
@@ -204,7 +204,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigramme (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/167)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/1143)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -219,9 +219,9 @@ Arrête:
 | 03.12.2002 | Art. 6 | modifié | 01.01.2003 | 2002_131 |
 | 03.12.2002 | Art. 7 | modifié | 01.01.2003 | 2002_131 |
 | 03.12.2002 | Art. 8 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Titre de l'acte | modifié | 01.01.2003 | 2002_132 |
 | 03.12.2002 | Art. 1 | modifié | 01.01.2003 | 2002_132 |
-| 03.12.2002 | Titre de l'acte | modifié | 01.01.2003 | 2002_132 (d) |
-| 03.12.2002 | Art. 2 | modifié | 01.01.2003 | 2002_132 (d) |
+| 03.12.2002 | Art. 2 | modifié | 01.01.2003 | 2002_132 |
 | 21.12.2004 | Art. 2 | modifié | 01.01.2005 | 2004_166 |
 | 21.12.2004 | Art. 5 | modifié | 01.01.2005 | 2004_166 |
 | 18.05.2005 | Art. 8 | modifié | 01.06.2005 | 2005_049 |
@@ -279,19 +279,22 @@ Arrête:
 | 08.11.2016 | Annexe 1 | contenu modifié | 01.01.2017 | 2016_149 |
 | 05.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_107 |
 | 05.12.2017 | Annexe 1 | contenu modifié | 01.01.2018 | 2017_107 |
+| 02.04.2019 | Art. 3 al. 1, g) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 al. 1, e) | abrogé | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Annexe 1 | titre et contenu modifiés | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.07.2002 | 01.01.2003 | 2002_078 |
-| Titre de l'acte | modifié | 03.12.2002 | 01.01.2003 | 2002_132 (d) |
+| Titre de l'acte | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | modifié | 04.09.2007 | 01.01.2008 | 2007_082 |
 | Art. 1 | modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
 | Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
-| Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 (d) |
+| Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 2 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 2 | modifié | 28.06.2005 | 01.07.2005 | 2005_070 |
 | Art. 2 | modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
@@ -308,6 +311,7 @@ Arrête:
 | Art. 3 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 3 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
 | Art. 3 | modifié | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Art. 3 al. 1, g) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 4 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 4 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 4 | modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
@@ -324,6 +328,7 @@ Arrête:
 | Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 7 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 7 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 al. 1, e) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 8 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 8 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
@@ -353,3 +358,4 @@ Arrête:
 | Annexe 1 | contenu modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
 | Annexe 1 | contenu modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
 | Annexe 1 | contenu modifié | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Annexe 1 | titre et contenu modifiés | 02.04.2019 | 01.04.2019 | 2019_023 |
