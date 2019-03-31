@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.31"
 title: "Beschluss zur Einführung von Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des Staates am Ufer des Neuenburgersees"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26251/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5740"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Arrêté instaurant des mesures concernant les maisons de
 vacances sur le domaine public et privé de l'Etat au bord du
 lac de Neuchâtel
-du 26.04.1983 (version entrée en vigueur le 01.01.2008)
+du 26.04.1983 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur la protection de la nature et du pay sage (art. 5 et 21);
@@ -22,74 +22,77 @@ Vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (art. 3 et
 Vu la loi du 15 mai 1962 sur les constructions (art. 25);
 Vu l'arrêté du 31 décembre 1963 concernant l'utilisation du domaine public
 ou privé de l'Etat en vue de la construction de maisons de vacances;
-Vu l'arrêté du 1er juin 1982 adoptant le plan directeur de la rive sud du lac
-de Neuchâtel et des rives du lac de Morat, avec la liste des mesures géné rales et particulières qui en font partie, établi conjointement par les cantons
-de Fribourg et de Vaud;
+Vu l'arrêté du 1er juin 1982 adoptant le plan directeur de la rive sud du lac de
+Neuchâtel et des rives du lac de Morat, avec la liste des mesures générales et
+particulières qui en font partie, établi conjointement par les cantons de Fribourg et de Vaud;
 Considérant:
-Les maisons de vacances construites sur le domaine public ou privé de
-l'Etat, au bord du lac de Neuchâtel, l'ont été sur la base d'autorisations accordées, à bien plaire, et d'une durée indéterminée, pour l'utilisation de ce
-domaine à cette fin.
-Ces autorisations ont été fondées d'abord sur l'arrêté du 27 mai 1952 concer nant les constructions de maisons de vacances sur le domaine public ou pri vé de l'Etat, arrêté qui fut remplacé par celui du 31 décembre 1963 concer nant l'utilisation du domaine public ou privé de l'Etat en vue de la construc tion de maisons de vacances. Ces arrêtés, de même que les conventions pas sées avec les propriétaires, font expressément mention du caractère précaire
-du droit d'utilisation accordé.
-Le 1er juin 1982, le Conseil d'Etat a approuvé le plan directeur de la rive
-sud du lac de Neuchâtel et des rives du lac de Morat, avec la liste des me sures générales et particulières qui en font partie, plan établi conjointement
-par les cantons de Fribourg et de Vaud.
-Le même jour, il a également approuvé la convention conclue entre les cantons de Fribourg et de Vaud pour assurer la protection de la rive sud du lac
+Les maisons de vacances construites sur le domaine public ou privé de l'Etat,
+au bord du lac de Neuchâtel, l'ont été sur la base d'autorisations accordées, à
+bien plaire, et d'une durée indéterminée, pour l'utilisation de ce domaine à
+cette fin.
+Ces autorisations ont été fondées d'abord sur l'arrêté du 27 mai 1952 concernant les constructions de maisons de vacances sur le domaine public ou privé
+de l'Etat, arrêté qui fut remplacé par celui du 31 décembre 1963 concernant
+l'utilisation du domaine public ou privé de l'Etat en vue de la construction de
+maisons de vacances. Ces arrêtés, de même que les conventions passées avec
+les propriétaires, font expressément mention du caractère précaire du droit
+d'utilisation accordé.
+Le 1er juin 1982, le Conseil d'Etat a approuvé le plan directeur de la rive sud
+du lac de Neuchâtel et des rives du lac de Morat, avec la liste des mesures générales et particulières qui en font partie, plan établi conjointement par les
+cantons de Fribourg et de Vaud.
+Le même jour, il a également approuvé la convention conclue entre les cantons de Fribourg et de Vaud pour assurer la protection de la rive sud du lac de
 1
 
 Maisons de vacances sur le domaine de l'Etat, lac de Neuchâtel – A
 
 753.31
 
-de Neuchâtel et des rives du lac de Morat, conformément audit plan direc teur.
+Neuchâtel et des rives du lac de Morat, conformément audit plan directeur.
 Au point de vue de sa nature juridique, ce plan n'est pas un plan directeur au
-sens de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire. Un
-tel caractère ne peut, en effet, être donné qu'à la suite de l'observation d'une
-procédure qui est encore à fixer par la future législation cantonale d'application de la loi fédérale.
+sens de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire. Un tel
+caractère ne peut, en effet, être donné qu'à la suite de l'observation d'une procédure qui est encore à fixer par la future législation cantonale d'application
+de la loi fédérale.
 Le plan en question répond à la notion des plans directeurs régionaux pour
 les zones à protéger, en particulier pour les rives des lacs, qui sont établis à
-l'initiative du Conseil d'Etat et prévus par l'article 25 de la loi du 15 mai
-1962 sur les constructions.
+l'initiative du Conseil d'Etat et prévus par l'article 25 de la loi du 15 mai 1962
+sur les constructions.
 A ce titre, il n'a pas d'effets juridiques pour les propriétaires fonciers. Il
 marque l'intention du Conseil d'Etat d'assurer la protection de la rive sud du
 lac de Neuchâtel par la mise en œuvre des mesures générales et particulières
-préconisées par le plan, cela, dans le cadre de plans d'aménagements com munaux, de plans de zones protégées et de décisions propres à tel ou tel objet, et dans le respect des formes légales.
+préconisées par le plan, cela, dans le cadre de plans d'aménagements communaux, de plans de zones protégées et de décisions propres à tel ou tel objet, et
+dans le respect des formes légales.
 La reconnaissance de l'intérêt public des mesures de protection des rives du
-lac a été consacrée par toute une législation. Il suffit, à cet égard, de se référer à la législation fédérale parmi laquelle il faut citer d'abord la loi fédérale
-du 1er juillet 1966 sur la protection de la nature et du paysage. Cette loi
-protège, entre autres, en son article 21, la végétation des rives et elle insti tue, en outre, les inventaires fédéraux d'objets d'importance nationale. La
-rive sud du lac de Neuchâtel figure déjà dans l'inventaire provisoire CPN
-(KLN) des paysages et des sites naturels d'importance nationale.
-Une proposition du Conseil d'Etat de l'inscrire dans l'inventaire fédéral est
-actuellement pendante auprès du Département fédéral de l'intérieur et il
-n'est pas douteux qu'une suite favorable lui sera donnée.
-Dans l'arrêté fédéral du 17 mars 1972 instituant des mesures urgentes en
-matière d'aménagement du territoire, les rives de rivières et de lacs étaient
-mentionnées, à l'article 2, en tête de la liste d'objets à déclarer zones proté gées à titre provisoire.
+lac a été consacrée par toute une législation. Il suffit, à cet égard, de se référer
+à la législation fédérale parmi laquelle il faut citer d'abord la loi fédérale du
+1er juillet 1966 sur la protection de la nature et du paysage. Cette loi protège,
+entre autres, en son article 21, la végétation des rives et elle institue, en outre,
+les inventaires fédéraux d'objets d'importance nationale. La rive sud du lac de
+Neuchâtel figure déjà dans l'inventaire provisoire CPN (KLN) des paysages
+et des sites naturels d'importance nationale.
+Une proposition du Conseil d'Etat de l'inscrire dans l'inventaire fédéral est actuellement pendante auprès du Département fédéral de l'intérieur et il n'est
+pas douteux qu'une suite favorable lui sera donnée.
+Dans l'arrêté fédéral du 17 mars 1972 instituant des mesures urgentes en matière d'aménagement du territoire, les rives de rivières et de lacs étaient mentionnées, à l'article 2, en tête de la liste d'objets à déclarer zones protégées à
+titre provisoire.
 La loi fédérale du 22 juin 1979 sur l'aménagement du territoire fixe, en son
-article 3, entre autres principes régissant l'aménagement, qu'il convient de
-tenir libres les bords des lacs et des cours d'eau et de faciliter au public l'accès aux rives et le passage le long de celles-ci.
-Les terrains concernés par les mesures de protection du plan directeur
-constituent des zones à protéger au sens de l'article 17 de dite loi.
+article 3, entre autres principes régissant l'aménagement, qu'il convient de tenir libres les bords des lacs et des cours d'eau et de faciliter au public l'accès
+aux rives et le passage le long de celles-ci.
+Les terrains concernés par les mesures de protection du plan directeur constituent des zones à protéger au sens de l'article 17 de dite loi.
 Il appartient au Conseil d'Etat, qui est responsable de la gestion du domaine
 public et privé dont l'Etat est propriétaire, de donner force obligatoire aux
+mesures préconisées dans le plan directeur, en ce qui concerne les maisons de
 2
 
 Maisons de vacances sur le domaine de l'Etat, lac de Neuchâtel – A
 
 753.31
 
-mesures préconisées dans le plan directeur, en ce qui concerne les maisons
-de vacances situées sur ce domaine, et de passer à leur application.
+vacances situées sur ce domaine, et de passer à leur application.
 A cet effet, il édicte des dispositions prescrivant, en fonction de périmètres
-donnés et de degré de protection qu'il convient d'y appliquer, l'exclusion
-d'octroi de nouvelles autorisations d'utiliser ce domaine pour la construction
-de telles maisons, et la limitation à plus ou moins long terme du maintien
-des maisons existantes sur ce même domaine.
+donnés et de degré de protection qu'il convient d'y appliquer, l'exclusion d'octroi de nouvelles autorisations d'utiliser ce domaine pour la construction de
+telles maisons, et la limitation à plus ou moins long terme du maintien des
+maisons existantes sur ce même domaine.
 Ces dispositions sont prises en tenant compte des principes de l'égalité de
 traitement, de la bonne foi et de la proportionnalité.
-Sur la proposition de la Direction de l'intérieur et de l'agriculture et de la
-Direction des travaux publics,
+Sur la proposition de la Direction de l'intérieur et de l'agriculture et de la Direction des travaux publics,
 
 Arrête:
 Art. 1
@@ -98,25 +101,24 @@ Exclusion de nouvelles autorisations à l'intérieur des périmètres
 des zones naturelles
 1
 Aucune nouvelle autorisation d'utiliser le domaine public et privé de l'Etat
-ne peut être accordée pour la construction de maisons de vacances, à l'inté rieur des périmètres considérés comme zones naturelles, selon le plan direc teur de la rive sud du lac de Neuchâtel, approuvé le 1er juin 1982.
+ne peut être accordée pour la construction de maisons de vacances, à l'intérieur des périmètres considérés comme zones naturelles, selon le plan directeur de la rive sud du lac de Neuchâtel, approuvé le 1er juin 1982.
 Art. 2
 
 Autorisations en vigueur à l'intérieur des périmètres des zones
 naturelles
 1
-Les autorisations accordées, à bien plaire, d'utiliser le domaine public et
-privé de l'Etat pour des maisons de vacances existantes dans les périmètres
-des zones naturelles du plan directeur, sont limitées dans le temps.
+Les autorisations accordées, à bien plaire, d'utiliser le domaine public et privé de l'Etat pour des maisons de vacances existantes dans les périmètres des
+zones naturelles du plan directeur, sont limitées dans le temps.
 2
 Leur durée arrive à échéance le 31 décembre 2008.
 3
 Elles sont incessibles et non renouvelables.
 4
-Au terme précité, les maisons de vacances devront être enlevées aux frais
-de leur propriétaire qui remettront aussi le terrain en bon état, conformé ment aux instructions du Service des forêts et de la faune.
+Au terme précité, les maisons de vacances devront être enlevées aux frais de
+leur propriétaire qui remettront aussi le terrain en bon état, conformément aux
+instructions du Service des forêts et de la nature.
 5
-Les périmètres des zones naturelles pour lesquels les dispositions des alinéas précédents trouvent leur application sont situés sur le territoire des
-communes suivantes:
+Les périmètres des zones naturelles pour lesquels les dispositions des alinéas précédents trouvent leur application sont situés sur le territoire des communes suivantes:
 a) Forel (périmètre 9.1. let. d)
 b) Portalban (périmètre 12.1. let. e)
 c) Delley (périmètre 13.1. let. e)
@@ -144,10 +146,10 @@ terme, les parties examineront si les motifs et circonstances qui ont justifié,
 en 1983, le non-renouvellement des autorisations restent encore valables.
 4
 A l'échéance de l'autorisation, les maisons de vacances devront être enlevées aux frais de leur propriétaire qui remettront aussi le terrain en bon état,
-conformément aux instructions du Service des forêts et de la faune.
+conformément aux instructions du Service des forêts et de la nature.
 5
-Les périmètres dans lesquels les dispositions des alinéas précédents
-trouvent leur application sont situés sur le territoire des communes suivantes:
+Les périmètres dans lesquels les dispositions des alinéas précédents trouvent
+leur application sont situés sur le territoire des communes suivantes:
 a) Font (périmètres 6.2. let. b)
 b) Estavayer-le-Lac (périmètre 7.2.1 let. e)
 c) Delley (périmètre 13.2 let. b)
@@ -167,8 +169,7 @@ a) Estavayer-le-Lac (périmètre 7.2.1 let. f)
 Art. 5
 Exceptions
 1
-Le périmètre de zone naturelle 6.1.2 let. d, à Font, comprenant la forêt riveraine (pinède), sans roselière, et considéré comme une zone tampon, est
-soumis au même régime que le périmètre voisin 6.2 let. b (art. 3 al. 5).
+Le périmètre de zone naturelle 6.1.2 let. d, à Font, comprenant la forêt riveraine (pinède), sans roselière, et considéré comme une zone tampon, est soumis au même régime que le périmètre voisin 6.2 let. b (art. 3 al. 5).
 
 4
 
@@ -176,22 +177,25 @@ Maisons de vacances sur le domaine de l'Etat, lac de Neuchâtel – A
 
 753.31
 
+Le Conseil d'Etat peut accorder le transfert des autorisations concernant des
+maisons existantes dans le périmètre des zones naturelles et dans les périmètres affectés à l'urbanisation (zones d'aménagements publics), pour autant
+que les circonstances le permettent. La requête est adressée à la Direction de
+l'aménagement, de l'environnement et des constructions pour les maisons
+sises sur le domaine public et au Service des forêts et de la nature pour celles
+qui sont implantées sur le domaine privé de l'Etat.
 2
 
-Le Conseil d'Etat peut accorder le transfert des autorisations concernant
-des maisons existantes dans le périmètre des zones naturelles et dans les pé rimètres affectés à l'urbanisation (zones d'aménagements publics), pour autant que les circonstances le permettent. La requête est adressée à la Direction de l'aménagement, de l'environnement et des constructions pour les
-maisons sises sur le domaine public et au Service des forêts et de la faune
-pour celles qui sont implantées sur le domaine privé de l'Etat.
 Art. 6
 Champ d'application
 1
 Les dispositions du présent arrêté ne s'appliquent pas aux cabanes de pêcheurs détenteurs du permis de pêche professionnel.
 2
-Elles sont, en revanche, applicables à toutes les autres autorisations accor dées en vue de la construction de maisons de vacances sur le domaine pu blic et privé de l'Etat, au bord du lac de Neuchâtel.
+Elles sont, en revanche, applicables à toutes les autres autorisations accordées en vue de la construction de maisons de vacances sur le domaine public
+et privé de l'Etat, au bord du lac de Neuchâtel.
 3
 Sous réserve des restrictions formulées ci-dessus, l'arrêté du 31 décembre
-1963 concernant l'utilisation du domaine public ou privé de l'Etat en vue de
-la construction de maisons de vacances demeure applicable.
+1963 concernant l'utilisation du domaine public ou privé de l'Etat en vue de la
+construction de maisons de vacances demeure applicable.
 Art. 7
 Entrée en vigueur publication
 1
@@ -227,6 +231,9 @@ Elément touché
 14.11.2002
 14.11.2002
 14.11.2002
+02.04.2019
+02.04.2019
+02.04.2019
 
 Acte
 Art. 5
@@ -237,6 +244,9 @@ Art. 5
 Art. 2
 Art. 3
 Art. 5
+Art. 2 al. 4
+Art. 3 al. 4
+Art. 5 al. 2
 
 Type de
 modification
@@ -249,6 +259,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -261,6 +274,9 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
+01.04.2019
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -270,11 +286,14 @@ vigueur
 01.07.1997
 01.01.2002
 01.01.2003
+01.04.2019
 01.01.2002
 01.01.2003
+01.04.2019
 01.11.1984
 01.01.2002
 01.01.2003
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -284,9 +303,12 @@ BL/AGS 1997 f 308 / d 311
 2002_008
 2002_008
 2002_008
-2002_120 (d)
-2002_120 (d)
 2002_120
+2002_120
+2002_120
+2019_023
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -294,15 +316,21 @@ Acte
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 4
 Art. 3
 Art. 3
+Art. 3 al. 4
 Art. 5
 Art. 5
 Art. 5
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -317,20 +345,26 @@ Adoption
 24.06.1997
 11.12.2001
 14.11.2002
+02.04.2019
 11.12.2001
 14.11.2002
+02.04.2019
 30.10.1984
 11.12.2001
 14.11.2002
+02.04.2019
 
 6
 
 BL/AGS 1983 f 171 / d 174
 BL/AGS 1997 f 308 / d 311
 2002_008
-2002_120 (d)
+2002_120
+2019_023
 2002_008
-2002_120 (d)
+2002_120
+2019_023
 BL/AGS 1984 f 277 / d 284
 2002_008
 2002_120
+2019_023

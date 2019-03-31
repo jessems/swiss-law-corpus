@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.31"
 title: "Beschluss zur Einführung von Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des Staates am Ufer des Neuenburgersees"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26251/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5740"
 format: "pdf"
 ---
@@ -13,27 +13,28 @@ format: "pdf"
 Beschluss zur Einführung von Massnahmen betreffend die
 Ferienhäuser auf den öffentlichen und privaten
 Grundstücken des Staates am Ufer des Neuenburgersees
-vom 26.04.1983 (Fassung in Kraft getreten am 01.01.2008)
+vom 26.04.1983 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und Landschaftsschutz (Art. 5 und 21);
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung
 (Art. 3 und 17);
 gestützt auf das Baugesetz vom 15. Mai 1962 (Art. 25);
-gestützt auf den Beschluss vom 31. Dezember 1963 betreffend die Benützung von öffentlichen und privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern;
-gestützt auf den Beschluss vom 1. Juni 1982 zur Genehmigung des Richtplanes des Südufers des Neuenburgersees und der Murtenseeufer mit den
-allgemeinen und besonderen Massnahmen, gemeinsam ausgearbeitet von
-den Kantonen Waadt und Freiburg;
+gestützt auf den Beschluss vom 31. Dezember 1963 betreffend die Benützung
+von öffentlichen und privaten Grundstücken des Staates zwecks Erstellung
+von Ferienhäusern;
+gestützt auf den Beschluss vom 1. Juni 1982 zur Genehmigung des Richtplanes des Südufers des Neuenburgersees und der Murtenseeufer mit den allgemeinen und besonderen Massnahmen, gemeinsam ausgearbeitet von den
+Kantonen Waadt und Freiburg;
 in Erwägung:
 Auf den öffentlichen und privaten Grundstücken des Staates am Ufer des
 Neuenburgersees wurden aufgrund von Bewilligungen auf Zusehen hin und
 auf unbestimmte Zeit für die entsprechende Benützung dieser Grundstücke
 Ferienhäuser erstellt.
 Diese Bewilligungen stützten sich zuerst auf den Beschluss vom 27. Mai
-1952 betreffend die Erstellung von Ferienhäusern auf öffentlichen und pri vaten Grundstücken des Staates. Dieser Beschluss wurde durch jenen vom
+1952 betreffend die Erstellung von Ferienhäusern auf öffentlichen und privaten Grundstücken des Staates. Dieser Beschluss wurde durch jenen vom
 31. Dezember 1963 betreffend die Benützung von öffentlichen und privaten
-Grundstücken des Staates zwecks Erstellung von Ferienhäusern ersetzt. Diese Beschlüsse sowie die getroffenen Vereinbarungen mit den Eigentümern
-erwähnen ausdrücklich den widerruflichen Charakter des gewährten Benützungsrechts.
+Grundstücken des Staates zwecks Erstellung von Ferienhäusern ersetzt. Diese
+Beschlüsse sowie die getroffenen Vereinbarungen mit den Eigentümern erwähnen ausdrücklich den widerruflichen Charakter des gewährten Benützungsrechts.
 Am 1. Juni 1982 genehmigte der Staatsrat den Richtplan des Südufers des
 Neuenburgersees und der Murtenseeufer mit den allgemeinen und besonderen Massnahmen. Dieser Plan wurde von den Kantonen Waadt und Freiburg
 gemeinsam ausgearbeitet.
@@ -44,49 +45,44 @@ Ferienhäuser auf Grundstücken des Staates, Neuenburgersee – B
 
 753.31
 
-Am gleichen Tage hat er die zwischen den Kantonen Waadt und Freiburg
-getroffene Vereinbarung genehmigt, die den Schutz des Südufers des Neuenburgersees und der Murtenseeufer nach dem erwähnten Richtplan
+Am gleichen Tage hat er die zwischen den Kantonen Waadt und Freiburg getroffene Vereinbarung genehmigt, die den Schutz des Südufers des Neuenburgersees und der Murtenseeufer nach dem erwähnten Richtplan
 gewährleistet.
-Hinsichtlich Rechtsnatur ist dieser Plan kein Richtplan im Sinne des Bun desgesetzes vom 22. Juni 1979 über die Raumplanung. In der Tat kann ein
-solcher Charakter nur in Beachtung eines Verfahrens, das noch durch das
-künftige kantonale Einführungsgesetz zum Bundesgesetz festzulegen ist,
-gegeben werden.
-Der fragliche Plan entspricht dem Begriff regionaler Richtpläne für Schutz zonen, insbesondere für Seeufer. Diese Pläne werden auf Initiative des
-Staatsrates ausgearbeitet und sind in Artikel 25 des Baugesetzes vom
-15. Mai 1962 vorgesehen.
+Hinsichtlich Rechtsnatur ist dieser Plan kein Richtplan im Sinne des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung. In der Tat kann ein solcher Charakter nur in Beachtung eines Verfahrens, das noch durch das künftige kantonale Einführungsgesetz zum Bundesgesetz festzulegen ist, gegeben
+werden.
+Der fragliche Plan entspricht dem Begriff regionaler Richtpläne für Schutzzonen, insbesondere für Seeufer. Diese Pläne werden auf Initiative des
+Staatsrates ausgearbeitet und sind in Artikel 25 des Baugesetzes vom 15. Mai
+1962 vorgesehen.
 In dieser Eigenschaft hat er für die Grundeigentümer keine Rechtsfolgen. Er
-legt die Absicht des Staatsrates fest, den Schutz des Südufers des Neuenbur gersees durch die Einführung von allgemeinen und besonderen Massnahmen gemäss Plan sicherzustellen. Dies in Beachtung der Rechtsformen und
-im Rahmen der Gemeindeplanungen, der Schutzzonen und der Entscheide
-für dieses oder jenes Objekt.
+legt die Absicht des Staatsrates fest, den Schutz des Südufers des Neuenburgersees durch die Einführung von allgemeinen und besonderen Massnahmen
+gemäss Plan sicherzustellen. Dies in Beachtung der Rechtsformen und im
+Rahmen der Gemeindeplanungen, der Schutzzonen und der Entscheide für
+dieses oder jenes Objekt.
 Die Anerkennung des öffentlichen Interesses der Massnahmen zum Schutze
-der Seeufer wurde von einer ganzen Gesetzgebung bestätigt. In dieser Hinsicht genügt es, sich auf die Bundesgesetzgebung zu beziehen, worunter
-vorab das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz
-zu bezeichnen ist. Dieses Gesetz schützt unter anderem durch seinen Artikel
-21 die Ufervegetation. Ferner führt es Inventare des Bundes von Objekten
-mit nationaler Bedeutung ein. Das Südufer des Neuenburgersees wurde bereits in das provisorische Inventar (KLN) der zu erhaltenden Landschaften
-und Naturdenkmäler von nationaler Bedeutung aufgenommen.
-Ein Antrag des Staatsrates, das fragliche Ufer in das Inventar des Bundes
-aufzunehmen, wird gegenwärtig vom eidgenössischen Departement des Innern behandelt. Es besteht kein Zweifel, dass diesem Antrag in günstigem
-Sinne entsprochen werden wird.
+der Seeufer wurde von einer ganzen Gesetzgebung bestätigt. In dieser Hinsicht genügt es, sich auf die Bundesgesetzgebung zu beziehen, worunter vorab das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz zu
+bezeichnen ist. Dieses Gesetz schützt unter anderem durch seinen Artikel 21
+die Ufervegetation. Ferner führt es Inventare des Bundes von Objekten mit
+nationaler Bedeutung ein. Das Südufer des Neuenburgersees wurde bereits in
+das provisorische Inventar (KLN) der zu erhaltenden Landschaften und Naturdenkmäler von nationaler Bedeutung aufgenommen.
+Ein Antrag des Staatsrates, das fragliche Ufer in das Inventar des Bundes aufzunehmen, wird gegenwärtig vom eidgenössischen Departement des Innern
+behandelt. Es besteht kein Zweifel, dass diesem Antrag in günstigem Sinne
+entsprochen werden wird.
 Im Bundesbeschluss vom 17. März 1972 über dringliche Massnahmen auf
 dem Gebiet der Raumplanung stehen in Artikel 2 die Fluss- und Seeufer am
 Anfang der Liste von Objekten, die in die provisorischen Schutzgebiete einzubeziehen sind.
-In Artikel 3 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung
-ist unter anderen Planungsgrundsätzen dargelegt, dass See- und Flussufer
-freigehalten und öffentlicher Zugang und Begehung erleichtert werden sollen.
-Das durch die Schutzmassnahmen des Richtplanes betroffene Land bildet
+In Artikel 3 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung ist
+unter anderen Planungsgrundsätzen dargelegt, dass See- und Flussufer freigehalten und öffentlicher Zugang und Begehung erleichtert werden sollen.
+Das durch die Schutzmassnahmen des Richtplanes betroffene Land bildet die
+Schutzzonen im Sinne von Artikel 17 des genannten Gesetzes.
 2
 
 Ferienhäuser auf Grundstücken des Staates, Neuenburgersee – B
 
 753.31
 
-die Schutzzonen im Sinne von Artikel 17 des genannten Gesetzes.
-Es obliegt dem Staatsrat, der für die Verwaltung der öffentlichen und priva ten Sachen im Eigentum des Staates verantwortlich ist, den im Richtplan
-vorgeschlagenen Massnahmen in bezug auf die Ferienhäuser auf diesen
-Grundstücken bindende Wirkung zu verleihen und sie anzuwenden.
-Zu diesem Zwecke erlässt er Bestimmungen, die bezüglich bestimmter Gebiete und des anzuwendenden Schutzgrades vorsehen, keine neuen Bewilli gungen zur Benützung dieser Grundstücke durch derartige Häuser zu ertei len und mehr oder weniger langfristig die Beibehaltung bestehender Häuser
-auf diesen Grundstücken zu begrenzen.
+Es obliegt dem Staatsrat, der für die Verwaltung der öffentlichen und privaten Sachen im Eigentum des Staates verantwortlich ist, den im Richtplan vorgeschlagenen Massnahmen in bezug auf die Ferienhäuser auf diesen Grundstücken bindende Wirkung zu verleihen und sie anzuwenden.
+Zu diesem Zwecke erlässt er Bestimmungen, die bezüglich bestimmter Gebiete und des anzuwendenden Schutzgrades vorsehen, keine neuen Bewilligungen zur Benützung dieser Grundstücke durch derartige Häuser zu erteilen
+und mehr oder weniger langfristig die Beibehaltung bestehender Häuser auf
+diesen Grundstücken zu begrenzen.
 Diese Anforderungen werden unter Berücksichtigung der Grundsätze der
 gleichen Behandlung, von Treu und Glauben und der Verhältnismässigkeit
 getroffen.
@@ -98,43 +94,42 @@ Art. 1
 Ausschliessung neuer Bewilligungen innerhalb des Perimeters
 natürlicher Zonen
 1
-Für den Bau von Ferienhäusern innerhalb der natürlichen Gebiete nach
-dem am 1. Juni 1982 genehmigten Richtplan des Südufers des Neuenburgersees kann keine neue Bewilligung zur Benützung der öffentlichen und privaten Grundstücke des Staates erteilt werden.
+Für den Bau von Ferienhäusern innerhalb der natürlichen Gebiete nach dem
+am 1. Juni 1982 genehmigten Richtplan des Südufers des Neuenburgersees
+kann keine neue Bewilligung zur Benützung der öffentlichen und privaten
+Grundstücke des Staates erteilt werden.
 Art. 2
 Geltende Bewilligungen innerhalb natürlicher Gebiete
 1
-Die auf Zusehen hin erteilten Bewilligungen zur Benützung der öffentlichen und privaten Grundstücke des Staates für bestehende Ferienhäuser in
-den natürlichen Gebieten des Richtplanes sind zeitlich begrenzt.
+Die auf Zusehen hin erteilten Bewilligungen zur Benützung der öffentlichen
+und privaten Grundstücke des Staates für bestehende Ferienhäuser in den natürlichen Gebieten des Richtplanes sind zeitlich begrenzt.
 2
 Ihre Dauer endet am 31. Dezember 2008.
 3
 Sie sind nicht übertragbar und werden nicht erneuert.
 4
-Beim genannten Fristablauf müssen die Ferienhäuser auf Kosten der
-Eigentümer entfernt sein, die ebenfalls das Gelände nach den Anweisungen
-des Amtes für Wald, Wild und Fischerei instandzusetzen haben.
+Beim genannten Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt sein, die ebenfalls das Gelände nach den Anweisungen des
+Amtes für Wald und Natur instandzusetzen haben.
 5
-Die natürlichen Gebiete, für welche die Bestimmungen der vorhergehenden Absätze angewendet werden, liegen auf folgenden Gemeinden:
+Die natürlichen Gebiete, für welche die Bestimmungen der vorhergehenden
+Absätze angewendet werden, liegen auf folgenden Gemeinden:
 a) Forel (Perimeter 9.1 Bst. d)
 b) Portalban (Perimeter 12.1 Bst. e)
+c) Delley (Perimeter 13.1 Bst. e)
 3
 
 Ferienhäuser auf Grundstücken des Staates, Neuenburgersee – B
 
-c)
-
 753.31
-
-Delley (Perimeter 13.1 Bst. e)
 
 Art. 3
 
 Geltende Bewilligungen innerhalb der Siedlungsgebiete (Zonen
 für öffentliche Anlagen)
 1
-Die auf Zusehen hin erteilten Bewilligungen zur Benützung der öffentlichen und privaten Grundstücke des Staates für bestehende Ferienhäuser in
-Siedlungsgebieten des Richtplanes (Zonen für öffentliche Anlagen) sind
-ebenfalls zeitlich begrenzt.
+Die auf Zusehen hin erteilten Bewilligungen zur Benützung der öffentlichen
+und privaten Grundstücke des Staates für bestehende Ferienhäuser in Siedlungsgebieten des Richtplanes (Zonen für öffentliche Anlagen) sind ebenfalls
+zeitlich begrenzt.
 2
 Ihre Dauer endet am 31. Dezember 2008.
 3
@@ -143,7 +138,7 @@ Jahre vor ihrem Fristablauf werden die Parteien prüfen, ob die Gründe und
 Umstände, welche 1983 die Nicht-Erneuerung der Bewilligungen rechtfertigte, noch gültig bleiben.
 4
 Beim Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt werden, welche ebenfalls das Gelände nach den Anweisungen des
-Amtes für Wald, Wild und Fischerei instand setzen werden.
+Amtes für Wald und Natur instand setzen werden.
 5
 Die Gebiete, für welche die Bestimmungen der vorhergehenden Absätze
 angewendet werden, liegen auf folgenden Gemeinden:
@@ -154,8 +149,7 @@ Art. 4
 
 Geltende Bewilligungen innerhalb der Siedlungsgebiete (Wohnund Ferienhauszonen)
 1
-Die Bestimmungen von Artikel 3 Abs. 1 und 2 sind für die geltenden Bewilligungen innerhalb der Siedlungsgebiete (Wohn- und Ferienhauszonen)
-anwendbar.
+Die Bestimmungen von Artikel 3 Abs. 1 und 2 sind für die geltenden Bewilligungen innerhalb der Siedlungsgebiete (Wohn- und Ferienhauszonen) anwendbar.
 2
 Diese Bewilligungen können bei ihrem Fristablauf erneuert werden, sofern
 kein überwiegendes öffentliches Interesse dagegen steht.
@@ -176,21 +170,21 @@ Ferienhäuser auf Grundstücken des Staates, Neuenburgersee – B
 
 753.31
 
+Der Staatsrat kann der Übertragung von Bewilligungen für vorhandene
+Häuser innerhalb der natürlichen Gebiete und innerhalb der Siedlungsgebiete
+(Raum für öffentliche Anlagen) zustimmen, unter der Voraussetzung, dass
+die Umstände dies zulassen. Ein entsprechendes Gesuch ist für die Häuser
+auf den öffentlichen Grundstücken des Staates an die Raumplanungs-, Umwelt- und Baudirektion zu richten und für die Häuser auf den privaten Grundstücken des Staates an das Amt für Wald und Natur.
 2
 
-Der Staatsrat kann der Übertragung von Bewilligungen für vorhandene
-Häuser innerhalb der natürlichen Gebiete und innerhalb der Siedlungsgebiete (Raum für öffentliche Anlagen) zustimmen, unter der Voraussetzung, dass
-die Umstände dies zulassen. Ein entsprechendes Gesuch ist für die Häuser
-auf den öffentlichen Grundstücken des Staates an die Raumplanungs-, Umwelt- und Baudirektion zu richten und für die Häuser auf den privaten
-Grundstücken des Staates an das Amt für Wald, Wild und Fischerei.
 Art. 6
 Geltungsbereich
 1
-Die Bestimmungen dieses Beschlusses gelten nicht für Hütten von Fischern, die eine Berufsfischerei-Bewilligung besitzen.
+Die Bestimmungen dieses Beschlusses gelten nicht für Hütten von Fischern,
+die eine Berufsfischerei-Bewilligung besitzen.
 2
-Dagegen gelten sie für alle anderen Bewilligungen, die für den Bau von
-Ferienhäusern auf den öffentlichen und privaten Grundstücken des Staates
-am Ufer des Neuenburgersees erteilt wurden.
+Dagegen gelten sie für alle anderen Bewilligungen, die für den Bau von Ferienhäusern auf den öffentlichen und privaten Grundstücken des Staates am
+Ufer des Neuenburgersees erteilt wurden.
 3
 Unter Vorbehalt der dargelegten Beschränkungen bleibt der Beschluss vom
 31. Dezember 1963 betreffend die Benützung von öffentlichen und privaten
@@ -228,6 +222,9 @@ Beschluss
 14.11.2002
 14.11.2002
 14.11.2002
+02.04.2019
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -239,6 +236,9 @@ Art. 5
 Art. 2
 Art. 3
 Art. 5
+Art. 2 Abs. 4
+Art. 3 Abs. 4
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -250,6 +250,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 30.06.1983
@@ -261,6 +264,9 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.04.2019
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1983 f 171 / d 174
@@ -269,31 +275,40 @@ BL/AGS 1997 f 308 / d 311
 2002_008
 2002_008
 2002_008
-2002_120 (d)
-2002_120 (d)
 2002_120
+2002_120
+2002_120
+2019_023
+2019_023
+2019_023
 
 Inkrafttreten
 30.06.1983
 01.07.1997
 01.01.2002
 01.01.2003
+01.04.2019
 01.01.2002
 01.01.2003
+01.04.2019
 01.11.1984
 01.01.2002
 01.01.2003
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1983 f 171 / d 174
 BL/AGS 1997 f 308 / d 311
 2002_008
-2002_120 (d)
+2002_120
+2019_023
 2002_008
-2002_120 (d)
+2002_120
+2019_023
 BL/AGS 1984 f 277 / d 284
 2002_008
 2002_120
+2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -301,14 +316,20 @@ Erlass
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 4
 Art. 3
 Art. 3
+Art. 3 Abs. 4
 Art. 5
 Art. 5
 Art. 5
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -323,10 +344,13 @@ Beschluss
 24.06.1997
 11.12.2001
 14.11.2002
+02.04.2019
 11.12.2001
 14.11.2002
+02.04.2019
 30.10.1984
 11.12.2001
 14.11.2002
+02.04.2019
 
 6
