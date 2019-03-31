@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.22"
 title: "Verordnung über das Waldreservat Les Preises–Le Barlattey– Goille-au-Cerf, Gemeinde Châtel-Saint-Denis"
 lang: "fr"
-version: "2010-12-21"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.22/versions/5363/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.22/versions/5973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6409"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière Les Preises–Le Barlattey–Goille-au-Cerf, sur le territoire de la commune de Châtel-Saint-Denis
 
-du 21.12.2010 (version entrée en vigueur le 21.12.2010)
+du 21.12.2010 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> Est déclarée réserve forestière la forêt située sur les parcelles 2555, 2561, 2562, 2563, 2588, 2590, 2594, 2595, 2596 et 2600 du cadastre de la commune de Châtel-Saint-Denis et incluse dans le périmètre indiqué sur le plan de situation au 1:5000 préparé le 15 septembre 2010 par le bureau Nouvelle Forêt Sàrl, à Fribourg.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 20 septembre 2010, passée entre les propriétaires de la forêt en question et la Direction des institutions, de l'agriculture et des forêts, est approuvée.
 
@@ -53,8 +53,8 @@ Arrête:
 
 <sup>2</sup> Les interventions et activités suivantes restent cependant possibles:
 
-- a) les interventions sylvicoles nécessaires visant à réduire les dangers naturels, en particulier les chutes de pierres en dessus du chalet des Grosses-Preises. Ces interventions exceptionnelles doivent être ordonnées par le Service des forêts et de la faune. Le bois sera de préférence laissé sur place après ébranchage et écorçage;
-- b) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve forestière. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera de préférence laissé sur place après ébranchage et écorçage;
+- a) les interventions sylvicoles nécessaires visant à réduire les dangers naturels, en particulier les chutes de pierres en dessus du chalet des Grosses-Preises. Ces interventions exceptionnelles doivent être ordonnées par le Service des forêts et de la nature. Le bois sera de préférence laissé sur place après ébranchage et écorçage;
+- b) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve forestière. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera de préférence laissé sur place après ébranchage et écorçage;
 - c) les interventions sylvicoles uniques dans deux peuplements de fourré/bas-perchis d'épicéas issus de plantation, pour créer de petits collectifs (secteur Pontet, entre Le Haut-des-Preises et Le Barlattey). Le bois sera ébranché, partiellement écorcé et laissé sur place (une partie pourra être utilisée pour des piquets de clôture);
 - d) les interventions sylvicoles visant à assurer la sécurité des sentiers pédestres existants;
 - e) l'entretien du chemin pédestre et l'éventuelle création d'un sentier didactique ou la pose de panneaux explicatifs concernant la réserve forestière;
@@ -74,9 +74,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.12.2010 | Acte | acte de base | 21.12.2010 | 2010_157 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, a) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, b) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.12.2010 | 21.12.2010 | 2010_157 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, a) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, b) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
