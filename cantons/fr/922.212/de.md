@@ -3,61 +3,48 @@ jurisdiction: "FR"
 number: "922.212"
 title: "Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/18215/de"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.212/versions/6004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4254"
-format: "pdf"
+format: "lexwork"
 ---
 
 922.212
-Verordnung ILFD über die Aufsichtsregionen für die Tierund Pflanzenwelt, die Jagd und die Fischerei
-vom 26.03.2009 (Fassung in Kraft getreten am 01.07.2009)
+
+Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei
+
+vom 26.03.2009 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
-gestützt auf Artikel 11 Abs. 1 der Verordnung vom 16. Dezember 2003 über
-die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei;
+
+gestützt auf Artikel 11 Abs. 1 der Verordnung vom 16. Dezember 2003 über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei;
 
 beschliesst:
-Art. 1
-1
-Der Kanton wird in drei Aufsichtsregionen unterteilt und zwar in die Regionen «Ost» (I), «Süd» (II) und «West» (III).
-Art. 2
-1
-Die Perimeter der Regionen sind auf der topographischen Karte des Amts
-für Wald, Wild und Fischerei eingezeichnet. Diese Karte ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
-Art. 3
-1
-Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 
-1
+###### Art. 1
 
-922.212
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-26.03.2009
+<sup>1</sup> Der Kanton wird in drei Aufsichtsregionen unterteilt und zwar in die Regionen «Ost» (I), «Süd» (II) und «West» (III).
 
-Berührtes Element
-Erlass
+###### Art. 2
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Die Perimeter der Regionen sind auf der topographischen Karte des Amts für Wald und Natur eingezeichnet. Diese Karte ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2009
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2009 in Kraft.
+
 2009_033
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 26.03.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_033 |
+| 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
-Beschluss
-26.03.2009
+# Änderungstabelle – Nach Artikel
 
-2
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2009
-2009_033
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 26.03.2009 | 01.07.2009 | 2009_033 |
+| Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
