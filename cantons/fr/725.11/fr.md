@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/31726/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/31729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "pdf"
 ---
 
 725.11
 Règlement sur la protection des animaux (RCPA)
-du 03.12.2012 (version entrée en vigueur le 01.09.2014)
+du 03.12.2012 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)
@@ -28,18 +28,25 @@ Dispositions générales
 Objet et organes de la protection des animaux
 
 Art. 1
+
 Objet
+
+Le présent règlement a pour objet la mise en œuvre de la législation fédérale
+sur la protection des animaux et de la loi cantonale.
 1
-Le présent règlement a pour objet la mise en œuvre de la législation fédérale sur la protection des animaux et de la loi cantonale.
+
 Art. 2
 Service spécialisé
 1
-Le service cantonal spécialisé au sens du droit fédéral et de la loi cantonale est intégré au Service de la sécurité alimentaire et des affaires vétéri naires (ci-après: le Service). Le service spécialisé est dirigé par le ou la vétérinaire cantonal-e.
+Le service cantonal spécialisé au sens du droit fédéral et de la loi cantonale
+est intégré au Service de la sécurité alimentaire et des affaires vétérinaires
+(ci-après: le Service). Le service spécialisé est dirigé par le ou la vétérinaire
+cantonal-e.
 2
-Le Service, par le ou la vétérinaire cantonal-e, exerce les tâches et compé tences décisionnelles qui, en matière de protection des animaux, incombent
-au service cantonal spécialisé; ses décisions sont sujettes à recours auprès
-de la Direction des institutions, de l'agriculture et des forêts (art. 116 al. 1
-du code du 23 mai 1991 de procédure et de juridiction administrative).
+Le Service, par le ou la vétérinaire cantonal-e, exerce les tâches et compétences décisionnelles qui, en matière de protection des animaux, incombent
+au service cantonal spécialisé; ses décisions sont sujettes à recours auprès de
+la Direction des institutions, de l'agriculture et des forêts (art. 116 al. 1 du
+code du 23 mai 1991 de procédure et de juridiction administrative).
 
 1
 
@@ -50,16 +57,17 @@ Protection des animaux – R
 Art. 3
 Commission pour l'expérimentation animale – Constitution
 1
-Les membres de la Commission pour l'expérimentation animale (ci-après:
-la Commission), ainsi que son président ou sa présidente et son vice-président ou sa vice-présidente, sont nommés par le Conseil d'Etat. Font partie
-de la Commission:
+Les membres de la Commission pour l'expérimentation animale (ci-après: la
+Commission), ainsi que son président ou sa présidente et son vice-président
+ou sa vice-présidente, sont nommés par le Conseil d'Etat. Font partie de la
+Commission:
 a) deux personnes représentant des organisations dont le but statutaire est
 la protection des animaux;
-b) deux scientifiques issus soit de l'enseignement supérieur, soit d'une in dustrie réalisant des expériences sur animaux;
+b) deux scientifiques issus soit de l'enseignement supérieur, soit d'une industrie réalisant des expériences sur animaux;
 c) deux vétérinaires, dont un ou une au moins doit être membre de la Société des vétérinaires fribourgeois;
 d) une personne au bénéfice d'une formation juridique et/ou en éthique;
-e) pour autant que nécessaire, une ou deux autres personnes dont la formation et les domaines d'intérêt permettent d'assurer une composition
-de la Commission conforme au droit fédéral.
+e) pour autant que nécessaire, une ou deux autres personnes dont la formation et les domaines d'intérêt permettent d'assurer une composition de la
+Commission conforme au droit fédéral.
 2
 L'organisation et le fonctionnement de la Commission ainsi que l'indemnisation de ses membres sont régis par la réglementation relative aux commissions de l'Etat.
 3
@@ -67,19 +75,19 @@ Le Service assure le secrétariat de la Commission.
 Art. 4
 Commission pour l'expérimentation animale – Tâches
 1
-La Commission exécute les tâches qui lui sont attribuées par les législa tions fédérale et cantonale sur la protection des animaux. En particulier, elle
-rend au Service des préavis sur toutes les demandes d'expériences causant
-des contraintes aux animaux au sens de l'article 17 LPA.
+La Commission exécute les tâches qui lui sont attribuées par les législations
+fédérale et cantonale sur la protection des animaux. En particulier, elle rend
+au Service des préavis sur toutes les demandes d'expériences causant des
+contraintes aux animaux au sens de l'article 17 LPA.
 2
-Dans des cas particuliers, le Service peut soumettre à la Commission des
-demandes d'expériences qui n'entrent pas dans le cadre de l'article 17 LPA.
+Dans des cas particuliers, le Service peut soumettre à la Commission des demandes d'expériences qui n'entrent pas dans le cadre de l'article 17 LPA.
 3
 Les mesures proposées par la Commission en application de l'alinéa 2 ciavant ne lient pas le Service.
 4
-La Commission examine, sur la base des documents qui lui sont transmis
-en application de l'article 13 al. 3 du présent règlement, si l'expérience a été
-conduite conformément aux prescriptions. Elle informe le Service de son
-avis à ce sujet.
+La Commission examine, sur la base des documents qui lui sont transmis en
+application de l'article 13 al. 3 du présent règlement, si l'expérience a été
+conduite conformément aux prescriptions. Elle informe le Service de son avis
+à ce sujet.
 
 2
 
@@ -101,41 +109,44 @@ vertu de la législation sur la protection des animaux.
 La réquisition se fait en principe selon les formes prévues par la législation
 sur la Police cantonale. Dans les cas d'urgence, le Service peut requérir directement la Police cantonale.
 3
-Le Service et la Police cantonale doivent coordonner leurs activités de fa çon à garantir la protection des animaux ainsi que les conditions optimales
-pour les enquêtes judiciaires et administratives.
+Le Service et la Police cantonale doivent coordonner leurs activités de façon
+à garantir la protection des animaux ainsi que les conditions optimales pour
+les enquêtes judiciaires et administratives.
 4
-La Police cantonale informe immédiatement le Service de toute découverte d'infraction à la législation sur la protection des animaux.
+La Police cantonale informe immédiatement le Service de toute découverte
+d'infraction à la législation sur la protection des animaux.
 Art. 6
 
 Recours à la Cellule d'assistance aux exploitations paysannes en
 difficulté
 1
-Lorsque le service spécialisé constate que, en raison de difficultés temporaires, des animaux de rente sont détenus de manière non conforme aux exigences de la protection des animaux, il fait appel à la Cellule d'aide aux ex ploitations paysannes en difficulté (ci-après: la Cellule) prévue par la légis lation cantonale sur l'agriculture.
+Lorsque le service spécialisé constate que, en raison de difficultés temporaires, des animaux de rente sont détenus de manière non conforme aux exigences de la protection des animaux, il fait appel à la Cellule d'aide aux ex ploitations paysannes en difficulté (ci-après: la Cellule) prévue par la législation cantonale sur l'agriculture.
 2
-La Cellule est chargée d'accompagner le détenteur ou la détentrice en difficulté, afin de garantir rapidement et durablement une détention respectant
-à nouveau les prescriptions sur la protection des animaux.
+La Cellule est chargée d'accompagner le détenteur ou la détentrice en difficulté, afin de garantir rapidement et durablement une détention respectant à
+nouveau les prescriptions sur la protection des animaux.
 3
 Les dispositions du droit fédéral régissant l'intervention immédiate de l'autorité demeurent réservées.
 Art. 7
 Recours à d'autres autorités
 1
-Pour des tâches d'exécution et de contrôle, le Service peut demander la
-collaboration d'autres autorités, notamment:
+Pour des tâches d'exécution et de contrôle, le Service peut demander la collaboration d'autres autorités, notamment:
 a) les communes;
 b) les préfets;
 c) le Service de l'agriculture;
-d) le Service des forêts et de la faune, pour l'intervention des gardesfaune;
+d) le Service des forêts et de la nature pour l'intervention des gardes-faune;
 e) le pharmacien ou la pharmacienne cantonal-e;
 f)
 le Musée d'histoire naturelle.
+
 3
 
 725.11
 
 Protection des animaux – R
+
+La collaboration des communes et des préfets n'est sollicitée que subsidiairement, pour l'exécution de contrôles ou de tâches ponctuels. Leur appréciation est réservée.
 2
 
-La collaboration des communes et des préfets n'est sollicitée que subsidiai rement, pour l'exécution de contrôles ou de tâches ponctuels. Leur apprécia tion est réservée.
 2
 2.1
 
@@ -148,9 +159,9 @@ Mesures administratives, autorisations et contrôles
 Le Service prend les mesures administratives et délivre les autorisations
 prévues par la législation sur la protection des animaux.
 2
-Les mesures administratives et les autorisations peuvent être subordonnées
-à des conditions et liées à des charges relevant, notamment, de la législation
-sur les épizooties.
+Les mesures administratives et les autorisations peuvent être subordonnées à
+des conditions et liées à des charges relevant, notamment, de la législation sur
+les épizooties.
 3
 Le Service contrôle lui-même le respect des conditions d'autorisation.
 Art. 9
@@ -158,21 +169,20 @@ Préavis en matière de constructions
 1
 Dans le cadre de la procédure prévue par la législation sur l'aménagement
 du territoire et les constructions, le Service préavise les demandes de permis
-de construire en relation avec les objets relevant de son domaine de compé tence.
+de construire en relation avec les objets relevant de son domaine de compétence.
 Art. 10
+
 Caution
-1
-Le Service peut exiger une caution dans les cas prévus par le droit fédéral.
-Il fixe le montant de la caution en fonction de l'espèce et du nombre d'ani maux.
+
+Le Service peut exiger une caution dans les cas prévus par le droit fédéral. Il
+fixe le montant de la caution en fonction de l'espèce et du nombre d'animaux.
 2
-La caution peut servir à couvrir les frais incombant à l'Etat en vertu de
-l'article 24 LPA.
+La caution peut servir à couvrir les frais incombant à l'Etat en vertu de l'article 24 LPA.
 3
 La caution doit être fournie au Service sous forme de garantie bancaire.
-2.2
+1
 
-Expériences sur les animaux
-
+2.2 Expériences sur les animaux
 Art. 11
 Pouvoir de décision
 1
@@ -201,10 +211,9 @@ Il informe périodiquement la Commission des contrôles effectués.
 Art. 13
 Suivi de l'expérience et protocole final
 1
-Le Service informe la Commission des éventuels retards dans la transmis sion des données statistiques des chercheurs.
+Le Service informe la Commission des éventuels retards dans la transmission des données statistiques des chercheurs.
 2
-Il vérifie, sur la base du protocole final (formulaire C), si l'expérience a
-respecté les conditions d'autorisation.
+Il vérifie, sur la base du protocole final (formulaire C), si l'expérience a respecté les conditions d'autorisation.
 3
 Il adresse sans retard à la Commission, avec son avis, le protocole final de
 chaque expérience.
@@ -219,22 +228,19 @@ Détention d'animaux sauvages
 
 Art. 15
 
-Demandes d'autorisation – Autorité compétente et dossiers de
-requête
+Demandes d'autorisation – Autorité compétente et dossiers de requête
 1
 Les demandes d'autorisation de détention d'animaux sauvages sont adressées au Service.
 2
-Si les conditions posées par la législation fédérale sur la protection des
-animaux sont remplies, le requérant ou la requérante doit, pour obtenir l'autorisation de détention, prouver au Service qu'il ou elle peut garantir une détention d'animaux sauvages sans danger pour les tiers et que ses installations
-sont, le cas échéant, au bénéfice d'une autorisation de l'autorité compétente
-en matière d'aménagement du territoire et de constructions ou en matière
-forestière.
+Si les conditions posées par la législation fédérale sur la protection des animaux sont remplies, le requérant ou la requérante doit, pour obtenir l'autorisation de détention, prouver au Service qu'il ou elle peut garantir une détention d'animaux sauvages sans danger pour les tiers et que ses installations
+sont, le cas échéant, au bénéfice d'une autorisation de l'autorité compétente en
+matière d'aménagement du territoire et de constructions ou en matière forestière.
 3
-Le Service peut exiger du requérant ou de la requérante tous les documents nécessaires à une évaluation.
+Le Service peut exiger du requérant ou de la requérante tous les documents
+nécessaires à une évaluation.
 4
-Les dispositions des législations fédérale et cantonale sur la chasse relatives à la détention d'animaux sauvages protégés ainsi que les compétences
-du Service des forêts et de la faune (SFF) demeurent réservées. Le SFF et le
-Service coordonnent leurs procédures.
+Les dispositions des législations fédérale et cantonale sur la chasse relatives
+à la détention d'animaux sauvages protégés ainsi que les compétences du Service des forêts et de la nature (SFN) demeurent réservées. Le SFN et le Service coordonnent leurs procédures.
 
 5
 
@@ -246,10 +252,10 @@ Art. 16
 Demandes d'autorisation – Communication d'autorisations
 1
 Le Service communique les autorisations de détention d'animaux sauvages:
-a) aux autorités de la commune sur le territoire de laquelle sont détenus
-les animaux;
+a) aux autorités de la commune sur le territoire de laquelle sont détenus les
+animaux;
 b) à la préfecture concernée;
-c) au Service des forêts et de la faune.
+c) au Service des forêts et de la nature.
 Art. 17
 
 Demandes d'autorisation – Modification des conditions de détention
@@ -260,8 +266,7 @@ de détention de leurs animaux et que les modifications envisagées n'entrent
 pas dans le cadre de l'autorisation dont ils sont titulaires, ils doivent en informer préalablement le Service.
 2
 Le Service examine si une nouvelle autorisation ou une modification de
-l'autorisation existante est nécessaire et rend, le cas échéant, une nouvelle
-décision.
+l'autorisation existante est nécessaire et rend, le cas échéant, une nouvelle décision.
 2.4
 
 Registres
@@ -271,14 +276,12 @@ Registres d'élevage et d'animaux
 1
 Quiconque élève des animaux de compagnie, des chiens utilitaires ou des
 animaux sauvages à titre professionnel ou détient des animaux sauvages ou
-des animaux destinés à l'expérimentation animale doit tenir les registres
-prévus par le doit fédéral. Il en est de même pour les personnes responsables
+des animaux destinés à l'expérimentation animale doit tenir les registres prévus par le doit fédéral. Il en est de même pour les personnes responsables
 d'un commerce d'animaux.
 2
-Ces registres doivent contenir toutes les indications prescrites par le droit
-fédéral. L'article 19 du présent règlement est réservé.
+Ces registres doivent contenir toutes les indications prescrites par le droit fédéral. L'article 19 du présent règlement est réservé.
 3
-Ces registres doivent être conservés pendant trois ans à compter de la ces sion ou de la mort des animaux qui y sont inscrits.
+Ces registres doivent être conservés pendant trois ans à compter de la cession ou de la mort des animaux qui y sont inscrits.
 Art. 19
 Instructions
 1
@@ -293,16 +296,13 @@ les marques d'identification soient portées dans le registre.
 
 Protection des animaux – R
 
-2.5
-
-Transports d'animaux et contrôle des formations
-
+2.5 Transports d'animaux et contrôle des formations
 Art. 20
 
 Transports d'animaux – Délivrance de l'autorisation cantonale
 pour les transports internationaux
 1
-Le Service est compétent pour délivrer aux entreprises de transport international d'animaux dont le siège est situé dans le canton de Fribourg l'auto risation cantonale prévue par la législation fédérale.
+Le Service est compétent pour délivrer aux entreprises de transport international d'animaux dont le siège est situé dans le canton de Fribourg l'autorisation cantonale prévue par la législation fédérale.
 Art. 21
 Transports d'animaux – Contrôle des transports d'animaux
 1
@@ -322,12 +322,13 @@ Commerce d'animaux et publicité au moyen d'animaux
 
 Art. 23
 1
-Le commerce d'animaux ou la publicité qui impliquent l'utilisation d'ani maux vivants sont sujets à autorisation du Service.
-2
+Le commerce d'animaux ou la publicité qui impliquent l'utilisation d'animaux vivants sont sujets à autorisation du Service.
 Le Service peut subordonner ces autorisations à des conditions et les lier à
 des charges.
 3
 Les dispositions de la législation sur les épizooties sont réservées.
+2
+
 3
 
 Droit d'accès et frais de procédure
@@ -335,9 +336,9 @@ Droit d'accès et frais de procédure
 Art. 24
 Droit d'accès
 1
-Le droit d'accès, au sens de l'article 39 LPA, s'étend aux organismes dont
-les services ont été requis, à la condition qu'ils se présentent en même temps
-que l'autorité.
+Le droit d'accès, au sens de l'article 39 LPA, s'étend aux organismes dont les
+services ont été requis, à la condition qu'ils se présentent en même temps que
+l'autorité.
 Art. 25
 Frais
 1
@@ -357,12 +358,13 @@ Art. 26
 Abrogations
 1
 Sont abrogés:
-a) l'ordonnance du 5 décembre 2006 sur l'exécution du contrôle d'hygiène dans les domaines de la production et de la transformation laitières (RSF 913.5.21);
-b) l'arrêté du 10 mars 1998 concernant l'indemnisation des inspecteurs
-des ruchers et les émoluments et droits relatifs aux laissez-passer pour
-les abeilles (RSF 914.14.26);
-c) l'arrêté du 22 mai 1962 concernant les mesures à prendre contre les
-maladies des abeilles (RFS 914.14.31).
+a) l'ordonnance du 5 décembre 2006 sur l'exécution du contrôle d'hygiène
+dans les domaines de la production et de la transformation laitières
+(RSF 913.5.21);
+b) l'arrêté du 10 mars 1998 concernant l'indemnisation des inspecteurs des
+ruchers et les émoluments et droits relatifs aux laissez-passer pour les
+abeilles (RSF 914.14.26);
+c) l'arrêté du 22 mai 1962 concernant les mesures à prendre contre les maladies des abeilles (RFS 914.14.31).
 Art. 27
 Modifications – Hygiène des piscines et des plages
 1
@@ -372,13 +374,13 @@ plages de baignade publiques (RSF 821.41.24) est modifiée comme il suit:
 Art. 28
 Modifications – Epizooties
 1
-L'arrêté du 9 février 1971 d'application de la législation fédérale sur les
-épizooties (RSF 914.10.11) est modifié comme il suit:
+L'arrêté du 9 février 1971 d'application de la législation fédérale sur les épizooties (RSF 914.10.11) est modifié comme il suit:
 ...
 Art. 29
 Adaptations terminologiques – Actes du Conseil d'Etat
 1
-La terminologie des actes suivants est adaptée selon les dispositions figurant dans l'annexe 1), qui fait partie intégrante du présent règlement:
+La terminologie des actes suivants est adaptée selon les dispositions figurant
+dans l'annexe 1), qui fait partie intégrante du présent règlement:
 1.
 ordonnance du 9 juillet 2002 désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat (RSF
@@ -388,8 +390,7 @@ règlement du 11 mars 2008 sur la détention des chiens (RSF 725.31);
 3.
 ordonnance du 1er décembre 2003 concernant les marchandises dangereuses transportées par route (RSF 781.82);
 4.
-arrêté du 10 avril 1990 d'exécution de l'ordonnance fédérale sur les
-substances dangereuses pour l'environnement (RSF 810.13);
+arrêté du 10 avril 1990 d'exécution de l'ordonnance fédérale sur les substances dangereuses pour l'environnement (RSF 810.13);
 5.
 arrêté du 23 juin 1992 d'exécution de dispositions fédérales sur la protection contre les accidents majeurs (RSF 810.14);
 1)
@@ -421,31 +422,32 @@ Protection des animaux – R
 19.
 20.
 
-arrêté du 4 juin 1973 d'exécution de la loi fédérale du 21 mars 1969
-sur le commerce des toxiques (loi sur les toxiques) (RSF 818.11);
+arrêté du 4 juin 1973 d'exécution de la loi fédérale du 21 mars 1969 sur
+le commerce des toxiques (loi sur les toxiques) (RSF 818.11);
 ordonnance du 21 juin 2011 fixant le tarif des émoluments relatifs à
 l'application de la loi sur la santé (RSF 821.0.61);
-arrêté du 28 novembre 1995 sur les émoluments du Laboratoire canto nal (RSF 821.30.16);
+arrêté du 28 novembre 1995 sur les émoluments du Laboratoire cantonal (RSF 821.30.16);
 ordonnance du 1er juillet 2008 concernant le personnel du contrôle de
 l'abattage des animaux et de l'hygiène des viandes (RSF 821.31.12);
-ordonnance du 1er juillet 2008 sur la fixation des émoluments et des
-débours pour le contrôle de l'abattage des animaux et des viandes
-(RSF 821.31.16);
+ordonnance du 1er juillet 2008 sur la fixation des émoluments et des débours pour le contrôle de l'abattage des animaux et des viandes (RSF
+821.31.16);
 arrêté du 5 décembre 2000 sur la lutte contre les maladies transmissibles et autres mesures de police sanitaire (RSF 821.41.11);
 ordonnance du 29 juin 2004 concernant l'hygiène des piscines et des
 plages de baignade publiques (RSF 821.41.24);
 règlement du 27 mars 2007 sur l'agriculture (RSF 910.11);
 arrêté du 17 août 2000 concernant l'exécution de l'ordonnance fédérale
-relative à la déclaration de produits agricoles issus de modes de pro duction interdits en Suisse (RSF 910.61);
+relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse (RSF 910.61);
 arrêté du 9 février 1971 d'application de la législation fédérale sur les
 épizooties (RSF 914.10.11);
-ordonnance du 11 février 2008 fixant le tarif des indemnités versées
-aux vétérinaires pour la lutte contre les épizooties et les vacations offi cielles pour Sanima (RSF 914.10.17);
+ordonnance du 11 février 2008 fixant le tarif des indemnités versées aux
+vétérinaires pour la lutte contre les épizooties et les vacations officielles
+pour Sanima (RSF 914.10.17);
 ordonnance du 27 décembre 1993 concernant la collecte et la valorisation de déchets comme aliments pour animaux (RSF 914.10.511);
-ordonnance du 16 décembre 2003 sur la surveillance de la faune et de
-la flore, de la chasse et de la pêche (RSF 922.21);
-règlement du 16 novembre 1992 d'exécution de la loi sur les établisse ments publics et la danse (RSF 952.11);
-directives du 28 novembre 1997 pour la construction et l'aménage ment des établissements publics (RSF 952.171).
+ordonnance du 16 décembre 2003 sur la surveillance de la faune et de la
+flore, de la chasse et de la pêche (RSF 922.21);
+règlement du 16 novembre 1992 d'exécution de la loi sur les établissements publics et la danse (RSF 952.11);
+directives du 28 novembre 1997 pour la construction et l'aménagement
+des établissements publics (RSF 952.171).
 
 9
 
@@ -456,8 +458,10 @@ Protection des animaux – R
 Art. 30
 Adaptations terminologiques – Actes du Grand Conseil
 1
-Les organes chargés des publications officielles procèdent, conformément
-à l'article 24 de la loi du 16 octobre 2001 sur la publication des actes légis latifs (LPAL), aux adaptations terminologiques nécessaires dans les dispositions suivantes:
+Les organes chargés des publications officielles procèdent, conformément à
+l'article 24 de la loi du 16 octobre 2001 sur la publication des actes législatifs
+(LPAL), aux adaptations terminologiques nécessaires dans les dispositions
+suivantes:
 1.
 Loi du 2 novembre 2006 sur la détention des chiens (RSF 725.3)
 ...
@@ -466,7 +470,7 @@ Loi du 9 février 2012 sur l'approvisionnement économique du pays
 (RSF 903.1)
 ...
 3.
-Loi du 22 mai 1997 d'application de la législation fédérale sur l'élimi nation des déchets animaux (RSF 914.10.6)
+Loi du 22 mai 1997 d'application de la législation fédérale sur l'élimination des déchets animaux (RSF 914.10.6)
 ...
 Art. 31
 Entrée en vigueur
@@ -478,7 +482,6 @@ Le présent règlement entre en vigueur le 1er janvier 2013.
 725.11
 
 Protection des animaux – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -489,16 +492,25 @@ Elément touché
 08.04.2014
 08.04.2014
 19.08.2014
+02.04.2019
+02.04.2019
+02.04.2019
 
 Acte
 Section 2.6
 Art. 23
 Art. 25
 Art. 25
+Art. 7 al. 1, d)
+Art. 15 al. 4
+Art. 16 al. 1, c)
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -511,12 +523,18 @@ vigueur
 01.05.2014
 01.05.2014
 01.09.2014
+01.04.2019
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
 01.05.2014
 01.05.2014
 01.05.2014
@@ -529,10 +547,16 @@ Source (ROF depuis 2002)
 2014_039
 2014_039
 2014_064
+2019_023
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7 al. 1, d)
+Art. 15 al. 4
+Art. 16 al. 1, c)
 Section 2.6
 Art. 23
 Art. 25
@@ -545,9 +569,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 Adoption
 03.12.2012
+02.04.2019
+02.04.2019
+02.04.2019
 08.04.2014
 08.04.2014
 08.04.2014
@@ -556,6 +586,9 @@ Adoption
 11
 
 2012_115
+2019_023
+2019_023
+2019_023
 2014_039
 2014_039
 2014_039

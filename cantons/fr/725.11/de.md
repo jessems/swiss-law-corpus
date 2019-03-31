@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.11"
 title: "Tierschutzreglement"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/31726/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/31729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6520"
 format: "pdf"
 ---
 
 725.11
 Tierschutzreglement (kTSchR)
-vom 03.12.2012 (Fassung in Kraft getreten am 01.09.2014)
+vom 03.12.2012 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das eidgenössische Tierschutzgesetz vom 16. Dezember 2005
@@ -29,20 +29,23 @@ Allgemeine Bestimmungen
 Gegenstand und Tierschutzorgane
 
 Art. 1
+
 Gegenstand
-1
+
 Gegenstand dieses Reglements ist die Umsetzung der Tierschutzgesetzgebung des Bundes und des kantonalen Gesetzes.
+1
+
 Art. 2
 Fachstelle
 1
 Die kantonale Fachstelle im Sinne des Bundesrechts und des kantonalen
 Gesetzes wird in das Amt für Lebensmittelsicherheit und Veterinärwesen
-(das Amt) integriert. Die Fachstelle wird von der Kantonstierärztin oder
-vom Kantonstierarzt geführt.
+(das Amt) integriert. Die Fachstelle wird von der Kantonstierärztin oder vom
+Kantonstierarzt geführt.
 2
-Das Amt nimmt durch die Kantonstierärztin oder den Kantonstierarzt Aufgaben und Entscheidungskompetenzen wahr, für die die kantonale Fachstel le im Bereich Tierschutz zuständig ist; seine Entscheide können bei der Direktion der Institutionen und der Land- und Forstwirtschaft mit Beschwerde
-angefochten werden (Art. 116 Abs. 1 des Gesetzes vom 23. Mai 1991 über
-die Verwaltungsrechtspflege).
+Das Amt nimmt durch die Kantonstierärztin oder den Kantonstierarzt Aufgaben und Entscheidungskompetenzen wahr, für die die kantonale Fachstelle
+im Bereich Tierschutz zuständig ist; seine Entscheide können bei der Direktion der Institutionen und der Land- und Forstwirtschaft mit Beschwerde angefochten werden (Art. 116 Abs. 1 des Gesetzes vom 23. Mai 1991 über die
+Verwaltungsrechtspflege).
 
 1
 
@@ -54,8 +57,8 @@ Art. 3
 Kommission für Tierversuche – Bildung
 1
 Die Mitglieder der Kommission für Tierversuche (die Kommission) sowie
-ihre Präsidentin oder ihr Präsident und ihre Vizepräsidentin oder ihr Vize präsident werden vom Staatsrat ernannt. Der Kommission gehören an:
-a) zwei Vertreterinnen oder Vertreter von Organisationen, deren statutari scher Zweck der Tierschutz ist;
+ihre Präsidentin oder ihr Präsident und ihre Vizepräsidentin oder ihr Vizepräsident werden vom Staatsrat ernannt. Der Kommission gehören an:
+a) zwei Vertreterinnen oder Vertreter von Organisationen, deren statutarischer Zweck der Tierschutz ist;
 b) zwei Wissenschaftlerinnen oder Wissenschaftler aus einer Hochschule
 oder aus der Tierversuche durchführenden Industrie;
 c) zwei Tierärztinnen oder Tierärzte, von denen mindestens eine oder einer Mitglied des Vereins Freiburger Tierärzte sein muss;
@@ -80,8 +83,8 @@ Die von der Kommission in Anwendung von Absatz 2 vorgeschlagenen
 Massnahmen sind für das Amt nicht bindend.
 4
 Die Kommission untersucht auf der Grundlage der Dokumente, die ihr in
-Anwendung von Artikel 13 Abs. 3 dieses Reglements übermittelt werden,
-ob das Experiment vorschriftsgemäss durchgeführt wurde. Sie teilt dem Amt
+Anwendung von Artikel 13 Abs. 3 dieses Reglements übermittelt werden, ob
+das Experiment vorschriftsgemäss durchgeführt wurde. Sie teilt dem Amt
 ihre Stellungnahme mit.
 
 2
@@ -90,10 +93,7 @@ ihre Stellungnahme mit.
 
 Tierschutzreglement
 
-1.2
-
-Zusammenarbeit mit Dritten und Koordination
-
+1.2 Zusammenarbeit mit Dritten und Koordination
 Art. 5
 Kantonspolizei
 1
@@ -114,12 +114,11 @@ Art. 6
 Beizug des Unterstützungsstabs für Landwirtschaftsbetriebe in
 Schwierigkeiten
 1
-Stellt die Fachstelle fest, dass Nutztiere aufgrund temporärer Schwierig keiten nicht tierschutzkonform gehalten werden, so zieht sie den in der
-kantonalen Landwirtschaftsgesetzgebung vorgesehenen Unterstützungsstab
-für Landwirtschaftsbetriebe in Schwierigkeiten (den Stab) bei.
+Stellt die Fachstelle fest, dass Nutztiere aufgrund temporärer Schwierigkeiten nicht tierschutzkonform gehalten werden, so zieht sie den in der kantonalen Landwirtschaftsgesetzgebung vorgesehenen Unterstützungsstab für Landwirtschaftsbetriebe in Schwierigkeiten (den Stab) bei.
 2
 Der Stab hat den Auftrag, die Halterin oder den Halter in Schwierigkeiten
-zu begleiten, damit eine tierschutzkonforme Tierhaltung rasch und nachhal tig wieder gewährleistet ist.
+zu begleiten, damit eine tierschutzkonforme Tierhaltung rasch und nachhaltig
+wieder gewährleistet ist.
 3
 Die bundesrechtlichen Bestimmungen über das unverzügliche behördliche
 Einschreiten bleiben vorbehalten.
@@ -131,7 +130,7 @@ Mitarbeit heranziehen, insbesondere:
 a) die Gemeinden;
 b) die Oberamtspersonen;
 c) das Amt für Landwirtschaft;
-d) das Amt für Wald, Wild und Fischerei, für Einsätze der Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher;
+d) das Amt für Wald und Natur, für Einsätze der Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher;
 e) die Kantonsapothekerin oder den Kantonsapotheker;
 f)
 das Naturhistorische Museum.
@@ -141,10 +140,12 @@ das Naturhistorische Museum.
 725.11
 
 Tierschutzreglement
+
+Die Mitarbeit der Gemeinden und der Oberamtspersonen wird nur subsidiär
+für Kontrollen oder punktuelle Aufgaben beantragt. Deren Ermessen bleibt
+vorbehalten.
 2
 
-Die Mitarbeit der Gemeinden und der Oberamtspersonen wird nur subsidiär für Kontrollen oder punktuelle Aufgaben beantragt. Deren Ermessen
-bleibt vorbehalten.
 2
 2.1
 
@@ -157,28 +158,26 @@ Verwaltungsmassnahmen, Bewilligungen und Kontrollen
 Das Amt ergreift die Verwaltungsmassnahmen und erteilt die Bewilligungen, die in der eidgenössischen Tierschutzgesetzgebung vorgesehen sind.
 2
 Die Verwaltungsmassnahmen und Bewilligungen können mit Bedingungen
-und Auflagen verbunden werden, die sich namentlich aus der Tierseuchen gesetzgebung ergeben.
+und Auflagen verbunden werden, die sich namentlich aus der Tierseuchengesetzgebung ergeben.
 3
-Das Amt kontrolliert selbst, ob die Bedingungen für die Bewilligungen
-eingehalten werden.
+Das Amt kontrolliert selbst, ob die Bedingungen für die Bewilligungen eingehalten werden.
 Art. 9
 Stellungnahmen im Baubereich
 1
 Im Rahmen des Verfahrens nach der Raumplanungs- und Baugesetzgebung
-gibt das Amt Stellungnahmen zu Baugesuchen ab in Zusammenhang mit
-Objekten, die in seinen Zuständigkeitsbereich fallen.
+gibt das Amt Stellungnahmen zu Baugesuchen ab in Zusammenhang mit Objekten, die in seinen Zuständigkeitsbereich fallen.
 Art. 10
+
 Kaution
-1
+
 In den im Bundesrecht vorgesehenen Fällen kann das Amt eine Kaution erheben. Der Betrag richtet sich nach der Art und der Zahl der Tiere.
 2
 Mit der Kaution können Kosten gedeckt werden, die für den Kanton aufgrund von Artikel 24 TSchG anfallen.
 3
 Die Kaution muss dem Amt als Bankgarantie geleistet werden.
-2.2
+1
 
-Tierversuche
-
+2.2 Tierversuche
 Art. 11
 Entscheidungsgewalt
 1
@@ -208,9 +207,11 @@ Begleitung der Experimente und Schlussprotokoll
 Das Amt informiert die Kommission über allfällige Verspätungen bei der
 Übertragung statistischer Daten der Forscher.
 2
-Es überprüft anhand des Schlussprotokolls (Formular C), ob im Experi ment die Bedingungen für die Bewilligungen eingehalten wurden.
+Es überprüft anhand des Schlussprotokolls (Formular C), ob im Experiment
+die Bedingungen für die Bewilligungen eingehalten wurden.
 3
-Es richtet das Schlussprotokoll jedes Experiments und seine Stellungnah me unverzüglich an die Kommission.
+Es richtet das Schlussprotokoll jedes Experiments und seine Stellungnahme
+unverzüglich an die Kommission.
 Art. 14
 Kommunikation
 1
@@ -228,46 +229,43 @@ Die Bewilligungsgesuche zur Wildtierhaltung müssen an das Amt gerichtet
 werden.
 2
 Sind die in der eidgenössischen Tierschutzgesetzgebung gestellten Bedingungen erfüllt, so muss die Gesuchstellerin oder der Gesuchsteller, um eine
-Haltungsbewilligung zu erhalten, dem Amt nachweisen, dass sie oder er
-eine Wildtierhaltung gewährleistet, die Dritte nicht gefährdet, und dass sie
-oder er gegebenenfalls über eine Bewilligung der für den Bau und die
-Raumplanung oder den Forstbereich zuständigen Behörde für ihre oder seine Einrichtungen verfügt.
+Haltungsbewilligung zu erhalten, dem Amt nachweisen, dass sie oder er eine
+Wildtierhaltung gewährleistet, die Dritte nicht gefährdet, und dass sie oder er
+gegebenenfalls über eine Bewilligung der für den Bau und die Raumplanung
+oder den Forstbereich zuständigen Behörde für ihre oder seine Einrichtungen
+verfügt.
 3
-Das Amt kann von der Gesuchstellerin oder vom Gesuchsteller alle zur
-Beurteilung nötigen Unterlagen verlangen.
-
+Das Amt kann von der Gesuchstellerin oder vom Gesuchsteller alle zur Beurteilung nötigen Unterlagen verlangen.
+4
+Die Bestimmungen der eidgenössischen und kantonalen Jagdgesetzgebung
+über die Haltung geschützter Wildtiere und die Zuständigkeit des Amts für
+Wald und Natur (WNA) in diesem Bereich bleiben vorbehalten. Das WNA
+und das Amt koordinieren ihr Vorgehen.
 5
 
 725.11
 
 Tierschutzreglement
-4
 
-Die Bestimmungen der eidgenössischen und kantonalen Jagdgesetzgebung
-über die Haltung geschützter Wildtiere und die Zuständigkeit des Amts für
-Wald, Wild und Fischerei (WaldA) in diesem Bereich bleiben vorbehalten.
-Das WaldA und das Amt koordinieren ihr Vorgehen.
 Art. 16
 Bewilligungsgesuche – Mitteilung von Bewilligungen
 1
-Das Amt bringt die erteilten Haltungsbewilligungen für Wildtiere folgenden Stellen zur Kenntnis:
+Das Amt bringt die erteilten Haltungsbewilligungen für Wildtiere folgenden
+Stellen zur Kenntnis:
 a) den Behörden der Gemeinde, auf deren Gebiet die Tiere gehalten werden;
 b) dem betreffenden Oberamt;
-c) dem Amt für Wald, Wild und Fischerei.
+c) dem Amt für Wald und Natur.
 Art. 17
 Bewilligungsgesuche – Änderung von Haltungsbedingungen
 1
-Wenn private oder gewerbsmässige Halterinnen oder Halter von Wildtie ren, für die sie über eine Haltungsbewilligung verfügen, beabsichtigen, die
-Haltungsbedingungen für ihre Tiere zu ändern, und die geplanten Änderungen den Rahmen ihrer Bewilligung überschreiten, müssen sie vorgängig das
-Amt informieren.
+Wenn private oder gewerbsmässige Halterinnen oder Halter von Wildtieren,
+für die sie über eine Haltungsbewilligung verfügen, beabsichtigen, die Haltungsbedingungen für ihre Tiere zu ändern, und die geplanten Änderungen
+den Rahmen ihrer Bewilligung überschreiten, müssen sie vorgängig das Amt
+informieren.
 2
 Das Amt prüft, ob eine neue Haltungsbewilligung oder eine Änderung der
-existierenden Bewilligung nötig ist, und fällt gegebenenfalls einen neuen
-Entscheid.
-2.4
-
-Bestandeskontrollen
-
+existierenden Bewilligung nötig ist, und fällt gegebenenfalls einen neuen Entscheid.
+2.4 Bestandeskontrollen
 Art. 18
 Tierbestandeskontrollen
 1
@@ -285,20 +283,17 @@ Art. 19
 Weisungen
 1
 Das Amt kann für die Führung der Tierbestandskontrollen Weisungen erteilen.
+2
+Es kann insbesondere anordnen, dass die Wildtiere gekennzeichnet und die
+Kennzeichen in der Tierbestandeskontrolle aufgeführt werden müssen.
 
 6
 
 725.11
 
 Tierschutzreglement
-2
 
-Es kann insbesondere anordnen, dass die Wildtiere gekennzeichnet und die
-Kennzeichen in der Tierbestandeskontrolle aufgeführt werden müssen.
-2.5
-
-Tiertransporte und Kontrolle der Ausbildungen
-
+2.5 Tiertransporte und Kontrolle der Ausbildungen
 Art. 20
 
 Tiertransporte – Erteilen der kantonalen Bewilligung für internationale Transporte
@@ -318,26 +313,26 @@ Kontrolle der Ausbildungen
 1
 Das Amt ist dafür zuständig, stichprobenweise die Absolvierung der im
 Bundesrecht geforderten Ausbildungen zum Schlachten, Betäuben und Entbluten von Schlachttieren zu kontrollieren.
-2.6
-
-Tierhandel und Werbung mit Tieren
-
+2.6 Tierhandel und Werbung mit Tieren
 Art. 23
 1
 Der Tierhandel und das Verwenden lebender Tiere zur Werbung bedürfen
 einer Bewilligung des Amts.
 2
+3
+
 Das Amt kann diese Bewilligungen an Bedingungen und Auflagen knüpfen.
-3
 Die Bestimmungen der Tierseuchengesetzgebung bleiben vorbehalten.
-3
 
-Zutrittsrecht und Verfahrenskosten
-
+3 Zutrittsrecht und Verfahrenskosten
 Art. 24
 Zutrittsrecht
 1
-Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beige zogenen Trägerschaften, sofern sie gemeinsam mit der Behörde auftreten.
+Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beigezogenen Trägerschaften, sofern sie gemeinsam mit der Behörde auftreten.
+Art. 25
+Kosten
+1
+Der Tarif der Kosten des Amts wird in einer besonderen Verordnung geregelt.
 
 7
 
@@ -345,14 +340,7 @@ Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beige zogene
 
 Tierschutzreglement
 
-Art. 25
-Kosten
-1
-Der Tarif der Kosten des Amts wird in einer besonderen Verordnung gere gelt.
-4
-
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 26
 Aufhebung bisherigen Rechts
 1
@@ -362,8 +350,8 @@ den Bereichen Milchproduktion und Milchverarbeitung (SGF
 913.5.21);
 b) der Beschluss vom 10. März 1998 über die Entschädigungen der Bieneninspektoren sowie die Gebühren und Taxen für die Verkehrsscheine
 für Bienen (SGF 914.14.26);
-c) der Beschluss vom 22. Mai 1962 betreffend die Massnahmen gegen
-die Bienenkrankheiten (SGF 914.14.31).
+c) der Beschluss vom 22. Mai 1962 betreffend die Massnahmen gegen die
+Bienenkrankheiten (SGF 914.14.31).
 Art. 27
 
 Änderungen bisherigen Rechts – Hygiene in Schwimm- und
@@ -381,7 +369,7 @@ Der Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung
 Art. 29
 Terminologische Anpassungen – Erlasse des Staatsrats
 1
-Die Terminologie in den folgenden Erlassen wird gemäss den Bestimmun gen im Anhang 1), der Bestandteil dieses Reglements ist, angepasst:
+Die Terminologie in den folgenden Erlassen wird gemäss den Bestimmungen im Anhang 1), der Bestandteil dieses Reglements ist, angepasst:
 1.
 Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF
 122.0.13);
@@ -390,6 +378,12 @@ Reglement vom 11. März 2008 über die Hundehaltung (SGF 725.31);
 3.
 Verordnung vom 1. Dezember 2003 über die auf Strassen beförderten
 gefährlichen Güter (SGF 781.82);
+4.
+Ausführungsbeschluss vom 10. April 1990 zur Stoffverordnung des
+Bundesrates (SGF 810.13);
+5.
+Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
+Bundes (SGF 810.14);
 1)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
@@ -400,11 +394,8 @@ Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
 Tierschutzreglement
 
-4.
-5.
 6.
 7.
-
 8.
 9.
 10.
@@ -422,14 +413,9 @@ Tierschutzreglement
 19.
 20.
 
-Ausführungsbeschluss vom 10. April 1990 zur Stoffverordnung des
-Bundesrates (SGF 810.13);
-Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
-Bundes (SGF 810.14);
 Vollziehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom 21.
 März 1969 über den Verkehr mit Giften (Giftgesetz) (SGF 818.11);
-Verordnung vom 21. Juni 2011 über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes (SGF
-821.0.61);
+Verordnung vom 21. Juni 2011 über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes (SGF 821.0.61);
 Beschluss vom 28. November 1995 über die Gebühren des Kantonalen
 Laboratoriums (SGF 821.30.16);
 Verordnung vom 1. Juli 2008 über das Personal für die Schlachttierund Fleischhygieneuntersuchungen (SGF 821.31.12);
@@ -448,7 +434,8 @@ Ausführungsbeschluss vom 9. Februar 1971 zur Bundesgesetzgebung
 über die Tierseuchen (SGF 914.10.11);
 Verordnung vom 11. Februar 2008 über die Entschädigungen der
 Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima (SGF 914.10.17);
-Verordnung vom 27. Dezember 1993 über das Sammeln und Verwerten von Abfällen als Tierfutter (SGF 914.10.511);
+Verordnung vom 27. Dezember 1993 über das Sammeln und Verwerten
+von Abfällen als Tierfutter (SGF 914.10.511);
 Verordnung vom 16. Dezember 2003 über die Aufsicht über die Tierund Pflanzenwelt und über die Jagd und die Fischerei (SGF 922.21);
 Ausführungsreglement vom 16. November 1992 zum Gesetz über die
 öffentlichen Gaststätten und den Tanz (SGF 952.11);
@@ -465,14 +452,14 @@ Art. 30
 Terminologische Anpassungen – Erlasse des Grossen Rates
 1
 Die Vollzugsorgane für die amtlichen Veröffentlichungen nehmen gemäss
-Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung
-der Erlasse (VEG) die nötigen terminologischen Anpassungen in folgenden
-Bestimmungen vor:
+Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung der
+Erlasse (VEG) die nötigen terminologischen Anpassungen in folgenden Bestimmungen vor:
 1.
 Gesetz vom 2. November 2006 über die Hundehaltung (SGF 725.3)
 ...
 2.
-Gesetz vom 9. Februar 2012 über die wirtschaftliche Landesversorgung (SGF 903.1)
+Gesetz vom 9. Februar 2012 über die wirtschaftliche Landesversorgung
+(SGF 903.1)
 ...
 3.
 Ausführungsgesetz vom 22. Mai 1997 zur Bundesgesetzgebung über
@@ -488,7 +475,6 @@ Dieses Reglement tritt am 1. Januar 2013 in Kraft.
 725.11
 
 Tierschutzreglement
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.12.2012
@@ -496,6 +482,9 @@ Beschluss
 08.04.2014
 08.04.2014
 19.08.2014
+02.04.2019
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -503,6 +492,9 @@ Abschnitt 2.6
 Art. 23
 Art. 25
 Art. 25
+Art. 7 Abs. 1, d)
+Art. 15 Abs. 4
+Art. 16 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -510,6 +502,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2013
@@ -517,6 +512,9 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.09.2014
+01.04.2019
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 2012_115
@@ -524,9 +522,15 @@ Quelle (ASF seit 2002)
 2014_039
 2014_039
 2014_064
+2019_023
+2019_023
+2019_023
 
 Inkrafttreten
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
 01.05.2014
 01.05.2014
 01.05.2014
@@ -534,6 +538,9 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2012_115
+2019_023
+2019_023
+2019_023
 2014_039
 2014_039
 2014_039
@@ -542,6 +549,9 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7 Abs. 1, d)
+Art. 15 Abs. 4
+Art. 16 Abs. 1, c)
 Abschnitt 2.6
 Art. 23
 Art. 25
@@ -553,9 +563,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Beschluss
 03.12.2012
+02.04.2019
+02.04.2019
+02.04.2019
 08.04.2014
 08.04.2014
 08.04.2014
