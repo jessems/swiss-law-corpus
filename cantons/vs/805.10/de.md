@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/99551/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/200054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Planung und die Finanzierung der
 Langzeitpflege
-vom 15.10.2014 (Stand 01.01.2015)
+vom 15.10.2014 (Stand 01.04.2019)
 
 Der Staatsrat des Kantons Wallis,
 eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
@@ -107,7 +107,8 @@ die Festlegung der fakturierbaren Kosten im Sinne von Artikel 22 der
 vorliegenden Verordnung;
 die Trennung der Kosten, die unter das KVG fallen, von den Kosten
 der anderen Leistungen;
-die buchhalterische und finanzielle Verwaltung der Pflegeheime, sozialmedizinischen Zentren und sonstigen Spitex-Organisationen;
+die buchhalterische und finanzielle Verwaltung der Pflegeheime,
+sozialmedizinischen Zentren und sonstigen Spitex-Organisationen;
 die administrativen, finanziellen und analytischen Statistiken der Leistungserbringer, die einen Restbeitrag, einen Anteil der öffentlichen
 Hand an der Akut- und Übergangspflege, einen Beitrag des Kantons
 an die Wartebetten im Spital sowie Subventionen erhalten, die auf der
@@ -402,6 +403,7 @@ Die versicherte Person oder ihr gesetzlicher Vertreter kann beim Leistungserbrin
 des für die Beteiligung massgebenden Vermögens verstanden.
 1
 
+Die versicherte Person hat ein Jahr nach dem Inkrafttreten der neuen Besteuerung Zeit, sein Recht geltend zu machen. *
 Die Bestimmung kann innerhalb 30 Tage nach dessen Bekanntgabe bei
 der Dienststelle für Gesundheitswesen beanstandet werden. Die Dienststelle für Gesundheitswesen entscheidet über die Beanstandung. Gegen diesen Entscheid kann innerhalb 30 nach dessen Bekanntgabe Tage beim
 Staatsrat Einsprache erhoben werden.
@@ -997,37 +999,47 @@ gleichzeitig mit dem Gesetz über die Langzeitpflege vom 14. September
 Änderungstabelle - Nach Beschluss
 Beschluss
 15.10.2014
+03.04.2019
 
 20
 
 Inkrafttreten
 01.01.2015
+01.04.2019
 
 Element
 Erlass
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 43/2014
+RO/AGS 2019-039
 
 805.10
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 18 Abs. 1
 
 Beschluss
 15.10.2014
+03.04.2019
 
 Inkrafttreten
 01.01.2015
+01.04.2019
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 43/2014
+RO/AGS 2019-039
 
 21

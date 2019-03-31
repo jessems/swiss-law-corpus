@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/99551/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/200054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la planification et le financement des
 soins de longue durée
-du 15.10.2014 (état 01.01.2015)
+du 15.10.2014 (état 01.04.2019)
 
 Le Conseil d'Etat du canton du Valais,
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
@@ -112,10 +112,10 @@ la séparation des coûts relevant de la LAMal et des coûts des autres
 prestations;
 la gestion comptable et financière des EMS, des CMS et des autres
 organisations de soins à domicile;
-die administrativen, finanziellen und analytischen Statistiken der Leistungserbringer, die einen Restbeitrag, einen Anteil der öffentlichen
-Hand an der Akut- und Übergangspflege, einen Beitrag des Kantons
-an die Wartebetten im Spital sowie Subventionen erhalten, die auf der
-kantonalen Gesetzgebung beruhen;
+les statistiques administratives, financières et analytiques des fournisseurs de soins bénéficiant de la contribution résiduelle, de la part des
+pouvoirs publics aux soins aigus et de transition, de contribution du
+canton pour les lits d’attente hospitaliers ainsi que des subventions
+basées sur la législation cantonale;
 
 805.10
 e)
@@ -420,6 +420,7 @@ En cas de modification notable de la fortune déterminant son taux de participat
 pour cent de la fortune déterminant la participation.
 1
 
+L'assuré dispose d'une année depuis l'entrée en force de la nouvelle taxation pour faire valoir son droit. *
 La détermination peut faire l'objet d'une réclamation dans les 30 jours dès
 sa notification auprès du Service de la santé publique. Le Service de la
 santé publique rend sa décision sur réclamation qui peut faire l'objet d'un
@@ -457,18 +458,18 @@ b)
 c)
 d)
 
+8
+
 les EMS figurant sur la liste cantonale;
 les structures de soins de jour ou de nuit;
 les organisations de soins et d'aide à domicile;
 les infirmières et infirmiers admis.
 
+805.10
 Le Conseil d'Etat, après avoir entendu les fournisseurs de soins, détermine annuellement, par voie d'arrêté, les coûts facturables, pour chaque
 catégorie de fournisseurs de soins.
 2
 
-8
-
-805.10
 La contribution résiduelle des pouvoirs publics représente la différence
 entre les coûts facturables, le financement des assureurs-maladie (contribution AOS) et la participation des assurés.
 3
@@ -522,12 +523,12 @@ personnel de manière compréhensible et justifiable, entre "soins relevant
 de la LAMal" et "soins ne relevant pas de LAMal et encadrement".
 2
 
-Le plan comptable financier et analytique des EMS est soumis à l'approbation du département. Les EMS tiennent une comptabilité analytique d'exploitation.
-3
-
 9
 
 805.10
+Le plan comptable financier et analytique des EMS est soumis à l'approbation du département. Les EMS tiennent une comptabilité analytique d'exploitation.
+3
+
 La part cantonale des contributions résiduelles est payée aux EMS par
 acomptes, à la fin de chaque trimestre.
 4
@@ -577,17 +578,17 @@ Le plan comptable financier et analytique des organisations de soins et
 d'aide à domicile est soumis à l'approbation du département. Les organisations de soins et d'aide à domicile tiennent une comptabilité analytique d'exploitation.
 3
 
+10
+
+805.10
 La part cantonale des contributions résiduelles est payée aux centres médico-sociaux (CMS) par acomptes, à la fin de chaque trimestre. Le paiement des contributions résiduelles aux autres organisations de soins et
 d'aide à domicile est réglé à l'article 28.
 4
 
 5
 
-10
-
 Les CMS transmettent annuellement au département un décompte final.
 
-805.10
 Le paiement de la part communale des contributions résiduelles est
 convenu avec les communes.
 6
@@ -639,6 +640,9 @@ Pour les assurés valaisans pris en charge hors canton, le canton refacture
 sa part à la commune de domicile de l'assuré.
 1
 
+11
+
+805.10
 Art. 30
 
 Soins dispensés à des assurés non domiciliés en Valais
@@ -648,9 +652,6 @@ du canton de domicile de l'assuré. Les fournisseurs de soins conviennent
 avec les pouvoirs publics concernés les modalités.
 1
 
-11
-
-805.10
 4 Financement des soins aigus et de transition
 Art. 31
 
@@ -693,6 +694,9 @@ de soins et d'aide à domicile et les infirmières et infirmiers admis qui se r�
 l'assurance obligatoire des soins et par les pouvoirs publics durant deux semaines au plus conformément à l'article 25a alinéa 2 LAMal.
 1
 
+12
+
+805.10
 Des forfaits sont convenus entre les assureurs-maladie et les fournisseurs
 de prestations.
 2
@@ -701,9 +705,6 @@ La part des pouvoirs publics se monte à 55 pour cent au moins. Le
 Conseil d'Etat fixe cette part pour les assurés domiciliés en Valais, conformément aux dispositions fédérales.
 3
 
-12
-
-805.10
 La part des pouvoirs publics aux soins aigus et de transition est répartie à
 raison de 70 pour cent à la charge du canton et 30 pour cent à la charge
 des communes. La répartition entre les communes est basée sur le domicile de l'assuré. Les communes peuvent toutefois convenir d'autres critères.
@@ -745,12 +746,12 @@ des assurés durant les 40 premiers jours pour les soins dispensés dans les
 lits d'attente hospitaliers. Dès le 41ème jour, les hôpitaux appliquent les barèmes de l'article 19 LSLD.
 5
 
-Pour les lits d'attente hospitaliers en psychiatrie, il n'y a pas de participation des assurés.
-6
-
 13
 
 805.10
+Pour les lits d'attente hospitaliers en psychiatrie, il n'y a pas de participation des assurés.
+6
+
 6 Subventions aux établissements et institutions de soins de
 longue durée
 6.1 Généralités
@@ -782,6 +783,9 @@ aux dépenses d'exploitation retenues portant sur les lits de court séjour, la
 formation des stagiaires et apprentis du secteur des soins et sur les dépenses de soins ne relevant pas de la LAMal.
 1
 
+14
+
+805.10
 Art. 37
 
 Organisations de soins et d'aide à domicile
@@ -794,9 +798,6 @@ avec le mandat de prestations. L'excédent de dépenses retenues est déterminé
 entre les différentes régions. Le solde est pris en charge par les communes.
 1
 
-14
-
-805.10
 Pour les cas ne relevant pas des mandats de prestations, le département
 détermine si ces prestations peuvent être prises en charge par les organisations de soins et d'aide à domicile et fixe les modalités financières y relatives.
 2
@@ -831,6 +832,9 @@ planification sanitaire à hauteur de 20 pour cent des frais retenus.
 Les EMS bénéficient, pour leurs dépenses d'investissements, des subventions cantonales à partir d'un montant de 500'000 francs par projet.
 2
 
+15
+
+805.10
 Le solde des dépenses d'investissements non subventionnées et les dépenses d'investissements inférieures à 500'000 francs peuvent être activées au bilan et amorties annuellement selon les directives du département
 concernant la gestion financière des EMS.
 3
@@ -843,9 +847,6 @@ Les communes sont libres d'allouer un subventionnement complémentaire
 aux dépenses d'investissements.
 5
 
-15
-
-805.10
 La subvention du canton est augmentée au prorata de la subvention communale. La subvention totale du canton ne peut excéder 30 pour cent des
 frais retenus.
 6
@@ -885,6 +886,9 @@ frais retenus.
 Le département définit dans une directive le mode de calcul des frais retenus au subventionnement cantonal.
 7
 
+16
+
+805.10
 6.4 Autres établissements ou institutions de soins de longue durée et
 projets pilotes
 Art. 42
@@ -895,9 +899,6 @@ Le canton peut participer aux dépenses retenues des autres établissements ou i
 régi par d'autres dispositions légales spécifiques.
 1
 
-16
-
-805.10
 Le taux et les modalités de subventionnement sont arrêtés par le Conseil
 d'Etat, sur proposition du département, dans le cadre de ses compétences
 financières et du budget.
@@ -936,6 +937,9 @@ Les procédures budgétaires des établissements et institutions sanitaires
 sont précisées dans des directives du département.
 1
 
+17
+
+805.10
 Art. 45
 
 Eventuels budgets supplémentaires
@@ -946,9 +950,6 @@ sanitaires subventionnés peuvent demander en cours d'exercice, au département,
 Conseil selon les procédures en vigueur.
 1
 
-17
-
-805.10
 7 Organisations faitières
 Art. 46
 1
@@ -978,6 +979,9 @@ Les statuts des organisations faîtières définissent en particulier les obliga
 faîtières, associations régionales de communes, associations professionnelles, assureurs, syndicats, représentation des patients, etc.).
 6
 
+18
+
+805.10
 8 Dispositions diverses et finales
 Art. 47
 
@@ -992,9 +996,6 @@ Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime 
 ne respecteraient pas la loi, les ordonnances ou les directives du départe ment.
 2
 
-18
-
-805.10
 Art. 48
 
 Voies de droit
@@ -1024,13 +1025,6 @@ La présente ordonnance sera publiée au Bulletin officiel et entrera en vigueur
 
 Tableau des modifications par date de décision
 Décision
-15.10.2014
-
-20
-
-Entrée en
-vigueur
-01.01.2015
 
 Elément
 
@@ -1038,12 +1032,29 @@ Modification
 
 Source publication
 
+15.10.2014
+
+Entrée en
+vigueur
+01.01.2015
+
 Acte législatif
+
+BO/Abl. 43/2014
+
+03.04.2019
+
+01.04.2019
+
+Art. 18 al. 1
 
 première
 version
+modifié
 
-BO/Abl. 43/2014
+20
+
+RO/AGS 2019-039
 
 805.10
 
@@ -1060,13 +1071,21 @@ Entrée en
 vigueur
 01.01.2015
 
+Art. 18 al. 1
+
+03.04.2019
+
+01.04.2019
+
 Modification
 
 Source publication
 
 première
 version
+modifié
 
 BO/Abl. 43/2014
+RO/AGS 2019-039
 
 21
