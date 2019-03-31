@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "fr"
-version: "2015-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/5714/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/6329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant l'examen d'aptitude pour chasseurs
 
-du 10.05.1999 (version entrée en vigueur le 01.02.2015)
+du 10.05.1999 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -61,7 +61,7 @@ Arrête:
 
 <sup>1</sup> Il est institué une commission d'examen dont les compétences et attributions sont fixées par le présent règlement et ses dispositions d'application.
 
-<sup>2</sup> La commission d'examen est composée d'un représentant du Service des forêts et de la faune (ci-après: le Service), qui la préside, et de cinq autres membres représentant les chasseurs, les formateurs des candidats et les gardes-faune, qui sont nommés par la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
+<sup>2</sup> La commission d'examen est composée d'un représentant du Service des forêts et de la nature (ci-après: le Service), qui la préside, et de cinq autres membres représentant les chasseurs, les formateurs des candidats et les gardes-faune, qui sont nommés par la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
 
 <sup>3</sup> Les membres de la commission d'examen touchent les indemnités fixées pour les membres des commissions de l'administration de l'Etat. Ils sont liés par le secret de fonction, notamment en ce qui concerne l'examen et les candidats; cette obligation subsiste après la cessation de fonction.
 
@@ -234,16 +234,16 @@ BL/AGS 1999 f 133 / d 136
 | 26.04.2000 | Art. 23 | modifié | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
 | 14.11.2002 | Art. 5 | modifié | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 5 | modifié | 01.01.2003 | 2003_054 |
-| 08.04.2003 | Art. 6 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 8 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 9 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 11 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 14 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 17 | modifié | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 19 | modifié | 01.01.2003 | 2003_054 (d) |
+| 08.04.2003 | Art. 6 | modifié | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 8 | modifié | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 9 | modifié | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 11 | modifié | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 17 | modifié | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 19 | modifié | 01.01.2003 | 2003_054 |
 | 16.12.2003 | Art. 5 | modifié | 01.01.2004 | 2003_188 |
 | 20.01.2015 | Art. 9 | modifié | 01.02.2015 | 2015_008 |
 | 20.01.2015 | Art. 12 | modifié | 01.02.2015 | 2015_008 |
+| 02.04.2019 | Art. 5 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -256,18 +256,18 @@ BL/AGS 1999 f 133 / d 136
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 5 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
-| Art. 6 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
-| Art. 8 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 5 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 6 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 8 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 9 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 9 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | modifié | 20.01.2015 | 01.02.2015 | 2015_008 |
 | Art. 10 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 11 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 11 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 12 | modifié | 20.01.2015 | 01.02.2015 | 2015_008 |
 | Art. 13 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 14 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
 | Art. 15 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
 | Art. 16 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 17 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
-| Art. 19 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 17 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 19 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 23 | modifié | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
