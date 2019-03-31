@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.114"
 title: "Verordnung ILFD über die Bekämpfung des Asiatischen Laubholzbockkäfers"
 lang: "fr"
-version: "2015-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/5685/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/5989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF instituant des mesures de lutte contre le capricorne asiatique
 
-du 04.02.2015 (version entrée en vigueur le 01.02.2015)
+du 04.02.2015 (version entrée en vigueur le 01.04.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -51,9 +51,9 @@ Adopte ce qui suit:
 
 <sup>1</sup> Le Service phytosanitaire cantonal assure la mise en œuvre des mesures ordonnées par l'Office fédéral de l'agriculture et l'Office fédéral de l'environnement. Il ordonne, le cas échéant, des mesures de lutte complémentaires.
 
-<sup>2</sup> La mise en œuvre des mesures hors forêt incombe au Service phytosanitaire cantonal. En forêt, leur mise en œuvre incombe au Service des forêts et de la faune.
+<sup>2</sup> La mise en œuvre des mesures hors forêt incombe au Service phytosanitaire cantonal. En forêt, leur mise en œuvre incombe au Service des forêts et de la nature.
 
-<sup>3</sup> Le Service phytosanitaire cantonal et le Service des forêts et de la faune agissent de manière coordonnée et concertée, en étroite collaboration avec les communes et les personnes propriétaires d'un bien foncier concernées.
+<sup>3</sup> Le Service phytosanitaire cantonal et le Service des forêts et de la nature agissent de manière coordonnée et concertée, en étroite collaboration avec les communes et les personnes propriétaires d'un bien foncier concernées.
 
 ###### Art. 2 Zones délimitées et plantes hôtes prioritaires
 
@@ -73,7 +73,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> Le plan de situation indiquant les différentes zones et la liste des plantes hôtes prioritaires sont disponibles sur le guichet cartographique cantonal ainsi qu'auprès des communes concernées.
 
-<sup>2</sup> Ils sont également publiés sur les sites Internet du Service phytosanitaire cantonal et du Service des forêts et de la faune.
+<sup>2</sup> Ils sont également publiés sur les sites Internet du Service phytosanitaire cantonal et du Service des forêts et de la nature.
 
 ###### Art. 4 Mesures de lutte et de prévention dans la zone noyau
 
@@ -155,9 +155,15 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.02.2015 | Acte | acte de base | 01.02.2015 | 2015_012 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 3 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.02.2015 | 01.02.2015 | 2015_012 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

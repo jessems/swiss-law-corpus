@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.114"
 title: "Verordnung ILFD über die Bekämpfung des Asiatischen Laubholzbockkäfers"
 lang: "de"
-version: "2015-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/5685/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/5989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Bekämpfung des Asiatischen Laubholzbockkäfers
 
-vom 04.02.2015 (Fassung in Kraft getreten am 01.02.2015)
+vom 04.02.2015 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -51,9 +51,9 @@ beschliesst:
 
 <sup>1</sup> Der kantonale Pflanzenschutzdienst sorgt für die Umsetzung der Massnahmen, die vom Bundesamt für Landwirtschaft und vom Bundesamt für Umwelt angeordnet wurden. Er ordnet gegebenenfalls zusätzliche Bekämpfungsmassnahmen an.
 
-<sup>2</sup> Ausserhalb des Waldes ist der kantonale Pflanzenschutzdienst für die Umsetzung der Massnahmen zuständig. Im Wald ist das Amt für Wald, Wild und Fischerei für ihre Umsetzung zuständig.
+<sup>2</sup> Ausserhalb des Waldes ist der kantonale Pflanzenschutzdienst für die Umsetzung der Massnahmen zuständig. Im Wald ist das Amt für Wald und Natur für ihre Umsetzung zuständig.
 
-<sup>3</sup> Der kantonale Pflanzenschutzdienst und das Amt für Wald, Wild und Fischerei gehen in enger Zusammenarbeit mit den Gemeinden und den betroffenen Grundeigentümerinnen und -eigentümern koordiniert und aufeinander abgestimmt vor.
+<sup>3</sup> Der kantonale Pflanzenschutzdienst und das Amt für Wald und Natur gehen in enger Zusammenarbeit mit den Gemeinden und den betroffenen Grundeigentümerinnen und -eigentümern koordiniert und aufeinander abgestimmt vor.
 
 ###### Art. 2 Abgegrenzte Gebiete und Hauptwirtspflanzen
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>1</sup> Der Übersichtsplan mit den verschiedenen Zonen und die Liste der Hauptwirtspflanzen stehen auf dem Geoportal des Kantons Freiburg und bei den betroffenen Gemeinden zur Verfügung.
 
-<sup>2</sup> Sie werden zudem auf den Websites des kantonalen Pflanzenschutzdienstes und des Amts für Wald, Wild und Fischerei veröffentlicht.
+<sup>2</sup> Sie werden zudem auf den Websites des kantonalen Pflanzenschutzdienstes und des Amts für Wald und Natur veröffentlicht.
 
 ###### Art. 4 Bekämpfungs- und Präventionsmassnahmen in der Kernzone
 
@@ -155,9 +155,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.02.2015 | Erlass | Grunderlass | 01.02.2015 | 2015_012 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.02.2015 | 01.02.2015 | 2015_012 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
