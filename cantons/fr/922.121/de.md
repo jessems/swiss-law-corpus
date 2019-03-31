@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "922.121"
 title: "Verordnung über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/27858/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5962"
 format: "pdf"
 ---
 
 922.121
-Verordnung
-vom 26. Mai 1999
+Verordnung über die Teilprüfungen der Fähigkeitsprüfung
+für die Jagd und die Bedingungen für den Prüfungserfolg
+vom 26.05.1999 (Fassung in Kraft getreten am 01.04.2019)
 
-über die Teilprüfungen der Fähigkeitsprüfung für die Jagd
-und die Bedingungen für den Prüfungserfolg
 Die Direktion des Innern und der Landwirtschaft 1)
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
@@ -62,15 +61,14 @@ Treffer: gekipptes vorderes Segment (Kopf) und/oder mittleres
 Segment.
 
 b) Ziel «Tontauben» (Standard-Tontauben):
+–
+
+frei eingestellte, unvorhersehbare Wurfbahn;
 1
 
 Prüfung für Jäger, Teilprüfungen und Bedingungen – V
 
 922.121
-
-–
-
-frei eingestellte, unvorhersehbare Wurfbahn;
 
 –
 
@@ -138,14 +136,14 @@ Die Kandidatin oder der Kandidat muss präparierte Tiere erkennen
 Das Ansprechen des Wildes ergibt eine Wertung von höchstens 4
 Punkten.
 c) Schätzen von Entfernungen
+Die Kandidatin oder der Kandidat muss die Entfernungen schätzen,
+in denen präparierte Tiere aufgestellt sind (von 10 bis 200 m), mit
 2
 
 Prüfung für Jäger, Teilprüfungen und Bedingungen – V
 
 922.121
 
-Die Kandidatin oder der Kandidat muss die Entfernungen schätzen,
-in denen präparierte Tiere aufgestellt sind (von 10 bis 200 m), mit
 einer zulässigen Abweichung von 10 % bis 50 m und von 15 % für
 Distanzen über 50 m. Das Schätzen von Entfernungen kann auch
 unter Verwendung von Tier-Silhouetten durchgeführt werden.
@@ -163,6 +161,7 @@ Art. 2
 ...
 Art. 3
 1 Das Amt für Wald und Natur (das Amt) bietet die Kandidatinnen und
+
 Kandidaten zu diesen Prüfungen auf und ernennt die Prüfenden und die
 Expertinnen und Experten nach Beratung der Prüfungskommission.
 2 Die Kandidatinnen und Kandidaten müssen sich an die Weisungen des
@@ -181,15 +180,17 @@ gegen Barzahlung im Stand abgegeben.
 3 ...
 
 Art. 5
-1 Die Prüfungen müssen in der für jeden Posten angegebenen Zeit
+Die Prüfungen müssen in der für jeden Posten angegebenen Zeit
 absolviert werden. Die Expertinnen und Experten können eine Zeitlimite
+vorschreiben, wenn die Kandidatin oder der Kandidat den Schuss oder die
+1
+
 3
 
 Prüfung für Jäger, Teilprüfungen und Bedingungen – V
 
 922.121
 
-vorschreiben, wenn die Kandidatin oder der Kandidat den Schuss oder die
 Beantwortung von Fragen lange hinauszögert. Wird die gesetzte Frist nicht
 eingehalten, gilt der Schuss als gefehlt oder die Frage als nicht beantwortet.
 2 Jeder abgefeuerte Schuss zählt bei der Festlegung des Resultats, auch
@@ -223,7 +224,6 @@ gegengezeichnet wird.
 der Tiere müssen von der Kandidatin oder vom Kandidaten unterzeichnet
 werden. Die Ergebnisse werden der Kandidatin oder dem Kandidaten nicht
 am Prüfungsort mitgeteilt.
-
 Art. 9
 Die praktische Prüfung gilt als bestanden, wenn die Kandidatin oder der
 Kandidat die Mindestanforderung sowohl für die Schiessprüfung als auch
@@ -272,6 +272,7 @@ oder eines Teils der Hegearbeit, die von der Kandidatin oder vom
 Kandidaten geleistet wurde, zur Folge haben.
 3. Die theoretische Teilprüfung
 Art. 14
+
 1 Die theoretische Teilprüfung umfasst die Disziplinen nach Artikel 12 des
 
 Reglements vom 10. Mai 1999 über die Fähigkeitsprüfung für die Jagd.
@@ -388,3 +389,435 @@ Art. 21
 aufgenommen und im Sonderdruck herausgegeben.
 
 8
+
+Prüfung für Jäger, Teilprüfungen und Bedingungen – V
+
+922.121
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+26.05.1999
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+23.11.2001
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+01.03.2004
+30.03.2006
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+22.06.2007
+15.10.2008
+10.02.2011
+10.02.2011
+10.02.2011
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+02.04.2019
+
+Berührtes Element
+Erlass
+Titel 1
+Art.1
+Art.2
+Art.4
+Art.9
+Titel 4
+Art.15
+Art.18
+Art.19
+Art.19a
+Art.1
+Art.3
+Art.7
+Art.11
+Art.12
+Art.13
+Art.14
+Art.19
+Art.19a
+Art.1
+Art.19a
+Art.15
+Art.17
+Art.18
+Art.18a
+Art.19a
+Art.18a
+Art.1
+Art.1
+Art.9
+Art.14
+Art.1
+Art.8
+Art.10
+Art.14
+Art.15
+Art.19a
+Art.3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+Inkrafttreten
+01.06.1999
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.04.2004
+01.05.2006
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.01.2009
+10.02.2011
+10.02.2011
+10.02.2011
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.04.2019
+
+Quelle (ASF seit 2002)
+BL/AGS 1999 f 151 / d 152
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2001 f 626 / d 637
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2004_037
+2006_030
+2007_062
+2007_062
+2007_062
+2007_062
+2007_062
+2007_062a
+2008_113
+2011_010
+2011_010
+2011_010
+2015_009
+2015_009
+2015_009
+2015_009
+2015_009
+2015_009
+2019_023
+
+Beschluss
+26.05.1999
+05.05.2000
+
+Inkrafttreten
+01.06.1999
+01.06.2000
+
+Quelle (ASF seit 2002)
+BL/AGS 1999 f 151 / d 152
+BL/AGS 2000 f 244 / d 234
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Titel 1
+
+Änderungstyp
+Grunderlass
+geändert
+
+9
+
+Prüfung für Jäger, Teilprüfungen und Bedingungen – V
+Berührtes Element
+Art.1
+Art.1
+Art.1
+Art.1
+Art.1
+Art.1
+Art.2
+Art.3
+Art.3
+Art.4
+Art.7
+Art.8
+Art.9
+Art.9
+Art.10
+Art.11
+Art.12
+Art.13
+Art.14
+Art.14
+Art.14
+Titel 4
+Art.15
+Art.15
+Art.15
+Art.17
+Art.18
+Art.18
+Art.18a
+Art.18a
+Art.19
+Art.19
+Art.19a
+Art.19a
+Art.19a
+Art.19a
+Art.19a
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+
+Beschluss
+05.05.2000
+23.11.2001
+01.03.2004
+15.10.2008
+10.02.2011
+21.01.2015
+05.05.2000
+08.04.2003
+02.04.2019
+05.05.2000
+08.04.2003
+21.01.2015
+05.05.2000
+10.02.2011
+21.01.2015
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+10.02.2011
+21.01.2015
+05.05.2000
+05.05.2000
+16.05.2007
+21.01.2015
+16.05.2007
+05.05.2000
+16.05.2007
+16.05.2007
+22.06.2007
+05.05.2000
+08.04.2003
+05.05.2000
+08.04.2003
+30.03.2006
+16.05.2007
+21.01.2015
+
+Inkrafttreten
+01.06.2000
+01.01.2002
+01.04.2004
+01.01.2009
+10.02.2011
+01.02.2015
+01.06.2000
+01.01.2003
+01.04.2019
+01.06.2000
+01.01.2003
+01.02.2015
+01.06.2000
+10.02.2011
+01.02.2015
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+10.02.2011
+01.02.2015
+01.06.2000
+01.06.2000
+01.06.2007
+01.02.2015
+01.06.2007
+01.06.2000
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2000
+01.01.2003
+01.06.2000
+01.01.2003
+01.05.2006
+01.06.2007
+01.02.2015
+
+922.121
+Quelle (ASF seit 2002)
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2001 f 626 / d 637
+2004_037
+2008_113
+2011_010
+2015_009
+BL/AGS 2000 f 244 / d 234
+2003_054
+2019_023
+BL/AGS 2000 f 244 / d 234
+2003_054
+2015_009
+BL/AGS 2000 f 244 / d 234
+2011_010
+2015_009
+2003_054
+2003_054
+2003_054
+2003_054
+2011_010
+2015_009
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+2007_062
+2015_009
+2007_062
+BL/AGS 2000 f 244 / d 234
+2007_062
+2007_062
+2007_062a
+BL/AGS 2000 f 244 / d 234
+2003_054
+BL/AGS 2000 f 244 / d 234
+2003_054
+2006_030
+2007_062
+2015_009
+
+10

@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "922.121"
 title: "Verordnung über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg"
 lang: "fr"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/27858/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5962"
 format: "pdf"
 ---
 
 922.121
-Ordonnance
-du 26 mai 1999
+Ordonnance concernant les épreuves et les conditions de
+réussite de l’examen d’aptitude pour chasseurs
+du 26.05.1999 (version entrée en vigueur le 01.04.2019)
 
-concernant les épreuves et les conditions de réussite de
-l’examen d’aptitude pour chasseurs
 La Direction de l’intérieur et de l’agriculture 1)
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
@@ -63,12 +62,6 @@ Doublés : pas autorisés ;
 Touchés : segment avant (tête) et/ou segment central tombé.
 
 b) Cibles « pigeons d’argile » (plateaux standard)
-1
-
-Examen pour chasseurs, épreuves et conditions de réussite – O
-
-922.121
-
 –
 
 Trajectoires variées imprévisibles ;
@@ -76,6 +69,11 @@ Trajectoires variées imprévisibles ;
 –
 
 Lancer des plateaux sur ordre du tireur ;
+1
+
+Examen pour chasseurs, épreuves et conditions de réussite – O
+
+922.121
 
 –
 –
@@ -138,16 +136,15 @@ L’identification des animaux donne droit à 4 points au maximum.
 c) Estimation de distances
 Le candidat doit estimer les distances auxquelles des animaux sont
 placés (de 10 à 200 mètres), avec un écart de 10 % jusqu’à 50
-
+mètres et de 15 % au-delà. L’estimation des distances peut aussi se
+faire sur des silhouettes d’animaux.
+L’estimation des distances donne droit à 4 points au maximum.
 2
 
 Examen pour chasseurs, épreuves et conditions de réussite – O
 
 922.121
 
-mètres et de 15 % au-delà. L’estimation des distances peut aussi se
-faire sur des silhouettes d’animaux.
-L’estimation des distances donne droit à 4 points au maximum.
 Exigence minimale : chaque réponse correcte donne droit à 0,5 ou 1
 point. L’exigence minimale pour avoir réussi le parcours de chasse est
 un minimum de 2 points par discipline (a, b et c).
@@ -183,21 +180,18 @@ comme non réussi ou la question comme non résolue.
 2 Tout coup de feu parti est pris en considération dans le calcul du résultat,
 même s’il s’agit d’une erreur de manipulation ou que l’arme soit
 défectueuse ou déréglée. Pour les ratés, l’expert du tir est compétent.
-
+Art. 6
+En cas de force majeure (très mauvaise visibilité, etc.), les personnes qui
+organisent les épreuves peuvent les interrompre en tout temps. Les résultats
+obtenus jusqu’au moment de l’interruption restent acquis au candidat.
 3
 
 Examen pour chasseurs, épreuves et conditions de réussite – O
 
 922.121
 
-Art. 6
-En cas de force majeure (très mauvaise visibilité, etc.), les personnes qui
-organisent les épreuves peuvent les interrompre en tout temps. Les résultats
-obtenus jusqu’au moment de l’interruption restent acquis au candidat.
 Art. 7
-1 Toute fraude ou tentative
-
-de fraude entraîne l’annulation des résultats
+1 Toute fraude ou tentative de fraude entraîne l’annulation des résultats
 obtenus et l’exclusion du candidat.
 2 Il en va de même pour le candidat qui contrevient gravement aux mesures
 de sécurité durant les épreuves de tir.
@@ -211,8 +205,8 @@ qui est signée par le candidat et contresignée par l’expert.
 2 Les réponses données à l’estimation de distances et à l’identification
 d’animaux doivent être signées par le candidat. Les résultats ne sont pas
 indiqués sur place au candidat.
-
 Art. 9
+
 Les épreuves pratiques sont réussies lorsque les exigences minimales
 requises pour l’épreuve de tir et le parcours de chasse sont remplies et que
 le candidat a obtenu un minimum de 16 points pour l’ensemble des
@@ -368,3 +362,444 @@ Art. 21
 et imprimée en livrets.
 
 7
+
+Examen pour chasseurs, épreuves et conditions de réussite – O
+
+922.121
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+Type de modification
+
+26.05.1999
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+05.05.2000
+23.11.2001
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+01.03.2004
+30.03.2006
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+16.05.2007
+22.06.2007
+15.10.2008
+10.02.2011
+10.02.2011
+10.02.2011
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+02.04.2019
+
+Acte
+Titre I
+Art.1
+Art.2
+Art.4
+Art.9
+Titre IV
+Art.15
+Art.18
+Art.19
+Art.19a
+Art.1
+Art.3
+Art.7
+Art.11
+Art.12
+Art.13
+Art.14
+Art.19
+Art.19a
+Art.1
+Art.19a
+Art.15
+Art.17
+Art.18
+Art.18a
+Art.19a
+Art.18a
+Art.1
+Art.1
+Art.9
+Art.14
+Art.1
+Art.8
+Art.10
+Art.14
+Art.15
+Art.19a
+Art.3
+
+acte de base
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+Entrée en
+vigueur
+01.06.1999
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.06.2000
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.04.2004
+01.05.2006
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2007
+01.01.2009
+10.02.2011
+10.02.2011
+10.02.2011
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.04.2019
+
+Source (ROF depuis 2002)
+BL/AGS 1999 f 151 / d 152
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2001 f 626 / d 637
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2003_054
+2004_037
+2006_030
+2007_062
+2007_062
+2007_062
+2007_062
+2007_062
+2007_062a
+2008_113
+2011_010
+2011_010
+2011_010
+2015_009
+2015_009
+2015_009
+2015_009
+2015_009
+2015_009
+2019_023
+
+Tableau des modifications – Par article
+Elément touché
+
+Type de modification Adoption
+
+Acte
+
+acte de base
+
+26.05.1999
+
+Entrée en
+vigueur
+01.06.1999
+
+Source (ROF depuis 2002)
+BL/AGS 1999 f 151 / d 152
+
+8
+
+Examen pour chasseurs, épreuves et conditions de réussite – O
+Elément touché
+
+Type de modification Adoption
+
+Titre I
+Art.1
+Art.1
+Art.1
+Art.1
+Art.1
+Art.1
+Art.2
+Art.3
+Art.3
+Art.4
+Art.7
+Art.8
+Art.9
+Art.9
+Art.10
+Art.11
+Art.12
+Art.13
+Art.14
+Art.14
+Art.14
+Titre IV
+Art.15
+Art.15
+Art.15
+Art.17
+Art.18
+Art.18
+Art.18a
+Art.18a
+Art.19
+Art.19
+Art.19a
+Art.19a
+Art.19a
+Art.19a
+Art.19a
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+
+05.05.2000
+05.05.2000
+23.11.2001
+01.03.2004
+15.10.2008
+10.02.2011
+21.01.2015
+05.05.2000
+08.04.2003
+02.04.2019
+05.05.2000
+08.04.2003
+21.01.2015
+05.05.2000
+10.02.2011
+21.01.2015
+08.04.2003
+08.04.2003
+08.04.2003
+08.04.2003
+10.02.2011
+21.01.2015
+05.05.2000
+05.05.2000
+16.05.2007
+21.01.2015
+16.05.2007
+05.05.2000
+16.05.2007
+16.05.2007
+22.06.2007
+05.05.2000
+08.04.2003
+05.05.2000
+08.04.2003
+30.03.2006
+16.05.2007
+21.01.2015
+
+Entrée en
+vigueur
+01.06.2000
+01.06.2000
+01.01.2002
+01.04.2004
+01.01.2009
+10.02.2011
+01.02.2015
+01.06.2000
+01.01.2003
+01.04.2019
+01.06.2000
+01.01.2003
+01.02.2015
+01.06.2000
+10.02.2011
+01.02.2015
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+10.02.2011
+01.02.2015
+01.06.2000
+01.06.2000
+01.06.2007
+01.02.2015
+01.06.2007
+01.06.2000
+01.06.2007
+01.06.2007
+01.06.2007
+01.06.2000
+01.01.2003
+01.06.2000
+01.01.2003
+01.05.2006
+01.06.2007
+01.02.2015
+
+922.121
+
+Source (ROF depuis 2002)
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2001 f 626 / d 637
+2004_037
+2008_113
+2011_010
+2015_009
+BL/AGS 2000 f 244 / d 234
+2003_054
+2019_023
+BL/AGS 2000 f 244 / d 234
+2003_054
+2015_009
+BL/AGS 2000 f 244 / d 234
+2011_010
+2015_009
+2003_054
+2003_054
+2003_054
+2003_054
+2011_010
+2015_009
+BL/AGS 2000 f 244 / d 234
+BL/AGS 2000 f 244 / d 234
+2007_062
+2015_009
+2007_062
+BL/AGS 2000 f 244 / d 234
+2007_062
+2007_062
+2007_062a
+BL/AGS 2000 f 244 / d 234
+2003_054
+BL/AGS 2000 f 244 / d 234
+2003_054
+2006_030
+2007_062
+2015_009
+
+9
