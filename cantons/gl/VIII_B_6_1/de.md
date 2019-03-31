@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/6/1"
 title: "Verordnung über die Öl-, Chemie- und Strahlenwehr"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/6/1/versions/1199/show_as_json"
+version: "2019-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/6/1/versions/2080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7102"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII B/6/1
 
 Verordnung über die Öl-, Chemie- und Strahlenwehr
 
-Vom 09.10.2001 (Stand 07.05.2006)
+Vom 09.10.2001 (Stand 01.04.2019)
 
 Der Regierungsrat,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>3</sup> Die Einsatzleitung obliegt dem Kommandanten der zuerst aufgebotenen Feuer- bzw. der Öl- und Chemiewehr oder der zugezogenen Strahlenwehr.
 
-<sup>4</sup> Dem Einsatzleiter oder der Abteilung bleibt es vorbehalten, bei Schadenfällen den zuständigen Bezirksarzt beizuziehen. \*
+<sup>4</sup> … \*
 
 ###### Art. 5 Organisation der kantonalen Öl-, Chemie- und Strahlenwehr
 
@@ -183,6 +183,7 @@ SBE VIII/3 138
 | 21.03.2006 | 07.05.2006 | Art. 13 Abs. 2 | geändert | SBE IX/7 390 |
 | 21.03.2006 | 07.05.2006 | Art. 14 Abs. 2 | geändert | SBE IX/7 390 |
 | 21.03.2006 | 21.03.2006 | Art. A1-1 | totalrevidiert | SBE IX/7 390 |
+| 18.12.2018 | 01.04.2019 | Art. 4 Abs. 4 | aufgehoben | SBE 2018 52 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -191,6 +192,7 @@ SBE VIII/3 138
 | Erlass | 09.10.2001 | 01.01.2002 | Erstfassung | SBE VIII/3 138 |
 | Art. 3 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 390 |
 | Art. 4 Abs. 4 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 390 |
+| Art. 4 Abs. 4 | 18.12.2018 | 01.04.2019 | aufgehoben | SBE 2018 52 |
 | Art. 5 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 390 |
 | Art. 6 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 390 |
 | Art. 7 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 390 |
