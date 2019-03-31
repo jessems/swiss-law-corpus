@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2017-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/1929/show_as_json"
+version: "2019-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/8/versions/2121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/51/8
 
 Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.09.2017)
+Vom 09.03.2015 (Stand 01.04.2019)
 
 Die Berufsbildungskommission,
 
@@ -35,7 +35,7 @@ verordnet:
 
 <sup>1</sup> Prüfungsfrei in alle Ausrichtungen der BM1 eintreten kann, wer am Ende des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt hat.
 
-<sup>2</sup> Prüfungsfrei in die Ausrichtung Technik, Architektur, Life Sciences eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern Deutsch und Mathematik (zählt doppelt) einen Notendurchschnitt von mindestens 5,0 erreicht hat.
+<sup>2</sup> Prüfungsfrei in alle Ausrichtungen der BM1 an der Gewerblich-Industriellen Berufsfachschule in Ziegelbrücke eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern gemäss Artikel 4 und mit der entsprechenden Gewichtung einen Durchschnitt von mindestens 5,0 erreicht hat. \*
 
 <sup>3</sup> Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von: \*
 
@@ -131,12 +131,14 @@ SBE 2015 05
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | umbenannt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
+| 18.12.2018 | 01.04.2019 | Art. 3 Abs. 2 | geändert | SBE 2019 08 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.03.2015 | 01.09.2015 | Erstfassung | SBE 2015 05 |
+| Art. 3 Abs. 2 | 18.12.2018 | 01.04.2019 | geändert | SBE 2019 08 |
 | Art. 3 Abs. 3 | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 3, a. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
 | Art. 3 Abs. 3, b. | 07.03.2017 | 01.09.2017 | geändert | SBE 2017 05 |
