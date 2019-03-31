@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/27142/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Tierseuchenverordnung (TiersV)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.09.2014)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG)
@@ -247,10 +247,11 @@ Zusammenarbeit
 Die Organe der Tierseuchenpolizei können bei der Ausübung ihres Auftrags
 Unterstützung von den kantonalen Verwaltungseinheiten, insbesondere der
 Kantonspolizei, des Amts für Bevölkerungsschutz und Militär, des Amts für
-Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald,
-Wild und Fischerei und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder eine Ausbreitung der Seuche zu verhindern. Sie können zudem die
-örtlichen Landwirtschaftsverantwortlichen beiziehen und die Unterstützung
-der Oberämter und der Gemeinden anfordern.
+Gesundheit, des Kantonsarztamts, des Amts für Umwelt, des Amts für Wald
+und Natur und der Sanima erhalten, um eine Tierseuche zu bekämpfen oder
+eine Ausbreitung der Seuche zu verhindern. Sie können zudem die örtlichen
+Landwirtschaftsverantwortlichen beiziehen und die Unterstützung der
+Oberämter und der Gemeinden anfordern.
 2
 In ausserordentlichen Situationen im Sinne der Gesetzgebung über den Bevölkerungsschutz können sie zudem Unterstützung der kommunalen Führungsorgane (GFO) im Rahmen der Ausübung ihres Auftrags auf Gemeindeebene erhalten.
 3
@@ -658,39 +659,46 @@ Beschluss
 19.08.2014
 19.08.2014
 19.08.2014
+02.04.2019
 
 Berührtes Element
 Erlass
 Art. 35
 Abschnitt 8
 Art. 38
+Art. 14 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.05.2014
 01.09.2014
 01.09.2014
 01.09.2014
+01.04.2019
 
 Quelle (ASF seit 2002)
 2014_039
 2014_064
 2014_064
 2014_064
+2019_023
 
 Inkrafttreten
 01.05.2014
+01.04.2019
 01.09.2014
 01.09.2014
 01.09.2014
 
 Quelle (ASF seit 2002)
 2014_039
+2019_023
 2014_064
 2014_064
 2014_064
@@ -698,6 +706,7 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 14 Abs. 1
 Art. 35
 Abschnitt 8
 Art. 38
@@ -707,9 +716,11 @@ Grunderlass
 geändert
 geändert
 geändert
+geändert
 
 Beschluss
 08.04.2014
+02.04.2019
 19.08.2014
 19.08.2014
 19.08.2014

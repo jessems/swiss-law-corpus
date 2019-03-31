@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/27142/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Ordonnance sur les épizooties (OEpiz)
-du 08.04.2014 (version entrée en vigueur le 01.09.2014)
+du 08.04.2014 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 1 er juillet 1966 sur les épizooties (LFE) et ses ordonnances d'application;
@@ -234,7 +234,7 @@ Les agents ou agentes de la police des épizooties, dans l'exécution de leurs
 missions, peuvent obtenir l'appui des unités administratives cantonales, en
 particulier celui de la Police cantonale, du Service de la protection de la population et des affaires militaires, du Service de la santé publique, du Service
 du médecin cantonal, du Service de l'environnement, du Service des forêts et
-de la faune et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
+de la nature et de Sanima, pour éliminer une épizootie ou empêcher sa propagation. Ils peuvent également faire appel aux préposé-e-s locaux à l'agriculture et demander le soutien des préfectures et des communes.
 5
 
 914.10.11
@@ -657,11 +657,13 @@ Elément touché
 19.08.2014
 19.08.2014
 19.08.2014
+02.04.2019
 
 Acte
 Art. 35
 Section 8
 Art. 38
+Art. 14 al. 1
 
 Type de
 modification
@@ -669,6 +671,7 @@ acte de base
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -676,12 +679,14 @@ vigueur
 01.09.2014
 01.09.2014
 01.09.2014
+01.04.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.05.2014
+01.04.2019
 01.09.2014
 01.09.2014
 01.09.2014
@@ -692,10 +697,12 @@ Source (ROF depuis 2002)
 2014_064
 2014_064
 2014_064
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 14 al. 1
 Art. 35
 Section 8
 Art. 38
@@ -706,9 +713,11 @@ acte de base
 modifié
 modifié
 modifié
+modifié
 
 Adoption
 08.04.2014
+02.04.2019
 19.08.2014
 19.08.2014
 19.08.2014
@@ -716,6 +725,7 @@ Adoption
 15
 
 2014_039
+2019_023
 2014_064
 2014_064
 2014_064
