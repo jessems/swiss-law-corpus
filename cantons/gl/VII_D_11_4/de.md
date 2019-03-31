@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/1983/show_as_json"
+version: "2019-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/2079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/11/4
 
 Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben \*
 
-Vom 16.12.1985 (Stand 01.01.2018)
+Vom 16.12.1985 (Stand 01.04.2019)
 
 Der Regierungsrat,
 
@@ -153,15 +153,11 @@ beschliesst:
 
 <sup>2</sup> Einer vertrauensärztlichen Kontrolluntersuchung unterliegen alle Inhaber eines Führerausweises der Kategorien B1, C, D und D1, die Fahrlehrer, die Ausweisinhaber von mehr als 70 Jahren, Motorfahrzeugführer nach schweren Unfallverletzungen und nach schweren Krankheiten.
 
-###### Art. 24 Vertrauensärzte
+###### Art. 24 Anerkannte Ärzte \*
 
-<sup>1</sup> Als Vertrauensärzte des Amtes gelten die nach der Gesundheitsgesetzgebung bestellten Bezirksärzte. \*
+<sup>1</sup> Das Amt anerkennt die Ärzte für verkehrsmedizinische Untersuchungen. \*
 
-<sup>2</sup> Wenn der Bezirksarzt bereits Hausarzt des zu Untersuchenden ist, hat die Untersuchung durch einen anderen Bezirksarzt zu erfolgen.
-
-<sup>3</sup> Für die Untersuchung der Fahrtüchtigkeit von über 70-jährigen Fahrzeugführern, die keinen unter Artikel 23 Absatz 2 fallenden Führerausweis besitzen, amtet der Hausarzt des zu Untersuchenden als Vertrauensarzt. Der Hausarzt kann die Untersuchung einem Bezirksarzt abtreten.
-
-<sup>4</sup> Der Kantonsarzt erstellt im Zweifelsfalle eine Oberexpertise. Er entscheidet bei Streitigkeiten über die Zuständigkeit eines Bezirksarztes. Sofern der Kantonsarzt bereits Hausarzt des zu Untersuchenden ist, hat die Oberexpertise durch den Chefarzt der Medizinischen Abteilung des Kantonsspitals zu erfolgen.
+<sup>2–4</sup> … \*
 
 ###### Art. 25 \* Untersuchungsbericht
 
@@ -169,7 +165,7 @@ beschliesst:
 
 ###### Art. 26 Oberexpertise
 
-<sup>1</sup> Ist der Untersuchte oder das Amt mit dem Untersuchungsbericht gemäss Artikel 24 Absatz 4 bzw. Artikel 25 nicht einverstanden, so können diese innert 30 Tagen eine Oberexpertise durch den Kantonsarzt verlangen.
+<sup>1</sup> Ist der Untersuchte oder das Amt mit dem Untersuchungsbericht gemäss Artikel 25 nicht einverstanden, so können diese innert 30 Tagen eine Oberexpertise durch den Kantonsarzt verlangen. \*
 
 ###### Art. 27 Kostentragung
 
@@ -232,6 +228,12 @@ SBE II/10 468
 | 03.05.2015 | 01.01.2018 | Art. 1a Abs. 2 | eingefügt | SBE 2017 32 |
 | 15.09.2015 | 01.10.2015 | Titel 5a. | eingefügt | SBE 2015 39 |
 | 15.09.2015 | 01.10.2015 | Art. 28a | eingefügt | SBE 2015 39 |
+| 18.12.2018 | 01.04.2019 | Art. 24 | Sachüberschrift geänd. | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 1 | geändert | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 2 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 3 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 4 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 26 Abs. 1 | geändert | SBE 2018 52 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -252,8 +254,14 @@ SBE II/10 468
 | Art. 19 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 376 |
 | Art. 22 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 376 |
 | Titel 4. | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
+| Art. 24 | 18.12.2018 | 01.04.2019 | Sachüberschrift geänd. | SBE 2018 52 |
 | Art. 24 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
+| Art. 24 Abs. 1 | 18.12.2018 | 01.04.2019 | geändert | SBE 2018 52 |
+| Art. 24 Abs. 2 | 18.12.2018 | 01.04.2019 | aufgehoben | SBE 2018 52 |
+| Art. 24 Abs. 3 | 18.12.2018 | 01.04.2019 | aufgehoben | SBE 2018 52 |
+| Art. 24 Abs. 4 | 18.12.2018 | 01.04.2019 | aufgehoben | SBE 2018 52 |
 | Art. 25 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 376 |
+| Art. 26 Abs. 1 | 18.12.2018 | 01.04.2019 | geändert | SBE 2018 52 |
 | Titel 5. | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Art. 28 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Titel 5a. | 15.09.2015 | 01.10.2015 | eingefügt | SBE 2015 39 |
