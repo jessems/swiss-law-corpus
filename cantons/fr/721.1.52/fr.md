@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.52/versions/5349/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.1.52/versions/5961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve mycologique La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz
 
-du 14.12.2009 (version entrée en vigueur le 01.07.2014)
+du 14.12.2009 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -55,7 +55,7 @@ Arrête:
 
 <sup>2</sup> La réserve actuelle et ses anciennes placettes restent en tout temps accessibles à l'Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) pour ses travaux.
 
-<sup>3</sup> Les autres travaux d'organismes ou de personnes privées à l'intérieur de la réserve ou sur les anciennes placettes font l'objet d'une autorisation particulière du Service des forêts et de la faune.
+<sup>3</sup> Les autres travaux d'organismes ou de personnes privées à l'intérieur de la réserve ou sur les anciennes placettes font l'objet d'une autorisation particulière du Service des forêts et de la nature.
 
 ###### Art. 3 …
 
@@ -80,12 +80,14 @@ Arrête:
 | 11.12.2012 | Art. 4 | modifié | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 3 | abrogé | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 4 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 al. 3 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2009 | 01.01.2010 | 2009_139 |
+| Art. 2 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 4 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 4 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
