@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/5051/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/5958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la Commission d'acquisition des immeubles
 
-du 28.12.1984 (version entrée en vigueur le 01.01.2018)
+du 28.12.1984 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Statut
 
-<sup>1</sup> La Commission d'acquisition des immeubles (ci-après: la Commission) est l'organe chargé d'estimer les immeubles et les droits nécessaires aux réalisations et à d'autres tâches de l'Etat, hormis ceux qui relèvent du Service des forêts et de la faune.
+<sup>1</sup> La Commission d'acquisition des immeubles (ci-après: la Commission) est l'organe chargé d'estimer les immeubles et les droits nécessaires aux réalisations et à d'autres tâches de l'Etat, hormis ceux qui relèvent du Service des forêts et de la nature.
 
 <sup>2</sup> Elle est rattachée administrativement à la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction).
 
@@ -187,6 +187,7 @@ BL/AGS 1984 f 418 / d 427
 | 11.12.2017 | Art. 1 | modifié | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 7 | modifié | 01.01.2018 | 2017_114 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -197,6 +198,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 2 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
