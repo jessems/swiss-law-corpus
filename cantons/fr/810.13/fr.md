@@ -3,24 +3,24 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/22354/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "pdf"
 ---
 
 810.13
 Ordonnance sur les produits chimiques (OCChim)
-du 21.11.2017 (version entrée en vigueur le 01.01.2018)
+du 21.11.2017 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques,
 LChim) et ses ordonnances d'application;
 Considérant:
-La législation fédérale sur les produits chimiques confie aux cantons de
-nombreuses tâches d'exécution qui figurent dans une série d'actes législatifs
-épars. Le but de la présente ordonnance est de coordonner ces tâches de manière transversale entre les différents organes cantonaux appelés à participer
-à leur exécution.
+La législation fédérale sur les produits chimiques confie aux cantons de nombreuses tâches d'exécution qui figurent dans une série d'actes législatifs épars.
+Le but de la présente ordonnance est de coordonner ces tâches de manière
+transversale entre les différents organes cantonaux appelés à participer à leur
+exécution.
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
@@ -42,10 +42,11 @@ protection contre les accidents majeurs.
 Art. 2
 Autorités d'exécution
 1
-Les organes cantonaux d'exécution de la législation fédérale sur les produits chimiques sont:
+Les organes cantonaux d'exécution de la législation fédérale sur les produits
+chimiques sont:
 a) le Service de l'environnement;
 b) le Service de la sécurité alimentaire et des affaires vétérinaires;
-c) le Service des forêts et de la faune;
+c) le Service des forêts et de la nature;
 1
 
 810.13
@@ -56,8 +57,8 @@ d)
 e)
 
 l'Institut agricole de l'Etat de Fribourg;
-le Service public de l'emploi ou l'organe d'exécution compétent au
-sens de la loi sur l'assurance-accidents;
+le Service public de l'emploi ou l'organe d'exécution compétent au sens
+de la loi sur l'assurance-accidents;
 f)
 le Service du médecin cantonal;
 g) le Service de la santé publique;
@@ -71,30 +72,31 @@ Compétences
 Art. 3
 Service de l'environnement
 1
-Le Service de l'environnement met en œuvre toutes les dispositions relatives à la manipulation de substances chimiques, qui concernent la protection de l'environnement, la protection des eaux superficielles et souter raines, les installations entreposant des produits chimiques et la gestion des
-déchets.
+Le Service de l'environnement met en œuvre toutes les dispositions relatives
+à la manipulation de substances chimiques, qui concernent la protection de
+l'environnement, la protection des eaux superficielles et souterraines, les installations entreposant des produits chimiques et la gestion des déchets.
 Art. 4
 Service de la sécurité alimentaire et des affaires vétérinaires
 1
-Le Service de la sécurité alimentaire et des affaires vétérinaires assure
-l'application de toutes les dispositions relatives au contrôle de la mise sur le
-marché et aux annonces en cas de vol, de perte ou de mise sur le marché par
-erreur de produits chimiques.
+Le Service de la sécurité alimentaire et des affaires vétérinaires assure l'application de toutes les dispositions relatives au contrôle de la mise sur le marché et aux annonces en cas de vol, de perte ou de mise sur le marché par er reur de produits chimiques.
 Art. 5
-Service des forêts et de la faune
+Service des forêts et de la nature
 1
-Le Service des forêts et de la faune assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
+Le Service des forêts et de la nature assure l'application de toutes les dispositions en lien avec l'emploi de produits chimiques dans les forêts.
 Art. 6
 Institut agricole de l'Etat de Fribourg
 1
-L'Institut agricole de l'Etat de Fribourg assure l'application de toutes les
-dispositions concernant l'emploi de produits chimiques et l'utilisation d'engrais et de produits phytosanitaires en lien avec l'agriculture.
+L'Institut agricole de l'Etat de Fribourg assure l'application de toutes les dispositions concernant l'emploi de produits chimiques et l'utilisation d'engrais
+et de produits phytosanitaires en lien avec l'agriculture.
 Art. 7
 Service public de l'emploi
 1
-Le Service public de l'emploi, ou l'organe d'exécution compétent au sens
-de la loi sur l'assurance-accidents, assure, pour tout ce qui relève du stockage de produits chimiques, l'application de toutes les dispositions en lien
-avec les mesures de protection des travailleurs et travailleuses dans les entreprises et les institutions de formation.
+Le Service public de l'emploi, ou l'organe d'exécution compétent au sens de
+la loi sur l'assurance-accidents, assure, pour tout ce qui relève du stockage de
+produits chimiques, l'application de toutes les dispositions en lien avec les
+mesures de protection des travailleurs et travailleuses dans les entreprises et
+les institutions de formation.
+
 2
 
 810.13
@@ -104,20 +106,20 @@ Produits chimiques – O
 Art. 8
 Service du médecin cantonal
 1
-Le Service du médecin cantonal prête son concours pour les questions
-liées à la santé humaine, hormis celles qui touchent au cadre professionnel.
+Le Service du médecin cantonal prête son concours pour les questions liées
+à la santé humaine, hormis celles qui touchent au cadre professionnel.
 Art. 9
 Service de la santé publique
 1
 Le Service de la santé publique, par l'intermédiaire du pharmacien ou de la
 pharmacienne cantonal-e, prête son concours, dans le cadre des contrôles
-qu'il effectue dans les pharmacies, les drogueries, les cabinets privés de médecins, les institutions de soins et les instituts scientifiques, lorsque des produits chimiques peuvent également être classés comme produits thérapeu tiques.
+qu'il effectue dans les pharmacies, les drogueries, les cabinets privés de médecins, les institutions de soins et les instituts scientifiques, lorsque des produits chimiques peuvent également être classés comme produits thérapeutiques.
 Art. 10
 Police cantonale
 1
 La Police cantonale traite les questions liées à la détention, à la manipulation et à la fabrication d'explosifs.
 2
-Dans le cadre des enquêtes de police ou dans le cadre des enquêtes judi ciaires sur mandat du Ministère public, la Police cantonale peut requérir le
+Dans le cadre des enquêtes de police ou dans le cadre des enquêtes judiciaires sur mandat du Ministère public, la Police cantonale peut requérir le
 soutien du Service de la sécurité alimentaire et des affaires vétérinaires, en
 faisant appel notamment à ses compétences analytiques et scientifiques.
 Art. 11
@@ -133,12 +135,12 @@ Organe de coordination en matière de produits chimiques
 Art. 12
 Composition
 1
-Il est institué un organe de coordination composé des personnes exerçant
-la fonction de responsable des autorités d'exécution au sens de l'article 2 ou
-des personnes qu'elles auront choisi de déléguer.
+Il est institué un organe de coordination composé des personnes exerçant la
+fonction de responsable des autorités d'exécution au sens de l'article 2 ou des
+personnes qu'elles auront choisi de déléguer.
 2
-L'organe de coordination est présidé par la personne rattachée au Service
-de l'environnement et siège au moins une fois par an.
+L'organe de coordination est présidé par la personne rattachée au Service de
+l'environnement et siège au moins une fois par an.
 
 3
 
@@ -150,11 +152,9 @@ Art. 13
 Attribution
 1
 L'organe de coordination a principalement pour tâches de coordonner les
-missions des autorités cantonales chargées de l'exécution de la législation
-fédérale sur les produits chimiques et de veiller à ce que celles-ci échangent
-les données nécessaires à l'accomplissement de leurs tâches en tenant
-compte des aspects particuliers touchant à leurs domaines respectifs. Les
-autorités cantonales se concertent en cas de difficultés d'application.
+missions des autorités cantonales chargées de l'exécution de la législation fédérale sur les produits chimiques et de veiller à ce que celles-ci échangent les
+données nécessaires à l'accomplissement de leurs tâches en tenant compte des
+aspects particuliers touchant à leurs domaines respectifs. Les autorités cantonales se concertent en cas de difficultés d'application.
 4
 
 Frais de procédure, voies de droit et dénonciation
@@ -162,13 +162,12 @@ Frais de procédure, voies de droit et dénonciation
 Art. 14
 Emoluments
 1
-Les autorisations, les mesures de contrôle et les prestations spéciales découlant de la législation fédérale sur les produits chimiques donnent lieu à
-la perception d'émoluments par l'autorité cantonale compétente respective.
+Les autorisations, les mesures de contrôle et les prestations spéciales découlant de la législation fédérale sur les produits chimiques donnent lieu à la perception d'émoluments par l'autorité cantonale compétente respective.
 Art. 15
 Voies de droit
 1
-Les décisions prises en application de la présente ordonnance sont sujettes
-à recours conformément au code de procédure et de juridiction administrative.
+Les décisions prises en application de la présente ordonnance sont sujettes à
+recours conformément au code de procédure et de juridiction administrative.
 Art. 16
 Poursuite pénale
 1
@@ -191,53 +190,85 @@ substances dangereuses pour l'environnement (RSF 810.13);
 b) l'arrêté du 4 juin 1973 d'exécution de la loi fédérale du 21 mars 1969
 sur le commerce des toxiques (RSF 818.11).
 Art. 18
-Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2018.
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2018.
+
 4
 
 810.13
 
 Produits chimiques – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 21.11.2017
+02.04.2019
+02.04.2019
+02.04.2019
 
 Acte
+Art. 2 al. 1, c)
+Art. 5
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
 2017_093
+2019_023
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1, c)
+Art. 5
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
 
 Adoption
 21.11.2017
+02.04.2019
+02.04.2019
+02.04.2019
 
 5
 
 2017_093
+2019_023
+2019_023
+2019_023

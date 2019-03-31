@@ -3,23 +3,25 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Chemikalienverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/22354/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/22355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "pdf"
 ---
 
 810.13
 Chemikalienverordnung (KChemV)
-vom 21.11.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 21.11.2017 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
 gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) und
 die dazugehörigen Ausführungsverordnungen;
 in Erwägung:
-Die Chemikaliengesetzgebung des Bundes überträgt den Kantonen zahlrei che Vollzugsaufgaben, die in verschiedenen Erlassen vorkommen. Ziel dieser Verordnung ist es, diese Aufgaben zwischen den verschiedenen kantonalen Organen, die an ihrem Vollzug beteiligt sind, bereichsübergreifend zu
-koordinieren.
+Die Chemikaliengesetzgebung des Bundes überträgt den Kantonen zahlreiche
+Vollzugsaufgaben, die in verschiedenen Erlassen vorkommen. Ziel dieser
+Verordnung ist es, diese Aufgaben zwischen den verschiedenen kantonalen
+Organen, die an ihrem Vollzug beteiligt sind, bereichsübergreifend zu koordinieren.
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
@@ -33,8 +35,7 @@ Gegenstand und Geltungsbereich
 In dieser Verordnung wird der Vollzug der Chemikaliengesetzgebung des
 Bundes durch die Kantonsbehörden geregelt.
 2
-In diesem Rahmen bezeichnet sie die kantonalen Organe, die mit ihrer
-Ausführung beauftragt sind.
+In diesem Rahmen bezeichnet sie die kantonalen Organe, die mit ihrer Ausführung beauftragt sind.
 3
 Die Spezialgesetzgebung, insbesondere die Gesetzgebung über den Schutz
 vor Störfällen, bleibt vorbehalten.
@@ -44,7 +45,7 @@ Vollzugsbehörden
 Die kantonalen Vollzugsorgane für die Chemikaliengesetzgebung des Bundes sind:
 a) das Amt für Umwelt;
 b) das Amt für Lebensmittelsicherheit und Veterinärwesen;
-c) das Amt für Wald, Wild und Fischerei;
+c) das Amt für Wald und Natur;
 1
 
 810.13
@@ -63,32 +64,30 @@ g) das Amt für Gesundheit;
 h) die Kantonspolizei.
 2
 Die Koordinationsstelle im Bereich Chemikalien sorgt für eine Harmonisierung und eine rationelle Verteilung der Aufgaben.
-2
-
-Befugnisse
-
+2 Befugnisse
 Art. 3
 Amt für Umwelt
 1
 Das Amt für Umwelt ist für die Umsetzung aller Bestimmungen über den
 Umgang mit Chemikalien, die den Umweltschutz, den Schutz der ober- und
-der unterirdischen Gewässer, die Anlagen für die Lagerung von Chemikalien und die Abfallbewirtschaftung betreffen, zuständig.
+der unterirdischen Gewässer, die Anlagen für die Lagerung von Chemikalien
+und die Abfallbewirtschaftung betreffen, zuständig.
 Art. 4
 Amt für Lebensmittelsicherheit und Veterinärwesen
 1
 Das Amt für Lebensmittelsicherheit und Veterinärwesen stellt sicher, dass
-alle Bestimmungen über die Kontrolle des Inverkehrbringens von Chemika lien und über die Meldungen von Diebstahl, Verlust oder irrtümlichem Inverkehrbringen von Chemikalien angewendet werden.
+alle Bestimmungen über die Kontrolle des Inverkehrbringens von Chemikalien und über die Meldungen von Diebstahl, Verlust oder irrtümlichem Inverkehrbringen von Chemikalien angewendet werden.
 Art. 5
-Amt für Wald, Wild und Fischerei
+Amt für Wald und Natur
 1
-Das Amt für Wald, Wild und Fischerei stellt sicher, dass alle Bestimmun gen in Zusammenhang mit der Verwendung von Chemikalien im Wald
-angewendet werden.
+Das Amt für Wald und Natur stellt sicher, dass alle Bestimmungen in Zusammenhang mit der Verwendung von Chemikalien im Wald angewendet
+werden.
 Art. 6
 Landwirtschaftliches Institut des Kantons Freiburg
 1
-Das Landwirtschaftliche Institut des Kantons Freiburg stellt sicher, dass
-alle Bestimmungen über die Verwendung von Chemikalien und den Umgang mit Düngern und Pflanzenschutzmitteln in Zusammenhang mit der
-Landwirtschaft angewendet werden.
+Das Landwirtschaftliche Institut des Kantons Freiburg stellt sicher, dass alle
+Bestimmungen über die Verwendung von Chemikalien und den Umgang mit
+Düngern und Pflanzenschutzmitteln in Zusammenhang mit der Landwirtschaft angewendet werden.
 
 2
 
@@ -99,9 +98,11 @@ Chemikalien – V
 Art. 7
 Amt für den Arbeitsmarkt
 1
-Das Amt für den Arbeitsmarkt oder das zuständige Vollzugsorgan nach
-dem Gesetz über die Unfallversicherung stellt sicher, dass alle Bestimmun gen über die Schutzmassnahmen für Arbeitnehmerinnen und Arbeitnehmer
-in Betrieben und Bildungseinrichtungen in Zusammenhang mit der Lagerung von Chemikalien angewendet werden.
+Das Amt für den Arbeitsmarkt oder das zuständige Vollzugsorgan nach dem
+Gesetz über die Unfallversicherung stellt sicher, dass alle Bestimmungen
+über die Schutzmassnahmen für Arbeitnehmerinnen und Arbeitnehmer in
+Betrieben und Bildungseinrichtungen in Zusammenhang mit der Lagerung
+von Chemikalien angewendet werden.
 Art. 8
 Kantonsarztamt
 1
@@ -111,8 +112,7 @@ Art. 9
 Amt für Gesundheit
 1
 Das Amt für Gesundheit leistet durch die Kantonsapothekerin oder den
-Kantonsapotheker Unterstützung, wenn Chemikalien auch als Heilmittel
-eingestuft werden können; diese Unterstützung geschieht im Rahmen der
+Kantonsapotheker Unterstützung, wenn Chemikalien auch als Heilmittel eingestuft werden können; diese Unterstützung geschieht im Rahmen der
 Kontrollen, die es in Apotheken, Drogerien, Privatpraxen von Ärztinnen und
 Ärzten, Institutionen des Gesundheitswesens und wissenschaftlichen Instituten durchführt.
 Art. 10
@@ -121,10 +121,8 @@ Kantonspolizei
 Die Kantonspolizei behandelt Fragen zum Besitz, zur Handhabung und zur
 Herstellung von Sprengmitteln.
 2
-Im Rahmen polizeilicher Ermittlungen und gerichtlicher Untersuchungen
-im Auftrag der Staatsanwaltschaft kann die Kantonspolizei das Amt für
-Lebensmittelsicherheit und Veterinärwesen um Unterstützung, namentlich
-mit seinen analytischen und wissenschaftlichen Fachkenntnissen, bitten.
+Im Rahmen polizeilicher Ermittlungen und gerichtlicher Untersuchungen im
+Auftrag der Staatsanwaltschaft kann die Kantonspolizei das Amt für Lebensmittelsicherheit und Veterinärwesen um Unterstützung, namentlich mit seinen analytischen und wissenschaftlichen Fachkenntnissen, bitten.
 Art. 11
 Vorläuferstoffe für Explosivstoffe
 1
@@ -147,16 +145,18 @@ die Funktion der oder des Verantwortlichen der Vollzugsorgane nach Artikel
 810.13
 
 Chemikalien – V
-2
 
 Die dem Amt für Umwelt unterstellte Person hat den Vorsitz der Koordinationsstelle inne, die mindestens einmal pro Jahr zusammentritt.
+2
+
 Art. 13
 Befugnis
 1
-Die Koordinationsstelle hat hauptsächlich die Aufgabe, die Aufträge der
-mit dem Vollzug der Chemikaliengesetzgebung des Bundes beauftragten
-Kantonsbehörden zu koordinieren und dafür zu sorgen, dass diese die für
-die Wahrnehmung ihrer Aufgaben nötigen Daten austauschen und die besonderen Aspekte ihrer jeweiligen Gebiete berücksichtigen. Die Kantonsbehörden sprechen sich bei Schwierigkeiten bei der Anwendung untereinander ab.
+Die Koordinationsstelle hat hauptsächlich die Aufgabe, die Aufträge der mit
+dem Vollzug der Chemikaliengesetzgebung des Bundes beauftragten
+Kantonsbehörden zu koordinieren und dafür zu sorgen, dass diese die für die
+Wahrnehmung ihrer Aufgaben nötigen Daten austauschen und die besonderen Aspekte ihrer jeweiligen Gebiete berücksichtigen. Die Kantonsbehörden
+sprechen sich bei Schwierigkeiten bei der Anwendung untereinander ab.
 4
 
 Verfahrenskosten, Rechtsmittel und Strafanzeige
@@ -164,13 +164,13 @@ Verfahrenskosten, Rechtsmittel und Strafanzeige
 Art. 14
 Gebühren
 1
-Für die Bewilligungen, die Kontrollmassnahmen und die besonderen Leistungen, die sich aus der Chemikaliengesetzgebung des Bundes ergeben,
-werden von der jeweils zuständigen Kantonsbehörde Gebühren erhoben.
+Für die Bewilligungen, die Kontrollmassnahmen und die besonderen Leistungen, die sich aus der Chemikaliengesetzgebung des Bundes ergeben, werden von der jeweils zuständigen Kantonsbehörde Gebühren erhoben.
 Art. 15
 Rechtsmittel
 1
-Die in Anwendung dieser Verordnung erlassenen Verfügungen können
-nach dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten werden.
+Die in Anwendung dieser Verordnung erlassenen Verfügungen können nach
+dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten
+werden.
 Art. 16
 Strafverfolgung
 1
@@ -179,17 +179,16 @@ Zuwiderhandlungen gegen die Chemikaliengesetzgebung des Bundes werden nach der S
 Besteht ein hinreichender Verdacht, dass im Vollzugsbereich des Kantons
 eine strafbare Handlung begangen worden ist, so zeigt das zuständige
 Vollzugsorgan diese bei der Strafverfolgungsbehörde an. In besonders leichten Fällen kann auf die Strafanzeige verzichtet werden.
-5
-
-Schlussbestimmungen
-
+5 Schlussbestimmungen
 Art. 17
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a) der Ausführungsbeschluss vom 10. April 1990 zur Stoffverordnung des
 Bundesrates (SGF 810.13);
-b) der Vollziehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom
+b)
+
+der Vollziehungsbeschluss vom 4. Juni 1973 zum Bundesgesetz vom
 21. März 1969 über den Verkehr mit Giften (SGF 818.11).
 
 4
@@ -208,33 +207,66 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 810.13
 
 Chemikalien – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 21.11.2017
+02.04.2019
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, c)
+Art. 5
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+
+Quelle (ASF seit 2002)
 2017_093
+2019_023
+2019_023
+2019_023
+
+Inkrafttreten
+01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+
+Quelle (ASF seit 2002)
+2017_093
+2019_023
+2019_023
+2019_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, c)
+Art. 5
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
 
 Beschluss
 21.11.2017
+02.04.2019
+02.04.2019
+02.04.2019
 
 6
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2018
-2017_093
