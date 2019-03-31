@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41304/rm"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/187941/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'assicuranza d'edifizis dal chantun
 Grischun (lescha davart l'assicuranza d'edifizis, LAE)
-dals 15-06-2010 (versiun dals 01-01-2018)
+dals 15-06-2010 (versiun dals 01-04-2019)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 31 ed 85 al. 4 da la constituziun chantunala2),
@@ -221,6 +221,10 @@ extraordinaria u ad ina influenza cuntinuanta;
 b)
 ch'èn stads previsibels e che avessan pudì vegnir impedids, sch'i fissan
 vegnidas prendidas a temp mesiras pretendiblas.
+3
+La regenza vegn autorisada da designar donns, che resultan d'ina influenza
+cuntinuanta tenor l'alinea 2 litera a, sco assicurads, sch'ils criteris renconuschids en
+general per surpigliar il donn èn ademplids e sch'il cas da donn è reassicurà. *
 Art. 12
 Privels exclus
 1
@@ -234,16 +238,14 @@ c)
 da terratrembels;
 d)
 da meteors;
+4
+
+830.100
 e)
 da midadas da la structura nucleara;
 f)
 d'aua or d'implants d'accumulaziun.
-
-4
-
-830.100
 2
-
 La regenza po autorisar l'assicuranza d'edifizis da far contracts u cunvegnas
 interchantunalas ubain da prender autras mesiras adattadas che pussibiliteschan
 d'integrar – cunter ina premia adequata – donns che vegnan chaschunads
@@ -292,16 +294,16 @@ Edifizis e parts d'edifizis ch'èn periclitads spezialmain pervia da lur lieu, p
 lur construcziun, pervia da lur stadi architectonic u pervia da la moda da lur
 utilisaziun pon vegnir exclus da la garanzia da l'assicuranza, e quai dal tuttafatg u
 per singuls privels, uschè ditg che la periclitaziun è avant maun.
-2
-Sch'i na po betg vegnir pretendì ch'ina periclitaziun extraordinaria vegnia
-eliminada, assicurescha l'assicuranza d'edifizis l'edifizi per tariffas da premias pli
-autas.
 
 5
 
 830.100
-3
+2
 
+Sch'i na po betg vegnir pretendì ch'ina periclitaziun extraordinaria vegnia
+eliminada, assicurescha l'assicuranza d'edifizis l'edifizi per tariffas da premias pli
+autas.
+3
 Sche la valur actuala d'in edifizi è sa reducì a 30 pertschient da la valur da nov u a
 pli pauc, vegn el exclus da singuls privels da donns elementars.
 4
@@ -347,17 +349,18 @@ d'assicuranza fixa
 Ils edifizis èn assicurads per la valur da nov. La valur da nov correspunda als custs
 ch'èn necessaris per construir in edifizi da medem gener, da la medema grondezza e
 dal medem standard.
+
+6
+
+830.100
 2
+
 Sche la valur actuala d'in edifizi è sa reducida per passa la mesadad da la valur da
 nov, vegn l'edifizi assicurà per la valur actuala. La valur actuala correspunda a la
 valur da nov, main la svalitaziun da vegliadetgna tecnica ch'è vegnida chaschunada
 da la vegliadetgna, da l'isada, da l'influenza da l'aura, dals donns da construcziun, da
 mancanzas da construcziun u per auters motivs.
-6
-
-830.100
 3
-
 Edifizis che duain vegnir demolids u edifizis che na pon betg pli vegnir duvrads,
 perquai ch'els van en decadenza, vegnan assicurads per la valur da demoliziun. La
 valur da demoliziun correspunda a la valur da vendita dal material da construcziun,
@@ -405,14 +408,15 @@ dovra per ademplir sias incumbensas.
 L'assicuranza d'edifizis communitgescha gratuitamain a las vischnancas ed als
 uffizis dal register funsil sco er als uffizis chantunals las datas che quellas e che
 quels dovran per ademplir lur incumbensas.
-3
-L'assicuranza d'edifizis renda accessiblas a l'uffizi per la valitaziun d'immobiglias
-ed als posts ch'èn menziunads en l'alinea 2 las datas che quels dovran per ademplir
-lur incarica, e quai cun agid da la procedura d'invista. *
 
 7
 
 830.100
+3
+
+L'assicuranza d'edifizis renda accessiblas a l'uffizi per la valitaziun d'immobiglias
+ed als posts ch'èn menziunads en l'alinea 2 las datas che quels dovran per ademplir
+lur incarica, e quai cun agid da la procedura d'invista. *
 Art. 22
 Obligaziuns da las persunas assicuradas
 1
@@ -459,6 +463,10 @@ finanziala a lunga vista tras retenziuns, tras reservas e tras ina reassicuranza
 2
 Ils meds finanzials da l'assicuranza d'edifizis dastgan vegnir duvrads unicamain per
 ademplir ses intent.
+
+8
+
+830.100
 Art. 24
 
 Premias e taxas da prevenziun
@@ -466,11 +474,7 @@ Premias e taxas da prevenziun
 1
 La regenza fixescha las premias e las taxas da prevenziun tenor princips tecnics
 d'assicuranza, resguardond la solidaritad tranter las persunas assicuradas.
-8
-
-830.100
 2
-
 Las entradas da premias e las taxas da prevenziun ston bastar per:
 a)
 indemnisar ils donns;
@@ -522,14 +526,14 @@ davart la scussiun ed il concurs. *
 2
 Per las premias e per las taxas da prevenziun exista in dretg da pegn legal vi dal
 bain immobigliar en il senn da la lescha introductiva tar il cudesch civil svizzer.
-3
-L'acquistadra u l'acquistader d'in edifizi stat bun vers l'assicuranza d'edifizis per las
-premias e per las taxas da prevenziun che ston anc vegnir pajadas, e quai
-solidaricamain cun l'alienadra u cun l'alienader.
-
 9
 
 830.100
+3
+
+L'acquistadra u l'acquistader d'in edifizi stat bun vers l'assicuranza d'edifizis per las
+premias e per las taxas da prevenziun che ston anc vegnir pajadas, e quai
+solidaricamain cun l'alienadra u cun l'alienader.
 Art. 28
 5. surannaziun
 1
@@ -576,16 +580,15 @@ ch'els èn vegnids constatads. Pretensiuns che vegnan annunziadas memia tard
 vegnan refusadas u reducidas, sche quai restrenscha la constataziun dal donn. Las
 pretensiuns scadan, sch'ellas na vegnan betg annunziadas entaifer 2 onns suenter
 ch'il donn è capità. *
-2
-Las persunas donnegiadas èn obligadas da procurar ch'il donn vegnia reducì. Sche
-questa obligaziun vegn violada culpaivlamain, po l'assicuranza d'edifizis reducir sias
-prestaziuns d'assicuranza.
-
 10
 
 830.100
-3
+2
 
+Las persunas donnegiadas èn obligadas da procurar ch'il donn vegnia reducì. Sche
+questa obligaziun vegn violada culpaivlamain, po l'assicuranza d'edifizis reducir sias
+prestaziuns d'assicuranza.
+3
 Senza il consentiment da l'assicuranza d'edifizis na dastgan vegnir fatgas naginas
 midadas essenzialas vi da l'edifizi donnegià. L'indemnisaziun vegn refusada u
 reducida, sche quai restrenscha la constataziun dal donn.
@@ -625,12 +628,20 @@ Art. 37
 1
 Sch'in edifizi na vegn betg reconstruì al medem lieu entaifer 3 onns dapi ch'el è
 vegnì donnegià, vegn pajada la valur actuala; l'assicuranza d'edifizis po permetter
-ina reconstrucziun en in auter lieu entaifer il chantun. *
+ina reconstrucziun en in auter lieu entaifer il chantun u l'acquist d'in edifizi existent.
+Per l'acquist d'in edifizi existent vegn resguardada sia valur actuala. L'acquist d'in
+edifizi existent e las investiziuns che stattan en quest connex vegnan indemnisads fin
+maximalmain a la valur d'assicuranza da l'edifizi destruì. *
 1bis
 Sin dumonda po l'assicuranza d'edifizis prolungar il termin da reconstrucziun
 duas giadas per mintgamai maximalmain 3 onns. Durant las proceduras da meds
 legals pendentas che pertutgan il project da construcziun è quest termin suspendì. *
+
+11
+
+830.100
 2
+
 Sch'in edifizi na vegn betg reconstruì suenter in donn en circa la medema
 grondezza e per il medem intent, na dastga l'indemnisaziun betg surpassar la valur
 actuala.
@@ -638,10 +649,6 @@ actuala.
 Sch'ina part donnegiada da l'edifizi po anc vegnir duvrada, ma sche sia reparatura u
 sche ses remplazzament chaschunass custs sproporziunads, vegn indemnisada ina
 valur reducida.
-
-11
-
-830.100
 Art. 38
 4. objects da demoliziun
 1
@@ -690,6 +697,9 @@ durada da la tschainsida da l'indemnisaziun.
 Premias, taxas da prevenziun, ulteriuras taxas sco er tschains da retard che la
 proprietaria u il proprietari n'ha anc betg pajà pon vegnir scuntrads cun
 l'indemnisaziun dal donn. *
+12
+
+830.100
 Art. 42
 Scadenza e reducziun
 1
@@ -698,11 +708,7 @@ mintga dretg d'indemnisaziun.
 2
 En cas da greva negligientscha po l'indemnisaziun vegnir reducida a norma da la
 culpa per maximalmain in terz.
-12
-
-830.100
 3
-
 Ina indemnisaziun po vegnir refusada u reducida, sch'i vegnan fatgas
 sapientivamain faussas indicaziuns en l'annunzia dal donn u tar la regulaziun dal
 donn. *
@@ -741,6 +747,10 @@ L'assicuranza d'edifizis po relaschar disposiziuns cumplementaras tar l'ordinazi
 da la regenza, e quai en ils secturs da la finanziaziun, da la cunfinaziun tranter
 l'assicuranza d'edifizis e l'assicuranza da bains movibels sco er da la prevenziun da
 donns e da la liquidaziun da donns.
+
+13
+
+830.100
 Art. 47
 Disposiziun transitorica
 1
@@ -749,10 +759,6 @@ tenor il dretg, sut il qual ellas èn resultadas. Cas da donns ch'èn capitads a
 l'entrada en vigur da questa lescha vegnan reglads tenor il dretg vertent.
 2
 La procedura sa drizza tenor il dretg nov.
-
-13
-
-830.100
 Art. 47a *
 
 Disposiziuns transitoricas da la revisiun parziala dals 7 da december
@@ -769,6 +775,13 @@ a l'uffizi per la valitaziun d'immobiglias;
 c)
 a partir da la proxima stimaziun da revisiun tras l'uffizi per la valitaziun
 d'immobiglias.
+Art. 47b *
+
+Disposiziun transitorica da la revisiun parziala dals 3 da december
+2019
+1
+L'artitgel 34 alinea 1 ed alinea 1bis èn applitgabels per ils cas da donn ch'èn en ina
+procedura e che n'èn betg terminads.
 Art. 48
 
 Midada da relaschs1)
@@ -838,6 +851,9 @@ Conclus
 07-12-2016
 07-12-2016
 07-12-2016
+03-12-2019
+03-12-2019
+03-12-2019
 
 Entrada en vigur
 01-01-2011
@@ -877,6 +893,9 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-04-2019
+01-04-2019
+01-04-2019
 
 Element
 relasch
@@ -916,6 +935,9 @@ Art. 37 al. 1bis
 Art. 41 al. 4
 Art. 42 al. 3
 Art. 47a
+Art. 11 al. 3
+Art. 37 al. 1
+Art. 47b
 
 Modificaziun
 emprima versiun
@@ -955,6 +977,9 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2017-032
@@ -993,6 +1018,9 @@ Publicaziun en la CUL
 2017-032
 2017-032
 2017-032
+2020-022
+2020-022
+2020-022
 
 15
 
@@ -1006,6 +1034,7 @@ Art. 4 al. 1, a)
 Art. 6a
 Art. 8a
 Art. 11 al. 1, f)
+Art. 11 al. 3
 Art. 13 al. 1
 Art. 13 al. 3, a)
 Art. 14 al. 1
@@ -1033,10 +1062,12 @@ Art. 33 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
 Art. 37 al. 1
+Art. 37 al. 1
 Art. 37 al. 1bis
 Art. 41 al. 4
 Art. 42 al. 3
 Art. 47a
+Art. 47b
 
 16
 
@@ -1047,6 +1078,7 @@ Conclus
 07-12-2016
 07-12-2016
 07-12-2016
+03-12-2019
 07-12-2016
 07-12-2016
 07-12-2016
@@ -1074,10 +1106,12 @@ Conclus
 07-12-2016
 07-12-2016
 07-12-2016
+03-12-2019
 07-12-2016
 07-12-2016
 07-12-2016
 07-12-2016
+03-12-2019
 
 Entrada en vigur
 01-01-2011
@@ -1086,6 +1120,7 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-04-2019
 01-01-2018
 01-01-2018
 01-01-2018
@@ -1113,10 +1148,12 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-04-2019
 01-01-2018
 01-01-2018
 01-01-2018
 01-01-2018
+01-04-2019
 
 Modificaziun
 emprima versiun
@@ -1125,6 +1162,7 @@ midada
 integraziun
 integraziun
 midada
+integraziun
 midada
 aboliziun
 aboliziun
@@ -1152,6 +1190,8 @@ midada
 midada
 integraziun
 midada
+midada
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1163,6 +1203,7 @@ Publicaziun en la CUL
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
@@ -1190,7 +1231,9 @@ Publicaziun en la CUL
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
 2017-032
+2020-022
