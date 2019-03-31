@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.16"
 title: "Verordnung über das Waldreservat La Leyte–Motélon, auf dem Gebiet der Gemeinde Charmey"
 lang: "fr"
-version: "2003-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.16/versions/5357/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.16/versions/5967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6398"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière La Leyte–Motélon, sur le territoire de la commune de Charmey
 
-du 21.10.2003 (version entrée en vigueur le 01.11.2003)
+du 21.10.2003 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>1</sup> Est déclaré réserve forestière La Leyte–Motélon le territoire situé sur la commune de Charmey compris dans le périmètre figurant sur le plan au 1:4000 établi le 2 avril 2003 par le bureau de géomètres officiels Pochon–Choffet SA, à Bulle.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 14 avril 2003 passée entre les propriétaires des forêts en question et la Direction des institutions, de l'agriculture et des forêts est approuvée. L'allocation de la subvention cantonale prévue dans la convention est subordonnée à l'allocation de la subvention fédérale demandée. Une réduction de la subvention fédérale implique une diminution proportionnelle de la subvention cantonale.
 
@@ -54,7 +54,7 @@ Arrête:
 - a) les interventions visant à protéger la population, ainsi que les habitations et les installations sises en aval, contre les chutes de pierres ou de blocs, les éboulements rocheux et les glissements de terrain;
 - b) les interventions sylvicoles visant à éliminer les arbres versés sur les pâturages;
 - c) les coupes de sécurité le long du sentier menant au chalet de la Vajillère de la Générale;
-- d) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
+- d) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
 - e) le captage de sources pour l'approvisionnement des alpages et chalets sis à proximité du périmètre de la réserve;
 - f) les coupes de bois de feu destiné aux chalets d'alpage de la Générale et de Tissiniva. Il s'agit d'un volume annuel maximal de 10 stères pour la Générale et de 15 stères pour Tissiniva;
 - g) les coupes de bois destiné au façonnage des piquets utilisés pour les clôtures des pâturages jouxtant le périmètre de la réserve;
@@ -72,11 +72,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.10.2003 | Acte | acte de base | 01.11.2003 | 2003_132 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, d) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.10.2003 | 01.11.2003 | 2003_132 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.96 jusqu'au 14.09.2010.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.16"
 title: "Verordnung über das Waldreservat La Leyte–Motélon, auf dem Gebiet der Gemeinde Charmey"
 lang: "de"
-version: "2003-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.16/versions/5357/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.16/versions/5967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6398"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat La Leyte–Motélon, auf dem Gebiet der Gemeinde Charmey
 
-vom 21.10.2003 (Fassung in Kraft getreten am 01.11.2003)
+vom 21.10.2003 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Das Gebiet der Gemeinde Charmey, das innerhalb des Perimeters des am 2. April 2003 vom Geometerbüro Pochon-Choffet SA, in Bulle, erstellten Plans im Massstab 1:4000 liegt, wird zum Waldreservat La Leyte–Motélon erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der am 14. April 2003 zwischen den betreffenden Waldeigentümern und der Direktion der Institutionen und der Land- und Forstwirtschaft abgeschlossene Dienstbarkeitsvertrag wird genehmigt. Die Auszahlung des Kantonsbeitrags, wie er im Dienstbarkeitsvertrag vorgesehen ist, hängt von der Auszahlung des beantragten Bundesbeitrags ab. Wird der Bundesbeitrag vermindert, so wird der Kantonsbeitrag proportional reduziert.
 
@@ -54,7 +54,7 @@ beschliesst:
 - a) Eingriffe zum Schutz der Bevölkerung und der unterhalb des Waldes gelegenen Häuser und Einrichtungen gegen Steinschlag, Felssturz und Rutschungen;
 - b) waldbauliche Eingriffe zur Beseitigung von auf Weiden gestürzten Bäumen;
 - c) das Fällen von Bäumen zur Gewährleistung der Sicherheit entlang des Weges zur Alphütte Vajillère de la Générale;
-- d) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
+- d) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
 - e) die Fassung von Quellen zur Versorgung von Alpen und Alphütten in der Nähe des Perimeters des Reservats;
 - f) das Schlagen von Brennholz für den Bedarf der Alphütten La Générale und Tissiniva in einem Umfang von maximal 10 Ster pro Jahr für die Alphütte La Générale und 15 Ster pro Jahr für die Alphütte Tissiniva;
 - g) das Schlagen von Holz zur Herstellung von Pflöcken zur Einzäunung der Weiden, die neben dem Perimeter des Reservats liegen;
@@ -72,11 +72,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.10.2003 | Erlass | Grunderlass | 01.11.2003 | 2003_132 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, d) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.10.2003 | 01.11.2003 | 2003_132 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.96 eingeordnet.
