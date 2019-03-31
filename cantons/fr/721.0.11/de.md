@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/23583/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/23586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
 
 721.0.11
 Reglement über den Natur- und Landschaftsschutz (NatR)
-vom 27.05.2014 (Fassung in Kraft getreten am 01.01.2019)
+vom 27.05.2014 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 12. September 2012 über den Natur- und Landschaftsschutz (NatG);
@@ -25,18 +25,18 @@ ORGANISATION
 Art. 1
 Zuständige Direktion – Im Allgemeinen
 1
-Die Raumplanungs-, Umwelt- und Baudirektion (die Direktion) ist zustän dig für den Natur- und Landschaftsschutz und die Begleitung der Naturpär ke.
+Die Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) ist zuständig für den Natur- und Landschaftsschutz und die Begleitung der Naturpärke.
 2
 Unter Vorbehalt anderslautender Bestimmungen trifft die Direktion die für
-die Umsetzung der Natur- und Landschaftsschutzgesetzgebung nötigen Entscheide; die Zuständigkeitsdelegation gemäss der Gesetzgebung über die
-Organisation des Staatsrats und der Verwaltung bleibt vorbehalten.
+die Umsetzung der Natur- und Landschaftsschutzgesetzgebung nötigen Entscheide; die Zuständigkeitsdelegation gemäss der Gesetzgebung über die Organisation des Staatsrats und der Verwaltung bleibt vorbehalten.
 3
-Im Bereich des Biotopschutzes trifft sie zudem die Entscheide, die ihr gemäss der Raumplanungsgesetzgebung zustehen: Genehmigung der kantonalen Nutzungspläne (Art. 16 Abs. 2 und 3 NatG) und Verfügung unabhängi ger Massnahmen (Art. 18 NatG).
+Im Bereich des Biotopschutzes trifft sie zudem die Entscheide, die ihr gemäss der Raumplanungsgesetzgebung zustehen: Genehmigung der kantonalen Nutzungspläne (Art. 16 Abs. 2 und 3 NatG) und Verfügung unabhängiger
+Massnahmen (Art. 18 NatG).
 Art. 2
 Zuständige Direktion – Besondere Zuständigkeiten
 1
-Die Direktion für Erziehung, Kultur und Sport (EKSD) ist zuständig für
-die beweglichen Naturdenkmäler (Art. 36 und 37 NatG).
+Die Direktion für Erziehung, Kultur und Sport (EKSD) ist zuständig für die
+beweglichen Naturdenkmäler (Art. 36 und 37 NatG).
 2
 Die EKSD und die anderen im Bildungswesen tätigen Direktionen fördern
 in den Unterrichtsprogrammen das Bewusstsein für die Bedeutung der Erhaltung der Biodiversität und der Schonung der Landschaft und der Geotope.
@@ -48,20 +48,18 @@ in den Unterrichtsprogrammen das Bewusstsein für die Bedeutung der Erhaltung de
 Natur- und Landschaftsschutz – R
 
 Art. 3
-Amt für Natur und Landschaft – Im Allgemeinen
+Amt für Wald und Natur – Im Allgemeinen
 1
-Das Amt für Natur und Landschaft (das Amt) ist die für den Natur- und
-Landschaftsschutz und die Begleitung der Naturpärke zuständige Verwaltungseinheit; es sorgt generell für die Umsetzung der einschlägigen Gesetzgebung und erledigt die Aufgaben, die ihm in diesem Reglement und in der
-Spezialgesetzgebung übertragen werden.
+Das Amt für Wald und Natur (das Amt) ist die für den Natur- und Landschaftsschutz und die Begleitung der Naturpärke zuständige Verwaltungseinheit; es sorgt generell für die Umsetzung der einschlägigen Gesetzgebung
+und erledigt die Aufgaben, die ihm in diesem Reglement und in der Spezialgesetzgebung übertragen werden.
 2
-Es ist der Direktion unterstellt und erledigt für sie die Vor- und Nachbereitung der Geschäfte, für die letztere zuständig ist.
+Es ist der Direktion unterstellt und erledigt für sie die Vor- und Nachberei tung der Geschäfte, für die letztere zuständig ist.
 3
-Es arbeitet eng zusammen mit den anderen in seinem Bereich tätigen Verwaltungseinheiten, insbesondere mit dem Amt für Wald, Wild und Fischerei,
-dem Bau- und Raumplanungsamt, dem Amt für Landwirtschaft und dem
-landwirtschaftlichen Institut, dem Tiefbauamt, dem Amt für Umwelt und
-dem Naturhistorischen Museum; bei Unklarheiten zu den Kompetenzen gel ten die Artikel 18 ff des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG).
+Es arbeitet eng zusammen mit den anderen in seinem Bereich tätigen Verwaltungseinheiten, insbesondere mit dem Bau- und Raumplanungsamt, dem
+Amt für Landwirtschaft und dem landwirtschaftlichen Institut, dem Tiefbauamt, dem Amt für Umwelt und dem Naturhistorischen Museum; bei Unklarheiten zu den Kompetenzen gelten die Artikel 18 ff. des Gesetzes vom
+23. Mai 1991 über die Verwaltungsrechtspflege (VRG).
 Art. 4
-Amt für Natur und Landschaft – Unterstützung der Gemeinden
+Amt für Wald und Natur – Unterstützung der Gemeinden
 1
 Das Amt berät die Gemeinden und bietet ihnen technische Unterstützung
 bei der Umsetzung des Gesetzes (Art. 7 Abs. 4 und 9 Abs. 3 NatG).
@@ -69,33 +67,33 @@ bei der Umsetzung des Gesetzes (Art. 7 Abs. 4 und 9 Abs. 3 NatG).
 Es erarbeitet eine Vollzugshilfe zur Vereinfachung der Umsetzung; die
 Vollzugshilfe wird vor ihrer Verbreitung von der Direktion verabschiedet.
 Art. 5
-Amt für Natur und Landschaft – Stellungnahmen
+Amt für Wald und Natur – Stellungnahmen
 1
 Vorhaben, die erhebliche Auswirkungen auf Natur und Landschaft haben,
 müssen dem Amt zur Stellungnahme unterbreitet werden.
 2
 Es sind dies insbesondere:
-a) kantonale Nutzungspläne, Grundlagenstudien und kantonale Sachpläne, regionale Richtpläne und Ortspläne sowie wesentliche Änderungen
-derselben;
+a) kantonale Nutzungspläne, Grundlagenstudien und kantonale Sachpläne,
+regionale Richtpläne und Ortspläne sowie wesentliche Änderungen derselben;
 b) Richtpläne der Einzugsgebiete und Wasserbauprojekte;
 c) Sport- und Freizeiteinrichtungen wie Häfen, Luftseilbahnen und Skilifte, Skipisten und Schlittelbahnen, Kunstschneeanlagen und ständige
 Mountainbikestrecken;
-d) Steinbrüche, Kiesgewinnung und Deponien, sowie Geländeabtragungen und -aufschüttungen ausserhalb der Bauzone;
+d) Steinbrüche, Kiesgewinnung und Deponien, sowie Geländeabtragungen
+und -aufschüttungen ausserhalb der Bauzone;
 e) ausserhalb der Bauzone gelegene Strassen- und Bahninfrastrukturen,
-Rohrleitungsanlagen und Seilbahnen sowie Anlagen zur Produktion
-und zum Transport aller Arten von Energie und Energieträgern;
-
+Rohrleitungsanlagen und Seilbahnen sowie Anlagen zur Produktion und
+zum Transport aller Arten von Energie und Energieträgern;
+f)
+land- und forstwirtschaftliche Bodenverbesserungsprojekte sowie Rodungen;
 2
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
-f)
 g)
 h)
 
-land- und forstwirtschaftliche Bodenverbesserungsprojekte sowie Rodungen;
 Bauten, die in landschaftlich sensiblen Gebieten geplant sind oder die
 Ausnahmebewilligungen von Schutzbestimmungen benötigen;
 Anlässe, die gemäss der Gesetzgebung über die Jagd bewilligungspflichtig sind.
@@ -113,25 +111,23 @@ e) das Departement für Geowissenschaften der Universität;
 f)
 Jagd und Fischerei.
 2
-Die Mitglieder müssen über spezifische, für die Wahrnehmung der Aufga ben der Kommission nützliche fachtechnische Kenntnisse verfügen.
+Die Mitglieder müssen über spezifische, für die Wahrnehmung der Aufgaben der Kommission nützliche fachtechnische Kenntnisse verfügen.
 3
-Die Dienstchefin oder der Dienstchef des Amts für Umwelt und die
-Dienstchefin oder der Dienstchef des Amts für Natur und Landschaft nehmen mit beratender Stimme an den Sitzungen der Kommission teil.
+Die Dienstchefin oder der Dienstchef des Amts für Umwelt und die Dienstchefin oder der Dienstchef des Amts für Wald und Natur nehmen mit beratender Stimme an den Sitzungen der Kommission teil.
 Art. 7
 
 Kommission für Umwelt-, Natur- und Landschaftsschutz – Aufgaben
 1
-Die Kommission trägt zur Umsetzung der Natur- und Landschaftsschutz gesetzgebung und der Umweltschutzgesetzgebung bei.
+Die Kommission trägt zur Umsetzung der Natur- und Landschaftsschutzgesetzgebung und der Umweltschutzgesetzgebung bei.
 2
 Dabei nimmt sie insbesondere folgende Aufgaben wahr:
 a) Sie berät den Staatsrat und die Direktion.
-b) Sie nimmt zu wichtigen Dokumenten in Zusammenhang mit ihrer
-Fachkompetenz (Gesetzesvorlagen, Richtplanänderungen, Richtlinien,
-Konzept zur Bekämpfung invasiver Arten, Umweltbericht usw.) und
-zu grundlegenden Fragen Stellung.
+b) Sie nimmt zu wichtigen Dokumenten in Zusammenhang mit ihrer Fachkompetenz (Gesetzesvorlagen, Richtplanänderungen, Richtlinien, Konzept zur Bekämpfung invasiver Arten, Umweltbericht usw.) und zu
+grundlegenden Fragen Stellung.
 c) Sie berät die kantonalen Ämter und kann ihnen im Rahmen ihrer Möglichkeiten und Kompetenzen wissenschaftliche Unterstützung bei der
 Bewältigung ihrer Aufgaben leisten.
 d) Sie äussert sich zu speziellen Fragen, die ihr unterbreitet werden.
+
 3
 
 721.0.11
@@ -147,17 +143,15 @@ Die Direktion bezeichnet das Amt oder die Person, das oder die das Sekretariat d
 2
 Im Übrigen gilt das Reglement über die Organisation und die Arbeitsweise
 der Kommissionen des Staates.
-2
-
-BIOTOPSCHUTZ
-
+2 BIOTOPSCHUTZ
 Art. 9
 Kommunale Inventare (Art. 8 Abs. 2 und 9 NatG) – Kriterien
 1
 Die Gemeinden erstellen ihre Vorinventare gestützt auf die Kriterien nach
 Artikel 14 der Bundesverordnung vom 16. Januar 1991 über den Natur- und
 Heimatschutz, wobei insbesondere in Betracht gezogen werden müssen:
-a) die Bedeutung eines Biotops für die einheimischen Arten, insbesonde re die geschützten, gefährdeten oder seltenen Arten;
+a) die Bedeutung eines Biotops für die einheimischen Arten, insbesondere
+die geschützten, gefährdeten oder seltenen Arten;
 b) seine ausgleichende Funktion im Naturhaushalt und seine Bedeutung
 für die Vernetzung der Biotope;
 c) seine Seltenheit, seine Eigenart und sein typischer Charakter.
@@ -169,7 +163,9 @@ b) Trockenstandorte wie steile Böschungen, Magerwiesen und -weiden,
 thermophile Wälder, Waldränder und Strauchgesellschaften;
 c) von geologischen Besonderheiten abhängige Phänomene wie Tuff-,
 Karst- oder Felsformationen und Schuttfächer;
-d) anthropogene Lebensräume wie Trockensteinmauern, Ruinen, Hohlwege, aufgelassene Steinbrüche und Kiesgruben, Pärke, Gartenanla gen und Hochstammobstgärten, wenn sie von besonderem landschaftlichen oder ökologischen Wert sind;
+d) anthropogene Lebensräume wie Trockensteinmauern, Ruinen, Hohlwege, aufgelassene Steinbrüche und Kiesgruben, Pärke, Gartenanlagen
+und Hochstammobstgärten, wenn sie von besonderem landschaftlichen
+oder ökologischen Wert sind;
 e) Gehölze ausserhalb des Waldareals wie Hecken, Feldgehölze, Waldstreifen, Baumreihen und grosse Einzelbäume.
 3
 Die Gemeinden können darauf verzichten, die Gehölze ausserhalb des
@@ -199,14 +195,13 @@ werden vorgängig angehört.
 2
 Das Amt sorgt für die regelmässige Aktualisierung dieses Anhangs.
 3
-Solange die formelle Unterschutzstellung der Objekte nicht erfolgt ist,
-sorgt die Direktion für ihren provisorischen Schutz gemäss Artikel 19 Abs. 3
+Solange die formelle Unterschutzstellung der Objekte nicht erfolgt ist, sorgt
+die Direktion für ihren provisorischen Schutz gemäss Artikel 19 Abs. 3
 NatG.
-Art. 11a
-
-Allgemeine Schutzziele – Flachmoore von kantonaler Bedeutung
+Art. 11a Allgemeine Schutzziele – Flachmoore von kantonaler Bedeutung
 1
-Die allgemeinen Schutzziele für die Flachmoore von kantonaler Bedeu tung lauten:
+Die allgemeinen Schutzziele für die Flachmoore von kantonaler Bedeutung
+lauten:
 a) Die Objekte müssen ungeschmälert erhalten werden.
 b) Die für die Flachmoore typische Pflanzen- und Tierwelt muss erhalten
 und entwickelt werden.
@@ -218,11 +213,14 @@ Falls nötig müssen genügend breite Nährstoffpufferzonen ausgeschieden
 werden.
 Art. 11b
 
-Allgemeine Schutzziele – Amphibienlaichgebiete von kantonaler Bedeutung
+Allgemeine Schutzziele – Amphibienlaichgebiete von kantonaler
+Bedeutung
 1
-Die allgemeinen Schutzziele für die Amphibienlaichgebiete von kantonaler Bedeutung lauten:
+Die allgemeinen Schutzziele für die Amphibienlaichgebiete von kantonaler
+Bedeutung lauten:
 a) Die ortsfesten Objekte müssen ungeschmälert erhalten und die Funktionalität der Wanderobjekte muss bewahrt werden.
 b) Die Amphibienpopulationen müssen erhalten und entwickelt werden.
+
 5
 
 721.0.11
@@ -240,26 +238,23 @@ Art. 11c
 
 Allgemeine Schutzziele – Auengebiete von kantonaler Bedeutung
 1
-Die allgemeinen Schutzziele für die Auengebiete von kantonaler Bedeutung lauten:
+Die allgemeinen Schutzziele für die Auengebiete von kantonaler Bedeutung
+lauten:
 a) Die Objekte müssen ungeschmälert erhalten werden.
-b) Die für Auengebiete typische Pflanzen- und Tierwelt muss erhalten
-und entwickelt werden.
+b) Die für Auengebiete typische Pflanzen- und Tierwelt muss erhalten und
+entwickelt werden.
 c) Die natürliche Dynamik des Gewässer- und Geschiebehaushalts muss
-erhalten und, soweit es sinnvoll und machbar ist, wiederhergestellt
-werden.
+erhalten und, soweit es sinnvoll und machbar ist, wiederhergestellt werden.
 d) Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Auengebiete kompatibel sein.
 Art. 11d
 
-Allgemeine Schutzziele – Trockenwiesen und weiden von
-kantonaler Bedeutung
+Allgemeine Schutzziele – Trockenwiesen und weiden von kantonaler Bedeutung
 1
-Die allgemeinen Schutzziele für die Trockenwiesen und -weiden von
-kantonaler Bedeutung lauten:
+Die allgemeinen Schutzziele für die Trockenwiesen und -weiden von kantonaler Bedeutung lauten:
 a) Die Objekte müssen ungeschmälert erhalten werden.
 b) Die für Trockenwiesen und weiden typische Pflanzen- und Tierwelt
 muss erhalten und entwickelt werden.
-c) Die für Trockenwiesen und weiden typische Eigenart, Struktur und
-Dynamik müssen erhalten werden.
+c) Die für Trockenwiesen und weiden typische Eigenart, Struktur und Dynamik müssen erhalten werden.
 d) Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Trockenwiesen und weiden kompatibel sein.
 Art. 12
 
@@ -267,29 +262,25 @@ Ausführung der Massnahmen für Biotope von nationaler und
 kantonaler Bedeutung (Art. 13 Abs. 2 und 3 NatG)
 1
 Das Amt ist zuständig für:
-a) die Delegation der Ausführung von Massnahmen zum Schutz von Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung; die Subventionsvorschriften bleiben vorbehalten;
-
+a) die Delegation der Ausführung von Massnahmen zum Schutz von Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung;
+die Subventionsvorschriften bleiben vorbehalten;
+b) die Übertragung von Unterhalts- und Erfolgskontrollaufgaben in Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung.
 6
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
-
-b)
-
-die Übertragung von Unterhalts- und Erfolgskontrollaufgaben in Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung.
 2
+
 Die delegierten Aufgaben werden gemäss Artikel 43 kontrolliert.
+
 Art. 13
 
 Massnahmen, die von den Gemeinden getroffenen werden müssen (Art. 14 NatG)
 1
-Das Amt präzisiert in seinen Handlungsanweisungen zuhanden der
-Gemeinden:
-a) die Art und Weise, wie die Gemeinden die in einem kantonalen Nutzungsplan definierten Massnahmen in ihre Ortspläne übernehmen
-müssen;
-b) die Möglichkeiten der Unterschutzstellung der Objekte von lokaler
-Bedeutung;
+Das Amt präzisiert in seinen Handlungsanweisungen zuhanden der Gemeinden:
+a) die Art und Weise, wie die Gemeinden die in einem kantonalen Nutzungsplan definierten Massnahmen in ihre Ortspläne übernehmen müssen;
+b) die Möglichkeiten der Unterschutzstellung der Objekte von lokaler Bedeutung;
 c) die provisorischen Massnahmen, die getroffen werden müssen, bis die
 formelle Unterschutzstellung rechtskräftig ist.
 Art. 14
@@ -304,9 +295,9 @@ c) die Art und Weise, wie diese Massnahmen ausgeführt werden sollen,
 einschliesslich der allfälligen Schaffung von Organen, die damit beauftragt werden;
 d) die Ausführungs- und Erfolgskontrolle.
 2
-Die Erstellung eines Pflegeplans ist obligatorisch für Biotope von nationa ler und kantonaler Bedeutung, deren Schutz eine Vielzahl von Akteuren
-betrifft und einen speziellen Koordinationsaufwand zwischen verschiedenen
-Nutzungsansprüchen bedingt.
+Die Erstellung eines Pflegeplans ist obligatorisch für Biotope von nationaler
+und kantonaler Bedeutung, deren Schutz eine Vielzahl von Akteuren betrifft
+und einen speziellen Koordinationsaufwand zwischen verschiedenen Nutzungsansprüchen bedingt.
 3
 Das Amt wird ermächtigt, die Pflegepläne im Namen des Staates zu genehmigen.
 Art. 15
@@ -316,19 +307,21 @@ Das Amt ist ermächtigt, die Vereinbarungen zum Schutz von Biotopen und
 Moorlandschaften von nationaler und kantonaler Bedeutung im Namen des
 Staates zu unterzeichnen und bei Bedarf den Eintrag der Vereinbarung ins
 Grundbuch anzumelden.
+2
+Die Zuständigkeit der Direktion bei der Subventionierung bleibt vorbehalten.
+
 7
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
-2
 
-Die Zuständigkeit der Direktion bei der Subventionierung bleibt vorbehalten.
 Art. 16
 Ausnahmen (Art. 20 NatG)
 1
 Die Direktion ist zuständig für die Gewährung von Ausnahmen von den
-Biotopschutzbestimmungen und für die Definition der besonderen Begleitmassnahmen. Wenn die Erteilung der Ausnahmebewilligung im Rahmen eines Baubewilligungsverfahrens erfolgt, gilt dieser Entscheid als Vorentscheid im Sinne der Baugesetzgebung.
+Biotopschutzbestimmungen und für die Definition der besonderen Begleitmassnahmen. Wenn die Erteilung der Ausnahmebewilligung im Rahmen eines Baubewilligungsverfahrens erfolgt, gilt dieser Entscheid als Vorentscheid
+im Sinne der Baugesetzgebung.
 2
 Für Gehölze ausserhalb des Waldareals gelten die Bestimmungen von Artikel 18.
 Art. 17
@@ -341,11 +334,12 @@ der Entfernung von Gehölzen ausserhalb des Waldareals.
 2
 Gemäss den Bestimmungen über den Biotopschutz definieren die Gemeinden innerhalb der Bauzone und im Alpgebiet den Schutz der Gehölze ausserhalb des Waldareals.
 Art. 18
-
 Gehölze ausserhalb des Waldareals (Art. 22 NatG) – Ausnahmen
 1
-Wenn die Ausnahmebewilligung im Rahmen eines Baubewilligungsgesuchs erteilt wird, sind Verfahren und Zuständigkeit gemäss der Baugesetz gebung massgebend; das Ausnahmegesuch ist Bestandteil des Bewilligungsgesuchs, und der Entscheid wird von der Behörde, die für die Erteilung der
-Baubewilligung zuständig ist, gefällt. Ausserdem gelten folgende Regeln:
+Wenn die Ausnahmebewilligung im Rahmen eines Baubewilligungsgesuchs
+erteilt wird, sind Verfahren und Zuständigkeit gemäss der Baugesetzgebung
+massgebend; das Ausnahmegesuch ist Bestandteil des Bewilligungsgesuchs,
+und der Entscheid wird von der Behörde, die für die Erteilung der Baubewilligung zuständig ist, gefällt. Ausserdem gelten folgende Regeln:
 a) Wenn das Gesuch im Rahmen des ordentlichen Verfahrens gestellt
 wird, ist das Gutachten der Gemeinde zur Ausnahmebewilligung für
 den Oberamtmann verbindlich.
@@ -356,16 +350,16 @@ In allen anderen Fällen sind, nach vorgängiger Anhörung des Amts, die
 Gemeinden für die Erteilung von Ausnahmebewilligungen zuständig. Die
 Entscheide werden im Amtsblatt veröffentlicht und treten grundsätzlich erst
 nach Ablauf der Beschwerdefrist in Kraft.
+3
+In den Ausnahmegesuchen und den Entscheiden darüber muss in allen Fällen über die Zusatz- und Ausgleichsmassnahmen nach Artikel 20 Abs. 2
+NatG entschieden werden.
 
 8
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
-3
 
-In den Ausnahmegesuchen und den Entscheiden darüber muss in allen Fällen über die Zusatz- und Ausgleichsmassnahmen nach Artikel 20 Abs. 2
-NatG entschieden werden.
 3
 
 ÖKOLOGISCHER AUSGLEICH
@@ -373,17 +367,18 @@ NatG entschieden werden.
 Art. 19
 Landwirtschaftsflächen (Art. 24 NatG)
 1
-Auf Landwirtschaftsflächen können als ökologischer Ausgleich im Sinn
-der Gesetzgebung über den Natur- und Landschaftsschutz Massnahmen anerkannt werden, die den Anforderungen von Artikel 23 NatG entsprechen
-und Flächen betreffen, die
+Auf Landwirtschaftsflächen können als ökologischer Ausgleich im Sinn der
+Gesetzgebung über den Natur- und Landschaftsschutz Massnahmen anerkannt werden, die den Anforderungen von Artikel 23 NatG entsprechen und
+Flächen betreffen, die
 a) als Biodiversitätsförderflächen zur Erbringung des ökologischen Leistungsnachweises nach der Gesetzgebung über die landwirtschaftlichen
 Direktzahlungen angerechnet werden können, aber in Anwendung dieser Gesetzgebung nicht beitragsberechtigt sind;
 b) gemäss der Direktzahlungsgesetzgebung bereits Beiträge auslösen, auf
 welchen jedoch darüber hinausgehende, zusätzliche ökologische Leistungen erbracht werden.
 2
-Die Realisierung solcher Massnahmen wird den Grundeigentümerinnen
-und Grundeigentümern und den Bewirtschafterinnen und Bewirtschaftern
-im Rahmen von Projekten vorgeschlagen, die es erlauben, die hierfür not wendigen Flächen für den ökologischen Ausgleich bereitzustellen; sie können auch von interessierten Dritten vorgeschlagen werden.
+Die Realisierung solcher Massnahmen wird den Grundeigentümerinnen und
+Grundeigentümern und den Bewirtschafterinnen und Bewirtschaftern im
+Rahmen von Projekten vorgeschlagen, die es erlauben, die hierfür notwendigen Flächen für den ökologischen Ausgleich bereitzustellen; sie können auch
+von interessierten Dritten vorgeschlagen werden.
 Art. 20
 Siedlungsgebiet (Art. 25 NatG)
 1
@@ -391,13 +386,16 @@ Im Siedlungsgebiet verfolgt der ökologische Ausgleich insbesondere folgende Zie
 a) die Erhaltung der Durchlässigkeit der Siedlungen für die Fauna und
 Flora und, falls notwendig, die Wiederherstellung von biologischen
 Korridoren;
-b) die Inwertsetzung und Schaffung von Lebensräumen von Arten, die
-für das Siedlungsgebiet typisch sind;
+b) die Inwertsetzung und Schaffung von Lebensräumen von Arten, die für
+das Siedlungsgebiet typisch sind;
 c) die ökologische Aufwertung von nicht überbauten und industriell genutzten Gebieten.
 2
-Die Gemeinden können zu diesem Zweck Freihaltezonen oder Schutzzonen ausscheiden. Sie treffen zudem aktiv Massnahmen des ökologischen
-Ausgleichs und fördern die Realisierung individueller Massnahmen durch
-die Bevölkerung.
+Die Gemeinden können zu diesem Zweck Freihaltezonen oder Schutzzonen
+ausscheiden. Sie treffen zudem aktiv Massnahmen des ökologischen Ausgleichs und fördern die Realisierung individueller Massnahmen durch die Bevölkerung.
+Art. 21
+Allgemeine Bestimmungen
+1
+Falls nötig werden die im kantonalen Richtplan vorgegebenen Aktionsschwerpunkte von der Direktion auf dem Verordnungsweg präzisiert und verfeinert.
 
 9
 
@@ -405,14 +403,10 @@ die Bevölkerung.
 
 Natur- und Landschaftsschutz – R
 
-Art. 21
-Allgemeine Bestimmungen
-1
-Falls nötig werden die im kantonalen Richtplan vorgegebenen Aktionsschwerpunkte von der Direktion auf dem Verordnungsweg präzisiert und
-verfeinert.
+Wenn die ökologischen Ausgleichsflächen den Kriterien entsprechen, sichern die Gemeinden ihren Fortbestand, indem sie das Verfahren zur Bezeichnung und zum Schutz von Biotopen anwenden. Dieses Prinzip gilt auch
+für Flächen, auf denen Wiederherstellungs-, Ersatz- oder Instandsetzungsmassnahmen realisiert worden sind.
 2
-Wenn die ökologischen Ausgleichsflächen den Kriterien entsprechen, sichern die Gemeinden ihren Fortbestand, indem sie das Verfahren zur Bezeichnung und zum Schutz von Biotopen anwenden. Dieses Prinzip gilt
-auch für Flächen, auf denen Wiederherstellungs-, Ersatz- oder Instandsetzungsmassnahmen realisiert worden sind.
+
 4
 
 ARTENSCHUTZ
@@ -420,13 +414,13 @@ ARTENSCHUTZ
 Art. 22
 Geschützte Arten (Art. 27 NatG)
 1
-Die Arten, die zusätzlich zu den geschützten Arten gemäss der Gesetzge bung über die Jagd, die Fischerei sowie den Schutz der wildlebenden Säugetiere und Vögel auf Kantonsebene speziellen Schutz geniessen, sind im
-Anhang 2 dieses Reglements aufgeführt.
+Die Arten, die zusätzlich zu den geschützten Arten gemäss der Gesetzgebung über die Jagd, die Fischerei sowie den Schutz der wildlebenden Säugetiere und Vögel auf Kantonsebene speziellen Schutz geniessen, sind im Anhang 2 dieses Reglements aufgeführt.
 2
 Es ist untersagt:
-a) die im Anhang bezeichneten Pflanzen, Moose, Flechten, Algen und
-Pilze zu pflücken, auszugraben, auszureissen, mitzunehmen, feilzubieten, zu kaufen, zu vernichten oder zu beschädigen;
-b) die im Anhang bezeichneten Tierarten sowie deren Eier, Larven, Puppen, Nester und Brutstätten zu töten, zu verletzen, zu fangen, zu be schädigen, zu zerstören, mitzunehmen, feilzubieten, andern zu überlassen, zu erwerben oder in Gewahrsam zu nehmen.
+a) die im Anhang bezeichneten Pflanzen, Moose, Flechten, Algen und Pilze zu pflücken, auszugraben, auszureissen, mitzunehmen, feilzubieten,
+zu kaufen, zu vernichten oder zu beschädigen;
+b) die im Anhang bezeichneten Tierarten sowie deren Eier, Larven, Puppen, Nester und Brutstätten zu töten, zu verletzen, zu fangen, zu beschädigen, zu zerstören, mitzunehmen, feilzubieten, andern zu überlassen,
+zu erwerben oder in Gewahrsam zu nehmen.
 3
 Schutz- und Rettungsaktionen bleiben vorbehalten. Das Amt ist ausserdem
 zuständig für die Erteilung von Ausnahmebewilligungen von den eidgenössischen und kantonalen Schutzbestimmungen (Art. 28 Abs. 1 NatG).
@@ -435,21 +429,22 @@ Art. 23
 Schutzmassnahmen und Wiederansiedlung (Art. 29 und 30
 NatG)
 1
-Das Amt bezeichnet die Arten, für die Massnahmen zur Erhaltung notwendig sind, und erarbeitet hierzu Aktionspläne. Diese beschreiben die Strategie, die vorgesehenen Mittel sowie die durchzuführenden Massnahmen und
-Erfolgskontrollen.
+Das Amt bezeichnet die Arten, für die Massnahmen zur Erhaltung notwendig sind, und erarbeitet hierzu Aktionspläne. Diese beschreiben die Strategie,
+die vorgesehenen Mittel sowie die durchzuführenden Massnahmen und Erfolgskontrollen.
 2
-Die Realisierung besonderer Massnahmen zum Artenschutz kann den davon betroffenen Eigentümerinnen und Eigentümern und Bewirtschafterin nen und Bewirtschaftern nur mit einer Verfügung der Direktion auferlegt
-werden.
+Die Realisierung besonderer Massnahmen zum Artenschutz kann den davon
+betroffenen Eigentümerinnen und Eigentümern und Bewirtschafterinnen und
+Bewirtschaftern nur mit einer Verfügung der Direktion auferlegt werden.
+3
+Die Direktion ist zuständig für die Erteilung von Bewilligungen für die
+Wiederansiedlung von einheimischen Arten, für welche die Naturschutzgesetzgebung massgebend ist.
 
 10
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
-3
 
-Die Direktion ist zuständig für die Erteilung von Bewilligungen für die
-Wiederansiedlung von einheimischen Arten, für welche die Naturschutzgesetzgebung massgebend ist.
 Art. 24
 
 Nicht geschützte Pflanzenarten – Allgemein (Art. 27 Abs. 3
@@ -465,15 +460,15 @@ Nicht geschützte Pflanzenarten – Sammeln zu Erwerbszwecken
 (Art. 28 Abs. 4 NatG)
 1
 Das gewerbsmässige Sammeln von Pflanzenarten gemäss Artikel 24 bedarf
-einer Bewilligung durch das Amt. Ausgenommen davon ist das Sammeln
-von Beeren und von Heilkräutern.
+einer Bewilligung durch das Amt. Ausgenommen davon ist das Sammeln von
+Beeren und von Heilkräutern.
 2
 Eine Bewilligung kann nur ausgestellt werden, wenn der Fortbestand der
-Art in der betreffenden Gegend nicht bedroht ist. Jede Bewilligung präzisiert die erlaubten Mengen, das Sammelgebiet und den Zeitraum, für die sie
-gültig ist.
+Art in der betreffenden Gegend nicht bedroht ist. Jede Bewilligung präzisiert
+die erlaubten Mengen, das Sammelgebiet und den Zeitraum, für die sie gültig
+ist.
 3
-Die Direktion kann mit einer Verordnung für bestimmte Arten generelle
-Bewilligungen gewähren.
+Die Direktion kann mit einer Verordnung für bestimmte Arten generelle Bewilligungen gewähren.
 Art. 26
 Pilze
 1
@@ -482,16 +477,9 @@ ist mit folgenden Einschränkungen erlaubt:
 a) Pro Person und Tag dürfen nicht mehr als 2 Kilogramm Pilze aller Arten gesammelt werden.
 b) Pilze dürfen nur von 7 bis 20 Uhr gesammelt werden.
 2
-Diese Einschränkungen gelten nicht für Pilze, die in Gärten oder in Obst gärten in der Nähe von Wohnhäusern wachsen. Das Amt kann zudem Ausnahmebewilligungen für Ausbildungs- und Forschungszwecke gewähren.
+Diese Einschränkungen gelten nicht für Pilze, die in Gärten oder in Obstgärten in der Nähe von Wohnhäusern wachsen. Das Amt kann zudem Ausnahmebewilligungen für Ausbildungs- und Forschungszwecke gewähren.
 3
-Weitergehende Vorschriften für gewisse Arten und Biotope sowie diejeni gen in Naturschutz- oder Pilzschongebieten bleiben vorbehalten.
-
-11
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
+Weitergehende Vorschriften für gewisse Arten und Biotope sowie diejenigen in Naturschutz- oder Pilzschongebieten bleiben vorbehalten.
 Art. 27
 Invasive gebietsfremde Arten (Art. 31 NatG)
 1
@@ -501,10 +489,13 @@ betroffenen Direktionen erarbeitet und dem Staatsrat zur Genehmigung unterbreite
 2
 Der Aktionsplan muss mit den Massnahmen, die gesamtschweizerisch und
 in den Nachbarkantonen getroffen werden, koordiniert werden.
-5
+11
 
-BEWEGLICHE NATURDENKMÄLER
+721.0.11
 
+Natur- und Landschaftsschutz – R
+
+5 BEWEGLICHE NATURDENKMÄLER
 Art. 28
 Funde (Art. 36 Abs. 2 NatG)
 1
@@ -517,9 +508,8 @@ c) infolge ihrer Zusammensetzung von Interesse sind;
 d) oder neue wissenschaftliche Erkenntnisse bringen.
 2
 Funde beweglicher Naturdenkmäler, die von wissenschaftlichem Interesse
-sein könnten, werden entweder bei der Gemeinde, in der die Fundstelle
-liegt, oder beim Naturhistorischen Museum gemeldet; diese orientieren sich
-gegenseitig über gemeldete Funde.
+sein könnten, werden entweder bei der Gemeinde, in der die Fundstelle liegt,
+oder beim Naturhistorischen Museum gemeldet; diese orientieren sich gegenseitig über gemeldete Funde.
 Art. 29
 Entscheide
 1
@@ -535,17 +525,7 @@ b) Die Sammeltätigkeit muss in Einklang mit den Schutzmassnahmen für
 die Biotope, Arten, Geotope und Landschaften stehen.
 c) Sämtliche gefundenen Objekte müssen vor ihrer Kommerzialisierung
 dem Naturhistorischen Museum zur Prüfung vorgelegt werden.
-
-12
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-6
-
-BEWUSSTSEIN FÜR NATURGÜTER
-
+6 BEWUSSTSEIN FÜR NATURGÜTER
 Art. 30
 1
 Das Amt und das Naturhistorische Museum informieren und sensibilisieren
@@ -554,27 +534,33 @@ Nutzung und für ein erhöhtes Bewusstsein für den Wert der Landschaften
 und Geotope. Sie achten dabei auf eine gute Koordination ihrer Tätigkeit.
 2
 Die anderen Verwaltungseinheiten, die in dem Natur- und Landschaftsschutz verwandten Bereichen tätig sind, nehmen im Rahmen ihrer Kompetenzen ebenfalls Informations- und Sensibilisierungsaufgaben wahr.
-3
+12
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Das Amt unterstützt die Gemeinden bei deren eigenen Informations- und
 Sensibilisierungsaufgaben.
 4
 Artikel 2 Abs. 2 bleibt zudem vorbehalten.
-7
+3
 
-SUBVENTIONIERUNG UND FINANZIERUNG
-
+7 SUBVENTIONIERUNG UND FINANZIERUNG
 Art. 31
 Allgemeine Regeln für die Subventionierung – Grundsätze
 1
-Wenn für dieselbe Fläche oder dasselbe Projekt aufgrund anderer Geset zesgrundlagen ebenfalls Subventionen und Finanzhilfen gewährt werden, ist
-für die Koordination mit den hierfür zuständigen Verwaltungseinheiten das
-Amt zuständig. Die Gesuchstellerinnen und Gesuchsteller sind jedoch verpflichtet, das Amt über sämtliche bei anderen Organen eingereichten Subventionsgesuche zu informieren.
+Wenn für dieselbe Fläche oder dasselbe Projekt aufgrund anderer Gesetzesgrundlagen ebenfalls Subventionen und Finanzhilfen gewährt werden, ist für
+die Koordination mit den hierfür zuständigen Verwaltungseinheiten das Amt
+zuständig. Die Gesuchstellerinnen und Gesuchsteller sind jedoch verpflichtet,
+das Amt über sämtliche bei anderen Organen eingereichten Subventionsgesuche zu informieren.
 2
 Eine Subvention kann nur gewährt werden, wenn für das entsprechende
 Produkt die Kredite gesprochen wurden; sie wird in Anbetracht der Mittel,
 die im Rahmen der Programmvereinbarungen und der kantonalen Ergänzungen bewilligt werden, ausgerichtet.
 3
-Die Modalitäten für die Berechnung der Subventionen werden soweit nötig im Anhang 3 dieses Reglements präzisiert.
+Die Modalitäten für die Berechnung der Subventionen werden soweit nötig
+im Anhang 3 dieses Reglements präzisiert.
 Art. 32
 Allgemeine Regeln für die Subventionierung – Verfahren
 1
@@ -583,13 +569,6 @@ Massnahme oder der Übertragung der Ausführung an Dritte erfolgt, wird sie
 Bestandteil der entsprechenden Vereinbarung.
 2
 In allen anderen Fällen muss beim Amt ein nach dessen Vorgaben formuliertes, schriftliches Subventionsgesuch eingereicht werden.
-
-13
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 33
 Allgemeine Regeln für die Subventionierung – Zuständigkeiten
 1
@@ -597,11 +576,18 @@ Das Amt gewährt Subventionen bis zu einem Betrag von 25'000 Franken
 pro Projekt oder bei einem mehrjährigen Vertrag von 5000 Franken pro Jahr
 und Subventionsempfänger.
 2
-Für Subventionen, die diese Beträge übersteigen, und diejenigen, die gestützt auf Artikel 42 Abs. 2 Bst. j NatG (weitere Massnahmen von öffentli chem Interesse für den Natur- und Landschaftsschutz) gewährt werden, ist
+Für Subventionen, die diese Beträge übersteigen, und diejenigen, die gestützt auf Artikel 42 Abs. 2 Bst. j NatG (weitere Massnahmen von öffentlichem Interesse für den Natur- und Landschaftsschutz) gewährt werden, ist
 die Direktion zuständig. Die Festlegung der Subventionen im Rahmen der
 Programmvereinbarungen mit Naturpärken bleibt ausserdem vorbehalten.
 3
 Das Amt ist zuständig für die Nachkontrolle der gewährten Subventionen.
+
+13
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 34
 Kategorien von Subventionen – Vorinventare
 1
@@ -613,8 +599,8 @@ b) für Gesamtrevisionen des Inventars: 75 Franken pro km² und 10 Franken für 
 Der Maximalbeitrag beträgt 7500 Franken pro Gemeinde; für die Berechnung der Subvention zählen Gehölze ausserhalb des Waldareals ausserdem
 nicht als neu erhobene Objekte.
 3
-Wenn das Inventar interkommunal oder regional erstellt wird, entspricht
-die Subvention der Summe der Beträge, die den einzelnen Gemeinden zugesprochen worden wären.
+Wenn das Inventar interkommunal oder regional erstellt wird, entspricht die
+Subvention der Summe der Beträge, die den einzelnen Gemeinden zugesprochen worden wären.
 Art. 35
 Kategorien von Subventionen – Landwirtschaftsflächen
 1
@@ -624,18 +610,10 @@ werden, wenn dafür nicht bereits aufgrund der Gesetzgebung über die landwirtsc
 2
 Sie werden folgendermassen ermittelt:
 a) für extensiv genutzte Wiesen, Streueflächen, extensiv genutzte Weiden
-und Alpweiden mit Pauschalen in Funktion des ökologischen Werts
-der Fläche, der auferlegten Nutzungseinschränkungen und -erschwernisse inkl. Ertragsausfall;
-
-14
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-b)
-
-in den übrigen Fällen aufgrund der erbrachten Leistungen und der auf erlegten Nutzungseinschränkungen, in Abhängigkeit:
+und Alpweiden mit Pauschalen in Funktion des ökologischen Werts der
+Fläche, der auferlegten Nutzungseinschränkungen und -erschwernisse
+inkl. Ertragsausfall;
+b) in den übrigen Fällen aufgrund der erbrachten Leistungen und der auferlegten Nutzungseinschränkungen, in Abhängigkeit:
 1.
 von der nationalen oder kantonalen Bedeutung der Flächen oder
 Arten sowie von der speziellen Verantwortung des Kantons für
@@ -647,32 +625,46 @@ Richtplan definierten Aktionsschwerpunkten;
 von der Bedeutung der Massnahmen für die gefährdeten Arten
 und für die Vernetzung von Biotopen und Populationen;
 4.
-vom allfälligen Vorteil, welcher der Empfängerin oder dem
-Empfänger der Subvention aus der Umsetzung der Massnahme
-erwächst.
+vom allfälligen Vorteil, welcher der Empfängerin oder dem Empfänger der Subvention aus der Umsetzung der Massnahme erwächst.
+
+14
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+Bei der Berechnung der Pauschalen und der Festlegung der übrigen Subventionen wird berücksichtigt, dass die im Rahmen der Umsetzung von Massnahmen im Bereich des Biotopschutzes erbrachten Leistungen und Nutzungseinschränkungen vollumfänglich abgegolten werden müssen (Art. 45 Abs. 3
+NatG).
 3
-Bei der Berechnung der Pauschalen und der Festlegung der übrigen Subventionen wird berücksichtigt, dass die im Rahmen der Umsetzung von
-Massnahmen im Bereich des Biotopschutzes erbrachten Leistungen und
-Nutzungseinschränkungen vollumfänglich abgegolten werden müssen (Art.
-45 Abs. 3 NatG).
+
 Art. 36
 
 Kategorien von Subventionen – Biotope ausserhalb der landwirtschaftlichen Nutzfläche
 1
-Ausserhalb der Landwirtschaftsflächen stützt sich die Berechnung der
-Subventionen an Dritte, denen die Ausführung von Massnahmen zum
-Schutz von Biotopen von nationaler und kantonaler Bedeutung übertragen
-wurde (Art. 42 Abs. 1 Bst. b NatG), auf die erbrachten Leistungen und die
-erlittenen Nutzungseinschränkungen in Abhängigkeit:
+Ausserhalb der Landwirtschaftsflächen stützt sich die Berechnung der Subventionen an Dritte, denen die Ausführung von Massnahmen zum Schutz von
+Biotopen von nationaler und kantonaler Bedeutung übertragen wurde (Art. 42
+Abs. 1 Bst. b NatG), auf die erbrachten Leistungen und die erlittenen Nutzungseinschränkungen in Abhängigkeit:
 a) von der nationalen oder kantonalen Bedeutung der betreffenden Flächen sowie von der besonderen Verantwortung des Kantons für deren
 Erhaltung;
 b) vom Ausmass, von der Qualität und der Komplexität der Massnahmen;
 c) vom Status des Leistungserbringers und von den Bestimmungen in Artikel 45 Abs. 3 NatG.
 2
-Die Subventionen für Gemeinden für die Umsetzung von Massnahmen
-zum Schutz von Biotopen von lokaler Bedeutung (Art. 42 Abs. 1 Bst. c
-NatG) belaufen sich auf 15 % bis 25 % der wegen der Massnahmen entstandenen Kosten, je nach ihrem ökologischen Wert, ihrer Wirtschaftlichkeit sowie der Gesamtbelastung, die der betroffenen Gemeinde durch den Biotopschutz entsteht. Die Massnahmen müssen vorgängig vom Amt genehmigt
-worden sein.
+Die Subventionen für Gemeinden für die Umsetzung von Massnahmen zum
+Schutz von Biotopen von lokaler Bedeutung (Art. 42 Abs. 1 Bst. c NatG) belaufen sich auf 15 % bis 25 % der wegen der Massnahmen entstandenen
+Kosten, je nach ihrem ökologischen Wert, ihrer Wirtschaftlichkeit sowie der
+Gesamtbelastung, die der betroffenen Gemeinde durch den Biotopschutz entsteht. Die Massnahmen müssen vorgängig vom Amt genehmigt worden sein.
+Art. 37
+
+Kategorien von Subventionen – Vernetzungskonzepte (Art. 42
+Abs. 1 Bst. e NatG)
+1
+Die Subventionen für die Ausarbeitung von Vernetzungskonzepten beschränken sich auf neue Projekte zur Vernetzung von Biodiversitätsförderflächen im Sinne der Gesetzgebung über die Landwirtschaft. Der Beitrag beträgt 10 % der Kosten der Studie, aber höchstens 10'000 Franken pro Projekt.
+2
+Für die Begleitung von Vernetzungsprojekten können Finanzhilfen gewährt
+werden, wenn die Beurteilung der Qualität der Vernetzung und die Erfolgskontrolle der für bestimmte Zielarten getroffenen Massnahmen besondere
+wissenschaftliche Abklärungen notwendig machen. Die Subvention beträgt
+50 % der Kosten, die durch diese Abklärungen zusätzlich anfallen, höchstens
+jedoch 1000 Franken pro Jahr und 5000 Franken für die gesamte Projektdauer.
 
 15
 
@@ -680,33 +672,19 @@ worden sein.
 
 Natur- und Landschaftsschutz – R
 
-Art. 37
-
-Kategorien von Subventionen – Vernetzungskonzepte (Art. 42
-Abs. 1 Bst. e NatG)
-1
-Die Subventionen für die Ausarbeitung von Vernetzungskonzepten beschränken sich auf neue Projekte zur Vernetzung von Biodiversitätsförderflächen im Sinne der Gesetzgebung über die Landwirtschaft. Der Beitrag
-beträgt 10 % der Kosten der Studie, aber höchstens 10'000 Franken pro
-Projekt.
-2
-Für die Begleitung von Vernetzungsprojekten können Finanzhilfen
-gewährt werden, wenn die Beurteilung der Qualität der Vernetzung und die
-Erfolgskontrolle der für bestimmte Zielarten getroffenen Massnahmen besondere wissenschaftliche Abklärungen notwendig machen. Die Subvention
-beträgt 50 % der Kosten, die durch diese Abklärungen zusätzlich anfallen,
-höchstens jedoch 1000 Franken pro Jahr und 5000 Franken für die gesamte
-Projektdauer.
 Art. 38
 
 Kategorien von Subventionen – Kommunaler ökologischer Ausgleich
 1
-Für ökologische Ausgleichsmassnahmen ausserhalb der Landwirtschaftsflächen (Art. 42 Abs. 1 Bst. f NatG) können den Gemeinden kantonale Subventionen gewährt werden, wenn sie diese Massnahmen selbst umsetzen
-oder zu mindestens 50 % subventionieren.
+Für ökologische Ausgleichsmassnahmen ausserhalb der Landwirtschaftsflächen (Art. 42 Abs. 1 Bst. f NatG) können den Gemeinden kantonale Subventionen gewährt werden, wenn sie diese Massnahmen selbst umsetzen oder zu
+mindestens 50 % subventionieren.
 2
 Die kantonale Subvention beträgt zwischen 15 und 25 % der entstandenen
 Kosten, höchstens jedoch 3000 Franken pro Projekt.
 3
-Die Höhe der kantonalen Subvention ist abhängig vom Ausmass der Massnahmen, von ihrer Effizienz gemäss den Zielen nach Artikel 20 Abs. 1 sowie vom Ausmass der Gemeindebeteiligung, wobei sowohl finanzielle als
-auch Naturalleistungen angerechnet werden können.
+Die Höhe der kantonalen Subvention ist abhängig vom Ausmass der Massnahmen, von ihrer Effizienz gemäss den Zielen nach Artikel 20 Abs. 1 sowie
+vom Ausmass der Gemeindebeteiligung, wobei sowohl finanzielle als auch
+Naturalleistungen angerechnet werden können.
 Art. 39
 Kategorien von Subventionen – Pärke
 1
@@ -718,31 +696,29 @@ Parkträgerschaft sowie mit den Partnerkantonen für den Abschluss der Programmv
 3
 Der Staatsrat kann die Zuständigkeit, die Programmvereinbarung mit dem
 Bund zu unterzeichnen, an einen Partnerkanton delegieren.
-
+Art. 40
+Kategorien von Subventionen – Übrige Tätigkeit
+1
+Die Subventionen für Artenschutzmassnahmen, für Massnahmen zur Förderung des Bewusstseins für Naturgüter sowie für übrige Tätigkeit von öffentlichem Interesse im Bereich des Natur- und Landschaftsschutzes (Art. 42 Abs.
+1 Bst. h, i und j NatG) werden aufgrund der effektiven Kosten berechnet.
+2
+Der kantonale Beitrag ist abhängig von der Bedeutung der Aktivität für den
+Natur- und Landschaftsschutz sowie von der Qualität der gebotenen Leistung. Weitere Kriterien für die Berechnung sind:
+a) für Artenschutzmassnahmen und Wiederansiedlungsprojekte die Bedeutung der Art und die besondere Verantwortung des Kantons für ihre
+Erhaltung in der Schweiz, ihr effektiver Gefährdungsgrad sowie die (finanziell oder mit Naturalleistungen) von der Subventionsempfängerin
+oder vom Subventionsempfänger erbrachte Eigenleistung;
+b) für eine Tätigkeit in den Bereichen Forschung und Bildung der Nutzen
+der erwarteten wissenschaftlichen und praktischen Erkenntnisse für den
+Natur- und Landschaftsschutz im Kanton.
+3
+Der Beitrag des Kantons beträgt höchstens 20 % der Kosten. Für spezielle
+Artenschutzmassnahmen kann die Direktion diesen Anteil erhöhen.
 16
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
-Art. 40
-Kategorien von Subventionen – Übrige Tätigkeit
-1
-Die Subventionen für Artenschutzmassnahmen, für Massnahmen zur Förderung des Bewusstseins für Naturgüter sowie für übrige Tätigkeit von öffentlichem Interesse im Bereich des Natur- und Landschaftsschutzes (Art.
-42 Abs. 1 Bst. h, i und j NatG) werden aufgrund der effektiven Kosten be rechnet.
-2
-Der kantonale Beitrag ist abhängig von der Bedeutung der Aktivität für
-den Natur- und Landschaftsschutz sowie von der Qualität der gebotenen
-Leistung. Weitere Kriterien für die Berechnung sind:
-a) für Artenschutzmassnahmen und Wiederansiedlungsprojekte die Bedeutung der Art und die besondere Verantwortung des Kantons für ihre
-Erhaltung in der Schweiz, ihr effektiver Gefährdungsgrad sowie die
-(finanziell oder mit Naturalleistungen) von der Subventionsempfänge rin oder vom Subventionsempfänger erbrachte Eigenleistung;
-b) für eine Tätigkeit in den Bereichen Forschung und Bildung der Nutzen
-der erwarteten wissenschaftlichen und praktischen Erkenntnisse für
-den Natur- und Landschaftsschutz im Kanton.
-3
-Der Beitrag des Kantons beträgt höchstens 20 % der Kosten. Für spezielle
-Artenschutzmassnahmen kann die Direktion diesen Anteil erhöhen.
 Art. 41
 Verwendung der Ersatzzahlungen (Art. 49 NatG)
 1
@@ -750,8 +726,8 @@ Die vom Staat und von den Gemeinden eingenommenen Ersatzzahlungen
 werden ganz oder teilweise verwendet für die Finanzierung:
 a) des Erwerbs von Eigentumsrechten auf Flächen im Hinblick auf ihre
 Verwendung zugunsten des Naturschutzes;
-b) von zusätzlichen Massnahmen des ökologischen Ausgleichs mit
-Grossprojekten, deren Kosten nicht mit den ordentlichen Mitteln gedeckt werden können.
+b) von zusätzlichen Massnahmen des ökologischen Ausgleichs mit Grossprojekten, deren Kosten nicht mit den ordentlichen Mitteln gedeckt
+werden können.
 2
 Das Amt für Gemeinden informiert die Gemeinden darüber, wie die entsprechenden Beträge in den Voranschlägen und Rechnungen der Gemeinden
 aufgeführt werden müssen.
@@ -762,16 +738,9 @@ AUFSICHT UND STRAFBESTIMMUNGEN
 Art. 42
 Aufsicht – Im Allgemeinen
 1
-Der Zustand der Natur und der Biodiversität im Kanton ist Gegenstand ei ner regelmässigen Berichterstattung, die in den allgemeinen Umweltbericht
-integriert werden kann.
-
-17
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
+Der Zustand der Natur und der Biodiversität im Kanton ist Gegenstand einer
+regelmässigen Berichterstattung, die in den allgemeinen Umweltbericht integriert werden kann.
 2
-
 Das Amt führt über die getroffenen Massnahmen Erfolgskontrollen durch,
 um auch ihre langfristige Effizienz zu eruieren.
 3
@@ -779,9 +748,8 @@ Es sorgt dafür, dass die Ausführungskontrolle und die kurzfristige Erfolgskont
 Art. 43
 Aufsicht – über die Auftragnehmer
 1
-Das Amt stellt sicher, dass die Personen und privaten Organisationen, denen im Rahmen der Umsetzung der Gesetzgebung über den Natur- und
-Landschaftsschutz Aufgaben übertragen wurden, ihren Verpflichtungen
-nachkommen. Es führt stichprobenhafte Kontrollen durch und legt in seinem Jahresbericht darüber Rechenschaft ab.
+Das Amt stellt sicher, dass die Personen und privaten Organisationen, denen
+im Rahmen der Umsetzung der Gesetzgebung über den Natur- und Landschaftsschutz Aufgaben übertragen wurden, ihren Verpflichtungen nachkommen. Es führt stichprobenhafte Kontrollen durch und legt in seinem Jahresbericht darüber Rechenschaft ab.
 2
 Die Auftragnehmer sind verpflichtet, diese Kontrollen zu dulden und auf
 Verlangen über ihre Tätigkeit Rechenschaft abzulegen.
@@ -792,39 +760,32 @@ Natur- und Landschaftsschutzpolizei (Art. 50 Abs. 2 NatG)
 1
 Die Natur- und Landschaftsschutzpolizei ist in die Aufsicht über die Tierund Pflanzenwelt und über die Jagd und die Fischerei integriert und wird in
 der entsprechenden Verordnung geregelt.
+
+17
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+Die Pflanzen, Pilze, Tiere und Naturobjekte, deren Ernte oder Fang das Resultat einer Übertretung ist, können vom Personal, das mit der Natur- und
+Landschaftsschutzpolizei beauftragt ist, beschlagnahmt werden. Lebende Tiere sowie ihre Eier, Larven und Puppen werden freigesetzt.
 2
-Die Pflanzen, Pilze, Tiere und Naturobjekte, deren Ernte oder Fang das
-Resultat einer Übertretung ist, können vom Personal, das mit der Natur- und
-Landschaftsschutzpolizei beauftragt ist, beschlagnahmt werden. Lebende
-Tiere sowie ihre Eier, Larven und Puppen werden freigesetzt.
+
 Art. 45
 
 Strafbarkeit von bundesrechtlichen Übertretungen (Art. 57 Abs.
 2 NatG)
 1
 Mit einer Busse bis zu 20'000 Franken nach Artikel 24a Bst. b des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Landschaftsschutz wird bestraft, wer ohne die hierfür notwendige Ausnahmebewilligung oder Genehmigung:
-a) eine mit einem Nutzungsplan, einer Vereinbarung oder einer Verfügung verordnete Biotopschutzmassnahme missachtet (Art. 15 ff.
-NatG);
+a) eine mit einem Nutzungsplan, einer Vereinbarung oder einer Verfügung
+verordnete Biotopschutzmassnahme missachtet (Art. 15 ff. NatG);
 b) gegen das Verbot nach Artikel 22 Abs. 1 NatG, Gehölze ausserhalb des
 Waldareals zu entfernen, verstösst;
-c) Naturobjekte beschädigt, die als ökologische Ausgleichsmassnahme
-geschaffen wurden (Art. 23 ff. NatG);
-
-18
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-d)
-
-e)
-
-gegen Verbote verstösst, die im Rahmen des kantonalen oder kommunalen Artenschutzes erlassen wurden (Art. 27 Abs. 1 und 3 NatG sowie
+c) Naturobjekte beschädigt, die als ökologische Ausgleichsmassnahme geschaffen wurden (Art. 23 ff. NatG);
+d) gegen Verbote verstösst, die im Rahmen des kantonalen oder kommunalen Artenschutzes erlassen wurden (Art. 27 Abs. 1 und 3 NatG sowie
 Art. 22 dieses Reglements);
-die von der Direktion auferlegten besonderen Artenschutzmassnahmen
+e) die von der Direktion auferlegten besonderen Artenschutzmassnahmen
 (Art. 29 Abs. 3 NatG und Art. 23 Abs. 2 dieses Reglements) nicht beachtet.
-
 Art. 46
 Kantonale Rechtsverletzungen (Art. 57 Abs. 3 NatG)
 1
@@ -834,36 +795,37 @@ Gewährung einer Subvention, einer Genehmigung oder einer Bewilligung geknüpft 
 b) die Wiederansiedlung von gefährdeten oder nicht mehr wildlebenden
 einheimischen Arten, ohne zuvor die hierfür notwendige Bewilligung
 erhalten zu haben (Art. 30 Abs. 1 NatG und Art. 23 Abs. 3 dieses Reglements);
-c) der Gebrauch von Instrumenten und Hilfsmitteln zum Sammeln
-grosser Mengen (Art. 24 Abs. 2 dieses Reglements);
-d) Zuwiderhandlungen gegen die Einschränkungen des Sammelns von
-Pilzen (Art. 26 dieses Reglements) oder die Übertretung von Verboten,
-die innerhalb von Pilzschongebieten gelten;
-e) die Suche und das Sammeln von Fossilien, Gesteinen, Mineralien und
-anderen beweglichen Naturdenkmälern zu Erwerbszwecken, ohne im
-Besitz der Bewilligung gemäss Artikel 36 Abs. 1 NatG zu sein;
-f)
-die Verletzung von Verboten und Einschränkungen in Naturschutzgebieten (Art. 35 NatG).
-9
+c) der Gebrauch von Instrumenten und Hilfsmitteln zum Sammeln grosser
+Mengen (Art. 24 Abs. 2 dieses Reglements);
+d) Zuwiderhandlungen gegen die Einschränkungen des Sammelns von Pilzen (Art. 26 dieses Reglements) oder die Übertretung von Verboten, die
+innerhalb von Pilzschongebieten gelten;
 
-SCHLUSSBESTIMMUNGEN
-
-Art. 47
-Übergangsrecht – Biotope und Naturschutzgebiete
-1
-Im Jahr nach Inkrafttreten dieses Reglements wird gestützt auf den Kenntnisstand eine erste Liste der Biotope von kantonaler Bedeutung erstellt. Diese Liste wird dann im Zuge der Erstellung der kommunalen Vorinventare
-nach und nach ergänzt.
-2
-Die Reglemente und Verordnungen der vom Staatsrat bestimmten und genehmigten Naturschutzgebiete müssen innert fünf Jahren ab Inkrafttreten
-dieses Reglements revidiert werden. Dieselbe Frist gilt für die Genehmi gung der kantonalen Nutzungspläne für Biotope von nationaler Bedeutung,
-die heute bereits auf kommunaler Ebene unter Schutz gestellt sind.
-
-19
+18
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
+e)
+
+f)
+
+die Suche und das Sammeln von Fossilien, Gesteinen, Mineralien und
+anderen beweglichen Naturdenkmälern zu Erwerbszwecken, ohne im
+Besitz der Bewilligung gemäss Artikel 36 Abs. 1 NatG zu sein;
+die Verletzung von Verboten und Einschränkungen in Naturschutzgebieten (Art. 35 NatG).
+
+9 SCHLUSSBESTIMMUNGEN
+Art. 47
+Übergangsrecht – Biotope und Naturschutzgebiete
+1
+Im Jahr nach Inkrafttreten dieses Reglements wird gestützt auf den Kenntnisstand eine erste Liste der Biotope von kantonaler Bedeutung erstellt. Diese
+Liste wird dann im Zuge der Erstellung der kommunalen Vorinventare nach
+und nach ergänzt.
+2
+Die Reglemente und Verordnungen der vom Staatsrat bestimmten und genehmigten Naturschutzgebiete müssen innert fünf Jahren ab Inkrafttreten dieses Reglements revidiert werden. Dieselbe Frist gilt für die Genehmigung der
+kantonalen Nutzungspläne für Biotope von nationaler Bedeutung, die heute
+bereits auf kommunaler Ebene unter Schutz gestellt sind.
 Art. 48
 Übergangsrecht – Arten
 1
@@ -879,17 +841,22 @@ Art. 49
 Übergangsrecht – Aufsicht
 1
 Bis zur Revision der Verordnung über die Aufsicht über die Tier- und
-Pflanzenwelt und über die Jagd und die Fischerei besteht für das Aufsichtspersonal des Amts für Wald, Wild und Fischerei und das Forstpersonal für
-die im Rahmen ihrer Tätigkeit bemerkten Verstösse gegen die Pilzschutzbestimmungen (Art. 26 dieses Reglements) die Anzeigepflicht beim Amt für
-Wald, Wild und Fischerei. Sie können auch die Beschlagnahmung nach Artikel 44 Abs. 2 vornehmen.
+Pflanzenwelt und über die Jagd und die Fischerei besteht für das Aufsichtspersonal des Amts für Wald und Natur und das Forstpersonal für die im Rahmen ihrer Tätigkeit bemerkten Verstösse gegen die Pilzschutzbestimmungen
+(Art. 26 dieses Reglements) die Anzeigepflicht beim Amt für Wald und Natur. Sie können auch die Beschlagnahmung nach Artikel 44 Abs. 2 vornehmen.
+
+19
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 50
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a) der Ausführungsbeschluss vom 28. Juni 1994 zur Bundesgesetzgebung
 über den Natur- und Heimatschutz (SGF 721.0.11);
-b) der Beschluss vom 2. Juli 1968 betreffend die Organisation und die
-Befugnisse der kantonalen Kommission für Natur- und Heimatschutz
+b) der Beschluss vom 2. Juli 1968 betreffend die Organisation und die Befugnisse der kantonalen Kommission für Natur- und Heimatschutz
 (SGF 721.0.12);
 c) der Beschluss der Direktion des Innern und der Landwirtschaft vom
 28. Mai 1982 über das Pflücken und den Verkauf von weissen Narzissen (SGF 721.1.411);
@@ -902,14 +869,7 @@ f)
 das Reglement der Direktion des Innern und der Landwirtschaft vom
 10. Juli 1987 über die freiwilligen Aufseher im Naturschutzgebiet des
 Vanil-Noir (SGF 721.2.512).
-
-20
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
 2
-
 Ausserdem wird die Vereinbarung vom 16. Juni 2002 über die Verwaltung
 der Naturschutzgebiete des Südufers des Neuenburgersees (SGF 721.2.82)
 formell gekündigt.
@@ -932,37 +892,44 @@ das Ausführungsreglement vom 1. Dezember 2009 zum Raumplanungs- und Baugesetz (
 der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11);
 6.
 der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21);
-7.
-die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
-Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF
-721.1.52);
-8.
-der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53);
-9.
-das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet
-des Pérolles-Sees (SGF 721.2.31);
-10. das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet
-des Vanil-Noir (SGF 721.2.51);
-11. die Verordnung vom 14. Mai 2002 über das Waldreservat En Biffé auf
-dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und
-Villarbeney (SGF 721.3.14);
-12. der Beschluss vom 20. Februar 1973 über die Benützung der Seeufer
-durch Privatpersonen (SGF 753.12);
-13. der Beschluss vom 16. August 1988 über die Benützung von
-Motorfahrzeugen ausserhalb der Strassen (SGF 781.31);
-14. das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11);
 1)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
-21
+20
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
+7.
+
+8.
+9.
+10.
+11.
+
+12.
+13.
+14.
 15.
 
+die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
+Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF
+721.1.52);
+der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden,
+Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53);
+das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des
+Pérolles-Sees (SGF 721.2.31);
+das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet
+des Vanil-Noir (SGF 721.2.51);
+die Verordnung vom 14. Mai 2002 über das Waldreservat En Biffé auf
+dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney (SGF 721.3.14);
+der Beschluss vom 20. Februar 1973 über die Benützung der Seeufer
+durch Privatpersonen (SGF 753.12);
+der Beschluss vom 16. August 1988 über die Benützung von
+Motorfahrzeugen ausserhalb der Strassen (SGF 781.31);
+das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11);
 die Verordnung vom 16. Dezember 2003 über die Aufsicht über die
 Tier- und Pflanzenwelt und über die Jagd und die Fischerei (SGF
 922.21).
@@ -983,7 +950,7 @@ Berechnung der Subventionen für extensiv genutzte Wiesen,
 Streueflächen, extensive Weiden und Alpweiden (Art. 31 Abs.
 3 und 35 Abs. 2 Bst. a)
 
-22
+21
 
 721.0.11
 
@@ -996,6 +963,14 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -1004,6 +979,14 @@ Art. 11b
 Art. 11c
 Art. 11d
 Anhang 1
+Art. 1 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 4
+Art. 5
+Art. 6 Abs. 3
+Art. 49 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1012,6 +995,14 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
 
 Inkrafttreten
 01.07.2014
@@ -1020,6 +1011,14 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 2014_052
@@ -1028,49 +1027,97 @@ Quelle (ASF seit 2002)
 2018_130
 2018_130
 2018_130
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
 
 Inkrafttreten
 01.07.2014
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2019
 01.01.2019
 
 Quelle (ASF seit 2002)
 2014_052
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
 2018_130
 2018_130
 2018_130
 2018_130
+2019_023
 2018_130
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 4
+Art. 5
+Art. 6 Abs. 3
 Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 49 Abs. 1
 Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 Inhalt geändert
 
 Beschluss
 27.05.2014
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
 18.12.2018
 18.12.2018
 18.12.2018
 18.12.2018
+02.04.2019
 18.12.2018
 
-23
+22
 
 721.0.11
 
