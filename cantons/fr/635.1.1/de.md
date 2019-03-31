@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/5306/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungs- und Grundpfandrechtssteuern
 
 (HGStG)
 
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2016)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -108,7 +108,7 @@ beschliesst:
 - i) die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
 - j) die Umwandlung eines Nutzniessungsrechts in ein gleichwertiges Wohnrecht oder umgekehrt;
 - k) die rechtliche Übertragung von Grundstücken einer Immobiliengesellschaft, wenn und soweit eine weitere Steuererhebung für die natürlichen Personen, die direkt oder indirekt die Beteiligungsrechte innehaben, aufgrund einer bereits erfolgten Erhebung nach Artikel 4 Bst. e wirtschaftlich einer Doppelbesteuerung gleichkäme; ferner sind von der Steuerpflicht befreit die rechtlichen Übertragungen von Grundstücken von einer Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem die Eigenschaft einer natürlichen Person zukommt, im Verhältnis seiner Rechte und im Falle der vollständigen Auflösung der Gesellschaft;
-- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom für die Bodenverbesserungen zuständigen Amt[^1] oder vom Amt für Wald, Wild und Fischerei visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
+- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom für die Bodenverbesserungen zuständigen Amt[^1] oder vom Amt für Wald und Natur visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
 - m) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen Fälle.
 
 <sup>2</sup> Die Stellung der eingetragenen Partner entspricht derjenigen der Ehegatten.
@@ -589,12 +589,12 @@ BL/AGS 1996 f 185 / d 187
 | 06.06.2000 | Art. 64 | geändert | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 24 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 28 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 29 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 30 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 42 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 43 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 27 | geändert | 01.01.2003 | 2002_120 + 2003_156 |
+| 14.11.2002 | Art. 28 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 29 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 30 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 42 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 43 | geändert | 01.01.2003 | 2002_120 |
+| 05.11.2003 | Art. 27 | geändert | 01.01.2003 | 2003_156 |
 | 18.11.2004 | Art. 9 | geändert | 01.01.2005 | 2004_140 |
 | 18.11.2004 | Art. 12 | geändert | 01.01.2005 | 2004_140 |
 | 26.06.2006 | Art. 9 | geändert | 01.01.2007 | 2006_058 |
@@ -610,8 +610,8 @@ BL/AGS 1996 f 185 / d 187
 | 14.09.2007 | Art. 44 | geändert | 01.01.2008 | 2007_090 |
 | 14.09.2007 | Art. 46 | geändert | 01.01.2008 | 2007_090 |
 | 14.09.2007 | Art. 63 | geändert | 01.01.2008 | 2007_090 |
-| 14.11.2007 | Art. 37 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 07.03.2008 | Art. 46 | geändert | 01.01.2008 | 2007_090a (d) |
+| 08.01.2008 | Art. 37 | geändert | 01.01.2008 | 2008_001 |
+| 07.03.2008 | Art. 46 | geändert | 01.01.2008 | 2007_090a |
 | 09.10.2008 | Art. 9 | geändert | 01.01.2009 | 2008_120 |
 | 09.10.2008 | Art. 26 | geändert | 01.01.2009 | 2008_120 |
 | 09.10.2008 | Art. 32 | geändert | 01.01.2009 | 2008_120 |
@@ -627,6 +627,7 @@ BL/AGS 1996 f 185 / d 187
 | 08.10.2013 | Art. 67 | geändert | 01.01.2014 | 2013_084 |
 | 15.12.2015 | Art. 37 | geändert | 01.01.2016 | 2015_147 |
 | 15.12.2015 | Art. 46 | geändert | 01.01.2016 | 2015_147 |
+| 02.04.2019 | Art. 9 Abs. 1, l) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -638,6 +639,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 9 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
+| Art. 9 Abs. 1, l) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 11 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -647,30 +649,30 @@ BL/AGS 1996 f 185 / d 187
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 26 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
-| Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 + 2003_156 |
-| Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 27 | geändert | 05.11.2003 | 01.01.2003 | 2003_156 |
+| Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 29 | geändert | 10.02.1999 | 01.01.1997 | FO/ABl 1999/7 |
 | Art. 29 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
-| Art. 29 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 29 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 32 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 32 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 33 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 33 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
-| Art. 37 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 37 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 37 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 41 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 42 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
-| Art. 42 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 42 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 42 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
-| Art. 43 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 43 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 43 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 44 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 44 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 44 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 46 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
-| Art. 46 | geändert | 07.03.2008 | 01.01.2008 | 2007_090a (d) |
+| Art. 46 | geändert | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 46 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | aufgehoben | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 58 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
