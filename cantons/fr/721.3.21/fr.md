@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.21"
 title: "Verordnung über das Waldreservat Le Lapé auf dem Gebiet der Gemeinde Charmey"
 lang: "fr"
-version: "2010-05-26"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.21/versions/5362/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.21/versions/5972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6400"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière du Lapé, sur le territoire de la commune de Charmey
 
-du 26.05.2010 (version entrée en vigueur le 26.05.2010)
+du 26.05.2010 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> Est déclaré réserve forestière l'ensemble des forêts situées sur les parcelles 647, 648, 670, 952, 1174, 1297, 1302a et 1302b du territoire de la commune de Charmey. Le périmètre est indiqué sur le plan de situation au 1:7500 établi le 4 décembre 2009 par le bureau Nouvelle Forêt, à Fribourg.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 4 décembre 2009, passée entre les propriétaires de la forêt en question et la Direction des institutions, de l'agriculture et des forêts, est approuvée.
 
@@ -55,7 +55,7 @@ Arrête:
 
 - a) la pâture des bovins sur les quelques clairières et passages qui existent en forêt, à condition que le type de bovin et la charge restent semblables à la situation prévalant lors de la signature de la convention;
 - b) l'exploitation des arbres nécessaires à la confection des piquets pour les clôtures des pâturages jouxtant le périmètre de la réserve;
-- c) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve. Ces interventions doivent être ordonnées et prises en charge intégralement par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuel écorçage;
+- c) les interventions nécessaires en cas de danger de pullulation du bostryche pouvant avoir des répercussions importantes sur les peuplements voisins de la réserve. Ces interventions doivent être ordonnées et prises en charge intégralement par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuel écorçage;
 - d) les interventions sylvicoles visant à assurer la sécurité des sentiers balisés existants;
 - e) l'exploitation d'arbres secs gênant le pâturage, sur pied en bordure des pâturages ou au sol sur les pâturages;
 - f) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière.
@@ -71,11 +71,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 26.05.2010 | Acte | acte de base | 26.05.2010 | 2010_063 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, c) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.05.2010 | 26.05.2010 | 2010_063 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.3.12 jusqu'au 14.09.2010.
