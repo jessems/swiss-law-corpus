@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.31"
 title: "Reglement betreffend das Naturschutzgebiet des Pérolles-Sees"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.31/versions/5351/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.31/versions/6279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4708"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la réserve naturelle du lac de Pérolles
 
-du 31.05.1983 (version entrée en vigueur le 01.07.2014)
+du 31.05.1983 (version entrée en vigueur le 01.04.2019)
 
 Préambule
 
@@ -80,7 +80,7 @@ Règlement
 
 <sup>1</sup> Une commission consultative de la réserve donne son avis quant à l'application du présent règlement. Elle s'occupe de la mise en valeur, de la surveillance et de l'entretien de la réserve; les attributions des organes compétents de l'Etat sont réservées.
 
-<sup>2</sup> Elle est formée d'un représentant du Service des forêts et de la faune, d'un représentant de la Commission cantonale pour la protection de la nature et du paysage, d'un représentant des propriétaires concernés et d'un représentant de Pro Natura Fribourg.
+<sup>2</sup> Elle est formée d'un représentant du Service des forêts et de la nature, d'un représentant de la Commission cantonale pour la protection de la nature et du paysage, d'un représentant des propriétaires concernés et d'un représentant de Pro Natura Fribourg.
 
 ###### Art. 8 …
 
@@ -105,13 +105,14 @@ BL/AGS 1983 f 509 / d 513
 | 11.12.2001 | Préambule | modifié | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 7 | modifié | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 8 | modifié | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 9 | modifié | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 9 | modifié | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 9 | modifié | 01.01.2013 | 2012_122 |
 | 27.05.2014 | Art. 8 | abrogé | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 9 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 7 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -121,7 +122,8 @@ BL/AGS 1983 f 509 / d 513
 | Préambule | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 8 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 9 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
