@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/24702/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/24703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.93.12
 Règlement concernant la Commission d'acquisition des
 immeubles
-du 28.12.1984 (version entrée en vigueur le 01.01.2018)
+du 28.12.1984 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi d'application du 14 février 1961 de la loi fédérale du 8 mars 1960
@@ -29,8 +29,7 @@ Art. 1
 Statut
 1
 La Commission d'acquisition des immeubles (ci-après: la Commission) est
-l'organe chargé d'estimer les immeubles et les droits nécessaires aux réalisations et à d'autres tâches de l'Etat, hormis ceux qui relèvent du Service des
-forêts et de la faune.
+l'organe chargé d'estimer les immeubles et les droits nécessaires aux réalisations et à d'autres tâches de l'Etat, hormis ceux qui relèvent du Service des forêts et de la nature.
 2
 Elle est rattachée administrativement à la Direction de l'aménagement, de
 l'environnement et des constructions (ci-après: la Direction).
@@ -57,8 +56,8 @@ Commission d'acquisition des immeubles – R
 Art. 3
 Nomination
 1
-Le Conseil d'Etat nomme les membres et le secrétaire de la Commission.
-Il désigne le président.
+Le Conseil d'Etat nomme les membres et le secrétaire de la Commission. Il
+désigne le président.
 2
 La Commission désigne elle-même son vice-président.
 Art. 4
@@ -86,16 +85,17 @@ Art. 7
 Compétences générales de la Commission
 1
 La Commission accomplit les tâches que la loi place dans sa compétence,
-notamment celles que lui confient la loi sur l'aménagement du territoire et
-les constructions, la loi d'application de la loi fédérale sur les routes nationales, la loi sur les routes et le règlement sur les forêts et la protection
-contre les catastrophes naturelles ainsi que celles de même nature que lui
-confie l'Etat par ses Directions et services.
+notamment celles que lui confient la loi sur l'aménagement du territoire et les
+constructions, la loi d'application de la loi fédérale sur les routes nationales,
+la loi sur les routes et le règlement sur les forêts et la protection contre les catastrophes naturelles ainsi que celles de même nature que lui confie l'Etat par
+ses Directions et services.
 2
 Dans le cadre de ses attributions:
-a) elle fixe, sous réserve de l'approbation du Conseil d'Etat, les conditions d'achat, de vente, de location et, sauf dispositions légales
-contraires, les indemnités relatives aux affaires qu'elle traite;
-b) elle formule des propositions quant au mode d'acquisition des immeubles, à l'opportunité de remembrements parcellaires, aux choix
-des terrains à affecter aux reboisements compensatoires;
+a) elle fixe, sous réserve de l'approbation du Conseil d'Etat, les conditions
+d'achat, de vente, de location et, sauf dispositions légales contraires, les
+indemnités relatives aux affaires qu'elle traite;
+b) elle formule des propositions quant au mode d'acquisition des immeubles, à l'opportunité de remembrements parcellaires, aux choix des
+terrains à affecter aux reboisements compensatoires;
 c) elle peut être appelée à donner son avis sur l'opportunité d'introduire
 une procédure d'expropriation;
 
@@ -119,36 +119,37 @@ Compétences particulières de la Commission
 La Commission peut accepter des mandats particuliers concernant des problèmes immobiliers de la Confédération, des communes, des paroisses, des
 autres collectivités ou établissements de droit public.
 2
-Pour l'exécution de tels mandats, elle perçoit des frais et des honoraires se lon un tarif arrêté par le Conseil d'Etat.
-Art. 8bis Facturation
+Pour l'exécution de tels mandats, elle perçoit des frais et des honoraires selon un tarif arrêté par le Conseil d'Etat.
+Art. 8bis
+Facturation
 1
 Les notes de frais et d'honoraires pour les mandats prévus à l'article 8 al. 1
 sont établies dès l'accomplissement de la tâche confiée.
 2
-Des avances peuvent être exigées par la Commission avant l'exécution
-d'un mandat.
+Des avances peuvent être exigées par la Commission avant l'exécution d'un
+mandat.
 Art. 9
 Sous-commissions et experts
 1
-La Commission peut confier l'étude de problèmes spéciaux à des souscommissions qu'elle désigne, les décisions restant du ressort de la commission plénière.
+La Commission peut confier l'étude de problèmes spéciaux à des sous-commissions qu'elle désigne, les décisions restant du ressort de la commission
+plénière.
 2
-Au besoin, elle peut également, et sous la même condition, faire appel à
-des experts indépendants.
+Au besoin, elle peut également, et sous la même condition, faire appel à des
+experts indépendants.
 Art. 10
 Limitation de compétence
 1
 La Commission ne se prononce pas sur les questions de droit et ne tranche
 pas les litiges.
 2
-Elle peut toutefois, si elle en est requise au titre de conseil, communiquer
-les principes auxquels elle se réfère pour formuler ses appréciations ou ses
-décisions.
+Elle peut toutefois, si elle en est requise au titre de conseil, communiquer les
+principes auxquels elle se réfère pour formuler ses appréciations ou ses décisions.
 3
 …
 Art. 11
 Signature
 1
-Le président ou le vice-président, avec le secrétaire, signent la correspon dance et les documents importants.
+Le président ou le vice-président, avec le secrétaire, signent la correspondance et les documents importants.
 Art. 12
 
 …
@@ -162,7 +163,7 @@ Commission d'acquisition des immeubles – R
 Art. 13
 Rapport
 1
-Chaque année, la Commission établit un rapport sur son activité, à l'inten tion du Conseil d'Etat.
+Chaque année, la Commission établit un rapport sur son activité, à l'intention du Conseil d'Etat.
 Art. 14
 Tâches du bureau
 1
@@ -170,23 +171,21 @@ Le bureau:
 a) dirige l'activité de la Commission et du secrétariat;
 b) prépare le projet de budget à l'intention de la Direction.
 c) établit les rapports et décomptes annuels;
-d) fixe le mode de représentation de la Commission auprès des autorités
-et des tiers.
+d) fixe le mode de représentation de la Commission auprès des autorités et
+des tiers.
 Art. 15
 Tâches du secrétaire
 1
 Le secrétaire assume notamment les tâches suivantes:
-a) il enregistre les mandats et prépare les dossiers à l'intention de la
-Commission:
-b) il convoque les membres aux séances de la Commission ainsi que
-ceux qui sont désignés à des délégations de la Commission;
-c) il tient le journal des séances de la Commission et de ses délégations,
-en indiquant le mandat, les éléments constatés lors des visites des
-lieux, les principes et références employés et les conclusions;
-d) il établit, sur la base du journal, le procès-verbal des séances de la
-Commission et ses délégations;
-e) il conserve les archives et la documentation nécessaire aux travaux de
-la Commission;
+a) il enregistre les mandats et prépare les dossiers à l'intention de la Commission:
+b) il convoque les membres aux séances de la Commission ainsi que ceux
+qui sont désignés à des délégations de la Commission;
+c) il tient le journal des séances de la Commission et de ses délégations, en
+indiquant le mandat, les éléments constatés lors des visites des lieux, les
+principes et références employés et les conclusions;
+d) il établit, sur la base du journal, le procès-verbal des séances de la Commission et ses délégations;
+e) il conserve les archives et la documentation nécessaire aux travaux de la
+Commission;
 f)
 il tient à jour un catalogue des prix des terrains, des indemnités et des
 conditions du marché immobilier;
@@ -212,8 +211,8 @@ Art. 16
 Programme
 1
 Les Directions, les services et les autres mandants qui font régulièrement
-appel à la Commission lui annoncent leur programme, si possible au début
-de l'année civile.
+appel à la Commission lui annoncent leur programme, si possible au début de
+l'année civile.
 Art. 17
 Divergences
 1
@@ -227,7 +226,7 @@ immeubles, ainsi que ses annexes sont abrogés.
 Art. 19
 Entrée en vigueur
 1
-Ce règlement entre en vigueur le 1 er janvier 1985.
+Ce règlement entre en vigueur le 1er janvier 1985.
 2
 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
@@ -236,7 +235,6 @@ Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 122.93.12
 
 Commission d'acquisition des immeubles – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -265,6 +263,7 @@ Elément touché
 11.12.2017
 11.12.2017
 11.12.2017
+02.04.2019
 
 Acte
 Art. 1
@@ -289,6 +288,7 @@ Art. 2
 Art. 1
 Art. 2
 Art. 7
+Art. 1 al. 1
 
 Type de
 modification
@@ -315,6 +315,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -341,6 +342,7 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -351,6 +353,7 @@ vigueur
 01.01.2002
 01.01.2003
 01.01.2018
+01.04.2019
 01.10.1996
 01.01.2002
 01.01.2003
@@ -362,8 +365,6 @@ vigueur
 01.10.1996
 01.01.2002
 01.01.2018
-01.10.1996
-01.10.1996
 
 Source (ROF depuis 2002)
 
@@ -390,6 +391,7 @@ BL/AGS 1996 f 406 / d 410
 2017_114
 2017_114
 2017_114
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -398,6 +400,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 2
 Art. 2
@@ -409,8 +412,6 @@ Art. 6
 Art. 7
 Art. 7
 Art. 7
-Art. 8
-Art. 8bis
 
 Type de
 modification
@@ -431,7 +432,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 
 Adoption
 28.12.1984
@@ -439,6 +439,7 @@ Adoption
 11.12.2001
 14.11.2002
 11.12.2017
+02.04.2019
 16.09.1996
 11.12.2001
 14.11.2002
@@ -450,8 +451,6 @@ Adoption
 16.09.1996
 11.12.2001
 11.12.2017
-16.09.1996
-16.09.1996
 
 6
 
@@ -460,6 +459,7 @@ BL/AGS 1996 f 406 / d 410
 2002_008
 2002_120
 2017_114
+2019_023
 BL/AGS 1996 f 406 / d 410
 2002_008
 2002_120
@@ -471,13 +471,13 @@ BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 2002_008
 2017_114
-BL/AGS 1996 f 406 / d 410
-BL/AGS 1996 f 406 / d 410
 
 122.93.12
 
 Commission d'acquisition des immeubles – R
 Elément touché
+Art. 8
+Art. 8bis
 Art. 10
 Art. 12
 Art. 14
@@ -487,12 +487,16 @@ Art. 17
 Type de
 modification
 modifié
+introduit
+modifié
 abrogé
 modifié
 modifié
 modifié
 
 Adoption
+16.09.1996
+16.09.1996
 16.09.1996
 16.09.1996
 16.09.1996
@@ -508,8 +512,12 @@ vigueur
 01.10.1996
 01.10.1996
 01.10.1996
+01.10.1996
+01.10.1996
 
 Source (ROF depuis 2002)
+BL/AGS 1996 f 406 / d 410
+BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
