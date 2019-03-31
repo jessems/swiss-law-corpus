@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/4084/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/193754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1187"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ obligatorische Arbeitslosenversicherung und die
 Insolvenzentschädigung sowie zum Bundesgesetz über die
 Arbeitsvermittlung und den Personalverleih (V EG
 AVIG/AVG)
-Vom 15. Dezember 2004 (Stand 1. August 2016)
+Vom 15. Dezember 2004 (Stand 1. April 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 1–3, 7 und 11 des Einführungsgesetzes zum Bundesgesetz über
@@ -46,7 +46,7 @@ Kantonale Amtsstelle ist das AWA.
 SAR 811.400
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2005 S. 73
+2005 S. 73
 
 1
 
@@ -75,8 +75,7 @@ Art. 17 Abs. 3 lit. b AVIG sowie an Fachberatungsgesprächen gemäss Art. 17
 Abs. 5 AVIG;
 d)
 Beibringung von Bewerbungsunterlagen und Lieferung von Unterlagen für die
-Beurteilung der Vermittlungsfähigkeit oder der Zumutbarkeit einer Arbeit
-gemäss Art. 17 Abs. 3 lit. c AVIG;
+Beurteilung der Vermittlungsfähigkeit oder der Zumutbarkeit einer Arbeit gemäss Art. 17 Abs. 3 lit. c AVIG;
 e) * Einstellung in der Anspruchsberechtigung gemäss Art. 30 Abs. 1 lit. c und d
 sowie Abs. 2 AVIG von bis zu 30 Tagen.
 2
@@ -94,15 +93,13 @@ Rechtsanwendung erforderlich ist.
 § 4
 Standorte der RAV und Zuteilung der Gemeinden; Anmeldung *
 1
-Standorte der RAV sind Baden, Brugg, Rheinfelden, Suhr, Wohlen, Zofingen.
+Standorte der RAV sind Baden, Brugg, Menziken, Rheinfelden, Suhr, Wohlen, Zofingen. *
 2
 Die Grundzuordnung der Gemeinden auf die RAV-Standorte richtet sich nach dem
 Anhang zu dieser Verordnung.
 3
 …*
 4
-…*
-5
 …*
 2)
 
@@ -111,10 +108,13 @@ Anhang zu dieser Verordnung.
 SR 837.0
 
 811.411
-6
+5
 
+…*
 Das RAV kann den Wohnsitz der versicherten Person statt anhand einer schriftli chen Wohnsitzbestätigung der Gemeinde auch mit einer elektronischen Abfrage im
 kantonalen Einwohnerregister überprüfen. *
+6
+
 § 4a * Vorübergehende Massnahmen
 1
 Im Rahmen von befristeten Massnahmen zur Wiedereingliederung von Stellensuchenden in den Arbeitsmarkt, namentlich infolge Überlastung einzelner RAVStandorte, kann der Regierungsrat temporäre RAV schaffen und Gemeinden in Abweichung von der Grundzuordnung einem temporären RAV zuweisen. Die Dauer
@@ -142,33 +142,31 @@ Arbeitsamt im Sinne von Art. 32 Abs. 2 des Bundesgesetzes über die Arbeitsvermi
 Das Bewilligungsgesuch für die Arbeitsvermittlung und den Personalverleih ist
 beim AWA einzureichen.
 3
-Kautionen für Personalverleiher sind beim AWA zu hinterlegen. Die Konten wer den von der Staatsbuchhaltung geführt.
+Kautionen für Personalverleiher sind beim AWA zu hinterlegen. Die Konten werden von der Staatsbuchhaltung geführt.
+
+1)
+2)
+
+SAR 811.621
+SR 823.11
+
+3
+
+811.411
 § 7
 Aufhebung bisherigen Rechts
 1
 Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische
 Arbeitslosenversicherung und die Insolvenzentschädigung (Verordnung EG AVIG)
-vom 24. März 1986 3) wird aufgehoben.
-1)
-2)
-3)
-
-SAR 811.621
-SR 823.11
-AGS Bd. 12 S. 40; 1996 S. 109, 110
-
-3
-
-811.411
+vom 24. März 1986 1) wird aufgehoben.
 2
-
 Die Verordnung über die regionalen Arbeitsvermittlungszentren (RAV-Verordnung)
-vom 17. April 1996 1) wird aufgehoben.
+vom 17. April 1996 2) wird aufgehoben.
 3
 Die Verordnung über die Einführung der Meldepflicht bei Arbeitsmangel vom
-14. April 1975 2) wird aufgehoben.
+14. April 1975 3) wird aufgehoben.
 4
-Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli 1979 3) wird aufgehoben.
+Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli 1979 4) wird aufgehoben.
 § 8
 Publikation und Inkrafttreten
 1
@@ -189,9 +187,11 @@ Vom Bund genehmigt am 22. Februar 2005
 1)
 2)
 3)
+4)
 
 4
 
+AGS Bd. 12 S. 40; 1996 S. 109, 110
 AGS 1996 S. 107; 1997 S. 390; 2003 S. 80
 AGS Bd. 9 S. 101
 AGS Bd. 10 S. 89
@@ -214,6 +214,8 @@ Beschluss
 02.03.2016
 02.03.2016
 02.03.2016
+26.09.2018
+26.09.2018
 
 Inkrafttreten
 01.09.2005
@@ -230,6 +232,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.04.2019
+01.04.2019
 
 Element
 § 4 Abs. 3
@@ -246,6 +250,8 @@ Element
 § 3 Abs. 1, lit. a)
 §4
 § 4 Abs. 6
+§ 4 Abs. 1
+Anhang 1
 
 Änderung
 geändert
@@ -262,22 +268,26 @@ Titel geändert
 geändert
 Titel geändert
 eingefügt
+geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2005 S. 443
-AGS 2009 S. 175
-AGS 2009 S. 349
-AGS 2009 S. 349
-AGS 2009 S. 349
-AGS 2011/5-8
-AGS 2011/5-8
-AGS 2011/5-8
-AGS 2011/5-8
-AGS 2016/3-19
-AGS 2016/3-19
-AGS 2016/3-19
-AGS 2016/3-19
-AGS 2016/3-19
+2005 S. 443
+2009 S. 175
+2009 S. 349
+2009 S. 349
+2009 S. 349
+2011/5-08
+2011/5-08
+2011/5-08
+2011/5-08
+2016/3-19
+2016/3-19
+2016/3-19
+2016/3-19
+2016/3-19
+2019/1-01
+2019/1-01
 
 5
 
@@ -290,6 +300,7 @@ Element
 § 3 Abs. 1, lit. a)
 § 3 Abs. 1, lit. e)
 §4
+§ 4 Abs. 1
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 4
@@ -299,6 +310,7 @@ Element
 § 4 Abs. 6
 § 4a
 §5
+Anhang 1
 
 6
 
@@ -308,6 +320,7 @@ Beschluss
 02.03.2016
 21.10.2009
 02.03.2016
+26.09.2018
 10.08.2005
 31.08.2011
 21.10.2009
@@ -317,6 +330,7 @@ Beschluss
 02.03.2016
 31.08.2011
 17.06.2009
+26.09.2018
 
 Inkrafttreten
 01.08.2016
@@ -324,6 +338,7 @@ Inkrafttreten
 01.08.2016
 01.01.2010
 01.08.2016
+01.04.2019
 01.09.2005
 01.01.2012
 01.01.2010
@@ -333,6 +348,7 @@ Inkrafttreten
 01.08.2016
 01.01.2012
 01.09.2009
+01.04.2019
 
 Änderung
 eingefügt
@@ -340,6 +356,7 @@ Titel geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -349,67 +366,76 @@ aufgehoben
 eingefügt
 eingefügt
 totalrevidiert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2016/3-19
-AGS 2016/3-19
-AGS 2016/3-19
-AGS 2009 S. 349
-AGS 2016/3-19
-AGS 2005 S. 443
-AGS 2011/5-8
-AGS 2009 S. 349
-AGS 2011/5-8
-AGS 2009 S. 349
-AGS 2011/5-8
-AGS 2016/3-19
-AGS 2011/5-8
-AGS 2009 S. 175
-
-Anhang
+2016/3-19
+2016/3-19
+2016/3-19
+2009 S. 349
+2016/3-19
+2019/1-01
+2005 S. 443
+2011/5-08
+2009 S. 349
+2011/5-08
+2009 S. 349
+2011/5-08
+2016/3-19
+2011/5-08
+2009 S. 175
+2019/1-01
 
 811.411
 
-Anhang
+Anhang 1) (Stand 1. April 2019)
 Die Gemeinden sind folgenden RAV zugeordnet:
 a)
 RAV Baden
-Die Gemeinden des Bezirks Baden ohne Birmenstorf, Gebenstorf, Turgi und
-Würenlingen; die Gemeinden des Bezirks Zurzach ohne Böttstein, Döttingen, FullReuenthal, Klingnau, Koblenz, Leibstadt, Leuggern.
-b) 1) RAV Brugg
-Die Gemeinden des Bezirks Brugg ohne Bözen, Elfingen und Auenstein; die
-Gemeinden Birmenstorf, Böttstein, Brunegg, Döttingen, Full-Reuenthal, Gansingen,
-Gebenstorf, Holderbank, Klingnau, Koblenz, Leibstadt, Leuggern, Mettauertal,
-Othmarsingen, Turgi und Würenlingen.
-c) 2) RAV Rheinfelden
+Die Gemeinden des Bezirks Baden ohne Birmenstorf und Gebenstorf; die
+Gemeinden des Bezirks Zurzach ohne Böttstein, Döttingen, Full-Reuenthal,
+Klingnau, Koblenz, Leibstadt, Leuggern.
+b) 2) RAV Brugg
+Die Gemeinden des Bezirks Brugg ohne Auenstein; die Gemeinden Birmenstorf,
+Böttstein, Brunegg, Döttingen, Full-Reuenthal, Gansingen, Gebenstorf, Holderbank,
+Hornussen, Klingnau, Koblenz, Leibstadt, Leuggern, Mettauertal, MörikenWildegg, Niederlenz, Othmarsingen und Schwaderloch.
+bbis) RAV Menziken
+Die Gemeinden des Bezirks Kulm ohne Holziken, Schmiedrued-Walde und
+Schöftland; die Gemeinden Boniswil und Hallwil.
+c) 3) RAV Rheinfelden
 Die Gemeinden des Bezirks Rheinfelden; die Gemeinden des Bezirks Laufenburg
-ohne Gansingen und Mettauertal; die Gemeinden Bözen und Elfingen.
+ohne Gansingen, Hornussen, Mettauertal und Schwaderloch.
 d)
 RAV Suhr
-Die Gemeinden des Bezirks Aarau; die Gemeinden des Bezirks Kulm; die
-Gemeinden des Bezirks Lenzburg ohne Brunegg, Dintikon, Fahrwangen,
-Hendschiken, Holderbank, Meisterschwanden, Othmarsingen; die Gemeinde
-Auenstein.
-e)
-RAV Wohlen
-Die Gemeinden des Bezirks Bremgarten; die Gemeinden des Bezirks Muri; die
-Gemeinden Dintikon, Fahrwangen, Hendschiken, Meisterschwanden.
-f) RAV Zofingen
-Die Gemeinden des Bezirks Zofingen.
+Die Gemeinden des Bezirks Aarau; die Gemeinden des Bezirks Lenzburg ohne
+Boniswil, Brunegg, Dintikon, Fahrwangen, Hallwil, Hendschiken, Holderbank,
+Meisterschwanden, Möriken-Wildegg, Niederlenz und Othmarsingen; die
+Gemeinden Auenstein, Holziken, Schmiedrued-Walde und Schöftland.
 
 1)
 
 2)
 
-Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010 (AGS
-2009 S. 349).
-Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010 (AGS
-2009 S. 349).
+3)
+
+Anhang zur Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische
+Arbeitslosenversicherung und die Insolvenzentchädigung sowie zum Bundesgesetz über die
+Arbeitsvermittlung und den Personalverleih (V EG AVIG/AVG) vom 15. Dezember 2004
+(SAR 811.411)
+Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
+(AGS 2009 S. 349).
+Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
+(AGS 2009 S. 349).
 
 1
 
 811.411
+e)
+RAV Wohlen
+Die Gemeinden des Bezirks Bremgarten; die Gemeinden des Bezirks Muri; die
+Gemeinden Dintikon, Fahrwangen, Hendschiken, Meisterschwanden.
+f)
+RAV Zofingen
+Die Gemeinden des Bezirks Zofingen.
 
 2
-
-Anhang
