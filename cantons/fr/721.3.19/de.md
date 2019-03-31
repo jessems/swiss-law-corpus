@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.19"
 title: "Verordnung über das Waldreservat Tannholz–Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen"
 lang: "de"
-version: "2008-02-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.19/versions/5360/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.19/versions/5970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6401"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat Tannholz–Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen
 
-vom 11.02.2008 (Fassung in Kraft getreten am 11.02.2008)
+vom 11.02.2008 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Gebiet innerhalb des Perimeters auf dem am 2. August 2007 vom Amt für Wald, Wild und Fischerei erstellten Plan im Massstab 1:7500, der die Artikel 180 und 376 des Katasters der Gemeinde St. Ursen umfasst, wird zum Waldreservat Tannholz–Remlitswilholz erklärt.
+<sup>1</sup> Das Gebiet innerhalb des Perimeters auf dem am 2. August 2007 vom Amt für Wald und Natur erstellten Plan im Massstab 1:7500, der die Artikel 180 und 376 des Katasters der Gemeinde St. Ursen umfasst, wird zum Waldreservat Tannholz–Remlitswilholz erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der am 30. November 2007 zwischen den betroffenen Waldeigentümern und der Direktion der Institutionen und der Land- und Forstwirtschaft abgeschlossene Dienstbarkeitsvertrag wird genehmigt.
 
@@ -55,13 +55,13 @@ beschliesst:
 
 - a) das Fällen von Bäumen entlang von Wegen und Pfaden aus Sicherheitsgründen;
 - b) waldbauliche Eingriffe zur Beseitigung von Bäumen, die auf Landwirtschaftsland gestürzt sind oder zu stürzen drohen;
-- c) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und allenfalls entrindet wurde;
+- c) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und allenfalls entrindet wurde;
 - d) Massnahmen zur Erhaltung des Waldkindergartens (Försterbank), der sich am westlichen Waldrand des Tannholz befindet;
 - e) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung;
 - f) waldbauliche Eingriffe in den Fichtenstangenhölzern und -dickungen im ersten Jahr nach Inkrafttreten dieser Verordnung;
-- g) die für die Schaffung und den Unterhalt von abgestuften Waldrändern notwendigen und vom Amt für Wald, Wild und Fischerei bewilligten Eingriffe;
+- g) die für die Schaffung und den Unterhalt von abgestuften Waldrändern notwendigen und vom Amt für Wald und Natur bewilligten Eingriffe;
 - h) der Eigentümer der Parzelle 180 (Remlitswilholz) darf maximal 5 Weihnachtsbäume (Fichten) pro Jahr für den Eigenbedarf schneiden;
-- i) im Samenbestand FR 62.02 dürfen mit einer Bewilligung des Amts für Wald, Wild und Fischerei Ahornsamen geerntet werden.
+- i) im Samenbestand FR 62.02 dürfen mit einer Bewilligung des Amts für Wald und Natur Ahornsamen geerntet werden.
 
 ###### Art. 3
 
@@ -74,11 +74,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 11.02.2008 | Erlass | Grunderlass | 11.02.2008 | 2008_015 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, c) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, g) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, i) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.02.2008 | 11.02.2008 | 2008_015 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, c) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, g) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, i) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.99 eingeordnet.
