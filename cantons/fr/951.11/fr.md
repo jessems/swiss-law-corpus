@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/951.11/versions/5738/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/951.11/versions/6024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur le tourisme
 
 (RT)
 
-du 21.02.2006 (version entrée en vigueur le 01.01.2016)
+du 21.02.2006 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -384,6 +384,10 @@ Arrête:
 
 <sup>2</sup> Sous réserve de l'article 41 du présent règlement, il n'est en aucun cas divisible.
 
+###### Art. 49a Taxe simplifiée en cas de réservation en ligne
+
+<sup>1</sup> Une taxe simplifiée, comprenant les taxes cantonale, régionale et locale, peut être établie sur la base d'un tarif unifié, fixé d'entente avec l'UFT.
+
 ## 4.3 Encaissement et perception de la taxe
 
 ###### Art. 50 Encaissement par les prestataires – Relevé des nuitées et des taxes (art. 40 LT)
@@ -397,6 +401,10 @@ Arrête:
 ###### Art. 51 Encaissement par les prestataires – Bateaux habitables: responsables de l'encaissement (art. 40 al. 2 LT)
 
 <sup>1</sup> L'encaissement de la taxe de séjour due par le propriétaire d'un bateau habitable incombe à l'exploitant du port d'attache.
+
+###### Art. 51a Encaissement par les prestataires – Plates-formes en ligne (art. 40 al. 2 LT)
+
+<sup>1</sup> Les plates-formes en ligne de réservation et de location d'hébergements peuvent encaisser la taxe, selon les modalités particulières prévues à l'article 49a.
 
 ###### Art. 52 Encaissement par les prestataires – Obligation de renseigner (art. 37 al. 2 LT)
 
@@ -694,6 +702,8 @@ Arrête:
 | 02.10.2012 | Art. 75 | modifié | 01.01.2013 | 2012_090 |
 | 11.11.2013 | Art. 27 | modifié | 01.01.2014 | 2013_114 |
 | 28.04.2015 | Art. 46 | modifié | 01.01.2016 | 2015_039 |
+| 25.03.2019 | Art. 49a | introduit | 01.04.2019 | 2019_018 |
+| 25.03.2019 | Art. 51a | introduit | 01.04.2019 | 2019_018 |
 
 # Tableau des modifications – Par article
 
@@ -703,4 +713,6 @@ Arrête:
 | Art. 27 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 39 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 46 | modifié | 28.04.2015 | 01.01.2016 | 2015_039 |
+| Art. 49a | introduit | 25.03.2019 | 01.04.2019 | 2019_018 |
+| Art. 51a | introduit | 25.03.2019 | 01.04.2019 | 2019_018 |
 | Art. 75 | modifié | 02.10.2012 | 01.01.2013 | 2012_090 |
