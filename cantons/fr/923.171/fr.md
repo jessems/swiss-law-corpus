@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.171"
 title: "Verordnung ILFD über die den Fischereivereinen für die Aufzucht zur Verfügung gestellten Wasserläufe für die Jahre 2016–2021"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.171/versions/5720/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.171/versions/6009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF concernant les cours d'eau mis à la disposition de sociétés de pêche pour l'élevage durant les années 2016–2021
 
-du 02.11.2015 (version entrée en vigueur le 01.01.2016)
+du 02.11.2015 (version entrée en vigueur le 01.04.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -51,7 +51,7 @@ Adopte ce qui suit:
 
 ###### Art. 6 Contrat
 
-<sup>1</sup> Le Service des forêts et de la faune, secteur faune aquatique et pêche (ci-après: le Service), attribue individuellement les ruisseaux d'élevage pour la période 2016–2021. Cette attribution et les modalités d'exploitation font l'objet de contrats conclus individuellement avec chaque société exploitante.
+<sup>1</sup> Le Service des forêts et de la nature, secteur faune aquatique et pêche (ci-après: le Service), attribue individuellement les ruisseaux d'élevage pour la période 2016–2021. Cette attribution et les modalités d'exploitation font l'objet de contrats conclus individuellement avec chaque société exploitante.
 
 <sup>2</sup> Le Service est chargé de veiller à l'application des contrats.
 
@@ -144,9 +144,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.11.2015 | Acte | acte de base | 01.01.2016 | 2015_107 |
+| 02.04.2019 | Art. 6 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.11.2015 | 01.01.2016 | 2015_107 |
+| Art. 6 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
