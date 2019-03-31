@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.31"
 title: "Beschluss zur Einführung von Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des Staates am Ufer des Neuenburgersees"
 lang: "de"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.31/versions/5386/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.31/versions/6287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5740"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss zur Einführung von Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des Staates am Ufer des Neuenburgersees
 
-vom 26.04.1983 (Fassung in Kraft getreten am 01.01.2008)
+vom 26.04.1983 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>3</sup> Sie sind nicht übertragbar und werden nicht erneuert.
 
-<sup>4</sup> Beim genannten Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt sein, die ebenfalls das Gelände nach den Anweisungen des Amtes für Wald, Wild und Fischerei instandzusetzen haben.
+<sup>4</sup> Beim genannten Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt sein, die ebenfalls das Gelände nach den Anweisungen des Amtes für Wald und Natur instandzusetzen haben.
 
 <sup>5</sup> Die natürlichen Gebiete, für welche die Bestimmungen der vorhergehenden Absätze angewendet werden, liegen auf folgenden Gemeinden:
 
@@ -91,7 +91,7 @@ beschliesst:
 
 <sup>3</sup> Sie sind nicht übertragbar und können nicht erneuert werden. Jedoch fünf Jahre vor ihrem Fristablauf werden die Parteien prüfen, ob die Gründe und Umstände, welche 1983 die Nicht-Erneuerung der Bewilligungen rechtfertigte, noch gültig bleiben.
 
-<sup>4</sup> Beim Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt werden, welche ebenfalls das Gelände nach den Anweisungen des Amtes für Wald, Wild und Fischerei instand setzen werden.
+<sup>4</sup> Beim Fristablauf müssen die Ferienhäuser auf Kosten der Eigentümer entfernt werden, welche ebenfalls das Gelände nach den Anweisungen des Amtes für Wald und Natur instand setzen werden.
 
 <sup>5</sup> Die Gebiete, für welche die Bestimmungen der vorhergehenden Absätze angewendet werden, liegen auf folgenden Gemeinden:
 
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>1</sup> Das natürliche Gebiet 6.1.2 Bst. d in Font, welches den Uferwald (Fichten) ohne Schilf umfasst und als Pufferzone betrachtet wird, untersteht den gleichen Rechtsvorschriften wie das benachbarte Gebiet 6.2 Bst. b (Art. 3 Abs. 5).
 
-<sup>2</sup> Der Staatsrat kann der Übertragung von Bewilligungen für vorhandene Häuser innerhalb der natürlichen Gebiete und innerhalb der Siedlungsgebiete (Raum für öffentliche Anlagen) zustimmen, unter der Voraussetzung, dass die Umstände dies zulassen. Ein entsprechendes Gesuch ist für die Häuser auf den öffentlichen Grundstücken des Staates an die Raumplanungs-, Umwelt- und Baudirektion zu richten und für die Häuser auf den privaten Grundstücken des Staates an das Amt für Wald, Wild und Fischerei.
+<sup>2</sup> Der Staatsrat kann der Übertragung von Bewilligungen für vorhandene Häuser innerhalb der natürlichen Gebiete und innerhalb der Siedlungsgebiete (Raum für öffentliche Anlagen) zustimmen, unter der Voraussetzung, dass die Umstände dies zulassen. Ein entsprechendes Gesuch ist für die Häuser auf den öffentlichen Grundstücken des Staates an die Raumplanungs-, Umwelt- und Baudirektion zu richten und für die Häuser auf den privaten Grundstücken des Staates an das Amt für Wald und Natur.
 
 ###### Art. 6 Geltungsbereich
 
@@ -141,9 +141,12 @@ BL/AGS 1983 f 171 / d 174
 | 11.12.2001 | Art. 2 | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 3 | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 5 | geändert | 01.01.2002 | 2002_008 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
+| 02.04.2019 | Art. 2 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -152,11 +155,14 @@ BL/AGS 1983 f 171 / d 174
 | Erlass | Grunderlass | 26.04.1983 | 30.06.1983 | BL/AGS 1983 f 171 / d 174 |
 | Art. 2 | geändert | 24.06.1997 | 01.07.1997 | BL/AGS 1997 f 308 / d 311 |
 | Art. 2 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 30.10.1984 | 01.11.1984 | BL/AGS 1984 f 277 / d 284 |
 | Art. 5 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Dieser Beschluss ist durch den Art. 14 Bst. b der Verordnung vom 27. November 2007 über die Naturverträge für die Ferienhäuser auf den Grundstücken des Staates am Ufer des Neuenburgersees aufgehoben (ASF 2007_115). Er ist danach durch die Verordnung vom 04.10.2010 zur Aufhebung der Verordnung vom 27.11.2007 über die Naturverträge für die Ferienhäuser auf den Grundstücken des Staates am Ufer des Neuenburgersees (ASF 2010_103) rückwirkend auf den 1.Januar 2008 wieder in Kraft gesetzt worden.
