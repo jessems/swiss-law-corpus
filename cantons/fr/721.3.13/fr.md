@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.13"
 title: "Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.13/versions/5354/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.13/versions/6281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6397"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière de La Souche, sur le territoire de la commune d'Arconciel
 
-du 07.01.2002 (version entrée en vigueur le 01.01.2003)
+du 07.01.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -37,9 +37,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière intégrale de La Souche le territoire situé sur la commune d'Arconciel compris dans le périmètre figurant sur le plan 1:5000 établi le 23 avril 2001 par le Service des forêts et de la faune.
+<sup>1</sup> Est déclaré réserve forestière intégrale de La Souche le territoire situé sur la commune d'Arconciel compris dans le périmètre figurant sur le plan 1:5000 établi le 23 avril 2001 par le Service des forêts et de la nature.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 25 juin 2001 passée entre la Fondation d'Hauterive, propriétaire de la forêt en question, et la Direction de l'intérieur et de l'agriculture[^2] est approuvée.
 
@@ -57,7 +57,7 @@ Arrête:
 
 ###### Art. 3
 
-<sup>1</sup> Le Service des forêts et de la faune est chargé de l'exécution de cette ordonnance qui entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2002.
+<sup>1</sup> Le Service des forêts et de la nature est chargé de l'exécution de cette ordonnance qui entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2002.
 
 2002_010
 
@@ -66,16 +66,22 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 07.01.2002 | Acte | acte de base | 01.01.2002 | 2002_010 |
-| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.01.2002 | 01.01.2002 | 2002_010 |
-| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.93 jusqu'au 14.09.2010.
 [^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
