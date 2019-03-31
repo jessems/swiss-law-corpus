@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "de"
-version: "2015-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/5714/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/6329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fähigkeitsprüfung für die Jagd
 
-vom 10.05.1999 (Fassung in Kraft getreten am 01.02.2015)
+vom 10.05.1999 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Prüfungskommission eingesetzt, deren Befugnisse und Aufgaben in diesem Reglement und in seinen Ausführungsbestimmungen festgelegt werden.
 
-<sup>2</sup> Die Prüfungskommission steht unter dem Vorsitz einer Vertreterin oder eines Vertreters des Amtes für Wald, Wild und Fischerei (das Amt); ihr gehören ferner fünf weitere von der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) ernannte Mitglieder an, die die Jägerschaft, die Ausbildnerinnen und Ausbildner der Kandidatinnen und Kandidaten sowie die Wildhut-Fischereiaufsicht vertreten.
+<sup>2</sup> Die Prüfungskommission steht unter dem Vorsitz einer Vertreterin oder eines Vertreters des Amtes für Wald und Natur (das Amt); ihr gehören ferner fünf weitere von der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) ernannte Mitglieder an, die die Jägerschaft, die Ausbildnerinnen und Ausbildner der Kandidatinnen und Kandidaten sowie die Wildhut-Fischereiaufsicht vertreten.
 
 <sup>3</sup> Die Mitglieder der Prüfungskommission erhalten eine Entschädigung, wie sie für Mitglieder von Kommissionen der Staatsverwaltung festgelegt ist. Sie sind verpflichtet, über alles, was die Prüfungen und die Kandidatinnen und Kandidaten betrifft, Stillschweigen zu wahren. Diese Verpflichtung bleibt nach Ausscheiden aus der Funktion weiter bestehen.
 
@@ -234,16 +234,16 @@ BL/AGS 1999 f 133 / d 136
 | 26.04.2000 | Art. 23 | geändert | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
 | 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 5 | geändert | 01.01.2003 | 2003_054 |
-| 08.04.2003 | Art. 6 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 8 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 9 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 11 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 14 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 17 | geändert | 01.01.2003 | 2003_054 (d) |
-| 08.04.2003 | Art. 19 | geändert | 01.01.2003 | 2003_054 (d) |
+| 08.04.2003 | Art. 6 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 8 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 9 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 11 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 17 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 19 | geändert | 01.01.2003 | 2003_054 |
 | 16.12.2003 | Art. 5 | geändert | 01.01.2004 | 2003_188 |
 | 20.01.2015 | Art. 9 | geändert | 01.02.2015 | 2015_008 |
 | 20.01.2015 | Art. 12 | geändert | 01.02.2015 | 2015_008 |
+| 02.04.2019 | Art. 5 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -256,18 +256,18 @@ BL/AGS 1999 f 133 / d 136
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 5 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
-| Art. 6 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
-| Art. 8 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 5 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 6 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 8 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | geändert | 20.01.2015 | 01.02.2015 | 2015_008 |
 | Art. 10 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 11 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 11 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 12 | geändert | 20.01.2015 | 01.02.2015 | 2015_008 |
 | Art. 13 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 14 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
 | Art. 15 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
 | Art. 16 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
-| Art. 17 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
-| Art. 19 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 (d) |
+| Art. 17 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 19 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 23 | geändert | 26.04.2000 | 26.04.2000 | BL/AGS 2000 f 216 / d 223 |
