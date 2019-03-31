@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.22"
 title: "Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/179965/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/190601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31888"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ J 1 50.22
 
 Tableau historique
 du 28 septembre 2006
-(Entrée en vigueur : 1 er juin 2011)
+(Entrée en vigueur : 1er juin 2011)
 
 I. Dispositions générales
 Parties contractantes
@@ -35,7 +35,8 @@ Champ d’application
 
 Du point de vue territorial
 
-La Convention Collective des Ingénieurs du Canton de Genève s’applique à l’ensemble du territoire genevois.
+La Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment à Genève (ci-après : la Convention) s’applique à l’ensemble du territoire
+genevois.(2)
 2.
 
 Du point de vue du genre d’entreprise
@@ -47,66 +48,8 @@ le canton de Genève et exécutent à titre principal ou accessoire des prestati
 Du point de vue du personnel
 
 La Convention s’applique aux travailleurs à temps complet ou à temps partiel employés dans les entreprises précitées au sens de l’alinéa 2 (indépendamment du mode de
-rémunération et de leur lieu d’engagement), selon les catégories ci-dessous.
-Les apprentis sont exclus du champ d’application de la convention. Leurs conditions de travail sont fixées par le contrat d’apprentissage.
-a)
-
-b)
-
-c)
-
-d)
-
-Ingénieurs EPF (master)
-–
-
-les diplômés de l’EPFL, de l’EPFZ ou les porteurs d’un diplôme universitaire équivalent;
-
-–
-
-les personnes inscrites en qualité d’ingénieur au REG A.
-
-Ingénieurs ETS – HES (bachelor)
-–
-
-les diplômés d’une Ecole Technique Supérieure (ETS) reconnue par la Confédération ou les porteurs d’un diplôme équivalent;
-
-–
-
-les personnes inscrites en qualité d’ingénieur – technicien au REG;
-
-–
-
-les diplômés d’une Haute Ecole Spécialisée (HES) reconnue par la Confédération.
-
-Techniciens (ET ou similaire)
-–
-
-les diplômés d’une école professionnelle en qualité de technicien ET;
-
-–
-
-les porteurs d’une maîtrise fédérale;
-
-–
-
-les personnes inscrites en qualité de technicien au registre C.
-
-Dessinateurs
-Les porteurs du Certificat Fédéral de Capacité (CFC) de dessinateur en génie-civil, en bâtiment, les porteurs d’un diplôme équivalent, ainsi que ceux bénéficiant d’une formation
-ou d’une expérience professionnelle équivalente.
-
-e)
-
-Personnel administratif
-Les porteurs du Certificat Fédéral de Capacité (CFC) d’employé de commerce, les porteurs d’un diplôme équivalent, ainsi que ceux bénéficiant d’une formation ou d’une
-expérience professionnelle équivalente.
-
-f)
-
-Cadres
-Les cadres sont celles et ceux qui exercent régulièrement des fonctions de chef(fe) de projet.
-
+rémunération et de leur lieu d’engagement).
+Les apprentis sont exclus du champ d'application de la Convention. Leurs conditions de travail sont fixées par le contrat d'apprentissage. (2)
 Art. 2
 
 Formation continue
@@ -135,13 +78,13 @@ La Commission paritaire a les compétences et remplit les tâches suivantes :
 
 a)
 
-elle garantit l’application uniforme de la présente convention;
+elle est compétente pour l’application et l’interprétation de la présente Convention et en garantit l’application uniforme;
 
 b)
 
-elle procède aux contrôles de l’application et sanctionne les contrevenants. L’employeur ou l’employé qui enfreint les dispositions de la présente convention peut être
-astreint au paiement d’une peine conventionnelle s’élevant au maximum à 10 000 F par cas et par travailleur. La Commission peut décider d’adresser un avertissement
-avant d’infliger une amende;
+elle procède aux contrôles de l’application, au besoin par le biais d’une fiduciaire ou d’un tiers compétent, et sanctionne les contrevenants. L’employeur ou l’employé qui
+enfreint les dispositions de la présente Convention peut être astreint au paiement d’une peine conventionnelle s’élevant au maximum à 10 000 francs par cas et par
+travailleur. La Commission peut décider d’adresser un avertissement avant d’infliger une amende;
 
 c)
 
@@ -149,28 +92,38 @@ elle procède au recouvrement des amendes conventionnelles, au besoin par voie j
 
 d)
 
-la Commission paritaire est compétente pour l’application et l’interprétation de la présente convention;
+elle est compétente pour la gestion et l’utilisation des fonds paritaires. Pour ce faire, elle établit un budget et approuve les comptes annuels; elle édicte un règlement sur
+les fonds paritaires;
 
 e)
 
-elle édicte un règlement sur le fond paritaire. Elle gère le fond et, pour ce faire, édicte un budget et les comptes annuels;
+elle est compétente pour la perception de la contribution aux frais d’exécution;
 
 f)
 
-elle ordonne des contrôles relatifs au paiement de la contribution des travailleurs et des employeurs à une fiduciaire ou à un tiers compétent;
+elle ordonne des contrôles relatifs au paiement de la contribution des travailleurs et des employeurs, au besoin par le biais d’une fiduciaire ou d’un tiers compétent, pour
+s’assurer que la contribution est correctement perçue et, le cas échéant, reversée à qui de droit; elle procède au recouvrement de la contribution, au besoin, par voie
+judiciaire;
 
 g)
 
-elle peut mettre en place des projets pour la formation continue, la promotion du métier et la santé et la sécurité au travail;
+dans le cadre des contrôles, la Commission paritaire peut exiger des employeurs l’accès à tous les documents permettant de vérifier le respect des obligations
+conventionnelles ainsi qu’aux lieux de travail et aux employés afin de questionner ceux-ci si besoin;
 
 h)
 
-l’instance de recours contre les décisions de la Commission paritaire est la Chambre des relations collectives du travail (CRCT).
+elle peut mettre en place des projets pour la formation continue , la promotion du métier et la santé et la sécurité au travail;
+
+i)
+
+les décisions de la Commission paritaire peuvent être contestées devant la Chambre des relations collectives du travail (CRCT). (2)
 
 Financement
 Les frais liés au fonctionnement de la Commission paritaire sont pris en charge par les fonds paritaires.
 
 5.
+
+6.
 
 Contribution aux frais d’exécution
 a)
@@ -183,7 +136,7 @@ la contribution d’exécution patronale est fixée à 0,1% des salaires bruts s
 
 c)
 
-l’utilisation des fonds paritaires est de la compétence des Commissions professionnelles paritaires cantonales (CPPC) et servira notamment au :
+l’utilisation des fonds paritaires est de la compétence de la Commission paritaire et servira notamment au :
 –
 
 contrôle de l’application de la CCT,
@@ -214,9 +167,7 @@ santé et sécurité au travail,
 
 –
 
-etc.
-
-6.
+etc.(2)
 
 La Commission paritaire ordonne des contrôles fiduciaires pour s’assurer que les contributions des travailleurs et des employeurs sont correctement perçues et, le cas échéant,
 reversées à qui de droit.
@@ -233,7 +184,7 @@ exemplaire de la présente convention collective de travail.
 
 2.
 
-La Commission paritaire tient à disposition des employeurs un contrat individuel de travail type. Le contrat de travail individuel devra impérativement contenir :
+Le contrat de travail individuel devra impérativement contenir :
 –
 
 la fonction – catégorie professionnelle
@@ -248,7 +199,7 @@ le salaire mensuel brut
 
 –
 
-les allocations et/ou les indemnités fixes
+les allocations et/ou les indemnités fixes (2)
 
 Art. 5
 
@@ -449,8 +400,8 @@ Art. 16
 Jours fériés et ponts
 
 A Genève, les jours fériés payés sont :
-
 1 er janvier – Vendredi Saint – Lundi de Pâques – Ascension – Lundi de Pentecôte – 1 er Août – Jeûne genevois (a) – Noël – 31 décembre (9 jours).
+
 2.
 
 Un jour férié n’est pas compensé lorsqu’il coïncide avec un samedi ou un dimanche ou un jour non travaillé pour les travailleurs à temps partiel.
@@ -502,7 +453,7 @@ En cas de dénonciation du contrat (par l’employeur ou par l’employé), les 
 semaine.
 
 V. Rémunération, frais et indemnités diverses
-Art. 18(1)
+Art. 18(2)
 
 Salaires
 
@@ -522,9 +473,8 @@ Les allocations familiales sont fixées par la législation cantonale. Elles son
 
 4.
 
-Les salaires bruts minimaux mensuels et annuels (correspondant à 13 mensualités) selon l’expérience et la catégorie professionnelle sont donnés dans le tableau ci-dessous :
-minimum
-à la fin de la formation
+Les salaires bruts minimaux mensuels et annuels (correspondant à 13 mensualités) selon l’expérience et la catégorie professionnelle sont donnés dans le tableau suivant :
+de 0 à 3 ans de pratique
 
 minimum
 après 3 ans de pratique
@@ -532,75 +482,77 @@ après 3 ans de pratique
 minimum
 après 6 ans de pratique
 
-Ingénieurs EPF
+Ingénieurs Master
 
-5 480 F
-71 240 F
+5 480 fr.
+71 240 fr.
 
-6 120 F
-79 560 F
+6 120 fr.
+79 560 fr.
 
-6 760 F
-87 880 F
+6 760 fr.
+87 880 fr.
 
-Ingénieurs ETS – HES
+Ingénieurs Bachelor
 
-4 820 F
-62 660 F
+4 820 fr.
+62 660 fr.
 
-5 450 F
-70 850 F
+5 450 fr.
+70 850 fr.
 
-6 030 F
-78 390 F
+6 030 fr.
+78 390 fr.
 
 Techniciens
 (ET ou similaire)
 
-4 460 F
-57 980 F
+4 460 fr.
+57 980 fr.
 
-5 040 F
-65 520 F
+5 040 fr.
+65 520 fr.
 
-5 620 F
-73 060 F
+5 620 fr.
+73 060 fr.
 
 Dessinateurs
 
-4 154 F
-54 002 F
+4 154 fr.
+54 002 fr.
 
-4 674 F
-60 762 F
+4 674 fr.
+60 762 fr.
 
-5 277 F
-68 601 F
+5 277 fr.
+68 601 fr.
 
 Personnel administratif
 
-4 154 F
-54 002 F
+4 154 fr.
+54 002 fr.
 
-4 674 F
-60 762 F
+4 674 fr.
+60 762 fr.
 
-5 277 F
-68 601 F
+5 277 fr.
+68 601 fr.
 
-Salaire mensuel minimum
-Stagiaires
+Les formations prévues ci-dessus sont celles requises par le poste à occuper.
+Sont réservés les cas d’intégration sociale, les cas de réinsertion professionnelle et les emplois en marge des études. Ces derniers doivent impérativement être soumis à
+l’approbation de la Commission paritaire avant le début des rapports de travail en cas de conditions salariales différentes de celles prévues par la présente convention.
+Salaire mensuel minimum des stagiaires, dans le cadre des formations suivantes :
 –
 
 Master
 
-2 500 F
+2 500 fr.
 
 –
 
 Bachelor
 
-1 500 F
+1 500 fr.
 
 –
 
@@ -617,60 +569,64 @@ c)
 
 d)
 
-Ingénieurs EPF (master)
+Ingénieurs titulaires d’un Master
 –
 
-Les diplômés de l’EPFL, de l’EPFZ ou les porteurs d’un diplôme universitaire équivalent
-
-–
-
-Les personnes inscrites en qualité d’ingénieur au REG A
-
-Ingénieurs ETS – HES (bachelor)
-–
-
-Les diplômés d’une Ecole Technique Supérieure (ETS) reconnue par la Confédération ou les porteurs d’un diplôme équivalent
+les diplômés d’une Ecole Polytechnique Fédérale (EPFL/EPFZ) et les porteurs d’un diplôme équivalent;
 
 –
 
-Les personnes inscrites en qualité d’ingénieur – technicien au REG B
+les diplômés d’une Haute Ecole Spécialisée (HES) reconnue par la Confédération et les porteurs d’un diplôme équivalent;
 
 –
 
-Les diplômés d’une Haute Ecole Spécialisée (HES) reconnue par la Confédération
+les personnes inscrites en qualité d’ingénieur au REG A.
+
+Ingénieurs titulaires d’un Bachelor
+–
+
+les diplômés d’une Haute Ecole Spécialisée (HES) reconnue par la Confédération et les porteurs d’un diplôme équivalent;
+
+–
+
+les diplômés d’une Ecole Technique Supérieure (ETS) reconnue par la Confédération et les porteurs d’un diplôme équivalent;
+
+–
+
+les personnes inscrites en qualité d’ingénieur-technicien au REG B.
 
 Techniciens (ET ou similaire)
 –
 
-Les diplômés d’une école professionnelle en qualité de technicien ET
+les diplômés d’une école professionnelle en qualité de technicien ET;
 
 –
 
-Les porteurs d’une maîtrise fédérale
+les porteurs d’une maîtrise fédérale;
 
 –
 
-Les personnes inscrites en qualité de technicien au registre C
+les personnes inscrites en qualité de technicien au registre C.
 
 Dessinateurs
-Les porteurs du Certificat Fédéral de Capacité (CFC) de dessinateur en génie-civil, en bâtiment, les porteurs d’un diplôme équivalent, ainsi que ceux bénéficiant d’une formation
+Les porteurs du Certificat Fédéral de Capacité (CFC) de dessinateur en génie civil, en bâtiment, les porteurs d’un diplôme équivalent, ainsi que ceux bénéficiant d’une formation
 ou d’une expérience professionnelle équivalente.
 
 e)
 
 Personnel administratif
-Les porteurs du Certificat Fédéral de Capacité (CFC) d’employé de commerce, les porteurs d’un diplôme équivalent, ainsi que ceux bénéficiant d’une formation ou d’une
-expérience professionnelle équivalente.
+Les porteurs du Certificat Fédéral de Capacité (CFC) d’employé de commerce, les porteurs d’un diplôme équivalent, ainsi que ceux pouvant justifier d’aptitudes ou d’une
+expérience professionnelle équivalente pour le poste occupé.
 
 f)
 
 Cadres
-Les cadres sont celles et ceux qui exercent régulièrement des fonctions de chef(fe) de projet.
+Les cadres sont celles et ceux qui exercent régulièrement des fonctions de chef(fe) de projet et qui bénéficient d’un pouvoir de signature.
 
 g)
 
 Stagiaires
-Sont considérés comme stages, ceux prévus dans le cadre des cursus de formation suivants :
+Sont considérés comme stages ceux prévus dans le cadre des formations ci-dessous :
 –
 
 Master : stage maximum de 6 mois
@@ -685,12 +641,6 @@ Stage passerelle HES : maximum 12 mois
 
 Toute autre forme de stage doit impérativement recevoir l’approbation de la commission paritaire avant le début du stage.
 Aucune déduction sur le salaire du stagiaire, en faveur de l’école, n’est autorisée.
-5.
-
-Augmentation des salaires minimaux
-Les parties contractantes se rencontrent à la fin de chaque année pour calculer le tableau des augmentations des salaires minimaux, qui sera établi sous forme d’avenant à la
-convention et soumis à une procédure d’extension.
-
 Art. 19
 
 Frais et indemnités diverses
@@ -705,11 +655,11 @@ Les frais suivants font l’objet d’un remboursement dont le montant est:
 Valeur
 Voiture, par kilomètre
 
-0,60 F
+0,60 fr.
 
 Moto / scooter, par kilomètre
 
-0,30 F
+0,30 fr.
 
 VI. Prestations sociales
 Art. 20
@@ -817,13 +767,26 @@ la prime annuelle (part employeur et part travailleur) et la contribution mensue
 
 L’article 51 LPP prévoit la gestion paritaire (employeur − travailleur) de l’organe suprême de la caisse de prévoyance.
 
+Art. 25bis(2)
+
+Travail au noir
+
+1.
+
+Tout travail non déclaré aux assurances sociales est interdit.
+
+2.
+
+L’employeur ne doit pas faire exécuter sciemment ou faire effectuer ou favoriser du travail, rémunéré ou non, qui ne soit pas déclaré aux assurances sociales.
+
 VII. Dispositions finales
-Art. 26
+Art. 26(2)
 1.
 
 Entrée en vigueur
 
-La présente convention entre en vigueur le 1 er juin 2011 et prendra fin le 31 décembre 2013.
+Les présentes modifications entrent en vigueur au 1 er janvier 2019 et la CCT est prorogée jusqu’au 31 décembre 2021. Elles modifient le texte conventionnel initialement adopté
+par les parties le 1 er juin 2011 et révisé le 1 er octobre 2016.
 
 Art. 27
 
@@ -831,8 +794,8 @@ Renouvellement
 
 1.
 
-La convention se renouvelle par tacite reconduction pour une année et ainsi de suite d’année en année, sauf dénonciation donnée par l’une des associations contractantes, 3
-mois avant son échéance, par lettre recommandée expédiée à la dernière adresse connue du secrétariat de l’autre partie contractante.
+La convention se renouvelle par tacite reconduction pour une année et ainsi de suite d’année en année, sauf dénonciation donnée par l‘une des associations contractantes, 6
+mois avant son échéance, par lettre recommandée expédiée à la dernière adresse connue du secrétariat de l’autre partie contractante.(2)
 
 2.
 
@@ -860,10 +823,14 @@ vigueur
 01.06.2011
 
 27.07.2016
+30.01.2019
 
 01.10.2016
+01.04.2019
 
 a. ad 16/1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 18
+2. n. : 25bis;
+n.t. : 1/1, 1/3, 3/3, 3/5, 4/2, 18, 26, 27/1
