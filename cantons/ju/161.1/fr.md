@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/47104/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/47106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -33,6 +33,12 @@ s'applique pas aux élections qui ont lieu en assemblée communale.2)
 
 l'exécution de la présente loi, ainsi qu'à celle de la loi fédérale sur les droits
 politiques3).
+3
+
+La Chancellerie d'Etat peut, pour le surplus, édicter des directives
+complétant la présente loi et l'ordonnance afin d'assurer une pratique
+uniforme, en particulier dans le cadre de la tenue du registre des électeurs,
+des opérations préalables au scrutin et du dépouillement.40)
 Terminologie
 
 Art. 1a32) Les termes utilisés dans la présente loi pour désigner des
@@ -45,6 +51,10 @@ Art. 2 1 Les Suisses, hommes et femmes, âgés de dix-huit ans et domiciliés
 depuis trente jours dans le Canton, sont électeurs lors des scrutins
 cantonaux. Ils sont électeurs pour les scrutins de la commune s'ils sont
 domiciliés depuis trente jours dans la commune.2)
+
+1
+
+161.1
 2
 
 Possèdent le droit de vote en matière bourgeoise tous les bourgeois et
@@ -52,10 +62,6 @@ bourgeoises domiciliés dans la commune ou section de commune et qui ont le
 droit de vote en matière cantonale. Le règlement de la commune bourgeoise
 peut accorder le droit de vote à tous les bourgeois et bourgeoises jouissant
 des droits civiques et domiciliés hors de la commune.
-
-1
-
-161.1
 Les gens du voyage ont le droit de vote en matière cantonale s’ils
 s’inscrivent dans le registre des électeurs de leur commune d’origine où ils
 exercent leur droit de vote.5)
@@ -96,10 +102,16 @@ Les électeurs sont enregistrés d'office lorsqu'ils réunissent les conditions
 légales. Ils sont également enregistrés s'ils établissent qu'ils réuniront ces
 conditions au jour du plus prochain scrutin. Nul ne peut être enregistré dans
 plus d'une commune.
-2bis Pour le vote des Suisses de l'étranger, un registre est tenu par chaque
+2bis Le registre est informatisé et harmonisé dans tout le Canton.32)41)
 
-commune. Celui-ci est informatisé et harmonisé dans tout le Canton. La
-Chancellerie d'Etat y a accès.32)
+2
+
+161.1
+
+2ter La Chancellerie d'Etat a accès aux registres communaux des électeurs et
+
+peut en traiter les données utiles pendant le temps nécessaire à l'organisation
+des élections et votations.40)
 3 Le registre des électeurs est public.
 
 Correction du
@@ -107,11 +119,6 @@ registre
 
 Art. 5 1 La personne qui n'est pas enregistrée et qui estime qu'elle devrait
 l'être peut demander au préposé de compléter le registre.
-
-2
-
-161.1
-
 2 La
 
 décision du préposé peut être attaquée dans les dix jours auprès du
@@ -141,6 +148,11 @@ communaux.10)
  à la présidence et à la vice-présidence des assemblées communales;
  et dans les conseils communaux, à l’exception de la mairie.11)37)
 Art. 7 à 1012)
+
+3
+
+161.1
+
 SOUS-TITRE II : Exercice du droit de vote
 Lieu du scrutin
 
@@ -156,11 +168,6 @@ Matériel de vote
 
 Art. 13 1 La qualité d'électeur est établie par la présentation de la carte
 d'électeur.
-
-3
-
-161.1
-
 1bis …13)
 2 Le droit de vote est exercé au moyen d'un bulletin officiel.
 
@@ -168,8 +175,9 @@ Fourniture du
 matériel de vote
 
 Art. 14 1 Les communes font parvenir à tous les électeurs de leur ressort, au
-moins dix jours avant celui du scrutin, leur carte d'électeur, ainsi que le ou les
-bulletins officiels et, s'il s'agit d'un référendum, le texte soumis au vote.
+plus tôt quatre semaines mais au plus tard trois semaines avant le jour du
+scrutin, leur carte d'électeur, ainsi que le ou les bulletins officiels et, s'il s'agit
+d'un référendum, le texte soumis au vote.41)
 2
 
 Des bulletins officiels sont mis à la disposition des électeurs dans les
@@ -192,6 +200,10 @@ qu'aux candidats ayant obtenu un nombre de suffrages équivalant à trois pour
 cent au moins du nombre des bulletins valables. Les frais d'impression et de
 distribution des bulletins des candidats n'ayant pas obtenu ce résultat sont à
 leur charge.14)28)
+
+4
+
+161.1
 4
 
 Les bulletins supplémentaires sont à la charge des personnes ou
@@ -210,11 +222,6 @@ conseil communal; il est composé d'au moins trois électeurs domiciliés dans
 son ressort, et d'au moins cinq lors d'élections; dans ce dernier cas, les forces
 politiques y sont équitablement représentées; plusieurs communes peuvent
 former un bureau électoral.8)
-
-4
-
-161.1
-
 2 La
 
 participation au bureau électoral est un devoir auquel nul ne peut se
@@ -240,16 +247,17 @@ correspondance
 Art. 18 1 L’électeur peut voter par correspondance dès qu’il a reçu sa carte et
 le matériel nécessaire. Le matériel de vote permet l’identification de l’électeur
 ayant voté par correspondance tout en garantissant le secret du vote. 15)
-2 Le vote peut être exercé de n’importe quel endroit. 15)
+2 Le vote peut être exercé de n’importe quel endroit.15)
 2bis
 
 L'enveloppe de vote peut également être remise directement à
 l'administration communale avant le scrutin durant les heures d'ouverture du
 bureau communal.32)
-3 Les militaires en service et les personnes accomplissant un service dans
 
-l'organisation de la protection civile peuvent aussi voter par correspondance
-lors des scrutins cantonaux et communaux.
+5
+
+161.1
+3 …42)
 4 Les Suisses de l'étranger inscrits dans le registre des électeurs reçoivent le
 
 matériel de vote par correspondance sans en faire la demande au
@@ -260,11 +268,6 @@ Art. 19 1 Le secret du vote doit être assuré.
 2 Les bulletins envoyés par correspondance sont introduits dans l'urne avant
 
 le dépouillement du scrutin.33)
-
-5
-
-161.1
-
 Timbre
 
 Art. 20 Tous les bulletins doivent recevoir le timbre du bureau électoral avant
@@ -301,6 +304,10 @@ bourgeoises.
 4 L'élection des conseillers aux Etats a lieu le même jour que celle du Conseil
 
 national.
+6
+
+161.1
+
 Commencement
 de la
 législature33)
@@ -312,11 +319,6 @@ autorités qui relèvent de sa compétence.
 3 Les autres autorités se constituent dans les quinze premiers jours de l'année
 
 civile qui suit le jour de l'élection.
-
-6
-
-161.1
-
 4
 
 Les charges des anciennes autorités prennent fin la veille de la séance
@@ -332,6 +334,18 @@ Art. 24 A moins que la présente loi n'en dispose autrement, le Gouvernement
 prend les mesures qui se rapportent aux scrutins du Canton; les conseils
 communaux prennent celles qui se rapportent aux scrutins des communes. 2)
 
+Moyens de
+contrôle
+
+Art. 24a40) 1 Le Gouvernement peut, par voie d'ordonnance ou sous la forme
+de décisions ponctuelles justifiées par les circonstances dans le cadre d'un
+scrutin, prévoir des moyens de contrôle et des modalités particulières quant à
+l'exercice du droit de vote.
+2 Il peut notamment prévoir :
+
+a) le recours à des observateurs;
+b) des contrôles pendant l'exercice du droit de vote, pendant le dépouillement
+et a posteriori.
 Publication des
 résultats des
 scrutins
@@ -348,6 +362,11 @@ scrutins
 
 Art. 27 1 Le Parlement constate, dans sa séance constitutive, le résultat de
 son élection, ainsi que celui de l'élection des suppléants.
+
+7
+
+161.1
+
 2
 
 Le Gouvernement constate le résultat des autres élections du Canton et
@@ -370,10 +389,6 @@ Réélection
 
 Art. 29a18) 1 Les députés et les suppléants ne sont rééligibles que deux fois
 consécutivement.
-7
-
-161.1
-
 2 En cas d'accession à la fonction de suppléant en cours de législature, la
 
 période n'est pas prise en considération.
@@ -394,17 +409,21 @@ Art. 31 Les sièges du Parlement sont répartis entre les districts selon les
 règles suivantes :
 a)
 trois sièges sont attribués à chaque district;
-33)
+33)41)
 b)
-la population résidante au 31 décembre de l'année précédant l'élection
-est divisée par le nombre des sièges qui n'ont pas été attribués dans la
-première répartition. Le résultat, arrondi au nombre entier
-immédiatement supérieur, est le quotient. Chaque district reçoit autant
-de sièges que le chiffre de sa population de résidence contient de fois le
-quotient;
+la population résidante au 31 décembre de la deuxième année
+précédant l'élection est divisée par le nombre des sièges qui n'ont pas
+été attribués dans la première répartition; le résultat, arrondi au nombre
+entier immédiatement supérieur, est le quotient; chaque district reçoit
+autant de sièges que le chiffre de sa population de résidence contient
+de fois le quotient;
 c)
-les sièges qui n'ont pas été attribués lors de la deuxième répartition sont
-attribués aux districts qui ont obtenu les restes les plus forts.
+les sièges qui n'ont pas été attribués lors de la deuxième répartition
+sont attribués aux districts qui ont obtenu les restes les plus forts.
+
+8
+
+161.1
 
 Système
 électoral
@@ -415,8 +434,8 @@ proportionnelle.
 Listes
 
 Art. 33 1 Pour chaque district, les listes de candidats doivent parvenir à la
-Chancellerie d'Etat au plus tard le lundi de la sixième semaine qui précède
-l'élection, à 18 heures.7)33)
+Chancellerie d'Etat au plus tard le lundi de la huitième semaine qui précède
+l'élection, à 12 heures.7)3341))
 2 Une liste ne peut porter plus de noms qu'il n'y a de sièges dans le district.
 3 Chaque liste indique le nom, le prénom, l'année de naissance, la profession,
 
@@ -427,10 +446,6 @@ le domicile (adresse exacte) et le lieu d'origine des candidats.
 domiciliés dans le district, dont deux mandataires et un suppléant; si ceux-ci
 ne sont pas désignés, sont considérés comme tels les électeurs dont le nom
 figure en tête de liste.8)
-
-8
-
-161.1
 6 Un électeur ne peut apposer sa signature sur plus d'une liste.
 
 Domicile
@@ -451,20 +466,26 @@ Corrections et
 compléments
 
 Art. 36 1 Les personnes qui déclinent leur candidature le font savoir à la
-Chancellerie d'Etat au plus tard le vendredi de la sixième semaine qui précède
-l'élection, à 18 heures.7)33)
+Chancellerie d'Etat au plus tard le vendredi de la huitième semaine qui précède
+l'élection, à 12 heures.7)33)41)
 2 Les mandataires de la liste la corrigent ou la complètent, s'il y a lieu, au plus
 
-tard le lundi de la cinquième semaine qui précède l'élection, à 18 heures.7)33)
+tard le lundi de la septième semaine qui précède l'élection, à 12 heures.7)33)41)
 3 Les candidatures déclinées ou contraires à la loi sont considérées comme
 
 non écrites.
+
+9
+
+161.1
+
 Bulletins officiels
 
-Art. 37 Les communes font parvenir à tous les électeurs de leur ressort, au
-moins dix jours avant l'élection, des bulletins officiels imprimés reproduisant
-les listes du district (avec le nom, le prénom, l'année de naissance, la
-profession et le domicile des candidats) et un bulletin officiel blanc.
+Art. 3741) Les communes font parvenir à tous les électeurs de leur ressort, au
+plus tôt quatre semaines mais au plus tard trois semaines avant l'élection, des
+bulletins officiels imprimés reproduisant les listes du district (avec le nom, le
+prénom, l'année de naissance, la profession et le domicile des candidats) et
+un bulletin officiel blanc.
 
 Manières de
 voter
@@ -482,10 +503,6 @@ candidats sont attribués à la liste dont la dénomination figure en tête du
 bulletin;
 c) il dépose un bulletin officiel blanc où il a porté le nom de candidats du
 district, en en cumulant s'il lui plaît;
-
-9
-
-161.1
 d) il dépose un bulletin officiel blanc où, sans porter le nom d'aucun candidat,
 il attribue ses suffrages à une liste de son choix en la désignant
 clairement;
@@ -510,6 +527,9 @@ d) le nombre des suffrages non nominatifs qui sont attribués à chaque liste
 (suffrages complémentaires);
 e) le nombre des suffrages de chaque liste (suffrages nominatifs et suffrages
 complémentaires);
+10
+
+161.1
 f) le nombre des suffrages inutilisés.
 2
 
@@ -532,10 +552,6 @@ d'un.
 Un siège est attribué à la liste qui a le plus fort quotient.
 L'opération se répète jusqu'à ce que tous les sièges soient répartis.
 En cas d'égalité de quotient pour le dernier siège, le sort décide.
-
-10
-
-161.1
 
 Désignation des
 élus
@@ -571,6 +587,10 @@ la législature
 Art. 44 1 En cas de vacance durant la législature, le député qui quitte le
 Parlement est remplacé par le premier suppléant figurant sur la même liste. Si
 celui-ci refuse de siéger, le suivant prend sa place.
+11
+
+161.1
+
 2 S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 
 peuvent désigner un candidat supplémentaire, qui est élu sans vote; faute de
@@ -589,12 +609,8 @@ Défaut de liste
 Art. 46 Si, dans l'un quelconque des cas d'élection, aucune liste n'a été
 déposée, l'élection a lieu à la majorité relative. Les électeurs peuvent donner
 leurs suffrages à toute personne éligible. Le cumul n'est pas admis.
-
-11
-
-161.1
-
 TITRE III : Election des suppléants
+
 Principe
 
 Art. 47 1 Les électeurs élisent les suppléants en même temps que les
@@ -626,6 +642,10 @@ quatre suppléants.
 3 En cas de vacance concernant les suppléants, sont applicables les mêmes
 
 règles que pour les députés.
+12
+
+161.1
+
 Renvoi
 
 Art. 50 Pour le surplus, sont applicables les règles qui régissent l'élection du
@@ -645,10 +665,6 @@ Art. 52
 L'élection a lieu dans le Canton, qui constitue une seule
 circonscription.
 
-12
-
-161.1
-
 Système
 électoral
 
@@ -659,8 +675,8 @@ Actes de
 candidature
 
 Art. 54 1 Les actes de candidature doivent parvenir à la Chancellerie d'Etat
-au plus tard le lundi de la sixième semaine qui précède l'élection, à
-18 heures.7)33)
+au plus tard le lundi de la huitième semaine qui précède l'élection, à
+12 heures.7)33)41)
 2 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 
 profession, le domicile (adresse exacte) et le lieu d'origine du candidat.
@@ -682,15 +698,19 @@ Corrections et
 compléments
 
 Art. 56 1 Les actes de candidature peuvent être corrigés au plus tard le lundi de
-la cinquième semaine qui précède l'élection, à 18 heures.7)33)
+la septième semaine qui précède l'élection, à 12 heures.7)33)41)
 2
 
 Ils ne peuvent être complétés que si un candidat devient inéligible; ce
-complément peut être apporté jusqu'au lundi qui précède l'élection, à 18
-heures.8)
+complément peut être apporté jusqu'au lundi qui précède l'élection, à
+12 heures.8)41)
 3
 
 La candidature, une fois signée, ne peut plus être déclinée.
+
+13
+
+161.1
 
 Report de
 l’élection
@@ -702,15 +722,11 @@ aux délais fixés par la présente loi, notamment à l'article 23, alinéa 2.
 
 Bulletins officiels
 
-Art. 58 Les communes font parvenir à tous les électeurs de leur ressort, au
-moins dix jours avant l'élection, des bulletins officiels imprimés portant le nom
-du ou des candidats et un bulletin officiel blanc. Si un acte de candidature est
-complété ultérieurement, le Gouvernement distribue un nouveau bulletin
-officiel imprimé.
-
-13
-
-161.1
+Art. 5841) Les communes font parvenir à tous les électeurs de leur ressort, au
+plus tôt quatre semaines mais au plus tard trois semaines avant l'élection, des
+bulletins officiels imprimés portant le nom du ou des candidats et un bulletin
+officiel blanc. Si un acte de candidature est complété ultérieurement, le
+Gouvernement distribue un nouveau bulletin officiel imprimé.
 
 Manière de voter
 
@@ -749,6 +765,10 @@ Ballottage
 
 Art. 62 1 Si moins de cinq candidats ont obtenu la majorité absolue (ballottage),
 il est procédé à un second tour de scrutin pour les sièges qui restent à pourvoir.
+
+14
+
+161.1
 2
 
 Le second tour du scrutin a lieu le troisième dimanche après le premier
@@ -761,17 +781,13 @@ Art. 63 1 Un candidat au premier tour peut renoncer à sa candidature pour le
 deuxième tour.
 2 Les candidatures doivent parvenir à la Chancellerie d'Etat le mercredi qui
 
-suit le premier tour, à 18 heures. Elles sont rendues publiques par le Journal
-officiel et par affichage dans les communes.15)
-
-14
-
-161.1
-
+suit le premier tour, à 12 heures. Elles sont rendues publiques par le Journal
+officiel.15)41)
 3
 
 Ne peuvent faire acte de candidature que les personnes qui s'étaient
-présentées au premier tour.
+présentées au premier tour et qui ont obtenu au moins cinq pour cent des
+suffrages exprimés.41)
 Matériel de vote
 
 Art. 6415) Les communes font parvenir les cartes d’électeur et les bulletins
@@ -810,6 +826,10 @@ Art. 6933) 1 En cas de vacance pendant la législature, il est procédé à une
 élection complémentaire selon le système de la majoritaire à deux tours.
 2 Les personnes élues le sont pour la fin de la législature.
 
+15
+
+161.1
+
 Défaut de listes
 
 Art. 70 Si, dans l'un quelconque des cas d'élection, aucun acte de
@@ -821,10 +841,6 @@ Périodicité
 
 Art. 71 Les deux députés au Conseil des Etats sont élus simultanément pour
 une durée de quatre ans.
-
-15
-
-161.1
 
 Circonscription
 électorale
@@ -847,7 +863,8 @@ par analogie, sous réserve de celles qui suivent.
 Listes
 
 Art. 75 1 Les listes de candidats doivent parvenir à la Chancellerie d'Etat au
-plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heures.8)33)
+plus tard le lundi de la huitième semaine qui précède l'élection, à
+12 heures.8)33)41)
 2 Chaque liste doit porter la signature manuscrite du ou des candidats et celle
 
 d'au moins cinquante électeurs domiciliés dans le Canton, dont deux
@@ -856,10 +873,10 @@ comme tels les électeurs dont le nom figure en tête de liste.8)
 3 La candidature, une fois signée, ne peut plus être déclinée.
 4
 
-Les listes peuvent être corrigées au plus tard le lundi de la cinquième
-semaine qui précède l'élection, à 18 heures; elles ne peuvent être complétées
+Les listes peuvent être corrigées au plus tard le lundi de la septième
+semaine qui précède l'élection, à 12 heures; elles ne peuvent être complétées
 que si un candidat devient inéligible; ce complément peut être apporté au plus
-tard le lundi de la deuxième semaine qui précède l'élection, à 18 heures. 8)33)
+tard le lundi de la deuxième semaine qui précède l'élection, à 12 heures.8)33)41)
 Report de
 l’élection
 
@@ -868,15 +885,15 @@ semaine qui précède l'élection et la clôture du scrutin, l'élection est ann
 reportée au deuxième dimanche suivant; le Gouvernement prend les mesures
 nécessaires et fixe les délais.
 
+16
+
+161.1
+
 Manière de voter
 
 Art. 77 1 L'électeur dispose de deux suffrages. Il vote pour un ou pour deux
 candidats.
 2 Il ne peut donner qu'un suffrage à un candidat.
-
-16
-
-161.1
 
 Elections
 complémentaires
@@ -897,8 +914,9 @@ la représentation proportionnelle.8)
 TITRE Vbis : Election des députés au Conseil national11)
 Listes
 
-Art. 78a11) 33) Les listes de candidats doivent parvenir à la Chancellerie d’Etat
-au plus tard le lundi de la sixième semaine qui précède l’élection, à 18 heures.
+Art. 78a11)33)41) Les listes de candidats doivent parvenir à la Chancellerie
+d’Etat au plus tard le lundi de la huitième semaine qui précède l’élection, à
+12 heures.
 TITRE VI9)
 Art. 79 et 809)
 TITRE VII : Elections communales19)
@@ -912,6 +930,11 @@ Art. 818) 1 La commune forme en principe une seule circonscription électorale.
 peuvent être maintenues pour l'élection au conseil communal et au conseil
 général jusqu'à la fin de la législature au cours de laquelle la fusion prend
 effet. La convention de fusion règle la répartition des sièges.38)
+
+17
+
+161.1
+
 2
 
 La législature de toutes les autorités communales est de cinq ans, sauf
@@ -921,10 +944,6 @@ disposition fédérale ou cantonale contraire.33)
 relatives aux élections communales; il arrête en particulier les dispositions
 applicables à toutes les communes dont la réglementation n'a pas été
 adaptée à la présente loi.
-
-17
-
-161.1
 4 Les listes et les actes de candidature doivent porter la signature manuscrite
 
 d'au moins cinq électeurs domiciliés dans la commune; pour l'élection des
@@ -965,21 +984,21 @@ Listes,
 corrections et
 compléments
 
-Art. 82a14) 1 Les listes des candidats doivent parvenir au conseil communal au
-plus tard le lundi de la sixième semaine qui précède l'élection, à 18 heures.33)
-2
-
-Les personnes qui déclinent leur candidature le font savoir au conseil
-communal au plus tard le vendredi de la sixième semaine qui précède
-l'élection, à 18 heures.33)
-3 Les mandataires de la liste la corrigent, ou la complètent s'il y a lieu, au plus
-
-tard le lundi de la troisième semaine qui précède l'élection, à 18 heures.
+Art. 82a14)41) 1 Les listes des candidats doivent parvenir au conseil communal
+au plus tard le lundi de la huitième semaine qui précède l'élection, à
+12 heures.33)
 
 18
 
 161.1
+2
 
+Les personnes qui déclinent leur candidature le font savoir au conseil
+communal au plus tard le vendredi de la huitième semaine qui précède
+l'élection, à 12 heures.33)
+3 Les mandataires de la liste la corrigent, ou la complètent s'il y a lieu, au plus
+
+tard le lundi de la septième semaine qui précède l'élection, à 12 heures.
 Système
 majoritaire
 
@@ -1003,18 +1022,18 @@ dessus, est supérieur à trois, le conseil communal peut ne distribuer qu'un
 bulletin officiel blanc et la liste des candidatures déposées.
 4
 
-Les dispositions du décret sur la protection des minorités21) demeurent
+Les dispositions du décret sur la protection des minorités 21) demeurent
 réservées.
 Actes de
 candidature,
 corrections
 
-Art. 83a14) 1 Les actes de candidature doivent parvenir au conseil communal
-au plus tard le lundi de la sixième semaine qui précède l’élection, à 18
-heures.33)
+Art. 83a14)41) 1 Les actes de candidature doivent parvenir au conseil
+communal au plus tard le lundi de la huitième semaine qui précède l’élection,
+à 12 heures.33)
 2 Les actes de candidature peuvent être corrigés au plus tard le lundi de la
 
-troisième semaine qui précède l'élection, à 18 heures.
+septième semaine qui précède l'élection, à 12 heures.
 Elections selon
 le règlement
 d’organisation
@@ -1022,8 +1041,12 @@ d’organisation
 Art. 848) Dans les cas non visés aux articles 82 et 83, le règlement
 d'organisation peut prévoir que l'élection des autorités et des fonctionnaires a
 lieu en assemblée, selon les dispositions dudit règlement.
-TITRE XI : Initiative populaire cantonale
 
+19
+
+161.1
+
+TITRE XI : Initiative populaire cantonale
 Listes de
 signatures
 
@@ -1039,14 +1062,9 @@ b)
 le texte de l'initiative;
 c)
 une clause de retrait;
-19
-
-161.1
 d)
-
 le nom et l'adresse d'au moins sept auteurs de l'initiative (comité
 d'initiative).
-
 1bis
 
 L'initiative rédigée de toutes pièces doit en outre contenir l'indication
@@ -1079,6 +1097,11 @@ Art. 87 1 Les signatures doivent être attestées par l'administration communale
 
 ou lorsqu'il n'est pas inscrit dans le registre des électeurs de la commune
 politique qui est indiquée sur la liste de signatures.
+
+20
+
+161.1
+
 Signatures nulles
 
 Art. 88 Sont nulles :
@@ -1097,11 +1120,6 @@ en la forme; si elle l'est, il la soumet sans retard au Parlement.8)
 
 Le Parlement constate si l'initiative est valable au fond, après avoir pris
 contact avec les représentants du comité d'initiative.
-
-20
-
-161.1
-
 Traitement de
 l’initiative
 a) En général
@@ -1142,6 +1160,9 @@ valable :
 Parlement traite une initiative rédigée de toutes pièces
 
 a) en acceptant l'initiative;
+21
+
+161.1
 b) en opposant à l'initiative un contre-projet rédigé de toutes pièces;
 c) ou encore en décidant de ne pas donner suite à l'initiative.
 2 Les textes de l'initiative et du contre-projet sont adoptés selon la procédure
@@ -1158,9 +1179,6 @@ b) lorsqu'il décide de ne pas donner suite à une initiative (art. 90a, al. 1, 
 c, et 90b, al. 1, lettre c);
 c) lorsqu'il ne traite pas l'initiative dans les deux ans qui suivent le jour où il
 l'a déclarée valide.
-21
-
-161.1
 2 Le retrait de l'initiative au sens de l'article 91 est réservé.
 
 Traitement tardif
@@ -1207,6 +1225,9 @@ traitée.
 2 Au surplus, elle ne peut être retirée que dans les trente jours qui suivent :
 
 a) l'adoption par le Parlement d'un contre-projet à l'initiative;
+22
+
+161.1
 b) la décision du Parlement de ne pas donner suite à l'initiative;
 c) l'échéance du délai de deux ans qui suit le jour où l'initiative a été déclarée
 valide par le Parlement, si celui-ci ne l'a pas traitée dans ce délai.
@@ -1224,10 +1245,6 @@ et sur un contreprojet
 
 Art. 93 1 Lorsqu'une initiative et un contre-projet sont présentés ensemble au
 vote populaire, l'électeur peut voter pour l'une et pour l'autre.
-
-22
-
-161.1
 2 La majorité se calcule sur l'ensemble des votants. Si les deux projets sont
 
 acceptés, celui qui a obtenu le plus grand nombre de voix est adopté.
@@ -1263,6 +1280,10 @@ signature, l'attestation, les causes de nullité ainsi que le contenu du message
 sont applicables à la demande de référendum.
 2 La demande de référendum ne peut pas être retirée.
 
+23
+
+161.1
+
 Validation de la
 demande de
 référendum
@@ -1282,12 +1303,8 @@ résultat
 
 Art. 99 L'acte soumis au vote populaire est accepté si la majorité des votants
 l'approuve. Les bulletins blancs ou nuls ne sont pas comptés.
-
-23
-
-161.1
-
 TITRE XIII : Initiative et demande de référendum des communes
+
 Autorité
 compétente
 
@@ -1324,6 +1341,11 @@ communal, après avoir constaté que l'initiative est valable en la forme, la so
 
 L'initiative doit contenir un texte formulé. L'assemblée communale se
 prononce également sur d'éventuels contre-projets.
+
+24
+
+161.1
+
 Communes à
 conseil général
 
@@ -1337,9 +1359,6 @@ fond; le conseil général si elle l'est quant au fond.
 doit, dans le délai d'un an, l'approuver sans modification ou le soumettre au
 vote populaire en lui opposant, s'il le juge opportun, un contre-projet.
 L'électeur peut alors voter pour l'un et pour l'autre.
-24
-
-161.1
 3
 
 Si l'initiative ne contient qu'une proposition générale, les dispositions sur
@@ -1369,8 +1388,12 @@ Renvoi
 
 Art. 1078) Les dispositions relatives au référendum cantonal sont applicables
 par analogie.
-TITRE XVI : Voies de recours
 
+25
+
+161.1
+
+TITRE XVI : Voies de recours
 Recours
 à la Cour
 constitutionnelle
@@ -1385,21 +1408,15 @@ cantonale ainsi qu'aux initiatives populaires en matière communale;
 d) aux référendums (votes populaires) et aux demandes de référendum en
 matière cantonale, ainsi qu'aux demandes de référendum en matière
 communale.
-
-25
-
-161.1
-
 2 Le droit de recourir appartient à chaque électeur. En matière communale, il
 
-appartient à chaque électeur de la commune. Lorsqu'un conseil communal
-refuse d'inscrire une personne dans le registre des électeurs, le droit de
-recourir est réservé à cette personne.
+appartient à chaque électeur de la commune.41)
 3 Le recours doit être déposé dans les dix jours qui suivent la découverte du
 
 motif du recours; s'il est dirigé contre le scrutin même, il peut encore être
 déposé dans les trois jours qui suivent la publication des résultats du scrutin
-dans le Journal officiel.7)
+dans le Journal officiel, même si le délai de dix jours susmentionné est
+écoulé.7)41)
 Art. 10927)
 Recours au juge
 administratif
@@ -1426,10 +1443,16 @@ juge administratif
 Art. 1128) 1 Les décisions du juge administratif en matière d'élection ou de vote
 populaire (référendum) peuvent être portées, dans les dix jours qui suivent la
 décision attaquée, devant la Cour constitutionnelle.
+26
+
+161.1
 2
 
 Le droit de recourir appartient aux personnes et aux autorités qui ont
-participé à la procédure devant le juge administratif.
+participé à la procédure devant le juge administratif. Lorsque le juge
+administratif admet le recours, tout électeur de la commune disposant du droit
+de vote au moment du scrutin a également le droit de recourir devant la Cour
+constitutionnelle.41)
 TITRE XVII : Dispositions pénales et disciplinaires23)
 Dispositions
 pénales et
@@ -1440,10 +1463,6 @@ Art. 113 1 Sont applicables les articles 279 à 283 du Code pénal suisse24).
 
 plus à une autorité communale ou aux membres d'un bureau électoral en cas
 de violation des dispositions légales régissant l'exercice des droits politiques.
-
-26
-
-161.1
 3
 
 Le conseil communal peut infliger une amende de 20 à 200 francs aux
@@ -1474,6 +1493,10 @@ des candidats. Le retrait des candidatures est exclu;
 3. l'Assemblée constituante peut, par décret, réduire le nombre des électeurs
 devant apposer leur signature sur les listes de candidats et les actes de
 candidature;
+
+27
+
+161.1
 4. lors des scrutins de ballottage, les électeurs ne recevront qu'un bulletin
 officiel blanc. Les bulletins officiels imprimés portant le nom des candidats
 sont mis en temps utile à disposition des électeurs dans les secrétariats
@@ -1489,10 +1512,6 @@ députés au Conseil des Etats. Ses décisions sont définitives;
 7. le renouvellement de la députation au Conseil des Etats aura lieu en
 octobre 1979. Celui des autorités cantonales et des juges de district aura
 lieu en octobre 1982;
-
-27
-
-161.1
 8. l'article 2, alinéas 3 et 4, l'article 3 et l'article 6, alinéas 2 et 3, ne sont
 applicables qu'une année après l'entrée en vigueur de la présente loi.
 Adaptation des
@@ -1522,6 +1541,10 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
+28
+
+161.1
+
 Loi approuvée par le Conseil fédéral le 16 février 1979 et le 28 septembre 1979
 Modification du 8 juin 1994 approuvée par la Chancellerie fédérale le 19 septembre
 1995
@@ -1529,10 +1552,8 @@ Modification du 9 décembre 1998 approuvée par la Chancellerie fédérale le 12
 1999
 Modification du 1er septembre 2010 approuvée par la Chancellerie fédérale le
 29 novembre 2010
-
-28
-
-161.1
+Modification du 19 décembre 2018 approuvée par la Chancellerie fédérale le 8 avril
+2019
 
 1)
 
@@ -1543,68 +1564,75 @@ Nouvelle teneur selon le ch. I de l’annexe à la loi d’organisation judiciai
 4) Nouvelle teneur du titre selon la loi d'incompatibilité du 29 avril 1982, en vigueur depuis le
 1er janvier 1983 (RSJU 170.31)
 5) Abrogé par le ch. l de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984;
-nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1er mai
+nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
 1999
 6) RS 161.5
-7) Nouvelle teneur selon le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre
+7) Nouvelle teneur selon le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1er septembre
 1994
 8) Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre
 1984
 9) Abrogé(s) par le ch. I de l’annexe à la loi d’organisation judiciaire du 23 février 2000, en
 vigueur depuis le 1er janvier 2001
-10) Introduit(e) par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er octobre 1984
+10) Introduit(e) par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
 11) Introduit par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
 12) Abrogés par l'article 14 de la loi d'incompatibilité du 29 avril 1982, en vigueur depuis le 1 er
 janvier 1983 (RSJU 170.31)
 13) Introduit par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984;
 abrogé par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
 14) Introduit par le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre 1994
-15) Nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
+15) Nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1er mai
 1999
-16) Abrogé(e) par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1er mai 1999
+16) Abrogé(e) par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
 17) Abrogé par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
-18) Introduit par le ch. I de la loi du 15 février 1990, en vigueur depuis le 1 er mai 1990
+18) Introduit par le ch. I de la loi du 15 février 1990, en vigueur depuis le 1er mai 1990
 19) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er
 octobre 1984. Les titres VIII à X sont supprimés.
-20) Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000, en vigueur depuis le 1 er
+20) Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000, en vigueur depuis le 1er
 octobre 2000
 21) RSJU 192.222
 22) RSJU 190.11
-23) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le
+2)
+
+29
+
+161.1
+23) Nouvelle
+
+teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le
 1er octobre 1984
+
 24) RS 311.0
 25) RSJU 325.1
-26) Entrée en vigueur le 13 novembre 1978 : art. 1er, al. 2; art. 2, al. 1 et 5; art. 4; art. 5; art. 6,
+26) Entrée en vigueur le 13 novembre 1978 : art. 1er, al. 2; art. 2, al. 1 et
+
+5; art. 4; art. 5; art. 6,
 al. 1 et 2; art. 7 à 80; art. 108; art. 109; art. 111; art. 113 à 117.
 Entrée en vigueur le 1er janvier 1979 : les autres dispositions.
-27) Abrogé par le ch. l de la loi du 5 juillet 1984, en vigueur depuis le 1er octobre 1984
+27) Abrogé par le ch. l de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
 28) Nouvelle teneur selon le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre
 2006
-29) Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
+29) Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
 30) Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
 31) Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1 er janvier 2009
 32) Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er décembre
 2010
 33) Nouvelle teneur selon le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
 1er décembre 2010
-34) Abrogé(e) par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1 er décembre
+34) Abrogé(e) par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le 1 er décembre
 2010
-2)
-
-29
-
-161.1
-35) Titre
-
-introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+35) Titre introduit par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
 1er décembre 2010
 36) Nouvelle teneur selon le ch. IV de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 37) Nouvelle teneur selon le ch. l de la loi du 23 avril 2014, en vigueur depuis le 1 er novembre
 2011
 38) Introduit par le ch. l de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 39) Nouvelle teneur selon le ch. l de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars
 2016
+40) Introduit par le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1er avril 2019
+41) Nouvelle teneur selon le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1 er avril
+2019
+42) Abrogé par le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1 er avril 2019
 
 30
