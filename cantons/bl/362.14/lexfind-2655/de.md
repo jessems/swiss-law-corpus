@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/9536/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/9537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2019)
+Vom 22. Februar 2011 (Stand 1. April 2019)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -43,13 +43,11 @@ Erhöhter Pflegebedarf
 1
 Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
 Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
-CHF 77.85 pro Stunde abgegolten. *
-2
-Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
-des Krankenversicherers und der versicherten Person. *
-
+CHF 77.85 pro Stunde abgegolten. Zusätzlich werden die Kosten für Produkte
+der Mittel- und Gegenständeliste3) übernommen, welche sich aus dem erhöhten Pflegebedarf ergeben. *
 1) GS 29.276, SGS 100
 2) GS 32.474, SGS 362
+3) Anhang 2 der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV; SR 832.112.31).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -58,10 +56,12 @@ GS 37.0396
 362.14
 
 2
-3
+2
 
-Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu
-lassen.
+Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
+des Krankenversicherers und der versicherten Person. *
+3
+Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. *
 4
 …*
 § 1a *
@@ -677,6 +677,26 @@ geändert
 
 GS 2018.072
 
+19.03.2019
+
+01.04.2019
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2019.013
+
+19.03.2019
+
+01.04.2019
+
+§ 1bis Abs. 3
+
+geändert
+
+GS 2019.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1153,6 +1173,16 @@ geändert
 
 GS 2018.072
 
+§ 1bis Abs. 1
+
+19.03.2019
+
+01.04.2019
+
+geändert
+
+GS 2019.013
+
 § 1bis Abs. 2
 
 20.03.2018
@@ -1162,6 +1192,16 @@ GS 2018.072
 geändert
 
 GS 2018.020
+
+§ 1bis Abs. 3
+
+19.03.2019
+
+01.04.2019
+
+geändert
+
+GS 2019.013
 
 § 1bis Abs. 4
 
