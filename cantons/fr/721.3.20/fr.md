@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.20"
 title: "Verordnung über das Waldreservat Iles de Villeneuve auf dem Gebiet der Gemeinde Villeneuve"
 lang: "fr"
-version: "2010-03-02"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.20/versions/5361/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.20/versions/5971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6403"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière des îles de Villeneuve, sur le territoire de la commune de Villeneuve
 
-du 02.03.2010 (version entrée en vigueur le 02.03.2010)
+du 02.03.2010 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> Est déclaré réserve forestière des îles de Villeneuve le territoire situé dans le périmètre figurant sur le plan au 1:7500 établi le 1<sup>er</sup> décembre 2009 par le bureau Nouvelle Forêt, à Fribourg.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 1<sup>er</sup> décembre 2009, passée entre le propriétaire de la forêt en question et la Direction des institutions, de l'agriculture et des forêts, est approuvée.
 
@@ -74,11 +74,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.03.2010 | Acte | acte de base | 02.03.2010 | 2010_030 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.03.2010 | 02.03.2010 | 2010_030 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.3.11 jusqu'au 14.09.2010.
