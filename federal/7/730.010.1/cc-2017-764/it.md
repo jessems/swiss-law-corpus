@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/764"
 title: "Ordinanza del DATEC del 1° novembre 2017 sulla garanzia di origine e l'etichettatura dell'elettricità (OGOE)"
 short: "OGOE"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-764-20180101-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-764-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla garanzia di origine e l’etichettatura dell’elettricità
 (OGOE)
-del 1° novembre 2017 (Stato 1° gennaio 2018)
+del 1° novembre 2017 (Stato 1° aprile 2019)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -28,9 +28,9 @@ Garanzia di origine
 
 1 Il periodo di produzione determinante per il rilevamento dell’elettricità prodotta è
 
-pari a un mese civile per gli impianti con una potenza di allacciamento superiore a
-30 kVA e, a scelta, a un mese civile, un trimestre civile o un anno civile per gli altri
-impianti.
+pari a un mese civile per gli impianti con una potenza nominale in corrente alternata2
+superiore a 30 kVA e, a scelta, a un mese civile, un trimestre civile o un anno civile
+per gli altri impianti.
 2 La garanzia di origine comprende, in particolare:
 
 a.
@@ -66,6 +66,9 @@ l’indirizzo del gestore del punto di misurazione e i dati relativi al suo cont
 RU 2017 6939
 1
 RS 730.01
+2
+Nuova espr. giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -88,14 +91,13 @@ i.
 i dati relativi alle emissioni di CO2 generate direttamente dalla produzione di
 elettricità nonché al volume delle scorie radioattive prodotte.
 
-3 Nel
+3 Nel caso degli impianti a combustibili fossili con una potenza di allacciamento pari
 
-caso degli impianti con una potenza di allacciamento pari al massimo a
-300 kVA, messi in esercizio prima del 1° gennaio 2013 e con un consumo proprio,
-inclusa l’alimentazione ausiliaria non superiore al 20 per cento della quantità di
-elettricità prodotta, in deroga all’articolo 1 capoverso 2 lettera a nella garanzia di
-origine può essere registrata l’energia immessa (produzione eccedentaria).
-
+al massimo a 300 kVA, messi in esercizio prima del 1° gennaio 2013 e con un
+consumo proprio, inclusa l’alimentazione ausiliaria non superiore al 20 per cento
+della quantità di elettricità prodotta, in deroga all’articolo 1 capoverso 2 lettera a
+l’energia immessa (produzione eccedentaria) può essere registrata nella garanzia di
+origine.3
 4 Una garanzia di origine che non viene annullata entro 12 mesi dalla fine del rispet-
 
 tivo periodo di produzione perde la sua validità e non può più essere utilizzata. Una
@@ -103,9 +105,14 @@ garanzia di origine il cui periodo di produzione coincide con i mesi di gennaio,
 febbraio, marzo o aprile oppure con tutto il primo trimestre perde la sua validità solo
 a fine maggio dell’anno seguente.
 5 L’organo di esecuzione di cui all’articolo 64 della legge federale del 30 settembre
-20162 sull’energia (LEne) emana direttive sulla forma delle garanzie di origine,
+20164 sull’energia (LEne) emana direttive sulla forma delle garanzie di origine,
 dopo aver dato alle cerchie interessate la possibilità di esprimersi.
+6 Il gestore ha diritto alla registrazione di garanzie di origine a partire dalla messa in
 
+esercizio di un nuovo impianto di produzione se presenta all’organo di esecuzione la
+certificazione completa dei dati dell’impianto al più tardi entro un mese dalla messa
+in esercizio dello stesso. Se non rispetta tale termine, fino al momento in cui la
+notifica viene presentata non ha diritto alla registrazione di garanzie di origine.5
 Art. 2
 
 Registrazione dell’impianto di produzione
@@ -115,10 +122,38 @@ Registrazione dell’impianto di produzione
 capoverso 2 lettere c–g.
 2 I dati devono essere certificati da un organismo di valutazione della conformità
 
-(auditor) accreditato per questo settore. Per gli impianti con una potenza di allacciamento pari al massimo a 30 kVA e per gli impianti che dispongono di un contratto ai
-sensi dell’articolo 73 capoverso 4 LEne3 è sufficiente una certificazione da parte del
-gestore del punto di misurazione, a condizione che sia giuridicamente distinto dal
-produttore.
+(auditor) accreditato per questo settore. Per gli impianti con una potenza nominale in
+corrente alternata pari al massimo a 30 kVA e per gli impianti che dispongono di un
+contratto ai sensi dell’articolo 73 capoverso 4 LEne6 è sufficiente una certificazione
+da parte:
+a.
+
+3
+4
+5
+6
+
+2
+
+del gestore del punto di misurazione, a condizione che sia giuridicamente
+distinto dal produttore; oppure
+Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+RS 730.0
+Introdotto dal n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+RS 730.0
+
+Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
+
+b.
+
+730.010.1
+
+di un organo di controllo titolare di un’autorizzazione di controllo di cui
+all’articolo 27 dell’ordinanza del 7 novembre 20017 sugli impianti a bassa
+tensione.8
+
 3 L’organo di esecuzione verifica regolarmente i dati dell’impianto registrato e i dati
 
 di produzione rilevati. A questo scopo, può effettuare sopralluoghi ed esigere il
@@ -131,19 +166,6 @@ Art. 3
 Eccezioni alla registrazione
 
 Non possono essere registrati gli impianti con:
-
-2
-3
-
-2
-
-RS 730.0
-RS 730.0
-
-Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
-
-730.010.1
-
 a.
 
 una potenza di picco in corrente continua inferiore a 2 kW per gli impianti
@@ -151,7 +173,7 @@ fotovoltaici;
 
 b.
 
-una potenza di allacciamento inferiore a 2 kVA per le altre tecnologie.
+una potenza nominale in corrente alternata inferiore a 2 kVA per le altre tecnologie.
 
 Art. 4
 
@@ -167,22 +189,41 @@ dell’impianto di produzione di energia (alimentazione ausiliaria).
 3 Il rilevamento deve avvenire mediante misurazione diretta o mediante calcolo
 
 basato su valori di misurazione.
-4 Nel caso di impianti con una potenza di allacciamento pari al massimo a 30 kVA, è
+4 Nel caso di impianti con una potenza nominale in corrente alternata pari al massi-
 
-possibile rilevare, invece della produzione netta, solamente l’elettricità immessa
-fisicamente in rete (produzione eccedentaria).
+mo a 30 kVA, è possibile rilevare, invece della produzione netta, solamente
+l’elettricità immessa fisicamente in rete (produzione eccedentaria).
 Art. 5
 
 Trasmissione dei dati di produzione
 
 1 I dati di produzione devono essere trasmessi all’organo di esecuzione, su mandato
 
-del produttore, attraverso una procedura automatica direttamente dal punto di misurazione.
-2 Se la trasmissione automatica non è possibile, i dati possono essere trasmessi dal
+del produttore, attraverso una procedura automatica direttamente dal punto di misurazione. Sono esclusi dalla trasmissione automatica gli impianti di cui all’articolo 8a
+capoverso 3 dell’ordinanza del 14 marzo 20089 sull’approvvigionamento elettrico.10
+2 Se nel caso di impianti con una potenza nominale in corrente alternata pari al
 
-gestore del punto di misurazione, a condizione che sia giuridicamente distinto dal
-produttore, oppure dall’auditor attraverso il portale dedicato alle garanzie di origine
-dell’organo di esecuzione.
+massimo a 30 kVA non è possibile la trasmissione automatica, i dati possono essere
+trasmessi dal gestore del punto di misurazione, a condizione che sia giuridicamente
+7
+8
+9
+10
+
+RS 734.27
+Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+RS 734.71
+Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+
+3
+
+730.010.1
+
+Energia in generale
+
+distinto dal produttore, oppure dall’auditor attraverso il portale dedicato alle garanzie di origine dell’organo di esecuzione.11
 3 Nel caso di impianti che, per la produzione di elettricità, utilizzano diversi vettori
 
 energetici (impianti ibridi), devono essere trasmesse anche le quote dei diversi
@@ -213,12 +254,6 @@ futura produzione di elettricità, ai fini del calcolo della quantità di elettr
 per un rendimento dell’83 per cento, e dedurre il risultato dalla quantità di elettricità
 immessa in rete. Devono inoltre essere dedotti eventuali saldi negativi risalenti al
 periodo precedente.
-3
-
-730.010.1
-
-Energia in generale
-
 2 Se, nella media annuale, il rendimento è inferiore all’83 per cento, il produttore
 
 può chiedere all’organo di esecuzione l’applicazione di un rendimento meno elevato.
@@ -246,9 +281,20 @@ garanzia di origine non siano rilasciate altre garanzie di origine.
 
 emolumenti, in particolare per la registrazione degli impianti, per il
 rilevamento, l’emissione, la sorveglianza della trasmissione e l’annullamento delle
+
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+
+Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
+
+730.010.1
+
 garanzie di origine e per altre prestazioni in relazione all’esecuzione della presente
 ordinanza e li fattura ai singoli utilizzatori.
-
 6 Svolge tutte queste attività a costi ragionevoli e in modo trasparente. L’UFE sorve-
 
 glia e controlla queste attività. L’organo di esecuzione mette a disposizione dell’UFE tutta la documentazione e le informazioni necessarie a tale scopo.
@@ -258,15 +304,10 @@ Bodies e in altri organismi internazionali in relazione alle garanzie di origine
 
 Sezione 2: Etichettatura dell’elettricità
 Art. 8
-1 L’etichettatura dell’elettricità secondo l’articolo 9 capoverso 3 LEne4 è indicata
+1 L’etichettatura dell’elettricità secondo l’articolo 9 capoverso 3 LEne12 è indicata
 
 almeno una volta ogni anno civile sul conteggio dell’elettricità o è allegata ad esso e
 contiene le seguenti indicazioni:
-
-4
-
-4
-
 a.
 
 la quota percentuale dei vettori energetici impiegati per produrre l’elettricità
@@ -284,12 +325,6 @@ d.
 
 il nome e l’ufficio di contatto dell’azienda soggetta all’obbligo di etichettatura.
 
-RS 730.0
-
-Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
-
-730.010.1
-
 2 L’azienda soggetta all’obbligo di etichettatura è tenuta a informare i consumatori
 
 finali anche quando il conteggio dell’elettricità è presentato da un’altra azienda.
@@ -303,19 +338,37 @@ Art. 9
 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 2.
+Art. 9a13
+
+Disposizione transitoria
+
+Le disposizioni di cui all’allegato 1 si applicano per la prima volta nell’anno di
+fornitura 2019.
+
+12
+13
+
+RS 730.0
+Introdotto dal n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
+
+5
+
+730.010.1
 Art. 10
+
+Energia in generale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-5
+6
+
+Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
 
 730.010.1
-
-Energia in generale
-
-Allegato 1
+Allegato 114
 (art. 1 e 8)
 
 Esigenze in materia di etichettatura dell’elettricità
@@ -335,24 +388,24 @@ Energie rinnovabili
 – Altre energie rinnovabili
 Energia solare
 Energia eolica
-Biomassaa
+Biomassa a
 Geotermia
-– Elettricità che beneficia di misure di
-promozioneb
+– Elettricità che beneficia di misure
+di promozione b
 Energie non rinnovabili
 – Energia nucleare
 – Vettori energetici fossili
 Petrolio
 Gas naturale
 Carbone
-Rifiutic
+Rifiuti c
 a
 b
 c
 
-biomassa solida e liquida e biogas
-secondo l’articolo 19 della legge (rimunerazione per l’immissione di elettricità)
-rifiuti in impianti di incenerimento e in discariche
+Biomassa solida e liquida, scorie da biomassa e biogas.
+Secondo l’art. 19 della legge (rimunerazione per l’immissione di elettricità).
+Quote fossili dei rifiuti in impianti di incenerimento e in discariche.
 
 1.2
 
@@ -362,24 +415,24 @@ zero.
 1.3
 
 La base per l’attribuzione a una categoria è costituita dalla garanzia di origine di cui all’articolo 1 o da una garanzia di origine europea secondo
-l’articolo 15 della direttiva 2009/28/CE5. Se in un Paese europeo non vengono emesse garanzie di origine europee per la produzione di elettricità da fon-
 
-5
+14
 
-6
+Aggiornato dal n. II dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 917).
 
-Direttiva 2009/28/CE del Parlamento europeo e del Consiglio, del 23 aprile 2009, sulla
-promozione dell’uso dell’energia da fonti rinnovabili, recante modifica e successiva abrogazione delle direttive 2001/77/CE e 2003/30/CE, GU L 140 del 5.6.2009, pag. 16.
-
-Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
+7
 
 730.010.1
 
-ti non rinnovabili, l’organo di esecuzione può registrare corrispondenti garanzie sostitutive. A tale scopo è necessario presentare all’organo di esecuzione una dichiarazione del produttore che attesti che l’origine della quantità
-di elettricità corrispondente non è attribuita a nessun altro.
+Energia in generale
+
+l’articolo 15 della direttiva 2009/28/CE15. Se in un Paese europeo non vengono emesse garanzie di origine europee per la produzione di elettricità da
+fonti non rinnovabili, l’organo di esecuzione può registrare corrispondenti
+garanzie sostitutive. A tale scopo è necessario presentare all’organo di esecuzione una dichiarazione del produttore che attesti che l’origine della quantità di elettricità corrispondente non è attribuita a nessun altro.
 1.4
 
-La quantità di elettricità contabilizzata in base all’articolo 19 LEne6 viene
+La quantità di elettricità contabilizzata in base all’articolo 19 LEne16 viene
 attribuita alla categoria principale «Elettricità che beneficia di misure di
 promozione» nella categoria principale «Energie rinnovabili». La suddivisione fra i vettori energetici deve essere indicata in una nota.
 
@@ -423,15 +476,19 @@ figura 1 o nella figura 2. Le dimensioni della tabella devono essere di almeno 1
 
 Se nella tabella il mix del prodotto viene indicato secondo l’articolo 4 capoverso 2 OEn (esempio: figura 2), occorre indicare anche la fonte della pubblicazione comune ai sensi dell’articolo 4 capoverso 3.
 
-6
+15
 
+16
+
+8
+
+Direttiva 2009/28/CE del Parlamento europeo e del Consiglio, del 23 aprile 2009, sulla
+promozione dell’uso dell’energia da fonti rinnovabili, recante modifica e successiva abrogazione delle direttive 2001/77/CE e 2003/30/CE, GU L 140 del 5.6.2009, pag. 16.
 RS 730.0
-
-7
 
 730.010.1
 
-Energia in generale
+Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
 
 Esempio di tabella per l’etichettatura dell’elettricità secondo le esigenze minime per l’indicazione del mix del fornitore:
 Figura 1
@@ -442,7 +499,7 @@ Anno di riferimento:
 
 AAE ABC
 (es.)
-www.aae-abc.ch, (es.),
+www.aae-abc.ch (es.),
 tel. 099 999 99 99
 2018
 
@@ -456,36 +513,36 @@ dalla Svizzera
 Energie rinnovabili
 Forza idrica
 Altre energie rinnovabili
-Elettricità che beneficia di misure di
-promozione1
+Biomassa
+Elettricità che beneficia di misure
+di promozione1
 
-54,0 %
+55,0 %
 50,0 %
-0,0 %
+1,0 %
+1,0 %
 4,0 %
 
-44.0 %
+45,0 %
 40,0 %
-0,0 %
+1,0 %
+1,0 %
 4,0 %
 
 Energie non rinnovabili
 Energia nucleare
 Vettori energetici fossili
-
-44,0 %
-44,0 %
-0,0 %
-
-29,0 %
-29,0 %
-0,0 %
-
 Rifiuti
 
-2,0 %
+45,0 %
+44,0 %
+1,0 %
+1,0 %
 
-2,0 %
+30,0 %
+29,0 %
+1,0 %
+1,0 %
 
 Totale
 
@@ -495,14 +552,15 @@ Totale
 
 1
 
-8
-
 Elettricità che beneficia di misure di promozione: 40 % forza idrica,
-20 % energia solare, 7 % energia eolica, 30 % biomassa e scorie da biomassa, 3 % geotermia
+20 % energia solare, 7 % energia eolica, 30 % biomassa e scorie da
+biomassa, 3 % geotermia
+
+9
 
 730.010.1
 
-Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
+Energia in generale
 
 Esempio di tabella per l’etichettatura dell’elettricità secondo le esigenze
 minime per l’indicazione del mix del prodotto:
@@ -534,78 +592,80 @@ Biomassa
 Elettricità che beneficia di misure
 di promozione1
 
-98,0 %
+99,0 %
 91,0 %
-3,0 %
+4,0 %
 0,5 %
 2,0 %
-0,5 %
+1,5 %
 4,0 %
 
-96,0 %
+97,0 %
 91,0 %
-1,0 %
+2,0 %
 0,5 %
 0,0 %
-0,5 %
+1,5 %
 4,0 %
 
 Energie non rinnovabili
 Energia nucleare
 Vettori energetici fossili
-
-0,0 %
-0,0 %
-0,0 %
-
-0,0 %
-0,0 %
-0,0 %
-
 Rifiuti
 
-2,0 %
+1,0 %
+0,0 %
+1,0 %
+1,0 %
 
-2,0 %
-
-Totale
+1,0 %
+0,0 %
+1,0 %
+1,0 %
 
 100,0 %
 
 98,0 %
 
+Totale
 1
 
-Elettricità che beneficia di misure di promozione: 40% forza idrica,
-20% energia solare, 7% energia eolica, 30% biomassa e scorie da biomassa,
-3% geotermia
+10
 
-9
+Elettricità che beneficia di misure di promozione: 40 % forza idrica,
+20 % energia solare, 7 % energia eolica, 30 % biomassa e scorie da
+biomassa, 3 % geotermia
 
 730.010.1
 
-Energia in generale
+Garanzia di origine e l’etichettatura dell’elettricità. O del DATEC
 
 Allegato 2
 (art. 9)
 
 Abrogazione e modifica di altri atti normativi
 I
-1 L’ordinanza del 24 novembre 20067 sulla garanzia di origine è abrogata.
-2 L’ordinanza del DATEC del 15 aprile 20038 sulla procedura di omologazione
-
+1 L’ordinanza del 24 novembre 200617 sulla garanzia di origine è abrogata.
+2 L’ordinanza del DATEC del 15 aprile 200318 sulla procedura di omologazione
 energetica per scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori di
 calore è abrogata.
+
 II
 I seguenti atti normativi sono modificati come segue:
-...9
+...19
 
-7
-8
-9
-
-10
+17
+18
+19
 
 [RU 2006 5361, 2008 1221, 2011 4103, 2012 5825, 2013 3657]
 [RU 2003 769]
 Le mod. possono essere consultate alla RU 2017 6939.
+
+11
+
+730.010.1
+
+12
+
+Energia in generale
