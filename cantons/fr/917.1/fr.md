@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/5702/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/6346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les améliorations foncières
 
 (LAF)
 
-du 30.05.1990 (version entrée en vigueur le 01.01.2018)
+du 30.05.1990 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -70,7 +70,7 @@ Décrète:
 
 ###### Art. 5 Attributions – Services
 
-<sup>1</sup> Le Service de l'agriculture est le service chargé des améliorations foncières agricoles et viticoles et le Service des forêts et de la faune, celui à qui incombent les améliorations forestières.
+<sup>1</sup> Le Service de l'agriculture est le service chargé des améliorations foncières agricoles et viticoles et le Service des forêts et de la nature, celui à qui incombent les améliorations forestières.
 
 <sup>2</sup> Ils collaborent étroitement, lorsque les deux domaines sont touchés.
 
@@ -139,7 +139,7 @@ Décrète:
 
 ###### Art. 14 Coordination
 
-<sup>1</sup> Lors de l'élaboration de projets d'améliorations foncières, le Service de l'agriculture ou le Service des forêts et de la faune assure la coordination avec les services et les commissions cantonales que concernent ces projets.
+<sup>1</sup> Lors de l'élaboration de projets d'améliorations foncières, le Service de l'agriculture ou le Service des forêts et de la nature assure la coordination avec les services et les commissions cantonales que concernent ces projets.
 
 <sup>2</sup> …
 
@@ -454,7 +454,7 @@ Décrète:
 
 <sup>3</sup> L'assemblée prend ses décisions conformément à l'article 29 al. 2 et sous réserve de ratification par l'assemblée générale.
 
-<sup>4</sup> Lorsqu'un sous-périmètre forestier est créé, la commission de classification s'adjoint, en accord avec le Service des forêts et de la faune, au moins un expert en la matière, s'il n'a pas été procédé conformément à l'alinéa 2.
+<sup>4</sup> Lorsqu'un sous-périmètre forestier est créé, la commission de classification s'adjoint, en accord avec le Service des forêts et de la nature, au moins un expert en la matière, s'il n'a pas été procédé conformément à l'alinéa 2.
 
 ### 2.1.5 Droits et obligations des voisins
 
@@ -1004,7 +1004,7 @@ Décrète:
 
 ###### Art. 138 Restriction dans les coupes
 
-<sup>1</sup> Le comité fixe la date à partir de laquelle toute coupe est interdite. Il communique sa décision au Service des forêts et de la faune et aux propriétaires.
+<sup>1</sup> Le comité fixe la date à partir de laquelle toute coupe est interdite. Il communique sa décision au Service des forêts et de la nature et aux propriétaires.
 
 <sup>2</sup> En cas de nécessité impérieuse, un permis de coupe ne peut être accordé qu'après consultation de la commission de classification.
 
@@ -1018,7 +1018,7 @@ Décrète:
 
 ###### Art. 140 Projet
 
-<sup>1</sup> Les propriétaires soumettent leur projet à l'approbation du Conseil d'Etat, après examen par le Service des forêts et de la faune.
+<sup>1</sup> Les propriétaires soumettent leur projet à l'approbation du Conseil d'Etat, après examen par le Service des forêts et de la nature.
 
 <sup>2</sup> Le Conseil d'Etat peut subordonner son approbation à la condition que la réunion parcellaire comporte une surface minimale.
 
@@ -1050,7 +1050,7 @@ Décrète:
 
 ###### Art. 145 Plan d'aménagement
 
-<sup>1</sup> Un plan d'aménagement pour les forêts réunies est établi par le Service des forêts et de la faune.
+<sup>1</sup> Un plan d'aménagement pour les forêts réunies est établi par le Service des forêts et de la nature.
 
 <sup>2</sup> Le traitement sylvicole est dirigé par le personnel forestier du canton.
 
@@ -1096,7 +1096,7 @@ Décrète:
 
 <sup>1</sup> Est considéré notamment comme amélioration alpestre l'aménagement de chemins qui permettent une meilleure exploitation des alpages et des forêts en montagne.
 
-<sup>2</sup> Les chemins alpestres sont aménagés sous la surveillance du Service de l'agriculture ou du Service des forêts et de la faune, selon qu'ils desservent de manière prépondérante des alpages ou des forêts.
+<sup>2</sup> Les chemins alpestres sont aménagés sous la surveillance du Service de l'agriculture ou du Service des forêts et de la nature, selon qu'ils desservent de manière prépondérante des alpages ou des forêts.
 
 ###### Art. 153 Projet
 
@@ -1630,13 +1630,13 @@ BL/AGS 1990 f 241 / d 242
 | 14.11.2002 | Art. 193 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 197 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 198 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 205 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 205 | modifié | 01.01.2003 | 2002_120 |
 | 07.11.2003 | Art. 51 | modifié | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 84 | modifié | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 135 | modifié | 01.02.2004 | 2003_161 |
+| 07.11.2003 | Art. 148 | modifié | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 149 | modifié | 01.02.2004 | 2003_161 |
-| 07.11.2003 | Art. 148 | modifié | 01.02.2004 | 2003_161 (f) |
-| 07.11.2003 | Art. 155 | modifié | 01.02.2004 | 2003_161 (f) |
+| 07.11.2003 | Art. 155 | modifié | 01.02.2004 | 2003_161 |
 | 12.10.2004 | Art. 189 | modifié | 01.01.2005 | 2004_116 |
 | 03.10.2006 | Art. 3 | modifié | 01.03.2007 | 2006_111 |
 | 03.10.2006 | Art. 5 | modifié | 01.03.2007 | 2006_111 |
@@ -1652,9 +1652,9 @@ BL/AGS 1990 f 241 / d 242
 | 03.10.2006 | Art. 195 | modifié | 01.03.2007 | 2006_111 |
 | 11.05.2007 | Art. 204 | modifié | 01.01.2008 | 2007_060 |
 | 11.05.2007 | Art. 205 | modifié | 01.01.2008 | 2007_060 |
-| 14.11.2007 | Art. 207a | modifié | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 208 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 209 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 207a | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 208 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 209 | modifié | 01.01.2008 | 2008_001 |
 | 28.03.2008 | Titre de l'acte | modifié | 01.05.2008 | 2008_041 |
 | 28.03.2008 | Préambule | modifié | 01.05.2008 | 2008_041 |
 | 28.03.2008 | Art. 147 | modifié | 01.05.2008 | 2008_041 |
@@ -1670,6 +1670,13 @@ BL/AGS 1990 f 241 / d 242
 | 10.02.2012 | Art. 69 | modifié | 01.01.2013 | 2012_016 |
 | 12.09.2012 | Art. 198 | modifié | 01.01.2014 | 2012_084 |
 | 15.03.2016 | Art. 190 | modifié | 01.01.2018 | 2016_050 |
+| 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 54 al. 4 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 138 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 140 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 145 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 152 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -1684,12 +1691,14 @@ BL/AGS 1990 f 241 / d 242
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 13 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | modifié | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 14 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 14 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 | modifié | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18a | introduit | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18b | introduit | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
@@ -1698,6 +1707,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 21 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 54 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 54 al. 4 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 59 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 67 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 67 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -1711,14 +1721,18 @@ BL/AGS 1990 f 241 / d 242
 | Art. 115 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 135 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 138 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 138 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 140 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 140 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 145 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 145 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 147 | modifié | 28.03.2008 | 01.05.2008 | 2008_041 |
-| Art. 148 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 (f) |
+| Art. 148 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 149 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 152 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 152 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
-| Art. 155 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 (f) |
+| Art. 152 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 155 | modifié | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 160 | abrogé | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 161 | modifié | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 163 | modifié | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
@@ -1758,21 +1772,21 @@ BL/AGS 1990 f 241 / d 242
 | Art. 204 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 204 | modifié | 11.05.2007 | 01.01.2008 | 2007_060 |
 | Art. 205 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| Art. 205 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 205 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 205 | modifié | 11.05.2007 | 01.01.2008 | 2007_060 |
 | Art. 206 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 207 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 207a | introduit | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
-| Art. 207a | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 207a | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 207a | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 207a | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Section 6.3 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 208 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| Art. 208 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 208 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 209 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 209 | modifié | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 209 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
-| Art. 209 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 209 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 210 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 211 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Section 6.4 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |

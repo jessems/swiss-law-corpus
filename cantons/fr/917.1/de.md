@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/5702/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/6346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Bodenverbesserungen
 
 (BVG)
 
-vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2018)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -70,7 +70,7 @@ beschliesst:
 
 ###### Art. 5 Zuständigkeit – Ämter
 
-<sup>1</sup> Das Amt für Landwirtschaft ist zuständig für die landwirtschaftlichen und rebbaulichen Bodenverbesserungen, das Amt für Wald, Wild und Fischerei für die forstwirtschaftlichen Bodenverbesserungen.
+<sup>1</sup> Das Amt für Landwirtschaft ist zuständig für die landwirtschaftlichen und rebbaulichen Bodenverbesserungen, das Amt für Wald und Natur für die forstwirtschaftlichen Bodenverbesserungen.
 
 <sup>2</sup> Sind beide Bereiche betroffen, so arbeiten beide Ämter eng zusammen.
 
@@ -139,7 +139,7 @@ beschliesst:
 
 ###### Art. 14 Koordination
 
-<sup>1</sup> Bei der Ausarbeitung von Bodenverbesserungsprojekten stellt das Amt für Landwirtschaft oder das Amt für Wald, Wild und Fischerei die Koordination mit den von den Projekten betroffenen Diensten und kantonalen Kommissionen sicher.
+<sup>1</sup> Bei der Ausarbeitung von Bodenverbesserungsprojekten stellt das Amt für Landwirtschaft oder das Amt für Wald und Natur die Koordination mit den von den Projekten betroffenen Diensten und kantonalen Kommissionen sicher.
 
 <sup>2</sup> …
 
@@ -454,7 +454,7 @@ beschliesst:
 
 <sup>3</sup> Die Versammlung beschliesst gemäss Artikel 29 Abs. 2 und unter Vorbehalt der Bestätigung durch die Generalversammlung.
 
-<sup>4</sup> Wird ein forstwirtschaftlicher Unterperimeter geschaffen, so zieht die Schätzungskommission im Einvernehmen mit dem Amt für Wald, Wild und Fischerei wenigstens einen forstwirtschaftlichen Sachverständigen bei, sofern nicht nach Absatz 2 vorgegangen wurde.
+<sup>4</sup> Wird ein forstwirtschaftlicher Unterperimeter geschaffen, so zieht die Schätzungskommission im Einvernehmen mit dem Amt für Wald und Natur wenigstens einen forstwirtschaftlichen Sachverständigen bei, sofern nicht nach Absatz 2 vorgegangen wurde.
 
 ### 2.1.5 Rechte und Pflichten der Nachbarn
 
@@ -1004,7 +1004,7 @@ beschliesst:
 
 ###### Art. 138 Einschränkungen der Holzschläge
 
-<sup>1</sup> Der Vorstand bestimmt den Zeitpunkt, ab dem jeglicher Holzschlag verboten ist. Er teilt seinen Entscheid dem Amt für Wald, Wild und Fischerei und den Eigentümern mit.
+<sup>1</sup> Der Vorstand bestimmt den Zeitpunkt, ab dem jeglicher Holzschlag verboten ist. Er teilt seinen Entscheid dem Amt für Wald und Natur und den Eigentümern mit.
 
 <sup>2</sup> Bei zwingendem Bedarf kann eine Holzschlagbewilligung erteilt werden; die Schatzungskommission muss vorgängig angehört werden.
 
@@ -1018,7 +1018,7 @@ beschliesst:
 
 ###### Art. 140 Projekt
 
-<sup>1</sup> Die Eigentümer unterbreiten ihr Projekt dem Staatsrat zur Genehmigung, nachdem es vom Amt für Wald, Wild und Fischerei geprüft wurde.
+<sup>1</sup> Die Eigentümer unterbreiten ihr Projekt dem Staatsrat zur Genehmigung, nachdem es vom Amt für Wald und Natur geprüft wurde.
 
 <sup>2</sup> Der Staatsrat kann seine Genehmigung von der Bedingung abhängig machen, dass die Güterarrondierung eine gewisse Mindestfläche umfasst.
 
@@ -1050,7 +1050,7 @@ beschliesst:
 
 ###### Art. 145 Wirtschaftsplan
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei erstellt für die arrondierten Wälder einen Wirtschaftsplan.
+<sup>1</sup> Das Amt für Wald und Natur erstellt für die arrondierten Wälder einen Wirtschaftsplan.
 
 <sup>2</sup> Die forstwirtschaftliche Pflege wird durch das kantonale Forstpersonal geleitet.
 
@@ -1096,7 +1096,7 @@ beschliesst:
 
 <sup>1</sup> Als Alpverbesserung gilt namentlich die Anlage von Wegen, die eine bessere Bewirtschaftung der Alpweiden und der Bergwälder gestatten.
 
-<sup>2</sup> Die Alpwege werden unter der Aufsicht des Amts für Landwirtschaft oder des Amtes für Wald, Wild und Fischerei angelegt, je nachdem, ob sie vorwiegend die Alpweiden oder die Bergwälder erschliessen.
+<sup>2</sup> Die Alpwege werden unter der Aufsicht des Amts für Landwirtschaft oder des Amtes für Wald und Natur angelegt, je nachdem, ob sie vorwiegend die Alpweiden oder die Bergwälder erschliessen.
 
 ###### Art. 153 Projekt
 
@@ -1630,13 +1630,13 @@ BL/AGS 1990 f 241 / d 242
 | 14.11.2002 | Art. 193 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 197 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 198 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 205 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 205 | geändert | 01.01.2003 | 2002_120 |
 | 07.11.2003 | Art. 51 | geändert | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 84 | geändert | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 135 | geändert | 01.02.2004 | 2003_161 |
+| 07.11.2003 | Art. 148 | geändert | 01.02.2004 | 2003_161 |
 | 07.11.2003 | Art. 149 | geändert | 01.02.2004 | 2003_161 |
-| 07.11.2003 | Art. 148 | geändert | 01.02.2004 | 2003_161 (f) |
-| 07.11.2003 | Art. 155 | geändert | 01.02.2004 | 2003_161 (f) |
+| 07.11.2003 | Art. 155 | geändert | 01.02.2004 | 2003_161 |
 | 12.10.2004 | Art. 189 | geändert | 01.01.2005 | 2004_116 |
 | 03.10.2006 | Art. 3 | geändert | 01.03.2007 | 2006_111 |
 | 03.10.2006 | Art. 5 | geändert | 01.03.2007 | 2006_111 |
@@ -1652,9 +1652,9 @@ BL/AGS 1990 f 241 / d 242
 | 03.10.2006 | Art. 195 | geändert | 01.03.2007 | 2006_111 |
 | 11.05.2007 | Art. 204 | geändert | 01.01.2008 | 2007_060 |
 | 11.05.2007 | Art. 205 | geändert | 01.01.2008 | 2007_060 |
-| 14.11.2007 | Art. 207a | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 208 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 209 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 207a | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 208 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 209 | geändert | 01.01.2008 | 2008_001 |
 | 28.03.2008 | Erlasstitel | geändert | 01.05.2008 | 2008_041 |
 | 28.03.2008 | Ingress | geändert | 01.05.2008 | 2008_041 |
 | 28.03.2008 | Art. 147 | geändert | 01.05.2008 | 2008_041 |
@@ -1670,6 +1670,13 @@ BL/AGS 1990 f 241 / d 242
 | 10.02.2012 | Art. 69 | geändert | 01.01.2013 | 2012_016 |
 | 12.09.2012 | Art. 198 | geändert | 01.01.2014 | 2012_084 |
 | 15.03.2016 | Art. 190 | geändert | 01.01.2018 | 2016_050 |
+| 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 14 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 54 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 138 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 140 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 145 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 152 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1684,12 +1691,14 @@ BL/AGS 1990 f 241 / d 242
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | geändert | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 14 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 | geändert | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18a | eingefügt | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 18b | eingefügt | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
@@ -1698,6 +1707,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 54 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 54 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 59 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 67 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 67 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -1711,14 +1721,18 @@ BL/AGS 1990 f 241 / d 242
 | Art. 115 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 135 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 138 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 138 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 140 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 140 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 145 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 145 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 147 | geändert | 28.03.2008 | 01.05.2008 | 2008_041 |
-| Art. 148 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 (f) |
+| Art. 148 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 149 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 152 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 152 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
-| Art. 155 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 (f) |
+| Art. 152 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 155 | geändert | 07.11.2003 | 01.02.2004 | 2003_161 |
 | Art. 160 | aufgehoben | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 161 | geändert | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 58 / d 59 |
 | Art. 163 | geändert | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
@@ -1758,21 +1772,21 @@ BL/AGS 1990 f 241 / d 242
 | Art. 204 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 204 | geändert | 11.05.2007 | 01.01.2008 | 2007_060 |
 | Art. 205 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| Art. 205 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 205 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 205 | geändert | 11.05.2007 | 01.01.2008 | 2007_060 |
 | Art. 206 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 207 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 207a | eingefügt | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
-| Art. 207a | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 207a | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 207a | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 207a | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Abschnitt 6.3 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 208 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
-| Art. 208 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 208 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 209 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 209 | geändert | 12.11.1996 | 01.01.1997 | BL/AGS 1996 f 562 / d 567 |
 | Art. 209 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
-| Art. 209 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 209 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 210 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 211 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Abschnitt 6.4 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
