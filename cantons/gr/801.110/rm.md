@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.110"
 title: "Raumplanungsverordnung für den Kanton Graubünden"
 lang: "rm"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/42204/rm"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/42208/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7977"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la planisaziun dal territori per il
 chantun Grischun (OPTGR)
-dals 24-05-2005 (versiun dals 01-07-2016)
+dals 24-05-2005 (versiun dals 01-04-2019)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 105 da la lescha
 davart la planisaziun dal territori2) per il chantun Grischun
@@ -108,10 +108,10 @@ Il post spezialisà concepescha il plan directiv chantunal. El collavura cun ils
 departaments e cun ils uffizis pertutgads, cun las regiuns e cun las vischnancas
 pertutgadas sco er cun ulteriuras persunas interessadas. *
 2
-Il post spezialisà lascha exponer publicamain il sboz dal plan directiv chantunal en
-las regiuns pertutgadas e tar il chantun durant 30 dis e publitgescha l'exposiziun en il
-fegl uffizial dal chantun Grischun. En cas da projects impurtants dal plan directiv
-vegn il termin d'exposiziun prolungà adequatamain.
+Il post spezialisà expona publicamain il sboz dal plan directiv chantunal en
+l'internet e tar il chantun durant 30 dis e publitgescha l'exposiziun en il fegl uffizial
+dal chantun Grischun. En cas da projects impurtants dal plan directiv vegn il termin
+d'exposiziun prolungà adequatamain. *
 3
 Durant l'exposiziun publica po mintgina e mintgin far propostas ed objecziuns.
 Quellas vegnan examinadas. Il resultat vegn communitgà a las persunas participadas
@@ -183,11 +183,12 @@ plans directivs regiunals al post spezialisà per l'examinaziun preliminara. Que
 terminescha la procedura d'examinaziun preliminara entaifer 6 mais. *
 2
 L'organ cumpetent da la regiun expona publicamain sbozs per plans directivs
-regiunals durant 30 dis en la regiun e communitgescha l'exposiziun publica en
-l'organ da publicaziun uffizial ch'el ha designà ed en il fegl uffizial dal chantun. En
-cas da projects impurtants dal plan directiv prolunghescha el adequatamain il termin
-d'exposiziun. Per la procedura da cooperaziun valan dal rest confurm al senn las
-directivas davart la cooperaziun tar la planisaziun directiva chantunala. *
+regiunals durant 30 dis en l'internet ed en la regiun e communitgescha l'exposiziun
+publica en l'organ da publicaziun uffizial ch'el ha designà ed en il fegl uffizial dal
+chantun. En cas da projects impurtants dal plan directiv prolunghescha el
+adequatamain il termin d'exposiziun. Per la procedura da cooperaziun valan dal rest
+confurm al senn las directivas davart la cooperaziun tar la planisaziun directiva
+chantunala. *
 3
 Suenter la finiziun da la procedura da cooperaziun concluda l'organ cumpetent da
 la regiun davart il relasch u davart midadas dal plan directiv. *
@@ -245,7 +246,6 @@ Cun proponer l'approvaziun inoltrescha la suprastanza communala al post
 spezialisà las novas prescripziuns ed ils novs plans ch'èn vegnids concludids da
 l'organ communal cumpetent sco er tut ils documents e tut las dumondas da
 permissiuns supplementaras.
-
 5
 
 801.110
@@ -309,8 +309,9 @@ empè d'exponer anc ina giada ils plans. *
 4
 
 Suenter la finiziun da la procedura d'exposiziun relascha la suprastanza communala
-il conclus d'introducziun e communitgescha quel a las persunas participadas sco er
-ad eventualas protestadras ed ad eventuals protestaders.
+il conclus d'introducziun, communitgescha quel a las persunas participadas sco er ad
+eventualas protestadras ed eventuals protestaders e renda enconuschent el al post
+spezialisà. *
 Art. 17
 Elavuraziun dal plan da quartier
 1
@@ -351,17 +352,20 @@ u, sch'il dretg communal determinescha quai, il cussegl communal il plan da
 quartier. Davart eventualas protestas decida a medem temp l'autoritad ch'è
 cumpetenta per il relasch.
 2
-Il relasch sto vegnir communitgà en scrit a las persunas participadas ed ad
-eventualas protestadras e ad eventuals protestaders. En cas da planisaziuns da
-quartier cun ina EE sto vegnir publitgà il conclus er en il fegl uffizial dal chantun.
+Il relasch sto vegnir communitgà en scrit a las persunas participadas sco er ad
+eventualas protestadras ed eventuals protestaders e rendì enconuschent al post
+spezialisà. En cas da planisaziuns da quartier cun ina EE sto vegnir publitgà il
+conclus er en il fegl uffizial dal chantun. *
+
+7
+
+801.110
 3
+
 Ils plans da quartier entran en vigur legala suenter ch'il termin da recurs è scadì
 senza ch'i saja vegnì fatg protesta u suenter che proceduras da meds legals èn finidas
 definitivamain. Suenter l'entrada en vigur legala lascha la suprastanza communala
 remartgar il plan da quartier en il register funsil. *
-7
-
-801.110
 Art. 20
 Repartiziun dals custs
 1
@@ -404,6 +408,9 @@ midadas da l'urden fundamental.
 Per abolir u per midar plans da quartier valan confurm al senn las disposiziuns
 davart la procedura per il plan da quartier.
 
+8
+
+801.110
 4.3. PROCEDURA DA CONTRIBUZIUN
 Art. 22
 
@@ -413,12 +420,7 @@ Introducziun
 La procedura da contribuziun sto per regla vegnir introducida avant che cumenzar
 cun las lavurs da construcziun. En cas motivads è ina introducziun posteriura
 pussaivla.
-
-8
-
-801.110
 2
-
 La suprastanza communala communitgescha l'intenziun d'introducir la procedura
 da contribuziun en l'organ da publicaziun uffizial da la vischnanca inditgond l'ovra
 ch'è suttamessa a contribuziuns sco er la part dals custs previs che tutgan a
@@ -458,6 +460,10 @@ La repartiziun dals custs cumpiglia almain ina cumpilaziun dals custs totals da 
 inditgond eventualas subvenziuns, in eventual plan cun zonas da contribuziun sco er
 la repartiziun dals custs tranter las persunas che ston pajar contribuziuns inclusiv
 explicaziuns.
+
+9
+
+801.110
 Art. 25
 2. exposiziun publica, protesta, relasch
 1
@@ -470,11 +476,7 @@ contribuziuns far protesta en scrit e cun motivaziun entaifer 30 dis tar la supr
 communala. Sche la repartiziun dals custs vegn midada pervia da protestas, sto
 vegnir dada a las persunas participadas anc ina giada la pussaivladad da protestar
 entaifer 30 dis. *
-9
-
-801.110
 3
-
 Suenter la finiziun da la procedura d'exposiziun decida la suprastanza communala
 davart la repartiziun dals custs e communitgescha la decisiun a las persunas che ston
 pajar contribuziuns. A medem temp vegnan messas a quint las contribuziuns.
@@ -511,6 +513,9 @@ vegnir messas a quint senza tschains e senza indexaziun.
 Las contribuziuns ston vegnir pajadas suenter u restituidas tenor la nova repartiziun
 dals custs.
 
+10
+
+801.110
 4.4. PROCEDURA PER REGRUPPAMENTS DAL TERREN E
 PER RECTIFICAZIUNS DA CUNFINS
 Art. 28
@@ -520,12 +525,7 @@ Las prescripziuns da procedura qua sutvart valan per regruppaments dal terren e
 per rectificaziuns da cunfins che vegnan realisads sco proceduras independentas u en
 colliaziun cun ina procedura dal plan d'utilisaziun tenor la legislaziun da la
 planisaziun dal territori.
-
-10
-
-801.110
 2
-
 Sch'il regruppament dal terren u sche la rectificaziun dals cunfins vegn collià cun
 ina planisaziun d'utilisaziun che sto – areguard l'exposiziun – vegnir publitgada en il
 fegl uffizial dal chantun, valan questas pretensiuns a la publicaziun uffiziala er per
@@ -564,7 +564,12 @@ L'exposiziun publica sto vegnir repetida, sch'il territori cumpiglià prevesì v
 midà pervia da protestas. Sche las midadas pertutgan mo singulas persunas
 participadas, sto vegnir dada a quellas la pussaivladad da far protesta entaifer 30 dis
 empè d'exponer anc ina giada ils plans. *
+
+11
+
+801.110
 3
+
 Suenter la finiziun da la procedura d'exposiziun relascha l'autoritad cumpetenta il
 conclus d'introducziun e communitgescha quel a las persunas participadas sco er ad
 eventualas protestadras ed ad eventuals protestaders. Cunter la procedura sco tala e
@@ -576,12 +581,7 @@ Inventarisaziun ed exposiziun dal possess vegl
 Suenter ch'il conclus d'introducziun è entrà en vigur legala, elavura l'autoritad
 cumpetenta il plan dal possess ed il register dal possess en cooperaziun cun l'uffizi
 dal register funsil.
-
-11
-
-801.110
 2
-
 L'autoritad cumpetenta expona publicamain ils sbozs per il plan dal possess e per il
 register dal possess durant 30 dis en la vischnanca e communitgescha l'exposiziun en
 l'organ da publicaziun uffizial da la vischnanca. Persunas pertutgadas vegnan
@@ -623,6 +623,10 @@ suenter in'eventuala rectificaziun expona l'autoritad cumpetenta publicamain ils
 sbozs durant 30 dis en la vischnanca e publitgescha l'exposiziun en l'organ da
 publicaziun uffizial da la vischnanca. Persunas pertutgadas vegnan infurmadas en
 scrit avant l'exposiziun. *
+
+12
+
+801.110
 Art. 33
 2. protesta, decisiun
 1
@@ -639,9 +643,10 @@ Suenter la finiziun da la procedura d'exposiziun procura l'autoritad cumpetenta
 ch'ils documents da mutaziun vegnian elavurads. Sin basa da quels decida ella
 davart il regruppament dal terren e communitgescha il conclus a tut las persunas
 participadas sco er ad eventualas protestadras ed ad eventuals protestaders.
-12
-
-801.110
+Art. 33a *
+Fusiun
+1
+Las singulas parts da la procedura pon vegnir fusiunadas.
 Art. 34
 Entrada en vigur, execuziun tras il register funsil
 1
@@ -674,7 +679,12 @@ en scrit e cun motivaziun tar l'autoritad cumpetenta, e quai entaifer 30 dis dap
 communicaziun. Sche la repartiziun dals custs vegn midada pervia da protestas, sto
 vegnir dada a las persunas participadas anc ina giada la pussaivladad da protestar
 entaifer 30 dis. *
+
+13
+
+801.110
 4
+
 Suenter la finiziun da la procedura da protesta decida l'autoritad cumpetenta davart
 la repartiziun dals custs e communitgescha la decisiun a las persunas participadas. A
 medem temp vegnan messas a quint las parts dals custs.
@@ -693,10 +703,6 @@ Ils edifizis caracteristics per il lieu en il senn da la legislaziun federala da
 abitaziuns secundaras vegnan designads da princip en la procedura per l'urden
 fundamental communal sin basa d'in concept general davart las caracteristicas dal
 lieu.
-
-13
-
-801.110
 Art. 35b *
 2. excepziun
 1
@@ -726,7 +732,12 @@ Prescripziuns cuminaivlas
 1
 Projects per midadas da construcziun u d'utilisaziun d'edifizis caracteristics per il
 lieu u protegids èn suttamess a la cussegliaziun da furmaziun.
+
+14
+
+801.110
 2
+
 Las intenziuns da construcziun ston vegnir communitgadas a l'autoritad che
 conceda las permissiuns da construcziun avant ch'ils plans da project vegnan
 elavurads. Ensemen cun il patrun da construcziun e cun la cussegliaziun da
@@ -737,16 +748,126 @@ Avant che l'autoritad da permissiun conceda la permissiun da construcziun,
 suttametta ella ils plans da project a la tgira da monuments dal Grischun per ina
 posiziun definitiva.
 Art. 35e *
-Prescripziuns chantunalas u communalas pli rigurusas
-1
-Las cumpetenzas concedidas al chantun en la legislaziun federala davart las
-abitaziuns secundaras per relaschar prescripziuns che limiteschan pli fitg che la
-legislaziun federala la construcziun, la midada u l'utilisaziun d'abitaziuns, vegnan
-delegadas a las vischnancas, nun ch'il chantun sez relaschia prescripziuns.
 
-14
+…
+
+4.6. MOBILISAZIUN DA TERREN DA CONSTRUCZIUN *
+Art. 35f *
+Dretg da cumpra da la vischnanca
+1
+Sche la vischnanca vul exequir il dretg da cumpra, relascha ella ina disposiziun
+correspundenta per mauns da la proprietaria u dal proprietari dal bain immobigliar
+ed annunzia en quella ils dretgs duvrads ed il pretsch da cumpra offrì. Las parts
+pertutgadas ston vegnir tadladas ordavant.
+2
+Sche las partidas na pon betg sa cunvegnir davart l'autezza dal pretsch da cumpra,
+po mintga partida pretender da la cumissiun d'expropriaziun cumpetenta da realisar
+la procedura da stimaziun.
+Art. 35g *
+Mesiras da planisaziun da durada limitada
+1
+Sche enzonaziuns, midadas da zona u azonaziuns a temp limità tenor l'artitgel 19h
+da la lescha na vegnan betg fatgas entaifer il termin fixà, constatescha la suprastanza
+communala quai envers las parts pertutgadas a maun d'ina disposiziun da
+constataziun.
+2
+La suprastanza communala communitgescha la disposiziun da constataziun
+legalmain valaivla al post spezialisà.
+
+4.7. CUMPENSAZIUN D'AVANTATGS E DA DISCHAVANTATGS
+DA PLANISAZIUN *
+Art. 35h *
+Reducziun da la taxa da plivalur, coordinaziun
+1
+La plivalur che resulta d'ina enzonaziun sto vegnir reducida per l'import che vegn
+duvrà entaifer 5 onns suenter l'entrada en vigur da la mesira da planisaziun per
+l'acquisiziun d'in edifizi cumpensatoric agricul per la gestiun directa.
+2
+Las proprietarias ed ils proprietaris da bains immobigliars che ston pajar ina taxa
+da plivalur tenor la lescha, èn deliberads da l'obligaziun da pajar la taxa tenor la
+legislaziun forestala.
+15
 
 801.110
+Art. 35i *
+Soluziuns contractualas
+1
+Per ils ulteriurs causals suttamess a la taxa tenor l'artitgel 19j alinea 2 da la lescha
+pon las vischnancas calcular e concepir sezzas la cumpensaziun da la plivalur. Ellas
+pon fixar cun las parts pertutgadas ultra u empè da prestaziuns finanzialas er autras
+prestaziuns.
+2
+Ellas pon relaschar disposiziuns cumplementaras en la lescha da construcziun.
+Art. 35j *
+Chareschia
+1
+Sche l'index naziunal dals pretschs da consum è sa midà per passa 10 puncts
+procentuals dapi l'entrada en vigur da la disposiziun da taxaziun, s'augmenta u sa
+reducescha la taxa da plivalur calculada medemamain per 10 puncts procentuals.
+Art. 35k *
+
+Procedura per la taxa da plivalur
+1. orientaziun, calculaziun, communicaziun
+1
+Per il cumenzament da l'exposiziun da cooperaziun per la planisaziun ch'è
+suttamessa ad ina taxa orientescha la suprastanza communala las proprietarias ed ils
+proprietaris da bains immobigliars ch'èn pertutgads potenzialmain d'ina taxa da
+plivalur individualmain davart l'obligaziun probabla da pajar taxas e sche pussaivel
+davart l'autezza previsibla da la taxa.
+2
+Suenter che la planisaziun è entrada en vigur e suenter che las persunas obligadas
+da pajar taxas èn vegnidas tadladas relascha la suprastanza communala las
+disposiziuns da taxaziun. En cas da bains immobigliars engrevgiads cun dretg da
+construcziun ston las disposiziuns da taxaziun vegnir communitgadas tant a las
+retschavidras ed als retschaviders dal dretg da construcziun sco er a las proprietarias
+ed als proprietaris dals bains immobigliars.
+3
+La suprastanza communala communitgescha al post spezialisà disposiziuns da
+taxaziun per taxas da plivalur che resultan d'enzonaziuns.
+Art. 35l *
+2. termin da pajament
+1
+L'uffizi dal register funsil annunzia a la suprastanza communala sco er al post
+spezialisà la midada da maun da bains immobigliars munids cun la remartga da
+l'obligaziun da pajar ina taxa da plivalur.
+2
+La suprastanza communala communitgescha al post spezialisà permissiuns da
+construcziun per bains immobigliars munids cun la remartga da l'obligaziun da pajar
+ina taxa da plivalur.
+Art. 35m *
+3. retratga
+1
+La suprastanza communala metta a quint la taxa da plivalur che sto vegnir pajada
+en cas d'ina surbajegiada en il rom da la permissiun da construcziun ed en cas da
+l'alienaziun cun ina communicaziun separada entaifer 30 dis suenter l'alienaziun. La
+suprastanza communala orientescha il post spezialisà, sch'ella metta a quint taxas.
+16
+
+801.110
+2
+
+Il termin da pajament importa 60 dis a partir da la facturaziun u da la vigur legala
+d'ina disposiziun dal quint. Per pajaments retardads vegn mess a quint in tschains da
+retard che correspunda al tschains da retard chantunal vertent.
+3
+En cas da direzza po la suprastanza communala suspender dal tuttafatg u per part
+per maximalmain 5 onns il pajament da la taxa cun u senza tschains da retard. La
+prorogaziun vegn concedida mo, sch'il pajament prorogà vegn renconuschì. La
+dumonda da prorogaziun sto vegnir inoltrada tar la vischnanca entaifer 30 dis
+suenter avair retschavì il quint.
+4
+La suprastanza communala paja la part chantunala vi dal retgav da la taxa entaifer
+30 dis suenter la facturaziun tras il post spezialisà. Quai vala er, sch'ella ha prorogà
+la taxa.
+Art. 35n *
+4. finanziaziun speziala per la cumpensaziun da la plivalur
+1
+La finanziaziun speziala chantunala vegn administrada dal post spezialisà, quella
+communala da la suprastanza communala.
+2
+Il dretg communal po reglar pli detagliadamain la finanziaziun speziala
+communala, en spezial ses intents d'utilisaziun sco er las cumpetenzas d'expensa.
+
 5. Prescripziuns chantunalas da construcziun
 5.1. NOZIUNS E MODAS DA MESIRAR
 Art. 36 *
@@ -772,7 +893,11 @@ Per la CE vala la definiziun tenor l'artitgel 37a. Sche las vischnancas disponan
 definiziuns divergentas, adattan ellas quellas entaifer il termin tenor
 l'artitgel 36 alinea 1 a la definiziun da l'artitgel 37a. Fin a l'adattaziun vala la
 definiziun da las leschas da construcziun communalas vertentas.
+17
+
+801.110
 3
+
 L'autoritad da construcziun fa ina controlla davart l'explotaziun dals bains
 immobigliars.
 Art. 37a *
@@ -801,11 +926,7 @@ d'iert e per chaussas sumegliantas, bargias da laina sco er uigls per animals
 pitschens.
 4
 La definiziun da las surfatschas sa drizza tenor la norma SIA 416.
-15
-
-801.110
 5
-
 A la surfatscha dal terren imputabla appartegnan las surfatschas dal terren
 respectivamain las parts dal terren che sa chattan en la zona da construcziun
 correspundenta inclusiv las surfatschas dals access a las chasas. Las surfatschas da
@@ -835,7 +956,11 @@ biro: 15 m² SAB
 e)
 emprendistas ed emprendists, emploiadas ed emploiads, mintgamai: 20 m²
 SAB
+18
+
+801.110
 3
+
 En cas spezials dastga vegnir divergià da las mesiras maximalas da l'abitaziun da la
 manadra u dal manader dal manaschi e da las parts da vegliadetgna, sche la summa
 da las mesiras maximalas na vegn en tut betg surpassada. En cas d'edifizis d'abitar
@@ -862,9 +987,6 @@ Chombras d'uigl vegnan permessas fin ad ina mesira maximala da 15 m², sche las
 premissas èn ademplidas. Ellas ston vegnir allontanadas, sche las premissas per la
 permissiun èn scadidas.
 
-16
-
-801.110
 6. Dretg da construcziun formal
 6.1. PROJECTS DA CONSTRUCZIUN CHE NA BASEGNAN
 BETG INA PERMISSIUN DA CONSTRUCZIUN
@@ -873,8 +995,8 @@ Art. 40
 Projects da construcziun che na basegnan betg ina permissiun da
 construcziun
 1
-Ils suandants projects da construcziun na basegnan betg ina permissiun da
-construcziun:
+Sche las prescripziuns dal dretg material vegnan observadas, na basegnan ils
+suandants projects da construcziun nagina permissiun da construcziun: *
 1.
 lavurs da reparatura e da mantegniment vi d'edifizis e vi da stabiliments ch'èn
 utilisabels confurm a l'intent, sche quellas lavurs servan mo a mantegnair la
@@ -890,7 +1012,12 @@ exceptà ordaifer las zonas da construcziun;
 4.
 nova cuvrida da tetgs cun il medem material da cuvrida u cun in material da
 cuvrida sumegliant;
+
+19
+
+801.110
 5.
+
 edifizis cun ina dimensiun fin a 5 m³ (edifizis pitschens) sco er sustas da velos
 cun ina surfatscha fin a 4.0 m²;
 6.
@@ -926,14 +1053,8 @@ exceptà ordaifer las zonas da construcziun;
 9.
 indrizs da reclama, sco tavlas da firmas, vitrinas, reclamas da glisch e tavlas
 d'indicaziun fin ad ina surfatscha dad 1.5 m²;
-17
-
-801.110
-10.
-11.
-
-recepturs da satellit per radio e per televisiun cun ina surfatscha fin ad 1.5 m²;
-tavlettas e tavlas, sco signals da traffic, tavlas stradalas, signalisaziuns da
+10. recepturs da satellit per radio e per televisiun cun ina surfatscha fin ad 1.5 m²;
+11. tavlettas e tavlas, sco signals da traffic, tavlas stradalas, signalisaziuns da
 sendas da viandar, segns da mesiraziun;
 12. segns betg illuminads, sco cruschs fin ad in'autezza da 3.0 m, objects d'art;
 13. indrizs tecnics, sco indrizs d'illuminaziun da las vias, stgaffas d'interrupturs,
@@ -948,51 +1069,100 @@ c)
 balustradas da segirezza;
 15. stabiliments d'avertura, sch'els èn vegnids profilads e determinads en il rom
 d'ina planisaziun cun l'exactadad d'ina dumonda da construcziun;
-16. collecturs solars che na reflecteschan betg u cellas solaras fin ad ina surfatscha
-d'absorbaziun da 6.0 m² per fatschada u per vart dal tetg entaifer las zonas da
-construcziun e fin maximalmain 2.0 m² ordaifer las zonas da construcziun;
-17. midadas dal terren fin ad in'autezza u ad ina profunditad da 0.8 m e fin ad ina
-cubatura midada da 100 m³, exceptà ordaifer las zonas da construcziun;
+16. * implants solars che han – tenor il stadi da la tecnica – in pitschen grad da
+reflexiun e ch'èn montads vi da fatschadas cun ina surfatscha absorbanta da
+maximalmain 6.0 m² per fatschada entaifer las zonas da construcziun e da
+maximalmain 2.0 m² ordaifer las zonas da construcziun;
+17. * midadas dal terren fin ad in'autezza u ad ina profunditad dad 1.0 m ed ina
+cubatura midada da 100 m³;
 18. clasiras fin ad in'autezza dad 1.0 m sco er mirs da sustegn e mirs da trapartida
 fin ad in'autezza dad 1.0 m, exceptà ordaifer las zonas da construcziun;
 19. saivs da pastgira moviblas durant il temp da pasculaziun;
-20. sustas senza fundament e.u.v. per animals da niz fin ad ina surfatscha da
+20
+
+801.110
+20.
+
+sustas senza fundament e.u.v. per animals da niz fin ad ina surfatscha da
 25 m², tunnels da plastic e mulscheras senza fundament sco er indrizs
 sumegliants da l'agricultura e da l'orticultura, sco indrizs pitschens per la
 vendita da products;
 21. deposits da material che vegnan endrizzads mo in giada l'onn durant
 maximalmain quatter mais;
-22. installaziuns da plazzals, sch'ellas na chaschunan betg immissiuns
-considerablas, exceptà alloschis da lavureras e da lavurers.
+22. * installaziuns da plazzals, sch'ellas na chaschunan betg immissiuns
+considerablas, cun excepziun d'alloschis da lavureras e da lavurers sco er da
+stabiliments da betun mobils.
 2
 La liberaziun da l'obligaziun da dumandar ina permissiun da construcziun na vala
-betg per projects da construcziun previs en zonas da privel che servan a la dimora
+betg per projects da construcziun previs en zonas da privel, che servan a la dimora
 d'umans e d'animals, sco er en general per projects da construcziun che pudessan
-periclitar auas e biotops da palì.
+periclitar auas, zonas per la protecziun da las auas e biotops da palì. *
 3
 La liberaziun da l'obligaziun da dumandar ina permissiun da construcziun na
-dispensescha betg d'observar prescripziuns materialas e da procurar per autras
-permissiuns. Sch'igl existan indizis che prescripziuns materialas pudessan esser
-violadas tras in project da construcziun che na basegna betg ina permissiun,
-introducescha l'autoritad communala da construcziun la procedura per la permissiun
-da construcziun, e quai d'uffizi, sin dumonda dal departament u suenter l'indicaziun
-da terzas persunas.
+dispensescha betg d'observar las prescripziuns dal dretg material e da procurar per
+autras permissiuns. Sch'i existan indizis che prescripziuns dal dretg material
+pudessan esser vegnidas violadas tras in project da construcziun che na dovra nagina
+permissiun, introducescha l'autoritad communala da construcziun d'uffizi, sin
+dumonda dal post spezialisà u sin renviament da terzas persunas ina procedura per la
+permissiun da construcziun. *
 4
 Edifizis e stabiliments tenor l'alinea 1 cifras 6, 7, 19, 21 e 22 ston vegnir
 allontanads suenter la scadenza da la durada permessa, tals tenor la cifra 14 suenter
 l'utilisaziun. Il territori ch'è vegnì duvrà sto vegnir restabilì en il stadi oriund. Las
 parts d'edifizis u da stabiliments ch'èn vegnidas allontanadas ston vegnir dismessas u
 ston vegnir deponidas en in lieu permess.
-18
+Art. 40a *
+Obligaziun d'annunzia
+1
+Ils projects da construcziun che na dovran betg ina permissiun da contrucziun tenor
+l'artitgel 40 alinea 1 ston vegnir annunziads en scrit a l'autoritad communala da
+construcziun avant la realisaziun. Exceptadas da quai èn saivs tenor
+l'artitgel 40 alinea 1 cifra 19.
+2
+L'autoritad da construcziun communitgescha a la patruna u al patrun da
+construcziun entaifer 15 dis da lavur suenter l'annunzia cun ina disposiziun
+contestabla in'eventuala obligaziun da dumandar ina permissiun da construcziun ed
+infurmescha il medem mument, sch'il project annunzià è suttamess a la procedura
+ordinaria u simplifitgada per la permissiun da construcziun e sch'i èn necessarias
+dumondas per permissiuns supplementaras.
+3
+Senza la communicaziun entaifer 15 dis da lavur po la patruna u il patrun da
+construcziun cumenzar cun la realisaziun.
+Art. 40b *
+Implants solars sin tetgs
+1
+Implants solars sin tetgs èn suttamess a l'obligaziun d'annunzia tenor l'artitgel 40a.
+
+21
 
 801.110
+2
+
+L'autoritad communala da construcziun decida sin basa dal dretg federal, sche
+l'implant solar sin tetg è adattà suffizientamain e na dovra consequentamain nagina
+permissiun.
+3
+Per zonas esteticamain pauc sensiblas sco zonas da mastergn e d'industria pon las
+vischnancas fixar en l'urden fundamental che er implants solars betg adattads
+suffizientamain na dovran nagina permissiun.
+4
+Ultra da quai pon las vischnancas prevair en lur lescha da construcziun che
+implants solars sin edifizis ch'èn suttamess tenor l'urden fundamental ad ina
+regulaziun specifica da protecziun u da mantegniment, èn suttamess en mintga cas a
+l'obligaziun da dumandar ina permissiun da construcziun.
+5
+Dal punct da vista material è l'admissibladad d'implants solars sin tetgs reglada
+tenor il dretg federal sco er tenor las prescripziuns da furmaziun da las vischnancas,
+nun che quellas ultimas restrenschian sproporziunadamain l'utilisaziun da l'energia
+solara.
+
 6.2. PROCEDURA PER LA PERMISSIUN DA CONSTRUCZIUN
 6.2.1. Procedura ordinaria per la permissiun da construcziun
 Art. 41
 Giudicament provisoric
 1
 Avant l'inoltraziun d'ina dumonda da construcziun po l'autoritad communala da
-construcziun po vegnir dumandada da far in giudicament provisoric davart puncts
+construcziun vegnir dumandada da far in giudicament provisoric davart puncts
 essenzials dal project da construcziun.
 2
 En cas da projects da construcziun ordaifer las zonas da construcziun po il post
@@ -1015,10 +1185,16 @@ cumprovas che ston vegnir agiuntads a la dumonda da construcziun. Per projects d
 construcziun pli gronds e cunzunt per projects da construcziun en lieus cun ina
 impurtanza speziala per il maletg dal vitg u da la cuntrada po vegnir pretendì in
 model u ina visualisaziun cumparegliabla.
+
+22
+
+801.110
 3
-A dumondas da construcziun per projects da construcziun en zonas da privel sto
-vegnir agiuntada ina decisiun da l'examinaziun preliminara da l'assicuranza d'edifizis
-dal chantun Grischun.
+
+A dumondas da construcziun per projects da construcziun en zonas da privel ed en
+territoris da privel mellens sto vegnir agiuntada ina decisiun da l'examinaziun
+preliminara da l'assicuranza d'edifizis dal chantun Grischun. Il territori da privel
+mellen è in sectur da renviament. *
 4
 En cas da midadas d'edifizis e da stabiliments existents sco er da plans approvads
 sto resortir dals plans il stadi da las parts respectivas dals edifizis e dals stabiliments
@@ -1034,12 +1210,7 @@ profiladas.
 2
 L'autezza dal plaunterren sto vegnir segnada vi dals profils. Ils terms ston vegnir
 rendids visibels.
-
-19
-
-801.110
 3
-
 Avant che la dumonda da construcziun è liquidada cun vigur legala, dastga la
 profilaziun vegnir allontanada mo cun la permissiun da l'autoritad communala da
 construcziun. La profilaziun sto en mintga cas vegnir laschada star durant
@@ -1068,7 +1239,12 @@ Suenter la finiziun da l'examinaziun provisorica expona l'autoritad communala da
 construcziun publicamain la dumonda da construcziun respectivamain la dumonda
 EOZ durant 20 dis en la vischnanca. Sch'il project da construcziun basegna ina EE,
 vegn exponì a medem temp il RCE.
+
+23
+
+801.110
 2
+
 L'exposiziun da la dumonda da construcziun vegn publitgada en l'organ da
 publicaziun uffizial da la vischnanca. En cas da dumondas EOZ, en cas da
 dumondas cun ina EE sco er en cas da dumondas cun permissiuns supplementaras
@@ -1084,10 +1260,6 @@ d'exposiziun e davart la pussaivladad da far protesta.
 Protestas ston vegnir inoltradas durant l'exposiziun a la vischnanca. A las petentas
 ed als petents sto vegnir dada la pussaivladad da prender posiziun en scrit davart
 protestas entaifer 20 dis.
-
-20
-
-801.110
 Art. 46
 Decisiun da construcziun
 1
@@ -1101,10 +1273,10 @@ petentas ed als petents sco er ad eventualas protestadras ed ad eventuals protes
 Ellas ston vegnir motivadas, sche protestas u sche dumondas da construcziun vegnan
 refusadas.
 3
-Decisiuns da construcziun ston vegnir communitgadas entaifer dus mais suenter la
-finiziun da l'exposiziun publica. En cas da projects da construcziun cun protestas
-dura il termin da liquidaziun maximalmain trais mais ed en cas da projects da
-construcziun cun ina EE maximalmain tschintg mais.
+Decisiuns da construcziun ston vegnir communitgadas entaifer 1 mais e mez
+suenter la terminaziun da l'exposiziun publica. En cas da projects da construcziun
+cun protestas dura il termin da liquidaziun maximalmain 3 mais ed en cas da
+projects da construcziun cun ina EE maximalmain 5 mais. *
 Art. 47
 
 Decisiun EOZ
@@ -1123,8 +1295,12 @@ Art. 48
 2. posiziuns, rectificaziun, uffizi da cumpromiss
 1
 Suenter che la dumonda è entrada, procura il post spezialisà per las posiziuns
-necessarias tar ils posts pertutgads.
+necessarias tar ils posts pertutgads, fixond in termin da liquidaziun. *
+24
+
+801.110
 2
+
 Sch'il post spezialisà n'è betg d'accord cun las posiziuns u sch'igl existan
 cuntradicziuns tranter las posiziuns, fa il post spezialisà in discurs da rectificaziun
 cun ils posts pertutgads.
@@ -1138,36 +1314,51 @@ Art. 49
 Suenter che tut ils documents èn avant maun, decida il post spezialisà davart la
 dumonda EOZ e davart eventualas protestas e conceda la permissiun EOZ, sche las
 premissas legalas èn ademplidas. Cas cuntrari refusa el la dumonda EOZ.
-
-21
-
-801.110
 2
-
-Il post spezialisà decida davart dumondas EOZ entaifer in mais e mez dapi
-l'entrada da las actas cumplettas per la dumonda da construcziun. En cas da projects
-da construcziun che basegnan ina consultaziun entaifer l'administraziun u ina
-permissiun supplementara dura il termin da liquidaziun maximalmain trais mais. En
-cas da projects da construcziun cun protestas, cun ina EE u cun in basegn da
-coordinaziun spezialmain grond dura il termin da liquidaziun maximalmain tschintg
-mais.
+Il post spezialisà decida davart dumondas EOZ entaifer 1 mais dapi l'entrada da las
+actas cumplettas per la dumonda da construcziun. En cas da projects da construcziun
+che basegnan ina consultaziun entaifer l'administraziun u ina permissiun
+supplementara dura il termin da liquidaziun maximalmain 3 mais. Tar projects da
+construcziun cun protestas, cun EE u tals che basegnan ina coordinaziun spezialmain
+gronda dura il termin da liquidaziun maximalmain 5 mais. *
 3
 Suenter l'entrada dals documents communitgescha l'autoritad communala da
 construcziun permissiuns EOZ ed eventualas decisiuns da protesta, ensemen cun la
-permissiun da construcziun, uschè svelt sco pussaivel a las petentas ed als petents
-sco er a las protestadras ed als protestaders.
+permissiun da construcziun, uschè svelt sco pussaivel, il pli tard entaifer 2 emnas, a
+las petentas ed als petents sco er a las protestadras ed als protestaders. *
 4
 Ils custs da la procedura EOZ vegnan mess a quint en la permissiun EOZ.
+Art. 49a *
+4. renunzia a la motivaziun da la decisiun
+1
+Disposiziuns EOZ ed eventualas decisiuns da protesta pon vegnir communitgadas a
+las partidas cun ina motivaziun curta. Mintga partida po pretender en scrit entaifer
+30 dis dapi la communicaziun tar il post spezialisà ina decisiun motivada
+cumplettamain. Sche ni l'ina ni l'autra partida na pretenda ina motivaziun entaifer
+quest termin, survegn la decisiun vigur legala.
+2
+Las partidas ston vegnir rendidas attentas a la pussaivladad da laschar motivar la
+decisiun ed a las consequenzas giuridicas.
+3
+Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en scrit e
+communitgada a las partidas en in'emissiun cumpletta. Ils termins per ils meds legals
+cumenzan cun questa consegna.
+4
+Sch'i vegn renunzià a la motivaziun cumpletta d'ina decisiun, vegnan incassads
+custs da procedura reducids adequatamain.
 
-6.2.2. Procedura d'annunzia
+25
+
+801.110
+6.2.2. Procedura simplifitgada per la permissiun da construcziun *
 Art. 50
 
-Procedura d'annunzia
-1. cas d'applicaziun
+Procedura simplifitgada per la permissiun da construcziun
+1. cas d'applicaziun *
 1
-La procedura d'annunzia è ina procedura simplifitgada per la permissiun da
-construcziun. Ella vegn applitgada per projects da construcziun subordinads, tar ils
-quals i na sto betg vegnir fatg quint cun protestas, sco cunzunt:
+La procedura simplifitgada per la permissiun da construcziun vegn applitgada per
+projects da construcziun subordinads, tar ils quals i na sto betg vegnir fatg quint cun
+protestas, sco cunzunt: *
 1.
 midadas da project minimalas da projects da construcziun gia permess;
 2.
@@ -1175,10 +1366,11 @@ mesiras architectonicas che na sa manifesteschan betg vers anora, ch'èn
 confurmas a la zona e che na chaschunan naginas midadas da la grevezza da
 traffic u da l'utilisaziun.
 2
-La procedura d'annunzia vegn applitgada ultra da quai tar projects da construcziun
-ch'èn – tenor l'artitgel 40 – exceptads da l'obligaziun da dumandar ina permissiun,
-ch'èn dentant suttamess a la procedura d'annunzia tenor la lescha communala da
-construcziun.
+La procedura simplifitgada per la permissiun da construcziun vegn applitgada ultra
+da quai per projects da construcziun ch'èn – tenor l'artitgel 40 – exceptads da
+l'obligaziun da dumandar ina permissiun da construcziun, ch'èn dentant suttamess –
+tenor la lescha communala da construcziun – a la procedura simplifitgada per la
+permissiun da construcziun. *
 Art. 51
 2. procedura
 1
@@ -1196,14 +1388,13 @@ entaifer duas emnas dapi che la dumonda è vegnida inoltrada al post spezialisà
 Projects da construcziun che basegnan mo ina permissiun da construcziun
 communala valan sco approvads, sch'i na vegn betg relaschada ina decisiun
 divergenta entaifer in mais dapi che la dumonda è vegnida inoltrada.
-22
-
-801.110
 4
-
 Dal rest valan las disposiziuns davart la procedura ordinaria per la permissiun da
 construcziun.
 
+26
+
+801.110
 6.3. COORDINAZIUN
 6.3.1. Coordinaziun da las proceduras
 Art. 52
@@ -1246,18 +1437,16 @@ Dumondas per permissiuns supplementaras che basegnan ina coordinaziun ston
 vegnir exponidas publicamain e communitgadas ensemen cun la dumonda da
 construcziun e cun in'eventuala dumonda EOZ. En la publicaziun ston vegnir
 numnadas separadamain las dumondas per permissiuns supplementaras.
-
-23
-
-801.110
 2
-
 Protestas cunter dumondas per permissiuns supplementaras ston vegnir inoltradas a
 la vischnanca durant l'exposiziun che vala per la dumonda da construcziun e per la
 dumonda EOZ.
 3
 Dal rest valan las disposiziuns da la procedura per la permissiun da construcziun.
 
+27
+
+801.110
 6.3.2. Coordinaziun da las decisiuns
 Art. 55
 Projects da construcziun entaifer las zonas da construcziun
@@ -1303,7 +1492,8 @@ protecziun civila sco er per permissiuns per implants che cuntegnan liquids priv
 per las auas tenor la legislaziun davart la protecziun da las auas procura la
 vischnanca er en cas da projects da construcziun ordaifer las zonas da construcziun
 directamain tar las autoritads cumpetentas.
-24
+
+28
 
 801.110
 Art. 57
@@ -1357,7 +1547,7 @@ Il post spezialisà communitgescha la decisiun generala a l'autoritad communala 
 construcziun. Quella la communitgescha a las partidas ensemen cun la decisiun da
 construcziun.
 
-25
+29
 
 801.110
 6.4. CONTROLLAS DA LA CONSTRUCZIUN
@@ -1409,10 +1599,28 @@ construcziun materialas cun examinar la dumonda da construcziun posteriura
 respectivamain la dumonda EOZ, introducescha ella ina procedura per restabilir il
 stadi legal ed ina procedura da multa.
 
-26
+30
 
 801.110
-7. Disposiziuns finalas
+7. Protecziun giuridica *
+Art. 61a *
+Dretg da far recurs da las organisaziuns da l'ambient
+1
+Las organisaziuns da l'ambient annunzian lur participaziun a la procedura en scrit u
+sin via electronica a maun dal formular d'annunzia ch'il post spezialisà metta a
+disposiziun.
+2
+Il post spezialisà dat a las organisaziuns la pussaivladad da prender invista da las
+dumondas e las permetta d'inoltrar ina posiziun en scrit tar dumondas EOZ entaifer 7
+dis e tar planisaziuns entaifer 20 dis a partir da la data da l'invista. Decisiv è il bul
+postal. Las organisaziuns inditgeschan sin il formular d'annunzia la data da l'invista
+da las actas.
+3
+Il post spezialisà po spustar la participaziun da las organisaziuns sin in termin
+suenter l'entrada d'eventualas posiziuns u permissiuns supplementaras d'autoritads
+spezialisadas.
+
+8. Disposiziuns finalas *
 Art. 62
 Entrada en vigur, aboliziun dal dretg vertent
 1
@@ -1430,7 +1638,7 @@ d'utilisaziun, OMU) dals 21 da november 20002).
 1. da november 2005
 CUL 2000, 4740
 
-27
+31
 
 801.110
 
@@ -1476,8 +1684,29 @@ Conclus
 31-05-2016
 31-05-2016
 31-05-2016
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
 
-28
+32
 
 Entrada en vigur
 01-11-2005
@@ -1520,6 +1749,27 @@ Entrada en vigur
 01-07-2016
 01-07-2016
 01-07-2016
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
 
 Element
 relasch
@@ -1562,6 +1812,27 @@ Art. 35b
 Art. 35c
 Art. 35d
 Art. 35e
+Art. 7 al. 2
+Art. 11 al. 2
+Art. 16 al. 4
+Art. 19 al. 2
+Art. 33a
+Art. 35e
+Titel 4.6.
+Art. 35f
+Art. 35g
+Titel 4.7.
+Art. 35h
+Art. 35i
+Art. 35j
+Art. 35k
+Art. 35l
+Art. 35m
+Art. 35n
+Art. 40 al. 1
+Art. 40 al. 1, 16.
+Art. 40 al. 1, 17.
+Art. 40 al. 1, 22.
 
 Modificaziun
 emprima versiun
@@ -1604,6 +1875,27 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
+midada
+midada
+midada
+integraziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 4299
@@ -1642,6 +1934,125 @@ Publicaziun en la CUL
 2016-011
 2016-011
 2016-011
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+
+801.110
+Conclus
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+
+Entrada en vigur
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+
+Element
+Art. 40 al. 2
+Art. 40 al. 3
+Art. 40a
+Art. 40b
+Art. 42 al. 3
+Art. 46 al. 3
+Art. 48 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49a
+Titel 6.2.2.
+Art. 50
+Art. 50 al. 1
+Art. 50 al. 2
+Titel 7.
+Art. 61a
+Titel 8.
+
+Modificaziun
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+
+33
 
 801.110
 
@@ -1655,16 +2066,20 @@ Art. 5
 Art. 5 al. 2
 Art. 6
 Art. 7 al. 1
+Art. 7 al. 2
 Art. 9 al. 1
 Art. 10 al. 1
 Art. 11 al. 1
+Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 3
 Art. 11 al. 4
 Art. 16 al. 1
 Art. 16 al. 3
+Art. 16 al. 4
 Art. 18 al. 1
 Art. 18 al. 4
+Art. 19 al. 2
 Art. 19 al. 3
 Art. 20 al. 4
 Art. 22 al. 2
@@ -1677,6 +2092,7 @@ Art. 31 al. 2
 Art. 31 al. 4
 Art. 32 al. 2
 Art. 33 al. 2
+Art. 33a
 Art. 35 al. 3
 Titel 4.5.
 Art. 35a
@@ -1684,9 +2100,27 @@ Art. 35b
 Art. 35c
 Art. 35d
 Art. 35e
+Art. 35e
+Titel 4.6.
+Art. 35f
+Art. 35g
+Titel 4.7.
+Art. 35h
+Art. 35i
+Art. 35j
+Art. 35k
+Art. 35l
+Art. 35m
+Art. 35n
 Art. 36
 Art. 37
 Art. 37a
+Art. 40 al. 1
+Art. 40 al. 1, 16.
+Art. 40 al. 1, 17.
+Art. 40 al. 1, 22.
+
+34
 
 Conclus
 24-05-2005
@@ -1697,14 +2131,20 @@ Conclus
 23-06-2015
 30-06-2015
 23-06-2015
+12-03-2019
 23-06-2015
 23-06-2015
 23-06-2015
 23-06-2015
+12-03-2019
 23-06-2015
 23-06-2015
 12-12-2006
 12-12-2006
+12-03-2019
+12-12-2006
+12-12-2006
+12-03-2019
 12-12-2006
 12-12-2006
 12-12-2006
@@ -1717,8 +2157,7 @@ Conclus
 12-12-2006
 12-12-2006
 12-12-2006
-12-12-2006
-12-12-2006
+12-03-2019
 12-12-2006
 31-05-2016
 31-05-2016
@@ -1726,9 +2165,25 @@ Conclus
 31-05-2016
 31-05-2016
 31-05-2016
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
 13-09-2011
 13-09-2011
 13-09-2011
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
 
 Entrada en vigur
 01-11-2005
@@ -1739,14 +2194,20 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-04-2019
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2016
+01-04-2019
 01-01-2016
 01-01-2016
 01-01-2007
 01-01-2007
+01-04-2019
+01-01-2007
+01-01-2007
+01-04-2019
 01-01-2007
 01-01-2007
 01-01-2007
@@ -1759,8 +2220,7 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2007
-01-01-2007
-01-01-2007
+01-04-2019
 01-01-2007
 01-07-2016
 01-07-2016
@@ -1768,9 +2228,25 @@ Entrada en vigur
 01-07-2016
 01-07-2016
 01-07-2016
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
 01-10-2011
 01-10-2011
 01-10-2011
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
 
 Modificaziun
 emprima versiun
@@ -1804,6 +2280,23 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1813,6 +2306,10 @@ integraziun
 revisiun totala
 revisiun totala
 integraziun
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 4299
@@ -1822,16 +2319,20 @@ Publicaziun en la CUL
 2015-019
 2015-021
 2015-019
+2019-002
 2015-019
 2015-019
 2015-019
 2015-019
+2019-002
 2015-019
 2015-019
 2006, 5029
 2006, 5029
+2019-002
 2006, 5029
 2006, 5029
+2019-002
 2006, 5029
 2006, 5029
 2006, 5029
@@ -1844,6 +2345,7 @@ Publicaziun en la CUL
 2006, 5031
 2006, 5031
 2006, 5031
+2019-002
 2006, 5031
 2016-011
 2016-011
@@ -1851,6 +2353,117 @@ Publicaziun en la CUL
 2016-011
 2016-011
 2016-011
--
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
 
-29
+801.110
+Element
+Art. 40 al. 2
+Art. 40 al. 3
+Art. 40a
+Art. 40b
+Art. 42 al. 3
+Art. 46 al. 3
+Art. 48 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49a
+Titel 6.2.2.
+Art. 50
+Art. 50 al. 1
+Art. 50 al. 2
+Titel 7.
+Art. 61a
+Titel 8.
+
+Conclus
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+12-03-2019
+
+Entrada en vigur
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+01-04-2019
+
+Modificaziun
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+2019-002
+
+35
