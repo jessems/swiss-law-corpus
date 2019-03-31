@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.15"
 title: "Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2016-2021"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/20779/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/20784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4756"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 923.15
 Verordnung über die Versteigerung und die Verpachtung
 der Fischereilose für die Jahre 2016–2021 (PachtV)
-vom 12.10.2015 (Fassung in Kraft getreten am 01.01.2016)
+vom 12.10.2015 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei;
@@ -24,26 +24,27 @@ gestützt auf die Artikel 3 Abs. 3, 5 Bst. b und 9 Bst. a des Gesetzes vom
 auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-1
-
-Bedingungen
-
+1 Bedingungen
 Art. 1
 1
-Die Versteigerung der Wasserläufe wird vom Amt für Wald, Wild und Fischerei (das Amt) organisiert. Die Daten und Orte werden im Amtsblatt veröffentlicht.
+Die Versteigerung der Wasserläufe wird vom Amt für Wald und Natur (das
+Amt) organisiert. Die Daten und Orte werden im Amtsblatt veröffentlicht.
 2
 Die verpachteten Wasserläufe werden in Anhang 1 zu dieser Verordnung
 aufgeführt.
 3
-Es wird vorausgesetzt, dass die Bietenden den Zustand der Wasserläufe
-zum Zeitpunkt der Versteigerung kennen.
+Es wird vorausgesetzt, dass die Bietenden den Zustand der Wasserläufe zum
+Zeitpunkt der Versteigerung kennen.
 Art. 2
 1
 Die Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) schliesst die Pachtverträge ab.
 2
 Die Pacht dauert vom 6. März 2016 bis zum 3. Oktober 2021.
 3
-Die Direktion kann jedoch Lose, die neu geschaffen oder wegen Kündigung oder Verzicht frei werden, während der Pachtdauer versteigern, ausschreiben oder freihändig vergeben.
+Die Direktion kann jedoch Lose, die neu geschaffen oder wegen Kündigung
+oder Verzicht frei werden, während der Pachtdauer versteigern, ausschreiben
+oder freihändig vergeben.
+
 1
 
 Versteigerung und Verpachtung der Fischereilose – V
@@ -57,10 +58,11 @@ im Kanton wohnhaften Pächter und Fischer bleibt vorbehalten.
 2
 Das Amt setzt die Ausgangspreise der Versteigerung fest. Die Angebotsschritte betragen mindestens 50 Franken.
 3
-Zum Pachtzins kommt ein Betrag für die Wiederbevölkerung hinzu, der
-für jedes Los festgesetzt wird. Der Betrag dieser Kosten wird an der Verstei gerung mündlich bekannt gegeben.
+Zum Pachtzins kommt ein Betrag für die Wiederbevölkerung hinzu, der für
+jedes Los festgesetzt wird. Der Betrag dieser Kosten wird an der Versteigerung mündlich bekannt gegeben.
 4
-Der Gesamtbetrag muss jedes Jahr vor dem 31. März der Finanzverwaltung eingezahlt werden. Das Amt erledigt die Rechnungsstellung.
+Der Gesamtbetrag muss jedes Jahr vor dem 31. März der Finanzverwaltung
+eingezahlt werden. Das Amt erledigt die Rechnungsstellung.
 Art. 4
 1
 Ein Los wird nur natürlichen Personen zugeteilt.
@@ -71,66 +73,68 @@ Die Direktion kann beschliessen, dass nicht vergebene Wasserläufe für die
 Zucht verwendet werden.
 Art. 5
 1
-Ein vom Pächter ausgewählter solidarischer Mitschuldner haftet dafür,
-dass der Pachtzins und der Wiederbevölkerungsbeitrag während der ganzen
-Vertragsdauer gezahlt werden und der Pächter die Pachtbedingungen einhält.
+Ein vom Pächter ausgewählter solidarischer Mitschuldner haftet dafür, dass
+der Pachtzins und der Wiederbevölkerungsbeitrag während der ganzen Vertragsdauer gezahlt werden und der Pächter die Pachtbedingungen einhält.
 Art. 6
 1
-Der Pachtzins für die ausserhalb des Kantons wohnhaften Pächter wird
-verdoppelt.
+Der Pachtzins für die ausserhalb des Kantons wohnhaften Pächter wird verdoppelt.
 2
 Dieser Zuschlag wird ebenfalls erhoben, wenn der Pachtteilhaber oder ein
 vom Pächter bezeichneter Fischer nicht im Kanton Wohnsitz hat.
 Art. 7
 1
 Das Fischereirecht in einem verpachteten Los kann gemäss einem der folgenden Systeme ausgeübt werden:
-a) Das Fischereirecht steht dem Pächter und einem einzigen vom ihm be zeichneten Pachtteilhaber zu, wobei beide von Gästen begleitet sein
-dürfen. Des Weiteren haben die Personen, die im Haushalt des Pächters und des Pachtteilhabers wohnen, das Fischereirecht, sofern sie die
-Karte des Pächters oder des Pachtteilhabers auf sich tragen.
-
+a) Das Fischereirecht steht dem Pächter und einem einzigen vom ihm bezeichneten Pachtteilhaber zu, wobei beide von Gästen begleitet sein
+dürfen. Des Weiteren haben die Personen, die im Haushalt des Pächters
+und des Pachtteilhabers wohnen, das Fischereirecht, sofern sie die Karte
+des Pächters oder des Pachtteilhabers auf sich tragen.
+b) Das Fischereirecht steht dem Pächter und den von ihm bezeichneten
+Gastfischern zu, wobei einschliesslich des Pächters höchstens sechs
+Personen fischen dürfen (Los für Gastfischer).
 2
 
 Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-b)
-
-Das Fischereirecht steht dem Pächter und den von ihm bezeichneten
-Gastfischern zu, wobei einschliesslich des Pächters höchstens sechs
-Personen fischen dürfen (Los für Gastfischer).
-2
 Zu Beginn der Pachtperiode wählt der Pächter eines der Fischereisysteme
 nach Absatz 1. Er kann das Fischereisystem und den Pachtteilhaber oder die
 Gastfischer wechseln, indem er dies dem Amt bis spätestens 31. Dezember
 des Vorjahres meldet.
+2
+
 Art. 8
 1
 Jeder Pächter, Pachtteilhaber und Gastfischer muss nach Artikel 5a der eidgenössischen Verordnung vom 24. November 1993 zum Bundesgesetz über
 die Fischerei (VBGF) ausreichende Kenntnisse über Fische und Krebse und
 die tierschutzgerechte Ausübung der Fischerei haben.
 2
-Der Nachweis dieser Kenntnisse ist durch einen Sachkundenachweis
-(SaNa) zu erbringen, der nach dem Besuch eines Ausbildungskurses ausgestellt wird.
+Der Nachweis dieser Kenntnisse ist durch einen Sachkundenachweis (SaNa)
+zu erbringen, der nach dem Besuch eines Ausbildungskurses ausgestellt wird.
 3
 Wer zwischen 2004 und 2008 in einem gepachteten Fischereilos gefischt
 hat oder während dieser Zeit über ein Fischereipatent mit einer Gültigkeitsdauer von mehr als einem Monat verfügte, gilt im Sinne einer Übergangslösung als Fischer mit ausreichenden Kenntnissen gemäss Artikel 5a VBGF.
 4
-Wer ein Fischereilos pachten oder Pachtteilhaber oder Gastfischer in ei nem Fischereilos werden möchte und die erforderliche Ausbildung bis zum
-Tag, an dem ein Fischereilos versteigert oder die persönliche Fischerkarte
-ausgestellt wird, aus einem triftigen Grund nicht absolvieren konnte, muss
-sich schriftlich dazu verpflichten, den Sachkundenachweis im laufenden
-Jahr zu erwerben. Wird diese Verpflichtung nicht eingehalten, so kann die
-betreffende Person in den darauf folgenden Jahren keine persönliche Fischerkarte erwerben.
+Wer ein Fischereilos pachten oder Pachtteilhaber oder Gastfischer in einem
+Fischereilos werden möchte und die erforderliche Ausbildung bis zum Tag,
+an dem ein Fischereilos versteigert oder die persönliche Fischerkarte ausgestellt wird, aus einem triftigen Grund nicht absolvieren konnte, muss sich
+schriftlich dazu verpflichten, den Sachkundenachweis im laufenden Jahr zu
+erwerben. Wird diese Verpflichtung nicht eingehalten, so kann die betreffende Person in den darauf folgenden Jahren keine persönliche Fischerkarte erwerben.
 5
-Gäste sowie die Mitglieder der Familie des Pächters und des Pachtteilha bers, die in einem Fischereilos fischen (Fischereisystem gemäss Art. 7 Abs.
-1 Bst. a), sind nicht zum Sachkundenachweis verpflichtet.
+Gäste sowie die Mitglieder der Familie des Pächters und des Pachtteilhabers, die in einem Fischereilos fischen (Fischereisystem gemäss Art. 7 Abs. 1
+Bst. a), sind nicht zum Sachkundenachweis verpflichtet.
 Art. 9
 1
 Der Pächter stellt dem Amt bis spätestens 31. Dezember eine Liste zu mit
 den Namen und Adressen des Pachtteilhabers und der Gastfischer, die während des folgenden Jahres in seinem Fischereilos fischen werden.
 2
 Das Amt stellt jedem Pächter, Pachtteilhaber und Gastfischer eine persönliche Fischerkarte aus, die während eines Kalenderjahres gültig ist.
+3
+Für die Fischerkarten wird ein jährlicher Pauschalbetrag von 60 Franken für
+das System nach Artikel 7 Abs. 1 Bst. a und ein Betrag von 180 Franken für
+das System nach Artikel 7 Abs. 1 Bst. b erhoben.
+4
+Der Inhaber einer solchen Fischerkarte muss einen amtlichen Identitätsausweis mit Foto auf sich tragen, wenn er sich am Fangplatz aufhält.
 
 3
 
@@ -138,13 +142,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-3
-
-Für die Fischerkarten wird ein jährlicher Pauschalbetrag von 60 Franken
-für das System nach Artikel 7 Abs. 1 Bst. a und ein Betrag von 180 Franken
-für das System nach Artikel 7 Abs. 1 Bst. b erhoben.
-4
-Der Inhaber einer solchen Fischerkarte muss einen amtlichen Identitätsausweis mit Foto auf sich tragen, wenn er sich am Fangplatz aufhält.
 Art. 10
 1
 Während der Vertragsdauer ist kein Pächterwechsel gestattet.
@@ -158,16 +155,15 @@ Art. 11
 Die Direktion hat gemäss den Artikeln 8–10 des Bundesgesetzes vom
 21. Juni 1991 über die Fischerei das Recht, technische Eingriffe in die verpachteten Wasserläufe zu bewilligen.
 2
-Der Pächter hat im Falle technischer Eingriffe keinen Anspruch auf Ent schädigung.
+Der Pächter hat im Falle technischer Eingriffe keinen Anspruch auf Entschädigung.
 3
-Der Staat ist zu keiner Pachtzinssenkung oder Entschädigung an den Päch ter verpflichtet, wenn ein Fischereilos durch eine Drittperson verunreinigt,
-die Ausübung der Fischerei durch Dritte behindert oder der Wasserlauf
-durch Hochwasser, Trockenheit oder ein anderes Naturereignis geschädigt
-wird.
+Der Staat ist zu keiner Pachtzinssenkung oder Entschädigung an den Pächter verpflichtet, wenn ein Fischereilos durch eine Drittperson verunreinigt,
+die Ausübung der Fischerei durch Dritte behindert oder der Wasserlauf durch
+Hochwasser, Trockenheit oder ein anderes Naturereignis geschädigt wird.
 Art. 12
 1
 Der Staat hat das Recht, den Pachtvertrag ohne Entschädigung zu ändern
-oder aufzulösen, wenn sich die Bedingungen, unter denen der Vertragsab schluss erfolgte, geändert haben oder wenn der Pächter und seine Berechtigten ihren Pflichten nicht nachkommen.
+oder aufzulösen, wenn sich die Bedingungen, unter denen der Vertragsabschluss erfolgte, geändert haben oder wenn der Pächter und seine Berechtigten ihren Pflichten nicht nachkommen.
 2
 
 Wiederbevölkerung
@@ -178,6 +174,9 @@ Das Amt führt die Wiederbevölkerung der verpachteten Lose zu den vertraglich f
 2
 Die Brütlinge und die Sömmerlinge werden zu Tagespreisen, welche die
 Transportkosten einschliessen, geliefert.
+3
+Die Wiederbevölkerung und das Einsetzen von Fischen durch den Pächter
+bedürfen der Bewilligung des Amts. Fremde Arten, insbesondere die Regenbogenforelle, dürfen in der Regel nicht eingesetzt werden.
 
 4
 
@@ -185,15 +184,12 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-3
-
-Die Wiederbevölkerung und das Einsetzen von Fischen durch den Pächter
-bedürfen der Bewilligung des Amts. Fremde Arten, insbesondere die Regenbogenforelle, dürfen in der Regel nicht eingesetzt werden.
+Zur Beachtung und Förderung der natürlichen Verlaichung kann der Pächter
+während der ganzen Vertragsdauer auf die Wiederbevölkerung verzichten. In
+diesem Fall erhält er eine jährliche Reduktion des Pachtzinses um 10 %. Davon ausgenommen ist die Wiederbevölkerung als Ersatz infolge einer Verschmutzung mit erwiesenen Schäden am Fischbestand. Dann legt das Amt
+die Wiederbevölkerung im Sinne von Artikel 14 dieser Verordnung fest.
 4
-Zur Beachtung und Förderung der natürlichen Verlaichung kann der Pächter während der ganzen Vertragsdauer auf die Wiederbevölkerung verzichten. In diesem Fall erhält er eine jährliche Reduktion des Pachtzinses um
-10 %. Davon ausgenommen ist die Wiederbevölkerung als Ersatz infolge einer Verschmutzung mit erwiesenen Schäden am Fischbestand. Dann legt das
-Amt die Wiederbevölkerung im Sinne von Artikel 14 dieser Verordnung
-fest.
+
 Art. 14
 1
 Im Falle einer Gewässerverunreinigung sorgt der Staat lediglich für die
@@ -208,8 +204,8 @@ Fischereizeiten, Fangmethoden und Köderfische
 Art. 15
 1
 Die Fischereizeiten werden wie folgt festgesetzt:
-a) für die Äsche: vom 1. Juni bis zum 1. Sonntag im Oktober jedes
-Jahres, das heisst:
+a) für die Äsche: vom 1. Juni bis zum 1. Sonntag im Oktober jedes Jahres,
+das heisst:
 1.
 vom 1. Juni 2016 bis 2. Oktober 2016,
 2.
@@ -222,7 +218,8 @@ vom 1. Juni 2019 bis 6. Oktober 2019,
 vom 1. Juni 2020 bis 4. Oktober 2020,
 6.
 vom 1. Juni 2021 bis 3. Oktober 2021;
-b) für die übrigen Fischarten: vom 1. Sonntag im März bis zum 1. Sonntag im Oktober, d.h.:
+b) für die übrigen Fischarten: vom 1. Sonntag im März bis zum 1. Sonntag
+im Oktober, d.h.:
 1.
 vom 6. März 2016 bis 2. Oktober 2016,
 2.
@@ -233,6 +230,9 @@ vom 4. März 2018 bis 7. Oktober 2018,
 vom 3. März 2019 bis 6. Oktober 2019,
 5.
 vom 1. März 2020 bis 4. Oktober 2020,
+6.
+vom 7. März 2021 bis 3. Oktober 2021.
+Das Fangen von Krebsen ist verboten.
 
 5
 
@@ -240,13 +240,9 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-6.
-vom 7. März 2021 bis 3. Oktober 2021.
-Das Fangen von Krebsen ist verboten.
-2
 Während der folgenden Tageszeiten ist das Fischen gestattet:
-a) im März: von 07.00 Uhr bis 19.00 Uhr (Winterzeit) / von 08.00 Uhr
-bis 20.00 Uhr (Sommerzeit);
+a) im März: von 07.00 Uhr bis 19.00 Uhr (Winterzeit) / von 08.00 Uhr bis
+20.00 Uhr (Sommerzeit);
 b) im April: von 06.30 Uhr bis 21.00 Uhr;
 c) im Mai: von 06.00 Uhr bis 21.30 Uhr;
 d) im Juni: von 05.00 Uhr bis 22.00 Uhr;
@@ -254,6 +250,8 @@ e) im Juli: von 05.00 Uhr bis 22.00 Uhr;
 f)
 im August: von 06.00 Uhr bis 21.30 Uhr;
 g) im September: von 07.00 Uhr bis 21.00 Uhr.
+2
+
 Art. 16
 1
 Die Fangmindestmasse betragen:
@@ -261,11 +259,10 @@ a) für die Forellen 22 cm;
 b) für die Äschen 38 cm.
 Art. 17
 1
-In den verpachteten Losen sind für die Angelfischerei je Fischer nur die
-folgenden Fanggeräte erlaubt: zwei Schweb-, Senk-, Setz- oder Wurfangeln,
-die mit der Hand gehalten oder in der Nähe des Fischers aufgestellt werden
-und mit einem einzigen einfachen, doppelten oder dreifachen Angelhaken
-ohne Widerhaken versehen sind, sowie ein Kescher oder ein Feumer.
+In den verpachteten Losen sind für die Angelfischerei je Fischer nur die folgenden Fanggeräte erlaubt: zwei Schweb-, Senk-, Setz- oder Wurfangeln, die
+mit der Hand gehalten oder in der Nähe des Fischers aufgestellt werden und
+mit einem einzigen einfachen, doppelten oder dreifachen Angelhaken ohne
+Widerhaken versehen sind, sowie ein Kescher oder ein Feumer.
 Art. 18
 1
 Der Einsatz von lebenden Köderfischen ist verboten.
@@ -279,20 +276,17 @@ und künstliche Fisch- oder Amphibieneier als tote Köder zu verwenden.
 Art. 19
 1
 Fische müssen schonend gefangen werden.
-
+2
+Zum Verzehr bestimmte Fische sind unverzüglich zu töten. Fischer, die
+über einen Sachkundenachweis gemäss Artikel 5a VBGF verfügen, dürfen
+lebende Fische kurzfristig hältern; die Fische dürfen durch die Hälterung
+nicht leiden.
 6
 
 Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-2
-
-Zum Verzehr bestimmte Fische sind unverzüglich zu töten. Fischer, die
-über einen Sachkundenachweis gemäss Artikel 5a VBGF verfügen, dürfen
-lebende Fische kurzfristig hältern; die Fische dürfen durch die Hälterung
-nicht leiden.
-3
 Als kurzfristig gilt grundsätzlich bis am Ende des Fangtags. Ausnahmen
 können bei Fischen (Karpfen, Rotauge, Schleie) gemacht werden, die vor
 dem Verzehr in frischem Wasser gehältert werden müssen.
@@ -300,12 +294,14 @@ dem Verzehr in frischem Wasser gehältert werden müssen.
 Gehälterte Fische dürfen nicht wieder ins Wasser ausgesetzt werden.
 5
 Fische müssen gemäss den Anforderungen der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV) (Art. 177 ff.) getötet werden.
+3
+
 Art. 20
 1
-Fische, die den Schonbestimmungen nicht entsprechen und vom Fischer
-als nicht mehr lebensfähig beurteilt werden, müssen sofort getötet und wie der ins Wasser ausgesetzt werden. Werden sie als lebensfähig beurteilt, so
-dürfen sie nicht getötet werden und müssen ebenfalls sofort wieder ins
-Wasser ausgesetzt werden.
+Fische, die den Schonbestimmungen nicht entsprechen und vom Fischer als
+nicht mehr lebensfähig beurteilt werden, müssen sofort getötet und wieder ins
+Wasser ausgesetzt werden. Werden sie als lebensfähig beurteilt, so dürfen sie
+nicht getötet werden und müssen ebenfalls sofort wieder ins Wasser ausgesetzt werden.
 2
 Verletzte Fische dürfen nicht lebend gehältert werden.
 3
@@ -316,14 +312,11 @@ Fangstatistik
 
 Art. 21
 1
-Jedem Pächter eines Fischereiloses wird ein Formular für die Erfassung
-der Fischfänge abgegeben.
+Jedem Pächter eines Fischereiloses wird ein Formular für die Erfassung der
+Fischfänge abgegeben.
 2
 Das Formular muss bis zum 31. Oktober jedes Jahres an das Amt zurückgesandt werden.
-5
-
-Zuchtbäche
-
+5 Zuchtbäche
 Art. 22
 1
 Die Direktion kann Pachtverträge für Wasserläufe, die ausschliesslich der
@@ -333,6 +326,12 @@ Diese Wasserläufe werden nicht öffentlich versteigert.
 3
 Die Pacht der Zuchtbäche dauert vom 1. März 2016 bis zum 31. Dezember
 2021.
+4
+Im Falle einer Gewässerverunreinigung kann der Pächter eines Zuchtbachs
+gegen den Verantwortlichen für den erlittenen Schaden Zivilklage führen.
+Der Pächter kann Klage auf Einstellung von Störungen führen, wie sie in
+Artikel 36 FischG vorgesehen ist.
+5
 
 7
 
@@ -340,16 +339,10 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-4
-
-Im Falle einer Gewässerverunreinigung kann der Pächter eines Zuchtbachs
-gegen den Verantwortlichen für den erlittenen Schaden Zivilklage führen.
-5
-Der Pächter kann Klage auf Einstellung von Störungen führen, wie sie in
-Artikel 36 FischG vorgesehen ist.
-6
 Im Übrigen gelten die Artikel 2 Abs. 1 und 3, 4, 11, 12, 13 und 15 Abs. 2
 dieser Verordnung auch für die Verpachtung der Zuchtbäche.
+6
+
 6
 
 Ordnungsbussen
@@ -365,10 +358,7 @@ Art. 24
 Pauschalbetrag der Ordnungsbussen
 1
 Die Pauschalbeträge der Ordnungsbussen werden in Anhang 3 aufgeführt.
-7
-
-Schlussbestimmung
-
+7 Schlussbestimmung
 Art. 25
 1
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
@@ -390,49 +380,62 @@ genehmigt worden.
 
 8
 
-Versteigerung und Verpachtung der Fischereilose – V
-
 923.15
 
+Versteigerung und Verpachtung der Fischereilose – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 12.10.2015
 25.11.2015
+02.04.2019
 
 Berührtes Element
 Erlass
 Anhang 3
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
 Inhalt geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2016
+01.01.2016
+01.04.2019
+
+Quelle (ASF seit 2002)
 2015_102
+2015_102a
+2019_023
+
+Inkrafttreten
 01.01.2016
-2015_102a (d)
+01.04.2019
+01.01.2016
+
+Quelle (ASF seit 2002)
+2015_102
+2019_023
+2015_102a
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 Anhang 3
 
 Änderungstyp
 Grunderlass
+geändert
 Inhalt geändert
 
 Beschluss
 12.10.2015
+02.04.2019
 25.11.2015
 
 9
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2016
-2015_102
-01.01.2016
-2015_102a (d)
 
 Versteigerung und Verpachtung der Fischereilose – V
 
