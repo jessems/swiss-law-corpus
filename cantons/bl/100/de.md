@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/15841/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/15843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 1. November 2018)
+Vom 17. Mai 1984 (Stand 1. April 2019)
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
@@ -359,9 +359,8 @@ a.
 den Landrat,
 b.
 den Regierungsrat,
-c. * die Zivilkreisgerichte,
-d.
-die Friedensrichter.
+c. * …
+d. * die Friedensrichterinnen und Friedensrichter.
 2
 Das Gesetz kann weitere Volkswahlen vorsehen.
 § 26
@@ -622,10 +621,9 @@ Wahlkreise
 Kantonale Wahlen und Abstimmungen werden in Wahlkreisen innerhalb der
 Bezirksgrenzen durchgeführt.
 2
-Die Wahl der Mitglieder der Zivilkreisgerichte wird innerhalb der Zivilgerichtskreise durchgeführt.
+…*
 3
-Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise und
-der Zivilgerichtskreise.
+Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise. *
 4.3 Gemeinden
 § 44
 Stellung und Aufgaben
@@ -648,6 +646,7 @@ selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mita
 Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. *
 3
 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3205,6 +3204,56 @@ Inhalt geändert
 
 GS 2018.063
 
+25.11.2018
+
+01.04.2019
+
+§ 25 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2018.069
+
+25.11.2018
+
+01.04.2019
+
+§ 25 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.069
+
+25.11.2018
+
+01.04.2019
+
+§ 43 Abs. 2
+
+aufgehoben
+
+GS 2018.069
+
+25.11.2018
+
+01.04.2019
+
+§ 43 Abs. 3
+
+geändert
+
+GS 2018.069
+
+25.11.2018
+
+01.04.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3313,6 +3362,26 @@ GS 37.112
 geändert
 
 GS 38.109
+
+§ 25 Abs. 1, lit. c.
+
+25.11.2018
+
+01.04.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 25 Abs. 1, lit. d.
+
+25.11.2018
+
+01.04.2019
+
+geändert
+
+GS 2018.069
 
 § 26 Abs. 3
 
@@ -3433,6 +3502,26 @@ GS 38.109
 totalrevidiert
 
 GS 38.109
+
+§ 43 Abs. 2
+
+25.11.2018
+
+01.04.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 43 Abs. 3
+
+25.11.2018
+
+01.04.2019
+
+geändert
+
+GS 2018.069
 
 § 45 Abs. 1
 
@@ -3564,6 +3653,23 @@ totalrevidiert
 
 GS 32.1032
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+43
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 51 Abs. 1
 
 22.02.2001
@@ -3603,23 +3709,6 @@ GS 36.107
 totalrevidiert
 
 GS 32.1032
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-43
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 54 Abs. 1
 
@@ -3991,6 +4080,23 @@ geändert
 
 GS 34.158
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+44
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 86 Abs. 1
 
 22.02.2001
@@ -4030,23 +4136,6 @@ GS 34.158
 geändert
 
 GS 34.158
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-44
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 87 Abs. 4
 
@@ -4338,6 +4427,16 @@ Inhalt geändert
 
 GS 2018.063
 
+Anhang 1
+
+25.11.2018
+
+01.04.2019
+
+Inhalt geändert
+
+GS 2018.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -4360,106 +4459,10 @@ In Kraft seit
 1. Januar 1987
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die
+entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
+zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-
-2
-12.03.2009
-
-37.112
-
-01.01.2011
-
-wg. EG StPO
-
-02.11.2006
-
-36.107
-
-01.06.2007
-
-05.06.2005
-
-35.892
-
-06.06.2005
-
-LRV 2004-178 (Verfassungsinitiative)
-
-22.05.2003
-
-34.1237
-
-01.11.2003
-
-LRV 2003-075
-
-21.06.2001
-
-34.404
-
-01.01.2002
-
-LRV 2000-194
-
-22.02.2001
-
-34.158
-
-01.04.2002
-
-LRV 2000-090
-
-18.05.2000
-
-33.1371
-
-01.01.2001
-
-LRV 2000-017
-
-03.06.1999
-
-33.898
-
-01.01.2000
-
-LRV 1998-143
-
-12.11.1998
-
-33.1308
-
-01.09.2000
-
-LRV 1998-103
-
-11.06.1998
-
-33.498
-
-01.01.1999
-
-LRV 1997-045
-
-02.04.1998
-
-33.681
-
-15.06.1999
-
-LRV 1997-223
-
-12.03.1998
-
-33.749
-
-01.01.2000
-
-LRV 1997-088
-
 Datum
 
 GS-Nr.
@@ -4468,14 +4471,13 @@ In Kraft seit
 
 Bemerkungen
 
-$
+25.11.2018
 
-$
+2018.069
 
-$
+01.04.2019
 
-LRV 2017-115, Teilrev. Gerichts-/
-Prozessrecht
+LRV 2017-115, Teilrev. Gerichts-/ Prozessrecht
 
 04.03.2018
 
@@ -4483,23 +4485,7 @@ Prozessrecht
 
 01.11.2018
 
-LRV 2017-007, Unvereinbarkeit RRBV
-
-25.09.1997
-
-32.1032
-
-01.04.1998
-
-LRV 1997-078
-
-30.03.1992
-
-31.322
-
-06.12.1992
-
-wg. Rheinhafengesetz
+LRV 2017-007, Unvereinbarkeit RR-BV
 
 24.09.2017
 
@@ -4509,14 +4495,6 @@ wg. Rheinhafengesetz
 
 LRV 2017-226 (Steuerfussdekretsreferendum)
 
-19.10.1989
-
-31.488
-
-01.01.1994
-
-LRV 1989-039
-
 24.09.2017
 
 2017.092
@@ -4524,20 +4502,6 @@ LRV 1989-039
 01.01.2018
 
 LRV 2014-348 (Gegenvorschlag Initiative), 2015-435 (StäfiS)
-
-05.12.1988
-
-30.102
-
-01.07.1989
-
-LRV 1988-156
-
-21.03.1988
-
-30.92
-
-01.11.1989
 
 21.05.2017
 
@@ -4634,3 +4598,135 @@ wg. einfaches Steuergesetz
 01.01.2011
 
 wg. G Polizei (Gewalt und Sport)
+
+12.03.2009
+
+37.112
+
+01.01.2011
+
+wg. EG StPO
+
+02.11.2006
+
+36.107
+
+01.06.2007
+
+05.06.2005
+
+35.892
+
+06.06.2005
+
+LRV 2004-178 (Verfassungsinitiative)
+
+22.05.2003
+
+34.1237
+
+01.11.2003
+
+LRV 2003-075
+
+21.06.2001
+
+34.404
+
+01.01.2002
+
+LRV 2000-194
+
+22.02.2001
+
+34.158
+
+01.04.2002
+
+LRV 2000-090
+
+18.05.2000
+
+33.1371
+
+01.01.2001
+
+LRV 2000-017
+
+03.06.1999
+
+33.898
+
+01.01.2000
+
+LRV 1998-143
+
+12.11.1998
+
+33.1308
+
+01.09.2000
+
+LRV 1998-103
+
+11.06.1998
+
+33.498
+
+01.01.1999
+
+LRV 1997-045
+
+02.04.1998
+
+33.681
+
+15.06.1999
+
+LRV 1997-223
+
+12.03.1998
+
+33.749
+
+01.01.2000
+
+LRV 1997-088
+
+25.09.1997
+
+32.1032
+
+01.04.1998
+
+LRV 1997-078
+
+30.03.1992
+
+31.322
+
+06.12.1992
+
+wg. Rheinhafengesetz
+
+19.10.1989
+
+31.488
+
+01.01.1994
+
+LRV 1989-039
+
+05.12.1988
+
+30.102
+
+01.07.1989
+
+LRV 1988-156
+
+21.03.1988
+
+30.92
+
+01.11.1989
