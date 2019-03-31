@@ -3,18 +3,19 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/27727/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/27732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "pdf"
 ---
 
 811.11
 Verordnung über den Bodenschutz
-vom 20.08.2002 (Fassung in Kraft getreten am 01.03.2007)
+vom 20.08.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 33, 34, 35 und 42 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (USG);
+gestützt auf die Artikel 33, 34, 35 und 42 des Bundesgesetzes vom 7. Oktober
+1983 über den Umweltschutz (USG);
 gestützt auf den Artikel 27 des Bundesgesetzes vom 24. Januar 1991 über
 den Schutz der Gewässer (GSchG);
 gestützt auf die Bundesverordnung vom 1. Juli 1998 über Belastungen des
@@ -34,7 +35,7 @@ c) das Amt für Umwelt;
 d) das Amt für Landwirtschaft (LwA);
 e) das Landwirtschaftliche Institut des Kantons Freiburg;
 f)
-das Amt für Wald, Wild und Fischerei;
+das Amt für Wald und Natur;
 g) …
 h) das Bau- und Raumplanungsamt.
 Art. 2
@@ -49,12 +50,12 @@ Die Waldböden umfassen alle mit Wald bewachsenen Böden.
 811.11
 
 Bodenschutz – V
-3
 
 Nicht landwirtschaftliche Böden sind Böden in einer Bauzone, die nicht
 landwirtschaftlich genutzt werden.
-Art. 3
+3
 
+Art. 3
 Zuständigkeiten der Raumplanungs-, Umwelt- und Baudirektion
 1
 Bei chemischen Belastungen von landwirtschaftlichen und nicht landwirtschaftlichen Böden, die nicht auf die landwirtschaftliche Nutzung zurückzuführen sind, trifft die Raumplanungs-, Umwelt- und Baudirektion die Entscheide gemäss Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10
@@ -68,11 +69,12 @@ Zuständigkeiten der Direktion der Institutionen und der Landund Forstwirtschaft
 1
 Die Direktion der Institutionen und der Land- und Forstwirtschaft trifft die
 Entscheide gemäss Artikel 6 Abs. 2, Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2
-und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche Böden
-bei physikalischen oder chemischen Belastungen, die auf die landwirtschaftliche Nutzung zurückzuführen sind.
+und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche Böden bei
+physikalischen oder chemischen Belastungen, die auf die landwirtschaftliche
+Nutzung zurückzuführen sind.
 2
 Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem
-Amt für Landwirtschaft oder dem Amt für Wald, Wild und Fischerei delegieren.
+Amt für Landwirtschaft oder dem Amt für Wald und Natur delegieren.
 Art. 5
 Aufgaben des Amts für Umwelt
 1
@@ -87,23 +89,24 @@ Standorte.
 Art. 6
 Aufgaben des Amts für Landwirtschaft
 1
-Das Amt für Landwirtschaft wirkt beim Vollzug von Artikel 4 Abs. 1 und
-3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo bei landwirtschaftlichen Böden mit, indem es die im Rahmen des ökologischen Leistungsnachweises erforderlichen Kontrollen durchführt.
-
+Das Amt für Landwirtschaft wirkt beim Vollzug von Artikel 4 Abs. 1 und 3,
+Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo bei landwirtschaftlichen Böden mit, indem es die im Rahmen des ökologischen Leistungsnachweises erforderlichen Kontrollen durchführt.
+2
+Es achtet auf die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu diesem Zweck kann es vom Bauherrn
+eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
 2
 
 811.11
 
 Bodenschutz – V
-2
 
-Es achtet auf die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu diesem Zweck kann es vom Bauherrn
-eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
-2bis
 Es prüft vor der Genehmigung durch die Direktion der Institutionen und
-der Land- und Forstwirtschaft, ob insbesondere bei Güterzusammenlegungen aktive Bodenschutzmassnahmen gegen die Erosion in die Meliorationsprojekte integriert wurden.
+der Land- und Forstwirtschaft, ob insbesondere bei Güterzusammenlegungen
+aktive Bodenschutzmassnahmen gegen die Erosion in die Meliorationsprojekte integriert wurden.
 3
 Es begutachtet die Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
+2bis
+
 Art. 7
 
 Aufgaben des Landwirtschaftlichen Instituts des Kantons Freiburg
@@ -117,16 +120,16 @@ Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für landwirtschaftliche Böden, mit
 Ausnahme der Kontrolle der Bodenschutzmassnahmen im Rahmen des ökologischen Leistungsnachweises.
 3
 Es kontrolliert die Düngerbilanzen für diejenigen Flächen, die für die Ausbringung des aus rezykliertem organischem Material bestehenden Düngers
-notwendig sind, namentlich im Rahmen der Baubewilligungsgesuche für
-Anlagen zur Nutztierhaltung.
+notwendig sind, namentlich im Rahmen der Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
 Art. 8
-Aufgaben des Amts für Wald, Wild und Fischerei
+Aufgaben des Amts für Wald und Natur
 1
-Das Amt für Wald, Wild und Fischerei übernimmt die Aufgaben zur Vermeidung von Bodenbelastungen im Wald, insbesondere die im Artikel 6
-VBBo erwähnten Aufgaben.
+Das Amt für Wald und Natur übernimmt die Aufgaben zur Vermeidung von
+Bodenbelastungen im Wald, insbesondere die im Artikel 6 VBBo erwähnten
+Aufgaben.
 2
-Es vollzieht ausserdem die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel
-5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die Waldböden.
+Es vollzieht ausserdem die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5,
+Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die Waldböden.
 Art. 9
 
 …
@@ -134,8 +137,9 @@ Art. 9
 Art. 10
 Aufgaben des Bau- und Raumplanungsamts
 1
-Das Bau- und Raumplanungsamt achtet in Zusammenarbeit mit den
-betroffenen Dienststellen auf die Berücksichtigung der im kantonalen Richtplan genannten Grundsätze, insbesondere zur Dimensionierung der Bauzonen und zur Erhaltung der guten Ackerböden und Waldflächen.
+Das Bau- und Raumplanungsamt achtet in Zusammenarbeit mit den betroffenen Dienststellen auf die Berücksichtigung der im kantonalen Richtplan genannten Grundsätze, insbesondere zur Dimensionierung der Bauzonen und
+zur Erhaltung der guten Ackerböden und Waldflächen.
+
 3
 
 811.11
@@ -146,14 +150,16 @@ Art. 11
 Koordination
 1
 In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, das
-Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald, Wild und Fischerei vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den
-Zielen und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des Bodenbeobachtungsnetzes.
+Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald und Natur
+vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen
+und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des
+Bodenbeobachtungsnetzes.
 2
 Der dem Amt für Umwelt angegliederte Koordinator für den Boden sorgt
 für die allgemeine Koordination des qualitativen und quantitativen Bodenschutzes, welche die notwendigen Beziehungen zu den anderen Kantonen
 und den Bundesbehörden umfasst.
 3
-Die Aufgaben des Koordinators für den Boden werden in einem Pflichten heft festgelegt und von den zuständigen Direktionen genehmigt.
+Die Aufgaben des Koordinators für den Boden werden in einem Pflichtenheft festgelegt und von den zuständigen Direktionen genehmigt.
 Art. 12
 Inkrafttreten
 1
@@ -164,7 +170,6 @@ Diese Verordnung tritt am 1. September 2002 in Kraft.
 811.11
 
 Bodenschutz – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 20.08.2002
@@ -186,6 +191,11 @@ Beschluss
 27.03.2007
 27.03.2007
 27.03.2007
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -207,6 +217,11 @@ Art. 1
 Art. 6
 Art. 9
 Art. 11
+Art. 1 Abs. 1, f)
+Art. 4 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 11 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -228,6 +243,11 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 
 Inkrafttreten
 01.09.2002
@@ -249,6 +269,11 @@ Inkrafttreten
 01.03.2007
 01.03.2007
 01.03.2007
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 2002_081
@@ -256,11 +281,11 @@ Quelle (ASF seit 2002)
 2002_120
 2002_120
 2002_120
-2002_120 (d)
-2002_120 (d)
-2002_120 (d)
 2002_120
-2002_120 (f)
+2002_120
+2002_120
+2002_120
+2002_120
 2002_120
 2003_054
 2003_054
@@ -270,25 +295,30 @@ Quelle (ASF seit 2002)
 2007_044
 2007_044
 2007_044
+2019_023
+2019_023
+2019_023
+2019_023
+2019_023
 
 Inkrafttreten
 01.09.2002
 01.01.2003
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2003
 01.01.2003
 01.01.2003
+01.04.2019
 01.01.2003
 01.01.2003
 01.01.2003
 01.03.2007
 01.01.2003
 01.01.2003
-01.01.2003
-01.03.2007
-01.01.2003
-01.01.2003
+01.04.2019
+01.04.2019
 01.01.2003
 01.03.2007
 
@@ -297,20 +327,20 @@ Quelle (ASF seit 2002)
 2002_120
 2003_054
 2007_044
+2019_023
 2002_120
 2002_120
 2003_054
+2019_023
 2002_120
-2002_120 (d)
+2002_120
 2003_054
 2007_044
-2002_120 (d)
-2002_120 (d)
 2002_120
-2007_044
-2002_120 (f)
 2002_120
-2003_054
+2019_023
+2019_023
+2002_120
 2007_044
 
 Änderungstabelle – Nach Artikel
@@ -319,21 +349,21 @@ Erlass
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1, f)
 Art. 3
 Art. 4
 Art. 4
+Art. 4 Abs. 2
 Art. 5
 Art. 6
 Art. 6
 Art. 6
 Art. 7
 Art. 8
+Art. 8
+Art. 8 Abs. 1
 Art. 9
 Art. 9
-Art. 10
-Art. 11
-Art. 11
-Art. 11
 
 Änderungstyp
 Grunderlass
@@ -350,31 +380,71 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
 20.08.2002
 14.11.2002
 08.04.2003
 27.03.2007
+02.04.2019
 14.11.2002
 14.11.2002
 08.04.2003
+02.04.2019
 14.11.2002
 14.11.2002
 08.04.2003
 27.03.2007
 14.11.2002
 14.11.2002
+02.04.2019
+02.04.2019
 14.11.2002
-27.03.2007
-14.11.2002
-14.11.2002
-08.04.2003
 27.03.2007
 
 5
+
+811.11
+
+Bodenschutz – V
+Berührtes Element
+Art. 10
+Art. 11
+Art. 11
+Art. 11
+Art. 11 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+14.11.2002
+14.11.2002
+08.04.2003
+27.03.2007
+02.04.2019
+
+6
+
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.03.2007
+01.04.2019
+
+Quelle (ASF seit 2002)
+2002_120
+2002_120
+2003_054
+2007_044
+2019_023
