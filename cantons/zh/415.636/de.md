@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.636"
 title: "Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/133575/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/133577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23818"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ und deren Weiterentwicklungen. Die Ausrichtung ist kognitiv-verhaltenstherapeuti
 mit Praxis und fördert gleichzeitig fachliche, methodische sowie soziale
 Kompetenzen.
 
-1. 10. 11 - 74
+1. 7. 19 - 105
 
 1
 
@@ -56,8 +56,8 @@ MAS in Kognitiver Verhaltenstherapie
 auf Masterstufe in Psychologie sowie eine aktuelle Tätigkeit im Umfang von mindestens 40% in einer Einrichtung der psychosozialen
 Grundversorgung. Die Zulassung ist von einem erfolgreichen Aufnahmegespräch abhängig.
 2 Einzelne Module oder Teile davon können weiteren psychologischen Fachpersonen zugänglich gemacht werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
-3 Pro Modul werden maximal 24 Weiterbildungsstudierende zugelassen. Diese werden an der Philosophischen Fakultät der Universität
-Zürich immatrikuliert bzw. registriert.
+3 Pro Modul werden maximal 30 Weiterbildungsstudierende zugelassen. Diese werden an der Philosophischen Fakultät der Universität
+Zürich immatrikuliert.4
 4 Es besteht kein Anspruch auf Zulassung.
 
 II. Organisation
@@ -120,7 +120,7 @@ b. Regelung der Qualitätssicherung, insbesondere Bestimmung der
 Evaluationskriterien und der zu erreichenden Leistungsnachweise
 bzw. Festlegung der Kreditpunkte für die einzelnen Module,
 
-1. 10. 11 - 74
+1. 7. 19 - 105
 
 3
 
@@ -195,7 +195,7 @@ Moduls,
 b. Referaten im Rahmen eines Moduls,
 c. schriftlichen Arbeiten im Rahmen eines Moduls,
 
-1. 10. 11 - 74
+1. 7. 19 - 105
 
 5
 
@@ -229,12 +229,13 @@ sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen
 
 Benotung
 
-§ 15. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden
-mit den Noten 1–6 bewertet. Halbe Noten sind zulässig. Noten unter 4
-sind ungenügend. Nicht benotete Leistungsnachweise werden mit
-«bestanden» oder «nicht bestanden» bewertet.
-2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
-Einzelnoten.
+§ 15.4 Die Leistungsnachweise sowie die Abschlussarbeit werden
+mit «bestanden» oder «nicht bestanden» bewertet.
+
+Diploma
+Supplement
+
+§ 16. Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
 6
 
@@ -242,9 +243,6 @@ MAS in Kognitiver Verhaltenstherapie
 
 415.636
 
-§ 16. Zu jedem Abschluss wird ein Diploma Supplement (Diplom- Diploma
-Supplement
-zusatz) in deutscher und englischer Sprache ausgestellt.
 § 17. 1 Bei Betrugshandlungen, insbesondere wenn jemand uner- Betrugslaubte Hilfsmittel mitbringt oder verwendet, sich bei der Durchführung handlungen
 des Leistungsnachweises unerlaubterweise unterhält, bei Plagiaten oder
 bei unrichtigen oder unvollständigen Angaben zur Zulassung, erklärt
@@ -260,20 +258,15 @@ IV. Studienabschluss
 Advanced
 eine MAS-Abschlussarbeit und dauert 8 Semester.
 Studies UZH
-2 Der MAS-Titel wird verliehen, wenn mindestens 60 ECTS CreUniFr in Kognidits erworben sind, die MAS-Abschlussarbeit und Schlussprüfung mit tiver VerhalErfolg bestanden wurden, die Bestätigung über die Supervision und tenstherapie mit
+2 Der MAS-Titel wird verliehen, wenn mindestens 60 ECTS CreUniFr in Kognidits erworben sind, die MAS-Abschlussarbeit und Schlussprüfung mit tiver VerhaltensErfolg bestanden wurden, die Bestätigung über die Supervision und therapie mit
 Schwerpunkt
 Selbsterfahrung und die notwendige Anzahl Fallberichte vorliegen sowie Kinder und
 die Studiengebühren vollumfänglich geleistet wurden.
 Jugendliche
-3 Studierende, denen der Titel nicht verliehen wird, erhalten einen (MAS UZH
-UniFr in KogniNachweis oder gegebenenfalls ein Diplom oder Zertifikat über die tiver Verhalerbrachten Leistungen.
-tenstherapie mit
-Schwerpunkt
-Kinder und
-Jugendliche)
-
-§ 19. 1 Die MAS-Abschlussarbeit besteht in der Regel aus einer MAS-Abschlussfallbezogenen Dokumentation mit ergänzender Literaturarbeit. Sie arbeit
-ergibt 4 ECTS Credits.
+3 Studierende, denen der MAS-Titel nicht verliehen wird, erhalten
+einen Nachweis über die erbrachten Leistungen.4
+§ 19. 1 Die MAS-Abschlussarbeit besteht in der Regel aus einer MAS-AbschlussFalldokumentation mit ergänzender Literaturarbeit oder zwei Falldoku- arbeit
+mentationen. Sie ergibt 4 ECTS Credits.4
 2 Die MAS-Abschlussarbeit wird entweder angenommen oder, falls
 sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal sechs Monaten zurückgegeben. Eine wiederum als ungenügend
 qualifizierte Arbeit wird definitiv abgelehnt.
@@ -281,8 +274,12 @@ qualifizierte Arbeit wird definitiv abgelehnt.
 Dozenten der Universitäten Zürich oder Fribourg betreut.
 § 20. 1 Die Schlussprüfung besteht aus einer zweistündigen münd- Schlussprüfung
 lichen Prüfung. Sie ergibt 2 ECTS Credits.
-
-1. 10. 11 - 74
+2 Zur Prüfung zugelassen wird, wer mindestens 58 ECTS Credits
+erworben und die MAS-Abschlussarbeit mit Erfolg bestanden hat,
+und wenn die Bestätigung über die Supervision und Selbsterfahrung
+sowie die notwendige Anzahl Fallberichte vorliegen. Der Antrag auf
+Zulassung zur Schlussprüfung hat mindestens 4 Monate vor dem Prüfungstermin an die Studienleitung zu erfolgen.
+1. 7. 19 - 105
 
 7
 
@@ -290,11 +287,6 @@ lichen Prüfung. Sie ergibt 2 ECTS Credits.
 
 MAS in Kognitiver Verhaltenstherapie
 
-2 Zur Prüfung zugelassen wird, wer mindestens 58 ECTS Credits
-erworben und die MAS-Abschlussarbeit mit Erfolg bestanden hat,
-und wenn die Bestätigung über die Supervision und Selbsterfahrung
-sowie die notwendige Anzahl Fallberichte vorliegen. Der Antrag auf
-Zulassung zur Schlussprüfung hat mindestens 4 Monate vor dem Prüfungstermin an die Studienleitung zu erfolgen.
 3 Die Schlussprüfung kann einmal, frühestens nach 6 Monaten innerhalb von zwei Jahren ab Kenntnis des Nichtbestehens, wiederholt werden. Ansonsten gilt sie als definitiv nicht bestanden.
 
 Supervision und
@@ -325,17 +317,20 @@ und externe Supervision sowie für die Selbsterfahrung sämtliche Gebühren eing
 7 Die Rechnungsführung richtet sich nach dem Finanzreglement
 der Universität Zürich3.
 
+Rücktritt
+
+§ 23. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von
+10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden.
+Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem
+späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
+In Härtefällen entscheidet die Direktion.
+
 8
 
 MAS in Kognitiver Verhaltenstherapie
 
 415.636
 
-§ 23. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
-10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden.
-Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem
-späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
-In Härtefällen entscheidet die Direktion.
 2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
 davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
@@ -344,8 +339,10 @@ davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zur�
 OS 66, 452; Begründung siehe ABl 2011, 1658.
 Inkrafttreten: 1. September 2011.
 3 LS 415.112.
+4 Fassung gemäss B vom 4. März 2019 (OS 74, 239; ABl 2019-03-15). In Kraft seit
+1. April 2019.
 2
 
-1. 10. 11 - 74
+1. 7. 19 - 105
 
 9
