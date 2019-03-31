@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-11-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2331/show_as_json"
+version: "2019-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.11.2018)
+Vom 17.05.1984 (Stand 01.04.2019)
 
 Das Baselbieter Volk,
 
@@ -241,8 +241,8 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 - a. den Landrat,
 - b. den Regierungsrat,
-- c. \* die Zivilkreisgerichte,
-- d. die Friedensrichter.
+- c. \* …
+- d. \* die Friedensrichterinnen und Friedensrichter.
 
 <sup>2</sup> Das Gesetz kann weitere Volkswahlen vorsehen.
 
@@ -411,9 +411,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Kantonale Wahlen und Abstimmungen werden in Wahlkreisen innerhalb der Bezirksgrenzen durchgeführt.
 
-<sup>2</sup> Die Wahl der Mitglieder der Zivilkreisgerichte wird innerhalb der Zivilgerichtskreise durchgeführt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise und der Zivilgerichtskreise.
+<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise. \*
 
 ## 4.3 Gemeinden
 
@@ -1405,7 +1405,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4208)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5028)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1519,6 +1519,11 @@ GS 29.276
 | 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.093 |
 | 04.03.2018 | 01.11.2018 | § 72 Abs. 2 | geändert | GS 2018.063 |
 | 04.03.2018 | 01.11.2018 | Anhang 1 | Inhalt geändert | GS 2018.063 |
+| 25.11.2018 | 01.04.2019 | § 25 Abs. 1, Bst. c. | aufgehoben | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 25 Abs. 1, Bst. d. | geändert | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 43 Abs. 2 | aufgehoben | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 43 Abs. 3 | geändert | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1533,6 +1538,8 @@ GS 29.276
 | § 3 Abs. 5 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
 | § 9 Abs. 4, Bst. b. | 12.03.2009 | 01.01.2011 | geändert | GS 37.112 |
 | § 25 Abs. 1, Bst. c. | 22.03.2012 | 01.04.2014 | geändert | GS 38.109 |
+| § 25 Abs. 1, Bst. c. | 25.11.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
+| § 25 Abs. 1, Bst. d. | 25.11.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 26 Abs. 3 | 12.11.1998 | 01.09.2000 | geändert | GS 33.1308 |
 | § 29 Abs. 2 | 21.06.2001 | 01.01.2002 | geändert | GS 34.404 |
 | § 30 | 12.03.1998 | 01.01.2000 | totalrevidiert | GS 33.749 |
@@ -1545,6 +1552,8 @@ GS 29.276
 | § 41 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1056 |
 | § 42 | 22.03.2012 | 01.04.2014 | totalrevidiert | GS 38.109 |
 | § 43 | 22.03.2012 | 01.04.2014 | totalrevidiert | GS 38.109 |
+| § 43 Abs. 2 | 25.11.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
+| § 43 Abs. 3 | 25.11.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 45 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 45 Abs. 2 | 21.05.2017 | 01.01.2018 | geändert | GS 2017.091 |
 | § 46 Abs. 1 | 22.09.2011 | 01.01.2012 | geändert | GS 38.111 |
@@ -1632,6 +1641,7 @@ GS 29.276
 | Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.092 |
 | Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.093 |
 | Anhang 1 | 04.03.2018 | 01.11.2018 | Inhalt geändert | GS 2018.063 |
+| Anhang 1 | 25.11.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
