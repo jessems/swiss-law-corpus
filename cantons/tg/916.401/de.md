@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "916.401"
 title: "Verordnung des Regierungsrates über die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/916.401/versions/1398/show_as_json"
+version: "2019-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/916.401/versions/2307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18432"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Bekämpfung von Tierseuchen
 
 (Tierseuchenverordnung)
 
-vom 19.04.1988 (Stand 01.11.2007)
+vom 19.04.1988 (Stand 01.04.2019)
 
 # 1. Organisation
 
@@ -35,7 +35,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 ###### § 3 \* Departement
 
-<sup>1</sup> Das Departement erlässt seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung gemäss Artikel 32 der eidgenössischen Tierseuchenverordnung (TSV)[^2].
+<sup>1</sup> Das Departement erlässt seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung gemäss Art. 32 der eidgenössischen Tierseuchenverordnung (TSV)[^2].
 
 ###### § 4 Kantonstierarzt
 
@@ -115,7 +115,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 ###### § 18 Prüfung von Fahrzeugen
 
-<sup>1</sup> Die gemäss Artikel 74 der Verordnung über die Strassenverkehrsregeln[^3] vorgeschriebene Prüfung von Motorfahrzeugen und Anhängern für den regelmässigen Transport von Klauentieren wird durch das kantonale Strassenverkehrsamt vorgenommen.
+<sup>1</sup> Die gemäss Art. 74 der Verordnung über die Strassenverkehrsregeln[^3] vorgeschriebene Prüfung von Motorfahrzeugen und Anhängern für den regelmässigen Transport von Klauentieren wird durch das kantonale Strassenverkehrsamt vorgenommen.
 
 ## 2.3. Märkte, Ausstellungen und Schauen
 
@@ -127,27 +127,15 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 ## 2.4. Viehhandel
 
-###### § 21 Zusätzliche Vorschriften
+###### § 21 Viehhandelspatent \*
 
-<sup>1</sup> Auf den Viehhandel finden ausser den Vorschriften der eidgenössischen Tierseuchengesetzgebung diejenigen des kantonalen Viehhandelsgesetzes[^4] und der interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat)[^5] sowie die nachstehenden Bestimmungen Anwendung.
+<sup>1</sup> Wer ein Viehandelspatent beantragen oder erneuern möchte, hat beim Veterinäramt ein schriftliches Gesuch einzureichen. \*
 
-###### § 22 Vollzug
+<sup>2</sup> Für das Viehhandelspatent wird eine jährliche Gebühr von Fr. 200 erhoben. \*
 
-<sup>1</sup> Der Vollzug des Viehhandelsrechtes obliegt den tierseuchenpolizeilichen Organen, insbesondere findet § 1 Absatz 1 sinngemäss Anwendung.
+<sup>3</sup> Weist das Veterinäramt ein Gesuch ab oder entzieht es ein Viehhandelspatent, kann es Gebühren gemäss der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden (VGV)[^4]erheben. \*
 
-###### § 23 Patentgebühren
-
-<sup>1</sup> Die Kanzleigebühr beträgt Fr. 30.- zuzüglich die Kosten des Abonnementes der «Mitteilungen des Bundesamtes für Veterinärwesen».
-
-<sup>2</sup> Die Umsatzgebühren entsprechen den einfachen, die Grundgebühren den doppelten Ansätzen des Viehhandelskonkordates[^6]. Für die einen Umsatz von 75 000 Stück pro Kategorie übersteigende Anzahl Tiere reduziert sich die Umsatzgebühr auf die Hälfte.
-
-<sup>3</sup> Bei einem Entzug des Patentes werden die Kanzlei- und Grundgebühren nicht zurückerstattet.
-
-###### § 24 Kostenauflage
-
-<sup>1</sup> Die Kosten der periodischen Überprüfung der Handelsställe gehen zu Lasten der Viehhändler.
-
-###### § 25 \* …
+###### § 22–25 \* …
 
 ## 2.5. Klauenschneiden
 
@@ -183,7 +171,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 <sup>1</sup> Tierkörper, die weder einer Beseitigungsanlage zugeführt noch auf eine andere Weise verwertet werden können, sind nach Anweisung des Kantonstierarztes zu beseitigen.
 
-<sup>2</sup> Der Kantonstierarzt arbeitet mit dem Amt für Umweltschutz und Wasserwirtschaft[^7] zusammen.
+<sup>2</sup> Der Kantonstierarzt arbeitet mit dem Amt für Umweltschutz und Wasserwirtschaft[^5] zusammen.
 
 ## 2.7. … \*
 
@@ -207,7 +195,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 - 1. die Kosten von Laboruntersuchungen entsprechend den Weisungen des Kantonstierarztes;
 - 2. die Kosten der vom Kantonstierarzt angeordneten Untersuchungen und Massnahmen zur Vorbeugung und Bekämpfung von Tierkrankheiten, einschliesslich Umgebungs- und Übersichtsuntersuchungen;
-- 3. die Kosten für Materialien und Ausrüstungen, die bei den vom Kantonstierarzt angeordneten Bekämpfungsmassnahmen notwendig sind, sofern das Tierseuchengesetz[^8] nichts anderes vorsieht;
+- 3. die Kosten für Materialien und Ausrüstungen, die bei den vom Kantonstierarzt angeordneten Bekämpfungsmassnahmen notwendig sind, sofern das Tierseuchengesetz[^6] nichts anderes vorsieht;
 - 4. die Kosten für die aus seuchenpolizeilichen Gründen angeordneten Transporte zu Seuchenschlachthöfen;
 - 5. die Kosten der seuchenpolizeilich notwendigen Schlachtungen in Seuchenschlachthöfen oder Notschlachtlokalen.
 
@@ -220,7 +208,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 ###### § 35 \* Leistungen der Gemeinden
 
-<sup>1</sup> Die von den Gemeinden gemäss Artikel 295 Absatz 4 TSV[^9] zu erbringenden Leistungen werden nicht entschädigt.
+<sup>1</sup> Die von den Gemeinden gemäss Art. 295 Abs. 4 TSV[^7] zu erbringenden Leistungen werden nicht entschädigt.
 
 ###### § 36 Vorkehren der Tierärzte
 
@@ -254,7 +242,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 - 1. die Schäden durch eine Versicherung gedeckt sind;
 - 2. ein Betrieb mit mehr als 50 Zuchttieren oder Legehennen nicht gegen Betriebsausfälle jeder Art versichert ist;
-- 3. die Überwachungspflicht gemäss Artikel 257 Absatz 2 TSV[^10] während den letzten zwei Jahren nicht befolgt wurde;
+- 3. die Überwachungspflicht gemäss Art. 257 Abs. 2 TSV[^8] während den letzten zwei Jahren nicht befolgt wurde;
 - 4. wesentliche Hygienegrundsätze verletzt wurden.
 
 ###### § 41 \* …
@@ -302,7 +290,7 @@ vom 19.04.1988 (Stand 01.11.2007)
 - 9. Schafe und Ziegen
 - 10. Geflügel (Bestände ab 100 Tiere)
 
-<sup>2</sup> Der Mindestbeitrag für alle beitragspflichtigen Tierhalterinnen und Tierhalter beträgt Fr. 20.–.
+<sup>2</sup> Der Mindestbeitrag für alle beitragspflichtigen Tierhalterinnen und Tierhalter beträgt Fr. 20.
 
 ###### § 48 \* Ermittlung und Einzug
 
@@ -316,11 +304,11 @@ vom 19.04.1988 (Stand 01.11.2007)
 
 <sup>1</sup> Die Frist zur Ergreifung von Rechtsmitteln gegen Entscheide über Schatzungen beträgt fünf Tage. Die Schlachtung oder die Vernichtung der Tiere darf durch das Rechtsmittelverfahren nicht verzögert werden.
 
-###### § 50 ...[^11]
+###### § 50 ...[^9]
 
 ###### § 51 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bundesrat und Publikation im Amtsblatt in Kraft.[^12]
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bundesrat und Publikation im Amtsblatt in Kraft.[^10]
 
 27/1988
 
@@ -349,6 +337,13 @@ vom 19.04.1988 (Stand 01.11.2007)
 | § 16 | 17.06.2003 | 01.07.2003 | geändert | 24/2003 |
 | § 17 | 15.04.1997 | 01.05.1997 | geändert | 15/1997 |
 | § 19 | 17.06.2003 | 01.07.2003 | aufgehoben | 24/2003 |
+| § 21 | 26.03.2019 | 01.04.2019 | Titel geändert | 13/2019 |
+| § 21 Abs. 1 | 26.03.2019 | 01.04.2019 | geändert | 13/2019 |
+| § 21 Abs. 2 | 26.03.2019 | 01.04.2019 | eingefügt | 13/2019 |
+| § 21 Abs. 3 | 26.03.2019 | 01.04.2019 | eingefügt | 13/2019 |
+| § 22 | 26.03.2019 | 01.04.2019 | aufgehoben | 13/2019 |
+| § 23 | 26.03.2019 | 01.04.2019 | aufgehoben | 13/2019 |
+| § 24 | 26.03.2019 | 01.04.2019 | aufgehoben | 13/2019 |
 | § 25 | 17.06.2003 | 01.07.2003 | aufgehoben | 24/2003 |
 | § 27 Abs. 2 | 17.06.2003 | 01.07.2003 | aufgehoben | 24/2003 |
 | § 28 | 17.06.2003 | 01.07.2003 | aufgehoben | 24/2003 |
@@ -368,15 +363,13 @@ vom 19.04.1988 (Stand 01.11.2007)
 | § 47 Abs. 1, 8. | 25.09.2007 | 01.11.2007 | aufgehoben | 39/2007 |
 | § 48 | 17.06.2003 | 01.07.2003 | geändert | 24/2003 |
 
-[^1]: 916.411
+[^1]: RB 916.411
 [^2]: SR 916.401
 [^3]: SR 741.11
-[^4]: 916.48
-[^5]: Ausser Kraft.
-[^6]: Ausser Kraft.
-[^7]: Jetzt Amt für Umwelt.
-[^8]: 916.40
-[^9]: SR 916.401
-[^10]: SR 916.401
-[^11]: Aufhebung bisherigen Rechtes, ABl. 1988, Seite 927.
-[^12]: Vom Bundesrat genehmigt am 21. Juni 1988; in Kraft getreten am 1. November 2007.
+[^4]: RB 631.1
+[^5]: Jetzt Amt für Umwelt.
+[^6]: RB 916.40
+[^7]: SR 916.401
+[^8]: SR 916.401
+[^9]: Aufhebung bisherigen Rechtes, ABl. 27/1988 S. 927.
+[^10]: Vom Bundesrat genehmigt am 21. Juni 1988; in Kraft getreten am 1. November 2007.
