@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/24729/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/24732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 753.12
 Beschluss über die Benützung der Seeufer durch
 Privatpersonen
-vom 20.02.1973 (Fassung in Kraft getreten am 01.05.2016)
+vom 20.02.1973 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen;
@@ -28,7 +28,7 @@ Die immer stärkere Benützung der Seeufer durch Privatpersonen beschäftigt
 die Gemeinde- und Kantonsbehörden wie auch die interessierten Kreise des
 Natur- und Landschaftsschutzes. Diese Benützung macht sich besonders an
 den Ufern des Murtensees bemerkbar.
-Mit der steten Zunahme der Anzahl Schiffe gelangt man zu einer Vermeh rung der privaten Ankerplätze und Schiffsstege längs der Ufer. Gewisse Anlagen sind auf Zusehen hin bewilligt worden, wobei jedoch eine stattliche
+Mit der steten Zunahme der Anzahl Schiffe gelangt man zu einer Vermehrung der privaten Ankerplätze und Schiffsstege längs der Ufer. Gewisse Anlagen sind auf Zusehen hin bewilligt worden, wobei jedoch eine stattliche
 Zahl ohne jegliche Bewilligung erstellt worden ist. Der Bau dieser Anlagen
 führt oft zu Zerstörung des Schilfgürtels, dies verstösst gegen Artikel 21 des
 Bundesgesetzes vom 1. Juli 1966 über den Natur- und Landschaftsschutz.
@@ -36,37 +36,39 @@ Zudem werden dadurch die Ufer versperrt. Dies ist mit den Erfordernissen
 des Naturschutzes unvereinbar und schadet den Interessen der Fischerei, ja
 selbst der Sicherheit der Schifffahrt.
 Eine Regelung in dieser Sache kann nur in Zusammenarbeit zwischen dem
-Staat und den interessierten Gemeinden erreicht werden, damit in Zukunft
-die Verankerungspunkte in einem gemeinsamen Hafen zusammengezogen
-werden.
+Staat und den interessierten Gemeinden erreicht werden, damit in Zukunft die
+Verankerungspunkte in einem gemeinsamen Hafen zusammengezogen werden.
 Im Hinblick auf die Schaffung solcher Häfen empfiehlt es sich, keine neuen
-Bewilligungen zum Bau von privaten Stegen oder anderen Schiffstegen
-mehr zu erteilen. Die Tatsache, dass eine grosse Zahl Anlagen, bewilligt
+Bewilligungen zum Bau von privaten Stegen oder anderen Schiffstegen mehr
+zu erteilen. Die Tatsache, dass eine grosse Zahl Anlagen, bewilligt oder
+
 1
 
 Benützung der Seeufer durch Privatpersonen – B
 
 753.12
 
-oder nicht, bereits vorhanden ist, kann nicht rechtfertigen, dass man einen
-Weg weitergeht, der offensichtlich im Gegensatz zum öffentlichen Interesse
-steht.
+nicht, bereits vorhanden ist, kann nicht rechtfertigen, dass man einen Weg
+weitergeht, der offensichtlich im Gegensatz zum öffentlichen Interesse steht.
 Auf den Antrag der Baudirektion,
 
 beschliesst:
 Art. 1
 1
 Das Amt für Umwelt, das Bau- und Raumplanungsamt, das Amt für
-Strassenverkehr und Schifffahrt, das Amt für Natur und Landschaft und der
+Strassenverkehr und Schifffahrt, das Amt für Wald und Natur und der
 Gemeinderat der Ufergemeinden sind beauftragt, gemeinsam alle Massnahmen zur Beseitigung der mit oder ohne Bewilligung auf öffentlichem Grund
 stehenden privaten Brücken- und Schiffsstege zu studieren, und sie durch
 Kleinschiffhäfen zu ersetzen.
 Art. 2
 1
-Es werden keine neuen Bewilligungen zum Bau von privaten Brückenoder anderen Schiffsstegen auf öffentlichem Grund erteilt.
+Es werden keine neuen Bewilligungen zum Bau von privaten Brücken- oder
+anderen Schiffsstegen auf öffentlichem Grund erteilt.
 Art. 3
 1
-Die ohne Bewilligung erstellten privaten Brücken- und Schiffsstege werden auf Weisung der Raumplanungs-, Umwelt- und Baudirektion abgebrochen. Gegebenenfalls wird der Abbruch auf Kosten des Eigentümers ausge führt.
+Die ohne Bewilligung erstellten privaten Brücken- und Schiffsstege werden
+auf Weisung der Raumplanungs-, Umwelt- und Baudirektion abgebrochen.
+Gegebenenfalls wird der Abbruch auf Kosten des Eigentümers ausgeführt.
 Art. 4
 1
 Die Raumplanungs-, Umwelt- und Baudirektion wird den Abbruch privater
@@ -77,8 +79,7 @@ Diese Anlagen müssen spätestens innert Jahresfrist nach der Erstellung der
 gemeinsamen Ersatzhäfen abgebrochen sein.
 Art. 5
 1
-Die Raumplanungs-, Umwelt- und Baudirektion ist mit der Ausführung
-dieses Beschlusses beauftragt, der sofort in Kraft tritt.
+Die Raumplanungs-, Umwelt- und Baudirektion ist mit der Ausführung dieses Beschlusses beauftragt, der sofort in Kraft tritt.
 2
 Dieser Beschluss ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
@@ -87,7 +88,6 @@ Dieser Beschluss ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzess
 753.12
 
 Benützung der Seeufer durch Privatpersonen – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 20.02.1973
@@ -98,6 +98,7 @@ Beschluss
 08.04.2003
 27.05.2014
 12.09.2016
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -108,6 +109,7 @@ Art. 5
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -118,6 +120,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 20.02.1973
@@ -128,6 +131,7 @@ Inkrafttreten
 01.01.2003
 01.07.2014
 01.05.2016
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1973 f 31 / d 31
@@ -138,6 +142,7 @@ BL/AGS 1973 f 31 / d 31
 2003_054
 2014_052
 2016_111
+2019_023
 
 Inkrafttreten
 20.02.1973
@@ -145,6 +150,7 @@ Inkrafttreten
 01.01.2003
 01.07.2014
 01.05.2016
+01.04.2019
 01.01.2003
 01.01.2003
 01.01.2003
@@ -155,6 +161,7 @@ BL/AGS 1973 f 31 / d 31
 2003_054
 2014_052
 2016_111
+2019_023
 2002_120
 2002_120
 2002_120
@@ -166,12 +173,14 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1
 Art. 3
 Art. 4
 Art. 5
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -186,6 +195,7 @@ Beschluss
 08.04.2003
 27.05.2014
 12.09.2016
+02.04.2019
 14.11.2002
 14.11.2002
 14.11.2002
