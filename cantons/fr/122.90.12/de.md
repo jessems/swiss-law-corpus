@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung"
 lang: "de"
-version: "2010-06-29"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5046/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung
 
-vom 29.06.2010 (Fassung in Kraft getreten am 29.06.2010)
+vom 29.06.2010 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -32,7 +32,7 @@ beschliesst:
 <sup>1</sup> Die folgenden Verwaltungseinheiten haben bereits eine Bewilligung für die leistungsorientierte Führung im Sinne von Artikel 59 SVOG und Abschnitt 5a des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG):
 
 - a) das Amt für Kulturgüter (KGA);
-- b) das Amt für Wald, Wild und Fischerei (WaldA);
+- b) das Amt für Wald und Natur (WNA);
 - c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
 - d) das Tiefbauamt (TBA);
 - e) das Amt für Archäologie (AAFR);
@@ -57,9 +57,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 29.06.2010 | Erlass | Grunderlass | 29.06.2010 | 2010_078 |
+| 02.04.2019 | Art. 1 Abs. 1, b) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.06.2010 | 29.06.2010 | 2010_078 |
+| Art. 1 Abs. 1, b) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
