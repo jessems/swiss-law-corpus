@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/951.11/versions/5738/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/951.11/versions/6024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Tourismus
 
 (TR)
 
-vom 21.02.2006 (Fassung in Kraft getreten am 01.01.2016)
+vom 21.02.2006 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -384,6 +384,10 @@ beschliesst:
 
 <sup>2</sup> Unter Vorbehalt von Artikel 41 dieses Reglements kann er nicht aufgeteilt werden.
 
+###### Art. 49a Vereinfachte Taxe für Online-Reservationen
+
+<sup>1</sup> Eine vereinfachte Taxe, welche die kantonale, regionale und lokale Aufenthaltstaxe umfasst, kann auf der Grundlage eines einheitlichen Tarifs erhoben werden, der im Einvernehmen mit dem FTV festgelegt wird.
+
 ## 4.3 Erhebung und Inkasso der Taxe
 
 ###### Art. 50 Inkasso durch Dienstleistungserbringer – Liste der Übernachtungen und der Taxen (Art. 40 TG)
@@ -397,6 +401,10 @@ beschliesst:
 ###### Art. 51 Inkasso durch Dienstleistungserbringer – Bewohnbare Schiffe: für das Inkasso Verantwortliche (Art. 40 Abs. 2 TG)
 
 <sup>1</sup> Die Inhaberin oder der Inhaber des Heimathafens ist verantwortlich für das Einkassieren der von der Eigentümerin oder dem Eigentümer eines bewohnbaren Schiffes geschuldeten Aufenthaltstaxe.
+
+###### Art. 51a Inkasso durch Dienstleistungserbringer – Online-Plattformen (Art. 40 Abs. 2 TG)
+
+<sup>1</sup> Plattformen für die Online-Reservation und -Vermietung von Unterkünften können die Aufenthaltstaxe gemäss den in Artikel 49a vorgesehenen Modalitäten einkassieren.
 
 ###### Art. 52 Inkasso durch Dienstleistungserbringer – Auskunftspflicht (Art. 37 Abs. 2 TG)
 
@@ -694,6 +702,8 @@ beschliesst:
 | 02.10.2012 | Art. 75 | geändert | 01.01.2013 | 2012_090 |
 | 11.11.2013 | Art. 27 | geändert | 01.01.2014 | 2013_114 |
 | 28.04.2015 | Art. 46 | geändert | 01.01.2016 | 2015_039 |
+| 25.03.2019 | Art. 49a | eingefügt | 01.04.2019 | 2019_018 |
+| 25.03.2019 | Art. 51a | eingefügt | 01.04.2019 | 2019_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -703,4 +713,6 @@ beschliesst:
 | Art. 27 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 39 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 46 | geändert | 28.04.2015 | 01.01.2016 | 2015_039 |
+| Art. 49a | eingefügt | 25.03.2019 | 01.04.2019 | 2019_018 |
+| Art. 51a | eingefügt | 25.03.2019 | 01.04.2019 | 2019_018 |
 | Art. 75 | geändert | 02.10.2012 | 01.01.2013 | 2012_090 |
