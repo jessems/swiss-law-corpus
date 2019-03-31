@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190101-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2019)
+du 9 novembre 2001 (Etat le 1er avril 2019)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -56,8 +56,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
-depuis le 1er janv. 2019 (RO 2018 3233).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 23 nov. 2018, en vigueur
+depuis le 1er avril 2019 (RO 2018 5361).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -75,8 +75,8 @@ Le texte intégral de la présente modification peut être obtenu auprès de la 
 
 Substances thérapeutiques
 
-la Pharmacopoea Europaea de février 20189, le supplément 9.5 à la Pharmacopoea Europaea de juin 2017 et le supplément 9.6 à la Pharmacopoea
-Europaea de novembre 2017;
+la Pharmacopoea Europaea de février 20189, le supplément 9.5 à la Pharmacopoea Europaea de juin 2017, le supplément 9.6 à la Pharmacopoea
+Europaea de novembre 2017 et le supplément 9.7 à la Pharmacopoea Europaea de mars 2018;
 b.
 
 la Pharmacopoea Helvetica, 11e édition10 (Ph. Helv. 11), de mars 2012, le
