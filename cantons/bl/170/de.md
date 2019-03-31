@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/11632/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/11634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichte *
 (Gerichtsorganisationsgesetz, GOG)
-Vom 22. Februar 2001 (Stand 1. Januar 2019)
+Vom 22. Februar 2001 (Stand 1. April 2019)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Gerichte
@@ -518,10 +518,9 @@ Interessenbindungen
 § 31
 Zuständigkeit für Wahlen
 1
-Das Volk wählt:
-a. * die Präsidien und die Mitglieder der Zivilkreisgerichte;
-b.
-die Friedensrichterinnen und Friedensrichter.
+Das Volk wählt die Friedensrichterinnen und Friedensrichter. *
+a. * …
+b. * …
 2
 Der Landrat wählt:
 a. * die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder
@@ -530,8 +529,8 @@ b. * aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das
 Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
 *
 c.
-die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und
-Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
+die Präsidien, die Vizepräsidien und die Mitglieder des Strafgerichts, des
+Steuer- und Enteignungsgerichts und der Zivilkreisgerichte sowie die Mitglieder des Jugendgerichts;
 d.
 die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien
 und die ausserordentlichen Mitglieder der Gerichte;
@@ -540,8 +539,7 @@ e. * auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterin
 3
 ... *
 4
-Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer
-einer Amtsperiode. *
+…*
 5
 Der Landrat regelt das Nähere über die Wahlen durch den Landrat. *
 § 31a * Gerichtsinterne Besetzung der Organe
@@ -551,7 +549,10 @@ Die Gerichte bestellen die Organe der Gerichtsleitung, soweit nicht der Landrat 
 Die Präsidien jeder Abteilung des Kantonsgerichts delegieren ihre Vertretung
 in die Geschäftsleitung, sofern die betreffende Abteilung nicht bereits vertreten
 ist.
-
+3
+Bei Uneinigkeit in einer Abteilung wählen die Abteilungspräsidien des
+Kantonsgerichts mit der Mehrheit der Stimmenden die Vertreterin oder den
+Vertreter dieser Abteilung in der Geschäftsleitung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -560,12 +561,8 @@ GS 34.0161
 
 170
 
-3
-
-Bei Uneinigkeit in einer Abteilung wählen die Abteilungspräsidien des
-Kantonsgerichts mit der Mehrheit der Stimmenden die Vertreterin oder den
-Vertreter dieser Abteilung in der Geschäftsleitung.
 4
+
 Die Präsidien der erstinstanzlichen Gerichte wählen aus ihrer Mitte mit der
 Mehrheit der Stimmenden ihre Vertretung in der Geschäftsleitung sowie ein
 Ersatzmitglied.
@@ -611,6 +608,8 @@ Enteignungsgerichts verfügen über Kenntnisse als Steuerexperten, Treuhänder, 
 4
 Fachrichterinnen und Fachrichter der Abteilung Enteignungsgericht des
 Steuer- und Enteignungsgerichts verfügen über baufachliche Kenntnisse. *
+5
+Das Dekret legt die Zahl der Fachrichterinnen und Fachrichter des Steuerund Enteignungsgerichts fest. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -619,14 +618,10 @@ GS 34.0161
 
 170
 
-5
-
-Das Dekret legt die Zahl der Fachrichterinnen und Fachrichter des Steuerund Enteignungsgerichts fest. *
 § 34
 Unvereinbarkeit
 1
-*
-...
+... *
 2
 Die Mitglieder des Steuergerichts dürfen nicht gleichzeitig dem Landrat, dem
 Regierungsrat, einer Abteilung des Kantonsgerichts, die Verfassungs- und Verwaltungssachen zu beurteilen hat, oder einem Gemeinderat angehören oder
@@ -669,6 +664,7 @@ Das Gericht erstellt ein Register über die Angaben der Richterinnen und Richter
 öffentlich.
 4
 Die Offenlegungspflicht gilt nicht für die Friedensrichterinnen und Friedensrichter.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -2549,6 +2545,36 @@ GS 2018.069
 
 17.05.2018
 
+01.04.2019
+
+§ 31 Abs. 1
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.04.2019
+
+§ 31 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.04.2019
+
+§ 31 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
 01.01.2019
 
 § 31 Abs. 2, lit. a.
@@ -2566,6 +2592,43 @@ GS 2018.069
 geändert
 
 GS 2018.069
+
+17.05.2018
+
+01.04.2019
+
+§ 31 Abs. 2, lit. c.
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.04.2019
+
+§ 31 Abs. 4
+
+aufgehoben
+
+GS 2018.069
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 17.05.2018
 
@@ -2616,23 +2679,6 @@ GS 2018.069
 eingefügt
 
 GS 2018.069
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-28
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 17.05.2018
 
@@ -3380,6 +3426,16 @@ aufgehoben
 
 GS 37.98
 
+§ 31 Abs. 1
+
+17.05.2018
+
+01.04.2019
+
+geändert
+
+GS 2018.069
+
 § 31 Abs. 1, lit. a.
 
 22.03.2012
@@ -3389,6 +3445,26 @@ GS 37.98
 geändert
 
 GS 38.37
+
+§ 31 Abs. 1, lit. a.
+
+17.05.2018
+
+01.04.2019
+
+aufgehoben
+
+GS 2018.069
+
+§ 31 Abs. 1, lit. b.
+
+17.05.2018
+
+01.04.2019
+
+aufgehoben
+
+GS 2018.069
 
 § 31 Abs. 2, lit. a.
 
@@ -3420,6 +3496,16 @@ geändert
 
 GS 37.98
 
+§ 31 Abs. 2, lit. c.
+
+17.05.2018
+
+01.04.2019
+
+geändert
+
+GS 2018.069
+
 § 31 Abs. 2, lit. e.
 
 03.11.2005
@@ -3449,6 +3535,33 @@ GS 37.98
 geändert
 
 GS 38.37
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 31 Abs. 4
+
+17.05.2018
+
+01.04.2019
+
+aufgehoben
+
+GS 2018.069
 
 § 31 Abs. 5
 
@@ -3489,23 +3602,6 @@ GS 37.98
 geändert
 
 GS 37.1049
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32 Abs. 1, lit. a.
 
@@ -3867,6 +3963,23 @@ aufgehoben
 
 GS 37.98
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 3.9
 
 21.06.2012
@@ -3916,23 +4029,6 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.045
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 1
 
