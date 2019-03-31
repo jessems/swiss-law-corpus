@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/5715/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la surveillance de la faune et de la flore, de la chasse et de la
 
 (OSurv)
 
-du 16.12.2003 (version entrée en vigueur le 01.07.2016)
+du 16.12.2003 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 <sup>1</sup> La présente ordonnance a pour objet d'organiser la surveillance de la faune, de la flore ainsi que de l'exercice de la chasse et de la pêche.
 
-<sup>2</sup> Elle décrit en outre les devoirs de service et les tâches des agents du Service des forêts et de la faune (ci-après: le Service) et du personnel auxiliaire chargés d'exercer cette surveillance.
+<sup>2</sup> Elle décrit en outre les devoirs de service et les tâches des agents du Service des forêts et de la nature (ci-après: le Service) et du personnel auxiliaire chargés d'exercer cette surveillance.
 
 <sup>3</sup> Sont réservées les dispositions particulières de surveillance pour les objets spécifiques.
 
@@ -47,7 +47,7 @@ Arrête:
 
 <sup>1</sup> La surveillance de la faune et de la flore ainsi que de la chasse et de la pêche est assurée par le Service. Celui-ci dispose du personnel mentionné à l'article 10.
 
-<sup>2</sup> Le Service assure la coordination des missions de surveillance. Il peut demander la collaboration, notamment, de la Police cantonale, du Service de la nature et du paysage, du Service des ponts et chaussées, du Service de l'environnement, du Service de la sécurité alimentaire et des affaires vétérinaires, par le vétérinaire cantonal, ainsi que des communes.
+<sup>2</sup> Le Service assure la coordination des missions de surveillance. Il peut demander la collaboration, notamment, de la Police cantonale, du Service des ponts et chaussées, du Service de l'environnement, du Service de la sécurité alimentaire et des affaires vétérinaires, par le vétérinaire cantonal, ainsi que des communes.
 
 <sup>3</sup> Les tâches déléguées à des tiers sont réservées.
 
@@ -282,7 +282,7 @@ Arrête:
 
 <sup>1</sup> En principe, le garde-faune et le surveillant effectuent leurs tâches administratives et entreposent leur matériel dans les locaux mis à leur disposition par le Service.
 
-<sup>2</sup> Si, à la demande du Service, ils doivent utiliser des locaux privés, ils perçoivent une indemnité fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune.
+<sup>2</sup> Si, à la demande du Service, ils doivent utiliser des locaux privés, ils perçoivent une indemnité fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature.
 
 ###### Art. 32 Equipement – Uniforme
 
@@ -296,13 +296,13 @@ Arrête:
 
 <sup>2</sup> Le garde-faune et le surveillant sont tenus de maintenir leur équipement en bon état et d'en user de manière appropriée.
 
-<sup>3</sup> Si le garde-faune est appelé à utiliser son matériel informatique personnel, il reçoit une indemnité fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune.
+<sup>3</sup> Si le garde-faune est appelé à utiliser son matériel informatique personnel, il reçoit une indemnité fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature.
 
 ###### Art. 34 Equipement – Véhicule automobile
 
 <sup>1</sup> Le garde-faune et le surveillant doivent disposer d'un véhicule automobile privé pour effectuer les déplacements strictement nécessaires à l'accomplissement de leur travail.
 
-<sup>2</sup> Le garde-faune et le surveillant touchent une indemnité kilométrique ainsi qu'une indemnité supplémentaire pour l'utilisation de leur véhicule sur des chemins difficiles, selon le barème arrêté par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune. Les règles prévues par la législation sur le personnel de l'Etat sont réservées.
+<sup>2</sup> Le garde-faune et le surveillant touchent une indemnité kilométrique ainsi qu'une indemnité supplémentaire pour l'utilisation de leur véhicule sur des chemins difficiles, selon le barème arrêté par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature. Les règles prévues par la législation sur le personnel de l'Etat sont réservées.
 
 ###### Art. 35 Equipement – Téléphone
 
@@ -324,7 +324,7 @@ Arrête:
 
 ###### Art. 38 Subsistance
 
-<sup>1</sup> Le garde-faune et le surveillant qui doivent, en raison de leur travail, prendre un repas principal à l'extérieur de leur domicile perçoivent une indemnité de subsistance fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune.
+<sup>1</sup> Le garde-faune et le surveillant qui doivent, en raison de leur travail, prendre un repas principal à l'extérieur de leur domicile perçoivent une indemnité de subsistance fixée par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature.
 
 <sup>2</sup> Les dispositions spéciales prévues par la législation sur le personnel de l'Etat sont réservées.
 
@@ -481,7 +481,7 @@ Arrête:
 
 <sup>1</sup> Le garde auxiliaire exerce ses fonctions à titre bénévole.
 
-<sup>2</sup> Lorsqu'il est appelé à assumer des tâches spéciales ordonnées par le garde-faune attitré auquel il est subordonné, le garde auxiliaire est indemnisé, pour ses déplacements ainsi que pour les repas qu'il doit prendre à l'extérieur de son domicile, selon le tarif fixé par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la faune.
+<sup>2</sup> Lorsqu'il est appelé à assumer des tâches spéciales ordonnées par le garde-faune attitré auquel il est subordonné, le garde auxiliaire est indemnisé, pour ses déplacements ainsi que pour les repas qu'il doit prendre à l'extérieur de son domicile, selon le tarif fixé par le règlement du 9 juillet 1991 relatif aux indemnités spéciales versées au personnel du Service des forêts et de la nature.
 
 ###### Art. 62 Assurances
 
@@ -615,7 +615,7 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.12.2003 | Acte | acte de base | 01.01.2004 | 2003_188 |
-| 30.11.2010 | Art. 24 | modifié | 01.01.2011 | 2010_153 (f) |
+| 30.11.2010 | Art. 24 | modifié | 01.01.2011 | 2010_153 |
 | 03.12.2012 | Art. 2 | modifié | 01.01.2013 | 2012_115 |
 | 27.05.2014 | Art. 2 | modifié | 01.07.2014 | 2014_052 |
 | 23.06.2014 | Art. 10 | modifié | 01.07.2014 | 2014_056 |
@@ -640,6 +640,8 @@ Arrête:
 | 23.06.2014 | Section 4 | modifié | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 26 | abrogé | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 27 | modifié | 01.07.2014 | 2014_056 |
+| 23.06.2014 | Art. 28 | modifié | 01.07.2014 | 2014_056 |
+| 23.06.2014 | Art. 29 | modifié | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30 | modifié | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30a | introduit | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30b | introduit | 01.07.2014 | 2014_056 |
@@ -658,19 +660,26 @@ Arrête:
 | 23.06.2014 | Art. 57 | modifié | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 59 | modifié | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 61 | modifié | 01.07.2014 | 2014_056 |
-| 23.06.2014 | Art. 28 | modifié | 01.07.2014 | 2014_056 (d) |
-| 23.06.2014 | Art. 29 | modifié | 01.07.2014 | 2014_056 (d) |
 | 06.06.2016 | Art. 28 | modifié | 01.07.2016 | 2016_085 |
 | 21.06.2016 | Art. 22 | modifié | 01.07.2016 | 2016_088 |
 | 12.09.2016 | Art. 29 | modifié | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 31 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 33 al. 3 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 34 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 38 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 61 al. 2 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
 | Art. 2 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 2 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 11 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 12 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -688,28 +697,32 @@ Arrête:
 | Art. 22 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | modifié | 21.06.2016 | 01.07.2016 | 2016_088 |
 | Art. 23 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
-| Art. 24 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 (f) |
+| Art. 24 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 24 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 25 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 25a | introduit | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Section 4 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 26 | abrogé | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 27 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
-| Art. 28 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 (d) |
+| Art. 28 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 28 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
-| Art. 29 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 (d) |
+| Art. 29 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 29 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 30 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30a | introduit | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30b | introduit | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 31 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 32 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 33 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 33 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 34 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 34 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 35 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 36 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 37 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 38 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 38 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 41 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 49 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 53 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -717,3 +730,4 @@ Arrête:
 | Art. 57 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 59 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 61 | modifié | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 61 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |

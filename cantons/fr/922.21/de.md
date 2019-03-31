@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.21"
 title: "Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/5715/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.21/versions/6330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jag
 
 (AufsV)
 
-vom 16.12.2003 (Fassung in Kraft getreten am 01.07.2016)
+vom 16.12.2003 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Aufsicht über die Tier- und Pflanzenwelt und über die Ausübung der Jagd und der Fischerei.
 
-<sup>2</sup> Sie umschreibt zudem die Dienstpflichten und Aufgaben der mit der Aufsicht beauftragten Personen und des Hilfspersonals des Amts für Wald, Wild und Fischerei (das Amt).
+<sup>2</sup> Sie umschreibt zudem die Dienstpflichten und Aufgaben der mit der Aufsicht beauftragten Personen und des Hilfspersonals des Amts für Wald und Natur (das Amt).
 
 <sup>3</sup> Die besonderen Bestimmungen über die Aufsicht über besondere Bereiche bleiben vorbehalten.
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei wird vom Amt gewährleistet. Dieses verfügt dazu über das Personal nach Artikel 10.
 
-<sup>2</sup> Das Amt koordiniert die Aufsichtsaufgaben. Es kann insbesondere die Mitarbeit der Kantonspolizei, des Amtes für Natur und Landschaft, des Tiefbauamts, des Amts für Umwelt, des Amts für Lebensmittelsicherheit und Veterinärwesen / Kantonstierarzt und der Gemeinden anfordern.
+<sup>2</sup> Das Amt koordiniert die Aufsichtsaufgaben. Es kann insbesondere die Mitarbeit der Kantonspolizei, des Tiefbauamts, des Amts für Umwelt, des Amts für Lebensmittelsicherheit und Veterinärwesen / Kantonstierarzt und der Gemeinden anfordern.
 
 <sup>3</sup> An Dritte übertragene Aufgaben bleiben vorbehalten.
 
@@ -282,7 +282,7 @@ beschliesst:
 
 <sup>1</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten erledigen ihre administrativen Arbeiten grundsätzlich in den Räumlichkeiten, die ihnen vom Amt zur Verfügung gestellt werden, und bewahren auch ihr Material dort auf.
 
-<sup>2</sup> Müssen sie auf Ersuchen des Amts private Räumlichkeiten benützen, so erhalten sie eine Entschädigung nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei.
+<sup>2</sup> Müssen sie auf Ersuchen des Amts private Räumlichkeiten benützen, so erhalten sie eine Entschädigung nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur.
 
 ###### Art. 32 Ausrüstung – Uniform
 
@@ -296,13 +296,13 @@ beschliesst:
 
 <sup>2</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten halten ihre Ausrüstung in gutem Zustand und machen davon angemessen Gebrauch.
 
-<sup>3</sup> Müssen die Wildhüter-Fischereiaufseher ihre persönliche Informatikausrüstung benützen, so erhalten sie eine Entschädigung nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei.
+<sup>3</sup> Müssen die Wildhüter-Fischereiaufseher ihre persönliche Informatikausrüstung benützen, so erhalten sie eine Entschädigung nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur.
 
 ###### Art. 34 Ausrüstung – Motorfahrzeug
 
 <sup>1</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten müssen über ein privates Motorfahrzeug für die im Rahmen ihrer Arbeit unbedingt erforderlichen Fahrten verfügen.
 
-<sup>2</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten erhalten eine Kilometerentschädigung sowie eine zusätzliche Entschädigung für die Verwendung ihres Fahrzeugs auf schwierigen Wegen gemäss der Skala im Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei. Die Vorschriften der Gesetzgebung über das Staatspersonal bleiben vorbehalten.
+<sup>2</sup> Die Wildhüter-Fischereiaufseher und die Aufseher in den Naturschutzgebieten erhalten eine Kilometerentschädigung sowie eine zusätzliche Entschädigung für die Verwendung ihres Fahrzeugs auf schwierigen Wegen gemäss der Skala im Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur. Die Vorschriften der Gesetzgebung über das Staatspersonal bleiben vorbehalten.
 
 ###### Art. 35 Ausrüstung – Telefone
 
@@ -324,7 +324,7 @@ beschliesst:
 
 ###### Art. 38 Verpflegung
 
-<sup>1</sup> Wildhüter-Fischereiaufseher und Aufseher in den Naturschutzgebieten, die wegen der Arbeit eine Hauptmahlzeit auswärts einnehmen müssen, erhalten eine Verpflegungsentschädigung gemäss dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei.
+<sup>1</sup> Wildhüter-Fischereiaufseher und Aufseher in den Naturschutzgebieten, die wegen der Arbeit eine Hauptmahlzeit auswärts einnehmen müssen, erhalten eine Verpflegungsentschädigung gemäss dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur.
 
 <sup>2</sup> Die besonderen Bestimmungen der Gesetzgebung über das Staatspersonal bleiben vorbehalten.
 
@@ -481,7 +481,7 @@ beschliesst:
 
 <sup>1</sup> Der Hilfsaufseher übt sein Amt ehrenamtlich aus.
 
-<sup>2</sup> Nimmt der Hilfsaufseher besondere Aufgaben wahr, die ihm vom ordentlichen Wildhüter-Fischereiaufseher, dem er unterstellt ist, übertragen werden, so erhält er für die Fahrten und die Mahlzeiten, die er auswärts einnehmen muss, eine Entschädigung gemäss den Tarifen nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei.
+<sup>2</sup> Nimmt der Hilfsaufseher besondere Aufgaben wahr, die ihm vom ordentlichen Wildhüter-Fischereiaufseher, dem er unterstellt ist, übertragen werden, so erhält er für die Fahrten und die Mahlzeiten, die er auswärts einnehmen muss, eine Entschädigung gemäss den Tarifen nach dem Reglement vom 9. Juli 1991 über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur.
 
 ###### Art. 62 Versicherungen
 
@@ -615,7 +615,7 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.12.2003 | Erlass | Grunderlass | 01.01.2004 | 2003_188 |
-| 30.11.2010 | Art. 24 | geändert | 01.01.2011 | 2010_153 (f) |
+| 30.11.2010 | Art. 24 | geändert | 01.01.2011 | 2010_153 |
 | 03.12.2012 | Art. 2 | geändert | 01.01.2013 | 2012_115 |
 | 27.05.2014 | Art. 2 | geändert | 01.07.2014 | 2014_052 |
 | 23.06.2014 | Art. 10 | geändert | 01.07.2014 | 2014_056 |
@@ -640,6 +640,8 @@ beschliesst:
 | 23.06.2014 | Abschnitt 4 | geändert | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 26 | aufgehoben | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 27 | geändert | 01.07.2014 | 2014_056 |
+| 23.06.2014 | Art. 28 | geändert | 01.07.2014 | 2014_056 |
+| 23.06.2014 | Art. 29 | geändert | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30 | geändert | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30a | eingefügt | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 30b | eingefügt | 01.07.2014 | 2014_056 |
@@ -658,19 +660,26 @@ beschliesst:
 | 23.06.2014 | Art. 57 | geändert | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 59 | geändert | 01.07.2014 | 2014_056 |
 | 23.06.2014 | Art. 61 | geändert | 01.07.2014 | 2014_056 |
-| 23.06.2014 | Art. 28 | geändert | 01.07.2014 | 2014_056 (d) |
-| 23.06.2014 | Art. 29 | geändert | 01.07.2014 | 2014_056 (d) |
 | 06.06.2016 | Art. 28 | geändert | 01.07.2016 | 2016_085 |
 | 21.06.2016 | Art. 22 | geändert | 01.07.2016 | 2016_088 |
 | 12.09.2016 | Art. 29 | geändert | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 31 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 33 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 34 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 38 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 61 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 2 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
 | Art. 2 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 2 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 10 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 11 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 12 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -688,28 +697,32 @@ beschliesst:
 | Art. 22 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 22 | geändert | 21.06.2016 | 01.07.2016 | 2016_088 |
 | Art. 23 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
-| Art. 24 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 (f) |
+| Art. 24 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 24 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 25 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 25a | eingefügt | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Abschnitt 4 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 26 | aufgehoben | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 27 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
-| Art. 28 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 (d) |
+| Art. 28 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 28 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
-| Art. 29 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 (d) |
+| Art. 29 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 29 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 30 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30a | eingefügt | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 30b | eingefügt | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 31 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 31 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 32 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 33 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 33 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 34 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 34 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 35 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 36 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 37 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 38 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 38 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 41 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 49 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 53 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
@@ -717,3 +730,4 @@ beschliesst:
 | Art. 57 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 59 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
 | Art. 61 | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
+| Art. 61 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
