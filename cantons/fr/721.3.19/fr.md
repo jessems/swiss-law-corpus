@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.19"
 title: "Verordnung über das Waldreservat Tannholz–Remlitswilholz auf dem Gebiet der Gemeinde St. Ursen"
 lang: "fr"
-version: "2008-02-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.19/versions/5360/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.19/versions/5970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6401"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière Tannholz–Remlitswilholz, sur le territoire de la commune de St. Ursen
 
-du 11.02.2008 (version entrée en vigueur le 11.02.2008)
+du 11.02.2008 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -41,9 +41,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière Tannholz–Remlitswilholz le territoire situé dans le périmètre figurant sur le plan au 1:7500 établi le 2 août 2007 par le Service des forêts et de la faune, comprenant les articles 180 et 376 du cadastre de la commune de St. Ursen.
+<sup>1</sup> Est déclaré réserve forestière Tannholz–Remlitswilholz le territoire situé dans le périmètre figurant sur le plan au 1:7500 établi le 2 août 2007 par le Service des forêts et de la nature, comprenant les articles 180 et 376 du cadastre de la commune de St. Ursen.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 30 novembre 2007 passée entre les propriétaires de la forêt en question et la Direction des institutions, de l'agriculture et des forêts est approuvée.
 
@@ -55,13 +55,13 @@ Arrête:
 
 - a) les coupes de sécurité le long des chemins et sentiers;
 - b) les interventions sylvicoles visant à éliminer les arbres versés ou risquant de tomber sur les terrains agricoles;
-- c) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
+- c) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
 - d) les mesures nécessaires au maintien de l'école pré-maternelle (banc forestier) en lisière ouest du Tannholz;
 - e) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière;
 - f) au cours de la première année suivant l'entrée en vigueur de la présente ordonnance, les interventions sylvicoles dans les fourrés et perchis d'épicéas;
-- g) les interventions nécessaires à la création et à l'entretien de lisières étagées, autorisées par le Service des forêts et de la faune;
+- g) les interventions nécessaires à la création et à l'entretien de lisières étagées, autorisées par le Service des forêts et de la nature;
 - h) le propriétaire de la parcelle N° 180 (Remlitswilholz) peut récolter au maximum cinq arbres de Noël (épicéas) par année pour ses propres besoins;
-- i) des graines d'érable peuvent être récoltées dans le peuplement semencier FR 62.02, sous réserve de l'autorisation du Service des forêts et de la faune.
+- i) des graines d'érable peuvent être récoltées dans le peuplement semencier FR 62.02, sous réserve de l'autorisation du Service des forêts et de la nature.
 
 ###### Art. 3
 
@@ -74,11 +74,21 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 11.02.2008 | Acte | acte de base | 11.02.2008 | 2008_015 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, c) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, g) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, i) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.02.2008 | 11.02.2008 | 2008_015 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, c) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, g) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, i) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.99 jusqu'au 14.09.2010.
