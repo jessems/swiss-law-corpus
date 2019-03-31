@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.112"
 title: "Verordnung ILFD über die Bekämpfung des Feuerbrands"
 lang: "de"
-version: "2007-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5683/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6270"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Bekämpfung des Feuerbrands
 
-vom 23.04.2007 (Fassung in Kraft getreten am 01.04.2007)
+vom 23.04.2007 (Fassung in Kraft getreten am 01.04.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Die Arten der Gattungen Crataegus L. (Weissdorn) und Sorbus L. (Eberesche, Mehlbeere, Elsbeere, Speierling) können in einer Höhe von über 1000 m im Wald jedoch gepflanzt werden.
 
-<sup>3</sup> In Abweichung von Absatz 1 kann der kantonale Pflanzenschutzdienst dem Amt für Wald, Wild und Fischerei gestatten, seltene Wildobstarten in Gebieten ohne Schutzobjekte zu pflanzen.
+<sup>3</sup> In Abweichung von Absatz 1 kann der kantonale Pflanzenschutzdienst dem Amt für Wald und Natur gestatten, seltene Wildobstarten in Gebieten ohne Schutzobjekte zu pflanzen.
 
 ###### Art. 2
 
@@ -64,9 +64,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.04.2007 | Erlass | Grunderlass | 01.04.2007 | 2007_048 |
+| 02.04.2019 | Art. 1 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.04.2007 | 01.04.2007 | 2007_048 |
+| Art. 1 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.112"
 title: "Verordnung ILFD über die Bekämpfung des Feuerbrands"
 lang: "fr"
-version: "2007-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5683/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6270"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien
 
-du 23.04.2007 (version entrée en vigueur le 01.04.2007)
+du 23.04.2007 (version entrée en vigueur le 01.04.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -35,7 +35,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Les espèces appartenant aux genres Crataegus L. (aubépine) et Sorbus L. (sorbier) peuvent cependant être plantées, à condition qu'elles le soient à plus de 1000 mètres d'altitude et en milieu forestier.
 
-<sup>3</sup> En dérogation à l'alinéa 1, le Service phytosanitaire cantonal peut autoriser le Service des forêts et de la faune à planter des arbres fruitiers sauvages rares dans des régions sans objets protégés.
+<sup>3</sup> En dérogation à l'alinéa 1, le Service phytosanitaire cantonal peut autoriser le Service des forêts et de la nature à planter des arbres fruitiers sauvages rares dans des régions sans objets protégés.
 
 ###### Art. 2
 
@@ -64,9 +64,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.04.2007 | Acte | acte de base | 01.04.2007 | 2007_048 |
+| 02.04.2019 | Art. 1 al. 3 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.04.2007 | 01.04.2007 | 2007_048 |
+| Art. 1 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
