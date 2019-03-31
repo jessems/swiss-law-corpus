@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/5650/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/6299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la détention des chiens
 
 (RDCh)
 
-du 11.03.2008 (version entrée en vigueur le 01.01.2017)
+du 11.03.2008 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -333,7 +333,7 @@ Arrête:
 
 <sup>1</sup> Les victimes de dommages causés par un chien aux animaux annoncent le sinistre au Service.
 
-<sup>2</sup> Le Service des forêts et de la faune et la Police cantonale doivent annoncer au Service les dégâts causés par des chiens à la faune ou à la flore sauvage.
+<sup>2</sup> Le Service des forêts et de la nature et la Police cantonale doivent annoncer au Service les dégâts causés par des chiens à la faune ou à la flore sauvage.
 
 ###### Art. 49 Accès autorisés sous conditions (art. 38 al. 1 et 2 LDCh)
 
@@ -406,7 +406,7 @@ Arrête:
 - a) le Service pour les chiens d'aide et les chiens de prévention des accidents par morsure;
 - b) un organisme d'utilité publique reconnu par le Service pour les chiens de sauvetage actif;
 - c) la Police cantonale pour les chiens de police;
-- d) le Service des forêts et de la faune pour les chiens des gardes-faune, pour les chiens de recherche d'animaux blessés ou morts et pour les chiens de protection des troupeaux.
+- d) le Service des forêts et de la nature pour les chiens des gardes-faune, pour les chiens de recherche d'animaux blessés ou morts et pour les chiens de protection des troupeaux.
 
 <sup>2</sup> L'exonération concerne l'impôt ainsi que l'émolument visés par les articles 52 et 54.
 
@@ -534,6 +534,7 @@ Arrête:
 | 31.10.2016 | Art. 10 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 11 | abrogé | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 12 | modifié | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 14 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 16 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Section 2.5 | abrogé | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 24 | abrogé | 01.01.2017 | 2016_135 |
@@ -543,6 +544,8 @@ Arrête:
 | 31.10.2016 | Art. 27 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 28 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 29 | modifié | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 30 | modifié | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 42 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 44 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 51b | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 52 | modifié | 01.01.2017 | 2016_135 |
@@ -551,10 +554,9 @@ Arrête:
 | 31.10.2016 | Art. 59 | abrogé | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 60 | modifié | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 63 | abrogé | 01.01.2017 | 2016_135 |
-| 31.10.2016 | Art. 14 | modifié | 01.01.2017 | 2016_135 (d) |
-| 31.10.2016 | Art. 30 | modifié | 01.01.2017 | 2016_135 (d) |
-| 31.10.2016 | Art. 42 | modifié | 01.01.2017 | 2016_135 (d) |
 | 31.10.2016 | Art. 5 | modifié | 01.01.2017 | 2016_135 + 2016_163 |
+| 02.04.2019 | Art. 48 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 56 al. 1, d) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -573,7 +575,7 @@ Arrête:
 | Art. 11 | abrogé | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 12 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 14 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 14 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 14 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 15 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 15a | introduit | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 16 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
@@ -591,15 +593,16 @@ Arrête:
 | Art. 29 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 29 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 30 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 30 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 30 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 31-41 | abrogé | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 42 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 42 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 42 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 43 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 44 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 44 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 45 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 46 | modifié | 11.12.2012 | 01.01.2013 | 2012_125 |
+| Art. 48 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 49 | modifié | 19.08.2008 | 01.09.2008 | 2008_087 |
 | Section 3a | introduit | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51a | introduit | 30.06.2015 | 01.07.2015 | 2015_068 |
@@ -608,6 +611,7 @@ Arrête:
 | Art. 52 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 52 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 56 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
+| Art. 56 al. 1, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 57 | abrogé | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 59 | modifié | 29.02.2016 | 01.01.2016 | 2016_031 |
 | Art. 59 | abrogé | 31.10.2016 | 01.01.2017 | 2016_135 |

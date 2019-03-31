@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/5650/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/6299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Hundehaltung
 
 (HHR)
 
-vom 11.03.2008 (Fassung in Kraft getreten am 01.01.2017)
+vom 11.03.2008 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -333,7 +333,7 @@ beschliesst:
 
 <sup>1</sup> Wer durch Hunde einen Schaden an Tieren erleidet, meldet dies dem Amt.
 
-<sup>2</sup> Das Amt für Wald, Wild und Fischerei und die Kantonspolizei melden dem Amt die von Hunden an Wild und Wildpflanzen verursachten Schäden.
+<sup>2</sup> Das Amt für Wald und Natur und die Kantonspolizei melden dem Amt die von Hunden an Wild und Wildpflanzen verursachten Schäden.
 
 ###### Art. 49 Eingeschränkter Zutritt (Art. 38 Abs. 1 und 2 HHG)
 
@@ -406,7 +406,7 @@ beschliesst:
 - a) für Hilfshunde und Hunde, die im Rahmen des Projekts zur Vorbeugung von Bissverletzungen (Prevent a bite) eingesetzt werden: vom Amt;
 - b) für Hunde, die zur aktiven Rettung eingesetzt werden: von einer Institution, die vom Amt als gemeinnützig anerkannt wird;
 - c) für Polizeihunde: von der Kantonspolizei;
-- d) für Hunde von Wildhütern-Fischereiaufsehern, für Hunde für die Nachsuche von verletzten oder toten Tieren und für Herdenschutzhunde: vom Amt für Wald, Wild und Fischerei.
+- d) für Hunde von Wildhütern-Fischereiaufsehern, für Hunde für die Nachsuche von verletzten oder toten Tieren und für Herdenschutzhunde: vom Amt für Wald und Natur.
 
 <sup>2</sup> Die Steuerbefreiung betrifft die nach den Artikeln 52 und 54 geschuldete Steuer und Gebühr.
 
@@ -534,6 +534,7 @@ beschliesst:
 | 31.10.2016 | Art. 10 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 11 | aufgehoben | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 12 | geändert | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 14 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 16 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Abschnitt 2.5 | aufgehoben | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 24 | aufgehoben | 01.01.2017 | 2016_135 |
@@ -543,6 +544,8 @@ beschliesst:
 | 31.10.2016 | Art. 27 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 28 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 29 | geändert | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 30 | geändert | 01.01.2017 | 2016_135 |
+| 31.10.2016 | Art. 42 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 44 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 51b | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 52 | geändert | 01.01.2017 | 2016_135 |
@@ -551,10 +554,9 @@ beschliesst:
 | 31.10.2016 | Art. 59 | aufgehoben | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 60 | geändert | 01.01.2017 | 2016_135 |
 | 31.10.2016 | Art. 63 | aufgehoben | 01.01.2017 | 2016_135 |
-| 31.10.2016 | Art. 14 | geändert | 01.01.2017 | 2016_135 (d) |
-| 31.10.2016 | Art. 30 | geändert | 01.01.2017 | 2016_135 (d) |
-| 31.10.2016 | Art. 42 | geändert | 01.01.2017 | 2016_135 (d) |
 | 31.10.2016 | Art. 5 | geändert | 01.01.2017 | 2016_135 + 2016_163 |
+| 02.04.2019 | Art. 48 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 56 Abs. 1, d) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -573,7 +575,7 @@ beschliesst:
 | Art. 11 | aufgehoben | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 12 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 14 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 14 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 14 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 15 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 15a | eingefügt | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 16 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
@@ -591,15 +593,16 @@ beschliesst:
 | Art. 29 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 29 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 30 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 30 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 30 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 31-41 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 42 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
-| Art. 42 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 (d) |
+| Art. 42 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 43 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 44 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 44 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 45 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
 | Art. 46 | geändert | 11.12.2012 | 01.01.2013 | 2012_125 |
+| Art. 48 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 49 | geändert | 19.08.2008 | 01.09.2008 | 2008_087 |
 | Abschnitt 3a | eingefügt | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51a | eingefügt | 30.06.2015 | 01.07.2015 | 2015_068 |
@@ -608,6 +611,7 @@ beschliesst:
 | Art. 52 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 52 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 56 | geändert | 31.10.2016 | 01.01.2017 | 2016_135 |
+| Art. 56 Abs. 1, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 57 | aufgehoben | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 59 | geändert | 29.02.2016 | 01.01.2016 | 2016_031 |
 | Art. 59 | aufgehoben | 31.10.2016 | 01.01.2017 | 2016_135 |
