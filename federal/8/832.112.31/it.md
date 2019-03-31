@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190301-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° marzo 2019)
+del 29 settembre 1995 (Stato 1° aprile 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -1458,8 +1458,8 @@ Colonoscopia
 
 101
 
-I doc. possono essere consultati all’indirizzo www.bag.admin.ch > Temi > Assicurazione
-malattie > Basi giuridiche e d’esecuzione> Diritto applicabile > Documenti di riferimento.
+I doc. possono essere consultati all’indirizzo www.bag.admin.ch > Assicurazione malattie
+> Basi giuridiche e d’esecuzione> Diritto applicabile > Documenti di riferimento.
 Introdotta dal n. I dell’O del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n.
 I dell’O del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
 Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
@@ -2455,8 +2455,8 @@ d’adeguamento e di manutenzione sono compresi nel prezzo di noleggio.
 
 160
 
-www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni e
-tariffe > Elenco dei mezzi e degli apparecchi (EMAp)
+www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe >
+Elenco dei mezzi e degli apparecchi (EMAp)
 161 L’elenco può essere ordinato presso l’UFCL, Vendita di pubblicazioni federali,
 3003 Berna.
 162 Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
@@ -2522,8 +2522,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 3 lug. 1996, in vigore dal 1° o
 RS 832.10
 Nuovo testo giusta il n. I dell’O del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2546).
-www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni e
-tariffe > Elenco dei mezzi e degli apparecchi (EMAp)
+www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe >
+Elenco dei mezzi e degli apparecchi (EMAp)
 L’elenco può essere ordinato presso l’UFCL, Vendita di pubblicazioni federali,
 3003 Berna.
 Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
@@ -8141,6 +8141,11 @@ Fitoterapia
 
 Sì
 
+Terapia del campo di No
+disturbo (Terapia
+neurale secondo
+Huneke)
+
 11
 Riabilitazione
 Riabilitazione ospe- Sì
@@ -8149,6 +8154,39 @@ Riabilitazione di
 pazienti affetti da
 malattie cardiovascolari o da diabete
 
+1.7.1999/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.7.1999/
+1.1.2012/
+1.7.2012
+
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
@@ -8156,39 +8194,7 @@ I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 La riabilitazione in caso di malattia occlusiva
-arteriosa periferica e di diabete, quale diagnosi principale, è praticata ambulatorialmente. La riabilitazione cardiaca può essere
-praticata ambulatorialmente o stazionariamente. I seguenti fattori inducono a optare
-per una riabilitazione stazionaria:
-– accresciuto rischio cardiaco
-– diminuzione della funzione del miocardio
-– comorbidità (diabetes mellitus, COPD,
-
-1.7.1999/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
+arteriosa periferica e di diabete, quale diagnosi principale, è praticata ambulatorial-
 
 1.1.2003
 12.5.1977/
@@ -8197,9 +8203,6 @@ per una riabilitazione stazionaria:
 1.1.2003/
 1.1.2009/
 1.7.2009/
-1.1.2010/
-1.7.2011/
-1.1.2013
 
 107
 
@@ -8214,9 +8217,6 @@ obbligatoria
 
 Sì
 
-Sì
-No
-
 305
 306
 307
@@ -8225,6 +8225,12 @@ No
 
 Condizioni
 
+mente. La riabilitazione cardiaca può essere
+praticata ambulatorialmente o stazionariamente. I seguenti fattori inducono a optare
+per una riabilitazione stazionaria:
+– accresciuto rischio cardiaco
+– diminuzione della funzione del miocardio
+– comorbidità (diabetes mellitus, COPD,
 ecc.).
 Il programma di riabilitazione ambulatoriale
 può durare da due a sei mesi, a dipendenza
@@ -8262,18 +8268,13 @@ rischio refrattari alla terapia ma con buona speranza di vita
 ventricolare
 – pazienti con diabete mellito di tipo II
 (limite: al massimo una volta ogni tre anni).
-– pazienti con malattia occlusiva arteriosa
-periferica sintomatica, dallo stadio IIa
-secondo Fontaine.
-– pazienti con malattia occlusiva arteriosa
-periferica asintomatica, nello stadio I secondo Fontaine.
 
 Decisione valida
 a partire dal
 
-1.7.2009/
+1.1.2010/
+1.7.2011/
 1.1.2013
-1.7.2013
 
 Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
@@ -8290,11 +8291,13 @@ obbligatoria
 
 Condizioni
 
-Riabilitazione
-polmonare
-
 Sì
 
+– pazienti con malattia occlusiva arteriosa
+periferica sintomatica, dallo stadio IIa
+secondo Fontaine.
+– pazienti con malattia occlusiva arteriosa
+periferica asintomatica, nello stadio I secondo Fontaine.
 Programmi per pazienti affetti da gravi
 malattie polmonari croniche.
 La terapia può essere ambulatoriale o ospedaliera in un’istituzione diretta da medici. Lo
@@ -8309,11 +8312,20 @@ I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 
+No
+Riabilitazione
+polmonare
+
 308
+
+Sì
 
 Decisione valida
 a partire dal
 
+1.7.2009/
+1.1.2013
+1.7.2013
 1.1.2005
 
 Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
@@ -8793,7 +8805,8 @@ Elenco dei mezzi e degli apparecchi
 
 Non pubblicato nella RU (RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n. II cpv. 2
 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251, 2015 2197 5125, 2016
-2537 4639, 2017 3487 7151, 2018 2361 2375 5085). L’elenco delle mod. può essere consultata al seguente indirizzo Internet: www.ufsp.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+2537 4639, 2017 3487 7151, 2018 2361 2375 5085 e 2019 439). L’elenco delle mod. può
+essere consultato all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 
 O sulle prestazioni
 
@@ -8808,7 +8821,7 @@ Elenco delle analisi
 Non pubblicato nella RU (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 e n. II
 cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197 5125,
 2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439). L’elenco delle mod. puossono
-essere consultatea all’indirizzo: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+essere consultatea all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 
 117
 
@@ -8826,5 +8839,4 @@ Elenco dei medicamenti con tariffa
 118
 
 Non pubblicato nella RU (RU 2005 2875). L’elenco può essere consultato al seguente
-indirizzo Internet: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie >
-Prestazioni e tariffe > Medicamenti.
+indirizzo Internet: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti.
