@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.4"
 title: "Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/1758/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/2525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17084"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die soziale Sicherung und Integration von Menschen mit Behinderu
 
 (BehG)
 
-vom 07.08.2012 (Stand 01.01.2015)
+vom 07.08.2012 (Stand 01.04.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -207,6 +207,8 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Leistungsnutzenden beteiligen sich durch Pensionstaxen und Hilflosenentschädigungen nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^13] an der Leistungsabgeltung.
 
+<sup>1<sup>bis</sup></sup> Flüchtlinge und vorläufig aufgenommene Personen beteiligen sich in sachgemässer Anwendung von Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^14] im Umfang der Beiträge Unterhaltspflichtiger, wenn kein Anspruch auf eine ordentliche Rente nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^15] besteht. Bei fehlender Leistungsfähigkeit trägt die politische Gemeinde am Unterstützungswohnsitz der betroffenen Person das anrechenbare Kostgeld.\*
+
 <sup>2</sup> Die Pensionstaxe der Leistungsnutzenden dient der Deckung von Verwaltungskosten und Aufwendungen für Grundbetreuung, Verpflegung und Unterkunft. Die Regierung kann durch Verordnung für bestimmte Leistungen die Kostenbeteiligung der Leistungsnutzenden beschränken.
 
 <sup>3</sup> …\*
@@ -239,7 +241,7 @@ als Gesetz:[^5]
 
 ###### Art. 25 d) Zuständigkeit
 
-<sup>1</sup> Die Regierung beschliesst im Rahmen der bewilligten Kredite über Darlehen und Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^14]
+<sup>1</sup> Die Regierung beschliesst im Rahmen der bewilligten Kredite über Darlehen und Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^16]
 
 ## (3.4.) 4. Zugang zu anerkannten Einrichtungen
 
@@ -259,7 +261,7 @@ als Gesetz:[^5]
 
 ###### Art. 28 Zuständigkeit
 
-<sup>1</sup> Die Regierung bezeichnet die kantonale Ombudsstelle nach dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^15]
+<sup>1</sup> Die Regierung bezeichnet die kantonale Ombudsstelle nach dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^17]
 
 <sup>2</sup> Sie kann die Aufgaben mit Leistungsvereinbarung einer privaten Person oder einer Organisation übertragen.
 
@@ -302,19 +304,19 @@ als Gesetz:[^5]
 - k) Äufnung und Verwendung des Kapitals des Schwankungsfonds sowie Organisation und Verfahren für seine Verwaltung;
 - l) Verfahren der Ombudsstelle IFEG und Kostenbeteiligung der Leistungsnutzenden und Einrichtungen für die Tätigkeit der Ombudsstelle im Einzelfall.
 
-###### Art. 33 [^16]
+###### Art. 33 [^18]
 
-###### Art. 34 [^17]
+###### Art. 34 [^19]
 
-###### Art. 35 [^18]
+###### Art. 35 [^20]
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971[^19] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971[^21] wird aufgehoben.
 
 ###### Art. 37 Übergangsbestimmungen a) Kantonsbeiträge 1. Betriebsbeiträge
 
-<sup>1</sup> Kantonsbeiträge an die Betriebskosten für Aufenthaltsjahre vor Vollzugsbeginn dieses Erlasses werden nach bisherigem Recht ausgerichtet, soweit eine Kostenübernahmegarantie nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^20] vorliegt.
+<sup>1</sup> Kantonsbeiträge an die Betriebskosten für Aufenthaltsjahre vor Vollzugsbeginn dieses Erlasses werden nach bisherigem Recht ausgerichtet, soweit eine Kostenübernahmegarantie nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^22] vorliegt.
 
 ###### Art. 38 2. Investitionsbeiträge
 
@@ -322,7 +324,7 @@ als Gesetz:[^5]
 
 ###### Art. 39 b) Betriebsbewilligung 1. Private Einrichtungen
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Erlasses bestehende Betriebsbewilligungen nach Art. 1 des Kantonsratsbeschlusses über Einrichtungen für Menschen mit Behinderung vom 10. Januar 2002[^21] behalten ihre Gültigkeit.
+<sup>1</sup> Bei Vollzugsbeginn dieses Erlasses bestehende Betriebsbewilligungen nach Art. 1 des Kantonsratsbeschlusses über Einrichtungen für Menschen mit Behinderung vom 10. Januar 2002[^23] behalten ihre Gültigkeit.
 
 ###### Art. 40 2. Öffentlich-rechtliche Einrichtungen
 
@@ -332,7 +334,7 @@ als Gesetz:[^5]
 
 ###### Art. 41 c) Unterstellung nach der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE
 
-<sup>1</sup> Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^22] unterstellten Einrichtungen gelten bis zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
+<sup>1</sup> Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^24] unterstellten Einrichtungen gelten bis zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
 
 <sup>2</sup> Die Einrichtungen reichen der zuständigen Stelle bis zum 30. September 2013 das Gesuch um Anerkennung ein. Die Anerkennung verliert ihre Gültigkeit mit Wirkung ab 31. Dezember 2013, wenn kein Gesuch eingereicht oder dieses rechtskräftig abgelehnt wurde.
 
@@ -347,6 +349,7 @@ nGS 47-139
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47-139 | 07.08.2012 | 01.01.2013 |
+| Art. 20, Abs. 1<sup>bis</sup> | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 20, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -355,6 +358,7 @@ nGS 47-139
 |---|---|---|---|---|
 | 07.08.2012 | 01.01.2013 | Erlass | Grunderlass | 47-139 |
 | 19.11.2013 | 01.01.2015 | Art. 20, Abs. 3 | aufgehoben | 2014-061 |
+| 29.01.2019 | 01.04.2019 | Art. 20, Abs. 1<sup>bis</sup> | eingefügt | 2019-024 |
 
 [^1]: ABl 2012, 425 ff.
 [^2]: sGS 111.1.
@@ -369,12 +373,14 @@ nGS 47-139
 [^11]: sGS 381.31.
 [^12]: SR 831.10.
 [^13]: SR 831.20.
-[^14]: Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
-[^15]: SR 831.26.
-[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: sGS 381.31.
+[^15]: SR 831.20.
+[^16]: Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
+[^17]: SR 831.26.
 [^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^19]: nGS 19–63 (sGS 353.7).
-[^20]: sGS 381.31.
-[^21]: sGS 387.4.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: nGS 19–63 (sGS 353.7).
 [^22]: sGS 381.31.
+[^23]: sGS 387.4.
+[^24]: sGS 381.31.
