@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/18769/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/18770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.06.2017)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -36,10 +36,7 @@ e) die Direktion für Gesundheit und Soziales (GSD);
 f)
 die Finanzdirektion (FIND);
 g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
-2
-
-Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
-
+2 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 Art. 2
 Direktion für Erziehung, Kultur und Sport
 1
@@ -72,7 +69,7 @@ die Schul- und Berufsberatung;
 die Erwachsenenbildung;
 die Gewährung der Ausbildungsbeiträge;
 die Kulturförderung;
-die kulturellen Institutionen des Staates mit Ausnahme des Staatsar chivs;
+die kulturellen Institutionen des Staates mit Ausnahme des Staatsarchivs;
 l)
 die Erhaltung der archäologischen Stätten und der Kulturgüter sowie
 den Schutz der beweglichen Naturdenkmäler;
@@ -143,31 +140,28 @@ o) den Tierschutz;
 p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das
 Wild;
 q) die Staatsreben,
+r)
+den Natur- und Landschaftsschutz und die Begleitung der Natur-pärke,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
-Art. 5
-Volkswirtschaftsdirektion
-1
-Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
-a) die Wirtschaftsförderung;
+
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-b)
-c)
-d)
-e)
+Art. 5
+Volkswirtschaftsdirektion
+1
+Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
+a) die Wirtschaftsförderung;
+b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
+c) die Arbeitsbeziehungen;
+d) den Arbeitnehmerschutz;
+e) das Handelsregister;
 f)
-g)
-
-die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
-die Arbeitsbeziehungen;
-den Arbeitnehmerschutz;
-das Handelsregister;
 die Berufsbildung;
-den beruflichen und höheren beruflichen Unterricht in den gewerblichen, industriellen, kaufmännischen und technischen Berufen und in
+g) den beruflichen und höheren beruflichen Unterricht in den gewerblichen, industriellen, kaufmännischen und technischen Berufen und in
 den Berufen der Gesundheit, der sozialen Arbeit und der bildenden
 Kunst sowie die berufsorientierte Weiterbildung;
 h) den beruflichen Unterricht und die anwendungsorientierte Forschung
@@ -195,11 +189,6 @@ e) die Gesundheitspolizei;
 f)
 die Schulzahnpflege;
 g) die Schwangerschaftsberatung und die Sexualinformation;
-h) die nicht veterinärmedizinische Heilmittelkontrolle;
-i)
-die Sozialhilfe;
-j)
-die Sozialversicherungen;
 
 4
 
@@ -207,11 +196,17 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+h)
+i)
+j)
 k)
 l)
 m)
 n)
 
+die nicht veterinärmedizinische Heilmittelkontrolle;
+die Sozialhilfe;
+die Sozialversicherungen;
 das Wohl betagter Personen;
 die Integration behinderter Personen;
 die Unterhaltsbeiträge;
@@ -245,16 +240,15 @@ n) die Eintreibung von Forderungen des Staates;
 o) die Grundsätze für die Organisation und Führung der Verwaltung;
 p) die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
 q) die Kundenbeziehungen zu den Post- und Telekommunikationsunternehmen;
-r)
-die humanitäre Hilfe,
-und die weiteren Aufgaben, die ihr zugewiesen werden.
-
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+r)
+die humanitäre Hilfe,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 8
 Raumplanungs-, Umwelt- und Baudirektion
 1
@@ -265,7 +259,7 @@ abis) die nachhaltige Entwicklung;
 ater) die Umsetzung der Agglomerationspolitik des Bundes;
 b) den Umweltschutz;
 c) den Gewässerschutz;
-d) den Natur- und Landschaftsschutz und die Begleitung der Naturpärke;
+d) …
 e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
 f)
 den Wasserbau;
@@ -291,15 +285,14 @@ a) das Sekretariat des Staatsrates;
 b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in Zusammenarbeit mit dem Sekretariat des Grossen Rates;
 c) die Information und den Zugang zu den Dokumenten;
 cbis) den Datenschutz;
-cter) die Archivierung der Dokumente der öffentlichen Organe;
-d) die amtlichen Veröffentlichungen;
-
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+cter) die Archivierung der Dokumente der öffentlichen Organe;
+d) die amtlichen Veröffentlichungen;
 e) den Sprachendienst;
 f)
 die Koordination der Aussenbeziehungen;
@@ -318,13 +311,10 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 9a
 Instruktion der Beschwerden an den Staatsrat
 1
-Die Beschwerden, für die der Staatsrat zuständig ist, werden von der Di rektion, zu deren Aufgabenbereich der Gegenstand der Beschwerde gehört,
-oder allenfalls von der Stellvertretenden Direktion instruiert, auch wenn es
-sich um eine Beschwerde wegen fehlenden Entscheids handelt.
-3
-
-Schlussbestimmungen
-
+Die Beschwerden, für die der Staatsrat zuständig ist, werden von der Direktion, zu deren Aufgabenbereich der Gegenstand der Beschwerde gehört, oder
+allenfalls von der Stellvertretenden Direktion instruiert, auch wenn es sich
+um eine Beschwerde wegen fehlenden Entscheids handelt.
+3 Schlussbestimmungen
 Art. 10
 Aufhebung bisherigen Rechts
 1
@@ -334,7 +324,7 @@ der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
 Art. 11
 Vollzug
 1
-Die Finanzdirektion wird zusammen mit der Konferenz der Generalsekre täre mit dem Vollzug dieser Verordnung beauftragt.
+Die Finanzdirektion wird zusammen mit der Konferenz der Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
 Art. 12
 Inkrafttreten
 1
@@ -385,6 +375,8 @@ Beschluss
 29.02.2016
 08.11.2016
 15.05.2017
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -424,6 +416,8 @@ Ingress
 Art. 9a
 Art. 9
 Art. 9
+Art. 4 Abs. 1, r)
+Art. 8 Abs. 1, d)
 
 Änderungstyp
 Grunderlass
@@ -463,6 +457,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+aufgehoben
 
 Inkrafttreten
 01.01.2003
@@ -502,6 +498,8 @@ Inkrafttreten
 01.03.2016
 01.01.2017
 01.06.2017
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 2002_034
@@ -528,8 +526,8 @@ Quelle (ASF seit 2002)
 2011_090
 2011_135
 2011_135
-2012_021
 2012_020
+2012_021
 2012_021
 2014_052
 2014_052
@@ -541,22 +539,20 @@ Quelle (ASF seit 2002)
 2016_032
 2016_149
 2017_041
+2019_023
+2019_023
 
 Inkrafttreten
 01.01.2003
 01.03.2016
 01.07.2008
 01.08.2009
-01.01.2011
-01.07.2014
 
 Quelle (ASF seit 2002)
 2002_034
 2016_032
 2008_058
 2008_146
-2010_130
-2014_052
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -564,13 +560,9 @@ Erlass
 Ingress
 Art. 2
 Art. 2
-Art. 2
-Art. 2
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -580,8 +572,6 @@ Beschluss
 29.02.2016
 03.06.2008
 09.12.2008
-23.11.2010
-27.05.2014
 
 8
 
@@ -589,6 +579,8 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 Berührtes Element
 Art. 2
 Art. 2
+Art. 2
+Art. 2
 Art. 3
 Art. 3
 Art. 3
@@ -599,6 +591,7 @@ Art. 3
 Art. 3
 Art. 4
 Art. 4
+Art. 4 Abs. 1, r)
 Art. 5
 Art. 5
 Art. 5
@@ -611,6 +604,7 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 Abs. 1, d)
 Art. 9
 Art. 9
 Art. 9
@@ -634,6 +628,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -644,6 +639,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -653,6 +651,8 @@ geändert
 eingefügt
 
 Beschluss
+23.11.2010
+27.05.2014
 07.12.2015
 14.12.2015
 21.12.2004
@@ -665,6 +665,7 @@ Beschluss
 06.03.2012
 10.12.2007
 15.09.2009
+02.04.2019
 23.11.2010
 06.12.2011
 14.12.2015
@@ -677,6 +678,7 @@ Beschluss
 13.04.2010
 06.12.2011
 27.05.2014
+02.04.2019
 18.05.2005
 14.12.2010
 14.12.2010
@@ -688,6 +690,8 @@ Beschluss
 9
 
 Inkrafttreten
+01.01.2011
+01.07.2014
 01.01.2016
 01.01.2015
 01.01.2005
@@ -700,6 +704,7 @@ Inkrafttreten
 01.04.2012
 01.01.2008
 01.01.2010
+01.04.2019
 01.01.2011
 01.01.2012
 01.01.2015
@@ -712,6 +717,7 @@ Inkrafttreten
 01.05.2010
 01.01.2012
 01.07.2014
+01.04.2019
 01.06.2005
 01.01.2011
 01.01.2011
@@ -722,6 +728,8 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
+2010_130
+2014_052
 2015_134
 2015_136
 2004_166
@@ -734,6 +742,7 @@ Quelle (ASF seit 2002)
 2012_021
 2007_126
 2009_102
+2019_023
 2010_130
 2011_135
 2015_136
@@ -746,6 +755,7 @@ Quelle (ASF seit 2002)
 2010_047
 2011_135
 2014_052
+2019_023
 2005_049
 2010_144
 2010_138
