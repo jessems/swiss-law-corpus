@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4418/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 1. Mai 2018)
+Vom 29. März 2018 (Stand 1. April 2019)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
-gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000[^2]
+gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000[^2],
 
 beschliesst:
 
@@ -264,9 +264,13 @@ beschliesst:
 
 <sup>1</sup> Dem Baubegehren ist das Dokument «Situationsgrundlagen für Baugehren» des Grundbuch- und Vermessungsamtes im Original, Ausdruck maximal 3 Monate alt, beizulegen. Auf diesem Dokument dürfen keine Eintragungen vorgenommen werden.
 
-<sup>2</sup> Neue Hausnummern sind im Grundbuchplan durch das Tiefbauamt, Abteilung Allmendverwaltung, eintragen zu lassen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Hausnummern sind vor der Eingabe des Baubegehrens durch das Tiefbauamt, Abteilung Allmendverwaltung, auf einem Situationsplan zu bestätigen.
+<sup>3</sup> Neue Hausnummerierungen und Änderungen von Hausnummern sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. \*
+
+<sup>4</sup> Änderungen von Hausnummern aufgrund von Projektänderungen, Unterteilungen oder Zusammenlegungen von Bauten sowie aufgrund von Grenzmutationen und Strassenumbenennungen kann das Grundbuch- und Vermessungsamt anordnen. \*
+
+<sup>5</sup> Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die von ihnen verursachten Änderungen der Hausnummerierung. \*
 
 ###### § 24 Kopie des Situationsplans 1:500 aus den Situationsgrundlagen
 
@@ -633,12 +637,20 @@ KB 25.04.2018
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.03.2018 | 01.05.2018 | Erlass | Erstfassung | KB 25.04.2018 |
+| 05.03.2019 | 01.04.2019 | § 23 Abs. 2 | aufgehoben | KB 23.03.2019 |
+| 05.03.2019 | 01.04.2019 | § 23 Abs. 3 | geändert | KB 23.03.2019 |
+| 05.03.2019 | 01.04.2019 | § 23 Abs. 4 | eingefügt | KB 23.03.2019 |
+| 05.03.2019 | 01.04.2019 | § 23 Abs. 5 | eingefügt | KB 23.03.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2018 | 01.05.2018 | Erstfassung | KB 25.04.2018 |
+| § 23 Abs. 2 | 05.03.2019 | 01.04.2019 | aufgehoben | KB 23.03.2019 |
+| § 23 Abs. 3 | 05.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
+| § 23 Abs. 4 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
+| § 23 Abs. 5 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
 
 [^1]: Vom Bau- und Verkehrsdepartement genehmigt am 29. März 2018.
 [^2]: SG 730.110
