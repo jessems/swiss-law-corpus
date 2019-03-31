@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20180101-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Funktionen im VBS
 172.220.111.343.1
 
 (Funktionsbewertungsverordnung VBS)
-vom 21. Juni 2005 (Stand am 1. Januar 2018)
+vom 21. Juni 2005 (Stand am 1. April 2019)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -110,7 +110,7 @@ Anhang 15
 Verteidigung
 1
 
-Berufsoffiziere und Berufsunteroffiziere
+Berufsoffizier/-in und Berufsunteroffizier/-in
 
 Ziffer
 
@@ -120,56 +120,60 @@ LK
 
 1.1
 
-Berufsoffizier
+Berufsoffizierskandidat/-in
 
 13
 
-Berufsoffizierskandidatinnen/-kandidaten nach bestandener Eignungsabklärung für Berufsoffiziere (Selektion 1) bis zur bestandenen
-Zulassungsprüfung zum Grundausbildungslehrgang (Selektion 2)
+Berufsoffizierskandidaten/-kandidatinnen nach bestandener Eignungsabklärung für Berufsoffiziere/-offizierinnen (BO) (Selektion 1)
+bis zur bestandenen Zulassungsprüfung zum Grundausbildungslehrgang (GAL) an der Militärakademie an der ETH Zürich (MILAK)
+(Selektion 2).
 1.2
 
-Berufsoffizier
+Berufsoffiziersanwärter/-in
 
 15
 
-Berufsoffiziersanwärter/innen nach bestandener Zulassungsprüfung
-zum Grundausbildungslehrgang (Selektion 2) mit eidgenössischer
-oder kantonaler Maturität vor und während des Bachelorlehrganges
-(BLG) an der Militärakademie an der ETH Zürich (MILAK) oder
-mit eidgenössischem Fähigkeitszeugnis vor und während der Grundausbildung zum Berufsoffizier an der Militärschule (MS).
+Berufsoffiziersanwärter/-innen nach bestandener Zulassungsprüfung
+zum GAL (Selektion 2) vor und während des Bachelorlehrgangs
+(BLG) an der MILAK oder vor und während der Grundausbildung
+zum Berufsoffizier/zur Berufsoffizierin an der Militärschule (MS).
 1.3
 
-Berufsoffizier
+Berufsoffiziersanwärter/-in
 
 18
 
-Berufsoffiziersanwärter/innen nach bestandener Zulassungsprüfung
-zum Grundausbildungslehrgang (Selektion 2) mit abgeschlossenem
-Hochschulstudium vor und während des Diplomlehrgangs (DLG) an
-der MILAK.
+Berufsoffiziersanwärter/-innen nach bestandener Zulassungsprüfung
+zum GAL (Selektion 2) vor und während des Diplomlehrgangs
+(DLG) an der MILAK.
 1.4
 
-Berufsoffizier
+Berufsoffizier/-in
 
 22
 
-Berufsoffiziere (BO) mit erfolgreich abgeschlossener Grundausbildung an der MILAK (BLG, DLG) oder mit erfolgreich abgeschlossener MS, die als Berufsoffizier Kompaniekommandant und Stellvertreter/in Einheits-Berufsoffizier (BO Kp Kdt / Stv Einh BO), als
-Einheits-Berufsoffizier (Einh BO) in Schulen und Kursen, als Klassenlehrer/in in Kader- und Fachschulen oder als MusikBerufsoffizier (Musik BO) eingesetzt sind.
+BO mit erfolgreich abgeschlossener Grundausbildung an der
+MILAK (BLG, DLG) oder mit erfolgreich abgeschlossener MS,
+die als Berufsoffizier/-in Kompaniekommandant/-in (BO Kp Kdt),
+als Einheits-Berufsoffizier/-in (Einh BO) in Schulen und Kursen,
+als Klassenlehrer/-in (Kl L) in Kader- und Fachschulen oder in einer
+gleichwertigen Funktion eingesetzt sind.
+Musik-Berufsoffiziere/-offizierinnen (Musik BO), die als solche
+eingesetzt sind.
 (Einsatzgruppe 1)
 1.5
 
-Berufsoffizier
+Berufsoffizier/-in
 
 24
 
-MusikBO, die als Chef/in (C) Musikbetrieb/-ausbildung eingesetzt
+Musik BO, die als Chef/-in (C) Musikbetrieb/-ausbildung eingesetzt
 sind.
 
 5
 
-Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015 (AS 2015 5043).
-Bereinigt gemäss Ziff. II der V des VBS vom 8. Juli 2016 (AS 2016 2835) und Ziff. II der
-V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7269).
+Fassung gemäss Ziff. I der V des VBS vom 15. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 865).
 
 3
 
@@ -185,31 +189,28 @@ LK
 
 1.6
 
-Berufsoffizier
+Berufsoffizier/-in
 
 26
 
-BO mit erfolgreich abgeschlossener Grundausbildung an der MILAK
-(BLG, DLG) oder mit erfolgreich abgeschlossener MS, die als Einh
-BO in Schulen und Kursen, als Klassenlehrer/in in Kader- und Fachschulen oder in einer gleichwertigen Funktion in der ganzen Breite
-ihres Ausbildungsspektrums vielseitig und breit eingesetzt sind.
+BO, die als BO Kp Kdt, als Einh BO in Schulen und Kursen, als
+Kl L in Kader- und Fachschulen oder in einer gleichwertigen Funktion in der ganzen Breite ihres Ausbildungsspektrums vielseitig und
+breit eingesetzt sind.
 (Einsatzgruppe 2)
 1.7
 
-Berufsoffizier
+Berufsoffizier/-in
 
 27
 
-BO mit erfolgreich abgeschlossener Grundausbildung an der MILAK
-(BLG, DLG) oder mit erfolgreich abgeschlossener MS, die den
-Weiterausbildungslehrgang 1 (WAL 1) erfolgreich abgeschlossen
-haben und als Schulkommandant Stellvertreter/in (Schul Kdt Stv),
-als Klassenlehrer/in im Kommando Höhere Kaderausbildung der
-Armee (HKA) oder in einer gleichwertigen Funktion eingesetzt sind.
+BO, die den Weiterausbildungslehrgang 1 (WAL 1) erfolgreich
+abgeschlossen haben und als Schulkommandant/-in Stellvertreter/-in
+(Schul Kdt Stv), als Gruppenchef/-in im Kommando Höhere Kaderausbildung der Armee (HKA) oder in einer gleichwertigen Funktion
+eingesetzt sind.
 (Einsatzgruppe 3)
 1.8
 
-Berufsoffizier
+Berufsoffizier/-in
 
 28
 
@@ -219,30 +220,28 @@ einer gleichwertigen Funktion eingesetzt sind.
 (Einsatzgruppe 3+)
 1.9
 
-Berufsoffizier
+Berufsoffizier/-in
 
 29
 
 BO, die den WAL 2 erfolgreich abgeschlossen haben und als
-Schul Kdt, als Verteidigungsattaché/e oder in einer gleichwertigen
+Schul Kdt, als Verteidigungsattaché/-e oder in einer gleichwertigen
 Funktion eingesetzt sind.
 (Einsatzgruppe 4)
 1.10
 
-Berufsoffizier
+Berufsoffizier/-in
 
 30
 
 BO, die den WAL 2 erfolgreich abgeschlossen haben und als
-Stv Kdt Lehrverband (LVb) oder in einer gleichwertigen Funktion
-eingesetzt sind.
+Stv Kdt Lehrverband (LVb), als Kdt Kompetenzzentrum ABCKAMIR oder in einer gleichwertigen Funktion eingesetzt sind.
 (Einsatzgruppe 5)
 1.11
 
-Berufsoffizier
-BO, die den WAL 2 erfolgreich abgeschlossen haben und als
-Stv Kdt MILAK, Kdt Kompetenzzentrum SWISSINT, als Kdt Kompetenzzentrum ABC-KAMIR, als Kdt Kommando Spezialkräfte
-(KSK) oder in einer gleichwertigen Funktion eingesetzt sind.
+Berufsoffizier/-in
+BO, die den WAL 2 erfolgreich abgeschlossen haben und als Stv Kdt
+MILAK, als Kdt Kompetenzzentrum SWISSINT, als Kdt Kommando Spezialkräfte (KSK) oder in einer gleichwertigen Funktion eingesetzt sind.
 (Einsatzgruppe 5)
 
 4
@@ -261,62 +260,71 @@ LK
 
 1.12
 
-Berufsunteroffizier
+Berufsunteroffizierskandidat/-in
 
 12
 
-Berufsunteroffizierskandidatinnen/-kandidaten nach bestandener
-Eignungsabklärung für Berufsunteroffiziere (BU) (Selektion 1) bis
-zur bestandenen Zulassungsprüfung zum Grundausbildungslehrgang
-(Selektion 2).
+Berufsunteroffizierskandidaten/-kandidatinnen nach bestandener
+Eignungsabklärung für Berufsunteroffiziere/-offizierinnen (BU)
+(Selektion 1) bis zur bestandenen Zulassungsprüfung zum GAL an
+der Berufsunteroffiziersschule der Armee (BUSA) (Selektion 2).
 1.13
 
-Berufsunteroffizier
+Berufsunteroffiziersanwärter/-in
 
 13
 
-Berufsunteroffiziersanwärter/innen, die den Grad eines höheren
-Unteroffiziers (Höh Uof) bekleiden, nach bestandener Zulassungsprüfung zum Grundausbildungslehrgang (Selektion 2) vor und während der Grundausbildung zum BU.
+Berufsunteroffiziersanwärter/-innen nach bestandener Zulassungsprüfung zum GAL (Selektion 2) vor und während des GAL an der
+BUSA.
 1.14
 
-Berufsunteroffizier
+Berufsunteroffizier/in
 
 15
 
-BU mit erfolgreich abgeschlossener Grundausbildung an der Berufsunteroffiziersschule der Armee, die als Fachausbilder/in in Schulen,
-Lehrgängen (LG) und Kursen oder in einer gleichwertigen Funktion
-eingesetzt sind.
-(Einsatzgruppe 1).
+BU mit erfolgreich abgeschlossener Grundausbildung an der BUSA,
+die als Fachausbilder/-in in Schulen, Lehrgängen (LG) und Kursen
+oder in einer gleichwertigen Funktion eingesetzt sind.
+(Einsatzgruppe 1)
 1.15
 
-Berufsunteroffizier
+Berufsunteroffizier/-in
 
 19
 
-BU mit erfolgreich abgeschlossener Grundausbildung, die in der
-ganzen Breite ihres Ausbildungsspektrums vielseitig als Fachausbilder/in oder als Armeefahrlehrer/in, als C Dienste / Verkehr und
-Transporte (VT), als Leiter/in LG Organisation HKA oder in einer
-gleichwertigen Funktion eingesetzt sind.
+BU, die in der ganzen Breite ihres Ausbildungsspektrums vielseitig
+als Fachausbilder/-in oder als Armeefahrlehrer/-in, als C Dienste, als
+C Verkehr und Transport (VT) oder in einer gleichwertigen Funktion
+eingesetzt sind.
 (Einsatzgruppe 2)
 1.16
 
-Berufsunteroffizier
+Berufsunteroffizier/-in
 
 20
 
-BU mit erfolgreich abgeschlossener Grundausbildung, die eine
-Funktion mit erhöhter Fach- und Ausbildungsverantwortung ausüben.
+BU, die eine Funktion mit erhöhter Fach- und Ausbildungsverantwortung ausüben.
 (Einsatzgruppe 2+)
 1.17
 
-Berufsunteroffizier
+Berufsunteroffizier/-in
 
 21
 
 BU mit erfolgreich abgeschlossenem WAL 1, die als C Fachbereich,
-als Führungsgehilfe (Fhr Geh) Rekrutierungszentrum, als Klassenlehrer/in in Kaderschulen oder in einer gleichwertigen Funktion
-eingesetzt sind.
-(Einsatzgruppe 3).
+als Klassenlehrer/-in in Kaderschulen oder in einer gleichwertigen
+Funktion eingesetzt sind.
+(Einsatzgruppe 3)
+1.18
+
+Berufsunteroffizier/-in
+
+22
+
+BU mit erfolgreich abgeschlossenem WAL 2, die als Führungsgehilfe/-gehilfin (Fhr Geh) Kdt, als Klassenlehrer/-in an der BUSA,
+als Fhr Geh von Schul Kdt, als C Fachausbildung oder in einer
+gleichwertigen Funktion eingesetzt sind.
+(Einsatzgruppe 4)
 
 5
 
@@ -330,30 +338,23 @@ Funktion, Bewertungskriterien
 
 LK
 
-1.18
-
-Berufsunteroffizier
-
-22
-
-BU mit erfolgreich abgeschlossenem WAL 2, die als Klassenlehrer/in an der BUSA, als Fhr Geh von Schul Kdt, als C Fachausbildung, als Stv C Grundlagen Militärisches Personal (Stv C GMP)
-oder in einer gleichwertigen Funktion eingesetzt sind.
-(Einsatzgruppe 4)
 1.19
 
-Berufsunteroffizier
+Berufsunteroffizier/-in
 
 23
 
-BU mit erfolgreich abgeschlossenem WAL 2, die als Fhr Geh Stufe
-V, C Einsatz- und Laufbahnsteuerung (ELS), BU, Heer (HE), Luftwaffe (LW), Logistikbasis der Armee (LBA), HKA, Führungsunterstützungsbasis FUB und Kdt LVb, als Lehrgangsleiter/in an der
-BUSA oder als C GMP eingesetzt sind.
+BU mit vor oder nach der Funktionsübernahme absolviertem
+WAL 3, die als Fhr Geh Stufe V, als C Einsatz und Laufbahnsteuerung (ELS), BU, Heer (HE), Luftwaffe (LW), Logistikbasis der
+Armee (LBA), HKA, Führungsunterstützungsbasis (FUB) und
+Kdt LVb, als Lehrgangsleiter/-in an der BUSA, als C Grundlagen
+Militärisches Personal oder in einer gleichwertigen Funktion eingesetzt sind.
 (Einsatzgruppe 5)
 
 2
 
-Fachberufsoffiziere, Fachberufsunteroffiziere und
-Berufssoldaten
+Fachberufsoffizier/-in, Fachberufsunteroffizier/-in und
+Berufssoldat/-in
 
 Ziffer
 
@@ -363,31 +364,50 @@ LK
 
 2.1
 
-Fachberufsoffizier
+Fachberufsoffiziersanwärter/-in
 
 10
 
-Fachberufsoffiziersanwärter/innen mit eidgenössischem Fähigkeitszeugnis während der Grundausbildung zu Angehörigen der Militärpolizei.
+Fachberufsoffiziersanwärter/-innen während der Grundausbildung
+zum/zur Angehörigen der Militärpolizei (MP).
 2.2
 
-Fachberufsoffizier
+Fachberufsoffizier/-in
 
 15
 
-Fachberufsoffiziere (FBO) mit erfolgreich abgeschlossener Grundausbildung, die als Spezialist/in Logistik Operationen (Spez Log
-Ops) oder als Spezialist/in Transport Operationen (Spez Trans Ops)
-im KSK eingesetzt sind.
-Fachberufsoffiziersanwärter/innen mit eidgenössischem Fähigkeitszeugnis während der Grundausbildung zur/zum Angehörigen des
-Armee-Aufklärungsdetachement 10 (AAD 10).
+Fachberufsoffiziere/-offizierinnen (FBO) mit erfolgreich abgeschlossener Grundausbildung, die als Operator/-in Logistik (Log) im KSK
+oder in einer gleichwertigen Funktion eingesetzt sind.
+Fachberufsoffiziersanwärter/-innen während der Grundausbildung
+zum/zur Angehörigen des Armee-Aufklärungsdetachement 10
+(AAD 10).
 2.3
 
-Fachberufsoffizier
-FBO mit abgeschlossener Polizeiausbildung im Militärpolizei
-Spezial-Detachement (MP Spez Det).
+Fachberufsoffizier/-in
+
+16
+
+FBO mit abgeschlossener Polizeiausbildung, die als Operator/-in
+im MP Spezial-Detachement (Spez Det) im KSK oder in einer
+gleichwertigen Funktion eingesetzt sind.
+2.4
+
+Fachberufsoffizier/-in
+
+17
+
+FBO mit erfolgreich abgeschlossener Grundausbildung zum Operator/zur Operatorin des AAD 10 im KSK, die als solche oder in einer
+gleichwertigen Funktion eingesetzt sind.
+2.5
+
+Fachberufsoffizier/-in
+FBO mit einer Sicherheits-, Polizei-, oder Spezialausbildung sowie
+erweiterten Kenntnissen, die als Gruppenführer/-in (Grfhr) im KSK
+oder in einer gleichwertigen Funktion eingesetzt sind.
 
 6
 
-16
+18
 
 Funktionsbewertungsverordnung VBS
 
@@ -399,67 +419,81 @@ Funktion, Bewertungskriterien
 
 LK
 
-2.4
-
-Fachberufsoffizier
-
-17
-
-FBO mit erfolgreich abgeschlossener Grundausbildung zum Operator/zur Operatorin des AAD 10 oder die als C Trans Ops im KSK
-eingesetzt sind.
-2.5
-
-Fachberufsoffizier
-
-18
-
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung, die als Zugführer der mobilen Militärpolizei (Mob MP
-Zfhr), als Gruppenführer (Grfhr) im MP Spez Det, als C Log Ops /
-Stv C Support im KSK oder als Fachausbilder/in im KSK eingesetzt
-sind.
 2.6
 
-Fachberufsoffizier/in
+Fachberufsoffizier/-in
 
 19
 
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung, die als Einsatzleiter/in (Ei L) Sicherheitstransporte
-eingesetzt sind.
+FBO mit einer Sicherheits-, Polizei- oder Spezialausbildung, die als
+C MP Sicherheitstransporter, als Leiter/-in Polizeiinformationstechnologie oder in einer gleichwertigen Funktion eingesetzt sind.
 2.7
 
-Fachberufsoffizier
+Fachberufsoffizier/-in
 
 20
 
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung sowie erweiterten Kenntnissen in den Bereichen Sicherheit, Polizei oder Kampfmittelbeseitigung (KAMIBES), die als C
-KAMIBES Det, als Zfhr oder als Einsatzoffizier (Ei Of) im MP Spez
-Det oder als Zfhr im AAD 10 eingesetzt sind.
+FBO mit einer Sicherheitsausbildung sowie erweiterten Kenntnissen
+in den Bereichen Sicherheit, Polizei oder KAMIBES, die als Zugführer/-in (Zfhr) oder in einer gleichwertigen Funktion eingesetzt sind.
 2.8
 
-Fachberufsoffizier
+Fachberufsoffizier/-in
 
 21
 
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung sowie erweiterten Kenntnissen, die als Op Of, als Stabsoffizier im Stab KSK oder in einer gleichwertigen Funktion eingesetzt sind.
+FBO mit einer Sicherheitsausbildung sowie erweiterten Kenntnissen,
+die als Operationsoffizier/-in (Op Of) oder in einer gleichwertigen
+Funktion eingesetzt sind.
 2.9
 
-Fachberufsoffizier
+Fachberufsoffizier/-in
 
 22
 
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung sowie erweiterten Kenntnissen, die als Stv Kdt / C Einsatz, als Kommissar/in, als Ei Of Explosive Ordnance Disposal
-(EOD) / Peace Support Operation (PSO) oder in einer gleichwertigen
+FBO mit einer Sicherheitsausbildung sowie erweiterten Kenntnissen,
+die als Stv Kdt MP Spez Det im KSK oder in einer gleichwertigen
 Funktion eingesetzt sind.
 2.10
 
-Fachberufsoffizier
+Fachberufsoffizier/-in
 
 23
 
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung sowie erweiterten Kenntnissen, die als C Ausbildung
-Kampfmittelbeseitigung und Minenräumung (KAMIR) oder als C
-Personaleinsatzplanung und Personelles der Truppe eingesetzt sind.
+FBO mit einer Sicherheitsausbildung sowie erweiterten Kenntnissen,
+die als MP Of Kriminalpolizei (Kripo) oder in einer gleichwertigen
+Funktion eingesetzt sind.
+2.11
 
+Fachberufsoffizier/-in
+
+24
+
+FBO mit einer Polizeiausbildung oder einer Spezialausbildung im
+Bereich Minenräumung, Explosive Ordnance Disposal oder Peace
+Support Operation, die als C Einsatzkommando oder in einer gleichwertigen Funktion eingesetzt sind.
+2.12
+
+Fachberufsoffizier/-in
+
+25
+
+FBO mit einer Polizeiausbildung oder einer Spezialausbildung, die
+als Kdt MP Spez Det im KSK oder in einer gleichwertigen Funktion
+eingesetzt sind.
+2.13
+
+Fachberufsunteroffiziersanwärter/-in
+
+10
+
+Fachberufsunteroffiziersanwärter/-innen während der Grundausbildung zum/zur Angehörigen der MP.
+2.14
+
+Fachberufsunteroffizier/-in
+
+11
+
+Fachberufsunteroffiziere/-offizierinnen (FBU), die als Sachbearbeiter/-in Log oder in einer gleichwertigen Funktion eingesetzt sind.
 7
 
 172.220.111.343.1
@@ -472,67 +506,75 @@ Funktion, Bewertungskriterien
 
 LK
 
-2.11
+2.15
 
-Fachberufsoffizier
-
-24
-
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Polizeiausbildung oder einer Spezialausbildung im Bereich Minenräumung,
-EOD oder PSO, die als Kp Kdt, als C Mil Kripo, Kdt MP Abschirmdetachement (MPAD), als Det Kdt oder als C EOD / PSO eingesetzt
-sind.
-2.12
-
-Fachberufsoffizier
-
-25
-
-FBO mit eidgenössischem Fähigkeitszeugnis und einer Polizeiausbildung oder einer Spezialausbildung, die als Kdt MP Spez Det
-eingesetzt sind.
-2.13
-
-Fachberufsunteroffizier
-
-10
-
-Fachberufsunteroffiziersanwärter/innen mit eidgenössischem Fähigkeitszeugnis während der Grundausbildung zum/zur Angehörigen
-der MP.
-2.14
-
-Fachberufsunteroffizier
+Fachberufsunteroffiziersanwärter/-in
 
 12
 
-Fachberufsunteroffiziersanwärter/innen mit eidgenössischem Fähigkeitszeugnis während der Grundausbildung zum/zur Angehörigen
-des AAD 10.
-Fachberufsunteroffiziere (FBU) mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung, die als Mob MP eingesetzt
-sind.
-2.15
+Fachberufsunteroffiziersanwärter/-innen während der Grundausbildung zum/zur Angehörigen des AAD 10.
+2.16
 
-Fachberufsunteroffizier
+Fachberufsunteroffizier/-in
 
 13
 
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung, die als Mob MP Truppführer/in eingesetzt sind.
-2.16
+FBU mit einer Sicherheitsausbildung, die als MP Sicherheits-Uof
+oder in einer gleichwertigen Funktion eingesetzt sind.
+2.17
 
-Fachberufsunteroffizier
+Fachberufsunteroffizier/-in
 
 14
 
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheitsausbildung, die als Stv Mob MP Grfhr, als Ausbildungsunterstützer/in in den LVb oder in einer gleichwertigen Funktion eingesetzt
-sind.
-2.17
+FBU mit einer Sicherheitsausbildung, die als Stv C Diensthundewesen MP oder in einer gleichwertigen Funktion eingesetzt sind.
+2.18
 
-Fachberufsunteroffizier
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Polizeiausbildung, die als MP Uof, als Spez Log Ops oder als Spez Trans Ops
-im KSK oder in einer gleichwertigen Funktion eingesetzt sind.
-Fachberufsunteroffiziersanwärter/innen mit abgeschlossenem Hochschulstudium während der Grundausbildung zum/zur Angehörigen
+Fachberufsunteroffizier/-in
+
+15
+
+FBU mit erfolgreich abgeschlossener Grundausbildung, die als
+Operator/-in Log im KSK oder in einer gleichwertigen Funktion
+eingesetzt sind.
+Fachberufsunteroffiziersanwärter/-innen mit abgeschlossenem Hochschulstudium während der Grundausbildung zur/zum Angehörigen
 des AAD 10.
+2.19
+
+Fachberufsunteroffizier/-in
+
+16
+
+FBU mit einer Sicherheits-, Polizei- oder Spezialausbildung die als
+Operator/-in im MP Spez Det im KSK oder in einer gleichwertigen
+Funktion eingesetzt sind.
+2.20
+
+Fachberufsunteroffizier/-in
+
+17
+
+FBU mit erfolgreich abgeschlossener Grundausbildung zum Operator/zur Operatorin des AAD 10, die als solche eingesetzt sind.
+FBU mit einer Sicherheits-, Polizei- oder Spezialausbildung (Personenschutz, KAMIBES) sowie erweiterten Kenntnissen, die als Operator/-in oder in einer gleichwertigen Funktion eingesetzt sind.
+2.21
+
+Fachberufsunteroffizier/-in
+
+18
+
+FBU mit einer Sicherheits-, Polizei- oder Spezialausbildung sowie
+erweiterten Kenntnissen, die als Grfhr MP Spez Det im KSK oder in
+einer gleichwertigen Funktion eingesetzt sind.
+2.22
+
+Fachberufsunteroffizier/-in
+FBU mit einer Sicherheits-, Polizei- oder Spezialausbildung die als
+MP Uof Sicherheitstransporte oder in einer gleichwertigen Funktion
+eingesetzt sind.
 
 8
 
-15
+19
 
 Funktionsbewertungsverordnung VBS
 
@@ -544,85 +586,39 @@ Funktion, Bewertungskriterien
 
 LK
 
-2.18
+2.23
 
-Fachberufsunteroffizier
+Fachberufsunteroffizier/-in
 
-16
+20
 
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheits-,
-Polizei- oder Spezialausbildung, die als MP Postenchef/in Stv
-(Po C Stv), als Mob MP Grfhr, als Höh Uof MP Spez Det oder in
+FBU mit einer Sicherheitsausbildung sowie erweiterten Kenntnissen
+in den Bereichen Sicherheit oder Polizei, die als Zfhr im KSK oder in
 einer gleichwertigen Funktion eingesetzt sind.
-2.19
+2.24
 
-Fachberufsunteroffizier
-
-17
-
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheits-,
-Polizei- oder Spezialausbildung (Personenschutz, KAMIBES) sowie
-erweiterten Kenntnissen, die als Stv Mob MP Zfhr, als Verkehrspolizeispezialist/in (VP Spez), als KAMIBES-Spezialist/in, als
-Ausbildungsunterstützer/in in den Lehrverbänden mit SVEB 1, als C
-Trans Ops im KSK, als Höh Uof Rettungssanitäter/in (Rttg San) im
-MP Spez Det oder in einer gleichwertigen Funktion eingesetzt sind.
-FBU mit erfolgreich abgeschlossener Grundausbildung zum Operator/zur Operatorin des AAD 10.
-2.20
-
-Fachberufsunteroffizier
-
-18
-
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheits-,
-Polizei- oder Spezialausbildung (Intervention, KAMIBES) sowie
-erweiterten Kenntnissen, die als MP Einsatz Uof, als MP Po C, als
-KAMIBES-Experte/-Expertin, als C Log Ops / Stv C Support im
-KSK, als Fachausbilder/in im KSK oder in einer gleichwertigen
-Funktion eingesetzt sind.
-2.21
-
-Fachberufsunteroffizier
-
-19
-
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Sicherheits-,
-Polizei- oder Spezialausbildung, die als C Fachbereich, als C Führungsausbildung unteres Milizkader (FUM) / Fhr Geh Kdt oder in
-einer gleichwertigen Funktion eingesetzt sind.
-2.22
-
-Fachberufsunteroffizier
+Fachberufsunteroffizier/-in
 
 21
 
-FBU mit eidgenössischem Fähigkeitszeugnis und einer Polizeiausbildung sowie kriminalpolizeilichen Kenntnissen, die als Mil Kripo
-Uof oder als Höh Uof im Stab KSK eingesetzt sind.
-2.23
+FBU mit einer Polizeiausbildung sowie kriminalpolizeilichen Kenntnissen, die als MP Uof Kripo oder in einer gleichwertigen Funktion
+eingesetzt sind.
+2.25
 
-Berufssoldaten
+Berufssoldat/-in
 
 10
 
-Berufssoldatenanwärter/innen mit eidgenössischem Fähigkeitszeugnis während der Grundausbildung zur/zum Angehörigen der MP.
+Berufssoldatenanwärter/-innen während der Grundausbildung
+zur/zum Angehörigen der MP.
+2.26
 
-9
-
-172.220.111.343.1
-
-Bundesrat und Bundesverwaltung
-
-Ziffer
-
-Funktion, Bewertungskriterien
-
-LK
-
-2.24
-
-Berufssoldaten
+Berufssoldat/-in
 
 13
 
-Berufssoldaten mit eidgenössischem Fähigkeitszeugnis und erweiterten Kenntnissen, die als Material- oder Munitionsspezialist/in eingesetzt sind.
+Berufssoldat/-innen mit eidgenössischem Fähigkeitszeugnis
+und erweiterten Kenntnissen, die als Material- oder Munitionsspezialist/-in eingesetzt sind.
 
 3
 
@@ -634,62 +630,123 @@ Funktion, Bewertungskriterien
 
 LK
 
-Berufsmilitärpilot/in
+3.1
+
+Berufsmilitärpilotkandidat/-in
 
 13
 
-3.1
+Berufsmilitärpilotkandidaten/-kandidatinnen während der Abklärung der fliegerischen Eignung in der Pilotenschule der Luftwaffe.
+3.2
 
-Berufsmilitärpilotkandidatinnen/-kandidaten während der Abklärung der fliegerischen Eignung in der Pilotenschule der Luftwaffe.
-3.1a
-
-Berufsmilitärpilot/in
+Berufsmilitärpilotanwärter/-in
 
 15
 
-Berufsmilitärpilotenanwärter/innen während der Grundausbildung
-Berufsmilitärpilot/in (BMP).
-3.2
+Berufsmilitärpilotanwärter/-innen während der Grundausbildung
+zum Berufsmilitärpiloten/zur Berufsmilitärpilotin (BMP).
+3.3
 
-Berufsmilitärpilot/in
+Berufsmilitärpilot/-in
 
 24
 
-BMP, die als Pilot/Pilotin, als Fluglehrer/in oder in einer gleichwertigen Funktion eingesetzt sind.
-3.3
+BMP, die als Pilot/-in, als Fluglehrer/-in oder in einer gleichwertigen Funktion eingesetzt sind.
+3.4
 
-Berufsmilitärpilot/in
+Berufsmilitärpilot/-in
 
 25
 
-BMP mit erhöhter Führungsverantwortung, die als Staffelkommandant oder in einer gleichwertigen Funktion eingesetzt sind.
-3.4
+BMP mit erhöhter Führungsverantwortung, die als Staffelkommandant/-in oder in einer gleichwertigen Funktion eingesetzt sind.
+3.5
 
-Berufsmilitärpilot/in
+Berufsmilitärpilot/-in
 
 26
 
-BMP mit höherer Führungsverantwortung oder selbständiger Fachverantwortung, die als Geschwaderkommandanten, als C Fachdienst
-oder in einer gleichwertigen Funktion eingesetzt sind.
-3.5
+BMP mit höherer Führungsverantwortung oder selbständiger Fachverantwortung, die als Geschwaderkommandant/-in, als C Fachdienst oder in einer gleichwertigen Funktion eingesetzt sind.
+9
 
-Berufsmilitärpilot/in
+172.220.111.343.1
+
+Bundesrat und Bundesverwaltung
+
+Ziffer
+
+Funktion, Bewertungskriterien
+
+LK
+
+3.6
+
+Berufsmilitärpilot/-in
 
 27
 
-BMP mit höherer Führungsverantwortung und erweiterten Kompetenzen, die als Lehrgangskommandant Pilotenauswahl / fliegerische
-Grundausbildung, als Kdt Lufttransportdienst des Bundes (LTDB)
-oder in einer gleichwertigen Funktion eingesetzt sind.
-3.6
+BMP mit höherer Führungsverantwortung und erweiterten Kompetenzen, die als Lehrgangskommandant/-in Pilotenauswahl / fliegerische Grundausbildung, als Kdt Lufttransportdienst des Bundes oder
+in einer gleichwertigen Funktion eingesetzt sind.
+3.7
 
-Berufsmilitärpilot/in
+Berufsmilitärpilot/-in
+
+28
+
 BMP mit höherer Führungsverantwortung, höherer Fachverantwortung und erweiterten Kompetenzen, die als C Berufsfliegerkorps
-Luftwaffe (C BFK LW), als C Luftverteidigung, als C Luftaufklärung, als C Lufttransport (C LT) oder in einer gleichwertigen
-Funktion eingesetzt sind.
+Luftwaffe, als C Luftverteidigung, als C Luftaufklärung, als
+C Lufttransport oder in einer gleichwertigen Funktion eingesetzt
+sind.
+3.8
+
+Berufsmilitärpilot/-in
+
+29
+
+BMP mit höherer Führungsverantwortung, höherer Fachverantwortung, erweiterten Kompetenzen und grösserer Führungsspanne, die
+als Kdt Pilotenschule LW oder in einer gleichwertigen Funktion
+eingesetzt sind.
+3.9
+
+Berufsmilitärpilot/-in
+
+30
+
+BMP mit höherer Führungsverantwortung, höherer Fachverantwortung, erweiterten Kompetenzen und grösserer Führungsspanne,
+die als Chef/-in A3/5 Unterstabschef/-in Operationen oder in einer
+gleichwertigen Funktion eingesetzt sind.
+3.10
+
+Berufsmilitärpilot/-in
+
+31
+
+BMP mit höherer Führungsverantwortung, höherer Fachverantwortung, erweiterten Kompetenzen und grösserer Führungsspanne, die
+als C Operationszentrale LW oder in einer gleichwertigen Funktion
+eingesetzt sind.
+3.11
+
+Berufsbordoperateur/-in
+
+22
+
+Berufsbordoperateure/-operateurinnen (BBO), die als Operateur/-in
+oder in einer gleichwertigen Funktion eingesetzt sind.
+3.12
+
+Berufsbordoperateur/-in
+
+23
+
+BBO, die als Stv C Simulator oder in einer gleichwertigen Funktion
+eingesetzt sind.
+3.13
+
+Berufsbordoperateurin/-operateur
+BBO mit erhöhter Führungsverantwortung, die als C Flugoperationen oder in einer gleichwertigen Funktion eingesetzt sind.
 
 10
 
-28
+25
 
 Funktionsbewertungsverordnung VBS
 
@@ -701,49 +758,22 @@ Funktion, Bewertungskriterien
 
 LK
 
-3.7
+3.14
 
-Berufsmilitärpilot/in
-
-29
-
-BMP mit höherer Führungsverantwortung, höherer Fachverantwortung, erweiterten Kompetenzen und grösserer Führungsspanne, die
-als Kdt Pilotenschule Luftwaffe, als C Air Traffic Management (C
-ATM), als C Planung-Projekte-Versuche (C PPV) oder in einer
-gleichwertigen Funktion eingesetzt sind.
-3.8
-
-Berufsbordoperateur/in
-
-19
-
-Berufsbordoperateure/-operateurinnen (BBO), die als BBO, als
-Berufs-FLIR-Operateur/in oder als Berufsbordfotograf/in eingesetzt
-sind.
-3.9
-
-Berufsbordoperateur/in
-
-20
-
-BBO, Berufs-FLIR-Operateure/Operateurinnen oder Berufsbordfotografen/-fotografinnen, deren Obliegenheiten besonders hohe
-Anforderungen stellen.
-3.9a
-
-Berufsbordoperateur/in
-
-22
-
-BBO, Berufs-FLIR-Operateure/Operateurinnen oder Berufsbordfotografen/-fotografinnen, die selbständig im Rahmen der Luftwaffe
-besonders schwierige Tätigkeiten ausüben.
-3.10
-
-Berufsbordoperateur/in
+Berufsbordoperateur/-in
 
 26
 
-BBO mit erhöhter Fachverantwortung, die als C eines Fachdienstes
-oder einer gleichwertigen Funktion eingesetzt sind.
+BBO mit höherer Führungsverantwortung oder selbständiger Fachverantwortung, die als C Fachdienst oder in einer gleichwertigen
+Funktion eingesetzt sind.
+3.15
+
+Berufsbordoperateur/-in
+
+28
+
+BBO mit höherer Führungsverantwortung, höherer Fachverantwortung und erweiterten Kompetenzen, nach entsprechender Zusatzausbildung / Fähigkeitsabklärungen, die als C Sparte oder in einer
+gleichwertigen Funktion eingesetzt sind.
 
 4
 
@@ -755,89 +785,89 @@ Funktion, Bewertungskriterien
 
 LK
 
-Zeitoffizier
+Zeitoffizier/-in
 
 13
 
 4.1
 
-Zeitoffiziere mit erfolgreich abgeschlossener Ausbildung zum Zfhr,
-die als Einh Kdt Stv, als Zfhr oder als Subalterner Of in Stäben
-eingesetzt sind.
+Zeitoffiziere/-offizierinnen mit erfolgreich abgeschlossener Ausbildung zum Zfhr, die als Einh Kdt Stv, als Zfhr, als Quartiermeister/-in
+oder als Subalternoffizier in Stäben eingesetzt sind.
 4.2
 
-Zeitoffizier
+Zeitoffizier/-in
 
 15
 
-Zeitoffiziere mit erfolgreich abgeschlossener Ausbildung zum Einh
-Kdt, die als Of in Stäben eingesetzt sind.
+Zeitoffiziere/-offizierinnen mit erfolgreich abgeschlossener Ausbildung zum Einh Kdt, die als C Transportzentrale / Stv C und als Of
+in Stäben eingesetzt sind.
 4.3
 
-Zeitoffizier
+Zeitoffizier/-in
 
 16
 
-Zeitoffiziere mit erfolgreich abgeschlossener Ausbildung zum Einh
-Kdt, die als solche eingesetzt sind.
+Zeitoffizier/-in mit erfolgreich abgeschlossener Ausbildung zum/zur
+Einh Kdt, die als solche oder als Einsatzplaner/-in Of eingesetzt sind.
+4.4
+
+Zeitoffizier/-in
+
+24
+
+Militärische Untersuchungsrichter/-innen, die als Strafverfolgungsorgan der Militärjustiz Strafuntersuchungen in der militärischen
+Gerichtsbarkeit, insbesondere im Bereich des Militärstrafgesetzes,
+des Strassenverkehrsgesetzes und bei Widerhandlungen gegen das
+humanitäre Völkerrecht durchführen.
+4.5
+
+Zeitunteroffizier/-in
+
+9
+
+Zeitunteroffiziere/-offizierinnen mit erfolgreich abgeschlossener
+Ausbildung zum Grfhr (Korporal, Wachtmeister, Oberwachtmeister), die als Team-C, als Bereichs-C, als Spezialist/-in, als Grfhr, als
+Fahrzeug Kdt, als Küchenchef/-in, als Zfhr Stv oder in einer gleichwertigen Funktion eingesetzt sind.
 
 11
 
 172.220.111.343.1
 
-Ziffer
-
-4.4
-
 Bundesrat und Bundesverwaltung
+
+Ziffer
 
 Funktion, Bewertungskriterien
 
 LK
 
-Zeitoffizier
-
-24
-
-Militärische Untersuchungsrichter/innen, die als Strafverfolgungsorgan der Militärjustiz Strafuntersuchungen in der militärischen Gerichtsbarkeit, insbesondere im Bereich des Militärstrafgesetzes, des
-Strassenverkehrsgesetzes und bei Widerhandlungen gegen das
-humanitäre Völkerrecht, durchführen.
-4.5
-
-Zeitunteroffizier
-
-9
-
-Zeitunteroffiziere mit erfolgreich abgeschlossener Ausbildung zum
-Grfhr (Korporal [Kpl], Wachtmeister [Wm], Oberwachtmeister
-[Obwm]), die als TeamC, als BereichsC, als Spezialist/in, als Grfhr,
-als Fahrzeug Kdt, als C Waffen-Geräte System, als Zfhr Stv oder als
-Patrouillenführer/in (Patr Fhr) eingesetzt sind.
 4.6
 
-Zeitunteroffizier
+Zeitunteroffizier/-in
 
 12
 
-Zeitunteroffiziere mit erfolgreich abgeschlossener Ausbildung zum
-Hauptfeldweibel (Hptfw), Feldweibel (Fw) oder Fourier (Four), die
-als Einheitsfeldweibel (Einh Fw), technische Unteroffiziere oder
-Einheitsfouriere (Einh Four) eingesetzt sind.
+Zeitunteroffiziere/-offizierinnen mit erfolgreich abgeschlossener
+Ausbildung zum Hauptfeldweibel, Feldweibel oder Fourier, die als
+Einheitsfeldweibel/-in, als Technischer Unteroffizier/Technische
+Unteroffizierin, als Einheitsfourier/-in oder in einer gleichwertigen
+Funktion eingesetzt sind.
 4.7
 
-Zeitunteroffizier
+Zeitunteroffizier/-in
 
 13
 
-Zeitunteroffiziere mit erfolgreich abgeschlossener Ausbildung zum
-Log Zfhr, die als solche eingesetzt sind.
+Zeitunteroffiziere/-offizierinnen mit erfolgreich abgeschlossener
+Ausbildung zum Log Zfhr, die als solche eingesetzt sind.
 4.8
 
-Zeitsoldat
+Zeitsoldat/-in
 
 7
 
-Zeitsoldaten mit erfolgreich abgeschlossener Ausbildung zum Soldaten (Soldat [Sdt], Gefreiter [Gfr], Obergefreiter [Ogfr]), die in verschiedenen Soldatenfunktionen eingesetzt sind.
+Zeitsoldaten/-innen mit erfolgreich abgeschlossener Ausbildung zum
+Soldaten (Soldat, Gefreiter, Obergefreiter), die als Spitzensportler/in oder in verschiedenen Soldatenfunktionen eingesetzt sind.
 
 5
 
@@ -849,19 +879,13 @@ Funktion, Bewertungskriterien
 
 LK
 
-Fahrlehrer/in
+Fahrlehrer/-in
 
 16
 
 5.1
 
-Fahrlehrer/innen mit eidgenössischem Fachausweis und Fahrlehrerermächtigung, die hauptamtlich als Fahrlehrer/in eingesetzt sind.
-
-12
-
-Funktionsbewertungsverordnung VBS
-
-172.220.111.343.1
+Fahrlehrer/-innen mit eidgenössischem Fachausweis und Fahrlehrerermächtigung, die hauptamtlich als Fahrlehrer/-in eingesetzt sind.
 
 6
 
@@ -879,43 +903,25 @@ Pflegefachperson
 
 6.1
 
-Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung, die als
-Fachperson in einem medizinischen Zentrum oder einer Krankenabteilung eingesetzt ist und der Aufgaben in der Pflege, Behandlung
-und Betreuung von Patientinnen/Patienten, im administrativen und
-logistischen Betrieb sowie in der Fachausbildung von Angehörigen
-der Truppe übertragen sind.
+Pflegefachpersonen mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung, die
+als Fachperson in einem medizinischen Zentrum oder einer Krankenabteilung eingesetzt sind und denen Aufgaben in der Pflege, der
+Behandlung und der Betreuung von Patienten/Patientinnen, im
+administrativen und logistischen Betrieb sowie in der Fachausbildung von Angehörigen der Truppe übertragen sind.
 6.2
 
-Leiter/in Krankenabteilung / medizinisches Zentrum
+Leiter/-in Krankenabteilung / medizinisches Zentrum
 der Region
+Pflegefachpersonen mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung,-die
+ein medizinisches Zentrum der Region oder eine Krankenabteilung
+leiten.
+
+12
 
 15
 
-Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung, die
-ein medizinisches Zentrum der Region oder eine Krankenabteilung
-leitet.
-6.3
+Funktionsbewertungsverordnung VBS
 
-Leiter/in Pflegedienst einer militärmedizinischen Region
-
-16
-
-Pflegefachperson mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung sowie
-Führungserfahrung, der die Gesamtverantwortung für eine militärmedizinische Region übertragen ist und die gleichzeitig ein medizinisches Zentrum der Region oder eine Krankenabteilung leitet.
-6.4
-
-Leiter/in Pflegedienst der Armee
-
-25
-
-Pflegefachperson mit Bachelor of Science in Pflege oder abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF mit
-langjähriger funktionsrelevanter Berufs- und Führungserfahrung,
-welche die Gesamtverantwortung für die Konzeption, die Organisation und die Ausbildung des stationären Pflegedienstes und der
-ambulanten Patientenbetreuung in der Armee trägt.
-
-7
-
-Schiessplatzpersonal
+172.220.111.343.1
 
 Ziffer
 
@@ -923,14 +929,27 @@ Funktion, Bewertungskriterien
 
 LK
 
-Schiessplatzwart/in
+6.3
 
-8
+Chef/-in Pflegedienst einer militärmedizinischen Region
 
-7.1
+16
 
-Angelernte Mitarbeiter/innen, die auf einem Schiessplatz für die
-Bedienung von Anlagen eingesetzt sind, Reparatur- und Unterhaltsarbeiten ausführen und mit Sicherheitsaufgaben betraut sind.
+Pflegefachpersonen mit abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF oder gleichwertiger Ausbildung
+sowie Führungserfahrung, denen die Gesamtverantwortung für eine
+militärmedizinische Region übertragen ist und die gleichzeitig ein
+medizinisches Zentrum der Region oder eine Krankenabteilung
+leiten.
+6.4
+
+Chef/-in Pflegedienst der Armee
+
+25
+
+Pflegefachpersonen mit Bachelor of Science in Pflege oder abgeschlossener Ausbildung als Dipl. Pflegefachfrau/Pflegefachmann HF
+mit langjähriger funktionsrelevanter Berufs- und Führungserfahrung,
+welche die Gesamtverantwortung für die Konzeption, die Organisation und die Ausbildung des stationären Pflegedienstes und der
+ambulanten Patientenbetreuung in der Armee tragen.
 
 13
 
@@ -938,48 +957,6 @@ Bedienung von Anlagen eingesetzt sind, Reparatur- und Unterhaltsarbeiten ausfüh
 
 Bundesrat und Bundesverwaltung
 
-Ziffer
-
-Funktion, Bewertungskriterien
-
-LK
-
-7.2
-
-Schiessplatzchef/in
-
-10
-
-C Schiessplatz auf Waffenplätzen (Wpl) mit einfachen technischen
-Anlagen und Schiessplatzvorschriften, denen Hilfskräfte zugeteilt
-sind.
-7.3
-
-Schiessplatzchef/in
-
-11
-
-C Schiessplatz auf Wpl mit einfachen technischen Anlagen und
-Schiessplatzvorschriften, denen Hilfskräfte zugeteilt sind und deren
-Obliegenheiten höhere Anforderungen stellen.
-7.4
-
-Schiessplatzchef/in
-C Schiessplatz n, deren Obliegenheiten besonders hohe Anforderungen stellen. Darunter können namentlich fallen:
-– die Leitung eines Schiessplatzbetriebes auf einem grossen
-Wpl mit Nebenschiessplätzen,
-– die Überwachung / Leitung von Absperrdiensten bei Zielen in
-bewohnten Gebieten bzw. bei deren Überschiessen,
-– die Leitung eines zentralen Scheibendepots inkl. Belieferung der
-Truppe sowie Materialreparatur und -unterhalt.
-
-14
-
-12
-
-Funktionsbewertungsverordnung VBS
-
-172.220.111.343.1
 Anhang 26
 (Art. 1)
 
@@ -992,55 +969,54 @@ LK
 
 1
 
-Testpilot/in
+Testpilot/-in
 
 25
 
-Testpilotinnen/-piloten, die für Prototypenerprobungen, Evaluationen, Einfliegen, Abnahmen, Waffenversuche und Flugdemonstrationen eingesetzt sind.
+Testpiloten/-pilotinnen, die für Prototypenerprobungen, Evaluationen, Einfliegen, Abnahmen, Waffenversuche und Flugdemonstrationen eingesetzt sind.
 2
 
-Chefpilot/in Helikopter/Jet
+Chefpilot/-in Helikopter / Jet
 
 26
 
-Testpilotinnen/-piloten, denen die Leitung der Gruppe Testpilotinnen/-piloten Helikopter oder Jet übertragen ist.
+Testpiloten/-pilotinnen, denen die Leitung der Gruppe Testpiloten/-pilotinnen Helikopter oder Jet übertragen ist.
 3
 
-Chef Testpilot/in
+Chef/-in Testpilot/-in
 
 27
 
-Chefpilotinnen/-piloten, denen die fachliche, organisatorische und
-personelle Führung aller Testpilotinnen/-piloten übertragen ist und
-die gleichzeitig eine der Gruppen Testpilotinnen/-piloten Helikopter
+Chefpiloten/-pilotinnen, denen die fachliche, organisatorische und
+personelle Führung aller Testpiloten/-pilotinnen übertragen ist und
+die gleichzeitig eine der Gruppen Testpiloten/-pilotinnen Helikopter
 oder Jet leiten.
 4
 
-Flugversuchsingenieur/in
+Flugversuchsingenieur/-in
 
 24
 
-IIngenieurinnen/Ingenieure ETH / FH oder Physiker/innen, die als
-Flugversuchsingenieur/in eingesetzt sind.
+Ingenieure/Ingenieurinnen ETH / FH oder Physiker/-innen, die als
+Flugversuchsingenieur/-in eingesetzt sind.
 5
 
-Chef Flugversuchsingenieur/in
+Chef/-in Flugversuchsingenieur/-in
 
 26
 
-Flugversuchsingenieurinnen/-ingenieure, denen die fachliche, organisatorische und personelle Leitung der Gruppe Flugversuchingenieurinnen/-ingenieure übertragen ist.
+Flugversuchsingenieure/-ingenieurinnen, denen die fachliche, organisatorische und personelle Leitung der Gruppe Flugversuchsingenieure/-ingenieurinnen übertragen ist.
 
 6
 
-Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 5043).
+14
 
-15
+Fassung gemäss Ziff. I der V des VBS vom 15. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 865).
+
+Funktionsbewertungsverordnung VBS
 
 172.220.111.343.1
-
-Bundesrat und Bundesverwaltung
-
 Anhang 37
 (Art. 1)
 
@@ -1053,41 +1029,35 @@ LK
 
 1
 
-Kartograf/in
+Kartograf/-in
 
-16
+18
 
-Kartografinnen/Kartografen mit eidgenössischem Fähigkeitszeugnis
-als Kartografin/Kartograf oder mit gleichwertiger Ausbildung, die
-mit Aufgaben der topografischen oder thematischen Kartografie
+Kartografen/-grafinnen mit eidgenössischem Fähigkeitszeugnis als
+Geomatiker/-in oder mit gleichwertiger Ausbildung, die mit vielfältigen Aufgaben der topografischen oder thematischen Kartografie
 betraut sind oder kartografische Arbeiten auf dem Spezialgebiet der
 militärischen Kartografie ausführen, die höhere Anforderungen
 stellen.
 2
 
-Kartograf/in
-
-18
-
-Kartografinnen/Kartografen, die schwierige Aufgaben der topografischen, thematischen oder militärischen Kartografie ausführen und
-vielseitig eingesetzt sind.
-3
-
-Meisterkartograf/in
-Kartografinnen/Kartografen, die besonders schwierige kartografische Arbeiten ausführen.
-
-7
-
-16
-
-Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 5043).
+Kartograf/-in
 
 19
 
-Funktionsbewertungsverordnung VBS
+Kartografen/-innen nach Ziffer 1 mit vergleichbaren Tätigkeiten,
+die erweiterte Fachkenntnisse erfordern.
+
+7
+
+Fassung gemäss Ziff. I der V des VBS vom 15. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 865).
+
+15
 
 172.220.111.343.1
+
+Bundesrat und Bundesverwaltung
+
 Anhang 48
 (Art. 1)
 
@@ -1133,9 +1103,6 @@ Veranstaltungen an externen Standorten eingesetzt werden.
 5
 
 Systemingenieur/in
-
-22
-
 Fachspezialistinnen/Fachspezialisten mit abgeschlossenem Hochschulstudium Richtung Informatik, Elektro- oder Netzwerktechnik,
 mit eidgenössischem Fachausweis als Ausbilder/in und mit mehrjähriger Erfahrung, die als Lehrperson in Kursen für Kader, Spezialisten/innen und Lehrpersonen im Bevölkerungsschutz sowie als Systemverantwortliche/r eingesetzt und die als Teilprojektleiter/in für
 die Erarbeitung von technischen Ausbildungsdokumentationen
@@ -1143,14 +1110,16 @@ verantwortlich sind.
 
 8
 
+16
+
 Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015, in Kraft seit
 1. Jan. 2016 (AS 2015 5043).
 
-17
+22
+
+Funktionsbewertungsverordnung VBS
 
 172.220.111.343.1
-
-Bundesrat und Bundesverwaltung
 
 Ziffer
 
@@ -1183,6 +1152,9 @@ Fachgebieten wahrnehmen.
 8
 
 Chef/in Fachbereich
+
+27
+
 Lehrpersonen mit abgeschlossener Führungsausbildung, die zusätzlich die vollumfängliche Führung des Fachbereichs in personeller,
 fachlicher, administrativer und finanzieller Hinsicht wahrnehmen.
 Sie verantworten die gesamte fachtechnische Organisation und
@@ -1193,13 +1165,12 @@ Stand der Entwicklungen der Fachgebiete inner- und ausserhalb des
 Bevölkerungsschutzes und stellen die Aus- und Weiterbildung des
 unterstellten Personals sicher.
 
-18
-
-27
-
-Funktionsbewertungsverordnung VBS
+17
 
 172.220.111.343.1
+
+Bundesrat und Bundesverwaltung
+
 Anhang 59
 (Art. 1)
 
@@ -1241,47 +1212,38 @@ BASPO (EHSM) besonders wichtige Ausbildungsaufgaben erfüllen.
 4
 
 Chefsportlehrer/in
-
-25
-
 Chefsportlehrer/innen, die einen grossen Ausbildungsbereich leiten
 oder entsprechende Führungsaufgaben erfüllen.
 
 9
 
+18
+
 Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015, in Kraft seit
 1. Jan. 2016 (AS 2015 5043).
+
+25
+
+Funktionsbewertungsverordnung VBS
+
+172.220.111.343.1
+Anhänge 6–1010
+
+Anhang 1111
+
+10
+11
+
+Aufgehoben durch Ziff. II Abs. 2 der V des VBS vom 7. Dez. 2015, mit Wirkung seit
+1. Jan. 2016 (AS 2015 5043).
+Eingefügt durch Ziff. II der V des VBS vom 13. Dez. 2006 (AS 2006 5275). Aufgehoben
+durch Ziff. II Abs. 2 der V des VBS vom 7. Dez. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 5043).
 
 19
 
 172.220.111.343.1
 
-Bundesrat und Bundesverwaltung
-
-Anhänge 6–1010
-
-10
-
 20
-
-Aufgehoben durch Ziff. II Abs. 2 der V des VBS vom 7. Dez. 2015, mit Wirkung seit
-1. Jan. 2016 (AS 2015 5043).
-
-Funktionsbewertungsverordnung VBS
-
-172.220.111.343.1
-Anhang 1111
-
-11
-
-Eingefügt durch Ziff. II der V des VBS vom 13. Dez. 2006 (AS 2006 5275). Aufgehoben
-durch Ziff. II Abs. 2 der V des VBS vom 7. Dez. 2015, mit Wirkung seit
-1. Jan. 2016 (AS 2015 5043).
-
-21
-
-172.220.111.343.1
-
-22
 
 Bundesrat und Bundesverwaltung

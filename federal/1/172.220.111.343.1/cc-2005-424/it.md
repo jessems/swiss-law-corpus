@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20180101-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla valutazione delle funzioni particolari nel DDPS
 (Ordinanza sulla valutazione delle funzioni nel DDPS)
-del 21 giugno 2005 (Stato 1° gennaio 2018)
+del 21 giugno 2005 (Stato 1° aprile 2019)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS);
@@ -114,57 +114,60 @@ stipendio
 
 1.1
 
-Ufficiale di professione
+Candidato ufficiale di professione
 
 13
 
 Candidati ufficiali di professione che hanno superato l’esame
-d’idoneità per ufficiali di professione (selezione 1) fino al momento in
-cui superano l’esame di ammissione al corso di formazione di base
-(selezione 2).
+d’idoneità per ufficiali di professione (uff prof) (selezione 1) fino al
+momento in cui superano l’esame di ammissione al corso di formazione di base (Cfo base) all’Accademia militare del Politecnico
+federale di Zurigo (ACMIL) (selezione 2).
 1.2
 
-Ufficiale di professione
+Aspirante ufficiale di professione
 
 15
 
 Aspiranti ufficiali di professione che hanno superato l’esame di
-ammissione al corso di formazione di base (selezione 2), in possesso
-di una maturità federale o cantonale, prima e durante il ciclo di studi di
-bachelor (CSB) all’Accademia militare del Politecnico federale di
-Zurigo (ACMIL) o, se in possesso di un attestato federale di capacità,
-prima e durante la formazione di base di ufficiale di professione alla
-Scuola militare (Scuola mil).
+ammissione al Cfo base (selezione 2) prima e durante il ciclo di studi
+di bachelor (CSB) all’ACMIL o prima e durante la formazione di base
+di ufficiale di professione alla Scuola militare (Scuola mil).
 1.3
 
-Ufficiale di professione
+Aspirante ufficiale di professione
 
 18
 
-Aspiranti ufficiali di professione che hanno superato l’esame di
-ammissione al corso di formazione di base (selezione 2), in possesso
-di un diploma universitario, prima e durante il corso di diploma
-(C dipl) all’ACMIL.
+Aspiranti ufficiali di professione che hanno superato l’esame
+di ammissione al Cfo base (selezione 2) prima e durante il corso
+di diploma (C dipl) all’ACMIL.
 1.4
 
 Ufficiale di professione
 
 22
 
-Ufficiali di professione (uff prof) che hanno concluso con successo la
-formazione di base all’ACMIL (CSB, C dipl) o la Scuola mil e che
-sono impiegati in qualità di ufficiali di professione comandanti di
-compagnia e sostituti ufficiali di professione d’unità (uff prof cdt
-cp/sost uff prof U), in qualità di ufficiali di professione d’unità
-(uff prof U) in scuole e corsi, in qualità di capiclasse in scuole per i
-quadri e scuole specializzate oppure in qualità di ufficiali di professione della musica militare (uff prof musica).
+Uff prof che hanno concluso con successo la formazione di base
+all’ACMIL (CSB, C dipl) o la Scuola mil e che sono impiegati in
+qualità di ufficiali di professione comandanti di compagnia
+(uff prof cdt cp), in qualità di ufficiali di professione d’unità
+(uff prof U) in scuole e corsi, in qualità di capiclasse in scuole per
+i quadri e scuole specializzate oppure in funzioni equipollenti.
+Ufficiali di professione della musica militare (uff prof musica) che
+sono impiegati in quanto tali.
 (Gruppo d’impiego 1)
+1.5
 
+Ufficiale di professione
+
+24
+
+Uff prof musica impiegati in qualità di capi (C)
+dell’esercizio/dell’istruzione della musica militare.
 5
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015 (RU 2015 5043).
-Aggiornato dai n. II delle O del DDPS dell’8 lug. 2016 (RU 2016 2835) e del 30 nov. 2017,
-in vigore dal 1° gen. 2018 (RU 2017 7269).
+Nuovo testo giusta il n. I dell’O del DDPS del 15 feb. 2019, in vigore il 1° apr. 2019
+(RU 2019 865).
 
 3
 
@@ -172,7 +175,7 @@ in vigore dal 1° gen. 2018 (RU 2017 7269).
 
 Numero
 
-1.5
+1.6
 
 Consiglio federale e Amministrazione federale
 
@@ -183,21 +186,12 @@ stipendio
 
 Ufficiale di professione
 
-24
-
-Uff prof musica impiegati in qualità di capi (C)
-dell’esercizio/dell’istruzione della musica militare.
-1.6
-
-Ufficiale di professione
-
 26
 
-Uff prof che hanno concluso con successo la formazione di base
-all’ACMIL (CSB, C dipl) o la Scuola mil e che sono impiegati in
-maniera versatile, nell’intera gamma della loro istruzione, in qualità di
-uff prof U in scuole e corsi, in qualità di capiclasse in scuole per i
-quadri e scuole specializzate oppure in funzioni equipollenti.
+Uff prof che sono impiegati in maniera versatile, nell’intera gamma
+della loro istruzione, in qualità di uff prof cdt cp, in qualità di
+uff prof U in scuole e corsi, in qualità di capiclasse in scuole per
+i quadri e scuole specializzate oppure in funzioni equipollenti.
 (Gruppo d’impiego 2)
 1.7
 
@@ -205,10 +199,10 @@ Ufficiale di professione
 
 27
 
-Uff prof che hanno concluso con successo la formazione di base
-all’ACMIL (CSB, C dipl) o la Scuola mil nonché il corso di formazione per l’avanzamento 1 (Cfo avanz 1) e che sono impiegati
-in qualità di sostituti del comandante di scuola (sost cdt scuola),
-di capiclasse nel comando dell’Istruzione superiore dei quadri
+Uff prof che hanno concluso con successo il corso di formazione
+per l’avanzamento 1 (Cfo avanz 1) e che sono impiegati in qualità
+di sostituti del comandante di scuola (sost cdt scuola), in qualità
+di capigruppo nel comando dell’Istruzione superiore dei quadri
 dell’esercito (ISQE) o in funzioni equipollenti.
 (Gruppo d’impiego 3)
 1.8
@@ -234,14 +228,26 @@ equipollenti.
 1.10
 
 Ufficiale di professione
+
+30
+
 Uff prof che hanno concluso con successo il Cfo avanz 2 e che sono
 impiegati in qualità di sost cdt di una formazione d’addestramento
-(FOA) o in funzioni equipollenti.
+(FOA), in qualità di cdt del Centro di competenza NBC-KAMIR o
+in funzioni equipollenti.
+(Gruppo d’impiego 5)
+1.11
+
+Ufficiale di professione
+Uff prof che hanno concluso con successo il Cfo avanz 2 e che sono
+impiegati in qualità di sost cdt dell’ACMIL, di cdt del Centro di
+competenza SWISSINT, in qualità di cdt comando forze speciali
+(CFS) o in funzioni equipollenti.
 (Gruppo d’impiego 5)
 
 4
 
-30
+31
 
 O sulla valutazione delle funzioni nel DDPS
 
@@ -254,36 +260,25 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
-1.11
-
-Ufficiale di professione
-
-31
-
-Uff prof che hanno concluso con successo il Cfo avanz 2 e che sono
-impiegati in qualità di sost cdt dell’ACMIL, di cdt del Centro di
-competenza SWISSINT, di cdt del Centro di competenza
-NBC-KAMIR, di cdt comando forze speciali (CFS) o in funzioni
-equipollenti.
-(Gruppo d’impiego 5)
 1.12
 
-Sottufficiale di professione
+Candidato sottufficiale di professione
 
 12
 
 Candidati sottufficiali di professione che hanno superato l’esame
 d’idoneità per sottufficiali di professione (suff prof) (selezione 1) fino
-al momento in cui superano l’esame di ammissione al corso di formazione di base (selezione 2).
+al momento in cui superano l’esame di ammissione al Cfo base alla
+Scuola per sottufficiali di professione dell’esercito (SSPE) (selezione 2).
 1.13
 
-Sottufficiale di professione
+Aspirante sottufficiale di professione
 
 13
 
-Aspiranti sottufficiali di professione che rivestono il grado di sottufficiale superiore (suff sup), dopo aver superato l’esame di ammissione
-al corso di formazione di base (selezione 2), prima e durante la
-formazione di base di suff prof.
+Aspiranti sottufficiali di professione che hanno superato l’esame di
+ammissione al Cfo base (selezione 2), prima e durante il Cfo base
+presso la SSPE.
 1.14
 
 Sottufficiale di professione
@@ -291,8 +286,8 @@ Sottufficiale di professione
 15
 
 Suff prof che hanno concluso con successo la formazione di base
-presso la Scuola per sottufficiali di professione (SSPE) e che sono
-impiegati in qualità di insegnanti specialisti in scuole, corsi di formazione (Cfo) e corsi o in funzioni equipollenti.
+presso la SSPE e che sono impiegati in qualità di insegnanti specialisti
+in scuole, corsi di formazione (Cfo) e corsi o in funzioni equipollenti.
 (Gruppo d’impiego 1)
 1.15
 
@@ -300,11 +295,10 @@ Sottufficiale di professione
 
 19
 
-Suff prof che hanno concluso con successo la formazione di base e che
-sono impiegati in maniera versatile, nell’intera gamma della loro
-istruzione, in qualità di insegnanti specialisti o maestri di guida
-dell’esercito, C Servizi/circolazione e trasporto (circol e trsp),
-C Organizzazione Cfo ISQE o in funzioni equipollenti.
+Suff prof che sono impiegati in maniera versatile, nell’intera gamma
+della loro istruzione, in qualità di insegnanti specialisti o maestri di
+guida dell’esercito, C Servizi, C Circolazione e trasporto (circol e
+trsp) o in funzioni equipollenti.
 (Gruppo d’impiego 2)
 1.16
 
@@ -312,10 +306,19 @@ Sottufficiale di professione
 
 20
 
-Suff prof che hanno concluso con successo la formazione di base e che
-esercitano una funzione con elevate responsabilità a livello tecnico e
-d’istruzione.
+Suff prof che esercitano una funzione con elevate responsabilità a
+livello tecnico e d’istruzione.
 (Gruppo d’impiego 2+)
+1.17
+
+Sottufficiale di professione
+
+21
+
+Suff prof che hanno concluso con successo il Cfo avanz 1 e che sono
+impiegati in qualità di C di settori specialistici, capiclasse in scuole
+per i quadri o in funzioni equipollenti.
+(Gruppo d’impiego 3)
 
 5
 
@@ -323,7 +326,7 @@ d’istruzione.
 
 Numero
 
-1.17
+1.18
 
 Consiglio federale e Amministrazione federale
 
@@ -334,23 +337,12 @@ stipendio
 
 Sottufficiale di professione
 
-21
-
-Suff prof che hanno concluso con successo il Cfo avanz 1 e che sono
-impiegati in qualità di C di settori specialistici, aiuti di comando (aiuto
-cdo) in centri di reclutamento, capiclasse in scuole per i quadri o in
-funzioni equipollenti.
-(Gruppo d’impiego 3)
-1.18
-
-Sottufficiale di professione
-
 22
 
 Suff prof che hanno concluso con successo il Cfo avanz 2 e che sono
-impiegati in qualità di capiclasse presso la SSPE, aiuto cdo di cdt
-scuola, C istruzione specialistica, sost C Basi per il personale militare
-(sost C BPM) o in funzioni equipollenti.
+impiegati in qualità di aiuti di comando (aiuto cdo) di cdt, capiclasse
+presso la SSPE, aiuto cdo di cdt scuola, C istruzione specialistica o in
+funzioni equipollenti.
 (Gruppo d’impiego 4)
 1.19
 
@@ -358,23 +350,18 @@ Sottufficiale di professione
 
 23
 
-Suff prof che hanno concluso con successo il Cfo avanz 2 e che sono
-impiegati in qualità di aiuto cdo livello D, C Gestione degli impieghi e
-delle carriere (GIC), suff prof, Forze terrestri (FT), Forze aeree (FA),
-Base logistica dell’esercito (BLEs), ISQE, Base d’aiuto alla condotta
-(BAC) e cdt FOA, capicorso presso la SSPE o C BPM.
+Suff prof che, prima o dopo aver assunto la funzione, hanno assolto il
+Cfo avanz 3 e che sono impiegati in qualità di aiuto cdo livello D,
+C Gestione degli impieghi e delle carriere (GIC), suff prof, Forze
+terrestri (FT), Forze aeree (FA), Base logistica dell’esercito (BLEs),
+ISQE, Base d’aiuto alla condotta (BAC) e cdt FOA, capicorso presso
+la SSPE, C Basi per il personale militare o in funzioni equipollenti.
 (Gruppo d’impiego 5)
-
-6
-
-O sulla valutazione delle funzioni nel DDPS
-
-172.220.111.343.1
 
 2
 
-Ufficiali di professione specialisti, sottufficiali di professione
-specialisti e soldati di professione
+Ufficiale di professione specialista, sottufficiale di professione
+specialista e soldato di professione
 
 Numero
 
@@ -385,13 +372,12 @@ stipendio
 
 2.1
 
-Ufficiale di professione specialista
+Aspirante ufficiale di professione specialista
 
 10
 
-Aspiranti ufficiali di professione specialisti in possesso di un attestato
-federale di capacità, durante la formazione di base di membro della
-polizia militare.
+Aspiranti ufficiali di professione specialisti durante la formazione
+di base di membro della polizia militare (PM).
 2.2
 
 Ufficiale di professione specialista
@@ -399,266 +385,269 @@ Ufficiale di professione specialista
 15
 
 Ufficiali di professione specialisti (uff prof spec) che hanno concluso
-con successo la formazione di base e che sono impiegati in qualità di
-specialisti in operazioni logistiche (spec log ops) o specialisti in
-operazioni di trasporto (spec trans ops) nel CFS.
-Aspiranti ufficiali di professione specialisti in possesso di un attestato
-federale di capacità, durante l’istruzione di base di membro del
-distaccamento d’esplorazione dell’esercito 10 (DEE 10).
+con successo la formazione di base e che sono impiegati in qualità
+di operatore logistica (log) nel CFS o in funzioni equipollenti.
+Aspiranti ufficiali di professione specialisti durante l’istruzione di
+base di membro del distaccamento d’esplorazione dell’esercito 10
+(DEE 10).
 2.3
 
 Ufficiale di professione specialista
+Uff prof spec che hanno concluso un’istruzione di polizia e che sono
+impiegati in qualità di operatori nel distaccamento speciale della
+polizia militare (DSPM) nel CFS o in funzioni equipollenti.
+
+6
 
 16
 
-Uff prof spec che hanno concluso un’istruzione di polizia nel distaccamento speciale della polizia militare (DSPM).
+O sulla valutazione delle funzioni nel DDPS
+
+Numero
+
 2.4
+
+172.220.111.343.1
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Ufficiale di professione specialista
 
 17
 
 Uff prof spec che hanno concluso con successo l’istruzione di base di
-operatore del DEE 10 o che sono impiegati in qualità di C trans ops
-nel CFS.
+operatore del DEE 10 nel CFS e che sono impiegati in tale funzione o
+in funzioni equipollenti.
 2.5
 
 Ufficiale di professione specialista
 
 18
 
-Uff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza e che sono impiegati in qualità di
-capisezione della polizia militare mobile (caposez PM mob), capigruppo (capogr) nel DSPM, C log ops/sost C supporto nel CFS o di
-insegnanti specialisti nel CFS.
+Uff prof spec in possesso di un’istruzione in materia di sicurezza o
+un’istruzione di polizia oppure un’istruzione speciale nonché di
+conoscenze ampliate e che sono impiegati in qualità di capigruppo
+(capogr) nel CFS o in funzioni equipollenti.
 2.6
 
 Ufficiale di professione specialista
 
 19
 
-Uff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza e che sono impiegati in qualità di
-capi impiego (C impg) dei trasporti di sicurezza.
-
-7
-
-172.220.111.343.1
-
-Numero
-
+Uff prof spec in possesso di un’istruzione in materia di sicurezza o
+di un’istruzione di polizia oppure di un’istruzione speciale e che sono
+impiegati in qualità di C PM trasporti di sicurezza, responsabile
+tecnologia d’informazione di polizia o in funzioni equipollenti.
 2.7
-
-Consiglio federale e Amministrazione federale
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Ufficiale di professione specialista
 
 20
 
-Uff prof spec in possesso di un attestato federale di capacità, di
-un’istruzione in materia di sicurezza e di conoscenze ampliate negli
-ambiti «sicurezza», «polizia» o «eliminazione di munizioni inesplose» (KAMIBES) e che sono impiegati in qualità di C dist KAMIBES,
-caposez o ufficiali d’impiego (uff impg) nel DSPM o caposez nel
-DEE 10.
+Uff prof spec in possesso di un’istruzione in materia di sicurezza
+e di conoscenze ampliate negli ambiti «sicurezza», «polizia»
+o «KAMIBES» e che sono impiegati in qualità di capisezione
+(caposez) o in funzioni equipollenti.
 2.8
 
 Ufficiale di professione specialista
 
 21
 
-Uff prof spec in possesso di un attestato federale di capacità, di
-un’istruzione in materia di sicurezza e di conoscenze ampliate e che
-sono impiegati in qualità di ufficiali operazioni (uff op), ufficiali di
-stato maggiore nello SM CFS o in funzioni equipollenti.
+Uff prof spec in possesso di un’istruzione in materia di sicurezza
+e di conoscenze ampliate e che sono impiegati in qualità di ufficiali
+operazioni (uff op) o in funzioni equipollenti.
 2.9
 
 Ufficiale di professione specialista
 
 22
 
-Uff prof spec in possesso di un attestato federale di capacità,
-un’istruzione in materia di sicurezza e conoscenze ampliate e che sono
-impiegati in qualità di sost cdt/C impg, commissari, uff impg Explosive Ordnance Disposal (EOD)/Peace Support Operation (PSO) o in
-funzioni equipollenti.
+Uff prof spec in possesso di un’istruzione in materia di sicurezza
+e di conoscenze ampliate e che sono impiegati in qualità di sost cdt
+DSPM nel CFS o in funzioni equipollenti.
 2.10
 
 Ufficiale di professione specialista
 
 23
 
-Uff prof spec in possesso di un attestato federale di capacità, di
-un’istruzione in materia di sicurezza e di conoscenze ampliate e che
-sono impiegati in qualità di C Istruzione eliminazione di munizioni
-inesplose e sminamento (KAMIR) o di C Pianificazione dell’impiego
-del personale e personale della truppa.
+Uff prof spec in possesso di un’istruzione in materia di sicurezza
+e di conoscenze ampliate e che sono impiegati in qualità di uff PM
+polizia giudiziaria (pol giudiziaria) o in funzioni equipollenti.
 2.11
 
 Ufficiale di professione specialista
 
 24
 
-Uff prof spec in possesso di un attestato federale di capacità e con
-un’istruzione di polizia o un’istruzione speciale nei settori dello
-sminamento, EOD o PSO e che sono impiegati in qualità di cdt cp,
-C pol giudiziaria mil, cdt del distaccamento del servizio controinformazioni della PM (dist SCINF PM), cdt dist o C EOD/PSO.
-2.12
-
-Ufficiale di professione specialista
-Uff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione di polizia o di un’istruzione speciale e che sono impiegati in qualità di cdt DSPM.
-
-8
-
-25
-
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
-2.13
+Uff prof spec in possesso di un’istruzione di polizia o di un’istruzione
+speciale nei settori dello sminamento, Explosive Ordnance Disposal o
+Peace Support Operation e che sono impiegati in qualità di C cdo
+impg o in funzioni equipollenti.
+7
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
+Numero
 
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
 
-Sottufficiale di professione specialista
+2.12
+
+Ufficiale di professione specialista
+
+25
+
+Uff prof spec in possesso di un’istruzione di polizia o di un’istruzione
+speciale e che sono impiegati in qualità di cdt DSPM nel CFS o in
+funzioni equipollenti.
+2.13
+
+Aspirante sottufficiale di professione specialista
 
 10
 
-Aspiranti sottufficiali di professione specialisti in possesso di un
-attestato federale di capacità, durante l’istruzione di base di membro
-della PM.
+Aspiranti sottufficiali di professione specialisti durante l’istruzione
+di base di membro della PM.
 2.14
 
 Sottufficiale di professione specialista
 
+11
+
+Sottufficiali di professione specialisti (suff prof spec) che sono
+impiegati in qualità di collaboratori specialisti log o in funzioni
+equipollenti.
+2.15
+
+Aspirante sottufficiale di professione specialista
+
 12
 
-Aspiranti sottufficiali di professione specialisti in possesso di un
-attestato federale di capacità, durante l’istruzione di base di membro
-del DEE 10.
-Sottufficiali di professione specialisti (suff prof spec) in possesso di
-un attestato federale di capacità e di un’istruzione in materia di
-sicurezza e che sono impiegati in qualità di PM mob.
-2.15
+Aspiranti sottufficiali di professione specialisti durante l’istruzione
+di base di membro del DEE 10.
+2.16
 
 Sottufficiale di professione specialista
 
 13
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza e che sono impiegati in qualità di
-capi nuclei PM mob.
-2.16
+Suff prof spec in possesso di un’istruzione in materia di sicurezza
+e che sono impiegati in qualità di suff sicurezza PM o in funzioni
+equipollenti.
+2.17
 
 Sottufficiale di professione specialista
 
 14
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza e che sono impiegati in qualità di
-sost capogr PM mob, di incaricati dell’appoggio all’istruzione nelle
-FOA o in funzioni equipollenti.
-2.17
+Suff prof spec in possesso di un’istruzione in materia di sicurezza
+e che sono impiegati in qualità di sost C cani di servizio PM o in
+funzioni equipollenti.
+2.18
 
 Sottufficiale di professione specialista
 
 15
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione di polizia e che sono impiegati in qualità di suff PM,
-spec log ops o spec trans ops nel CFS o in funzioni equipollenti.
+Suff prof spec che hanno concluso con successo l’istruzione di base e
+che sono impiegati in qualità di operatori Log nel CFS o in funzioni
+equipollenti.
 Aspiranti sottufficiali di professione specialisti in possesso di un
-diploma universitario durante l’istruzione di base di membro del DEE
-10.
-2.18
+diploma universitario durante l’istruzione di base di membro del
+DEE 10.
+2.19
 
 Sottufficiale di professione specialista
 
 16
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza o di un’istruzione di polizia
-oppure di un’istruzione speciale e che sono impiegati in qualità di sost
-capoposto (sost C po) PM, capogr PM mob, sottufficiale superiore
-(suff sup) nel DSPM o in funzioni equipollenti.
+Suff prof spec in possesso di un’istruzione in materia di sicurezza o di
+un’istruzione di polizia oppure di un’istruzione speciale e che sono
+impiegati in qualità di operatori nel DSPM nel CFS o in funzioni
+equipollenti.
 
-9
+8
+
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
 
 Numero
-
-2.19
-
-Consiglio federale e Amministrazione federale
 
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
 
+2.20
+
 Sottufficiale di professione specialista
 
 17
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza o di un’istruzione di polizia
-oppure di un’istruzione speciale (protezione delle persone,
-KAMIBES), nonché di conoscenze ampliate e che sono impiegati in
-qualità di sost caposez PM mob, specialista della polizia della circolazione (spec pol circol), specialista KAMIBES, incaricati
-dell’appoggio all’istruzione nelle FOA con FSEA 1, C trans ops nel
-CFS, suff sup soccorritore (soc) nel DSPM o in funzioni equipollenti.
 Suff prof spec che hanno concluso con successo l’istruzione di base di
-operatore del DEE 10.
-2.20
+operatore del DEE 10 e che sono impiegati in tale funzione.
+Suff prof spec in possesso di un’istruzione in materia di sicurezza o di
+un’istruzione di polizia oppure di un’istruzione speciale (protezione
+delle persone, KAMIBES) nonché di conoscenze ampliate e che sono
+impiegati in qualità di operatori o in funzioni equipollenti.
+2.21
 
 Sottufficiale di professione specialista
 
 18
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza o un’istruzione di polizia oppure
-un’istruzione speciale (pronto intervento, KAMIBES), nonché di
-conoscenze ampliate e che sono impiegati in qualità di suff impg PM,
-C po PM, esperti KAMIBES, C log ops/sost C Supporto nel CFS,
-insegnanti specialisti nel CFS o in funzioni equipollenti.
-2.21
+Suff prof spec in possesso di un’istruzione in materia di sicurezza o di
+un’istruzione di polizia oppure di un’istruzione speciale nonché di
+conoscenze ampliate e che sono impiegati in qualità di capogr DSPM
+nel CFS o in funzioni equipollenti.
+2.22
 
 Sottufficiale di professione specialista
 
 19
 
-Suff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione in materia di sicurezza o di un’istruzione di polizia
-oppure di un’istruzione speciale e che sono impiegati in qualità di capi
-dei settori specialistici, C Formazione alla condotta dei quadri subalterni di milizia (FUM) / aiuto cdo dei cdt o in funzioni equipollenti.
-2.22
+Suff prof spec in possesso di un’istruzione in materia di sicurezza o di
+un’istruzione di polizia oppure di un’istruzione speciale e che sono
+impiegati in qualità di suff PM per i trasporti di sicurezza o in funzioni
+equipollenti.
+2.23
+
+Sottufficiale di professione specialista
+
+20
+
+Suff prof spec in possesso di un’istruzione in materia di sicurezza e di
+conoscenze ampliate negli ambiti «sicurezza» o «polizia» e che sono
+impiegati in qualità di caposez nel CFS o in funzioni equipollenti.
+2.24
 
 Sottufficiale di professione specialista
 
 21
 
-Suff prof spec in possesso di un attestato federale di capacità, di
-un’istruzione di polizia e di conoscenze in materia di polizia giudiziaria e che sono impiegati in qualità di suff pol giudiziaria mil o suff
-sup nello SM CFS.
-2.23
+Suff prof spec in possesso di un’istruzione di polizia e di conoscenze
+in materia di polizia giudiziaria e che sono impiegati in qualità di
+suff PM pol giudiziaria o in funzioni equipollenti.
+2.25
 
 Soldato di professione
 
 10
 
-Aspiranti soldati di professione in possesso di un attestato federale di
-capacità, durante l’istruzione di base di membro della polizia militare.
-2.24
+Aspiranti soldati di professione durante l’istruzione di base di membro
+della PM.
+2.26
 
 Soldato di professione
 
@@ -668,11 +657,11 @@ Soldati di professione in possesso di un attestato federale di capacità e
 di conoscenze ampliate e che sono impiegati in qualità di specialisti
 nel campo del materiale e/o delle munizioni.
 
-10
-
-O sulla valutazione delle funzioni nel DDPS
+9
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
 
 3
 
@@ -687,21 +676,21 @@ stipendio
 
 3.1
 
-Pilota militare di professione
+Candidato pilota militare di professione
 
 13
 
 Candidati piloti militari di professione durante l’esame d’idoneità
 aeronautica nella scuola per piloti delle Forze aeree.
-3.1a
+3.2
 
-Pilota militare di professione
+Aspirante pilota militare di professione
 
 15
 
-Aspiranti piloti militari di professione durante la formazione
-di base quale pilota militare di professione.
-3.2
+Aspiranti piloti militari di professione durante la formazione di base
+di pilota militare di professione (pil mil prof).
+3.3
 
 Pilota militare di professione
 
@@ -709,7 +698,7 @@ Pilota militare di professione
 
 Pil mil prof impiegati in qualità di piloti o di istruttori di volo oppure
 in funzioni equipollenti.
-3.3
+3.4
 
 Pilota militare di professione
 
@@ -717,7 +706,7 @@ Pilota militare di professione
 
 Pil mil prof con elevate responsabilità a livello di condotta e che sono
 impiegati in qualità di cdt di squadriglia oppure in funzioni equipollenti.
-3.4
+3.5
 
 Pilota militare di professione
 
@@ -727,7 +716,7 @@ Pil mil prof con elevate responsabilità a livello di condotta o con
 responsabilità specialistiche autonome e che sono impiegati in qualità
 di cdt di squadra, di C servizio specialistico oppure in funzioni
 equipollenti.
-3.5
+3.6
 
 Pilota militare di professione
 
@@ -737,7 +726,7 @@ Pil mil prof con elevate responsabilità a livello di condotta e con
 competenze ampliate, impiegati in qualità di cdt del corso di selezione
 dei piloti/istruzione aeronautica di base, cdt del Servizio di trasporto
 aereo della Confederazione (STAC) oppure in funzioni equipollenti.
-3.6
+3.7
 
 Pilota militare di professione
 
@@ -746,23 +735,9 @@ Pilota militare di professione
 Pil mil prof con elevate responsabilità a livello di condotta, elevate
 responsabilità specialistiche e competenze ampliate e che sono
 impiegati in qualità di C del Corpo degli aviatori di professione delle
-Forze aeree (C CAP FA), C della difesa aerea, C della ricognizione
-aerea, C del trasporto aereo (C TA) oppure in funzioni equipollenti.
-
-11
-
-172.220.111.343.1
-
-Numero
-
-3.7
-
-Consiglio federale e Amministrazione federale
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
+Forze aeree (CAP FA), C della difesa aerea, C della ricognizione
+aerea, C del trasporto aereo oppure in funzioni equipollenti.
+3.8
 
 Pilota militare di professione
 
@@ -771,44 +746,88 @@ Pilota militare di professione
 Pil mil prof con elevate responsabilità a livello di condotta, elevate
 responsabilità specialistiche, competenze ampliate e un ampio settore
 di condotta e che sono impiegati in qualità di cdt della Scuola per
-piloti delle Forze aeree, C Air Traffic Management (C ATM),
-C Pianificazione-progetti-prove (C PPP) oppure in funzioni equipollenti.
-3.8
+piloti delle Forze aeree o in funzioni equipollenti.
+10
 
-Operatore di bordo di professione
+O sulla valutazione delle funzioni nel DDPS
 
-19
+172.220.111.343.1
 
-Operatori di bordo di professione (op bordo prof) impiegati in qualità
-di op bordo prof, operatori FLIR di professione o fotografi di bordo di
-professione.
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
 3.9
 
-Operatore di bordo di professione
+Pilota militare di professione
 
-20
+30
 
-Op bordo prof, operatori FLIR di professione o fotografi di bordo di
-professione i cui compiti comportano esigenze particolarmente
-elevate.
-3.9a
+Pil mil prof con elevate responsabilità a livello di condotta, elevate
+responsabilità specialistiche, competenze ampliate e un ampio settore
+di condotta e che sono impiegati in qualità di C A3/5 SCSM op/pianif
+o in funzioni equipollenti.
+3.10
+
+Pilota militare di professione
+
+31
+
+Pil mil prof con elevate responsabilità a livello di condotta, elevate
+responsabilità specialistiche, competenze ampliate e un ampio settore
+di condotta e che sono impiegati in qualità di C della Centrale operativa FA o in funzioni equipollenti.
+3.11
 
 Operatore di bordo di professione
 
 22
 
-Op bordo prof, operatori FLIR di professione o fotografi di bordo di
-professione che svolgono autonomamente attività particolarmente
-difficili nell’ambito delle Forze aeree.
-3.10
+Operatori di bordo di professione (op bordo prof) impiegati in qualità
+di operatori o in funzioni equipollenti.
+3.12
+
+Operatore di bordo di professione
+
+23
+
+Op bordo prof impiegati come sost C simulatore o in funzioni equipollenti.
+3.13
 
 Operatore di bordo di professione
 
 26
 
-Op bordo prof con elevate responsabilità specialistiche e che sono
-impiegati in qualità di C di un servizio specialistico oppure in funzioni
-equipollenti.
+Op bordo prof con elevate responsabilità a livello di condotta e che
+sono impiegati in qualità di CFO (Chief Flight Operations) o in
+funzioni equipollenti.
+3.14
+
+Operatore di bordo di professione
+
+26
+
+Op bordo prof con elevate responsabilità a livello di condotta o con
+responsabilità specialistiche autonome e che sono impiegati in qualità
+di C servizio specialistico oppure in funzioni equipollenti.
+3.15
+
+Operatore di bordo di professione
+
+28
+
+Op bordo prof con elevate responsabilità a livello di condotta, elevate
+responsabilità specialistiche e competenze ampliate in possesso di
+un’istruzione supplementare / accertamenti delle capacità, che sono
+impiegati in qualità di C ambito o in funzioni equipollenti.
+
+11
+
+172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
 
 4
 
@@ -821,38 +840,24 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
+4.1
+
 Ufficiale a contratto temporaneo
 
 13
 
-4.1
-
 Ufficiali a contratto temporaneo che hanno concluso con successo
 l’istruzione a caposez e che sono impiegati in qualità di sost cdt U,
-caposez o uff subalterno in seno a stati maggiori.
-
-12
-
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
+caposez, quartiermastro o uff subalterno in seno a stati maggiori.
 4.2
-
-172.220.111.343.1
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Ufficiale a contratto temporaneo
 
 15
 
 Ufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a cdt U e che sono impiegati in qualità di uff in seno a stati
-maggiori.
+l’istruzione a cdt U e che sono impiegati in qualità di C o
+sost C centrale di trasporto e in qualità di uff in seno a stati maggiori.
 4.3
 
 Ufficiale a contratto temporaneo
@@ -860,7 +865,8 @@ Ufficiale a contratto temporaneo
 16
 
 Ufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a cdt U e che sono impiegati in quanto tali.
+l’istruzione a cdt U e che sono impiegati in quanto tali o in qualità di
+uff pianificatore impieghi.
 4.4
 
 Ufficiale a contratto temporaneo
@@ -879,9 +885,9 @@ Sottufficiale a contratto temporaneo
 9
 
 Sottufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a capogr (caporale [cpl], sergente [sgt] o sergente capo
-[sgt capo]) e che sono impiegati in qualità di C team, caposett, spec,
-capogr, cdt veic, C sistemi d’arma e apparecchi, sost caposez, capopattuglia (C patt).
+l’istruzione a capogr (caporale, sergente o sergente capo) e che sono
+impiegati in qualità di C team, caposett, spec, capogr, cdt veic,
+capocucina, sost caposez o in funzioni equipollenti.
 4.6
 
 Sottufficiale a contratto temporaneo
@@ -889,10 +895,9 @@ Sottufficiale a contratto temporaneo
 12
 
 Sottufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a sergente maggiore capo (sgtm capo), sergente maggiore
-(sgtm) o furiere (fur) e che sono impiegati in qualità di sergenti
-maggiori d’unità (sgtm U), sottufficiali tecnici oppure in qualità di
-furieri d’unità (fur U).
+l’istruzione a sergente maggiore capo, sergente maggiore o furiere e
+che sono impiegati in qualità di sergenti maggiori d’unità, sottufficiali
+tecnici, furieri d’unità o in funzioni equipollenti.
 4.7
 
 Sottufficiale a contratto temporaneo
@@ -901,6 +906,20 @@ Sottufficiale a contratto temporaneo
 
 Sottufficiali a contratto temporaneo che hanno concluso con successo
 l’istruzione a caposez log e che sono impiegati in quanto tali.
+
+12
+
+O sulla valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
+
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
 4.8
 
 Soldato a contratto temporaneo
@@ -908,14 +927,9 @@ Soldato a contratto temporaneo
 7
 
 Soldati a contratto temporaneo che hanno concluso con successo
-l’istruzione a soldato (soldato [sdt], appuntato [app] o appuntato capo
-[app capo]) e che sono impiegati in diverse funzioni di soldato.
-
-13
-
-172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
+l’istruzione a soldato (soldato, appuntato o appuntato capo) e che sono
+impiegati in qualità di sportivi di punta o in diverse funzioni
+di soldato.
 
 5
 
@@ -930,12 +944,12 @@ stipendio
 
 5.1
 
-Maestro/maestra di guida
+Scuola guida militare
 
 16
 
 Maestri di guida titolari di una licenza federale per maestro conducente e di un’autorizzazione per maestri conducenti e che sono
-impiegati a tempo pieno in qualità di maestri di guida.
+impiegati in qualità di maestri di guida a titolo di attività principale.
 
 6
 
@@ -950,13 +964,13 @@ stipendio
 
 6.1
 
-Infermiere/infermiera
+Infermiere
 
 14
 
 Infermieri dipl. SSS, o con una formazione equivalente, che sono
-impiegati come specialisti in un centro medico o in un’infermeria, ai
-quali sono affidati compiti inerenti alla cura, al trattamento e
+impiegati come specialisti in un centro medico o in un’infermeria,
+ai quali sono affidati compiti inerenti alla cura, al trattamento e
 all’assistenza di pazienti, all’esercizio amministrativo e logistico
 nonché all’istruzione specialistica dei militari della truppa.
 6.2
@@ -969,90 +983,43 @@ Infermieri dipl. SSS, o con una formazione equivalente, che dirigono
 un Centro medico regionale o un’infermeria.
 6.3
 
-Responsabile del Servizio cure di una regione medica militare
+Capo del Servizio cure di una regione medica militare
 
 16
 
 Infermieri dipl. SSS, o con una formazione equivalente, con esperienza di condotta, ai quali compete la responsabilità globale di una
 regione medica militare e che contemporaneamente dirigono un
 Centro medico regionale o un’infermeria.
-6.4
 
-Responsabile del Servizio cure dell’esercito
-Titolare di un Bachelor of Science in cure infermieristiche o di un
-diploma di infermiere/infermiera SSS con esperienza professionale e
-di condotta pluriennale, al quale compete la responsabilità globale
-della concezione, dell’organizzazione e dell’istruzione di un servizio
-cure stazionario e dell’assistenza ambulatoriale dei pazienti in seno
-all’esercito.
-
-14
-
-25
-
-O sulla valutazione delle funzioni nel DDPS
+13
 
 172.220.111.343.1
 
-7
-
-Personale delle piazze di tiro
-
 Numero
+
+6.4
+
+Consiglio federale e Amministrazione federale
 
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
 
-Custode di piazza di tiro
+Capo del Servizio cure dell’esercito
 
-8
+25
 
-7.1
+Infermieri titolari di un Bachelor of Science in cure infermieristiche o
+infermieri dipl. SSS con esperienza professionale e di condotta
+pluriennale determinante per la funzione, ai quali compete la responsabilità globale della concezione, dell’organizzazione e
+dell’istruzione di un servizio cure stazionario e dell’assistenza ambulatoriale dei pazienti in seno all’esercito.
 
-Collaboratori appositamente formati impiegati in una piazza di tiro
-per l’esercizio degli impianti, che eseguono lavori di manutenzione e
-di riparazione e ai quali sono affidati compiti di sicurezza.
-7.2
+14
 
-Capo di piazza di tiro
-
-10
-
-C piazza di tiro nelle piazze d’armi (pz armi) con impianti tecnici
-semplici e prescrizioni semplici concernenti la piazza di tiro, ai quali è
-assegnato personale ausiliario.
-7.3
-
-Capo di piazza di tiro
-
-11
-
-C piazza di tiro nelle pz armi con impianti tecnici semplici e prescrizioni semplici concernenti la piazza di tiro, ai quali è assegnato
-personale ausiliario e i cui compiti presentano esigenze più elevate.
-7.4
-
-Capo di piazza di tiro
-
-12
-
-C piazza di tiro i cui compiti presentano esigenze particolarmente
-elevate, segnatamente:
-– la direzione d’esercizio di una piazza di tiro in una grande pz armi
-con piazze di tiro annesse,
-– la sorveglianza/direzione di servizi di sbarramento presso obiettivi
-situati in zone abitate o in occasione di tiri al di sopra di tali zone,
-– la direzione di un deposito centrale di bersagli, comprese le
-forniture alla truppa nonché la riparazione e la manutenzione del
-materiale.
-
-15
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato 26
 (art. 1)
 
@@ -1087,9 +1054,9 @@ Capopilota collaudatore
 
 27
 
-Capipilota ai quali è assegnata la direzione specialistica, organizzativa e a livello di personale di tutti i piloti collaudatori e che nel
-contempo dirigono uno dei gruppi di piloti collaudatori di elicotteri o
-di aviogetti.
+Capipilota ai quali è assegnata la direzione specialistica, organizzativa
+e a livello di personale di tutti i piloti collaudatori e che nel contempo
+dirigono uno dei gruppi di piloti collaudatori di elicotteri o di aviogetti.
 4
 
 Ingegnere addetto alle prove in volo
@@ -1110,14 +1077,15 @@ ingegneri addetti alle prove in volo.
 
 6
 
-16
+Nuovo testo giusta il n. I dell’O del DDPS del 15 feb. 2019, in vigore il 1° apr. 2019
+(RU 2019 865).
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
-(RU 2015 5043).
-
-O sulla valutazione delle funzioni nel DDPS
+15
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
 Allegato 37
 (art. 1)
 
@@ -1131,43 +1099,34 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
-Cartografo/cartografa
-
-16
-
-Cartografi in possesso di un attestato federale di capacità di cartografo
-o che hanno concluso con successo una formazione equipollente, ai
-quali sono affidati compiti inerenti alla cartografia topografica o
-tematica oppure che nel campo specialistico della cartografia militare
-svolgono lavori cartografici che pongono esigenze più elevate.
-2
-
-Cartografo/cartografa
+Cartografo
 
 18
 
-Cartografi che eseguono compiti difficili nell’ambito della cartografia
-topografica, tematica o militare e che sono impiegati in maniera
-versatile.
-3
+Cartografi in possesso di un attestato federale di capacità di geomatico
+o che hanno concluso con successo una formazione equipollente, ai
+quali sono affidati vari compiti inerenti alla cartografia topografica o
+tematica o che nel campo specialistico della cartografia militare
+svolgono lavori cartografici che pongono esigenze più elevate.
+2
 
-Maestro cartografo/maestra cartografa
+Cartografo
 
 19
 
-Cartografi che eseguono lavori cartografici particolarmente difficili.
+Cartografi di cui al numero 1 con attività comparabili che richiedono
+ampie conoscenze specialistiche.
 
 7
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
-(RU 2015 5043).
+16
 
-17
+Nuovo testo giusta il n. I dell’O del DDPS del 15 feb. 2019, in vigore il 1° apr. 2019
+(RU 2019 865).
+
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato 48
 (art. 1)
 
@@ -1223,14 +1182,14 @@ presso ubicazioni esterne.
 
 8
 
-18
-
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
-O sulla valutazione delle funzioni nel DDPS
+17
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -1276,9 +1235,6 @@ dell’organizzazione e dello sviluppo continuo di ambiti specialistici.
 8
 
 Capo di una sezione
-
-27
-
 Insegnanti che hanno concluso l’istruzione alla condotta e che sono
 inoltre responsabili della condotta integrale di una sezione sul piano
 tecnico, amministrativo, finanziario e del personale. Sono responsabili dell’intera organizzazione tecnica e del coordinamento specialistico nonché dello svolgimento di corsi. In qualità di capiprogetto,
@@ -1289,12 +1245,13 @@ attuale dell’evoluzione dei settori tecnici interni o esterni all’UFPP e
 garantiscono la formazione di base e la formazione continua del
 personale subordinato.
 
-19
+18
+
+27
+
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato 59
 (art. 1)
 
@@ -1347,32 +1304,38 @@ o che assolvono compiti di direzione equivalenti.
 
 9
 
-20
-
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
-O sulla valutazione delle funzioni nel DDPS
-
-172.220.111.343.1
-Allegati 6 a 1010
-
-10
-
-Abrogati dal n. II cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016
-(RU 2015 5043).
-
-21
+19
 
 172.220.111.343.1
 
 Consiglio federale e Amministrazione federale
 
+Allegati 6 a 1010
+
+10
+
+20
+
+Abrogati dal n. II cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016
+(RU 2015 5043).
+
+O sulla valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
 Allegato 1111
 
 11
 
-22
-
 Introdotto dal n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275). Abrogato dal n. II
 cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016 (RU 2015 5043).
+
+21
+
+172.220.111.343.1
+
+22
+
+Consiglio federale e Amministrazione federale
