@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.17"
 title: "Verordnung über das Waldreservat Grand-Paine–Auta-Chia, auf dem Gebiet der Gemeinde Cerniat"
 lang: "de"
-version: "2003-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.17/versions/5358/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.17/versions/5968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6395"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat Grand-Paine–Auta-Chia, auf dem Gebiet der Gemeinde Cerniat
 
-vom 25.11.2003 (Fassung in Kraft getreten am 01.12.2003)
+vom 25.11.2003 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -25,11 +25,11 @@ gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Nat
 
 in Erwägung:
 
-Der Perimeter des Waldreservats Grand-Paine–Auta-Chia auf dem Gebiet der Gemeinde Cerniat umfasst Staatswälder, die Eigentum des Kantons Freiburg, Amt für Wald, Wild und Fischerei, sind. Seine Fläche beträgt 246 Hektaren. Ein Grossteil dieses Waldareals wurde vor mehr als 100 Jahren aufgeforstet. Es ist Lebensraum des Auerhuhns, einer Schirmart vielfältiger und artenreicher Bergwälder.
+Der Perimeter des Waldreservats Grand-Paine–Auta-Chia auf dem Gebiet der Gemeinde Cerniat umfasst Staatswälder, die Eigentum des Kantons Freiburg, Amt für Wald und Natur, sind. Seine Fläche beträgt 246 Hektaren. Ein Grossteil dieses Waldareals wurde vor mehr als 100 Jahren aufgeforstet. Es ist Lebensraum des Auerhuhns, einer Schirmart vielfältiger und artenreicher Bergwälder.
 
 Das Waldreservat Grand-Paine–Auta-Chia ist in 3 Sektoren unterteilt. Der erste umfasst die vom Sturm Lothar vom 26. und 27. Dezember 1999 betroffenen Wälder. Flächen mit geworfenen und liegen gelassenen Bäumen (11 ha) tragen wesentlich zur Diversifizierung dieses Lebensraums bei. Diese Flächen werden sich in den nächsten Jahren ohne menschliches Eingreifen entwickeln können. Der zweite Sektor ist ein Totalreservat, in das der Mensch grundsätzlich nicht eingreift, mit einer Fläche von 62 Hektaren. Die restliche Fläche (173 ha) ist ein Sonderreservat, in dem mit regelmässigen gezielten Eingriffen die biologische Vielfalt erhöht und monotone Bestände gleichartiger Fichten in einen standortgerechten Wald umgewandelt werden sollen.
 
-Gegenwärtig leistet der Bund Finanzhilfen von bis zu 50% der Kosten von Schutz- und Unterhaltsmassnahmen für Waldreservate. Die einmalige Entschädigung für vom Sturm Lothar geworfenes und liegen gelassenes Holz beträgt 73'899 Franken. Diese Entschädigung wird vollumfänglich vom Bund übernommen. Die Entschädigung für den Ertragsausfall während der Dauer, für die der Wald zum Reservat erklärt ist, beträgt 559'286 Franken. Diese Entschädigung wird im Voraus in fünf Raten, die in Abständen von 10 Jahren ausbezahlt werden, geleistet. Die waldbaulichen Eingriffe im Sektor 3 (Sonderreservat) werden jährlich abgerechnet und auf dem dem Bund unterbreiteten Jahresprogramm aufgeführt.
+Gegenwärtig leistet der Bund Finanzhilfen von bis zu 50 % der Kosten von Schutz- und Unterhaltsmassnahmen für Waldreservate. Die einmalige Entschädigung für vom Sturm Lothar geworfenes und liegen gelassenes Holz beträgt 73'899 Franken. Diese Entschädigung wird vollumfänglich vom Bund übernommen. Die Entschädigung für den Ertragsausfall während der Dauer, für die der Wald zum Reservat erklärt ist, beträgt 559'286 Franken. Diese Entschädigung wird im Voraus in fünf Raten, die in Abständen von 10 Jahren ausbezahlt werden, geleistet. Die waldbaulichen Eingriffe im Sektor 3 (Sonderreservat) werden jährlich abgerechnet und auf dem dem Bund unterbreiteten Jahresprogramm aufgeführt.
 
 Die Staatswälder erhalten nur den Anteil des Bundes der oben erwähnten Entschädigungen. Wenn diese Hilfen aufgehoben oder gekürzt würden, müsste das Waldreservat aufgehoben werden, da seine Finanzierung nicht mehr gewährleistet ist.
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Das Gebiet der Gemeinde Cerniat, das innerhalb des Perimeters des am 3. November 2003 vom Bureau Nouvelle Forêt Sàrl, Freiburg, erstellten Plans im Massstab 1:15'000 liegt, wird zum Waldreservat Grand-Paine–Auta-Chia erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Das Waldreservat wird für eine Dauer von 50 Jahren ausgeschieden unter Vorbehalt der Finanzhilfen des Bundes für Schutz- und Unterhaltsmassnahmen für Waldreservate.
 
@@ -58,7 +58,7 @@ beschliesst:
 - a) Eingriffe zum Schutz der Bevölkerung und der unterhalb des Waldes gelegenen Häuser und Einrichtungen gegen Steinschlag, Felssturz und Rutschungen;
 - b) waldbauliche Eingriffe zur Beseitigung von auf Weiden gestürzten Bäumen;
 - c) das Fällen von Bäumen aus Sicherheitsgründen entlang von Fuss- und Wanderwegen;
-- d) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald, Wild und Fischerei angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
+- d) Eingriffe im Falle einer drohenden Massenvermehrung des Borkenkäfers in den angrenzenden Waldbeständen. Diese Eingriffe müssen vom Amt für Wald und Natur angeordnet werden. Das Holz wird liegen gelassen, nachdem es entastet und eventuell entrindet wurde;
 - e) die eventuelle Schaffung eines Lehrpfads oder die Errichtung von Schautafeln zum Waldreservat;
 - f) die Ausübung der Jagd, das Sammeln von Pilzen und das Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
 
@@ -73,11 +73,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 25.11.2003 | Erlass | Grunderlass | 01.12.2003 | 2003_165 |
+| 02.04.2019 | Ingress | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 Abs. 2, d) | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.11.2003 | 01.12.2003 | 2003_165 |
+| Ingress | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 Abs. 2, d) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.97 eingeordnet.
