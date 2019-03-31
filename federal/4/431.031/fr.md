@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20180101-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le numéro d’identification des entreprises
 431.031
 
 (OIDE)
-du 26 janvier 2011 (Etat le 1er janvier 2018)
+du 26 janvier 2011 (Etat le 1er avril 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises
@@ -78,16 +78,13 @@ Statistique
 registre du commerce: registres cantonaux du commerce, registre central de
 l’Office fédéral du registre du commerce;
 
-b.5 registres de branches économiques: registres cantonaux de l’agriculture,
-fichiers de données des services vétérinaires cantonaux, fichiers de données
+b.5 registres de branches économiques: registres cantonaux de l’agriculture, fichiers de données des services vétérinaires cantonaux, fichiers de données
 des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales, registre des professions de la santé NAREG, registres cantonaux des avocats, registres cantonaux des notaires;
 c.
 
-registres des caisses de compensation AVS, registres fiscaux cantonaux,
-registre des assujettis à la TVA;
+registres des caisses de compensation AVS, registres fiscaux cantonaux, registre des assujettis à la TVA;
 
-d.6 autres registres: Registre des entreprises et des établissements de l’OFS,
-fichiers de données de l’Administration fédérale des douanes concernant les
+d.6 autres registres: Registre des entreprises et des établissements de l’OFS, fichiers de données de l’Administration fédérale des douanes concernant les
 entreprises enregistrées sous l’appellation importatrices ou exportatrices,
 système d’information central sur la migration (SYMIC), registres de la
 caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la
@@ -117,7 +114,10 @@ l’art. 3, al. 1, let. c et d.
 3 L’OFS vérifie si les données sont complètes et non redondantes. S’il y a doublon,
 
 l’OFS communique l’IDE existant aux services IDE concernés.
+4 Il peut traiter des données concernant des mutations dans les registres au sens de
 
+l’art. 3, al. 1, si cela est nécessaire pour une identification sans équivoque d’entités
+IDE. Les données du registre des assujettis à la TVA sont accessibles en ligne. Les
 5
 6
 7
@@ -132,6 +132,11 @@ RS 832.20
 
 Numéro d’identification des entreprises. O
 
+431.031
+
+données qui ne sont pas mentionnées à l’art. 9 ne sont pas reprises dans le registre
+IDE.8
+
 Section 2
 
 IDE et ajout IDE
@@ -139,9 +144,6 @@ IDE et ajout IDE
 Art. 5
 
 Structure de l’IDE
-
-431.031
-
 (art. 3, al. 1, let. a, LIDE)
 
 L’IDE se compose:
@@ -166,7 +168,7 @@ Attribution de l’IDE
 2 L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui
 
 a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui
-y sont attachés.8
+y sont attachés.9
 Art. 7
 
 Continuité de l’IDE
@@ -188,6 +190,9 @@ Ajout IDE
 
 1 L’ajout IDE pour le registre du commerce est:
 
+8
+9
+
 a.
 
 «HR» en allemand;
@@ -199,6 +204,17 @@ b.
 c.
 
 «RC» en italien.
+
+Introduit par le ch. II 1 de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 911).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6651).
+
+3
+
+431.031
+
+Statistique
 
 2 L’ajout IDE pour le registre des assujettis à la TVA est:
 
@@ -215,18 +231,6 @@ c.
 «IVA» en italien.
 
 3 L’ajout IDE est postposé à l’IDE.
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6651).
-
-3
-
-431.031
-
-Statistique
-
 4 La gestion de l’ajout IDE dans les fichiers de données des services IDE est facul-
 
 tative.
@@ -234,7 +238,7 @@ tative.
 
 dispositions légales spécifiques.
 
-Section 2a9 Numéro d’identification international unique
+Section 2a10 Numéro d’identification international unique
 Art. 8a
 
 Structure du numéro d’identification international unique
@@ -284,14 +288,7 @@ Coûts
 ment d’un LEI en fonction de la cotisation annuelle qu’il doit à la GLEIF, du
 nombre de demandes d’attribution et de renouvellement d’un LEI et des frais de
 gestion nécessaires au fonctionnement du système.
-2 La somme des montants annuellement perçus par l’OFS, hors taxe sur la valeur
-
-ajoutée, pour l’attribution et le renouvellement des LEI doit être équivalente à la
-somme du montant de la cotisation annuelle due à la GLEIF et des frais nécessaires
-au fonctionnement du système de l’OFS.
-3 L’OFS publie les tarifs sur son site internet.
-
-9
+10
 
 4
 
@@ -300,6 +297,15 @@ Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv.
 
 Numéro d’identification des entreprises. O
 
+431.031
+
+2 La somme des montants annuellement perçus par l’OFS, hors taxe sur la valeur
+
+ajoutée, pour l’attribution et le renouvellement des LEI doit être équivalente à la
+somme du montant de la cotisation annuelle due à la GLEIF et des frais nécessaires
+au fonctionnement du système de l’OFS.
+3 L’OFS publie les tarifs sur son site internet.
+
 Section 3
 
 Registre IDE
@@ -307,10 +313,8 @@ Registre IDE
 Art. 9
 
 Caractères additionnels et caractères système du registre IDE
-
-431.031
-
 (art. 6, al. 2, let. b et c, LIDE)
+
 1 Les caractères additionnels suivants sont gérés dans le registre IDE:
 
 a.
@@ -326,7 +330,7 @@ c.
 
 catégorie d’entité IDE;
 
-d.10 numéros d’identification suivants:
+d.11 numéros d’identification suivants:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numéro D-U-N-S),
 3. Global Location Number (GLN),
@@ -368,7 +372,7 @@ services IDE qui ont communiqué les données de l’entité IDE;
 m. IDE valable en cas de suppression d’un doublon.
 2 Les caractères système suivants sont gérés dans le registre IDE:
 
-10
+11
 
 a.
 
@@ -377,6 +381,15 @@ date de l’inscription au registre IDE;
 b.
 
 IDE et description du service IDE prioritaire pour l’annonce;
+
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
+
+5
+
+431.031
+
+Statistique
 
 c.
 
@@ -398,15 +411,6 @@ service IDE qui a annoncé la radiation d’une entité IDE;
 g.
 
 blocage de l’accès aux données IDE;
-
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
-(RO 2014 3675).
-
-5
-
-431.031
-
-Statistique
 
 h.
 
@@ -465,6 +469,9 @@ Attribution du numéro administratif
 1 Les services IDE suivants peuvent annoncer à l’OFS des entités administratives à
 
 enregistrer dans le registre IDE:
+
+6
+
 a.
 
 l’Administration fédérale des contributions, pour la gestion du registre des
@@ -473,6 +480,10 @@ assujettis à la TVA;
 b.
 
 les caisses de compensation AVS.
+
+Numéro d’identification des entreprises. O
+
+431.031
 
 2 D’autres services IDE peuvent demander à l’OFS d’attribuer des numéros adminis-
 
@@ -487,13 +498,6 @@ Transformation d’une entité administrative en entité IDE
 (art. 4, al. 1, LIDE)
 
 1 Une entité administrative peut être transformée en une entité IDE.
-
-6
-
-Numéro d’identification des entreprises. O
-
-431.031
-
 2 Un IDE formé du préfixe «CHE» et de la partie numérique du numéro administra-
 
 tif utilisé jusque-là lui est alors attribué.
@@ -540,6 +544,12 @@ IDE enregistrées à leur sujet et requérir la rectification de ces dernières.
 2 Elles peuvent aussi demander cette rectification au service IDE prioritaire au sens
 
 de l’art. 3, al. 1.
+7
+
+431.031
+
+Statistique
+
 3 Les entités IDE inscrites au registre du commerce doivent annoncer la rectification
 
 de leurs données au registre cantonal du commerce compétent.
@@ -553,12 +563,6 @@ Droit de consultation des entités IDE
 1 Les entités IDE peuvent accéder à leurs propres données IDE ainsi qu’aux carac-
 
 tères clés des entités IDE au sens de l’art. 11, al. 3, LIDE.
-7
-
-431.031
-
-Statistique
-
 2 Elles peuvent accéder à leurs propres données IDE via un accès Internet sécurisé.
 
 Art. 19
@@ -570,7 +574,7 @@ Droit de consultation des services IDE
 de toutes les entités IDE.
 2 Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données
 
-des entités IDE établies sur son territoire.11
+des entités IDE établies sur son territoire.12
 Art. 20
 
 Communication de l’IDE dans le cadre de requêtes par lots
@@ -594,8 +598,22 @@ dans le cadre de requêtes par lots.
 5 Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est
 
 fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités
-administratives de la Confédération12.
+administratives de la Confédération13.
+
+12
+13
+
+8
+
+Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
+RS 431.09
+
+Numéro d’identification des entreprises. O
+
 Art. 21
+
+431.031
 
 Protection des données
 (art. 13 LIDE)
@@ -609,31 +627,17 @@ sultation de données.
 3 Il veille au respect des dispositions sur la protection des données.
 4 Les données sont transmises conformément aux prescriptions techniques et organisationnelles de la Confédération.
 
-11
-12
-
-8
-
-Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
-(RO 2014 3675).
-RS 431.09
-
-Numéro d’identification des entreprises. O
-
 Art. 22
-
-431.031
 
 Conservation des données des entités IDE et des entités
 administratives radiées
 (art. 12 LIDE)
 
-1 Les
+1 Les données des entités IDE et des entités administratives marquées comme ra-
 
-données des entités IDE et des entités administratives marquées comme
-radiées ne peuvent être conservées que pendant une période de trente ans au maximum à compter de la date de leur radiation. Le droit de consultation des services
-IDE subsiste durant toute la période de conservation.
-
+diées ne peuvent être conservées que pendant une période de trente ans au maximum
+à compter de la date de leur radiation. Le droit de consultation des services IDE
+subsiste durant toute la période de conservation.
 2 L’OFS propose les données prévues pour la destruction aux Archives fédérales et
 
 les détruit ensuite.
@@ -687,6 +691,12 @@ h.
 
 Registre des entreprises et des établissements de l’OFS.
 
+9
+
+431.031
+
+Statistique
+
 2 Les autres services IDE sont tenus d’introduire l’IDE d’ici au 31 décembre 2015.
 3 Tant qu’ils n’ont pas fini d’introduire l’IDE, les services IDE concernés peuvent
 
@@ -699,13 +709,7 @@ Disposition transitoire relative au service de coordination
 Le service de coordination cantonal au sens de l’art. 18 LIDE assume des tâches
 d’information, de coordination et de planification et informe l’OFS de l’état de
 l’introduction.
-
-9
-
-431.031
 Art. 26
-
-Statistique
 
 Dispositions transitoires relatives à la modification du numéro du
 registre du commerce
@@ -738,9 +742,9 @@ Annexe
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-…13
+…14
 
-13
+14
 
 Les mod. peuvent être consultées au RO 2011 533.
 

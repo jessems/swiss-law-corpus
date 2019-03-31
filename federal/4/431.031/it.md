@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20180101-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul numero d’identificazione delle imprese
 431.031
 
 (OIDI)
-del 26 gennaio 2011 (Stato 1° gennaio 2018)
+del 26 gennaio 2011 (Stato 1° aprile 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 giugno 20101 sul numero d’identificazione
@@ -113,10 +113,16 @@ devono essere ripresi nel registro IDI.
 3 L’UST verifica se i dati sono completi e non contengono doppioni. In caso di
 
 doppioni, l’UST comunica l’IDI esistente ai servizi IDI interessati.
+4 Esso può trattare dati relativi a mutazioni nei registri di cui all’articolo 3 capover-
+
+so 1, se ciò è necessario per identificare in modo inequivocabile le unità IDI. I dati
+del registro IVA sono accessibili mediante una procedura di richiamo. I dati che non
+sono menzionati all’articolo 9 non sono iscritti nel registro IDI.8
 
 5
 6
 7
+8
 
 2
 
@@ -125,6 +131,7 @@ Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
 Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
 (RU 2014 3675).
 RS 832.20
+Introdotto dal n. II 1 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
 
 Numero d’identificazione delle imprese. O
 
@@ -156,7 +163,7 @@ Attribuzione dell’IDI
 
 1 L’UST attribuisce l’IDI senza indugio alle nuove unità IDI.
 2 L’UST o un servizio IDI da lui designato comunica all’unità IDI l’IDI che le è
-stato attribuito, la sua rilevanza e i diritti e gli obblighi che ne derivano.8
+stato attribuito, la sua rilevanza e i diritti e gli obblighi che ne derivano.9
 
 Art. 7
 
@@ -207,7 +214,7 @@ c.
 
 3 Il complemento IDI è posposto all’IDI.
 
-8
+9
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6651).
@@ -225,7 +232,7 @@ tiva.
 
 complemento IDI da parte delle unità IDI è facoltativa.
 
-Sezione 2a:9 Numero d’identificazione internazionale unico
+Sezione 2a:10 Numero d’identificazione internazionale unico
 Art. 8a
 
 Struttura del numero d’identificazione internazionale unico
@@ -284,7 +291,7 @@ della quota annuale versata alla GLEIF e dei costi di gestione del sistema.
 
 3 L’UST pubblica le tariffe nel suo sito Internet.
 
-9
+10
 
 4
 
@@ -315,7 +322,7 @@ c.
 
 categoria di unità IDI;
 
-d.10 i seguenti numeri d’identificazione:
+d.11 i seguenti numeri d’identificazione:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numero D-U-N-S),
 3. Global Location Number (GLN),
@@ -356,7 +363,7 @@ servizi IDI che hanno notificato dati sull’unità IDI;
 m. IDI determinante in caso di soppressione di un doppione.
 2 Nel registro IDI sono iscritte le seguenti caratteristiche del sistema:
 
-10
+11
 
 a.
 
@@ -552,7 +559,7 @@ Diritto di consultazione dei servizi IDI
 zionali di tutte le unità IDI.
 2 Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati
 
-delle unità IDI del proprio territorio.11
+delle unità IDI del proprio territorio.12
 Art. 20
 
 Comunicazione dell’IDI in caso di interrogazioni collettive
@@ -574,7 +581,7 @@ camente gli IDI accessibili pubblicamente.
 5 Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi
 
 ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del
-25 giugno 200312 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+25 giugno 200313 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Art. 21
 
 Protezione dei dati
@@ -593,8 +600,8 @@ tate.
 
 della Confederazione.
 
-11
 12
+13
 
 8
 
@@ -710,9 +717,10 @@ Allegato
 (art. 23)
 
 Modifica del diritto vigente
-…13
+Le seguenti ordinanze sono modificate come segue:
+…14
 
-13
+14
 
 Le mod. possono essere consultate alla RU 2011 533.
 
