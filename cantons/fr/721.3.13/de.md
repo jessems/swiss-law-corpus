@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.13"
 title: "Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.13/versions/5354/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.13/versions/6281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6397"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel
 
-vom 07.01.2002 (Fassung in Kraft getreten am 01.01.2003)
+vom 07.01.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -37,9 +37,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Gebiet der Gemeinde Arconciel, das innerhalb des Perimeters des am 23. April 2001 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:5000 liegt, wird zum Totalreservat La Souche erklärt.
+<sup>1</sup> Das Gebiet der Gemeinde Arconciel, das innerhalb des Perimeters des am 23. April 2001 vom Amt für Wald und Natur erstellten Plans im Massstab 1:5000 liegt, wird zum Totalreservat La Souche erklärt.
 
-<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald, Wild und Fischerei eingesehen werden.
+<sup>2</sup> Der Plan des Perimeters ist integrierender Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
 
 <sup>3</sup> Der Dienstbarkeitsvertrag vom 25. Juni 2001 zwischen der Stiftung Altenryf als Eigentümerin des Waldes und der Direktion des Innern und der Landwirtschaft[^2] wird genehmigt.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### Art. 3
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieser Verordnung beauftragt, die rückwirkend auf den 1. Januar 2002 in Kraft gesetzt wird.
+<sup>1</sup> Das Amt für Wald und Natur wird mit dem Vollzug dieser Verordnung beauftragt, die rückwirkend auf den 1. Januar 2002 in Kraft gesetzt wird.
 
 2002_010
 
@@ -66,16 +66,22 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 07.01.2002 | Erlass | Grunderlass | 01.01.2002 | 2002_010 |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.01.2002 | 01.01.2002 | 2002_010 |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.93 eingeordnet.
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
