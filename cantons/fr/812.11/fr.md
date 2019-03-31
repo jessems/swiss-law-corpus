@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "fr"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/5455/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/812.11/versions/5986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les eaux
 
 (RCEaux)
 
-du 21.06.2011 (version entrée en vigueur le 01.05.2016)
+du 21.06.2011 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -391,7 +391,7 @@ Arrête:
 
 <sup>2</sup> Il est chargé de porter assistance en cas de pollution et de conseiller sur les mesures de lutte contre la pollution et les mesures immédiates d'élimination des déchets.
 
-<sup>3</sup> Pour les cas de pollution des eaux où il n'y a pas intervention d'un CR ou d'un corps de sapeurs-pompiers local, le SAPo et le Service des forêts et de la faune définissent les mesures nécessaires.
+<sup>3</sup> Pour les cas de pollution des eaux où il n'y a pas intervention d'un CR ou d'un corps de sapeurs-pompiers local, le SAPo et le Service des forêts et de la nature définissent les mesures nécessaires.
 
 ###### Art. 43 Pollution sur les routes nationales
 
@@ -749,6 +749,7 @@ Arrête:
 | 12.09.2016 | Art. 55 | modifié | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 57 | modifié | 01.05.2016 | 2016_111 |
 | 12.09.2016 | Art. 60 | modifié | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 42 al. 3 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -758,6 +759,7 @@ Arrête:
 | Art. 4 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 5 | abrogé | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 11a | introduit | 15.12.2014 | 01.01.2015 | 2014_110 |
+| Art. 42 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 48 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 52 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 55 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
