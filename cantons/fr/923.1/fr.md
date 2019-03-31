@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/5828/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.1/versions/6331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la pêche
 
 (LPêche)
 
-du 15.05.1979 (version entrée en vigueur le 01.08.2017)
+du 15.05.1979 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -92,7 +92,7 @@ Décrète:
 
 ###### Art. 7 Service
 
-<sup>1</sup> Le Service des forêts et de la faune (ci-après: le Service) est chargé des tâches directes d'exécution et des interventions techniques en matière de pêche.
+<sup>1</sup> Le Service des forêts et de la nature (ci-après: le Service) est chargé des tâches directes d'exécution et des interventions techniques en matière de pêche.
 
 <sup>2</sup> Il accomplit les tâches spéciales, notamment administratives, que lui confie la Direction.
 
@@ -523,26 +523,19 @@ BL/AGS 1979 f 76 / d 78
 | 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 16 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 29 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 31 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 32 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 42 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 50 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 16 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 29 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 31 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 32 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 50 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 16 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 29 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 31 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 32 | modifié | 01.01.2003 | 2002_120 (f) |
 | 11.12.2002 | Art. 44<sup>bis</sup> | abrogé | 01.01.2003 | 2002_149 |
 | 16.12.2003 | Art. 42 | modifié | 01.01.2004 | 2003_188 |
 | 11.09.2009 | Art. 1 | modifié | 01.01.2010 | 2009_099 |
 | 18.12.2009 | Art. 37 | modifié | 01.01.2011 | 2010_004 |
 | 31.05.2010 | Art. 36 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 49 | modifié | 01.01.2011 | 2010_066 |
-| 15.06.2012 | Art. 12 | modifié | 01.01.2013 | 2012_052 (d) |
+| 15.06.2012 | Art. 12 | modifié | 01.01.2013 | 2012_052 |
 | 12.09.2012 | Art. 6 | modifié | 01.01.2014 | 2012_084 |
 | 12.09.2012 | Art. 8 | modifié | 01.01.2014 | 2012_084 |
 | 12.09.2012 | Art. 9 | modifié | 01.01.2014 | 2012_084 |
@@ -558,6 +551,7 @@ BL/AGS 1979 f 76 / d 78
 | 19.12.2014 | Art. 45e | introduit | 01.07.2015 | 2014_103 |
 | 17.05.2017 | Art. 45 | modifié | 01.08.2017 | 2017_043 |
 | 17.05.2017 | Art. 45a | modifié | 01.08.2017 | 2017_043 |
+| 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -569,21 +563,16 @@ BL/AGS 1979 f 76 / d 78
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | modifié | 23.02.1983 | 01.07.1983 | BL/AGS 1983 f 67 / d 69 |
-| Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 9 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
-| Art. 12 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
-| Art. 16 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 16 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 31 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 31 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 32 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 32 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 12 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 16 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 29 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 31 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 32 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 35a | introduit | 28.03.2014 | 01.07.2014 | 2014_034 |
 | Art. 36 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | modifié | 28.03.2014 | 01.07.2014 | 2014_034 |
@@ -606,7 +595,6 @@ BL/AGS 1979 f 76 / d 78
 | Art. 49 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 49 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 50 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 50 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
 | Art. 50 | modifié | 28.03.2014 | 01.07.2014 | 2014_034 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
