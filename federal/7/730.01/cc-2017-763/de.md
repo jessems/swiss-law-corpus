@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Energieverordnung vom 1. November 2017 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20180101-de-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-763-20190401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 1. November 2017 (Stand am 1. Januar 2018)
+vom 1. November 2017 (Stand am 1. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Energiegesetz vom 30. September 20161 (EnG),
@@ -99,16 +99,12 @@ b.
 
 weder direkt noch indirekt an das Elektrizitätsnetz angeschlossen sind (Inselanlagen);
 
-c.
-
-über eine Anschlussleistung von höchstens 30 kVA verfügen; oder
-
+c.2 über eine wechselstromseitige Nennleistung von höchstens 30 kVA verfügen; oder
 d.
-
-gemäss der Verordnung vom 4. Juli 20072 über den Schutz von Informationen des Bundes klassifiziert sind.
 
 Art. 3
 
+gemäss der Verordnung vom 4. Juli 20073 über den Schutz von Informationen des Bundes klassifiziert sind.
 Entwertung
 
 1 Eigentümerinnen
@@ -139,17 +135,33 @@ stelle die Entwertungen unverzüglich zu melden.
 Art. 4
 1 Die Stromkennzeichnung nach Artikel 9 Absatz 3 Buchstabe b EnG muss jährlich
 
-mittels Herkunftsnachweis vorgenommen werden, und zwar für jede an Endverbraucherinnen und Endverbraucher gelieferte Kilowattstunde.
+mittels Herkunftsnachweis vorgenommen werden, und zwar für jede an Endverbraucherinnen und Endverbraucher gelieferte Kilowattstunde. Bei Eisenbahnen gelten
+für die Stromkennzeichnung die jeweiligen Eisenbahnunternehmen als Endverbraucher.4
 2 Das
 
 stromkennzeichnungspflichtige Unternehmen muss die Kennzeichnung für
 alle seine Endverbraucherinnen und Endverbraucher wie folgt vornehmen:
 a.
 
+2
+3
+4
+
+2
+
 für die gesamthaft an alle seine Endverbraucherinnen und Endverbraucher
 gelieferte Elektrizität (Lieferantenmix); oder
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+SR 510.411
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+
+Energieverordnung
 
 b.
+
+730.01
 
 für jede Endverbraucherin und jeden Endverbraucher einzeln für die an diese
 oder diesen gelieferte Elektrizität (Produktemix).
@@ -157,18 +169,8 @@ oder diesen gelieferte Elektrizität (Produktemix).
 3 Unabhängig von der Art der Kennzeichnung muss es seinen Lieferantenmix und
 
 die gesamthaft an seine Endverbraucherinnen und Endverbraucher gelieferte Menge
-2
-
-2
-
-SR 510.411
-
-Energieverordnung
-
-730.01
-
-Elektrizität bis spätestens zum Ende des folgenden Kalenderjahres veröffentlichen.
-Die Veröffentlichung hat insbesondere über die im Internet von den stromkennzeichnungspflichtigen Unternehmen gemeinsam betriebene, frei zugängliche Adresse «stromkennzeichnung»3 zu erfolgen.
+Elektrizität bis spätestens Ende Juni des folgenden Kalenderjahres veröffentlichen.
+Die Veröffentlichung hat insbesondere über die im Internet von den stromkennzeichnungspflichtigen Unternehmen gemeinsam betriebene, frei zugängliche Adresse www.stromkennzeichnung.ch zu erfolgen.5
 4 Wer weniger als 500 MWh pro Jahr an Endverbraucherinnen und Endverbraucher
 
 liefert, ist von der Pflicht zur Veröffentlichung der Stromkennzeichnung befreit.
@@ -212,27 +214,26 @@ Meldepflicht
 Die Netzbetreiber müssen der Vollzugsstelle vierteljährlich die Menge Elektrizität
 nach Artikel 19 Absatz 1 EnG melden, die eine Produzentin oder ein Produzent in
 einer Anlage produziert, die:
-
-3
-4
-
 a.
 
-weder über ein intelligentes Messsystem nach Artikel 8a der Stromversorgungsverordnung vom 14. März 20084 (StromVV) verfügt; noch
+5
+6
 
-b.
+weder über ein intelligentes Messsystem nach Artikel 8a der Stromversorgungsverordnung vom 14. März 20086 (StromVV) verfügt; noch
 
-über eine Lastgangmessung mit automatischer Datenübermittlung nach Artikel 8 Absatz 5 der Stromversorgungsverordnung in der Fassung vom
-1. März 2008 verfügt.
-
-www.stromkennzeichnung.ch
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
 SR 734.71
 
 3
 
 730.01
+b.
 
 Energie im Allgemeinen
+
+über eine Lastgangmessung mit automatischer Datenübermittlung nach Artikel 8 Absatz 5 der Stromversorgungsverordnung in der Fassung vom
+1. März 2008 verfügt.
 
 3. Kapitel: Guichet unique und nationales Interesse
 1. Abschnitt: Guichet unique
@@ -288,20 +289,22 @@ Windkraftanlagen von nationalem Interesse
 
 1 Für die Beurteilung, ob eine Windkraftanlage von nationalem Interesse ist, können
 
-mehrere Anlagen gemeinsam berücksichtigt werden, wenn sie in einer nahen räumlichen und gemeinsamen Anordnung (Windpark) stehen. Diese Anordnung ist
-gegeben, wenn:
-a.
+mehrere Anlagen gemeinsam berücksichtigt werden, wenn sie in einer nahen räum-
 
 4
+
+Energieverordnung
+
+730.01
+
+lichen und gemeinsamen Anordnung (Windpark) stehen. Diese Anordnung ist
+gegeben, wenn:
+a.
 
 die Anlagen innerhalb des gleichen, im kantonalen Richtplan festgelegten
 Windenergiegebiets liegen; oder
 
-Energieverordnung
-
 b.
-
-730.01
 
 für die Anlagen ein gemeinsamer Umweltverträglichkeitsbericht erstellt
 wird.
@@ -350,7 +353,18 @@ nahmen zu ergreifen, um störende technische Einwirkungen auf den Netzanschlussp
 
 anlage mit dem technisch und wirtschaftlich günstigsten Netzanschlusspunkt so zu
 verbinden, dass die Einspeisung und der Bezug von Energie sichergestellt sind. Die
-Produzentin oder der Produzent trägt die Kosten für die Erstellung der dazu notwendigen Erschliessungsleitungen bis zum Netzanschlusspunkt sowie allfällig notwendige Transformationskosten. Die Vergütung der Kosten für notwendige Netzverstärkungen richtet sich nach Artikel 22 Absatz 3 StromVV5.
+Produzentin oder der Produzent trägt die Kosten für die Erstellung der dazu notwendigen Erschliessungsleitungen bis zum Netzanschlusspunkt sowie allfällig notwendige Transformationskosten. Die Vergütung der Kosten für notwendige Netzverstärkungen richtet sich nach Artikel 22 Absatz 3 StromVV7.
+
+7
+
+SR 734.71
+
+5
+
+730.01
+
+Energie im Allgemeinen
+
 Art. 11
 
 Abzunehmende und zu vergütende Elektrizität
@@ -359,17 +373,8 @@ Abzunehmende und zu vergütende Elektrizität
 
 a.
 
-5
-
 einer Produzentin oder einem Produzenten, die oder der einen Teil der produzierten Elektrizität am Ort der Produktion (Art. 14) selber verbraucht oder
 dort einem oder mehreren Dritten zum Verbrauch überlässt (Eigenverbrauch): die dem Netzbetreiber angebotene Überschussproduktion;
-SR 734.71
-
-5
-
-730.01
-
-Energie im Allgemeinen
 
 b.
 
@@ -416,19 +421,12 @@ strom-Spitzenleistung des Solarstromgenerators.
 2 Die Leistung einer Wasserkraftanlage bezieht sich auf die mittlere mechanische
 
 Bruttoleistung. Für deren Berechnung gilt Artikel 51 des Wasserrechtsgesetzes vom
-22. Dezember 19166.
+22. Dezember 19168.
 3 Die Leistung von Biomasse-, Windenergie- und Geothermieanlagen bemisst sich
 
 nach der Nennleistung des Stromgenerators.
 
-2. Abschnitt: Eigenverbrauch
-Art. 14
-
-Ort der Produktion
-
-1 Als Ort der Produktion gilt das Grundstück, auf dem die Produktionsanlage liegt.
-
-6
+8
 
 6
 
@@ -438,20 +436,38 @@ Energieverordnung
 
 730.01
 
+2. Abschnitt: Eigenverbrauch
+Art. 14
+
+Ort der Produktion
+
+1 Als Ort der Produktion gilt das Grundstück, auf dem die Produktionsanlage liegt.
 2 Als Ort der Produktion gelten ebenfalls zusammenhängende Grundstücke, von
 
 denen mindestens eines an das Grundstück grenzt, auf dem die Produktionsanlage
-liegt.
+liegt. Grundstücke, die einzig durch eine Strasse, ein Eisenbahntrassee oder ein
+Fliessgewässer voneinander getrennt sind, gelten unter Vorbehalt der Zustimmung
+der jeweiligen Grundeigentümerin oder des jeweiligen Grundeigentümers ebenfalls
+als zusammenhängend.9
 3 Als am Ort der Produktion selber verbraucht gilt nur die Elektrizität, die zwischen
 
 der Produktionsanlage und dem Verbrauch das Verteilnetz des Netzbetreibers nicht
 in Anspruch genommen hat.
-Art. 15
+Art. 1510
 
-Voraussetzung für den Zusammenschluss zum Eigenverbrauch
+Voraussetzung für den Zusammenschluss zum Eigenverbrauchauch
 
-Der Zusammenschluss zum Eigenverbrauch ist zulässig, sofern die Produktionsleistung der Anlage oder der Anlagen bei mindestens 10 Prozent der Anschlussleistung
-des Zusammenschlusses liegt.
+1 Der Zusammenschluss zum Eigenverbrauch ist zulässig, sofern die Produktions-
+
+leistung der Anlage oder der Anlagen bei mindestens 10 Prozent der Anschlussleistung des Zusammenschlusses liegt.
+2 Anlagen, die während höchstens 500 Stunden pro Jahr betrieben werden, werden
+
+für die Bestimmung der Produktionsleistung nicht berücksichtigt.
+3 Erfüllt ein Zusammenschluss zum Eigenverbrauch die Voraussetzung nach Ab-
+
+satz 1 in einem späteren Zeitpunkt nicht mehr, so kann er nur dann weitergeführt
+werden, wenn die Gründe für die Veränderung bei den bestehenden Teilnehmern
+eingetreten sind.
 Art. 16
 
 Teilnahme von Mieterinnen und Mietern und Pächterinnen und
@@ -459,32 +475,47 @@ Pächtern am Zusammenschluss
 
 1 Die Grundeigentümerin oder der Grundeigentümer stellt den einzelnen Mieterin-
 
-nen und Mietern und Pächterinnen und Pächtern für die intern produzierte und
-extern bezogene Elektrizität die folgenden, tatsächlich angefallenen Kosten abzüglich der Erlöse aus der eingespeisten Elektrizität verbrauchsabhängig in Rechnung:
+nen und Mietern und Pächterinnen und Pächtern folgende Kosten abzüglich der
+Erlöse aus der eingespeisten Elektrizität in Rechnung:
+
+9
+10
+
 a.
 
-die anrechenbaren Kapitalkosten der Anlage;
+für die intern produzierte Elektrizität:
+1. die anrechenbaren Kapitalkosten der Anlage,
+2. die Kosten für den Betrieb und den Unterhalt der Anlage;
 
 b.
 
-die Kosten für den Betrieb und den Unterhalt der Anlage;
-
-c.
-
 die Kosten für die extern bezogene Elektrizität; und
 
-d.
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+
+7
+
+730.01
+c.
+
+Energie im Allgemeinen
 
 die Kosten für die interne Messung, Datenbereitstellung, Verwaltung und
-Abrechnung.
+Abrechnung.11
 
+1bis Die Kosten nach Absatz 1 Buchstaben a und b werden verbrauchsabhängig in
+Rechnung gestellt, diejenigen nach Absatz 1 Buchstabe c können verbrauchsabhängig oder zu gleichen Teilen in Rechnung gestellt werden.12
 2 Die anrechenbaren Kapitalkosten dürfen den angemessenen Satz für Verzinsung
 
 und Amortisation der Investition nicht überschreiten.
-3 Für die intern produzierte und verbrauchte Elektrizität darf pro Kilowattstunde
+3 Den Mieterinnen und Mietern darf für die internen Kosten nach Absatz 1 Buch-
 
-nicht mehr in Rechnung gestellt werden, als die Kosten des extern bezogenen
-Stromprodukts pro Kilowattstunde betragen.
+staben a und c nicht mehr in Rechnung gestellt werden, als die Kosten des extern
+bezogenen Stromprodukts pro Kilowattstunde betragen. Sind diese internen Kosten
+tiefer als die Kosten des extern bezogenen Stromprodukts, so kann die Grundeigentümerin oder der Grundeigentümer den Mieterinnen und Mietern zusätzlich höchstens die Hälfte der erzielten Einsparung in Rechnung stellen.13
 4 Beim Zusammenschluss zum Eigenverbrauch ist mindestens schriftlich festzuhal-
 
 ten:
@@ -509,12 +540,7 @@ a.
 sie Anspruch auf Netzzugang (Art. 17 Abs. 3 EnG) haben und diesen für
 sich geltend machen wollen; oder
 
-7
-
-730.01
 b.
-
-Energie im Allgemeinen
 
 die Grundeigentümerin oder der Grundeigentümer entweder die angemessene Versorgung mit Elektrizität nicht gewährleisten kann oder die Vorgaben
 der Absätze 1–3 nicht einhält.
@@ -526,8 +552,28 @@ te im Voraus schriftlich und begründet mitzuteilen.
 
 rinnen und Mietern und Pächterinnen und Pächtern zuständig sind, sind von der
 Pflicht, die Tarife zu veröffentlichen und eine Kostenträgerrechnung nach Artikel 4
-StromVV7 zu führen, befreit.
+StromVV14 zu führen, befreit.
+
+11
+12
+13
+14
+
+8
+
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+SR 734.71
+
+Energieverordnung
+
 Art. 17
+
+730.01
 
 Einsatz von Stromspeichern bei Zusammenschlüssen
 zum Eigenverbrauch
@@ -544,7 +590,7 @@ in das Verteilnetz einspeisen, müssen nicht separat gemessen werden.
 4 Der
 
 Netzbetreiber hat die Messgeräte am Messpunkt nach Artikel 2 Absatz 1
-Buchstabe c StromVV8 saldierend über alle Phasen zu betreiben.
+Buchstabe c StromVV15 saldierend über alle Phasen zu betreiben.
 
 Art. 18
 
@@ -565,32 +611,34 @@ die Auflösung eines Zusammenschlusses;
 
 c.
 
-den Einsatz eines Speichers und dessen Verwendungsart.
+den Einsatz eines Speichers und dessen Verwendungsart;
 
+d.16 die Unterschreitung des Wertes nach Artikel 15 Absatz 1.
 2 Grundeigentümerinnen und Grundeigentümer haben eine allfällige Beendigung der
 
 Teilnahme einer Mieterin oder eines Mieters oder einer Pächterin oder eines Pächters am Zusammenschluss dem Netzbetreiber unverzüglich mitzuteilen. Der Netzbetreiber hat die betreffenden Mieterinnen und Mieter und Pächterinnen und Pächter
-innert drei Monaten in die Grundversorgung nach Artikel 6 oder 7 des Stromversorgungsgesetzes vom 23. März 20079 (StromVG) aufzunehmen.
+innert drei Monaten in die Grundversorgung nach Artikel 6 oder 7 des Stromversorgungsgesetzes vom 23. März 200717 (StromVG) aufzunehmen.
 3 Ist die Grundeigentümerin oder der Grundeigentümer nicht in der Lage, die Mit-
 
 glieder und Teilnehmerinnen und Teilnehmer des Zusammenschlusses mit Elektrizität zu versorgen, so hat der Netzbetreiber die Versorgung umgehend sicherzustellen.
-7
-8
-9
-
-8
-
-SR 734.71
-SR 734.71
-SR 734.7
-
-Energieverordnung
-
-730.01
-
 4 Die dem Netzbetreiber aufgrund der Absätze 2 und 3 anfallenden Kosten hat die
 
 Grundeigentümerin oder der Grundeigentümer zu tragen.
+
+15
+16
+17
+
+SR 734.71
+Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+SR 734.7
+
+9
+
+730.01
+
+Energie im Allgemeinen
 
 5. Kapitel:
 Wettbewerbliche Ausschreibungen für Effizienzmassnahmen,
@@ -646,16 +694,16 @@ wird entweder kein oder nur ein anteiliger Förderbeitrag ausbezahlt.
 länger dauernden Projekten und Programmen können Zahlungen geleistet
 werden, bevor die Massnahmen vollständig umgesetzt sind, wenn im Voraus festgelegte Zwischenziele erreicht werden. Wird ein Zwischenziel nicht erreicht, so können weitere Förderbeiträge verweigert werden.
 
-9
-
-730.01
-
-Energie im Allgemeinen
-
 3 Werden die Massnahmen nach erfolgter Zahlung nicht vollständig umgesetzt oder
 
 stellt sich die Umsetzung als mangelhaft heraus, so kann das BFE den Förderbeitrag
 ganz oder im Verhältnis der angestrebten zu den tatsächlich erzielten Stromeinsparungen zurückfordern.
+10
+
+Energieverordnung
+
+730.01
+
 4 Wer einen Förderbeitrag zugesprochen erhalten hat, muss dem BFE und den mit
 
 dem Vollzug beauftragten Dritten die zur Überprüfung des Stromeffizienzgewinns
@@ -711,17 +759,16 @@ gremium aus bis zu sechs Fachleuten bei. Daneben kann der Standortkanton eine
 Vertreterin oder einen Vertreter in das Expertengremium entsenden.
 2 Das Expertengremium begutachtet die Gesuche und gibt zuhanden des BFE eine
 Empfehlung für die Beurteilung des Projekts ab. Bei der Empfehlung zuhanden des
-
-10
-
-Energieverordnung
-
-730.01
-
 BFE hat die Kantonsvertreterin oder der Kantonsvertreter keine Stimme. Das Expertengremium kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
 3 Das Verfahren richtet sich für die Geothermie-Erkundungsbeiträge nach Anhang 1
 
 Ziffern 3 und 4 und für die Geothermie-Garantie nach Anhang 2 Ziffer 3.
+11
+
+730.01
+
+Energie im Allgemeinen
+
 4 Sind die Voraussetzungen für die Leistung eines Geothermie-Erkundungsbeitrags
 
 oder einer Geothermie-Garantie gegeben, so schliesst der Bund mit der Gesuchstellerin oder dem Gesuchsteller einen verwaltungsrechtlichen Vertrag ab. Darin sind
@@ -762,7 +809,7 @@ Rückforderung
 1 Für
 
 die Rückforderung der Erkundungsbeiträge und der Geothermie-Garantien
-sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 199010 (SuG)
+sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 199018 (SuG)
 sinngemäss anwendbar.
 
 2 Das BFE kann zudem Erkundungsbeiträge zurückfordern, wenn mit dem Betrieb
@@ -776,15 +823,9 @@ BFE die anteilsmässige oder vollständige Rückzahlung der ausbezahlten Erkundu
 
 mieren über:
 
-10
+18
 
-SR 616.1
-
-11
-
-730.01
-
-Energie im Allgemeinen
+12
 
 a.
 
@@ -798,6 +839,12 @@ c.
 
 allfällige Gewinne und deren Umfang.
 
+SR 616.1
+
+Energieverordnung
+
+730.01
+
 3. Abschnitt:
 Entschädigung für Sanierungsmassnahmen bei Wasserkraftanlagen
 Art. 28
@@ -806,10 +853,10 @@ Gesuch
 
 1 Der Inhaber einer Wasserkraftanlage kann für Massnahmen nach Artikel 83a des
 
-Gewässerschutzgesetzes vom 24. Januar 199111 (GSchG) oder nach Artikel 10 des
-Fischereigesetzes vom 21. Juni 199112 (BGF) bei der zuständigen kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
+Gewässerschutzgesetzes vom 24. Januar 199119 (GSchG) oder nach Artikel 10 des
+Fischereigesetzes vom 21. Juni 199120 (BGF) bei der zuständigen kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
 2 Das Gesuch ist einzureichen, bevor mit dem Bau begonnen wird oder grössere
-Anschaffungen getätigt werden (Art. 26 Abs. 1 SuG13).
+Anschaffungen getätigt werden (Art. 26 Abs. 1 SuG21).
 3 Die Anforderungen an das Gesuch richten sich nach Anhang 3 Ziffer 1.
 
 Art. 29
@@ -857,20 +904,6 @@ Zusicherung der Entschädigung
 1 Das BAFU beurteilt das Gesuch gemäss den Kriterien nach Anhang 3 Ziffern 2
 
 und 3 und stimmt seine Beurteilung mit der kantonalen Behörde ab.
-11
-12
-13
-
-12
-
-SR 814.20
-SR 923.0
-SR 616.1
-
-Energieverordnung
-
-730.01
-
 2 Sind die Entschädigungsvoraussetzungen erfüllt, so sichert das BAFU dem Inhaber
 
 der Wasserkraftanlage die Entschädigung zu und legt die voraussichtliche Höhe der
@@ -878,6 +911,20 @@ Entschädigung fest.
 3 Stellt der Inhaber der Wasserkraftanlage nach der Zusicherung fest, dass Mehrkos-
 
 ten anfallen, so meldet er dies unverzüglich der kantonalen Behörde und dem
+19
+20
+21
+
+SR 814.20
+SR 923.0
+SR 616.1
+
+13
+
+730.01
+
+Energie im Allgemeinen
+
 BAFU. Sind die Mehrkosten wesentlich, so ist das Verfahren gemäss den Absätzen 1 und 2 sinngemäss anwendbar.
 Art. 31
 
@@ -929,16 +976,17 @@ Art. 34
 
 Anwendbarkeit des Subventionsgesetzes
 
-Im Übrigen ist das 3. Kapitel des SuG14 sinngemäss anwendbar.
+Im Übrigen ist das 3. Kapitel des SuG22 sinngemäss anwendbar.
+
+22
+
 14
 
 SR 616.1
 
-13
+Energieverordnung
 
 730.01
-
-Energie im Allgemeinen
 
 6. Kapitel: Netzzuschlag
 1. Abschnitt: Erhebung und Verwendung
@@ -947,9 +995,11 @@ Art. 35
 Erhebung
 
 1 Der Netzzuschlag beträgt 2,3 Rappen/kWh.
-2 Die Vollzugsstelle erhebt den Netzzuschlag mindestens vierteljährlich und legt ihn
+2 Die Vollzugsstelle stellt den Netzzuschlag den Netzbetreibern und den am Über-
 
-unverzüglich in den Netzzuschlagsfonds ein.
+tragungsnetz direkt angeschlossenen Endverbrauchern entsprechend der von den
+Endverbrauchern bezogenen elektrischen Energie mindestens vierteljährlich in
+Rechnung und legt ihn unverzüglich in den Netzzuschlagsfonds ein.23
 3 Ergibt sich aufgrund der Regelung von Artikel 38 EnG eine Änderung des Mittel-
 
 bedarfs von mindestens 0,05 Rappen/kWh, so stellt das UVEK dem Bundesrat
@@ -984,20 +1034,24 @@ Anspruchsberechtigung
 
 die Rückerstattung des Netzzuschlags beantragt werden kann, sind in Anhang 4
 aufgeführt. Das UVEK kann diesen Anhang anpassen.
+
+23
+
+Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+
+15
+
+730.01
 Art. 38
+
+Energie im Allgemeinen
 
 Massgeblicher Zeitraum
 
 Ob eine Endverbraucherin oder ein Endverbraucher Anspruch auf Rückerstattung
 hat oder nicht, beurteilt sich jeweils in Bezug auf ein volles abgeschlossenes Geschäftsjahr.
-
-14
-
-Energieverordnung
-
 Art. 39
-
-730.01
 
 Zielvereinbarung
 
@@ -1053,7 +1107,14 @@ warum dieses Ziel nicht erreicht wurde.
 3 Das BFE kann weitere Angaben verlangen, soweit es diese für die Überprüfung der
 
 Einhaltung der Zielvereinbarung benötigt.
+
+16
+
+Energieverordnung
+
 Art. 41
+
+730.01
 
 Anpassung der Zielvereinbarung
 
@@ -1066,12 +1127,8 @@ a.
 
 die Energieeffizienz der Endverbraucherin oder des Endverbrauchers um
 mindestens 10 Prozent unter oder über dem für das betreffende Jahr festgelegten Energieeffizienzziel liegt; und
-15
 
-730.01
 b.
-
-Energie im Allgemeinen
 
 die Abweichung vom Energieeffizienzziel darauf zurückzuführen ist, dass
 sich Tatsachen, auf deren Basis die Zielvereinbarung erstellt wurde, wesentlich geändert haben und die Änderung nicht bloss vorübergehender Natur ist,
@@ -1126,6 +1183,12 @@ b.
 
 den dafür entrichteten Netzzuschlag.
 
+17
+
+730.01
+
+Energie im Allgemeinen
+
 4 Das BFE kann zusätzlich zu den Nachweisen und Unterlagen nach den Absätzen 2
 
 und 3 weitere Nachweise und Unterlagen verlangen.
@@ -1135,21 +1198,11 @@ Bruttowertschöpfung
 
 1 Die Bruttowertschöpfung ist auf der Grundlage der ordentlich geprüften Jahres-
 
-rechnung des nach Artikel 957 Absatz 1 des Obligationenrechts15 (OR) zur Buch15
-
-16
-
-SR 220
-
-Energieverordnung
-
-730.01
-
-führung und Rechnungslegung verpflichteten Unternehmens zu ermitteln. Sie berechnet sich nach Anhang 5 Ziffer 1.
+rechnung des nach Artikel 957 Absatz 1 des Obligationenrechts24 (OR) zur Buchführung und Rechnungslegung verpflichteten Unternehmens zu ermitteln. Sie berechnet sich nach Anhang 5 Ziffer 1.
 2 Sofern nach Artikel 962 OR für ein Unternehmen eine Pflicht zur Erstellung eines
 Abschlusses nach einem anerkannten Standard zur Rechnungslegung besteht, ist die
 Bruttowertschöpfung auf der Grundlage dieses Abschlusses zu ermitteln. Zusätzlich
-ist eine Bestätigung durch eine zugelassene Revisionsexpertin oder einen zugelassenen Revisionsexperten nach Artikel 4 des Revisionsaufsichtsgesetzes vom 16. Dezember 200516 einzureichen, dass die Bruttowertschöpfung richtig berechnet wurde.
+ist eine Bestätigung durch eine zugelassene Revisionsexpertin oder einen zugelassenen Revisionsexperten nach Artikel 4 des Revisionsaufsichtsgesetzes vom 16. Dezember 200525 einzureichen, dass die Bruttowertschöpfung richtig berechnet wurde.
 3 Bei Unternehmen, die nicht der ordentlichen Revision nach Artikel 727 Absatz 1
 
 OR unterliegen, kann die Bruttowertschöpfung auf der Grundlage der amtlichen
@@ -1181,6 +1234,19 @@ Prüfung des Gesuchs
 1 Das BFE entscheidet über den Anspruch auf Rückerstattung gestützt auf das Ge-
 
 such um Rückerstattung und den Bericht, der über die Umsetzung der Zielvereinbarung Auskunft gibt.
+
+24
+25
+
+18
+
+SR 220
+SR 221.302
+
+Energieverordnung
+
+730.01
+
 2 Liegt dem BFE noch kein Bericht vor, der über das volle Geschäftsjahr Auskunft
 
 gibt, und zeichnet sich ab, dass die Einhaltung der Zielvereinbarung gefährdet ist, so
@@ -1193,16 +1259,6 @@ Jährliche Auszahlung
 1 Heisst das BFE das Gesuch um Rückerstattung gut, so legt es den Rückerstat-
 
 tungsbetrag unter Abzug allfälliger monatlicher Auszahlungen fest.
-16
-
-SR 221.302
-
-17
-
-730.01
-
-Energie im Allgemeinen
-
 2 Bei teilweiser Rückerstattung richtet sich die Berechnung des Betrags nach An-
 
 hang 6 Ziffer 1.
@@ -1255,6 +1311,13 @@ Rückzahlung unberechtigterweise erhaltener Rückerstattungsbeträge
 viel ausbezahlt oder hat sie oder er den Mindestbetrag nach Artikel 40 Buchstabe d
 EnG nicht erreicht, so hat sie oder er die für das betreffende Geschäftsjahr zu viel
 ausbezahlten Rückerstattungsbeträge zurückzubezahlen.
+
+19
+
+730.01
+
+Energie im Allgemeinen
+
 2 Hält die Endverbraucherin oder der Endverbraucher die Zielvereinbarung nicht
 
 vollständig ein, so hat sie oder er sämtliche während der Laufzeit der Zielvereinbarung ausbezahlten Rückerstattungsbeträge zurückzubezahlen (Art. 41 Abs. 3 EnG).
@@ -1266,12 +1329,6 @@ Art. 49
 Beizug Dritter
 
 1 Das BFE kann Dritte namentlich mit den folgenden Aufgaben beauftragen:
-
-18
-
-Energieverordnung
-
-730.01
 
 a.
 
@@ -1325,6 +1382,12 @@ Unternehmen
 Vollzugs der Vorschriften des Bundes über Zielvereinbarungen als auch im Rahmen
 des Vollzugs kantonaler Vorschriften über Zielvereinbarungen mit Grossverbrauchern nach Artikel 46 Absatz 3 EnG verwendet werden, zieht der Bund die Kantone
 bei der Erarbeitung der generellen Anforderungen mit ein.
+20
+
+Energieverordnung
+
+730.01
+
 2 Wer eine solche Zielvereinbarung verwenden will, erarbeitet zusammen mit einem
 nach Artikel 49 Absatz 1 Buchstabe a beauftragten Dritten einen entsprechenden
 Vorschlag und reicht diesen dem BFE zur Prüfung ein. Für die Überprüfung der
@@ -1334,12 +1397,6 @@ Einhaltung der Zielvereinbarung ist das BFE zuständig.
 wenn die Zielvereinbarung ausschliesslich für den Vollzug der kantonalen Vorschriften über Zielvereinbarungen mit Grossverbrauchern nach Artikel 46 Absatz 3
 EnG verwendet wird.
 4 Es kann Dritte mit den Aufgaben nach Absatz 2 beauftragen.
-
-19
-
-730.01
-
-Energie im Allgemeinen
 
 8. Kapitel: Förderung
 1. Abschnitt: Massnahmen
@@ -1391,7 +1448,7 @@ Beiträge an Veranstaltungen der Kantone und Gemeinden oder Organisationen;
 
 b.
 
-Veranstaltungen, die das BFE durchführt.
+Veranstaltungen, die das BFE durchführt.
 
 2 Er kann in Zusammenarbeit mit den Kantonen sowie mit Verbänden und Bildungs-
 
@@ -1408,7 +1465,12 @@ c.
 
 die Weiterbildung von Lehrkräften;
 
+21
+
+730.01
 d.
+
+Energie im Allgemeinen
 
 die Entwicklung und den Unterhalt eines Informationssystems.
 
@@ -1423,20 +1485,11 @@ Demonstrationsprojekte
 
 a.
 
-20
-
 Pilotanlagen und -projekte, die:
 1. der technischen Erprobung von Energiesystemen, -methoden oder -konzepten dienen, und
-
-Energieverordnung
-
-2.
+2. in einem Massstab realisiert werden, der die Bestimmung wissenschaftlicher, technischer, wirtschaftlicher und gesellschaftlicher Daten erlaubt;
 
 b.
-
-730.01
-
-in einem Massstab realisiert werden, der die Bestimmung wissenschaftlicher, technischer, wirtschaftlicher und gesellschaftlicher Daten erlaubt;
 
 Demonstrationsanlagen und -projekte, die:
 1. dem Nachweis der Funktionstüchtigkeit im marktnahen Umfeld dienen,
@@ -1470,6 +1523,8 @@ Förderung der Energie- und Abwärmenutzung (Art. 50 EnG).
 
 2 Globalbeiträge an solche Programme werden nur gewährt, wenn:
 
+22
+
 a.
 
 das betreffende Programm auf kantonalen Rechtsgrundlagen beruht;
@@ -1483,7 +1538,11 @@ c.
 der Kanton für das betreffende Programm nicht bereits anderweitig einen
 Beitrag des Bundes erhält.
 
+Energieverordnung
+
 Art. 56
+
+730.01
 
 Globalbeiträge an kantonale Programme zur Information und
 Beratung sowie zur Aus- und Weiterbildung
@@ -1510,12 +1569,7 @@ e.
 
 Analysen.
 
-21
-
-730.01
 Art. 57
-
-Energie im Allgemeinen
 
 Globalbeiträge an kantonale Programme zur Förderung
 der Energie- und Abwärmenutzung
@@ -1557,9 +1611,6 @@ nach anerkannten technischen Normen.
 GEAK-Plus nicht erforderlich, sofern die baulichen Massnahmen nicht zusammen
 mit anderen Massnahmen gefördert werden, für die das Vorliegen eines GEAK-Plus
 eine Beitragsvoraussetzung ist:
-
-22
-
 a.
 
 Sanierungen der Wärmedämmung, an die pro Gesuch ein Förderbeitrag von
@@ -1568,6 +1619,11 @@ weniger als 10 000 Franken ausgerichtet wird;
 b.
 
 den Ersatz einer Heizöl-, Erdgas- oder Elektroheizung durch neue Gebäudetechnikanlagen;
+23
+
+730.01
+
+Energie im Allgemeinen
 
 c.
 
@@ -1596,11 +1652,7 @@ h.
 
 Wärmenetzprojekte.
 
-Energieverordnung
-
 Art. 59
-
-730.01
 
 Berichterstattung
 
@@ -1657,7 +1709,13 @@ Unterlagen zum Bericht zur Verfügung zu stellen.
 6 Das BFE kann die Daten zu statistischen Zwecken einsetzen und sie der Konferenz
 
 Kantonaler Energiedirektoren (EnDK) zur Verfügung stellen.
+24
+
+Energieverordnung
+
 Art. 60
+
+730.01
 
 Kontrolle
 
@@ -1675,11 +1733,6 @@ ren die Unterlagen während 10 Jahren auf.
 a.
 
 die Ausführung einzelner Massnahmen;
-23
-
-730.01
-
-Energie im Allgemeinen
 
 b.
 
@@ -1746,15 +1799,18 @@ d.
 
 das Potenzial zur Entfaltung nationaler Ausstrahlung des Projekts.
 
+25
+
+730.01
+
+Energie im Allgemeinen
+
 Art. 62
 
 Finanzhilfen zur Energie- und Abwärmenutzung
 
 Finanzhilfen an Einzelprojekte zur Energie- und Abwärmenutzung (Art. 50 EnG)
 werden nur gewährt, wenn die Projekte:
-
-24
-
 a.
 
 der Energiepolitik des Bundes und dem Stand der Technik entsprechen;
@@ -1770,10 +1826,6 @@ die Funktion der allenfalls genutzten Gewässer nicht wesentlich beeinträchtige
 d.
 
 ohne Unterstützung nicht wirtschaftlich sind.
-
-Energieverordnung
-
-730.01
 
 4. Abschnitt: Verfahren
 Art. 63
@@ -1828,7 +1880,13 @@ nach Artikel 49 Absätze 2 und 3 EnG sind dem BFE mindestens drei Monate vor
 Beginn der Projektausführung einzureichen.
 3 Das BFE legt in Richtlinien die weiteren Modalitäten fest.
 
+26
+
+Energieverordnung
+
 Art. 65
+
+730.01
 
 Auswahl mittels wettbewerblicher Verfahren
 
@@ -1849,12 +1907,6 @@ die Teilnahmebedingungen;
 d.
 
 die Kriterien für die Beurteilung und die Auswahl.
-
-25
-
-730.01
-
-Energie im Allgemeinen
 
 Art. 66
 
@@ -1881,7 +1933,7 @@ Art. 68
 Nuklearenergie-Agentur der Organisation für Wirtschaftliche Zusammenarbeit und
 Entwicklung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von
 Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199717 zur Zusammenarbeit in der Energieforschung abzuschliessen.
+21. März 199726 zur Zusammenarbeit in der Energieforschung abzuschliessen.
 2 Es kann diese Kompetenz dem BFE und dem Eidgenössischen Nuklearsicherheits-
 
 inspektorat übertragen.
@@ -1889,6 +1941,16 @@ inspektorat übertragen.
 
 bei der Zusammenarbeit mit den entsprechenden Partnerbehörden auf internationaler
 Ebene, insbesondere bei der Association of Issuing Bodies (AIB).
+
+26
+
+SR 172.010
+
+27
+
+730.01
+
+Energie im Allgemeinen
 
 10. Kapitel: Untersuchung der Wirkungen und Datenbearbeitung
 Art. 69
@@ -1899,11 +1961,6 @@ Monitoring
 
 Rahmen des Monitorings beobachtet das BFE insbesondere die folgenden
 Themenfelder:
-
-17
-
-26
-
 a.
 
 die Produktion von Elektrizität aus erneuerbaren Energien;
@@ -1923,11 +1980,6 @@ die Energieversorgungssicherheit;
 e.
 
 die Energiepreise und -ausgaben;
-SR 172.010
-
-Energieverordnung
-
-730.01
 
 f.
 
@@ -1966,6 +2018,12 @@ Zuständigkeit nicht einer anderen Stelle zuweist.
 
 Artikeln 52–54 gewähren.
 
+28
+
+Energieverordnung
+
+730.01
+
 12. Kapitel: Vollzugsstelle
 Art. 72
 
@@ -1981,13 +2039,7 @@ bar ist.
 4 Der Budgetantrag und der Leistungskatalog für das folgende Kalenderjahr ist dem
 
 BFE jeweils bis zum 31. Oktober zur Genehmigung vorzulegen.
-
-27
-
-730.01
 Art. 73
-
-Energie im Allgemeinen
 
 Genehmigung und Leistungsauftrag
 
@@ -2002,7 +2054,6 @@ dessen Inhalt vor Jahresende durch Verfügung fest.
 
 sich die Umstände erheblich, so ist der Leistungsauftrag anzupassen.
 Absatz 2 ist sinngemäss anwendbar.
-
 Art. 74
 
 Abrechnung der Vollzugskosten
@@ -2021,12 +2072,23 @@ Art. 75
 Rechnungslegung
 
 1 Das Rechnungsjahr entspricht dem Kalenderjahr.
-2 Die Jahresrechnung ist nach den Vorschriften des OR18 über die kaufmännische
+2 Die Jahresrechnung ist nach den Vorschriften des OR27 über die kaufmännische
 Buchführung und Rechnungslegung und zusätzlich nach den Fachempfehlungen zur
-Rechnungslegung Swiss GAAP FER19 der Stiftung für Fachempfehlungen zur
+Rechnungslegung Swiss GAAP FER28 der Stiftung für Fachempfehlungen zur
 Rechnungslegung zu erstellen.
 
+27
+28
+
+SR 220
+www.fer.ch
+
+29
+
+730.01
 Art. 76
+
+Energie im Allgemeinen
 
 Berichterstattung
 
@@ -2044,19 +2106,7 @@ Art. 78
 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und Änderung anderer Erlasse werden in Anhang 7 geregelt.
-18
-19
-
-28
-
-SR 220
-www.fer.ch
-
-Energieverordnung
-
 Art. 79
-
-730.01
 
 Übergangsbestimmung zur Stromkennzeichnung
 
@@ -2068,6 +2118,9 @@ Rechts.
 
 2017 abgeschlossen wurden, darf bis zum Lieferjahr 2020 nach den Bestimmungen
 des bisherigen Rechts erfolgen.
+3 Der Lieferantenmix kann für das Lieferjahr 2018 bis Ende 2019 nach Artikel 4
+
+Absatz 3 veröffentlicht werden.29
 Art. 80
 
 Übergangsbestimmung zur Rückerstattung des Netzzuschlags
@@ -2083,10 +2136,14 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 29
 
+30
+
+Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019
+(AS 2019 913).
+
+Energieverordnung
+
 730.01
-
-Energie im Allgemeinen
-
 Anhang 1
 (Art. 23 und 24)
 
@@ -2143,9 +2200,11 @@ g. geologische Begleitung, Datenanalyse und Interpretation.
 
 Nicht anrechenbar sind die Kosten, die im Rahmen von behördlichen Abläufen im Zusammenhang mit der Erkundung anfallen.
 
-30
+31
 
-Energieverordnung
+730.01
+
+Energie im Allgemeinen
 
 3
 
@@ -2154,9 +2213,6 @@ Verfahren für einen Prospektionsbeitrag
 3.1
 
 Gesuch
-
-730.01
-
 Das Gesuch muss Auskunft geben über die technischen, ökonomischen,
 rechtlichen, sicherheits- und umweltschutzrelevanten sowie die organisatorischen Belange des Projekts, insbesondere über:
 a. den Stand des heutigen Wissens im Erkundungsgebiet mittels einer
@@ -2169,6 +2225,7 @@ c. mögliche Nutzungskonzepte bei erfolgreicher Prospektion sowie vorläufige Wi
 d. die detaillierten Terminpläne und Kostenschätzungen mit Abweichungen von höchstens 20 Prozent;
 e. die Massnahmen, die geplant sind zur Erfassung von Gefahren und Risiken für Gesundheit, Arbeits- und Betriebssicherheit und Umwelt, insbesondere Trinkwasserressourcen, und der Minderung der Risiken auf
 ein Niveau, das möglichst gering und vernünftigerweise praktikabel ist.
+
 3.2
 
 Prüfung des Gesuchs
@@ -2199,15 +2256,16 @@ Beurteilt das Expertengremium das Projekt positiv, so gibt es dem BFE
 insbesondere eine Empfehlung ab über:
 a. die zu erwartende Erhöhung der Wahrscheinlichkeit, ein GeothermieReservoir vorzufinden;
 b. die Fristen für die Projektetappen;
-31
 
-730.01
+32
 
-Energie im Allgemeinen
+Energieverordnung
 
 c.
 d.
 3.3
+
+730.01
 
 die Höhe des zu gewährenden Prospektionsbeitrags;
 die Einsetzung einer Vertreterin oder eines Vertreters des swisstopo als
@@ -2264,17 +2322,17 @@ wenn:
 a. im betreffenden Gebiet vorgängig eine Prospektion durchgeführt wurde;
 b. ein Prospektionsbericht bezüglich der Wahrscheinlichkeit eines vermuteten Geothermie-Reservoirs vorliegt; und
 
-32
+33
 
-Energieverordnung
+730.01
+
+Energie im Allgemeinen
 
 c.
 
 4.2
 
-730.01
-
-die Mindestanforderung gemäss Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 201720 voraussichtlich erfüllt werden.
+die Mindestanforderung gemäss Anhang 1.4 Ziffer 3 der Energieförderungsverordnung vom 1. November 201730 voraussichtlich erfüllt werden.
 
 Gesuch
 Das Gesuch muss Auskunft geben über die technischen, ökonomischen,
@@ -2316,20 +2374,20 @@ und des Mehrwerts für die Erkundung der Schweiz in das unabhängige Expertengre
 Das Expertengremium prüft und beurteilt das Gesuch anhand der Auskünfte
 nach Ziffer 4.2 und insbesondere hinsichtlich:
 
-20
+30
+
+34
 
 SR 730.03
 
-33
-
-730.01
-
-Energie im Allgemeinen
+Energieverordnung
 
 a.
 b.
 c.
 d.
+
+730.01
 
 der prognostizierten Eigenschaften des Geothermie-Reservoirs, insbesondere hinsichtlich dessen Temperatur im Bohrloch auf Höhe des Reservoirs und dessen Transporteigenschaften;
 des technischen und qualitativen Standes der geplanten Arbeiten und
@@ -2379,11 +2437,11 @@ Die Projektantin oder der Projektant führt die geplanten Explorationsarbeiten d
 Die Projektbegleiterin oder der Projektbegleiter begleitet das Projekt während der Explorationsarbeiten. Sie oder er evaluiert die Ergebnisse, insbesondere hinsichtlich Temperatur und Transporteigenschaften des Reservoirs
 und erstattet dem Expertengremium regelmässig Bericht.
 
-34
-
-Energieverordnung
+35
 
 730.01
+
+Energie im Allgemeinen
 
 4.5.3
 
@@ -2410,7 +2468,7 @@ Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen
 
 5.2
 
-Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 200721 sowie der Landesgeologieverordnung vom 21. Mai 200822 nutzen und bearbeiten, die Standortkantone
+Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 200731 sowie der Landesgeologieverordnung vom 21. Mai 200832 nutzen und bearbeiten, die Standortkantone
 gemäss ihren jeweiligen kantonalen Regelungen.
 
 5.3
@@ -2419,18 +2477,17 @@ Es stellt die primären und die prozessierten primären Geodaten innert
 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach
 Abschluss der Exploration der Öffentlichkeit zur Verfügung.
 
-21
-22
+31
+32
+
+36
 
 SR 510.62
 SR 510.624
 
-35
+Energieverordnung
 
 730.01
-
-Energie im Allgemeinen
-
 Anhang 2
 (Art. 23, 24 und 26)
 
@@ -2440,7 +2497,7 @@ Geothermie-Garantien
 Mindestanforderungen
 Geothermie-Garantien können nur gewährt werden, wenn die geplante
 Anlage voraussichtlich die Mindestanforderungen nach Anhang 1.4 Ziffer 3
-der Energieförderungsverordnung vom 1. November 201723 einhalten wird.
+der Energieförderungsverordnung vom 1. November 201733 einhalten wird.
 
 2
 
@@ -2479,15 +2536,15 @@ Gesuch
 Das Gesuch muss Auskunft geben über die technischen, ökonomischen,
 rechtlichen, sicherheits- und umweltschutzrelevanten sowie organisatorischen Belange des Projekts, insbesondere über:
 
-23
-
-36
+33
 
 SR 730.03
 
-Energieverordnung
+37
 
 730.01
+
+Energie im Allgemeinen
 
 a.
 
@@ -2526,11 +2583,9 @@ Prüfung des Gesuchs
 Das Expertengremium prüft und beurteilt das Gesuch anhand der Auskünfte
 nach Ziffer 3.1 und insbesondere hinsichtlich:
 
-37
+38
 
-730.01
-
-Energie im Allgemeinen
+Energieverordnung
 
 a.
 b.
@@ -2538,6 +2593,8 @@ c.
 d.
 e.
 f.
+
+730.01
 
 der prognostizierten Förder- oder Zirkulationsrate bei einer projizierten
 Absenkung des Reservoirdrucks und der Temperatur des GeothermieReservoirs im Bohrloch auf Höhe des Reservoirs;
@@ -2587,11 +2644,11 @@ Projektdurchführung und Projektabschluss
 
 Die Gesuchstellerin oder der Gesuchsteller führt die vereinbarten Erkundungs- und Errichtungsarbeiten durch.
 
-38
-
-Energieverordnung
+39
 
 730.01
+
+Energie im Allgemeinen
 
 3.4.2
 
@@ -2629,7 +2686,7 @@ auszuzahlenden Betrags aufgrund einer Nettobarwertbetrachtung aller diskontierte
 
 Die kalkulatorischen Kapitalzinsen berechnen sich aus der Multiplikation
 des betriebsnotwendigen Kapitals mit dem kalkulatorischen Zinssatz gemäss
-Artikel 66 der Energieförderungsverordnung vom 1. November 201724.
+Artikel 66 der Energieförderungsverordnung vom 1. November 201734.
 
 4
 
@@ -2642,26 +2699,25 @@ Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen
 
 4.2
 
-Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 200725 und der Landesgeologieverordnung vom 21. Mai 200826 nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 200735 und der Landesgeologieverordnung vom 21. Mai 200836 nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 
 4.3
 
 Wird die Geothermie-Garantie ausbezahlt, so stellt das swisstopo die primären und prozessierten primären Geodaten der Öffentlichkeit zur Verfügung.
 
-24
-25
-26
+34
+35
+36
+
+40
 
 SR 730.01
 SR 510.62
 SR 510.624
 
-39
+Energieverordnung
 
 730.01
-
-Energie im Allgemeinen
-
 Anhang 3
 (Art. 28–30 und 32)
 
@@ -2702,20 +2758,20 @@ Kriterien zur Beurteilung des Gesuchs
 Die zuständige kantonale Behörde und das BAFU beurteilen das Gesuch
 hinsichtlich:
 a. der Erfüllung der Anforderungen nach den Artikeln 39a und 43a
-GSchG27 sowie nach Artikel 10 BGF28;
+GSchG37 sowie nach Artikel 10 BGF38;
 b. der Wirtschaftlichkeit der Massnahmen.
 
-27
-28
-
-40
+37
+38
 
 SR 814.20
 SR 923.0
 
-Energieverordnung
+41
 
 730.01
+
+Energie im Allgemeinen
 
 3
 
@@ -2743,11 +2799,11 @@ b. Kosten für den Unterhalt von Anlagen;
 c. Kosten für Massnahmen, die dem Inhaber einer Wasserkraftanlage bereits anderweitig entschädigt werden;
 d. wiederkehrende Kosten, soweit diese später als 40 Jahre nach der Umsetzung der Massnahmen anfallen.
 
-41
+42
 
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
 Anhang 4
 (Art. 37 Abs. 2)
@@ -2783,11 +2839,11 @@ Grossforschungsanlage der Eidgenössischen Technischen Hochschule
 Lausanne
 TCV Tokamak (Tokamak à Configuration Variable)
 
-42
+43
 
 730.01
 
-Energieverordnung
+Energie im Allgemeinen
 
 Anhang 5
 (Art. 43 Abs. 1 und 3)
@@ -2797,7 +2853,7 @@ Berechnung der Bruttowertschöpfung
 
 Berechnung der Bruttowertschöpfung bei ordentlicher Revision
 Bei Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1
-OR29 unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung
+OR39 unterliegen (Art. 43 Abs. 1), berechnet sich die Bruttowertschöpfung
 wie folgt:
 a. nach der Entstehungsrechnung:
 +
@@ -2841,17 +2897,17 @@ nach der Verteilungsrechnung (Kontrollrechnung):
 +/– Steuern
 =
 
-29
+39
 
-Bruttowertschöpfung
+44
 
 SR 220
 
-43
+Bruttowertschöpfung
+
+Energieverordnung
 
 730.01
-
-Energie im Allgemeinen
 
 2
 
@@ -2865,6 +2921,10 @@ OR nicht unterliegen (Art. 43 Abs. 3), berechnet sich die Bruttowertschöpfung w
 a. bei Abrechnung mit Vorsteuerabzug (effektive Methode):
 –
 =
+
+Bruttoumsatz
+Mehrwertsteuer
+
 +
 +
 +
@@ -2897,11 +2957,6 @@ b.
 bei Abrechnung mit Saldobesteuerung:
 
 +
-
-44
-
-Bruttoumsatz
-Mehrwertsteuer
 
 Bruttoumsatz
 Bruttoumsatz · Umsatzanteil 1. Saldosteuersatz · (Normalsatz –
@@ -2939,21 +2994,22 @@ Total Vorleistungen ohne Investitionen
 
 Bruttowertschöpfung (Näherung)
 
-Energieverordnung
-
-2.2
+45
 
 730.01
+2.2
+
+46
+
+Energie im Allgemeinen
 
 Sowohl für den Mehrwertsteuersatz als auch für den Saldosteuersatz sind die
 für das Geschäftsjahr, für das die Rückerstattung beantragt wird, geltenden
 Sätze massgebend.
 
-45
-
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
 Anhang 6
 (Art. 46 Abs. 2 und 47 Abs. 2)
@@ -2990,24 +3046,27 @@ Bei vollständiger Rückerstattung nach Artikel 39 Absatz 1 des Gesetzes
 beträgt der Rückerstattungssatz 100 Prozent. Bei teilweiser Rückerstattung
 nach Artikel 39 Absatz 2 des Gesetzes ist der Rückerstattungssatz nach Ziffer 1 massgebend.
 
-46
-
-Energieverordnung
+47
 
 730.01
+
+Energie im Allgemeinen
+
 Anhang 7
 (Art. 78)
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Energieverordnung vom 7. Dezember 199830 wird aufgehoben.
+Die Energieverordnung vom 7. Dezember 199840 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…31
+…41
 
-30
+40
 
-31
+41
+
+48
 
 [AS 1999 207, 2002 181 3005 Ziff. II 4747, 2004 3011 4709, 2005 4421, 2006 2411
 Ziff. II 4889 Anhang 2 Ziff. 2, 2007 4477 Ziff. IV 19 4525 Ziff. II 4, 2008 1223 Anhang
@@ -3016,11 +3075,3 @@ Ziff. 2, 2009 3473 6837, 2010 809 2941 6125 Ziff. II, 2011 1955 Anhang Ziff. 2 3
 Ziff. 2, 2014 611 2193 Ziff. II 2229 3683, 2015 1415 Ziff. II 2279 4781, 2016 2479
 Ziff. II 2729 2871 4617]
 Die Änderungen können unter AS 2017 6889 konsultiert werden.
-
-47
-
-730.01
-
-48
-
-Energie im Allgemeinen
