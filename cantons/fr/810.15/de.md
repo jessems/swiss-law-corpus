@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/25965/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/25967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,13 +12,12 @@ format: "pdf"
 810.15
 Verordnung über die Umweltverträglichkeitsprüfungen und
 die massgeblichen Verfahren (UVPVV)
-vom 02.07.2002 (Fassung in Kraft getreten am 01.03.2018)
+vom 02.07.2002 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
 (USG);
-gestützt auf die Verordnung des Bundes vom 19. Oktober 1988 über die
-Umweltverträglichkeitsprüfung (UVPV);
+gestützt auf die Verordnung des Bundes vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV);
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
@@ -31,16 +30,15 @@ Zweck
 1
 Diese Verordnung soll:
 a) die UVPV durch kantonale Vollzugsbestimmungen vervollständigen;
-b) die zuständigen Behörden und massgeblichen Verfahren gemäss Artikel 5 UVPV bezeichnen;
+b) die zuständigen Behörden und massgeblichen Verfahren gemäss Artikel
+5 UVPV bezeichnen;
 c) die Rolle der Ausführungsorgane gemäss UVPV präzisieren;
-d) die materielle und formelle Koordination der Bewilligungen, denen
-ein Projekt unterliegen kann, erleichtern und fördern.
+d) die materielle und formelle Koordination der Bewilligungen, denen ein
+Projekt unterliegen kann, erleichtern und fördern.
 Art. 2
 Umweltverträglichkeitsprüfung
 1
-Die Umweltverträglichkeitsprüfung (UVP) muss die Überprüfung der
-Übereinstimmung eines Projekts mit den bundesrechtlichen Umweltschutzvorschriften nach Artikel 3 Abs. 1 UVPV sowie mit den kantonalen und
-kommunalen Bestimmungen im Bereich des Umweltschutzes ermöglichen.
+Die Umweltverträglichkeitsprüfung (UVP) muss die Überprüfung der Übereinstimmung eines Projekts mit den bundesrechtlichen Umweltschutzvorschriften nach Artikel 3 Abs. 1 UVPV sowie mit den kantonalen und kommunalen Bestimmungen im Bereich des Umweltschutzes ermöglichen.
 2
 Die Übereinstimmung des Projektes mit anderen, namentlich raumplanerischen Bestimmungen bleibt vorbehalten.
 
@@ -70,7 +68,8 @@ Umweltschutzfachstelle
 Das Amt für Umwelt (AfU) ist die Umweltschutzfachstelle gemäss UVPV.
 Art. 5
 
-Massgebliches Verfahren gemäss Raumplanungs- und Baugesetz (RPBG)
+Massgebliches Verfahren gemäss Raumplanungs- und Baugesetz
+(RPBG)
 1
 Für Projekte, deren Realisierung vom RPBG (Anhang 1) abhängt, ist die
 UVP auf der höchstmöglichen Planungsstufe durchzuführen. Der Detailgrad
@@ -78,23 +77,21 @@ muss dabei genügend sein, um die Übereinstimmung mit der Umweltschutzgesetzgeb
 2
 Für diese Projekte ist das massgebliche Verfahren:
 a) die Genehmigung des Zonennutzungsplans (Art. 86 Abs. 3 RPBG),
-wenn das Projekt eine Zonennutzungsänderung erfordert oder wenn
-die Gemeinde der Bauzone Land zuordnet, auf dem gleichzeitig eine
-UVP-pflichtige Anlage gemäss Anhang der UVPV geplant ist;
+wenn das Projekt eine Zonennutzungsänderung erfordert oder wenn die
+Gemeinde der Bauzone Land zuordnet, auf dem gleichzeitig eine UVPpflichtige Anlage gemäss Anhang der UVPV geplant ist;
 b) die Genehmigung des Detailbebauungsplans (Art. 86 Abs. 3 RPBG),
 für die Fälle gemäss Artikel 62 ff. des RPBG;
-c) die Erteilung der Standortbewilligung für die in Artikel 152 RPBG
-vorgesehenen Fälle;
+c) die Erteilung der Standortbewilligung für die in Artikel 152 RPBG vorgesehenen Fälle;
 d) die Erteilung der Baubewilligung für alle übrigen Fälle (Art. 135 ff
 RPBG).
 3
 Für die Fälle nach Absatz 2 Bst. a und b sowie für Projekte ausserhalb der
-Bauzonen nach Absatz 2 Bst. d (Art. 16a und 24 des Bundesgesetzes über
-die Raumplanung und Art. 136 RPBG) ist die Raumplanungs-, Umwelt- und
+Bauzonen nach Absatz 2 Bst. d (Art. 16a und 24 des Bundesgesetzes über die
+Raumplanung und Art. 136 RPBG) ist die Raumplanungs-, Umwelt- und
 Baudirektion (RUBD) zuständig.
 4
-Der Oberamtmann ist die zuständige Behörde für die in Absatz 2 Bst. c
-und d erwähnten Fälle.
+Der Oberamtmann ist die zuständige Behörde für die in Absatz 2 Bst. c und
+d erwähnten Fälle.
 5
 Das Bau- und Raumplanungsamt ist die Koordinationsbehörde.
 
@@ -128,51 +125,56 @@ Art. 7
 
 Massgebliches Verfahren gemäss Gesetz über die Bodenverbesserungen
 1
-Für Projekte, deren Realisierung vom Gesetz über die Bodenverbesserungen abhängt (Anhang 3), ist die Genehmigung des Vorprojektes das massgebliche Verfahren (Art. 18a und 18b des Gesetzes über die Bodenverbesserungen).
+Für Projekte, deren Realisierung vom Gesetz über die Bodenverbesserungen
+abhängt (Anhang 3), ist die Genehmigung des Vorprojektes das massgebliche
+Verfahren (Art. 18a und 18b des Gesetzes über die Bodenverbesserungen).
 2
-Die Direktion der Institutionen und der Land- und Forstwirtschaft ist die
-zuständige Behörde.
+Die Direktion der Institutionen und der Land- und Forstwirtschaft ist die zuständige Behörde.
 3
 Das Amt für Landwirtschaft ist die Koordinationsbehörde für Projekte gemäss Ziffer 80.1 des UVPV-Anhangs.
 4
-Das Amt für Wald, Wild und Fischerei ist die Koordinationsbehörde für
-Projekte gemäss Ziffer 80.2 des UVPV-Anhangs.
+Das Amt für Wald und Natur ist die Koordinationsbehörde für Projekte gemäss Ziffer 80.2 des UVPV-Anhangs.
 Art. 8
 Aufgaben der Koordinationsbehörde
 1
 Die Koordinationsbehörden nach den Artikeln 5, 5a, 6 und 7 dieser Verordnung nehmen jeweils die Koordinationsaufgaben nach Artikel 14 Abs. 1 und
 2 UVPV wahr.
+2
+Die Koordinationsbehörde muss namentlich:
+a) vorgängig die Gesuchstellerin oder den Gesuchsteller, die Umweltschutzfachstelle und die übrigen vom Projekt betroffenen Dienststellen
+zusammenbringen, um alle für die Ausarbeitung des Projekts notwendigen Informationen zu sammeln;
 
 3
 
 810.15
 
 Umweltverträglichkeitsprüfungen – V
-2
 
-Die Koordinationsbehörde muss namentlich:
-a) vorgängig die Gesuchstellerin oder den Gesuchsteller, die Umweltschutzfachstelle und die übrigen vom Projekt betroffenen Dienststellen
-zusammenbringen, um alle für die Ausarbeitung des Projekts notwen digen Informationen zu sammeln;
-b) den Informationsfluss während der Erarbeitung des Umweltverträglichkeitsberichts sicherstellen;
-c) die zuständige Behörde über das Fortschreiten des Projekts informie ren;
-d) dafür sorgen, dass der Umweltverträglichkeitsbericht während der öffentlichen Auflage des Projekts eingesehen werden kann;
-e) dem AfU die Gutachten der gemäss Artikel 3 UVPV betroffenen
-Dienststellen zustellen;
+b)
+c)
+d)
+e)
 f)
-die materielle und formelle Koordination mit den anderen für die Realisierung des Projekts notwendigen Bewilligungen (Art. 21 UVPV) sicherstellen und ihr Gesamtgutachten der zuständigen Behörde übermitteln;
-g) falls erforderlich die Stellungnahme der betroffenen Subventionsbehörde des Bundes oder des Kantons einholen (Art. 22 UVPV).
+
+g)
+
 3
 
+den Informationsfluss während der Erarbeitung des Umweltverträglichkeitsberichts sicherstellen;
+die zuständige Behörde über das Fortschreiten des Projekts informieren;
+dafür sorgen, dass der Umweltverträglichkeitsbericht während der öffentlichen Auflage des Projekts eingesehen werden kann;
+dem AfU die Gutachten der gemäss Artikel 3 UVPV betroffenen
+Dienststellen zustellen;
+die materielle und formelle Koordination mit den anderen für die Realisierung des Projekts notwendigen Bewilligungen (Art. 21 UVPV) sicherstellen und ihr Gesamtgutachten der zuständigen Behörde übermitteln;
+falls erforderlich die Stellungnahme der betroffenen Subventionsbehörde des Bundes oder des Kantons einholen (Art. 22 UVPV).
 Abwicklung der UVP
 
 Art. 9
 Voruntersuchung und Pflichtenheft
 1
 Das AfU beurteilt die Voruntersuchung und das Pflichtenheft (Art. 8 Abs. 2
-UVPV) aufgrund der Gutachten der vom Vollzug bundesrechtlicher Umweltschutzbestimmungen betroffenen Dienststellen (Art. 3 UVPV) sowie,
-falls erforderlich, aufgrund des Gutachtens des Bundesamts für Umwelt
-(BAFU). Das AfU gibt seine Beurteilung innert einem Monat nach Erhalt
-dieser Gutachten ab.
+UVPV) aufgrund der Gutachten der vom Vollzug bundesrechtlicher Umweltschutzbestimmungen betroffenen Dienststellen (Art. 3 UVPV) sowie, falls erforderlich, aufgrund des Gutachtens des Bundesamts für Umwelt (BAFU).
+Das AfU gibt seine Beurteilung innert einem Monat nach Erhalt dieser Gutachten ab.
 2
 Nach der Voruntersuchung prüft das AfU, ob die Realisierung des Projekts
 die Umwelt erheblich belasten kann (Art. 8 Abs. 2 UVPV).
@@ -180,35 +182,37 @@ Art. 10
 
 Zugänglichkeit und Beurteilung des Umweltverträglichkeitsberichtes
 1
-Der Umweltverträglichkeitsbericht wird während 30 Tagen gleichzeitig
-mit der öffentlichen Auflage des Projekts durch Anzeige im Amtsblatt öffentlich zugänglich gemacht.
+Der Umweltverträglichkeitsbericht wird während 30 Tagen gleichzeitig mit
+der öffentlichen Auflage des Projekts durch Anzeige im Amtsblatt öffentlich
+zugänglich gemacht.
+2
+Das AfU berücksichtigt für die Beurteilung des Umweltverträglichkeitsberichtes folgende Unterlagen:
+a) die Gutachten der vom Vollzug bundesrechtlicher Umweltschutzbestimmungen betroffenen Dienststellen und Organe (Art. 3 UVPV);
+b) falls erforderlich das Gutachten des BAFU;
+c) falls erforderlich die Stellungnahmen der Behörden, die für die Erteilung der Bewilligungen nach Artikel 21 UVPV zuständig sind.
 
 4
 
 810.15
 
 Umweltverträglichkeitsprüfungen – V
-2
 
-Das AfU berücksichtigt für die Beurteilung des Umweltverträglichkeitsberichtes folgende Unterlagen:
-a) die Gutachten der vom Vollzug bundesrechtlicher Umweltschutzbestimmungen betroffenen Dienststellen und Organe (Art. 3 UVPV);
-b) falls erforderlich das Gutachten des BAFU;
-c) falls erforderlich die Stellungnahmen der Behörden, die für die Ertei lung der Bewilligungen nach Artikel 21 UVPV zuständig sind.
-3
 Dem AfU steht für die Beurteilung des Umweltverträglichkeitsberichtes ab
 Erhalt aller Gutachten nach Absatz 2 dieses Artikels ein Monat zur Verfügung.
 4
-Um die Zirkulation der Unterlagen zu erleichtern, liefert die Gesuchstelle rin oder der Gesuchsteller neben den üblichen Aktenunterlagen eine digitale
+Um die Zirkulation der Unterlagen zu erleichtern, liefert die Gesuchstellerin
+oder der Gesuchsteller neben den üblichen Aktenunterlagen eine digitale
 Version des Umweltverträglichkeitsberichts oder der Voruntersuchung.
+3
+
 Art. 11
 Prüfung der Umweltverträglichkeit
 1
 Die zuständige Behörde führt die Umweltverträglichkeitsprüfung gemäss
 UVPV durch und sorgt für eine gute Koordination mit den übrigen notwendigen Bewilligungen. Dabei hört sie gegebenenfalls die betroffene Subventionsbehörde des Bundes an.
 2
-Die zuständige Behörde gibt im Amtsblatt bekannt, wo der Umweltver träglichkeitsbericht, dessen Beurteilung durch das AfU, die Ergebnisse einer
-allfälligen Anhörung des BAFU sowie der definitive Entscheid – soweit er
-die Ergebnisse der Prüfung betrifft – eingesehen werden können (Art. 20
+Die zuständige Behörde gibt im Amtsblatt bekannt, wo der Umweltverträglichkeitsbericht, dessen Beurteilung durch das AfU, die Ergebnisse einer allfälligen Anhörung des BAFU sowie der definitive Entscheid – soweit er die
+Ergebnisse der Prüfung betrifft – eingesehen werden können (Art. 20
 UVPV).
 4
 
@@ -220,35 +224,35 @@ Koordination mit der Raumplanung
 Neue Bauzonen, in denen UVP-pflichtige Anlagen erstellt werden können,
 sind im Rahmen des Konformitätsberichts nach Artikel 47 der Raumplanungsverordnung des Bundes auf ihre Verträglichkeit mit den gesetzlichen
 Bestimmungen über den Umweltschutz zu überprüfen. Diese Vorschrift gilt
-insbesondere für Bauzonen, die für grosse Verkehrserzeuger vorgesehen
-sind (Parkieranlagen, Einkaufszentren, Freizeitanlagen usw.).
+insbesondere für Bauzonen, die für grosse Verkehrserzeuger vorgesehen sind
+(Parkieranlagen, Einkaufszentren, Freizeitanlagen usw.).
 Art. 13
 Kurzbericht zur Umweltverträglichkeit
 1
-Für Objekte, die der UVP-Pflicht nicht unterstehen, aber die Umwelt voraussichtlich erheblich belasten können, kann das AfU von der Gesuchstelle rin oder dem Gesuchsteller die Erstellung eines Kurzberichtes zur Umwelt verträglichkeit verlangen .
+Für Objekte, die der UVP-Pflicht nicht unterstehen, aber die Umwelt voraussichtlich erheblich belasten können, kann das AfU von der Gesuchstellerin oder dem Gesuchsteller die Erstellung eines Kurzberichtes zur Umweltverträglichkeit verlangen .
+2
+Der Kurzbericht zur Umweltverträglichkeit muss alle Angaben enthalten,
+die die Behörde braucht, um die Auswirkungen eines Projekts auf die Umwelt beurteilen zu können. Die Artikel 13, 15, 18 und 20 UVPV sind auf
+Kurzberichte zur Umweltverträglichkeit nicht anwendbar.
+
 5
 
 810.15
 
 Umweltverträglichkeitsprüfungen – V
-2
 
-Der Kurzbericht zur Umweltverträglichkeit muss alle Angaben enthalten,
-die die Behörde braucht, um die Auswirkungen eines Projekts auf die Umwelt beurteilen zu können. Die Artikel 13, 15, 18 und 20 UVPV sind auf
-Kurzberichte zur Umweltverträglichkeit nicht anwendbar.
 Art. 14
 Ökologische Baubegleitung
 1
 Die zuständige Behörde kann von der Gesuchstellerin oder dem Gesuchsteller eine ökologische Baubegleitung verlangen.
 2
-Die zuständige Behörde stellt sicher, dass die Massnahmen realisiert werden und dass die Anlage den im Entscheid festgelegten Zielsetzungen entspricht, indem sie eine ökologische Abnahme der Bauarbeiten durchführt.
+Die zuständige Behörde stellt sicher, dass die Massnahmen realisiert werden
+und dass die Anlage den im Entscheid festgelegten Zielsetzungen entspricht,
+indem sie eine ökologische Abnahme der Bauarbeiten durchführt.
 3
-Die ökologische Bauabnahme wird von der Bauherrin oder dem Bauherrn
-in Zusammenarbeit mit der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den betroffenen Dienststellen durchgeführt.
-5
-
-Schlussbestimmungen
-
+Die ökologische Bauabnahme wird von der Bauherrin oder dem Bauherrn in
+Zusammenarbeit mit der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den betroffenen Dienststellen durchgeführt.
+5 Schlussbestimmungen
 Art. 15
 Aufhebung
 1
@@ -276,7 +280,8 @@ UVP-pflichtige Anlagen, für die das massgebliche Verfahren
 vom Gesetz vom 30. Mai 1990 über die Bodenverbesserungen
 abhängt (Art. 7)
 UVP-pflichtige Anlagen, für die das massgebliche Verfahren
-vom Gesetz vom 4. Februar 1972 über die öffentlichen Sachen abhängt (Art. 5a)
+vom Gesetz vom 4. Februar 1972 über die öffentlichen Sachen
+abhängt (Art. 5a)
 
 6
 
@@ -345,6 +350,7 @@ Anhang 1
 27.02.2018
 27.02.2018
 27.02.2018
+02.04.2019
 
 Anhang 2
 Anhang 3
@@ -359,6 +365,7 @@ Art. 14
 Anhang 1
 Anhang 2
 Anhang 4
+Art. 7 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -396,6 +403,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.07.2002
@@ -428,12 +436,12 @@ Quelle (ASF seit 2002)
 2002_120
 2002_120
 2002_120
-2002_120 (f)
-2002_120 (f)
-2002_120 (f)
-2002_120 (f)
-2002_120 (f)
-2002_120 (f)
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
 2007_044
 2009_133
 2009_133
@@ -458,12 +466,12 @@ Quelle (ASF seit 2002)
 01.03.2018
 01.03.2018
 01.03.2018
+01.04.2019
 
 2010_041
 2010_041
 2018_014
 2018_014
-2018_014 (d)
 2018_014
 2018_014
 2018_014
@@ -472,6 +480,8 @@ Quelle (ASF seit 2002)
 2018_014
 2018_014
 2018_014
+2018_014
+2019_023
 
 Inkrafttreten
 01.07.2002
@@ -480,7 +490,6 @@ Inkrafttreten
 01.01.2003
 01.01.2010
 01.01.2010
-01.03.2018
 
 Quelle (ASF seit 2002)
 2002_077
@@ -489,7 +498,6 @@ Quelle (ASF seit 2002)
 2002_120
 2009_133
 2010_041
-2018_014
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -499,11 +507,9 @@ Ingress
 Art. 3
 Art. 3
 Art. 3
-Art. 3
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 geändert
@@ -517,7 +523,6 @@ Beschluss
 14.11.2002
 01.12.2009
 15.03.2010
-27.02.2018
 
 7
 
@@ -525,6 +530,7 @@ Beschluss
 
 Umweltverträglichkeitsprüfungen – V
 Berührtes Element
+Art. 3
 Art. 4
 Art. 5
 Art. 5
@@ -534,6 +540,7 @@ Art. 5a
 Art. 6
 Art. 7
 Art. 7
+Art. 7 Abs. 4
 Art. 8
 Art. 8
 Art. 9
@@ -560,7 +567,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -585,6 +594,7 @@ Inhalt geändert
 eingefügt
 
 Beschluss
+27.02.2018
 14.11.2002
 14.11.2002
 01.12.2009
@@ -594,6 +604,7 @@ Beschluss
 14.11.2002
 14.11.2002
 27.03.2007
+02.04.2019
 14.11.2002
 27.02.2018
 14.11.2002
@@ -610,6 +621,7 @@ Beschluss
 15.03.2010
 
 Inkrafttreten
+01.03.2018
 01.01.2003
 01.01.2003
 01.01.2010
@@ -619,6 +631,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2003
 01.03.2018
 01.01.2003
@@ -635,27 +648,29 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2018_014
 2002_120
 2002_120
 2009_133
 2010_041
-2018_014 (d)
+2018_014
 2018_014
 2002_120
 2002_120
 2007_044
-2002_120 (f)
+2019_023
+2002_120
 2018_014
-2002_120 (f)
+2002_120
 2010_041
-2002_120 (f)
+2002_120
 2010_041
 2018_014
-2002_120 (f)
+2002_120
 2010_041
-2002_120 (f)
+2002_120
 2018_014
-2002_120 (f)
+2002_120
 2018_014
 2010_041
 
