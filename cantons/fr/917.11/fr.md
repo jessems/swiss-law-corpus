@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/5703/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/6326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution de la loi sur les améliorations foncières
 
-du 11.08.1992 (version entrée en vigueur le 01.03.2007)
+du 11.08.1992 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 ###### Art. 1 Directives (art. 5 et 7 LAF)
 
-<sup>1</sup> Le Service de l'agriculture et le Service des forêts et de la faune (ci-après: le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
+<sup>1</sup> Le Service de l'agriculture et le Service des forêts et de la nature (ci-après: le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
 
 <sup>2</sup> …
 
@@ -213,7 +213,7 @@ Arrête:
 
 ###### Art. 28 Coupes (art. 86 LAF)
 
-<sup>1</sup> L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service des forêts et de la faune.
+<sup>1</sup> L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service des forêts et de la nature.
 
 <sup>2</sup> Le propriétaire doit adresser la demande d'autorisation, par écrit, au service compétent, avant le 1<sup>er</sup> octobre.
 
@@ -617,11 +617,11 @@ BL/AGS 1992 f 294 / d 294
 | 11.12.2001 | Art. 3 | modifié | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 28 | modifié | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 28 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 33 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 52 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 54 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 28 | modifié | 01.01.2003 | 2002_120 (d) |
 | 08.04.2003 | Art. 8 | modifié | 01.01.2003 | 2003_054 |
 | 22.03.2005 | Art. 47 | modifié | 01.04.2005 | 2005_036 |
 | 22.03.2005 | Art. 85a | introduit | 01.04.2005 | 2005_036 |
@@ -632,6 +632,8 @@ BL/AGS 1992 f 294 / d 294
 | 27.03.2007 | Art. 67 | modifié | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 74 | abrogé | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 85a | modifié | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 28 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -641,13 +643,15 @@ BL/AGS 1992 f 294 / d 294
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | abrogé | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 8 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 28 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 28 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 33 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 47 | modifié | 22.03.2005 | 01.04.2005 | 2005_036 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2007-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/5703/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/6326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum Gesetz über die Bodenverbesserungen
 
-vom 11.08.1992 (Fassung in Kraft getreten am 01.03.2007)
+vom 11.08.1992 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Weisungen (Art. 5 und 7 BVG)
 
-<sup>1</sup> Das Amt für Landwirtschaft oder das Amt für Wald, Wild und Fischerei (das zuständige Amt) kann Weisungen in bezug auf den technischen und administrativen Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
+<sup>1</sup> Das Amt für Landwirtschaft oder das Amt für Wald und Natur (das zuständige Amt) kann Weisungen in bezug auf den technischen und administrativen Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
 
 <sup>2</sup> …
 
@@ -213,7 +213,7 @@ beschliesst:
 
 ###### Art. 28 Holzschläge (Art. 86 BVG)
 
-<sup>1</sup> Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist die Bewilligung des Amtes für Wald, Wild und Fischerei erforderlich.
+<sup>1</sup> Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist die Bewilligung des Amtes für Wald und Natur erforderlich.
 
 <sup>2</sup> Der Eigentümer muss sein schriftliches Gesuch um Bewilligung vor dem 1. Oktober an das zuständige Amt richten.
 
@@ -619,11 +619,11 @@ BL/AGS 1992 f 294 / d 294
 | 11.12.2001 | Art. 3 | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 28 | geändert | 01.01.2002 | 2002_008 |
 | 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 28 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 33 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 52 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 54 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 28 | geändert | 01.01.2003 | 2002_120 (d) |
 | 08.04.2003 | Art. 8 | geändert | 01.01.2003 | 2003_054 |
 | 22.03.2005 | Art. 47 | geändert | 01.04.2005 | 2005_036 |
 | 22.03.2005 | Art. 85a | eingefügt | 01.04.2005 | 2005_036 |
@@ -634,6 +634,8 @@ BL/AGS 1992 f 294 / d 294
 | 27.03.2007 | Art. 67 | geändert | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 74 | aufgehoben | 01.03.2007 | 2007_044 |
 | 27.03.2007 | Art. 85a | geändert | 01.03.2007 | 2007_044 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 28 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -643,13 +645,15 @@ BL/AGS 1992 f 294 / d 294
 | Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | aufgehoben | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 8 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 28 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 28 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 33 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 47 | geändert | 22.03.2005 | 01.04.2005 | 2005_036 |
