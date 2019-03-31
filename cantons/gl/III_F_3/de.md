@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/3"
 title: "Verordnung über das Kantonsgefängnis vom 14. Mai 1996"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/37311/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/193960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7392"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III F/3
 Verordnung über das Kantonsgefängnis vom 14. Mai
 1996 *
 (Gefängnisverordnung)
-Vom 14. Mai 1996 (Stand 1. September 2014)
+Vom 14. Mai 1996 (Stand 1. April 2019)
 
 Der Regierungsrat,
 gestützt auf die Artikel 18 und 26 ff. des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 2. Mai 1965 (EG StGB)1), *
@@ -25,34 +25,36 @@ Art. 1
 
 Funktionsbezeichnung
 
-1
-
 Die in dieser Verordnung genannten Funktionen beziehen sich stets auf
 beide Geschlechter.
+1
+
 Art. 2 *
 
 Aufnahme
 
-1
-
 In das Kantonsgefängnis werden insbesondere aufgenommen: *
 a.
 Untersuchungs- und Sicherheitsgefangene;
-b. * Auslieferungs-, Vorbereitungs-, Ausschaffungs- und Durchsetzungshäftlinge;
-c. * Gefangene, die eine Freiheitsstrafe von längstens sechs Monaten zu
-erstehen haben;
+b. *
+Auslieferungs-, Vorbereitungs-, Ausschaffungs- und Durchsetzungshäftlinge;
+c. *
+Gefangene, die eine Freiheitsstrafe von längstens sechs Monaten
+zu erstehen haben;
 d.
 mit Freiheitsentzügen bestrafte Jugendliche;
 e.
 in polizeilichen Gewahrsam genommene Personen;
-f. * Personen im vorzeitigen Strafvollzug;
+f. *
+Personen im vorzeitigen Strafvollzug;
 g.
-zu Freiheitsstrafe verurteilte oder strafrechtlich in eine Massnahmeanstalt eingewiesene Personen bis zu ihrer Überführung in die zuständige Vollzugseinrichtung.
+zu Freiheitsstrafe verurteilte oder strafrechtlich in eine Massnahmeanstalt eingewiesene Personen bis zu ihrer Überführung in die
+zuständige Vollzugseinrichtung.
+1
+
 Art. 2a *
 
 Vollzug
-
-1
 
 Der Vollzug der Freiheitsstrafen erfolgt insbesondere nach den Regeln dieser und weiterer Verordnungen des Regierungsrates, der Hausordnung und
 von Weisungen der zuständigen Behörden. *
@@ -60,6 +62,7 @@ von Weisungen der zuständigen Behörden. *
 Vorbehalten bleiben:
 a.
 die Artikel 74–92 StGB;
+1
 
 1)
 
@@ -73,17 +76,12 @@ III F/3
 b.
 c. *
 d.
-
-besondere Bestimmungen der Bundesgesetzgebung über Ausländer
-und Asylsuchende;
-Anordnungen der Verfahrensleitung bei der Administrativ-, Untersuchungs- und Sicherheitshaft;
-Anordnungen der Strafvollzugsbehörden.
-
 Art. 3
 
+besondere Bestimmungen der Bundesgesetzgebung über Ausländer und Asylsuchende;
+Anordnungen der Verfahrensleitung bei der Administrativ-, Untersuchungs- und Sicherheitshaft;
+Anordnungen der Strafvollzugsbehörden.
 Empfang, Einweisung durch die Polizei
-
-1
 
 Die direkt durch die Staats- und Jugendanwaltschaft eingewiesenen und
 die sich zum Strafvollzug meldenden Personen werden von den Gefangenenbetreuern in Empfang genommen und eingeschlossen. *
@@ -94,19 +92,19 @@ Aus dem Verhaftsrapport muss ersichtlich sein, wer die Verhaftung vorgenommen ha
 3
 Zu Nachtzeiten erfolgen Einweisungen durch die Polizei nur in dringenden
 Fällen.
+1
+
 Art. 4
 
 Kontrolle der Gefangenen
 
-1
-
 Der eintretende Gefangene hat alle Gegenstände vorzulegen, welche er auf
 sich trägt.
+1
+
 Art. 5
 
 Durchsuchung, Leibesvisitation
-
-1
 
 Die Durchführung von Leibesvisitationen bei neu Eingewiesenen oder Gefangenen, die im Verdacht stehen, auf sich oder in ihrem Körper unerlaubte
 Gegenstände zu verbergen, richtet sich nach Artikel 85 StGB. Die Leibesvisitation ist wenn möglich in zwei Phasen abzuwickeln. Die abgenommenen
@@ -117,15 +115,17 @@ Bei männlichen Gefangenen erfolgt die Durchsuchung und Leibesvisitation
 durch einen männlichen Gefangenenbetreuer. *
 3
 Die Durchsuchung und Leibesvisitation von weiblichen Gefangenen erfolgt
-durch eine Frau oder durch einen Arzt, welcher auch für eine allfällige erweiterte Leibesvisitation bei männlichen Gefangenen beizuziehen ist.
-Art. 6
+durch eine Frau oder durch einen Arzt, welcher auch für eine allfällige erwei terte Leibesvisitation bei männlichen Gefangenen beizuziehen ist.
 1
+
+Art. 6
 
 Effektenverzeichnis
 
 Die Gefangenenbetreuer haben über die abgenommenen Gegenstände ein
 Effektenverzeichnis zu erstellen; dieses ist vom Gefangenen unterschreiben
 zu lassen. *
+1
 
 2
 
@@ -134,16 +134,14 @@ Art. 7 *
 
 Durchsuchung bei Einweisung durch die Polizei
 
+Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation
+durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unter schreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. die
+Gefangenenbetreuer weiterzuleiten. *
 1
 
-Bei Einweisung durch die Polizei ist die Durchsuchung und Leibesvisitation
-durch diese vorzunehmen und braucht nicht wiederholt zu werden. Das Effektenverzeichnis ist in diesem Fall durch die Polizei zu erstellen, unterschreiben zu lassen und an die Staats- und Jugendanwaltschaft bzw. die
-Gefangenenbetreuer weiterzuleiten. *
 Art. 8 *
 
 Zellenzuteilung
-
-1
 
 Die Gefangenenbetreuer bestimmen, in welcher Zelle die Gefangenen untergebracht werden. Sie melden der Fachstelle Justizvollzug regelmässig
 die Belegung der Zellen. *
@@ -151,11 +149,11 @@ die Belegung der Zellen. *
 Weibliche Gefangene sind wenn möglich in der speziell dafür vorgesehenen Zelle unterzubringen. *
 3
 Jugendliche sind in der speziell dafür vorgesehenen Zelle unterzubringen.
+1
+
 Art. 9 *
 
 Sicherheitsmassnahmen
-
-1
 
 Gegenüber Eingewiesenen, bei denen erhöhte Fluchtgefahr oder Gefahr
 der Gewaltanwendung gegen sich selbst oder gegen Dritte besteht, kann
@@ -163,27 +161,27 @@ die Fachstelle Justizvollzug (bei Dringlichkeit vorsorglich die Gefangenenbetreu
 2
 Als Sicherheitsmassnahmen kommen insbesondere in Betracht:
 a.
-der Entzug von Einrichtungs- und Gebrauchsgegenständen oder Bekleidungsstücken und dergleichen, deren Missbrauch zu befürchten
-ist;
+der Entzug von Einrichtungs- und Gebrauchsgegenständen oder
+Bekleidungsstücken und dergleichen, deren Missbrauch zu befürchten ist;
 b.
 die Beschränkung oder der Entzug des Aufenthalts im Freien;
 c.
 die Unterbringung in einer zweckdienlichen Zelle.
+1
+
 Art. 10 *
 
 Einzelhaft
-
-1
 
 Die Fachstelle Justizvollzug ordnet nötigenfalls Einzelhaft gemäss Artikel
 78 StGB an. *
 2
 Im Übrigen wird die Freiheitsstrafe im Gemeinschaftshaft durchgeführt, soweit dies aus betrieblichen Gründen möglich ist. *
+1
+
 Art. 11 *
 
 Zuständigkeit der Staats- und Jugendanwaltschaft
-
-1
 
 Gegenüber Untersuchungsgefangenen ist für alle Anordnungen die Staatsund Jugendanwaltschaft zuständig. Diese hat dafür zu sorgen, dass der
 Zweck der Inhaftierung nicht gefährdet wird.
@@ -191,6 +189,8 @@ Zweck der Inhaftierung nicht gefährdet wird.
 Die Zuständigkeit der Staats- und Jugendanwaltschaft ist insbesondere
 auch bei Krankheit (Art. 31 und 32) oder Tod (Art. 33) und in Bezug auf die
 Gewährung von Besuchen (Art. 35) zu beachten.
+1
+
 3
 
 III F/3
@@ -199,19 +199,17 @@ Art. 12 *
 
 Gefangenenbetreuer *
 
-1
-
 Die Gefangenenbetreuer sind der Fachstelle Justizvollzug unterstellt. *
 2
 Die Gefangenenbetreuer unterbreiten der Fachstelle Justizvollzug rechtzeitig im Voraus den Vorschlag des Einsatzplanes für den Folgemonat zur Genehmigung. *
+1
+
 Art. 13
 
 Orientierung der Gefangenen, Kontrollpflicht
 
-1
-
-Die Gefangenenbetreuer übergeben den Gefangenen gleich nach der Einweisung ein Exemplar der Hausordnung, orientieren sie darüber und erteilen
-ihnen die nötigen Anweisungen. Sie führen eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten: *
+Die Gefangenenbetreuer übergeben den Gefangenen gleich nach der
+Einweisung ein Exemplar der Hausordnung, orientieren sie darüber und erteilen ihnen die nötigen Anweisungen. Sie führen eine Kontrolle über alle eingewiesenen Gefangenen. Diese soll enthalten: *
 a.
 Geschlechts- und Vornamen, Geburtsdatum, Beruf, Heimatort und
 Wohnort des Gefangenen;
@@ -221,18 +219,19 @@ c.
 Zellennummer;
 d.
 Krankenkasse des Gefangenen.
+1
+
 Art. 14 *
 
 Meldung der Entlassung
 
+Die Gefangenenbetreuer erheben die vorgeschriebenen statistischen Daten
+und melden sie den zuständigen Stellen. *
 1
 
-Die Gefangenenbetreuer erheben die vorgeschriebenen statistischen Daten und melden sie den zuständigen Stellen. *
 Art. 15 *
 
 Allgemeine Aufgaben der Gefangenenwarte
-
-1
 
 Den Gefangenbetreuern obliegen alle ihnen durch diese Verordnung übertragenen Aufgaben. Sie haben für die Durchführung der Bestimmungen dieser Verodnung zu sorgen, soweit sie in ihrer Kompetenz stehen. *
 2
@@ -246,14 +245,16 @@ für gebührende, korrekte Behandlung jedes Gefangenen;
 d.
 für das Spazierenführen der Gefangenen;
 e.
-für die Sicherstellung der ärztlichen, sozialen und seelsorgerischen
-Betreuung der Eingewiesenen;
+für die Sicherstellung der ärztlichen, sozialen und seelsorgerischen Betreuung der Eingewiesenen;
 f.
 für die Aufrechterhaltung von Sicherheit, Ruhe und Ordnung;
-g. * für eine angemessene und zweckmässige Beschäftigung der Insassen.
+g. *
+für eine angemessene und zweckmässige Beschäftigung der Insassen.
 3
 Für den Umgang mit gemein- oder fluchtgefährlichen Gefangenen können
 die Gefangenenbetreuer die Polizei beiziehen. *
+1
+
 Art. 15a * ……
 
 4
@@ -263,52 +264,49 @@ Art. 16 *
 
 Zellenkontrolle *
 
-1
-
 Die Gefangenenbetreuer besichtigen und kontrollieren in unregelmässigen
 Abständen, mindestens aber einmal pro Woche, die Zellen der Insassen und
 erstatten der Fachstelle Justizvollzug bzw. der Staats- und Jugendanwaltschaft bei besonderen Vorkommnissen Meldung. *
+1
+
 Art. 17
 
 Meldepflicht
-
-1
 
 Wünscht ein Gefangener vor die Fachstelle zu treten, so haben die Gefangenenbetreuer dies unverzüglich der Fachstelle oder deren Stellvertretung
 zu melden. *
 2
 Wünscht ein Untersuchungsgefangener mit der Staats- und Jugendanwaltschaft in Kontakt zu treten, so ist diese unverzüglich zu benachrichtigen. *
-Art. 17a * Gefängnishaushalt
 1
 
+Art. 17a * Gefängnishaushalt
 Die Gefangenenbetreuer führen die monatliche Gefangenschaftsrechnung
 und rechnen mit der Staatskasse ab, namentlich auch bezüglich des Kostgeldes und des Arbeitsentgelts. *
 2
 Das Departement setzt nach Massgabe des übergeordneten Rechts und
 unter Vorbehalt von Vorgaben des Konkordates die Kostgeldansätze fest.
+1
+
 Art. 18 *
 
 Persönlicher Umgang mit den Gefangenen *
-
-1
 
 Die Gefangenenbetreuer beachten im persönlichen Umgang mit den Gefangenen die bewährten Grundsätze von Nähe und Distanz. *
 2
 Bei Kollusionsgefahr kann die Staats- und Jugendanwaltschaft anordnen,
 dass einzelne Gefangene nicht untereinander Kontakt haben. *
+1
 
 1.3. Pflichten der Fachstelle Justizvollzug im Bereich Gefangenenwesen *
 Art. 19 *
 
 Zuständigkeiten, Aufsicht
 
+Der Fachstelle Justizvollzug obliegt die Aufsicht über das Gefangenenwesen und das Überwachen der Einhaltung der einschlägigen Vorschriften.
+2–3
+…… *
 1
 
-Der Fachstelle Justizvollzug obliegt die Aufsicht über das Gefangenenwesen und das Überwachen der Einhaltung der einschlägigen Vorschriften.
-2
-…… *
-3
-…… *
 Art. 20 *
 
 ……
@@ -317,23 +315,22 @@ Art. 21 *
 
 Inspektion, Kontrollen
 
-1
-
 Die Fachstelle Justizvollzug nimmt regelmässig Zelleninspektionen vor und
 befragt die Gefangenen in Abwesenheit der Gefangenenbetreuer über die
 Wartung und Verpflegung. Bei Missständen schafft sie umgehend Abhilfe
 und informiert nötigenfalls die vorgesetzte Stelle. *
+1
+
 5
 
 III F/3
-2
-
 Die Gefangenenbetreuer veranlassen Urinkontrollen, insbesondere nach
 der Rückkehr von Gefangenen aus Urlauben sowie bei Verdacht auf Konsum
 illegaler oder im Strafvollzug verbotener Substanzen. *
 3
 Zur Durchführung weiterer Kontrollen leistet die Kantonspolizei auf Gesuch
 hin Fach- und Amtshilfe.
+2
 
 1.4. …… *
 Art. 22 *
@@ -346,30 +343,30 @@ Art. 23 *
 
 Allgemeine Verhaltenspflichten
 
-1
-
 Die Eingewiesenen haben sich ruhig und anständig zu verhalten und die
 Anweisungen der Gefangenenbetreuer zu befolgen. *
 2
 Sie halten ihre Zellen sauber und in Ordnung und behandeln die Einrichtungen des Gefängnisses mit Sorgfalt.
+1
+
 Art. 24
 
 Verbot des Verkehrs mit Personen ausserhalb des Gefängnisses
 
-1
-
 Die Gefangenen dürfen sich nicht mit Personen ausserhalb des Gefängnisses unterhalten und von diesen weder etwas empfangen noch ihnen etwas
 übergeben. Vorbehalten bleiben die Bestimmungen unter dem Titel 2.3 dieser Verordnung. *
-Art. 25 *
 1
+
+Art. 25 *
 
 Zelleneinrichtung, Schadenersatz
 
-Die Gefangenen dürfen ihre Zellen in angemessener Weise mit persönlichen Gegenständen einrichten, soweit dadurch nicht Ordnung und Sicherheit gefährdet werden. Bilder dürfen nur an den dafür vorgesehenen Stellen
+Die Gefangenen dürfen ihre Zellen in angemessener Weise mit persönli chen Gegenständen einrichten, soweit dadurch nicht Ordnung und Sicherheit gefährdet werden. Bilder dürfen nur an den dafür vorgesehenen Stellen
 aufgehängt werden.
 2
 Bei Beschädigung von Zelle oder anderen Einrichtungen des Gefängnisses
 ist Schadenersatz zu leisten.
+1
 
 6
 
@@ -378,8 +375,6 @@ III F/3
 Art. 26 *
 
 Arbeit der Gefangenen, Arbeitsentgelt
-
-1
 
 Die Gefangenen sind verpflichtet, die ihnen zugewiesenen Arbeiten zu verrichten. Die Arbeit und Beschäftigung hat soweit als möglich ihren Fähigkeiten, ihrer Ausbildung und ihren Neigungen sowie dem Arbeitsangebot zu
 entsprechen. *
@@ -390,11 +385,11 @@ Die Strafgefangenen können mit dem Einverständnis der Fachstelle Justizvollzug
 zulassen.
 4
 Die Gefangenenbetreuer setzen das Arbeitsentgelt nach Massgabe von Artikel 12 der Verordnung zum Straf- und Massnahmenvollzug und zur Opferhilfe (VSMO)1) und der anwendbaren Konkordatsrichtlinien fest. Die Entschädigung geht zulasten der Staatskasse. *
+1
+
 Art. 27 *
 
 Spaziergänge
-
-1
 
 Gefangenen, die nicht im Freien arbeiten, ist der Spaziergang von einer
 Stunde pro Tag unter Aufsicht zu gestatten. *
@@ -402,28 +397,30 @@ Stunde pro Tag unter Aufsicht zu gestatten. *
 …… *
 3
 Vorbehalten bleibt eine Beschränkung aus disziplinarischen sowie zwingenden betrieblichen Gründen oder bei gefährlichen Gefangenen. *
+1
+
 Art. 28
 
 Verpflegung
-
-1
 
 Die Eingewiesenen erhalten pro Tag drei Mahlzeiten, bei deren Zusammensetzung der Glaubenszugehörigkeit soweit als möglich Rechnung getragen
 wird. Die Nahrung soll ausreichend, einfach und gesund sein.
 2
 Diätkost sowie andere spezielle oder zusätzliche Verpflegung wird nur auf
 Anordnung des Gefängnisarztes abgegeben.
+1
+
 Art. 29
 
 Kleider, Wäsche
 
-1
-
 Für Kleidung und Wäsche haben grundsätzlich die Gefangenen selber bzw.
-deren Angehörige oder die Sozial- bzw. Erwachsenenschutzbehörde zu sorgen bzw. aufzukommen. Notwendige fehlende Bekleidung wird vom Gefängnis zur Verfügung gestellt und den Gefangenen bei der Entlassung wieder abgenommen. *
+deren Angehörige oder die Sozial- bzw. Erwachsenenschutzbehörde zu sorgen bzw. aufzukommen. Notwendige fehlende Bekleidung wird vom Gefängnis zur Verfügung gestellt und den Gefangenen bei der Entlassung wieder
+abgenommen. *
 2
 Die Kleidung und Leibwäsche soll nach Bedarf gewechselt und gewaschen
 werden. *
+1
 
 1)
 
@@ -436,30 +433,29 @@ Art. 30
 
 Körperpflege
 
-1
-
 Die Eingewiesenen sind zur Körperpflege verpflichtet. Es werden ihnen dafür folgende Möglichkeiten gewährt: *
 a.
 tägliches Waschen und Rasieren;
-b. * mindestens zwei Duschgelegenheiten pro Woche;
+b. *
+mindestens zwei Duschgelegenheiten pro Woche;
 c.
 bei Bedarf Gelegenheit zum Haareschneiden.
 2
 Zur erkennungsdienstlichen Behandlung durch die Polizei haben die Gefangenen gewaschen, gekämmt und rasiert zu erscheinen. Die Polizei hat
 die Gefangenenbetreuer darüber genügend frühzeitig zu informieren. *
+1
+
 Art. 31 *
 
 Krankheit
 
-1
-
 Meldet sich ein Gefangener krank oder besteht Verdacht auf eine Erkrankung, so haben die Gefangenenbetreuer umgehend den Gefängnisarzt und
 die Fachstelle Justizvollzug zu benachrichtigen. *
+1
+
 Art. 32
 
 Ärztliche Behandlung
-
-1
 
 Nimmt der Gefängnisarzt bei einem Gefangenen eine schwere oder ansteckende Krankheit wahr, die eine Spitalbehandlung erfordert, so orientiert er
 die Fachstelle Justizvollzug und veranlasst mit deren Einverständnis die nötigen weiteren Schritte. Klinische Behandlungen sind nach Möglichkeit und
@@ -468,26 +464,29 @@ Notwendigkeit in einem Spital mit Sicherheitsabteilung oder in einer psychiatris
 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
 3
 Die Kosten ärztlicher Behandlung gehen grundsätzlich zulasten der gefangenen Person bzw. von deren Krankenkasse; subsidiär haften dafür bei Fürsorgeabhängigkeit die Sozialhilfe und schliesslich die Fachstelle Justizvollzug. *
-Art. 32a * Abgabe von Arzneimitteln
 1
 
+Art. 32a * Abgabe von Arzneimitteln
 Arzneimittel dürfen von den Gefangenenbetreuern grundsätzlich nur auf
 Anordnungen des Gefängnisarztes abgegeben werden. *
+1
+
 Art. 33 *
 
 Tod eines Gefangenen
 
-1
-
 Stirbt ein Gefangener, so verständigen die Gefangenenbetreuer sofort die
 Kantonspolizei und die Fachstelle Justizvollzug. Der Gefängnisarzt nimmt
 die Totenschau vor und stellt den Totenschein aus. Die Fachstelle Justizvollzug macht die Mitteilung an das Zivilstandsamt. *
-Art. 34
 1
+
+Art. 34
 
 Gefängnisarzt
 
-Als Gefängnisarzt amtet der Bezirksarzt für das Glarner Mittelland, bei Verhinderung ein anderer Bezirksarzt. *
+Die Fachstelle Justizvollzug sorgt für die medizinische Versorgung der Gefangenen durch eine Gefängnisärztin oder einen Gefängnisarzt und deren
+Stellvertretung. *
+1
 
 8
 
@@ -496,8 +495,6 @@ III F/3
 Art. 35 *
 
 Besuche
-
-1
 
 Die eingewiesenen Personen dürfen im Rahmen der Hausordnung Besuch
 empfangen.
@@ -513,9 +510,9 @@ Die Besuche pro Insasse sind grundsätzlich auf eine Stunde beschränkt; in
 besonderen Fällen kann eine längere Besuchszeit oder ein Besuch ausserhalb der ordentlichen Besuchszeiten bewilligt werden, soweit es der Gefängnisbetrieb zulässt. *
 6
 Die Besuche finden in dafür vorgesehenen Besuchszimmern statt. *
-Art. 35a * Durchführung des Besuchsrechts
 1
 
+Art. 35a * Durchführung des Besuchsrechts
 Die Besuchenden haben sich über ihre Identität auszuweisen.
 Eine Bewilligung kann aus Sicherheitsgründen davon abhängig gemacht
 werden, dass sich die Besuchenden einer Durchsuchung der Kleider und
@@ -525,6 +522,7 @@ Besuchende dürfen den Eingewiesenen weder etwas übergeben noch
 übernehmen. Die Unterhaltung darf sich nicht auf das hängige Strafverfahren beziehen.
 4
 Die Überwachung des Besuchs ist ohne Wissen der Beteiligten nicht zulässig. Vorbehalten bleiben strafprozessuale Massnahmen.
+1
 2
 
 Art. 36 *
@@ -535,49 +533,46 @@ Art. 37 *
 
 Briefe, Pakete
 
-1
-
 Die Eingewiesenen haben das Recht, Briefe abzusenden sowie Briefe und
 Pakete zu empfangen.
 2
 Ein- und ausgehende Briefe und andere Sendungen unterliegen im Untersuchungsverfahren der Kontrolle der Staats- und Jugendanwaltschaft, im
 Vollzug der Kontrolle der Gefangenenbetreuer. Im Strafvollzug kann bei begründeter Annahme, dass der Haftzweck und die Sicherheit nicht gefährdet
 werden, die Kontrolle auf Stichproben beschränkt werden. Vorbehalten bleiben abweichende Vorschriften bei besonderen Vollzugsformen. *
+1
 
 9
 
 III F/3
-3
-
-Briefe mit ungebührlichem Inhalt oder Mitteilungen, die sich auf das hängi ge Strafverfahren beziehen oder anderweitig gegen den Zweck der Haft verstossen, werden nicht weitergeleitet. Die eingewiesene Person ist darüber
+Briefe mit ungebührlichem Inhalt oder Mitteilungen, die sich auf das hängige Strafverfahren beziehen oder anderweitig gegen den Zweck der Haft verstossen, werden nicht weitergeleitet. Die eingewiesene Person ist darüber
 zu informieren, wenn ein Brief nicht weitergeleitet oder ausgehändigt,
 sondern zu den Akten gelegt wird.
 4
 Der Briefverkehr mit der Strafverteidigung und den Aufsichtsbehörden darf
 nicht kontrolliert werden.
+3
+
 Art. 38 *
 
 Schweigepflicht
 
-1
-
 Über Kenntnisse, die durch Beaufsichtigung von Gesprächen und Kontrolle
 von Briefen und anderen Sendungen erlangt werden, ist Stillschweigen zu
 bewahren, ausgenommen wenn solche Kenntnisse der Untersuchung dienen.
+1
+
 Art. 39 *
 
 Genussmittel
 
-1
-
 Es besteht kein Anspruch auf Alkoholkonsum.
 2
 Die Gefangenenbetreuer können das Rauchen an dafür geeigneten Örtlichkeiten erlauben. *
+1
+
 Art. 40 *
 
 Telefongespräche
-
-1
 
 Die Insassen dürfen im Rahmen der Hausordnung des Gefängnisses das
 Telefon auf eigene Kosten benutzen. Den verschiedenen Haftarten ist Rechnung zu tragen. *
@@ -586,11 +581,11 @@ Telefonisch eingegangene Mitteilungen werden nur in begründeten Fällen
 weitergeleitet.
 3
 Im Übrigen gelten die Artikel 37 und 38 sinngemäss.
+1
+
 Art. 41 *
 
 Seelsorge
-
-1
 
 Gefangene dürfen auf Wunsch und im Einverständnis der Gefangenenbetreuer von Geistlichen, Seelsorgern oder Predigern betreut werden. *
 2
@@ -598,8 +593,9 @@ Diese Besuche werden, unter Vorbehalt des Missbrauchs, in der Regel
 nicht beaufsichtigt. Sie haben nach Möglichkeit zu den üblichen Besuchszeiten zu erfolgen.
 3
 …… *
-Art. 42 *
 1
+
+Art. 42 *
 
 Soziale Betreuung
 
@@ -609,14 +605,14 @@ aufmerksam zu machen. *
 2
 Im Einverständnis mit der Fachstelle Justizvollzug können auch andere
 Fachpersonen beigezogen werden.
+1
+
 10
 
 III F/3
 Art. 43 *
 
 Vergünstigungen
-
-1
 
 Gefangene dürfen bis zu drei Bücher auf einmal aus der Gefängnisbibliothek beziehen. *
 2
@@ -628,38 +624,45 @@ Kosten erlaubt werden. Die notwendigen Anweisungen über die Benutzung
 erteilen die Gefangenenbetreuer. Werden Dritte durch den Betrieb gestört
 oder wird das Gerät auf irgendeine Art missbraucht, wird dieses sofort eingezogen. *
 4
-Gefährdet der Bezug von Büchern, Zeitungen, Zeitschriften oder die Benutzung eines Radio- oder Fernsehgerätes den Haftzweck oder die Sicherheit oder verursachen diese Vergünstigungen erhebliche Umtriebe, sind sie
-von der Fachstelle Justizvollzug zu beschränken oder zu verbieten.
+Gefährdet der Bezug von Büchern, Zeitungen, Zeitschriften oder die Benutzung eines Radio- oder Fernsehgerätes den Haftzweck oder die Sicherheit
+oder verursachen diese Vergünstigungen erhebliche Umtriebe, sind sie von
+der Fachstelle Justizvollzug zu beschränken oder zu verbieten.
 5
 Über die Benutzung von Aufnahme- und Wiedergabegeräten sowie weiterer elektronischer Geräte entscheidet die Fachstelle Justizvollzug bzw. die
 Staats- und Jugendanwaltschaft. *
+1
+
 Art. 44
 
 Urlaub
 
-1
-
 Es besteht kein Rechtsanspruch auf Urlaub.
 Die Gewährung von Urlauben richtet sich nach Artikel 11 VSMO und der
 Richtlinie der Ostschweizer Strafvollzugskommission 1). *
+1
 2
 
 2.4. …… *
-Art. 45 *
+Art. 45–48 *
 
 ……
 
-Art. 46 *
+2.5. Entlassung
+Art. 49 *
 
-……
+Untersuchungs- und Sicherheitsgefangene
 
-Art. 47 *
+Die Entlassung der Untersuchungs- und Sicherheitsgefangenen erfolgt auf
+Verfügung der Staats- und Jugendanwaltschaft bzw. des zuständigen Gerichtes.
+1
 
-……
+Art. 50 *
 
-Art. 48 *
+Strafgefangene
 
-……
+Die Entlassung aus dem Strafvollzug erfolgt ohne Weiteres nach Ablauf der
+Strafdauer oder auf Anweisung der zuständigen Behörden.
+1
 
 1)
 
@@ -669,23 +672,6 @@ www.prison.ch
 11
 
 III F/3
-2.5. Entlassung
-Art. 49 *
-
-Untersuchungs- und Sicherheitsgefangene
-
-1
-
-Die Entlassung der Untersuchungs- und Sicherheitsgefangenen erfolgt auf
-Verfügung der Staats- und Jugendanwaltschaft bzw. des zuständigen Gerichtes.
-Art. 50 *
-
-Strafgefangene
-
-1
-
-Die Entlassung aus dem Strafvollzug erfolgt ohne Weiteres nach Ablauf der
-Strafdauer oder auf Anweisung der zuständigen Behörden.
 Art. 51 *
 
 ……
@@ -694,31 +680,26 @@ Art. 52 *
 
 Austritt, Kontrolle der Zelle
 
-1
-
 Vor der Entlassung sind die Zelle und das Inventar von den Gefangenenbetreuern auf allfällige Schäden zu kontrollieren. *
 2
 Die Eingewiesenen haften für den von ihnen schuldhaft verursachten Schaden. Dieser kann mit dem verwalteten Bargeld verrechnet werden.
 3
-Die abgenommenen Effekten, Schriften und das Bargeld sind den Gefangenen gegen unterschriftliche Bestätigung auszuhändigen. Grössere Beträge aus Arbeitsentgelt werden in der Regel auf ein Konto des Gefangenen
+Die abgenommenen Effekten, Schriften und das Bargeld sind den Gefan genen gegen unterschriftliche Bestätigung auszuhändigen. Grössere Beträge aus Arbeitsentgelt werden in der Regel auf ein Konto des Gefangenen
 überwiesen; kleine Beträge können in bar ausbezahlt werden. *
+1
 
 2.6. …… *
-Art. 53 *
-
-……
-
-Art. 54 *
+Art. 53–54 *
 
 ……
 
 3. Schlussbestimmung
 Art. 55
-1
 
 Inkraftsetzung
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft und ersetzt das Gefängnisreglement vom 25. September 1978. *
+1
 
 12
 
@@ -2244,6 +2225,16 @@ geändert
 
 SBE 2014 27
 
+18.12.2018
+
+01.04.2019
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE 2018 52
+
 16
 
 III F/3
@@ -3245,6 +3236,16 @@ geändert
 
 SBE 2014 27
 
+Art. 34 Abs. 1
+
+18.12.2018
+
+01.04.2019
+
+geändert
+
+SBE 2018 52
+
 Art. 35
 
 20.05.1997
@@ -3465,16 +3466,6 @@ geändert
 
 SBE 2014 27
 
-Art. 41 Abs. 3
-
-22.04.2014
-
-01.09.2014
-
-aufgehoben
-
-SBE 2014 27
-
 19
 
 III F/3
@@ -3487,6 +3478,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 41 Abs. 3
+
+22.04.2014
+
+01.09.2014
+
+aufgehoben
+
+SBE 2014 27
 
 Art. 42
 
