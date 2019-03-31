@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.17"
 title: "Verordnung über das Waldreservat Grand-Paine–Auta-Chia, auf dem Gebiet der Gemeinde Cerniat"
 lang: "fr"
-version: "2003-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.17/versions/5358/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.17/versions/5968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6395"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière Grand-Paine–Auta-Chia, sur le territoire de la commune de Cerniat
 
-du 25.11.2003 (version entrée en vigueur le 01.12.2003)
+du 25.11.2003 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -25,7 +25,7 @@ Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophe
 
 Considérant:
 
-Le périmètre de la réserve forestière Grand-Paine–Auta-Chia, sur le territoire de la commune de Cerniat, englobe des forêts domaniales, propriété de l'Etat de Fribourg, Service des forêts et de la faune. Sa surface est de 246 hectares. La majeure partie de cette aire forestière a été reboisée il y a plus de cent ans. Elle abrite notamment le grand tétras, espèce indicatrice de forêts de montagne diversifiées et riches en espèces.
+Le périmètre de la réserve forestière Grand-Paine–Auta-Chia, sur le territoire de la commune de Cerniat, englobe des forêts domaniales, propriété de l'Etat de Fribourg, Service des forêts et de la nature. Sa surface est de 246 hectares. La majeure partie de cette aire forestière a été reboisée il y a plus de cent ans. Elle abrite notamment le grand tétras, espèce indicatrice de forêts de montagne diversifiées et riches en espèces.
 
 La réserve forestière Grand-Paine–Auta-Chia compte trois secteurs. Le premier comprend les forêts touchées par l'ouragan Lothar, les 26 et 27 décembre 1999. La présence de surfaces versées, dont le bois a été laissé sur place (11 ha), contribue essentiellement à la diversification de ce milieu. L'évolution de ces surfaces durant les prochaines années se fera sans intervention de l'homme. Le deuxième secteur consiste en une réserve forestière intégrale et ne subira en principe aucune intervention de l'homme. Il représente une surface de 62 hectares. Le solde de la surface (173 ha) est constitué d'une réserve forestière partielle, où des interventions périodiques ciblées visent à augmenter la diversité biologique ainsi que la transformation des peuplements homogènes d'épicéas en une forêt en station.
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>1</sup> Est déclaré réserve forestière Grand-Paine–Auta-Chia le territoire situé sur la commune de Cerniat compris dans le périmètre figurant sur le plan au 1:15'000 établi le 3 novembre 2003 par le Bureau Nouvelle Forêt Sàrl, à Fribourg.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La réserve est constituée pour une durée de cinquante ans, sous réserve de l'octroi des aides financières de la Confédération pour les mesures de protection et d'entretien des réserves forestières.
 
@@ -58,7 +58,7 @@ Arrête:
 - a) les interventions visant à protéger la population, ainsi que les habitations et les installations sises en aval, contre les chutes de pierres ou de blocs, les éboulements rocheux et les glissements de terrain;
 - b) les interventions sylvicoles visant à éliminer les arbres versés sur les pâturages;
 - c) les coupes de sécurité le long des chemins et sentiers pédestres;
-- d) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
+- d) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
 - e) l'éventuelle création d'un sentier didactique ou la pose de panneaux explicatifs concernant la réserve forestière;
 - f) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière.
 
@@ -73,11 +73,17 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 25.11.2003 | Acte | acte de base | 01.12.2003 | 2003_165 |
+| 02.04.2019 | Préambule | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, d) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 25.11.2003 | 01.12.2003 | 2003_165 |
+| Préambule | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, d) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.97 jusqu'au 14.09.2010.
