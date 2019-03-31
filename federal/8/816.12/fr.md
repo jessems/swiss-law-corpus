@@ -4,8 +4,8 @@ sr: "816.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Ordonnance du 22 mars 2017 sur les aides financières pour le dossier électronique du patient (OFDEP)"
 lang: "fr"
-version: "2017-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-fr-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20190401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du patient
 816.12
 
 (OFDEP)
-du 22 mars 2017 (Etat le 16 mai 2017)
+du 22 mars 2017 (Etat le 1er avril 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 22, al. 3, de la loi fédérale du 19 juin 2015 sur le dossier électronique
@@ -61,8 +61,7 @@ Critères
 
 a.
 
-sur avis favorable des cantons concernés ou de la Conférence suisse des
-directrices et directeurs cantonaux de la santé (CDS);
+sur avis favorable des cantons concernés ou de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS);
 
 b.
 
@@ -170,13 +169,13 @@ du patient.
 2 Les communautés et les communautés de référence qui ne satisfont pas aux condi-
 
 tions visées à l’al. 1 reçoivent un montant de 300 000 francs au plus.
-Art. 9
+Art. 93
 
 Composante variable
 
 Les communautés de référence visées à l’art. 8, al. 1, reçoivent, en plus du montant
 visé à l’art. 8, al. 1, deux francs par personne habitant dans leur rayon d’activité,
-mais au maximum quatre millions de francs.
+mais au maximum huit millions de francs.
 Art. 10
 
 Ordre de priorité
@@ -194,6 +193,9 @@ Art. 11
 Demande
 
 La demande d’aide financière doit comporter les indications suivantes:
+
+3
+
 a.
 
 la composition prévue de la communauté ou de la communauté de référence;
@@ -219,11 +221,8 @@ e.
 
 une preuve du montant du cofinancement cantonal ou des contributions allouées ou assurées par un canton ou un tiers.
 
-Art. 12
-
-Traitement des demandes
-
-1 L’OFSP peut exiger que des demandes soient coordonnées avec d’autres projets.
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019
+(RO 2019 939).
 
 3
 
@@ -231,6 +230,11 @@ Traitement des demandes
 
 Dossier du patient
 
+Art. 12
+
+Traitement des demandes
+
+1 L’OFSP peut exiger que des demandes soient coordonnées avec d’autres projets.
 2 Il prend en général sa décision trois mois après réception des avis des cantons ou
 
 de la CDS.
@@ -307,8 +311,7 @@ les coûts liés à la constitution du secrétariat, ainsi qu’à la clarificat
 1.1.4 à la formation des professionnels de la santé à l’utilisation du dossier
 électronique du patient, y compris la mise en place d’un service
 d’assistance pour les professionnels de la santé;
-1.1.5 à la mise en place du système de gestion de la protection et de la
-sécurité des données (art. 12 O du 22 mars 2017 sur le dossier électronique du patient3).
+1.1.5 à la mise en place du système de gestion de la protection et de la sécurité des données (art. 12 O du 22 mars 2017 sur le dossier électronique du patient4).
 
 1.2
 
@@ -329,7 +332,7 @@ Sont imputables les coûts liés à la mise en place:
 2.1.1 de l’index des patients, dans lequel les identificateurs locaux d’un
 patient utilisés dans les systèmes primaires sont regroupés et associés au numéro d’identification du patient;
 
-3
+4
 
 RS 816.11
 
