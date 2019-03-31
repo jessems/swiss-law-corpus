@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "fr"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/5385/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/6010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'utilisation des rives des lacs par les particuliers
 
-du 20.02.1973 (version entrée en vigueur le 01.05.2016)
+du 20.02.1973 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Le Service de l'environnement, le Service des constructions et de l'aménagement, l'Office de la circulation et de la navigation, le Service de la nature et du paysage et les conseils communaux des communes riveraines des lacs sont chargés d'étudier en commun toutes mesures tendant à supprimer les passerelles et les débarcadères privés implantés avec ou sans autorisation sur le domaine public et à les remplacer par des ports de petite batellerie.
+<sup>1</sup> Le Service de l'environnement, le Service des constructions et de l'aménagement, l'Office de la circulation et de la navigation, le Service des forêts et de la nature et les conseils communaux des communes riveraines des lacs sont chargés d'étudier en commun toutes mesures tendant à supprimer les passerelles et les débarcadères privés implantés avec ou sans autorisation sur le domaine public et à les remplacer par des ports de petite batellerie.
 
 ###### Art. 2
 
@@ -79,6 +79,7 @@ BL/AGS 1973 f 31 / d 31
 | 08.04.2003 | Art. 1 | modifié | 01.01.2003 | 2003_054 |
 | 27.05.2014 | Art. 1 | modifié | 01.07.2014 | 2014_052 |
 | 12.09.2016 | Art. 1 | modifié | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -89,6 +90,7 @@ BL/AGS 1973 f 31 / d 31
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 1 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |

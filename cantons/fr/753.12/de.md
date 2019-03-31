@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "de"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/5385/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/6010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Benützung der Seeufer durch Privatpersonen
 
-vom 20.02.1973 (Fassung in Kraft getreten am 01.05.2016)
+vom 20.02.1973 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Amt für Umwelt, das Bau- und Raumplanungsamt, das Amt für Strassenverkehr und Schifffahrt, das Amt für Natur und Landschaft und der Gemeinderat der Ufergemeinden sind beauftragt, gemeinsam alle Massnahmen zur Beseitigung der mit oder ohne Bewilligung auf öffentlichem Grund stehenden privaten Brücken- und Schiffsstege zu studieren, und sie durch Kleinschiffhäfen zu ersetzen.
+<sup>1</sup> Das Amt für Umwelt, das Bau- und Raumplanungsamt, das Amt für Strassenverkehr und Schifffahrt, das Amt für Wald und Natur und der Gemeinderat der Ufergemeinden sind beauftragt, gemeinsam alle Massnahmen zur Beseitigung der mit oder ohne Bewilligung auf öffentlichem Grund stehenden privaten Brücken- und Schiffsstege zu studieren, und sie durch Kleinschiffhäfen zu ersetzen.
 
 ###### Art. 2
 
@@ -79,6 +79,7 @@ BL/AGS 1973 f 31 / d 31
 | 08.04.2003 | Art. 1 | geändert | 01.01.2003 | 2003_054 |
 | 27.05.2014 | Art. 1 | geändert | 01.07.2014 | 2014_052 |
 | 12.09.2016 | Art. 1 | geändert | 01.05.2016 | 2016_111 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -89,6 +90,7 @@ BL/AGS 1973 f 31 / d 31
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 1 | geändert | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
