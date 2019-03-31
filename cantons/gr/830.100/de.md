@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41304/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/187941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Gebäudeversicherung im Kanton
 Graubünden (Gebäudeversicherungsgesetz, GebVG)
-Vom 15. Juni 2010 (Stand 1. Januar 2018)
+Vom 15. Juni 2010 (Stand 1. April 2019)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und 85 Abs. 4 der Kantonsverfassung2),
@@ -207,12 +207,19 @@ fortgesetztes Einwirken zurückzuführen sind;
 b)
 die voraussehbar waren und deren Entstehung durch rechtzeitige, zumutbare
 Massnahmen hätten verhindert werden können.
+3
+Die Regierung wird ermächtigt, Schäden, die auf ein fortgesetztes Einwirken gemäss Absatz 2 Litera a zurückzuführen sind, als versichert zu bezeichnen, wenn die
+allgemein anerkannten Kriterien für die Schadenübernahme erfüllt sind und der
+Schadenfall rückversichert ist. *
 Art. 12
 Ausgeschlossene Gefahren
 1
 Von der Versicherungsdeckung ausgeschlossen sind Schäden an Gebäuden, die mittelbar oder unmittelbar entstehen durch:
 a)
 Massnahmen oder Übungen der Armee oder des Zivilschutzes;
+4
+
+830.100
 b)
 innere Unruhen oder kriegerische Ereignisse;
 c)
@@ -221,9 +228,6 @@ d)
 Meteore;
 e)
 Veränderung der Atomkernstruktur;
-4
-
-830.100
 f)
 Wasser aus Stauanlagen.
 2
@@ -261,6 +265,9 @@ Art. 15
 
 Massnahmen bei besonderer Gefährdung
 
+5
+
+830.100
 Art. 16
 Ausschluss von der Versicherung
 1
@@ -269,11 +276,7 @@ baulichen Zustandes oder der Art ihrer Benützung besonders gefährdet sind, kö
 ganz oder für einzelne Gefahren von der Versicherungsdeckung ausgeschlossen werden, solange die Gefährdung besteht.
 2
 Ist die Beseitigung einer besonderen Gefährdung nicht zumutbar, versichert die Gebäudeversicherung das Gebäude zu höheren Prämienansätzen.
-5
-
-830.100
 3
-
 Wenn sich der Zeitwert eines Gebäudes auf 30 Prozent oder weniger des Neuwerts
 vermindert hat, wird es von einzelnen Elementarschadengefahren ausgeschlossen.
 4
@@ -295,6 +298,10 @@ der Deckungszusage der Gebäudeversicherung oder mit der Anmeldung zur amtlichen
 Die Versicherung erlischt mit dem Abbruch des Gebäudes oder nach einem Totalschaden.
 4
 Hat sich der Wert des Gebäudes nach der amtlichen Bewertung infolge Teilscha dens wesentlich vermindert, so tritt eine verhältnismässige Herabsetzung des Versicherungswerts ein. *
+
+6
+
+830.100
 Art. 18
 
 Versicherungswert
@@ -308,11 +315,7 @@ abzüglich der technischen Altersentwertung, die zufolge Alter, Abnützung, Witt
 3
 Gebäude, die zum Abbruch bestimmt oder die wegen Zerfalls nicht mehr benützbar
 sind, werden zum Abbruchwert versichert. Der Abbruchwert entspricht dem Verkaufswert des Baumaterials, soweit dieser die Kosten des Abbruchs übersteigt.
-6
-
-830.100
 4
-
 Die Gebäudeversicherung kann aus wichtigen Gründen ein Gebäude von der Neuwertversicherung ausschliessen und zum Zeitwert versichern oder mit der Eigentümerin beziehungsweise dem Eigentümer eine feste Versicherungssumme vereinbaren.
 Art. 19
 2. Ermittlung
@@ -339,6 +342,10 @@ der Baukosten angepasst. *
 2
 Von der Indexierung ausgenommen sind vereinbarte feste Versicherungssummen
 und Abbruchwerte.
+
+7
+
+830.100
 Art. 21
 Weitergabe von Daten
 1
@@ -353,16 +360,10 @@ Die Gebäudeversicherung macht dem Amt für Immobilienbewertung und den in
 Absatz 2 aufgeführten Stellen die für die Erfüllung des Auftrags notwendigen Daten
 mittels Abrufverfahren zugänglich. *
 Art. 22
+Obliegenheiten der Versicherten
 1
 …*
-
-Obliegenheiten der Versicherten
-
-7
-
-830.100
 2
-
 Die Versicherten haben die ihnen zumutbaren Vorkehrungen zur Verhütung von
 Schäden zu treffen beziehungsweise die ihnen zumutbaren Vorsichtsmassnahmen zu
 beachten. *
@@ -387,6 +388,9 @@ die Gefahrensituation von Nachbargrundstücken nicht erhöht wird.
 Beiträge können an Gebäudeschutzmassnahmen für Einzelobjekte sowie für mehrere Gebäude (koordinierter Gebäudeschutz) gewährt werden. Koordinierte Gebäudeschutzmassnahmen müssen einen gleichwertigen Schutz wie die zu ersetzenden
 Einzelmassnahmen gewährleisten.
 
+8
+
+830.100
 6. Finanzierung
 Art. 23
 Grundsatz
@@ -395,19 +399,14 @@ Die Gebäudeversicherung beschafft sich die notwendigen Mittel durch Prämien
 und Präventionsabgaben der Versicherten und sichert ihre Leistungsfähigkeit durch
 Rückstellungen, Reserven und Rückversicherung langfristig ab.
 2
-Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zwecks ver wendet werden.
+Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zwecks verwendet werden.
 Art. 24
 
 Prämien und Präventionsabgaben
 1. Bemessungsgrundsätze
 1
 Die Regierung setzt Prämien und Präventionsabgaben nach versicherungstechnischen Grundsätzen und unter Berücksichtigung der Solidarität unter den Versicherten fest.
-
-8
-
-830.100
 2
-
 Prämieneinnahmen und Präventionsabgaben müssen ausreichen, um:
 a)
 die Schäden zu vergüten;
@@ -443,7 +442,12 @@ Art. 26a *
 1
 Die Prämienrechnung hat zu begleichen, wer im Zeitpunkt der Rechnungsstellung
 Eigentümerin beziehungsweise Eigentümer des Gebäudes ist.
+
+9
+
+830.100
 2
+
 Prämienschuldnerin bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümerinnen und Stockwerkeigentümer.
 3
 Die Prämie der Bauzeitversicherung schuldet die Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer im Zeitpunkt der amtlichen Bewertung.
@@ -457,9 +461,6 @@ Für die Prämien und Präventionsabgaben besteht am Grundstück ein gesetzliche
 Pfandrecht im Sinne des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
 3
 Die Erwerberin beziehungsweise der Erwerber eines Gebäudes haftet der Gebäudeversicherung für die noch ausstehenden Prämien und Präventionsabgaben solidarisch mit der Veräusserin beziehungsweise dem Veräusserer.
-9
-
-830.100
 Art. 28
 5. Verjährung
 1
@@ -487,10 +488,14 @@ Die Gebäudeversicherung schliesst Rückversicherungsverträge ab, die einen aus
 2
 Sie kann sich an entsprechenden Institutionen und an Gefahrengemeinschaften für
 Katastrophenrisiken beteiligen.
+
+10
+
+830.100
 Art. 32
 Berichterstattung
 1
-Die Gebäudeversicherung informiert im Anhang zur Jahresrechnung über die ver sicherungstechnischen Rückstellungen, die Rückstellungen für die Anlagerisiken,
+Die Gebäudeversicherung informiert im Anhang zur Jahresrechnung über die versicherungstechnischen Rückstellungen, die Rückstellungen für die Anlagerisiken,
 die Reserven und die Rückversicherungen.
 
 7. Schadenfall
@@ -502,12 +507,7 @@ nach Schadeneintritt angemeldete Ansprüche sind verwirkt. *
 2
 Die Geschädigten sind verpflichtet, für die Minderung des Schadens zu sorgen.
 Wird diese Pflicht schuldhaft verletzt, kann die Gebäudeversicherung ihre Versicherungsleistung kürzen.
-
-10
-
-830.100
 3
-
 Am beschädigten Gebäude dürfen ohne Zustimmung der Gebäudeversicherung
 keine wesentlichen Veränderungen vorgenommen werden. Die Entschädigung wird
 verweigert oder gekürzt, soweit dadurch die Feststellung des Schadens beeinträchtigt wird.
@@ -534,7 +534,12 @@ Art. 36
 Wird ein Gebäude wiederhergestellt, bezahlt die Gebäudeversicherung die tatsächlichen Wiederherstellungskosten, höchstens aber den ermittelten Schadensbetrag bis
 zur Höhe des Versicherungswerts. Wertverminderungen seit der letzten amtlichen
 Bewertung sind zu berücksichtigen. *
+
+11
+
+830.100
 2
+
 Anspruch auf die Abgeltung der Wiederherstellungskosten des Gebäudes hat die
 Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer im Zeitpunkt des
 Schadenereignisses beziehungsweise eine erste Erwerberin beziehungsweise ein erster Erwerber des Grundstücks nach dem Schadenereignis. *
@@ -543,7 +548,8 @@ Art. 37
 1
 Wird ein Gebäude nicht innert drei Jahren seit dem Schadenereignis am gleichen
 Ort wiederhergestellt, wird der Zeitwert entschädigt; die Gebäudeversicherung kann
-einen Wiederaufbau an einem andern Ort innerhalb des Kantons bewilligen. *
+einen Wiederaufbau an einem andern Ort innerhalb des Kantons oder den Erwerb eines bestehenden Gebäudes bewilligen. Für den Erwerb eines bestehenden Gebäudes
+wird dessen Zeitwert angerechnet. Der Erwerb eines bestehenden Gebäudes und damit verbundene Investitionen werden bis maximal zum Versicherungswert des zerstörten Gebäudes entschädigt. *
 1bis
 Die Gebäudeversicherung kann die Frist für die Wiederherstellung oder den Wiederaufbau auf Gesuch hin zweimal je um maximal drei Jahre verlängern. Während
 hängigen, das Bauvorhaben betreffenden Rechtsmittelverfahren steht die Frist still. *
@@ -553,10 +559,6 @@ gleichen Zweck wiederhergestellt, darf die Entschädigung den Zeitwert nicht üb
 3
 Wenn ein beschädigter Gebäudeteil noch gebrauchstauglich ist, dessen Reparatur
 oder Ersatz aber unverhältnismässig wäre, wird ein Minderwert entschädigt.
-
-11
-
-830.100
 Art. 38
 4. Abbruchobjekte
 1
@@ -579,6 +581,10 @@ den bei der Bekämpfung eines Schadenereignisses entstandenen Schaden, soweit er
 e)
 den bei der Bekämpfung eines Schadenereignisses entstandenen Schaden an
 anderen Liegenschaftsbestandteilen wie Bäumen, Kulturen und Einfriedungen, höchstens jedoch 20 Prozent des Versicherungswertes.
+
+12
+
+830.100
 Art. 40
 Allgemeiner Selbstbehalt
 1
@@ -603,12 +609,7 @@ Verwirkung und Kürzung
 Versicherte, die ein Schadenereignis absichtlich herbeigeführt haben, verlieren jeglichen Entschädigungsanspruch.
 2
 Bei grober Fahrlässigkeit kann die Entschädigung nach Massgabe des Verschuldens um höchstens einen Drittel gekürzt werden.
-
-12
-
-830.100
 3
-
 Eine Entschädigung kann verweigert oder gekürzt werden, wenn in der Schadenmeldung oder bei der Schadenregulierung bewusst falsche Angaben gemacht werden. *
 Art. 43
 Rechte der Grundpfandgläubigerinnen und Grundpfandgläubiger
@@ -626,6 +627,9 @@ Sind Dritte für den Schaden haftbar, gehen die Schadenersatzansprüche der Vers
 Die Versicherten sind der Gebäudeversicherung für jede Handlung verantwortlich,
 welche dieses Regressrecht schmälert.
 
+13
+
+830.100
 8. Rechtspflege
 Art. 45
 Einsprache
@@ -645,10 +649,6 @@ Die Verpflichtungen der Gebäudeversicherung und der Versicherten richten sich
 nach dem Recht, unter dem sie entstanden sind. Schadenfälle, die sich vor dem Inkrafttreten dieses Gesetzes ereignet haben, werden nach bisherigem Recht erledigt.
 2
 Das Verfahren richtet sich nach dem neuen Recht.
-
-13
-
-830.100
 Art. 47a *
 Übergangsbestimmungen der Teilrevision vom 7. Dezember 2016
 1
@@ -659,6 +659,11 @@ b)
 ab dem Antrag an das Amt für Immobilienbewertung zur amtlichen Bewertung;
 c)
 ab der nächsten Revisionsschätzung durch das Amt für Immobilienbewertung.
+Art. 47b *
+Übergangsbestimmung der Teilrevision vom 3. Dezember 2019
+1
+Artikel 37 Absatz 1 und Absatz 1bis finden Anwendung auf die sich im Verfahren
+befindenden und nicht abgeschlossenen Schadenfälle.
 Art. 48
 
 Änderung von Erlassen1)
@@ -667,23 +672,29 @@ Art. 49
 Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Gebäudeversicherung im Kanton Graubünden vom 12. April 19702) aufgehoben.
-Art. 50
-Referendum, Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum.
-2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
 
 1)
 2)
-3)
 
 14
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 AGS 1970, 374
+
+830.100
+Art. 50
+Referendum, Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum.
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1) dieses Gesetzes.
+
+1)
+
 Die Referendumsfrist ist am 22. September 2010 unbenutzt abgelaufen. Mit RB vom
 26. Oktober 2010 auf den 1. Januar 2011 in Kraft gesetzt.
+
+15
 
 830.100
 
@@ -726,6 +737,11 @@ Beschluss
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
+03.12.2019
+03.12.2019
+
+16
 
 Inkrafttreten
 01.01.2011
@@ -765,6 +781,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
 
 Element
 Erlass
@@ -804,6 +823,9 @@ Art. 37 Abs. 1bis
 Art. 41 Abs. 4
 Art. 42 Abs. 3
 Art. 47a
+Art. 11 Abs. 3
+Art. 37 Abs. 1
+Art. 47b
 
 Änderung
 Erstfassung
@@ -843,6 +865,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
 2017-032
@@ -881,8 +906,9 @@ AGS Fundstelle
 2017-032
 2017-032
 2017-032
-
-15
+2020-022
+2020-022
+2020-022
 
 830.100
 
@@ -894,6 +920,7 @@ Art. 4 Abs. 1, a)
 Art. 6a
 Art. 8a
 Art. 11 Abs. 1, f)
+Art. 11 Abs. 3
 Art. 13 Abs. 1
 Art. 13 Abs. 3, a)
 Art. 14 Abs. 1
@@ -921,12 +948,12 @@ Art. 33 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
 Art. 37 Abs. 1
+Art. 37 Abs. 1
 Art. 37 Abs. 1bis
 Art. 41 Abs. 4
 Art. 42 Abs. 3
 Art. 47a
-
-16
+Art. 47b
 
 Beschluss
 15.06.2010
@@ -935,6 +962,7 @@ Beschluss
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 07.12.2016
 07.12.2016
 07.12.2016
@@ -962,10 +990,12 @@ Beschluss
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 07.12.2016
 07.12.2016
 07.12.2016
 07.12.2016
+03.12.2019
 
 Inkrafttreten
 01.01.2011
@@ -974,6 +1004,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1001,10 +1032,12 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.04.2019
 
 Änderung
 Erstfassung
@@ -1013,6 +1046,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1040,6 +1074,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1051,6 +1087,7 @@ AGS Fundstelle
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
@@ -1078,7 +1115,11 @@ AGS Fundstelle
 2017-032
 2017-032
 2017-032
+2020-022
 2017-032
 2017-032
 2017-032
 2017-032
+2020-022
+
+17
