@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung"
 lang: "fr"
-version: "2010-06-29"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5046/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la désignation des unités administratives autorisées à se gérer par prestations
 
-du 29.06.2010 (version entrée en vigueur le 29.06.2010)
+du 29.06.2010 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -32,7 +32,7 @@ Arrête:
 <sup>1</sup> Les unités administratives suivantes sont déjà autorisées à pratiquer une gestion annuelle des prestations au sens de l'article 59 LOCEA et de la section 5a de la loi du 25 novembre 1994 sur les finances de l'Etat (LFE):
 
 - a) le Service des biens culturels (SBC);
-- b) le Service des forêts et de la faune (SFF);
+- b) le Service des forêts et de la nature (SFN);
 - c) l'Institut agricole de l'Etat de Fribourg (IAG);
 - d) le Service des ponts et chaussées (SPC);
 - e) le Service archéologique (SAEF);
@@ -57,9 +57,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 29.06.2010 | Acte | acte de base | 29.06.2010 | 2010_078 |
+| 02.04.2019 | Art. 1 al. 1, b) | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.06.2010 | 29.06.2010 | 2010_078 |
+| Art. 1 al. 1, b) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
