@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/85225/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/85228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. Januar 2019)
+vom 20. Juni 2017 (Stand 1. April 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -51,6 +51,7 @@ Bestimmung
 Erlass
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 
 Änderungstyp
@@ -58,23 +59,27 @@ Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
 2019-008
 2019-023
+2019-054
 2019-023
 
 Erlassdatum
 20.06.2017
 11.09.2018
 18.12.2018
+19.03.2019
 18.12.2018
 
 Vollzugsbeginn
 01.07.2017
 01.01.2019
 01.01.2019
+01.04.2019
 01.01.2019
 
 Änderungstyp
@@ -82,12 +87,14 @@ Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
 2019-008
 2019-023
 2019-023
+2019-054
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -95,6 +102,7 @@ Erlassdatum
 11.09.2018
 18.12.2018
 18.12.2018
+19.03.2019
 
 2
 
@@ -103,18 +111,20 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2019
 
 Bestimmung
 Erlass
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 1
 
 1
 
-Hals-Nasen-Ohren
+Fassung gemäss III. Nachtrag vom 19. März 2019, nGS 2019-054.
 
-Dermatologie (inkl. Geschlechtskrankheiten)
+Hals-Nasen-Ohren
 
 Dermatologische Onkologie
 
@@ -131,8 +141,6 @@ Tumorchirurgie)
 
 Erweiterte Nasenchirurgie mit Nebenhöhlen
 
-DER1
-
 DER1.1
 
 DER1.2
@@ -146,8 +154,6 @@ HNO1.1
 HNO1.1.1
 
 HNO1.2
-
-Fassung gemäss II. Nachtrag vom 18. Dezember 2018, nGS 2019-023.
 
 Cochlea Implantate (IVHSM)
 
@@ -174,19 +180,15 @@ Stapesoperationen)
 Erweiterte Ohrchirurgie mit Innenohr und/
 oder Duraeröffnung
 
-Basispaket für elektive Leistungserbringer
+Dermatologie (inkl. Geschlechtskrankheiten)
 
-BPE
+DER1
 
 HNO1.2.1
 
-Bezeichnung
+Basispaket für elektive Leistungserbringer
 
-Basispaket Chirurgie und Innere Medizin
-
-Kürzel
-
-BP
+BPE
 
 j)
 
@@ -196,7 +198,13 @@ Dermatologie
 
 Basispaket
 
-Leistungsbereich
+Bezeichnung
+
+Basispaket Chirurgie und Innere Medizin
+
+BP
+
+Leistungsbereich Kürzel
 
 331.41
 
@@ -238,58 +246,60 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
-Stereotaktische funktionelle Neurochirurgie
-(IVHSM)
-
-Spinale Neurochirurgie
-
-Primäre und sekundäre intramedulläre
-Raumforderungen (IVHSM)
-
-Periphere Neurochirurgie
-
-Neurologie
-
-Sekundäre bösartige Neubildung des
-Nervensystems
-
-Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
-
-Zerebrovaskuläre Störungen
-
-Zerebrovaskuläre Störungen im
-Stroke Center (IVHSM)
-
-Epileptologie: Komplex-Diagnostik
+Geburtshaus St.Gallen GmbH r)
 
 Epileptologie: Komplex-Behandlung
 
 Epileptologie: Komplex-Diagnostik mit
 Intensivmonitoring (IVHSM)
 
-NCH1.1.2
-
-NCH2
-
-NCH2.1
-
-NCH3
-
-NEU1
-
-NEU2
-
-NEU2.1
-
-NEU3
-
-NEU3.1
-
-NEU4
-
 NEU4.1
 
 NEU4.2
+
+Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
+
+NEU2.1
+
+Epileptologie: Komplex-Diagnostik
+
+Sekundäre bösartige Neubildung des
+Nervensystems
+
+NEU2
+
+NEU3.1
+
+Neurologie
+
+NEU1
+
+NEU4
+
+Periphere Neurochirurgie
+
+NCH3
+
+Zerebrovaskuläre Störungen
+
+Primäre und sekundäre intramedulläre
+Raumforderungen (IVHSM)
+
+NCH2.1
+
+Zerebrovaskuläre Störungen im
+Stroke Center (IVHSM)
+
+Spinale Neurochirurgie
+
+NCH2
+
+NEU3
+
+Stereotaktische funktionelle Neurochirurgie
+(IVHSM)
+
+NCH1.1.2
 
 k)
 
@@ -298,9 +308,11 @@ Werdenberg Sarganserland
 
 Neurologie
 
-Spezialisierte Neurochirurgie
+Neurochirurgie
 
-NCH1.1
+i)
+
+Universitätsspital Zürich
 
 Behandlungen von vaskulären Erkrankungen
 NCH1.1.1 des ZNS ohne die komplexen vaskulären
@@ -309,20 +321,17 @@ Behandlungen von komplexen vaskulären
 NCH1.1.1.1
 Anomalien des ZNS (IVHSM)
 
+Spezialisierte Neurochirurgie
+
+NCH1.1
+
 Bezeichnung
 
 Kraniale Neurochirurgie
 
-Kürzel
-
 NCH1
-i)
 
-Universitätsspital Zürich
-
-Neurochirurgie
-
-Leistungsbereich
+Leistungsbereich Kürzel
 
 331.41
 
@@ -358,6 +367,10 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
+Geburtshaus St.Gallen GmbH r)
+
+Grosse Pankreaseingriffe (IVHSM)
+
 Grosse Lebereingriffe (IVHSM)
 
 Oesophaguschirurgie (IVHSM)
@@ -369,6 +382,8 @@ Spezialisierte Bariatrische Chirurgie
 
 Tiefe Rektumeingriffe (IVHSM)
 
+VIS1.2
+
 VIS1.3
 
 VIS1.4
@@ -376,44 +391,6 @@ VIS1.4
 VIS1.4.1
 
 VIS1.5
-
-n)
-
-g)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-m)
-
-Ostschweizer Kinderspital
-
-Viszeralchirurgie
-
-Grosse Pankreaseingriffe (IVHSM)
-
-VIS1.2
 
 Gastroenterologie
 
@@ -451,36 +428,57 @@ AUG1.2
 
 n)
 
+g)
+
 n)
 
-Spitalregion Fürstenland
-Toggenburg
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+m)
+
+Ostschweizer Kinderspital
+
+Viszeralchirurgie
+
+Gastroenterologie
+
+Endokrinologie
+
+Ophthalmologie
 
 n)
 
 Spital Linth
 n)
 
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-n)
-
-Hirslanden Klinik
-Stephanshorn
-
-Gastroenterologie
+Spitalregion Fürstenland
+Toggenburg
 
 Strabologie
-
-AUG1.1
 
 Spitalregion Rheintal
 Werdenberg Sarganserland
@@ -498,17 +496,28 @@ n)
 
 n)
 
-Thurklinik
+Hirslanden Klinik
+Stephanshorn
 
-Endokrinologie
+AUG1.1
 
 Bezeichnung
 
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+n)
+
+Thurklinik
+
 Ophthalmologie
-
-Kürzel
-
-AUG1
 
 n)
 
@@ -524,9 +533,9 @@ n)
 
 Rosenklinik
 
-Ophthalmologie
+AUG1
 
-Leistungsbereich
+Leistungsbereich Kürzel
 
 331.41
 
@@ -550,13 +559,9 @@ Geriatrische Klinik h)
 
 Kantonsspital St.Gallen
 
+Geburtshaus St.Gallen GmbH r)
+
 Herz
-
-Hoch-aggressive Lymphome und akute
-Leukämien mit kurativer Chemotherapie
-
-Indolente Lymphome und chronische
-Leukämien
 
 Myeloproliferative Erkrankungen und
 Myelodysplastische Syndrome
@@ -569,12 +574,6 @@ Gefässchirurgie periphere Gefässe
 (arteriell)
 Interventionen und Gefässchirurgie
 intraabdominale Gefässe
-
-HAE1
-
-HAE1.1
-
-HAE2
 
 HAE3
 
@@ -629,12 +628,10 @@ ANG1
 
 GEF1
 
-Bezeichnung
-
-Aggressive Lymphome und akute
+Indolente Lymphome und chronische
 Leukämien
 
-Kürzel
+HAE2
 
 c)
 
@@ -647,7 +644,19 @@ Gefässe
 
 Hämatologie
 
-Leistungsbereich
+Hoch-aggressive Lymphome und akute
+Leukämien mit kurativer Chemotherapie
+
+HAE1.1
+
+Bezeichnung
+
+Aggressive Lymphome und akute
+Leukämien
+
+HAE1
+
+Leistungsbereich Kürzel
 
 331.41
 
@@ -685,21 +694,13 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
+Geburtshaus St.Gallen GmbH r)
+
 Urologie
 
 Nephrologie
 
-Offene Eingriffe an der Aortenklappe
-
-Offene Eingriffe an der Mitralklappe
-
 Kardiologie (inkl. Schrittmacher)
-
-HER1.1.3
-
-HER1.1.4
-
-HER1.1.5
 
 KAR1
 
@@ -764,12 +765,9 @@ Spital Linth
 
 KAR1.1
 
-Bezeichnung
+Offene Eingriffe an der Mitralklappe
 
-Chirurgie und Interventionen an der
-thorakalen Aorta
-
-Kürzel
+HER1.1.5
 
 a)
 
@@ -780,7 +778,18 @@ Toggenburg
 
 Herz
 
-Leistungsbereich
+Offene Eingriffe an der Aortenklappe
+
+HER1.1.4
+
+Bezeichnung
+
+Chirurgie und Interventionen an der
+thorakalen Aorta
+
+HER1.1.3
+
+Leistungsbereich Kürzel
 
 331.41
 
@@ -816,12 +825,11 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
-Bewegungsapparat
-chirurgisch
+Geburtshaus St.Gallen GmbH r)
 
-Transplantationen
-
-Thoraxchirurgie
+Maligne Neoplasien des Atmungssystems
+(kurative Resektion durch Lobektomie /
+Pneumonektomie)
 
 Mediastinaleingriffe
 
@@ -839,7 +847,7 @@ Darmtransplantation
 
 Milztransplantation
 
-Chirurgie Bewegungsapparat
+THO1.1
 
 THO1.2
 
@@ -857,29 +865,31 @@ TPL6
 
 TPL7
 
-BEW1
+BEW3
 
 Handchirurgie
 
-Maligne Neoplasien des Atmungssystems
-(kurative Resektion durch Lobektomie /
-Pneumonektomie)
+Orthopädie
 
-THO1.1
-
-BEW3
+Chirurgie Bewegungsapparat
 
 Thoraxchirurgie
 
 THO1
 
-Orthopädie
+BEW1
 
 Polysomnographie
 
 PNE2
 
+Bewegungsapparat
 BEW2
+chirurgisch
+
+Transplantationen
+
+Thoraxchirurgie
 
 Cystische Fibrose
 
@@ -887,17 +897,14 @@ PNE1.3
 
 Pneumologie mit spez. Beatmungstherapie
 
-PNE1.1
-
-b)
-
-Spitalregion Rheintal
-Werdenberg Sarganserland
-
 Abklärung zur oder Status nach
 Lungentransplantation
 
-PNE1
+PNE1.1
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
+b)
 
 a)
 
@@ -905,11 +912,8 @@ Spital Linth
 
 PNE1.2
 
-Bezeichnung
+PNE1
 
-Pneumologie
-
-Kürzel
 a)
 
 Spitalregion Fürstenland
@@ -917,7 +921,11 @@ Toggenburg
 
 Pneumologie
 
-Leistungsbereich
+Bezeichnung
+
+Pneumologie
+
+Leistungsbereich Kürzel
 
 331.41
 
@@ -950,19 +958,14 @@ Ostschweizer Kinderspital
 
 Kantonsspital St.Gallen
 
+Geburtshaus St.Gallen GmbH r)
+
 Gynäkologie
 
 Rheumatologie
 
 Bewegungsapparat
 chirurgisch
-
-Leistungsbereich
-
-Bezeichnung
-
-Arthroskopie der Schulter und des
-Ellbogens
 
 Arthroskopie des Knies
 
@@ -999,10 +1002,6 @@ Maligne Neoplasien des Ovars
 
 Gynäkologische Tumore
 
-Kürzel
-
-BEW4
-
 BEW5
 
 BEW6
@@ -1036,6 +1035,15 @@ GYN1.1
 GYN1.4
 
 GYNT
+
+Bezeichnung
+
+Arthroskopie der Schulter und des
+Ellbogens
+
+BEW4
+
+Leistungsbereich Kürzel
 
 331.41
 
@@ -1076,7 +1084,18 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
-Geburtshäuser (ab 37. SSW)
+Geburtshaus St.Gallen GmbH r)
+
+Schwere
+Verletzungen
+
+(Radio-)Onkologie
+
+Neugeborene
+
+Geburtshilfe
+
+Gynäkologie
 
 Grundversorgung Geburtshilfe
 (ab 34. SSW und >= 2000 g)
@@ -1085,25 +1104,23 @@ Geburtshilfe (ab 32. SSW und >= 1250 g)
 
 Spezialisierte Geburtshilfe
 
-PLC1
-
-GEBH
-
 GEB1
 
 GEB1.1
 
 GEB1.1.1
 
+Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
+
+Ausgedehnte Verbrennungen (IVHSM)
+
+UNF2
+
 Unfallchirurgie (Polytrauma)
 
 UNF1
 
-UNF2
-
-Ausgedehnte Verbrennungen (IVHSM)
-
-Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
+UNF1.1
 
 Nuklearmedizin
 
@@ -1130,9 +1147,9 @@ RAO1
 Neonatologie
 (ab GA 32 0/7 SSW und GG 1250 g)
 
-NEO1
-
 NEO1.1
+
+NEO1
 
 Grundversorgung Neugeborene
 Geburtshaus
@@ -1140,30 +1157,24 @@ Geburtshaus
 Grundversorgung Neugeborene
 (ab GA 34 0/7 SSW und GG 2000 g)
 
+Geburtshäuser (ab 37. SSW)
+
+GEBH
+
+NEOG
+
 Eingriffe im Zusammenhang mit
 Transsexualität
 
-GYN2
-
-NEOG
+PLC1
 
 Bezeichnung
 
 Anerkanntes zertifiziertes Brustzentrum
 
-Kürzel
+GYN2
 
-Schwere Verletzungen UNF1.1
-
-(Radio-)Onkologie
-
-Neugeborene
-
-Geburtshilfe
-
-Gynäkologie
-
-Leistungsbereich
+Leistungsbereich Kürzel
 
 331.41
 
@@ -1204,6 +1215,8 @@ Werdenberg Sarganserland
 
 Kantonsspital St.Gallen
 
+Geburtshaus St.Gallen GmbH r)
+
 e)
 
 Kantonsspital Graubünden
@@ -1238,8 +1251,9 @@ Toggenburg
 Spital Linth
 Spitalregion Rheintal
 Werdenberg Sarganserland
+f)
 
-Kindermedizin
+Kantonsspital St.Gallen
 
 Kinderchirurgie
 
@@ -1248,8 +1262,6 @@ Basis-Kinderchirurgie/-medizin
 Akutgeriatrie Kompetenzzentrum
 
 Palliative Care Kompetenzzentrum
-
-KINM
 
 KINC
 
@@ -1261,18 +1273,18 @@ PAL
 
 Querschnittsbereiche
 
+Kindermedizin
+KINM
+
 Bezeichnung
 
 Bewachungsstation
 
-Kürzel
-Leistungsbereich
+Leistungsbereich Kürzel
 
 BES
 
-f)
-
-Kantonsspital St.Gallen
+Geburtshaus St.Gallen GmbH r)
 
 331.41
 Die kantonale Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide durch die Interkantonale Vereinbarung über die hochspezialisierte Medizin (sGS 326.311; abgekürzt IVHSM). Für die
@@ -1308,6 +1320,8 @@ bejaht wird
 p)	Befristung des Leistungsauftrags bis Ende 2018 mit Zwischenentscheid des Bundesverwaltungsgerichts vom 28. November 2017 aufgehoben.
 q)	Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung und des Kantons nur für Behandlungen bis
 30. Juni 2019 möglich.
+r)
+Leistungsauftrag erlischt am 30. Juni 2019, wenn bis dahin der Betrieb nicht aufgenommen wird.
 
 Spitalstandorte der innerkantonalen Leistungserbringer
 Kantonsspital St.Gallen
@@ -1317,6 +1331,7 @@ Spitalregion Fürstenland Toggenburg
 Ostschweizer Kinderspital
 Geriatrische Klinik
 Klinik Stephanshorn
+Geburtshaus St.Gallen GmbH
 Thurklinik
 Rosenklinik
 
@@ -1324,6 +1339,7 @@ St.Gallen, Flawil und Rorschach
 Altstätten, Grabs und Walenstadt
 Uznach
 Wil und Wattwil
+St.Gallen
 St.Gallen
 St.Gallen
 St.Gallen
