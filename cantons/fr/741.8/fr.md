@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.8"
 title: "Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/27429/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/220361/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5902"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 741.8
 Loi d'application de la loi fédérale du 8 mars 1960 sur les
 routes nationales (LARN)
-du 14.02.1961 (version entrée en vigueur le 01.03.2007)
+du 14.02.1961 (version entrée en vigueur le 01.04.2019)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale sur les routes nationales, du 8 mars 1960;
@@ -20,14 +20,11 @@ Vu le message du Conseil d'Etat, du 24 janvier 1961;
 Sur la proposition de cette autorité,
 
 Décrète:
-1
-
-Souveraineté et propriété
-
+1 Souveraineté et propriété
 Art. 1
 (LRN 8)
 1
-Les routes nationales situées sur le territoire du canton font partie du do maine public cantonal.
+Les routes nationales situées sur le territoire du canton font partie du domaine public cantonal.
 2
 
 Autorités et organes d'exécution
@@ -40,7 +37,8 @@ Conseil d'Etat
 1
 Le Conseil d'Etat:
 a) surveille la construction, l'entretien et l'utilisation des routes nationales;
-b) donne son avis au Département fédéral compétent en vue de la création de zones réservées (LRN 14 al. 1);
+b) donne son avis au Département fédéral compétent en vue de la création
+de zones réservées (LRN 14 al. 1);
 c) fait, à l'intention des autorités fédérales compétentes, des propositions
 relatives aux projets généraux et collabore avec lesdites autorités à la
 mise au point de ces projets (LRN 19);
@@ -53,24 +51,21 @@ d) ordonne et surveille l'établissement des projets définitifs (LRN 21);
 Routes nationales – L
 
 e)
-
 f)
 g)
 h)
-
 i)
 j)
 k)
 
-se détermine à l'égard des prétentions à indemnité pour restriction de
-la propriété foncière résultant de la création des zones réservées et des
-alignements (LRN 18 al. 2, 25 al. 2);
-fixe, sur proposition de la Commission foncière des routes nationales,
-le mode approprié d'acquisition du terrain (LRN 30 al. 1, 32 al. 1);
+se détermine à l'égard des prétentions à indemnité pour restriction de la
+propriété foncière résultant de la création des zones réservées et des alignements (LRN 18 al. 2, 25 al. 2);
+fixe, sur proposition de la Commission foncière des routes nationales, le
+mode approprié d'acquisition du terrain (LRN 30 al. 1, 32 al. 1);
 ordonne les mesures en vue de l'utilisation du sol (LRN 40);
 décide – ou requiert dans les cas réservés à la compétence de l'autorité
-fédérale – l'envoi en possession anticipé du terrain nécessaire (LRN
-37, 39 al. 3);
+fédérale – l'envoi en possession anticipé du terrain nécessaire (LRN 37,
+39 al. 3);
 adjuge les travaux de construction, de transformation et d'entretien
 (LRN 41);
 décide l'ouverture des routes nationales à la circulation (LRN 43);
@@ -80,29 +75,30 @@ Art. 4
 Direction
 1
 La Direction en charge des routes 1) (ci-après: la Direction) est chargée de
-l'établissement des projets, de la construction et de l'entretien des routes na tionales, ainsi que du service des installations techniques et annexes.
+l'établissement des projets, de la construction et de l'entretien des routes nationales, ainsi que du service des installations techniques et annexes.
 2
 Elle prend toutes les mesures d'exécution de la loi fédérale qui ne sont pas
 expressément attribuées à une autre autorité.
 3
-Elle statue en particulier sur les demandes de construire prévues aux articles 16 al. 2 et 24 al. 2 de la loi fédérale. Elle s'acquitte de ses tâches par
-elle-même ou par ses services. Elle peut faire appel à la collaboration de bureaux privés.
+Elle statue en particulier sur les demandes de construire prévues aux articles
+16 al. 2 et 24 al. 2 de la loi fédérale. Elle s'acquitte de ses tâches par ellemême ou par ses services. Elle peut faire appel à la collaboration de bureaux
+privés.
 Art. 5
 Service
 1
-Le Service des autoroutes constitué par le Conseil d'Etat est placé sous
-l'autorité de la Direction. Il est chargé de l'établissement des projets défini tifs, de la construction et de l'entretien des routes nationales.
+Le Service des autoroutes constitué par le Conseil d'Etat est placé sous l'autorité de la Direction. Il est chargé de l'établissement des projets définitifs, de
+la construction et de l'entretien des routes nationales.
 Art. 6
 Commission foncière des routes nationales
 1
-Le Conseil d'Etat institue une commission foncière des routes nationales.
-Le Service des autoroutes, le Service de l'agriculture, le Service du cadastre
-et de la géomatique et le Service des forêts et de la faune y sont représentés,
-chacun, par un membre.
+Le Conseil d'Etat institue une commission foncière des routes nationales. Le
+Service des autoroutes, le Service de l'agriculture, le Service du cadastre et de
+la géomatique et le Service des forêts et de la nature y sont représentés, chacun, par un membre.
 
 1)
 
-Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de
+l'environnement.
 
 2
 
@@ -113,9 +109,7 @@ Routes nationales – L
 Art. 7
 Attributions de la commission En général
 1
-La Commission foncière des routes nationales est chargée d'étudier, en
-collaboration avec le Service de l'agriculture et les autres services ou or ganes intéressés, les modes d'acquisition de terrains qui conviennent à
-chaque cas.
+La Commission foncière des routes nationales est chargée d'étudier, en collaboration avec le Service de l'agriculture et les autres services ou organes intéressés, les modes d'acquisition de terrains qui conviennent à chaque cas.
 2
 Elle négocie et décide de conclure, sous réserve de ratification par le
 Conseil d'Etat, les achats de gré à gré de terrains destinés à la route ou à des
@@ -133,13 +127,12 @@ Procédure d'approbation des plans et de fixation d'indemnité
 Art. 8
 Zones réservées (LRN 14)
 1
-La fixation des zones réservées par le Département fédéral de l'intérieur
-est rendue publique par les soins de la Direction dans les communes intéressées.
+La fixation des zones réservées par le Département fédéral de l'intérieur est
+rendue publique par les soins de la Direction dans les communes intéressées.
 2
-Cette publication est faite par double insertion dans la Feuille officielle,
-annonce au pilier public et par le dépôt des plans au secrétariat communal.
+Cette publication est faite par double insertion dans la Feuille officielle, annonce au pilier public et par le dépôt des plans au secrétariat communal.
 3
-Les plans de zones réservées sont déposés, après mise au point, au secréta riat communal où toute personne justifiant d'un intérêt peut les consulter.
+Les plans de zones réservées sont déposés, après mise au point, au secrétariat communal où toute personne justifiant d'un intérêt peut les consulter.
 Art. 9
 Projets généraux (LRN 19, 20) – Consultation et publication
 1
@@ -150,23 +143,22 @@ Le dépôt des plans au secrétariat communal est publié par insertion dans la
 Feuille officielle et annoncé au pilier public. Les propriétaires intéressés en
 sont informés par lettre recommandée.
 3
-Pendant le délai de consultation, les propriétaires fonciers ainsi que les
-personnes, associations ou services intéressés peuvent adresser leurs observations, par lettre recommandée, au conseil communal.
+Pendant le délai de consultation, les propriétaires fonciers ainsi que les personnes, associations ou services intéressés peuvent adresser leurs observations, par lettre recommandée, au conseil communal.
 Art. 10
 Projets généraux (LRN 19, 20) – Préavis et proposition
 1
-Dans les trente jours suivant la clôture de la consultation, le conseil communal examine les projets et se prononce à leur sujet en tenant compte des
-observations formulées par les propriétaires ainsi que par les personnes, as sociations ou services intéressés.
+Dans les trente jours suivant la clôture de la consultation, le conseil communal examine les projets et se prononce à leur sujet en tenant compte des observations formulées par les propriétaires ainsi que par les personnes, associations ou services intéressés.
 
 3
 
 741.8
 
 Routes nationales – L
+
+Le Conseil d'Etat formule ensuite ses propositions qui sont remises, accompagnées des préavis communaux, à l'office fédéral compétent, en vue de la
+mise au point des projets.
 2
 
-Le Conseil d'Etat formule ensuite ses propositions qui sont remises, accompagnées des préavis communaux, à l'office fédéral compétent, en vue
-de la mise au point des projets.
 Art. 11
 Plans relatifs aux projets définitifs (LRN 27b, 27c)
 1
@@ -175,8 +167,7 @@ La demande d'approbation des plans relatifs aux projets définitifs est publiée
 Les plans sont déposés au secrétariat des communes dont le territoire est
 touché.
 3
-Le dépôt des plans est publié dans la Feuille officielle, annoncé au pilier
-public et communiqué par avis personnel recommandé aux propriétaires intéressés.
+Le dépôt des plans est publié dans la Feuille officielle, annoncé au pilier public et communiqué par avis personnel recommandé aux propriétaires intéressés.
 Art. 12
 
 …
@@ -185,9 +176,8 @@ Art. 13
 Plans d'alignements (LRN 29)
 1
 Les plans d'alignements approuvés par le département fédéral compétent
-sont déposés au secrétariat communal pour y être consultés. Ce dépôt est
-rendu public par insertion dans la Feuille officielle. Cette publication leur
-donne force obligatoire.
+sont déposés au secrétariat communal pour y être consultés. Ce dépôt est rendu public par insertion dans la Feuille officielle. Cette publication leur donne
+force obligatoire.
 Art. 14
 Procédure de fixation de l'indemnité (LRN 18 al. 2, 25 al. 3)
 1
@@ -196,11 +186,11 @@ propriété foncière résultant de zones réservées ou d'alignements adresse u
 demande écrite et motivée, sous pli chargé, à la Direction:
 a) au plus tard, 30 jours dès la suppression des zones réservées, lorsqu'il
 s'agit de restriction résultant de telles zones,
-b) dans le délai de cinq ans, qui suit le jour où la restriction de la propriété a pris effet en cas d'alignements.
+b) dans le délai de cinq ans, qui suit le jour où la restriction de la propriété
+a pris effet en cas d'alignements.
 2
-La Commission foncière entend les intéressés et prend toutes mesures
-utiles en vue de permettre au Conseil d'Etat de se déterminer à l'égard des
-prétentions.
+La Commission foncière entend les intéressés et prend toutes mesures utiles
+en vue de permettre au Conseil d'Etat de se déterminer à l'égard des prétentions.
 3
 A défaut d'entente, la procédure prévue aux articles 57 et suivants de la loi
 fédérale du 20 juin 1930 sur l'expropriation est ouverte.
@@ -218,8 +208,10 @@ Restriction dans les constructions
 Art. 15
 1
 La Direction a le droit de s'opposer à toute construction ou transformation
-s'il est à présumer que celle-ci pourrait se trouver à l'intérieur des aligne ments d'une future route nationale, ou qu'elle pourrait gêner ou rendre plus
-onéreuse la construction de celle-ci. Ce droit peut aussi être exercé pour assurer la construction des voies d'accès ou de raccordement à une route nationale.
+s'il est à présumer que celle-ci pourrait se trouver à l'intérieur des alignements
+d'une future route nationale, ou qu'elle pourrait gêner ou rendre plus onéreuse
+la construction de celle-ci. Ce droit peut aussi être exercé pour assurer la
+construction des voies d'accès ou de raccordement à une route nationale.
 Art. 16
 1
 L'opposition prévue à l'article précédent est censée abandonnée si, dans un
@@ -234,7 +226,7 @@ Art. 17
 Acquisition des terrains (LRN 30, 32 al. 1)
 1
 Le Conseil d'Etat acquiert les terrains nécessaires à la construction des
-routes nationales selon les modes prévus par la loi fédérale sur les routes na tionales.
+routes nationales selon les modes prévus par la loi fédérale sur les routes nationales.
 Art. 18
 Procédure de remembrement (LRN 31, 32 al. 2)
 1
@@ -242,17 +234,17 @@ La procédure de remembrement s'effectue notamment sous la forme de remaniements
 Art. 19
 Périmètre
 1
-L'entreprise de remembrement peut être limitée à la partie du territoire
-communal traversée par la route nationale.
+L'entreprise de remembrement peut être limitée à la partie du territoire communal traversée par la route nationale.
 2
 Elle peut aussi s'étendre à l'ensemble de la commune ou à plusieurs communes.
 3
 Elle doit dans tous les cas:
-a) assurer un regroupement rationnel des exploitations, d'un seul côté de
-la route ou, lorsque cela n'est pas réalisable, prévoir un regroupement
-qui limite autant que possible la traversée de celle-ci;
-b) englober les terrains intéressés aux réseaux de chemins et de canalisa tions à rétablir ou à créer, ainsi qu'à tous autres travaux nécessités par
-la construction de la route nationale.
+a) assurer un regroupement rationnel des exploitations, d'un seul côté de la
+route ou, lorsque cela n'est pas réalisable, prévoir un regroupement qui
+limite autant que possible la traversée de celle-ci;
+b) englober les terrains intéressés aux réseaux de chemins et de canalisations à rétablir ou à créer, ainsi qu'à tous autres travaux nécessités par la
+construction de la route nationale.
+
 5
 
 741.8
@@ -264,31 +256,29 @@ Etablissement d'avant-projet de remaniement (LRN 33)
 1
 S'il y a lieu d'envisager des remaniements parcellaires de bien-fonds ou de
 forêts, des avant-projets de remaniement sont établis si possible en même
-temps que les projets routiers généraux, sous la direction du Service de
-l'agriculture en collaboration avec la Commission foncière et les services
-cantonaux intéressés.
+temps que les projets routiers généraux, sous la direction du Service de l'agriculture en collaboration avec la Commission foncière et les services cantonaux intéressés.
 2
-Ils seront soumis à l'approbation des services fédéraux compétents et portés à la connaissance des propriétaires.
+Ils seront soumis à l'approbation des services fédéraux compétents et portés
+à la connaissance des propriétaires.
 Art. 21
 Constitution volontaire des syndicats
 1
-Lorsque le Conseil d'Etat a décidé de procéder par la voie du remembre ment, la Commission foncière convoque les propriétaires en assemblée générale, en vue de la constitution du syndicat.
+Lorsque le Conseil d'Etat a décidé de procéder par la voie du remembrement, la Commission foncière convoque les propriétaires en assemblée générale, en vue de la constitution du syndicat.
 2
-Dans la règle, l'assemblée décide par un seul vote de la formation du syn dicat et de la réalisation du projet mis au point.
+Dans la règle, l'assemblée décide par un seul vote de la formation du syndicat et de la réalisation du projet mis au point.
 3
 La Commission foncière représente l'Etat au sein du syndicat.
 Art. 22
 Remaniements parcellaires selon l'art. 703 CCS (LRN 34)
 1
-Lorsqu'un remembrement est jugé nécessaire le long de la route nationale,
-le Service de l'agriculture peut fixer aux propriétaires fonciers un délai
-maximum de quatre mois pour se prononcer sur un remaniement parcellaire
-général de biens-fonds ou de forêts, au sens de l'article 703 du code civil.
+Lorsqu'un remembrement est jugé nécessaire le long de la route nationale, le
+Service de l'agriculture peut fixer aux propriétaires fonciers un délai maximum de quatre mois pour se prononcer sur un remaniement parcellaire général de biens-fonds ou de forêts, au sens de l'article 703 du code civil.
 Art. 23
 Droit d'ordonner les remaniements (LRN 36)
 1
 Si le syndicat ne peut être constitué ou ne remplit pas ses obligations, le
-Conseil d'Etat y pourvoit d'office, conformément à la loi sur les améliora tions foncières.
+Conseil d'Etat y pourvoit d'office, conformément à la loi sur les améliorations
+foncières.
 Art. 24
 Envoi en possession anticipé (LRN 37)
 1
@@ -296,13 +286,12 @@ En cas d'envoi en possession anticipé du terrain nécessaire, la Commission
 foncière entend au préalable les intéressés et prend les mesures utiles pour
 l'estimation du sol.
 2
-En cas de remaniement parcellaire, l'article 124 de la loi sur les améliora tions foncières est applicable.
+En cas de remaniement parcellaire, l'article 124 de la loi sur les améliorations foncières est applicable.
 Art. 25
 Mesures pour l'utilisation du sol (LRN 40)
 1
-La Commission foncière étudie, en collaboration avec les services tech niques intéressés, les mesures appropriées pour remédier aux inconvénients
+La Commission foncière étudie, en collaboration avec les services techniques intéressés, les mesures appropriées pour remédier aux inconvénients
 résultant du fait que les biens-fonds sont coupés ou fractionnés.
-
 6
 
 741.8
@@ -320,11 +309,12 @@ Les droits nécessaires à la construction, l'agrandissement et le service des
 installations annexes sont accordés par le Conseil d'Etat, en général sous
 forme de concession.
 2
-Le Conseil d'Etat fixe dans chaque cas le mode d'exploitation et la rede vance à payer par l'exploitant.
+Le Conseil d'Etat fixe dans chaque cas le mode d'exploitation et la redevance à payer par l'exploitant.
 Art. 27
 (LRN 51, 52)
 1
-Les prétentions à indemnité pour dommages causés par des mesures desti nées à assurer la sécurité du trafic doivent être adressées par écrit et moti vées à la Direction dans un délai d'un an, à compter du jour où le lésé a eu
+Les prétentions à indemnité pour dommages causés par des mesures destinées à assurer la sécurité du trafic doivent être adressées par écrit et motivées
+à la Direction dans un délai d'un an, à compter du jour où le lésé a eu
 connaissance du dommage et dans tous les cas dans les 10 ans dès le jour où
 le fait dommageable s'est produit.
 2
@@ -337,7 +327,8 @@ Disposition finale
 
 Art. 28
 1
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la pré sente loi dont il fixe la date d'entrée en vigueur. 2)
+Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente
+loi dont il fixe la date d'entrée en vigueur. 2)
 
 Approbation
 Cette loi a été approuvée par le Conseil fédéral le 21.03.1961.
@@ -351,7 +342,6 @@ Promulgation par arrêté du 31.03.1961.
 741.8
 
 Routes nationales – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -385,6 +375,7 @@ Elément touché
 27.03.2007
 27.03.2007
 27.03.2007
+02.04.2019
 
 Acte
 Art. 18
@@ -393,8 +384,8 @@ Art. 23
 Art. 24
 Art. 3
 Art. 13
-Art. 5
 Art. 6
+Art. 5
 Art. 9
 Art. 10
 Art. 11
@@ -414,6 +405,7 @@ Art. 6
 Art. 7
 Art. 20
 Art. 22
+Art. 6 al. 1
 
 Type de
 modification
@@ -445,6 +437,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -476,6 +469,7 @@ vigueur
 01.03.2007
 01.03.2007
 01.03.2007
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -490,10 +484,9 @@ vigueur
 01.01.2003
 01.02.2004
 01.03.2007
+01.04.2019
 01.01.2003
 01.03.2007
-01.01.2003
-01.01.2001
 
 Source (ROF depuis 2002)
 
@@ -504,8 +497,8 @@ BL/AGS 1990 f 241 / d 242
 BL/AGS 1990 f 241 / d 242
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
-BL/AGS 2000 f 564 / d 541
 AGS 2000 d 541
+BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
@@ -525,6 +518,7 @@ BL/AGS 2000 f 564 / d 541
 2007_044
 2007_044
 2007_044
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -537,15 +531,13 @@ Art. 6
 Art. 6
 Art. 6
 Art. 6
+Art. 6 al. 1
 Art. 7
 Art. 7
-Art. 8
-Art. 9
 
 Type de
 modification
 acte de base
-modifié
 modifié
 modifié
 modifié
@@ -568,10 +560,9 @@ Adoption
 14.11.2002
 07.11.2003
 27.03.2007
+02.04.2019
 14.11.2002
 27.03.2007
-14.11.2002
-20.09.2000
 
 8
 
@@ -584,15 +575,16 @@ AGS 2000 d 541
 2002_120
 2003_161
 2007_044
+2019_023
 2002_120
 2007_044
-2002_120
-BL/AGS 2000 f 564 / d 541
 
 741.8
 
 Routes nationales – L
 Elément touché
+Art. 8
+Art. 9
 Art. 10
 Art. 11
 Art. 12
@@ -613,6 +605,8 @@ Type de
 modification
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -628,6 +622,8 @@ modifié
 modifié
 
 Adoption
+14.11.2002
+20.09.2000
 20.09.2000
 20.09.2000
 20.09.2000
@@ -648,6 +644,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
+01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
@@ -665,6 +663,8 @@ vigueur
 01.01.2003
 
 Source (ROF depuis 2002)
+2002_120
+BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
 BL/AGS 2000 f 564 / d 541
