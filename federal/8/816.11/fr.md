@@ -5,1040 +5,501 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP)"
 short: "ODEP"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-204-20180301-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-204-20190401-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le dossier électronique du patient
-
 816.11
+
+Ordonnance<br>sur le dossier électronique du patient
 
 (ODEP)
-du 22 mars 2017 (Etat le 1er mars 2018)
+
+du 22 mars 2017 (Etat le 1<sup>er</sup> avril 2019)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)1,
+
+vu la loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Niveaux de confidentialité et droits d’accès
 
-Niveaux de confidentialité et droits d’accès
+###### Art. 1 Niveaux de confidentialité
 
-Art. 1
+<sup>1</sup>
 
-Niveaux de confidentialité
+Le patient peut attribuer aux données médicales de son dossier électronique l’un des trois niveaux de confidentialité suivants:
 
-1 Le patient peut attribuer aux données médicales de son dossier électronique l’un
+- a. normal;
+- b. restreint;
+- c. secret.
 
-des trois niveaux de confidentialité suivants:
-a.
+<sup>2</sup> À défaut, les nouvelles données enregistrées dans le dossier électronique du patient ont le niveau de confidentialité «normal», sauf si le professionnel de la santé leur attribue le niveau de confidentialité «restreint».
 
-normal;
+###### Art. 2 Droits d’accès
 
-b.
+<sup>1</sup> Le patient peut accorder à des professionnels de la santé ou à des groupes de professionnels de la santé un droit d’accès au niveau de confidentialité «normal» ou aux niveaux de confidentialité «normal» et «restreint».
 
-restreint;
+<sup>2</sup> En cas d’urgence médicale, les professionnels de la santé peuvent accéder aux données du niveau de confidentialité «normal» même sans avoir reçu de droit d’accès. Le patient doit être informé d’un accès d’urgence dans un délai approprié.
 
-c.
+<sup>3</sup> Le professionnel de la santé qui intègre un groupe reçoit les droits d’accès accordés à ce groupe. Ces droits lui sont retirés lorsqu’il quitte le groupe.
 
-secret.
+###### Art. 3 Durée des droits d’accès
 
-2 À défaut, les nouvelles données enregistrées dans le dossier électronique du patient
+<sup>1</sup> Les droits d’accès des professionnels de la santé sont accordés jusqu’à leur suppression par le patient.
 
-ont le niveau de confidentialité «normal», sauf si le professionnel de la santé leur
-attribue le niveau de confidentialité «restreint».
-Art. 2
+<sup>2</sup> Les droits d’accès des groupes de professionnels de la santé sont accordés pour une durée fixée par le patient.
 
-Droits d’accès
-
-1 Le patient peut accorder à des professionnels de la santé ou à des groupes de pro-
-
-fessionnels de la santé un droit d’accès au niveau de confidentialité «normal» ou aux
-niveaux de confidentialité «normal» et «restreint».
-2 En cas d’urgence médicale, les professionnels de la santé peuvent accéder aux
-
-données du niveau de confidentialité «normal» même sans avoir reçu de droit
-d’accès. Le patient doit être informé d’un accès d’urgence dans un délai approprié.
-3 Le professionnel de la santé qui intègre un groupe reçoit les droits d’accès accordés
-
-à ce groupe. Ces droits lui sont retirés lorsqu’il quitte le groupe.
-Art. 3
-
-Durée des droits d’accès
-
-1 Les droits d’accès des professionnels de la santé sont accordés jusqu’à leur sup-
-
-pression par le patient.
-2 Les droits d’accès des groupes de professionnels de la santé sont accordés pour une
-
-durée fixée par le patient.
-RO 2017 2211
-1
-RS 816.1
-
-1
-
-816.11
-
-Dossier du patient
-
-Art. 4
-
-Options données au patient
+###### Art. 4 Options données au patient
 
 Le patient peut:
-a.
 
-choisir le niveau de confidentialité attribué aux nouvelles données enregistrées dans son dossier;
+- a. choisir le niveau de confidentialité attribué aux nouvelles données enregistrées dans son dossier;
+- b. refuser tout accès à son dossier électronique à certains professionnels de la santé;
+- c. choisir d’être informé que des professionnels de la santé intègrent un groupe auquel il a accordé un droit d’accès;
+- d. limiter la durée des droits d’accès des professionnels de la santé à son entière discrétion;
+- e. prévoir l’extension du droit d’accès au niveau de confidentialité «restreint» en cas d’urgence médicale ou refuser tout accès à son dossier électronique en tel cas;
+- f. désigner un représentant;
+- g. autoriser des professionnels de la santé affiliés à sa communauté de référence à accorder à d’autres professionnels de la santé ou à d’autres groupes de professionnels de la santé tout au plus les mêmes droits d’accès que ceux qu’il leur a attribués.
 
-b.
+# Chapitre 2 Numéro d’identification du patient
 
-refuser tout accès à son dossier électronique à certains professionnels de la
-santé;
+###### Art. 5 Format
 
-c.
+<sup>1</sup> Le numéro d’identification du patient se compose d’un numéro de base, d’un numéro d’identification et d’une clé de contrôle. Il ne doit en aucun cas permettre de tirer des conclusions sur le patient.
 
-choisir d’être informé que des professionnels de la santé intègrent un groupe
-auquel il a accordé un droit d’accès;
+<sup>2</sup> Le Département fédéral de l’intérieur (DFI) fixe les prescriptions relatives à la composition du numéro d’identification du patient et au calcul de la clé de contrôle.
 
-d.
+###### Art. 6 Demande d’attribution
 
-limiter la durée des droits d’accès des professionnels de la santé à son entière
-discrétion;
+<sup>1</sup> Le numéro d’identification du patient est attribué par la Centrale de compensation (CdC) à la demande d’une communauté de référence.
 
-e.
+<sup>2</sup>
 
-prévoir l’extension du droit d’accès au niveau de confidentialité «restreint»
-en cas d’urgence médicale ou refuser tout accès à son dossier électronique
-en tel cas;
+À cet effet, la communauté de référence communique à la CdC les données suivantes concernant le patient:
 
-f.
+- a. nom;
+- b. prénoms;
+- c. sexe;
+- d. date de naissance;
+- e. numéro d’assuré au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^2].
 
-désigner un représentant;
+<sup>3</sup> Si les données communiquées ne sont pas suffisantes pour attribuer un numéro d’identification, la CdC peut demander des données complémentaires à la communauté de référence.
 
-g.
+###### Art. 7 Consultation et saisie
 
-autoriser des professionnels de la santé affiliés à sa communauté de référence à accorder à d’autres professionnels de la santé ou à d’autres groupes
-de professionnels de la santé tout au plus les mêmes droits d’accès que ceux
-qu’il leur a attribués.
+<sup>1</sup> Les communautés et les communautés de référence peuvent demander le numéro d’identification des patients auprès de la CdC par voie électronique.
 
-Chapitre 2
+<sup>2</sup> Toute saisie manuelle du numéro d’identification du patient requiert une vérification de la clé de contrôle.
 
-Numéro d’identification du patient
+###### Art. 8 Annulation
 
-Art. 5
+<sup>1</sup> Si le dossier électronique d’un patient est supprimé, son numéro d’identification est annulé dans la banque de données d’identification de la CdC.
 
-Format
+<sup>2</sup> La CdC informe la communauté ou la communauté de référence concernée de l’annulation du numéro d’identification du patient.
 
-1 Le numéro d’identification du patient se compose d’un numéro de base, d’un
+<sup>3</sup> Un numéro d’identification annulé ne peut plus être attribué.
 
-numéro d’identification et d’une clé de contrôle. Il ne doit en aucun cas permettre de
-tirer des conclusions sur le patient.
-2 Le Département fédéral de l’intérieur (DFI) fixe les prescriptions relatives à la
+# Chapitre 3 Communautés et communautés de référence
 
-composition du numéro d’identification du patient et au calcul de la clé de contrôle.
-Art. 6
+## Section 1 Communautés
 
-Demande d’attribution
+###### Art. 9 Identificateur d’objet et gestion
 
-1 Le numéro d’identification du patient est attribué par la Centrale de compensation
+<sup>1</sup> Les communautés doivent demander un identificateur d’objet (OID) au service de recherche de l’OID visé à l’art. 42, pour elles-mêmes et pour les institutions de santé qui leur sont affiliées.
 
-(CdC) à la demande d’une communauté de référence.
-2 À cet effet, la communauté de référence communique à la CdC les données sui-
+<sup>2</sup>
 
-vantes concernant le patient:
+Elles sont tenues de gérer les institutions de santé, les professionnels de la santé et les groupes de professionnels de la santé qui leur sont affiliés. À cet effet, elles doivent en particulier:
 
-2
+- a. régler les modalités d’entrée et de sortie;
+- b. identifier les professionnels de la santé et vérifier leurs qualifications professionnelles;
+- c. attribuer aux groupes de professionnels de la santé un OID qui se fonde sur celui de l’institution de santé;
+- d. assurer la mise à jour des données dans le service de recherche des institutions de santé et des professionnels de la santé visé à l’art. 41;
+- e. veiller à ce que les professionnels de la santé accèdent au dossier électronique du patient en s’authentifiant avec un moyen d’identification émis par un éditeur certifié au sens de l’art. 31;
+- f. informer les patients, à leur demande, lorsque des professionnels de la santé intègrent un groupe de professionnels de la santé.
 
-a.
+###### Art. 10 Tenue et transfert des données
 
-nom;
+<sup>1</sup>
 
-b.
+Les communautés doivent:
 
-prénoms;
+- a. veiller à l’application des art. 1 et 2, al. 2;
+- b. veiller à ce que les données médicales des dossiers électroniques soient sauvegardées séparément des autres données;
+- c. veiller à ce que le procédé de chiffrement utilisé pour l’enregistrement et le transfert des données soit conforme aux progrès techniques;
+- d. veiller à ce que les données saisies dans le dossier électronique du patient par les professionnels de la santé soient détruites au bout de vingt ans;
+- e. veiller, en cas de suppression du dossier électronique en application de l’art. 21, à ce que toutes les données du dossier soient détruites.
 
-c.
+<sup>2</sup>
 
-sexe;
+À la demande du patient, elles doivent veiller au surplus à ce que:
 
-d.
+- a. certaines données médicales le concernant ne soient pas enregistrées dans son dossier électronique;
+- b. des données soient exclues de la procédure de destruction visée à l’al. 1, let. d;
+- c. certaines données médicales le concernant figurant dans son dossier électronique soient détruites.
 
-date de naissance;
+<sup>3</sup>
 
-Dossier électronique du patient. O
+Le DFI fixe les prescriptions techniques et organisationnelles relatives à la tenue et au transfert des données du dossier. Il règle en particulier:
 
-e.
+- a. les métadonnées à utiliser;
+- b. les formats d’échange à utiliser;
+- c. les profils d’intégration à utiliser;
+- d. les prescriptions relatives aux historiques.
 
-816.11
+<sup>4</sup> Il peut décider de faire publier les prescriptions visées à l’al. 3 dans la langue d’origine et de ne pas les faire traduire dans les autres langues officielles.
 
-numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
-sur l’assurance-vieillesse et survivants2.
+<sup>5</sup> Il peut habiliter l’Office fédéral de la santé publique (OFSP) à adapter aux progrès techniques les prescriptions visées à l’al. 3.
 
-3 Si les données communiquées ne sont pas suffisantes pour attribuer un numéro
+###### Art. 11 Portail d’accès pour les professionnels de la santé
 
-d’identification, la CdC peut demander des données complémentaires à la communauté de référence.
-Art. 7
+Le DFI fixe les exigences applicables au portail d’accès destiné aux professionnels de la santé, notamment pour la mise à disposition et la consultation des données ainsi que pour l’accessibilité.
 
-Consultation et saisie
+###### Art. 12 Protection et sécurité des données
 
-1 Les communautés et les communautés de référence peuvent demander le numéro
+<sup>1</sup>
 
-d’identification des patients auprès de la CdC par voie électronique.
-2 Toute saisie manuelle du numéro d’identification du patient requiert une vérifica-
+Les communautés doivent se doter d’un système de gestion de la protection et de la sécurité des données adapté aux risques. Ce système doit comprendre les éléments suivants en particulier:
 
-tion de la clé de contrôle.
-Art. 8
+- a. un système de détection et de gestion des incidents de sécurité;
+- b. un inventaire des moyens informatiques et des recueils de données;
+- c. les exigences relatives à la protection et à la sécurité des données imposées aux institutions de santé et aux tiers affiliés à la communauté.
 
-Annulation
+<sup>2</sup> Les communautés désignent un responsable de la protection et de la sécurité des données.
 
-1 Si le dossier électronique d’un patient est supprimé, son numéro d’identification
+<sup>3</sup> Elles sont tenues de signaler à l’OFSP tout incident ayant une influence sur la sécurité survenu dans le système de gestion de la protection et de la sécurité des données.
 
-est annulé dans la banque de données d’identification de la CdC.
-2 La CdC informe la communauté ou la communauté de référence concernée de
+<sup>4</sup> Le DFI fixe les exigences techniques et organisationnelles applicables à la protection et à la sécurité des données.
 
-l’annulation du numéro d’identification du patient.
-3 Un numéro d’identification annulé ne peut plus être attribué.
+<sup>5</sup> Les supports de données doivent se trouver en Suisse et être régis par le droit suisse.
 
-Chapitre 3
-Section 1
-
-Communautés et communautés de référence
-Communautés
-
-Art. 9
-
-Identificateur d’objet et gestion
-
-1 Les communautés doivent demander un identificateur d’objet (OID) au service de
-
-recherche de l’OID visé à l’art. 42, pour elles-mêmes et pour les institutions de santé
-qui leur sont affiliées.
-2 Elles sont tenues de gérer les institutions de santé, les professionnels de la santé et
-
-les groupes de professionnels de la santé qui leur sont affiliés. À cet effet, elles
-doivent en particulier:
-
-2
-
-a.
-
-régler les modalités d’entrée et de sortie;
-
-b.
-
-identifier les professionnels de la santé et vérifier leurs qualifications professionnelles;
-
-c.
-
-attribuer aux groupes de professionnels de la santé un OID qui se fonde sur
-celui de l’institution de santé;
-
-d.
-
-assurer la mise à jour des données dans le service de recherche des institutions de santé et des professionnels de la santé visé à l’art. 41;
-
-RS 831.10
-
-3
-
-816.11
-
-Dossier du patient
-
-e.
-
-veiller à ce que les professionnels de la santé accèdent au dossier électronique du patient en s’authentifiant avec un moyen d’identification émis par
-un éditeur certifié au sens de l’art. 31;
-
-f.
-
-informer les patients, à leur demande, lorsque des professionnels de la santé
-intègrent un groupe de professionnels de la santé.
-
-Art. 10
-
-Tenue et transfert des données
-
-1 Les communautés doivent:
-
-a.
-
-veiller à l’application des art. 1 et 2, al. 2;
-
-b.
-
-veiller à ce que les données médicales des dossiers électroniques soient sauvegardées séparément des autres données;
-
-c.
-
-veiller à ce que le procédé de chiffrement utilisé pour l’enregistrement et le
-transfert des données soit conforme aux progrès techniques;
-
-d.
-
-veiller à ce que les données saisies dans le dossier électronique du patient
-par les professionnels de la santé soient détruites au bout de vingt ans;
-
-e.
-
-veiller, en cas de suppression du dossier électronique en application de
-l’art. 21, à ce que toutes les données du dossier soient détruites.
-
-2 À la demande du patient, elles doivent veiller au surplus à ce que:
-
-a.
-
-certaines données médicales le concernant ne soient pas enregistrées dans
-son dossier électronique;
-
-b.
-
-des données soient exclues de la procédure de destruction visée à l’al. 1,
-let. d;
-
-c.
-
-certaines données médicales le concernant figurant dans son dossier électronique soient détruites.
-
-3 Le DFI fixe les prescriptions techniques et organisationnelles relatives à la tenue et
-
-au transfert des données du dossier. Il règle en particulier:
-a.
-
-les métadonnées à utiliser;
-
-b.
-
-les formats d’échange à utiliser;
-
-c.
-
-les profils d’intégration à utiliser;
-
-d.
-
-les prescriptions relatives aux historiques.
-
-4 Il peut décider de faire publier les prescriptions visées à l’al. 3 dans la langue
-
-d’origine et de ne pas les faire traduire dans les autres langues officielles.
-5 Il peut habiliter l’Office fédéral de la santé publique (OFSP) à adapter aux progrès
-
-techniques les prescriptions visées à l’al. 3.
-Art. 11
-
-Portail d’accès pour les professionnels de la santé
-
-Le DFI fixe les exigences applicables au portail d’accès destiné aux professionnels
-de la santé, notamment pour la mise à disposition et la consultation des données
-ainsi que pour l’accessibilité.
-4
-
-Dossier électronique du patient. O
-
-Art. 12
-
-816.11
-
-Protection et sécurité des données
-
-1 Les communautés doivent se doter d’un système de gestion de la protection et de la
-
-sécurité des données adapté aux risques. Ce système doit comprendre les éléments
-suivants en particulier:
-a.
-
-un système de détection et de gestion des incidents de sécurité;
-
-b.
-
-un inventaire des moyens informatiques et des recueils de données;
-
-c.
-
-les exigences relatives à la protection et à la sécurité des données imposées
-aux institutions de santé et aux tiers affiliés à la communauté.
-
-2 Les communautés désignent un responsable de la protection et de la sécurité des
-
-données.
-3 Elles sont tenues de signaler à l’OFSP tout incident ayant une influence sur la
-
-sécurité survenu dans le système de gestion de la protection et de la sécurité des
-données.
-4 Le DFI fixe les exigences techniques et organisationnelles applicables à la protec-
-
-tion et à la sécurité des données.
-5 Les supports de données doivent se trouver en Suisse et être régis par le droit
-
-suisse.
-Art. 13
-
-Service d’assistance pour les professionnels de la santé
+###### Art. 13 Service d’assistance pour les professionnels de la santé
 
 Les communautés doivent désigner un service d’assistance chargé d’aider les professionnels de la santé à utiliser le dossier électronique.
 
-Section 2
+## Section 2 Communautés de référence
 
-Communautés de référence
+###### Art. 14 Exigences supplémentaires à l’égard des communautés de référence
 
-Art. 14
+Les communautés de référence doivent observer les prescriptions énoncées dans la présente section en plus de celles énoncées dans la section 1.
 
-Exigences supplémentaires à l’égard des communautés de référence
+###### Art. 15 Information du patient
 
-Les communautés de référence doivent observer les prescriptions énoncées dans la
-présente section en plus de celles énoncées dans la section 1.
-Art. 15
+<sup>1</sup>
 
-Information du patient
+Avant d’ouvrir un dossier électronique, la communauté de référence est tenue d’informer le patient sur les points suivants en particulier:
 
-1 Avant d’ouvrir un dossier électronique, la communauté de référence est tenue
+- a. le but du dossier électronique;
+- b. le traitement des données;
+- c. les conséquences du consentement, la possibilité de le révoquer et les conséquences de la révocation;
+- d. l’attribution des droits d’accès.
 
-d’informer le patient sur les points suivants en particulier:
-a.
+<sup>2</sup> Elle doit recommander au patient des mesures de protection et de sécurité des données.
 
-le but du dossier électronique;
+###### Art. 16 Consentement
 
-b.
+La communauté de référence doit obtenir le consentement du patient à la tenue d’un dossier électronique. La déclaration de consentement doit porter la signature du patient.
 
-le traitement des données;
+###### Art. 17 Gestion
 
-c.
+<sup>1</sup>
 
-les conséquences du consentement, la possibilité de le révoquer et les conséquences de la révocation;
+Les communautés de référence doivent:
 
-d.
+- a. régler les modalités d’ouverture, de gestion et de suppression du dossier électronique;
+- b. identifier les patients;
+- c. veiller à ce que les patients et leurs représentants accèdent au dossier électronique en s’authentifiant avec un moyen d’identification émis par un éditeur certifié au sens de l’art. 31;
+- d. demander les numéros d’identification des patients;
+- e. prévoir des procédures régissant le changement de communauté de référence.
 
-l’attribution des droits d’accès.
+<sup>2</sup> Elles doivent veiller à la mise en œuvre de l’art. 2, al. 1 et 3, et des art. 3 et 4.
 
-2 Elle doit recommander au patient des mesures de protection et de sécurité des
+###### Art. 18 Portail d’accès destiné aux patients
 
-données.
+Le DFI fixe les exigences applicables au portail d’accès destiné aux patients, en particulier:
 
-5
+- a. pour la mise en œuvre des art. 1 à 4, notamment la présentation de la composition des groupes de professionnels de la santé;
+- b. pour la présentation des historiques;
+- c. pour la saisie et la consultation de données;
+- d. pour l’accessibilité.
 
-816.11
-Art. 16
+###### Art. 19 Données saisies par les patients
 
-Dossier du patient
+Le DFI fixe les exigences applicables à l’utilisation des données médicales saisies par les patients.
 
-Consentement
+###### Art. 20 Service d’assistance pour les patients
 
-La communauté de référence doit obtenir le consentement du patient à la tenue d’un
-dossier électronique. La déclaration de consentement doit porter la signature du
-patient.
-Art. 17
+Les communautés de référence doivent désigner un service d’assistance chargé d’aider les patients à utiliser leur dossier électronique.
 
-Gestion
+###### Art. 21 Suppression du dossier électronique du patient
 
-1 Les communautés de référence doivent:
+<sup>1</sup> La communauté de référence supprime le dossier électronique du patient lorsque le patient révoque son consentement à la tenue du dossier électronique. La déclaration de révocation doit être conservée pendant dix ans.
 
-a.
+<sup>2</sup> La communauté de référence peut supprimer un dossier électronique au plus tôt deux ans après le décès du patient.
 
-régler les modalités d’ouverture, de gestion et de suppression du dossier
-électronique;
+<sup>3</sup> Lorsqu’une communauté de référence a supprimé un dossier électronique du patient, elle doit, dans un délai approprié, supprimer tous les droits d’accès au dossier et informer toutes les communautés ainsi que la CdC.
 
-b.
+## Section 3 Évaluation et recherche
 
-identifier les patients;
+###### Art. 22
 
-c.
+<sup>1</sup> Les communautés et les communautés de référence sont tenues de mettre régulièrement à la disposition de l’OFSP des données utilisant des pseudonymes pour l’évaluation visée à l’art. 18 LDEP.
 
-veiller à ce que les patients et leurs représentants accèdent au dossier électronique en s’authentifiant avec un moyen d’identification émis par un éditeur certifié au sens de l’art. 31;
+<sup>2</sup> Le DFI fixe les données à fournir et les délais.
 
-d.
+<sup>3</sup> L’OFSP peut traiter les données visées à l’art. 39 à des fins d’évaluation et de recherche.
 
-demander les numéros d’identification des patients;
+<sup>4</sup> Il peut demander aux organismes de certification ou aux organismes titulaires d’un certificat les documents nécessaires à la certification ou au renouvellement de la certification.
 
-e.
+# Chapitre 4 Moyens d’identification
 
-prévoir des procédures régissant le changement de communauté de référence.
-
-2 Elles doivent veiller à la mise en œuvre de l’art. 2, al. 1 et 3, et des art. 3 et 4.
-
-Art. 18
-
-Portail d’accès destiné aux patients
-
-Le DFI fixe les exigences applicables au portail d’accès destiné aux patients, en
-particulier:
-a.
-
-pour la mise en œuvre des art. 1 à 4, notamment la présentation de la composition des groupes de professionnels de la santé;
-
-b.
-
-pour la présentation des historiques;
-
-c.
-
-pour la saisie et la consultation de données;
-
-d.
-
-pour l’accessibilité.
-
-Art. 19
-
-Données saisies par les patients
-
-Le DFI fixe les exigences applicables à l’utilisation des données médicales saisies
-par les patients.
-Art. 20
-
-Service d’assistance pour les patients
-
-Les communautés de référence doivent désigner un service d’assistance chargé
-d’aider les patients à utiliser leur dossier électronique.
-Art. 21
-
-Suppression du dossier électronique du patient
-
-1 La communauté de référence supprime le dossier électronique du patient lorsque le
-
-patient révoque son consentement à la tenue du dossier électronique. La déclaration
-de révocation doit être conservée pendant dix ans.
-6
-
-Dossier électronique du patient. O
-
-816.11
-
-2 La communauté de référence peut supprimer un dossier électronique au plus tôt
-
-deux ans après le décès du patient.
-3 Lorsqu’une
-
-communauté de référence a supprimé un dossier électronique du
-patient, elle doit, dans un délai approprié, supprimer tous les droits d’accès au dossier et informer toutes les communautés ainsi que la CdC.
-
-Section 3
-
-Évaluation et recherche
-
-Art. 22
-1 Les communautés et les communautés de référence sont tenues de mettre réguliè-
-
-rement à la disposition de l’OFSP des données utilisant des pseudonymes pour
-l’évaluation visée à l’art. 18 LDEP.
-2 Le DFI fixe les données à fournir et les délais.
-3 L’OFSP peut traiter les données visées à l’art. 39 à des fins d’évaluation et de
-
-recherche.
-4 Il peut demander aux organismes de certification ou aux organismes titulaires d’un
-
-certificat les documents nécessaires à la certification ou au renouvellement de la
-certification.
-
-Chapitre 4
-
-Moyens d’identification
-
-Art. 23
-
-Exigences applicables
+###### Art. 23 Exigences applicables
 
 Le moyen d’identification doit:
-a.
 
-satisfaire au niveau de confiance 3 de la norme ISO/IEC 29115:2013(E)3;
+- a. satisfaire au niveau de confiance 3 de la norme ISO/IEC 29115:2013(E)[^3];
+- b. être conçu de manière à ce que seule la personne autorisée puisse l’utiliser;
+- c. utiliser une procédure d’authentification conforme aux progrès techniques comportant au moins deux facteurs d’authentification;
+- d. avoir une durée de validité de cinq ans au maximum.
 
-b.
+###### Art. 24 Vérification d’identité
 
-être conçu de manière à ce que seule la personne autorisée puisse l’utiliser;
+<sup>1</sup> L’éditeur est tenu de vérifier l’identité de la personne qui demande un moyen d’identification. Pour établir son identité, le demandeur doit présenter un document d’identité au sens de la loi du 22 juin 2001 sur les documents d’identité[^4] ou un titre de séjour au sens des art. 41 à 41*b* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^5] ou encore déposer par voie électronique une demande sur laquelle est apposée une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^6].
 
-c.
+<sup>2</sup> La vérification de l’identité des demandeurs peut être déléguée à des tiers.
 
-utiliser une procédure d’authentification conforme aux progrès techniques
-comportant au moins deux facteurs d’authentification;
+###### Art. 25 Données
 
-d.
+<sup>1</sup> L’éditeur du moyen d’identification attribue au demandeur un identificateur univoque.
 
-avoir une durée de validité de cinq ans au maximum.
+<sup>2</sup>
 
-Art. 24
+Il assigne au demandeur les données suivantes en se fondant sur la pièce d’identité fournie conformément à l’art. 24, al. 1:
 
-Vérification d’identité
+- a. nom;
+- b. prénoms;
+- c. sexe;
+- d. date de naissance;
+- e. numéro de la pièce d’identité fournie.
 
-1 L’éditeur est tenu de vérifier l’identité de la personne qui demande un moyen
+<sup>3</sup>
 
-d’identification. Pour établir son identité, le demandeur doit présenter un document
-d’identité au sens de la loi du 22 juin 2001 sur les documents d’identité4 ou un titre
-de séjour au sens des art. 41 à 41b de la loi fédérale du 16 décembre 2005 sur les
+Si le moyen d’identification est également utilisé comme preuve des qualifications professionnelles, l’éditeur doit assigner au professionnel de la santé concerné les données supplémentaires suivantes:
 
-3
+- a. le numéro d’identification (GLN[^7]) univoque;
+- b. les qualifications professionnelles contrôlées à l’aide d’un registre fédéral ou cantonal.
 
-4
+<sup>4</sup> Il peut transmettre les données visées aux al. 1, 2, let. a à d, et 3 à des fins d’identification aux communautés et aux communautés de référence.
 
-La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
-RS 143.1
+<sup>5</sup> Il informe le demandeur des dispositions de sécurité à respecter lors de l’utilisation du moyen d’identification.
 
-7
+<sup>6</sup> Il sauvegarde les données sur des supports de données qui doivent se trouver en Suisse et être régis par le droit suisse.
 
-816.11
+###### Art. 26 Renouvellement
 
-Dossier du patient
+<sup>1</sup> Le moyen d’identification peut être renouvelé avant son expiration.
 
-étrangers5 ou encore déposer par voie électronique une demande sur laquelle est
-apposée une signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la
-signature électronique6.
-2 La vérification de l’identité des demandeurs peut être déléguée à des tiers.
+<sup>2</sup> Avant de renouveler le moyen d’identification, l’éditeur vérifie l’identité du demandeur.
 
-Art. 25
+###### Art. 27 Blocage
 
-Données
+Le titulaire d’un moyen d’identification peut à tout moment ordonner le blocage temporaire ou définitif du moyen d’identification.
 
-1 L’éditeur du moyen d’identification attribue au demandeur un identificateur uni-
+# Chapitre 5 Accréditation
 
-voque.
-2 Il assigne au demandeur les données suivantes en se fondant sur la pièce d’identité
+###### Art. 28 Critères
 
-fournie conformément à l’art. 24, al. 1:
-a.
+<sup>1</sup>
 
-nom;
+L’organisme de certification d’une communauté, d’une communauté de référence ou d’un portail d’accès doit être reconnu apte à l’audit et à la certification de systèmes de management par l’un des organismes suivants:
 
-b.
+- a. le Service d’accréditation suisse au sens de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^8];
+- b. un organisme d’accréditation étranger membre de l’organisation European co-operation for Accreditation;
+- c. un organisme d’accréditation reconnu par la Suisse en vertu d’un traité international.[^9]
 
-prénoms;
+<sup>2</sup> L’organisme de certification des éditeurs de moyens d'identification doit être reconnu apte à l’audit et à la certification de produits, de procédures et de services par un des organismes visés à l’al. 1, let. a, b ou c.[^10]
 
-c.
+<sup>3</sup>
 
-sexe;
+L’organisme de certification doit disposer d’une organisation et d’une procédure de contrôle déterminées. Les points suivants doivent notamment être réglés:
 
-d.
+- a. les critères utilisés pour vérifier le respect des critères de certification;
+- b. le déroulement de la procédure, notamment en cas de constat d’irrégularités.
 
-date de naissance;
+<sup>4</sup> L’organisme de certification doit utiliser le système de certification fourni par l’OFSP pour l’examen du transfert des données entre communautés et communautés de référence.
 
-e.
+<sup>5</sup> Le DFI fixe les exigences minimales applicables à la qualification du personnel qui réalise les certifications.
 
-numéro de la pièce d’identité fournie.
-
-3 Si le moyen d’identification est également utilisé comme preuve des qualifications
-
-professionnelles, l’éditeur doit assigner au professionnel de la santé concerné les
-données supplémentaires suivantes:
-a.
-
-le numéro d’identification (GLN7) univoque;
-
-b.
-
-les qualifications professionnelles contrôlées à l’aide d’un registre fédéral ou
-cantonal.
-
-4 Il peut transmettre les données visées aux al. 1, 2, let. a à d, et 3 à des fins
-
-d’identification aux communautés et aux communautés de référence.
-5 Il informe le demandeur des dispositions de sécurité à respecter lors de l’utilisation
-
-du moyen d’identification.
-6 Il sauvegarde les données sur des supports de données qui doivent se trouver en
-
-Suisse et être régis par le droit suisse.
-Art. 26
-
-Renouvellement
-
-1 Le moyen d’identification peut être renouvelé avant son expiration.
-2 Avant de renouveler le moyen d’identification, l’éditeur vérifie l’identité du demandeur.
-
-Art. 27
-
-Blocage
-
-Le titulaire d’un moyen d’identification peut à tout moment ordonner le blocage
-temporaire ou définitif du moyen d’identification.
-5
-6
-7
-
-8
-
-RS 142.20
-RS 943.03
-GLN est l’acronyme de Global Location Number (numéro d’identification mondial).
-
-Dossier électronique du patient. O
-
-Chapitre 5
-
-Accréditation
-
-Art. 28
-
-Critères
-
-816.11
-
-1 L’organisme de certification d’une communauté, d’une communauté de référence
-
-ou d’un portail d’accès doit être reconnu apte à l’audit et à la certification de systèmes de management par l’un des organismes suivants:
-a.
-
-le Service d’accréditation suisse au sens de l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation8;
-
-b.
-
-un organisme d’accréditation étranger membre de l’organisation European
-co-operation for Accreditation;
-
-c.
-
-un organisme d’accréditation reconnu par la Suisse en vertu d’un traité
-international.9
-
-2 L’organisme
-
-de certification des éditeurs de moyens d'identification doit être
-reconnu apte à l’audit et à la certification de produits, de procédures et de services
-par un des organismes visés à l’al. 1, let. a, b ou c.10
-
-3 L’organisme de certification doit disposer d’une organisation et d’une procédure
-
-de contrôle déterminées. Les points suivants doivent notamment être réglés:
-a.
-
-les critères utilisés pour vérifier le respect des critères de certification;
-
-b.
-
-le déroulement de la procédure, notamment en cas de constat d’irrégularités.
-
-4 L’organisme de certification doit utiliser le système de certification fourni par
-
-l’OFSP pour l’examen du transfert des données entre communautés et communautés
-de référence.
-5 Le DFI fixe les exigences minimales applicables à la qualification du personnel qui
-
-réalise les certifications.
-Art. 29
-
-Procédure
+###### Art. 29 Procédure
 
 Le Service d’accréditation suisse fait appel à l’OFSP pour la procédure d’accréditation ainsi que pour le contrôle, la suspension ou le retrait d’une accréditation.
 
-8
-9
-10
+# Chapitre 6 Certification
 
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 717).
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 717).
+## Section 1 Critères
 
-9
+###### Art. 30 Communautés et communautés de référence
 
-816.11
+<sup>1</sup> Une certification est délivrée aux communautés qui remplissent les critères fixés aux art. 9 à 13 et aux communautés de référence qui remplissent les critères fixés aux art. 9 à 21.
 
-Dossier du patient
+<sup>2</sup> Le DFI concrétise les critères de certification fixés aux art. 9 à 21.
 
-Chapitre 6
-Section 1
+<sup>3</sup> Il peut habiliter l’OFSP à adapter aux progrès techniques les critères visés à l’al. 2.
 
-Certification
-Critères
+###### Art. 31 Éditeurs de moyens d’identification
 
-Art. 30
+<sup>1</sup>
 
-Communautés et communautés de référence
+Une certification est délivrée aux éditeurs de moyens d’identification qui répondent aux conditions suivantes:
 
-1 Une certification est délivrée aux communautés qui remplissent les critères fixés
+- a. ils sont en mesure d’émettre et d’administrer des moyens d’identification en respectant les exigences fixées aux art. 23 à 27;
+- b. ils veillent à ce que leur personnel possède les connaissances techniques, l’expérience et les qualifications requises;
+- c. ils utilisent des systèmes et des produits informatiques fiables et les exploitent de manière sûre;
+- d. ils garantissent la protection et la sécurité des données par des mesures organisationnelles et techniques appropriées et assurent les contrôles correspondants.
 
-aux art. 9 à 13 et aux communautés de référence qui remplissent les critères fixés
-aux art. 9 à 21.
-2 Le DFI concrétise les critères de certification fixés aux art. 9 à 21.
-3 Il peut habiliter l’OFSP à adapter aux progrès techniques les critères visés à l’al. 2.
+<sup>2</sup> Le DFI concrétise les critères de certification fixés aux art. 23 à 27.
 
-Art. 31
+<sup>3</sup> Il peut habiliter l’OFSP à adapter aux progrès techniques les critères visés à l’al. 2.
 
-Éditeurs de moyens d’identification
+## Section 2 Procédure de certification
 
-1 Une certification est délivrée aux éditeurs de moyens d’identification qui répon-
+###### Art. 32 Déroulement
 
-dent aux conditions suivantes:
-a.
+<sup>1</sup> L’organisme de certification vérifie sur la base de la documentation du demandeur si celui-ci est préparé à l’audit de certification.
 
-ils sont en mesure d’émettre et d’administrer des moyens d’identification en
-respectant les exigences fixées aux art. 23 à 27;
+<sup>2</sup> Dans l’audit de certification, il vérifie que les critères de certification sont remplis.
 
-b.
+<sup>3</sup> Il délivre le certificat à la communauté, à la communauté de référence ou à l’éditeur de moyens d’identification qui remplit les exigences requises.
 
-ils veillent à ce que leur personnel possède les connaissances techniques,
-l’expérience et les qualifications requises;
+<sup>4</sup> Un nouvel audit de certification conforme aux prescriptions de l’al. 2 doit être réalisé avant l’expiration du certificat (renouvellement de la certification).
 
-c.
+###### Art. 33 Communication et publication des certificats délivrés
 
-ils utilisent des systèmes et des produits informatiques fiables et les exploitent de manière sûre;
+<sup>1</sup> L’organisme de certification communique à l’OFSP tous les cas de certification, de renouvellement de la certification, de suspension ou de retrait de certificat et fournit les données requises pour la saisie dans le service de recherche des communautés et communautés de référence visé à l’art. 40.
 
-d.
+<sup>2</sup> L’OFSP publie un registre des certificats délivrés.
 
-ils garantissent la protection et la sécurité des données par des mesures organisationnelles et techniques appropriées et assurent les contrôles correspondants.
+###### Art. 34 Procédure de vérification
 
-2 Le DFI concrétise les critères de certification fixés aux art. 23 à 27.
-3 Il peut habiliter l’OFSP à adapter aux progrès techniques les critères visés à l’al. 2.
+<sup>1</sup> L’organisme de certification est tenu de vérifier chaque année si les critères de certification sont toujours remplis.
 
-Section 2
+<sup>2</sup> S’il constate au cours de la procédure de vérification des écarts substantiels par rapport aux critères de certification, notamment concernant le respect de conditions ou de charges, il en informe l’OFSP.
 
-Procédure de certification
-
-Art. 32
-
-Déroulement
-
-1 L’organisme de certification vérifie sur la base de la documentation du demandeur
-
-si celui-ci est préparé à l’audit de certification.
-2 Dans l’audit de certification, il vérifie que les critères de certification sont remplis.
-3 Il
-
-délivre le certificat à la communauté, à la communauté de référence ou à
-l’éditeur de moyens d’identification qui remplit les exigences requises.
-
-4 Un nouvel audit de certification conforme aux prescriptions de l’al. 2 doit être
-
-réalisé avant l’expiration du certificat (renouvellement de la certification).
-
-10
-
-Dossier électronique du patient. O
-
-Art. 33
-
-816.11
-
-Communication et publication des certificats délivrés
-
-1 L’organisme de certification communique à l’OFSP tous les cas de certification, de
-
-renouvellement de la certification, de suspension ou de retrait de certificat et fournit
-les données requises pour la saisie dans le service de recherche des communautés et
-communautés de référence visé à l’art. 40.
-2 L’OFSP publie un registre des certificats délivrés.
-
-Art. 34
-
-Procédure de vérification
-
-1 L’organisme de certification est tenu de vérifier chaque année si les critères de
-
-certification sont toujours remplis.
-2 S’il constate au cours de la procédure de vérification des écarts substantiels par
-
-rapport aux critères de certification, notamment concernant le respect de conditions
-ou de charges, il en informe l’OFSP.
-Art. 35
-
-Durée de validité
+###### Art. 35 Durée de validité
 
 Le certificat est établi pour une durée de trois ans.
-Art. 36
 
-Obligation de signaler les adaptations techniques ou
-organisationnelles substantielles
+###### Art. 36 Obligation de signaler les adaptations techniques ou organisationnelles substantielles
 
-1 Les communautés, les communautés de référence et les éditeurs de moyens d’iden-
+<sup>1</sup> Les communautés, les communautés de référence et les éditeurs de moyens d’identification sont tenus de signaler à l’organisme de certification toutes les adaptations techniques ou organisationnelles substantielles.
 
-tification sont tenus de signaler à l’organisme de certification toutes les adaptations
-techniques ou organisationnelles substantielles.
-2 L’organisme de certification décide si les adaptations qui lui sont signalées sont
-examinées dans le cadre de la procédure de vérification, d’un renouvellement ordinaire de la certification ou d’un renouvellement extraordinaire de la certification.
+<sup>2</sup> L’organisme de certification décide si les adaptations qui lui sont signalées sont examinées dans le cadre de la procédure de vérification, d’un renouvellement ordinaire de la certification ou d’un renouvellement extraordinaire de la certification.
 
-Art. 37
+###### Art. 37 Clause de sauvegarde
 
-Clause de sauvegarde
+<sup>1</sup>
 
-1 En cas de grave mise en danger de la protection ou de la sécurité des données du
+En cas de grave mise en danger de la protection ou de la sécurité des données du dossier électronique du patient, l’OFSP peut:
 
-dossier électronique du patient, l’OFSP peut:
-a.
+- a. refuser provisoirement à des communautés et communautés de référence l’accès au dossier électronique du patient;
+- b. interdire l’utilisation de certains moyens d’identification pour accéder au dossier électronique du patient;
+- c. ordonner un renouvellement extraordinaire de la certification.
 
-refuser provisoirement à des communautés et communautés de référence
-l’accès au dossier électronique du patient;
+<sup>2</sup> Il peut demander à l’organisme de certification ou à l’organisme titulaire d’un certificat les documents nécessaires à la certification ou à un renouvellement de la certification.
 
-b.
+## Section 3 Sanctions
 
-interdire l’utilisation de certains moyens d’identification pour accéder au
-dossier électronique du patient;
+###### Art. 38
 
-c.
+<sup>1</sup>
 
-ordonner un renouvellement extraordinaire de la certification.
+L’organisme de certification peut suspendre ou retirer un certificat s’il constate des défaillances graves au cours de la procédure de vérification prévue à l’art. 34. Il y a défaillance grave dans les cas suivants notamment:
 
-2 Il peut demander à l’organisme de certification ou à l’organisme titulaire d’un
+- a. des critères de certification substantiels ne sont plus remplis;
+- b. un certificat est utilisé fallacieusement ou abusivement.
 
-certificat les documents nécessaires à la certification ou à un renouvellement de la
-certification.
+<sup>2</sup> En cas de litige concernant une suspension ou un retrait, l’évaluation et la procédure sont régies par les dispositions du droit civil applicables aux relations contractuelles entre l’organisme de certification et la communauté, la communauté de référence ou l’éditeur de moyens d’identification titulaire du certificat concerné.
 
-11
+<sup>3</sup> L’OFSP peut ordonner à l’organisme de certification de procéder à une vérification s’il a de sérieuses raisons de penser qu’une communauté, une communauté de référence ou un éditeur de moyens d’identification titulaire d’un certificat ne remplit pas les critères de certification.
 
-816.11
+# Chapitre 7 Services de recherche de données
 
-Dossier du patient
+## Section 1 Généralités
 
-Section 3
+###### Art. 39
 
-Sanctions
+<sup>1</sup>
 
-Art. 38
-1 L’organisme de certification peut suspendre ou retirer un certificat s’il constate des
+L’OFSP exploite les services de recherche suivants:
 
-défaillances graves au cours de la procédure de vérification prévue à l’art. 34. Il y a
-défaillance grave dans les cas suivants notamment:
-a.
+- a. service de recherche des communautés et des communautés de référence;
+- b. service de recherche des institutions de santé et des professionnels de la santé autorisés à traiter les données du dossier électronique;
+- c. service de recherche des métadonnées (art. 10, al. 3, let. a);
+- d. service de recherche des OID enregistrés pour le dossier électronique.
 
-des critères de certification substantiels ne sont plus remplis;
+## Section 2 Contenu
 
-b.
+###### Art. 40 Service de recherche des communautés et communautés de référence
 
-un certificat est utilisé fallacieusement ou abusivement.
+<sup>1</sup>
 
-2 En cas de litige concernant une suspension ou un retrait, l’évaluation et la procé-
+Le service de recherche des communautés et des communautés de référence contient les données suivantes sur chacune d’entre elles:
 
-dure sont régies par les dispositions du droit civil applicables aux relations contractuelles entre l’organisme de certification et la communauté, la communauté de
-référence ou l’éditeur de moyens d’identification titulaire du certificat concerné.
-3 L’OFSP peut ordonner à l’organisme de certification de procéder à une vérification
+- a. leur désignation;
+- b. leur OID;
+- c. le certificat assurant une authentification sûre par rapport aux autres communautés et communautés de référence;
+- d. l’adresse Internet de leur point d’accès.
 
-s’il a de sérieuses raisons de penser qu’une communauté, une communauté de référence ou un éditeur de moyens d’identification titulaire d’un certificat ne remplit pas
-les critères de certification.
+<sup>2</sup> L’OFSP saisit dans le service de recherche les données fournies en vertu de l’art. 33, al. 1.
 
-Chapitre 7
-Section 1
+###### Art. 41 Service de recherche des institutions de santé et des professionnels de la santé
 
-Services de recherche de données
-Généralités
+<sup>1</sup>
 
-Art. 39
-1 L’OFSP exploite les services de recherche suivants:
+Les communautés et les communautés de référence saisissent les données suivantes dans le service de recherche des institutions de santé et des professionnels de la santé:
 
-a.
+- a.
+  pour les institutions de santé et les groupes de professionnels de la santé:
+  - 1. leur désignation et leur adresse,
+  - 2. leur OID,
+  - 3.[^11] ...
+- b.
+  pour les professionnels de la santé:
+  - 1. leur identité,
+  - 2.[^12] le GLN,
+  - 3. la désignation et l’adresse des institutions de santé dans lesquelles ils travaillent ou des groupes de professionnels de la santé auxquels ils appartiennent.
 
-service de recherche des communautés et des communautés de référence;
+<sup>2</sup> Le DFI peut définir des données supplémentaires que les communautés et les communautés de référence doivent saisir dans le service de recherche.
 
-b.
+###### Art. 42 Service de recherche de l’OID
 
-service de recherche des institutions de santé et des professionnels de la santé autorisés à traiter les données du dossier électronique;
+Le service de recherche de l’OID gère l’OID des communautés, des communautés de référence et des institutions de santé qui leur sont affiliées.
 
-c.
+###### Art. 43 Émoluments
 
-service de recherche des métadonnées (art. 10, al. 3, let. a);
+<sup>1</sup> L’OFSP perçoit un émolument forfaitaire annuel de 40 000 francs auprès des communautés et des communautés de référence pour la mise à disposition des services de recherche.
 
-d.
+<sup>2</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^13] sont applicables.
 
-service de recherche des OID enregistrés pour le dossier électronique.
+# Chapitre 8 Entrée en vigueur
 
-Section 2
+###### Art. 44
 
-Contenu
-
-Art. 40
-
-Service de recherche des communautés et communautés de référence
-
-1 Le service de recherche des communautés et des communautés de référence con-
-
-tient les données suivantes sur chacune d’entre elles:
-
-12
-
-a.
-
-leur désignation;
-
-b.
-
-leur OID;
-
-c.
-
-le certificat assurant une authentification sûre par rapport aux autres communautés et communautés de référence;
-
-Dossier électronique du patient. O
-
-d.
-
-816.11
-
-l’adresse Internet de leur point d’accès.
-
-2 L’OFSP
-
-saisit dans le service de recherche les données fournies en vertu de
-l’art. 33, al. 1.
-Art. 41
-
-Service de recherche des institutions de santé et des professionnels
-de la santé
-
-1 Les communautés et les communautés de référence saisissent les données sui-
-
-vantes dans le service de recherche des institutions de santé et des professionnels de
-la santé:
-a.
-
-pour les institutions de santé et les groupes de professionnels de la santé:
-1. leur désignation et leur adresse,
-2. leur OID,
-3. leur numéro d’enregistrement (numéro REE) visé à l’art. 3, al. 2, let. c,
-de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des
-établissements11;
-
-b.
-
-pour les professionnels de la santé:
-1. leur identité,
-2.12 le GLN,
-3. la désignation et l’adresse des institutions de santé dans lesquelles ils
-travaillent ou des groupes de professionnels de la santé auxquels ils
-appartiennent.
-
-2 Le DFI peut définir des données supplémentaires que les communautés et les
-
-communautés de référence doivent saisir dans le service de recherche.
-Art. 42
-
-Service de recherche de l’OID
-
-Le service de recherche de l’OID gère l’OID des communautés, des communautés
-de référence et des institutions de santé qui leur sont affiliées.
-Art. 43
-
-Émoluments
-
-1 L’OFSP
-
-perçoit un émolument forfaitaire annuel de 40 000 francs auprès des
-communautés et des communautés de référence pour la mise à disposition des services de recherche.
-
-2 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
-
-émoluments13 sont applicables.
-
-11
-12
-13
-
-RS 431.903
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 717).
-RS 172.041.1
-
-13
-
-816.11
-
-Chapitre 8
-
-Dossier du patient
-
-Entrée en vigueur
-
-Art. 44
 La présente ordonnance entre en vigueur le 15 avril 2017.
 
-14
+[^1]: RS 816.1
+[^2]: RS 831.10
+[^3]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+[^4]: RS 143.1
+[^5]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^6]: RS 943.03
+[^7]: GLN est l’acronyme de Global Location Number (numéro d’identification mondial).
+[^8]: RS 946.512
+[^9]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
+[^11]: Abrogé par le ch. I de l’O du 8 mars 2019, avec effet au 1er avr. 2019 (RO 2019 937).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 717).
+[^13]: RS 172.041.1
