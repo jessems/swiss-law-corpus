@@ -5,1075 +5,558 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG)"
 short: "KKG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-593-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2002-593-20190401-de-xml-3.xml"
+format: "akn"
 ---
-
-Bundesgesetz
-über den Konsumkredit
 
 221.214.1
 
+Bundesgesetz <br>über den Konsumkredit
+
 (KKG)
-vom 23. März 2001 (Stand am 1. Januar 2016)
+
+vom 23. März 2001 (Stand am 1. April 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 97 und 122 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 14. Dezember 19982,
+
+gestützt auf die Artikel 97 und 122 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 14. Dezember 1998[^2],
+
 beschliesst:
 
-1. Abschnitt: Begriffe
-Art. 1
+# 1. Abschnitt: Begriffe
 
-Konsumkreditvertrag
+###### Art. 1 Konsumkreditvertrag
 
-1 Der Konsumkreditvertrag ist ein Vertrag, durch den eine kreditgebende Person
+<sup>1</sup> Der Konsumkreditvertrag ist ein Vertrag, durch den einer Konsumentin oder einem Konsumenten ein Kredit in Form eines Zahlungsaufschubs, eines Darlehens oder einer ähnlichen Finanzierungshilfe gewährt oder versprochen wird.[^3]
 
-(Kreditgeberin) einer Konsumentin oder einem Konsumenten einen Kredit in Form
-eines Zahlungsaufschubs, eines Darlehens oder einer ähnlichen Finanzierungshilfe
-gewährt oder zu gewähren verspricht.
-2 Als Konsumkreditverträge gelten auch:
+<sup>2</sup>
 
-a.
+Als Konsumkreditverträge gelten auch:
 
-Leasingverträge über bewegliche, dem privaten Gebrauch des Leasingnehmers dienende Sachen, die vorsehen, dass die vereinbarten Leasingraten erhöht werden, falls der Leasingvertrag vorzeitig aufgelöst wird;
+- a. Leasingverträge über bewegliche, dem privaten Gebrauch des Leasingnehmers dienende Sachen, die vorsehen, dass die vereinbarten Leasingraten erhöht werden, falls der Leasingvertrag vorzeitig aufgelöst wird;
+- b. Kredit- und Kundenkarten sowie Überziehungskredite, wenn sie mit einer Kreditoption verbunden sind; als Kreditoption gilt die Möglichkeit, den Saldo einer Kredit- oder Kundenkarte in Raten zu begleichen.
 
-b.
+<sup>3</sup> Der Konsumkreditvertrag wird abgeschlossen zwischen der Konsumentin oder dem Konsumenten und einer Kreditgeberin nach Artikel 2.[^4]
 
-Kredit- und Kundenkarten sowie Überziehungskredite, wenn sie mit einer
-Kreditoption verbunden sind; als Kreditoption gilt die Möglichkeit, den Saldo einer Kredit- oder Kundenkarte in Raten zu begleichen.
+###### Art. 2[^5] Kreditgeberin
 
-Art. 2
+Als Kreditgeberin gilt jede natürliche oder juristische Person, die:
 
-Kreditgeberin
+- a. gewerbsmässig Konsumkredite gewährt; oder
+- b. unter Mitwirkung einer Schwarmkredit-Vermittlerin nicht gewerbsmässig Konsumkredite gewährt.
 
-Als Kreditgeberin gilt jede natürliche oder juristische Person, die gewerbsmässig
-Konsumkredite gewährt.
-Art. 3
-
-Konsumentin oder Konsument
+###### Art. 3 Konsumentin oder Konsument
 
 Als Konsumentin oder Konsument gilt jede natürliche Person, die einen Konsumkreditvertrag zu einem Zweck abschliesst, der nicht ihrer beruflichen oder gewerblichen Tätigkeit zugerechnet werden kann.
 
-AS 2002 3846
-1
-SR 101
-2
-BBl 1999 3155
+###### Art. 4 Kreditvermittlerin
 
-1
+<sup>1</sup> Als Kreditvermittlerin gilt jede natürliche oder juristische Person, die gewerbsmässig Konsumkreditverträge vermittelt.
 
-221.214.1
-Art. 4
+<sup>2</sup> Als Schwarmkredit-Vermittlerin gilt jede natürliche oder juristische Person, die für einzelne Konsumentinnen und Konsumenten gewerbsmässig eine koordinierte Konsumkreditvergabe organisiert, an der sich mehrere nicht gewerbsmässig tätige Kreditgeberinnen beteiligen können.[^6]
 
-Ergänzungs- und Ausführungserlasse zum OR
+###### Art. 5 Gesamtkosten des Kredits für die Konsumentin <br>oder den Konsumenten
 
-Kreditvermittlerin
+Als Gesamtkosten des Kredits für die Konsumentin oder den Konsumenten gelten sämtliche Kosten, einschliesslich der Zinsen und sonstigen Kosten, welche die Konsumentin oder der Konsument für den Kredit zu bezahlen hat.
 
-Als Kreditvermittlerin gilt jede natürliche oder juristische Person, die gewerbsmässig Konsumkreditverträge vermittelt.
-Art. 5
+###### Art. 6 Effektiver Jahreszins
 
-Gesamtkosten des Kredits für die Konsumentin
-oder den Konsumenten
+Der effektive Jahreszins drückt die Gesamtkosten des Kredits für die Konsumentin oder den Konsumenten in Jahresprozenten des gewährten Kredits aus.
 
-Als Gesamtkosten des Kredits für die Konsumentin oder den Konsumenten gelten
-sämtliche Kosten, einschliesslich der Zinsen und sonstigen Kosten, welche die
-Konsumentin oder der Konsument für den Kredit zu bezahlen hat.
-Art. 6
+# 2. Abschnitt: Geltungsbereich
 
-Effektiver Jahreszins
+###### Art. 7 Ausschluss
 
-Der effektive Jahreszins drückt die Gesamtkosten des Kredits für die Konsumentin
-oder den Konsumenten in Jahresprozenten des gewährten Kredits aus.
+<sup>1</sup>
 
-2. Abschnitt: Geltungsbereich
-Art. 7
+Dieses Gesetz gilt nicht für:
 
-Ausschluss
+- a. Kreditverträge oder Kreditversprechen, die direkt oder indirekt grundpfandgesichert sind;
+- b. Kreditverträge oder Kreditversprechen, die durch hinterlegte bankübliche Sicherheiten oder durch ausreichende Vermögenswerte, welche die Konsumentin oder der Konsument bei der Kreditgeberin hält, gedeckt sind;
+- c. Kredite, die zins- und gebührenfrei gewährt oder zur Verfügung gestellt werden;
+- d. Kreditverträge, nach denen keine Zinsen in Rechnung gestellt werden, sofern die Konsumentin oder der Konsument sich bereit erklärt, den Kredit auf einmal zurückzuzahlen;
+- e.[^7] Verträge über Kredite von weniger als 500 Franken oder mehr als 80 000 Franken, wobei die koordiniert an die gleiche Konsumentin oder den gleichen Konsumenten vermittelten Konsumkredite zusammengezählt werden;
+- f.[^8] Kreditverträge, nach denen die Konsumentin oder der Konsument den Kredit innert höchstens drei Monaten zurückzahlen muss;
+- g. Verträge über die fortgesetzte Erbringung von Dienstleistungen oder Leistungen von Versorgungsbetrieben, nach denen die Konsumentin oder der Konsument berechtigt ist, während der Dauer der Erbringung Teilzahlungen zu leisten.
 
-1 Dieses Gesetz gilt nicht für:
+<sup>2</sup> Der Bundesrat kann die Beträge gemäss Absatz 1 Buchstabe e den veränderten Verhältnissen anpassen.
 
-3
+###### Art. 8[^9] Einschränkung
 
-2
+<sup>1</sup> Leasingverträge im Sinne von Artikel 1 Absatz 2 Buchstabe a unterstehen nur den Artikeln 11, 13–16, 17 Absatz 3, 18 Absätze 2 und 3, 19–24, 25 Absätze 1 und 3[^10], 26, 29 und 31–40.
 
-a.
+<sup>2</sup> Konti für Kredit- und Kundenkarten mit Kreditoption sowie Überziehungskredite auf laufendem Konto unterstehen nur den Artikeln 12–16, 17 Absätze 1 und 2, 18 Absätze 1 und 3, 19–24, 25 Absätze 1 und 3[^11], 27, 30–40.
 
-Kreditverträge oder Kreditversprechen, die direkt oder indirekt grundpfandgesichert sind;
+# 3. Abschnitt: Form und Inhalt des Vertrags
 
-b.
+###### Art. 9 Barkredite
 
-Kreditverträge oder Kreditversprechen, die durch hinterlegte bankübliche
-Sicherheiten oder durch ausreichende Vermögenswerte, welche die Konsumentin oder der Konsument bei der Kreditgeberin hält, gedeckt sind;
+<sup>1</sup> Konsumkreditverträge sind schriftlich abzuschliessen; die Konsumentin oder der Konsument erhält eine Kopie des Vertrags.
 
-c.
+<sup>2</sup>
 
-Kredite, die zins- und gebührenfrei gewährt oder zur Verfügung gestellt werden;
+Der Vertrag muss angeben:
 
-d.
+- a. den Nettobetrag des Kredits;
+- b. den effektiven Jahreszins oder, wenn dies nicht möglich ist, den Jahreszins und die bei Vertragsschluss in Rechnung gestellten Kosten;
+- c. die Bedingungen, unter denen der Zinssatz und die Kosten nach Buchstabe b geändert werden können;
+- d. die Elemente der Gesamtkosten des Kredits, die für die Berechnung des effektiven Jahreszinses nicht berücksichtigt worden sind (Art. 34), mit Ausnahme der bei Nichterfüllung der vertraglichen Verpflichtungen entstehenden Kosten; ist der genaue Betrag dieser Kostenelemente bekannt, so ist er anzugeben; andernfalls ist, soweit möglich, entweder eine Berechnungsmethode oder eine realistische Schätzung aufzuführen;
+- e. die allfällige Höchstgrenze des Kreditbetrags;
+- f. die Rückzahlungsmodalitäten, insbesondere den Betrag, die Anzahl und die zeitlichen Abstände oder den Zeitpunkt der Zahlungen, welche die Konsumentin oder der Konsument zur Tilgung des Kredits und zur Entrichtung der Zinsen und sonstigen Kosten vornehmen muss, sowie, wenn möglich, den Gesamtbetrag dieser Zahlungen;
+- g. dass die Konsumentin oder der Konsument bei vorzeitiger Rückzahlung Anspruch auf Erlass der Zinsen und auf eine angemessene Ermässigung der Kosten hat, die auf die nicht beanspruchte Kreditdauer entfallen;
+- h. das Widerrufsrecht und die Widerrufsfrist (Art. 16);
+- i. die allfällig verlangten Sicherheiten;
+- j. den pfändbaren Teil des Einkommens, der der Kreditfähigkeitsprüfung zu Grunde gelegt worden ist (Art. 28 Abs. 2 und 3); Einzelheiten können in einem vom Konsumkreditvertrag getrennten Schriftstück festgehalten werden; dieses bildet einen integrierenden Bestandteil des Vertrags.
 
-Kreditverträge, nach denen keine Zinsen in Rechnung gestellt werden, sofern die Konsumentin oder der Konsument sich bereit erklärt, den Kredit auf
-einmal zurückzuzahlen;
-
-e.
-
-Verträge über Kredite von weniger als 500 Franken oder mehr als 80 000 Franken;
-
-f.3
-
-Kreditverträge, nach denen die Konsumentin oder der Konsument den Kredit innert höchstens drei Monaten zurückzahlen muss;
-
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-
-Konsumkredit. BG
-
-g.
-
-221.214.1
-
-Verträge über die fortgesetzte Erbringung von Dienstleistungen oder Leistungen von Versorgungsbetrieben, nach denen die Konsumentin oder der
-Konsument berechtigt ist, während der Dauer der Erbringung Teilzahlungen
-zu leisten.
-
-2 Der Bundesrat kann die Beträge gemäss Absatz 1 Buchstabe e den veränderten
-
-Verhältnissen anpassen.
-Art. 84
-
-Einschränkung
-
-1 Leasingverträge im Sinne von Artikel 1 Absatz 2 Buchstabe a unterstehen nur den
-
-Artikeln 11, 13–16, 17 Absatz 3, 18 Absätze 2 und 3, 19–24, 25 Absätze 1 und 35,
-26, 29 und 31–40.
-2 Konti für Kredit- und Kundenkarten mit Kreditoption sowie Überziehungskredite
-
-auf laufendem Konto unterstehen nur den Artikeln 12–16, 17 Absätze 1 und 2, 18
-Absätze 1 und 3, 19–24, 25 Absätze 1 und 36, 27, 30–40.
-
-3. Abschnitt: Form und Inhalt des Vertrags
-Art. 9
-
-Barkredite
-
-1 Konsumkreditverträge sind schriftlich abzuschliessen; die Konsumentin oder der
-
-Konsument erhält eine Kopie des Vertrags.
-2 Der Vertrag muss angeben:
-
-4
-5
-6
-
-a.
-
-den Nettobetrag des Kredits;
-
-b.
-
-den effektiven Jahreszins oder, wenn dies nicht möglich ist, den Jahreszins
-und die bei Vertragsschluss in Rechnung gestellten Kosten;
-
-c.
-
-die Bedingungen, unter denen der Zinssatz und die Kosten nach Buchstabe b
-geändert werden können;
-
-d.
-
-die Elemente der Gesamtkosten des Kredits, die für die Berechnung des effektiven Jahreszinses nicht berücksichtigt worden sind (Art. 34), mit Ausnahme der bei Nichterfüllung der vertraglichen Verpflichtungen entstehenden Kosten; ist der genaue Betrag dieser Kostenelemente bekannt, so ist er
-anzugeben; andernfalls ist, soweit möglich, entweder eine Berechnungsmethode oder eine realistische Schätzung aufzuführen;
-
-e.
-
-die allfällige Höchstgrenze des Kreditbetrags;
-
-f.
-
-die Rückzahlungsmodalitäten, insbesondere den Betrag, die Anzahl und die
-zeitlichen Abstände oder den Zeitpunkt der Zahlungen, welche die Konsumentin oder der Konsument zur Tilgung des Kredits und zur Entrichtung der
-
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-
-3
-
-221.214.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Zinsen und sonstigen Kosten vornehmen muss, sowie, wenn möglich, den
-Gesamtbetrag dieser Zahlungen;
-g.
-
-dass die Konsumentin oder der Konsument bei vorzeitiger Rückzahlung Anspruch auf Erlass der Zinsen und auf eine angemessene Ermässigung der
-Kosten hat, die auf die nicht beanspruchte Kreditdauer entfallen;
-
-h.
-
-das Widerrufsrecht und die Widerrufsfrist (Art. 16);
-
-i.
-
-die allfällig verlangten Sicherheiten;
-
-j.
-
-den pfändbaren Teil des Einkommens, der der Kreditfähigkeitsprüfung zu
-Grunde gelegt worden ist (Art. 28 Abs. 2 und 3); Einzelheiten können in einem vom Konsumkreditvertrag getrennten Schriftstück festgehalten werden;
-dieses bildet einen integrierenden Bestandteil des Vertrags.
-
-Art. 10
-
-Verträge zur Finanzierung des Erwerbs von Waren
-oder Dienstleistungen
+###### Art. 10 Verträge zur Finanzierung des Erwerbs von Waren <br>oder Dienstleistungen
 
 Dient der Kreditvertrag der Finanzierung des Erwerbs von Waren oder Dienstleistungen, so muss er auch folgende Angaben enthalten:
-a.
 
-die Beschreibung der Waren oder Dienstleistungen;
+- a. die Beschreibung der Waren oder Dienstleistungen;
+- b. den Barzahlungspreis und den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist;
+- c. die Höhe der allfälligen Anzahlung, die Anzahl, die Höhe und die Fälligkeit der Teilzahlungen oder das Verfahren, nach dem diese Elemente bestimmt werden können, falls sie bei Vertragsschluss noch nicht bekannt sind;
+- d. den Namen der Eigentümerin oder des Eigentümers der Waren, falls das Eigentum daran nicht unmittelbar auf die Konsumentin oder den Konsumenten übergeht, und die Bedingungen, unter denen die Ware in das Eigentum der Konsumentin oder des Konsumenten übergeht;
+- e. den Hinweis auf die allfällig verlangte Versicherung und, falls die Wahl des Versicherers nicht der Konsumentin oder dem Konsumenten überlassen ist, die Versicherungskosten.
 
-b.
+###### Art. 11 Leasingverträge
 
-den Barzahlungspreis und den Preis, der im Rahmen des Kreditvertrags zu
-bezahlen ist;
+<sup>1</sup> Leasingverträge sind schriftlich abzuschliessen; der Leasingnehmer erhält eine Kopie des Vertrags.
 
-c.
+<sup>2</sup>
 
-die Höhe der allfälligen Anzahlung, die Anzahl, die Höhe und die Fälligkeit
-der Teilzahlungen oder das Verfahren, nach dem diese Elemente bestimmt
-werden können, falls sie bei Vertragsschluss noch nicht bekannt sind;
+Der Vertrag muss angeben:
 
-d.
+- a. die Beschreibung der Leasingsache und ihren Barkaufpreis im Zeitpunkt des Vertragsabschlusses;
+- b. die Anzahl, die Höhe und die Fälligkeit der Leasingraten;
+- c. die Höhe einer allfälligen Kaution;
+- d. den Hinweis auf die allfällig verlangte Versicherung und, falls die Wahl des Versicherers nicht dem Leasingnehmer überlassen ist, die Versicherungskosten;
+- e. den effektiven Jahreszins;
+- f. den Hinweis auf das Widerrufsrecht und die Widerrufsfrist;
+- g. eine nach anerkannten Grundsätzen erstellte Tabelle, aus der hervorgeht, was der Leasingnehmer bei einer vorzeitigen Beendigung des Leasingvertrags zusätzlich zu den bereits entrichteten Leasingraten zu bezahlen hat und welchen Restwert die Leasingsache zu diesem Zeitpunkt hat;
+- h. die Elemente, die der Kreditfähigkeitsprüfung zu Grunde gelegt worden sind (Art. 29 Abs. 2); Einzelheiten können in einem vom Leasingvertrag getrennten Schriftstück festgehalten werden; dieses bildet einen integrierenden Bestandteil des Vertrags.
 
-den Namen der Eigentümerin oder des Eigentümers der Waren, falls das Eigentum daran nicht unmittelbar auf die Konsumentin oder den Konsumenten
-übergeht, und die Bedingungen, unter denen die Ware in das Eigentum der
-Konsumentin oder des Konsumenten übergeht;
+###### Art. 12 Überziehungskredit auf laufendem Konto <br>oder Kredit- und Kundenkartenkonto mit Kreditoption
 
-e.
+<sup>1</sup> Verträge, mit denen eine Kreditgeberin einen Kredit in Form eines Überziehungskredits auf laufendem Konto oder auf einem Kredit- und Kundenkartenkonto mit Kreditoption gewährt, sind schriftlich abzuschliessen; die Konsumentin oder der Konsument erhält eine Kopie des Vertrags.
 
-den Hinweis auf die allfällig verlangte Versicherung und, falls die Wahl des
-Versicherers nicht der Konsumentin oder dem Konsumenten überlassen ist,
-die Versicherungskosten.
+<sup>2</sup>
 
-Art. 11
+Der Vertrag muss angeben:
 
-Leasingverträge
+- a. die Höchstgrenze des Kreditbetrags;
+- b. den Jahreszins und die bei Vertragsabschluss in Rechnung gestellten Kosten sowie die Bedingungen, unter denen diese geändert werden können;
+- c. die Modalitäten einer Beendigung des Vertrags;
+- d. die Elemente, die der Kreditfähigkeitsprüfung zu Grunde gelegt worden sind (Art. 30 Abs. 1); Einzelheiten können in einem vom Kredit- oder Kundenkartenvertrag getrennten Schriftstück festgehalten werden; dieses bildet einen integrierenden Bestandteil des Vertrags.
 
-1 Leasingverträge
+<sup>3</sup> Während der Vertragsdauer ist die Konsumentin oder der Konsument über jede Änderung des Jahreszinses oder der in Rechnung gestellten Kosten unverzüglich zu informieren; diese Information kann in Form eines Kontoauszugs erfolgen.
 
-sind schriftlich abzuschliessen; der Leasingnehmer erhält eine
-Kopie des Vertrags.
+<sup>4</sup>
 
-2 Der Vertrag muss angeben:
+Wird eine Kontoüberziehung stillschweigend akzeptiert und das Konto länger als drei Monate überzogen, so ist die Konsumentin oder der Konsument zu informieren über:
 
-4
+- a. den Jahreszins und die in Rechnung gestellten Kosten;
+- b. alle diesbezüglichen Änderungen.
 
-a.
+###### Art. 13 Zustimmung des gesetzlichen Vertreters
 
-die Beschreibung der Leasingsache und ihren Barkaufpreis im Zeitpunkt des
-Vertragsabschlusses;
+<sup>1</sup> Ist die Konsumentin oder der Konsument minderjährig, so bedarf der Konsumkreditvertrag zu seiner Gültigkeit der schriftlichen Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters.
 
-b.
+<sup>2</sup> Die Zustimmung ist spätestens abzugeben, wenn die Konsumentin oder der Konsument den Vertrag unterzeichnet.
 
-die Anzahl, die Höhe und die Fälligkeit der Leasingraten;
+###### Art. 14 Höchstzinssatz
 
-c.
+Der Bundesrat legt den höchstens zulässigen Zinssatz nach Artikel 9 Absatz 2 Buchstabe b fest. Er berücksichtigt dabei die von der Nationalbank ermittelten, für die Refinanzierung des Konsumkreditgeschäftes massgeblichen Zinssätze. Der Höchstzinssatz soll in der Regel 15 Prozent nicht überschreiten.
 
-die Höhe einer allfälligen Kaution;
+###### Art. 15 Nichtigkeit
 
-d.
+<sup>1</sup> Die Nichteinhaltung der Artikel 9–11, 12 Absätze 1, 2 und 4 Buchstabe a, 13 und 14 bewirkt die Nichtigkeit des Konsumkreditvertrags.
 
-den Hinweis auf die allfällig verlangte Versicherung und, falls die Wahl des Versicherers nicht dem Leasingnehmer überlassen ist, die Versicherungskosten;
+<sup>2</sup> Ist der Konsumkreditvertrag nichtig, so hat die Konsumentin oder der Konsument die bereits empfangene oder beanspruchte Kreditsumme bis zum Ablauf der Kreditdauer zurückzuzahlen, schuldet aber weder Zinsen noch Kosten.
 
-Konsumkredit. BG
+<sup>3</sup> Die Kreditsumme ist in gleich hohen Teilzahlungen zurückzuzahlen. Wenn der Vertrag keine längeren Zeitabstände vorsieht, liegen die Teilzahlungen jeweils einen Monat auseinander.
 
-221.214.1
+<sup>4</sup> Bei einem Leasingvertrag hat die Konsumentin oder der Konsument den ihr oder ihm überlassenen Gegenstand zurückzugeben und die Raten zu zahlen, die bis zu diesem Zeitpunkt geschuldet sind. Ein damit nicht abgedeckter Wertverlust geht zu Lasten der Leasinggeberin.
 
-e.
+###### Art. 16 Widerrufsrecht
 
-den effektiven Jahreszins;
+<sup>1</sup> Die Konsumentin oder der Konsument kann den Antrag zum Vertragsschluss oder die Annahmeerklärung innerhalb von 14 Tagen schriftlich widerrufen.[^12] Kein Widerrufsrecht besteht im Falle von Artikel 12 Absatz 4.
 
-f.
+<sup>1bis</sup>
 
-den Hinweis auf das Widerrufsrecht und die Widerrufsfrist;
+Konsumkreditverträge mit einer Kreditgeberin nach Artikel 2 Buchstabe b können widerrufen werden:
 
-g.
+- a. gegenüber jeder einzelnen Kreditgeberin; oder
+- b. mittels einer einzigen Erklärung gegenüber der Schwarmkredit-Vermittlerin mit Wirkung für alle beteiligten Kreditgeberinnen.[^13]
 
-eine nach anerkannten Grundsätzen erstellte Tabelle, aus der hervorgeht,
-was der Leasingnehmer bei einer vorzeitigen Beendigung des Leasingvertrags zusätzlich zu den bereits entrichteten Leasingraten zu bezahlen hat und
-welchen Restwert die Leasingsache zu diesem Zeitpunkt hat;
+<sup>2</sup> Die Widerrufsfrist beginnt zu laufen, sobald die Konsumentin oder der Konsument nach den Artikeln 9 Absatz 1, 11 Absatz 1 oder 12 Absatz 1 eine Kopie des Vertrags erhalten hat. Die Frist ist eingehalten, wenn die Konsumentin oder der Konsument die Widerrufserklärung am letzten Tag der Widerrufsfrist der Kreditgeberin oder der Post übergibt.[^14]
 
-h.
+<sup>2bis</sup> Im Fall des Widerrufs nach Absatz 1<sup>bis</sup> Buchstabe b beginnt die Frist zu laufen, sobald die Konsumentin oder der Konsument eine Kopie des letzten mit einer Kreditgeberin abgeschlossenen Vertrags erhalten hat.[^15]
 
-die Elemente, die der Kreditfähigkeitsprüfung zu Grunde gelegt worden sind
-(Art. 29 Abs. 2); Einzelheiten können in einem vom Leasingvertrag getrennten Schriftstück festgehalten werden; dieses bildet einen integrierenden Bestandteil des Vertrags.
+<sup>3</sup> Ist das Darlehen bereits vor dem Widerruf des Vertrags ausbezahlt worden, so gilt Artikel 15 Absätze 2 und 3. Im Falle eines Abzahlungskaufs, einer auf Kredit beanspruchten Dienstleistung oder eines Leasingvertrags gilt Artikel 40*f* des Obligationenrechts[^16]. Bei missbräuchlichem Gebrauch oder missbräuchlicher Nutzung der Sache während der Widerrufsfrist schuldet die Konsumentin oder der Konsument eine angemessene Entschädigung, die sich am Wertverlust der Sache bemisst.[^17]
 
-Art. 12
+# 4. Abschnitt: Rechte und Pflichten der Parteien
 
-Überziehungskredit auf laufendem Konto
-oder Kredit- und Kundenkartenkonto mit Kreditoption
+###### Art. 17 Vorzeitige Rückzahlung
 
-1 Verträge, mit denen eine Kreditgeberin einen Kredit in Form eines Überziehungs-
+<sup>1</sup> Die Konsumentin oder der Konsument kann die Pflichten aus dem Konsumkreditvertrag vorzeitig erfüllen.
 
-kredits auf laufendem Konto oder auf einem Kredit- und Kundenkartenkonto mit
-Kreditoption gewährt, sind schriftlich abzuschliessen; die Konsumentin oder der
-Konsument erhält eine Kopie des Vertrags.
-2 Der Vertrag muss angeben:
+<sup>2</sup> In diesem Fall besteht ein Anspruch auf Erlass der Zinsen und auf eine angemessene Ermässigung der Kosten, die auf die nicht beanspruchte Kreditdauer entfallen.
 
-a.
+<sup>3</sup> Der Leasingnehmer kann mit einer Frist von mindestens 30 Tagen auf Ende einer dreimonatigen Leasingdauer kündigen. Der Anspruch des Leasinggebers auf Entschädigung richtet sich nach der Tabelle gemäss Artikel 11 Absatz 2 Buchstabe g.
 
-die Höchstgrenze des Kreditbetrags;
+###### Art. 18 Verzug
 
-b.
+<sup>1</sup> Die Kreditgeberin kann vom Vertrag zurücktreten, wenn Teilzahlungen ausstehend sind, die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des Barzahlungspreises ausmachen.
 
-den Jahreszins und die bei Vertragsabschluss in Rechnung gestellten Kosten
-sowie die Bedingungen, unter denen diese geändert werden können;
+<sup>2</sup> Der Leasinggeber kann vom Vertrag zurücktreten, wenn Teilzahlungen ausstehend sind, die mehr als drei monatlich geschuldete Leasingraten ausmachen.
 
-c.
+<sup>3</sup> Der Verzugszins darf den für den Konsumkredit oder Leasingvertrag vereinbarten Zinssatz (Art. 9 Abs. 2 Bst. b) nicht übersteigen.
 
-die Modalitäten einer Beendigung des Vertrags;
+###### Art. 19 Einreden
 
-d.
+Die Konsumentin oder der Konsument hat das unabdingbare Recht, die Einreden aus dem Konsumkreditvertrag gegenüber jedem Abtretungsgläubiger geltend zu machen.
 
-die Elemente, die der Kreditfähigkeitsprüfung zu Grunde gelegt worden sind
-(Art. 30 Abs. 1); Einzelheiten können in einem vom Kredit- oder Kundenkartenvertrag getrennten Schriftstück festgehalten werden; dieses bildet einen integrierenden Bestandteil des Vertrags.
+###### Art. 20 Zahlung und Sicherheit in Form von Wechseln
 
-3 Während der Vertragsdauer ist die Konsumentin oder der Konsument über jede
+<sup>1</sup> Die Kreditgeberin darf weder Zahlungen in Form von Wechseln, einschliesslich Eigenwechseln, noch Sicherheiten in Form von Wechseln, einschliesslich Eigenwechseln und Checks, annehmen.
 
-Änderung des Jahreszinses oder der in Rechnung gestellten Kosten unverzüglich zu
-informieren; diese Information kann in Form eines Kontoauszugs erfolgen.
-4 Wird eine Kontoüberziehung stillschweigend akzeptiert und das Konto länger als
+<sup>2</sup> Ist ein Wechsel oder ein Check entgegen Absatz 1 angenommen worden, so kann ihn die Konsumentin oder der Konsument jederzeit von der Kreditgeberin zurückverlangen.
 
-drei Monate überzogen, so ist die Konsumentin oder der Konsument zu informieren
-über:
-a.
+<sup>3</sup> Die Kreditgeberin haftet für den Schaden, welcher der Konsumentin oder dem Konsumenten aus der Begebung des Wechsels oder Checks entstanden ist.
 
-den Jahreszins und die in Rechnung gestellten Kosten;
+###### Art. 21 Mangelhafte Erfüllung des Erwerbsvertrags
 
-b.
+<sup>1</sup>
 
-alle diesbezüglichen Änderungen.
+Wer im Hinblick auf den Erwerb von Waren oder Dienstleistungen einen Konsumkreditvertrag mit einer anderen Person als dem Lieferanten abschliesst, kann gegenüber der Kreditgeberin alle Rechte geltend machen, die ihm gegenüber dem Lieferanten zustehen, wenn folgende Bedingungen erfüllt sind:
 
-Art. 13
+- a. Zwischen der Kreditgeberin und dem Lieferanten besteht eine Abmachung, wonach Kredite an Kunden dieses Lieferanten ausschliesslich von der Kreditgeberin gewährt werden.
+- b. Die Konsumentin oder der Konsument erhält den Kredit im Rahmen dieser Abmachung.
+- c. Die unter den Konsumkreditvertrag fallenden Waren oder Dienstleistungen werden nicht oder nur teilweise geliefert oder entsprechen nicht dem Liefervertrag.
+- d. Die Konsumentin oder der Konsument hat die Rechte gegenüber dem Lieferanten erfolglos geltend gemacht.
+- e. Der Betrag des betreffenden Einzelgeschäfts liegt über 500 Franken.
 
-Zustimmung des gesetzlichen Vertreters
+<sup>2</sup> Der Bundesrat kann den Betrag gemäss Absatz 1 Buchstabe e den veränderten Verhältnissen anpassen.
 
-1 Ist die Konsumentin oder der Konsument minderjährig, so bedarf der Konsumkre-
+# 5. Abschnitt: Kreditfähigkeit
 
-ditvertrag zu seiner Gültigkeit der schriftlichen Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters.
-2 Die Zustimmung ist spätestens abzugeben, wenn die Konsumentin oder der Kon-
+###### Art. 22 Grundsatz
 
-sument den Vertrag unterzeichnet.
-5
+Die Kreditfähigkeitsprüfung bezweckt die Vermeidung einer Überschuldung der Konsumentin oder des Konsumenten infolge eines Konsumkreditvertrags.
 
-221.214.1
-Art. 14
+###### Art. 23 Informationsstelle für Konsumkredit
 
-Ergänzungs- und Ausführungserlasse zum OR
+<sup>1</sup> Die gewerbsmässig tätigen Kreditgeberinnen[^18] gründen eine Informationsstelle für Konsumkredit (Informationsstelle). Diese gemeinsame Einrichtung bearbeitet die Daten, die im Rahmen der Artikel 25–27 anfallen.
 
-Höchstzinssatz
+<sup>2</sup>
 
-Der Bundesrat legt den höchstens zulässigen Zinssatz nach Artikel 9 Absatz 2 Buchstabe b fest. Er berücksichtigt dabei die von der Nationalbank ermittelten, für die
-Refinanzierung des Konsumkreditgeschäftes massgeblichen Zinssätze. Der Höchstzinssatz soll in der Regel 15 Prozent nicht überschreiten.
-Art. 15
+Die Statuten der Informationsstelle müssen vom zuständigen Departement[^19] genehmigt werden. Sie regeln insbesondere:
 
-Nichtigkeit
+- a. die Verantwortung für die Datenbearbeitung;
+- b. die Kategorien der zu erfassenden Daten sowie deren Aufbewahrungsdauer, Archivierung und Löschung;
+- c. die Zugriffs- und Bearbeitungsberechtigungen;
+- d. die Zusammenarbeit mit beteiligten Dritten;
+- e. die Datensicherheit.
 
-1 Die Nichteinhaltung der Artikel 9–11, 12 Absätze 1, 2 und 4 Buchstabe a, 13 und
+<sup>3</sup> Die Informationsstelle gilt als Bundesorgan im Sinne von Artikel 3 Buchstabe h des Bundesgesetzes vom 19. Juni 1992[^20] über den Datenschutz. Der Bundesrat erlässt die Vollzugsbestimmungen.
 
-14 bewirkt die Nichtigkeit des Konsumkreditvertrags.
-2 Ist der Konsumkreditvertrag nichtig, so hat die Konsumentin oder der Konsument
+<sup>4</sup> Vorbehältlich der Zuständigkeit gemäss Bundesgesetz vom 19. Juni 1992 über den Datenschutz untersteht die Informationsstelle der Aufsicht des Departements.
 
-die bereits empfangene oder beanspruchte Kreditsumme bis zum Ablauf der Kreditdauer zurückzuzahlen, schuldet aber weder Zinsen noch Kosten.
-3 Die Kreditsumme ist in gleich hohen Teilzahlungen zurückzuzahlen. Wenn der
+<sup>5</sup> Der Bundesrat kann den gewerbsmässig tätigen Kreditgeberinnen eine Frist setzen, binnen der die gemeinsame Einrichtung errichtet sein muss. Kommt die Gründung der gemeinsamen Einrichtung nicht zu Stande oder wird diese später aufgelöst, so richtet der Bundesrat die Informationsstelle ein.
 
-Vertrag keine längeren Zeitabstände vorsieht, liegen die Teilzahlungen jeweils einen
-Monat auseinander.
-4 Bei einem Leasingvertrag hat die Konsumentin oder der Konsument den ihr oder
+###### Art. 24 Datenzugang
 
-ihm überlassenen Gegenstand zurückzugeben und die Raten zu zahlen, die bis zu
-diesem Zeitpunkt geschuldet sind. Ein damit nicht abgedeckter Wertverlust geht zu
-Lasten der Leasinggeberin.
-Art. 16
+<sup>1</sup> Zugang zu den von der Informationsstelle gesammelten Daten haben ausschliesslich die gewerbsmässig tätigen Kreditgeberinnen und die Schwarmkredit- Vermittlerinnen, soweit sie die Daten zur Erfüllung ihrer Pflichten nach diesem Gesetz benötigen.[^21]
 
-Widerrufsrecht
+<sup>2</sup> Im Einzelfall haben auch die von den Kantonen bezeichneten und unterstützten Institutionen der Schuldensanierung Zugang, sofern der Schuldner zustimmt.
 
-1 Die Konsumentin oder der Konsument kann den Antrag zum Vertragsschluss oder
+###### Art. 25 Meldepflicht
 
-die Annahmeerklärung innerhalb von 14 Tagen schriftlich widerrufen.7 Kein Widerrufsrecht besteht im Falle von Artikel 12 Absatz 4.
-2 Die Widerrufsfrist beginnt zu laufen, sobald die Konsumentin oder der Konsument
+<sup>1</sup>
 
-nach den Artikeln 9 Absatz 1, 11 Absatz 1 oder 12 Absatz 1 eine Kopie des Vertrags
-erhalten hat. Die Frist ist eingehalten, wenn die Konsumentin oder der Konsument
-die Widerrufserklärung am letzten Tag der Widerrufsfrist der Kreditgeberin oder der
-Post übergibt.8
-3 Ist das Darlehen bereits vor dem Widerruf des Vertrags ausbezahlt worden, so gilt
+Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin muss der Informationsstelle melden:
 
-Artikel 15 Absätze 2 und 3. Im Falle eines Abzahlungskaufs, einer auf Kredit beanspruchten Dienstleistung oder eines Leasingvertrags gilt Artikel 40f des Obligationenrechts9. Bei missbräuchlichem Gebrauch oder missbräuchlicher Nutzung der
-Sache während der Widerrufsfrist schuldet die Konsumentin oder der Konsument
-eine angemessene Entschädigung, die sich am Wertverlust der Sache bemisst.10
+- a. den von ihr gewährten beziehungsweise vermittelten Konsumkredit;
+- b. ausstehende Teilzahlungen, die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des Barzahlungspreises ausmachen (Art. 18 Abs. 1).[^22]
 
-7
-8
-9
-10
+<sup>2</sup> Soweit die Konsumentin oder der Konsument die Teilzahlungen nicht über die Schwarmkredit-Vermittlerin leistet, sorgt diese dafür, dass ihr die Kreditgeberinnen allfällige Zahlungsausstände melden.[^23]
 
-6
+<sup>3</sup> Die Informationsstelle bestimmt in ihren Statuten oder einem darauf gestützten Reglement das Nähere zu Inhalt, Form und Zeitpunkt der Meldung.
 
-Fassung gemäss Ziff. II des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in
-Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Fassung des zweiten Satzes gemäss Ziff. II des BG vom 19. Juni 2015 (Revision des
-Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-SR 220
-Dritter Satz eingefügt durch Ziff. II des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+###### Art. 26 Meldepflicht bei Leasing
 
-Konsumkredit. BG
+<sup>1</sup>
 
-221.214.1
+Bei einem Leasingvertrag meldet die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin der Informationsstelle:[^24]
 
-4. Abschnitt: Rechte und Pflichten der Parteien
-Art. 17
+- a. die Höhe der Leasingverpflichtung;
+- b. die Vertragsdauer;
+- c. die monatlichen Leasingraten.
 
-Vorzeitige Rückzahlung
+<sup>2</sup> Sie muss der Informationsstelle auch melden, wenn drei Leasingraten ausstehen.
 
-1 Die Konsumentin oder der Konsument kann die Pflichten aus dem Konsumkredit-
+###### Art. 27 Meldepflicht bei Kredit- und Kundenkartenkonti
 
-vertrag vorzeitig erfüllen.
-2 In diesem Fall besteht ein Anspruch auf Erlass der Zinsen und auf eine angemes-
+<sup>1</sup> Hat die Konsumentin oder der Konsument dreimal hintereinander von der Kreditoption Gebrauch gemacht, so ist der ausstehende Betrag der Informationsstelle zu melden. Keine Pflicht zur Meldung besteht, wenn der ausstehende Betrag unter 3000 Franken liegt.
 
-sene Ermässigung der Kosten, die auf die nicht beanspruchte Kreditdauer entfallen.
-3 Der Leasingnehmer kann mit einer Frist von mindestens 30 Tagen auf Ende einer
+<sup>2</sup> Der Bundesrat wird ermächtigt, die in Absatz 1 genannte Meldelimite von 3000 Franken mittels Verordnung periodisch der Entwicklung des schweizerischen Indexes der Konsumentenpreise anzupassen.
 
-dreimonatigen Leasingdauer kündigen. Der Anspruch des Leasinggebers auf Entschädigung richtet sich nach der Tabelle gemäss Artikel 11 Absatz 2 Buchstabe g.
-Art. 18
+###### Art. 27a[^25] Pflicht zur Prüfung der Kreditfähigkeit
 
-Verzug
+Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin muss vor Vertragsabschluss die Kreditfähigkeit der Konsumentin oder des Konsumenten prüfen.
 
-1 Die Kreditgeberin kann vom Vertrag zurücktreten, wenn Teilzahlungen ausstehend
+###### Art. 28 Prüfung der Kreditfähigkeit
 
-sind, die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des
-Barzahlungspreises ausmachen.
-2 Der Leasinggeber kann vom Vertrag zurücktreten, wenn Teilzahlungen ausstehend
+<sup>1</sup> …[^26]
 
-sind, die mehr als drei monatlich geschuldete Leasingraten ausmachen.
-3 Der Verzugszins darf den für den Konsumkredit oder Leasingvertrag vereinbarten
+<sup>2</sup> Die Konsumentin oder der Konsument gilt dann als kreditfähig, wenn sie oder er den Konsumkredit zurückzahlen kann, ohne den nicht pfändbaren Teil des Einkommens nach Artikel 93 Absatz 1 des Bundesgesetzes vom 11. April 1889[^27] über Schuldbetreibung und Konkurs beanspruchen zu müssen.
 
-Zinssatz (Art. 9 Abs. 2 Bst. b) nicht übersteigen.
-Art. 19
+<sup>3</sup>
 
-Einreden
+Der pfändbare Teil des Einkommens wird nach den Richtlinien über die Berechnung des Existenzminimums des Wohnsitzkantons der Konsumentin oder des Konsumenten ermittelt. Bei der Ermittlung zu berücksichtigen sind in jedem Fall:
 
-Die Konsumentin oder der Konsument hat das unabdingbare Recht, die Einreden aus
-dem Konsumkreditvertrag gegenüber jedem Abtretungsgläubiger geltend zu machen.
-Art. 20
+- a. der tatsächlich geschuldete Mietzins;
+- b. die nach Quellensteuertabelle geschuldeten Steuern;
+- c. Verpflichtungen, die bei der Informationsstelle gemeldet sind.
 
-Zahlung und Sicherheit in Form von Wechseln
+<sup>4</sup> Bei der Beurteilung der Kreditfähigkeit muss von einer Amortisation des Konsumkredits innerhalb von 36 Monaten ausgegangen werden, selbst wenn vertraglich eine längere Laufzeit vereinbart worden ist. Dies gilt auch für frühere Konsumkredite, soweit diese noch nicht zurückbezahlt worden sind.
 
-1 Die Kreditgeberin darf weder Zahlungen in Form von Wechseln, einschliesslich
+<sup>5</sup> Für koordiniert vermittelte Konsumkreditverträge wird die Kreditfähigkeit der Konsumentin oder des Konsumenten unter Einbezug aller vermittelten Kredite geprüft.[^28]
 
-Eigenwechseln, noch Sicherheiten in Form von Wechseln, einschliesslich Eigenwechseln und Checks, annehmen.
-2 Ist ein Wechsel oder ein Check entgegen Absatz 1 angenommen worden, so kann
+###### Art. 29 Prüfung der Kreditfähigkeit des Leasingnehmers
 
-ihn die Konsumentin oder der Konsument jederzeit von der Kreditgeberin zurückverlangen.
-3 Die Kreditgeberin haftet für den Schaden, welcher der Konsumentin oder dem
+<sup>1</sup> Der gewerbsmässig tätige Leasinggeber muss vor Vertragsabschluss die Kreditfähigkeit des Leasingnehmers prüfen.[^29]
 
-Konsumenten aus der Begebung des Wechsels oder Checks entstanden ist.
-Art. 21
+<sup>2</sup> Die Kreditfähigkeit ist zu bejahen, wenn der Leasingnehmer die Leasingraten ohne Beanspruchung des nicht pfändbaren Teils des Einkommens nach Artikel 28 Absätze 2 und 3 finanzieren kann oder wenn Vermögenswerte, die dem Leasingnehmer gehören, die Zahlung der Leasingraten sicherstellen.
 
-Mangelhafte Erfüllung des Erwerbsvertrags
+###### Art. 30 Prüfung der Kreditfähigkeit bei Kredit- und Kundenkartenkonti
 
-1 Wer im Hinblick auf den Erwerb von Waren oder Dienstleistungen einen Konsum-
+<sup>1</sup> Räumt die gewerbsmässig tätige Kreditgeberin oder das Kreditkartenunternehmen im Rahmen eines Kredit- oder Kundenkartenkontos mit Kreditoption oder eines Überziehungskredits auf laufendem Konto eine Kreditlimite ein, so prüfen sie zuvor summarisch die Kreditfähigkeit der Antragstellerin oder des Antragstellers. Sie stützen sich dabei auf deren oder dessen Angaben über die Vermögens- und Einkommensverhältnisse. Die Kreditlimite muss den Einkommens- und Vermögensverhältnissen der Konsumentin oder des Konsumenten Rechnung tragen. Dabei sind die bei der Informationsstelle vermeldeten Konsumkredite zu berücksichtigen.
 
-kreditvertrag mit einer anderen Person als dem Lieferanten abschliesst, kann gegenüber der Kreditgeberin alle Rechte geltend machen, die ihm gegenüber dem Lieferanten zustehen, wenn folgende Bedingungen erfüllt sind:
+<sup>2</sup> Die Kreditfähigkeitsprüfung nach Absatz 1 ist zu wiederholen, wenn die gewerbsmässig tätige Kreditgeberin oder das Kreditkartenunternehmen über Informationen verfügt, wonach sich die wirtschaftlichen Verhältnisse der Konsumentin oder des Konsumenten verschlechtert haben.
 
-7
+###### Art. 31 Bedeutung der Angaben der Konsumentin oder des Konsumenten
 
-221.214.1
+<sup>1</sup> Die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit- Vermittlerin darf sich auf die Angaben der Konsumentin oder des Konsumenten zu den finanziellen Verhältnissen (Art. 28 Abs. 3 und 4) oder zu den wirtschaftlichen Verhältnissen (Art. 29 Abs. 2 und 30 Abs. 1) verlassen.[^30] Sie kann von der Konsumentin oder dem Konsumenten einen Auszug aus dem Betreibungsregister und einen Lohnnachweis oder, wenn keine unselbstständige Tätigkeit vorliegt, sonstige Dokumente einfordern, die über deren oder dessen Einkommen Auskunft geben.[^31]
 
-Ergänzungs- und Ausführungserlasse zum OR
+<sup>2</sup> Vorbehalten bleiben Angaben, die offensichtlich unrichtig sind oder denjenigen der Informationsstelle widersprechen.
 
-a.
+<sup>3</sup> Zweifelt die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit-Vermittlerin an der Richtigkeit der Angaben einer Konsumentin oder eines Konsumenten, so muss sie deren Richtigkeit anhand einschlägiger amtlicher oder privater Dokumente überprüfen.[^32] Sie darf sich bei der Überprüfung nicht mit den Dokumenten nach Absatz 1 begnügen.[^33]
 
-Zwischen der Kreditgeberin und dem Lieferanten besteht eine Abmachung,
-wonach Kredite an Kunden dieses Lieferanten ausschliesslich von der Kreditgeberin gewährt werden.
+###### Art. 32[^34] Sanktionen gegen Kreditgeberinnen
 
-b.
+<sup>1</sup> Verstösst die gewerbsmässig tätige Kreditgeberin in schwerwiegender Weise gegen Artikel 27*a*, 28, 29, 30 oder 31, so verliert sie die von ihr gewährte Kreditsumme samt Zinsen und Kosten. Die Konsumentin oder der Konsument kann bereits erbrachte Leistungen nach den Regeln über die ungerechtfertigte Bereicherung zurückfordern.
 
-Die Konsumentin oder der Konsument erhält den Kredit im Rahmen dieser
-Abmachung.
+<sup>2</sup> Verstösst die gewerbsmässig tätige Kreditgeberin gegen Artikel 25, 26 oder 27 Absatz 1 oder in geringfügiger Weise gegen Artikel 27*a*, 28, 29, 30 oder 31, so verliert sie nur die Zinsen und die Kosten.
 
-c.
+###### Art. 32a[^35] Sanktionen gegen Schwarmkredit-Vermittlerinnen
 
-Die unter den Konsumkreditvertrag fallenden Waren oder Dienstleistungen
-werden nicht oder nur teilweise geliefert oder entsprechen nicht dem Liefervertrag.
+<sup>1</sup> Verstösst eine Schwarmkredit-Vermittlerin gegen Artikel 25, 26, 27 Absatz 1, 27*a*, 28, 29, 30 oder 31, so wird sie mit Busse bis zu 100 000 Franken bestraft.
 
-d.
+<sup>2</sup> Die Kreditgeberin verliert nur die Zinsen und die Kosten.
 
-Die Konsumentin oder der Konsument hat die Rechte gegenüber dem Lieferanten erfolglos geltend gemacht.
+# 6. Abschnitt: Berechnung des effektiven Jahreszinses
 
-e.
+###### Art. 33 Zeitpunkt und Berechnungsmethode
 
-Der Betrag des betreffenden Einzelgeschäfts liegt über 500 Franken.
+<sup>1</sup> Der effektive Jahreszins ist beim Abschluss des Konsumkreditvertrags nach der im Anhang 1 aufgeführten mathematischen Formel zu berechnen.
 
-2 Der Bundesrat kann den Betrag gemäss Absatz 1 Buchstabe e den veränderten
+<sup>2</sup> Die Berechnung beruht auf der Annahme, dass der Kreditvertrag für die vereinbarte Dauer gültig bleibt und dass die Parteien ihren Verpflichtungen zu den vereinbarten Terminen nachkommen.
 
-Verhältnissen anpassen.
+<sup>3</sup> Lässt der Kreditvertrag eine Anpassung der Zinsen oder anderer Kosten zu, die in die Berechnung einzubeziehen sind, jedoch zu deren Zeitpunkt nicht beziffert werden können, so beruht die Berechnung auf der Annahme, dass der ursprüngliche Zinssatz und die ursprünglichen anderen Kosten bis zum Ende des Kreditvertrags unverändert bleiben.
 
-5. Abschnitt: Kreditfähigkeit
-Art. 22
+<sup>4</sup> Bei Leasingverträgen wird der effektive Jahreszins auf der Grundlage des Barkaufspreises der Leasingsache bei Vertragsabschluss (Kalkulationsbasis) und bei Vertragsende (Restwert) sowie der einzelnen Tilgungszahlungen (Leasingraten) berechnet.
 
-Grundsatz
+###### Art. 34 Massgebende Kosten
 
-Die Kreditfähigkeitsprüfung bezweckt die Vermeidung einer Überschuldung der
-Konsumentin oder des Konsumenten infolge eines Konsumkreditvertrags.
-Art. 23
+<sup>1</sup> Für die Berechnung des effektiven Jahreszinses sind die Gesamtkosten des Kredits für die Konsumentin oder den Konsumenten im Sinne von Artikel 5, einschliesslich des Kaufpreises, massgebend.
 
-Informationsstelle für Konsumkredit
+<sup>2</sup>
 
-1 Die Kreditgeberinnen gründen eine Informationsstelle für Konsumkredit (Informa-
+Nicht zu berücksichtigen sind:
 
-tionsstelle). Diese gemeinsame Einrichtung bearbeitet die Daten, die im Rahmen der
-Artikel 25–27 anfallen.
-2 Die Statuten der Informationsstelle müssen vom zuständigen Departement11 ge-
+- a. die Kosten, welche die Konsumentin oder der Konsument bei Nichterfüllung einer im Vertrag aufgeführten Verpflichtung bezahlen muss;
+- b. die Kosten, welche die Konsumentin oder der Konsument durch den Erwerb von Waren oder Dienstleistungen unabhängig davon zu tragen hat, ob es sich um ein Bar- oder um ein Kreditgeschäft handelt;
+- c. die Mitgliederbeiträge für Vereine oder Gruppen, die aus anderen als den im Kreditvertrag vereinbarten Gründen entstehen.
 
-nehmigt werden. Sie regeln insbesondere:
-a.
+<sup>3</sup> Die Überweisungskosten sowie Kosten für die Führung eines Kontos, das für die Kreditrückzahlung sowie für die Zahlung der Zinsen oder anderer Kosten dienen soll, sind nur dann zu berücksichtigen, wenn die Konsumentin oder der Konsument nicht über eine angemessene Wahlfreiheit in diesem Bereich verfügt und sie ungewöhnlich hoch sind. In die Berechnung einzubeziehen sind jedoch die Inkassokosten dieser Rückzahlungen oder Zahlungen, unabhängig davon, ob sie in bar oder in anderer Weise erhoben werden.
 
-die Verantwortung für die Datenbearbeitung;
+<sup>4</sup>
 
-b.
+Die Kosten für Versicherungen und Sicherheiten sind so weit zu berücksichtigen, als sie:
 
-die Kategorien der zu erfassenden Daten sowie deren Aufbewahrungsdauer,
-Archivierung und Löschung;
+- a. die gewerbsmässig tätige Kreditgeberin oder die Schwarmkredit-Vermittlerin für die Kreditgewährung zwingend vorschreibt; und
+- b. der gewerbsmässig tätigen Kreditgeberin oder der Schwarmkredit-Vermittlerin bei Tod, Invalidität, Krankheit oder Arbeitslosigkeit der Konsumentin oder des Konsumenten die Rückzahlung eines Betrags sicherstellen sollen, der gleich hoch oder geringer ist als der Gesamtbetrag des Kredits, einschliesslich Zinsen und anderer Kosten.[^36]
 
-c.
+# 7. Abschnitt: Kreditvermittlung
 
-die Zugriffs- und Bearbeitungsberechtigungen;
+###### Art. 35
 
-d.
+<sup>1</sup> Die Konsumentin oder der Konsument schuldet der Kreditvermittlerin für die Vermittlung eines Konsumkredits keine Entschädigung.
 
-die Zusammenarbeit mit beteiligten Dritten;
+<sup>2</sup> Die Aufwendungen der Kreditgeberin für die Kreditvermittlung bilden Teil der Gesamtkosten (Art. 5 und 34 Abs. 1); sie dürfen dem Konsumenten oder der Konsumentin nicht gesondert in Rechnung gestellt werden.
 
-e.
+# 8. Abschnitt: Werbung
 
-die Datensicherheit.
+###### Art. 36 Grundsatz[^37]
 
-3 Die Informationsstelle gilt als Bundesorgan im Sinne von Artikel 3 Buchstabe h
+Die Werbung für Konsumkredite richtet sich nach dem Bundesgesetz vom 19. Dezember 1986[^38] gegen den unlauteren Wettbewerb.
 
-des Bundesgesetzes vom 19. Juni 199212 über den Datenschutz. Der Bundesrat
-erlässt die Vollzugsbestimmungen.
+###### Art. 36a[^39] Aggressive Werbung
 
-11
-12
+<sup>1</sup> Für Konsumkredite darf nicht in aggressiver Weise geworben werden.
 
-8
+<sup>2</sup> Die gewerbsmässig tätigen Kreditgeberinnen umschreiben in einer privatrechtlichen Vereinbarung in angemessener Weise, welche Werbung als aggressiv gilt.
 
-Zurzeit Eidgenössisches Justiz- und Polizeidepartement
-SR 235.1
+<sup>3</sup> Der Bundesrat regelt, welche Werbung als aggressiv gilt, wenn innert angemessener Frist keine Vereinbarung zustande gekommen ist oder wenn er diese Vereinbarung für ungenügend erachtet.
 
-Konsumkredit. BG
+###### Art. 36b[^40] Strafbestimmung
 
-221.214.1
+Wer vorsätzlich gegen das Verbot der aggressiven Werbung verstösst, wird mit Busse bis zu 100 000 Franken bestraft.
 
-4 Vorbehältlich der Zuständigkeit gemäss Bundesgesetz vom 19. Juni 1992 über den
+# 9. Abschnitt: Zwingendes Recht
 
-Datenschutz untersteht die Informationsstelle der Aufsicht des Departements.
-5 Der Bundesrat kann den Kreditgeberinnen eine Frist setzen, binnen der die ge-
+###### Art. 37
 
-meinsame Einrichtung errichtet sein muss. Kommt die Gründung der gemeinsamen
-Einrichtung nicht zu Stande oder wird diese später aufgelöst, so richtet der Bundesrat die Informationsstelle ein.
-Art. 24
+Von den Bestimmungen dieses Gesetzes darf nicht zu Ungunsten der Konsumentin oder des Konsumenten abgewichen werden.
 
-Datenzugang
+# 10. Abschnitt: Zuständigkeiten
 
-1 Zugang zu den von der Informationsstelle gesammelten Daten haben ausschliess-
-
-lich die diesem Gesetz unterstellten Kreditgeberinnen, soweit sie die Daten zur
-Erfüllung ihrer Pflichten nach diesem Gesetz benötigen.
-2 Im Einzelfall haben auch die von den Kantonen bezeichneten und unterstützten
-
-Institutionen der Schuldensanierung Zugang, sofern der Schuldner zustimmt.
-Art. 25
-
-Meldepflicht
-
-1 Die Kreditgeberin muss der Informationsstelle den von ihr gewährten Konsumkre-
-
-dit melden.
-2 Sie muss der Informationsstelle auch melden, wenn Teilzahlungen ausstehend sind,
-
-die mindestens 10 Prozent des Nettobetrags des Kredits beziehungsweise des Barzahlungspreises ausmachen (Art. 18 Abs. 1).
-3 Die Informationsstelle bestimmt in ihren Statuten oder einem darauf gestützten
-Reglement das Nähere zu Inhalt, Form und Zeitpunkt der Meldung.
-
-Art. 26
-
-Meldepflicht bei Leasing
-
-1 Bei einem Leasingvertrag meldet die Kreditgeberin der Informationsstelle:
-
-a.
-
-die Höhe der Leasingverpflichtung;
-
-b.
-
-die Vertragsdauer;
-
-c.
-
-die monatlichen Leasingraten.
-
-2 Sie muss der Informationsstelle auch melden, wenn drei Leasingraten ausstehen.
-
-Art. 27
-
-Meldepflicht bei Kredit- und Kundenkartenkonti
-
-1 Hat die Konsumentin oder der Konsument dreimal hintereinander von der Kredit-
-
-option Gebrauch gemacht, so ist der ausstehende Betrag der Informationsstelle zu
-melden. Keine Pflicht zur Meldung besteht, wenn der ausstehende Betrag unter
-3000 Franken liegt.
-2 Der
-
-Bundesrat wird ermächtigt, die in Absatz 1 genannte Meldelimite von
-3000 Franken mittels Verordnung periodisch der Entwicklung des schweizerischen
-Indexes der Konsumentenpreise anzupassen.
-
-9
-
-221.214.1
-Art. 28
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Prüfung der Kreditfähigkeit
-
-1 Die Kreditgeberin muss vor Vertragsabschluss nach Artikel 31 die Kreditfähigkeit
-
-der Konsumentin oder des Konsumenten prüfen.
-2 Die Konsumentin oder der Konsument gilt dann als kreditfähig, wenn sie oder er
-
-den Konsumkredit zurückzahlen kann, ohne den nicht pfändbaren Teil des Einkommens nach Artikel 93 Absatz 1 des Bundesgesetzes vom 11. April 188913 über
-Schuldbetreibung und Konkurs beanspruchen zu müssen.
-3 Der pfändbare Teil des Einkommens wird nach den Richtlinien über die Berech-
-
-nung des Existenzminimums des Wohnsitzkantons der Konsumentin oder des Konsumenten ermittelt. Bei der Ermittlung zu berücksichtigen sind in jedem Fall:
-a.
-
-der tatsächlich geschuldete Mietzins;
-
-b.
-
-die nach Quellensteuertabelle geschuldeten Steuern;
-
-c.
-
-Verpflichtungen, die bei der Informationsstelle gemeldet sind.
-
-4 Bei der Beurteilung der Kreditfähigkeit muss von einer Amortisation des Konsum-
-
-kredits innerhalb von 36 Monaten ausgegangen werden, selbst wenn vertraglich eine
-längere Laufzeit vereinbart worden ist. Dies gilt auch für frühere Konsumkredite,
-soweit diese noch nicht zurückbezahlt worden sind.
-Art. 29
-
-Prüfung der Kreditfähigkeit des Leasingnehmers
-
-1 Der Leasinggeber muss vor Vertragsabschluss die Kreditfähigkeit des Leasingneh-
-
-mers prüfen.
-2 Die Kreditfähigkeit ist zu bejahen, wenn der Leasingnehmer die Leasingraten ohne
-
-Beanspruchung des nicht pfändbaren Teils des Einkommens nach Artikel 28 Absätze 2 und 3 finanzieren kann oder wenn Vermögenswerte, die dem Leasingnehmer
-gehören, die Zahlung der Leasingraten sicherstellen.
-Art. 30
-
-Prüfung der Kreditfähigkeit bei Kredit- und Kundenkartenkonti
-
-1 Räumt
-
-die Kreditgeberin oder das Kreditkartenunternehmen im Rahmen eines
-Kredit- oder Kundenkartenkontos mit Kreditoption oder eines Überziehungskredits
-auf laufendem Konto eine Kreditlimite ein, so prüfen sie zuvor summarisch die
-Kreditfähigkeit der Antragstellerin oder des Antragstellers. Sie stützen sich dabei auf
-deren oder dessen Angaben über die Vermögens- und Einkommensverhältnisse. Die
-Kreditlimite muss den Einkommens- und Vermögensverhältnissen der Konsumentin
-oder des Konsumenten Rechnung tragen. Dabei sind die bei der Informationsstelle
-vermeldeten Konsumkredite zu berücksichtigen.
-
-2 Die Kreditfähigkeitsprüfung nach Absatz 1 ist zu wiederholen, wenn der Kredit-
-
-geber oder das Kreditkartenunternehmen über Informationen verfügt, wonach sich
-die wirtschaftlichen Verhältnisse der Konsumentin oder des Konsumenten verschlechtert haben.
-
-13
-
-10
-
-SR 281.1
-
-Konsumkredit. BG
-
-Art. 31
-
-221.214.1
-
-Bedeutung der Angaben der Konsumentin oder des Konsumenten
-
-1 Die Kreditgeberin darf sich auf die Angaben der Konsumentin oder des Konsu-
-
-menten zu den finanziellen Verhältnissen (Art. 28 Abs. 2 und 3) oder zu den wirtschaftlichen Verhältnissen (Art. 29 Abs. 2 und 30 Abs. 1) verlassen. Sie kann von
-der Konsumentin oder dem Konsumenten einen Auszug aus dem Betreibungsregister und einen Lohnnachweis oder, wenn keine unselbstständige Tätigkeit vorliegt, sonstige Dokumente einfordern, die über deren oder dessen Einkommen Auskunft geben.14
-2 Vorbehalten bleiben Angaben, die offensichtlich unrichtig sind oder denjenigen
-der Informationsstelle widersprechen.
-3 Zweifelt die Kreditgeberin an der Richtigkeit der Angaben einer Konsumentin oder
-
-eines Konsumenten, so muss sie deren Richtigkeit anhand einschlägiger amtlicher
-oder privater Dokumente überprüfen. Sie darf sich bei der Überprüfung nicht mit
-den Dokumenten nach Absatz 1 begnügen.15
-Art. 3216
-
-Sanktionen
-
-1 Verstösst die Kreditgeberin in schwerwiegender Weise gegen Artikel 28, 29, 30
-
-oder 31, so verliert sie die von ihr gewährte Kreditsumme samt Zinsen und Kosten.
-Die Konsumentin oder der Konsument kann bereits erbrachte Leistungen nach den
-Regeln über die ungerechtfertigte Bereicherung zurückfordern.
-2 Verstösst die Kreditgeberin gegen Artikel 25, 26 oder 27 Absatz 1 oder in gering-
-
-fügiger Weise gegen Artikel 28, 29, 30 oder 31, so verliert sie nur die Zinsen und die
-Kosten.
-
-6. Abschnitt: Berechnung des effektiven Jahreszinses
-Art. 33
-
-Zeitpunkt und Berechnungsmethode
-
-1 Der effektive Jahreszins ist beim Abschluss des Konsumkreditvertrags nach der im
-
-Anhang 1 aufgeführten mathematischen Formel zu berechnen.
-2 Die Berechnung beruht auf der Annahme, dass der Kreditvertrag für die verein-
-
-barte Dauer gültig bleibt und dass die Parteien ihren Verpflichtungen zu den vereinbarten Terminen nachkommen.
-3 Lässt der Kreditvertrag eine Anpassung der Zinsen oder anderer Kosten zu, die in
-
-die Berechnung einzubeziehen sind, jedoch zu deren Zeitpunkt nicht beziffert werden können, so beruht die Berechnung auf der Annahme, dass der ursprüngliche
-
-14
-15
-16
-
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-
-11
-
-221.214.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Zinssatz und die ursprünglichen anderen Kosten bis zum Ende des Kreditvertrags
-unverändert bleiben.
-4 Bei Leasingverträgen wird der effektive Jahreszins auf der Grundlage des Bar-
-
-kaufspreises der Leasingsache bei Vertragsabschluss (Kalkulationsbasis) und bei
-Vertragsende (Restwert) sowie der einzelnen Tilgungszahlungen (Leasingraten)
-berechnet.
-Art. 34
-
-Massgebende Kosten
-
-1 Für die Berechnung des effektiven Jahreszinses sind die Gesamtkosten des Kredits
-
-für die Konsumentin oder den Konsumenten im Sinne von Artikel 5, einschliesslich
-des Kaufpreises, massgebend.
-2 Nicht zu berücksichtigen sind:
-
-a.
-
-die Kosten, welche die Konsumentin oder der Konsument bei Nichterfüllung
-einer im Vertrag aufgeführten Verpflichtung bezahlen muss;
-
-b.
-
-die Kosten, welche die Konsumentin oder der Konsument durch den Erwerb
-von Waren oder Dienstleistungen unabhängig davon zu tragen hat, ob es
-sich um ein Bar- oder um ein Kreditgeschäft handelt;
-
-c.
-
-die Mitgliederbeiträge für Vereine oder Gruppen, die aus anderen als den im
-Kreditvertrag vereinbarten Gründen entstehen.
-
-3 Die Überweisungskosten sowie Kosten für die Führung eines Kontos, das für die
-
-Kreditrückzahlung sowie für die Zahlung der Zinsen oder anderer Kosten dienen
-soll, sind nur dann zu berücksichtigen, wenn die Konsumentin oder der Konsument
-nicht über eine angemessene Wahlfreiheit in diesem Bereich verfügt und sie ungewöhnlich hoch sind. In die Berechnung einzubeziehen sind jedoch die Inkassokosten
-dieser Rückzahlungen oder Zahlungen, unabhängig davon, ob sie in bar oder in
-anderer Weise erhoben werden.
-4 Die Kosten für Versicherungen und Sicherheiten sind so weit zu berücksichtigen,
-
-als sie:
-
-12
-
-a.
-
-die Kreditgeberin für die Kreditgewährung zwingend vorschreibt; und
-
-b.
-
-der Kreditgeberin bei Tod, Invalidität, Krankheit oder Arbeitslosigkeit der
-Konsumentin oder des Konsumenten die Rückzahlung eines Betrags sicherstellen sollen, der gleich hoch oder geringer ist als der Gesamtbetrag des
-Kredits, einschliesslich Zinsen und anderer Kosten.
-
-Konsumkredit. BG
-
-221.214.1
-
-7. Abschnitt: Kreditvermittlung
-Art. 35
-1 Die Konsumentin oder der Konsument schuldet der Kreditvermittlerin für die Ver-
-
-mittlung eines Konsumkredits keine Entschädigung.
-2 Die Aufwendungen der Kreditgeberin für die Kreditvermittlung bilden Teil der
-
-Gesamtkosten (Art. 5 und 34 Abs. 1); sie dürfen dem Konsumenten oder der Konsumentin nicht gesondert in Rechnung gestellt werden.
-
-8. Abschnitt: Werbung
-Art. 36
-
-Grundsatz17
-
-Die Werbung für Konsumkredite richtet sich nach dem Bundesgesetz vom 19. Dezember 198618 gegen den unlauteren Wettbewerb.
-Art. 36a19
-
-Aggressive Werbung
-
-1 Für Konsumkredite darf nicht in aggressiver Weise geworben werden.
-2 Die
-
-Kreditgeberinnen umschreiben in einer privatrechtlichen Vereinbarung in
-angemessener Weise, welche Werbung als aggressiv gilt.
-
-3 Der Bundesrat regelt, welche Werbung als aggressiv gilt, wenn innert angemessener Frist keine Vereinbarung zustande gekommen ist oder wenn er diese Vereinbarung für ungenügend erachtet.
-
-Art. 36b20
-
-Strafbestimmung
-
-Wer vorsätzlich gegen das Verbot der aggressiven Werbung verstösst, wird mit
-Busse bis zu 100 000 Franken bestraft.
-
-9. Abschnitt: Zwingendes Recht
-Art. 37
-Von den Bestimmungen dieses Gesetzes darf nicht zu Ungunsten der Konsumentin
-oder des Konsumenten abgewichen werden.
-
-17
-18
-19
-20
-
-Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-SR 241
-Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-
-13
-
-221.214.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-10. Abschnitt: Zuständigkeiten
-Art. 38
-
-Verhältnis zum kantonalen Recht
+###### Art. 38 Verhältnis zum kantonalen Recht
 
 Der Bund regelt die Konsumkreditverträge abschliessend.
-Art. 39
 
-Bewilligungspflicht
+###### Art. 39 Bewilligungspflicht
 
-1 Die Kantone müssen die Gewährung und die Vermittlung von Konsumkrediten
+<sup>1</sup> Die Kantone müssen die gewerbsmässige Gewährung und die Vermittlung von Konsumkrediten einer Bewilligungspflicht unterstellen.[^41]
 
-einer Bewilligungspflicht unterstellen.
-2 Zuständig für die Erteilung der Bewilligung ist der Kanton, in dem die Kredit-
+<sup>2</sup> Zuständig für die Erteilung der Bewilligung ist der Kanton, in dem die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin ihren Sitz hat. Hat die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin ihren Sitz nicht in der Schweiz, so ist der Kanton für die Erteilung der Bewilligung zuständig, auf dessen Gebiet die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin hauptsächlich tätig zu werden gedenkt. Die von einem Kanton erteilte Bewilligung gilt für die ganze Schweiz.
 
-geberin oder die Kreditvermittlerin ihren Sitz hat. Hat die Kreditgeberin oder die
-Kreditvermittlerin ihren Sitz nicht in der Schweiz, so ist der Kanton für die Erteilung
-der Bewilligung zuständig, auf dessen Gebiet die Kreditgeberin oder die Kreditvermittlerin hauptsächlich tätig zu werden gedenkt. Die von einem Kanton erteilte
-Bewilligung gilt für die ganze Schweiz.
-3 Keine Bewilligung nach Absatz 2 ist erforderlich, wenn die Kreditgeberin oder die
+<sup>3</sup>
 
-Kreditvermittlerin:
-a.
+Keine Bewilligung nach Absatz 2 ist erforderlich, wenn die gewerbsmässig tätige Kreditgeberin oder die Kreditvermittlerin:
 
-dem Bankengesetz vom 8. November 193421 untersteht;
+- a. dem Bankengesetz vom 8. November 1934[^42] untersteht;
+- b. Konsumkredite zur Finanzierung des Erwerbs ihrer Waren oder der Beanspruchung ihrer Dienstleistungen gewährt oder vermittelt.
 
-b.
+###### Art. 40 Bewilligungsvoraussetzungen
 
-Konsumkredite zur Finanzierung des Erwerbs ihrer Waren oder der Beanspruchung ihrer Dienstleistungen gewährt oder vermittelt.
+<sup>1</sup>
 
-Art. 40
+Die Bewilligung ist zu erteilen, wenn der Gesuchsteller:
 
-Bewilligungsvoraussetzungen
+- a.[^43] Gewähr für eine einwandfreie Geschäftstätigkeit bietet und in geordneten Vermögensverhältnissen lebt;
+- b. die allgemeinen kaufmännischen und fachlichen Kenntnisse und Fertigkeiten besitzt, die zur Ausübung der Tätigkeit erforderlich sind;
+- c. über eine ausreichende Berufshaftpflichtversicherung verfügt.
 
-1 Die Bewilligung ist zu erteilen, wenn der Gesuchsteller:
+<sup>2</sup> Gesellschaften und juristischen Personen wird die Bewilligung nur erteilt, wenn alle Mitglieder der Geschäftsleitung die in Absatz 1 Buchstabe b erwähnten Kenntnisse und Fertigkeiten besitzen.
 
-a.22 Gewähr für eine einwandfreie Geschäftstätigkeit bietet und in geordneten
-Vermögensverhältnissen lebt;
-b.
+<sup>3</sup> Der Bundesrat regelt in einer Verordnung das Nähere zu den Bewilligungsvoraussetzungen nach Absatz 2.
 
-die allgemeinen kaufmännischen und fachlichen Kenntnisse und Fertigkeiten
-besitzt, die zur Ausübung der Tätigkeit erforderlich sind;
+# 11. Abschnitt: Schlussbestimmungen
 
-c.
-
-über eine ausreichende Berufshaftpflichtversicherung verfügt.
-
-2 Gesellschaften und juristischen Personen wird die Bewilligung nur erteilt, wenn
-
-alle Mitglieder der Geschäftsleitung die in Absatz 1 Buchstabe b erwähnten Kenntnisse und Fertigkeiten besitzen.
-3 Der Bundesrat regelt in einer Verordnung das Nähere zu den Bewilligungsvoraus-
-
-setzungen nach Absatz 2.
-
-21
-22
-
-14
-
-SR 952.0
-Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4111; BBl 2014 3259 3279).
-
-Konsumkredit. BG
-
-221.214.1
-
-11. Abschnitt: Schlussbestimmungen
-Art. 41
-
-Aufhebung und Änderung bisherigen Rechts
+###### Art. 41 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang 2 geregelt.
-Art. 42
 
-Referendum und Inkrafttreten
+###### Art. 42 Referendum und Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Datum des Inkrafttretens:23 1. Jan. 2003
-Art. 39 und 40: 1. Jan. 2004
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-23
-
-BRB vom 6. Nov. 2002
-
-15
-
-221.214.1
-
-Ergänzungs- und Ausführungserlasse zum OR
+Datum des Inkrafttretens:[^44] 1. Jan. 2003 <br>Art. 39 und 40: 1. Jan. 2004
 
 Anhang 1
+
 (Art. 33)
 
-Formel zur Berechnung des effektiven Jahreszinses
+# Formel zur Berechnung des effektiven Jahreszinses
+
+[Bild]
 
 Die in der Formel verwendeten Buchstaben und Symbole haben folgende Bedeutung:
-K
 
-laufende Nummer eines Kredits,
+K laufende Nummer eines Kredits,
 
-K’
+K’ laufende Nummer einer Tilgungszahlung oder einer Zahlung von <br>Kosten,
 
-laufende Nummer einer Tilgungszahlung oder einer Zahlung von
-Kosten,
+A<sub>K</sub> Betrag des Kredits mit der Nummer K,
 
-AK
+A’<sub>K</sub><sub>’</sub> Betrag der Tilgungszahlung oder der Zahlung von Kosten mit der Nummer K’,
 
-Betrag des Kredits mit der Nummer K,
+Σ Summationszeichen,
 
-A’K’
+m laufende Nummer des letzten Kredits,
 
-Betrag der Tilgungszahlung oder der Zahlung von Kosten mit der Nummer K’,
+m’ laufende Nummer der letzten Tilgungszahlung oder der letzten Zahlung von Kosten,
 
-Σ
+t<sub>K</sub> in Jahren oder Jahresbruchteilen ausgedrückter Zeitabstand zwischen dem Zeitpunkt der Kreditvergabe mit der Nummer 1 und den Zeitpunkten der späteren Kredite mit der Nummer 2 bis m,
 
-Summationszeichen,
+t <sub>K</sub><sub>’</sub> in Jahren oder Jahresbruchteilen ausgedrückter Zeitabstand zwischen dem Zeitpunkt der Kreditvergabe mit der Nummer 1 und den Zeitpunkten der Tilgungszahlung oder Zahlungen von Kosten mit der Nummer 1 bis m’,
 
-m
+i effektiver Zinssatz, der entweder algebraisch oder durch schrittweise Annäherungen oder durch ein Computerprogramm errechnet werden kann, wenn die sonstigen Gleichungsgrössen aus dem Vertrag oder auf andere Weise bekannt sind.
 
-laufende Nummer des letzten Kredits,
-
-m’
-
-laufende Nummer der letzten Tilgungszahlung oder der letzten Zahlung
-von Kosten,
-
-tK
-
-in Jahren oder Jahresbruchteilen ausgedrückter Zeitabstand zwischen
-dem Zeitpunkt der Kreditvergabe mit der Nummer 1 und den Zeitpunkten der späteren Kredite mit der Nummer 2 bis m,
-
-t K’
-
-in Jahren oder Jahresbruchteilen ausgedrückter Zeitabstand zwischen
-dem Zeitpunkt der Kreditvergabe mit der Nummer 1 und den Zeitpunkten der Tilgungszahlung oder Zahlungen von Kosten mit der Nummer 1
-bis m’,
-
-i
-
-effektiver Zinssatz, der entweder algebraisch oder durch schrittweise
-Annäherungen oder durch ein Computerprogramm errechnet werden
-kann, wenn die sonstigen Gleichungsgrössen aus dem Vertrag oder auf
-andere Weise bekannt sind.
-
-16
-
-Konsumkredit. BG
-
-221.214.1
 Anhang 2
+
 (Art. 41)
 
-Aufhebung und Änderung bisherigen Rechts
+# Aufhebung und Änderung bisherigen Rechts
+
 I
-Das Bundesgesetz vom 8. Oktober 199324 über den Konsumkredit wird aufgehoben.
+
+Das Bundesgesetz vom 8. Oktober 1993[^45] über den Konsumkredit wird aufgehoben.
+
 II
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…25
 
-24
-25
+…[^46]
 
-[AS 1994 367]
-Die Änderungen können unter AS 2002 3846 konsultiert werden.
-
-17
-
-221.214.1
-
-18
-
-Ergänzungs- und Ausführungserlasse zum OR
+[^1]: SR 101
+[^2]: BBl 1999 3155
+[^3]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^4]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^5]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^6]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^7]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^8]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^9]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^10]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^11]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^12]: Fassung gemäss Ziff. II des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^13]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^14]: Fassung des zweiten Satzes gemäss Ziff. II des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^15]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^16]: SR 220
+[^17]: Dritter Satz eingefügt durch Ziff. II des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+[^18]: Ausdruck gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^19]: Zurzeit Eidgenössisches Justiz- und Polizeidepartement
+[^20]: SR 235.1
+[^21]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^22]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^23]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^24]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^25]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^26]: Aufgehoben durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^27]: SR 281.1
+[^28]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^29]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^30]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^31]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^32]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^33]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^34]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^35]: Eingefügt durch Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^36]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^37]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^38]: SR 241
+[^39]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^40]: Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^41]: Fassung gemäss Anhang Ziff. II 2 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. April 2019 (AS 2018 5247; BBl 2015 8901).
+[^42]: SR 952.0
+[^43]: Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4111; BBl 2014 3259 3279).
+[^44]: BRB vom 6. Nov. 2002
+[^45]: [AS 1994 367]
+[^46]: Die Änderungen können unter AS 2002 3846 konsultiert werden.
