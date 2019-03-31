@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.31"
 title: "Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.31/versions/5412/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.31/versions/5981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5713"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'emploi de véhicules à moteur hors des routes
 
-du 16.08.1988 (version entrée en vigueur le 01.07.2014)
+du 16.08.1988 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -96,7 +96,7 @@ Arrête:
 
 ###### Art. 11 Expertises et préavis
 
-<sup>1</sup> Avant de rendre sa décision, l'autorité prend le préavis des organes et personnes concernés, notamment de la Police cantonale, du Service de l'environnement, du Service des constructions et de l'aménagement, du Service des forêts et de la faune, du Service de la nature et du paysage, de la commune, de la préfecture et des propriétaires fonciers concernés.
+<sup>1</sup> Avant de rendre sa décision, l'autorité prend le préavis des organes et personnes concernés, notamment de la Police cantonale, du Service de l'environnement, du Service des constructions et de l'aménagement, du Service des forêts et de la nature, de la commune, de la préfecture et des propriétaires fonciers concernés.
 
 <sup>2</sup> Elle peut procéder à l'expertise du véhicule.
 
@@ -185,6 +185,7 @@ BL/AGS 1988 f 235 / d 241
 | 14.11.2002 | Art. 11 | modifié | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 17 | modifié | 01.01.2004 | 2003_188 |
 | 27.05.2014 | Art. 11 | modifié | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 11 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -195,6 +196,7 @@ BL/AGS 1988 f 235 / d 241
 | Art. 11 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 11 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 17 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 18 | modifié | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
