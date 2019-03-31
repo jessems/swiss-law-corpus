@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.31"
 title: "Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.31/versions/5412/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.31/versions/5981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5713"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen
 
-vom 16.08.1988 (Fassung in Kraft getreten am 01.07.2014)
+vom 16.08.1988 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -96,7 +96,7 @@ beschliesst:
 
 ###### Art. 11 Stellungnahmen und Fahrzeugprüfung
 
-<sup>1</sup> Bevor die Behörde ihren Entscheid fällt, holt sie die Stellungnahme der betroffenen Organe und Personen ein, insbesondere der Kantonspolizei, des Amtes für Umwelt, des Bau- und Raumplanungsamtes, des Amtes für Wald, Wild und Fischerei, des Amtes für Natur und Landschaft, der Gemeinde, des Oberamtes und der betroffenen Grundeigentümer.
+<sup>1</sup> Bevor die Behörde ihren Entscheid fällt, holt sie die Stellungnahme der betroffenen Organe und Personen ein, insbesondere der Kantonspolizei, des Amtes für Umwelt, des Bau- und Raumplanungsamtes, des Amtes für Wald und Natur, der Gemeinde, des Oberamtes und der betroffenen Grundeigentümer.
 
 <sup>2</sup> Sie kann das Fahrzeug prüfen lassen.
 
@@ -187,6 +187,7 @@ BL/AGS 1988 f 235 / d 241
 | 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 17 | geändert | 01.01.2004 | 2003_188 |
 | 27.05.2014 | Art. 11 | geändert | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 11 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -197,6 +198,7 @@ BL/AGS 1988 f 235 / d 241
 | Art. 11 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 11 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 16 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 17 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 18 | geändert | 16.11.1998 | 01.12.1998 | BL/AGS 1998 f 505 / d 512 |
