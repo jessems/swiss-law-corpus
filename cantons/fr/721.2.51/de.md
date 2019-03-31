@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.51"
 title: "Reglement betreffend das Naturschutzgebiet des Vanil-Noir"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.51/versions/5352/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.51/versions/6030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6062"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Naturschutzgebiet des Vanil-Noir
 
-vom 11.01.1983 (Fassung in Kraft getreten am 01.07.2014)
+vom 11.01.1983 (Fassung in Kraft getreten am 01.04.2019)
 
 Einleitung
 
@@ -45,7 +45,7 @@ Reglement
 
 ###### Art. 2
 
-<sup>1</sup> Das Gebiet von Bounavaletta, Artikel 709, 710a, 710b des Grundbuches der Gemeinde Grandvillard, wird zur «integralen Pflanzenschutzzone» erklärt. Sie dient naturwissenschaftlichen Zwecken. Hier ist jede alpwirtschaftliche Nutzung ausserhalb eines zwischen Pro Natura und seinem Pächter vertraglich vereinbarten Perimeters untersagt. Dieser Perimeter ist dem Amt für Natur und Landschaft bekanntzugeben. Notfälle wie lang andauernde Trockenheit und Futtermangel bleiben vorbehalten und sind ebenfalls vertraglich geregelt.
+<sup>1</sup> Das Gebiet von Bounavaletta, Artikel 709, 710a, 710b des Grundbuches der Gemeinde Grandvillard, wird zur «integralen Pflanzenschutzzone» erklärt. Sie dient naturwissenschaftlichen Zwecken. Hier ist jede alpwirtschaftliche Nutzung ausserhalb eines zwischen Pro Natura und seinem Pächter vertraglich vereinbarten Perimeters untersagt. Dieser Perimeter ist dem Amt für Wald und Natur bekanntzugeben. Notfälle wie lang andauernde Trockenheit und Futtermangel bleiben vorbehalten und sind ebenfalls vertraglich geregelt.
 
 ###### Art. 3
 
@@ -73,7 +73,7 @@ Reglement
 
 ###### Art. 7
 
-<sup>1</sup> Ausnahmen von diesem Reglement können von der Raumplanungs-, Umwelt und Baudirektion gewährt werden; diese holt vorgängig die Stellungnahme von Pro Natura Freiburg ein.
+<sup>1</sup> Ausnahmen von diesem Reglement können von der Direktion der Institutionen und der Land- und Forstwirtschaft gewährt werden; diese holt vorgängig die Stellungnahme von Pro Natura Freiburg ein.
 
 ###### Art. 8 …
 
@@ -113,6 +113,8 @@ BL/AGS 1983 f 503 / d 509
 | 27.05.2014 | Art. 7 | geändert | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 8 | aufgehoben | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 9 | aufgehoben | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -123,9 +125,11 @@ BL/AGS 1983 f 503 / d 509
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 2 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 7 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 7 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | aufgehoben | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 9 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 9 | geändert | 20.06.2005 | 01.07.2005 | 2005_059 |

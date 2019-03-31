@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.51"
 title: "Reglement betreffend das Naturschutzgebiet des Vanil-Noir"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.51/versions/5352/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.2.51/versions/6030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6062"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la protection de la réserve du Vanil-Noir
 
-du 11.01.1983 (version entrée en vigueur le 01.07.2014)
+du 11.01.1983 (version entrée en vigueur le 01.04.2019)
 
 Préambule
 
@@ -45,7 +45,7 @@ Règlement
 
 ###### Art. 2
 
-<sup>1</sup> La région de Bounavaletta, article 709, 710a, 710b du registre foncier de Grandvillard, est déclarée «zone de protection intégrale de la flore», à des fins scientifiques. Toute exploitation pastorale y est interdite en dehors d'un périmètre déterminé par convention entre Pro Natura et son fermier. Ce périmètre est porté à la connaissance du Service de la nature et du paysage. Les cas de nécessité provoqués par la sécheresse, pénurie de fourrage sont réservés et sont également réglés par convention.
+<sup>1</sup> La région de Bounavaletta, articles 709, 710a, 710b du registre foncier de Grandvillard, est déclarée «zone de protection intégrale de la flore», à des fins scientifiques. Toute exploitation pastorale y est interdite en dehors d'un périmètre déterminé par convention entre Pro Natura et son fermier. Ce périmètre est porté à la connaissance du Service des forêts et de la nature. Les cas de nécessité provoqués par la sécheresse et la pénurie de fourrage sont réservés et sont également réglés par convention.
 
 ###### Art. 3
 
@@ -73,7 +73,7 @@ Règlement
 
 ###### Art. 7
 
-<sup>1</sup> Des dérogations au présent règlement peuvent être accordées par la Direction de l'aménagement, de l'environnement et des constructions; celle-ci prend au préalable l'avis de Pro Natura Fribourg.
+<sup>1</sup> Des dérogations au présent règlement peuvent être accordées par la Direction des institutions, de l'agriculture et des forêts; celle-ci prend au préalable l'avis de Pro Natura Fribourg.
 
 ###### Art. 8 …
 
@@ -113,6 +113,8 @@ BL/AGS 1983 f 503 / d 509
 | 27.05.2014 | Art. 7 | modifié | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 8 | abrogé | 01.07.2014 | 2014_052 |
 | 27.05.2014 | Art. 9 | abrogé | 01.07.2014 | 2014_052 |
+| 02.04.2019 | Art. 2 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -123,9 +125,11 @@ BL/AGS 1983 f 503 / d 509
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 2 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 2 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 7 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 7 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 8 | abrogé | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 9 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 9 | modifié | 20.06.2005 | 01.07.2005 | 2005_059 |
