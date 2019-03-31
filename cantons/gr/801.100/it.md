@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.100"
 title: "Raumplanungsgesetz für den Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/42296/it"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/245045/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7984"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge sulla pianificazione territoriale del Cantone dei
 Grigioni (LPTC)
-del 6 dicembre 2004 (stato 1 gennaio 2016)
+del 6 dicembre 2004 (stato 1 aprile 2019)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 80 della Costituzione cantonale2),
 visto il messaggio del Governo del 11 maggio 20043),
 decide:
@@ -66,8 +66,10 @@ Informazione, partecipazione, pianificazione cooperativa
 Le autorità informano adeguatamente il pubblico su basi, obiettivi e sullo svolgimento delle pianificazioni e fanno in modo che le persone interessate dalla pianificazione possano partecipare in maniera adeguata.
 2
 Gli enti di pianificazione possono concludere accordi con privati, in particolare in
-merito allo svolgimento temporale di pianificazioni, la qualità dell'insediamento auspicabile, il momento dell'esecuzione di progetti di costruzione e l'adeguata compensazione di vantaggi e di svantaggi dovuti alla pianificazione. Se gli accordi riguarda no oggetti che sono parte del contenuto minimo di una pianificazione, questi sottostanno alla riserva della decisione delle autorità competenti per l'emanazione e
-l'approvazione della pianificazione.
+merito allo svolgimento temporale di pianificazioni, alla qualità dell'insediamento
+auspicabile e al momento dell'esecuzione di progetti di costruzione. Se gli accordi riguardano oggetti che sono parte del contenuto minimo di una pianificazione, questi
+sottostanno alla riserva della decisione delle autorità competenti per l'emanazione e
+l'approvazione della pianificazione. *
 Art. 5
 Procedure, termine per l'evasione
 1
@@ -85,13 +87,11 @@ Art. 6
 Mediazione
 1
 Le autorità di opposizione e di ricorso possono in ogni momento sospendere procedure pendenti a favore di una mediazione, se le parti lo richiedono. Il Governo disciplina i particolari in un'ordinanza.
-
+2
+Concessioni di una parte nell'ambito di una mediazione non possono essere presentate nel processo e non costituiscono una prova. Chi ha assunto la funzione di mediatore è escluso dal processo tra parti della mediazione quale rappresentante legale, testimone o persona di riferimento.
 2
 
 801.100
-2
-
-Concessioni di una parte nell'ambito di una mediazione non possono essere presentate nel processo e non costituiscono una prova. Chi ha assunto la funzione di mediatore è escluso dal processo tra parti della mediazione quale rappresentante legale, testimone o persona di riferimento.
 Art. 7
 Basi
 1
@@ -100,12 +100,12 @@ Essi armonizzano reciprocamente la scelta delle basi e provvedono al loro scambi
 Il Governo disciplina i particolari in un'ordinanza.
 2
 Gli enti di pianificazione osservano e analizzano lo sviluppo territoriale e basano le
-loro pianificazioni su di esso. Il Dipartimento fornisce all'Ufficio federale le infor mazioni necessarie.
+loro pianificazioni su di esso. Il Dipartimento fornisce all'Ufficio federale le informazioni necessarie.
 3
 I servizi cantonali collaborano e assicurano il necessario coordinamento delle basi
 all'interno del Cantone.
 4
-Le basi sono pubbliche e possono essere visionate da chiunque. Il loro effetto giuri dico si conforma alla legislazione specifica.
+Le basi sono pubbliche e possono essere visionate da chiunque. Il loro effetto giuridico si conforma alla legislazione specifica.
 Art. 8
 Digitalizzazione
 1
@@ -114,7 +114,7 @@ Le basi e gli strumenti di pianificazione vengono allestiti e gestiti in modo di
 I piani sono estratti grafici allestiti sulla base dei dati digitali. Fintanto che il Governo non stabilisce altrimenti, soltanto l'estratto grafico ha effetto giuridico.
 3
 I dati di pianificazione territoriale vengono consegnati reciprocamente dagli enti di
-pianificazione e dai servizi; possono essere fatturate soltanto le spese di elaborazione.
+pianificazione e dai servizi. *
 Art. 9
 Promozione
 1
@@ -128,20 +128,19 @@ Art. 10
 Sussidi cantonali
 1. Principio, presupposti
 1
-Nel limite dei mezzi disponibili, il Cantone può accordare sussidi a comuni e corporazioni regionali, nonché ad organizzazioni, istituzioni e ad altri responsabili di
-progetti per: *
+Nel limite dei mezzi disponibili, il Cantone può accordare sussidi a comuni e regioni, nonché a organizzazioni, istituzioni e ad altri responsabili di progetti per: *
 1. * basi e pianificazioni ad eccezione della pianificazione delle utilizzazioni comunale;
-
-3
-
-801.100
 2.
-
 progetti, quali concetti, ricerche, studi, modelli di sviluppo, analisi, che servono allo sviluppo territoriale sostenibile del Cantone, delle regioni, agglomerati
 e comuni, al miglioramento della collaborazione, dell'informazione e delle conoscenze di base reciproca, alla formazione e al perfezionamento professionale di persone con compiti di pianificazione territoriale o all'esecuzione.
 3.
 concorsi, aiuti all'esecuzione.
+
+3
+
+801.100
 2
+
 Il Cantone può inoltre accordare ulteriori sussidi d'esercizio ad organizzazioni ed
 organi specializzati che esercitano attività di consulenza e di informazione in misura
 particolare e regolarmente nel campo della pianificazione territoriale.
@@ -167,7 +166,7 @@ I sussidi sono garantiti dal Governo sulla base di programmi di lavoro e di stim
 dei costi. Il Governo può delegare questa competenza al Dipartimento e al Servizio.
 2
 La garanzia avviene di regola nel quadro di accordi di prestazioni, che contengono
-almeno la finalità, le prestazioni del beneficiario del sussidio e del Servizio, lo sca denzario, le spese computabili, nonché le modalità del conteggio e del versamento
+almeno la finalità, le prestazioni del beneficiario del sussidio e del Servizio, lo scadenzario, le spese computabili, nonché le modalità del conteggio e del versamento
 del sussidio e dell'esame funzionale.
 3
 Il Governo decide in caso di disaccordi sui sussidi e di ulteriori controversie sugli
@@ -179,9 +178,6 @@ Le decisioni del Dipartimento possono essere impugnate con ricorso amministrativ
 Il Governo decide in via definitiva sulla garanzia o sul rifiuto di sussidi ai quali non
 esiste un diritto legale. *
 
-4
-
-801.100
 2. Pianificazione cantonale
 2.1. DISPOSIZIONI GENERALI
 Art. 13
@@ -190,15 +186,22 @@ Gran Consiglio
 Il Governo riferisce periodicamente al Gran Consiglio sulla pianificazione e sullo
 sviluppo territoriale.
 
+4
+
+801.100
 2.2. PIANO DIRETTORE CANTONALE
 Art. 14
 Piano direttore cantonale
 1
 Il piano direttore dei Grigioni e le sue modifiche vengono elaborati dal Cantone e
 dalle regioni sulla base di un partenariato. *
+1bis
+Il Gran Consiglio stabilisce la strategia cantonale per lo sviluppo del territorio e
+le sue modifiche. *
 2
 I decreti in merito all'emanazione e alle modifiche del piano direttore cantonale
-competono al Governo. Gli aggiornamenti competono di regola al Dipartimento.
+competono al Governo. A tale proposito esso tiene conto delle decisioni del Gran
+Consiglio secondo il capoverso 1bis. Gli aggiornamenti competono di regola al Dipartimento. *
 3
 Il Governo disciplina tramite ordinanza la procedura per il piano direttore.
 
@@ -206,9 +209,9 @@ Il Governo disciplina tramite ordinanza la procedura per il piano direttore.
 Art. 15
 Piani di utilizzazione cantonali
 1
-Tenendo conto degli interessi dei comuni, il Governo può emanare piani di utilizzazione cantonali con gli stessi effetti giuridici dei piani di utilizzazione comunali per
-progetti di particolare importanza cantonale come impianti per il traffico, di approvvigionamento e di smaltimento, nonché aziende di produzione e di servizio. Esso
-abroga di nuovo tali piani di utilizzazione, se i comuni nei loro ordinamenti base tengono sufficientemente conto delle esigenze di ordine superiore.
+Tenendo conto degli interessi dei comuni, il Governo può emanare piani di utiliz zazione cantonali con gli stessi effetti giuridici dei piani di utilizzazione comunali
+per progetti di particolare importanza cantonale come impianti per il traffico, di approvvigionamento e di smaltimento, nonché aziende di produzione e di servizio. Esso abroga di nuovo tali piani di utilizzazione, se i comuni nei loro ordinamenti base
+tengono sufficientemente conto delle esigenze di ordine superiore.
 2
 Su richiesta dei comuni, il Governo può emanare piani di utilizzazione cantonali
 anche per progetti di pianificazione sovracomunali, se ciò semplifica la procedura.
@@ -220,10 +223,6 @@ Per pianificazioni delle utilizzazioni cantonali secondo legislazione speciale, 
 procedura si conforma alla relativa legislazione speciale. Le determinazioni riguardanti oggetti nei piani di utilizzazione comunali che secondo la legislazione speciale
 sono riservati alle pianificazioni delle utilizzazioni cantonali, valgono soltanto come
 indicazioni.
-
-5
-
-801.100
 Art. 16
 Zone di pianificazione cantonali
 1
@@ -235,7 +234,9 @@ La zona di pianificazione può essere emanata per la durata di due anni e adegua
 Il Dipartimento rende nota l'emanazione e la proroga della zona di pianificazione
 sull'organo di pubblicazione ufficiale del comune e sul Foglio ufficiale cantonale. La
 zona di pianificazione entra in vigore con la pubblicazione.
+5
 
+801.100
 3. Pianificazione regionale
 Art. 17
 Compiti
@@ -260,22 +261,443 @@ Se i piani direttori o parti di essi probabilmente non possono essere approvati,
 5
 Il Governo disciplina tramite ordinanza ulteriori dettagli della procedura. Le regioni emanano prescrizioni complementari. *
 
-6
-
-801.100
 4. Pianificazione locale
 4.1. DISPOSIZIONI GENERALI
+4.1.1. Politica fondiaria e dei terreni edificabili *
 Art. 19
-Politica fondiaria e delle aree edificabili
+Politica fondiaria e dei terreni edificabili attiva *
 1
 I comuni promuovono la realizzazione delle loro pianificazioni attraverso un'attiva
 politica fondiaria e delle aree edificabili adeguata alle condizioni locali.
 2
-I comuni prendono, in particolare per gli azzonamenti e le modifiche di questi ultimi, i provvedimenti necessari atti a garantire la disponibilità di terreno per lo scopo
-della zona stabilito.
+…*
+6
+
+801.100
 3
-Qualora provvedimenti pianificatori comportino notevoli vantaggi o svantaggi, i
-comuni possono concordare una compensazione adeguata in un contratto con gli interessati.
+
+…*
+
+4.1.2. Mobilitazione di terreni edificabili *
+Art. 19a *
+Misure in generale
+1
+I comuni creano le condizioni quadro necessarie affinché le zone edificabili possano essere utilizzate tempestivamente in conformità alla loro destinazione.
+2
+Vi rientrano in particolare:
+1.
+pianificazioni successive (art. 46 e art. 51 segg.);
+2.
+l'urbanizzazione (art. 58 segg.);
+3.
+la ricomposizione particellare (art. 65 segg.);
+4.
+l'emanazione di prescrizioni relative all'utilizzazione transitoria di fondi altrui
+per l'accesso al cantiere, il deposito di materiale e macchine, la posa di ancore
+a vite o per scopi paragonabili.
+3
+La garanzia sul piano giuridico della disponibilità di zone edificabili ai sensi del diritto federale avviene a norma degli articoli 19b-19h.
+Art. 19b *
+Garanzia contrattuale della disponibilità di zone edificabili
+1
+I comuni possono concordare con i proprietari fondiari che i fondi assegnati alla
+zona edificabile vengano edificati entro un determinato termine di al massimo dieci
+anni e che, in caso di inosservanza, venga concesso al comune un diritto di compera.
+Art. 19c *
+
+Garanzia legislativa della disponibilità in caso di azzonamenti
+1. Obbligo di costruire
+1
+Se contrattualmente non è stato pattuito altrimenti, fondi assegnati a titolo di novità
+a una zona edificabile dopo l'entrata in vigore della modifica di legge del 25 ottobre
+2018 devono essere edificati entro un termine di otto anni dal passaggio in giudicato
+dell'azzonamento.
+2
+Nel quadro dell'ordinamento base i comuni possono abbreviare questo termine oppure prolungarlo fino a un massimo di dieci anni.
+3
+L'obbligo di edificazione è considerato adempiuto se la misura massima ammessa
+di utilizzazione è sfruttata per almeno l'80 per cento entro il termine previsto. In caso
+di edificazioni con esercizi industriali, artigianali o di servizi, per un periodo di al
+massimo dieci anni il municipio può considerare adempiuto l'obbligo di costruire già
+in caso di grado di edificazione pari almeno al 50 per cento, se sussistono motivi validi per la sottoutilizzazione.
+4
+Per il rispetto del termine dell'obbligo di costruire risulta determinante l'inizio dei
+lavori. La decorrenza dei termini è sospesa se l'inizio dei lavori ritarda a causa di
+procedure d'impugnazione o per altri motivi che non sono imputabili al titolare
+dell'obbligo di costruire.
+
+7
+
+801.100
+Art. 19d *
+2. Diritto di compera del comune
+1
+Se i proprietari dei fondi non adempiono l'obbligo di costruire entro i termini previsti, mediante decisione il comune può esercitare un diritto di compera al valore ve nale secondo una valutazione ufficiale riguardo ai fondi corrispondenti.
+2
+Devono essere soddisfatte le seguenti condizioni:
+1.
+sussiste una domanda comprovata di terreni edificabili;
+2.
+un termine suppletorio pari al massimo a due anni è scaduto inutilizzato;
+3.
+sussiste un interesse pubblico preponderante al rilevamento del fondo;
+4.
+i fondi da rilevare vengono scelti in base agli obiettivi e ai principi della pianificazione territoriale.
+3
+Il comune fa in modo che fondi rilevati vengano edificati il più rapidamente possibile. Le disposizioni in merito alla retrocessione nella legislazione cantonale sulle
+espropriazioni valgono per analogia.
+4
+Il municipio decide di propria competenza in merito all'esercizio del diritto di compera e alla rivendita di fondi rilevati. Rivendite devono avvenire al prezzo di costo
+del comune.
+5
+I comuni possono emanare disposizioni complementari.
+Art. 19e *
+3. Esclusione dalla zona edificabile
+1
+In caso di inadempimento dell'obbligo di costruire il municipio può disporre
+l'esclusione del fondo dalla zona edificabile se ciò risulta giustificato sotto il profilo
+pianificatorio.
+2
+L'esclusione avviene senza che sia dovuto un indennizzo. Sono fatti salvi eventuali
+indennizzi conformemente all'articolo 19t e all'articolo 19u.
+Art. 19f *
+4. Altre misure
+1
+Nella legge edilizia i comuni possono introdurre altre misure in caso di inadempimento di obblighi di costruire, quali tasse d'incentivazione o tasse di compensazione,
+l'aumento delle aliquote della tassa sul plusvalore e simili.
+Art. 19g *
+
+Garanzia legislativa della disponibilità in caso di zone edificabili
+esistenti
+1
+Nella procedura per l'ordinamento base i comuni possono disporre obblighi di costruire anche per zone edificabili già esistenti, se ciò risulta giustificato dall'interesse
+pubblico, in particolare:
+1.
+per fondi o parti di fondi non edificati o sottoutilizzati;
+2.
+per la mobilitazione di riserve d'utilizzazione in edifici esistenti o su areali
+inutilizzati.
+2
+Il termine per l'edificazione può ammontare al massimo a otto anni dalla disposizione passata in giudicato di quest'ultimo.
+
+8
+
+801.100
+3
+
+L'obbligo di edificazione è considerato adempiuto se la misura massima ammessa
+di utilizzazione è sfruttata per almeno il 50 per cento entro il termine previsto.
+4
+Per il rispetto dei termini vale l'articolo 19c capoverso 4.
+5
+Se l'obbligo di costruire non viene adempiuto, gli articoli 19d-19f valgono per analogia.
+Art. 19h *
+Azzonamento limitato nel tempo
+1
+Il comune può far dipendere azzonamenti, cambiamenti di destinazione o aumenti
+della densità edificatoria allo scopo di realizzare progetti concreti dalla condizione
+che i lavori di costruzione vengano avviati entro un termine adeguato stabilito dal
+comune stesso a contare dal passaggio in giudicato della pianificazione e che la costruzione venga ultimata entro un termine adeguato stabilito dal comune stesso.
+2
+In singoli casi il municipio può prorogare i termini al massimo della metà dei termini originari. La decorrenza dei termini è sospesa se l'inizio dei lavori o l'ultimazione dei lavori ritardano per motivi che non sono imputabili al titolare dell'obbligo di
+costruire.
+3
+Se i termini non vengono rispettati, l'azzonamento, il cambiamento di destinazione
+o l'aumento della densità edificatoria nonché tutte le altre determinazioni a ciò correlate di pianificazione delle utilizzazioni decadono per legge senza che sia dovuto un
+indennizzo e senza procedura del piano di utilizzazione. Sono fatti salvi eventuali indennizzi conformemente all'articolo 19t e all'articolo 19u. In caso di differenze riguardo al rispetto dei termini il municipio emana una decisione nei confronti degli
+interessati.
+4
+In caso di pianificazioni secondo il capoverso 1, il comune può chiedere comprove
+e garanzie finanziarie, in particolare al fine di garantire i costi per il ripristino dello
+stato originario.
+
+4.1.3. Compensazione di vantaggi e svantaggi derivanti dalla
+pianificazione *
+Art. 19i *
+
+Tassa sul plusvalore
+1. Assoggettamento alla tassa
+1
+Proprietari fondiari i cui fondi fanno registrare un plusvalore a seguito di una misura di pianificazione secondo l'articolo 19j sono tenuti a versare una tassa sul plusvalore.
+2
+La sovranità fiscale inerente la tassa spetta ai comuni.
+3
+Sono assoggettati alla tassa i proprietari di fondi al momento dell'entrata in vigore
+della misura di pianificazione. Una pluralità di proprietari di fondi risponde solidalmente.
+
+9
+
+801.100
+4
+
+Per fondi su cui all'entrata in vigore della pianificazione gravano diritti di superficie è assoggettato alla tassa:
+1.
+il titolare del diritto di superficie se procede all'edificazione del fondo o
+all'alienazione del diritto di superficie;
+2.
+il proprietario del fondo se procede all'alienazione del fondo.
+5
+Non viene riscossa alcuna tassa per misure di pianificazione il cui scopo consiste
+direttamente nell'adempimento di un compito di diritto pubblico.
+6
+Plusvalori inferiori a 20 000 franchi per fondo sono esclusi dall'assoggettamento alla tassa. Se nel corso del processo di pianificazione vengono effettuate ripartizioni di
+fondi, il limite di esenzione si riferisce al fondo di base.
+Art. 19j *
+2. Fattispecie di tassazione
+1
+Sono assoggettati alla tassa i plusvalori derivanti dall'assegnazione di fondi da una
+zona non edificabile a una zona edificabile secondo la presente legge (azzonamento).
+2
+Nella legge edilizia i comuni possono prevedere fattispecie di tassazione aggiuntive e aumentare o ridurre per queste ultime il limite di esenzione conformemente
+all'articolo 19i capoverso 6.
+3
+Se all'interno della legge edilizia i comuni prevedono l'assegnazione di terreno a
+una zona di estrazione di materiali, a una zona di deposito di materiale oppure a una
+zona di discarica quale fattispecie di tassazione aggiuntiva, essi possono stabilire
+contrattualmente delle prestazioni in denaro o in natura adeguate insieme ai proprietari dei fondi.
+Art. 19k *
+3. Insorgenza e calcolo, costi della perizia
+1
+Per l'insorgenza della tassa e per il calcolo del plusvalore risulta determinante il
+momento dell'entrata in vigore della misura di pianificazione.
+2
+Il plusvalore corrisponde alla differenza tra il valore venale del fondo senza e con
+la misura di pianificazione. Esso deve essere determinato in base a metodi riconosciuti. A tale scopo l'autorità di tassazione chiede una perizia di valutazione all'Ufficio per le valutazioni immobiliari.
+3
+Le spese per la perizia sono a carico del comune.
+Art. 19l *
+4. Ammontare della tassa
+1
+L'ammontare della tassa sul plusvalore riguardo ad azzonamenti ammonta al 30 per
+cento del plusvalore.
+2
+Nella legge edilizia i comuni possono aumentare l'aliquota della tassa di cui al capoverso 1 fino a un massimo del 50 per cento.
+3
+Nella legge edilizia i comuni possono ridurre fino al 20 per cento l'aliquota della
+tassa di cui al capoverso 1 riguardo ad azzonamenti per utilizzazioni per cui sussiste
+un interesse pubblico particolare.
+
+10
+
+801.100
+4
+
+I comuni stabiliscono l'aliquota della tassa per fattispecie di tassazione aggiuntive.
+
+Art. 19m *
+5. Accertamento della tassa, rincaro
+1
+Il municipio accerta la tassa sul plusvalore nei confronti delle persone assoggettate
+alla tassa immediatamente dopo il passaggio in giudicato della misura di pianificazione, dopo aver sentito preventivamente gli interessati. Al Cantone spetta il diritto
+di ricorso.
+2
+L'approvazione della misura di pianificazione avviene a condizione che la tassa
+venga accertata.
+3
+La tassa viene adeguata al rincaro fino alla scadenza. Il rincaro viene determinato
+secondo l'indice nazionale dei prezzi al consumo.
+4
+In caso di accordi secondo l'articolo 19j capoverso 3 nonché in caso di accordi in
+relazione a pianificazioni che sono state decise dai comuni prima dell'entrata in vigore della modifica legislativa del 25 ottobre 2018, l'accertamento e la riscossione
+della tassa avvengono secondo quanto previsto dall'accordo.
+Art. 19n *
+6. Esigibilità della tassa
+1
+La tassa diviene esigibile in caso di edificazione o di alienazione del fondo.
+2
+In caso di edificazione la tassa diviene esigibile con il passaggio in giudicato della
+licenza edilizia.
+3
+Per l'alienazione vale per analogia l'articolo 42 della legge sulle imposte4). In particolare anche la concessione di un diritto di superficie è considerata alla stregua di
+un'alienazione. Trapasso di proprietà tramite successione (devoluzione dell'eredità,
+divisione, legato), anticipo su eredità, liquidazione del regime dei beni o donazione
+non costituiscono un'alienazione. In questi casi l'assoggettamento alla tassa passa ai
+successori in diritto, che rispondono solidalmente fino al valore della parte di fondo
+ricevuta.
+4
+In caso di alienazione di una parte del fondo la tassa diviene esigibile pro quota. In
+caso di edificazione di una parte del fondo la tassa diviene esigibile per l'intero fondo. In caso di progetti edilizi realizzati a tappe la tassa diviene esigibile in proporzione alla quota di valore delle tappe che hanno ottenuto il via libera.
+Art. 19o *
+7. Riscossione della tassa esigibile
+1
+Il municipio fattura la tassa alle persone assoggettate alla tassa immediatamente
+dopo l'insorgenza dell'esigibilità. In caso di dubbi riguardo all'esigibilità esso emana
+una decisione dopo aver sentito gli interessati.
+2
+La tassa deve essere versata al comune entro 60 giorni dalla fatturazione o dal passaggio in giudicato della decisione.
+
+4)
+
+CSC 720.000
+
+11
+
+801.100
+Art. 19p *
+8. Attribuzione dei proventi legati alla tassa
+1
+Al fine di gestire la tassa sul plusvalore, il Cantone e i comuni istituiscono un fi nanziamento speciale ciascuno in conformità alle disposizioni della legislazione cantonale sulla gestione finanziaria.
+2
+I proventi dalla tassa sul plusvalore derivante da azzonamenti calcolata sulla base
+dell'aliquota minima cantonale conformemente all'articolo 19l capoverso 1 vanno al
+finanziamento speciale cantonale compensazione del plusvalore (fondo cantonale)
+nella misura del 75 per cento e al finanziamento speciale comunale compensazione
+del plusvalore (fondo comunale) nella misura del 25 per cento. Tutti gli ulteriori proventi confluiscono integralmente nel fondo comunale.
+3
+I proventi vengono attribuiti al fondo cantonale fino al raggiungimento del suo scopo di utilizzo conformemente all'articolo 19q capoverso 1 e all'estinzione di un eventuale debito del fondo. Successivamente tutti i proventi vengono attribuiti esclusivamente al relativo fondo comunale.
+4
+Il servizio specializzato fattura al comune la quota del Cantone immediatamente
+dopo l'insorgenza dell'esigibilità della tassa sul plusvalore.
+5
+Ai saldi dei fondi deve essere applicato un tasso d'interesse conforme al mercato.
+Art. 19q *
+9. Scopo di utilizzazione del fondo cantonale
+1
+I mezzi nel fondo cantonale vengono utilizzati esclusivamente per il finanziamento
+di spese di dezonamento dei comuni, al netto di eventuali proventi attuali o futuri da
+tasse sul plusvalore che in conformità all'articolo 19p capoverso 2 vengono attribuiti
+al fondo comunale.
+2
+Le spese di dezonamento devono riguardare pianificazioni di dezonamento il cui
+scopo principale consiste nella riduzione di zone edificabili sovradimensionate.
+3
+Le spese di dezonamento comprendono:
+1.
+pagamenti dei comuni in base agli articoli 19s-19t;
+2.
+pagamenti dei comuni dovuti a eventuali transazioni che questi ultimi hanno
+stipulato con i proprietari dei fondi con l'approvazione del Dipartimento in relazione a situazioni in cui vengono fatte valere richieste d'indennizzo in seguito a espropriazioni materiali secondo l'articolo 98;
+3.
+spese legali e procedurali che i comuni si trovano a dover sostenere per contrastare richieste di indennizzo e di rimborso ingiustificate.
+4
+Se in via temporanea nel fondo cantonale vi sono mezzi insufficienti per adempiere
+al suo scopo di utilizzazione, attingendo a mezzi statali cantonali generali possono
+essere versati anticipi fino a un debito del fondo pari al massimo a 80 milioni di
+franchi.
+5
+Il fondo viene sciolto con decreto governativo non appena il suo scopo di utilizza zione conformemente all'articolo 19q capoverso 1 è raggiunto e un eventuale debito
+del fondo è estinto. Un eventuale patrimonio del fondo viene distribuito pro quota
+tra i comuni che hanno versato proventi da tasse sul plusvalore nel fondo cantonale.
+
+12
+
+801.100
+Art. 19r *
+10. Scopi di utilizzazione del fondo comunale
+1
+I mezzi del fondo comunale devono essere utilizzati:
+1.
+in primo luogo per spese di dezonamento conformemente all'articolo 19q capoverso 3 e all'articolo 19u;
+2.
+in secondo luogo per le spese amministrative in relazione all'accertamento e
+alla riscossione della tassa sul plusvalore;
+3.
+in terzo luogo per misure di pianificazione del territorio conformemente
+all'articolo 3 della legge federale sulla pianificazione del territorio5).
+2
+Nella legge edilizia i comuni possono prevedere ulteriori scopi di utilizzazione. Essi devono garantire che gli scopi di cui al capoverso 1 non ne vengano pregiudicati.
+Art. 19s *
+
+Indennizzo di svantaggi di pianificazione
+1. Espropriazione materiale
+1
+Svantaggi di pianificazione vengono indennizzati solo se rappresentano un'espropriazione materiale secondo l'articolo 98.
+2
+Se si tratta di svantaggi di pianificazione dovuti a pianificazioni di dezonamento il
+cui scopo principale consiste nella riduzione di zone edificabili sovradimensionate,
+diritti di indennizzo si prescrivono entro due anni dal passaggio in giudicato della
+pianificazione.
+Art. 19t *
+2. Rimborso di spese di urbanizzazione
+1
+In caso di dezonamenti il cui scopo principale consiste nella riduzione di zone edificabili sovradimensionate, nei confronti del comune gli interessati hanno diritto al
+rimborso di spese comprovate correlate alle urbanizzazioni di cui all'articolo 60 segg., per quanto l'urbanizzazione sia stata realizzata entro gli ultimi 15 anni
+prima dell'entrata in vigore della modifica legislativa del 25 ottobre 2018.
+2
+Su relativa domanda, il rimborso viene determinato dal municipio mediante decisione.
+3
+Diritti di rimborso sussistono solamente se il dezonamento non rappresenta
+un'espropriazione materiale. Essi si prescrivono entro due anni dal passaggio in giudicato della pianificazione.
+Art. 19u *
+3. Restituzione di tasse sul plusvalore versate
+1
+I proprietari di fondi hanno diritto alla restituzione di tasse sul plusvalore versate
+nei confronti del comune se la misura di pianificazione viene annullata.
+2
+I diritti alla restituzione si prescrivono entro due anni dal passaggio in giudicato
+della pianificazione.
+
+5)
+
+RS 700
+
+13
+
+801.100
+4.1.4. Diritti di finanziamento dei comuni *
+Art. 19v *
+Condizioni, modalità, competenza
+1
+Se un comune intende far valere spese di dezonamento ai sensi dell'articolo 19q nei
+confronti del fondo cantonale, occorre che siano soddisfatte le seguenti condizioni:
+1.
+il comune deve presentare una domanda corrispondente al servizio specializzato;
+2.
+le spese di dezonamento devono riguardare pianificazioni che i comuni hanno
+presentato al Governo entro il 31 dicembre 2035 per approvazione. In presenza di motivi validi, il Governo può prorogare questo termine di al massimo
+due anni. Per pianificazioni presentate dopo il 31 dicembre 2035 o dopo un
+termine prorogato, il diritto del comune di ricevere finanziamenti si riduce
+ogni anno del 20 per cento;
+3.
+se la domanda riguarda un obbligo di indennizzo per via di un'espropriazione
+materiale, deve essere disponibile la decisione passata in giudicato della commissione di espropriazione competente oppure un'eventuale transazione stipulata tra il comune e i proprietari dei fondi e approvata dal Dipartimento avente
+ad oggetto l'indennizzo per espropriazione materiale;
+4.
+se la domanda riguarda il rimborso di spese di urbanizzazione comprovate deve essere disponibile una decisione di rimborso del municipio passata in giudicato.
+2
+Le domande devono essere presentate entro 60 giorni dal passaggio in giudicato
+della decisione della commissione di espropriazione oppure dall'approvazione di una
+transazione o dal passaggio in giudicato della decisione di rimborso del municipio.
+3
+Se in via temporanea non è possibile far fronte a domande di finanziamento presentate dai comuni, l'importo non ancora saldato viene versato successivamente.
+4
+Il servizio specializzato è competente per i versamenti.
+5
+Dopo aver sentito il comune, pagamenti dal fondo cantonale vengono negati, ridotti
+o ne viene richiesta la restituzione se il comune ha contribuito a causare spese di dezonamento attraverso un proprio comportamento inadeguato. In caso di divergenze
+decide il Dipartimento.
+
+4.1.5. Disposizione comune *
+Art. 19w *
+
+Autorità comunale competente, menzioni e iscrizione nel registro
+fondiario
+1
+Il diritto comunale può affidare l'esecuzione degli articoli 19-19v ad altre autorità
+anziché al municipio.
+2
+Il municipio incarica l'Ufficio del registro fondiario di menzionare le seguenti fattispecie nel registro fondiario:
+1.
+obblighi di costruire contrattuali e diritti di compera conformemente all'articolo 19b, immediatamente dopo la stipulazione del contratto;
+14
+
+801.100
+2.
+
+obblighi di costruire legislativi conformemente all'articolo 19c, immediatamente dopo il passaggio in giudicato dell'azzonamento;
+3.
+termini suppletori conformemente all'articolo 19d capoverso 2 numero 2;
+4.
+obblighi di costruire legislativi conformemente all'articolo 19g, immediatamente dopo il passaggio in giudicato dell'obbligo di costruire;
+5.
+termine per l'edificazione in caso di azzonamento limitato nel tempo conformemente all'articolo 19h, immediatamente dopo il passaggio in giudicato della pianificazione;
+6.
+obbligo di versare la tassa sul plusvalore corredata dell'ammontare della tassa
+conformemente all'articolo 19m, immediatamente dopo il passaggio in giudicato della decisione di tassazione.
+3
+Immediatamente dopo il passaggio in giudicato della decisione di tassazione il municipio dà ordine all'Ufficio del registro fondiario di iscrivere nel registro fondiario
+l'ipoteca legale conformemente all'articolo 131 capoverso 1 numero 3 della legge
+d'introduzione al Codice civile svizzero6).
 
 4.2. PIANO DIRETTORE COMUNALE
 Art. 20
@@ -294,19 +716,21 @@ pubblici e possono essere visionati da chiunque.
 Lo sviluppo territoriale auspicabile può essere stabilito anche in piani di sviluppo e
 simili.
 
+6)
+
+CSC 210.100
+
+15
+
+801.100
 4.3. PIANIFICAZIONE DELLE UTILIZZAZIONI COMUNALE
 4.3.1. Provvedimenti cautelativi
 Art. 21
 Zone di pianificazione comunale
 1
 Se viene avviata l'emanazione o la modifica dell'ordinamento base o di un piano di
-quartiere, la Sovrastanza comunale può emanare una zona di pianificazione per i re lativi territori.
-
-7
-
-801.100
+quartiere, la Sovrastanza comunale può emanare una zona di pianificazione per i relativi territori.
 2
-
 Nella zona di pianificazione non può essere intrapreso nulla che possa ostacolare o
 contrastare la nuova pianificazione. In particolare progetti di costruzione possono essere autorizzati, soltanto se non sono in contrasto né con le pianificazioni e prescrizioni passate in giudicato né con quelle nuove previste.
 3
@@ -322,7 +746,7 @@ zona di pianificazione entra in vigore con la pubblicazione.
 Art. 22
 Ordinamento base
 1
-I comuni emanano l'ordinamento base che stabilisce l'utilizzazione ed i tratti fonda mentali della strutturazione e dell'urbanizzazione del territorio comunale. Esso é vin colante per chiunque.
+I comuni emanano l'ordinamento base che stabilisce l'utilizzazione ed i tratti fondamentali della strutturazione e dell'urbanizzazione del territorio comunale. Esso é vincolante per chiunque.
 2
 L'ordinamento base si compone della legge edilizia, del piano delle zone, del piano
 generale delle strutture e del piano generale di urbanizzazione. Per territori parziali
@@ -332,6 +756,17 @@ L'ordinamento base tiene conto delle direttive e prescrizioni del diritto di ran
 regolamentazione di rango superiore.
 4
 I comuni sostengono di regola i costi per l'elaborazione e l'emanazione dell'ordinamento base. In caso di pianificazioni, riferite ad un progetto, i comuni possono addebitare in parte o per intero le spese di pianificazione alle persone che traggono parti colare vantaggio dalla pianificazione.
+
+16
+
+801.100
+Art. 22a *
+Prescrizioni sulle abitazioni secondarie
+1
+Per quanto il Cantone non legiferi in merito, la competenza concessa al Cantone
+dalla legislazione federale sulle abitazioni secondarie riguardo all'emanazione di
+prescrizioni che limitano la realizzazione, la modifica o l'uso di abitazioni in modo
+più severo rispetto alla legislazione federale viene trasferita ai comuni.
 Art. 23
 Ordinamento sostitutivo
 1
@@ -342,9 +777,7 @@ Se il comune non ottempera a questo invito, il Governo emana un ordinamento sost
 Se il comune emana in seguito un ordinamento base che soddisfa i requisiti legali,
 l'ordinamento sostitutivo viene annullato con l'approvazione dell'ordinamento base
 modificato.
-8
 
-801.100
 4.3.2.2. Legge edilizia
 Art. 24
 
@@ -373,7 +806,11 @@ i requisiti per gli impianti per il traffico, di approvvigionamento e di smaltim
 7.
 i requisiti per particolari progetti di costruzione.
 3
-Le norme di zona stabiliscono lo scopo della zona, il tipo di utilizzazione ammissi bile ed in più per le zone edificabili l'edificazione normativa.
+Le norme di zona stabiliscono lo scopo della zona, il tipo di utilizzazione ammissibile ed in più per le zone edificabili l'edificazione normativa.
+
+17
+
+801.100
 Art. 25
 2. Edificazione normativa
 1
@@ -388,27 +825,23 @@ Si può rinunciare a indici di sfruttamento, qualora l'intensità dell'utilizzaz
 sufficientemente stabilita nell'ordinamento base tramite le dimensioni dell'edificio rispettivamente altri provvedimenti pianificatori.
 4
 I comuni possono prevedere che si possa divergere dall'edificazione normativa
-nell'ambito dei piani di quartiere. Presupposti ed ampiezza delle divergenze devono
-essere definiti nella legge edilizia.
+nell'ambito dei piani di quartiere e dei piani di area. Presupposti ed entità delle divergenze devono essere definiti nella legge edilizia. *
 5
 Il Governo emana in un'ordinanza disposizioni sui concetti e sui modi di misurazione dell'edificazione normativa.
 
-9
-
-801.100
 4.3.2.3. Piano delle zone
 Art. 26
 Piano delle zone
 1
 Il piano delle zone suddivide il territorio comunale in diverse zone di utilizzazione.
-Le zone di utilizzazione di base determinano in modo generale l'utilizzazione am missibile del territorio. Le zone di utilizzazione multipla contengono prescrizioni di
+Le zone di utilizzazione di base determinano in modo generale l'utilizzazione ammissibile del territorio. Le zone di utilizzazione multipla contengono prescrizioni di
 utilizzazione complementari.
 2
 I comuni delimitano conformemente alle esigenze locali le zone edificabili, le zone
 agricole, le zone di protezione, nonché le altre zone.
 3
 Per le zone definite nella presente legge fanno stato esclusivamente le prescrizioni
-cantonali, nella misura in cui i comuni non vengano espressamente autorizzati o ob bligati ad emanare disposizioni divergenti o complementari. Se i comuni delimitano
+cantonali, nella misura in cui i comuni non vengano espressamente autorizzati o obbligati ad emanare disposizioni divergenti o complementari. Se i comuni delimitano
 zone edificabili, zone di protezione o altre zone, non definite nella presente legge,
 essi emanano autonomamente le norme di zona necessarie.
 4
@@ -416,6 +849,10 @@ Nel piano delle zone possono essere designati territori, nei quali viene eseguit
 pianificazione consecutiva (pianificazione di area, pianificazione di quartiere). La
 determinazione di una pianificazione consecutiva ha l'effetto di una zona di pianificazione per l'area interessata. La pianificazione consecutiva viene avviata d'ufficio o
 su richiesta di interessati.
+
+18
+
+801.100
 Art. 27
 
 Zone edificabili
@@ -434,19 +871,13 @@ In presenza di zone miste si possono stabilire quote di utilizzazione per le div
 utilizzazioni. In tutte le zone edificabili si possono inoltre stabilire superfici o quote
 di superficie per utilizzazioni pubbliche o che servono ad interessi pubblici.
 4
-Per garantire alla popolazione residente un'offerta sufficiente di appartamenti fi nanziariamente accessibili e un rapporto adeguato tra appartamenti abitati in modo
-permanente ed appartamenti di vacanza, i comuni possono stabilire quote di appartamenti destinati a dimora principale o regolamentazioni equivalenti.
-
-10
-
-801.100
+…*
 Art. 28
 2. Zone per edifici ed impianti pubblici
 1
 Le zone per edifici ed impianti pubblici vengono stabilite per edifici ed impianti
 pubblici o che servono ad interessi pubblici. Utilizzazioni private subordinate sono
-ammissibili se sono collegate dal punto di vista edilizio ad edifici conformi alla
-zona.
+ammissibili se sono collegate dal punto di vista edilizio ad edifici conformi alla zona.
 2
 Edifici ed impianti esistenti in contrasto con lo scopo della zona possono essere
 soltanto mantenuti.
@@ -470,22 +901,20 @@ Le zone per spazi verdi servono alla conservazione e alla creazione di spazi lib
 per la strutturazione dell'edificazione all'interno o al margine delle zone edificabili.
 2
 Edifici ed impianti non possono essere in contrasto con lo scopo della zona.
+
+19
+
+801.100
 Art. 31
 5. Zone di conservazione
 1
 Le zone di conservazione servono alla conservazione di piccoli insediamenti di valore paesaggistico e storico-culturale. Gli edifici e gli impianti devono essere conservati nel loro carattere originario e nella loro sostanza. I dintorni devono essere lasciati nel loro aspetto tipico per il paesaggio. Non sono ammesse nuove costruzioni.
-Tutti i progetti di costruzione sono sottoposti alla consulenza in materia di struttura zione. Sono ammessi miglioramenti di tipo strutturale.
+Tutti i progetti di costruzione sono sottoposti alla consulenza in materia di strutturazione. Sono ammessi miglioramenti di tipo strutturale.
 2
 Edifici che al momento dell'inoltro della domanda di costruzione sono ancora utilizzabili conformemente alla loro destinazione e non sono designati nel piano delle
-zone o nel piano generale delle strutture né come integralmente protetti né come necessari per scopi agricoli, possono essere trasformati entro il volume dell'edificio
-dato e modificati nella loro utilizzazione. La struttura edilizia di base, l'aspetto ester no, nonché il carattere originario dell'edificio devono essere conservati nei tratti essenziali. Interventi molesti precedenti devono venire rimossi. Costruzioni annesse
-subordinate possono venire autorizzate nell'interesse della conservazione della sostanza edilizia storica.
-
-11
-
-801.100
+zone o nel piano generale delle strutture né come integralmente protetti né come necessari per scopi agricoli, possono essere trasformati entro il volume dell'edificio dato e modificati nella loro utilizzazione. La struttura edilizia di base, l'aspetto esterno,
+nonché il carattere originario dell'edificio devono essere conservati nei tratti essenziali. Interventi molesti precedenti devono venire rimossi. Costruzioni annesse subordinate possono venire autorizzate nell'interesse della conservazione della sostanza edilizia storica.
 3
-
 La ricostruzione dopo distruzione è consentita. Nella legge edilizia i comuni possono dichiarare ammessa anche la ricostruzione dopo demolizione. Le licenze edilizie
 per ricostruzioni possono venire rilasciate solo se
 1.
@@ -499,10 +928,8 @@ la domanda di ricostruzione viene inoltrata entro tre anni dalla distruzione o
 insieme alla domanda di demolizione.
 4
 Impianti per il traffico, di approvvigionamento e di smaltimento, nonché impianti
-per lo sfruttamento dell'energia solare con una superficie assorbente di oltre 1 m²
-sono ammessi soltanto secondo le direttive del piano generale di urbanizzazione e
-del piano generale delle strutture. Le spese di urbanizzazione devono essere assunte
-interamente dai proprietari dei fondi. Adduzioni di acqua negli edifici e tanche
+per lo sfruttamento dell'energia solare con una superficie assorbente di oltre 1 m² sono ammessi soltanto secondo le direttive del piano generale di urbanizzazione e del
+piano generale delle strutture. Le spese di urbanizzazione devono essere assunte interamente dai proprietari dei fondi. Adduzioni di acqua negli edifici e tanche
 dell'acqua sono ammesse soltanto se è garantito un trattamento delle acque di scarico
 conforme alla legge.
 5
@@ -517,7 +944,11 @@ adeguatamente conto delle diverse funzioni delle zone agricole.
 Il diritto federale è determinante per la valutazione di conformità alla zona di edifici ed impianti in zona agricola. Restano riservate circoscrizioni più limitate della
 conformità alla zona nel quadro del capoverso 1, nonché le disposizioni emanate dal
 Governo tramite ordinanza sullo spazio abitativo agricolo.
+20
+
+801.100
 3
+
 Edifici ed impianti che vanno oltre una trasformazione interna ai sensi del diritto
 federale, possono essere autorizzati come conformi alla zona nelle zone di produzione indipendente dal suolo delimitate dai comuni.
 Art. 33
@@ -525,77 +956,95 @@ Art. 33
 Zone di protezione
 1. Zone di protezione della natura
 1
-Le zone di protezione della natura comprendono spazi vitali naturali (biotopi) o al tri ambienti naturali di vita e altri siti naturali che si distinguono per la loro particolare varietà di specie o per l'esistenza di specie rare, nonché per formazioni di notevole
+Le zone di protezione della natura comprendono spazi vitali naturali (biotopi) o altri ambienti naturali di vita e altri siti naturali che si distinguono per la loro particolare varietà di specie o per l'esistenza di specie rare, nonché per formazioni di notevole
 valore dal punto di vista geologico o della storia dello sviluppo della terra (geotopi).
-
-12
-
-801.100
 2
-
-Nuovi edifici ed impianti, nonché interventi come prosciugamenti o irrigazione e
-concimazioni non sono ammessi. Edifici ed impianti esistenti possono solo essere
-rinnovati. Interventi edilizi per rinaturalizzazione o rivitalizzazione, nonché utilizzazione agricola adeguata, nell'ambito delle misure di cura, sono ammessi. Rimangono
-riservate disposizioni supplementari o divergenti secondo la legislazione sulla protezione della natura e del patrimonio culturale, nonché contenute in contratti di gestione.
+Nuovi edifici e impianti, nonché interventi come prosciugamenti o irrigazioni e
+concimazioni non sono ammessi. Sono fatti salvi gli impianti previsti in un piano generale di urbanizzazione che è stato approvato in via definitiva dopo l'entrata in vigore della modifica legislativa del 25 ottobre 2018. Edifici e impianti esistenti possono solo essere rinnovati. Interventi edilizi di rinaturalizzazione o rivitalizzazione
+nonché un'utilizzazione agricola adeguata nel quadro delle misure di cura sono ammessi. Sono fatte salve disposizioni supplementari o divergenti secondo la legislazione sulla protezione della natura e del patrimonio culturale, nonché contenute in
+contratti di gestione. *
 Art. 34
 2. Zone di protezione del paesaggio
 1
 Le zone di protezione del paesaggio comprendono paesaggi di particolare bellezza
 e singolarità o con funzione ecologica.
 2
-Nuovi edifici ed impianti non sono ammessi. Restano riservati interventi di rivitalizzazione o rivalorizzazione, condutture sotterranee, edifici ed impianti agricoli e
-forestali, nella misura in cui la loro realizzazione in un'ubicazione al di fuori della
-zona agricola non sia ragionevole, nonché rifugi d'alta montagna.
+Nuovi edifici e impianti non sono ammessi. Restano riservati interventi di rivitalizzazione o rivalorizzazione, condutture sotterranee, edifici e impianti agricoli e forestali, nella misura in cui la loro realizzazione in un'ubicazione al di fuori della zona
+di protezione del paesaggio non sia ragionevole, impianti previsti in un piano generale di urbanizzazione o in un piano di utilizzazione conformemente alla legislazione
+speciale che dopo l'entrata in vigore della modifica legislativa del 25 ottobre 2018
+sono stati approvati in via definitiva, nonché rifugi d'alta montagna. *
 3
-Edifici ed impianti esistenti possono essere rinnovati nei limiti del diritto federale,
-parzialmente modificati e moderatamente ampliati entro il volume dell'edificio esistente. Ricostruzione dopo demolizione, scopi abitativi estranei all'agricoltura in
-case d'abitazione agricole, nonché la destinazione integrale ad altro scopo di edifici
-ed impianti riconosciuti degni di protezione possono essere autorizzati nei limiti del
-diritto federale.
+Edifici e impianti esistenti possono essere rinnovati, parzialmente modificati e moderatamente ampliati entro i limiti posti dal diritto federale se viene conservato il carattere dell'edificio e del paesaggio. La ricostruzione dopo demolizione, scopi abitativi estranei all'agricoltura in case d'abitazione agricole, nonché la destinazione integrale ad altro scopo di edifici e impianti riconosciuti degni di protezione possono essere autorizzati entro i limiti posti dal diritto federale. *
 4
-I comuni stabiliscono all'interno delle zone di protezione del paesaggio i confini
-esatti di zone palustri di particolare bellezza e di importanza nazionale. Per le zone
-palustri fanno stato esclusivamente le disposizioni del diritto federale.
+All'interno delle zone di protezione del paesaggio i comuni stabiliscono i confini
+esatti di zone palustri di particolare bellezza e di importanza nazionale. In caso di
+necessità essi stabiliscono gli obiettivi di protezione concretizzati per le zone palustri
+nonché le necessarie misure di protezione e di manutenzione all'interno di un regolamento che costituisce un elemento dell'ordinamento base. Per il resto per le zone palustri si applicano esclusivamente le disposizioni del diritto federale. *
+
+21
+
+801.100
 Art. 35
 3. Zone di rispetto
 1
-Le zone di rispetto comprendono quelle superfici che devono essere mantenute libere per la salvaguardia delle caratteristiche locali e paesaggistiche, dei punti pano ramici, nonché per la suddivisione delle aree di insediamento.
+Le zone di rispetto comprendono quelle superfici che devono essere mantenute libere per la salvaguardia delle caratteristiche locali e paesaggistiche, dei punti panoramici, nonché per la suddivisione delle aree di insediamento.
 2
 Edifici ed impianti non possono essere in contrasto con lo scopo della zona.
 Art. 36
 4. Zone archeologiche, zone di protezione archeologica
 1
 Le zone archeologiche comprendono quelle superfici sulle quali è molto probabile
-il rinvenimento di oggetti e reperti archeologici. Intenti edilizi devono essere resi
-noti al comune prima dell'elaborazione dei piani di progetto. Il comune stabilisce le
+il rinvenimento di oggetti e reperti archeologici. Intenti edilizi devono essere resi noti al comune prima dell'elaborazione dei piani di progetto. Il comune stabilisce le
 condizioni necessarie dopo aver conferito con il Servizio archeologico.
 2
-Le zone di protezione archeologica comprendono luoghi noti per rinvenimenti archeologici. Sono autorizzati solo edifici ed impianti che servono allo scopo della
-zona.
-
-13
-
-801.100
+Le zone di protezione archeologica comprendono luoghi noti per rinvenimenti archeologici. Sono autorizzati solo edifici ed impianti che servono allo scopo della zona.
 Art. 37
 5. Zone di protezione delle acque sotterranee e delle sorgenti
 1
-Le zone di protezione delle acque sotterranee e delle sorgenti comprendono i terri tori da proteggere da influssi dannosi onde assicurare l'approvvigionamento di acqua
+Le zone di protezione delle acque sotterranee e delle sorgenti comprendono i territori da proteggere da influssi dannosi onde assicurare l'approvvigionamento di acqua
 potabile.
 2
-I territori all'interno della zona di protezione delle acque sotterranee e delle sorgenti
-sono considerati secondo la legislazione sulla protezione delle acque come aree particolarmente minacciate. L'autorità competente per l'autorizzazione sottopone le domande di costruzione all'autorità specializzata competente.
+I territori all'interno della zona di protezione delle acque sotterranee e delle sorgenti sono considerati secondo la legislazione sulla protezione delle acque come aree
+particolarmente minacciate. L'autorità competente per l'autorizzazione sottopone le
+domande di costruzione all'autorità specializzata competente.
 3
 Utilizzazioni agricole e forestali, orticole e di altro tipo devono essere praticate in
 modo da garantire una sufficiente protezione delle acque.
+Art. 37a *
+6. Zone con spazi riservati alle acque
+1
+Le zone con spazi riservati alle acque comprendono lo spazio riservato alle acque
+ai sensi del diritto federale.
+2
+L'ammissibilità di nuovi edifici e impianti nonché la gestione degli spazi riservati
+alle acque si conformano al diritto federale, secondo cui edifici e impianti devono rispettare su ambo i lati una distanza di almeno cinque metri dalle acque, distanza che
+può essere inferiore solo in casi eccezionali motivati.
+3
+All'interno delle zone edificabili, la garanzia dei diritti acquisiti di edifici e impianti
+costruiti a norma di legge che non soddisfano più le prescrizioni in vigore si conforma all'articolo 81 capoverso 1 e capoverso 2 della presente legge. Simili edifici e
+impianti possono inoltre essere demoliti e ricostruiti alle stesse condizioni se e nella
+misura in cui la legge edilizia del comune ammetta la demolizione e la ricostruzione.
+Al di fuori della zona edificabile la garanzia dei diritti acquisiti si conforma al diritto
+federale.
+
+22
+
+801.100
+4
+
+All'interno delle zone edificabili, prima di rilasciare licenze edilizie va sentita
+l'autorità cantonale specializzata competente. In caso di progetti edilizi al di fuori
+delle zone edificabili, l'autorità EFZ chiede il consenso all'autorità cantonale specializzata competente.
 Art. 38
 
 Altre zone
 1. Zone di pericolo
 1
 Le zone di pericolo comprendono i territori minacciati da valanghe, frane, caduta
-massi, alluvioni o altri fenomeni naturali. Esse vengono suddivise secondo le direttive cantonali in una zona di pericolo elevato (zona di pericolo 1) e in una zona di pericolo limitato (zona di pericolo 2).
+massi, inondazioni o altri fenomeni naturali. Esse vengono suddivise secondo le direttive cantonali in una zona di pericolo elevato (zona di pericolo 1) e in una zona di
+pericolo medio (zona di pericolo 2). *
 2
-Nella zona di pericolo 1 non possono essere costruiti nuovi edifici ed impianti, de stinati ad ospitare persone e animali. Edifici ed impianti esistenti destinati ad ospitare persone e animali possono solo essere rinnovati. Per costruzioni come dighe e simili, realizzate per proteggere insediamenti, sulla base di un concetto globale possono venire autorizzate utilizzazioni conformi alla zona o ad ubicazione vincolata.
+Nella zona di pericolo 1 non possono essere costruiti nuovi edifici ed impianti, destinati ad ospitare persone e animali. Edifici ed impianti esistenti destinati ad ospitare persone e animali possono solo essere rinnovati. Per costruzioni come dighe e simili, realizzate per proteggere insediamenti, sulla base di un concetto globale possono venire autorizzate utilizzazioni conformi alla zona o ad ubicazione vincolata.
 3
 Nella zona di pericolo 2 nuovi edifici ed impianti che servono per ospitare persone
 e animali, necessitano di particolari misure edilizie di protezione. In caso di modifiche essenziali ad edifici esistenti devono essere prese le necessarie misure di protezione per tutto l'edificio.
@@ -613,18 +1062,17 @@ Le zone per gli sport invernali comprendono i territori necessari per gli sport 
 2
 Costruzioni ed impianti, modificazioni del terreno, nonché utilizzazioni quali piantagioni e concimazioni non devono pregiudicare la pratica degli sport invernali. Le
 recinzioni nell'area delle piste devono essere tolte durante la stagione invernale abituale.
-
-14
-
-801.100
 3
-
 Sono autorizzati costruzioni ed impianti ad ubicazione vincolata per gli sport invernali. Alle stesse condizioni possono venire autorizzati costruzioni ed impianti che
 servono all'utilizzazione sportiva o turistica al di fuori della stagione invernale.
 4
 I comuni possono emanare disposizioni complementari in particolare sul diritto generale di accesso, sulla rivendicazione del territorio per il suo innevamento e la sua
 preparazione con ausili tecnici, sull'indennità di perdita di proventi e danni ai fondi,
 nonché sulla ripartizione dei costi da ciò derivanti tra le imprese interessate.
+
+23
+
+801.100
 Art. 40
 3. Zone per utilizzazione edilizia futura
 1
@@ -637,8 +1085,7 @@ Le ricomposizioni particellari in zone per utilizzazione edilizia futura devono 
 Art. 41
 4. Zone altro territorio comunale
 1
-Le zone del territorio comunale rimanente includono il terreno improduttivo, le acque, nonché le superfici rimanenti per le quali non entra in questione nessun'altra
-zona di utilizzazione.
+Le zone del territorio comunale rimanente includono il terreno improduttivo, le acque, nonché le superfici rimanenti per le quali non entra in questione nessun'altra zona di utilizzazione.
 2
 Sono ammessi progetti di costruzione che soddisfano i presupposti per un'autorizzazione d'eccezione per edifici ed impianti al di fuori delle zone edificabili.
 
@@ -660,17 +1107,17 @@ Art. 43
 1
 Aree di insediamento ed edifici singoli di particolare importanza artistica, storica,
 architettonica o paesaggistica vengono inseriti, sulla base di analisi dell'insediamento o di altre basi, nel piano generale delle strutture come aree di insediamento o edi fici singoli in genere protetti (oggetti protetti).
-
-15
-
-801.100
 2
-
 Modifiche edilizie ad oggetti protetti sono autorizzate solo sulla base di un inventario degli edifici. Quest'ultimo deve essere eseguito prima dell'elaborazione dei piani
 di progetto e costituisce la base per la determinazione delle modifiche edilizie ammissibili e per eventuali disposizioni di conservazione nella licenza edilizia.
 3
 Se al momento dell'elaborazione del piano generale delle strutture esistono già inventari degli edifici, le modifiche edilizie ammissibili ad oggetti protetti possono essere stabilite nella legge edilizia.
+
+24
+
+801.100
 4
+
 Il piano generale delle strutture può contenere ulteriori determinazioni, come aree
 di rinnovo, aree di rispetto, linee di allineamento, trasferimenti di utilizzazione, aree
 con obbligo di consulenza in materia di strutturazione.
@@ -690,9 +1137,9 @@ Piano generale di urbanizzazione
 1
 Il piano generale di urbanizzazione definisce nei tratti fondamentali gli impianti per
 il traffico, di approvvigionamento e di smaltimento per l'urbanizzazione delle zone
-edificabili e di altre zone di utilizzazione. Esso contiene almeno gli impianti
-dell'urbanizzazione di base e generale e, laddove non è stabilita una pianificazione
-consecutiva, anche gli impianti dell'urbanizzazione particolare che servono più fondi.
+edificabili e di altre zone di utilizzazione. Esso comprende almeno gli impianti
+dell'urbanizzazione di base e generale e può essere composto anche da impianti
+dell'urbanizzazione particolare. *
 2
 Il piano generale di urbanizzazione definisce inoltre importanti impianti di urbanizzazione con carattere di attrezzatura come impianti dei trasporti pubblici, impianti
 per il parcheggio, impianti d'innevamento, piste di fondo, percorsi pedonali, sentieri,
@@ -702,11 +1149,8 @@ I comuni distinguono nel piano generale delle strutture gli impianti esistenti d
 quelli pianificati. Essi disciplinano nell'ordinamento base le conseguenze giuridiche
 delle singole determinazioni, nella misura in cui queste ultime non risultino dal diritto cantonale.
 4
-Nella progettazione di impianti pianificati sono ammesse piccole divergenze rispetto al piano generale delle strutture, per quanto siano preservate le direttive concet tuali.
+Nella progettazione di impianti pianificati sono ammesse piccole divergenze rispetto al piano generale delle strutture, per quanto siano preservate le direttive concettuali.
 
-16
-
-801.100
 4.3.2.6. Piano di area
 Art. 46
 Piano di area
@@ -716,7 +1160,12 @@ nonché di progetti nel paesaggio. Esso può contenere elementi del piano delle 
 del piano generale delle strutture e del piano generale di urbanizzazione ed essere
 completato da prescrizioni. Nei piani di area per il rinnovo di insediamenti possono
 essere definiti obblighi di utilizzazione e di demolizione.
+
+25
+
+801.100
 2
+
 Divergenze dal piano delle zone e dall'edificazione normativa sono ammesse solo
 se non vi si oppongono interessi preponderanti dei vicini. Tipo e misura dell'utilizzazione possono essere modificati solo per superfici territorialmente limitate in caso di
 separazione delle utilizzazioni o creazione di confini funzionali delle zone. Se
@@ -743,24 +1192,27 @@ Il Governo disciplina tramite ordinanza la procedura di esame preliminare e di p
 Art. 48
 Emanazione
 1
-L'emanazione e la modifica della legge edilizia, del piano delle zone, dei piani ge nerali delle strutture e dei piani generali di urbanizzazione sono sottoposte alla vota zione nel comune. Per il piano generale di urbanizzazione o parti di esso i comuni
-possono dichiarare competente il Consiglio comunale.
+L'emanazione e la modifica della legge edilizia, del piano delle zone, dei piani ge nerali delle strutture, dei piani generali di urbanizzazione nonché di regolamenti, per
+quanto facciano parte dell'ordinamento base, sono sottoposte a votazione comunale.
+Per il piano generale di urbanizzazione o parti di esso i comuni possono dichiarare
+competente il consiglio comunale. *
 2
 I piani di area vengono emanati dalla Sovrastanza comunale, nella misura in cui i
 comuni non dichiarino competente il Consiglio comunale.
 3
-
-17
-
-801.100
-La Sovrastanza comunale può decidere modifiche di piani di importanza subordinata, come piccoli adeguamenti di confini delle zone a nuovi piani, nella misura in cui
-non siano pervenute obiezioni durante l'esposizione di partecipazione.
+Il municipio può decidere modifiche di piani di importanza subordinata dopo aver
+sentito gli interessati. Lo svolgimento di un'esposizione di partecipazione è facoltativo. *
 4
 La Sovrastanza comunale rende note le decisioni sull'emanazione o la modifica
 dell'ordinamento base sull'organo di pubblicazione ufficiale del comune e sul Foglio
 ufficiale cantonale e provvede ad esporre pubblicamente per la durata del termine di
-ricorso (esposizione di ricorso) i mezzi di pianificazione decisi, nonché le relative ri chieste per autorizzazioni supplementari.
+ricorso (esposizione di ricorso) i mezzi di pianificazione decisi, nonché le relative richieste per autorizzazioni supplementari.
+
+26
+
+801.100
 5
+
 Le opposizioni contro richieste per autorizzazioni supplementari devono essere
 presentate all'autorità di approvazione durante l'esposizione.
 6
@@ -771,9 +1223,9 @@ Art. 49
 Approvazione
 1. Principi
 1
-La legge edilizia ed i piani dell'ordinamento base come anche le modifiche di queste emanazioni necessitano dell'approvazione del Governo ed entrano in vigore con
-il decreto d'approvazione. Le modifiche di piani ai sensi dell'articolo 48 capoverso 3
-vengono approvate dal Dipartimento.
+La legge edilizia, i piani dell'ordinamento base nonché regolamenti, per quanto facciano parte dell'ordinamento base, come anche le modifiche di questi atti normativi
+necessitano dell'approvazione del Governo ed entrano in vigore con il decreto
+d'approvazione. Modifiche conformemente all'articolo 48 capoverso 3 vengono approvate dal Dipartimento. *
 2
 L'approvazione viene rilasicata, se non vengono violate prescrizioni.
 3
@@ -788,7 +1240,7 @@ Art. 50
 1
 L'autorità di approvazione provvede al coordinamento contenutistico dell'approvazione con le eventuali autorizzazioni supplementari.
 2
-L'autorità di approvazione decide in merito a richieste per autorizzazioni supple mentari cantonali nel quadro del decreto di approvazione, anche se una decisione
+L'autorità di approvazione decide in merito a richieste per autorizzazioni supplementari cantonali nel quadro del decreto di approvazione, anche se una decisione
 unica contribuisce a migliorare il coordinamento, serve ad accelerare la procedura o
 se è stata concordata tra le parti.
 3
@@ -798,9 +1250,6 @@ una notifica contemporanea.
 4
 Il Governo disciplina ulteriori particolari sul coordinamento in un'ordinanza.
 
-18
-
-801.100
 4.3.3. Pianificazione di quartiere
 Art. 51
 
@@ -809,9 +1258,13 @@ Piano di quartiere
 1
 Il piano di quartiere disciplina nel dettaglio, nell'ambito dell'ordinamento base, la
 struttura e l'urbanizzazione delle zone edificabili con pianificazione consecutiva o di
-altri territori parziali della zona edificabile. Il territorio di pianificazione può ecce zionalmente essere esteso a fondi che si trovano al di fuori delle zone edificabili,
+altri territori parziali della zona edificabile. Il territorio di pianificazione può eccezionalmente essere esteso a fondi che si trovano al di fuori delle zone edificabili,
 qualora la pianinicazione lo richieda.
+27
+
+801.100
 2
+
 Il piano di quartiere è composto dalle disposizioni del piano di quartiere e, a seconda dello scopo, dal piano delle strutture di quartiere e dal piano di urbanizzazione di
 quartiere.
 3
@@ -824,9 +1277,9 @@ dell'urbanizzazione del quartiere, nonché in merito alla suddivisione delle spe
 pianificazione e urbanizzazione (chiave di riparto). Possono completare le prescrizioni edili dell'ordinamento base e fissare le tappe per l'esecuzione dell'urbanizzazione e della sovraedificazione del quartiere.
 2
 Il piano delle strutture di quartiere stabilisce l'inserimento di costruzioni e impianti
-e le superfici da mantenere libere. Può contenere disposizioni più ampie, segnata mente per quanto concerne le volumetrie, la loro utilizzazione e strutturazione.
+e le superfici da mantenere libere. Può contenere disposizioni più ampie, segnatamente per quanto concerne le volumetrie, la loro utilizzazione e strutturazione.
 3
-Il piano di urbanizzazione di quartiere stabilisce gli impianti necessari all'urbaniz zazione del quartiere. Esso può prescrivere degli impianti collettivi, come parchi
+Il piano di urbanizzazione di quartiere stabilisce gli impianti necessari all'urbanizzazione del quartiere. Esso può prescrivere degli impianti collettivi, come parchi
 giochi, impianti per il parcheggio e l'attrezzatura del quartiere.
 Art. 53
 Procedura
@@ -843,10 +1296,6 @@ La procedura di avvio viene meno per le pianificazioni di quartiere elaborate da
 privati (pianificazione di quartiere privata).
 4
 Dettagli concernenti la procedura sono disciplinati dal Governo tramite ordinanza.
-
-19
-
-801.100
 Art. 54
 Spese di pianificazione e di urbanizzazione
 1
@@ -857,7 +1306,11 @@ all'ammontare delle quote parti prevedibili per le spese di pianificazione ed ur
 3
 Per quanto riguarda l'obbligo dei tributi e la ripartizione delle spese di pianificazione e di urbanizzazione tra gli interessati al piano di quartiere, valgono per analogia le
 disposizioni sulla riscossione di contributi.
+28
+
+801.100
 4
+
 Dettagli concernenti la procedura per la determinazione e la riscossione delle quote
 parti delle spese sono disciplinati dal Governo tramite ordinanza.
 
@@ -871,9 +1324,9 @@ diverse.
 2
 Le linee di arretramento hanno la precedenza su tutte le altre prescrizioni di diritto
 pubblico sulla distanza. Stabiliscono il limite entro il quale è permesso edificare in
-superficie e nel sottosuolo. Edifici ed impianti esistenti nell'area di linee di arretra mento possono soltanto essere mantenuti.
+superficie e nel sottosuolo. Edifici ed impianti esistenti nell'area di linee di arretramento possono soltanto essere mantenuti.
 3
-Parti di edifici sporgenti come cornicioni di gronda, tettoie, scale esterne, bow-window, balconi aperti e simili possono sporgere oltre la linea di arretramento al massimo fino a 1,50 m, per linee di arretramento lungo impianti per il traffico solo a condizione che si trovino ad un'altezza minima di 3,0 m dal marciapiede e di 4,50 m dal
+Parti di edifici sporgenti come cornicioni di gronda, tettoie, scale esterne, bow-window, balconi aperti e simili possono sporgere oltre la linea di arretramento al massi mo fino a 1,50 m, per linee di arretramento lungo impianti per il traffico solo a condizione che si trovino ad un'altezza minima di 3,0 m dal marciapiede e di 4,50 m dal
 livello del campo stradale.
 4
 Restano riservate le prescrizioni sulle linee di arretramento in altri decreti cantonali.
@@ -883,10 +1336,6 @@ Linee di livello
 Le linee di livello determinano la quota degli impianti per il traffico pianificati.
 2
 Edifici ed impianti su fondi confinanti devono essere adeguati alle linee di livello.
-
-20
-
-801.100
 Art. 57
 Eccezioni, procedura
 1
@@ -904,12 +1353,15 @@ si orienta per analogia alle prescrizioni sulla procedura del piano di quartiere
 Le linee di arretramento dei comuni lungo strade cantonali vanno determinate in un
 piano dell'ordinamento base.
 
+29
+
+801.100
 4.4. URBANIZZAZIONE
 Art. 58
 In generale
 1
 I comuni pianificano nell'ambito delle loro competenze l'urbanizzazione di base,
-generale e particolare del loro territorio. Essi redigono compendi sullo stato della so vraedificazione, dell'urbanizzazione e dell'edificabilità.
+generale e particolare del loro territorio. Essi redigono compendi sullo stato della sovraedificazione, dell'urbanizzazione e dell'edificabilità.
 2
 L'urbanizzazione di base comprende la fornitura di un più vasto territorio contiguo
 con impianti di ordine superiore come strade principali, linee ferroviarie, centrali
@@ -918,7 +1370,7 @@ dei rifiuti.
 3
 Con urbanizzazione generale si intende la fornitura di un territorio da sovraedificare con i rami principali degli impianti di urbanizzazione, segnatamente condutture
 per l'approvvigionamento idrico, energetico e per le acque di scarico, nonché strade
-e sentieri che servono direttamente il territorio da urbanizzare. Essi collegano gli im pianti dell'urbanizzazione di base con quelli dell'urbanizzazione particolare.
+e sentieri che servono direttamente il territorio da urbanizzare. Essi collegano gli impianti dell'urbanizzazione di base con quelli dell'urbanizzazione particolare.
 4
 L'urbanizzazione particolare comprende l'allacciamento dei singoli fondi ai rami
 principali degli impianti di urbanizzazione, incluse le strade di quartiere pubbliche e
@@ -935,10 +1387,6 @@ programma di urbanizzazione. I comuni eseguono un'esposizione di partecipazione.
 3
 Il programma di urbanizzazione è vincolante per gli organi comunali incaricati dei
 compiti di pianificazione. Esso è pubblico e può essere visionato da chiunque.
-
-21
-
-801.100
 Art. 60
 
 Attuazione
@@ -949,7 +1397,12 @@ purché la Confederazione o il Cantone non siano responsabili dell'urbanizzazion
 2
 Nella legge edilizia i comuni possono autorizzare privati a provvedere autonomamente all'urbanizzazione del loro terreno secondo le direttive dei piani di urbanizzazione. Se più privati partecipano ad un'urbanizzazione e non riescono ad accordarsi
 sulla procedura o sulla ripartizione delle spese, decide la Sovrastanza comunale.
+
+30
+
+801.100
 3
+
 Secondo il diritto federale, la Sovrastanza comunale decide in merito a pretese di
 privati riguardo all'urbanizzazione privata o ad anticipi in caso di mancata urbanizzazione di zone edificabili nei termini previsti dall'ente pubblico. Se viene autorizzata un'urbanizzazione privata o un anticipo, la Sovrastanza comunale, nel corso
 dell'esecuzione degli impianti, attua una procedura contributiva e ripartisce le spese
@@ -975,22 +1428,21 @@ Art. 62
 Finanziamento
 1. Obbligo dei tributi
 1
-I comuni coprono i loro esborsi secondo l'articolo 60 mediante la riscossione di tri buti di urbanizzazione. Essi partecipano alle spese nella misura in cui sussistono un
+I comuni coprono i loro esborsi secondo l'articolo 60 mediante la riscossione di tributi di urbanizzazione. Essi partecipano alle spese nella misura in cui sussistono un
 interesse pubblico agli impianti o circostanze particolari.
 2
 Gli impianti per il traffico vengono finanziati mediante la riscossione di contributi,
-gli impianti di approvvigionamento e di smaltimento mediante contributi, rispettivamente tasse. I comuni determinano quali impianti di approvvigionamento e di smal timento vengono finanziati mediante contributi e quali mediante tasse.
-
-22
-
-801.100
+gli impianti di approvvigionamento e di smaltimento mediante contributi, rispettivamente tasse. I comuni determinano quali impianti di approvvigionamento e di smaltimento vengono finanziati mediante contributi e quali mediante tasse.
 3
-
 I tributi di urbanizzazione vanno di principio pagati dalle persone che traggono beneficio economico particolare dagli impianti pubblici o che li hanno utilizzati o li
 potrebbero utilizzare. La Sovrastanza comunale può esigere un'adeguata garanzia,
 qualora il pagamento di un tributo prevedibile risulti minacciato.
 4
 Per il finanziamento di impianti di urbanizzazione, eseguiti sulla base della legislazione sulle bonifiche fondiarie, valgono esclusivamente le disposizioni di detta legislazione.
+
+31
+
+801.100
 Art. 63
 2. Contributi
 1
@@ -1029,15 +1481,13 @@ Il Governo disciplina tramite ordinanza la procedura per la riscossione dei cont
 Art. 64
 3. Tasse
 1
-Vengono riscosse tasse a copertura delle spese per la costruzione, l'esercizio, la manutenzione e il rinnovo di impianti di approvvigionamento e di smaltimento.
+Vengono riscosse tasse a copertura delle spese per la costruzione, l'esercizio, la
+manutenzione e il rinnovo di impianti di approvvigionamento e di smaltimento.
 2
 I comuni stabiliscono in un atto normativo comunale quali tasse vengono riscosse.
 Definiscono la cerchia delle persone assoggettate, le basi di calcolo e le aliquote, e
 disciplinano la procedura di tassazione e riscossione delle tasse.
 
-23
-
-801.100
 4.5. RICOMPOSIZIONE PARTICELLARE
 Art. 65
 Scopo
@@ -1045,11 +1495,16 @@ Scopo
 Se l'emanazione di piani di utilizzazione o la realizzazione di un ordinamento di
 utilizzazione stabilito richiedono la rilottizzazione di fondi o la modifica dei confini
 di parcelle, vengono effettuate ricomposizioni particellari o rettifiche dei confini.
+
+32
+
+801.100
 2
+
 Ricomposizioni particellari e rettifiche dei confini possono essere attuate come
 procedimenti autonomi oppure in relazione ad una procedura del piano di utilizzazione.
 3
-Per raggruppamenti di terreni agricoli o forestali nonché per ricomposizioni particellari per strade nazionali o cantonali valgono le disposizioni procedurali della legi slazione sulle bonifiche fondiarie, rispettivamente della legislazione stradale.
+Per raggruppamenti di terreni agricoli o forestali nonché per ricomposizioni particellari per strade nazionali o cantonali valgono le disposizioni procedurali della legislazione sulle bonifiche fondiarie, rispettivamente della legislazione stradale.
 Art. 66
 Competenza, procedura
 1
@@ -1074,22 +1529,24 @@ la durata di due anni. Per l'emanazione e il prolungamento del bando di ricompos
 bando di ricomposizione va menzionato a registro fondiario con indicazione della
 sua durata.
 2
-Durante il bando di ricomposizione, senza il consenso dell'autorità competente, non
-possono essere emesse decisioni di diritto o di fatto riguardanti i fondi, che potreb bero compromettere o rendere più difficile la ricomposizione.
+Durante il bando di ricomposizione non possono essere emesse decisioni di diritto
+o di fatto riguardanti i fondi che potrebbero compromettere o rendere più difficile la
+ricomposizione. Le decisioni necessitano del consenso dell'autorità competente. *
 3
-Per la durata di una ricomposizione particellare all'ente responsabile della ricompo sizione spetta un diritto di prelazione su tutti i fondi del comprensorio, nella misura
+Per la durata di una ricomposizione particellare all'ente responsabile della ricomposizione spetta un diritto di prelazione su tutti i fondi del comprensorio, nella misura
 in cui il fondo venga utilizzato per adempiere ad una funzione pubblica.
-24
+
+33
 
 801.100
 Art. 68
 Rilievo del vecchio possesso, esposizione, opposizione
 1
-Per tutti i fondi situati nell'area della ricomposizione devono essere elaborati in
-base al registro fondiario, un piano di possesso e un elenco dei diritti reali, annotazioni e menzioni (inventario del possesso). Se la ricomposizione particellare avviene
-come ricomposizione del valore, i piani e gli elenchi vanno completati da una tabella
-di valutazione. I proprietari di fondi non iscritti nel registro fondiario devono fornire
-a proprie spese il certificato di proprietà.
+Per tutti i fondi situati nell'area della ricomposizione devono essere elaborati in ba se al registro fondiario, un piano di possesso e un elenco dei diritti reali, annotazioni
+e menzioni (inventario del possesso). Se la ricomposizione particellare avviene come
+ricomposizione del valore, i piani e gli elenchi vanno completati da una tabella di
+valutazione. I proprietari di fondi non iscritti nel registro fondiario devono fornire a
+proprie spese il certificato di proprietà.
 2
 L'autorità competente effettua una procedura di esposizione e una procedura
 d'opposizione. Se le opposizioni concernono il piano di possesso o l'inventario del
@@ -1100,8 +1557,8 @@ Al termine della procedura il vecchio possesso cresce in giudicato.
 Art. 69
 Deduzioni di terreno, nuova assegnazione
 1
-Dell'intera area della ricomposizione viene dedotto senza indennizzi il terreno ne cessario all'urbanizzazione, nonché agli impianti collettivi che servono principalmente ai bisogni dell'area della ricomposizione. La cessione di terreno o di diritti per
-scopi pubblici più ampi è disciplinata secondo le prescrizioni della legge sulle espropriazioni1), nella misura in cui non venga raggiunto un accordo.
+Dell'intera area della ricomposizione viene dedotto senza indennizzi il terreno necessario all'urbanizzazione, nonché agli impianti collettivi che servono principalmente ai bisogni dell'area della ricomposizione. La cessione di terreno o di diritti per
+scopi pubblici più ampi è disciplinata secondo le prescrizioni della legge sulle espropriazioni7), nella misura in cui non venga raggiunto un accordo.
 2
 La superficie rimanente dopo le deduzioni di terreno viene ripartita tra tutti i proprietari interessati, in proporzione al terreno concesso e in considerazione di tutti i
 vantaggi e gli svantaggi connessi al vecchio e al nuovo possesso. Maggiori e minori
@@ -1119,17 +1576,17 @@ registro fondiario, i diritti reali, le annotazioni e le menzioni e va preparata
 Ad eccezione dei diritti trasferiti o di diritti ricostituiti e dei diritti di pegno immo biliare, con l'acquisto della proprietà sui nuovi fondi assegnati decadono tutti i diritti
 reali limitati del vecchio possesso, nonché tutte le annotazioni e le menzioni.
 
-1)
+7)
+
+34
 
 CSC 803.100
-
-25
 
 801.100
 Art. 71
 Spese
 1
-Le spese per la ricomposizione particellare e la rettifica dei confini, compresi i costi di misurazione e di terminazione sono a carico degli interessati. Il comune conce de eccezionalmente sussidi, nel caso in cui le misure siano di interesse pubblico più
+Le spese per la ricomposizione particellare e la rettifica dei confini, compresi i co sti di misurazione e di terminazione sono a carico degli interessati. Il comune conce de eccezionalmente sussidi, nel caso in cui le misure siano di interesse pubblico più
 ampio.
 2
 Per quanto riguarda l'obbligo dei tributi e la ripartizione delle spese tra gli interessati, valgono per analogia le disposizioni sulla riscossione di contributi.
@@ -1144,7 +1601,7 @@ Edificabilità
 1
 Nuovi edifici, trasformazioni ed ampliamenti sostanziali vengono autorizzati unicamente nella misura in cui il fondo è edificabile.
 2
-Un fondo è considerato edificabile se per la sua forma e grandezza consente un'edi ficazione conforme alla zona e allo scopo; se il fondo è urbanizzato conformemente
+Un fondo è considerato edificabile se per la sua forma e grandezza consente un'edificazione conforme alla zona e allo scopo; se il fondo è urbanizzato conformemente
 alle prescrizioni per l'utilizzazione prevista oppure se l'urbanizzazione viene realizzata entro l'ultimazione del progetto di costruzione.
 
 5.2. STRUTTURAZIONE
@@ -1164,7 +1621,7 @@ causa di manutenzione insufficiente, l'autorità competente per l'autorizzazione
 obblighi entro il termine stabilito, in seguito a comminatoria l'autorità fa eseguire le
 necessarie misure da terzi a spese degli inadempienti.
 
-26
+35
 
 801.100
 Art. 74
@@ -1190,14 +1647,14 @@ Art. 75
 Distanze
 1. Edifici
 1
-Nella costruzione di edifici che superano il livello dell'originario terreno naturale,
-si deve osservare una distanza di 2,5 m dal confine del fondo vicino, se la legge edilizia del comune non prescrive distanze superiori.
+Nella costruzione di edifici che superano il livello del terreno determinante si deve
+osservare una distanza di 2,5 m dal confine rispetto a ogni fondo vicino, se la legge
+edilizia del comune non prescrive distanze superiori. *
 2
 Tra gli edifici si deve osservare una distanza 5,0 m, se la legge edilizia del comune
 non prescrive distanze superiori.
 3
-Parti di edifici sporgenti come cornicioni di gronda, tettoie, scale esterne, bow-window, balconi aperti, possono sporgere al massimo 1,0 m verso la distanza dal confine
-e dall'edificio. Se la parte sporgente dell'edificio forma verso l'esterno una parete,
+Parti di edifici sporgenti come cornicioni di gronda, tettoie, scale esterne, bow-window, balconi aperti, possono sporgere al massimo 1,0 m verso la distanza dal confine e dall'edificio. Se la parte sporgente dell'edificio forma verso l'esterno una parete,
 questa viene considerata parte della parete perimetrale dell'edificio.
 Art. 76
 2. Altre costruzioni ed impianti
@@ -1211,7 +1668,7 @@ eretti al confine, purché non siano più alti di 1,0 m. Qualora superino l'alte
 1,0 m, devono rispettare una distanza dal confine nella misura della loro maggiore
 altezza, tuttavia al massimo di 2,5 m.
 
-27
+36
 
 801.100
 3
@@ -1219,13 +1676,11 @@ altezza, tuttavia al massimo di 2,5 m.
 Per gli scavi va osservata una distanza dal confine di 0,5 m, misurata partendo dal
 bordo superiore della scarpata dello scavo. Se il fondo vicino viene assicurato me diante un muro di sostegno o misure edilizie paragonabili, non si dovrà osservare alcuna distanza dal confine.
 4
-Opere di cinta come steccati, muri e pareti di legno fino ad un'altezza di 1,5 m dal
-livello del suolo naturale possono essere posti al confine. Recinzioni più alte devono
-essere arretrate in misura della loro maggiore altezza, tuttavia al massimo di 2,5 m.
+Opere di cinta come steccati, muri e pareti di legno fino a un'altezza di 1,5 m a partire dal terreno determinante possono essere posti al confine. Recinzioni più alte devono essere arretrate in misura della loro maggiore altezza, tuttavia al massimo di
+2,5 m. *
 5
-Siepi possono essere piantate a 0,5 m dal confine, purché vengano ogni anno tagliate fino al confine e fino ad un'altezza di 1,5 m dal suolo naturale. Siepi più alte
-devono essere arretrate in misura della loro maggiore altezza, tuttavia al massimo di
-2,5 m.
+Siepi possono essere poste al confine rispettando una distanza di 0,5 m, qualora
+vengano ogni anno tosate fino al confine e fino a un'altezza di 1,5 m a partire dal ter reno determinante. Siepi più alte devono essere arretrate in misura della loro maggiore altezza, tuttavia al massimo di 2,5 m. *
 Art. 77
 3. Distanze inferiori, riserve
 1
@@ -1240,20 +1695,15 @@ Restano riservate prescrizioni sulle distanze in altri decreti cantonali, distan
 base della legislazione in materia di protezione della natura nonché distanze dalle
 strade stabilite dai comuni.
 Art. 78
-Distanza dalle acque, distanza dal bosco
+Distanza dal bosco *
 1
-Per le costruzioni e gli impianti vanno osservate le linee di distanza dalle acque sta bilite dall'ordinamento base.
+…*
 2
-Dove le linee di distanza dalle acque sono assenti vale, all'interno della zona edificabile una distanza dalle acque di 10 m e al di fuori della zona edificabile una distanza di almeno 20 m, misurata a partire dalla linea d'intersezione tra il livello medio estivo dell'acqua e la scarpata di sponda. In presenza di circostanze particolari,
-segnatamente in caso di modifiche a costruzioni ed impianti esistenti, l'autorità competente per l'autorizzazione, sentita l'autorità cantonale specializzata, può concedere
-eccezioni a queste distanze, se non vi si oppongono interessi pubblici preponderanti.
+…*
 3
 La distanza di costruzioni ed impianti dal bosco si conforma alla legislazione cantonale sulle foreste. Le linee di distanza dal bosco, stabilite nell'ordinamento base,
 hanno la precedenza sulla distanza dal bosco secondo la legislazione sulle foreste.
 
-28
-
-801.100
 5.4. SICUREZZA E SALUTE
 Art. 79
 In generale
@@ -1261,7 +1711,12 @@ In generale
 Edifici ed impianti devono corrispondere alle disposizioni di polizia sanitaria, del
 fuoco e dell'artigianato, nonché alle prescrizioni della legislazione sul lavoro,
 sull'energia, sulla protezione delle acque e sulla protezione dell'ambiente.
+
+37
+
+801.100
 2
+
 Edifici ed impianti devono soddisfare le regole riconosciute della tecnologia delle
 costruzioni e non devono costituire una minaccia per persone, animali e cose né durante la costruzione né durante la loro esistenza e il loro utilizzo.
 3
@@ -1275,13 +1730,21 @@ le misure da terzi a spese degli inadempienti.
 Art. 80
 Edificazione adatta ai disabili
 1
-Edifici ed impianti pubblici, edifici con più di otto unità abitative, nonché edifici ed
-impianti con più di 50 posti di lavoro, devono essere configurati secondo le norme
-specialistiche riconosciute, in modo tale che siano accessibili anche ai disabili. Gli
-edifici e gli impianti pubblici devono inoltre poter essere utilizzati da disabili.
+Edifici e impianti pubblici nuovi nonché edifici e impianti nuovi con più di 50 po sti di lavoro devono essere configurati secondo le norme specialistiche riconosciute,
+in modo tale che siano accessibili anche ai disabili. Gli edifici e gli impianti pubblici
+devono inoltre poter essere utilizzati da disabili. *
+1bis
+Edifici nuovi con più di quattro abitazioni devono essere configurati secondo le
+norme specialistiche riconosciute in modo tale che le singole abitazioni siano accessibili senza ostacoli e all'interno corrispondano ai requisiti posti dalla costruzione di
+abitazioni adattabili. Nel caso di edifici nuovi con cinque fino a otto abitazioni è sufficiente che almeno su un piano le abitazioni siano accessibili senza ostacoli e
+l'accesso alle altre abitazioni sia adattabile. *
 2
-Le esigenze secondo il capoverso 1 sono da soddisfare anche in caso di rinnova menti ai sensi del diritto federale in materia, qualora non vi si oppongano interessi
-pubblici preponderanti o le spese per l'adeguamento non risultino sproporzionate.
+I requisiti secondo il capoverso 1 e il capoverso 1bis sono da soddisfare anche in caso di rinnovamenti ai sensi del diritto federale in materia, qualora non vi si oppongano interessi pubblici preponderanti o le spese per l'adeguamento non risultino sproporzionate; per rinnovamenti di case d'abitazione valgono le seguenti eccezioni: *
+1. * in sede di rinnovamento di case d'abitazione con un numero di abitazioni pari
+o inferiore a otto il requisito dell'accessibilità senza ostacoli deve essere adempiuto solo se i comuni lo prevendono nella legge edilizia;
+2. * in sede di rinnovamento di case d'abitazione i requisiti posti dalla costruzione
+di abitazioni adattabili devono essere adempiuti solo se i comuni lo prevedono
+nella legge edilizia, indipendentemente dal numero di abitazioni.
 3
 L'esame di domande di costruzione riguardo alla loro conformità con le direttive
 relative all’edificazione adatta ai disabili compete all'autorità edilizia comunale. A
@@ -1290,6 +1753,9 @@ tale scopo essa può avvalersi di un consulente esperto in materia.
 L'autorità edilizia comunale comunica alle organizzazioni d'aiuto ai disabili aventi
 diritto di ricorso il momento dell'esposizione pubblica delle domande di costruzione.
 
+38
+
+801.100
 5.5. STATO DI PROPRIETÀ ED ECCEZIONI ALL'INTERNO
 DELLE ZONE EDIFICABILI
 Art. 81
@@ -1298,16 +1764,12 @@ Stato di proprietà
 1. Rinnovi, trasformazioni
 1
 Edifici ed impianti costruiti a norma di legge, che non soddisfano più le prescrizio ni in vigore, possono essere mantenuti e rinnovati.
-29
-
-801.100
 2
-
 Tali edifici ed impianti possono inoltre essere trasformati, moderatamente ampliati
-o modificati nella loro utilizzazione, se con ciò non viene aumentata la differenza ri spetto alle prescrizioni in vigore e se non vi si oppongono interessi pubblici preponderanti o interessi dei vicini.
+o modificati nella loro utilizzazione, se con ciò non viene aumentata la differenza rispetto alle prescrizioni in vigore e se non vi si oppongono interessi pubblici preponderanti o interessi dei vicini.
 3
 Nella legge edilizia i comuni possono dichiarare ammessa anche la ricostruzione
-dopo distruzione o demolizione senza rispettare le prescrizioni vigenti dell'edifica zione normativa (diritto di ricostruzione). Essi disciplinano i particolari tenendo conto degli interessi pubblici e dei vicini.
+dopo distruzione o demolizione senza rispettare le prescrizioni vigenti dell'edificazione normativa (diritto di ricostruzione). Essi disciplinano i particolari tenendo conto degli interessi pubblici e dei vicini.
 4
 Restano riservati particolari obblighi legali di adeguamento o di risanamento, nonché regolamentazioni particolari del diritto federale o cantonale sull'applicazione di
 nuove prescrizioni ad edifici ed impianti esistenti.
@@ -1320,8 +1782,8 @@ pubblici e privati preponderanti.
 L'autorizzazione d'eccezione può essere subordinata alla condizione che il proprietario del fondo si impegni, con una dichiarazione di garanzia, a ripristinare su richiesta dell'autorità competente lo stato legale. In questo caso i dispendi che aumentano
 il valore, in sede di successiva espropriazione, non saranno indennizzati.
 3
-Qualora su edifici o impianti esistenti vengano autorizzati isolamenti esterni, è permesso scostarsi dall'altezza dell'edificio e del colmo, dalla lunghezza dell'edificio,
-dagli indici di sfruttamento, dalle distanze dal confine e dagli edifici, nonché dalle linee di arretramento in misura dello spessore dell'isolamento esterno.
+Qualora su edifici o impianti esistenti vengano autorizzati isolamenti esterni, è permesso scostarsi dall'altezza complessiva e della facciata, dalla lunghezza dell'edificio, dagli indici di utilizzazione, dalle distanze dal confine e dagli edifici, nonché
+dalle linee di arretramento in misura dello spessore dell'isolamento esterno. *
 
 5.6. ECCEZIONI PER EDIFICI ED IMPIANTI AL DI FUORI
 DELLE ZONE EDIFICABILI
@@ -1331,22 +1793,22 @@ In generale
 Al di fuori delle zone edificabili l'ammissibilità di progetti di costruzione non conformi alla zona è disciplinata secondo il diritto federale.
 2
 La modifica dell'utilizzazione di costruzioni d'abitazione agricole per scopi abitativi estranei all'agricoltura viene autorizzata nel quadro del diritto federale.
+39
+
+801.100
 3
+
 La destinazione integrale ad altro scopo di edifici e impianti riconosciuti degni di
 protezione viene autorizzata nel quadro del diritto federale, se gli edifici e impianti
 sono stati posti sotto protezione nell'ordinamento base o dall'autorità competente secondo la legislazione cantonale sulla protezione della natura e del patrimonio culturale.
 4
 Restano riservate regolamentazioni divergenti del piano delle utilizzazioni.
-
-30
-
-801.100
 Art. 84
 Edifici che caratterizzano il paesaggio
 1
-La modifica dell'utilizzazione di edifici che caratterizzano il paesaggio viene auto rizzata nel quadro del diritto federale, se
+La modifica dell'utilizzazione di edifici che caratterizzano il paesaggio viene autorizzata nel quadro del diritto federale, se
 1.
-nell'ordinamento base il comune ha posto sotto protezione e definito modifica bili nell'utilizzazione gli edifici insieme al paesaggio, secondo le direttive del
+nell'ordinamento base il comune ha posto sotto protezione e definito modificabili nell'utilizzazione gli edifici insieme al paesaggio, secondo le direttive del
 piano direttore cantonale;
 2.
 nell'ordinamento base è garantito che il paesaggio, dopo la messa sotto protezione, venga sfruttato a lungo termine;
@@ -1376,16 +1838,17 @@ o la legislazione speciale non stabiliscano diversamente.
 La Sovrastanza comunale è competente per disposizioni e decisioni dei comuni,
 nella misura in cui la presente legge, la legislazione speciale o il diritto comunale
 non stabiliscano un'altra autorità comunale (autorità edilizia comunale).
+40
+
+801.100
 3
+
 I comuni organizzano le costruzioni in modo tale da garantire un'esecuzione competente, efficace, entro i termini e coordinata.
 4
 I comuni perseguono l'obiettivo di una collaborazione intercomunale, segnatamente
 attraverso la formazione di Uffici tecnici comuni, nonché tramite la definizione di
 esperti comuni o di organi specializzati con funzione consultiva in questioni di strutturazione e in altre questioni di diritto edilizio, ambientale ed energetico.
 
-31
-
-801.100
 6.2. AUTORIZZAZIONI
 Art. 86
 Licenza edilizia
@@ -1396,38 +1859,40 @@ altri scopi di fondi, nella misura in cui vi siano da attendersi conseguenze ril
 sull'ordinamento di utilizzazione.
 2
 Progetti di costruzione limitati nel tempo, nonché quelli che non toccano né interessi pubblici, né interessi privati, non sono sottoposti all'obbligo di licenza edilizia.
-Il Governo stabilisce tramite ordinanza quali progetti di costruzione non necessitano
-di una licenza edilizia. Esso dispone la stessa regolamentazione per edifici ed im pianti all'interno e al di fuori delle zone edificabili, qualora lo permetta la legislazione federale.
+Il Governo stabilisce mediante ordinanza quali progetti edilizi non necessitano di
+una licenza edilizia e stabilisce per questi un obbligo di annuncio. Esso dispone la
+stessa regolamentazione per edifici e impianti all'interno e al di fuori delle zone edificabili, qualora lo permetta la legislazione federale. *
 3
-I comuni hanno la facoltà di sottoporre all'obbligo di notifica progetti di costruzione non sottoposti all'obbligo di licenza edilizia nella legge edilizia.
+I comuni hanno la facoltà di sottoporre alla procedura semplificata per il rilascio
+della licenza edilizia progetti di costruzione non sottoposti all'obbligo di licenza edilizia nella legge edilizia. *
 4
 Restano riservate disposizioni divergenti federali o cantonali per progetti di costruzione che non sottostanno alla sovranità comunale in materia di licenza edilizia.
 Art. 87
 Permesso EFZ, autorità EFZ
 1
-Edifici ed impianti al di fuori delle zone edificabili (EFZ) richiedono, oltre alla li cenza edilizia, un permesso cantonale (permesso EFZ).
+Edifici ed impianti al di fuori delle zone edificabili (EFZ) richiedono, oltre alla licenza edilizia, un permesso cantonale (permesso EFZ).
 2
-La competenza per decisioni su progetti di costruzione al di fuori delle zone edifi cabili spetta al Dipartimento (autorità EFZ). Tramite ordinanza il Governo può delegare interamente o parzialmente la competenza ad un'altra autorità cantonale.
+La competenza per decisioni su progetti di costruzione al di fuori delle zone edificabili spetta al Dipartimento (autorità EFZ). Tramite ordinanza il Governo può delegare interamente o parzialmente la competenza ad un'altra autorità cantonale.
 3
-L'autorità edilizia comunale trasmette al Servizio, con una domanda motivata di rilascio del permesso EFZ, le domande per progetti di costruzione al di fuori delle
-zone edificabili (domanda EFZ), per i quali ritiene soddisfatti i presupposti per una
-licenza edilizia ed un permesso EFZ. Altrimenti respinge la domanda.
+L'autorità edilizia comunale trasmette al Servizio, con una domanda motivata di rilascio del permesso EFZ, le domande per progetti di costruzione al di fuori delle zone edificabili (domanda EFZ), per i quali ritiene soddisfatti i presupposti per una li cenza edilizia ed un permesso EFZ. Altrimenti respinge la domanda.
 4
 Se l'autorità EFZ rilascia il permesso EFZ, ciò viene comunicato dall'autorità edili zia comunale contemporaneamente al rilascio della licenza edilizia. In tal caso la licenza edilizia può essere impugnata direttamente al Tribunale amministrativo a prescindere da eventuali rimedi giuridici comunali.
+
+41
+
+801.100
 5
+
 Se l'autorità EFZ rifiuta il permesso EFZ, comunica la decisione negativa EFZ di rettamente agli istanti, con ciò la domanda di costruzione viene considerata respinta.
 L'autorità edilizia comunale rilascia un decreto sulle spese separato, per quanto attiene alle spese di procedura del comune.
 6
-Edifici ed impianti esentati dal Governo tramite ordinanza dall'obbligo della licenza edilizia non necessitano di alcun permesso EFZ, anche se i comuni li assoggettano alla procedura di notifica.
-
-32
-
-801.100
+Edifici e impianti esonerati dal Governo tramite ordinanza dall'obbligo della licenza edilizia non necessitano di alcun permesso EFZ, nemmeno se i comuni li hanno
+sottoposti alla procedura semplificata per il rilascio della licenza edilizia. *
 Art. 88
 Coordinamento delle autorizzazioni supplementari
 1
 Se progetti di costruzione richiedono, oltre alla licenza edilizia e ad un eventuale
-permesso EFZ, altre autorizzazioni, autorizzazioni d'eccezione, permessi o l'appro vazione di altre autorità (autorizzazioni supplementari) e se le autorizzazioni sono
+permesso EFZ, altre autorizzazioni, autorizzazioni d'eccezione, permessi o l'approvazione di altre autorità (autorizzazioni supplementari) e se le autorizzazioni sono
 collegate tra loro in modo così stretto da non poter essere rilasciate separatamente e
 indipendentemente l'una dalle altre, bensì devono essere accordate tra loro dal punto
 di vista del contenuto, vengono coordinate le procedure e le decisioni nella procedura per il rilascio della licenza edilizia e nella procedura EFZ.
@@ -1452,7 +1917,12 @@ Disposizioni accessorie
 1
 Se difetti di contenuto o formali del progetto di costruzione possono essere eliminati senza particolari difficoltà oppure se si impongono disposizioni per la creazione
 o il mantenimento dello stato legale, alla licenza vanno associate adeguate disposizioni accessorie (oneri, condizioni, scadenze).
+
+42
+
+801.100
 2
+
 Disposizioni accessorie con un'efficacia temporale più lunga o di notevole importanza sono da menzionare nel registro fondiario prima dell'inizio dei lavori a spese
 di chi ha inoltrato la domanda di costruzione. L'Ufficio del registro fondiario attesta
 l'avvenuta menzione all'autorità di notifica.
@@ -1460,19 +1930,17 @@ l'avvenuta menzione all'autorità di notifica.
 Può essere pretesa una garanzia per la corretta attuazione di disposizioni accessorie
 che si trovano in relazione immediata con l'esecuzione dei lavori. Essa va di regola
 fornita prima dell'inizio dei lavori.
-
-33
-
-801.100
 Art. 91
 
 Inizio dei lavori, estinzione della licenza edilizia, conclusione dei lavori
 1
-Progetti di costruzione possono essere iniziati non appena la licenza edilizia è accordata per iscritto. Restano riservate prescrizioni diverse in una procedura d'impu gnazione.
+Progetti di costruzione possono essere iniziati non appena la licenza edilizia è accordata per iscritto. Restano riservate prescrizioni diverse in una procedura d'impugnazione.
 2
 Licenze edilizie e permessi EFZ si estinguono, qualora i lavori di costruzione non
-siano stati avviati entro un anno a decorrere dalla data d'inizio ammissibile dei lavori. Progetti di costruzione devono essere conclusi entro due anni dall'inizio dei lavori. L'autorità competente per l'autorizzazione può, su richiesta motivata, prolungare
-adeguatamente questi termini.
+siano stati avviati entro due anni a decorrere dal passaggio in giudicato della licenza
+edilizia o del permesso EFZ o qualora il progetto di costruzione non sia stato ultimato entro tre anni dall'inizio dei lavori. L'autorità competente per l'autorizzazione può,
+su richiesta motivata, prolungare questi termini in maniera adeguata e comunica una
+proroga anche a eventuali opponenti. *
 3
 Se un progetto di costruzione non viene portato a compimento, gli elementi della
 costruzione che non sono stati completati vanno eliminati e va ripristinato lo stato
@@ -1484,11 +1952,20 @@ Domande di costruzione, domande EFZ e domande per autorizzazioni supplementari c
 2
 I comuni si occupano della procedura di esposizione. Durante l'esposizione pubblica è possibile sollevare opposizione scritta e motivata presso il comune. Per la legittimazione ad opporsi valgono per analogia le condizioni per il ricorso di pianificazione al Governo.
 3
-Il Governo disciplina tramite ordinanza la procedura per il rilascio della licenza
-edilizia e la procedura EFZ. Il Governo stabilisce una procedura di notifica per progetti di costruzione che concernono solo insignificanti interessi pubblici e privati.
+Il Governo disciplina mediante ordinanza la procedura ordinaria per il rilascio della
+licenza edilizia e la procedura EFZ. Il Governo stabilisce una procedura semplificata
+per il rilascio della licenza edilizia per progetti di costruzione che concernono solo
+insignificanti interessi pubblici e privati. *
+3bis
+Il Governo rende possibile la procedura elettronica per il rilascio della licenza
+edilizia ed emana le prescrizioni necessarie a tal fine mediante ordinanza. *
 4
 Nella legge edilizia i comuni emanano all'occorrenza disposizioni complementari.
+Essi possono introdurre un obbligo di annuncio e regolare le corrispondenti modalità. *
 
+43
+
+801.100
 6.3. COMPETENZA, RIPRISTINO, PENA
 Art. 93
 Competenza, responsabilità
@@ -1500,10 +1977,6 @@ persone incaricate della progettazione e dell'esecuzione di progetti di costruzi
 2
 Autorizzando e controllando edifici ed impianti, il Cantone ed i comuni non assumono alcuna responsabilità per la costruzione, la stabilità, l'idoneità del materiale e
 la sicurezza degli edifici ed impianti realizzati.
-
-34
-
-801.100
 Art. 94
 Ripristino dello stato di legalità
 1
@@ -1525,12 +1998,19 @@ una decisione che tollera lo stato illegale (decisione di tolleranza).
 Art. 95
 Multa
 1
-Chi viola la presente legge oppure decreti o decisioni del Cantone basati su di essa,
-viene punito con una multa da 200 a 40 000 franchi. Nei casi particolarmente gravi,
-in particolare se l'infrazione avviene a scopo di lucro, l'autorità competente non è
-vincolata ad attenersi a questo limite massimo. I guadagni illeciti vengono confiscati
-secondo le disposizioni del Codice penale svizzero 1).
+Chi viola la presente legge oppure decreti o decisioni basati su di essa emanati dal
+Cantone o dai comuni viene punito con una multa da 200 a 40 000 franchi. Nei casi
+particolarmente gravi, in particolare se l'infrazione avviene a scopo di lucro, l'autorità competente non è vincolata ad attenersi a questo limite massimo. I guadagni illeciti vengono confiscati secondo le disposizioni del Codice penale svizzero8).
+
+8)
+
+44
+
+RS 3110
+
+801.100
 2
+
 È punibile l'infrazione intenzionale o dovuta a negligenza, commessa dalle persone
 competenti ai sensi dell'articolo 93. Al posto di una persona giuridica, di una società
 in nome collettivo o in accomandita, di una società unipersonale o di una comunità
@@ -1543,13 +2023,6 @@ stato legale viene ordinato dall'autorità EFZ, la punizione compete a quest'ult
 La punibilità cade in prescrizione dopo cinque anni dalla conclusione dell'azione
 punibile. La prescrizione assoluta subentra dopo dieci anni. La pena per un'infrazione cade in prescrizione dopo cinque anni.
 
-1)
-
-RS 3110
-
-35
-
-801.100
 6.4. SPESE DI PROCEDURA
 Art. 96
 Spese di procedura
@@ -1559,8 +2032,8 @@ nonché spese del registro fondiario.
 2
 Deve assumersi le spese chi le ha provocate con domande di ogni tipo o con il suo
 comportamento. Le spese risultanti dall'evasione di opposizioni vanno a carico
-dell'opponente, se l'opposizione viene respinta o non si entra in merito della stessa.
-In tal caso gli opponenti possono inoltre venire obbligati a versare agli istanti ripetibili adeguate.
+dell'opponente, se l'opposizione è palesemente inammissibile o palesemente infondata. In tal caso gli opponenti possono inoltre venire obbligati a versare agli istanti
+ripetibili adeguate. *
 3
 I comuni disciplinano il computo e la riscossione di tasse in un'ordinanza sulle tasse.
 4
@@ -1579,7 +2052,12 @@ Espropriazione formale
 Con l'approvazione dell'ordinamento base al comune è concesso il diritto di espropriazione per
 1.
 zone per edifici ed impianti pubblici;
+
+45
+
+801.100
 2.
+
 superfici o parti di superfici in altre zone edificabile per edifici e impianti pubblici o che servono a interessi pubblici;
 3.
 strade e sentieri progettati e previsti per l'espropriazione in esso stabiliti.
@@ -1592,14 +2070,9 @@ Se il Comune, o un ente da esso autorizzato, vuole esercitare il diritto di espr
 e l'indennizzo offerto. Allo stesso modo anche gli interessati possono richiedere al
 Comune, tramite notifica scritta della loro offerta, che esso esercita il diritto di
 espropriazione.
-
-36
-
-801.100
 4
-
 Qualora le parti non trovino un accordo sull'ammontare dell'indennizzo, ognuna
-delle parti può richiedere lo svolgimento di una procedura di stima alla Commissione d'espropriazione competente. Per il resto valgono le disposizioni della legislazio ne cantonale sulle espropriazioni.
+delle parti può richiedere lo svolgimento di una procedura di stima alla Commissione d'espropriazione competente. Per il resto valgono le disposizioni della legislazione cantonale sulle espropriazioni.
 Art. 98
 Espropriazione materiale
 1
@@ -1618,10 +2091,17 @@ Qualora l'ente pubblico contesti l'obbligo d'indennizzo o le parti non riescano 
 accordarsi sull'ammontare dell'indennizzo, la richiesta d'indennizzo può essere fatta
 valere, secondo le disposizioni della legislazione cantonale sulle espropriazioni,
 presso la Commissione d'espropriazione competente.
+4bis
+La commissione di espropriazione che si trova a valutare richieste di indennizzo
+in seguito a pianificazioni di dezonamento volte a ridurre zone edificabili sovradimensionate dà l'opportunità al Cantone di partecipare alla procedura in veste di par te. Al Cantone spetta il diritto di ricorso. *
 5
 Se l'indennizzo da versare ammonta a più di due terzi del valore che si dovrebbe
 pagare per il fondo in caso di un'espropriazione formale, entrambe le parti possono
 pretendere l'espropriazione formale.
+
+46
+
+801.100
 Art. 99
 
 Rinuncia all'espropriazione risp. alla restrizione del diritto di proprietà, rimborso, prescrizione
@@ -1631,14 +2111,11 @@ viene annullata entro due anni.
 2
 Se una restrizione del diritto di proprietà per la quale è stato versato un indennizzo,
 viene in seguito sospesa o se ne decade l'effetto simile all'espropriazione, il comune
-ha diritto ad un rimborso adeguato da parte del relativo proprietario del fondo. Controversie riguardo al diritto al rimborso vengono decise dalla Commissione d'espropriazione competente. Il comune fa iscrivere nel registro fondiario il diritto al rim borso, al momento del versamento dell'indennizzo.
+ha diritto ad un rimborso adeguato da parte del relativo proprietario del fondo. Controversie riguardo al diritto al rimborso vengono decise dalla Commissione d'espropriazione competente. Il comune fa iscrivere nel registro fondiario il diritto al rimborso, al momento del versamento dell'indennizzo.
 3
 Diritti d'indennizzo in seguito ad espropriazione materiale, nonché diritti al rimborso ai sensi del capoverso 2 cadono in prescrizione cinque anni dopo l'entrata in vigore della restrizione del diritto di proprietà rispettivamente dalla sua soppressione o
 cessazione.
 
-37
-
-801.100
 8. Tutela giuridica
 Art. 100
 Autorizzazioni supplementari
@@ -1650,7 +2127,7 @@ per domande per autorizzazioni supplementari che vanno esposte contemporaneament
 Se autorizzazioni supplementari vengono rese pubbliche insieme a decisioni, decreti o risoluzioni che sono sottoposte a ricorso presso il Tribunale amministrativo, il
 rimedio legale del ricorso vale anche per un'eventuale impugnazione dell'autorizzazione supplementare. *
 Art. 101
-Ricorso di pianificazione
+Ricorso di pianificazione 1. In generale *
 1
 Le decisioni dei comuni relative all'emanazione dell'ordinamento base, nonché decisioni della Sovrastanza comunale relative all'emanazione o al prolungamento di
 zone di pianificazione possono essere impugnate entro 30 giorni dalla comunicazione pubblica con ricorso di pianificazione territoriale presso il Governo.
@@ -1660,8 +2137,30 @@ Sono legittimate ad inoltrare ricorso le persone che hanno un proprio interesse 
 Il Governo ha la piena facoltà di verifica. Se nella decisione di ricorso sospende
 l'emanazione o parti di essa, esso decide autonomamente oppure rinvia la materia al
 comune per una nuova decisione.
+3bis
+Il Dipartimento istruente emana decisioni di stralcio. *
+
+47
+
+801.100
 4
+
 …*
+
+Art. 101a * 2. Rinuncia alla motivazione della decisione
+1
+La decisione su ricorso può essere comunicata alle parti con una breve motivazione. Ogni parte può richiedere per iscritto una decisione interamente motivata entro
+30 giorni dalla comunicazione della stessa. Se entro tale termine nessuna delle parti
+richiede una motivazione, la sentenza cresce in giudicato.
+2
+Le parti devono essere rese attente alla possibilità di richiedere la motivazione della
+decisione e alle conseguenze giuridiche.
+3
+Se una parte richiede una motivazione, la sentenza viene motivata per iscritto e comunicata per intero alle parti. I termini d'impugnazione decorrono dal momento di
+questo recapito.
+4
+In caso di rinuncia a una decisione interamente motivata viene riscossa una tassa di
+Stato adeguatamente ridotta.
 Art. 102 *
 
 Ricorso
@@ -1679,11 +2178,7 @@ Art. 103
 Decisioni di autorità cantonali che si basano sulla presente legge o su atti normativi
 fondati su quest'ultima e che secondo esplicita regolamentazione non possono essere
 impugnate presso il Governo, sono soggette a ricorso presso il Tribunale amministrativo. *
-38
-
-801.100
 2
-
 Decisioni sull'emanazione o sulla proroga di zone di pianificazione cantonali,
 sull'approvazione di modifiche di piani secondo l'articolo 48 capoverso 3, nonché
 decisioni EFZ possono essere impugnate anche da parte dei comuni.
@@ -1694,13 +2189,21 @@ Le organizzazioni ambientaliste aventi diritto di ricorso secondo il diritto fed
 partecipano a procedure per il rilascio della licenza edilizia per progetti di costruzione all'interno delle zone edificabili, nonché per pianificazioni che non necessitano di
 un'approvazione cantonale, sollevando opposizione nel corso della procedura di
 esposizione.
+48
+
+801.100
 2
+
 Nelle procedure per il rilascio della licenza edilizia per progetti di costruzione al di
-fuori delle zone edificabili, nonché per pianificazioni che necessitano di un'approva zione cantonale, le organizzazioni annunciano al Servizio la partecipazione alla procedura durante l'esposizione dell'opposizione o del ricorso, qualora abbiano diritto di
+fuori delle zone edificabili, nonché per pianificazioni che necessitano di un'approvazione cantonale, le organizzazioni annunciano al Servizio la partecipazione alla procedura durante l'esposizione dell'opposizione o del ricorso, qualora abbiano diritto di
 inoltrare ricorso e ne vogliano far uso. Il Servizio assicura all'organizzazione la possibilità di prendere visione degli atti e le concede la possibilità di prendere posizione, entro un termine da esso stabilito, in merito al progetto di costruzione o alla pianificazione. Se viene inoltrata una presa di posizione, le decisione viene comunicata
 anche all'organizzazione partecipante alla procedura. Se nel corso della procedura
 d'esposizione non avviene alcun annuncio o se nella procedura seguente si rinuncia
 ad una presa di posizione, il diritto di ricorso viene considerato decaduto.
+3
+Il Governo disciplina ulteriori dettagli tramite ordinanza. I termini sono perentori.
+Per il resto, riguardo ai termini la legislazione sulla giustizia amministrativa vale per
+analogia. *
 
 9. Disposizioni finali
 Art. 105
@@ -1709,27 +2212,15 @@ Esecuzione
 Il Governo emana tramite ordinanza le disposizioni previste nella presente legge.
 Se necessario può anche emanare altre prescrizioni necessarie all'esecuzione.
 2
-Il diritto di ricorso del Cantone ai sensi della legge federale sulla pianificazione territoriale1) compete al Governo. Il Tribunale amministrativo offre al Dipartimento la
+Il diritto di ricorso del Cantone ai sensi della legge federale sulla pianificazione territoriale9) compete al Governo. Il Tribunale amministrativo offre al Dipartimento la
 possibilità di partecipare alla procedura per quanto riguarda edifici ed impianti al di
 fuori delle zone edificabili e l'espropriazione materiale.
 Art. 106
 Abrogazione e modifica del diritto previgente
 1
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla pianifica zione territoriale del Canton Grigione del 20 maggio 19732).
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla pianificazione territoriale del Canton Grigione del 20 maggio 197310).
 2
-Con l'entrata in vigore della presente legge, le seguenti emanazioni vengono modificate come segue:3)
-
-1)
-2)
-3)
-
-RS 700
-AGS 1973, 304 e AGS 1987, 1932
-Le modifiche del diritto previgente non vengono indicate.
-
-39
-
-801.100
+Con l'entrata in vigore della presente legge, le seguenti emanazioni vengono modificate come segue:11)
 Art. 107
 
 Disposizioni transitorie
@@ -1737,7 +2228,20 @@ Disposizioni transitorie
 1
 Le pianificazioni locali esistenti rimangono in vigore fino all'adeguamento alla presente legge, nella misura in cui il capoverso 2 non stabilisca diversamente. L'adeguamento deve avvenire in occasione del prossimo riesame della pianificazione locale,
 tuttavia entro 15 anni. Il Governo può prolungare adeguatamente questo termine.
+
+9)
+
+RS 700
+AGS 1973, 304 e AGS 1987, 1932
+11)
+Le modifiche del diritto previgente non vengono indicate.
+10)
+
+49
+
+801.100
 2
+
 Disposizioni direttamente applicabili della presente legge hanno la precedenza su
 prescrizioni comunali divergenti. Sono considerati direttamente applicabili:
 1.
@@ -1745,8 +2249,7 @@ le disposizioni sulle procedure e le competenze (articolo 5);
 2.
 la prescrizione di azzonamento per le zone per spazi verdi (articolo 30): essa
 trova applicazione nelle zone verdi secondo l'articolo 28 LPTC 73 che si trovano all'interno del territorio in larga misura sopraedificato;
-3.
-la prescrizione di azzonamento per le zone di pericolo (articolo 38);
+3. * la prescrizione di azzonamento per le zone di pericolo (articolo 38) e la prescrizione di azzonamento per zone con spazi riservati alle acque (articolo 37a);
 4.
 la prescrizione di azzonamento per le zone di futura utilizzazione edilizia (articolo 40): essa trova applicazione nelle aree attribuite dai comuni alla seconda tappa di utilizzazione per ridurre zone edificabili troppo grandi;
 5.
@@ -1756,8 +2259,9 @@ il diritto edilizio formale (articoli 85 – 96).
 Laddove la presente legge ammette prescrizioni comunali complementari o divergenti, continua ad essere applicato il diritto comunale esistente. Restano inoltre riservate prescrizioni in genere più severe dei comuni.
 3
 La facoltà dei comuni secondo l'articolo 86 capoverso 3 di sottoporre progetti di
-costruzione che non sottostanno all'obbligo di licenza edilizia all'obbligo di notifica
-può essere assunta in via provvisoria dalle Sovrastanze comunali fino all'adeguamento della legge edilizia. Le relative disposizioni devono essere fissate in un'ordinanza e pubblicate.
+costruzione che non sottostanno all'obbligo di licenza edilizia alla procedura semplificata per il rilascio della licenza edilizia può essere assunta in via provvisoria dai
+municipi fino all'adeguamento della legge edilizia. Le relative disposizioni devono
+essere fissate in un'ordinanza e pubblicate. *
 Art. 108
 2. Procedura
 1
@@ -1768,35 +2272,49 @@ disposizioni seguenti:
 procedure per il rilascio della licenza edilizia, di pianificazione e altre procedure comunali pendenti, vengono portate avanti a livello comunale secondo le
 prescrizioni finora vigenti sulle competenze e procedurali fino alla loro conclusione. Per i rimedi giuridici fa stato il nuovo diritto;
 2.
-controversie riguardo al diritto di vicinato giusta gli articoli 89-95 e 101 capoversi 1 e 2 LICC 1), che sono state intentate prima dell'entrata in vigore della
-presente legge, vengono giudicate da parte delle autorità finora competenti
-fino alla crescita in giudicato, secondo il diritto finora in vigore.
+controversie riguardo al diritto di vicinato giusta gli articoli 89-95 e 101 capoversi 1 e 2 LICC12), che sono state intentate prima dell'entrata in vigore della
+presente legge, vengono giudicate da parte delle autorità finora competenti fino alla crescita in giudicato, secondo il diritto finora in vigore.
+2
+Laddove non esiste ancora nessuna corporazione regionale per l'adempimento di
+compiti di pianificazione regionali, la competenza e le procedure per piani direttori
+regionali continuano ad essere disciplinate dagli statuti organici approvati dal Governo.
 
-1)
+12)
 
-40
+50
 
 CSC 210.100
 
 801.100
-2
+Art. 108a *
 
-Laddove non esiste ancora nessuna corporazione regionale per l'adempimento di
-compiti di pianificazione regionali, la competenza e le procedure per piani direttori
-regionali continuano ad essere disciplinate dagli statuti organici approvati dal Governo.
+Disposizioni transitorie relative alla modifica del 25 ottobre 2018
+1. Compensazione di vantaggi e svantaggi derivanti dalla pianificazione
+1
+Gli articoli 19i-19r relativi alla tassa sul plusvalore sono applicabili a tutte le pianificazioni che i comuni hanno deciso dopo l'entrata in vigore della modifica legislativa del 25 ottobre 2018. Eventuali contratti relativi a tasse sul plusvalore riguardo a
+simili nuove pianificazioni sono nulli, fatti salvi i contratti secondo l'articolo 19j capoverso 3. Contratti relativi a pianificazioni decise in precedenza rimangono validi.
+2
+Gli articoli 19s-19v sono applicabili a dezonamenti che i comuni hanno deciso dopo l'entrata in vigore della modifica legislativa del 25 ottobre 2018.
+Art. 108b * 2. Spazio riservato alle acque
+1
+Finché lo spazio riservato alle acque è delimitato, valgono le disposizioni transitorie relative alla modifica dell'ordinanza sulla protezione delle acque del 4 maggio
+2011. Le licenze edilizie necessitano del consenso dell'autorità cantonale specializzata.
+2
+Linee di distanza dalle acque esistenti devono essere osservate se o nella misura in
+cui esse comportano distanze maggiori.
 Art. 109
 Referendum, entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore 1).
+Il Governo stabilisce l'entrata in vigore13).
 
-1)
+13)
 
 Il termine di referendum è scaduto inutilizzato il 23 mar. 2005; posta in vigore il 1° nov.
 2005 con DG del 24 mag. 2005
 
-41
+51
 
 801.100
 
@@ -1834,8 +2352,37 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
 
-42
+52
 
 Entrata in vigore
 01.11.2005
@@ -1870,6 +2417,35 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Elemento
 atto normativo
@@ -1904,6 +2480,35 @@ Art. 18 cpv. 4
 Art. 18 cpv. 5
 Art. 20 cpv. 1
 Art. 102 cpv. 2
+Art. 4 cpv. 2
+Art. 8 cpv. 3
+Art. 10 cpv. 1
+Art. 14 cpv. 1bis
+Art. 14 cpv. 2
+Titolo 4.1.1.
+Art. 19
+Art. 19 cpv. 2
+Art. 19 cpv. 3
+Titolo 4.1.2.
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 19h
+Titolo 4.1.3.
+Art. 19i
+Art. 19j
+Art. 19k
+Art. 19l
+Art. 19m
+Art. 19n
+Art. 19o
+Art. 19p
+Art. 19q
+Art. 19r
 
 Cambiamento
 prima versione
@@ -1938,6 +2543,35 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+modifica titolo
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 3322
@@ -1971,6 +2605,298 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+
+801.100
+Decisione
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+
+Entrata in vigore
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Elemento
+Art. 19s
+Art. 19t
+Art. 19u
+Titolo 4.1.4.
+Art. 19v
+Titolo 4.1.5.
+Art. 19w
+Art. 22a
+Art. 25 cpv. 4
+Art. 27 cpv. 4
+Art. 33 cpv. 2
+Art. 34 cpv. 2
+Art. 34 cpv. 3
+Art. 34 cpv. 4
+Art. 37a
+Art. 38 cpv. 1
+Art. 45 cpv. 1
+Art. 48 cpv. 1
+Art. 48 cpv. 3
+Art. 49 cpv. 1
+Art. 67 cpv. 2
+Art. 75 cpv. 1
+Art. 76 cpv. 4
+Art. 76 cpv. 5
+Art. 78
+Art. 78 cpv. 1
+Art. 78 cpv. 2
+Art. 80 cpv. 1
+Art. 80 cpv. 1bis
+Art. 80 cpv. 2
+Art. 80 cpv. 2, 1.
+Art. 80 cpv. 2, 2.
+Art. 82 cpv. 3
+Art. 86 cpv. 2
+Art. 86 cpv. 3
+Art. 87 cpv. 6
+Art. 91 cpv. 2
+Art. 92 cpv. 3
+Art. 92 cpv. 3bis
+Art. 92 cpv. 4
+Art. 96 cpv. 2
+Art. 98 cpv. 4bis
+Art. 101
+Art. 101 cpv. 3bis
+Art. 101a
+Art. 104 cpv. 3
+Art. 107 cpv. 2, 3.
+Art. 107 cpv. 3
+Art. 108a
+Art. 108b
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+abrogazione
+abrogazione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica titolo
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+
+Rimando AGS
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+
+53
 
 801.100
 
@@ -1981,7 +2907,10 @@ Art. 1 cpv. 1
 Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 3 cpv. 2
+Art. 4 cpv. 2
 Art. 5 cpv. 1
+Art. 8 cpv. 3
+Art. 10 cpv. 1
 Art. 10 cpv. 1
 Art. 10 cpv. 1
 Art. 10 cpv. 1, 1.
@@ -1995,19 +2924,47 @@ Art. 11 cpv. 4
 Art. 12 cpv. 4
 Art. 12 cpv. 5
 Art. 14 cpv. 1
+Art. 14 cpv. 1bis
+Art. 14 cpv. 2
 Art. 17 cpv. 1
 Art. 17 cpv. 2
 Art. 18 cpv. 1
 Art. 18 cpv. 2
 Art. 18 cpv. 4
 Art. 18 cpv. 5
-Art. 20 cpv. 1
-Art. 68 cpv. 2
-Art. 100 cpv. 2
-Art. 101 cpv. 4
-Art. 102
-Art. 102 cpv. 2
-Art. 103 cpv. 1
+Titolo 4.1.1.
+Art. 19
+Art. 19 cpv. 2
+Art. 19 cpv. 3
+Titolo 4.1.2.
+Art. 19a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
+Art. 19g
+Art. 19h
+Titolo 4.1.3.
+Art. 19i
+Art. 19j
+Art. 19k
+Art. 19l
+Art. 19m
+Art. 19n
+Art. 19o
+Art. 19p
+Art. 19q
+Art. 19r
+Art. 19s
+Art. 19t
+Art. 19u
+Titolo 4.1.4.
+Art. 19v
+Titolo 4.1.5.
+Art. 19w
+
+54
 
 Decisione
 06.12.2004
@@ -2015,33 +2972,62 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+25.10.2018
+13.01.2015
+25.10.2018
+18.11.2014
+13.01.2015
+25.10.2018
+18.11.2014
+18.11.2014
 13.01.2015
 18.11.2014
 13.01.2015
-18.11.2014
-18.11.2014
-13.01.2015
-18.11.2014
-13.01.2015
 13.01.2015
 18.11.2014
 18.11.2014
 31.08.2006
 31.08.2006
 13.01.2015
+25.10.2018
+25.10.2018
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
-13.01.2015
-31.08.2006
-31.08.2006
-31.08.2006
-31.08.2006
-13.01.2015
-31.08.2006
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
 
 Entrata in vigore
 01.11.2005
@@ -2049,9 +3035,12 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2019
+01.01.2016
+01.04.2019
 01.01.2016
 01.01.2016
-01.01.2016
+01.04.2019
 01.01.2016
 01.01.2016
 31.12.2015
@@ -2063,22 +3052,51 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2016
+01.04.2019
+01.04.2019
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2016
-01.01.2007
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -2097,6 +3115,7 @@ modifica
 modifica
 introduzione
 modifica
+introduzione
 modifica
 modifica
 modifica
@@ -2104,21 +3123,49 @@ modifica
 modifica
 modifica
 modifica
-modifica
-modifica
+introduzione
+modifica titolo
 abrogazione
-revisione totale
-modifica
-modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-005
 2015-005
 2015-005
 2015-005
+2019-001
 2015-005
+2019-001
 2014-031
 2015-005
+2019-001
 2014-031
 2014-031
 2015-005
@@ -2130,18 +3177,305 @@ Rimando AGS
 2006, 3322
 2006, 3322
 2015-005
+2019-001
+2019-001
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
-2015-005
-2006, 3322
-2006, 3323
-2006, 3323
-2006, 3323
-2015-005
-2006, 3323
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
 
-43
+801.100
+Elemento
+Art. 20 cpv. 1
+Art. 22a
+Art. 25 cpv. 4
+Art. 27 cpv. 4
+Art. 33 cpv. 2
+Art. 34 cpv. 2
+Art. 34 cpv. 3
+Art. 34 cpv. 4
+Art. 37a
+Art. 38 cpv. 1
+Art. 45 cpv. 1
+Art. 48 cpv. 1
+Art. 48 cpv. 3
+Art. 49 cpv. 1
+Art. 67 cpv. 2
+Art. 68 cpv. 2
+Art. 75 cpv. 1
+Art. 76 cpv. 4
+Art. 76 cpv. 5
+Art. 78
+Art. 78 cpv. 1
+Art. 78 cpv. 2
+Art. 80 cpv. 1
+Art. 80 cpv. 1bis
+Art. 80 cpv. 2
+Art. 80 cpv. 2, 1.
+Art. 80 cpv. 2, 2.
+Art. 82 cpv. 3
+Art. 86 cpv. 2
+Art. 86 cpv. 3
+Art. 87 cpv. 6
+Art. 91 cpv. 2
+Art. 92 cpv. 3
+Art. 92 cpv. 3bis
+Art. 92 cpv. 4
+Art. 96 cpv. 2
+Art. 98 cpv. 4bis
+Art. 100 cpv. 2
+Art. 101
+Art. 101 cpv. 3bis
+Art. 101 cpv. 4
+Art. 101a
+Art. 102
+Art. 102 cpv. 2
+Art. 103 cpv. 1
+Art. 104 cpv. 3
+Art. 107 cpv. 2, 3.
+Art. 107 cpv. 3
+Art. 108a
+Art. 108b
+
+Decisione
+13.01.2015
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+31.08.2006
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+31.08.2006
+25.10.2018
+25.10.2018
+31.08.2006
+25.10.2018
+31.08.2006
+13.01.2015
+31.08.2006
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+25.10.2018
+
+Entrata in vigore
+01.01.2016
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2007
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2007
+01.04.2019
+01.04.2019
+01.01.2007
+01.04.2019
+01.01.2007
+01.01.2016
+01.01.2007
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Cambiamento
+modifica
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+abrogazione
+abrogazione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica titolo
+introduzione
+abrogazione
+introduzione
+revisione totale
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+
+Rimando AGS
+2015-005
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2006, 3322
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+2006, 3323
+2019-001
+2019-001
+2006, 3323
+2019-001
+2006, 3323
+2015-005
+2006, 3323
+2019-001
+2019-001
+2019-001
+2019-001
+2019-001
+
+55
