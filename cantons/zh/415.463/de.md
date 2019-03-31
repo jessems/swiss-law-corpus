@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.463"
 title: "Verordnung über die Promotion an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-05-02"
-source: "https://www.lexfind.ch/tolv/125231/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/125233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22450"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ ECTS Credits geregelt.
 2 Sie schliesst mit den betreffenden universitäts- bzw. fakultätsDoktoratsübergreifenden Doktoratsprogrammen Kooperationsvereinbarungen programme
 ab und erlässt für jedes dieser Programme eine Doktoratsordnung.
 
-1. 7. 11 - 73
+1. 7. 19 - 105
 
 1
 
@@ -69,8 +69,7 @@ Abschluss.
 3 Das Dissertationsprojekt muss von einer Professorin oder einem
 Professor der Mathematisch-naturwissenschaftlichen Fakultät bzw. einer
 Person, die das Promotionsrecht der Mathematisch-naturwissenschaftlichen Fakultät besitzt, gutgeheissen werden. Die gutheissende Person
-muss ihre Bereitschaft erklären, als Mitglied im Promotionskomitee
-mitzuwirken.
+muss ihre Bereitschaft erklären, als Mitglied in der Promotionskommission4 mitzuwirken.
 4 Es besteht kein Anspruch auf Zulassung.
 
 Zulassung mit
@@ -126,7 +125,7 @@ eines akademischen Grades verwendet worden ist, kann nicht als Dissertation eing
 und ECTS
 and Accumulation System (ECTS) bemessen.
 Credits
-2 ECTS Credits können auch für die Teilnahme an anderen wissenschaftlichen Veranstaltungen vergeben werden, z.B. für die Teilnahme
+2 ECTS Credits können auch für die Teilnahme an anderen wissenschaftlichen Veranstaltungen vergeben werden, z. B. für die Teilnahme
 an Kongressen und Tagungen, Doktorierenden-Kollegs, interuniversitären Doktoratsprogrammen und -netzwerken, Summer Schools usw.
 Voraussetzung dafür ist, dass seitens der teilnehmenden Person ein
 sowohl aktiver als auch überprüfbarer Beitrag geleistet (Paper, Poster,
@@ -134,7 +133,7 @@ Präsentation) und ein Bericht zuhanden der hauptverantwortlichen
 Betreuungsperson verfasst und von dieser abgenommen wird.
 3 Im Rahmen des curricularen Anteils haben die Doktorierenden
 auch die Möglichkeit, ECTS Credits im Bereich überfachlicher Kompetenzen zu erwerben.
-1. 7. 11 - 73
+1. 7. 19 - 105
 
 3
 
@@ -143,8 +142,8 @@ auch die Möglichkeit, ECTS Credits im Bereich überfachlicher Kompetenzen zu er
 Promotionsverordnung – Mathemat.-naturwissenschaftl. Fakultät
 
 4 An anderen wissenschaftlichen Institutionen erworbene ECTS
-Credits können vom Promotionskomitee anerkannt oder angerechnet
-werden, sofern sie gleichwertig sind. Über die Gleichwertigkeit entscheidet die Prodekanin Lehre bzw. der Prodekan Lehre.
+Credits können von der Promotionskommission4 anerkannt oder angerechnet werden, sofern sie gleichwertig sind. Über die Gleichwertigkeit
+entscheidet die Prodekanin Lehre bzw. der Prodekan Lehre.
 5 ECTS Credits, die bereits an einen universitären Studiengang angerechnet wurden, können nicht für das Doktorat angerechnet werden.
 
 Dauer
@@ -159,13 +158,11 @@ Prodekanin Lehre bzw. der Prodekan Lehre.
 
 Ausschluss
 
-§ 14. 1 Stellen die Mitglieder des Promotionskomitees anlässlich
-der jährlichen Besprechung gemäss § 15 einstimmig fest, dass der Fortgang des Forschungsvorhabens (Dissertation) ungenügend war und
-keinen erfolgreichen Abschluss erwarten lässt, kann das Promotionskomitee mittels einer schriftlichen Begründung bei der Prodekanin
-Lehre bzw. dem Prodekan Lehre den Ausschluss der oder des Doktorienden vom Doktorat beantragen.
+§ 14. 1 Stellen die Mitglieder der Promotionskommission4 anlässlich der jährlichen Besprechung gemäss § 15 einstimmig fest, dass der
+Fortgang des Forschungsvorhabens (Dissertation) ungenügend war und
+keinen erfolgreichen Abschluss erwarten lässt, kann die Promotionskommission4 mittels einer schriftlichen Begründung bei der Prodekanin Lehre bzw. dem Prodekan Lehre den Ausschluss der oder des Doktorierenden vom Doktorat beantragen.
 2 Die Prodekanin Lehre bzw. der Prodekan Lehre entscheidet nach
-Anhörung der oder des Doktorienden und des Promotionskomitees
-über den Antrag.
+Anhörung der oder des Doktorierenden und der Promotionskommission4 über den Antrag.
 3 Gegen die Entscheidung der Prodekanin Lehre bzw. des Prodekans Lehre kann innert 30 Tagen bei der Dekanin oder beim Dekan
 Einsprache erhoben werden.
 4 Der Entscheid der Dekanin oder des Dekans unterliegt dem Rekurs
@@ -183,38 +180,37 @@ Promotionsverordnung – Mathemat.-naturwissenschaftl. Fakultät
 
 415.463
 
-2 Mindestens einmal jährlich findet eine Besprechung des Promotionskomitees mit der oder dem Doktorierenden über den Fortgang
-des Forschungsvorhabens statt. Das Ergebnis wird der Leiterin bzw.
-dem Leiter des Doktoratsprogramms, im Falle eines Allgemeinen
-Doktorats der Prodekanin Lehre bzw. dem Prodekan Lehre, schriftlich
-mitgeteilt.
-3 Die Mitglieder des Promotionskomitees (§ 16) stehen der bzw.
+2 Mindestens einmal jährlich findet eine Besprechung der Promotionskommission4 mit der oder dem Doktorierenden über den Fortgang
+des Forschungsvorhabens statt. Das Ergebnis wird der Leiterin bzw. dem
+Leiter des Doktoratsprogramms, im Falle eines Allgemeinen Doktorats
+der Prodekanin Lehre bzw. dem Prodekan Lehre, schriftlich mitgeteilt.
+3 Die Mitglieder der Promotionskommission4 (§ 16) stehen der bzw.
 dem Doktorierenden für zusätzliche Beratung zur Verfügung.
 4 Emeritierte Professorinnen und Professoren dürfen keine neuen
 Doktoratsprojekte betreuen. Sie haben jedoch das Recht, während einer
 mit dem Dekanat vereinbarten Frist vor der Emeritierung begonnene
 Doktoratsprojekte zu Ende zu führen.
 
-§ 16. 1 Die Aufsicht über den Fortgang einer Promotion obliegt Promotionsdem Promotionskomitee, welches aus mindestens drei fachlich aus- komitee
-gewiesenen Mitgliedern besteht.
+§ 16. 1 Die Aufsicht über den Fortgang einer Promotion obliegt der PromotionsPromotionskommission4, welche aus mindestens drei fachlich ausgewie- kommission4
+senen Mitgliedern besteht.
 2 Mindestens zwei Mitglieder, darunter die oder der Vorsitzende,
 müssen das Promotionsrecht der MNF besitzen.
-3 Dem Promotionskomitee gehört die Leiterin oder der Leiter der
-Dissertation an. Sie oder er muss promoviert und erfahren in der Forschung sein.
-4 Das Promotionskomitee konstituiert sich spätestens sechs Monate
-nach der Immatrikulation. Dessen Zusammensetzung wird von der
+3 Der Promotionskommission4 gehört die Leiterin oder der Leiter
+der Dissertation an. Sie oder er muss promoviert und erfahren in der
+Forschung sein.
+4 Die Promotionskommission4 konstituiert sich spätestens sechs Monate nach der Immatrikulation. Deren Zusammensetzung wird von der
 Leiterin bzw. vom Leiter der Dissertation in Absprache mit der oder
 dem Doktorierenden bestimmt. Sie wird der Prodekanin Lehre bzw.
 dem Prodekan Lehre zur Bestätigung mitgeteilt.
-§ 17. 1 Zwischen der bzw. dem Doktorierenden und dem Promo- Doktoratstionskomitee wird spätestens sechs Monate nach der Immatrikulation vereinbarung
-eine Vereinbarung über den Ablauf, die Ziele und die Rahmenbedingungen der Doktoratsstufe geschlossen.
+§ 17. 1 Zwischen der bzw. dem Doktorierenden und der Promo- Doktoratstionskommission4 wird spätestens sechs Monate nach der Immatrikula- vereinbarung
+tion eine Vereinbarung über den Ablauf, die Ziele und die Rahmenbedingungen der Doktoratsstufe geschlossen.
 2 Die Doktoratsvereinbarung kann bei Bedarf an veränderte Umstände angepasst werden.
 § 18. Bei Doktorierenden, die in einem Anstellungsverhältnis zur Vereinbarkeit
 Universität Zürich oder einer ihrer Organisationseinheiten stehen, von Anstellung
 wird im betreffenden Pflichtenheft festgehalten, welche Aufgaben zu und Doktorat
 welchem Umfang für die Arbeitgeberin bzw. den Arbeitgeber zu leisten sind.
 
-1. 7. 11 - 73
+1. 7. 19 - 105
 
 5
 
@@ -226,40 +222,38 @@ VI. Doktoratsabschluss
 Anmeldung
 zur Promotionsprüfung
 
-§ 19. Die bzw. der Doktorierende reicht die Dissertation bei der
-Koordinationsstelle des Doktoratsprogramms ein – bei einem Allgemeinen Doktorat beim Studiendekanat – und meldet sich zur Promotionsprüfung an. Die Prüfung wird bis spätestens 12 Wochen nach der
-Anmeldung durchgeführt. Ausnahmen können der Prodekanin Lehre
-bzw. dem Prodekan Lehre bewilligt werden.
+§ 19.4 Die bzw. der Doktorierende reicht die Dissertation beim
+Studiendekanat ein und meldet sich zur Promotionsprüfung an. Die
+Prüfung wird bis spätestens 12 Wochen nach der Anmeldung durchgeführt. Ausnahmen können von der Prodekanin Lehre bzw. dem Prodekan Lehre bewilligt werden.
 
 Begutachtung
 der Dissertation
 
-§ 20. 1 Das Promotionskomitee bestimmt die Gutachterinnen und
-Gutachter.
-2 Die oder der Vorsitzende des Promotionskomitees sowie die Leiterin oder der Leiter der Dissertation erstellen je ein Gutachten über
-die Dissertation. Ist die oder der Vorsitzende des Promotionskomitees
-gleichzeitig auch Dissertationsleiterin oder Dissertationsleiter, so ist
-ein Gutachten ausreichend.
+§ 20. 1 Die Promotionskommission4 bestimmt die Gutachterinnen
+und Gutachter.
+2 Die oder der Vorsitzende der Promotionskommission4 sowie die
+Leiterin oder der Leiter der Dissertation erstellen je ein Gutachten über
+die Dissertation. Ist die oder der Vorsitzende der Promotionskommission4 gleichzeitig auch Dissertationsleiterin oder Dissertationsleiter, so
+ist ein Gutachten ausreichend.
 3 Mindestens ein weiteres Gutachten muss von einer Expertin oder
 einem Experten des Fachgebiets von ausserhalb der Universität Zürich
 stammen, die oder der nicht direkt an dem Forschungsprojekt beteiligt
-ist. Diese Person darf dem Promotionskomitee angehören, solange sie
-nicht in der Dissertation als Koautorin oder Koautor der oder des
+ist. Diese Person darf der Promotionskommission4 angehören, solange
+sie nicht in der Dissertation als Koautorin oder Koautor der oder des
 Doktorierenden auftritt.
 4 Die Gutachter sind ermächtigt, von der oder dem Doktorierenden die Belege einzufordern, die zur Kontrolle der in der Dissertation
-angeführten Untersuchungen dienen (z. B. Präparate, hinterlegte Proben, statistisches Material, Versuchsprotokolle).
+angeführten Untersuchungen dienen (z.B. Präparate, hinterlegte Proben, statistisches Material, Versuchsprotokolle).
 5 Die Gutachten müssen 15 Tage vor dem öffentlichen Kolloquium
 vorliegen.
 6 Die Gutachten müssen sich darüber äussern, ob die Dissertation
 ohne Auflagen oder mit Auflagen angenommen werden soll oder ob
 die Dissertation abgelehnt werden soll.
 7 Wird in einem oder mehreren Gutachten die Ablehnung empfohlen, werden die Einwände gegen die Dissertation der oder dem Promovierenden in anonymisierter Form vorgelegt und ihr oder ihm die
-Möglichkeit zur Stellungnahme eingeräumt. Das Promotionskomitee
-entscheidet darauf, ob zusätzliche Gutachten einzuholen sind und ob
-die Dissertation trotz der Einwände – eventuell mit Auflagen – angenommen werden soll. Die Weiterführung des Promotionsverfahrens
+Möglichkeit zur Stellungnahme eingeräumt. Die Promotionskommission4 entscheidet darauf, ob zusätzliche Gutachten einzuholen sind und
+ob die Dissertation trotz der Einwände – eventuell mit Auflagen – angenommen werden soll. Die Weiterführung des Promotionsverfahrens
 erfordert in diesem Fall die Zustimmung der Prodekanin Lehre bzw.
-des Prodekans Lehre. Gegen deren oder dessen Entscheid kann das
-Promotionskomitee bei der Studienkommission Einspruch erheben.
+des Prodekans Lehre. Gegen deren oder dessen Entscheid kann die
+Promotionskommission4 bei der Studienkommission Einspruch erheben.
 
 6
 
@@ -268,36 +262,36 @@ Promotionsverordnung – Mathemat.-naturwissenschaftl. Fakultät
 415.463
 
 § 21. 1 Die Dissertation wird zusammen mit den Gutachten min- Zirkulationsdestens 14 Tage vor dem öffentlichen Kolloquium einem Kreis von kreis
-Dozierenden übermittelt. Die Zusammensetzung dieses Zirkulationskreises wird in der Regel für ein Doktoratsprogramm einheitlich geregelt; ihm müssen mindestens zwei Fakultätsmitglieder der MNF angehören. In Einzelfällen kann das Promotionskomitee diesen Kreis
+Dozierenden übermittelt. Die Zusammensetzung dieses Zirkulationskreises wird in der Regel für ein Doktoratsprogramm einheitlich geregelt; ihm müssen mindestens zwei Fakultätsmitglieder der MNF angehören. In Einzelfällen kann die Promotionskommission4 diesen Kreis
 erweitern.
 2 Die Mitglieder des Zirkulationskreises können bis 4 Tage vor dem
 öffentlichen Kolloquium Einwände gegen die Dissertation und zu den
-Gutachten erheben. Über die Einwände entscheidet das Promotionskomitee.
+Gutachten erheben. Über die Einwände entscheidet die Promotionskommission4.
 § 22. Die Fakultätsmitglieder haben ein Einsichtsrecht in die Dis- Einsichtsrecht
 der Fakultätssertation und in die Gutachten.
 mitglieder
 
-§ 23. Werden für die Dissertation Auflagen verlangt, so müssen Korrekturen
-diese innerhalb eines Jahres ausgeführt werden. Die Kontrolle der Korrekturen erfolgt durch das Promotionskomitee. Die Prodekanin Lehre
-oder der Prodekan Lehre kann auf begründeten Antrag hin Verlängerungen bewilligen.
-§ 24. 1 Die Termine der Promotionsprüfung werden vom Promo- Promotionstionskomitee in Absprache mit der oder dem Doktorierenden fest- prüfung
-gelegt.
+4
+
+§ 23. Werden für die Dissertation Korrekturen verlangt, so müssen Korrekturen
+diese innerhalb von drei Monaten ab Bekanntgabe der Auflagen durch
+die Promotionskommission ausgeführt werden. Die Kontrolle der Korrekturen erfolgt durch die Promotionskommission. Die Prodekanin
+Lehre oder der Prodekan Lehre kann auf begründeten Antrag hin Verlängerungen bewilligen.
+§ 24. 1 Die Termine der Promotionsprüfung werden von der Pro- Promotionsmotionskommission4 in Absprache mit der oder dem Doktorierenden prüfung
+festgelegt.
 2 Die Promotionsprüfung besteht aus einem öffentlichen Kolloquium über die Dissertation von höchstens einer Stunde Dauer unter
 Einschluss einer Diskussion sowie einer Befragung von höchstens zwei
 Stunden Dauer. Gegenstand dieser Befragung ist das wissenschaftliche
-Umfeld des Dissertationsthemas. Das Promotionskomitee kann festlegen, dass das öffentliche Kolloquium und die Befragung zu unterschiedlichen Terminen stattfinden.
-3 Prüfungsberechtigt sind die Mitglieder des Promotionskomitees,
-Gutachterinnen und Gutachter, sowie weitere Dozierende mit Promotionsrecht an der MNF.
+Umfeld des Dissertationsthemas. Die Promotionskommission4 kann
+festlegen, dass das öffentliche Kolloquium und die Befragung zu unterschiedlichen Terminen stattfinden.
+3 Prüfungsberechtigt sind die Mitglieder der Promotionskommission4, Gutachterinnen und Gutachter, sowie weitere Dozierende mit
+Promotionsrecht an der MNF.
 4 An der Promotionsprüfung müssen mindestens drei Prüfende
-(Mitglieder des Promotionskomitees, Gutachterinnen oder Gutachter
-und Dozierende mit Promotionsrecht) anwesend sein. Mindestens zwei
-Prüfende müssen das Promotionsrecht der MNF besitzen.
+(Mitglieder der Promotionskommission4, Gutachterinnen oder Gutachter und Dozierende mit Promotionsrecht) anwesend sein. Mindestens zwei Prüfende müssen das Promotionsrecht der MNF besitzen.
 5 Die Prüfenden entscheiden in nicht öffentlicher Sitzung, ob die
 Prüfung bestanden ist, sowie über die Annahme der Dissertation, gegebenenfalls nach noch vorzunehmenden Korrekturen.
-6 Jeder nicht bestandene Teil der Promotionsprüfung kann einmal
-wiederholt werden.
 
-1. 7. 11 - 73
+1. 7. 19 - 105
 
 7
 
@@ -305,8 +299,10 @@ wiederholt werden.
 
 Promotionsverordnung – Mathemat.-naturwissenschaftl. Fakultät
 
+6 Jeder nicht bestandene Teil der Promotionsprüfung kann einmal
+wiederholt werden.
 7 Im Anschluss an die Promotionsprüfung informiert die oder der
-Vorsitzende des Promotionskomitees die Doktorierende oder den
+Vorsitzende der Promotionskommission4 die Doktorierende oder den
 Doktorierenden über den Antrag zur Qualifikation der Promotionsprüfung und gibt die Dissertation nötigenfalls zur Korrektur zurück.
 
 Promotion
@@ -320,12 +316,8 @@ Studienkommission wird über einzelne Anträge individuell abgestimmt.
 
 Publikation
 
-§ 26. 1 Die Promotion wird rechtsgültig, wenn innerhalb eines
-Jahres nach der Validierung durch die Studienkommission der Zentralbibliothek die Pflichtexemplare der genehmigten Dissertation abgeliefert werden. Dies kann erfolgen:
-1. durch Abgabe von 30 gebundenen Exemplaren der Dissertation
-oder
-2. durch Abgabe von drei gebundenen Exemplaren und 30 CDs oder
-3. durch Abgabe von vier gebundenen Exemplaren und 1 CD, die netzkompatibel ist.
+§ 26. 1 Die Promotion wird rechtsgültig, wenn innerhalb von sechs
+Monaten nach der Validierung durch die Studienkommission der Zentralbibliothek die Pflichtexemplare der genehmigten Dissertation abgeliefert werden. Dies erfolgt durch Abgabe von vier gebundenen Exemplaren der Dissertation.4
 2 Die Prodekanin Lehre bzw. der Prodekan Lehre kann auf Gesuch
 hin die Abgabefrist der Pflichtexemplare verlängern.
 3 Bis zur fristgemässen Abgabe der Pflichtexemplare ist die Führung
@@ -334,15 +326,14 @@ des Doktortitels untersagt.
 Nachträgliche
 Änderungen
 
-§ 27. Für nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation vor der Abgabe der Pflichtexemplare ist die Zustimmung der oder des Vorsitzenden des Promotionskomitees und der Prodekanin Lehre bzw. des Prodekans Lehre
+§ 27. Für nachträgliche Änderungen, Ergänzungen oder Streichungen in der genehmigten Dissertation vor der Abgabe der Pflichtexemplare ist die Zustimmung der oder des Vorsitzenden der Promotionskommission4 und der Prodekanin Lehre bzw. des Prodekans Lehre
 einzuholen.
 
 Auszeichnung
 
-§ 28. Die Fakultät verleiht für eine hervorragende Dissertation
-eine Auszeichnung, falls mindestens zwei Gutachterinnen oder Gutachter und das Promotionskomitee eine Auszeichnung empfehlen und
-einen entsprechenden Antrag stellen. Über den Antrag entscheidet
-die Studienkommission in offener Abstimmung.
+§ 28.4 Die Fakultät verleiht für eine hervorragende Dissertation
+eine Auszeichnung, falls mindestens zwei Gutachterinnen oder Gutachter und die Promotionskommission einen entsprechenden Antrag
+stellen. Über den Antrag entscheidet die Fakultätsversammlung in offener Abstimmung aufgrund einer Empfehlung durch das Auszeichnungskomitee der MNF.
 
 Aberkennung
 
@@ -353,6 +344,7 @@ von Daten, leitet die Prodekanin Lehre bzw. der Prodekan Lehre eine
 Untersuchung ein. Erhärtet diese den Verdacht, legt sie oder er der
 Fakultätsversammlung einen Antrag auf Aberkennung des Titels sowie
 den Einzug allfällig erteilter Urkunden vor, über den diese entscheidet.
+
 8
 
 Promotionsverordnung – Mathemat.-naturwissenschaftl. Fakultät
@@ -392,7 +384,7 @@ verfahrens das Akteneinsichtsrecht zu.
 2 Hinsichtlich der externen Gutachten besteht ein anonymisiertes
 Akteneinsichtsrecht.
 
-1. 7. 11 - 73
+1. 7. 19 - 105
 
 9
 
@@ -418,17 +410,18 @@ Schlussbestimmung
 § 36. Diese Promotionsverordnung ersetzt die Promotionsordnung
 der Mathematisch-naturwissenschaftlichen Fakultät vom 8. Juli 2002.
 
-Übergangsbestimmung
+Übergangsbestimmungen
 
-§ 37. Promovierende, die vor Inkrafttreten dieser Promotionsverordnung mit ihrem Doktorat gemäss der Promotionsordnung der
-Mathematisch-naturwissenschaftlichen Fakultät vom 8. Juli 2002 begonnen haben, können bis spätestens 6 Jahre nach Inkrafttreten dieser
-Promotionsverordnung nach alter Ordnung promovieren. In begründeten Fällen kann das Dekanat eine Verlängerung dieser Frist gewähren.
+§ 37.4 Für Promovierende, die vor dem 1. August 2019 mit dem Doktoratsstudium begonnen haben, betragen die Fristen gemäss §§ 23 und
+26 jeweils 1 Jahr ab Validierung durch die Studienkommission.
 
 1
 
 OS 66, 271; Begründung siehe ABl 2011, 473.
 Inkrafttreten: 2. Mai 2011.
 3 LS 415.31.
+4 Fassung gemäss B vom 4. März 2019 (OS 74, 226; ABl 2019-03-15). In Kraft seit
+1. April 2019.
 2
 
 10
