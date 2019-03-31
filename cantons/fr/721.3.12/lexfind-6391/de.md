@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.12"
 title: "Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12/versions/5353/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12/versions/6280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6391"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens
 
-vom 19.04.1995 (Fassung in Kraft getreten am 01.01.2013)
+vom 19.04.1995 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -39,9 +39,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A und B des am 20. Oktober 1994 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:10'000 liegt, wird zum Waldreservat Vanil du Paradis und Vanil de la Fayère erklärt.
+<sup>1</sup> Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A und B des am 20. Oktober 1994 vom Amt für Wald und Natur erstellten Plans im Massstab 1:10'000 liegt, wird zum Waldreservat Vanil du Paradis und Vanil de la Fayère erklärt.
 
-<sup>2</sup> Der Plan der Perimeter ist integrierender Bestandteil dieses Beschlusses und kann beim Amt für Wald, Wild und Fischerei und auf der Gemeindeschreiberei von Estavannens eingesehen werden.
+<sup>2</sup> Der Plan der Perimeter ist integrierender Bestandteil dieses Beschlusses und kann beim Amt für Wald und Natur und auf der Gemeindeschreiberei von Estavannens eingesehen werden.
 
 ###### Art. 2
 
@@ -61,7 +61,7 @@ beschliesst:
 <sup>1</sup> Innerhalb des Perimeters B gelten folgende Schutzmassnahmen:
 
 - a) Jeglicher Eingriff, der weder der Erhaltung der Waldvegetation noch der Erhöhung des biologischen und ökologischen Wertes dient, ist verboten.
-- b) Jeder geplante Eingriff muss dem Amt für Wald, Wild und Fischerei vorgängig zur Genehmigung unterbreitet werden.
+- b) Jeder geplante Eingriff muss dem Amt für Wald und Natur vorgängig zur Genehmigung unterbreitet werden.
 - c) Die Eingriffe im Hinblick auf die Erlangung eines natürlichen Waldes werden im Waldwirtschaftsplan eingetragen.
 - d) In diesem Sektor wird kein Eingriff vorgesehen, solange der Waldwirtschaftsplan von 1987 gilt.
 - e) Das Entfachen von Feuer ist verboten.
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich verpflichtet, Widerhandlungen gegen die Bestimmungen dieses Beschlusses anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
+<sup>1</sup> Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich verpflichtet, Widerhandlungen gegen die Bestimmungen dieses Beschlusses anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für Wald und Natur eine Legitimationskarte ausgestellt.
 
 ###### Art. 6
 
@@ -82,11 +82,11 @@ beschliesst:
 
 ###### Art. 7
 
-<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses Beschlusses beauftragt, der am 1. Mai 1995 in Kraft tritt.
+<sup>1</sup> Das Amt für Wald und Natur wird mit dem Vollzug dieses Beschlusses beauftragt, der am 1. Mai 1995 in Kraft tritt.
 
 <sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
 
-**[Der Plan der Perimeter vom 20. Oktober 1994 wird hier nicht wiedergegeben. Er kann beim Amt für Wald, Wild und Fischerei eingesehen werden.]**
+**[Der Plan der Perimeter vom 20. Oktober 1994 wird hier nicht wiedergegeben. Er kann beim Amt für Wald und Natur eingesehen werden.]**
 
 BL/AGS 1995 f 156 / d 159
 
@@ -99,14 +99,19 @@ BL/AGS 1995 f 156 / d 159
 | 11.12.2001 | Art. 1 | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 3 | geändert | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 7 | geändert | 01.01.2002 | 2002_008 |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 5 | geändert | 01.01.2004 | 2003_188 |
 | 16.12.2003 | Art. 6 | geändert | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 6 | geändert | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 6 | geändert | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 6 | geändert | 01.01.2013 | 2002_122 |
+| 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 1, b) | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -115,15 +120,20 @@ BL/AGS 1995 f 156 / d 159
 | Erlass | Grunderlass | 19.04.1995 | 01.05.1995 | BL/AGS 1995 f 156 / d 159 |
 | Ingress | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1, b) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 5 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 6 | geändert | 20.06.2005 | 01.07.2005 | 2005_059 |
 | Art. 6 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 6 | geändert | 11.12.2012 | 01.01.2013 | 2002_122 |
 | Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Erlass bis 14.09.2010 unter 721.2.92 eingeordnet.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.12"
 title: "Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12/versions/5353/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12/versions/6280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6391"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens
 
-du 19.04.1995 (version entrée en vigueur le 01.01.2013)
+du 19.04.1995 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -39,9 +39,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière des Vanils du Paradis et de la Fayère le territoire situé sur la commune d'Estavannens compris dans les périmètres A et B figurant sur le plan 1:10'000 établi le 20 octobre 1994 par le Service des forêts et de la faune.
+<sup>1</sup> Est déclaré réserve forestière des Vanils du Paradis et de la Fayère le territoire situé sur la commune d'Estavannens compris dans les périmètres A et B figurant sur le plan 1:10'000 établi le 20 octobre 1994 par le Service des forêts et de la nature.
 
-<sup>2</sup> Le plan des périmètres fait partie intégrante du présent arrêté et peut être consulté au Service des forêts et de la faune et au secrétariat communal d'Estavannens.
+<sup>2</sup> Le plan des périmètres fait partie intégrante du présent arrêté et peut être consulté au Service des forêts et de la nature et au secrétariat communal d'Estavannens.
 
 ###### Art. 2
 
@@ -61,7 +61,7 @@ Arrête:
 <sup>1</sup> A l'intérieur du périmètre B, les mesures de protection ci-après sont applicables:
 
 - a) toute intervention qui ne vise pas à maintenir la couverture boisée ou qui n'a pas pour but d'augmenter la valeur biologique et écologique du milieu est interdite;
-- b) tout projet d'intervention doit être soumis à l'approbation préalable du Service des forêts et de la faune;
+- b) tout projet d'intervention doit être soumis à l'approbation préalable du Service des forêts et de la nature;
 - c) les interventions qui visent à obtenir une forêt naturelle sont inscrites au plan d'aménagement forestier;
 - d) dans ce secteur, aucune intervention ne sera prévue pendant la durée du plan d'aménagement forestier de 1987;
 - e) l'interdiction de faire du feu.
@@ -72,7 +72,7 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Le personnel forestier et les gardes-faune sont tenus, en vertu de leurs fonctions, de dénoncer les contrevenants aux dispositions du présent arrêté. Ce droit peut être conféré aux personnes participant aux études dans la réserve, moyennant la délivrance d'une carte de légitimation par le Service des forêts et de la faune.
+<sup>1</sup> Le personnel forestier et les gardes-faune sont tenus, en vertu de leurs fonctions, de dénoncer les contrevenants aux dispositions du présent arrêté. Ce droit peut être conféré aux personnes participant aux études dans la réserve, moyennant la délivrance d'une carte de légitimation par le Service des forêts et de la nature.
 
 ###### Art. 6
 
@@ -82,11 +82,11 @@ Arrête:
 
 ###### Art. 7
 
-<sup>1</sup> Le Service des forêts et de la faune est chargé de l'exécution du présent arrêté qui entre en vigueur le 1<sup>er</sup> mai 1995.
+<sup>1</sup> Le Service des forêts et de la nature est chargé de l'exécution du présent arrêté qui entre en vigueur le 1<sup>er</sup> mai 1995.
 
 <sup>2</sup> Cet arrêté est publié dans la Feuille officielle, inséré dans le Bulletin des loi et imprimé en livrets.
 
-**[Le plan des périmètres du 20 octobre 1994 n'est pas reproduit ici. Il peut être consulté auprès du Service des forêts et de la faune.]**
+**[Le plan des périmètres du 20 octobre 1994 n'est pas reproduit ici. Il peut être consulté auprès du Service des forêts et de la nature.]**
 
 BL/AGS 1995 f 156 / d 159
 
@@ -99,14 +99,19 @@ BL/AGS 1995 f 156 / d 159
 | 11.12.2001 | Art. 1 | modifié | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 3 | modifié | 01.01.2002 | 2002_008 |
 | 11.12.2001 | Art. 7 | modifié | 01.01.2002 | 2002_008 |
-| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
 | 16.12.2003 | Art. 5 | modifié | 01.01.2004 | 2003_188 |
 | 16.12.2003 | Art. 6 | modifié | 01.01.2004 | 2003_188 |
 | 20.06.2005 | Art. 6 | modifié | 01.07.2005 | 2005_059 |
 | 30.11.2010 | Art. 6 | modifié | 01.01.2011 | 2010_153 |
 | 11.12.2012 | Art. 6 | modifié | 01.01.2013 | 2002_122 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 al. 1, b) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 5 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
@@ -115,15 +120,20 @@ BL/AGS 1995 f 156 / d 159
 | Acte | acte de base | 19.04.1995 | 01.05.1995 | BL/AGS 1995 f 156 / d 159 |
 | Préambule | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1, b) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 5 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 6 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 6 | modifié | 20.06.2005 | 01.07.2005 | 2005_059 |
 | Art. 6 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
 | Art. 6 | modifié | 11.12.2012 | 01.01.2013 | 2002_122 |
 | Art. 7 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.92 jusqu'au 14.09.2010.
