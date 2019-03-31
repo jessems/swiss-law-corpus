@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.15"
 title: "Verordnung über das Waldreservat En Allières auf dem Gebiet der Gemeinde Hauteville"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.15/versions/5356/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.15/versions/6283/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la réserve forestière En Allières, sur le territoire de la commune de Hauteville
 
-du 09.12.2002 (version entrée en vigueur le 01.01.2003)
+du 09.12.2002 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -37,9 +37,9 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Est déclaré réserve forestière En Allières le territoire situé sur la commune de Hauteville compris dans le périmètre figurant sur le plan au 1:5000 établi le 23 septembre 2002 par le Service des forêts et de la faune.
+<sup>1</sup> Est déclaré réserve forestière En Allières le territoire situé sur la commune de Hauteville compris dans le périmètre figurant sur le plan au 1:5000 établi le 23 septembre 2002 par le Service des forêts et de la nature.
 
-<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune.
+<sup>2</sup> Le plan du périmètre fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature.
 
 <sup>3</sup> La convention de servitude du 25 novembre 2002 passée entre les propriétaires de la forêt en question et la Direction de l'intérieur et de l'agriculture[^2] est approuvée.
 
@@ -48,18 +48,18 @@ Arrête:
 <sup>1</sup> La réserve forestière En Allières comprend deux secteurs, dont la délimitation exacte figure sur le plan mentionné à l'article 1.
 
 - 1. Secteur 1 (réserve intégrale, 12,16 ha): A l'intérieur du secteur 1, toute intervention sylvicole ainsi que toute implantation de constructions ou d'installations est interdite.
-- 2. Secteur 2 (réserve partielle, 13,95 ha): A l'intérieur du secteur 2, seules les interventions visant à structurer le peuplement selon le concept d'entretien établi le 18 octobre 2000 par Philippe Morier-Genoud et Robert Jenni seront exécutées. Ce concept d'entretien fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la faune. Toute autre intervention sylvicole, toute récolte de bois ainsi que toute implantation de constructions ou d'installations à l'intérieur du secteur 2 est interdite.
+- 2. Secteur 2 (réserve partielle, 13,95 ha): A l'intérieur du secteur 2, seules les interventions visant à structurer le peuplement selon le concept d'entretien établi le 18 octobre 2000 par Philippe Morier-Genoud et Robert Jenni seront exécutées. Ce concept d'entretien fait partie intégrante de la présente ordonnance et peut être consulté au Service des forêts et de la nature. Toute autre intervention sylvicole, toute récolte de bois ainsi que toute implantation de constructions ou d'installations à l'intérieur du secteur 2 est interdite.
 
 <sup>2</sup> Les interventions et activités suivantes restent cependant possibles dans les deux secteurs:
 
-- a) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la faune. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
+- a) les interventions en cas de danger de pullulation du bostryche dans les peuplements voisins de la réserve. Ces interventions doivent être ordonnées par le Service des forêts et de la nature. Le bois sera laissé sur place après ébranchage et éventuellement écorçage;
 - b) les interventions sylvicoles le long des chemins de randonnée pédestre visant à assurer leur sécurité. Le bois sera laissé sur place;
 - c) les travaux d'entretien du sentier pédestre;
 - d) l'exercice de la chasse, la cueillette des champignons et la randonnée pédestre, sous réserve de la législation applicable en la matière.
 
 ###### Art. 3
 
-<sup>1</sup> Le Service des forêts et de la faune est chargé de l'exécution de cette ordonnance, qui entre en vigueur avec effet rétroactif au 1<sup>er</sup> décembre 2002.
+<sup>1</sup> Le Service des forêts et de la nature est chargé de l'exécution de cette ordonnance, qui entre en vigueur avec effet rétroactif au 1<sup>er</sup> décembre 2002.
 
 2002_145
 
@@ -68,18 +68,28 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.12.2002 | Acte | acte de base | 01.12.2002 | 2002_145 |
-| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 (d) |
-| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 1 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 1, 2. | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 2 al. 2, a) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.12.2002 | 01.12.2002 | 2002_145 |
-| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
-| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 al. 1, 2. | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 2 al. 2, a) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 
 [^1]: Acte classé sous 721.2.95 jusqu'au 14.09.2010.
 [^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
