@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2467/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2523/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.01.2019)
+vom 13.01.1983 (Stand 01.04.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -560,11 +560,11 @@ als Gesetz:[^3]
 - 1. die Voraussetzungen für den Besuch einer Schule für Hochbegabte;
 - 2. die anerkannten Schulen und den Beitrag der Schulgemeinde an das Schulgeld.
 
-###### Art. 53<sup>ter</sup>\* Schulgeld bei zivilrechtlicher Unterbringung
+###### Art. 53<sup>ter</sup>\* Schulgeld bei zivilrechtlicher Unterbringung innerhalb des Kantons\*
 
-<sup>1</sup> Bei auswärtiger zivilrechtlicher Unterbringung in ein Kinder- oder Jugendheim entrichtet die zuständige politische Gemeinde der Schulgemeinde am Ort, wo die Schülerin oder der Schüler untergebracht ist, das Schulgeld.
+<sup>1</sup> Bei auswärtiger zivilrechtlicher Unterbringung in ein Kinder- oder Jugendheim oder in eine Pflegefamilie im Kanton entrichtet der Schulträger am zivilrechtlichen Wohnsitz der Schülerin oder des Schülers dem Schulträger am Ort, wo die Schülerin oder der Schüler untergebracht ist, das Schulgeld.\*
 
-<sup>2</sup> Bei zivilrechtlicher Unterbringung in ein ausserkantonales Kinder- und Jugendheim entspricht das zu entrichtende Schulgeld den tatsächlichen Kosten, höchstens aber dem Durchschnitt der Kosten je Schülerin und Schüler der Volksschule im Kanton St.Gallen nach Art. 21 des Finanzausgleichsgesetzes vom 23. September 2007.[^22]
+<sup>2</sup> …\*
 
 ## (4.3.) 3. Verhalten
 
@@ -702,7 +702,7 @@ als Gesetz:[^3]
 
 ###### Art. 71<sup>bis</sup>\* Kündigungsschutz
 
-<sup>1</sup> Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 2011[^23] sachgemäss angewendet.
+<sup>1</sup> Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 2011[^22] sachgemäss angewendet.
 
 ###### Art. 72\* Auflösung des Arbeitsverhältnisses a) aus wichtigen Gründen
 
@@ -734,7 +734,7 @@ als Gesetz:[^3]
 
 ###### Art. 76 Lehr- und Erziehungspflicht
 
-<sup>1</sup> Die Lehrperson hat durch ihre Tätigkeit und durch ihr Vorbild die Erfüllung des Erziehungs- und Bildungsauftrags zu fördern und den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörde zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen[^24] und den weiteren Stellen zusammen, die für die Schule tätig sind.\*
+<sup>1</sup> Die Lehrperson hat durch ihre Tätigkeit und durch ihr Vorbild die Erfüllung des Erziehungs- und Bildungsauftrags zu fördern und den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörde zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen[^23] und den weiteren Stellen zusammen, die für die Schule tätig sind.\*
 
 <sup>2</sup> Sie benachrichtigt nach Rücksprache mit den Eltern und dem Schulrat die zuständige Stelle, wenn für eine Schülerin oder einen Schüler besondere Fürsorgemassnahmen angezeigt erscheinen.
 
@@ -805,7 +805,7 @@ als Gesetz:[^3]
 
 ###### Art. 81\* Grundsatz
 
-<sup>1</sup> Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar 2011[^25] sachgemäss angewendet.
+<sup>1</sup> Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar 2011[^24] sachgemäss angewendet.
 
 ###### Art. 82\* …
 
@@ -821,13 +821,13 @@ als Gesetz:[^3]
 
 ###### Art. 86<sup>bis</sup>\* Grundsatz
 
-<sup>1</sup> Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011[^26] sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
+<sup>1</sup> Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011[^25] sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
 
 ###### Art. 86<sup>ter</sup>\* Schlichtungsverfahren a) Schlichtungsstelle
 
 <sup>1</sup> Führt die Schlichtungsstelle in Personalsachen ein Schlichtungsverfahren für eine Lehrperson nach diesem Gesetz durch, gehören ihr neben der oder dem Vorsitzenden oder der oder dem stellvertretenden Vorsitzenden an:
 
-- a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,[^27] bezeichnetes Mitglied und Ersatzmitglied;
+- a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,[^26] bezeichnetes Mitglied und Ersatzmitglied;
 - b) je ein vom Erziehungsrat bezeichnetes Mitglied und Ersatzmitglied als Vertretung der Schulgemeinden.
 
 ###### Art. 86<sup>quater</sup>\* b) Eröffnung des Abschlusses
@@ -875,17 +875,17 @@ als Gesetz:[^3]
 
 ###### Art. 91 Teilnahme an Sitzungen des Schulrates
 
-<sup>1</sup> An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung[^28] mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.
+<sup>1</sup> An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung[^27] mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.
 
 <sup>2</sup> Die Lehrpersonen sind wie die Behördemitglieder zur Verschwiegenheit verpflichtet.
 
-<sup>3</sup> Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^29]. Schulrat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.
+<sup>3</sup> Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^28]. Schulrat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.
 
-## (5.4.) 4. Fachlehrpersonen[^30] für sonderpädagogische Massnahmen\*
+## (5.4.) 4. Fachlehrpersonen[^29] für sonderpädagogische Massnahmen\*
 
 ###### Art. 91<sup>bis</sup>\* Anwendbares Recht
 
-<sup>1</sup> Für die Fachlehrpersonen[^31] für sonderpädagogische Massnahmen werden die Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.\*
+<sup>1</sup> Für die Fachlehrpersonen[^30] für sonderpädagogische Massnahmen werden die Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.\*
 
 ###### Art. 91<sup>ter</sup>\* …
 
@@ -984,11 +984,11 @@ als Gesetz:[^3]
 
 <sup>3</sup> Er erlässt ein Geschäftsreglement.
 
-###### Art. 101 Präsidentin oder Präsident und Sekretärin oder Sekretär[^32]
+###### Art. 101 Präsidentin oder Präsident und Sekretärin oder Sekretär[^31]
 
-<sup>1</sup> Die Vorsteherin oder der Vorsteher[^33] des zuständigen Departementes[^34] gehört dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident[^35] an.\*
+<sup>1</sup> Die Vorsteherin oder der Vorsteher[^32] des zuständigen Departementes[^33] gehört dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident[^34] an.\*
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär[^36] des zuständigen Departementes[^37] nimmt an den Sitzungen als Sekretärin oder Sekretär[^38] mit beratender Stimme teil.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär[^35] des zuständigen Departementes[^36] nimmt an den Sitzungen als Sekretärin oder Sekretär[^37] mit beratender Stimme teil.
 
 ###### Art. 102 Fachkommissionen
 
@@ -1000,7 +1000,7 @@ als Gesetz:[^3]
 
 ###### Art. 103\* Stellung und Aufgaben
 
-<sup>1</sup> Das zuständige Departement[^39] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
+<sup>1</sup> Das zuständige Departement[^38] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
 
 ## (7.4.) 4. Regionale Schulaufsicht\*
 
@@ -1024,7 +1024,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Erziehungsrat wählt vier Rekursstellen Volksschule und bestimmt deren Einzugsgebiete.
 
-<sup>2</sup> Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern. Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes vom 23. Juni 2000[^40].
+<sup>2</sup> Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern. Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes vom 23. Juni 2000[^39].
 
 ###### Art. 110<sup>ter</sup>\* Unvereinbarkeit
 
@@ -1087,9 +1087,9 @@ als Gesetz:[^3]
 <sup>3</sup> Die Schulgemeinde trägt die Kosten. Sie kann:
 
 - a) von den Eltern Jugendlicher, die das 17. Altersjahr noch nicht vollendet haben, einen Beitrag an die Kosten der Verpflegung verlangen;
-- b) von Interessentinnen und Interessenten[^41], die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
+- b) von Interessentinnen und Interessenten[^40], die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
 
-# (8.) VIII. Privatunterricht[^42]
+# (8.) VIII. Privatunterricht[^41]
 
 ###### Art. 115 Aufsicht
 
@@ -1132,7 +1132,7 @@ als Gesetz:[^3]
 
 ###### Art. 122 Meldepflicht
 
-<sup>1</sup> Die Inhaberin oder der Inhaber[^43] der Privatschule meldet Eintritt und Austritt von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Schulrat am Wohnsitz der Eltern.
+<sup>1</sup> Die Inhaberin oder der Inhaber[^42] der Privatschule meldet Eintritt und Austritt von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Schulrat am Wohnsitz der Eltern.
 
 <sup>2</sup> Besucht die Schülerin oder der Schüler eine ausserkantonale Privatschule, so haben die Eltern dem Schulrat eine Bestätigung der Schule einzureichen.
 
@@ -1144,13 +1144,13 @@ als Gesetz:[^3]
 
 ###### Art. 124 Private Sonderschulen
 
-<sup>1</sup> Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften[^44] vorbehalten.
+<sup>1</sup> Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften[^43] vorbehalten.
 
 # (9.) IX. Verwaltungsverfahren und Rechtspflege
 
 ###### Art. 125 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege[^45], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege[^44], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 126\* …
 
@@ -1201,24 +1201,24 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 
-###### Art. 133 [^46]
+###### Art. 133 [^45]
 
-###### Art. 134 [^47]
+###### Art. 134 [^46]
 
-###### Art. 135 [^48]
+###### Art. 135 [^47]
 
-###### Art. 136 [^49]
+###### Art. 136 [^48]
 
-###### Art. 137 [^50]
+###### Art. 137 [^49]
 
-###### Art. 138 [^51]
+###### Art. 138 [^50]
 
 ###### Art. 139 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Erziehungsgesetz vom 7. April 1952;[^52]
-- b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.[^53]
+- a) das Erziehungsgesetz vom 7. April 1952;[^51]
+- b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.[^52]
 
 ###### Art. 140 Übergangsbestimmungen a) Neuorganisation der Schulgemeinden
 
@@ -1238,9 +1238,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Gewählte Lehrpersonen, die vor Vollzugsbeginn dieses Gesetzes ohne die entsprechende Ausbildung Unterricht an Sonderklassen oder an Realklassen erteilen, dürfen weiterhin unterrichten.
 
-<sup>2</sup> Sie können vom zuständigen Departement[^54] zum Besuch besonderer Kurse verpflichtet werden.
+<sup>2</sup> Sie können vom zuständigen Departement[^53] zum Besuch besonderer Kurse verpflichtet werden.
 
-<sup>3</sup> [^55]
+<sup>3</sup> [^54]
 
 ###### Art. 144 e) Privatschulen
 
@@ -1252,7 +1252,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.\*
 
-**Übergangsbestimmung des XII. Nachtrags vom 26. Juni 2012**[^56]
+**Übergangsbestimmung des XII. Nachtrags vom 26. Juni 2012**[^55]
 
 III.
 
@@ -1397,6 +1397,9 @@ nGS 18–9
 | Art. 50 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 53<sup>bis</sup> | eingefügt | 42–6 | 21.11.2006 | *keine Angabe* |
 | Art. 53<sup>ter</sup> | eingefügt | 47–54 | 31.01.2012 | *keine Angabe* |
+| Art. 53<sup>ter</sup> | Artikeltitel geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 53<sup>ter</sup>, Abs. 1 | geändert | 2019-024 | 29.01.2019 | 01.04.2019 |
+| Art. 53<sup>ter</sup>, Abs. 2 | aufgehoben | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 54<sup>bis</sup> | eingefügt | 2018-044 | 30.01.2018 | 01.08.2018 |
 | Art. 55 | geändert | 37–3 | 08.11.2001 | *keine Angabe* |
 | Art. 55<sup>bis</sup> | eingefügt | 37–3 | 08.11.2001 | *keine Angabe* |
@@ -1847,6 +1850,9 @@ nGS 18–9
 | 30.01.2018 | 01.08.2018 | Art. 97, Abs. 1 | geändert | 2018-044 |
 | 30.01.2018 | 01.08.2018 | Art. 131, Abs. 1 | geändert | 2018-044 |
 | 14.08.2018 | 01.01.2019 | Art. 16, Abs. 1 | geändert | 2018-062 |
+| 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup> | Artikeltitel geändert | 2019-024 |
+| 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup>, Abs. 1 | geändert | 2019-024 |
+| 29.01.2019 | 01.04.2019 | Art. 53<sup>ter</sup>, Abs. 2 | aufgehoben | 2019-024 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
@@ -1869,38 +1875,37 @@ nGS 18–9
 [^19]: Art. 38 Abs. 2 Bst. a VSG, sGS 213.1.
 [^20]: Art. 37<sup>bis</sup> VSG, sGS 213.1.
 [^21]: IVSE, sGS 381.31.
-[^22]: sGS 813.1.
-[^23]: sGS 143.1.
-[^24]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^22]: sGS 143.1.
+[^23]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^24]: sGS 143.1.
 [^25]: sGS 143.1.
-[^26]: sGS 143.1.
-[^27]: Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
-[^28]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
-[^29]: sGS 951.1.
-[^30]: Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
-[^31]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
+[^26]: Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
+[^27]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
+[^28]: sGS 951.1.
+[^29]: Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
+[^30]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
+[^31]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
 [^32]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^33]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^34]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^33]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^34]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
 [^35]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^36]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^37]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-[^38]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^39]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
-[^40]: SR 935.61.
-[^41]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^42]: Art. 3 Bst. a KV, sGS 111.1.
-[^43]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^44]: SoG, sGS 213.95.
-[^45]: sGS 951.1.
+[^36]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^37]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^38]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
+[^39]: SR 935.61.
+[^40]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^41]: Art. 3 Bst. a KV, sGS 111.1.
+[^42]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^43]: SoG, sGS 213.95.
+[^44]: sGS 951.1.
+[^45]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^46]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^47]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^48]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^49]: Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
-[^50]: Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
-[^51]: Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
-[^52]: nGS 8, 1; nGS 9, 859 (sGS 211.1).
-[^53]: bGS 1, 462 (sGS 214.1).
-[^54]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-[^55]: Abs. 3 überholt durch VI. NG zum LBG und II. NG.
-[^56]: nGS 47–85.
+[^48]: Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
+[^49]: Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
+[^50]: Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
+[^51]: nGS 8, 1; nGS 9, 859 (sGS 211.1).
+[^52]: bGS 1, 462 (sGS 214.1).
+[^53]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^54]: Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+[^55]: nGS 47–85.
