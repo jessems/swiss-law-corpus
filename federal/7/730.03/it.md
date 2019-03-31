@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-766-20180101-it-pdf-a.pdf"
+version: "2019-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-766-20190401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla promozione della produzione di elettricità generata
 a partire da energie rinnovabili
 (Ordinanza sulla promozione dell’energia, OPEn)
-del 1° novembre 2017 (Stato 1° gennaio 2018)
+del 1° novembre 2017 (Stato 1° aprile 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 30 settembre 20161 sull’energia (LEne),
@@ -292,6 +292,10 @@ l’intera produzione.
 3 I tassi di rimunerazione vengono verificati periodicamente e adeguati in caso di
 
 modifica importante delle circostanze.
+4 Il premio per l’immissione in rete si riduce del 7,1495 per cento per i gestori di
+
+impianti che sono assoggettati all’imposta secondo gli articoli 10–13 della legge del
+12 giugno 20096 sull’IVA (LIVA).7
 Art. 17
 
 Durata della rimunerazione e requisiti minimi
@@ -336,6 +340,19 @@ Smaltimento della lista d’attesa
 1 Se vi sono nuovamente risorse disponibili, l’UFE determina contingenti confor-
 
 memente ai quali possono essere considerati gli impianti inseriti nella lista d’attesa.
+
+6
+7
+
+RS 641.20
+Introdotto il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+
+5
+
+730.03
+
+Energia in generale
+
 2 Gli impianti nella lista d’attesa per gli impianti fotovoltaici sono presi in conside-
 
 razione secondo la data di presentazione della domanda.
@@ -346,15 +363,10 @@ a.
 
 gli impianti per i quali è pervenuta una notifica di messa in esercizio o per i
 quali è stata presentata la notifica dello stato di avanzamento del progetto
-5
-
-730.03
-
-Energia in generale
-
 ovvero, nel caso delle piccole centrali idroelettriche e degli impianti eolici,
 la seconda notifica dello stato di avanzamento del progetto: secondo la data
 di presentazione di tale notifica;
+
 b.
 
 gli altri progetti: secondo la data di presentazione della domanda.
@@ -392,11 +404,24 @@ di avanzamento del progetto nel rispetto dei termini e mettere in esercizio l’
 2 Gli stati di avanzamento del progetto e la messa in esercizio nonché i relativi
 
 termini sono determinati negli allegati 1.1–1.5.
-3 Se il richiedente non è in grado di rispettare i termini per gli stati di avanzamento
+2bis I termini per gli stati di avanzamento del progetto e la messa in esercizio sono
 
-del progetto e la messa in esercizio per ragioni a lui non imputabili, l’organo
-d’esecuzione può prorogarli su richiesta. La domanda va presentata per scritto entro
-la scadenza del termine pertinente.
+sospesi per la durata delle procedure di ricorso concernenti la progettazione, concessione o costruzione.8
+3 Se il richiedente non è in grado di rispettare i termini per gli stati di avanzamento
+del progetto e la messa in esercizio per ragioni a lui non imputabili, su richiesta
+
+8
+
+6
+
+Introdotto il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+
+O sulla promozione dell’energia
+
+730.03
+
+l’organo d’esecuzione può prorogarli al massimo della durata equivalente al termine
+previsto. La domanda va presentata per scritto entro la scadenza di questo termine.9
 4 Il richiedente è tenuto a notificare per scritto, di volta in volta entro due settimane,
 gli stati di avanzamento del progetto raggiunti.
 5 Egli è tenuto a presentare la notifica completa di messa in esercizio al più tardi un
@@ -404,14 +429,7 @@ gli stati di avanzamento del progetto raggiunti.
 mese dalla messa in esercizio. Se non rispetta tale termine, fino al momento in cui la
 notifica viene presentata non ha diritto all’erogazione del premio per l’immissione di
 elettricità.
-
-6
-
-O sulla promozione dell’energia
-
 Art. 24
-
-730.03
 
 Decisione
 
@@ -465,10 +483,19 @@ Versamento della rimunerazione
 
 a.
 
+9
+
 ai gestori di impianti nella commercializzazione diretta: il premio per
 l’immissione di elettricità;
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
 
+7
+
+730.03
 b.
+
+Energia in generale
 
 ai gestori che immettono l’elettricità proveniente dai loro impianti al prezzo
 di mercato di riferimento: il premio per l’immissione di elettricità e il prezzo
@@ -488,19 +515,27 @@ computare tali importi nel periodo di pagamento successivo.
 il prezzo di mercato di riferimento è superiore al tasso di rimunerazione,
 l’organo d’esecuzione fattura ai gestori trimestralmente la parte eccedente.
 
-7
-
-730.03
-
-Energia in generale
-
 5 La rimunerazione viene versata fino al termine del mese intero nel quale scade la
 
 durata della rimunerazione.
 6 Se il gestore non presenta entro i termini fissati e in forma integrale le informazioni
 
-necessarie per i versamenti di cui al capoverso 1, il diritto alla rimunerazione decade
-fino a quando tali informazioni non saranno state presentate.
+necessarie per i versamenti di cui al capoverso 1, o se non riconosce le direttive del
+gruppo di bilancio per le energie rinnovabili approvate dall’UFE, il diritto alla
+rimunerazione decade fino al momento della presentazione di tali informazioni o del
+riconoscimento delle direttive.10
+7 Se un impianto preleva dalla rete più elettricità di quanta ne immetta, l’organo
+
+d’esecuzione addebita:
+a.
+
+ai gestori degli impianti in regime di commercializzazione diretta: il premio
+per l’immissione in rete;
+
+b.
+
+ai gestori che immettono in rete elettricità al prezzo di mercato di riferimento: il premio per l’immissione in rete e il prezzo di mercato di riferimento.11
+
 Art. 26
 
 Indennità di gestione
@@ -531,6 +566,19 @@ e dei gestori di rete
 1 Il gruppo di bilancio per le energie rinnovabili ritira l’elettricità dai gestori che la
 
 immettono in rete al prezzo di mercato di riferimento e il cui impianto è dotato di un
+10
+11
+
+8
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+Introdotto il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+
+O sulla promozione dell’energia
+
+730.03
+
 dispositivo per la misurazione del profilo di carico con trasmissione dei dati automatica o di un sistema di misurazione intelligente. Esso versa all’organo d’esecuzione il
 prezzo di mercato di riferimento per l’elettricità ritirata secondo il piano previsionale.
 2 I gestori di rete ritirano l’elettricità dai gestori che la immettono nella loro rete al
@@ -555,13 +603,6 @@ indicare tutte le modifiche che intende effettuare all’impianto precedente.
 3 Negli impianti fotovoltaici il tasso di rimunerazione originario viene ridotto dalla
 
 messa in esercizio dell’ampliamento o del rinnovamento. Il nuovo tasso di rimunerazione si calcola sulla base del valore medio ponderato secondo la potenza tra il
-
-8
-
-O sulla promozione dell’energia
-
-730.03
-
 tasso di rimunerazione determinante al momento della prima messa in esercizio e il
 tasso di rimunerazione di 0 ct./kWh per l’ampliamento o il rinnovamento.
 4 Un impianto fotovoltaico è escluso da tale riduzione se è garantito che l’elettricità
@@ -587,6 +628,12 @@ o dei requisiti minimi
 o non sono più rispettati, non sussiste nessun diritto al premio per l’immissione in
 rete. Se è previsto un periodo di valutazione, il diritto al premio per l’immissione in
 rete decade retroattivamente per l’intero periodo. La rimunerazione ottenuta in
+9
+
+730.03
+
+Energia in generale
+
 eccesso deve essere restituita all’organo d’esecuzione. Essa può essere compensata
 con future prestazioni.
 2 A partire dal momento in cui i requisiti per il diritto o i requisiti minimi sono
@@ -612,18 +659,8 @@ di elettricità
 1 L’organo d’esecuzione dispone l’esclusione di un gestore dal sistema di rimunera-
 
 zione per l’immissione di elettricità, se i requisiti per il diritto o i requisiti minimi:
-
-9
-
-730.03
-
-Energia in generale
-
-a.
-
-non sono rispettati ripetutamente e per tale ragione il premio per l’immissione in rete non è stato versato nel corso di tre anni civili almeno una volta
-per anno (art. 29 cpv. 1);
-
+a.12 non sono rispettati ripetutamente e per tale ragione il premio per l’immissione in rete non è stato versato nel corso di tre anni civili consecutivi
+(art. 29 cpv. 1);
 b.
 
 non sono rispettati nel corso di un intero anno civile dopo la scadenza del
@@ -643,7 +680,20 @@ Art. 31
 
 Esclusione del contributo d’investimento
 
-Fintantoché un gestore ottiene per un impianto un finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne o una rimunerazione per l’immissione in rete di elettricità non è possibile accordargli né una rimunerazione unica né
+Fintantoché un gestore ottiene per un impianto un finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne o una rimunerazione per l’immis-
+
+12
+
+10
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+O sulla promozione dell’energia
+
+730.03
+
+sione in rete di elettricità non è possibile accordargli né una rimunerazione unica né
 un contributo d’investimento.
 Art. 32
 
@@ -673,21 +723,14 @@ b.
 
 in modo tale da non scendere al di sotto della produzione minima attesa in base
 all’ubicazione e all’orientamento.
-
-10
-
-O sulla promozione dell’energia
-
 Art. 34
-
-730.03
 
 Restituzione della rimunerazione unica e dei contributi
 d’investimento
 
 1 Per la restituzione della rimunerazione unica e dei contributi d’investimento si
 
-applicano per analogia gli articoli 28–30 della legge del 5 ottobre 19906 sui sussidi.
+applicano per analogia gli articoli 28–30 della legge del 5 ottobre 199013 sui sussidi.
 2 La restituzione della rimunerazione unica o dei contributi d’investimento è richie-
 
 sta interamente o parzialmente in particolare se non sussistono o non sussistono più i
@@ -696,25 +739,33 @@ requisiti relativi all’esercizio e al funzionamento secondo l’articolo 33.
 dei contributi d’investimento se le condizioni del mercato dell’energia determinano
 una redditività eccessiva.
 
-Art. 35
+Art. 3514
 
 Termine di attesa
 
-1 La durata minima durante la quale il gestore non può chiedere un’altra rimunera-
+La durata minima durante la quale il gestore non può chiedere un’altra rimunerazione unica o altri contributi d’investimento è di:
 
-zione unica o altri contributi d’investimento è di:
+13
+14
+
 a.
 
-15 anni nel caso di impianti fotovoltaici e di IIR;
+15 anni nel caso di IIR;
 
 b.
 
 10 anni nel caso di impianti a gas di depurazione e di centrali elettriche a
 legna di importanza regionale.
 
-2 Tale durata minima non vale per gli impianti fotovoltaici per i quali il gestore ha
+RS 616.1
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
 
-ottenuto una rimunerazione conformemente al diritto anteriore.
+11
+
+730.03
+
+Energia in generale
 
 Capitolo 4: Rimunerazione unica per impianti fotovoltaici
 Sezione 1: Disposizioni generali
@@ -739,17 +790,6 @@ Calcolo della rimunerazione unica e adeguamento degli importi
 1 La rimunerazione unica è composta di un contributo di base e di un contributo
 
 legato alla potenza.
-
-6
-
-RS 616.1
-
-11
-
-730.03
-
-Energia in generale
-
 2 Gli importi sono determinati nell’allegato 2.1. Il Dipartimento federale dell’am-
 
 biente, dei trasporti, dell’energia e delle comunicazioni (DATEC) li verifica
@@ -773,6 +813,12 @@ esercizio dei singoli elementi dell’impianto.
 se categorie di impianti secondo l’articolo 6, il contributo di base è calcolato sulla
 scorta del valore medio degli importi ponderato in base alla potenza e il contributo
 legato alla potenza in funzione degli elementi della potenza per categoria.
+
+12
+
+O sulla promozione dell’energia
+
+730.03
 
 Sezione 2: Ordine di presa in considerazione e lista d’attesa
 Art. 39
@@ -806,12 +852,6 @@ una lista d’attesa per gli impianti fotovoltaici di grandi dimensioni.
 possono essere presi in considerazione i progetti delle liste d’attesa degli impianti
 fotovoltaici di piccole e di grandi dimensioni.
 
-12
-
-O sulla promozione dell’energia
-
-730.03
-
 Sezione 3:
 Procedura di domanda per gli impianti fotovoltaici di piccole
 dimensioni
@@ -833,7 +873,13 @@ contributo legato alla potenza (all. 2.1 n. 2) a partire dalla potenza di 100 kW
 per lo stesso impianto il gestore ha già presentato una domanda secondo
 l’articolo 21 o 43, questa domanda è considerata ritirata con la presentazione della
 domanda di cui al capoverso 1.
+
+13
+
+730.03
 Art. 42
+
+Energia in generale
 
 Determinazione della rimunerazione unica
 
@@ -866,21 +912,21 @@ Se sussistono presumibilmente i requisiti per il diritto e vi sono sufficienti r
 disposizione, l’organo d’esecuzione garantisce la rimunerazione unica con una
 decisione di principio e determina il contributo massimo sulla base della potenza
 menzionata nella domanda e degli importi fissati nell’allegato 2.1.
-13
-
-730.03
-
-Energia in generale
-
 Art. 45
 
 Termine e notifica di messa in esercizio
 
-1 L’impianto deve essere messo in esercizio al più tardi entro 12 mesi dalla garanzia
+1 L’impianto deve essere messo in esercizio al più tardi:
 
-di principio di cui all’articolo 44.
+a.
+
+12 mesi dopo la garanzia di principio di cui all’articolo 44;
+
+b.
+
+6 anni dopo la garanzia di principio di cui all’articolo 44, se per la costruzione dell’impianto è necessario modificare le basi pianificatorie.15
+
 2 La messa in esercizio deve essere notificata all’organo d’esecuzione al più tardi tre
-
 mesi dalla messa in esercizio.
 3 La notifica di messa in esercizio deve contenere le indicazioni e i documenti di cui
 
@@ -889,7 +935,19 @@ all’allegato 2.1 numero 4.2.
 
 può essere rispettato, l’organo d’esecuzione può prorogarlo su richiesta. La richiesta
 deve essere presentata prima della scadenza del termine.
+
+15
+
+14
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+O sulla promozione dell’energia
+
 Art. 46
+
+730.03
 
 Decisione
 
@@ -935,14 +993,8 @@ Misura considerevole dell’ampliamento o del rinnovamento
 costruttive:
 a.
 
-14
-
 la portata massima normale dell’acqua derivante dalle acque già utilizzate
 viene aumentata di almeno il 20 per cento;
-
-O sulla promozione dell’energia
-
-730.03
 
 b.
 
@@ -954,17 +1006,26 @@ viene utilizzata altra acqua equivalente ad almeno il 10 per cento della media
 della quantità di acqua annua utilizzata negli ultimi cinque anni d’esercizio
 completi prima della messa in esercizio dell’ampliamento;
 
-d.
-
-il volume utile subisce un aumento pari ad almeno il 15 per cento; o
-
+d.16 il volume utile viene aumentato sia di almeno il 15 per cento che di 150 000
+metri cubi; o
 e.
+
+16
 
 la produzione netta annua media rapportata alla media degli ultimi cinque
 anni d’esercizio completi prima della presentazione della domanda per
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+15
+
+730.03
+
+Energia in generale
+
 l’ottenimento di un contributo d’investimento viene aumentata di almeno il
 20 per cento o 30 GWh.
-
 2 Il rinnovamento di un impianto è considerato considerevole se:
 
 a.
@@ -1017,12 +1078,6 @@ adeguamento delle aliquote.
 
 ridotto della quota non appartenente alla sovranità svizzera.
 
-15
-
-730.03
-
-Energia in generale
-
 Sezione 2:
 Ordine di presa in considerazione degli impianti idroelettrici
 con una potenza massima di 10 MW e lista d’attesa
@@ -1034,6 +1089,13 @@ Ordine di presa in considerazione
 
 s’intende ampliare o rinnovare in misura considerevole un impianto idroelettrico con
 una potenza massima di 10 MW è la data di presentazione della domanda.
+
+16
+
+O sulla promozione dell’energia
+
+730.03
+
 2 Se non tutte le domande presentate lo stesso giorno possono essere prese in consi-
 
 derazione, vengono dapprima presi in considerazione i progetti degli impianti con la
@@ -1061,7 +1123,7 @@ Risorse disponibili
 
 1 Le risorse che possono essere utilizzate per i contributi d’investimento per gli
 
-impianti idroelettrici con una potenza superiore ai 10 MW (art. 36 cpv. 2 OEn7)
+impianti idroelettrici con una potenza superiore ai 10 MW (art. 36 cpv. 2 OEn17)
 vengono attribuite ogni due anni.
 2 Il biennio inizia il 1° gennaio dell’anno in cui cade il giorno di riferimento. I giorni
 
@@ -1072,18 +1134,7 @@ di riferimento sono il 30 giugno 2018, il 30 giugno 2020, il 30 giugno 2022, il
 in considerazione e in seguito rimangono ancora disponibili risorse sufficienti, anche
 le domande presentate successivamente possono essere prese in considerazione fino
 a quando le risorse previste per tale biennio sono esaurite.
-
-7
-
-16
-
-RS 730.01
-
-O sulla promozione dell’energia
-
 Art. 52
-
-730.03
 
 Ordine di presa in considerazione
 
@@ -1097,6 +1148,16 @@ integralmente con le risorse disponibili per il biennio.
 3 Se in seguito rimangono ancora a disposizione risorse pari ad almeno il 50 per
 
 cento del contributo d’investimento da accordare al progetto per la realizzazione di
+17
+
+RS 730.01
+
+17
+
+730.03
+
+Energia in generale
+
 un impianto nuovo o di un ampliamento che segue nell’ordine di presa in considerazione, viene preso in considerazione anche tale progetto. Le risorse disponibili nel
 giorno di riferimento successivo si riducono dell’importo necessario per tale progetto.
 4 Se le risorse restanti sono inferiori al 50 per cento, non vengono prese in conside-
@@ -1130,12 +1191,6 @@ passata in giudicato o, se per un progetto non occorre una licenza di costruzion
 quando è dimostrato che il progetto è pronto alla realizzazione.
 3 Essa deve contenere tutte le indicazioni e i documenti di cui all’allegato 2.2.
 
-17
-
-730.03
-
-Energia in generale
-
 Art. 54
 
 Garanzia di principio
@@ -1144,6 +1199,9 @@ Se dall’esame della domanda risulta che sussistono i requisiti per il diritto 
 disponibili sufficienti risorse per la presa in considerazione della domanda, l’UFE
 accorda il contributo d’investimento con garanzia di principio e determina quanto
 segue:
+
+18
+
 a.
 
 l’ammontare del contributo d’investimento in per cento dei costi d’investimento computabili considerando i maggiori costi non ammortizzabili previsti;
@@ -1160,7 +1218,11 @@ d.
 
 il piano di pagamento secondo l’articolo 60;
 
+O sulla promozione dell’energia
+
 e.
+
+730.03
 
 il termine entro il quale l’impianto deve essere messo in esercizio.
 
@@ -1223,13 +1285,7 @@ Notifica della produzione netta
 
 Dopo il quinto anno d’esercizio intero occorre notificare all’UFE la produzione netta
 annuale a partire dalla messa in esercizio.
-18
-
-O sulla promozione dell’energia
-
 Art. 59
-
-730.03
 
 Determinazione definitiva del contributo d’investimento
 
@@ -1246,6 +1302,13 @@ d’acqua e della produzione netta media annua notificata.
 3 Sulla base dell’esito della verifica di cui al capoverso 1 e del calcolo di cui al
 
 capoverso 2 viene determinato l’ammontare definitivo del contributo d’investimento.
+
+19
+
+730.03
+
+Energia in generale
+
 4 Se la produzione netta annuale media è inferiore rispetto alla produzione indicata
 
 nella domanda o alla produzione supplementare, il contributo d’investimento può
@@ -1293,11 +1356,6 @@ sono adeguati; e
 d.
 
 le relative attività sono eseguite in modo efficiente.
-19
-
-730.03
-
-Energia in generale
 
 2 I costi di pianificazione e di gestione dei lavori sono computati al massimo fino
 
@@ -1306,20 +1364,31 @@ all’ammontare del 15 per cento dei costi di costruzione computabili.
 
 di direzione dei lavori sono computabili soltanto se sono usuali e possono essere
 comprovati mediante un rapporto di lavoro dettagliato.
-Art. 62
+
+20
+
+O sulla promozione dell’energia
+
+Art. 6218
+
+730.03
 
 Costi non computabili
 
-Non sono computabili in particolare i costi:
+1 Non sono computabili in particolare i costi:
+
 a.
 
-generati prima della garanzia di principio o dell’autorizzazione dell’UFE
-all’inizio anticipato dei lavori per la costruzione di elementi dell’impianto;
+inerenti a parti dell’impianto che servono al pompaggio-turbinaggio;
 
 b.
 
-rimunerati in altro modo, segnatamente i costi per le misure di cui all’articolo 83a della legge federale del 24 gennaio 19918 sulla protezione delle acque (LPAc) e i provvedimenti di cui all’articolo 10 della legge federale del
-21 giugno 19919 sulla pesca (LFSP).
+rimunerati in altro modo, segnatamente i costi per le misure di cui all’articolo 83a della legge federale del 24 gennaio 199119 sulla protezione delle
+acque (LPAc) e i provvedimenti di cui all’articolo 10 della legge federale del
+21 giugno 199120 sulla pesca (LFSP).
+
+2 Se una parte dell’impianto non serve esclusivamente al pompaggio-turbinaggio,
+non sono computabili solamente i costi inerenti al pompaggio-turbinaggio.
 
 Art. 63
 
@@ -1332,26 +1401,50 @@ di denaro da computare.
 2 I deflussi di denaro computabili e gli afflussi di denaro da computare vanno sconta-
 
 ti con il tasso d’interesse calcolatorio di cui all’articolo 66.
-3 Nel caso di ampliamenti di impianti esistenti sono determinanti unicamente gli
+3 Nel
 
-ulteriori afflussi di denaro risultanti dall’ampliamento in questione.
-4 Nel caso di rinnovamenti di impianti esistenti sono determinanti gli afflussi di
+caso di ampliamenti sono determinanti gli afflussi di denaro risultanti
+dall’ampliamento che possono essere conseguiti all’interno e all’esterno dell’impianto.21
 
-denaro conseguibili a partire dall’intera produzione netta dell’impianto.
+4 Nel caso di rinnovamenti sono determinanti gli afflussi di denaro conseguibili a
+
+partire dall’intera produzione netta dell’impianto rinnovato nonché gli altri afflussi
+di denaro che possono essere conseguiti a seguito del rinnovamento fuori dall’impianto.22
+4bis Nel caso di impianti con una quota di pompaggio-turbinaggio, i deflussi e gli
+afflussi di denaro derivanti dal pompaggio-turbinaggio non vanno considerati.23
 5 L’UFE mette a disposizione le basi e i formulari necessari per il calcolo dei mag-
 
 giori costi non ammortizzabili. Tra questi figura in particolare uno scenario dei
 prezzi allestito su base oraria e aggiornato annualmente.
+
+18
+19
+20
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+RS 814.20
+RS 923.0
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+Introdotto il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+
+21
+
+730.03
+
+Energia in generale
+
 Art. 64
 
 Deflussi di denaro computabili
 
 1 I deflussi di denaro computabili si compongono:
-
-8
-9
-
-20
 
 a.
 
@@ -1370,13 +1463,6 @@ d.
 
 degli altri costi, in particolare i costi per l’energia che le eventuali pompe
 d’alimentazione necessitano, ai prezzi di mercato, e i costi legati alla sostituzione dell’accumulo di acqua;
-
-RS 814.20
-RS 923.0
-
-O sulla promozione dell’energia
-
-730.03
 
 e.
 
@@ -1411,7 +1497,17 @@ Tasso d’interesse calcolatorio
 Il tasso d’interesse calcolatorio corrisponde al costo medio ponderato del capitale. Il
 calcolo e la comunicazione si determinano, fatte salve le deroghe menzionate
 nell’allegato 3, sulla scorta dell’articolo 13 capoversi 3 lettera b e 3bis in combinato
-disposto con l’allegato 1 dell’ordinanza del 14 marzo 200810 sull’approvvigionamento elettrico (OAEl).
+disposto con l’allegato 1 dell’ordinanza del 14 marzo 200824 sull’approvvigionamento elettrico (OAEl).
+
+24
+
+22
+
+RS 734.71
+
+O sulla promozione dell’energia
+
+730.03
 
 Capitolo 6: Contributi d’investimento per gli impianti a biomassa
 Sezione 1: Requisiti per il diritto
@@ -1421,8 +1517,8 @@ Definizioni
 
 1 Per IIR secondo l’articolo 24 capoverso 1 lettera c LEne s’intendono gli impianti
 
-per il trattamento termico dei rifiuti di cui agli articoli 31 e 32 dell’ordinanza del 4
-dicembre 201511 sui rifiuti.
+per il trattamento termico dei rifiuti urbani di cui agli articoli 31 e 32 dell’ordinanza
+del 4 dicembre 201525 sui rifiuti.26
 2 Per impianti a gas di depurazione secondo l’articolo 24 capoverso 1 lettera c LEne
 
 s’intendono gli impianti per lo sfruttamento dei gas di depurazione prodotti dagli
@@ -1432,18 +1528,7 @@ che in tali impianti vengano fatti fermentare anche cosubstrati.
 
 verso 1 lettera c LEne s’intendono gli impianti per la produzione di elettricità a
 legna che non eccedono il fabbisogno energetico regionale di elettricità e calore.
-10
-11
-
-RS 734.71
-RS 814.600
-
-21
-
-730.03
 Art. 68
-
-Energia in generale
 
 Misura considerevole dell’ampliamento o del rinnovamento
 
@@ -1483,6 +1568,19 @@ Requisiti energetici minimi
 caso di rinnovamenti considerevoli, dopo il rinnovamento l’impianto deve
 produrre almeno la stessa quantità di elettricità di prima del rinnovamento.
 
+25
+26
+
+RS 814.600
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+23
+
+730.03
+
+Energia in generale
+
 Sezione 2: Aliquote
 Art. 70
 
@@ -1505,9 +1603,6 @@ Art. 71
 Contributo massimo
 
 Il contributo d’investimento non deve eccedere i seguenti importi:
-
-22
-
 a.
 
 6 milioni di franchi per gli IIR;
@@ -1519,10 +1614,6 @@ b.
 c.
 
 3,75 milioni di franchi per le centrali elettriche a legna di importanza regionale.
-
-O sulla promozione dell’energia
-
-730.03
 
 Sezione 3: Ordine di presa in considerazione e lista d’attesa
 Art. 72
@@ -1549,6 +1640,12 @@ d’attesa.
 3 Se vi sono nuovamente risorse disponibili, i progetti vengono presi in considera-
 
 zione secondo la data di presentazione della domanda.
+
+24
+
+O sulla promozione dell’energia
+
+730.03
 
 Sezione 4: Procedura di domanda
 Art. 74
@@ -1583,12 +1680,6 @@ l’importo massimo che il contributo d’investimento non deve eccedere;
 c.
 
 entro quando al più tardi occorre avviare i lavori;
-
-23
-
-730.03
-
-Energia in generale
 
 d.
 
@@ -1631,6 +1722,13 @@ Proroga dei termini
 
 La proroga dei termini per la messa in esercizio e la presentazione della notifica di
 conclusione dei lavori è retta per analogia dall’articolo 57.
+
+25
+
+730.03
+
+Energia in generale
+
 Art. 79
 
 Determinazione definitiva del contributo d’investimento
@@ -1661,13 +1759,7 @@ l’ammontare dei contributi da versare per tranche nella garanzia di principio 
 all’articolo 75 (piano di pagamento).
 3 La prima tranche non può essere versata prima dell’inizio dei lavori. Se in virtù
 
-dell’articolo 32 è stato autorizzato un inizio anticipato dei lavori, il primo versamen24
-
-O sulla promozione dell’energia
-
-730.03
-
-to deve essere effettuato non prima che sussista una garanzia di principio secondo
+dell’articolo 32 è stato autorizzato un inizio anticipato dei lavori, il primo versamento deve essere effettuato non prima che sussista una garanzia di principio secondo
 l’articolo 75.
 4 L’ultima tranche può essere versata soltanto dopo la determinazione definitiva del
 
@@ -1686,10 +1778,11 @@ Art. 82
 Costi non computabili
 
 Non sono computabili in particolare i costi:
-a.
+a.27 ...
 
-generati prima della garanzia di principio e dell’autorizzazione dell’inizio
-anticipato dei lavori dell’UFE per la costruzione di elementi dell’impianto;
+27
+
+26
 
 b.
 
@@ -1699,13 +1792,18 @@ c.
 
 per gli elementi d’impianto destinati al trattamento delle acque reflue;
 
-d.
+Abrogata dal n. II dell’O del 27 feb. 2019, con effetto dal 1° apr. 2019 (RU 2019 923).
 
-per gli elementi d’impianto destinati alla preparazione di combustibile o
-all’esercizio di una rete di teleriscaldamento.
+O sulla promozione dell’energia
+
+d.
 
 Art. 83
 
+730.03
+
+per gli elementi d’impianto destinati alla preparazione di combustibile o
+all’esercizio di una rete di teleriscaldamento.
 Maggiori costi non ammortizzabili
 
 Il calcolo dei maggiori costi non ammortizzabili secondo l’articolo 29 capoverso 2
@@ -1736,13 +1834,7 @@ due per cento dei costi d’investimento all’anno.
 
 presi in considerazione in qualità di costi ricorrenti le imposte dirette nonché i costi
 d’energia dedotti i ricavi risultanti dalla vendita di calore.
-
-25
-
-730.03
 Art. 85
-
-Energia in generale
 
 Afflussi di denaro da computare
 
@@ -1769,6 +1861,12 @@ Per determinare il periodo di utilizzazione restante si fa riferimento al period
 utilizzazione dell’elemento costituente appena incorporato che presenta il periodo di
 utilizzazione più lungo secondo la tabella del periodo di utilizzazione di cui
 all’allegato 2.3.
+
+27
+
+730.03
+
+Energia in generale
 
 Capitolo 7:
 Premio di mercato per l’elettricità proveniente dagli impianti
@@ -1802,13 +1900,6 @@ vigionamento elettrico invece che dal proprietario (art. 30 cpv. 2 LEne) se la s
 acquisizione dell’elettricità si basa su un contratto concluso dopo il 1° gennaio 2016
 e a breve e medio termine. Il diritto al premio di mercato non passa all’impresa di
 approvvigionamento elettrico.
-
-26
-
-O sulla promozione dell’energia
-
-730.03
-
 4 Per il passaggio del rischio e del diritto al premio di mercato nel rapporto tra gestori e proprietari, il capoverso 3 si applica per analogia.
 
 Art. 89
@@ -1835,6 +1926,13 @@ temporale come ricavo.
 5 Se a un’unione di impianti che dà diritto al premio di mercato appartiene un im-
 
 pianto singolo inserito nel sistema di rimunerazione per l’immissione di elettricità,
+
+28
+
+O sulla promozione dell’energia
+
+730.03
+
 come suo ricavo è determinante la sua rimunerazione per l’immissione di elettricità
 (art. 21 cpv. 3 LEne).
 Art. 90
@@ -1866,12 +1964,6 @@ l’articolo 66. Gli ammortamenti vanno effettuati in genere rispettando l’att
 prassi per l’impianto pertinente.
 3 L’UFE determina in una direttiva i costi d’esercizio e del capitale computabili.
 
-27
-
-730.03
-
-Energia in generale
-
 Sezione 2: Premio di mercato e servizio universale
 Art. 91
 
@@ -1887,7 +1979,10 @@ universale.
 servizio universale (art. 31 cpv. 2 LEne). Essi la generano riducendo la prima deduzione (cpv. 1) di altra elettricità derivante da energie rinnovabili che non è sostenuta
 né nel sistema di rimunerazione per l’immissione di elettricità né in altro modo.
 L’elettricità proveniente da impianti terzi può essere inserita nella quantità di energia
-oggetto di riduzione soltanto se:12
+oggetto di riduzione soltanto se:28
+
+28
+
 a.
 
 l’acquisizione si basa su contratti conclusi a medio o a lungo termine e sussiste la garanzia d’origine relativa a tale acquisizione; o
@@ -1896,7 +1991,14 @@ b.
 
 l’elettricità è stata ritirata secondo l’articolo 15 LEne.
 
+La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7783).
+
+29
+
+730.03
 Art. 92
+
+Energia in generale
 
 Ripartizione nel portafoglio tra premio di mercato e servizio
 universale
@@ -1926,18 +2028,7 @@ dall’elettricità contenuta nel portafoglio derivante dai grandi impianti idro
 vendite di elettricità nel servizio universale per l’intero portafoglio un importo
 maggiore rispetto a quanto necessario alla copertura dei costi di produzione, il
 premio di mercato si riduce proporzionalmente.
-
-12
-
-28
-
-La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7783).
-
-O sulla promozione dell’energia
-
 Art. 93
-
-730.03
 
 Considerazione in chiave imprenditoriale nelle imprese
 di approvvigionamento elettrico
@@ -1968,6 +2059,12 @@ mercato.
 2 La domanda deve comprendere tutta l’elettricità nel portafoglio per cui si chiede il
 
 premio di mercato e indicare almeno:
+30
+
+O sulla promozione dell’energia
+
+730.03
+
 a.
 
 quanta elettricità proviene da quali impianti e a quale quota di produzione di
@@ -2016,12 +2113,7 @@ d.
 la vendita effettiva a titolo di servizio universale per impianto idroelettrico di
 grandi dimensioni;
 
-29
-
-730.03
 e.
-
-Energia in generale
 
 il prezzo medio per tale vendita.
 
@@ -2037,7 +2129,7 @@ federale dell’energia elettrica
 1 Nella decisione in cui determina il premio di mercato l’UFE può inserire una
 
 riserva per una correzione successiva.
-2 Se nell’insieme le risorse per un anno non sono sufficienti (art. 36 cpv. 2 OEn13),
+2 Se nell’insieme le risorse per un anno non sono sufficienti (art. 36 cpv. 2 OEn29),
 
 l’UFE riduce il premio di mercato di ciascun avente diritto al premio del medesimo
 tasso percentuale.
@@ -2049,7 +2141,17 @@ se necessario con una trattenuta temporanea parziale dei fondi.
 (ElCom) nell’esecuzione. Su richiesta dell’UFE, la ElCom effettua verifiche relative
 alle vendite effettive a titolo di servizio universale, paragonando i dati forniti
 dall’UFE con i propri.
+
+29
+
+RS 730.01
+
+31
+
+730.03
 Art. 96
+
+Energia in generale
 
 Restituzione
 
@@ -2057,7 +2159,7 @@ Se da una verifica o da un controllo risulta che qualcuno, in particolare a caus
 indicazioni scorrette, ha indebitamente ottenuto un premio di mercato o un premio di
 mercato eccessivamente elevato, l’UFE esige la restituzione del premio ottenuto in
 eccesso di tutti gli anni passati fino a cinque anni dall’ultimo versamento (art. 30
-cpv. 3 L del 5 ott. 199014 sui sussidi).
+cpv. 3 L del 5 ott. 199030 sui sussidi).
 
 Capitolo 8:
 Valutazione, pubblicazione, informazioni, trasmissione di dati
@@ -2077,18 +2179,6 @@ riguardo può utilizzare tutte le indicazioni effettuate nella domanda, nelle
 eventuali notifiche dello stato di avanzamento del progetto e nella notifica di messa
 in esercizio.
 
-13
-14
-
-30
-
-RS 730.01
-RS 616.1
-
-O sulla promozione dell’energia
-
-730.03
-
 3 Può inoltre utilizzare per le proprie valutazioni la quantità dell’elettricità prodotta,
 l’ammontare dei contributi di promozione versati e l’ammontare dei costi d’esecuzione.
 4 Può pubblicare i risultati delle valutazioni.
@@ -2102,6 +2192,12 @@ Pubblicazione
 1 In merito alla rimunerazione per l’immissione in rete di elettricità, l’UFE pubblica
 
 i seguenti dati nel caso di impianti con una potenza superiore ai 30 kW:
+
+30
+31
+
+32
+
 a.
 
 il nome o la ditta del gestore e l’ubicazione dell’impianto;
@@ -2114,9 +2210,9 @@ c.
 
 la categoria e la tipologia degli impianti;
 
-d.
+d.31
 
-l’ammontare del tasso di rimunerazione;
+l’ammontare della rimunerazione;
 
 e.
 
@@ -2126,6 +2222,12 @@ f.
 
 la data di messa in esercizio;
 
+RS 616.1
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+O sulla promozione dell’energia
+
 g.
 
 la quantità di energia rimunerata;
@@ -2133,6 +2235,8 @@ la quantità di energia rimunerata;
 h.
 
 il periodo di rimunerazione.
+
+730.03
 
 2 Nel caso di impianti con una potenza inferiore ai 30 kW, la pubblicazione concer-
 
@@ -2179,11 +2283,6 @@ d.
 l’intera quantità e il prezzo medio dell’elettricità proveniente dalle grandi
 centrali idroelettriche venduta a titolo di servizio universale in relazione con
 il premio di mercato.
-31
-
-730.03
-
-Energia in generale
 
 Art. 99
 
@@ -2221,12 +2320,19 @@ una società nella quale detengono una partecipazione.
 3 Alle informazioni individuali si applicano le norme sul principio di trasparenza e le
 
 disposizioni sulla protezione dei dati per gli organi federali.
+
+33
+
+730.03
+
+Energia in generale
+
 Art. 100
 
 Trasmissione di dati all’Amministrazione federale delle dogane
 
 L’UFE trasmette all’Amministrazione federale delle dogane i seguenti dati dei
-gestori degli impianti che producono energia elettrica a partire dalla biomassa necessari per l’esecuzione della legge del 21 giugno 199615 sull’imposizione degli oli
+gestori degli impianti che producono energia elettrica a partire dalla biomassa necessari per l’esecuzione della legge del 21 giugno 199632 sull’imposizione degli oli
 minerali:
 a.
 
@@ -2262,16 +2368,6 @@ necessari, nonché effettuare o disporre verifiche e indagini a campione. Esso e
 2 Il gestore di un impianto che ottiene per l’immissione di elettricità una rimunerazione dal fondo per il supplemento di rete secondo il diritto vigente o un diritto
 anteriore o per il quale ha ottenuto una rimunerazione unica o un contributo
 d’investimento secondo il diritto vigente o un diritto anteriore, oppure se per
-15
-
-32
-
-RS 641.61
-
-O sulla promozione dell’energia
-
-730.03
-
 l’elettricità proveniente dall’impianto viene versato il premio di mercato, è tenuto, su
 richiesta, a dare visione all’UFE e, nella misura in cui sia competente per
 l’esecuzione, all’organo d’esecuzione, dei dati d’esercizio dell’impianto.
@@ -2281,6 +2377,16 @@ l’organo d’esecuzione, ognuno nel proprio ambito di competenza, ordina provv
 4 L’UFE è inoltre autorizzato a richiedere i documenti e le informazioni necessari
 
 per determinare una redditività eccessiva e a effettuare verifiche.
+
+32
+
+34
+
+RS 641.61
+
+O sulla promozione dell’energia
+
+730.03
 
 Capitolo 9: Disposizioni finali
 Art. 102
@@ -2297,7 +2403,7 @@ per le altre tecnologie di produzione
 
 Per i progetti che entro il 31 ottobre 2016 sono avanzati sulla lista d’attesa secondo
 l’articolo 3gbis capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre 1998
-sull’energia nella versione del 2 dicembre 201616 sulla base della notifica completa
+sull’energia nella versione del 2 dicembre 201633 sulla base della notifica completa
 di messa in esercizio o della notifica dello stato di avanzamento del progetto oppure,
 negli impianti idroelettrici di piccole dimensioni e negli impianti a energia eolica,
 sulla base della seconda notifica dello stato di avanzamento del progetto, si applica il
@@ -2325,17 +2431,7 @@ per la potenza a partire da 30 kW.
 
 che sono stati notificati per la rimunerazione a copertura dei costi per l’immissione
 in rete di energia elettrica secondo il diritto anteriore, ma che d’ora in avanti avranno
-soltanto diritto a una rimunerazione unica per impianti fotovoltaici di piccole dimen16
-
-RU 2016 4617
-
-33
-
-730.03
-
-Energia in generale
-
-sioni, vengono presi in considerazione secondo la data di presentazione della notifica di messa in esercizio.
+soltanto diritto a una rimunerazione unica per impianti fotovoltaici di piccole dimensioni, vengono presi in considerazione secondo la data di presentazione della notifica di messa in esercizio.
 3 Per gli impianti fotovoltaici di grandi dimensioni per i quali la notifica per la
 
 rimunerazione a copertura dei costi per l’immissione in rete di energia elettrica
@@ -2344,6 +2440,16 @@ secondo il diritto anteriore è già stata effettuata, occorre esercitare entro 
 di una rimunerazione unica. Se il diritto d’opzione viene esercitato a favore della
 rimunerazione per l’immissione in rete, un successivo passaggio alla rimunerazione
 unica è possibile in qualsiasi momento.
+33
+
+RU 2016 4617
+
+35
+
+730.03
+
+Energia in generale
+
 4 Per gli impianti che sono stati notificati con una potenza compresa tra i 30 kW e
 
 meno di 100 kW per la rimunerazione a copertura dei costi per l’immissione in rete
@@ -2365,9 +2471,8 @@ e all’immissione in rete al prezzo di mercato di riferimento
 
 tenuti a passare alla commercializzazione diretta al più tardi due anni dall’entrata in
 vigore della presente ordinanza.
-2 Per quanto concerne il ritiro e la rimunerazione di elettricità proveniente da impianti che immettono l’elettricità in rete al prezzo di mercato di riferimento, per il
-gruppo di bilancio per le energie rinnovabili, per i restanti gruppi di bilancio e per i
-gestori di rete si applica fino al 31 dicembre 2018 il diritto anteriore.
+2 L’articolo 16 capoverso 4 si applica all’elettricità prodotta a partire dal 1° gennaio
+2019.34
 
 Art. 106
 
@@ -2378,14 +2483,7 @@ e di impianti a biomassa
 La riduzione del tasso di rimunerazione secondo l’articolo 28 capoverso 5 non si
 applica ai gestori che già prima dell’entrata in vigore della presente ordinanza hanno
 avviato un ampliamento o un rinnovamento successivo, a condizione che essi mettano in esercizio tale rinnovamento o ampliamento entro il 30 giugno 2018 e notifichino la messa in esercizio all’organo d’esecuzione entro il 31 luglio 2018.
-
-34
-
-O sulla promozione dell’energia
-
 Art. 107
-
-730.03
 
 Disposizione transitoria relativa all’ordine di presa in considerazione
 e alla lista d’attesa in caso di contributi d’investimento
@@ -2397,7 +2495,19 @@ caso di impianti idroelettrici di piccole dimensioni, la seconda notifica di sta
 avanzamento del progetto, vengono presi in considerazione conformemente alla data
 di presentazione della notifica pertinente, a condizione che per i progetti in questione
 venga presentata entro il 31 marzo 2018 presso l’UFE una domanda per l’ottenimento di un contributo d’investimento.
+
+34
+
+36
+
+Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019
+(RU 2019 923).
+
+O sulla promozione dell’energia
+
 Art. 108
+
+730.03
 
 Disposizione transitoria relativa al premio di mercato nel caso
 di impianti idroelettrici di grandi dimensioni
@@ -2416,17 +2526,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-35
+37
 
 730.03
 
 Energia in generale
 
-Allegato 1.1
+Allegato 1.135
 (art. 16, 17, 21, 22 e 23)
 
-Impianti idroelettrici nel sistema di rimunerazione
-per l’immissione di elettricità
+Impianti idroelettrici nel sistema di rimunerazione per
+l’immissione di elettricità
 1
 
 Definizione degli impianti
@@ -2490,7 +2600,11 @@ Rimunerazione di base
 I tassi per la rimunerazione di base vengono calcolati pro rata rispetto alle
 classi di potenza di cui al numero 2.2.2.
 
-36
+35
+
+38
+
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
 
 730.03
 
@@ -2556,16 +2670,16 @@ stato della tecnica, condotte forzate incluse, è inferiore al 20 per cento dei
 costi di investimento complessivi del progetto, il diritto al bonus per le opere
 idrauliche decade. Se tale quota è superiore al 50 per cento, si ha diritto al
 bonus completo. Per i valori compresi fra il 20 e il 50 per cento viene effettuata un’interpolazione lineare secondo il seguente grafico. Le misure di cui
-all’articolo 83a LPAC17 o all’articolo 10 LFSP18 non sono computabili ai
+all’articolo 83a LPAC36 o all’articolo 10 LFSP37 non sono computabili ai
 fini del bonus.
 
-17
-18
+36
+37
 
 RS 814.20
 RS 923.0
 
-37
+39
 
 730.03
 
@@ -2635,7 +2749,7 @@ Il tasso di rimunerazione per gli impianti che sono stati ampliati o rinnovati
 successivamente si calcola secondo la formula seguente:
 (P0/P1) * V1 + (1-P0/P1) * (N0/N1) * V1
 
-38
+40
 
 O sulla promozione dell’energia
 
@@ -2647,7 +2761,9 @@ dove:
 
 P0: potenza dell’impianto prima dell’ampliamento o del rinnovamento;
 P1: potenza dell’impianto a seguito dell’ampliamento o del rinnovamento;
-N0: produzione netta media degli ultimi 5 anni prima dell’ampliamento o del rinnovamento;
+N0: produzione netta media degli:
+– ultimi 5 anni civili prima dell’ampliamento o del rinnovamento, o
+– anni civili successivi a una modifica all’impianto rilevante per la produzione, intervenuta negli ultimi 5 anni;
 N1: produzione netta a seguito dell’ampliamento;
 V1: tasso di rimunerazione calcolato sulla scorta dell’intera produzione netta raggiunta a seguito dell’ampliamento o del
 rinnovamento di cui al numero 2.
@@ -2681,30 +2797,27 @@ Notifiche dello stato di avanzamento del progetto
 
 5.2.1
 
-Entro due anni dalla comunicazione della garanzia di principio (art. 22) deve
-essere presentata una notifica sullo stato di avanzamento del progetto contenente la richiesta di concessione o di licenza di costruzione presentata alle
-autorità competenti.
-
-5.2.2
-
-Entro quattro anni dalla comunicazione della garanzia di principio (art. 22),
+Entro quattro anni dalla comunicazione della garanzia di principio (art. 22)
 deve essere presentata una notifica sullo stato di avanzamento del progetto
-contenente almeno le seguenti indicazioni:
-a. licenza di costruzione passata in giudicato;
-b. concessione;
-39
+contenente la richiesta di concessione o di licenza di costruzione presentata
+alle autorità competenti.
+
+41
 
 730.03
 
 Energia in generale
 
-c.
-d.
-e.
+5.2.2
 
-la notifica del progetto al gestore di rete e il suo parere al riguardo;
-eventuali modifiche rispetto alle indicazioni fornite nella domanda;
-data di messa in esercizio prevista.
+Entro dieci anni dalla comunicazione della garanzia di principio (art. 22)
+deve essere presentata una notifica sullo stato di avanzamento del progetto
+contenente almeno le seguenti indicazioni:
+a. licenza di costruzione passata in giudicato;
+b. concessione;
+c. la notifica del progetto al gestore di rete e il suo parere al riguardo;
+d. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
+e. data di messa in esercizio prevista.
 
 5.3
 
@@ -2712,8 +2825,8 @@ Messa in esercizio
 
 5.3.1
 
-L’impianto deve essere messo in esercizio al più tardi sei anni dalla garanzia
-di principio (art. 22).
+L’impianto deve essere messo in esercizio al più tardi dodici anni dalla
+garanzia di principio (art. 22).
 
 5.3.2
 
@@ -2751,33 +2864,51 @@ stato di avanzamento del progetto, si applicano sia per il periodo di rimunerazi
 momento del raggiungimento dello stato di avanzamento in questione. Le
 disposizioni transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 
-40
+42
 
 O sulla promozione dell’energia
 
-6.3
-
-19
-
 730.03
 
+6.3
+
 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3gbis capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre
-1998 sull’energia nella versione del 2 dicembre 201619 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
+1998 sull’energia nella versione del 2 dicembre 201638 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
 di messa in esercizio deve essere presentata entro i seguenti termini:
 a. al più tardi sei anni dopo la comunicazione della decisione positiva, se
 il gestore l’ha ricevuta entro il 31 dicembre 2015;
 b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione
 positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
 
-RU 2016 4617
+6.4
 
-41
+Nel caso di un impianto che, in virtù dell’articolo 3a dell’ordinanza del
+7 dicembre 199839 sull’energia, beneficia di una rimunerazione per l’immissione di elettricità a copertura dei costi o ha ottenuto una decisione positiva,
+una limitazione della produzione dovuta a un’eventuale condizione posta
+dalle autorità non comporta l’esclusione dal sistema di rimunerazione per
+l’immissione di elettricità.
+
+6.5
+
+Nel caso di impianti che, in virtù dell’articolo 3a dell’ordinanza del
+7 dicembre 1998 sull’energia, beneficiano di una rimunerazione per l’immissione di elettricità a copertura dei costi o hanno ottenuto una decisione positiva e che non rispettano i requisiti minimi per ragioni non imputabili al produttore, la rimunerazione continua a essere versata per un periodo pari al
+massimo a un terzo della durata della rimunerazione, qualora non sia possibile adottare delle contromisure. Se in seguito non rispettano nuovamente i
+requisiti minimi, questi impianti vengono esclusi dal sistema di rimunerazione per l’immissione di elettricità. Questa norma vale anche per l’anno
+2018.
+
+38
+39
+
+RU 2016 4617
+RU 2011 4067, 2015 4781
+
+43
 
 730.03
 
 Energia in generale
 
-Allegato 1.2
+Allegato 1.240
 (art. 16, 17, 21, 22 e 23)
 
 Impianti fotovoltaici nel sistema di rimunerazione
@@ -2823,7 +2954,9 @@ Tasso di rimunerazione (ct./kWh)
 
 1.4.2017–31.12.2017
 
-dal 1.1. 2018
+1.1.2018–31.3.2019
+
+dal 1.4.2019
 
 ≤ 100 kW
 ≤1000 kW
@@ -2865,16 +2998,30 @@ Messa in esercizio
 11,0
 11,0
 
+10,0
+10,0
+10,0
+
 Durata della rimunerazione
 La durata della rimunerazione è di:
 a. in caso di messa in esercizio entro il 31 dicembre 2013: 25 anni;
-b. in caso di messa in esercizio nel periodo compreso tra il 1° gennaio
-2014 e il 31 dicembre 2017: 20 anni;
-c. in caso di messa in esercizio dopo il 1° gennaio 2018: 15 anni.
 
-42
+40
+
+44
+
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
 
 O sulla promozione dell’energia
+
+b.
+c.
+
+730.03
+
+in caso di messa in esercizio nel periodo compreso tra il 1° gennaio
+2014 e il 31 dicembre 2017: 20 anni;
+in caso di messa in esercizio dopo il 1° gennaio 2018: 15 anni.
 
 4
 
@@ -2883,9 +3030,6 @@ Procedura di presentazione delle domande
 4.1
 
 Domanda
-
-730.03
-
 La domanda deve contenere almeno le indicazioni e i documenti seguenti:
 a. indicazioni relative all’impianto, in particolare il nome del gestore e
 l’ubicazione dell’impianto;
@@ -2895,11 +3039,14 @@ d. potenza pianificata;
 e. produzione annua prevista;
 f. consenso dei proprietari fondiari;
 g. categoria del produttore.
+
 4.2
 
 Messa in esercizio
-L’impianto deve essere messo in esercizio al più tardi 12 mesi dopo la
-garanzia di principio (art. 22).
+L’impianto deve essere messo in esercizio al più tardi:
+a. 12 mesi dopo la garanzia di principio;
+b. 6 anni dopo la garanzia di principio, se per la costruzione dell’impianto
+è necessaria una modifica delle basi pianificatorie.
 
 4.3
 
@@ -2907,9 +3054,14 @@ Notifica di messa in esercizio
 La notifica di messa in esercizio deve contenere almeno le indicazioni e i
 documenti seguenti:
 a. data di messa in esercizio;
-b. verbale di collaudo con descrizione tecnica dettagliata;
+b. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza
+conformemente all’articolo 37 dell’ordinanza del 7 novembre 200141
+sugli impianti a bassa tensione (OIBT), inclusi verbali di misurazione e
+di verifica;
 c. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
-d. autenticazione dei dati dell’impianto.
+d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2
+dell’ordinanza del DATEC del 1° novembre 201742 sulla garanzia di
+origine e l’etichettatura dell’elettricità (OGOE).
 
 5
 
@@ -2920,29 +3072,41 @@ del 1° gennaio 2013
 
 Nel caso di impianti messi in esercizio entro il 31 dicembre 2012 e per i
 quali entro il 31 luglio 2013 è stata emanata una decisione di inclusione nella
-lista d’attesa (art. 72 cpv. 4 LEne), per la definizione d’impianto, le categorie d’impianto e per il calcolo della rimunerazione è applicabile l’allegato
-1.2 numeri 1, 2, 3.1.1, 3.2 e 3.4a dell’ordinanza del 7 dicembre 1998
-sull’energia nella versione vigente il 1° gennaio 201720. Le disposizioni
-transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
 
-5.2
+41
+42
 
-Per gli impianti integrati, con la notifica di messa in esercizio devono essere
-presentate fotografie che mostrano il generatore solare durante la costruzione
-e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato.
+RS 734.27
+RS 730.010.1
 
-20
-
-RU 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781,
-2016 4617
-
-43
+45
 
 730.03
 
 Energia in generale
 
-Allegato 1.3
+lista d’attesa (art. 72 cpv. 4 LEne), per la definizione d’impianto, le categorie d’impianto e per il calcolo della rimunerazione è applicabile l’allegato
+1.2 numeri 1, 2, 3.1.1, 3.2 e 3.4a dell’ordinanza del 7 dicembre 1998
+sull’energia nella versione vigente il 1° gennaio 201743. Le disposizioni
+transitorie in vigore fino al 31 dicembre 2017 non sono applicabili.
+5.2
+
+43
+
+46
+
+Per gli impianti integrati, con la notifica di messa in esercizio devono essere
+presentate fotografie che mostrano il generatore solare durante la costruzione
+e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato.
+
+RU 2010 809 6125, 2011 4067, 2012 607 4555, 2013 3631, 2014 611 3683, 2015 4781,
+2016 4617
+
+730.03
+
+O sulla promozione dell’energia
+
+Allegato 1.344
 (art. 16, 17, 21, 22 e 23)
 
 Impianti a energia eolica nel sistema di rimunerazione
@@ -2997,7 +3161,7 @@ Rimunerazione di base
 Nei grandi impianti eolici il tasso di rimunerazione ammonta, per cinque
 anni a partire dal momento della messa in esercizio regolare, a:
 
-3.2.2
+44
 
 Messa in esercizio
 
@@ -3007,19 +3171,22 @@ Tasso di rimunerazione (ct./kWh)
 
 23,0
 
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
+
+47
+
+730.03
+3.2.2
+
+Energia in generale
+
 Bonus per l’altitudine
 I grandi impianti eolici ubicati a 1700 metri di altitudine sul livello del mare
 e oltre hanno diritto a un tasso di rimunerazione maggiorato di 2,5 ct./ kWh
 (bonus per l’altitudine).
-
-44
-
-730.03
-
-O sulla promozione dell’energia
-
 Per la determinazione dell’altitudine sul livello del mare di un impianto è
 determinante lo spigolo superiore del basamento.
+
 3.2.3
 
 Adeguamento del tasso di rimunerazione dopo cinque anni
@@ -3058,6 +3225,9 @@ scelto, e delle caratteristiche dell’ubicazione di riferimento secondo i numer
 
 Le quattro caratteristiche dell’ubicazione di riferimento per impianti ubicati
 al di sotto dei 1700 metri di altitudine sul livello del mare sono le seguenti:
+
+48
+
 Messa in esercizio
 
 dal 1.1.2013
@@ -3072,12 +3242,11 @@ logaritmico
 k = 2,0
 l = 0,1 m
 
-45
+O sulla promozione dell’energia
 
-730.03
 3.2.6
 
-Energia in generale
+730.03
 
 Le quattro caratteristiche dell’ubicazione di riferimento per impianti ubicati
 a 1700 metri di altitudine sul livello del mare e oltre sono le seguenti:
@@ -3134,27 +3303,20 @@ Cessione della garanzia di principio
 
 Il gestore di un impianto a energia eolica che non dispone più di una base
 nella pianificazione cantonale a causa di una modifica della pianificazione
-può cedere una garanzia di principio o una decisione positiva secondo il diritto anteriore a un altro impianto a energia eolica, se quest’ultimo:
-a. viene realizzato nel medesimo Cantone;
+può cedere una garanzia di principio o una decisione positiva secondo il
+diritto anteriore a un altro impianto a energia eolica, se quest’ultimo:
+a. ...
 b. soddisfa presumibilmente i requisiti per il diritto;
-c.21 è stato notificato prima del 31 dicembre 2017 alla Società nazionale di
-rete; e
-
-21
-
-46
-
-La correzione del 28 dic. 2017 concerne soltanto il testo francese (RU 2017 7783).
-
-O sulla promozione dell’energia
-
-d.
+c. è stato notificato per il sistema di rimunerazione per l’immissione di
+elettricità; e
+d. per la cessione il gestore fattura al gestore che assume la garanzia al
+massimo la metà dei costi effettivi per le misurazioni dei profili del
+vento, gli studi dell’ambiente e gli accertamenti sul piano tecnico.
+49
 
 730.03
 
-per la cessione il gestore fattura al gestore che assume la garanzia al
-massimo la metà dei costi effettivi per le misurazioni dei profili del
-vento, gli studi dell’ambiente e gli accertamenti sul piano tecnico.
+Energia in generale
 
 5.2.2
 
@@ -3174,16 +3336,16 @@ Notifiche dello stato di avanzamento del progetto
 
 5.3.1
 
-Nel caso di impianti soggetti all’esame dell’impatto sull’ambiente, entro due
-anni dalla comunicazione della garanzia di principio (art. 22) deve essere
-presentata una notifica sullo stato di avanzamento del progetto. La notifica
-deve contenere il capitolato d’oneri per il rapporto sull’impatto ambientale
-approvato dal Cantone d’ubicazione.
+Nel caso di impianti soggetti all’esame dell’impatto sull’ambiente, entro
+quattro anni dalla comunicazione della garanzia di principio (art. 22) deve
+essere presentata una notifica sullo stato di avanzamento del progetto. La
+notifica deve contenere il capitolato d’oneri per il rapporto sull’impatto ambientale approvato dal Cantone d’ubicazione.
 
 5.3.2
 
-Al più tardi quattro anni dalla comunicazione della garanzia di principio (art.
-22) deve essere presentata una notifica sullo stato di avanzamento del progetto. La notifica deve contenere almeno le seguenti indicazioni:
+Al più tardi dieci anni dalla comunicazione della garanzia di principio
+(art. 22) deve essere presentata una notifica sullo stato di avanzamento del
+progetto. La notifica deve contenere almeno le seguenti indicazioni:
 a. licenza di costruzione cresciuta in giudicato;
 b. la notifica del progetto presso il gestore della rete e il suo parere al riguardo;
 c. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
@@ -3195,7 +3357,7 @@ Messa in esercizio
 
 5.4.1
 
-La messa in esercizio dell’impianto deve essere effettuata al più tardi sette
+La messa in esercizio dell’impianto deve essere effettuata al più tardi dodici
 anni dalla garanzia di principio (art. 22).
 
 5.4.2
@@ -3217,11 +3379,12 @@ del rotore;
 e. data di messa in esercizio;
 f. eventuali modifiche rispetto alle indicazioni fornite nella domanda e
 nella notifica dello stato di avanzamento del progetto.
-47
+
+50
+
+O sulla promozione dell’energia
 
 730.03
-
-Energia in generale
 
 6
 
@@ -3236,24 +3399,24 @@ prima notifica dello stato di avanzamento del progetto. Le disposizioni transito
 6.2
 
 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3gbis capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre
-1998 sull’energia nella versione del 2 dicembre 201622 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
+1998 sull’energia nella versione del 2 dicembre 201645 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
 di messa in esercizio deve essere presentata entro i seguenti termini:
 a. al più tardi sette anni dopo la comunicazione della decisione positiva, se
 il gestore l’ha ricevuta entro il 31 dicembre 2015;
 b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione
 positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
 
-22
-
-48
+45
 
 RU 2016 4617
 
+51
+
 730.03
 
-O sulla promozione dell’energia
+Energia in generale
 
-Allegato 1.4
+Allegato 1.446
 (art. 16, 17, 21, 22 e 23)
 
 Impianti geotermici nel sistema di rimunerazione
@@ -3290,12 +3453,17 @@ Requisiti minimi
 Gli impianti geotermici devono presentare, al più tardi dall’inizio del terzo
 anno civile completo dopo la messa in esercizio, un coefficiente di sfruttamento globale minimo secondo il diagramma seguente:
 
-49
+46
+
+52
+
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
 
 730.03
-3.2
 
-Energia in generale
+O sulla promozione dell’energia
+
+3.2
 
 Il periodo di valutazione rilevante per la determinazione del coefficiente di
 sfruttamento globale è un anno civile completo; il coefficiente di sfruttamento globale si riferisce all’energia annua misurata alla testa del pozzo con:
@@ -3329,10 +3497,10 @@ Rimunerazione (ct./kWh)
 ≤20 MW
 >20 MW
 
-40,0
-36,0
-28,0
-22,7
+46,5
+42,5
+34,5
+29,2
 
 Negli impianti geotermici petrotermali il tasso di rimunerazione ammonta a:
 Classe di potenza
@@ -3344,10 +3512,10 @@ Rimunerazione (ct./kWh)
 ≤20 MW
 >20 MW
 
-47,5
-43,5
-35,5
-30,2
+54,0
+50,0
+42,0
+36,7
 
 Durata della rimunerazione
 La durata della rimunerazione è di 15 anni.
@@ -3365,15 +3533,15 @@ b. consenso dei proprietari fondiari;
 c. potenza nominale elettrica e termica;
 d. produzione lorda e netta annua progettata di elettricità e calore;
 
-50
+53
 
-O sulla promozione dell’energia
+730.03
+
+Energia in generale
 
 e.
 f.
 g.
-
-730.03
 
 sfruttamento di calore progettato e consenso dei presumibili acquirenti
 del calore;
@@ -3424,7 +3592,7 @@ b. eventuali modifiche rispetto alle indicazioni fornite nella domanda o
 nella notifica dello stato di avanzamento del progetto;
 c. attestazione da parte dell’Ufficio federale di topografia che il promotore
 del progetto ha messo a disposizione tutti i geodati per l’elaborazione
-secondo la legge federale del 5 ottobre 200723 sulla geoinformazione.
+secondo la legge federale del 5 ottobre 200747 sulla geoinformazione.
 
 7
 
@@ -3436,23 +3604,22 @@ Per i gestori che prima del 1° gennaio 2018 hanno ottenuto per il proprio
 impianto una decisione positiva e hanno presentato la prima notifica completa dello stato di avanzamento del progetto secondo il diritto anteriore, vale
 una durata della rimunerazione di 20 anni.
 
-23
+47
+
+54
 
 RS 510.62
 
-51
+O sulla promozione dell’energia
 
-730.03
 7.2
 
-24
+48
 
-52
-
-Energia in generale
+730.03
 
 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3gbis capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre
-1998 sull’energia nella versione del 2 dicembre 201624 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
+1998 sull’energia nella versione del 2 dicembre 201648 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
 di messa in esercizio deve essere presentata entro i seguenti termini:
 a. al più tardi sei anni dopo la comunicazione della decisione positiva, se
 il gestore l’ha ricevuta entro il 31 dicembre 2015;
@@ -3461,11 +3628,13 @@ positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
 
 RU 2016 4617
 
+55
+
 730.03
 
-O sulla promozione dell’energia
+Energia in generale
 
-Allegato 1.5
+Allegato 1.549
 (art. 16, 17, 21, 22 e 23)
 
 Impianti a biomassa nel sistema di rimunerazione
@@ -3501,6 +3670,10 @@ siano utilizzate materie di cui al numero 2.1.2.
 
 2.1.2
 
+49
+
+56
+
 Biomassa non ammessa:
 a. biomassa essiccata con l’ausilio di combustibili fossili;
 b torba;
@@ -3513,16 +3686,17 @@ g. gas di depurazione, fanghi grezzi degli impianti di depurazione delle
 acque;
 h. carburanti e combustibili biogeni per i quali il plusvalore ecologico è
 già stato indennizzato con attestati secondo la legislazione sul CO2, ad
-eccezione dell’olio di accensione biogeno utilizzato nelle centrali termo-elettriche a blocco.
 
-2.1.3
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
 
-Il periodo di valutazione per i requisiti minimi generali è di tre mesi.
-53
+O sulla promozione dell’energia
 
 730.03
 
-Energia in generale
+eccezione dell’olio di accensione biogeno utilizzato nelle centrali termo-elettriche a blocco.
+2.1.3
+
+Il periodo di valutazione per i requisiti minimi generali è di tre mesi.
 
 2.2
 
@@ -3552,19 +3726,19 @@ Calcolo del coefficiente di sfruttamento del calore = calore sfruttato diviso
 per la quantità di energia immessa nell’impianto a combustione.
 2.2.4
 
-54
-
 Gli altri impianti di cogenerazione, in particolare centrali termo-elettriche a
 blocco, turbine a gas, celle a combustibile e motori Stirling, devono rispettare i seguenti requisiti energetici minimi:
 a. rendimento elettrico:
 il modulo di cogenerazione deve raggiungere un rendimento elettrico
 minimo conformemente al seguente diagramma:
 
-O sulla promozione dell’energia
-
-b.
+57
 
 730.03
+
+Energia in generale
+
+b.
 
 sfruttamento del calore:
 1. gli impianti per i quali è possibile beneficiare del bonus agricolo
@@ -3584,7 +3758,7 @@ Il periodo di valutazione per i requisiti ecologici minimi è di tre mesi.
 2.3.2
 
 I biocarburanti devono soddisfare i requisiti che autorizzerebbero a beneficiare di un’agevolazione fiscale per i biocarburanti secondo l’articolo 12b
-della legge federale del 21 giugno 199625 sull’imposizione degli oli minerali
+della legge federale del 21 giugno 199650 sull’imposizione degli oli minerali
 (LIOm)
 
 2.3.3
@@ -3605,16 +3779,16 @@ Se viene acquisito gas biogeno dalla rete di distribuzione del gas naturale, i
 requisiti ecologici minimi sono considerati soddisfatti se il fornitore prova
 che la quantità di gas acquisita proviene dalla rete di distribuzione del gas
 
-25
+50
+
+58
 
 RS 641.61; l’art. 12b della L sull’imposizione degli oli minerali è applicabile fino al
 30 giu. 2020.
 
-55
-
 730.03
 
-Energia in generale
+O sulla promozione dell’energia
 
 naturale e che è stata interamente cancellata come gas biogeno dal servizio
 di clearing istituito nel settore pertinente.
@@ -3650,7 +3824,7 @@ rispetto alle classi di potenza di cui ai numeri 3.2–3.4.
 
 3.1.4
 
-Se in una centrale elettrica a legna vengono impiegati anche rifiuti di legname problematici che secondo l’articolo 2 capoverso 2 lettera a dell’ordinanza del 22 giugno 200526 sul traffico di rifiuti sono designati quali rifiuti
+Se in una centrale elettrica a legna vengono impiegati anche rifiuti di legname problematici che secondo l’articolo 2 capoverso 2 lettera a dell’ordinanza del 22 giugno 200551 sul traffico di rifiuti sono designati quali rifiuti
 speciali, la quota di elettricità prodotta impiegando questi rifiuti di legname
 problematici viene rimunerata con la metà del tasso di rimunerazione. La
 quota si calcola sulla base dei contenuti energetici impiegati.
@@ -3660,9 +3834,7 @@ quota si calcola sulla base dei contenuti energetici impiegati.
 Rimunerazione di base
 In caso di messa in esercizio dopo il 1° gennaio 2013 il tasso della rimunerazione di base secondo le classi di potenza ammonta a:
 
-26
-
-56
+3.3
 
 Classe di potenza
 
@@ -3680,17 +3852,20 @@ Rimunerazione di base (ct./kWh)
 18,5
 17,5
 
-RS 814.610
-
-730.03
-
-O sulla promozione dell’energia
-
-3.3
-
 Bonus per le centrali elettriche a legna
 In caso di messa in esercizio dopo il 1° gennaio 2013, il tasso per il bonus
 per le centrali elettriche a legna secondo le classi di potenza ammonta a:
+
+51
+
+RS 814.610
+
+59
+
+730.03
+
+Energia in generale
+
 Classe di potenza
 
 Bonus per legna (ct./kWh)
@@ -3758,12 +3933,7 @@ equivalente di cui al numero 3.1.2.
 
 Il tasso di rimunerazione ammonta al massimo a 26,5 ct./kWh.
 
-57
-
-730.03
 4.2
-
-Energia in generale
 
 Requisiti minimi
 Occorre rispettare i seguenti requisiti minimi:
@@ -3771,12 +3941,21 @@ a. requisiti minimi di rendimento elettrico:
 per il rendimento elettrico valgono i requisiti minimi di cui al numero
 2.2.2;
 b. requisiti di sfruttamento del calore:
-la quota di calore utilizzato esternamente ammonta almeno al 60 per
-cento della produzione lorda di calore;
-c. requisiti ecologici minimi:
-per i requisiti ecologici minimi si applica il numero 2.3.
+
+60
+
+O sulla promozione dell’energia
+
+c.
 
 5
+
+730.03
+
+la quota di calore utilizzato esternamente ammonta almeno al 60 per
+cento della produzione lorda di calore;
+requisiti ecologici minimi:
+per i requisiti ecologici minimi si applica il numero 2.3.
 
 Calcolo del tasso di rimunerazione in caso di ampliamento o
 rinnovamento successivi
@@ -3785,14 +3964,15 @@ successivamente si calcola secondo la formula seguente:
 (P0/P1) * V1 + (1-P0/P1) * (N0/N1) * V1
 dove:
 
-6
-
 P0: potenza dell’impianto prima dell’ampliamento o rinnovamento;
-P1: potenza dell’impianto dopo l’ampliamento o il rinnovamento;
-N0: produzione netta media degli ultimi 2 anni prima
+P1: potenza dell’impianto a seguito dell’ampliamento o del rinnovamento;
+N0: produzione netta media degli ultimi 2 anni civili prima
 dell’ampliamento o del rinnovamento;
 N1: produzione netta dopo l’ampliamento;
-V1: tasso di rimunerazione calcolato secondo il numero 3 o 4 sulla scorta dell’intera produzione netta raggiunta dopo l’ampliamento o il rinnovamento.
+V1: tasso di rimunerazione calcolato secondo il numero 3 o 4 sulla scorta dell’intera produzione netta raggiunta a seguito
+dell’ampliamento o del rinnovamento.
+
+6
 
 Pagamenti parziali e calcolo
 La rimunerazione è conteggiata per la fine dell’anno civile sulla base del
@@ -3806,10 +3986,6 @@ al numero 8.1.
 Durata della rimunerazione
 La durata della rimunerazione è di 20 anni.
 
-58
-
-O sulla promozione dell’energia
-
 8
 
 Procedura di presentazione delle domande
@@ -3817,20 +3993,31 @@ Procedura di presentazione delle domande
 8.1
 
 Domanda
-
-730.03
-
 La domanda deve contenere almeno le seguenti indicazioni:
 a. indicazioni relative all’impianto, in particolare il nome del gestore e
 l’ubicazione dell’impianto;
-b. descrizione del progetto che illustra se sono soddisfatte tutte le condizioni;
-c. potenza nominale elettrica e termica;
-d. produzione lorda di elettricità e calore (kWh) prevista, produzione netta
+61
+
+730.03
+
+Energia in generale
+
+b.
+c.
+d.
+e.
+f.
+g.
+
+descrizione del progetto che illustra se sono soddisfatte tutte le condizioni;
+potenza nominale elettrica e termica;
+produzione lorda di elettricità e calore (kWh) prevista, produzione netta
 di elettricità prevista e calore sfruttato esternamente (kWh) previsto, per
 anno civile;
-e. tipo e quantità delle biomasse utilizzate a scopo energetico;
-f. tipo, quantità e potere calorifico inferiore medio del prodotto intermedio;
-g. consenso dei proprietari fondiari.
+tipo e quantità delle biomasse utilizzate a scopo energetico;
+tipo, quantità e potere calorifico inferiore medio del prodotto intermedio;
+consenso dei proprietari fondiari.
+
 8.2
 
 Notifica dello stato di avanzamento del progetto
@@ -3872,12 +4059,6 @@ La notifica di messa in esercizio deve contenere almeno le seguenti indicazioni:
 a. eventuali modifiche rispetto al numero 8.1;
 b. data di messa in esercizio.
 
-59
-
-730.03
-
-Energia in generale
-
 9
 
 Disposizioni transitorie
@@ -3892,31 +4073,37 @@ un bonus per lo sfruttamento esterno del calore (bonus di cogenerazione) di
 9.2
 
 Per gli impianti che sono avanzati sulla lista d’attesa in virtù dell’articolo 3gbis capoverso 4 lettera b numero 1 dell’ordinanza del 7 dicembre
-1998 sull’energia nella versione del 2 dicembre 201627 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
+
+62
+
+O sulla promozione dell’energia
+
+730.03
+
+1998 sull’energia nella versione del 2 dicembre 201652 sulla base della seconda notifica completa dello stato di avanzamento del progetto, la notifica
 di messa in esercizio deve essere presentata entro i seguenti termini:
 a. al più tardi sei anni dopo la comunicazione della decisione positiva, se
 il gestore l’ha ricevuta entro il 31 dicembre 2015;
 b. al più tardi il 31 dicembre 2019, se il gestore ha ricevuto la decisione
 positiva tra il 1° gennaio 2016 e il 1° gennaio 2017.
-
 9.3
+
+52
 
 Nel caso degli IIR, dei forni per l’incenerimento di fanghi e degli impianti a
 gas di depurazione e a gas di discarica che ottengono già una rimunerazione
 secondo il diritto anteriore, per i requisiti per il diritto, i requisiti minimi e
 l’esercizio in corso si applica il diritto anteriore.
 
-27
-
-60
-
 RU 2016 4617
+
+63
 
 730.03
 
-O sulla promozione dell’energia
+Energia in generale
 
-Allegato 2.1
+Allegato 2.153
 (art. 36, 38 e 41–45)
 
 Rimunerazione unica per gli impianti fotovoltaici
@@ -3936,51 +4123,22 @@ Per gli impianti integrati che sono stati messi in esercizio dopo il 1° gennaio
 
 2.2
 
-1.1.2014–31.3.2015
+dal 1.4.2019
 
-1.4.2015–30.9.2015
-
-1.10.2015–30.9.2016
-
-1.10.2016–31.3.2017
+1.4.2018–31.3.2019
 
 1.4.2017–31.03.2018
 
-dal 1.4.2018
+2000 1800 1800 1800 1800 1600 1600 1550
 
-Messa in esercizio
-1.1.2013–31.12.2013
-
-Classe di
-potenza
-
-Contributo
-di base (fr.)
-
-2000
-
-1800
-
-1800
-
-1800
-
-1800
-
-1600
-
-1600
-
+< 30 kW
 Contributo
 legato alla
-potenza
-(fr./kW)
+<100 kW
+potenza (fr./kW)
 
-<30 kW 1200
-<100 kW 850
-
-1050
-750
+1200 1050
+850 750
 
 830
 630
@@ -3997,11 +4155,36 @@ potenza
 460
 340
 
+380
+330
+
 Per gli impianti integrati che sono stati messi in esercizio entro il 31 dicembre 2012, valgono i seguenti importi:
-Classe di potenza
 
 Contributo di base (fr.)
 Contributo legato alla potenza (fr./kW)
+
+64
+
+1.10.2016–31.3.2017
+
+Contributo di
+base (fr.)
+
+Classe di potenza
+
+53
+
+1.10.2015–30.9.2016
+
+1.4.2015–30.9.2015
+
+1.1.2014–31.3.2015
+
+Messa in esercizio
+1.1.2013–31.12.2013
+
+Classe di
+potenza
 
 < 30 kW
 <100 kW
@@ -4035,45 +4218,53 @@ entro
 1100
 980
 
-61
+Aggiornato dal n. II dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 923).
 
 730.03
-2.3
 
-Energia in generale
+O sulla promozione dell’energia
 
 Per gli impianti annessi e isolati che sono stati messi in esercizio dopo il
 1° gennaio 2013, valgono i seguenti importi:
 
-1.1.2014–31.3.2015
+2.4
 
-1.4.2015–30.9.2015
+dal 1.4.2019
 
-1.10.2015–30.9.2016
-
-1.10.2016–31.3.2017
+1.4.2018–31.3.2019
 
 1.4.2017–31.03.2018
 
-dal 1.04.2018
+1.10.2016–31.3.2017
 
-1500
+1.10.2015–30.9.2016
 
-1400
+1.4.2015–30.9.2015
 
-1400
+Messa in esercizio
+1.1.2014–31.3.2015
 
-1400
+Classe di
+potenza
 
-1400
+1.1.2013–31.12.2013
 
-1400
+2.3
 
-1400
+Contributo di
+base (fr.)
 
-< 30 kW 1000
-<100 kW 750
-≥100 kW 700
+1500 1400 1400 1400 1400 1400 1400 1400
+
+< 30 kW
+Contributo
+legato alla
+<100 kW
+potenza (fr./kW) ≥100 kW
+
+1000
+750
+700
 
 850
 650
@@ -4099,20 +4290,9 @@ dal 1.04.2018
 300
 300
 
-Contributo di
-base (fr.)
-Contributo
-legato alla
-potenza
-(fr./kW)
-
-2.4
-
-Messa in esercizio
-1.1.2013–31.12.2013
-
-Classe di
-potenza
+340
+300
+300
 
 Per gli impianti annessi e isolati che sono stati messi in esercizio entro il 31
 dicembre 2012, valgono i seguenti importi:
@@ -4168,18 +4348,19 @@ impianti integrati se appartengono alla categoria degli impianti integrati.
 3
 
 Domanda per gli impianti di piccole dimensioni
-La domanda per gli impianti di piccole dimensioni deve contenere almeno le
-indicazioni e i documenti seguenti:
+La notifica di messa in esercizio deve contenere almeno le indicazioni e i
+documenti seguenti:
 a. indicazioni relative all’impianto, in particolare il nome dell’avente diritto e l’ubicazione dell’impianto;
 b. estratto dal registro fondiario;
 c. categoria dell’impianto;
 d. potenza;
+e. produzione annua prevista;
+65
 
-62
+730.03
 
-O sulla promozione dell’energia
+Energia in generale
 
-e.
 f.
 g.
 h.
@@ -4188,14 +4369,14 @@ j.
 k.
 l.
 
-730.03
-
-produzione annua prevista;
 consenso dei proprietari fondiari;
 categoria del produttore;
 data di messa in esercizio;
-verbale di collaudo con descrizione tecnica dettagliata;
-autenticazione dei dati dell’impianto;
+verbale di collaudo con descrizione dettagliata o rapporto di sicurezza
+conformemente all’articolo 37 OIBT54, inclusi verbali di misurazione e
+di verifica;
+certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2
+OGOE55;
 per impianti integrati: fotografie che mostrano il generatore solare durante la costruzione e dopo il completamento e dalle quali si può evincere che si tratta di un impianto integrato ai sensi dell’articolo 6.
 per impianti di cui all’articolo 7 capoverso 3: la dichiarazione che il gestore rinuncia alla rimunerazione del contributo legato alla potenza per
 la potenza a partire da 100 kW.
@@ -4223,15 +4404,35 @@ Notifica di messa in esercizio
 La notifica di messa in esercizio deve contenere almeno le indicazioni e i
 documenti seguenti:
 a. data di messa in esercizio;
-b. verbale di collaudo con descrizione tecnica dettagliata;
+b. verbale di collaudo con descrizione dettagliata o rapporto di sicurezza
+conformemente all’articolo 37 OIBT inclusi verbali di misurazione e di
+verifica;
 c. eventuali modifiche rispetto alle indicazioni fornite nella domanda;
-d. autenticazione dei dati dell’impianto;
-e. per gli impianti integrati che sono stati messi in esercizio entro il
-31 dicembre 2013: fotografie che mostrano il generatore solare durante
+d. certificazione dei dati dell’impianto secondo l’articolo 2 capoverso 2
+OGOE56;
+
+54
+55
+56
+
+66
+
+RS 734.27
+RS 730.010.1
+RS 730.010.1
+
+O sulla promozione dell’energia
+
+e.
+
+730.03
+
+per gli impianti integrati che sono stati messi in esercizio entro il
+31 dicembre 2012: fotografie che mostrano il generatore solare durante
 la costruzione e dopo il completamento e dalle quali si può evincere che
 si tratta di un impianto integrato ai sensi dell’articolo 6.
 
-63
+67
 
 730.03
 
@@ -4270,7 +4471,7 @@ n. descrizione tecnica dell’impianto;
 o. elenco dettagliato dei costi d’investimento suddivisi in costi computabili e non computabili;
 p. calcolo dei maggiori costi non ammortizzabili.
 
-64
+68
 
 O sulla promozione dell’energia
 
@@ -4325,7 +4526,7 @@ Stabili d’esercizio
 Stabili amministrativi
 50
 
-65
+69
 
 730.03
 
@@ -4381,7 +4582,7 @@ rubinetteria, riduzione della pressione, sistema di condensatori e preriscaldame
 Tecnica di gestione (EMSR)
 15
 
-66
+70
 
 O sulla promozione dell’energia
 
@@ -4443,7 +4644,7 @@ Per le centrali termo-elettriche a blocco valgono i requisiti energetici minimi
 di cui all’allegato 1.5 numero 2.2.4 e per i cicli di vapore quelle di cui
 all’allegato 1.5 numero 2.2.3.
 
-67
+71
 
 730.03
 3.2
@@ -4485,7 +4686,7 @@ per l’acqua di alimento, condensatore dell’aria, impianti di trasporto in co
 Tecnica di gestione (EMSR)
 15
 
-68
+72
 
 O sulla promozione dell’energia
 
@@ -4496,7 +4697,7 @@ Allegato 3
 Determinazione del costo medio ponderato del capitale
 1
 
-Deroga al numero 1.1 allegato 1 OAEl28
+Deroga al numero 1.1 allegato 1 OAEl57
 Il costo del capitale proprio e il costo del capitale di terzi sono ponderati
 ciascuno nella misura del 50 per cento.
 
@@ -4550,11 +4751,11 @@ h. uguale o maggiore di 0,85
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione sono: 0,25, 0,35, 0,45, 0,55, 0,65, 0,75 e 0,85.
 
-28
+57
 
 RS 734.71
 
-69
+73
 
 730.03
 
@@ -4603,4 +4804,4 @@ I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione sono 0,625, 0,875, 1,125, 1,375, 1,625, 1,875, 2,125,
 2,375 e 2,625 per cento.
 
-70
+74
