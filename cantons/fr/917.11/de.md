@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/26274/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.11
 Ausführungsreglement zum Gesetz über die
 Bodenverbesserungen
-vom 11.08.1992 (Fassung in Kraft getreten am 01.03.2007)
+vom 11.08.1992 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 30. Mai 1990 über die Bodenverbesserungen
@@ -27,20 +27,19 @@ Allgemeine Bestimmungen
 Art. 1
 Weisungen (Art. 5 und 7 BVG)
 1
-Das Amt für Landwirtschaft oder das Amt für Wald, Wild und Fischerei
-(das zuständige Amt) kann Weisungen in bezug auf den technischen und
-administrativen Bereich, die Honorare, die Buchhaltung usw. erlassen, um
-die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
+Das Amt für Landwirtschaft oder das Amt für Wald und Natur (das zuständige Amt) kann Weisungen in bezug auf den technischen und administrativen
+Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
 2
 …
 Art. 2
 Geschäftsführung (Art. 5 Abs. 3 Bst. c und 40 BVG)
 1
-Der Vorstand unterbreitet dem zuständigen Amt vor jeder Generalver sammlung einen Bericht über die finanzielle Lage der Körperschaft.
+Der Vorstand unterbreitet dem zuständigen Amt vor jeder Generalversammlung einen Bericht über die finanzielle Lage der Körperschaft.
 2
 Auf Ersuchen des zuständigen Amtes legen die kommunalen oder privatrechtlichen Unternehmen einen Geschäftsbericht vor.
 3
-Das zuständige Amt kann sich jederzeit die Buchführung des subventionierten Unternehmens vorlegen lassen und falls erforderlich eine Buchprüfung verlangen.
+Das zuständige Amt kann sich jederzeit die Buchführung des subventionierten Unternehmens vorlegen lassen und falls erforderlich eine Buchprüfung
+verlangen.
 Art. 3
 
 …
@@ -65,18 +64,17 @@ Vernehmlassung (Art. 14 BVG)
 1
 Handelt es sich um ein bedeutendes Bodenverbesserungsprojekt, so unterbreitet das zuständige Amt das Vorprojekt den interessierten Stellen und Organisationen.
 2
-Das Vorprojekt wird beim zuständigen Amt hinterlegt, das den Interessier ten eine Frist zur Mitteilung ihrer Bemerkungen setzt.
+Das Vorprojekt wird beim zuständigen Amt hinterlegt, das den Interessierten eine Frist zur Mitteilung ihrer Bemerkungen setzt.
 Art. 7
 Öffentliche Auflage (Art. 16 BVG)
 1
 Der Bauherr legt die Auflageakten vor jeder öffentlichen Auflage dem zuständigen Amt zur Genehmigung vor.
 2
-Die aufgelegten Dokumente enthalten das Datum ihrer Erstellung sowie
-die Unterschrift von Verfasser und Bauherr. Gleichzeitig ist ein Bericht aufzulegen.
+Die aufgelegten Dokumente enthalten das Datum ihrer Erstellung sowie die
+Unterschrift von Verfasser und Bauherr. Gleichzeitig ist ein Bericht aufzulegen.
 3
-Die Bekanntmachung der Auflage gibt die aufzulegenden Gegenstände
-und Dokumente an. Das zuständige Amt kann verlangen, dass weitere, rein
-informatorische Dokumente beigelegt werden.
+Die Bekanntmachung der Auflage gibt die aufzulegenden Gegenstände und
+Dokumente an. Das zuständige Amt kann verlangen, dass weitere, rein informatorische Dokumente beigelegt werden.
 4
 Die Bekanntmachung der Auflage nennt das Lokal, wo diese Dokumente
 eingesehen werden können, und dessen Öffnungszeiten.
@@ -86,7 +84,8 @@ mit eingeschriebenem Brief, bekanntgemacht.
 6
 Der Bauherr führt ein Einsprachenverzeichnis. Nach der Auflage werden
 die Auflageakten mit einer vom Bauherrn unterzeichneten Bescheinigung,
-dass allfällige Einsprachen oder Beschwerden erledigt sind, an das zuständi ge Amt zurückgesandt.
+dass allfällige Einsprachen oder Beschwerden erledigt sind, an das zuständige
+Amt zurückgesandt.
 
 2
 
@@ -98,10 +97,9 @@ Bodenverbesserungen – R
 
 Organisation der Bodenverbesserungsunternehmen
 
-2.1
+2.1 Bodenverbesserungskörperschaften
 2.1.1
 
-Bodenverbesserungskörperschaften
 Gründung der Körperschaft
 
 Art. 8
@@ -112,7 +110,7 @@ bei der Gemeindeverwaltung erhältlich ist.
 Art. 9
 Anmerkung (Art. 32 BVG)
 1
-Der Wortlaut der Anmerkung gibt klar an, ob es sich um ein landwirt schaftliches oder ein forstwirtschaftliches Unternehmen handelt.
+Der Wortlaut der Anmerkung gibt klar an, ob es sich um ein landwirtschaft liches oder ein forstwirtschaftliches Unternehmen handelt.
 2
 Ist eine Anmerkung gegenstandslos geworden, so ersucht das zuständige
 Amt um deren Löschung im Grundbuch.
@@ -138,7 +136,9 @@ anwesend ist.
 2
 Bei Stimmengleichheit gibt der Präsident den Stichentscheid.
 3
-Wer ein berechtigtes Interesse glaubhaft macht und ein schriftliches Gesuch stellt, kann die Auszüge der Sitzungsprotokolle des Vorstandes mit des sen Einverständnis einsehen.
+Wer ein berechtigtes Interesse glaubhaft macht und ein schriftliches Gesuch
+stellt, kann die Auszüge der Sitzungsprotokolle des Vorstandes mit dessen
+Einverständnis einsehen.
 
 3
 
@@ -153,7 +153,8 @@ Zur Leitung des Unternehmens hat der Vorstand insbesondere folgende
 Aufgaben:
 a) Er unterbreitet der Generalversammlung einen Bericht und informiert
 das zuständige Amt regelmässig über den Fortgang der Arbeiten.
-b) Er vertritt die Körperschaft nach innen und nach aussen und verpflich tet sie durch die Unterschrift des Präsidenten bzw. des Vizepräsidenten
+b) Er vertritt die Körperschaft nach innen und nach aussen und verpflichtet
+sie durch die Unterschrift des Präsidenten bzw. des Vizepräsidenten
 und des Sekretärs bzw. des Kassiers.
 c) Er wacht über die Ausführung der Beschlüsse der Generalversammlung, der Schätzungskommission und der Rekurskommission sowie
 über die Einhaltung der Gesetzesbestimmungen, insbesondere der Beitragsbedingungen.
@@ -168,8 +169,8 @@ Kopie der Protokolle und den relevanten Briefwechsel.
 c) Er führt das Dossier der Körperschaft ab deren Gründung.
 Art. 15
 
-Schätzungskommission – Einsetzung (Art. 43 und 29 Abs. 1
-Bst. c BVG)
+Schätzungskommission – Einsetzung (Art. 43 und 29 Abs. 1 Bst.
+c BVG)
 1
 Die Einsetzung einer Schätzungskommission ist nicht notwendig, wenn es
 sich um ein Unternehmen von geringer Bedeutung handelt und die Eigentümer sich einig sind.
@@ -181,8 +182,7 @@ Schätzungskommission – Organisation und Entschädigung (Art.
 Der Stellvertreter nimmt an den Sitzungen der Schätzungskommission teil.
 Er verfügt über beratende Stimme, wenn die Kommission vollzählig tagt.
 2
-Die Mitglieder der Schätzungskommission werden gemäss dem von der
-Direktion erstellten Tarif entschädigt.
+Die Mitglieder der Schätzungskommission werden gemäss dem von der Direktion erstellten Tarif entschädigt.
 
 4
 
@@ -219,8 +219,8 @@ Art. 19
 Änderung der Anmerkungen (Art. 52 und 47 Abs. 2 BVG)
 1
 Werden die Anmerkungen wesentlich geändert, so legt das zuständige Amt
-dem Begehren an das Grundbuch das Protokoll der Generalversammlung,
-die sie beschlossen hat, sowie den Plan des endgültigen Perimeters bei.
+dem Begehren an das Grundbuch das Protokoll der Generalversammlung, die
+sie beschlossen hat, sowie den Plan des endgültigen Perimeters bei.
 2.1.4
 
 Ausführung der Arbeiten
@@ -228,8 +228,8 @@ Ausführung der Arbeiten
 Art. 20
 Regiearbeiten, beschränkte Ausschreibung (Art. 60 BVG)
 1
-Bei besonderen oder geringfügigen Arbeiten oder bei Arbeiten, die der
-Bauherr selbst ausführt, kann das zuständige Amt auf Ersuchen der Körperschaft Regiearbeiten oder eine beschränkte Ausschreibung bewilligen.
+Bei besonderen oder geringfügigen Arbeiten oder bei Arbeiten, die der Bauherr selbst ausführt, kann das zuständige Amt auf Ersuchen der Körperschaft
+Regiearbeiten oder eine beschränkte Ausschreibung bewilligen.
 2.1.5
 
 Verteilung und Bezahlung der Kosten
@@ -256,9 +256,9 @@ Zu verteilender Betrag (Art. 63 BVG)
 Der zu verteilende Betrag umfasst insbesondere:
 a) die tatsächlichen Kosten des Unternehmens unter Abzug der Beiträge
 und allfälliger weiterer Beteiligungen;
-b) die nicht subventionierten Kosten, wie Verwaltungskosten, Zinsen,
-Entschädigungen;
-c) einen Betrag, der für die Erledigung der Einsprachen und Beschwer den sowie die Schlussabrechnung vorgesehen ist;
+b) die nicht subventionierten Kosten, wie Verwaltungskosten, Zinsen, Entschädigungen;
+c) einen Betrag, der für die Erledigung der Einsprachen und Beschwerden
+sowie die Schlussabrechnung vorgesehen ist;
 d) gegebenenfalls einen vom Vorstand festgesetzten, für den Unterhaltsfonds bestimmten Betrag.
 Art. 24
 Auflageakten (Art. 63 und 120 Abs. 1 Bst. j BVG)
@@ -278,8 +278,8 @@ Unternehmen, die der Staat auf seinen Grundstücken ausführt, sind privatrechtl
 Art. 26
 Inhalt der Vereinbarung (Art. 75 BVG)
 1
-Die Vereinbarung enthält zumindest die genaue Umschreibung des
-Projekts sowie die Verteilung der Bau- und Unterhaltskosten.
+Die Vereinbarung enthält zumindest die genaue Umschreibung des Projekts
+sowie die Verteilung der Bau- und Unterhaltskosten.
 2
 Sie bestimmt ausserdem den Richter, der bei allfälligen Streitfällen entscheidet.
 
@@ -290,11 +290,10 @@ Sie bestimmt ausserdem den Richter, der bei allfälligen Streitfällen entscheid
 Bodenverbesserungen – R
 
 3
-3.1
 
 Die verschiedenen Bodenverbesserungsarten
-Landwirtschaftliche Güterzusammenlegungen
 
+3.1 Landwirtschaftliche Güterzusammenlegungen
 Art. 27
 Änderung der Grundstücke (Art. 86 BVG)
 1
@@ -306,11 +305,11 @@ von Einzelbäumen und das Beseitigen von Hecken.
 Art. 28
 Holzschläge (Art. 86 BVG)
 1
-Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist
-die Bewilligung des Amtes für Wald, Wild und Fischerei erforderlich.
+Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist die
+Bewilligung des Amtes für Wald und Natur erforderlich.
 2
-Der Eigentümer muss sein schriftliches Gesuch um Bewilligung vor dem
-1. Oktober an das zuständige Amt richten.
+Der Eigentümer muss sein schriftliches Gesuch um Bewilligung vor dem 1.
+Oktober an das zuständige Amt richten.
 3
 Die Zuständigkeit der Gemeinden bleibt vorbehalten.
 Art. 29
@@ -319,15 +318,15 @@ Nicht eingetragene Rechte (Art. 87 BVG)
 Die Inhaber von nicht eingetragenen dinglichen Rechten werden vom
 Grundbuchverwalter wie folgt aufgefordert, die Eintragung dieser Rechte zu
 beantragen:
-a) durch persönliche Mitteilung an die Eigentümer der im Perimeter gelegenen Liegenschaften, an die Inhaber von eingetragenen selbständigen und dauernden Rechten und gegebenenfalls an die Eigentümer der
-an den Perimeter angrenzenden Liegenschaften;
+a) durch persönliche Mitteilung an die Eigentümer der im Perimeter gelegenen Liegenschaften, an die Inhaber von eingetragenen selbständigen
+und dauernden Rechten und gegebenenfalls an die Eigentümer der an
+den Perimeter angrenzenden Liegenschaften;
 b) durch zweimalige Veröffentlichung im Amtsblatt, das erste Mal sogleich nach der Auflage des Perimeters der Körperschaft, das zweite
 Mal einen Monat später, und
-c) bis zum Ablauf der Frist für die Geltendmachung der Rechte: durch
-öffentlichen Anschlag in den betroffenen Gemeinden und in den Nachbargemeinden.
+c) bis zum Ablauf der Frist für die Geltendmachung der Rechte: durch öffentlichen Anschlag in den betroffenen Gemeinden und in den Nachbargemeinden.
 2
-Der Artikel 19 Absatz 4 des Ausführungsreglements vom 9. Dezember
-1986 zum Gesetz über das Grundbuch ist in bezug auf den Inhalt der Be kanntmachung sinngemäss anwendbar.
+Der Artikel 19 Absatz 4 des Ausführungsreglements vom 9. Dezember 1986
+zum Gesetz über das Grundbuch ist in bezug auf den Inhalt der Bekanntmachung sinngemäss anwendbar.
 
 7
 
@@ -350,8 +349,8 @@ Einsetzung einer Beistandschaft oder um die Ernennung eines Verwalters.
 2
 Die allfällige Ausgleichszahlung wird bei der Gemeinde hinterlegt, auf deren Gebiet sich die Liegenschaft befindet.
 3
-Sie fällt der Gemeinde zu, wenn der Eigentümer sie nicht innert zehn
-Jahren zurückfordert.
+Sie fällt der Gemeinde zu, wenn der Eigentümer sie nicht innert zehn Jahren
+zurückfordert.
 Art. 32
 Alter Zustand (Art. 91 BVG) – Begriff und Inhalt
 1
@@ -359,8 +358,7 @@ Der alte Zustand ist die genaue Umschreibung jedes Grundstücks vor Beginn der Z
 a) die im Grundbuch eingetragenen dinglichen Rechte oder die nicht eingetragenen, aber geltend gemachten dinglichen Rechte, mit Ausnahme
 der Grundpfandrechte;
 b) die Vormerkungen und Anmerkungen;
-c) die Elemente, die einen Einfluss auf die Zusammenlegungsarbeiten
-haben können, wie die Kulturart und soweit als möglich die Wasserlei tungen, Quellen, Fassungen usw.
+c) die Elemente, die einen Einfluss auf die Zusammenlegungsarbeiten haben können, wie die Kulturart und soweit als möglich die Wasserleitungen, Quellen, Fassungen usw.
 Art. 33
 Alter Zustand (Art. 91 BVG) – Kontrolle der Flächenmasse
 1
@@ -390,10 +388,8 @@ Grundlasten, die Vormerkungen und die Anmerkungen enthalten (Art.
 c) die Pläne und Dokumente mit weiteren Elementen, die einen Einfluss
 auf die Zusammenlegungsarbeiten haben können (Art. 32 Bst. c).
 2
-Die Eigentümer müssen die nicht aufgezeichneten oder nicht sichtbaren
-Elemente wie Quellen, unterirdische Leitungen und besondere Wertobjekte
-des Untergrunds während der Auflagefrist schriftlich anmelden, sofern sie
-bewiesen werden können.
+Die Eigentümer müssen die nicht aufgezeichneten oder nicht sichtbaren Elemente wie Quellen, unterirdische Leitungen und besondere Wertobjekte des
+Untergrunds während der Auflagefrist schriftlich anmelden, sofern sie bewiesen werden können.
 Art. 35
 Mitteilung des Grundbuchverwalters (Art. 91 Abs. 4 BVG)
 1
@@ -408,15 +404,16 @@ Art. 37
 Generelles Wegnetz (Art. 94 und 153 BVG) – Auflage (Art. 120
 Abs. 1 Bst. d BVG)
 1
-Das nach der Auflage angenommene Gesamtprojekt kann bei einer späte ren Auflage, die eine Realisierungsetappe betrifft, nicht mehr angefochten
-werden.
+Das nach der Auflage angenommene Gesamtprojekt kann bei einer späteren
+Auflage, die eine Realisierungsetappe betrifft, nicht mehr angefochten werden.
 2
 Die Auflage des Detailprojekts für jede Etappe ist unter Vorbehalt von
-Sonderfällen nicht erforderlich, wenn die Auflageakten des generellen Netzes insbesondere folgende Dokumente umfassen:
+Sonderfällen nicht erforderlich, wenn die Auflageakten des generellen Netzes
+insbesondere folgende Dokumente umfassen:
 a) den Plan des Netzes im Massstab 1:2000 oder 1:5000;
 b) das Normalprofil;
-c) einen Bericht mit der genauen Beschreibung der Linienführung und
-der technischen Merkmale.
+c) einen Bericht mit der genauen Beschreibung der Linienführung und der
+technischen Merkmale.
 
 9
 
@@ -430,8 +427,7 @@ Generelles Wegnetz (Art. 94 und 153 BVG) – Verkehrsregelung
 (Art. 96 und 157 BVG)
 1
 Der Verkehr auf Bodenverbesserungswegen ist so zu regeln, dass das Werk
-in gutem Zustand erhalten werden kann und seine land- und forstwirtschaft liche Nutzung gewährleistet ist. Anderen schützenswerten Interessen ist
-ebenfalls Rechnung zu tragen.
+in gutem Zustand erhalten werden kann und seine land- und forstwirtschaftliche Nutzung gewährleistet ist. Anderen schützenswerten Interessen ist ebenfalls Rechnung zu tragen.
 Art. 39
 
 Generelles Wegnetz (Art. 94 und 153 BVG) – Verkehrskommission für Bodenmeliorations- und Waldstrassen (Art. 96 und 157
@@ -443,7 +439,8 @@ Gesetzes vom 12. November 1981 zur Ausführung der Bundesgesetzgebung
 Art. 40
 Bonitierung – Grosse Flächen (Art. 100 und 101 BVG)
 1
-Werden grosse Flächen, deren Grenzen wahrscheinlich nur geringfügig geändert werden, in den Perimeter einbezogen, so wird lediglich der voraussichtlich von der Änderung betroffene Bereich bonitiert. Für den Rest werden jedoch einige Punkte bonitiert, um einen Mittelwert zu erhalten.
+Werden grosse Flächen, deren Grenzen wahrscheinlich nur geringfügig geändert werden, in den Perimeter einbezogen, so wird lediglich der voraussichtlich von der Änderung betroffene Bereich bonitiert. Für den Rest werden
+jedoch einige Punkte bonitiert, um einen Mittelwert zu erhalten.
 Art. 41
 
 Bonitierung – Auflageakten (Art. 102 und 120 Abs. 1 Bst. c
@@ -486,23 +483,23 @@ Mehr- und Minderwerte (Art. 106 BVG) – Begriff
 1
 Als Mehrwerte gelten insbesondere Entwässerungen, Rodungen, Planierungen und Kolmatierungen.
 2
-Als Minderwerte gelten insbesondere Böschungen und die Schattenwirkung von neuen Bestockungen.
+Als Minderwerte gelten insbesondere Böschungen und die Schattenwirkung
+von neuen Bestockungen.
 Art. 46
 Mehr- und Minderwerte (Art. 106 BVG) – Ausgleich
 1
 Der Landausgleich wird lediglich auf der Grundlage der vor der Erstellung
 des neuen Zustandes durchgeführten besonderen Schätzung vorgenommen.
 Art. 47
-
 Neuzuteilung (Art. 110 BVG) – Änderung der Gemeindegrenzen
 1
-Die Schätzungskommission nimmt in Zusammenarbeit mit den Gemeinde behörden die Anpassung und die Änderung der Gemeindegrenzen gemäss
+Die Schätzungskommission nimmt in Zusammenarbeit mit den Gemeindebehörden die Anpassung und die Änderung der Gemeindegrenzen gemäss
 dem neuen Zustand der Parzellen vor.
 2
 Die geplanten Änderungen der Gemeindegrenzen werden auf dem Plan der
 Parzellenneuzuteilung angegeben.
 3
-Der Artikel 22 des Gesetzes vom 7. November 2003 über die amtliche Ver messung ist auf die Anpassungen anwendbar.
+Der Artikel 22 des Gesetzes vom 7. November 2003 über die amtliche Vermessung ist auf die Anpassungen anwendbar.
 Art. 48
 
 Neuzuteilung (Art. 110 BVG) – Verbesserung der Perimetergrenzen (Art. 56 und 59 BVG)
@@ -517,12 +514,13 @@ der neue Zustand aufgelegt.
 917.11
 
 Bodenverbesserungen – R
-3
 
 Die Nachbarn der Körperschaft werden von der Schätzungskommission informiert. Die Auflage wird ihnen zudem durch eingeschriebenen Brief bekanntgemacht.
 4
 Die diesbezüglichen Modifikationsverbale sind integrierender Bestandteil
 des Übergangskatasters.
+3
+
 Art. 49
 Neuzuteilung (Art. 110 BVG) – Quellenrecht
 1
@@ -536,7 +534,7 @@ Die Auflageakten umfassen mindestens:
 a) den Bericht der Schätzungskommission;
 b) den Plan des neuen Zustandes mit dem Wegnetz;
 c) den Plan der öffentlichen Fusswege und der lokalisierbaren aufgehobenen oder geänderten Dienstbarkeiten;
-d) die Fichen der beibehaltenen, neuen und aufzuhebenden Dienstbarkei ten;
+d) die Fichen der beibehaltenen, neuen und aufzuhebenden Dienstbarkeiten;
 e) die Eigentümerfichen mit dem Nettoanspruch (Flächen und Werte des
 neuen Zustandes);
 f)
@@ -547,8 +545,9 @@ h) das Verzeichnis der Parzellen.
 Art. 51
 Neuzuteilung (Art. 110 BVG) – Ausgleichszahlungen
 1
-Bei Güterzusammenlegungen werden die Ausgleichszahlungen in der Regel auf der Grundlage der im Rahmen der Zusammenlegung aufgelegten
-Flächen berechnet.
+Bei Güterzusammenlegungen werden die Ausgleichszahlungen in der Regel
+auf der Grundlage der im Rahmen der Zusammenlegung aufgelegten Flächen
+berechnet.
 2
 Die Ausgleichszahlungen werden spätestens ein Jahr nach der Erledigung
 der bei der Auflage des neuen Zustandes eingegangenen Einsprachen ausgerichtet.
@@ -563,10 +562,11 @@ Vormerkungen und der Anmerkungen festsetzt.
 917.11
 
 Bodenverbesserungen – R
+
+Die Pläne und die Grundstückbeschreibung des Übergangskatasters werden
+gemäss den unter Mitwirkung des Amtes für Vermessung und Geomatik ausgearbeiteten Weisungen erstellt und von diesem Amt kontrolliert.
 2
 
-Die Pläne und die Grundstückbeschreibung des Übergangskatasters werden gemäss den unter Mitwirkung des Amtes für Vermessung und Geomatik
-ausgearbeiteten Weisungen erstellt und von diesem Amt kontrolliert.
 Art. 53
 Veröffentlichung (Art. 118 BVG)
 1
@@ -588,19 +588,26 @@ Güterzusammenlegungen
 Art. 55
 Vorprojekt (Art. 122 BVG)
 1
-Das Vorprojekt für die Zusammenlegung wird unter der Leitung des zuständigen Amtes und in Zusammenarbeit mit den betroffenen öffentlichen
-Ämtern ausgearbeitet. Es umfasst insbesondere:
-a) den Perimeter des Unternehmens;
-b) das Wegnetz und die übrigen wichtigen Werke;
-c) eine Schätzung der Kosten des Unternehmens sowie einen Vorschlag
+Das Vorprojekt für die Zusammenlegung wird unter der Leitung des zuständigen Amtes und in Zusammenarbeit mit den betroffenen öffentlichen Ämtern ausgearbeitet. Es umfasst insbesondere:
+a)
+b)
+c)
+
+den Perimeter des Unternehmens;
+das Wegnetz und die übrigen wichtigen Werke;
+eine Schätzung der Kosten des Unternehmens sowie einen Vorschlag
 für die Verteilung der Kosten.
+
 Art. 56
 Landbedarf eines Grossunternehmens (Art. 124 BVG)
 1
 Im Hinblick auf die vorzeitige Inbesitznahme übergibt der Bauherr eines
-Werkes von öffentlichem Interesse der Körperschaft einen Plan, der für jeden Eigentümer und jede Parzelle die für das Werk und für die Einrichtun gen (Zufahrten, Deponien usw.) benötigte Fläche angibt. Die Übergabe des
-Plans muss bei landwirtschaftlichen Böden spätestens sechs Monate vor Beginn der Arbeiten, bei forstwirtschaftlichen Böden spätestens ein Jahr vor
-Beginn der Arbeiten erfolgen.
+Werkes von öffentlichem Interesse der Körperschaft einen Plan, der für jeden
+Eigentümer und jede Parzelle die für das Werk und für die Einrichtungen
+(Zufahrten, Deponien usw.) benötigte Fläche angibt. Die Übergabe des Plans
+muss bei landwirtschaftlichen Böden spätestens sechs Monate vor Beginn der
+Arbeiten, bei forstwirtschaftlichen Böden spätestens ein Jahr vor Beginn der
+Arbeiten erfolgen.
 
 13
 
@@ -615,8 +622,9 @@ Die Schätzungskommission und der Bauherr des Werkes von öffentlichem
 Interesse überprüfen nach Abschluss der Arbeiten gemeinsam, ob die Wiederinstandsetzung der vorübergehend beanspruchten Deponien und Grundstücke ordentlich ausgeführt wurde.
 2
 Der Vorstand, gegebenenfalls die Gemeinde, und der Bauherr des Werkes
-von öffentlichem Interesse überprüfen den Zustand der von der Körperschaft gebauten Wege, die bei der Erstellung des Werkes von öffentlichem
-Interesse benutzt wurden.
+von öffentlichem Interesse überprüfen den Zustand der von der Körperschaft
+gebauten Wege, die bei der Erstellung des Werkes von öffentlichem Interesse
+benutzt wurden.
 3.3
 
 Rebbauliche Güterzusammenlegungen
@@ -634,15 +642,18 @@ Landabtretungen (Art. 133 BVG)
 1
 Die auf dem Areal der gemeinschaftlichen Arbeiten gelegenen Baumbestände werden von der Körperschaft aufgerüstet und vermarktet.
 Art. 60
+
 Technische Arbeiten (Art. 135 BVG)
-1
+
 Die technischen Arbeiten umfassen:
 a) die vermessungstechnischen Arbeiten;
 b) die von der Körperschaft ausgeführten gemeinschaftlichen Arbeiten.
+1
+
 Art. 61
 Technische Leitung (Art. 135 und 136 BVG)
 1
-Die technische Leitung umfasst insbesondere die Koordination und die all gemeine Führung der technischen Arbeiten der Körperschaft.
+Die technische Leitung umfasst insbesondere die Koordination und die allgemeine Führung der technischen Arbeiten der Körperschaft.
 2
 Der Geometer besorgt die vermessungstechnischen Arbeiten.
 3
@@ -681,7 +692,8 @@ c) die durch den Wegebau bedingte Nachführung der Rechte.
 Art. 65
 Schneeräumung (Art. 158 BVG)
 1
-Sofern die Statuten oder das Unterhaltsreglement nichts anderes bestim men, ist die Schneeräumung nicht Teil der Unterhaltsarbeiten.
+Sofern die Statuten oder das Unterhaltsreglement nichts anderes bestimmen,
+ist die Schneeräumung nicht Teil der Unterhaltsarbeiten.
 3.6
 
 Mehrzweckunternehmen
@@ -689,22 +701,18 @@ Mehrzweckunternehmen
 Art. 66
 Definition des Projekts (Art. 163 BVG)
 1
-Das Projekt umfasst die Prüfung der Massnahmen, die sich zur Verwirklichung der geplanten Vorhaben eignen. Es bildet den allgemeinen Rahmen
-für die Detailstudien.
+Das Projekt umfasst die Prüfung der Massnahmen, die sich zur Verwirklichung der geplanten Vorhaben eignen. Es bildet den allgemeinen Rahmen für
+die Detailstudien.
 2
 Die Koordination zwischen den betroffenen Ämtern ist zu gewährleisten.
-3.7
-
-Landwirtschaftliche Hochbauten
-
+3.7 Landwirtschaftliche Hochbauten
 Art. 67
 
 Gewinnbringende Veräusserung (Art. 179 Abs. 2 und Abs. 4
 BVG)
 1
-Das Amt für Landwirtschaft fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert
-zwanzig Jahren seit der Auszahlung der letzten Beitragsrate gewinnbringend
-veräussert werden.
+Das Amt für Landwirtschaft fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert zwanzig
+Jahren seit der Auszahlung der letzten Beitragsrate gewinnbringend veräussert werden.
 
 15
 
@@ -712,10 +720,7 @@ veräussert werden.
 
 Bodenverbesserungen – R
 
-4
-
-Erhaltung der Bodenverbesserung
-
+4 Erhaltung der Bodenverbesserung
 Art. 68
 Änderung des Werkgebrauchs (Art. 170 BVG)
 1
@@ -724,8 +729,7 @@ zuständige Amt.
 Art. 69
 Zweckentfremdung (Art. 171 BVG) – Zerstückelungsverbot
 1
-Damit ein Rechtsgeschäft, das die Zerstückelung einer mit öffentlichen
-Beiträgen zusammengelegten Parzelle nach sich zieht, ins Grundbuch eingetragen werden kann, muss es vom zuständigen Amt bewilligt werden.
+Damit ein Rechtsgeschäft, das die Zerstückelung einer mit öffentlichen Beiträgen zusammengelegten Parzelle nach sich zieht, ins Grundbuch eingetragen werden kann, muss es vom zuständigen Amt bewilligt werden.
 Art. 70
 
 Zweckentfremdung (Art. 171 BVG) – Rückerstattung der Beiträge
@@ -740,19 +744,18 @@ Art. 71
 Zweckentfremdung (Art. 171 BVG) – Rückerstattung der Beiträge
 b) Verfahren
 1
-Das zuständige Amt kann die Verbale und andere Urkunden zurückbehal ten, bis die Beiträge zurückerstattet werden.
+Das zuständige Amt kann die Verbale und andere Urkunden zurückbehalten, bis die Beiträge zurückerstattet werden.
 Art. 72
 
 Zweckentfremdung (Art. 171 BVG) – Rückerstattung der Beiträge
 c) Betrag
 1
-Der rückzahlbare Betrag wird grundsätzlich im Verhältnis zur zweckent fremdeten Fläche und unter Berücksichtigung der entstandenen Vorteile berechnet.
+Der rückzahlbare Betrag wird grundsätzlich im Verhältnis zur zweckentfremdeten Fläche und unter Berücksichtigung der entstandenen Vorteile berechnet.
 Art. 73
 Unterhaltsreglement (Art. 173 und 174 BVG)
 1
 Die Generalversammlung ist unter Vorbehalt der Genehmigung durch den
-Staatsrat für die Annahme und die Änderungen des Unterhaltsreglements
-zuständig.
+Staatsrat für die Annahme und die Änderungen des Unterhaltsreglements zuständig.
 2
 Das Unterhaltsreglement bestimmt insbesondere die Art des Unterhalts der
 Werke, ihre Finanzierung und die Kostenverteilung. Die Befugnisse der
@@ -775,10 +778,9 @@ Art. 76
 Unterhaltskörperschaft (Art. 174 BVG)
 1
 Die Statuten der Unterhaltskörperschaft können den Ausschluss von Bauzonen aus dem Perimeter sowie Änderungen des Perimeters vorsehen.
-5
+5 Beiträge
 5.1
 
-Beiträge
 Ordentliche Beiträge
 
 Art. 77
@@ -793,7 +795,8 @@ Das Amt informiert den Gesuchsteller, wenn das Beitragsgesuch nicht den
 gesetzlichen Bedingungen entspricht.
 Art. 78
 
-Berechnung des Beitrags bei Arbeiten von öffentlichem Interesse (Art. 180 BVG)
+Berechnung des Beitrags bei Arbeiten von öffentlichem Interesse
+(Art. 180 BVG)
 1
 Bei Arbeiten von öffentlichem Interesse wird der Beitrag gemäss den
 Kosten des Unternehmens berechnet, nachdem die vom Bauherrn des Werks
@@ -803,7 +806,8 @@ Art. 79
 Beitragsgewährung und Beginn der Arbeiten (Art. 179 Abs. 2
 BVG)
 1
-Die Arbeiten dürfen ausser mit der ausdrücklichen Bewilligung des zuständigen Amtes nicht vor dem Entscheid über die Beitragsgewährung begonnen werden.
+Die Arbeiten dürfen ausser mit der ausdrücklichen Bewilligung des zuständigen Amtes nicht vor dem Entscheid über die Beitragsgewährung begonnen
+werden.
 2
 Diese Bewilligung begründet keinen Anspruch auf Beitragsgewährung.
 
@@ -823,7 +827,7 @@ Art. 81
 Rückerstattung (Art. 182 Abs. 2 BVG)
 1
 Sind die Bedingungen für die Gewährung nicht mehr erfüllt oder wird das
-Projekt nicht innerhalb einer angemessenen Frist beendet, so fordert das zuständige Amt die Rückerstattung der Anzahlungen, die vom Tag der Auszah lung an mit einem Jahreszins von 5 Prozent belastet werden.
+Projekt nicht innerhalb einer angemessenen Frist beendet, so fordert das zuständige Amt die Rückerstattung der Anzahlungen, die vom Tag der Auszahlung an mit einem Jahreszins von 5 Prozent belastet werden.
 Art. 82
 Anzahlung (Art. 185 BVG)
 1
@@ -831,8 +835,8 @@ Die Ausrichtung einer Anzahlung verpflichtet den Staat nicht zur Genehmigung der
 Art. 83
 Schlussabrechnung (Art. 186 BVG)
 1
-Um die Beiträge zu erhalten, legt der Bauherr nach der Abnahme der
-Arbeiten das Dossier der Schlussabrechnung vor, das insbesondere eine Aufstellung der Ausgaben und die quittierten Originalbelege sowie einen Bericht über die Ausführung der Arbeiten enthält.
+Um die Beiträge zu erhalten, legt der Bauherr nach der Abnahme der Arbeiten das Dossier der Schlussabrechnung vor, das insbesondere eine Aufstellung der Ausgaben und die quittierten Originalbelege sowie einen Bericht
+über die Ausführung der Arbeiten enthält.
 5.2
 
 Fonds für Bodenverbesserungen
@@ -856,8 +860,11 @@ Beisitzer (Art. 204 BVG)
 1
 Zu den Beisitzern gehören insbesondere:
 a) ein Geometer;
-b) ein Ingenieur-Agronom;
-c) ein Forstingenieur;
+b)
+c)
+
+ein Ingenieur-Agronom;
+ein Forstingenieur;
 
 18
 
@@ -870,8 +877,10 @@ d) ein Planer.
 Sie werden je nach Art der Sache einberufen.
 Art. 85a Entschädigung
 1
-Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission erhalten die gleichen Entschädigungen wie die nichtständigen Mitglieder
-der Gerichtsbehörden. Die Auszahlung der Entschädigung an die Betroffenen wird vom Amt für Landwirtschaft angewiesen.
+Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission
+erhalten die gleichen Entschädigungen wie die nichtständigen Mitglieder der
+Gerichtsbehörden. Die Auszahlung der Entschädigung an die Betroffenen
+wird vom Amt für Landwirtschaft angewiesen.
 Art. 86
 Kosten und Erhebung
 1
@@ -911,7 +920,6 @@ aufzunehmen und im Sonderdruck herauszugeben.
 917.11
 
 Bodenverbesserungen – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 11.08.1992
@@ -934,6 +942,8 @@ Beschluss
 27.03.2007
 27.03.2007
 27.03.2007
+02.04.2019
+02.04.2019
 
 Berührtes Element
 Erlass
@@ -956,6 +966,8 @@ Art. 33
 Art. 67
 Art. 74
 Art. 85a
+Art. 1 Abs. 1
+Art. 28 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -978,6 +990,8 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.09.1992
@@ -1000,6 +1014,8 @@ Inkrafttreten
 01.03.2007
 01.03.2007
 01.03.2007
+01.04.2019
+01.04.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 294 / d 294
@@ -1007,8 +1023,8 @@ BL/AGS 1992 f 294 / d 294
 2002_008
 2002_008
 2002_120
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
 2002_120
 2002_120
 2002_120
@@ -1022,12 +1038,15 @@ BL/AGS 1992 f 294 / d 294
 2007_044
 2007_044
 2007_044
+2019_023
+2019_023
 
 Inkrafttreten
 01.09.1992
 01.01.2002
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2002
 01.01.2003
 01.03.2007
@@ -1035,6 +1054,7 @@ Inkrafttreten
 01.01.2002
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2003
 01.03.2007
 01.04.2005
@@ -1043,20 +1063,21 @@ Inkrafttreten
 01.03.2007
 01.03.2007
 01.04.2005
-01.03.2007
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 294 / d 294
 2002_008
 2002_120
 2007_044
+2019_023
 2002_008
-2002_120 (d)
+2002_120
 2007_044
 2003_054
 2002_008
-2002_120 (d)
+2002_120
 2007_044
+2019_023
 2002_120
 2007_044
 2005_036
@@ -1065,7 +1086,6 @@ BL/AGS 1992 f 294 / d 294
 2007_044
 2007_044
 2005_036
-2007_044
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1073,6 +1093,7 @@ Erlass
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1
 Art. 3
 Art. 3
 Art. 3
@@ -1080,6 +1101,7 @@ Art. 8
 Art. 28
 Art. 28
 Art. 28
+Art. 28 Abs. 1
 Art. 33
 Art. 33
 Art. 47
@@ -1087,7 +1109,6 @@ Art. 52
 Art. 54
 Art. 67
 Art. 74
-Art. 85a
 Art. 85a
 
 Änderungstyp
@@ -1097,7 +1118,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1110,13 +1133,13 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
 
 Beschluss
 11.08.1992
 11.12.2001
 14.11.2002
 27.03.2007
+02.04.2019
 11.12.2001
 14.11.2002
 27.03.2007
@@ -1124,6 +1147,7 @@ Beschluss
 11.12.2001
 14.11.2002
 27.03.2007
+02.04.2019
 14.11.2002
 27.03.2007
 22.03.2005
@@ -1132,6 +1156,23 @@ Beschluss
 27.03.2007
 27.03.2007
 22.03.2005
-27.03.2007
 
 20
+
+917.11
+
+Bodenverbesserungen – R
+Berührtes Element
+Art. 85a
+
+Änderungstyp
+geändert
+
+Beschluss
+27.03.2007
+
+21
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.03.2007
+2007_044

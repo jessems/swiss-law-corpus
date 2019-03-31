@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/26274/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/26277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.11
 Règlement d'exécution de la loi sur les améliorations
 foncières
-du 11.08.1992 (version entrée en vigueur le 01.03.2007)
+du 11.08.1992 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 30 mai 1990 sur les améliorations foncières (LAF);
@@ -26,22 +26,22 @@ Dispositions générales
 Art. 1
 Directives (art. 5 et 7 LAF)
 1
-Le Service de l'agriculture et le Service des forêts et de la faune (ci-après:
-le service compétent) peuvent édicter des directives en matière technique,
-administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
+Le Service de l'agriculture et le Service des forêts et de la nature (ci-après:
+le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution
+rationnelle de tous les travaux principaux ou annexes.
 2
 …
 Art. 2
 Gestion de l'entreprise (art. 5 al. 3 let. c et 40 LAF)
 1
-Avant chaque assemblée générale, le comité remet au service compétent
-un rapport sur l'état financier du syndicat.
+Avant chaque assemblée générale, le comité remet au service compétent un
+rapport sur l'état financier du syndicat.
 2
-A la demande du service compétent, les entreprises communales ou de
-droit privé subventionnées fournissent un rapport de gestion.
+A la demande du service compétent, les entreprises communales ou de droit
+privé subventionnées fournissent un rapport de gestion.
 3
-Le service compétent peut, en tout temps, exiger la production des
-comptes de l'entreprise subventionnée et, au besoin, une expertise comp table.
+Le service compétent peut, en tout temps, exiger la production des comptes
+de l'entreprise subventionnée et, au besoin, une expertise comptable.
 Art. 3
 
 …
@@ -49,8 +49,8 @@ Art. 3
 Art. 4
 Approbation (art. 7 LAF)
 1
-Le contrat passé entre le maître de l'ouvrage et l'ingénieur ou l'architecte
-est soumis à l'approbation du service compétent.
+Le contrat passé entre le maître de l'ouvrage et l'ingénieur ou l'architecte est
+soumis à l'approbation du service compétent.
 
 1
 
@@ -61,15 +61,14 @@ Améliorations foncières – R
 Art. 5
 Initiateurs (art. 9 LAF)
 1
-Avant toute étude, les initiateurs s'adressent au service compétent qui les
-informe des conditions à remplir et de la procédure à engager.
+Avant toute étude, les initiateurs s'adressent au service compétent qui les informe des conditions à remplir et de la procédure à engager.
 Art. 6
 Consultation (art. 14 LAF)
 1
-Lorsqu'un projet d'amélioration foncière est important, le service compé tent le soumet aux organes intéressés au stade de l'avant-projet.
+Lorsqu'un projet d'amélioration foncière est important, le service compétent
+le soumet aux organes intéressés au stade de l'avant-projet.
 2
-L'avant-projet est déposé au service compétent qui impartit un délai aux
-intéressés pour faire part de leurs observations.
+L'avant-projet est déposé au service compétent qui impartit un délai aux intéressés pour faire part de leurs observations.
 Art. 7
 Mise à l'enquête (art. 16 LAF)
 1
@@ -86,22 +85,17 @@ L'avis d'enquête précise également les heures d'ouverture du local où ces
 documents peuvent être consultés.
 5
 Pour les entreprises communales et intercommunales, l'avis d'enquête n'est
-envoyé, sous pli recommandé, qu'aux propriétaires directement touchés par
-la construction de l'ouvrage.
+envoyé, sous pli recommandé, qu'aux propriétaires directement touchés par la
+construction de l'ouvrage.
 6
 Le maître de l'ouvrage tient un registre des oppositions. Lorsque l'enquête
-est terminée, le dossier est retourné au service compétent, muni d'une attestation signée par le maître de l'ouvrage confirmant que les oppositions ou
-recours éventuels ont été levés ou liquidés.
+est terminée, le dossier est retourné au service compétent, muni d'une attestation signée par le maître de l'ouvrage confirmant que les oppositions ou recours éventuels ont été levés ou liquidés.
 2
 
 Organisation des entreprises d'améliorations foncières
 
-2.1
-2.1.1
-
-Syndicats d'améliorations foncières
-Constitution du syndicat
-
+2.1 Syndicats d'améliorations foncières
+2.1.1 Constitution du syndicat
 Art. 8
 Convocation de l'assemblée constitutive (art. 25 LAF)
 1
@@ -117,10 +111,10 @@ Améliorations foncières – R
 Art. 9
 Mention (art. 32 LAF)
 1
-Le libellé de la mention indique clairement si l'entreprise est de nature
-agricole ou forestière.
+Le libellé de la mention indique clairement si l'entreprise est de nature agricole ou forestière.
 2
-Lorsqu'une mention est devenue sans objet, le service compétent en re quiert la radiation.
+Lorsqu'une mention est devenue sans objet, le service compétent en requiert
+la radiation.
 Art. 10
 Décisions (art. 36 et 38 LAF)
 1
@@ -135,8 +129,8 @@ Comité (art. 39 LAF) – Convocation
 1
 Le président réunit régulièrement le comité.
 2
-Il le réunit également à la requête d'un de ses membres, de la commission
-de classification ou du service compétent.
+Il le réunit également à la requête d'un de ses membres, de la commission de
+classification ou du service compétent.
 Art. 12
 Comité (art. 39 LAF) – Délibérations
 1
@@ -146,19 +140,19 @@ est présente.
 En cas d'égalité, la voix du président départage.
 3
 Celui qui justifie d'un intérêt légitime et qui en fait la demande écrite peut
-consulter les extraits des procès-verbaux des séances du comité avec l'auto risation de celui-ci.
+consulter les extraits des procès-verbaux des séances du comité avec l'autorisation de celui-ci.
 Art. 13
 Comité (art. 39 LAF) – Tâches (art. 40 LAF)
 1
 Pour diriger l'entreprise, le comité a notamment les tâches suivantes:
 a) il soumet un rapport à l'assemblée générale et renseigne régulièrement
 le service compétent sur la marche des travaux;
-b) il représente le syndicat dans les rapports internes et externes et l'en gage par la signature du président ou du vice-président et celle du secrétaire ou du caissier;
+b) il représente le syndicat dans les rapports internes et externes et l'engage par la signature du président ou du vice-président et celle du secrétaire ou du caissier;
 c) il veille à l'exécution des décisions prises par l'assemblée générale, par
 la commission de classification et par la commission de recours, de
 même qu'à l'observation des dispositions légales, en particulier des
 conditions de subventionnement;
-d) il perçoit les contributions des membres et des tiers aux frais de l'amé lioration et de l'entretien.
+d) il perçoit les contributions des membres et des tiers aux frais de l'amélioration et de l'entretien.
 3
 
 917.11
@@ -171,17 +165,16 @@ Secrétaire (art. 40 LAF)
 Outre les travaux habituels de secrétariat, le secrétaire:
 a) rédige les procès-verbaux des assemblées générales et des séances du
 comité;
-b) transmet au service compétent et à la direction technique une copie
-des procès-verbaux ainsi que toute pièce de correspondance significative;
+b) transmet au service compétent et à la direction technique une copie des
+procès-verbaux ainsi que toute pièce de correspondance significative;
 c) tient le dossier du syndicat dès sa constitution.
 Art. 15
 
-Commission de classification – Institution (art. 43 et 29 al. 1
-let. c LAF)
+Commission de classification – Institution (art. 43 et 29 al. 1 let.
+c LAF)
 1
-L'institution d'une commission de classification n'est pas nécessaire
-lorsque l'entreprise est de peu d'importance et qu'il y a unanimité entre les
-propriétaires.
+L'institution d'une commission de classification n'est pas nécessaire lorsque
+l'entreprise est de peu d'importance et qu'il y a unanimité entre les propriétaires.
 Art. 16
 
 Commission de classification – Organisation et indemnisation
@@ -190,8 +183,7 @@ Commission de classification – Organisation et indemnisation
 Le suppléant participe aux séances de la commission de classification. Il a
 voix consultative lorsque la commission siège au complet.
 2
-Les membres de la commission de classification sont indemnisés selon le
-tarif établi par la Direction.
+Les membres de la commission de classification sont indemnisés selon le tarif établi par la Direction.
 Art. 17
 Commission de classification – Attributions (art. 44 LAF)
 1
@@ -203,15 +195,13 @@ terres et des peuplements forestiers et répartit les nouvelles parcelles.
 2
 Elle ne peut engager le syndicat pour la construction d'ouvrages qu'avec
 l'accord du comité et du service compétent.
-2.1.3
-
-Le périmètre et ses modifications
-
+2.1.3 Le périmètre et ses modifications
 Art. 18
 Dossier d'enquête (art. 48, 53 et 120 al. 1 let. a LAF)
 1
 Le dossier d'enquête contient au moins:
 a) le rapport de la commission de classification;
+b) le plan du périmètre, le cas échéant du ou des sous-périmètres;
 
 4
 
@@ -219,10 +209,8 @@ a) le rapport de la commission de classification;
 
 Améliorations foncières – R
 
-b)
 c)
 
-le plan du périmètre, le cas échéant du ou des sous-périmètres;
 la liste des propriétaires et des parcelles.
 
 Art. 19
@@ -237,9 +225,9 @@ Exécution des travaux
 Art. 20
 Travaux en régie, soumission restreinte (art. 60 LAF)
 1
-En cas de travaux spéciaux, de travaux de peu d'importance ou effectués
-par le maître d'ouvrage lui-même, le service compétent peut autoriser, sur
-requête du syndicat, des travaux en régie ou une mise en soumission restreinte.
+En cas de travaux spéciaux, de travaux de peu d'importance ou effectués par
+le maître d'ouvrage lui-même, le service compétent peut autoriser, sur requête
+du syndicat, des travaux en régie ou une mise en soumission restreinte.
 2.1.5
 
 Répartition et paiement des frais
@@ -253,15 +241,13 @@ classification.
 Art. 22
 Domaine public (art. 62 et 85 al. 4 LAF)
 1
-Aucune contribution annuelle n'est perçue pour les parcelles du domaine
-public, à moins qu'elles ne retirent un avantage du fait du remaniement.
+Aucune contribution annuelle n'est perçue pour les parcelles du domaine public, à moins qu'elles ne retirent un avantage du fait du remaniement.
 Art. 23
 Montant à répartir (art. 63 LAF)
 1
 Le montant à répartir comprend notamment:
 a) le coût effectif des travaux, déduction faite des subventions et d'éventuelles autres participations;
-b) les frais non subventionnés tels que les frais administratifs, intérêts,
-indemnités, etc.;
+b) les frais non subventionnés tels que les frais administratifs, intérêts, indemnités, etc.;
 c) un montant réservé à la liquidation des oppositions et des recours et au
 décompte final;
 d) au besoin, un montant déterminé par le comité, destiné au fonds d'entretien.
@@ -279,10 +265,7 @@ Le dossier d'enquête comprend notamment:
 a) le rapport de la commission de classification;
 b) le tableau de répartition des frais;
 c) le cas échéant, le tableau des soultes.
-2.2
-
-Entreprises de droit privé
-
+2.2 Entreprises de droit privé
 Art. 25
 Entreprises de l'Etat (art. 74 LAF)
 1
@@ -295,10 +278,7 @@ La convention contient au moins une définition précise du projet ainsi que
 la répartition des frais de construction et d'entretien.
 2
 Elle détermine en outre le juge appelé à trancher d'éventuels litiges.
-3
-
-Les divers genres d'améliorations foncières
-
+3 Les divers genres d'améliorations foncières
 3.1
 
 Remaniements parcellaires agricoles
@@ -307,16 +287,17 @@ Art. 27
 Modifications des immeubles (art. 86 LAF)
 1
 Par modification de fait il faut entendre, notamment, les constructions de
-bâtiments, de chemins, les drainages, les aménagements de parcelles, l'abat tage d'arbres isolés et la suppression de haies.
+bâtiments, de chemins, les drainages, les aménagements de parcelles, l'abattage d'arbres isolés et la suppression de haies.
 2
-Les modifications effectuées sans l'autorisation nécessaire ne font naître
-aucun droit à l'indemnité et ne lient pas la commission de classification.
+Les modifications effectuées sans l'autorisation nécessaire ne font naître aucun droit à l'indemnité et ne lient pas la commission de classification.
 Art. 28
 Coupes (art. 86 LAF)
 1
-L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service des forêts et de la faune.
+L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service
+des forêts et de la nature.
 2
-Le propriétaire doit adresser la demande d'autorisation, par écrit, au ser vice compétent, avant le 1er octobre.
+Le propriétaire doit adresser la demande d'autorisation, par écrit, au service
+compétent, avant le 1er octobre.
 3
 La compétence des communes est réservée.
 
@@ -330,20 +311,21 @@ Art. 29
 Droits non inscrits (art. 87 LAF)
 1
 L'invitation aux titulaires de droits réels non inscrits à en requérir l'inscription est publiée par le conservateur du registre foncier de la manière suivante:
-a) par communication, par avis personnels, aux propriétaires des biensfonds compris dans le périmètre, aux titulaires de droits distincts et
-permanents immatriculés et, au besoin, aux propriétaires des biensfonds limitrophes du périmètre;
+a) par communication, par avis personnels, aux propriétaires des biensfonds compris dans le périmètre, aux titulaires de droits distincts et permanents immatriculés et, au besoin, aux propriétaires des biens-fonds
+limitrophes du périmètre;
 b) par publication à deux reprises dans la Feuille officielle, la première
-fois immédiatement après la mise à l'enquête du périmètre du syndicat, la seconde fois après un mois, et
+fois immédiatement après la mise à l'enquête du périmètre du syndicat,
+la seconde fois après un mois, et
 c) par affichage au pilier public des communes concernées et des communes voisines, jusqu'à la fin du délai de production.
 2
-L'article 19 al. 4 du règlement du 9 décembre 1986 d'exécution de la loi
-sur le registre foncier est applicable par analogie au contenu de l'avis.
+L'article 19 al. 4 du règlement du 9 décembre 1986 d'exécution de la loi sur
+le registre foncier est applicable par analogie au contenu de l'avis.
 Art. 30
 Mutations (art. 88 LAF)
 1
 Pour la période comprise entre l'enquête du nouvel état et l'approbation du
 cadastre transitoire, les pièces justificatives produites en vue d'une mutation
-sont accompagnées d'un extrait des plans et du registre des parcelles du re maniement, indiquant aussi la correspondance avec le nouvel état.
+sont accompagnées d'un extrait des plans et du registre des parcelles du remaniement, indiquant aussi la correspondance avec le nouvel état.
 Art. 31
 Propriétaires inconnus (art. 91 et 110 al. 4 LAF)
 1
@@ -354,32 +336,27 @@ d'instituer une curatelle ou de nommer un administrateur.
 La soulte éventuelle est déposée auprès de la commune sur le territoire de
 laquelle est sis l'immeuble.
 3
-Elle est acquise à la commune si le propriétaire ne l'a pas réclamée dans
-les dix ans.
+Elle est acquise à la commune si le propriétaire ne l'a pas réclamée dans les
+dix ans.
 Art. 32
 Ancien état (art. 91 LAF) – Notion et contenu
 1
 L'ancien état est la définition de chaque immeuble avant les opérations du
 remaniement. Il comprend:
-a) les droits réels inscrits au registre foncier ou non inscrits ayant fait
-l'objet d'une production, hormis les droits de gage;
+a) les droits réels inscrits au registre foncier ou non inscrits ayant fait l'objet d'une production, hormis les droits de gage;
 b) les annotations et les mentions;
-
+c) les éléments pouvant avoir une influence sur les opérations du remaniement tels que la nature des biens-fonds et, autant que possible, les
+conduites d'eau, les sources, les captages, etc.
 7
 
 917.11
 
 Améliorations foncières – R
 
-c)
-
-les éléments pouvant avoir une influence sur les opérations du remaniement tels que la nature des biens-fonds et, autant que possible, les
-conduites d'eau, les sources, les captages, etc.
-
 Art. 33
 Ancien état (art. 91 LAF) – Contrôle des surfaces
 1
-La surface des parcelles à prendre en considération pour le calcul de la valeur des terres est calculée par le géomètre du syndicat (surface du remanie ment parcellaire).
+La surface des parcelles à prendre en considération pour le calcul de la valeur des terres est calculée par le géomètre du syndicat (surface du remaniement parcellaire).
 2
 Lorsque la différence entre la surface du remaniement et celle du registre
 foncier dépasse les écarts habituels, la surface du remaniement fait l'objet
@@ -397,10 +374,9 @@ charges foncières, des annotations et des mentions (art. 32 let. a et b);
 c) les plans et documents indiquant d'autres éléments pouvant avoir une
 influence sur les opérations du remaniement (art. 32 let. c).
 2
-Les propriétaires doivent annoncer, par écrit, pendant le délai d'enquête,
-les éléments non relevés ou non apparents tels que les sources, les conduites
-souterraines et les valeurs particulières du sous-sol, pour autant qu'ils
-puissent être prouvés.
+Les propriétaires doivent annoncer, par écrit, pendant le délai d'enquête, les
+éléments non relevés ou non apparents tels que les sources, les conduites souterraines et les valeurs particulières du sous-sol, pour autant qu'ils puissent
+être prouvés.
 Art. 35
 Avis du conservateur du registre foncier (art. 91 al. 4 LAF)
 1
@@ -418,20 +394,24 @@ Réseau général des chemins (art. 94 et 153 LAF) – Mise à l'enquête (art. 
 1
 Le projet général adopté après enquête ne peut plus être mis en cause lors
 d'une enquête ultérieure portant sur une étape de la réalisation.
+2
+Sous réserve de cas particuliers, la mise à l'enquête du projet de détail de
+chaque étape de construction n'est pas nécessaire si le dossier d'enquête du
+réseau général comprend notamment les pièces suivantes:
+a) le plan du réseau à l'échelle 1:2000 ou 1:5000;
 
 8
 
 917.11
 
 Améliorations foncières – R
-2
 
-Sous réserve de cas particuliers, la mise à l'enquête du projet de détail de
-chaque étape de construction n'est pas nécessaire si le dossier d'enquête du
-réseau général comprend notamment les pièces suivantes:
-a) le plan du réseau à l'échelle 1:2000 ou 1:5000;
-b) le profil type;
-c) un rapport contenant la description détaillée du tracé et les caractéris tiques techniques.
+b)
+c)
+
+le profil type;
+un rapport contenant la description détaillée du tracé et les caractéristiques techniques.
+
 Art. 38
 
 Réseau général des chemins (art. 94 et 153 LAF) – Réglementation de la circulation (art. 96 et 157 LAF)
@@ -446,31 +426,23 @@ de circulation des routes d'améliorations foncières et forestières
 (art. 96 et 157 LAF)
 1
 La commission de classification consulte la commission de circulation des
-routes d'améliorations foncières et forestières (art. 10 de la loi du 12 no vembre 1981 d'application de la législation fédérale sur la circulation routière) sur les problèmes de restriction à la circulation et d'affectation ou non
-à l'usage commun des chemins.
+routes d'améliorations foncières et forestières (art. 10 de la loi du 12 novembre 1981 d'application de la législation fédérale sur la circulation routière) sur les problèmes de restriction à la circulation et d'affectation ou non à
+l'usage commun des chemins.
 Art. 40
 Taxation – Grandes surfaces (art. 100 et 101 LAF)
 1
 En cas d'inclusion dans le périmètre de grandes surfaces dont les limites ne
 seront vraisemblablement que très peu modifiées, seul le secteur susceptible
-d'être modifié est taxé. Toutefois, pour le solde, quelques points sont taxés
-en vue d'obtenir une taxe moyenne.
+d'être modifié est taxé. Toutefois, pour le solde, quelques points sont taxés en
+vue d'obtenir une taxe moyenne.
 Art. 41
 Taxation – Dossier d'enquête (art. 102 et 120 al. 1 let. c LAF)
 1
 Le dossier d'enquête comprend notamment:
-a) le rapport de la commission de classification, avec les principes de
-taxation;
+a) le rapport de la commission de classification, avec les principes de taxation;
 b) le plan des taxes types;
-c) le plan des taxes de détail, avec l'état parcellaire et les principaux
-noms locaux.
-
-9
-
-917.11
-
-Améliorations foncières – R
-
+c) le plan des taxes de détail, avec l'état parcellaire et les principaux noms
+locaux.
 Art. 42
 Ouvrages d'utilité publique (art. 104 LAF)
 1
@@ -478,8 +450,17 @@ Les terrains nécessaires à la construction d'ouvrages d'utilité publique
 peuvent être acquis de gré à gré, être enlevés au domaine public cantonal ou
 communal ou provenir de mises en valeur telles que des remblayages et des
 défonçages.
+
+9
+
+917.11
+
+Améliorations foncières – R
+
+A défaut, le Conseil d'Etat en ordonne le prélèvement sous forme de retenue
+en pour-cent.
 2
-A défaut, le Conseil d'Etat en ordonne le prélèvement sous forme de rete nue en pour-cent.
+
 Art. 43
 Valeurs passagères (art. 105 LAF) – Notion
 1
@@ -503,52 +484,53 @@ portées par les nouveaux boisements.
 Art. 46
 Plus-values et moins-values (art. 106 LAF) – Compensation
 1
-La compensation en terrain n'est effectuée que sur la base de la taxation
-spéciale opérée avant l'établissement du nouvel état.
+La compensation en terrain n'est effectuée que sur la base de la taxation spéciale opérée avant l'établissement du nouvel état.
 Art. 47
 
 Nouvelle répartition (art. 110 LAF) – Modification des limites
 territoriales
 1
-La commission de classification procède, en collaboration avec les autorités communales, à l'adaptation et à la modification des limites territoriales
-au nouvel état des parcelles.
+La commission de classification procède, en collaboration avec les autorités
+communales, à l'adaptation et à la modification des limites territoriales au
+nouvel état des parcelles.
 2
-Les modifications projetées des limites territoriales figurent sur le plan de
-la nouvelle répartition des parcelles.
+Les modifications projetées des limites territoriales figurent sur le plan de la
+nouvelle répartition des parcelles.
 3
 L'article 22 de la loi du 7 novembre 2003 sur la mensuration officielle est
 applicable aux adaptations.
+Art. 48
+
+Nouvelle répartition (art. 110 LAF) – Amélioration des limites
+du périmètre (art. 56 et 59 LAF)
+1
+La commission de classification améliore les limites du périmètre en vue de
+permettre un abornement rationnel.
 10
 
 917.11
 
 Améliorations foncières – R
 
-Art. 48
-
-Nouvelle répartition (art. 110 LAF) – Amélioration des limites
-du périmètre (art. 56 et 59 LAF)
-1
-La commission de classification améliore les limites du périmètre en vue
-de permettre un abornement rationnel.
-2
-Les propositions d'amélioration sont mises à l'enquête, en principe en
-même temps que le nouvel état.
+Les propositions d'amélioration sont mises à l'enquête, en principe en même
+temps que le nouvel état.
 3
 Les voisins du syndicat sont informés par la commission de classification.
 Ils reçoivent aussi, sous pli recommandé, l'avis d'enquête.
 4
 Les verbaux de modification y relatifs font partie intégrante du cadastre
 transitoire.
+2
+
 Art. 49
 Nouvelle répartition (art. 110 LAF) – Droit de source
 1
-Dans la mesure du possible, le fonds servant est attribué au titulaire du
-droit de source.
+Dans la mesure du possible, le fonds servant est attribué au titulaire du droit
+de source.
 Art. 50
 
-Nouvelle répartition (art. 110 LAF) – Dossier d'enquête (art.
-112 et 120 al. 1 let. f LAF)
+Nouvelle répartition (art. 110 LAF) – Dossier d'enquête (art. 112
+et 120 al. 1 let. f LAF)
 1
 Le dossier d'enquête comprend au moins les pièces suivantes:
 a) le rapport de la commission de classification;
@@ -556,20 +538,26 @@ b) le plan du nouvel état, avec le réseau des chemins;
 c) le plan des sentiers publics et des servitudes localisables supprimés ou
 modifiés;
 d) les fiches des servitudes maintenues, nouvelles et à supprimer;
-e) les fiches de propriété, avec la prétention nette (surfaces et valeurs
-nouvel état);
+e) les fiches de propriété, avec la prétention nette (surfaces et valeurs nouvel état);
 f)
-le tableau comparatif des surfaces et des valeurs (prétention nette) ainsi que les soultes;
+le tableau comparatif des surfaces et des valeurs (prétention nette) ainsi
+que les soultes;
 g) la liste des propriétaires;
 h) la liste des parcelles.
 Art. 51
 Nouvelle répartition (art. 110 LAF) – Soultes
 1
-En règle générale, lors de remaniements parcellaires, le calcul des soultes
-se fait sur la base des surfaces mises à l'enquête dans le cadre du remanie ment.
+En règle générale, lors de remaniements parcellaires, le calcul des soultes se
+fait sur la base des surfaces mises à l'enquête dans le cadre du remaniement.
 2
 Le paiement des soultes a lieu au plus tard une année après la liquidation
 des oppositions sur l'enquête du nouvel état.
+Art. 52
+Collaboration du conservateur du registre foncier (art. 116 LAF)
+1
+En vue de l'établissement du cadastre transitoire, le géomètre consulte le
+conservateur du registre foncier lorsqu'il arrête le libellé des inscriptions, des
+annotations et des mentions.
 
 11
 
@@ -577,15 +565,10 @@ des oppositions sur l'enquête du nouvel état.
 
 Améliorations foncières – R
 
-Art. 52
-Collaboration du conservateur du registre foncier (art. 116 LAF)
-1
-En vue de l'établissement du cadastre transitoire, le géomètre consulte le
-conservateur du registre foncier lorsqu'il arrête le libellé des inscriptions,
-des annotations et des mentions.
+Les plans et l'état descriptif du cadastre transitoire sont établis conformément aux directives élaborées en collaboration avec le Service du cadastre et
+de la géomatique et contrôlés par ce dernier.
 2
-Les plans et l'état descriptif du cadastre transitoire sont établis conformément aux directives élaborées en collaboration avec le Service du cadastre
-et de la géomatique et contrôlés par ce dernier.
+
 Art. 53
 Publication (art. 118 LAF)
 1
@@ -594,10 +577,11 @@ nouvel état est publié une fois dans la Feuille officielle.
 Art. 54
 Abornement (art. 119 LAF)
 1
-La matérialisation des points limites et l'établissement des plans d'aborne ment se font conformément aux directives du service compétent et du Service du cadastre et de la géomatique.
+La matérialisation des points limites et l'établissement des plans d'abornement se font conformément aux directives du service compétent et du Service
+du cadastre et de la géomatique.
 2
-Les modifications de minime importance, dues à des adaptations à l'état
-des lieux, peuvent ne pas figurer sur les plans d'abornement.
+Les modifications de minime importance, dues à des adaptations à l'état des
+lieux, peuvent ne pas figurer sur les plans d'abornement.
 3.2
 
 Remaniements parcellaires occasionnés par des travaux d'intérêt
@@ -606,18 +590,26 @@ public
 Art. 55
 Avant-projet (art. 122 LAF)
 1
-L'avant-projet de remaniement est établi sous la direction du service com pétent, en collaboration avec les services publics intéressés. Il comprend notamment:
+L'avant-projet de remaniement est établi sous la direction du service compétent, en collaboration avec les services publics intéressés. Il comprend notamment:
 a) le périmètre de l'entreprise;
-b) le réseau des chemins et les autres ouvrages importants;
-c) un devis estimatif des travaux, accompagné d'une proposition de prise
+b)
+c)
+
+le réseau des chemins et les autres ouvrages importants;
+un devis estimatif des travaux, accompagné d'une proposition de prise
 en charge des frais.
+
 Art. 56
 Emprise nécessaire aux grands travaux (art. 124 LAF)
 1
 En vue de la prise de possession anticipée, le maître de l'ouvrage d'intérêt
 public remet au syndicat, au minimum six mois avant le début des travaux
-pour les terrains agricoles et un an pour les terrains forestiers, un plan indi quant, par propriétaire et par parcelle, l'emprise de l'ouvrage et celle qui est
+pour les terrains agricoles et un an pour les terrains forestiers, un plan indiquant, par propriétaire et par parcelle, l'emprise de l'ouvrage et celle qui est
 nécessaire aux installations (accès, dépôts, etc.).
+Art. 57
+Remise en état
+1
+A la fin des travaux, la commission de classification et le maître de l'ouvrage d'intérêt public contrôlent en commun si la remise en état des décharges et des terrains occupés temporairement a été convenablement exécutée.
 
 12
 
@@ -625,13 +617,10 @@ nécessaire aux installations (accès, dépôts, etc.).
 
 Améliorations foncières – R
 
-Art. 57
-Remise en état
-1
-A la fin des travaux, la commission de classification et le maître de l'ou vrage d'intérêt public contrôlent en commun si la remise en état des décharges et des terrains occupés temporairement a été convenablement exé cutée.
+Le comité, le cas échéant la commune, et le maître de l'ouvrage d'intérêt public vérifient l'état des chemins réalisés par le syndicat qui ont été empruntés
+lors de l'exécution de l'ouvrage d'intérêt public.
 2
-Le comité, le cas échéant la commune, et le maître de l'ouvrage d'intérêt
-public vérifient l'état des chemins réalisés par le syndicat qui ont été em pruntés lors de l'exécution de l'ouvrage d'intérêt public.
+
 3.3
 
 Remaniements parcellaires viticoles
@@ -657,18 +646,27 @@ Les travaux techniques englobent:
 a) les travaux géométriques;
 b) les travaux collectifs réalisés par le syndicat.
 Art. 61
+
 Direction technique (art. 135 et 136 LAF)
-1
-La direction technique consiste notamment dans la coordination et la di rection générale des travaux techniques du syndicat.
+
+La direction technique consiste notamment dans la coordination et la direction générale des travaux techniques du syndicat.
 2
 L'ingénieur géomètre assume les travaux géométriques.
 3
 L'ingénieur forestier est chargé de la collaboration avec la commission de
-classification pour la taxation du sol et du peuplement ligneux ainsi que
-pour l'établissement du nouvel état.
+classification pour la taxation du sol et du peuplement ligneux ainsi que pour
+l'établissement du nouvel état.
 4
-Avec l'accord des services compétents, les travaux collectifs et le secrétariat de la commission de classification sont confiés à l'ingénieur forestier ou
-à l'ingénieur géomètre.
+Avec l'accord des services compétents, les travaux collectifs et le secrétariat
+de la commission de classification sont confiés à l'ingénieur forestier ou à
+l'ingénieur géomètre.
+1
+
+Art. 62
+Avis aux propriétaires (art. 138 LAF)
+1
+La date à partir de laquelle toute coupe est interdite est communiquée aux
+propriétaires de forêt sous pli recommandé.
 
 13
 
@@ -676,11 +674,6 @@ Avec l'accord des services compétents, les travaux collectifs et le secrétaria
 
 Améliorations foncières – R
 
-Art. 62
-Avis aux propriétaires (art. 138 LAF)
-1
-La date à partir de laquelle toute coupe est interdite est communiquée aux
-propriétaires de forêt sous pli recommandé.
 3.5
 
 Améliorations alpestres
@@ -701,35 +694,23 @@ Art. 65
 Déblaiement de la neige (art. 158 LAF)
 1
 Sauf disposition contraire des statuts ou du règlement d'entretien, le déblaiement de la neige ne fait pas partie des travaux d'entretien.
-3.6
-
-Entreprises à buts multiples
-
+3.6 Entreprises à buts multiples
 Art. 66
 Définition du projet (art. 163 LAF)
 1
 Le projet consiste en une étude des mesures à envisager propres à atteindre
 les buts visés. Il fixe le cadre général pour les études de détail.
 2
+
 La coordination entre les services intéressés doit être assurée.
-3.7
 
-Bâtiments ruraux
-
+3.7 Bâtiments ruraux
 Art. 67
 Aliénation avec profit (art. 179 al. 2 et al. 4 LAF)
 1
-Le Service de l'agriculture exige le remboursement total ou partiel des
-subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel
-une subvention publique a été versée, est aliéné avec profit, dans les vingt
-ans à compter du versement du solde de la subvention.
-
-14
-
-917.11
-
-Améliorations foncières – R
-
+Le Service de l'agriculture exige le remboursement total ou partiel des subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel une
+subvention publique a été versée, est aliéné avec profit, dans les vingt ans à
+compter du versement du solde de la subvention.
 4
 
 Maintien de l'amélioration foncière
@@ -737,13 +718,18 @@ Maintien de l'amélioration foncière
 Art. 68
 Modification de l'utilisation des ouvrages (art. 170 LAF)
 1
-Le propriétaire intéressé à une modification s'adresse préalablement au
-service compétent.
+Le propriétaire intéressé à une modification s'adresse préalablement au service compétent.
+
+14
+
+917.11
+
+Améliorations foncières – R
+
 Art. 69
 Désaffectation (art. 171 LAF) – Interdiction de morcellement
 1
-Pour être porté au registre foncier, tout acte juridique entraînant le morcel lement de parcelles remaniées à l'aide de contributions publiques doit être
-autorisé par la Direction.
+Pour être porté au registre foncier, tout acte juridique entraînant le morcellement de parcelles remaniées à l'aide de contributions publiques doit être autorisé par la Direction.
 Art. 70
 
 Désaffectation (art. 171 LAF) – Remboursement des subventions
@@ -752,8 +738,8 @@ a) Principe
 La Direction exige le remboursement des subventions, conformément aux
 principes fixés par les législations fédérale et cantonale.
 2
-Une copie de la décision de remboursement est adressée à la commune intéressée, afin qu'elle puisse demander, dans la même mesure, la restitution
-de sa propre subvention.
+Une copie de la décision de remboursement est adressée à la commune intéressée, afin qu'elle puisse demander, dans la même mesure, la restitution de
+sa propre subvention.
 Art. 71
 
 Désaffectation (art. 171 LAF) – Remboursement des subventions
@@ -779,11 +765,6 @@ commission de classification sont réservées.
 Art. 74
 
 …
-15
-
-917.11
-
-Améliorations foncières – R
 
 Art. 75
 Entretien des ouvrages communautaires (art. 173 LAF)
@@ -795,19 +776,22 @@ Syndicat d'entretien (art. 174 LAF)
 1
 Les statuts du syndicat d'entretien peuvent prévoir l'exclusion du périmètre
 des futures zones à bâtir ainsi que les modifications de périmètre.
-5
-5.1
 
-Subventions
-Subventions ordinaires
+15
 
+917.11
+
+Améliorations foncières – R
+
+5 Subventions
+5.1 Subventions ordinaires
 Art. 77
 Demandes de subventions (art. 180 LAF)
 1
 Les demandes de subventions sont adressées au service compétent de manière qu'elles puissent être examinées avant le début des travaux.
 2
-Le service examine si les travaux envisagés sont susceptibles d'être subventionnés. Dans l'affirmative, il se fait produire un dossier dont il précise
-le contenu.
+Le service examine si les travaux envisagés sont susceptibles d'être subventionnés. Dans l'affirmative, il se fait produire un dossier dont il précise le
+contenu.
 3
 Le service informe le requérant si la demande de subventions ne satisfait
 pas aux exigences légales.
@@ -820,9 +804,7 @@ Lors de travaux d'intérêt public, la subvention est calculée sur le coût des
 travaux, déduction faite des prestations fournies par le maître de l'ouvrage
 d'intérêt public.
 Art. 79
-
-Octroi de la subvention et début des travaux (art. 179 al. 2
-LAF)
+Octroi de la subvention et début des travaux (art. 179 al. 2 LAF)
 1
 Les travaux ne peuvent pas débuter avant la décision d'octroi de la subvention, sauf autorisation expresse du service compétent.
 2
@@ -831,7 +813,17 @@ Art. 80
 Versements anticipés (art. 185 LAF)
 1
 Avant le commencement des travaux, l'Etat peut verser des acomptes à un
-syndicat, pourvu que les propriétaires et, au besoin, les communes intéres sées fassent des versements proportionnels.
+syndicat, pourvu que les propriétaires et, au besoin, les communes intéressées
+fassent des versements proportionnels.
+Art. 81
+Remboursement (art. 182 al. 2 LAF)
+1
+Si les conditions de l'octroi ne sont plus réunies ou si le projet n'est pas réalisé dans un délai raisonnable, le service compétent exige le remboursement
+des acomptes, grevés d'un intérêt annuel de 5 % à compter du jour du paiement.
+Art. 82
+Acompte (art. 185 LAF)
+1
+Le versement d'un acompte ne lie pas l'Etat quant à l'acceptation du décompte final des travaux.
 
 16
 
@@ -839,22 +831,11 @@ syndicat, pourvu que les propriétaires et, au besoin, les communes intéres sé
 
 Améliorations foncières – R
 
-Art. 81
-Remboursement (art. 182 al. 2 LAF)
-1
-Si les conditions de l'octroi ne sont plus réunies ou si le projet n'est pas
-réalisé dans un délai raisonnable, le service compétent exige le remboursement des acomptes, grevés d'un intérêt annuel de 5 % à compter du jour du
-paiement.
-Art. 82
-Acompte (art. 185 LAF)
-1
-Le versement d'un acompte ne lie pas l'Etat quant à l'acceptation du dé compte final des travaux.
 Art. 83
 Décompte final (art. 186 LAF)
 1
 Après la réception des travaux, le maître de l'ouvrage produit, pour obtenir
-le versement des subventions, le dossier du décompte final qui comprend,
-notamment, une récapitulation des dépenses accompagnée des pièces justificatives originales acquittées ainsi qu'un rapport sur l'exécution des travaux.
+le versement des subventions, le dossier du décompte final qui comprend, notamment, une récapitulation des dépenses accompagnée des pièces justificatives originales acquittées ainsi qu'un rapport sur l'exécution des travaux.
 5.2
 
 Fonds des améliorations foncières
@@ -863,7 +844,7 @@ Art. 84
 Dépenses subventionnées (art. 191 et 192 LAF)
 1
 Les dépenses à prendre en considération pour le calcul de l'aide du Fonds
-sont les mêmes que celles qui seraient admises pour les subventions ordi naires.
+sont les mêmes que celles qui seraient admises pour les subventions ordinaires.
 2
 Les articles 182 à 186 de la loi et les articles 79 à 83 du présent règlement
 sont applicables.
@@ -884,6 +865,15 @@ c) un ingénieur forestier
 d) un architecte urbaniste.
 2
 Ils sont appelés à siéger selon la nature de la cause.
+Art. 85a Indemnisation
+1
+Les membres et le secrétaire de la Commission de recours reçoivent les
+mêmes indemnités que les membres non permanents des autorités judiciaires.
+Le paiement des indemnités dues est ordonnancé par le Service de l'agriculture.
+Art. 86
+Frais et perception
+1
+La perception des frais de procédure se fait par les soins du service compétent.
 
 17
 
@@ -891,15 +881,6 @@ Ils sont appelés à siéger selon la nature de la cause.
 
 Améliorations foncières – R
 
-Art. 85a Indemnisation
-1
-Les membres et le secrétaire de la Commission de recours reçoivent les
-mêmes indemnités que les membres non permanents des autorités judi ciaires. Le paiement des indemnités dues est ordonnancé par le Service de
-l'agriculture.
-Art. 86
-Frais et perception
-1
-La perception des frais de procédure se fait par les soins du service compé tent.
 7
 
 Dispositions transitoires et finales
@@ -911,8 +892,7 @@ Art. 87
 Art. 88
 Modifications
 1
-L'arrêté du 2 novembre 1954 d'exécution du code forestier du canton de
-Fribourg est modifié comme il suit:
+L'arrêté du 2 novembre 1954 d'exécution du code forestier du canton de Fribourg est modifié comme il suit:
 Art. 89
 Abrogations
 1
@@ -924,7 +904,7 @@ subventionnement des bâtiments agricoles.
 Art. 90
 Entrée en vigueur (art. 234 LAF)
 1
-Ce règlement entre en vigueur le 1 er septembre 1992.
+Ce règlement entre en vigueur le 1er septembre 1992.
 2
 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
@@ -933,7 +913,6 @@ Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 917.11
 
 Améliorations foncières – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -959,6 +938,8 @@ Elément touché
 27.03.2007
 27.03.2007
 27.03.2007
+02.04.2019
+02.04.2019
 
 Acte
 Art. 1
@@ -980,6 +961,8 @@ Art. 33
 Art. 67
 Art. 74
 Art. 85a
+Art. 1 al. 1
+Art. 28 al. 1
 
 Type de
 modification
@@ -1003,6 +986,8 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1026,6 +1011,8 @@ vigueur
 01.03.2007
 01.03.2007
 01.03.2007
+01.04.2019
+01.04.2019
 
 Source (ROF depuis 2002)
 
@@ -1035,6 +1022,7 @@ vigueur
 01.01.2002
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2002
 01.01.2003
 01.03.2007
@@ -1042,14 +1030,12 @@ vigueur
 01.01.2002
 01.01.2003
 01.03.2007
+01.04.2019
 01.01.2003
 01.03.2007
 01.04.2005
 01.01.2003
 01.01.2003
-01.03.2007
-01.03.2007
-01.04.2005
 01.03.2007
 
 Source (ROF depuis 2002)
@@ -1059,8 +1045,8 @@ BL/AGS 1992 f 294 / d 294
 2002_008
 2002_008
 2002_120
-2002_120 (d)
-2002_120 (d)
+2002_120
+2002_120
 2002_120
 2002_120
 2002_120
@@ -1074,6 +1060,8 @@ BL/AGS 1992 f 294 / d 294
 2007_044
 2007_044
 2007_044
+2019_023
+2019_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -1081,6 +1069,7 @@ Acte
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 1
 Art. 3
 Art. 3
 Art. 3
@@ -1088,15 +1077,13 @@ Art. 8
 Art. 28
 Art. 28
 Art. 28
+Art. 28 al. 1
 Art. 33
 Art. 33
 Art. 47
 Art. 52
 Art. 54
 Art. 67
-Art. 74
-Art. 85a
-Art. 85a
 
 Type de
 modification
@@ -1106,19 +1093,18 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Adoption
@@ -1126,6 +1112,7 @@ Adoption
 11.12.2001
 14.11.2002
 27.03.2007
+02.04.2019
 11.12.2001
 14.11.2002
 27.03.2007
@@ -1133,14 +1120,12 @@ Adoption
 11.12.2001
 14.11.2002
 27.03.2007
+02.04.2019
 14.11.2002
 27.03.2007
 22.03.2005
 14.11.2002
 14.11.2002
-27.03.2007
-27.03.2007
-22.03.2005
 27.03.2007
 
 19
@@ -1149,19 +1134,50 @@ BL/AGS 1992 f 294 / d 294
 2002_008
 2002_120
 2007_044
+2019_023
 2002_008
-2002_120 (d)
+2002_120
 2007_044
 2003_054
 2002_008
-2002_120 (d)
+2002_120
 2007_044
+2019_023
 2002_120
 2007_044
 2005_036
 2002_120
 2002_120
 2007_044
+
+917.11
+
+Améliorations foncières – R
+Elément touché
+Art. 74
+Art. 85a
+Art. 85a
+
+Type de
+modification
+abrogé
+introduit
+modifié
+
+Adoption
+27.03.2007
+22.03.2005
+27.03.2007
+
+20
+
+Entrée en
+vigueur
+01.03.2007
+01.04.2005
+01.03.2007
+
+Source (ROF depuis 2002)
 2007_044
 2005_036
 2007_044
