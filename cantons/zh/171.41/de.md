@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.41"
 title: "Verordnung über das kantonale Jugendparlament"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/134301/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/134303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24044"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ einzureichen sind.
 und -wirkung
 anderer Verein ein Gesuch um Anerkennung einreicht.
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 1
 
@@ -94,20 +94,19 @@ des Jugendparlaments beraten und zum Beschluss vorgelegt werden.
 3 Das Jugendparlament, die Parlamentsdienste, die Direktionen und
 die Staatskanzlei bezeichnen Ansprechpersonen, über die der Informationsaustausch erfolgt.
 
-c. finanzielle
-Unterstützung
-
-§ 8. 1 Die Direktion kann dem Jugendparlament Subventionen
-bis Fr. 10 000 pro Jahr ausrichten.
-2 Das Jugendparlament erstattet der Direktion Bericht über die
-Verwendung der Subventionen.
-
 2
 
 V über das kantonale Jugendparlament (VJP)
 
 171.41
 
+§ 8. 1 Die Direktion kann dem Jugendparlament Subventionen c. finanzielle
+Unterstützung
+ausrichten:5
+a. für Projekte des Jugendparlaments bis Fr. 10 000,
+b. für ein Sekretariat zur administrativen Unterstützung bis Fr. 15 000.
+2 Das Jugendparlament erstattet der Direktion Bericht über die
+Verwendung der Subventionen.
 § 9. Betreffen Rechtsänderungen die Anliegen von Jugendlichen Kantonale Verim besonderen Mass, wird das Jugendparlament zur Vernehmlassung nehmlassungen
 eingeladen.
 § 10. 1 Das Jugendparlament steht unter der Aufsicht der Direk- Aufsicht
@@ -120,8 +119,10 @@ OS 72, 174; Begründung siehe ABl 2017-02-03.
 Inkrafttreten: 1. Mai 2017.
 3 LS 101.
 4 LS 171.1.
+5 Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 89; ABl 2019-01-11).
+In Kraft seit 1. April 2019.
 2
 
-1. 7. 17 - 97
+1. 4. 19 - 104
 
 3
