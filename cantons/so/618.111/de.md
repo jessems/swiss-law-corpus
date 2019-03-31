@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/4619/show_as_json"
+version: "2019-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.111/versions/4849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementars
 
 (Gebäudeversicherungsgesetz)
 
-Vom 24.09.1972 (Stand 01.01.2018)
+Vom 24.09.1972 (Stand 01.04.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -214,6 +214,8 @@ beschliesst:
 
 <sup>1</sup> Gegenstand der Schätzung und Versicherung sind alle Gebäudebestandteile und alle dem Gebäudeeigentümer gehörenden, in der Vollzugsverordnung näher zu umschreibenden Gegenstände und Einrichtungen, die, ohne einen notwendigen Bestandteil des Gebäudes zu bilden, doch zu seinem Ausbau gehören und ohne grösseren Wertverlust oder bauliche Beschädigung nicht entfernt werden können.
 
+<sup>2</sup> Im Rahmen der Gebäudeschätzung erarbeiten die Schätzungskommissionen auch die Gebäudedaten für die Katasterschätzung. Die Gebäudeversicherung schliesst zu diesem Zweck mit dem Kantonalen Steueramt eine Leistungsvereinbarung ab, die durch den Kantonsrat zu genehmigen ist.\*
+
 ###### § 22 Versicherung während dem Bau
 
 <sup>1</sup> Ein im Bau, Umbau oder Anbau befindliches Gebäude ist zur Kostenvoranschlagssumme der versicherten Gebäudebestandteile und Gegenstände zu versichern.
@@ -263,16 +265,18 @@ beschliesst:
 
 <sup>5</sup> …\*
 
-###### § 28 Inkrafttreten der Versicherung
+###### § 28 Beginn der Versicherung\*
 
-<sup>1</sup> Die Haftung der Gebäudeversicherung beginnt:
+<sup>1</sup> Die Versicherung beginnt:\*
 
-- a) mit dem Eintreffen der Anmeldung des Schätzungsbegehrens:
-  -  bei der Bauversicherung;
-  -  bei einer vom Eigentümer wegen baulicher Wertvermehrung verlangten Erhöhung der Versicherung;
-  -  bei einer vom Eigentümer verlangten Überprüfung auf Neuwertversicherung ;
-  -  bei Neubauten.
-- b) In allen übrigen Fällen nach vollzogener Schätzung.
+- a)\* bei Vorliegen einer Baubewilligung mit Baubeginn;
+  -  …
+  -  …
+  -  …
+  -  …
+- b)\* für nicht bewilligte oder nicht bewilligungspflichtige Bauten oder bauliche Änderungen mit der Anmeldung;
+- c)\* mit der Einreichung eines Schätzungsbegehrens;
+- d)\* in den übrigen Fällen mit vollzogener Schätzung.
 
 ###### § 29\* Verwaltungsgerichtsbeschwerde
 
@@ -284,17 +288,13 @@ beschliesst:
 
 <sup>1</sup> Die Ausstands- und Ablehnungsgründe des Gesetzes über die Gerichtsorganisation sind massgebend. Ausserdem hat sich ein Mitglied einer Schätzungskommission in Ausstand zu begeben, wenn es am Bau oder an der Finanzierung der zu schätzenden Objekte beteiligt war.
 
-###### § 31 Gebäudenummerierung
+###### § 31\* …
 
-<sup>1</sup> Der Eigentümer hat das versicherte Gebäude nach Weisung der Gebäudeversicherung und der Gemeinde zu nummerieren.\*
-
-<sup>2</sup> Die Nummerierung steht unter der Kontrolle der Anstaltsorgane und Gemeindebehörden.
-
-<sup>3</sup> Die Gebäudeversicherung übernimmt bei neu aufgenommenen Gebäuden die Kosten für die Nummernschilder.\*
-
-###### § 32\* Meldung an das Grundbuchamt
+###### § 32\* Meldung an das Grundbuchamt und die Einwohnergemeinden\*
 
 <sup>1</sup> Die Gebäudeversicherung meldet dem Grundbuchamt den Versicherungswert.
+
+<sup>2</sup> Sie teilt die eingeschätzten Gebäudeversicherungssummen oder deren Erhöhung infolge wertvermehrender Änderungen den Einwohnergemeinden mit, welche Gebühren auf dieser Basis erheben.\*
 
 ###### § 33 Schätzungskosten
 
@@ -314,7 +314,7 @@ beschliesst:
 
 <sup>1</sup> Der Versicherungsnehmer hat der Gebäudeversicherung für jedes Kalenderjahr vom zutreffenden Versicherungswert inklusive Anpassung nach § 26 Prämien zu entrichten. Die Verwaltungskommission kann eine Mindestprämie festsetzen. Besteht die Versicherung nur während eines Teils des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken entsteht kein Anspruch auf Prämienreduktion.\*
 
-<sup>2</sup> Zahlungspflichtig ist, wer zur Zeit der Fälligkeit der Prämie Eigentümer ist. Wechselt dieser vor Bezahlung der Prämie, hat der neue Eigentümer den ganzen laufenden Jahresbetrag zu bezahlen. Gehört das Gebäude mehreren Personen, haften sie solidarisch. Bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer Prämienschuldnerin.
+<sup>2</sup> Zahlungspflichtig ist, wer zur Zeit der Fälligkeit der Prämie Eigentümer ist. Wechseln die Eigentumsverhältnisse vor Bezahlung, können die ausstehenden Prämien auch von der neuen Eigentümerschaft eingefordert werden. Gehört das Gebäude mehreren Personen, haften sie solidarisch. Bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer Prämienschuldnerin.\*
 
 <sup>3</sup> Ist die Pflicht zur Anzeige von Gefahrenerhöhungen vorsätzlich verletzt worden, werden die der Gebäudeversicherung entgangenen Prämien, höchstens 5 Jahresprämien, nachgefordert. Bei Gefahrenverminderung ist die bisherige Prämie bis zu dem Zeitpunkt zu entrichten, in dem der Versicherungsnehmer der Gebäudeversicherung die Änderung schriftlich anzeigt.\*
 
@@ -332,7 +332,7 @@ beschliesst:
 
 <sup>4</sup> Die Verwaltungskommission erlässt einen Prämientarif nach anerkannten versicherungstechnischen Grundsätzen. Der Tarif berücksichtigt insbeson-dere Bauart und Zweckbestimmung der Gebäude, sowie den Schadenverlauf der einzelnen Gebäudekategorien und die Brandverhütungsmassnahmen.
 
-<sup>5</sup> Die Gebäudeeigentümer entrichten neben den Prämien zweckgebundene Beiträge an die Schadenverhütung und Schadenbekämpfung. Die Beiträge werden mit der Prämienrechnung erhoben und jährlich von der Verwaltungskommission festgelegt.\*
+<sup>5</sup> Die Gebäudeeigentümer entrichten neben den Prämien zweckgebundene Beiträge an die Schadenverhütung und Schadenbekämpfung. Die Beiträge werden mit der Prämienrechnung erhoben und jährlich von der Verwaltungskommission festgelegt. Die Zahlungspflicht und Durchsetzung der Beitragsforderung richten sich nach §§ 35 und 39.\*
 
 ###### § 37\* Reservefonds
 
@@ -342,15 +342,15 @@ beschliesst:
 
 <sup>1</sup> Die Festsetzung der Prämiensätze für die einzelnen Gebäude erfolgt durch die Direktion. Gegen ihre Verfügung kann nach § 10 bei der Verwaltungskommission Beschwerde eingereicht werden.
 
-###### § 39 Fälligkeit der Prämie Prämienbezug Gesetzliches Pfandrecht
+###### § 39 Durchsetzung\*
 
-<sup>1</sup> Die Teilprämie wird mit dem Beginn der Haftung der Gebäudeversicherung fällig; die Jahresprämie wird fällig mit dem Beginn des Versicherungsjahres (1. Januar).
+<sup>1</sup> Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.\*
 
-<sup>2</sup> Der Prämienbezug erfolgt durch die Direktion
+<sup>2</sup> Der Prämienbezug erfolgt durch die Direktion.\*
 
-<sup>3</sup> Die Prämienrechnungen, welche auf rechtskräftigen Einschätzungen und Prämienfestsetzungen beruhen, sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.
+<sup>3</sup> Die rechtskräftige Prämienrechnung gilt als vollstreckbare Verfügung im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^5].\*
 
-<sup>4</sup> Für die letzte verfallene Jahresprämie und für die Prämie des laufenden Jahres besteht ein allen eingetragenen Belastungen vorgehendes gesetzliches Pfandrecht.
+<sup>4</sup> Für die Prämien besteht am Grundstück zugunsten der Gebäudeversicherung ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht im Sinne von Artikel 283 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^6].\*
 
 ## 1.7. Schadenermittlung
 
@@ -478,7 +478,7 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 ###### § 56 Rückgriff
 
-<sup>1</sup> Drittpersonen sind der Gebäudeversicherung nach den zivilrechtlichen Bestimmungen des Obligationenrechtes und des Versicherungsvertragsgesetzes haftbar. Bei besonders leichtem Verschulden kann auf einen Rückgriff verzichtet werden.
+<sup>1</sup> Für die ausgerichtete Entschädigung kann die Gebäudeversicherung auf die für den Schaden Verantwortlichen Rückgriff nehmen. Sie tritt im Umfang und zum Zeitpunkt ihrer Leistungen in die Rechte der versicherten Person ein.\*
 
 ###### § 57 Rückforderung
 
@@ -701,7 +701,7 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 <sup>1<sup>ter</sup></sup> …\*
 
-<sup>2</sup> Die Ersatzabgabe beträgt im Minimum 10 Franken, im Maximum 150 Franken. Die Verwaltungskommission kann das Minimum und das Maximum dem Stande der Teuerung anpassen.[^5]\*
+<sup>2</sup> Die Ersatzabgabe beträgt im Minimum 10 Franken, im Maximum 150 Franken. Die Verwaltungskommission kann das Minimum und das Maximum dem Stande der Teuerung anpassen.[^7]\*
 
 <sup>3</sup> Ein ganzer oder teilweiser Erlass der Staatssteuer hat eine entsprechende Reduktion der Ersatzabgabe zur Folge.
 
@@ -731,7 +731,7 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 ###### § 82 Katastrophenhilfe
 
-<sup>1</sup> Für die bei Katastrophen zu treffenden Massnahmen sowie für die Deckung der daraus entstehenden Kosten gelten die Bestimmungen des Gesetzes über vorsorgliche Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen (Katastrophengegesetz) vom 5. März 1972[^6].
+<sup>1</sup> Für die bei Katastrophen zu treffenden Massnahmen sowie für die Deckung der daraus entstehenden Kosten gelten die Bestimmungen des Gesetzes über vorsorgliche Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen (Katastrophengegesetz) vom 5. März 1972[^8].
 
 ###### § 83 Elementarschadenfonds
 
@@ -795,7 +795,7 @@ Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Gesetz über die Gebäudeversicherung und Feuerpolizei vom 7. September 1947[^7] und die aufgrund dieses Gesetzes erlassenen Vollzugs- und Ausführungsbestimmungen;
+- a) das Gesetz über die Gebäudeversicherung und Feuerpolizei vom 7. September 1947[^9] und die aufgrund dieses Gesetzes erlassenen Vollzugs- und Ausführungsbestimmungen;
 - b) allfällige weitere Bestimmungen anderer Gesetze und Verordnungen, die mit diesem Gesetz in Widerspruch stehen.
 
 ###### § 92 Gemeindereglemente
@@ -920,6 +920,28 @@ GS 85, 945
 | 10.05.2017 | 01.01.2018 | § 69 Abs. 2 | aufgehoben | GS 2017, 22 |
 | 10.05.2017 | 01.01.2018 | § 69<sup>bis</sup> | eingefügt | GS 2017, 22 |
 | 10.05.2017 | 01.01.2018 | § 69<sup>ter</sup> | eingefügt | GS 2017, 22 |
+| 20.03.2019 | 01.04.2019 | § 21 Abs. 2 | eingefügt | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 | Sachüberschrift geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, a) | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, a), 1. | aufgehoben | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, a), 2. | aufgehoben | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, a), 3. | aufgehoben | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, a), 4. | aufgehoben | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, b) | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, c) | eingefügt | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 28 Abs. 1, d) | eingefügt | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 31 | aufgehoben | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 32 | Sachüberschrift geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 32 Abs. 2 | eingefügt | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 35 Abs. 2 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 36 Abs. 5 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 39 | Sachüberschrift geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 39 Abs. 1 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 39 Abs. 2 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 39 Abs. 3 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 39 Abs. 4 | geändert | GS 2019, 7 |
+| 20.03.2019 | 01.04.2019 | § 56 Abs. 1 | geändert | GS 2019, 7 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -945,13 +967,28 @@ GS 85, 945
 | § 12 Abs. 1, e) | 25.08.2010 | 01.01.2011 | geändert | - |
 | § 15 Abs. 2 | 07.02.1999 | 01.08.1999 | geändert | - |
 | § 18 | 07.12.1986 | 01.01.1987 | totalrevidiert | - |
+| § 21 Abs. 2 | 20.03.2019 | 01.04.2019 | eingefügt | GS 2019, 7 |
 | § 23 | 07.12.1986 | 01.01.1987 | totalrevidiert | - |
 | § 27 Abs. 5 | 07.12.1986 | 01.01.1987 | aufgehoben | - |
+| § 28 | 20.03.2019 | 01.04.2019 | Sachüberschrift geändert | GS 2019, 7 |
+| § 28 Abs. 1 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 28 Abs. 1, a) | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 28 Abs. 1, a), 1. | 20.03.2019 | 01.04.2019 | aufgehoben | GS 2019, 7 |
+| § 28 Abs. 1, a), 2. | 20.03.2019 | 01.04.2019 | aufgehoben | GS 2019, 7 |
+| § 28 Abs. 1, a), 3. | 20.03.2019 | 01.04.2019 | aufgehoben | GS 2019, 7 |
+| § 28 Abs. 1, a), 4. | 20.03.2019 | 01.04.2019 | aufgehoben | GS 2019, 7 |
+| § 28 Abs. 1, b) | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 28 Abs. 1, c) | 20.03.2019 | 01.04.2019 | eingefügt | GS 2019, 7 |
+| § 28 Abs. 1, d) | 20.03.2019 | 01.04.2019 | eingefügt | GS 2019, 7 |
 | § 29 | 24.06.2004 | 01.08.2005 | totalrevidiert | - |
+| § 31 | 20.03.2019 | 01.04.2019 | aufgehoben | GS 2019, 7 |
 | § 31 Abs. 1 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 31 Abs. 3 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 32 | 07.02.1999 | 01.08.1999 | totalrevidiert | - |
+| § 32 | 20.03.2019 | 01.04.2019 | Sachüberschrift geändert | GS 2019, 7 |
+| § 32 Abs. 2 | 20.03.2019 | 01.04.2019 | eingefügt | GS 2019, 7 |
 | § 35 Abs. 1 | 07.12.1986 | 01.01.1987 | geändert | - |
+| § 35 Abs. 2 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
 | § 35 Abs. 3 | 07.12.1986 | 01.01.1987 | eingefügt | - |
 | § 35<sup>bis</sup> | 15.12.1998 | 01.01.1999 | eingefügt | - |
 | § 36 | 07.12.1986 | 01.01.1987 | totalrevidiert | - |
@@ -959,8 +996,14 @@ GS 85, 945
 | § 36 Abs. 1 | 25.08.2010 | 01.01.2011 | geändert | - |
 | § 36 Abs. 2 | 25.08.2010 | 01.01.2011 | geändert | - |
 | § 36 Abs. 5 | 25.08.2010 | 01.01.2011 | geändert | - |
+| § 36 Abs. 5 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
 | § 37 | 07.12.1986 | 01.01.1987 | totalrevidiert | - |
 | § 38 | 07.02.1999 | 01.08.1999 | totalrevidiert | - |
+| § 39 | 20.03.2019 | 01.04.2019 | Sachüberschrift geändert | GS 2019, 7 |
+| § 39 Abs. 1 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 39 Abs. 2 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 39 Abs. 3 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
+| § 39 Abs. 4 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
 | § 40 Abs. 3 | 05.11.2003 | 01.08.2005 | geändert | - |
 | § 41 | 24.06.2004 | 01.08.2005 | Sachüberschrift geändert | - |
 | § 41 Abs. 2 | 24.06.2004 | 01.08.2005 | geändert | - |
@@ -973,6 +1016,7 @@ GS 85, 945
 | § 54 Abs. 3 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 54 Abs. 4 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 54 Abs. 5 | 26.06.2007 | 01.07.2007 | geändert | - |
+| § 56 Abs. 1 | 20.03.2019 | 01.04.2019 | geändert | GS 2019, 7 |
 | § 57 Abs. 1 | 26.06.2007 | 01.07.2007 | geändert | - |
 | § 58 Abs. 2 | 07.12.1986 | 01.01.1987 | aufgehoben | - |
 | Titel 2. | 10.05.2017 | 01.01.2018 | geändert | GS 2017, 22 |
@@ -1024,6 +1068,8 @@ GS 85, 945
 [^2]: KRV 1972 S. 350.
 [^3]: Bezeichnung im ganzen Erlass vom 7. Februar 1999.
 [^4]: Bezeichnung im ganzen Erlass vom 7. Februar 1999.
-[^5]: Das Minimum wurde auf 20 Franken und das Maximum auf 400 Franken festgelegt; vgl. BGS 618.23.
-[^6]: BGS 122.151.
-[^7]: GS 77, 231.
+[^5]: SR 281.1.
+[^6]: BGS 211.1.
+[^7]: Das Minimum wurde auf 20 Franken und das Maximum auf 400 Franken festgelegt; vgl. BGS 618.23.
+[^8]: BGS 122.151.
+[^9]: GS 77, 231.
