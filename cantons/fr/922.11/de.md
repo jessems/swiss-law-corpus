@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5757/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.07.2017)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.04.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,13 +45,13 @@ beschliesst:
 
 ###### Art. 2 Direktion der Institutionen und der Land- und Forstwirtschaft
 
-<sup>1</sup> Zur Ausübung ihrer Befugnisse verfügt die Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) über das Amt für Wald, Wild und Fischerei, dem sie die Erfüllung gewisser Aufgaben übertragen kann.
+<sup>1</sup> Zur Ausübung ihrer Befugnisse verfügt die Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) über das Amt für Wald und Natur, dem sie die Erfüllung gewisser Aufgaben übertragen kann.
 
 <sup>2</sup> Die Direktion bleibt jedoch für die Verabschiedung der jährlichen Verordnung über die Planung der Jagd zuständig (Art. 56).
 
-###### Art. 3 Amt für Wald, Wild und Fischerei
+###### Art. 3 Amt für Wald und Natur
 
-<sup>1</sup> Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung oder die Direktion überträgt, verfügt das Amt für Wald, Wild und Fischerei (das Amt) über wissenschaftliche Mitarbeiterinnen und Mitarbeiter, Verwaltungspersonal und Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher.
+<sup>1</sup> Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung oder die Direktion überträgt, verfügt das Amt für Wald und Natur (das Amt) über wissenschaftliche Mitarbeiterinnen und Mitarbeiter, Verwaltungspersonal und Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher.
 
 <sup>2</sup> Die Zusammenarbeit mit dem Freiburger Jagdverband (der Verband) wird in einem von der Direktion unterzeichneten Leistungsvertrag geregelt.
 
@@ -994,12 +994,18 @@ Jeder unter Missachtung der jährlichen Verordnung über die Planung der Jagd (A
 | 19.06.2017 | Art. 57 | geändert | 01.07.2017 | 2017_051 |
 | 19.06.2017 | Art. 59 | geändert | 01.07.2017 | 2017_051 |
 | 19.06.2017 | Art. 70 | geändert | 01.07.2017 | 2017_051 |
+| 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 | Titel geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | Titel geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Abschnitt 3.6 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 15 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 16 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |

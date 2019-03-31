@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5757/show_as_json"
+version: "2019-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.07.2017)
+du 06.06.2016 (version entrée en vigueur le 01.04.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,13 +45,13 @@ Arrête:
 
 ###### Art. 2 Direction des institutions, de l'agriculture et des forêts
 
-<sup>1</sup> Pour l'accomplissement de ses attributions, la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) dispose du Service des forêts et de la faune, auquel elle peut déléguer l'accomplissement de certaines tâches.
+<sup>1</sup> Pour l'accomplissement de ses attributions, la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) dispose du Service des forêts et de la nature, auquel elle peut déléguer l'accomplissement de certaines tâches.
 
 <sup>2</sup> La Direction demeure toutefois compétente pour adopter l'ordonnance annuelle concernant la planification de la chasse (art. 56).
 
-###### Art. 3 Service des forêts et de la faune
+###### Art. 3 Service des forêts et de la nature
 
-<sup>1</sup> Pour l'accomplissement des missions que la législation sur la chasse ou la Direction lui confie, le Service des forêts et de la faune (ci-après: le Service) dispose de collaborateurs et collaboratrices scientifiques, de personnel administratif et des gardes-faune.
+<sup>1</sup> Pour l'accomplissement des missions que la législation sur la chasse ou la Direction lui confie, le Service des forêts et de la nature (ci-après: le Service) dispose de collaborateurs et collaboratrices scientifiques, de personnel administratif et des gardes-faune.
 
 <sup>2</sup> La collaboration avec la Fédération fribourgeoise des sociétés de chasse (ci-après: la Fédération) est réglée par un contrat de prestations signé par la Direction.
 
@@ -994,12 +994,18 @@ Tout cerf tiré au mépris de l'ordonnance annuelle concernant la planification 
 | 19.06.2017 | Art. 57 | modifié | 01.07.2017 | 2017_051 |
 | 19.06.2017 | Art. 59 | modifié | 01.07.2017 | 2017_051 |
 | 19.06.2017 | Art. 70 | modifié | 01.07.2017 | 2017_051 |
+| 02.04.2019 | Art. 2 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 | titre modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 3 al. 1 | modifié | 01.04.2019 | 2019_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 2 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Section 3.6 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 15 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 16 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
