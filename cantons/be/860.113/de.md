@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/102677/de"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/102685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2019)
+vom 02.11.2011 (Stand 01.04.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -75,6 +75,11 @@ Das Sozialamt (SOA) der Gesundheits- und Fürsorgedirektion (GEF) ermächtigt ei
 2
 
 Die Ermächtigung wird in der Regel für eine Dauer von vier Jahren ausgestellt.
+3
+
+Die Ermächtigung an die Gemeinde für die Eingabe von Aufwendungen der
+familienergänzenden Kinderbetreuung im Betreuungsgutscheinsystem in den
+Lastenausgleich wird einmalig erteilt. *
 Art. 4
 2. Anpassung und Aufhebung
 1
@@ -108,13 +113,14 @@ einen Aufsichtsbesuch durch.
 
 Sie kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen
 oder Fachstellen beiziehen.
-4
-
-Das SOA beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft regelmässig, ob die Gemeinden ihre Aufsicht wahrnehmen.
 
 3
 
 860.113
+
+4
+
+Das SOA beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft regelmässig, ob die Gemeinden ihre Aufsicht wahrnehmen.
 
 2 Familienergänzende Kinderbetreuung
 2.1 Allgemeines
@@ -164,15 +170,15 @@ soziale Integration eine familienergänzende Betreuung benötigen.
 3
 Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit
 Kindern aus bernischen Gemeinden besetzt werden können.
-4
-
-Die Gemeinden stellen sicher, dass bei Aufnahme von Kindern mit Wohnsitz
-ausserhalb des Kantons für diese mindestens die Vollkosten bezahlt werden.
 
 860.113
 
 4
 
+4
+
+Die Gemeinden stellen sicher, dass bei Aufnahme von Kindern mit Wohnsitz
+ausserhalb des Kantons für diese mindestens die Vollkosten bezahlt werden.
 Art. 9
 2. Altersgruppen
 1
@@ -224,14 +230,15 @@ nicht subventionierten Plätze.
 Kindertagesstätten mit einer Betriebsbewilligung des Kantonalen Jugendamts
 unterstehen der Aufsicht dieses Amts, auch wenn sie zusätzlich über Plätze
 verfügen, die über den Lastenausgleich finanziert werden.
-4
-
-Tagesfamilienorganisationen unterstehen der Aufsicht der zuständigen
-Gemeinde.
 
 5
 
 860.113
+
+4
+
+Tagesfamilienorganisationen unterstehen der Aufsicht der zuständigen
+Gemeinde.
 
 2.2 Anforderungen an die Leistungsangebote
 Art. 12
@@ -274,18 +281,18 @@ Art. 16
 Bei der Betreuung der Kinder muss mindestens das folgende Personal anwesend sein:
 a
 b
-c
 
 bis 12 Plätze: zwei Betreuungspersonen, davon mindestens eine ausgebildete,
 13 bis 18 Plätze: drei Betreuungspersonen, davon mindestens zwei ausgebildete,
-19 bis 24 Plätze: vier Betreuungspersonen, davon mindestens zwei ausgebildete,
 
 860.113
 
 6
 
-d
+c
 
+19 bis 24 Plätze: vier Betreuungspersonen, davon mindestens zwei ausgebildete,
+d
 25 bis 30 Plätze: fünf Betreuungspersonen, davon mindestens drei ausgebildete,
 e
 31 bis 36 Plätze: sechs Betreuungspersonen, davon mindestens drei ausgebildete,
@@ -326,14 +333,14 @@ Art. 19
 6. Standort, Räumlichkeiten
 1
 Standort, Räumlichkeiten und Einrichtungen müssen den Bedürfnissen der jeweiligen Altersstufe der Kinder entsprechen.
-2
-
-Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien vorzusehen.
 
 7
 
 860.113
 
+2
+
+Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien vorzusehen.
 Art. 19a * Tagesfamilien
 1
 Bei der Beurteilung der Tagespflegeplätze nach Artikel 8 Absatz 1 Buchstabe
@@ -370,6 +377,8 @@ d
 e
 f
 
+1)
+
 Insbesondere sind sie dafür besorgt, dass
 die Aufgaben der Vermittlungsstelle umschrieben sind,
 die Eignung der Tageseltern geprüft wird,
@@ -378,20 +387,30 @@ die Tageseltern der Meldepflicht gemäss Artikel 6 Absatz 1 der Pflegekindervero
 die Tageseltern einen Einführungskurs besuchen,
 ein Angebot an Weiterbildung für Mitarbeiterinnen und Mitarbeiter der Vermittlungsstelle und für Tageseltern besteht und genutzt wird.
 
-2.3 Gebühren
-Art. 21
-Grundsatz
-1
-Die Leistungserbringer erheben von den Eltern Gebühren für die Betreuung
-der Kinder.
-1)
-
 SR 210
 
 860.113
 
 8
 
+2.3 Gebühren und Betreuungsgutscheine *
+Art. 20a *
+1
+Die Artikel 8 bis 11 sind im Betreuungsgutscheinsystem nur anwendbar, wenn
+ausdrücklich darauf verwiesen wird.
+2
+
+Die Bestimmungen des Unterabschnitts 2.3.1 gelten für die Bestimmungen
+des Unterabschnitts 2.3.2 nur, wenn ausdrücklich darauf verwiesen wird.
+3
+
+Die Subventionierung der familienergänzenden Kinderbetreuung durch das
+Gemeinwesen erfolgt entweder über das Gebühren- oder das Betreuungsgutscheinsystem.
+Art. 21
+Grundsatz
+1
+Die Leistungserbringer erheben von den Eltern Gebühren für die Betreuung
+der Kinder.
 2
 
 Der Gebührentarif ist nach der wirtschaftlichen Leistungsfähigkeit der Eltern
@@ -413,6 +432,10 @@ der Familiengrösse,
 dem massgebenden jährlichen Einkommen und Vermögen,
 der Betreuungsdauer,
 einem nach sozialen Kriterien angesetzten Minimal- und auf die Normkosten der Leistungsangebote abgestimmten Maximaltarif.
+
+9
+
+860.113
 
 Art. 23
 Familiengrösse
@@ -441,38 +464,42 @@ b
 c
 d
 e
-f
-1)
 
 den Nettolohn gemäss Lohnausweis,
 das steuerpflichtige Ersatzeinkommen,
 die erhaltenen Unterhaltsbeiträge,
 fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
+f
 Familienzulagen, soweit sie nicht bereits im Nettolohn enthalten sind.
-BSG 661.11
-
-9
-
-860.113
-
 2
-
 Wohnt das Kind nur bei einem Elternteil, ist neben dessen Einkommen und
 Vermögen auch das Einkommen und Vermögen einer Partnerin oder eines
 Partners zu berücksichtigen, mit dem dieser Elternteil in einer Ehe, einer eingetragenen Partnerschaft oder in einem Konkubinat zusammen lebt.
 3
 
 Einkommen und Vermögen einer Konkubinatspartnerin oder eines Konkubinatspartners werden berücksichtigt, wenn die Partner gemeinsame Kinder haben oder wenn das Konkubinat länger als fünf Jahre dauert.
+
+2.3.1 Gebühren *
 Art. 25
 2. Abzüge
 1
 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge
 abgezogen sowie pro Familienmitglied ein Pauschalbetrag von *
-a * 3840 Franken bei einer Familiengrösse von drei Personen,
-b * 6020 Franken bei einer Familiengrösse von vier Personen,
-c * 7110 Franken bei einer Familiengrösse von fünf Personen,
-d * 7660 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a*
+1)
+
+3800 Franken bei einer Familiengrösse von drei Personen,
+
+BSG 661.11
+
+860.113
+
+10
+
+b * 6000 Franken bei einer Familiengrösse von vier Personen,
+c * 7000 Franken bei einer Familiengrösse von fünf Personen,
+d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend für die abzugsberechtigten Pauschalbeträge ist die aktuelle Familiengrösse. *
 Art. 26
@@ -501,18 +528,13 @@ Die Gebühren werden jeweils auf den 1. August für ein Jahr festgesetzt. *
 2
 
 Für die Bestimmung des anrechenbaren Einkommens und der Abzüge für geleistete Unterhaltsbeiträge sind die Verhältnisse des Kalenderjahres massgebend, das der Gebührenfestsetzung nach Absatz 1 vorangegangen ist. *
-
-860.113
-
-10
-
 3
 
 Wenn das massgebende Einkommen des laufenden Kalenderjahres ohne
 Abzug des Pauschalbetrags gemäss Familiengrösse um mehr als 20 Prozent
 tiefer ist als das massgebende Einkommen des aktuellen Bemessungszeitraums ohne Abzug des Pauschalbetrags gemäss Familiengrösse, bildet auf
-Antrag der Eltern das tiefere Einkommen ab Beginn des Monats nach Eintritt
-der Änderung die neue Bemessungsgrundlage. *
+Antrag der Eltern das tiefere Einkommen die neue Bemessungsgrundlage. Die
+Anpassung erfolgt auf den Folgemonat nach Einreichung aller Belege. *
 4
 
 Bei einer Änderung der Familiengrösse werden die Gebühren zu Beginn des
@@ -522,19 +544,24 @@ Betreuungsdauer
 1
 Die zur Gebührenberechnung massgebende Betreuungsdauer entspricht für
 Kindertagesstätten der Anzahl Betreuungstage, bei der Betreuung in Tagesfamilien der Anzahl Betreuungsstunden.
+
+11
+
+860.113
+
 2
 
-Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Person oder in der Verantwortung seiner Eltern liegen, weniger Betreu ungstage oder -stunden in Anspruch genommen hat als vereinbart.
+Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Person oder in der Verantwortung seiner Eltern liegen, weniger Betreuungstage oder -stunden in Anspruch genommen hat als vereinbart.
 Art. 29
 Minimal- und Maximaltarif
 1
-Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 43'400
+Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 43'000
 Franken erhoben und beträgt 0.77 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
-Die Maximalgebühr wird ab einem massgebenden Einkommen von 161'880
+Die Maximalgebühr wird ab einem massgebenden Einkommen von 160'000
 Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten
-12.15 Franken und für die Betreuung durch Tagesfamilien 9.34 Franken. *
+12.15 Franken und Tagesfamilien 9.34 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -543,11 +570,6 @@ massgebenden Einkommen festgelegt.
 2
 
 Die Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden Gebühr erfolgt gemäss der Formel A im Anhang.
-
-11
-
-860.113
-
 Art. 31
 
 Berechnung der Gebühr
@@ -571,7 +593,13 @@ halbtags ohne Mittagessen: 50 Prozent der Tagespauschale,
 halbtags mit Mittagessen: 75 Prozent der Tagespauschale.
 3
 Die Gemeinden können anordnen, dass in den von ihnen finanzierten Kindertagesstätten bei der Betreuung von Kindergarten- und Schulkindern 50 Prozent
-der Tagespauschale verrechnet werden, sofern die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt.
+der Tagespauschale verrechnet werden, sofern die Gesamtbetreuungsdauer
+inklusive Mittagessen weniger als 4,5 Stunden beträgt.
+
+860.113
+
+12
+
 Art. 32
 2. Betreuung in Tagesfamilien
 1
@@ -594,9 +622,454 @@ Anpassung der Tarifansätze
 Die GEF kann die für die Berechnung der Gebühren massgebenden Tarifansätze nach Artikel 25 und 29 jeweils auf den 1. August im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
 anpassen.
 
+2.3.2 Betreuungsgutscheine *
+Art. 34a * Definition
+1
+Ein Betreuungsgutschein ist eine geldwerte Leistung, die Eltern die familienergänzende Kinderbetreuung vergünstigt.
+2
+
+Er kann bei Kindertagesstätten und Tagesfamilienorganisationen, die zum
+Betreuungsgutscheinsystem zugelassen sind (Leistungserbringer), nach freier
+Wahl eingelöst werden.
+3
+
+a
+b
+
+Betreuungsgutscheine werden ausgerichtet
+grundsätzlich für vorschulpflichtige Kinder und schulpflichtige Kinder bis
+zum Abschluss des Kindergartens,
+für schulpflichtige Kinder nach Abschluss des Kindergartens bei Vorliegen
+der Voraussetzungen nach Artikel 9 Absatz 2 Buchstabe c.
+
+Art. 34b * Grundsätze
+1
+Betreuungsgutscheine erhalten Eltern,
+a
+b
+
+bei denen ein entsprechender Bedarf an familienergänzender Kinderbetreuung nach Artikel 34d besteht,
+die das erforderliche Beschäftigungspensum nach Artikel 34e erreichen
+und
+
+13
+
 860.113
 
-12
+c
+
+deren Wohnsitzgemeinde über eine Ermächtigung nach Artikel 3 Absatz 3
+verfügt.
+2
+Liegt der Betreuungsgutschein über den tatsächlichen Betreuungskosten für
+das vergünstigte Betreuungspensum nach Artikel 34f, werden durch den
+Betreuungsgutschein nur die tatsächlichen Betreuungskosten für das vergünstigte Betreuungspensum gedeckt.
+3
+
+Die Eltern tragen die Betreuungskosten der familienergänzenden Kinderbetreuung mindestens im Umfang des minimalen Elternbeitrags.
+Art. 34c * Begrenzung der Ausgabe von Betreuungsgutscheinen
+1
+Die Wohnsitzgemeinde kann die Ausgabe von Betreuungsgutscheinen begrenzen
+a
+b
+
+nach verfügbaren Mitteln gemäss Budget,
+für schulpflichtige Kinder.
+2
+Begrenzt die Wohnsitzgemeinde die Ausgabe von Betreuungsgutscheinen
+nach Absatz 1 Buchstabe a, hat sie eine Warteliste zu führen.
+3
+
+Die Wohnsitzgemeinde hat die Begrenzung vor Beginn einer neuen Tarifperiode bekanntzugeben.
+Art. 34d * Bedarf
+1
+Einen Bedarf an familienergänzender Kinderbetreuung haben Eltern,
+a
+b
+c
+d
+
+die erwerbstätig sind,
+die nach Arbeit suchen, vermittlungsbereit und arbeitsfähig sind,
+die sich in einer berufsorientierten Aus- oder Weiterbildung befinden,
+die an einem qualifizierenden Integrations- oder Beschäftigungsprogramm
+teilnehmen,
+e
+deren Betreuungsfähigkeit aus gesundheitlichen Gründen dauerhaft eingeschränkt ist oder
+f
+deren Kinder im Hinblick auf den Volksschuleintritt eine soziale oder
+sprachliche Indikation aufweisen.
+2
+Eltern mit einem Bedarf nach Absatz 1 Buchstaben a bis e erhalten nur bei
+Erreichen des erforderlichen Beschäftigungspensums einen Betreuungsgutschein. Die Wohnsitzgemeinde kann in begründeten Einzelfällen vom erforderlichen Beschäftigungspensum abweichen.
+3
+
+Einen zusätzlichen Bedarf haben Eltern, deren Kinder aufgrund ihrer besonderen Bedürfnisse einen ausserordentlichen Betreuungsaufwand aufweisen,
+der höhere Betreuungskosten verursacht.
+
+860.113
+
+14
+
+4
+
+Die GEF bestimmt die Anforderungen an den Bedarf nach Absatz 1 sowie Absatz 3 durch Direktionsverordnung.
+Art. 34e * Erforderliches Beschäftigungspensum
+1
+Das erforderliche, gemeinsame Beschäftigungspensum bei einem Bedarf
+nach Artikel 34d Absatz 1 Buchstaben a bis e beträgt bei einem Elternpaar mindestens
+a
+b
+
+120 Prozent für Kinder vor Eintritt in den Kindergarten,
+140 Prozent für Kinder ab Eintritt in den Kindergarten.
+2
+Das erforderliche Beschäftigungspensum bei einem Bedarf nach Artikel 34d
+Absatz 1 Buchstaben a bis e beträgt bei alleinerziehenden Eltern mindestens
+a
+b
+
+20 Prozent für Kinder vor Eintritt in den Kindergarten,
+40 Prozent für Kinder ab Eintritt in den Kindergarten.
+3
+Bei einem Bedarf nach Artikel 34d Absatz 1 Buchstabe f besteht kein erforderliches Beschäftigungspensum.
+4
+
+Die GEF legt die Regeln zur Bestimmung des erforderlichen Beschäftigungspensums durch Direktionsverordnung fest.
+Art. 34f * Vergünstigtes Betreuungspensum
+1
+Das vergünstigte Betreuungspensum entspricht der Betreuungsdauer pro Monat, die durch einen Betreuungsgutschein vergünstigt wird.
+2
+
+Es richtet sich nach dem anspruchsberechtigten Betreuungspensum nach
+den Artikeln 34g ff. und dem mit dem Leistungserbringer vereinbarten Betreuungspensum.
+3
+
+Bei einem Bedarf nach Artikel 34d Absatz 1 Buchstabe f entspricht das vergünstigte Betreuungspensum dem anspruchsberechtigten Betreuungspensum
+nach Artikel 34i.
+Art. 34g *
+
+Anspruchsberechtigtes Betreuungspensum
+1. Allgemeines
+1
+Das anspruchsberechtigte Betreuungspensum bezeichnet die maximale
+Betreuungsdauer pro Monat, die durch einen Betreuungsgutschein vergünstigt
+wird.
+2
+
+Ein anspruchsberechtigtes Betreuungspensum aufgrund eines Bedarfs nach
+Artikel 34d Absatz 1 Buchstabe f kann in der Regel nicht mit jenem aus einem
+anderen Bedarfsgrund kumuliert werden.
+
+15
+
+860.113
+
+Art. 34h * 2. Bei einem Bedarf nach Artikel 34d Absatz 1 Buchstaben a bis e
+1
+Das anspruchsberechtigte Betreuungspensum bei einem Bedarf nach Artikel
+34d Absatz 1 Buchstaben a bis e beträgt
+a
+
+bei einem Elternpaar das tatsächliche Beschäftigungspensum abzüglich
+100 Prozent und zuzüglich 20 Prozent,
+b
+bei alleinerziehenden Eltern das tatsächliche Beschäftigungspensum zuzüglich 20 Prozent.
+2
+Die Wohnsitzgemeinde kann das anspruchsberechtigte Betreuungspensum
+enger an das tatsächliche Beschäftigungspensum koppeln.
+Art. 34i * 3. Bei einem Bedarf nach Artikel 34d Absatz 1 Buchstabe f
+1
+Das anspruchsberechtigte Betreuungspensum bei einem Bedarf nach Artikel
+34d Absatz 1 Buchstabe f beträgt
+a
+b
+
+20 bis 60 Prozent bei einer sozialen Indikation,
+40 Prozent bei einer sprachlichen Indikation.
+2
+Es wird aufgrund einer Beurteilung und Empfehlung durch eine Fachstelle
+festgesetzt.
+3
+
+Die anspruchsberechtigten Betreuungspensen nach Absatz 1 Buchstaben a
+und b können nicht miteinander kumuliert werden. Sie richten sich nach dem
+höheren Prozentsatz.
+Art. 34k * Vergünstigung pro Betreuungseinheit
+1
+Die Vergünstigung pro Betreuungseinheit berechnet sich linear nach dem
+massgebenden Einkommen nach den Artikeln 24 und 25 der Eltern und der
+maximalen Vergünstigung pro Betreuungseinheit. Sie erfolgt gemäss den Formeln A1 im Anhang 1a.
+2
+
+Die maximale Vergünstigung pro Betreuungseinheit wird bis zu einem
+massgebenden Einkommen nach den Artikeln 24 und 25 von 43‘000 Franken
+gewährt. Ab einem massgebenden Einkommen von 160‘000 Franken erfolgt
+keine Vergünstigung mehr.
+3
+
+Ein Bedarf nach Artikel 34d Absatz 3 wird einkommensunabhängig durch eine
+Pauschale abgegolten.
+4
+
+Die GEF bestimmt die Berechnung der Betreuungseinheit in einer Kindertagesstätte und in einer Tagesfamilie sowie die Höhe der Pauschale nach Absatz
+3 durch Direktionsverordnung.
+
+860.113
+
+16
+
+Art. 34l * Maximale Vergünstigung pro Betreuungseinheit
+1
+Die maximale Vergünstigung für vorschulpflichtige Kinder unter zwölf Monaten liegt bei
+a
+
+150.00 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
+b
+12.75 Franken pro Betreuungsstunde in einer Tagesfamilie.
+2
+Die maximale Vergünstigung für vorschulpflichtige Kinder ab zwölf Monaten
+liegt bei
+a
+
+100.00 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
+b
+8.50 Franken pro Betreuungsstunde in einer Tagesfamilie.
+3
+Die maximale Vergünstigung für schulpflichtige Kinder ab dem Eintritt in den
+Kindergarten liegt bei
+a
+
+75.00 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
+b
+8.50 Franken pro Betreuungsstunde in einer Tagesfamilie.
+4
+Sozialhilfebeziehende Eltern erhalten die maximale Vergünstigung pro
+Betreuungseinheit.
+Art. 34m * Massgebende Verhältnisse für die Berechnung
+1
+Für die Bestimmung des anrechenbaren Einkommens nach Artikel 24 und der
+Abzüge für geleistete Unterhaltsbeiträge sind die Verhältnisse des Kalenderjahres, das dem Beginn der Tarifperiode gemäss Artikel 34o Absatz 3 vorangegangen ist, massgebend.
+2
+
+Wenn das massgebende Einkommen des laufenden Kalenderjahres ohne
+Abzug des Pauschalbetrags gemäss Familiengrösse um mehr als 20 Prozent
+tiefer ist als das massgebende Einkommen des aktuellen Bemessungszeitraums ohne Abzug des Pauschalbetrags gemäss Familiengrösse, bildet auf
+Antrag der Eltern das tiefere Einkommen die neue Bemessungsgrundlage.
+Art. 34n * Minimaler Elternbeitrag
+1
+Der minimale Elternbeitrag beträgt
+a
+b
+
+7.00 Franken pro 20 Prozent Betreuung pro Woche in einer Kindertagesstätte,
+0.70 Franken pro Betreuungsstunde bei einer Tagesfamilie.
+
+17
+
+860.113
+
+2
+
+Übersteigen die Kosten für das vergünstigte Betreuungspensum nach Abzug
+des Betreuungsgutscheins den minimalen Elternbeitrag nach Absatz 1 nicht
+oder nicht vollumfänglich, zieht die Wohnsitzgemeinde die Differenz vom
+Betreuungsgutschein ab.
+Art. 34o * Verfahren
+1
+Die Eltern reichen bei der Wohnsitzgemeinde ein Gesuch um Betreuungsgutscheine ein.
+2
+
+Diese prüft das Gesuch und verfügt über die Gutscheinberechtigung und deren Höhe.
+3
+
+Ein Betreuungsgutschein wird befristet und maximal für die Dauer einer Tarifperiode ausgestellt. Diese dauert jeweils vom 1. August bis 31. Juli.
+4
+
+Der Betreuungsgutschein wird auf den Folgemonat nach Einreichung des
+vollständigen Gesuchs und ab Beginn des Betreuungsverhältnisses ausgestellt. Die Wohnsitzgemeinde kann den Betreuungsgutschein in begründeten
+Ausnahmefällen früher ausstellen.
+5
+
+Die GEF kann die Einzelheiten durch Direktionsverordnung regeln.
+
+Art. 34p * Mitwirkungspflicht
+1
+Die für die Berechnung des Betreuungsgutscheins erforderlichen Angaben
+werden von den Eltern durch Selbstdeklaration erhoben. Die Eltern haben ihre
+Angaben durch die Einreichung der erforderlichen Belege nachzuweisen.
+2
+
+Sie haben insbesondere Angaben zu machen über:
+
+a
+b
+c
+d
+e
+f
+g
+
+den Bedarfsgrund nach Artikel 34d,
+das massgebende Einkommen nach den Artikeln 24 und 25,
+die Familiengrösse nach Artikel 23,
+das Alter des Kindes,
+den Leistungserbringer,
+das vereinbarte Betreuungspensum sowie
+die Kosten für das vereinbarte Betreuungspensum.
+3
+Die Wohnsitzgemeinde kann die Angaben der Eltern nach Artikel 8c Absatz 3
+SHG bei den Steuerbehörden und auf der Gemeinderegistersysteme-Plattform
+(GERES) mit dem Zugriff auf die erforderlichen Daten gemäss dem Gesetz
+vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) 1)
+überprüfen.
+1)
+
+BSG 152.05
+
+860.113
+
+18
+
+Art. 34q * Änderung der Verhältnisse
+1
+Die Eltern melden der Wohnsitzgemeinde umgehend Änderungen der Verhältnisse, die nach Ausstellung des Betreuungsgutscheins eingetreten sind.
+2
+
+Eine Anpassung des Betreuungsgutscheins erfolgt
+
+a
+b
+c
+d
+
+bei einer Veränderung des anspruchsberechtigten Betreuungspensums,
+bei einer Veränderung des vergünstigten Betreuungspensums,
+bei einer Veränderung der Betreuungskosten,
+bei einer Veränderung des massgebenden Einkommens ohne Abzug des
+Pauschalbetrags gemäss Familiengrösse im Falle eines gutgeheissenen
+Gesuchs nach Absatz 3 oder Artikel 34m Absatz 2,
+e
+bei einer Veränderung der Familiengrösse,
+f
+bei Erreichen des ersten Lebensjahrs des Kindes,
+g
+beim Wechsel oder Wegfall eines Leistungserbringers,
+h
+bei der Inanspruchnahme eines zusätzlichen Leistungserbringers,
+i
+bei Vorliegen eines ausserordentlichen Betreuungsaufwands nach Artikel
+34d Absatz 3,
+k
+bei einer Korrektur der Selbstdeklaration nach Artikel 34p Absatz 3,
+l
+beim Bezug wirtschaftlicher Hilfe nach den Vorschriften des SHG.
+3
+Bei einer Senkung des massgebenden Einkommens ohne Abzug des
+Pauschalbetrags gemäss Familiengrösse im laufenden Kalenderjahr um mindestens 20 Prozent im Vergleich zum für die Tarifperiode massgebenden Einkommen ohne Abzug des Pauschalbetrags gemäss Familiengrösse, können
+Eltern, um die Berechnung des Betreuungsgutscheins aufgrund der veränderten Verhältnisse ersuchen.
+Art. 34r * Zeitpunkt der Anpassung
+1
+Hat die Anpassung eine Erhöhung des Betreuungsgutscheins zur Folge, erfolgt die Anpassung auf den Folgemonat nach Einreichung aller Belege.
+2
+
+Hat die Anpassung eine Herabsetzung des Betreuungsgutscheins zur Folge,
+erfolgt die Anpassung auf den Folgemonat des Eintretens des Anpassungsgrundes.
+3
+
+In Ausnahmefällen kann die Anpassung früher erfolgen.
+
+4
+
+Bei einer Änderung des vergünstigten Betreuungspensums innerhalb des anspruchsberechtigten Betreuungspensums, erfolgt die Anpassung nach Einreichung aller Belege auf den Zeitpunkt der Änderung.
+5
+
+Die Änderungen nach Absatz 4 können zusammengefasst werden. Sie müssen spätestens auf Ende der Tarifperiode erfolgen.
+
+19
+
+860.113
+
+Art. 34s * Aufhebung des Betreuungsgutscheins
+1
+Der Betreuungsgutschein wird auf Ende des Monats bei fehlendem Bedarf
+nach Artikel 34d oder beim Wegzug der Eltern aus der Wohnsitzgemeinde aufgehoben.
+Art. 34t * Auszahlung und Abrechnung minimaler Elternbeitrag
+1
+Die Wohnsitzgemeinde überweist den Leistungserbringern den Betrag aus
+dem verfügten Betreuungsgutschein abzüglich eines allfälligen minimalen Elternbeitrags nach Artikel 34n Absatz 1 für den laufenden Monat.
+2
+
+Die Leistungserbringer stellen den Eltern die Betreuungskosten, die nach
+dem von der Wohnsitzgemeinde überwiesenen Betrag verbleiben, in Rechnung.
+Art. 34u * Unterbrechung der Auszahlung
+1
+Bei einer Abwesenheit des Kindes im Betreuungsverhältnis des Leistungserbringers ab 30 aufeinanderfolgenden Kalendertagen wird die Auszahlung des
+Betreuungsgutscheins unterbrochen.
+2
+
+Fehlt das Kind aufgrund von Krankheit oder Unfall wird die Auszahlung des
+Betreuungsgutscheins nicht unterbrochen.
+3
+
+Kann die familienergänzende Betreuung des Kindes aus Gründen, die beim
+Leistungserbringer liegen, nicht erfolgen, werden diese Kalendertage nicht als
+Abwesenheit nach Absatz 1 gerechnet.
+4
+
+Die Leistungserbringer melden der Gemeinde Abwesenheiten von Kindern mit
+einem Betreuungsgutschein von über 30 aufeinanderfolgenden Kalendertagen.
+Art. 34v * Abrechnung
+1
+Die Leistungserbringer melden der Wohnsitzgemeinde für jeden Monat das
+den Eltern in Rechnung gestellte Betreuungspensum, die dafür verrechneten
+Betreuungskosten sowie den allfällig in Rechnung gestellten minimalen Elternbeitrag.
+2
+
+Die Abrechnungen zwischen der Wohnsitzgemeinde und den Leistungserbringern sind mindestens nach Abschluss der Tarifperiode und nach Beendigung
+des Kalenderjahres zu bereinigen. Allfällige Ausgleichszahlungen müssen erfolgt sein, bevor die Wohnsitzgemeinde die Kosten der Betreuungsgutscheine
+in den Lastenausgleich eingibt.
+
+860.113
+
+20
+
+Art. 34w * Rückerstattung
+1
+Beiträge, die aufgrund von unrichtigen oder unvollständigen Angaben oder
+Verschweigen von Tatsachen zu Unrecht an Eltern gewährt oder an Leistungserbringer ausbezahlt wurden, werden zuzüglich Verzugszinsen von der Wohnsitzgemeinde zurückgefordert.
+Art. 34x * Zulassung
+1
+Um zum Betreuungsgutscheinsystem zugelassen zu werden, müssen die
+Angebote der Leistungserbringer
+a
+b
+c
+
+öffentlich zugänglich sein,
+konfessionell und politisch neutral sein,
+für Kinder mit und ohne Betreuungsgutschein die gleichen Tarife vorsehen,
+d
+Kinder mit besonderen Bedürfnissen aufnehmen,
+e
+Kinder in sozialen Notsituationen aufnehmen, soweit die Kapazitäten vorhanden sind und bis ein regulärer Platz für sie gefunden wird und
+f
+die Vorgaben der für die Aufsicht zuständigen Stelle einhalten.
+2
+Tagesfamilienorganisationen haben zusätzlich zu den Anforderungen nach
+Absatz 1 die Voraussetzungen nach Artikel 20 zu erfüllen.
+3
+
+Die Zulassung wird auf Gesuch hin und nach Einreichen der erforderlichen
+Belege durch das SOA erteilt.
+4
+
+Für das Zulassungsverfahren werden keine Gebühren erhoben.
+
+5
+
+Sind die Voraussetzungen für die Zulassung nach Absatz 1 nicht mehr erfüllt,
+hebt das SOA die Zulassung auf.
 
 2.4 Lastenausgleichsberechtigte Aufwendungen
 Art. 35
@@ -604,6 +1077,14 @@ Grundsatz
 1
 Zum Lastenausgleich zugelassen sind die anrechenbaren Beiträge der
 Gemeinde an die Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 41. *
+2
+
+Die Berechnung der lastenausgleichsberechtigten Aufwendungen im Betreuungsgutscheinsystem richtet sich nach Artikel 43a. *
+
+21
+
+860.113
+
 Art. 36
 Anrechenbare Beiträge
 1
@@ -644,15 +1125,14 @@ b
 die Gebührenerträge für die Betreuung,
 die übrigen Betriebserträge (ohne freiwillige zweckbestimmte Zuwendungen Dritter, Mitgliederbeiträge an die Leistungserbringer, Finanzhilfen des
 Bundes und Erträge für Verpflegung).
-
-13
+2
+Falls eine Gemeinde für die von ihr finanzierten Angebote weniger hohe Gebühren in Rechnung stellt als diese Verordnung vorsieht, hat sie die Differenz
+zum Ertrag gemäss Gebührentarif selbst zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
 
 860.113
 
-2
+22
 
-Falls eine Gemeinde für die von ihr finanzierten Angebote weniger hohe Gebühren in Rechnung stellt als diese Verordnung vorsieht, hat sie die Differenz
-zum Ertrag gemäss Gebührentarif selbst zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
 Art. 39
 Ausbildungspauschale
 1
@@ -699,20 +1179,36 @@ Gewinn und Verlust
 1
 Die Gemeinde regelt mit dem Leistungserbringer die Deckung eines allfälligen
 Verlusts und die Verwendung eines allfälligen Gewinns.
-
-860.113
-
-14
-
 2
 
 Ein Gewinn ist für Zwecke der familienergänzenden Kinderbetreuung zu verwenden, wobei damit in erster Linie Reserven zur Deckung von allfälligen Verlusten geschaffen werden sollen.
+
+23
+
+860.113
+
 Art. 43
 Anpassung der Abgeltungsansätze
 1
 Die GEF kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils
 auf Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal
 beschlossenen Anhebung der Gehälter anpassen.
+Art. 43a * Selbstbehalt im Betreuungsgutscheinsystem
+1
+Zum Lastenausgleich zugelassen sind die Aufwendungen der Gemeinden für
+die ausgerichteten Betreuungsgutscheine abzüglich eines Selbstbehalts.
+2
+
+Der Selbstbehalt beträgt 20 Prozent der Aufwendungen.
+
+3
+
+Für die Berechnung des Selbstbehalts werden die im Kanton durchschnittlichen Aufwendungen für ein vergünstigtes Betreuungspensum von 100 Prozent
+berücksichtigt.
+4
+
+Das SOA ermittelt jährlich den Selbstbehalt aufgrund der Aufwendungen des
+Vorjahres und gibt ihn den Gemeinden jeweils für die Lastenausgleichsabrechnung im Folgejahr bekannt.
 
 3 Offene Kinder- und Jugendarbeit
 3.1 Allgemeines
@@ -744,6 +1240,11 @@ Zielgruppe
 1
 Die offene Kinder- und Jugendarbeit richtet sich primär an alle Kinder und Jugendlichen von sechs bis 20 Jahren, an nicht institutionell organisierte Gruppen
 von Kindern und Jugendlichen sowie an deren Umfeld.
+
+860.113
+
+24
+
 Art. 47
 Leistungsangebote des Kantons
 1
@@ -751,19 +1252,13 @@ Der Kanton stellt Angebote bereit, die insbesondere folgende Aufgaben
 betreffen:
 a
 b
-
-Vernetzung und Zusammenarbeit der Leistungserbringer und der in der
-offenen Kinder- und Jugendarbeit tätigen Personen,
-Fort- und Weiterbildung der in der offenen Kinder- und Jugendarbeit tätigen Personen,
-
-15
-
-860.113
-
 c*
 d
 e
 
+Vernetzung und Zusammenarbeit der Leistungserbringer und der in der
+offenen Kinder- und Jugendarbeit tätigen Personen,
+Fort- und Weiterbildung der in der offenen Kinder- und Jugendarbeit tätigen Personen,
 inhaltliche Weiterentwicklung der offenen Kinder- und Jugendarbeit,
 Wahrnehmung der Öffentlichkeitsarbeit,
 Bereitstellung von überregionalen Angeboten für Kinder und Jugendliche.
@@ -801,6 +1296,11 @@ soziales Lernen.
 2
 
 Die Umsetzung erfolgt in Anwendung von gruppen-, gemeinwesen- und sozialraumorientierten Methoden.
+
+25
+
+860.113
+
 Art. 51
 3. Information und Beratung
 1
@@ -811,11 +1311,6 @@ Art. 52
 1
 Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die Anliegen von Kindern
 und Jugendlichen.
-
-860.113
-
-16
-
 Art. 53
 Zusammenarbeit
 1
@@ -845,6 +1340,10 @@ Standorte und Räumlichkeiten
 1
 Die Standorte und Räumlichkeiten der Leistungsangebote haben den Bedürfnissen der Kinder und Jugendlichen zu entsprechen.
 
+860.113
+
+26
+
 3.3 Lastenausgleichsberechtigte Aufwendungen der Gemeinden
 Art. 57
 Grundsatz
@@ -862,11 +1361,6 @@ Beiträge fest.
 
 Als anrechenbar gelten die Beiträge an den Nettoaufwand der Leistungserbringer, soweit damit der Höchstbetrag gemäss Absatz 1 nicht überschritten
 wird.
-
-17
-
-860.113
-
 3
 
 Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des Ertrags mit Ausnahme freiwilliger zweckbestimmter Zuwendungen Dritter sowie Mitgliederbeiträgen an die Leistungserbringer.
@@ -895,8 +1389,11 @@ Der Grundbetrag wird um einen Franken pro Altersjahr gekürzt, für das in einem
 
 Die GEF kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf
 Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+
+27
 Art. 60 *
 
+860.113
 …
 
 3.4 Verfahren
@@ -908,10 +1405,6 @@ März des der Vierjahresperiode vorangehenden Jahres beim SOA einzureichen.
 
 Gesuche, die nach der Frist gemäss Absatz 1 eingereicht werden, müssen bis
 spätestens am 31. März des Folgejahres eingereicht werden und die entsprechende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
-
-860.113
-
-18
 
 4 Übergangsbestimmungen
 Art. 62
@@ -947,7 +1440,11 @@ Aufhebung eines Erlasses
 1
 Die Verordnung vom 4. Mai 2005 über die Angebote zur sozialen Integration
 (ASIV) wird unter Vorbehalt von Absatz 2 aufgehoben (BSG 860.113).
+
+860.113
 2
+
+28
 
 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
@@ -965,14 +1462,6 @@ Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
-1)
-
-BSG 103.1
-
-19
-
-860.113
-
 T1 Übergangsbestimmungen der Änderung vom 16.11.2016 *
 Art. T1-1 *
 1
@@ -988,6 +1477,40 @@ Art. T3-1 *
 1
 Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2018 anwendbar.
 
+T4 Übergangsbestimmungen der Änderung vom 13.02.2019 *
+Art. T4-1 * Systemwechsel
+1
+Der Wechsel einer Gemeinde zum Betreuungsgutscheinsystem ist definitiv.
+2
+
+Der Wechsel einer Gemeinde zum Betreuungsgutscheinsystem ist ab 1. August 2019 möglich.
+3
+
+Führt eine Gemeinde ein Angebot für Schulkinder ab der 1. Klasse nach Artikel 9 Absatz 2 Buchstabe b, gelten dafür weiterhin die Bestimmungen des Ge bührensystems.
+
+1)
+
+BSG 103.1
+
+29
+
+860.113
+
+Art. T4-2 * Aufsicht
+1
+Bei einem Wechsel der Gemeinde zum Betreuungsgutscheinsystem verbleiben die bisher nach den Artikeln 5 und 11 Absatz 1 von ihr beaufsichtigten Kindertagesstätten unter der Aufsicht der Gemeinde.
+Art. T4-3 * Tarifreglement
+1
+Für durch diese Verordnung subventionierte Plätze im Gebührensystem ist
+Artikel 34x Absatz 1 Buchstabe c nicht anwendbar.
+Art. T4-4 * Berechnung Selbstbehalt
+1
+Während der Dauer, in der innerhalb des Kantons die familienergänzende
+Kinderbetreuung über das Gebühren- und das Betreuungsgutscheinsystem erfolgt, wird der Selbstbehalt nach Artikel 41 sowie nach Artikel 43a unter Berücksichtigung der Aufwendungen in beiden Systemen berechnet.
+Art. T4-5 *
+1
+Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2019 anwendbar.
+
 Bern, 2. November 2011
 
 Im Namen des Regierungsrates
@@ -996,7 +1519,7 @@ Der Staatsschreiber: Nuspliger
 
 860.113
 
-20
+30
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1219,7 +1742,7 @@ BAG-Fundstelle
 16-083
 16-083
 
-21
+31
 Beschluss
 06.02.2017
 06.02.2017
@@ -1248,6 +1771,24 @@ Beschluss
 08.02.2019
 08.02.2019
 08.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 860.113
 Inkrafttreten
@@ -1278,6 +1819,24 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Element
 Art. 25 Abs. 1, a
@@ -1307,6 +1866,24 @@ Art. T3-1
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
+Art. 3 Abs. 3
+Titel 2.3
+Art. 20a
+Titel 2.3.1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 27 Abs. 3
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Titel 2.3.2
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
 
 Änderung
 geändert
@@ -1336,6 +1913,24 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 17-014
@@ -1365,17 +1960,181 @@ BAG-Fundstelle
 19-005
 19-005
 19-005
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 860.113
+Beschluss
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
-22
+32
+Inkrafttreten
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+Element
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Art. 34m
+Art. 34n
+Art. 34o
+Art. 34p
+Art. 34q
+Art. 34r
+Art. 34s
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 35 Abs. 2
+Art. 43a
+Titel T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Anhang 1a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+
+33
+
+860.113
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 3
 Art. 16 Abs. 2
 Art. 19a
 Art. 19a Abs. 1
+Titel 2.3
+Art. 20a
+Titel 2.3.1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
@@ -1384,6 +2143,8 @@ Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
@@ -1392,6 +2153,8 @@ Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
@@ -1401,25 +2164,21 @@ Art. 27
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
+Art. 27 Abs. 3
 Art. 27 Abs. 4
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 29 Abs. 2
-Art. 29 Abs. 2
 
 Beschluss
 02.11.2011
+13.02.2019
 16.11.2016
 16.11.2016
 21.06.2017
+13.02.2019
+13.02.2019
+13.02.2019
 27.03.2012
 16.09.2012
 03.03.2014
@@ -1428,42 +2187,42 @@ Beschluss
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+13.02.2019
 16.11.2016
 16.11.2016
 16.11.2016
 16.11.2016
 16.11.2016
+13.02.2019
 16.11.2016
 27.03.2012
 03.03.2014
 27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
-27.03.2012
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
 
 Inkrafttreten
 01.01.2012
+01.04.2019
 01.01.2017
 01.01.2017
 01.08.2017
+01.04.2019
+01.04.2019
+01.04.2019
 01.08.2012
 01.08.2012
 01.08.2014
@@ -1472,41 +2231,45 @@ Inkrafttreten
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
+01.04.2019
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2019
 01.01.2017
 01.08.2012
 01.08.2014
 01.08.2015
-01.08.2016
-01.01.2017
-01.01.2018
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2016
-01.01.2017
-01.01.2018
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1533,12 +2296,238 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+
+BAG-Fundstelle
+11-133
+19-009
+16-083
+16-083
+17-030
+19-009
+19-009
+19-009
+12-32
+12-76
+14-33
+15-38
+15-38
+16-010
+17-014
+18-017
+19-009
+15-38
+16-010
+17-014
+18-017
+19-009
+15-38
+16-010
+17-014
+18-017
+19-009
+15-38
+16-010
+17-014
+18-017
+19-009
+16-083
+16-083
+16-083
+16-083
+16-083
+19-009
+16-083
+12-32
+14-33
+15-38
+
+860.113
+Element
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Titel 2.3.2
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 34f
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Art. 34m
+Art. 34n
+Art. 34o
+Art. 34p
+Art. 34q
+Art. 34r
+Art. 34s
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 36 Abs. 1, c
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+
+34
+Beschluss
+25.01.2016
+06.02.2017
+09.02.2018
+13.02.2019
+27.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+16.11.2016
+13.02.2019
+16.11.2016
+17.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+
+Inkrafttreten
+01.08.2016
+01.01.2017
+01.01.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2016
+01.01.2017
+01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2017
+01.04.2019
+01.01.2017
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+
+Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1548,64 +2537,59 @@ geändert
 geändert
 
 BAG-Fundstelle
-11-133
-16-083
-16-083
-17-030
-12-32
-12-76
-14-33
-15-38
-15-38
 16-010
 17-014
 18-017
-15-38
-16-010
-17-014
-18-017
-15-38
-16-010
-17-014
-18-017
-15-38
-16-010
-17-014
-18-017
-16-083
-16-083
-16-083
-16-083
-16-083
-16-083
+19-009
 12-32
 14-33
 15-38
 16-010
 17-014
 18-017
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+16-083
+19-009
+16-083
 12-32
 14-33
 15-38
 16-010
 17-014
 18-017
+19-005
 
-23
+35
 Element
-Art. 35 Abs. 1
-Art. 36 Abs. 1, c
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
+Art. 43a
 Art. 47 Abs. 1, c
 Art. 59 Abs. 1
 Art. 59 Abs. 1, a
@@ -1620,22 +2604,21 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
+Titel T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Anhang 1a
 
 860.113
 Beschluss
-16.11.2016
-16.11.2016
-17.03.2012
-03.03.2014
-27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
 08.02.2019
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
+13.02.2019
 16.11.2016
 03.03.2014
 27.04.2015
@@ -1650,21 +2633,20 @@ Beschluss
 06.02.2017
 09.02.2018
 09.02.2018
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
 
 Inkrafttreten
-01.01.2017
-01.01.2017
-01.01.2012
-01.01.2014
-01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
+01.04.2019
 01.01.2017
 01.01.2014
 01.01.2015
@@ -1679,21 +2661,20 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Änderung
 geändert
-aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1702,6 +2683,13 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1710,19 +2698,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-16-083
-16-083
-12-32
-14-33
-15-38
 16-010
 17-014
 18-017
 19-005
-16-010
-17-014
-18-017
-19-005
+19-009
 16-083
 14-33
 15-38
@@ -1737,6 +2717,13 @@ BAG-Fundstelle
 17-014
 18-017
 18-017
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
 
 1
 
@@ -1764,6 +2751,48 @@ Minimaltarif
 Maximales massgebendes Einkommen
 Minimales massgebendes Einkommen
 Massgebendes Einkommen
+
+1
+
+860.113-A1a
+
+Anhang 1a zu 34k Absatz 1 (Formeln A1)
+(Stand 01.04.2019)
+
+Formel zur Berechnung der Vergünstigung pro Betreuungseinheit:
+
+Formel zur Berechnung des Betreuungsgutscheins in einer Kita:
+
+Formel zur Berechnung des Betreuungsgutscheins in einer TFO:
+
+BG
+
+Betreuungsgutschein pro Monat
+
+V
+
+Vergünstigung pro Betreuungseinheit
+
+MaxV
+
+Maximale Vergünstigung pro Betreuungseinheit
+
+MinmE
+
+Minimales massgebendes Einkommen
+
+MaxmE Maximales massgebendes Einkommen
+ME
+
+Massgebendes Einkommen
+
+P
+
+Pauschale für den ausserordentlichen Betreuungsaufwand
+
+vBP
+
+vergünstigtes Betreuungspensum in Prozent bzw. in Stunden
 
 1
 
