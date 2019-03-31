@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121443/fr"
+version: "2019-04-01"
+source: "https://www.lexfind.ch/tolv/121446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le droit foncier rural et le bail à ferme agricole (LDFB)
-du 21.06.1995 (état au 01.01.2013)
+du 21.06.1995 (état au 01.04.2019)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 5, 56, 58, 2 e alinéa et 90 de la loi fédérale du 4 octobre 1991 sur
@@ -29,24 +29,20 @@ arrête:
 Art. 1 *
 Taille minimale des entreprises agricoles
 1
-Les entreprises agricoles de la région de montagne et des collines selon
-l’article 1, alinéa 5 de l’ordonnance fédérale du 7 décembre 1998 sur le
-cadastre de la production agricole et la délimitation de zones (ordonnance sur
-les zones agricoles)3) qui ne remplissent pas les conditions de l’article 7 LDFR
-relatives à l’unité de main-d’œuvre standard (UMOS) sont soumises aux
-dispositions sur les entreprises agricoles, si au moins 0,75 UMOS est
-nécessaire à leur exploitation.
+Les entreprises agricoles de la région de montagne et des collines selon l’article 1, alinéa 5 de l’ordonnance fédérale du 7 décembre 1998 sur le cadastre
+de la production agricole et la délimitation de zones (ordonnance sur les zones
+agricoles)3) qui ne remplissent pas les conditions de l’article 7 LDFR relatives à
+l’unité de main-d’œuvre standard (UMOS) sont soumises aux dispositions sur
+les entreprises agricoles, si au moins 0,6 UMOS est nécessaire à leur exploitation. *
+1a
+
+Toutes les autres entreprises agricoles qui ne remplissent pas les conditions
+de l'article 7 LDFR relatives à l'UMOS sont soumises aux dispositions sur les
+entreprises agricoles, si au moins 0,85 UMOS est nécessaire à leur exploitation. *
 2
 
 Une entreprise agricole est affectée, selon l’alinéa 1, à la région de montagne
-et des collines lorsque la majeure partie de sa surface utilisée à des fins
-agricoles se situe dans cette région.
-Art. 2
-Droit de préemption de la corporation d'alpage
-1
-La corporation d'alpage propriétaire de l'alpage dispose d'un droit de
-préemption en cas de vente de droits de participation et de jouissance
-indépendants à des alpages divisés en droits d'alpage.
+et des collines lorsque la majeure partie de sa surface utilisée à des fins agri coles se situe dans cette région. *
 
 1)
 
@@ -59,8 +55,14 @@ RS 912.1
 2)
 
 215.124.1
+
 2
 
+Art. 2
+Droit de préemption de la corporation d'alpage
+1
+La corporation d'alpage propriétaire de l'alpage dispose d'un droit de préemp tion en cas de vente de droits de participation et de jouissance indépendants à
+des alpages divisés en droits d'alpage.
 2
 
 Le droit de préemption ne peut être invoqué
@@ -68,8 +70,7 @@ Le droit de préemption ne peut être invoqué
 a
 
 si l'acquéreur ou l'acquéreuse est déjà titulaire de droits de jouissance ou
-de participation sur l'alpage en cause et qu'il ou elle l'exploite à titre
-personnel et
+de participation sur l'alpage en cause et qu'il ou elle l'exploite à titre personnel et
 b
 si le droit de participation ou de jouissance est vendu conjointement avec
 une entreprise agricole.
@@ -85,21 +86,30 @@ Art. 4
 Garantie de l'exploitation à titre personnel
 1
 Le ou la notaire qui instrumente l'acte remet au bureau du registre foncier la
-liste légalisée des personnes qui doivent donner leur accord à la vente
-conformément aux articles 23, 38 et 54 LDFR 2) ou constate qu'il n'existe
-aucune personne habilitée à donner son accord.
+liste légalisée des personnes qui doivent donner leur accord à la vente conformément aux articles 23, 38 et 54 LDFR 2) ou constate qu'il n'existe aucune personne habilitée à donner son accord.
 Art. 5
 Droit de consultation
 1
-Le ou la notaire qui instrumente un contrat portant sur l'acquisition d'une
-entreprise ou d'un immeuble agricole soumis à autorisation conformément aux
-articles 61ss LDFR3) est, en accord avec les parties contractantes, habilité(e) à
+Le ou la notaire qui instrumente un contrat portant sur l'acquisition d'une entreprise ou d'un immeuble agricole soumis à autorisation conformément aux articles 61ss LDFR3) est, en accord avec les parties contractantes, habilité(e) à
 consulter, auprès du service compétent de la Direction de l'économie publique,
 les données relatives aux conditions d'exploitation.
+
+1)
+2)
+3)
+
+RSB 913.1
+RS 211.412.11
+RS 211.412.11
+
+3
+
+215.124.1
+
 Art. 5a *
 Exemption
 1
-Les améliorations des limites au sens de l'article 57 LDFR 4) et les échanges
+Les améliorations des limites au sens de l'article 57 LDFR 1) et les échanges
 de terres servant à la réunion parcellaire ne donnent lieu à aucune contribution
 publique telle que l'émolument d'inscription au registre foncier ou l'impôt sur les
 mutations.
@@ -107,20 +117,6 @@ mutations.
 
 L'assujettissement à l'impôt sur la fortune est régi par les dispositions du droit
 fiscal sur l'imposition différée.
-
-1)
-2)
-3)
-4)
-
-RSB 913.1
-RS 211.412.11
-RS 211.412.11
-RS 211.412.11
-
-3
-
-215.124.1
 
 1.2 Autorités d'exécution
 Art. 6
@@ -130,33 +126,25 @@ Le préfet ou la préfète de l’arrondissement administratif dans lequel se si
 la majeure partie de la valeur de l'objet *
 a
 
-accorde des dérogations à l'interdiction de partage matériel et de
-morcellement prescrite aux articles 58ss LDFR1);
+accorde des dérogations à l'interdiction de partage matériel et de morcellement prescrite aux articles 58ss LDFR2);
 b
 autorise l'acquisition d'entreprises et d'immeubles agricoles conformément
-aux articles 61ss LDFR2);
+aux articles 61ss LDFR3);
 c
 autorise le dépassement de la charge maximale en cas d'octroi d'un prêt
-dans les conditions prévues par l'article 76 LDFR3) et
+dans les conditions prévues par l'article 76 LDFR4) et
 d
-ordonne la mention au registre foncier conformément à l'article 86 LDFR 4).
+ordonne la mention au registre foncier conformément à l'article 86 LDFR 5).
 2
 En procédure d'autorisation au sens du 1 er alinéa, lettre b et en procédure de
-constatation au sens de l'article 84 LDFR 5), il y a lieu de remettre à la
-préfecture, conjointement avec les documents accompagnant la requête, la
-liste des personnes auxquelles la décision au sens de l'article 83, 2 e alinéa
-LDFR doit être communiquée.
+constatation au sens de l'article 84 LDFR 6), il y a lieu de remettre à la préfecture, conjointement avec les documents accompagnant la requête, la liste des
+personnes auxquelles la décision au sens de l'article 83, 2 e alinéa LDFR doit
+être communiquée.
 Art. 7
 Direction de l'économie publique
 1
 Le service compétent de la Direction de l'économie publique est l'autorité de
-surveillance au sens de l'article 90, lettre b LDFR 6).
-Art. 8
-Direction des finances
-1
-Le service compétent de la Direction des finances est l'autorité chargée de
-l'estimation provisoire ainsi que de l'estimation et de l'approbation de la valeur
-de rendement au sens de l'article 87 LDFR7).
+surveillance au sens de l'article 90, lettre b LDFR 7).
 
 1)
 2)
@@ -178,25 +166,30 @@ RS 211.412.11
 
 4
 
+Art. 8
+Direction des finances
+1
+Le service compétent de la Direction des finances est l'autorité chargée de
+l'estimation provisoire ainsi que de l'estimation et de l'approbation de la valeur
+de rendement au sens de l'article 87 LDFR1).
+
 2 Bail à ferme agricole
 2.1 Dispositions générales
 Art. 9
 Champ d'application
 1
 Les dispositions régissant le bail à ferme agricole ne sont pas applicables
-a
+a*
 b
 c
 
-aux vignes dont la superficie est inférieure à neuf ares,
+aux vignes dont la superficie est inférieure à 15 ares,
 aux immeubles non bâtis dont la superficie est inférieure à 25 ares, et
 à l'affermage de moins de cinq droits de participation ou de jouissance sur
 un alpage.
 2
 Les prescriptions du droit fédéral relatives à l'addition de plusieurs immeubles
-affermés ainsi qu'aux actes juridiques visant à contourner la loi sont
-applicables par analogie aux droits de participation et de jouissance sur des
-alpages.
+affermés ainsi qu'aux actes juridiques visant à contourner la loi sont applicables par analogie aux droits de participation et de jouissance sur des alpages.
 Art. 10
 
 Droit de préaffermage des descendants
@@ -222,24 +215,24 @@ l'entreprise au descendant qui le demande.
 Art. 11
 2. Exercice du droit
 1
-Le bailleur ou la bailleuse est tenu(e) d'informer immédiatement les
-descendants titulaires du droit de préaffermage de la conclusion et des termes
-du contrat passé avec la tierce personne.
-2
-
-Si la personne titulaire du droit de préaffermage entend reprendre le bail à
-ferme, elle doit invoquer son droit de préaffermage par écrit auprès du bailleur
-ou de la bailleuse dans les 30 jours après avoir pris connaissance de la
-conclusion et des termes du contrat, mais au plus tard dans les trois mois qui
-suivent l'entrée en jouissance du bail par la tierce personne.
+Le bailleur ou la bailleuse est tenu(e) d'informer immédiatement les descendants titulaires du droit de préaffermage de la conclusion et des termes du
+contrat passé avec la tierce personne.
+1)
 2)
 
+RS 211.412.11
 RS 221.213.2
 
 5
 
 215.124.1
 
+2
+
+Si la personne titulaire du droit de préaffermage entend reprendre le bail à
+ferme, elle doit invoquer son droit de préaffermage par écrit auprès du bailleur
+ou de la bailleuse dans les 30 jours après avoir pris connaissance de la conclusion et des termes du contrat, mais au plus tard dans les trois mois qui suivent
+l'entrée en jouissance du bail par la tierce personne.
 3
 
 Si plusieurs descendants invoquent leur droit de préaffermage, le bailleur ou
@@ -250,8 +243,7 @@ Art. 12
 1
 Le droit de préaffermage est réputé reconnu lorsque le bailleur ou la bailleuse
 ne le conteste pas auprès de la personne titulaire dans les 30 jours suivant la
-réception de la déclaration manifestant l'intention d'exercer ce droit. La
-contestation doit être écrite et motivée.
+réception de la déclaration manifestant l'intention d'exercer ce droit. La contestation doit être écrite et motivée.
 2
 
 Si le bailleur ou la bailleuse conteste le droit de préaffermage, le descendant
@@ -261,8 +253,7 @@ Art. 13
 4. Conséquences juridiques
 1
 Si le descendant ou la descendante reprend le droit de bail à ferme, la tierce
-personne qui est entrée en jouissance de la chose affermée est tenue de
-remettre l'exploitation au prochain terme de printemps ou d'automne admis par
+personne qui est entrée en jouissance de la chose affermée est tenue de remettre l'exploitation au prochain terme de printemps ou d'automne admis par
 l'usage local, mais au plus tôt dans les douze mois à compter du jour où elle a
 pris connaissance de la reprise du contrat de bail à ferme par le descendant ou
 la descendante.
@@ -271,8 +262,7 @@ la descendante.
 Art. 14
 Autorités ayant qualité pour former opposition
 1
-Ont qualité pour former opposition contre le fermage convenu pour un
-immeuble *
+Ont qualité pour former opposition contre le fermage convenu pour un immeuble *
 a*
 b*
 
@@ -294,8 +284,7 @@ a
 délivre l'autorisation de réduire la durée légale du bail à ferme et des
 éventuelles prolongations;
 b
-adapte, sur demande, le fermage aux nouvelles circonstances
-conformément aux articles 10ss LBFA1);
+adapte, sur demande, le fermage aux nouvelles circonstances conformément aux articles 10ss LBFA1);
 c
 délivre l'autorisation pour l'affermage par parcelles d'une entreprise ou de
 parties de celle-ci;
@@ -314,9 +303,8 @@ expertise de la Commission des fermages. *
 Art. 16
 Commission des fermages
 1
-La Commission des fermages donne son avis d'expert sur les questions
-relatives à l'affermage d'entreprises et d'immeubles agricoles ainsi que sur
-d'autres affaires que lui soumet la Direction de l'économie publique.
+La Commission des fermages donne son avis d'expert sur les questions relatives à l'affermage d'entreprises et d'immeubles agricoles ainsi que sur d'autres
+affaires que lui soumet la Direction de l'économie publique.
 2
 
 Elle se compose d'un nombre égal de représentants et de représentantes des
@@ -333,8 +321,7 @@ Droit des autorités de se renseigner
 Les autorités cantonales chargées de l'exécution des prescriptions régissant
 le droit foncier rural et le bail à ferme agricole sont habilitées à demander aux
 communes, aux bureaux du registre foncier ainsi qu'aux services compétents
-de la Direction des finances et de la Direction de l'économie publique des
-renseignements relatifs à l'estimation officielle, aux rapports de propriété ainsi
+de la Direction des finances et de la Direction de l'économie publique des renseignements relatifs à l'estimation officielle, aux rapports de propriété ainsi
 qu'aux conditions d'exploitation des personnes participant à la procédure.
 
 1)
@@ -354,8 +341,7 @@ aux litiges de droit civil.
 
 Pour apprécier les litiges portant sur le consentement au sens de l'article 40,
 alinéa 2 LDFR1), il convient d'appliquer la procédure régissant l'autorisation de
-l'époux à disposer du logement familial ou celle de la personne liée par
-partenariat enregistré à disposer de la demeure commune. *
+l'époux à disposer du logement familial ou celle de la personne liée par parte nariat enregistré à disposer de la demeure commune. *
 Art. 19
 Procédure et juridiction administratives
 1
@@ -372,8 +358,7 @@ de l'article 8. La Commission statue en dernière instance cantonale.
 
 4
 
-Au surplus les dispositions de la loi sur la procédure et la juridiction
-administratives sont applicables.
+Au surplus les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
 Art. 20
 Dispositions d'exécution
 1
@@ -439,9 +424,12 @@ Décision
 23.11.2011
 23.11.2011
 23.11.2011
+05.09.2018
+05.09.2018
+05.09.2018
+05.09.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.1998
 01.01.1998
@@ -455,6 +443,10 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
 
 Elément
 
@@ -475,6 +467,10 @@ Art. 3 al. 1
 Art. 14 al. 1
 Art. 15 al. 1, d
 Art. 15 al. 3
+Art. 1 al. 1
+Art. 1 al. 1a
+Art. 1 al. 2
+Art. 9 al. 1, a
 
 première version
 modifié
@@ -488,6 +484,10 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+introduit
+modifié
 modifié
 
 95-109
@@ -503,6 +503,10 @@ modifié
 12-29
 12-29
 12-29
+19-011
+19-011
+19-011
+19-011
 
 215.124.1
 
@@ -515,10 +519,14 @@ Décision
 
 Texte législatif
 Art. 1
+Art. 1 al. 1
+Art. 1 al. 1a
+Art. 1 al. 2
 Art. 2 al. 3
 Art. 3 al. 1
 Art. 5a
 Art. 6 al. 1
+Art. 9 al. 1, a
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, b
@@ -529,10 +537,14 @@ Art. 19 al. 3
 
 21.06.1995
 23.11.2011
+05.09.2018
+05.09.2018
+05.09.2018
 16.06.1997
 23.11.2011
 16.06.1997
 28.03.2006
+05.09.2018
 23.11.2011
 16.06.1997
 28.03.2006
@@ -541,14 +553,17 @@ Art. 19 al. 3
 08.09.2005
 10.04.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
 01.01.1998
 01.01.2013
 01.01.1998
 01.01.2010
+01.04.2019
 01.01.2013
 01.01.1998
 01.01.2010
@@ -564,8 +579,12 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
+modifié
+modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -577,10 +596,14 @@ abrogé
 
 95-109
 12-29
+19-011
+19-011
+19-011
 97-128
 12-29
 97-128
 08-134
+19-011
 12-29
 97-126
 08-134
