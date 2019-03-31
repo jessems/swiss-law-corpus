@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.17"
 title: "Habilitationsordnung der Universität St.Gallen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.17/versions/2433/show_as_json"
+version: "2019-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.17/versions/2641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14614"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Habilitationsordnung der Universität St.Gallen
 
 (HO)
 
-vom 16.06.2017 (Stand 01.08.2018)
+vom 16.06.2017 (Stand 01.04.2019)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -49,7 +49,7 @@ als Habilitationsordnung:[^2]
 
 <sup>1</sup> Die Abteilungen legen durch Beschluss der Abteilungsversammlung fest, ob in ihrem Fachgebiet die Möglichkeit der Habilitation besteht.
 
-<sup>2</sup> Besteht an einer Abteilung die Möglichkeit der Habilitation, sind davon alle Fachgebiete erfasst, die an dieser Abteilung durch ordentliche Professorinnen und Professoren vertreten sind.
+<sup>2</sup> Besteht an einer Abteilung die Möglichkeit der Habilitation, sind davon alle Fachgebiete erfasst, die an dieser Abteilung durch ordentliche oder assoziierte Professorinnen bzw. ordentliche oder assoziierte Professoren vertreten sind.\*
 
 <sup>3</sup> Verzichtet eine Abteilung auf die Möglichkeit der Habilitation in ihrem Fachgebiet, kann in diesem Fachgebiet auch an keiner anderen Abteilung der Universität ein Habilitationsverfahren durchgeführt werden.
 
@@ -79,9 +79,9 @@ als Habilitationsordnung:[^2]
 
 <sup>1</sup> Personen, die an der Universität St.Gallen habilitieren, werden von einer Mentorin oder einem Mentor durch das Habilitationsverfahren begleitet.
 
-<sup>2</sup> Mentorin oder Mentor können ordentliche Professorinnen oder Professoren der Universität St.Gallen sein. Sie müssen derjenigen Abteilung angehören, die für die Habilitation zuständig ist.
+<sup>2</sup> Mentorin oder Mentor können ordentliche oder assoziierte Professorinnen bzw. ordentliche oder assoziierte Professoren der Universität St.Gallen sein. Sie müssen derjenigen Abteilung angehören, die für die Habilitation zuständig ist.\*
 
-<sup>3</sup> Ordentliche Professorinnen und Professoren im Ruhestand können bis zur Erreichung des 70. Altersjahrs Mentorin oder Mentor sein.
+<sup>3</sup> Ordentliche oder assoziierte Professorinnen bzw. ordentliche oder assoziierte Professoren im Ruhestand können bis zur Erreichung des 70. Altersjahrs Mentorin oder Mentor sein.\*
 
 ###### Art. 7 Aufgaben
 
@@ -122,7 +122,7 @@ als Habilitationsordnung:[^2]
 <sup>1</sup> Dem Habilitationsausschuss gehören an:
 
 - a) die oder der Abteilungsvorstehende oder deren oder dessen Stellvertretung;
-- b) vier gewählte ordentliche Professorinnen oder Professoren aus der Abteilungsversammlung und vier Ersatzmitglieder;
+- b)\* vier gewählte ordentliche oder assoziierte Professorinnen bzw. ordentliche oder assoziierte Professoren aus der Abteilungsversammlung und vier Ersatzmitglieder;
 - c) die universitätsinternen Gutachterinnen und Gutachter der Habilitationsschrift;
 - d) je nach Ausführungsbestimmungen der Abteilung: die jeweilige Mentorin oder der jeweilige Mentor;
 - e) eine Vertreterin oder ein Vertreter des Mittelbaus;
@@ -363,12 +363,20 @@ nGS 2018-046
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2018-046 | 16.06.2017 | 01.08.2018 |
+| Art. 4, Abs. 2 | geändert | 2019-034 | 10.12.2018 | 01.04.2019 |
+| Art. 6, Abs. 2 | geändert | 2019-034 | 10.12.2018 | 01.04.2019 |
+| Art. 6, Abs. 3 | geändert | 2019-034 | 10.12.2018 | 01.04.2019 |
+| Art. 10, Abs. 1, b) | geändert | 2019-034 | 10.12.2018 | 01.04.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.06.2017 | 01.08.2018 | Erlass | Grunderlass | 2018-046 |
+| 10.12.2018 | 01.04.2019 | Art. 4, Abs. 2 | geändert | 2019-034 |
+| 10.12.2018 | 01.04.2019 | Art. 6, Abs. 2 | geändert | 2019-034 |
+| 10.12.2018 | 01.04.2019 | Art. 6, Abs. 3 | geändert | 2019-034 |
+| 10.12.2018 | 01.04.2019 | Art. 10, Abs. 1, b) | geändert | 2019-034 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt HO. Von der Regierung genehmigt am 15. August 2017; in Vollzug ab 1. August 2018.
