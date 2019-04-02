@@ -4,13 +4,14 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convention du 29 mars 1972 sur la responsabilité internationale pour les dommages causés par des objets spatiaux"
 lang: "fr"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20150615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20150615-fr-pdf-a.pdf"
+version: "2019-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20190403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20190403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.790.2
 Texte original
+
+0.790.2
 
 Convention
 sur la responsabilité internationale
@@ -20,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19731
 Instrument de ratification déposé par la Suisse le 22 janvier 1974
 Entrée en vigueur pour la Suisse le 22 janvier 1974
 
-(Etat le 15
-
-juin 2015)
+(Etat le 3 avril 2019)
 
 Les Etats parties à la présente Convention,
 reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -47,6 +46,10 @@ a)
 le terme «dommage» désigne la perte de vies humaines, les lésions corporelles ou autres atteintes à, la santé, ou la perte de biens d’Etat ou de personnes,
 physiques ou morales, ou de biens d’organisations internationales intergouvernementales, ou les dommages causés auxdits biens;
 
+b)
+
+le terme «lancement» désigne également la tentative de lancement;
+
 RO 1974 784; FF 1973 I 1241
 1
 Art. 1 al. 1 de l’AF du 26 nov. 1973 (RO 1974 783)
@@ -58,10 +61,6 @@ RS 0.790
 0.790.2
 
 Droit spatial
-
-b)
-
-le terme «lancement» désigne également la tentative de lancement;
 
 c)
 
@@ -104,6 +103,7 @@ quelle mesure chacun de ces Etats était en faute, la charge de la réparation e
 l’Etat tiers de chercher à obtenir de l’un quelconque des Etats de lancement ou de
 tous les Etats de lancement qui sont solidairement responsables la pleine et entière
 réparation due en vertu de la présente Convention.
+
 2
 
 Responsabilité internationale pour les dommages causés
@@ -386,7 +386,7 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 
 Droit spatial
 
-Champ d’application le 15 juin 20155
+Champ d’application le 3 avril 20195
 Etats parties
 
 Ratification
@@ -401,6 +401,7 @@ Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche*
 Bélarus
@@ -416,9 +417,11 @@ Chine*
 Hong Kong a
 Chypre
 Colombie
+Corée (Nord)
 Corée (Sud)*
 Cuba
 Danemark*
+El Salvador
 Emirats arabes unis
 Equateur
 Espagne
@@ -429,9 +432,6 @@ Finlande*
 France
 Gabon
 Grèce
-Hongrie
-Inde
-Indonésie
 
 14 décembre
 23 septembre
@@ -440,6 +440,7 @@ Indonésie
 26 décembre
 17 décembre
 14 novembre
+28 mars
 20 janvier
 10 janvier
 27 décembre
@@ -455,9 +456,11 @@ Indonésie
 3 juin
 15 mai
 2 juillet
+24 février
 14 janvier
 25 novembre
 1er avril
+5 juillet
 4 octobre
 17 août
 2 janvier
@@ -468,9 +471,6 @@ Indonésie
 31 décembre
 5 février
 27 avril
-27 décembre
-9 juillet
-18 juin
 
 5
 
@@ -485,6 +485,7 @@ Entrée en vigueur
 1988 S
 1976 A
 1986
+2018 A
 1975 A
 1980
 1973
@@ -500,9 +501,11 @@ Entrée en vigueur
 1997
 1973
 2014
+2016 A
 1980
 1982 A
 1977
+2016
 2000 A
 1972
 1980
@@ -513,9 +516,6 @@ Entrée en vigueur
 1975 A
 1982 A
 1977
-1972
-1979 A
-1996 A
 
 14 décembre
 23 septembre
@@ -524,6 +524,7 @@ Entrée en vigueur
 1er novembre
 17 décembre
 14 novembre
+28 mars
 20 janvier
 10 janvier
 27 décembre
@@ -539,9 +540,11 @@ Entrée en vigueur
 1er juillet
 15 mai
 2 juillet
+24 février
 14 janvier
 25 novembre
 1er avril
+5 juillet
 4 octobre
 1er septembre
 2 janvier
@@ -552,9 +555,6 @@ Entrée en vigueur
 31 décembre
 5 février
 27 avril
-27 décembre
-9 juillet
-18 juin
 
 2011
 1976
@@ -563,6 +563,7 @@ Entrée en vigueur
 1981
 1976
 1986
+2018
 1975
 1980
 1973
@@ -578,9 +579,11 @@ Entrée en vigueur
 1997
 1973
 2014
+2016
 1980
 1982
 1977
+2016
 2000
 1972
 1980
@@ -591,12 +594,9 @@ Entrée en vigueur
 1975
 1982
 1977
-1972
-1979
-1996
 
-RO 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
-1996, 2005 2085, 2007 2055, 2012 431, 2015 2575.
+RO 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219,
+1990 1996, 2005 2085, 2007 2055, 2012 431, 2015 2575, 2019 1223.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -605,6 +605,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 Responsabilité internationale pour les dommages causés
 par des objets spatiaux. Conv.
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -612,8 +614,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Hongrie
+Inde
+Indonésie
 Iran
 Iraq
 Irlande*
@@ -635,6 +638,7 @@ Maroc
 Mexique
 Mongolie
 Monténégro
+Nicaragua
 Niger
 Nigéria
 Norvège
@@ -653,11 +657,10 @@ Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Pologne
-Qatar
-République dominicaine
-République tchèque
-Roumanie
 
+27 décembre
+9 juillet
+18 juin
 13 février
 4 octobre
 29 juin
@@ -679,11 +682,15 @@ Roumanie
 8 avril
 5 septembre
 9 janvier
+30 juin
 1er septembre
 21 décembre
 3 avril
 30 octobre
 
+1972
+1979 A
+1996 A
 1974
 1972 A
 1972
@@ -705,11 +712,15 @@ Roumanie
 1974
 1972
 2007 S
+2017
 1972
 2005 A
 1995
 1974
 
+27 décembre
+9 juillet
+18 juin
 13 février
 4 octobre
 1er septembre
@@ -731,11 +742,15 @@ Roumanie
 8 avril
 5 septembre
 3 juin
+30 juin
 1er septembre
 21 décembre
 3 avril
 30 octobre
 
+1972
+1979
+1996
 1974
 1972
 1972
@@ -757,6 +772,7 @@ Roumanie
 1974
 1972
 2006
+2017
 1972
 2005
 1995
@@ -798,42 +814,28 @@ Roumanie
 17 février
 6 novembre
 25 janvier
-11 janvier
-23 février
-24 septembre
-5 mars
 
 1981
 1981
 2002
 1973
-1974 A
-1973
-1993 S
-1980
 
 17 février
 17 février
 6 novembre
 25 janvier
-11 janvier
-23 février
-1er janvier
-5 mars
 
 1981
 1981
 2002
 1973
-1974
-1973
-1993
-1980
 11
 
 0.790.2
 
 Droit spatial
+
+Entrée en vigueur
 
 Etats parties
 
@@ -842,8 +844,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Qatar
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni*
 Anguilla
 Territoires sous
@@ -870,15 +874,31 @@ Uruguay
 Venezuela
 Zambie
 
+11 janvier
+23 février
+24 septembre
+5 mars
 9 octobre
 9 octobre
 
+1974 A
+1973
+1993 S
+1980
 1973
 1973 A
 
+11 janvier
+23 février
+1er janvier
+5 mars
 9 octobre
 9 octobre
 
+1974
+1973
+1993
+1980
 1973
 1973
 
@@ -904,7 +924,7 @@ Zambie
 1er août
 20 août
 
-1973 A
+1973
 1973
 1999 A
 1975
@@ -972,16 +992,14 @@ Zambie
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-a
-
-12
-
-Du 9 oct. 1973 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+Les réserves, déclarations et objections ne sont pas publiées au RO. Celles-ci peuvent être
+consultées à l’adresse du site Internet des Nations Unies https://treaties.un.org/ > Enregistrement et publication > Recueil des Traités des Nations Unies ou obtenues auprès de la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+a Du 9 oct. 1973 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 11 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+12
