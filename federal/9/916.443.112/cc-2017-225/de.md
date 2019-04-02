@@ -4,360 +4,162 @@ sr: "916.443.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/225"
 title: "Verordnung des BLV vom 10. April 2017 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20170707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-225-20170707-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20190403/de/xml/fedlex-data-admin-ch-eli-cc-2017-225-20190403-de-xml-2.xml"
+format: "akn"
 ---
 
 916.443.112
-Verordnung des BLV
-über Massnahmen zur Verhinderung der Einschleppung
-der Dermatitis nodularis (Lumpy skin disease) aus
-bestimmten Mitgliedstaaten der Europäischen Union
-vom 10. April 2017 (Stand am 7. Juli 2017)
+
+Verordnung des BLV <br>über Massnahmen zur Verhinderung der Einschleppung der *Dermatitis nodularis* (*Lumpy skin disease*) aus bestimmten Mitgliedstaaten der Europäischen Union
+
+vom 10. April 2017 (Stand am 3. April 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
-gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
-vom 1. Juli 19661
-und auf Artikel 5 Absatz 4 der Verordnung vom 18. November 20152 über
-die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit
-den EU-Mitgliedstaaten, Island und Norwegen,
+
+gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes <br>vom 1. Juli 1966[^1] <br>und auf Artikel 5 Absatz 4 der Verordnung vom 18. November 2015[^2] über <br>die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit <br>den EU-Mitgliedstaaten, Island und Norwegen,
+
 verordnet:
 
-Art. 1
+###### Art. 1 Zweck und Gegenstand
 
-Zweck und Gegenstand
+<sup>1</sup> Diese Verordnung soll die Einschleppung der *Dermatitis nodularis* (*Lumpy skin disease*) in die Schweiz verhindern.
 
-1 Diese Verordnung soll die Einschleppung der Dermatitis nodularis (Lumpy skin
+<sup>2</sup>
 
-disease) in die Schweiz verhindern.
-2 Sie regelt die Einfuhr aus bestimmten Mitgliedstaaten der Europäischen Union
+Sie regelt die Einfuhr aus bestimmten Mitgliedstaaten der Europäischen Union (EU):
 
-(EU):
-a.
+- a. von Rindern im Sinne von Artikel 2 Absatz 3 Buchstabe r der Tierschutzverordnung vom 23. April 2008[^3] und von Wildwiederkäuern;
+- b.
+  der folgenden Tierprodukte von Tieren nach Buchstabe a:
+  - 1. Häute und Felle sowie tierische Nebenprodukte,
+  - 2. Sperma, Eizellen und Embryonen,
+  - 3. Kolostrum, Milch und Milcherzeugnisse, bestimmt zur Verwendung als Tierfutter.
 
-von Rindern im Sinne von Artikel 2 Absatz 3 Buchstabe r der Tierschutzverordnung vom 23. April 20083 und von Wildwiederkäuern;
+###### Art. 2 Einfuhr von lebenden Tieren
 
-b.
+Die Einfuhr von Rindern und Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
 
-der folgenden Tierprodukte von Tieren nach Buchstabe a:
-1. Häute und Felle sowie tierische Nebenprodukte,
-2. Sperma, Eizellen und Embryonen,
-3. Kolostrum, Milch und Milcherzeugnisse, bestimmt zur Verwendung als
-Tierfutter.
+###### Art. 3 Einfuhr von Sperma, Eizellen und Embryonen
 
-Art. 2
+<sup>1</sup> Die Einfuhr von Sperma, Eizellen und Embryonen von Rindern und Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
 
-Einfuhr von lebenden Tieren
+<sup>2</sup>
 
-Die Einfuhr von Rindern und Wildwiederkäuern aus den Impf- und Sperrzonen nach
-dem Anhang ist verboten.
-Art. 3
+Erlaubt ist die Einfuhr von Sperma, Eizellen und Embryonen aus den Impfzonen, wenn:
 
-Einfuhr von Sperma, Eizellen und Embryonen
+- a. die Spendertiere entweder nach Absatz 3 gegen *Dermatitis nodularis* geimpft oder nach Absatz 4 nachweislich frei von *Dermatitis nodularis* sind;
+- b. die Spendertiere während mindestens 60 Tagen vor der Entnahme von Sperma, Eizellen oder Embryonen auf einer Tierhaltung nach Absatz 5 gehalten worden sind;
+- c. die Spendertiere 28 Tage vor und zum Zeitpunkt der Entnahme klinisch untersucht wurden und keine Symptome der *Dermatitis nodularis*gezeigt haben;
+- d. den Spendertieren am Tag der Entnahme, bei der Entnahme von Sperma zusätzlich alle 14 Tage während des gesamten Entnahmezeitraums, eine Blutprobe genommen wird und durch ein negatives Resultat mittels Polymerasekettenreaktion (PCR) nachgewiesen wurde, dass die Tiere erregerfrei sind;
+- e. durch ein negatives PCR-Resultat nachgewiesen wurde, dass das Sperma erregerfrei ist;
+- f. die Spendertiere alle weiteren Gesundheitsgarantien erfüllen, die gemäss einer Risikobewertung der zuständigen Behörde des Ausfuhrstaates nötig sind, um eine Ausbreitung der *Dermatitis nodularis* zu verhindern;
+- g. die zuständige Behörde des Ausfuhrstaates ein Impfprogramm gegen *Dermatitis nodularis*gemäss den Bedingungen in Anhang II des Durchführungsbeschlusses (EU) 2016/2008[^4] durchgeführt und abgeschlossen hat;
+- h.[^5] die Sendung von einer Gesundheitsbescheinigung begleitet wird, die folgenden Hinweis enthält:
+- «Das Sperma, die Eizellen und/oder Embryonen (Zutreffendes angeben) entspricht/entsprechen Artikel 7 Absatz 3 des Durchführungsbeschlusses (EU) 2016/2008 der Kommission mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
 
-1 Die Einfuhr von Sperma, Eizellen und Embryonen von Rindern und Wildwieder-
+<sup>3</sup> Die erste Impfung muss mindestens 60 Tage vor der Entnahme des Spermas, der Eizellen oder der Embryonen und weitere Impfungen müssen gemäss Angaben des Impfstoffherstellers erfolgt sein.
 
-käuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
+<sup>4</sup> Am Tag der Entnahme und 28 Tage später müssen zwei serologische Tests zum Nachweis von spezifischen Antikörpern durchgeführt werden. Die Tiere gelten als frei von *Dermatitis nodularis*, wenn beide Testresultate negativ sind.
 
-AS 2017 2429
-1
-SR 916.40
-2
-SR 916.443.11
-3
-SR 455.1
+<sup>5</sup> In einem Umkreis von 20 km um die Tierhaltungen darf während mindestens 3 Monaten vor der Entnahme kein Ausbruch von *Dermatitis nodularis* festgestellt worden sein. Trat die Krankheit zu einem früheren Zeitpunkt in diesem Umkreis auf, so müssen alle empfänglichen Tiere getötet und entsorgt worden sein.
 
-1
+<sup>6</sup> Die Risikobewertung nach Absatz 2 Buchstabe f muss vor Versendung des Spermas, der Eizellen oder der Embryonen von allen Durchfuhrstaaten sowie dem BLV genehmigt worden sein.
 
-916.443.112
+###### Art. 4 Einfuhr von Häuten und Fellen: Grundsatz
 
-Landwirtschaftliche Produktion
+Die Einfuhr von Häuten und Fellen von Rindern und Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten. Erlaubt ist die Einfuhr nach den Artikeln 5 und 6.
 
-2 Erlaubt ist die Einfuhr von Sperma, Eizellen und Embryonen aus den Impfzonen,
+###### Art. 5 Einfuhr von behandelten Häuten und Fellen
 
-wenn:
-a.
+Die Einfuhr von behandelten Häuten und Fellen aus den Impf- und Sperrzonen nach dem Anhang ist erlaubt, wenn:
 
-die Spendertiere entweder nach Absatz 3 gegen Dermatitis nodularis geimpft oder nach Absatz 4 nachweislich frei von Dermatitis nodularis sind;
+- a. sie von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach der Richtlinie 92/119/EWG[^6] betreffend *Dermatitis nodularis* unterliegen;
+- b.
+  sie eine der folgenden Behandlungen erfahren haben:
+  - 1. eine Behandlung nach Anhang I Nummer 28 Buchstabe b, c, d oder e der Verordnung (EU) Nr. 142/2011[^7], oder
+  - 2. eine Behandlung nach Anhang III Abschnitt XIV Kapitel I Nummer 4 Buchstabe b Ziffer ii der Verordnung (EG) Nr. 853/2004[^8]; und
+- c. alle erforderlichen Vorsichtsmassnahmen getroffen wurden, um eine Rekontamination der Häute und Felle mit Krankheitserregern nach der Behandlung zu verhindern.
 
-b.
+###### Art. 6 Einfuhr von unbehandelten Häuten und Fellen
 
-die Spendertiere während mindestens 60 Tagen vor der Entnahme von
-Sperma, Eizellen oder Embryonen auf einer Tierhaltung nach Absatz 5 gehalten worden sind;
+<sup>1</sup>
 
-c.
+Die Einfuhr von unbehandelten Häuten und Fellen aus den Impf- und Sperrzonen nach dem Anhang ist erlaubt, wenn sie:
 
-die Spendertiere 28 Tage vor und zum Zeitpunkt der Entnahme klinisch untersucht wurden und keine Symptome der Dermatitis nodularis gezeigt haben;
+- a. von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach der Richtlinie 92/119/EWG[^9] betreffend *Dermatitis nodularis*unterliegen;
+- b. im Kanalisierungsverfahren nach den Artikeln 11 und 12 des Durchführungsbeschlusses (EU) 2016/2008[^10] transportiert werden;
+- c. alle Gesundheitsgarantien erfüllen, die gemäss einer Risikobewertung der zuständigen Behörde des Ausfuhrstaates nötig sind, um eine Ausbreitung der *Dermatitis nodularis* zu verhindern.
 
-d.
+<sup>2</sup> Der Transport im Kanalisierungsverfahren muss unter der koordinierten Aufsicht der zuständigen Behörden des Ausfuhrstaates, aller Durchfuhrstaaten sowie des BLV erfolgen und durch eine amtliche Tierärztin oder einen amtlichen Tierarzt im Zielkanton abgefertigt werden.
 
-den Spendertieren am Tag der Entnahme, bei der Entnahme von Sperma zusätzlich alle 14 Tage während des gesamten Entnahmezeitraums, eine Blutprobe genommen wird und durch ein negatives Resultat mittels Polymerasekettenreaktion (PCR) nachgewiesen wurde, dass die Tiere erregerfrei sind;
+<sup>3</sup> Die Risikobewertung nach Absatz 1 Buchstabe c muss vor Versendung der Häute und Felle von allen Durchfuhrstaaten sowie dem BLV genehmigt worden sein.
 
-e.
+###### Art. 7 Einfuhr von Kolostrum, Milch und Milcherzeugnissen
 
-durch ein negatives PCR-Resultat nachgewiesen wurde, dass das Sperma
-erregerfrei ist;
+<sup>1</sup> Die Einfuhr von Kolostrum, Milch und Milcherzeugnissen von Rindern und Wildwiederkäuern aus den Sperrzonen nach dem Anhang ist verboten, wenn sie zur Verwendung als Tierfutter bestimmt sind.
 
-f.
+<sup>2</sup>
 
-die Spendertiere alle weiteren Gesundheitsgarantien erfüllen, die gemäss einer Risikobewertung der zuständigen Behörde des Ausfuhrstaates nötig sind,
-um eine Ausbreitung der Dermatitis nodularis zu verhindern;
+Die Einfuhr von Kolostrum, Milch und Milcherzeugnissen nach Absatz 1 ist erlaubt, wenn:
 
-g.
+- a. sie eine Behandlung nach Anhang IX Teil A Nummern 1.1–1.5 der Richtlinie 2003/85/EG[^11] erfahren haben;
+- b. die Sendung von einer Gesundheitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004[^12] begleitet wird, die folgenden Hinweis enthält:
+- «Das Kolostrum, die Milch oder die Milcherzeugnisse entspricht/entsprechen Artikel 10 des Durchführungsbeschlusses (EU) 2016/2008 der Kommission mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
 
-die zuständige Behörde des Ausfuhrstaates ein Impfprogramm gegen Dermatitis nodularis gemäss den Bedingungen in Anhang II des Durchführungsbeschlusses (EU) 2016/20084 durchgeführt und abgeschlossen hat;
+###### Art. 8 Einfuhr von tierischen Nebenprodukten
 
-h.5 die Sendung von einer Gesundheitsbescheinigung begleitet wird, die folgenden Hinweis enthält:
-«Das Sperma, die Eizellen und/oder Embryonen (Zutreffendes angeben) entspricht/entsprechen Artikel 7 Absatz 3 des Durchführungsbeschlusses
-(EU) 2016/2008 der Kommission mit tierseuchenrechtlichen Massnahmen
-zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
-3 Die erste Impfung muss mindestens 60 Tage vor der Entnahme des Spermas, der
+<sup>1</sup> Die Einfuhr von unverarbeiteten tierischen Nebenprodukten von Rindern und Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
 
-Eizellen oder der Embryonen und weitere Impfungen müssen gemäss Angaben des
-Impfstoffherstellers erfolgt sein.
-4 Am Tag der Entnahme und 28 Tage später müssen zwei serologische Tests zum
+<sup>2</sup> Für die Einfuhr von verarbeiteten tierischen Nebenprodukten von Rindern und Wildwiederkäuern aus den Sperrzonen nach dem Anhang gilt die Verordnung des EDI vom 18. November 2015[^13] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen.
 
-Nachweis von spezifischen Antikörpern durchgeführt werden. Die Tiere gelten als
-frei von Dermatitis nodularis, wenn beide Testresultate negativ sind.
-5 In einem Umkreis von 20 km um die Tierhaltungen darf während mindestens
+###### Art. 9 Aufhebung eines anderen Erlasses
 
-3 Monaten vor der Entnahme kein Ausbruch von Dermatitis nodularis festgestellt
-4
+Die Verordnung des BLV vom 20. Juli 2016[^14] über Massnahmen zur Verhinderung der Einschleppung der *Dermatitis nodularis*(*Lumpy skin disease*) aus Bulgarien und Griechenland wird aufgehoben.
 
-5
-
-2
-
-Durchführungsbeschluss (EU) 2016/2008 der Kommission vom 15. November 2016
-mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in
-bestimmten Mitgliedstaaten, Fassung gemäss ABl. L 310 vom 17.11.2016, S. 51.
-Fassung gemäss Ziff. I der V des BLV vom 5. Juli 2017, in Kraft seit 7. Juli 2017
-(AS 2017 3677).
-
-Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis
-(Lumpy skin disease) aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.112
-
-worden sein. Trat die Krankheit zu einem früheren Zeitpunkt in diesem Umkreis auf,
-so müssen alle empfänglichen Tiere getötet und entsorgt worden sein.
-6 Die Risikobewertung nach Absatz 2 Buchstabe f muss vor Versendung des Sper-
-
-mas, der Eizellen oder der Embryonen von allen Durchfuhrstaaten sowie dem BLV
-genehmigt worden sein.
-Art. 4
-
-Einfuhr von Häuten und Fellen: Grundsatz
-
-Die Einfuhr von Häuten und Fellen von Rindern und Wildwiederkäuern aus den
-Impf- und Sperrzonen nach dem Anhang ist verboten. Erlaubt ist die Einfuhr nach
-den Artikeln 5 und 6.
-Art. 5
-
-Einfuhr von behandelten Häuten und Fellen
-
-Die Einfuhr von behandelten Häuten und Fellen aus den Impf- und Sperrzonen nach
-dem Anhang ist erlaubt, wenn:
-
-6
-
-7
-
-8
-
-a.
-
-sie von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
-der Richtlinie 92/119/EWG6 betreffend Dermatitis nodularis unterliegen;
-
-b.
-
-sie eine der folgenden Behandlungen erfahren haben:
-1. eine Behandlung nach Anhang I Nummer 28 Buchstabe b, c, d oder e
-der Verordnung (EU) Nr. 142/20117, oder
-2. eine Behandlung nach Anhang III Abschnitt XIV Kapitel I Nummer 4
-Buchstabe b Ziffer ii der Verordnung (EG) Nr. 853/20048; und
-
-c.
-
-alle erforderlichen Vorsichtsmassnahmen getroffen wurden, um eine Rekontamination der Häute und Felle mit Krankheitserregern nach der Behandlung
-zu verhindern.
-
-Richtlinie 92/119/EWG des Rates vom 17. Dezember 1992 mit allgemeinen Gemeinschaftsmassnahmen zur Bekämpfung bestimmter Tierseuchen sowie besonderen Massnahmen bezüglich der vesikulären Schweinekrankheit, ABl. L 62 vom 15.3.1993, S. 69;
-zuletzt geändert durch Entscheidung 2009/470/EG, ABl. L 155 vom 18.6.2009, S. 30.
-Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
-der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
-und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
-2017/172, ABl. L 28 vom 2.2.2017, S. 1.
-Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom
-29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 56; zuletzt geändert durch Verordnung (EU)
-2017/185, ABl. L 29 vom 3.2.2017, S. 21.
-
-3
-
-916.443.112
-Art. 6
-
-Landwirtschaftliche Produktion
-
-Einfuhr von unbehandelten Häuten und Fellen
-
-1 Die Einfuhr von unbehandelten Häuten und Fellen aus den Impf- und Sperrzonen
-
-nach dem Anhang ist erlaubt, wenn sie:
-a.
-
-von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
-der Richtlinie 92/119/EWG9 betreffend Dermatitis nodularis unterliegen;
-
-b.
-
-im Kanalisierungsverfahren nach den Artikeln 11 und 12 des Durchführungsbeschlusses (EU) 2016/200810 transportiert werden;
-
-c.
-
-alle Gesundheitsgarantien erfüllen, die gemäss einer Risikobewertung der
-zuständigen Behörde des Ausfuhrstaates nötig sind, um eine Ausbreitung der
-Dermatitis nodularis zu verhindern.
-
-2 Der Transport im Kanalisierungsverfahren muss unter der koordinierten Aufsicht
-
-der zuständigen Behörden des Ausfuhrstaates, aller Durchfuhrstaaten sowie des
-BLV erfolgen und durch eine amtliche Tierärztin oder einen amtlichen Tierarzt im
-Zielkanton abgefertigt werden.
-3 Die Risikobewertung nach Absatz 1 Buchstabe c muss vor Versendung der Häute
-
-und Felle von allen Durchfuhrstaaten sowie dem BLV genehmigt worden sein.
-Art. 7
-
-Einfuhr von Kolostrum, Milch und Milcherzeugnissen
-
-1 Die
-
-Einfuhr von Kolostrum, Milch und Milcherzeugnissen von Rindern und
-Wildwiederkäuern aus den Sperrzonen nach dem Anhang ist verboten, wenn sie zur
-Verwendung als Tierfutter bestimmt sind.
-
-2 Die Einfuhr von Kolostrum, Milch und Milcherzeugnissen nach Absatz 1 ist er-
-
-laubt, wenn:
-a.
-
-sie eine Behandlung nach Anhang IX Teil A Nummern 1.1–1.5 der Richtlinie 2003/85/EG11 erfahren haben;
-
-b.
-
-die Sendung von einer Gesundheitsbescheinigung nach dem Anhang der
-Verordnung (EG) Nr. 599/200412 begleitet wird, die folgenden Hinweis enthält:
-«Das Kolostrum, die Milch oder die Milcherzeugnisse entspricht/entsprechen Artikel 10 des Durchführungsbeschlusses (EU) 2016/2008 der
-Kommission mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der
-Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
-
-9
-10
-11
-
-12
-
-4
-
-Siehe Fussnote zu Art. 5 Bst. a.
-Siehe Fussnote zu Art. 3 Abs. 2 Bst. g.
-Richtlinie 2003/85/EG des Rates vom 29. September 2003 über Massnahmen der Gemeinschaft zur Bekämpfung der Maul- und Klauenseuche, zur Aufhebung der Richtlinien
-85/511/EWG sowie der Entscheidungen 89/531/EWG und 91/665/EWG und zur Änderung der Richtlinie 92/46/EWG, ABl. L 306 vom 22.11.2003, S. 1; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2015/1358, ABl. L 209 vom 6.8.2015, S. 11.
-Verordnung (EG) Nr. 599/2004 der Kommission vom 30. März 2004 zur Festlegung
-einheitlicher Musterbescheinigungen und Kontrollberichte für den innergemeinschaftlichen Handel mit Tieren und Erzeugnissen tierischen Ursprungs, Fassung gemäss
-ABl. L 94 vom 31.3.2004, S. 44.
-
-Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis
-(Lumpy skin disease) aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-Art. 8
-
-916.443.112
-
-Einfuhr von tierischen Nebenprodukten
-
-1 Die
-
-Einfuhr von unverarbeiteten tierischen Nebenprodukten von Rindern und
-Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
-
-2 Für die Einfuhr von verarbeiteten tierischen Nebenprodukten von Rindern und
-
-Wildwiederkäuern aus den Sperrzonen nach dem Anhang gilt die Verordnung des
-EDI vom 18. November 201513 über die Ein-, Durch- und Ausfuhr von Tieren und
-Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen.
-Art. 9
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des BLV vom 20. Juli 201614 über Massnahmen zur Verhinderung
-der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus Bulgarien und
-Griechenland wird aufgehoben.
-Art. 10
-
-Inkrafttreten
+###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 12. April 2017 in Kraft.
 
-13
-14
+Anhang
 
-SR 916.443.111
-[AS 2016 2631 2811]
-
-5
-
-916.443.112
-
-Landwirtschaftliche Produktion
-
-Anhang15
 (Art. 2–8)
 
-Betroffene Mitgliedstaaten und Gebiete
-Die betroffenen EU-Mitgliedstaaten sowie die Impfzonen und die Sperrzonen sind
-in folgendem Durchführungsbeschluss festgelegt:
-EU-Grunderlass
+# Betroffene Mitgliedstaaten und Gebiete
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
+Die betroffenen EU-Mitgliedstaaten sowie die Impfzonen und die Sperrzonen sind in folgendem Durchführungsbeschluss festgelegt:
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2016/2008 der Kommission vom
-(EU) 2016/2008
-15. November 2016 mit tierseuchenrechtlichen Massnahmen zur
-Bekämpfung der Lumpy-Skin-Krankheit in bestimmten
-Mitgliedstaaten, ABl. L 310 vom 17.11.2016, S. 51, zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/1178, ABl. L 170, vom
-1.7.2017, S. 98.
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
+|---|---|
+| Durchführungsbeschluss (EU) 2016/2008 | Durchführungsbeschluss (EU) 2016/2008 der Kommission vom 15. November 2016 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten, ABl. L 310 vom 17.11.2016, S. 51, zuletzt geändert durch Durchführungsbeschluss (EU) 2019/81, ABl. L 18 vom 21.1.2019, S. 43. |
 
-1
+## 1 EU-Mitgliedstaaten, in denen Impfzonen festgelegt sind
 
-EU-Mitgliedstaaten, in denen Impfzonen festgelegt sind
+Die Impfzonen sind die Gebiete mit präventiver Impfung gegen Dermatitis nodularis, die in Anhang I Teil I des oben genannten Durchführungsbeschlusses festgelegt und als «Seuchenfreie Zonen mit Impfschutz» bezeichnet werden. Solche Gebiete sind in folgenden EU-Mitgliedstaaten festgelegt:
 
-Die Impfzonen sind die Gebiete mit präventiver Impfung gegen Dermatitis nodularis, die in Anhang I Teil I des oben genannten Durchführungsbeschlusses festgelegt
-und als «Seuchenfreie Zonen mit Impfschutz» bezeichnet werden. Solche Gebiete
-sind in folgenden EU-Mitgliedstaaten festgelegt:
 Bulgarien
-Kroatien
+
 Griechenland
 
-2
+## 2 EU-Mitgliedstaaten, in denen Sperrzonen festgelegt sind
 
-EU-Mitgliedstaaten, in denen Sperrzonen festgelegt sind
+Die Sperrzonen sind die von Dermatitis nodularis betroffenen Gebiete, die in Anhang I Teil II des oben genannten Durchführungsbeschlusses festgelegt und als «Befallszonen» bezeichnet werden. Solche Gebiete sind in folgenden EU-Mitgliedstaaten festgelegt:
 
-Die Sperrzonen sind die von Dermatitis nodularis betroffenen Gebiete, die in Anhang I Teil II des oben genannten Durchführungsbeschlusses festgelegt und
-als «Befallszonen» bezeichnet werden. Solche Gebiete sind in folgenden EU-Mitgliedstaaten festgelegt:
 Bulgarien
+
 Griechenland
 
-15
-
-6
-
-Fassung gemäss Ziff. II der V des BLV vom 5. Juli 2017, in Kraft seit 7. Juli 2017
-(AS 2017 3677).
+[^1]: SR 916.40
+[^2]: SR 916.443.11
+[^3]: SR 455.1
+[^4]: Durchführungsbeschluss (EU) 2016/2008 der Kommission vom 15. November 2016 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten, Fassung gemäss ABl. L 310 vom 17.11.2016, S. 51.
+[^5]: Fassung gemäss Ziff. I der V des BLV vom 5. Juli 2017, in Kraft seit 7. Juli 2017 (AS 2017 3677).
+[^6]: Richtlinie 92/119/EWG des Rates vom 17. Dezember 1992 mit allgemeinen Gemeinschaftsmassnahmen zur Bekämpfung bestimmter Tierseuchen sowie besonderen Massnahmen bezüglich der vesikulären Schweinekrankheit, ABl. L 62 vom 15.3.1993, S. 69; zuletzt geändert durch Entscheidung 2009/470/EG, ABl. L 155 vom 18.6.2009, S. 30.
+[^7]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2017/172, ABl. L 28 vom 2.2.2017, S. 1.
+[^8]: Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 56; zuletzt geändert durch Verordnung (EU) 2017/185, ABl. L 29 vom 3.2.2017, S. 21.
+[^9]: Siehe Fussnote zu Art. 5 Bst. a.
+[^10]: Siehe Fussnote zu Art. 3 Abs. 2 Bst. g.
+[^11]: Richtlinie 2003/85/EG des Rates vom 29. September 2003 über Massnahmen der Gemeinschaft zur Bekämpfung der Maul- und Klauenseuche, zur Aufhebung der Richtlinien 85/511/EWG sowie der Entscheidungen 89/531/EWG und 91/665/EWG und zur Änderung der Richtlinie 92/46/EWG, ABl. L 306 vom 22.11.2003, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/1358, ABl. L 209 vom 6.8.2015, S. 11.
+[^12]: Verordnung (EG) Nr. 599/2004 der Kommission vom 30. März 2004 zur Festlegung einheitlicher Musterbescheinigungen und Kontrollberichte für den innergemeinschaftlichen Handel mit Tieren und Erzeugnissen tierischen Ursprungs, Fassung gemäss ABl. L 94 vom 31.3.2004, S. 44.
+[^13]: SR 916.443.111
+[^14]: [AS 2016 2631 2811]
