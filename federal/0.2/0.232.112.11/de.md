@@ -4,21 +4,21 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2016-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20160324/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20160324-de-pdf-a.pdf"
+version: "2019-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20190404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20190404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.112.11
 
-Übersetzung1
+Übersetzung
 
 Markenrechtsvertrag von Singapur
 Abgeschlossen in Singapur am 27. März 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 24. März 2016)
+(Stand am 4. April 2019)
 
 Verzeichnis der Artikel
 Artikel
@@ -58,6 +58,9 @@ Artikel 26:
 Artikel 27:
 Artikel 28:
 Artikel 29:
+Artikel 30:
+Artikel 31:
+Artikel 32:
 
 Abkürzungen
 Marken, auf die der Vertrag Anwendung findet
@@ -90,27 +93,18 @@ Anwendung des TLT 1994 und dieses Vertrags
 Inkrafttreten; Tag des Wirksamwerdens der Ratifikation und
 des Beitritts
 Vorbehalte
-
-AS 2009 887
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-
-1
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
-Artikel 30:
-Artikel 31:
-Artikel 32:
-
 Kündigung des Vertrags
 Vertragssprachen; Unterzeichnung
 Depositar
 
+AS 2009 887
+
+1
+
+0.232.112.11
 Art. 1
+
+Gewerblicher Rechtsschutz
 
 Abkürzungen
 
@@ -136,11 +130,11 @@ vii) bedeutet «Markenregister» die von einem Amt geführte Sammlung von Daten,
 diese Daten gespeichert sind;
 viii) bedeutet «Verfahren vor dem Amt» Verfahrensschritte in Verfahren vor dem
 Amt in Bezug auf eine Anmeldung oder Eintragung;
-ix) bedeutet «Pariser Übereinkunft» die am 20. März 18832 in Paris unterzeichnete Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums
+ix) bedeutet «Pariser Übereinkunft» die am 20. März 18831 in Paris unterzeichnete Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums
 in ihrer revidierten und geänderten Fassung;
 x)
 
-bedeutet «Nizzaer Klassifikation» die durch das am 15. Juni 19573 in Nizza
+bedeutet «Nizzaer Klassifikation» die durch das am 15. Juni 19572 in Nizza
 unterzeichnete Abkommen von Nizza über die internationale Klassifikation
 von Waren und Dienstleistungen für die Eintragung von Marken in seiner
 revidierten und geänderten Fassung geschaffene Klassifikation;
@@ -149,9 +143,14 @@ xi) bedeutet «Lizenz» eine Lizenz für die Benutzung einer Marke nach dem
 Recht einer Vertragspartei;
 xii) bedeutet «Lizenznehmer» die Person, der eine Lizenz erteilt wird;
 xiii) bedeutet «Vertragspartei» jeden Staat oder jede zwischenstaatliche Organisation, die Vertragspartei dieses Vertrags ist;
-
+xiv) bedeutet «diplomatische Konferenz» die Einberufung der Vertragsparteien
+zum Zweck der Revision oder Änderung dieses Vertrags;
+xv) bedeutet «Versammlung» die Versammlung gemäss Artikel 23;
+xvi) ist eine Bezugnahme auf eine «Ratifikationsurkunde» auch als Bezugnahme
+auf Annahme- und Genehmigungsurkunden zu verstehen;
+xvii) bedeutet «Organisation» die Weltorganisation für geistiges Eigentum:
+1
 2
-3
 
 2
 
@@ -162,17 +161,11 @@ Markenrechtsvertrag von Singapur
 
 0.232.112.11
 
-xiv) bedeutet «diplomatische Konferenz» die Einberufung der Vertragsparteien
-zum Zweck der Revision oder Änderung dieses Vertrags;
-xv) bedeutet «Versammlung» die Versammlung gemäss Artikel 23;
-xvi) ist eine Bezugnahme auf eine «Ratifikationsurkunde» auch als Bezugnahme
-auf Annahme- und Genehmigungsurkunden zu verstehen;
-xvii) bedeutet «Organisation» die Weltorganisation für geistiges Eigentum:
 xviii) bedeutet «Internationales Büro» das Internationale Büro der Organisation;
 xix) bedeutet «Generaldirektor» den Generaldirektor der Organisation;
 xx) bedeutet «Ausführungsordnung» die in Artikel 22 genannte Ausführungsordnung dieses Vertrags;
 xxi) ist eine Bezugnahme auf einen «Artikel», einen «Absatz», einen «Buchstaben» oder eine «Ziffer» eines Artikels auch als Bezugnahme auf die entsprechende(n) Regel(n) der Ausführungsordnung zu verstehen;
-xxii) bedeutet «TLT 1994» den am 27. Oktober 19944 in Genf abgeschlossenen
+xxii) bedeutet «TLT 1994» den am 27. Oktober 19943 in Genf abgeschlossenen
 Markenrechtsvertrag.
 Art. 2
 
@@ -198,7 +191,7 @@ Anmeldung
 (1) [Angaben oder Bestandteile, die in der Anmeldung enthalten oder dieser beigefügt sind; Gebühr]
 a)
 
-4
+3
 
 Jede Vertragspartei kann verlangen, dass eine Anmeldung einige oder alle
 der folgenden Angaben oder Bestandteile enthält:
@@ -209,6 +202,10 @@ Angehöriger eines Staates ist, gegebenenfalls den Namen eines Staates,
 in dem der Anmelder seinen Wohnsitz hat, sowie gegebenenfalls den
 Namen eines Staates, in dem der Anmelder eine tatsächliche und nicht
 nur zum Schein bestehende gewerbliche oder Handelsniederlassung hat;
+iv) ist der Anmelder eine juristische Person, die Rechtsform dieser juristischen Person und den Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses Staates, nach deren Recht die juristische Person
+gegründet wurde;
+v) den Namen und die Anschrift des Vertreters, wenn der Anmelder einen
+Vertreter bestellt hat;
 
 SR 0.232.112.1
 
@@ -218,10 +215,6 @@ SR 0.232.112.1
 
 Gewerblicher Rechtsschutz
 
-iv) ist der Anmelder eine juristische Person, die Rechtsform dieser juristischen Person und den Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses Staates, nach deren Recht die juristische Person
-gegründet wurde;
-v) den Namen und die Anschrift des Vertreters, wenn der Anmelder einen
-Vertreter bestellt hat;
 vi) die Zustellungsanschrift, falls nach Artikel 4 Absatz 2 Buchstabe b eine
 solche Anschrift verlangt wird;
 vii) beabsichtigt der Anmelder, sich die Priorität einer früheren Anmeldung
@@ -251,16 +244,10 @@ Reihenfolge der Klassen der genannten Klassifikation;
 xvi) eine Erklärung über die beabsichtigte Benutzung der Marke entsprechend dem Recht der Vertragspartei.
 b)
 
-4
-
 Anstelle oder neben der unter Buchstabe a Ziffer xvi genannten Erklärung
 über die beabsichtigte Benutzung der Marke kann der Anmelder eine Erklärung über die tatsächliche Benutzung der Marke sowie einen diesbezüglichen Nachweis entsprechend dem Recht der Vertragspartei einreichen.
 
-Markenrechtsvertrag von Singapur
-
 c)
-
-0.232.112.11
 
 Jede Vertragspartei kann verlangen, dass für die Anmeldung Gebühren an
 das Amt entrichtet werden.
@@ -268,6 +255,13 @@ das Amt entrichtet werden.
 (2) [Einzige Anmeldung für Waren und/oder Dienstleistungen in mehreren Klassen]
 Ein und dieselbe Anmeldung kann sich auf mehrere Waren und/oder Dienstleistungen beziehen, unabhängig davon, ob diese zu einer oder mehreren Klassen der
 Nizzaer Klassifikation gehören.
+
+4
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 (3) [Tatsächliche Benutzung] Jede Vertragspartei kann verlangen, dass in dem Fall,
 in dem eine Erklärung über die beabsichtigte Benutzung nach Absatz 1 Buchstabe a
 Ziffer xvi eingereicht worden ist, der Anmelder bei dem Amt innerhalb der in ihrem
@@ -310,18 +304,20 @@ dem Amt zugelassen ist;
 ii) als Zustellungsanschrift eine Anschrift in einem von der Vertragspartei
 angeordneten Gebiet angibt.
 
-5
-
-0.232.112.11
 b)
-
-Gewerblicher Rechtsschutz
 
 Handlungen hinsichtlich eines Verfahrens vor dem Amt durch oder betreffend den Vertreter, der die von der Vertragspartei nach Buchstabe a angewandten Erfordernisse erfüllt, haben die Wirkung einer Handlung des oder
 betreffend den Anmelder, Inhaber oder einer anderen beteiligten Person, die
 den Vertreter bestellt hat.
 
 (2) [Vertretungszwang; Zustellungsanschrift]
+
+5
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 a)
 
 Jede Vertragspartei kann verlangen, dass Anmelder, Inhaber oder andere beteiligte Personen, die in ihrem Gebiet weder einen Wohnsitz noch eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung haben, für Verfahren vor dem Amt einen Vertreter bestellen.
@@ -335,9 +331,6 @@ oder Handelsniederlassung haben, eine Zustellungsanschrift in dem Gebiet
 haben.
 
 (3) [Vollmacht]
-
-6
-
 a)
 
 Gestattet oder verlangt eine Vertragspartei, dass ein Anmelder, ein Inhaber
@@ -363,10 +356,6 @@ die Vertragspartei verlangen, dass die Vollmacht bei dem Amt innerhalb der
 von der Vertragspartei festgesetzten Frist, vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Mindestfrist, nachgereicht wird. Jede Vertragspartei kann vorsehen, dass die Mitteilung der genannten Person ohne
 Wirkung bleibt, wenn die Vollmacht nicht innerhalb der von der Vertragspartei festgesetzten Frist nachgereicht worden ist.
 
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 (4) [Bezugnahme auf die Vollmacht] Jede Vertragspartei kann verlangen, dass jede
 Mitteilung eines Vertreters an das Amt für die Zwecke eines Verfahrens vor dem
 Amt auf die Vollmacht Bezug nimmt, auf deren Grundlage der Vertreter tätig wird.
@@ -376,7 +365,13 @@ andere als die dort genannten Erfordernisse erfüllt werden.
 (6) [Nachweise] Jede Vertragspartei kann verlangen, dass dem Amt Nachweise
 vorgelegt werden, wenn das Amt begründeten Zweifel an der Glaubhaftigkeit von
 Angaben in einer der in den Absätzen 3 und 4 bezeichneten Mitteilungen hat.
+6
+
+Markenrechtsvertrag von Singapur
+
 Art. 5
+
+0.232.112.11
 
 Anmeldedatum
 
@@ -415,17 +410,17 @@ Eine Vertragspartei darf das unter Buchstabe a genannte Erfordernis nur
 dann anwenden, wenn sie es bereits zu dem Zeitpunkt angewendet hat, in
 dem sie Vertragspartei dieses Vertrags wurde.
 
-7
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (3) [Berichtigungen und Fristen] Die Modalitäten und Fristen für Berichtigungen
 nach den Absätzen 1 und 2 sind in der Ausführungsordnung festgelegt.
 (4) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen,
 dass für das Anmeldedatum andere als die in den Absätzen 1 und 2 genannten Erfordernisse erfüllt werden.
+
+7
+
+0.232.112.11
 Art. 6
+
+Gewerblicher Rechtsschutz
 
 Einzige Eintragung für Waren und/oder Dienstleistungen
 in mehreren Klassen
@@ -470,14 +465,7 @@ Verfahren getroffene Entscheidung
 
 mit der Massgabe, dass eine Vertragspartei die Möglichkeit der Teilung von Eintragungen ausschliessen kann, wenn nach ihrem Recht Dritte die Möglichkeit haben,
 der Eintragung einer Marke zu widersprechen, bevor die Marke eingetragen wird.
-
-8
-
-Markenrechtsvertrag von Singapur
-
 Art. 8
-
-0.232.112.11
 
 Mitteilungen
 
@@ -485,6 +473,13 @@ Mitteilungen
 Art der Übermittlung von Mitteilungen frei auswählen und entscheiden, ob sie
 Mitteilungen auf Papier, in elektronischer Form oder andere Formen der Mitteilungen akzeptiert.
 (2) [Sprache der Mitteilungen]
+
+8
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 a)
 
 Jede Vertragspartei kann verlangen, dass Mitteilungen in einer vom Amt zugelassenen Sprache erfolgen. Sofern das Amt mehr als eine Sprache zulässt,
@@ -526,16 +521,16 @@ einer Mitteilung, deren Inhalt einem in der Ausführungsordnung vorgesehenen
 Muster eines internationalen Formblatts entspricht.
 (6) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen,
 dass in Bezug auf die Absätze 1–5 andere als die in diesem Artikel genannten Erfordernisse erfüllt werden müssen.
-9
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (7) [Art der Mitteilungen an einen Vertreter] Dieser Artikel regelt nicht die Art der
 Mitteilung zwischen einem Anmelder, Inhaber oder einer anderen beteiligten Person
 und ihrem Vertreter.
+
+9
+
+0.232.112.11
 Art. 9
+
+Gewerblicher Rechtsschutz
 
 Klassifikation von Waren und/oder Dienstleistungen
 
@@ -560,9 +555,6 @@ Art. 10
 Änderungen des Namens oder der Anschrift
 
 (1) [Änderungen des Namens oder der Anschrift des Inhabers]
-
-10
-
 a)
 
 Tritt nicht in der Person des Inhabers, jedoch in seinem Namen und/oder
@@ -589,14 +581,16 @@ d)
 Ein einziger Antrag ist ausreichend, auch wenn die Änderung mehr als eine
 Eintragung betrifft; allerdings müssen die Eintragungsnummern aller betroffenen Eintragungen im Antrag angegeben sein.
 
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 (2) [Änderung des Namens oder der Anschrift des Anmelders] Absatz 1 gilt sinngemäss, wenn die Änderung eine oder mehrere Anmeldungen oder sowohl eine oder
 mehrere Anmeldungen als auch eine oder mehrere Eintragungen betrifft; allerdings
 muss, falls die Anmeldenummer einer betroffenen Anmeldung noch nicht erteilt
 oder dem Anmelder oder seinem Vertreter nicht bekannt ist, der Antrag die Anmeldung auf andere Weise bezeichnen, wie in der Ausführungsordnung vorgeschrieben.
+10
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 (3) [Änderung des Namens oder der Anschrift des Vertreters oder der Zustellungsanschrift] Absatz 1 gilt gegebenenfalls sinngemäss für Änderungen des Namens
 oder der Anschrift des Vertreters und gegebenenfalls für Änderungen der Zustellungsanschrift.
 (4) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen,
@@ -630,25 +624,24 @@ ii) ein Auszug aus dem Vertrag, aus dem die Änderung der Inhaberschaft
 ersichtlich ist und hinsichtlich dessen die notariell oder von einer anderen zuständigen Behörde beglaubigte Bestätigung verlangt werden
 kann, dass es sich um einen mit dem Vertrag übereinstimmenden Auszug handelt;
 iii) eine unbeglaubigte Bestätigung des Rechtsübergangs in der in der Ausführungsordnung vorgeschriebenen Form und mit dem dort vorgeschriebenen Inhalt, die sowohl vom Inhaber als auch vom neuen Inhaber unterschrieben ist;
+iv) ein unbeglaubigtes Dokument über den Rechtsübergang in der in der
+Ausführungsordnung vorgeschriebenen Form und mit dem dort vorgeschriebenen Inhalt, das sowohl vom Inhaber als auch vom neuen Inhaber unterschrieben ist.
 
-11
+c)
+
+Ergibt sich die Änderung der Inhaberschaft aus einem Unternehmenszusammenschluss, so kann jede Vertragspartei verlangen, dass diese Tatsache im
+Antrag angegeben ist und dass dem Antrag die Kopie eines von der zuständigen Behörde ausgestellten Dokuments beigefügt wird, aus dem der Zu11
 
 0.232.112.11
 
 Gewerblicher Rechtsschutz
 
-iv) ein unbeglaubigtes Dokument über den Rechtsübergang in der in der
-Ausführungsordnung vorgeschriebenen Form und mit dem dort vorgeschriebenen Inhalt, das sowohl vom Inhaber als auch vom neuen Inhaber unterschrieben ist.
-
-12
-
-c)
-
-Ergibt sich die Änderung der Inhaberschaft aus einem Unternehmenszusammenschluss, so kann jede Vertragspartei verlangen, dass diese Tatsache im
-Antrag angegeben ist und dass dem Antrag die Kopie eines von der zuständigen Behörde ausgestellten Dokuments beigefügt wird, aus dem der Zusammenschluss ersichtlich ist, wie z.B. die Kopie eines Auszugs aus dem
+sammenschluss ersichtlich ist, wie z.B. die Kopie eines Auszugs aus dem
 Handelsregister, und dass die Übereinstimmung der Kopie mit dem Original
 von der Behörde, die das Dokument ausgestellt hat, oder notariell oder von
 einer anderen zuständigen Behörde beglaubigt wird.
+
+12
 
 d)
 
@@ -679,13 +672,9 @@ des Staates, nach deren Recht diese juristische Person gegründet wurde;
 v) den Namen und die Anschrift des Vertreters, wenn der Inhaber einen
 Vertreter bestellt hat;
 vi) die Zustellungsanschrift des Inhabers, falls vorhanden;
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 vii) den Namen und die Anschrift des Vertreters, wenn der neue Inhaber einen Vertreter bestellt hat;
 viii) die Zustellungsanschrift, wenn der neue Inhaber nach Artikel 4 Absatz 2 Buchstabe b eine solche Anschrift haben muss.
+
 g)
 
 Jede Vertragspartei kann verlangen, dass für den Antrag eine Gebühr an das
@@ -697,7 +686,11 @@ Ein einziger Antrag ist ausreichend, auch wenn die Änderung mehr als eine
 Eintragung betrifft; allerdings müssen der Inhaber und der neue Inhaber für
 jede Eintragung dieselben sein und die Eintragungsnummern aller betroffenen Eintragungen im Antrag angegeben sein.
 
+Markenrechtsvertrag von Singapur
+
 i)
+
+0.232.112.11
 
 Betrifft die Änderung der Inhaberschaft nicht alle in der Eintragung des Inhabers aufgeführten Waren und/oder Dienstleistungen und gestattet das geltende Recht die Eintragung einer solchen Änderung, so nimmt das Amt eine
 gesonderte Eintragung für die Waren und/oder Dienstleistungen vor, für die
@@ -730,13 +723,7 @@ und die Vorlage eines entsprechenden Nachweises.
 Absatz 1 Buchstabe c oder e Anwendung findet, weiterer Nachweise bei dem Amt
 verlangen, wenn das Amt begründeten Zweifel an der Glaubhaftigkeit von Angaben
 im Antrag oder in einem in diesem Artikel genannten Dokument hat.
-
-13
-
-0.232.112.11
 Art. 12
-
-Gewerblicher Rechtsschutz
 
 Berichtigung eines Fehlers
 
@@ -755,8 +742,13 @@ Jede Vertragspartei kann folgende Angaben im Antrag verlangen:
 i) den Namen und die Anschrift des Inhabers;
 ii) den Namen und die Anschrift des Vertreters, wenn der Inhaber einen
 Vertreter bestellt hat;
-iii) die Zustellungsanschrift des Inhabers, falls vorhanden.
+13
 
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
+iii) die Zustellungsanschrift des Inhabers, falls vorhanden.
 c)
 
 Jede Vertragspartei kann verlangen, dass für den Antrag eine Gebühr an das
@@ -783,20 +775,15 @@ Amts wegen oder auf Antrag gebührenfrei.
 (6) [Nicht zu berichtigende Fehler] Die Vertragsparteien sind nicht verpflichtet, die
 Absätze 1, 2 und 5 auf Fehler anzuwenden, die nach ihrem Recht nicht berichtigt
 werden können.
-
-14
-
-Markenrechtsvertrag von Singapur
-
 Art. 13
-
-0.232.112.11
 
 Laufzeit und Verlängerung der Eintragung
 
 (1) [Angaben oder Bestandteile, die im Antrag auf Verlängerung enthalten oder
 diesem beigefügt sind; Gebühr]
 a)
+
+14
 
 Jede Vertragspartei kann verlangen, dass für die Verlängerung ein Antrag
 einzureichen ist, der einige oder alle der folgenden Angaben enthält:
@@ -810,7 +797,13 @@ Vertreter bestellt hat;
 vi) die Zustellungsanschrift des Inhabers, falls vorhanden;
 vii) lässt die Vertragspartei die Verlängerung einer Eintragung lediglich für
 einige der Waren und/oder Dienstleistungen zu, die im Markenregister
-eingetragen sind, und wird diese Verlängerung beantragt, die Bezeichnung der eingetragenen Waren und/oder Dienstleistungen, für welche
+eingetragen sind, und wird diese Verlängerung beantragt, die Bezeich-
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
+nung der eingetragenen Waren und/oder Dienstleistungen, für welche
 die Verlängerung beantragt wird, oder die Bezeichnung der Waren
 und/oder Dienstleistungen, für welche die Verlängerung nicht beantragt
 wird, zusammengefasst in Gruppen nach den Klassen der Nizzaer Klassifikation, wobei jeder Gruppe die Nummer der Klasse dieser Klassifikation vorangestellt wird, zu welcher die jeweilige Gruppe von Waren
@@ -819,7 +812,6 @@ Klassen der genannten Klassifikation;
 viii) lässt eine Vertragspartei zu, dass der Antrag auf Verlängerung von einer anderen Person als dem Inhaber oder seinem Vertreter eingereicht
 wird, und wird der Antrag von dieser Person eingereicht, den Namen
 und die Anschrift dieser Person.
-
 b)
 
 Jede Vertragspartei kann verlangen, dass für den Antrag auf Verlängerung
@@ -836,14 +828,7 @@ Jede Vertragspartei kann verlangen, dass innerhalb einer nach ihrem Recht
 festgesetzten Frist, vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Mindestfristen, der Antrag auf Verlängerung bei dem Amt eingereicht und die unter Buchstabe b genannte Gebühr an das Amt entrichtet
 wird.
 
-15
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
-(2) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen,
-dass in Bezug auf den Antrag auf Verlängerung andere als die in Absatz 1 und
+(2) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen, dass in Bezug auf den Antrag auf Verlängerung andere als die in Absatz 1 und
 Artikel 8 genannten Erfordernisse erfüllt werden. Insbesondere darf Folgendes nicht
 verlangt werden:
 i)
@@ -863,7 +848,12 @@ die in dem Antrag auf Verlängerung enthalten sind.
 (4) [Ausschluss der Sachprüfung] Die Ämter der Vertragsparteien dürfen zum
 Zweck einer Verlängerung die Eintragung nicht dem Grunde nach prüfen.
 (5) [Laufzeit] Die Laufzeit der ersten Eintragung und die Laufzeit jeder Verlängerung betragen zehn Jahre.
+15
+
+0.232.112.11
 Art. 14
+
+Gewerblicher Rechtsschutz
 
 Rechtsbehelfe bei Fristversäumnis
 
@@ -891,12 +881,6 @@ Wahl der Vertragspartei, das Versäumnis unbeabsichtigt war.
 (3) [Ausnahmen] Die Vertragsparteien sind nicht gehalten, in Bezug auf die Ausnahmen gemäss der Ausführungsordnung Rechtsbehelfe nach Absatz 2 vorzusehen.
 (4) [Gebühren] Jede Vertragspartei kann verlangen, dass für die Rechtsbehelfe nach
 den Absätzen 1 und 2 eine Gebühr entrichtet wird.
-16
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 (5) [Ausschluss anderer Erfordernisse] Die Vertragsparteien dürfen nicht verlangen,
 dass in Bezug auf die Rechtsbehelfe nach Absatz 2 andere als die in diesem Artikel
 und in Artikel 8 bezeichneten Erfordernisse erfüllt werden.
@@ -918,6 +902,13 @@ Antrag auf Eintragung einer Lizenz
 
 (1) [Erfordernisse betreffend den Antrag auf Eintragung] Soweit das Recht einer
 Vertragspartei die Eintragung einer Lizenz bei ihrem Amt vorsieht, kann die Vertragspartei verlangen, dass der Antrag auf Eintragung
+
+16
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 i)
 
 in Übereinstimmung mit den Erfordernissen der Ausführungsordnung gestellt wird;
@@ -945,11 +936,6 @@ b)
 
 Buchstabe a gilt unbeschadet der Verpflichtungen entsprechend dem Recht
 einer Vertragspartei zur Offenlegung von Informationen zu anderen Zwecken als zur Eintragung der Lizenz im Markenregister.
-17
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
 
 (5) [Nachweise] Jede Vertragspartei kann verlangen, dass dem Amt Nachweise
 vorgelegt werden, wenn das Amt begründeten Zweifel an der Glaubhaftigkeit von
@@ -972,6 +958,12 @@ in Übereinstimmung mit den Erfordernissen der Ausführungsordnung gestellt wird
 ii)
 
 von den seiner Stützung dienenden Dokumenten gemäss der Ausführungsordnung begleitet wird.
+
+17
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (2) [Andere Erfordernisse] Artikel 17 Absätze 2–6 gilt sinngemäss für Anträge auf
 Änderung oder Löschung der Eintragung einer Lizenz.
@@ -998,14 +990,7 @@ Soweit das Recht einer Vertragspartei einen Hinweis verlangt, dass die Marke unt
 einer Lizenz benutzt wird, beeinträchtigt die vollständige oder teilweise Nichtbefolgung dieses Erfordernisses weder die Gültigkeit der Eintragung der Marke, die
 Gegenstand der Lizenz ist, noch den Schutz der Marke noch die Anwendung von
 Artikel 19 Absatz 3.
-
-18
-
-Markenrechtsvertrag von Singapur
-
 Art. 21
-
-0.232.112.11
 
 Stellungnahme im Fall einer beabsichtigten Zurückweisung
 
@@ -1023,12 +1008,18 @@ Ausführungsordnung
 (1) [Inhalt]
 a)
 
+18
+
 Die diesem Vertrag beigefügte Ausführungsordnung enthält Regeln über
 i) Angelegenheiten, die in diesem Vertrag ausdrücklich als «in der Ausführungsordnung vorgeschrieben» genannt sind;
 ii) Einzelheiten, die für die Durchführung des Vertrags zweckdienlich
 sind;
-iii) verwaltungstechnische Erfordernisse, Angelegenheiten oder Verfahren.
 
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
+iii) verwaltungstechnische Erfordernisse, Angelegenheiten oder Verfahren.
 b)
 
 Die Ausführungsordnung enthält ferner Muster internationaler Formblätter.
@@ -1066,12 +1057,6 @@ Jede Vertragspartei ist in der Versammlung mit einem Delegierten vertreten,
 der durch Ersatzdelegierte, Berater und Sachverständige unterstützt werden
 kann. Jeder Delegierte vertritt nur eine Vertragspartei.
 
-19
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (2) [Aufgaben] Die Versammlung
 i)
 
@@ -1098,15 +1083,17 @@ Ausnahme der Beschlüsse zum eigenen Verfahren treten diese Beschlüsse
 erst in Kraft, wenn die nachfolgend festgelegten Bedingungen erfüllt sind.
 Das Internationale Büro teilt diese Beschlüsse den nicht vertretenen Staaten
 unter den Mitgliedern mit und ersucht sie, innerhalb einer Dreimonatsfrist ab
+19
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 der Mitteilung ihre Stimme oder ihre Enthaltung schriftlich abzugeben. Falls
 bei Ablauf der Frist die Zahl der Mitglieder, die ihre Stimme oder ihre Enthaltung in dieser Weise abgegeben haben, die Zahl der Mitglieder erreicht,
 die für das Quorum auf der eigentlichen Versammlung fehlte, treten die Beschlüsse in Kraft, sofern zu diesem Zeitpunkt die erforderliche Mehrheit
 noch vorliegt.
-
 (4) [Beschlussfassung in der Versammlung]
-
-20
-
 a)
 
 Die Versammlung bemüht sich, Beschlüsse im Konsens zu fassen.
@@ -1121,10 +1108,6 @@ ii) können die zwischenstaatlichen Organisationen unter den Vertragsparteien an
 wobei die Zahl der Stimmen der Zahl ihrer Mitgliedstaaten, die Vertragsparteien dieses Vertrags sind, entspricht. Zwischenstaatliche Organisationen dürfen sich nicht an der Abstimmung beteiligen, wenn einer
 ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt. Ausserdem dürfen sich zwischenstaatliche Organisationen nicht an der Abstimmung beteiligen, wenn ein Mitgliedstaat, der Vertragspartei dieses
 Vertrags ist, Mitgliedstaat einer anderen zwischenstaatlichen Organisation ist und wenn diese sich an der Abstimmung beteiligt.
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
 
 (5) [Mehrheitsverhältnisse]
 a)
@@ -1147,6 +1130,9 @@ Art. 24
 Internationales Büro
 
 (1) [Administrative Aufgaben]
+
+20
+
 a)
 
 Das Internationale Büro erfüllt die administrativen Aufgaben betreffend diesen Vertrag.
@@ -1156,6 +1142,10 @@ b)
 Das Internationale Büro bereitet insbesondere die Tagungen vor und stellt
 das Sekretariat für die Versammlung sowie für die von der Versammlung
 eingesetzten Sachverständigenausschüsse und Arbeitsgruppen.
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
 
 (2) [Andere Sitzungen als Tagungen der Versammlung] Der Generaldirektor beruft
 die von der Versammlung eingesetzten Ausschüsse und Arbeitsgruppen ein.
@@ -1188,13 +1178,7 @@ nehmen ohne Stimmrecht an den Beratungen der Revisionskonferenzen teil.
 
 (5) [Andere Aufgaben] Das Internationale Büro erfüllt alle weiteren Aufgaben, die
 ihm in Bezug auf diesen Vertrag zugewiesen sind.
-
-21
-
-0.232.112.11
 Art. 25
-
-Gewerblicher Rechtsschutz
 
 Revision oder Änderung
 
@@ -1222,6 +1206,12 @@ Mitgliedstaaten der zwischenstaatlichen Organisation Mitglieder der Organisation
 iii) jeder Mitgliedstaat der Organisation, für den Marken nur über das Amt eines
 anderen bezeichneten Staates, der Mitglied der Organisation ist, eingetragen
 werden können;
+21
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 iv) jeder Mitgliedstaat der Organisation, für den Marken nur über das von einer
 zwischenstaatlichen Organisation unterhaltene Amt, deren Mitglied dieser
 Staat ist, eingetragen werden können;
@@ -1244,13 +1234,6 @@ einer Ratifikations- oder Beitrittsurkunde ist
 i) bei einem in Absatz 1 Ziffer i genannten Staat der Tag, an dem die Urkunde des Staates hinterlegt wird;
 ii) bei einer zwischenstaatlichen Organisation der Tag, an dem die Urkunde dieser zwischenstaatlichen Organisation hinterlegt wird;
 iii) bei einem in Absatz 1 Ziffer iii genannten Staat der Tag, an dem folgende Bedingung erfüllt ist: die Urkunde dieses Staates und die Urkunde des anderen bezeichneten Staates sind hinterlegt;
-
-22
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 iv) bei einem in Absatz 1 Ziffer iv genannten Staat der nach Ziffer ii geltende Tag;
 v) bei einem Mitgliedstaat einer in Absatz 1 Ziffer v genannten Gruppe
 von Staaten der Tag, an dem die Urkunden sämtlicher Mitglieder der
@@ -1271,6 +1254,13 @@ Beitritts
 
 (1) [In Betracht zu ziehende Urkunden] Für die Zwecke dieses Artikels werden nur
 Ratifikations- oder Beitrittsurkunden in Betracht gezogen, die von den in Artikel 26
+
+22
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 Absatz 1 bezeichneten Rechtsträgern hinterlegt worden sind und deren Tag des
 Wirksamwerdens in Artikel 26 Absatz 3 vorgesehen ist.
 (2) [Inkrafttreten des Vertrags] Dieser Vertrag tritt drei Monate nach Hinterlegung
@@ -1286,12 +1276,6 @@ Vorbehalte
 und Absatz 2 Buchstabe a die Bestimmungen der Artikel 3 Absatz 1, 5, 7, 8 Absatz 5, 11 und 13 nicht auf verbundene Marken, Defensivmarken oder abgeleitete
 Marken Anwendung finden. In dem Vorbehalt sind die vorbezeichneten Bestimmungen anzugeben, auf die sich der Vorbehalt bezieht.
 (2) [Eintragung mehrerer Klassen] Jeder Staat oder jede zwischenstaatliche Organisation, deren Gesetzgebung zum Zeitpunkt der Annahme dieses Vertrags die Eintragung mehrerer Klassen für Waren und die Eintragung mehrerer Klassen für Dienstleistungen vorsieht, kann beim Beitritt zu diesem Vertrag in einem Vorbehalt erklären, dass die Bestimmungen von Artikel 6 nicht anwendbar sind.
-23
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (3) [Materielle Prüfung anlässlich der Verlängerung] Jeder Staat oder jede zwischenstaatliche Organisation kann in einem Vorbehalt erklären, dass ungeachtet des
 Artikels 13 Absatz 4 das Amt anlässlich der ersten Verlängerung einer Eintragung,
 die sich auf Dienstleistungen erstreckt, diese Eintragung dem Grunde nach prüfen
@@ -1309,6 +1293,12 @@ Verletzung der Marke, die Gegenstand der Lizenz ist, zu erhalten.
 zwischenstaatlichen Organisation, der oder die den Vorbehalt erklärt, in einer der
 Ratifikations- oder Beitrittsurkunde zu diesem Vertrag beigefügten Erklärung abzugeben.
 (6) [Rücknahme] Vorbehalte nach Absatz 1, 2, 3 oder 4 können jederzeit zurückgenommen werden.
+23
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 (7) [Ausschluss anderer Vorbehalte] Andere als die in den Absätzen 1, 2, 3 und 4
 gestatteten Vorbehalte zu diesem Vertrag sind nicht zulässig.
 Art. 30
@@ -1326,17 +1316,11 @@ Vertragssprachen; Unterzeichnung
 (1) [Urschriften; amtliche Fassungen]
 a)
 
-24
-
 Dieser Vertrag wird in einer Urschrift in arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Sprache unterzeichnet, wobei jeder
 Wortlaut gleichermassen verbindlich ist.
 
-Markenrechtsvertrag von Singapur
-
 b)
-
-0.232.112.11
 
 Eine amtliche Fassung in einer unter Buchstabe a nicht genannten Sprache,
 welche die Amtssprache dieser Vertragspartei ist, wird vom Generaldirektor
@@ -1351,11 +1335,11 @@ Depositar
 Der Generaldirektor ist Depositar dieses Vertrags.
 (Es folgen die Unterschriften)
 
-25
+24
+
+Markenrechtsvertrag von Singapur
 
 0.232.112.11
-
-Gewerblicher Rechtsschutz
 
 Ausführungsordnung
 Verzeichnis der Regeln
@@ -1396,8 +1380,6 @@ Formblatt Nr. 10:
 Formblatt Nr. 11:
 Formblatt Nr. 12:
 
-26
-
 Anmeldung zur Eintragung einer Marke
 Vollmacht
 Antrag auf Eintragung der Änderung(en) von Name(n) und/oder
@@ -1419,11 +1401,12 @@ Lizenzerklärung
 Erklärung zur Änderung einer Lizenz
 Erklärung zur Löschung einer Lizenz
 
-Markenrechtsvertrag von Singapur
-
-Regel 1
+25
 
 0.232.112.11
+Regel 1
+
+Gewerblicher Rechtsschutz
 
 Abkürzungen
 
@@ -1469,23 +1452,24 @@ Ist der Name eines Vertreters anzugeben, bei dem es sich um eine Kanzlei
 oder Kanzleigemeinschaft handelt, so erkennt jede Vertragspartei als Namensangabe die Bezeichnung an, welche die Kanzlei oder Kanzleigemeinschaft üblicherweise benutzt.
 
 (2) [Anschriften]
+
+26
+
 a)
 
 Ist die Anschrift einer Person anzugeben, so kann jede Vertragspartei verlangen, dass die Anschrift in einer Weise angegeben wird, die den üblichen Erfordernissen für eine schnelle Postzustellung an die angegebene Anschrift
 entspricht, und in jedem Fall die massgeblichen Verwaltungseinheiten, gegebenenfalls einschliesslich der Haus- oder Gebäudenummer, enthält.
 
-27
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 b)
 
 Erfolgt eine an das Amt einer Vertragspartei gerichtete Mitteilung im Namen von zwei oder mehr Personen mit unterschiedlichen Anschriften, so
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 kann die Vertragspartei verlangen, dass in der betreffenden Mitteilung eine
 einzige Anschrift als Anschrift für den Schriftwechsel angegeben wird.
-
 c)
 
 Die Angabe einer Anschrift kann eine Telefon- und eine Telefaxnummer
@@ -1504,7 +1488,7 @@ Anmeldungen.
 (4) [Zu benutzende Schrift] Jede Vertragspartei kann verlangen, dass die in den
 Absätzen 1–3 genannten Angaben in der von dem Amt benutzten Schrift gemacht
 werden.
-Regel 35
+Regel 34
 
 Einzelheiten zur Anmeldung
 
@@ -1521,9 +1505,7 @@ Farbe die Hauptbestandteile der Marke, die diese Farbe haben, angegeben werden.
 (3) [Anzahl der Wiedergaben]
 a)
 
-5
-
-28
+4
 
 Enthält die Anmeldung keine Erklärung dahin gehend, dass auf Wunsch des
 Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht
@@ -1531,21 +1513,20 @@ wird, so darf eine Vertragspartei nicht mehr als Folgendes verlangen:
 i) fünf Wiedergaben der Marke in Schwarzweiss, wenn nach dem Recht
 der Vertragspartei die Anmeldung keine Erklärung dahin gehend enthalten darf oder eine Erklärung dahin gehend nicht enthält, dass auf
 Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen einzutragen und zu veröffentlichen ist;
+ii) eine Wiedergabe der Marke in Schwarzweiss, wenn die Anmeldung eine Erklärung dahin gehend enthält, dass auf Wunsch des Anmelders die
 
 Bereinigt gemäss Änd. der Versammlung des Singapurer Verbands angenommen am
 29. Sept. 2010, in Kraft getreten am 1. Nov. 2011 (AS 2014 1365).
 
-Markenrechtsvertrag von Singapur
-
-ii)
-
-b)
+27
 
 0.232.112.11
 
-eine Wiedergabe der Marke in Schwarzweiss, wenn die Anmeldung eine Erklärung dahin gehend enthält, dass auf Wunsch des Anmelders die
+Gewerblicher Rechtsschutz
+
 Marke in den von dem Amt der Vertragspartei benutzten üblichen
 Schriftzeichen einzutragen und zu veröffentlichen ist.
+b)
 
 Enthält die Anmeldung eine Erklärung dahin gehend, dass auf Wunsch des
 Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht
@@ -1597,14 +1578,14 @@ vom Anmelder auch die Vorlage einer Beschreibung der Hologramm-Marke verlangen.
 (6) [Bewegungsmarke] Enthält die Anmeldung eine Erklärung dahin gehend, dass
 es sich bei der Marke um eine Bewegungsmarke handelt, so muss die Darstellung
 der Marke nach Wahl des Amtes aus einem Bild oder einer Reihe von bewegten
-29
+oder nicht bewegten Bildern bestehen, welche die Bewegung anschaulich darstellen.
+Ist das Amt der Auffassung, dass das eingereichte Bild beziehungsweise die einge28
+
+Markenrechtsvertrag von Singapur
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
-
-oder nicht bewegten Bildern bestehen, welche die Bewegung anschaulich darstellen.
-Ist das Amt der Auffassung, dass das eingereichte Bild beziehungsweise die eingereichten Bilder die Bewegung nicht anschaulich darstellen, so kann es die Vorlage
+reichten Bilder die Bewegung nicht anschaulich darstellen, so kann es die Vorlage
 weiterer Bilder verlangen. Das Amt kann vom Anmelder auch die Vorlage einer
 Beschreibung verlangen, in der die Bewegung erklärt wird.
 (7) [Farbmarke] Enthält die Anmeldung eine Erklärung dahin gehend, dass es sich
@@ -1642,14 +1623,14 @@ Sprache(n) verlangt werden.
 (13) [Frist für die Vorlage des Nachweises über die tatsächliche Benutzung der
 Marke] Die in Artikel 3 Absatz 3 genannte Frist darf nicht weniger als sechs Monate
 betragen, gerechnet ab dem Datum der Zulassung der Anmeldung durch das Amt der
-30
-
-Markenrechtsvertrag von Singapur
+Vertragspartei, bei dem die Anmeldung eingereicht wurde. Der Anmelder oder der
+Inhaber hat nach Massgabe der im Recht dieser Vertragspartei vorgesehenen Erfor29
 
 0.232.112.11
 
-Vertragspartei, bei dem die Anmeldung eingereicht wurde. Der Anmelder oder der
-Inhaber hat nach Massgabe der im Recht dieser Vertragspartei vorgesehenen Erfordernisse Anspruch auf Verlängerung dieser Frist um einen Zeitraum von jeweils
+Gewerblicher Rechtsschutz
+
+dernisse Anspruch auf Verlängerung dieser Frist um einen Zeitraum von jeweils
 mindestens sechs Monaten bis zu einer Gesamtverlängerung von mindestens zweieinhalb Jahren.
 Regel 4
 
@@ -1680,17 +1661,18 @@ nach und entrichtet er die verlangten besonderen Gebühren, so gilt als Anmelded
 die in Artikel 5 Absatz 2 Buchstabe a genannten erforderlichen Gebühren an das
 Amt entrichtet worden sind. Andernfalls wird die Anmeldung als nicht eingereicht
 betrachtet.
-
-31
-
-0.232.112.11
 Regel 6
-
-Gewerblicher Rechtsschutz
 
 Einzelheiten zu den Mitteilungen
 
 (1) [Begleitende Angaben zur Unterschrift bei Mitteilungen auf Papier] Jede Vertragspartei kann verlangen, dass der Unterschrift der natürlichen Person, die unterschreibt, Folgendes beigefügt wird:
+
+30
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 i)
 
 die Angabe des Familien- oder Hauptnamens und des Vor- oder Beinamens
@@ -1731,9 +1713,6 @@ auf der erhaltenen Mitteilung erscheint.
 (5) [Original von Mitteilungen auf Papier, die elektronisch übermittelt werden] Eine
 Vertragspartei, die vorsieht, dass Mitteilungen auf Papier elektronisch übermittelt
 werden, kann verlangen, dass die Originale solcher Mitteilungen
-
-32
-
 i)
 
 beim Amt mit einem Begleitschreiben, das die frühere Übermittlung bezeichnet, eingereicht werden und
@@ -1743,14 +1722,17 @@ ii)
 innerhalb einer Frist von mindestens einem Monat ab dem Tag eingereicht
 werden, an dem das Amt die Mitteilung auf elektronische Art erhalten hat.
 
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 (6) [Zertifizierung der Echtheit von Mitteilungen in elektronischer Form] Eine
 Vertragspartei, welche die Einreichung von Mitteilungen in elektronischer Form
 erlaubt, kann verlangen, dass die Echtheit solcher Mitteilungen durch ein elektronisches System für die Zertifizierung der Echtheit gemäss den Vorschriften dieser
 Vertragspartei zertifiziert wird.
+
+31
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 (7) [Eingangsdatum] Jede Vertragspartei kann die Umstände bestimmen, unter
 denen der Eingang eines Dokuments oder die Zahlung einer Gebühr als Eingang bei
 dem Amt oder Zahlung an das Amt gilt, wenn das Dokument oder die Zahlung
@@ -1798,13 +1780,7 @@ vergebenes Aktenzeichen.
 dass andere als die in Absatz 1 bezeichneten Erfordernisse erfüllt werden, um eine
 Anmeldung zu bezeichnen, deren Anmeldenummer noch nicht erteilt oder dem
 Anmelder oder seinem Vertreter nicht bekannt ist.
-
-33
-
-0.232.112.11
 Regel 8
-
-Gewerblicher Rechtsschutz
 
 Einzelheiten zur Laufzeit und zur Verlängerung
 
@@ -1812,6 +1788,12 @@ Für die Zwecke des Artikels 13 Absatz 1 Buchstabe c beginnt der Zeitraum, in de
 der Antrag auf Verlängerung gestellt und die Verlängerungsgebühr entrichtet werden kann, mindestens sechs Monate vor dem Tag, an dem die Verlängerung vorzunehmen ist, und endet frühestens sechs Monate nach diesem Tag. Wird der Antrag
 auf Verlängerung nach dem Tag gestellt, an dem die Verlängerung vorzunehmen
 war, und/oder wurden die Verlängerungsgebühren nach diesem Tag entrichtet, so
+32
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 kann jede Vertragspartei die Annahme des Antrags auf Verlängerung von der Zahlung einer Zuschlagsgebühr abhängig machen.
 Regel 9
 
@@ -1842,9 +1824,6 @@ wird innerhalb der gleichen Frist oder, soweit von der Vertragspartei vorgesehen
 
 (3) [Erfordernisse bezüglich der Wiedereinsetzung in die Rechte gemäss Artikel 14
 Absatz 2 Ziffer iii]
-
-34
-
 a)
 
 Eine Vertragspartei kann verlangen, dass der Antrag auf Wiedereinsetzung
@@ -1860,11 +1839,7 @@ einer angemessenen Frist eingereicht, deren Dauer von der Vertragspartei ab
 dem Zeitpunkt des Wegfallens der Ursache des Fristversäumnisses bestimmt
 wird. Die unterlassene Handlung wird innerhalb der gleichen Frist oder, soweit von der Vertragspartei vorgesehen, zusammen mit dem Antrag vorgenommen.
 
-Markenrechtsvertrag von Singapur
-
 c)
-
-0.232.112.11
 
 Eine Vertragspartei kann zur Erfüllung der Erfordernisse gemäss den Buchstaben a und b eine Höchstfrist von mindestens sechs Monaten ab dem Tag
 des Verstreichens der betroffenen Frist vorsehen.
@@ -1874,8 +1849,12 @@ Absatz 3 Bezug nimmt, handelt es sich um die Fälle eines Fristversäumnisses
 i)
 
 für die bereits ein Rechtsbehelf nach Artikel 14 Absatz 2 gewährt wurde;
+33
 
+0.232.112.11
 ii)
+
+Gewerblicher Rechtsschutz
 
 für die Einreichung eines Antrags auf einen Rechtsbehelf nach Artikel 14;
 
@@ -1900,6 +1879,8 @@ Erfordernisse für den Antrag auf Eintragung einer Lizenz oder auf
 (1) [Inhalt des Antrags]
 a)
 
+34
+
 Eine Vertragspartei kann verlangen, dass der Antrag auf Eintragung einer
 Lizenz nach Artikel 17 Absatz 1 einige oder alle der folgenden Angaben oder Bestandteile enthält:
 i) Name und Anschrift des Inhabers;
@@ -1915,16 +1896,15 @@ der Lizenznehmer seinen Wohnsitz oder eine tatsächliche und nicht nur
 zum Schein bestehende gewerbliche oder Handelsniederlassung hat;
 viii) ist der Inhaber oder der Lizenznehmer eine juristische Person, die
 Rechtsform dieser juristischen Person und der Staat sowie gegebenenfalls die Gebietseinheit innerhalb des Staates, nach deren Recht die juristische Person gegründet wurde;
-35
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 ix) die Eintragungsnummer der Marke, die Gegenstand der Lizenz ist;
 x) die Bezeichnungen der Waren und/oder Dienstleistungen, für welche
 die Lizenz erteilt wird, zusammengefasst nach Gruppen nach den Klassen der Nizzaer Klassifikation , wobei jeder Gruppe von Waren oder
 Dienstleistungen die Nummer der Klasse dieser Klassifikation vorangestellt wird, zu der die jeweilige Gruppe gehört, und zwar in der Reihenfolge der Klassen der genannten Klassifikation;
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 xi) ob es sich bei der Lizenz um eine ausschliessliche Lizenz, eine nicht
 ausschliessliche Lizenz oder eine Alleinlizenz handelt;
 xii) soweit anwendbar, dass die Lizenz nur einen Teil des von der Markeneintragung abgedeckten Gebiets betrifft, zusammen mit einer ausdrücklichen Angabe dieses Gebietsteils;
@@ -1955,29 +1935,32 @@ Lizenzvertrags ist, in einem von ihm unterschriebenen Dokument seine ausdrückli
 (3) [Die Änderung der Eintragung einer Lizenz stützende Dokumente]
 a)
 
-36
-
 Eine Vertragspartei kann verlangen, dass dem Antrag auf Änderung der Eintragung einer Lizenz, je nach Wahl der antragstellenden Partei, eines der
 folgenden Dokumente beigefügt wird:
 i) Dokumente zur Begründung der beantragten Änderung der Eintragung
 der Lizenz, oder
 ii) eine nicht beglaubigte Erklärung zur Änderung der Lizenz, deren Inhalt
-dem Formblatt zur Erklärung der Änderung der Lizenz in dieser Aus-
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
-führungsordnung entspricht und die sowohl vom Inhaber als auch vom
+dem Formblatt zur Erklärung der Änderung der Lizenz in dieser Ausführungsordnung entspricht und die sowohl vom Inhaber als auch vom
 Lizenznehmer unterschrieben ist.
+
 b)
 
 Jede Vertragspartei kann verlangen, dass ein Mitinhaber, der nicht Partei des
 Lizenzvertrags ist, in einem von ihm unterschriebenen Dokument seine ausdrückliche Zustimmung zur Änderung der Lizenz erteilt.
 
 (4) [Die Löschung der Eintragung einer Lizenz stützende Dokumente] Eine Vertragspartei kann verlangen, dass dem Antrag auf Löschung der Eintragung einer
+
+35
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 Lizenz, je nach Wahl der antragstellenden Partei, eines der folgenden Dokumente
 beigefügt wird:
+
+36
+
 i)
 
 Dokumente zur Begründung der beantragten Streichung der Eintragung der
@@ -1989,31 +1972,27 @@ eine nicht beglaubigte Erklärung zur Löschung der Lizenz, deren Inhalt dem
 Formblatt zur Erklärung der Löschung der Lizenz in dieser Ausführungsordnung entspricht und die sowohl vom Inhaber als auch vom Lizenznehmer
 unterschrieben ist.
 
-37
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
-Muster des Internationalen Formblatts Nr. 16
+Muster des Internationalen Formblatts Nr. 15
 
 Anmeldung zur Eintragung einer Marke
 vorgelegt bei dem Amt ____________________________________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Anmelders7: ____________________________________
-Aktenzeichen des Vertreters8: _____________________________________
+Aktenzeichen des Anmelders6: ____________________________________
+Aktenzeichen des Vertreters7: _____________________________________
 
 1.
 
 Antrag auf Eintragung
 Hiermit wird die Eintragung der in der vorliegenden Anmeldung wiedergegebenen Marke beantragt.
 
+5
 6
 7
-8
-
-38
 
 Fassung gemäss Änd. der Versammlung des Singapurer Verbands angenommen am
 9. Okt. 2012, in Kraft getreten am 9. Okt. 2012 (AS 2014 1365).
@@ -2022,18 +2001,22 @@ und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
 Hier kann das dem vorliegenden Antrag vom Anmelder zugewiesene Aktenzeichen
 und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
 
+37
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 1, Seite 2)
 2.
-2.1
 
 Anmelder
-Handelt es sich bei dem Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname9:
-b) deren Vor- oder Beiname(n)10:
+
+2.1
+
+Handelt es sich bei dem Anmelder um eine natürliche Person,8
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 2.2
 
@@ -2054,7 +2037,7 @@ E-Mail-Adresse:
 
 Staatsangehörigkeit (Staat):
 Wohnsitz (Staat):
-Niederlassung (Staat)11:
+Niederlassung (Staat)9:
 
 2.5
 
@@ -2069,12 +2052,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
  Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 2.1
-oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen12.
+oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen10.
 
-9
+8
 
-Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
-und/oder die vom Anmelder üblicherweise benutzten Namen.
 Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
 und/oder die vom Anmelder üblicherweise benutzten Namen.
 «Niederlassung» bezieht sich auf eine tatsächliche und nicht nur zum Schein bestehende
@@ -2082,15 +2063,14 @@ gewerbliche oder Handelsniederlassung.
 Sind mehrere Anmelder mit unterschiedlichen Anschriften auf dem Zusatzblatt angegeben und ist kein Vertreter bestellt, so ist die Anschrift für den Schriftwechsel auf dem
 Zusatzblatt zu unterstreichen.
 
+9
 10
-11
-12
 
-39
+38
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 1, Seite 3)
 3.
@@ -2126,7 +2106,7 @@ E-Mail-Adresse:
 3.2.2
 
  Die Vollmacht liegt dem Amt bereits vor.
-Laufende Nummer13: ____________
+Laufende Nummer11: ____________
 
 3.2.3
 
@@ -2142,13 +2122,11 @@ Laufende Nummer13: ____________
 
 4.
 
-Zustellungsanschrift14
+Zustellungsanschrift12
 
-13
+11
 
-14
-
-40
+12
 
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem Anmelder oder dem Vertreter noch nicht bekannt ist.
@@ -2159,9 +2137,11 @@ Anmelder handelt, keiner der Anmelder einen Wohnsitz oder eine tatsächliche und
 nur zum Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet der Vertragspartei hat, deren Amt das auf der ersten Seite der vorliegenden Anmeldung
 genannte Amt ist, es sei denn, dass unter Nummer 3 ein Vertreter angegeben ist.
 
-Markenrechtsvertrag von Singapur
+39
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 1, Seite 4)
 5.
@@ -2170,7 +2150,7 @@ Beanspruchung einer Priorität
 
 5.1
 
-Land (Amt) der Erstanmeldung15:
+Land (Amt) der Erstanmeldung13:
 
 5.2
 
@@ -2182,7 +2162,7 @@ Nummer der Erstanmeldung (falls vorhanden):
 
 5.4
 
-Die beglaubigte Kopie der Anmeldung, deren Priorität beansprucht wird16
+Die beglaubigte Kopie der Anmeldung, deren Priorität beansprucht wird14
 
 5.4.1
 
@@ -2214,18 +2194,20 @@ jeweiligen Waren und/oder Dienstleistungen anzugeben.
 
 6.
 
-Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)17
+Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)15
 
  Der Anmelder beansprucht hiermit folgende Priorität:
 
  Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
 Ursprungsbehörde) ist (sind) beigefügt.
 
+13
+
+14
+
 15
 
-16
-
-17
+40
 
 Wurde die Anmeldung, deren Priorität beansprucht wird, bei einem anderen als einem
 nationalen Amt eingereicht (z. B. OAPI, dem Benelux-Markenamt und dem Harmonisierungsamt für den Binnenmarkt [Marken, Muster und Modelle]), so ist der Name dieses
@@ -2237,13 +2219,11 @@ Original bestätigt.
 Diese Nummer ist auszufüllen, wenn der Anmelder bei Einreichung der Anmeldung
 Nachweise nach Artikel 6quinquies A(1) der Pariser Verbandsübereinkunft vorlegen möchte.
 
-41
+Markenrechtsvertrag von Singapur
 
 0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (Formblatt Nr. 1, Seite 5)
+
 7.
 
 Schutz aufgrund einer Zurschaustellung auf einer Ausstellung
@@ -2255,9 +2235,9 @@ Einzelheiten auf einem Zusatzblatt anzugeben.
 8.
 
 Darstellung der Marke
-(8 cm  8 cm)18
+(8 cm  8 cm)16
  Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
-benutzten üblichen Schriftzeichen einträgt und veröffentlicht19.
+benutzten üblichen Schriftzeichen einträgt und veröffentlicht17.
 
 8.1
 8.2
@@ -2266,18 +2246,16 @@ benutzten üblichen Schriftzeichen einträgt und veröffentlicht19.
 
 8.2.1
 
-Angabe der beanspruchten Farben20:
+Angabe der beanspruchten Farben18:
 
 8.2.2
 
 In dieser (diesen) Farbe(n) ausgeführte Hauptbestandteile der Marke:
 
+16
+17
+
 18
-19
-
-20
-
-42
 
 Die vorgesehene Fläche für die Abbildung der Marke ist ein Richtwert. Die Ämter können Abbildungen in einem grösseren Format gestatten.
 Dieser Wunsch ist unzulässig bei Marken, die bildliche Elemente enthalten oder aus
@@ -2287,9 +2265,11 @@ und veröffentlicht sie, wie sie in dem Quadrat dargestellt ist.
 Die Angabe der Farbe kann aus dem Namen oder dem Code de beanspruchte(n) Farbe(n)
 bestehen.
 
-Markenrechtsvertrag von Singapur
+41
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 1, Seite 6)
 9.
@@ -2303,16 +2283,16 @@ Es handelt sich um eine
 9.1.1
 
  dreidimensionale Marke.
- ……21 verschiedene Ansichten der Marke sind beigefügt.
+ ……19 verschiedene Ansichten der Marke sind beigefügt.
 
 9.1.2
 
  Hologramm-Marke
- ……22 verschiedene Ansichten der Marke sind beigefügt.
+ ……20 verschiedene Ansichten der Marke sind beigefügt.
 
 9.1.3
 
- Bewegungsmarke23
+ Bewegungsmarke21
  Beschreibung der Bewegung
 ____________________________________
  Zusätzliche Abbildungen der einzelnen Bewegungsschritte
@@ -2320,7 +2300,7 @@ ____________________________________
 9.1.4
 
  Farbmarke
- Bezeichnung der beanspruchten Farben24
+ Bezeichnung der beanspruchten Farben22
 ____________________________________
  Beschreibung wie die Farben die Ware kennzeichnen oder in
 Bezug auf die Dienstleistungen verwendet werden.
@@ -2333,13 +2313,15 @@ ____________________________________
  Angabe der Elemente für welche kein Schutz beansprucht wird.
 ____________________________________
 
+19
+
+20
+
 21
 
 22
 
-23
-
-24
+42
 
 Sind die verschiedenen Ansichten der Marke nicht in dem unter Nummer 8 vorgesehenen
 Quadrat enthalten, sondern beigefügt, so ist dieses Kästchen anzukreuzen und die Anzahl
@@ -2353,16 +2335,14 @@ Bewegung hervorgeht.
 Die Angabe der Farbe kann aus dem Namen oder dem Code de beanspruchte(n) Farbe(n)
 bestehen.
 
-43
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 1, Seite 7)
 9.1.6
 
- Akustische Marke25
+ Akustische Marke23
  Die Darstellung in Notenschrift wird eingereicht.
  Beschreibung des die Marke bildenden Klanges:
 ____________________________________
@@ -2371,15 +2351,15 @@ ____________________________________
 9.1.7
 
  Aus einem nicht sichtbaren Zeichen bestehende Marke, bei der es sich
-nicht um eine akustische Marke handelt26
+nicht um eine akustische Marke handelt24
 
 9.2
 
-……27 Wiedergabe(n) der Marke in Schwarzweiss ist (sind) beigefügt.
+……25 Wiedergabe(n) der Marke in Schwarzweiss ist (sind) beigefügt.
 
 9.3
 
-……28 Wiedergabe(n) der Marke in Farbe ist (sind) beigefügt.
+……26 Wiedergabe(n) der Marke in Farbe ist (sind) beigefügt.
 
 10.
 
@@ -2391,14 +2371,12 @@ Die Marke oder ein Teil der Marke wird wie folgt transliteriert:
 Übersetzung der Marke
 Die Marke oder ein Teil der Marke ist wie folgt übersetzt:
 
+23
+
+24
+
 25
-
 26
-
-27
-28
-
-44
 
 Die Darstellung der Marke muss nach Wahl des Amtes in Notenschrift, durch eine Beschreibung des die Marke bildenden Klanges, durch eine analoge oder digitale Aufnahme
 dieses Klanges oder durch eine Kombination dieser Elemente erfolgen.
@@ -2409,15 +2387,17 @@ Recht der Vertragspartei verlangen.
 Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
 Anzahl der Wiedergaben in Schwarzweiss und/oder in Farbe.
 
-Markenrechtsvertrag von Singapur
+43
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 1, Seite 8)
 12.
 
 Waren und/oder Dienstleistungen
-Namen der Waren und/oder Dienstleistungen29:
+Namen der Waren und/oder Dienstleistungen27:
  Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind die Namen der Waren und/oder Dienstleistungen
 auf einem Zusatzblatt anzugeben.
@@ -2439,7 +2419,7 @@ Benutzung; Nachweis über die tatsächliche Benutzung
 
 Erfordernisse bezüglich Sprachen
  Dieses Kästchen ist anzukreuzen, wenn ein Beiblatt über die Erfüllung
-der bei dem Amt geltenden Spracherfordernisse beigefügt ist30.
+der bei dem Amt geltenden Spracherfordernisse beigefügt ist28.
 
 15.
 
@@ -2471,9 +2451,11 @@ Datum der Unterschrift oder der Anbringung des Siegels:
 
 Unterschrift oder Siegel:
 
-29
+27
 
-30
+28
+
+44
 
 Gehören die Waren und/oder Dienstleistungen zu mehr als einer Klasse der Nizzaer
 Klassifikation, so müssen sie nach den Klassen dieser Klassifikation in Gruppen zusammengefasst werden. Die Nummer jeder Klasse muss angegeben werden, und die Waren
@@ -2482,13 +2464,11 @@ Nummer der Klasse in Gruppen zusammengefasst werden. Jede Gruppe von Waren- oder
 Dienstleistungen muss in der Reihenfolge der Klassen der Nizzaer Klassifikation angeordnet sein. Gehören alle Waren oder Dienstleistungen zu einer Klasse der Nizzaer Klassifikation, so muss die Nummer dieser Klasse angegeben werden.
 Dieses Kästchen ist nicht zu benutzen, wenn das Amt nicht mehr als eine Sprache zulässt.
 
-45
+Markenrechtsvertrag von Singapur
 
 0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (Formblatt Nr. 1, Seite 9)
+
 16.
 
 Gebühr(en)
@@ -2506,11 +2486,11 @@ Zahlungsweise:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-46
+45
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 2
 
@@ -2518,7 +2498,7 @@ Vollmacht
 für Verfahren vor dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen der Person, die den Vertreter bestellt:31 _____________________
+Aktenzeichen der Person, die den Vertreter bestellt:29 _____________________
 
 1.
 
@@ -2528,7 +2508,7 @@ zu seinem Vertreter.
 
 2.
 
-Name der Person, die den Vertreter bestellt32
+Name der Person, die den Vertreter bestellt30
 
 3.
 
@@ -2549,8 +2529,10 @@ Telefaxnummer(n):
 
 E-Mail-Adresse:
 
-31
-32
+29
+30
+
+46
 
 Hier kann das von der Person, die den Vertreter bestellt, der Vollmacht zugewiesene
 Aktenzeichen angegeben werden.
@@ -2559,11 +2541,9 @@ der Anmelder), so ist der Name dieses Anmelders anzugeben, wie er in der (den) A
 betreffenden Person um einen anderen Beteiligten als den Anmelder oder Inhaber, so ist
 der volle Name der Person oder der von dieser Person üblicherweise benutzte Name anzugeben.
 
-47
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 2, Seite 2)
 4.
@@ -2583,11 +2563,11 @@ Zusatzblatt angegebenen Ausnahmen.
 
 4.2.1
 
-die Anmeldung(en) betreffend folgende Marke(n):33
+die Anmeldung(en) betreffend folgende Marke(n):31
 
 4.2.2
 
-die Anmeldung(en) mit der (den) folgenden Anmeldenummer(n)34 sowie
+die Anmeldung(en) mit der (den) folgenden Anmeldenummer(n)32 sowie
 sämtliche sich daraus ergebende(n) Eintragung(en):
 
 4.2.3
@@ -2624,26 +2604,27 @@ ist, bei allen Handlungen als Vertreter aufzutreten; hier oder auf
 einem Zusatzblatt sind die Handlungen anzugeben, auf die sich die
 Vollmacht des Vertreters nicht erstreckt:
 
-33
-34
-
-48
+31
+32
 
 Diese Nummer ist auszufüllen, wenn die Vollmacht zusammen mit der (den) Anmeldung(en) bei dem Amt eingereicht wird.
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages, an
-dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung bei
-dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von seinem
-Vertreter zugewiesenes Aktenzeichen.
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
 
-Markenrechtsvertrag von Singapur
+47
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 2, Seite 3)
 6.
@@ -2668,11 +2649,11 @@ Unterschrift oder Siegel:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-49
+48
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 Muster des Internationalen Formblatts Nr. 3
 
@@ -2683,8 +2664,8 @@ Marken
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers und/oder des Anmelders:35 __________________
-Aktenzeichen des Vertreters:35 _____________________________________
+Aktenzeichen des Inhabers und/oder des Anmelders*: __________________
+Aktenzeichen des Vertreters*: _____________________________________
 
 1.
 
@@ -2704,7 +2685,7 @@ Eintragungsnummer(n):
 
 2.2
 
-Anmeldenummer(n):36
+Anmeldenummer(n):33
 
 2.3
 
@@ -2712,11 +2693,9 @@ Anmeldenummer(n):36
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
 
-35
+*
 
-36
-
-50
+33
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder vom Anmelder zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben
 werden.
@@ -2724,16 +2703,19 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Darstellung der Marke unter Angabe des Datums des Tages, an
-dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung bei
-dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von seinem
-Vertreter zugewiesenes Aktenzeichen.
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
+
+49
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 3, Seite 2)
 3.
@@ -2743,9 +2725,9 @@ Inhaber und/oder Anmelder
 3.1
 
 Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine
-natürliche Person,
-a) deren Familien- oder Hauptname:37
-b) deren Vor- oder Beiname(n):37
+natürliche Person,34
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 3.2
 
@@ -2789,26 +2771,26 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 4.3
 
-Laufende Nummer der Vollmacht:38
+Laufende Nummer der Vollmacht:35
 
 5.
 
 Zustellungsanschrift
 
-37
+34
 
-38
+35
+
+50
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber und/oder Anmelder
 oder dem Vertreter noch nicht bekannt ist.
 
-51
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 3, Seite 3)
 6.
@@ -2818,7 +2800,7 @@ Angabe der Änderung(en)
 6.1
 
 Zu ändernde Angaben:
-Geänderte Angaben:39
+Geänderte Angaben:36
 
 6.2
 
@@ -2874,16 +2856,16 @@ Zahlungsweise:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-39
-
-52
+36
 
 Hier sind der (die) geänderte(n) Name(n) und/oder die geänderte(n) Anschrift(en)
 anzugeben.
 
+51
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 4
 
@@ -2893,8 +2875,8 @@ Marken
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers und/oder des Anmelders:40 ____________________
-Aktenzeichen des Vertreters:40 _______________________________________
+Aktenzeichen des Inhabers und/oder des Anmelders*: _____________________
+Aktenzeichen des Vertreters*: _______________________________________
 
 1.
 
@@ -2914,7 +2896,7 @@ Eintragungsnummer(n):
 
 2.2
 
-Anmeldenummer(n):41
+Anmeldenummer(n):37
 
 2.3
 
@@ -2922,9 +2904,11 @@ Anmeldenummer(n):41
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
 
-40
+*
 
-41
+37
+
+52
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder vom Anmelder zugewiesene Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben
 werden.
@@ -2932,18 +2916,17 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Darstellung der Marke unter Angabe des Datums des Tages, an
-dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung bei
-dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von seinem
-Vertreter zugewiesenes Aktenzeichen.
-
-53
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 4, Seite 2)
 3.
@@ -3006,11 +2989,11 @@ Original beglaubigt ist.
 
  ein Dokument über den Rechtsübergang.
 
-54
+53
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 4, Seite 3)
  Die Änderung der Inhaberschaft ergibt sich aus einem Unternehmenszusammenschluss.
@@ -3043,9 +3026,9 @@ Inhaber und/oder Anmelder
 
 5.1
 
-Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname:42
-b) deren Vor- oder Beiname(n):42
+Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine natürliche Person,38
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 5.2
 
@@ -3063,20 +3046,21 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 5.4
 
-42
+38
+
+54
 
  Dieses Kästchen ist anzukreuzen, wenn sich die Änderung auf mehr als
 einen Inhaber und/oder Anmelder auswirkt; in diesem Fall sind sie auf
 einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter
 den Nummern 5.1 oder 5.2 und 5.3 genannten Angaben zu machen.
 
-Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
-
-55
+Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen
+Namen, auf die sich der vorliegende Antrag bezieht.
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 4, Seite 4)
 5.5
@@ -3108,7 +3092,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 6.3
 
-Laufende Nummer der Vollmacht:43
+Laufende Nummer der Vollmacht:39
 
 7.
 
@@ -3120,9 +3104,9 @@ Neue(r) Inhaber
 
 8.1
 
-Handelt es sich bei dem neuen Inhaber um eine natürliche Person,
-a) deren Familien- oder Hauptname:44
-b) deren Vor- oder Beiname(n):44
+Handelt es sich bei dem neuen Inhaber um eine natürliche Person,40
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 8.2
 
@@ -3143,25 +3127,28 @@ E-Mail-Adresse:
 
 Staatsangehörigkeit (Staat):
 Wohnsitz (Staat):
-Niederlassung (Staat):45
+Niederlassung (Staat):41
 
-43
+39
 
-44
-
-56
+40
+41
 
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber und/oder Anmelder
 oder dem Vertreter noch nicht bekannt ist.
 Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
 des neuen Inhabers oder die von dem neuen Inhaber üblicherweise benutzten Namen.
+«Niederlassung» bezieht sich auf eine tatsächliche und nicht nur zum Schein bestehende
+gewerbliche oder Handelsniederlassung.
+
+55
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
-(Formblatt Nr. 4, Seite 5)
+Formblatt Nr. 4, Seite 5)
 8.5
 
 Handelt es sich bei dem neuen Inhaber um eine juristische Person, so sind
@@ -3172,7 +3159,7 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
  Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 neuen Inhaber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 8.1
-oder 8.2, 8.3, 8.4 und 8.5 genannten Angaben zu machen.46
+oder 8.2, 8.3, 8.4 und 8.5 genannten Angaben zu machen.42
 
 8.6
 
@@ -3209,7 +3196,7 @@ E-Mail-Adresse:
 9.2.2
 
  Die Vollmacht liegt dem Amt bereits vor.
-Laufende Nummer _____ 47
+Laufende Nummer ______ 43
 
 9.2.3
 
@@ -3223,29 +3210,26 @@ Laufende Nummer _____ 47
 
  Eine Vollmacht ist nicht erforderlich.
 
-45
-46
+42
 
-47
+43
 
-«Niederlassung» bezieht sich auf eine tatsächliche und nicht nur zum Schein bestehende
-gewerbliche oder Handelsniederlassung.
+56
+
 Sind mehrere neue Inhaber mit unterschiedlichen Anschriften auf dem Zusatzblatt angegeben und ist ein Vertreter nicht bestellt, so ist die Anschrift für den Schriftwechsel auf
 dem Zusatzblatt zu unterstreichen.
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem neuen Inhaber oder dem
 Vertreter noch nicht bekannt ist.
 
-57
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 4, Seite 6)
 10.
 
-Zustellungsanschrift des neuen Inhabers48
+Zustellungsanschrift des neuen Inhabers44
 
 11.
 
@@ -3299,9 +3283,7 @@ Zahlungsweise:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-48
-
-58
+44
 
 Unter Nummer 10 ist eine Zustellungsanschrift anzugeben, wenn der neue Inhaber keinen
 Wohnsitz oder keine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder
@@ -3311,9 +3293,11 @@ nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet 
 Vertragspartei hat, deren Amt das auf der ersten Seite des vorliegenden Antrags genannte
 Amt ist, es sei denn, dass unter Nummer 9 ein Vertreter angegeben ist.
 
+57
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 5
 
@@ -3342,7 +3326,7 @@ Eintragungsnummer(n):
 
 2.2
 
-Anmeldenummer(n):49
+Anmeldenummer(n):45
 
 2.3
 
@@ -3360,23 +3344,24 @@ betroffen sind
  Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
 (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
-49
+45
+
+58
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Darstellung der Marke unter Angabe des Datums, an dem nach
-bestem Wissen des Übertragenden oder seines Vertreters die Anmeldung bei dem
-Amt eingegangen ist, und ein der Anmeldung vom Übertragenden oder von seinem
-Vertreter zugewiesenes Aktenzeichen.
-
-59
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 5, Seite 2)
 3.2
@@ -3404,9 +3389,9 @@ der unter Nummer 3.2 beschriebenen Weise zu machen.
 
 4.1
 
-Handelt es sich bei dem Übertragenden um eine natürliche Person,
-a) deren Familien- oder Hauptname:50
-b) deren Vor- oder Beiname(n):50
+Handelt es sich bei dem Übertragenden um eine natürliche Person,46
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 4.2
 
@@ -3425,9 +3410,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 4.4
 
-50
-
-60
+46
 
  Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Übertragenden handelt; in diesem Fall sind sie auf einem Zusatzblatt
@@ -3436,9 +3419,11 @@ oder 4.2 und 4.3 genannten Angaben zu machen.
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den) Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen Namen, auf die sich die vorliegende Bestätigung bezieht.
 
+59
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 5, Seite 3)
 5.
@@ -3448,8 +3433,8 @@ Erwerber
 5.1
 
 Handelt es sich bei dem Erwerber um eine natürliche Person,
-a) deren Familien- oder Hauptname:51
-b) deren Vor- oder Beiname(n):51
+a) deren Familien- oder Hauptname:47
+b) deren Vor- oder Beiname(n):47
 
 5.2
 
@@ -3515,16 +3500,16 @@ Unterschrift(en) oder Siegel:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-51
+47
+
+60
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die vollen Namen des
 Erwerbers oder die von dem Erwerber üblicherweise benutzten Namen.
 
-61
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 Muster des Internationalen Formblatts Nr. 6
 
@@ -3551,7 +3536,7 @@ Eintragungsnummer(n):
 
 2.2
 
-Anmeldenummer(n):52
+Anmeldenummer(n):48
 
 2.3
 
@@ -3569,23 +3554,24 @@ betroffen sind
  Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
 (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
-52
-
-62
+48
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Darstellung der Marke unter Angabe des Datums, an dem nach
-bestem Wissen des Übertragenden oder seines Vertreters die Anmeldung bei dem
-Amt eingegangen ist, und ein der Anmeldung vom Übertragenden oder von seinem
-Vertreter zugewiesenes Aktenzeichen.
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
+
+61
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 6, Seite 2)
 3.2
@@ -3613,9 +3599,9 @@ der unter Nummer 3.2 beschriebenen Weise zu machen.
 
 4.1
 
-Handelt es sich bei dem Übertragenden um eine natürliche Person,
-a) deren Familien- oder Hauptname:53
-b) deren Vor- oder Beiname(n):53
+Handelt es sich bei dem Übertragenden um eine natürliche Person,49
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 4.2
 
@@ -3645,13 +3631,15 @@ Erwerber
 
 5.1
 
-Handelt es sich bei dem Erwerber um eine natürliche Person,
-a) deren Familien- oder Hauptname:54
-b) deren Vor- oder Beiname(n):54
+Handelt es sich bei dem Erwerber um eine natürliche Person,50
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
-53
+49
 
-54
+50
+
+62
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den)
 Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen
@@ -3659,11 +3647,9 @@ Namen, auf die sich das vorliegende Dokument bezieht.
 Die unter den Buchstaben a und b anzugebenden Namen sind die vollen Namen des
 Erwerbers oder die von dem Erwerber üblicherweise benutzten Namen.
 
-63
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 6, Seite 3)
 5.2
@@ -3740,11 +3726,11 @@ Zusatzblätter, Beiblätter und Anlage
 Anzahl der Seiten der Anlage und die Anzahl etwaiger Zusatzblätter zu
 der Anlage sind anzugeben.
 
-64
+63
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Anlage des Formblatts Nr. 6
 
@@ -3796,11 +3782,11 @@ b)
 C. Übertragung der Klagebefugnis
  Der Erwerber hat das Recht, gegen bisherige Verletzungen zu klagen.
 
-65
+64
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Anlage des Formblatts Nr. 6, Seite 2)
 
@@ -3828,11 +3814,11 @@ b)
 
  Der Rechtsübergang wird mit folgendem Tag wirksam:
 
-66
+65
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 7
 
@@ -3842,8 +3828,8 @@ vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
 Aktenzeichen des Inhabers
-und/oder des Anmelders:55 ________________________________________
-Aktenzeichen des Vertreters:55 _____________________________________
+und/oder des Anmelders*: ________________________________________
+Aktenzeichen des Vertreters*: _____________________________________
 
 1.
 
@@ -3863,7 +3849,7 @@ Eintragungsnummer(n):
 
 2.2
 
-Anmeldenummer(n):56
+Anmeldenummer(n):51
 
 2.3
 
@@ -3871,8 +3857,10 @@ Anmeldenummer(n):56
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
 
-55
-56
+*
+51
+
+66
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder zugewiesene
 Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
@@ -3880,18 +3868,17 @@ Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist si
 Anmelder oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch Folgendes
 bezeichnet werden:
 i)
-durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen Anmeldenummer,
+durch Angabe der gegebenenfalls vom Amt vergebenen vorläufigen
+Anmeldenummer,
 ii) durch Vorlage einer Kopie der Anmeldung oder
-iii) durch Vorlage einer Darstellung der Marke unter Angabe des Datums, an dem nach
-bestem Wissen des Anmelders oder seines Vertreters die Anmeldung bei dem Amt
-eingegangen ist, und ein der Anmeldung vom Anmelder oder von seinem Vertreter
-zugewiesenes Aktenzeichen.
-
-67
+iii) durch Vorlage einer Wiedergabe der Marke unter Angabe des Datums des Tages,
+an dem nach bestem Wissen des Anmelders oder seines Vertreters die Anmeldung
+bei dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder von
+seinem Vertreter zugewiesenes Aktenzeichen.
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 7, Seite 2)
 3.
@@ -3901,9 +3888,9 @@ Inhaber und/oder Anmelder
 3.1
 
 Handelt es sich bei dem Inhaber und/oder dem Anmelder um eine
-natürliche Person,
-a) deren Familien- oder Hauptname:57
-b) deren Vor- oder Beiname(n):57
+natürliche Person,52
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 3.2
 
@@ -3946,17 +3933,15 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 4.3
 
-Laufende Nummer der Vollmacht:58
+Laufende Nummer der Vollmacht:53
 
 5.
 
 Zustellungsanschrift
 
-57
+52
 
-58
-
-68
+53
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der (den)
 Anmeldung(en) angegebenen Namen oder die in der (den) Eintragung(en) eingetragenen
@@ -3965,9 +3950,11 @@ Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch
 zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber und/oder Anmelder
 oder dem Vertreter noch nicht bekannt ist.
 
-Markenrechtsvertrag von Singapur
+67
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 7, Seite 3)
 6.
@@ -4033,11 +4020,11 @@ Zahlungsweise:
 Zusatzblätter und Beiblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
-69
+68
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 Muster des Internationalen Formblatts Nr. 8
 
@@ -4045,8 +4032,8 @@ Antrag auf Verlängerung einer Eintragung
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers:59
-Aktenzeichen des Vertreters:59
+Aktenzeichen des Inhabers*:
+Aktenzeichen des Vertreters*:
 
 1.
 
@@ -4073,9 +4060,9 @@ Inhaber
 
 3.1
 
-Handelt es sich bei dem Inhaber um eine natürliche Person,
-a) deren Familien- oder Hauptname:60
-b) deren Vor- oder Beiname(n):60
+Handelt es sich bei dem Inhaber um eine natürliche Person,54
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
 3.2
 
@@ -4093,19 +4080,19 @@ Telefaxnummer(n):
 
 E-Mail-Adresse:
 
-59
-60
-
-70
+*
+54
 
 Hier kann das dem vorliegenden Antrag auf Verlängerung vom Inhaber zugewiesene
 Aktenzeichen und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung
 eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
 
+69
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 8, Seite 2)
 3.4
@@ -4135,7 +4122,7 @@ Telefaxnummer(n):
 E-Mail-Adresse:
 4.3
 
-Laufende Nummer der Vollmacht:61
+Laufende Nummer der Vollmacht:55
 
 5.
 
@@ -4143,7 +4130,7 @@ Zustellungsanschrift des Inhabers
 
 6.
 
-Waren und/oder Dienstleistungen62
+Waren und/oder Dienstleistungen56
 
 6.1
 
@@ -4152,25 +4139,27 @@ die sich die Eintragung bezieht, beantragt.
 
 6.2
 
- Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:63
+ Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:57
 
 6.3
 
  Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
 die sich die Eintragung bezieht, mit Ausnahme der folgenden
-beantragt:64
+beantragt:58
 
 6.4
 
  Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall ist ein Zusatzblatt zu benutzen.
 
-61
+55
 
-62
-63
+56
+57
 
-64
+58
+
+70
 
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem Inhaber oder dem Vertreter
@@ -4187,18 +4176,16 @@ Klassen dieser Klassifikation in Gruppen zusammengefasst werden, wobei mit der
 Angabe der Nummer der entsprechenden Klasse zu beginnen ist und die Wiedergabe in
 der Reihenfolge der Klassen der genannten Klassifikation zu erfolgen hat.
 
-71
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 8, Seite 3)
 7.
 
 Die den vorliegenden Antrag auf Verlängerung einreichende Person,
 bei der es sich weder um den Inhaber noch um den Vertreter des
-Inhabers handelt65
+Inhabers handelt59
  Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung
 von einer anderen Person als dem Inhaber oder dem Vertreter des
 Inhabers eingereicht wird.
@@ -4258,9 +4245,7 @@ Datum der Unterschrift oder der Anbringung des Siegels:
 
 Unterschrift oder Siegel:
 
-65
-
-72
+59
 
 Eine andere Person als der Inhaber oder der Vertreter des Inhabers kann den Antrag auf
 Verlängerung nur dann einreichen, wenn die betreffende Vertragspartei dies gestattet.
@@ -4268,9 +4253,11 @@ Demnach darf diese Rubrik nicht ausgefüllt werden, wenn die Vertragspartei, der
 auf der ersten Seite des vorliegenden Antrags auf Verlängerung als Amt angegeben ist,
 nicht gestattet, dass ein Antrag auf Verlängerung von einer anderen Person als dem Inhaber oder dem Vertreter des Inhabers eingereicht wird.
 
-Markenrechtsvertrag von Singapur
+71
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 8, Seite 4)
 9.
@@ -4292,11 +4279,11 @@ Zusatzblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
-73
+72
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 Muster des Internationalen Formblatts Nr. 9
 
@@ -4305,9 +4292,9 @@ betreffend eine oder mehrere Marken, die eingetragen sind oder für die ein Eint
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers:66 _________
+Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers*: __________
 Aktenzeichen des Vertreters des Inhabers/Anmelders: ___________________
-Aktenzeichen des Vertreters des Lizenznehmers:66 _____________________
+Aktenzeichen des Vertreters des Lizenznehmers*: ______________________
 
 1.
 
@@ -4335,15 +4322,13 @@ Inhaber/Anmelder
 
 3.1
 
-Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname:67
-b) deren Vor- oder Beiname(n):67
+Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,60
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
-66
+*
 
-67
-
-74
+60
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder und/oder
 Lizenznehmer zugewiesene Aktenzeichen oder das vom Vertreter des Inhabers und/oder
@@ -4351,9 +4336,11 @@ Anmelders und/oder Lizenznehmers zugewiesene Aktenzeichen angegeben werden.
 Die unter den Buchstaben a und b anzugebenden Namen sind hinsichtlich des Inhabers/Anmelders der Eintragungen/Anmeldungen, auf die sich der vorliegende Antrag
 bezieht, diejenigen, die in den Akten des Amtes stehen.
 
+73
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 9, Seite 2)
 3.2
@@ -4367,10 +4354,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 3.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):68
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):68
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4392,10 +4379,10 @@ Name:
 4.2
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):68
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):68
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4405,17 +4392,19 @@ Nummer der Eintragung beim Amt (falls vorhanden):
 
 4.4
 
-Nummer der Vollmacht:69
+Nummer der Vollmacht:61
 
 5.
 
-Zustellungsanschrift des(der) Inhaber(s)/Anmelder(s)70
+Zustellungsanschrift des(der) Inhaber(s)/Anmelder(s)62
 
-68
+*
 
-69
+61
 
-70
+62
+
+74
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Inhaber/Anmelder oder sein
 Vertreter sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die Vorwahl des Landes und des Ortes enthalten.
@@ -4427,11 +4416,9 @@ In Anwendung der Bestimmungen von Artikel 4 Absatz 2 Buchstabe b ist unter Numme
 oder keine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet der Vertragspartei hat (oder wenn er die entsprechenden Angaben nicht gemacht hat), deren Amt das auf der ersten Seite des vorliegenden Antrags
 genannte Amt ist, es sei denn, dass unter Nummer 4 ein Vertreter angegeben ist.
 
-75
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 9, Seite 3)
 6.
@@ -4455,10 +4442,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 6.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):71
+Telefonnummer(n)*:
 (Vorwahl)
 
-Telefaxnummer(n):71
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4491,25 +4478,25 @@ Name:
 7.2
 
 Anschrift (einschliesslich Postleitzahl und Land)
-Telefonnummer(n):71
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):71
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
 
-71
-
-76
+*
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Lizenznehmer oder sein Vertreter
 sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die
 Vorwahl des Landes und des Ortes enthalten.
 
-Markenrechtsvertrag von Singapur
+75
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 9, Seite 4)
 7.3
@@ -4518,15 +4505,15 @@ Nummer der Eintragung beim Amt, falls vorhanden:
 
 7.4
 
-Nummer der Vollmacht:72
+Nummer der Vollmacht:63
 
 8.
 
-Zustellungsanschrift des Lizenznehmers73
+Zustellungsanschrift des Lizenznehmers64
 
 9.
 
-Waren oder Dienstleistungen, für welche die Lizenz erteilt wird74
+Waren oder Dienstleistungen, für welche die Lizenz erteilt wird*
 
 9.1
 
@@ -4550,7 +4537,7 @@ ob die Lizenz die aufgeführten Waren oder Dienstleistungen als Ganzes oder nur 
 
 10.
 
-Art der Lizenz74
+Art der Lizenz*
 
 10.1
 
@@ -4569,11 +4556,13 @@ Art der Lizenz74
  Die Lizenz wird nur für den folgenden Teil des von der Eintragung
 betroffenen Gebiets erteilt:
 
-72
+63
 
-73
+64
 
-74
+*
+
+76
 
 Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch nicht
 zugewiesen worden ist oder wenn die laufende Nummer dem Lizenznehmer oder dem
@@ -4585,11 +4574,9 @@ gemacht hat), deren Amt das auf der ersten Seite des vorliegenden Antrags genann
 ist, es sei denn, dass unter Nummer 7 ein Vertreter angegeben ist.
 Zutreffende Kästchen ankreuzen.
 
-77
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 9, Seite 5)
 11.
@@ -4611,7 +4598,7 @@ vom …………… bis …………… erteilt.
 
 12.
 
-Unterschrift oder Siegel75
+Unterschrift oder Siegel65
 
 12.1
 
@@ -4661,16 +4648,16 @@ Zusatzblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
-75
-
-78
+65
 
 Wenn mehrere Personen unterschreiben oder wenn das Siegel mehrerer Personen verwendet wird, sind alle unter den Nummern 12.1–12.4 verlangten Angaben auf einem
 Zusatzblatt zu machen.
 
+77
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 10
 
@@ -4679,9 +4666,9 @@ betreffend eine oder mehrere Marken, die eingetragen sind oder für die ein Eint
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers:76 _________
+Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers*: __________
 Aktenzeichen des Vertreters des Inhabers/Anmelders: ___________________
-Aktenzeichen des Vertreters des Lizenznehmers:76 _____________________
+Aktenzeichen des Vertreters des Lizenznehmers*: ______________________
 
 1.
 
@@ -4711,13 +4698,15 @@ Inhaber/Anmelder
 
 3.1
 
-Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname:77
-b) deren Vor- oder Beiname(n):77
+Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,66
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
-76
+*
 
-77
+66
+
+78
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder und/oder
 Lizenznehmer zugewiesene Aktenzeichen oder das vom Vertreter des Inhabers und/oder
@@ -4725,11 +4714,9 @@ Anmelders und/oder Lizenznehmers zugewiesene Aktenzeichen angegeben werden.
 Die unter den Buchstaben a und b anzugebenden Namen sind hinsichtlich des Inhabers/Anmelders der Eintragungen/Anmeldungen, auf die sich der vorliegende Antrag
 bezieht, diejenigen, die in den Akten des Amtes stehen.
 
-79
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 10, Seite 2)
 3.2
@@ -4743,10 +4730,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 3.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):78
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):78
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4767,10 +4754,10 @@ Name:
 4.2
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):78
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):78
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4792,16 +4779,16 @@ Handelt es sich beim Lizenznehmer um eine natürliche Person,
 a) deren Familien- oder Hauptname:
 b) deren Vor- oder Beiname(n):
 
-78
-
-80
+*
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Inhaber/Anmelder oder sein
 Vertreter sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die Vorwahl des Landes und des Ortes enthalten.
 
+79
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 10, Seite 3)
 5.2
@@ -4815,10 +4802,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 5.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):79
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):79
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4851,10 +4838,10 @@ Name:
 6.2
 
 Anschrift (einschliesslich Postleitzahl und Land)
-Telefonnummer(n):79
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):79
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -4864,9 +4851,11 @@ Nummer der Anmeldung beim Amt, falls vorhanden:
 
 6.4
 
-Nummer der Vollmacht:80
+Nummer der Vollmacht:67
 
-79
+*
+
+67
 
 80
 
@@ -4877,16 +4866,14 @@ Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch
 zugewiesen worden ist oder wenn die laufende Nummer dem Lizenznehmer oder dem
 Vertreter noch nicht bekannt ist.
 
-81
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 10, Seite 4)
 7.
 
-Waren oder Dienstleistungen, für welche die Lizenz erteilt wird81
+Waren oder Dienstleistungen, für welche die Lizenz erteilt wird*
 
 7.1
 
@@ -4910,7 +4897,7 @@ ob die Lizenz die aufgeführten Waren oder Dienstleistungen als Ganzes oder nur 
 
 8.
 
-Art der Lizenz81
+Art der Lizenz*
 
 8.1
 
@@ -4931,7 +4918,7 @@ betroffenen Gebiets erteilt:
 
 9.
 
-Dauer der Lizenz81
+Dauer der Lizenz*
 
 9.1
 
@@ -4948,24 +4935,24 @@ vom …………… bis …………… erteilt.
 
 10.
 
-Unterschriften oder Siegel82
+Unterschriften oder Siegel68
 
 10.1
 
 Unterschrift(en) oder Siegel der Inhaber/Anmelder:
 
-81
-82
-
-82
+*
+68
 
 Zutreffende Kästchen ankreuzen.
 Wenn mehrere Personen unterschreiben oder wenn das Siegel mehrerer Personen verwendet wird, sind alle unter den Nummern 10.1–10.4 verlangten Angaben auf einem
 Zusatzblatt zu machen.
 
-Markenrechtsvertrag von Singapur
+81
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 10, Seite 5)
 10.1.1
@@ -5036,11 +5023,11 @@ Zusatzblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
-83
+82
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 Muster des Internationalen Formblatts Nr. 11
 
@@ -5049,9 +5036,9 @@ betreffend eine oder mehrere Marken, die eingetragen sind oder für die ein Eint
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers:83 _________
+Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers*: __________
 Aktenzeichen des Vertreters des Inhabers/Anmelders: ___________________
-Aktenzeichen des Vertreters des Lizenznehmers:83 _____________________
+Aktenzeichen des Vertreters des Lizenznehmers*: ______________________
 
 1.
 
@@ -5080,15 +5067,13 @@ Inhaber/Anmelder
 
 3.1
 
-Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname:84
-b) deren Vor- oder Beiname(n):84
+Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,69
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
-83
+*
 
-84
-
-84
+69
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder und/oder
 Lizenznehmer zugewiesene Aktenzeichen oder das vom Vertreter des Inhabers und/oder
@@ -5096,9 +5081,11 @@ Anmelders und/oder Lizenznehmers zugewiesene Aktenzeichen angegeben werden.
 Die unter den Buchstaben a und b anzugebenden Namen sind hinsichtlich des Inhabers/Anmelders der Eintragungen/Anmeldungen, auf die sich der vorliegende Antrag
 bezieht, diejenigen, die in den Akten des Amtes stehen.
 
+83
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 11, Seite 2)
 3.2
@@ -5112,10 +5099,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 3.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):85
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):85
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5136,10 +5123,10 @@ Name:
 4.2
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):85
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):85
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5161,16 +5148,16 @@ Handelt es sich beim Lizenznehmer um eine natürliche Person,
 a) deren Familien- oder Hauptname:
 b) deren Vor- oder Beiname(n):
 
-85
+*
+
+84
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Inhaber/Anmelder oder sein
 Vertreter sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die Vorwahl des Landes und des Ortes enthalten.
 
-85
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 11, Seite 3)
 5.2
@@ -5184,10 +5171,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 5.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):86
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):86
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5220,12 +5207,13 @@ Name:
 6.2
 
 Anschrift (einschliesslich Postleitzahl und Land)
-Telefonnummer(n):86
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):86
-(mit Vorwahl)
+Telefaxnummer(n)*:Fehler!
+Textmarke nicht definiert.
 
+(mit Vorwahl)
 E-Mail-Adresse:
 6.3
 
@@ -5233,13 +5221,11 @@ Nummer der Anmeldung beim Amt, falls vorhanden:
 
 6.4
 
-Nummer der Vollmacht:87
+Nummer der Vollmacht:70
 
-86
+*
 
-87
-
-86
+70
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Lizenznehmer oder sein Vertreter
 sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die
@@ -5248,9 +5234,11 @@ Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch
 zugewiesen worden ist oder wenn die laufende Nummer dem Lizenznehmer oder dem
 Vertreter noch nicht bekannt ist.
 
-Markenrechtsvertrag von Singapur
+85
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 11, Seite 4)
 7.
@@ -5261,7 +5249,7 @@ angegeben.
 
 8.
 
-Art der geänderten Lizenz88
+Art der geänderten Lizenz*
 
 8.1
 
@@ -5282,7 +5270,7 @@ betroffenen Gebiets geändert:
 
 9.
 
-Dauer der Lizenz88
+Dauer der Lizenz*
 
 9.1
 
@@ -5298,7 +5286,7 @@ Dauer der Lizenz88
 
 10.
 
-Unterschriften oder Siegel89
+Unterschriften oder Siegel71
 
 10.1
 
@@ -5330,18 +5318,18 @@ Person ist, Name der für sie handelnden Person:
 
 Datum der Unterschrift oder der Anbringung des Siegels:
 
-88
-89
+*
+71
+
+86
 
 Zutreffende Kästchen ankreuzen.
 Wenn mehrere Personen unterschreiben oder wenn das Siegel mehrerer Personen verwendet wird, sind alle unter den Nummern 10.1–10.4 verlangten Angaben auf einem
 Zusatzblatt zu machen.
 
-87
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 11, Seite 5)
 10.2.3
@@ -5387,11 +5375,11 @@ Zusatzblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
-88
+87
 
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Muster des Internationalen Formblatts Nr. 12
 
@@ -5400,9 +5388,9 @@ betreffend eine oder mehrere Marken, die eingetragen sind oder für die ein Eint
 vorgelegt bei dem Amt _____________
 Nur vom Amt auszufüllen
 
-Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers:90 _________
+Aktenzeichen des Inhabers/Anmelders oder des Lizenznehmers*: __________
 Aktenzeichen des Vertreters des Inhabers/Anmelders: ___________________
-Aktenzeichen des Vertreters des Lizenznehmers:90 _____________________
+Aktenzeichen des Vertreters des Lizenznehmers*: ______________________
 
 1.
 
@@ -5431,13 +5419,15 @@ Inhaber/Anmelder
 
 3.1
 
-Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,
-a) deren Familien- oder Hauptname:91
-b) deren Vor- oder Beiname(n):91
+Handelt es sich bei dem Inhaber/Anmelder um eine natürliche Person,72
+a) deren Familien- oder Hauptname:
+b) deren Vor- oder Beiname(n):
 
-90
+*
 
-91
+72
+
+88
 
 Hier kann das dem vorliegenden Antrag vom Inhaber und/oder Anmelder und/oder
 Lizenznehmer zugewiesene Aktenzeichen oder das vom Vertreter des Inhabers und/oder
@@ -5445,11 +5435,9 @@ Anmelders und/oder Lizenznehmers zugewiesene Aktenzeichen angegeben werden.
 Die unter den Buchstaben a und b anzugebenden Namen sind hinsichtlich des Inhabers/Anmelders der Eintragungen/Anmeldungen, auf die sich der vorliegende Antrag
 bezieht, diejenigen, die in den Akten des Amtes stehen.
 
-89
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 12, Seite 2)
 3.2
@@ -5463,10 +5451,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 3.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):92
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):92
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5486,10 +5474,10 @@ Name:
 4.2
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):92
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):92
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5511,16 +5499,16 @@ Handelt es sich beim Lizenznehmer um eine natürliche Person,
 a) deren Familien- oder Hauptname:
 b) deren Vor- oder Beiname(n):
 
-92
-
-90
+*
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Inhaber/Anmelder oder sein
 Vertreter sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die Vorwahl des Landes und des Ortes enthalten.
 
+89
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 12, Seite 3)
 5.2
@@ -5534,10 +5522,10 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 5.3
 
 Anschrift (einschliesslich Postleitzahl und Land):
-Telefonnummer(n):93
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):93
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5570,10 +5558,10 @@ Name:
 6.2
 
 Anschrift (einschliesslich Postleitzahl und Land)
-Telefonnummer(n):93
+Telefonnummer(n)*:
 (mit Vorwahl)
 
-Telefaxnummer(n):93
+Telefaxnummer(n)*:
 (mit Vorwahl)
 
 E-Mail-Adresse:
@@ -5583,11 +5571,13 @@ Nummer der Anmeldung beim Amt, falls vorhanden:
 
 6.4
 
-Nummer der Vollmacht:94
+Nummer der Vollmacht:73
 
-93
+*
 
-94
+73
+
+90
 
 Selbst wenn das Amt diese Angaben verlangt, kann der Lizenznehmer oder sein Vertreter
 sie zurückhalten. Wenn diese Angaben gemacht werden, müssen sie (gegebenenfalls) die
@@ -5596,11 +5586,9 @@ Dieses Feld bleibt frei, wenn der Vollmacht eine laufende Nummer nicht oder noch
 zugewiesen worden ist oder wenn die laufende Nummer dem Lizenznehmer oder dem
 Vertreter noch nicht bekannt ist.
 
-91
-
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
 (Formblatt Nr. 12, Seite 4)
 7.
@@ -5611,7 +5599,7 @@ angegeben.
 
 8.
 
-Unterschriften oder Siegel95
+Unterschriften oder Siegel74
 
 8.1
 
@@ -5680,16 +5668,16 @@ Datum der Unterschrift oder der Anbringung des Siegels:
 
 Unterschrift oder Siegel:
 
-95
-
-92
+74
 
 Wenn mehrere Personen unterschreiben oder wenn das Siegel mehrerer Personen verwendet wird, sind alle unter den Nummern 8.1–8.4 verlangten Angaben auf einem
 Zusatzblatt zu machen.
 
-Markenrechtsvertrag von Singapur
+91
 
 0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 12, Seite 5)
 9.
@@ -5698,19 +5686,23 @@ Zusatzblätter
  Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
-93
+92
 
 0.232.112.11
 
-Gewerblicher Rechtsschutz
+Markenrechtsvertrag von Singapur
 
-Geltungsbereich am 24. März 201696
+Geltungsbereich am 4. April 201975
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+
+Afghanistan
 Afrikanische Organisation für
 Geistiges Eigentum
-Australien
 Armenien
+Australien
 Belarus
 Belgien
 Benelux-Organisation für geistiges
@@ -5728,13 +5720,14 @@ Italien
 Japan
 Kasachstan
 Kirgisistan
+Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Lettland
 Liechtenstein
 Litauen
 Luxemburg
 Mali
-Mazedonien
 Moldau
 Mongolei
 Neuseeland
@@ -5743,22 +5736,24 @@ Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
-Polen
-Rumänien
-Russland
-96
+Nordmazedonien
 
-94
+14. Februar
 
-Ratifikation
-Beitritt (B)
+75
 
 Inkrafttreten
 
+2017 B
+
+14. Mai
+
+2017
+
 13. November 2015 B
-16. Dezember 2008
 17. Juni
 2013 B
+16. Dezember 2008
 13. Februar
 2014 B
 7. Juni
@@ -5766,9 +5761,9 @@ Inkrafttreten
 
 13. Februar
 2016
+17. September 2013
 16. März
 2009
-17. September 2013
 13. Mai
 2014
 8. Januar
@@ -5799,6 +5794,10 @@ Inkrafttreten
 5. Juni
 2012 B
 12. September 2008
+13. Juni
+2016
+1. April
+2016 B
 13. Januar
 2011
 9. September 2008
@@ -5807,8 +5806,6 @@ Inkrafttreten
 2013
 3. September 2013
 1. September 2009
-6. Juni
-2010
 16. Dezember 2008
 3. Dezember 2010 B
 10. September 2012
@@ -5839,6 +5836,9 @@ Inkrafttreten
 5. September 2012
 16. März
 2009
+13. September 2016
+1. Juli
+2016
 13. April
 2011
 16. März
@@ -5851,8 +5851,6 @@ Inkrafttreten
 2014
 13. Februar
 2016
-6. Oktober
-2010
 16. März
 2009
 3. März
@@ -5864,32 +5862,30 @@ Inkrafttreten
 2010
 
 2. Oktober
-2009
 2. Oktober
-2009
-2. April
-2009 B
-25. März
-2008
-18. September 2009
+6. Juni
 
 2. Januar
-2010
 2. Januar
-2010
-2. Juli
-2009
-16. März
-2009
-18. Dezember 2009
+6. Oktober
 
-AS 2009 887, 2010 81, 2011 2289, 2012 5603, 2014 1376 und 2016 1189.
+2009
+2009
+2010
+
+2010
+2010
+2010
+
+AS 2009 887, 2010 81, 2011 2289, 2012 5603, 2014 1376, 2016 1189 und 2019 1219.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
+93
+
 0.232.112.11
 
-Markenrechtsvertrag von Singapur
+Gewerblicher Rechtsschutz
 
 Vertragsstaaten
 
@@ -5898,6 +5894,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen
+Rumänien
+Russland
 Schweden
 Schweiz
 Serbien
@@ -5909,6 +5908,11 @@ Ukraine
 Vereinigtes Königreich
 Vereinigte Staaten
 
+2. April
+2009 B
+25. März
+2008
+18. September 2009
 16. September 2011 B
 6. Juli
 2007
@@ -5928,6 +5932,11 @@ Vereinigte Staaten
 1. Oktober
 2008
 
+2. Juli
+2009
+16. März
+2009
+18. Dezember 2009
 16. Dezember 2011
 16. März
 2009
@@ -5949,13 +5958,7 @@ Vereinigte Staaten
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 a Der Vertrag gilt nicht für die Färöer und Grönland.
 
-95
-
-0.232.112.11
-
-96
-
-Gewerblicher Rechtsschutz
+94
