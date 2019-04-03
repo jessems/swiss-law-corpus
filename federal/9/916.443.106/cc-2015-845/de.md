@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190329-de-pdf-a.pdf"
+version: "2019-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 29. März 2019)
+vom 18. November 2015 (Stand am 4. April 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -246,8 +246,8 @@ vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
 (AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291),
 vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
-27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973) und vom
-27. März 2019, in Kraft seit 29. März 2019 (AS 2019 1049).
+27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973), vom 27. März 2019
+(AS 2019 1049) und vom 2. April 2019, in Kraft seit 4. April 2019 (AS 2019 1087).
 
 4
 
@@ -804,8 +804,8 @@ Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 20
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/64,
-ABl. L 13 vom 16.1.2019, S. 2.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/525,
+ABl. L 86 vom 28.3.2019, S. 72.
 
 66. Durchführungsbeschluss
 2011/630/EU
