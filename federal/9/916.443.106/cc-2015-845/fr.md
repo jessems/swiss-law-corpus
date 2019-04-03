@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190329-fr-pdf-a.pdf"
+version: "2019-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 29 mars 2019)
+du 18 novembre 2015 (Etat le 4 avril 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -254,8 +254,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
 du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019
 (RO 2019 347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du
-20 mars 2019 (RO 2019 973) et du 27 mars 2019, en vigueur depuis le 29 mars 2019
-(RO 2019 1049).
+20 mars 2019 (RO 2019 973), du 27 mars 2019 (RO 2019 1049) et du 2 avr. 2019, en
+vigueur depuis le 4 avr. 2019 (RO 2019 1087).
 
 4
 
@@ -805,7 +805,7 @@ Décision 2011/163/UE de la Commission du 16 mars 2011 relative
 à l’approbation des plans soumis par les pays tiers conformément
 à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2019/64, JO L 13 du 16.1.2019, p. 2.
+2019/525, JO L 86 du 28.3.2019, p. 72.
 
 66. Décision
 d’exécution

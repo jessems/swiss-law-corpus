@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190329-it-pdf-a.pdf"
+version: "2019-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 29 marzo 2019)
+del 18 novembre 2015 (Stato 4 aprile 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -236,28 +236,6 @@ esecuzione (UE) n. 176/2012, GU L 61 del 2.3.2012, pag. 1.
 Direttiva
 92/65/CEE
 
-Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
-norme sanitarie per gli scambi e le importazioni nella Comunità di
-animali, sperma, ovuli e embrioni non soggetti, per quanto riguarda le
-condizioni di polizia sanitaria, alle normative comunitarie specifiche
-di cui all'allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
-del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
-esecuzione (UE) 2017/2174, GU L 306 del 22.11.2017, pag. 28.
-
-6.
-
-Direttiva
-92/118/CEE
-
-Direttiva 92/118/CEE del Consiglio, del 17 dicembre 1992, che
-stabilisce le condizioni sanitarie e di polizia sanitaria per gli scambi e
-le importazioni nella Comunità di prodotti non soggetti, per quanto
-riguarda tali condizioni, alle normative comunitarie specifiche di cui
-all’allegato A, capitolo I, della direttiva 89/662/CEE e, per quanto
-riguarda i patogeni, alla direttiva 90/425/CEE, GU L 62 del 15.3.1993,
-pag. 49; modificata da ultimo dalla direttiva 2004/41/CE, versione
-della GU L 195 del 2.6.2004, pag. 12.
-
 5
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
@@ -269,21 +247,44 @@ gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 201
 6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018
 (RU 2018 3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347),
 del 14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 20 mar. 2019
-(RU 2019 973) e del 27 mar. 2019, in vigore dal 29 mar. 2019 (RU 2019 1049).
+(RU 2019 973), del 27 mar. 2019 (RU 2019 1049) e del 2 apr. 2019, in vigore dal 4 apr.
+2019 (RU 2019 1087).
 
 4
+
+Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
+norme sanitarie per gli scambi e le importazioni nella Comunità di
+animali, sperma, ovuli e embrioni non soggetti, per quanto riguarda le
+condizioni di polizia sanitaria, alle normative comunitarie specifiche
+di cui all'allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
+del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
+esecuzione (UE) 2017/2174, GU L 306 del 22.11.2017, pag. 28.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
-Atto normativo di base UE
-
-7. a 9.
-
 916.443.106
+
+Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+6.
+
+Direttiva 92/118/CEE del Consiglio, del 17 dicembre 1992, che
+stabilisce le condizioni sanitarie e di polizia sanitaria per gli scambi e
+le importazioni nella Comunità di prodotti non soggetti, per quanto
+riguarda tali condizioni, alle normative comunitarie specifiche di cui
+all’allegato A, capitolo I, della direttiva 89/662/CEE e, per quanto
+riguarda i patogeni, alla direttiva 90/425/CEE, GU L 62 del 15.3.1993,
+pag. 49; modificata da ultimo dalla direttiva 2004/41/CE, versione
+della GU L 195 del 2.6.2004, pag. 12.
+
+Direttiva
+92/118/CEE
+
+7. a 9.
 
 …
 
@@ -342,17 +343,6 @@ origine animale destinati al consumo umano, GU L 18 del 23.1.2003,
 pag. 11; modificata da ultimo dalla decisione 2013/417/UE, GU L 206
 del 2.8.2013, pag. 13.
 
-17. Decisione
-2002/994/CE
-
-Decisione 2002/994/CE della Commissione, del 20 dicembre 2002,
-recante misure di protezione nei confronti di prodotti di origine
-animale importati dalla Cina, GU L 348 del 21.12.2002, pag. 154;
-modificata da ultimo dalla decisione di esecuzione (UE) 2015/1068,
-GU L 174 del 3.7.2015, pag. 30.
-
-18. ...
-
 5
 
 916.443.106
@@ -364,6 +354,16 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
+17. Decisione
+2002/994/CE
+
+Decisione 2002/994/CE della Commissione, del 20 dicembre 2002,
+recante misure di protezione nei confronti di prodotti di origine
+animale importati dalla Cina, GU L 348 del 21.12.2002, pag. 154;
+modificata da ultimo dalla decisione di esecuzione (UE) 2015/1068,
+GU L 174 del 3.7.2015, pag. 30.
+
+18. ...
 19. Decisione
 2003/459/CE
 
@@ -424,12 +424,6 @@ e 92/65/CEE e che abroga la direttiva 72/462/CEE, GU L 139 del
 glio, del 29 aprile 2004, sull’igiene dei prodotti alimentari, GU L 139
 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (CE) n.
 219/2009, GU L 87 del 31.3.2009, pag. 109.
-29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del
-n. 853/2004
-Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
-materia di igiene per gli alimenti di origine animale, GU L 139 del
-30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE)
-2017/1981, GU L 285 dell’1.11.2017, pag. 10.
 
 6
 
@@ -443,6 +437,12 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
+29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del
+n. 853/2004
+Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
+materia di igiene per gli alimenti di origine animale, GU L 139 del
+30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE)
+2017/1981, GU L 285 dell’1.11.2017, pag. 10.
 30. Regolamento (CE) Regolamento (CE) n. 854/2004 del Parlamento europeo e del Consin. 854/2004
 glio, del 29 aprile 2004, che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sui prodotti di origine animale
@@ -499,14 +499,6 @@ relativa alle condizioni particolari di importazione della carne equina e
 dei prodotti a base di carne equina originari del Messico e destinati al
 consumo umano, versione della GU L 19 del 24.1.2006, pag. 30.
 
-37. Decisione
-2006/146/CE
-
-Decisione 2006/146/CE della Commissione, del 21 febbraio 2006,
-relativa a talune misure di protezione nei confronti di volpi volanti,
-cani e gatti provenienti dalla Malaysia (territorio continentale) e
-dall’Australia, versione della GU L 55 del 25.2.2006, pag. 44.
-
 7
 
 916.443.106
@@ -517,6 +509,14 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+37. Decisione
+2006/146/CE
+
+Decisione 2006/146/CE della Commissione, del 21 febbraio 2006,
+relativa a talune misure di protezione nei confronti di volpi volanti,
+cani e gatti provenienti dalla Malaysia (territorio continentale) e
+dall’Australia, versione della GU L 55 del 25.2.2006, pag. 44.
 
 38. Decisione
 2006/199/CE
@@ -593,24 +593,24 @@ al consumo umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49; modificata da ultimo dalla decisione
 di esecuzione (UE) 2017/1461, GU L 208 dellʼ11.8.2017, pag. 46.
 
+8
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 46. Decisione
 2008/636/CE
 
 Decisione 2008/636/CE della Commissione, del 22 luglio 2008, che
 stabilisce l’elenco dei paesi terzi dai quali gli Stati membri autorizzano l’importazione di ovuli ed embrioni della specie suina, versione
 della GU L 206 del 2.8.2008, pag. 32.
-
-8
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-Atto normativo di base UE
-
-916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 47. ...
 48. Decisione
@@ -765,7 +765,7 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2019/64, GU L 13 del 16.1.2019, pag. 2.
+(UE) 2019/525, GU L 86 del 28.3.2019, pag. 72.
 
 66. Decisione di
 esecuzione
